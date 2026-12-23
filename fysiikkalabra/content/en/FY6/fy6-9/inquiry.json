@@ -211,7 +211,7 @@
       "type": "experiment",
       "title": "Experiment 3: fast charging and losses",
       "optional": true,
-      "intro": "Charge the cell from empty to full with different charger voltages. The duration of charging is $4.0$ hours, so the cell has time to fill, and the resistance stays constant; change only the voltage of the charger between $4.4$ and $5.0\\,\\text{V}$. Record the charging time, the energy delivered by the charger and the efficiency. Every time the same energy is stored in the cell, $7.6\\,\\text{Wh}$. What does faster charging cost?",
+      "intro": "Charge the cell from empty to full with different charger voltages. The duration of charging is $4.0$ hours, so the cell has time to fill, and the resistance stays constant; change only the voltage of the charger between $4.4$ and $5.0\\,\\text{V}$. Record the charging time, the energy delivered by the charger and the efficiency. Every time the same energy is stored in the cell, $7.6\\,\\text{Wh}$. What is the drawback of faster charging?",
       "initial": {
         "t": 4.0,
         "Ulat": 4.4,
@@ -317,7 +317,7 @@
         },
         {
           "text": "The method is otherwise right, but the internal resistance of the battery must be left out, because it is inside the battery.",
-          "feedback": "The internal resistance belongs in the loop just like the resistance of the charger, and the current passes through it. Leaving it out would change the result by about $15\\,\\%$; the real error is that the source voltage of the battery, $12.4\\,\\text{V}$, is missing from the calculation."
+          "feedback": "The internal resistance belongs in the loop just like the resistance of the charger, and the current passes through it. Leaving it out would change the result by about $14\\,\\%$; the real error is that the source voltage of the battery, $12.4\\,\\text{V}$, is missing from the calculation."
         }
       ]
     },

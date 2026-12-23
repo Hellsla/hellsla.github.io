@@ -377,10 +377,36 @@ def ex_hissi():
                   75.0, [(0, 1.0, G), (1.0, 3.0, 650), (3.0, 6.0, G), (6.0, 6.0 + 2.0 * (G - 650) / (800 - G), 800), (6.0 + 2.0 * (G - 650) / (800 - G), 10, G)], 10, 900, 200)
 
 
+def ex_pulkka():
+    """Exercise L1-05: a sled sliding down a straight slope at constant velocity, mu = 0,15, the angle alpha unknown. The
+    slope is drawn steeper than the answer on purpose, so the angle cannot be read off the figure."""
+    f = Fig("fy416-ex-pulkka", 330, "Pulkka, jossa istuu lapsi, liukuu suoraa lumirinnettä alas vasemmalle. Nopeuden nuoli osoittaa "
+            "rinteen suuntaan alas, ja nopeus on tasainen. Liukukitkakerroin on 0,15. Rinteen ja vaakasuoran välinen kaltevuuskulma "
+            "on merkitty kirjaimella alfa. Kuva ei ole mittakaavassa.")
+    deg = 17.0
+    t = _dir(deg)
+    x0, y0, x1 = 40, 290, 560
+    y1 = y0 - (x1 - x0) * math.tan(math.radians(deg))
+    f.path(f"M{x0},{y0} L{x1},{n(y1)} L{x1},{y0} Z", GLASS, INK, 2.5)
+    f.line(20, y0, 580, y0, INK, 2.5)
+    at = lambda s: (x0 + s * t[0], y0 - s * t[1])
+    sx, sy = at(300)
+    sled(f, sx, sy, deg, 1.2, "fy416-ex-s")
+    up = (-t[1], -t[0])                                                    # out of the slope, figure coordinates
+    a = (sx - 80 * t[0] + 92 * up[0], sy + 80 * t[1] + 92 * up[1])
+    b = (a[0] - 100 * t[0], a[1] + 100 * t[1])
+    vline(f, a[0], a[1], b[0], b[1], lab=(-6, -22))
+    f.tex(b[0] + 50, b[1] - 76, r"\text{tasainen nopeus}", "middle", COLD)
+    angle_arc(f, x0, y0, 130, 0, deg, r"\alpha", lab_r=155)
+    f.tex(400, 262, r"\mu = 0{,}15", "middle")
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "kolme": kolme, "kitkatyo": kitkatyo, "esimerkki": esimerkki, "malli-laukku": malli_laukku,
-           "hissi-kuvaaja": hissi_kuvaaja, "ex-hissi": ex_hissi}
+           "hissi-kuvaaja": hissi_kuvaaja, "ex-hissi": ex_hissi, "ex-pulkka": ex_pulkka}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "ex-pulkka": "safe: situation picture of task fy4-16-L1-05; the slope angle is not to scale, no forces",
     "kolme": "reveals: the force diagrams of a person in a lift speeding up upward, a jumper under a canopy at terminal speed and a sled sliding down a slope with friction",
     "kitkatyo": "reveals: the geometry x_1 = L cos α behind the friction work −μ mg x on a slope and the flat",
     "esimerkki": "reveals: the force diagram of the worked example (a sled sliding down a 20° slope, μ = 0,20)",

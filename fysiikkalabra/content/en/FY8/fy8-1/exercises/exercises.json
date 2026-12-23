@@ -6,7 +6,11 @@
       "text": "A green laser pointer emits light with a wavelength of $532\\,\\text{nm}$. Use the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^8\\,\\text{m/s}$ and $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$. What is the energy of one photon? Give the answer in joules.",
       "answer": 3.73e-19,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.331, "feedback": "This number is the photon energy in electronvolts. Which unit does the task ask for?"},
+        {"value": 3.734e-28, "feedback": "Check the unit of the wavelength before you substitute: the speed of light uses metres."}
+      ]
     },
     {
       "id": "fy8-1-L1-02",
@@ -22,7 +26,10 @@
       "text": "The energy of a photon is $3.2 \\cdot 10^{-19}\\,\\text{J}$. The electronvolt is $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$. What is the energy of the photon in electronvolts?",
       "answer": 2.0,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.126e-38, "feedback": "You multiplied by the conversion factor. Is an electronvolt bigger or smaller than a joule, and which way must the number then change?"}
+      ]
     },
     {
       "id": "fy8-1-L1-04",
@@ -31,7 +38,10 @@
       "text": "Water and surfaces are disinfected with UV-C lamps whose radiation has a wavelength of $254\\,\\text{nm}$. Use the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^8\\,\\text{m/s}$ and $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$. What is the energy of one photon? Give the answer in electronvolts.",
       "answer": 4.88,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.821e-19, "feedback": "You calculated the energy in joules. The task asks for electronvolts: which conversion is still missing?"}
+      ]
     },
     {
       "id": "fy8-1-L1-05",
@@ -39,7 +49,11 @@
       "text": "The work function of zinc is $4.34\\,\\text{eV}$. Photons with an energy of $5.00\\,\\text{eV}$ hit a zinc plate. What is the maximum kinetic energy of the released electrons? Give the answer in electronvolts.",
       "answer": 0.66,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9.34, "feedback": "You added the energies. The work function is the energy used to free the electron: what is left as kinetic energy?"},
+        {"value": 5, "feedback": "This is the whole energy of the photon. Where does part of it go before the electron can move away?"}
+      ]
     },
     {
       "id": "fy8-1-L1-06",
@@ -80,7 +94,10 @@
       ],
       "answer": 554000000000000.0,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.456e+33, "feedback": "The unit of the Planck constant contains the joule, but the work function is given in electronvolts. Convert it first."}
+      ]
     },
     {
       "id": "fy8-1-L1-08",
@@ -158,7 +175,10 @@
       "text": "The work function of caesium is $2.14\\,\\text{eV}$. Use the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^8\\,\\text{m/s}$ and $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$. What is the longest wavelength of light that still releases electrons from caesium? Give the answer in nanometres.",
       "answer": 579,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9.283e-17, "feedback": "The wavelength is absurdly small. Which unit must the work function have with these values of $h$ and $c$?"}
+      ]
     },
     {
       "id": "fy8-1-L2-02",
@@ -174,7 +194,11 @@
       "text": "A far-ultraviolet lamp emits radiation with a wavelength of $222\\,\\text{nm}$. The radiation hits a magnesium surface whose work function is $3.66\\,\\text{eV}$. Use the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^8\\,\\text{m/s}$ and $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$. What is the maximum kinetic energy of the released electrons? Give the answer in electronvolts.",
       "answer": 1.93,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.586, "feedback": "This is the photon energy. Not all of it becomes kinetic energy: what else must you take into account?"},
+        {"value": 9.246, "feedback": "The work function is spent on freeing the electron. Does it add to or subtract from the energy left for motion?"}
+      ]
     },
     {
       "id": "fy8-1-L2-04",
@@ -182,7 +206,11 @@
       "text": "An unknown metal is illuminated with ultraviolet radiation of wavelength $300\\,\\text{nm}$. The maximum kinetic energy of the released electrons is measured to be $1.77\\,\\text{eV}$. Use the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^8\\,\\text{m/s}$ and $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$. What is the work function of the metal? Give the answer in electronvolts.",
       "answer": 2.36,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.133, "feedback": "This is the photon energy. The electrons also have kinetic energy: what does that tell you about the work function?"},
+        {"value": 5.903, "feedback": "You added the kinetic energy. Write the photoelectric equation and solve it for the work function."}
+      ]
     },
     {
       "id": "fy8-1-L2-05",
@@ -313,7 +341,10 @@
       "text": "The figure shows the greatest kinetic energy of the released electrons for two metals, A and B, as a function of the frequency of the light. Metal A is illuminated with light of frequency $12 \\cdot 10^{14}\\,\\text{Hz}$. Read from the graph how large the greatest kinetic energy $E_\\text{k,max}$ of the released electrons is. Give the answer in electronvolts.",
       "answer": 2.66,
       "unit": "eV",
-      "tolerance": 0.05
+      "tolerance": 0.05,
+      "mistakes": [
+        {"value": 2.063, "feedback": "You read the wrong line. Which metal does the question ask about?"}
+      ]
     },
     {
       "id": "fy8-1-L2-09",
@@ -326,7 +357,10 @@
       "text": "The figure shows the greatest kinetic energy of the released electrons for two metals, A and B, as a function of the frequency of the light. Use the speed of light $c = 2.998 \\cdot 10^8\\,\\text{m/s}$. Read the threshold frequency $f_0$ of metal B from the graph and calculate the corresponding threshold wavelength $\\lambda_0$. Give the answer in nanometres.",
       "answer": 428,
       "unit": "nm",
-      "tolerance": 0.04
+      "tolerance": 0.04,
+      "mistakes": [
+        {"value": 539.1, "feedback": "Check which line you took the threshold frequency from."}
+      ]
     },
     {
       "id": "fy8-1-L2-10",
@@ -400,15 +434,24 @@
       "text": "A sodium surface with a work function of $2.36\\,\\text{eV}$ is illuminated with ultraviolet radiation of wavelength $350\\,\\text{nm}$.\n\nThe mass of the electron is $9.109 \\cdot 10^{-31}\\,\\text{kg}$. Use the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^8\\,\\text{m/s}$ and $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$.\n\nWhat is the speed of the fastest released electrons? Give the answer in the unit $\\text{m/s}$.",
       "answer": 645000.0,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.116e6, "feedback": "You used the whole photon energy as kinetic energy. Which part of it is left for the motion?"},
+        {"value": 1.612e+15, "feedback": "The mass in the kinetic energy formula is in kilograms. Which unit must the energy then have?"},
+        {"value": 4.161e+11, "feedback": "This is the speed squared. Which step is missing?"}
+      ]
     },
     {
       "id": "fy8-1-L3-02",
       "level": 3,
-      "text": "A sodium surface with a work function of $2.36\\,\\text{eV}$ is illuminated with very dim blue light of intensity $1.0 \\cdot 10^{-6}\\,\\text{W/m}^2$. In the experiment electrons start to be released immediately.\n\nInvestigate what the wave model would predict: assume that one electron collects all the energy that hits an area of $1.0 \\cdot 10^{-20}\\,\\text{m}^2$ at its location (roughly the cross-sectional area of one atom) and that no energy is lost anywhere. $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$.\n\nHow long would the electron have to collect energy before it has received an amount equal to the work function? Give the answer in days.",
+      "text": "A sodium surface with a work function of $2.36\\,\\text{eV}$ is illuminated with very dim blue light of intensity $1.0 \\cdot 10^{-6}\\,\\text{W/m}^2$. In the experiment electrons start to be released immediately.\n\nInvestigate what the wave model would predict: assume that one electron collects all the energy that hits an area of $1.0 \\cdot 10^{-20}\\,\\text{m}^2$ at its location (about a tenth of the cross-sectional area of one atom) and that no energy is lost anywhere. $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$.\n\nHow long would the electron have to collect energy before it has received an amount equal to the work function? Give the answer in days.",
       "answer": 440,
       "unit": "days",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.781e+07, "feedback": "This is the time in seconds. Which unit does the task ask for?"},
+        {"value": 10500, "feedback": "This is the time in hours. Which unit does the task ask for?"}
+      ]
     },
     {
       "id": "fy8-1-L3-03",

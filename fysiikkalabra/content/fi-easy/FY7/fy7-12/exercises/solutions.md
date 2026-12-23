@@ -65,7 +65,7 @@
 **Kaava:** $$\begin{aligned} n \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \frac{n_2}{n} \\ \alpha_\text{r} &= \alpha \\ \sin\alpha &= \frac{n_2}{n} \\ n &= \frac{n_2}{\sin\alpha} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita. Taitekertoimet ovat yksiköttömiä.
 **Sijoitus:** $n = \dfrac{1{,}00}{\sin 45^\circ} = \dfrac{1{,}00}{0{,}7071} = 1{,}414$
-**Vastaus:** vähintään $1{,}41$, kolme merkitsevää numeroa kuten ilman taitekerroin $1{,}00$.
+**Vastaus:** vähintään $1{,}42$ (tarkemmin $1{,}414$); vähimmäisarvo pyöristetään ylöspäin.
 **Järkevyys:** Tavallisen lasin taitekerroin on noin $1{,}5$, ja sen rajakulma ilmaa vasten on noin $42^\circ$. Tulokulma $45^\circ$ ylittää rajakulman, joten kiikarin lasiprisma toimii peilinä. Vesi ($1{,}33$) ei riittäisi, koska sen rajakulma $48{,}8^\circ$ on yli $45^\circ$.
 
 ## fy7-12-L2-03
@@ -179,7 +179,7 @@ b) Valo taittuu normaalia kohti, ja taitekulma saadaan taittumislaista.
 ## fy7-12-L3-04
 **Annettu:** ilman taitekerroin $n_0 = 1{,}00$; kuidun A taitekertoimet $n_1 = 1{,}48$ ja $n_2 = 1{,}46$, kuidun B $n_1 = 1{,}50$ ja $n_2 = 1{,}47$, kuidun C $n_1 = 1{,}46$ ja $n_2 = 1{,}45$
 **Kysytty:** vastaanottokulma $\theta_\text{max}$ kuiduille B, A ja C asteina sekä vertailu suhteella $\dfrac{n_1}{n_2} - 1$
-**Periaate:** Ytimessä etenevä säde pysyy kuidussa, kun se kokonaisheijastuu ytimen ja kuoren rajapinnassa. Silloin se osuu rajapintaan vähintään rajakulmassa $\alpha_\text{r}$, jolle $\sin\alpha_\text{r} = n_2 : n_1$. Säde kulkee rajapintaa pitkin kulmassa $\varphi = 90^\circ - \alpha_\text{r}$ akseliin nähden. Suurin sallittu kulma akseliin nähden on siis $\varphi_\text{max} = 90^\circ - \alpha_\text{r}$. Päätypinnalla säde taittuu ilmasta ytimeen. Mitä suurempi $\varphi$ saa olla, sitä suurempi tulokulma $\theta$ voi olla.
+**Periaate:** Ytimessä etenevä säde pysyy kuidussa, kun se kokonaisheijastuu ytimen ja kuoren rajapinnassa. Silloin se osuu rajapintaan vähintään rajakulmassa $\alpha_\text{r}$, jolle $\sin\alpha_\text{r} = n_2 : n_1$. Rajakulmassa seinään osuva säde kulkee kulmassa $\varphi = 90^\circ - \alpha_\text{r}$ akseliin nähden. Suurin sallittu kulma akseliin nähden on siis $\varphi_\text{max} = 90^\circ - \alpha_\text{r}$. Päätypinnalla säde taittuu ilmasta ytimeen. Mitä suurempi $\varphi$ saa olla, sitä suurempi tulokulma $\theta$ voi olla.
 **Kaava:** $$\begin{aligned} \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \varphi_\text{max} &= 90^\circ - \alpha_\text{r} \\ n_0 \sin\theta_\text{max} &= n_1 \sin\varphi_\text{max} \\ &= n_1 \cos\alpha_\text{r} \\ \theta_\text{max} &= \sin^{-1}\left(n_1 \cos\alpha_\text{r}\right) \\ &= \sin^{-1}\sqrt{n_1^2 - n_2^2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: taitekertoimet ovat yksiköttömiä, ja kulmat ovat asteina.
 **Sijoitus:** Kuidulle B $\alpha_\text{r} = \sin^{-1}\dfrac{1{,}47}{1{,}50} = 78{,}52^\circ$, $\varphi_\text{max} = 90^\circ - 78{,}52^\circ = 11{,}48^\circ$ ja $\sin\theta_\text{max} = 1{,}50 \cdot \sin 11{,}48^\circ = 0{,}2985$, joten $\theta_\text{max} = 17{,}37^\circ$. Kuiduille A ja C lyhyemmällä kaavalla: $\theta_\text{max} = \sin^{-1}\sqrt{1{,}48^2 - 1{,}46^2} = \sin^{-1} 0{,}2425 = 14{,}03^\circ$ ja $\theta_\text{max} = \sin^{-1}\sqrt{1{,}46^2 - 1{,}45^2} = \sin^{-1} 0{,}1706 = 9{,}82^\circ$. Viiveluvut ovat A: $\dfrac{1{,}48}{1{,}46} - 1 = 0{,}0137$, B: $\dfrac{1{,}50}{1{,}47} - 1 = 0{,}0204$ ja C: $\dfrac{1{,}46}{1{,}45} - 1 = 0{,}0069$.
@@ -197,7 +197,7 @@ Suorakulmaisessa kolmiossa hypotenuusa on ulkoreunan säde $R + a$. Tulokulman $
 **Kaava:** $$\begin{aligned} \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \sin\alpha &= \frac{R - a}{R + a} \\ \alpha &= \alpha_\text{r} \\ \frac{R - a}{R + a} &= \frac{n_2}{n_1} \\ n_1 (R - a) &= n_2 (R + a) \\ R_\text{min} &= a\,\frac{n_1 + n_2}{n_1 - n_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: $R_\text{min}$ saadaan samassa yksikössä kuin $a$, millimetreinä.
 **Sijoitus:** $R_\text{min} = 0{,}50\,\text{mm} \cdot \dfrac{1{,}49 + 1{,}40}{1{,}49 - 1{,}40} = 0{,}50\,\text{mm} \cdot \dfrac{2{,}89}{0{,}09} = 0{,}50\,\text{mm} \cdot 32{,}11 = 16{,}06\,\text{mm}$
-**Vastaus:** $16\,\text{mm}$ ($16{,}1\,\text{mm}$). Tarkkuutta rajoittaa taitekertoimien erotus $n_1 - n_2 = 0{,}09$. Jyrkemmässä mutkassa osa valosta vuotaa kuoreen.
+**Vastaus:** $R_\text{min} \approx 16{,}1\,\text{mm}$. Tarkkuutta rajoittaa taitekertoimien erotus $n_1 - n_2 = 0{,}09$. Jyrkemmässä mutkassa osa valosta vuotaa kuoreen.
 **Järkevyys:** Tarkistus: kun $R = 16{,}06\,\text{mm}$, suhde $(R - a) : (R + a)$ on $15{,}56 : 16{,}56 = 0{,}9396$. Myös $1{,}40 : 1{,}49 = 0{,}9396$, joten tulokulma on juuri rajakulma $\sin^{-1} 0{,}9396 = 70{,}0^\circ$. Taulukko sopii tulokseen: säteillä $20{,}0\,\text{mm}$ ja suuremmilla teho on vähintään $96\,\%$, mutta säteillä $15{,}0\,\text{mm}$ ja $5{,}0\,\text{mm}$ se on vain $88\,\%$ ja $31\,\%$.
 
 Teho ei putoa nollaan täsmälleen kohdassa $R_\text{min}$. Sen alapuolella vuotaa ensin vain ohut osa valosta, joka kulkee sisäreunan vierestä. Vuotava osuus kasvaa vähitellen, kun säde pienenee. Vinosti kulkevat säteet vuotavat jo hieman suuremmilla säteillä.

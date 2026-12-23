@@ -668,7 +668,7 @@
      "id": "b",
      "kind": "word",
      "points": 4,
-     "text": "Mihin palvelinten käyttämä sähköenergia lopulta päätyy? Perustele vastaus energian säilymisellä.",
+     "text": "Mihin palvelinten käyttämä sähköenergia lopulta päätyy? Perustele vastaus energian säilymisellä. Miksi kaikkea ei saada talteen?",
      "criteria": [
       {
        "text": "Lähes kaikki sähköenergia muuttuu lopulta lämmöksi. Laskenta ei varastoi merkittävästi energiaa.",

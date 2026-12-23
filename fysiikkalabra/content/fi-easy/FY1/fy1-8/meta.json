@@ -29,11 +29,11 @@
     },
     {
       "term": "muuttuja",
-      "explain": "Suure, jonka arvo voi muuttua kokeessa. Yhtä muutetaan, toista mitataan ja muut pidetään samoina."
+      "explain": "Suure tai muu asia, joka voi vaihdella kokeessa. Yhtä muutetaan, toista mitataan ja muut pidetään samoina."
     },
     {
       "term": "mittauspöytäkirja",
-      "explain": "Muistiinpanot, jotka kirjoitetaan kokeen aikana: lukemat yksiköineen ja havainnot."
+      "explain": "Muistiinpanot, jotka kirjoitetaan kokeen aikana: lukemat yksikköineen ja havainnot."
     },
     {
       "term": "raportti",

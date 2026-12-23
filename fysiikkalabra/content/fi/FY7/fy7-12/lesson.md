@@ -86,7 +86,7 @@ Rajakulmassa taitekulma on $90^\circ$, ja $\sin 90^\circ = 1$. Kun taittumislaki
 &\sin\alpha_\text{r} = \frac{n_2}{n_1}
 \end{aligned}
 ```
-missä $\alpha_\text{r}$ on rajakulma rajapinnan normaalista mitattuna, $n_1$ sen aineen taitekerroin, josta valo tulee, ja $n_2$ sen aineen taitekerroin, johon valo on menossa. Rajakulma on olemassa vain, kun $n_1 > n_2$: muuten $n_2 : n_1 \ge 1$. Kun tulokulma on suurempi kuin rajakulma, valo kokonaisheijastuu. Mitä suurempi taitekertoimien ero on, sitä pienempi on rajakulma, kuten kuvaajasta näkyy.
+missä $\alpha_\text{r}$ on rajakulma rajapinnan normaalista mitattuna, $n_1$ sen aineen taitekerroin, josta valo tulee, ja $n_2$ sen aineen taitekerroin, johon valo on menossa. Rajakulma on olemassa vain, kun $n_1 > n_2$: muuten $n_2 : n_1 \ge 1$. Kun tulokulma on suurempi kuin rajakulma, valo kokonaisheijastuu. Mitä pienempi suhde $n_2 : n_1$ on, sitä pienempi on rajakulma, kuten kuvaajasta näkyy.
 
 <svg data-fig="graph" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja mittakaavassa: rajakulma asteina aineen taitekertoimen n1 funktiona, kun toinen aine on ilmaa, jonka taitekerroin on 1,00. Käyrä laskee 90 asteesta, kun n1 on 1,00, ensin jyrkästi ja sitten loivemmin. Merkityt pisteet: vesi, n1 = 1,33, rajakulma 48,8 astetta; lasi, n1 = 1,50, 41,8 astetta; timantti, n1 = 2,42, 24,4 astetta." style="max-width:100%;font-size:24px">
   <line x1="149" y1="290" x2="149" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

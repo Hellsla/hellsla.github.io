@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "nimi": "Suhteellinen kosteus",
+ "variantit": {
+  "phi": {
+   "tilanne": {
+    "t10": "Viileässä varastossa lämpötila on ${{tl}}\\,{}^\\circ\\text{C}$. Vesihöyryn osapaine on $p={{p}}\\,\\text{kPa}$. Kylläisen vesihöyryn paine tässä lämpötilassa on $p_\\text{k}={{pk}}\\,\\text{kPa}$.",
+    "t20": "Luokkahuoneessa lämpötila on ${{tl}}\\,{}^\\circ\\text{C}$. Vesihöyryn osapaine on $p={{p}}\\,\\text{kPa}$. Kylläisen vesihöyryn paine tässä lämpötilassa on $p_\\text{k}={{pk}}\\,\\text{kPa}$.",
+    "t30": "Kasvihuoneessa lämpötila on ${{tl}}\\,{}^\\circ\\text{C}$. Vesihöyryn osapaine on $p={{p}}\\,\\text{kPa}$. Kylläisen vesihöyryn paine tässä lämpötilassa on $p_\\text{k}={{pk}}\\,\\text{kPa}$."
+   },
+   "kysymys": "Mikä on ilman suhteellinen kosteus? Anna vastaus prosentteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kysytty: suhteellinen kosteus $\\varphi$. Annettu: $p={{p}}\\,\\text{kPa}$ ja $p_\\text{k}={{pk}}\\,\\text{kPa}$.",
+    "**Periaate.** Suhteellinen kosteus kertoo, kuinka suuri höyryn osapaine on kylläisen höyryn paineeseen verrattuna.",
+    "**Kaava.** $\\varphi=\\dfrac{p}{p_\\text{k}}$",
+    "**Muunnokset.** Ei muunnoksia: molemmat paineet ovat kilopascaleina.",
+    "**Sijoitus.** $\\varphi=\\dfrac{{{p}}\\,\\text{kPa}}{{{pk}}\\,\\text{kPa}}$",
+    "**Vastaus.** $\\varphi\\approx {{a}}\\,\\%$ (kolme merkitsevää numeroa).",
+    "**Järkevyys.** Kosteus on alle sata prosenttia, koska osapaine on pienempi kuin kylläisen höyryn paine."
+   ]
+  }
+ },
+ "virheet": {
+  "vaarinpain": "Osamäärä on väärin päin. Jaa höyryn osapaine kylläisen höyryn paineella."
+ }
+}

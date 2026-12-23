@@ -76,7 +76,7 @@
 
 After that, the water reaches the long mark halfway between the numbers $40$ and $60$, $V_2 = 50\,\text{ml}$.
 
-An answer is accepted if it deviates by at most $3\,\%$.
+An answer is accepted if it deviates from the correct value by at most $3\,\%$.
 **Formula:** $$\begin{aligned} V &= V_2 - V_1 \\ \rho &= \dfrac{m}{V} \\ &= \dfrac{m}{V_2 - V_1} \end{aligned}$$
 **Conversions:** $V = 50\,\text{ml} - 40\,\text{ml} = 10\,\text{ml} = 10\,\text{cm}^3 = 10 \cdot 10^{-6}\,\text{m}^3 = 1.0 \cdot 10^{-5}\,\text{m}^3$ and $89.0\,\text{g} = 89.0 \cdot 10^{-3}\,\text{kg} = 0.0890\,\text{kg}$.
 **Substitution:** $\rho = \dfrac{0.0890\,\text{kg}}{1.0 \cdot 10^{-5}\,\text{m}^3} = 8900\,\tfrac{\text{kg}}{\text{m}^3}$
@@ -100,7 +100,7 @@ An answer is accepted if it deviates by at most $3\,\%$.
 **Formula:** $$\begin{aligned} m &= \rho_\text{Al} V_\text{Al} \\ m &= \rho_\text{Cu} V_\text{Cu} \\ \rho_\text{Al} V_\text{Al} &= \rho_\text{Cu} V_\text{Cu} \\ \dfrac{V_\text{Al}}{V_\text{Cu}} &= \dfrac{\rho_\text{Cu}}{\rho_\text{Al}} \end{aligned}$$
 **Conversions:** Not needed: the densities are in the same unit and the mass $m$ cancels.
 **Substitution:** $\dfrac{V_\text{Al}}{V_\text{Cu}} = \dfrac{8960\,\tfrac{\text{kg}}{\text{m}^3}}{2700\,\tfrac{\text{kg}}{\text{m}^3}} = 3.32$
-**Model answer b):** Only the copper object has to be hollow. If both objects were solid and the same size, the copper object would be about $3.3$ times as massive as the aluminium object, because the density of copper is greater. For the masses to be equal, the copper object must have a cavity with no substance in it, so that its volume of substance is smaller than the volume seen from the outer dimensions. The aluminium object can be solid. If both are hollow, the cavity of the copper object must still be relatively larger.
+**Model answer b):** Only the copper object has to be hollow. If both objects were solid and the same size, the mass of the copper object would be about $3.3$ times the mass of the aluminium object, because the density of copper is greater. For the masses to be equal, the copper object must have a cavity with no substance in it, so that its volume of substance is smaller than the volume seen from the outer dimensions. The aluminium object can be solid. If both are hollow, the cavity of the copper object must still be relatively larger.
 
 **Answer:** $3.32$ times, three significant figures, because the densities in the table are given to three significant figures ($8.96\,\text{g/cm}^3$ and $2.70\,\text{g/cm}^3$).
 **Reasonableness:** Aluminium is less dense, so a greater volume of it is needed to get the same mass. Multiplying by whole numbers, $3 \cdot 2700 = 8100$ and $4 \cdot 2700 = 10\,800$, so the ratio $8960 : 2700$ is between three and four, closer to three, like $3.32$.
@@ -354,7 +354,7 @@ Data on eight planets would also not be enough for a general law, even if it sho
 - calculated the mean density of the Earth and Saturn with $\rho = 6m : (\pi d^3)$ and converted the mass and diameter to SI units
 - compared the results with NASA's values and said that the Earth's difference is small and Saturn's about $10\,\%$
 - explained Saturn's larger difference by the flattening caused by rotation: a sphere calculated from the equatorial diameter is too large
-- refuted the claim with counterexamples from the table, for example large but sparse Jupiter and small but dense Mercury
+- refuted the claim with counterexamples from the table, for example large but low-density Jupiter and small but dense Mercury
 
 ## fy1-7-L2-10
 **Given:** masses and volumes of the aluminium block read in the simulation. Example measurement on 16 November 2026; your own numbers depend on the masses you chose.

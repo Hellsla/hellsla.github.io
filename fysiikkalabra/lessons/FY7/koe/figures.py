@@ -36,8 +36,8 @@ def beam():
         for yy in (q - d, q + d): f.line(ax.X(u) - 11, ax.Y(yy), ax.X(u) + 11, ax.Y(yy), COLD, 4.5)
         ax.point(u, q, INK, 6)
     ax.guide(80, B2 + S2 * 80); ax.guide(240, B2 + S2 * 240)
-    f.tex(ax.X(80) + 10, ax.Y(B2 + S2 * 80) - 24, r"(80;\ 1{,}4)", "start", INK, bg=True)
-    f.tex(ax.X(240) - 10, ax.Y(B2 + S2 * 240) + 28, r"(240;\ 4{,}3)", "end", INK, bg=True)
+    f.tex(ax.X(80) + 12, ax.Y(B2 + S2 * 80) + 28, r"(80;\ 1{,}4)", "start", INK, bg=True)
+    f.tex(ax.X(240) - 12, ax.Y(B2 + S2 * 240) - 26, r"(240;\ 4{,}3)", "end", INK, bg=True)
     return f.svg()
 
 

@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 1ebb2bc21a5f7437
+CONTENT-HASH: 36afae29e99b1ac0
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- The helium-fusion answer is now 7.27 MeV (three figures); exercises.json, the answer line and the reasonableness check agree, and the tolerance still accepts 7.274.
-- The solution's substitution still shows 7.2741 MeV before rounding, so a student can follow it.
-- Judged the text changes since the last verdict; earlier checks stand. No new captures.
+- L3-04 Periaate: the new sentence "Ulompana radan sisään jäävä massa ei enää kasva, mutta etäisyys kasvaa" says which mass counts (the mass inside the orbit), clearer than "Ulommas tuleva massa".
+- The sentence still supports the expected fall of v_näk and the dark-matter conclusion in c).
+- Selkeä suomi: short sentence, grammar and comma correct.
+- No answer, value or level affected; no capture opened (one-phrase wording change).

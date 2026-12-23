@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1f5176e2a26d53d4
+CONTENT-HASH: 62b60f36fbcd3538
 
 ## Blocking
 
 ## Polish
-- [Minor] sim chart, cold-body capture — the equilibrium label "T 47,7 °C" wraps to two lines at the right edge; harmless, but the "T" and value read slightly apart — keep on one row if room allows.
+- [Minor] content/fi-easy/FY3/fy3-6/exit-ticket.json:7 — $c_\text{vesi} = 4190$ ilman omaa yksikköä — lisää \,\text{J/(kg}\cdot\text{K)}.
+- [Minor] Koe 1 -kortin Alkutila (exp-koe-1-390-1) — "20 °C" ja "800 J/(kg·K)" tavallisena tekstinä, massat LaTeXina (koontiskriptin tuottama) — ladotaan samalla tavalla.
 
 ## Checked
-- Delta: simulation redraw (backdrop, bench, gradients, chart card, halo markers) and refreshed pictures.
-- extra-alku-390, ajo-1s-390, loppu-390, kylma-kappale-1s-390; sim-1280; top-390 (hero); fig-1-390, fig-3-390; fig-row-1280.
-- States: start, running, end and cold body all read clearly; temperature colour, heat-flow arrows (red), and series colours (blue water, orange body) are distinct; LaTeX labels, units and decimal comma consistent; chart legend and axes legible at 390 px and 1280 px; nothing clipped.
+- Delta: sim-390, sim-t100-1280, exp-koe-1-390-1.
+- Upota-painike, kuvaaja, lukemat ja säätimet ehjät; ei leikkautumista.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

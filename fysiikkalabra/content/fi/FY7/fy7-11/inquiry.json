@@ -83,7 +83,7 @@
         {
           "text": "Itään, selkä aurinkoon päin, kohti sadetta.",
           "correct": true,
-          "feedback": "Oikein. Pisaroissa valo heijastuu takapinnasta ja palaa takaisin aurinkoa kohti, kääntyneenä noin $42^\\circ$. Sateenkaari näkyy siksi ympyränä vastapisteen eli oman pään varjon ympärillä, auringon vastakkaisella puolella."
+          "feedback": "Oikein. Pisaroissa valo heijastuu takapinnasta ja palaa takaisin aurinkoa kohti noin $42^\\circ$:n kulmassa siihen suuntaan nähden, josta valo tuli. Sateenkaari näkyy siksi ympyränä vastapisteen eli oman pään varjon ympärillä, auringon vastakkaisella puolella."
         },
         {
           "text": "Länteen, auringon ympärille, koska valo tulee sieltä.",
@@ -221,7 +221,7 @@
         "koe-1"
       ],
       "prompt": "Kirjoita taulukkosi perusteella: mikä väri poikkeaa eniten ja mikä vähiten? Miten värien ero $\\Delta\\delta$ muuttuu, kun huippukulma kasvaa? Mistä erot johtuvat? Kokeile lopuksi vapaasti, kuinka suuri ero on flinttilasilla ja vedellä, kun $A = 60^\\circ$ ja $\\alpha_1 = 50^\\circ$.",
-      "model": "Violetti poikkeaa jokaisella huippukulmalla eniten ja punainen vähiten: esimerkiksi huippukulmalla $60^\\circ$ poikkeamakulmat ovat $39{,}8^\\circ$ ja $38{,}4^\\circ$. Ero kasvaa huippukulman mukana: $30^\\circ$:lla se on $0{,}53^\\circ$, $60^\\circ$:lla $1{,}40^\\circ$ ja $70^\\circ$:lla $4{,}4^\\circ$. Erot johtuvat siitä, että lasin taitekerroin on violetille suurempi ($1{,}5302$) kuin punaiselle ($1{,}5143$), joten violetti taittuu molemmissa pinnoissa enemmän. Suurempi huippukulma kasvattaa toisen pinnan tulokulmaa $\\alpha_3$. Kun $\\alpha_3$ lähestyy kokonaisheijastuksen rajakulmaa, pieni ero värien kulmissa $\\alpha_3$ kasvaa suureksi eroksi kulmissa $\\alpha_4$, ja siksi ero kasvaa jyrkästi huippukulmien $60^\\circ$ ja $70^\\circ$ välillä. Flinttilasilla ero on $3{,}9^\\circ$ ja vedellä $0{,}85^\\circ$, joten dispersio on aineen ominaisuus. Arvot ovat mallin laskemia.",
+      "model": "Violetti poikkeaa jokaisella huippukulmalla eniten ja punainen vähiten: esimerkiksi huippukulmalla $60^\\circ$ poikkeamakulmat ovat $39{,}8^\\circ$ ja $38{,}4^\\circ$. Ero kasvaa huippukulman mukana: $30^\\circ$:lla se on $0{,}53^\\circ$, $60^\\circ$:lla $1{,}40^\\circ$ ja $70^\\circ$:lla $4{,}4^\\circ$. Erot johtuvat siitä, että lasin taitekerroin on violetille suurempi ($1{,}5302$) kuin punaiselle ($1{,}5143$), joten violetti taittuu molemmissa pinnoissa enemmän. Suurempi huippukulma kasvattaa toisen pinnan tulokulmaa $\\alpha_3$. Kun $n \\sin\\alpha_3$ lähestyy ykköstä, pieni ero värien kulmissa $\\alpha_3$ kasvaa suureksi eroksi kulmissa $\\alpha_4$, ja siksi ero kasvaa jyrkästi huippukulmien $60^\\circ$ ja $70^\\circ$ välillä. Flinttilasilla ero on $3{,}9^\\circ$ ja vedellä $0{,}85^\\circ$, joten dispersio on aineen ominaisuus. Arvot ovat mallin laskemia.",
       "criteria": [
         "Kerroin, että violetti poikkeaa eniten ja punainen vähiten, ja tuin sen taulukon arvoilla.",
         "Kerroin, että värien ero kasvaa huippukulman kasvaessa.",

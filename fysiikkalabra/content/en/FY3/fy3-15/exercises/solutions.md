@@ -172,7 +172,7 @@ $$
 **Principle:** In a combined heat and power plant both electricity and district heating are put to use, so both are counted in the overall efficiency. The ratio is the same for energies as for powers, because the plant runs for the same time.
 **Formula:** $\eta_\text{s} = \dfrac{E_\text{s}}{E_\text{o}}$ and $\eta_\text{tot} = \dfrac{E_\text{s} + E_\text{k}}{E_\text{o}}$
 **Conversions:** All energies are in gigawatt-hours, so the units cancel and no conversions are needed. The results are multiplied by one hundred to get percentages.
-**Substitution:** In 2023 the sum of electricity and district heating is $$\begin{aligned} &735\,\text{GWh} + 1470\,\text{GWh} \\ &= 2205\,\text{GWh} \end{aligned}$$, so $\eta_\text{tot} = \dfrac{2205\,\text{GWh}}{2450\,\text{GWh}} = 0.900 = 90.0\,\%$. The electrical efficiencies are $\eta_\text{s} = \tfrac{840}{2400} = 35.0\,\%$ (2021), $\tfrac{800}{2500} = 32.0\,\%$ (2022) and $\tfrac{735}{2450} = 30.0\,\%$ (2023). The overall efficiencies are $\tfrac{2030}{2400} = 84.6\,\%$ (2021) and $\tfrac{2210}{2500} = 88.4\,\%$ (2022).
+**Substitution:** In 2023 the sum of electricity and district heating is $$\begin{aligned} &735\,\text{GWh} + 1470\,\text{GWh} \\ &= 2205\,\text{GWh} \end{aligned}$$, so $\eta_\text{tot} = \dfrac{2205\,\text{GWh}}{2450\,\text{GWh}} = 0.900 = 90.0\,\%$. The electrical efficiencies are $\eta_\text{s} = \tfrac{840}{2400} = 35.0\,\%$ (2021), $\tfrac{800}{2550} = 31.4\,\%$ (2022) and $\tfrac{735}{2450} = 30.0\,\%$ (2023). The overall efficiencies are $\tfrac{2030}{2400} = 84.6\,\%$ (2021) and $\tfrac{2210}{2550} = 86.7\,\%$ (2022).
 **Answer:** $90.0\,\%$, three significant figures like the energies in the table.
 **Reasonableness:** The overall efficiency is at most $100\,\%$ and greater than the electrical efficiency, as it should be. In 2023 the waste heat is $$\begin{aligned} &2450\,\text{GWh} - 2205\,\text{GWh} \\ &= 245\,\text{GWh} \end{aligned}$$, about a tenth.
 
@@ -371,7 +371,7 @@ $$
 ## fy3-15-L2-10
 **Given:** electric power $P_\text{s} = 200\,\text{MW}$, efficiency $\eta = 0.400$, heating value $H = 25\,\tfrac{\text{MJ}}{\text{kg}}$, time $t = 1\,\text{day}$
 **Find:** the order of magnitude of the mass $m$ of coal burned in a day
-**Principle:** Efficiency links the electric power to the fuel power, $\eta = P_\text{s}/P_\text{o}$. The energy released by the fuel is $E = Hm$, and it equals fuel power times time, $E = P_\text{o}t$. An order of magnitude is enough, so the result is rounded to the nearest power of ten.
+**Principle:** Efficiency links the electric power to the fuel power, $\eta = P_\text{s}/P_\text{o}$. The energy released by the fuel is $E = Hm$, and it equals fuel power times time, $E = P_\text{o}t$. An order of magnitude is enough. If the factor in front of the power of ten is greater than $3$, choose the next larger power of ten.
 **Model answer:** Fuel power:
 
 $P_\text{o} = \dfrac{P_\text{s}}{\eta}$
@@ -384,5 +384,5 @@ $m = \dfrac{P_\text{o}\,t}{H}$
 
 $$\begin{aligned} m &= \dfrac{5.00 \cdot 10^{8}\,\text{W} \cdot 86\,400\,\text{s}}{2.5 \cdot 10^{7}\,\tfrac{\text{J}}{\text{kg}}} \\ &= 1.728 \cdot 10^{6}\,\text{kg} = 1728\,\text{t} \end{aligned}$$
 
-The mass is about $1.7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{3}\,\text{t}$. The other options come from errors: $10^{2}\,\text{t}$ from using an hour instead of a day, $10^{4}\,\text{t}$ from reading the heating value a tenth too small and $10^{6}\,\text{t}$ from reading it a thousand times too small.
+The mass is about $1.7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{3}\,\text{t}$. The other options come from errors: $10^{2}\,\text{t}$ from using an hour instead of a day, $10^{4}\,\text{t}$ from reading the heating value as a tenth of its actual value and $10^{6}\,\text{t}$ from reading it a thousand times too small.
 **Reasonableness:** Rough estimate: coal is burned at $\tfrac{5 \cdot 10^{8}}{2.5 \cdot 10^{7}}\,\tfrac{\text{kg}}{\text{s}}$, that is $20\,\tfrac{\text{kg}}{\text{s}}$, and a day has about $10^{5}\,\text{s}$, so the consumption is about $2 \cdot 10^{6}\,\text{kg}$, which matches the result. It is about $35$ train wagons ($50\,\text{t}$ each), a believable amount for a large power plant.

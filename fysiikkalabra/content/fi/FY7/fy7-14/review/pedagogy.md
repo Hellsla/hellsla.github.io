@@ -1,23 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 7ed866862b082c0f
+CONTENT-HASH: f72e5039da082070
 
 ## Blocking
-
-(none)
+- none
 
 ## Polish
-
-- inquiry.json:113 (koe-1 `intro`) — luettelee vastauksen 103 nm ennen kysymystä "millä paksuudella heijastus on voimakkain" — anna vain väli ja askel; sama rivin 180 199 nm.
-- inquiry.json:175–220 (ennusteet) — nojaavat sääntöön "suuremman taitekertoimen aine kääntää aallon", joka opetetaan vasta teoriassa — lisää kehotteeseen yksi virke säännöstä.
-- inquiry.json:362 (siirto, "Järkevyys") — näyttökaava `$$…$$` keskellä virkettä — kirjoita inline: $600\,\text{nm} : (2 \cdot 1{,}33) = 226\,\text{nm}$.
-- inquiry.json:429 (tarkistus-2) — "sinivioletin valon alueella" (443 nm) — "sinisen valon alueella".
-- lesson.md:363 — "Heijastuksen estävässä pinnoitteessa" — "Heijastuksenestopinnoitteessa".
+- content/fi/FY7/fy7-14/inquiry.json (koe-2) — the experiment that tests prediction 2, and the conclusion, sit in the closed box 'Lisää tutkittavaa' at 390 px — add "core": true to koe-2 so it stays in view.
+- content/fi/FY7/fy7-14/inquiry.json (ennuste-pinnoite prompt) — 'jonka paksuudella $2nd = \tfrac{1}{2}\lambda$' is awkward — 'jonka paksuus toteuttaa ehdon $2nd = \tfrac{1}{2}\lambda$, kun $\lambda = 550\,\text{nm}$'.
 
 ## Checked
-
-- New option figures (check-1): each shows exactly its option's claim, one geometry, no verdict; legible at 390 and 1280 px; marker is shape and text, not colour alone. The n labels touch the frame edge slightly.
-- Each distractor has one recognisable error with its own feedback.
-- Opening question answered; slot goals covered, nothing beyond.
-- Predictions refutable by koe-1 and koe-2; feedback gated.
-- Text, inquiry, worked example stages and exit ticket read in the packet; no jump a student cannot follow.
-- Hash unchanged at the end.
+- Path follows from the prior chapter: two reflections, path difference, phase flip, soap film, coating; the opening question is answered; slot goals only.
+- Both predictions are arguable before the evidence and the model can refute them; sim values at 0, 20, 103, 207 nm, bare glass, 100 and 199 nm match the feedback.
+- Experiments vary one quantity with the others locked; the colour experiment follows from the sim.
+- Figures sit beside their paragraphs and are legible; option figures carry no verdict.
+- Worked example is staged and symbolic first; transfer mistakes repair distinct misconceptions; exit ticket tests the core idea.
+- Simulation at 390 px: controls and readout understandable, explanations behind closed boxes; the sim.js change only fixes the colour above 680 nm.
+- Workload fits one lesson; secondary items are optional or folded.
+- Language checked: fi. Hash unchanged at start and end.

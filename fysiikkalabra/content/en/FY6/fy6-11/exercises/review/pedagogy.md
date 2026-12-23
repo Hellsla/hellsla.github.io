@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 7530badaaf7900e4
+CONTENT-HASH: d5b0fe46552c94e8
 
 ## Blocking
-None.
 
 ## Polish
-None.
+
 
 ## Checked
-- Delta only capitalises the first word of the three data lines (L2-05, L2-07, L3-04) after the bold label; no numbers, units, symbols or meaning changed.
-- The capital after the colon is consistent with the other solution headings; reading and step-by-step solutions unaffected.
+- L1-09 now introduces dielectric strength before asking for it.

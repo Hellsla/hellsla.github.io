@@ -1,18 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 2ef567fe6edbae93
+CONTENT-HASH: d313c0945fcd76cd
 
 ## Blocking
 
 ## Polish
-- solutions.md (fy4-s3 d, Principle) — "The velocity of an object changes only when a force acts on it (Newton's first law)" — "only when the net force on it is not zero".
-- solutions.md (fy4-s3 c, Reasonableness) — "It is large but typical for a rear-end collision, and … the body can withstand it" has no basis in the task or a source — "it is large; the force is spread over the whole seat back, and the peak force is larger than the average", without the claims of typicality and tolerance.
-- solutions.md (fy4-s2 c, Formula) — the step opens with the combined equation "as in part b"; one clause "$E_{\text{p}0} + W = E_\text{k}$ with $W = -F_\text{res}s$, the same work as in b" would keep the basic-equation order of part b.
+- fy4-s3 d, Principle — a velocity changes "only when a force acts" — "only when the net force is not zero".
+- fy4-s3 e — the computed value is called a lower limit; that holds only for the one assumption named — name it in the same sentence.
+- fy4-s3 b — the kinetic energy "is used in crumpling the bodywork" — say that it becomes internal energy.
+- fy4-s3 c, Reasonableness — "typical" and "the body can withstand it" have no source — leave them out.
 
 ## Checked
-- Hash 2ef567fe6edbae93 at start and end. Captures: none opened (en judged from the text and the packet).
-- Recomputed in one script: line fits pass through $(0; 2.105)$–$(8; 5.221)$ and $(0; 1.899)$–$(8; 3.856)$, so the read points are on the lines; $\mu_\text{A} = 0.0301$, $\mu_\text{B} = 0.0449$; the accepted slope ranges give $0.028$–$0.032$ and $0.043$–$0.046$, inside the tolerances; $a_0 = 0.449$, $\mu_\text{A0} = 0.0241$, accepted $a_0$ range inside its tolerance.
-- s1: the drag constant $k = 0.00432\,\text{s}^{-2}\text{m}^{-1}$ matches $\tfrac12\rho C_\text{d}A/m$ ($0.5\,\text{m}^2$, $72\,\text{kg}$); air resistance overestimates $\mu_\text{A}$ more (faster run), so the conclusion holds; the angle uncertainty $\pm 0.1^\circ$ gives $0.0017$; the FBD fence agrees with the data.
-- s1 Kaava: $\Sigma F = ma$, $F_\mu = \mu N$, $N = mg\cos\alpha$, then $\mu = (g\sin\alpha - a)/(g\cos\alpha)$; symbolic to the end.
-- s2: $v = 17.16\,\text{m/s} = 61.8\,\text{km/h}$; $F_\text{res} = 29.08\,\text{N}$ (4.8 % of the weight, 57 % of $E_\text{p}$ lost); $13.57\,\text{m/s}$; energy principle written with signed $W = -F_\text{res}s$; the cable force does no work (perpendicular); part d's separation of wheel friction and air resistance is right.
-- s3: $v' = 7.86\,\text{m/s}$ from $W = -\mu mgs$; $v_\text{B} = 13.64\,\text{m/s} = 49.1\,\text{km/h}$; kinetic energy lost $42\,\%$ $= m_\text{A}/(m_\text{A} + m_\text{B})$; $F_\text{avg} = 4455\,\text{N} = 6.7\,mg$; friction impulse at most 11 % of $p_\text{B}$, $v_\text{B} \le 15.2\,\text{m/s}$; directions of the assumptions in e right.
-- Tolerances and rounding: every answer inside its tolerance with the data's figures; "Hyväksytään myös" ranges stay inside.
+- The change since the last PASS (9ac250c89bdec6f3): fy4-s3 d, criterion 3, now has $F_\text{avg}$. It matches the symbol in part c, its criteria and the solution of d; the relation $F_\text{avg} = m\,\Delta v : \Delta t$ is right. Putting the old symbol back gives the old hash exactly, so nothing else in the hashed files has changed.
+- No $F_\text{ka}$ is left in the English tasks or solutions.
+- Tasks, solutions, rubrics and answers.py read again from the packet.
+- Own script, fy4-s1: slopes 0.390 and 0.245 m/s², μ = 0.030 and 0.045, a₀ = 0.449 m/s², corrected μ = 0.024, accepted range 0.022–0.026. All agree.
+- Own script, fy4-s2: 17.2 m/s, 29.1 N, 13.6 m/s (also with 29 N). All agree.
+- Own script, fy4-s3: 7.86 m/s, 13.6 m/s = 49 km/h, 158 kJ and 91 kJ, 4455 N = 6.7mg, friction impulse 2605 N·s = 11 %, at most 15 m/s. All agree. The speed would be under 40 km/h only if μ were below 0.50, so "clearly smaller than 0.75" is right.
+- Rubric points add up in every part: 3+3+5+3+5, 3+4+3+4 and 4+4+3+3+2.
+- Scope: FY4 motion, forces, friction, energy and momentum; no later physics. Source notes say that the data are calculated or made up.
+- The figures were not viewed again: the hash shows figures.py is unchanged since the last PASS, when they were viewed.
+- practice.py check: OK. Hash the same at the start and the end.

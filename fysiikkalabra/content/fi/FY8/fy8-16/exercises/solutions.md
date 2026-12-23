@@ -1,5 +1,5 @@
 ## fy8-16-L1-01
-**Annettu:** $\text{H}\beta$-viivan aallonpituus laboratoriossa $\lambda_0 = 486{,}1\,\text{nm}$ ja galaksin spektrissä $\lambda = 492{,}4\,\text{nm}$
+**Annettu:** $\text{H}\beta$-viivan aallonpituus laboratoriossa $\lambda_0 = 486{,}1\,\text{nm}$ ja galaksin spektrissä $\lambda = 511{,}0\,\text{nm}$
 
 **Kysytty:** punasiirtymä $z$, paljas luku ilman yksikköä
 
@@ -9,11 +9,11 @@
 
 **Muunnokset:** Ei tarvita: molemmat aallonpituudet ovat nanometreinä, ja yksikkö supistuu.
 
-**Sijoitus:** $z = \dfrac{492{,}4\,\text{nm} - 486{,}1\,\text{nm}}{486{,}1\,\text{nm}} = \dfrac{6{,}3\,\text{nm}}{486{,}1\,\text{nm}} = 0{,}01296$
+**Sijoitus:** $z = \dfrac{511{,}0\,\text{nm} - 486{,}1\,\text{nm}}{486{,}1\,\text{nm}} = \dfrac{24{,}9\,\text{nm}}{486{,}1\,\text{nm}} = 0{,}05122$
 
-**Vastaus:** $0{,}013$, kaksi merkitsevää numeroa kuten aallonpituuksien erotuksessa $6{,}3\,\text{nm}$.
+**Vastaus:** $0{,}0512$, kolme merkitsevää numeroa kuten aallonpituuksien erotuksessa $24{,}9\,\text{nm}$.
 
-**Järkevyys:** Viiva siirtyi noin $6\,\text{nm}$ eli hieman yli prosentin aallonpituudestaan, joten $z \approx 0{,}01$ on oikeaa suuruusluokkaa. Punasiirtymä on positiivinen, koska viiva siirtyi pidempään aallonpituuteen.
+**Järkevyys:** Viiva siirtyi noin $25\,\text{nm}$ eli noin viisi prosenttia aallonpituudestaan, joten $z \approx 0{,}05$ on oikeaa suuruusluokkaa. Punasiirtymä on positiivinen, koska viiva siirtyi pidempään aallonpituuteen.
 
 ## fy8-16-L1-02
 **Annettu:** punasiirtymä $z = 0{,}0250$, valon nopeus $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
@@ -255,7 +255,7 @@ $$
 **Järkevyys:** $Q > 0$, joten reaktio vapauttaa energiaa, kuten fuusiossa sidosenergiakäyrän huipun vasemmalla puolella pitää. Nukleonia kohti energiaa vapautuu $7{,}27\,\text{MeV} : 12 \approx 0{,}6\,\text{MeV}$, mikä vastaa käyrän nousua helium-4:n $7{,}07\,\text{MeV}$:stä hiili-12:n $7{,}68\,\text{MeV}$:iin.
 
 ## fy8-16-L3-03
-**Annettu:** galaksin viivat $447{,}2\,\text{nm}$, $500{,}9\,\text{nm}$ ja $676{,}2\,\text{nm}$; laboratorion viivat $434{,}0\,\text{nm}$, $486{,}1\,\text{nm}$ ja $656{,}3\,\text{nm}$; $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
+**Annettu:** galaksin viivat $447{,}2\,\text{nm}$, $500{,}9\,\text{nm}$ ja $676{,}2\,\text{nm}$; laboratorion viivat $434{,}0\,\text{nm}$, $486{,}1\,\text{nm}$ ja $656{,}3\,\text{nm}$; $H_0 = 70{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
 
 **Kysytty:** galaksin etäisyys $d$ megaparsekeina
 
@@ -273,9 +273,9 @@ $$
 
 **Muunnokset:** Ei tarvita: nanometrit ja kilometrit sekunnissa supistuvat.
 
-**Sijoitus:** $z = \dfrac{676{,}2\,\text{nm} - 656{,}3\,\text{nm}}{656{,}3\,\text{nm}} = \dfrac{19{,}9\,\text{nm}}{656{,}3\,\text{nm}} = 0{,}030322$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}030322 = 9090{,}5\,\text{km/s}$ ja $d = \dfrac{9090{,}5\,\text{km/s}}{70\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129{,}9\,\text{Mpc}$
+**Sijoitus:** $z = \dfrac{676{,}2\,\text{nm} - 656{,}3\,\text{nm}}{656{,}3\,\text{nm}} = \dfrac{19{,}9\,\text{nm}}{656{,}3\,\text{nm}} = 0{,}030322$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}030322 = 9090{,}5\,\text{km/s}$ ja $d = \dfrac{9090{,}5\,\text{km/s}}{70{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129{,}9\,\text{Mpc}$
 
-**Vastaus:** $1{,}3 \cdot 10^{2}\,\text{Mpc}$, kaksi merkitsevää numeroa kuten Hubblen vakiossa $70\,\tfrac{\text{km/s}}{\text{Mpc}}$.
+**Vastaus:** $1{,}30 \cdot 10^{2}\,\text{Mpc}$, kolme merkitsevää numeroa kuten Hubblen vakiossa $70{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$ ja siirtymässä $19{,}9\,\text{nm}$.
 
 **Järkevyys:** Siirtymät $13{,}2\,\text{nm}$, $14{,}8\,\text{nm}$ ja $19{,}9\,\text{nm}$ eivät ole yhtä suuria, mutta kukin on $3{,}0\,\%$ omasta aallonpituudestaan, kuten punasiirtymässä pitää. Arvio: $$
 \begin{aligned}
@@ -411,7 +411,7 @@ Järkevyys: galaksin B viiva on siirtynyt noin $3\,\%$ ja galaksin A viiva noin 
 
 **Kysytty:** a) nopeuksien suhteelliset muutokset välillä $10$–$30\,\text{kpc}$; b) suhde $\tfrac{v_\text{hav}}{v_\text{näk}}$ etäisyydellä $30\,\text{kpc}$; c) tulkinta massasta ja pimeästä aineesta
 
-**Periaate:** Jos kaikki galaksin aine näkyisi tähtinä, kaasuna ja pölynä, ratanopeuden pitäisi laskea reunoille mentäessä, koska ulommas tuleva massa ei enää kasva mutta etäisyys kasvaa. Tämä on sarake $v_\text{näk}$. Jos havaittu nopeus pysyy suurena, galaksissa on näkyvän aineen lisäksi muuta ainetta, joka vaikuttaa tähtiin painovoimallaan.
+**Periaate:** Jos kaikki galaksin aine näkyisi tähtinä, kaasuna ja pölynä, ratanopeuden pitäisi laskea reunoille mentäessä, koska ulompana radan sisään jäävä massa ei enää kasva mutta etäisyys kasvaa. Tämä on sarake $v_\text{näk}$. Jos havaittu nopeus pysyy suurena, galaksissa on näkyvän aineen lisäksi muuta ainetta, joka vaikuttaa tähtiin painovoimallaan.
 
 **Kaava:** Suhteellinen muutos on $\dfrac{v_{30} - v_{10}}{v_{10}} \cdot 100\,\%$, ja nopeuksien suhde on $q = \dfrac{v_\text{hav}}{v_\text{näk}}$
 

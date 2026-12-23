@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d376d8d0ab4eaeda
+CONTENT-HASH: 1c7a7a687e234da0
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] solutions.md fy3-15-L2-10, Periaate — "pyöristetään lähimpään kymmenpotenssiin" ei vastaa uutta perustelua (kerroin alle $3$) — yhdenmukaista.
+(none)
 
 ## Checked
-- Delta: the changed sentence(s) in the worked solution fy3-15-L2-10. Finnish changed sentences read naturally.
-- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
-- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
+- open-exercises-L2-1280-4, -5, -6 (14-14: table 2022 = 2550, new ratios) and L3-1280-1, -2 (14-20 Periaate).
+- Numbers agree between table and solution; wording and fractions render.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

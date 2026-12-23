@@ -363,12 +363,18 @@
    "answer": 1.0,
    "unit": "m",
    "tolerance": 0.04,
-   "figure": "fy4-7/pallo-ek"
+   "figure": "fy4-7/pallo-ek",
+   "mistakes": [
+    {"value": 1.835, "feedback": "Tämä on korkeus, jossa pallo pysähtyy. Kysytyssä kohdassa pallolla on vielä liike-energiaa."},
+    {"value": 0.8155, "feedback": "Käytit vain yhtä nopeutta. Vertaa energiaa kahdessa kohdassa: alussa ja kysytyssä kohdassa."},
+    {"value": 0.2039, "feedback": "Käytit nopeuksien erotusta. Liike-energia riippuu nopeuden neliöstä, joten vähennä energiat, ei nopeuksia."},
+    {"value": 0.5097, "feedback": "Potentiaalienergiassa on mukana myös massa. Sen saat kuvaajan pisteestä."}
+   ]
   },
   {
    "id": "fy4-8-L2-09",
    "level": 2,
-   "text": "Kuvassa ovat kelkan energiat rinteen yläpäässä ja alapäässä. Kelkka lähtee levosta ja liukuu rinnettä pitkin matkan $6{,}0\\,\\text{m}$. Paino ja tukivoima eivät ole ainoita voimia: kelkkaan vaikuttaa myös vakiovoimainen kitka rinnettä vastaan. Ilmanvastus jätetään huomiotta. Kuinka suuri on kitkavoima?",
+   "text": "Kuvassa ovat kelkan energiat rinteen yläpäässä ja alapäässä. Kelkka lähtee levosta ja liukuu rinnettä pitkin matkan $6{,}0\\,\\text{m}$. Paino ja tukivoima eivät ole ainoita voimia: kelkkaan vaikuttaa myös suuruudeltaan vakio kitka, joka on liikkeen suuntaa vastaan. Ilmanvastus jätetään huomiotta. Kuinka suuri on kitkavoima?",
    "kind": [
     "data",
     "graph"
@@ -376,7 +382,12 @@
    "answer": 2.5,
    "unit": "N",
    "tolerance": 0.05,
-   "figure": "fy4-8/palkit-asteikko"
+   "figure": "fy4-8/palkit-asteikko",
+   "mistakes": [
+    {"value": 6.667, "feedback": "Osa alkuenergiasta on lopussa jäljellä liike-energiana. Kitkan työ vastaa vain sitä energiaa, joka katoaa mekaanisesta energiasta."},
+    {"value": 4.167, "feedback": "Vertaa mekaanista energiaa alussa ja lopussa. Kitkan työ on niiden erotus."},
+    {"value": 15, "feedback": "Tämä on energia, joka kuluu kitkaan. Kysyttiin kitkavoimaa: miten työ, voima ja matka liittyvät toisiinsa?"}
+   ]
   },
   {
    "id": "fy4-8-L2-10",

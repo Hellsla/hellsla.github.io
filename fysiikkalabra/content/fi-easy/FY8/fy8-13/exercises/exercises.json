@@ -14,7 +14,10 @@
       "text": "Keuhkojen absorboitunut annos radonin hajoamistuotteiden alfasäteilystä on $0{,}30\\,\\text{mGy}$. Alfasäteilyn painotuskerroin on $20$. Kuinka suuri on keuhkojen ekvivalenttiannos? Anna vastaus millisieverteinä.",
       "answer": 6.0,
       "unit": "mSv",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.015, "feedback": "Annos on sama. Onko alfasäteily kudokselle vaarallisempaa vai vähemmän vaarallista kuin gammasäteily?"}
+      ]
     },
     {
       "id": "fy8-13-L1-03",
@@ -30,7 +33,10 @@
       "text": "Gammasäteilyn lähteen annosnopeus on $1{,}0\\,\\text{m}$:n etäisyydellä $120\\,\\mu\\text{Sv/h}$. Kuinka suuri annosnopeus on $4{,}0\\,\\text{m}$:n etäisyydellä? Oleta, että lähde on pistemäinen eikä ilma vaimenna säteilyä.",
       "answer": 7.5,
       "unit": "µSv/h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 30, "feedback": "Säteily leviää isommalle pinnalle. Miten pallon pinta riippuu säteestä?"}
+      ]
     },
     {
       "id": "fy8-13-L1-05",
@@ -38,7 +44,10 @@
       "text": "Gammasäteilyn annosnopeus on ilman suojaa $64\\,\\mu\\text{Sv/h}$. Lähteen eteen asetetaan $18\\,\\text{mm}$ lyijyä. Lyijyn puoliintumispaksuus tälle säteilylle on $6{,}0\\,\\text{mm}$. Kuinka suuri annosnopeus on suojan takana?",
       "answer": 8.0,
       "unit": "µSv/h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 21.33, "feedback": "Jokainen kerros puolittaa jäljellä olevan. Älä jaa kerrosten määrällä."}
+      ]
     },
     {
       "id": "fy8-13-L1-06",
@@ -127,7 +136,10 @@
       "text": "Kilpirauhasen radiojoditutkimuksessa käytetään jodi-131:tä, joka lähettää beetasäteilyä. Potilaan kilpirauhanen absorboi beetasäteilystä energiaa $0{,}60\\,\\text{mJ}$. Kilpirauhasen massa on $20\\,\\text{g}$. Beetasäteilyn painotuskerroin on $1$ ja kilpirauhasen kudoksen painotuskerroin $0{,}04$. Muut kudokset eivät saa annosta. Kuinka suuri on potilaan efektiivinen annos? Anna vastaus millisieverteinä.",
       "answer": 1.2,
       "unit": "mSv",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 30, "feedback": "Laskit kilpirauhasen annoksen. Efektiivisessä annoksessa otetaan huomioon myös kudos."}
+      ]
     },
     {
       "id": "fy8-13-L2-02",
@@ -136,7 +148,11 @@
       "text": "Gammasäteilyn lähteen annosnopeus on $1{,}0\\,\\text{m}$:n etäisyydellä $150\\,\\mu\\text{Sv/h}$. Huoltoasentaja työskentelee $2{,}5\\,\\text{m}$:n päässä lähteestä. Kuinka kauan hän voi työskennellä, ennen kuin hänen annoksensa on $100\\,\\mu\\text{Sv}$? Anna vastaus tunteina.",
       "answer": 4.1,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.667, "feedback": "Tarkista, miten annosnopeus riippuu etäisyydestä."},
+        {"value": 0.6667, "feedback": "Asentaja ei ole yhden metrin päässä. Mikä on annosnopeus hänen kohdallaan?"}
+      ]
     },
     {
       "id": "fy8-13-L2-03",
@@ -152,7 +168,10 @@
       "text": "Gammasäteilyn annosnopeus on työpisteessä $96\\,\\mu\\text{Sv/h}$. Se halutaan pienentää lyijysuojalla arvoon $3{,}0\\,\\mu\\text{Sv/h}$. Lyijyn puoliintumispaksuus tälle säteilylle on $6{,}0\\,\\text{mm}$. Kuinka paksu lyijysuoja tarvitaan? Anna vastaus millimetreinä.",
       "answer": 30,
       "unit": "mm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 192, "feedback": "Annosnopeuksien suhde kertoo, kuinka monenteen osaan pitää päästä. Montako puolittumista se on?"}
+      ]
     },
     {
       "id": "fy8-13-L2-05",
@@ -302,7 +321,10 @@
       "text": "Gammasäteilyn lähteen annosnopeus on $1{,}0\\,\\text{m}$:n etäisyydellä ilman suojaa $80\\,\\mu\\text{Sv/h}$.\n\nTyö kestää $30\\,\\text{min}$. Sen voi tehdä kahdella tavalla: A) $2{,}0\\,\\text{m}$:n päässä lähteestä ilman suojaa tai B) $1{,}0\\,\\text{m}$:n päässä $18\\,\\text{mm}$:n lyijysuojan takana. Lyijyn puoliintumispaksuus on $6{,}0\\,\\text{mm}$.\n\nLaske annos tavalla A miinus annos tavalla B. Anna vastaus mikrosieverteinä etumerkin kanssa. Positiivinen erotus tarkoittaa, että tapa B antaa pienemmän annoksen.",
       "answer": 5.0,
       "unit": "µSv",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 10, "feedback": "Kysytään annosta, ei annosnopeutta. Kysytään myös tapojen eroa. Kauanko työ kestää?"}
+      ]
     },
     {
       "id": "fy8-13-L3-02",
@@ -310,7 +332,10 @@
       "text": "Omakotitalon radonpitoisuudeksi mitataan $400\\,\\tfrac{\\text{Bq}}{\\text{m}^3}$. Suomalaisten asuntojen keskimääräinen pitoisuus $94\\,\\tfrac{\\text{Bq}}{\\text{m}^3}$ antaa keskimäärin noin $4{,}0\\,\\text{mSv}$ vuodessa. Muut säteilylähteet antavat yhteensä keskimäärin noin $1{,}9\\,\\text{mSv}$ vuodessa.\n\nArvioi talon asukkaan efektiivinen vuosiannos kaikista lähteistä. Oleta, että radonannos on suoraan verrannollinen pitoisuuteen ja että muut lähteet antavat asukkaalle keskimääräisen annoksen. Anna vastaus millisieverteinä.",
       "answer": 19,
       "unit": "mSv",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 17.02, "feedback": "Tämä on vain radonin annos. Kysytään kaikkien lähteiden annosta."}
+      ]
     },
     {
       "id": "fy8-13-L3-03",
@@ -318,7 +343,10 @@
       "text": "Kaivostyöntekijän keuhkojen absorboitunut annos radonin hajoamistuotteiden alfasäteilystä on vuodessa $0{,}10\\,\\text{mGy}$. Lisäksi hänen koko kehonsa saa kallion gammasäteilystä tasaisesti absorboituneen annoksen $0{,}50\\,\\text{mGy}$. Alfasäteilyn painotuskerroin on $20$, gammasäteilyn $1$ ja keuhkojen kudoksen painotuskerroin $0{,}12$.\n\nKuinka suuri on työntekijän efektiivinen annos näistä kahdesta lähteestä yhteensä? Anna vastaus millisieverteinä.",
       "answer": 0.74,
       "unit": "mSv",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.5, "feedback": "Alfasäteily osuu vain keuhkoihin. Miten se näkyy efektiivisessä annoksessa?"}
+      ]
     },
     {
       "id": "fy8-13-L3-04",

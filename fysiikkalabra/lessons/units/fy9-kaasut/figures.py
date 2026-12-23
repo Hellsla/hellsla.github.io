@@ -103,7 +103,7 @@ from tunnistuskaavio import G, O, L, Q, it, iarr, iline, idots, idim
 def _ka_paine(f):
     iline(f, "M8,52 H56")
     f.rect(18, 40, 28, 12, L, G, 1.5, 1.5)
-    iarr(f, 32, 8, 32, 37); it(f, 41, 19, r"\overline{F}")
+    iarr(f, 32, 8, 32, 39); it(f, 41, 19, r"\overline{F}")
     it(f, 53, 45, r"A")
 
 

@@ -139,7 +139,7 @@
         "comp": "component",
         "U": "voltage",
         "L": "length of wire",
-        "A": "wire area"
+        "A": "cross-sectional area"
       },
       "units": {
         "U": "V",
@@ -198,7 +198,7 @@
         "comp": "component",
         "U": "voltage",
         "L": "length of wire",
-        "A": "wire area"
+        "A": "cross-sectional area"
       },
       "units": {
         "U": "V",
@@ -242,7 +242,7 @@
         "comp": "component",
         "U": "voltage",
         "L": "length of wire",
-        "A": "wire area"
+        "A": "cross-sectional area"
       },
       "units": {
         "U": "V",
@@ -286,7 +286,7 @@
         "comp": "component",
         "U": "voltage",
         "L": "length of wire",
-        "A": "wire area"
+        "A": "cross-sectional area"
       },
       "units": {
         "U": "V",
@@ -476,7 +476,7 @@
       "criteria": [
         "I state that the resistance of a conductor is $R = \\rho l : A$ and grows with length.",
         "I state that a larger cross-sectional area reduces the resistance and cancels the effect of length.",
-        "I give a reason why the resistance of a long conductor must stay small: otherwise a larger part of the voltage stays in the cord and less is left for the appliance.",
+        "I give a reason why the resistance of a long conductor must stay small: otherwise a larger share of the voltage is dropped across the cord and less is left for the appliance.",
         "I mention that the resistivity of copper is small, so it is a good conductor material."
       ],
       "model": "The resistance of a conductor is $R = \\rho l : A$. In a long extension cord there is more conductor, so the resistance of a conductor of the same thickness would be greater: a conductor twice as long, twice the resistance. The resistance of a conductor must stay small so that the voltage is left for the appliance and not for the cord: with the same current, the voltage drop $U = RI$ in the cord is the greater, the greater the resistance of the cord is. When the cross-sectional area is increased in the same proportion as the length, the resistance stays unchanged. Conductors are made of copper, because its resistivity $1.7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$ is one of the smallest among metals.",

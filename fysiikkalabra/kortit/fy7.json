@@ -188,7 +188,7 @@
    "luku": null,
    "aihe": "fy7-valo",
    "kasite": "Linssin polttoväli",
-   "maaritelma": "Etäisyys, jolla optiselta akselilta tuleva säteily kootaan pisteeseen."
+   "maaritelma": "Etäisyys linssistä polttopisteeseen, johon kupera linssi kokoaa optisen akselin suuntaisesti tulevan valon."
   },
   {
    "id": "fy7-magneettinen-voima",

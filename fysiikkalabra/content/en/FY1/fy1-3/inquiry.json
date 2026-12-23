@@ -35,7 +35,7 @@
         },
         {
           "text": "The ball rolls exactly $2.40\\,\\text{s}$ and not a bit more.",
-          "feedback": "A measurement result does not give an exact value. The number of significant figures tells how far you can trust the result, not that the true value is exactly that."
+          "feedback": "A measurement result does not give an exact value. Here the significant figures tell that the stopwatch shows hundredths. They do not tell how close the result is to the true value: the uncertainty of a hand-timed result is much larger than a hundredth."
         },
         {
           "text": "The zero tells that the stopwatch has been set correctly.",
@@ -159,9 +159,9 @@
         "prompt": "What does the table show as $n$ grows?",
         "choices": [
           {
-            "text": "The difference of the mean from the true time becomes smaller, but half of the range stays at about $0.25\\,\\text{s}$.",
+            "text": "The difference of the mean from the true time becomes smaller, but half of the range settles at about $0.25\\,\\text{s}$.",
             "correct": true,
-            "feedback": "Correct. In the row $n = 1$ the mean is a single result and the difference from the true time is $-0.22\\,\\text{s}$, in the row $n = 40$ the difference is less than $0.01\\,\\text{s}$. Half of the range stays at about $0.25\\,\\text{s}$, because the individual measurements still fluctuate. In the row $n = 1$ half of the range is zero, because there is only one result."
+            "feedback": "Correct. In the row $n = 1$ the mean is a single result and the difference from the true time is $-0.22\\,\\text{s}$, in the row $n = 40$ the difference is less than $0.01\\,\\text{s}$. Half of the range settles at about $0.25\\,\\text{s}$, because the individual measurements still fluctuate. In the row $n = 1$ half of the range is zero, because there is only one result."
           },
           {
             "text": "Both the difference of the mean and half of the range become smaller towards zero.",
@@ -284,8 +284,8 @@
         ],
         "mistakes": [
           {
-            "value": 6,
-            "feedback": "This is the ratio of the random errors $\\dfrac{0.30}{0.05}$. The question asked for the ratio of the halves of the range in the table, and it is almost the same but not exactly, because the results have been rounded to hundredths."
+            "value": 0.162,
+            "feedback": "You divided the wrong way round. The question asked how many times larger the half-range is with a random error of $0.30\\,\\text{s}$. So divide that half-range by the one obtained with a random error of $0.05\\,\\text{s}$."
           }
         ],
         "solution": "**Given:** from the table, halves of the range $\\Delta t_1 = 0.085\\,\\text{s}$ (random error $0.05\\,\\text{s}$) and $\\Delta t_2 = 0.525\\,\\text{s}$ (random error $0.30\\,\\text{s}$), model values\n\n**Find:** the ratio $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Principle:** The larger the random error, the more the results scatter and the larger half of the range is. The scatter is directly proportional to the size of the random error, so the ratio should be close to the ratio of the random errors.\n\n**Formula:** $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Conversions:** Both are in seconds and in the ratio the units cancel, so no conversions are needed.\n\n**Substitution:** $k = \\dfrac{0.525\\,\\text{s}}{0.085\\,\\text{s}} = 6.2$\n\n**Answer:** $6.2$ times. Two significant figures are enough: the readings are rounded to hundredths of a second, so the smaller half of the range $0.085\\,\\text{s}$ is uncertain already in its second figure, although the table shows three.\n\n**Reasonableness:** The ratio of the random errors is $\\dfrac{0.30}{0.05} = 6$, and the obtained $6.2$ is close to it. The small difference is due to the readings of the model being rounded to hundredths of a second."
@@ -381,12 +381,12 @@
           "feedback": "The mean damps random error, but the result $4.31\\,\\text{s}$ differs from the others by more than a second, while the others are within $0.2\\,\\text{s}$ of each other. It is probably a gross error, and if it were included, it would move the mean about $0.2\\,\\text{s}$ up."
         },
         {
-          "text": "Check the result $4.31\\,\\text{s}$ and measure again if necessary. The result is left out only if there is a clear reason for it, for example a stopwatch stopped late, and leaving it out is justified and recorded.",
+          "text": "Check the result $4.31\\,\\text{s}$ and reject it only if there is a clear reason for it.",
           "correct": true,
           "feedback": "Correct. The result $4.31\\,\\text{s}$ differs from the others by more than a second, so it is probably a gross error, for example a stopwatch stopped late or a wrongly recorded reading. If the check reveals a gross error, the result is left out, the reason is recorded and a new measurement is made in its place. Merely differing from the others is not yet a reason to remove a result."
         },
         {
-          "text": "Leave out the largest and smallest results, $4.31\\,\\text{s}$ and $3.07\\,\\text{s}$, because the extremes are always wrong.",
+          "text": "Always leave out the largest and smallest results, because they are wrong.",
           "feedback": "The extremes are not automatically wrong: $3.07\\,\\text{s}$ is only $0.05\\,\\text{s}$ smaller than the next result, and it belongs to the ordinary scatter. A result that clearly differs, here $4.31\\,\\text{s}$, is checked, and it is left out only if the cause of the error is found."
         },
         {
@@ -404,12 +404,12 @@
       "prompt": "A student's ruler has a worn zero end, so all readings are about $0.4\\,\\text{cm}$ too large. She measures the length of a glass tube ten times and calculates the mean. She reasons: ten measurements cancel the errors, so the result is certainly correct. Where is the mistake?",
       "choices": [
         {
-          "text": "The mean only damps random error. A worn zero end is a systematic error, which is in every reading and so also in the mean.",
+          "text": "The mean only damps random error. A worn zero end is a systematic error.",
           "correct": true,
           "feedback": "Correct. A systematic error does not vary from one measurement to the next, so the mean does not damp it. It is noticed by comparing with a known length and corrected by subtracting."
         },
         {
-          "text": "There should be a hundred measurements and not ten, and then the error would cancel.",
+          "text": "There should be a hundred measurements and not ten, and then the worn zero end would cancel.",
           "feedback": "Adding repeats does not help, because the error is in the same direction in every reading. In experiment 2 the 40 measurements of the model did not remove the systematic error $0.30\\,\\text{s}$."
         },
         {
@@ -427,26 +427,26 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Apply to a new situation",
-      "prompt": "A kitchen scale shows $0.8\\,\\text{g}$ when empty. A student weighs five similar coins together five times and gets the readings $27.9\\,\\text{g}$, $28.1\\,\\text{g}$, $28.0\\,\\text{g}$, $27.8\\,\\text{g}$ and $28.2\\,\\text{g}$. What is the mass of one coin? Answer in grams.",
-      "answer": 5.44,
+      "prompt": "A kitchen scale shows $1.8\\,\\text{g}$ when empty. A student weighs five similar coins together five times and gets the readings $27.9\\,\\text{g}$, $28.1\\,\\text{g}$, $28.0\\,\\text{g}$, $27.8\\,\\text{g}$ and $28.2\\,\\text{g}$. What is the mass of one coin? Answer in grams.",
+      "answer": 5.24,
       "unit": "g",
       "tolerance": 0.02,
       "hints": [
         "Which kind of error is the zero reading of the scale and which kind is the variation of the readings? Each is handled differently.",
         "First calculate the mean of the readings, then correct the zero by subtracting the zero reading, and finally divide by the number of coins.",
-        "The sum of the readings is $$\\begin{aligned} &27.9 + 28.1 + 28.0 \\\\ &+ 27.8 + 28.2 \\end{aligned}$$ grams. The mean $\\bar{m}$ is the sum divided by five, and the mass of one coin is $\\dfrac{\\bar{m} - 0.8\\,\\text{g}}{5}$."
+        "The sum of the readings is $$\\begin{aligned} &27.9 + 28.1 + 28.0 \\\\ &+ 27.8 + 28.2 \\end{aligned}$$ grams. The mean $\\bar{m}$ is the sum divided by five, and the mass of one coin is $\\dfrac{\\bar{m} - 1.8\\,\\text{g}}{5}$."
       ],
       "mistakes": [
         {
           "value": 5.6,
-          "feedback": "You forgot to correct the zero. The scale shows $0.8\\,\\text{g}$ when empty, and it is in every reading. Subtract it from the mean before dividing."
+          "feedback": "You forgot to correct the zero. The scale shows $1.8\\,\\text{g}$ when empty, and it is in every reading. Subtract it from the mean before dividing."
         },
         {
-          "value": 27.2,
+          "value": 26.2,
           "feedback": "This is the corrected total mass of five coins. The question asked for one coin, so you still need to divide by five."
         },
         {
-          "value": 4.8,
+          "value": 3.8,
           "feedback": "You subtracted the zero reading from one coin. The zero reading is included once in the whole weighing, not for each coin: subtract it from the total mass before dividing by five."
         },
         {
@@ -454,7 +454,7 @@
           "feedback": "This is the mean of the readings. For the mass of a coin you still need the zero correction and division by the number of coins."
         }
       ],
-      "solution": "**Given:** zero reading of the scale $m_0 = 0.8\\,\\text{g}$; readings $27.9\\,\\text{g}$, $28.1\\,\\text{g}$, $28.0\\,\\text{g}$, $27.8\\,\\text{g}$ and $28.2\\,\\text{g}$; number of coins $N = 5$\n\n**Find:** the mass of one coin $m_\\text{coin}$ in the unit $\\text{g}$\n\n**Principle:** The variation of the readings is random error, which the mean damps. The zero reading $0.8\\,\\text{g}$ is a systematic error, which is in every reading and so in the mean, so it has to be subtracted. The total mass of five coins is finally divided by five.\n\n**Formula:** $$\\bar{m} = \\dfrac{m_1 + m_2 + m_3 + m_4 + m_5}{5}$$ and $m_\\text{coin} = \\dfrac{\\bar{m} - m_0}{N}$\n\n**Conversions:** All masses are in grams, so no conversions are needed.\n\n**Substitution:** The sum is $$\\begin{aligned} &27.9\\,\\text{g} + 28.1\\,\\text{g} + 28.0\\,\\text{g} \\\\ &+ 27.8\\,\\text{g} + 28.2\\,\\text{g} \\\\ &= 140.0\\,\\text{g} \\end{aligned}$$, so $\\bar{m} = \\dfrac{140.0\\,\\text{g}}{5} = 28.0\\,\\text{g}$ and $m_\\text{coin} = \\dfrac{28.0\\,\\text{g} - 0.8\\,\\text{g}}{5} = \\dfrac{27.2\\,\\text{g}}{5} = 5.44\\,\\text{g}$\n\n**Answer:** $5.44\\,\\text{g}$, three significant figures: the difference $27.2\\,\\text{g}$ is known to three figures, and division by $5$ is exact.\n\n**Reasonableness:** Estimate: $28\\,\\text{g} : 5 \\approx 5.6\\,\\text{g}$, and the correction reduces the mass by $0.8\\,\\text{g} : 5 = 0.16\\,\\text{g}$, so $5.6\\,\\text{g} - 0.16\\,\\text{g} \\approx 5.44\\,\\text{g}$. The mass of a coin is of the order of a few grams, as with small coins, and the corrected mass is smaller than the reading, because the scale showed too much."
+      "solution": "**Given:** zero reading of the scale $m_0 = 1.8\\,\\text{g}$; readings $27.9\\,\\text{g}$, $28.1\\,\\text{g}$, $28.0\\,\\text{g}$, $27.8\\,\\text{g}$ and $28.2\\,\\text{g}$; number of coins $N = 5$\n\n**Find:** the mass of one coin $m_\\text{coin}$ in the unit $\\text{g}$\n\n**Principle:** The variation of the readings is random error, which the mean damps. The zero reading $1.8\\,\\text{g}$ is a systematic error, which is in every reading and so in the mean, so it has to be subtracted. The total mass of five coins is finally divided by five.\n\n**Formula:** $$\\bar{m} = \\dfrac{m_1 + m_2 + m_3 + m_4 + m_5}{5}$$ and $m_\\text{coin} = \\dfrac{\\bar{m} - m_0}{N}$\n\n**Conversions:** All masses are in grams, so no conversions are needed.\n\n**Substitution:** The sum is $$\\begin{aligned} &27.9\\,\\text{g} + 28.1\\,\\text{g} + 28.0\\,\\text{g} \\\\ &+ 27.8\\,\\text{g} + 28.2\\,\\text{g} \\\\ &= 140.0\\,\\text{g} \\end{aligned}$$, so $\\bar{m} = \\dfrac{140.0\\,\\text{g}}{5} = 28.0\\,\\text{g}$ and $m_\\text{coin} = \\dfrac{28.0\\,\\text{g} - 1.8\\,\\text{g}}{5} = \\dfrac{26.2\\,\\text{g}}{5} = 5.24\\,\\text{g}$\n\n**Answer:** $5.24\\,\\text{g}$, three significant figures: the difference $26.2\\,\\text{g}$ is known to three figures, and division by $5$ is exact.\n\n**Reasonableness:** Estimate: $28\\,\\text{g} : 5 \\approx 5.6\\,\\text{g}$, and the correction reduces the mass by $1.8\\,\\text{g} : 5 = 0.36\\,\\text{g}$, so $5.6\\,\\text{g} - 0.36\\,\\text{g} \\approx 5.24\\,\\text{g}$. The mass of a coin is of the order of a few grams, as with small coins, and the corrected mass is smaller than the reading, because the scale showed too much."
     },
     {
       "id": "tehtavat",
@@ -470,9 +470,9 @@
       "prompt": "The same quantity is measured ten times with an instrument. All readings are very close to each other, but all are clearly larger than the known reference value. What can you conclude?",
       "choices": [
         {
-          "text": "Repeatability is good, but the measurement has a systematic error, so the result is not accurate.",
+          "text": "Repeatability is good, but the measurement has a systematic error.",
           "correct": true,
-          "feedback": "Correct. Readings close to each other mean a small random error. The fact that all are on the same side of the reference value reveals a systematic error."
+          "feedback": "Correct. Readings close to each other mean a small random error. The fact that all are on the same side of the reference value reveals a systematic error. So the result is not accurate."
         },
         {
           "text": "Random error is large, because the results differ from the reference value.",
@@ -483,7 +483,7 @@
           "feedback": "Repeating tells only about repeatability. A reliable measurement must also be accurate, and here all readings are off in the same way."
         },
         {
-          "text": "A systematic error disappears when the mean of the results is calculated.",
+          "text": "A systematic error disappears when the mean of the results is taken.",
           "feedback": "The mean damps random error, because the deviations cancel each other. A systematic error is in the same direction in every result, so it stays in the mean."
         }
       ]
@@ -496,7 +496,7 @@
       "prompt": "A student times the rolling of a ball by hand with a stopwatch that shows hundredths of a second. The stopwatch stops at a reading of $2.47\\,\\text{s}$. What is the most reasonable estimate of the uncertainty of this single time?",
       "choices": [
         {
-          "text": "Of the order of tenths of a second, for example about $0.2\\,\\text{s}$, because the stopwatch is started and stopped by hand.",
+          "text": "About $0.2\\,\\text{s}$, because the stopwatch is started and stopped by hand.",
           "correct": true,
           "feedback": "Correct. The smallest step of the display, $0.01\\,\\text{s}$, is the resolution of the stopwatch, but the total uncertainty of a measurement is also affected by the method of measurement. Reaction time varies in starting and stopping, so the uncertainty of a time taken by hand is of the order of tenths of a second. By repeating the measurement you can estimate the scatter with half of the range."
         },
@@ -509,7 +509,7 @@
           "feedback": "Half of the smallest scale division is a simple estimate of the uncertainty of a reading when a value is read from a scale. However, the total uncertainty of a measurement is also affected by the method of measurement and other sources of error. Here the reading is easy to record, but a stopwatch started and stopped by hand brings, because of reaction time, an uncertainty of tenths of a second."
         },
         {
-          "text": "There is no uncertainty, because a digital display does not require interpreting a scale.",
+          "text": "There is no uncertainty, because a digital display does not need to be interpreted.",
           "feedback": "A digital display removes the interpreting of a scale, but not the uncertainty of the method of measurement. Every measurement result has an uncertainty. In a time taken by hand it is caused above all by reaction time, which varies from one measurement to the next."
         }
       ]
@@ -519,22 +519,22 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "3. Calculation",
-      "prompt": "The rolling time of a ball is measured five times and the results are $2.36\\,\\text{s}$, $2.41\\,\\text{s}$, $2.38\\,\\text{s}$, $2.46\\,\\text{s}$ and $2.39\\,\\text{s}$. The error estimate is half of the range. What percentage of the mean is it?",
+      "prompt": "The rolling time of a ball is measured five times and the results are $4.72\\,\\text{s}$, $4.82\\,\\text{s}$, $4.76\\,\\text{s}$, $4.92\\,\\text{s}$ and $4.78\\,\\text{s}$. The error estimate is half of the range. What percentage of the mean is it?",
       "answer": 2.08,
       "unit": "%",
-      "tolerance": 0.1,
+      "tolerance": 0.02,
       "hints": [
         "First calculate the mean and half of the range.",
         "The relative uncertainty is $\\varepsilon = \\dfrac{\\Delta t}{\\bar{t}} \\cdot 100\\,\\%$.",
-        "The mean is $2.40\\,\\text{s}$ and half of the range is $\\dfrac{2.46\\,\\text{s} - 2.36\\,\\text{s}}{2}$."
+        "The mean is $4.80\\,\\text{s}$ and half of the range is $\\dfrac{4.92\\,\\text{s} - 4.72\\,\\text{s}}{2}$."
       ],
       "mistakes": [
         {
           "value": 4.2,
-          "feedback": "You forgot to halve the range. The whole range $0.10\\,\\text{s}$ divided by the mean gives $4.2\\,\\%$, but the error estimate is half of the range, $0.05\\,\\text{s}$."
+          "feedback": "You forgot to halve the range. The whole range $0.20\\,\\text{s}$ divided by the mean gives $4.2\\,\\%$, but the error estimate is half of the range, $0.10\\,\\text{s}$."
         },
         {
-          "value": 0.05,
+          "value": 0.1,
           "feedback": "This is the error estimate in seconds. The relative uncertainty is obtained by dividing it by the mean and multiplying by a hundred to get percent."
         },
         {
@@ -542,7 +542,7 @@
           "feedback": "The ratio is correct but it is not yet in percent. Multiply it by a hundred."
         }
       ],
-      "solution": "**Given:** $t = 2.36\\,\\text{s}$, $2.41\\,\\text{s}$, $2.38\\,\\text{s}$, $2.46\\,\\text{s}$ and $2.39\\,\\text{s}$; $n = 5$, $t_\\text{min} = 2.36\\,\\text{s}$, $t_\\text{max} = 2.46\\,\\text{s}$\n\n**Find:** the relative uncertainty $\\varepsilon$ as a percentage\n\n**Principle:** The estimate of random error is half of the range, and the relative uncertainty compares it with the result, which is the mean. The ratio has no unit, and you get percent by multiplying by a hundred.\n\n**Formula:** $\\bar{t} = \\dfrac{t_1 + \\dots + t_5}{n}$, $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$ and $\\varepsilon = \\dfrac{\\Delta t}{\\bar{t}} \\cdot 100\\,\\%$\n\n**Conversions:** All times are in seconds, so no conversions are needed. The ratio is multiplied by a hundred to get percent.\n\n**Substitution:** $\\bar{t} = \\dfrac{12.00\\,\\text{s}}{5} = 2.40\\,\\text{s}$, $\\Delta t = \\dfrac{2.46\\,\\text{s} - 2.36\\,\\text{s}}{2} = 0.05\\,\\text{s}$ and $\\varepsilon = \\dfrac{0.05\\,\\text{s}}{2.40\\,\\text{s}} \\cdot 100\\,\\% \\approx 2.08\\,\\%$\n\n**Answer:** $2\\,\\%$, one significant figure like the error estimate $0.05\\,\\text{s}$ (calculator value $2.08\\,\\%$).\n\n**Reasonableness:** Estimate: $0.05\\,\\text{s}$ is about $\\tfrac{1}{50}$ of the time $2.4\\,\\text{s}$, that is, about $2\\,\\%$. For a hand-timed measurement a random error of a few percent is usual."
+      "solution": "**Given:** $t = 4.72\\,\\text{s}$, $4.82\\,\\text{s}$, $4.76\\,\\text{s}$, $4.92\\,\\text{s}$ and $4.78\\,\\text{s}$; $n = 5$, $t_\\text{min} = 4.72\\,\\text{s}$, $t_\\text{max} = 4.92\\,\\text{s}$\n\n**Find:** the relative uncertainty $\\varepsilon$ as a percentage\n\n**Principle:** The estimate of random error is half of the range, and the relative uncertainty compares it with the result, which is the mean. The ratio has no unit, and you get percent by multiplying by a hundred.\n\n**Formula:** $\\bar{t} = \\dfrac{t_1 + \\dots + t_5}{n}$, $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$ and $\\varepsilon = \\dfrac{\\Delta t}{\\bar{t}} \\cdot 100\\,\\%$\n\n**Conversions:** All times are in seconds, so no conversions are needed. The ratio is multiplied by a hundred to get percent.\n\n**Substitution:** $\\bar{t} = \\dfrac{24.00\\,\\text{s}}{5} = 4.80\\,\\text{s}$, $\\Delta t = \\dfrac{4.92\\,\\text{s} - 4.72\\,\\text{s}}{2} = 0.10\\,\\text{s}$ and $\\varepsilon = \\dfrac{0.10\\,\\text{s}}{4.80\\,\\text{s}} \\cdot 100\\,\\% \\approx 2.08\\,\\%$\n\n**Answer:** $2.1\\,\\%$, two significant figures like the error estimate $0.10\\,\\text{s}$ (calculator value $2.08\\,\\%$).\n\n**Reasonableness:** Estimate: $0.10\\,\\text{s}$ is about $\\tfrac{1}{50}$ of the time $4.8\\,\\text{s}$, that is, about $2\\,\\%$. For a hand-timed measurement a random error of a few percent is usual."
     },
     {
       "id": "check-3",

@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 6e2bb22260bd5517
+CONTENT-HASH: 93fef00823f88b99
+
 ## Blocking
-(none)
+
 ## Polish
-- The answer says "vapaina" for hadrons; the surrounding text could remind the student that a free particle is one seen alone (confinement). It is understandable as is.
-## Vanhan sisällön löydökset
-(none)
+
 ## Checked
-batch delta review: reworded pysahdy box on quark combinations. The question now asks which can exist as free particles; the answer calculates the charges and links them to meson, baryon and the non-hadron ud. This fixes the earlier mismatch between charge and detectability.
+- Judged as the change since the last figure review (git diff): one line in figures.py, shared with the Finnish version; lesson, inquiry and exit ticket not in the diff.
+- The person in the hero is now to scale with the detector and still recognisable (viewed in the Finnish build).

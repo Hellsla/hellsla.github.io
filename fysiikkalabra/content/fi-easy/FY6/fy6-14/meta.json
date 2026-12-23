@@ -46,5 +46,11 @@
       "term": "maksimitehopiste",
       "explain": "Aurinkokennon kuvaajan polvi, jossa kennon sähköteho on suurin. Oikosulussa ja tyhjäkäynnissä teho on nolla."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy6-ohmin-laki": "Ohmin lakia noudattavalle vastukselle $U = RI$. Ominaiskäyrä on suora.",
+    "card:fy6-kirchhoffin-jannitelaki": "Sarjassa virta on sama. Lähteen jännite jakautuu osien kesken.",
+    "card:fy6-sahkoteho": "Komponentin teho on $P = UI$.",
+    "card:fy4-hyotysuhde": "Hyötysuhde on hyötyteho jaettuna ottoteholla."
+  }
 }

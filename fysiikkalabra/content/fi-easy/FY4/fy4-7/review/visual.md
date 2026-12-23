@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d6eb36c4a11d687c
+CONTENT-HASH: 07f5c892e75710f9
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim at 390 px, cart near h_max — the label "h_max = 0,204 m" sits close to the cart and arrow head at the top of the run (as before the change) — move it a little right if the layout is next touched.
+(none)
 
 ## Checked
-- Delta (simulation drawing only): opened fy4-7-sim-t50-390.png, fy4-7-sim-t100-390.png, fy4-7-sim-t50-1280.png and the audit picture fy4-7-ennen-jalkeen.png (both ramps, 360/390/1280 px, running states).
-- Wall, floor, ramp shading, cart, wheels, velocity arrow with sharp head, energy bars and panel edge read cleanly; no position, label or text moved; no clipping or overlap beyond the above. Colours kept (velocity blue, E_k orange, E_p green).
-- Webp figures are teacher-approved and were not judged.
+- Changed spots at 390 px: ramp feedback, the frictionless-cart paragraph, the potential-energy glossary explanation and the bow question with 'pallo'.
+- Own captures from the current preview/ build; 1280 px not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

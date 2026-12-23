@@ -140,7 +140,7 @@ $$. The result is about a fifth of the energy of the fusion of deuterium and tri
 
 **Substitution:** $\Delta m = \dfrac{4300 \cdot 10^{6}\,\text{W} \cdot 31\,536\,000\,\text{s}}{(2.998 \cdot 10^{8}\,\tfrac{\text{m}}{\text{s}})^2} = \dfrac{1.3560 \cdot 10^{17}\,\text{J}}{8.9880 \cdot 10^{16}\,\tfrac{\text{m}^2}{\text{s}^2}} = 1.5087\,\text{kg}$
 
-**Answer:** $1.5\,\text{kg}$, two significant figures like the power $4300\,\text{MW}$.
+**Answer:** $1.51\,\text{kg}$, three significant figures, as in the time $365\,\text{d}$.
 
 **Reasonableness:** By estimation $4 \cdot 10^{9}\,\text{W} \cdot 3 \cdot 10^{7}\,\text{s} : 9 \cdot 10^{16}\,\tfrac{\text{m}^2}{\text{s}^2} \approx 1.3\,\text{kg}$. The reactor contains over a hundred tonnes of uranium, so the change in mass is small, but an enormous amount of energy corresponds to it. Unit: $\tfrac{\text{J}}{\text{m}^2/\text{s}^2} = \text{kg}$.
 
@@ -338,7 +338,7 @@ m &= 1.1596 \cdot 10^{25} \\
 
 $$
 
-**Answer:** $4.5\,\text{kg}$, two significant figures like the power $4300\,\text{MW}$.
+**Answer:** $4.53\,\text{kg}$, three significant figures, as in the energy $200\,\text{MeV}$.
 
 **Reasonableness:** According to the chapter, one gram of uranium-235 releases about $82\,\text{GJ}$. In a day the reactor produces $4.3 \cdot 10^{9}\,\text{W} \cdot 86\,400\,\text{s} \approx 3.7 \cdot 10^{14}\,\text{J}$, and $3.7 \cdot 10^{14}\,\text{J} : 8.2 \cdot 10^{10}\,\tfrac{\text{J}}{\text{g}} \approx 4500\,\text{g}$. The result matches.
 
@@ -429,7 +429,7 @@ Temperature does not make the nuclei radioactive or reduce their mass, and at su
 
 **Substitution:** $Q = 200 \cdot 10^{6} \cdot 1\,\text{eV} = 200 \cdot 10^{6} \cdot 1.602 \cdot 10^{-19}\,\text{J} = 3.204 \cdot 10^{-11}\,\text{J}$
 
-**Answer:** $3.20 \cdot 10^{-11}\,\text{J}$, that is, $3.20$ in the unit $10^{-11}\,\text{J}$, three significant figures like the conversion factor.
+**Answer:** $3.20 \cdot 10^{-11}\,\text{J}$, that is, $3.20$ in the unit $10^{-11}\,\text{J}$, three significant figures like the energy $200\,\text{MeV}$.
 
 **Reasonableness:** A gram of uranium-235 contains $2.56 \cdot 10^{21}$ nuclei, so if it underwent fission completely it would release $2.56 \cdot 10^{21} \cdot 3.2 \cdot 10^{-11}\,\text{J} \approx 8.2 \cdot 10^{10}\,\text{J}$. This equals the figure $82\,\text{GJ}$ given in the chapter, so the energy of one fission is of the right order of magnitude.
 
@@ -535,7 +535,7 @@ In the products the nucleons are bound more loosely, so the binding energy decre
 
 Carbon-12 is a light nucleus to the left of the peak of the binding energy graph, so its splitting moves nucleons down the graph. The reverse reaction, the fusion of three helium-4 nuclei, releases the same energy.
 
-The reason that the binding energy is released when the nucleus splits is incorrect: binding energy is needed to break the nucleus up. The reason that a splitting always requires energy is incorrect, because the fission of uranium-235 releases energy.
+The argument that the binding energy is released when the nucleus splits is incorrect: binding energy is needed to break the nucleus up into separate nucleons. The argument that a splitting always requires energy is incorrect, because the fission of uranium-235 releases energy.
 
 The number of nucleons is $12$ on both sides, but that does not explain the energy, because the energy comes from the change in binding energy.
 
@@ -624,7 +624,7 @@ In part c) about $1.5$ million tonnes of coal would be needed: in nuclear reacti
 
 **Answer:** $160\,\text{MeV}$. The readings are at the grid precision, so the result is an estimate with an uncertainty of about $\pm 20\,\text{MeV}$, and two significant figures are enough.
 
-**Reasonableness:** If no neutrons were released when uranium-235 splits, the binding energy per nucleon would increase by about $0.9\,\text{MeV}$, so $0.9\,\text{MeV} \cdot 236 \approx 210\,\text{MeV}$, which is close to $200\,\text{MeV}$. In the split of a lighter nucleus the increase is smaller and the energy a little less. The energy is positive and of the order of millions of electronvolts, as in nuclear reactions.
+**Reasonableness:** If no neutrons were released when uranium-235 splits, the binding energy per nucleon would increase by about $0.9\,\text{MeV}$, so $0.9\,\text{MeV} \cdot 236 \approx 210\,\text{MeV}$, which is close to $200\,\text{MeV}$. In the split of a lighter nucleus the increase is smaller and the energy a little less. The energy is positive and of the order of hundreds of millions of electronvolts, as in nuclear reactions.
 
 ## fy8-11-L3-06
 **Given:** graph of the activity as a function of time, initial activity $A_0 = 720\,\text{kBq}$, target $A = 0.1\,\%\,A_0$

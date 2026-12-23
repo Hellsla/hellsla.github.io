@@ -400,7 +400,7 @@
           "text": "",
           "figure": "fy6-1/valinta-a",
           "correct": true,
-          "feedback": "Correct. The battery, two lamp symbols and the switch are in the same closed loop. When the switch is opened, the loop is broken and both bulbs go out."
+          "feedback": "Correct. The battery, two lamp symbols and the switch are in the same loop. When the switch is opened, the loop is broken and both bulbs go out."
         },
         {
           "text": "",

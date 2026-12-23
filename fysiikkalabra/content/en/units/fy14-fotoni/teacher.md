@@ -12,7 +12,7 @@ The page opens with *Your visit in three steps*: a map of before, at the laborat
 - **10–20 min, Predict.** Predictions 1–3 individually, each committed with a short reason. Prediction 4 (hot filament) only for the groups that will do that station. The feedback stays closed until the closed box *Lesson 2: after visit* (in *Theory summary*) is opened after the visit.
 - **20–40 min, Investigate: the physics of each station.** Fotoni requires the double-slit video (7:25) before the visit and recommends the photoelectric video (5:30); both are linked on the material bank page. Show the double-slit video here if a group will do that station, and give the photoelectric video as homework (or show it here instead). Then each group reads the station it will do and reports it to the class in one minute; the matching task on what each station measures.
 - **40–60 min, Planning and safety.** Read *Planning a measurement*; the safety match; pairs write the plan for the photoelectric station with the word bank.
-- **60–75 min, the worksheet.** Hand out the printed worksheet. Each group reads the tables for its stations and writes its research questions; decide who records and who reads the meters.
+- **60–75 min, the worksheet.** Hand out the printed worksheet. Each group reads the tables and the research question for its stations; decide who records and who reads the meters.
 
 ## At Fotoni
 

@@ -1,9 +1,10 @@
 {
-  "intro": "Three problems bring together the motion, forces, energy and momentum of the module. In each one, you decide which laws and models fit the situation and justify your choice.",
+  "intro": "Three problems bring together the motion, forces, energy and momentum of the module. In each one, you decide which laws and models fit the situation and justify your choice. Use $g = 9.81\\,\\text{m/s}^2$ for the acceleration of free fall.",
   "tasks": [
     {
       "id": "fy4-s1",
       "title": "Comparing ski waxes",
+      "rasti": true,
       "source": "simulated",
       "source_note": "The data are calculated from models and are not the result of a real measurement. In the first table the acceleration is constant; in the second the acceleration decreases as the speed grows because of air resistance. A little random variation is added to both, as in a measurement.",
       "text": "A coach at a ski club compares two glide waxes, A and B. The same skier, whose mass with equipment is $72\\,\\text{kg}$, skis down the same even slope with each wax. The slope has an angle of inclination of $4.0^\\circ$. The skier stands upright and does not push with poles. A camera at the side of the slope films the runs, and the skier's speed is determined from the video every second. The timing starts when the skier passes the start mark.\n\n| $t\\ (\\text{s})$ | $v_\\text{A}\\ (\\text{m/s})$ | $v_\\text{B}\\ (\\text{m/s})$ |\n|---|---|---|\n| $0$ | $2.10$ | $1.90$ |\n| $1$ | $2.52$ | $2.12$ |\n| $2$ | $2.86$ | $2.42$ |\n| $3$ | $3.31$ | $2.62$ |\n| $4$ | $3.63$ | $2.90$ |\n| $5$ | $4.06$ | $3.09$ |\n| $6$ | $4.40$ | $3.40$ |\n| $7$ | $4.86$ | $3.59$ |\n| $8$ | $5.23$ | $3.86$ |\n\nTo estimate the effect of air resistance, the skier made six more runs with wax A down the same slope, starting from different points, so that the skier passed a measuring section in the middle of the slope at different speeds. For each run the speed $v$ in the measuring section and the acceleration $a$ were determined over so short a distance that the speed changed only a little.\n\n| $v\\ (\\text{m/s})$ | $a\\ (\\text{m/s}^2)$ |\n|---|---|\n| $2.0$ | $0.43$ |\n| $3.0$ | $0.41$ |\n| $4.5$ | $0.36$ |\n| $6.0$ | $0.30$ |\n| $7.5$ | $0.20$ |\n| $9.0$ | $0.10$ |",
@@ -74,7 +75,8 @@
           ],
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "I read the slope or other quantity from two marked points far apart on the line, or fitted the line with a calculator or spreadsheet and wrote down the slope.",
+              "tag": "graph",
               "points": 1,
               "detail": "The accelerations as the slopes of the lines: $a_\\text{A} \\approx 0.39\\,\\text{m/s}^2$ and $a_\\text{B} \\approx 0.245\\,\\text{m/s}^2$."
             },
@@ -94,7 +96,8 @@
               "detail": "The coefficients for both waxes are calculated in the same way."
             },
             {
-              "key": "units_precision",
+              "text": "I gave the friction coefficients without a unit and rounded them to the precision of the data.",
+              "tag": "math",
               "points": 1,
               "detail": "$\\mu_\\text{A} \\approx 0.030$ and $\\mu_\\text{B} \\approx 0.045$, without a unit."
             }
@@ -112,7 +115,8 @@
               "detail": "For example, an uncertainty of $\\pm 0.02\\,\\text{m/s}^2$ in reading the slope changes the coefficient of friction by only about $\\pm 0.002$, which is much less than the difference between the waxes, $0.015$."
             },
             {
-              "key": "error_sources",
+              "text": "I named air resistance as a source of error and wrote that it makes the calculated friction coefficient too large.",
+              "tag": "experiment",
               "points": 1,
               "detail": "Air resistance reduces the acceleration, so the calculated coefficient of friction is larger than the true one; in the faster run A the effect is larger."
             },
@@ -157,12 +161,14 @@
               "detail": "A curved line that levels off at low speeds is fitted to the points; a straight line does not fit them."
             },
             {
-              "key": "graph_read",
+              "text": "I extended the curve to $v = 0$ and read the acceleration $a_0$ from the vertical axis.",
+              "tag": "graph",
               "points": 1,
               "detail": "The curve is extended to the speed $v = 0$, and the point where it meets the vertical axis is read: $a_0 \\approx 0.45\\,\\text{m/s}^2$."
             },
             {
-              "key": "error_sources",
+              "text": "Using $a_0$ I calculated that $\\mu_\\text{A}$ is $0.022\\text{–}0.026$ and wrote that air resistance made the part c value too large and repeating the runs does not remove this error.",
+              "tag": "experiment",
               "points": 1,
               "detail": "$\\mu_\\text{A} \\approx 0.024$. Air resistance is a systematic error: it made the value of part c larger by about $0.006$, which is more than the reading uncertainty $0.002$ but less than the difference between the waxes $0.015$, and repeating the runs does not remove it."
             }
@@ -180,6 +186,7 @@
     {
       "id": "fy4-s2",
       "title": "Zip line",
+      "rasti": true,
       "source": "example",
       "source_note": "The zip line and the measurement result are made-up examples.",
       "text": "On the zip line of an activity centre, the rider hangs in a harness under a trolley with wheels and glides along a steel cable over a hillside. The starting platform is $15.0\\,\\text{m}$ higher than the beginning of the brake, and the cable from the starting platform to the beginning of the brake is $180\\,\\text{m}$ long. The rider starts from rest. From the beginning of the brake onwards the cable is almost horizontal, and a spring brake stops the rider there.\n\nThe instructor tells the riders: \"You arrive at the brake at over $60\\,\\text{km/h}$.\" With a radar meter, the speed of a $62\\,\\text{kg}$ rider at the beginning of the brake was measured as $11.2\\,\\text{m/s}$.",
@@ -196,7 +203,7 @@
           },
           "criteria": [
             {
-              "text": "Chooses conservation of mechanical energy and justifies it: when friction and air resistance are left out, only the weight does work, because the force of the cable is perpendicular to the motion.",
+              "text": "I used conservation of mechanical energy and wrote that without friction and air resistance only gravity does work, because the cable's force is perpendicular to the motion.",
               "tag": "transfer",
               "points": 1
             },
@@ -224,7 +231,7 @@
           },
           "criteria": [
             {
-              "text": "Explains the difference: friction and air resistance do negative work, so the mechanical energy decreases, and therefore uses the work–energy principle.",
+              "text": "I wrote that friction and air resistance do negative work, so mechanical energy decreases, and therefore used the work–energy principle.",
               "tag": "transfer",
               "points": 1
             },
@@ -280,17 +287,18 @@
           "text": "Another instructor claims: \"A heavy rider does not arrive any faster, because friction also grows with the mass.\" Evaluate the model of each instructor. According to whose estimate should the brake be designed?",
           "criteria": [
             {
-              "text": "Shows that if the whole resisting force were proportional to the mass, the mass would cancel from the energy equation and the speed would be the same $11.2\\,\\text{m/s}$ as for the light rider.",
+              "text": "I showed that if the whole resisting force were proportional to mass, mass would cancel and the speed would equal the light rider's $11.2\\,\\text{m/s}$.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Separates the resisting forces: the friction of the trolley wheels grows with the normal force and thus with the mass, but air resistance depends on the speed and the size of the rider, not on the mass.",
+              "text": "I separated the resisting forces: wheel friction grows with mass, but air resistance depends on speed and the rider's size, not on mass.",
               "tag": "concept",
               "points": 1
             },
             {
-              "key": "assumptions",
+              "text": "I wrote that the real speed lies between the two estimates, and why each estimate differs from it.",
+              "tag": "transfer",
               "points": 1,
               "detail": "The true speed is between the estimates: the estimate of part c is too large, because friction grows with the mass, and the other instructor's estimate is too small, because air resistance does not grow with the mass."
             },
@@ -312,6 +320,7 @@
     {
       "id": "fy4-s3",
       "title": "Rear-end collision at traffic lights",
+      "rasti": true,
       "source": "example",
       "source_note": "The accident and the figures in the report are made-up examples.",
       "text": "Car A is standing at a red light, and its driver is pressing the brake. Car B coming from behind runs into the back of it. The cars lock together and slide together straight ahead until they stop. The wheels of both cars are locked for the whole slide.\n\nFrom the police report:\n\n- the mass of car A with its driver is $1250\\,\\text{kg}$ and the mass of car B with its driver is $1700\\,\\text{kg}$\n- the cars' common sliding distance from the point of collision to the stop is $4.2\\,\\text{m}$ on horizontal, dry asphalt\n- the coefficient of friction between the locked tyres and the road is $0.75$\n- the speed limit is $40\\,\\text{km/h}$; the driver of car B says they were driving at less than $40\\,\\text{km/h}$.",
@@ -328,7 +337,7 @@
           },
           "criteria": [
             {
-              "text": "Justifies the model: while sliding, the cars are slowed only by friction $\\mu (m_\\text{A} + m_\\text{B}) g$, because on a horizontal road the normal force is equal to the weight.",
+              "text": "I wrote that during the slide only friction $\\mu (m_\\text{A} + m_\\text{B}) g$ slows the cars, because on a level road the normal force equals the weight.",
               "tag": "transfer",
               "points": 1
             },
@@ -361,7 +370,7 @@
           },
           "criteria": [
             {
-              "text": "Justifies why momentum is almost conserved: the collision is short and the forces between the cars are much larger than friction, so the impulse of friction during the collision is small.",
+              "text": "I wrote that the collision is short and the forces between the cars are much larger than friction, so the impulse of friction is small and momentum is nearly conserved.",
               "tag": "transfer",
               "points": 1
             },
@@ -417,17 +426,17 @@
           "text": "Explain why a head restraint adjusted close to the back of the head reduces neck injuries in a rear-end collision, and why a slightly flexible seat back is better than a completely rigid one.",
           "criteria": [
             {
-              "text": "Explains with inertia: the seat back pushes the torso forward, but the head tends to keep its old velocity until the neck pulls it along, so the neck bends backwards.",
+              "text": "I wrote that the seat back pushes the torso forward, but inertia keeps the head at its old speed, so the neck bends backwards until it pulls the head along.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Explains that a head restraint close by gives the head the same change in velocity at the same time as the torso, so the neck does not have to transmit a large force.",
+              "text": "I wrote that a close head restraint gives the head the same change in speed at the same time as the torso, so the neck need not transmit a large force.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Justifies with impulse: the change in velocity is the same, but a flexible seat back lengthens the time $\\Delta t$, so the average force $F_\\text{avg} = m\\,\\Delta v : \\Delta t$ becomes smaller.",
+              "text": "I wrote that the change in speed is the same but a flexible seat back lengthens the time $\\Delta t$, so the average force $F_\\text{avg} = m\\,\\Delta v : \\Delta t$ decreases.",
               "tag": "communication",
               "points": 1
             }

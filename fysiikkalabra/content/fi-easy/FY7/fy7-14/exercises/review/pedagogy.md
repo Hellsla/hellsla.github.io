@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e9e91151040f3915
+CONTENT-HASH: 1c50025f40d9d43f
 
 ## Blocking
 - none
@@ -8,7 +8,8 @@ CONTENT-HASH: e9e91151040f3915
 - none
 
 ## Checked
-- Changed value in fy7-14-L3-04 c, recomputed with two-beam amplitudes: maximum ((0,190+0,05):(1+0,190·0,05))² = 5,67 %, so 5,7 % is correct (5,8 % was not).
-- Minimum 2,0 % equals bare water's reflectance; "lähes kolminkertaisesti" (5,7 : 2,0 ≈ 2,8) still holds.
-- The explanation around the number is unchanged and still follows step by step; fi-easy and Finnish solutions give the same value.
-- L1-06 picture options (teacher-approved drawings): each matches its option text, the correct one is not singled out by styling, legible at 360 px (stage capture part 2).
+- Delta: mistake values recomputed (n omitted, single pass, wrong number of phase flips, thinnest vs second, dark vs bright fringe, wedge factor 2); messages fit.
+- Phase-flip messages ask the student to examine each surface, repairing the misconception without the answer.
+- L1-08 answer line now 1,50 with three figures, matching the thickness.
+- No message discloses the answer.
+- Language checked: fi-easy.

@@ -68,7 +68,7 @@ def sidosenergia_read():
     f = Fig("fy811-bpnr", 380, "Kuvaaja mittakaavassa: ytimen sidosenergia nukleonia kohti megaelektronivoltteina "
             "massaluvun funktiona, massaluku 20:stä 240:een, pystyakseli 7,0:sta 9,0:aan. Ruudukon väli on vaakasuunnassa "
             "10 ja pystysuunnassa 0,1 megaelektronivolttia. Käyrä on korkeimmillaan noin massaluvun 60 kohdalla ja laskee "
-            "loivasti raskaita ytimiä kohti. Pystyakselissa on katkosmerkki, koska akseli ei ala nollasta.")
+            "loivasti raskaita ytimiä kohti. Pystyakselissa on katkosmerkki, koska akseli ei ala nollasta. Käyrältä luettuna E_B/A on massaluvulla 60 noin 8,8, 100: 8,7, 150: 8,3, 200: 7,9 ja 240: 7,6 megaelektronivolttia.")
     ax = Axes(f, (96, 318), (500, 72), x=(20, 240), y=(7.0, 9.0), xticks=list(range(30, 241, 10)),
               yticks=[7.0 + 0.1 * k for k in range(1, 21)], xlabel="A", ylabel=r"E_\text{B}/A\ (\text{MeV})",
               xfmt=lambda v: fi(v) if v % 40 == 0 else "", yfmt=lambda v: fi(round(v, 1)) if abs(v * 2 - round(v * 2)) < 1e-9 else "",
@@ -90,10 +90,10 @@ def fissio():
     nucleus(f, 140, 150, 20, 28, r=5.4, seed=3)
     f.tex(140, 236, r"{}^{235}\text{U}", "middle")
     f.line(212, 40, 212, 280, RULE, 2, "6 6")
-    nucleus(f, 300, 150, 20, 28, r=5.4, seed=5, sx=1.45)
+    nucleus(f, 300, 150, 20, 29, r=5.4, seed=5, sx=1.45)
     f.tex(300, 236, r"{}^{236}\text{U}", "middle")
     f.line(388, 40, 388, 280, RULE, 2, "6 6")
-    nucleus(f, 470, 92, 11, 15, r=5.4, seed=7)
+    nucleus(f, 470, 92, 12, 15, r=5.4, seed=7)
     nucleus(f, 470, 214, 8, 11, r=5.4, seed=9)
     f.tex(520, 92, r"{}^{141}\text{Ba}", "start"); f.tex(512, 214, r"{}^{92}\text{Kr}", "start")
     f.block_arrow(470, 54, 470, 22, HEAT_LIGHT, 10, 22, 16); f.block_arrow(470, 252, 470, 290, HEAT_LIGHT, 10, 22, 16)
@@ -156,9 +156,11 @@ def reaktori():
     # condenser and sea water
     f.path("M395,226 L395,280", stroke=MUTED, w=6)
     f.rect(350, 280, 90, 50, COLD_LIGHT, INK, 3, 8)
-    f.arrow(440, 300, 560, 300, COLD, 5, 16)
-    f.tex(452, 336, r"\text{merivesi}", "start", COLD)
-    f.path("M350,305 L300,305 L300,262", stroke=COLD, w=5)
+    f.arrow(560, 292, 442, 292, COLD, 5, 16)          # sea water in
+    f.arrow(440, 318, 560, 318, COLD, 5, 16)          # sea water out
+    f.tex(452, 350, r"\text{merivesi}", "start", COLD)
+    f.path("M350,305 L326,305 L326,245 L312,245", stroke=MUTED, w=6)   # feed water back, the secondary circuit
+    f.arrow(316, 245, 301, 245, MUTED, 6, 14)
     return f.svg()
 
 
@@ -177,7 +179,7 @@ def massat():
         f.line(x, y, x - 60, y + 90, INK, 2); f.line(x, y, x + 60, y + 90, INK, 2)
         f.path(f"M{x - 80},{y + 90} Q{x},{y + 130} {x + 80},{y + 90} Z", ALUMINIUM, INK, 2.5)
     nucleus(f, 92, yl + 66, 9, 13, r=4.6, seed=3); neutron(f, 150, yl + 78, 8)
-    nucleus(f, 452, yr + 70, 6, 8, r=4.6, seed=7); nucleus(f, 498, yr + 74, 4, 6, r=4.6, seed=9)
+    nucleus(f, 452, yr + 70, 5, 6, r=4.6, seed=7); nucleus(f, 498, yr + 74, 4, 5, r=4.6, seed=9)
     for k in range(3): neutron(f, 528 + (k % 2) * 16, yr + 58 + k * 12, 6)
     f.tex(110, yl + 152, rf"{fi(m0, 4)}\,\text{{u}}", "middle")
     f.tex(490, yr + 152, rf"{fi(m1, 4)}\,\text{{u}}", "middle")
@@ -196,6 +198,7 @@ def fuusio():
     nucleus(f, 230, 150, 1, 2, r=12, seed=4); f.tex(230, 216, r"{}^{3}\text{H}", "middle")
     f.arrow(104, 150, 150, 150, COLD, 3, 13); f.arrow(196, 150, 160, 150, COLD, 3, 13)
     f.tex(150, 86, r"\text{hylkivät}", "middle", MUTED)
+    f.tex(127, 126, r"\overline{v}", "middle", COLD); f.tex(178, 126, r"\overline{v}", "middle", COLD)
     f.line(300, 40, 300, 270, RULE, 2, "6 6")
     nucleus(f, 400, 150, 2, 2, r=12, seed=6); f.tex(400, 216, r"{}^{4}\text{He}", "middle")
     neutron(f, 540, 112, 12); f.tex(540, 78, "n", "middle")

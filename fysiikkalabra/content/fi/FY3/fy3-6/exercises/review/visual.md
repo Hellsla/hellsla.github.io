@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4ad3f525c5c3781f
-SCOPE: delta added-exercise from 093bce03ecb85ed2 base 7c23a78e2fbb
+CONTENT-HASH: 7bf48afa2751bab4
 
 ## Blocking
 
 ## Polish
-- [Minor] fy3-6-L1-10 — the litre is set as \textsf{l}, which at 17 px reads close to a capital I ("150 l", "1 l"); keep if it is the project convention, otherwise \text{l} or "litraa" in words once.
-- [Minor] fy3-6-L1-10 Tarkempi lasku — the unit fraction \tfrac{kJ}{kg·K} is set differently from the kJ/(kg·K) of the Oletukset and Arvio lines; use one form.
+- [Minor] exercises.json, tasks with added constants (e.g. L3-03) — the constant follows the question ("… Anna vastaus megajouleina. Veden ominaislämpökapasiteetti on …") — move it into the situation paragraph, before the question.
+- [Minor] solutions.md L2-08 "Rivi 4" — "levy luovuttaa energiaa, joten levy luovuttaa ympäristöön" repeats itself — "… tarkoittaa, että levy luovuttaa ympäristöön $243\,\text{kJ}$."
 
 ## Checked
-- Delta, added exercise only: fy3-6-open-exercises-1280-9 (task 7-10 with feedback, Vastaus/Ratkaisu, whole solution) and -8 (end of the previous task, to see the set continue).
-- Judged typography (aligned chains, order principle > symbols > substitution > result), Finnish, no figure involved, the set reading as one; layout checks by the packet.
+- Delta review (L2-08 teacher-approved text, L3-05 c) wording, added constants); captures current for this hash.
+- Opened: fy3-6-open-exercises-L2-1280-9, -10; L3-1280-4, -8, -9.
+- New sentences render, choices and feedback inside their card, nothing clipped. 390 px of opened solutions relies on the packet's layout checks.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

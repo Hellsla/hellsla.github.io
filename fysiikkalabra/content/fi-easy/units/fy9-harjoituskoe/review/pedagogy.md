@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6dd5cfbeeca7fc22
+CONTENT-HASH: f2bf72168a1b8451
 
-Delta review of the changed text under B 312; the rest not re-judged.
+Delta review of the merge of two FY9 change sets (23.12.2026); only their combination is judged, the rest is not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- Uusi lause on taulukon jälkeen; se voisi olla heti taulukon edessä, jolloin "kahdeksasta" ei ehdi hämmentää.
+None.
 
 ## Checked
-- Luvut täsmäävät fi:n kanssa: 25+60+4·35+2·55+25 = 360 min kuvassa (25, 60, 140, 35, 110, 55, 25), aria-labelissa, figures.json:ssa ja teacher.md:ssä; Osan I kohtaa kohti kuusi minuuttia.
-- grep: "15 min" ja "160 min" eivät esiinny unit.md:ssä eivätkä figures.json:ssa.
-- Uusi Rakenne-lause (oikeassa kokeessa seitsemän tehtävää, tässä kahdeksan) on lyhyt ja selkeä, sama merkitys kuin fi:ssä.
-- teacher.md:n 75 min:n jako: 25 + 48 = 73 min ja 55 + 12 = 67 min; toimii opettajalle.
-- Easy-suomi: lyhyet lauseet, aria-label suomeksi ja täydellinen.
+- s9: the added request to extend the model to 6,0 km matches the graph, solution and rubric; the gradient reasonableness sentence fits the 17,1 result.
+- s10 c: task, solution and rubric all ask for grams of the spring's own mass (about 21 g).
+- Both change sets present (every added line survives); figures match figures.py.

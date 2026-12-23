@@ -1,24 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1a032e8a070e9e7d
+CONTENT-HASH: c25c95fcdd72dadb
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- lesson.md, Esimerkki stage "Tulos" — merkitsevien numeroiden perustelu (kolme lausetta kertoimesta, asteista ja pituudesta) on raskas Selkeä suomi -oppilaalle ja katkaisee tuloksen. Jätä tulokseen lause "kaksi merkitsevää numeroa, koska $\alpha$ ja $\Delta T$ on annettu kahdella" ja poista loppu.
-- lesson.md, "Eri aineiden lämpölaajeneminen" / "Kaava" — Selkeä suomi: sanat "verrannollinen", "suhteellinen muutos" ja "kaksoismetalliliuska" selitetään vasta esimerkissä tai ei lainkaan. Selitä ne ensimmäisellä kerralla yhdellä lyhyellä sivulauseella (esim. "verrannollinen eli kaksinkertainen syy antaa kaksinkertaisen muutoksen").
-- inquiry.json pred-3 — ennuste paljastuu teorian jälkeen, ei kokeen: simulaatio piirtää värähtelyn symmetrisenä, joten koe ei voi kumota esim. Cemin selitystä. Rehellinen (palaute ja "Mallin oletukset" sanovat sen), mutta Koe 1:n intro voisi kehottaa vertaamaan teorian epäsymmetriakuvaa simulaation symmetriseen hilaan.
-- lesson.md, `scene`-kuva (kiskot) on Tiivistelmän jälkeen eikä selitä sitä; siirrä Ydinajatuksen tai Eri aineiden kohtaan tai poista.
-- Koe 1: aine on lukittu teräkseen, joten oppilas ei itse näe eri aineiden eroa; kuvaajan ohuet suorat näyttävät sen, mutta mikään tehtävä ei käytä niitä. Yksi lisäkysymys optionaaliseen kokeeseen riittäisi.
+- `content/fi-easy/FY3/fy3-8/inquiry.json:316` — the subtraction that gave 20 K left the option and the feedback does not show it — add "Lämpötila muuttuu $\Delta T = (30 - 10)\,\text{K} = 20\,\text{K}$." before the calculation.
+- `content/fi-easy/FY3/fy3-8/inquiry.json:316` — "Oikein. … Oikein $$…" repeats the word — write "Oikea lasku on".
 
 ## Checked
-- Polku: Pohdinta (silta) → kertaus (ΔT kelvineinä) → ennusteet → koe → teoria → esimerkki; avauskysymykseen vastataan vasta sitoutumisen jälkeen.
-- Ennuste 1 ja koe 1: lukittu aine ja l₀, vain T muuttuu, min 2; väärän vaihtoehdon palaute korjaa virheen (T:n lukema vs. ΔT).
-- Johtopäätös-explain: kriteerit havaittavissa, erottaa mallin arvot mittauksesta.
-- Olomuodot-taulukko: arvot tarkistettu (0,36 / 2,1 / 11 / 34 cm³), distraktorit koskevat oikeita virhekäsityksiä.
-- Etsi virhe ja siirtotehtävä (nestelämpömittari): vihjeet etenevät, mistakes-palaute osuu, ratkaisu seitsemänvaiheinen.
-- Tarkista: käsite (veden poikkeus), kuvavaihtoehdot (reikä) ja laskuteht. taulukosta; explain-kriteerit vastaavat kysymystä.
-- Esimerkki porrastettu seitsemään vaiheeseen, symbolinen ratkaisu ennen sijoitusta, järkevyystarkistus.
-- Sim 390 ja 1280 px: lukemat ja kuvaaja selkeät, käyttöohje ja oletukset suljettujen laatikoiden takana, koe vierekkäin simin kanssa.
-- Työmäärä sopii yhteen tuntiin (toinen koe, virhe, siirto, 3. tarkistus valinnaisia).
-- Lähtölippu testaa ydinideaa (Δl = αl₀ΔT) ja eroaa esimerkistä.
+- Diff: two speakers swapped names (Aino now correct, Bea the growing-particles claim); no other text refers to the names.
+- Etsi virhe: the correct option no longer carries ΔT and the result, so it does not stand out; the calculation and reasonableness check come in the feedback after commitment.
+- The removed "no error" option: the prompt asks where the error is; three options remain, each wrong one with repairing feedback.
+- The task is optional; the core path and workload are unchanged.
+- Delta only; captures and simulation not reopened.

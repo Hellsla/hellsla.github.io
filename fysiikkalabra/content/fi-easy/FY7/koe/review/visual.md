@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 18840f3bc3f94960
+CONTENT-HASH: 35372f1dff82afd6
 
 ## Blocking
 
 ## Polish
-- [Minor] fy7-k2 graph — the white boxes of the two point labels hide stretches of the fit line and sit beside neighbouring points (same shared drawing as the Finnish) — move them clear of the line.
-- [Minor] k7 c) Sijoitus (390 px) — the two inline \tfrac fractions with units are very small — use \dfrac.
+- [Minor] k7 c) substitution and Kaava (390 and 1280 px) — the \tfrac uncertainty sum with units is very small — use \dfrac.
 
 ## Checked
-- preview/fi-easy/FY7-koe.html captured at 390 px (own captures, all boxes open): k1 i ("kuori"), k2 a (Δ(r²) sentence), k5 a–b ("hilavakio", explained where the task first asks it), k7 c (summed uncertainty). No KaTeX errors, no horizontal overflow, clear Finnish.
-- k4 b "magneettivuon tiheys" checked in the source diff and on the Finnish captures. Figures 1–4 judged from the Finnish captures.
-- Not re-read: unchanged text; its earlier PASS is relied on.
+- Delta: changed option, task and solution wordings; the k2 graph label move; the new k7 uncertainty text.
+- Figures fig-1 to fig-4 at 390 px; the k2 point labels are now clear of the line and points.
+- 390 px: copper-pipe options, polariser and fibre tasks, fibre solution, k2 a) task, common-mistakes list, k2 b) Kysytty, k3 300 viivaa note, k7 Kaava, Sijoitus and criterion.
+- 1280 px: k3 parts b–d, k7 Sijoitus.
+- Captures made with my own Playwright (Node) script from preview/fi-easy/FY7-koe.html, built after the edits (screenshot.py and build.py could not run here). No KaTeX errors, page width 390 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

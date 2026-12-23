@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c1813096f85915f1
+CONTENT-HASH: 4de16c5c71af7fb8
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] sim, cooling phase — no capture shows the piston returning, the only state the diff changes (the caption under the bars is hidden then). Judged from the code: the removed label leaves the bars unlabelled while the piston returns, which is intended and harmless. A capture of that state would confirm it.
-- [Minor] sim 390 px — the graph, bars and cylinder are small on the canvas. The labels are legible and nothing is clipped; this is not new.
+- [Minor] cycle figure (fig-3-390) — sides 2 and 4 carry a bare number, sides 1 and 3 a number and a name; the cooling and heating words explain them — optional: "2. paine pienenee", "4. paine kasvaa".
 
 ## Checked
-- Delta: only `lessons/FY3/fy3-11/sim.js` changed (`bars()` gets a `returning` argument and hides the "lämmitys" or "kierros" caption while the piston returns). The captures are current for this hash.
-- Opened sim-1280 (start), sim-t50-1280 (heating, p·ΔV area, Q bar and ΔU+pΔV bar), sim-t100-390 (end of the run, 390 px) and lab-1280 (simulation beside the experiments).
-- The caption "lämmitys" shows under the bars in the heating states. All labels are LaTeX, readable and not clipped. The graph, the area and the Q and ΔU+pΔV bars keep their colours and meaning. The layout is intact at 390 and 1280 px.
-- I did not open the figures, theory or exercise captures: the diff does not touch them and the hash otherwise matches the version I passed.
+- Delta: fig-3-390 (new p–V cycle), theory-1280-1 and -2, stage-selita-390-1 and -2.
+- Arrows, red heating and blue cooling labels and the area formula are legible at 390 px; intro sentence sits beside its figure; rewritten temperature-difference sentence reads well.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

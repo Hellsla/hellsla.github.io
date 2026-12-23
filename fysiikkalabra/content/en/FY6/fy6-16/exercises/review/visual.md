@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a18be3521b5b027b
-SCOPE: delta numbers from 67b7360bddcf5fd7 base 3076572
+CONTENT-HASH: 03265602b66e7a59
 
 ## Blocking
-- none
+- None.
 
 ## Polish
-- [Minor] solutions.md Formula blocks — subscripts `\text{k}` (kenkä/body) and `\text{p}` (pääsulake) are Finnish initials; no Finnish words remain in the English maths (grep and captures checked), but `\text{shoe}`/`\text{main}` would read better when next edited.
+- None.
 
 ## Checked
-- Delta (solutions.md): the new Kaava/Formula blocks that start from basic-principle equations, as aligned multi-row display maths. Captures opened (1280 px, every solution open): L3-7, L3-8 (house current + cable, 6 rows, Formula/Substitution).
-- Blocks render without red KaTeX, equals signs aligned, fractions and subscripts legible, nothing clipped at 664 px column; the following Muunnokset/Sijoitus blocks survived. English: no Finnish words in the maths of the captured blocks (text-subscript grep over every Formula line too).
-- Not opened: 390 px solution captures (none made for open solutions; check_layout 360 px passes).
+- Delta review (en): own 390 px captures from preview/en of the full cards L2-02, L2-03, L2-05, L3-05 with answers, solutions and option feedback open; page scroll width 390 px, no KaTeX errors. Wrong-number feedback texts were read in the diff only, not triggered.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

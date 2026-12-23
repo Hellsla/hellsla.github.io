@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 11e728d1468966a5
+CONTENT-HASH: 3b11673506d768b8
 
 ## Blocking
 None.
@@ -8,4 +8,8 @@ None.
 None.
 
 ## Checked
-Delta round 1. The diff only removes the prefix "Example data: " from the task texts and capitalises the first letter. Numbers, symbols, figures, answers and feedback are unchanged. Each sentence still reads naturally and states its situation. The tasks still give the data the student needs, and no answer is disclosed. The change removes a label that interrupted the problem statement, so it helps the exercise levels and keeps the workload unchanged. Nothing outside the changed text is touched.
+- Delta: fy8-7-L3-01 tolerance 0.02 to 0.03 (relative, key 1.855 J) accepts about 1.80–1.91 J.
+- This covers both the two-figure rounding 1.8 J of the limit 1.806 J and the shown answer 1.9 J.
+- Read the solution: it still shows the limit 1.81 J, rounds up to "at least 1.9 J" and says why, so a student can learn the one-sided limit from it.
+- The 3.6 J mistake value stays far outside the accepted range.
+- Hash identical at start and end.

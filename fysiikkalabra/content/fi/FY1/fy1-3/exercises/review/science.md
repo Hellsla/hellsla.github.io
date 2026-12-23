@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: dccbd87dc1a4a46f
-SCOPE: delta added-exercise from a36991c6e4d21630 base a8afc1694213
+CONTENT-HASH: 4389af6c23f66a03
 
 ## Blocking
+(none)
 
 ## Polish
-- content/fi/FY1/fy1-3/exercises/solutions.md (fy1-3-L1-10, Oletukset) — The "Tarkistus" sentence with the MAFY density $998{,}2\,\text{kg/m}^3$ brings density back into the solution, although the task now gives $1\,\text{kg}$ per litre. answers.py also still computes with $\rho$ instead of $1\,\text{kg/l}$. Both are harmless, since they give the same order of magnitude. Dropping the sentence would keep the solution inside this chapter.
-- exercises.json:209 (L1-10) — "Yksi litra vettä painaa noin $1\,\text{kg}$" uses everyday wording for mass. "on massaltaan noin $1\,\text{kg}$" would match the question, which asks for "massa".
+- figure fy1-3/pendulum-dots — the axis numbers show 12 and 13 but the description says 12,0 and 13,0 — draw them with one decimal.
+- solutions.md:302 (L1-10, repeated) — the check with the density 998,2 kg/m³ brings density back into the solution — drop the sentence.
 
 ## Checked
-- Round-1 blocking finding is fixed. The task gives the relation "1 litra ≈ 1 kg", and the solution works from $m = V\cdot1\,\text{kg/l}$ with no density. The task is now inside this chapter's scope.
-- The $10^{0}$ and $10^{1}$ feedbacks now name the error: one litre, or one bucket, taken as the whole tub. Each computes the consequence (150 kg).
-- Recomputed: $V = 150\,\textsf{l}$ gives $m = 150\,\text{kg} = 1{,}5\cdot10^{2}\,\text{kg}$, so $10^{2}$; R1 holds (mantissa 1,5). The extremes 100 l and 250 l give 100 kg and 250 kg, both $10^{2}$, and 300 l would also give $10^{2}$ (R2). answers.py runs and its assert holds.
-- The $10^{4}$ distractor: $10\,\text{m}^3 = 10\,000\,\textsf{l}$ gives $10^{4}\,\text{kg}$, and $150\,\textsf{l} = 0{,}150\,\text{m}^3$. Both are right. The assumed range of 100…250 l for a full tub is defensible.
-- Exactly one option is correct. Units and conversions are right.
-- The 360 px layout passed in the deterministic checks.
+- Delta review: solutions.md changes were read from the branch's git diff against origin/main (the packet hides them).
+- L2-05: mean 145,61 s / 8 = 18,20125 s, so T = 1,820 s ± 0,015 s; answer 1,82 s fits the new line that only the mean goes in the field.
+- L2-07: N ≥ 0,2 / (0,01 · 1,5) = 13,3, so 14; N = 13 gives 1,03 % and N = 14 gives 0,95 %. `exact` is right: a smallest whole number has no tolerance.
+- L3-06: t = 730 km / c = 2,435 ms, 60 ns / t = 0,002464 %, c · 60 ns = 18 m, ratio about 40 600. ”Neutriinot näyttivät saapuvan 60 ns aikaisemmin kuin valo” has the right sign and agrees with the solution.
+- L3-06 Järkevyys: the new closing sentence is right; the timing had to be verified before the result could be trusted.
+- L3-01 Periaate: ”jakamalla virhe oikealla ajalla” matches the formula, −0,06 s / 3,50 s = −1,714 %.
+- pendulum-dots (generated from figures.py): dots at 12,2, 12,4, 12,6, 12,7 and 12,9 s on the 0,1 s marks; half-range 0,35 s; no mean or range drawn.
+- answers.py runs, and every number agrees with exercises.json.
+- Hash the same at the start and the end.

@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: dc339fa4c0521c5c
+CONTENT-HASH: e99b79fef75ecb01
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- solutions.md L2-08 Formula/Substitution — e_ka is Finnish keskiarvo; use e_avg (carried).
-- Carried: 'effective value' vs 'rms value' in L1-09 graph explanation (graph C paragraph).
+- exercises.json:349 and :420 — "This is the peak value, or uses it as it is" is hedged — "You used the peak value. The average power is found from rms values."
+- solutions.md:247-255 — e_ka is Finnish keskiarvo; use e_avg (carried).
+- exercises.json:114-133, solutions.md:223-239 — "effective value" beside "rms value" elsewhere; use one term or give both at first use (carried).
 
 ## Checked
-- Delta: L2-01 Reasonableness now writes the rotation rate as $1200\,\text{r/min}$, so the unit mistake it warns about (r/min used as hertz, 60 times too large) is explicit and consistent with the 20 Hz in the Substitution row.
-- The change touches only that sentence; the numbers (0.19 Wb, 125 1/s, 23 V) are unchanged and still agree.
+- Delta: the new mistake values each match a recognisable error (2π, peak/rms swapped, r/min as Hz, inverted ratio, lower-frequency power).
+- Each feedback names or prompts the error without giving the answer.
+- L2-08 feedback (0.5 mV) covers both routes to that value.
+- Dynamo principle now argues from unchanging flux and a rotating magnet; readable.
 - Language checked: en.

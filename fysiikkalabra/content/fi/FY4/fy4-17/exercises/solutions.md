@@ -94,7 +94,7 @@ a 0
 
 Väite 5 pätee, koska noste kohdistuu kaikkeen nesteeseen upotettuun esineeseen, myös uppoavaan. 
 
-Väite 2 on epätosi, koska noste ei riipu esineen aineesta tai painosta. Väite 4 on epätosi, koska noste on yhtä suuri kuin paino vain levossa tai kellumisessa, ja uppoavalla esineellä noste on painoa pienempi.
+Väite 2 on epätosi, koska noste ei riipu esineen aineesta tai painosta. Väite 4 on epätosi, koska noste on yhtä suuri kuin paino vain, kun esine on levossa eikä siihen vaikuta muu voima, kuten kellumisessa, ja uppoavalla esineellä noste on painoa pienempi.
 
 ## fy4-17-L1-08
 **Annettu:** $V = 2{,}00\,\text{dm}^3$, veden alla on puolet tilavuudesta, taulukosta $\rho = 1000\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
@@ -192,12 +192,12 @@ a 0
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $h = \dfrac{1{,}20 \cdot 10^5\,\text{kg}}{1000\,\text{kg/m}^3 \cdot 6{,}00\,\text{m} \cdot 20{,}0\,\text{m}} = \dfrac{1{,}20 \cdot 10^5\,\text{kg}}{1{,}20 \cdot 10^5\,\text{kg/m}} = 1{,}00\,\text{m}$
 **Vastaus:** $1{,}00\,\text{m}$, kolme merkitsevää numeroa kuten massassa ja mitoissa.
-**Järkevyys:** Syrjäytetty tilavuus on $120\,\text{m}^3 \cdot 1{,}00 = 120\,\text{m}^3$, ja sen massa $1{,}20 \cdot 10^5\,\text{kg}$ on sama kuin proomun massa. Metrin syvyys on sopiva painavalle, mutta matalalle proomulle.
+**Järkevyys:** Syrjäytetty tilavuus on $120\,\text{m}^2 \cdot 1{,}00\,\text{m} = 120\,\text{m}^3$, ja sen massa $1{,}20 \cdot 10^5\,\text{kg}$ on sama kuin proomun massa. Metrin syvyys on sopiva painavalle, mutta matalalle proomulle.
 
 ## fy4-17-L2-06
-**Kysytty:** miten laivan syvyys muuttuu, kun laiva siirtyy makeasta vedestä meriveteen.
+**Kysytty:** miten laivan syväys muuttuu, kun laiva siirtyy makeasta vedestä meriveteen.
 **Periaate:** Laiva kelluu levossa, joten noste on yhtä suuri kuin paino, $\rho V_\text{syrj} g = G$. Laivan paino on sama joessa ja meressä, joten tulo $\rho V_\text{syrj}$ pysyy samana. Jos tiheys $\rho$ kasvaa, syrjäytetty tilavuus $V_\text{syrj}$ pienenee.
-**Mallivastaus:** Laiva nousee meressä hieman ylemmäs. Joessa laiva syrjäyttää tilavuuden $V_1 = \dfrac{G}{\rho_1 g}$ ja meressä $V_2 = \dfrac{G}{\rho_2 g}$, ja koska $\rho_2 = 1{,}02 \cdot 10^3\,\text{kg/m}^3$ on suurempi kuin $\rho_1 = 1000\,\text{kg/m}^3$, tilavuus on pienempi, noin kaksi prosenttia. Syvyys ei jää samaksi, koska noste riippuu nesteen tiheydestä. Se, että laiva painuu syvemmälle suolaisessa vedessä, on tavallinen väärinkäsitys.
+**Mallivastaus:** Laiva nousee meressä hieman ylemmäs. Joessa laiva syrjäyttää tilavuuden $V_1 = \dfrac{G}{\rho_1 g}$ ja meressä $V_2 = \dfrac{G}{\rho_2 g}$, ja koska $\rho_2 = 1{,}02 \cdot 10^3\,\text{kg/m}^3$ on suurempi kuin $\rho_1 = 1000\,\text{kg/m}^3$, tilavuus on pienempi, noin kaksi prosenttia. Syväys ei jää samaksi, koska noste riippuu nesteen tiheydestä. Se, että laiva painuu syvemmälle suolaisessa vedessä, on tavallinen väärinkäsitys.
 
 ## fy4-17-L2-07
 **Annettu:** kuoren massa $m_0 = 2{,}00\,\text{kg}$, $V = 10{,}0\,\text{m}^3$, $\rho_\text{He} = 0{,}179\,\text{kg/m}^3$, taulukosta $\rho_\text{ilma} = 1{,}29\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$

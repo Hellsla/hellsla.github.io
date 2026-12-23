@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 89175d5ba770d851
+CONTENT-HASH: 1dc695a53e359c69
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none new)
+None.
 
 ## Checked
-- Hash run at start and again at end; matches.
-- 20 loads each of fi, en, fi-easy at 360, 390, 640, 768, 1024 and 1280 px with ?ratkaisut=1 and solutions open: no page overflow, clipped KaTeX, .katex-error or unrendered $ / {{.
-- All feedback texts of both templates rendered with KaTeX in the card output at 360 px in fi, en and fi-easy (19 and 24 texts per language): no overflow, KaTeX error or stray $; tallest 120 px.
-- Screenshots opened: longest changed feedback (gcm3-kgm3-lineaarinen, fi, 360 px) and the fi 360 cards with open solutions; 'Sijoitus' is number first (d = 7,79 · 10^-3 mm; t = 4,78 · 60 s); min-s context "Kierroksen aika mitataan kellolla: 4,78 min" wraps cleanly.
+- Delta: feedback gcm3-kgm3-lineaarinen since b9b0c503 (fi, fi-easy "pitää kuutioida:", en "has to be cubed"); hash run at start and end.
+- Triggered that feedback with the error value at 360 px in fi, en, fi-easy and opened the captures: natural wording, formulas unbroken, no overflow or KaTeX error.
+- The built preview omits the card while its reviews are stale, so it was injected (gate off) into a temporary copy of the preview page, then removed.
+- Other texts, solutions and layout widths were not re-inspected (unchanged since the previous PASS).

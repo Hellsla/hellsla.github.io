@@ -5,7 +5,7 @@
 **Kaava:** $I_1 = \tfrac{1}{2} I_0$
 **Muunnokset:** Ei tarvita: intensiteetti pysyy yksikössä $\text{W/m}^2$.
 **Sijoitus:** $I_1 = \tfrac{1}{2} \cdot 640\,\text{W/m}^2 = 320\,\text{W/m}^2$
-**Vastaus:** $320\,\text{W/m}^2$, kaksi tai kolme merkitsevää numeroa kuten intensiteetissä $640\,\text{W/m}^2$.
+**Vastaus:** $320\,\text{W/m}^2$, kolme merkitsevää numeroa kuten intensiteetissä $640\,\text{W/m}^2$.
 **Järkevyys:** Läpi tullut valo on polarisoitunutta, ja sen intensiteetti on pienempi kuin tulevan valon. Todellinen kalvo päästäisi läpi hieman vähemmän, koska se absorboi vähän myös läpäisysuuntaista valoa.
 
 ## fy7-15-L1-02
@@ -256,8 +256,8 @@ Kun kallistus on yli $33{,}2^\circ$, tavallinen lasi olisi parempi. Polarisoimat
 **Kaava:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{t} \\ \cos^2\theta &= \frac{E - E_\text{t}}{E_0} \\ \theta &= \cos^{-1}\sqrt{\frac{E - E_\text{t}}{E_0}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: kaikki lukemat ovat luksiyksikössä, ja $\cos^2\theta$ on yksikötön luku.
 **Sijoitus:** $\cos^2\theta = \dfrac{200\,\text{lx} - 15\,\text{lx}}{360\,\text{lx}} = 0{,}514$ ja $\theta = \cos^{-1}\sqrt{0{,}514} = \cos^{-1} 0{,}717 = 44{,}2^\circ$
-**Vastaus:** $44^\circ$, kaksi merkitsevää numeroa kuvaajan lukutarkkuuden mukaan. Hyvä vastaus on $43\text{–}46^\circ$.
-**Järkevyys:** Lukema $200\,\text{lx}$ on lähellä väliä, jonka keskikohta $195\,\text{lx}$ vastaa kulmaa $45^\circ$ ($\cos^2 45^\circ = 0{,}50$), joten kulman pitää olla hieman alle $45^\circ$. Tarkistus: $360\,\text{lx} \cdot \cos^2 44{,}2^\circ + 15\,\text{lx} = 360\,\text{lx} \cdot 0{,}514 + 15\,\text{lx} = 200\,\text{lx}$.
+**Vastaus:** $44^\circ$, kaksi merkitsevää numeroa kuvaajan lukutarkkuuden mukaan. Hyvä vastaus on $43\text{–}45^\circ$.
+**Järkevyys:** Lukema $200\,\text{lx}$ on lähellä lukemavälin keskikohtaa $195\,\text{lx}$, joka vastaa kulmaa $45^\circ$ ($\cos^2 45^\circ = 0{,}50$), joten kulman pitää olla hieman alle $45^\circ$. Tarkistus: $360\,\text{lx} \cdot \cos^2 44{,}2^\circ + 15\,\text{lx} = 360\,\text{lx} \cdot 0{,}514 + 15\,\text{lx} = 200\,\text{lx}$.
 
 ## fy7-15-L2-09
 **Kysytty:** miksi polarisaatiosuotimen asento vaikuttaa ikkunalasin heijastukseen mutta ei juuri ikkunan takana oleviin tavaroihin, ja miksi heijastus kirkastuu neljänneskierroksen jälkeen

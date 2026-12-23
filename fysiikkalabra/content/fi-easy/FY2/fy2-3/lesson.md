@@ -181,7 +181,7 @@ Energia saadaan, kun teho kerrotaan ajalla: $2\,\text{kW} \cdot 3\,\text{h} = 6\
 ```
 
 ### Tyypillisiä tehoja ja sähkölasku
-Taulukossa on kotitalouslaitteiden tyypillisiä tehoja. Ne on pyöristetty valmistajien ilmoittamista tyyppiarvoista. Oikean laitteen teho on sen arvokilvessä. Jääkaapin teho on kompressorin käydessä. Kompressori ei käy koko ajan.
+Taulukossa on kotitalouslaitteiden tyypillisiä tehoja. Ne on pyöristetty valmistajien ilmoittamista tyyppiarvoista. Oikean laitteen teho on sen arvokilvessä. Jääkaapin teho tarkoittaa tehoa silloin, kun kompressori käy. Kompressori ei käy koko ajan.
 
 | Laite | Teho |
 | --- | --- |

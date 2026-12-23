@@ -16,6 +16,8 @@ fy4-2	551	a_\text{k} = \frac{\Delta v}{\Delta t}	a_\text{k} = \frac{\Delta v}{\D
 fy4-2	555	v = v_0 + a\,t	v = v_0 + a\,t	nopeus tasaisesti kiihtyvässä suoraviivaisessa liikkeessä	velocity in uniformly accelerated linear motion	MAFY	Mekaniikan kaavoja	
 fy4-2	589	x = x_0 + v_0\,t + \tfrac{1}{2}\,a\,t^2	x = x_0 + v_0\,t + \tfrac{1}{2}\,a\,t^2	paikka tasaisesti kiihtyvässä suoraviivaisessa liikkeessä	position in uniformly accelerated linear motion	MAFY	Mekaniikan kaavoja	
 fy4-2	596	a = 2A	a = 2A					
+fy4-2	617	t = \frac{-v_0 \pm \sqrt{v_0^2 - 4\cdot\tfrac{1}{2}a\cdot(-\Delta x)}}{2\cdot\tfrac{1}{2}a}	t = \frac{-v_0 \pm \sqrt{v_0^2 - 4\cdot\tfrac{1}{2}a\cdot(-\Delta x)}}{2\cdot\tfrac{1}{2}a}					
+fy4-2	617	= \frac{-v_0 \pm \sqrt{v_0^2 + 2a\,\Delta x}}{a}	= \frac{-v_0 \pm \sqrt{v_0^2 + 2a\,\Delta x}}{a}					
 fy4-2	617	t = \frac{-v_0 + \sqrt{v_0^2 + 2a\,\Delta x}}{a}	t = \frac{-v_0 + \sqrt{v_0^2 + 2a\,\Delta x}}{a}					
 fy4-2	628	v_0^2 + 2a\,\Delta x	v_0^2 + 2a\,\Delta x					
 fy4-2	628	= (4{,}0\,\text{m/s})^2	= (4.0\,\text{m/s})^2					
@@ -142,7 +144,7 @@ fy4-11	296	s_\text{r} = v_0\,t_\text{r}	s_\text{r} = v_0\,t_\text{r}
 fy4-11	327	t_\text{j} = \frac{v_0}{a}	t_\text{b} = \frac{v_0}{a}					
 fy4-11	331	s_\text{j} = \frac{v_0^2}{2a}	s_\text{b} = \frac{v_0^2}{2a}					
 fy4-11	335	s_\text{p} = v_0\,t_\text{r} + \frac{v_0^2}{2a}	s_\text{stop} = v_0\,t_\text{r} + \frac{v_0^2}{2a}					
-fy4-11	342	a = \mu g	a = \mu g					
+fy4-11	342	a = \mu_0 g	a = \mu_0 g					
 fy4-11	349	F_\text{ka} = \frac{m\,\Delta v}{\Delta t}	F_\text{avg} = \frac{m\,\Delta v}{\Delta t}					
 fy4-11	422	s_\text{p} = s_\text{r} + s_\text{j}	s_\text{stop} = s_\text{r} + s_\text{b}					
 fy4-11	422	s_\text{p} = v_0\,t_\text{r} + \frac{v_0^2}{2a}	s_\text{stop} = v_0\,t_\text{r} + \frac{v_0^2}{2a}					

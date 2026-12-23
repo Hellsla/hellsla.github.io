@@ -35,7 +35,7 @@
 **Kaava:** $\lambda_\text{max} T = b$, josta $T = \dfrac{b}{\lambda_\text{max}}$
 **Muunnokset:** $\lambda_\text{max} = 290\,\text{nm} = 290 \cdot 10^{-9}\,\text{m}$
 **Sijoitus:** $T = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{290 \cdot 10^{-9}\,\text{m}} = 9993\,\text{K}$
-**Vastaus:** $1{,}0 \cdot 10^{4}\,\text{K}$, kaksi merkitsevää numeroa kuten aallonpituudessa $290\,\text{nm}$.
+**Vastaus:** $9{,}99 \cdot 10^{3}\,\text{K}$, kolme merkitsevää numeroa kuten aallonpituudessa $290\,\text{nm}$.
 **Järkevyys:** Huippu on ultraviolettialueella, lyhyemmällä aallonpituudella kuin Auringon $502\,\text{nm}$, joten tähden on oltava Aurinkoa kuumempi: $$\begin{aligned} &5772\,\text{K} \cdot 502 : 290 \\ &\approx 10\,000\,\text{K} \end{aligned}$$. Tällainen tähti näyttää sinivalkoiselta.
 
 ## fy7-9-L1-05
@@ -202,8 +202,8 @@ b) Kuumin lähde on Aurinko, jonka huippu on lyhimmällä aallonpituudella. Vain
 **Kaava:** $$\begin{aligned} \lambda_\text{max} T &= b \\ T &= \dfrac{b}{\lambda_\text{max}} \\ \dfrac{T_C}{T_A} &= \dfrac{b / \lambda_C}{b / \lambda_A} \\ \dfrac{T_C}{T_A} &= \dfrac{\lambda_A}{\lambda_C} \end{aligned}$$
 **Muunnokset:** $830\,\text{nm} = 830 \cdot 10^{-9}\,\text{m}$, $480\,\text{nm} = 480 \cdot 10^{-9}\,\text{m}$ ja $260\,\text{nm} = 260 \cdot 10^{-9}\,\text{m}$.
 **Sijoitus:** $T_A = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{830 \cdot 10^{-9}\,\text{m}} = 3492\,\text{K}$, $T_B = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{480 \cdot 10^{-9}\,\text{m}} = 6038\,\text{K}$ ja $T_C = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{260 \cdot 10^{-9}\,\text{m}} = 11\,146\,\text{K}$. Suhde on $\dfrac{T_C}{T_A} = \dfrac{11\,146\,\text{K}}{3492\,\text{K}} = 3{,}192$. Sama saadaan suoraan huipuista: $\dfrac{830\,\text{nm}}{260\,\text{nm}} = 3{,}192$.
-**Vastaus:** a) $T_A = 3{,}5 \cdot 10^{3}\,\text{K}$, $T_B = 6{,}0 \cdot 10^{3}\,\text{K}$ ja $T_C = 1{,}1 \cdot 10^{4}\,\text{K}$. b) Tähti C on $3{,}19$ kertaa kuumempi kuin tähti A; kolme merkitsevää numeroa kuten aallonpituuksissa $830\,\text{nm}$ ja $260\,\text{nm}$. c) Spektri on leveä, ja silmä näkee vain sen näkyvän osan. Tähden C pitkäaaltoinen reuna kattaa koko näkyvän alueen, ja sininen on siinä voimakkainta. Tähti näyttää siksi sinivalkoiselta, vaikka huippu on ultraviolettialueella. Tähden A lyhytaaltoinen reuna ulottuu näkyvään valoon, jossa punainen on voimakkainta. Tähti näyttää siksi punaiselta, vaikka huippu on infrapunassa. Väri riippuu siis koko spektristä eikä pelkästä huipusta.
-**Järkevyys:** Tähti B on lähes Auringon kaltainen: huippu $480\,\text{nm}$ ja lämpötila $6{,}0 \cdot 10^{3}\,\text{K}$ (Auringolla $502\,\text{nm}$ ja $5772\,\text{K}$). Tähti A on Aurinkoa kylmempi ja sen huippu on pidempi, $830\,\text{nm} > 502\,\text{nm}$. Tähti C on Aurinkoa kuumempi ja sen huippu on lyhyempi, $260\,\text{nm} < 502\,\text{nm}$, kuten pitääkin.
+**Vastaus:** a) $T_A = 3{,}49 \cdot 10^{3}\,\text{K}$, $T_B = 6{,}04 \cdot 10^{3}\,\text{K}$ ja $T_C = 1{,}11 \cdot 10^{4}\,\text{K}$. b) Tähti C on $3{,}19$ kertaa kuumempi kuin tähti A; kolme merkitsevää numeroa kuten aallonpituuksissa $830\,\text{nm}$ ja $260\,\text{nm}$. c) Spektri on leveä, ja silmä näkee vain sen näkyvän osan. Tähden C pitkäaaltoinen reuna kattaa koko näkyvän alueen, ja sininen on siinä voimakkainta. Tähti näyttää siksi sinivalkoiselta, vaikka huippu on ultraviolettialueella. Tähden A lyhytaaltoinen reuna ulottuu näkyvään valoon, jossa punainen on voimakkainta. Tähti näyttää siksi punaiselta, vaikka huippu on infrapunassa. Väri riippuu siis koko spektristä eikä pelkästä huipusta.
+**Järkevyys:** Tähti B on lähes Auringon kaltainen: huippu $480\,\text{nm}$ ja lämpötila $6{,}04 \cdot 10^{3}\,\text{K}$ (Auringolla $502\,\text{nm}$ ja $5772\,\text{K}$). Tähti A on Aurinkoa kylmempi ja sen huippu on pidempi, $830\,\text{nm} > 502\,\text{nm}$. Tähti C on Aurinkoa kuumempi ja sen huippu on lyhyempi, $260\,\text{nm} < 502\,\text{nm}$, kuten pitääkin.
 
 ## fy7-9-L3-05
 **Annettu:** mittaukset $(t, \lambda_\text{max})$: $(0\,\text{min}, 1{,}80\,\mu\text{m})$, $(4\,\text{min}, 2{,}05\,\mu\text{m})$, $(8\,\text{min}, 2{,}35\,\mu\text{m})$ ja $(12\,\text{min}, 2{,}75\,\mu\text{m})$; Wienin siirtymälain vakio $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$; tanko on musta kappale ja hehku näkyy, kun $T > 800\,\text{K}$
@@ -257,13 +257,13 @@ Perusteltu johtopäätös on siis, että asetuksella 4 levyn absoluuttinen lämp
 **Kaava:** $\lambda_\text{max} T = b$, josta $T = \dfrac{b}{\lambda_\text{max}}$
 **Muunnokset:** $\lambda_\text{max} = 350\,\text{nm} = 350 \cdot 10^{-9}\,\text{m}$
 **Sijoitus:** $T = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{350 \cdot 10^{-9}\,\text{m}} = 8280\,\text{K}$
-**Vastaus:** $8{,}3 \cdot 10^{3}\,\text{K}$, kaksi merkitsevää numeroa kuten aallonpituudessa $350\,\text{nm}$.
+**Vastaus:** $8{,}28 \cdot 10^{3}\,\text{K}$, kolme merkitsevää numeroa kuten aallonpituudessa $350\,\text{nm}$.
 **Järkevyys:** Tähti on kuumempi kuin Aurinko ($5772\,\text{K}$), ja sen huippu on lyhyemmällä aallonpituudella kuin Auringon $502\,\text{nm}$, kuten pitääkin. Aallonpituus on noin $0{,}7$-kertainen Auringon huippuun verrattuna, joten lämpötila on noin $1{,}43$-kertainen: $1{,}434 \cdot 5772\,\text{K} \approx 8280\,\text{K}$.
 
 ## fy7-9-L2-09
 **Annettu:** kuvaajan spektrikäyrä; uusi pintalämpötila $T_2 = 1000\,\text{K}$; Wienin siirtymälain vakio $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$; kappale säteilee kuin musta kappale
 **Kysytty:** spektrin huipun siirtymä $\Delta\lambda = \lambda_2 - \lambda_1$ mikrometreinä
-**Periaate:** Mustan kappaleen spektrin huipun aallonpituus riippuu vain pintalämpötilasta (Wienin siirtymälaki). Alkuperäinen huippu luetaan kuvaajasta. Uusi huippu lasketaan lämpötilasta. Siirtymä on näiden kahden erotus.
+**Periaate:** Mustan kappaleen spektrin huipun aallonpituus riippuu vain pintalämpötilasta. Se on kääntäen verrannollinen lämpötilaan (Wienin siirtymälaki). Alkuperäinen huippu luetaan kuvaajasta. Uusi huippu lasketaan lämpötilasta. Siirtymä on näiden kahden erotus.
 **Kuvaajan lukeminen:** Käyrän korkein kohta on pystysuoralla ruudukon viivalla. Ruudukon viivojen väli on $0{,}2\,\mu\text{m}$. Viiva on yhden ruudun ($0{,}2\,\mu\text{m}$) luvun $1$ oikealla puolella. Siis $\lambda_1 = 1{,}2\,\mu\text{m}$.
 **Kaava:** $$\begin{aligned} \lambda_\text{max} T &= b \\ \lambda_2 &= \dfrac{b}{T_2} \\ \Delta\lambda &= \lambda_2 - \lambda_1 \\ \Delta\lambda &= \dfrac{b}{T_2} - \lambda_1 \end{aligned}$$
 **Muunnokset:** $\lambda_1 = 1{,}2\,\mu\text{m} = 1{,}2 \cdot 10^{-6}\,\text{m}$ ja lopuksi $1\,\mu\text{m} = 10^{-6}\,\text{m}$.

@@ -134,7 +134,7 @@ $$
 **Järkevyys:** Jos käämin poikkipinta-ala on noin $2\,\text{cm}^2 = 2 \cdot 10^{-4}\,\text{m}^2$, keskimääräinen kenttä kierroksen läpi on $$\begin{aligned} &6{,}0 \cdot 10^{-5}\,\text{Wb} : 2 \cdot 10^{-4}\,\text{m}^2 \\ &= 0{,}3\,\text{T} \end{aligned}$$, mikä sopii pienelle voimakkaalle magneetille. Kun magneetti lähtee käämistä, syntyy vastakkaismerkkinen pulssi, jonka pinta-ala on yhtä suuri.
 
 ## fy7-5-L1-06
-**Kysytty:** miksi levossa olevan magneetin ja käämin välille ei synny induktiojännitettä, vaikka vuo on suuri
+**Kysytty:** miksi käämin päiden välille ei synny induktiojännitettä, kun magneetti on levossa käämissä, vaikka vuo on suuri
 **Periaate:** Induktiolain mukaan käämiin syntyvä jännite on $e = -N\dfrac{\Delta\Phi}{\Delta t}$, eli se riippuu vuon muutosnopeudesta eikä vuon suuruudesta. Magneetin ollessa levossa käämin suhteen vuo pysyy vakiona, joten $\Delta\Phi = 0$.
 **Mallivastaus:** Käämin läpi kulkeva vuo on suuri, mutta se ei muutu, koska magneetti ja käämi ovat levossa toistensa suhteen. Jännite syntyy vain vuon muuttuessa, joten volttimittari näyttää nollaa.
 

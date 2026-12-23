@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2977bcbdb1f67183
+CONTENT-HASH: 248b885cecfb55d6
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none new; the polish items of round 1 stand)
+- content/en/FY3/fy3-1/inquiry.json (exp-1 intro, "Also watch how the extension of the spring changes") — on the 0–2500 N scale 10–30 kg moves the spring and weight arrow only a few pixels — "Record the weight for at least two masses, for example 10 kg, 50 kg and 100 kg."
 
 ## Checked
-- johtopaatos (explain): the removed criterion "I distinguished the values calculated by the simulation from measurements" is not asked by the prompt (ratio, weight versus mass, what a force meter measures). The three remaining criteria are observable and match the prompt. The model answer still names the simulation as a model (G = mg), so the model-value rule is kept.
-- check-3 (explain): the removed criterion "a force meter measures weight, not mass" is not asked by the prompt (why the astronaut weighs a sixth; mass, weight, interaction, units). The three remaining criteria cover exactly the concepts the prompt names.
-- Removing both criteria makes the self-assessment fairer and shorter; no answer is disclosed and no experiment, option or feedback was touched.
+- Path: force, force meter, G = mg; the opening question is answered; slot goals only.
+- Both predictions precede the simulation and are refutable by experiments 1 and 2.
+- Prior-knowledge line (the one change since the last packet) reads well.
+- Sim at 390 and 1280 px: controls and readout clear, no overflow, no page errors; the removed mass note no longer pre-answers.
+- Figures legible at 390 px; worked example staged; exit ticket tests proportionality and mass/weight.
+- Captures taken by me from preview/en (review/shots not generated).

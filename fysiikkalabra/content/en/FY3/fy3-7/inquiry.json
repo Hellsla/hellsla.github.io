@@ -272,17 +272,13 @@
           "feedback": "Changing the coefficient does not help: when $\\Delta T = 0$, the product is still zero. The error is in the choice of formula itself."
         },
         {
-          "text": "The formula $Q = cm\\Delta T$ applies to warming. In a change of state the temperature does not change, and the quantity of heat is $$\\begin{aligned} Q &= sm \\\\ &= 334\\,\\text{kJ/kg} \\cdot 0.20\\,\\text{kg} \\\\ &\\approx 66.8\\,\\text{kJ} \\end{aligned}$$.",
+          "text": "The formula $Q = cm\\Delta T$ applies to warming, not to a change of state.",
           "correct": true,
-          "feedback": "Correct. On the horizontal part of a heating curve $\\Delta T = 0$, but energy is transferred all the time: it changes the interactions between the particles and increases the interaction energy between them. That is why melting has its own formula, $Q = sm$."
+          "feedback": "Correct. On the horizontal part of a heating curve $\\Delta T = 0$, but energy is transferred all the time: it changes the interactions between the particles and increases the interaction energy between them. That is why melting has its own formula, $Q = sm$. Here $Q = sm = 334\\,\\text{kJ/kg} \\cdot 0.20\\,\\text{kg}$ $\\approx 66.8\\,\\text{kJ}$."
         },
         {
           "text": "The temperature change should be taken as $273\\,\\text{K}$, because $0\\,{}^\\circ\\text{C}$ is $273\\,\\text{K}$.",
           "feedback": "A temperature *change* is the same in kelvins and in degrees Celsius, and here the initial and final temperatures are both $0\\,{}^\\circ\\text{C}$, so $\\Delta T = 0$. The error is that melting needs the formula $Q = sm$."
-        },
-        {
-          "text": "There is no error in the calculation: ice melts by itself at $0\\,{}^\\circ\\text{C}$.",
-          "feedback": "Ice at zero degrees does not melt unless energy is transferred to it; in a cool bag ice melts precisely because it takes heat from its surroundings. Melting needs $Q = sm$."
         }
       ],
       "optional": true
@@ -318,7 +314,7 @@
       "id": "tehtavat",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Practise some more on three levels. Level 1 exercises use a single formula, and level 3 combines warming and a change of state."
+      "text": "Practise some more on three levels. Level 1 exercises use a single formula, and level 3 combines warming and a change of state. Use these values unless the exercise gives others: for water $c_\\text{w} = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$, the specific latent heat of fusion of ice $s = 334\\,\\text{kJ/kg}$ and the specific latent heat of vaporisation of water $r = 2260\\,\\text{kJ/kg}$."
     },
     {
       "id": "check-1",
@@ -401,7 +397,7 @@
           "feedback": "You used the specific latent heat of fusion, $334\\,\\text{kJ/kg}$. The horizontal part at $100\\,{}^\\circ\\text{C}$ is boiling, so you need $r = 2260\\,\\text{kJ/kg}$."
         }
       ],
-      "solution": "**Given:** heater power $P = 1500\\,\\text{W}$, all the energy is transferred to the water; the horizontal part of the heating curve $(t, T)$ at $100\\,{}^\\circ\\text{C}$ is from the moment $t_1 = 2.0\\,\\text{min}$ to the moment $t_2 = 17.0\\,\\text{min}$; from the table $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Find:** the mass $m$ of water that boiled away, in kilograms\n\n**Principle:** On the horizontal part the temperature does not change even though energy is transferred: the water boils and turns into steam. Then all the energy $Pt$ from the heater is used for vaporisation, $Q = rm$. Energy is conserved, because there are no losses.\n\n**Reading the graph:** The horizontal part starts at $t_1 = 2.0\\,\\text{min}$ and ends at $t_2 = 17.0\\,\\text{min}$. The time for vaporisation is the difference between these, $t = t_2 - t_1 = 15.0\\,\\text{min}$. During the first $2.0\\,\\text{min}$ the water is only warming up, and that time is not counted.\n\n**Formula:** $Pt = rm$, from which\n\n$$m = \\frac{Pt}{r}$$\n\n**Conversions:** $t = 15.0\\,\\text{min} = 900\\,\\text{s}$ and $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}} = 2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$, so that $\\text{W} \\cdot \\text{s} = \\text{J}$.\n\n**Substitution:** $m = \\dfrac{1500\\,\\text{W} \\cdot 900\\,\\text{s}}{2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}} = \\dfrac{1\\,350\\,000\\,\\text{J}}{2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}} = 0.597\\,\\text{kg}$\n\n**Answer:** $0.597\\,\\text{kg}$, three significant figures, because the time difference $15.0\\,\\text{min}$ and the power $1500\\,\\text{W}$ are given to three figures.\n\n**Reasonableness:** Estimate: $1.35\\,\\text{MJ}$ of energy and about $2.3\\,\\text{MJ}$ per kilogram give about $0.6\\,\\text{kg}$. Warming took the water only $2.0\\,\\text{min}$, or $180\\,000\\,\\text{J}$, which would be enough to warm about $\\dfrac{180\\,000\\,\\text{J}}{4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 80\\,\\text{K}} \\approx 0.54\\,\\text{kg}$ of water from $20\\,{}^\\circ\\text{C}$ to the boiling point, which is the same order of magnitude as the original amount of water in the pan. Vaporising took over seven times as long as warming, because $r$ is large."
+      "solution": "**Given:** heater power $P = 1500\\,\\text{W}$, all the energy is transferred to the water; the horizontal part of the heating curve $(t, T)$ at $100\\,{}^\\circ\\text{C}$ is from the moment $t_1 = 2.0\\,\\text{min}$ to the moment $t_2 = 17.0\\,\\text{min}$; from the table $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Find:** the mass $m$ of water that boiled away, in kilograms\n\n**Principle:** On the horizontal part the temperature does not change even though energy is transferred: the water boils and turns into steam. Then all the energy $Pt$ from the heater is used for vaporisation, $Q = rm$. Energy is conserved, because there are no losses.\n\n**Reading the graph:** The horizontal part starts at $t_1 = 2.0\\,\\text{min}$ and ends at $t_2 = 17.0\\,\\text{min}$. The time for vaporisation is the difference between these, $t = t_2 - t_1 = 15.0\\,\\text{min}$. During the first $2.0\\,\\text{min}$ the water is only warming up, and that time is not counted.\n\n**Formula:** $Pt = rm$, from which\n\n$$m = \\frac{Pt}{r}$$\n\n**Conversions:** $t = 15.0\\,\\text{min} = 900\\,\\text{s}$ and $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}} = 2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$, so that $\\text{W} \\cdot \\text{s} = \\text{J}$.\n\n**Substitution:** $m = \\dfrac{1500\\,\\text{W} \\cdot 900\\,\\text{s}}{2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}} = \\dfrac{1\\,350\\,000\\,\\text{J}}{2\\,260\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}} = 0.597\\,\\text{kg}$\n\n**Answer:** $0.597\\,\\text{kg}$, three significant figures, because the time difference $15.0\\,\\text{min}$ is given to three figures.\n\n**Reasonableness:** Estimate: $1.35\\,\\text{MJ}$ of energy and about $2.3\\,\\text{MJ}$ per kilogram give about $0.6\\,\\text{kg}$. Warming took the water only $2.0\\,\\text{min}$, or $180\\,000\\,\\text{J}$, which would be enough to warm about $\\dfrac{180\\,000\\,\\text{J}}{4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 80\\,\\text{K}} \\approx 0.54\\,\\text{kg}$ of water from $20\\,{}^\\circ\\text{C}$ to the boiling point, which is the same order of magnitude as the original amount of water in the pan. Vaporising took over seven times as long as warming, because $r$ is large."
     },
     {
       "id": "check-3",

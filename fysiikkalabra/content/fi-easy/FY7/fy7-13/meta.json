@@ -41,5 +41,11 @@
       "term": "hilavakio",
       "explain": "Hilan vierekkäisten rakojen etäisyys $d$. Jos millimetrillä on $N$ viivaa, hilavakio on $d = 1\\,\\text{mm} : N$."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy5-vahvistava-interferenssi": "Samassa vaiheessa lähtevät aallot vahvistuvat, kun matkaero on $k\\lambda$ ($k=0,1,\\ldots$).",
+    "card:fy5-diffraktio": "Kapean raon jälkeen aalto leviää sivuille. Ilmiö on diffraktio.",
+    "card:fy7-sahkomagneettinen-aalto": "Valo on aaltoliikettä. Näkyvät aallonpituudet ovat noin $400\\text{–}700\\,\\text{nm}$.",
+    "math:trigonometria-suorakulmainen": "$\\sin\\alpha$ = vastainen : hypotenuusa. $\\tan\\alpha$ = vastainen : viereinen kateetti."
+  }
 }

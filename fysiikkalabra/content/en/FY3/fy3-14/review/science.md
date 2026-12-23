@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 764f55af5cabb8ef
+CONTENT-HASH: fd621d0ff8150f0b
 
 ## Blocking
+None.
 
 ## Polish
-- lessons/FY3/fy3-14/sim.js:876 — the water thermometer shows the original water alone (meltwater excluded) until the last ice melts, then switches to the mixed value Tf. With 0.30 kg of water at 80 °C and 0.10 kg of ice it drops from about 53 °C to 40 °C in one frame. The howto mentions this, but a student watching can read it as a physical jump. Fix: show the liquid's mixed temperature, (m_w T_w + m_melt·0)/(m_w + m_melt), the whole time, or say in `model` that the thermometer reads the original water until all the ice has melted.
-- inquiry.json simulaatio.howto — "The final state tells you which of four cases applies": the readout (sim.js:881) shows T, ice left and the heats, but no line naming the case, and the sim-spec asks for one. Fix: add the case line to the readout, or say that the case is read from T and the ice left.
-- inquiry.json koe-1.question — the prompt asks for "the exact initial temperature" and the key is 26.6, but the solution's Answer gives 27 °C. Both fall inside the tolerance; make the prompt and the answer say the same precision.
+- inquiry.json:414 — 'water at 0 °C would cool the drink only by as much as it warms up itself' can be read as equal temperature changes, which is true only for equal masses; the model answer has it right — 'would take in heat only by warming up'.
+- lesson.md:53, lesson.md:156, inquiry.json:290, figures.json:14 — 'have time to melt' names time as the limit, but energy is — 'there is not enough energy to melt all the ice'.
 
 ## Checked
-- The sim's physics in `solve`/`stateAt` is unchanged since the last pass (the diff touches only the colour scale, the drawing and the FLOAT = 1 − 917/1000 ≈ 0.08 immersion). I rederived all four cases by hand: Qend agrees with the end state in every case, and the case-4 energy balance closes (34.8 kJ = 34.8 kJ for 0.10 kg of water at 0 °C with 0.50 kg of ice at −40 °C). The axis maximum of 250 kJ covers the slider range (largest bar 209 kJ).
-- The boundary cases follow the guardrails: Q_w ≥ Q_i gives T = 0 °C exactly when the two are equal, case 3 (part of the water freezes at 0 °C) and case 4 (all water frozen, below 0 °C) are both there, and the theory, summary, misconception, sim boxes and feedback all agree.
-- Figures: 24.7 g of ice left and 0.375 kg of water; 25.1, 2.1 and 33.4 kJ (35.5 kJ in all); graph break at 26.57 °C (x = 252.8), T(80 °C) = 40.07 °C (y = 69.6), dot at 20 °C. All drawn to scale.
-- Worked example: 25 140 J, 17 540 J and 6.05 → 6.0 °C, the sig-fig reasoning holds, about 19 °C without the latent heat, 2/3 of the heat goes to melting, and the balance closes at 18.8 kJ.
-- Predictions: 75.3 g melts and 24.7 g is left; 5.9 g and 18.5 g left, a difference of 12.6 g, warming 4.2 kJ, about 1/8 of the melting heat. Exactly one option is correct in each, and every distractor's feedback is right.
-- Experiments: initial values, locked keys and the varied key isolate the parameter; Tf and iceLeftG are in simState; the slider steps reach 26.5/27.0 °C and −20 °C. Model answer values 62.4 g and 10.1 °C check out.
-- Find the error: −25.6 ≈ −26 °C, 0.225 kg left. Transfer: 39.9 g, with mistakes 43.9 and 438 (437.5) g. Check 3: 40.06 °C, mistakes 56 and 35 °C, the balance closes at 25.1 kJ.
-- Exit ticket: 66.8 kJ; 4.19 kJ of heat melts 12.5 g. 334/4.19 = 79.7 K ("almost 80 K").
-- Scope: inside FY3's heating, changes of state and energy conservation. Melting is described as an increase in interaction energy, in line with the guardrails.
+- Previous Blocking findings fixed: the text, the `states` figure's axis, its lowest limit and its aria-label now use Q_w, Q_i, Q_i,warm and m_w; no Q_v or m_v is left in the English text.
+- Recomputed with my own enthalpy balance: final temperatures 6.05, 10.07, 40.06 and 40.07 °C; ice left 24.7, 62.4, 5.9, 18.5 and 224.7 g; limit 26.57 °C; difference 12.6 g; exit ticket 12.5 g melted.
+- Lemonade 39.9 g, its mistake values 43.9 and 438 g; tea mistake 56 °C; the misconception's 15 °C and the student's −26 °C.
+- The four cases and their boundaries agree in the text, figure, summary, calculation box and solve() in sim.js.
+- Energy-balance bars (25.1, 2.1, 33.4 kJ) and the T(T_w) graph are to scale; the before-and-after picture's masses are right.
+- Each choice item has exactly one correct option; the feedback's physics and numbers are right.
+- Both experiments vary one quantity; by the code, simState gives Tf and iceLeftG at the stated values.
+- The model's assumptions (insulated container, illustrative pace) are stated with the simulation; ice stays at or below 0 °C and liquid water at or above it.
+- Figures 2–5 and the simulation's end state viewed at 390 px (0.0 °C, 24.7 g, 25.1 and 33.4 kJ); sim.js was read, not run.
+- Hash the same at the start and the end.

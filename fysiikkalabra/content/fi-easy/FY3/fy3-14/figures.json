@@ -6,7 +6,7 @@
  "jään lämmittäminen ": "jään lämmittäminen ",
  "kaiken jään sulattaminen": "kaiken jään sulattaminen",
  "Kaavakuva ennen ja jälkeen: eristetyssä astiassa on aluksi 0,30 kg vettä lämpötilassa 20 °C ja 0,10 kg jäätä lämpötilassa 0 °C. Lämpöä Q siirtyy vedestä jäähän. Tasapainossa lämpömittari näyttää 0 °C, vettä on 0,375 kg ja jäätä on jäljellä enää 0,025 kg. Jääpalojen yhteenlaskettu pinta-ala on mittakaavassa jään massaan nähden.": "Kaavakuva ennen ja jälkeen: eristetyssä astiassa on aluksi 0,30 kg vettä lämpötilassa 20 °C ja 0,10 kg jäätä lämpötilassa 0 °C. Lämpöä Q siirtyy vedestä jäähän. Tasapainossa lämpömittari näyttää 0 °C, vettä on 0,375 kg ja jäätä on jäljellä enää 0,025 kg. Jääpalojen yhteenlaskettu pinta-ala on mittakaavassa jään massaan nähden.",
- "Energiataseen palkit mittakaavassa, kilojouleina: 0,30 kg vettä lämpötilassa 20 °C luovuttaa jäähtyessään 0 °C:seen 25.1 kJ. 0,10 kg jäätä lämpötilassa −10 °C tarvitsee lämpenemiseen 0 °C:seen 2.1 kJ ja sulamiseen 33.4 kJ eli yhteensä 35.5 kJ. Veden lämpö ei riitä: palkin vaalea osa kuvaa jäätä, joka ei ehdi sulaa.": "Energiataseen palkit mittakaavassa, kilojouleina: 0,30 kg vettä lämpötilassa 20 °C luovuttaa jäähtyessään 0 °C:seen 25.1 kJ. 0,10 kg jäätä lämpötilassa −10 °C tarvitsee lämpenemiseen 0 °C:seen 2.1 kJ ja sulamiseen 33.4 kJ eli yhteensä 35.5 kJ. Veden lämpö ei riitä: palkin vaalea osa kuvaa jäätä, joka ei ehdi sulaa.",
+ "Energiataseen palkit mittakaavassa, kilojouleina: 0,30 kg vettä lämpötilassa 20 °C luovuttaa jäähtyessään 0 °C:seen 25,1 kJ. 0,10 kg jäätä lämpötilassa −10 °C tarvitsee lämpenemiseen 0 °C:seen 2,1 kJ ja sulamiseen 33,4 kJ eli yhteensä 35,5 kJ. Veden lämpö ei riitä: palkin vaalea osa kuvaa jäätä, joka ei ehdi sulaa.": "Energiataseen palkit mittakaavassa, kilojouleina: 0,30 kg vettä lämpötilassa 20 °C luovuttaa jäähtyessään 0 °C:seen 25,1 kJ. 0,10 kg jäätä lämpötilassa −10 °C tarvitsee lämpenemiseen 0 °C:seen 2,1 kJ ja sulamiseen 33,4 kJ eli yhteensä 35,5 kJ. Veden lämpö ei riitä: palkin vaalea osa kuvaa jäätä, joka ei ehdi sulaa.",
  "alussa": "alussa",
  "vesi ": "vesi ",
  "jää ": "jää ",
@@ -14,5 +14,17 @@
  "jäätä jää": "jäätä jää",
  "lämmitys": "lämmitys",
  "vesi luovuttaa": "vesi luovuttaa",
- "jää tarvitsee": "jää tarvitsee"
+ "jää tarvitsee": "jää tarvitsee",
+ "Kaavakuva, ei mittakaavassa: pystyakselilla lämpö Q_v, jonka vesi luovuttaa jäähtyessään 0 °C:seen ja joka kasvaa ylöspäin. Kolme rajaa jakaa akselin neljään lopputilaan. Rajan Q_j yläpuolella: kaikki jää sulaa ja astiassa on vettä yli 0 °C:ssa. Rajojen Q_j,läm ja Q_j välissä: 0 °C, jäätä ja vettä, jäätä vähemmän kuin alussa. Rajojen Q_j,läm − s·m_v ja Q_j,läm välissä: 0 °C, jäätä ja vettä, jäätä enemmän kuin alussa, koska osa vedestä jäätyy. Alimman rajan alapuolella: pelkkää jäätä alle 0 °C:ssa (mahdollista vain, kun kylmää jäätä on paljon veteen verrattuna). Jos jää on alussa 0 °C:ssa, kahta alinta aluetta ei ole.": "Kaavakuva, ei mittakaavassa: pystyakselilla on lämpö Q_v, jonka vesi luovuttaa jäähtyessään 0 °C:seen. Se kasvaa ylöspäin. Kolme rajaa jakaa akselin neljään lopputilaan. Rajan Q_j yläpuolella kaikki jää sulaa, ja astiassa on vettä yli 0 °C:ssa. Rajojen Q_j,läm ja Q_j välissä lämpötila on 0 °C, astiassa on jäätä ja vettä, ja jäätä on vähemmän kuin alussa. Rajojen Q_j,läm − s·m_v ja Q_j,läm välissä lämpötila on 0 °C, astiassa on jäätä ja vettä, ja jäätä on enemmän kuin alussa, koska osa vedestä jäätyy. Alimman rajan alapuolella on pelkkää jäätä alle 0 °C:ssa (mahdollista vain, kun kylmää jäätä on paljon veteen verrattuna). Jos jää on alussa 0 °C:ssa, kahta alinta aluetta ei ole.",
+ "vain vettä": "vain vettä",
+ "kaikki jää sulaa": "kaikki jää sulaa",
+ "jäätä ja vettä": "jäätä ja vettä",
+ "jäätä sulaa": "jäätä sulaa",
+ "vettä jäätyy": "vettä jäätyy",
+ "vain jäätä": "vain jäätä",
+ "kaikki vesi jäätyy": "kaikki vesi jäätyy",
+ "alku: vesi ": "alku: vesi ",
+ "alimmat alueet ovat mahdollisia vain,": "alimmat alueet ovat mahdollisia vain,",
+ "kun jää on kylmää (alin: myös paljon)": "kun jää on kylmää (alin: myös paljon)",
+ "j,läm": "j,läm"
 }

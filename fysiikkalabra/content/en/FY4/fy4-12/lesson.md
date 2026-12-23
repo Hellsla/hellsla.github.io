@@ -17,7 +17,7 @@ Two cyclists ride in the same direction, one ahead of the other. How do you know
 Their positions are equal at the same moment: $x_\text{A} = x_\text{B}$. After that, the one who came from behind is ahead.
 ```
 
-<svg data-fig="tilanne" viewBox="0 0 600 420" role="img" aria-label="Formula figure, to scale, with two bodies on the same x-axis. At the top, at t = 0, body A is at 0 m and moves to the right at 3.0 m/s, and body B is at 60 m and moves to the left at 2.0 m/s. At the bottom, at t = 12 s, both are at 36 m: the bodies have met. The velocity arrows are blue and of different lengths." style="max-width:100%;font-size:24px">
+<svg data-fig="tilanne" viewBox="0 0 600 420" role="img" aria-label="Schematic figure, to scale, with two bodies on the same x-axis. At the top, at t = 0, body A is at 0 m and moves to the right at 3.0 m/s, and body B is at 60 m and moves to the left at 2.0 m/s. At the bottom, at t = 12 s, both are at 36 m: the bodies have met. The velocity arrows are blue and of different lengths." style="max-width:100%;font-size:24px">
   <line x1="32" y1="168" x2="516" y2="168" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M528,168 L515,174 L515,162 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="50" y1="164" x2="50" y2="175" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
@@ -378,4 +378,4 @@ A third mistake is to read the intersection of a $(t,v)$ graph as a meeting. The
 - The bodies meet when $x_\text{A}(t) = x_\text{B}(t)$. The equation gives the time of the meeting, and substituting it into a position function gives the place.
 - In a $(t,x)$ graph the meeting is the intersection of the lines. At a meeting the velocities are usually different.
 - When one motion is uniformly accelerated, the equation is quadratic. Every positive root is a meeting (there can be two), and a negative root is before the start and does not belong to the situation.
-- When the one behind starts slower, the lead is greatest when the velocities are equal, and that is not the moment of meeting.
+- When the one behind starts slower and eventually becomes faster, the lead is greatest when the velocities are equal, and that is not the moment of meeting.

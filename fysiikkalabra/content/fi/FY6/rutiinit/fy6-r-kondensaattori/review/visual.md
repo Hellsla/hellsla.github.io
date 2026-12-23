@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 94b1e130ae386a23
+CONTENT-HASH: 51c365e8d71616cb
 
 ## Blocking
 - None.
@@ -8,6 +8,5 @@ CONTENT-HASH: 94b1e130ae386a23
 - None.
 
 ## Checked
-- First visual report for this template. The changed breakdown-voltage texts were read from the diff, not captured (cards show the charge and capacitance variants).
-- Opened the fi, en and fi-easy 360 px card captures (solution open) of fy6-r-kondensaattori; diff since ab16879b.
-- Rendered FY6-rutiinit pages (three languages; 360, 768, 1280 px, all details opened): no horizontal overflow, broken images or KaTeX errors (scripted, not viewed).
+- Delta review (error-value formulas, two range limits, hand tests, generated rows); only the fi 360 px capture was looked at (card after one wrong check, solution open). Breakdown-voltage variant: numbers, units and aligned conversion correct; nothing clipped.
+- Other languages unchanged, not re-checked.

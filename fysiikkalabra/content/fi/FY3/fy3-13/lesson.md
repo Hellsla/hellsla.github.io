@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Suljetussa jäykässä astiassa kaasun tilavuus ja ainemäärä eivät muutu, joten paine riippuu vain lämpötilasta. Kaasulämpömittarissa lasipullo on vesihauteessa. Hauteen lämpötila $\theta$ luetaan lämpömittarista ja kaasun paine $p$ painemittarista, kun haude lämpenee.
+Luvun *Termodynaaminen systeemi, tilanmuuttujat ja lämpötila* esimerkissä jatkoit paineen suoraa nollaan ja sait noin $-270\,{}^\circ\text{C}$. Siinä pisteet olivat valmiiksi suoralla. Nyt aineistossa on hajontaa, ja uutta on kysymys: kuinka tarkka tulos on? Suljetussa jäykässä astiassa kaasun tilavuus ja ainemäärä eivät muutu, joten paine riippuu vain lämpötilasta. Kaasulämpömittarissa lasipullo on vesihauteessa. Hauteen lämpötila $\theta$ luetaan lämpömittarista ja kaasun paine $p$ painemittarista, kun haude lämpenee.
 
 <svg data-fig="thermometer" viewBox="0 0 600 372" role="img" aria-label="Kaasulämpömittari: suljettu lasipullo, jossa on ilmaa, on vesihauteessa, jota lämmitetään. Pullon kaasun tilavuus ei muutu. Vesihauteen lämpötila luetaan lämpömittarista ja kaasun paine painemittarista. Kuva on kaavio eikä mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-13-thermometer.webp" x="0" y="0" width="600" height="378.8" preserveAspectRatio="none"/>
@@ -58,7 +58,7 @@ Sama tulos saadaan mistä tahansa suoran pisteestä $(\theta_1, p_1)$, kun yhtä
 \theta_0 = \theta_1 - \frac{p_1}{k}
 ```
 
-Epävarmuus arvioidaan piirtämällä kaksi ääriviivaa, jotka vielä kulkevat kaikkien epävarmuusvälien kautta: jyrkin ja loivin. Kummastakin lasketaan nollapaineen lämpötila, ja pienempi ja suurempi arvo antavat välin. Tulos ilmoitetaan keskikohdan ja puolen välin avulla:
+Epävarmuus arvioidaan piirtämällä kaksi ääriviivaa, jotka vielä kulkevat kaikkien epävarmuusvälien kautta: jyrkin ja loivin. Kummastakin lasketaan nollapaineen lämpötila, ja pienempi ja suurempi arvo antavat välin. Tulokseksi ilmoitetaan parhaan suoran antama arvo ja epävarmuudeksi puolet välin pituudesta:
 ```latex
 \Delta\theta_0 = \frac{\theta_{0,\text{max}} - \theta_{0,\text{min}}}{2}
 ```

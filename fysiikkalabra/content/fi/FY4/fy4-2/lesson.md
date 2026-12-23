@@ -149,7 +149,7 @@ paikka tasaisesti kiihtyvässä suoraviivaisessa liikkeessä :: x = x_0 + v_0\,t
 missä $x$ on paikka hetkellä $t$ ($\text{m}$) ja $x_0$ alkupaikka ($\text{m}$); muut symbolit ovat samat kuin edellä. Kun kysytään aikaa, tästä tulee toisen asteen yhtälö, jonka ratkaisuista valitaan se, joka sopii tilanteeseen.
 
 ### Putoamiskiihtyvyyden määrittäminen mittauksista
-Putoavan kappaleen paikka mitataan monella hetkellä esimerkiksi videolta tai valoporteilla. Mittauspisteisiin sovitetaan toisen asteen polynomi $s = A\,t^2 + B\,t + C$ laskimella tai taulukkolaskennalla. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla käyrällä mittausepävarmuuden vuoksi, joten sovitus käyttää kaikkia pisteitä yhtä aikaa. Kun polynomia verrataan paikan yhtälöön, $t^2$:n kertoimet ovat samat, $A = \tfrac{1}{2}\,a$:
+Putoavan kappaleen paikka mitataan monella hetkellä esimerkiksi videolta tai valoporteilla. Mittauspisteisiin sovitetaan toisen asteen polynomi $x = A\,t^2 + B\,t + C$ laskimella tai taulukkolaskennalla. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla käyrällä mittausepävarmuuden vuoksi, joten sovitus käyttää kaikkia pisteitä yhtä aikaa. Kun polynomia verrataan paikan yhtälöön, $t^2$:n kertoimet ovat samat, $A = \tfrac{1}{2}\,a$:
 ```latex
 a = 2A
 ```
@@ -172,7 +172,14 @@ Kysytään aikaa $t$ ja nopeutta $v$ mäen alla.
 
 <!-- vaihe -->
 
-**Kaava ratkaistuna.** Kirjoitetaan yhtälö muotoon $\tfrac{1}{2}\,a\,t^2 + v_0\,t - \Delta x = 0$ ja ratkaistaan se toisen asteen yhtälön ratkaisukaavalla. Positiivinen ratkaisu on
+**Kaava ratkaistuna.** Kirjoitetaan yhtälö muotoon $\tfrac{1}{2}\,a\,t^2 + v_0\,t - \Delta x = 0$. Se on toisen asteen yhtälö $A\,t^2 + B\,t + C = 0$, jonka kertoimet ovat $A = \tfrac{1}{2}a$, $B = v_0$ ja $C = -\Delta x$. Ratkaisukaava $t = \dfrac{-B \pm \sqrt{B^2 - 4AC}}{2A}$ antaa
+```latex
+\begin{aligned}
+t &= \frac{-v_0 \pm \sqrt{v_0^2 - 4\cdot\tfrac{1}{2}a\cdot(-\Delta x)}}{2\cdot\tfrac{1}{2}a} \\
+&= \frac{-v_0 \pm \sqrt{v_0^2 + 2a\,\Delta x}}{a}
+\end{aligned}
+```
+Miinusmerkki antaisi negatiivisen ajan, joten valitaan plusmerkki:
 ```latex
 t = \frac{-v_0 + \sqrt{v_0^2 + 2a\,\Delta x}}{a}
 ```

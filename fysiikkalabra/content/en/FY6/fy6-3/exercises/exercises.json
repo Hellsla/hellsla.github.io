@@ -32,7 +32,10 @@
       "text": "A conductor of a copper cable has a length of $25\\,\\text{m}$ and a cross-sectional area of $2.5\\,\\text{mm}^2$. The resistivity of copper is $1.7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$. What is the resistance of the conductor? Answer in ohms.",
       "answer": 0.17,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.7e-07, "feedback": "Check the unit of the cross-sectional area. How many square metres is one square millimetre?"}
+      ]
     },
     {
       "id": "fy6-3-L1-05",
@@ -112,7 +115,11 @@
       ],
       "answer": 0.3,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.2, "feedback": "What happens to the resistance when the wire gets longer? What does that mean for the current at the same voltage?"},
+        {"value": 0.6, "feedback": "The current does not stay the same when the wire is changed. Which property of the wire changed?"}
+      ]
     },
     {
       "id": "fy6-3-L1-09",
@@ -169,7 +176,10 @@
       "text": "The voltage across a resistor is $6.0\\,\\text{V}$ and a current of $0.25\\,\\text{A}$ flows through it. The voltage is raised to $9.0\\,\\text{V}$, and the temperature of the resistor stays the same. How large a current now flows through the resistor?",
       "answer": 0.38,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.1667, "feedback": "When the voltage rises and the resistance stays the same, does the current rise or fall?"}
+      ]
     },
     {
       "id": "fy6-3-L2-02",
@@ -178,7 +188,10 @@
       "figure": "fy6-3/lamp-curve",
       "answer": 6.7,
       "unit": "Ω",
-      "tolerance": 0.05
+      "tolerance": 0.05,
+      "mistakes": [
+        {"value": 0.15, "feedback": "Think about which is divided by which. What is the unit of resistance in volts and amperes?"}
+      ]
     },
     {
       "id": "fy6-3-L2-03",
@@ -194,7 +207,11 @@
       "text": "A constantan wire has a diameter of $0.40\\,\\text{mm}$ and a length of $2.0\\,\\text{m}$. The resistivity of constantan is $5.0 \\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$. What is the resistance of the wire?",
       "answer": 8.0,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.989, "feedback": "Check whether you were given the diameter or the radius. Which one does the area formula of a circle use?"},
+        {"value": 25, "feedback": "The cross-section of the wire is a circle. How is the area of a circle calculated?"}
+      ]
     },
     {
       "id": "fy6-3-L2-05",
@@ -433,7 +450,10 @@
       "text": "The resistance of a copper wire is $0.80\\,\\Omega$. The wire is drawn on a drawing bench to twice its original length. The amount of copper, that is, the volume of the wire, does not change, and the wire stays uniform. What is the resistance of the stretched wire? Explain why the resistance changes by more than the length.",
       "answer": 3.2,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.6, "feedback": "You lengthened the wire, but its volume stays the same. What happens to the cross-sectional area then?"}
+      ]
     },
     {
       "id": "fy6-3-L3-02",

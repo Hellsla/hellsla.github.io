@@ -170,13 +170,62 @@ DIGIT_UNITS = [("0,023 1/a", 0.023, "1/a", "ok"), ("5 1/s", 5, "1/s", "ok"), ("3
                ("2 1/2", 2, "1/s", None), ("2 1/2", 21, "", None), ("2 1/2", 10.5, "", None), ("2 1/(2)", 2, "", None), ("2 1/,5", 2, "", None), ("5/s", 5, "1/s", None),
                ("3,18 10¹⁵ 1/s", 3.18, "10¹⁵ 1/s", "ok"), ("3,18 10^15 1/s", 3.18, "10¹⁵ 1/s", "ok"), ("4 10⁻⁸ kg/C", 4, "10⁻⁸ kg/C", "ok"),
                ("1,24 · 10⁸ m/s", 1.24, "· 10⁸ m/s", "ok"), ("1,24·10⁸ m/s", 1.24, "· 10⁸ m/s", "ok"), ("1,6 · 10⁵", 1.6, "· 10⁵", "ok"),
-               ("3 10¹⁵ 1/s", 3.18, "10¹⁵ 1/s", "no"), ("10¹⁵ 1/s", 1, "10¹⁵ 1/s", None), ("2 1/2 10¹⁵ 1/s", 2, "10¹⁵ 1/s", None)]
+               ("3 10¹⁵ 1/s", 3.18, "10¹⁵ 1/s", "no"), ("10¹⁵ 1/s", 1, "10¹⁵ 1/s", None), ("2 1/2 10¹⁵ 1/s", 2, "10¹⁵ 1/s", None),
+               ("8 · 10⁰ 1/s", 8, "kertaa", None), ("8,94 · 10³⁷ 1/2", 8.94, "10³⁷ 1/s", None), ("2⁵ 1/s", 3.2, "10¹ 1/s", None)]   # the first: only a task whose own unit starts with 10ⁿ reads superscripts before 1/s
 
 
 def digit_units():
     got = run_node([{"typed": t, "answer": a, "tol": 0.02, "unit": u, "step": 0, "exact": 0} for t, a, u, _ in DIGIT_UNITS])
     for (t, a, u, want), (_, state, mistake) in zip(DIGIT_UNITS, got):
         expect(f"digit unit {t!r} for {a:g} {u!r} is {want}", state == want, f"got {(state, mistake)}")
+
+
+# A task whose unit starts with a power of ten: the solution's own form (6,72 · 10⁻¹¹ N·m²/kg²), with or without the unit, is the answer,
+# and the same number with another power, another quantity or no power written out is what it was (teacher's audit 2026-12-23, FY5-8 S1).
+SUP = str.maketrans("0123456789-", "⁰¹²³⁴⁵⁶⁷⁸⁹⁻")
+
+
+def power10_tasks():
+    """[(language/file id, answer, tol, unit, exact)] of every numeric task of the three languages whose unit starts with a power of ten."""
+    out = []
+
+    def walk(o, where):
+        if isinstance(o, dict):
+            here = f"{where} {o['id']}" if isinstance(o.get("id"), str) else where
+            a, u = o.get("answer", o.get("value")), o.get("unit")
+            if isinstance(a, (int, float)) and not isinstance(a, bool) and isinstance(u, str) and yksikot.parse_unit(u)[0] == "power10":
+                out.append((here, a, o.get("tolerance", 0.02), u, bool(o.get("exact"))))
+            for v in o.values():
+                walk(v, here)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v, where)
+    for lang in ("fi", "en", "fi-easy"):
+        for f in sorted((ROOT / "content" / lang).glob("**/*.json")):
+            walk(json.loads(f.read_text(encoding="utf-8")), f"{lang} {f.parent.relative_to(ROOT / 'content' / lang)}")
+    return out
+
+
+def power10_layer():
+    tasks = power10_tasks()
+    per = {lang: sum(t[0].startswith(lang + " ") for t in tasks) for lang in ("fi", "en", "fi-easy")}
+    expect("the same power-of-ten tasks in the three languages, at least 50", per["fi"] >= 50 and len(set(per.values())) == 1, str(per))
+    rows, want = [], []
+    for where, a, tol, u, exact in tasks:
+        m = re.match(r"(?:·\s*)?10([⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+)\s*(.*)$", u)
+        n, rest = int(m[1].translate(str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁻", "0123456789-"))), m[2]
+        sup, num, tail = (lambda k: str(k).translate(SUP)), f"{a!r}".replace(".", ","), " " + rest if rest else ""
+        right = [f"{num} · 10{sup(n)}", f"{num}·10^{n}", f"{num} × 10^{{{n}}}", f"{num}e{n}"]
+        right = [num, num + tail] + right + [x + tail for x in right]
+        wrong = [f"{num} · 10{sup(n + 1)}{tail}", f"{num}·10^{n - 1}{tail}", f"{num}e{-n}{tail}", f"{num}e{n + 4}", f"-{num} · 10{sup(n)}{tail}", f"{a * 1.2:.4g} · 10^{n}{tail}".replace(".", ",")]
+        wrong += [f"{num} · 10{sup(n)} {u}", f"{num}e{n} {u}", f"{num} · 10{sup(0)} {'1/s' if rest != '1/s' else '1/m'}"]   # the power written twice; another quantity
+        if rest:
+            wrong += [f"{num} · 10^{n} {'m' if rest != 'm' else 's'}", f"{num}e{n} {'K' if rest != 'K' else 'A'}"]
+        for typed, ok in [(x, True) for x in right] + [(x, False) for x in wrong]:
+            rows.append({"typed": typed, "answer": a, "tol": tol, "unit": u, "step": 0, "exact": exact})
+            want.append((where, ok))
+    for x, (where, ok), (_, state, mistake) in zip(rows, want, run_node(rows)):
+        expect(f"{where}: {x['typed']!r} for {x['answer']:g} {x['unit']!r} is {'ok' if ok else 'not accepted'}", (state == "ok") == ok, f"got {(state, mistake)}")
 
 
 def write():
@@ -260,6 +309,7 @@ def main():
     rows = table_layer()
     table_of_units()
     digit_units()
+    power10_layer()
     browser_layer(rows)
     if "--no-built" not in sys.argv:
         built_page_layer()

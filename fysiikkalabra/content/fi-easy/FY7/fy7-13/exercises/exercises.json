@@ -15,7 +15,10 @@
       "text": "Punaisen laserin valon aallonpituus on $650\\,\\text{nm}$. Valo osuu kohtisuoraan hilaan, jonka hilavakio on $2{,}00\\,\\mu\\text{m}$. Missä kulmassa keskimaksimin suunnasta ensimmäisen kertaluvun maksimi on?",
       "answer": 18.9656,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 71.03, "feedback": "Käytit väärää funktiota. Mikä funktio hilayhtälössä on?"}
+      ]
     },
     {
       "id": "fy7-13-L1-03",
@@ -23,7 +26,10 @@
       "text": "Valo osuu kohtisuoraan hilaan, jonka hilavakio on $2{,}50\\,\\mu\\text{m}$. Toisen kertaluvun maksimi on kulmassa $30{,}0^\\circ$ keskimaksimin suunnasta. Kuinka suuri on valon aallonpituus? Anna vastaus nanometreinä.",
       "answer": 625.0,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1250, "feedback": "Tarkista kertaluku $k$. Se kuuluu hilayhtälöön."}
+      ]
     },
     {
       "id": "fy7-13-L1-04",
@@ -31,7 +37,10 @@
       "text": "Varjostin on $1{,}20\\,\\text{m}$ päässä hilasta. Se on kohtisuorassa laserin sädettä vastaan. Ensimmäisen kertaluvun maksimi on varjostimella $30{,}0\\,\\text{cm}$ päässä keskimaksimista. Missä kulmassa keskimaksimin suunnasta maksimi on?",
       "answer": 14.0362,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 75.96, "feedback": "Jaoit sivut väärin päin. Piirrä kolmio ja merkitse kysytty kulma. Kumpi etäisyys on kulmaa vastapäätä?"}
+      ]
     },
     {
       "id": "fy7-13-L1-05",
@@ -39,7 +48,11 @@
       "text": "Helium-neonlaserin valon aallonpituus on $633\\,\\text{nm}$. Valo osuu kohtisuoraan hilaan. Ensimmäisen kertaluvun maksimi on kulmassa $22{,}0^\\circ$ keskimaksimin suunnasta. Kuinka suuri on hilavakio? Anna vastaus mikrometreinä.",
       "answer": 1.6898,
       "unit": "µm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.6827, "feedback": "Käytit kosinia. Tarkista hilayhtälö."},
+        {"value": 0.2371, "feedback": "Ratkaisit hilavakion väärin. Hilavakio on suurempi kuin aallonpituus."}
+      ]
     },
     {
       "id": "fy7-13-L1-06",
@@ -81,7 +94,10 @@
       ],
       "answer": 32.1407,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15.43, "feedback": "Tarkista kertaluku $k$. Se kuuluu hilayhtälöön."}
+      ]
     },
     {
       "id": "fy7-13-L1-08",
@@ -93,7 +109,11 @@
       "answer": 4,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {"value": 5, "feedback": "Kertaluku on kokonaisluku. Sini on enintään 1. Kumpaan suuntaan pyöristät?"},
+        {"value": 9, "feedback": "Tämä on kaikkien maksimien määrä. Kysytään suurinta kertalukua."}
+      ]
     },
     {
       "id": "fy7-13-L1-09",
@@ -125,11 +145,11 @@
         },
         {
           "text": "$10^{-3}\\,\\text{m}$",
-          "feedback": "Tässä rakojen väli on luettu kymmenen kertaa liian suureksi, $2{,}0\\,\\text{mm}$ eikä $0{,}20\\,\\text{mm}$: $633 \\cdot 10^{-9} \\cdot 2{,}0 : (2{,}0 \\cdot 10^{-3})$, eli $6{,}3 \\cdot 10^{-4}\\,\\text{m}$, joten juovat olisivat alle millimetrin päässä toisistaan."
+          "feedback": "Kerroin $6{,}3$ on yli $3$, joten suuruusluokka on $10^{-2}\\,\\text{m}$."
         },
         {
           "text": "$10^{-2}\\,\\text{m}$",
-          "feedback": "Oikein: pienellä kulmalla $\\Delta y = \\lambda L : d$. Kun $\\lambda L = 633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2{,}0\\,\\text{m}$ ja $d = 2{,}0 \\cdot 10^{-4}\\,\\text{m}$, saadaan $\\Delta y = 6{,}3 \\cdot 10^{-3}\\,\\text{m}$, eli muutaman millimetrin luokkaa.",
+          "feedback": "Oikein: pienellä kulmalla $\\Delta y = \\lambda L : d$. Kun $\\lambda L = 633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2{,}0\\,\\text{m}$ ja $d = 2{,}0 \\cdot 10^{-4}\\,\\text{m}$, saadaan $\\Delta y = 6{,}3 \\cdot 10^{-3}\\,\\text{m}$. Kerroin $6{,}3$ on yli $3$, joten suuruusluokka on $10^{-2}\\,\\text{m}$.",
           "correct": true
         },
         {
@@ -147,7 +167,11 @@
       "answer": 7,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {"value": 3, "feedback": "Tämä on suurin kertaluku. Pisteitä on keskikohdan molemmin puolin."},
+        {"value": 9, "feedback": "Kertaluku on kokonaisluku. Sini on enintään 1. Kumpaan suuntaan pyöristät?"}
+      ]
     },
     {
       "id": "fy7-13-L2-02",
@@ -164,7 +188,11 @@
       "text": "Vihreän laserin säteen aallonpituus on $532\\,\\text{nm}$. Säde osuu kohtisuoraan hilaan, jonka viivatiheyttä ei tiedetä. Varjostin on $1{,}00\\,\\text{m}$ päässä hilasta. Sillä ensimmäisen kertaluvun maksimit $k = 1$ ja $k = -1$ ovat $66{,}8\\,\\text{cm}$ päässä toisistaan. Kuinka monta viivaa hilassa on millimetrillä?",
       "answer": 595.4827,
       "unit": "1/mm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1044, "feedback": "Tarkista etäisyys $x$. Annettu väli on maksimista $k = -1$ maksimiin $k = 1$."},
+        {"value": 627.8, "feedback": "Käytit tangenttia sinin tilalla. Laske ensin kulma."}
+      ]
     },
     {
       "id": "fy7-13-L2-04",
@@ -172,7 +200,11 @@
       "text": "Valkoisessa valossa on kaikkia aallonpituuksia välillä $400$–$700\\,\\text{nm}$. Valo osuu kohtisuoraan hilaan, jossa on $300$ viivaa millimetrillä. Varjostin on $1{,}00\\,\\text{m}$ päässä hilasta kohtisuorassa valoa vastaan. Kuinka leveä ensimmäisen kertaluvun spektri on varjostimella? Toisin sanoen: kuinka kaukana toisistaan sen violetti reuna ja punainen reuna ovat? Anna vastaus senttimetreinä.",
       "answer": 9.3916,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 21.48, "feedback": "Tämä on yhden reunan etäisyys keskeltä. Kysytään spektrin leveyttä."},
+        {"value": 12.09, "feedback": "Tämä on yhden reunan etäisyys keskeltä. Kysytään spektrin leveyttä."}
+      ]
     },
     {
       "id": "fy7-13-L2-05",
@@ -340,7 +372,10 @@
       "text": "Hilaan osuu kohtisuoraan valkoista valoa, jossa on kaikkia aallonpituuksia välillä $400$–$700\\,\\text{nm}$. Toisen kertaluvun spektrin punainen reuna ($700\\,\\text{nm}$) on samassa suunnassa kuin erään toisen aallonpituuden kolmannen kertaluvun maksimi. Kuinka suuri tämä aallonpituus on? Mitä tulos kertoo toisen ja kolmannen kertaluvun spektreistä? Anna vastaus nanometreinä.",
       "answer": 466.6667,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1050, "feedback": "Suhde on väärin päin. Kummalla kertaluvulla aallonpituus on pienempi?"}
+      ]
     },
     {
       "id": "fy7-13-L3-02",
@@ -348,7 +383,10 @@
       "text": "Opiskelija tutkii CD-levyä heijastushilana. Hän tekee pahviseen varjostimeen reiän. Hän ohjaa punaisen laserin säteen, jonka aallonpituus on $650\\,\\text{nm}$, reiän läpi kohtisuoraan levyn pintaan. Levystä heijastuvia säteitä ei saa suunnata silmiin. Varjostin on levyn suuntainen ja $10{,}0\\,\\text{cm}$ päässä levystä.\n\nLevystä heijastuneet ensimmäisen kertaluvun maksimit näkyvät varjostimella reiän molemmin puolin. Ne ovat $89\\,\\text{mm}$ päässä toisistaan.\n\nKuinka suuri on levyn vierekkäisten raitojen etäisyys? Anna vastaus mikrometreinä.",
       "answer": 1.5988,
       "unit": "µm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.9777, "feedback": "Tarkista etäisyys $x$. Annettu väli on maksimista toiseen."}
+      ]
     },
     {
       "id": "fy7-13-L3-03",

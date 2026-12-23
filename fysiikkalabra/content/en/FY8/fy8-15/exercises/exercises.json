@@ -6,7 +6,8 @@
       "text": "The baryon $\\Delta^{++}$ is made of three $u$ quarks. Calculate its charge as a multiple of the elementary charge $e$. Quark charges: $u$ ($+\\tfrac{2}{3}e$), $d$ and $s$ ($-\\tfrac{1}{3}e$); the charge of an antiquark is opposite.",
       "answer": 2,
       "unit": "e",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy8-15-L1-02",
@@ -15,7 +16,8 @@
       "text": "The antiproton $\\bar{p}$ is made of the antiquarks $\\bar{u}\\,\\bar{u}\\,\\bar{d}$. Calculate its charge as a multiple of the elementary charge $e$. Quark charges: $u$ ($+\\tfrac{2}{3}e$), $d$ and $s$ ($-\\tfrac{1}{3}e$); the charge of an antiquark is opposite.",
       "answer": -1,
       "unit": "e",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy8-15-L1-03",
@@ -23,7 +25,8 @@
       "text": "The antineutron is made of three antiquarks $\\bar{u}\\,\\bar{d}\\,\\bar{d}$. What is its baryon number $B$?",
       "answer": -1,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy8-15-L1-04",
@@ -114,7 +117,8 @@
       ],
       "answer": 1,
       "unit": "e",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy8-15-L1-09",
@@ -165,7 +169,8 @@
       "text": "The figure shows the elementary particles of the standard model as boxes, and the charge of each particle is marked. Each box is one particle, and antiparticles are not counted.\n\na) Read from the figure how many boxes are electrically neutral particles.\n\nb) How many of these neutral particles are leptons?\n\nThe answer box takes the result of part a).",
       "answer": 7,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     }
   ],
   "level2": [
@@ -184,7 +189,10 @@
       "text": "The lambda baryon $\\Lambda^0$ decays by the reaction $\\Lambda^0 \\to p + \\pi^-$. How much energy is released in the decay? The masses are $m_\\Lambda = 1115.683\\,\\tfrac{\\text{MeV}}{c^2}$, $m_p = 938.272\\,\\tfrac{\\text{MeV}}{c^2}$ and $m_\\pi = 139.570\\,\\tfrac{\\text{MeV}}{c^2}$ (Particle Data Group 2024). Answer in megaelectronvolts.",
       "answer": 37.84,
       "unit": "MeV",
-      "tolerance": 0.005
+      "tolerance": 0.005,
+      "mistakes": [
+        {"value": 177.4, "feedback": "Check how many particles the decay produces. Every mass counts."}
+      ]
     },
     {
       "id": "fy8-15-L2-03",
@@ -192,7 +200,10 @@
       "text": "A gamma photon can turn into an electron and a positron close to an atomic nucleus if its energy is at least the sum of the rest energies of the electron and the positron, $2 \\cdot 0.511\\,\\text{MeV}$. What is the greatest possible wavelength of such a photon? Answer in picometres.\n\nConstants: $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{MeV} = 10^{6}\\,\\text{eV}$, $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$ and $1\\,\\text{pm} = 10^{-12}\\,\\text{m}$.",
       "answer": 1.21,
       "unit": "pm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.427, "feedback": "The photon has to create two particles. What is the smallest energy it needs?"}
+      ]
     },
     {
       "id": "fy8-15-L2-04",
@@ -213,6 +224,7 @@
       "answer": 5,
       "unit": "",
       "tolerance": 0.02,
+      "exact": true,
       "data": {
         "caption": "Quark combinations",
         "columns": [
@@ -263,6 +275,7 @@
       "answer": 3,
       "unit": "",
       "tolerance": 0.02,
+      "exact": true,
       "data": {
         "caption": "Reactions",
         "columns": [
@@ -363,7 +376,10 @@
       "text": "In science fiction, spaceships run on antimatter. How much energy would be released when $1.0\\,\\text{g}$ of antimatter annihilates with $1.0\\,\\text{g}$ of ordinary matter and all the mass turns into the energy of radiation ($c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$)?",
       "answer": 1.8,
       "unit": "10¹⁴ J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.8988, "feedback": "Both the antimatter and the matter disappear in the annihilation. How much mass turns into energy in total?"}
+      ]
     },
     {
       "id": "fy8-15-L3-03",
@@ -372,7 +388,8 @@
       "text": "Extension task.\n\nAntineutrinos were first observed in 1956 next to a nuclear reactor by the reaction $\\bar{\\nu}_e + p \\to n + X$. Deduce from the conservation of charge, baryon number and lepton number which particle $X$ is. What is the lepton number $L$ of the particle $X$?",
       "answer": -1,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy8-15-L3-04",
@@ -413,7 +430,11 @@
             "2.615"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 1.593, "feedback": "This is the total kinetic energy. How many particles share it?"},
+        {"value": 1.308, "feedback": "Part of the photon energy goes into creating the particles. How much?"}
+      ]
     },
     {
       "id": "fy8-15-L3-05",
@@ -424,7 +445,7 @@
         "experiment",
         "model"
       ],
-      "text": "Extension task.\n\nIn a bubble chamber picture (an imaginary measurement, described in words) a negative pion $\\pi^-$ hits a hydrogen nucleus, that is a proton $p$. No track leaves the collision point.\n\nA little further away, at two different places, a V-shaped pair of tracks starts: at place 1 the pair is a proton and a negative pion, at place 2 a positive and a negative pion. In both pairs the tracks curve in opposite directions in the magnetic field of the chamber.\n\nThe researcher’s interpretation is that the collision produced two uncharged particles, $\\Lambda^0$ and $K^0$, which decayed at the tips of the V.\n\nThe quark composition and the masses of the particles are in the table.\n\na) Show that the reaction $\\pi^- + p \\to \\Lambda^0 + K^0$ conserves charge and baryon number and that the net numbers of the $u$, $d$ and $s$ quarks are the same on both sides of the reaction. An antiquark reduces the net number by one.\n\nb) Calculate the energy released when $K^0$ decays by the reaction $K^0 \\to \\pi^+ + \\pi^-$. Answer in megaelectronvolts.\n\nc) Explain why no track leaves the collision point and why the arms of the V curve in opposite directions.\n\nThe answer box takes the result of part b).",
+      "text": "Extension task.\n\nIn a bubble chamber picture (an imaginary measurement, described in words) a negative pion $\\pi^-$ hits a hydrogen nucleus, that is a proton $p$. No track leaves the collision point.\n\nA little further away, at two different places, a V-shaped pair of tracks starts: at place 1 the pair is a proton and a negative pion, at place 2 a positive and a negative pion. In both pairs the tracks curve in opposite directions in the magnetic field of the chamber.\n\nThe researcher’s interpretation is that the collision produced two uncharged particles, $\\Lambda^0$ and $K^0$, which decayed at the vertices of the two Vs.\n\nThe quark composition and the masses of the particles are in the table.\n\na) Show that the reaction $\\pi^- + p \\to \\Lambda^0 + K^0$ conserves charge and baryon number and that the net numbers of the $u$, $d$ and $s$ quarks are the same on both sides of the reaction. An antiquark reduces the net number by one.\n\nb) Calculate the energy released when $K^0$ decays by the reaction $K^0 \\to \\pi^+ + \\pi^-$. Answer in megaelectronvolts.\n\nc) Explain why no track leaves the collision point and why the arms of the V curve in opposite directions.\n\nThe answer box takes the result of part b).",
       "answer": 218.5,
       "unit": "MeV",
       "tolerance": 0.005,

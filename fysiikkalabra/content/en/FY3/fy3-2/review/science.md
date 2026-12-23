@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 963273a6027383af
+CONTENT-HASH: 3814541b4a010ebd
 
 ## Blocking
+None.
 
 ## Polish
-- Polish items from round 1 (crane caption "potential energy", the "within the accuracy of the measurement" wording, the sim-spec heat-into phrase, P readout precision) are not part of this delta. They stay optional.
+1. inquiry.json, conclusion prompt: it asks only about prediction 2, although prediction 1 is tested too.
+2. inquiry.json, prediction 1 feedback: doubling both force and distance is only one way to get four times the work.
 
 ## Checked
-- Delta only: inquiry.json check-3 `model` now begins "When the lift rises at a constant speed, its lifting force is equal to the weight of the load". This states the condition under which F = G holds. It is the missing condition (B), now added, and is correct.
-- Consistency: the condition fits the rest of the model answer. "A lift that is twice as fast needs twice the power" (P = Fv with F = G) holds at constant speed. W = Gh still does not depend on time. It agrees with the theory's steady-lifting figure (F = G drawn as equal arrows) and with the criteria of check-3.
-- Scope: no E_k, Newton's laws or vectors are added. "Constant speed" is a stated condition, not FY4 dynamics.
-- No numbers, symbols or other activities changed. My round-1 recomputation still stands.
-- Hash checked at start and end (963273a6027383af, --lang en).
+- Work and power recomputed: 4.0 J; 600 and 1200 J; 120, 30 and 240 W; ratio 3; 98, 590 and 490 J; 180 J (mistakes 240 and 120); exit ticket 20 J.
+- W = Fs is stated for a constant force in the direction of motion; the area rule is consistent with it.
+- Joule's experiment table: losses about 1 %, in the right direction.
+- Scope: no kinetic or potential energy and no cos α.
+- Experiments isolate the varied parameter.
+- Simulation run: at F = 60 N, s = 10 m, t = 5 s it gives W = 600 J and P = 120 W; the button starts the run from the keyboard; work done rises linearly with distance; no page errors.
+- Limits: the preview page used was the Finnish one (same sim.js; the English build had not finished); captures were not viewed, figures were judged from their source and coordinates.

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: de64c6015046f816
-Mode: delta (round 3)
+CONTENT-HASH: b788ae7373d7ce91
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY4/fy4-10/exercises/solutions.md:65 (ice-hockey Kaava) — "joten $\Delta E$ on sama kuin $\tfrac12 m_1 v_1^2 - \tfrac12 (m_1 + m_2)\,v'^2$" turns the final symbolic equation into words. A display formula reads more clearly, and the shared layout could wrap it on a phone. The earlier items (the capital after the semicolon "; Kappaleiden …", "joten …, joten …", the ballistic pendulum's equation in words, the L2-10 items) are still open. This change does not touch them.
 
 ## Checked
-- Hash de64c6015046f816 at the start and the end.
-- The only change is "$\Delta E = \tfrac12 m_1 v_1^2 - \dots$" → "$\Delta E$ on sama kuin …". The physics is unchanged and right: in a completely inelastic collision, the decrease in kinetic energy is $E_\text{k,ennen} - E_\text{k,jälkeen}$ with $v_2 = 0$.
-- Recomputed: $v' = 85 \cdot 6{,}0 / 160 = 3{,}1875\,\text{m/s}$ and $\Delta E = 1530\,\text{J} - 812{,}8\,\text{J} = 717{,}2\,\text{J}$. These are unchanged.
-- No number, answer, unit or tolerance changed.
-- Captures opened: none. I judged from the diff and the packet.
+- Delta only: L2-05 wording (task b and solution) and the four mistake hints of L3-06, judged with task, figure data and solution.
+- L2-05 recomputed: remaining share 98 %, 61 % and 73 %; experiment 3 separates and loses 27 %, so "inelastic but not perfectly inelastic" is right and matches the glossary (no "partially elastic" class is left in FY4).
+- Principle: elastic / perfectly inelastic / otherwise inelastic covers all cases and does not overlap in the solution.
+- L3-06 recomputed from the graph: v = 0.60, v' = 0.20 m/s, m_B = 0.60 kg, 0.054 − 0.018 = 0.036 J.
+- Mistakes: 0.054 = energy before; 0.018 = energy after, or the change with v' read as 0.40/1.0; 0.048 = mass of B left out; 0.024 = ½·0.30·(0.60 − 0.20)², or v' read as 1.00/3.0. Each two-part hint is true for both its sources.
+- No mistake value lies in the 3 % band of 0.036 or of another mistake; no answer, unit or tolerance changed.

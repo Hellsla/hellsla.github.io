@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1e59a6c2919099cf
+CONTENT-HASH: b566df0bfe42f8c0
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Ennusta figure cards — neighbouring cards' graphs start at different heights (option text length) — align figures to card bottom in the shared component (carried over).
-- [Minor] theory-1280 — the photo floats beside the "Fotonin neljä mallia" heading, leaving blank space above the heading at 1280 px — acceptable, optional: clear the float before the heading.
+- [Minor] section "Valo työntää pintaa", last sentence — the stacked inline fraction with units is small at 360 px — put the force calculation on its own display line.
 
 ## Checked
-- Delta: opened theory-1280-1 and theory-1280-2 (photo, new caption "…ja se erottaa paljon pienempiä yksityiskohtia kuin valomikroskooppi." plus credit line) and sim-t50-1280 (new sim drawing: source, slits, screen, histogram, model line, labels legible, nothing clipped). Caption is fluent Finnish, glossary-consistent, and the photo has alt text. Layout intact around it. The 390 px photo and the 360 px captures were not opened separately.
+- Delta: redrawn hero (the webp itself and own captures at 360 and 1280 px): the screen stripes are now horizontal, matching the slits and the alt text.
+- New section "Valo työntää pintaa" (h-1-360, c-2): equation, symbol list and units render, nothing clipped.
+- Simulation at 360 px (s-0-360), initial state: sim.js change adds no visible element; no overflow.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

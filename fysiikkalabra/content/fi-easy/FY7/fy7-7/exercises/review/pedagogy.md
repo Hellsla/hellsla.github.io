@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9504f73fe260955f
+CONTENT-HASH: 593bb6ca7e337721
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- exercises.json:338 — "kun käämi on kohtisuorassa kenttää vastaan" drops "taso", which changes what is perpendicular — "Mikä jännite on alussa ($t = 0$), kun käämin taso on kohtisuorassa kenttää vastaan? Valitse funktio sen mukaan."
 
 ## Checked
-- Delta judged: in the L2 sanity check of solutions.md the number "1200" now carries its unit (1200 r/min). The student sees that the quantity is a rotation rate in r/min and not hertz, which makes the 60-fold warning clearer.
-- Physics unchanged: 1200 r/min = 20 Hz, so using 1200 as hertz gives a 60-fold result, as stated.
-- Unit style is consistent with the rest of the set (\,\text{r/min}, thin space).
-- Levels, counts, task wording, figures and the earlier PASS are untouched.
+- Delta: the new mistake values each match a recognisable error; short plain-language feedback names or prompts it without giving the answer.
+- L2-04 question reworded: percentage asked clearly, data unchanged.
+- L1-09 graph C feedback: "huippuarvo on √2-kertainen teholliseen arvoon verrattuna" is correct.
+- Dynamo principle now argues from unchanging flux and a rotating magnet; readable.
+- Language checked: fi-easy.

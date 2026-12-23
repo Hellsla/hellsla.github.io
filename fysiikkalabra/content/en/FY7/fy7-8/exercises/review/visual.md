@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2d5871271805ce79
-SCOPE: delta numbers,reflow from c6b17c0a5ccb80ab base c48271b
+CONTENT-HASH: 4de3cb390991bafe
 
 ## Blocking
 - none
@@ -9,9 +8,8 @@ SCOPE: delta numbers,reflow from c6b17c0a5ccb80ab base c48271b
 - none
 
 ## Checked
-- Delta, 1280 px captures with every solution open: fy7-8-open-exercises-L3-1280-3 and -4 (neighbouring Formula blocks, unchanged); L3-1280-5, -6, -7 (task 8-22: extended Formula chain E = P_h t = RP^2 t/U^2 and the factored saving render as aligned rows); L2-1280-11 and -12 (graph task, R = 0.030 U^2/P last row legible). No overflow, clipping or red KaTeX.
-- Not opened: other L2/L3 captures (unchanged tasks).
-- Hash identical at start and end.
+- Delta: fy7-8 open-exercises captures at 1280 px (montage 8-14 to 8-18): "becomes internal energy" task, choice feedback, graph, chains.
+- Feedback strings shown only after a wrong answer were read in the packet diff, not in captures.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5

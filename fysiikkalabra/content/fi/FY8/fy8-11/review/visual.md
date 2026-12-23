@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 38a186d8dd39d504
+CONTENT-HASH: cf4dd39c54706019
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- [Minor] figure "reaktori" — the condenser box has no label, though the alt text names "lauhdutin" — add "lauhdutin" beside it.
 
 ## Checked
-- Delta: sim.js only (gradient water, rods and neutrons, glow round a fission flash, halo at the current generation on the graph). Opened fy8-11-sim-390 and fy8-11-sim-1280.
-- The reactor core reads clearly, neutrons stay distinct from the rods, and the orange fission and graph halo do not hide the marker. Graph axes, ticks and labels are LaTeX and unclipped. Readout, controls and the opened-state summary are intact at both widths, with no overflow.
-- Colours keep their meaning (control rods grey, fuel rods orange). The rest of the page is unchanged, so I did not re-judge it.
+- Delta: redrawn figure "reaktori" with the lowered "merivesi" label, own captures at 360 and 1280 px (f-0): no overlap with the seawater arrows, loops and labels readable, matches the alt text.
+- Also captured the fission and mass-balance figures (f-1, f-2) as the neighbouring pictures: intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5

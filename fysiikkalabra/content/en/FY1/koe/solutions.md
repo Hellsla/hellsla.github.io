@@ -10,7 +10,7 @@
 **Justification:** The seven base quantities of the SI system are length, mass, time, electric current, temperature, amount of substance and luminous intensity. Speed, density and area are derived quantities, defined using the base quantities: density, for example, using mass and volume, and volume in turn using length.
 
 ### d)
-**Justification:** The product $\rho V$ is a mass, so $\dfrac{m}{\rho V}$ is a number with no unit. The unit of the expression $\dfrac{m\,s}{\rho V t}$ is therefore the same as that of the quotient $\dfrac{s}{t}$, that is, $\text{m/s}$. The units of the others are $\dfrac{\rho V}{m\,t}$: $\tfrac{1}{\text{s}}$, $\dfrac{\rho\,s}{m\,t}$: $\tfrac{1}{\text{m}^2 \cdot \text{s}}$ and $\dfrac{m\,t}{\rho V s}$: $\tfrac{\text{s}}{\text{m}}$.
+**Justification:** The product $\rho V$ is a mass, so $\dfrac{m}{\rho V}$ is a number with no unit. The unit of the expression $\dfrac{m\,s}{\rho V t}$ is therefore the same as that of the quotient $\dfrac{s}{t}$, that is, $\text{m/s}$. The units of the other expressions are: $\dfrac{\rho V}{m\,t}$ gives $\tfrac{1}{\text{s}}$, $\dfrac{\rho\,s}{m\,t}$ gives $\tfrac{1}{\text{m}^2 \cdot \text{s}}$ and $\dfrac{m\,t}{\rho V s}$ gives $\tfrac{\text{s}}{\text{m}}$.
 
 ### e)
 **Justification:** The prefix nano is $10^{-9}$, so $45\,\text{nm} = 45 \cdot 10^{-9}\,\text{m}$, that is, $4.5 \cdot 10^{-8}\,\text{m}$. The option $4.5 \cdot 10^{-5}\,\text{m}$ arises if nano is confused with micro ($10^{-6}$).
@@ -224,10 +224,10 @@ The relative uncertainty of Elina's speed is $\tfrac{0.2}{3.2} \approx 6\,\%$, b
 ### a)
 **Find:** what is done with the result $16.8\,\text{s}$ and why
 **Principle:** A gross error is a single mistake that shows as a result clearly different from the others. The result is checked, and it is left out only if the cause of the error is found.
-**Model answer:** Five results lie between $13.9$ and $14.5\,\text{s}$, but $16.8\,\text{s}$ is more than $2\,\text{s}$ greater, which the variation of the reaction time does not explain. One swing takes about $1.42\,\text{s}$, and $16.8\,\text{s} : 1.42\,\text{s} \approx 12$: the timer has probably counted two swings too many. The result is checked with the timer; when the cause is confirmed, the result is left out of the mean, and leaving it out with the reasons is recorded in the report.
+**Model answer:** Five results lie between $13.9$ and $14.5\,\text{s}$, but $16.8\,\text{s}$ is more than $2\,\text{s}$ greater, which the variation of the reaction time does not explain. One swing takes about $1.42\,\text{s}$, and $16.8\,\text{s} : 1.42\,\text{s} \approx 12$: the person timing has probably counted two swings too many. The result is checked with the person who did the timing; when the cause is confirmed, the result is left out of the mean, and leaving it out with the reasons is recorded in the report.
 
 ### b)
-**Given:** $t_{10}$: $14.2$; $14.5$; $13.9$; $14.4$; $14.1\,\text{s}$ (gross error removed)
+**Given:** the results $t_{10}$ of students $1$–$5$: $14.2$; $14.5$; $13.9$; $14.4$; $14.1\,\text{s}$
 **Find:** the duration of one swing $T$ and its uncertainty $\Delta T$
 **Principle:** The mean of the repeats is the best estimate. In this course the spread of the results is estimated by half of the range, and it is used as a cautious estimate of the uncertainty. One swing is a tenth of the time of ten swings, so both the mean and the uncertainty are divided by ten.
 **Formula:** $$\begin{aligned} \bar{t}_{10} &= \dfrac{t_1 + \dots + t_5}{5} \\ \Delta t_{10} &= \dfrac{t_\text{max} - t_\text{min}}{2} \\ T &= \dfrac{\bar{t}_{10}}{10} \\ \Delta T &= \dfrac{\Delta t_{10}}{10} \end{aligned}$$
@@ -239,7 +239,7 @@ The relative uncertainty of Elina's speed is $\tfrac{0.2}{3.2} \approx 6\,\%$, b
 ### c)
 **Find:** why the duration of ten swings is measured
 **Principle:** The biggest source of error in a time taken by hand is the reaction time when starting and stopping the clock.
-**Model answer:** The variation of the reaction time, about $0.1$–$0.2\,\text{s}$, is about the same whether one or ten swings are measured. Of the time $1.4\,\text{s}$ of one swing it would be $7$–$14\,\%$. When ten swings are measured and the result is divided by ten, the same error is shared by ten swings, and the error per swing is only a tenth. The relative uncertainty therefore becomes a tenth.
+**Model answer:** The variation of the reaction time, about $0.1$–$0.2\,\text{s}$, is about the same whether one or ten swings are measured. Of the time $1.4\,\text{s}$ of one swing it would be $7$–$14\,\%$. When ten swings are measured and the result is divided by ten, the same error is shared by ten swings, and the error per swing is only a tenth. The relative uncertainty therefore falls to a tenth of its previous value.
 
 ### d)
 **Find:** the kind of error and whether repeating reveals it
@@ -274,14 +274,14 @@ The relative uncertainty of Elina's speed is $\tfrac{0.2}{3.2} \approx 6\,\%$, b
 **Principle:** The volume is the difference of two readings, so in the worst case the errors of both readings change it in the same direction. The extreme values of the density are calculated with the extreme values of the volume.
 **Formula:** $$\begin{aligned} \rho &= \dfrac{m}{V} \\ \rho_\text{min} &= \dfrac{m}{V + \Delta V} \\ \rho_\text{max} &= \dfrac{m}{V - \Delta V} \\ \Delta V &= 2 \cdot 0.5\,\text{ml} \end{aligned}$$
 **Conversions:** $\Delta V = 1.0\,\text{ml} = 1.0\,\text{cm}^3$, so $V$ is $11.5$–$13.5\,\text{cm}^3$.
-**Substitution:** $\rho_\text{min} = \dfrac{96\,\text{g}}{13.5\,\text{cm}^3} \approx 7.11\,\tfrac{\text{g}}{\text{cm}^3}$ and $\rho_\text{max} = \dfrac{96\,\text{g}}{11.5\,\text{cm}^3} \approx 8.35\,\tfrac{\text{g}}{\text{cm}^3}$
+**Substitution:** $\rho_\text{min} = \dfrac{96\,\text{g}}{13.5\,\text{cm}^3} \approx 7.11\,\tfrac{\text{g}}{\text{cm}^3}$ and $\rho_\text{max} = \dfrac{96\,\text{g}}{11.5\,\text{cm}^3} \approx 8.348\,\tfrac{\text{g}}{\text{cm}^3}$
 **Answer:** The density is probably between $7.1$ and $8.3\,\text{g/cm}^3$. The density of brass, $8.5\,\text{g/cm}^3$, is just outside the interval, so brass is unlikely, but only narrowly. A certain distinction from steel would need a more accurate measurement.
 **Reasonableness:** The uncertainty of the volume is $\tfrac{1.0}{12.5} = 8\,\%$, so the uncertainty of the density is also about $8\,\%$, that is, about $0.6\,\text{g/cm}^3$, which fits the interval.
 
 ### d)
 **Find:** ways to improve the measurement
 **Principle:** The result is limited by the measurement of the volume: a small change in volume is read from a coarse scale.
-**Model answer:** Use more screws, for example a hundred, so the water surface rises by about $60\,\text{ml}$ and the relative share of the same reading precision drops to a fifth. Use a narrower measuring cylinder with a denser scale. No air bubbles may stay on the screws, as they would increase the volume, and the screws are weighed dry before immersing.
+**Model answer:** Use more screws, for example a hundred, so the water surface rises by about $60\,\text{ml}$ and the relative uncertainty caused by the same reading precision drops to a fifth. Use a narrower measuring cylinder with a denser scale. No air bubbles may stay on the screws, as they would increase the volume, and the screws are weighed dry before immersing.
 
 ### Yleisiä virheitä
 - The final reading of the water, $62.5\,\text{ml}$, is taken as the volume and not the difference.
@@ -365,7 +365,7 @@ The relative uncertainty of Elina's speed is $\tfrac{0.2}{3.2} \approx 6\,\%$, b
 **Conversions:** Not needed.
 **Substitution:** $g = \dfrac{3.87\,\tfrac{\text{m}}{\text{s}} - 0\,\tfrac{\text{m}}{\text{s}}}{0.40\,\text{s} - 0\,\text{s}} \approx 9.7\,\tfrac{\text{m}}{\text{s}^2}$
 **Answer:** $g \approx 9.7\,\text{m/s}^2$, two significant figures, because the time interval $0.40\,\text{s}$ is given with two. The result is about $1\,\%$ smaller than $9.81\,\text{m/s}^2$.
-**Reasonableness:** The difference is small: the accuracy of the video analysis is a few per cent, and air resistance slows the ball down slightly too. A least-squares fit gives $9.70\,\text{m/s}^2$.
+**Reasonableness:** The difference is small: the accuracy of the video analysis is a few per cent, and air resistance slows the ball down slightly too. A least-squares line through the origin gives $9.71\,\text{m/s}^2$.
 
 ### c)
 **Find:** why the graph of the filter is different
@@ -395,13 +395,9 @@ As the speed grows, air resistance grows, so the increase in the filter's speed 
 ## fy1-k7
 
 ### a)
-**Find:** a plan for determining the thickness of one sheet
-**Principle:** When the quantity to be measured is much smaller than the reading precision of the instrument, a common quantity of many identical objects is measured and divided by the number of objects.
-**Model answer:** The reading precision of the ruler is about $1\,\text{mm}$ and one sheet is much thinner, so the thickness of one sheet cannot be measured directly. The thickness of a stack of sheets is therefore measured and divided by the number of sheets. Then the uncertainty of the reading is shared by all the sheets and the relative uncertainty becomes smaller.
-
-The stack is pressed flat in the same way every time, for example by placing a book on top, so that the air between the sheets does not change the result.
-
-Several numbers of sheets are measured, an $(N, d)$ graph is drawn, and the thickness of one sheet is determined from the slope of the line: an outlying measurement shows in the graph at once.
+**Find:** the effect of two sources of error, their kind, and how they are noticed or avoided
+**Principle:** Random error shows as spread; systematic error shifts all results in the same direction.
+**Model answer:** Air between the sheets makes the stack thicker than the sheets together, so the measured thickness is too large. The error is systematic because it always makes the result too large. The effect is reduced by pressing the stack in the same way every time, for example under a book. If the zero of the ruler is wrong, every reading is off by the same amount in the same direction: the error is systematic. It shows in an $(N, d)$ graph whose line does not pass through the origin, and it is avoided by calculating the thickness as the difference of the readings at the bottom and the top of the stack.
 
 ### b)
 **Find:** the $(N, d)$ graph and a line fitted to it

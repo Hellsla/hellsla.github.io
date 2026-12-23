@@ -152,7 +152,7 @@ B &= \sqrt{B_1^2 + B_2^2} \\
 where $\theta$ is the angle between the total field and the field $\overline{B}_1$.
 
 ```pysahdy
-At a place where the horizontal component of the Earth's magnetic field is $30\,\mu\text{T}$, a magnet near the compass has a horizontal field of $40\,\mu\text{T}$ perpendicular to it. What is the magnitude of the total horizontal field?
+At a place where the horizontal component of the Earth's magnetic field is $30\,\mu\text{T}$, a magnet near the compass has a horizontal field of $40\,\mu\text{T}$ perpendicular to the horizontal component of the Earth's field. What is the magnitude of the total horizontal field?
 ---
 The total horizontal field follows from the Pythagorean theorem: $B = \sqrt{(30\,\mu\text{T})^2 + (40\,\mu\text{T})^2} = 50\,\mu\text{T}$.
 ```

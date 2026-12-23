@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 80e0d96fb6147360
+CONTENT-HASH: 08018b26017d9862
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] solutions.md Oletukset — "Painovoima ohitetaan" is fine; consider explaining "suuruusluokka" rule (kerroin yli 3) once in plain words in the task for S2 readers, e.g. "Pyöristä kymmenpotenssiksi: kerroin yli 3 siirtää seuraavaan".
+- [Minor] tehtävä 2-15 — "ionisuihkusta, joka muistuttaa magnesiumia" on S2-lukijalle epäselvä — esim. "Suihkun ionien massat ovat lähellä magnesiumin ionien massoja."
+- [Minor] solutions.md 2-14, Järkevyys — uusi kappale alkaa "Sen massa…", viittaus jää edelliseen kappaleeseen — "H$^-$-ionin massa…".
 
 ## Checked
-- Delta: new order-of-magnitude exercise L2-11 (part 15 task and options, 16-17 solution), captures fy7-2-open-exercises-L2-1280-15/16/17 opened at full size (KaTeX renders, units upright, powers of ten, aligned blocks, nothing clipped, feedback and solution inside the card). Only 1280 px captures exist for exercises.
-- Language: natural Selkeä suomi, glossary terms consistent, S2 phrasing clear.
+- Kierros 2: korjatut virhevihjeet (2π kahdesti, 1/2, g) ladottu KaTeXilla 390 px:ssä omaan kuvaan; ei virheitä.
+- Muu näkyvä sisältö ennallaan: kierroksen 1 kuvat stage-exercises-390-1 ja -2 sekä open-exercises-L2-1280-5 ja -6 (otettu ennen käärintää, joka muutti vain piilossa olevia vihjeitä).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

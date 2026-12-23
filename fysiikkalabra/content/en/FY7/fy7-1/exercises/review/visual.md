@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f08a4401ce1280bb
+CONTENT-HASH: e1b914c12d09a5ee
 
 ## Blocking
-- none
 
 ## Polish
 - none
 
 ## Checked
-- Delta (changed Formula/Kaava blocks, numbers/formulas): opened current full-size captures at 1280 px in the lesson folder review/shots: open-exercises-1280-2, open-exercises-L2-1280-8, open-exercises-L3-1280-5. Formula blocks render as aligned display blocks, with equals signs in one column, readable fractions and subscripts, no clipping or overflow, no red KaTeX; the card, the Conversions block and the following Substitution blocks keep their layout. Not every capture was opened; the unopened ones show the same component with other formulas.
-- Hash identical at start and end.
+- Delta: the new wrong-answer feedback texts in exercises.json.
+- Rendered preview/en/fy7-1.html myself at 390 and 1280 px and entered every listed mistake value (all 11 forms that have mistakes, the nine changed ones included): each feedback shows, no overflow, no page errors.
+- Opened the 390 px feedback cards of the nine changed tasks, and at 1280 px those for 51.19, 13 and 39.
+- Surrounding layout: fy7-1-stage-exercises-390-1.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish (English) 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish (English) 5 · accessibility 4

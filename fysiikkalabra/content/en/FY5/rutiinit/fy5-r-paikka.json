@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "nimi": "Position of an oscillator at time t",
+ "variantit": {
+  "sini": {
+   "tilanne": {
+    "*": "A body oscillates harmonically. The amplitude is ${{A}}\\,\\text{cm}$ and the period ${{T}}\\,\\text{s}$. At $t=0$ the body is at equilibrium and moving in the positive direction."
+   },
+   "kysymys": "What is the displacement of the body from equilibrium at $t={{t}}\\,\\text{s}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $A={{A}}\\,\\text{cm}$, $T={{T}}\\,\\text{s}$, $t={{t}}\\,\\text{s}$. Asked: the displacement $x$",
+    "**Principle.** When the motion starts at equilibrium in the positive direction, the position is a sine function.",
+    "**Formula.** $x=A\\sin\\left(\\dfrac{2\\pi t}{T}\\right)$",
+    "**Conversions.** No unit conversions are needed. Set the calculator to radians.",
+    "**Substitution.** $x={{A}}\\,\\text{cm}\\cdot\\sin\\left(\\dfrac{2\\pi\\cdot{{t}}\\,\\text{s}}{ {{T}}\\,\\text{s} }\\right)$",
+    "**Answer.** $x={{a}}\\,\\text{cm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The displacement cannot be larger than the amplitude."
+   ]
+  }
+ },
+ "virheet": {
+  "asteet": "The calculator is in degrees. The angle $\\dfrac{2\\pi t}{T}$ is in radians.",
+  "ilman-kaksipii": "The angle inside the sine is $\\dfrac{2\\pi t}{T}$, not $\\dfrac{t}{T}$ alone."
+ }
+}

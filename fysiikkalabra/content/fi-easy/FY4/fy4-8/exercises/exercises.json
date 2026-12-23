@@ -363,12 +363,18 @@
       "answer": 1.0,
       "unit": "m",
       "tolerance": 0.04,
-      "figure": "fy4-7/pallo-ek"
+      "figure": "fy4-7/pallo-ek",
+      "mistakes": [
+        {"value": 1.835, "feedback": "Tämä on korkeus, jossa pallo pysähtyy. Kysytyssä kohdassa pallo liikkuu vielä, joten sillä on liike-energiaa."},
+        {"value": 0.8155, "feedback": "Käytit vain toista nopeutta. Vertaa energiaa kahdessa kohdassa: alussa ja kysytyssä kohdassa."},
+        {"value": 0.2039, "feedback": "Käytit nopeuksien erotusta. Liike-energia riippuu nopeuden neliöstä. Vähennä energiat, älä nopeuksia."},
+        {"value": 0.5097, "feedback": "Potentiaalienergiassa tarvitaan myös massa. Saat massan kuvaajan pisteestä."}
+      ]
     },
     {
       "id": "fy4-8-L2-09",
       "level": 2,
-      "text": "Kuvassa ovat kelkan energiat rinteen yläpäässä ja alapäässä. Kelkka lähtee levosta. Se liukuu rinnettä pitkin matkan $6{,}0\\,\\text{m}$. Kelkkaan vaikuttavat paino ja tukivoima. Lisäksi siihen vaikuttaa kitka, jonka suuruus ei muutu. Kitka osoittaa rinnettä vastaan. Ilmanvastus jätetään huomiotta. Kuinka suuri on kitkavoima?",
+      "text": "Kuvassa ovat kelkan energiat rinteen yläpäässä ja alapäässä. Kelkka lähtee levosta. Se liukuu rinnettä pitkin matkan $6{,}0\\,\\text{m}$. Kelkkaan vaikuttavat paino ja tukivoima. Lisäksi siihen vaikuttaa kitka, jonka suuruus ei muutu. Kitka osoittaa liikkeen suuntaa vastaan. Ilmanvastus jätetään huomiotta. Kuinka suuri on kitkavoima?",
       "kind": [
         "data",
         "graph"
@@ -376,7 +382,12 @@
       "answer": 2.5,
       "unit": "N",
       "tolerance": 0.05,
-      "figure": "fy4-8/palkit-asteikko"
+      "figure": "fy4-8/palkit-asteikko",
+      "mistakes": [
+        {"value": 6.667, "feedback": "Osa alun energiasta on lopussa vielä liike-energiaa. Kitka vie vain sen energian, joka puuttuu mekaanisesta energiasta."},
+        {"value": 4.167, "feedback": "Vertaa mekaanista energiaa alussa ja lopussa. Kitkan työ on niiden ero."},
+        {"value": 15, "feedback": "Tämä on energia, joka kuluu kitkaan. Kysytään kitkavoimaa. Miten työ, voima ja matka liittyvät toisiinsa?"}
+      ]
     },
     {
       "id": "fy4-8-L2-10",

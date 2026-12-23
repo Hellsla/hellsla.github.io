@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "The capacitor as two charged plates: capacitance as the ratio of charge to voltage, the structure of a parallel-plate capacitor and the effect of a dielectric, energy as the area under the (Q, U) graph, charging and discharging qualitatively, and dielectric strength; the model explains why a flash charges slowly and flashes quickly.",
   "learn": [
-    "calculate the charge and capacitance of a capacitor, and the capacitance of a parallel-plate capacitor from its dimensions.",
+    "calculate the charge and capacitance of a capacitor, and the capacitance of a parallel-plate capacitor from its dimensions and dielectric.",
     "calculate the energy of a capacitor and explain how a dielectric changes the charge, the voltage and the energy.",
     "describe the charging and discharging of a capacitor and estimate the maximum allowed voltage from the dielectric strength."
   ],
@@ -576,9 +576,9 @@
       "title": "3. Explain the danger",
       "optional": true,
       "prompt": "The power supply of an old television has a capacitor with a capacitance of $220\\,\\mu\\text{F}$ and a voltage of $330\\,\\text{V}$. Explain why the capacitor can still be dangerous after the television has been disconnected from the mains, and how large its energy is.",
-      "model": "When the television is disconnected from the mains, there is no path between the plates of the capacitor along which the charge could move from one plate to the other, so the charge and the voltage are retained. The capacitor still has a voltage of $330\\,\\text{V}$, and its energy is $$\\begin{aligned} W &= \\tfrac{1}{2} C U^2 \\\\ &= \\tfrac{1}{2} \\cdot 220 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\cdot (330\\,\\text{V})^2 \\\\ &\\approx 12\\,\\text{J} \\end{aligned}$$. If a person touches both terminals, the capacitor discharges through the person's body, and the current is greatest at the very start. Therefore an opened device is not touched until the capacitor has been discharged.",
+      "model": "When the television is disconnected from the mains, there is no path between the plates of the capacitor along which the charge could move from one plate to the other, so the charge and the voltage are retained for a long time. The capacitor still has a voltage of $330\\,\\text{V}$, and its energy is $$\\begin{aligned} W &= \\tfrac{1}{2} C U^2 \\\\ &= \\tfrac{1}{2} \\cdot 220 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\cdot (330\\,\\text{V})^2 \\\\ &\\approx 12\\,\\text{J} \\end{aligned}$$. If a person touches both terminals, the capacitor discharges through the person's body, and the current is greatest at the very start. Therefore an opened device must not be touched until the capacitor has been discharged.",
       "criteria": [
-        "The answer states that the charge and the voltage of a disconnected capacitor are retained, because the charge has no path from one plate to the other.",
+        "The answer states that the charge and the voltage of a disconnected capacitor are retained for a long time, because the charge has no path from one plate to the other.",
         "The answer calculates the energy with the formula $W = \\tfrac{1}{2} C U^2$ and gets about $12\\,\\text{J}$.",
         "The answer states that on touching, the capacitor discharges through the body, and concludes that the capacitor must be discharged before the device is handled."
       ]

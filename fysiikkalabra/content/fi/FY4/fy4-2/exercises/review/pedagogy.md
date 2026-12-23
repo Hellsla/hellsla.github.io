@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 29d577a00a4f375b
+CONTENT-HASH: fdfc0ed93afdf0a3
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- solutions.md:180 (fy4-2-L3-04) — neljä kiihtyvyyttä on jaettu kahteen näyttölohkoon, joiden väliin jää yksinäinen "ja" — kaikki neljä riviä samaan aligned-lohkoon.
+- exercises.json:155 (fy4-2-L1-10, oikea vaihtoehto; myös solutions.md:247) — sääntöä "yli 3" ei selitetä — "Kerroin $8{,}8$ on suurempi kuin $\sqrt{10} \approx 3{,}2$, joten lähin kymmenpotenssi on $10^{3}\,\text{m}$."
+- exercises.json:138 (fy4-2-L1-10) — "Arvioi ensin päässä" lupaa toisen vaiheen, jota ei tule — "Arvioi päässä, minkä suuruusluokan matkan kone kulkee kiitotiellä."
 
 ## Checked
-- L1-10: the changed feedback of 10^2 m now shows 35 m/s · 25 s ≈ 875 m, which checks and repairs the slip (speed read as distance) instead of a loose "350 m in 10 s".
-- Järkevyys: the unclear "lähin mahdollinen alaraja" is removed, as polished; the sentence now reads correctly.
-- Answer 10^3 m, choices and tolerance unchanged and consistent.
+- L3-04 substitution: same numbers, signs, units and order as before; only the line layout changed.
+- The display rows read step by step, one acceleration per row; the note on unrounded velocities still follows them.
+- fi L3 capture at 1280 px: nothing clipped or overlapping.

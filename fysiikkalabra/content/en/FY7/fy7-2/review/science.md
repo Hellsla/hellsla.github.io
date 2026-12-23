@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 7bafaa8c8cf3e716
+CONTENT-HASH: 825a878296bfbc9d
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: the four option figures rendered in English: field out of the page, proton leaving upwards, so the force is to the right and the orbit curves right, as drawn; radii r/2, r, 2r, 4r to scale. r = mv : (qB) doubles with v; 10.4 → 20.9 cm agrees. One correct option, feedback right.
+- The added sentence (time of one revolution = length of the orbit divided by the speed) is right for the constant speed of the circular orbit and agrees with $r = mv : (qB)$.
+- The split prior-knowledge lines keep $F = |q|E$ and $W = |q|U$ with the right chapters; nothing lost.
+- The teacher-approved texts (figure descriptions, prior cards) read for physics: no error found.
+- Hash identical at the start and the end.

@@ -4,7 +4,7 @@
 **Periaate:** Kun varaus siirtyy potentiaalieron $U$ läpi, sähkökenttä tekee työn $qU$. Protoni on positiivinen ja kulkee positiiviselta levyltä negatiiviselle eli kohti pienempää potentiaalia. Siksi työ on positiivinen.
 **Kaava:** $W = qU$, missä $q = e$, joten $W = eU$
 **Muunnokset:** Ei tarvita: $1\,\text{C} \cdot 1\,\text{V} = 1\,\text{J}$.
-**Sijoitus:** $W = 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 240\,\text{V} = 3{,}845 \cdot 10^{-17}\,\text{J}$
+**Sijoitus:** $W = 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 240\,\text{V} = 3{,}8448 \cdot 10^{-17}\,\text{J}$
 **Vastaus:** $3{,}84 \cdot 10^{-17}\,\text{J}$. Vastauksessa on kolme merkitsevää numeroa kuten jännitteessä $240\,\text{V}$.
 **Järkevyys:** Elektronivoltteina työ on $240\,\text{eV}$, ja $$\begin{aligned} &240 \cdot 1{,}6 \cdot 10^{-19}\,\text{J} \\ &\approx 3{,}8 \cdot 10^{-17}\,\text{J} \end{aligned}$$. Yhden hiukkasen energia on hyvin pieni joulemäärä, kuten pitääkin.
 
@@ -149,10 +149,10 @@ Kenttä on ennallaan, koska nollakohdan siirto muuttaa kaikkia potentiaaleja yht
 **Annettu:** levyjen väli $d = 6{,}0\,\text{cm}$; taulukon pisteet $(x, V)$; negatiivinen levy on nollakohta, joten $V = 0$ kohdassa $x = 0$
 **Kysytty:** kentänvoimakkuus $E$ yksikössä $\text{V/m}$ ja levyjen välinen jännite $U$ voltteina
 **Periaate:** Homogeenisessa kentässä potentiaali kasvaa tasaisesti negatiivisesta levystä alkaen, $V = Ex$. Pisteet ovat siis suoralla, joka kulkee origon kautta. Suoran kulmakerroin on $E$. Mittaushajonta tasoittuu, kun suora sovitetaan kaikkiin pisteisiin pienimmän neliösumman menetelmällä. Silloin $E$ luetaan suoran kulmakertoimesta. Jännite on potentiaali positiivisella levyllä, eli $U = Ed$.
-**Taulukon tulkinta:** Pisteet nousevat tasaisesti ja ovat lähellä suoraa, mutta eivät aivan sen päällä. Origon kautta kulkevan sovitussuoran kulmakerroin on $k = \dfrac{\sum x V}{\sum x^2}$.
+**Taulukon tulkinta:** Pisteet nousevat tasaisesti ja ovat lähellä suoraa, mutta eivät aivan sen päällä. Piirretyltä suoralta luetaan piste, esimerkiksi $(5{,}0\,\text{cm};\ 25{,}1\,\text{V})$, jolloin $k = 25{,}1\,\text{V} : 5{,}0\,\text{cm} = 5{,}02\,\text{V/cm}$. Laskimen sovitus antaa $5{,}013\,\text{V/cm}$.
 **Kaava:** $E = k$ ja $U = Ed$
 **Muunnokset:** $1\,\text{V/cm} = 1\,\text{V} : 0{,}01\,\text{m} = 100\,\text{V/m}$ ja $d = 6{,}0\,\text{cm} = 0{,}060\,\text{m}$.
-**Sijoitus:** Summa $$\begin{aligned} \sum x^2 &= 1{,}0^2 + 2{,}0^2 + 3{,}0^2 \\ &+ 4{,}0^2 + 5{,}0^2 \\ &= 55{,}0\,\text{cm}^2 \end{aligned}$$ ja summa $$\begin{aligned} \sum xV &= 5{,}2 + 19{,}4 + 46{,}2 \\ &+ 78{,}4 + 126{,}5 \\ &= 275{,}7\,\text{V}\cdot\text{cm} \end{aligned}$$. Kulmakerroin on $$\begin{aligned} k &= 275{,}7 : 55{,}0 \\ &= 5{,}013\,\text{V/cm} \end{aligned}$$, joten $E = 5{,}013\,\text{V/cm} = 501\,\text{V/m}$ ja $U = Ed = 501\,\text{V/m} \cdot 0{,}060\,\text{m} = 30{,}1\,\text{V}$
+**Sijoitus:** $k = 5{,}013\,\text{V/cm}$, joten $E = 5{,}013\,\text{V/cm} = 501\,\text{V/m}$ ja $U = Ed = 501\,\text{V/m} \cdot 0{,}060\,\text{m} = 30{,}1\,\text{V}$
 **Vastaus:** a) $E \approx 5{,}0 \cdot 10^{2}\,\text{V/m}$; b) $U \approx 30\,\text{V}$ (laatikkoon $30{,}1\,\text{V}$). Tuloksessa on kaksi merkitsevää numeroa, kuten levyjen välissä $6{,}0\,\text{cm}$.
 **Järkevyys:** Sovitussuora antaa kohdassa $5{,}0\,\text{cm}$ arvon $25{,}1\,\text{V}$. Se on lähellä mitattua arvoa $25{,}3\,\text{V}$. Kohdassa $6{,}0\,\text{cm}$ suora antaa arvon $30{,}1\,\text{V}$. Positiivisen levyn potentiaali on sama kuin jännite $U$, koska nollakohta on negatiivisella levyllä.
 

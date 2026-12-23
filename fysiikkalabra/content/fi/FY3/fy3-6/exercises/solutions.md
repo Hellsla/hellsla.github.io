@@ -210,11 +210,9 @@ Rivi 2: $Q = c m \Delta T$ on oikein, koska levyn olomuoto ei muutu.
 
 Rivi 3: $450 \cdot 3{,}0 = 1350$ ja $1350 \cdot (-180) = -243\,000$, joten $Q = -243\,000\,\text{J}$ on oikein.
 
-Rivi 4 on väärin, koska negatiivinen lämpömäärä on mahdollinen: se kertoo, että levy luovuttaa energiaa.
+Rivi 4 on oikein: negatiivinen lämpömäärä tarkoittaa, että levy luovuttaa energiaa, joten levy luovuttaa ympäristöön $243\,\text{kJ}$.
 
-Oikein: levy luovuttaa ympäristöön $243\,\text{kJ}$.
-
-Tarkistus: levy jäähtyy, joten sen sisäenergia pienenee eikä se voi samalla vastaanottaa energiaa. Oikea vastaus on rivi 4.
+Tarkistus: levy jäähtyy, joten sen sisäenergia pienenee ja energiaa siirtyy levyltä ympäristöön. Laskussa ei ole virhettä.
 
 ## fy3-6-L3-01
 **Annettu:** vesi $m_\text{v} = 20\,\text{kg}$, $T_\text{v} = 10\,{}^\circ\text{C}$, tavoite $T = 40\,{}^\circ\text{C}$, $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; kivet $T_\text{k} = 300\,{}^\circ\text{C}$, $c_\text{k} = 800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; ei häviöitä eikä höyrystymistä
@@ -251,7 +249,8 @@ $$
 **Kysytty:** hiekan tilavuus $V_\text{h}$, johon varastoituu yhtä paljon energiaa kuin vesivarastoon
 **Periaate:** Kun varastoon siirtyy lämpömäärä $Q = c m \Delta T$, sen sisäenergia kasvaa saman verran, ja jäähtyessään se luovuttaa saman energian. Kun $Q$ ja $\Delta T$ ovat samat, lämpökapasiteetit $c m$ ovat samat. Tilavuus saadaan massasta tiheyden avulla.
 **Kaava:** $$\begin{aligned} Q_\text{h} &= Q_\text{v} \\
-c_\text{h} m_\text{h} \Delta T &= c_\text{v} m_\text{v} \Delta T \qquad (Q = c m \Delta T) \\
+c_\text{h} m_\text{h} \Delta T &= c_\text{v} m_\text{v} \Delta T \\
+&{}\qquad (Q = c m \Delta T) \\
 m_\text{h} &= \dfrac{c_\text{v} m_\text{v}}{c_\text{h}} \\
 \rho_\text{h} &= \dfrac{m_\text{h}}{V_\text{h}} \\
 V_\text{h} &= \dfrac{m_\text{h}}{\rho_\text{h}}
@@ -303,7 +302,7 @@ Samoin muille väleille: lämpömäärät ovat $16{,}2$, $12{,}7$, $9{,}05$, $7{
 
 c) Kaikki kuusi $k$:ta ovat välillä $0{,}58\ldots 0{,}61\,\tfrac{\text{W}}{\text{K}}$ eli alle $3\,\%$:n päässä keskiarvostaan, vaikka teho pienenee $36{,}7\,\text{W}$:sta $8{,}59\,\text{W}$:iin.
 
-Malli sopii mittauksiin hyvin; pienet erot johtuvat lämpötilalukemien $0{,}1\,{}^\circ\text{C}$:n tarkkuudesta.
+Malli sopii mittauksiin hyvin; pienet erot johtuvat mittausepävarmuudesta.
 
 Jäähtyminen hidastuu, koska luovutettu teho on verrannollinen lämpötilaeroon huoneeseen: veden lämpötilan laskiessa ero pienenee ja teho pienenee samassa suhteessa.
 **Järkevyys:** Ensimmäisen ja viimeisen välin tehojen suhde on $\dfrac{36{,}66}{8{,}59} \approx 4{,}3$ ja lämpötilaerojen suhde $\dfrac{61{,}25}{14{,}55} \approx 4{,}2$, joten teho todella seuraa lämpötilaeroa.

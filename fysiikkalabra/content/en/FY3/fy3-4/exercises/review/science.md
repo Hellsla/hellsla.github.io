@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: df3c5326e240cc62
+CONTENT-HASH: bd8f060baa444898
 
 ## Blocking
 
 ## Polish
-- solutions.md:239 (fy3-4-L1-09) — the conclusion still argues that $9.81\cdot10^{6}$ is closer to $10^{7}$ than to $10^{6}$, while the changed Principle gives the limit 3. Both give $10^{7}$ (C) — "the factor 9.81 is over 3, so $10^{7}\,\text{Pa}$".
-- solutions.md:279 (fy3-4-L2-09) — the row substitutes $1.01\cdot10^{5}\,\text{Pa}$ but writes $F = 1013\,\text{N}$; the shown value gives $1010\,\text{N}$ — write $1.013\cdot10^{5}\,\text{Pa}$ or $F \approx 1010\,\text{N}$. The order of magnitude does not change.
+- solutions.md:279 (fy3-4-L2-09) — the row substitutes 1.01·10⁵ Pa but writes F = 1013 N, which needs 101 325 Pa — write 1.013·10⁵ Pa or F ≈ 1010 N. Repeated; not part of this delta.
+- exercises.json:117 (fy3-4-L1-09) — the feedback and the solution apply the "factor greater than 3" rule, but the task text does not state it — add the same two sentences as in L2-09. Repeated; not part of this delta.
 
 ## Checked
-- Delta: only the Principle of fy3-4-L1-09 changed (the over-3 rule; earlier Polish item resolved). The rest was not reviewed again.
-- Recomputed: 1000 · 9.81 · 1000 = 9.81·10^6 Pa, 9.81 > 3 → 10^7 Pa = key.
-- Wrong options under the rule: 10 m → 9.8·10^4 → 10^5, 100 m → 10^6, 10 km → 10^8; each matches the solution and exactly one option is correct.
-- "A rough calculation is enough" holds: 9.8 is far from the limit 3.
-- fy3-4-L2-09 uses the same rule: 1013 N → 10^3 N; the extremes 665 N and 1365 N → 10^3 N.
-- answers.py runs. The hash was the same at the start and the end.
+- Delta review: L2-09 feedback of the 10⁵ N option; figure fy3-4/manometer (L2-07) and its English texts.
+- L2-09: 101 325 Pa · 1 m² = 1.01·10⁵ N, a hundred times the right 1013 N; the feedback names the error correctly.
+- Manometer rendered in English: gas side lower, open side higher, Δh from the reference level to the open surface, so p > p₀; agrees with the task and the solution.
+- The figure description gives the same information as the drawing and no value or formula.
+- L2-07 recomputed: mean 14.5 cm, ρgΔh = 1422 Pa = 1.42 kPa, total 102 kPa.
+- Hash the same at the start and the end.

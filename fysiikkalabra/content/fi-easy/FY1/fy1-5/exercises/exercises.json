@@ -234,7 +234,7 @@
         {
           "text": "Kuvaaja B",
           "figure": "fy1-5/pick-vt",
-          "feedback": "Tämä on $(t, v)$-kuvaaja. Pystyakselilla on nopeus $v$, ei paikka $s$. Siinä paikallaan seisominen on $v = 0$ ja tasainen kävely vaakasuora viiva. Paikan kuvaajassa vaakasuora viiva taas tarkoittaa paikallaan oloa. Tästä kuvaajasta ei näe, missä kävelijä on, eikä sitä, että hän on alussa kohdassa $6{,}0\\,\\text{m}$. Nopeuskuvaajanakaan B ei olisi oikein. Paikka pienenee paluumatkalla, joten nopeus $v = \\Delta s : \\Delta t = -1{,}0\\,\\text{m/s}$ on negatiivinen."
+          "feedback": "Tämä on $(t, v)$-kuvaaja. Pystyakselilla on nopeus $v$, ei paikka $s$. Siinä paikallaan seisominen on $v = 0$ ja tasainen kävely vaakasuora viiva. Paikan kuvaajassa vaakasuora viiva taas tarkoittaa paikallaan oloa. Tästä kuvaajasta ei näe, missä kävelijä on, eikä sitä, että hän on alussa kohdassa $6{,}0\\,\\text{m}$. B olisi väärin myös nopeuden kuvaajana. Paikka pienenee paluumatkalla, joten nopeus $v = \\Delta s : \\Delta t = -1{,}0\\,\\text{m/s}$ on negatiivinen."
         },
         {
           "text": "Kuvaaja C",
@@ -283,7 +283,7 @@
       "reasons": [
         {
           "text": "Aika on matka jaettuna vauhdilla, $t = s/v$. Tulos muutetaan tunneista sekunneiksi.",
-          "feedback": "Oikein: $t = s/v$ antaa $36\\,\\text{h}$. Kun $1\\,\\text{h} = 3600\\,\\text{s}$, tulos on sekunteina.",
+          "feedback": "Oikein: $t = s/v$ antaa $36\\,\\text{h}$. Tulos muunnetaan sekunneiksi: $1\\,\\text{h} = 3600\\,\\text{s}$.",
           "correct": true
         },
         {
@@ -330,7 +330,7 @@
     {
       "id": "fy1-5-L3-04",
       "level": 3,
-      "text": "Pyöräilijän paikka $s$ radan alusta mitattiin videoanalyysillä eli videokuvasta kuva kuvalta mittaamalla ajan $t$ funktiona. Piirrä pisteistä kuvaaja.\n\nPyöräilijän nopeus muuttuu kesken matkan. Siksi liikettä ei voi mallintaa yhdellä suoralla. Etsi taulukosta hetki, jolloin nopeus muuttuu. Mallinna liike kahtena tasaisena osana.\n\nLaske mallin avulla pyöräilijän keskinopeus aikavälillä $5{,}0\\text{–}35\\,\\text{s}$. Keskinopeus on paikan muutos jaettuna aikavälin pituudella. Hetkeä $35\\,\\text{s}$ ei ole taulukossa. Miksi keskinopeus ei ole osien nopeuksien keskiarvo?",
+      "text": "Pyöräilijän paikka $s$ radan alusta mitattiin ajan $t$ funktiona videoanalyysillä. Videoanalyysissä paikka mitataan videosta kuva kuvalta. Piirrä pisteistä kuvaaja.\n\nPyöräilijän nopeus muuttuu kesken matkan. Siksi liikettä ei voi mallintaa yhdellä suoralla. Etsi taulukosta hetki, jolloin nopeus muuttuu. Mallinna liike kahtena tasaisena osana.\n\nLaske mallin avulla pyöräilijän keskinopeus aikavälillä $5{,}0\\text{–}35\\,\\text{s}$. Keskinopeus on paikan muutos jaettuna aikavälin pituudella. Hetkeä $35\\,\\text{s}$ ei ole taulukossa. Miksi keskinopeus ei ole osien nopeuksien keskiarvo?",
       "kind": [
         "data",
         "graph",

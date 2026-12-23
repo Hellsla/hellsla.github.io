@@ -9,4 +9,7 @@ a["kertaus-x"] = 1.5 * 6.0 / 2.0                       # 4,5 cm (mistakes: 1,5 +
 a["kertaus-lisays"] = 1.5 + (6.0 - 2.0)               # 5,5 cm
 a["kertaus-kaksinkertainen"] = 2 * 1.5                # 3,0 cm
 
+# exit ticket 2: astronaut of 80 kg on the Moon and on Earth
+a["lipuke-paino-kuu"] = 80 * 1.62                    # 129,6 N -> 130 N
+a["lipuke-paino-maa"] = 80 * g                       # 784,8 N -> 780 N
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

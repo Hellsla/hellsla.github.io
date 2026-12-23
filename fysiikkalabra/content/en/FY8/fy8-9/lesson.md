@@ -1,6 +1,6 @@
 # The decay law and half-life
 
-> **Why** does the activity of a hospital's technetium preparation always halve in about six hours, even though nobody can predict when a single nucleus will decay?
+> **Why** does the activity of a hospital's technetium preparation decrease so regularly, even though nobody can predict when a single nucleus will decay?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a hospital isotope laboratory. On a wooden table is a thick-walled lead shield, inside which is a small glass vial of radioactive medicine. Above the vial floats an enlarged group of nuclei: some are orange and undecayed, some are grey rings, that is, already decayed, and a ray is just leaving two of them. Next to it is a radiation meter whose probe points at the vial and whose needle trembles. On the wall is a clock." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-9-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>

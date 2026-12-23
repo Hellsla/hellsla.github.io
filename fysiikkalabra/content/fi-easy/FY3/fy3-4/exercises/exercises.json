@@ -134,7 +134,7 @@
         {
           "text": "$10^{7}\\,\\text{Pa}$",
           "correct": true,
-          "feedback": "Oikein: $\\rho g h \\approx 1000 \\cdot 9{,}81 \\cdot 1000\\,\\text{Pa}$, eli $\\rho g h \\approx 9{,}8 \\cdot 10^{6}\\,\\text{Pa}$. Se on lähinnä kymmenpotenssia $10^{7}$."
+          "feedback": "Oikein: $\\rho g h \\approx 1000 \\cdot 9{,}81 \\cdot 1000\\,\\text{Pa}$, eli $\\rho g h \\approx 9{,}8 \\cdot 10^{6}\\,\\text{Pa}$. Kerroin $9{,}8$ on yli $3$, joten suuruusluokka on $10^{7}\\,\\text{Pa}$."
         },
         {
           "text": "$10^{8}\\,\\text{Pa}$",
@@ -279,12 +279,13 @@
     },
     {
       "id": "fy3-4-L2-07",
+      "figure": "fy3-4/manometer",
       "level": 2,
       "kind": [
         "experiment",
         "data"
       ],
-      "text": "U-putkimanometrin toinen haara on avoin ilmakehään. Toinen haara on yhdistetty suljettuun kaasusäiliöön. Putkessa on vettä, jonka tiheys on $1000\\,\\text{kg/m}^3$. Nestepintojen korkeusero luettiin kolme kertaa. Kaasun puoleinen vedenpinta oli avoimen haaran pintaa alempana. Ilmanpaine on $101\\,\\text{kPa}$.\n\na) Laske korkeuseron keskiarvo $\\Delta h_{\\text{ka}}$.\n\nb) Laske kaasun ylipaine ilmanpaineeseen verrattuna.\n\nc) Laske kaasun kokonaispaine. Perustele, miksi kaasun puoleinen pinta on alempana.\n\nVastauskenttään tulee kohdan b) tulos kilopascaleina.",
+      "text": "U-putkimanometrissa on kaksi haaraa. Yksi haara on avoin ilmakehään. Toinen haara on yhdistetty suljettuun kaasusäiliöön. Putkessa on vettä, jonka tiheys on $1000\\,\\text{kg/m}^3$. Nestepintojen korkeusero luettiin kolme kertaa. Kaasun puoleinen vedenpinta oli avoimen haaran pintaa alempana. Ilmanpaine on $101\\,\\text{kPa}$.\n\na) Laske korkeuseron keskiarvo $\\Delta h_{\\text{ka}}$.\n\nb) Laske kaasun ylipaine ilmanpaineeseen verrattuna.\n\nc) Laske kaasun kokonaispaine. Perustele, miksi kaasun puoleinen pinta on alempana.\n\nVastauskenttään tulee kohdan b) tulos kilopascaleina.",
       "answer": 1.42,
       "unit": "kPa",
       "tolerance": 0.02,
@@ -342,7 +343,7 @@
         },
         {
           "text": "$10^{5}\\,\\text{N}$",
-          "feedback": "Virhe: pinta-alaksi on otettu $1\\,\\text{m}^2$, kun $100\\,\\text{cm}^2 = 0{,}01\\,\\text{m}^2$. Silloin $F = 1{,}01\\cdot10^{5}\\,\\text{N}$, sata kertaa liikaa."
+          "feedback": "Virhe: pinta-alaksi on otettu $1\\,\\text{m}^2$, vaikka $100\\,\\text{cm}^2 = 0{,}01\\,\\text{m}^2$. Väärällä pinta-alalla saadaan $F = 1{,}01\\cdot10^{5}\\,\\text{N}$, sata kertaa liikaa."
         },
         {
           "text": "$10^{7}\\,\\text{N}$",
@@ -375,7 +376,7 @@
     {
       "id": "fy3-4-L3-01",
       "level": 3,
-      "text": "Retkeilijän massa on rinkan kanssa $85\\,\\text{kg}$. Upottava hanki kantaa, jos paine siihen on enintään $6{,}0\\,\\text{kPa}$. Kävellessä retkeilijä on hetkittäin vain yhden jalan varassa. Kuinka suuri yhden lumikengän pinta-alan on vähintään oltava? Silloin retkeilijä ei uppoa.",
+      "text": "Retkeilijän massa on rinkan kanssa $85\\,\\text{kg}$. Upottava hanki kantaa, jos paine siihen on enintään $6{,}0\\,\\text{kPa}$. Kävellessä retkeilijä on hetkittäin vain yhden jalan varassa. Kuinka suuri yhden lumikengän pinta-alan on vähintään oltava, jotta retkeilijä ei uppoa?",
       "answer": 0.14,
       "unit": "m²",
       "tolerance": 0.02

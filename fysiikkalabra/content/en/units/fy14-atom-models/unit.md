@@ -77,7 +77,7 @@ In 1913 the Danish physicist Niels Bohr, who had worked with Rutherford in Manch
 
 1. The electron can move only in certain allowed orbits, the **stationary states**. In them it does not radiate. Each state has its own **energy level** $E_n$, numbered by $n = 1, 2, 3, \ldots$
 2. The electron can **jump** from a higher level to a lower one. The atom then sends out one photon that carries away the difference in energy.
-3. A photon can be absorbed only if its energy is exactly the difference between two levels.
+3. A photon can lift the electron to a higher level only if its energy is exactly the difference between the two levels. A photon with enough energy to free the electron completely can also be absorbed: for the lowest level of hydrogen, this takes at least $13.6\ \text{eV}$.
 
 So a hot gas sends out only the photon energies that match jumps between its levels: a line spectrum. A *bigger* jump gives a photon of *higher* energy, so a higher frequency and a *shorter* wavelength. The four visible lines of hydrogen are the jumps that end at $n = 2$. The jumps that end at $n = 1$ are much bigger and give ultraviolet light.
 

@@ -737,26 +737,26 @@
       "type": "numeric",
       "fold": "Review test FY7",
       "title": "19. Refraction of light",
-      "prompt": "A ray of light comes from air to the surface of water at an angle of incidence of $40.0^\\circ$ to the normal of the surface. The refractive index of water is $1.33$ and that of air $1.00$. How large is the angle of refraction?",
-      "answer": 28.9,
+      "prompt": "A ray of light comes from air to the surface of water at an angle of incidence of $48.0^\\circ$ to the normal of the surface. The refractive index of water is $1.33$ and that of air $1.00$. How large is the angle of refraction?",
+      "answer": 34.0,
       "unit": "°",
       "tolerance": 0.02,
       "hints": [
         "In which direction does light bend when it slows down?",
         "The law of refraction: $n_1 \\sin\\alpha = n_2 \\sin\\beta$.",
-        "$\\sin\\beta = \\dfrac{\\sin 40.0^\\circ}{1.33}$, and the angle comes from the inverse function on the calculator."
+        "$\\sin\\beta = \\dfrac{\\sin 48.0^\\circ}{1.33}$, and the angle comes from the inverse function on the calculator."
       ],
       "mistakes": [
         {
-          "value": 58.75,
+          "value": 81.26,
           "feedback": "You multiplied by the refractive index, so the angle grew. Entering water, light bends towards the normal: $\\sin\\beta = \\tfrac{n_1 \\sin\\alpha}{n_2}$. Review this in the chapter [*Reflection and refraction of light*](fy7-10.html)."
         },
         {
-          "value": 30.08,
+          "value": 36.09,
           "feedback": "You divided the angle by the refractive index. The law of refraction is about the sines of the angles, not the angles. Review this in the chapter [*Reflection and refraction of light*](fy7-10.html)."
         }
       ],
-      "solution": "**Given:** angle of incidence $\\alpha = 40.0^\\circ$, refractive index of air $n_1 = 1.00$, of water $n_2 = 1.33$\n\n**Find:** the angle of refraction $\\beta$ in degrees from the normal\n\n**Principle:** Light slows down when it passes from air into water, so it bends towards the normal at the boundary. The law of refraction connects the angles of incidence and refraction.\n\n**Formula:** $n_1 \\sin\\alpha = n_2 \\sin\\beta$, so $\\sin\\beta = \\dfrac{n_1 \\sin\\alpha}{n_2}$\n\n**Conversions:** None needed: the angles are in degrees, and refractive indices have no unit.\n\n**Substitution:** $\\sin\\beta = \\dfrac{1.00 \\cdot \\sin 40.0^\\circ}{1.33} = \\dfrac{0.64279}{1.33} = 0.48330$, so $\\beta = 28.901^\\circ$\n\n**Answer:** $\\beta \\approx 28.9^\\circ$, three significant figures like the angle of incidence and the refractive index.\n\n**Reasonableness:** The angle of refraction is smaller than the angle of incidence, because light bends towards the normal in an optically denser medium."
+      "solution": "**Given:** angle of incidence $\\alpha = 48.0^\\circ$, refractive index of air $n_1 = 1.00$, of water $n_2 = 1.33$\n\n**Find:** the angle of refraction $\\beta$ in degrees from the normal\n\n**Principle:** Light slows down when it passes from air into water, so it bends towards the normal at the boundary. The law of refraction connects the angles of incidence and refraction.\n\n**Formula:** $n_1 \\sin\\alpha = n_2 \\sin\\beta$, so $\\sin\\beta = \\dfrac{n_1 \\sin\\alpha}{n_2}$\n\n**Conversions:** None needed: the angles are in degrees, and refractive indices have no unit.\n\n**Substitution:** $\\sin\\beta = \\dfrac{1.00 \\cdot \\sin 48.0^\\circ}{1.33} = \\dfrac{0.74314}{1.33} = 0.55876$, so $\\beta = 33.970^\\circ$\n\n**Answer:** $\\beta \\approx 34.0^\\circ$, three significant figures like the angle of incidence and the refractive index.\n\n**Reasonableness:** The angle of refraction is smaller than the angle of incidence, because light bends towards the normal in an optically denser medium."
     },
     {
       "id": "testi-20",

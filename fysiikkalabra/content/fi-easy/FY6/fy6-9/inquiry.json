@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Akku latauspiirissä. Kapasiteetti kertoo varauksen (Ah) ja energian (Wh). Latausvirran saa jännitelaista, kun tietää akun lähdejännitteen ja sisäisen resistanssin. Akussa virta kääntyy toisin päin, ja latauksessa osa energiasta hukkuu. Malli selittää, miksi lataus hidastuu loppua kohti, kun laturin jännite pysyy samana.",
+  "contribution": "Akku latauspiirissä. Akun kapasiteetin voi ilmoittaa varauksena (Ah) tai energiana (Wh). Latausvirran saa jännitelaista, kun tietää akun lähdejännitteen ja sisäisen resistanssin. Akussa virta kääntyy toisin päin, ja latauksessa osa energiasta hukkuu. Malli selittää, miksi lataus hidastuu loppua kohti, kun laturin jännite pysyy samana.",
   "learn": [
     "laskemaan akun varauksen ja energian akun kapasiteetista sekä vertailemaan akkuja wattitunneilla.",
     "laskemaan latausvirran ja akun napajännitteen latauspiirin jännitelain avulla.",
@@ -60,7 +60,7 @@
       "choices": [
         {
           "text": "Virta pysyy $2{,}2\\,\\text{A}$:ssa, kunnes kenno on täynnä, koska laturin jännite ei muutu.",
-          "feedback": "Mallin arvot näyttävät, että näin ei käy: puolen tunnin kuluttua virta on noin $1{,}5\\,\\text{A}$ ja tunnin kuluttua noin $1{,}0\\,\\text{A}$. Virran ei päätä pelkkä laturin jännite. Virran päättää laturin jännitteen ja kennon lähdejännitteen erotus. Lähdejännite kasvaa, kun kenno latautuu."
+          "feedback": "Mallin arvot näyttävät, että näin ei käy: puolen tunnin kuluttua virta on noin $1{,}5\\,\\text{A}$ ja tunnin kuluttua noin $1{,}0\\,\\text{A}$. Pelkkä laturin jännite ei määrää virtaa. Virran määrää laturin jännitteen ja kennon lähdejännitteen erotus. Lähdejännite kasvaa, kun kenno latautuu."
         },
         {
           "text": "Virta kasvaa, koska täyttyvä kenno ottaa vastaan yhä enemmän varausta ja vetää virtaa.",
@@ -211,7 +211,7 @@
       "type": "experiment",
       "title": "Koe 3: pikalataus ja häviöt",
       "optional": true,
-      "intro": "Lataa kenno tyhjästä täyteen eri laturin jännitteillä. Latauksen kesto on $4{,}0$ tuntia, jolloin kenno ehtii täyttyä. Resistanssi pysyy samana. Muuta vain laturin jännitettä välillä $4{,}4$–$5{,}0\\,\\text{V}$. Kirjaa latausaika, laturin antama energia ja hyötysuhde. Kennoon varastoituu joka kerta sama energia, $7{,}6\\,\\text{Wh}$. Mitä nopeampi lataus maksaa?",
+      "intro": "Lataa kenno tyhjästä täyteen eri laturin jännitteillä. Latauksen kesto on $4{,}0$ tuntia, jolloin kenno ehtii täyttyä. Resistanssi pysyy samana. Muuta vain laturin jännitettä välillä $4{,}4$–$5{,}0\\,\\text{V}$. Kirjaa latausaika, laturin antama energia ja hyötysuhde. Kennoon varastoituu joka kerta sama energia, $7{,}6\\,\\text{Wh}$. Mitä haittaa nopeammasta latauksesta on?",
       "initial": {
         "t": 4.0,
         "Ulat": 4.4,
@@ -317,7 +317,7 @@
         },
         {
           "text": "Laskutapa on muuten oikea, mutta akun sisäinen resistanssi pitää jättää pois, koska se on akun sisällä.",
-          "feedback": "Sisäinen resistanssi kuuluu silmukkaan siinä missä laturin resistanssi, ja virta kulkee sen läpi. Sen pois jättäminen muuttaisi tulosta noin $15\\,\\%$. Varsinainen virhe on, että akun lähdejännite $12{,}4\\,\\text{V}$ puuttuu laskusta."
+          "feedback": "Sisäinen resistanssi kuuluu silmukkaan siinä missä laturin resistanssi, ja virta kulkee sen läpi. Sen pois jättäminen muuttaisi tulosta noin $14\\,\\%$. Varsinainen virhe on, että akun lähdejännite $12{,}4\\,\\text{V}$ puuttuu laskusta."
         }
       ]
     },

@@ -83,7 +83,7 @@
         {
           "text": "East, with your back to the sun, towards the rain.",
           "correct": true,
-          "feedback": "Correct. In the droplets, light is reflected from the back surface and returns towards the sun, turned by about $42^\\circ$. A rainbow therefore appears as a circle around the antisolar point, the shadow of your own head, on the side opposite the sun."
+          "feedback": "Correct. In the droplets, light is reflected from the back surface and returns towards the sun at an angle of about $42^\\circ$ to the direction from which the light came. A rainbow therefore appears as a circle around the antisolar point, the shadow of your own head, on the side opposite the sun."
         },
         {
           "text": "West, around the sun, because the light comes from there.",
@@ -221,7 +221,7 @@
         "koe-1"
       ],
       "prompt": "Write, on the basis of your table: which colour is deviated the most and which the least? How does the difference $\\Delta\\delta$ between the colours change as the apex angle increases? What causes the differences? Finally, try freely how large the difference is for flint glass and for water when $A = 60^\\circ$ and $\\alpha_1 = 50^\\circ$.",
-      "model": "Violet is deviated the most and red the least at every apex angle: for example, at an apex angle of $60^\\circ$ the angles of deviation are $39.8^\\circ$ and $38.4^\\circ$. The difference grows with the apex angle: at $30^\\circ$ it is $0.53^\\circ$, at $60^\\circ$ $1.40^\\circ$ and at $70^\\circ$ $4.4^\\circ$. The differences arise because the refractive index of glass is greater for violet ($1.5302$) than for red ($1.5143$), so violet is refracted more at both surfaces. A greater apex angle increases the angle of incidence $\\alpha_3$ at the second surface. When $\\alpha_3$ approaches the critical angle of total internal reflection, a small difference between the colours in $\\alpha_3$ becomes a large difference in $\\alpha_4$, which is why the difference grows steeply between the apex angles $60^\\circ$ and $70^\\circ$. For flint glass the difference is $3.9^\\circ$ and for water $0.85^\\circ$, so dispersion is a property of the material. The values are calculated by the model.",
+      "model": "Violet is deviated the most and red the least at every apex angle: for example, at an apex angle of $60^\\circ$ the angles of deviation are $39.8^\\circ$ and $38.4^\\circ$. The difference grows with the apex angle: at $30^\\circ$ it is $0.53^\\circ$, at $60^\\circ$ $1.40^\\circ$ and at $70^\\circ$ $4.4^\\circ$. The differences arise because the refractive index of glass is greater for violet ($1.5302$) than for red ($1.5143$), so violet is refracted more at both surfaces. A greater apex angle increases the angle of incidence $\\alpha_3$ at the second surface. When $n \\sin\\alpha_3$ approaches one, a small difference between the colours in $\\alpha_3$ becomes a large difference in $\\alpha_4$, which is why the difference grows steeply between the apex angles $60^\\circ$ and $70^\\circ$. For flint glass the difference is $3.9^\\circ$ and for water $0.85^\\circ$, so dispersion is a property of the material. The values are calculated by the model.",
       "criteria": [
         "I said that violet is deviated the most and red the least, and supported it with values from the table.",
         "I said that the difference between the colours grows as the apex angle increases.",

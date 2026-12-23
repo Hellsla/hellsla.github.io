@@ -1,6 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 6dd5cfbeeca7fc22
-Delta review of the changed text under B 312; the rest not re-judged.
+CONTENT-HASH: f2bf72168a1b8451
+
+Delta review of the merge of two reviewed branches; the rest is not re-judged.
 
 ## Blocking
 None.
@@ -9,8 +10,7 @@ None.
 None.
 
 ## Checked
-- Time plan 25 + 60 + 4·35 + 2·55 + 25 = 360 min; the same numbers are in the unit.md plan bullets, the plan figure's aria-label, figures.json (key and translation) and teacher.md. A grep finds no "15 min" or "160 min" left in the unit.
-- Figure geometry at 560 px per 360 min: Part I 60 min = 93.5 px, Part II 140 min = 218 px, and the dividers are at 35 min intervals. The figure is to scale.
-- teacher.md 75-minute sessions: 25 + 8·6 = 73 min and 55 + 2·6 = 67 min, both at most 75 min. Part I has 10 items at 6 min each. The closing advice ("kuusi minuuttia kuhunkin") agrees.
-- The new Rakenne sentence (the real exam has seven Part II problems and the student picks four; this one has eight) agrees with the table and with the Finnish unit.
-- All numbers agree with the Finnish unit.
+- s9 a: the question now asks for the extension to 6.0 km and the constants; rubric, figure and solution show both. s9 b: 51.3/3.0 = 17.1 degrees/km, slightly above 12-16, as the check says; c still gives 109.4, about 110 degrees C.
+- s10 c: the question asks for grams; 0.0324/1.578 = 0.0205 kg = 20.5 g, answer 21 g, a third of 61 g. Question, "Find" line, answer unit and rubric agree.
+- Organ pipe: 3 x 65.4 = 196 Hz, 5 x 65.4 = 327 Hz.
+- Pool lamp: the image is above the true place, nearer the surface; solution and rubric agree.

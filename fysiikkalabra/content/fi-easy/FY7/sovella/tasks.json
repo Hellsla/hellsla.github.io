@@ -3,6 +3,7 @@
   "tasks": [
     {
       "id": "fy7-s1",
+      "rasti": true,
       "title": "Ioni-istutin",
       "source": "example",
       "source_note": "Laitteen mitat ja jännitteet ovat keksittyjä, mutta samaa suuruusluokkaa kuin pienessä ioni-istuttimessa. Booriatomien massat: AME2020-atomimassataulukko (Wang ym., 2021). Boori-10:n osuus luonnon boorista: IUPAC (2013).",
@@ -16,17 +17,17 @@
           "text": "Valitsimen levyjen välinen jännite säädetään niin, että boori-11-ionit kulkevat valitsimen läpi suoraan. Mitkä voimat vaikuttavat valitsimessa suoraan kulkevaan ioniin? Mihin suuntiin voimat osoittavat ja miten suuret ne ovat toisiinsa verrattuna? Kumpi levy on positiivinen? Perustele. Voit havainnollistaa vastaustasi voimakuviolla.",
           "criteria": [
             {
-              "text": "Nimeää ioniin vaikuttavat voimat: magneettinen voima $\\overline{F}_\\text{m}$ ja sähköinen voima $\\overline{F}_\\text{s}$. Painoa ei oteta mukaan, koska se on mitättömän pieni.",
+              "text": "Nimesin ionin voimat: magneettinen voima $\\overline{F}_\\text{m}$ ja sähköinen voima $\\overline{F}_\\text{s}$. Jätin painon pois, koska se on mitättömän pieni.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Perustelee suunnat ja suuruudet. Magneettinen voima on kohtisuorassa sekä nopeutta että kenttää vastaan. Se osoittaa positiiviseen ioniin ylöspäin. Sähköinen voima osoittaa alaspäin. Voimat ovat yhtä suuret, koska ioni kulkee suoraan tasaisella nopeudella.",
+              "text": "Kirjoitin, että magneettinen voima on kohtisuorassa nopeutta ja kenttää vastaan ja osoittaa ylöspäin, sähköinen voima alaspäin. Voimat ovat yhtä suuret, koska ioni kulkee suoraan tasaisella nopeudella.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Päättelee, että sähkökenttä osoittaa samaan suuntaan kuin positiiviseen ioniin vaikuttava sähköinen voima eli alaspäin. Siksi ylempi levy on positiivinen.",
+              "text": "Kirjoitin, että sähkökenttä osoittaa samaan suuntaan kuin positiiviseen ioniin vaikuttava voima eli alas. Siksi ylempi levy on positiivinen.",
               "tag": "concept",
               "points": 1
             }
@@ -44,7 +45,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee energiaperiaatteella: sähkökentän ioniin tekemä työ $W = eU$ muuttuu ionin liike-energiaksi.",
+              "text": "Kirjoitin, että sähkökentän tekemä työ $W = eU$ muuttuu ionin liike-energiaksi.",
               "tag": "transfer",
               "points": 1
             },
@@ -109,7 +110,7 @@
           ],
           "criteria": [
             {
-              "text": "Käyttää magneettista voimaa ympyräliikkeen keskeisvoimana: $evB = \\dfrac{mv^2}{r}$. Samalla nopeudella radan säde on suoraan verrannollinen massaan.",
+              "text": "Kirjoitin, että magneettinen voima on keskeisvoima: $evB = \\dfrac{mv^2}{r}$. Kirjoitin, että samalla nopeudella säde on suoraan verrannollinen massaan.",
               "tag": "transfer",
               "points": 1
             },
@@ -137,14 +138,15 @@
           "text": "Todellisuudessa ionien liike-energia kiihdytyksen jälkeen vaihtelee jopa $10\\,\\%$. Syynä on, että ionilähteen olot ja kiihdytysjännite vaihtelevat. Insinööri ehdottaa: ”Analysointimagneetti on turha. Kaikki ionit kiihdytetään samalla jännitteellä. Siksi boori-10-ionit ovat nopeampia eivätkä pääse valitsimen läpi.” Arvioi ehdotusta.",
           "criteria": [
             {
-              "text": "Toteaa, että valitsin päästää suoraan läpi jokaisen ionin, jonka nopeus on $E : B_\\text{s}$. Massa ja varaus eivät vaikuta tähän. Valitsin valitsee nopeuden, ei massaa.",
+              "text": "Kirjoitin, että valitsin päästää läpi jokaisen ionin, jonka nopeus on $E : B_\\text{s}$. Massa ja varaus eivät vaikuta.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Laskee, että boori-10-ioni kulkee valitsimen läpi, jos sen liike-energia on $m_{10} : m_{11} \\approx 0{,}91$ täydestä. Liike-energia on siis noin $9\\,\\%$ pienempi. Tämä on mahdollista, kun energia vaihtelee jopa $10\\,\\%$.",
+              "text": "Laskin, että boori-10-ioni pääsee läpi, jos sen liike-energia on $m_{10} : m_{11} \\approx 0{,}91$ täydestä. Vertasin eroa energian $10\\,\\%$:n vaihteluun.",
               "tag": "math",
-              "points": 1
+              "points": 1,
+              "detail": "Noin $9\\,\\%$ pienempi energia on mahdollinen, kun energia vaihtelee jopa $10\\,\\%$."
             },
             {
               "key": "conclusion",
@@ -163,6 +165,7 @@
     },
     {
       "id": "fy7-s2",
+      "rasti": true,
       "title": "Napadynamo",
       "source": "example",
       "source_note": "Dynamon tiedot ja jännitteen kuvaaja ovat keksittyjä mutta tyypillisiä. Polkupyörän dynamovalo on yleensä $6\\,\\text{V}$ ja $3\\,\\text{W}$. Napadynamossa on usein $28$ magneettinapaa.",
@@ -190,7 +193,8 @@
           ],
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "Luin kuvaajasta jakson pituuden ja jännitteen huippuarvon.",
+              "tag": "graph",
               "points": 1,
               "detail": "Kolme jaksoa kestää $90\\,\\text{ms}$, joten $T = 30\\,\\text{ms}$. Huippuarvo $e_0 = 14\\,\\text{V}$ luetaan huipun kohdalta."
             },
@@ -218,7 +222,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, että pyörä pyörii $14$ kertaa hitaammin kuin jännite vaihtelee. Perustelee myös, että pyörä etenee yhdellä kierroksella kehänsä pituuden $\\pi D$.",
+              "text": "Kirjoitin, että pyörä pyörii $14$ kertaa hitaammin kuin jännite vaihtelee. Yhdellä kierroksella pyörä etenee kehänsä pituuden $\\pi D$.",
               "tag": "transfer",
               "points": 1
             },
@@ -246,7 +250,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, että jännitteen huippuarvo on suoraan verrannollinen pyörimistaajuuteen ja siis vauhtiin. Mitä kovempaa ajetaan, sitä nopeammin magneetit ohittavat käämin ja sitä nopeammin vuo muuttuu.",
+              "text": "Kirjoitin, että jännitteen huippuarvo on suoraan verrannollinen vauhtiin. Kun ajaa kovempaa, magneetit ohittavat käämin nopeammin ja vuo muuttuu nopeammin.",
               "tag": "concept",
               "points": 1
             },
@@ -269,19 +273,21 @@
           "text": "Pyöräilijä väittää: ”Kun valo on päällä, polkeminen on raskaampaa, vaikka dynamossa mikään ei hankaa toisiinsa. Kun valo on pois päältä, dynamo ei jarruta pyörää lainkaan.” Arvioi väitteen kumpaakin osaa.",
           "criteria": [
             {
-              "text": "Selittää, että väitteen ensimmäinen osa pitää paikkansa. Kun valo on päällä, käämissä kulkee induktiovirta. Sen magneettikenttä vastustaa muutosta, joka sen synnyttää, eli jarruttaa pyörivää magneettirengasta.",
+              "text": "Kirjoitin, että väitteen ensimmäinen osa on totta. Käämissä kulkee induktiovirta, ja sen magneettikenttä jarruttaa magneettirengasta.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "Induktiovirran kenttä vastustaa muutosta, joka virran synnyttää."
             },
             {
-              "text": "Perustelee energian säilymisellä: valon säteilemä energia tulee pyöräilijän työstä. Siksi jokin voima jarruttaa pyörimistä, vaikka mikään ei hankaa.",
+              "text": "Kirjoitin, että valon energia tulee pyöräilijän työstä. Siksi jokin voima jarruttaa, vaikka mikään ei hankaa.",
               "tag": "communication",
               "points": 1
             },
             {
-              "text": "Selittää, että väitteen toinen osa ei pidä tarkasti. Kun valo on pois päältä, käämissä ei kulje virtaa. Muuttuva magneettikenttä synnyttää kuitenkin pyörrevirtoja dynamon metalliosiin, kuten rautasydämeen ja napaan. Siksi pieni jarrutus jää.",
+              "text": "Kirjoitin, että toinen osa ei pidä tarkasti: kun valo on pois, käämissä ei kulje virtaa, mutta pyörrevirrat metalliosissa jarruttavat vähän.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "Pyörrevirtoja syntyy esimerkiksi rautasydämeen ja napaan."
             }
           ]
         },
@@ -297,7 +303,7 @@
           },
           "criteria": [
             {
-              "text": "Yhdistää tehon ja voiman. Jarruttavan voiman teho $P = Fv$ on dynamon ottama teho. Se on valon teho jaettuna hyötysuhteella.",
+              "text": "Kirjoitin, että jarruttavan voiman teho $P = Fv$ on valon teho jaettuna hyötysuhteella.",
               "tag": "transfer",
               "points": 1
             },
@@ -329,6 +335,7 @@
     },
     {
       "id": "fy7-s3",
+      "rasti": true,
       "title": "Kaivoksen sähköliittymä",
       "source": "example",
       "source_note": "Kaivos, johto ja tehot ovat keksittyjä. Alumiinin resistiivisyys ja tiheys ovat taulukkoarvoja.",
@@ -355,7 +362,7 @@
           ],
           "criteria": [
             {
-              "text": "Laskee johtimien resistanssin virtapiirin koko pituudesta $2 \\cdot 25\\,\\text{km}$: $R = \\rho\\dfrac{l}{A} \\approx 9{,}4\\,\\Omega$.",
+              "text": "Laskin johtimien resistanssin $R = \\rho\\dfrac{l}{A} \\approx 9{,}4\\,\\Omega$. Käytin pituutena $2 \\cdot 25\\,\\text{km}$.",
               "tag": "transfer",
               "points": 1
             },
@@ -383,7 +390,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, että sama teho kulkee $5{,}5$-kertaisella jännitteellä $5{,}5$ kertaa pienemmällä virralla. Siksi häviö pienenee $5{,}5^2 \\approx 30$-kertaisesti.",
+              "text": "Kirjoitin, että samalla teholla $5{,}5$-kertaisella jännitteellä virta on $5{,}5$ kertaa pienempi. Siksi häviö pienenee noin $5{,}5^2 \\approx 30$-kertaisesti.",
               "tag": "concept",
               "points": 1
             },
@@ -411,7 +418,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, että osa siirtojännitteestä jää johtimien resistanssin yli. Jännitehäviö on $RI$. Kaivokselle jää siirtojännitteen ja jännitehäviön erotus.",
+              "text": "Kirjoitin, että jännitehäviö on $RI$. Kaivokselle jää siirtojännite miinus jännitehäviö.",
               "tag": "transfer",
               "points": 1
             },
@@ -434,17 +441,18 @@
           "text": "Kunnanvaltuutettu ehdottaa: ”Rakennetaan halvempi $20\\,\\text{kV}$:n johto ilman muuntajaa ja tehdään johtimista paksumpia. Silloin häviöt ovat yhtä pienet kuin $110\\,\\text{kV}$:n johdolla.” Arvioi ehdotusta.",
           "criteria": [
             {
-              "text": "Laskee, että resistanssin on oltava noin $30$ kertaa pienempi. Silloin poikkipinta-alan on oltava noin $4500\\,\\text{mm}^2$. Se vastaa noin $7{,}6\\,\\text{cm}$:n paksuista umpinaista johdinta.",
+              "text": "Kirjoitin, että resistanssin pitäisi olla noin $30$ kertaa pienempi. Siksi poikkipinta-alan pitäisi olla noin $30$-kertainen.",
               "tag": "math",
-              "points": 1
+              "points": 1,
+              "detail": "Se on noin $7{,}6\\,\\text{cm}$ paksu umpinainen johdin."
             },
             {
-              "text": "Arvioi alumiinin määrän: johtimien massa kasvaisi noin $20\\,\\text{t}$:sta noin $610\\,\\text{t}$:iin.",
+              "text": "Kirjoitin, että johtimien massa kasvaisi samalla noin $30$-kertaiseksi.",
               "tag": "transfer",
               "points": 1
             },
             {
-              "text": "Selittää, miksi jännitteen nostaminen on tehokkaampaa. Häviö riippuu virran neliöstä, ja virta pienenee samassa suhteessa kuin jännite kasvaa. Paksumpi johdin pienentää häviötä vain samassa suhteessa kuin poikkipinta-ala kasvaa.",
+              "text": "Kirjoitin, että virta pienenee samassa suhteessa kuin jännite kasvaa ja häviö riippuu virran neliöstä. Paksumpi johdin pienentää häviötä vain pinta-alan suhteessa.",
               "tag": "concept",
               "points": 1
             },
@@ -476,7 +484,7 @@
           ],
           "criteria": [
             {
-              "text": "Perustelee, että johtimissa kulkee yhtä suuri virta vastakkaisiin suuntiin, koska virta palaa sähköasemalle toista johdinta pitkin. Perustelee myös, että vastakkaissuuntaiset virrat hylkivät toisiaan.",
+              "text": "Kirjoitin, että johtimissa on yhtä suuri virta vastakkaisiin suuntiin. Virta palaa toista johdinta pitkin. Siksi johtimet hylkivät toisiaan.",
               "tag": "concept",
               "points": 1
             },
@@ -507,6 +515,7 @@
     },
     {
       "id": "fy7-s4",
+      "rasti": true,
       "title": "Valssaamon pyrometri",
       "source": "model",
       "source_note": "Spektri on laskettu mustan kappaleen säteilyn mallista. Teräksen, kuidun ja termoparin tiedot ovat keksittyjä esimerkkejä.",
@@ -525,7 +534,8 @@
           },
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "Luin kuvaajasta spektrin huipun aallonpituuden.",
+              "tag": "graph",
               "points": 1,
               "detail": "Huippu on ruudukon viivalla: $\\lambda_\\text{max} = 2{,}0\\,\\mu\\text{m}$."
             },
@@ -548,17 +558,17 @@
           "text": "Valssaaja ihmettelee: ”Kuvaajan mukaan aihio säteilee melkein kaiken infrapunana. Miksi se sitten hehkuu oranssinpunaisena?” Selitä.",
           "criteria": [
             {
-              "text": "Selittää, että spektri on jatkuva. Pieni osa säteilystä on näkyvän valon alueella, vaikka huippu on infrapuna-alueella.",
+              "text": "Kirjoitin, että spektri on jatkuva. Pieni osa säteilystä on näkyvää valoa, vaikka huippu on infrapunassa.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Selittää, että näkyvällä alueella intensiteetti kasvaa aallonpituuden kasvaessa. Siksi punaista ja oranssia valoa on paljon enemmän kuin sinistä.",
+              "text": "Kirjoitin, että näkyvällä alueella intensiteetti kasvaa aallonpituuden mukana. Siksi punaista ja oranssia on paljon enemmän kuin sinistä.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Toteaa, että kuuma aihio säteilee niin suurella teholla, että pienikin näkyvä osuus riittää silmälle. Huoneenlämpöinen kappale ei hehku, koska sen spektrissä ei käytännössä ole näkyvää valoa.",
+              "text": "Kirjoitin, että aihion säteilyteho on suuri. Siksi pienikin näkyvä osuus riittää silmälle.",
               "tag": "communication",
               "points": 1
             }
@@ -585,7 +595,7 @@
           ],
           "criteria": [
             {
-              "text": "Hahmottaa kahden rajapinnan geometrian. Päätypinnalla valo taittuu kulmaan $\\beta$. Päätypinta on kohtisuorassa ytimen sivupintaa vastaan, joten sivupinnan tulokulma on $90^\\circ - \\beta$.",
+              "text": "Kirjoitin, että valo taittuu päätypinnalla kulmaan $\\beta$ ja sivupinnan tulokulma on $90^\\circ - \\beta$, koska pinnat ovat kohtisuorassa.",
               "tag": "transfer",
               "points": 1
             },
@@ -618,7 +628,8 @@
               "detail": "Huippu on loiva, joten sen paikan voi lukea noin $\\pm 0{,}05\\,\\mu\\text{m}$:n tarkkuudella. Se vastaa lämpötilassa noin $\\pm 36\\,\\text{K}$."
             },
             {
-              "key": "error_sources",
+              "text": "Nimesin syyn, miksi lukemat voivat erota. Kirjoitin, kumpaan suuntaan syy vaikuttaa.",
+              "tag": "experiment",
               "points": 1,
               "detail": "Pinta jäähtyy säteilemällä. Valssit ja ilma jäähdyttävät sitä myös. Siksi pinta jäähtyy nopeammin kuin aihion sisäosa, jonka lämpötilan termopari mittaa. Pinta voi siis todella olla viileämpi."
             },
@@ -646,7 +657,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, että kumpikin heijastus tapahtuu suuremman taitekertoimen ainetta vasten. Heijastukset ovat ilmasta kalvoon ja kalvosta lasiin. Siksi käännökset kumoavat toisensa. Heijastuneet aallot heikentävät toisiaan, kun $2nd = (k + \\tfrac{1}{2})\\lambda$. Ohuimmalla kalvolla $k = 0$.",
+              "text": "Kirjoitin, että käännökset kumoavat toisensa, koska kumpikin heijastus on suuremman taitekertoimen ainetta vasten. Käytin ehtoa $2nd = (k + \\tfrac{1}{2})\\lambda$, jossa $k = 0$.",
               "tag": "concept",
               "points": 1
             },
@@ -656,9 +667,10 @@
               "detail": "$d = \\dfrac{\\lambda}{4n} \\approx 362\\,\\text{nm} \\approx 0{,}36\\,\\mu\\text{m}$"
             },
             {
-              "text": "Selittää vihreän heijastuksen. Matkaero $2nd = 1000\\,\\text{nm}$ on kaksi kertaa $500\\,\\text{nm}$, joten vihreä valo vahvistuu heijastuksessa ($2nd = k\\lambda$, $k = 2$). Kalvo ei siis ole väärä, vaan se on suunniteltu infrapunalle.",
+              "text": "Kirjoitin, että $2nd = 1000\\,\\text{nm} = 2 \\cdot 500\\,\\text{nm}$, joten vihreä vahvistuu. Kalvo ei ole väärä, vaan suunniteltu infrapunalle.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "$2nd = k\\lambda$, $k = 2$"
             }
           ]
         }
@@ -674,6 +686,7 @@
     },
     {
       "id": "fy7-s5",
+      "rasti": true,
       "title": "Vetylampun spektri",
       "source": "simulated",
       "source_note": "Aallonpituudet: NIST Atomic Spectra Database (2024), aallonpituudet ilmassa. Kulmat on laskettu valon interferenssin mallista keksitylle hilalle. Ne on pyöristetty goniometrin lukematarkkuuteen $0{,}1^\\circ$, joten niissä on lukematarkkuuden mukaista vaihtelua.",
@@ -686,7 +699,7 @@
           "text": "Muodosta mittauksista kuvaaja. Mallin mukaan kaikkiin kuuteen pisteeseen sopii sama origon kautta kulkeva suora.",
           "criteria": [
             {
-              "text": "Perustelee kuvaajan suureet maksimien ehdosta $d\\sin\\theta = k\\lambda$. Kun vaaka-akselilla on $k\\lambda$ ja pystyakselilla $\\sin\\theta$, molempien kertalukujen pisteet ovat samalla suoralla. Suoran kulmakerroin on $\\tfrac{1}{d}$.",
+              "text": "Valitsin akseleiksi $k\\lambda$:n ja $\\sin\\theta$:n. Kirjoitin, että ehdon $d\\sin\\theta = k\\lambda$ mukaan suora kulkee origon kautta ja sen kulmakerroin on $\\tfrac{1}{d}$ (akselit toisin päin: $d$).",
               "tag": "transfer",
               "points": 1
             },
@@ -722,7 +735,7 @@
           },
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "Luin kulmakertoimen origon kautta kulkevalta suoralta pisteestä, joka on kaukana origosta (tai kahdesta kaukana toisistaan olevasta pisteestä). Merkitsin käyttämäni pisteet näkyviin.", "tag": "graph",
               "points": 1,
               "detail": "Kulmakerroin $\\approx 6{,}00 \\cdot 10^{-4}\\,\\tfrac{1}{\\text{nm}}$ on luettu suoran pisteestä kaukana origosta, esimerkiksi $(1300\\,\\text{nm};\\ 0{,}780)$."
             },
@@ -783,7 +796,7 @@
               "detail": "Tulos sopii natriumiin, mutta myös heliumiin. Niiden ero, noin $1{,}4\\,\\text{nm}$, on epävarmuutta pienempi. Päätelmä ei siis ole perusteltu tällä mittauksella."
             },
             {
-              "text": "Ehdottaa perusteltua parannusta. Toisessa kertaluvussa $\\sin\\theta = \\dfrac{k\\lambda}{d}$ muuttuu aallonpituuden mukana kaksinkertaisesti, ja kulmaero kasvaa noin $0{,}14^\\circ$:een. Se on kuitenkin vain hieman lukematarkkuutta suurempi. Siksi tarvitaan myös tarkempi goniometri tai tiheämpi hila.",
+              "text": "Ehdotin parannuksen, joka erottaa maksimit: toisen kertaluvun ja lisäksi tarkemman goniometrin tai tiheämmän hilan, goniometrin, jonka tarkkuus on $0{,}01^\\circ$, tai selvästi tiheämmän hilan. Kirjoitin kulmaeron näkyviin.",
               "tag": "experiment",
               "points": 1
             }
@@ -796,12 +809,12 @@
           "text": "Opiskelija huomauttaa: ”Lasiprismassa violetti valo poikkeaa suunnastaan eniten, mutta hilassa punainen. Toinen havainnoista on varmasti väärin.” Arvioi väitettä.",
           "criteria": [
             {
-              "text": "Selittää, että hilassa maksimi syntyy suuntaan, jossa vierekkäisistä raoista tulevien aaltojen matkaero on aallonpituuden monikerta. Pidempi aallonpituus vaatii suuremman kulman, joten punainen poikkeaa eniten.",
+              "text": "Kirjoitin, että hilassa maksimi syntyy, kun matkaero on aallonpituuden monikerta. Punaisella on pidempi aallonpituus, joten se poikkeaa eniten.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Selittää, että prismassa valo taittuu. Lasin taitekerroin on violetille valolle suurempi kuin punaiselle, joten violetti taittuu eniten.",
+              "text": "Kirjoitin, että prismassa valo taittuu. Lasin taitekerroin on violetille suurempi kuin punaiselle, joten violetti taittuu eniten.",
               "tag": "concept",
               "points": 1
             },

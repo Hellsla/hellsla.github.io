@@ -42,5 +42,10 @@
       "term": "puoliintumispaksuus",
       "explain": "Aineen paksuus, joka puolittaa säteilyn annosnopeuden. Jokainen tällainen kerros puolittaa sen uudestaan."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy8-ionisoiva-sateily": "Ionisoiva säteily voi vahingoittaa soluja. Säteilylajit läpäisevät ainetta eri tavoin.",
+    "card:fy8-puoliintumispaksuus": "Puoliintumispaksuus kuvaa, miten gammasäteily vaimenee aineessa.",
+    "card:fy8-aktiivisuus": "Aktiivisuus on hajoamisia sekunnissa. $1\\,\\text{Bq} = 1$ hajoaminen sekunnissa."
+  }
 }

@@ -279,16 +279,16 @@
       "prompt": "Opiskelija muuntaa pellon pinta-alan $2{,}5\\,\\text{km}^2$ neliömetreiksi. Hän kirjoittaa: yksi kilometri on tuhat metriä, joten\n\n$$\\begin{aligned} 2{,}5\\,\\text{km}^2 &= 2{,}5\\cdot1000\\,\\text{m}^2 \\\\ &= 2500\\,\\text{m}^2 \\end{aligned}$$\n\nMissä on virhe?",
       "choices": [
         {
-          "text": "Hän kertoi vain yhdellä tuhannella. Neliökilometri on $(1000\\,\\text{m})^2 = 10^{6}\\,\\text{m}^2$, joten oikea tulos on $2{,}5\\cdot10^{6}\\,\\text{m}^2$.",
+          "text": "Hän kertoi vain yhdellä tuhannella, vaikka $1\\,\\text{km}^2 = (1000\\,\\text{m})^2$.",
           "correct": true,
-          "feedback": "Oikein. Yksikkö on neliö, joten sijoitetaan koko neliö: $$\\begin{aligned} 1\\,\\text{km}^2 &= (1000\\,\\text{m})^2 \\\\ &= 10^{6}\\,\\text{m}^2 \\end{aligned}$$. Tuloksen olisi voinut huomata vääräksi arvioimalla: neliökilometri on kilometrin pituisen ja kilometrin levyisen neliön ala, ja siihen mahtuu miljoona metrin neliötä."
+          "feedback": "Oikein. Oikea tulos on $2{,}5\\cdot10^{6}\\,\\text{m}^2$. Yksikkö on neliö, joten sijoitetaan koko neliö: $$\\begin{aligned} 1\\,\\text{km}^2 &= (1000\\,\\text{m})^2 \\\\ &= 10^{6}\\,\\text{m}^2 \\end{aligned}$$. Tuloksen olisi voinut huomata vääräksi arvioimalla: neliökilometri on kilometrin pituisen ja kilometrin levyisen neliön ala, ja siihen mahtuu miljoona metrin neliötä."
         },
         {
           "text": "Hänen olisi pitänyt jakaa tuhannella, koska metri on pienempi kuin kilometri.",
           "feedback": "Pienempään yksikköön siirryttäessä lukuarvo kasvaa, joten kertominen on oikea suunta. Virhe on siinä, mitä sijoitettiin: $1\\,\\text{km}^2 = 10^{6}\\,\\text{m}^2$, ei $10^{3}\\,\\text{m}^2$."
         },
         {
-          "text": "Tulos pitää kirjoittaa kymmenpotenssimuodossa $2{,}5\\cdot10^{3}\\,\\text{m}^2$.",
+          "text": "Tulos pitää aina kirjoittaa kymmenpotenssimuodossa $2{,}5\\cdot10^{3}\\,\\text{m}^2$.",
           "feedback": "Kymmenpotenssimuoto vain kirjoittaa luvun toisin: $2{,}5\\cdot10^{3}$ ja $2500$ ovat sama luku, joten väärä tulos pysyy vääränä. Oikea lukuarvo on $2{,}5\\cdot10^{6}$."
         },
         {

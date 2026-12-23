@@ -19,6 +19,7 @@ import kaavat
 
 PAGE = "kaavat.html"
 LANG_COLS = {"fi": ("kaava", "nimi"), "fi-easy": ("kaava", "nimi"), "en": ("kaava_en", "name_en")}
+NOTE_COLS = {"fi": "sivun_huomautus", "fi-easy": "sivun_huomautus", "en": "page_note"}   # optional columns: a note shown under the formula
 ID = re.compile(r"fy\d+-[a-z0-9-]+")        # a lesson (fy3-4) or a unit (fy9-aallot); a stray line of a list is not one
 
 
@@ -26,7 +27,7 @@ def esc(s): return html.escape(str(s), quote=True)
 
 
 def collect(lang, published, module_titles):
-    """[{code, title, entries: [{name, forms: [tex], links: [(label, href)]}]}] in module order.
+    """[{code, title, entries: [{name, forms: [tex], notes: [text], links: [(label, href)]}]}] in module order.
 
     published: {lesson or unit id: (label, href)} of the pages this language publishes; module_titles: {code: title}.
     An entry is one name: every distinct form of its formula in the lists' order, and the pages that show any of them."""
@@ -43,12 +44,14 @@ def collect(lang, published, module_titles):
         if name == kaavat.SAME:
             entry = last
         elif name:
-            entry = mods.setdefault(code, {}).setdefault(name, {"forms": [], "links": []})
+            entry = mods.setdefault(code, {}).setdefault(name, {"forms": [], "notes": [], "links": []})
             last = entry
         else:
             last = None; continue
         if entry is None or key not in published: continue
         if tex not in entry["forms"]: entry["forms"].append(tex)
+        note = (r.get(NOTE_COLS[lang]) or "").strip()
+        if note and note not in entry["notes"]: entry["notes"].append(note)
         link = published[key]
         if link not in entry["links"]: entry["links"].append(link)
     out = []
@@ -66,8 +69,9 @@ def body(T, mods):
         rows = ""
         for e in m["entries"]:
             forms = "\n".join(f"$${html.escape(f, quote=False)}$$" for f in e["forms"])
+            notes = "".join(f'<p class="kaava-huom">{html.escape(t, quote=False)}</p>' for t in e["notes"])
             links = ", ".join(f'<a href="{esc(h)}">{esc(l)}</a>' for l, h in e["links"])
-            rows += (f'<div class="kaava-rivi"><dt>{esc(e["name"])}</dt><dd>{forms}'
+            rows += (f'<div class="kaava-rivi"><dt>{esc(e["name"])}</dt><dd>{forms}{notes}'
                      f'<p class="kaava-luvut"><span class="kaava-luvut-t">{esc(T("kaavat.in"))}</span> {links}</p></dd></div>')
         secs += (f'<section class="kaava-moduuli" id="{esc(m["code"])}" aria-labelledby="h-{esc(m["code"])}">'
                  f'<h2 id="h-{esc(m["code"])}"><span class="mod-code">{esc(m["code"])}</span> {esc(m["title"])}</h2>'

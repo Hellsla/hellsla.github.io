@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dd7347ac758b942f
-SCOPE: delta numbers,reflow from 98e8b3ffefd4cb5c base 4d1dce4
+CONTENT-HASH: b449565b10148ff7
 
 ## Blocking
-(none)
+-
 
 ## Polish
-(none)
+-
 
 ## Checked
-- Delta: diff of solutions.md, every Kaava step now a `$$\begin{aligned}` block of basic-principle equations.
-- Opened fy6-8-open-exercises-L3-1280-8 and -9 (8-22, longest seven-row Kaava).
-- Rows render one equation each, left sides right-aligned so the equals signs share a column, fractions and subscripts intact, order principle then symbolic then result; the white Kaava box fits its column, nothing clipped. No 390 px exercise captures of the solutions; the 360 px check is green.
+- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-8.html: L3-04. Contact sheets not reopened.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations · typography · Finnish · accessibility: 4 · 5 · 5 · 5

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9e34f2433aad407c
+CONTENT-HASH: 055a88a263d3fa51
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy1-1-L2-06, answer block — the Milky Way is still justified by "closer to 10 than to 1", while Principle now uses the threshold 3 — justify with "the factor is greater than 3" (for science: the glossary's definition still says "nearest power of ten").
+- none
 
 ## Checked
-- Delta: the changed sentence(s) in the worked solution fy1-1-L2-06. Finnish changed sentences read naturally.
-- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
-- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
+- Delta, own element renders of the current preview build, 390 px images inspected: fy1-1-L2-06 solution ("koska kerroin 9,46 on yli 3"), L1-10 and L2-03 solutions (new Järkevyys texts): natural Finnish, maths reads well, nothing clipped.
+- L2-06 Periaate, "lähin" removed after the render: judged from the diff.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

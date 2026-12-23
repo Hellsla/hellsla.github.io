@@ -258,7 +258,7 @@
    "luku": "fy3-4",
    "aihe": "fy3-voima-ja-paine",
    "kasite": "Standard pressure",
-   "maaritelma": "An agreed reference pressure of about $101\\,325\\,\\text{Pa}$."
+   "maaritelma": "An agreed reference pressure of $101\\,325\\,\\text{Pa}$ (about $101\\,\\text{kPa}$)."
   },
   {
    "id": "fy3-hydrostaattinen-paine",
@@ -558,7 +558,7 @@
    "luku": "fy3-7",
    "aihe": "fy3-faasikaavio-ja-kosteus",
    "kasite": "Critical point",
-   "maaritelma": "Above this temperature a gas cannot be liquefied by raising the pressure alone."
+   "maaritelma": "The point on a phase diagram above whose temperature a gas cannot be liquefied by raising the pressure alone."
   },
   {
    "id": "fy3-kiehuminen",
@@ -658,7 +658,7 @@
    "luku": null,
    "aihe": "fy3-tyo-ja-sisaenergia",
    "kasite": "Work at constant pressure",
-   "maaritelma": "At constant pressure the work done by a gas depends on the pressure and the change in volume.",
+   "maaritelma": "At constant pressure the work done by a gas depends on the pressure and the change in volume. In the first law $\\Delta U = Q + W$ the work $W$ is the work done on the gas, so for an expanding gas $\\Delta U = Q - p\\Delta V$.",
    "kaava": "W = p\\Delta V",
    "kaava_puhe": "W equals p times delta V"
   },
@@ -673,7 +673,7 @@
   {
    "id": "fy3-isoterminen-prosessi",
    "moduuli": "FY3",
-   "luku": "fy3-2",
+   "luku": "fy3-9",
    "aihe": "fy3-tyo-ja-sisaenergia",
    "kasite": "Isothermal process",
    "maaritelma": "The temperature and the internal energy of an ideal gas stay constant during the process."

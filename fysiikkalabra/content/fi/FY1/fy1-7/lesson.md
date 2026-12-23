@@ -198,6 +198,8 @@ Säännöllisen kappaleen tilavuus lasketaan mitoista: kuution tilavuus on $a^3$
   <foreignObject x="245" y="331.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$V_2 = 70\,\text{ml}$</div></foreignObject>
 </svg>
 
+Kun lähtöarvossa on epävarmuutta, laske tulos kahdesti: kerran arvolla, joka tekee tuloksesta suurimman, ja kerran arvolla, joka tekee siitä pienimmän.
+
 Mittalasin lukemassa on epävarmuutta, esimerkiksi siitä, että asteikko luetaan kaarevan nestepinnan kohdalta. Kahden lukeman erotus on pienempi luku kuin lukemat itse, mutta siihen tulee kummankin lukeman epävarmuus, joten erotuksessa voi olla vähemmän merkitseviä numeroita kuin kummassakaan lukemassa. Pahimmassa tapauksessa lukemat ovat pielessä eri suuntiin, joten erotuksen epävarmuus on lukemien epävarmuuksien summa: jos kumpikin lukema tunnetaan $0{,}5\,\text{ml}$:n tarkkuudella, tilavuus tunnetaan $1{,}0\,\text{ml}$:n tarkkuudella. Tämä rajoittaa tiheyden tarkkuutta.
 
 ### Astian massa mittauksessa

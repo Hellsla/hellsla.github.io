@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 338b32cb08bf4504
+CONTENT-HASH: 3471210ea573f537
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] inquiry.json (Q-value solution, binding-energy check) — "− 8.48 MeV" opening its own formula is spaced as a sign ("2.22 MeV −8.48 MeV") while the other minus is spaced as subtraction — `$ {}- 8.48\ \text{MeV}$`.
+- none
 
 ## Checked
-- Delta (work queue 5d): captures current for the hash; contact-1 of the unit; own renders of the changed boxes from the built preview at 390 and 1280 px.
-- Three changed boxes; explorer chart at 360 px (tick 250 now inside the plot); no KaTeX error or overflow.
+- Delta review of `git diff origin/main HEAD` for this unit, not a full review. Fresh preview built from the current tree (English only, into the session scratchpad), served locally; changed places shown with details and feedback opened, at 390 and 1280 px. No KaTeX error, raw LaTeX, horizontal overflow or clipping. 
+- Viewed: the Q-value condition paragraph and the summary bullet.
 
-## Scores (not re-judged)
+## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4

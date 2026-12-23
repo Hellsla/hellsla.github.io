@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 54f2758604c8c9f7
-SCOPE: delta added-exercise from 330f0b13549100e6 base 7c23a78e2fbb
+CONTENT-HASH: 013c9e209f1e5fab
 
 ## Blocking
-(none)
+-
 
 ## Polish
-- [Minor] Järkevyys of L1-11 — "salamavalo välähtää hetken yhtä suurella energialla kuin nostaisi muutaman omenan metrin ylös" is awkward — "salamavalon energia vastaa muutaman omenan nostamista metrin ylös."
-- [Minor] Oletukset — straight quotes around "noin" — use ”noin”.
+-
 
 ## Checked
-- fy6-13-open-exercises-1280-10 and -11 (new task 13-11: text, choices with feedback, full solution with $\tfrac{1}{2}CU^2$)
-- No separate 360 px capture; layout 360 check is green.
+- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-13.html: L2-07. Contact sheets not reopened.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations · typography · Finnish · accessibility: 4 · 5 · 5 · 5

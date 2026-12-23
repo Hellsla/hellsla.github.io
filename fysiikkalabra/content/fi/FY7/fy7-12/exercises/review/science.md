@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 58f7a87d9ecb4c08
-SCOPE: delta added-exercise from 8f2ecbbabde652e0 base 80871a5bf658
+CONTENT-HASH: 8018ba8bf0cdd25a
 
 ## Blocking
 
 ## Polish
-- solutions.md:75 (L2-07): the Kaava ends in $v = c\sin\alpha_\text{r} : n_2$, but the Sijoitus goes through $n$ (carried).
-- solutions.md:183 (L3, acceptance angle): $n_0 = 1{,}00$ is dropped silently (carried).
+- solutions.md (L3-05, Vastaus): $16{,}1\,\text{mm}$ is given with three figures while the next sentence says that $n_1 - n_2 = 0{,}09$ limits the precision, and $a = 0{,}50\,\text{mm}$ has two. Write "noin $16\,\text{mm}$ (laskettu arvo $16{,}1\,\text{mm}$)" or drop the precision sentence.
+- solutions.md (L2-03): Kaava ends in $v = c\sin\alpha_\text{r} : n_2$, but Sijoitus goes through $n$ (carried).
 
 ## Checked
-- Added fy7-12-L2-10: $v = c : n$ and $t = nL : c$, as the lesson teaches. The task states the axial-ray assumption that the lesson's formula needs (no zigzag).
-- Recomputed: $t = 4{,}90\cdot10^{-4}\,\text{s}$, giving $10^{-3}\,\text{s}$ (both conventions). R2: $n = 1{,}45\ldots1{,}50$ gives $4{,}83\ldots5{,}00\cdot10^{-4}\,\text{s}$, the same decade. R1: the mantissa 4,9 is outside 2,5…3,5.
-- Distractors: L in m gives $4{,}9\cdot10^{-7}$, so $10^{-6}$. $L/(nc)$ gives $2{,}3\cdot10^{-4}$, so $10^{-4}$. $3{,}00\cdot10^{5}$ with metres gives $0{,}49\,\text{s}$, so $10^{0}$. The feedback is right, and exactly one option is correct.
-- Reasons: $L/c = 3{,}3\cdot10^{-4}\,\text{s}$ (a factor of 1,47 short) is right. $nc = 4{,}4\cdot10^{8}\,\text{m/s} > c$ is right. Exactly one correct reason.
-- The vacuum comparison ($3{,}3\cdot10^{-4}\,\text{s}$, ratio $n$) is a real check.
-- answers.py asserts run and pass. The hash was the same at the start and the end.
+- Scope: the diff only, judged with the task texts it belongs to.
+- All 18 common-mistake values recomputed from the task texts with my own formulas: each is the result of the error its feedback names, and none lies within 5 % of the right answer.
+- L1-01, L1-02, L1-03: the wrong angles equal both $90^\circ - \alpha_\text{r}$ and the arccosine, so the feedback naming both causes is right.
+- L2-02: $1{,}4142$ as a lower limit rounds up to $1{,}42$; $1{,}41$ would give a critical angle over $45^\circ$. Both values are inside the tolerance.
+- L2-10: $L = 100$ gives $4{,}9 \cdot 10^{-7}\,\text{s}$, order $10^{-6}$, and the metres make it a thousand times larger. The corrected feedback is right.
+- L3-01: $1{,}353\,\text{m}$ uses the sine instead of the tangent. L3-02: $5001\,\text{ns}$ is the zigzag ray's whole time.
+- L3-05: $R_\text{min} = 16{,}06\,\text{mm}$; $32{,}11\,\text{mm}$ comes from the diameter used as $a$.
+- answers.py runs. Hash the same at the start and the end.
