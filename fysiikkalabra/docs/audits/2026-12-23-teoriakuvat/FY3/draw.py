@@ -15,25 +15,25 @@ def saturation():
             "osapaine 2,34 kPa, on käyrän alapuolella (suhteellinen kosteus 55 %). Kun ilma jäähtyy ja osapaine pysyy "
             "samana, piste siirtyy vasemmalle käyrälle 20 °C:ssa, joka on kastepiste.")
     ax = Axes(f, (96, 320), (480, 60), x=(0, 110), y=(0, 140), xticks=[20, 40, 60, 80, 100], yticks=[40, 80, 120],
-              xlabel=r"t\ ({}^\circ\text{C})", ylabel=r"p\ (\text{kPa})")
+              xlabel=r"T\ ({}^\circ\text{C})", ylabel=r"p\ (\text{kPa})")
     ax.curve(psat, 0, 108, COLD, 3.5)
     f.line(ax.x0, ax.Y(101.325), ax.x1, ax.Y(101.325), HOT, 2.5, "10 7")
     f.tex(ax.x0 + 12, ax.Y(101.325) - 20, r"\text{ilmanpaine } 101{,}3\,\text{kPa}", "start", HOT, size=22)
     ax.point(100, 101.325, HOT, 8)
     f.line(ax.X(89), ax.Y(88), ax.X(98.5), ax.Y(99), MUTED, 1.5)
     f.tex(ax.X(88), ax.Y(88), r"\text{kiehumispiste}", "end", size=22)
-    f.tex(ax.X(52), ax.Y(45), r"\text{neste}", "middle", MUTED); f.tex(ax.X(90), ax.Y(18), r"\text{höyry}", "middle", MUTED)
+    f.tex(ax.X(52), ax.Y(45), r"\text{neste}", "middle", MUTED); f.tex(ax.X(90), ax.Y(18), r"\text{kaasu}", "middle", MUTED)
     # zoom
     f.tex(300, 402, r"\text{suurennos } 0\text{–}40\,{}^\circ\text{C}", "middle")
     z = Axes(f, (96, 720), (480, 470), x=(0, 40), y=(0, 8), xticks=[10, 20, 30, 40], yticks=[2, 4, 6, 8],
-             xlabel=r"t\ ({}^\circ\text{C})", ylabel=r"p\ (\text{kPa})")
+             xlabel=r"T\ ({}^\circ\text{C})", ylabel=r"p\ (\text{kPa})")
     z.curve(psat, 0, 39, COLD, 3.5)
     for t, p in MAFY[:3]: z.point(t, p, COLD, 6)
     f.line(z.X(30), z.Y(2.339), z.X(30), z.y0, MUTED, 1.5, "6 5")
     f.line(z.X(20), z.Y(2.339), z.X(20), z.y0, MUTED, 1.5, "6 5")
     f.arrow(z.X(30) - 8, z.Y(2.339), z.X(20) + 10, z.Y(2.339), INK, 3, 15)
     z.point(30, 2.339, INK, 8)
-    f.tex(z.X(31), z.Y(1.55), r"\text{ilma nyt}", "start", size=22)
+    f.tex(z.X(31), z.Y(1.55), r"\text{ilman höyry}", "start", size=22)
     f.tex(z.X(25), z.Y(1.55), r"\text{jäähtyy}", "middle", size=22)
     f.line(z.X(20), z.Y(2.339) - 8, z.X(15), z.Y(4.5), MUTED, 1.5)
     f.tex(z.X(15), z.Y(5.0), r"\text{kastepiste } 20\,{}^\circ\text{C}", "middle")
@@ -43,8 +43,8 @@ def saturation():
 
 
 def cycle():
-    f = Fig("d3-cycle", 440, "(V, p)-kaaviokuva lämpövoimakoneen kierrosta: (1) kaasu laajenee suuremmassa paineessa, "
-            "(2) kaasu jäähdytetään samassa tilavuudessa pienempään paineeseen, (3) kaasu puristetaan takaisin "
+    f = Fig("d3-cycle", 440, "(V, p)-kaaviokuva lämpövoimakoneen kierrosta: (1) kaasua lämmitetään, ja se laajenee suuremmassa paineessa, "
+            "(2) kaasu jäähdytetään samassa tilavuudessa pienempään paineeseen, (3) kaasua jäähdytetään, ja se puristetaan takaisin "
             "pienemmässä paineessa ja (4) kaasu lämmitetään samassa tilavuudessa takaisin suurempaan paineeseen. "
             "Kierron rajaama suorakulmion ala on kaasun nettotyö: laajenemisessa tehty työ on suurempi kuin "
             "paluuseen kuluva työ.")
@@ -55,47 +55,46 @@ def cycle():
     m = (a + b) / 2
     for x1, y1, x2, y2 in ((m - .3, hi, m + .3, hi), (b, 3.4, b, 2.8), (m + .3, lo, m - .3, lo), (a, 2.8, a, 3.4)):
         f.arrow(ax.X(x1), ax.Y(y1), ax.X(x2), ax.Y(y2), INK, 4, 22)
-    f.tex(ax.X(m), ax.Y(hi) - 30, r"\text{1. laajeneminen}", "middle")
+    f.tex(ax.X(m), ax.Y(hi) - 52, r"\text{1. laajeneminen}", "middle"); f.tex(ax.X(m), ax.Y(hi) - 22, r"\text{lämmitys}", "middle", HOT, size=22)
     f.tex(ax.X(b) + 10, ax.Y(3.3), r"\text{2.}", "start"); f.tex(ax.X(b) + 10, ax.Y(2.55) + 6, r"\text{jäähdytys}", "start", COLD, size=22)
-    f.tex(ax.X(m), ax.Y(lo) + 28, r"\text{3. paluu (puristus)}", "middle")
+    f.tex(ax.X(m), ax.Y(lo) + 24, r"\text{3. puristus}", "middle"); f.tex(ax.X(m), ax.Y(lo) + 54, r"\text{jäähdytys}", "middle", COLD, size=22)
     f.tex(ax.X(a) - 10, ax.Y(3.3), r"\text{4.}", "end"); f.tex(ax.X(a) - 10, ax.Y(2.55) + 6, r"\text{lämmitys}", "end", HOT, size=22)
     f.tex(ax.X(m), ax.Y(3.1), r"\text{nettotyö}", "middle", size=28)
     f.tex(300, 420, r"\text{ala = laajenemisen työ} - \text{paluun työ}", "middle")
     return f.svg()
 
 
-def _cup(f, y, ice, water):
-    """A beaker 100 wide at x=250…350, top y; water level and ice cubes (count)."""
+def _cup(f, y, spots, water):
+    """A beaker 100 wide, top y; water height and the ice cubes' places (they float, or lie on the bottom)."""
     x = 260
     if water: f.rect(x, y + 90 - water, 100, water, WATER_LIGHT)
-    spots = [(12, 52), (52, 58), (30, 20), (66, 24), (8, 14), (44, 0)]
-    for i in range(ice):
-        dx, dy = spots[i]
-        f.rect(x + dx, y + dy, 30, 28, ICE, ICE_EDGE, 2.5, 4)
+    for dx, dy in spots: f.rect(x + dx, y + dy, 30, 28, ICE, ICE_EDGE, 2.5, 4)
     f.path(f"M{x},{y} V{y+90} H{x+100} V{y}", stroke=INK, w=3)
 
 
 def states():
-    f = Fig("d3-states", 760, "Kaavakuva, ei mittakaavassa: pystyakselilla veden luovuttama lämpö Q_v, joka kasvaa "
+    f = Fig("d3-states", 820, "Kaavakuva, ei mittakaavassa: pystyakselilla lämpö Q_v, jonka vesi luovuttaa jäähtyessään 0 °C:seen ja joka kasvaa "
             "ylöspäin. Kolme rajaa jakaa akselin neljään lopputilaan. Rajan Q_j yläpuolella: kaikki jää sulaa ja "
             "astiassa on vettä yli 0 °C:ssa. Rajojen Q_j,läm ja Q_j välissä: 0 °C, jäätä ja vettä, jäätä vähemmän "
             "kuin alussa. Rajojen Q_j,läm − s·m_v ja Q_j,läm välissä: 0 °C, jäätä ja vettä, jäätä enemmän kuin "
             "alussa, koska osa vedestä jäätyy. Alimman rajan alapuolella: pelkkää jäätä alle 0 °C:ssa (mahdollista "
-            "vain, kun jäätä on paljon veteen verrattuna).")
+            "vain, kun kylmää jäätä on paljon veteen verrattuna). Jos jää on alussa 0 °C:ssa, kahta alinta aluetta ei ole.")
     f.arrow(200, 730, 200, 30, INK, 3, 16)
     f.tex(188, 40, r"Q_\text{v}", "end", size=30)
     bounds = (200, 380, 560)
     for y, lab in zip(bounds, (r"Q_\text{j}", r"Q_\text{j,läm}", r"Q_\text{j,läm} - s m_\text{v}")):
         f.line(186, y, 580, y, INK, 2.5, "9 6")
         f.tex(176, y, lab, "end")
-    rows = ((60, 0, 62, r"\text{vain vettä}", r"t > 0\,{}^\circ\text{C}", r"\text{kaikki jää sulaa}"),
-            (238, 2, 55, r"\text{jäätä ja vettä}", r"t = 0\,{}^\circ\text{C}", r"\text{jäätä sulaa}"),
-            (418, 5, 45, r"\text{jäätä ja vettä}", r"t = 0\,{}^\circ\text{C}", r"\text{vettä jäätyy}"),
-            (600, 6, 0, r"\text{vain jäätä}", r"t < 0\,{}^\circ\text{C}", r"\text{kaikki vesi jäätyy}"))
-    for y, ice, water, a, b, c in rows:
-        _cup(f, y, ice, water)
+    rows = ((60, [], 62, r"\text{vain vettä}", r"T > 0\,{}^\circ\text{C}", r"\text{kaikki jää sulaa}"),
+            (238, [(12, 32), (56, 32)], 55, r"\text{jäätä ja vettä}", r"T = 0\,{}^\circ\text{C}", r"\text{jäätä sulaa}"),
+            (418, [(17, 62), (53, 62), (2, 36), (35, 36), (68, 36)], 45, r"\text{jäätä ja vettä}", r"T = 0\,{}^\circ\text{C}", r"\text{vettä jäätyy}"),
+            (600, [(2, 62), (35, 62), (68, 62), (17, 34), (53, 34), (35, 6)], 0, r"\text{vain jäätä}", r"T < 0\,{}^\circ\text{C}", r"\text{kaikki vesi jäätyy}"))
+    for y, spots, water, a, b, c in rows:
+        _cup(f, y, spots, water)
         f.tex(380, y + 16, a, "start"); f.tex(380, y + 50, b, "start"); f.tex(380, y + 84, c, "start", MUTED, size=22)
     f.tex(300, 744, r"\text{alku: vesi } {>}\,0\,{}^\circ\text{C},\ \text{jää } {\le}\,0\,{}^\circ\text{C}", "middle", MUTED, size=22)
+    f.tex(300, 774, r"\text{alimmat alueet ovat mahdollisia vain,}", "middle", size=22)
+    f.tex(300, 802, r"\text{kun jää on kylmää (alin: myös paljon)}", "middle", size=22)
     return f.svg()
 
 
@@ -128,10 +127,10 @@ def manometer():
 
 
 def balance():
-    f = Fig("d3-balance", 700, "Maanpinnan energiatase neliömetriä kohti, nuolten leveys mittakaavassa. Ilman "
+    f = Fig("d3-balance", 740, "Maanpinnan energiatase neliömetriä kohti, nuolten leveys mittakaavassa. Ilman "
             "ilmakehää: maanpintaan imeytyy Auringosta 240 W/m² ja pinta säteilee 240 W/m². Ilmakehän kanssa: "
             "maanpintaan tulee Auringosta 240 W/m² ja ilmakehästä alas 150 W/m², ja pinta säteilee ylös 390 W/m². "
-            "Kummassakin tuleva teho on yhtä suuri kuin lähtevä.")
+            "Kummassakin tuleva teho on yhtä suuri kuin lähtevä. Kuva näyttää vain maanpinnan omat energiavirrat yksinkertaisessa mallissa.")
     k = 0.2                                            # units per W/m²
     def ground(y): f.rect(20, y, 560, 40, "#d9b26a", INK, 2.5); f.tex(300, y + 20, r"\text{maanpinta}", "middle", size=22)
     f.tex(300, 24, r"\text{ilman ilmakehää}", "middle", size=28)
@@ -142,16 +141,16 @@ def balance():
     f.tex(475, 120, r"240", "start"); f.tex(475, 152, r"\text{säteily}", "start", size=22)
     f.line(20, 320, 580, 320, RULE, 2, "8 6")
     f.tex(300, 350, r"\text{ilmakehän kanssa}", "middle", size=28)
-    f.rect(20, 380, 560, 100, GLASS, COLD_LIGHT, 2.5)
-    ground(620)
-    f.block_arrow(100, 384, 100, 618, HEAT, 240 * k, 240 * k + 22, 30)
-    f.block_arrow(240, 470, 240, 618, HOT_LIGHT, 150 * k, 150 * k + 22, 30)
-    f.block_arrow(450, 618, 450, 470, HOT, 390 * k, 390 * k + 22, 34)
-    f.tex(330, 405, r"\text{ilmakehä}", "middle")
-    f.tex(135, 540, r"240", "start"); f.tex(135, 570, r"\text{Aurinko}", "start", size=22)
-    f.tex(268, 540, r"150", "start"); f.tex(268, 570, r"\text{alas}", "start", size=22)
-    f.tex(505, 540, r"390", "start"); f.tex(505, 570, r"\text{ylös}", "start", size=22)
-    f.tex(300, 686, r"\text{yksikkö: W/m}^2\quad \text{tulee} = \text{lähtee}", "middle", size=22)
+    f.rect(20, 420, 560, 100, GLASS, COLD_LIGHT, 2.5)
+    ground(660)
+    f.block_arrow(100, 384, 100, 658, HEAT, 240 * k, 240 * k + 22, 30)
+    f.block_arrow(240, 510, 240, 658, HOT_LIGHT, 150 * k, 150 * k + 22, 30)
+    f.block_arrow(450, 658, 450, 510, HOT, 390 * k, 390 * k + 22, 34)
+    f.tex(330, 445, r"\text{ilmakehä}", "middle")
+    f.tex(135, 580, r"240", "start"); f.tex(135, 610, r"\text{Aurinko}", "start", size=22)
+    f.tex(268, 580, r"150", "start"); f.tex(268, 610, r"\text{alas}", "start", size=22)
+    f.tex(505, 580, r"390", "start"); f.tex(505, 610, r"\text{ylös}", "start", size=22)
+    f.tex(300, 726, r"\text{W/m}^2,\ \text{yksinkertaisen mallin esimerkkiarvot}", "middle", size=22)
     return f.svg()
 
 
@@ -159,7 +158,7 @@ META = {
  "saturation": (saturation, "Kylläisen vesihöyryn paine ja kastepiste", "fy3-7, ”Kylläinen höyry”, taulukon ja lähderivin jälkeen (`lesson.md:92`).",
      "NYT: ”Höyrynpainekäyrä on sama käyrä kuin…” → UUSI ensin: ”Kuvan ylempi käyrä on höyrynpainekäyrä. Alemmassa suurennoksessa $30\\,{}^\\circ\\text{C}$:n ilma jäähtyy kastepisteeseen.”"),
  "cycle": (cycle, "Lämpövoimakoneen kierto", "fy3-11, ”Lämpövoimakone toistaa liikettään” -kappaleen jälkeen (`lesson.md:28`).",
-     "UUSI: ”Kuvassa on yksi kierros. Kierron rajaama ala on nettotyö.”"),
+     "UUSI: ”Kuvassa on yksinkertaistettu kierros. Kierron rajaama ala on nettotyö.”"),
  "states": (states, "Neljä lopputilaa", "fy3-14, mahdollisten lopputilanteiden listan jälkeen (`lesson.md:78–85`).",
      "UUSI: ”Kuvassa sama vertailu näkyy akselilla: etsi ensin, minkä rajojen väliin $Q_\\text{v}$ jää.”"),
  "manometer": (manometer, "U-putkimanometri", "fy3-4, tehtävän L2-07 tehtävänanto (`exercises.json`, `\"figure\"`). Ei näytä lukuja eikä vastausta.", ""),

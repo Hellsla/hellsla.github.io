@@ -3,11 +3,11 @@ import math, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[4] / "scripts"))
 from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, HOT, ALUMINIUM, IRON, WATER_LIGHT, fi, n
 
-P_NOM, P_AVE = 5.0, 1.6                                  # MW; P_ave = 14 GWh : 8760 h = 1,598 MW
-def _raw(t): return math.sin(7.3 * t + 1) + 0.7 * math.sin(17 * t + 2) + 0.5 * math.sin(31 * t)
+P_NOM, P_AVE = 5.0, 1.5                                  # MW; 1,5 MW is given in the Pysähdy after the paragraph (1,6 would be the later example's answer)
+def _raw(t): return math.sin(7.3 * t + 1) + 0.7 * math.sin(17 * t + 2) + 0.5 * math.sin(31 * t) + 0.6 * math.sin(67 * t + 4)
 N = 240
 def series():
-    """An invented wind-turbine power series 0…5 MW whose mean is exactly 1,6 MW (bisection on the offset)."""
+    """An invented wind-turbine power series 0…5 MW whose mean is exactly 1,5 MW (bisection on the offset)."""
     lo, hi = -5.0, 8.0
     for _ in range(60):
         off = (lo + hi) / 2
@@ -20,7 +20,7 @@ V, MEAN = series()
 
 def wind():
     f = Fig("d2-wind", 480, "Kaavakuva keksitystä tuulivoimalan vuodesta: teho ajan funktiona vaihtelee nollan ja "
-            "nimellistehon 5 MW (katkoviiva) välillä. Vaakaviiva näyttää keskitehon 1,6 MW. Keskitehon yläpuolelle "
+            "nimellistehon 5 MW (katkoviiva) välillä. Vaakaviiva näyttää keskitehon 1,5 MW. Keskitehon yläpuolelle "
             "jäävät alueet (oranssi) ovat pinta-alaltaan yhtä suuret kuin alapuolelle jäävät aukot (sininen), joten "
             "käyrän alle ja keskitehon viivan alle jää yhtä suuri pinta-ala, sama energia.")
     ax = Axes(f, (80, 300), (520, 40), x=(0, 1), y=(0, 5), xticks=[], yticks=[1, 2, 3, 4, 5], xlabel="", ylabel=r"P\ (\text{MW})")
@@ -35,9 +35,9 @@ def wind():
     ax.line(pts, INK, 2.5)
     f.line(ax.x0, ax.Y(5), ax.x1, ax.Y(5), INK, 2.5, "10 7")
     ax.line([(0, P_AVE), (1, P_AVE)], HOT, 4)
-    f.tex(300, 322, r"\text{aika (yksi vuosi)} \rightarrow", "middle")
+    f.tex(300, 322, r"\text{aika (yksi vuosi), keksitty esimerkki} \rightarrow", "middle")
     f.line(90, 364, 150, 364, INK, 2.5, "10 7"); f.tex(164, 364, r"\text{nimellisteho } 5\,\text{MW}", "start")
-    f.line(90, 400, 150, 400, HOT, 4); f.tex(164, 400, r"\text{keskiteho } 1{,}6\,\text{MW}", "start", HOT)
+    f.line(90, 400, 150, 400, HOT, 4); f.tex(164, 400, r"\text{keskiteho } 1{,}5\,\text{MW}", "start", HOT)
     f.rect(90, 424, 26, 22, HEAT_LIGHT, HEAT, 2); f.tex(126, 436, r"\text{ylitykset}", "start")
     f.rect(280, 424, 26, 22, COLD_LIGHT, COLD, 2); f.tex(316, 436, r"\text{vajeet}", "start")
     f.tex(90, 466, r"\text{ylitykset ja vajeet: yhtä suuri ala}", "start", size=22)
@@ -50,7 +50,7 @@ def _wave(f, x, y, h):
 
 
 def lines():
-    f = Fig("d2-lines", 620, "Kaaviokuva, ei mittakaavassa: kaksi voimalinjaa siirtää saman tehon P. Ylemmässä jännite "
+    f = Fig("d2-lines", 620, "Kaaviokuva, ei mittakaavassa: kaksi voimalinjaa, joissa on samanlainen johdin, siirtää saman tehon P. Ylemmässä jännite "
             "on pieni ja sähkövirta suuri (leveä nuoli), ja johdin lämpenee paljon (monta lämpönuolta). Alemmassa "
             "jännite on suuri ja sähkövirta pieni (kapea nuoli), ja johdin lämpenee vähän (yksi lämpönuoli).")
     f.tex(300, 24, r"\text{sama siirretty teho } P", "middle", size=28)
@@ -60,7 +60,7 @@ def lines():
         f.tex(300, top, t1, "middle")
         f.rect(20, yw - 45, 100, 90, ALUMINIUM, INK, 2.5, 8); f.tex(70, yw, r"\text{lähde}", "middle", size=22)
         f.rect(480, yw - 45, 100, 90, "#eef5f9", INK, 2.5, 8); f.tex(530, yw, r"\text{käyttö}", "middle", size=22)
-        f.line(120, yw, 480, yw, IRON, max(6, wid / 4))
+        f.line(120, yw, 480, yw, IRON, 8)
         f.block_arrow(150, yw + 40, 450, yw + 40, INK, wid / 2 + 4, wid + 6, 30)
         f.tex(300, yw + 40 + wid / 2 + 26, r"\text{virta } I", "middle")
         for i in range(waves):
@@ -76,7 +76,7 @@ MUU = [round(k - YDIN - t, 1) for k, t in zip(KUL, TUULI)]
 
 
 def week():
-    f = Fig("d2-week", 520, "Pinottu pylväskuva mittakaavassa: tammikuinen esimerkkiviikko, teho gigawatteina. Jokaisen "
+    f = Fig("d2-week", 520, "Pinottu pylväskuva mittakaavassa: keksitty tammikuinen esimerkkiviikko, vuorokauden keskitehot gigawatteina. Jokaisen "
             "päivän pylvään korkeus on kulutus, ja se jakautuu ydinvoimaan (4,3 GW joka päivä), tuulivoimaan ja muulla "
             "tuotannolla katettavaan osaan. Muu tuotanto: ma 0,6, ti 2,5, ke 6,1, to 8,4, pe 7,3, la 3,5 ja su 0,7 GW. "
             "Torstaina tuulta on vähän ja muun tuotannon osuus suurin.")
@@ -115,7 +115,7 @@ CO2 = [(1960, 317), (1965, 320), (1970, 326), (1975, 331), (1980, 339), (1985, 3
 
 def co2():
     f = Fig("d2-co2", 440, "Kuvaaja: ilmakehän hiilidioksidipitoisuus Mauna Loan mittausasemalla vuosina 1960–2020 "
-            "viiden vuoden välein. Pitoisuus kasvaa 317 ppm:stä 414 ppm:ään ja yhä nopeammin. Katkoviiva näyttää "
+            "viiden vuoden välein. Pitoisuus kasvaa 317 ppm:stä 414 ppm:ään. Katkoviiva näyttää "
             "esiteollisen tason 280 ppm. Pystyakseli alkaa arvosta 260 ppm eikä nollasta.")
     ax = Axes(f, (96, 340), (500, 50), x=(1955, 2025), y=(260, 440), xticks=[1960, 1980, 2000, 2020],
               yticks=[280, 320, 360, 400, 440], xlabel="", ylabel=r"c\ (\text{ppm})", origin_label=False)
@@ -132,13 +132,13 @@ def co2():
 META = {
  "wind": (wind, "Nimellisteho ja keskiteho", "fy2-6, ”Nimellisteho ja keskiteho” -kappaleen jälkeen (`lesson.md:163`), ennen Pysähdy-kysymystä.",
           "UUSI: ”Kuvassa keskitehon viivan alle jäävä ala on yhtä suuri kuin käyrän alle jäävä ala: kumpikin on vuoden energia.”"),
- "lines": (lines, "Pien- ja suurjännitejohto", "fy2-7, ”Miksi pitkä matka siirretään korkealla jännitteellä” -kappaleen jälkeen (`lesson.md:31`).", ""),
+ "lines": (lines, "Pien- ja suurjännitejohto", "fy2-7, ”Miksi pitkä matka siirretään korkealla jännitteellä” -kappaleen jälkeen (`lesson.md:31`).", "UUSI: ”Kuva on kaaviokuva eikä mittakaavassa: johdin on kummassakin samanlainen.”"),
  "week": (week, "Viikon pinotut pylväät", "fy2-6, tutkimuksen data-viikko-kohdan ratkaisu (`inquiry.json`, `solution`), ei tehtävän näkyviin, koska torstain erotus on vastaus.",
           "NYT: (vain taulukko) → UUSI: ”Kuvassa pylvään korkeus on kulutus, ja ylin osa on se, mitä ydin- ja tuulivoima eivät kata.”"),
  "kwh": (kwh, "1 kWh pinta-aloina", "fy2-3, Kilowattitunti-kohta, kaavan $\\text{kW}\\cdot\\text{h} = \\text{kWh}$ jälkeen (`lesson.md:108`).",
-         "UUSI: ”Kuvassa suorakulmion pinta-ala on energia: pienikin teho kuluttaa pitkässä ajassa yhtä paljon kuin suuri lyhyessä.”"),
+         "UUSI: ”Kuvassa suorakulmion pinta-ala on energia: pienitehoinen laite voi pitkässä ajassa käyttää yhtä paljon energiaa kuin suuritehoinen lyhyessä.”"),
  "co2": (co2, "Hiilidioksidi 1960–2020", "fy2-8, hiilidioksidin pitoisuutta käsittelevän kappaleen jälkeen (`lesson.md:33`).",
-         "UUSI: ”Kuvaaja näyttää Mauna Loan mittausaseman vuosikeskiarvot. Koko maapallon keskiarvo vuonna 2024 oli noin $424\\,\\text{ppm}$.”"),
+         "UUSI: ”Kuvaaja näyttää Mauna Loan mittausaseman vuosikeskiarvoja viiden vuoden välein (NOAA); katkoviiva on esiteollinen taso.”"),
 }
 if __name__ == "__main__":
     here = pathlib.Path(__file__).parent
