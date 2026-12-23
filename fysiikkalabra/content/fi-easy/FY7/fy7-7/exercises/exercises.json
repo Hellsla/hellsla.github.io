@@ -130,7 +130,7 @@
         {
           "text": "Kuvaaja C",
           "figure": "fy7-7/pick-u50-t25",
-          "feedback": "Jaksonaika $25\\,\\text{ms}$ on oikein, mutta tehollinen arvo $5{,}0\\,\\text{V}$ on piirretty huippuarvoksi. Sinimuotoisen jännitteen huippuarvo on $\\sqrt{2}$-kertainen tehollisen arvon, noin $7{,}1\\,\\text{V}$."
+          "feedback": "Jaksonaika $25\\,\\text{ms}$ on oikein, mutta tehollinen arvo $5{,}0\\,\\text{V}$ on piirretty huippuarvoksi. Sinimuotoisen jännitteen huippuarvo on $\\sqrt{2}$-kertainen teholliseen arvoon verrattuna, noin $7{,}1\\,\\text{V}$."
         },
         {
           "text": "Kuvaaja D",
@@ -181,7 +181,7 @@
     {
       "id": "fy7-7-L2-04",
       "level": 2,
-      "text": "Suomen tuulivoimalat tuottivat vuonna 2024 sähköä $19{,}8\\,\\text{TWh}$. Vuoden lopussa niiden yhteenlaskettu nimellisteho oli $8358\\,\\text{MW}$ (Suomen Uusiutuvat ry, tuulivoimatilastot 2024). Vuodessa 2024 oli $366$ vuorokautta. Keskimääräinen teho oli kuinka monta prosenttia vuoden lopun nimellistehosta?",
+      "text": "Suomen tuulivoimalat tuottivat vuonna 2024 sähköä $19{,}8\\,\\text{TWh}$. Vuoden lopussa niiden yhteenlaskettu nimellisteho oli $8358\\,\\text{MW}$ (Suomen Uusiutuvat ry, tuulivoimatilastot 2024). Vuodessa 2024 oli $366$ vuorokautta. Kuinka monta prosenttia tuulivoimaloiden keskimääräinen teho oli vuoden lopun nimellistehosta?",
       "answer": 26.969351,
       "unit": "%",
       "tolerance": 0.02

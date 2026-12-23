@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 69985ea23b8f8295
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 9a398310c855a2de base 68d7dfd
+CONTENT-HASH: 1f0a9987a4c0de9d
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Diff is the Kaava step of the model solutions only: each now runs basic law, derived formula, symbolic simplification, then the Sijoitus; no number, unit or answer changes.
-- Aligned Kaava blocks read in order and each row is one step (the packet shows them flattened; solutions.md has the aligned rows).
-- Where a paragraph was split (Mallivastaus, Vastaus, Sijoitus) the content is unchanged and each paragraph is shorter.
-- Solutions stay complete (Annettu, Kysytty, Periaate, Muunnokset, Sijoitus, Järkevyys) and followable.
-- Language checked: fi. Hash 69985ea23b8f8295 at start and end.
+- Delta review of the changes since the previous PASS (delta for stale reviews relayed by the launching agent); the rest was not reread.
+- Only a figure description's word changed (mikroteslina to mikrotesloina); correct Finnish, same data, no answer disclosed.

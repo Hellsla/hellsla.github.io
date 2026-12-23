@@ -459,7 +459,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "The suggestion would work in principle, but the line would be enormously heavy and expensive. That is why long transmission is done at high voltage."
+              "detail": "The suggestion would work in principle, but the line would be enormously heavy and expensive. That is why long-distance transmission is done at high voltage."
             }
           ]
         },

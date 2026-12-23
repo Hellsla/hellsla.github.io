@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4b12d65f6315baf5
+CONTENT-HASH: ee37d22a94fd1467
 
 ## Blocking
 
@@ -7,4 +7,9 @@ CONTENT-HASH: 4b12d65f6315baf5
 - [Minor] lesson.md, new subsection — "Tulos sopii voimaan" is unclear; write "Tulos sopii yhteen voiman suunnan kanssa".
 
 ## Checked
-batch delta review: fig-1…5-390, sim-390, own 390 px renders of the changed text and of the slit tube while falling (small loops, legible), fig-row-1280; no clipping or broken maths.
+- Delta since the last PASS only; unchanged text and figures rely on it.
+- Own 390 px render of preview/fy7-6.html: the eddy-current paragraph ("raon ympärillä olevassa seinässä") and figure core below it; reads well, nothing clipped.
+- No KaTeX errors, page width 390 px in these renders.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

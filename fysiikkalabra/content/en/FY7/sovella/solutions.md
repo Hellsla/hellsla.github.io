@@ -79,7 +79,7 @@ Its kinetic energy is then $\tfrac{1}{2} m_{10} v^2$, while that of a boron-11 i
 - The magnetic force is drawn in the direction of the velocity or the field, or its direction is deduced with the rule for a negative charge.
 - The electric force is drawn regardless of the plates, and from the upper plate it is concluded that the electric field points towards the positive plate.
 - The velocity is drawn in the force diagram as a force or in the same colour as the forces.
-- The kilovolts of the accelerating voltage are forgotten when converting to volts, so the speed is about $32$ times too small.
+- The kilovolts of the accelerating voltage are not converted to volts, so the speed is about $32$ times too small.
 - In part c the voltage is calculated with the formula $U = Ed$ without taking into account that $E$ must first be solved from the balance of forces.
 - In part d the difference of the radii is given as the distance between the points of impact instead of the difference of the diameters.
 
@@ -214,7 +214,7 @@ $\approx 5.2\,\text{MW}$ is left for the mine.
 
 A thicker conductor reduces the loss only in the same ratio as the cross-sectional area increases, so to get the same result the cross-sectional area of the conductor has to be made $30$ times as large.
 
-*Conclusion.* The suggestion would work in principle, but the line would be enormously heavy and expensive. That is why long transmission is done at high voltage and the voltage is stepped down with a transformer only near the place of use.
+*Conclusion.* The suggestion would work in principle, but the line would be enormously heavy and expensive. That is why long-distance transmission is done at high voltage and the voltage is stepped down with a transformer only near the place of use.
 
 ### e)
 **Given:** distance between the conductors $r = 1.5\,\text{m}$, current in normal operation $I = 300\,\text{A}$ (part a) and in a short circuit $I_\text{sc} = 8.0\,\text{kA}$, $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$, cross-sectional area of a conductor $A = 150\,\text{mm}^2$ and density of aluminium $\rho_\text{Al} = 2700\,\text{kg/m}^3$

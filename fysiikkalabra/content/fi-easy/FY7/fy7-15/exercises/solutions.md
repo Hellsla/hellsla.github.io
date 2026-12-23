@@ -237,7 +237,7 @@ Brewsterin kulmassa heijastunut valo on täysin polarisoitunutta pinnan suuntaan
 **Kaava:** $$\begin{aligned} \frac{I}{I_0} &= \cos^2\theta \\ I &= I_0 \cdot \frac{I}{I_0} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita: intensiteetti pysyy yksikössä $\text{W/m}^2$, ja osuudella ei ole yksikköä.
 **Sijoitus:** $I = 400\,\text{W/m}^2 \cdot 0{,}67 = 268\,\text{W/m}^2$
-**Vastaus:** $270\,\text{W/m}^2$ (kuvaajalta luettuna $268\,\text{W/m}^2$). Hyvä vastaus on $260\text{–}280\,\text{W/m}^2$.
+**Vastaus:** $270\,\text{W/m}^2$ (kuvaajalta luettuna $268\,\text{W/m}^2$). Vastauksessa on kaksi tai kolme merkitsevää numeroa lukematarkkuuden mukaan. Hyvä vastaus on $260\text{–}280\,\text{W/m}^2$.
 **Järkevyys:** Kulmalla $30^\circ$ osuus on $0{,}75$ ja kulmalla $45^\circ$ se on $0{,}50$. Tulos $268\,\text{W/m}^2$ on siis välillä $300\,\text{W/m}^2$ ja $200\,\text{W/m}^2$. Tarkistus laskemalla: $$\begin{aligned} &400\,\text{W/m}^2 \cdot \cos^2 35^\circ \\ &= 268{,}4\,\text{W/m}^2 \end{aligned}$$.
 
 ## fy7-15-L1-11

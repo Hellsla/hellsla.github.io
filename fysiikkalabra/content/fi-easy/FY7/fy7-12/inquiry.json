@@ -36,7 +36,7 @@
         },
         {
           "text": "Se ei taitu, koska $30^\\circ$ on pieni tulokulma.",
-          "feedback": "Säde taittuu aina, kun se tulee vinosti rajapintaan, jonka eri puolilla taitekertoimet ovat erilaiset. Vain kohtisuoraan tuleva säde jatkaa suoraan. Taittumislaista taitekulma on noin $19{,}7^\\circ$."
+          "feedback": "Ilmasta lasiin vinosti tuleva säde taittuu aina. Vain kohtisuoraan tuleva säde jatkaa suoraan. Taittumislaista taitekulma on noin $19{,}7^\\circ$."
         }
       ],
       "optional": true

@@ -192,7 +192,7 @@ When $E$ is plotted as a function of $\cos^2\theta$, the points lie on a straigh
 **Reading the graph:** The points lie on a rising line with points on both sides of it. The angles $0^\circ$, $30^\circ$, $60^\circ$ and $90^\circ$ give the values $\cos^2\theta = 1$, $0.75$, $0.25$ and $0$.
 
 The fitted line passes approximately through the points $(0;\ 7\,\text{lx})$ and $(1;\ 321\,\text{lx})$. The constant term $7\,\text{lx}$ is the background light, and the values are read from the line, not from individual measured points.
-**Formula:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{t} \\ \Delta E &= E_0 \Delta (\cos^2\theta) \\ E_0 &= \frac{\Delta E}{\Delta (\cos^2\theta)} \\ &= \frac{E_2 - E_1}{x_2 - x_1} \end{aligned}$$ where $x = \cos^2\theta$
+**Formula:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{b} \\ \Delta E &= E_0 \Delta (\cos^2\theta) \\ E_0 &= \frac{\Delta E}{\Delta (\cos^2\theta)} \\ &= \frac{E_2 - E_1}{x_2 - x_1} \end{aligned}$$ where $x = \cos^2\theta$
 **Conversions:** Not needed: the readings are in lux, and $\cos^2\theta$ is a number without units.
 **Substitution:** $E_0 = \dfrac{321\,\text{lx} - 7\,\text{lx}}{1 - 0} = 314\,\text{lx}$
 **Answer:** $314\,\text{lx}$, three significant figures like the readings. A fit by eye varies, so about $309\text{–}319\,\text{lx}$ is a good answer.

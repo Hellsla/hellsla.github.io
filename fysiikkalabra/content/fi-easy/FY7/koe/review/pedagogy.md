@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 18840f3bc3f94960
+CONTENT-HASH: e011110d346e9b02
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- k7-c: accept combining the relative uncertainties in quadrature (about 2,6 % against the linear 3,5 %) under "Hyväksytään myös".
-- k1-f: "suoraviivaista polarisaatiosuodinta" is an unusual term; use "lineaarista" with a short gloss.
-- k5: "keskimaksimi" and "kertaluku" are not explained at first use.
-- k3 has no figure, though part b asks for a direction in the plane; a simple rails figure would help S2 students (it would also change the Finnish exam: teacher's decision).
-- k1: in e, f and j the right option is clearly the longest.
+- tasks.json k1 — in items e, f and j the right option is clearly the longest; shorten it or lengthen the distractors.
+- solutions.md k3-c, k4-c, k6-a, k6-c — Substitution steps do not use the last symbolic form (numbers correct).
+- tasks.json k5 — "keskimaksimi" and "kertaluku" are not explained at first use.
 
 ## Checked
-- Read the selkosuomi intro, statements and options and the changed solution and rubric lines; task ids, points, correct keys, figures, answer values and all numbers match the Finnish exam.
-- Changes since the last PASS (git diff): hilavakio, kuori, magneettivuon tiheys, the given relation in k2-a, the linear sum in k7-c. Terms are consistent; no leftovers; the k2-a hint does not disclose a result or remove the assessed steps (squares, bars, fit).
-- The added glosses and short sentences do not name the model in the demanding parts or disclose answers. Finnish captures used for layout and figures; the fi-easy page's layout was not judged.
-- Demand, rubric and workload as in the Finnish exam.
+- Delta review of the changes since the previous PASS (delta for stale reviews relayed by the launching agent); the rest was not reread.
+- tasks.json: "varautumaan sähköisesti" (distractor, same misconception) and "lineaarista polarisaatiosuodinta" (the earlier term finding is fixed).
+- solutions.md: the common mistake now names the steepest and flattest lines in plain words.
+- No points, criteria, figures or answers changed.

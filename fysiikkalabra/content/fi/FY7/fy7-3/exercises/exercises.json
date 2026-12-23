@@ -75,7 +75,7 @@
         },
         {
           "text": "Kenttäviivat ovat suoria johtimesta poispäin, ja virran kääntö kääntää ne johdinta kohti, koska virta työntää kentän ulos.",
-          "feedback": "Virtajohtimen kenttäviivat eivät ala johtimesta eivätkä pääty siihen: ne ovat johtimen ympärillä samankeskisiä ympyröitä. Kenttä ei säteile johtimesta ulospäin kuten sähkövaraus kenttään."
+          "feedback": "Virtajohtimen kenttäviivat eivät ala johtimesta eivätkä pääty siihen: ne ovat johtimen ympärillä samankeskisiä ympyröitä. Magneettikenttä ei suuntaudu johtimesta poispäin. Varauksen sähkökenttä suuntautuu varauksesta poispäin tai sitä kohti."
         },
         {
           "text": "Kenttäviivat ovat ympyröitä vastapäivään, ja virran kääntö kääntää kierron, koska suunta määräytyy oikean käden säännöllä.",

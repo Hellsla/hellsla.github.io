@@ -1080,7 +1080,7 @@
       {
        "key": "uncertainty",
        "points": 1,
-       "detail": "Lämpötilan $\\pm 50\\,\\text{K}$ ($\\approx 2\\,\\%$) ja aallonpituuden $\\pm 15\\,\\text{nm}$ ($\\approx 1\\,\\%$) summa on noin $3$–$3{,}5\\,\\%$."
+       "detail": "Lämpötilan $\\pm 50\\,\\text{K}$ ($\\approx 2\\,\\%$) ja aallonpituuden $\\pm 15\\,\\text{nm}$ ($\\approx 1\\,\\%$) summa on noin $3$–$3{,}5\\,\\%$. Myös neliöllisesti yhdistetty arvo, noin $2{,}3$–$2{,}6\\,\\%$, hyväksytään."
       },
       {
        "text": "Nimesin yhden virhelähteen ja kirjoitin, kumpaan suuntaan se muuttaa tulosta.",

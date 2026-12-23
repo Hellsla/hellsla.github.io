@@ -269,7 +269,7 @@
       "kind": [
         "reasoning"
       ],
-      "text": "The generator of a wind turbine produces a power of $3.0\\,\\text{MW}$ at a voltage of $690\\,\\text{V}$. The transformer of the turbine raises the voltage to $20\\,\\text{kV}$, and the power is transmitted along a cable to a substation. The total resistance of the conductors of the cable is $0.50\\,\\Omega$. The values are example values, the transformer is assumed to be ideal, and the transmission is described with the simplified two-wire model.\n\nWhat is the order of magnitude of the power loss $P_\\text{h}$ that turns into heat in the cable?",
+      "text": "The generator of a wind turbine produces a power of $3.0\\,\\text{MW}$ at a voltage of $690\\,\\text{V}$. The transformer of the turbine raises the voltage to $20\\,\\text{kV}$, and the power is transmitted along a cable to a substation. The total resistance of the conductors of the cable is $0.50\\,\\Omega$. The values are example values, the transformer is assumed to be ideal, and the transmission is described with the simplified two-wire model.\n\nWhat is the order of magnitude of the power loss $P_\\text{h}$ that becomes internal energy in the cable?",
       "answer": "about $10\\,\\text{kW}$",
       "unit": "",
       "tolerance": 0.02,

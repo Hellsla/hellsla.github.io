@@ -75,7 +75,7 @@
         },
         {
           "text": "Kenttäviivat ovat suoria johtimesta poispäin, ja virran kääntö kääntää ne johdinta kohti, koska virta työntää kentän ulos.",
-          "feedback": "Virtajohtimen kenttäviivat eivät ala johtimesta eivätkä pääty siihen. Ne ovat johtimen ympärillä samankeskisiä ympyröitä. Kenttä ei lähde johtimesta ulospäin, kuten sähkövarauksen kenttä."
+          "feedback": "Virtajohtimen kenttäviivat eivät ala johtimesta eivätkä pääty siihen. Ne ovat johtimen ympärillä samankeskisiä ympyröitä. Magneettikenttä ei suuntaudu johtimesta poispäin. Varauksen sähkökenttä suuntautuu varauksesta poispäin tai sitä kohti."
         },
         {
           "text": "Kenttäviivat ovat ympyröitä vastapäivään, ja virran kääntö kääntää kierron, koska suunta määräytyy oikean käden säännöllä.",
@@ -113,7 +113,7 @@
     {
       "id": "fy7-3-L1-09",
       "level": 1,
-      "text": "Pitkässä käämissä on $500$ kierrosta, ja sen pituus on $0{,}25\\,\\text{m}$. Käämissä kulkee virta $2{,}0\\,\\text{A}$. Arvioi ensin päässä, mikä on magneettivuon tiheyden suuruusluokka käämin sisällä teslaa.",
+      "text": "Pitkässä käämissä on $500$ kierrosta, ja sen pituus on $0{,}25\\,\\text{m}$. Käämissä kulkee virta $2{,}0\\,\\text{A}$. Arvioi ensin päässä, mikä on magneettivuon tiheyden suuruusluokka käämin sisällä tesloina.",
       "kind": [
         "model",
         "reasoning"

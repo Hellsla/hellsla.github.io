@@ -120,7 +120,7 @@
         "concept",
         "reasoning"
       ],
-      "text": "Valkoisen valon kapea kimppu tulee ilmasta kruunulasiprismaan. Lasin taitekerroin on punaiselle valolle $1{,}514$ ja violetille $1{,}530$. Valon nopeus tyhjiössä on $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$.\n\nSateenkaaressa punainen valo näkyy noin $42^\\circ$:n kulmassa vastapisteen suunnasta. Violetti valo näkyy noin $40{,}6^\\circ$:n kulmassa. Vastapiste on taivaan piste, joka on suoraan vastapäätä aurinkoa.\n\nPäättele, mitkä väitteet ovat tosia ja mitkä epätosia.",
+      "text": "Valkoisen valon kapea kimppu tulee ilmasta kruunulasiprismaan. Lasin taitekerroin on punaiselle valolle $1{,}514$ ja violetille $1{,}530$. Valon nopeus tyhjiössä on $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$.\n\nSateenkaaressa punainen valo näkyy noin $42^\\circ$:n kulmassa vastapisteen suunnasta. Violetti valo näkyy noin $40{,}6^\\circ$:n kulmassa. Vastapiste on suunta suoraan vastapäätä aurinkoa, oman pään varjon kohdalla.\n\nPäättele, mitkä väitteet ovat tosia ja mitkä epätosia.",
       "answer": "1 epätosi, 2 tosi, 3 epätosi, 4 tosi, 5 tosi, 6 epätosi",
       "unit": "",
       "tolerance": 0.02,

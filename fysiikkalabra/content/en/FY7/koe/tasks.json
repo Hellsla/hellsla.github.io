@@ -1080,7 +1080,7 @@
       {
        "key": "uncertainty",
        "points": 1,
-       "detail": "The sum of the temperature $\\pm 50\\,\\text{K}$ ($\\approx 2\\,\\%$) and the wavelength $\\pm 15\\,\\text{nm}$ ($\\approx 1\\,\\%$) is about $3$–$3.5\\,\\%$."
+       "detail": "The sum of the temperature $\\pm 50\\,\\text{K}$ ($\\approx 2\\,\\%$) and the wavelength $\\pm 15\\,\\text{nm}$ ($\\approx 1\\,\\%$) is about $3$–$3.5\\,\\%$. Combining them in quadrature, about $2.3$–$2.6\\,\\%$, is also accepted."
       },
       {
        "text": "I named one source of error and wrote which way it shifts the result.",

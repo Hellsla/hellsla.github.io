@@ -374,7 +374,7 @@
         },
         {
           "text": "The thickness is a quarter of the wavelength in vacuum, $d = \\lambda : 4 = 137.5\\,\\text{nm}$.",
-          "feedback": "A quarter applies to the wavelength in the coating, not in air. In the coating the wavelength is $\\lambda : n$, so $d = \\lambda : (4n) = 99.6\\,\\text{nm}$. The result has same order of magnitude, but the reasoning is wrong."
+          "feedback": "A quarter applies to the wavelength in the coating, not in air. In the coating the wavelength is $\\lambda : n$, so $d = \\lambda : (4n) = 99.6\\,\\text{nm}$. The result has the same order of magnitude, but the reasoning is wrong."
         },
         {
           "text": "The wavelength is in nanometres, so the thickness is just the number $99.6$ with no conversion to metres.",

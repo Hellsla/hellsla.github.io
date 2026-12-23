@@ -320,7 +320,7 @@
     {
       "id": "fy7-1-L2-09",
       "level": 2,
-      "text": "Kuvassa on Maan magneettikenttä sivulta katsottuna. Vaaka-akseli osoittaa pohjoiseen ja pystyakseli alas. Yksi ruutu on $5\\,\\mu\\text{T}$. Nuoli $\\overline{B}$ alkaa maanpinnalta. Nuolen pituus kertoo kentän suuruuden.\n\na) Lue kuvasta kentän vaakakomponentti $B_\\text{h}$ ja pystykomponentti $B_\\text{v}$.\n\nb) Laske magneettivuon tiheys $B$. Laske myös kulma $I$ kentän ja vaakatason välillä. Se on inklinaatio.\n\nKirjoita vastauskenttään $B$ mikroteslana.",
+      "text": "Kuvassa on Maan magneettikenttä sivulta katsottuna. Vaaka-akseli osoittaa pohjoiseen ja pystyakseli alas. Yksi ruutu on $5\\,\\mu\\text{T}$. Nuoli $\\overline{B}$ alkaa maanpinnalta. Nuolen pituus kertoo kentän suuruuden.\n\na) Lue kuvasta kentän vaakakomponentti $B_\\text{h}$ ja pystykomponentti $B_\\text{v}$.\n\nb) Laske magneettivuon tiheys $B$. Laske myös kulma $I$ kentän ja vaakatason välillä. Se on inklinaatio.\n\nKirjoita vastauskenttään $B$ mikrotesloina.",
       "figure": "fy7-1/incl-grid",
       "answer": 52.2,
       "unit": "µT",
@@ -343,7 +343,7 @@
       "id": "fy7-1-L3-02",
       "level": 3,
       "text": "Teräksinen paperiliitin vedetään useita kertoja samaan suuntaan magneetin napaa pitkin. Sen jälkeen se nostaa pieniä nastoja. Kuumenna liitin liekissä riittävän kuumaksi ja anna sen jäähtyä. Silloin se ei enää nosta nastoja. Selitä molemmat havainnot alkeisalueiden avulla.",
-      "answer": "Magneetin kenttä järjestää teräksen alkeisalueet samansuuntaisiksi. Teräksessä moni niistä jää järjestykseen, joten liitin on magneetti. Riittävän kuuma lämpötila sekoittaa alkeisalueiden järjestyksen. Silloin liitin ei enää ole magneetti.",
+      "answer": "Magneetin kenttä järjestää teräksen alkeisalueet samansuuntaisiksi. Teräksessä moni niistä jää järjestykseen, joten liitin on magneetti. Riittävän korkea lämpötila sekoittaa alkeisalueiden järjestyksen. Silloin liitin ei enää ole magneetti.",
       "unit": "",
       "tolerance": 0.02
     },

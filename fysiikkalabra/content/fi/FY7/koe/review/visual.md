@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9b47b5576d88981b
+CONTENT-HASH: 2f3a5f37b94477fa
 
 ## Blocking
 
 ## Polish
-- [Minor] fy7-k2 graph — the white boxes of "(80; 1,4)" and "(240; 4,3)" hide stretches of the fit line, and each sits beside a neighbouring point (120 V, 200 V) — move them clear of the line, e.g. below right of 80 V and above left of 240 V.
-- [Minor] k7 c) Kysytty — "onko se satunnaista vai systemaattista" does not agree with "poikkeama" — "onko se satunnainen vai systemaattinen".
-- [Minor] k7 c) Sijoitus (390 px) — the two inline \tfrac fractions with units are very small — use \dfrac.
+- [Minor] fy7-k2 graph — the white boxes of the two point labels hide stretches of the fit line and sit beside neighbouring points (unchanged since the last review) — move them clear of the line.
+- [Minor] k7 c) substitution (390 px) — the inline \tfrac fractions with units are very small (unchanged since the last review) — use \dfrac.
 
 ## Checked
-- Captures current for this hash. Opened contact sheets 1–5 and 10; page-390-13 (k2 a) and page-390-55 (k7 c) at full size; figures 1–4, the k2 graph also enlarged.
-- Changes since the last PASS: "kuoren" (k1 i), "magneettivuon tiheys", "hilavakio", the Δ(r²) sentence in k2 a, the summed uncertainty in k7 c. All render as LaTeX, nothing clipped, terms consistent in this exam.
-- Unchanged text beyond these was only triaged on the contact sheets; its earlier PASS is relied on.
+- Delta: two sentences in solutions.md (FM-radio order; ääriarvosuorista).
+- Own 390 px renders of preview/FY7-koe.html: the h) reasoning and the common-mistakes list.
+- 1280 px not re-inspected; unchanged text and figures rely on the last PASS. No KaTeX errors, page width 390 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

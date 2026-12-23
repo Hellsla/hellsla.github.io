@@ -36,7 +36,7 @@
 **Conversions:** Finally $1\,\text{kW} = 1000\,\text{W}$.
 **Substitution:** $P_\text{h} = 2.5\,\Omega \cdot (120\,\text{A})^2 = 2.5\,\Omega \cdot 14\,400\,\text{A}^2 = 36\,000\,\text{W} = 36\,\text{kW}$
 **Answer:** $36\,\text{kW}$, two significant figures like the resistance $2.5\,\Omega$.
-**Reasonableness:** Units: $\Omega \cdot \text{A}^2 = \tfrac{\text{V}}{\text{A}} \cdot \text{A}^2 = \text{V} \cdot \text{A} = \text{W}$. The loss corresponds to the power of about five electric stoves; in a distribution line such a power can be lost when the current is over a hundred amperes.
+**Reasonableness:** Units: $\Omega \cdot \text{A}^2 = \tfrac{\text{V}}{\text{A}} \cdot \text{A}^2 = \text{V} \cdot \text{A} = \text{W}$. The loss corresponds to the power of about five electric sauna heaters; in a distribution line such a power can be lost when the current is over a hundred amperes.
 
 ## fy7-8-L1-05
 **Given:** line voltage of the three-phase line $U = 400\,\text{kV}$, current of a phase conductor $I = 800\,\text{A}$, power factor $\cos\varphi = 1$
@@ -219,7 +219,7 @@ The efficiency is greatest when the share of the loss in the output power is sma
 **Reasonableness:** In the table the efficiency is greatest on the row $60\,\text{kW}$ ($97.9\,\%$), close to the result $54\,\text{kW}$. At the result the loss according to the model is $$\begin{aligned} &0.6\,\text{kW} \\ &+ 2.03 \cdot 10^{-4}\,\text{kW}^{-1} \\ &\cdot (54.35\,\text{kW})^2 \\ &= 1.2\,\text{kW} \end{aligned}$$, and the efficiency is $\dfrac{54.35}{54.35 + 1.2} = 97.8\,\%$. The two parts of the loss are here $0.6\,\text{kW}$ each.
 
 ## fy7-8-L2-08
-**Find:** the order of magnitude of the power loss $P_\text{h}$ that turns into heat in the cable of the wind turbine.
+**Find:** the order of magnitude of the power loss $P_\text{h}$ that becomes internal energy in the cable of the wind turbine.
 **Principle:** The task uses the simplified two-wire model. An ideal transformer does not change the power, so the cable transmits the power $3.0\,\text{MW}$ at the voltage $20\,\text{kV}$. The current of the cable is obtained from the transmitted power and the transmission voltage, $I = P : U$, and the power loss is $P_\text{h} = RI^2$.
 
 The transmission voltage is not the voltage across the resistance of the cable, so the expression $U^2 : R$ cannot be used.
@@ -239,7 +239,7 @@ The power loss is about $11\,\text{kW}$, so the order of magnitude is $10\,\text
 
 If the transformer is forgotten and the current is calculated with the voltage $690\,\text{V}$, the current is about $4\,350\,\text{A}$ and the power loss about $9.5\,\text{MW}$, which is more than the turbine produces. The expression $U^2 : R$ with the transmission voltage gives $800\,\text{MW}$, that is, an order of magnitude of $1000\,\text{MW}$, which is even more impossible.
 
-Reasonableness: the transformer reduces the current to about $29$ times smaller and the losses to about $840$ times smaller than they would be at the voltage $690\,\text{V}$.
+Reasonableness: the transformer reduces the current by a factor of about $29$ and the losses by a factor of about $840$ compared with what they would be at the voltage $690\,\text{V}$.
 
 ## fy7-8-L2-09
 **Given:** the transmitted power $P = 200\,\text{MW}$ and the curve of the graph showing the share $P_\text{h} : P$ of the power loss as a function of the transmission voltage $U$

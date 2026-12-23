@@ -296,7 +296,7 @@
     {
       "id": "fy7-8-L2-09",
       "level": 2,
-      "text": "Siirtojohdon pienoismalli: voimalaitos siirtää johtoa pitkin tehon $200\\,\\text{MW}$. Kuvaajassa on sisäenergiaksi muuttuvan tehon osuus siirretystä tehosta siirtojännitteen funktiona. Käytä yksinkertaistettua kaksijohtimista mallia. Määritä johtimien yhteenlaskettu resistanssi $R$. Lue tarvittavan osuuden arvo kuvaajan käyrältä.",
+      "text": "Siirtojohdon malli: voimalaitos siirtää johtoa pitkin tehon $200\\,\\text{MW}$. Kuvaajassa on sisäenergiaksi muuttuvan tehon osuus siirretystä tehosta siirtojännitteen funktiona. Käytä yksinkertaistettua kaksijohtimista mallia. Määritä johtimien yhteenlaskettu resistanssi $R$. Lue tarvittavan osuuden arvo kuvaajan käyrältä.",
       "figure": "fy7-8/loss-graph-curve",
       "answer": 6.0,
       "unit": "Ω",

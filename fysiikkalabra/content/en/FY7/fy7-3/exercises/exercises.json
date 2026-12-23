@@ -75,7 +75,7 @@
         },
         {
           "text": "The field lines are straight lines pointing away from the wire, and reversing the current reverses them towards the wire, because the current pushes the field out.",
-          "feedback": "The field lines of a current-carrying wire do not start from the wire or end at it: they are concentric circles around the wire. The field does not radiate outwards from the wire the way the electric field radiates from an electric charge."
+          "feedback": "The field lines of a current-carrying wire do not start from the wire or end at it: they are concentric circles around the wire. The magnetic field does not point outwards from the wire. The electric field of a charge points away from the charge or towards it."
         },
         {
           "text": "The field lines are circles anticlockwise, and reversing the current reverses the circulation, because the direction is determined by the right-hand rule.",

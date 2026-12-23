@@ -308,7 +308,7 @@ def sum_grid():
     arrows along the axes. No resultant, no needle, no angle."""
     f = Fig("fy71-sumgrid", 340, "Kuvaaja mittakaavassa, ylhäältä nähtynä: ruudukon ruutu on 5 µT. Kompassin kohdasta, ruudukon "
             "origosta, lähtee kaksi vihreää nuolta. Nuoli B_h osoittaa pohjoiseen eli ylöspäin ja nuoli B_m itään eli "
-            "oikealle. Nuolten pituus kuvaa kentän suuruutta mikroteslina ruudukon asteikolla. Kokonaiskenttää, "
+            "oikealle. Nuolten pituus kuvaa kentän suuruutta mikrotesloina ruudukon asteikolla. Kokonaiskenttää, "
             "kompassin neulaa ja kulmaa ei ole piirretty.")
     ax = Axes(f, (90, 300), (450, 60), x=(0, 30), y=(0, 20), xticks=list(range(5, 31, 5)), yticks=list(range(5, 21, 5)),
               xlabel=r"\text{itä}\ (\mu\text{T})", ylabel=r"\text{pohjoinen}\ (\mu\text{T})")
