@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 359cc697d13135ad
+CONTENT-HASH: 51cbc644090175ea
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] hero: a red lead enters the ammeter's black socket — make that socket neutral or lead colour consistent (draft for the teacher).
+(none)
 
 ## Checked (delta, 2026-12-23)
-- Draft hero: before/after sheet, fig-1-390, top-390, webp enlarged. Ammeter in series, voltmeter across the load, matches the setup figure and aria-label; style consistent, no retouching traces, parts legible at 390 px.
+- Phone tile strip; full size page-390-7 and 390-8 (box now two paragraphs, new nozzle wording). Reads well, inline fraction renders, no clipping.

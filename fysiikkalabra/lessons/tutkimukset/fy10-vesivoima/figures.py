@@ -27,17 +27,16 @@ def meter(f, x, y, w=96, h=130):
     f.rect(x + 10, y + 12, w - 20, 34, "#e9f3e1", INK, 2, rx=3)
     f.circle(x + w / 2, y + 78, 18, IRON, INK, 2)
     f.line(x + w / 2, y + 78, x + w / 2 + 10, y + 66, WHITE, 3)
-    f.circle(x + w / 2 - 20, y + h - 14, 6, HOT)
-    f.circle(x + w / 2 + 20, y + h - 14, 6, INK)
+    f.circle(x + w / 2 - 20, y + h - 14, 6, INK)
+    f.circle(x + w / 2 + 20, y + h - 14, 6, HOT)
 
 
 def hero():
     """The opening illustration: a water tank high on a stand feeds a hose to a small turbine and generator; the water
     runs on into a bucket on a scale; wires lead to a load and two meters with blank displays; a stopwatch waits."""
     f = H.hero("fy10v-hero", "Kuvitus: laboratorion työpöydän vieressä on korkea teline, jonka päällä on vesisäiliö. Säiliön "
-               "pohjasta lähtee letku alas pienen vesiturbiinin luo. Turbiinin akselilla on generaattori, josta johto kulkee "
-               "virtamittarin kautta kuormavastukselle ja sieltä takaisin generaattoriin. Jännitemittari on kytketty vastuksen "
-               "rinnalle. Molempien yleismittarien näytöt ovat tyhjät. Turbiinin läpi kulkenut vesi valuu "
+               "pohjasta lähtee letku alas pienen vesiturbiinin luo. Turbiinin akselilla on generaattori, josta johdot kulkevat "
+               "kuormavastukselle ja kahdelle yleismittarille, joiden näytöt ovat tyhjät. Turbiinin läpi kulkenut vesi valuu "
                "ämpäriin, joka on vaa'an päällä. Pöydällä on sekuntikello ja kuivausliina.")
     f.rect(0, 0, 1200, 600, grad(f, "fy10vh-wall", GLASS, "#dfe9ef"))
     f.rect(0, 470, 1200, 130, grad(f, "fy10vh-desk", SAND_DARK, SAND, horizontal=True))
@@ -67,18 +66,17 @@ def hero():
     f.line(505, 416, 615, 416, WATER, 2.5)
     f.rect(480, 450, 160, 20, IRON, INK, 2.5, rx=4)
     f.rect(536, 454, 48, 12, "#e9f3e1", INK, 1.5, rx=2)
-    # one loop: generator, ammeter, load and back; the voltmeter across the load (its leads go to the load's terminals)
-    f.rect(927, 361, 111, 51, "#f1f3f5", INK, 2.5, rx=4)            # load board
-    f.line(940, 387, 1025, 387, INK, 2.5)
-    f.rect(955, 378, 54, 18, SAND_LIGHT, INK, 2, rx=8)              # resistor
-    for k, c in enumerate([COPPER, INK, HOT]): f.rect(964 + 14 * k, 378, 6, 18, c)
-    meter(f, 765, 292); meter(f, 934, 202)                          # ammeter; voltmeter above the load
-    f.path("M732,274 C752,272 740,405 793,405", stroke=HOT, w=4)
-    f.path("M833,405 C875,405 885,387 940,387", stroke=HOT, w=4)
-    f.path("M1025,387 C1082,387 1082,446 1020,446 H796 C740,446 742,390 732,326", stroke=INK, w=4)
-    f.path("M962,315 C962,340 942,352 940,387", stroke=HOT, w=3)
-    f.path("M1002,315 C1002,340 1023,352 1025,387", stroke=INK, w=3)
-    for x in (940, 1025): f.circle(x, 387, 5, INK)
+    # wires from the generator to the load and the meters
+    f.path("M730,280 C770,250 800,260 840,335", stroke=HOT, w=4)
+    f.path("M730,330 C770,370 800,400 840,375", stroke=INK, w=4)
+    f.rect(820, 330, 110, 50, "#f1f3f5", INK, 2.5, rx=4)            # load board
+    f.rect(846, 346, 58, 18, SAND_LIGHT, INK, 2, rx=8)              # resistor
+    for k, c in enumerate([COPPER, INK, HOT]): f.rect(856 + 14 * k, 346, 6, 18, c)
+    meter(f, 960, 300); meter(f, 1080, 300)
+    f.path("M930,345 C945,345 950,420 985,418", stroke=HOT, w=3)
+    f.path("M930,365 C960,365 1000,440 1028,418", stroke=INK, w=3)
+    f.path("M904,330 C940,250 1080,250 1105,418", stroke=HOT, w=3)
+    f.path("M876,380 C900,460 1130,460 1148,418", stroke=INK, w=3)
     # a stopwatch and a towel on the desk
     H.stopwatch(f, 800, 520, 36, 0.0)
     f.add('<g transform="translate(980,530) rotate(-4)">'

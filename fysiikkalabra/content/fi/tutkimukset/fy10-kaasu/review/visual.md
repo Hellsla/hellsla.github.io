@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2ec9a6f895f3a0af
+CONTENT-HASH: 38c3c6b32491f083
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] figure `setup`: the flask is clamped in the text and equipment list but drawn unheld; add the clamp when the figure is next edited (teacher decides).
 
 ## Checked (delta, 2026-12-23)
-- Draft figure `setup`: before/after sheet, fig-4-390, page-390-9, webp enlarged. Stand and clamp hold the neck, style matches, no retouching traces; "statiivi" legible like the other labels; aria-label describes the clamp. The earlier clamp polish is resolved.
+- Contact sheets 1-2; full size page-390-3 (equipment), 390-9 (flask sentence), 390-10 (help link now its own line, sentence whole: earlier blocking finding resolved), 390-11, 390-13 (ruiskusarja wording), 390-14.
