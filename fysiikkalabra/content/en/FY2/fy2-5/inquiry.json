@@ -8,7 +8,8 @@
   ],
   "prior": [
     "Energy is neither created nor destroyed but transformed from one form to another (chapter *Forms of energy and conservation of energy*)",
-    "The unit of energy is the joule (chapter *Energy transformations and the joule*), and $1\\,\\text{kWh} = 3.6\\,\\text{MJ}$ (chapter *Power*)",
+    "The unit of energy is the joule (chapter *Energy transformations and the joule*)",
+    "$1\\,\\text{kWh} = 3.6\\,\\text{MJ}$ (chapter *Power*)",
     "Efficiency tells you what share of the energy taken in is useful (chapter *Efficiency*)",
     "Power is energy per unit of time (chapter *Power P = ΔE/Δt*)"
   ],
