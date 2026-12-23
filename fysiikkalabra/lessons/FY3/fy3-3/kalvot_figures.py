@@ -253,17 +253,3 @@ def scene():
 
 FIGURES = {"scene": scene, "system": system, "title": title, "tyre": tyre, "volume": volume, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d,
            "scales": scales, "rule": rule, "thermo": thermo, "check": check, "vessel": vessel, "extrap": extrap, "jar": jar}
-
-
-def _padded(draw, left, top, right, bottom):
-    """The same figure with a little more room at its edges, so that no label is cut off."""
-    def wider():
-        def box(m):
-            x, y, w, h = map(float, m.group(1).split())
-            return f'viewBox="{x - left:g} {y - top:g} {w + left + right:g} {h + top + bottom:g}"'
-        return re.sub(r'viewBox="([^"]*)"', box, draw(), count=1)
-    return wider
-
-
-for _name, _pad in (("system", (0, 0, 50, 0)),):
-    FIGURES[_name] = _padded(FIGURES[_name], *_pad)
