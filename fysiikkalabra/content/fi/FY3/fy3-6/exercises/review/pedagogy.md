@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bcd3facddf743c56
+CONTENT-HASH: 5475a07db41facf1
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 - content/fi/FY3/fy3-6/exercises/solutions.md:205 — (fy3-6-L2-08, pre-existing) presupposes an error — ”Kysytty: onko jokin laskun riveistä väärin, ja mikä.”
 
 ## Checked
-- Delta: only the reason (Q = cmΔT) in fy3-6-L3-03 moved to its own row; derivation, values and answer unchanged and followable.
-- Captures not opened; layout checks at 360 px ok.
+- Delta: only the row markup of the reason (Q = cmΔT) in fy3-6-L3-03 changed to &{}; symbols, values, derivation and answer unchanged and followable.
+- Captures predate the edit and were not opened; the rendering of the new row was not checked visually.

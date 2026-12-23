@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3b8c0c8a43cd0326
+CONTENT-HASH: 5002d11bc77bff9d
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 - content/en/FY3/fy3-6/exercises/solutions.md:206 — (fy3-6-L2-08, pre-existing) presupposes an error — "Find: whether any line of the calculation is wrong, and which."
 
 ## Checked
-- Delta: only the reason (Q = cmΔT) in fy3-6-L3-03 moved to its own row; derivation, values and answer unchanged and followable.
-- Captures not opened; layout checks at 360 px ok.
+- Delta: only the row markup of the reason (Q = cmΔT) in fy3-6-L3-03 changed to &{}; symbols, values, derivation and answer unchanged and followable.
+- Captures predate the edit and were not opened; the rendering of the new row was not checked visually.

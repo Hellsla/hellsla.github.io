@@ -250,7 +250,7 @@ $$
 **Periaate:** Kun varastoon siirtyy lämpömäärä $Q = c m \Delta T$, sen sisäenergia kasvaa saman verran, ja jäähtyessään se luovuttaa saman energian. Kun $Q$ ja $\Delta T$ ovat samat, lämpökapasiteetit $c m$ ovat samat. Tilavuus saadaan massasta tiheyden avulla.
 **Kaava:** $$\begin{aligned} Q_\text{h} &= Q_\text{v} \\
 c_\text{h} m_\text{h} \Delta T &= c_\text{v} m_\text{v} \Delta T \\
-& \qquad (Q = c m \Delta T) \\
+&{}\qquad (Q = c m \Delta T) \\
 m_\text{h} &= \dfrac{c_\text{v} m_\text{v}}{c_\text{h}} \\
 \rho_\text{h} &= \dfrac{m_\text{h}}{V_\text{h}} \\
 V_\text{h} &= \dfrac{m_\text{h}}{\rho_\text{h}}

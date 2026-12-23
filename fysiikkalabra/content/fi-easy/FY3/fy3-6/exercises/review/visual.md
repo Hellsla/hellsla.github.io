@@ -1,16 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: c0b148fbfe8d8a78
+VERDICT: PASS
+CONTENT-HASH: 4e24d7fa02c2763f
 
 ## Blocking
-- [Major] solutions.md fy3-6-L3-03 Formula / fy3-6-open-exercises-L3-1280-4 — on wide screens the row reads "c_h m_h ΔT = c_v m_v ΔT(Q = cmΔT)": the reason has no gap and abuts ΔT — it reads as a further factor multiplying the right side (ambiguous notation) — `join_wide` (scripts/mathlayout.py) treats a row starting `& \qquad` as a continuation, rejoins it and drops the `\qquad`. Fix: write the new row as `&{}\qquad (Q = c m \Delta T) \\`, which is not rejoined and stays on its own row at every width; rebuild, then recapture at 1280 and check 360 px.
 
 ## Polish
 - none
 
 ## Checked
-- Delta: fy3-6-L3-03 (7-23), fy3-6-open-exercises-L3-1280-3 and -4 (current captures); layout around it intact, KaTeX renders.
-- Cause confirmed by running `join_wide` on the Finnish block (same source structure in all three languages).
-- No phone capture of the opened solution; 360 px relies on the packet's layout check.
+- Delta: fy3-6-L3-03 formula (fi-easy), captures fy3-6-open-exercises-L3-1280-3 and -4, current for this hash.
+- The reason (Q = cmΔT) now stands on its own row, clearly apart from ΔT; the previous Major finding is resolved.
+- Surrounding solution and card layout intact; KaTeX renders, no clipping.
+- No phone capture of the opened solution; 360/390 px rely on the packet's layout checks.
 
 ## Scores
-illustrations 5 · typography 3 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4
