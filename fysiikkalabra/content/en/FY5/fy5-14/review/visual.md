@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 390e1dc597ff1bba
+CONTENT-HASH: 372398d3398bb343
 
 ## Blocking
 
 ## Polish
-- None.
+- [Minor] lesson.md, FFT spectrum — the paragraph is now about 160 words (house limit about 120) — start a new paragraph at "In the spectrum of an instrument".
+- [Minor] lesson.md, FFT spectrum — "pipe" here, "tube" in the rest of the chapter — use "tube" in both places.
 
 ## Checked
-batch delta review: contact-1 and -2 (sim, figures 1-12), fig-3-390, fig-row-1280; "height ... shrinks" description matches the beats graph.
+- Delta. Opened: theory-1280-2, theory-1280-3, stage-selita-390-3 and -4; FFT paragraph renders cleanly at both widths, layout intact.
+- Yleinen virhekäsitys box is closed in the captures; its change (words removed) judged from the diff.
+- No figure changed.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

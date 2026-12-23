@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 390e1dc597ff1bba
+CONTENT-HASH: 372398d3398bb343
 
 ## Blocking
 None.
 
 ## Polish
-1. content/en/FY5/fy5-14/inquiry.json:212 (johtopaatos) — the prompt says before koe-2 is run that the two cases differ, part of prediction 2 — "Compare the frequencies for a moving source and a moving listener at the same speed. Are they the same? Explain."
-2. lessons/FY5/fy5-14/figures.py:254 (spektri-tehtava) — the y-axis label "height" reads as pitch in a chapter about pitch, in the very task that asks for it — label it "strength" (alt text too; approved-figure rules apply).
+1. content/en/FY5/fy5-14/lesson.md:384 — the closed-pipe spacing is stated without its reason, and the chapter otherwise says "tube", not "pipe" — "In a tube closed at one end only the odd multiples of the fundamental sound, so the spacing is twice the fundamental frequency." (and "tube open at both ends")
+2. content/en/FY5/fy5-14/lesson.md:384 — the paragraph is now about 160 words — start a new paragraph at "In the spectrum of an instrument".
+3. content/en/FY5/fy5-14/inquiry.json:212 (johtopaatos) — the prompt says before koe-2 is run that the two cases differ, part of prediction 2 — "Compare the frequencies for a moving source and a moving listener at the same speed. Are they the same? Explain."
+4. lessons/FY5/fy5-14/figures.py:254 (spektri-tehtava) — the y-axis label "height" reads as pitch in the task that asks for pitch — label it "strength" (alt text too; approved-figure rules apply).
 
 ## Checked
-- Opening question answered in the Doppler theory; slot goals covered (FFT made and read, beats, speed of sound, Doppler).
-- Both predictions precede the experiments; koe-1/koe-2 values can refute each wrong option.
-- Figures sit beside their paragraphs and are legible in the captures; worked example staged in seven steps.
-- Simulation and experiment captures at phone width: nothing clipped, controls and readouts understandable.
-- Distractors and feedback repair real misconceptions; exit ticket tests beats and speed of sound.
-- One-lesson workload with the extensions optional.
+- Delta: the FFT paragraph now gives peak spacing = fundamental for a string or open pipe and twice it for a pipe closed at one end; correct and followable from the standing-wave prerequisite.
+- Removing "and the spacing of the peaks" from the third misconception avoids contradicting the closed-pipe case; the point (lowest, not strongest, peak) remains.
+- Theory example, FFT task feedback and self-assessment use string-like harmonic spectra; no contradiction with the new sentences.
+- No answer disclosed earlier than before; figures, inquiry sequence and workload unchanged.
