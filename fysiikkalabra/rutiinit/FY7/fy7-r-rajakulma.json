@@ -1,0 +1,214 @@
+{
+ "v": 1,
+ "id": "fy7-r-rajakulma",
+ "kurssi": "FY7",
+ "luvut": [
+  "fy7-12"
+ ],
+ "taito": "rajakulma",
+ "siemen": 20261724,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kulma",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "n1": {
+     "yksikko": "1",
+     "sn": 3
+    },
+    "n2": {
+     "yksikko": "1",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ilma",
+     "alue": {
+      "n1": [
+       "1.30",
+       "2.42"
+      ],
+      "n2": [
+       "1.00",
+       "1.00"
+      ]
+     }
+    },
+    {
+     "id": "kerros",
+     "alue": {
+      "n1": [
+       "1.46",
+       "1.70"
+      ],
+      "n2": [
+       "1.30",
+       "1.42"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "arcsin(n2 / n1)",
+    "yksikko": "°",
+    "sn": [
+     "n1",
+     "n2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "n2 < n1"
+   ],
+   "virheet": [
+    {
+     "id": "kulma-suhde",
+     "kaava": "n2 / n1"
+    },
+    {
+     "id": "kulma-tan",
+     "kaava": "arctan(n2 / n1)"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-12-water.webp"
+  },
+  {
+   "id": "kerroin",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "al": {
+     "yksikko": "°",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ilma",
+     "alue": {
+      "al": [
+       "24.5",
+       "49.5"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "1 / sin(al)",
+    "yksikko": "1",
+    "sn": [
+     "al"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kerroin-sin",
+     "kaava": "sin(al)"
+    },
+    {
+     "id": "kerroin-tan",
+     "kaava": "1 / tan(al)"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-12-water.webp"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kulma",
+   "syote": {
+    "n1": "2.13",
+    "n2": "1.00"
+   },
+   "vastaus": "28.0"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "n1": "1.30",
+    "n2": "1.00"
+   },
+   "vastaus": "50.3"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "n1": "2.42",
+    "n2": "1.00"
+   },
+   "vastaus": "24.4"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "n1": "1.32",
+    "n2": "1.00"
+   },
+   "vastaus": "49.3"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "n1": "1.52",
+    "n2": "1.35"
+   },
+   "vastaus": "62.6"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "n1": "1.47",
+    "n2": "1.30"
+   },
+   "vastaus": "62.2"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "n1": "1.70",
+    "n2": "1.42"
+   },
+   "vastaus": "56.6"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "n1": "1.57",
+    "n2": "1.42"
+   },
+   "vastaus": "64.8"
+  },
+  {
+   "variantti": "kerroin",
+   "syote": {
+    "al": "29.6"
+   },
+   "vastaus": "2.02"
+  },
+  {
+   "variantti": "kerroin",
+   "syote": {
+    "al": "24.6"
+   },
+   "vastaus": "2.40"
+  },
+  {
+   "variantti": "kerroin",
+   "syote": {
+    "al": "49.5"
+   },
+   "vastaus": "1.32"
+  },
+  {
+   "variantti": "kerroin",
+   "syote": {
+    "al": "49.0"
+   },
+   "vastaus": "1.33"
+  }
+ ]
+}
