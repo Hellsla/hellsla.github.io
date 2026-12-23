@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 82b8bc39f3d5254e
+CONTENT-HASH: d0b9021dd9e65382
 
 ## Blocking
+None.
 
 ## Polish
-
-- solutions.md (Reading the graph, around line 337) — the by-eye range "65–71" is now centred on 68.5 and consistent with the stated slope; the same sentence could say that the task's tolerance accepts it. Optional.
+None.
 
 ## Checked
-
-- The diff changes only the upper end of the by-eye range, from 72 to 71, around the slope 68.5; the answer, the tolerance, the steps and the symbols are unchanged.
-- The figures.json diff only adds an English caption for the binding-energy figure; the task text is unaffected and the caption gives no task answer.
-- Earlier checks (level mix, hubble-t figure, solutions from the basic law) are untouched by the change.
+- The helium-fusion answer is now 7.27 MeV (three figures); exercises.json, the answer line and the reasonableness check agree, and the tolerance still accepts 7.274.
+- The solution's substitution still shows 7.2741 MeV before rounding, so a student can follow it.
+- Judged the text changes since the last verdict; earlier checks stand. No new captures.
