@@ -302,5 +302,10 @@ D = (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text()
 check("deploy: publishes the `site` artifact of the run's own head_sha after a passed run (a scoped run's site is whole)", "workflow_run.head_sha" in D and "name: site" in D and "conclusion == 'success'" in D and "event != 'pull_request'" in D)
 check("the deploy workflow never cancels a deploy that is running", "cancel-in-progress: false" in (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text())
 
+# work queue 83 (CI throughput): a full-history checkout leaves out large old blobs (a third of the time of a full fetch), and never every blob
+CO = [l for l in text.splitlines() if "fetch-depth: 0" in l and not l.lstrip().startswith("#")]
+check("checkout: every full-history checkout has filter blob:limit=100k (the text files of the history come with the fetch; blob:none would fetch them one by one)",
+      bool(CO) and all("filter: 'blob:limit=100k'" in l for l in CO), str([l.strip() for l in CO if "filter: 'blob:limit=100k'" not in l]))
+
 print(f"\n{passed} passed, {failed} failed")
 sys.exit(1 if failed else 0)

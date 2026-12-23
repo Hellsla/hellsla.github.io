@@ -39,6 +39,15 @@ The S pole of a magnet is pushed towards a copper ring. What kind of pole is the
 The side of the ring facing the magnet is an S pole. The flux through the ring increases, and the field of the induced current opposes the increase, so the ring repels the magnet.
 ```
 
+### The direction of the induced current in three steps
+When there is no magnet nearby whose poles could be compared, the direction of the current is deduced from the flux. The example is the rod of the chapter *Electromagnetic induction* that slides to the right on rails. The left ends of the rails are connected by a resistor, and the magnetic field points into the page.
+
+1. **The flux and its change.** A flux into the page passes through the loop bounded by the rails, the resistor and the rod. The area of the loop grows, so the flux grows.
+2. **The direction of the field of the induced current.** By Lenz's law the field of the induced current opposes the growth, so inside the loop it points out of the page.
+3. **The direction of the current.** The right-hand rule of the chapter *Magnetic field of a wire and a coil*: when the thumb points inside the loop in the direction of the field, that is out of the page, the curled fingers go round in the direction of the current. The current goes round the loop anticlockwise, so in the rod it flows upwards.
+
+The result agrees with the force: in a field pointing into the page, a current flowing upwards experiences a force to the left (chapter *Force on a current-carrying wire: the electric motor and the loudspeaker*), that is, against the motion. If the flux decreased, the field of the induced current would point in the same direction as the original field, and the current would go round the other way.
+
 ### Lenz's law is conservation of energy
 Why could the induced current not help the change? If an approaching magnet pulled the ring towards itself, the magnet would accelerate towards the ring, the flux would change ever faster, the induced current would grow and the pull would strengthen. The kinetic energy of the magnet and the electrical energy of the ring would both increase without anyone doing work: a perpetual motion machine would produce energy from nothing. Conservation of energy rules this out. So the magnet has to be moved by a force that does work against the opposing force of the ring, and this work is what is converted into the electrical energy of the induced current. The current heats the conductor, so the energy ends up as internal energy of the conductor.
 

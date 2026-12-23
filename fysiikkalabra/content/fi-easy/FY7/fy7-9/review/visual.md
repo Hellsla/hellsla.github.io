@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c0698240f43bd38f
+CONTENT-HASH: 55b07b1dcc927721
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas at 300 K — the visible-light strip is a thin sliver at the axis start (unchanged, as in round 1) — none needed.
+- [Minor] figures opt-peak-* (teacher-approved; a change needs new approval) — the solid "6000 K" legend beside a lone stem can read as a one-line spectrum, and "not to scale" is only in the aria-label — label the legend "6000 K, huippu".
+- [Minor] Ennuste 1 at 1280 px (shared component; seen in fi) — figures in one row sit at different heights when option texts wrap differently — bottom-align them.
 
 ## Checked
-- Delta round 2: only one sentence of inquiry.json changed (feedback of "Kivi ei säteile lainkaan", ennuste-huone). Opened fy7-9-open-ennusta-1280 (layout of the prediction cards, options, 300 K in KaTeX) and extra-fy7-9-jalkeen-300K-pitka-390 (sim drawing unchanged since round 1).
-- The new ending "Kivi säteilee pääosin infrapunaa." is fluent selkosuomi, matches the wording of the correct option ("säteilee pääosin infrapunaa, jota silmä ei näe") and keeps the math in LaTeX; no new numbers or symbols, so typography is unaffected. The feedback is not open in the capture, but the card layout around it is intact; no clipping or overflow.
+- batch delta review: four answer-option figures legible at 390 px, consistent, nothing clipped; exit-ticket wording natural. Opened fig-1..9, fig-row-1280, sim-390, stage-ennusta-390-1, open-exit-1280.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5
