@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 86f7d1dbadcfe8ae
+CONTENT-HASH: 59eb805ce830a217
 
 ## Blocking
 - none
@@ -8,7 +8,8 @@ CONTENT-HASH: 86f7d1dbadcfe8ae
 - none
 
 ## Checked
-- Delta fy2-5-L1-10 (feedback and solution re-set): fy2-5-open-exercises-1280-9.png. "Tarkempi lasku" now one chain with ≈, "tuhansia megajoulea" and the 159 l barrel line read correctly, Järkevyys block set apart, stacked units legible, no clipping.
+- Delta: only the order-of-magnitude definition sentence(s) in the task text of fy2-5-L1-10 (teacher-approved wording B 588).
+- Looked at: fi-easy-fy2-5-L1-10-390.png. Finnish correct, numbers in LaTeX, wrapping clean, no clipping.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5
