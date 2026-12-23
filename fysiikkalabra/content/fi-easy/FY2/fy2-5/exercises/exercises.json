@@ -50,7 +50,7 @@
       "kind": [
         "concept"
       ],
-      "answer": "Yhdestä kilogrammasta bensiiniä vapautuu palaessa energiaa $43\\,\\text{MJ}$.",
+      "answer": "Kilogrammasta bensiiniä vapautuu palaessa energiaa $43\\,\\text{MJ}$.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -67,7 +67,7 @@
           "feedback": "Energiaa ei synny tyhjästä. Bensiinin kemiallinen energia muuttuu palaessa lämmöksi ja valoksi."
         },
         {
-          "text": "Yhdestä kilogrammasta bensiiniä vapautuu palaessa energiaa $43\\,\\text{MJ}$.",
+          "text": "Kilogrammasta bensiiniä vapautuu palaessa energiaa $43\\,\\text{MJ}$.",
           "correct": true,
           "feedback": "Oikein. Lämpöarvo on vapautuva energia yhtä massayksikköä kohti. Siksi $1{,}0\\,\\text{kg}$ bensiiniä vapauttaa $43\\,\\text{MJ}$ ja $E = Hm$."
         }

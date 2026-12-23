@@ -101,17 +101,17 @@
           "feedback": "Not quite. The filament of an incandescent lamp is glowing hot, and most of the electrical energy leaves as heat and infrared radiation, not as visible light. The value of the simulation model is about $5\\,\\%$. About $90\\,\\%$ is typical for a kettle and an electric motor."
         },
         {
-          "text": "About $60\\,\\%$, because light is the main product of a lamp, but some is lost as heat.",
+          "text": "About $60\\,\\%$, because light is the main product and only some is heat.",
           "figure": "fy2-4/opt-lamp-60",
           "feedback": "Not quite. Then $24\\,\\text{W}$ would become light and only $16\\,\\text{W}$ would be heat. A hot filament, however, radiates most of its energy as heat and infrared radiation: the value of the simulation model is about $5\\,\\%$."
         },
         {
-          "text": "About $30\\,\\%$, because the lamp is almost as good as an LED lamp.",
+          "text": "About $30\\,\\%$, because it is almost as good as an LED lamp.",
           "figure": "fy2-4/opt-lamp-30",
           "feedback": "Not quite. About $30\\,\\%$ is the value of the simulation model for an LED lamp. The filament of an incandescent lamp is much hotter and the losses are greater: the value of the model is about $5\\,\\%$."
         },
         {
-          "text": "About $5\\,\\%$, because the filament gets hot and most of the energy becomes thermal energy.",
+          "text": "About $5\\,\\%$, because the hot filament produces mostly heat.",
           "figure": "fy2-4/opt-lamp-5",
           "feedback": "Right. The efficiency of an incandescent lamp is about $5\\,\\%$ (the value of the simulation model), so the light is $2\\,\\text{W}$ and the thermal power $38\\,\\text{W}$. The real efficiency depends on the device: the values of different lamps differ from this.",
           "correct": true

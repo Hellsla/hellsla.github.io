@@ -40,10 +40,10 @@
      "points": 2,
      "text": "A cyclist's bicycle has a dynamo that lights a lamp. Which chain of energy transformations describes the situation best?",
      "options": [
-      "electrical energy → kinetic energy → radiant energy",
+      "electrical energy → kinetic energy → chemical energy → radiant energy",
       "chemical energy of food → kinetic energy → electrical energy → radiant energy",
-      "kinetic energy → chemical energy → radiant energy",
-      "radiant energy → electrical energy → kinetic energy"
+      "kinetic energy → chemical energy → electrical energy → radiant energy",
+      "radiant energy → electrical energy → kinetic energy → chemical energy"
      ],
      "correct": 1,
      "tag": "concept"
@@ -54,10 +54,10 @@
      "points": 2,
      "text": "A ball is dropped on the floor and it bounces lower each time until it comes to rest on the floor. Which statement is true?",
      "options": [
-      "The energy gradually becomes thermal energy of the ball and the floor, and sound, and the total energy does not change.",
-      "The energy of the ball gradually disappears.",
-      "The energy becomes potential energy of the ball, which stays on the floor.",
-      "Energy is conserved only if the ball bounces back to the same height."
+      "The energy becomes thermal energy and sound, and the total energy does not change.",
+      "The energy of the ball gradually disappears, because the ball finally comes to rest on the floor.",
+      "The energy becomes potential energy of the ball, which stays stored on the floor.",
+      "Energy is conserved only if the ball bounces back to the same height as before every time."
      ],
      "correct": 0,
      "tag": "concept"
@@ -476,7 +476,7 @@
    "title": "Solar panels on the roof",
    "source": "example",
    "source_note": "The production figures have been made up as an example of the solar power plant of a house in southern Finland.",
-   "text": "A detached house has a solar panel system on its roof with a peak power of $6.0\\,\\text{kW}$. The table shows the electrical energy produced by the system in each month. Every reading in the table has been measured with an uncertainty of $\\pm 20\\,\\text{kWh}$. The house uses about $15\\,000\\,\\text{kWh}$ of electricity per year.\n\n| month | $E\\ (\\text{kWh})$ |\n|---|---|\n| January | $40$ |\n| February | $150$ |\n| March | $420$ |\n| April | $680$ |\n| May | $870$ |\n| June | $880$ |\n| July | $860$ |\n| August | $700$ |\n| September | $440$ |\n| October | $210$ |\n| November | $60$ |\n| December | $15$ |",
+   "text": "A detached house has a solar panel system on its roof with a peak power of $6.0\\,\\text{kW}$. The table shows the electrical energy produced by the system in each month. The uncertainty of the June, July and September readings is $\\pm 20\\,\\text{kWh}$. The house uses about $15\\,000\\,\\text{kWh}$ of electricity per year.\n\n| month | $E\\ (\\text{kWh})$ |\n|---|---|\n| January | $40$ |\n| February | $150$ |\n| March | $420$ |\n| April | $680$ |\n| May | $870$ |\n| June | $880$ |\n| July | $860$ |\n| August | $700$ |\n| September | $440$ |\n| October | $210$ |\n| November | $60$ |\n| December | $15$ |",
    "parts": [
     {
      "id": "a",
@@ -620,14 +620,15 @@
     "fy2-3",
     "fy2-6",
     "fy2-8",
-    "fy1-4"
+    "fy1-4",
+    "fy1-3"
    ],
    "links": {
     "graph": "fy1-4",
     "communication": "fy2-8",
     "math": "fy2-3",
     "concept": "fy2-6",
-    "experiment": "fy2-3"
+    "experiment": "fy1-3"
    }
   },
   {

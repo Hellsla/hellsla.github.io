@@ -101,17 +101,17 @@
           "feedback": "Ei osu. Hehkulampun lanka on hehkuvan kuuma. Suurin osa sähköenergiasta lähtee lämpönä ja näkymättömänä infrapunasäteilynä, ei valona. Simulaation mallin arvo on noin $5\\,\\%$. Noin $90\\,\\%$ on tyypillinen arvo vedenkeittimelle ja sähkömoottorille."
         },
         {
-          "text": "Noin $60\\,\\%$, koska valo on lampun päätuote, mutta osa menee lämpönä.",
+          "text": "Noin $60\\,\\%$, koska valo on päätuote ja vain osa on lämpöä.",
           "figure": "fy2-4/opt-lamp-60",
           "feedback": "Ei osu. Silloin valoksi muuttuisi $24\\,\\text{W}$ ja lämpöä olisi vain $16\\,\\text{W}$. Kuuma lanka säteilee kuitenkin suurimman osan energiasta lämpönä ja infrapunasäteilynä. Simulaation mallin arvo on noin $5\\,\\%$."
         },
         {
-          "text": "Noin $30\\,\\%$, koska lamppu on lähes yhtä hyvä kuin ledilamppu.",
+          "text": "Noin $30\\,\\%$, koska se on lähes yhtä hyvä kuin ledilamppu.",
           "figure": "fy2-4/opt-lamp-30",
           "feedback": "Ei osu. Noin $30\\,\\%$ on simulaation mallin arvo ledilampulle. Hehkulampun lanka on paljon kuumempi ja häviöt ovat suuremmat. Mallin arvo on noin $5\\,\\%$."
         },
         {
-          "text": "Noin $5\\,\\%$, koska lanka kuumenee ja suurin osa energiasta muuttuu lämpöenergiaksi.",
+          "text": "Noin $5\\,\\%$, koska kuuma lanka tuottaa enimmäkseen lämpöä.",
           "figure": "fy2-4/opt-lamp-5",
           "feedback": "Osuu. Hehkulampun hyötysuhde on noin $5\\,\\%$ (simulaation mallin arvo). Valoa on siis $2\\,\\text{W}$ ja lämpötehoa $38\\,\\text{W}$. Todellinen hyötysuhde riippuu laitteesta. Eri lamppujen arvot poikkeavat tästä.",
           "correct": true

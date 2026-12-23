@@ -12,7 +12,7 @@
           "id": "a",
           "kind": "calc",
           "points": 4,
-          "text": "Kuinka monta tuulivoimalaa tarvitaan? Voimaloiden pitää tuottaa vuodessa yhtä paljon sähköä kuin kaupunki kuluttaa. Laske sitten kaupungin sähköntuotannon vuotuinen päästö. Tee lasku kolmessa eri tapauksessa: koko vuosikulutus tuotetaan joko kivihiilellä, maakaasulla tai tuulivoimalla. Kuinka monta prosenttia päästö pienenee kummassakin vaihtoehdossa, kun vertaat kivihiileen?",
+          "text": "Kuinka monta tuulivoimalaa tarvitaan? Voimaloiden pitää tuottaa vuodessa yhtä paljon sähköä kuin kaupunki kuluttaa. Laske sitten kaupungin sähköntuotannon vuotuinen päästö. Tee lasku kolmessa eri tapauksessa: koko vuosikulutus tuotetaan joko kivihiilellä, maakaasulla tai tuulivoimalla. Kuinka monta prosenttia päästö on pienempi maakaasulla ja tuulivoimalla kuin kivihiilellä?",
           "answer": [
             {
               "name": "n",

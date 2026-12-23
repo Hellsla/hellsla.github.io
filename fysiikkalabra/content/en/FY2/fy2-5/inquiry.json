@@ -8,7 +8,7 @@
   ],
   "prior": [
     "Energy is neither created nor destroyed but transformed from one form to another (chapter *Forms of energy and conservation of energy*)",
-    "The unit of energy is the joule, and $1\\,\\text{kWh} = 3.6\\,\\text{MJ}$ (chapter *Energy transformations and the joule*)",
+    "The unit of energy is the joule (chapter *Energy transformations and the joule*), and $1\\,\\text{kWh} = 3.6\\,\\text{MJ}$ (chapter *Power*)",
     "Efficiency tells you what share of the energy taken in is useful (chapter *Efficiency*)",
     "Power is energy per unit of time (chapter *Power P = ΔE/Δt*)"
   ],
@@ -380,7 +380,7 @@
       "tolerance": 0.02,
       "hints": [
         "First calculate the energy in megajoules. Then convert it to kilowatt-hours.",
-        "$E = Hm$ and $1\\,\\text{kWh} = 3.6\\,\\text{MJ}$ (chapter *Energy transformations and the joule*).",
+        "$E = Hm$ and $1\\,\\text{kWh} = 3.6\\,\\text{MJ}$ (chapter *Power*).",
         "$E = 43\\,\\text{MJ/kg} \\cdot 1.0\\,\\text{kg} = 43\\,\\text{MJ}$. Since $1\\,\\text{kWh} = 3.6\\,\\text{MJ}$, we have $1\\,\\text{MJ} = 1\\,\\text{kWh} : 3.6$. Substitute this."
       ],
       "mistakes": [

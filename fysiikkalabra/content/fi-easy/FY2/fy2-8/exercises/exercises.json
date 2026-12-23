@@ -505,20 +505,20 @@
       "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
       "reasons": [
         {
-          "text": "Massa on energian ja lämpöarvon tulo, $m = HE$.",
+          "text": "Massa saadaan kertomalla polttoaineen energia lämpöarvolla, $m = HE$.",
           "feedback": "Yksiköt näyttävät virheen: $80\\,000 \\cdot 47 = 3{,}8\\cdot10^{6}$, jonka yksikkö on $\\text{MJ}^2/\\text{kg}$. Se ei ole massa. Massa saadaan jakamalla: $m = \\tfrac{E}{H}$."
         },
         {
-          "text": "Polttoaineen energia on lämpö jaettuna hyötysuhteella. Massa on tämä energia jaettuna lämpöarvolla.",
+          "text": "Lämpö jaetaan hyötysuhteella ja lämpöarvolla, $m = \\tfrac{E_\\text{hyöty}}{\\eta H}$.",
           "feedback": "Oikein. Kattila hukkaa osan polttoaineen energiasta. Siksi polttoaineen energia on suurempi kuin tarvittava lämpö, $E = \\tfrac{E_\\text{hyöty}}{\\eta}$, ja $m = \\tfrac{E}{H}$.",
           "correct": true
         },
         {
-          "text": "Kattila hukkaa energiaa, joten hyötysuhteella kerrotaan: $m = \\tfrac{\\eta E_\\text{hyöty}}{H}$.",
+          "text": "Lämpö kerrotaan hyötysuhteella ja jaetaan lämpöarvolla, $m = \\tfrac{\\eta E_\\text{hyöty}}{H}$.",
           "feedback": "Näin saadaan $m = \\tfrac{0{,}90 \\cdot 72\\,000\\,\\text{MJ}}{47\\,\\text{MJ/kg}} = 1{,}4\\cdot10^{3}\\,\\text{kg}$. Se on liian vähän. Kaasun energia on $64\\,800\\,\\text{MJ}$ ($1379\\,\\text{kg}$ kerrottuna lämpöarvolla). Siitä hyötyyn menee $90\\,\\%$ eli $58\\,320\\,\\text{MJ} = 16\\,200\\,\\text{kWh}$. Se on vähemmän kuin tarvittavat $20\\,000\\,\\text{kWh}$."
         },
         {
-          "text": "Kaasu on kevyttä, joten talo polttaa vuodessa vain kymmeniä kiloja.",
+          "text": "Kaasu on kevyttä, joten talo polttaa sitä vuodessa vain kymmeniä kiloja.",
           "feedback": "Esimerkiksi $50\\,\\text{kg}$ kaasua antaa energiaa $50\\,\\text{kg} \\cdot 47\\,\\text{MJ/kg} = 2350\\,\\text{MJ}$. Hyötyyn menee $2115\\,\\text{MJ}$ eli $588\\,\\text{kWh}$. Se on vain noin $3\\,\\%$ tarvittavasta $20\\,000\\,\\text{kWh}$:sta. Polttoaineessa on paljon energiaa kilogrammaa kohti, mutta talo tarvitsee silti paljon energiaa."
         }
       ]

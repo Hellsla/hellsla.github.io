@@ -339,20 +339,20 @@
       "reason_prompt": "Which reasoning produces your answer?",
       "reasons": [
         {
-          "text": "Power is energy, so the power is $10\\,\\text{MJ} = 10^{7}\\,\\text{W}$.",
+          "text": "Power is energy, so $10\\,\\text{MJ}$ of energy is a power of $10^{7}\\,\\text{W}$.",
           "feedback": "The unit of energy is the joule and of power the watt, so they cannot be equal. A power of $10^{7}\\,\\text{W}$, that is $10\\,\\text{MW}$, would be a hundred thousand $100\\,\\text{W}$ lamps at once."
         },
         {
-          "text": "Power is energy divided by time, $P = \\Delta E/\\Delta t$, with the day converted to seconds: $86\\,400\\,\\text{s}$.",
+          "text": "The energy is divided by the seconds in a day, $P = \\Delta E/\\Delta t$.",
           "feedback": "Correct: a watt is a joule per second, so the time is in seconds, and the body converts energy all day long.",
           "correct": true
         },
         {
-          "text": "The energy is converted only while eating, say in $30\\,\\text{min}$, so $\\Delta t = 1800\\,\\text{s}$.",
+          "text": "The energy is converted only while eating, so the time is $\\Delta t = 1800\\,\\text{s}$.",
           "feedback": "The body converts energy all day, not only while eating. With $1800\\,\\text{s}$ the power would be $\\tfrac{10^{7}\\,\\text{J}}{1800\\,\\text{s}} = 5.6\\cdot10^{3}\\,\\text{W}$, far too much for a human."
         },
         {
-          "text": "Power is the product of energy and time, $P = \\Delta E \\cdot \\Delta t$.",
+          "text": "The energy is multiplied by the seconds in a day, $P = \\Delta E \\cdot \\Delta t$.",
           "feedback": "The unit gives the error away: $\\text{J}\\cdot\\text{s}$ is not a watt. The product would be $10^{7}\\,\\text{J}\\cdot 86\\,400\\,\\text{s} = 8.6\\cdot10^{11}\\,\\text{J s}$, which is not a power."
         }
       ]

@@ -250,7 +250,7 @@ $$
 $$
 \begin{aligned}
 \Delta E &= 880\,\text{kWh} - 860\,\text{kWh} \\
-&= 20\,\text{kWh}.
+&= 20\,\text{kWh},
 \end{aligned}
 $$
 
@@ -259,7 +259,7 @@ Erotuksen epävarmuus on enintään $20\,\text{kWh} + 20\,\text{kWh} = 40\,\text
 $$
 \begin{aligned}
 \Delta E &= 880\,\text{kWh} - 440\,\text{kWh} \\
-&= 440\,\text{kWh}.
+&= 440\,\text{kWh},
 \end{aligned}
 $$
 

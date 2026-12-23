@@ -401,20 +401,20 @@
       "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
       "reasons": [
         {
-          "text": "Teho $0{,}5\\,\\text{kW}$ kerrotaan vuoden sekuntimäärällä $3{,}2\\cdot10^{7}\\,\\text{s}$ suoraan, ja tulos luetaan jouleiksi.",
+          "text": "Teho $0{,}5\\,\\text{kW}$ kerrotaan vuoden sekunneilla $3{,}2\\cdot10^{7}\\,\\text{s}$, ja tulo on suoraan jouleja.",
           "feedback": "Yksikkö jää huomaamatta: tulo on $1{,}6\\cdot10^{7}\\,\\text{kJ}$, koska teho on kilowatteina. Jouleina tulos on $1{,}6\\cdot10^{10}\\,\\text{J}$, tuhatkertainen."
         },
         {
-          "text": "Teho on $0{,}5\\,\\text{kW}$ ja aika $8760\\,\\text{h}$, joten $E = Pt$ antaa kilowattitunteja. Ne muunnetaan jouleiksi kertoimella $3{,}6\\cdot10^{6}\\,\\text{J/kWh}$.",
+          "text": "Kun aika on tunteina, $E = Pt$ antaa kilowattitunteja, ja $1\\,\\text{kWh}$ on $3{,}6\\cdot10^{6}\\,\\text{J}$.",
           "feedback": "Oikein: $E = Pt$ pätee, kun keskiteho on tiedossa, ja $1\\,\\text{kWh}$ on energia, jonka teho $1\\,\\text{kW}$ kuluttaa tunnissa, eli $3{,}6\\cdot10^{6}\\,\\text{J}$.",
           "correct": true
         },
         {
-          "text": "Kotitalouden teho voi olla hetkellä useita kilowatteja, joten keskitehoksi kelpaa $5\\,\\text{kW}$.",
+          "text": "Hetkellinen teho voi olla useita kilowatteja, joten keskitehoksi kelpaa $5\\,\\text{kW}$.",
           "feedback": "Huipputeho ei ole keskiteho: useimmat laitteet ovat suurimman osan ajasta pois päältä. Tehosta $5\\,\\text{kW}$ tulisi vuodessa $43\\,800\\,\\text{kWh}$ eli $1{,}6\\cdot10^{11}\\,\\text{J}$, kymmenkertainen määrä."
         },
         {
-          "text": "Kilowattitunti on $3600\\,\\text{J}$, koska tunnissa on $3600\\,\\text{s}$, joten $4380\\,\\text{kWh}$ on $4380\\cdot 3600\\,\\text{J}$.",
+          "text": "Tunnissa on $3600\\,\\text{s}$, joten $1\\,\\text{kWh}$ on $3600\\,\\text{J}$ ja kerroin on $3600\\,\\text{J/kWh}$.",
           "feedback": "Tunnin sekunnit antavat vasta wattitunnin: $1\\,\\text{Wh} = 3600\\,\\text{J}$. Kilowattitunti on tuhat kertaa suurempi, $3{,}6\\cdot10^{6}\\,\\text{J}$. Tulo $4380\\cdot 3600\\,\\text{J} = 1{,}6\\cdot10^{7}\\,\\text{J}$ olisi tuhannesosa oikeasta."
         }
       ]

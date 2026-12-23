@@ -135,7 +135,7 @@ $$. With an efficiency of $35\,\%$ we get $35\,\%$ of that, $35\,\text{MW}$, whi
 ## fy2-5-L1-06
 **Find:** what the heat of combustion of petrol $H = 43\,\tfrac{\text{MJ}}{\text{kg}}$ tells
 **Principle:** The heat of combustion is the energy released per unit of mass when a fuel burns, so its unit $\text{MJ/kg}$ is energy divided by mass. It is not a temperature, and energy is not created from nothing: chemical energy is transformed into heat and light.
-**Model answer:** When one kilogram of petrol burns, an energy of $43\,\text{MJ}$ is released. Two kilograms release twice as much, $$
+**Model answer:** Burning one kilogram of petrol releases $43\,\text{MJ}$ of energy. Two kilograms release twice as much, $$
 \begin{aligned}
 E &= Hm \\
 &= 43\,\tfrac{\text{MJ}}{\text{kg}} \cdot 2.0\,\text{kg} \\

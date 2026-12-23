@@ -54,7 +54,7 @@
         {
           "text": "Wind power, because a lot of new wind turbines have been built.",
           "figure": "fy2-6/opt-wind",
-          "feedback": "Wind power was the second largest, and its share is growing fast, but it was not the largest. Compare the bars in the table in the Investigate step."
+          "feedback": "Wind power was the second largest, and its share is growing fast, but it was not the largest. Compare the numbers in the table in the Investigate step."
         },
         {
           "text": "Nuclear power, because it runs steadily almost all year.",
@@ -65,7 +65,7 @@
         {
           "text": "Hydropower, because Finland has a lot of rivers and lakes.",
           "figure": "fy2-6/opt-hydro",
-          "feedback": "Hydropower produces a significant amount, but Finnish rivers are fairly gentle and low-lying, so its share remains below nuclear and wind power. Compare the bars in the Investigate step."
+          "feedback": "Hydropower produces a significant amount, but Finnish rivers are fairly gentle and low-lying, so its share remains below nuclear and wind power. Compare the numbers in the table in the Investigate step."
         },
         {
           "text": "Fossil fuels, because they are cheap and easy to transport.",

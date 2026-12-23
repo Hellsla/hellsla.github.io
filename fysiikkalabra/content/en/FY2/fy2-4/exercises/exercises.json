@@ -239,25 +239,25 @@
         "concept",
         "reasoning"
       ],
-      "answer": "The efficiency of motor B is greater: it turns $80\\,\\%$ of the power taken into useful power, motor A only $75\\,\\%$.",
+      "answer": "The efficiency of motor B is greater, because its losses are a smaller share of the power taken.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "The efficiency of motor B is greater: it turns $80\\,\\%$ of the power taken into useful power, motor A only $75\\,\\%$.",
+          "text": "The efficiency of motor B is greater, because its losses are a smaller share of the power taken.",
           "feedback": "Correct: $\\eta_\\text{B} = \\dfrac{400\\,\\text{W}}{500\\,\\text{W}} = 0.80$ and $\\eta_\\text{A} = \\dfrac{1.5\\,\\text{kW}}{2.0\\,\\text{kW}} = 0.75$. Efficiency compares the useful power with the power taken; it does not tell how large the power is.",
           "correct": true
         },
         {
-          "text": "The efficiency of motor A is greater, because it gives a greater useful power.",
+          "text": "The efficiency of motor A is greater, because the useful power it gives is many times that of B.",
           "feedback": "A greater useful power does not mean a greater efficiency. Efficiency is the share of the useful power in the power taken, and A also takes much more power."
         },
         {
-          "text": "The efficiencies of the motors are the same, because the loss power of both is $0.5\\,\\text{kW}$.",
+          "text": "The efficiencies of the motors are equally great, because the loss power of each motor is $0.5\\,\\text{kW}$.",
           "feedback": "The loss powers are $2.0\\,\\text{kW} - 1.5\\,\\text{kW} = 0.5\\,\\text{kW}$ and $500\\,\\text{W} - 400\\,\\text{W} = 100\\,\\text{W}$, which are not the same. Besides, the efficiency is decided by the share of the loss in the power taken, not by the size of the loss."
         },
         {
-          "text": "The efficiencies cannot be compared, because the powers of the motors are different.",
+          "text": "The efficiencies of the motors cannot be compared, because the powers they take are quite different.",
           "feedback": "Efficiency is a ratio, so the efficiencies of devices of different sizes can be compared. That is exactly why a ratio is useful."
         }
       ]

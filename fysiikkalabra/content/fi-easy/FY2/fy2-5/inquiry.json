@@ -8,7 +8,7 @@
   ],
   "prior": [
     "Energia ei synny eikä häviä, vaan muuntuu muodosta toiseen (luku *Energialajit ja energian säilyminen*)",
-    "Energian yksikkö on joule, ja $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$ (luku *Energian muuntuminen ja yksikkö joule*)",
+    "Energian yksikkö on joule (luku *Energian muuntuminen ja yksikkö joule*), ja $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$ (luku *Teho*)",
     "Hyötysuhde kertoo, kuinka suuri osa otetusta energiasta on hyötyä (luku *Hyötysuhde*)",
     "Teho on energia aikayksikköä kohti (luku *Teho: $P = \\Delta E/\\Delta t$*)"
   ],
@@ -380,7 +380,7 @@
       "tolerance": 0.02,
       "hints": [
         "Ensin lasketaan energia megajouleina. Sitten se muutetaan kilowattitunneiksi.",
-        "$E = Hm$ ja $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$ (luku *Energian muuntuminen ja yksikkö joule*).",
+        "$E = Hm$ ja $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$ (luku *Teho*).",
         "$E = 43\\,\\text{MJ/kg} \\cdot 1{,}0\\,\\text{kg} = 43\\,\\text{MJ}$. Koska $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$, on $1\\,\\text{MJ} = 1\\,\\text{kWh} : 3{,}6$. Sijoita tämä."
       ],
       "mistakes": [
