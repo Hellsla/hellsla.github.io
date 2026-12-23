@@ -136,6 +136,10 @@ with sync_playwright() as p:
            and longs.nth(0).get_attribute("aria-pressed") == "true")
     expect("a reload does not restart the clock", t1 is not None and t1 < t0 and t0 - t1 < 15, (t0, t1))
     expect("the locks hold after the reload", pg.locator(LOCKED).count() == 0)
+    # a busy page (a slow phone, a loaded CI runner) makes the second's tick late: Tauko itself draws the time it stopped at (76.5-G)
+    late = pg.evaluate("""() => { const t = document.querySelector('.kt-time'), b = document.querySelector('.kt-pause'), before = t.textContent, until = performance.now() + 1200;
+      while (performance.now() < until) {} b.click(); const after = t.textContent; b.click(); return [before, after]; }""")
+    expect("Tauko draws the clock at once, also when the tick is late", secs(late[1]) < secs(late[0]), late)
     pg.click(".kt-pause"); pg.wait_for_timeout(300)
     a = secs(pg.inner_text(".kt-time")); pg.wait_for_timeout(2300)
     expect("Tauko stops the clock", secs(pg.inner_text(".kt-time")) == a and pg.get_attribute(".kt-pause", "aria-label") == "Jatka" and pg.inner_text(".kt-pause") == "")
