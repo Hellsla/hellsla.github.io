@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 28b23e11d138a8c3
+CONTENT-HASH: c2e6e105929ef0cb
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-- batch delta review: "ja" joins the two reasons of the exit-ticket answer without the false contrast.
+- Atwood figure, rendered from the current preview at a 360 px viewport: both free-body-diagram labels stand to the right of the dashed divider, unclipped, each over its own diagram.
+- The horizontal divider and the situation picture stay clear of the labels; arrows are legible and the situation and diagrams read as separate.
+- Delta judged on the label position and width only; the rest rests on the earlier PASS.
