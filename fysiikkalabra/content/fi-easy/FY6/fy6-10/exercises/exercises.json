@@ -57,7 +57,7 @@
       "kind": [
         "concept"
       ],
-      "answer": "Villa on positiivinen ja sen varaus on yhtä suuri kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
+      "answer": "Villa on positiivinen ja sen varaus on itseisarvoltaan yhtä suuri kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -72,7 +72,7 @@
           "figure": "fy6-10/pick-wool-negative"
         },
         {
-          "text": "Villa on positiivinen ja sen varaus on yhtä suuri kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
+          "text": "Villa on positiivinen ja sen varaus on itseisarvoltaan yhtä suuri kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
           "correct": true,
           "feedback": "Oikein: hierottaessa elektroneja siirtyy kappaleesta toiseen. Sauva sai elektroneja, ja villa menetti yhtä monta. Kappaleiden varaukset ovat siis yhtä suuret mutta vastakkaismerkkiset. Kokonaisvaraus säilyy.",
           "figure": "fy6-10/pick-wool-equal-positive"

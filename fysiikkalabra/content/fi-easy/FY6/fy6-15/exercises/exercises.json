@@ -275,7 +275,7 @@
     {
       "id": "fy6-15-L2-08",
       "level": 2,
-      "text": "Kuvaajassa näkyy, kuinka suuri on keittiön pistorasiaryhmän laitteiden yhteisteho $30\\,\\text{min}$:n aikana (esimerkkiaineisto). Ryhmän sulake on $16\\,\\text{A}$ ja verkkojännite on $230\\,\\text{V}$.\n\nLue kuvaajasta ryhmän suurin yhteisteho. Kuinka suuri virta ryhmäjohdossa silloin kulkee? Vastaa virta ampeereina.",
+      "text": "Kuvaajassa näkyy, kuinka suuri on keittiön pistorasiaryhmän laitteiden yhteisteho $30\\,\\text{min}$:n aikana (esimerkkiaineisto). Ryhmän sulake on $16\\,\\text{A}$ ja verkkojännite on $230\\,\\text{V}$.\n\nLue kuvaajasta ryhmän suurin yhteisteho. Kuinka suuri virta ryhmäjohdossa silloin kulkee? Ylittääkö se sulakkeen nimellisvirran? Vastaa virta ampeereina.",
       "figure": "fy6-15/ex-kuorma",
       "answer": 17.3913,
       "unit": "A",
