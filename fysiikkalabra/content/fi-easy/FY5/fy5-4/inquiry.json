@@ -198,7 +198,7 @@
           "Pystysuunnassa $N = mg$. Vaakasuunnassa $\\mu_0 mg = m\\dfrac{v^2}{r}$.",
           "Massa supistuu: $v = \\sqrt{\\mu_0 g r}$, missä $\\mu_0 = 0{,}50$ ja $r = 50\\,\\text{m}$."
         ],
-        "mistakes": [{"value": 16, "feedback": "Laskit oikein, mutta pyöristit ylöspäin. Kun nopeus on $16\\,\\text{m/s}$, auto ei enää pysy radalla. Siksi yläraja pyöristetään alaspäin: $15{,}6\\,\\text{m/s}$."}, 
+        "mistakes": [
           {
             "value": 22.15,
             "feedback": "Unohdit lepokitkakertoimen. Lähtökitka on $\\mu_0 mg$, ei $mg$. Siksi $v = \\sqrt{\\mu_0 g r}$."

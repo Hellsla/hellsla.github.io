@@ -198,7 +198,7 @@
           "In the vertical direction $N = mg$. In the horizontal direction $\\mu_0 mg = m\\dfrac{v^2}{r}$.",
           "The mass cancels: $v = \\sqrt{\\mu_0 g r}$, where $\\mu_0 = 0.50$ and $r = 50\\,\\text{m}$."
         ],
-        "mistakes": [{"value": 16, "feedback": "Your calculation is correct, but you rounded up. At $16\\,\\text{m/s}$ the car no longer stays on the path, so an upper limit is rounded down: $15.6\\,\\text{m/s}$."}, 
+        "mistakes": [
           {
             "value": 22.15,
             "feedback": "You forgot the coefficient of static friction. The maximum static friction is $\\mu_0 mg$, not $mg$, so $v = \\sqrt{\\mu_0 g r}$."
