@@ -859,6 +859,8 @@ jobs:
       - run: python scripts/test_esitykset.py
       - name: the catalogue of the presentations (cards equal presentations, planted faults, dates, previews in a browser; work queue 87.3)
         run: python scripts/test_esitykset_katalogi.py
+      - name: the lesson slides (sources, computed numbers, no link and noindex, sizes at 1920x1080, keys from the simulation, print; work queue 87.20)
+        run: python scripts/test_oppituntikalvot.py
 
   figrow:   # test_fig_row.py: one browser, one page after another, 19-28 minutes as a step of checks-2 until 2026-12-03 (B 196); two jobs (--shard i/2) until 2026-12-15 (work queue 83 --shard: one of two took 20 minutes in a pull request run), now three (--shard i/3), each page in exactly one
     name: figure units ${{ matrix.shard }} (scripts/test_fig_row.py)

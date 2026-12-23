@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Kahden kappaleen kohtaaminen",
+ "variantit": {
+  "kohti": {
+   "tilanne": {
+    "juoksijat": "Suoralla juoksuradalla kaksi juoksijaa on ${{d}}\\,\\text{m}$ päässä toisistaan. He lähtevät samaan aikaan ja juoksevat toisiaan kohti. Heidän nopeutensa ovat ${{v1}}\\,\\text{m/s}$ ja ${{v2}}\\,\\text{m/s}$.",
+    "pyorailijat": "Suoralla pyörätiellä kaksi pyöräilijää on ${{d}}\\,\\text{m}$ päässä toisistaan. He lähtevät samaan aikaan ja polkevat toisiaan kohti. Heidän nopeutensa ovat ${{v1}}\\,\\text{m/s}$ ja ${{v2}}\\,\\text{m/s}$.",
+    "veneet": "Tyynellä järvellä kaksi kilpasoutuvenettä (nopeaa soutuvenettä) on ${{d}}\\,\\text{m}$ päässä toisistaan. Ne lähtevät samaan aikaan ja soutavat toisiaan kohti. Niiden nopeudet ovat ${{v1}}\\,\\text{m/s}$ ja ${{v2}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Kuinka kauan kestää, että he kohtaavat eli ovat samassa paikassa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: välimatka $d={{d}}\\,\\text{m}$ sekä nopeudet $v_1={{v1}}\\,\\text{m/s}$ ja $v_2={{v2}}\\,\\text{m/s}$. Kysytty: aika $t$.",
+    "**Periaate.** Kohtaaminen tarkoittaa, että molemmat ovat samassa paikassa samalla hetkellä. Valitaan origo eli nollakohta ensimmäisen lähtöpaikkaan. Positiivinen suunta on toista kohti.",
+    "**Kaava.** $x_1=v_1t$ ja $x_2=d-v_2t$. Kohtaamisessa $x_1=x_2$, joten $v_1t=d-v_2t$. Ratkaise aika: $t=\\dfrac{d}{v_1+v_2}$.",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat $\\text{m}$ ja $\\text{m/s}$.",
+    "**Laskeminen.** $t=\\dfrac{{{d}}\\,\\text{m}}{{{v1}}\\,\\text{m/s}+{{v2}}\\,\\text{m/s}}$",
+    "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Kun liikutaan toisiaan kohti, välimatka lyhenee joka sekunti nopeuksien summan verran. Siksi aika on lyhyempi kuin jos vain toinen liikkuisi."
+   ]
+  },
+  "saavutus": {
+   "tilanne": {
+    "juoksijat": "Suoralla juoksuradalla nopeampi juoksija on ${{d}}\\,\\text{m}$ hitaamman takana. Molemmat juoksevat samaan suuntaan. Nopeamman nopeus on ${{v1}}\\,\\text{m/s}$ ja hitaamman ${{v2}}\\,\\text{m/s}$.",
+    "pyorailijat": "Suoralla tiellä nopeampi pyöräilijä on ${{d}}\\,\\text{m}$ hitaamman takana. Molemmat polkevat samaan suuntaan. Nopeamman nopeus on ${{v1}}\\,\\text{m/s}$ ja hitaamman ${{v2}}\\,\\text{m/s}$.",
+    "veneet": "Tyynellä järvellä nopeampi vene on ${{d}}\\,\\text{m}$ hitaamman takana. Molemmat kulkevat samaan suuntaan. Nopeamman nopeus on ${{v1}}\\,\\text{m/s}$ ja hitaamman ${{v2}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Kuinka kauan kestää, että nopeampi saa hitaamman kiinni?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: välimatka $d={{d}}\\,\\text{m}$ sekä nopeudet $v_1={{v1}}\\,\\text{m/s}$ ja $v_2={{v2}}\\,\\text{m/s}$. Kysytty: aika $t$.",
+    "**Periaate.** Takana tuleva saa edellä kulkevan kiinni, kun molemmat ovat samassa paikassa samalla hetkellä. Valitaan origo eli nollakohta takana olevan lähtöpaikkaan. Positiivinen suunta on kulkusuunta.",
+    "**Kaava.** $x_1=v_1t$ ja $x_2=d+v_2t$. Kiinni saamisen hetkellä $x_1=x_2$, joten $v_1t=d+v_2t$. Ratkaise aika: $t=\\dfrac{d}{v_1-v_2}$.",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat $\\text{m}$ ja $\\text{m/s}$.",
+    "**Laskeminen.** $t=\\dfrac{{{d}}\\,\\text{m}}{{{v1}}\\,\\text{m/s}-{{v2}}\\,\\text{m/s}}$",
+    "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Välimatka lyhenee joka sekunti vain nopeuksien erotuksen verran. Siksi kiinni saaminen kestää kauemmin kuin matka $d$ nopeamman omalla nopeudella."
+   ]
+  }
+ },
+ "virheet": {
+  "ko-vahennys": "Vähensit nopeudet toisistaan. Kun liikutaan toisiaan kohti, kummankin liike lyhentää välimatkaa. Siksi nopeudet lasketaan yhteen.",
+  "ko-yksinopeus": "Käytit vain yhtä nopeutta. Myös toinen liikkuu, joten ota sen nopeus mukaan.",
+  "sa-summa": "Laskit nopeudet yhteen. Kun molemmat kulkevat samaan suuntaan, edellä kulkeva menee koko ajan pois päin. Siksi välimatka lyhenee vain nopeuksien erotuksen verran.",
+  "sa-yksinopeus": "Käytit vain nopeamman nopeutta. Edellä kulkeva liikkuu koko ajan eteenpäin, joten ota sen nopeus mukaan."
+ }
+}

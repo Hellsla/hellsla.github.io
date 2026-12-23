@@ -1,0 +1,152 @@
+{
+ "v": 1,
+ "id": "fy4-r-rekyyli",
+ "kurssi": "FY4",
+ "luvut": [
+  "fy4-10"
+ ],
+ "taito": "rekyyli",
+ "siemen": 20261407,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "rekyyli-v",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m1": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "m2": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "v1": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jousi",
+     "alue": {
+      "m1": [
+       "0.200",
+       "2.00"
+      ],
+      "m2": [
+       "0.200",
+       "2.00"
+      ],
+      "v1": [
+       "0.300",
+       "3.00"
+      ]
+     }
+    },
+    {
+     "id": "magneetit",
+     "alue": {
+      "m1": [
+       "0.200",
+       "0.900"
+      ],
+      "m2": [
+       "0.200",
+       "0.900"
+      ],
+      "v1": [
+       "0.300",
+       "1.50"
+      ]
+     }
+    },
+    {
+     "id": "liukurit",
+     "alue": {
+      "m1": [
+       "0.200",
+       "0.600"
+      ],
+      "m2": [
+       "0.200",
+       "0.600"
+      ],
+      "v1": [
+       "0.300",
+       "1.50"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m1 * v1 / m2",
+    "yksikko": "m/s",
+    "sn": [
+     "m1",
+     "m2",
+     "v1"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "(m1 - m2)^2 >= 0.04 * m2^2",
+    "vastaus >= 0.100",
+    "vastaus <= 4.00"
+   ],
+   "virheet": [
+    {
+     "id": "rekyyli-v-kaanteinen",
+     "kaava": "m2 * v1 / m1"
+    },
+    {
+     "id": "rekyyli-v-sama",
+     "kaava": "v1"
+    },
+    {
+     "id": "rekyyli-v-yhteismassa",
+     "kaava": "m1 * v1 / (m1 + m2)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "rekyyli-v",
+   "syote": {
+    "m1": "0.600",
+    "m2": "0.400",
+    "v1": "1.50"
+   },
+   "vastaus": "2.25"
+  },
+  {
+   "variantti": "rekyyli-v",
+   "syote": {
+    "m1": "0.200",
+    "m2": "0.500",
+    "v1": "0.300"
+   },
+   "vastaus": "0.120"
+  },
+  {
+   "variantti": "rekyyli-v",
+   "syote": {
+    "m1": "2.00",
+    "m2": "0.900",
+    "v1": "1.75"
+   },
+   "vastaus": "3.89"
+  },
+  {
+   "variantti": "rekyyli-v",
+   "syote": {
+    "m1": "0.900",
+    "m2": "0.400",
+    "v1": "0.666"
+   },
+   "vastaus": "1.50"
+  }
+ ]
+}

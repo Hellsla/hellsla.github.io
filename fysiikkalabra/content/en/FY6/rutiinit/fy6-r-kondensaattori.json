@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "nimi": "Charge and voltage of a capacitor",
+ "variantit": {
+  "varaus": {
+   "tilanne": "A capacitor has a capacitance of ${{C}}\\,\\mu\\text{F}$ and a voltage of ${{U}}\\,\\text{V}$ across it.",
+   "kysymys": "What is the charge of the capacitor in millicoulombs?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $C={{C}}\\,\\mu\\text{F}$ and $U={{U}}\\,\\text{V}$. Asked: the charge $Q$.",
+    "**Principle.** Capacitance tells how much charge is stored per volt.",
+    "**Formula.** $C=\\dfrac{Q}{U}$, so $Q=CU$.",
+    "**Conversion.** $1\\,\\mu\\text{F}=10^{-6}\\,\\text{F}$",
+    "**Substitution.** $Q={{C}}\\cdot 10^{-6}\\,\\text{F}\\cdot {{U}}\\,\\text{V}$",
+    "**Answer.** $Q={{a}}\\,\\text{mC}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** A higher voltage puts more charge on the plates."
+   ]
+  },
+  "kapasitanssi": {
+   "tilanne": "A capacitor holds a charge of ${{Q}}\\,\\text{mC}$ at a voltage of ${{U}}\\,\\text{V}$.",
+   "kysymys": "What is its capacitance in microfarads?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $Q={{Q}}\\,\\text{mC}$ and $U={{U}}\\,\\text{V}$. Asked: the capacitance $C$.",
+    "**Principle.** Capacitance is charge divided by voltage.",
+    "**Formula.** $C=\\dfrac{Q}{U}$",
+    "**Conversion.** $1\\,\\text{mC}=10^{-3}\\,\\text{C}$ and $1\\,\\text{F}=10^{6}\\,\\mu\\text{F}$",
+    "**Substitution.** $C=\\dfrac{ {{Q}}\\cdot 10^{-3}\\,\\text{C} }{ {{U}}\\,\\text{V} }$",
+    "**Answer.** $C={{a}}\\,\\mu\\text{F}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** At the same voltage a larger charge means a larger capacitance."
+   ]
+  },
+  "suurin-jannite": {
+   "tilanne": {
+    "paperi": "A paper dielectric is ${{d}}\\,\\text{mm}$ thick and its dielectric strength is ${{E}}\\,\\text{MV/m}$.",
+    "lasi": "A glass dielectric is ${{d}}\\,\\text{mm}$ thick and its dielectric strength is ${{E}}\\,\\text{MV/m}$.",
+    "teflon": "A teflon dielectric is ${{d}}\\,\\text{mm}$ thick and its dielectric strength is ${{E}}\\,\\text{MV/m}$."
+   },
+   "kysymys": "At what voltage does the dielectric break down? Answer in kilovolts.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E_\\text{max}={{E}}\\,\\text{MV/m}$ and $d={{d}}\\,\\text{mm}$. Asked: the breakdown voltage $U_\\text{max}$.",
+    "**Principle.** The dielectric breaks down when the field exceeds its dielectric strength.",
+    "**Formula.** $U_\\text{max}=E_\\text{max}d$",
+    "**Conversion.** $1\\,\\text{MV/m}\\cdot 1\\,\\text{mm}=10^{6}\\,\\tfrac{\\text{V}}{\\text{m}}\\cdot 10^{-3}\\,\\text{m}=1\\,\\text{kV}$",
+    "**Substitution.** $U_\\text{max}={{E}}\\,\\text{MV/m}\\cdot {{d}}\\,\\text{mm}$",
+    "**Answer.** $U_\\text{max}={{a}}\\,\\text{kV}$. The data have two significant figures.",
+    "**Check.** A thicker dielectric withstands a higher voltage."
+   ]
+  }
+ },
+ "virheet": {
+  "varaus-mikro": "The prefix $\\mu$ was ignored: $1\\,\\mu\\text{F}=10^{-6}\\,\\text{F}$.",
+  "varaus-jako": "The capacitance was divided by the voltage. The charge is $Q=CU$.",
+  "kapasitanssi-kerto": "The charge was multiplied by the voltage. The capacitance is $C=Q:U$.",
+  "kapasitanssi-milli": "The result is in millifarads. The question asks for microfarads.",
+  "suurin-jannite-jako": "The strength was divided by the thickness. The breakdown voltage is $U_\\text{max}=E_\\text{max}d$.",
+  "suurin-jannite-mm": "Millimetres were used as metres: $1\\,\\text{mm}=10^{-3}\\,\\text{m}$."
+ }
+}

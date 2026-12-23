@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "nimi": "Sound intensity",
+ "variantit": {
+  "teho": {
+   "tilanne": {
+    "*": "A point source of sound has a power of ${{P}}\\,\\text{W}$. The sound spreads evenly in all directions."
+   },
+   "kysymys": "What is the sound intensity ${{r}}\\,\\text{m}$ from the source?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{W}$, $r={{r}}\\,\\text{m}$. Asked: the intensity $I$",
+    "**Principle.** The power spreads over the surface of a sphere of radius $r$, whose area is $4\\pi r^2$",
+    "**Formula.** $I=\\dfrac{P}{4\\pi r^2}$",
+    "**Conversions.** The answer is given in milliwatts: $1\\,\\text{W}=1000\\,\\text{mW}$",
+    "**Substitution.** $I=\\dfrac{ {{P}}\\,\\text{W} }{4\\pi\\cdot({{r}}\\,\\text{m})^2}$",
+    "**Answer.** $I={{a}}\\,\\text{mW/m}^2$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** When the distance doubles, the intensity falls to a quarter."
+   ]
+  }
+ },
+ "virheet": {
+  "ympyra": "Sound spreads over a sphere, area $4\\pi r^2$, not a circle $\\pi r^2$.",
+  "ei-neliota": "The radius is squared in the area of a sphere."
+ }
+}

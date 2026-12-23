@@ -21,7 +21,7 @@ NAV = re.compile(r'<nav class="chapter-nav"[^>]*>(.*?)</nav>', re.S)
 CRUMBS = re.compile(r'<nav class="crumbs"[^>]*>(.*?)</nav>', re.S)
 A = re.compile(r'<a class="(prev|next)[^"]*" href="([^"]+)"')
 pages = 0
-for out in [root] + sorted(p for p in root.iterdir() if p.is_dir() and (p / "index.html").is_file() and len(p.name) <= 8):
+for out in [root] + sorted(p for p in root.iterdir() if p.is_dir() and (p / "index.html").is_file() and len(p.name) <= 8 and p.name != "kalvot"):   # kalvot/: the teacher's slides, no chapter pages
     for code, mod in cur.items():
         if code.startswith("_"): continue
         seq = [l["id"] + ".html" for l in mod.get("lessons", []) if (out / f"{l['id']}.html").is_file()]

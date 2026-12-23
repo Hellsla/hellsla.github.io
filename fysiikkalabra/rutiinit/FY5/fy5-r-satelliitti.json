@@ -1,0 +1,197 @@
+{
+ "v": 1,
+ "id": "fy5-r-satelliitti",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-6"
+ ],
+ "taito": "satelliitin-rata",
+ "siemen": 20261713,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "nopeus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-satelliitti.png",
+   "muuttujat": {
+    "gM": {
+     "yksikko": "TN*m^2/kg",
+     "sn": 4
+    },
+    "R": {
+     "yksikko": "km",
+     "sn": 4
+    },
+    "h": {
+     "yksikko": "km",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "rata",
+     "alue": {
+      "gM": [
+       "398.6",
+       "398.6"
+      ],
+      "R": [
+       "6371",
+       "6371"
+      ],
+      "h": [
+       "312",
+       "988"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "sqrt(gM / (R + h))",
+    "yksikko": "km/s",
+    "sn": [
+     "h"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ilman-r",
+     "kaava": "sqrt(398600 / h)"
+    }
+   ]
+  },
+  {
+   "id": "kiertoaika",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-satelliitti.png",
+   "muuttujat": {
+    "gM": {
+     "yksikko": "TN*m^2/kg",
+     "sn": 4
+    },
+    "R": {
+     "yksikko": "km",
+     "sn": 4
+    },
+    "h": {
+     "yksikko": "km",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "rata",
+     "alue": {
+      "gM": [
+       "398.6",
+       "398.6"
+      ],
+      "R": [
+       "6371",
+       "6371"
+      ],
+      "h": [
+       "312",
+       "988"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "2 * 3.141592653589793 * (R + h) / sqrt(gM / (R + h))",
+    "yksikko": "min",
+    "sn": [
+     "h"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ilman-kaksipii",
+     "kaava": "(R + h) / sqrt(398600 / (R + h)) / 60"
+    },
+    {
+     "id": "ilman-r",
+     "kaava": "2 * 3.141592653589793 * h / sqrt(398600 / h) / 60"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "gM": "398.6",
+    "R": "6371",
+    "h": "412"
+   },
+   "vastaus": "7.67"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "gM": "398.6",
+    "R": "6371",
+    "h": "312"
+   },
+   "vastaus": "7.72"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "gM": "398.6",
+    "R": "6371",
+    "h": "988"
+   },
+   "vastaus": "7.36"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "gM": "398.6",
+    "R": "6371",
+    "h": "655"
+   },
+   "vastaus": "7.53"
+  },
+  {
+   "variantti": "kiertoaika",
+   "syote": {
+    "gM": "398.6",
+    "R": "6371",
+    "h": "412"
+   },
+   "vastaus": "92.7"
+  },
+  {
+   "variantti": "kiertoaika",
+   "syote": {
+    "gM": "398.6",
+    "R": "6371",
+    "h": "312"
+   },
+   "vastaus": "90.6"
+  },
+  {
+   "variantti": "kiertoaika",
+   "syote": {
+    "gM": "398.6",
+    "R": "6371",
+    "h": "988"
+   },
+   "vastaus": "105"
+  },
+  {
+   "variantti": "kiertoaika",
+   "syote": {
+    "gM": "398.6",
+    "R": "6371",
+    "h": "655"
+   },
+   "vastaus": "97.7"
+  }
+ ]
+}
