@@ -1,0 +1,235 @@
+{
+ "v": 1,
+ "id": "fy5-r-tukivoimat",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-2"
+ ],
+ "taito": "momenttiehto",
+ "siemen": 20261701,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "tuki1",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-lankku.png",
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    },
+    "r1": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "r2": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lankku",
+     "alue": {
+      "m": [
+       "5.00",
+       "50.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ],
+      "r1": [
+       "0.800",
+       "2.00"
+      ],
+      "r2": [
+       "0.300",
+       "1.50"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * g * r2 / (r1 + r2)",
+    "yksikko": "N",
+    "sn": [
+     "m",
+     "r1",
+     "r2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "r2 < r1"
+   ],
+   "virheet": [
+    {
+     "id": "ristiin",
+     "kaava": "m * g * r1 / (r1 + r2)"
+    },
+    {
+     "id": "massa",
+     "kaava": "m * r2 / (r1 + r2)"
+    }
+   ]
+  },
+  {
+   "id": "tuki2",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-lankku.png",
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    },
+    "r1": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "r2": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lankku",
+     "alue": {
+      "m": [
+       "5.00",
+       "50.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ],
+      "r1": [
+       "0.800",
+       "2.00"
+      ],
+      "r2": [
+       "0.300",
+       "1.50"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * g * r1 / (r1 + r2)",
+    "yksikko": "N",
+    "sn": [
+     "m",
+     "r1",
+     "r2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "r2 < r1"
+   ],
+   "virheet": [
+    {
+     "id": "ristiin",
+     "kaava": "m * g * r2 / (r1 + r2)"
+    },
+    {
+     "id": "massa",
+     "kaava": "m * r1 / (r1 + r2)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "tuki1",
+   "syote": {
+    "m": "18.0",
+    "g": "9.81",
+    "r1": "1.50",
+    "r2": "0.900"
+   },
+   "vastaus": "66.2"
+  },
+  {
+   "variantti": "tuki1",
+   "syote": {
+    "m": "5.00",
+    "g": "9.81",
+    "r1": "0.800",
+    "r2": "0.300"
+   },
+   "vastaus": "13.4"
+  },
+  {
+   "variantti": "tuki1",
+   "syote": {
+    "m": "50.0",
+    "g": "9.81",
+    "r1": "2.00",
+    "r2": "1.50"
+   },
+   "vastaus": "210"
+  },
+  {
+   "variantti": "tuki1",
+   "syote": {
+    "m": "27.5",
+    "g": "9.81",
+    "r1": "1.25",
+    "r2": "0.650"
+   },
+   "vastaus": "92.3"
+  },
+  {
+   "variantti": "tuki2",
+   "syote": {
+    "m": "18.0",
+    "g": "9.81",
+    "r1": "1.50",
+    "r2": "0.900"
+   },
+   "vastaus": "110"
+  },
+  {
+   "variantti": "tuki2",
+   "syote": {
+    "m": "5.00",
+    "g": "9.81",
+    "r1": "0.800",
+    "r2": "0.300"
+   },
+   "vastaus": "35.7"
+  },
+  {
+   "variantti": "tuki2",
+   "syote": {
+    "m": "50.0",
+    "g": "9.81",
+    "r1": "2.00",
+    "r2": "1.50"
+   },
+   "vastaus": "280"
+  },
+  {
+   "variantti": "tuki2",
+   "syote": {
+    "m": "27.5",
+    "g": "9.81",
+    "r1": "1.25",
+    "r2": "0.650"
+   },
+   "vastaus": "177"
+  }
+ ]
+}
