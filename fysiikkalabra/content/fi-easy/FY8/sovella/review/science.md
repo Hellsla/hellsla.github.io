@@ -1,16 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 975574b022a474cf
+CONTENT-HASH: a4ffe99681a0f973
 
 ## Blocking
 
 ## Polish
+- s3 b tick 4 (tasks.json, detail): the detail describes only the fitted line, while the tick also accepts the ratio of two distant points. Add that route to the detail.
+- s4 c, Hyväksytään myös: accepting $135$–$140\,\text{s}$ and about $2\,\text{min}$ names only the calculation tick; the unit and rounding tick fits too.
 - s2 d Periaate (solutions.md:93, carried): "kuinka suuri osa lämmöstä muuttuu sähköksi" — "kuinka suuri osa lämpönä siirtyvästä energiasta muuttuu sähköksi".
-- s3 b (carried): `graph_read` (two points on the fitted line) and Hyväksytään myös (two distant data points) should say the same.
 
 ## Checked
-- Delta review: only three wordings changed since the version passed (6da4ab8119e65683, recomputed from the commit before 3bba3ef06ed). answers.py and the figures are unchanged. The unchanged text was not reviewed again in full.
-- s5 a Järkevyys: "Uraani-238:aa oli vain noin kolmanneksen nykyistä enemmän, koska sen puoliintumisajasta on kulunut alle puolet" is right: 2,0 · 10^9 : 4,47 · 10^9 = 0,447 half-lives, and 2^0,447 = 1,364. With uranium-235's factor 7,16 the share grows 5,1-fold (0,72 % → 3,7 %), as the text says. The old sentence did not give this comparison.
-- s5 c Järkevyys: only punctuation changed. 4,73 · 10^17 J, 1,48 · 10^28 fissions and 5,8 t agree with the text's 4,7 · 10^17 J, 1,5 · 10^28 and 6 t.
-- s3 d: the student's claim "Sitä kauempana säteilyturvallisuutta ei siksi tarvitse ajatella" is still a wrong inference, and the solution (r = 36 cm, 0,23 µSv/h; the radiation does not stop) answers it.
-- One script recomputed the main results of s1–s5 from the task data with my own formulas; they agree with answers.py.
-- The numbers are the same as in the Finnish set, except the extra "4" of "helium-4". The rubric totals 84 points (practice.py check OK).
+- Delta review: judged the change from criteria to ticks, the tick sentences in Hyväksytään myös and the reworded s5 a answer (since commit 25292cc648). answers.py and the figures are unchanged; the unchanged solution text was not reviewed again in full.
+- Every tick was read against its task text and old criterion: none asks for more than the task does, and the physics is right (s1 c collisions, s2 c rejected fuels, s3 b $1/\sqrt{R}$ and net count rates, s4 a quarks and masses, s5 b moderator cycle).
+- One script compared the ticks with the Finnish set: numbers, points, tags and keys are identical; each part's ticks sum to its points, 84 in all. Every quoted tick exists in the part it is named for.
+- Recomputed from the task data with my own formulas:
+  - s1: 559, 629 and 296 nm; 2.22 and 1.97 eV; 1193; 1107 nm; 0.83 eV.
+  - s2: 5.594 MeV, 2.23e15 Bq, 3.52 kg, 83.3 %, 1791 W, 98.5 W, 5.1e7, 0.160, 2.83e-4 J, 0.566 mSv.
+  - s3: d = 1.31 cm from the fit and 1.27 cm from two points, r = 36.3 cm, 0.23 and 0.275 µSv/h.
+  - s4: 0.782 MeV, 7.16, 0.8575, 135 s; with 1 : 5, 271 s.
+  - s5: 3.67 %, 1 : 26, 4.73e17 J, 3.49 a, 83 000 half-lives.
+- practice.py check: OK.
