@@ -257,4 +257,9 @@ def opt_less():
     return _opt("kal21-o4", _OPT + "Liike-energian pylväs jää katkoviivan alapuolelle.", 650)
 
 
-FIGURES = {"types": types, "chain": chain, "opt-ek-all": opt_all, "opt-ek-zero": opt_zero, "opt-ek-more": opt_more, "opt-ek-less": opt_less, "title": title, "bounce": bounce, "mug": mug, "bars": bars, "conserve": conserve, "skate": skate, "skate-end": skate_end, "throw": throw, "throw-end": throw_end}
+def gym():
+    """The chapter's opening picture for a slide: the same gym with a tinted wall instead of a white one (teacher 2026-12-23, B 825)."""
+    svg = _page().FIGURES["hero"]()
+    return svg.replace('stop-color="#ffffff"/><stop offset="1" stop-color="#f6f1e6"', 'stop-color="#dbe8df"/><stop offset="1" stop-color="#c8dbcf"')
+
+FIGURES = {"gym": gym, "types": types, "chain": chain, "opt-ek-all": opt_all, "opt-ek-zero": opt_zero, "opt-ek-more": opt_more, "opt-ek-less": opt_less, "title": title, "bounce": bounce, "mug": mug, "bars": bars, "conserve": conserve, "skate": skate, "skate-end": skate_end, "throw": throw, "throw-end": throw_end}

@@ -1,4 +1,6 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>")."""
+import importlib.util
+import pathlib
 from figlib import Fig, INK, COPPER, COLD, HOT, HEAT_LIGHT
 
 
@@ -119,4 +121,10 @@ def pair():
     return f.svg()
 
 
-FIGURES = {"pair": pair, "devices": devices, "kettle": kettle, "kwh": kwh, "powers": powers, "compare": compare, "bars": bars, "coffee": coffee, "coffee-end": coffee_end, "tv": tv}
+def kitchen():
+    """The chapter's opening picture for a slide: the same kitchen with tinted wall tiles instead of white ones (teacher 2026-12-23, B 825)."""
+    spec = importlib.util.spec_from_file_location("fy23_page_figures", pathlib.Path(__file__).with_name("figures.py"))
+    page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+    return page.FIGURES["hero"]().replace('height="400" fill="#ffffff"', 'height="400" fill="#f3e6d0"')
+
+FIGURES = {"kitchen": kitchen, "pair": pair, "devices": devices, "kettle": kettle, "kwh": kwh, "powers": powers, "compare": compare, "bars": bars, "coffee": coffee, "coffee-end": coffee_end, "tv": tv}
