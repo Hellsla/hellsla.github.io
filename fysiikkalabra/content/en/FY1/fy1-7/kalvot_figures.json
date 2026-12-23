@@ -1,0 +1,22 @@
+{
+ "Kolme yhtä suurta mutta eriväristä kuutiota, kunkin tilavuus 10 cm³.": "Three cubes of equal size and different colours, each of volume 10 cm³.",
+ "kukin ": "each ",
+ "Kolmen samankokoisen kuution massat: mänty 5,0 g, alumiini 27 g ja rauta 79 g.": "The masses of three cubes of equal size: pine 5.0 g, aluminium 27 g and iron 79 g.",
+ "Massa tilavuuden funktiona: vesi 1,00, alumiini 2,70 ja rauta 7,87 g/cm³ antavat origon kautta kulkevat suorat; mitä jyrkempi suora, sitä suurempi tiheys.": "Mass as a function of volume: water 1.00, aluminium 2.70 and iron 7.87 g/cm³ give straight lines through the origin; the steeper the line, the greater the density.",
+ "Massa tilavuuden funktiona raudalle, alumiinille ja vedelle. Raudan suoralla tilavuuden kolminkertaistuessa 5:stä 15 cm³:iin massa kolminkertaistuu 39 g:sta 118 g:aan.": "Mass as a function of volume for iron, aluminium and water. On the iron line, tripling the volume from 5 to 15 cm³ triples the mass from 39 g to 118 g.",
+ "Kuutio, jonka massa on m ja tilavuus V; tiheys on massa jaettuna tilavuudella.": "A cube of mass m and volume V; density is mass divided by volume.",
+ "Pieni 1 cm³ kuutio ja suuri 1 dm³ kuutio: 1000 kertaa 1 cm³ on 1 dm³.": "A small cube of 1 cm³ and a large cube of 1 dm³: 1000 times 1 cm³ is 1 dm³.",
+ "Tiheyksien pylväät yksikössä kg/m³: mänty 500, vesi 1000, alumiini 2700, rauta 7870, kulta 19 300.": "Bars of densities in kg/m³: pine 500, water 1000, aluminium 2700, iron 7870, gold 19 300.",
+ "mänty (noin)": "pine (approx.)",
+ "kulta": "gold",
+ "tiheys (kg/m³)": "density (kg/m³)",
+ "Vedensiirtymä: vasemmassa mittalasissa vesi yltää merkkiin 40 ml, oikeassa kivi on upotettu ja vesi yltää merkkiin 70 ml.": "Water displacement: in the left measuring cylinder the water reaches 40 ml; on the right a stone is submerged and the water reaches 70 ml.",
+ "periaatekuva": "schematic diagram",
+ "Nestettä astiassa: kokonaismassa tilavuuden funktiona on suora, joka leikkaa pystyakselin tyhjän astian massan m₀ kohdalla.": "Liquid in a container: total mass as a function of volume is a straight line that meets the vertical axis at the mass m₀ of the empty container.",
+ "yht": "tot",
+ "Rautapalkki, jonka pituus on 1,20 m ja neliön muotoisen poikkileikkauksen sivu 4,0 cm. Ei mittakaavassa.": "An iron beam 1.20 m long with a square cross-section of side 4.0 cm. Not to scale.",
+ "ei mittakaavassa": "not to scale",
+ "Pieni ja suuri rautakuutio: massa on erisuuri, tiheys sama.": "A small and a large iron cube: different mass, same density.",
+ "pieni": "small",
+ "suuri": "large"
+}

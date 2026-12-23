@@ -3,6 +3,7 @@ large labels for the classroom screen. Values are the page's."""
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, HOT, GOOD, GOOD_LIGHT, ALUMINIUM, IRON, SAND_LIGHT
 
 
@@ -164,6 +165,10 @@ def shifted():
     return f.svg()
 
 
+TARGET_LINES = {"toistettava ja oikea": ("toistettava", "ja oikea"), "toistettava, ei oikea": ("toistettava,", "ei oikea"),
+                "oikea, ei toistettava": ("oikea,", "ei toistettava"), "ei kumpaakaan": ("ei kumpaakaan",)}
+
+
 def targets():
     f = Fig("kal-targets", 640, "Neljä maalitaulua: osumat tiiviisti keskellä, tiiviisti sivussa, hajallaan keskikohdan ympärillä ja hajallaan sivussa.", size=34)
     tight, wide = ((0, 0), (8, 6), (-7, 4), (4, -8), (-5, -6)), ((0, 0), (44, 30), (-40, 22), (24, -46), (-30, -34))
@@ -173,7 +178,11 @@ def targets():
             f.circle(cx, cy, r, col, INK, 3)
         for x, y in pts:
             f.circle(cx + dx + x * 0.9, cy - dx * 0.6 + y * 0.9, 9, HEAT, WHITE, 2)
-        _t(f, cx, cy + 150, name, INK, 30, 300)
+        if figlib.DECIMAL == ".":   # the English names are too long for one line
+            for i, line in enumerate(TARGET_LINES[name]):
+                _t(f, cx, cy + 134 + 32 * i, line, INK, 30, 300)
+        else:
+            _t(f, cx, cy + 150, name, INK, 30, 300)
     return f.svg()
 
 

@@ -3,6 +3,7 @@ redrawn with large labels for the classroom screen. Values are the page's."""
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, GOOD, ALUMINIUM, SAND_LIGHT, SAND, WATER, ICE, RULE_LIGHT
 
 
@@ -174,7 +175,10 @@ def ladder():
         f.rect(x, y, 110, 70, COLD_LIGHT, COLD, 3, 10); _m(f, x + 55, y + 36, rf"\text{{{u}}}", INK, 36, 100)
         if s:
             f.arrow(x - 40, y - 40, x + 20, y - 4, INK, 4, 14); _m(f, x + 45, y - 70, rf"\cdot {s}", HEAT, 32, 130)
-    _t(f, 220, 400, "lukuarvo kerrotaan", HEAT, 30, 400)
+    if figlib.DECIMAL == ".":   # too long for one line in English
+        _t(f, 170, 362, "kerrotaan", HEAT, 30, 320); _t(f, 170, 398, "lukuarvo", HEAT, 30, 320)
+    else:
+        _t(f, 220, 400, "lukuarvo kerrotaan", HEAT, 30, 400)
     return f.svg()
 
 
