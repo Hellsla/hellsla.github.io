@@ -111,10 +111,12 @@ new p5((p) => {
     }
     // the force arrows start inside the sphere they act on (teacher B 815). Repelling arrows point outwards from the
     // middle height; attracting ones point towards each other, so sphere 1's runs along its top and sphere 2's along its bottom
-    const len = Math.min(F * SCALE, CAP), cut = F * SCALE > CAP;
     if (kind !== 0) {
       const d1 = kind > 0 ? -1 : 1, d2 = -d1, dy = kind < 0 ? 0.72 * R : 0, dx = (kind < 0 ? 0.55 : 0.6) * R;
-      const t1 = x1 + d1 * dx, t2 = x2 + d2 * dx;
+      // an attracting arrow stops short of the other sphere: it is never drawn over it
+      const cap = kind < 0 ? Math.min(CAP, x2 - x1 - R - dx - 2) : CAP, len = Math.min(F * SCALE, cap), cut = F * SCALE > cap;
+      // a short arrow starts at the sphere's rim instead, so that the sphere does not hide it
+      const x0 = len < R ? Math.sqrt(R * R - dy * dy) - 1 : dx, t1 = x1 + d1 * x0, t2 = x2 + d2 * x0;
       arrow(t1, ys - dy, d1, len, cut); arrow(t2, ys + dy, d2, len, cut);
       lab('$\\overline{F}_{21}$', x1 + d1 * (R + 3 * sk), ys - dy - 9 * sk, d1 > 0 ? 'l' : 'r', FORCE);
       lab('$\\overline{F}_{12}$', x2 + d2 * (R + 3 * sk), kind < 0 ? ys + dy + 8 * sk + 0.75 * fs : ys - 9 * sk, d2 > 0 ? 'l' : 'r', FORCE);
