@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Charging time",
+ "variantit": {
+  "aika": {
+   "tilanne": {
+    "pistorasia": "Energy ${{W}}\\,\\text{kWh}$ is charged into an electric car's battery from a household socket. The power taken from the grid is ${{P}}\\,\\text{kW}$ and the efficiency of charging is ${{eta}}\\,\\%$.",
+    "kolme": "Energy ${{W}}\\,\\text{kWh}$ is charged into an electric car's battery from a charging station. The power taken from the grid is ${{P}}\\,\\text{kW}$ and the efficiency of charging is ${{eta}}\\,\\%$.",
+    "asema": "Energy ${{W}}\\,\\text{kWh}$ is charged into an electric car's battery from a faster charging station. The power taken from the grid is ${{P}}\\,\\text{kW}$ and the efficiency of charging is ${{eta}}\\,\\%$."
+   },
+   "kysymys": "How many hours does the charging take? Assume the power stays constant.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $W_\\text{battery}={{W}}\\,\\text{kWh}$, $P={{P}}\\,\\text{kW}$ and $\\eta={{eta}}\\,\\%$. Asked: the time $t$.",
+    "**Principle.** The efficiency tells which part of the energy from the grid ends up in the battery. So more is taken from the grid than goes into the battery.",
+    "**Formula.** $\\eta=\\dfrac{W_\\text{battery}}{W_\\text{grid}}$ and $W_\\text{grid}=Pt$, so $t=\\dfrac{W_\\text{battery}}{\\eta P}$.",
+    "**Conversion.** Write the percentage as a decimal.",
+    "**Substitution.** $t=\\dfrac{ {{W}}\\,\\text{kWh} }{ {{eta}}\\,\\%\\cdot {{P}}\\,\\text{kW} }$",
+    "**Answer.** $t={{a}}\\,\\text{h}$. The efficiency has two significant figures, so the answer has two.",
+    "**Check.** $\\text{kWh}:\\text{kW}=\\text{h}$. Because of the efficiency the time is longer than $W:P$."
+   ]
+  },
+  "energia": {
+   "tilanne": {
+    "pistorasia": "An electric car is charged from a household socket for ${{t}}\\,\\text{h}$. The power taken from the grid is ${{P}}\\,\\text{kW}$ and the efficiency is ${{eta}}\\,\\%$.",
+    "kolme": "An electric car is charged from a charging station for ${{t}}\\,\\text{h}$. The power taken from the grid is ${{P}}\\,\\text{kW}$ and the efficiency is ${{eta}}\\,\\%$.",
+    "asema": "An electric car is charged from a faster charging station for ${{t}}\\,\\text{h}$. The power taken from the grid is ${{P}}\\,\\text{kW}$ and the efficiency is ${{eta}}\\,\\%$."
+   },
+   "kysymys": "How much energy is stored in the battery? Assume the power stays constant.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $t={{t}}\\,\\text{h}$, $P={{P}}\\,\\text{kW}$ and $\\eta={{eta}}\\,\\%$. Asked: the energy stored in the battery.",
+    "**Principle.** The energy from the grid is power times time, and the efficiency tells how much of it reaches the battery.",
+    "**Formula.** $W_\\text{battery}=\\eta Pt$",
+    "**Conversion.** Write the percentage as a decimal.",
+    "**Substitution.** $W_\\text{battery}={{eta}}\\,\\%\\cdot {{P}}\\,\\text{kW}\\cdot {{t}}\\,\\text{h}$",
+    "**Answer.** $W_\\text{battery}={{a}}\\,\\text{kWh}$. The efficiency has two significant figures, so the answer has two.",
+    "**Check.** Less goes into the battery than is taken from the grid."
+   ]
+  }
+ },
+ "virheet": {
+  "aika-ei-hyotysuhdetta": "The efficiency is missing: only part of the energy from the grid goes into the battery.",
+  "aika-kerto": "You multiplied by the efficiency instead of dividing by it: more is taken from the grid than goes into the battery.",
+  "energia-ei-hyotysuhdetta": "You calculated the energy from the grid. Only the efficiency's share reaches the battery.",
+  "energia-jako": "You divided by the efficiency instead of multiplying."
+ }
+}

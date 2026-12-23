@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 11d61f0b1f5e82b4
+CONTENT-HASH: da22c973cf4d3314
 
 ## Blocking
-- ei yhtään
+(none)
 
 ## Polish
-- Järkevyys voisi opettaa tarkistuksen: R·I + U_D = U.
-- fi-easy kysymys "Kuinka suuri vastus tarvitaan?": lisää "(etuvastus)", jotta otsikon sana selittyy.
+(none)
 
 ## Checked
-Yksi taito (fy6-14), variantit R ja I, vaiheittainen ratkaisu, virhepalautteet (ei vähennystä / lisäys), kytkentäkaavio ja kuvaus, fi-kaappaus 360 px, tekstit kolmella kielellä.
+Delta-katselmointi: virta-variantin rajoite vastaus <= 25 mA on LEDille realistinen ja jättää vaihtelua (U, U_D, R). Testisyöte 25,0 mA oikein. Virhekaavat ja tekstit ennallaan.

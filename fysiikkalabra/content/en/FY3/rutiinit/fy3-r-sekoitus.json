@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "nimi": "Final temperature of a mixture",
+ "variantit": {
+  "loppu": {
+   "tilanne": {
+    "al": "An aluminium block of mass $m_1={{m1}}\\,\\text{kg}$ at the temperature ${{t1}}\\,{}^\\circ\\text{C}$ is put into water. The water has the mass $m_2={{m2}}\\,\\text{kg}$ and the temperature ${{t2}}\\,{}^\\circ\\text{C}$. Heat losses are ignored.",
+    "fe": "An iron block of mass $m_1={{m1}}\\,\\text{kg}$ at the temperature ${{t1}}\\,{}^\\circ\\text{C}$ is put into water. The water has the mass $m_2={{m2}}\\,\\text{kg}$ and the temperature ${{t2}}\\,{}^\\circ\\text{C}$. Heat losses are ignored.",
+    "cu": "A copper block of mass $m_1={{m1}}\\,\\text{kg}$ at the temperature ${{t1}}\\,{}^\\circ\\text{C}$ is put into water. The water has the mass $m_2={{m2}}\\,\\text{kg}$ and the temperature ${{t2}}\\,{}^\\circ\\text{C}$. Heat losses are ignored."
+   },
+   "kysymys": "What is the final temperature? Read the specific heat capacities from the graph. Give the answer in degrees Celsius.",
+   "ratkaisu": [
+    "**Given and asked.** Asked: the final temperature $t$. Given: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $t_1={{t1}}\\,{}^\\circ\\text{C}$, $t_2={{t2}}\\,{}^\\circ\\text{C}$. From the graph $c_1={{c}}\\,\\text{J/(kg}\\cdot\\text{K)}$ and for water $c_2={{cw}}\\,\\text{J/(kg}\\cdot\\text{K)}$.",
+    "**Principle.** The heat given by the block goes into the water: heat released equals heat received.",
+    "**Equation.** $Q_1=Q_2$, that is $c_1m_1(t_1-t)=c_2m_2(t-t_2)$. Solved for the temperature: $t=\\dfrac{c_1m_1t_1+c_2m_2t_2}{c_1m_1+c_2m_2}$",
+    "**Conversions.** None: only temperature differences appear in the equation, so degrees Celsius work.",
+    "**Substitution.** With the heat capacities $C_1={{c}}\\cdot {{m1}}\\,\\tfrac{\\text{J}}{\\text{K}}$ and $C_2={{cw}}\\cdot {{m2}}\\,\\tfrac{\\text{J}}{\\text{K}}$ we get: $t=\\dfrac{C_1\\cdot {{t1}}+C_2\\cdot {{t2}}}{C_1+C_2}\\,{}^\\circ\\text{C}$",
+    "**Answer.** $t\\approx {{a}}\\,{}^\\circ\\text{C}$ (three significant figures).",
+    "**Check.** The final temperature lies between the starting temperatures and closer to that of the water, because water has a large specific heat capacity."
+   ],
+   "kuva_alt": "Bar chart of specific heat capacities in J/(kg·K): water 4190, ice 2100, aluminium 900, sand 800, iron 450 and copper 385."
+  }
+ },
+ "virheet": {
+  "keskiarvo": "You took the average of the temperatures. The masses and specific heat capacities of water and metal differ.",
+  "massat": "You weighted the temperatures with the masses only. The specific heat capacity matters too."
+ }
+}

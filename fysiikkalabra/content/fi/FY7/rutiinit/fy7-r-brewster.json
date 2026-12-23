@@ -1,0 +1,45 @@
+{
+ "v": 1,
+ "nimi": "Brewsterin kulma",
+ "variantit": {
+  "kulma": {
+   "tilanne": {
+    "ilma": "Valo tulee ilmasta ($n_1={{n1}}$) läpinäkyvän aineen ($n_2={{n2}}$) pintaan.",
+    "neste": "Valo tulee nesteestä ($n_1={{n1}}$) lasin ($n_2={{n2}}$) pintaan."
+   },
+   "kysymys": "Missä tulokulmassa heijastunut valo on täysin polarisoitunutta? Vastaa asteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $n_1={{n1}}$, $n_2={{n2}}$. Kysytty: Brewsterin kulma $\\alpha_\\text{B}$.",
+    "**Periaate.** Brewsterin kulmassa heijastunut ja taittunut säde ovat kohtisuorassa toisiaan vastaan, ja taittumislaista seuraa Brewsterin laki.",
+    "**Kaava.** $\\tan\\alpha_\\text{B}=\\dfrac{n_2}{n_1}$",
+    "**Muunnokset.** Ei tarvita: taitekerroin on yksikötön.",
+    "**Sijoitus.** $\\alpha_\\text{B}=\\arctan\\dfrac{ {{n2}}}{ {{n1}}}$",
+    "**Vastaus.** $\\alpha_\\text{B}={{a}}^\\circ$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Koska $n_2>n_1$, kulma on yli $45^\\circ$."
+   ],
+   "kuva_alt": "Valonsäde tulee yläpuolelta sinisen aineen pintaan. Tulevassa säteessä on pisteitä ja kaksoisnuolia, heijastuneessa vain pisteitä ja aineeseen taittuneessa enimmäkseen kaksoisnuolia. Heijastuneen ja taittuneen säteen välissä on suora kulma, ja katkoviiva on pinnan normaali."
+  },
+  "kerroin": {
+   "tilanne": {
+    "*": "Kun valo tulee ilmasta ($n_1=1{,}00$) erään aineen pintaan tulokulmassa ${{al}}^\\circ$, heijastunut valo on täysin polarisoitunutta."
+   },
+   "kysymys": "Mikä on aineen taitekerroin?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\alpha_\\text{B}={{al}}^\\circ$, $n_1=1{,}00$. Kysytty: taitekerroin $n_2$.",
+    "**Periaate.** Brewsterin kulmassa heijastunut ja taittunut säde ovat kohtisuorassa toisiaan vastaan, ja taittumislaista seuraa Brewsterin laki.",
+    "**Kaava.** $\\tan\\alpha_\\text{B}=\\dfrac{n_2}{n_1}\\;\\Rightarrow\\; n_2=n_1\\tan\\alpha_\\text{B}$",
+    "**Muunnokset.** Ei tarvita: taitekerroin on yksikötön.",
+    "**Sijoitus.** $n_2=1{,}00\\cdot\\tan {{al}}^\\circ$",
+    "**Vastaus.** $n_2={{a}}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Kulma on yli $45^\\circ$, joten aineen taitekerroin on suurempi kuin ilman."
+   ],
+   "kuva_alt": "Valonsäde tulee yläpuolelta sinisen aineen pintaan. Tulevassa säteessä on pisteitä ja kaksoisnuolia, heijastuneessa vain pisteitä ja aineeseen taittuneessa enimmäkseen kaksoisnuolia. Heijastuneen ja taittuneen säteen välissä on suora kulma, ja katkoviiva on pinnan normaali."
+  }
+ },
+ "virheet": {
+  "kulma-kaanteinen": "Osamäärä on väärin päin: $\\tan\\alpha_\\text{B}=n_2:n_1$, missä $n_2$ on aine, johon valo taittuu.",
+  "kulma-rajakulma": "Tämä on rajakulman laskutapa. Brewsterin laissa on tangentti.",
+  "kerroin-sin": "Brewsterin laissa on tangentti, ei sini.",
+  "kerroin-kaanteinen": "Osamäärä on väärin päin: $n_2=n_1\\tan\\alpha_\\text{B}$."
+ }
+}

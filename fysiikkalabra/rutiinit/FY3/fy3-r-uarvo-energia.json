@@ -1,0 +1,167 @@
+{
+ "v": 1,
+ "id": "fy3-r-uarvo-energia",
+ "kurssi": "FY3",
+ "luvut": [
+  "fy3-12"
+ ],
+ "taito": "u-arvo-energia",
+ "siemen": 10314,
+ "varianttia": [
+  {
+   "id": "vuorokausi",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "u": {
+     "yksikko": "W/m^2/K",
+     "sn": 3
+    },
+    "ala": {
+     "yksikko": "m^2",
+     "sn": 3
+    },
+    "ts": {
+     "yksikko": "K",
+     "sn": 3,
+     "alue": [
+      "19.0",
+      "23.0"
+     ]
+    },
+    "tu": {
+     "yksikko": "K",
+     "sn": 3,
+     "alue": [
+      "1.00",
+      "18.0"
+     ]
+    },
+    "h": {
+     "yksikko": "h",
+     "sn": 3,
+     "alue": [
+      "24.0",
+      "24.0"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "seina",
+     "alue": {
+      "u": [
+       "0.170",
+       "0.170"
+      ],
+      "ala": [
+       "10.0",
+       "80.0"
+      ]
+     }
+    },
+    {
+     "id": "ikkuna",
+     "alue": {
+      "u": [
+       "0.800",
+       "1.40"
+      ],
+      "ala": [
+       "1.00",
+       "5.00"
+      ]
+     }
+    },
+    {
+     "id": "ovi",
+     "alue": {
+      "u": [
+       "1.00",
+       "1.40"
+      ],
+      "ala": [
+       "1.80",
+       "2.50"
+      ]
+     }
+    },
+    {
+     "id": "katto",
+     "alue": {
+      "u": [
+       "0.100",
+       "0.150"
+      ],
+      "ala": [
+       "40.0",
+       "80.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "u*ala*(ts + tu)*h",
+    "yksikko": "kWh",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "erotus",
+     "kaava": "u*ala*(ts - tu)*24/1000"
+    },
+    {
+     "id": "ilman-alaa",
+     "kaava": "u*(ts + tu)*24/1000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "vuorokausi",
+   "syote": {
+    "u": "1.00",
+    "ala": "5.00",
+    "ts": "21.0",
+    "tu": "15.0",
+    "h": "24.0"
+   },
+   "vastaus": "4.32"
+  },
+  {
+   "variantti": "vuorokausi",
+   "syote": {
+    "u": "0.170",
+    "ala": "10.0",
+    "ts": "19.0",
+    "tu": "1.00",
+    "h": "24.0"
+   },
+   "vastaus": "0.816"
+  },
+  {
+   "variantti": "vuorokausi",
+   "syote": {
+    "u": "1.40",
+    "ala": "5.00",
+    "ts": "23.0",
+    "tu": "18.0",
+    "h": "24.0"
+   },
+   "vastaus": "6.89"
+  },
+  {
+   "variantti": "vuorokausi",
+   "syote": {
+    "u": "0.120",
+    "ala": "62.5",
+    "ts": "20.5",
+    "tu": "8.50",
+    "h": "24.0"
+   },
+   "vastaus": "5.22"
+  }
+ ]
+}

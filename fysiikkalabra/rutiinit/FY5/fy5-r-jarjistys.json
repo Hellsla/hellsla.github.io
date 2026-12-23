@@ -1,0 +1,110 @@
+{
+ "v": 1,
+ "id": "fy5-r-jarjistys",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-17"
+ ],
+ "taito": "jarjistyksen-etaisyys",
+ "siemen": 20261724,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "asema",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-jarjistys.png",
+   "muuttujat": {
+    "vP": {
+     "yksikko": "km/s",
+     "sn": 3
+    },
+    "vS": {
+     "yksikko": "km/s",
+     "sn": 3
+    },
+    "dt": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "asema",
+     "alue": {
+      "vP": [
+       "5.60",
+       "6.90"
+      ],
+      "vS": [
+       "3.10",
+       "3.90"
+      ],
+      "dt": [
+       "8.00",
+       "95.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "dt * vP * vS / (vP - vS)",
+    "yksikko": "km",
+    "sn": [
+     "vP",
+     "vS",
+     "dt"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "vain-s",
+     "kaava": "vS * dt"
+    },
+    {
+     "id": "erotus",
+     "kaava": "(vP - vS) * dt"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "asema",
+   "syote": {
+    "vP": "6.00",
+    "vS": "3.50",
+    "dt": "24.5"
+   },
+   "vastaus": "206"
+  },
+  {
+   "variantti": "asema",
+   "syote": {
+    "vP": "5.60",
+    "vS": "3.10",
+    "dt": "8.00"
+   },
+   "vastaus": "55.6"
+  },
+  {
+   "variantti": "asema",
+   "syote": {
+    "vP": "6.90",
+    "vS": "3.90",
+    "dt": "95.0"
+   },
+   "vastaus": "852"
+  },
+  {
+   "variantti": "asema",
+   "syote": {
+    "vP": "6.25",
+    "vS": "3.45",
+    "dt": "51.5"
+   },
+   "vastaus": "397"
+  }
+ ]
+}

@@ -226,6 +226,23 @@ try:
         expect("no script error", not errors, errors)
         ctx.close()
 
+        # two error values whose 2 % windows overlap: the nearer one gives the feedback, whatever the order of the list
+        d = json.loads(json.dumps(data["fi"]))
+        for v in d["cards"][0]["varianttia"]:
+            for row in v["rivit"]:
+                x = float(row[2]) * 2
+                row[4] = [["kerrottu", "%.4g" % x], ["ei-muunnosta", "%.4g" % (x * 1.015)]]
+        html = (site / "fi.html").read_text(encoding="utf-8")
+        start = html.index('<script id="rutiini-data" type="application/json">'); start = html.index(">", start) + 1
+        (site / "lahella.html").write_text(html[:start] + json.dumps(d, ensure_ascii=False).replace("</", "<\\/") + html[html.index("</script>", start):], encoding="utf-8")
+        ctx, page, errors = open_page("lahella")
+        x = float(info(page)["a"]) * 2
+        out = answer(page, fmt_in("%.4g" % (x * 1.015)))
+        expect("overlapping error values: the nearer one's feedback, though it is second in the list", out == TEXTS["fi"]["virheet"]["ei-muunnosta"], out)
+        out = answer(page, fmt_in("%.4g" % x))
+        expect("overlapping error values: the first one's own value still gets its feedback", out == TEXTS["fi"]["virheet"]["kerrottu"], out)
+        ctx.close()
+
         # layout at 360 and 1280, solution open
         for w in (360, 1280):
             ctx, page, errors = open_page("fi", w)
