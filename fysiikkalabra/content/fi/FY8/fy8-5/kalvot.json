@@ -98,7 +98,7 @@
      ],
      "right": [{"fig": "kalvo/transition-q", "crop": "5 55 550 340", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: vedyn fotoni", "box": "Ratkaisu", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: vedyn fotoni", "box": "Ratkaisu", "cols": "c64",
      "left": [
        {"h": "a) Energia säilyy: fotoni saa tilojen energiaeron"},
        {"math": "hf = E_3 - E_2 = -\\frac{13{,}6\\,\\text{eV}}{3^2} + \\frac{13{,}6\\,\\text{eV}}{2^2} = {n:dE:5}\\,\\text{eV}"},

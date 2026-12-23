@@ -134,7 +134,7 @@
      ],
      "right": [{"fig": "kalvo/cesium", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: cesium-137", "box": "Ratkaisu", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: cesium-137", "box": "Ratkaisu", "cols": "c64",
      "left": [
        {"h": "a) Massaluku ja varausluku säilyvät"},
        {"math": "A' = 137, \\quad Z' = 55 + 1 = 56"},

@@ -282,7 +282,7 @@
    ]
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk",
    "title": "Ratkaisu: siirtymä 4 → 3",
    "box": "Ratkaisu",

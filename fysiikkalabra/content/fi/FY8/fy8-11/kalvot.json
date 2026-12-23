@@ -98,7 +98,7 @@
      ],
      "right": [{"fig": "kalvo/reaction", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: fission energia", "box": "Ratkaisu", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: fission energia", "box": "Ratkaisu", "cols": "c64",
      "left": [
        {"h": "a) Lähtöaineiden ja tuotteiden massat"},
        {"math": "\\begin{aligned} m_\\text{alku} &= m_\\text{n} + m_\\text{U} = 236{,}0525931\\,\\text{u} \\\\ m_\\text{loppu} &= m_\\text{Ba} + m_\\text{Kr} + 3m_\\text{n} = 235{,}8665711\\,\\text{u} \\\\ \\Delta m &= m_\\text{alku} - m_\\text{loppu} \\approx {n:ex-dm:4}\\,\\text{u} \\end{aligned}"},

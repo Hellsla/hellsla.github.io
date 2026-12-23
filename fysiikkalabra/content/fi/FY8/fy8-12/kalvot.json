@@ -103,7 +103,7 @@
      ],
      "right": [{"fig": "kalvo/walls", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: suoja", "box": "Ratkaisu",
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: suoja", "box": "Ratkaisu",
      "left": [
        {"h": "a) $I : I_0 = 0{,}050$; ratkaistaan $d$"},
        {"math": "I = I_0 \\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}} \\Rightarrow d = d_{1/2}\\,\\frac{\\ln (I_0 : I)}{\\ln 2}"},

@@ -129,7 +129,7 @@
      ],
      "right": [{"fig": "kalvo/decay", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: neutronin hajoaminen", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: neutronin hajoaminen", "cols": "c64",
      "left": [
        {"h": "a) Summat ennen ja jälkeen"},
        {"math": "q:\\ \\ 0 = (+1) + (-1) + 0"},

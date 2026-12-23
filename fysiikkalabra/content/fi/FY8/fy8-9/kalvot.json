@@ -98,7 +98,7 @@
      ],
      "right": [{"fig": "kalvo/dose", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: PET-kuvauksen valmiste", "box": "Ratkaisu",
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: PET-kuvauksen valmiste", "box": "Ratkaisu",
      "left": [
        {"p": "$A_0 = 450\\,\\text{MBq}$, $T_{1/2} = 110\\,\\text{min}$", "f": false}, {"p": "$t = 4{,}00\\,\\text{h} = 240\\,\\text{min}$", "f": false},
        {"h": "a) Hajoamislaki aktiivisuudelle"},

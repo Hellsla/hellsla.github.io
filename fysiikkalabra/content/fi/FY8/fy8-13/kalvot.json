@@ -67,7 +67,7 @@
      ],
      "right": [{"fig": "kalvo/lungs", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: radon ja keuhkot", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: radon ja keuhkot", "cols": "c64",
      "left": [
        {"h": "a) Ensin energia massaa kohti, sitten säteilylaji"},
        {"math": "D = \\frac{E}{m} = \\frac{0{,}0020\\,\\text{J}}{1{,}2\\,\\text{kg}} \\approx {n:ex-D-mGy:2}\\,\\text{mGy}"},

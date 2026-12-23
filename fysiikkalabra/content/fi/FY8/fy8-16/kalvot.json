@@ -84,7 +84,7 @@
      ],
      "right": [{"fig": "kalvo/example", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: galaksi ja Hubblen vakio", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: galaksi ja Hubblen vakio", "cols": "c64",
      "left": [
        {"h": "a) Punasiirtymä ja nopeus"},
        {"math": "z = \\frac{679{,}3\\,\\text{nm} - 656{,}3\\,\\text{nm}}{656{,}3\\,\\text{nm}} \\approx {n:ex-z:5}"},

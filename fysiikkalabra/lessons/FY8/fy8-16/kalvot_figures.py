@@ -89,18 +89,18 @@ def _scene(f):
     pts = [f"{x:.1f},{150 + 24 * math.sin((430 - x) / (44 + (430 - x) * 0.05) * 2 * math.pi):.1f}" for x in range(150, 431, 3)]
     f.add(f'<polyline points="{" ".join(pts)}" fill="none" stroke="#ff6b5e" stroke-width="4"/>')
     f.arrow(176, 90, 120, 90, "#ff6b5e", 5, 18)
-    f.line(80, 232, 510, 232, WHITE, 2.5)
-    for x in (80, 510): f.line(x, 218, x, 246, WHITE, 2.5)
+    f.line(80, 212, 510, 212, WHITE, 2.5)
+    for x in (80, 510): f.line(x, 198, x, 226, WHITE, 2.5)
     f.tex(80, 62, r"\text{me}", "middle", WHITE, 32)
     f.tex(216, 90, r"\text{valo}", "middle", "#ff6b5e", 32)
-    f.tex(295, 310, r"\text{ei mittakaavassa}", "middle", "#b8c4d6", 26, 300)
+    f.tex(295, 303, r"\text{ei mittakaavassa}", "middle", "#b8c4d6", 26, 300)
 
 
 def example():
     f = Fig("kal816-ex", 330, "Galaksin valo tulee meille 150 megaparsekin päästä; Hα-viiva näkyy aallonpituudella "
             "679,3 nanometriä, laboratoriossa 656,3 nanometriä. Ei mittakaavassa.", size=34)
     _scene(f)
-    f.tex(295, 270, r"d = 150\,\text{Mpc}", "middle", WHITE, 36, 280)
+    f.tex(295, 248, r"d = 150\,\text{Mpc}", "middle", WHITE, 36, 280)
     f.tex(480, 62, r"\text{galaksi}", "middle", WHITE, 32)
     return f.svg()
 
@@ -109,7 +109,7 @@ def solution():
     f = Fig("kal816-sol", 390, "Galaksi 150 megaparsekin päässä ja Hα-viiva laboratoriossa ja galaksin valossa. "
             "Ei mittakaavassa.", size=34)
     _scene(f)
-    f.tex(295, 270, r"d = 150\,\text{Mpc}", "middle", WHITE, 36, 280)
+    f.tex(295, 248, r"d = 150\,\text{Mpc}", "middle", WHITE, 36, 280)
     f.tex(480, 62, r"\text{galaksi}", "middle", WHITE, 32)
     f.tex(300, 362, r"\lambda_0 = 656{,}3\,\text{nm},\ \ \lambda = 679{,}3\,\text{nm}", "middle", INK, 34, 560)
     return f.svg()

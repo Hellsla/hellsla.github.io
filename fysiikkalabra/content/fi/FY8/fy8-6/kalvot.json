@@ -92,7 +92,7 @@
      ],
      "right": [{"fig": "kalvo/ex-line", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: Planckin vakio",
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: Planckin vakio",
      "left": [
        {"h": "a) Kulmakerroin on mallissa noin h/e"},
        {"math": "h = ek = \\frac{e\\,(U_2 - U_1)}{f_2 - f_1}"},

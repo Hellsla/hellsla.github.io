@@ -360,7 +360,7 @@
    ]
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk",
    "title": "Ratkaisu: aallonpituus ja fotonit",
    "box": "Ratkaisu",

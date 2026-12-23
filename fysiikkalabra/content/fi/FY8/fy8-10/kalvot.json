@@ -55,8 +55,12 @@
     {
      "symbols": [
       [
-       "$Z$, $N$",
-       "protonien ja neutronien määrä, $N = A - Z$"
+       "$Z$",
+       "protonien määrä"
+      ],
+      [
+       "$N = A - Z$",
+       "neutronien määrä"
       ],
       [
        "$m_\\text{H}$",
@@ -275,7 +279,7 @@
    ]
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk",
    "title": "Ratkaisu: typpi-14",
    "cols": "c64",
