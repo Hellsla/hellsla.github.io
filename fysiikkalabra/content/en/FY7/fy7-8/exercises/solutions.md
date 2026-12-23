@@ -245,16 +245,16 @@ Reasonableness: the transformer reduces the current to about $29$ times smaller 
 **Given:** the transmitted power $P = 200\,\text{MW}$ and the curve of the graph showing the share $P_\text{h} : P$ of the power loss as a function of the transmission voltage $U$
 **Find:** the total resistance $R$ of the conductors in ohms
 **Principle:** The task uses the simplified two-wire model. The line is heated by the current, and the power loss is $P_\text{h} = R I^2$. The current follows from the transmitted power and the transmission voltage, $P = U I$. When one point is read from the curve, the share gives the power loss and the power loss gives the resistance.
-**Reading the graph:** The curve passes through the grid point ($200\,\text{kV}$; $3.0\,\%$): at the voltage $200\,\text{kV}$ the power loss is $3.0\,\%$ of the transmitted power.
-**Formula:** $$\begin{aligned} P &= U I \\ I &= \frac{P}{U} \\ P_\text{h} &= R I^2 \\ P_\text{h} &= 0.030\,P \\ R &= \frac{P_\text{h}}{I^2} \\ &= \frac{0.030\,P}{(P/U)^2} = \frac{0.030\,U^2}{P} \end{aligned}$$
-**Conversions:** $200\,\text{MW} = 200 \cdot 10^{6}\,\text{W}$, $200\,\text{kV} = 200 \cdot 10^{3}\,\text{V}$ and $3.0\,\% = 0.030$.
-**Substitution:** $P_\text{h} = 0.030 \cdot 200 \cdot 10^{6}\,\text{W} = 6.0 \cdot 10^{6}\,\text{W}$
+**Reading the graph:** The curve passes through the grid point ($200\,\text{kV}$; $2.0\,\%$): at the voltage $200\,\text{kV}$ the power loss is $2.0\,\%$ of the transmitted power.
+**Formula:** $$\begin{aligned} P &= U I \\ I &= \frac{P}{U} \\ P_\text{h} &= R I^2 \\ P_\text{h} &= 0.020\,P \\ R &= \frac{P_\text{h}}{I^2} \\ &= \frac{0.020\,P}{(P/U)^2} = \frac{0.020\,U^2}{P} \end{aligned}$$
+**Conversions:** $200\,\text{MW} = 200 \cdot 10^{6}\,\text{W}$, $200\,\text{kV} = 200 \cdot 10^{3}\,\text{V}$ and $2.0\,\% = 0.020$.
+**Substitution:** $P_\text{h} = 0.020 \cdot 200 \cdot 10^{6}\,\text{W} = 4.0 \cdot 10^{6}\,\text{W}$
 
 $I = \dfrac{200 \cdot 10^{6}\,\text{W}}{200 \cdot 10^{3}\,\text{V}} = 1000\,\text{A}$
 
-$R = \dfrac{6.0 \cdot 10^{6}\,\text{W}}{(1000\,\text{A})^2} = 6.0\,\Omega$
-**Answer:** $6.0\,\Omega$, two significant figures like the share $3.0\,\%$ read from the graph.
-**Reasonableness:** A check with another point of the curve: if the voltage is halved to $100\,\text{kV}$, the current doubles and the power loss becomes four times as large, so the share is $4 \cdot 3.0\,\% = 12\,\%$. This is exactly the value the curve gives at $100\,\text{kV}$. A resistance of a few ohms suits a power line hundreds of kilometres long.
+$R = \dfrac{4.0 \cdot 10^{6}\,\text{W}}{(1000\,\text{A})^2} = 4.0\,\Omega$
+**Answer:** $4.0\,\Omega$, two significant figures like the share $2.0\,\%$ read from the graph.
+**Reasonableness:** A check with another point of the curve: if the voltage is halved to $100\,\text{kV}$, the current doubles and the power loss becomes four times as large, so the share is $4 \cdot 2.0\,\% = 8.0\,\%$. This is exactly the value the curve gives at $100\,\text{kV}$. A resistance of a few ohms suits a power line hundreds of kilometres long.
 
 ## fy7-8-L2-10
 **Given:** from the source material ([Fingrid – Suomen sähköjärjestelmä](https://www.fingrid.fi/kantaverkko/kehittaminen/suomen-sahkojarjestelma/), read 16 November 2026) the voltage levels and lengths of the power lines of the transmission grid and the voltage levels of the distribution networks; from the task the active power $P = 200\,\text{MW}$, the power factor $\cos\varphi = 1$, the line voltages $U_{110} = 110\,\text{kV}$ and $U_{400} = 400\,\text{kV}$ and the resistance of one phase conductor $R = 4.0\,\Omega$
