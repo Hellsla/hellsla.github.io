@@ -1026,8 +1026,9 @@ def rebase(html):
     """A page of another language lives in site/<lang>/ and shares the assets of site/ (style, scripts, vendor/, the
     simulations and pictures): every relative src, href, poster and data-base that is not a page gets the prefix ../ .
     Every page passes here, so here a figure shown twice gets its own definition ids (svgids.py, teacher 2026-10-29)
-    and a figure is never drawn larger than it was designed (figsize.py, teacher 2026-11-12)."""
-    html = figsize.natural(svgids.namespace(html))
+    and a figure is never drawn larger than it was designed (figsize.py, teacher 2026-11-12),
+    and its number fields get a keyboard with a minus sign when an answer is negative (inquiry.minus_keys)."""
+    html = inquiry.minus_keys(figsize.natural(svgids.namespace(html)))
     if svgids.duplicates(html): sys.exit(f"ERROR: repeated ids on a page: {', '.join(svgids.duplicates(html))} (scripts/svgids.py)")
     if not UP: return html
     keep = lambda v: re.match(r"[a-z]+:|#|/|\.\./", v) or re.match(r"[\w.-]+\.html([#?]|$)", v) or v == "manifest.webmanifest"   # the manifest is each language's own

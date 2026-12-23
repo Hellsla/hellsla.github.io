@@ -595,9 +595,8 @@ def generic(lid):
         pg.close(); pg = b.new_context().new_page(); pg.goto(url); pg.wait_for_timeout(400)
         for a in preds[:1]:
             pg.locator(f"#{a['id']}").evaluate("(e) => { for (let d = e.closest('details'); d; d = d.parentElement.closest('details')) d.open = true; }"); prompt_clears(pg, a)
-        minus = [(a["id"]) for a in acts if a["type"] == "numeric" and a["answer"] < 0] + [a["id"] for a in acts if isinstance(a.get("question"), dict) and isinstance(a["question"].get("answer"), (int, float)) and a["question"]["answer"] < 0]
-        modes = pg.evaluate("[...document.querySelectorAll('.act-numeric form.check input, .exp-question form.check input, .interpret form.check input, form.exp-predict input')].map((e) => e.inputMode)")
-        check("number fields: a keyboard with a minus sign in every field when some answer is negative (an iPhone's decimal pad has none)", set(modes) <= {"text" if minus else "decimal"}, f"{minus} {modes}")
+        minus, modes = pg.evaluate("[[...document.querySelectorAll('form.check[data-answer^=\"-\"]')].length, [...document.querySelectorAll('form.check input[type=text], form.exp-predict input[type=text]')].map((e) => e.inputMode)]")
+        check("number fields: a keyboard with a minus sign in every field of the page when some answer is negative (an iPhone's decimal pad has none)", set(modes) <= {"text" if minus else "decimal"}, f"{minus} {modes}")
         pg.context.close(); offscreen_checks(b, url, lid, acts); b.close()
 
 
