@@ -130,7 +130,7 @@ def maapallo():
         ray(-deg, "9 6", HEAT)
     # an S ray that meets the outer core and stops there
     a = math.radians(-24)
-    x2, y2 = cx + rc * math.sin(math.radians(-150)), cy - rc * math.cos(math.radians(-150))
+    x2, y2 = cx + rc * math.sin(a), cy - rc * math.cos(a)     # the near face of the core
     f.line(ex, ey, x2, y2, HEAT, 2.5, "9 6")
     f.line(x2 - 8, y2 - 8, x2 + 8, y2 + 8, HEAT, 3)
     f.line(x2 - 8, y2 + 8, x2 + 8, y2 - 8, HEAT, 3)
