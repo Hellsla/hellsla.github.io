@@ -32,7 +32,7 @@
    "left": [{"math": "Q_\\text{luovutettu} = Q_\\text{vastaanotettu}", "main": true, "f": false},
      {"p": "Kuuma osa luovuttaa lämpöä, kylmä ottaa sen vastaan."},
      {"p": "Jäätä sekoitettaessa tarkista ensin, **riittääkö** lämpö sulattamaan kaiken jään."},
-     {"p": "Jos jäätä jää jäljelle, lopputila on $0\\,{}^\\circ\\text{C}$."}],
+     {"p": "Jos lopussa on sekä jäätä että vettä, lämpötila on $0\\,{}^\\circ\\text{C}$."}],
    "right": [{"fig": "kalvo/eristys", "f": false}]},
 
   {"type": "teoria", "id": "siirtyminen", "title": "Lämmön siirtyminen ja laajeneminen", "cols": "c46",

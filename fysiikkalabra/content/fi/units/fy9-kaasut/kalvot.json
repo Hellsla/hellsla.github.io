@@ -29,7 +29,7 @@
      {"p": "**Kelvinit** ja **kokonaispaine**, aina."}],
    "right": [{"fig": "kalvo/kaasu", "f": false}]},
 
-  {"type": "teoria", "id": "erikoistapaukset", "title": "Yksi suure vakiona",
+  {"type": "teoria", "id": "erikoistapaukset", "title": "Yksi suure vakiona, sama kaasumäärä",
    "left": [{"fig": "kalvo/lait", "f": false},
      {"math": "p_1V_1 = p_2V_2, \\qquad V \\propto T, \\qquad p \\propto T", "main": true}],
    "notes": "Boylen laki vakiolämpötilassa, muut suoraan verrannollisuuksia vain kelvinlämpötilalla."},
@@ -38,7 +38,7 @@
    "left": [{"p": "Vakiopaineessa laajeneva kaasu tekee työn", "f": false},
      {"math": "W_\\text{k} = p\\Delta V", "main": true},
      {"math": "\\Delta U = Q - W_\\text{k}"},
-     {"p": "Koneen hyötysuhde:"},
+     {"p": "Koneen hyötysuhde ($W$ on koneen yhdessä kierroksessa tekemä työ):"},
      {"math": "\\eta = \\frac{W}{Q_1}, \\quad W = Q_1 - Q_2", "main": true}],
    "right": [{"fig": "kalvo/kone", "f": false}]},
 
@@ -76,7 +76,7 @@
    "left": [{"h": "a) Ilmanpaine ja veden paine"},
      {"math": "p_1 = p_0 + \\rho g h", "main": true},
      {"math": "p_1 = 101\\,\\text{kPa} + 1000\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 15\\,\\text{m} \\approx {n:p1k:3}\\,\\text{kPa}"},
-     {"h": "b) Sama ilma, kaksi tilaa"},
+     {"h": "b) Sama ilma, kaksi tilaa: $p_2 = p_0$"},
      {"math": "\\frac{p_1V_1}{T_1} = \\frac{p_0V_2}{T_2} \\ \\Rightarrow\\ V_2 = \\frac{p_1V_1T_2}{p_0T_1}"},
      {"math": "V_2 = \\frac{{n:p1k:3}\\,\\text{kPa} \\cdot 2{,}0\\,\\text{cm}^3 \\cdot 291\\,\\text{K}}{101\\,\\text{kPa} \\cdot 279\\,\\text{K}} \\approx {n:V2:2}\\,\\text{cm}^3"},
      {"answer": "$p_1 \\approx {n:p1k:2}\\,\\text{kPa}$ ja $V_2 \\approx {n:V2:2}\\,\\text{cm}^3$"}],
@@ -91,13 +91,13 @@
    "right": [{"fig": "kalvo/pumppu", "f": false}]},
 
   {"type": "pohdi", "id": "pato", "title": "Missä vesi painaa patoa eniten?", "cols": "c46",
-   "left": [{"p": "Vettä on padon takana. Missä kohdassa veden voima seinää vastaan on suurin?", "f": false},
+   "left": [{"p": "Vettä on padon takana. Missä kohdassa vesi painaa seinän yhtä suuria osia suurimmalla voimalla?", "f": false},
      {"p": "**Alhaalla.** Paine $\\rho g h$ kasvaa syvyyden mukana.", "f": "x"},
-     {"p": "Siksi alaosan pitää kestää suurempi voima.", "f": "x"}],
+     {"p": "Siksi alaosan pitää kestää suurempi voima samaa pinta-alaa kohti.", "f": "x"}],
    "right": [{"fig": "kalvo/pato", "f": false}]},
 
   {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
-   "left": [{"list": ["Paine $p = F/A$; nesteessä $\\rho g h$ syvyyden mukaan.", "Kaasulaissa **kelvinit** ja **kokonaispaine**.", "Vakiopaineessa $W_\\text{k} = p\\Delta V$.", "$\\Delta U = Q + W$, kaasuun tehty työ positiivinen.", "Koneen hyötysuhde $\\eta = W/Q_1$ on alle $100\\,\\%$."]}],
+   "left": [{"list": ["Paine $p = F/A$; nesteessä $\\rho g h$ syvyyden mukaan.", "Kaasulaissa **kelvinit** ja **kokonaispaine**.", "Vakiopaineessa $W_\\text{k} = p\\Delta V$.", "$\\Delta U = Q + W$, kaasuun tehty työ positiivinen.", "Koneen hyötysuhde $\\eta = W/Q_1$ on alle $100\\,\\%$; tässä $W$ on koneen tekemä työ."]}],
    "right": [{"fig": "kalvo/kaasu", "f": false}]}
  ]
 }

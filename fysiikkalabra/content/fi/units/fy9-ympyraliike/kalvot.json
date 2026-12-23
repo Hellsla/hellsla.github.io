@@ -6,7 +6,7 @@
    "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja soveltava pohdinta."},
 
   {"type": "ennusta", "id": "ennuste", "title": "Kummalla on suurempi normaalikiihtyvyys?", "cols": "c46",
-   "left": [{"p": "B istuu kaksi kertaa kauempana keskeltä.", "f": false},
+   "left": [{"p": "A ja B istuvat samassa pyörivässä karusellissa. B on kaksi kertaa kauempana keskeltä.", "f": false},
      {"p": "**A)** A:lla · **B)** B:llä · **C)** yhtä suuret", "f": false},
      {"p": "**B:llä**, koska $\\omega$ on sama ja $a_\\text{n} = \\omega^2 r$."}],
    "right": [{"fig": "kalvo/karuselli", "f": false}],
@@ -40,7 +40,7 @@
    "notes": "Voimakuvio piirretään aina ensin. Kysy luokalta: mikä sana tehtävässä kertoo, että kyse on tasapainosta?"},
 
   {"type": "pohdi", "id": "virhe-keskipako", "title": "Virhe 1: keskipakoisvoima", "cols": "c46",
-   "left": [{"p": "Opiskelija piirsi kaarteessa ajavaan autoon voiman ulospäin. Mikä kappale aiheuttaisi sen?", "f": false},
+   "left": [{"p": "Opiskelija piirsi vaakasuoran tien kaarteessa ajavaan autoon voiman ulospäin. Mikä kappale aiheuttaisi sen?", "f": false},
      {"p": "**Ei mikään.** Keskeisvoima on todellisten voimien summa, tässä kitka.", "f": "x"},
      {"math": "F_\\mu = m\\frac{v^2}{r}", "f": "x"}],
    "right": [{"fig": "kalvo/keskipako", "f": false}],
@@ -87,12 +87,12 @@
    "left": [{"p": "Vesiämpäriä pyöritetään pystyympyrässä. Ylhäällä se on ylösalaisin. Millä ehdolla vesi pysyy sisällä?", "f": false},
      {"p": "Veteen vaikuttavat paino ja pohjan tukivoima alas:"},
      {"math": "mg + N = m\\frac{v^2}{r}", "f": "k"},
-     {"p": "Koska $N \\ge 0$, vaaditaan $v \\ge \\sqrt{gr}$.", "f": "k"}],
+     {"p": "Koska $N \\ge 0$, ylimmässä kohdassa vaaditaan $v \\ge \\sqrt{gr}$.", "f": "k"}],
    "right": [{"fig": "kalvo/ampari", "f": false}],
    "notes": "Jos vauhti on rajaa pienempi, vesi lähtee heittoradalle ja irtoaa pohjasta."},
 
   {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
-   "left": [{"list": ["**Ensin voimakuvio**, sitten laki.", "Tasapaino: $\\Sigma\\overline{F} = \\overline{0}$ ja $\\Sigma M = 0$.", "Ympyräliike: $\\Sigma F = m\\dfrac{v^2}{r}$ keskipisteeseen päin.", "Satelliitti: gravitaatio on kokonaisvoima.", "Ei keskipakoisvoimaa. Säde, ei halkaisija. $r = R + h$."]}],
+   "left": [{"list": ["**Ensin voimakuvio**, sitten laki.", "Tasapaino: $\\Sigma\\overline{F} = \\overline{0}$ ja $\\Sigma M = 0$.", "Tasainen ympyräliike: $\\Sigma F = m\\dfrac{v^2}{r}$ keskipisteeseen päin.", "Satelliitti: gravitaatio on kokonaisvoima.", "Ei keskipakoisvoimaa. Säde, ei halkaisija. $r = R + h$."]}],
    "right": [{"fig": "kalvo/rata", "f": false}]}
  ]
 }

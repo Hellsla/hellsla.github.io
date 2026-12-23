@@ -13,7 +13,7 @@
  "pinta": "surface",
  "imu": "suction",
  "Tunnistuskaavio: mitä tehtävä kertoo ja mitä käytetään.": "Recognition chart: what the problem says and what to use.",
- "Vesisäiliö, jossa kaksi pistettä samalla syvyydellä: piste A pohjalla ja piste B seinän vieressä korkeudella, joka on sama.": "A water tank with two points at the same depth: point A above the bottom and point B near the side wall at the same height.",
+ "Vesisäiliö, jossa on kaksi pistettä: piste A säiliön syvässä osassa ja piste B matalan katon alla, yhtä syvällä.": "A water tank with two points: point A in the deep part of the tank and point B under the low ceiling, at the same depth.",
  "Vesisäiliö: paine syvyydellä h on ulkoilman paine lisättynä nesteen paineella. Nuolet osoittavat, että paine kohdistaa pintaan kohtisuoran voiman.": "A water tank: the pressure at depth h is the pressure of the outside air plus the pressure of the liquid. Arrows show that pressure causes a force perpendicular to a surface.",
  "Sylinterissä männän alla kaasua, jonka hiukkaset törmäävät seinämiin.": "A cylinder with gas under a piston; the gas particles collide with the walls.",
  "Kolme kuvaajaa: vakiolämpötilassa paine pienenee, kun tilavuus kasvaa; vakiopaineessa tilavuus on suoraan verrannollinen kelvinlämpötilaan; vakiotilavuudessa paine on suoraan verrannollinen kelvinlämpötilaan.": "Three graphs: at constant temperature the pressure falls as the volume grows; at constant pressure the volume is directly proportional to the kelvin temperature; at constant volume the pressure is directly proportional to the kelvin temperature.",

@@ -32,7 +32,7 @@ def tunnista():
         ("lämpötila muuttuu, olomuoto ei", r"$Q = cm\Delta T$"),
         ("sulaa, höyrystyy tai tiivistyy", r"$Q = sm,\ Q = rm$"),
         ("eristetty astia, kaksi ainetta", r"$Q_\text{luovutettu} = Q_\text{vastaanotettu}$"),
-        ("lämpö ja työ muuttavat energiaa", r"$\Delta U = Q + W$"),
+        ("lämpö ja työ muuttavat sisäenergiaa", r"$\Delta U = Q + W$"),
         ("kappale tai neste laajenee", r"$\Delta l = \alpha l_0 \Delta T,\ \Delta V = \gamma V_0 \Delta T$"),
         ("lämpöä seinän tai ikkunan läpi", r"$P = UA\Delta T$")], lw=600)
 
@@ -75,23 +75,23 @@ def particles():
 def melting():
     f = Fig("kal-la-sulaa", 460, "Lämpötila siirtyneen lämmön funktiona: jää lämpenee, sulamisen aikana lämpötila pysyy vakiona, "
             "ja sitten vesi lämpenee.", size=40)
-    ax = Axes(f, (80, 390), (530, 70), x=(0, 10), y=(0, 10), xticks=[], yticks=[], xlabel=r"Q", ylabel=r"\theta", grid=False, arrow_room=28)
+    ax = Axes(f, (80, 390), (530, 70), x=(0, 10), y=(0, 10), xticks=[], yticks=[], xlabel=r"Q", ylabel=r"\theta", grid=False, arrow_room=28, origin_label=False)
     ax.line([(0, 1), (2, 4)], COLD, 8)
     ax.line([(2, 4), (6, 4)], HOT, 8)
-    ax.line([(6, 4), (8.6, 8)], COLD, 8)
+    ax.line([(6, 4), (8.6, 5.95)], COLD, 8)
     f.tex(ax.X(4), ax.Y(4) - 42, r"\text{sulaa}", "middle", INK, 40, 200)
     f.tex(ax.X(1.6), ax.Y(1.7), r"\text{jää}", "start", INK, 40, 140)
-    f.tex(ax.X(8.0), ax.Y(5.4), r"\text{vesi}", "start", INK, 40, 140)
-    step(f, "x", lambda: f.tex(ax.X(6.0), ax.Y(4) + 50, r"Q = sm", "middle", HOT, 46, 220))
+    f.tex(ax.X(7.7), ax.Y(3.1), r"\text{vesi}", "start", INK, 40, 140)
+    step(f, "x", lambda: f.tex(ax.X(4.9), ax.Y(4) + 50, r"Q = sm", "middle", HOT, 46, 220))
     return f.svg()
 
 
 def curve():
     f = Fig("kal-la-kayra", 500, "Lämpötila siirtyneen lämmön funktiona: jää lämpenee, sulaa, vesi lämpenee ja höyrystyy. "
             "Sulaminen ja höyrystyminen näkyvät vaakasuorina osina.", size=40)
-    ax = Axes(f, (80, 430), (530, 60), x=(0, 10), y=(0, 10), xticks=[], yticks=[], xlabel=r"Q", ylabel=r"\theta", grid=False, arrow_room=28)
-    ax.line([(0, 0.8), (1, 3)], COLD, 8)
-    ax.line([(1, 3), (3, 3)], HOT, 8)
+    ax = Axes(f, (80, 430), (530, 60), x=(0, 10), y=(0, 10), xticks=[], yticks=[], xlabel=r"Q", ylabel=r"\theta", grid=False, arrow_room=28, origin_label=False)
+    ax.line([(0, 0.6), (0.6, 3)], COLD, 8)
+    ax.line([(0.6, 3), (3, 3)], HOT, 8)
     ax.line([(3, 3), (5.6, 8)], COLD, 8)
     ax.line([(5.6, 8), (9.6, 8)], HOT, 8)
     f.tex(ax.X(3.9), ax.Y(3) + 46, r"Q = sm", "middle", HOT, 44, 210)
@@ -125,8 +125,8 @@ def hole_grown():
     f = Fig("kal-la-reika2", 440, "Lämmitetty levy: levy ja reikä ovat molemmat suurentuneet, alkuperäiset reunat on piirretty "
             "katkoviivalla.", size=40)
     cx, cy = 300, 195
-    f.rect(cx - 220, cy - 175, 440, 350, "#e2b9a8", INK, 4, 6)
-    f.circle(cx, cy, 100, WHITE, INK, 4)
+    f.rect(cx - 220, cy - 174, 440, 348, "#e2b9a8", INK, 4, 6)
+    f.circle(cx, cy, 93, WHITE, INK, 4)
     f.add(f'<rect x="{cx - 190}" y="{cy - 150}" width="380" height="300" fill="none" stroke="{MUTED}" stroke-width="4" stroke-dasharray="12 9"/>')
     f.add(f'<circle cx="{cx}" cy="{cy}" r="80" fill="none" stroke="{MUTED}" stroke-width="4" stroke-dasharray="12 9"/>')
     f.tex(cx, 410, r"\text{lämmin}", "middle", HOT, 40, 220)
@@ -172,11 +172,11 @@ def kettle():
 
 def energy_flow():
     f = Fig("kal-la-virta", 440, "Energiakaavio: sähköenergiasta suurin osa siirtyy veteen lämpönä ja pieni osa ympäristöön.", size=42)
-    f.rect(20, 125, 320, 130, HEAT_LIGHT)
+    f.rect(20, 120, 320, 90, HEAT_LIGHT)
     f.block_arrow(330, 160, 580, 160, HEAT, 80, 140, 70)
-    f.path("M330,225 Q410,225 410,320", "none", MUTED, 38)
-    f.path("M385,320 L435,320 L410,360 Z", MUTED)
-    f.tex(175, 190, r"E = Pt", "middle", INK, 48, 260)
+    f.path("M330,205 Q410,205 410,320", "none", MUTED, 10)
+    f.path("M398,318 L422,318 L410,344 Z", MUTED)
+    f.tex(175, 165, r"E = Pt", "middle", INK, 48, 260)
     f.tex(455, 62, r"\text{veteen}", "middle", INK, 40, 220)
     f.tex(410, 405, r"\text{häviöt}", "middle", INK, 40, 220)
     return f.svg()

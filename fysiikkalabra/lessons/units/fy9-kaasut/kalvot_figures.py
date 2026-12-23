@@ -39,8 +39,8 @@ def tunnista():
 
 
 def points():
-    f = Fig("kal-ka-pisteet", 460, "Vesisäiliö, jossa kaksi pistettä samalla syvyydellä: piste A pohjalla ja piste B seinän "
-            "vieressä korkeudella, joka on sama.", size=42)
+    f = Fig("kal-ka-pisteet", 460, "Vesisäiliö, jossa on kaksi pistettä: piste A säiliön syvässä osassa ja piste B matalan "
+            "katon alla, yhtä syvällä.", size=42)
     f.path("M60,90 L60,400 L540,400 L540,270 L420,270 L420,90", "none", INK, 6)
     f.path("M63,120 L63,397 L537,397 L537,273 L417,273 L417,120 Z", WATER_LIGHT)
     f.line(60, 120, 420, 120, WATER, 5)
@@ -63,7 +63,7 @@ def depth():
     f.arrow(70, 95, 70, 340, MUTED, 3, 16); f.arrow(70, 340, 70, 95, MUTED, 3, 16); f.tex(52, 220, r"h", "end", INK, 48)
     f.line(100, 340, 500, 340, MUTED, 3, "10 8")
     f.rect(270, 315, 60, 50, "#c4ccd4", INK, 4, 4)
-    for x1, y1, x2, y2 in ((300, 245, 300, 312), (300, 435, 300, 368), (200, 340, 267, 340), (400, 340, 333, 340)):
+    for x1, y1, x2, y2 in ((300, 245, 300, 312), (300, 447, 300, 368), (200, 340, 267, 340), (400, 340, 333, 340)):
         f.arrow(x1, y1, x2, y2, FORCE, 8, 24)
     f.tex(300, 190, r"p = p_0 + \rho g h", "middle", INK, 44, 320)
     return f.svg()
@@ -109,7 +109,7 @@ def engine():
     f.block_arrow(230, 100, 230, 200, HEAT, 60, 110, 45)
     f.block_arrow(230, 300, 230, 398, HEAT, 36, 80, 40)
     f.circle(230, 250, 62, "#c4ccd4", INK, 5)
-    f.block_arrow(292, 250, 480, 250, GOOD, 36, 80, 45)
+    f.block_arrow(292, 250, 480, 250, GOOD, 24, 60, 45)
     f.tex(300, 150, r"Q_1", "start", HEAT, 48)
     f.tex(290, 340, r"Q_2", "start", HEAT, 48)
     f.tex(505, 250, r"W", "start", GOOD, 50)
@@ -145,14 +145,17 @@ def straw():
     f = Fig("kal-ka-pilli", 500, "Mehulasi ja pilli, jossa mehu on noussut pillissä lasin pintaa korkeammalle.", size=42)
     f.rect(130, 260, 300, 200, HEAT_LIGHT)
     f.path("M130,200 L130,460 L430,460 L430,200", "none", INK, 6)
-    f.rect(262, 70, 36, 360, WHITE, INK, 4)
-    f.rect(266, 120, 28, 308, HEAT_LIGHT)
+    f.rect(262, 70, 36, 360, WHITE)
+    f.rect(264, 120, 32, 312, HEAT_LIGHT)
+    f.line(262, 70, 262, 430, INK, 4); f.line(298, 70, 298, 430, INK, 4)
     f.tex(300, 35, r"\text{imu}", "middle", INK, 46, 200)
     def answer():
         for x in (180, 380):
-            f.arrow(x, 120, x, 255, FORCE, 9, 30)
-        f.tex(180, 90, r"p_0", "middle", FORCE, 48)
-        f.tex(345, 90, r"p < p_0", "start", COLD, 46, 200)
+            f.arrow(x, 145, x, 255, FORCE, 9, 30)
+        f.tex(180, 110, r"p_0", "middle", FORCE, 48)
+        f.tex(380, 110, r"p_0", "middle", FORCE, 48)
+        f.tex(420, 40, r"p < p_0", "start", COLD, 46, 180)
+        f.arrow(412, 48, 288, 98, COLD, 4, 18)
     step(f, "x", answer)
     return f.svg()
 
@@ -162,8 +165,8 @@ def bubble():
     f.rect(40, 80, 520, 400, WATER_LIGHT)
     f.line(40, 80, 560, 80, WATER, 6)
     f.circle(300, 400, 26, WHITE, INK, 4)
-    f.circle(300, 110, 26, "none", MUTED, 4)
-    f.arrow(300, 360, 300, 150, INK, 5, 22)
+    f.circle(300, 120, 36, "none", MUTED, 4)
+    f.arrow(300, 360, 300, 168, INK, 5, 22)
     f.arrow(130, 85, 130, 400, MUTED, 3, 16); f.arrow(130, 400, 130, 85, MUTED, 3, 16)
     f.tex(150, 250, r"15\,\text{m}", "start", INK, 46, 160)
     f.tex(350, 400, r"6\,{}^\circ\text{C}", "start", INK, 46, 200)
@@ -176,7 +179,7 @@ def bubble_fbd():
     f = Fig("kal-ka-kupla2", 500, "Kaksi kuplaa vierekkäin: syvällä pieni kupla suuressa paineessa, pinnalla suurempi kupla "
             "pienemmässä paineessa.", size=44)
     f.circle(150, 250, 60, WATER_LIGHT, INK, 5)
-    f.circle(430, 250, 100, WATER_LIGHT, INK, 5)
+    f.circle(430, 250, 82, WATER_LIGHT, INK, 5)
     f.arrow(230, 250, 310, 250, INK, 7, 26)
     f.tex(150, 410, r"p_1,\,V_1,\,T_1", "middle", INK, 44, 250)
     f.tex(430, 410, r"p_2,\,V_2,\,T_2", "middle", INK, 44, 250)
@@ -199,7 +202,7 @@ def dam():
     f.path("M360,60 L410,60 L540,430 L360,430 Z", "#c4ccd4", INK, 5)
     f.line(20, 430, 580, 430, INK, 6)
     def answer():
-        for y, L in ((140, 45), (230, 110), (320, 180), (405, 245)):
+        for y, L in ((140, 39), (230, 110), (320, 180), (405, 245)):
             f.arrow(355 - L, y, 355, y, FORCE, 9, 28)
     step(f, "x", answer)
     return f.svg()

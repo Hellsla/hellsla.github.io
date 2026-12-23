@@ -61,8 +61,10 @@ def carousel():
         f.tex(cx + x, cy - 58, r"\text{%s}" % name, "middle", INK, 44)
     f.tex(cx + 55, cy + 34, r"r", "middle", INK, 40)
     f.tex(cx + 165, cy + 34, r"r", "middle", INK, 40)
-    f.arrow(cx - 70, cy - 150, cx - 150, cy - 90, VELOCITY, 7, 24)
-    f.tex(cx - 70, cy - 172, r"\omega", "middle", VELOCITY, 46)
+    pts = [(cx + 165 * math.cos(math.radians(a)), cy - 165 * math.sin(math.radians(a))) for a in range(100, 156, 5)]
+    f.path("M" + " L".join(f"{n(x)},{n(y)}" for x, y in pts[:-1]), "none", INK, 6)
+    f.arrow(*pts[-3], *pts[-1], INK, 6, 24)
+    f.tex(cx - 82, cy - 112, r"\omega", "middle", INK, 46)
     return f.svg()
 
 
@@ -194,8 +196,8 @@ def orbit():
     f.rect(cx + R - 24, cy - 24, 48, 48, "#adb5bd", INK, 3, 6)
     f.arrow(cx + R, cy - 28, cx + R, cy - 220, VELOCITY, 9, 30)
     f.tex(cx + R + 22, cy - 190, r"\overline{v}", "start", VELOCITY, 52)
-    f.arrow(cx + R - 28, cy - 30, cx + 100, cy - 30, FORCE, 9, 30)
-    f.tex(cx + 130, cy - 80, r"\overline{F}", "middle", FORCE, 52)
+    f.arrow(cx + R - 26, cy, cx + 95, cy, FORCE, 9, 30)
+    f.tex(cx + 130, cy - 52, r"\overline{F}", "middle", FORCE, 52)
     return f.svg()
 
 
