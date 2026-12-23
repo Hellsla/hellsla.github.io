@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fc06b9c9c13f3b2c
+CONTENT-HASH: 19d1a9997853c80e
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta only: common-mistake feedback added; values match the slips (Celsius in Wien's law, round-trip distance, wrong end of range, inverted division).
-- Solutions now give three significant figures consistently with the data.
-- English figure description added for the smithy illustration; it gives no answer.
-- Language checked: en. Hash fc06b9c9c13f3b2c at start and end.
+- Delta only: L3-04 reasonableness now gives star B's temperature as $6.04 \cdot 10^{3}\,\text{K}$, matching the substitution (6038 K) and the answer line.
+- L2-10 reasonableness: "the grouping in part a)" refers clearly to which bands are visible and which infrared; "division" could have been read as arithmetic.
+- No screenshots needed: one number and one word changed.
+- Hash 19d1a9997853c80e at start and end.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fc06b9c9c13f3b2c
+CONTENT-HASH: 19d1a9997853c80e
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: fc06b9c9c13f3b2c
 - none
 
 ## Checked
-- Delta: fy7-9 open-exercises captures at 1280 px (montage 9-9 to 9-14): new significant figures (8.28·10³ K), graph, chains; fy7-9-top-390.png (translated hero description, picture intact).
-- Feedback strings shown only after a wrong answer were read in the packet diff, not in captures.
+- Delta, 1280 px with every solution open: fy7-9-open-exercises-L3-1280-6 (changed 6.04·10³ K in the star task's reasonableness), L2-1280-14 (changed "grouping in part a)"), L3-1280-5 (the star solution's chains and answer, consistent with the new value).
+- contact-7 and contact-8 for layout around the changes. No figure changed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5
