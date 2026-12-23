@@ -1,0 +1,1 @@
+FY8:n kokonaisluenta: kaikkien 17 kerran tehtävät 2–11 (170 tehtävää) luettiin toiseen kertaan kokonaan YTL:n sivutekstistä, ilman kuvia ja aineistoja. Puuttuvia FY8-rivejä ei löytynyt; yksi korjausehdotus on taulukossa A (2023-03 t9 9.2).
