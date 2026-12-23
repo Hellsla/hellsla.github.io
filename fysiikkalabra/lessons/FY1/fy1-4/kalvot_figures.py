@@ -77,8 +77,8 @@ def fit():
     a.line(cart, HEAT, 3, "10 8")
     a.line([(0, 0), (7, 3.5)], INK, 4)
     a.points(cart)
-    f.line(272, 302, 322, 302, INK, 4); f.tex(334, 302, r"\text{sovitettu suora}", "start", INK, 30, 280)
-    f.line(272, 344, 322, 344, HEAT, 3, "10 8"); f.tex(334, 344, r"\text{murtoviiva: ei näin}", "start", HEAT, 30, 320)
+    f.line(238, 302, 288, 302, INK, 4); f.tex(300, 302, r"\text{sovitettu suora}", "start", INK, 30, 280)
+    f.line(238, 344, 288, 344, HEAT, 3, "10 8"); f.tex(300, 344, r"\text{murtoviiva: ei näin}", "start", HEAT, 30, 320)
     return f.svg()
 
 

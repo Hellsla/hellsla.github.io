@@ -159,7 +159,7 @@ def voyager_rulers():
 
 def metre():
     f = Fig("kal-metre", 330, "Viivain: 2,5 m on 2500 mm.", size=34)
-    _ruler(f, 30, 110, 540, 25, 60, ((0, "0"), (0.4, "1\\,\\text{m}"), (0.8, "2\\,\\text{m}"), (1, "2{,}5\\,\\text{m}")))
+    _ruler(f, 30, 110, 540, 25, 60, ((0, "0"), (0.4, "1\\,\\text{m}"), (0.8, "2\\,\\text{m}")))
     f.line(30, 70, 570, 70, HEAT, 5); f.line(30, 56, 30, 84, HEAT, 5); f.line(570, 56, 570, 84, HEAT, 5)
     _m(f, 300, 30, r"2{,}5\,\text{m} = 2500\,\text{mm}", HEAT, 38, 480)
     _t(f, 300, 270, "millimetri on metrin tuhannesosa", MUTED, 30, 560)
@@ -172,7 +172,7 @@ def ladder():
         x, y = 20 + k * 145, 40 + k * 95
         f.rect(x, y, 110, 70, COLD_LIGHT, COLD, 3, 10); _m(f, x + 55, y + 36, rf"\text{{{u}}}", INK, 36, 100)
         if s:
-            f.arrow(x - 40, y - 40, x + 20, y - 4, INK, 4, 14); _m(f, x - 10, y - 70, rf"\cdot {s}", HEAT, 32, 130)
+            f.arrow(x - 40, y - 40, x + 20, y - 4, INK, 4, 14); _m(f, x + 45, y - 70, rf"\cdot {s}", HEAT, 32, 130)
     return f.svg()
 
 

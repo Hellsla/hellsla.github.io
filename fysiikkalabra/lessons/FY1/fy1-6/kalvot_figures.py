@@ -85,7 +85,8 @@ def vt():
     a.line([(1, 9.81), (3, 9.81), (3, 29.4)], MUTED, 3, "8 6")
     a.points([(1, 9.81), (2, 19.6), (3, 29.4), (4, 39.2)])
     f.tex(a.X(2), a.Y(9.81) + 30, r"\Delta t = 2{,}0\,\text{s}", "middle", INK, 30, 190, True)
-    f.tex(a.X(3) + 16, a.Y(17), r"\Delta v = 19{,}6\,\text{m/s}", "start", INK, 30, 250, True)
+    f.tex(a.X(3) + 16, a.Y(17) - 24, r"\Delta v =", "start", INK, 30, 110, True)
+    f.tex(a.X(3) + 16, a.Y(17) + 22, r"19{,}6\,\text{m/s}", "start", INK, 30, 160, True)
     return f.svg()
 
 

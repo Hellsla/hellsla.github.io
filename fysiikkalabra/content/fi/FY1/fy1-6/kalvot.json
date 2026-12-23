@@ -5,7 +5,7 @@
 
     {"type": "pohdi", "id": "herate", "title": "Vasara ja höyhen Kuussa", "left": [{"p": "Astronautti pudotti Kuussa vasaran ja höyhenen yhtä aikaa, ja ne osuivat pintaan yhtä aikaa.", "f": false}, {"p": "Maassa höyhen leijailee hitaasti alas.", "f": false}, {"p": "Mistä ero johtuu?"}], "notes": "Anna arvailla ennen vastausta: ilmanvastus. Vastaus tulee kalvolla 7.", "right": [{"fig": "kalvo/moon-drop", "f": false}], "cols": "c46"},
 
-    {"type": "muistiinpano", "id": "pudotus", "title": "Vapaa pudotus", "cols": "c46", "left": [{"p": "**Vapaa pudotus:** putoaminen, jossa **ilmanvastusta ei ole**.", "f": false}, {"p": "Levosta lähtevän kappaleen nopeus kasvaa joka sekunti **yhtä paljon**: Maan pinnalla $9{,}81\\,\\text{m/s}$."}, {"p": "Kappale ei siis putoa tasaisella nopeudella vaan **kiihtyy**."}], "right": [{"fig": "kalvo/free-fall", "f": false}], "pen": false},
+    {"type": "teoria", "id": "pudotus", "title": "Vapaa pudotus", "cols": "c46", "left": [{"p": "**Vapaa pudotus:** putoaminen, jossa **ilmanvastusta ei ole**.", "f": false}, {"p": "Levosta lähtevän kappaleen nopeus kasvaa joka sekunti **yhtä paljon**: Maan pinnalla $9{,}81\\,\\text{m/s}$."}, {"p": "Kappale ei siis putoa tasaisella nopeudella vaan **kiihtyy**."}], "right": [{"fig": "kalvo/free-fall", "f": false}]},
 
     {"type": "pohdi", "id": "pysahdy-nopeus", "title": "Mikä on nopeus neljän sekunnin kuluttua?", "left": [{"p": "Levosta vapaasti putoavan kappaleen nopeus on $3\\,\\text{s}$:n kuluttua $29{,}4\\,\\text{m/s}$.", "f": false}, {"p": "Nopeus kasvaa joka sekunti $9{,}81\\,\\text{m/s}$, joten $4\\,\\text{s}$:n kuluttua se on noin:"}, {"math": "39{,}2\\,\\text{m/s}", "main": true}], "right": [{"fig": "kalvo/speeds", "f": false}], "cols": "c46"},
 
@@ -17,7 +17,7 @@
 
     {"type": "muistiinpano", "id": "kaava", "title": "Vapaan pudotuksen nopeus", "left": [{"math": "a = \\frac{\\Delta v}{\\Delta t}", "main": true, "f": false}, {"p": "Nyt $a = g$, ja levosta lähtien:"}, {"math": "v = g\\,t", "main": true}, {"symbols": [["$v$", "nopeus alaspäin (m/s)"], ["$g$", "putoamiskiihtyvyys, $9{,}81\\,\\text{m/s}^2$"], ["$t$", "aika pudotuksen alusta (s)"]]}, {"p": "Pätee, kun **ilmanvastusta ei ole**."}], "right": [{"fig": "kalvo/vt", "f": false}], "cols": "c64", "pen": true},
 
-    {"type": "muistiinpano", "id": "kuvaaja", "title": "$(t, v)$-kuvaaja", "cols": "c46", "left": [{"p": "Levosta vapaasti putoavan kappaleen $(t, v)$-kuvaaja on **origon kautta kulkeva suora**.", "f": false}, {"p": "Suoran **kulmakerroin** $\\dfrac{\\Delta v}{\\Delta t}$ on $g$."}, {"p": "$g$ saadaan lukemalla suoralta kaksi kaukana toisistaan olevaa pistettä."}, {"p": "$\\dfrac{19{,}6\\,\\text{m/s}}{2{,}0\\,\\text{s}} \\approx 9{,}8\\,\\text{m/s}^2$"}], "right": [{"fig": "kalvo/vt", "f": false}], "pen": false},
+    {"type": "teoria", "id": "kuvaaja", "title": "$(t, v)$-kuvaaja", "cols": "c46", "left": [{"p": "Levosta vapaasti putoavan kappaleen $(t, v)$-kuvaaja on **origon kautta kulkeva suora**.", "f": false}, {"p": "Suoran **kulmakerroin** $\\dfrac{\\Delta v}{\\Delta t}$ on $g$."}, {"p": "$g$ saadaan lukemalla suoralta kaksi kaukana toisistaan olevaa pistettä."}, {"p": "$\\dfrac{19{,}6\\,\\text{m/s}}{2{,}0\\,\\text{s}} \\approx 9{,}8\\,\\text{m/s}^2$"}], "right": [{"fig": "kalvo/vt", "f": false}]},
 
     {"type": "kokeile", "id": "simulaatio", "title": "Pudota kaksi kappaletta", "poster": "kalvo/same-fall", "notes": "Aseta massat 1,0 kg ja 5,0 kg. Vertaa ensin tyhjiössä, sitten ilmassa. Kysy ennen pudotusta: kumpi ehtii ensin?"},
 

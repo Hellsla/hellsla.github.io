@@ -76,7 +76,7 @@ def graph():
     a.line([(0, 5), (4.8, 19.4)], HEAT, 5)
     a.line([(2, 6), (4, 6), (4, 12)], MUTED, 3, "8 6")
     f.tex(a.X(3), a.Y(6) + 28, r"\Delta t = 2\,\text{s}", "middle", INK, 32, 190, True)
-    f.tex(a.X(4) + 12, a.Y(8.6), r"\Delta s = 6\,\text{m}", "start", INK, 30, 170, True)
+    f.tex(a.X(4) + 3, a.Y(8.6), r"\Delta s = 6\,\text{m}", "start", INK, 30, 170, True)
     f.circle(a.X(0), a.Y(5), 10, HEAT, WHITE, 2)
     f.tex(a.X(0) + 14, a.Y(3.7), r"s_0", "start", HEAT, 34, 60)
     return f.svg()
