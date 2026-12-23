@@ -124,7 +124,7 @@
       "choices": [
         {
           "text": "$10^{-6}\\,\\text{T}$",
-          "feedback": "Mistake: the number of turns was not divided by the length of the coil, so $\\tfrac{N}{l}$ is missing and only $B = \\mu_0 I \\approx 2.5 \\cdot 10^{-6}\\,\\text{T}$ is left. The turns of a coil strengthen the field by the factor $\\tfrac{N}{l} = 2000\\,\\tfrac{1}{\\text{m}}$."
+          "feedback": "Mistake: the turn density $\\tfrac{N}{l}$ has been left out altogether, so only $B = \\mu_0 I \\approx 2.5 \\cdot 10^{-6}\\,\\text{T}$ is left. The turns of a coil strengthen the field by the factor $\\tfrac{N}{l} = 2000\\,\\tfrac{1}{\\text{m}}$."
         },
         {
           "text": "$10^{-4}\\,\\text{T}$",
@@ -405,7 +405,7 @@
         "graph",
         "reasoning"
       ],
-      "text": "A compass is on a table, and its needle points north. A long north–south wire is stretched directly above the compass, at a height of $4.0\\,\\text{cm}$. The field of the wire at the compass is horizontal and perpendicular to the horizontal component $B_\\text{h}$ of the Earth's field. When a current $I$ is switched on in the wire, the needle turns through an angle $\\alpha$. In the experiment the current is changed five times, and the angle of the needle is read at each current. The data are example data.\n\na) Find the quantity whose graph as a function of the current is a straight line, and justify your choice. Fit a straight line to the points.\n\nb) Using the slope of the line, determine the horizontal component $B_\\text{h}$ of the Earth's magnetic field in microtesla.\n\nc) Explain why the angle $\\alpha$ itself is not directly proportional to the current, and why the angle of the needle approaches $90^\\circ$ even if the current is increased a great deal.\n\nGive the result of part b) in the answer field.",
+      "text": "A compass is on a table, and its needle points north. A long north–south wire is stretched directly above the compass, at a height of $4.0\\,\\text{cm}$. The field of the wire at the compass is horizontal and perpendicular to the horizontal component $B_\\text{h}$ of the Earth's field. When a current $I$ is switched on in the wire, the needle turns through an angle $\\alpha$. In the experiment the current is changed five times, and the angle of the needle is read at each current. The data are example data.\n\na) Find the quantity whose graph as a function of the current is a straight line, and justify your choice. Fit a straight line to the points.\n\nb) Using the slope of the line, determine the horizontal component $B_\\text{h}$ of the Earth's magnetic field in microtesla.\n\nc) Explain why the angle $\\alpha$ itself is not directly proportional to the current, and why the angle of the needle approaches $90^\\circ$ but never reaches it, even if the current is increased a great deal.\n\nGive the result of part b) in the answer field.",
       "answer": 16,
       "unit": "µT",
       "tolerance": 0.03,

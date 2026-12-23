@@ -155,7 +155,7 @@
       "figure": "fy7-8/loss-current",
       "answer": 0.8,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.05
     },
     {
       "id": "fy7-8-L2-05",

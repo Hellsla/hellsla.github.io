@@ -35,7 +35,7 @@
 **Formula:** $\lambda_\text{max} T = b$, so $T = \dfrac{b}{\lambda_\text{max}}$
 **Conversions:** $\lambda_\text{max} = 290\,\text{nm} = 290 \cdot 10^{-9}\,\text{m}$
 **Substitution:** $T = \dfrac{2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{290 \cdot 10^{-9}\,\text{m}} = 9993\,\text{K}$
-**Answer:** $1.0 \cdot 10^{4}\,\text{K}$, two significant figures like the wavelength $290\,\text{nm}$.
+**Answer:** $9.99 \cdot 10^{3}\,\text{K}$, three significant figures like the wavelength $290\,\text{nm}$.
 **Reasonableness:** The peak is in the ultraviolet region, at a shorter wavelength than the $502\,\text{nm}$ of the Sun, so the star must be hotter than the Sun: $$\begin{aligned} &5772\,\text{K} \cdot 502 : 290 \\ &\approx 10\,000\,\text{K} \end{aligned}$$. Such a star looks bluish white.
 
 ## fy7-9-L1-05
@@ -198,7 +198,7 @@
 **Formula:** $$\begin{aligned} \lambda_\text{max} T &= b \\ T &= \dfrac{b}{\lambda_\text{max}} \\ \dfrac{T_C}{T_A} &= \dfrac{b / \lambda_C}{b / \lambda_A} \\ \dfrac{T_C}{T_A} &= \dfrac{\lambda_A}{\lambda_C} \end{aligned}$$
 **Conversions:** $830\,\text{nm} = 830 \cdot 10^{-9}\,\text{m}$, $480\,\text{nm} = 480 \cdot 10^{-9}\,\text{m}$ and $260\,\text{nm} = 260 \cdot 10^{-9}\,\text{m}$.
 **Substitution:** $T_A = \dfrac{2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{830 \cdot 10^{-9}\,\text{m}} = 3492\,\text{K}$, $T_B = \dfrac{2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{480 \cdot 10^{-9}\,\text{m}} = 6038\,\text{K}$ and $T_C = \dfrac{2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{260 \cdot 10^{-9}\,\text{m}} = 11\,146\,\text{K}$. The ratio is $\dfrac{T_C}{T_A} = \dfrac{11\,146\,\text{K}}{3492\,\text{K}} = 3.192$, and the same is obtained directly from the peaks: $\dfrac{830\,\text{nm}}{260\,\text{nm}} = 3.192$.
-**Answer:** a) $T_A = 3.5 \cdot 10^{3}\,\text{K}$, $T_B = 6.0 \cdot 10^{3}\,\text{K}$ and $T_C = 1.1 \cdot 10^{4}\,\text{K}$. b) Star C is $3.19$ times hotter than star A; three significant figures like the wavelengths $830\,\text{nm}$ and $260\,\text{nm}$. c) The spectrum is wide, and the eye sees only its visible part. The long-wavelength edge of star C covers the whole visible region and blue is the strongest in it, so the star looks blue-white, although the peak is in the ultraviolet region. The short-wavelength edge of star A extends into visible light, where red is the strongest, so the star looks red, although the peak is in the infrared. So the colour depends on the whole spectrum and not on the peak alone.
+**Answer:** a) $T_A = 3.49 \cdot 10^{3}\,\text{K}$, $T_B = 6.04 \cdot 10^{3}\,\text{K}$ and $T_C = 1.11 \cdot 10^{4}\,\text{K}$. b) Star C is $3.19$ times hotter than star A; three significant figures like the wavelengths $830\,\text{nm}$ and $260\,\text{nm}$. c) The spectrum is wide, and the eye sees only its visible part. The long-wavelength edge of star C covers the whole visible region and blue is the strongest in it, so the star looks blue-white, although the peak is in the ultraviolet region. The short-wavelength edge of star A extends into visible light, where red is the strongest, so the star looks red, although the peak is in the infrared. So the colour depends on the whole spectrum and not on the peak alone.
 **Reasonableness:** Star B is almost like the Sun: the peak $480\,\text{nm}$ and the temperature $6.0 \cdot 10^{3}\,\text{K}$ (for the Sun $502\,\text{nm}$ and $5772\,\text{K}$). Star A is cooler than the Sun and its peak is longer, $830\,\text{nm} > 502\,\text{nm}$, and star C is hotter than the Sun and its peak is shorter, $260\,\text{nm} < 502\,\text{nm}$, as it should be.
 
 ## fy7-9-L3-05
@@ -251,7 +251,7 @@ So the justified conclusion is that at setting 4 the absolute temperature of the
 **Formula:** $\lambda_\text{max} T = b$, so $T = \dfrac{b}{\lambda_\text{max}}$
 **Conversions:** $\lambda_\text{max} = 350\,\text{nm} = 350 \cdot 10^{-9}\,\text{m}$
 **Substitution:** $T = \dfrac{2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{350 \cdot 10^{-9}\,\text{m}} = 8280\,\text{K}$
-**Answer:** $8.3 \cdot 10^{3}\,\text{K}$, two significant figures like the wavelength $350\,\text{nm}$.
+**Answer:** $8.28 \cdot 10^{3}\,\text{K}$, three significant figures like the wavelength $350\,\text{nm}$.
 **Reasonableness:** The star is hotter than the Sun ($5772\,\text{K}$), and its peak is at a shorter wavelength than the Sun's $502\,\text{nm}$, as it should be. The wavelength is about $0.7$ times the Sun's peak, so the temperature is about $1.43$ times as high: $1.434 \cdot 5772\,\text{K} \approx 8280\,\text{K}$.
 
 ## fy7-9-L2-09

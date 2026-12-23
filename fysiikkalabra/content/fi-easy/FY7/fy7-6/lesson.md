@@ -96,7 +96,7 @@ Jarruttava voima kasvaa. Kun vauhti on suurempi, pyörrevirrat ovat suurempia. I
 ### Pyörrevirtajarru, induktioliesi ja metallinilmaisin
 **Induktiojarrussa** eli pyörrevirtajarrussa metallilevy tai kisko liikkuu magneettikentässä. Pyörrevirrat jarruttavat liikettä. Vuoristoradan vaunun alle kiinnitetyt kupari- tai alumiinilevyt kulkevat radan vahvojen magneettien välistä. Junissa jarrun sähkömagneetit ovat lähellä kiskoa.
 
-Jarru ei kulu, koska mikään ei hankaa. Se jarruttaa sitä voimakkaammin, mitä suurempi vauhti on. Pysähtymisen lähellä vauhti on pieni ja jarrutus heikkenee. Siksi lopullinen pysäytys tarvitsee tavallisen jarrun.
+Jarru ei kulu, koska mikään ei hankaa. Tavallisilla vauhdeilla se jarruttaa sitä voimakkaammin, mitä suurempi vauhti on. Pysähtymisen lähellä vauhti on pieni ja jarrutus heikkenee. Siksi lopullinen pysäytys tarvitsee tavallisen jarrun.
 
 Induktioliedessä lasin alla on kela, jossa kulkee vaihtovirta. Vaihtovirran suunta vaihtuu koko ajan, joten kelan magneettikenttä muuttuu kymmeniätuhansia kertoja sekunnissa. Pyörrevirrat lämmittävät kattilan pohjaa. Lasi ei johda sähköä, joten se lämpenee vain kuuman kattilan vaikutuksesta.
 
@@ -240,7 +240,7 @@ Toinen yleinen virhe on sanoa, että induktiovirran kenttä on aina magneetin ke
 ## Tiivistelmä
 - Lenzin laki: induktiovirran oma magneettikenttä vastustaa sitä muutosta, joka induktiovirran synnyttää. Rengas hylkii lähestyvää magneettia ja vetää loittonevaa.
 - Lenzin laki seuraa energian säilymisestä. Työ, joka tehdään magneettia liikutettaessa, muuttuu induktiovirran sähköenergiaksi ja edelleen johtimen sisäenergiaksi: $Q = mgh - \tfrac{1}{2} m v^2$.
-- Muuttuvassa magneettikentässä metallikappaleeseen syntyy pyörrevirtoja. Ne jarruttavat liikettä sitä voimakkaammin, mitä suurempi vauhti on. Jarrutuksen teho on $P = F v$.
+- Muuttuvassa magneettikentässä metallikappaleeseen syntyy pyörrevirtoja. Tavallisilla vauhdeilla ne jarruttavat liikettä sitä voimakkaammin, mitä suurempi vauhti on. Jarrutuksen teho on $P = F v$.
 - Pyörrevirtoja käytetään induktiojarrussa, induktioliedessä ja metallinilmaisimessa. Muuntajan ja moottorin rautasydän kootaan eristetyistä levyistä. Silloin pyörrevirrat ja niiden energiahäviö jäävät pieniksi.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: induktioliesi, jonka lasipinnalla on teräskattila. Kattilassa vesi kiehuu ja siitä nousee höyryä. Lasipinnan alla näkyy leikkauskuvana kuparinen kela. Liekkiä tai hehkuvaa levyä ei ole." style="max-width:100%;font-size:24px">

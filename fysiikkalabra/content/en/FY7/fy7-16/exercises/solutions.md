@@ -253,7 +253,7 @@ In a base that conducts very well (aluminium, copper) the field of the eddy curr
 **Conversions:** Not needed: the ratio of the numbers of lines has no unit, and the voltage stays in volts.
 **Substitution:** $e_0' = 4.2\,\text{V} \cdot \dfrac{4}{6} = 2.8\,\text{V}$
 **Answer:** $2.8\,\text{V}$, two significant figures like the given voltage. Counting lines is rough, so the value is approximate.
-**Reasonableness:** The phone is farther away and the flux is smaller, so the voltage falls: $2.8\,\text{V}$ is less than $4.2\,\text{V}$. The flux falls by a third over only $3\,\text{mm}$ more, which fits the efficiency measurements of the chapter falling steeply within a few millimetres.
+**Reasonableness:** The phone is farther away and the flux is smaller, so the voltage falls: $2.8\,\text{V}$ is less than $4.2\,\text{V}$. The flux falls by a third over only $3\,\text{mm}$ more, which fits the simulation: according to the model the voltage falls from $4.40\,\text{V}$ to $2.95\,\text{V}$, that is by a third.
 
 ## fy7-16-L2-10
 **Given:** the curve of the graph $P : P_0$ as a function of the length $L$, the length of the new fibre $L = 70\,\text{km}$

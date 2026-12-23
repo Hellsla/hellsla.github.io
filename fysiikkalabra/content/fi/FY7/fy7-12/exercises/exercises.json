@@ -360,7 +360,7 @@
       "choices": [
         {
           "text": "$10^{-6}\\,\\text{s}$",
-          "feedback": "Tämä tulee, kun kuidun pituus sijoitetaan metreinä: $t = nL : c = 4{,}9\\cdot10^{-7}\\,\\text{s}$. Pituus on kuitenkin $100\\,\\text{km} = 1{,}00\\cdot10^{5}\\,\\text{m}$, ja se tekee tuloksesta tuhat kertaa suuremman."
+          "feedback": "Tämä tulee, kun kilometrejä ei muunneta metreiksi vaan pituudeksi sijoitetaan luku $100$: $t = nL : c = 4{,}9\\cdot10^{-7}\\,\\text{s}$. Pituus on kuitenkin $100\\,\\text{km} = 1{,}00\\cdot10^{5}\\,\\text{m}$, ja se tekee tuloksesta tuhat kertaa suuremman."
         },
         {
           "text": "$10^{-4}\\,\\text{s}$",

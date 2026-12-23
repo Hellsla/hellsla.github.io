@@ -147,7 +147,7 @@ Oletetaan, että hiukkanen liikkuu kohtisuorassa homogeenista magneettikenttää
 r &= \frac{m v}{|q| B}
 \end{aligned}
 ```
-missä $r$ on ympyräradan säde (m) ja $m$ on hiukkasen massa (kg). Säde on suoraan verrannollinen hiukkasen massaan ja vauhtiin. Säde on kääntäen verrannollinen varaukseen ja kenttään. Raskas tai nopea hiukkanen kaartuu loivasti. Voimakas kenttä taivuttaa radan tiukalle. Kaava pätee, kun vauhti on pieni valon nopeuteen verrattuna.
+missä $r$ on ympyräradan säde (m) ja $m$ on hiukkasen massa (kg). Säde on suoraan verrannollinen hiukkasen massaan ja vauhtiin. Säde on kääntäen verrannollinen varaukseen ja kenttään. Raskas tai nopea hiukkanen kaartuu loivasti. Voimakas kenttä taivuttaa radan tiukalle. Kaava pätee, kun vauhti on pieni valon nopeuteen verrattuna. Kierrosaika on radan pituus jaettuna vauhdilla.
 
 Alla oleva kuvaaja näyttää säteen $r$. Simulaation ilmaisimella osumakohdan etäisyys raosta on halkaisija $d = 2r$.
 

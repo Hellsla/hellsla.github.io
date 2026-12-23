@@ -129,7 +129,7 @@ Silloin sen liike-energia on $\tfrac{1}{2} m_{10} v^2$, kun boori-11-ionin on $\
 **Periaate:** Dynamo muuttaa pyöräilijän työtä sähköenergiaksi. Valoon menee hyötysuhteen verran dynamon ottamasta tehosta, joten dynamon ottama teho on $P_\text{valo} : \eta$. Kun jarruttava voima vaikuttaa vauhdilla $v$ liikkuvaan pyörään, sen tekemän työn teho on $P = Fv$, kuten pyörrevirtajarrussa.
 **Kaava:** $$\begin{aligned} \eta &= \dfrac{P_\text{valo}}{P_\text{otto}} \\ P_\text{otto} &= \dfrac{P_\text{valo}}{\eta} \\ P_\text{otto} &= Fv \\ Fv &= \dfrac{P_\text{valo}}{\eta} \\ F &= \dfrac{P_\text{valo}}{\eta v} \end{aligned}$$
 **Muunnokset:** Ei tarvita: teho on watteina ja vauhti metreinä sekunnissa.
-**Sijoitus:** $P_\text{otto} = \dfrac{3{,}0\,\text{W}}{0{,}60} = 5{,}0\,\text{W}$ ja $F = \dfrac{5{,}0\,\text{W}}{5{,}236\,\text{m/s}} = 0{,}955\,\text{N}$
+**Sijoitus:** $P_\text{otto} = \dfrac{3{,}0\,\text{W}}{0{,}60} = 5{,}0\,\text{W}$ ja $F = \dfrac{5{,}0\,\text{W}}{5{,}236\,\text{m/s}} = 0{,}9549\,\text{N}$
 **Vastaus:** $F \approx 0{,}95\,\text{N}$, kaksi merkitsevää numeroa kuten valon tehossa ja hyötysuhteessa.
 **Järkevyys:** Ilmanvastus ja vierimisvastus ovat tällä vauhdilla yhteensä noin $10\,\text{N}$, joten valo lisää vastusta noin kymmenesosan. Ero tuntuu, mutta se on pieni; esimerkiksi $1\,\%$:n ylämäki lisää $90\,\text{kg}$:n pyöräilijälle ja pyörälle noin $9\,\text{N}$. Hitaammin ajettaessa sama teho vaatii suuremman voiman, joten valo tuntuu ylämäessä eniten.
 

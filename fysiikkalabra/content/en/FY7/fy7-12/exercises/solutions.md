@@ -65,7 +65,7 @@
 **Formula:** $$\begin{aligned} n \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \frac{n_2}{n} \\ \alpha_\text{r} &= \alpha \\ \sin\alpha &= \frac{n_2}{n} \\ n &= \frac{n_2}{\sin\alpha} \end{aligned}$$
 **Conversions:** Not needed: the refractive indices have no units.
 **Substitution:** $n = \dfrac{1.00}{\sin 45^\circ} = \dfrac{1.00}{0.7071} = 1.414$
-**Answer:** at least $1.41$, three significant figures like the refractive index of air $1.00$.
+**Answer:** at least $1.42$ (more precisely $1.414$); a minimum value is rounded up.
 **Reasonableness:** The refractive index of ordinary glass is about $1.5$ and its critical angle against air about $42^\circ$, so an angle of incidence of $45^\circ$ exceeds it, and the glass prism of a pair of binoculars works as a mirror. Water ($1.33$) would not be enough, because its critical angle of $48.8^\circ$ is more than $45^\circ$.
 
 ## fy7-12-L2-03
@@ -191,7 +191,7 @@
 **Formula:** $$\begin{aligned} \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \sin\alpha &= \frac{R - a}{R + a} \\ \alpha &= \alpha_\text{r} \\ \frac{R - a}{R + a} &= \frac{n_2}{n_1} \\ n_1 (R - a) &= n_2 (R + a) \\ R_\text{min} &= a\,\frac{n_1 + n_2}{n_1 - n_2} \end{aligned}$$
 **Conversions:** Not needed: $R_\text{min}$ comes out in the same unit as $a$, in millimetres.
 **Substitution:** $R_\text{min} = 0.50\,\text{mm} \cdot \dfrac{1.49 + 1.40}{1.49 - 1.40} = 0.50\,\text{mm} \cdot \dfrac{2.89}{0.09} = 0.50\,\text{mm} \cdot 32.11 = 16.06\,\text{mm}$
-**Answer:** $16\,\text{mm}$ ($16.1\,\text{mm}$). The accuracy is limited by the difference of the refractive indices $n_1 - n_2 = 0.09$. In a sharper bend some of the light leaks into the cladding.
+**Answer:** $R_\text{min} \approx 16.1\,\text{mm}$. The accuracy is limited by the difference of the refractive indices $n_1 - n_2 = 0.09$. In a sharper bend some of the light leaks into the cladding.
 **Reasonableness:** Check: when $R = 16.06\,\text{mm}$, the ratio $(R - a) : (R + a)$ is $15.56 : 16.56 = 0.9396$. Likewise $1.40 : 1.49 = 0.9396$, so the angle of incidence is exactly the critical angle $\sin^{-1} 0.9396 = 70.0^\circ$. The table agrees with the result: at the radii $20.0\,\text{mm}$ and larger the power is at least $96\,\%$, but at the radii $15.0\,\text{mm}$ and $5.0\,\text{mm}$ it is only $88\,\%$ and $31\,\%$. The power does not drop to zero exactly at $R_\text{min}$, because below it at first only a thin part of the light travelling next to the inner edge leaks out, and the leaking share grows gradually as the radius gets smaller. Obliquely travelling rays leak already at slightly larger radii.
 
 ## fy7-12-L2-08

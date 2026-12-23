@@ -360,7 +360,7 @@
       "choices": [
         {
           "text": "$10^{-6}\\,\\text{s}$",
-          "feedback": "This comes from putting the length in as metres: $t = nL : c = 4.9\\cdot10^{-7}\\,\\text{s}$. The length is $100\\,\\text{km} = 1.00\\cdot10^{5}\\,\\text{m}$, which makes the result a thousand times larger."
+          "feedback": "This comes from not converting the kilometres into metres but putting in the number $100$ as the length: $t = nL : c = 4.9\\cdot10^{-7}\\,\\text{s}$. The length is $100\\,\\text{km} = 1.00\\cdot10^{5}\\,\\text{m}$, which makes the result a thousand times larger."
         },
         {
           "text": "$10^{-4}\\,\\text{s}$",

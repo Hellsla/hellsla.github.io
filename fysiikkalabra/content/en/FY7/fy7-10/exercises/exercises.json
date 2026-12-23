@@ -77,7 +77,7 @@
         },
         {
           "text": "The ray continues straight in the same direction, because the frequency of light does not change at the boundary.",
-          "feedback": "The frequency really does stay the same, but the direction changes, because the speed and the wavelength change. Light arriving obliquely at a boundary is always refracted when the refractive indices of the materials are different."
+          "feedback": "The frequency really does stay the same, but the direction changes, because the speed and the wavelength change. Light arriving obliquely from air into glass is always refracted."
         },
         {
           "text": "The ray is refracted towards the normal, because light travels more slowly in glass than in air.",
@@ -258,7 +258,7 @@
       ],
       "answer": 0.0379,
       "unit": "",
-      "tolerance": 0.03,
+      "tolerance": 0.06,
       "mistakes": [
         {"value": 0.07575, "feedback": "This is the whole difference between the largest and smallest values. How does the task ask you to estimate the uncertainty?"}
       ]
@@ -305,7 +305,7 @@
       "figure": "fy7-10/fit",
       "answer": 22.48145,
       "unit": "°",
-      "tolerance": 0.03
+      "tolerance": 0.04
     }
   ],
   "level3": [

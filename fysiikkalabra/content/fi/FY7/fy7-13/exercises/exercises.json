@@ -145,11 +145,11 @@
         },
         {
           "text": "$10^{-3}\\,\\text{m}$",
-          "feedback": "Tässä rakojen väli on luettu kymmenen kertaa liian suureksi, $2{,}0\\,\\text{mm}$ eikä $0{,}20\\,\\text{mm}$: $633 \\cdot 10^{-9} \\cdot 2{,}0 : (2{,}0 \\cdot 10^{-3})$, eli $6{,}3 \\cdot 10^{-4}\\,\\text{m}$, joten juovat olisivat alle millimetrin päässä toisistaan."
+          "feedback": "Kerroin $6{,}3$ on yli $3$, joten suuruusluokka on $10^{-2}\\,\\text{m}$."
         },
         {
           "text": "$10^{-2}\\,\\text{m}$",
-          "feedback": "Oikein: pienellä kulmalla $\\Delta y = \\lambda L : d$. Kun $\\lambda L = 633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2{,}0\\,\\text{m}$ ja $d = 2{,}0 \\cdot 10^{-4}\\,\\text{m}$, saadaan $\\Delta y = 6{,}3 \\cdot 10^{-3}\\,\\text{m}$, eli muutaman millimetrin luokkaa.",
+          "feedback": "Oikein: pienellä kulmalla $\\Delta y = \\lambda L : d$. Kun $\\lambda L = 633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2{,}0\\,\\text{m}$ ja $d = 2{,}0 \\cdot 10^{-4}\\,\\text{m}$, saadaan $\\Delta y = 6{,}3 \\cdot 10^{-3}\\,\\text{m}$. Kerroin $6{,}3$ on yli $3$, joten suuruusluokka on $10^{-2}\\,\\text{m}$.",
           "correct": true
         },
         {

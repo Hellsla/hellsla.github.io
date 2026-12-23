@@ -155,7 +155,7 @@
       ],
       "answer": 268.404,
       "unit": "W/m²",
-      "tolerance": 0.04,
+      "tolerance": 0.045,
       "figure": "fy7-15/graph-task",
       "mistakes": [
         {"value": 327.7, "feedback": "The cosine is not squared. Malus's law is about intensity, not the amplitude of the electric field."}

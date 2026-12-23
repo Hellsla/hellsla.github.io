@@ -237,7 +237,7 @@ Lenzin lain mukaan se vastustaa vuon muutosta, joten todellinen virta ja teho ov
 **Muunnokset:** Ei tarvita: viivamäärien suhteella ei ole yksikköä, ja jännite pysyy voltteina.
 **Sijoitus:** $e_0' = 4{,}2\,\text{V} \cdot \dfrac{4}{6} = 2{,}8\,\text{V}$
 **Vastaus:** $2{,}8\,\text{V}$, kaksi merkitsevää numeroa kuten annettu jännite. Viivojen laskeminen on karkeaa, joten arvo on suuntaa antava.
-**Järkevyys:** Puhelin on kauempana ja vuo on pienempi, joten jännite pienenee: $2{,}8\,\text{V}$ on pienempi kuin $4{,}2\,\text{V}$. Vuo pienenee kolmanneksella jo $3\,\text{mm}$:n lisämatkalla. Se sopii luvun mittauksiin, joissa hyötysuhde laski jyrkästi muutamassa millimetrissä.
+**Järkevyys:** Puhelin on kauempana ja vuo on pienempi, joten jännite pienenee: $2{,}8\,\text{V}$ on pienempi kuin $4{,}2\,\text{V}$. Vuo pienenee kolmanneksella jo $3\,\text{mm}$:n lisämatkalla. Se sopii simulaatioon. Mallin mukaan jännite pienenee $4{,}40\,\text{V}$:sta $2{,}95\,\text{V}$:iin eli kolmanneksella.
 
 ## fy7-16-L2-10
 **Annettu:** kuvaajan käyrä $P : P_0$ pituuden $L$ funktiona, uuden kuidun pituus $L = 70\,\text{km}$

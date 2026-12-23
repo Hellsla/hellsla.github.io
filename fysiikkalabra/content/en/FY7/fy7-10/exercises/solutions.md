@@ -237,5 +237,5 @@ The correct angle of refraction is $\alpha_2 \approx 49.5^\circ$, three signific
 **Formula:** $k = \dfrac{\Delta(\sin\alpha_1)}{\Delta(\sin\alpha_2)} = \dfrac{n_2}{n_1}$, so $n_2 = k\,n_1$, and $\sin\alpha_2 = \dfrac{n_1 \sin\alpha_1}{n_2}$
 **Conversions:** Not needed: sines and refractive indices have no unit.
 **Substitution:** $k = \dfrac{0.90 - 0.30}{0.60 - 0.20} = \dfrac{0.60}{0.40} = 1.50$, so $n_2 = 1.50 \cdot 1.00 = 1.50$. Then $\sin\alpha_2 = \dfrac{1.00 \cdot \sin 35.0^\circ}{1.50} = \dfrac{0.5736}{1.50} = 0.3824$, so $\alpha_2 = 22.5^\circ$
-**Answer:** $n_2 \approx 1.50$ and $\alpha_2 \approx 22.5^\circ$, three significant figures. The graph can be read to about $0.01$, so the angle of refraction is accurate to about $0.2^\circ$.
+**Answer:** $n_2 \approx 1.50$ and $\alpha_2 \approx 22.5^\circ$, three significant figures. The graph can be read to about $0.01$, so the angle of refraction is accurate to about $0.5^\circ$.
 **Reasonableness:** The refractive index is close to the table value of acrylic, $1.49$, and the $1.50$ read from the graph is within reading accuracy. The angle of refraction is smaller than the angle of incidence $35.0^\circ$, as it must be when entering a denser medium.

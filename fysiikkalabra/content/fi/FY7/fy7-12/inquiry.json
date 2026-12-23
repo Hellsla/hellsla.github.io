@@ -60,7 +60,7 @@
         {
           "text": "Kun kulma ylittää tietyn rajan, valoa alkaa vuotaa ytimestä kuoreen.",
           "correct": true,
-          "feedback": "Oikein. Kun kulma kasvaa, seinän tulokulma pienenee, ja kun se painuu rajakulman alle, valoa alkaa vuotaa kuoreen. Raja selviää kokeessa 1. Jyrkempi valo osuu seinään loivemmin eli pienemmällä tulokulmalla."
+          "feedback": "Oikein. Kun kulma kasvaa, seinän tulokulma pienenee, ja kun se painuu rajakulman alle, valoa alkaa vuotaa kuoreen. Raja selviää kokeessa 1. Jyrkempi valo osuu myös seinään jyrkemmin eli pienemmällä tulokulmalla."
         },
         {
           "text": "Mitä pienempi kulma on, sitä enemmän valoa vuotaa, koska valo osuu seinään hyvin vinosti.",
@@ -299,7 +299,7 @@
         },
         {
           "value": 0.0057428,
-          "feedback": "Sijoitit matkan kilometreinä. Muunna ensin $1172\\,\\text{km} = 1172 \\cdot 1000\\,\\text{m}$."
+          "feedback": "Tarkista yksiköt: joko matka jäi kilometreiksi tai aika sekunneiksi. Muunna ensin $1172\\,\\text{km} = 1172 \\cdot 1000\\,\\text{m}$."
         }
       ],
       "solution": "**Annettu:** kaapelin pituus $s = 1172\\,\\text{km}$, lasin taitekerroin $n = 1{,}47$, valon nopeus tyhjiössä $c = 3{,}00 \\cdot 10^8\\,\\text{m/s}$\n\n**Kysytty:** valopulssin kulkuaika $t$ millisekunteina\n\n**Periaate:** Lasissa valo etenee tasaisella nopeudella $v = c : n$, joka on pienempi kuin valon nopeus tyhjiössä. Pulssi kulkee akselin suuntaisesti, joten sen matka on kaapelin pituus, ja kulkuaika on matka jaettuna nopeudella.\n\n**Kaava:** $v = \\dfrac{c}{n}$ ja $t = \\dfrac{s}{v}$, josta $t = \\dfrac{n s}{c}$\n\n**Muunnokset:** $s = 1172\\,\\text{km} = 1172 \\cdot 1000\\,\\text{m} = 1{,}172 \\cdot 10^6\\,\\text{m}$. Lopuksi $1\\,\\text{s} = 1000\\,\\text{ms}$.\n\n**Sijoitus:** $t = \\dfrac{1{,}47 \\cdot 1{,}172 \\cdot 10^6\\,\\text{m}}{3{,}00 \\cdot 10^8\\,\\text{m/s}} = 5{,}743 \\cdot 10^{-3}\\,\\text{s} = 5{,}743\\,\\text{ms}$\n\n**Vastaus:** $5{,}74\\,\\text{ms}$, kolme merkitsevää numeroa kuten taitekerroin $1{,}47$ ja valon nopeus.\n\n**Järkevyys:** Valo kulkee lasissa nopeudella noin $2 \\cdot 10^8\\,\\text{m/s}$ eli $200\\,\\text{km}$ millisekunnissa, joten $1172\\,\\text{km}$:n matkaan kuluu noin $6\\,\\text{ms}$. Tyhjiössä aika olisi $3{,}91\\,\\text{ms}$, ja lasissa se on $1{,}47$-kertainen."

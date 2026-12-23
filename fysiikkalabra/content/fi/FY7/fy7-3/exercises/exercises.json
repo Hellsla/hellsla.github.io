@@ -124,7 +124,7 @@
       "choices": [
         {
           "text": "$10^{-6}\\,\\text{T}$",
-          "feedback": "Virhe: kierrosten määrää ei ole jaettu käämin pituudella, joten kaavasta puuttuu $\\tfrac{N}{l}$ ja jäljelle jää $B = \\mu_0 I \\approx 2{,}5 \\cdot 10^{-6}\\,\\text{T}$. Käämin kierrokset kasvattavat kenttää kertoimella $\\tfrac{N}{l} = 2000\\,\\tfrac{1}{\\text{m}}$."
+          "feedback": "Virhe: kierrostiheys $\\tfrac{N}{l}$ on unohtunut kokonaan, joten jäljelle jää $B = \\mu_0 I \\approx 2{,}5 \\cdot 10^{-6}\\,\\text{T}$. Käämin kierrokset kasvattavat kenttää kertoimella $\\tfrac{N}{l} = 2000\\,\\tfrac{1}{\\text{m}}$."
         },
         {
           "text": "$10^{-4}\\,\\text{T}$",
@@ -405,7 +405,7 @@
         "graph",
         "reasoning"
       ],
-      "text": "Kompassi on pöydällä, ja sen neula osoittaa pohjoiseen. Suoraan kompassin yläpuolelle, $4{,}0\\,\\text{cm}$:n korkeudelle, viritetään pohjois–eteläsuuntainen pitkä johdin. Johtimen kenttä on kompassin kohdalla vaakasuora ja kohtisuorassa Maan kentän vaakakomponenttia $B_\\text{h}$ vastaan. Kun johtimeen kytketään virta $I$, neula kääntyy kulman $\\alpha$. Kokeessa virtaa muutetaan viidesti ja jokaisella virralla luetaan neulan kulma. Aineisto on esimerkkiaineisto.\n\na) Etsi suure, jonka kuvaaja virran funktiona on suora, ja perustele valintasi. Sovita pisteisiin suora.\n\nb) Määritä suoran kulmakertoimen avulla Maan magneettikentän vaakakomponentti $B_\\text{h}$ mikrotesloina.\n\nc) Perustele, miksi kulma $\\alpha$ itse ei ole suoraan verrannollinen virtaan ja miksi neulan kulma lähestyy kulmaa $90^\\circ$, vaikka virtaa kasvatettaisiin paljon.\n\nAnna vastauskenttään kohdan b) tulos.",
+      "text": "Kompassi on pöydällä, ja sen neula osoittaa pohjoiseen. Suoraan kompassin yläpuolelle, $4{,}0\\,\\text{cm}$:n korkeudelle, viritetään pohjois–eteläsuuntainen pitkä johdin. Johtimen kenttä on kompassin kohdalla vaakasuora ja kohtisuorassa Maan kentän vaakakomponenttia $B_\\text{h}$ vastaan. Kun johtimeen kytketään virta $I$, neula kääntyy kulman $\\alpha$. Kokeessa virtaa muutetaan viidesti ja jokaisella virralla luetaan neulan kulma. Aineisto on esimerkkiaineisto.\n\na) Etsi suure, jonka kuvaaja virran funktiona on suora, ja perustele valintasi. Sovita pisteisiin suora.\n\nb) Määritä suoran kulmakertoimen avulla Maan magneettikentän vaakakomponentti $B_\\text{h}$ mikrotesloina.\n\nc) Perustele, miksi kulma $\\alpha$ itse ei ole suoraan verrannollinen virtaan ja miksi neulan kulma lähestyy kulmaa $90^\\circ$ mutta ei saavuta sitä, vaikka virtaa kasvatettaisiin paljon.\n\nAnna vastauskenttään kohdan b) tulos.",
       "answer": 16,
       "unit": "µT",
       "tolerance": 0.03,

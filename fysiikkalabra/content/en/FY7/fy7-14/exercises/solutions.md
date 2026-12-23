@@ -80,7 +80,7 @@ There is one inversion, so the waves reinforce each other when $2nd = (k + \tfra
 **Formula:** $$\begin{aligned} \Delta s &= 2nd \\ \frac{\Delta s}{\lambda} &= \frac{2nd}{\lambda} \end{aligned}$$
 **Conversions:** Not needed: the thickness and the wavelength are both in nanometres.
 **Substitution:** $\Delta s = 2 \cdot 1.33 \cdot 300\,\text{nm} = 798\,\text{nm}$, so $\dfrac{\Delta s}{\lambda} = \dfrac{798\,\text{nm}}{532\,\text{nm}} = 1.5$
-**Answer:** $1.5$ wavelengths, two significant figures like the thickness $300\,\text{nm}$.
+**Answer:** $1.50$ wavelengths, three significant figures like the thickness $300\,\text{nm}$.
 **Reasonableness:** The path difference is greater than twice the thickness of the film, $600\,\text{nm}$, because the wavelength in the film is shorter. The result $1.5 = 1 + \tfrac{1}{2}$ is of the form $k + \tfrac{1}{2}$ with $k = 1$, so the soap film reflects green laser light strongly at this point.
 
 ## fy7-14-L1-09

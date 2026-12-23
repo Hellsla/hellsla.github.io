@@ -214,7 +214,7 @@ So the results agree. At the start $a = g = 9.81\,\text{m/s}^2$ and at the termi
 
 The thickness of the sheet limits the size of the current loop: in a thin sheet the area of the loop is small, so the change in flux and the induced voltage are small.
 
-When the resistance stays the same, the power grows as the square of the voltage, so a thin sheet reduces the loss a lot.
+The volume of the core and the resistivity of iron stay the same, so the power is proportional to the square of the electric field induced in a sheet. The field is proportional to the thickness of the sheet, so the power is proportional to the square of the thickness. A thin sheet therefore reduces the loss a lot.
 **Formula:** $P = k d^2$, so $k = \dfrac{P}{d^2}$
 **Conversions:** Not needed: $k$ is obtained in the unit $\tfrac{\text{W}}{\text{mm}^2}$.
 **Substitution:** The ratios are $\dfrac{1.21}{1.00^2} = 1.21$, $\dfrac{0.76}{0.80^2} = 1.19$, $\dfrac{0.31}{0.50^2} = 1.24$ and $\dfrac{0.073}{0.25^2} = 1.17$ in the unit $\tfrac{\text{W}}{\text{mm}^2}$. The sum is $4.805\,\tfrac{\text{W}}{\text{mm}^2}$, so $k = 1.201\,\tfrac{\text{W}}{\text{mm}^2}$ and $P = 1.201\,\tfrac{\text{W}}{\text{mm}^2} \cdot (0.35\,\text{mm})^2 = 0.147\,\text{W}$

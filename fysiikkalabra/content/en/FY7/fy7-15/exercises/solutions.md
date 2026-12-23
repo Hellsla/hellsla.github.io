@@ -7,7 +7,7 @@ An ideal polariser lets through the component along the transmission axis, so th
 **Formula:** $I_1 = \tfrac{1}{2} I_0$
 **Conversions:** Not needed: the intensity stays in $\text{W/m}^2$.
 **Substitution:** $I_1 = \tfrac{1}{2} \cdot 640\,\text{W/m}^2 = 320\,\text{W/m}^2$
-**Answer:** $320\,\text{W/m}^2$, two or three significant figures like the intensity $640\,\text{W/m}^2$.
+**Answer:** $320\,\text{W/m}^2$, three significant figures like the intensity $640\,\text{W/m}^2$.
 **Reasonableness:** The light that comes through is polarised, and its intensity is smaller than that of the incoming light. A real film would let through slightly less, because it also absorbs a little of the light along the transmission axis.
 
 ## fy7-15-L1-02
@@ -288,7 +288,7 @@ If the tilt is more than $33.2^\circ$, the ordinary lens would be better. Polari
 **Formula:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{t} \\ \cos^2\theta &= \frac{E - E_\text{t}}{E_0} \\ \theta &= \cos^{-1}\sqrt{\frac{E - E_\text{t}}{E_0}} \end{aligned}$$
 **Conversions:** Not needed: all readings are in lux, and $\cos^2\theta$ is a dimensionless number.
 **Substitution:** $\cos^2\theta = \dfrac{200\,\text{lx} - 15\,\text{lx}}{360\,\text{lx}} = 0.514$ and $\theta = \cos^{-1}\sqrt{0.514} = \cos^{-1} 0.717 = 44.2^\circ$
-**Answer:** $44^\circ$, two significant figures according to the accuracy of reading the graph. A good answer is $43\text{–}46^\circ$.
+**Answer:** $44^\circ$, two significant figures according to the accuracy of reading the graph. A good answer is $43\text{–}45^\circ$.
 **Reasonableness:** The reading $200\,\text{lx}$ is close to $195\,\text{lx}$, which corresponds to $45^\circ$ ($\cos^2 45^\circ = 0.50$), so the angle must be slightly below $45^\circ$. Check: $360\,\text{lx} \cdot \cos^2 44.2^\circ + 15\,\text{lx} = 360\,\text{lx} \cdot 0.514 + 15\,\text{lx} = 200\,\text{lx}$.
 
 ## fy7-15-L2-09

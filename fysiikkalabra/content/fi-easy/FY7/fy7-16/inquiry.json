@@ -454,6 +454,10 @@
       "mistakes": [
         {
           "value": 40,
+          "feedback": "Tulkitsit luvun $0{,}60$ hävinneeksi osuudeksi. Se on kymmenen potenssin eksponentti: $10^{-0{,}60} \\approx 25\\,\\%$."
+        },
+        {
+          "value": 94,
           "feedback": "Vähensit desibelit suoraan prosenteista. Desibeliasteikko on logaritminen: $6\\,\\text{dB}$ jättää tehosta $10^{-0{,}6} \\approx 25\\,\\%$."
         },
         {

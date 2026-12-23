@@ -143,7 +143,7 @@ Kun hiukkanen liikkuu kohtisuorassa homogeenista magneettikenttää vastaan, mag
 r &= \frac{m v}{|q| B}
 \end{aligned}
 ```
-missä $r$ on ympyräradan säde (m) ja $m$ hiukkasen massa (kg). Säde on suoraan verrannollinen hiukkasen massaan ja vauhtiin ja kääntäen verrannollinen varauksen suuruuteen ja kenttään. Raskas tai nopea hiukkanen kaartuu loivasti, voimakas kenttä taivuttaa radan tiukalle. Kaava pätee, kun vauhti on pieni valon nopeuteen verrattuna. Alla oleva kuvaaja näyttää säteen $r$; simulaation ilmaisimella osumakohdan etäisyys raosta on halkaisija $d = 2r$.
+missä $r$ on ympyräradan säde (m) ja $m$ hiukkasen massa (kg). Säde on suoraan verrannollinen hiukkasen massaan ja vauhtiin ja kääntäen verrannollinen varauksen suuruuteen ja kenttään. Raskas tai nopea hiukkanen kaartuu loivasti, voimakas kenttä taivuttaa radan tiukalle. Kaava pätee, kun vauhti on pieni valon nopeuteen verrattuna. Alla oleva kuvaaja näyttää säteen $r$; simulaation ilmaisimella osumakohdan etäisyys raosta on halkaisija $d = 2r$. Kierrosaika on radan pituus jaettuna vauhdilla.
 
 <svg data-fig="r-graph" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja mittakaavassa: ympyräradan säde r senttimetreinä hiukkasen vauhdin v funktiona, kun magneettikenttä on 0,20 teslaa. Protonin suora nousee origosta arvoon 10,4 cm vauhdilla 2,0 miljoonaa metriä sekunnissa, deuteronin suora kaksi kertaa jyrkemmin arvoon 20,9 cm. Säde on suoraan verrannollinen vauhtiin ja massaan. Kuvaaja näyttää säteen r, ei halkaisijaa 2r." style="max-width:100%;font-size:24px">
   <line x1="178" y1="286" x2="178" y2="52" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

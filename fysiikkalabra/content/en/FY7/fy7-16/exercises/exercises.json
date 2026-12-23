@@ -48,7 +48,7 @@
       "unit": "%",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 138.9, "feedback": "The ratio is upside down. Can an efficiency be more than 100%?"},
+        {"value": 138.9, "feedback": "The ratio is upside down. Can an efficiency be more than $100\\,\\%$?"},
         {"value": 28, "feedback": "This is the share that is lost. The question asks for the efficiency."}
       ]
     },

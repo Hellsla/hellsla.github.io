@@ -77,7 +77,7 @@
         },
         {
           "text": "Säde jatkaa suoraan samaan suuntaan, koska valon taajuus ei muutu rajapinnassa.",
-          "feedback": "Taajuus todella pysyy samana, mutta suunta muuttuu, koska nopeus ja aallonpituus muuttuvat. Vinosti rajapintaan tuleva valo taittuu aina, kun aineiden taitekertoimet ovat eri suuret."
+          "feedback": "Taajuus todella pysyy samana, mutta suunta muuttuu, koska nopeus ja aallonpituus muuttuvat. Ilmasta lasiin vinosti tuleva valo taittuu aina."
         },
         {
           "text": "Säde taittuu kohti normaalia, koska valo etenee lasissa hitaammin kuin ilmassa.",
@@ -258,7 +258,7 @@
       ],
       "answer": 0.0379,
       "unit": "",
-      "tolerance": 0.03,
+      "tolerance": 0.06,
       "mistakes": [
         {"value": 0.07575, "feedback": "Tämä on suurimman ja pienimmän arvon koko erotus. Miten tehtävä pyytää arvioimaan epävarmuuden?"}
       ]
@@ -305,7 +305,7 @@
       "figure": "fy7-10/fit",
       "answer": 22.48145,
       "unit": "°",
-      "tolerance": 0.03
+      "tolerance": 0.04
     }
   ],
   "level3": [

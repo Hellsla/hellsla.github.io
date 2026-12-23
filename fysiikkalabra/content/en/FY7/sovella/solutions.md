@@ -143,7 +143,7 @@ The eddy currents heat the metal and brake the rotation in accordance with Lenz'
 When the braking force acts on a wheel moving at speed $v$, the power of the work it does is $P = Fv$, as in an eddy-current brake.
 **Formula:** $$\begin{aligned} \eta &= \dfrac{P_\text{lamp}}{P_\text{in}} \\ P_\text{in} &= \dfrac{P_\text{lamp}}{\eta} \\ P_\text{in} &= Fv \\ Fv &= \dfrac{P_\text{lamp}}{\eta} \\ F &= \dfrac{P_\text{lamp}}{\eta v} \end{aligned}$$
 **Conversions:** Not needed: the power is in watts and the speed in metres per second.
-**Substitution:** $P_\text{in} = \dfrac{3.0\,\text{W}}{0.60} = 5.0\,\text{W}$ and $F = \dfrac{5.0\,\text{W}}{5.236\,\text{m/s}} = 0.955\,\text{N}$
+**Substitution:** $P_\text{in} = \dfrac{3.0\,\text{W}}{0.60} = 5.0\,\text{W}$ and $F = \dfrac{5.0\,\text{W}}{5.236\,\text{m/s}} = 0.9549\,\text{N}$
 **Answer:** $F \approx 0.95\,\text{N}$, two significant figures like the power of the light and the efficiency.
 **Reasonableness:** Air resistance and rolling resistance at this speed total about $10\,\text{N}$, so the light adds about a tenth to the resistance.
 

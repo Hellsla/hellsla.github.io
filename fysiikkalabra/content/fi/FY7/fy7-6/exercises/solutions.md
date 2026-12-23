@@ -178,7 +178,7 @@ Pyörrevirrat muuttavat heilurin mekaanista energiaa levyn sisäenergiaksi, ja h
 **Kysytty:** teho $P$ wateissa, kun $d = 0{,}35\,\text{mm}$ (lisäksi riippuvuus $P(d)$ ja vertailu paksumpaan levyyn)
 **Periaate:** Jos teho on verrannollinen paksuuden neliöön, suhde $P : d^2$ on vakio $k$, ja uusi teho on $P = k d^2$. Fysikaalinen syy: muuttuva vuo synnyttää levyyn pyörrevirtoja, jotka Lenzin lain mukaan vastustavat muutosta ja muuttavat sähköenergiaa sisäenergiaksi.
 
-Levyn paksuus rajaa virtasilmukan kokoa: ohuessa levyssä silmukan pinta-ala on pieni, joten vuon muutos ja induktiojännite ovat pieniä. Kun resistanssi pysyy samana, teho kasvaa jännitteen neliönä, joten ohut levy vähentää häviötä paljon.
+Levyn paksuus rajaa virtasilmukan kokoa: ohuessa levyssä silmukan pinta-ala on pieni, joten vuon muutos ja induktiojännite ovat pieniä. Sydämen tilavuus ja raudan resistiivisyys pysyvät samoina, joten teho on verrannollinen levyyn indusoituvan sähkökentän neliöön. Kenttä on verrannollinen levyn paksuuteen, joten teho on verrannollinen paksuuden neliöön. Ohut levy vähentää siksi häviötä paljon.
 **Kaava:** $P = k d^2$, josta $k = \dfrac{P}{d^2}$
 **Muunnokset:** Ei tarvita: $k$ saadaan yksikössä $\tfrac{\text{W}}{\text{mm}^2}$.
 **Sijoitus:** Suhteet ovat $\dfrac{1{,}21}{1{,}00^2} = 1{,}21$, $\dfrac{0{,}76}{0{,}80^2} = 1{,}19$, $\dfrac{0{,}31}{0{,}50^2} = 1{,}24$ ja $\dfrac{0{,}073}{0{,}25^2} = 1{,}17$ yksikössä $\tfrac{\text{W}}{\text{mm}^2}$. Summa on $4{,}805\,\tfrac{\text{W}}{\text{mm}^2}$, joten $k = 1{,}201\,\tfrac{\text{W}}{\text{mm}^2}$ ja $P = 1{,}201\,\tfrac{\text{W}}{\text{mm}^2} \cdot (0{,}35\,\text{mm})^2 = 0{,}147\,\text{W}$
