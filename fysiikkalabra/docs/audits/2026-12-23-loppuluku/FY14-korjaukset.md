@@ -1,6 +1,6 @@
 # FY14: loppuluvun korjaukset, NYT/UUSI-lista opettajalle (2026-12-23)
 
-Korjaukset ovat haarassa `claude/loppuluku-fy14-korjaukset` luonnoksena. Osan A 68 kohtaa ja osan C kolme ensimmäistä kuvaa: opettaja hyväksyi 23.12.2026 (rivi B 859, kirjataan PR:ssä #2011). **Osa B ja uudet kuvaehdotukset odottavat opettajaa.**
+Korjaukset ovat haarassa `claude/loppuluku-fy14-korjaukset` luonnoksena. Osan A 68 kohtaa ja osan C kolme ensimmäistä kuvaa: opettaja hyväksyi 23.12.2026 (rivi B 859, `docs/hyvaksynnat.md`). **Osa B ja uudet kuvaehdotukset odottavat opettajaa.**
 Perustelut ja laskut: `FY14.md` (PR #1977). Kurssi on vain englanniksi, joten muita kieliversioita ei ole.
 
 ## A. Tehdyt korjaukset
