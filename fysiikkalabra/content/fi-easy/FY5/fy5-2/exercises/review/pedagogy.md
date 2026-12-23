@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2ee6b73ff0203b3b
+CONTENT-HASH: 4696c07df8f70372
 
 ## Blocking
-none
+(none)
 
 ## Polish
-none
+(none)
 
 ## Checked
-- L3-04: mu_0 is used consistently in the task and the solution for static friction.
-- L3-04: 4.575 m computed; the stated 4.5 m is rounded to the safe side with the reason given and the more precise 4.58 m shown; both 4.5 and 4.6 fall within the 2 % tolerance.
-- L2 b): "linearly" correctly replaces "in direct proportion", since N1 does not pass through zero at x = 0.
-- Teacher-approved figures (lankku, purkki, sorkkarauta): descriptions give the needed data and no answer.
+- Read the diff of exercises.json and solutions.md since the version last passed (base 015eaf3), not the whole set again.
+- Feedback and solution rewordings are plainer and keep their physics; "riippuu paikasta x lineaarisesti" and the graph reading are clear.
+- The tilted-shelf figure (fy5-2/hylly) rendered with its labels: d/2, h/2, α and P are legible and give no angle.

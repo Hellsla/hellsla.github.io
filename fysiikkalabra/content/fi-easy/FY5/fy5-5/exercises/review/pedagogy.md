@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f21e06e8075b495b
+CONTENT-HASH: 0d3b3a50de4d0a2e
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- exercises.json, Moon free-fall estimate: the added rounding rule comes after "Valitse suuruusluokka" and the request is no longer last. Put the rule first and end with the question.
 
 ## Checked
-- Only the added `mistakes` hints were judged (19 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
-- Each hint against the task and its wrong value: it points to the error without giving the answer.
-- Each hint against the fi hint: same meaning. No screenshots, as instructed.
+- Delta: "pallosymmetrinen" is explained where used; the order-of-magnitude rule now matches the intended option; figure descriptions are split into short sentences.

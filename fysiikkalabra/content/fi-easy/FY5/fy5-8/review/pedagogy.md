@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ff9c896f12041282
+CONTENT-HASH: b1095deb6cf3ea21
 
 ## Blocking
 (none)
@@ -8,6 +8,7 @@ CONTENT-HASH: ff9c896f12041282
 (none)
 
 ## Checked
-- Työ on nyt kolmion pinta-ala (aiempi huomautus korjattu).
-- Kanta ja korkeus omassa lyhyessä virkkeessään; selkeä S2-opiskelijalle.
-- Delta only; the rest of the lesson stands as approved earlier. No captures opened (text-only change).
+- Read the diff of lesson, inquiry and exit ticket since the version last passed, not the whole packet again. (base 015eaf3).
+- Changed figures (force-extension graph, energy triangles, fish on spring scale) rendered: the larger triangle is now outlined and labelled 4E_p, which supports the area argument.
+- One inquiry wording fix.
+- No new disclosure of answers; no change to activities, predictions or task levels beyond the above.

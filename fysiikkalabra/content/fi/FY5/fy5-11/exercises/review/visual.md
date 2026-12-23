@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 29c0c36d28f46e9a
+CONTENT-HASH: 52f2a7c9dbf2014d
 
 ## Blocking
 (none)
@@ -8,9 +8,8 @@ CONTENT-HASH: 29c0c36d28f46e9a
 (none)
 
 ## Checked
-- Delta: new common-mistake feedback. Entered every mistake value in preview/fy5-11.html at 390 px: all 18 feedbacks of the set show, no horizontal overflow; opened a crop of one rendered feedback (longest, maths included).
-- Opened task 11-15 (ex-sateet drawing) from the preview at 390 px: rays, arrows, 64° arc and wall labels legible, nothing clipped, no answer given away.
-- Opened fy5-11-open-exercises-1280-2.png: layout around the tasks intact.
+- Delta; captures current for this hash.
+- open-exercises-L2-1280-8…11: the new slit figure in 11-17 and 11-18 — straight front in the slit, bent front behind it, stronger grid, scale bar and labels legible; solution text agrees with the figure.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

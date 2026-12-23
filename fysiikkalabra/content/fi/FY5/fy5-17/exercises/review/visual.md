@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8732bf8d57f677d9
+CONTENT-HASH: a83980ffc618f210
 
 ## Blocking
+(none)
 
 ## Polish
+- [Minor] figure fy5-17/a-scan (L2-1280-9) — the transmit pulse at t = 0 lies on the y-axis and partly merges with it — draw the pulse in the data colour or start the time axis slightly left of zero.
 
 ## Checked
-- Delta: open-exercises-L2-1280-2, -3, -4 (17-12 answer 3,8 kHz with its new justification), L3-1280-5, -6, -7 (17-23, 17-24 new assumption text): no clipping, maths renders, layout intact.
-- Mistake feedback: read from the packet diff (strings of all new hints); no capture shows it.
+- Delta; captures current for this hash.
+- open-exercises-L2-1280-9 (also enlarged): a-scan with the pulse at zero; A, B, C and labels legible.
+- open-exercises-L2-1280-8…13: 17-18 answer 6,9 cm with its new justification; no clipping.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

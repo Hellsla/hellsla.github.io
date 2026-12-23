@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0d401bfd04a8b1f8
+CONTENT-HASH: e29e94d94726440e
 
 ## Blocking
 
 ## Polish
-- inquiry.json:390 — "noin neljä kertaa liian suuri" could be read as an excess of four times — "noin nelinkertainen oikeaan nopeuteen verrattuna" matches lesson.md (wording only).
+- content/fi-easy/FY5/fy5-6/lesson.md:144 — the period fixes the radius of the orbit only around one and the same central body — add "saman keskuskappaleen ympäri".
 
 ## Checked
-- Judged only the diff: the correct option's feedback in Etsi virhe / Find the error (inquiry.json:390).
-- Recomputed from γM = 3.984·10¹⁴ m³/s²: v(r = 6.791·10⁶ m) = 7.66 km/s, v(h = 420 km) = 30.8 km/s, ratio √(6791/420) = 4.02. "About four times" is right; "almost four times" was not.
-- It agrees with lesson.md's common-misconception paragraph (about 31 km/s, four times).
-- The hash was the same at the start and the end.
+- Full review; koe-1 7,671 km/s, data 3,874 km/s, siirto 544 km, tarkistus-2 6,43·10²³ kg recomputed.
+- My own numerical integration of the orbit at 400 km gives T = 5546 s, equal to 2πr/v.
+- Weightlessness explained as free fall, not missing gravity; no Kepler laws beyond the scope.
+- Mistake values follow from the named errors.
+- Script comparison with the Finnish text that just passed: no number, unit or figure label differs.
+- Figures: judged from the Finnish captures (same drawings; this version's own captures are stale) and the label texts here.
+- One correct option in every choice; hash the same at the start and the end.

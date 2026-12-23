@@ -1,9 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e85c84d1301c3df7
+CONTENT-HASH: c4712c6533c4a5d3
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- batch delta review: theory-1280-2, stage-selita-390-1..5, sim-390, listed fig-1..11, fig-16, fig-row-1280; added radian/degree sentences render cleanly at 390 and 1280 px.
+- Delta review. Captures were current (stamp matches the hash); figure captures opened as per-lesson montages at native 390 px; Pohjatiedot (prior) opened and read at 390 px.
+- fig-1..11, 16, stage-ennusta-390-1..2.
+- The new sentence on grey dashed and blue curves renders and matches the option graphs; descriptions agree with the curves.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

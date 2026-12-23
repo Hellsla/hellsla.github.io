@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7c66a47dfb574326
+CONTENT-HASH: 46d1fa70ff526b4f
 
 ## Blocking
 
@@ -7,9 +7,7 @@ CONTENT-HASH: 7c66a47dfb574326
 - None.
 
 ## Checked
-- Delta (simulation legend per situation), fi: sim-390, sim-1280, exp-koe-1…4-390 (parts 1 and 2), viewed as side-by-side composites.
-- Rope (fixed end): arrow legend; wall: blue/green legend matches the crests; slit: "wave enters from the left" matches the picture. No clipping or layout change seen.
-- Free-end rope and obstacle legends are not in the captures; judged from the sim.js selection logic and the lang strings.
+- Delta: fig-4-390 (diffraction picture: wide slit fading edges, narrow slit semicircles, labels clear), theory-1280-1 (layout). The changed description matches the picture.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

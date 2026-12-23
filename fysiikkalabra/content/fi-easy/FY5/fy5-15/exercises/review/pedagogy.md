@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7ed3a78490cf3bfd
+CONTENT-HASH: ea596c40bc02bbd1
 
 ## Blocking
 (none)
 
 ## Polish
-- content/fi-easy/FY5/fy5-15/exercises/exercises.json:359 — the question is no longer last, and the rule says nothing about a factor of at most 3 — write "... Kaiuttimen ja kuuntelijan väli on noin $10\\,\\text{m}$. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi. Muuten valitse sama kymmenpotenssi. Arvioi ensin päässä, mikä on intensiteetin suuruusluokka kuuntelijan kohdalla."
+(none)
 
 ## Checked
-- Delta only (L2-10 text); no captures.
-- New rounding rule agrees with the correct-option feedback and the solution (8·10^-7 gives 10^-6).
-- Distractor values give the same options under the new rule.
-- The rule does not disclose the answer; Finnish is grammatical and short.
+- Read the diff of exercises.json, solutions.md and figure descriptions since the version last passed (base d79e6f0), not the whole set again.
+- Explanations of the logarithm are now in plain steps; the 95 dB check and model limits are clearer.
+- Figure descriptions add the axis start and the colour meaning without giving an answer.

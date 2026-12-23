@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 89b4fae9d79282de
+CONTENT-HASH: 543c6c1251bcd680
 
 ## Blocking
 (none)
@@ -9,8 +9,7 @@ CONTENT-HASH: 89b4fae9d79282de
 
 ## Checked
 - Delta; captures current for this hash.
-- open-exercises-L3-1280-4 and -5 (task 4-20: the changed reasonableness sentence, "vähintään 460 m (453 m ylöspäin pyöristettynä)", renders cleanly; layout intact).
-- contact-7 (levels 2 and 3 layout).
+- open-exercises-L3-1280-1…4: both reworded force-diagram descriptions (4-18, 4-20) read naturally and agree with the figure note on separate horizontal and vertical scales; diagrams and solution layout intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

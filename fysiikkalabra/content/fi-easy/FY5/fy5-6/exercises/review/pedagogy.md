@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9f9fa5941752075f
+CONTENT-HASH: c1006fe049825d83
 
 ## Blocking
 (none)
@@ -8,6 +8,5 @@ CONTENT-HASH: 9f9fa5941752075f
 (none)
 
 ## Checked
-- Only the added `mistakes` hints were judged (11 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
-- Each hint against the task and its wrong value: it points to the error without giving the answer.
-- Each hint against the fi hint: same meaning. No screenshots, as instructed.
+- Delta: 89 % at 400 km is consistent across feedback and solution L1-06; the lesson's 88 % refers to 420 km.
+- Three-decimal intermediate speeds make the small difference followable.

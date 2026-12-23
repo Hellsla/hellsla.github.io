@@ -79,7 +79,7 @@ n = \frac{L - L_0}{3\,\text{dB}}
 
 where $L$ is the A-weighted noise level at the ear (in calculations simply dB), $L_0 = 85\,\text{dB}$ is the upper action value, $t_0 = 8\,\text{h}$ is the corresponding time, and $n$ tells how many steps of $3\,\text{dB}$ the level $L$ is above the action value. For example, at a level of $94\,\text{dB}$ we have $n = 3$, so the time is halved three times: $8\,\text{h} : 8 = 1\,\text{h}$. When $n$ is not a whole number, the power is calculated with a calculator.
 
-<svg data-fig="exposure" viewBox="0 0 600 340" role="img" aria-label="Bar chart to scale: the daily reference time t_v in hours as a function of the noise level L. At a noise level of 85 dB the time is 8 hours, at 88 dB 4 hours, at 91 dB 2 hours, at 94 dB 1 hour, at 97 dB 0.5 hours and at 100 dB 0.25 hours. Every rise of three decibels halves the height of the bar." style="max-width:100%;font-size:24px">
+<svg data-fig="exposure" viewBox="0 0 600 340" role="img" aria-label="Bar chart to scale: the daily reference time t_ref in hours as a function of the noise level L. At a noise level of 85 dB the time is 8 hours, at 88 dB 4 hours, at 91 dB 2 hours, at 94 dB 1 hour, at 97 dB 0.5 hours and at 100 dB 0.25 hours. Every rise of three decibels halves the height of the bar." style="max-width:100%;font-size:24px">
   <line x1="155" y1="300" x2="155" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="214" y1="300" x2="214" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="273" y1="300" x2="273" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -115,7 +115,7 @@ where $L$ is the A-weighted noise level at the ear (in calculations simply dB), 
   <line x1="89" y1="83" x2="96" y2="83" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="64" y="68.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$8$</div></foreignObject>
   <foreignObject x="502" y="285.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$L\ (\text{dB})$</div></foreignObject>
-  <foreignObject x="86" y="-0.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t_\text{v}\ (\text{h})$</div></foreignObject>
+  <foreignObject x="86" y="-0.5" width="99" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t_\text{ref}\ (\text{h})$</div></foreignObject>
   <rect x="141.5" y="83" width="27.5" height="217" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
   <foreignObject x="145" y="50.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$8$</div></foreignObject>
   <rect x="200.5" y="191.5" width="27.5" height="108.5" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
@@ -128,7 +128,7 @@ where $L$ is the A-weighted noise level at the ear (in calculations simply dB), 
   <foreignObject x="369" y="254" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$0.5$</div></foreignObject>
   <rect x="436.5" y="293" width="27.5" height="7" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
   <foreignObject x="421.5" y="260.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$0.25$</div></foreignObject>
-  <foreignObject x="296" y="79.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$+3\,\text{dB} \;\Rightarrow\; t_\text{v} : 2$</div></foreignObject>
+  <foreignObject x="296" y="79.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$+3\,\text{dB} \;\Rightarrow\; t_\text{ref} : 2$</div></foreignObject>
 </svg>
 
 ```pysahdy

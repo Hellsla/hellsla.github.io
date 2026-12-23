@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 33fba74b495ad588
+CONTENT-HASH: 866a1a0b317216b3
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- ”The work is the area of the triangle” is the correct statement and leads directly to $E_\text{p} = \tfrac12 kx^2$.
-- Base and height unchanged; no step lost.
-- Delta only; the rest of the lesson stands as approved earlier. No captures opened (text-only change).
+- Re-review by targeted check: the packet is full mode, but I checked what changed since the last passed report (diff of lesson, inquiry, meta and figure source; changed pictures), not a full re-read.
+- Mass wording, energy triangle and pair figure support the text; Pohjatiedot lines fit.

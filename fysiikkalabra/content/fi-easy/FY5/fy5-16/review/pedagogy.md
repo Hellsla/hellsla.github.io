@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c4ccc1ee6f113759
+CONTENT-HASH: 9ad91d1e98bb60e6
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- content/fi-easy/FY5/fy5-16/lesson.md:66 — "Työmelu laissa" is one paragraph of well over 120 words — split after the raja-arvo sentences.
-- content/fi-easy/FY5/fy5-16/lesson.md:295 — esimerkissä t, kaavassa t_v — kirjoita, että tässä $t_\text{v} = t$.
-- content/fi-easy/FY5/fy5-16/inquiry.json:56,88,227 — "Teoriatiivistelmä" — vaiheen nimi on "Teoria".
-- content/fi-easy/FY5/fy5-16/inquiry.json (johtopaatos) — johtopäätös on suljetussa "Lisää tutkittavaa" -laatikossa — harkitse "core": true (myös Tutki 2).
+(none)
 
 ## Checked
-- Path: hook, recap, two predictions, table and measurement data, theory, staged example (7 stages), error item, transfer, three checks, exit ticket; opening question and slot goals answered; one lesson.
-- Theory figures sit by their paragraphs and read at 390 px; colour is paired with labels or line style.
-- Predictions can be refuted by the tables and theory; wrong options get feedback that repairs the misconception; no answer disclosed before commitment.
-- Numeric tasks and exit ticket have followable solutions; explain criteria are observable.
-- Selkeä suomi: short sentences, vertailuaika explained at first use, key concepts present.
+- Read the diff of lesson, inquiry and exit ticket since the version last passed, not the whole packet again. (base 705e1b3).
+- Figures with new picture bases (concert, control, room, speaker/microphone) and the exposure chart rendered: recognisable and labelled.
+- t_v now matches the formula's symbol; room caption follows the drawn dashed and solid paths.
+- No new disclosure of answers; no change to activities, predictions or task levels beyond the above.
