@@ -38,6 +38,7 @@
     },
     {
       "id": "fy4-16-L1-05",
+      "figure": "fy4-16/ex-pulkka",
       "level": 1,
       "text": "A sled slides down a straight slope at a steady speed. The coefficient of sliding friction between the sled and the snow is $0.15$, and air resistance is ignored. How large is the angle of inclination of the slope?",
       "answer": 8.530766,

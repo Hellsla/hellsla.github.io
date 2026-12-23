@@ -149,6 +149,7 @@
     },
     {
       "id": "fy4-13-L2-04",
+      "figure": "fy4-13/ex-atwood",
       "level": 2,
       "text": "Two bodies hang at the ends of a light, inextensible string over a pulley. The mass of the lighter one is $0.60\\,\\text{kg}$. The bodies are released, and the heavier one descends with an acceleration of $2.0\\,\\text{m/s}^2$. The pulley is light and frictionless, and air resistance is neglected. Draw the free-body diagram of each body. What is the mass of the heavier body?",
       "answer": 0.91,
@@ -255,6 +256,7 @@
     },
     {
       "id": "fy4-13-L2-08",
+      "figure": "fy4-13/ex-kaksi-koetta",
       "level": 2,
       "kind": [
         "concept",
