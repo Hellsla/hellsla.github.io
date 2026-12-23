@@ -1,14 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: afd0cb8181da294f
+CONTENT-HASH: 0aa3485100cebeac
 
 ## Blocking
 
 ## Polish
-- lesson.md:213 — "They act on different bodies but belong to different interactions" — "and belong": both facts rule out an action–reaction pair (carried).
+- lesson.md:14, pics/fy4/fy4-13-tilanne.webp — (carried) the arrow G₂ is still too long: G₁ : G₂ : T is about 64 : 45 : 24, so the diagrams give different accelerations. The order of lengths is right — shorten G₂.
+- inquiry.json:113 (sim howto) — before the start the cart is still held and by the lesson T = m₂g, but the visible diagrams and readings show T < m₂g — say that they describe the motion after release.
+- lesson.md:213 — (carried) "They act on different bodies but belong to different interactions" — "and belong": both facts rule out an action–reaction pair.
+- inquiry.json:428 (check-1, option g) — "the net force is the weight minus the tension" fits only the heavier body; the lighter one's net force is T − G₁, upwards — name both.
 
 ## Checked
-- Scope of this pass: only the change since the previously passed version (commit 66f31e0b0c): in the atwood figure the two diagram labels moved from x = 298 to 305 and their boxes became 292 wide. The rest of the lesson was not re-judged; for it the previous full PASS stands.
-- The lesson.md diff holds those two lines and nothing else.
-- Current figure rendered from the preview page at 390 px and 1280 px (the packet's captures predate the edit): the labels start at x = 305, right of the divider at x ≈ 300.6, and end at x = 574 and 581 of 600. The previous report's divider finding is fixed.
-- Each label stands over its own diagram: lighter body top right, heavier body bottom right; neither covers an arrow or symbol.
-- Physics of the figure unchanged and right: only T up and G down on each body, T1 > G1, G2 > T2, T1 and T2 equally long, a drawn beside the bodies.
+- Mode: full. Lesson, inquiry and exit ticket read in full; every formula and number compared by script with the Finnish version: the same.
+- Recomputed with own equations: example 2.80 m/s², 4.20 N; exp-1 T 2.45, 3.27, 3.68 N; exp-2 3.68 N, net 0.736 N; data 3.27 N; siirto 0.307 kg; check-2 3.36 N; check-3 3.27 m/s², 5.23 N; every mistake value.
+- Simulation run in this language's preview: all 32 combinations of situation and masses give my a, T and net forces; three runs end at 0.60 m with v² = 2as; equal masses stay at rest. Code read.
+- Experiments lock the situation and m₂, vary only m₁, and simState gives the measured keys.
+- Figures viewed as rendered in the preview: only forces on the body, T₁ = T₂, N = G₁, v and a beside the bodies. Other lengths agree with their forces.
+- "Etsi virhe" figure: the one error is G₂ drawn on the cart.
+- Light inextensible string, light frictionless pulley, no friction or air resistance: stated; equal tensions follow from these, not the third law.
+- Each choice has one right option and correct feedback; the exit ticket is right (a falls, T rises towards m₂g).
+- Not opened: the packet's captures (the preview was used instead).
+- Hash the same at the start and the end.

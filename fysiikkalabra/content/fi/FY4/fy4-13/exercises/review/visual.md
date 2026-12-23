@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: cf4579923ec125d6
+CONTENT-HASH: bde6056cbfba8069
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md 7-18, 390 px: after the boxed value the explanation starts "Eli 18,8 kN, …", a fragment. Write "Sama kilonewtoneina on $18{,}8\,\text{kN}$. Kolme merkitsevää numeroa …".
-- [Minor] solutions.md 7-18: the Voimakuvio text also lists the pulley's forces, which the diagram does not draw.
-- [Minor] tasks 7-21, 390 px: the data table's caption wraps to one word per line (shared table style).
+- [Minor] 7-18 Voimakuvio: the text lists the wheel's forces, but the diagram draws only the cabin and counterweight — add the wheel or drop that sentence.
+- [Minor] 7-18 Sijoitus, 390 px: $T$ stands alone on the first line and $\cdot\,9{,}81\,\text{m/s}^2$ on its own line — put $T =$ with the fraction.
+- [Minor] 7-21 task, 390 px: the data table caption wraps to one or two words per line (shared table style).
 
 ## Checked
-- Own 390 px captures, solutions open: tasks 7-15, 7-18, 7-21 (tiles and diagram crops), figures ex-atwood and ex-kaksi-koetta.
-- 7-18 answer 18 800 N consistent in Vastaus box and text; new vaunu diagrams clear, K arrows paired; no .katex-error, no horizontal overflow.
-- The reworded choice feedback was judged from the diff only (short plain sentence).
-- 1280 px not re-captured.
+- Delta, 390 px, details opened, own element captures of the built preview: 7-18 and 7-21 cards, figures vaunut, ex-atwood, ex-kaksi-koetta.
+- The reworded 7-21 solution text and the vaunut figure render; arrow pairs read as equal.
+- No .katex-error, no horizontal scroll. 1280 px and other tasks not re-captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

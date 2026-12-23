@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: e88546954f3e6f57
+CONTENT-HASH: beed9dc7a6f088ff
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim, cart mode, end of run, 390 and 1280 px: the blue $\overline{v}$ under the hanging weight's arrow lands on the floor. At m1 = 1,0 kg, m2 = 0,50 kg it sits just under the floor line on the tan floor; at m1 = 0,30 kg, m2 = 1,0 kg (390 px) it straddles the picture's bottom edge. Fully visible and readable, not clipped, low contrast on tan. Place it beside the arrow, as $\overline{a}$ is.
-- [Minor] sim, m1 = 0,30 kg, m2 = 1,0 kg: in "Voimakuvio: kärry" the common scale makes the box's arrows so short that $\overline{N}$ overlaps the outline (not part of this change).
+- [Minor] sim, cart mode, m1 = 0,30 kg, m2 = 1,0 kg, end of run, 1280 px: the orange $\overline{a}$ label beside the hanging mass touches the right edge of the situation panel — move both fall arrows about 6 units left.
+- [Minor] sim, same masses, 390 and 1280 px: the tips of the fall arrows cross the floor line into the floor (labels stay clear) — shorten them or end the run slightly higher.
+- [Minor] sim, free-body diagrams at extreme masses: $\overline{N}$ (0,30/1,0 kg) and $\overline{G}_2$ (1,5/0,30 kg) sit on the body's outline (diagram code unchanged).
 
 ## Checked
-- Own captures: sim canvas at end of run, both modes, several mass pairs, 390 (2x) and 1280 px; zooms of $\overline{v}$.
-- fy4-13-sim-390, stage-tutki-390-1, exp-exp-1-390-1, exp-exp-2-390-1, intro-1280, contact-1.
-- Changed text (goal, exp-1 instruction) reads well and renders; "yksikköineen" is correct.
-- Lesson figures (contact sheet): no $\overline{v}$ under a hanging weight there; the floor-line issue is the simulation's only.
+- Delta. Fresh screenshot.py --no-build captures; opened fig-6-390 and example-390-1/-2 (atwood and esimerkki at the new heights), esimerkki element at 1280 px.
+- malli-atwood model picture, opened at 390 px: labels clear, nothing clipped.
+- Cart mode, all 16 mass pairs run to the end at 390 and 1280 px in this language: label boxes measured (no label-label overlap); canvases viewed at four pairs. The hanging mass's $\overline{v}$ no longer lands on the floor line; earlier Polish fixed.
+- Two-mass mode and the unchanged figures not re-inspected.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4
