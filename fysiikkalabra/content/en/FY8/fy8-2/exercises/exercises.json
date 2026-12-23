@@ -15,7 +15,10 @@
       "text": "The difference between the energies of two states of a gas atom is $2.86\\,\\text{eV}$. What is the wavelength of the photon that the atom emits when it moves from the upper state to the lower one? Give the answer in nanometres.",
       "answer": 434,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.946e-17, "feedback": "The result is absurdly small. Which unit must the energy have when you use h and c?"}
+      ]
     },
     {
       "id": "fy8-2-L1-03",
@@ -124,7 +127,12 @@
       "text": "A hydrogen atom moves from the state $n = 4$, whose energy is $-0.85\\,\\text{eV}$, to the state $n = 2$, whose energy is $-3.40\\,\\text{eV}$. What is the wavelength of the photon produced? Give the answer in nanometres.",
       "answer": 486,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1459, "feedback": "You used the energy of one state only. The photon comes from a transition between two states."},
+        {"value": 364.7, "feedback": "You used only the energy of the final state. What is the difference between the two energies?"},
+        {"value": 291.8, "feedback": "You added the energies. Check the signs when you take the difference of the two states."}
+      ]
     },
     {
       "id": "fy8-2-L2-02",
@@ -132,7 +140,11 @@
       "text": "A model atom has three energy states: the ground state $0$ and the excited states $1.85\\,\\text{eV}$ and $4.00\\,\\text{eV}$. A hot gas of such atoms emits three different lines. What is the wavelength of the longest of the lines? Give the answer in nanometres.",
       "answer": 670,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 310, "feedback": "This is the line with the shortest wavelength. How are photon energy and wavelength related?"},
+        {"value": 576.7, "feedback": "This is not the longest one. Go through all three transitions and compare their energies."}
+      ]
     },
     {
       "id": "fy8-2-L2-03",
@@ -347,7 +359,11 @@
       "text": "The visible spectral lines of hydrogen are formed when an atom moves from a higher level to the level $n = 2$, whose energy is $-3.40\\,\\text{eV}$. The higher the starting level, the shorter the wavelength of the line, but the lines never go beyond a certain limit. The energy of levels very high up is almost zero.\n\nWhat is the shortest possible wavelength of this series? Give the answer in nanometres.",
       "answer": 365,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 91.18, "feedback": "This series ends on the level $n = 2$, not on the ground state."},
+        {"value": 656.1, "feedback": "This is the longest wavelength of the series. Which transition gives the largest energy?"}
+      ]
     },
     {
       "id": "fy8-2-L3-02",

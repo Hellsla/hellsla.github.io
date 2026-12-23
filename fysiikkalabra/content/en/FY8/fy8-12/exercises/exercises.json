@@ -7,7 +7,10 @@
       "text": "Cobalt-60 emits gamma radiation, for whose mean energy $1.25\\,\\text{MeV}$ the half-value thickness of lead is $10.4\\,\\text{mm}$. What percentage of the gamma radiation passes through a lead plate with a thickness of $25.0\\,\\text{mm}$? Assume a narrow beam.",
       "answer": 18.9,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 81.1, "feedback": "This is the part that is stopped. Which one was asked?"}
+      ]
     },
     {
       "id": "fy8-12-L1-02",
@@ -23,7 +26,10 @@
       "text": "Plates are added between a gamma source and a GM tube. When the plates have a total thickness of $18\\,\\text{mm}$, the net pulse count, that is the pulse count remaining after the background radiation, has decreased to an eighth of what it was without plates. What is the half-value thickness of the material of the plates for this gamma radiation? Give the answer in millimetres.",
       "answer": 6.0,
       "unit": "mm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.25, "feedback": "Reaching one eighth does not take eight halvings. How many does it take?"}
+      ]
     },
     {
       "id": "fy8-12-L1-04",
@@ -31,7 +37,10 @@
       "text": "The spent fuel of a nuclear power plant is first stored in a water pool. The half-value thickness of water for a certain gamma radiation is $8.1\\,\\text{cm}$. What percentage of this gamma radiation passes through a $30\\,\\text{cm}$ layer of water? Assume a narrow beam.",
       "answer": 7.7,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 92.33, "feedback": "This is the part stopped in the water. Which one was asked?"}
+      ]
     },
     {
       "id": "fy8-12-L1-05",
@@ -78,7 +87,11 @@
       "text": "A student measures the radiation of a gamma source with a GM counter for $45\\,\\text{s}$ and gets $1215$ pulses. The background radiation has been measured earlier, and it causes $90$ pulses per minute in the counter. How many pulses per minute does the radiation of the source cause? Give the answer in the unit $\\text{min}^{-1}$.",
       "answer": 1530,
       "unit": "min⁻¹",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1620, "feedback": "The reading includes the background. What should you do with it?"},
+        {"value": 1125, "feedback": "The measurement lasted less than a minute, but the background is given per minute. How many counts does the meter record in one minute?"}
+      ]
     },
     {
       "id": "fy8-12-L1-08",
@@ -148,7 +161,10 @@
       "text": "A GM counter counts $1260$ pulses in $3.00$ minutes near a radiation source. When the source is taken away, the counter counts $72$ pulses of background radiation in the same time. How many pulses per second does the radiation of the source cause? Give the answer in the unit $\\tfrac{1}{\\text{s}}$.",
       "answer": 6.6,
       "unit": "1/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7, "feedback": "The counts include the background. Take it away before you answer."}
+      ]
     },
     {
       "id": "fy8-12-L2-02",
@@ -157,7 +173,12 @@
       "text": "The gamma radiation of a caesium-137 source passes first through a $10\\,\\text{mm}$ lead plate and then through a $20\\,\\text{cm}$ concrete wall. The half-value thickness of lead is $5.5\\,\\text{mm}$ and that of concrete $3.9\\,\\text{cm}$. What percentage of the gamma radiation passes through both? Assume a narrow beam.",
       "answer": 0.81,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 28.36, "feedback": "You allowed for only one barrier. The radiation goes through another one too."},
+        {"value": 2.859, "feedback": "You allowed for only one barrier. The radiation passes through another one first."},
+        {"value": 31.22, "feedback": "The second barrier only weakens what got through the first one. How do the shares combine?"}
+      ]
     },
     {
       "id": "fy8-12-L2-03",

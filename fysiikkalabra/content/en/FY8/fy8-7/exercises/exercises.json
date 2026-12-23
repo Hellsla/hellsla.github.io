@@ -172,7 +172,11 @@
       "text": "A neodymium laser is pumped with a laser diode whose light has the wavelength $808\\,\\text{nm}$, and the laser emits light with the wavelength $1064\\,\\text{nm}$. Each pump photon produces at most one laser photon. At most what percentage of the energy of a pump photon can end up as the energy of a laser photon?",
       "answer": 75.9,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 131.7, "feedback": "Can the laser photon carry more energy than the pump photon that made it? Check how energy depends on wavelength."},
+        {"value": 24.06, "feedback": "This is the part that is lost. Which share does the question ask for?"}
+      ]
     },
     {
       "id": "fy8-7-L2-02",
@@ -181,7 +185,10 @@
       "text": "The wavelength of a red laser pointer is $650\\,\\text{nm}$ and that of a violet one $405\\,\\text{nm}$. The power of both is $5.0\\,\\text{mW}$. How many times more photons per second does the red laser pointer emit than the violet one?",
       "answer": 1.6,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.6231, "feedback": "Compare the energies of single photons: which laser needs more photons for the same power?"}
+      ]
     },
     {
       "id": "fy8-7-L2-03",
@@ -190,7 +197,10 @@
       "text": "Enrichment task.\n\nA quantum dot with a diameter of $6.0\\,\\text{nm}$ emits light with the wavelength $620\\,\\text{nm}$. The photon energy of a smaller quantum dot made of the same material is $0.35\\,\\text{eV}$ greater. Calculate the wavelength of the light of the smaller dot in nanometres ($h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$).",
       "answer": 528,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 751.5, "feedback": "The photons of the smaller dot have more energy. Check whether you added or subtracted."}
+      ]
     },
     {
       "id": "fy8-7-L2-04",
@@ -337,7 +347,10 @@
       "text": "The rod of a ruby laser has $1.0 \\cdot 10^{19}$ chromium ions, and the laser transition ends in the ground state. The wavelength of the green light of the pump lamp is $550\\,\\text{nm}$, and each absorbed pump photon lifts one ion to the upper laser level.\n\nEstimate how much energy of the pump light the ions must absorb at least for a population inversion to appear. Assume that the ions do not have time to decay during the pumping. Give the answer in joules ($h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$).",
       "answer": 1.8,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.612, "feedback": "A population inversion does not need every ion excited. What share is enough?"}
+      ]
     },
     {
       "id": "fy8-7-L3-02",
@@ -345,7 +358,11 @@
       "text": "In a green laser pointer, the light of an infrared laser diode ($808\\,\\text{nm}$, power $1.0\\,\\text{W}$) pumps a crystal that emits laser light with the wavelength $1064\\,\\text{nm}$.\n\nA second crystal always combines two $1064\\,\\text{nm}$ photons into one $532\\,\\text{nm}$ photon.\n\nAt most how many green photons per second can the laser pointer emit, when each pump photon produces at most one $1064\\,\\text{nm}$ photon ($h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$)?",
       "answer": 2.03e+18,
       "unit": "photons",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.068e18, "feedback": "The second crystal combines two photons into one. How many green photons does that give?"},
+        {"value": 2.678e18, "feedback": "The power $1.0\\,\\text{W}$ is the power of the pump light, not of the laser light. Follow the number of photons step by step."}
+      ]
     },
     {
       "id": "fy8-7-L3-03",
@@ -365,7 +382,10 @@
       "text": "A fibre laser is pumped with laser diodes whose light has the wavelength $976\\,\\text{nm}$ and whose total power is $20.0\\,\\text{W}$. The laser emits light with the wavelength $1070\\,\\text{nm}$ and its output power is $15.0\\,\\text{W}$.\n\nAssume that all the pump light is absorbed in the medium and that the part of the pump energy that does not leave as laser light turns into internal energy.\n\nThe quantum efficiency $\\eta_\\text{q}$ is defined as the ratio of the number of laser photons to the number of pump photons in the same time ($h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$).\n\na) Calculate the numbers of pump photons and laser photons per second.\n\nb) Calculate the quantum efficiency as a percentage.\n\nc) Calculate the thermal power turning into heat in the medium per second and the part of it that is produced because the energy of a laser photon is smaller than that of a pump photon.\n\nd) Using the calculated numbers, justify why the energy efficiency of the laser is smaller than the quantum efficiency.\n\nEnter the result of part b) in the answer box.",
       "answer": 82.2,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 75, "feedback": "This is the ratio of the powers. Quantum efficiency compares numbers of photons."}
+      ]
     },
     {
       "id": "fy8-7-L3-05",

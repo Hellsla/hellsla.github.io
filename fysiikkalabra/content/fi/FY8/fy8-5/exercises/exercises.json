@@ -41,7 +41,10 @@
       "text": "Vetyatomin elektroni on kuorella $n = 5$. Kuinka suuri on sen energia elektronivoltteina?",
       "answer": -0.544,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": -2.72, "feedback": "Tarkista, miten energia riippuu kuoren numerosta $n$."}
+      ]
     },
     {
       "id": "fy8-5-L1-06",
@@ -182,7 +185,10 @@
       "text": "Vetyatomin elektroni on kuorella $n = 2$. Mikä on suurin aallonpituus, jolla fotoni voi vielä irrottaa elektronin atomista? Anna vastaus nanometreinä.",
       "answer": 365,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 91.18, "feedback": "Tarkista, millä kuorella elektroni on. Perustilan ionisaatioenergia ei kelpaa tähän."}
+      ]
     },
     {
       "id": "fy8-5-L2-05",

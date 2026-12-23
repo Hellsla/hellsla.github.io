@@ -15,7 +15,11 @@
       "text": "The energy levels of the hydrogen atom are $E_n = -\\tfrac{13.6\\,\\text{eV}}{n^2}$. The electron of a hydrogen atom moves from level $n = 4$ to the ground state $n = 1$. What is the energy of the photon produced, in electron volts?",
       "answer": 12.8,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 10.2, "feedback": "Check how the energy depends on the level number $n$: look at the denominator of the formula."},
+        {"value": 14.45, "feedback": "You added the level energies. The photon energy is the difference of the levels: check the signs."}
+      ]
     },
     {
       "id": "fy8-3-L1-03",
@@ -31,7 +35,12 @@
       "text": "The energy levels of the hydrogen atom are $E_n = -\\tfrac{13.6\\,\\text{eV}}{n^2}$. A hydrogen atom is in the excited state $n = 3$. How much energy is needed to free the electron from the atom from this state? Give the answer in electron volts.",
       "answer": 1.51,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 13.6, "feedback": "This is the ionisation energy from the ground state. Which level is the electron on now?"},
+        {"value": 12.09, "feedback": "You calculated the drop to the ground state. What energy does the electron reach when it leaves the atom?"},
+        {"value": 4.533, "feedback": "Check how the level energy depends on the number $n$."}
+      ]
     },
     {
       "id": "fy8-3-L1-05",
@@ -39,7 +48,10 @@
       "text": "The energy of a photon produced in a transition of a hydrogen atom is $1.89\\,\\text{eV}$. What is the frequency of the photon? Give the answer in terahertz ($1\\,\\text{THz} = 10^{12}\\,\\text{Hz}$; $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$).",
       "answer": 457,
       "unit": "THz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.852e21, "feedback": "The unit of the Planck constant contains the joule. Which unit must the energy have before you divide?"}
+      ]
     },
     {
       "id": "fy8-3-L1-06",
@@ -78,7 +90,10 @@
       "text": "The transitions of the hydrogen atom that end in the ground state $n = 1$ form the Lyman series. The energy levels of the hydrogen atom are $E_n = -\\tfrac{13.6\\,\\text{eV}}{n^2}$. Calculate the longest wavelength of the series in nanometres ($h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$).",
       "answer": 122,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 91.18, "feedback": "This is the shortest wavelength of the series. The smallest energy gap gives the longest wavelength: which transition is it?"}
+      ]
     },
     {
       "id": "fy8-3-L1-08",
@@ -100,7 +115,10 @@
       "text": "The energy levels of the hydrogen atom are $E_n = -\\tfrac{13.6\\,\\text{eV}}{n^2}$. The electron of a hydrogen atom moves from level $n = 5$ to level $n = 2$. Calculate the wavelength of the light produced in nanometres ($h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$).",
       "answer": 434,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 303.9, "feedback": "Check how the level energy depends on the number $n$."}
+      ]
     },
     {
       "id": "fy8-3-L2-02",
@@ -118,7 +136,11 @@
       "figure": "fy8-3/levels-task",
       "answer": 620,
       "unit": "nm",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 248, "feedback": "Check in the diagram which level the electron ends on. Then find the difference between the energies of the starting and final levels."},
+        {"value": 1240, "feedback": "Check in the diagram where the transition starts and where it ends."}
+      ]
     },
     {
       "id": "fy8-3-L2-04",
@@ -126,7 +148,11 @@
       "text": "An ultraviolet photon with a wavelength of $80.0\\,\\text{nm}$ hits a hydrogen atom in the ground state. The photon ionises the atom; the ionisation energy of hydrogen from the ground state is $13.6\\,\\text{eV}$. What is the kinetic energy of the freed electron in electron volts ($h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$)?",
       "answer": 1.9,
       "unit": "eV",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 15.5, "feedback": "This is the photon energy. How much of it is used to ionise the atom before the electron gets kinetic energy?"},
+        {"value": 29.1, "feedback": "Ionisation uses up energy. Does it add to or reduce the electron’s kinetic energy?"}
+      ]
     },
     {
       "id": "fy8-3-L2-05",
@@ -331,7 +357,11 @@
       "text": "The helium ion $\\text{He}^+$ has only one electron, like the hydrogen atom, but the nucleus has two protons. The energy levels of the ion are $E_n = -\\tfrac{54.4\\,\\text{eV}}{n^2}$.\n\nA line is observed in the spectrum of a star that is produced in the transition of the ion from level $n = 4$ to level $n = 3$.\n\nCalculate the wavelength of the line in nanometres ($h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$).",
       "answer": 469,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1876, "feedback": "You used the hydrogen levels. What are the levels of the helium ion?"},
+        {"value": 273.5, "feedback": "Check how the level energy depends on the number $n$."}
+      ]
     },
     {
       "id": "fy8-3-L3-03",
@@ -339,7 +369,10 @@
       "text": "The energy levels of the hydrogen atom are $E_n = -\\tfrac{13.6\\,\\text{eV}}{n^2}$. In hot hydrogen gas one atom returns from level $n = 2$ to the ground state and emits a photon. The photon hits another hydrogen atom that is in the excited state $n = 2$. Is the energy of the photon enough to ionise this atom? If it is, what is the kinetic energy of the freed electron in electron volts?",
       "answer": 6.8,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 10.2, "feedback": "This is the photon energy. The other atom’s electron is bound: what does freeing it cost?"}
+      ]
     },
     {
       "id": "fy8-3-L3-04",

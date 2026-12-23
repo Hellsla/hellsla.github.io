@@ -139,7 +139,11 @@
       "text": "The typical wavelength of the cosmic background radiation is now $1.06\\,\\text{mm}$. After the release of the radiation, the expansion of the universe has stretched all its wavelengths by a factor of about $1100$.\n\nWhat was the energy of a typical photon when the radiation was released?\n\nUse the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$ and $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$. Give the answer in electronvolts.",
       "answer": 1.287,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.00117, "feedback": "This is the photon energy today. What was the wavelength when the radiation was released?"},
+        {"value": 1.064e-6, "feedback": "When the wavelength was shorter, was the photon energy larger or smaller?"}
+      ]
     },
     {
       "id": "fy8-16-L2-04",
@@ -301,7 +305,10 @@
       "text": "When nuclei began to form a few minutes after the Big Bang, there were about seven times as many protons as neutrons. Almost all the neutrons bound into helium-4 nuclei, which have two protons and two neutrons, and the rest of the protons remained hydrogen nuclei.\n\nAssume that the masses of the proton and the neutron are equal. What fraction of the total mass of the nuclei was helium? Give the answer as a percentage.",
       "answer": 25,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12.5, "feedback": "A helium nucleus contains more than neutrons. What makes up its mass?"}
+      ]
     },
     {
       "id": "fy8-16-L3-02",
@@ -387,7 +394,10 @@
       ],
       "answer": 10.9,
       "unit": "K",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 8.175, "feedback": "The stretch factor is not the same as the redshift. What would $z = 0$ mean?"}
+      ]
     },
     {
       "id": "fy8-16-L3-06",

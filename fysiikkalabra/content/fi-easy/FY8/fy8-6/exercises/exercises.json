@@ -6,7 +6,10 @@
       "text": "Oranssin LEDin kynnysjännite on $1{,}95\\,\\text{V}$. Alkeisvaraus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Kuinka suuren energian elektroni saa jännitelähteeltä, kun se kulkee tämän jännitteen yli? Anna vastaus jouleina.",
       "answer": 3.12e-19,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.95, "feedback": "Tämä on energia elektronivoltteina. Missä yksikössä vastaus pitää antaa?"}
+      ]
     },
     {
       "id": "fy8-6-L1-02",
@@ -30,7 +33,10 @@
       "text": "Galliumarsenidin energia-aukko on $1{,}42\\,\\text{eV}$. Siitä tehty LED säteilee fotoneja, joiden energia on likimain energia-aukon suuruinen. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Mikä on LEDin valon aallonpituus? Anna vastaus nanometreinä.",
       "answer": 873,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.399e-16, "feedback": "Tulos on aivan liian pieni. Missä yksikössä energian pitää olla?"}
+      ]
     },
     {
       "id": "fy8-6-L1-05",
@@ -39,7 +45,10 @@
       "text": "Opiskelija sovitti LEDien kynnysjännitteisiin taajuuden funktiona suoran. Suoran kulmakerroin on $k = 4{,}10 \\cdot 10^{-15}\\,\\text{V}\\,\\text{s}$. Alkeisvaraus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Minkä arvon opiskelija sai Planckin vakiolle? Anna vastaus yksikössä $\\text{J}\\,\\text{s}$.",
       "answer": 6.57e-34,
       "unit": "J s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 25590, "feedback": "Kerrotaanko vai jaetaanko alkeisvarauksella? Tarkista yksiköistä."}
+      ]
     },
     {
       "id": "fy8-6-L1-06",
@@ -121,7 +130,10 @@
       "text": "Valkoisessa LEDissä on sininen LED, jonka fotonien aallonpituus on $450\\,\\text{nm}$. Sitä peittää loisteaine. Loisteaine absorboi sinisen fotonin ja säteilee fluoresenssina keltaisen fotonin, jonka aallonpituus on $560\\,\\text{nm}$.\n\nKäytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\nKuinka paljon energiaa loisteaineeseen jää sisäenergiaksi yhtä fotonia kohti? Anna vastaus elektronivoltteina.",
       "answer": 0.541,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 11.27, "feedback": "Laskit aallonpituuksien erosta energian. Vertaa kahden fotonin energioita."}
+      ]
     },
     {
       "id": "fy8-6-L2-05",
@@ -402,7 +414,10 @@
       "text": "Ultravioletti-LEDiä, jonka aallonpituus on $365\\,\\text{nm}$, käytetään fluoresoivien merkintöjen tarkistamiseen. LEDin läpi kulkee virta $20\\,\\text{mA}$, ja se säteilee ultraviolettisäteilyä teholla $15\\,\\text{mW}$.\n\nKäytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$.\n\nKuinka monta prosenttia LEDin läpi kulkevista elektroneista synnyttää fotonin, joka pääsee ulos LEDistä?",
       "answer": 22.1,
       "unit": "%",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 75, "feedback": "Vertasit tehoa virtaan. Laske fotonien ja elektronien määrä sekunnissa."}
+      ]
     },
     {
       "id": "fy8-6-L3-04",

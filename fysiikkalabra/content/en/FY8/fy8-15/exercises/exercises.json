@@ -184,7 +184,10 @@
       "text": "The lambda baryon $\\Lambda^0$ decays by the reaction $\\Lambda^0 \\to p + \\pi^-$. How much energy is released in the decay? The masses are $m_\\Lambda = 1115.683\\,\\tfrac{\\text{MeV}}{c^2}$, $m_p = 938.272\\,\\tfrac{\\text{MeV}}{c^2}$ and $m_\\pi = 139.570\\,\\tfrac{\\text{MeV}}{c^2}$ (Particle Data Group 2024). Answer in megaelectronvolts.",
       "answer": 37.84,
       "unit": "MeV",
-      "tolerance": 0.005
+      "tolerance": 0.005,
+      "mistakes": [
+        {"value": 177.4, "feedback": "Check how many particles the decay produces. Every mass counts."}
+      ]
     },
     {
       "id": "fy8-15-L2-03",
@@ -192,7 +195,10 @@
       "text": "A gamma photon can turn into an electron and a positron close to an atomic nucleus if its energy is at least the sum of the rest energies of the electron and the positron, $2 \\cdot 0.511\\,\\text{MeV}$. What is the greatest possible wavelength of such a photon? Answer in picometres.\n\nConstants: $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{MeV} = 10^{6}\\,\\text{eV}$, $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$ and $1\\,\\text{pm} = 10^{-12}\\,\\text{m}$.",
       "answer": 1.21,
       "unit": "pm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.427, "feedback": "The photon has to create two particles. What is the smallest energy it needs?"}
+      ]
     },
     {
       "id": "fy8-15-L2-04",
@@ -363,7 +369,10 @@
       "text": "In science fiction, spaceships run on antimatter. How much energy would be released when $1.0\\,\\text{g}$ of antimatter annihilates with $1.0\\,\\text{g}$ of ordinary matter and all the mass turns into the energy of radiation ($c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$)?",
       "answer": 1.8,
       "unit": "10¹⁴ J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.8988, "feedback": "Both the antimatter and the matter disappear in the annihilation. How much mass turns into energy in total?"}
+      ]
     },
     {
       "id": "fy8-15-L3-03",
@@ -413,7 +422,11 @@
             "2.615"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 1.593, "feedback": "This is the total kinetic energy. How many particles share it?"},
+        {"value": 1.308, "feedback": "Part of the photon energy goes into creating the particles. How much?"}
+      ]
     },
     {
       "id": "fy8-15-L3-05",

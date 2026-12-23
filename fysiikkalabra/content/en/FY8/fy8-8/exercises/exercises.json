@@ -136,7 +136,11 @@
       "text": "Two excited states of the nickel-60 nucleus are $2505.8\\,\\text{keV}$ and $1332.5\\,\\text{keV}$ above the ground state. The nucleus moves from the upper level to the lower one and emits a gamma photon. Calculate the wavelength of the photon in picometres ($h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{keV} = 1000\\,\\text{eV}$, $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$).",
       "answer": 1.06,
       "unit": "pm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.4949, "feedback": "The photon energy is not the energy of the upper level. Which level does the nucleus go to?"},
+        {"value": 0.9306, "feedback": "The photon energy comes from the difference of two levels, not from one level."}
+      ]
     },
     {
       "id": "fy8-8-L2-02",
