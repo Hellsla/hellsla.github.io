@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: caaa97e3630ee7bd
+CONTENT-HASH: bb1c3c7915fabd0a
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the geostationary reading task's prompt and the phone task's key (27.62 to 27 km/h); the rest not re-judged.
 ## Blocking
 None.
 ## Polish
-- s9 b: the units_precision criterion bundles magnitude, direction and sig figs in 1 p; accept partial wording (magnitude alone) so a student knows what earns it.
-- Merging sig-fig precision into the calculation criterion (s7 a/b, s9 a) is fine, but state in the criterion that the unrounded value is credited if the answer is rounded to two figures.
+- Carried over: s9 b units_precision criterion bundles magnitude, direction and significant figures in 1 p; say that the magnitude alone earns it.
+- Carried over: where sig-fig precision was merged into the calculation criterion (s7 a/b, s9 a), say that an answer rounded to two figures is credited.
+- Geostationary Järkevyys: 'Siksi lautasantenni voidaan suunnata kerran' now follows the radius sentence; the reason is that the satellite stays in place. Move it directly after the 'pysyy samassa kohdassa' sentence.
 ## Checked
-- Changed points sum to task totals; weights follow demand (a/b with 3-5 criteria 3-5 p, reasoning parts not over-weighted).
-- Criteria observable and non-duplicating; the new reasonableness (s8 d) and units_precision (s9 b) criteria are distinct from the neighbouring ones. No new mandatory tasks.
+The new question is answered in the solution's reasonableness paragraph and links the reading to a physical explanation; it gives away no more than the title does. Phone task: key 27 with tolerance 0.03 accepts 27 and 27.6 and no longer accepts 28, which the solution says makes the phone slide.
+Round 2: the geostationary reasonableness text now adds the orbit above the equator in the Earth's rotation direction, which closes the round 1 Polish point.
+Round 3: 'Näistä syistä se pysyy' and 'Juuri tämä kiertoaika antaa säteen' applied; the causes (period, orbit plane, direction) are now all covered.

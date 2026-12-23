@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 85939797edc1167d
+CONTENT-HASH: 84c7a87ccd0c7e1c
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of s5 a (sign asked for, answer line) and the point total in teacher.md; the rest not re-judged.
 ## Blocking
 None.
 ## Polish
 None.
 ## Checked
-Part points 3+3+4+5=15. Recomputed I=5,4 N s, v=12,56 m/s, Ek=33,9 J, h=8,04 m, Ep=27,4 J, W=-6,5 J, F=1,0 N, 19 %, mg=4,2 N: all match.
-New reasonableness criterion (6,5 m < 8,0 m, W negative, 1,0 N small vs 4,2 N) agrees with the solution's reasonableness check.
+s5 a: p = 0.520 · 0.622 = 0.32344 kg·m/s, p' = 0.3030 kg·m/s, change -6.32 %: agrees with the key -6.32, the criterion, hint 3 and the new answer line; the sign is now asked for in the task.
+teacher.md: the part points sum to 15, 15, 20, 15, 15, 15, 15, 15 = 125 and the criteria sum to the same in every task, so "seven of 15 points, 125 in total" is right.
+The text says the same as the other two languages.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 38c3c6b32491f083
+CONTENT-HASH: f1b4dd7f6f2f6e1e
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] figure `setup`: the flask is clamped in the text and equipment list but drawn unheld; add the clamp when the figure is next edited (teacher decides).
+- [Minor] hero webp, x about 745, y about 368: a 1-2 px step in the dark outline at the laptop base seam; visible only enlarged.
 
 ## Checked (delta, 2026-12-23)
-- Contact sheets 1-2; full size page-390-3 (equipment), 390-9 (flask sentence), 390-10 (help link now its own line, sentence whole: earlier blocking finding resolved), 390-11, 390-13 (ruiskusarja wording), 390-14.
+- Drafts: before/after sheet, fig-1-390, fig-4-390, top-390, hero webp enlarged (seam, stand, plug). Stand, clamp and lower rim match the style and read at 390 px; "vesihaude" clear of the flask; aria-label describes the clamp.

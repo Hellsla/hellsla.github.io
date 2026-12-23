@@ -423,7 +423,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Käsite",
-      "prompt": "Eristetyssä astiassa $0\\,{}^\\circ\\text{C}$:n jää sulaa $0\\,{}^\\circ\\text{C}$:n vedeksi. Mikä väite on oikein?",
+      "prompt": "Astiassa on jäätä, jonka lämpötila on $0\\,{}^\\circ\\text{C}$. Jäähän tuodaan lämpöä, ja jää sulaa $0\\,{}^\\circ\\text{C}$:n vedeksi. Mikä väite on oikein?",
       "choices": [
         {
           "text": "Hiukkasten keskimääräinen liike-energia kasvaa, koska energiaa tulee lisää.",
