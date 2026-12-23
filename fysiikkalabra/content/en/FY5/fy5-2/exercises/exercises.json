@@ -2,6 +2,7 @@
   "level1": [
     {
       "id": "fy5-2-L1-01",
+      "figure": "fy5-2/ex-sorkkarauta",
       "level": 1,
       "text": "A crowbar is used as a lever to pull a nail. The pivot of the bar is $0.050\\,\\text{m}$ from the nail horizontally, and a hand presses the bar vertically down with a force of $80\\,\\text{N}$ at a horizontal distance of $0.60\\,\\text{m}$ from the pivot. The bar is light, so its weight can be ignored. With what force does the bar pull the nail up when the bar is at rest?",
       "answer": 960,
@@ -91,6 +92,7 @@
   "level2": [
     {
       "id": "fy5-2-L2-01",
+      "figure": "fy5-2/ex-lankku",
       "level": 2,
       "core": true,
       "text": "A uniform plank of length $4.00\\,\\text{m}$ and mass $25.0\\,\\text{kg}$ rests horizontally on two supports. The supports are $0.50\\,\\text{m}$ and $3.00\\,\\text{m}$ from the left end of the plank. How large is the support force of the left support?",
@@ -216,6 +218,7 @@
     },
     {
       "id": "fy5-2-L2-08",
+      "figure": "fy5-2/ex-purkki",
       "level": 2,
       "text": "A uniform plank of length $3.0\\,\\text{m}$ and weight $160\\,\\text{N}$ rests horizontally on two supports. Support A is at the left end of the plank and support B is $2.0\\,\\text{m}$ from the left end. At the right end of the plank there is a paint can whose weight is $40\\,\\text{N}$. The supports push the plank vertically upwards. A student calculates the support forces $N_\\text{A}$ and $N_\\text{B}$, taking an anticlockwise moment as positive.\n\nLine 1: support A is chosen as the reference point, so the unknown $N_\\text{A}$ does not appear in the moment condition.\n\nLine 2: the lever arms about A are $r_\\text{B} = 2.0\\,\\text{m}$, for the weight of the plank $r_G = 1.5\\,\\text{m}$ and for the weight of the can $r_\\text{p} = 1.0\\,\\text{m}$.\n\nLine 3: from the moment condition $N_\\text{B} r_\\text{B} = G r_G + G_\\text{p} r_\\text{p}$ we get $N_\\text{B} \\cdot 2.0\\,\\text{m} = 280\\,\\text{Nm}$, that is, $N_\\text{B} = 140\\,\\text{N}$.\n\nLine 4: from the sum of the forces $N_\\text{A} = G + G_\\text{p} - N_\\text{B}$, that is, $N_\\text{A} = 60\\,\\text{N}$.\n\nCheck the calculation line by line. Choose the wrong line, or the last option if the calculation has no error.",
       "kind": [

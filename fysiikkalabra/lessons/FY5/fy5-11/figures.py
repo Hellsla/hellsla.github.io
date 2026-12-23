@@ -390,9 +390,36 @@ def tank_gap():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "rintamat": fronts, "koysi": rope, "diffraktio": diffraction, "heijastuslaki": law, "huygens": huygens, "rako-ruudukko": tank_gap}
+def ex_kaksi_sadetta():
+    """Exercise L2-07: the incident and the reflected ray at a straight wall, 64 degrees between them. No normal (it would
+    show the error the student must find)."""
+    f = Fig("fy511-ex-sateet", 350, "Aaltoallas ylhäältä katsottuna. Suora seinä on vaakasuorassa alhaalla. Tuleva säde kulkee vinosti "
+            "ylhäältä vasemmalta seinän kohtaan, ja heijastunut säde lähtee siitä vinosti ylös oikealle. Säteiden välinen kulma on "
+            "64 astetta.")
+    O = (300, 270); R = 240
+    s, c = math.sin(math.radians(32)), math.cos(math.radians(32))
+    f.rect(12, 30, 576, O[1] - 30, ICE, extra='fill-opacity="0.18"')
+    f.rect(12, O[1], 576, 22, ALUMINIUM)
+    for x in range(20, 588, 18): f.line(x, O[1] + 20, x + 14, O[1] + 4, METAL_EDGE, 1.5)
+    f.line(12, O[1], 588, O[1], INK, 3)
+    A = (O[0] - R * s, O[1] - R * c); B = (O[0] + R * s, O[1] - R * c)
+    f.line(A[0], A[1], O[0], O[1], INK, 3); f.line(O[0], O[1], B[0], B[1], INK, 3)
+    mid = lambda p, q, t: (p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t)
+    for p, q in ((A, O), (O, B)):
+        m = mid(p, q, 0.45); e = mid(p, q, 0.55)
+        f.arrow(m[0], m[1], e[0], e[1], INK, 3, 17)
+    arc(f, *O, 86, 90 - 32, 90 + 32, GOOD, 3)
+    f.tex(O[0], O[1] - 112, r"64^\circ", "middle", GOOD)
+    f.tex(A[0], A[1] - 22, r"\text{tuleva säde}", "middle")
+    f.tex(B[0], B[1] - 22, r"\text{heijastunut säde}", "middle")
+    f.tex(580, 318, r"\text{seinä}", "end")
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "rintamat": fronts, "koysi": rope, "diffraktio": diffraction, "heijastuslaki": law, "huygens": huygens, "rako-ruudukko": tank_gap, "ex-sateet": ex_kaksi_sadetta}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "ex-sateet": "safe: the two rays of task fy5-11-L2-07 with the 64 degree angle; no normal",
     "rintamat": "safe: plane and circular wavefronts with rays perpendicular to them, λ marked",
     "koysi": "reveals: a fixed end inverts the pulse, a free end does not",
     "diffraktio": "reveals: a gap about λ wide spreads the wave into the whole region behind it",
