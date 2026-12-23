@@ -371,7 +371,7 @@ $$
 ## fy3-15-L2-10
 **Given:** electric power $P_\text{s} = 200\,\text{MW}$, efficiency $\eta = 0.400$, heating value $H = 25\,\tfrac{\text{MJ}}{\text{kg}}$, time $t = 1\,\text{day}$
 **Find:** the order of magnitude of the mass $m$ of coal burned in a day
-**Principle:** Efficiency links the electric power to the fuel power, $\eta = P_\text{s}/P_\text{o}$. The energy released by the fuel is $E = Hm$, and it equals fuel power times time, $E = P_\text{o}t$. An order of magnitude is enough, so the result is rounded to the nearest power of ten.
+**Principle:** Efficiency links the electric power to the fuel power, $\eta = P_\text{s}/P_\text{o}$. The energy released by the fuel is $E = Hm$, and it equals fuel power times time, $E = P_\text{o}t$. An order of magnitude is enough. If the factor in front of the power of ten is greater than $3$, choose the next larger power of ten.
 **Model answer:** Fuel power:
 
 $P_\text{o} = \dfrac{P_\text{s}}{\eta}$

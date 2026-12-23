@@ -329,7 +329,7 @@ $$
 ## fy3-15-L2-10
 **Annettu:** sähköteho $P_\text{s} = 200\,\text{MW}$, hyötysuhde $\eta = 0{,}400$, lämpöarvo $H = 25\,\tfrac{\text{MJ}}{\text{kg}}$, aika $t = 1\,\text{vrk}$
 **Kysytty:** vuorokaudessa poltetun hiilen massan $m$ suuruusluokka
-**Periaate:** Hyötysuhde yhdistää sähkötehon polttoainetehoon, $\eta = P_\text{s}/P_\text{o}$. Polttoaineesta vapautuva energia on $E = Hm$ ja se on polttoaineteho kertaa aika, $E = P_\text{o}t$. Suuruusluokka riittää, joten tulos pyöristetään lähimpään kymmenpotenssiin.
+**Periaate:** Hyötysuhde yhdistää sähkötehon polttoainetehoon, $\eta = P_\text{s}/P_\text{o}$. Polttoaineesta vapautuva energia on $E = Hm$ ja se on polttoaineteho kertaa aika, $E = P_\text{o}t$. Suuruusluokka riittää. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.
 **Mallivastaus:** Polttoaineteho:
 
 $P_\text{o} = \dfrac{P_\text{s}}{\eta}$

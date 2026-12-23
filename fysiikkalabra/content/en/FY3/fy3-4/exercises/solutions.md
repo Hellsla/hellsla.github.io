@@ -236,7 +236,7 @@ Calculate the pressure:
 
 $$\begin{aligned} \Delta p &= 1000\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 1000\,\text{m} \\ &= 9.81 \cdot 10^{6}\,\text{Pa} \end{aligned}$$
 
-The number $9.81 \cdot 10^{6}$ is closer to $10^{7}$ than to $10^{6}$, so the order of magnitude is $10^{7}\,\text{Pa}$. The answer $10^{5}\,\text{Pa}$ is the order of magnitude of atmospheric pressure and does not take the depth into account.
+The factor $9.81$ is greater than $3$, so the order of magnitude is $10^{7}\,\text{Pa}$. The answer $10^{5}\,\text{Pa}$ is the order of magnitude of atmospheric pressure and does not take the depth into account.
 
 The answer $10^{6}\,\text{Pa}$ corresponds to the depth $100\,\text{m}$ and the answer $10^{8}\,\text{Pa}$ to the depth $10\,\text{km}$. Estimate: in water the pressure grows by about $10\,\text{kPa}$ per metre, so $1000\,\text{m}$ gives $10^{7}\,\text{Pa}$.
 
