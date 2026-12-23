@@ -10,11 +10,11 @@
 // simState: m1, m2 (t), r (m), F1, F2 (µN), a1, a2 (nm/s²), Fr2 (µN·m²), npts, uF (µN per bar), uA (nm/s² per bar).
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
-  const GAMMA = 6.674e-11, RHO = 3000, PPM = 40, BAR = 50, LMAX = 130, FMAX = 110;
+  const GAMMA = 6.674e-11, RHO = 3000, PPM = 40, BAR = 50, LMAX = 130, FMAX = 175;
   const RED = [201, 42, 42], ORANGE = [232, 89, 12], INKC = [31, 41, 51], MUTEDC = [107, 116, 128], RULEC = [227, 220, 203];
-  const WIDE = { H: 400, x1: 95, yS1: 16, yS2: 38, yF1: 40, yF2: 66, cy: 122, yA1: 178, yA2: 200, yR: 222, gTop: 236,
+  const WIDE = { H: 400, x1: 105, yS1: 16, yS2: 38, yF1: 40, yF2: 66, cy: 122, yA1: 178, yA2: 200, yR: 222, gTop: 236,
                  gx0: 70, gy0: 368, gy1: 274, gx1: 470 };
-  const NARROW = { H: 720, x1: 95, yS1: 24, yS2: 60, yF1: 104, yF2: 146, cy: 214, yA1: 298, yA2: 338, yR: 378, gTop: 406,
+  const NARROW = { H: 720, x1: 105, yS1: 24, yS2: 60, yF1: 104, yF2: 146, cy: 214, yA1: 298, yA2: 338, yR: 378, gTop: 406,
                    gx0: 96, gy0: 652, gy1: 460, gx1: 470 };
   let L = WIDE, narrow = false, laid = false, labels = [], pts = new Map(), massKey = '';
   let slM1, slM2, slR, lM1, lM2, lR, readout;
@@ -114,8 +114,8 @@ new p5((p) => {
     // a very small force still gets a short arrow, so its direction shows
     const LF1 = M.F1 * kF, LF2 = M.F2 * kF, D1 = Math.max(LF1, 3 * U), D2 = Math.max(LF2, 3 * U);
     window.simState.LF = LF1;
-    lab('$m_1$', Math.min(x1 - R1, x2 - D2) - 6 * U, cy + fh * 0.35, 'r', fh, [255, 255, 255]);
-    lab('$m_2$', Math.max(x2 + R2, x1 + D1) + 6 * U, cy + fh * 0.35, 'l', fh, [255, 255, 255]);
+    lab('$m_1$', x1 - R1 * 0.75, cy + R1 + fh * 0.5, 'r', fh, [255, 255, 255]);
+    lab('$m_2$', x2 + R2 * 0.75, cy + R2 + fh * 0.5, 'l', fh, [255, 255, 255]);
     arrow(x1, cy - 7 * U, x1 + D1, cy - 7 * U, RED, 3.2 * U, 12 * U);
     arrow(x2, cy + 7 * U, x2 - D2, cy + 7 * U, RED, 3.2 * U, 12 * U);
     // the magnitudes of the forces (no overline) above the rocks: side by side when there is room, else F2 a row higher
@@ -163,7 +163,7 @@ new p5((p) => {
     p.stroke(200, 206, 214); p.strokeWeight(1.2); p.drawingContext.setLineDash([3, 4]); p.line(x, yFrom, x, yTo); p.drawingContext.setLineDash([]);
   }
   function arrow(xa, ya, xb, yb, col, w, H, open) {                       // forces solid with a filled head, accelerations thin and open
-    const dx = xb - xa, len = Math.abs(dx), s = Math.sign(dx) || 1, h = Math.min(H, len * 0.8);
+    const dx = xb - xa, len = Math.abs(dx), s = Math.sign(dx) || 1, h = Math.min(H, open ? len * 0.8 : len);
     const DK = [14, 20, 32, 200];                                         // a dark rim keeps the arrow clear over the stars
     if (open) {
       for (const [c2, w2] of [[DK, w + 2.6], [col, w]]) { p.stroke(...c2); p.strokeWeight(w2); p.line(xa, ya, xb, yb); p.line(xb, yb, xb - s * h, yb - h * 0.55); p.line(xb, yb, xb - s * h, yb + h * 0.55); }
@@ -171,7 +171,7 @@ new p5((p) => {
     }
     p.strokeCap(p.SQUARE); p.stroke(...DK); p.strokeWeight(w + 2.6); p.line(xa, ya, xb - s * h * 0.8, yb);
     p.stroke(...col); p.strokeWeight(w); p.line(xa, ya, xb - s * h * 0.8, yb); p.strokeCap(p.ROUND);
-    p.stroke(...DK); p.strokeWeight(1.3); p.strokeJoin(p.MITER); p.fill(...col); const hw = Math.max(h * 0.45, H * 0.38);   // the head stays wide enough to see when the force is small
+    p.stroke(...DK); p.strokeWeight(1.3); p.strokeJoin(p.ROUND); p.fill(...col); const hw = Math.min(Math.max(h * 0.45, H * 0.38), h * 0.65);   // the head stays wide enough to see when the force is small
     p.triangle(xb, yb, xb - s * h, yb - hw, xb - s * h, yb + hw);
     p.strokeJoin(p.ROUND); p.noStroke();
   }
