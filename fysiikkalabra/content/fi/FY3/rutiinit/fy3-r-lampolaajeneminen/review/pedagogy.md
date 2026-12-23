@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 85eb12c35e3d2f72
+CONTENT-HASH: b00d81a0dc43143b
 
 ## Blocking
 None.
 
 ## Polish
-- `miinus`-palaute on pikasääntö; opettavampi: $\Delta T=t_\text{loppu}-t_\text{alku}$.
-- `alfa`: vastaus kuten 0,0000060 on puhelimella työläs kirjoittaa.
+- `miinus`-palaute kertoo säännön, mutta ei sitä, mitä todennäköisesti tehtiin; alkuun voisi lisätä "Vähensit pakkasasteiden luvun kesän lämpötilasta."
+- Tuloksen muunnosta metreistä millimetreiksi ei näytetä ratkaisussa.
+- Jäljellä on yksi variantti, suoraan laskettava pidentymä; toinen tuntematon (esim. lämpötilan muutos) toisi vaihtelua myöhemmin.
 
 ## Checked
-- Kierros 2 (delta): kierroksen 1 raportti ja korjausten diff; ylikirjoittaa kierroksen 1 raportin.
-- Delta: `pidentyma`, Annettu ja kysytty järjestetty uudelleen; kysytty ja annetut oikein kolmella kielellä.
-- Hash alussa ja lopussa 85eb12c35e3d2f72.
+- Delta: `git diff HEAD` (`alfa` kuvineen ja virheineen poistettu, `miinus` muotoiltu uudelleen fi, fi-easy, en); ylikirjoittaa edellisen raportin.
+- 360 px fi: tilanne, kysymys viimeisenä, palaute yrityksen jälkeen, ratkaisu yhtälöstä $\Delta l=\alpha l_0\Delta T$; ei leikkautumia.
+- Yksi taito, palvelee lukua fy3-8; poisto ei jätä viittausta kuvaan.
+- Hash b00d81a0dc43143b.

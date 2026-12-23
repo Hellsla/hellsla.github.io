@@ -2,20 +2,6 @@
  "v": 1,
  "nimi": "Linear expansion",
  "variantit": {
-  "alfa": {
-   "tilanne": "The graph shows a measurement on a metal beam whose length at $20\\,{}^\\circ\\text{C}$ is $l_0={{l}}\\,\\text{m}$.",
-   "kysymys": "What is the coefficient of linear expansion of the metal? Give the answer in $1/\\text{K}$.",
-   "ratkaisu": [
-    "**Given and asked.** $l_0={{l}}\\,\\text{m}$. From the graph $\\Delta l=3.0\\,\\text{mm}$ as the temperature rises from $20\\,{}^\\circ\\text{C}$ to $70\\,{}^\\circ\\text{C}$. Asked: $\\alpha$.",
-    "**Principle.** The change in length is proportional to the original length and the temperature change.",
-    "**Equation.** $\\Delta l=\\alpha l_0\\Delta T$, so $\\alpha=\\dfrac{\\Delta l}{l_0\\Delta T}$",
-    "**Conversions.** $\\Delta T=50.0\\,\\text{K}$ and $\\Delta l=3.0\\,\\text{mm}=0.0030\\,\\text{m}$",
-    "**Substitution.** $\\alpha=\\dfrac{0.0030\\,\\text{m}}{{{l}}\\,\\text{m}\\cdot 50.0\\,\\text{K}}$",
-    "**Answer.** $\\alpha\\approx {{a}}\\,\\tfrac{1}{\\text{K}}$ (two significant figures, because $\\Delta l$ is read with two).",
-    "**Check.** For metals the coefficient is about $10^{-5}\\,\\tfrac{1}{\\text{K}}$."
-   ],
-   "kuva_alt": "Graph of the change in length of a metal beam, in millimetres, against temperature. A straight line from (20 degrees, 0 millimetres) to (70 degrees, 3.0 millimetres)."
-  },
   "pidentyma": {
    "tilanne": {
     "teras": "A steel rail has the length $l_0={{l}}\\,\\text{m}$ at the winter temperature $-{{tk}}\\,{}^\\circ\\text{C}$. Its coefficient of linear expansion is $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. In summer the temperature is ${{ts}}\\,{}^\\circ\\text{C}$.",
@@ -35,9 +21,7 @@
   }
  },
  "virheet": {
-  "loppulampotila": "You used $70\\,\\text{K}$ as the temperature change. The measurement starts at $20\\,{}^\\circ\\text{C}$, so the change is final minus initial.",
-  "millimetrit": "The change in length is in millimetres. Change it to metres before dividing.",
-  "miinus": "The winter temperature is below zero, so the change is the sum of the two magnitudes, not their difference.",
+  "miinus": "The winter temperature is below zero. The change is the final temperature minus the initial one, so the number of degrees below zero is added.",
   "vain-kesa": "The change is counted from the winter temperature, not from zero."
  }
 }

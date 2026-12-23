@@ -2,20 +2,6 @@
  "v": 1,
  "nimi": "Pituuden lämpölaajeneminen",
  "variantit": {
-  "alfa": {
-   "tilanne": "Kuvassa on mittaus metallipalkista, jonka pituus lämpötilassa $20\\,{}^\\circ\\text{C}$ on $l_0={{l}}\\,\\text{m}$.",
-   "kysymys": "Mikä on metallin pituuden lämpötilakerroin? Anna vastaus yksikössä $1/\\text{K}$.",
-   "ratkaisu": [
-    "**Annettu ja kysytty.** $l_0={{l}}\\,\\text{m}$. Kuvasta $\\Delta l=3{,}0\\,\\text{mm}$, kun lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $70\\,{}^\\circ\\text{C}$:seen. Kysytty: $\\alpha$.",
-    "**Periaate.** Pituuden muutos on suoraan verrannollinen alkupituuteen ja lämpötilan muutokseen.",
-    "**Kaava.** $\\Delta l=\\alpha l_0\\Delta T$, josta $\\alpha=\\dfrac{\\Delta l}{l_0\\Delta T}$",
-    "**Muunnokset.** $\\Delta T=50{,}0\\,\\text{K}$ ja $\\Delta l=3{,}0\\,\\text{mm}=0{,}0030\\,\\text{m}$",
-    "**Sijoitus.** $\\alpha=\\dfrac{0{,}0030\\,\\text{m}}{{{l}}\\,\\text{m}\\cdot 50{,}0\\,\\text{K}}$",
-    "**Vastaus.** $\\alpha\\approx {{a}}\\,\\tfrac{1}{\\text{K}}$ (kaksi merkitsevää numeroa, koska $\\Delta l$ on luettu kahdella).",
-    "**Järkevyys.** Metallien kertoimet ovat noin $10^{-5}\\,\\tfrac{1}{\\text{K}}$."
-   ],
-   "kuva_alt": "Kuvaaja: metallipalkin pituuden muutos millimetreinä lämpötilan funktiona. Suora kulkee pisteestä (20 astetta, 0 millimetriä) pisteeseen (70 astetta, 3,0 millimetriä)."
-  },
   "pidentyma": {
    "tilanne": {
     "teras": "Teräskiskon pituus on $l_0={{l}}\\,\\text{m}$ talven lämpötilassa $-{{tk}}\\,{}^\\circ\\text{C}$. Pituuden lämpötilakerroin on $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. Kesällä lämpötila on ${{ts}}\\,{}^\\circ\\text{C}$.",
@@ -35,9 +21,7 @@
   }
  },
  "virheet": {
-  "loppulampotila": "Käytit lämpötilan muutoksena $70\\,\\text{K}$. Mittaus alkaa $20\\,{}^\\circ\\text{C}$:sta, joten muutos on loppu- ja alkulämpötilan erotus.",
-  "millimetrit": "Pituuden muutos on millimetreinä. Muuta se metreiksi ennen jakamista.",
-  "miinus": "Talven lämpötila on pakkasella, joten lämpötilan muutos on lämpötilojen itseisarvojen summa, ei erotus.",
+  "miinus": "Talven lämpötila on pakkasella. Muutos on loppu- ja alkulämpötilan erotus, joten pakkasasteiden lukuarvo lisätään.",
   "vain-kesa": "Muutos lasketaan talven lämpötilasta, ei nollasta asteesta."
  }
 }

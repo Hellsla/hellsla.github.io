@@ -9,67 +9,6 @@
  "siemen": 10306,
  "varianttia": [
   {
-   "id": "alfa",
-   "tyyppi": "numero",
-   "paino": 1,
-   "kuva": "pics/fy3/rutiini-pituudenmuutos.png",
-   "muuttujat": {
-    "dl": {
-     "yksikko": "mm",
-     "sn": 2,
-     "alue": [
-      "3.0",
-      "3.0"
-     ]
-    },
-    "dt": {
-     "yksikko": "K",
-     "sn": 3,
-     "alue": [
-      "50.0",
-      "50.0"
-     ]
-    },
-    "dv": {
-     "yksikko": "K",
-     "sn": 3,
-     "alue": [
-      "70.0",
-      "70.0"
-     ]
-    },
-    "l": {
-     "yksikko": "m",
-     "sn": 3,
-     "alue": [
-      "2.00",
-      "10.0"
-     ]
-    }
-   },
-   "kontekstit": [
-    {
-     "id": "palkki"
-    }
-   ],
-   "vastaus": {
-    "kaava": "dl/(l*dt)",
-    "yksikko": "K^-1",
-    "sn": 2,
-    "tarkistus": "tavallinen"
-   },
-   "virheet": [
-    {
-     "id": "loppulampotila",
-     "kaava": "dl/(1000*l*dv)"
-    },
-    {
-     "id": "millimetrit",
-     "kaava": "dl/(l*dt)"
-    }
-   ]
-  },
-  {
    "id": "pidentyma",
    "tyyppi": "numero",
    "paino": 1,
@@ -151,46 +90,6 @@
   }
  ],
  "testit": [
-  {
-   "variantti": "alfa",
-   "syote": {
-    "dl": "3.0",
-    "dt": "50.0",
-    "dv": "70.0",
-    "l": "5.00"
-   },
-   "vastaus": "0.000012"
-  },
-  {
-   "variantti": "alfa",
-   "syote": {
-    "dl": "3.0",
-    "dt": "50.0",
-    "dv": "70.0",
-    "l": "2.00"
-   },
-   "vastaus": "0.000030"
-  },
-  {
-   "variantti": "alfa",
-   "syote": {
-    "dl": "3.0",
-    "dt": "50.0",
-    "dv": "70.0",
-    "l": "10.0"
-   },
-   "vastaus": "0.0000060"
-  },
-  {
-   "variantti": "alfa",
-   "syote": {
-    "dl": "3.0",
-    "dt": "50.0",
-    "dv": "70.0",
-    "l": "3.20"
-   },
-   "vastaus": "0.000019"
-  },
   {
    "variantti": "pidentyma",
    "syote": {

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 85eb12c35e3d2f72
+CONTENT-HASH: b00d81a0dc43143b
 
 ## Blocking
 None.
 
 ## Polish
-- Sivun `flJudge` ei lue vastausta "0,000012 1/K", vaikka kysymys pyytää yksikköä 1/K (pyytää luvun, ei laske yritystä). Pelkkä luku toimii. Jaettu korjaus, ei pohjan vika.
-- fi-easy: Periaate "Kun lämpötila nousee, pituus kasvaa" jättää pois alkupituuden.
+- fi-easy: Periaate "Kun lämpötila nousee, pituus kasvaa" jättää pois alkupituuden. (Ennallaan.)
 
 ## Checked
-- Kierros 2 (delta kierroksesta 1). `rutiini-hash` alussa ja lopussa sama; tuore paketti on sama kuin annettu.
-- Taulukon rivit eivät muuttuneet. Kaikki 8 testiä ja 600 riviä (1200 virhearvoa, kahteen numeroon pyöristettyinä) täsmäävät omiin kaavoihini.
-- Uusi Annettu-rivi luettelee lämpötilan muutoksen, α:n ja l₀:n oikein kolmella kielellä.
-- Kuvat (fi ja en): 20 → 70 °C, 3,0 mm.
+- Kierros 4 (delta). `rutiini-hash` alussa ja lopussa sama.
+- Variantti `alfa` on poistettu pohjasta, testeistä, kolmesta kielitiedostosta ja palautteista; jäljelle ei jäänyt viittauksia siihen eikä kuvaan. Aiempi 1/K-syöttöhuomio poistuu samalla.
+- `pidentyma`: tuoreen paketin 300 riviä ovat samat kuin ennen. 4 testiä, 300 riviä ja 600 virhearvoa täsmäävät omiin kaavoihini (virhearvot kahteen numeroon pyöristettyinä).
+- Uusi palaute `miinus` on oikein kolmella kielellä: ΔT = loppu − alku, joten pakkasasteiden lukuarvo lisätään. Se kuvaa virhearvon αl₀(t_kesä − |t_talvi|) syyn ja vastaa ratkaisun Muunnokset-vaihetta.
+- α: teräs 12, alumiini 23 ja kupari 17 · 10⁻⁶ 1/K. Pidentymä 0,62–79 mm on järkevä.

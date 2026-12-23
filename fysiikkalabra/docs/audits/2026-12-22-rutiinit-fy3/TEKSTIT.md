@@ -434,63 +434,6 @@ Jääpalojen massa on $m=0{,}442\,\text{kg}$. Niiden lämpötila on $-24\,{}^\ci
 
 ## 5. Pituuden lämpölaajeneminen (`fy3-r-lampolaajeneminen`)
 
-### Variantti `alfa`, vastaus 0,0000099 K^-1
-
-![kuva](../../../assets/pics/fy3/rutiini-pituudenmuutos.png)
-
-Virhearvot: `loppulampotila` 0,0000071; `millimetrit` 0,0099
-
-**suomi** · Pituuden lämpölaajeneminen
-
-Kuvassa on mittaus metallipalkista, jonka pituus lämpötilassa $20\,{}^\circ\text{C}$ on $l_0=6{,}06\,\text{m}$. Mikä on metallin pituuden lämpötilakerroin? Anna vastaus yksikössä $1/\text{K}$.
-
-1. **Annettu ja kysytty.** $l_0=6{,}06\,\text{m}$. Kuvasta $\Delta l=3{,}0\,\text{mm}$, kun lämpötila nousee $20\,{}^\circ\text{C}$:sta $70\,{}^\circ\text{C}$:seen. Kysytty: $\alpha$.
-2. **Periaate.** Pituuden muutos on suoraan verrannollinen alkupituuteen ja lämpötilan muutokseen.
-3. **Kaava.** $\Delta l=\alpha l_0\Delta T$, josta $\alpha=\dfrac{\Delta l}{l_0\Delta T}$
-4. **Muunnokset.** $\Delta T=50{,}0\,\text{K}$ ja $\Delta l=3{,}0\,\text{mm}=0{,}0030\,\text{m}$
-5. **Sijoitus.** $\alpha=\dfrac{0{,}0030\,\text{m}}{6{,}06\,\text{m}\cdot 50{,}0\,\text{K}}$
-6. **Vastaus.** $\alpha\approx 0{,}0000099\,\tfrac{1}{\text{K}}$ (kaksi merkitsevää numeroa, koska $\Delta l$ on luettu kahdella).
-7. **Järkevyys.** Metallien kertoimet ovat noin $10^{-5}\,\tfrac{1}{\text{K}}$.
-
-Kuvan vaihtoehtoinen teksti: Kuvaaja: metallipalkin pituuden muutos millimetreinä lämpötilan funktiona. Suora kulkee pisteestä (20 astetta, 0 millimetriä) pisteeseen (70 astetta, 3,0 millimetriä).
-
-- palaute `loppulampotila`: Käytit lämpötilan muutoksena $70\,\text{K}$. Mittaus alkaa $20\,{}^\circ\text{C}$:sta, joten muutos on loppu- ja alkulämpötilan erotus.
-- palaute `millimetrit`: Pituuden muutos on millimetreinä. Muuta se metreiksi ennen jakamista.
-
-**englanti** · Linear expansion
-
-The graph shows a measurement on a metal beam whose length at $20\,{}^\circ\text{C}$ is $l_0=6.06\,\text{m}$. What is the coefficient of linear expansion of the metal? Give the answer in $1/\text{K}$.
-
-1. **Given and asked.** $l_0=6.06\,\text{m}$. From the graph $\Delta l=3.0\,\text{mm}$ as the temperature rises from $20\,{}^\circ\text{C}$ to $70\,{}^\circ\text{C}$. Asked: $\alpha$.
-2. **Principle.** The change in length is proportional to the original length and the temperature change.
-3. **Equation.** $\Delta l=\alpha l_0\Delta T$, so $\alpha=\dfrac{\Delta l}{l_0\Delta T}$
-4. **Conversions.** $\Delta T=50.0\,\text{K}$ and $\Delta l=3.0\,\text{mm}=0.0030\,\text{m}$
-5. **Substitution.** $\alpha=\dfrac{0.0030\,\text{m}}{6.06\,\text{m}\cdot 50.0\,\text{K}}$
-6. **Answer.** $\alpha\approx 0.0000099\,\tfrac{1}{\text{K}}$ (two significant figures, because $\Delta l$ is read with two).
-7. **Check.** For metals the coefficient is about $10^{-5}\,\tfrac{1}{\text{K}}$.
-
-Kuvan vaihtoehtoinen teksti: Graph of the change in length of a metal beam, in millimetres, against temperature. A straight line from (20 degrees, 0 millimetres) to (70 degrees, 3.0 millimetres).
-
-- palaute `loppulampotila`: You used $70\,\text{K}$ as the temperature change. The measurement starts at $20\,{}^\circ\text{C}$, so the change is final minus initial.
-- palaute `millimetrit`: The change in length is in millimetres. Change it to metres before dividing.
-
-**selkosuomi** · Pituuden lämpölaajeneminen
-
-Kuvassa on mittaus metallipalkista. Palkin pituus on $l_0=6{,}06\,\text{m}$, kun lämpötila on $20\,{}^\circ\text{C}$. Mikä on metallin pituuden lämpötilakerroin? Anna vastaus yksikössä $1/\text{K}$.
-
-1. **Annettu ja kysytty.** $l_0=6{,}06\,\text{m}$. Kuvasta: $\Delta l=3{,}0\,\text{mm}$, kun lämpötila nousee $20\,{}^\circ\text{C}$:sta $70\,{}^\circ\text{C}$:seen. Kysytään $\alpha$.
-2. **Periaate.** Pituuden muutos riippuu alkupituudesta ja lämpötilan muutoksesta.
-3. **Kaava.** $\Delta l=\alpha l_0\Delta T$. Ratkaise: $\alpha=\dfrac{\Delta l}{l_0\Delta T}$
-4. **Muunnokset.** $\Delta T=50{,}0\,\text{K}$ ja $\Delta l=3{,}0\,\text{mm}=0{,}0030\,\text{m}$
-5. **Sijoitus.** $\alpha=\dfrac{0{,}0030\,\text{m}}{6{,}06\,\text{m}\cdot 50{,}0\,\text{K}}$
-6. **Vastaus.** $\alpha\approx 0{,}0000099\,\tfrac{1}{\text{K}}$ (kaksi merkitsevää numeroa, koska $\Delta l$ on luettu kahdella).
-7. **Tarkistus.** Metallien kerroin on noin $10^{-5}\,\tfrac{1}{\text{K}}$.
-
-Kuvan vaihtoehtoinen teksti: Kuvaaja: metallipalkin pituuden muutos ja lämpötila. Suora alkaa: 20 astetta, 0 millimetriä. Suora loppuu: 70 astetta, 3,0 millimetriä.
-
-- palaute `loppulampotila`: Käytit muutoksena $70\,\text{K}$. Mittaus alkaa $20\,{}^\circ\text{C}$:sta. Muutos on loppu miinus alku.
-- palaute `millimetrit`: Pituuden muutos on millimetreinä. Muuta se ensin metreiksi.
-
 ### Variantti `pidentyma`, vastaus 5,7 mm
 
 Virhearvot: `miinus` 3,3; `vain-kesa` 4,5
@@ -510,7 +453,7 @@ Alumiiniprofiilin pituus on $l_0=6{,}76\,\text{m}$ talven lämpötilassa $-7{,}8
 6. **Vastaus.** $\Delta l\approx 5{,}7\,\text{mm}$ (kaksi merkitsevää numeroa).
 7. **Järkevyys.** Pidentymä on millimetrien tai senttimetrien suuruinen, mikä selittää rakenteiden liikuntasaumat.
 
-- palaute `miinus`: Talven lämpötila on pakkasella, joten lämpötilan muutos on lämpötilojen itseisarvojen summa, ei erotus.
+- palaute `miinus`: Talven lämpötila on pakkasella. Muutos on loppu- ja alkulämpötilan erotus, joten pakkasasteiden lukuarvo lisätään.
 - palaute `vain-kesa`: Muutos lasketaan talven lämpötilasta, ei nollasta asteesta.
 
 **englanti** · Linear expansion
@@ -528,7 +471,7 @@ An aluminium profile has the length $l_0=6.76\,\text{m}$ at the winter temperatu
 6. **Answer.** $\Delta l\approx 5.7\,\text{mm}$ (two significant figures).
 7. **Check.** The change is millimetres or centimetres, which is why structures have expansion joints.
 
-- palaute `miinus`: The winter temperature is below zero, so the change is the sum of the two magnitudes, not their difference.
+- palaute `miinus`: The winter temperature is below zero. The change is the final temperature minus the initial one, so the number of degrees below zero is added.
 - palaute `vain-kesa`: The change is counted from the winter temperature, not from zero.
 
 **selkosuomi** · Pituuden lämpölaajeneminen
@@ -546,7 +489,7 @@ Alumiiniprofiilin pituus on talvella $l_0=6{,}76\,\text{m}$. Lämpötila on sill
 6. **Vastaus.** $\Delta l\approx 5{,}7\,\text{mm}$ (kaksi merkitsevää numeroa).
 7. **Tarkistus.** Siksi rakenteissa on liikuntasaumoja.
 
-- palaute `miinus`: Talvella on pakkasta. Laske lämpötilojen lukuarvot yhteen.
+- palaute `miinus`: Talvella on pakkasta. Muutos on loppulämpötila miinus alkulämpötila. Siksi pakkasasteiden luku lisätään.
 - palaute `vain-kesa`: Laske muutos talven lämpötilasta.
 
 ## 6. Kaasun tila muuttuu (`fy3-r-kaasun-tila`)

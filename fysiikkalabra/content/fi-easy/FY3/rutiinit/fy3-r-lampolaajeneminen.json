@@ -2,20 +2,6 @@
  "v": 1,
  "nimi": "Pituuden lämpölaajeneminen",
  "variantit": {
-  "alfa": {
-   "tilanne": "Kuvassa on mittaus metallipalkista. Palkin pituus on $l_0={{l}}\\,\\text{m}$, kun lämpötila on $20\\,{}^\\circ\\text{C}$.",
-   "kysymys": "Mikä on metallin pituuden lämpötilakerroin? Anna vastaus yksikössä $1/\\text{K}$.",
-   "ratkaisu": [
-    "**Annettu ja kysytty.** $l_0={{l}}\\,\\text{m}$. Kuvasta: $\\Delta l=3{,}0\\,\\text{mm}$, kun lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $70\\,{}^\\circ\\text{C}$:seen. Kysytään $\\alpha$.",
-    "**Periaate.** Pituuden muutos riippuu alkupituudesta ja lämpötilan muutoksesta.",
-    "**Kaava.** $\\Delta l=\\alpha l_0\\Delta T$. Ratkaise: $\\alpha=\\dfrac{\\Delta l}{l_0\\Delta T}$",
-    "**Muunnokset.** $\\Delta T=50{,}0\\,\\text{K}$ ja $\\Delta l=3{,}0\\,\\text{mm}=0{,}0030\\,\\text{m}$",
-    "**Sijoitus.** $\\alpha=\\dfrac{0{,}0030\\,\\text{m}}{{{l}}\\,\\text{m}\\cdot 50{,}0\\,\\text{K}}$",
-    "**Vastaus.** $\\alpha\\approx {{a}}\\,\\tfrac{1}{\\text{K}}$ (kaksi merkitsevää numeroa, koska $\\Delta l$ on luettu kahdella).",
-    "**Tarkistus.** Metallien kerroin on noin $10^{-5}\\,\\tfrac{1}{\\text{K}}$."
-   ],
-   "kuva_alt": "Kuvaaja: metallipalkin pituuden muutos ja lämpötila. Suora alkaa: 20 astetta, 0 millimetriä. Suora loppuu: 70 astetta, 3,0 millimetriä."
-  },
   "pidentyma": {
    "tilanne": {
     "teras": "Teräskiskon pituus on talvella $l_0={{l}}\\,\\text{m}$. Lämpötila on silloin $-{{tk}}\\,{}^\\circ\\text{C}$. Pituuden lämpötilakerroin on $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. Kesällä lämpötila on ${{ts}}\\,{}^\\circ\\text{C}$.",
@@ -35,9 +21,7 @@
   }
  },
  "virheet": {
-  "loppulampotila": "Käytit muutoksena $70\\,\\text{K}$. Mittaus alkaa $20\\,{}^\\circ\\text{C}$:sta. Muutos on loppu miinus alku.",
-  "millimetrit": "Pituuden muutos on millimetreinä. Muuta se ensin metreiksi.",
-  "miinus": "Talvella on pakkasta. Laske lämpötilojen lukuarvot yhteen.",
+  "miinus": "Talvella on pakkasta. Muutos on loppulämpötila miinus alkulämpötila. Siksi pakkasasteiden luku lisätään.",
   "vain-kesa": "Laske muutos talven lämpötilasta."
  }
 }
