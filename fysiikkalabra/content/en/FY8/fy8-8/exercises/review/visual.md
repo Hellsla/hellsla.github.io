@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 775100da1c016eff
+CONTENT-HASH: c98b4f967c139f41
 
 ## Blocking
 
 ## Polish
-- [Minor] L2-05 solution (open-exercises-L2-1280-6) — the aligned chain sits inside parentheses (carried from earlier report, not in this diff) — write the sum outside the parentheses.
+- [Minor] Task 8-11 solution, Answer — starts in lower case ("about 293 000, that is, …") — write "About".
+- [Minor] Task 8-16 solution — "atomic number" and "charge number" alternate for Z after the terminology change ("When a positron leaves, the atomic number decreases by one") — acceptable for the nucleus; say "the nucleus's atomic number" to make the two roles clear.
 
 ## Checked
-- Delta: L1-02 mistake hint for 222 replaced by a question (How many nucleons leave the parent nucleus with the alpha particle?); the old 220 hint removed; answers.py comment only. The hint shows only after a wrong answer, so no capture contains it: judged from the diff; the text is fluent, one sentence, no number or unit to typeset.
-- Opened en fy8-8-open-exercises-1280-1.png (level 1, tasks 8-1 and 8-2, full solution): layout intact, formulas and the nuclide notation render cleanly, nothing clipped.
-- Earlier-PR changes (new L1-04 beta plus, added mistakes, wording fixes) were passed in my previous report; the layout checks at 360 to 1280 px are green in the packet.
+- Changed cards at 360 and 1280 px: 8-9 (mistake value entered, solution open), 8-11 and 8-15 solutions open (reworded Find and graph-range sentences).
+- 8-16: a wrong option answered (feedback with "charge number" wording, maths renders) and the solution open.
+- Nuclide notation and decay equations intact; no clipping; scrollWidth equals viewport.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

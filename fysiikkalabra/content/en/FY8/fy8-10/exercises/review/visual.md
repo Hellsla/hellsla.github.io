@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d2c7eb4cdba6f082
+CONTENT-HASH: 87da14503c95dafd
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] solutions.md, 10-14 (L2-05) Substitution — for science: uranium-238 shows $\Delta m = 1.934202\,\text{u}$, but the new table mass $238.050787\,\text{u}$ gives $1.934203\,\text{u}$ ($E_\text{B}$ and $\tfrac{E_\text{B}}{A}$ unchanged) — correct the last digit.
-- [Minor] 10-23 Reasonableness (unchanged text) — a boxed formula sits between "(" and ")." and breaks the sentence — keep the short product inline.
+- [Minor] Task 10-14 solution, "The others in the same way" — seven nuclides with three values each as one running line is hard to follow at 360 px — a small table (nuclide, Δm, E_B, E_B/A).
 
 ## Checked
-- Own captures of the built en page, tasks 10-14 (L2-05) and 10-23 (L3-04) with answer and solution open, at 390 and 1280 px (scratchpad vis-ex10/cols-en-*).
-- Changed values (238.050787; 235.043928; 3.90300·10⁻²⁵; 0.186022) render in tables and equation rows; no KaTeX errors, page width 390/1280, tables and rows fit.
-- Delta only; other tasks not re-captured.
+- Changed cards at 360 and 1280 px: 10-8 (reworded "total binding energy" option, a wrong option answered, feedback fits), 10-14 solution open (table and uranium value), 10-22 solution open (subscript c_w in every step).
+- Formula rows aligned, nuclide notation intact, no clipping; scrollWidth equals viewport.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

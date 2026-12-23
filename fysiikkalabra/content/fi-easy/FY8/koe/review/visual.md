@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 51a655a90b4b2394
+CONTENT-HASH: 14419401961fa91b
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md "Hyväksytään myös" (task 2, c) — "ääriviivat" means outlines — write "äärisuorat" ("muodostaa jyrkin ja loivin suora").
-- [Minor] solutions.md 2 d model answer — "suora leikkaa pystyakselin alapuolelta" — "suora leikkaa pystyakselin origon alapuolella".
-- [Minor] solutions.md 1 b and 1 e — "Kynnystaajuus $5{,}6 \cdot 10^{14}$" lacks $\text{Hz}$; "Riippuvuus on kuitenkin suoraan käänteinen" — "Jännite on kuitenkin kääntäen verrannollinen aallonpituuteen".
-- [Minor] solutions.md 7 e — "Injektioon tarvitaan $280\,\text{MBq}$ $4{,}5\,\text{h}$:n kuluttua" puts two quantities side by side — "Injektiohetkellä, $4{,}5\,\text{h}$ valmistuksen jälkeen, aktiivisuuden pitää olla $280\,\text{MBq}$."
-- [Minor] for science: solutions.md 5 a gives visible light as $400\text{–}700\,\text{nm}$, 5 b as $1{,}7\text{–}3{,}3\,\text{eV}$ (about $380\text{–}750\,\text{nm}$) — use one range.
+- [Minor] solutions.md "Hyväksytään myös" and 2 d — "ääriviivat"; "leikkaa pystyakselin alapuolelta" — "äärisuorat"; "leikkaa pystyakselin origon alapuolella".
+- [Minor] solutions.md 1 b and 1 e — "5,6·10^14" lacks Hz; "suoraan käänteinen" — add $\text{Hz}$; "Jännite on kääntäen verrannollinen aallonpituuteen".
+- [Minor] solutions.md 7 e — "Injektioon tarvitaan $280\,\text{MBq}$ $4{,}5\,\text{h}$:n kuluttua" — "Injektiohetkellä, $4{,}5\,\text{h}$ valmistuksen jälkeen, aktiivisuuden pitää olla $280\,\text{MBq}$."
+- [Minor] fusion task d, rubric row 2 at 360 px — "(" is left alone at a line end — put the inequality in its own sentence.
+- [Minor] for science: solutions.md 5 a and 5 b use different ranges for visible light — use one.
 
 ## Checked
-- Own captures of the Selkeä suomi preview, current build (09:10), every box open.
-- 390 px: the whole page, 22 sheets, all viewed (difficult words explained on first use; the tick boxes, all figures and solutions inside their cards).
-- 1280 px: sheets 1, 8 and 12 (opening and multiple choice, task 4, task 6 solutions).
-- No katex-error, no horizontal overflow.
+- Delta since the last visual report: own captures of preview/fi-easy/FY8-koe.html (`?ratkaisut=1`, details open) at 360 and 1280 px, around each changed passage (intro, uncertainty range, wavelength chain and rubrics, sample task and d part, fusion rubric, fluorine task).
+- Unchanged figures and pages rest on the previous full review.
+- No katex-error, no horizontal overflow, no page errors.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: aa6ff509890512ca
+CONTENT-HASH: bc2186fe61b539cb
 
 ## Blocking
 (none)
@@ -8,8 +8,9 @@ CONTENT-HASH: aa6ff509890512ca
 (none)
 
 ## Checked
-- Batch delta review: changed passages captured at 390 px from the built fi-easy page (details and choices opened; scratchpad snip-les5-fi-easy); no KaTeX errors, page width 390.
-- microscope photo and caption at 390 px (the added alt text read in the source diff).
+- Delta only (the new Pohjatiedot sentences), own captures from preview/fi-easy/fy8-5.html at 360 and 1280 px, block opened.
+- All four cards: short plain sentences, KaTeX energy formula renders, nothing clipped or overflowing.
+- No katex-error, no page errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

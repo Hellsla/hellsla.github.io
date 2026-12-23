@@ -1,21 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d6d1bc2f88066157
+CONTENT-HASH: 95b930d6b7c79f05
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] solutions.md 1 b — "The threshold frequency $5.6 \cdot 10^{14}$ is a frequency" lacks the unit — add $\text{Hz}$.
-- [Minor] solutions.md 1 e — "the dependence is directly inverse" is unidiomatic — "although the voltage is inversely proportional to the wavelength".
-- [Minor] lang/en.json exam score note (shared) — "listed under Skills from chapters" while the task cards say "Skills from the chapters" — use one label.
-- [Minor] exam figures aria-label, fy8-k1-graph — gives one point of the line but not the four measured voltages shown — add them.
-- [Minor] for science: solutions.md 5 a Reasonableness gives visible light as $400\text{–}700\,\text{nm}$, 5 b as $1.7\text{–}3.3\,\text{eV}$ (about $380\text{–}750\,\text{nm}$) — use one range.
+- [Minor] solutions.md and tasks.json, task 3 (model answer, rubric tick, "Also accepted") — "A smooth, curve that is concave up" has a stray comma left from the edit, three places — "A smooth curve that is concave up".
+- [Minor] Exam opening — one paragraph of about 170 words holds the scope, constants and marking rules — split into three paragraphs.
 
 ## Checked
-- Own captures of the English preview, every box open, after the current build (09:10); older captures were discarded where the pixels differed.
-- 390 px: the whole page viewed (22 sheets of the current page; sheets 1–4 and 6 seen in the earlier capture, pixel-identical apart from the header menu).
-- 1280 px: sheets 4 and 12 of the current page (task 2 and task 6 solutions); opening and multiple choice on the earlier capture, pixel comparison shows only small local differences.
-- Tick-box marking, all four graphs, no katex-error, no horizontal overflow.
+- Delta from my previous report (d6d1bc2f), at 360 and 1280 px of the English page, every box open: the opening paragraph with the new marking sentence, task 3 text and table, its parts, model answer, graph, rubric tick and accepted list.
+- The changed wavelength 6.56, the 0.5–0.8 uncertainty range, coal wording, the binding-energy and "using either" ticks, the fluorine-18 part.
+- Maths renders, no clipping, scrollWidth equals viewport. Unchanged tasks and figures not reread (figures.json change is description text).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish (English prose) 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
