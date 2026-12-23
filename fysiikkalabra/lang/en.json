@@ -2317,7 +2317,11 @@
       "selite": "Green crosses: field into the paper. Blue arrow: velocity of the coil. Darker green: region of the flux.",
       "lukemat": "<strong>Induced voltage $e = {{e}}\\,\\text{mV}$</strong><br>Magnetic flux $\\Phi = {{Phi}}\\,\\text{mWb}$, time $t = {{t}}\\,\\text{s}$",
       "tulos": "<br>Pass: on entry $e = {{e1}}\\,\\text{mV}$ for a time $\\Delta t = {{dt}}\\,\\text{s}$, inside the field $e = {{e2}}\\,\\text{mV}$",
-      "odottaa": "<br>Drive the coil through the field and the readings of the pass appear here."
+      "odottaa": "<br>Drive the coil through the field and the readings of the pass appear here.",
+      "kaami_nimi": "coil",
+      "liike": "Motion",
+      "vakio": "at constant speed",
+      "itse": "move it yourself"
     },
     "fy7-7": {
       "pysayta": "Pause",

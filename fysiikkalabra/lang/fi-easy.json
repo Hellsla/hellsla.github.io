@@ -2317,7 +2317,11 @@
       "selite": "Vihreät ristit: kenttä osoittaa paperiin päin. Sininen nuoli: käämin nopeus. Tummempi vihreä: alue, jossa vuo kulkee käämin läpi.",
       "lukemat": "<strong>Induktiojännite $e = {{e}}\\,\\text{mV}$</strong><br>Magneettivuo $\\Phi = {{Phi}}\\,\\text{mWb}$, aika $t = {{t}}\\,\\text{s}$",
       "tulos": "<br>Läpikulku: sisääntulossa $e = {{e1}}\\,\\text{mV}$ ajan $\\Delta t = {{dt}}\\,\\text{s}$, kentän sisällä $e = {{e2}}\\,\\text{mV}$",
-      "odottaa": "<br>Aja käämi kentän läpi. Läpikulun lukemat näkyvät sitten tässä."
+      "odottaa": "<br>Aja käämi kentän läpi. Läpikulun lukemat näkyvät sitten tässä.",
+      "kaami_nimi": "käämi",
+      "liike": "Liike",
+      "vakio": "samalla vauhdilla",
+      "itse": "liikuta itse"
     },
     "fy7-6": {
       "pudota": "Pudota",
