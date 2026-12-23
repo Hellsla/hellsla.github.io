@@ -1,0 +1,380 @@
+{
+ "title": "Magnetismi, induktio ja valo",
+ "calc": {
+  "e": "2.5*0.30*0.40",
+  "I": "e/0.60",
+  "F": "I*0.40*0.30",
+  "Ph": "F*2.5"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY9 · kertaus",
+   "fig": "fy9-magnetismi-valo/hero",
+   "keys": [
+    "Kenttä kohdistaa voiman liikkuvaan varaukseen",
+    "Muuttuva vuo synnyttää jännitteen",
+    "Valo on sähkömagneettinen aalto"
+   ],
+   "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja pohdinta."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Milloin mittari näyttää eniten?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Käämin päät on kytketty jännitemittariin. Mitä voimakkaalle magneetille kannattaa tehdä?",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "text": "Magneetti lepää käämissä"
+      },
+      {
+       "text": "Työnnetään hitaasti"
+      },
+      {
+       "text": "Työnnetään nopeasti",
+       "right": true
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C.** Jännite riippuu vuon **muutosnopeudesta**. Paikallaan olevan magneetin vuo ei muutu, joten A:ssa jännite on nolla."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/coil",
+     "f": false
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kentta",
+   "title": "Kenttä kohdistaa voiman",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "F_\\text{M} = QvB_\\perp",
+     "main": true,
+     "f": false
+    },
+    {
+     "math": "F_\\text{M} = I\\ell B_\\perp",
+     "main": true
+    },
+    {
+     "p": "Voima on **kohtisuorassa** nopeutta (tai virtaa) ja kenttää vastaan."
+    },
+    {
+     "math": "r = \\frac{mv}{QB}",
+     "f": "r"
+    },
+    {
+     "p": "Ympyräradalla vauhti ei muutu.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy9-magnetismi-valo/ympyra",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "induktio",
+   "title": "Muuttuva vuo synnyttää jännitteen",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "\\Phi = BA, \\quad e = -N\\frac{\\Delta\\Phi}{\\Delta t}",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "Miinusmerkki on **Lenzin laki**: induktiovirta vastustaa vuon muutosta."
+    },
+    {
+     "math": "u_0 = NAB \\cdot 2\\pi f, \\quad U_\\text{eff} = \\frac{u_0}{\\sqrt{2}}"
+    },
+    {
+     "math": "\\frac{N_1}{N_2} = \\frac{U_1}{U_2}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/flux",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "valo",
+   "title": "Valo on aaltoliikettä",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "c = f\\lambda",
+     "f": false
+    },
+    {
+     "math": "\\frac{\\sin\\alpha_1}{\\sin\\alpha_2} = \\frac{n_2}{n_1}",
+     "main": true
+    },
+    {
+     "math": "\\sin\\alpha_\\text{r} = \\frac{n_2}{n_1} \\quad (n_2 < n_1)"
+    },
+    {
+     "math": "d\\sin\\theta = k\\lambda"
+    },
+    {
+     "p": "Rajapinnassa **taajuus säilyy**, nopeus ja aallonpituus muuttuvat."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/critical",
+     "f": false
+    }
+   ],
+   "notes": "Kulmat mitataan aina pinnan normaalista."
+  },
+  {
+   "type": "teoria",
+   "id": "tunnista",
+   "title": "Mistä tunnistan, mitä tarvitsen?",
+   "left": [
+    {
+     "fig": "kalvo/tunnista",
+     "f": false
+    }
+   ],
+   "notes": "Kysy ensin: mikä muuttuu? Jos vuo ei muutu, jännitettä ei synny."
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-voima",
+   "title": "Virhe 1: voima ei osoita kentän suuntaan",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Elektroni tulee kenttään, joka osoittaa paperiin sisään. Mihin suuntaan voima osoittaa?",
+     "f": false
+    },
+    {
+     "p": "**Alaspäin.** Positiiviseen varaukseen voima osoittaisi ylöspäin, ja elektronin varaus on negatiivinen."
+    },
+    {
+     "p": "Voima ei koskaan osoita kentän suuntaan."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/electron",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-lenz",
+   "title": "Virhe 2: Lenz ei vastusta kenttää",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "”Induktiovirta vastustaa aina magneetin kenttää, joten rengas työntyy pois.” Miten rengas liikkuu?",
+     "f": false
+    },
+    {
+     "p": "**Rengas seuraa magneettia.** Vuo pienenee, ja induktiovirta vastustaa **muutosta**."
+    },
+    {
+     "p": "Lähestyvää magneettia rengas hylkii."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ring",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-haviö",
+   "title": "Virhe 3: häviö ei ole $U^2/R$",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Siirtojohdon häviöteho lasketaan kaavalla $P_\\text{h} = \\frac{U^2}{R}$, missä $U$ on siirtojännite. Mikä on vikana?",
+     "f": false
+    },
+    {
+     "p": "**Siirtojännite ei ole johdon yli.** Johdon päiden välillä on vain jännitehäviö $RI$."
+    },
+    {
+     "math": "I = \\frac{P}{U}, \\quad P_\\text{h} = RI^2",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/line",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Tanko kiskoilla",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Tanko liukuu kiskoilla vakionopeudella $2{,}5\\,\\text{m/s}$. Kiskojen väli on $0{,}40\\,\\text{m}$, kohtisuoran magneettikentän vuontiheys $0{,}30\\,\\text{T}$ ja piirin resistanssi $0{,}60\\,\\Omega$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuri induktiojännite ja virta syntyvät?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka suurella voimalla tankoa täytyy vetää?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rod",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "pen": true,
+   "title": "Ratkaisu: tanko kiskoilla",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Liikkuva tanko on jännitelähde"
+    },
+    {
+     "math": "e = vB\\ell = 2{,}5\\,\\text{m/s} \\cdot 0{,}30\\,\\text{T} \\cdot 0{,}40\\,\\text{m} = {n:e:2}\\,\\text{V}"
+    },
+    {
+     "math": "I = \\frac{e}{R} = \\frac{{n:e:2}\\,\\text{V}}{0{,}60\\,\\Omega} = {n:I:2}\\,\\text{A}"
+    },
+    {
+     "h": "b) Vakionopeus: voimat kumoutuvat"
+    },
+    {
+     "p": "Lenzin lain mukaan magneettinen voima vastustaa liikettä."
+    },
+    {
+     "math": "F = I\\ell B = {n:I:2}\\,\\text{A} \\cdot 0{,}40\\,\\text{m} \\cdot 0{,}30\\,\\text{T} = {n:F:2}\\,\\text{N}"
+    },
+    {
+     "answer": "$e = {n:e:2}\\,\\text{V}$, $I = {n:I:2}\\,\\text{A}$ ja $F = {n:F:2}\\,\\text{N}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rod-solved",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: vetoteho F·v = 0,15 W on sama kuin piirin teho e·I = 0,15 W."
+  },
+  {
+   "type": "pohdi",
+   "id": "siirto",
+   "title": "Miksi merikaapelissa on $20\\,\\text{kV}$?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Saaristoon siirretään $40\\,\\text{kW}$ kaapelilla, jonka resistanssi on $0{,}50\\,\\Omega$. Mitä siirtojännitteen nostaminen muuttaa?",
+     "f": false
+    },
+    {
+     "p": "Sama teho kulkee **pienemmällä virralla**, ja häviöteho on verrannollinen virran neliöön.",
+     "f": "x"
+    },
+    {
+     "math": "P_\\text{h} = \\frac{RP^2}{U^2}",
+     "main": true,
+     "f": "x"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cable",
+     "f": false
+    }
+   ],
+   "notes": "Muuntaja nostaa jännitteen mantereella ja laskee sen saaressa."
+  },
+  {
+   "type": "pohdi",
+   "id": "varit",
+   "title": "Punainen vai violetti taipuu enemmän?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Valkoinen valo ohjataan ensin prismaan ja sitten hilaan. Mikä väri poikkeaa kummassakin eniten?",
+     "f": false
+    },
+    {
+     "p": "**Prismassa violetti**: taitekerroin on sille suurin.",
+     "f": "x"
+    },
+    {
+     "p": "**Hilassa punainen**: $\\sin\\theta$ on verrannollinen aallonpituuteen.",
+     "f": "x"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bend",
+     "f": false
+    }
+   ],
+   "notes": "Kysy: kumpi ilmiö on taittumista, kumpi interferenssiä?"
+  },
+  {
+   "type": "teoria",
+   "id": "kooste",
+   "title": "Kooste",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "**Kenttä:** voima on kohtisuorassa nopeutta ja kenttää vastaan.",
+      "**Induktio:** jännite syntyy vuon **muutoksesta**.",
+      "**Lenz:** induktiovirta vastustaa muutosta.",
+      "**Siirto:** $I = \\frac{P}{U}$, $P_\\text{h} = RI^2$.",
+      "**Valo:** kulmat mitataan **normaalista**, taajuus säilyy."
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/flux",
+     "f": false
+    }
+   ]
+  }
+ ]
+}

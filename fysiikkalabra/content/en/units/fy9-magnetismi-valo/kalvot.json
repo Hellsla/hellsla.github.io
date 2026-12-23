@@ -1,0 +1,380 @@
+{
+ "title": "Magnetism, induction and light",
+ "calc": {
+  "e": "2.5*0.30*0.40",
+  "I": "e/0.60",
+  "F": "I*0.40*0.30",
+  "Ph": "F*2.5"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY9 · revision",
+   "fig": "fy9-magnetismi-valo/hero",
+   "keys": [
+    "A field exerts a force on a moving charge",
+    "A changing flux produces a voltage",
+    "Light is an electromagnetic wave"
+   ],
+   "notes": "Revision lesson: prediction, summary, recognising the method, common mistakes, one worked example and discussion."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "When does the meter read the most?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The ends of a coil are connected to a voltmeter. What should you do with a strong magnet?",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "text": "Magnet rests in the coil"
+      },
+      {
+       "text": "Push it in slowly"
+      },
+      {
+       "text": "Push it in fast",
+       "right": true
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C.** The voltage depends on the **rate of change** of the flux. The flux of a magnet at rest does not change, so in A the voltage is zero."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/coil",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses and justifies before the reveal."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kentta",
+   "title": "A field exerts a force",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "F_\\text{M} = QvB_\\perp",
+     "main": true,
+     "f": false
+    },
+    {
+     "math": "F_\\text{M} = I\\ell B_\\perp",
+     "main": true
+    },
+    {
+     "p": "The force is **perpendicular** to the velocity (or current) and to the field."
+    },
+    {
+     "math": "r = \\frac{mv}{QB}",
+     "f": "r"
+    },
+    {
+     "p": "On the circular path the speed does not change.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy9-magnetismi-valo/ympyra",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "induktio",
+   "title": "A changing flux produces a voltage",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "\\Phi = BA, \\quad e = -N\\frac{\\Delta\\Phi}{\\Delta t}",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "The minus sign is **Lenz's law**: the induced current opposes the change of flux."
+    },
+    {
+     "math": "u_0 = NAB \\cdot 2\\pi f, \\quad U_\\text{eff} = \\frac{u_0}{\\sqrt{2}}"
+    },
+    {
+     "math": "\\frac{N_1}{N_2} = \\frac{U_1}{U_2}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/flux",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "valo",
+   "title": "Light is wave motion",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "c = f\\lambda",
+     "f": false
+    },
+    {
+     "math": "\\frac{\\sin\\alpha_1}{\\sin\\alpha_2} = \\frac{n_2}{n_1}",
+     "main": true
+    },
+    {
+     "math": "\\sin\\alpha_\\text{r} = \\frac{n_2}{n_1} \\quad (n_2 < n_1)"
+    },
+    {
+     "math": "d\\sin\\theta = k\\lambda"
+    },
+    {
+     "p": "At a boundary the **frequency stays the same**; the speed and wavelength change."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/critical",
+     "f": false
+    }
+   ],
+   "notes": "Angles are always measured from the normal of the surface."
+  },
+  {
+   "type": "teoria",
+   "id": "tunnista",
+   "title": "How do I recognise what I need?",
+   "left": [
+    {
+     "fig": "kalvo/tunnista",
+     "f": false
+    }
+   ],
+   "notes": "Ask first: what changes? If the flux does not change, no voltage is induced."
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-voima",
+   "title": "Mistake 1: the force does not point along the field",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "An electron enters a field that points into the page. Which way does the force point?",
+     "f": false
+    },
+    {
+     "p": "**Downwards.** On a positive charge the force would point upwards, and the charge of an electron is negative."
+    },
+    {
+     "p": "The force never points along the field."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/electron",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-lenz",
+   "title": "Mistake 2: Lenz does not oppose the field",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "“The induced current always opposes the magnet's field, so the ring is pushed away.” How does the ring move?",
+     "f": false
+    },
+    {
+     "p": "**The ring follows the magnet.** The flux decreases, and the induced current opposes the **change**."
+    },
+    {
+     "p": "A ring repels an approaching magnet."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ring",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-haviö",
+   "title": "Mistake 3: the loss is not $U^2/R$",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The power loss of a transmission line is computed as $P_\\text{h} = \\frac{U^2}{R}$, where $U$ is the transmission voltage. What is wrong?",
+     "f": false
+    },
+    {
+     "p": "**The transmission voltage is not across the line.** Between the ends of the line there is only the voltage drop $RI$."
+    },
+    {
+     "math": "I = \\frac{P}{U}, \\quad P_\\text{h} = RI^2",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/line",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "A rod on rails",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A rod slides on rails at a constant velocity of $2.5\\,\\text{m/s}$. The rails are $0.40\\,\\text{m}$ apart, the flux density of the perpendicular magnetic field is $0.30\\,\\text{T}$ and the resistance of the circuit is $0.60\\,\\Omega$.",
+     "f": false
+    },
+    {
+     "p": "**a)** How large are the induced voltage and the current?",
+     "f": false
+    },
+    {
+     "p": "**b)** With how large a force must the rod be pulled?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rod",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "pen": true,
+   "title": "Solution: a rod on rails",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) The moving rod is a voltage source"
+    },
+    {
+     "math": "e = vB\\ell = 2.5\\,\\text{m/s} \\cdot 0.30\\,\\text{T} \\cdot 0.40\\,\\text{m} = {n:e:2}\\,\\text{V}"
+    },
+    {
+     "math": "I = \\frac{e}{R} = \\frac{{n:e:2}\\,\\text{V}}{0.60\\,\\Omega} = {n:I:2}\\,\\text{A}"
+    },
+    {
+     "h": "b) Constant velocity: the forces cancel"
+    },
+    {
+     "p": "By Lenz's law the magnetic force opposes the motion."
+    },
+    {
+     "math": "F = I\\ell B = {n:I:2}\\,\\text{A} \\cdot 0.40\\,\\text{m} \\cdot 0.30\\,\\text{T} = {n:F:2}\\,\\text{N}"
+    },
+    {
+     "answer": "$e = {n:e:2}\\,\\text{V}$, $I = {n:I:2}\\,\\text{A}$ and $F = {n:F:2}\\,\\text{N}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rod-solved",
+     "f": false
+    }
+   ],
+   "notes": "Check: the pulling power F·v = 0.15 W equals the power in the circuit e·I = 0.15 W."
+  },
+  {
+   "type": "pohdi",
+   "id": "siirto",
+   "title": "Why $20\\,\\text{kV}$ in the submarine cable?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "$40\\,\\text{kW}$ is transmitted to the archipelago through a cable of resistance $0.50\\,\\Omega$. What does raising the transmission voltage change?",
+     "f": false
+    },
+    {
+     "p": "The same power flows with a **smaller current**, and the power loss is proportional to the current squared.",
+     "f": "x"
+    },
+    {
+     "math": "P_\\text{h} = \\frac{RP^2}{U^2}",
+     "main": true,
+     "f": "x"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cable",
+     "f": false
+    }
+   ],
+   "notes": "A transformer steps the voltage up on the mainland and down on the island."
+  },
+  {
+   "type": "pohdi",
+   "id": "varit",
+   "title": "Does red or violet bend more?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "White light is sent first into a prism and then into a grating. Which colour deviates the most in each?",
+     "f": false
+    },
+    {
+     "p": "**In a prism violet**: the refractive index is largest for it.",
+     "f": "x"
+    },
+    {
+     "p": "**In a grating red**: $\\sin\\theta$ is proportional to the wavelength.",
+     "f": "x"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bend",
+     "f": false
+    }
+   ],
+   "notes": "Ask: which is refraction and which is interference?"
+  },
+  {
+   "type": "teoria",
+   "id": "kooste",
+   "title": "Summary",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "**Field:** the force is perpendicular to the velocity and the field.",
+      "**Induction:** the voltage comes from the **change** of flux.",
+      "**Lenz:** the induced current opposes the change.",
+      "**Transmission:** $I = \\frac{P}{U}$, $P_\\text{h} = RI^2$.",
+      "**Light:** angles are measured from the **normal**, the frequency stays the same."
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/flux",
+     "f": false
+    }
+   ]
+  }
+ ]
+}

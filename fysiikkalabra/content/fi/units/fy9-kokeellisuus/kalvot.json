@@ -1,0 +1,86 @@
+{
+ "title": "Kokeellinen työ ja sen arviointi",
+ "calc": {"tm": "(14.21+14.35+14.28+14.19+14.32)/5", "dt": "(14.35-14.19)/2", "T": "tm/10", "dT": "dt/10", "eps": "dt/tm*100", "g": "4*pi**2*0.505/T**2"},
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "fy9-kokeellisuus/hero", "keys": ["Koesuunnitelma", "Tulos ja epävarmuus", "Virhelähteet ja johtopäätös"],
+   "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja pohdinta."},
+
+  {"type": "ennusta", "id": "ennuste", "title": "Mitä virheitä toistaminen pienentää?", "cols": "c46",
+   "left": [{"p": "Ryhmä mittaa vaunun kulkuajan viisi kertaa ja laskee keskiarvon.", "f": false},
+     {"options": [{"text": "Kaikki pienenevät"}, {"text": "Vain satunnaiset", "right": true}, {"text": "Kaikki häviävät"}], "f": false},
+     {"p": "**B.** Systemaattinen virhe on joka mittauksessa samaan suuntaan, eikä toistaminen poista sitä."}],
+   "right": [{"fig": "kalvo/clock", "f": false}]},
+
+  {"type": "muistiinpano", "id": "suunnitelma", "title": "Suunnitelma vastaa kuuteen kysymykseen", "cols": "c46",
+   "left": [{"list": ["Mitä **muutetaan**?", "Mitä **mitataan** ja millä välineellä?", "Mitä pidetään **vakiona**?", "Montako mittausta ja **toistoa**?", "Miten tulos saadaan **kuvaajasta**?", "Suurimmat **virhelähteet** ja niiden pienentäminen?"]}, {"p": "Muuta **yhtä muuttujaa** kerrallaan, muuten muutoksen syytä ei voi päätellä."}],
+   "right": [{"fig": "kalvo/spring", "crop": "90 20 330 410", "f": false}]},
+
+  {"type": "muistiinpano", "id": "kasittely", "title": "Tuloksen käsittely", "cols": "c46",
+   "left": [{"math": "\\bar{x} \\pm \\Delta x, \\quad \\Delta x = \\frac{x_\\text{max} - x_\\text{min}}{2}", "main": true, "f": false},
+     {"math": "\\varepsilon = \\frac{\\Delta x}{\\bar{x}}"},
+     {"math": "y = kx + b, \\quad k = \\frac{\\Delta y}{\\Delta x}"},
+     {"p": "Kulmakerroin luetaan **suoralta**, kahdesta kaukana olevasta pisteestä.", "f": "x"}],
+   "right": [{"fig": "kalvo/slope", "f": false}]},
+
+  {"type": "teoria", "id": "virheet", "title": "Kaksi virhelajia", "cols": "c46",
+   "left": [{"p": "**Satunnaisvirhe** näkyy tulosten hajontana. Keskiarvossa sen vaikutus vaimenee.", "f": false},
+     {"p": "**Systemaattinen virhe** siirtää kaikkia tuloksia samaan suuntaan."},
+     {"p": "Se paljastuu vertaamalla tunnettuun arvoon tai kuvaajan leikkauskohdasta."}],
+   "right": [{"fig": "kalvo/target", "f": false}]},
+
+  {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
+   "left": [{"fig": "kalvo/tunnista", "f": false}],
+   "notes": "Kysy ensin: mitä tehtävä pyytää: suunnitelman, tuloksen vai arvion?"},
+
+  {"type": "pohdi", "id": "virhe-resoluutio", "title": "Virhe 1: resoluutio ei ole epävarmuus", "cols": "c46",
+   "left": [{"p": "Käsin käytetty kello näyttää sadasosat. Mikä on ajan epävarmuus?", "f": false},
+     {"p": "**Sekunnin kymmenesosien luokkaa**, koska reaktioaika vaihtelee."},
+     {"p": "Resoluutio on vain pienin näytetty askel."}],
+   "right": [{"fig": "kalvo/clock", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-kulmakerroin", "title": "Virhe 2: kulmakerroin vierekkäisistä pisteistä", "cols": "c46",
+   "left": [{"p": "Mistä pisteistä suoran kulmakerroin kannattaa lukea?", "f": false},
+     {"p": "**Kahdesta sovitetun suoran pisteestä**, jotka ovat kaukana toisistaan.", "f": "x"},
+     {"p": "Silloin kaikki mittaukset vaikuttavat tulokseen.", "f": "x"}],
+   "right": [{"fig": "kalvo/slope", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-johtopaatos", "title": "Virhe 3: mittaus ei todista", "cols": "c46",
+   "left": [{"p": "Hypoteesi: $g = 9{,}81\\,\\text{m/s}^2$. Tulos: $(9{,}7 \\pm 0{,}3)\\,\\text{m/s}^2$. Mikä on johtopäätös?", "f": false},
+     {"p": "Tulos **tukee** hypoteesia mutta ei todista sitä.", "f": "x"},
+     {"p": "Arvo on välin sisällä, joten ero on epävarmuutta pienempi.", "f": "x"}],
+   "right": [{"fig": "kalvo/interval", "f": false}]},
+
+  {"type": "esimerkki", "id": "esim", "title": "Heilurin jaksonaika", "cols": "c46",
+   "left": [{"p": "Heilurin kymmenen heilahduksen aika mitataan viisi kertaa: $14{,}21\\,\\text{s}$, $14{,}35\\,\\text{s}$, $14{,}28\\,\\text{s}$, $14{,}19\\,\\text{s}$ ja $14{,}32\\,\\text{s}$.", "f": false},
+     {"p": "**a)** Ilmoita kymmenen heilahduksen aika virhearvioineen ja suhteellinen epävarmuus.", "f": false},
+     {"p": "**b)** Langan pituus on $0{,}505\\,\\text{m}$. Laske putoamiskiihtyvyys.", "f": false}],
+   "right": [{"fig": "kalvo/pendulum", "f": false}]},
+
+  {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Ratkaisu: heilurin jaksonaika", "cols": "c64",
+   "left": [{"h": "a) Keskiarvo ja vaihteluvälin puolikas"},
+     {"math": "\\bar{t} = {n:tm:4}\\,\\text{s}, \\quad \\Delta t = \\frac{14{,}35\\,\\text{s} - 14{,}19\\,\\text{s}}{2} = {n:dt:1}\\,\\text{s}"},
+     {"math": "t = ({n:tm:4} \\pm {n:dt:1})\\,\\text{s}, \\quad \\varepsilon = \\frac{\\Delta t}{\\bar{t}} \\approx {n:eps:1}\\,\\%"},
+     {"h": "b) Heilurin jaksonaika $T = 2\\pi\\sqrt{L/g}$"},
+     {"math": "T = \\frac{\\bar{t}}{10} = {n:T:4}\\,\\text{s}"},
+     {"math": "g = \\frac{4\\pi^2 L}{T^2} = \\frac{4\\pi^2 \\cdot 0{,}505\\,\\text{m}}{({n:T:4}\\,\\text{s})^2} \\approx {n:g:3}\\,\\text{m/s}^2"},
+     {"answer": "$t = ({n:tm:4} \\pm {n:dt:1})\\,\\text{s}$ ja $g \\approx {n:g:3}\\,\\text{m/s}^2$"}],
+   "right": [{"fig": "kalvo/times", "f": false}],
+   "notes": "Järkevyys: tulos on lähellä arvoa 9,81 m/s². Kymmenen heilahduksen ajoitus pienentää suhteellista epävarmuutta."},
+
+  {"type": "pohdi", "id": "suunnittele", "title": "Mitä tästä suunnitelmasta puuttuu?", "cols": "c46",
+   "left": [{"p": "”Ripustan jouseen punnuksen, mittaan venymän ja lasken jousivakion voiman ja venymän osamääränä.”", "f": false},
+     {"p": "**Puuttuu:** useita massoja ja toistot, mittausväline ja vakiot.", "f": "x"},
+     {"p": "Tulos kannattaa määrittää $(x, F)$-kuvaajan **kulmakertoimesta** ja nimetä virhelähteet.", "f": "x"}],
+   "right": [{"fig": "kalvo/spring", "f": false}]},
+
+  {"type": "pohdi", "id": "leikkaus", "title": "Mitä leikkauskohta kertoo?", "cols": "c46",
+   "left": [{"p": "Vettä punnitaan dekantterilasissa eri tilavuuksilla. Suora ei kulje origon kautta. Mitä tästä päätellään?", "f": false},
+     {"p": "Jokaisessa punnituksessa on mukana **lasin massa**: systemaattinen virhe.", "f": "x"},
+     {"p": "Virhe siirtää suoraa mutta ei muuta kulmakerrointa, joka on tiheys.", "f": "x"}],
+   "right": [{"fig": "kalvo/intercept", "f": false}]},
+
+  {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
+   "left": [{"list": ["**Suunnitelma:** toinen voi tehdä kokeen sen perusteella.", "**Tulos:** $\\bar{x} \\pm \\Delta x$ yksikköineen.", "**Kulmakerroin** kaukaisista suoran pisteistä.", "**Virhelähde:** nimi, laji, suunta ja suuruus.", "**Johtopäätös:** tukee tai ei tue, ei todista."]}],
+   "right": [{"fig": "kalvo/target", "f": false}]}
+ ]
+}
