@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: a653f8d086fe66a5
+CONTENT-HASH: 88feae62fae95a53
 
 ## Blocking
 
 ## Polish
 - solutions.md:223 (L3-04 Answer) — the angles have three significant figures, so "and the angles" is not the reason for two — name the height 4.0 cm and the currents (unchanged text).
 - solutions.md:275 (L2-09) — the drawn fit has the intercept 0.035 mT — write "approximately through the origin" (unchanged text).
+- figures.json:20 (L2-10's graph) — the description gives the distances but no value of B, so a reader who cannot see the graph cannot solve the task — give B at 1.0, 2.0 and 4.0 cm (unchanged text).
 
 ## Checked
-- Every new `mistakes` value recomputed in one script with my own formulas from the task text: each one is the result of the error its feedback names, and none lies within the tolerance of the right answer. The answers themselves were recomputed too and agree. (13 tasks, 21 values.)
-- L3-04 c): "approaches 90° but never reaches it" is right ($\tan\alpha = B_\text{w} : B_\text{h}$ is finite) and agrees with the solution.
-- Field-line feedback: the magnetic field circles the wire; the electric field of a charge points away from it or towards it. Right for both signs of charge.
-- Order-of-magnitude feedback: leaving out $N : l$ gives $\mu_0 I = 2.5 \cdot 10^{-6}\,\text{T}$ at 2 A; right.
-- L3-05: 6.386, 5.806 and 21.11 mT come from the insulated cross-section, the bare-wire pitch and $A = \pi d^2$, as the feedback says.
+- Delta review: the four feedback lines, the new figure with its translated description, and the tasks they touch; the rest stands as approved earlier.
+- L1-01, L1-03, L1-04: 80 µT, 10 µT and 0.10 mT recomputed; without the π of the denominator 251.3, 31.42 and 0.3142, so "a factor of π is missing" is right. Only the notation changed.
+- L3-01: 2.02 A; mistakes 6.06 (inverted ratio), 3.5 (wire's field = Earth's) and 1.75 (sine) agree with their feedback; 30° is unchanged.
+- task-two-wires in L3-03: parallel wires 10 cm apart, 4.0 A left, 6.0 A right, both arrows up; same as the task text and the solution. Labels use the decimal point.
+- L3-03 recomputed: x = 4.0 · 10 : (4.0 + 6.0) = 4.0 cm; between the wires same-direction currents give opposite fields, so the zero point exists there.
+- The English description (figures.json:32) gives the same values, sides and directions as the figure; neither marks or names the zero point.
+- coil-fit: least squares from the drawn points gives 2.465 mT/A and 0.035 mT, as FIT; L2-09's reading 2.5 mT/A gives 497 turns.
+- wire-graph-task: B · r = 120 µT cm gives 6.0 A, the answer of L2-10.
 - Hash identical at the start and the end.

@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: afa19832c28b577e
+CONTENT-HASH: b817bba88266b735
 
 ## Blocking
 
 ## Polish
+- solutions.md:205 (L3-04 Vastaus) — the angles have three significant figures, so "ja kulmat" is not a reason for two — name the height 4,0 cm and the currents (unchanged text).
+- solutions.md:255 (L2-09) — the drawn fit has the intercept 0,035 mT — write "kulkee likimain origosta" (unchanged text).
+- figures.py `wire_graph_task` (L2-10) — the description gives the distances but no value of B, so a reader who cannot see the graph cannot solve the task — give B at 1,0, 2,0 and 4,0 cm (unchanged text).
 
 ## Checked
-- Delta review: only the diff was judged; the rest stands as approved earlier. Hash identical at start and end.
-- Every new `mistakes` value recomputed from the task text with my own formulas, beside the correct answer: all 21 agree, each arises from the error its feedback names, and none falls in the accepted range.
-- L2-02: 53,86 cm lacks the whole factor $2\pi$, and the feedback says "puuttuu osa", so it is right.
-- L2-04: 40 µT arises both from one wire at 5 cm and from two wires at 10 cm; the feedback covers both.
-- L3-05: 5,28 mT; the insulated diameter in the area gives 6,39, the bare diameter in the length 5,81, the diameter as radius 21,1 mT.
-- L1-09: $\mu_0 I = 2{,}5 \cdot 10^{-6}\,\text{T}$ is the whole turn density forgotten, as the new text says; the old text named the length only.
-- Changed option feedback: the magnetic field circles the wire; a charge's electric field points away from it or towards it. Right.
-- L3-04 c: $\alpha = \arctan(kI)$ approaches 90° without reaching it; task and solution now agree.
-- lessons/FY7/fy7-3/answers.py runs with its asserts passing.
+- Delta review: the four feedback lines, the new figure and the tasks they touch; the rest stands as approved earlier.
+- L1-01, L1-03, L1-04: 80 µT, 10 µT and 0,10 mT recomputed; without the π of the denominator 251,3, 31,42 and 0,3142, so "puuttuu tekijä π" is right. Only the notation changed.
+- L3-01: 2,02 A; mistakes 6,06 (inverted ratio), 3,5 (wire's field = Earth's) and 1,75 (sine) agree with their feedback; 30° is unchanged.
+- task-two-wires in L3-03: parallel wires 10 cm apart, 4,0 A left, 6,0 A right, both arrows up; same as the task text and the solution.
+- L3-03 recomputed: x = 4,0 · 10 : (4,0 + 6,0) = 4,0 cm; between the wires same-direction currents give opposite fields, so the zero point exists there.
+- The figure and its description give every value and do not mark or name the zero point; seen in the rendered capture, the current arrows stand beside the wires and cannot be read as forces.
+- coil-fit: least squares from the drawn points gives 2,465 mT/A and 0,035 mT, as FIT; L2-09's reading 2,5 mT/A gives 497 turns, and the exact slope 490 is inside the tolerance.
+- wire-graph-task: B · r = 120 µT cm gives 6,0 A, the answer of L2-10.
+- Hash identical at the start and the end.
