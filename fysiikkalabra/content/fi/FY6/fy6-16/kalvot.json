@@ -11,7 +11,7 @@
        {"p": "Naapuri lataa autoaan **jatkojohdolla** autotallin pistorasiasta."},
        {"p": "**Riittävätkö kodin sähköt saunaan ja lataukseen yhtä aikaa?**"}
      ],
-     "right": [{"img": "pics/fy6/ev-charging-socket.webp", "alt": "Valkoisen auton keulassa avattu latausluukku.", "f": false}, {"p": "Kuva: Kiwiev, CC0 1.0", "f": false}],
+     "right": [{"img": "pics/fy6/ev-charging-socket.webp", "alt": "Valkoisen auton keulassa avattu latausluukku.", "f": false}],
      "notes": "Ota arvaukset talteen. Niihin palataan lopussa."},
 
     {"type": "muistiinpano", "id": "latausaika", "title": "Akku, hyötysuhde ja latausaika",
