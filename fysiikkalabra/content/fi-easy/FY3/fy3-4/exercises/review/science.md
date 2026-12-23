@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f1f6ab31c84e602d
+CONTENT-HASH: 82bd0446c59a1c4c
 
 ## Blocking
 
 ## Polish
-- solutions.md:257 (fy3-4-L2-09) — the row substitutes 1,01·10⁵ Pa but writes F = 1013 N, which needs 101 325 Pa — write 1,013·10⁵ Pa or F ≈ 1010 N. The order of magnitude does not change.
+- solutions.md:257 (fy3-4-L2-09) — the row substitutes 1,01·10⁵ Pa but writes F = 1013 N, which needs 101 325 Pa — write 1,013·10⁵ Pa or F ≈ 1010 N. Repeated; not part of this delta.
 
 ## Checked
-- Delta review: fy3-4-L1-09 (task text, feedback, Periaate, conclusion) and fy3-4-L2-09 (task text).
-- L1-09 recomputed: 1000 · 9,81 · 1000 = 9,81·10⁶ Pa, factor 9,81 > 3, so 10⁷ Pa; the task, the feedback and the solution state one rule.
-- L2-09 recomputed: 101 325 Pa · 0,010 m² = 1013 N, so 10³ N; extremes 665 N and 1365 N give 10³ N under the new rule.
-- L2-09 distractors 10¹, 10⁵ and 10⁷ follow from the errors named; one correct option and one correct reason.
+- Delta review: L2-07 and L3-01 task texts, L2-09 feedback of the 10⁵ N option, figure fy3-4/manometer and its easy-Finnish texts.
+- L2-07: the new sentences describe the same set-up (one open arm, one arm to the closed tank); mean 14,5 cm, ρgΔh = 1422 Pa = 1,42 kPa, total 102 kPa.
+- Manometer rendered: gas side lower, Δh from the reference level to the open surface, so p > p₀; agrees with the task and the solution; the description gives no value or formula.
+- L3-01: the condition is now part of the question; 85 · 9,81 / 6000 = 0,139 m², so 0,14 m², rounded up to the safe side for a minimum.
+- L2-09: 101 325 Pa · 1 m² = 1,01·10⁵ N, a hundred times the right 1013 N; the feedback names the error correctly.
 - Hash the same at the start and the end.
