@@ -281,7 +281,7 @@
         {
           "text": "The mass must be converted to kilograms.",
           "correct": true,
-          "feedback": "Correct. The weight comes out in newtons only when the mass is in kilograms, because $1\\,\\text{N} = 1\\,\\text{kg}\\cdot\\text{m/s}^2$. The reasonableness check says the same: the weight of a half-kilo bag is about $5\\,\\text{N}$, not almost $5000\\,\\text{N}$. Here $G = 0.500\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2$ $\\approx 4.91\\,\\text{N}$."
+          "feedback": "Correct. The weight comes out in newtons only when the mass is in kilograms, because $1\\,\\text{N} = 1\\,\\text{kg}\\cdot\\text{m/s}^2$. The reasonableness check says the same: the weight of a half-kilo bag is about $5\\,\\text{N}$, not almost $5000\\,\\text{N}$. Here $$\\begin{aligned} G &= 0.500\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\\\ &\\approx 4.91\\,\\text{N} \\end{aligned}$$."
         },
         {
           "text": "The weight should be given in kilograms, so the answer is $500\\,\\text{g}$.",
