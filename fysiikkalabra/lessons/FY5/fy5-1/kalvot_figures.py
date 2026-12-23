@@ -80,7 +80,7 @@ def door():
 
 
 def door_arms():
-    f = Fig("kal-door", 470, "Ovi ylhäältä: voiman F1 varsi r1 on pitkä, voiman F2 varsi r2 lyhyt ja oven suuntaisen voiman F3 vaikutussuora kulkee saranan kautta.", size=34)
+    f = Fig("kal-door", 470, "Ovi ylhäältä: kolme yhtä suurta voimaa. F1 vaikuttaa kahvan puolella, F2 lähellä saranaa ja F3 oven päässä oven suuntaisesti.", size=34)
     hx, y, D = 70, 190, 360
     f.rect(16, y - 40, 34, 100, RULE_LIGHT, INK, 2)
     f.rect(hx, y - 9, D, 18, SAND, GRAIN, 2.5, 3)
@@ -184,7 +184,7 @@ def suunta():
 
 
 def two_wrenches():
-    f = Fig("kal-two", 520, "Lyhyt ja pitkä avain, yhtä suuri voima: pitkän avaimen voiman varsi on kaksinkertainen.", size=36)
+    f = Fig("kal-two", 520, "Lyhyt ja pitkä kiintoavain mutterissa; kummankin päähän on piirretty voimanuoli F, ja alla on mittajana.", size=36)
     for y, L, tag in ((160, 170, r"r"), (390, 340, r"2r")):
         O = (90, y); end = (O[0] + L, y)
         page.wrench(f, O, L + 8, 0, 28, gid=f"kal-two-{L}")

@@ -174,7 +174,7 @@ def breakwater():
 
 
 def breakwater_sol():
-    f = Fig("kal-bwsol", 420, "Seinä, pinnan normaali, tuleva säde 50 asteen ja heijastunut säde 50 asteen kulmassa normaaliin; säteen ja pinnan välinen kulma on 40 astetta.", size=36)
+    f = Fig("kal-bwsol", 420, "Seinä, pinnan normaali sekä seinään tuleva ja siitä heijastuva säde; kulmat on merkitty kaarilla.", size=36)
     O, a, R = (300, 330), 50, 290
     s, c = math.sin(math.radians(a)), math.cos(math.radians(a))
     wall_h(f, 0, 600, O[1], 32)
@@ -242,7 +242,7 @@ def harbour():
 
 
 def harbour_sol():
-    f = Fig("kal-harbs", 440, "Aallonmurtaja ylhäältä: aalto leviää kapean aukon takana puoliympyröinä koko altaaseen.", size=36)
+    f = Fig("kal-harbs", 440, "Aallonmurtaja ylhäältä: suorat aallot tulevat aukkoon, ja aukon taakse on piirretty aaltorintamia.", size=36)
     _harbour(f, True)
     f.add('<g class="f" data-f="vast">')
     f.tex(525, 410, r"b < \lambda", "middle", INK, 40, 140)

@@ -119,7 +119,7 @@ def iss():
 
 
 def mass():
-    f = Fig("kal6-mass", 460, "Kuutiosatelliitti ja avaruusasema samalla ympyräradalla: nopeusnuolet ovat yhtä pitkät.", size=34)
+    f = Fig("kal6-mass", 460, "Kuutiosatelliitti ja avaruusasema samalla ympyräradalla Maan ympäri; kummallakin on nopeusnuoli.", size=34)
     cx, cy, R = 300, 250, 165
     ring(f, cx, cy, R)
     page.earth_disc(f, "kal6m", cx, cy, 74)

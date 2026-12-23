@@ -131,7 +131,7 @@ def _person(f, x, seat, standing):
 
 
 def swings():
-    f = Fig("kal9-swing", 420, "Kaksi keinua: vasemmalla lapsi istuu, oikealla seisoo. Painopiste on merkitty pisteellä; seisovan painopiste on lähempänä kiinnityskohtaa.", size=36)
+    f = Fig("kal9-swing", 420, "Kaksi keinua: vasemmalla lapsi istuu, oikealla seisoo. Kummankin painopiste on merkitty pisteellä, ja sen etäisyys kiinnityksestä mittajanalla l1 tai l2.", size=36)
     top, seat = 40, 340
     for x, standing in ((170, False), (430, True)):
         f.rect(x - 70, top - 16, 140, 16, IRON, INK, 2)
