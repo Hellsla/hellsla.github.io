@@ -222,7 +222,7 @@ The points $600\,\text{g}$ and $700\,\text{g}$ are above the line, and the diffe
 
 Among the measured points, the linear model holds over the range $100\text{–}500\,\text{g}$, and by extrapolation it can be assumed to hold also for smaller loads all the way to an unloaded spring, because the line passes approximately through the origin and an unloaded spring does not stretch.
 
-The loads $600\,\text{g}$ and $700\,\text{g}$ deviate from the line clearly more than the scatter of the measurements explains: the spring is overloaded, that is, stretched beyond its elastic range, so the extension is no longer directly proportional to the load and the spring may be left permanently stretched.
+The loads $600\,\text{g}$ and $700\,\text{g}$ deviate from the line clearly more than the scatter of the measurements explains: the linear range of the spring is exceeded, so the extension is no longer directly proportional to the load. If the load is increased further, the spring may stretch permanently.
 
 The line must not be extended to this range of loads.
 **Reasonableness:** The slope of the first part, $0.080\,\text{mm/g}$, corresponds to a spring under a small load (compare $8\,\text{mm}$ with a load of $100\,\text{g}$). If a line were fitted to all seven points, the slope would increase and the range $100\text{–}500\,\text{g}$ would be described worse.

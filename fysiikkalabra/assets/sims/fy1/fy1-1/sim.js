@@ -64,7 +64,9 @@ new p5((p) => {
   const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
   const smooth = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
   const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');                       // Finnish decimal comma inside LaTeX
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC);   // page language's decimal sign inside LaTeX
+  OBJ.forEach((o) => { o.lat = o.lat.replace(/\{,\}/g, DEC); });                  // the object values in the same decimal sign
   // how much of an object is shown: it fades in as its picture grows past a fraction of a pixel, and out as it passes 3 views wide
   const fadeIn = (S) => smooth(0.25, 0.7, S), fadeOut = (R) => 1 - smooth(3.0, 4.0, R);
 

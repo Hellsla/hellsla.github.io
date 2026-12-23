@@ -65,8 +65,8 @@ new p5((p) => {
       return { lam, i, n, d1, Q, d2, out: true, dev };
     });
     const red = rays[0], vio = rays[rays.length - 1];
-    const dP = red.out ? red.dev : 0, dV = vio.out ? vio.dev : 0;
-    return { A, a1, m, B1, B2, P, outL, outR, d0, rays, nP: red.n, nV: vio.n, dP, dV, dd: red.out && vio.out ? dV - dP : 0,
+    const dP = red.out ? red.dev : null, dV = vio.out ? vio.dev : null;
+    return { A, a1, m, B1, B2, P, outL, outR, d0, rays, nP: red.n, nV: vio.n, dP, dV, dd: red.out && vio.out ? dV - dP : null,
              ulosP: red.out, ulosV: vio.out, ulos: rays.filter((r) => r.out).length };
   };
 
