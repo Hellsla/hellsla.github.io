@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 09666e1310eb30bb
+CONTENT-HASH: f18511ddc758753c
 
 ## Blocking
 None.
 
 ## Polish
-None. Both items of the previous report are fixed.
+None.
 
 ## Checked
-- Recheck of the uncommitted fixes; the rest of the delta since f811d9ee was judged in the previous report (PASS) and has not changed.
-- unit.md: "At short wavelengths it fails: the predicted power grows without limit" is right for Rayleigh-Jeans, and agrees with the figure and with "the longer the wavelength, the closer".
-- teacher.md: "the infrared task" matches the task on infrared light from skin (2.898e-3/9.4e-6 = 308 K). The remaining mentions of thermal cameras (unit.md theory, teacher.md demonstration) are correct.
-- The rendered page was not opened.
-- Hash change d3e7f04d to 5c714c94: caused only by the WEST card (2025) in timeline.json. The unit's timeline shows only the modern-physics era (1895-1938), so neither this card nor the NIF card (2022) appears; the unit's own texts are unchanged since the PASS.
-- Delta 42feddc1..HEAD (C2). The unit's own files are unchanged; the card `geiger-marsden-1909` in timeline.json is shown here (modern-physics era). "Thin metal foils ... from a platinum reflector, roughly one in eight thousand" is right and agrees with fy14-atom-models.
+Delta review: only the changes since the previous PASS (`git diff origin/main`) and the text around them; not a full review. The page was not opened in a browser.
+
+Wien check in the `star` solution: 10 000 : 6000 = 1.667 and 483 : 1.67 = 289.2, so about 290 nm; the old 1.7 gave 284. The answer (289.8, given as 290 nm) is unchanged.

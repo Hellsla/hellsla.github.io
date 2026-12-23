@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8a40c16d69a40b5e
+CONTENT-HASH: 1540063fd06ca2a3
 
 ## Blocking
 None.
 
 ## Polish
-- Aurora distractor feedback: 'continuous spectrum' and 'spectral lines' are heavier than before for an early prediction. Suggested: 'would contain all colours, like sunlight. The aurora shows only certain sharp green and red colours of oxygen.'
+None.
 
 ## Checked
-- Delta review: diff f811d9ee..HEAD only. Aurora feedback in ennusta, city-lights feedback (the prompt already says 'clear nights', so the dropped comparison is not needed) and 'shines so brightly because it is enormous'.
-- Delta review: "your notes" is now "your notebook" in the reflection line of one Tarkista prompt (inquiry.json only since the last report). Natural in context, task and workload unchanged; no captures needed.
+Delta review only (diff origin/main..HEAD of this unit since its previous PASS, not the whole unit). 'Light nuclei' in model answer and criterion, the rewritten misconception paragraph (power per cubic metre against total power), the headline model answer, {}\cdot edits (source only). No browser rendering: the Python here lacks the markdown and playwright modules.

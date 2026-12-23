@@ -324,7 +324,7 @@
     },
     {
      "text": "$2.0\\ \\text{eV}$",
-     "feedback": "No level lies $2.0\\ \\text{eV}$ above the ground state: the smallest jump from $n = 1$ is $E_2 - E_1 = 10.2\\ \\text{eV}$. A photon below $13.6\\\\ \\\\text{eV}$ is absorbed only if its energy is exactly the difference between two levels, so this one passes through."
+     "feedback": "No level lies $2.0\\ \\text{eV}$ above the ground state: the smallest jump from $n = 1$ is $E_2 - E_1 = 10.2\\ \\text{eV}$. A photon below $13.6\\ \\text{eV}$ is absorbed only if its energy is exactly the difference between two levels, so this one passes through."
     },
     {
      "text": "$11.0\\ \\text{eV}$",

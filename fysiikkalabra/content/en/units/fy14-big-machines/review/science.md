@@ -1,6 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 58f7c7f235348d17
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 7a834250fd65f4d5
 
-1. Blocking: none
-2. Checked: Two boxes. Ohmic heating box: resistance falls with temperature, P = I^2 R falls for the same current; 20-30 million K matches the text and is LaTeX. Superconductor box: zero resistance, no resistive heating losses, long-lived strong field; consistent with the paragraph. Polish only: cryogenic cooling still costs power, but 'without huge electric power' is in line with the text and not misleading.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+- Delta review only (diff origin/main..4d202cbb, and the text around it); the rest of the unit was not judged again.
+- Recomputed v = 1.958·10^6 m/s. The answer 2.0 is 2.1 % off, so the 3 % tolerance accepts it; the two listed mistakes (1.384 and 0.0619) stay outside. The unit label changed only in typesetting.

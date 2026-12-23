@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8dec908a1f4c66c3
+CONTENT-HASH: e006801dde2c2cb9
 
 ## Blocking
 None.
 
 ## Polish
-- The next clause ("one that moves away with a slightly longer wavelength") and the check question under the paragraph hold under the same condition. The added bracket covers only the first case. Acceptable at this level (C).
+- inquiry.json:189, prompt "Sort each statement from the sources": two statements are not in Sources A-E. The invasion of Czechoslovakia is not in unit.md at all, and Source B gives physical objections, not distrust of a rival country. Both are fair history and the key is unaffected. Suggested: "Sort each statement."
 
 ## Checked
-- Delta: one bracket in *How Thomson scattering works*.
-- Recomputed for light observed at 90° (694 nm, v = 1.9·10^7 m/s, first-order Doppler): towards the detector only, −44 nm; equally fast along the beam as well, 0; faster along the beam, positive; against the beam as well, −83 nm. So the condition is right, and it is sufficient.
-- No contradiction with the predictions, `thomson-data` (widths for right-angle scattering), the checks or teacher.md: they use the width, which depends on random motion in all directions.
-- Sources: only en.wikipedia.org and physics.nist.gov were reachable. The bracket was checked by calculation.
-- Merge delta (3f43e997) against the version passed above (846961e11de443d9): only "your notes" became "your notebook" in the reflection line of one inquiry.json prompt; no physics, number, option or answer changes.
+- Delta review (diff against origin/main), plus the whole sorting task `fx-ic-sort`, which had not been visible before. The rest of the unit was not judged again.
+- The task's embedded JSON now parses (checked with Python, not in a browser): seven items, every answer is one of the two options.
+- Evidence: about 1 keV from scattered laser light (Source D); agreement with other methods where comparable (D); energy held for more than 10 ms (Source A), rightly marked as the Soviet team's own measurement. All three are measurements of the plasma.
+- Circumstance: invasion of August 1968, the accompanying rule and being watched (Source C), distrust, the Soviet co-author Sannikov (D). None measures the plasma. Exactly one right option for each item, and the feedback fits.
+- keV task recomputed: T = 1.160·10^7 K. 12 is 3.4 % off, outside the 2 % tolerance, and the solution no longer offers it.
+- Magnetic method measures the plasma's total energy, ions included: right, the same in unit.md:33 and the feedback; the runaway-electron argument still follows.

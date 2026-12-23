@@ -1,7 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 58f7c7f235348d17
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 7a834250fd65f4d5
 
-1. Blocking: none
-   Polish: none. Both boxes are short, answerable from the paragraph just read, and well placed.
-2. Checked: each added box for answerability from the preceding paragraph, one idea, short, question last, answer teaches the reason, position (not inside derivation, worked example or list; not pre-empting the next paragraph), duplication with inquiry.json, reading level.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+- Delta review (git diff origin/main HEAD of this unit and the shared fy14 assets it uses); judged from the source and diff, no page captures.
+- beam-speed: tolerance 0.03 is relative (templates/virhe.js), so the correctly rounded 2.0 (2.1 % from 1.958) is now accepted.
