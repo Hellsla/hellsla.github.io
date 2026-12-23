@@ -1,6 +1,6 @@
 # FY9, osa 3: kuvaluonnokset ja pienet korjaukset, NYT/UUSI (2026-12-23)
 
-Tunnukset ovat samat kuin raportissa `FY9-3.md`. **Tila:** opettaja hyväksyi tekstit ja kuvat 2026-12-23 (B 857, `docs/hyvaksynnat.md`). Kuvat S3, T1 ja M5 piirrettiin sen jälkeen uudelleen mainin tiiviiseen asetteluun (B 764), ja opettaja hyväksyi ne siinä samana päivänä (B 870).
+Tunnukset ovat samat kuin raportissa `FY9-3.md`. **Tila:** opettaja hyväksyi tekstit ja kuvat 2026-12-23 (B 857, `docs/hyvaksynnat.md`). Kuvat S3, T1 ja M5 piirrettiin sen jälkeen uudelleen mainin tiiviiseen asetteluun (B 764), ja opettaja hyväksyi ne siinä samana päivänä (B 870). M5:n ω-nimiötä siirrettiin vielä hieman, koska `check_layout.py` löysi sen B̄:n päältä (vakiohyväksyntä A2; `kuvat/FY9-3-M5-omega.png`, ylhäällä ennen, alhaalla jälkeen).
 
 Ei mukana: M6 (kuvaajan vaihtotekstin linja, opettaja päättää) sekä T6, M12 ja M13 (merkintätapa ja pyöristystarkkuus).
 

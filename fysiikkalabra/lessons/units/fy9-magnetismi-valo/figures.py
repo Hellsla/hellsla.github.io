@@ -168,7 +168,7 @@ def _mv_generaattori(f):
     iline(f, "M1,33 H63", Q, 1.2, "3 2.5")
     it(f, 25, 24, r"A", "middle", 12, 10)
     iline(f, "M56.8,41.7 A5.5,10 0 1 1 59.4,31.3", O, 2); iline(f, "M62.7,28.0 L59.4,31.3 L57.0,27.3", O, 2)
-    it(f, 50, 17, r"\omega", "middle", 12, 11); it(f, 42, 8, r"\overline{B}", "middle", 12, 14)
+    it(f, 57, 17, r"\omega", "middle", 12, 11); it(f, 42, 8, r"\overline{B}", "middle", 12, 14)
 
 
 def _mv_rajapinta(f, y=32):
