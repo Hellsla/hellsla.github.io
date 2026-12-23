@@ -14,7 +14,7 @@
        {"p": "**B** molemmat yhtä aikaa", "f": false},
        {"p": "**C** teräskappale ensin", "f": false},
        {"p": "**D** magneetti tarttuu kupariin eikä putoa", "f": false},
-       {"p": "**Oikein: C.** Vain liikkuva magneetti muuttaa vuota putken seinässä, joten vain sitä jarrutetaan."}
+       {"p": "**Oikein: C.** Vain liikkuva magneetti muuttaa putken läpi kulkevaa vuota, joten vain sitä jarrutetaan."}
      ],
      "right": [{"fig": "kalvo/two-bodies", "f": false}],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kupari ei ole ferromagneettinen aine."},
@@ -75,14 +75,16 @@
 
     {"type": "muistiinpano", "id": "energia", "title": "Minne energia menee?", "pen": true,
      "left": [
-       {"p": "Potentiaalienergia muuttuu liike-energiaksi ja putken sisäenergiaksi:", "f": false},
+       {"p": "Potentiaalienergia muuttuu liike-energiaksi ja putken sisäenergiaksi (ilmanvastus jätetään huomiotta):", "f": false},
        {"math": "mgh = \\tfrac{1}{2} m v^2 + Q", "f": "q"},
        {"math": "Q = mgh - \\tfrac{1}{2} m v^2", "main": true, "f": "q"},
        {"p": "Tasaisella vauhdilla $F = mg$, ja jarrutuksen teho on", "f": "p"},
        {"math": "P = F v", "main": true, "f": "p"},
-       {"symbols": [["$Q$", "sisäenergia ($\\text{J}$)"], ["$F$", "voima ($\\text{N}$)"], ["$v$", "vauhti ($\\text{m/s}$)"]], "f": "p"}
+       {"p": "$Q$ sisäenergian kasvu ($\\text{J}$)", "f": "p"},
+       {"p": "$F$ voima ($\\text{N}$), $v$ vauhti ($\\text{m/s}$)", "f": "p"}
      ],
-     "right": [{"fig": "fy7-6/energy", "f": false}]},
+     "right": [{"fig": "fy7-6/energy", "f": false}],
+     "notes": "Kuvaajan lähtötiedot: magneetin massa $20\\,\\text{g}$, putken pituus $1{,}00\\,\\text{m}$."},
 
     {"type": "esimerkki", "id": "esim1", "title": "Magneetti kupariputkessa", "box": "Esimerkki 1", "pen": false, "cols": "c64",
      "left": [
