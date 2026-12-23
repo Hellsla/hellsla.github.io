@@ -369,7 +369,8 @@
      "f": false
     },
     {
-     "p": "Part warms the room, part leaves with the flue gases."
+     "p": "Part warms the room, part leaves with the flue gases.",
+     "f": "v"
     },
     {
      "p": "Next: what society produces its energy with."
@@ -377,8 +378,8 @@
    ],
    "right": [
     {
-     "fig": "fy2-5/energia",
-     "f": false
+     "fig": "kalvo/boiler",
+     "f": "v"
     }
    ]
   }

@@ -78,13 +78,14 @@
      "p": "**What is useful depends on the purpose of the device.** The purpose of a heater is to heat, so its heat is useful."
     },
     {
-     "p": "The purpose of a bulb is to give light, so its heat is a loss."
+     "p": "The purpose of a bulb is to give light, so its heat is a loss.",
+     "f": "h"
     }
    ],
    "right": [
     {
      "f": false,
-     "fig": "kalvo/lamp"
+     "fig": "kalvo/lamp-purpose"
     }
    ]
   },
@@ -111,7 +112,8 @@
      "f": false
     },
     {
-     "p": "**C is right:** about $25\\,\\%$ in steady highway driving."
+     "p": "**C is right:** about $25\\,\\%$ in steady highway driving.",
+     "f": "v"
     }
    ],
    "notes": "The value is typical of steady highway driving; in city driving the efficiency is lower.",
@@ -186,11 +188,12 @@
     },
     {
      "math": "P_\\text{o} = P_\\text{a} + P_\\text{h}",
-     "main": true
+     "main": true,
+     "f": "h"
     },
     {
      "p": "$E_\\text{h}$ and $P_\\text{h}$ are the losses.",
-     "f": false
+     "f": "h"
     },
     {
      "p": "When the efficiency is known:"

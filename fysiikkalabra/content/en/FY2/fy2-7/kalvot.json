@@ -350,7 +350,7 @@
      "f": "a"
     },
     {
-     "math": "E_\\text{loss} = E_\\text{sent} - E_\\text{arrived} \\approx {n:ha:2}\\,\\text{MWh}",
+     "math": "\\begin{aligned} E_\\text{loss} &= E_\\text{sent} - E_\\text{arrived} \\\\ &= 245\\,\\text{MWh} - 222.95\\,\\text{MWh} \\approx {n:ha:2}\\,\\text{MWh} \\end{aligned}",
      "f": "b"
     },
     {

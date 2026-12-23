@@ -24,5 +24,9 @@
  "Kaavakuva: kahvinkeitin kuluttaa kuukaudessa 3,6 kWh.": "Diagram: the coffee maker uses 3.6 kWh in a month.",
  "Pylväskaavio: hiustenkuivain 5 minuutissa 0,15 kWh, 10 W:n lamppu vuorokaudessa 0,24 kWh.": "Bar chart: a hair dryer 0.15 kWh in 5 minutes, a 10 W lamp 0.24 kWh in a day.",
  "kuivain 5 min": "dryer 5 min",
- "lamppu 24 h": "lamp 24 h"
+ "lamppu 24 h": "lamp 24 h",
+ "kuivain": "dryer",
+ "5 min": "5 min",
+ "lamppu": "lamp",
+ "24 h": "24 h"
 }

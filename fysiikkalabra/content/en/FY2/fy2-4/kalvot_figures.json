@@ -26,5 +26,6 @@
  "Kaavakuva: porakoneen moottori ottaa 120 kJ, antaa 96 kJ liikettä, ja häviöt ovat 24 kJ.": "Diagram: the motor of a drill takes in 120 kJ and gives 96 kJ of motion; the losses are 24 kJ.",
  "Pylväs: hehkulampun 60 W:sta 3 W on valotehoa ja 57 W lämpötehoa.": "Bar: of the 60 W of an incandescent bulb, 3 W is light and 57 W heat.",
  "valo ": "light ",
- "lämpö ": "heat "
+ "lämpö ": "heat ",
+ "liikkeeseen: ": "to motion: "
 }

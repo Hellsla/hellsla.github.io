@@ -61,7 +61,7 @@
    ],
    "right": [
     {
-     "fig": "fy2-6/plants",
+     "fig": "kalvo/plants",
      "f": false
     }
    ]
@@ -466,7 +466,7 @@
      "f": false
     },
     {
-     "p": "Its average power in 2024 was about $2.30\\,\\text{GW}$."
+     "p": "Its average power in 2024 was only about $2.30\\,\\text{GW}$, because the wind varies and the power stations do not run at rated power all the time."
     },
     {
      "p": "Next: energy production, the environment and the climate."
