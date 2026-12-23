@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 53f6859c0484131a
+CONTENT-HASH: 83efc417651dd783
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy6-6-theory-1280-2 — the heading "Vastuksen lämpeneminen tasaantuu" is separated from its paragraph by a blank gap of about 80 px beside the photo and graph — keep the heading with its paragraph.
+- [Minor] sim canvas, 360 px — the new vignette and shadows are subtle; the arrows on the wires stay small (unchanged from before). No action needed.
 
 ## Checked
-- fy6-6-theory-1280-2: "Paahtimen teho on $900\,\text{W}$, kun jännite on $230\,\text{V}$." is clear plain Finnish, renders in LaTeX, and the photo, chart and graph are intact.
-- inquiry.json "Todellisessa lasissa" judged from the diff; its opened state was not viewed (one plain word).
+- Delta (sim.js drawing only): docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-6-ennen-jalkeen.png (before/after at 360, 390 and 1280 px, series and parallel, start and heated states), review/shots/fy6-6-sim-390.png, fy6-6-sim-1280.png.
+- The layout survived: no clipping, labels and LaTeX readouts unchanged and legible, the coil, water and thermometer read clearly. The thermometer column, the power and temperature bars and the circuit arrows keep their colours and positions, so velocity, force and energy colour conventions are unaffected.
+- The glow and shadow are smooth and do not hide any label. The page text, figures and exercises were not changed and not reopened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
