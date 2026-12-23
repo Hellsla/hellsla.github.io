@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 321bf51bf0ac4d06
+CONTENT-HASH: afd14e48ba4f073d
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY7/fy7-1/inquiry.json:272 — "Lähellä magneettia magneetin kenttä on paljon suurempi": at the nearest point, 10 cm, it is 30 µT against 14 µT — "noin kaksi kertaa niin suuri".
-- lessons/FY7/fy7-1/lesson-answers.py:41 — comment: θ(16 cm) 22,9° and θ(24 cm) 6,2° should be 22,8° and 6,6°. No student text uses them.
+- inquiry.json:354 — "Kulma pohjoisesta on itäkomponentin ja pohjoiskomponentin suhde": the ratio is the tangent of the angle — "Kulman tangentti on itäkomponentin ja pohjoiskomponentin suhde".
+- inquiry.json:268 — "kokonaiskentän suuntaiseksi eli kenttäviivan suuntaiseksi": in exp-1 the needle does not follow the drawn lines, which are the magnet's own — "kokonaiskentän kenttäviivan suuntaiseksi".
+- lesson.md:86 — "Kuumenna rautaa riittävän kuumaksi" reads as an instruction to heat iron to 770 °C — "Kun rauta kuumennetaan riittävän kuumaksi, noin …".
+- lesson.md:113 — the caption does not say that each filing becomes magnetised, which is why it turns — "Jokainen pieni rautahippu magnetoituu ja kääntyy kentän suuntaan".
 
 ## Checked
-- Round 2: the diff since round 1 is inquiry.json lines 57, 62 and 187 only. All three now say inverse proportionality (ratio 2), which is right, next to the inverse square (4) and the model (10.4); no direct-proportion wording is left. The items below are from round 1, on unchanged content.
-- All numbers recomputed with my own two-pole model. exp-1: B_m 30.0 / 15.5 / 9.15 / 2.87 µT, θ 65.0 / 47.9 / 33.2 / 11.6°. Ratio 10.449, so the answer 10.4 is right, and 10.3 from the readouts is accepted.
-- exp-2: θ = 90, 13.3, −90, 166.7, 90° at φ = 0, 45, 90, 135, 180°.
-- Worked example 17.9 → 18 µT, total 22.7 µT; B_h 14.3 and B_v 50.0 µT; error task 22.8 µT, 52.1°; transfer 37.6° with mistakes 55.0, 59.0, 52.4°; exit ticket 5000 µT, 96.
-- Simulation code: pole model, field-line tracing and mirroring, needle dynamics and simState implement the stated model; its limits are in the model box.
-- Changed drag code, run on this preview at 390 and 1280 px: the compass follows the pointer, and with φ disabled a drag changes only r.
-- Experiments isolate r and φ; each choice task has exactly one correct option. No para- or diamagnetism is taught.
-- Figures: vector-sum and inclination are to scale; compasses, field arrows, domains and Earth's S pole are right; two-magnets shows like poles without arrows.
-- Clear-Finnish text: the shortened sentences and the key concepts keep the physics (poles, domains, field-line direction, Earth's pole, units).
+- Option figures judged from the shared generator and the Finnish captures (this version has no captures of them): needle west, south, north, east, each as its option says.
+- The figures differ only in the needle, use the same pole colours as the simulation and give no verdict.
+- Prediction 2 has exactly one correct option: my two-pole model gives θ = −90° at φ = 90° without Earth's field; the three distractors are wrong for the reasons their feedback gives.
+- Exp-1 recomputed: B_m 30.0 / 15.5 / 9.15 / 2.87 µT, θ 65.0 / 47.9 / 33.2 / 11.6° at 10/12/14/20 cm; ratio 10.45 (10.3 from the readouts, inside the tolerance).
+- Exp-2 recomputed: θ = 90°, 13°, −90°, 167°, 90° at φ = 0°, 45°, 90°, 135°, 180°.
+- virhe 22.8 µT, 52.1°; siirto 37.6° with mistakes 55.0°, 59.0°, 52.4°; B_h 14.3 and B_v 50.0 µT; total of 14 and 20 µT 24.4 µT at 55.0°.
+- sim.js on disk (code read, not run this round) uses the same two-pole field and scale as my model.
+- Shared drag helper with this sim (code read): r and φ are clamped and snapped to the sliders, φ wraps over 360°, and a slider locked by an experiment is not written, so both experiments still isolate their varied parameter; the howto text agrees.

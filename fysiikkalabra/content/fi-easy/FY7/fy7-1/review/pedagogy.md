@@ -1,14 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 321bf51bf0ac4d06
+CONTENT-HASH: afd14e48ba4f073d
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/fi-easy/FY7/fy7-1/lesson.md:82 — "erinimisen navan kaltainen" is hard to parse. — "Jos magneetin pohjoisnapa on lähellä rautaa, raudan lähempään päähän syntyy etelänapa. Erinimiset navat vetävät toisiaan, joten magneetti vetää rautaa."
+- content/fi-easy/FY7/fy7-1/lesson.md:86 — "Kuumenna rautaa riittävän kuumaksi ..." reads as an instruction to the student. — "Jos rauta kuumennetaan noin $770\,{}^\circ\text{C}$:n lämpötilaan, alkeisalueiden järjestys menee sekaisin ja ferromagnetismi katoaa."
+- content/fi-easy/FY7/fy7-1/inquiry.json:57,66,70 — "$2{,}9\,\mu\text{T}$:iin": the illative of "mikrotesla" is "mikroteslaan". — "$2{,}9\,\mu\text{T}$:aan".
+- content/fi-easy/FY7/fy7-1/inquiry.json:62 — "nopeammin kuin kääntäen verrannollisesti etäisyyteen tai sen neliöön" is too heavy for plain language. — "Magneetin kenttä heikkenee hyvin nopeasti, nopeammin kuin etäisyyden neliön mukaan."
+- content/fi-easy/FY7/fy7-1/inquiry.json:304 — "Etsi virhe" reuses the worked example's 14 and 18 µT, so the answer is shown just above. — Use new numbers, e.g. 14 µT and 25 µT.
 
 ## Checked
-- Built on the Finnish full review; checked what selkosuomi changes: Prediction 2 prompt, choices, feedback and the four figure descriptions keep the same physics in shorter sentences, and the direction words match each drawing.
-- 390 px Predict capture: the option figures are legible, "pohjoinen" labelled, no verdict or field line before commitment.
-- sim.js drag now respects locked sliders (shared code).
-- Not reopened: captures of unchanged theory, example and simulation views.
+- Full packet: lesson, inquiry sequence, exit ticket, sim-spec; path and slot goals hold; hash identical at start and end.
+- The packet's captures predate the picture options, so Ennuste 2 was rendered from the current preview at 360 px: four distinct needle directions, legible, no sideways scroll.
+- Each picture matches its option text and feedback; nothing marks the correct one.
+- Predictions are refutable by the locked-variable experiments; nothing disclosed before commitment.
+- Simulation: dragging the compass north of the magnet at 390 px gives a sensible reading; no page errors.
+- Glossary terms are consistent; workload fits one lesson. Exercises not judged.
