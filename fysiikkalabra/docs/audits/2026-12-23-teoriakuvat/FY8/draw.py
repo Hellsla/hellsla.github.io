@@ -61,8 +61,9 @@ def pysaytys():
     for x, y in ((230, 120), (290, 160)):
         particle(f, x, y, "-"); f.arrow(x + 16, y, x + 64, y, COLD, 3, 12)
     f.tex(290, 26, r"\text{valo}", "start", HEAT)
-    f.tex(140, 140, r"\text{katodi}", "end")
-    f.tex(460, 140, r"\text{anodi}", "start")
+    f.line(102, 140, 156, 140, MUTED, 1.5); f.line(444, 140, 498, 140, MUTED, 1.5)   # sanat putken ulkopuolelle
+    f.tex(96, 140, r"\text{katodi}", "end")
+    f.tex(504, 140, r"\text{anodi}", "start")
     f.tex(370, 118, r"e^-", "middle", COLD)
     # piiri
     yw = 290

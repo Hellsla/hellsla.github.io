@@ -69,13 +69,14 @@ def charge(f, x, y, sign, r=24):
 
 
 def kolme_varausta():
-    """Varaukset +2q, +q ja ±q, välit yhtä suuret: F1 : F2 = 2 : 1 (Coulombin laki)."""
-    F1, F2 = 140.0, 70.0
-    f = Fig("tk6-kolme", 600, "Kaksi tilannetta, voimanuolet mittakaavassa. Kummassakin kolme varausta on suoralla yhtä "
-            "etäällä toisistaan: vasemmalla +2q, keskellä tarkasteltava varaus +q ja oikealla kolmas varaus. Ylemmässä "
-            "kolmas varaus on +q: vasemman varauksen voima F1 osoittaa oikealle ja oikean voima F2 vasemmalle. F1 on kaksi "
-            "kertaa niin pitkä kuin F2, ja niiden summa F osoittaa oikealle ja on yhtä pitkä kuin F2. Alemmassa kolmas "
-            "varaus on −q: molemmat voimat osoittavat oikealle, ja summa F on niiden pituuksien summa.")
+    """Varaukset +2q, +q ja ±q, välit yhtä suuret: F1 : F2 = 2 : 1 (Coulombin laki). Voimanuolet alkavat varauksen reunasta."""
+    F1, F2, r = 110.0, 55.0, 24.0
+    f = Fig("tk6-kolme", 470, "Kaksi tilannetta, voimanuolet mittakaavassa. Kummassakin kolme varausta on suoralla yhtä "
+            "etäällä toisistaan: vasemmalla +2q, keskellä tarkasteltava varaus +q ja oikealla kolmas varaus. Voimanuolet "
+            "alkavat keskimmäisestä varauksesta. Ylemmässä kolmas varaus on +q: vasemman varauksen voima F1 osoittaa "
+            "oikealle ja oikean voima F2 vasemmalle. F1 on kaksi kertaa niin pitkä kuin F2. Alemmassa kolmas varaus on −q: "
+            "molemmat voimat osoittavat oikealle. Kummankin tilanteen alla sama varaus on piirretty uudelleen ja siihen "
+            "summavoima F, joka osoittaa oikealle: ylemmässä se on yhtä pitkä kuin F2, alemmassa voimien pituuksien summa.")
     xl, xm, xr = 70, 250, 430
 
     def panel(y, sign, title):
@@ -85,18 +86,28 @@ def kolme_varausta():
         charge(f, xl, cy, "+"); charge(f, xm, cy, "+"); charge(f, xr, cy, sign)
         f.tex(xl, cy - 44, r"+2q", "middle"); f.tex(xm, cy - 44, r"+q", "middle")
         f.tex(xr, cy - 44, r"+q" if sign == "+" else r"-q", "middle")
-        f.line(xm, cy + 26, xm, y + 260, MUTED, 1.5, "5 5")
-        f.arrow(xm, y + 146, xm + F1, y + 146, INK, 5, 18); f.tex(xm + F1 + 12, y + 146, r"\overline{F}_1", "start")
-        d = -F2 if sign == "+" else F2
-        f.arrow(xm, y + 188, xm + d, y + 188, IRON, 5, 18)
-        f.tex(xm + d + (-12 if d < 0 else 12), y + 188, r"\overline{F}_2", "end" if d < 0 else "start", IRON)
-        total = F1 + d
-        f.arrow(xm, y + 244, xm + total, y + 244, GREEN, 7, 22)
-        f.tex(xm + total + 14, y + 244, r"\overline{F}", "start", GREEN)
+        if sign == "+":
+            f.arrow(xm + r, cy, xm + r + F1, cy, INK, 5, 18)
+            f.arrow(xm - r, cy, xm - r - F2, cy, IRON, 5, 18)
+            f.tex(xm + r + F1 - 12, cy + 30, r"\overline{F}_1", "middle")
+            f.tex(xm - r - F2 + 12, cy + 30, r"\overline{F}_2", "middle", IRON)
+            total = F1 - F2
+        else:
+            dy = 9.0
+            x0 = xm + math.sqrt(r * r - dy * dy)
+            f.arrow(x0, cy - dy, x0 + F1, cy - dy, INK, 5, 16)
+            f.arrow(x0, cy + dy, x0 + F2, cy + dy, IRON, 5, 16)
+            f.tex(x0 + F1 - 8, cy - 36, r"\overline{F}_1", "middle")
+            f.tex(x0 + F2 - 8, cy + 38, r"\overline{F}_2", "middle", IRON)
+            total = F1 + F2
+        sy = cy + 86
+        charge(f, xm, sy, "+")
+        f.arrow(xm + r, sy, xm + r + total, sy, GREEN, 7, 22)
+        f.tex(xm + r + total + 14, sy, r"\overline{F}", "start", GREEN)
 
     panel(0, "+", r"\text{Vastakkaiset voimat}")
-    f.line(12, 296, 588, 296, RULE, 1.5, "6 6")
-    panel(312, "-", r"\text{Samansuuntaiset voimat}")
+    f.line(12, 228, 588, 228, RULE, 1.5, "6 6")
+    panel(244, "-", r"\text{Samansuuntaiset voimat}")
     return f.svg()
 
 

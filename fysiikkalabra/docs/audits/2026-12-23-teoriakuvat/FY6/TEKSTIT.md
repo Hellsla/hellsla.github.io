@@ -30,7 +30,7 @@ NYT: (ei lausetta; nykyinen sääntölause säilyy ennallaan)
 
 UUSI: ”Kuvassa keskimmäiseen varaukseen vaikuttavat voimat ovat ylemmässä tilanteessa vastakkaissuuntaiset ja alemmassa samansuuntaiset.”
 
-**Vaihtoteksti:** Kaksi tilannetta, voimanuolet mittakaavassa. Kummassakin kolme varausta on suoralla yhtä etäällä toisistaan: vasemmalla +2q, keskellä tarkasteltava varaus +q ja oikealla kolmas varaus. Ylemmässä kolmas varaus on +q: vasemman varauksen voima F1 osoittaa oikealle ja oikean voima F2 vasemmalle. F1 on kaksi kertaa niin pitkä kuin F2, ja niiden summa F osoittaa oikealle ja on yhtä pitkä kuin F2. Alemmassa kolmas varaus on −q: molemmat voimat osoittavat oikealle, ja summa F on niiden pituuksien summa.
+**Vaihtoteksti:** Kaksi tilannetta, voimanuolet mittakaavassa. Kummassakin kolme varausta on suoralla yhtä etäällä toisistaan: vasemmalla +2q, keskellä tarkasteltava varaus +q ja oikealla kolmas varaus. Voimanuolet alkavat keskimmäisestä varauksesta. Ylemmässä kolmas varaus on +q: vasemman varauksen voima F1 osoittaa oikealle ja oikean voima F2 vasemmalle. F1 on kaksi kertaa niin pitkä kuin F2. Alemmassa kolmas varaus on −q: molemmat voimat osoittavat oikealle. Kummankin tilanteen alla sama varaus on piirretty uudelleen ja siihen summavoima F, joka osoittaa oikealle: ylemmässä se on yhtä pitkä kuin F2, alemmassa voimien pituuksien summa.
 
 **Nimiöt:** $\text{Vastakkaiset voimat}$ · $+2q$ · $+q$ · $\overline{F}_1$ · $\overline{F}_2$ · $\overline{F}$ · $\text{Samansuuntaiset voimat}$ · $-q$
 
