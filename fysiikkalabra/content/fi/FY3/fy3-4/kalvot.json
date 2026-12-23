@@ -1,0 +1,507 @@
+{
+ "title": "Paine ja hydrostaattinen paine",
+ "calc": {
+  "p60": "60/2.0e-4/1000",
+  "pool": "1000*9.81*2.0/1000",
+  "over10": "1000*9.81*10/1000",
+  "over20": "1000*9.81*20/1000",
+  "p10": "101+1000*9.81*10/1000",
+  "p20": "101+1000*9.81*20/1000",
+  "ex_overk": "1000*9.81*12.0/1000",
+  "ex_p": "101+1000*9.81*12.0/1000",
+  "ex_F": "1000*9.81*12.0*150e-4/1000",
+  "dam": "1000*9.81*30/1000",
+  "virhe": "1000*9.81*3.0/1000"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · luku 4",
+   "fig": "kalvo/title",
+   "keys": [
+    "Paine: **voima alaa kohti**, $p = F/A$",
+    "Nesteessä paine kasvaa **syvyyden** mukana",
+    "Miksi padon muuri on pohjalta paksu?"
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Minkä muotoisen padon rakentaisit?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Vesi on vasemmalla. Patoa vasten on samaa vettä koko syvyydeltä.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/dam-a"
+      },
+      {
+       "fig": "kalvo/dam-b"
+      },
+      {
+       "fig": "kalvo/dam-c",
+       "right": true
+      },
+      {
+       "fig": "kalvo/dam-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** pohjalta paksu. Syvemmällä vesi painaa muuria voimakkaammin."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Perusteluun palataan patokalvolla."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "paine",
+   "title": "Paine",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Paine** on pintaa vastaan kohtisuora voima jaettuna pinta-alalla.",
+     "f": false
+    },
+    {
+     "math": "p = \\frac{F}{A}",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$p$",
+       "paine ($\\text{Pa}$)"
+      ],
+      [
+       "$F$",
+       "voima ($\\text{N}$)"
+      ],
+      [
+       "$A$",
+       "pinta-ala ($\\text{m}^2$)"
+      ]
+     ]
+    },
+    {
+     "p": "$1\\,\\text{Pa} = 1\\,\\text{N/m}^2$, $\\ 1\\,\\text{kPa} = 1000\\,\\text{Pa}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bricks",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "ala",
+   "title": "Sama voima, eri ala",
+   "box": "Ajattele",
+   "left": [
+    {
+     "fig": "kalvo/snow",
+     "f": false
+    },
+    {
+     "p": "Miksi sukset kantavat hangella, mutta kengät uppoavat?",
+     "f": false
+    },
+    {
+     "p": "Sama paino, suurempi ala: **pienempi paine**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tack",
+     "f": false
+    },
+    {
+     "p": "Miksi nasta uppoaa seinään kärki edellä?",
+     "f": false
+    },
+    {
+     "p": "Sama voima, pienempi ala: **suurempi paine**."
+    }
+   ],
+   "notes": "Kysy parit ensin. Korosta: paine ja voima ovat eri suureet."
+  },
+  {
+   "type": "pohdi",
+   "id": "laske",
+   "title": "Kuinka suuri paine?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Voima $60\\,\\text{N}$ kohdistuu pinta-alalle $2{,}0\\,\\text{cm}^2$.",
+     "f": false
+    },
+    {
+     "p": "Muunnos: $2{,}0\\,\\text{cm}^2 = 2{,}0 \\cdot 10^{-4}\\,\\text{m}^2$"
+    },
+    {
+     "math": "p = \\frac{F}{A} = \\frac{60\\,\\text{N}}{2{,}0 \\cdot 10^{-4}\\,\\text{m}^2}"
+    },
+    {
+     "math": "p = {n:p60:2}\\,\\text{kPa}",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/press60",
+     "f": false
+    }
+   ],
+   "notes": "Yleinen virhe: $1\\,\\text{cm}^2$ on $10^{-4}\\,\\text{m}^2$, ei $10^{-2}\\,\\text{m}^2$."
+  },
+  {
+   "type": "tilanne",
+   "id": "patsas",
+   "title": "Mistä nesteen paine syntyy?",
+   "box": "Päättele",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Vaakasuoraa pintaa, jonka ala on $A$, painaa sen yläpuolinen **vesipatsas**.",
+     "f": false
+    },
+    {
+     "p": "Massa: $m = \\rho V = \\rho A h$"
+    },
+    {
+     "p": "Paino: $G = mg = \\rho A h g$"
+    },
+    {
+     "math": "p = \\frac{G}{A} = \\frac{\\rho A h g}{A} = \\rho g h",
+     "main": true
+    },
+    {
+     "p": "Ala supistuu pois. Tämä on **hydrostaattinen paine**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/column",
+     "f": false
+    }
+   ],
+   "notes": "Anna oppilaiden ehdottaa seuraava rivi ennen paljastusta. Kaasussa paine syntyy hiukkasten törmäyksistä seinämään."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Paine nesteessä",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Paine nesteessä syvyydessä $h$:",
+     "f": false
+    },
+    {
+     "math": "p = p_0 + \\rho g h",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$p_0$",
+       "paine pinnalla"
+      ],
+      [
+       "$\\rho$",
+       "nesteen tiheys"
+      ],
+      [
+       "$g$",
+       "$9{,}81\\,\\text{m/s}^2$"
+      ],
+      [
+       "$h$",
+       "syvyys pinnasta"
+      ]
+     ]
+    },
+    {
+     "p": "$\\rho g h$ = **hydrostaattinen paine** eli **ylipaine** $\\Delta p$"
+    },
+    {
+     "p": "Ilmanpaine: noin $101\\,\\text{kPa}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/graph",
+     "f": false
+    }
+   ],
+   "notes": "Kuvaaja on suora: vakiotermi on pinnan paine, kulmakerroin ρg."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "saanto",
+   "title": "Paine levossa olevassa nesteessä",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Riippuu vain **syvyydestä**, **tiheydestä** ja **pinnan paineesta**, ei astian muodosta.",
+     "f": false
+    },
+    {
+     "p": "Vaikuttaa **joka suuntaan** yhtä suurena."
+    },
+    {
+     "p": "Paineen aiheuttama voima on **kohtisuorassa** pintaa vastaan."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/shapes",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "putki",
+   "title": "Kapea putki vai leveä allas?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Altaassa on paljon enemmän vettä. Kummassa paine pohjalla on suurempi?",
+     "f": false
+    },
+    {
+     "p": "**Yhtä suuri.** Syvyys ja tiheys ovat samat."
+    },
+    {
+     "math": "\\rho g h = 1000\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 2{,}0\\,\\text{m}"
+    },
+    {
+     "math": "\\rho g h \\approx {n:pool:2}\\,\\text{kPa}"
+    },
+    {
+     "p": "Suurempi paino jakautuu suuremmalle alalle."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tube-pool",
+     "f": false
+    }
+   ],
+   "notes": "Äänestys ensin: putki, allas vai yhtä suuri."
+  },
+  {
+   "type": "pohdi",
+   "id": "syvemmalle",
+   "title": "Kaksinkertaistuuko paine?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Mittari lasketaan $10\\,\\text{m}$:n syvyydestä $20\\,\\text{m}$:n syvyyteen.",
+     "f": false
+    },
+    {
+     "math": "p_{10} = 101\\,\\text{kPa} + {n:over10:2}\\,\\text{kPa} \\approx {n:p10:3}\\,\\text{kPa}"
+    },
+    {
+     "math": "p_{20} = 101\\,\\text{kPa} + {n:over20:3}\\,\\text{kPa} \\approx {n:p20:3}\\,\\text{kPa}"
+    },
+    {
+     "p": "**Ei.** Vain ylipaine $\\rho g h$ kaksinkertaistuu."
+    },
+    {
+     "p": "Noin $10\\,\\text{m}$ vettä lisää yhden ilmanpaineen."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/depths",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Kysy ennuste ennen kuin säädät."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim1",
+   "title": "Sukeltaja ja ikkuna",
+   "box": "Esimerkki 1",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Sukeltaja on järvessä $12{,}0\\,\\text{m}$:n syvyydessä tarkkailuhuoneen ikkunan vieressä. Ilmanpaine on $101\\,\\text{kPa}$, ja järven veden tiheys on $1{,}00 \\cdot 10^3\\,\\text{kg/m}^3$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Mikä on paine sukeltajan ympärillä?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka suuren voiman paine-ero kohdistaa ikkunaan, jonka ala on $150\\,\\text{cm}^2$? Huoneessa on normaalipaine.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/window",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Ratkaisu: sukeltaja ja ikkuna",
+   "box": "Ratkaisu 1",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Kokonaispaine = ilmanpaine + veden paine"
+    },
+    {
+     "math": "p = p_0 + \\rho g h"
+    },
+    {
+     "math": "\\rho g h = 1000\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 12{,}0\\,\\text{m} = {n:ex_overk:5}\\,\\text{kPa}"
+    },
+    {
+     "math": "p = 101\\,\\text{kPa} + {n:ex_overk:5}\\,\\text{kPa} \\approx {n:ex_p:3}\\,\\text{kPa}"
+    },
+    {
+     "h": "b) Ilmanpaineet kumoutuvat, jäljelle jää ylipaine"
+    },
+    {
+     "math": "F = \\rho g h \\cdot A",
+     "main": true
+    },
+    {
+     "p": "$A = 150\\,\\text{cm}^2 = 0{,}0150\\,\\text{m}^2$"
+    },
+    {
+     "math": "F = {n:ex_overk:5}\\,\\text{kPa} \\cdot 0{,}0150\\,\\text{m}^2 \\approx {n:ex_F:3}\\,\\text{kN}"
+    },
+    {
+     "answer": "$p \\approx {n:ex_p:3}\\,\\text{kPa}$ ja $F \\approx {n:ex_F:3}\\,\\text{kN}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/window-force",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: noin $10\\,\\text{kPa/m} \\cdot 12\\,\\text{m} + 101\\,\\text{kPa} \\approx 220\\,\\text{kPa}$. Voima vastaa noin $180\\,\\text{kg}$:n painoa."
+  },
+  {
+   "type": "tilanne",
+   "id": "pato",
+   "title": "Takaisin patoon",
+   "box": "Sovellus",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Ilmanpaine vaikuttaa muuriin **molemmilta puolilta**.",
+     "f": false
+    },
+    {
+     "p": "Muuria kuormittaa vain veden ylipaine $\\rho g h$."
+    },
+    {
+     "math": "\\Delta p = \\rho g h \\approx {n:dam:2}\\,\\text{kPa}"
+    },
+    {
+     "p": "$30\\,\\text{m}$:n syvyydessä jokaiseen neliömetriin kohdistuu noin ${n:dam:2}\\,\\text{kN}$."
+    },
+    {
+     "p": "Siksi muuri on **pohjalta paksu**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/dam30",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe",
+   "title": "Etsi virhe",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Opiskelija laskee veden hydrostaattisen paineen merkityssä kohdassa. Mikä meni vikaan?",
+     "f": false
+    },
+    {
+     "math": "\\rho g h = 1000\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 1{,}0\\,\\text{m}",
+     "f": false
+    },
+    {
+     "p": "**Syvyys mitataan pinnasta**, ei pohjasta."
+    },
+    {
+     "math": "h = 4{,}0\\,\\text{m} - 1{,}0\\,\\text{m} = 3{,}0\\,\\text{m}"
+    },
+    {
+     "math": "\\rho g h \\approx {n:virhe:2}\\,\\text{kPa}",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pool-error",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Kolme asiaa mukaan",
+   "box": "Kooste",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "**Paine** on voima alaa kohti: $p = F/A$.",
+      "Nesteessä $p = p_0 + \\rho g h$.",
+      "Muoto ja vesimäärä eivät vaikuta, **syvyys** vaikuttaa."
+     ]
+    },
+    {
+     "p": "Miksi korvissa tuntuu painetta jo uima-altaan pohjalla?"
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy3/scuba-diver.webp",
+     "alt": "Sukeltaja syvällä veden alla.",
+     "f": false
+    }
+   ],
+   "notes": "Vastaus: ulkopuolinen paine kasvaa ylipaineen verran, välikorvan ilma on aluksi ilmanpaineessa."
+  }
+ ]
+}

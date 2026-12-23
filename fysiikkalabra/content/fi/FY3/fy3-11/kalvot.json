@@ -1,0 +1,491 @@
+{
+ "title": "Kaasun tekemä työ ja lämpö­voimakone",
+ "calc": {
+  "WA": "200000*0.001",
+  "WB": "100000*0.003",
+  "Wloop": "(200000-100000)*0.001",
+  "eta1": "190/500*100",
+  "waste1": "500-190",
+  "useful2": "150+290",
+  "eta2": "(150+290)/500*100",
+  "waste2": "500-(150+290)",
+  "eta_el2": "150/500*100",
+  "Qin": "3*1.0",
+  "Qout": "3*1.0-1.0"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · luku 11",
+   "fig": "kalvo/title",
+   "keys": [
+    "Milloin kaasu **tekee työtä**?",
+    "Lämpövoimakone ja **hyötysuhde**",
+    "Minne **loput energiasta** menee?"
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "voimala",
+   "title": "Minne loput energiasta menee?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Voimalaitokseen tuodaan polttoaineen energiaa teholla $1000\\,\\text{MW}$. Sähköverkkoon lähtee vain noin $400\\,\\text{MW}$.",
+     "f": false
+    },
+    {
+     "p": "Voisiko parempi tekniikka muuttaa **kaiken** sähköksi?",
+     "f": false
+    },
+    {
+     "p": "Energia säilyy. Loput siirtyy **lämpönä** ilmaan ja veteen.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-11/hero",
+     "f": false
+    }
+   ],
+   "notes": "Kerää vastaukset taululle ja palaa niihin tunnin lopussa. Älä vastaa vielä, miksi kaikkea ei saada sähköksi."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Missä tapauksessa kaasu tekee työtä?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-bottle"
+      },
+      {
+       "fig": "kalvo/opt-locked"
+      },
+      {
+       "fig": "kalvo/opt-rising",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-heavy"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** vain siinä kaasun **tilavuus muuttuu** ja mäntä liikkuu. Suuri paine ei yksin riitä."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Tavallinen virhe: suuri paine tarkoittaa jo työtä."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tyo",
+   "title": "Kaasun tekemä työ",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kun kaasu **laajenee** ja työntää mäntää, se **tekee työtä**.",
+     "f": false
+    },
+    {
+     "p": "Kun kaasua puristetaan, ympäristö tekee kaasuun **puristustyön**."
+    },
+    {
+     "p": "Työtä tehdään vain, kun **tilavuus muuttuu**."
+    },
+    {
+     "p": "Työtä tekevä kaasu luovuttaa energiaa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/piston-work",
+     "crop": "30 30 560 280",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Työ vakiopaineessa",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "F = pA, \\quad W = F\\,\\Delta s = pA\\,\\Delta s",
+     "f": false
+    },
+    {
+     "math": "W = p\\,\\Delta V",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$W$",
+       "kaasun tekemä työ (J)"
+      ],
+      [
+       "$p$",
+       "paine (Pa), **pysyy vakiona**"
+      ],
+      [
+       "$\\Delta V$",
+       "tilavuuden muutos ($\\text{m}^3$)"
+      ]
+     ]
+    },
+    {
+     "p": "$(V, p)$-kuvaajassa työ on kuvaajan alle jäävä **pinta-ala**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pv-work",
+     "crop": "44 0 540 320",
+     "f": false
+    }
+   ],
+   "notes": "Sama idea kuin $(s, F)$-kuvaajassa: pinta-ala on työ."
+  },
+  {
+   "type": "pohdi",
+   "id": "kumpi",
+   "title": "Kumpi kaasu tekee suuremman työn?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A:ssa paine on suurempi, B:ssä tilavuus kasvaa enemmän. Paine pysyy kummassakin vakiona.",
+     "f": false
+    },
+    {
+     "math": "W_\\text{A} = 200\\,000\\,\\text{Pa} \\cdot 0{,}0010\\,\\text{m}^3 = {n:WA:2}\\,\\text{J}",
+     "f": "r"
+    },
+    {
+     "math": "W_\\text{B} = 100\\,000\\,\\text{Pa} \\cdot 0{,}0030\\,\\text{m}^3 = {n:WB:2}\\,\\text{J}",
+     "f": "r"
+    },
+    {
+     "p": "**B.** Työn ratkaisee **pinta-ala**, ei pelkkä paine.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-graphs",
+     "f": false
+    }
+   ],
+   "notes": "Muistuta yksiköistä: $1\\,\\textsf{l} = 0{,}001\\,\\text{m}^3$."
+  },
+  {
+   "type": "tilanne",
+   "id": "paasaanto",
+   "title": "Mihin kaasuun tuotu lämpö menee?",
+   "box": "Ajattele",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Ensimmäinen pääsääntö: $\\Delta U = Q + W$, jossa $W$ on **kaasuun tehty** työ.",
+     "f": false
+    },
+    {
+     "p": "Kun kaasu laajenee **vakiopaineessa**, siihen tehty työ on **negatiivinen**: $W = -p\\,\\Delta V$."
+    },
+    {
+     "math": "\\Delta U = Q - p\\,\\Delta V"
+    },
+    {
+     "p": "Sisäenergia kasvaa **vähemmän** kuin kaasuun tuotu lämpö."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/first-law",
+     "f": false
+    }
+   ],
+   "notes": "Huomaa merkit: kaavassa $W = p\\,\\Delta V$ työ on kaasun tekemä, pääsäännössä kaasuun tehty."
+  },
+  {
+   "type": "pohdi",
+   "id": "paluu",
+   "title": "Miten mäntä saadaan takaisin?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kone toistaa liikettään. **A:** mäntä painetaan takaisin samassa paineessa. **B:** kaasu jäähdytetään ensin.",
+     "f": false
+    },
+    {
+     "p": "**A:** palautus vie koko kaasun tekemän työn.",
+     "f": "a"
+    },
+    {
+     "p": "**B:** pienempi paine, pienempi palautustyö. Kierroksen **nettotyö**:",
+     "f": "b"
+    },
+    {
+     "math": "W = (p_1 - p_2)\\,\\Delta V = {n:Wloop:2}\\,\\text{J}",
+     "f": "b"
+    },
+    {
+     "p": "Hinta: jäähdytyksessä **lämpöä siirtyy kylmempään**.",
+     "f": "b"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/return-ways",
+     "f": false
+    }
+   ],
+   "notes": "Kuvassa $W$ on nettotyö."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Aloitusarvoilla $Q = 500\\,\\text{J}$, $p_1 = 200\\,\\text{kPa}$ ja $\\Delta V = 1{,}0\\,\\textsf{l}$: kaasu tekee $200\\,\\text{J}$. Paluu samassa paineessa vie $200\\,\\text{J}$, nettotyö $0\\,\\text{J}$. Valitse sitten Jäähdytä ensin ($p_2 = 100\\,\\text{kPa}$): paluu vie $100\\,\\text{J}$, nettotyö $100\\,\\text{J}$."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kone",
+   "title": "Lämpövoimakone ja hyötysuhde",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Toinen pääsääntö:** lämpövoimakone ei voi muuttaa kaikkea lämpöä työksi. Osa $Q_2$ on **aina** luovutettava kylmempään.",
+     "f": false
+    },
+    {
+     "p": "Yhden kierroksen aikana:",
+     "f": "k"
+    },
+    {
+     "math": "W = Q_1 - Q_2",
+     "f": "k"
+    },
+    {
+     "math": "\\eta = \\frac{W}{Q_1} = \\frac{Q_1 - Q_2}{Q_1}",
+     "main": true
+    },
+    {
+     "p": "Sama suhde voidaan laskea tehoista."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-11/heat-engine",
+     "crop": "10 0 580 340",
+     "f": false
+    }
+   ],
+   "notes": "$Q_1$ kuumasta lähteestä, $W$ koneen tekemä työ, $Q_2$ kylmempään ympäristöön."
+  },
+  {
+   "type": "pohdi",
+   "id": "lauhdutin",
+   "title": "Voisiko voimalaitos toimia ilman lauhdutinta?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Ystäväsi: ”Ilman lauhdutinta kaikki polttoaineen energia muuttuisi sähköksi.” Mitä vastaat?",
+     "f": false
+    },
+    {
+     "p": "**Ei onnistu.** Höyry on tiivistettävä, jotta kierto jatkuu.",
+     "f": "r"
+    },
+    {
+     "p": "Lämpöä $Q_2$ on luovutettava periaatteessakin, ei vain kitkan takia.",
+     "f": "r"
+    },
+    {
+     "p": "Lämmön voi silti **hyödyntää** kaukolämpönä.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cycle",
+     "f": false
+    }
+   ],
+   "notes": "Kierto: kattila, turbiini, lauhdutin ja takaisin kattilaan."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim1",
+   "title": "Biovoimalaitos: sähkö ja kaukolämpö",
+   "box": "Esimerkki",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kattilaan syötetään puuhakkeen energiaa teholla $500\\,\\text{MW}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Pelkkää sähköä: sähköteho $190\\,\\text{MW}$.",
+     "f": false
+    },
+    {
+     "p": "**b)** Talvella: sähköä $150\\,\\text{MW}$ ja kaukolämpöä $290\\,\\text{MW}$.",
+     "f": false
+    },
+    {
+     "p": "Laske hyötysuhde ja ympäristöön siirtyvä hukkateho.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/plant",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Ratkaisu: biovoimalaitos",
+   "box": "Ratkaisu",
+   "cols": "",
+   "left": [
+    {
+     "p": "$\\eta = \\dfrac{P_\\text{a}}{P_1}$, $\\ P_2 = P_1 - P_\\text{a}$ ($P_\\text{a}$: hyöty)",
+     "f": false
+    },
+    {
+     "h": "a) Hyötyä on vain sähkö"
+    },
+    {
+     "math": "\\eta_1 = \\frac{190\\,\\text{MW}}{500\\,\\text{MW}} = {n:eta1:3}\\,\\%"
+    },
+    {
+     "math": "P_2 = 500\\,\\text{MW} - 190\\,\\text{MW} = {n:waste1:3}\\,\\text{MW}"
+    },
+    {
+     "h": "b) Hyötyä ovat sähkö ja lämpö"
+    },
+    {
+     "math": "\\eta_2 = \\frac{(150 + 290)\\,\\text{MW}}{500\\,\\text{MW}} = {n:eta2:3}\\,\\%"
+    },
+    {
+     "math": "P_2 = 500\\,\\text{MW} - 440\\,\\text{MW} = {n:waste2:2}\\,\\text{MW}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/plant-solved",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: $190 + 310 = 500$ ja $150 + 290 + 60 = 500$ (MW). Kumpikin hyötysuhde on alle $100\\,\\%$."
+  },
+  {
+   "type": "pohdi",
+   "id": "yhteistuotanto",
+   "title": "Onko laitos talvella parempi sähköntuottaja?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kokonaishyötysuhde on talvella $88\\,\\%$. Entä **sähköntuotannon** hyötysuhde?",
+     "f": false
+    },
+    {
+     "math": "\\frac{150\\,\\text{MW}}{500\\,\\text{MW}} = {n:eta_el2:2}\\,\\% < 38\\,\\%",
+     "f": "r"
+    },
+    {
+     "p": "**Ei.** Sähköä saadaan vähemmän, mutta lauhduttimen lämpö käytetään **kaukolämpönä**.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/share-bars",
+     "f": false
+    }
+   ],
+   "notes": "Suuruusluokat: lauhdevoimalaitos sähköksi noin $40\\,\\%$, ydinvoimalaitos noin $35\\,\\%$, automoottori noin $30\\,\\%$, yhteistuotannon kokonaishyötysuhde 85–$90\\,\\%$."
+  },
+  {
+   "type": "tilanne",
+   "id": "pumppu",
+   "title": "Lämpöpumppu: kone päinvastoin",
+   "box": "Sovellus",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Sähkön avulla lämpöä siirretään **kylmästä lämpimään**: $Q_1 = Q_2 + W$.",
+     "f": false
+    },
+    {
+     "math": "\\varepsilon = \\frac{Q_1}{W} = \\frac{Q_1}{Q_1 - Q_2}",
+     "f": false
+    },
+    {
+     "p": "Lämpökerroin on $3{,}0$ ja sähköä kuluu $1{,}0\\,\\text{kWh}$. Paljonko lämpöä saadaan sisälle, ja mistä?"
+    },
+    {
+     "p": "$Q_1 = {n:Qin:2}\\,\\text{kWh}$, josta ${n:Qout:2}\\,\\text{kWh}$ ulkoilmasta.",
+     "f": "v"
+    },
+    {
+     "p": "$\\varepsilon$ **ei ole hyötysuhde**: se voi olla yli 1, eikä energiaa synny tyhjästä.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-11/heat-pump",
+     "crop": "10 0 580 340",
+     "f": false
+    }
+   ],
+   "notes": "Myös jääkaappi toimii näin: se siirtää lämpöä kaapin sisältä huoneeseen."
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Kolme asiaa mukaan",
+   "box": "Kooste",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "Vakiopaineessa $W = p\\,\\Delta V$: pinta-ala $(V, p)$-kuvaajassa.",
+      "Lämpövoimakone luovuttaa **aina** osan lämmöstä kylmempään.",
+      "$\\eta = W/Q_1$. Lämpöpumpun $\\varepsilon$ on eri asia."
+     ]
+    },
+    {
+     "p": "Höyryveturin sylinterissä: missä työ tehdään ja minne loput lämmöstä menee?"
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy3/steam-locomotive-wheel.webp",
+     "alt": "Höyryveturin suuri punainen vetopyörä ja kiertokanki.",
+     "f": false
+    }
+   ],
+   "notes": "Vastaus: höyry tekee työtä työntäessään mäntää; loput energiasta siirtyy lämpönä ympäristöön. Palaa tunnin alun vastauksiin."
+  }
+ ]
+}

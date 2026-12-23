@@ -1,0 +1,447 @@
+{
+ "title": "Lämpö­laajeneminen",
+ "calc": {
+  "rod1": "12e-6*10*50*1000",
+  "rod2": "12e-6*10*100*1000",
+  "dT": "30-(-30)",
+  "ex_m": "12e-6*120*60",
+  "ex_mm": "12e-6*120*60*1000"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · luku 8",
+   "fig": "kalvo/title",
+   "keys": [
+    "Miksi aine **laajenee**?",
+    "Pituus ja tilavuus: $\\Delta l$ ja $\\Delta V$",
+    "Miksi sillan päässä on **rako**?"
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "silta",
+   "title": "Miksi sillan päässä on kampamainen liitos?",
+   "box": "Pohdi",
+   "cols": "",
+   "left": [
+    {
+     "img": "pics/fy3/bridge-expansion-joint.webp",
+     "alt": "Sillan liikuntasauma, jossa on kuviollisia teräslevyjä.",
+     "f": false
+    },
+    {
+     "p": "Kukaan ei vedä siltaa. Silti liitoksen rako muuttuu.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-8/hero",
+     "f": false
+    },
+    {
+     "p": "Teräskansi on pakkasella **lyhyempi** kuin helteellä. Liitos antaa sen liikkua."
+    }
+   ],
+   "notes": "Kysy ennen paljastusta: mikä jäykän teräksen pituutta voi muuttaa? Kruunuvuorensillan liikuntasauma Helsingissä elokuussa 2026 ennen korjausta."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Sauva lämpenee ja pitenee. Mitä hiukkasille käy?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-grow"
+      },
+      {
+       "fig": "kalvo/opt-apart",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-more"
+      },
+      {
+       "fig": "kalvo/opt-ends"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** hiukkaset eivät kasva eivätkä lisäänny. Niiden **välit** kasvavat."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. A on tavallisin virhekäsitys."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ilmio",
+   "title": "Lämpölaajeneminen",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Lähes kaikki aineet **laajenevat** lämmetessään ja kutistuvat jäähtyessään.",
+     "f": false
+    },
+    {
+     "p": "Lämmetessä hiukkasten **värähtely voimistuu**."
+    },
+    {
+     "p": "Hiukkasten **keskimääräinen etäisyys** kasvaa."
+    },
+    {
+     "p": "Hiukkaset itse eivät kasva."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/particles",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "miksi",
+   "title": "Miksi välit kasvavat eivätkä pysy samoina?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Hiukkanen värähtelee tasapainoasemansa ympärillä. Kumpaan suuntaan se pääsee pidemmälle?",
+     "f": false
+    },
+    {
+     "p": "Lähekkäin hiukkaset **hylkivät** voimakkaasti. Loitotessa **veto** heikkenee vähitellen.",
+     "f": "r"
+    },
+    {
+     "p": "Siksi hiukkanen heilahtaa kauemmas kuin lähemmäs. Kun värähtely **voimistuu**, keskimääräinen etäisyys kasvaa.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/swing",
+     "f": false
+    }
+   ],
+   "notes": "Vertaus: seinää vasten ei pääse, mutta poispäin on helppo liikkua."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "pituus",
+   "title": "Pituuden lämpölaajeneminen",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "\\Delta l = \\alpha l_0 \\Delta T",
+     "main": true,
+     "f": false
+    },
+    {
+     "math": "l = l_0(1 + \\alpha \\Delta T)",
+     "f": false
+    },
+    {
+     "symbols": [
+      [
+       "$l_0$",
+       "alkupituus"
+      ],
+      [
+       "$\\Delta T$",
+       "lämpötilan muutos"
+      ]
+     ]
+    },
+    {
+     "p": "$\\alpha$ = pituuden lämpötilakerroin ($\\tfrac{1}{\\text{K}}$), yksikössä $10^{-6}\\,\\tfrac{1}{\\text{K}}$: teräs 12, kupari 17, alumiini 23, lasi 9."
+    },
+    {
+     "p": "Ehdot: kappale saa laajeta **vapaasti** ja $\\Delta T$ on kohtuullinen (kiinteillä enintään noin $100\\,\\text{K}$)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rod",
+     "f": false
+    }
+   ],
+   "notes": "Kaksi kertaa pidemmässä sauvassa on kaksi kertaa enemmän hiukkasvälejä. Jäähtyessä $\\Delta T < 0$, joten myös $\\Delta l < 0$."
+  },
+  {
+   "type": "pohdi",
+   "id": "lammot",
+   "title": "Onko muutos 120 asteessa 120/70-kertainen?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "$10\\,\\text{m}$:n terässauva on aluksi $20\\,{}^\\circ\\text{C}$:ssa. Vertaa pidentymää $70\\,{}^\\circ\\text{C}$:ssa ja $120\\,{}^\\circ\\text{C}$:ssa.",
+     "f": false
+    },
+    {
+     "math": "\\Delta T = 50\\,\\text{K}: \\quad \\Delta l_1 = {n:rod1:2}\\,\\text{mm}",
+     "f": "r"
+    },
+    {
+     "math": "\\Delta T = 100\\,\\text{K}: \\quad \\Delta l_2 = {n:rod2:2}\\,\\text{mm}",
+     "f": "r"
+    },
+    {
+     "p": "**Kaksinkertainen.** Ratkaisee muutos $\\Delta T$, ei lämpötila $T$.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/three-temps",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Kysy ennuste ennen kuin säädät."
+  },
+  {
+   "type": "tilanne",
+   "id": "johdot",
+   "title": "Miksi johdot roikkuvat helteellä alempana?",
+   "box": "Sovellus",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Sähkölinja näyttää kesällä ja talvella erilaiselta. Mistä ero johtuu?",
+     "f": false
+    },
+    {
+     "p": "Lämmin johto on **pidempi**, joten se roikkuu alempana."
+    },
+    {
+     "p": "Jos teräksisen rakenteen päät on kiinnitetty, laajeneva teräs työntää niitä **valtavalla voimalla**. Siksi tarvitaan liikuntasaumoja."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wires",
+     "f": false
+    }
+   ],
+   "notes": "Kysy: missä muualla olet nähnyt liikuntasauman tai raon?"
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim1",
+   "title": "Paljonko sillan kansi elää?",
+   "box": "Esimerkki",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Teräksisen sillan kansi on $120\\,\\text{m}$ pitkä. Lämpötila vaihtelee vuoden aikana $-30\\,{}^\\circ\\text{C}$:sta $+30\\,{}^\\circ\\text{C}$:seen. Teräksellä $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$.",
+     "f": false
+    },
+    {
+     "p": "Kuinka paljon liikuntasauman on vähintään annettava periksi?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bridge",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Ratkaisu: sillan kansi",
+   "box": "Ratkaisu",
+   "cols": "",
+   "left": [
+    {
+     "p": "Kansi saa laajeta vapaasti: ${\\Delta l = \\alpha l_0 \\Delta T}$"
+    },
+    {
+     "math": "\\Delta T = 30\\,{}^\\circ\\text{C} - (-30\\,{}^\\circ\\text{C}) = {n:dT:2}\\,\\text{K}"
+    },
+    {
+     "math": "\\Delta l = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}} \\cdot 120\\,\\text{m} \\cdot 60\\,\\text{K}"
+    },
+    {
+     "math": "\\Delta l = {n:ex_m:3}\\,\\text{m} = {n:ex_mm:3}\\,\\text{mm}"
+    },
+    {
+     "answer": "vähintään $87\\,\\text{mm}$ (pyöristys ylöspäin)"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/joint",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: $10^{-5}\\,\\tfrac{1}{\\text{K}} \\cdot 100\\,\\text{m} \\cdot 60\\,\\text{K} = 60\\,\\text{mm}$, oikea suuruusluokka. Vähimmäisarvo pyöristetään turvalliselle puolelle."
+  },
+  {
+   "type": "ennusta",
+   "id": "reika",
+   "title": "Levyssä on reikä. Levy lämpenee. Mitä reiälle käy?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Katkoviiva näyttää kylmän levyn ja reiän.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "fy3-8/opt-hole-smaller"
+      },
+      {
+       "fig": "fy3-8/opt-hole-same"
+      },
+      {
+       "fig": "fy3-8/opt-hole-larger",
+       "right": true
+      },
+      {
+       "fig": "fy3-8/opt-hole-oval"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** reikä suurenee. Kaikki mitat kasvavat samassa suhteessa, kuin valokuvaa suurennettaessa."
+    }
+   ],
+   "notes": "Kutistusliitos: kuumennettu teräsrengas pujotetaan akselille, ja jäähtyessään se puristuu tiukasti kiinni."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tilavuus",
+   "title": "Tilavuuden lämpölaajeneminen",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "\\Delta V = \\gamma V_0 \\Delta T",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "$\\gamma$ = tilavuuden lämpötilakerroin. Kiinteällä aineella $\\gamma \\approx 3\\alpha$."
+    },
+    {
+     "p": "Yleensä **kiinteä < neste ≪ kaasu**"
+    },
+    {
+     "p": "$\\gamma$ ($10^{-3}\\,\\tfrac{1}{\\text{K}}$, $20\\,{}^\\circ\\text{C}$): vesi 0,21, etanoli 1,1, ilma 3,4 (vakiopaineessa)."
+    },
+    {
+     "p": "Nesteen $\\gamma$ muuttuu lämpötilan mukana: taulukon arvo pätee lähellä $20\\,{}^\\circ\\text{C}$:ta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/volume",
+     "f": false
+    }
+   ],
+   "notes": "Kaasun tilavuus riippuu myös paineesta. Siihen palataan luvussa Kaasujen tilanmuutokset ja Boylen laki."
+  },
+  {
+   "type": "pohdi",
+   "id": "mittari",
+   "title": "Miksi lämpömittarin putki on ohut?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Säiliöt ovat samanlaiset ja neste lämpenee yhtä paljon. Kummassa pinta nousee enemmän?",
+     "f": false
+    },
+    {
+     "p": "**Ohuessa.** Sama tilavuuden kasvu $\\Delta V$ vaatii kapeassa putkessa pidemmän patsaan.",
+     "f": "r"
+    },
+    {
+     "p": "Siksi pienikin lämpötilan muutos näkyy.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/thermometer",
+     "f": false
+    }
+   ],
+   "notes": "Lasisäiliökin laajenee, mutta paljon vähemmän kuin neste."
+  },
+  {
+   "type": "tilanne",
+   "id": "vesi",
+   "title": "Poikkeus: vesi",
+   "box": "Ajattele",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Välillä $0\\,{}^\\circ\\text{C}$ … $4\\,{}^\\circ\\text{C}$ vesi **kutistuu** lämmetessään.",
+     "f": false
+    },
+    {
+     "p": "Tiheys on suurin noin $4\\,{}^\\circ\\text{C}$:ssa, joten tämä vesi painuu pohjalle."
+    },
+    {
+     "p": "Kylmempi vesi jää pintaan ja jäätyy: järvi jäätyy **pinnalta alkaen**."
+    },
+    {
+     "p": "Myös jäätyessään vesi laajenee, joten jää kelluu."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lake",
+     "f": false
+    }
+   ],
+   "notes": "Kalat selviävät talven yli pohjan noin 4-asteisessa vedessä."
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Kolme asiaa mukaan",
+   "box": "Kooste",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "Värähtely voimistuu, ja hiukkasten **välit** kasvavat.",
+      "$\\Delta l = \\alpha l_0 \\Delta T$ ja $\\Delta V = \\gamma V_0 \\Delta T$.",
+      "Kaikki mitat kasvavat, **myös reiät**."
+     ]
+    },
+    {
+     "p": "Miksi kiskojen väliin on jätetty rako?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-8/scene",
+     "f": false
+    }
+   ],
+   "notes": "Vastaus: kisko pitenee helteellä, ja ilman rakoa kiskot työntäisivät toisiaan suurella voimalla."
+  }
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "id": "fy3-2",
+ "title": "Työ ja energia",
+ "calc": {
+  "W1": "60*10",
+  "W2": "60*20",
+  "P1": "60*10/5",
+  "P2": "60*10/20",
+  "Wn": "10*9.81*9.0",
+  "Wex": "0.5*40*0.20",
+  "Pex": "0.5*40*0.20/2.0",
+  "Wa": "0.5*20*0.10",
+  "Wb": "0.5*40*0.20-0.5*20*0.10"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · luku 2",
+   "fig": "kalvo/title",
+   "keys": [
+    "Milloin voima tekee **työtä**?",
+    "Työ $(s,F)$-kuvaajan **pinta-alana**",
+    "**Teho** kertoo, kuinka nopeasti työ tehdään"
+   ],
+   "notes": "Paljasta kuva vaiheittain: voima, matka, työ."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Missä tilanteessa voima tekee työtä?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Punainen nuoli on voima, jonka työtä kysytään. Harmaa nuoli on liikkeen suunta. Fysiikan merkityksessä työtä tehdään:",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-hold"
+      },
+      {
+       "fig": "kalvo/opt-carry"
+      },
+      {
+       "fig": "kalvo/opt-lift",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-wall"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** kappale siirtyy voiman suuntaan."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. A ja D: ei siirtymää. B: voima on kohtisuorassa siirtymään nähden."
+  },
+  {
+   "type": "tilanne",
+   "id": "reppu",
+   "title": "Miksi repun kantaminen ei ole työtä?",
+   "box": "Ajattele",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/carry-lift",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "**Kanto:** voima ylös, siirtymä sivulle. Voima on kohtisuorassa, joten $W = 0$."
+    },
+    {
+     "p": "**Nosto:** voima ja siirtymä samaan suuntaan. Voima tekee työtä."
+    },
+    {
+     "p": "Lihakset kuluttavat silti energiaa myös kannatellessa."
+    }
+   ],
+   "notes": "Kannetaan vaakasuoraan tasaisella vauhdilla."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tyo",
+   "title": "Mekaaninen työ",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Voima **tekee työtä**, kun kappale siirtyy ja voimalla on **siirtymän suuntainen komponentti**.",
+     "f": false
+    },
+    {
+     "p": "Siirtymää vastaan **kohtisuora** voima ei tee työtä."
+    },
+    {
+     "p": "Työ on tapa **siirtää energiaa**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/component",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Työn laskeminen",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Liikkeen suuntainen **vakiovoima**:",
+     "f": false
+    },
+    {
+     "math": "W = F s",
+     "main": true,
+     "f": false
+    },
+    {
+     "symbols": [
+      [
+       "$W$",
+       "työ ($\\text{J}$)"
+      ],
+      [
+       "$F$",
+       "voima ($\\text{N}$)"
+      ],
+      [
+       "$s$",
+       "matka ($\\text{m}$)"
+      ]
+     ],
+     "f": false
+    },
+    {
+     "p": "$1\\,\\text{J} = 1\\,\\text{N} \\cdot \\text{m}$"
+    },
+    {
+     "p": "**Muuttuva voima:** työ on $(s,F)$-kuvaajan **pinta-ala**.",
+     "f": "area"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/work-graphs",
+     "f": "area"
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "matka",
+   "title": "Sama voima, kaksinkertainen matka. Entä työ?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/double",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "math": "W_1 = 60\\,\\text{N} \\cdot 10\\,\\text{m} = {n:W1:2}\\,\\text{J}"
+    },
+    {
+     "math": "W_2 = 60\\,\\text{N} \\cdot 20\\,\\text{m} = {n:W2:2}\\,\\text{J}"
+    },
+    {
+     "p": "Työ **kaksinkertaistuu**: $W$ on suoraan verrannollinen matkaan."
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "joule",
+   "title": "Joulen koe: mihin työ menee?",
+   "box": "Koe",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/joule",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Putoava paino pyörittää siipipyörää. Vesi lämpenee, vaikka sitä ei lämmitetä."
+    },
+    {
+     "p": "Painon tekemä **työ** kasvattaa veden **sisäenergiaa**."
+    },
+    {
+     "p": "Työ ja lämpö ovat kaksi tapaa siirtää energiaa. Molempien yksikkö on joule."
+    }
+   ],
+   "notes": "Kysy ennen paljastusta: miksi vesi lämpenee? Kokeellinen tulos perustelee määritelmän $W = Fs$."
+  },
+  {
+   "type": "tilanne",
+   "id": "nosto",
+   "title": "Nostotyö: reppu hississä",
+   "box": "Sovellus",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/lift",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Tasaisella nopeudella nostettaessa $F = G = mg$, joten"
+    },
+    {
+     "math": "W = m g h"
+    },
+    {
+     "p": "$10\\,\\text{kg}$:n reppu, nousu $9{,}0\\,\\text{m}$:"
+    },
+    {
+     "math": "W = 10\\,\\text{kg} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 9{,}0\\,\\text{m}"
+    },
+    {
+     "answer": "$W \\approx {n:Wn:2}\\,\\text{J}$"
+    }
+   ],
+   "notes": "Nostettu kappale saa energiaa täsmälleen nostotyön verran."
+  },
+  {
+   "type": "ennusta",
+   "id": "aika",
+   "title": "Sama veto hitaammin. Mitä muuttuu?",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Sama veto tehdään ensin $5\\,\\text{s}$:ssa ja sitten $20\\,\\text{s}$:ssa.",
+     "f": false
+    },
+    {
+     "p": "**A** Työ pienenee.",
+     "f": false
+    },
+    {
+     "p": "**B** Työ kasvaa.",
+     "f": false
+    },
+    {
+     "p": "**C** Työ ja teho pysyvät samoina.",
+     "f": false
+    },
+    {
+     "p": "**D** Työ pysyy samana, teho pienenee.",
+     "f": false
+    },
+    {
+     "answer": "**D:** $W = {n:W1:2}\\,\\text{J}$; teho ${n:P1:3}\\,\\text{W} \\to {n:P2:2}\\,\\text{W}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/clocks",
+     "f": false
+    }
+   ],
+   "notes": "Äänestys ennen paljastusta. Teho määritellään seuraavalla kalvolla."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "teho",
+   "title": "Teho",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Teho** kertoo, kuinka nopeasti työ tehdään.",
+     "f": false
+    },
+    {
+     "math": "P = \\frac{W}{t}",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "Tasaisessa liikkeessä, voima liikkeen suuntainen:",
+     "f": "fv"
+    },
+    {
+     "math": "P = F v",
+     "main": true,
+     "f": "fv"
+    },
+    {
+     "symbols": [
+      [
+       "$P$",
+       "teho ($\\text{W}$)"
+      ],
+      [
+       "$t$",
+       "aika ($\\text{s}$)"
+      ],
+      [
+       "$v$",
+       "nopeus ($\\text{m/s}$)"
+      ]
+     ]
+    },
+    {
+     "p": "$1\\,\\text{W} = 1\\,\\text{J/s}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/clocks",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Kysy myös: mitä tapahtuu, jos sekä voima että matka kaksinkertaistuvat? Aloita esim. arvoista $30\\,\\text{N}$ ja $10\\,\\text{m}$."
+  },
+  {
+   "type": "tilanne",
+   "id": "portaat",
+   "title": "Portaat kävellen ja juosten",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/stairs",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Sama ihminen, sama korkeus $h$: **työ on sama**."
+    },
+    {
+     "p": "Juosten aika on lyhyempi, joten **teho on suurempi**."
+    },
+    {
+     "p": "Kiuas, $6\\,\\text{kW}$: joka sekunti $6000\\,\\text{J}$ sähköenergiaa muuttuu sisäenergiaksi, joka siirtyy lämpönä kiviin ja ilmaan."
+    }
+   ],
+   "notes": "Kysy: voiko pienellä teholla tehdä suuren työn?"
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim",
+   "title": "Jousen venyttäminen",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Jousta venytetään $20\\,\\text{cm}$. Venyttävä voima kasvaa tasaisesti nollasta $40\\,\\text{N}$:iin.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuren työn venyttävä voima tekee?",
+     "f": false
+    },
+    {
+     "p": "**b)** Venytys kestää $2{,}0\\,\\text{s}$. Mikä on keskimääräinen teho?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spring",
+     "f": false
+    }
+   ],
+   "notes": "Anna miettiä: miksi $40\\,\\text{N} \\cdot 0{,}20\\,\\text{m}$ ei kelpaa? Teho: työ aikayksikköä kohti, $P = W/t$."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Ratkaisu: jousen venyttäminen",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$s = 20\\,\\text{cm} = 0{,}20\\,\\text{m}$, $\\ F_\\text{max} = 40\\,\\text{N}$, $\\ t = 2{,}0\\,\\text{s}$",
+     "f": false
+    },
+    {
+     "h": "a) Voima muuttuu: työ on kolmion pinta-ala"
+    },
+    {
+     "math": "W = \\tfrac{1}{2} F_\\text{max}\\, s",
+     "main": true
+    },
+    {
+     "math": "W = \\tfrac{1}{2} \\cdot 40\\,\\text{N} \\cdot 0{,}20\\,\\text{m} = {n:Wex:2}\\,\\text{J}"
+    },
+    {
+     "h": "b) Teho on työ jaettuna ajalla"
+    },
+    {
+     "math": "P = \\frac{W}{t} = \\frac{{n:Wex:2}\\,\\text{J}}{2{,}0\\,\\text{s}} = {n:Pex:2}\\,\\text{W}"
+    },
+    {
+     "answer": "$W = {n:Wex:2}\\,\\text{J}$ ja $P = {n:Pex:2}\\,\\text{W}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/graph",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: keskimääräinen voima $20\\,\\text{N}$ kertaa $0{,}20\\,\\text{m}$ antaa saman työn."
+  },
+  {
+   "type": "pohdi",
+   "id": "voimat",
+   "title": "Mitkä voimat eivät tee työtä?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/forces",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Laatikkoa vedetään vaakasuoralla lattialla tasaisella vauhdilla.",
+     "f": false
+    },
+    {
+     "p": "**Paino** $\\overline{G}$ ja **tukivoima** $\\overline{N}$ eivät tee työtä."
+    },
+    {
+     "p": "Ne ovat kohtisuorassa liikettä vastaan."
+    }
+   ],
+   "notes": "Pyydä jokaisesta voimasta perustelu: mihin suuntaan voima osoittaa ja mihin laatikko siirtyy?"
+  },
+  {
+   "type": "tilanne",
+   "id": "yhteenveto",
+   "title": "Mitä jäi mieleen?",
+   "box": "Yhteenveto",
+   "cols": "c64",
+   "left": [
+    {
+     "list": [
+      "Vakiovoima liikkeen suuntaan: $W = F s$",
+      "Muuttuva voima: $(s,F)$-kuvaajan pinta-ala",
+      "Kohtisuora voima ei tee työtä",
+      "Työ siirtää energiaa, nostossa $W = mgh$",
+      "$P = \\dfrac{W}{t}$; tasaisessa liikkeessä $P = F v$"
+     ]
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy3/crane-lifting-load.webp",
+     "alt": "Nosturin koukussa roikkuu betoniastia rakennustyömaalla.",
+     "f": false
+    }
+   ],
+   "notes": "Lopuksi: selitä parille, mitä työtä ja tehoa nosturi tekee."
+  }
+ ]
+}
