@@ -273,7 +273,7 @@ Kysytään keskiarvoa $\bar{t}$, virhearviota $\Delta t$ ja suhteellista epävar
 
 <!-- vaihe -->
 
-**Sijoitus.** Tulosten summa on $$\begin{aligned} &3{,}12\,\text{s} + 3{,}25\,\text{s} + 3{,}07\,\text{s} + 3{,}31\,\text{s} + 3{,}19\,\text{s} \\ &+ 3{,}15\,\text{s} \\ &= 19{,}09\,\text{s} \end{aligned}$$. Sijoitetaan se ja muut lukuarvot yksiköineen:
+**Sijoitus.** Tulosten summa on $$\begin{aligned} &3{,}12\,\text{s} + 3{,}25\,\text{s} + 3{,}07\,\text{s} + 3{,}31\,\text{s} + 3{,}19\,\text{s} \\ &+ 3{,}15\,\text{s} \\ &= 19{,}09\,\text{s} \end{aligned}$$. Sijoitetaan se ja muut lukuarvot yksikköineen:
 ```latex
 \begin{aligned}
 \bar{t} &= \frac{t_1 + t_2 + \dots + t_n}{n} \\

@@ -62,7 +62,7 @@ Taustatietoa ilmiöstä ja menetelmistä hankitaan ennen suunnittelua lähdekrii
 Valitse mittausalue niin, että mitattava suure on selvästi suurempi kuin mittauksen epävarmuus (ks. kohta *Suhteellinen epävarmuus ja mittausalueen valinta*). Valitse useita arvoja tasavälein, koska yhdestä tai kahdesta pisteestä ei näe, ovatko pisteet suoralla.
 
 ### Mittauspöytäkirja
-**Mittauspöytäkirja** on kirjaus, joka tehdään kokeen aikana, ei muistista jälkikäteen. Siihen kirjataan tutkimuskysymys, päivämäärä, välineet ja niiden tarkkuus, vakioidut asiat, mittaukset taulukkona yksiköineen sekä havainnot, esimerkiksi "auto kääntyi sivuun".
+**Mittauspöytäkirja** on kirjaus, joka tehdään kokeen aikana, ei muistista jälkikäteen. Siihen kirjataan tutkimuskysymys, päivämäärä, välineet ja niiden tarkkuus, vakioidut asiat, mittaukset taulukkona yksikköineen sekä havainnot, esimerkiksi "auto kääntyi sivuun".
 
 Kirjaa lukemat sellaisenaan, jotta kirjaus pysyy objektiivisena eikä muutu omien odotusten mukaiseksi. Älä poista tai korjaa outoa mittausta kertomatta siitä: merkitse se ja kirjaa, mitä silloin tapahtui. Lyhyt esimerkki:
 

@@ -76,7 +76,7 @@ Valitse mittausalue niin, että mitattava suure on selvästi suurempi kuin mitta
 - tutkimuskysymys ja päivämäärä
 - välineet ja niiden tarkkuus
 - vakioidut asiat
-- mittaukset taulukkona yksiköineen
+- mittaukset taulukkona yksikköineen
 - havainnot, esimerkiksi "auto kääntyi sivuun".
 
 Kirjaa lukemat sellaisenaan. Silloin kirjaus pysyy objektiivisena eli ei muutu omien odotusten mukaiseksi. Älä poista tai korjaa outoa mittausta kertomatta siitä. Merkitse se ja kirjaa, mitä silloin tapahtui. Lyhyt esimerkki:
