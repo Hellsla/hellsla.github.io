@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d6b1427883c3081a
+CONTENT-HASH: 86239fad3bb86e54
 
 ## Blocking
 
 ## Polish
 
-
 ## Checked
-- open-exercises-L3-1280-3..8 and L2-1280-10..13 (before the last edit).
-- After it: open-exercises-L3-1280-8/-9 and 1280-2..5; revised "There are no losses" wording (milk principle) renders and reads well.
-- The juice principle and figures.json translation: from the diff only.
+- Delta: fy3-7-L3-05 (8-25) Kaava, one aligned row split in two.
+- Captures open-exercises-L3-1280-8, -9, -10: joined row renders at laptop width, solution layout intact.
+- No phone capture of the opened solution exists: rendered this formula alone with the vendored KaTeX at 360 px (scratchpad, not the page); split row aligns in the continuation column, parentheses legible. Page fit per check_layout (360/390 px).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
