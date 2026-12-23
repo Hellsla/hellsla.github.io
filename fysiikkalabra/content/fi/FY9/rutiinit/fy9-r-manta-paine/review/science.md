@@ -1,11 +1,9 @@
-VERDICT: FAIL
-CONTENT-HASH: 21998c23efb515b7
+VERDICT: PASS
+CONTENT-HASH: bea533113ccb1954
 
 ## Blocking
 
-1. **A**, `mp-m-ei-g` feedback. A student who divides by g but converts nothing gets Δp·A/g, which is 1.9 % from this error value (Δp·A/10). `mp-m-ei-muunnosta` no longer catches it, so in all 300 rows the page falsely says that g is missing. The slips cannot be separated by value; the text must fit both.
-   - NOW: "$g$ puuttuu: paino on $mg$, joten $m=\Delta p\,A/g$."
-   - NEW: "Tarkista yksiköt ja jako $g$:llä: $m=\Delta p\,A/g$, jossa $\Delta p$ on pascaleina ja $A$ neliömetreinä." (same in en and fi-easy)
+None.
 
 ## Polish
 
@@ -13,6 +11,7 @@ CONTENT-HASH: 21998c23efb515b7
 
 ## Checked
 
-- Delta review: one error formula changed (`mp-m-ei-muunnosta`: Δp·A/g → Δp·1000·A/g).
-- All 900 rows and 12 tests recomputed with my own formulas: 0 mismatches.
-- `templates/rutiini.js`: nearest error value within 2 % decides the feedback.
+- Delta review, round 2: the earlier Blocking item is fixed. The `mp-m-ei-g` feedback now names both the units and the division by g. It is true for a student who left g out (Δp·A/10) and for one who converted nothing (Δp·A/g), whose values are only 1.9 % apart. fi, en and fi-easy agree.
+- Δp in pascals and A in square metres give m = Δp·A/g in kilograms: right.
+- Changed error formula `mp-m-ei-muunnosta` (Δp·1000·A/g): right for kPa converted and cm² not converted.
+- Round 1, formulas unchanged since: all 900 rows and 12 tests recomputed with my own formulas, 0 mismatches.
