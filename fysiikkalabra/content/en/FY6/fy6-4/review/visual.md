@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fd4121a8319065ba
+CONTENT-HASH: 591097b8429e37d0
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim canvas (parallel, 390 px) — the junction dots and the "R_2" row are small but legible; the soft shadows lower contrast of the wire very slightly, no fix needed beyond keeping the shadow alpha as is.
+(none)
 
 ## Checked
-- Hash at start and end (--lang en): fd4121a8319065ba.
-- Delta covers only sim.js (bench vignette, wire shadows, shaded charge balls, shaded resistors and ammeter).
-- Opened sim-390 and sim-1280 (series) and exp-koe-2-390-1 (parallel, resistors glowing): labels, LaTeX readouts, charge dots, junctions, resistor heat fill and ammeter all legible; the shadow and shading are subtle and nothing is clipped or overlapping; colours stay in the palette (current dots purple, voltages blue).
-- Layout around the simulation (controls, readout, details) survived at both widths.
-- Not reopened: figures and text, unchanged by the diff.
+- Delta: lesson.md, "over" changed to "at least $100\,\Omega$" in the paragraph above the total-resistance graph.
+- Opened fy6-4-theory-1280-2: the sentence is correct, natural English, the LaTeX quantity renders, and the formula boxes and graph below are intact.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish n/a (English version) · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

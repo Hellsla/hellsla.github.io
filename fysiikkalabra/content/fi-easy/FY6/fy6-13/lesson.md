@@ -87,7 +87,7 @@ Varauksen siirtäminen levystä toiseen vaatii työtä. Positiivinen levy vetä�
 <figure class="unit-photo"><img src="pics/fy6/capacitor-bank.webp" alt="Sähköasema ylhäältä. Aidatulla alueella on telineissä kondensaattoreita ja eristimiä."><figcaption>Sähköaseman kondensaattoreita. Niissä on suuri jännite, joten eristeen pitää kestää voimakas sähkökenttä. Alue on aidattu. Ladattu kondensaattori voi olla vaarallinen, vaikka se on irrotettu verkosta.</figcaption></figure>
 
 ### Läpilyöntilujuus
-Jokainen eriste kestää vain tietyn suuruisen sähkökentän. Eristeen **läpilyöntilujuus** $E_\text{max}$ on suurin kenttä, jonka eriste kestää. Kun kenttä ylittää sen, eristeen molekyyleistä irtoaa elektroneja. Eriste alkaa johtaa, ja levyjen välillä purkautuu kipinä. Kondensaattori voi silloin vaurioitua pysyvästi. Siksi jokaiseen kondensaattoriin on merkitty suurin sallittu jännite. Ilman läpilyöntilujuus on noin $3\,\text{MV/m}$. Salama on ilman läpilyönti suuressa mittakaavassa.
+Jokainen eriste kestää vain tietyn suuruisen sähkökentän. Eristeen **läpilyöntilujuus** $E_\text{max}$ (MAFY-taulukossa läpilyöntikestävyys) on suurin kenttä, jonka eriste kestää. Kun kenttä ylittää sen, eristeen molekyyleistä irtoaa elektroneja. Eriste alkaa johtaa, ja levyjen välillä purkautuu kipinä. Kondensaattori voi silloin vaurioitua pysyvästi. Siksi jokaiseen kondensaattoriin on merkitty suurin sallittu jännite. Ilman läpilyöntilujuus on noin $3\,\text{MV/m}$. Salama on ilman läpilyönti suuressa mittakaavassa.
 
 Suuri kondensaattori voi säilyttää vaarallisen jännitteen pitkään sen jälkeen, kun laite on irrotettu sähköverkosta. Esimerkiksi mikroaaltouunin ja salamalaitteen kondensaattorit voivat antaa sähköiskun. Siksi avattua laitetta ei kosketa, ennen kuin kondensaattorit on purettu.
 
@@ -236,7 +236,7 @@ Kysytään energiaa $W$ ja keskimääräistä tehoa $P$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Varaus on $Q = CU = 0{,}045\,\text{C}$, ja $\tfrac{1}{2} \cdot 0{,}045\,\text{C} \cdot 300\,\text{V} = 6{,}75\,\text{J}$. Tulos on sama. Oletetaan, että kondensaattoriin siirtyy noin $2\,\text{W}$. Silloin lataus kestää vähintään $6{,}75\,\text{J} : 2\,\text{W} \approx 3{,}4\,\text{s}$. Se on yli kolmetuhatta kertaa kauemmin kuin välähdys. Tämä vastaa alun kysymykseen.
+**Järkevyys.** Varaus on $Q = CU = 0{,}045\,\text{C}$, ja $\tfrac{1}{2} \cdot 0{,}045\,\text{C} \cdot 300\,\text{V} = 6{,}75\,\text{J}$. Tulos on sama. Oletetaan, että kondensaattoria ladataan enintään noin $2\,\text{W}$:n teholla. Silloin lataus kestää vähintään $6{,}75\,\text{J} : 2\,\text{W} \approx 3{,}4\,\text{s}$. Se on yli kolmetuhatta kertaa kauemmin kuin välähdys. Tämä vastaa alun kysymykseen.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että ladattu kondensaattori on kokonaisuutena sähköisesti varattu. Ladatun kondensaattorin levyillä on kuitenkin yhtä suuret vastakkaismerkkiset varaukset $+Q$ ja $-Q$. Latauksessa lähde vain siirtää varausta levystä toiseen. Siksi kondensaattorin kokonaisvaraus on nolla. Kondensaattoriin on kuitenkin varastoitunut energiaa. Energia on levyjen välisessä sähkökentässä.

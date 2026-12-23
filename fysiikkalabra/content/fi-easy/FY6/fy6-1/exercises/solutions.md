@@ -118,10 +118,10 @@ Kaikki osat ovat samassa silmukassa, joten sama virta kulkee jokaisen läpi. Vir
 
 ## fy6-1-L1-06
 **Kysytty:** mikä väite sovitusta virran suunnasta ja elektronien liikkeestä on oikein
-**Periaate:** Virran suunta sovittiin ennen kuin elektronit tunnettiin. Ulkoisessa piirissä virta kulkee plusnavasta miinusnapaan. Elektronin varaus on negatiivinen. Siksi elektronit liikkuvat piirissä vastakkaiseen suuntaan, miinusnavasta plusnapaan. Virta ei kulu lampussa, koska varaus kiertää suljetussa piirissä. Elektronit liikkuvat hitaasti, ja ne liikkuvat kaikkialla piirissä yhtä aikaa.
+**Periaate:** Virran suunta sovittiin ennen kuin elektronit tunnettiin. Ulkoisessa piirissä virta kulkee plusnavasta miinusnapaan. Elektronin varaus on negatiivinen. Siksi elektronit liikkuvat piirissä vastakkaiseen suuntaan, miinusnavasta plusnapaan. Virta ei kulu lampussa, koska varaus kiertää suljetussa piirissä. Elektronit liikkuvat hitaasti, ja ne liikkuvat lähes samanaikaisesti kaikkialla piirissä.
 **Mallivastaus:** Oikea väite on tämä: sovittu virran suunta on plusnavasta miinusnapaan, ja elektronit liikkuvat vastakkaiseen suuntaan. Väite, että elektronit liikkuvat samaan suuntaan kuin sovittu virta, on väärin. Elektronin varaus on negatiivinen. Väite, että virta kuluu lampussa loppuun, on väärin.
 
-Sama varaus palaa lampusta paristoon, ja virta on lampun molemmin puolin yhtä suuri. Väite, että lamppu syttyy vasta kun elektronit ovat tulleet perille valon nopeudella, on väärin. Johto on jo valmiiksi täynnä vapaita elektroneja. Ne liikkuvat kaikkialla yhtä aikaa, eivätkä ne kulje valon nopeudella.
+Sama varaus palaa lampusta paristoon, ja virta on lampun molemmin puolin yhtä suuri. Väite, että lamppu syttyy vasta kun elektronit ovat tulleet perille valon nopeudella, on väärin. Johto on jo valmiiksi täynnä vapaita elektroneja. Ne liikkuvat kaikkialla lähes samanaikaisesti, eivätkä ne kulje valon nopeudella.
 
 ## fy6-1-L1-07
 **Kysytty:** mitä tapahtuu piirissä, jossa kytkin on avoin

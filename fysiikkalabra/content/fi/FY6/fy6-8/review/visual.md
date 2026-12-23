@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0361693443bfaaba
+CONTENT-HASH: 64984f8f3d8bf49e
 
 ## Blocking
-(ei mitään)
+(none)
 
 ## Polish
-- [Minor] sim 390 px — jännitemittarin teksti $U = 1{,}455\,\text{V}$ osuu pariston katkoviivakehyksen oikeaan reunaan (valkoinen taustalaatta pitää sen luettavana) — siirrä tekstiä hieman oikealle, jos koodia muutetaan uudelleen.
+- [Minor] lesson.md, "Paristo on lähde ja vastus yhdessä": the added E sentences make one long paragraph; start a new one at "Virta kulkee kuitenkin".
 
 ## Checked
-- sim-390, sim-1280 (alkutila), ennen-jälkeen-kuva 360/390/1280 px, kolme tilaa (uusi paristo, rinnan, sarjaan kytkin auki).
-- Delta: vain sim.js (tausta, varjot, pallot, hehku). Asettelu säilyi: ei leikkautumista, kuvaaja ja piiri luettavia, akselit, yksiköt ja LaTeX-tunnisteet ennallaan, violetti virta ja sininen jännite erottuvat.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: fig-1..9 and 12-390, sim-390, fig-row-1280, theory-1280-1; the added sentences render cleanly.

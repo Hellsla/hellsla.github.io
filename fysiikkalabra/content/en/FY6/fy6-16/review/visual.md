@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 03c5d5d563164802
+CONTENT-HASH: be30e903a2a0f858
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] OLD: nothing in the new boxes; inline \\tfrac fractions in answers are small but legible.
+- [Minor] fig-3-390: "sauna heater" fills its bar segment edge to edge; a slightly smaller label would give it room.
 
 ## Checked
-batch delta review (round 2): the three "Stop and think" boxes (aside.stop-think) of fy6-16, rendered by me from a fresh build at 360 px with the answers opened (the lesson-folder captures predate the boxes): no clipping, no horizontal overflow (page width 360), no KaTeX error, decimal point and upright units correct, question and answer read clearly.
+- batch delta review: fig-1..4-390, fig-row-1280, theory-1280-4; the changed sentence before P = 3UI renders cleanly.
