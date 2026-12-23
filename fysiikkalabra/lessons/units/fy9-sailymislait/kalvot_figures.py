@@ -204,6 +204,13 @@ def interaction():
     return f.svg()
 
 
-FIGURES = {"tunnista": tunnista, "balls": balls, "ramp-cart": ramp_cart, "after": after, "ramp-momentum": ramp_momentum,
+def hero():
+    """The topic's own title picture with its snow a shade bluer, so that no large near-white surface stands on the slide (B 825)."""
+    spec = importlib.util.spec_from_file_location("kal_unit_hero", pathlib.Path(__file__).with_name("figures.py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    return mod.FIGURES["hero"]().replace("#f8fbfd", "#e4eef6")
+
+
+FIGURES = {"hero": hero, "tunnista": tunnista, "balls": balls, "ramp-cart": ramp_cart, "after": after, "ramp-momentum": ramp_momentum,
            "speed": speed, "wagons": wagons, "rocket": rocket, "stopping": stopping, "bars": _fy("fy4-8", "palkit"), "interaction": interaction,
            "types": _fy("fy4-10", "tyypit"), "valley": _fy("fy4-8", "laakso")}

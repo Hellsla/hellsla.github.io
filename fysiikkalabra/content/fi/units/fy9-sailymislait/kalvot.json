@@ -2,7 +2,7 @@
  "title": "Mekaaninen energia ja liikemäärä",
  "calc": {"v": "sqrt(2*9.81*0.45)", "u": "0.50*sqrt(2*9.81*0.45)/0.80", "Ek0": "0.5*0.50*(sqrt(2*9.81*0.45))**2", "Ek1": "0.5*0.80*(0.50*sqrt(2*9.81*0.45)/0.80)**2", "dE": "0.5*0.50*(sqrt(2*9.81*0.45))**2 - 0.5*0.80*(0.50*sqrt(2*9.81*0.45)/0.80)**2"},
  "slides": [
-  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "fy9-sailymislait/hero", "keys": ["Energia säilyy aina", "Liikemäärä säilyy, kun ulkoisten voimien impulssi on merkityksettömän pieni", "Impulssi muuttaa liikemäärää"],
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "kalvo/hero", "keys": ["Energia säilyy aina", "Liikemäärä säilyy, kun ulkoisten voimien impulssi on merkityksettömän pieni", "Impulssi muuttaa liikemäärää"],
    "notes": "Kertaustunti: ennuste, tiivistys, lain tunnistaminen, yleiset virheet, yksi yhdistetty esimerkki ja pohdinta."},
 
   {"type": "ennusta", "id": "ennuste", "title": "Kumpi saa lattiasta suuremman impulssin?", "cols": "c46",

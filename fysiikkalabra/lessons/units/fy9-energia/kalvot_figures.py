@@ -177,6 +177,13 @@ def fridge():
     return f.svg()
 
 
-FIGURES = {"tunnista": tunnista, "devices": devices, "unit-area": unit_area, "motor": bars_in_out, "hydro": hydro,
+def hero():
+    """The topic's own title picture with its snow a shade bluer, so that no large near-white surface stands on the slide (B 825)."""
+    spec = importlib.util.spec_from_file_location("kal_unit_hero", pathlib.Path(__file__).with_name("figures.py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    return mod.FIGURES["hero"]().replace("#f8fbfd", "#e4eef6")
+
+
+FIGURES = {"hero": hero, "tunnista": tunnista, "devices": devices, "unit-area": unit_area, "motor": bars_in_out, "hydro": hydro,
            "hydro-flow": hydro_flow, "fridge": fridge,
            "flows": flows, "chain": chain, "graph": _fy("fy2-3", "graph"), "heating": _fy("fy2-5", "lampoarvot")}

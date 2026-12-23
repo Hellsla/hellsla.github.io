@@ -1,6 +1,8 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). Colours as in the page's figures:
 water blue, force red, heat orange; paths and axes ink or muted."""
+import importlib.util
 import math
+import pathlib
 from figlib import (Fig, Axes, INK, MUTED, WHITE, RULE, SAND_LIGHT, SAND, GOOD_LIGHT, COLD_LIGHT, COLD, GOOD, IRON, HOT, HOT_LIGHT,
                     HEAT, HEAT_LIGHT, WATER, WATER_LIGHT, n)
 from fbd import FORCE, VELOCITY
@@ -212,5 +214,12 @@ def dam():
     return f.svg()
 
 
-FIGURES = {"tunnista": tunnista, "pisteet": points, "syvyys": depth, "kaasu": gas, "lait": laws, "kone": engine, "mittari": gauge,
+def hero():
+    """The topic's own title picture with its snow a shade bluer, so that no large near-white surface stands on the slide (B 825)."""
+    spec = importlib.util.spec_from_file_location("kal_unit_hero", pathlib.Path(__file__).with_name("figures.py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    return mod.FIGURES["hero"]().replace("#f8fbfd", "#e4eef6")
+
+
+FIGURES = {"hero": hero, "tunnista": tunnista, "pisteet": points, "syvyys": depth, "kaasu": gas, "lait": laws, "kone": engine, "mittari": gauge,
            "celsius": thermo, "pilli": straw, "kupla": bubble, "kuplat": bubble_fbd, "pumppu": pump, "pato": dam}

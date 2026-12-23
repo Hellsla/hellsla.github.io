@@ -2,7 +2,7 @@
  "title": "Energia, teho ja hyötysuhde",
  "calc": {"Ek": "0.100*168", "Po": "1000*0.80*9.81*6.0/1000", "Pa": "0.82*1000*0.80*9.81*6.0/1000", "Ed": "0.82*1000*0.80*9.81*6.0/1000*24", "eta3": "600/(600+200)*100", "eta2": "0.90*0.45*0.98"},
  "slides": [
-  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "fy9-energia/hero", "keys": ["Energia säilyy", "Teho kertoo nopeuden", "Hyötysuhde kertoo hyödyn osuuden"],
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "kalvo/hero", "keys": ["Energia säilyy", "Teho kertoo nopeuden", "Hyötysuhde kertoo hyödyn osuuden"],
    "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja pohdinta."},
 
   {"type": "ennusta", "id": "ennuste", "title": "Kumpi käyttää enemmän energiaa?", "cols": "c46",
