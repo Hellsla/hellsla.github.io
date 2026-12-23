@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 53e2f91528aea2e8
+CONTENT-HASH: a4b9376bd063c90c
 
 ## Blocking
+- none
 
 ## Polish
-- None.
+- none
 
 ## Checked
-- batch delta review: fig-1 to fig-5 and sim at 390 px, fig-row-1280; the changed spanner-handle feedback (hidden in the capture) read in the diff: natural and clearer.
+- Delta (simulation readout veil, removed M column, wording). Captures regenerated for the hash.
+- exp-exp-1-390-1: readout veiled in experiment 1, controls and layout intact.
+- Changed feedback and prompt ("handle", "tangentially") read in the diff: clearer English.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

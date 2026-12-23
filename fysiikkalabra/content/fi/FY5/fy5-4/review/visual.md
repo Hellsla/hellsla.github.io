@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0d071886b61840ef
+CONTENT-HASH: c32ff3a84fb9ce8b
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: 0d071886b61840ef
 - none
 
 ## Checked
-- Delta review. Captures were current (stamp matches the hash); figure captures opened as per-lesson montages at native 390 px; Pohjatiedot (prior) opened and read at 390 px.
-- fig-1, 3–6, 8–12, 30–33.
-- virhe figure matches its new description; labels clear.
+- Delta: experiment 1 question, hints and solution (wet asphalt).
+- The opened question rendered at 390 px from the current preview: hints, force diagram, substitution chain, answer and reasonableness legible, nothing clipped. Downward rounding is explained.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

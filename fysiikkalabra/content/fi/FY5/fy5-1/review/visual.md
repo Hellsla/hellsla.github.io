@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 086121d25942c7f6
+CONTENT-HASH: e00e4b887d1c679d
 
 ## Blocking
 - none
@@ -8,8 +8,9 @@ CONTENT-HASH: 086121d25942c7f6
 - none
 
 ## Checked
-- Delta (one word, "avaimen varren", in a choice feedback): the feedback opened and captured at 390 px from the current preview. Fluent, unambiguous, LaTeX renders, nothing clipped.
-- fy5-1-open-tarkista-1280-1 and -2: cards, feedback, hints and solution layout intact.
+- Delta (simulation readout veil, removed M column, wording). Captures current for the hash.
+- exp-exp-1-390-1: readout shows "M = ? Nm", legible, nothing clipped.
+- exp-exp-2-390-1: moment value still shown (80,0 Nm); layout intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
