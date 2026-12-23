@@ -5,7 +5,7 @@ import pathlib
 import importlib.util
 from figlib import Fig, INK, MUTED, WHITE, ICE, GOOD, HOT, ALUMINIUM, METAL_EDGE, COPPER
 import herolib as H
-from fbd import FBD, FORCE
+from fbd import FBD, FORCE, VELOCITY
 
 
 def _page():
@@ -84,6 +84,7 @@ def pair():
     f.circle(520, 200, 28, HOT, INK, 3)
     f.path("M520,173 l6,-16", stroke=INK, w=4)
     f.arrow(520, 200, 380, 200, FORCE, 7, 24)
+    f.circle(520, 200, 7, INK)                  # the point of application: red arrow on a red apple
     f.tex(440, 160, r"\overline{F}_1", "middle", FORCE, 44, 100)
     f.tex(520, 270, r"\text{omena}", "middle", INK, 36, 160)
     f.tex(160, 376, r"\text{Maa}", "middle", INK, 36, 160)
@@ -100,6 +101,12 @@ def graph():
         if j >= 0 and not svg[svg.index(">", j) + 1:a].strip(): a = j
         svg = svg[:a] + svg[b:]
     return svg
+
+
+def structures():
+    """The page's figure with the in-flow arrows in the velocity colour: they show matter moving, not forces (a force arrow
+    would have to start on a body; teacher's correction)."""
+    return _page().rakenteet().replace(FORCE, VELOCITY)
 
 
 def radius():
@@ -184,4 +191,4 @@ def sat_fbd():
 
 
 FIGURES = {"title": title, "scene": scene, "pair": pair, "graph": graph, "opt-big": opt_big, "opt-small": opt_small, "opt-equal": opt_equal, "opt-one": opt_one,
-           "radius": radius, "fall": fall, "fall-fbd": fall_fbd, "sat": sat, "sat2": sat_again, "sat-fbd": sat_fbd}
+           "radius": radius, "fall": fall, "fall-fbd": fall_fbd, "sat": sat, "sat2": sat_again, "sat-fbd": sat_fbd, "structures": structures}
