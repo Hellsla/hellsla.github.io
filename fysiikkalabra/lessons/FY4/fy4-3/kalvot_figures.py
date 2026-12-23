@@ -82,9 +82,9 @@ def bike_fbd():
     cx, cy, w, h = 270, 200, 150, 90
     d = FBD(f, 1.0, body=(cx, cy, w, h), a_dir=(-1, 0))
     d.force("G", (0, -135), (cx, cy), "gravity", lab=(30, -10))
-    d.force("N", (0, 135), (cx + 40, cy + h / 2), "normal", surface=0, lab=(32, 10))
+    d.force("N", (0, 135), (cx - 40, cy + h / 2), "normal", surface=0, lab=(-32, 10))
     d.force("F_r", (-70, 0), (cx - w / 2, cy + h / 2), "friction", surface=0, lab=(-18, 34), tex=r"\overline{F}_\text{r}")
-    d.force("F_v", (-70, 0), (cx + w / 2, cy - 22), "drag", v_rel=(1, 0), tex=r"\overline{F}_\text{v}", lab=(8, -34), push=True)
+    d.force("F_v", (-70, 0), (cx + w / 2, cy - 22), "drag", v_rel=(1, 0), tex=r"\overline{F}_\text{v}", lab=(100, -4))
     d.draw()
     return f.svg()
 
@@ -117,10 +117,10 @@ def rocket_pair():
     f.tex(110, 40, r"\text{raketti}", "middle", INK, 34, 180)
     f.tex(360, 40, r"\text{kaasut}", "middle", INK, 34, 180)
     a = FBD(f, 1.0, body=(110, 180, 90, 150), a_dir=(0, 1))
-    a.force("F_KR", (0, 120), (110, 255), "applied", push=True, tex=r"\overline{F}_\text{KR}", lab=(58, -20))
+    a.force("F_KR", (0, 120), (110, 255), "applied", tex=r"\overline{F}_\text{KR}", lab=(86, 94))
     a.draw()
     b = FBD(f, 1.0, body=(360, 310, 130, 90), a_dir=(0, -1))
-    b.force("F_RK", (0, -120), (360, 265), "applied", push=True, tex=r"\overline{F}_\text{RK}", lab=(58, 20))
+    b.force("F_RK", (0, -120), (360, 265), "applied", tex=r"\overline{F}_\text{RK}", lab=(110, -96))
     b.draw()
     return f.svg()
 
@@ -181,12 +181,12 @@ def _cart(fid, label, la, lb):
     f.tex(90, 62, r"\text{kärry A}", "start", INK, 34, 200)
     f.tex(90, 262, r"\text{kärry B}", "start", INK, 34, 200)
     f.line(20, 210, 280, 210, RULE, 2, "8 8")
-    a = FBD(f, 1.0, body=(75, 135, 90, 50), a_dir=(-1, 0), wrong=wrong)
+    a = FBD(f, 1.0, body=(150, 135, 90, 50), a_dir=(-1, 0), wrong=wrong)
     if la:
-        a.force("F_BA", (-la, 0), (120, 135), "applied", push=True, tex=r"\overline{F}_\text{BA}", lab=(-6, -34))
+        a.force("F_BA", (-la, 0), (195, 135), "applied", tex=r"\overline{F}_\text{BA}", lab=(la + 38, -2))
     a.draw()
-    b = FBD(f, 1.0, body=(225, 345, 110, 70), a_dir=(1, 0), wrong=wrong)
-    b.force("F_AB", (lb, 0), (170, 345), "applied", push=True, tex=r"\overline{F}_\text{AB}", lab=(14, -34))
+    b = FBD(f, 1.0, body=(150, 345, 110, 70), a_dir=(1, 0), wrong=wrong)
+    b.force("F_AB", (lb, 0), (95, 345), "applied", tex=r"\overline{F}_\text{AB}", lab=(-lb - 36, -2))
     b.draw()
     return f.svg().replace('viewBox="0 0 600 420"', 'viewBox="0 20 300 380"')
 
@@ -242,13 +242,13 @@ def skaters_fbd():
     a = FBD(f, 1.0, body=(ax, ay, aw, ah), a_dir=(-1, 0))
     a.force("G_A", (0, -G_A), (ax, ay), "gravity", tex=r"\overline{G}_A", lab=(-36, -6))
     a.force("N_A", (0, G_A), (ax + 28, ay + ah / 2), "normal", surface=0, tex=r"\overline{N}_A", lab=(40, 14))
-    a.force("F_BA", (-F, 0), (ax + aw / 2, ay - 20), "applied", push=True, tex=r"\overline{F}_{BA}", lab=(16, -36))
+    a.force("F_BA", (-F, 0), (ax, ay), "applied", tex=r"\overline{F}_{BA}", lab=(-2, -30))
     a.draw()
     bx, by, bw, bh = 400, 415, 90, 66
     b = FBD(f, 1.0, body=(bx, by, bw, bh), a_dir=(1, 0))
     b.force("G_B", (0, -G_B), (bx, by), "gravity", tex=r"\overline{G}_B", lab=(38, -6))
-    b.force("N_B", (0, G_B), (bx + 22, by + bh / 2), "normal", surface=0, tex=r"\overline{N}_B", lab=(38, -14))
-    b.force("F_AB", (F, 0), (bx - bw / 2, by - 12), "applied", push=True, tex=r"\overline{F}_{AB}", lab=(0, -36))
+    b.force("N_B", (0, G_B), (bx - 22, by + bh / 2), "normal", surface=0, tex=r"\overline{N}_B", lab=(-36, -8))
+    b.force("F_AB", (F, 0), (bx, by), "applied", tex=r"\overline{F}_{AB}", lab=(-4, -34))
     b.draw()
     f.tex(ax - aw / 2 - 24, ay + 24, r"\text{A}", "end", MUTED, 34, 60); f.tex(bx + bw / 2 + 24, by + 34, r"\text{B}", "start", MUTED, 34, 60)
     return f.svg().replace('viewBox="0 0 600 560"', 'viewBox="40 0 480 540"')
@@ -268,7 +268,7 @@ def systems():
     a = FBD(f, 1.0, body=(180, 420, 100, 80), a_dir=(-1, 0))
     a.force("G_A", (0, -100), (180, 420), "gravity", tex=r"\overline{G}_A", lab=(-34, -8))
     a.force("N_A", (0, 100), (206, 460), "normal", surface=0, tex=r"\overline{N}_A", lab=(-32, -8))
-    a.force("F_BA", (-60, 0), (230, 400), "applied", push=True, tex=r"\overline{F}_{BA}", lab=(12, -30))
+    a.force("F_BA", (-60, 0), (180, 420), "applied", tex=r"\overline{F}_{BA}", lab=(-28, -6))
     a.draw()
     b = FBD(f, 1.0, body=(530, 420, 130, 80), a_dir=(0, 0))
     b.force("G", (0, -157), (530, 420), "gravity", tex=r"\overline{G}_{A+B}", lab=(-62, -14))
@@ -277,6 +277,37 @@ def systems():
     return f.svg().replace('viewBox="0 0 600 600"', 'viewBox="0 0 700 600"')
 
 
-FIGURES = {"magnets": magnets, "skaters": skaters, "skaters-fbd": skaters_fbd, "systems": systems, "title": title, "box": box, "interactions": interactions, "bike": bike, "bike-fbd": bike_fbd, "pot": pot,
+def _from_body(name, moves):
+    """The page's figure with every push drawn from its point of application on the body (teacher B 815); moves changes a
+    force's point of application or label offset so that the arrows do not cross."""
+    real = page.FBD
+
+    class Body(real):
+        def force(self, sym, vec, at, kind="other", **kw):
+            kw.pop("push", None)
+            new_at, kw["lab"] = moves.get(sym, (at, kw.get("lab")))
+            return super().force(sym, vec, new_at or at, kind, **kw)
+    page.FBD = Body
+    try:
+        return page.FIGURES[name]()
+    finally:
+        page.FBD = real
+
+
+def auto():
+    svg = _from_body("auto", {"F_v": (None, (72, 0))})
+    old = "nuoli tulee edestä, ja sen kärki on etupinnassa, johon ilma painaa"
+    assert old in svg
+    return svg.replace(old, "nuoli lähtee etupinnasta, johon ilma painaa, ja osoittaa taaksepäin")
+
+
+def kone():
+    svg = _from_body("kone", {"F_v": (None, (106, 0)), "F_nosto": ((374, 176), (-46, 4))})
+    old = "nuoli tulee edestä, sen kärki on etureunassa, johon ilma painaa,"
+    assert old in svg
+    return svg.replace(old, "nuoli lähtee etureunasta, johon ilma painaa,")
+
+
+FIGURES = {"auto": auto, "kone": kone, "magnets": magnets, "skaters": skaters, "skaters-fbd": skaters_fbd, "systems": systems, "title": title, "box": box, "interactions": interactions, "bike": bike, "bike-fbd": bike_fbd, "pot": pot,
            "pot-fbd": pot_fbd, "rocket-pair": rocket_pair, "astro": astro, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c,
            "opt-d": opt_d, "cart-a": cart_a, "cart-b": cart_b, "cart-eq": cart_eq, "cart-0": cart_0}

@@ -119,11 +119,11 @@ def push():
 
 def push_fbd():
     f = Fig("kal49-pushf", 440, "Voimakuvio: kärryyn vaikuttavat paino alaspäin, radan tukivoima ylöspäin ja työntövoima oikealle. Paino ja tukivoima ovat yhtä pitkät.", size=34)
-    s = 7
+    s = 8
     d = FBD(f, scale=s, body=(300, 230, 160, 90), a_dir=(1, 0))
     d.force("G", (0, -19.6), (300, 230), kind="gravity", lab=(34, -20))
     d.force("N", (0, 19.6), (340, 275), kind="normal", surface=0, lab=(34, 0))
-    d.force("F", (4.0, 0), (220, 230), kind="other", lab=(0, -34), push=True)
+    d.force("F", (4.0, 0), (220, 230), kind="other", lab=(-58, 0))       # the tail on the pushed face
     d.draw()
     return crop(f.svg(), 150, 80, 360, 320)
 
@@ -165,7 +165,7 @@ def tennis_solution():
     f.arrow(300, 120, 420, 120, INK, 3, 16); f.tex(434, 120, "+x", "start", INK, 38, 70)
     f.tex(320, 260, r"\text{voimakuvio}", "middle", INK, 38, 260)
     d = FBD(f, scale=1.0, body=(320, 390, 130, 130), a_dir=(1, 0))
-    d.force("F_ka", (170, 0), (255, 390), kind="other", tex=r"\overline{F}_\text{ka}", lab=(30, -42), push=True)
+    d.force("F_ka", (170, 0), (255, 390), kind="other", tex=r"\overline{F}_\text{ka}", lab=(24, -38))
     d.draw()
     return crop(f.svg(), 50, 50, 450, 420)
 
