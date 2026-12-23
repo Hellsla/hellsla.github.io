@@ -63,7 +63,8 @@ def choice_items(acts):
     return out
 
 
-SETTLE = "(ks) => { const S = (window.simAdapter && window.simAdapter.get()) || {}; return ks.every(k => S[k] !== undefined && S[k] !== null && !(S.pending || []).includes(k)); }"
+READY = "ks.every(k => S[k] !== undefined && S[k] !== null && !(S.pending || []).includes(k)) && !(S.settling === true || S.arrived === false || (S.done === false && !('running' in S)))"   # inquiry.js: waits
+SETTLE = "(ks) => { const S = (window.simAdapter && window.simAdapter.get()) || {}; return " + READY + "; }"
 FASTEST = """() => { const own = new Set(Object.values(window.simAdapter.params).map((p) => typeof p.input === 'string' ? document.querySelector(p.input) : p.input));
   [...document.querySelectorAll('#sim-root label')].filter((l) => /^\\s*Nopeus/.test(l.textContent)).map((l) => l.querySelector('select')).forEach((s) => {
     const i = s ? [...s.options].findIndex((o) => /nopea/i.test(o.text)) : -1;     // the speed control (NOTES 4), never a physics parameter
@@ -331,16 +332,16 @@ def start_state_checks(pg, lid, ex, loc):
 
 def number_checks(pg, ex, loc):
     """How a reading is written: rounding noise is 0, and an experiment that needs more digits says how many decimals."""
-    m = ex["measure"][0]; m = m if isinstance(m, dict) else {"key": m}
+    i0, m = next((i, x if isinstance(x, dict) else {"key": x}) for i, x in enumerate(ex["measure"]) if (x["key"] if isinstance(x, dict) else x) != ex["vary"])
     keys = [x["key"] if isinstance(x, dict) else x for x in ex["measure"]]
     loc.locator(".exp-start").click(); pg.wait_for_timeout(100)
     got = []
     for i, v in enumerate((3.91e-7, -5.8e-13, 247.75)):
         pg.evaluate("""([k, v, vary, i, keys]) => { const A = window.simAdapter; A.__get = A.__get || A.get; const S = A.__get();
             const done = Object.fromEntries(keys.map((x) => [x, 1]).concat(Object.entries(S).map(([a, b]) => [a, b === null ? 1 : b])));   // as after a run
-            A.get = () => ({ ...done, pending: [], [k]: v, [vary]: typeof S[vary] === 'number' ? 7000 + i : 'x' + i }); }""", [m["key"], v, ex["vary"], i, keys])
+            A.get = () => ({ ...done, pending: [], settling: false, arrived: true, done: true, [k]: v, [vary]: typeof S[vary] === 'number' ? 7000 + i : 'x' + i }); }""", [m["key"], v, ex["vary"], i, keys])
         n = loc.locator(".exp-table tbody tr").count(); loc.locator(".exp-record").click(); pg.wait_for_timeout(60)
-        if loc.locator(".exp-table tbody tr").count() > n: got.append(loc.locator(".exp-table tbody tr").last.locator("td").nth(1).get_attribute("data-plain").split(" ")[0])
+        if loc.locator(".exp-table tbody tr").count() > n: got.append(loc.locator(".exp-table tbody tr").last.locator("td").nth(1 + i0).get_attribute("data-plain").split(" ")[0])
     pg.evaluate("() => { window.simAdapter.get = window.simAdapter.__get; }")
     d = m.get("decimals"); zero = "0," + "0" * (2 if d is None else d) if d != 0 else "0"
     want = [zero, zero, "248" if d is None else f"{247.75:.{d}f}".replace(".", ",")]
@@ -361,7 +362,7 @@ def offscreen_checks(b, url, lid, acts):
     AWAY = "(() => { const r = document.querySelector('#sim-root canvas').getBoundingClientRect(); return r.bottom < -120 || r.top > innerHeight + 120; })()"
     if pg.evaluate(AWAY):
         # simState, not simAdapter.get(): that call draws a frame, which would move a resting run on
-        try: pg.wait_for_function("(ks) => { const S = window.simState; return ks.every((k) => S[k] !== undefined && S[k] !== null && !(S.pending || []).includes(k)); }", arg=keys, timeout=30000, polling=200); ok = True
+        try: pg.wait_for_function("(ks) => { const S = window.simState; return " + READY + "; }", arg=keys, timeout=30000, polling=200); ok = True
         except Exception: ok = False
         check(f"{ex['id']}: the run ends while Kirjaa is in view and the picture is not", ok and pg.evaluate(AWAY), "the picture came back into view" if ok else "the run stopped")
         pg.evaluate("window.scrollTo({top: document.body.scrollHeight, behavior: 'instant'})"); pg.wait_for_timeout(500)
@@ -1001,11 +1002,12 @@ with tempfile.TemporaryDirectory() as tmp:
         txt = " ".join(pg.evaluate("window.simText('#exp-1 .exp-predict-result')").split())
         check("predict: just outside 5 % the prediction and the model value differ (decimal point read, shown with a comma)",
               txt == "Ennustit $1139{,}9\\,\\text{J}$. Simulaatio antaa $1200\\,\\text{J}$. Ero $60{,}1\\,\\text{J}$. Ennuste ja mallin arvo eroavat. Etsi syy ennen seuraavaa mittausta." and res.get_attribute("data-state") == "far", txt)
-        # a value near zero: the absolute margin decides (exp-2: P at t = 5 s, F = 0 gives 0 W; abs 0,2 W)
+        # a value near zero: the absolute margin decides (exp-2: a reading of 0 W; abs 0,2 W)
         ex2 = pg.locator("#exp-2"); in2 = ex2.locator(".exp-predict input"); res2 = ex2.locator(".exp-predict-result")
         check("predict: without hide the adapter is not asked to hide", pg.evaluate("(window.__hideCalls || []).every((c) => c[0][0] === 'W')"))
         in2.fill("0,15"); ex2.locator(".exp-predict button").click(); ex2.locator(".exp-start").click(); pg.wait_for_timeout(150)
-        pg.evaluate("(() => { const r = document.querySelectorAll('#sim-root input[type=range]')[0]; r.disabled = false; r.value = r.min; r.dispatchEvent(new Event('input', {bubbles: true})); })()"); pg.wait_for_timeout(150)
+        # the reading itself is set: a moved locked control is no longer recorded (locked_state_checks)
+        pg.evaluate("(() => { const A = window.simAdapter, get = A.get; A.get = () => ({ ...get(), P: 0 }); })()")
         P0 = pg.evaluate("window.simAdapter.get().P")
         ex2.locator(".exp-record").click(); pg.wait_for_timeout(120)
         near = abs(0.15 - P0) <= max(0.05 * abs(P0), 0.2)
