@@ -59,13 +59,13 @@ def depth():
     f.rect(100, 90, 400, 360, WATER_LIGHT)
     f.path("M100,60 L100,450 L500,450 L500,60", "none", INK, 6)
     f.line(100, 90, 500, 90, WATER, 5)
-    f.arrow(300, 20, 300, 85, INK, 7, 24); f.tex(325, 50, r"p_0", "start", INK, 46)
+    f.tex(300, 45, r"p_0", "middle", INK, 46)
     f.arrow(70, 95, 70, 340, MUTED, 3, 16); f.arrow(70, 340, 70, 95, MUTED, 3, 16); f.tex(52, 220, r"h", "end", INK, 48)
     f.line(100, 340, 500, 340, MUTED, 3, "10 8")
-    f.rect(270, 315, 60, 50, "#c4ccd4", INK, 4, 4)
-    for x1, y1, x2, y2 in ((300, 245, 300, 312), (300, 447, 300, 368), (200, 340, 267, 340), (400, 340, 333, 340)):
+    f.rect(225, 265, 150, 150, "#c4ccd4", INK, 4, 4)
+    for x1, y1, x2, y2 in ((300, 265, 300, 315), (300, 415, 300, 353), (225, 340, 281, 340), (375, 340, 319, 340)):
         f.arrow(x1, y1, x2, y2, FORCE, 8, 24)
-    f.tex(300, 190, r"p = p_0 + \rho g h", "middle", INK, 44, 320)
+    f.tex(300, 180, r"p = p_0 + \rho g h", "middle", INK, 44, 320)
     return f.svg()
 
 
@@ -151,9 +151,9 @@ def straw():
     f.tex(300, 35, r"\text{imu}", "middle", INK, 46, 200)
     def answer():
         for x in (180, 380):
-            f.arrow(x, 145, x, 255, FORCE, 9, 30)
-        f.tex(180, 110, r"p_0", "middle", FORCE, 48)
-        f.tex(380, 110, r"p_0", "middle", FORCE, 48)
+            f.arrow(x, 260, x, 370, FORCE, 9, 30)
+        f.tex(180, 220, r"p_0", "middle", FORCE, 48)
+        f.tex(380, 220, r"p_0", "middle", FORCE, 48)
         f.tex(420, 40, r"p < p_0", "start", COLD, 46, 180)
         f.arrow(412, 48, 288, 98, COLD, 4, 18)
     step(f, "x", answer)
@@ -189,8 +189,10 @@ def bubble_fbd():
 def pump():
     f = Fig("kal-ka-pumppu", 500, "Pyöränpumppu: mäntää työnnetään nopeasti alas, ja ilma puristuu pienempään tilaan.", size=44)
     cylinder(f, 210, 70, 180, 380, 220)
-    f.arrow(130, 90, 130, 300, FORCE, 10, 32)
-    f.tex(100, 190, r"\overline{F}", "end", FORCE, 50)
+    f.line(300, 45, 300, 206, IRON, 16)
+    f.rect(230, 28, 140, 28, IRON, INK, 3, 10)
+    f.arrow(300, 42, 300, 190, FORCE, 10, 32)
+    f.tex(330, 115, r"\overline{F}", "start", FORCE, 50)
     step(f, "x", lambda: f.tex(500, 380, r"W > 0", "middle", HEAT, 48, 180))
     return f.svg()
 
@@ -199,11 +201,11 @@ def dam():
     f = Fig("kal-ka-pato", 480, "Pato, jonka takana on vettä. Padon seinä on alhaalta paksumpi kuin ylhäältä.", size=44)
     f.rect(30, 90, 330, 340, WATER_LIGHT)
     f.line(30, 90, 360, 90, WATER, 6)
-    f.path("M360,60 L410,60 L540,430 L360,430 Z", "#c4ccd4", INK, 5)
+    f.path("M360,60 L450,60 L580,430 L360,430 Z", "#c4ccd4", INK, 5)
     f.line(20, 430, 580, 430, INK, 6)
     def answer():
-        for y, L in ((140, 39), (230, 110), (320, 180), (405, 245)):
-            f.arrow(355 - L, y, 355, y, FORCE, 9, 28)
+        for y, L in ((140, 32), (230, 82), (320, 132), (405, 182)):
+            f.arrow(360, y, 360 + L, y, FORCE, 9, 24)
     step(f, "x", answer)
     return f.svg()
 

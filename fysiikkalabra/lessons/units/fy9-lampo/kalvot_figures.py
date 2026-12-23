@@ -80,7 +80,7 @@ def melting():
     ax.line([(2, 4), (6, 4)], HOT, 8)
     ax.line([(6, 4), (8.6, 5.95)], COLD, 8)
     f.tex(ax.X(4), ax.Y(4) - 42, r"\text{sulaa}", "middle", INK, 40, 200)
-    f.tex(ax.X(1.6), ax.Y(1.7), r"\text{jää}", "start", INK, 40, 140)
+    f.tex(ax.X(1.0), ax.Y(5.0), r"\text{jää}", "middle", INK, 40, 140)
     f.tex(ax.X(7.7), ax.Y(3.1), r"\text{vesi}", "start", INK, 40, 140)
     step(f, "x", lambda: f.tex(ax.X(4.9), ax.Y(4) + 50, r"Q = sm", "middle", HOT, 46, 220))
     return f.svg()
@@ -113,23 +113,19 @@ def two_cups():
 
 
 def hole():
-    f = Fig("kal-la-reika", 420, "Metallilevy, jossa on pyöreä reikä, ennen lämmitystä.", size=40)
-    cx, cy = 300, 205
-    f.rect(cx - 190, cy - 150, 380, 300, "#c4ccd4", INK, 4, 6)
-    f.circle(cx, cy, 80, WHITE, INK, 4)
-    f.tex(cx, 390, r"\text{ennen}", "middle", INK, 40, 200)
-    return f.svg()
-
-
-def hole_grown():
-    f = Fig("kal-la-reika2", 440, "Lämmitetty levy: levy ja reikä ovat molemmat suurentuneet, alkuperäiset reunat on piirretty "
-            "katkoviivalla.", size=40)
-    cx, cy = 300, 195
-    f.rect(cx - 220, cy - 174, 440, 348, "#e2b9a8", INK, 4, 6)
-    f.circle(cx, cy, 93, WHITE, INK, 4)
-    f.add(f'<rect x="{cx - 190}" y="{cy - 150}" width="380" height="300" fill="none" stroke="{MUTED}" stroke-width="4" stroke-dasharray="12 9"/>')
-    f.add(f'<circle cx="{cx}" cy="{cy}" r="80" fill="none" stroke="{MUTED}" stroke-width="4" stroke-dasharray="12 9"/>')
-    f.tex(cx, 410, r"\text{lämmin}", "middle", HOT, 40, 220)
+    f = Fig("kal-la-reika", 440, "Metallilevy, jossa on pyöreä reikä: vasemmalla ennen lämmitystä, oikealla lämpimänä, jolloin "
+            "levy ja reikä ovat molemmat suurentuneet. Alkuperäiset reunat on piirretty katkoviivalla.", width=800, size=42)
+    f.rect(20, 80, 300, 240, "#c4ccd4", INK, 4, 6)
+    f.circle(170, 200, 64, WHITE, INK, 4)
+    f.tex(170, 400, r"\text{ennen}", "middle", INK, 42, 220)
+    def warm():
+        cx, cy = 580, 200
+        f.rect(cx - 195, cy - 156, 390, 312, "#e2b9a8", INK, 4, 6)
+        f.circle(cx, cy, 83, WHITE, INK, 4)
+        f.add(f'<rect x="{cx - 150}" y="{cy - 120}" width="300" height="240" fill="none" stroke="{MUTED}" stroke-width="4" stroke-dasharray="12 9"/>')
+        f.add(f'<circle cx="{cx}" cy="{cy}" r="64" fill="none" stroke="{MUTED}" stroke-width="4" stroke-dasharray="12 9"/>')
+        f.tex(cx, 400, r"\text{lämmin}", "middle", HOT, 42, 220)
+    step(f, "x", warm)
     return f.svg()
 
 
@@ -197,4 +193,4 @@ def sweat():
 
 
 FIGURES = {"tunnista": tunnista, "hoyry": steam_burn, "hiukkaset": particles, "sulaa": melting, "kayra": curve, "kupit": two_cups, "reika": hole,
-           "reika-lammin": hole_grown, "eristys": isolated, "seina": wall, "keitin": kettle, "virta": energy_flow, "hiki": sweat}
+           "eristys": isolated, "seina": wall, "keitin": kettle, "virta": energy_flow, "hiki": sweat}

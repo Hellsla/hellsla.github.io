@@ -6,9 +6,9 @@
    "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja soveltava pohdinta."},
 
   {"type": "ennusta", "id": "ennuste", "title": "Kummalla on suurempi normaalikiihtyvyys?", "cols": "c46",
-   "left": [{"p": "A ja B istuvat samassa pyörivässä karusellissa. B on kaksi kertaa kauempana keskeltä.", "f": false},
-     {"p": "**A)** A:lla · **B)** B:llä · **C)** yhtä suuret", "f": false},
-     {"p": "**B:llä**, koska $\\omega$ on sama ja $a_\\text{n} = \\omega^2 r$."}],
+   "left": [{"p": "B on kaksi kertaa kauempana.", "f": false},
+     {"options": [{"text": "A:lla"}, {"text": "B:llä", "right": true}, {"text": "Sama"}], "f": false},
+     {"p": "**B:** sama $\\omega$, suurempi $r$."}],
    "right": [{"fig": "kalvo/karuselli", "f": false}],
    "notes": "Jokainen valitsee ja perustelee. Jos joku käyttää kaavaa v²/r, muistuta: myös v muuttuu säteen mukana."},
 

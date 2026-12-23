@@ -196,7 +196,7 @@ def orbit():
     f.rect(cx + R - 24, cy - 24, 48, 48, "#adb5bd", INK, 3, 6)
     f.arrow(cx + R, cy - 28, cx + R, cy - 220, VELOCITY, 9, 30)
     f.tex(cx + R + 22, cy - 190, r"\overline{v}", "start", VELOCITY, 52)
-    f.arrow(cx + R - 26, cy, cx + 95, cy, FORCE, 9, 30)
+    f.arrow(cx + R - 4, cy, cx + 100, cy, FORCE, 9, 30)
     f.tex(cx + 130, cy - 52, r"\overline{F}", "middle", FORCE, 52)
     return f.svg()
 

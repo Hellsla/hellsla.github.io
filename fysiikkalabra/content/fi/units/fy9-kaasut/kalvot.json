@@ -7,7 +7,7 @@
 
   {"type": "ennusta", "id": "ennuste", "title": "Kummassa pisteessä paine on suurempi?", "cols": "c46",
    "left": [{"p": "Pisteet A ja B ovat samassa säiliössä yhtä syvällä.", "f": false},
-     {"p": "**A)** A:ssa · **B)** B:ssä · **C)** yhtä suuri", "f": false},
+     {"options": [{"text": "A:ssa"}, {"text": "B:ssä"}, {"text": "Sama", "right": true}], "f": false},
      {"p": "**C)** Nesteen paine riippuu vain syvyydestä ja tiheydestä, ei astian muodosta."}],
    "right": [{"fig": "kalvo/pisteet", "f": false}],
    "notes": "Kysy perustelu: miksi B:n yläpuolella oleva matala vesikerros ei pienennä painetta?"},

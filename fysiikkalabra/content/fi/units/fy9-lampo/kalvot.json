@@ -7,7 +7,7 @@
 
   {"type": "ennusta", "id": "ennuste", "title": "Kumpi polttaa pahemmin?", "cols": "c46",
    "left": [{"p": "Iholle osuu yhtä suuri massa kiehuvaa vettä tai vesihöyryä.", "f": false},
-     {"p": "**A)** vesi · **B)** höyry · **C)** yhtä pahasti", "f": false},
+     {"options": [{"text": "Vesi"}, {"text": "Höyry", "right": true}, {"text": "Sama"}], "f": false},
      {"p": "**B)** Höyry tiivistyy iholle ja luovuttaa ensin lämmön $Q = rm$. Sitten syntynyt vesi vielä jäähtyy."}],
    "right": [{"fig": "kalvo/hoyry", "f": false}],
    "notes": "r on vedelle 2260 kJ/kg, paljon enemmän kuin veden jäähtyessä 100 asteesta ihon lämpötilaan vapautuu."},
@@ -61,8 +61,7 @@
 
   {"type": "pohdi", "id": "virhe-reika", "title": "Virhe 3: mitä reiälle käy?", "cols": "c46",
    "left": [{"p": "Metallilevyä lämmitetään tasaisesti. Mitä levyn reiälle tapahtuu?", "f": false},
-     {"p": "**Reikä suurenee.** Levy laajenee kuin suurennettu valokuva.", "f": "x"},
-     {"fig": "kalvo/reika-lammin", "f": "x"}],
+     {"p": "**Reikä suurenee.** Levy laajenee kuin suurennettu valokuva.", "f": "x"}],
    "right": [{"fig": "kalvo/reika", "f": false}]},
 
   {"type": "esimerkki", "id": "esim", "title": "Vedenkeitin", "cols": "c64",
