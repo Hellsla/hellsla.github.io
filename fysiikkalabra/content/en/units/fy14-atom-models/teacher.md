@@ -8,7 +8,7 @@
 - **60–75 min, Check your understanding.** Three checks individually, the explanation on fusion with the sentence starters, the summary, the French corner in pairs.
 
 ## Plan for fast pairs and for running short of time
-- **Fast pairs:** the optional error-spotting task (a jump to $n = 1$); the biographies of Marsden and Bohr; then calculate the wavelength of the jump $4 \to 2$ and find it in the measured table, or the ionisation wavelength $1240\ \text{eV} \cdot \text{nm} : 13.6\ \text{eV} \approx 91\ \text{nm}$.
+- **Fast pairs:** the optional error-spotting task (a jump to $n = 1$); the biographies of Marsden and Bohr; then calculate the wavelength of the jump $4 \to 2$ and find it in the measured table, or the ionisation wavelength $1240\ \text{eV} \cdot \text{nm} : 13.6\ \text{eV}$ $\approx 91\ \text{nm}$.
 - **Short of time:** keep the predictions, the gold-foil section, the red-line calculation, Bohr's atom, the $5 \to 2$ task and the absorption choice. Do the worked example as a teacher demonstration (5 minutes), and leave the proton task as homework and give the French corner as homework.
 
 ## Organisation and preparation

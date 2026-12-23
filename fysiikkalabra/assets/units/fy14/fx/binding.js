@@ -93,7 +93,7 @@ window.FX.binding = (el, d, A) => {
       }
       for (let a = V.a0; a <= V.a1; a += V.step) {
         svg.append(S('line', { x1: xs(a), x2: xs(a), y1: Y1, y2: Y1 + 6, stroke: '#1f2933', 'stroke-width': 1.5 }));
-        lab(xs(a), Y1 + 18, `$${a}$`);
+        lab(xs(a), Y1 + 18, `$${a}$`, a === V.a1 ? 'fx-lab-end' : '');   // the last tick's number stays inside the plot (work queue 5d)
       }
       svg.append(S('line', { x1: X0, x2: X0, y1: Y0, y2: Y1, stroke: '#1f2933', 'stroke-width': 1.5 }));
       lab(X0 - 4, 12, '$B/A\\ (\\text{MeV})$', 'fx-lab-start');
