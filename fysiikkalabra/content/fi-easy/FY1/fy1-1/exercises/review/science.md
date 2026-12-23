@@ -1,14 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: c716aa210539c0a4
+VERDICT: PASS
+CONTENT-HASH: 2820e59fdebf5fcd
 
 ## Blocking
-- content/fi-easy/FY1/fy1-1/exercises/solutions.md:227 — A (error, definition and internal consistency), in the solution of fy1-1-L1-10 whose Vastaus the diff changes: the Järkevyys row gives the orders of magnitude as $10^{5}\,\text{km}$ and $10^{3}\,\text{km}$. By the glossary's rule, which this set teaches in fy1-1-L2-06, $6{,}957\cdot10^{5}$ and $6{,}378\cdot10^{3}$ have mantissas over $3$, so they are $10^{6}\,\text{km}$ and $10^{4}\,\text{km}$. The ratio $10^{2}$ is unaffected. The row is older than this diff and I missed it before — fix: "Suuruusluokat ovat $10^{6}\,\text{km}$ ja $10^{4}\,\text{km}$, joten suhde on noin $10^{2}$." The same row is in content/fi (line 227) and content/en (line 243).
 
 ## Polish
 
 ## Checked
-- L1-10: $695\,700/6\,378=109{,}08$; the new three-figures and tolerance wording is right.
-- L2-06: $9{,}46>3$ gives $10^{21}$, difference $21$; the new reason matches the rule and answers the task's question.
-- L3-05: $119{,}0+23{,}46=142{,}46\,\text{AU}$, difference $0{,}55\approx0{,}6\,\text{AU}$, below the at most about $1\,\text{AU}$ the task now states.
-- Approved exercises.json wording (L1-10, L3-05) is right and agrees with the solutions.
-- Hash the same at start and end.
+- The previous blocking item is fixed: L1-10 now gives $10^{6}\,\text{km}$ and $10^{4}\,\text{km}$, ratio $10^{2}$; $695\,700/6\,378=109{,}08$.
+- Order-of-magnitude rule (factor over $3$ goes up) is now the same in L1-08, L1-11 and L2-06, and agrees with the glossary; no "lähin kymmenpotenssi" is left in the set.
+- L1-08: $10^{-3}/10^{-7}=10^{4}$. L1-11: $7\cdot10^{5}$ gives $10^{6}$; one correct option, and the feedback agrees with the rule.
+- L2-03: $4{,}0\cdot10^{7}/1{,}7=2{,}35\cdot10^{7}$; the new check with $2\,\text{m}$ gives $2{,}0\cdot10^{7}$, and its direction (shorter people, more of them) is right.
+- L2-06: $9{,}46>3$ gives $10^{21}$, difference $21$; the shortened reason still answers the question.
+- L2-07: half of $0{,}5\,\text{mm}$ is $0{,}25\,\text{mm}$, over $300$ sheets about $0{,}001\,\text{mm}$; still called the reading's share only.
+- L3-01: $118{,}1\,\text{m}$; the reworded task keeps every value.
+- L3-04: $5{,}0\,\text{m}^3$ of water, $1{,}19\cdot10^{9}$ drops, diameter $+20\,\%$ gives $-42\,\%$; the reworded task keeps every value.
+- L3-05: $142{,}46\,\text{AU}$, difference $0{,}59\approx0{,}6\,\text{AU}$; "enintään noin $1\,\text{AU}$" is right and agrees with the solution.
+- answers.py agrees with my values for the changed tasks; hash the same at start and end.
