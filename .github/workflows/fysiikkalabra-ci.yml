@@ -165,8 +165,8 @@ jobs:
       - run: pip install -r requirements-ci.txt
       - name: one Playwright version in requirements-ci.txt, the workflow's images and the instructions
         run: python scripts/ci_env.py check
-      - name: the scope and plan unit tests (ci_scope.py, ci_parallel.py), the removal check's tests
-        run: python scripts/test_ci_scope.py && python scripts/test_ci_scope_built.py && python scripts/test_check_site_removals.py && python scripts/test_ci_jobs.py && python scripts/test_ci_reuse.py
+      - name: the scope and plan unit tests (ci_scope.py, ci_parallel.py), the removal check's tests, the roadmap check's tests (tiekartta.py, work queue 70.1)
+        run: python scripts/test_ci_scope.py && python scripts/test_ci_scope_built.py && python scripts/test_check_site_removals.py && python scripts/test_ci_jobs.py && python scripts/test_ci_reuse.py && python scripts/test_tiekartta.py
       - name: no tracked site/ and no tracked generated files (as in the plan job)
         run: |
           n=$(git ls-files fysiikkalabra/site fysiikkalabra/docs/figures/catalog.json fysiikkalabra/docs/assessment fysiikkalabra/docs/coverage fysiikkalabra/palautus/apps-script/Tehtavat.gs fysiikkalabra/palautus/apps-script/Virhe.gs 'fysiikkalabra/palautus/arviointi-*.html' | wc -l)
@@ -181,6 +181,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # the build reads the exercises' reviewed version from history
+      - name: one build date for the whole run (site/luvut.html; mainin run 51189193297 had two renders on two days)
+        run: echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements-ci.txt
@@ -198,6 +200,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # the build reads the exercises' reviewed version from history
+      - name: one build date for the whole run (site/luvut.html; mainin run 51189193297 had two renders on two days)
+        run: echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements-ci.txt
@@ -233,6 +237,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # ci_scope.py compares with the base branch
+      - name: one build date for the whole run (site/luvut.html; mainin run 51189193297 had two renders on two days)
+        run: echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements-ci.txt
@@ -354,6 +360,8 @@ jobs:
         run: python scripts/ci_env.py check
       - name: the check that a pull request removes no published page without a row in docs/site-removals.tsv (work queue 20; the check itself runs in the plan job, from two renders)
         run: python scripts/test_check_site_removals.py
+      - name: the roadmap check's tests (tiekartta.py, work queue 70.1)
+        run: python scripts/test_tiekartta.py
       - name: every worked example and exercise has a complete model solution (teacher 2026-10-27)
         run: python scripts/check_solutions.py --all
       - name: the prerequisite map (work queue 48), its checks and the whole present Pohjatiedot material as a graph (at most five, targets exist, no cycle, no forward reference inside a module)
@@ -450,6 +458,10 @@ jobs:
         run: python scripts/test_models.py
       - name: every lesson has Edellinen luku / Seuraava luku in the teaching order (teacher 2026-10-29)
         run: python scripts/test_chapter_nav.py site
+      - name: the search index of every language (work queue 86.1), relevance cases, and every link leads to a page and an anchor that are there
+        run: python scripts/test_haku.py site && python scripts/haku.py check site
+      - name: the search interface (work queue 86.2-86.3), haku.js ranks as haku.py and haku.html, the front page field and the keys in a browser
+        run: python scripts/test_haku_js.py && python scripts/test_haku_ui.py site
       - name: front page and module pages list what each language published, one link per row, language links land on a note (teacher 2026-10-29)
         run: python scripts/test_home.py
       - name: every page has its share image (og:image, size, twitter:card) and the front pages' og:url is the folder (teacher 2026-12-02)
@@ -693,6 +705,8 @@ jobs:
         run: python scripts/test_virhe.py
       - name: the answer check as it is today, golden table of typed answers and the unit report (work queue 88.1a, scripts/yksikot.py)
         run: python scripts/test_vastaus_nykykaytos.py --no-built && python scripts/yksikot.py report > /dev/null
+      - name: "misconception engine (scripts/virhe_saannot.py, templates/virhe.js flDiagnose; work queue 86.8): derived wrong answers, sufficient evidence, coverage report"
+        run: python scripts/virhe_saannot.py check && python scripts/virhe_saannot.py report && python scripts/test_virhe_saannot.py
 
   checks-11:   # the inquiry framework's suite (test_inquiry.py builds the pilot page itself; no build step before it; work queue 83.2)
     name: checks-11 ${{ matrix.shard }}

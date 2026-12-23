@@ -200,7 +200,7 @@ if __name__ == "__main__":
             print(content_hash(u) if a[0] == "hash" else f"{u}: {status(u)['state']} ({', '.join(f'{n}={v}' for n, v in status(u)['reports'].items())})")
         sys.exit(0)
     if a != ["check"]: sys.exit(__doc__)
-    import valmentaja
-    errs = valmentaja.check() + report_problems()
+    import valmentaja, aineisto
+    errs = valmentaja.check() + report_problems() + aineisto.check()
     print("\n".join(errs) if errs else "pankki: ok")
     sys.exit(1 if errs else 0)
