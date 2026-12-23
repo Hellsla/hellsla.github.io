@@ -49,7 +49,7 @@ def title():
 
 def free_fall():
     f = Fig("kal-fall", 600, "Pallo putoaa levosta: paikat hetkillä 0, 1, 2 ja 3 s mittakaavassa (0; 4,9; 19,6 ja 44,1 m). "
-            "Nopeusnuolet ovat 0; 9,81; 19,6 ja 29,4 m/s.", size=34)
+            "Nopeudet ovat 0; 9,81; 19,6 ja 29,4 m/s.", size=34)
     Y = lambda d: 40 + d * 9.4
     f.line(180, Y(0), 180, Y(48), INK, 4)
     for d, t, dist, v in ((0, "0", "0", None), (4.9, "1", "4{,}9", "9{,}81"), (19.6, "2", "19{,}6", "19{,}6"), (44.1, "3", "44{,}1", "29{,}4")):
@@ -65,7 +65,7 @@ def free_fall():
 
 def same_fall():
     f = Fig("kal-same", 520, "Kaksi teräspalloa, 1 kg ja 5 kg, putoavat ilman ilmanvastusta yhtä aikaa: ne ovat joka hetki samalla korkeudella.", size=34)
-    for y, t in ((90, "0"), (200, "1"), (420, "2")):
+    for y, t in ((90, "0"), (172.5, "1"), (420, "2")):
         f.line(60, y, 560, y, RULE, 3, "10 8")
         f.tex(20, y, rf"{t}\,\text{{s}}", "start", INK, 34, 70)
         f.circle(220, y, 20, IRON, INK, 3); f.circle(420, y, 34, IRON, INK, 3)
