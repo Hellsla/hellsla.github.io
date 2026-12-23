@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 379bc9af86bf796a
+CONTENT-HASH: 15276b2160d771cc
 
 ## Blocking
 None.
 
 ## Polish
-- OPEN TEACHER DECISION, not resolved and not cleared by this PASS: fy1-k7 b, visible under a, shows stacks of several sheet counts, a graph and a fitted line, which gives away much of a's plan. The full audit rated this Blocking.
+- fy1-k7 a asks what kind of error each one is, but the model answer and rubric give the kind only for the zero error. Say that the air error is systematic (always too thick; uneven pressing adds scatter).
+- fy1-k7 b "must the line pass through the origin" faintly hints at a's zero-error detection. A student who, after a, answers "ideally yes, but a zero error would give an intercept" should clearly get the b point.
+- fy1-k7 a: the pressing criterion is tagged `math` (self-assessment then points to the maths skill); `experiment` fits. The common mistakes have nothing on a.
 - fy1-k4 b: the rubric assumes five results and gives no follow-through for a student who in a keeps $16.8\,\text{s}$ until the cause is confirmed.
 - Other audit points stand: k4 a accepts only miscounting; k3 c is heavy; the last k6 a criterion is not asked; Osa 1 lacks a compulsory fy1-4 or fy1-8 item; mixed rubric voice.
 
 ## Checked
-- Delta over the full audit (review/audit-pedagogy.md, FAIL), not a new full review; only the changed lines and their context were judged.
-- k4 b's new opening: hints only that some result may be unreliable; it no longer says which, nor the error type, cause or condition asked in a. The audit's k4 finding is resolved.
-- k7 a: rubric and solution now accept repeating one stack and agree with the prompt; $d_1$ matches the solutions.
-- k1 ratkaisu: the unit list now reads clearly.
-- practice.py hash 379bc9af86bf796a.
+- Delta over the full audit (review/audit-pedagogy.md, FAIL), not a new full review. Read all of fy1-k7 (stem, parts a-d, rubric) and its solution.
+- The earlier blocking finding (b disclosing a) is resolved: b's stacks, graph and fit give away neither the air effect nor the error kinds; only the faint origin hint remains.
+- a discloses no answer to b: the zero-of-zero-sheets justification and the graph still need doing. Checked the data: free and origin fits both give 102 um/sheet with intercept 0.
+- Other polish carries over unchanged from the previous delta.
+- practice.py hash 15276b2160d771cc.

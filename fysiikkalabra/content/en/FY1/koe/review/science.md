@@ -1,19 +1,21 @@
-VERDICT: PASS
-CONTENT-HASH: 4dca41558f39f2e9
+VERDICT: FAIL
+CONTENT-HASH: 9db6365301691827
 
 ## Blocking
-None.
+1. **A (assessment), fy1-k7 a, solution and criteria.** The task asks what kind of error each of the two is. For the air it is missing from the model answer and the rubric, so it cannot be graded. Fix: say that the air error is systematic, because it always makes the result too large, with random variation between stacks, and add this to criterion 1; or ask the kind only for the zero error.
+2. **B (assessment), fy1-k7 a, criterion 4.** The question is open (how is it noticed or avoided), but only two methods earn the point. Checking the zero against another ruler or a known length, or setting the zero mark carefully at the bottom of the stack, is also correct and loses it. Fix: accept another justified way.
 
 ## Polish
-- fy1-k4 b: a student who keeps 16.8 s in part a gets (1.5 ± 0.1) s by the same method. The rubric does not say whether the method points of b are then given. A short grading note would help.
+- fy1-k7 a, criterion 2: pressing the stack flat should be enough. The tag "math" no longer fits.
+- fy1-k7, common mistakes, item 1: no part now asks how to measure one sheet.
+- fy1-k4 b: the rubric does not say how to grade a student who keeps 16.8 s in part a and gets (1.5 ± 0.1) s.
 - fy1-k2 b, reading the graph: (0 min; 15.0 cm) is also a table measurement, so "not measurement points" is not exact.
 - fy1-k4 a, criterion 1: "as a probable gross error" would match criterion 3 better.
 - fy1-k5 d: "another justified way" should cover all three criteria.
 
 ## Checked
-- This is a delta review, not a new full review. It rests on the full audit in audit-science.md (version 75216fa60774bd23, FAIL (fy1-k7 a)) and judges only the lines changed since then, read with their tasks, rubrics and solutions. No page was built and no captures were viewed.
-- k1 d, solution: wording only; the units 1/s, 1/(m²·s) and s/m are right.
-- k4 b, task: it no longer names the students. With 16.8 s left out: mean 14.22 s, half of the range 0.3 s, T = (1.42 ± 0.03) s, as in the answer, rubric and solution. It agrees with part a, where an unconfirmed outlier is not a reliable result.
-- k7 a, criterion 4 and solution: repeating the same stack is accepted in both. This fits what the task asks and removes the audit's blocking item.
-- k7 c and d, criteria: d₁ is one sheet and d the stack, as in the solution. 51 mm / 500 = 102 µm, 1 mm / 500 = 2 µm, 0.080 / (1.02·10⁻⁴) = 784 kg/m³.
-- Everything else, and the polish items above except the first, stands as in the full audit.
+- This is a delta review over audit-science.md and the previous delta review. Only fy1-k7 changed since then; it was read whole (stem, a–d, rubrics, solution, graph code). No page or capture was viewed.
+- k7 a: the direction of the air error, the constant shift by a wrong zero, the line missing the origin and the difference of two readings are right physics.
+- a with b: no contradiction. A free fit gives slope 0.102 mm and intercept 0.0 mm, so the data show no zero error.
+- b–d: the line through the origin gives 0.102 mm per sheet, largest deviation 0.6 mm; (102 ± 2) µm; 784 kg/m³, uncertainty about 15, given as about 20.
+- Points: 4 + 6 + 5 + 5 = 20.
