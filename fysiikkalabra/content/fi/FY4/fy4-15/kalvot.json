@@ -46,7 +46,7 @@
      "right": [{"fig": "kalvo/head", "f": false}],
      "notes": "Kysy: mitkä kaksi asiaa kasvattavat tehoa? Virtaama ja putouskorkeus."},
 
-    {"type": "pohdi", "id": "esim2", "title": "Pienvesivoimalan teho ja energia", "box": "Esimerkki 2", "cols": "c64",
+    {"type": "pohdi", "id": "esim2", "title": "Pienvesivoimalan teho ja energia", "box": "Lisäesimerkki", "cols": "c64",
      "left": [
        {"p": "$h = 5{,}5\\,\\text{m}$, $Q = 18\\,\\text{m}^3/\\text{s}$, $\\eta = 0{,}88$. Oletetaan, että virtaama ja teho pysyvät vakioina. Laske sähköteho ja vuorokaudessa ($24\\,\\text{h}$) saatava energia.", "f": false},
        {"math": "P = \\eta\\rho Q g h"},

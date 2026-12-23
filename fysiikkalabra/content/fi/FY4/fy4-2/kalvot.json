@@ -118,7 +118,7 @@
      "right": [{"fig": "kalvo/bike", "f": false}],
      "notes": "Toinen juuri $t \\approx {n:ex-t-neg:2}\\,\\text{s}$ hylätään. Järkevyys: keskinopeus noin ${n:ex_mean:3}\\,\\text{m/s}$ kertaa ${n:ex-t:3}\\,\\text{s}$ on noin $60\\,\\text{m}$."},
 
-    {"type": "pohdi", "id": "silta", "title": "Kuinka korkealta kivi putosi?", "box": "Esimerkki 2", "cols": "c46",
+    {"type": "pohdi", "id": "silta", "title": "Kuinka korkealta kivi putosi?", "box": "Lisäesimerkki", "cols": "c46",
      "left": [
        {"p": "Kivi pudotetaan levosta, ja se osuu veteen $1{,}8\\,\\text{s}$:n kuluttua. Ilmanvastus on pieni.", "f": false},
        {"math": "h = \\tfrac{1}{2}\\,\\qa{g}\\,t^2"},

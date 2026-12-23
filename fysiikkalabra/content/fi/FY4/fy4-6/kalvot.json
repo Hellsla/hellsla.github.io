@@ -102,7 +102,7 @@
      "right": [{"fig": "kalvo/ex-fbd", "f": "a"}],
      "notes": "Sijoitus: $F_\\mu = 0{,}30 \\cdot 18\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot \\cos 25^\\circ$. Järkevyys: ilman kitkaa $g\\sin 25^\\circ \\approx {n:ex-a-nofriction:2}\\,\\text{m/s}^2$, ja $F_\\mu < G_x \\approx {n:ex-Gx:2}\\,\\text{N}$."},
 
-    {"type": "pohdi", "id": "liukuri", "title": "Kumpi kiihtyy enemmän, kevyt vai raskas laskija?", "cols": "c46",
+    {"type": "pohdi", "id": "liukuri", "title": "Kumpi kiihtyy enemmän, kevyt vai raskas laskija?", "cols": "c55",
      "left": [{"img": "pics/fy4/snow-sledding.webp", "alt": "Lapsi laskee keltaisella liukurilla lumista rinnettä alas.", "f": false}],
      "right": [
        {"p": "Sama rinne ja sama liukuri. Ilmanvastus jätetään huomiotta.", "f": false},
@@ -111,7 +111,7 @@
      ],
      "notes": "Mallin oletukset: sama $\\mu$, ei ilmanvastusta. Todellisuudessa ilmanvastus voi tehdä eron."},
 
-    {"type": "pohdi", "id": "kertaus", "title": "Totta vai tarua?", "cols": "c46",
+    {"type": "pohdi", "id": "kertaus", "title": "Totta vai tarua?", "cols": "c64",
      "left": [{"img": "pics/fy4/fy4-6-hero.webp", "alt": "Muuttolaatikko lastaussillalla pakettiauton takana.", "f": false}],
      "right": [
        {"p": "**1.** Kitka on aina $\\mu N$.", "f": false},

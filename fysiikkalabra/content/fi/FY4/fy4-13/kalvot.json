@@ -105,7 +105,7 @@
      "right": [{"fig": "kalvo/two-carts", "f": false}],
      "notes": "Kysy ensin suunnat ilman laskuja. Kokeile simulaatiolla kalvolla 3."},
 
-    {"type": "tilanne", "id": "veto", "title": "Kelkkoja vedetään: ulkoinen voima", "box": "Esimerkki 2", "cols": "c46",
+    {"type": "tilanne", "id": "veto", "title": "Kelkkoja vedetään: ulkoinen voima", "box": "Lisäesimerkki", "cols": "c46",
      "left": [
        {"p": "Etummaista kelkkaa vedetään vaakasuoraan $18\\,\\text{N}$:n voimalla. Kitka ja ilmanvastus pois, narut vaakasuorat, kevyet ja venymättömät. Kuinka suuri on välinarun jännitysvoima?", "f": false},
        {"fig": "kalvo/sleds", "f": false},

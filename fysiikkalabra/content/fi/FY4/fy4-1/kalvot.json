@@ -39,7 +39,7 @@
      "right": [{"fig": "kalvo/round-trip", "f": false}],
      "notes": "Kysy, mitä matkamittari näyttää ja mitä paikkaa kotoa mittaava sovellus näyttää."},
 
-    {"type": "muistiinpano", "id": "nopeus", "title": "Nopeus ja keskinopeus", "cols": "c64",
+    {"type": "muistiinpano", "id": "nopeus", "title": "Nopeus ja keskinopeus", "cols": "c55",
      "left": [
        {"p": "**Nopeus** $\\qv{\\overline{v}}$ kertoo, kuinka nopeasti ja mihin suuntaan paikka muuttuu.", "f": false},
        {"math": "\\qv{v_\\text{k}} = \\frac{\\Delta x}{\\Delta t} = \\frac{x_2 - x_1}{t_2 - t_1}", "main": true, "f": "vk"},
