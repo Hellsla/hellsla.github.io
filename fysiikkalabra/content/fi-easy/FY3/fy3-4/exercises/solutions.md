@@ -236,7 +236,7 @@ Luku $9{,}81 \cdot 10^{6}$ on lähempänä arvoa $10^{7}$ kuin arvoa $10^{6}$, j
 **Kaava:** $$\begin{aligned} p &= p_0 + \rho_\text{B} g h \\ k_\text{B} &= \rho_\text{B} g \\ \rho_\text{B} &= \dfrac{k_\text{B}}{g} \end{aligned}$$
 **Muunnokset:** $15\,\dfrac{\text{kPa}}{\text{m}} = 15\,000\,\dfrac{\text{Pa}}{\text{m}}$. Lisäksi $1\,\text{Pa} = 1\,\dfrac{\text{kg}}{\text{m} \cdot \text{s}^2}$. Siksi $\dfrac{\text{Pa/m}}{\text{m/s}^2}$ on $\text{kg/m}^3$.
 **Sijoitus:** $\rho_\text{B} = \dfrac{15\,000\,\text{Pa/m}}{9{,}81\,\text{m/s}^2} = 1529\,\text{kg/m}^3$
-**Vastaus:** $\rho_\text{B} \approx 1{,}5 \cdot 10^{3}\,\text{kg/m}^3$ eli $1500\,\text{kg/m}^3$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajan arvot on luettu ruudukon viivoilta. Silmällä luettu arvo $1450$–$1600\,\text{kg/m}^3$ hyväksytään.
+**Vastaus:** $\rho_\text{B} \approx 1{,}5 \cdot 10^{3}\,\text{kg/m}^3$ eli $1500\,\text{kg/m}^3$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajan arvot on luettu ruudukon viivoilta. Silmällä luettu arvo $1470$–$1590\,\text{kg/m}^3$ hyväksytään.
 **Järkevyys:** Nesteen A kulmakerroin on $10\,\text{kPa/m}$. Sen tiheys on $\dfrac{10\,000}{9{,}81} \approx 1020\,\text{kg/m}^3$, eli lähes veden tiheys. Neste B on jyrkempi $1{,}5$-kertaisesti. Sen tiheys on siksi $1{,}5$-kertainen: noin $$\begin{aligned} &1{,}5 \cdot 1020\,\text{kg/m}^3 \\ &\approx 1530\,\text{kg/m}^3 \end{aligned}$$.
 
 ## fy3-4-L2-09

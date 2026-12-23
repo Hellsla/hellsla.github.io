@@ -258,7 +258,7 @@ The answer $10^{6}\,\text{Pa}$ corresponds to the depth $100\,\text{m}$ and the 
 **Formula:** $$\begin{aligned} p &= p_0 + \rho_\text{B} g h \\ k_\text{B} &= \rho_\text{B} g \\ \rho_\text{B} &= \dfrac{k_\text{B}}{g} \end{aligned}$$
 **Conversions:** $15\,\dfrac{\text{kPa}}{\text{m}} = 15\,000\,\dfrac{\text{Pa}}{\text{m}}$, and $1\,\text{Pa} = 1\,\dfrac{\text{kg}}{\text{m} \cdot \text{s}^2}$, so $\dfrac{\text{Pa/m}}{\text{m/s}^2}$ is $\text{kg/m}^3$.
 **Substitution:** $\rho_\text{B} = \dfrac{15\,000\,\text{Pa/m}}{9.81\,\text{m/s}^2} = 1529\,\text{kg/m}^3$
-**Answer:** $\rho_\text{B} \approx 1.5 \cdot 10^{3}\,\text{kg/m}^3$, that is $1500\,\text{kg/m}^3$, two significant figures, because the values of the graph were read from the grid lines. A value read by eye between $1450$ and $1600\,\text{kg/m}^3$ is accepted.
+**Answer:** $\rho_\text{B} \approx 1.5 \cdot 10^{3}\,\text{kg/m}^3$, that is $1500\,\text{kg/m}^3$, two significant figures, because the values of the graph were read from the grid lines. A value read by eye between $1470$ and $1590\,\text{kg/m}^3$ is accepted.
 **Reasonableness:** The slope of liquid A is $10\,\text{kPa/m}$ and its density $\dfrac{10\,000}{9.81} \approx 1020\,\text{kg/m}^3$, almost that of water. Liquid B is steeper by a factor of $1.5$, so its density is $1.5$ times as large: about $$\begin{aligned} &1.5 \cdot 1020\,\text{kg/m}^3 \\ &\approx 1530\,\text{kg/m}^3 \end{aligned}$$.
 
 ## fy3-4-L2-09

@@ -682,7 +682,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Verkko ulottuu mäelle. Mäen kohdalla putki on $35\\,\\text{m}$ pumppaamoa ylempänä. Kuinka suuri on veden paine siellä, kun vesi on levossa?",
+     "text": "Verkko ulottuu mäelle. Mäen kohdalla putki on $35{,}0\\,\\text{m}$ pumppaamoa ylempänä. Kuinka suuri on veden paine siellä, kun vesi on levossa?",
      "answer": {
       "value": 325,
       "unit": "kPa",

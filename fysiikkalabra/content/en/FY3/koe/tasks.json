@@ -682,7 +682,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "The network extends to a hill where the pipe is $35\\,\\text{m}$ higher than the pumping station. What is the pressure of the water there when the water is at rest?",
+     "text": "The network extends to a hill where the pipe is $35.0\\,\\text{m}$ higher than the pumping station. What is the pressure of the water there when the water is at rest?",
      "answer": {
       "value": 325,
       "unit": "kPa",

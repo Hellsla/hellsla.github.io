@@ -264,7 +264,7 @@
         "reasoning"
       ],
       "text": "Ryhmä suunnittelee koetta, jossa teräksen pituuden lämpötilakerroin ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) mitataan teräsputkesta. Putki on $20\\,{}^\\circ\\text{C}$:ssa $1{,}00\\,\\text{m}$ pitkä, ja sitä lämmitetään höyryllä $100\\,{}^\\circ\\text{C}$:seen. Ryhmä aikoo mitata pituuden mittanauhalla, jonka lukematarkkuus on $0{,}5\\,\\text{mm}$.\n\na) Laske, kuinka paljon putki pitenee.\n\nb) Selitä, miksi mittanauha ei sovi tähän mittaukseen, ja ehdota välinettä, jolla pieni pituuden muutos voidaan mitata luotettavasti.\n\nc) Kuinka pitkä teräsputken pitäisi olla, jotta mittanauhan lukematarkkuus olisi enintään $5{,}0\\,\\%$ pituuden muutoksesta, kun lämpötilan muutos on sama? Anna vastaus metreinä.\n\nVastauskenttään tulee kohdan c) tulos.",
-      "answer": 10.4,
+      "answer": 10.5,
       "unit": "m",
       "tolerance": 0.03
     },
@@ -406,7 +406,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Radalle asennetaan teräskiskot ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$), jotka ovat $25{,}0\\,\\text{m}$ pitkiä. Taulukossa on kiskon lämpötila asennushetkellä sekä vuoden pienin ja suurin lämpötila (aurinko lämmittää kiskon ilmaa kuumemmaksi). Oletetaan kuten rautatiekiskoissa yleensä, että raon leveyden muutos on yhtä suuri kuin yhden kiskon pituuden muutos. Rako ei saa sulkeutua kesällä, eikä se saa ylittää talvella $30\\,\\text{mm}$:ä.\n\na) Laske pienin asennusrako, jolla rako ei sulkeudu.\n\nb) Laske suurin asennusrako, jolla rako ei talvella ylitä $30\\,\\text{mm}$:ä.\n\nc) Perustele laskulla, miksi asennusrako $15\\,\\text{mm}$ kelpaa asennettaessa taulukon lämpötilassa mutta ei asennettaessa talvipakkasella.\n\nVastauskenttään tulee kohdan a) tulos millimetreinä.",
+      "text": "Radalle asennetaan teräskiskot ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$), jotka ovat $25{,}0\\,\\text{m}$ pitkiä. Taulukossa on kiskon lämpötila asennushetkellä sekä vuoden pienin ja suurin lämpötila (aurinko lämmittää kiskon ilmaa kuumemmaksi). Oletetaan kuten rautatiekiskoissa yleensä, että raon leveyden muutos on yhtä suuri kuin yhden kiskon pituuden muutos. Rako ei saa sulkeutua kesällä, eikä se saa ylittää talvella $30\\,\\text{mm}$:ä.\n\na) Laske pienin asennusrako, jolla rako ei sulkeudu.\n\nb) Laske suurin asennusrako, jolla rako ei talvella ylitä $30\\,\\text{mm}$:ä.\n\nc) Perustele laskulla, miksi asennusrako $15\\,\\text{mm}$ kelpaa asennettaessa taulukon lämpötilassa mutta ei asennettaessa talvipakkasella.\n\nVastauskenttään tulee kohdan a) tulos millimetreinä yhden desimaalin tarkkuudella.",
       "answer": 13.2,
       "unit": "mm",
       "tolerance": 0.03,

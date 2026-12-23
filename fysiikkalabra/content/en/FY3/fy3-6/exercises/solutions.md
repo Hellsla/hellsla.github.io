@@ -310,7 +310,7 @@ In the same way for the other intervals: the quantities of heat are $16.2$, $12.
 
 c) All six values of $k$ are between $0.58\ldots 0.61\,\tfrac{\text{W}}{\text{K}}$, that is, within $3\,\%$ of their mean, although the power falls from $36.7\,\text{W}$ to $8.59\,\text{W}$.
 
-The model fits the measurements well; the small differences come from the $0.1\,{}^\circ\text{C}$ precision of the temperature readings.
+The model fits the measurements well; the small differences come from measurement uncertainty.
 
 The cooling slows down because the power given out is directly proportional to the difference in temperature from the room: as the temperature of the water falls, the difference becomes smaller and the power falls in the same ratio.
 
