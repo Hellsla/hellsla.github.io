@@ -161,3 +161,10 @@
 .kbox.nofig .cols>.stack,.kbox.nofig>.stack.one{justify-content:flex-start;font-size:calc(1em * var(--grow,1))}
 @media (max-width:759px){.kbox.nofig .cols>.stack,.kbox.nofig>.stack.one{font-size:1em}.opts.text{grid-template-columns:1fr}
  .k-title .fig{container-type:normal}.k-title .fig>.sfig{width:100%;height:auto}}
+.sym.long{grid-template-columns:1fr}
+/* KaTeX's own stretchy pieces (a square root's bar) are not pictures to be scaled */
+.slide .fig .katex svg{max-width:none;height:inherit}
+.k-title h1{overflow-wrap:normal}
+/* the untitled simulation: its badge has a strip of its own, not the top of the picture */
+.bare .simbox iframe{top:1.9em;height:calc(100% - 1.9em)}
+.bare .kh{top:.55em}
