@@ -71,6 +71,7 @@ def spread():
     page.lamp(f, 300, T, 30)
     dots = [(x, T) for x in (125, 175, 225, 385, 435, 485)] + [(x, B) for x in (125, 175, 225, 385, 435, 485)]
     dots += [(R, y) for y in (125, 175, 225, 275)] + [(L, y) for y in (125, 295)]
+    f.add('<g class="f" data-f="v">')              # the answer: appears with its paragraph
     for x, y in dots: f.circle(x, y, 10, COLD, WHITE, 2)
     f.arrow(230, T - 36, 130, T - 36, COLD, 7, 22)      # top: leftwards
     f.arrow(480, T - 36, 380, T - 36, COLD, 7, 22)
@@ -79,6 +80,7 @@ def spread():
     f.arrow(R + 36, 260, R + 36, 160, COLD, 7, 22)      # right side: up
     f.tex(L - 36, 186, "+", "middle", w=30); f.tex(L - 36, 236, "-", "middle", w=30)
     f.tex(300, 210, r"\text{elektronit}", "middle", COLD, w=200)
+    f.add("</g>")
     return crop(f.svg(), 14, 10, 576, 400)
 
 

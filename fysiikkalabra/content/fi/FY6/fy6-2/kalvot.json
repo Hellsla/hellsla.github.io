@@ -43,7 +43,7 @@
    "box": "Ennusta",
    "left": [
     {
-     "p": "Paristo, lamppu ja vastus ovat peräkkäin. Virtamittari on ensin kohdassa 1, sitten kohdassa 2.",
+     "p": "Paristo, lamppu ja vastus ovat peräkkäin. Virtamittari on ensin pariston ja lampun välissä (1), sitten lampun ja vastuksen välissä (2).",
      "f": false
     },
     {
@@ -68,12 +68,12 @@
      "p": "**B:** lukemat ovat samat. Haarattomassa piirissä sama varaus kulkee kaikkien komponenttien läpi."
     }
    ],
-   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kohta 1 on pariston ja lampun välissä, kohta 2 lampun ja vastuksen välissä (kuva seuraavalla kalvolla)."
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kohta 1 on pariston ja lampun välissä, kohta 2 lampun ja vastuksen välissä."
   },
   {
    "type": "kokeile",
    "id": "koe1",
-   "title": "Siirrä virtamittari kohdasta 1 kohtaan 2",
+   "title": "Siirrä virtamittari lampun toiselle puolelle",
    "poster": "kalvo/readings",
    "notes": "Kolme paristoa, alue 200 mA. Kytkentä sarjaan ennen lamppua ja sarjaan lampun ja vastuksen väliin: kumpikin {n:sim-I-mA200:3} mA (simulaation mallin arvo). Lamppu ei kuluta virtaa."
   },

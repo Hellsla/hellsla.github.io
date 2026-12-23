@@ -8,8 +8,8 @@
     {"type": "pohdi", "id": "miksi", "title": "Miksi paahtimen lanka hehkuu mutta jatkojohto ei?",
      "left": [
        {"p": "Sama virta kulkee jatkojohdossa ja paahtimen lämmityslangassa.", "f": false},
-       {"p": "Mikä komponentin ominaisuus ratkaisee, kuinka suuren virran jännite saa aikaan?", "f": false},
-       {"p": "**Resistanssi.** Se riippuu aineesta, pituudesta, paksuudesta ja lämpötilasta."}
+       {"p": "Mikä langan ominaisuus saa sen kuumenemaan enemmän, vaikka virta on sama?", "f": false},
+       {"p": "**Resistanssi.** Langan resistanssi on suurempi, joten siinä muuttuu enemmän sähköenergiaa sisäenergiaksi. Resistanssi riippuu aineesta, pituudesta, paksuudesta ja lämpötilasta."}
      ],
      "right": [{"fig": "kalvo/two-wires", "f": false}],
      "notes": "Kerää arvauksia ennen paljastusta: aine, paksuus, pituus. Sama virta, suurempi resistanssi: langan jännite U = RI on suurempi, joten siinä muuttuu enemmän sähköenergiaa sisäenergiaksi."},
@@ -53,7 +53,7 @@
        {"p": "Vastus: suora origon kautta. Hehkulamppu: kaareva käyrä."}
      ],
      "right": [{"fig": "fy6-3/curves", "crop": "30 -10 540 360", "f": false}],
-     "notes": "Jokaisessa pisteessä R = U : I eli origosta pisteeseen piirretyn suoran kulmakerroin. Virhekäsitys: ohmisen vastuksen resistanssi ei kasva jännitteen mukana, kun lämpötila pysyy samana."},
+     "notes": "Jokaisessa pisteessä R = U : I eli origosta pisteeseen piirretyn suoran kulmakerroin. Virhekäsitys: ohmisen vastuksen resistanssi kasvaa, kun jännite kasvaa. Se pysyy samana, kun lämpötila pysyy samana."},
 
     {"type": "pohdi", "id": "kuluu", "title": "Kuluuko virta vastuksessa?",
      "left": [
@@ -72,7 +72,7 @@
        {"p": "$\\rho$ resistiivisyys ($\\Omega\\cdot\\text{m}$)", "f": "s"},
        {"math": "1\\,\\text{mm}^2 = 10^{-6}\\,\\text{m}^2"}
      ],
-     "right": [{"fig": "fy6-3/wire", "crop": "30 20 540 320", "f": false}],
+     "right": [{"fig": "kalvo/wire", "crop": "30 20 540 320", "f": false}],
      "notes": "Kaksi kertaa pidempi lanka: kaksinkertainen R. Kaksinkertainen poikkipinta-ala: puolet. Kysy ennuste ennen kuin osoitat kuvaa."},
 
     {"type": "tilanne", "id": "aineet", "title": "Miksi juuri lanka lämpenee?", "cols": "c64",

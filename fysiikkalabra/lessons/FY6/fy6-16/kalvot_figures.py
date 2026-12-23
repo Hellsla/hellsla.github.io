@@ -218,14 +218,20 @@ def fuse():
     f.tex(105, 236, "?", "middle", INK, 70, 60)
     f.tex(105, 355, r"\text{sulake}", "middle", INK, 36, 180)
     f.line(105, 150, 105, 110, COPPER, 12)
-    f.path("M105,110 Q105,80 150,80 H560", "none", HOT_LIGHT, 40, 'stroke-linecap="round"')
+    step(f, "a", lambda: f.path("M105,110 Q105,80 150,80 H560", "none", HOT_LIGHT, 40, 'stroke-linecap="round"'))
     f.path("M105,110 Q105,80 150,80 H560", "none", COPPER, 14, 'stroke-linecap="round"')
-    for x in (250, 340, 430):
-        f.path(f"M{x},45 q-18,-18 0,-34 q16,-14 0,-30", "none", HEAT, 6, 'stroke-linecap="round"')
-    f.tex(390, 160, r"\text{johto kuumenee}", "middle", INK, 36, 330)
-    f.rect(225, 220, 375, 150, COLD_LIGHT, INK, 3, 16)
-    f.tex(412, 268, r"\text{oma ryhmä}", "middle", INK, 34, 360)
-    f.tex(412, 322, r"\text{tai vuorottelu}", "middle", INK, 34, 360)
+
+    def heat():
+        for x in (250, 340, 430):
+            f.path(f"M{x},45 q-18,-18 0,-34 q16,-14 0,-30", "none", HEAT, 6, 'stroke-linecap="round"')
+        f.tex(390, 160, r"\text{johto kuumenee}", "middle", INK, 36, 330)
+
+    def own():
+        f.rect(225, 220, 375, 150, COLD_LIGHT, INK, 3, 16)
+        f.tex(412, 268, r"\text{oma ryhmä}", "middle", INK, 34, 360)
+        f.tex(412, 322, r"\text{tai vuorottelu}", "middle", INK, 34, 360)
+    step(f, "a", heat)
+    step(f, "b", own)
     return crop(f.svg(), 25, -30, 590, 420)
 
 

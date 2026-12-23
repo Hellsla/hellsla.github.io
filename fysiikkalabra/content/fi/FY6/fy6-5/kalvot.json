@@ -76,6 +76,46 @@
    "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Oikea on C: varausta ei synny, ja samalla jännitteellä puolet pienempi resistanssi saa kaksinkertaisen virran."
   },
   {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "Miten jännitemittarin lukema muuttuu?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Punaisella johdolla kosketaan kohtia $A$–$F$.",
+     "f": false
+    },
+    {
+     "p": "**A** Pienenee tasaisesti johdinta pitkin.",
+     "f": false
+    },
+    {
+     "p": "**B** Muuttuu vain vastusten kohdalla.",
+     "f": false
+    },
+    {
+     "p": "**C** Joka kohdassa $9{,}0\\,\\text{V}$.",
+     "f": false
+    },
+    {
+     "p": "**D** Nolla muualla kuin plusnavassa.",
+     "f": false
+    },
+    {
+     "answer": "**B.** Saman johtimen kohdissa lukema on sama."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-5/circuit-q",
+     "f": false,
+     "crop": "0 30 580 374"
+    }
+   ],
+   "notes": "Musta johto on miinusnavan johtimessa. Oikea on B: johtimen resistanssi on niin pieni, että potentiaali ei siinä muutu. Mallin lukemat ovat potentiaalikalvon kuvassa; mittauskohtaa voi siirtää kokeilukalvon simulaatiossa."
+  },
+  {
    "type": "kokeile",
    "id": "koe1",
    "title": "Koe 1: muuta vain vastusta $R_3$",
@@ -164,46 +204,6 @@
     }
    ],
    "notes": "Yleinen virhekäsitys: virta olisi lampun jälkeen pienempi. Varauksia ei katoa."
-  },
-  {
-   "type": "ennusta",
-   "id": "ennuste2",
-   "title": "Miten jännitemittarin lukema muuttuu?",
-   "box": "Ennusta",
-   "cols": "c46",
-   "left": [
-    {
-     "p": "Punaisella johdolla kosketaan kohtia $A$–$F$.",
-     "f": false
-    },
-    {
-     "p": "**A** Pienenee tasaisesti johdinta pitkin.",
-     "f": false
-    },
-    {
-     "p": "**B** Muuttuu vain vastusten kohdalla.",
-     "f": false
-    },
-    {
-     "p": "**C** Joka kohdassa $9{,}0\\,\\text{V}$.",
-     "f": false
-    },
-    {
-     "p": "**D** Nolla muualla kuin plusnavassa.",
-     "f": false
-    },
-    {
-     "answer": "**B.** Saman johtimen kohdissa lukema on sama."
-    }
-   ],
-   "right": [
-    {
-     "fig": "fy6-5/circuit-q",
-     "f": false,
-     "crop": "0 30 580 374"
-    }
-   ],
-   "notes": "Musta johto on miinusnavan johtimessa. Oikea on B: johtimen resistanssi on niin pieni, että potentiaali ei siinä muutu. Mallin lukemat ovat potentiaalikalvon kuvassa; mittauskohtaa voi siirtää kokeilukalvon simulaatiossa."
   },
   {
    "type": "muistiinpano",
@@ -344,11 +344,11 @@
      "f": false
     },
     {
-     "p": "Kuinka monta kertaa suurempi $R_1$:n jännite on kuin $R_2$:n?",
+     "p": "Vertaa vastusten jännitteitä: kuinka moninkertainen suurempi jännite on pienempään verrattuna?",
      "f": false
     },
     {
-     "answer": "**Kaksi kertaa** suurempi."
+     "answer": "**$R_1$:n jännite**, se on kaksinkertainen."
     },
     {
      "p": "Sama virta $I$, joten $U = RI$ on verrannollinen resistanssiin."
@@ -439,7 +439,8 @@
     },
     {
      "math": "V_B = U - R_1 I_1 = {n:ex-VB:2}\\,\\text{V}",
-     "main": true
+     "main": true,
+     "f": "vb"
     },
     {
      "h": "b) Vastuksen $R_3$ jännite on $V_B$"

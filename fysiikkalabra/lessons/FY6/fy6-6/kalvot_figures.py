@@ -164,6 +164,22 @@ def triple():
     return crop(f.svg(), 30, 0, 540, 410)
 
 
+# --- the page's temperature graph, its balance label as a step ---------------------------------------------------
+def level():
+    """figures.py lampo() with "P_sisään = P_ulos" in step "a": it answers why the temperature stops rising."""
+    base = page.Fig
+
+    class Stepped(base):
+        def tex(self, x, y, s, *a, **k):
+            if "P_\\text{ulos}" not in s: return super().tex(x, y, s, *a, **k)
+            step(self, "a", lambda: base.tex(self, x, y, s, *a, **k))
+    page.Fig = Stepped
+    try:
+        return page.lampo()
+    finally:
+        page.Fig = base
+
+
 # --- the toaster and its cord -----------------------------------------------------------------------------------
 def cord():
     f = Fig("kal-cord", 400, "Kytkentäkaavio: paahtimen johto 0,050 ohmia ja vastuslanka 59 ohmia sarjassa, "
@@ -183,7 +199,7 @@ def cord():
 
 
 FIGURES = {"title": title, "opt-4": opt_4, "opt-8": opt_8, "opt-same": opt_same, "series": series, "series-u": series_u,
-           "parallel": parallel, "heater": heater, "heater-i": heater_i, "triple": triple, "cord": cord}
+           "parallel": parallel, "heater": heater, "heater-i": heater_i, "triple": triple, "cord": cord, "level": level}
 
 _title = FIGURES["title"]
 FIGURES["title"] = lambda: nobg(_title())

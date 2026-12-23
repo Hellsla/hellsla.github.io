@@ -128,7 +128,7 @@ def example():
 def example_solved():
     f = fig("kal65-exs", 440, "Sama kytkentä ratkaistuna: pisteen B potentiaali 6,0 V, virrat I1 = 0,30 A, I2 = 0,10 A ja I3 = 0,20 A.")
     _example(f, True)
-    f.tex(430, 76, r"6{,}0\,\text{V}", "middle", POT, w=140)
+    step(f, "vb", lambda: f.tex(430, 76, r"6{,}0\,\text{V}", "middle", POT, w=140))   # a)'s answer
     f.block_arrow(120, 72, 190, 72, CUR, 20, 34, 22)
     f.tex(232, 68, "I_1", "middle", CUR, w=60)
     f.block_arrow(290, 284, 290, 344, CUR, 7, 20, 16)

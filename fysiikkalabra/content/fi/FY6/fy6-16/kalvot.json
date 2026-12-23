@@ -59,10 +59,12 @@
      "left": [
        {"p": "Akkuun pitää varastoida $40\\,\\text{kWh}$. Hyötysuhde: pistorasia $85\\,\\%$, asema $90\\,\\%$.", "f": false},
        {"p": "Arvaa ensin, sitten laske.", "f": false},
-       {"math": "t = \\frac{W_\\text{akku}}{\\eta P}", "f": "s1"},
+       {"math": "t = \\frac{W_\\text{akku}}{\\eta P}", "f": "s1"}
+     ],
+     "right": [
+       {"fig": "kalvo/times", "f": false},
        {"p": "Vain **kolmivaiheisella** asemalla lataus mahtuu 10 tunnin yöhön.", "f": "s4"}
      ],
-     "right": [{"fig": "kalvo/times", "f": false}],
      "notes": "Paljasta palkit yksi kerrallaan. Pistorasia: latauskaapeli rajoittaa virran yleensä noin 8 A:iin, teho noin 1,8 kW. Yksivaiheisen 12 h ei mahdu 10 tunnin yöhön."},
 
     {"type": "esimerkki", "id": "esim1", "title": "Yölataus kotona", "cols": "c64",
@@ -107,13 +109,12 @@
 
     {"type": "muistiinpano", "id": "ryhma", "title": "Latausasemalla oma ryhmä ja suoja", "cols": "c46",
      "left": [
-       {"p": "**Sulake** suojaa johtoa. Koko valitaan johdon poikkipinta-alan mukaan.", "f": false},
-       {"p": "Lataus on pitkä suuri kuorma: virta on tuntikausia lähes sulakkeen nimellisvirta. Siksi sähköasennusstandardi edellyttää, että jokaisella latauspisteellä on **oma ryhmä**, joka on mitoitettu sen virralle."},
-       {"p": "Oma **vikavirtasuoja** katkaisee virran, jos osa siitä vuotaa muuta reittiä ja ero on yli $30\\,\\text{mA}$."},
-       {"p": "Ulkona kaapelin eriste voi vaurioitua."}
+       {"p": "**Sulake** suojaa johtoa: koko johdon poikkipinta-alan mukaan.", "f": false},
+       {"p": "Lataus on pitkä, suuri kuorma: latausasemalla on **oma ryhmä**."},
+       {"p": "Oma **vikavirtasuoja** katkaisee virran, jos vuotovirta on yli $30\\,\\text{mA}$."}
      ],
      "right": [{"fig": "kalvo/home", "f": false}],
-     "notes": "Sähköasennusstandardi SFS 6000-7-722 edellyttää omaa ryhmää ja vikavirtasuojaa. Ulos asennetun aseman kotelolla on IP-luokka, esimerkiksi IP54."},
+     "notes": "Lataus on pitkä suuri kuorma: virta on tuntikausia lähes sulakkeen nimellisvirta. Siksi sähköasennusstandardi SFS 6000-7-722 edellyttää, että jokaisella latauspisteellä on oma ryhmä, joka on mitoitettu sen virralle, ja vikavirtasuoja. Ulkona kaapelin eriste voi vaurioitua. Ulos asennetun aseman kotelolla on IP-luokka, esimerkiksi IP54."},
 
     {"type": "ennusta", "id": "ennuste-teho", "title": "Virta kaksinkertaistuu. Entä lämpenemisteho?", "box": "Ennusta",
      "left": [
@@ -138,8 +139,8 @@
      "left": [
        {"p": "Ystävä ehdottaa: ”Laitetaan vain isompi sulake.”", "f": false},
        {"p": "**Ei.** Sulake suojaa johtoa: se katkaisee virran, ennen kuin virta lämmittää johtoa vaarallisesti."},
-       {"p": "Suurempi sulake päästää johtoon virran, joka lämmittää sitä enemmän kuin johto kestää, ja eriste voi sulaa tai syttyä."},
-       {"p": "Oikea ratkaisu on **oma ryhmä**, kuten latausasemalle, tai kuormien **vuorottelu**."}
+       {"p": "Suurempi sulake päästää johtoon virran, joka lämmittää sitä enemmän kuin johto kestää, ja eriste voi sulaa tai syttyä.", "f": "a"},
+       {"p": "Oikea ratkaisu on **oma ryhmä**, kuten latausasemalle, tai kuormien **vuorottelu**.", "f": "b"}
      ],
      "right": [{"fig": "kalvo/fuse", "f": false}],
      "notes": "Palaa alun kysymykseen: miksi naapurin jatkojohto ei ole hyvä ratkaisu, vaikka se toimii?"}

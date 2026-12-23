@@ -191,34 +191,6 @@
    "notes": "Perustele: suuremmille levyille mahtuu enemmän varausta samalla kentällä. Lähempänä sama jännite tekee voimakkaamman kentän, joka vaatii enemmän varausta."
   },
   {
-   "type": "tilanne",
-   "id": "eriste",
-   "title": "Eriste polarisoituu",
-   "cols": "c64",
-   "left": [
-    {
-     "fig": "fy6-13/eriste",
-     "crop": "30 5 545 345",
-     "f": false
-    }
-   ],
-   "right": [
-    {
-     "p": "Molekyylien elektronit siirtyvät hieman kohti positiivista levyä."
-    },
-    {
-     "p": "Pintavaraukset heikentävät kenttää."
-    },
-    {
-     "p": "Samalla varauksella jännite on pienempi, joten $C$ on **suurempi**."
-    },
-    {
-     "p": "$\\varepsilon_\\text{r}$: ilma $1{,}0$, teflon $2{,}1$, paperi $3{,}7$, lasi $5{,}6$."
-    }
-   ],
-   "notes": "Taulukon arvot ovat likimääräisiä. $\\varepsilon_\\text{r}$ kertoo, kuinka moninkertaiseksi eriste kasvattaa kapasitanssia tyhjiöön verrattuna."
-  },
-  {
    "type": "ennusta",
    "id": "ennuste-u",
    "title": "Lähde irrotetaan ja levyjen väli täytetään lasilla. Miten jännite muuttuu?",
@@ -247,10 +219,38 @@
      "f": false
     },
     {
-     "p": "**B:** varaus pysyy samana ja kapasitanssi kasvaa, joten $U = \\tfrac{Q}{C}$ pienenee noin ${n:koe3-lasi-U:2}\\,\\text{kV}$:iin."
+     "p": "**B:** varaus pysyy samana ja kapasitanssi kasvaa 5,6-kertaiseksi, joten $U = \\tfrac{Q}{C}$ pienenee noin ${n:koe3-lasi-U:2}\\,\\text{kV}$:iin."
     }
    ],
-   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Tarkista seuraavaksi simulaatiolla."
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Seuraava kalvo selittää syyn, ja sen jälkeen ennuste tarkistetaan simulaatiolla."
+  },
+  {
+   "type": "tilanne",
+   "id": "eriste",
+   "title": "Eriste polarisoituu",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-13/eriste",
+     "crop": "30 5 545 345",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Molekyylien elektronit siirtyvät hieman kohti positiivista levyä."
+    },
+    {
+     "p": "Pintavaraukset heikentävät kenttää."
+    },
+    {
+     "p": "Samalla varauksella jännite on pienempi, joten $C$ on **suurempi**."
+    },
+    {
+     "p": "$\\varepsilon_\\text{r}$: ilma $1{,}0$, teflon $2{,}1$, paperi $3{,}7$, lasi $5{,}6$."
+    }
+   ],
+   "notes": "Taulukon arvot ovat likimääräisiä. $\\varepsilon_\\text{r}$ kertoo, kuinka moninkertaiseksi eriste kasvattaa kapasitanssia tyhjiöön verrattuna."
   },
   {
    "type": "kokeile",

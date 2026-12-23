@@ -94,8 +94,7 @@
      "p": "Ryhmä ei ole ylikuormitettu, kun $I \\le I_\\text{s}$ (sulakkeen nimellisvirta)."
     },
     {
-     "p": "Tässä luvussa tarkastellaan laitteita, joiden virta ja jännite ovat samanvaiheiset, kuten lämmittäviä laitteita, tai joiden tehokerroin oletetaan likimain yhdeksi.",
-     "f": false
+     "p": "Oletus: virta ja jännite ovat samanvaiheiset (tehokerroin noin 1)."
     }
    ],
    "right": [
@@ -104,7 +103,7 @@
      "f": false
     }
    ],
-   "notes": "$230\\,\\text{V} \\cdot 10\\,\\text{A} = 2300\\,\\text{W}$ ja $230\\,\\text{V} \\cdot 16\\,\\text{A} = 3680\\,\\text{W}$."
+   "notes": "$230\\,\\text{V} \\cdot 10\\,\\text{A} = 2300\\,\\text{W}$ ja $230\\,\\text{V} \\cdot 16\\,\\text{A} = 3680\\,\\text{W}$. Tässä luvussa tarkastellaan laitteita, joiden virta ja jännite ovat samanvaiheiset, kuten lämmittäviä laitteita, tai joiden tehokerroin oletetaan likimain yhdeksi."
   },
   {
    "type": "pohdi",
@@ -252,7 +251,7 @@
     {
      "img": "pics/fy6/residual-current-device.webp",
      "alt": "Vikavirtasuoja.",
-     "f": false
+     "f": "a"
     }
    ],
    "right": [
@@ -261,7 +260,8 @@
      "f": false
     },
     {
-     "p": "**Vikavirtasuoja.** $0{,}1\\,\\text{A} = 100\\,\\text{mA}$ ylittää $30\\,\\text{mA}$."
+     "p": "**Vikavirtasuoja.** $0{,}1\\,\\text{A} = 100\\,\\text{mA}$ ylittää $30\\,\\text{mA}$.",
+     "f": "a"
     },
     {
      "p": "Sulakkeelle virta on pieni: sadasosa sen nimellisvirrasta."
@@ -376,7 +376,8 @@
    ],
    "right": [
     {
-     "p": "Jalat ovat lähes samassa potentiaalissa."
+     "p": "Jalat ovat lähes samassa potentiaalissa.",
+     "f": "a"
     },
     {
      "p": "Linnun kautta kulkee vain erittäin pieni virta."

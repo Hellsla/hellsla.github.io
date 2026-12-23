@@ -161,6 +161,11 @@ def save_sauna():
     stove(f, 150, 190, 1.55); return f.svg()
 
 
+def step(f, key, draw):
+    """Draw inside a group that appears as one step of the slide."""
+    f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
+
+
 # --- the page's (t, P) graph drawn again with room for large labels -------------------------------------------------
 def power_time():
     f = Fig("kal67-pt", 470, "Kuvaaja mittakaavassa: vedenkeittimen 2,0 kW ajan 0,10 h ja television 0,10 kW ajan 2,0 h. Kummankin pinta-ala on 0,20 kWh.", size=34)
@@ -169,9 +174,9 @@ def power_time():
     f.rect(ax.X(0), ax.Y(0.10), ax.X(2.0) - ax.X(0), ax.Y(0) - ax.Y(0.10), HEAT_LIGHT, INK, 2)
     f.rect(ax.X(0), ax.Y(2.0), ax.X(0.10) - ax.X(0), ax.Y(0) - ax.Y(2.0), HEAT, INK, 2)
     f.tex(ax.X(0.10) + 20, ax.Y(1.85), r"\text{vedenkeitin}", "start", INK, 34, 240)
-    f.tex(ax.X(0.10) + 20, ax.Y(1.55), r"0{,}20\,\text{kWh}", "start", INK, 34, 240)
+    step(f, "b", lambda: f.tex(ax.X(0.10) + 20, ax.Y(1.55), r"0{,}20\,\text{kWh}", "start", INK, 34, 240))
     f.tex(ax.X(1.25), ax.Y(0.75), r"\text{televisio}", "middle", INK, 34, 220)
-    f.tex(ax.X(1.25), ax.Y(0.43), r"0{,}20\,\text{kWh}", "middle", INK, 34, 220)
+    step(f, "b", lambda: f.tex(ax.X(1.25), ax.Y(0.43), r"0{,}20\,\text{kWh}", "middle", INK, 34, 220))
     return f.svg()
 
 
@@ -207,11 +212,13 @@ def sauna_tv():
     stove(f, 150, 140, 1.35)
     tv(f, 450, 145, 1.35)
     f.tex(150, 310, r"6{,}0\,\text{kW}", "middle", INK, 40, 240)
-    f.tex(150, 362, r"1{,}5\,\text{h}", "middle", INK, 40, 200)
     f.tex(450, 310, r"100\,\text{W}", "middle", INK, 40, 240)
-    f.tex(450, 362, r"90\,\text{h}", "middle", INK, 40, 200)
-    f.line(40, 400, 560, 400, METAL_EDGE, 2)
-    f.tex(300, 450, r"E = 9{,}0\,\text{kWh}", "middle", INK, 44, 360)
+    def times():
+        f.tex(150, 362, r"1{,}5\,\text{h}", "middle", INK, 40, 200)
+        f.tex(450, 362, r"90\,\text{h}", "middle", INK, 40, 200)
+        f.line(40, 400, 560, 400, METAL_EDGE, 2)
+        f.tex(300, 450, r"E = 9{,}0\,\text{kWh}", "middle", INK, 44, 360)
+    step(f, "c", times)
     return f.svg()
 
 
