@@ -6,7 +6,7 @@
      "keys": ["**Noste** $\\qf{\\overline{F}_\\text{noste}}$ ylöspäin", "**Arkhimedeen laki**", "**Kelluminen** ja uppoaminen"],
      "notes": "Paljasta ensin paino, sitten noste. Kysy: mikä voima pitää kuution pinnalla?"},
 
-    {"type": "kokeile", "id": "simu", "title": "Uppoaako kuutio vai kelluuko se?", "poster": "kalvo/ydin",
+    {"type": "kokeile", "id": "simu", "title": "Uppoaako kuutio vai kelluuko se?", "poster": "fy4-17/ydin",
      "notes": "Vaihda ainetta ja paina Käynnistä. Kysy ennen käynnistystä, mitä kuutiolle käy."},
 
     {"type": "ennusta", "id": "ennuste", "title": "Alumiinikappale vapautetaan veden alla. Mikä voimakuvio?",
@@ -117,7 +117,7 @@
      "right": [{"fig": "kalvo/hang", "f": false}],
      "notes": "Ilman noste jätetään pois. Pyydä piirtämään voimakuvio ennen paljastusta."},
 
-    {"type": "kokeile", "id": "simu2", "title": "Vaihda neste: kelluuko teräs?", "poster": "kalvo/ydin",
+    {"type": "kokeile", "id": "simu2", "title": "Vaihda neste: kelluuko teräs?", "poster": "fy4-17/ydin",
      "notes": "Valitse teräs ja kokeile vettä ja elohopeaa. Kysy ennuste ennen käynnistystä ja perustelu tiheyksillä."},
 
     {"type": "pohdi", "id": "kertaus", "title": "Kertaus: mikä väitteessä on vikana?", "cols": "c64",

@@ -32,8 +32,8 @@ def title():
         f.line(20, yg + 2, 580, yg + 2, INK, 3)
     f.add('<g class="f" data-f="F">')
     for y in (170, 450):
-        hollow_arrow(f, 344, y, 472, y)   # from the truck's cab: the force acts on the truck (teacher B 815)
-        f.tex(526, y, r"\Sigma\overline{F}", "middle", NET, 38)
+        hollow_arrow(f, 402, y, 492, y)
+        f.tex(540, y, r"\Sigma\overline{F}", "middle", NET, 38)
     f.add('</g><g class="f" data-f="m">')
     f.tex(150, 68, r"\text{pieni } m", "middle", INK, 36)
     f.tex(150, 348, r"\text{suuri } m", "middle", INK, 36)
@@ -152,12 +152,12 @@ def pulled():
     cx, cy = 130, 250
     d = FBD(f, 1.3, body=(cx, cy, 90, 54), m=m, a=((T - Fmu) / m, 0))
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(24, -4))
-    d.force("N", (0, G), (cx - 22, cy + 27), "normal", surface=0, lab=(-24, 6))
+    d.force("N", (0, G), (cx + 22, cy + 27), "normal", surface=0, lab=(24, 6))
     d.force("T", (T, 0), (cx + 45, cy), "tension", rope=(1, 0), lab=(22, -2))
     d.force("F_mu", (-Fmu, 0), (cx - 45, cy + 27), "friction", surface=0, lab=(-22, 16))
     d.draw()
     d.motion(r"\overline{a}", (1, 0), (80, 34), 80)
-    d.net((cx - 10, cy - 14), lab=(26, -36))   # from the box itself (teacher B 815)
+    d.net((220, 350), lab=(30, 0))
     return f.svg()
 
 

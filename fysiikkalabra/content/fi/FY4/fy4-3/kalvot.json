@@ -39,7 +39,7 @@
        {"p": "Voimaa tarvitaan liikkeen **muuttamiseen**, ei sen ylläpitämiseen."},
        {"p": "**Inertia** eli hitaus: kappaleen taipumus säilyttää liiketilansa."}
      ],
-     "right": [{"fig": "kalvo/auto", "crop": "325 72 245 208", "f": false}, {"p": "Auto ajaa tasaisella nopeudella. Vierimisvastus jätetään huomiotta.", "f": false}],
+     "right": [{"fig": "fy4-3/auto", "crop": "325 72 245 208", "f": false}, {"p": "Auto ajaa tasaisella nopeudella. Vierimisvastus jätetään huomiotta.", "f": false}],
      "notes": "Kysy: mitä tapahtuu, jos ilmanvastus on suurempi kuin eteenpäin vievä voima?"},
 
     {"type": "pohdi", "id": "pyora", "title": "Poljet, lakkaat ja pysähdyt. Kuluiko liikkeen voima loppuun?",
@@ -109,7 +109,7 @@
        {"math": "\\qf{F_\\text{v}} = 2 \\cdot 48\\,\\text{kN} = {n:ex-Fv-kN:2}\\,\\text{kN}"},
        {"answer": "Ilmanvastus on ${n:ex-Fv-kN:2}\\,\\text{kN}$, ja se osoittaa taaksepäin."}
      ],
-     "right": [{"fig": "kalvo/kone", "crop": "290 74 272 200", "f": false}],
+     "right": [{"fig": "fy4-3/kone", "crop": "300 74 262 200", "f": false}],
      "notes": "Nopeuden arvoa ei tarvita: riittää, että se ei muutu. Pystysuunnassa nostovoima ja paino kumoavat toisensa."},
 
     {"type": "pohdi", "id": "astronautti", "title": "Astronautti työntää työkalupakin irti. Mitä sitten?",
