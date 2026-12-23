@@ -197,7 +197,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 5.586, "feedback": "Tämä on fotonin energia. Kaikki ei muutu liike-energiaksi. Mitä pitää vielä ottaa huomioon?"},
-        {"value": 9.246, "feedback": "Irrotustyö kuluu irrottamiseen. Lisätäänkö se vai vähennetäänkö?"}
+        {"value": 9.246, "feedback": "Irrotustyö kuluu irrottamiseen. Lisätäänkö se fotonin energiaan vai vähennetäänkö se siitä?"}
       ]
     },
     {

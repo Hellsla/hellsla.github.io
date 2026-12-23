@@ -96,7 +96,7 @@
       "unit": "Hz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 3.456e+33, "feedback": "The Planck constant is in joules and seconds, but the work function is in another unit here. Convert it first."}
+        {"value": 3.456e+33, "feedback": "The unit of the Planck constant contains the joule, but the work function is given in electronvolts. Convert it first."}
       ]
     },
     {

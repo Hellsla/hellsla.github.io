@@ -96,7 +96,7 @@
       "unit": "Hz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 3.456e+33, "feedback": "Planckin vakio on jouleina ja sekunteina, mutta irrotustyö on tässä eri yksikössä. Muunna se ensin."}
+        {"value": 3.456e+33, "feedback": "Planckin vakion yksikössä on joule, mutta irrotustyö on annettu elektronivoltteina. Muunna se ensin."}
       ]
     },
     {
@@ -196,7 +196,7 @@
       "unit": "eV",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 5.586, "feedback": "Tämä on fotonin energia. Kaikki se ei muutu elektronin liike-energiaksi: mitä pitää vielä ottaa huomioon?"},
+        {"value": 5.586, "feedback": "Tämä on fotonin energia. Se ei muutu kokonaan elektronin liike-energiaksi: mitä muuta pitää ottaa huomioon?"},
         {"value": 9.246, "feedback": "Irrotustyö kuluu elektronin irrottamiseen. Lisääkö vai vähentääkö se energiaa, joka jää liikkeeseen?"}
       ]
     },
