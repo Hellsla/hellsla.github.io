@@ -11,7 +11,7 @@
         "fy4-5",
         "fy4-3"
       ],
-      "text": "In a physics lesson two identical polystyrene balls coated with graphite were hung from the same hook on thin insulating threads. The balls were charged by touching them at the same time with a charged rod, so they received equal charges of the same sign. The balls moved apart and came to rest so that the threads formed a symmetrical V.\n\n- the mass of each ball $0.50\\,\\text{g}$\n- the length of the thread from the hook to the centre of the ball $40.0\\,\\text{cm}$\n- the distance between the centres of the balls at rest $8.0\\,\\text{cm}$\n\nThe balls are small compared with the distance between them, and the air is dry.",
+      "text": "In a physics lesson two identical polystyrene balls coated with graphite were hung from the same hook on thin insulating threads. The balls were charged by touching them at the same time with a charged rod, so they received equal charges of the same sign. The balls moved apart and came to rest so that the threads formed a symmetrical V.\n\n- the mass of each ball $0.50\\,\\text{g}$\n- the length of the thread from the hook to the centre of the ball $40.0\\,\\text{cm}$\n- the distance between the centres of the balls at rest $8.0\\,\\text{cm}$\n\nThe balls are treated as point charges, and the air is dry.",
       "parts": [
         {
           "id": "a",
@@ -60,7 +60,7 @@
           "id": "b",
           "kind": "calc",
           "points": 4,
-          "text": "How large is the charge of each ball? How many electrons have moved if the balls are positive?",
+          "text": "How large is the charge of each ball? How many electrons have moved from each ball if the balls are positive?",
           "hints": [
             "Which law links the electric force, the charges and the distance? What do you know about the charges of the balls relative to each other?",
             "For two equal charges the magnitude of the Coulomb force is $F_\\text{s} = k\\dfrac{q^2}{r^2}$. The number of transferred electrons $n$ follows from the charge: $q = ne$.",
@@ -376,7 +376,7 @@
           "hints": [
             "Which quantity is the independent and which the dependent variable, and what goes on the axes? What does inverse proportionality mean when one quantity doubles?",
             "If $C$ is inversely proportional to the distance $d$, the product $C \\cdot d$ is constant, and when the distance doubles $C$ halves.",
-            "Plot the points and do not join them with a broken line. Choose two points whose distances are in the ratio $1 : 2$, for example $1.0\\,\\text{mm}$ and $2.0\\,\\text{mm}$, and compare the ratio of the capacitances. What value does the curve seem to approach as $d$ grows? Is it zero?"
+            "Plot the points and do not join them with a broken line. Choose two points whose distances are in the ratio $1 : 2$, for example $1.0\\,\\text{mm}$ and $2.0\\,\\text{mm}$, and compare the ratio of the capacitances. Is the product $C \\cdot d$ the same at every point?"
           ],
           "criteria": [
             {
@@ -389,7 +389,7 @@
               "points": 1
             },
             {
-              "text": "Justifies from the data: when the distance doubles from $1.0\\,\\text{mm}$ to $2.0\\,\\text{mm}$ or from $3.0\\,\\text{mm}$ to $6.0\\,\\text{mm}$, the capacitance is not halved ($375 \\to 199$, $140 \\to 82$), and instead of zero the curve seems to approach a value of about $20\\,\\text{pF}$, so plain inverse proportionality does not fit.",
+              "text": "Justifies from the data: when the distance doubles from $1.0\\,\\text{mm}$ to $2.0\\,\\text{mm}$ or from $3.0\\,\\text{mm}$ to $6.0\\,\\text{mm}$, the capacitance is not halved ($375 \\to 199$, $140 \\to 82$), that is, the product $C \\cdot d$ is not constant, so plain inverse proportionality does not fit.",
               "tag": "graph",
               "points": 2
             }
@@ -467,7 +467,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$\\varepsilon_0 \\approx (8.8 \\pm 0.3) \\cdot 10^{-12}\\,\\text{F/m}$ to two significant figures, because the thickness of the spacers is uncertain by a few per cent; the intermediate result $8.84 \\cdot 10^{-12}\\,\\text{F/m}$ is accepted"
+              "detail": "$\\varepsilon_0 \\approx 8.8 \\cdot 10^{-12}\\,\\text{F/m}$ to two significant figures, because the thickness of the spacers is uncertain by a few per cent; the intermediate result $8.84 \\cdot 10^{-12}\\,\\text{F/m}$ is accepted. The result has been compared with the table value."
             }
           ]
         },
@@ -475,7 +475,7 @@
           "id": "d",
           "kind": "calc",
           "points": 5,
-          "text": "What is the value at which the line crosses the vertical axis, and what does it mean in this measurement? Assess at which distances the parallel-plate capacitor model no longer holds.",
+          "text": "What is the value at which the line crosses the vertical axis, and what does it mean in this measurement? Assess at which distances the parallel-plate capacitor model no longer holds. What makes the measurements at the smallest distances uncertain?",
           "hints": [
             "What is $C$ according to the line when the plates are very far apart? Should the capacitance then be zero, and what else does the meter measure?",
             "The equation of the line is $C = kx + b$, and $b$ is the point where the line crosses the vertical axis. The model $C = \\dfrac{\\varepsilon_0 A}{d}$ requires that the gap between the plates is small compared with the size of the plate.",
@@ -539,7 +539,7 @@
           "id": "a",
           "kind": "word",
           "points": 5,
-          "text": "A crow sits on a conductor. A student says: \"The bird is safe because its feet are dry and insulate.\" Assess the claim.",
+          "text": "A crow sits on a conductor. A student says: \"The bird is safe because its feet are dry and insulate.\" Assess the claim and justify with a calculation.",
           "hints": [
             "What makes current flow through a body? Which two points does a bird connect with its feet when it sits on a single conductor?",
             "Current flows through a body only if there is a voltage between two points of the body. In a conductor the current causes a voltage drop $U = RI$ along the distance.",
@@ -572,7 +572,7 @@
           "id": "b",
           "kind": "word",
           "points": 5,
-          "text": "An angler casts with a carbon-fibre rod under the line. Explain why he can get an electric shock although the rod does not touch the conductor. Estimate up to what length of air gap breakdown is certain.",
+          "text": "An angler casts with a carbon-fibre rod under the line. Explain why he can get an electric shock although the rod does not touch the conductor. Using the uniform field model and the effective value of the voltage, estimate how long an air gap breakdown can cross. Is the result a safe distance? Justify.",
           "hints": [
             "What is the voltage between the angler and the conductor when the angler stands on the ground? Does carbon fibre conduct electricity, and what is the potential of the tip of the rod?",
             "In a uniform field an air gap withstands the voltage $U = E_\\text{max}d$, where $E_\\text{max}$ is the breakdown strength of air. After breakdown the current flows through the arc, the rod and the angler to the ground.",
@@ -595,7 +595,7 @@
               "detail": "The estimate is a lower limit for the safety distance, not a safe distance: near a thin conductor the field is stronger than $\\tfrac{U}{d}$, and humid air and dirt weaken the insulation, so an arc can strike across a clearly longer gap too."
             },
             {
-              "text": "Explains the consequence: after the breakdown the current flows through the arc, the rod and the angler to earth, and with the resistance of the body the voltage of $12\\,\\text{kV}$ gives a current of the order of amperes.",
+              "text": "Explains the consequence: after the breakdown the current flows through the arc, the rod and the angler to earth.",
               "tag": "transfer",
               "points": 1
             }
@@ -605,7 +605,7 @@
           "id": "c",
           "kind": "word",
           "points": 5,
-          "text": "A storm breaks the conductor, and it falls to the ground on the shore meadow. Why must you not go close, and how do you leave the area? Why is a cow in the meadow in greater danger than a person?",
+          "text": "A storm breaks the conductor, and it falls to the ground on the shore meadow. Why must you not go close, how do you leave the area, and where do you report the damage? Why is a cow in the meadow in greater danger than a person?",
           "hints": [
             "Where does the current go when the conductor is on the ground? Is the potential of the ground the same everywhere?",
             "The ground conducts poorly, so the current causes a voltage drop $U = RI$ in the ground: the potential is highest at the point of contact and decreases with distance. The voltage between two points is the difference of their potentials.",
@@ -735,7 +735,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "The conclusion is wrong: the correctly calculated efficiency, about $16\\,\\%$, agrees with the manufacturer's value $15\\,\\%$ within the precision of the measurements."
+              "detail": "The conclusion is not sufficiently justified: with the light intensity assumed in the report, the correctly calculated efficiency is about $16\\,\\%$, close to the manufacturer's value $15\\,\\%$. Because the light intensity was not measured, the measurement does not show that the panel is better than stated."
             }
           ]
         },
@@ -874,7 +874,7 @@
           "id": "c",
           "kind": "calc",
           "points": 4,
-          "text": "The thruster runs continuously for $30$ days. How much does the speed of the satellite change during this time? How much xenon is used?",
+          "text": "The thruster runs continuously for $30$ days. How large a change of speed $\\Delta v$ would the thrust alone give the satellite in this time? The effect of gravity on the speed is not taken into account. How much xenon is used? Justify why the mass of the satellite can be taken as constant.",
           "hints": [
             "Which quantity tells how fast the speed of the satellite changes? How long does the thruster run in seconds?",
             "By Newton's second law $a = \\dfrac{F}{M}$, and the change of speed is $\\Delta v = a\\,\\Delta t$. The xenon used is the mass flow rate times the time.",
@@ -1259,7 +1259,7 @@
           "id": "d",
           "kind": "calc",
           "points": 4,
-          "text": "Read from the graph the voltage of the LED at the currents $5\\,\\text{mA}$ and $20\\,\\text{mA}$ and calculate the resistance $U_\\text{D}/I$ of the LED at both currents. What do the results tell about the LED and Ohm's law?",
+          "text": "Read from the graph the voltage of the LED at the currents $5\\,\\text{mA}$ and $20\\,\\text{mA}$ and calculate the resistance $U_\\text{D}/I$ of the LED at both currents. What do the results tell about the LED and Ohm's law? Why does an LED need a series resistor?",
           "hints": [
             "What does it mean that a component obeys Ohm's law? What do you need to read from the graph to check this?",
             "The resistance is calculated at each point as $R = \\dfrac{U_\\text{D}}{I}$. According to Ohm's law the resistance is constant.",

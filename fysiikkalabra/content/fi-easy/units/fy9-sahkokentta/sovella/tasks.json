@@ -11,7 +11,7 @@
         "fy4-5",
         "fy4-3"
       ],
-      "text": "Fysiikan tunnilla ripustettiin kaksi samanlaista styroksipalloa ohuilla eristävillä langoilla samaan koukkuun. Pallojen pinnalla on grafiittia. Pallot varattiin niin, että niitä kosketettiin samaan aikaan varatulla sauvalla. Silloin ne saivat yhtä suuret samanmerkkiset varaukset. Pallot erkanivat eli siirtyivät kauemmas toisistaan. Sitten ne asettuivat lepoon niin, että langat muodostivat symmetrisen V-kirjaimen.\n\n- kummankin pallon massa $0{,}50\\,\\text{g}$\n- langan pituus koukusta pallon keskipisteeseen $40{,}0\\,\\text{cm}$\n- pallojen keskipisteiden etäisyys levossa $8{,}0\\,\\text{cm}$\n\nPallot ovat pieniä verrattuna niiden väliseen etäisyyteen, ja ilma on kuivaa.",
+      "text": "Fysiikan tunnilla ripustettiin kaksi samanlaista styroksipalloa ohuilla eristävillä langoilla samaan koukkuun. Pallojen pinnalla on grafiittia. Pallot varattiin niin, että niitä kosketettiin samaan aikaan varatulla sauvalla. Silloin ne saivat yhtä suuret samanmerkkiset varaukset. Pallot erkanivat eli siirtyivät kauemmas toisistaan. Sitten ne asettuivat lepoon niin, että langat muodostivat symmetrisen V-kirjaimen.\n\n- kummankin pallon massa $0{,}50\\,\\text{g}$\n- langan pituus koukusta pallon keskipisteeseen $40{,}0\\,\\text{cm}$\n- pallojen keskipisteiden etäisyys levossa $8{,}0\\,\\text{cm}$\n\nPalloja käsitellään pistevarauksina, ja ilma on kuivaa.",
       "parts": [
         {
           "id": "a",
@@ -60,7 +60,7 @@
           "id": "b",
           "kind": "calc",
           "points": 4,
-          "text": "Kuinka suuri on kummankin pallon varaus? Kuinka monta elektronia on siirtynyt, jos pallot ovat positiivisia?",
+          "text": "Kuinka suuri on kummankin pallon varaus? Kuinka monta elektronia kummastakin pallosta on siirtynyt, jos pallot ovat positiivisia?",
           "hints": [
             "Mikä laki kertoo sähköisen voiman, varausten ja etäisyyden yhteyden? Miten pallojen varaukset liittyvät toisiinsa?",
             "Coulombin voiman suuruus on kahdelle yhtä suurelle varaukselle $F_\\text{s} = k\\dfrac{q^2}{r^2}$. Siirtyneiden elektronien lukumäärä $n$ saadaan varauksesta: $q = ne$.",
@@ -376,7 +376,7 @@
           "hints": [
             "Mikä suure on riippumaton ja mikä riippuva? Mitä akseleille merkitään? Mitä kääntäen verrannollisuus tarkoittaa, kun toinen suure kaksinkertaistuu?",
             "Jos $C$ on kääntäen verrannollinen etäisyyteen $d$, tulo $C \\cdot d$ on vakio. Kun etäisyys kaksinkertaistuu, $C$ puolittuu.",
-            "Piirrä pisteet äläkä yhdistä niitä murtoviivaksi. Valitse kaksi pistettä, joiden etäisyydet ovat suhteessa $1 : 2$, esimerkiksi $1{,}0\\,\\text{mm}$ ja $2{,}0\\,\\text{mm}$. Vertaa kapasitanssien suhdetta. Mihin arvoon käyrä näyttää lähestyvän, kun $d$ kasvaa? Onko se nolla?"
+            "Piirrä pisteet äläkä yhdistä niitä murtoviivaksi. Valitse kaksi pistettä, joiden etäisyydet ovat suhteessa $1 : 2$, esimerkiksi $1{,}0\\,\\text{mm}$ ja $2{,}0\\,\\text{mm}$. Vertaa kapasitanssien suhdetta. Onko tulo $C \\cdot d$ sama kaikissa pisteissä?"
           ],
           "criteria": [
             {
@@ -389,7 +389,7 @@
               "points": 1
             },
             {
-              "text": "Perustelee aineistosta. Kun etäisyys kaksinkertaistuu $1{,}0\\,\\text{mm}$:stä $2{,}0\\,\\text{mm}$:iin tai $3{,}0\\,\\text{mm}$:stä $6{,}0\\,\\text{mm}$:iin, kapasitanssi ei puolitu ($375 \\to 199$, $140 \\to 82$). Käyrä ei näytä lähestyvän nollaa vaan noin $20\\,\\text{pF}$:n arvoa. Siksi pelkkä kääntäen verrannollisuus ei sovi.",
+              "text": "Perustelee aineistosta. Kun etäisyys kaksinkertaistuu $1{,}0\\,\\text{mm}$:stä $2{,}0\\,\\text{mm}$:iin tai $3{,}0\\,\\text{mm}$:stä $6{,}0\\,\\text{mm}$:iin, kapasitanssi ei puolitu ($375 \\to 199$, $140 \\to 82$). Tulo $C \\cdot d$ ei siis ole vakio. Siksi pelkkä kääntäen verrannollisuus ei sovi.",
               "tag": "graph",
               "points": 2
             }
@@ -407,7 +407,7 @@
           ],
           "criteria": [
             {
-              "text": "Perustelee linearisoinnin: levykondensaattorille $C = \\varepsilon_0 A \\cdot \\tfrac{1}{d}$, joten $C$ on suoraan verrannollinen suureeseen $\\tfrac{1}{d}$. Johtojen ja mittarin oma kapasitanssi lisää vakiotermin eli luvun, joka ei riipu etäisyydestä.",
+              "text": "Perustelee, miksi akselien suureet valitaan näin: levykondensaattorille $C = \\varepsilon_0 A \\cdot \\tfrac{1}{d}$, joten $C$ on suoraan verrannollinen suureeseen $\\tfrac{1}{d}$. Johtojen ja mittarin oma kapasitanssi lisää vakiotermin eli luvun, joka ei riipu etäisyydestä.",
               "tag": "concept",
               "points": 2
             },
@@ -467,7 +467,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$\\varepsilon_0 \\approx (8{,}8 \\pm 0{,}3) \\cdot 10^{-12}\\,\\text{F/m}$ kahdella merkitsevällä numerolla, koska välikappaleiden paksuus on epävarma muutamia prosentteja; välitulos $8{,}84 \\cdot 10^{-12}\\,\\text{F/m}$ hyväksytään"
+              "detail": "$\\varepsilon_0 \\approx 8{,}8 \\cdot 10^{-12}\\,\\text{F/m}$ kahdella merkitsevällä numerolla, koska välikappaleiden paksuus on epävarma muutamia prosentteja; välitulos $8{,}84 \\cdot 10^{-12}\\,\\text{F/m}$ hyväksytään. Tulosta on verrattu taulukkoarvoon."
             }
           ]
         },
@@ -475,7 +475,7 @@
           "id": "d",
           "kind": "calc",
           "points": 5,
-          "text": "Missä kohdassa suora leikkaa pystyakselin, ja mitä se tarkoittaa tässä mittauksessa? Arvioi, millä etäisyyksillä levykondensaattorin malli ei enää päde.",
+          "text": "Missä kohdassa suora leikkaa pystyakselin, ja mitä se tarkoittaa tässä mittauksessa? Arvioi, millä etäisyyksillä levykondensaattorin malli ei enää päde. Miksi pienimpien etäisyyksien mittaukset ovat epävarmoja?",
           "hints": [
             "Mitä $C$ on suoran mukaan, kun levyt ovat hyvin kaukana toisistaan? Pitäisikö kapasitanssin olla silloin nolla? Mitä muuta mittari mittaa?",
             "Suoran yhtälö on $C = kx + b$. Luku $b$ on kohta, jossa suora leikkaa pystyakselin. Malli $C = \\dfrac{\\varepsilon_0 A}{d}$ toimii, kun levyjen väli on pieni levyn kokoon verrattuna.",
@@ -539,7 +539,7 @@
           "id": "a",
           "kind": "word",
           "points": 5,
-          "text": "Varis istuu johtimella. Opiskelija sanoo: ”Lintu on turvassa, koska sen jalat ovat kuivat ja eristävät.” Arvioi väite.",
+          "text": "Varis istuu johtimella. Opiskelija sanoo: ”Lintu on turvassa, koska sen jalat ovat kuivat ja eristävät.” Arvioi väite. Perustele laskulla.",
           "hints": [
             "Mikä saa virran kulkemaan kehon läpi? Mitkä kaksi kohtaa linnun jalat yhdistävät, kun lintu istuu yhdellä johtimella?",
             "Virta kulkee kehon läpi vain, jos kehon kahden kohdan välillä on jännite. Johtimessa virta aiheuttaa matkalla jännitehäviön $U = RI$.",
@@ -572,7 +572,7 @@
           "id": "b",
           "kind": "word",
           "points": 5,
-          "text": "Kalastaja heittää linjan alla hiilikuituvavalla. Selitä, miksi hän voi saada sähköiskun, vaikka vapa ei koske johtimeen. Arvioi, enintään kuinka pitkän ilmavälin yli sähkö lyö varmasti läpi.",
+          "text": "Kalastaja heittää linjan alla hiilikuituvavalla. Selitä, miksi hän voi saada sähköiskun, vaikka vapa ei koske johtimeen. Arvioi, kuinka pitkän ilmavälin yli sähkö voi lyödä läpi. Käytä tasaisen kentän mallia ja jännitteen tehollisarvoa. Onko tulos turvallinen etäisyys? Perustele.",
           "hints": [
             "Mikä jännite on kalastajan ja johtimen välillä, kun kalastaja seisoo maassa? Johtaako hiilikuitu sähköä? Mikä on vavan kärjen potentiaali?",
             "Tasaisessa kentässä ilmaväli kestää jännitteen $U = E_\\text{max}d$. Tässä $E_\\text{max}$ on ilman läpilyöntilujuus. Läpilyönnin jälkeen virta kulkee valokaaren, vavan ja kalastajan kautta maahan.",
@@ -595,7 +595,7 @@
               "detail": "Arvio on turvaetäisyyden alaraja, ei turvallinen etäisyys. Ohuen johtimen lähellä kenttä on voimakkaampi kuin $\\tfrac{U}{d}$. Kostea ilma ja lika heikentävät eristystä. Siksi valokaari voi syttyä myös selvästi pidemmän välin yli."
             },
             {
-              "text": "Selittää seurauksen: läpilyönnin jälkeen virta kulkee valokaaren, vavan ja kalastajan kautta maahan. $12\\,\\text{kV}$:n jännite antaa kehon resistanssilla virran, joka on ampeerien suuruinen.",
+              "text": "Selittää seurauksen: läpilyönnin jälkeen virta kulkee valokaaren, vavan ja kalastajan kautta maahan.",
               "tag": "transfer",
               "points": 1
             }
@@ -605,7 +605,7 @@
           "id": "c",
           "kind": "word",
           "points": 5,
-          "text": "Myrsky katkaisee johtimen, ja se putoaa maahan rannan niitylle. Miksi lähelle ei saa mennä? Miten alueelta poistutaan? Miksi lehmä on niityllä suuremmassa vaarassa kuin ihminen?",
+          "text": "Myrsky katkaisee johtimen, ja se putoaa maahan rannan niitylle. Miksi lähelle ei saa mennä? Miten alueelta poistutaan? Mihin vahingosta ilmoitetaan? Miksi lehmä on niityllä suuremmassa vaarassa kuin ihminen?",
           "hints": [
             "Minne virta menee, kun johdin on maassa? Onko maan potentiaali kaikkialla sama?",
             "Maa johtaa heikosti. Siksi virta aiheuttaa maassa jännitehäviön $U = RI$. Potentiaali on suurin kosketuskohdassa ja pienenee, kun etäisyys kasvaa. Kahden pisteen välinen jännite on niiden potentiaalien erotus.",
@@ -735,7 +735,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Johtopäätös on väärä. Oikein laskettu hyötysuhde on noin $16\\,\\%$. Se sopii valmistajan arvoon $15\\,\\%$ mittausten tarkkuudella."
+              "detail": "Johtopäätökselle ei ole riittäviä perusteita. Kun käytetään raportin olettamaa valon voimakkuutta, oikein laskettu hyötysuhde on noin $16\\,\\%$. Se on lähellä valmistajan arvoa $15\\,\\%$. Valon voimakkuutta ei mitattu. Siksi mittaus ei osoita, että paneeli on parempi kuin valmistaja ilmoittaa."
             }
           ]
         },
@@ -874,7 +874,7 @@
           "id": "c",
           "kind": "calc",
           "points": 4,
-          "text": "Moottori toimii yhtäjaksoisesti eli taukoamatta $30$ vuorokautta. Kuinka paljon satelliitin nopeus muuttuu tänä aikana? Kuinka paljon ksenonia kuluu?",
+          "text": "Moottori toimii yhtäjaksoisesti eli taukoamatta $30$ vuorokautta. Kuinka suuren nopeuden muutoksen $\\Delta v$ työntövoima yksin antaisi satelliitille tänä aikana? Gravitaation vaikutusta nopeuteen ei oteta huomioon. Kuinka paljon ksenonia kuluu? Perustele, miksi satelliitin massan voi pitää vakiona.",
           "hints": [
             "Mikä suure kertoo, kuinka nopeasti satelliitin nopeus muuttuu? Kuinka kauan moottori toimii sekunteina?",
             "Newtonin toisen lain mukaan $a = \\dfrac{F}{M}$. Nopeuden muutos on $\\Delta v = a\\,\\Delta t$. Kulunut ksenon on massavirta kertaa aika.",
@@ -1259,7 +1259,7 @@
           "id": "d",
           "kind": "calc",
           "points": 4,
-          "text": "Lue kuvaajasta LEDin jännite virroilla $5\\,\\text{mA}$ ja $20\\,\\text{mA}$. Laske LEDin resistanssi $U_\\text{D}/I$ kummallakin virralla. Mitä tulokset kertovat LEDistä ja Ohmin laista?",
+          "text": "Lue kuvaajasta LEDin jännite virroilla $5\\,\\text{mA}$ ja $20\\,\\text{mA}$. Laske LEDin resistanssi $U_\\text{D}/I$ kummallakin virralla. Mitä tulokset kertovat LEDistä ja Ohmin laista? Miksi LED tarvitsee etuvastuksen?",
           "hints": [
             "Mitä tarkoittaa, että komponentti noudattaa Ohmin lakia? Mitä kuvaajalta pitää lukea, jotta asian voi tarkistaa?",
             "Resistanssi lasketaan kustakin pisteestä: $R = \\dfrac{U_\\text{D}}{I}$. Ohmin lain mukaan resistanssi on vakio.",
