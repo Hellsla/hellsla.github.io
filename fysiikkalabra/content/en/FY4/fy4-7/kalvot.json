@@ -1,0 +1,391 @@
+{
+ "title": "Kinetic energy, potential energy and mechanical energy",
+ "calc": {
+  "emek_kJ": "(0.5*68*12**2+68*9.81*25)/1000"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY4 · chapter 7",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Kinetic energy** $E_\\text{k}$",
+    "**Potential energy** $E_\\text{p}$",
+    "**Mechanical energy** $E_\\text{mech}$"
+   ],
+   "notes": "Ask: why does a skateboarder who is twice as fast rise four times as high on a ramp?"
+  },
+  {
+   "type": "kokeile",
+   "id": "ramppi-sim",
+   "title": "A cart on a ramp: what happens to the bars?",
+   "poster": "kalvo/poster",
+   "notes": "Run once without friction. Ask: where is the kinetic energy greatest, where the potential energy?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "The initial speed triples. How high does the cart rise?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "With speed $v$ the cart rises to a height $h$. Now the initial speed is $3v$. There is no friction or air resistance.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-3"
+      },
+      {
+       "fig": "kalvo/opt-6"
+      },
+      {
+       "fig": "kalvo/opt-9",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-1"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** the height $h = \\dfrac{v^2}{2g}$ grows with the square of the speed, and $3^2 = 9$."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason before the reveal. Then test with the simulation at speeds 1.0 and 3.0 m/s."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "energiat",
+   "title": "Three energies",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Kinetic energy** $E_\\text{k}$ is the energy of a moving object.",
+     "f": false
+    },
+    {
+     "p": "**Potential energy** $E_\\text{p}$ is energy tied to the position of an object. The height is measured from the **zero level**."
+    },
+    {
+     "p": "**Mechanical energy** is their sum:"
+    },
+    {
+     "math": "E_\\text{mech} = E_\\text{k} + E_\\text{p}",
+     "main": true
+    },
+    {
+     "p": "The sum stays the same when there is no friction or air resistance and the object is not pushed or pulled."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energy",
+     "f": false
+    }
+   ],
+   "notes": "Ask: what happens to the mechanical energy on a frictionless ramp?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaavat",
+   "title": "Kinetic energy and potential energy",
+   "left": [
+    {
+     "p": "Gravitational potential energy near the surface of the Earth:",
+     "f": false
+    },
+    {
+     "math": "E_\\text{p} = m g h",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "Kinetic energy:",
+     "f": "k"
+    },
+    {
+     "math": "E_\\text{k} = \\tfrac{1}{2}\\,m \\qv{v}^2",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "symbols": [
+      [
+       "$m$",
+       "mass ($\\text{kg}$)"
+      ],
+      [
+       "$h$",
+       "height from the zero level ($\\text{m}$)"
+      ],
+      [
+       "$g$",
+       "$9.81\\,\\text{m/s}^2$"
+      ],
+      [
+       "$\\qv{v}$",
+       "speed ($\\text{m/s}$)"
+      ]
+     ],
+     "f": "s"
+    },
+    {
+     "p": "The unit is the joule: $\\text{N} \\cdot \\text{m} = \\text{J}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/height",
+     "f": false
+    }
+   ],
+   "notes": "Justification: a frictionless cart rises to the height v²/(2g), so mgh = ½mv². Ask whether energy can be negative."
+  },
+  {
+   "type": "pohdi",
+   "id": "massa",
+   "title": "Two carts, the same initial speed. Which rises higher?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "One cart has mass $m$, the other $2m$. There is no friction or air resistance.",
+     "f": false
+    },
+    {
+     "p": "Both rise **equally high**: $h = \\dfrac{v^2}{2g}$ does not depend on the mass."
+    },
+    {
+     "p": "Still, the heavier cart has **twice the energy**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-carts",
+     "f": false
+    }
+   ],
+   "notes": "Ask for guesses first. What would happen if the initial speed were 2v? Height 4h."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "nelio",
+   "title": "Kinetic energy grows with the square of the speed",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "$E_\\text{k}$ is proportional to the **mass** and to the **square of the speed**.",
+     "f": false
+    },
+    {
+     "math": "\\qv{v} \\to 2\\qv{v} \\;\\Rightarrow\\; E_\\text{k} \\to 4E_\\text{k}",
+     "main": true
+    },
+    {
+     "math": "\\qv{v} \\to 3\\qv{v} \\;\\Rightarrow\\; E_\\text{k} \\to 9E_\\text{k}"
+    },
+    {
+     "p": "Kinetic energy is never negative and does not depend on the direction of motion."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy4-7/ek-kuvaaja",
+     "f": false
+    }
+   ],
+   "notes": "Read from the graph: 2.0 m/s and 4.0 m/s. The mass of the object is 1.0 kg."
+  },
+  {
+   "type": "tilanne",
+   "id": "liikenne",
+   "title": "The square of the speed in traffic",
+   "left": [
+    {
+     "fig": "kalvo/cars",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/car-bars"
+    },
+    {
+     "p": "$\\left(\\tfrac{70}{50}\\right)^2 \\approx {n:traffic-ratio:2}$: the kinetic energy almost **doubles**."
+    }
+   ],
+   "notes": "Ask: what happens to this energy in braking or in a collision?"
+  },
+  {
+   "type": "pohdi",
+   "id": "reitit",
+   "title": "Three routes from the same height. Where is the speed at the bottom greatest?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "There is no friction or air resistance, and all start from rest.",
+     "f": false
+    },
+    {
+     "p": "**The speed is the same for all.** Gravity is a **conservative force**: the energy depends only on height, not on the path."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/paths",
+     "f": false
+    }
+   ],
+   "notes": "Ask for a prediction and a reason before the reveal."
+  },
+  {
+   "type": "tilanne",
+   "id": "palautuuko",
+   "title": "Does the energy come back as motion?",
+   "left": [
+    {
+     "fig": "kalvo/spring",
+     "f": false
+    },
+    {
+     "p": "The **spring force** is conservative: the energy returns as kinetic energy."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/friction"
+    },
+    {
+     "p": "**Friction** is not conservative: kinetic energy changes into internal energy and does not return. No potential energy is associated with friction."
+    }
+   ],
+   "notes": "Other conservative forces: the force between electric charges. Air resistance is not conservative either."
+  },
+  {
+   "type": "tilanne",
+   "id": "nollataso",
+   "title": "The zero level is chosen",
+   "left": [
+    {
+     "fig": "kalvo/zero",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The mass of the book is $0.50\\,\\text{kg}$."
+    },
+    {
+     "p": "The value of $E_\\text{p}$ depends on the zero level. Below the zero level it is **negative**."
+    },
+    {
+     "p": "**Only the change $\\Delta E_\\text{p}$ has physical significance.** It is the same with either choice."
+    }
+   ],
+   "notes": "Ask first: what is the potential energy of the book? Answer: it depends on where it is measured from."
+  },
+  {
+   "type": "kokeile",
+   "id": "kitka-sim",
+   "title": "Add a little friction. What happens to the mechanical energy?",
+   "poster": "kalvo/poster",
+   "notes": "Prediction first. Compare the dashed line (mechanical energy at the start) with the bar at the end."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "A snowboarder on a slope",
+   "box": "Worked example",
+   "left": [
+    {
+     "p": "A snowboarder whose mass with equipment is $68\\,\\text{kg}$ has a speed of $12\\,\\text{m/s}$ when she is $25\\,\\text{m}$ above the bottom of the slope.",
+     "f": false
+    },
+    {
+     "p": "How great is her mechanical energy? The zero level is the bottom of the slope.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rider",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk",
+   "title": "Solution: the snowboarder",
+   "box": "Solution",
+   "left": [
+    {
+     "p": "$m = 68\\,\\text{kg}$, $\\ \\qv{v} = 12\\,\\text{m/s}$, $\\ h = 25\\,\\text{m}$",
+     "f": false
+    },
+    {
+     "h": "Mechanical energy is the sum of kinetic and potential energy"
+    },
+    {
+     "math": "E_\\text{mech} = \\tfrac{1}{2}\\,m \\qv{v}^2 + m g h",
+     "main": true
+    },
+    {
+     "math": "E_\\text{k} = \\tfrac{1}{2} \\cdot 68\\,\\text{kg} \\cdot (12\\,\\text{m/s})^2 = {n:ex-Ek:4}\\,\\text{J}"
+    },
+    {
+     "math": "E_\\text{p} = 68\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\cdot 25\\,\\text{m} = {n:ex-Ep:5}\\,\\text{J}",
+     "f": "p"
+    },
+    {
+     "math": "E_\\text{mech} = {n:ex-Ek:4}\\,\\text{J} + {n:ex-Ep:5}\\,\\text{J} = {n:ex-Emek:5}\\,\\text{J}"
+    },
+    {
+     "answer": "$E_\\text{mech} \\approx {n:emek_kJ:2}\\,\\text{kJ}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rider",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: with rounded numbers about 5 kJ + 17.5 kJ, that is about 23 kJ. All quantities are in SI units."
+  },
+  {
+   "type": "pohdi",
+   "id": "kertaus",
+   "title": "Review: roller coaster",
+   "left": [
+    {
+     "p": "On a frictionless track the kinetic energy of a car decreases by $30\\,\\text{kJ}$. What happens to the potential energy and the mechanical energy?",
+     "f": false
+    },
+    {
+     "p": "$E_\\text{p}$ **grows** by $30\\,\\text{kJ}$."
+    },
+    {
+     "p": "$E_\\text{mech}$ **stays the same**."
+    },
+    {
+     "p": "What about a real track, with friction and air resistance?",
+     "f": "q"
+    },
+    {
+     "p": "$E_\\text{mech}$ decreases: part of it changes into internal energy.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy4/roller-coaster-loop.webp",
+     "alt": "A red roller coaster loop against a blue sky.",
+     "f": false
+    }
+   ]
+  }
+ ]
+}

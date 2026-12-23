@@ -1,0 +1,432 @@
+{
+ "title": "Conservation of momentum and one-dimensional collisions",
+ "calc": {
+  "v_heavy": "50*1.6/80"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY4 · chapter 10",
+   "fig": "kalvo/title",
+   "keys": [
+    "**A system** and total momentum",
+    "**The conservation law** in collisions",
+    "Elastic, inelastic, **explosion**"
+   ],
+   "notes": "Ask: why can the cue ball in billiards stop when it hits another ball? Do not answer yet."
+  },
+  {
+   "type": "kokeile",
+   "id": "vaunut",
+   "title": "Two carts on an air track",
+   "poster": "kalvo/poster",
+   "notes": "Show the controls: situation, masses, velocities. Do not run the elastic or hook-and-loop case yet: predictions first."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-tarra",
+   "title": "The carts stick together. What is the common velocity?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Hook-and-loop tape holds the carts together. **Friction is neglected.**",
+     "f": false
+    },
+    {
+     "list": [
+      "**A:** $0.60\\,\\text{m/s}$",
+      "**B:** $0.30\\,\\text{m/s}$",
+      "**C:** $0.42\\,\\text{m/s}$"
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** the same momentum is shared by twice the mass: $v' = {n:sim-tarra-0.40-u1:2}\\,\\text{m/s}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/before-tarra",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses and justifies to a partner before the reveal. C arises from thinking that kinetic energy is conserved."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-jousi",
+   "title": "An elastic collision with a spring bumper. What happens to the carts?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "Cart 1 ($0.60\\,\\text{m/s}$) hits an identical cart 2 at rest. **Friction is neglected.**",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-together"
+      },
+      {
+       "fig": "kalvo/opt-stop",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-back"
+      },
+      {
+       "fig": "kalvo/opt-apart"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** cart 1 stops and cart 2 carries on at $0.60\\,\\text{m/s}$: carts of equal mass exchange velocities."
+    }
+   ],
+   "notes": "The pictures show the situation after the collision. The carts have the same mass. Justification first, then the simulation."
+  },
+  {
+   "type": "kokeile",
+   "id": "testaa",
+   "title": "Test your predictions",
+   "poster": "kalvo/poster",
+   "notes": "Run the hook-and-loop tape and the spring bumper with $m = 0.40\\,\\text{kg}$, $v_1 = 0.60\\,\\text{m/s}$, $v_2 = 0$. Read $p_\\text{tot}'$ and $E_\\text{k}'$. Then change the masses."
+  },
+  {
+   "type": "tilanne",
+   "id": "miksi",
+   "title": "Why is the total momentum conserved?",
+   "box": "Situation",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Cart 1 pushes cart 2 with a force $\\qf{\\overline{F}}$, and cart 2 pushes cart 1 with a force $-\\qf{\\overline{F}}$ (**Newton's third law**).",
+     "f": false
+    },
+    {
+     "p": "The forces act for the **same time** $\\Delta t$."
+    },
+    {
+     "p": "The changes in momentum are equal in magnitude and opposite in direction: the sum does not change."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vuorovaikutus",
+     "f": false
+    }
+   ],
+   "notes": "Theory slide. Ask first: which cart pushes harder? Even though the force changes during the collision, the forces are equal at every moment. The sum is conserved when external forces do not change the momentum (the condition is on the next slide)."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sailyminen",
+   "title": "The law of conservation of momentum",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**System**: the objects under study, taken together.",
+     "f": false
+    },
+    {
+     "math": "\\overline{p}_\\text{tot} = \\overline{p}_1 + \\overline{p}_2"
+    },
+    {
+     "p": "**Internal forces**: of the objects on each other. **External forces**: from outside the system."
+    },
+    {
+     "p": "The total momentum is conserved when the **sum of the external forces is zero** or their **impulse is negligibly small**:"
+    },
+    {
+     "math": "\\overline{p}_1 + \\overline{p}_2 = \\overline{p}_1' + \\overline{p}_2'",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy4-10/tarra",
+     "f": false
+    }
+   ],
+   "notes": "The carts in the figure: the momentum is the same before and after, the velocity is halved. The friction of the track is very small."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "suunnat",
+   "title": "In one dimension: signs",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Choose a **positive direction**. The velocity of an object moving in the opposite direction is **negative**.",
+     "f": false
+    },
+    {
+     "math": "m_1 \\qv{v_1} + m_2 \\qv{v_2} = m_1 \\qv{v_1'} + m_2 \\qv{v_2'}",
+     "main": true
+    },
+    {
+     "p": "**Perfectly inelastic** collision, common velocity $\\qv{v'}$:"
+    },
+    {
+     "math": "m_1 \\qv{v_1} + m_2 \\qv{v_2} = (m_1 + m_2)\\,\\qv{v'}",
+     "main": true
+    },
+    {
+     "p": "$m$: mass ($\\text{kg}$), $\\qv{v}$: velocity before, $\\qv{v'}$: after ($\\text{m/s}$)"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/signs",
+     "f": false
+    }
+   ],
+   "notes": "Ask about the figure: whose momentum is negative? The most common error is to forget the minus sign."
+  },
+  {
+   "type": "pohdi",
+   "id": "autot",
+   "title": "Road friction acts on the cars. May momentum be treated as conserved?",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/cars",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Two cars collide. Explain why the conservation law can be used across the collision.",
+     "f": false
+    },
+    {
+     "p": "The collision lasts only a **fraction of a second**."
+    },
+    {
+     "p": "The forces of the bumpers are **much greater** than friction, so the impulse of friction is negligibly small."
+    },
+    {
+     "p": "Before and after the collision, friction changes the motion: then other laws are used."
+    }
+   ],
+   "notes": "The pair discusses for a minute. Stress: the law applies only across the collision."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "lajit",
+   "title": "Momentum is conserved, kinetic energy not always",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Elastic**: kinetic energy is conserved.",
+     "f": false
+    },
+    {
+     "p": "**Inelastic**: part of the kinetic energy changes into internal energy and sound."
+    },
+    {
+     "p": "**Perfectly inelastic**: the objects stick together, and the largest amount of kinetic energy is transformed."
+    },
+    {
+     "p": "**Explosion**: kinetic energy increases."
+    },
+    {
+     "math": "E_\\text{k} = \\tfrac12 m\\qv{v}^2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tyypit",
+     "f": false
+    }
+   ],
+   "notes": "The figure shows carts of equal mass. Elastic: steel balls, billiard balls almost."
+  },
+  {
+   "type": "tilanne",
+   "id": "luistelijat",
+   "title": "Explosion: skaters push each other away",
+   "box": "Situation",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/skaters",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Skaters at rest ($m_1 = 80\\,\\text{kg}$, $m_2 = 50\\,\\text{kg}$) push each other. Immediately after the push $\\qv{v_2'} = 1.6\\,\\text{m/s}$. **The friction of the ice is neglected** during the push.",
+     "f": false
+    },
+    {
+     "p": "How fast does the $80\\,\\text{kg}$ skater glide immediately after the push?",
+     "f": false
+    },
+    {
+     "p": "The positive direction is to the right. The total momentum is zero before and after."
+    },
+    {
+     "math": "0 = m_1 \\qv{v_1'} + m_2 \\qv{v_2'} \\;\\Rightarrow\\; \\qv{v_1'} = -\\frac{m_2 \\qv{v_2'}}{m_1}"
+    },
+    {
+     "math": "\\qv{v_1'} = -\\frac{50\\,\\text{kg} \\cdot 1.6\\,\\text{m/s}}{80\\,\\text{kg}} = -{n:v_heavy:2}\\,\\text{m/s}",
+     "f": "v"
+    },
+    {
+     "p": "To the left at $ {n:v_heavy:2}\\,\\text{m/s}$. The kinetic energy comes from energy of the muscles.",
+     "f": "v"
+    }
+   ],
+   "notes": "A theory and application slide with no pen work. Ask before the reveal: which one glides faster?"
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Freight cars couple together",
+   "box": "Worked example",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Car A ($32\\,000\\,\\text{kg}$) moves at $1.5\\,\\text{m/s}$ and catches up with car B ($18\\,000\\,\\text{kg}$), moving in the same direction at $0.50\\,\\text{m/s}$. The cars couple together.",
+     "f": false
+    },
+    {
+     "p": "**Rolling resistance is neglected** during the coupling.",
+     "f": false
+    },
+    {
+     "p": "**a)** Why is momentum conserved?",
+     "f": false
+    },
+    {
+     "p": "**b)** What is the common velocity of the cars immediately after coupling?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wagons",
+     "f": false
+    }
+   ],
+   "notes": "Give 5 min to work on their own. First the direction and the principle, then the equation, and only then the numbers."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Solution: the freight cars",
+   "box": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) The forces of the couplers are internal",
+     "f": "a"
+    },
+    {
+     "p": "The weight and the normal force cancel, and the impulse of rolling resistance is small.",
+     "f": "a"
+    },
+    {
+     "h": "b) Perfectly inelastic, positive direction along the motion of the cars"
+    },
+    {
+     "math": "m_\\text{A} \\qv{v_\\text{A}} + m_\\text{B} \\qv{v_\\text{B}} = (m_\\text{A} + m_\\text{B})\\,\\qv{v'}"
+    },
+    {
+     "math": "\\qv{v'} = \\frac{m_\\text{A} \\qv{v_\\text{A}} + m_\\text{B} \\qv{v_\\text{B}}}{m_\\text{A} + m_\\text{B}}",
+     "main": true
+    },
+    {
+     "math": "\\qv{v'} = \\frac{32\\,000\\,\\text{kg} \\cdot 1.5\\,\\text{m/s} + 18\\,000\\,\\text{kg} \\cdot 0.50\\,\\text{m/s}}{50\\,000\\,\\text{kg}}"
+    },
+    {
+     "math": "\\qv{v'} = {n:ex-v:3}\\,\\text{m/s}"
+    },
+    {
+     "answer": "About ${n:ex-v:2}\\,\\text{m/s}$ in the original direction",
+     "f": "ans"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wagons-after",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: the result lies between the initial velocities, closer to the velocity of the heavier car A. The kinetic energy decreases by about ${n:ex-dEk-pct:2}\\,\\%$. No unit conversions are needed."
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe",
+   "title": "Find the error: carts collide head-on",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/head-on",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The carts stick together. **Friction is neglected.** A student gets:",
+     "f": false
+    },
+    {
+     "math": "v' = \\frac{0.50 \\cdot 0.40 + 0.30 \\cdot 0.60}{0.80}\\,\\text{m/s}",
+     "f": false
+    },
+    {
+     "p": "The velocity of cart 2 is **negative**: the sign is missing."
+    },
+    {
+     "math": "\\qv{v'} = \\frac{0.50 \\cdot 0.40 - 0.30 \\cdot 0.60}{0.80}\\,\\text{m/s}"
+    },
+    {
+     "math": "\\qv{v'} = +{n:virhe-right:2}\\,\\text{m/s}"
+    },
+    {
+     "p": "Together very slowly to the right."
+    }
+   ],
+   "notes": "Let the pairs find the error before the reveal. Without the minus sign the result would be about ${n:virhe-wrong:3}\\,\\text{m/s}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "biljardi",
+   "title": "Why does the cue ball stop?",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy4/fy4-10-hero.webp",
+     "alt": "A billiard table: the cue ball has stopped and the red ball carries on.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The cue ball hits a ball of equal mass **at rest head-on**. The collision is **almost elastic** (treated as elastic). Spin is not taken into account.",
+     "f": false
+    },
+    {
+     "p": "Justify with the conservation laws.",
+     "f": false
+    },
+    {
+     "math": "\\qv{v_1'} + \\qv{v_2'} = \\qv{v}"
+    },
+    {
+     "math": "\\qv{v_1'}^2 + \\qv{v_2'}^2 = \\qv{v}^2"
+    },
+    {
+     "p": "So $2\\qv{v_1'}\\qv{v_2'} = 0$: one of the balls is at rest. The cue ball cannot pass through the other one, so **it stops**."
+    }
+   ],
+   "notes": "To finish: tell your partner what is conserved in all collisions and what only in an elastic one. In reality the cue ball may keep moving a little."
+  }
+ ]
+}

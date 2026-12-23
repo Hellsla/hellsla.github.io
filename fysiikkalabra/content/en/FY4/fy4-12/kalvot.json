@@ -1,0 +1,387 @@
+{
+ "title": "Comparing the motions of two bodies",
+ "calc": {
+  "disc": "6.0**2+2*2.0*16"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY4 · chapter 12",
+   "fig": "kalvo/title",
+   "keys": [
+    "Positions **in the same coordinate system**",
+    "**Meeting:** $x_\\text{A} = x_\\text{B}$",
+    "The **intersection** in a $(t,x)$ graph"
+   ],
+   "notes": "Ask: a car starting from rest and a cyclist pedalling ahead. When does the car catch the cyclist, and why does it take so long? Reveal the lines and then the intersection."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-kohtaaminen",
+   "title": "Where do the bodies meet?",
+   "left": [
+    {
+     "p": "A starts from $10\\,\\text{m}$ in the positive direction at $4.0\\,\\text{m/s}$, and B starts at the same moment from $70\\,\\text{m}$ in the opposite direction at $2.0\\,\\text{m/s}$. The velocities are constant.",
+     "f": false
+    },
+    {
+     "list": [
+      "**A:** halfway, at $40\\,\\text{m}$",
+      "**B:** closer to B's starting place",
+      "**C:** they do not meet"
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** at ${n:inq-case1-x:2}\\,\\text{m}$. In the same time the faster A gets further."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/start",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses and justifies to a partner before the reveal. Next we check with the simulation."
+  },
+  {
+   "type": "kokeile",
+   "id": "testaa-kohtaaminen",
+   "title": "Test: meeting head-on",
+   "poster": "kalvo/start",
+   "notes": "Case 1. Start and pause when the positions are equal: $t \\approx {n:inq-case1-t:2}\\,\\text{s}$. Ask: are the velocities then the same?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kohtaaminen",
+   "title": "Meeting",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Same coordinate system:** the same origin, the same positive direction and the same clock.",
+     "f": false
+    },
+    {
+     "p": "The bodies **meet** when they are at the same place at the same moment:"
+    },
+    {
+     "math": "x_\\text{A}(t) = x_\\text{B}(t)",
+     "main": true
+    },
+    {
+     "p": "**Overtaking:** the one behind reaches the one ahead and passes it."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tilanne",
+     "f": false
+    }
+   ],
+   "notes": "In the figure A and B move uniformly towards each other. Ask: how does the distance between them change before they meet?"
+  },
+  {
+   "type": "tilanne",
+   "id": "kuvaaja",
+   "title": "Meeting in a graph",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Both motions are drawn in the **same** $(t,x)$ coordinate system.",
+     "f": false
+    },
+    {
+     "p": "The horizontal coordinate of the **intersection** is the time of the meeting, the vertical coordinate the place of the meeting."
+    },
+    {
+     "p": "The higher line has the larger position coordinate. When both move in the positive direction, that body is ahead."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy4-12/kohtaus",
+     "f": false
+    }
+   ],
+   "notes": "Theory slide. Read together: where does each one start, which is faster, when and where do they meet?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "paikkafunktiot",
+   "title": "Position as a function of time",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Uniform motion** ($v$ constant):",
+     "f": false
+    },
+    {
+     "math": "x = x_0 + \\qv{v}\\, t",
+     "f": "t"
+    },
+    {
+     "p": "**Uniformly accelerated** ($a$ constant):"
+    },
+    {
+     "math": "x = x_0 + \\qv{v_0}\\, t + \\tfrac12\\, \\qa{a}\\, t^2",
+     "main": true
+    },
+    {
+     "p": "The motion is **along a straight line**. The time of the meeting follows from $x_\\text{A}(t) = x_\\text{B}(t)$, and the place by substituting $t$ into a position function."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/types",
+     "f": false
+    }
+   ],
+   "notes": "If one body accelerates, the equation is quadratic. A negative root is before the start and does not belong to the situation."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-ohitus",
+   "title": "Which one is faster at the moment of overtaking?",
+   "left": [
+    {
+     "p": "A car starts from rest in the same direction from the same place that a cyclist is just passing. The road is straight, and the acceleration of the car and the velocity of the cyclist are constant.",
+     "f": false
+    },
+    {
+     "list": [
+      "**A:** the car is faster",
+      "**B:** the cyclist is faster",
+      "**C:** equally fast"
+     ],
+     "f": false
+    },
+    {
+     "p": "**A:** the velocity of the car is then twice the velocity of the cyclist."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pass-start",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses and justifies. The justification is calculated on the next slide."
+  },
+  {
+   "type": "tilanne",
+   "id": "ohitus",
+   "title": "Overtaking from the same place",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A car starts from rest in the same direction from the same place; $\\qa{a}$ and the cyclist's $\\qv{v}$ are constant.",
+     "f": false
+    },
+    {
+     "math": "\\tfrac12\\, \\qa{a}\\, t^2 = \\qv{v}\\, t",
+     "f": false
+    },
+    {
+     "math": "t = 0 \\quad\\text{or}\\quad t = \\frac{2\\qv{v}}{\\qa{a}}"
+    },
+    {
+     "p": "$t = 0$ is the start. At the moment of overtaking the velocity of the car is $\\qa{a} t = 2\\qv{v}$."
+    },
+    {
+     "p": "In the figure $\\qv{v} = 6.0\\,\\text{m/s}$ and $\\qa{a} = 2.0\\,\\text{m/s}^2$: the overtaking is at ${n:lesson-kaava-t:2}\\,\\text{s}$ at ${n:lesson-kaava-x:2}\\,\\text{m}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/overtake",
+     "f": false
+    }
+   ],
+   "notes": "Theory slide. Ask: why are there two solutions, and what do the intersections of the graph mean?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "saanto",
+   "title": "Same place, not the same velocity",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**At a meeting the positions are equal.** The velocities are usually different.",
+     "f": false
+    },
+    {
+     "p": "The intersection of $(t,v)$ graphs is **not** a meeting: there the velocities are equal."
+    },
+    {
+     "p": "When the one behind starts slower and accelerates uniformly, the **lead** of the uniformly moving one **is greatest** when the velocities are equal."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/gap",
+     "f": false
+    }
+   ],
+   "notes": "The same situation as above. The areas of the regions: the lead grows by $9\\,\\text{m}$ and shrinks by $9\\,\\text{m}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "yhdensuuntaiset",
+   "title": "Do the cars meet?",
+   "left": [
+    {
+     "p": "Two cars drive in the same direction at the same constant velocity, one $50\\,\\text{m}$ ahead. Do they meet?",
+     "f": false
+    },
+    {
+     "p": "**They do not.** The distance stays $50\\,\\text{m}$.",
+     "f": "g"
+    },
+    {
+     "p": "The lines in the $(t,x)$ graph are parallel and do not intersect.",
+     "f": "g"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/parallel",
+     "f": false
+    }
+   ],
+   "notes": "Ask them to draw the graph before the reveal."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "A car overtakes a cyclist",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A cyclist rides along a straight road at a constant velocity of $6.0\\,\\text{m/s}$. At the moment $t = 0$ she is $16\\,\\text{m}$ ahead of the stop line.",
+     "f": false
+    },
+    {
+     "p": "At the same moment a car standing at the line starts and accelerates uniformly at $2.0\\,\\text{m/s}^2$ in the same direction.",
+     "f": false
+    },
+    {
+     "p": "**a)** When does the car overtake the cyclist?",
+     "f": false
+    },
+    {
+     "p": "**b)** How far from the line?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/scene",
+     "f": false
+    }
+   ],
+   "notes": "Give 5 min to work on their own. First the origin and the positive direction, then the position function of each."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Solution: the overtaking",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Origin at the line, positive direction along the direction of travel.",
+     "f": false
+    },
+    {
+     "h": "a) The positions are equal, the positive root"
+    },
+    {
+     "math": "\\tfrac12\\, \\qa{a}\\, t^2 = x_{0\\text{B}} + \\qv{v}\\, t",
+     "main": true
+    },
+    {
+     "math": "t = \\frac{\\qv{v} + \\sqrt{\\qv{v}^2 + 2\\,\\qa{a}\\, x_{0\\text{B}}}}{\\qa{a}}"
+    },
+    {
+     "math": "t = \\frac{6.0\\,\\text{m/s} + \\sqrt{{n:disc:3}\\,\\text{m}^2/\\text{s}^2}}{2.0\\,\\text{m/s}^2} = {n:inq-example-t:2}\\,\\text{s}"
+    },
+    {
+     "h": "b) Substitute the time into the position of the car"
+    },
+    {
+     "math": "x = \\tfrac12 \\cdot 2.0\\,\\text{m/s}^2 \\cdot ({n:inq-example-t:2}\\,\\text{s})^2 = {n:inq-example-x:2}\\,\\text{m}"
+    },
+    {
+     "answer": "$t = {n:inq-example-t:2}\\,\\text{s}$ and $x = {n:inq-example-x:2}\\,\\text{m}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/solution",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: $16\\,\\text{m} + 6.0\\,\\text{m/s} \\cdot {n:inq-example-t:2}\\,\\text{s} = {n:inq-example-xB:2}\\,\\text{m}$. The other root ${n:inq-example-t-neg:2}\\,\\text{s}$ is before the start. The velocity of the car ${n:inq-example-vA:2}\\,\\text{m/s}$ is greater than that of the cyclist."
+  },
+  {
+   "type": "kokeile",
+   "id": "testaa-ohitus",
+   "title": "Test case 3: the car starts from rest",
+   "poster": "kalvo/scene",
+   "notes": "Choose case 3 (the same as the worked example). Ask before starting: when is the lead greatest? At ${n:inq-example-eroaika:2}\\,\\text{s}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "kahdesti",
+   "title": "Can the bodies meet twice?",
+   "left": [
+    {
+     "p": "Bus A starts from rest and accelerates uniformly. Runner B is $5.0\\,\\text{m}$ behind it and runs in the same direction at a constant velocity of $4.0\\,\\text{m/s}$. The acceleration of the bus is $1.0\\,\\text{m/s}^2$.",
+     "f": false
+    },
+    {
+     "p": "**They can:** the runner reaches the bus at ${n:inq-case5-t1:2}\\,\\text{s}$.",
+     "f": "p"
+    },
+    {
+     "p": "The bus catches the runner at ${n:inq-case5-t2:2}\\,\\text{s}$.",
+     "f": "p"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/twice",
+     "f": false
+    }
+   ],
+   "notes": "Case 5 of the simulation. Ask: which one is ahead between these moments? When are the velocities equal?"
+  },
+  {
+   "type": "pohdi",
+   "id": "miksi",
+   "title": "Why does the car catch the cyclist only far down the road?",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy4/fy4-12-hero.webp",
+     "alt": "A car starts at the traffic lights; a cyclist is already pedalling ahead.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The cyclist is ahead at first and rides at a constant velocity. The car starts from rest and accelerates uniformly. Explain to your partner.",
+     "f": false
+    },
+    {
+     "p": "As long as the car is **slower**, the lead grows."
+    },
+    {
+     "p": "Only after that does the car **close** the gap: first the growth, then the original lead."
+    }
+   ],
+   "notes": "To finish: tell your partner in three sentences how the time of the meeting is calculated."
+  }
+ ]
+}

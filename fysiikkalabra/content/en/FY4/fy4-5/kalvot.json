@@ -1,0 +1,378 @@
+{
+ "title": "Free-body diagrams and the combined effect of forces",
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY4 · chapter 5",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Free-body diagram:** the object and the forces acting on it",
+    "The **combined effect** of forces $\\Sigma\\overline{F}$",
+    "Equation of motion $\\Sigma\\overline{F} = m\\overline{a}$ by components"
+   ],
+   "notes": "Reveal the forces one at a time. Ask first every time: which object causes this force?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "A sled is pulled obliquely upward. How large is the normal force?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "The ice is horizontal and frictionless, and the sled stays on its surface. Which diagram is correct? The arrows are to scale.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "fy4-5/opt-normal-equal"
+      },
+      {
+       "fig": "fy4-5/opt-normal-less",
+       "right": true
+      },
+      {
+       "fig": "fy4-5/opt-normal-more"
+      },
+      {
+       "fig": "fy4-5/opt-normal-half"
+      }
+     ],
+     "crop": "0 60 300 255",
+     "f": false
+    },
+    {
+     "p": "**B:** $N < G$. The rope carries only as much of the weight as its vertical component, not half (D)."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason before the reveal. Then check with the simulation."
+  },
+  {
+   "type": "kokeile",
+   "id": "sim",
+   "title": "Pulling and pushing: check your prediction",
+   "poster": "kalvo/pull-push",
+   "notes": "Change the angle of the pull and follow the reading N. Switch to pushing: what happens to N? The ice is frictionless in the model."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "voimakuvio",
+   "title": "Free-body diagram",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A **free-body diagram** has only the chosen object, as a rectangle, and the forces acting on it, as arrows.",
+     "f": false
+    },
+    {
+     "p": "The **situation diagram** shows the whole situation."
+    },
+    {
+     "p": "Velocity and acceleration **are not forces**."
+    },
+    {
+     "p": "The **net force** $\\qf{\\Sigma\\overline{F}}$ is the vector sum of the forces."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy4-5/tilanne",
+     "f": false
+    }
+   ],
+   "notes": "Ask: why is the normal force shorter than the weight in this figure?"
+  },
+  {
+   "type": "tilanne",
+   "id": "vuorovaikutukset",
+   "title": "Find the interactions",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "First choose the object: **the sled**.",
+     "f": false
+    },
+    {
+     "p": "**The Earth:** weight $\\qf{\\overline{G}}$"
+    },
+    {
+     "p": "**The snow:** normal force $\\qf{\\overline{N}}$ and friction $\\qf{\\overline{F}_\\mu}$"
+    },
+    {
+     "p": "**The rope:** tension $\\qf{\\overline{T}}$"
+    },
+    {
+     "p": "Motion alone does not cause a force."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/interact",
+     "f": false
+    }
+   ],
+   "notes": "Theory slide. Ask before each reveal: what else acts on the sled?"
+  },
+  {
+   "type": "pohdi",
+   "id": "kiekko",
+   "title": "A gliding puck: is there a force forward?",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The puck glides steadily to the right. The ice is assumed to be frictionless.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/puck",
+     "f": false
+    },
+    {
+     "p": "**No.** No object pushes the puck forward."
+    },
+    {
+     "p": "The velocity stays the same: the net force is zero."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/puck-fbd"
+    }
+   ],
+   "notes": "Friction is ignored here. Let the students draw the free-body diagram before the reveal."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "suunnat",
+   "title": "Directions of forces",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Weight** $\\qf{\\overline{G}}$: straight down, from the centre."
+    },
+    {
+     "p": "**Normal force** $\\qf{\\overline{N}}$: perpendicular to the surface, away from it."
+    },
+    {
+     "p": "**Friction** $\\qf{\\overline{F}_\\mu}$: parallel to the surface."
+    },
+    {
+     "p": "**Tension** $\\qf{\\overline{T}}$: along the rope, pulls the object toward the rope."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/directions",
+     "f": false
+    }
+   ],
+   "notes": "Ask for each box: which way does the normal force point? The ceiling pushes down."
+  },
+  {
+   "type": "tilanne",
+   "id": "tyonto",
+   "title": "A sled is pushed by its handle",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/push",
+     "f": false
+    },
+    {
+     "p": "The push points obliquely **downward**."
+    },
+    {
+     "p": "Therefore $N > G$. The ice is assumed to be frictionless."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/push-fbd"
+    }
+   ],
+   "notes": "Compare with pulling: the same magnitude of force, a different direction. Before the free-body diagram, ask which forces will appear."
+  },
+  {
+   "type": "ennusta",
+   "id": "hissi",
+   "title": "An elevator accelerates upward. Which free-body diagram is correct?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "The diagrams show the forces on a person standing in the elevator.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "fy4-5/hissi-b"
+      },
+      {
+       "fig": "fy4-5/hissi-c"
+      },
+      {
+       "fig": "fy4-5/hissi-a",
+       "right": true
+      },
+      {
+       "fig": "fy4-5/hissi-d"
+      }
+     ],
+     "crop": "0 30 300 250",
+     "f": false
+    },
+    {
+     "p": "**C:** $N > G$, because the net force points in the direction of the acceleration, that is, up."
+    }
+   ],
+   "notes": "Ask for reasons for the wrong diagrams too: what is wrong with them?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "liikeyhtalo",
+   "title": "Equation of motion by components",
+   "cols": "c64",
+   "left": [
+    {
+     "math": "\\qf{\\Sigma\\overline{F}} = m\\qa{\\overline{a}}",
+     "main": true,
+     "f": false
+    },
+    {
+     "math": "\\Sigma F_x = ma_x, \\qquad \\Sigma F_y = ma_y"
+    },
+    {
+     "p": "The components of an oblique force $F$, when $\\alpha$ is the angle between the force and the $x$-axis:",
+     "f": "k"
+    },
+    {
+     "math": "F_x = F\\cos\\alpha, \\qquad F_y = F\\sin\\alpha",
+     "f": "k"
+    },
+    {
+     "p": "Along the axis **positive**, against it **negative**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/components",
+     "f": "k"
+    }
+   ],
+   "notes": "Ask: why is it wise to choose one axis in the direction of the acceleration?"
+  },
+  {
+   "type": "pohdi",
+   "id": "komponentit",
+   "title": "What is wrong with this free-body diagram?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Only one rope pulls the box. The other forces are missing from the figure.",
+     "f": false
+    },
+    {
+     "p": "The same force is drawn **twice**. The components $T_x$ and $T_y$ replace the force $\\qf{\\overline{T}}$.",
+     "f": "v"
+    },
+    {
+     "p": "The components are drawn with a **dashed line** so that they are not mistaken for forces.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/doubled",
+     "f": false
+    },
+    {
+     "fig": "kalvo/dashed",
+     "f": "v"
+    }
+   ],
+   "notes": "The figure has only the force of the rope and its components; the other forces are left out."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Pulling a sled on snow",
+   "box": "Worked example 1",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A sled of mass $12\\,\\text{kg}$ is pulled on horizontal snow by a rope that makes an angle of $35^\\circ$ with the horizontal. The tension in the rope is $80\\,\\text{N}$ and the friction force from the snow is $30\\,\\text{N}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is the acceleration of the sled?",
+     "f": false
+    },
+    {
+     "p": "**b)** What is the normal force from the snow?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/example",
+     "f": false
+    }
+   ],
+   "notes": "First draw the free-body diagram yourself in your notebook, then the solution."
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk1",
+   "title": "Solution: pulling a sled",
+   "box": "Solution 1",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Horizontal: $x$ in the direction of motion"
+    },
+    {
+     "math": "T\\cos\\alpha - F_\\mu = ma \\;\\Rightarrow\\; a = \\frac{T\\cos\\alpha - F_\\mu}{m}"
+    },
+    {
+     "math": "a = \\frac{80\\,\\text{N}\\cdot\\cos 35^\\circ - 30\\,\\text{N}}{12\\,\\text{kg}} \\approx {n:ex-a:3}\\,\\text{m/s}^2"
+    },
+    {
+     "h": "b) Vertical: $a_y = 0$"
+    },
+    {
+     "math": "N + T\\sin\\alpha - mg = 0 \\;\\Rightarrow\\; N = mg - T\\sin\\alpha"
+    },
+    {
+     "math": "N = 12\\,\\text{kg}\\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} - 80\\,\\text{N}\\cdot\\sin 35^\\circ \\approx {n:ex-N:3}\\,\\text{N}"
+    },
+    {
+     "answer": "$a \\approx {n:ex-a:3}\\,\\text{m/s}^2$ and $N \\approx {n:ex-N:3}\\,\\text{N}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex-fbd",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: the weight is about 118 N. The normal force is smaller, because the vertical component of the rope force (about 45.9 N) supports part of it."
+  },
+  {
+   "type": "pohdi",
+   "id": "kertaus",
+   "title": "Review: when is $N = G$?",
+   "left": [
+    {
+     "fig": "kalvo/three",
+     "f": false
+    },
+    {
+     "p": "The normal force is exactly as large as the situation requires. On a horizontal surface it follows from the vertical equation of motion. The ice is assumed to be frictionless.",
+     "f": "s"
+    }
+   ],
+   "notes": "The students first work out the order of N and G in all three. Then ask: what about an accelerating elevator?"
+  }
+ ]
+}

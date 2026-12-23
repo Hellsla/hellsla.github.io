@@ -1,0 +1,125 @@
+{
+  "title": "Interaction and force: Newton's first and third laws",
+  "calc": {"puu_s": "3.0**2/(2*2.0)+1e-9"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · Chapter 3", "fig": "kalvo/title",
+     "keys": ["Force is an **interaction**", "First law: motion continues without a force", "Third law: **action and reaction**"],
+     "notes": "Ask: why does a curling stone slide tens of metres although nobody is pushing it any more? Collect guesses."},
+
+    {"type": "kokeile", "id": "laatikko", "title": "The hand lets go. What happens to the box?", "poster": "kalvo/box",
+     "notes": "Ask for a prediction for each surface. With the initial velocity $3.0\\,\\text{m/s}$ the sliding distances are: carpet ${n:sim-s-matto:2}\\,\\text{m}$, wooden floor ${n:puu_s:2}\\,\\text{m}$, ice ${n:sim-s-jaa:2}\\,\\text{m}$. Frictionless surface: the speed does not change."},
+
+    {"type": "ennusta", "id": "ennuste-kivi", "title": "A curling stone slides to the right on ice after release. Which force diagram?", "box": "Predict",
+     "left": [
+       {"p": "Air resistance is very small and is ignored.", "f": false},
+       {"options": [{"fig": "kalvo/opt-a"}, {"fig": "kalvo/opt-b"}, {"fig": "kalvo/opt-c", "right": true}, {"fig": "kalvo/opt-d"}], "f": false},
+       {"p": "**C:** the weight, the normal force and a small friction force backwards. Nothing pushes the stone forwards."}
+     ],
+     "notes": "Everyone chooses and gives a reason to a partner before the reveal. Ask those who chose B: which body would push the stone?"},
+
+    {"type": "muistiinpano", "id": "voima", "title": "Force is an interaction", "cols": "c46",
+     "left": [
+       {"p": "Between two objects there is an **interaction**. Its strength is described by a **force** $\\qf{\\overline{F}}$.", "f": false},
+       {"p": "A force is a vector: **magnitude** and **direction**. The unit is the newton ($\\text{N}$)."},
+       {"p": "Every force has a **cause**, another object."},
+       {"p": "Contact forces require contact. **Weight** $\\qf{\\overline{G}}$ and the forces of magnets also act at a distance."}
+     ],
+     "right": [{"fig": "kalvo/interactions", "f": false}],
+     "notes": "Ask about each picture: which object acts on which?"},
+
+    {"type": "tilanne", "id": "curling", "title": "A curling stone after release",
+     "left": [{"fig": "fy4-3/curling", "crop": "14 100 276 185", "f": false}],
+     "right": [{"fig": "fy4-3/curling", "crop": "316 50 250 240"}, {"p": "Friction slows the stone down **very gradually**."}],
+     "notes": "The weight and the normal force of the ice cancel each other. The arrow of the friction force is drawn longer than the real one for clarity."},
+
+    {"type": "muistiinpano", "id": "laki1", "title": "Newton's first law, or the law of inertia", "cols": "c64",
+     "left": [
+       {"p": "If the sum of the forces acting on an object is zero, the object **stays at rest** or moves **in a straight line at constant velocity**.", "f": false},
+       {"math": "\\Sigma\\qf{\\overline{F}} = \\overline{0} \\ \\Leftrightarrow\\ \\qv{\\overline{v}} = \\text{constant}", "main": true},
+       {"p": "A force is needed to **change** motion, not to keep it going."},
+       {"p": "**Inertia**: the tendency of an object to keep its state of motion."}
+     ],
+     "right": [{"fig": "fy4-3/auto", "crop": "325 72 245 208", "f": false}, {"p": "A car moves at constant velocity. Rolling resistance is ignored.", "f": false}],
+     "notes": "Ask: what happens if the air resistance is greater than the forward force?"},
+
+    {"type": "pohdi", "id": "pyora", "title": "You pedal, stop and come to a halt. Did the force of motion run out?",
+     "left": [{"fig": "kalvo/bike", "f": false}, {"p": "**No.** The road and the air brake. Without them the speed would stay the same."}],
+     "right": [{"fig": "kalvo/bike-fbd", "crop": "95 20 365 385"}],
+     "notes": "Ask first: which bodies act on the bicycle when you do not pedal? In the diagram $\\overline{F}_\\text{r}$ is the rolling resistance."},
+
+    {"type": "ennusta", "id": "ennuste-karryt", "title": "A light cart A collides with a heavy cart B. Which forces?", "box": "Predict",
+     "left": [
+       {"p": "The pictures show only the forces the carts exert on each other.", "f": false},
+       {"options": [{"fig": "kalvo/cart-a"}, {"fig": "kalvo/cart-b"}, {"fig": "kalvo/cart-eq", "right": true}, {"fig": "kalvo/cart-0"}], "f": false},
+       {"p": "**C:** the forces are equal in magnitude and opposite in direction. The mass does not change that."}
+     ],
+     "notes": "A reason before the reveal. Many choose the force on the heavier cart as the greater one."},
+
+    {"type": "muistiinpano", "id": "laki3", "title": "Newton's third law: action and reaction", "cols": "c46",
+     "left": [
+       {"p": "When A exerts a force on B, B exerts an **equally large**, **oppositely directed** force on A.", "f": false},
+       {"math": "\\qf{\\overline{F}_{AB}} = -\\qf{\\overline{F}_{BA}}", "main": true},
+       {"p": "**Of the same kind**, they arise **at the same time**."},
+       {"p": "They act on **different objects**, so they **do not cancel** each other."}
+     ],
+     "right": [{"fig": "kalvo/magnets", "f": false}, {"p": "Only the forces of the pair: the weight and the normal force are missing.", "f": false}],
+     "notes": "Order of the letters: $\\overline{F}_{AB}$ is the force with which A acts on B. In the picture the magnets repel each other."},
+
+    {"type": "tilanne", "id": "luistelijat", "title": "Adult A and child B push each other",
+     "left": [{"fig": "kalvo/skaters", "f": false}, {"p": "The pushing forces are **equally large**. The child starts moving with a greater speed."}, {"p": "Friction is ignored.", "f": false}],
+     "right": [{"fig": "kalvo/skaters-fbd"}],
+     "notes": "Theory: the same interaction, two force diagrams. Ask: whose weight is greater, and does it show in the diagram? Why does the child get a greater speed although the force is the same? (next chapter)"},
+
+    {"type": "tilanne", "id": "systeemi", "title": "Two ways to choose the system", "cols": "c46",
+     "left": [
+       {"p": "**System A:** the push of B is an **external** force, and it is drawn.", "f": false},
+       {"p": "**System A and B:** the forces of the pair are **internal**, $\\qf{\\overline{F}_{AB}} + \\qf{\\overline{F}_{BA}} = \\overline{0}$, and they are not drawn."},
+       {"p": "Only **external** forces go into the force diagram."},
+       {"p": "Friction is ignored.", "f": false}
+     ],
+     "right": [{"fig": "kalvo/systems", "f": false}],
+     "notes": "Theory slide. Ask: why are internal forces not drawn although they exist?"},
+
+    {"type": "pohdi", "id": "ruukku", "title": "Are the weight and the normal force of a flowerpot an action–reaction pair?",
+     "left": [
+       {"fig": "kalvo/pot", "f": false},
+       {"p": "**No:** both act on the pot. They are equally large because of the **first law**."},
+       {"p": "The reaction force of the normal force is the force of the pot on the table, and the reaction force of the weight is the gravitational force of the pot on the Earth."}
+     ],
+     "right": [{"fig": "kalvo/pot-fbd", "crop": "150 4 230 396"}],
+     "notes": "A test for pairs: name the cause and the target of each force. In a reaction force they swap places."},
+
+    {"type": "tilanne", "id": "raketti", "title": "A rocket does not need ground to push against",
+     "left": [{"img": "pics/fy4/falcon9-crew9-launch.webp", "alt": "A white rocket rises vertically on a flame and a trail of smoke.", "f": false}],
+     "right": [{"fig": "kalvo/rocket-pair", "f": false}, {"p": "The rocket pushes the gases down, **the gases push the rocket up** with an equally large force."}, {"p": "The diagrams show only the forces of the pair: the weight is missing.", "f": false}],
+     "notes": "Ask: does a rocket work in space? In the diagrams R is the rocket and K the gases."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "A passenger aircraft", "box": "Worked example", "cols": "c64",
+     "left": [
+       {"p": "An aircraft flies horizontally in a straight line at a constant velocity of $850\\,\\text{km/h}$. Each of its two jet engines pushes air and exhaust gases backwards with a force of $48\\,\\text{kN}$.", "f": false},
+       {"p": "How large is the air resistance on the aircraft?", "f": false}
+     ],
+     "right": [{"fig": "fy4-3/kone", "crop": "30 100 252 160", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Solution: the passenger aircraft", "box": "Solution", "cols": "c64",
+     "left": [
+       {"p": "**Third law:** the gases push each engine forwards: $\\qf{F_1} = 48\\,\\text{kN}$."},
+       {"p": "**First law:** the velocity is constant, so $\\Sigma\\qf{\\overline{F}} = \\overline{0}$."},
+       {"math": "\\Sigma F_x = 2\\qf{F_1} - \\qf{F_\\text{d}} = 0 \\;\\Rightarrow\\; \\qf{F_\\text{d}} = 2\\qf{F_1}", "main": true},
+       {"math": "\\qf{F_\\text{d}} = 2 \\cdot 48\\,\\text{kN} = {n:ex-Fv-kN:2}\\,\\text{kN}"},
+       {"answer": "The air resistance is ${n:ex-Fv-kN:2}\\,\\text{kN}$, and it points backwards."}
+     ],
+     "right": [{"fig": "fy4-3/kone", "crop": "300 74 262 200", "f": false}],
+     "notes": "The value of the velocity is not needed: it is enough that it does not change. In the vertical direction the lift and the weight cancel each other."},
+
+    {"type": "pohdi", "id": "astronautti", "title": "An astronaut pushes a toolbox away. What then?",
+     "left": [{"fig": "kalvo/astro", "f": false}],
+     "right": [
+       {"p": "Far from celestial bodies, at rest at first.", "f": false},
+       {"p": "**During the push:** the astronaut and the toolbox push each other with equally large forces (third law)."},
+       {"p": "**After the push:** each continues straight at constant velocity (first law)."},
+       {"p": "The lighter toolbox moves **faster**."}
+     ],
+     "notes": "Review: have pairs explain with both laws before the reveal. Condition: far from celestial bodies, at rest at first (in orbit around the Earth the weight is significant)."}
+  ]
+}

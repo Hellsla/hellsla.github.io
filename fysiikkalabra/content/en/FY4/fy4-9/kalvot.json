@@ -1,0 +1,435 @@
+{
+ "title": "Momentum and impulse",
+ "calc": {
+  "exF2": "0.058*(35+25)/0.0040/100",
+  "v_after": "1.0+4.0*0.50/2.0",
+  "kick_I": "0.5*800*0.010",
+  "kick_v": "0.5*800*0.010/0.50"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY4 · chapter 9",
+   "fig": "kalvo/title",
+   "keys": [
+    "Momentum $\\overline{p} = m\\overline{v}$",
+    "Impulse of a force $\\overline{I} = \\overline{F}\\,\\Delta t$",
+    "Impulse–momentum principle $\\overline{I} = \\Delta\\overline{p}$"
+   ],
+   "notes": "Ask: why can a high jumper fall onto a mat without getting hurt, even though a fall onto hard ground would be dangerous?"
+  },
+  {
+   "type": "kokeile",
+   "id": "karry",
+   "title": "A cart hits a bumper on a frictionless track",
+   "poster": "kalvo/cart",
+   "notes": "Run it once with the hard bumper. Ask: what happens to the velocity of the cart, and what stops it?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Which bumper gives the cart a greater impulse?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A cart stops against both a **hard** and a **soft** bumper. The mass and the initial velocity are the same. Friction and air resistance are neglected.",
+     "f": false
+    },
+    {
+     "p": "**A** the hard bumper",
+     "f": false
+    },
+    {
+     "p": "**B** the soft bumper",
+     "f": false
+    },
+    {
+     "p": "**C** they are equal",
+     "f": false
+    },
+    {
+     "p": "**C:** the momentum changes by the same amount, so the impulse is the same. Only the force and the time differ."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-bumpers",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses and justifies before the reveal."
+  },
+  {
+   "type": "kokeile",
+   "id": "puskurit",
+   "title": "Hard or soft bumper? (no friction)",
+   "poster": "kalvo/cart",
+   "notes": "Run the same cart into the hard and the soft bumper. Compare the areas, peaks and durations of the $(t, F_x)$ graphs."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "liikemaara",
+   "title": "Momentum",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Momentum is the **product of mass and velocity**.",
+     "f": false
+    },
+    {
+     "math": "\\overline{p} = m\\qv{\\overline{v}}",
+     "main": true
+    },
+    {
+     "p": "$m$ mass ($\\text{kg}$), $\\qv{\\overline{v}}$ velocity ($\\text{m/s}$)."
+    },
+    {
+     "p": "Unit $\\text{kg}\\cdot\\text{m/s}$."
+    },
+    {
+     "p": "A **vector** with the direction of the velocity. In straight-line motion $p = mv$: the sign tells the direction."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/momentum",
+     "f": false
+    }
+   ],
+   "notes": "Ask: what is the momentum of an object at rest?"
+  },
+  {
+   "type": "pohdi",
+   "id": "pallot",
+   "title": "Same momentum: which one moves faster?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A football and a bowling ball have a momentum of $9.0\\,\\text{kg}\\cdot\\text{m/s}$.",
+     "f": false
+    },
+    {
+     "p": "Which one moves faster, and why?",
+     "f": false
+    },
+    {
+     "p": "**The football.** With a smaller mass, the same product $mv$ requires a greater speed."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/balls",
+     "f": false
+    }
+   ],
+   "notes": "Discuss in pairs for 1 min before the reveal."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "impulssi",
+   "title": "The impulse–momentum principle",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Impulse** (constant force): $\\overline{I} = \\qf{\\overline{F}}\\,\\Delta t$",
+     "f": false
+    },
+    {
+     "p": "From Newton's second law:"
+    },
+    {
+     "math": "\\Sigma\\qf{\\overline{F}}\\,\\Delta t = m\\qv{\\overline{v}} - m\\qv{\\overline{v}_0}"
+    },
+    {
+     "math": "\\overline{I} = \\Delta\\overline{p}",
+     "main": true
+    },
+    {
+     "p": "$\\overline{I}$: impulse of the net force. $\\Delta\\overline{p}$: change in momentum."
+    },
+    {
+     "p": "$1\\,\\text{N}\\cdot\\text{s} = 1\\,\\text{kg}\\cdot\\text{m/s}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/push",
+     "f": false
+    }
+   ],
+   "notes": "The figure shows $\\overline{I} = \\Delta\\overline{p}$ in practice: the next slide calculates it."
+  },
+  {
+   "type": "tilanne",
+   "id": "tyonto",
+   "title": "Pushing a cart",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A $2.0\\,\\text{kg}$ cart moving at $1.0\\,\\text{m/s}$ is pushed in the direction of motion with a force of $4.0\\,\\text{N}$ for $0.50\\,\\text{s}$. Friction and air resistance are neglected.",
+     "f": false
+    },
+    {
+     "math": "I = F\\,\\Delta t = 4.0\\,\\text{N}\\cdot 0.50\\,\\text{s} = {n:kaava-I:2}\\,\\text{N}\\cdot\\text{s}"
+    },
+    {
+     "math": "\\Delta v = \\frac{I}{m} = \\frac{{n:kaava-I:2}\\,\\text{N}\\cdot\\text{s}}{2.0\\,\\text{kg}} = {n:kaava-dv:2}\\,\\text{m/s}"
+    },
+    {
+     "p": "New velocity: $v = v_0 + \\Delta v = {n:v_after:2}\\,\\text{m/s}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/push-fbd",
+     "f": false
+    }
+   ],
+   "notes": "Theory slide. The weight and the normal force cancel each other, so the net force is the pushing force."
+  },
+  {
+   "type": "tilanne",
+   "id": "muuttuva",
+   "title": "A changing force: impulse is an area",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "In a collision the force grows and falls. The impulse is the **signed area** between the $(t, F)$ graph and the time axis.",
+     "f": false
+    },
+    {
+     "p": "The **average force** would give the same impulse in the same time. Its magnitude:"
+    },
+    {
+     "math": "F_\\text{avg} = \\frac{|\\Delta p|}{\\Delta t}",
+     "main": true
+    },
+    {
+     "p": "The greatest force is always larger than the average."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy4-9/keskivoima",
+     "f": false
+    }
+   ],
+   "notes": "Theory slide. Ask: why is the area of the rectangle the same as the area under the curve?"
+  },
+  {
+   "type": "tilanne",
+   "id": "pehmea",
+   "title": "Same impulse, different force and time",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A $1.0\\,\\text{kg}$ cart stops from a velocity of $2.0\\,\\text{m/s}$. The positive direction is the direction of the initial velocity. Friction and air resistance are neglected.",
+     "f": false
+    },
+    {
+     "p": "**Hard** bumper: large force, short time."
+    },
+    {
+     "p": "**Soft** bumper: small force, long time."
+    },
+    {
+     "p": "The areas are **equal**: $I_x = {n:exp1-kova-I:2}\\,\\text{N}\\cdot\\text{s}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy4-9/pysaytys",
+     "f": false
+    }
+   ],
+   "notes": "Theory slide. The positive direction is the direction of the cart's initial velocity, so the force and the impulse are negative."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kimpoaminen",
+   "title": "Rebounding: the signs are decisive",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A ball rebounds straight back **at the same speed**. **Positive direction**: towards the wall.",
+     "f": false
+    },
+    {
+     "math": "p_0 = mv, \\quad p = -mv"
+    },
+    {
+     "math": "\\Delta p = -mv - mv = -2mv",
+     "main": true
+    },
+    {
+     "p": "The magnitude of the change is **twice** as large as when stopping, so the impulse is also twice as large."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bounce",
+     "f": false
+    }
+   ],
+   "notes": "The change and the force of the wall point away from the wall."
+  },
+  {
+   "type": "pohdi",
+   "id": "patja",
+   "title": "Why does a thick mat save the high jumper?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The jumper stops from the same velocity on both hard ground and a mat.",
+     "f": false
+    },
+    {
+     "p": "What is the same and what changes?",
+     "f": false
+    },
+    {
+     "p": "**Same:** $\\Delta\\overline{p}$ and the impulse of the net force."
+    },
+    {
+     "p": "**Changes:** the mat lengthens the stopping time, so the average net force is smaller."
+    },
+    {
+     "p": "The same goes for bending your knees, boxing gloves and the foam in a helmet."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy4/punching-bag.webp",
+     "alt": "A boxer punching a punching bag with a glove.",
+     "f": false
+    }
+   ],
+   "notes": "Misconception: the mat does not reduce the impulse or absorb momentum."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "A tennis ball off a racket",
+   "box": "Worked example 1",
+   "cols": "",
+   "left": [
+    {
+     "p": "A tennis ball ($58\\,\\text{g}$) flies horizontally at $25\\,\\text{m/s}$ towards a racket and leaves straight back at $35\\,\\text{m/s}$.",
+     "f": false
+    },
+    {
+     "p": "The contact lasts $4.0\\,\\text{ms}$. The effect of the ball's weight during the hit is neglected.",
+     "f": false
+    },
+    {
+     "p": "How large is the average force of the racket on the ball?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tennis",
+     "f": false
+    }
+   ],
+   "notes": "Let the students choose the positive direction before the solution."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: the tennis ball",
+   "box": "Solution 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$+$ in the outgoing direction: $v_0 = -25\\,\\text{m/s}$, $v = +35\\,\\text{m/s}$, $m = 0.058\\,\\text{kg}$, $\\Delta t = 0.0040\\,\\text{s}$. The weight is neglected.",
+     "f": false
+    },
+    {
+     "math": "F_\\text{avg}\\,\\Delta t = mv - mv_0"
+    },
+    {
+     "math": "F_\\text{avg} = \\frac{m(v - v_0)}{\\Delta t}",
+     "main": true
+    },
+    {
+     "math": "m(v - v_0) = 0.058\\,\\text{kg}\\cdot(35 + 25)\\,\\tfrac{\\text{m}}{\\text{s}} = {n:ex-dp:3}\\,\\text{kg}\\cdot\\tfrac{\\text{m}}{\\text{s}}"
+    },
+    {
+     "math": "F_\\text{avg} = \\frac{{n:ex-dp:3}\\,\\text{kg}\\cdot\\text{m/s}}{0.0040\\,\\text{s}} = {n:ex-F:3}\\,\\text{N}"
+    },
+    {
+     "answer": "$F_\\text{avg} \\approx {n:exF2:2}\\cdot 10^2\\,\\text{N}$ in the outgoing direction of the ball"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tennis-sol",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: the weight of the ball is about $0.57\\,\\text{N}$, about $1500$ times smaller. The sign error $35 - 25$ would give only $145\\,\\text{N}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe",
+   "title": "Find the error: “the momentum did not change”",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A $0.40\\,\\text{kg}$ ball hits a wall at $5.0\\,\\text{m/s}$ and rebounds straight back at the same speed.",
+     "f": false
+    },
+    {
+     "p": "A student: “The speed did not change, so $\\Delta p = 0$.” Is that right?",
+     "f": false
+    },
+    {
+     "p": "**No.** Momentum is a vector; the positive direction is towards the wall."
+    },
+    {
+     "math": "\\Delta p = m(-5.0\\,\\tfrac{\\text{m}}{\\text{s}}) - m(5.0\\,\\tfrac{\\text{m}}{\\text{s}}) = {n:virhe-oikea:2}\\,\\text{kg}\\cdot\\tfrac{\\text{m}}{\\text{s}}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wall",
+     "f": false
+    }
+   ],
+   "notes": "Momentum is a vector, kinetic energy a scalar."
+  },
+  {
+   "type": "pohdi",
+   "id": "kertaus",
+   "title": "Review: a kick and a $(t, F)$ graph",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A $0.50\\,\\text{kg}$ football at rest is kicked. The effect of the weight during the kick is neglected.",
+     "f": false
+    },
+    {
+     "p": "What is the speed of the ball after the kick?",
+     "f": false
+    },
+    {
+     "math": "I = \\tfrac{1}{2}\\cdot 800\\,\\text{N}\\cdot 0.010\\,\\text{s} = {n:kick_I:2}\\,\\text{N}\\cdot\\text{s}"
+    },
+    {
+     "math": "v = \\frac{I}{m} = \\frac{{n:kick_I:2}\\,\\text{N}\\cdot\\text{s}}{0.50\\,\\text{kg}} = {n:kick_v:2}\\,\\text{m/s}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/kick",
+     "f": false
+    }
+   ],
+   "notes": "Ask before the reveal: what is the area?"
+  }
+ ]
+}
