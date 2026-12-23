@@ -155,8 +155,7 @@ def ammeter_across():
         page.current_arrow(f, 340, 140, 0, 1, None, big=True)
         page.current_arrow(f, x0, 252, 0, -1, r"\text{suurempi }I", big=True)
     step(f, "v", flow)
-    # the series resistor limits this current, so English says "larger" (science review of the English decks)
-    return crop(f.svg(), 36, 14, 428, 366).replace(r"\text{large }I", r"\text{larger }I")
+    return crop(f.svg(), 36, 14, 428, 366)
 
 
 def volt_series():
