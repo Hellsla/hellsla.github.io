@@ -13,7 +13,7 @@ Luvussa *Aaltojen yhteisvaikutus: superpositio ja interferenssi* nähtiin, että
 
 Näkyvän valon aallonpituus on kuitenkin hyvin pieni, noin $400$–$700\,\text{nm}$. Jotta valon interferenssi näkyisi selvästi, rakovälien ja mittausjärjestelyn pitää olla sopivia. Juovien etäisyys ei riipu vain aallonpituudesta. Se riippuu myös rakojen ja varjostimen sijainnista. Sopivassa kokeessa kirkkaat ja tummat juovat voivat olla toisistaan millimetrien tai senttimetrien päässä.
 
-<figure class="unit-photo"><img src="pics/fy7/laser-interference.webp" alt="Mustalla pohjalla on punaisia renkaita sisäkkäin. Keskellä on kirkas piste."><figcaption>Punaisen laservalon interferenssikuvio. Kirkkaissa renkaissa aallot vahvistavat toisiaan. Tummissa renkaissa aallot kumoavat toisensa.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/laser-interference.webp" alt="Mustalla pohjalla on punaisia renkaita sisäkkäin. Keskellä on kirkas piste."><figcaption>Punaisen laservalon interferenssikuvio. Kirkkaissa renkaissa aallot vahvistavat toisiaan. Tummissa renkaissa aallot kumoavat toisensa. Kuvio syntyy, koska laservalo on koherenttia.</figcaption></figure>
 
 ### Koherentti valo
 Pysyvä kuvio syntyy vain, kun lähteet ovat **koherentteja**. Silloin niillä on sama taajuus, ja niiden vaihe-ero eli ero siinä, missä kohdassa värähtelyä aallot ovat, pysyy samana. Kaksi tavallista lamppua ei tuota kuviota. Lampun valoa lähettävät lukemattomat atomit toisistaan riippumatta. Siksi kahden lampun valon vaihe-ero vaihtelee satunnaisesti ja hyvin nopeasti. Vahvistavan ja heikentävän interferenssin kohdat vaihtavat silloin paikkaa jatkuvasti, ja silmä näkee vain tasaisen valaistuksen. Laserin valo on koherenttia. Koherentit lähteet saadaan myös jakamalla yhden lähteen valo kahteen osaan, esimerkiksi kahdella raolla.
@@ -114,7 +114,7 @@ Hilaan osuu valkoista valoa. Kumpi poikkeaa keskimaksimista enemmän, punainen v
 Punainen poikkeaa enemmän. Ehto on $d\sin\theta = k\lambda$. Pitkä aallonpituus tarvitsee suuremman matkaeron samassa kertaluvussa, joten kulma on suurempi.
 ```
 
-<figure class="unit-photo"><img src="pics/fy7/laser-diffraction.webp" alt="Pimeässä on vihreitä valopisteitä ruudukkona."><figcaption>Vihreän laservalon diffraktiokuvio. Valo on kulkenut tiheän ristikon läpi. Siksi kirkkaat pisteet ovat ruudukossa. Jokaisessa pisteessä aallot vahvistavat toisiaan.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/laser-diffraction.webp" alt="Pimeässä on vihreitä valopisteitä ruudukkona."><figcaption>Vihreän laservalon diffraktiokuvio. Valo on kulkenut tiheän rakenteen läpi, joka toistuu kahteen suuntaan. Siksi kirkkaat pisteet ovat ruudukossa. Jokaisessa pisteessä aallot vahvistavat toisiaan.</figcaption></figure>
 
 ### CD-levy heijastushilana
 CD-levyn tietoraita kiertää levyn pinnalla tiheänä spiraalina. Raidan vierekkäisten kierrosten etäisyys on $1{,}6\,\mu\text{m}$ (standardi IEC 60908, 1999). DVD-levyllä etäisyys on $0{,}74\,\mu\text{m}$ (standardi ECMA-267, 2001). Levyn pinnasta heijastuva valo käyttäytyy samoin kuin hilan läpi kulkeva valo. Tasavälisistä raidoista heijastuneet aallot interferoivat, ja kukin aallonpituus vahvistuu omassa suunnassaan. Siksi levyn pinnalla näkyy sateenkaaren värejä, jotka vaihtuvat katselukulman mukaan. Tällaista hilaa sanotaan heijastushilaksi.

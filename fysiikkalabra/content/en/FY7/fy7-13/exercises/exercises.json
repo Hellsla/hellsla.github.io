@@ -289,7 +289,7 @@
         },
         {
           "text": "The distance grows to about $3$ times the original.",
-          "feedback": "Here only the change of the grating has been taken into account. The screen also moves half as close, and at the same angle the maximum is then closer to the central maximum, because $x = L\\tan\\theta$."
+          "feedback": "Here only the change of the grating has been taken into account. The screen is also moved to half the distance, and at the same angle the maximum is then closer to the central maximum, because $x = L\\tan\\theta$."
         },
         {
           "text": "The distance grows to about $1.5$ times the original.",

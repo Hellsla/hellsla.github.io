@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "contribution": "Valo on poikittaista aaltoa, joten se voidaan polarisoida. Ydinpolulla opiskelija havaitsee simulaatiolla, että polarisaattori puolittaa polarisoimattoman valon asennostaan riippumatta. Hän havaitsee myös, että toisen kalvon läpi tuleva valo riippuu kalvojen välisestä kulmasta ja sammuu, kun kalvot ovat ristissä. Esimerkkimittauksesta hän päättelee, että puhelimen näytön valo on polarisoitunutta. Hän selittää heijastuneen valon polarisaation avulla polaroidut aurinkolasit sekä näytöt ja 3D-lasit. Laskut ovat syventävä osa: Malusin laki $I = I_0 \\cos^2\\theta$, Brewsterin laki $\\tan\\alpha_\\text{B} = n_2 : n_1$, esimerkki, mittausaineiston sovitus ja niiden laskutehtävät. Kolmen polarisaattorin koe on ydinpolulla. Siinä kolmas vino kalvo ristissä olevien välissä päästää taas valoa.",
+  "contribution": "Valo on poikittaista aaltoa, joten se voidaan polarisoida. Ydinpolulla opiskelija havaitsee simulaatiolla, että polarisaattori puolittaa polarisoimattoman valon asennostaan riippumatta. Hän havaitsee myös, että toisen kalvon läpi tuleva valo riippuu kalvojen välisestä kulmasta ja sammuu, kun kalvot ovat ristissä. Esimerkkimittauksesta hän päättelee, että puhelimen näytön valo on polarisoitunutta. Hän selittää, miten polaroidut aurinkolasit vähentävät heijastuneen valon häikäisyä ja miten näytöt ja 3D-lasit hyödyntävät polarisaatiota. Laskut ovat syventävä osa: Malusin laki $I = I_0 \\cos^2\\theta$, Brewsterin laki $\\tan\\alpha_\\text{B} = n_2 : n_1$, esimerkki, mittausaineiston sovitus ja niiden laskutehtävät. Kolmen polarisaattorin koe on ydinpolulla. Siinä kolmas vino kalvo ristissä olevien välissä päästää taas valoa.",
   "learn": [
     "selittämään, mitä polarisaatio on ja miksi se osoittaa, että valo on poikittaista aaltoa.",
     "tutkimaan ja selittämään, miten yksi, kaksi tai kolme polarisaattoria muuttavat niiden läpi tulevaa valoa.",
-    "selittämään heijastuneen valon polarisaation avulla, miksi polaroidut lasit vähentävät häikäisyä ja miten näytöt ja 3D-lasit toimivat."
+    "selittämään, miksi polaroidut lasit vähentävät heijastuneen valon häikäisyä ja miten näytöt ja 3D-lasit hyödyntävät polarisaatiota."
   ],
   "prior": [
     "Valo on sähkömagneettista aaltoa. Sen sähkökenttä värähtelee kohtisuorassa etenemissuuntaa vastaan (luku *Sähkömagneettinen säteily ja mustan kappaleen spektri*)",
@@ -131,7 +131,7 @@
         },
         {
           "text": "Yhtä paljon valoa kuin ensimmäisen kalvon jälkeen, koska $45^\\circ$ on kalvojen puolivälissä.",
-          "feedback": "Mallin arvot kumoavat tämän. Läpi tulee $12{,}5\\,\\%$ lampun valosta, vaikka ensimmäisen kalvon jälkeen sitä on $50{,}0\\,\\%$. Molemmat kalvot ovat kulmassa $45^\\circ$ siihen tulevan valon polarisaatioon nähden. Kumpikin päästää siksi läpi vain puolet saamastaan valosta."
+          "feedback": "Mallin arvot kumoavat tämän. Läpi tulee $12{,}5\\,\\%$ lampun valosta, vaikka ensimmäisen kalvon jälkeen sitä on $50{,}0\\,\\%$. Keskimmäinen ja viimeinen kalvo ovat kumpikin kulmassa $45^\\circ$ niihin tulevan valon polarisaatioon nähden. Kumpikin päästää siksi läpi vain puolet saamastaan valosta."
         }
       ]
     },

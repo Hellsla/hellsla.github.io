@@ -205,7 +205,7 @@ def hero():
     dark iron at the cold end on the anvil."""
     f = H.hero("fy79-hero", "Kuvitus: hämärässä pajassa ahjon hiillos hehkuu. Ahjosta lähtee pitkä rautatanko kohti "
                "oikealla olevaa alasinta. Tangon kuuma pää hiilloksessa on lähes valkoinen, ja siitä poispäin tanko "
-               "hehkuu keltaisena, oranssina ja punaisena, kunnes kylmä pää alasimen päällä on tumman harmaa. Tangon "
+               "hehkuu keltaisena, oranssina ja punaisena, kunnes kylmä pää alasimen päällä on tummanharmaa. Tangon "
                "kuuman osan yllä väreilee lämpö.")
     f.rect(0, 0, 1200, 600, H.grad(f, "fy79h-wall", INK, IRON, y1=0, y2=470))
     for y in range(40, 440, 50):                               # stone wall courses
