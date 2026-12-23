@@ -210,6 +210,10 @@ Hiuksen paksuus lasketaan kolmesta suureesta: $d = \dfrac{\lambda L}{a}$. Kun su
 Kun mittaat etäisyyden $2x_m$ suoraan, sen epävarmuus on kahden lukeman epävarmuuksien summa, ja $x_m$:n epävarmuus on siitä puolet. Pyöristä $\Delta d$ yhteen merkitsevään numeroon ja $d$ samaan tarkkuuteen.
 :::
 
+::: tuki O
+Ohjatussa työtavassa arvioi kulmakertoimen epävarmuus jyrkimmän ja loivimman suoran menetelmällä.
+:::
+
 Pohdi sitten luotettavuutta konkreettisesti: mitkä olivat suurimmat epävarmuuden lähteet, olivatko ne satunnaisia vai systemaattisia, ja mihin suuntaan ne olisivat muuttaneet tulosta? Hiuksen paksuus vaihtelee saman hiuksen eri kohdissa ja eri hiusten välillä: mitä tuloksesi silloin kertoo? Miten parantaisit mittausta?
 
 ## Johtopäätökset
