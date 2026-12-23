@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 30df2aa72869a33e
+CONTENT-HASH: c3e476b4413e03b1
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] Coulomb figure (fig-9) — the dimension line runs through the label r, which reads as struck through (pre-existing) — interrupt the line at the label or move r above it.
+- [Minor] sim-390 — two closed boxes named "Assumptions of the model…" (pre-existing) — keep one or rename.
 
 ## Checked
-- Delta: opened fy6-10-top-390 and fy6-10-stage-herata-390. The new hook wording ("that is not charged") reads naturally, matches between heading question and Pohdinta, and wraps cleanly; opening illustration intact.
-- The changed model-answer sentence (equal negative charge) is hidden until an answer is given: judged from the diff/source only; its maths is unchanged.
-- Unchanged figures, simulation and exercises not re-reviewed.
+batch delta review: fy6-10 sim-390, listed figures (fig-9 also enlarged), fig-row-1280, both changed sentences.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 5bebbed40988df73
+CONTENT-HASH: e009297051bb4851
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] solutions.md, table task (12-13) "Reading the table" — "read from the drawn line" refers to a line the page does not draw — "read from the line you have drawn".
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-12-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
-- Hint text diff of commit 91f30cc2.
-- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
+Own 390 px captures of the current preview/en page, answers, solutions and option feedback opened: fy6-12-L1-01, L1-06, L2-05. No KaTeX errors or clipping.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

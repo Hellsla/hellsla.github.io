@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c7a18c5aebecfdf1
+CONTENT-HASH: ac986b9fbac46e51
 
 ## Blocking
 (none)
@@ -8,7 +8,7 @@ CONTENT-HASH: c7a18c5aebecfdf1
 (none)
 
 ## Checked
-- Delta: fig-11..14 and 17-390, open-exercises-L2-1280 (the 10-19 graph pages), my own 390 px shots of the preview page: L2-11 with the 10^-7 N feedback opened (not in the packet captures) and the L2-05 graph-reading solution. New sentences and chain render cleanly, no clipping.
+- Delta (commit ca2e056400): own 360 px captures of preview en/fy6-10.html, L1-02 feedback for value 0.0002107 and L2-01 feedback for 0.4045; the earlier Major (plain k) is fixed. Earlier findings on unchanged text stand.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

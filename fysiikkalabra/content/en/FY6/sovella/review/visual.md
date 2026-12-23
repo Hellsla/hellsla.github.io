@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 09da182113cf9568
+CONTENT-HASH: 62888764831fc4c0
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] solutions.md s1b Answer — only E is boxed and the next line starts "And R_int ≈ 1.2 Ω, …". Both values stay visible together, so this does not block — start with words: "The source voltage is $E \approx …$ and the internal resistance $R_\text{int} \approx …$. The results are given …".
-- [Minor] fy6-s1-graph — the line beyond the last point (0.6–0.77 A) is solid — dash the extrapolation.
-- [Minor] s2 text, figure and solutions — the subscript in R_k comes from Finnish "kaapeli", while R_int and R_par were translated — consider R_c.
-- [Minor] solutions.md s4a Answer — the text after the box starts "(14.85 J), …" — "More precisely 14.85 J. Three significant figures …".
+- [Minor] tasks.json s1 text and solutions.md — "creep of the reading" is unusual and makes the sentence on drift velocity odd — "This slow change … is called drift of the reading. It is not the same thing as the drift velocity …".
+- [Minor] s1 — internal resistance is R_int here but R_s in the chapters and the example exam — use R_s.
+- [Minor] s1 graph at 360 px (model answer) — tick labels very small — a full-width figure on phones would help.
 
 ## Checked
-- own captures of preview/en/FY6-sovella.html, every box open: 390 px parts 1–45, all
-- 1280 px whole page, reduced (layout; the last part of the page is cut off in that overview)
-- fig-2 (graph; ΔI label now clear of the line), fig-3, fig-4 alone; fig-1 in the page
-- overlap, KaTeX-error and page-width probe at 390 and 1280 px: clean
+- Delta (commit ca2e056400): own 360 px captures of preview en/FY6-sovella.html, all details open: s4 b rubric row (the earlier Major, now re-broken and fits), s1 d rubric row and accepted-answer text; overflow and KaTeX-error probe clean. Earlier findings on unchanged text kept.
 
 ## Scores
-illustrations 4 · typography 4 · language 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

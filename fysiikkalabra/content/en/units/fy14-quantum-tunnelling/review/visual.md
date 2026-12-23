@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b3948e418133d401
+CONTENT-HASH: 6d921ab4799b160e
 
 ## Blocking
 - none
@@ -8,9 +8,9 @@ CONTENT-HASH: b3948e418133d401
 - none
 
 ## Checked
-- Delta review of `f811d9ee..HEAD`; captures current for the hash (stamp.txt).
-- `stage-tutki-390-1` (Taylor sentence and the figure below it) opened.
-- Own renders at 390 and 1280 px of the worked-example problem and the teacher's Apply line ("electron diffraction"), 390 viewed; no overflow or KaTeX error.
+- Delta, round 2; capture stamp matches the hash.
+- stage-sovella-390-2 and -1280-2: both values sit in the answer box on two aligned rows; the explanation below starts as a full sentence; no overflow.
+- stage-sovella-390-1 and -1280-1: the opened solution and layout around it intact.
 
-## Scores
+## Scores (not re-judged)
 illustrations 5 · typography 5 · Finnish (English wording) 5 · accessibility 5

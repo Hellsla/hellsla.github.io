@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 84919f4dac6d2810
+CONTENT-HASH: faa67adc4eee7c81
 
 ## Blocking
 
 ## Polish
+- exercises.json L1-02, hint for 0,0002107: "Vakio $k$ sisältää metrin" — the metre is in the unit of the constant; the fi-easy wording ("Vakion $k$ yksikössä on metri, joten etäisyys sijoitetaan metreinä") is more exact.
 
 ## Checked
-- Delta only: the L2-11 feedback, the L2-05 solution text and the figure ids the packet lists.
-- L2-11: $F = 8{,}21\cdot10^{-8}\,\text{N}$ recomputed. The coefficient 8,2 is over 3 ($\sqrt{10} \approx 3{,}2$), so rounding up to $10^{-7}\,\text{N}$ is right.
-- L2-11: the same rule gives the other choices, $8{,}2\cdot10^{-12}$ (−11), $8{,}2\cdot10^{-10}$ (−9) and $8{,}2\cdot10^{-4}$ (−3). Exactly one choice is correct.
-- L2-05: a least-squares line through the origin gives $5{,}50\cdot10^{-6}\,\text{N}\cdot\text{m}^2$; the point (2000; 11,0) lies on it and gives $5{,}5\cdot10^{-6}$ and $q = 24{,}7\,\text{nC}$. The slope is read from the fitted line, and the origin is justified.
-- pick-wool figures (code): 0, 6 minus, 6 plus and 3 plus signs against the rod's 6 minus signs; each matches its choice, and only the equal positive one conserves charge.
-- check-graph: 8,99; 5,06; 3,24; 2,25 and 1,00 mN fit 30 nC charges.
-- ex-pari: 20·20 nC² and 20·80 nC² give 4,0 mN at 3,0 cm and 6,0 cm, so the answer 80 nC holds.
+- Delta only: the mistake hints added since the passed version, and commit ca2e056400 ($k$ set as a symbol in L1-02).
+- All 17 mistake values and their 13 answers recomputed from the task texts with k = 8,988 · 10⁹ N·m²/C²; all match.
+- Each hint names the error that gives its value: r instead of r² (L1-02, L1-05, L1-09, L2-02, L2-07, L2-09), centimetres left in (L1-02), square root missing (L2-01), inverted ratio (L2-02), charge sharing (L2-03), mass used as weight (L2-04), one force only (L3-01), wrong charge as origin (L3-03), wrong region (L3-04), half the distance (L3-05).
+- No mistake value is inside its answer's tolerance.
 - Hash the same at the start and at the end.

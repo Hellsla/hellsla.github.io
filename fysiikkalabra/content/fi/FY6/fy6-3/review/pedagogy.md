@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 074e6e8406df310b
+CONTENT-HASH: e4fece0a80af23d1
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Diff (inquiry.json siirto, mallivastaus): "kaksi kertaa pidemmällä johtimella on kaksinkertainen resistanssi" korjaa verbittömän lauseen; kielioppi kunnossa.
-- Fysiikka ja päättelyketju (R = ρl : A, pidempi johdin, suurempi resistanssi) ennallaan.
-- Malli vastaa yhä kriteerejä; mitään uutta ei paljastu ennen opiskelijan vastausta.
+- batch delta review: the five Pohjatiedot rows (curriculum.json prior map) are clear, match the lesson's prerequisites and give no answer away.

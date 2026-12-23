@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d29b62a71b4cdbe7
+CONTENT-HASH: 5f669ef0ff335019
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] inquiry.json optional task 4, model answer — "the voltage drop $U = RI$ in the cord is the greater, the greater the resistance of the cord is" is clumsy; suggest "the greater the resistance of the cord, the greater the voltage drop $U = RI$ in it."
+- [Minor] sim-390 — two closed boxes "Assumptions of the model and explanation" and "Assumptions of the model" (pre-existing) — keep one or rename the first.
 
 ## Checked
-- Delta: inquiry.json only, the criterion line and the model answer of the optional explanation task 4 (wording, with $U = RI$ and the unchanged $R = \rho l : A$ and $1.7 \cdot 10^{-8}\,\Omega\cdot\text{m}$).
-- Opened fy6-3-open-tarkista-1280-3 and -4: the optional task 4 is collapsed in the capture, so the changed text itself was judged from the source. The page layout around it, the self-assessment buttons and the maths on the page survived with no clipping.
-- Figures and sim are untouched by the diff and were passed earlier. Not reopened.
+batch delta review: fy6-3 sim-390, listed figures (fig-1 to 9, 15), fig-row-1280.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

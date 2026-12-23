@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 77beee5c34bede61
+CONTENT-HASH: 10437d2b5cb83f52
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Koe 2:n intro: "suurempi kuin pienemmän vastuksen resistanssi" on kieliopillinen ja selkeä; ei paljasta vastausta.
-- lesson.md: "aina vähintään 100 Ω" on täsmällinen ja sopii kuvaajaan.
-- Muu oppitunti ennallaan.
+- Learning path, activities, staged example and figures (captures) against the packet.
+- Feedback does not disclose answers before the student acts; Finnish (selkosuomi) readable.

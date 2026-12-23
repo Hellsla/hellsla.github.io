@@ -131,7 +131,7 @@
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "Ääriviivan kulmakerroin poikkeaa sovitetun suoran kulmakertoimesta $\\tfrac{2 \\cdot 0{,}02\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}08\\,\\Omega$. Pelkän hajonnan perusteella $R_\\text{s} = (1{,}20 \\pm 0{,}08)\\,\\Omega$."
+              "detail": "Jyrkimmän mahdollisen suoran kulmakerroin poikkeaa sovitetun suoran kulmakertoimesta $\\tfrac{2 \\cdot 0{,}02\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}08\\,\\Omega$. Pelkän hajonnan perusteella $R_\\text{s} = (1{,}20 \\pm 0{,}08)\\,\\Omega$."
             },
             {
               "text": "Ehdotin parannusta, joka vähentää pariston purkautumisen vaikutusta. Virrat voi esimerkiksi mitata satunnaisessa järjestyksessä, tai sarjan voi toistaa käänteisessä järjestyksessä.",
@@ -509,7 +509,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\\begin{aligned} W_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\cdot (220\\,\\text{V})^2 \\\\ &= 7{,}99\\,\\text{J} \\end{aligned}$$ ja $$\\begin{aligned} \\Delta W &= 14{,}85\\,\\text{J} - 7{,}99\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$. Tai: $\\Delta W = 0{,}462 \\cdot 14{,}85\\,\\text{J} = 6{,}86\\,\\text{J}$."
+              "detail": "$$\\begin{aligned} W_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\quad \\cdot (220\\,\\text{V})^2 \\\\ &= 7{,}99\\,\\text{J} \\end{aligned}$$ ja $$\\begin{aligned} \\Delta W &= 14{,}85\\,\\text{J} - 7{,}99\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$. Tai: $\\Delta W = 0{,}462 \\cdot 14{,}85\\,\\text{J} = 6{,}86\\,\\text{J}$."
             },
             {
               "text": "Vertasin energian osuutta (noin $46\\,\\%$) jännitteen pienenemiseen (noin $27\\,\\%$). Kirjoitin, että energia riippuu jännitteen neliöstä.",

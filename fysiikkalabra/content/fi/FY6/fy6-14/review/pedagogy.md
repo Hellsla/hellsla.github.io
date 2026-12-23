@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 0573260dcf9819c2
+CONTENT-HASH: 07d1290a93689b79
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:157 — the reworded sentence and the tarkistus-3 model answer say the extra voltage "jäi pariston sisäisen resistanssin ja johtojen yli". This is physically correct. A student may ask why the LED voltage stays near 2 V while the extra voltage goes to the wires — one clause in the model answer would close it ("LEDin jännite pysyy lähes $2\,\text{V}$:ssa"). Optional.
+- lesson.md:107 — a long paragraph whose last sentence repeats the filament-lamp remark of line 17 — delete ”Hehkulampun langan resistanssi kasvaa … virtaansa.” and start a new paragraph at ”Siksi LEDin virtaa on rajoitettava”.
+- inquiry.json:121 — prediction 1 asks about 3,0 to 6,0 V but koe 1 does not suggest 6,0 V — ”esimerkiksi $2{,}0$, $3{,}0$, $6{,}0$ ja $9{,}0\,\text{V}$” (check the model answer's numbers still match).
+- inquiry.json:121 — at 9,0 V the sim warns of LED overload (21 mA) and neither intro nor model answer says why — add ”Mallin varoitus kertoo, että LEDin suurin suositeltu virta ylittyy.”
+- inquiry.json:249 — koe 3, the only test of prediction 2 and of the solar-cell goal, sits inside ”Lisää tutkittavaa” — mark it a core task so it shows instead of koe 2.
+- inquiry.json:568 — tarkistus 2 reuses the panel curve whose maximum (5,0 V) the theory figure marks, so it can be answered from memory — use a panel with different values.
 
 ## Checked
-- Round-2 changes: two reworded sentences (lesson line 157, tarkistus-3 model) and the sim arrowheads. The wording now fits the Kirchhoff story (U = U_R + U_D) and removes the earlier false "almost the whole 4.5 V across the LED".
-- Before/after composite (LED, blue LED overload, reverse diode, solar; 360, 390, 1280 px): same texts, positions and behaviour. The full-size violet arrowheads are clearer. Direction does not rely on colour alone (I, U_R, U_D labels, arrowheads).
-- The opening question (why the LED lights one way only, why it needs a resistor, what limits the solar panel's power) is answered in order by Ydinajatus and Kaava.
-- The slot's goals are met, and semiconductor materials are kept minimal as the täsmennys requires.
-- Predictions can be refuted by the sim: koe-1 (LED voltage almost constant) and koe-3 (power maximum at about 27 Ω). Wrong options' feedback repairs the misconception with model values.
-- Variables are locked in every experiment. Koe-5 and the reflect item are optional, so the core path fits one hour.
-- Worked example staged one step per stage and not repeated in the exercises. The R = U:I and diode-as-resistor misconceptions are covered. The exit ticket tests the core ideas.
-- The tarkistus-2 figure is needed to answer, and its description gives the data without the answer.
-- Finnish and glossary terms correct. Exercises not judged (reviewed apart).
-- Round-1 polish items (readout note in LED mode, grey reference curve) were not found in the current text or sim files, so I dropped them.
+- Opening question answered (diode direction, resistor, filament lamp); goals match the slot, semiconductors stay components.
+- Predictions come before evidence; koe 1 and koe 3 can refute the wrong options; feedback repairs each misconception.
+- Variables locked and named; sim readouts and controls legible at 390 px; explanations behind closed boxes.
+- Theory figures sit beside their text, legible at 390 px; colour is paired with labels or line style.
+- Worked example staged, symbolic first; transfer task has three hints, three real mistakes and a full solution.
+- Checks and exit ticket test the core ideas; Finnish is clear and matches the glossary.

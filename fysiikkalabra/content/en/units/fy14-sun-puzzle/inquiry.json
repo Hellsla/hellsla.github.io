@@ -58,7 +58,7 @@
     },
     {
      "text": "A few million years",
-     "feedback": "The calculation gives only about $5000$ years: $M \\cdot 32.5\\ \\text{MJ/kg} : L \\approx 1.7 \\cdot 10^{11}\\ \\text{s}$. The Sun is so powerful that even its huge mass of coal would burn quickly."
+     "feedback": "The calculation gives only about $5000$ years: $M \\cdot 32.5\\ \\text{MJ/kg} : L$ $\\approx 1.7 \\cdot 10^{11}\\ \\text{s}$. The Sun is so powerful that even its huge mass of coal would burn quickly."
     },
     {
      "text": "A few billion years",
@@ -347,7 +347,7 @@
     {
      "text": "about $0.03\\ \\%$",
      "correct": true,
-     "feedback": "Right: $4.3 \\cdot 10^{9}\\ \\text{kg/s} \\cdot 1.45 \\cdot 10^{17}\\ \\text{s} = 6.2 \\cdot 10^{26}\\ \\text{kg}$, and $6.2 \\cdot 10^{26} : 2.0 \\cdot 10^{30} = 0.0003 = 0.03\\ \\%$."
+     "feedback": "Right: $4.3 \\cdot 10^{9}\\ \\text{kg/s} \\cdot 1.45 \\cdot 10^{17}\\ \\text{s}$ $= 6.2 \\cdot 10^{26}\\ \\text{kg}$, and $6.2 \\cdot 10^{26} : 2.0 \\cdot 10^{30}$ $= 0.0003$ $= 0.03\\ \\%$."
     },
     {
      "text": "about $3\\ \\%$",

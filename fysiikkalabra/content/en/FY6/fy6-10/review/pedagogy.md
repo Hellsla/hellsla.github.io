@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 30df2aa72869a33e
+CONTENT-HASH: c3e476b4413e03b1
 
 ## Blocking
 
 ## Polish
-- inquiry.json:214 (koe-2 intro) — the model answer now says $q_2$ was changed to a negative charge of the same magnitude, but the intro only asks for some negative charge, so the student's table may show a different force — write "finally try a negative charge of the same magnitude ($-20\,\text{nC}$)".
+- content/en/FY6/fy6-10/lesson.md coulomb figure — the label r sits on the dimension line and looks struck through at 390 px; move it just below the line.
 
 ## Checked
-- Scope: the delta (hook question, lesson opening question, johtopäätös model answer); the rest as approved.
-- "the wall is not charged" is accurate (the wall is neutral yet polarised), matches the hook text, and discloses no answer.
-- "Same magnitude" makes the model answer's claim (force unchanged, spheres attract) correct.
-- Language of the changed sentences is correct; no effect on workload, figures or layout.
+- Predictions 1 and 2 are refuted or confirmed by koe-1 and koe-2; prediction 3 is closed by the theory on polarisation.
+- Sim, option figures, theory figures, check graph and staged example viewed: legible.
+- Feedback names each misconception; computed values in solutions check out.

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 86f7d1dbadcfe8ae
+CONTENT-HASH: fb179a5af8d62bce
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md fy2-5-L1-10 Järkevyys — "oppitunnin energiatikapuut" refers to a lesson figure the brief does not show, and "oppitunnin" is a wrong word for a student (use a chapter name); say instead "bensiinitankillinen sisältää noin $1{,}6\,\text{GJ}$ (luvun *Polttoaineet ja lämpöarvo* vertailu)" or drop the parenthesis.
-- exercises.json fy2-5-L1-10 — the feedback says "noin $1500\,\text{MJ}$", elsewhere $1600\,\text{MJ}$ (38 kg · 40 = 1520, rounds to 1500; the solution gives 1,6·10^3); harmless, but one value in both places would avoid confusion.
+- exercises.json fy2-5-L1-04 — kaksi vaihetta ja yhtälön ratkaiseminen sopivat paremmin tasolle 2 — siirrä tehtävä tai lisää ensin kysymys 'Kuinka paljon energiaa bensiinistä vapautuu?'.
+- exercises.json fy2-5-L1-04 — alkaa pelkällä 'Poltetaan' ilman arkitilannetta — lisää lyhyt tilanne.
+- exercises.json:58 — 'Bensiinin liekin lämpötilaa kuvaa luku $43$.' on kankea — 'Luku $43$ kertoo bensiinin liekin lämpötilan.'
 
 ## Checked
-- Previous Polish done: the Järkevyys line is added; it checks out: 50 l at 6 l/100 km gives about 830 km, so "noin 800 km" is fair.
-- Feedback fix: 500 l is 3,1 barrels of 159 l, so "yli kolmen öljytynnyrin verran" is right. The "megajoulejaa" slip is corrected to "megajoulea".
-- Solution "Tarkempi lasku" now says E ≈ 1,6·10^3 MJ instead of 1627,5: consistent with the rounding rule.
-- Level, context and task order unchanged. The hash is the same at start and end.
+- Tehollisen lämpöarvon uusi selitys (vesihöyryn tiivistymislämpöä ei lasketa mukaan) on oikein ja tarpeeksi selkeä.
+- Lämpöarvon mallivastaus ja hyväksymisraja (noin ±4 %) ovat selviä.
+- Rest of the diff judged in context; teacher-approved text changes not re-judged.

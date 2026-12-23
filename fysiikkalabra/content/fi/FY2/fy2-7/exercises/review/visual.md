@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0ec402d6d106dd02
-SCOPE: delta added-exercise from d6e6786768630175 base 16be6589b711
+CONTENT-HASH: 1f73c08e0f2b63a1
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] exercises.json, reasoning option "vuoden sekunneilla 3,2·10^7 s" — slightly clipped — "vuoden sekuntimäärällä".
 
 ## Checked
-- fy2-7-open-exercises-L2-1280-14.png (fy2-7-L2-11 Arvio päässä, Tarkempi lasku, Vastaus, Järkevyys): the earlier "Joulut ovat pieniä" is now "Joule on pieni yksikkö … gigajoulea"; formulas set correctly, no clipping. Task text and feedback read from the packet; set still reads as one.
+- 390 px: the reasoning fieldset with all four reworded options (two commits, feedback open), formulas and units wrap without overflow.
+- 390 px: the reworded task text ("Suuren asunnon") and the two reworded loss feedbacks.
+- contact-1 (page layout).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

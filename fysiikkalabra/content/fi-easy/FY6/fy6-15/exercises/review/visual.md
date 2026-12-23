@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 38e26b6e171d486a
+CONTENT-HASH: ca92a829568f9453
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta: only the wrong-answer hints of commit 91f30cc2; the packet's other differences belong to the base pull request and were not judged.
-- Opened fi-easy-fy6-15-1.png (390 px, each changed hint triggered in the built page): rendering, units, decimal comma, clipping, overflow, plain Finnish.
-- Standard page captures not remade (hints are not visible in them).
+- Delta: own 360 px captures of the built cards L1-01, L2-07, L2-09, L3-04, L3-05 with answers and solutions open (rendering, clipping, figures, Selkeä suomi of the changed text). Also opened: changed task texts L1-09, L2-06, L2-08, L3-04.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

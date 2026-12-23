@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 84919f4dac6d2810
+CONTENT-HASH: faa67adc4eee7c81
 
 ## Blocking
 (none)
@@ -10,7 +10,5 @@ CONTENT-HASH: 84919f4dac6d2810
 - content/fi/FY6/fy6-10/exercises/exercises.json:360 — "eikä se vastaa mitään vaihtoehtoa" paljastaa vastauksen poissulkemalla (edellisen kierroksen huomio). — poista lauseen loppu.
 
 ## Checked
-- Delta: the new feedback sentence is correct and in good Finnish.
-- Slope reading in solutions.md from a far point of the fitted line (11,0 mN : 2000 m^-2) is easy to follow.
-- Option figures of L1-06 read at 360 px (charges as signs, labelled rod and wool).
-- Graph figures (F-r points, pairs A and B) read in the captures; labels beside colour.
+- Delta only: L1-02 unit feedback change is typography ($k$ in math), meaning unchanged.
+- Polish items carried over; their lines are untouched by this diff.

@@ -18,7 +18,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.08426, "feedback": "Coulombin laissa etäisyys on toisessa potenssissa. Tarkista kaava."},
-        {"value": 0.0002107, "feedback": "Tarkista etäisyyden yksikkö. Vakio k sisältää metrin."}
+        {"value": 0.0002107, "feedback": "Tarkista etäisyyden yksikkö. Vakio $k$ sisältää metrin."}
       ]
     },
     {

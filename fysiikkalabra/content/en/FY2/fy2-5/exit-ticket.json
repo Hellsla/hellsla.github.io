@@ -2,5 +2,9 @@
   {
     "q": "How much energy is released when $5.0\\,\\text{kg}$ of air-dried firewood ($H = 15\\,\\text{MJ/kg}$) is burnt?",
     "a": "$E = Hm = 15\\,\\text{MJ/kg} \\cdot 5.0\\,\\text{kg} = 75\\,\\text{MJ}$."
+  },
+  {
+    "q": "The efficiency of a boiler is $85\\,\\%$. How much useful energy is obtained from $10\\,\\text{kg}$ of pellets ($17\\,\\text{MJ/kg}$), and why is it less than the energy released?",
+    "a": "The energy released is $E = Hm = 17\\,\\text{MJ/kg} \\cdot 10\\,\\text{kg} = 170\\,\\text{MJ}$, and the useful energy is $170\\,\\text{MJ} \\cdot 0.85 \\approx 1.4 \\cdot 10^{2}\\,\\text{MJ}$. The rest goes into the surroundings with the flue gases."
   }
 ]

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9cf8680524ffbe81
+CONTENT-HASH: 71699ca0a6dca766
 
 ## Blocking
 (none)
@@ -8,7 +8,6 @@ CONTENT-HASH: 9cf8680524ffbe81
 (none)
 
 ## Checked
-- Reviewed only commit 91f30cc2 (wrong-answer hints, `mistakes`) against the fi-easy task and the standard fi hint of the same task.
-- Each new hint keeps the meaning of the fi hint, points to the error in plain language and does not state the answer.
-- Other differences in the packet diff belong to the base pull request, reviewed by another session: not judged or reported; no screenshots for them.
-- Hash unchanged at start and end.
+- Delta only: the order-of-magnitude definition sentences in L1-10.
+- The new rule matches the model solution (15 kV, factor 1,5 is under 3, so 10^4 V) and the keyed option.
+- The wording is clear easy Finnish and does not disclose the answer.

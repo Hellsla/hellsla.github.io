@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 591097b8429e37d0
+CONTENT-HASH: f0c5c8a5863f6d1b
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Delta: lesson.md, "over" changed to "at least $100\,\Omega$" in the paragraph above the total-resistance graph.
-- Opened fy6-4-theory-1280-2: the sentence is correct, natural English, the LaTeX quantity renders, and the formula boxes and graph below are intact.
+batch delta review: fy6-4 sim-390, fig-1 to fig-6-390, fig-row-1280, the changed total-resistance sentence.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

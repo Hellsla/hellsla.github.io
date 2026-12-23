@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e0fe3fca5fd51cf7
+CONTENT-HASH: 373a33281eb720d3
 
 ## Blocking
-None.
 
 ## Polish
-None.
+
 
 ## Checked
-- Scope: only commit 91f30cc2 (wrong-answer hints in exercises.json).
-- Every new or changed wrong-answer hint read against its task, trigger value and the Finnish hint: points to the error without stating the answer, plain English, same meaning.
-- Other differences in the packet's diff belong to the base pull request (reviewed by another session): not judged, no captures taken.
+- Effective value and power factor replaced by "calculated as for a direct voltage" consistently in task and solutions; symbols I_f and I_c consistent.
+- L3-04 (20 A) and L3-05 (6.1 kOhm): limit values rounded to the safe side with the reason; both inside the answer tolerance.

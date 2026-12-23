@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4103c7faa5346bb3
+CONTENT-HASH: 259b20cab565b718
 
 ## Blocking
 (none)
 
 ## Polish
-1. "lasku on mutkikkaampi": selkokielessä "vaikeampi" olisi tutumpi sana.
+- content/fi-easy/FY6/fy6-7/inquiry.json (virhe feedback) — "Watit kertaa minuutit ei ole kilowattitunteja." — "Watit kertaa minuutit eivät ole kilowattitunteja."
+- content/fi-easy/FY6/fy6-7/lesson.md (Tiivistelmä) — the condition reads as a fact — "Kun laite toimii samalla teholla, sen käyttämä sähköenergia on $E = Pt = UIt$."
 
 ## Checked
-- batch delta review: the simplified mains-voltage text is short, clear and leads into I = P : U; no leftover use of the removed terms; hero and kWh pictures viewed.
+- Learning path, activities, staged example and figures (captures) against the packet.
+- Feedback does not disclose answers before the student acts; Finnish (selkosuomi) readable.

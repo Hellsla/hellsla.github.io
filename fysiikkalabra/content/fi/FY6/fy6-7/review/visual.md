@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ef7bca9d27729b30
+CONTENT-HASH: f46211d11a097952
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] lesson.md, the changed mains paragraph: "Tässä kurssissa" is unidiomatic; write "Tällä kurssilla".
+- none
 
 ## Checked
-- batch delta review: fig-1..3-390, fig-row-1280, theory-1280-1/2; the new mains paragraph reads and renders cleanly.
+batch delta review: Pohjatiedot box (2) opened at 390; figs and fig-row-1280.

@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 5bebbed40988df73
+CONTENT-HASH: e009297051bb4851
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- content/en/FY6/fy6-12/exercises/solutions.md L2-05 — "A point is read from the drawn line" but no step draws it, and 5.02 V/cm is read while 5.013 is substituted. Fix: "Plot the points and draw a line through the origin; a point read from it, for example (5.0 cm; 25.1 V), gives k = 5.02 V/cm, and U = 30.1 V either way."
 
 ## Checked
-- Scope: only commit 91f30cc2 (wrong-answer hints in exercises.json).
-- Every new or changed wrong-answer hint read against its task, trigger value and the Finnish hint: points to the error without stating the answer, plain English, same meaning.
-- Other differences in the packet's diff belong to the base pull request (reviewed by another session): not judged, no captures taken.
+- Feedback on the negative charge is clearer; extra digits in L1 do not change the answer.

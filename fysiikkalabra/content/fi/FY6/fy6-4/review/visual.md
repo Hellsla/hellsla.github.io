@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: da84e1ff249f8cbe
+CONTENT-HASH: 1d3081325e111496
 
 ## Blocking
 - none
@@ -8,8 +8,4 @@ CONTENT-HASH: da84e1ff249f8cbe
 - none
 
 ## Checked
-- Delta (the R2-greater-than-zero sentence): fy6-4-theory-1280-2.
-- The sentence reads clearly, LaTeX renders, and the formula boxes and the graph below keep their layout.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: Pohjatiedot box (3) opened at 390; sim, figs and fig-row-1280.

@@ -1,20 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 890f2ffcdce07c5e
+CONTENT-HASH: 3297d033d041c91f
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] solutions.md s1b Vastaus — only E is boxed and the next line starts "Ja R_s ≈ 1,2 Ω, …" — start with words: "Lähdejännite on … ja sisäinen resistanssi …".
-- [Minor] solutions.md s4a Vastaus — the text after the box starts "(14,85 J), …" — "Tarkemmin 14,85 J. Kolme merkitsevää numeroa, koska …".
-- [Minor] fy6-s1-graph — the line beyond the last point (0,6–0,77 A) is solid — dash it like the extrapolation to the U axis.
-- [Minor] solutions.md s4c Vastaus — "kuten keston 1,0 ms tarkkuus" is awkward — "kuten kestossa 1,0 ms".
-- [Minor] solutions.md s3, Yleisiä virheitä — straight quotes "häviävän", "hukkuvan" — use Finnish ”häviävän”, ”hukkuvan”.
+- [Minor] solutions.md s4 c Vastaus: "kuten keston $1{,}0\,\text{ms}$ tarkkuus" — write "kuten kestossa $1{,}0\,\text{ms}$".
+- [Minor] solutions.md line 308: the quoted tick "*Vertasin energian osuutta (noin…*" leaves a bracket open — cut before the bracket.
+- [Minor] solutions.md s4 a: the precision text after the boxed answer starts "($14{,}85\,\text{J}$), kolme…" — write "Tarkemmin $14{,}85\,\text{J}$; kolme…".
 
 ## Checked
-- FY6-sovella-fig-1 to fig-4-390: circuits, graph and field figure legible, consistent, nothing clipped.
-- FY6-sovella-page-390 parts 1–44 (side by side): tasks, model answers, common mistakes and rubrics.
-- contact-9 and contact-10: 1280 px layout.
+- Delta (commit ca2e056400): own 360 px captures of preview FY6-sovella.html, all details open: s1 d rubric row, s1 "Hyväksytään myös" and s4 b rubric row. The "ääriviiva" Major and the s4 b overrun are fixed; overflow and KaTeX-error probe clean. Earlier findings on unchanged text kept.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

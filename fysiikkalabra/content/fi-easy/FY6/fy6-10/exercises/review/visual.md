@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 541078c72d7df091
+CONTENT-HASH: c8f88dc542a7a393
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] exercises.json L1-02, L1-05, L1-09, L2-02, L2-09 feedback — "etäisyys on potenssissa kaksi" — "Coulombin laissa etäisyys korotetaan toiseen potenssiin."
+- [Minor] L2-07 — "Opiskelija" while FY6 9 says "oppilas" — use one word.
 
 ## Checked
-- Delta: fig-11..14 and 17-390, open-exercises-L2-1280 (the 10-19 graph pages), my own 390 px shots of the preview page: L2-11 with the 10^-7 N feedback opened (not in the packet captures) and the L2-05 graph-reading solution. New sentences and chain render cleanly, no clipping.
+- Delta (commit ca2e056400): own 360 px captures of preview fi-easy/fy6-10.html, L1-02 feedback for value 0.0002107 and L2-01 feedback for 0.4045; both earlier Majors are fixed; k, r² and r render as maths. Earlier findings on unchanged text stand.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

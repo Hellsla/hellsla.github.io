@@ -45,7 +45,7 @@ Efficiency is the share of useful energy in the energy taken by the device. Effi
 The values in the table are typical rounded values, not measurements of any particular device. The real efficiency depends on the model of the device and on the way it is used. The value for the petrol engine is typical for steady motorway driving; in city driving and at other small loads the efficiency is clearly lower. The efficiency of an electric motor changes little when it runs close to the power it was designed for.
 
 ```pysahdy
-A manufacturer claims that a device has an efficiency of $120\,\%$. Why cannot the claim be true?
+A manufacturer claims that a device has an efficiency of $120\,\%$. Why can the claim not be true?
 ---
 Energy is conserved, so a device cannot give more useful energy than it takes in. That is why efficiency is at most $100\,\%$.
 ```
@@ -75,7 +75,7 @@ E_\text{o} = E_\text{a} + E_\text{h}
 The same holds for powers, $P_\text{o} = P_\text{a} + P_\text{h}$. When the efficiency is known, the useful energy is $E_\text{a} = \eta \cdot E_\text{o}$ and the energy taken is $E_\text{o} = \tfrac{E_\text{a}}{\eta}$.
 
 ```pysahdy
-A device takes in energy $50\,\text{J}$ and gives useful energy $20\,\text{J}$. How much is lost, and what is the efficiency?
+A device takes in $50\,\text{J}$ of energy and gives $20\,\text{J}$ of useful energy. How much is lost, and what is the efficiency?
 ---
 The losses are $E_\text{h} = 50\,\text{J} - 20\,\text{J} = 30\,\text{J}$.
 The efficiency is $20\,\text{J} : 50\,\text{J} = 0.40$, or $40\,\%$.

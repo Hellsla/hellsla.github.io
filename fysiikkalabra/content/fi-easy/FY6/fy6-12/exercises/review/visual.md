@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b79f5aa8205ecf05
+CONTENT-HASH: f27bda8af7023d1d
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] fy6-12-L2-04 — '½' is a plain character — `$\tfrac{1}{2}$`.
+- [Minor] fy6-12-L2-05 "Taulukon tulkinta" at 360 px — the line $k = 25{,}1\,\text{V} : 5{,}0\,\text{cm} = …$ renders noticeably smaller than the text around it — put it in its own aligned display.
 
 ## Checked
-- Delta: only the wrong-answer hints of commit 91f30cc2; the packet's other differences belong to the base pull request and were not judged.
-- Opened fi-easy-fy6-12-1.png (390 px, each changed hint triggered in the built page): rendering, units, decimal comma, clipping, overflow, plain Finnish.
-- Standard page captures not remade (hints are not visible in them).
+- Delta: own 360 px captures of the built cards L1-01, L2-05 with answers and solutions open (rendering, clipping, figures, Selkeä suomi of the changed text). 
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

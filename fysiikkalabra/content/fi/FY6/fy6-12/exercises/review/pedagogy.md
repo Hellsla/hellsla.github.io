@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 6ff87d0c5367655b
+CONTENT-HASH: 956cb8f6259a527a
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- exercises/solutions.md:164 — ”Piirretyltä suoralta” but the solution never says to draw it — ”Piirretään pisteet $(x, V)$ koordinaatistoon ja sovitetaan niihin origon kautta kulkeva suora. Suoralta luetaan piste, esimerkiksi …”.
 
 ## Checked
-- Commit 91f30cc2 only: 10 hints in 9 tasks; other packet differences belong to the base pull request and were not reviewed.
-- Each hint value traces to a plausible student slip that the hint addresses.
-- No hint states the answer; each points to a quantity, unit, step or relation to check.
-- No hint value is close to the accepted answer or collides with a different hint.
-- Finnish is understandable for upper secondary students.
+- L1-01: one more digit in the intermediate value; answer unchanged.
+- L2-05: reading a point from the line matches the task's two allowed methods; result 30,1 V unchanged.

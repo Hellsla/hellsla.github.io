@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 86f7d1dbadcfe8ae
-SCOPE: delta added-exercise from b8b4d9fcc99f9088 base 16be6589b711
+CONTENT-HASH: 17e6707b82b10dd2
 
 ## Blocking
+None.
 
 ## Polish
+- solutions.md L3-05 Sijoitus — the difference of the unrounded masses is 937 kg, but the line shows 3429 - 2491 = 938 kg; the task tells students to use unrounded masses. Write 937 kg (the answer 940 kg is unchanged).
 
 ## Checked
-- Hash 86f7d1dbadcfe8ae at the start and the end (`--exercises --lang fi-easy`).
-- Delta only: fy2-5-L1-10 (added). Round 1 blocking item fixed: the solution now ends with a Järkevyys step that checks against the lesson's energy ladder (about 1,6 GJ per tank) and against a range of about 800 km at 6 l/100 km (50 l gives 833 km). That is a real check.
-- Round 1 polish fixed: the correct-option feedback now says "noin 1500 MJ" (38 kg · 40 MJ/kg = 1520 MJ) and has no typo. The 500 l feedback says "yli kolmen öljytynnyrin verran" (500 : 159 = 3,1), which is correct.
-- Recomputed in one script with E = HρV: 43,4 · 0,75 · 50 = 1627,5 MJ, so the order of magnitude is 10^3 MJ. The extremes 40 l and 0,72 kg/l give 1250 MJ, and 60 l and 0,78 kg/l give 2031 MJ. Both are also 10^3.
-- Distractors: 5 l gives 163 MJ (10^2), 500 l gives 1,6·10^4 MJ (10^4), and the mass in grams gives 1,6·10^6 MJ (10^6). Exactly one option is correct, and each feedback names its own error.
-- answers.py runs and its decade asserts hold. The physics (E = Hm, with m = ρV from FY1) stays inside FY2. H = 43,4 MJ/kg (MAFY) differs from the table's 43 only by rounding (P9).
+- L1-04 (new task) recomputed: 43 · 1,0 / 10 = 4,3 kg; solved symbolically first; answers.py 4,3; tolerance fits; the check 10 · 4,3 = 43 MJ is real.
+- Heating values 43 and 10 MJ/kg are the lesson's.
+- The three shortened L1 distractors (temperature, 43 kg for 1 MJ, energy created) are each false, their feedback fits, one correct option.
+- L3-05 without the 75 % part: 3429, 2491 and 985 kg, difference 937,2 kg, 940 kg. Statement, solution parts a–c and answers.py agree; nothing refers to the removed part.
+- The oil explanation (40,6 : 15 = 2,7) is right.
+- Hash the same at the start and the end.

@@ -63,8 +63,8 @@
           "feedback": "Huolellinenkin rakentaminen voi vain pienentää häviöitä. Hyötysuhde lähestyy arvoa $100\\,\\%$ mutta ei ylitä sitä, koska hyötyenergiaa ei voi olla enemmän kuin otettua energiaa."
         },
         {
-          "text": "Väite on mahdollinen, jos laite muuttaa osan energiasta uudeksi energiaksi.",
-          "feedback": "Energiaa ei synny eikä katoa, vaan se muuttuu muodosta toiseen. Jos laite antaisi enemmän energiaa kuin se ottaa, energiaa syntyisi tyhjästä, mikä on mahdotonta."
+          "text": "Väite on mahdoton, koska energia säilyy ja hyötysuhde on siksi aina tasan $100\\,\\%$.",
+          "feedback": "Energia säilyy, mutta osa siitä muuttuu häviöiksi, joten hyötysuhde on yleensä alle $100\\,\\%$. Mahdoton on vain yli $100\\,\\%$."
         },
         {
           "text": "Väite on mahdollinen, jos laite käy pitkään, koska silloin hyötyenergia kasvaa.",
@@ -239,25 +239,25 @@
         "concept",
         "reasoning"
       ],
-      "answer": "Moottorin B hyötysuhde on suurempi: se muuttaa $80\\,\\%$ otetusta tehosta hyödyksi, moottori A vain $75\\,\\%$.",
+      "answer": "Moottorin B hyötysuhde on suurempi, koska sen häviöiden osuus otetusta tehosta on pienempi.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Moottorin B hyötysuhde on suurempi: se muuttaa $80\\,\\%$ otetusta tehosta hyödyksi, moottori A vain $75\\,\\%$.",
+          "text": "Moottorin B hyötysuhde on suurempi, koska sen häviöiden osuus otetusta tehosta on pienempi.",
           "feedback": "Oikein: $\\eta_\\text{B} = \\dfrac{400\\,\\text{W}}{500\\,\\text{W}} = 0{,}80$ ja $\\eta_\\text{A} = \\dfrac{1{,}5\\,\\text{kW}}{2{,}0\\,\\text{kW}} = 0{,}75$. Hyötysuhde vertaa hyötytehoa otettuun tehoon, ei kerro tehon suuruutta.",
           "correct": true
         },
         {
-          "text": "Moottorin A hyötysuhde on suurempi, koska se antaa suuremman hyötytehon.",
+          "text": "Moottorin A hyötysuhde on suurempi, koska sen antama hyötyteho on moninkertainen B:hen verrattuna.",
           "feedback": "Suurempi hyötyteho ei tarkoita suurempaa hyötysuhdetta. Hyötysuhde on hyötytehon osuus otetusta tehosta, ja A ottaa myös paljon enemmän tehoa."
         },
         {
-          "text": "Moottoreiden hyötysuhde on sama, koska kummankin häviöteho on $0{,}5\\,\\text{kW}$.",
+          "text": "Moottoreiden hyötysuhde on yhtä suuri, koska kummankin moottorin häviöteho on $0{,}5\\,\\text{kW}$.",
           "feedback": "Häviötehot ovat $2{,}0\\,\\text{kW} - 1{,}5\\,\\text{kW} = 0{,}5\\,\\text{kW}$ ja $500\\,\\text{W} - 400\\,\\text{W} = 100\\,\\text{W}$, eivät samat. Lisäksi hyötysuhteen ratkaisee häviön osuus otetusta tehosta, ei häviön suuruus."
         },
         {
-          "text": "Hyötysuhteita ei voi verrata, koska moottoreiden tehot ovat eri suuret.",
+          "text": "Moottoreiden hyötysuhteita ei voi verrata, koska niiden ottamat tehot ovat aivan eri suuret.",
           "feedback": "Hyötysuhde on suhdeluku, joten eri kokoisten laitteiden hyötysuhteet voi verrata. Juuri siksi suhdeluku on hyödyllinen."
         }
       ]
