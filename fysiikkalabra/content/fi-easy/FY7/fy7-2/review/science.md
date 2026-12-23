@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: d36ff2f99297d870
+CONTENT-HASH: 52565f8e60a263b2
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:221 — "Raon sähkökenttä kiihdyttää hiukkasta" mentions the gap before the text has said where it is — "Elektrodien välissä on rako. Raon sähkökenttä kiihdyttää hiukkasta".
+- inquiry.json (simulaatio, `model`; the same sentence is in content/fi) — the stated limit holds for launch speeds only: with E = 300 kV/m and B = 0 a proton launched at 2,0 · 10⁶ m/s reaches 4,1 · 10⁶ m/s, 1,4 % of c. The conclusion (classical mechanics is enough) stands. NYT: "Vauhdit ovat alle $1\\,\\%$ valon nopeudesta, joten klassinen mekaniikka riittää." -> UUSI: "Vauhdit ovat enintään noin $1{,}4\\,\\%$ valon nopeudesta, joten klassinen mekaniikka riittää."
+- lesson.md (Massaspektrometri) — reads as a definition, but isotopes also differ in neutron number and stability (the hook calls carbon-14 radioactive). NYT: "Isotoopit ovat saman alkuaineen atomeja, jotka eroavat toisistaan vain massaltaan." -> UUSI: "Isotoopit ovat saman alkuaineen atomeja, joiden ytimissä on eri määrä neutroneja. Siksi niiden massat ovat erilaiset."
 
 ## Checked
-- Judged the changes since the version passed earlier (git diff from commit 9aeae7cdca, review and exercise files excluded); the unchanged parts rest on the earlier PASS. Hash identical at the start and the end.
-- Hero: one magnet pole seen head-on, field into the page for positive ions, force on a rightward beam is upward: the drawn bend is right. The paths are circular arcs over the pole and straight tangents outside it, and the lighter isotope bends more. The alt text agrees.
-- Cyclotron, magnetic part: positive particle, field out of the page, so a particle moving right is pushed down: clockwise motion, as drawn (right D downwards, left D upwards).
-- Cyclotron, electric part: a rightward crossing agrees with the field drawn to the right; the field reverses every half revolution, so every crossing accelerates. No electric field is drawn inside the electrodes.
-- Cyclotron, radii: 50; 70.7; 86.6; 100; 111.8; 122.5, that is proportional to the square root of the number of crossings. This matches equal energy |q|U per crossing from rest and r = mv : (|q|B).
-- The new sentence (two accelerations per revolution) agrees with the photo caption, the statement that only the electric field adds energy, and the summary.
-- The earlier polish item on aurora nitrogen is fixed ("happiatomeihin ja typpimolekyyleihin").
-- The cyclotron (constant field, growing radius) and the ring accelerator in the next paragraph (growing field, constant radius) are kept apart.
+- Read in full: lesson.md, inquiry.json, exit-ticket.json, meta.json, figures.json, lesson-answers.py, sim-spec.md, sim.js.
+- Computed myself: force, radius and weight of the text's proton; r graph; worked example (3,00e5 m/s, 3,324e-26 kg, 20,01 u; neon-22 at 27,4 cm); kertaus and its distractors; virhe; siirto with both mistakes; tarkistus-3 with its mistake and the proton check; LHC energy; mass ratio 1837.
+- By hand only: exit ticket 3,0e5 m/s.
+- Simulation: own RK4 integration agrees with the page's simState (koe-1: 10,44 and 20,89 cm, speed unchanged; koe-2: deflection 0 for all four particles, 24,0 and 48,1 fN); field direction and charge sign flip the curve.
+- Predictions, checks and feedback: one correct option each; experiments isolate the varied parameter.
+- Figures viewed: force-dir, circle-path, r-graph, spectrometer, syklotroni, track-sign, four radius options: directions, equal opposite selector forces and radii right. The hero was partly covered in the capture; judged from its SVG.
+- Not judged: the exercise set and its figures; source documents (CERN) were not opened.

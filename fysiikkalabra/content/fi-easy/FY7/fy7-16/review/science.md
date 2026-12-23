@@ -2,16 +2,18 @@ VERDICT: PASS
 CONTENT-HASH: 46d2b151c166aab0
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md "Tiivistelmä", 2nd bullet — "käämien sisäenergiaksi" while the interpret solution says "käämien ja elektroniikan" — "käämien ja elektroniikan sisäenergiaksi".
-- inquiry.json:325 — "Lisäys verrataan johtolaturin energiaan" has the wrong case — "Lisäystä verrataan johtolaturin energiaan".
+- lesson.md (Miksi etäisyys ratkaisee) — in the charger figure the triangle is visible only in the right panel; the left one is hidden by the phone. NYT: "Vihreä kolmio näyttää kentän suunnan käämin keskellä." -> UUSI: "Oikeanpuoleisessa kuvassa vihreä kolmio näyttää kentän suunnan käämin keskellä."
+- exit-ticket.json (answer 2; the same wording is in content/fi) — "twice to a tenth" is unclear. NYT: "ja kaksi kertaa kymmenesosaan on sadasosa." -> UUSI: "ja kymmenesosan kymmenesosa on sadasosa."
 
 ## Checked
-- Judged the changes since the last report (commit 9a2334df62 to now, review and exercise files excluded); the rest stands on the earlier PASS. Hash identical at the start and the end.
-- Charger figure: flux steps of 1/6.5 of the 3 mm flux give six lines per side at 3 mm and 1.28, so one line per side, at 20 mm. "On each side of the centre line" in the alt text and the solution matches the drawing.
-- Voltage share 0.8692 : 4.404 = 19.74 %, compatible with one line of six.
-- Fibre: at most 0.18 dB/km gives at most 18 dB over 100 km and at least 1.58 % left; the lesson and the feedback now state both bounds the right way round. Halving over 16.7 km.
-- New mistake feedback: 40 % comes from 100 − 60 (exponent read as lost share), 94 % from 100 − 6 (decibels subtracted); both diagnoses are right, the correct value is 25.1 %.
-- Steel: some stainless steels are not ferromagnetic and need a ferromagnetic layer; the magnet test is right. The condition that induction heating does not require ferromagnetism is kept.
-- Prior cards (Faraday, eddy currents, total internal reflection and c/n, +10 dB, P = RI²) are right.
+- Read in full: lesson.md, inquiry.json, exit-ticket.json, lesson-answers.py, sim-spec.md, sim.js. Also meta.json in full; figures.json only in part (long alt texts cut at 900 characters).
+- Computed myself, coil model by a numerical Neumann integral (not the lesson's elliptic integrals): Φ0 = 0,501 µWb and e0 = 4,40 / 1,96 / 0,869 / 0,445 V at 3 / 10 / 20 / 30 mm; 19,7 % at 20 mm; half left at about 9 mm; radii 10–40 mm at 20 mm (0,285 … 1,25 at 35 mm, 1,23 V at 40 mm); best radius 20 mm at 3 mm.
+- Computed myself: charging data 47,3 % with its mistakes and 79,7 % misaligned; fibre 16,7 km, 1,6 %, 9,0 dB giving 13 %, graph ends 35 % and 16 %, delay 4,9 µs/km; worked example 0,0502 mW; siirto 0,775 mT with its three mistakes; tarkistus-2 25,1 %.
+- By hand only: virhe (1 %), exit ticket (20 dB), tarkistus-2's mistakes.
+- Simulation: simState on the page matches at all ten settings tried; both experiments isolate the varied parameter; no load, no ferrite and constant current are stated.
+- Mechanisms: eddy currents, skin layer and ferromagnetic base, glass not heated by induction, attenuation separate from total reflection; one correct option each.
+- Figures viewed: charger (six lines and one line, matching the flux ratio), hob (eddy current opposite to the coil), graph. The hero was partly covered in the capture.
+- Not judged: the exercise set and its figures; the Ravenscraft and Corning sources were not opened, their figures are taken as quoted.

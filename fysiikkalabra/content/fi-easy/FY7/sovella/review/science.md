@@ -1,22 +1,26 @@
-VERDICT: PASS
+VERDICT: FAIL
 CONTENT-HASH: d65544249047ee3d
 
 ## Blocking
-None.
+1. **A, fy7-s2 c).** The smallest speed is a "vähintään" limit, and the guardrails round such a value up. The exact value is 11,42 km/h. At 11 km/h the dynamo gives 5,8 V, so the task's own condition (at least 6,0 V) is not met. The fi source has the same answer.
+   - solutions.md, NYT: "$v_\text{min} \approx 3{,}2\,\text{m/s} \approx 11\,\text{km/h}$. Vastauksessa on kaksi merkitsevää numeroa, kuten lähtötiedoissa."
+     UUSI: "$v_\text{min} \approx 3{,}2\,\text{m/s} \approx 12\,\text{km/h}$. Vastauksessa on kaksi merkitsevää numeroa, kuten lähtötiedoissa. Pienin vauhti pyöristetään ylöspäin, jotta jännite varmasti riittää."
+   - tasks.json, s2 c, units_precision detail, NYT: "$v_\\text{min} \\approx 3{,}2\\,\\text{m/s} \\approx 11\\,\\text{km/h}$"
+     UUSI: "$v_\\text{min} \\approx 3{,}2\\,\\text{m/s} \\approx 12\\,\\text{km/h}$"
+   - tasks.json, s2 c, answer tolerance: 0.03 -> 0.06, so that 12 km/h is inside it. The accepted range 11–12 km/h in "Hyväksytään myös" can stay.
 
 ## Polish
-- fy7-s5 d, new accepted alternative (solutions.md): it earns the tick "separates the maxima ... and wrote down the angle difference", but gives no angle difference, which the task now asks for. The method itself is sound. Add one, e.g. helium red 667.8 nm at about 23.6° against hydrogen red at 23.2°.
-- fy7-s1 e, model answer: "there are certainly such ions" is stronger than the new task text ("can be as much as 10 %"); write "there can be".
-- fy7-s3 d: in m = ρlA, ρ is density, but in part a it is resistivity; part e writes ρ_Al (carried over).
-- fy7-s1 e: the 27.3 kV alternative omits the comparison with the 10 % variation that its tick requires (carried over).
-- fy7-s2 e: "felt most on an uphill" assumes full lamp power at low speed (B, minor, carried over).
+- s1 d) Järkevyys: the slit size is not given. NYT "Ero on paljon suurempi kuin raon koko, joten magneetti erottaa isotoopit varmasti." -> UUSI "Ero on useita senttimetrejä, joten kapea rako erottaa isotoopit."
 
 ## Checked
-- Scope: delta, the diff of tasks.json and solutions.md since 9aeae7cdca.
-- s1 e: "smaller or greater than planned" removes the ambiguity of "varies by 10 %". m10 : m11 = 0.9095, so 9 % less energy lies inside the 10 % limit.
-- s2 e: the task now states that the lamp takes 3.0 W at the speed of part b, which the solution needs (the no-load voltage there is 9.9 V, not 6.0 V). Recomputed: 3.0 W : 0.60 = 5.0 W, F = 5.0 W : 5.236 m/s = 0.955 N, so 0.95 N stands.
-- s5 d: the task now asks for the angle difference that the rubric required. Recomputed for 587.56 and 588.99 nm: 20.64° and 20.70° (0.05°) in the first order, 44.84° and 44.97° (0.14°) in the second. Agrees with the solution.
-- s5 d alternative: other helium lines do tell helium from sodium, since the lamp is a hydrogen lamp.
-- The new intro sentence on reasonableness matches the rubrics' criterion.
-- The fi-easy set says the same physics as the Finnish one in every changed line; the numbers of tasks.json agree field by field (script).
-- practice.py check run: no errors. Hash d65544249047ee3d at the start and the end.
+Read in full: tasks.json, solutions.md, figures.json, figures.py, answers.py. Looked at all 6 rendered figures. The force diagram in s1 a is right: v right, B into the page, F_m up, F_s down and equally long, upper plate positive, velocity not drawn as a force.
+
+Computed with my own script:
+- s1 b–e: 7,25e5 m/s, 2900 V, 0,2069 T, 7,24 cm, mass ratio 0,91, 7,60e5 m/s.
+- s2 a–c, e: 33,3 Hz, 9,90 V, 18,8 km/h, 11,42 km/h, 0,955 N, 1 % hill 8,8 N.
+- s3 a–e: 9,40 ohm, 846 kW, 28,0 kW, 17,18 kV, 7,6 cm, 20 t and 613 t, 0,012 and 8,53 N/m, weight 3,97 N/m.
+- s4 a, c, d, e: 1449 K, 80,44°, 13,84°, ±36 K, 362 nm; the Planck curve peaks at 2,0 µm and rises across the visible band (b).
+- s5 a–d: six sines, slope 6,00e-4 1/nm, 600 lines/mm, 589 nm, ±2,7 nm, helium and sodium angles in orders 1 and 2.
+
+All agree. Judged by reading: s1 a, s2 d, s4 b, s5 e. Criteria sums match the points (16, 16, 17, 17, 17). Scope is FY7. Invented and simulated data are marked.
+Not checked: the cited sources (AME2020, IUPAC, NIST) against the originals. The fi source was read only for s2 b and c.

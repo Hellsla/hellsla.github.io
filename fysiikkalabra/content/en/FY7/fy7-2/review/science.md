@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 3f251a218945350a
+CONTENT-HASH: 81208fb24c6d05ff
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:213 — "the electric field in the gap accelerates it" mentions the gap before the text has said where it is — "the electric field in the gap between the electrodes accelerates it".
+- inquiry.json:328 (virhe, correct option's feedback) — with the factor 1.41 the product is 6.44, not 6.46. NYT: "$4.57\,\text{cm} \cdot 1.41 = 6.46\,\text{cm}$" -> UUSI: "$4.57\,\text{cm} \cdot \sqrt{2} = 6.46\,\text{cm}$".
+- lesson.md:56 — read literally, this drops the field from the electric force (F = |q|E). NYT: "The magnitude of the force depends only on the magnitude of the charge $|q|$, not on its sign." -> UUSI: "The magnitude of the force, $|q|E$, does not depend on the sign of the charge."
 
 ## Checked
-- Judged the changes since the version passed earlier (git diff from commit 9aeae7cdca, review and exercise files excluded); the unchanged parts rest on the earlier PASS. Hash identical at the start and the end.
-- Hero: one magnet pole seen head-on, field into the page for positive ions, force on a rightward beam is upward: the drawn bend is right. The paths are circular arcs over the pole and straight tangents outside it, and the lighter isotope bends more. The alt text agrees.
-- Cyclotron, magnetic part: positive particle, field out of the page, so a particle moving right is pushed down: clockwise motion, as drawn (right D downwards, left D upwards).
-- Cyclotron, electric part: a rightward crossing agrees with the field drawn to the right; the field reverses every half revolution, so every crossing accelerates. No electric field is drawn inside the electrodes.
-- Cyclotron, radii: 50; 70.7; 86.6; 100; 111.8; 122.5, that is proportional to the square root of the number of crossings. This matches equal energy |q|U per crossing from rest and r = mv : (|q|B).
-- The new sentence (two accelerations per revolution) agrees with the photo caption, the statement that only the electric field adds energy, and the summary.
-- English labels and alt texts ("out", "D electrode", "in the gap changes direction") carry the same physics as the Finnish figure.
+- Read in full: lesson.md, inquiry.json (every option, feedback, hint, mistake, solution, model answer, criterion), lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, meta.json. No earlier report was used.
+- Computed with own code, lesson: proton F, r and weight; both r-graph lines; worked example v, m, u, Ne-22 distance; m_p/m_e; LHC energy per proton; exit ticket. All agree.
+- Computed with own code, inquiry: kertaus (all four options), ennuste-2, koe-1, koe-2, virhe (both versions), siirto and its two mistakes, tarkistus-3 and its mistake. All agree.
+- Own RK4 path: d = 10.44 and 20.89 cm, speed unchanged; selector deflection 0 for all four particles.
+- Simulation run in the browser at 12 settings: d, y, end speed, forces and curve directions are right, including H⁻, field into the page, and E ≠ v·B. Both experiments isolate their varied parameter.
+- Force and path directions (v × B, sign of q) in force-dir, circle-path, spectrometer, cyclotron, track-sign, the four radius options and the hero, from the built page; the three photos against their captions.
+- Exactly one correct option in each choice task; feedback physics right.
+- Conditions stated: perpendicular uniform field, v much less than c, gravity neglected. Within FY7 scope.
+- Not judged: exercises/. Not verified against sources: LHC data, photo details.

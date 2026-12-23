@@ -2,15 +2,20 @@ VERDICT: PASS
 CONTENT-HASH: a8a7f838eec89f78
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md "Summary", 2nd bullet — "internal energy of the coils" while the interpret solution says "coils and electronics" — "internal energy of the coils and electronics".
+- inquiry.json:175 (simulaatio, howto) — in koe-1 at 30 mm and koe-2 at R₁ = 10 mm no line passes through the receiver although e₀ is 0.445 V and 0.285 V. NYT: "so the number of lines passing through the receiver tells the size of the flux." -> UUSI: "so the number of lines passing through the receiver tells roughly the size of the flux. If no line passes through, the flux is small but not zero."
+- inquiry.json:63 (ennuste-etaisyys, "About half") — the same feedback says half is lost by 9 mm, under half the coil radius. NYT: "The field weakens steeply once the distance becomes as large as the radius of the coil." -> UUSI: "The flux through the receiver falls steeply even at distances smaller than the radius of the coil."
+- inquiry.json:153, 157, 166 (ennuste-kuitu, wrong options) — 0.18 dB/km is a maximum, as the theory and the correct option now say. NYT: "about $1.6\,\%$ of the power" -> UUSI: "at least about $1.6\,\%$ of the power".
+- lesson.md, figure charger, aria-label — the green triangle is drawn only in the right panel. NYT: "the green triangle at the centre of the coil shows" -> UUSI: "the green triangle in the right-hand panel shows".
 
 ## Checked
-- Judged the changes since the last report (commit 9a2334df62 to now, review and exercise files excluded); the rest stands on the earlier PASS. Hash identical at the start and the end.
-- Charger figure: flux steps of 1/6.5 of the 3 mm flux give six lines per side at 3 mm and 1.28, so one line per side, at 20 mm. "On each side of the centre line" in the alt text and the solution matches the drawing.
-- Voltage share 0.8692 : 4.404 = 19.74 %, compatible with one line of six.
-- Fibre: at most 0.18 dB/km gives at most 18 dB over 100 km and at least 1.58 % left; the lesson and the feedback now state both bounds the right way round. Halving over 16.7 km.
-- New mistake feedback: 40 % comes from 100 − 60 (exponent read as lost share), 94 % from 100 − 6 (decibels subtracted); both diagnoses are right, the correct value is 25.1 %.
-- Steel: some stainless steels are not ferromagnetic and need a ferromagnetic layer; the magnet test is right. The condition that induction heating does not require ferromagnetism is kept.
-- Prior cards (Faraday, eddy currents, total internal reflection and c/n, +10 dB, P = RI²) are right.
+- Read in full: lesson.md, inquiry.json (every option, feedback, hint, mistake, solution, model answer, criterion), lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js. No earlier report was used.
+- Computed with own code: flux and e₀ by a Neumann integral (independent of the elliptic formula) at z = 3–40 mm and R₁ = 10–40 mm; shares; best radius near 35 mm. All agree.
+- Computed with own code: worked example, both pysahdy numbers, half-distance, 100 km share, graph end points, delay per km, mittaus-lataus and its mistakes, siirto and its mistakes, tarkistus-2 and its mistakes, exit ticket. All agree.
+- Simulation run in the browser at 11 settings: Φ₀, e₀, share and line counts match; both experiments isolate their varied parameter.
+- Figures from the built page: charger field direction and line counts, hob eddy current opposite to the coil current, attenuation graph; hob photo.
+- Causes: induction, eddy currents, ferromagnetic base, aluminium, ferrite, fibre losses.
+- Exactly one correct option in each choice task.
+- Not judged: exercises/. Not verified against sources: Ravenscraft and Corning values.

@@ -2,15 +2,15 @@ VERDICT: PASS
 CONTENT-HASH: a870fabdd2784e55
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- tasks.json intro: asks for a reasonableness check in every calculation task, but only s2 e and s3 e give a point for it. Say that only some parts score it.
-- tasks.json s2 e: the "speed of part b" phrase now occurs twice.
-- solutions.md s5 d, new accepted alternative (other helium lines, lamp spectra): it earns a tick that requires separating the maxima and writing the angle difference, which the alternative alone does not do. Require the calculated difference there too.
-- Earlier Polish on untouched lines, not re-checked: s5 a-d ticks and accepted routes, s3 d, s1 b, s5 c.
+- fy7-s1 a: kuvan analysointimagneetin ylöspäin kaartuva rata (sama kentän suunta) paljastaa $\overline{F}_\text{m}$:n suunnan. Rata tarvitaan d-kohtaan, joten vaadi perustelu. `sovella/tasks.json` NYT: "osoittaa ylöspäin, sähköinen voima alaspäin." -> UUSI: "osoittaa oikean käden säännön mukaan ylöspäin, sähköinen voima alaspäin."
+- fy7-s3 e: painoon vertaamista ei kysytä. `solutions.md` Hyväksytään myös, UUSI: "Myös muu perusteltu vertailukohta voiman suuruudelle hyväksytään."
+- fy7-s4 c: kysymys nimeää mallin. NYT: "Kuinka suuri on tämän rajapinnan rajakulma? Kuinka suuri saa olla" -> UUSI: "Kuinka suuri saa olla" (rajakulma jää rubriikkiin).
+- `docs/coverage/FY7.md`: ainoa raportoitu aukko (kuvaajan laatiminen, 2 p) on todellinen; vain s5 a paikkaa sitä. Lisäksi polarisaatio ei esiinny Sovella-tehtävissä.
 
 ## Checked
-- Delta review: diff of tasks.json and solutions.md since 9aeae7cdca only.
-- s1 e (10 % smaller or greater) and s2 e (3,0 W given) remove ambiguities without giving the answer; rubric demand unchanged.
-- s5 d: the requested angle-difference justification matches the existing tick.
+Tasks demand independent application: unfamiliar authentic situations, source material (figure, spectrum, signal, table), rising parts, varied types; rubrics, solutions and common mistakes are usable; five tasks fit the course.
+Read in full: the packet (tasks.json, all solutions, answers.py, figures.py) and docs/coverage/FY7.md. Seen at 390 px: all six figures; page width 390, no math errors. Not viewed: 1280/360 px, screen-by-screen page reading; old reports not read; coverage.py not rerun.
+Computed myself: s1 b–e; s2 a–c, e; s3 a–e; s4 a, c, d, e; s5 a (slope, residuals), b–d. s2 d, s4 b, s5 e reasoned.

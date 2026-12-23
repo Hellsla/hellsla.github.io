@@ -1,18 +1,25 @@
-VERDICT: PASS
-CONTENT-HASH: 82739a073f98acb2
+VERDICT: FAIL
+CONTENT-HASH: 2688139b580d7a43
 
 ## Blocking
-- none
+- [Major] solutions.md k1 c. NYT: "Johtimen toisen johtimen kohdalla aiheuttama kenttä on $B = \tfrac{\mu_0 I_1}{2\pi r}$" -> UUSI: "Johdin, jossa kulkee virta $I_1$, aiheuttaa etäisyydellä $r$ olevan toisen johtimen (virta $I_2$) kohdalle kentän $B = \tfrac{\mu_0 I_1}{2\pi r}$". The sentence is garbled and $I_1$, $I_2$, $r$ are unexplained.
+- [Major] solutions.md k5 d. NYT: "Maksimin ehto on matkaeron $d\sin\theta = k\lambda$ oltava kokonaisluku aallonpituuksia" -> UUSI: "Maksimi syntyy, kun matkaero $d\sin\theta$ on kokonaisluku aallonpituuksia, $d\sin\theta = k\lambda$". Ungrammatical.
+- [Major] solutions.md k6 d. NYT: "joten pienempi teho vähentää häviöitä enemmän kuin tasaisesti" -> UUSI: "joten tehon pienentyessä häviöteho pienenee suhteellisesti enemmän kuin teho". Unintelligible; same paragraph NYT: "siirto on tasavirtamainen" -> UUSI: "siirto tapahtuu tasavirralla".
+- [Major] solutions.md k7 a graph (fy7-k7-graph). The white box of label "(2,0; 550)" erases part of the fitted line and of the guide at $x = 4{,}0$, so the line looks broken (390 and 1280). NYT: foreignObject x="230" y="215.5" -> UUSI: x="228" y="258".
 
 ## Polish
-- [Minor] solutions.md k2 c) Sijoitus (390 px) — the new chain is wider than the column (333 of 298 px), so the last unit "/kg" is hidden behind a sideways scroll. NYT `$\approx 0{,}084 \cdot 10^{11}\,\text{C/kg} \approx 0{,}08 \cdot 10^{11}\,\text{C/kg}$` UUSI `$\approx 0{,}084 \cdot 10^{11}\,\text{C/kg}$ $\approx 0{,}08 \cdot 10^{11}\,\text{C/kg}$`.
-- [Minor] solutions.md "Hyväksytään myös" — append to the new "Kohdassa c poikkeama …" bullet: "Täyttää rastin *Kirjoitin johtopäätöksen, joka vastaa kysymykseen …*." (the other two bullets name their tick).
+- [Minor] k4 a. NYT: "Käyrän ylin kohta on viiden voltin ruudukon kohdalla $15$ V ja $20$ V välissä, keskellä" -> UUSI: "Käyrän huippu on ruudukon $15\,\text{V}$:n ja $20\,\text{V}$:n viivojen puolivälissä".
+- [Minor] k5 b. NYT: "hilavakio kustakin kertaluvusta, parhaana arviona ja luotettavin kertaluku" -> UUSI: "hilavakio kustakin kertaluvusta, sen paras arvio ja luotettavin kertaluku".
+- [Minor] k7 e. NYT: "malliin, joka on mitattu vain välillä" -> UUSI: "malliin, jota on testattu vain välillä".
+- [Minor] k2 c. NYT: "mikä sopii säteen lukemaan $\pm 1$ mm eli $2$–$3\,\%$ ja sen neliöintiin" -> UUSI: "sillä säteen lukuepävarmuus $\pm 1\,\text{mm}$ ($2$–$3\,\%$) kaksinkertaistuu neliöinnissa".
+- [Minor] k7 c Sijoitus: `\tfrac{50 K}{2200 K}` is tiny at 390 px -> `\dfrac`.
 
 ## Checked
-- Delta: `git diff 9aeae7cdca` of fi koe tasks.json and solutions.md.
-- Own Playwright crops of a fresh preview build, details and solutions opened: 11 changed passages and the Δ(e/m) substitution at 390 and 1280 px, plus the new ≈ chain at 360 and 390 px (scroll width measured).
-- No KaTeX errors, no horizontal page overflow.
-- Figures and unchanged text not re-judged; they rely on the previous PASS.
+- Read in full: packet (tasks.json and solutions.md, k1–k7).
+- preview/FY7-koe.html, own captures: whole page at 390 px with every Mallivastaus open (62 tiles, all viewed); 4 figures at 390 and 1280; 1280 top and reduced-scale full page (layout only, column partly cropped).
+- No KaTeX errors, raw $ or page overflow.
+- Not viewed: closed state, menus, read-aloud; screenshot.py not run (it builds).
+- Values not recomputed (science role).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 3 · typography 4 · Finnish 3 · accessibility 4
