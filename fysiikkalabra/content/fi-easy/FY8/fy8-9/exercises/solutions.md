@@ -164,7 +164,7 @@ Hetkellä $2{,}0\,\text{h}$ se antaa $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Kysytty:** hajoamisvakio $\lambda$ yksikössä $10^{-6}\,\tfrac{1}{\text{s}}$
 
-**Periaate:** Puoliintumisajan kohdalla $e^{-\lambda T_{1/2}} = \tfrac{1}{2}$, koska puolet ytimistä on hajonnut. Hajoamisvakio halutaan sekunteina. Siksi puoliintumisaika muutetaan ensin sekunneiksi.
+**Periaate:** Puoliintumisajan kohdalla $e^{-\lambda T_{1/2}} = \tfrac{1}{2}$, koska puolet ytimistä on hajonnut. Hajoamisvakio halutaan yksikössä $\tfrac{1}{\text{s}}$. Siksi puoliintumisaika muutetaan ensin sekunneiksi.
 
 **Kaava:** $$\begin{aligned} N &= N_0 e^{-\lambda t} \\ \tfrac{N_0}{2} &= N_0 e^{-\lambda T_{1/2}} \\ \lambda T_{1/2} &= \ln 2 \\ \lambda &= \dfrac{\ln 2}{T_{1/2}} \end{aligned}$$
 
@@ -285,7 +285,7 @@ Tausta hidastaa kokonaispulssimäärän pienenemistä ja siirtää kokonaismää
 ## fy8-9-L2-08
 **Annettu:** puoliintumisaika $T_{1/2} = 30\,\text{a}$ (tarkka arvo), laskeuma vuonna $1986$ ja tarkastelu vuonna $2026$; taulukon pitoisuudet ja kohdan a) tiedot opiskelija lukee aineistosta ([STUK – Ympäristön säteilyvalvonta Suomessa: Vuosiraportti 2024](https://www.julkari.fi/items/86968f39-ac37-47d6-90b7-068406ac016d), luettu 16. marraskuuta 2026)
 
-**Kysytty:** a) mistä cesium-$137$ on peräisin; b) jäljellä oleva osuus $\dfrac{N}{N_0}$ prosentteina; c) miksi pitoisuudet vaihtelevat; d) miksi yhden näytteen tulosta ei voi käyttää kaikkien näytteiden tuloksena
+**Kysytty:** a) mistä cesium-$137$ on peräisin; b) jäljellä oleva osuus $\dfrac{N}{N_0}$ prosentteina; c) miksi pitoisuudet vaihtelevat; d) miksi yhden näytteen tulosta ei voi käyttää kaikkien sienten tai koko alueen tuloksena
 
 **Periaate:** Cesium-$137$ ei katoa ympäristöstä muuten kuin radioaktiivisesti hajoamalla. Siksi jäljellä oleva määrä noudattaa hajoamislakia. Jokainen puoliintumisaika puolittaa määrän. Ajan ei tarvitse olla puoliintumisajan monikerta. Ytimiä on valtavasti, joten laki kuvaa niiden määrää hyvin.
 
@@ -299,11 +299,11 @@ Tausta hidastaa kokonaispulssimäärän pienenemistä ja siirtää kokonaismää
 
 **Kohta c):** Tämä on ratkaisun oma perustelu, ei aineiston väite. Aineistosta tiedetään vain, että Tampereen seutu kuuluu Tšernobylin suurimman laskeuman alueeseen. Laskeuma levisi epätasaisesti. Sen määrä riippui siitä, missä satoi keväällä $1986$, kun radioaktiivinen pilvi kulki ohi. Maaperän laatu vaikuttaa siihen, kuinka syvälle cesium on painunut ja kuinka hyvin kasvit ja sienet voivat ottaa sitä.
 
-Sienilajeilla on rihmasto eri syvyydellä, joten ne saavat cesiumia eri määrän. Siksi sama laskeuma voi tuottaa sienten pitoisuuksiin suuria eroja.
+Sienilajeilla on rihmasto eri syvyydellä, joten ne saavat cesiumia eri määrän. Siksi sama laskeuma voi tuottaa sienten pitoisuuksiin kymmenien kertojen eroja.
 
 **Kohta d):** Yhden näytteen tulos on vain yksi arvo koko tulosjoukosta. Taulukossa Tampereen $13$ näytteen pitoisuudet ovat $3{,}5$–$670\,\text{Bq/kg}$. Yksi näyte voi siis osua melkein mihin tahansa tälle välille. Suurin ja pienin arvo eroavat noin $190$-kertaisesti, koska $670 : 3{,}5 = 191$. Pitoisuus riippuu lajista ja paikasta. Näytteitä on usein vähän: Rovaniemeltä vain $2$. Pienessä näytejoukossa sattuma vaikuttaa paljon.
 
-Mittauksella on myös oma epävarmuutensa. Luotettava arvio vaatii monta näytettä samasta lajista ja paikasta.
+Mittauksella on myös oma epävarmuutensa. Lisäksi hajoaminen on satunnaista, joten tulos vaihtelee mittauksesta toiseen. Luotettava arvio vaatii monta näytettä samasta lajista ja paikasta.
 
 **Vastaus:** $40\,\%$ on jäljellä (tarkemmin $39{,}7\,\%$). Vastauksessa on kaksi merkitsevää numeroa, koska todellinen puoliintumisaika on $30{,}1\,\text{a}$ ja $30\,\text{a}$ on pyöristys.
 
@@ -395,7 +395,7 @@ $$. Alkuaktiivisuus $800\,\text{MBq}$ on puolittunut kaksi kertaa ($12\,\text{h}
 
 **Vastaus:** noin $2{,}7\,\text{d}$.
 
-**Järkevyys:** Tulos $2{,}68\,\text{d} = 64{,}4\,\text{h}$ on paljon pidempi kuin $6{,}0\,\text{h}$, kuten tehtävä vaatii. Kolmannella pisteparilla tulos pysyy lähes samana: $A(120\,\text{h}) = 55{,}9\,\text{MBq}$ ja $A(168\,\text{h}) = 32{,}8\,\text{MBq}$ antavat $T_2 = \tfrac{48\,\text{h} \cdot 0{,}69315}{\ln 1{,}704} = 62{,}4\,\text{h} \approx 2{,}6\,\text{d}$. Se on lähellä tulosta, kun otetaan huomioon mittauspisteiden satunnainen vaihtelu.
+**Järkevyys:** Tulos $2{,}68\,\text{d} = 64{,}4\,\text{h}$ on paljon pidempi kuin $6{,}0\,\text{h}$, kuten tehtävä vaatii. Toisella pisteparilla tulos pysyy lähes samana: $A(120\,\text{h}) = 55{,}9\,\text{MBq}$ ja $A(168\,\text{h}) = 32{,}8\,\text{MBq}$ antavat $T_2 = \tfrac{48\,\text{h} \cdot 0{,}69315}{\ln 1{,}704} = 62{,}4\,\text{h} \approx 2{,}6\,\text{d}$. Se on lähellä tulosta, kun otetaan huomioon mittauspisteiden satunnainen vaihtelu.
 
 ## fy8-9-L3-05
 **Annettu:** kehon jodi-131-aktiivisuus taulukossa ($400\,\text{MBq} \to 65{,}5\,\text{MBq}$ kahdeksassa vuorokaudessa), fysikaalinen puoliintumisaika $T_\text{fys} = 8{,}02\,\text{d}$, $\lambda_\text{eff} = \lambda_\text{fys} + \lambda_\text{bio}$
@@ -429,7 +429,7 @@ $$. Kohdan c) perusteella biologinen poistuminen pienentää kehon jodi-131-akti
 
 **Kysytty:** puoliintumisaika $T_{1/2}$ sekunteina.
 
-**Periaate:** Vain näytteen pulssit pienenevät hajoamislain mukaan, joten tausta $B$ vähennetään ensin. Nettopulssimäärä noudattaa samaa lakia kuin aktiivisuus: $y_\text{netto} = y_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$.
+**Periaate:** Vain näytteen pulssit pienenevät hajoamislain mukaan, joten tausta $B$ vähennetään ensin. Nettopulssimäärä noudattaa samaa lakia kuin aktiivisuus: $y_\text{netto} = (y_0 - B) \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$.
 
 **Kuvaajan lukeminen:** Kuvan pisteistä luettiin pulssimäärät kohdista $t = 0$ ja $t = 200\,\text{s}$: noin $380$ ja $58$. Pisteet eivät ole tarkasti käyrällä satunnaisen vaihtelun vuoksi, joten luvut ovat vain likiarvoja, ja vastaus hyväksytään $2\,\%$:n tarkkuudella. Se erottaa tuloksen vielä taustaa vähentämättä saatavasta $73{,}7\,\text{s}$:sta.
 
@@ -502,4 +502,4 @@ Kerroin 4,4 on yli $3$, joten suuruusluokka on $10^{4}\,\text{Bq}$.
 
 **Vastaus:** $10^{4}\,\text{Bq}$. Perustelu: $A = \lambda N$ ja $\lambda = \ln 2/T_{1/2}$.
 
-**Järkevyys:** Kaliumin massalla $100\ldots180\,\text{g}$ aktiivisuus on $3{,}2\cdot10^{3}\ldots5{,}7\cdot10^{3}\,\text{Bq}$, aina sama suuruusluokka $10^{4}\,\text{Bq}$. Tulos on samaa luokkaa kuin kirjallisuudessa ihmisen kehon K-40-aktiivisuudeksi annettu noin $4\,\text{kBq}$. Vaikka puoliintumisaika on pitkä, ytimiä on niin paljon, että kehossa tapahtuu noin neljä tuhatta hajoamista sekunnissa.
+**Järkevyys:** Kaliumin massalla $100\ldots180\,\text{g}$ aktiivisuus on $3{,}2\cdot10^{3}\ldots5{,}7\cdot10^{3}\,\text{Bq}$, aina sama suuruusluokka $10^{4}\,\text{Bq}$. Tulos on samaa luokkaa kuin kirjallisuudessa ihmisen kehon K-40-aktiivisuudeksi annettu noin $4\,\text{kBq}$. Vaikka puoliintumisaika on pitkä, ytimiä on niin paljon, että kehossa tapahtuu noin neljätuhatta hajoamista sekunnissa.

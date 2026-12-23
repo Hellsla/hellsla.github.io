@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f10c648b51137f16
+CONTENT-HASH: e7a23a0f54113109
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] fy8-3-L2-10 solution, Asked line: "of the speed $v$ of the electron in m/s" has a plain unit; write "in $\text{m/s}$" or "in metres per second".
+- [Minor] Task 3-11 energy-level diagram at 360 px — tick numbers and level labels are very small for a figure the values are read from — draw it at a larger type size.
+- [Minor] Task 3-22 table at 360 px — the caption "Emission lines of the cloud" wraps to three lines over a narrow table — shorten to "Cloud's lines".
 
 ## Checked
-- fy8-3-open-exercises-L2-1280-13.png and -14.png (task fy8-3-L2-10, solution with sqrt fractions, answer, reasonableness): clean, aligned, no clipping.
-- Delta: only the one added exercise judged; hash re-run at the end: unchanged. The exercise has no figure of its own.
+- Changed cards at 360 and 1280 px: 3-2, 3-4, 3-5, 3-7, 3-9, 3-11, 3-12, 3-20, 3-21 with a mistake value entered; feedback wraps inside the card and its maths renders.
+- 3-19 and 3-22 with solutions opened (new answer 366 THz, rounding sentence): aligned rows, no clipping; scrollWidth equals viewport.
+- Feedback texts of every new mistake value read in the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

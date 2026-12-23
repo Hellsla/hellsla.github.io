@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0e84dce4a3dc6679
+CONTENT-HASH: 154e52bc71094bf0
 
 ## Blocking
 (none)
 
 ## Polish
-- (none)
+- [Minor] guide.md step 6: the column name `a` renders as plain text and reads as a stray letter. NOW "Jos kulmasarakkeen nimi on `a`" NEW "Jos kulmasarakkeen nimi on \"a\"".
+- [Minor] Step 6: inline \tfrac{\pi}{180^\circ} is very small at 390 px; use \dfrac.
+- [Minor] Common errors: NOW "vaihda erotin kaikkiin lukuihin" NEW "vaihda tarvittaessa kaikkien lukujen erotin".
 
-## Checked (delta 2026-11-16)
-- Changes: step 5 split into three paragraphs. Opened page-390-2 and page-390-3: expressions in code style render, paragraphs read well, no overflow at 390 px.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+## Checked (delta, 2026-12-23)
+- Contact sheets 1-2; at 390 px page tiles 3 (step 6), 5 (common errors) and the following page end. Expression and fraction render, no clipping or overflow.

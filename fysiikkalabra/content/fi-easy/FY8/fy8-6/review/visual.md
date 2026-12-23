@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 1c56b864f97e3c40
+CONTENT-HASH: a18d6b9f24f8e2e6
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Ennusta option graphs (fig-2..5) remain qualitative sketches without y ticks; consistent within the stage, as before.
+(none)
 
 ## Checked
-- Delta (sim.js shading, four approved Ennusta option figures): opened fy8-6-sim-390, fy8-6-lab-1280, fy8-6-fig-2-390 and contact-1 (top, fig-1..12 at small size).
-- Simulation: gradient shading of the supply, meters, resistor, LED glow and photons render cleanly; the white edge keeps the photons legible over the glow; the point halo on the graph is clear, with no clipping or overlap. Labels are LaTeX, readout and controls are intact at 390 and 1280 px.
-- Option figures: axes, LaTeX labels, distinct shapes, no clipping.
+- Delta, own captures from the built fi-easy preview (scratchpad vis86), details and worked-example stages open.
+- Fitted-line figure (data-fig sovitus) in context at 390 and 1280 px, and enlarged at 390 px: the dashed line now reaches the vertical axis just below zero, as the paragraph below and the description say; labels unclipped.
+- Worked example: stages 1–7 at 390 px (6,5148 and 6,51 consistent); stages at 1280 px.
+- Pohjatiedot list (five items), experiment koe-2 and the six-LED data task at 390 and 1280 px; the GA theory paragraph at 390 px: "-ohjelma" unbroken after its hyphen.
+- No .katex-error; page width 390 and 1280.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

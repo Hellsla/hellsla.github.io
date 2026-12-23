@@ -119,7 +119,7 @@ Mittaa pituus ripustuskohdasta kuulan keskipisteeseen. Keskipistettä on vaikea 
 Tee tarkistusmittaus päämittauksesi pisimmällä pituudella, jolta sinulla on jo tulos tavallisella kuulalla ja pienellä kulmalla. Mittaa samalla pituudella kymmenen heilahduksen aika kolme kertaa:
 
 - toisella kuulalla, jonka massa on selvästi erilainen, kun vedät sen sivuun enintään noin kymmenesosan heilurin pituudesta
-- tavallisella kuulalla, kun vedät sen sivuun noin kuusikymmentä prosenttia heilurin pituudesta, jolloin kulma on noin $40^\circ$ ($\sin 40^\circ \approx 0{,}64$). Suurella kulmalla heilahdus vaimenee nopeammin, joten mittaa harvempien heilahdusten aika.
+- tavallisella kuulalla, kun vedät sen sivuun noin kuusikymmentä prosenttia heilurin pituudesta, jolloin kulma on noin $40^\circ$ ($\sin 40^\circ \approx 0{,}64$). Suurella kulmalla heilahdus vaimenee nopeammin, joten aloita ajanotto heti ensimmäisestä alimman kohdan ohituksesta. Mittaa silti kymmenen heilahduksen aika, jotta pieni ero jaksonajoissa erottuu ajanoton epävarmuudesta.
 
 Punnitse molemmat kuulat. Jos toinen kuula on eri kokoinen, säädä langan pituutta niin, että pituus kuulan keskipisteeseen pysyy samana. Kirjaa tulokset samanlaiseen taulukkoon, jossa ensimmäisessä sarakkeessa on pituuden sijasta kuula ja kulma.
 :::

@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9851390cd39b6f30
+CONTENT-HASH: aac0725e1d1b7540
 
 ## Blocking
 
 ## Polish
-- exercises.json (L1-10) — the task asks for the value in megaelectronvolts, while the MAFY row gives the rest mass 0.511 MeV/c² — name the row "rest mass" in the task.
 
 ## Checked
-- Delta review: only the changed lines and what they touch were judged; earlier checks stand.
-- L1-11 reasonableness: one photon's momentum goes unnoticed, and the push of light shows only with very many photons and a sensitive measurement. This is true and no longer denies radiation pressure; the previous A finding is fixed.
-- L1-11 recomputed with p = h/λ: 1.325·10⁻²⁷ and 1.104·10⁻²⁷ kg·m/s; the ratio to the mosquito, 6.0·10⁻²², is right.
-- L1-10 recomputed: photon 17.44 keV, 3.41 % of the rest energy 511 keV.
-- answers.py agrees with all 21 stored numeric answers within tolerance.
+- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals.
+- Power 2.40e4 · hc / 550 nm = 8.67e-15 W, so "about 1e-14 W" and "very weak" are right; the false claim that the eye cannot see it is gone.
+- Momentum triangle: p0 = 0.932e-23, p' = 0.886e-23, difference 0.046e-23, sum 1.818e-23 kg·m/s; the corrected lower limit 0.046 is right (0.456 was a power-of-ten error).

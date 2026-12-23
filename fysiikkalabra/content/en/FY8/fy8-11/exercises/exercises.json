@@ -22,7 +22,11 @@
    "text": "In generation $0$ of a chain reaction there are $1000$ neutrons, and the multiplication factor is $k = 0.90$. How many neutrons does the chain have on average in generation $10$?",
    "answer": 349,
    "unit": "",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 9000, "feedback": "The multiplication factor acts in every generation. What happens to the neutron number in one generation?"},
+     {"value": 387.4, "feedback": "Count how many times the factor acts from generation 0 to generation 10."}
+   ]
   },
   {
    "id": "fy8-11-L1-04",
@@ -118,7 +122,10 @@
    "text": "The thermal power of the reactor of Olkiluoto 3 is $4300\\,\\text{MW}$. By how much does the mass of the reactor's fuel decrease in a year ($365\\,\\text{d}$) because the reactor releases energy? Assume that the reactor operates at full power for the whole year. Give the answer in kilograms.",
    "answer": 1.51,
    "unit": "kg",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 1.746e-5, "feedback": "Power is joules per second. Which unit must the time have?"}
+   ]
   },
   {
    "id": "fy8-11-L2-02",
@@ -352,7 +359,10 @@
    "text": "Spent nuclear fuel contains plutonium-239, whose half-life is $24\\,100\\,\\text{a}$. How long does it take for its activity to decrease to a thousandth of the original? Give the answer in the unit $10^{5}\\,\\text{a}$.",
    "answer": 2.4,
    "unit": "10⁵ a",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 241, "feedback": "Check two things. How many halvings leave one thousandth? Is your answer in the unit $10^{5}\\,\\text{a}$?"}
+   ]
   },
   {
    "id": "fy8-11-L3-04",

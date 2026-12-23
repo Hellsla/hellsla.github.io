@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 98d0abefe74ca1fe
+CONTENT-HASH: 595e3354d6e73e75
 
 ## Blocking
 (none)
@@ -8,8 +8,8 @@ CONTENT-HASH: 98d0abefe74ca1fe
 (none)
 
 ## Checked
-- fy8-9-open-exercises-L2-1280-14.png and -15.png (task fy8-9-L2-11, long estimate and closer calculation, answer, reasonableness): the three-row product wraps at meaningful boundaries, no clipping, KaTeX clean.
-- Delta: only the one added exercise judged; hash re-run at the end: unchanged. The exercise has no figure of its own.
+- Delta: changed task texts, options and solutions captured at 390 px from the built en page with every level and solution open (scratchpad snip-ex9-en); no KaTeX errors, page width 390.
+- Lines inside display equations read in the captured solution blocks where shown; no full-page recapture of unchanged exercises.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

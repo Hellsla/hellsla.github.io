@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e97b3ead0226816b
+CONTENT-HASH: fa9e216518d149dc
 
 ## Blocking
 
 ## Polish
-- [Minor] theory-1280-2: the floated microscope photo leaves the "Four models of the photon" heading with a tall empty gap above its text at 1280 px; harmless, but a clear after the caption would tighten it.
-- [Minor] fy8-4-fig-2..5 (carried): the beige box behind the axis-title letter still reads as a stray highlight on a white card; use a transparent or white label background.
+- [Minor] lesson.md "Light pushes on a surface", last sentence — the inline fraction 1.0 W over 2.998 · 10^8 m/s is set very small, the exponent hard to read at 360 px — put it on its own display line or write the division with a colon.
 
 ## Checked
-- Delta: recaptioned electron-microscope photo (theory-1280-1, theory-1280-2): the caption reads fluently ("it resolves much smaller details than a light microscope"), credit line present, alt text adequate, photo and caption aligned, no clipping.
-- sim-1280 (initial state), sim-t100-390 (running, hits and histogram drawn): source, slit plate, screen, ticks, units and dashed model curve legible; 390 px layout intact; no overlap.
-- Round-1 drawing changes unchanged in my judgement.
+- Delta, at 360 and 1280 px: new theory subsection "Light pushes on a surface" (heading, F = P/c display, symbol list; no clipping, reads fluently).
+- Reworded Compton option (ennusta/tarkista card, 360 and 1280) and the opened "Assumptions of the model" box (360); "How the calculation works" seen at 1280.
+- Prior knowledge box, three cards with formulas (360 and 1280): aligned, links readable, no overflow (scrollWidth equals viewport).
+- Figures and simulation canvas unchanged by the diff; not reopened.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

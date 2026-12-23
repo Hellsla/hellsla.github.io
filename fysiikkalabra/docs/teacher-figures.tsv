@@ -1527,6 +1527,9 @@ date	figure	hash
 2026-12-22	fy7-9/opt-peak-double	4ecead154c87f10a
 2026-12-22	fy7-9/opt-peak-taller	381ac5116ea2c526
 2026-12-22	fy7-9/opt-peak-quarter	5a9cfc068cbabad4
+2026-12-23	fy8-6/sovitus	d56ffd7c47cf7681
+2026-12-23	fy8-14/rontgen	c6a13a5e98313075
+2026-12-23	fy8-15/skaalat	83bb003d261da3c2
 2026-12-23	fy9-mittaaminen/kartta	b3cd6ea84486e1f5
 2026-12-23	fy9-mittaaminen/kartta-2	6e20a4e8face5de1
 2026-12-23	fy9-mittaaminen/kartta-3	0b83e4d7f01a504d
@@ -1567,8 +1570,16 @@ date	figure	hash
 2026-12-23	fy9-liike/kartta-2	5461e2c3691ed112
 2026-12-23	fy9-liike/kartta-3	17b045fc0c8b2b06
 2026-12-23	fy2-7/opt-loss-4	1f6870670aa8e8fa
+2026-12-23	fy8-12/gm	5ae11253ca729950
+2026-12-23	fy8-11/fissio	3eb91c78b476c017
 2026-12-23	fy2-3/kwh	ae45f7deda352762
 2026-12-23	fy2-6/wind	688717e05b5c0927
 2026-12-23	fy2-6/week	55f8fd16a78c983b
 2026-12-23	fy2-7/lines	36ced9f75c491c5f
 2026-12-23	fy2-8/co2	235c6d21ed3c0c95
+2026-12-23	fy8-12/gm	968cb1c73f305cf7
+2026-12-23	fy8-11/massat	43d1e17cf7135eb2
+2026-12-23	fy8-12/gm	8c0cfb7ff28dcebb
+2026-12-23	fy8-11/fuusio	89492c4fcca0ba77
+2026-12-23	fy10-hyppy/model	332253fa461c0a62
+2026-12-23	fy10-hissi/ryominta	e418ca3f63acf9fc

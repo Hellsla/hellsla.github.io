@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 878937acb40d400a
-SCOPE: delta added-exercise from 4e625853c2c4f21a base 80871a5bf658
+CONTENT-HASH: 7a388ffce526bd0f
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] exercises.json fy8-3-L2-03 (task 3-11), feedback for 248 — "lähtö- ja lopputason" while the solutions now say "päätetaso" throughout — "lähtö- ja päätetason".
 
 ## Checked
-- Delta: the added exercise fy8-3-L2-10, in the 1280 px open-exercise captures (L2 part 13: task card with answer and solution open, Kysytty to Järkevyys). Roots and fractions render cleanly.
-- Read the exercise JSON (choices, reasons, feedback) and solutions.md section. All numbers carry LaTeX units, decimal comma, \cdot, one equation per row with aligned equals signs, answer boxed, sanity block set apart. No horizontal overflow or clipping seen. Set numbering and level placement unchanged. Not re-reviewed: the other exercises (unchanged).
+- Delta only, own captures from preview/ at 360 and 1280 px (`?ratkaisut=1`): every new mistake feedback of the eleven tasks that have them, each typed in and checked, shot with its card.
+- Opened solutions of L1-06, L3-01 and L3-04 (tasks 3-6, 3-19, 3-22), including the new rounding answer 366 THz.
+- L3-04 field: 365,3 and 366 accepted, 365 gives "Lähellä".
+- No katex-error, no horizontal overflow, no page errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

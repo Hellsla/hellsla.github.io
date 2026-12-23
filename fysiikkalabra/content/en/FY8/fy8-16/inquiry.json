@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Cosmology as an application of quantum physics and nuclear physics: the redshift of galaxies $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$ from the familiar spectral lines of hydrogen, the speed at small redshift $v = cz$, the Hubble–Lemaître law $v = H_0\\,d$, which the student fits to the galaxies of the simulation, the estimate of the age $\\tfrac{1}{H_0}$, the cosmic background radiation as a consequence of the formation of atoms, the nuclei of the Big Bang and the helium fraction from fusion, the elements of stars through the binding energy curve, and dark matter and dark energy as open questions.",
+  "contribution": "Cosmology as an application of quantum physics and nuclear physics: the redshift of galaxies $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$ from the familiar spectral lines of hydrogen, the speed at small redshift $v = cz$, the Hubble–Lemaître law $v = H_0\\,d$, which the student fits to the galaxies of the simulation, as an extension the estimate of the age $\\tfrac{1}{H_0}$, the cosmic background radiation as a consequence of the formation of atoms, the nuclei of the Big Bang and the helium fraction from fusion, the elements of stars through the binding energy curve, and dark matter and dark energy as open questions.",
   "learn": [
     "calculate the redshift, the recession speed and the distance of a galaxy with the Hubble–Lemaître law.",
     "explain what the redshift of galaxies and the cosmic background radiation tell about the early universe.",
@@ -90,7 +90,7 @@
       "justify": true,
       "reveal": {
         "after": "teoria-osa",
-        "pending": "The feedback opens when you have read the part *The universe is expanding* of the Theory summary."
+        "pending": "The feedback opens when you have read the part “The universe is expanding” of the Theory summary."
       },
       "prompt": "Almost all galaxies recede from us, and the faster the farther away they are. Which explanation fits the observation?",
       "choices": [
@@ -270,30 +270,30 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Transfer: the calcium line",
-      "prompt": "In the spectra of galaxies, lines of other elements can be seen in addition to hydrogen. The wavelength of the violet K line of the calcium ion in the laboratory is $393.4\\,\\text{nm}$. In the light of the galaxies of a galaxy cluster, the line appears at a wavelength of $401.3\\,\\text{nm}$. How far away is the galaxy cluster, when $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ and $c = 2.998 \\cdot 10^{5}\\,\\text{km/s}$? Give the answer in megaparsecs.",
-      "answer": 86.0,
+      "prompt": "In the spectra of galaxies, lines of other elements can be seen in addition to hydrogen. The wavelength of the violet K line of the calcium ion in the laboratory is $393.4\\,\\text{nm}$. In the light of the galaxies of a galaxy cluster, the line appears at a wavelength of $417.0\\,\\text{nm}$. How far away is the galaxy cluster, when $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ and $c = 2.998 \\cdot 10^{5}\\,\\text{km/s}$? Give the answer in megaparsecs.",
+      "answer": 256.9,
       "unit": "Mpc",
       "tolerance": 0.01,
       "hints": [
         "Which quantity tells how much the line has shifted relative to its own wavelength? You need the laboratory wavelength for it.",
         "From the redshift you get the speed $v = cz$, and from the Hubble–Lemaître law $v = H_0\\,d$ the distance.",
-        "The shift is $\\Delta\\lambda = 7.9\\,\\text{nm}$, so $z = \\tfrac{7.9\\,\\text{nm}}{393.4\\,\\text{nm}} = 0.020081$."
+        "The shift is $\\Delta\\lambda = 23.6\\,\\text{nm}$, so $z = \\tfrac{23.6\\,\\text{nm}}{393.4\\,\\text{nm}} = 0.059990$."
       ],
       "mistakes": [
         {
-          "value": 84.3,
-          "feedback": "You divided the shift by the wavelength $401.3\\,\\text{nm}$ measured from the light of the galaxy. The redshift is calculated relative to the laboratory wavelength: $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$, where $\\lambda_0 = 393.4\\,\\text{nm}$."
+          "value": 242.4,
+          "feedback": "You divided the shift by the wavelength $417.0\\,\\text{nm}$ measured from the light of the galaxy. The redshift is calculated relative to the laboratory wavelength: $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$, where $\\lambda_0 = 393.4\\,\\text{nm}$."
         },
         {
-          "value": 86000,
+          "value": 256900,
           "feedback": "You used the speed of light in metres per second. Because the Hubble constant is in the unit $\\tfrac{\\text{km/s}}{\\text{Mpc}}$, the speed must be in kilometres per second: $c = 2.998 \\cdot 10^{5}\\,\\text{km/s}$."
         },
         {
-          "value": 6020,
+          "value": 17985,
           "feedback": "This is the recession speed of the galaxy cluster in kilometres per second. The distance is obtained by dividing it by the Hubble constant: $d = \\tfrac{v}{H_0}$."
         }
       ],
-      "solution": "**Given:** the K line of calcium in the laboratory $\\lambda_0 = 393.4\\,\\text{nm}$ and in the light of the galaxy cluster $\\lambda = 401.3\\,\\text{nm}$, $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$, $c = 2.998 \\cdot 10^{5}\\,\\text{km/s}$\n\n**Asked:** the distance $d$ of the galaxy cluster in megaparsecs\n\n**Principle:** The redshift is the same for every line of an element, so from the line of calcium too we get $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$. The redshift is small, so the speed is $v = cz$, and according to the Hubble–Lemaître law the distance is the speed divided by the Hubble constant.\n\n**Formula:** $z = \\dfrac{\\lambda - \\lambda_0}{\\lambda_0}$, $v = cz$ and $v = H_0\\,d$, so $d = \\dfrac{c\\,(\\lambda - \\lambda_0)}{H_0\\,\\lambda_0}$\n\n**Conversions:** None needed: the nanometres cancel in the redshift, and when the speed of light is in kilometres per second, the kilometres per second cancel and the distance comes out in megaparsecs.\n\n**Substitution:** $z = \\dfrac{401.3\\,\\text{nm} - 393.4\\,\\text{nm}}{393.4\\,\\text{nm}} = \\dfrac{7.9\\,\\text{nm}}{393.4\\,\\text{nm}} = 0.020081$, $v = 2.998 \\cdot 10^{5}\\,\\text{km/s} \\cdot 0.020081 = 6020\\,\\text{km/s}$ and $d = \\dfrac{6020\\,\\text{km/s}}{70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}} = 86.0\\,\\text{Mpc}$\n\n**Answer:** $86\\,\\text{Mpc}$, two significant figures, as in the shift $7.9\\,\\text{nm}$ and in the Hubble constant $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$.\n\n**Reasonableness:** The shift is about $2\\,\\%$ of the wavelength, so the speed is about $2\\,\\%$ of the speed of light, that is, $6000\\,\\text{km/s}$, and $6000 : 70 \\approx 86$. The distance is of the same order of magnitude as that of, for example, the Coma galaxy cluster, about $100\\,\\text{Mpc}$ away."
+      "solution": "**Given:** the K line of calcium in the laboratory $\\lambda_0 = 393.4\\,\\text{nm}$ and in the light of the galaxy cluster $\\lambda = 417.0\\,\\text{nm}$, $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$, $c = 2.998 \\cdot 10^{5}\\,\\text{km/s}$\n\n**Asked:** the distance $d$ of the galaxy cluster in megaparsecs\n\n**Principle:** The redshift is the same for every line of an element, so from the line of calcium too we get $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$. The redshift is small, so the speed is $v = cz$, and according to the Hubble–Lemaître law the distance is the speed divided by the Hubble constant.\n\n**Formula:** $z = \\dfrac{\\lambda - \\lambda_0}{\\lambda_0}$, $v = cz$ and $v = H_0\\,d$, so $d = \\dfrac{c\\,(\\lambda - \\lambda_0)}{H_0\\,\\lambda_0}$\n\n**Conversions:** None needed: the nanometres cancel in the redshift, and when the speed of light is in kilometres per second, the kilometres per second cancel and the distance comes out in megaparsecs.\n\n**Substitution:** $z = \\dfrac{417.0\\,\\text{nm} - 393.4\\,\\text{nm}}{393.4\\,\\text{nm}} = \\dfrac{23.6\\,\\text{nm}}{393.4\\,\\text{nm}} = 0.059990$, $v = 2.998 \\cdot 10^{5}\\,\\text{km/s} \\cdot 0.059990 = 17\\,985\\,\\text{km/s}$ and $d = \\dfrac{17\\,985\\,\\text{km/s}}{70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}} = 256.9\\,\\text{Mpc}$\n\n**Answer:** $260\\,\\text{Mpc}$, two significant figures, as in the Hubble constant $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$.\n\n**Reasonableness:** The shift is about $6\\,\\%$ of the wavelength, so the speed is about $6\\,\\%$ of the speed of light, that is, $18\\,000\\,\\text{km/s}$, and $18\\,000 : 70 \\approx 260$. The galaxy cluster is about two and a half times as far away as, for example, the Coma galaxy cluster, about $100\\,\\text{Mpc}$ away."
     },
     {
       "id": "harjoitukset",
