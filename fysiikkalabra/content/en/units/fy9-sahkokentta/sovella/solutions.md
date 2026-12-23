@@ -226,7 +226,7 @@ Calculated into the table: $\tfrac{1}{d}$ is $1.00$, $0.667$, $0.500$, $0.333$, 
 
 On the horizontal axis $\tfrac{1}{d}\ (\tfrac{1}{\text{mm}})$ and on the vertical axis $C\ (\text{pF})$. A straight line is fitted to the points, passing through them so that points are left on both sides, and it is extended to the vertical axis.
 
-<svg data-fig="fy9-sahkokentta-s3-lin" viewBox="0 0 600 440" role="img" aria-label="Graph: the capacitance C in picofarads as a function of the quantity one divided by d in the unit one per millimetre. Seven black points between 0.17 and 1.00, capacitances from 82 pF to 375 pF. A rising straight line has been fitted to the points and extended as a dashed line to the vertical axis: it crosses the vertical axis at about 22 pF and does not pass through the origin. Two points on the line are circled, (0.20, 93) and (1.00, 376), from which the slope of about 354 pF times millimetre is read." style="max-width:100%;font-size:30px">
+<svg data-fig="fy9-sahkokentta-s3-lin" viewBox="0 0 600 440" role="img" aria-label="Graph: the capacitance C in picofarads as a function of the quantity one divided by d in the unit one per millimetre. Seven black points between 0.17 and 1.00, capacitances from 82 pF to 375 pF. A rising straight line has been fitted to the points and extended as a dashed line to the vertical axis: it crosses the vertical axis at about 22 pF and does not pass through the origin. Two points on the line are circled, (0.40, 164) and (0.90, 341), from which the slope of about 354 pF times millimetre is read." style="max-width:100%;font-size:30px">
   <line x1="136.5" y1="380" x2="136.5" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="162.5" y1="380" x2="162.5" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="189" y1="380" x2="189" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -285,32 +285,32 @@ On the horizontal axis $\tfrac{1}{d}\ (\tfrac{1}{\text{mm}})$ and on the vertica
   <circle cx="176" cy="297" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="162.5" cy="309.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="154" cy="317.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="162.5" cy="309.5" r="11" fill="none" stroke="#1f2933" stroke-width="1.5"/>
-  <line x1="162.5" y1="309.5" x2="162.5" y2="380" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <line x1="110" y1="309.5" x2="162.5" y2="309.5" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <circle cx="373.5" cy="94" r="11" fill="none" stroke="#1f2933" stroke-width="1.5"/>
-  <line x1="373.5" y1="94" x2="373.5" y2="380" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <line x1="110" y1="94" x2="373.5" y2="94" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="215.5" cy="255.5" r="11" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+  <line x1="215.5" y1="255.5" x2="215.5" y2="380" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="110" y1="255.5" x2="215.5" y2="255.5" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="347.5" cy="121" r="11" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+  <line x1="347.5" y1="121" x2="347.5" y2="380" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="110" y1="121" x2="347.5" y2="121" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <circle cx="110" cy="363" r="7" fill="#e8590c"/>
-  <foreignObject x="120.5" y="319" width="86" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$22\,\text{pF}$</span></div></foreignObject>
-  <foreignObject x="189" y="111" width="148" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 354\,\text{pF}\cdot\text{mm}$</span></div></foreignObject>
+  <foreignObject x="136.5" y="344.5" width="76" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$22\,\text{pF}$</span></div></foreignObject>
+  <foreignObject x="120.5" y="69.5" width="130" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 354\,\text{pF}\cdot\text{mm}$</span></div></foreignObject>
 </svg>
 
 **Model answer:** The points are almost on a straight line, so the model $C = k \cdot \tfrac{1}{d} + b$ fits the data. In real measurement series the measurement points do not usually lie exactly on the same line because of measurement uncertainty. The line does not pass through the origin; instead its extension crosses the vertical axis at about $22\,\text{pF}$. The slope tells how much the capacitance increases per unit of the quantity $\tfrac{1}{d}$, and according to the model it is $\varepsilon_0 A$.
 
 ### c)
-**Given:** the points of the fitted line $(0.20\,\tfrac{1}{\text{mm}}; 93\,\text{pF})$ and $(1.00\,\tfrac{1}{\text{mm}}; 376\,\text{pF})$; the side of a plate $20.0\,\text{cm}$; for air $\varepsilon_\text{r} \approx 1.0$
+**Given:** the points of the fitted line $(0.40\,\tfrac{1}{\text{mm}}; 164\,\text{pF})$ and $(0.90\,\tfrac{1}{\text{mm}}; 341\,\text{pF})$; the side of a plate $20.0\,\text{cm}$; for air $\varepsilon_\text{r} \approx 1.0$
 **Find:** the slope $k$ of the line and the electric constant $\varepsilon_0$ determined from it
 **Principle:** According to the model $C = \varepsilon_0 A \cdot \tfrac{1}{d} + b$, so the slope of the line is $k = \varepsilon_0 A$. The slope is read from two points of the fitted line far apart, not from the measurement points (chapters *The capacitor and its energy* and *Graphing and fitting a straight line*).
-**Reading the graph:** The points $\tfrac{1}{d} = 0.20\,\tfrac{1}{\text{mm}}$, $C = 93\,\text{pF}$ and $\tfrac{1}{d} = 1.00\,\tfrac{1}{\text{mm}}$, $C = 376\,\text{pF}$, which are circled in the graph, are read from the line.
+**Reading the graph:** The points $\tfrac{1}{d} = 0.40\,\tfrac{1}{\text{mm}}$, $C = 164\,\text{pF}$ and $\tfrac{1}{d} = 0.90\,\tfrac{1}{\text{mm}}$, $C = 341\,\text{pF}$, which are circled in the graph, are read from the line.
 **Formula:** $k = \dfrac{\Delta C}{\Delta(1/d)}$ and $k = \varepsilon_0 A$, so $\varepsilon_0 = \dfrac{k}{A}$
 **Conversions:** $A = 0.200\,\text{m} \cdot 0.200\,\text{m} = 0.0400\,\text{m}^2$. The unit of the slope is $\text{pF} \cdot \text{mm} = 10^{-12}\,\text{F} \cdot 10^{-3}\,\text{m} = 10^{-15}\,\text{F}\cdot\text{m}$.
-**Substitution:** $k = \dfrac{376\,\text{pF} - 93\,\text{pF}}{1.00\,\tfrac{1}{\text{mm}} - 0.20\,\tfrac{1}{\text{mm}}} = \dfrac{283\,\text{pF}}{0.80\,\tfrac{1}{\text{mm}}} = 353.8\,\text{pF}\cdot\text{mm} = 3.538 \cdot 10^{-13}\,\text{F}\cdot\text{m}$ and $\varepsilon_0 = \dfrac{3.538 \cdot 10^{-13}\,\text{F}\cdot\text{m}}{0.0400\,\text{m}^2} = 8.84 \cdot 10^{-12}\,\text{F/m}$
-**Answer:** $k \approx 354\,\text{pF}\cdot\text{mm}$ and $\varepsilon_0 \approx (8.8 \pm 0.3) \cdot 10^{-12}\,\text{F/m}$. The calculator gives the intermediate result $8.84 \cdot 10^{-12}\,\text{F/m}$, but the result is given to two significant figures, because the thickness of the spacers alone is uncertain by a few per cent. The result agrees with the table value $8.854 \cdot 10^{-12}\,\text{F/m}$.
-**Reasonableness:** The unit is correct: $\tfrac{\text{F}\cdot\text{m}}{\text{m}^2} = \tfrac{\text{F}}{\text{m}}$. The intermediate result differs from the table value by only about $0.1\,\%$, which is much less than the uncertainty of the measurement. Such good agreement is partly chance.
+**Substitution:** $k = \dfrac{341\,\text{pF} - 164\,\text{pF}}{0.90\,\tfrac{1}{\text{mm}} - 0.40\,\tfrac{1}{\text{mm}}} = \dfrac{177\,\text{pF}}{0.50\,\tfrac{1}{\text{mm}}} = 354.0\,\text{pF}\cdot\text{mm} = 3.540 \cdot 10^{-13}\,\text{F}\cdot\text{m}$ and $\varepsilon_0 = \dfrac{3.540 \cdot 10^{-13}\,\text{F}\cdot\text{m}}{0.0400\,\text{m}^2} = 8.85 \cdot 10^{-12}\,\text{F/m}$
+**Answer:** $k \approx 354\,\text{pF}\cdot\text{mm}$ and $\varepsilon_0 \approx (8.9 \pm 0.3) \cdot 10^{-12}\,\text{F/m}$. The calculator gives the intermediate result $8.85 \cdot 10^{-12}\,\text{F/m}$, but the result is given to two significant figures, because the thickness of the spacers alone is uncertain by a few per cent. The result agrees with the table value $8.854 \cdot 10^{-12}\,\text{F/m}$.
+**Reasonableness:** The unit is correct: $\tfrac{\text{F}\cdot\text{m}}{\text{m}^2} = \tfrac{\text{F}}{\text{m}}$. The intermediate result differs from the table value by only about $0.05\,\%$, which is much less than the uncertainty of the measurement. Such good agreement is partly chance.
 
 ### d)
-**Given:** the point of the line of part c $(0.20\,\tfrac{1}{\text{mm}}; 93\,\text{pF})$ and the slope $k = 353.8\,\text{pF}\cdot\text{mm}$; the side of a plate $200\,\text{mm}$; the distances $1.0\text{–}6.0\,\text{mm}$
+**Given:** the point of the line of part c $(0.40\,\tfrac{1}{\text{mm}}; 164\,\text{pF})$ and the slope $k = 354.0\,\text{pF}\cdot\text{mm}$; the side of a plate $200\,\text{mm}$; the distances $1.0\text{–}6.0\,\text{mm}$
 **Find:** the point $b$ where the line crosses the vertical axis, its interpretation and the range of validity of the model
 **Principle:** The intercept is the value of the line when $\tfrac{1}{d} \to 0$, that is, when the plates are very far apart. Then the mutual capacitance of the plates vanishes, and what is left is the part that the meter measures in any case. The parallel-plate capacitor model requires a uniform field, so the distance must be small compared with the size of the plates (chapters *Graphing and fitting a straight line* and *The capacitor and its energy*).
 **Reading the graph:** The dashed extension of the line crosses the vertical axis at about $22\,\text{pF}$, which is marked in the graph with an orange point.
@@ -318,10 +318,10 @@ On the horizontal axis $\tfrac{1}{d}\ (\tfrac{1}{\text{mm}})$ and on the vertica
 **Conversions:** None needed: the slope and the value of the quantity $\tfrac{1}{d}$ are in the units $\text{pF}\cdot\text{mm}$ and $\tfrac{1}{\text{mm}}$, so the product is in picofarads.
 **Substitution:** $$
 \begin{aligned}
-b &= 93\,\text{pF} \\
-&- 353.8\,\text{pF}\cdot\text{mm} \cdot 0.20\,\tfrac{1}{\text{mm}} \\
-&= 93\,\text{pF} - 70.8\,\text{pF} \\
-&= 22.2\,\text{pF}
+b &= 164\,\text{pF} \\
+&- 354.0\,\text{pF}\cdot\text{mm} \cdot 0.40\,\tfrac{1}{\text{mm}} \\
+&= 164\,\text{pF} - 141.6\,\text{pF} \\
+&= 22.4\,\text{pF}
 \end{aligned}
 $$
 **Answer:** $b \approx 22\,\text{pF}$, two significant figures, because the difference of two numbers of similar size has a larger relative uncertainty than either number.
