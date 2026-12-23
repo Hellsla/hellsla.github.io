@@ -284,7 +284,7 @@ Se on yli $10$ kertaa suurempi kuin epävarmuus $40\,\text{kWh}$, ja välit ovat
 **Järkevyys:** Se on sama määrä kuin noin $12\,000$ omakotitalon vuoden sähkönkulutus. Se sopii suurelle datakeskukselle.
 
 ### b)
-**Kysytty:** mihin palvelinten käyttämä sähköenergia päätyy
+**Kysytty:** mihin palvelinten käyttämä sähköenergia päätyy ja miksi kaikkea ei saada talteen
 **Periaate:** Energia säilyy. Laite, joka ei varastoi energiaa eikä tee työtä ympäristöönsä, luovuttaa ottamansa energian lopulta lämpönä.
 **Mallivastaus:** Palvelimet eivät varastoi energiaa eivätkä liikuta mitään merkittävästi. Tiedon käsittely ei sido energiaa. Siksi lähes kaikki sähköenergia muuttuu piireissä lämmöksi, ja lämpö on johdettava pois jäähdytyksellä. Energia ei häviä, vaan siirtyy palvelinten kautta ympäristöön lämpönä. Osa lämmöstä karkaa ilmaan ja rakennuksiin, joten kaikkea ei saada talteen.
 
