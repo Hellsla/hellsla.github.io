@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c2660e7771ff31ab
+CONTENT-HASH: 9d6c135b31ad1e10
 
 ## Blocking
 
@@ -7,8 +7,8 @@ None.
 
 ## Polish
 
-None.
+- Equipment list and teacher.md: "suureen kulmaan" can read as "of the quantity". NEW: "kulmamittari suuren kulman mittaamiseen tarkistusmittauksessa ja laajennukseen".
 
 ## Checked (delta, 2026-12-23)
 
-Corrected large-angle timing hint is clear, matches the same wording in the check measurement and overrides the general "wait a couple of swings" hint for large angles only.
+Protractor wording in equipment and teacher preparation note agrees with the check measurement in all modes.

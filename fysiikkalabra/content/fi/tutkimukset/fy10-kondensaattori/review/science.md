@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d24e2ceb2c014edc
+CONTENT-HASH: b41964c72a0da2db
 
 ## Blocking
 None.
@@ -8,6 +8,5 @@ None.
 None.
 
 ## Checked (delta, 2026-12-23)
-- fy6-2 `why` now says connecting the voltmeter in parallel and choosing the range; the chapter teaches both (sections on the voltmeter and on range choice).
-- The rest is unchanged since round 1 and was checked there: τ does not depend on the choice of $t=0$ within the decay; including the flat start distorts it (8.0 s becomes 8.5 s); the logarithm rule covers $u$ and $U_0-u$; the mean of $C$ is used only when the values agree.
-- fy6-3 and fy6-13 teach what `why` says.
+- teacher.md line 14: in discharge the current passes the wires, switch and resistor but not the source (switch position B in the circuit figure); in charging also the source. Correct, and the same as the extension text in investigation.md.
+- τ = (R + r)·C makes C = τ/R too large, most at small R: with r = 300 Ω the excess is 30 % at 1 kΩ and 3 % at 10 kΩ. As constant term rC in the τ(R) graph: correct.

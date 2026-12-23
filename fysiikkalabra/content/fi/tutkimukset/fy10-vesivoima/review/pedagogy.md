@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e1518bcb8be6e24d
+CONTENT-HASH: d2c430483d44e739
 
 ## Blocking
 
@@ -7,8 +7,8 @@ None.
 
 ## Polish
 
-- investigation.md, guided box (teacher decides, wording is approved): "mieluiten suuttimen koolla" could be put in parentheses so it does not read as preferring flow over height.
+- teacher.md, losses bullet: "ja pieneltä osin ääneksi" reads as belonging to the resistance item. NEW: "sekä pieneltä osin ääneksi".
 
 ## Checked (delta, 2026-12-23)
 
-The tap sentence now follows "Pidä toinen niistä ja kuorma vakiona.", so "niistä" refers to flow and height (earlier polish item resolved); the paragraph reads consistently.
+Teacher note's energy-loss list is physically right.
