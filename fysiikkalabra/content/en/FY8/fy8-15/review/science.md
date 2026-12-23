@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 525436d49c3063f1
+CONTENT-HASH: 6e1705ccdedb2a6b
 
 ## Blocking
 
 ## Polish
-- Box 1: "can exist free" could add "(the pion is unstable and soon decays)" so that "free" is not read as "stable". Optional; the decay chapter text covers it.
-- Box 1: the reason $ud$ does not occur could also name the strong interaction (line 204: quarks stay bound in hadrons), linking it to confinement and not only to the naming of meson and baryon.
-
-## Vanhan sisällön löydökset
-None.
+- Figure skaalat — a faint outline of the removed electron remains at the lower left of the atom (about 157, 453 of the picture); no wrong physics — clean the picture.
 
 ## Checked
-batch delta review: two changed Pysähdy boxes (lines 233–239 and 380–386). Previous Blocking finding (a "detector cannot see" answer that contradicted confinement) is gone: the new box asks for charges and which combinations can exist free, which matches lines 202–204 and the summary line 499. Recomputed: $u\bar{d}$: $+\tfrac23 + \tfrac13 = +1$; $uud$: $+1$; $ud$: $+\tfrac13$. Correct, and the identification of $u\bar{d}$ as a meson ($\pi^+$, line 202) and $uud$ as a baryon is consistent. Q box: $(135 - 140)\,\text{MeV} = -5\,\text{MeV}$, correct, and the conclusion matches the condition $Q > 0$ stated at line 503 (a free particle at rest has no other energy to draw on).
+- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals. (`reviews.py scope` classed the change as full because inquiry.json's answer data changed.)
+- New transfer task π⁻ → μ⁻ + antineutrino: Q = 139.570 − 105.658 = 33.912 MeV; mistakes 245.2 and 139.6 right with right feedback. Charge −1 = −1 + 0 and lepton number 0 = 1 − 1 hold and agree with the chapter's table.
+- Reasonableness: m_μ/m_π = 0.757, so about a quarter is released; 33.912 / 0.782 = 43, over forty: right. Three decimals follow from the masses. Pions do decay quickly high in the atmosphere.
+- Figure skaalat viewed: five electrons and five red protons, so the atom is now neutral; the description says five.
+- Changed items compared with the Finnish text mechanically: the same numbers in the changed tasks, hints, feedback and solutions.

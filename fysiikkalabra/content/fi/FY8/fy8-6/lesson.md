@@ -308,17 +308,17 @@ h = ek = \frac{e\,(U_2 - U_1)}{f_2 - f_1}
 \begin{aligned}
 &h = \frac{e\,(U_2 - U_1)}{f_2 - f_1} \\
 &= \frac{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 1{,}22\,\text{V}}{3{,}00 \cdot 10^{14}\,\tfrac{1}{\text{s}}} \\
-&= 6{,}515 \cdot 10^{-34}\,\text{J}\,\text{s}
+&= 6{,}5148 \cdot 10^{-34}\,\text{J}\,\text{s}
 \end{aligned}
 ```
 
 <!-- vaihe -->
 
-**Tulos.** Ryhmän arvo Planckin vakiolle on $h = 6{,}52 \cdot 10^{-34}\,\text{J}\,\text{s}$. Tulos ilmoitetaan kolmella merkitsevällä numerolla, koska jännitteiden erotuksessa $1{,}22\,\text{V}$ ja taajuuksien erotuksessa $3{,}00 \cdot 10^{14}\,\text{Hz}$ on kolme merkitsevää numeroa.
+**Tulos.** Ryhmän arvo Planckin vakiolle on $h = 6{,}51 \cdot 10^{-34}\,\text{J}\,\text{s}$. Tulos ilmoitetaan kolmella merkitsevällä numerolla, koska jännitteiden erotuksessa $1{,}22\,\text{V}$ ja taajuuksien erotuksessa $3{,}00 \cdot 10^{14}\,\text{Hz}$ on kolme merkitsevää numeroa.
 
 <!-- vaihe -->
 
-**Järkevyys.** Planckin vakion hyväksytty arvo on $6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, ja ryhmän tulos poikkeaa siitä $(6{,}515 - 6{,}626) : 6{,}626 \approx -1{,}7\,\%$. Ero on pieni, kun kynnysjännitteet ja aallonpituudet tunnetaan vain muutaman prosentin tarkkuudella. Arvio pyöreillä luvuilla: $1{,}2\,\text{V} : (3 \cdot 10^{14}\,\text{Hz}) = 4 \cdot 10^{-15}\,\text{V}\,\text{s}$, ja $1{,}6 \cdot 10^{-19}\,\text{C} \cdot 4 \cdot 10^{-15}\,\text{V}\,\text{s} \approx 6{,}4 \cdot 10^{-34}\,\text{J}\,\text{s}$.
+**Järkevyys.** Planckin vakion hyväksytty arvo on $6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, ja ryhmän tulos poikkeaa siitä $(6{,}5148 - 6{,}626) : 6{,}626 \approx -1{,}7\,\%$. Ero on pieni, kun kynnysjännitteet ja aallonpituudet tunnetaan vain muutaman prosentin tarkkuudella. Arvio pyöreillä luvuilla: $1{,}2\,\text{V} : (3 \cdot 10^{14}\,\text{Hz}) = 4 \cdot 10^{-15}\,\text{V}\,\text{s}$, ja $1{,}6 \cdot 10^{-19}\,\text{C} \cdot 4 \cdot 10^{-15}\,\text{V}\,\text{s} \approx 6{,}4 \cdot 10^{-34}\,\text{J}\,\text{s}$.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että LEDin jännitettä kasvattamalla sen valo muuttuu sinisemmäksi, koska elektronit saavat enemmän energiaa. Fotonin energian määrää kuitenkin puolijohteen energia-aukko, ei jännite. Kynnysjännitettä suurempi jännite kasvattaa virtaa, joten fotoneja syntyy enemmän ja LED loistaa kirkkaammin, mutta jokaisen fotonin energia on yhä likimain $E_\text{g}$. Ylimääräinen energia lämmittää LEDiä. Punaisesta LEDistä ei siksi saa sinistä valoa millään jännitteellä, ja liian suuri virta vain rikkoo LEDin.

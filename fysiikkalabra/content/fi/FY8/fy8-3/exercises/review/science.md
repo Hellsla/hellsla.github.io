@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 878937acb40d400a
+CONTENT-HASH: ef2e1ca3c44ea874
 
 ## Blocking
 
 ## Polish
-- exercises/exercises.json (fy8-3-L2-10), carried over — one clause in the solution's Järkevyys could say that the speed is a quantity of Bohr's model and that the wave-mechanical model has no orbit. Optional.
 
 ## Checked
-- Hash 878937acb40d400a at the start and the end. The diff is empty: the set is the version I passed, so the earlier PASS stands. Its answers were not recomputed again.
+- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals.
+- Line 3→1: hc / 12.09 eV = 102.6 nm, so 103 nm is the right rounding (102 was wrong); it agrees with 102.6 nm in the later solutions. 2→1 121.6 nm and 3→2 656 nm agree.

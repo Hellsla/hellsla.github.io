@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: d647d5b2f8ebc0f5
+CONTENT-HASH: 138de53c9df6d595
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Capitalisation and sentence grammar after the change are correct in every edited task (e.g. fy8-5 mid-text removal reads "Kielen pituus on ...").
-- Diff only removes the prefix "Esimerkkiaineisto: " and capitalises the next word; no numbers, data, criteria or answers changed.
-- The tasks still open with the situation and end with the question; the data is plainly given, so the prefix label was redundant.
+- Delta review of the changed text (last commit, end-of-course corrections).
+- L1-07: the answer unit is 1/s, matching the question (photons per second).

@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 173a60e96e09d058
+CONTENT-HASH: 6e17c629042d435e
 
 ## Blocking
 
 ## Polish
-- solutions.md (L3-03) — the Kaava block writes $f_\text{valo} = c/\lambda$ but no row for $f_\text{q}$, which is given. That is correct, but one clause ("$f_\text{q}$ on annettu") would make it read as complete. (carried over; untouched by this change)
 
 ## Checked
-- Delta: exercises.json, 4 task text(s): each changed line differs from the passed version only by the removed prefix "Esimerkkiaineisto: " (and the capital of the next letter), checked mechanically line by line.
-- No number, unit, symbol, table value, answer, tolerance or solution changed; the previous quantitative checks stand.
-- Data provenance: removing the badge follows the teacher's rule (no provenance badge on example or simulated data); no task now claims a real published source it lacks.
-- `reviews.py hash fy8-7 --exercises` the same at start and end.
+- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals.
+- Green laser pointer: P·λ / (2hc) = 2.034e18 per second. The question asks for photons per second, so the unit 1/s is right (a plain count was not) and it matches the solution's unit.
+- Mistake values 4.068e18 and 2.678e18 recomputed: right, in the same unit.

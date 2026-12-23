@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 15e0937e99c4fcb5
+CONTENT-HASH: b1084bcb902dc168
 
 ## Blocking
 
 ## Polish
+- Figure skaalat — a faint outline of the removed electron remains at the lower left of the atom (about 157, 453 of the picture); no wrong physics — clean the picture.
 
 ## Checked
-- Delta review: four wording changes in lesson.md and pictures of figures the teacher approved. The rest stands as passed and was not reviewed again.
-- CMS caption: "Ilmaisimen kerrokset mittaavat törmäyksissä syntyvien hiukkasten ratoja ja energioita" is right (tracking layers and calorimeters) and agrees with the LHC paragraph.
-- ATLAS caption: the detector is in an underground cavern at CERN; 46 m and 25 m are unchanged and right.
-- Proton mass: about 1 % is the quarks' mass, "loppu" is the energy of the strong interaction. Only the number of the noun changed.
-- Conservation of baryon number and total lepton number: only the verb form changed. The condition (a model in this chapter, not an absolute law) is still stated.
+- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals. (`reviews.py scope` classed the change as full because inquiry.json's answer data changed.)
+- New transfer task π⁻ → μ⁻ + antineutrino: Q = 139.570 − 105.658 = 33.912 MeV; mistakes 245.2 and 139.6 right with right feedback. Charge −1 = −1 + 0 and lepton number 0 = 1 − 1 hold and agree with the chapter's table.
+- Reasonableness: m_μ/m_π = 0.757, so about a quarter is released; 33.912 / 0.782 = 43, over forty: right. Three decimals follow from the masses. Pions do decay quickly high in the atmosphere.
+- Figure skaalat viewed: five electrons and five red protons, so the atom is now neutral; the description says five.
+- Changed items compared with the Finnish text mechanically: the same numbers in the changed tasks, hints, feedback and solutions.

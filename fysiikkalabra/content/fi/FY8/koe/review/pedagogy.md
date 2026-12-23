@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 80c9457434fabac2
+CONTENT-HASH: 92663be8e255b4fc
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- content/fi/FY8/koe/solutions.md "Hyväksytään myös" (part d): the accepted remark names no error source, yet it earns the tick "Nimesin virhelähteen ..." although the task says "Nimeä yksi virhelähde"; say which words of that tick the remark satisfies, or also ask for a named source.
 
 ## Checked
-- k6 c: the printed formula is gone, so part b's model is no longer disclosed; my earlier Blocking is resolved.
-- k6 c still defines $\mu$ as the attenuation-law constant for the net pulse rate and gives the chapter, so the student knows what to determine; rubric and solution agree.
-- k5 b: visible-photon range 1.7–3.3 eV leaves the conclusion (below 10.2 eV) unchanged.
-- k2 d: the energy-gap term is used consistently in rubric and solution. k1 a: "yksivärinen" is plainer and right.
-- Delta since the last PASS; earlier checks and Polish stand. No new captures.
+- Delta since the last PASS: one added accepted answer in part d (deviation within measurement uncertainty, argued from the extreme lines of part c). It is a fair, evidence-based alternative and tells the student which ticks it earns; earlier checks stand.

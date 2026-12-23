@@ -306,17 +306,17 @@ h = ek = \frac{e\,(U_2 - U_1)}{f_2 - f_1}
 \begin{aligned}
 &h = \frac{e\,(U_2 - U_1)}{f_2 - f_1} \\
 &= \frac{1.602 \cdot 10^{-19}\,\text{C} \cdot 1.22\,\text{V}}{3.00 \cdot 10^{14}\,\tfrac{1}{\text{s}}} \\
-&= 6.515 \cdot 10^{-34}\,\text{J}\,\text{s}
+&= 6.5148 \cdot 10^{-34}\,\text{J}\,\text{s}
 \end{aligned}
 ```
 
 <!-- vaihe -->
 
-**Answer.** The value of the group for the Planck constant is $h = 6.52 \cdot 10^{-34}\,\text{J}\,\text{s}$. The result is given with three significant figures, because the difference of the voltages, $1.22\,\text{V}$, and the difference of the frequencies, $3.00 \cdot 10^{14}\,\text{Hz}$, have three significant figures.
+**Answer.** The value of the group for the Planck constant is $h = 6.51 \cdot 10^{-34}\,\text{J}\,\text{s}$. The result is given with three significant figures, because the difference of the voltages, $1.22\,\text{V}$, and the difference of the frequencies, $3.00 \cdot 10^{14}\,\text{Hz}$, have three significant figures.
 
 <!-- vaihe -->
 
-**Reasonableness.** The accepted value of the Planck constant is $6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, and the result of the group differs from it by $(6.515 - 6.626) : 6.626 \approx -1.7\,\%$. The difference is small when the threshold voltages and wavelengths are known only to within a few per cent. An estimate with round numbers: $1.2\,\text{V} : (3 \cdot 10^{14}\,\text{Hz}) = 4 \cdot 10^{-15}\,\text{V}\,\text{s}$, and $1.6 \cdot 10^{-19}\,\text{C} \cdot 4 \cdot 10^{-15}\,\text{V}\,\text{s} \approx 6.4 \cdot 10^{-34}\,\text{J}\,\text{s}$.
+**Reasonableness.** The accepted value of the Planck constant is $6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, and the result of the group differs from it by $(6.5148 - 6.626) : 6.626 \approx -1.7\,\%$. The difference is small when the threshold voltages and wavelengths are known only to within a few per cent. An estimate with round numbers: $1.2\,\text{V} : (3 \cdot 10^{14}\,\text{Hz}) = 4 \cdot 10^{-15}\,\text{V}\,\text{s}$, and $1.6 \cdot 10^{-19}\,\text{C} \cdot 4 \cdot 10^{-15}\,\text{V}\,\text{s} \approx 6.4 \cdot 10^{-34}\,\text{J}\,\text{s}$.
 
 ## Common misconception
 Many people think that by increasing the voltage of an LED its light becomes bluer, because the electrons receive more energy. The energy of a photon is decided by the energy gap of the semiconductor, however, not by the voltage. A voltage greater than the threshold voltage increases the current, so more photons are created and the LED shines brighter, but the energy of every photon is still approximately $E_\text{g}$. The extra energy heats the LED. So blue light cannot be obtained from a red LED at any voltage, and too large a current only breaks the LED.

@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 9851390cd39b6f30
+CONTENT-HASH: aac0725e1d1b7540
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- The reasonableness note now separates one photon (unnoticed) from the push of very many photons (measurable); it matches the lesson's radiation-pressure subsection and corrects the earlier overstatement.
-- Judged the text changes since the last verdict; earlier checks stand. No new captures.
+- Delta review of the changed text (last commit, end-of-course corrections).
+- Reasonableness checks: the power is stated as about 1e-14 W (very weak, no unsupported claim about the eye), and the lower bound of the momentum triangle is corrected to 0.046e-23, so the comparison can be followed.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 15e0937e99c4fcb5
+CONTENT-HASH: b1084bcb902dc168
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-batch delta review: diff only (house permission for stale reviews as deltas); CMS and ATLAS captions say more about what the detectors do; language fixes correct; figure pictures are teacher-approved.
+- Scope reads as full because inquiry.json changed; as instructed, only the last commit's changes were judged, the rest rests on the earlier PASS.
+- Transfer task is now pi- -> mu- + antineutrino: solvable from the lesson's particle table and mass-energy relation, new to the student, not given away by the lesson; hints, both mistake messages and the solution follow the new data.
+- Scales figure and its description now show five electrons, consistent with each other.
