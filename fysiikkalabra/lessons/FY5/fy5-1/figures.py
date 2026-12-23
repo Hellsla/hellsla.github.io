@@ -82,7 +82,7 @@ def door_hinge_view():
     L = 92
     force(f, (412, 242), (412, 242 - L)); f.tex(395, 156, r"\overline{F}_1", "end", FORCE)
     force(f, (150, 242), (150, 242 - L)); f.tex(167, 156, r"\overline{F}_2", "start", FORCE)
-    force(f, (hinge[0] + D + 6 + L, 250), (hinge[0] + D + 6, 250)); f.tex(hinge[0] + D + 6 + L / 2, 222, r"\overline{F}_3", "middle", FORCE)
+    force(f, (hinge[0] + D + L, 250), (hinge[0] + D, 250)); f.tex(hinge[0] + D + L / 2, 222, r"\overline{F}_3", "middle", FORCE)
     f.tex(300, 30, r"\text{ylhäältä katsottuna}", "middle", MUTED)
     return f.svg()
 
