@@ -36,6 +36,23 @@
     "**Vastaus.** $s={{a}}\\,\\text{m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Matka on puolet siitä, mitä kappale kulkisi koko ajan loppunopeudellaan $at$."
    ]
+  },
+  "aika": {
+   "tilanne": {
+    "auto": "Auto lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ matkan ${{s}}\\,\\text{m}$.",
+    "pyora": "Pyöräilijä lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ matkan ${{s}}\\,\\text{m}$.",
+    "kelkka": "Kelkka lähtee levosta mäestä ja kiihtyy tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ matkan ${{s}}\\,\\text{m}$."
+   },
+   "kysymys": "Kuinka kauan tähän matkaan kuluu?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: alkunopeus $v_0=0$, kiihtyvyys $a={{acc}}\\,\\text{m/s}^2$ ja matka $s={{s}}\\,\\text{m}$. Kysytty: aika $t$.",
+    "**Periaate.** Kappale lähtee levosta, joten matka on $(t, v)$-kuvaajan alle jäävän kolmion ala. Aika ratkaistaan tästä yhtälöstä.",
+    "**Kaava.** $s=\\dfrac{1}{2}at^2$, josta $t=\\sqrt{\\dfrac{2s}{a}}$.",
+    "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{m}$ ja $\\text{m/s}^2$.",
+    "**Sijoitus.** $t=\\sqrt{\\dfrac{2\\cdot {{s}}\\,\\text{m}}{ {{acc}}\\,\\text{m/s}^2 }}$",
+    "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Kun tulos sijoitetaan kaavaan $\\dfrac12at^2$, saadaan annettu matka. Pidempi matka vie kauemmin."
+   ]
   }
  },
  "virheet": {
@@ -43,6 +60,8 @@
   "km-nelio": "Aika jäi neliöimättä. Kiihtyvän osan termi on $\\dfrac{1}{2}at^2$: nopeuden kasvu $at$ kertautuu vielä ajalla.",
   "km-v0": "Alkunopeus puuttuu. Kappaleella on jo alussa nopeus, joten matkaan kuuluu myös suorakulmio $v_0t$.",
   "kl-puoli": "Puolikas jäi pois. Levosta lähtevän matka on kolmion ala, joten siitä otetaan puolet: $\\dfrac{1}{2}at^2$.",
-  "kl-nelio": "Aika jäi neliöimättä. Matka on $\\dfrac{1}{2}at^2$, jossa aika on toisessa potenssissa."
+  "kl-nelio": "Aika jäi neliöimättä. Matka on $\\dfrac{1}{2}at^2$, jossa aika on toisessa potenssissa.",
+  "ka-juuri": "Neliöjuuri puuttuu. Yhtälöstä saadaan $t^2$, ja aika on sen neliöjuuri.",
+  "ka-kaksi": "Kerroin 2 puuttuu. Yhtälöstä $s=\\dfrac12at^2$ saadaan $t^2=\\dfrac{2s}{a}$."
  }
 }

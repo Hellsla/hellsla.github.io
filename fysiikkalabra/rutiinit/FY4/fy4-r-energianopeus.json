@@ -1,0 +1,253 @@
+{
+ "v": 1,
+ "id": "fy4-r-energianopeus",
+ "kurssi": "FY4",
+ "luvut": [
+  "fy4-7",
+  "fy4-8"
+ ],
+ "taito": "nopeus-energiasta",
+ "siemen": 20261412,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "heitto",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "v0": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "h": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "parveke",
+     "alue": {
+      "v0": [
+       "4.00",
+       "6.00"
+      ],
+      "h": [
+       "2.00",
+       "6.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "silta",
+     "alue": {
+      "v0": [
+       "5.00",
+       "8.00"
+      ],
+      "h": [
+       "3.00",
+       "8.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "kallio",
+     "alue": {
+      "v0": [
+       "4.00",
+       "6.00"
+      ],
+      "h": [
+       "2.00",
+       "6.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "sqrt(v0^2 + 2 * g * h)",
+    "yksikko": "m/s",
+    "sn": [
+     "v0",
+     "h"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "en-summa",
+     "kaava": "v0 + sqrt(2 * g * h)"
+    },
+    {
+     "id": "en-ei-v0",
+     "kaava": "sqrt(2 * g * h)"
+    },
+    {
+     "id": "en-ei-juurta",
+     "kaava": "v0^2 + 2 * g * h"
+    }
+   ]
+  },
+  {
+   "id": "levosta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "h": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kelkka",
+     "alue": {
+      "h": [
+       "1.00",
+       "8.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "liukumaki",
+     "alue": {
+      "h": [
+       "2.00",
+       "10.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "pallo",
+     "alue": {
+      "h": [
+       "1.00",
+       "20.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "sqrt(2 * g * h)",
+    "yksikko": "m/s",
+    "sn": [
+     "h"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "el-kaksi",
+     "kaava": "sqrt(g * h)"
+    },
+    {
+     "id": "el-ei-juurta",
+     "kaava": "2 * g * h"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "heitto",
+   "syote": {
+    "v0": "5.00",
+    "h": "4.00",
+    "g": "9.81"
+   },
+   "vastaus": "10.2"
+  },
+  {
+   "variantti": "heitto",
+   "syote": {
+    "v0": "4.00",
+    "h": "2.00",
+    "g": "9.81"
+   },
+   "vastaus": "7.43"
+  },
+  {
+   "variantti": "heitto",
+   "syote": {
+    "v0": "8.00",
+    "h": "8.00",
+    "g": "9.81"
+   },
+   "vastaus": "14.9"
+  },
+  {
+   "variantti": "heitto",
+   "syote": {
+    "v0": "5.21",
+    "h": "3.29",
+    "g": "9.81"
+   },
+   "vastaus": "9.58"
+  },
+  {
+   "variantti": "levosta",
+   "syote": {
+    "h": "5.00",
+    "g": "9.81"
+   },
+   "vastaus": "9.90"
+  },
+  {
+   "variantti": "levosta",
+   "syote": {
+    "h": "1.00",
+    "g": "9.81"
+   },
+   "vastaus": "4.43"
+  },
+  {
+   "variantti": "levosta",
+   "syote": {
+    "h": "20.0",
+    "g": "9.81"
+   },
+   "vastaus": "19.8"
+  },
+  {
+   "variantti": "levosta",
+   "syote": {
+    "h": "2.78",
+    "g": "9.81"
+   },
+   "vastaus": "7.39"
+  }
+ ]
+}

@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d5df255b56b60d30
+CONTENT-HASH: b5b43e2291d5ebc4
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] title "Nopeus (t, x)-kuvaajasta" (all languages) — the questions ask for position or time; e.g. "Tasainen liike (t, x)-kuvaajasta".
-- [Minor] fi `tilanne`, 360 px — the line can break right after "(t, x)-"; keep the compound together if the renderer allows.
-- [Minor] open solution — a long inline expression is set as its own box, so the following punctuation starts a line ("."); shared renderer behaviour (scripts/rutiini_sivu.py), for a later shared fix.
+- [Minor] `nimi` (all languages) — "Nopeus (t, x)-kuvaajasta" while the questions ask position or time (velocity is an intermediate step) — e.g. "Tasainen liike (t, x)-kuvaajasta".
+- [Minor] `ratkaisu` — reading the points and computing `v` sits under "Muunnokset. Ei tarvita." — the heading misleads slightly; consider putting the reading in `Kaava` or `Sijoitus`.
 
 ## Checked
-- Hash run at start and end; matches. Closed cards at 360 px in fi, en, fi-easy (all capture tiles). Solutions: 25 loads per language with ?ratkaisut=1, horizontal overflow measured; open-solution sheets viewed. Feedback texts read in source only, not triggered.
-- Picture: rutiini-nopeuskuvaaja.webp.
+- Hash run at start and end. Preview built (review gate patched) and captured at 360 px in fi, en, fi-easy: all six variants (paikka, hetki and the new 2 and 3); longest instance, one own-error feedback triggered, solution opened.
+- No page overflow (width 360), KaTeX errors or raw markup; the 2 px inline-span differences are rounding.
+- Picture: three (t, x) graphs: axes with quantity and unit, readable ticks, readings on grid points, lines labelled x_A and x_B and distinct; alt values match.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4
