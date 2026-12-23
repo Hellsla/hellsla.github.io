@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2c4550727dc243fb
+CONTENT-HASH: dd6cb836fb5b6a88
 
 ## Blocking
 None.
@@ -11,6 +11,7 @@ None.
 ## Checked
 - Opened at 360 px with the solution open: fi-fy6-r-virheraja.png, en-fy6-r-virheraja.png, fi-easy-fy6-r-virheraja.png.
 - Variants shown in the captures: virta; other variants judged from the text files only.
+- Re-check: read the new ranges in the template (U 1.000–1.499, I 20.0–74.9); texts and layout reported unchanged, captures not re-made.
 - Not captured: widths above 360 px.
 
 ## Scores
