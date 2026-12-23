@@ -224,13 +224,13 @@
     {
      "options": [
       {
-       "fig": "fy6-15/merkki-3"
+       "fig": "kalvo/merkki-3"
       },
       {
-       "fig": "fy6-15/merkki-1"
+       "fig": "kalvo/merkki-1"
       },
       {
-       "fig": "fy6-15/merkki-2",
+       "fig": "kalvo/merkki-2",
        "right": true
       }
      ],
