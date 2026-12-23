@@ -1,6 +1,6 @@
 # FY10: neljä turvallisuusehdotusta (2026-12-23)
 
-Opettaja päättää jokaisesta erikseen. Mitään ei ole viety sisältöön. Polut ovat kansiossa `fysiikkalabra/content/fi/tutkimukset/`.
+Opettaja hyväksyi kaikki neljä muodossa UUSI (B 927), ja ne on viety sisältöön. Polut ovat kansiossa `fysiikkalabra/content/fi/tutkimukset/`.
 
 **1. Kaasu: kolvi kuumassa hauteessa** (`fy10-kaasu/investigation.json`, turvallisuuslista)
 - NYT: (ei mainintaa turvallisuuslistassa; työohje käskee jo kiinnittää kolvin statiiviin)

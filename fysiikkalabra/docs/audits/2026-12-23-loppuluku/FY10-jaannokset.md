@@ -1,7 +1,7 @@
 # FY10: loppuluvun jäännökset, NYT ja UUSI (2026-12-23)
 
 Kohdan 1 suositus A ja raportin 18 pientä kohtaa (luettelo lopussa) on hyväksytty koordinaattorin valtuutuksella B 910 (rivi B 924) ja viety
-sisältöön. Kohta 2 odottaa opettajaa. Kaikki kohdat koskevat vain suomenkielisiä sivuja, koska näillä töillä ei ole muita kieliversioita.
+sisältöön. Kohdan 2 suosituksen A hyväksyi opettaja (B 927), ja se on viety sisältöön. Kaikki kohdat koskevat vain suomenkielisiä sivuja, koska näillä töillä ei ole muita kieliversioita.
 Kuvat eivät muutu. Polut ovat kansiossa `fysiikkalabra/content/fi/tutkimukset/`.
 
 ## 1. Jäähtyminen: aloituslämpötila (raportin kohdan 23 jatko)
@@ -31,8 +31,6 @@ B:ssä opiskelija käsittelee kuumempaa vettä, joten se on turvallisuusasia ja 
 
 **Ongelma.** Sivulla on kaksi sääntöä. Rivin 60 mukaan uunin käyttö kuuluu opettajalle. Rivi 65 käskee opiskelijaa kuumentamaan ja ottamaan
 lautasen uunista, ja turvallisuuslista sallii käytön "vain opettajan luvalla ja valvonnassa".
-
-**Tämä on turvallisuusohje, joten opettaja päättää.**
 
 **Suositus A: opiskelija käyttää uunia opettajan luvalla ja valvonnassa.** Sama sääntö on jo turvallisuuslistassa.
 
