@@ -20,6 +20,31 @@ def crop(svg, x, y, w, h):
     return re.sub(r'viewBox="[^"]*"', f'viewBox="{x} {y} {w} {h}"', svg, count=1)
 
 
+def moved(draw, arrows, labels=None):
+    """The page's figure with every force arrow starting on the body it acts on (teacher B 815): arrows maps a page arrow
+    (x1, y1, x2, y2) to the slide's, labels maps the place of its label (x, y). Every entry must be used."""
+    labels = labels or {}
+    used, arrow, tex = set(), Fig.arrow, Fig.tex
+
+    def a(f, x1, y1, x2, y2, *args, **kw):
+        k = (x1, y1, x2, y2)
+        if k in arrows: used.add(k); k = arrows[k]
+        return arrow(f, *k, *args, **kw)
+
+    def t(f, x, y, *args, **kw):
+        if (x, y) in labels: used.add((x, y)); x, y = labels[(x, y)]
+        return tex(f, x, y, *args, **kw)
+    Fig.arrow, Fig.tex = a, t
+    try: svg = draw()
+    finally: Fig.arrow, Fig.tex = arrow, tex
+    assert used == set(arrows) | set(labels), set(arrows) | set(labels) - used
+    return svg
+
+
+def kentta():
+    return moved(page.kentta, {(110, 110, 110, 172): (110, 106, 110, 172), (440, 106, 440, 172): (440, 101, 440, 172)})
+
+
 def plates(f, x0, x1, top, bot, fields=()):
     plate(f, x0, x1, top, +1); plate(f, x0, x1, bot, -1)
     for x in fields:
@@ -36,7 +61,7 @@ def title():
     f.tex(176, 240, r"\overline{E}", "start", FIELD, 46)
     charge(f, 305, 130, True, 24)
     def F():
-        f.arrow(290, 160, 290, 280, FORCE, 9, 28)
+        f.arrow(305, 151, 305, 280, FORCE, 9, 28)
         f.tex(272, 250, r"\overline{F}", "end", FORCE, 46, w=70)
     def v():
         f.arrow(328, 160, 328, 340, VELOCITY, 9, 28)
@@ -77,7 +102,7 @@ def along():
     f.line(80, 160, 520, 160, EQ, 3.5, "12 9")
     charge(f, 220, 160, True, 24)
     f.arrow(250, 160, 410, 160, INK, 6, 22)
-    f.arrow(220, 186, 220, 290, FORCE, 8, 26)
+    f.arrow(220, 182, 220, 290, FORCE, 8, 26)
     f.tex(238, 260, r"\overline{F}", "start", FORCE, 34, w=60)
     f.tex(330, 118, r"\text{siirtymä}", "middle", INK, 28, w=200)
     return crop(f.svg(), 50, 10, 500, 380)
@@ -167,4 +192,5 @@ def energy():
 FIGURES = {"energy": energy, "title": title, "point-q": point_q, "point150": point150, "along": along, "both": both, "gaps": gaps,
            "opt-down": lambda: _option("a", "down"), "opt-up": lambda: _option("b", "up"),
            "opt-still": lambda: _option("c", "still"), "opt-side": lambda: _option("d", "side"),
-           "aurora": lambda: _aurora("1", False), "aurora-v": lambda: _aurora("2", True)}
+           "aurora": lambda: _aurora("1", False), "aurora-v": lambda: _aurora("2", True),
+           "kentta": kentta}

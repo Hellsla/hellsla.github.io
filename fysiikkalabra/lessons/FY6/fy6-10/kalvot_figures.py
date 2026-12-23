@@ -37,6 +37,46 @@ def dim(f, x1, x2, y, label, size=36):
     f.tex((x1 + x2) / 2, y + 36, label, "middle", INK, size, 300)
 
 
+def moved(draw, arrows, labels=None):
+    """The page's figure with every force arrow starting on the body it acts on (teacher B 815): arrows maps a page arrow
+    (x1, y1, x2, y2) to the slide's, labels maps the place of its label (x, y). Every entry must be used."""
+    labels = labels or {}
+    used, arrow, tex = set(), Fig.arrow, Fig.tex
+
+    def a(f, x1, y1, x2, y2, *args, **kw):
+        k = (x1, y1, x2, y2)
+        if k in arrows: used.add(k); k = arrows[k]
+        return arrow(f, *k, *args, **kw)
+
+    def t(f, x, y, *args, **kw):
+        if (x, y) in labels: used.add((x, y)); x, y = labels[(x, y)]
+        return tex(f, x, y, *args, **kw)
+    Fig.arrow, Fig.tex = a, t
+    try: svg = draw()
+    finally: Fig.arrow, Fig.tex = arrow, tex
+    assert used == set(arrows) | set(labels), set(arrows) | set(labels) - used
+    return svg
+
+
+def influenssi():
+    # balls: metal sphere centre (214, 151), balloon centre (394, 176); the arrows run between the drawn charges
+    return moved(page.influenssi, {(228, 76, 154, 76): (214, 136, 124, 136), (376, 82, 446, 82): (394, 165, 464, 165)},
+                 {(142, 76): (146, 112), (366, 82): (462, 138)})
+
+
+def kentta():
+    # test charges at (224, 150) and (524, 150), radius 8
+    return moved(page.kentta, {(234, 126, 276, 126): (231, 150, 273, 150), (554, 126, 512, 126): (517, 150, 475, 150)},
+                 {(236, 96): (256, 128), (536, 96): (492, 128)})
+
+
+def coulomb():
+    a = {}
+    for y in (96,): a[(174, y, 102, y)] = (177, y, 105, y); a[(426, y, 498, y)] = (423, y, 495, y)
+    a[(226, 266, 298, 266)] = (223, 266, 295, 266); a[(374, 266, 302, 266)] = (377, 266, 305, 266)
+    return moved(page.coulomb, a)
+
+
 def title():
     f = Fig("kal-title", 420, "Kaksi erimerkkistä varausta etäisyydellä r vetävät toisiaan puoleensa yhtä suurilla voimilla; kaksi samanmerkkistä hylkivät toisiaan.", size=40)
     for row, (y, s2) in enumerate(((95, "-"), (270, "+"))):
@@ -44,8 +84,8 @@ def title():
         ball(f, f"kt-a{row}", x1, y, "+", 40); ball(f, f"kt-b{row}", x2, y, s2, 40)
         def arrows(y=y, s2=s2):
             d = 1 if s2 == "-" else -1
-            f.arrow(x1 + 44 * d, y, x1 + (44 + 62) * d, y, FORCE, 8, 24)
-            f.arrow(x2 - 44 * d, y, x2 - (44 + 62) * d, y, FORCE, 8, 24)
+            f.arrow(x1 + 38 * d, y, x1 + (38 + 62) * d, y, FORCE, 8, 24)
+            f.arrow(x2 - 38 * d, y, x2 - (38 + 62) * d, y, FORCE, 8, 24)
         step(f, f"r{row}", arrows)
     dim(f, 190, 410, 350, "r", 40)
     return crop(f.svg(), 45, 30, 510, 390)
@@ -56,8 +96,8 @@ def signs():
     for row, (y, s1, s2, txt) in enumerate(((110, "-", "-", r"\text{samanmerkkiset hylkivät}"), (300, "+", "-", r"\text{erimerkkiset vetävät}"))):
         ball(f, f"ks-a{row}", 190, y, s1); ball(f, f"ks-b{row}", 410, y, s2)
         d = -1 if s1 == s2 else 1
-        f.arrow(190 + 38 * d, y, 190 + 100 * d, y, FORCE, 7, 22)
-        f.arrow(410 - 38 * d, y, 410 - 100 * d, y, FORCE, 7, 22)
+        f.arrow(190 + 32 * d, y, 190 + 94 * d, y, FORCE, 7, 22)
+        f.arrow(410 - 32 * d, y, 410 - 94 * d, y, FORCE, 7, 22)
         f.tex(300, y - 72, txt, "middle", INK, 36, 500)
     return crop(f.svg(), 50, 8, 500, 352)
 
@@ -128,7 +168,7 @@ def _opt(k, factor, label):
     f = Fig(f"kal-opt{k}", 330, f"Kaksi positiivista palloa 6,0 senttimetrin etäisyydellä; voimanuolet poispäin toisistaan, pituus {factor} kertaa alkuperäinen.", width=300, size=44)
     for d, x in ((-1, 105), (1, 195)):
         ball(f, f"ko{k}{'ab'[d > 0]}", x, 95, "+", 24)
-        f.arrow(x + d * 27, 95, x + d * (27 + 72 * factor), 95, FORCE, 8, min(20, 36 * factor))
+        f.arrow(x + d * 22, 95, x + d * (22 + 72 * factor), 95, FORCE, 8, min(20, 36 * factor))
     f.tex(150, 235, label, "middle", INK, 52, 280)
     return crop(f.svg(), 0, 30, 300, 260)
 
@@ -146,7 +186,7 @@ def unequal():
     f.tex(175, 250, r"q_1 = +20\,\text{nC}", "middle", INK, 34, 240)
     f.tex(425, 250, r"q_2 = +40\,\text{nC}", "middle", INK, 34, 240)
     def ar():
-        f.arrow(176, y, 56, y, FORCE, 8, 26); f.arrow(438, y, 558, y, FORCE, 8, 26)
+        f.arrow(177, y, 57, y, FORCE, 8, 26); f.arrow(423, y, 543, y, FORCE, 8, 26)
         f.tex(105, y - 55, r"\overline{F}_{21}", "middle", FORCE, 42); f.tex(505, y - 55, r"\overline{F}_{12}", "middle", FORCE, 42)
     step(f, "a", ar)
     return crop(f.svg(), 25, 40, 560, 290)
@@ -160,8 +200,8 @@ def three():
         ball(f, f"k3{k}", x, y, "+", 34)
     dim(f, 110, 300, 205, "r"); dim(f, 300, 490, 205, "r")
     def ar():
-        f.arrow(300, y - 52, 400, y - 52, FORCE, 7, 22); f.arrow(300, y - 52, 200, y - 52, FORCE, 7, 22)
-        f.tex(215, y - 92, r"\overline{F}_2", "middle", FORCE, 40); f.tex(385, y - 92, r"\overline{F}_1", "middle", FORCE, 40)
+        f.arrow(332, y, 432, y, FORCE, 7, 22); f.arrow(268, y, 168, y, FORCE, 7, 22)
+        f.tex(215, y - 58, r"\overline{F}_2", "middle", FORCE, 40); f.tex(385, y - 58, r"\overline{F}_1", "middle", FORCE, 40)
     step(f, "a", ar)
     return crop(f.svg(), 50, 10, 500, 270)
 
@@ -178,7 +218,7 @@ def _rods(fid, forces):
     dim(f, x1, x2, 388, r"6{,}0\,\text{cm}", 40)
     if forces:
         def ar():
-            f.arrow(x1 + 48, y, x1 + 118, y, FORCE, 8, 24); f.arrow(x2 - 48, y, x2 - 118, y, FORCE, 8, 24)
+            f.arrow(x1 + 41, y, x1 + 111, y, FORCE, 8, 24); f.arrow(x2 - 41, y, x2 - 111, y, FORCE, 8, 24)
             f.tex(x1 + 70, y + 62, r"\overline{F}_{21}", "middle", FORCE, 40); f.tex(x2 - 70, y + 62, r"\overline{F}_{12}", "middle", FORCE, 40)
         step(f, "dir", ar)
     return crop(f.svg(), 60, 15, 480, 440)
@@ -189,4 +229,5 @@ def rods_f(): return _rods("kal-rodsf", True)
 
 
 FIGURES = {"title": title, "hankaus": hankaus, "signs": signs, "touch": touch, "wall": wall, "spark": spark, "opt-a": opt_a, "opt-b": opt_b,
-           "opt-c": opt_c, "opt-d": opt_d, "unequal": unequal, "three": three, "rods": rods, "rods-f": rods_f}
+           "opt-c": opt_c, "opt-d": opt_d, "unequal": unequal, "three": three, "rods": rods, "rods-f": rods_f,
+           "influenssi": influenssi, "kentta": kentta, "coulomb": coulomb}
