@@ -144,8 +144,8 @@ for lang in i18n.languages():
     hdr = re.search(r'<header class="top">.*?</header>', home, re.S).group(0); ftr = re.search(r'<footer class="bottom">.*?</footer>', home, re.S).group(0)
     expect(f"{lang}: the header links Näin opiskelet and then Materiaalit, no Moduulit on the front page (teacher 2026-11-04; menu plan 2026-12-23)",
            'nav-modules' not in hdr and re.findall(r'<nav [^>]*><a class="nav-study" href="nain-opiskelet.html">([^<]*)</a><details class="nav-more"><summary>([^<]*)</summary>', hdr) == [(_h.escape(T("site.study")), _h.escape(T("site.materials")))], hdr[-400:])
-    expect(f"{lang}: the footer is Ruukkilabra, Sivustosta and Tietosuoja (Työkalut between them where the grading file is), no Lukuvinkit (teacher 2026-11-04; Sivustosta moved here by the menu plan 2026-12-23)",
-           re.search(r'<a href="tietoa\.html">' + re.escape(_h.escape(T("site.about"))) + r'</a>(<a href="tyokalut\.html">' + re.escape(_h.escape(T("site.tools"))) + r'</a>)?<a href="tietosuoja\.html">', ftr) and 'href="lukuvinkit.html"' not in ftr and "LOPS" not in ftr, ftr)
+    expect(f"{lang}: the footer is Ruukkilabra, Sivustosta and Tietosuoja (Opettajalle before Sivustosta where the grading file is, and no Työkalut link: one link to that page, teacher 2026-12-23), no Lukuvinkit (teacher 2026-11-04; Sivustosta moved here by the menu plan 2026-12-23)",
+           re.search(r'<a href="tietoa\.html">' + re.escape(_h.escape(T("site.about"))) + r'</a><a href="tietosuoja\.html">', ftr) and ftr.count('href="tyokalut.html"') <= 1 and 'href="lukuvinkit.html"' not in ftr and "LOPS" not in ftr, ftr)
     expect(f"{lang}: the footer ends with © 2026 Lauri Hellsten and the rights notice (teacher 2026-11-04, 2026-11-10)",
            ftr.endswith(f'<span class="copyright">© 2026 Lauri Hellsten</span><span class="rights">{_h.escape(T("site.rights"))}</span></footer>'), ftr)
     priv = (out / "tietosuoja.html").read_text() if (out / "tietosuoja.html").is_file() else ""

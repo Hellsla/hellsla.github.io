@@ -5,8 +5,8 @@ Koordinaattorin välittämä suunnitelma (opettajan hyväksyntä ei ole vielä `
 1. Kirjavinkit, Kuuntele ja katso, Vihkot, Kaavat ja Käsitetakomo ovat yksi kohta **Materiaalit** (uusi käyttöliittymäteksti
    `site.materials`; englanniksi Materials). Kohta on avattava ryhmä, joka näyttää linkit nykyisillä nimillään; uutta sivua ei ole.
 2. Haku ei ole valikon rivi; suurennuslasi on yläpalkissa kaikilla leveyksillä (ennen se piilotettiin alle 420 px:n).
-3. Opettajalle ja Sivustosta ovat alatunnisteessa. Alatunnisteen entinen Työkalut-linkki (sama sivu kuin Opettajalle)
-   on jätetty paikalleen, kunnes opettaja päättää, yhdistetäänkö ne.
+3. Opettajalle ja Sivustosta ovat alatunnisteessa. Alatunnisteen entinen Työkalut-linkki vei samalle sivulle kuin
+   Opettajalle; opettajan päätöksellä (2026-12-23) siinä on yksi linkki nimellä Opettajalle.
 4. Etusivun ja hakusivun pikalinkeiksi jäävät Simulaatiot ja YO-kertaus (Kaavat ja Käsitetakomo siirtyivät valikkoon).
    360 px:ssä pikalinkit mahtuvat nyt yhdelle riville: ensimmäinen kurssilaatta alkaa kohdasta 520 px (ennen 571 px).
 5. Kaavasivun johdanto (fi, en): "MAFY-taulukoiden nimillä" → "taulukkokirjan nimillä" opettajan sanamuodolla.
@@ -44,6 +44,5 @@ Etusivu 360 ja 1280 px (pikalinkit):
   Ruukkilabra viereen. Tässä toteutuksessa näillä kahdella kielellä näkyy alle 420 px:n vain logomerkki (linkin nimi
   säilyy ruudunlukijalle). Vaihtoehdot: yläpalkki kahdelle riville (+52 px) tai suurennuslasi pois näillä kielillä
   kapealla näytöllä. Suomenkielinen sivu mahtuu sellaisenaan.
-- **Työkalut ja Opettajalle** alatunnisteessa vievät samalle sivulle: pidetäänkö molemmat vai yksi linkki.
 - Linkit vaihtuvat valikkopainikkeeksi edelleen alle 1152 px:n. Kolme kohtaa mahtuisi jo paljon kapeampaan; rajaa
   ei ole muutettu tässä.

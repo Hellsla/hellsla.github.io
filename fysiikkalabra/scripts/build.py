@@ -617,10 +617,8 @@ def texts(html):
     """{{t:site.footer}} in a template -> the text in the language being built (lang/<lang>.json)."""
     html = re.sub(r"\{\{t:([\w.]+)\}\}", lambda m: esc(T(m.group(1))), html)
     if grading_file():   # Opettajalle in every language's footers, before Sivustosta (menu plan 2026-12-23: the header and the menu hold
-        # only Moduulit, Näin opiskelet and Materiaalit)
+        # only Moduulit, Näin opiskelet and Materiaalit; the footer's Työkalut link of 2026-11-08 led to the same page and is this one link now, teacher 2026-12-23)
         html = html.replace(f'<a href="{ABOUT}">', f'<a href="{TEACHER_PAGE}">{esc(T("site.teacher_nav"))}</a><a href="{ABOUT}">', 1)
-        # the footer's own Työkalut link (teacher 2026-11-08) stays beside it until the teacher decides whether the two become one
-        html = html.replace('<a href="tietosuoja.html">', f'<a href="{TEACHER_PAGE}">{esc(T("site.tools"))}</a><a href="tietosuoja.html">', 1)
     return html
 
 
