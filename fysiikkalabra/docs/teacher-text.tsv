@@ -615,3 +615,12 @@ date	lang	id	file	before	after	source
 2026-12-23	en	fy1-5	content/en/FY1/fy1-5/exercises/exercises.json	c738ff512ec4b6e2	443a6957f58ba9e5	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
 2026-12-23	en	fy1-5	content/en/FY1/fy1-5/figures.json	f3dfce953c5149fa	f5f9237c69760a60	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
 2026-12-23	en	fy1-6	content/en/FY1/fy1-6/exercises/exercises.json	a031bfebf31eaba5	39d8dab8b7cbaadb	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi	fy1-6	content/fi/FY1/fy1-6/exit-ticket.json	517ff1ec6aa05c36	9e074803e0ec301f	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, 923, 935, 937, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-6	content/fi/FY1/fy1-6/inquiry.json	b8f775d690141dc6	64dd726b34fd81a1	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, 923, 935, 937, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-6	content/fi/FY1/fy1-6/lesson.md	8f94d446e4dcaf79	ddd601cf4db1cd54	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, 923, 935, 937, docs/hyvaksynnat.md
+2026-12-23	en	fy1-6	content/en/FY1/fy1-6/exit-ticket.json	e0159e51cbb1417a	bd51c526d9d9b055	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, 923, 935, 937, docs/hyvaksynnat.md
+2026-12-23	en	fy1-6	content/en/FY1/fy1-6/inquiry.json	7aa3abeb75bfdd70	0ab03a0db9ea8a90	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, 923, 935, 937, docs/hyvaksynnat.md
+2026-12-23	en	fy1-6	content/en/FY1/fy1-6/lesson.md	2604cfd30792f97f	96f9d89d5d04efdc	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, 923, 935, 937, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/exit-ticket.json	c562cc4e22139fa5	ca4f19e9127a2933	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, 923, 935, 937, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/inquiry.json	b8f4718838b1820b	95f2898d09a46f32	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, 923, 935, 937, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/lesson.md	3874dcf4789eb6f0	dd4052c00b42ac97	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, 923, 935, 937, docs/hyvaksynnat.md
