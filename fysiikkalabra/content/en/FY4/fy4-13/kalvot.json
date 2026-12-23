@@ -1,0 +1,396 @@
+{
+ "title": "Equation of motion for connected bodies",
+ "calc": {
+  "air_a": "0.10*9.81/(0.25+0.10)",
+  "air_T": "0.25*0.10*9.81/(0.25+0.10)",
+  "air_G2": "0.10*9.81",
+  "sled_a": "18/(4.0+2.0)",
+  "sled_T": "2.0*18/(4.0+2.0)",
+  "air_sum": "0.10*9.81-0.25*0.10*9.81/(0.25+0.10)",
+  "air_ma": "0.10*0.10*9.81/(0.25+0.10)"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY4 · chapter 13",
+   "fig": "kalvo/title",
+   "keys": [
+    "Each body has its own **free-body diagram**",
+    "A common **acceleration** $\\qa{a}$",
+    "The **tension** $\\qf{T}$ in the string"
+   ],
+   "notes": "Ask: why does the hanging mass fall more slowly than in free fall? Reveal first the velocities, then the accelerations."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "box": "Predict",
+   "title": "What is the free-body diagram of the descending mass?",
+   "left": [
+    {
+     "p": "The hanging mass accelerates downward and pulls the cart. No friction or air resistance; a light, inextensible string and a light, frictionless pulley.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-equal"
+      },
+      {
+       "fig": "kalvo/opt-less",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-more"
+      },
+      {
+       "fig": "kalvo/opt-none"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** the acceleration is downward, so the net force points down: $\\qf{T} < \\qf{G_2}$."
+    }
+   ],
+   "notes": "Everyone chooses and justifies before the reveal. We return to this after the formula."
+  },
+  {
+   "type": "kokeile",
+   "id": "karry",
+   "box": "Try it",
+   "title": "Cart and hanging mass: release them",
+   "poster": "kalvo/plain",
+   "notes": "Ask for a prediction first: do the cart and the hanging mass move the same distance? Start and compare $T$ and $G_2$. Change the masses."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kytketyt",
+   "box": "Notes",
+   "title": "Connected bodies",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The bodies are tied to each other with a **string** and move together.",
+     "f": false
+    },
+    {
+     "p": "A taut, **inextensible** string: the same distance in the same time, so the same magnitude of acceleration $\\qa{a}$."
+    },
+    {
+     "p": "A **light** string and a **light, frictionless** pulley: the same magnitude of tension"
+    },
+    {
+     "math": "\\qf{T_1} = \\qf{T_2} = \\qf{T}",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/same-s",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "kuviot",
+   "title": "A free-body diagram for each body",
+   "box": "Theory",
+   "left": [
+    {
+     "p": "A frictionless table, no air resistance. The string pulls **each** body toward itself.",
+     "f": false
+    },
+    {
+     "fig": "fy4-13/tilanne",
+     "crop": "8 4 582 334",
+     "f": false
+    }
+   ],
+   "notes": "Ask: which forces act on the cart? And on the hanging mass? Why is the weight of the hanging mass not in the cart's diagram?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "yhtalot",
+   "box": "Notes",
+   "title": "Equations of motion: cart and hanging mass",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "No friction or air resistance; a light, inextensible string and a light, frictionless pulley.",
+     "f": false
+    },
+    {
+     "math": "\\begin{aligned}\\qf{T} &= m_1 \\qa{a}\\\\ m_2 g - \\qf{T} &= m_2 \\qa{a}\\end{aligned}"
+    },
+    {
+     "p": "When the equations are added, $\\qf{T}$ cancels:"
+    },
+    {
+     "math": "\\qa{a} = \\frac{m_2}{m_1 + m_2}\\,g",
+     "main": true,
+     "f": "r"
+    },
+    {
+     "math": "\\qf{T} = m_1 \\qa{a} = \\frac{m_1 m_2}{m_1 + m_2}\\,g",
+     "main": true,
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pair",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "pari",
+   "box": "Think about it",
+   "title": "Are $T_1$ and $T_2$ an action–reaction pair?",
+   "left": [
+    {
+     "p": "The string pulls the cart with a force $\\qf{\\overline{T}_1}$ and the hanging mass with a force $\\qf{\\overline{T}_2}$, and $\\qf{T_1} = \\qf{T_2}$ (light string, light and frictionless pulley).",
+     "f": false
+    },
+    {
+     "p": "**They are not.** They belong to different interactions: string and cart, string and hanging mass."
+    },
+    {
+     "p": "The reaction $\\qf{\\overline{F}}$ to $\\qf{\\overline{T}_1}$ is the force with which **the cart pulls the string**.",
+     "f": "F"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/action",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "saanto",
+   "box": "Notes",
+   "title": "The tension is not the weight of the hanging mass",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The hanging mass descends with increasing speed (no air resistance), so the net force points down:",
+     "f": false
+    },
+    {
+     "math": "m_2 g - \\qf{T} = m_2 \\qa{a} > 0"
+    },
+    {
+     "math": "\\qf{T} < m_2 g",
+     "main": true
+    },
+    {
+     "p": "$\\qf{T} = m_2 g$ only when the bodies **do not accelerate**, for example when the cart is held still."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rest-fall", "crop": "3 0 500 380",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "atwood",
+   "title": "Two hanging bodies",
+   "box": "Theory",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A light, inextensible string, a light, frictionless pulley, no air resistance. $m_2 > m_1$.",
+     "f": false
+    },
+    {
+     "math": "\\begin{aligned}\\qf{T} - m_1 g &= m_1 \\qa{a}\\\\ m_2 g - \\qf{T} &= m_2 \\qa{a}\\end{aligned}"
+    },
+    {
+     "math": "\\qa{a} = \\frac{m_2 - m_1}{m_1 + m_2}\\,g",
+     "f": "r"
+    },
+    {
+     "math": "\\qf{T} = \\frac{2 m_1 m_2}{m_1 + m_2}\\,g",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy4-13/atwood",
+     "crop": "8 4 584 406",
+     "f": false
+    }
+   ],
+   "notes": "Ask: why is the tension greater than the weight of the lighter body and smaller than the weight of the heavier one?"
+  },
+  {
+   "type": "kokeile",
+   "id": "kaksi",
+   "box": "Try it",
+   "title": "Choose two hanging bodies: what about equal masses?",
+   "poster": "kalvo/atwood",
+   "notes": "Choose the situation 'two hanging bodies'. A prediction before you set $m_1 = m_2 = 0.50\\,\\text{kg}$: $\\qa{a} = 0$ and $\\qf{T} = mg$."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "A glider on an air track",
+   "box": "Worked example 1",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "On an air track (no friction) there is a $0.25\\,\\text{kg}$ glider. A light, inextensible string runs over a light, frictionless pulley to a $0.10\\,\\text{kg}$ hanging mass. Air resistance is neglected.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is the acceleration of the glider?",
+     "f": false
+    },
+    {
+     "p": "**b)** What is the tension in the string?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/air",
+     "f": false
+    }
+   ],
+   "notes": "First the free-body diagrams in the notebook, then the equations."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Solution: the glider on an air track",
+   "box": "Solution 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "No friction or air resistance: for the glider $\\qf{T} = m_1 \\qa{a}$, for the hanging mass $m_2 g - \\qf{T} = m_2 \\qa{a}$.",
+     "f": false
+    },
+    {
+     "h": "a) Add the equations"
+    },
+    {
+     "math": "\\qa{a} = \\frac{m_2 g}{m_1 + m_2}"
+    },
+    {
+     "math": "\\qa{a} = \\frac{0.10\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2}{0.25\\,\\text{kg} + 0.10\\,\\text{kg}} \\approx {n:air_a:3}\\,\\text{m/s}^2"
+    },
+    {
+     "h": "b) From the equation of the glider"
+    },
+    {
+     "math": "\\qf{T} = m_1 \\qa{a} = 0.25\\,\\text{kg} \\cdot {n:air_a:4}\\,\\text{m/s}^2 \\approx {n:air_T:3}\\,\\text{N}"
+    },
+    {
+     "answer": "$\\qa{a} \\approx {n:air_a:2}\\,\\text{m/s}^2$ and $\\qf{T} \\approx {n:air_T:2}\\,\\text{N}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/air-fbd",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: $\\qa{a} < g$, because the hanging mass also accelerates the glider. $\\qf{T}$ is smaller than $m_2 g \\approx {n:air_G2:2}\\,\\text{N}$, and the difference ${n:air_sum:2}\\,\\text{N}$ is $m_2 a$."
+  },
+  {
+   "type": "pohdi",
+   "id": "raskas",
+   "box": "Think about it",
+   "title": "The cart is heavier. How do $a$ and $T$ change?",
+   "left": [
+    {
+     "p": "The same hanging mass $m_2 = 0.50\\,\\text{kg}$, no friction or air resistance, a light inextensible string, a light frictionless pulley.",
+     "f": false
+    },
+    {
+     "math": "m_1 = 0.50\\,\\text{kg}{:}\\; \\qa{a} \\approx {n:exp1-a-0.5:2}\\,\\text{m/s}^2,\\; \\qf{T} \\approx {n:exp1-T-0.5:2}\\,\\text{N}"
+    },
+    {
+     "math": "m_1 = 1.5\\,\\text{kg}{:}\\; \\qa{a} \\approx {n:exp1-a-1.5:2}\\,\\text{m/s}^2,\\; \\qf{T} \\approx {n:exp1-T-1.5:2}\\,\\text{N}"
+    },
+    {
+     "p": "$\\qa{a}$ **decreases** and $\\qf{T}$ **increases** toward the weight $m_2 g \\approx {n:fig-G2:2}\\,\\text{N}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-carts",
+     "f": false
+    }
+   ],
+   "notes": "Ask first for the directions without calculations. Try it with the simulation on slide 3."
+  },
+  {
+   "type": "tilanne",
+   "id": "veto",
+   "title": "Sleds are pulled: an external force",
+   "box": "Extra example",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The front sled is pulled horizontally with a force of $18\\,\\text{N}$. No friction or air resistance; the ropes are horizontal, light and inextensible. What is the tension in the rope between the sleds?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/sleds",
+     "f": false
+    },
+    {
+     "math": "\\qa{a} = \\frac{\\qf{F}}{m_1 + m_2} = \\frac{18\\,\\text{N}}{4.0\\,\\text{kg} + 2.0\\,\\text{kg}} = {n:sled_a:2}\\,\\text{m/s}^2"
+    },
+    {
+     "math": "\\qf{T} = m_2 \\qa{a} = 2.0\\,\\text{kg} \\cdot {n:sled_a:2}\\,\\text{m/s}^2 = {n:sled_T:2}\\,\\text{N}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sleds-fbd",
+     "f": false
+    }
+   ],
+   "notes": "The external force $F$ belongs only in the diagram of the sled being pulled. When the equations are added, the internal force $T$ cancels."
+  },
+  {
+   "type": "pohdi",
+   "id": "kertaus",
+   "box": "Think about it",
+   "title": "Does the heavier body accelerate more?",
+   "left": [
+    {
+     "p": "At the ends of the string $m_2$ is much heavier than $m_1$. The string is light and inextensible, the pulley light and frictionless, and there is no air resistance.",
+     "f": false
+    },
+    {
+     "p": "**No.** At the ends of an inextensible string the **magnitude** of the acceleration $\\qa{a}$ is the same."
+    },
+    {
+     "p": "The directions are opposite: $m_2$ down, $m_1$ up."
+    },
+    {
+     "p": "The tension is between the weights: $m_1 g < \\qf{T} < m_2 g$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/atwood",
+     "f": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "Tainionkosken ja Imatran voimalaitosten putouskorkeudet samassa mittakaavassa, 7,8 m ja 24 m. Virtaama on lähes sama. Tehot 62 MW ja 192 MW.": "The heads of the Tainionkoski and Imatra power plants to the same scale, 7.8 m and 24 m. The flow rate is almost the same. Powers 62 MW and 192 MW.",
+ "Tainionkoski": "Tainionkoski",
+ "Imatra": "Imatra",
+ "Vesivoimalaitos padolla ja tuulivoimaloita harjanteella.": "A hydropower plant at a dam and wind turbines on a ridge.",
+ "Energiavirta: vedestä otetaan teho 100 MW, sähköteho on 90 MW ja 10 MW päätyy muualle. Nuolten leveydet ovat mittakaavassa.": "Energy flow: a power of 100 MW is taken from the water, the electric power is 90 MW and 10 MW ends up elsewhere. The widths of the arrows are to scale.",
+ ": häviöt": ": losses",
+ "vesi": "water",
+ "sähkö": "electricity",
+ "Periaatekuva: ajassa t turbiinien läpi virtaa vesimäärä V = Qt, joka putoaa putouskorkeuden h yläaltaasta alaveteen.": "Schematic: in time t a volume of water V = Qt flows through the turbines and falls the head h from the upper reservoir to the tailwater.",
+ "yläallas": "upper reservoir",
+ "alavesi": "tailwater",
+ "Tilannekuva: pienvesivoimala padolla. Putouskorkeus on 5,5 m ja virtaama 18 kuutiometriä sekunnissa.": "Situation: a small hydropower plant at a dam. The head is 5.5 m and the flow rate 18 cubic metres per second.",
+ "Tuulivoimalan roottori edestä: lapojen pyyhkäisemä ympyrä, jonka säde on r ja pinta-ala A = πr².": "The rotor of a wind turbine seen from the front: the circle swept by the blades, with radius r and area A = πr².",
+ "Sama roottori kahdessa tuulessa: ylempänä tuulen nopeus v, alempana 2v. Nuolten pituudet ovat suhteessa 1 : 2.": "The same rotor in two winds: above the wind speed v, below 2v. The lengths of the arrows are in the ratio 1 : 2.",
+ "Vestas V82 -tuulivoimalan tehokäyrä (mustat pisteet) ja mallin käyrä ½ηρAv³ (katkoviiva, η = 0,45). Pisteet tasaantuvat 1650 kilowattiin noin 13 m/s:n tuulesta alkaen.": "The power curve of the Vestas V82 wind turbine (black dots) and the model curve ½ηρAv³ (dashed line, η = 0.45). The dots level off at 1650 kilowatts from a wind of about 13 m/s.",
+ "malli": "model",
+ "Tuulivoimala, jonka roottorin halkaisija on 120 m, tuulessa, jonka nopeus on 9,0 m/s.": "A wind turbine with a rotor diameter of 120 m in a wind of speed 9.0 m/s.",
+ "Kolme muutosta mittakaavassa: putouskorkeus kaksinkertaiseksi, tuulen nopeus kaksinkertaiseksi ja roottorin halkaisija kaksinkertaiseksi.": "Three changes to scale: the head doubled, the wind speed doubled and the rotor diameter doubled.",
+ "MW": "MW"
+}

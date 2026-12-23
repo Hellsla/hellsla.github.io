@@ -1,0 +1,140 @@
+{
+  "title": "Air resistance and falling through air",
+  "calc": {"ex-a-abs": "sqrt((85.0*9.81-2400)**2)/85.0"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · chapter 14", "fig": "kalvo/title",
+     "keys": ["Air resistance $\\qf{\\overline{F}_\\text{v}}$ resists motion", "**Free-body diagram:** weight and air resistance", "Equation of motion $\\overline{G} + \\overline{F}_\\text{v} = m\\overline{a}$"],
+     "notes": "Ask: which forces act on the falling skydiver? Reveal the arrows: velocity, weight, air resistance and acceleration."},
+
+    {"type": "ennusta", "id": "ennuste-nopeus", "box": "Predict", "title": "How does the speed change if the parachute is not opened?",
+     "left": [
+       {"p": "A skydiver starts from rest relative to the air and falls for $40\\,\\text{s}$ belly down. The density of the air stays the same.", "f": false},
+       {"options": [{"fig": "fy4-14/pred-line"}, {"fig": "fy4-14/pred-peak"}, {"fig": "fy4-14/pred-levels", "right": true}, {"fig": "fy4-14/pred-flat"}], "f": false},
+       {"p": "**C:** the speed grows more and more slowly and settles to a constant value."}
+     ],
+     "notes": "Everyone chooses and justifies the choice to a partner before the reveal. Then test it on the next slide."},
+
+    {"type": "kokeile", "id": "testaa-hyppy", "box": "Try it", "title": "Test: a jump from a plane", "poster": "kalvo/poster",
+     "notes": "Start. Ask for a prediction before the graph is drawn to the end."},
+
+    {"type": "muistiinpano", "id": "ilmanvastus", "box": "Notes", "title": "Resistance of the medium: air resistance", "cols": "c46",
+     "left": [
+       {"p": "An object moving through air is acted on by **air resistance** $\\qf{\\overline{F}_\\text{v}}$.", "f": false},
+       {"p": "It points **against the velocity $\\qv{\\overline{v}}$** when the air is still."},
+       {"p": "It **grows** as the speed relative to the air grows."},
+       {"p": "At the same speed it is greater if the **cross-sectional area** is large or the shape is poorly streamlined."}
+     ],
+     "right": [{"fig": "kalvo/drag", "f": false}],
+     "notes": "Ask: why is there no air resistance right after the jump? The speed of the plane is ignored."},
+
+    {"type": "tilanne", "id": "vaiheet", "box": "Situation", "title": "The three stages of a fall", "cols": "c46",
+     "left": [
+       {"p": "**At the start** there is only the weight: $\\qa{a} = g$.", "f": false},
+       {"p": "**Accelerating:** $\\qf{F_\\text{v}}$ grows, so the net force and the acceleration decrease."},
+       {"p": "**Finally** $\\qf{F_\\text{v}} = G$: the speed stays constant."}
+     ],
+     "right": [{"fig": "kalvo/phases", "f": false}],
+     "notes": "Theory slide. The weight stays the same all the time. Ask: why does the speed still grow, even though the acceleration decreases?"},
+
+    {"type": "muistiinpano", "id": "rajanopeus", "box": "Notes", "title": "Terminal velocity", "cols": "c46",
+     "left": [
+       {"p": "At **terminal velocity** air resistance is equal to the weight:", "f": false},
+       {"math": "\\qf{F_\\text{v}} = G = mg", "main": true},
+       {"p": "Then $\\Sigma\\overline{F} = \\overline{0}$ and $\\qa{a} = 0$."},
+       {"p": "The speed stays **constant** (Newton's first law)."}
+     ],
+     "right": [{"fig": "kalvo/terminal", "f": false}],
+     "notes": "Stress: there are still two forces, they are just equal and opposite."},
+
+    {"type": "ennusta", "id": "ennuste-massa", "box": "Predict", "title": "Which one falls faster in the end?",
+     "left": [
+       {"p": "The same belly-down position, mass with equipment $60\\,\\text{kg}$ or $100\\,\\text{kg}$. The air is still, the fall is long, and the parachute is not opened.", "f": false},
+       {"list": ["**A:** the $60\\,\\text{kg}$ skydiver", "**B:** the $100\\,\\text{kg}$ skydiver", "**C:** equally fast"], "f": false},
+       {"p": "**B:** the heavier one has the greater terminal velocity."}
+     ],
+     "right": [{"fig": "kalvo/masses", "f": false}],
+     "notes": "Ask for a justification using the condition $F_\\text{v} = G$. The graph shows it next; test it also with the simulation on the chapter page."},
+
+    {"type": "tilanne", "id": "kuvaaja", "box": "Situation", "title": "Mass and shape matter", "cols": "c46",
+     "left": [
+       {"p": "The speed of the heavier one has time to grow greater before $\\qf{F_\\text{v}} = G$. Belly down, the values of the model are about ${n:sim-vT-60:2}\\,\\text{m/s}$ and ${n:sim-vT-100:2}\\,\\text{m/s}$.", "f": false},
+       {"p": "**Head first**, the same skydiver has a smaller cross-sectional area and a more streamlined shape: the terminal velocity is greater."}
+     ],
+     "right": [{"fig": "kalvo/vt", "f": false}],
+     "notes": "Theory slide. At the start the curves are equally steep. Ask: why do they differ later?"},
+
+    {"type": "pohdi", "id": "paperi", "box": "Think about it", "title": "Why does a sheet fall more slowly than a ball?",
+     "left": [
+       {"p": "A sheet of paper and a crumpled paper ball of the same weight are dropped from rest in air. Explain using forces.", "f": false},
+       {"p": "At the same speed the wide sheet gets a **greater air resistance**."},
+       {"p": "It grows to equal the weight already at a small speed: **the terminal velocity is smaller**."}
+     ],
+     "right": [{"fig": "kalvo/paper", "f": false}],
+     "notes": "Really try it with two sheets. Ask: what would happen without air?"},
+
+    {"type": "muistiinpano", "id": "liikeyhtalo", "box": "Notes", "title": "Equation of motion with air resistance", "cols": "c46",
+     "left": [
+       {"math": "\\overline{G} + \\overline{F}_\\text{v} = m\\overline{a}", "main": true, "f": false},
+       {"p": "**Falling**, the positive direction is down:"},
+       {"math": "mg - \\qf{F_\\text{v}} = m\\qa{a}", "f": "p"},
+       {"p": "**Rising**, the positive direction is up:"},
+       {"math": "-mg - \\qf{F_\\text{v}} = m\\qa{a}", "f": "n"},
+       {"p": "A rising object has a deceleration greater than $g$."}
+     ],
+     "right": [{"fig": "kalvo/ylos", "f": false}],
+     "notes": "First the object, the free-body diagram and the positive direction, then the equation. The green arrow is the net force, not a separate force."},
+
+    {"type": "ennusta", "id": "ennuste-varjo", "box": "Predict", "title": "What happens when the parachute opens?",
+     "left": [
+       {"p": "A skydiver falls at terminal velocity in still air and opens the parachute. What happens while it is opening?", "f": false},
+       {"list": ["**A:** the skydiver rises upward for a moment", "**B:** the skydiver moves down and slows down", "**C:** the skydiver's downward speed increases"], "f": false},
+       {"p": "**B:** for a moment air resistance is greater than the weight."}
+     ],
+     "right": [{"fig": "kalvo/opening", "f": false}],
+     "notes": "Everyone chooses and justifies. Ask separately: which way does the net force point?"},
+
+    {"type": "tilanne", "id": "varjo", "box": "Situation", "title": "The parachute opens",
+     "cols": "c46",
+     "left": [
+       {"p": "**While it is opening** $\\qf{F_\\text{v}} > G$: the net force and $\\qa{\\overline{a}}$ point **up**, the velocity still **down**.", "f": false},
+       {"p": "The speed decreases, so $\\qf{F_\\text{v}}$ decreases until again $\\qf{F_\\text{v}} = G$."},
+       {"p": "In the figure $\\qf{F_\\text{v}} = 3G$. The factor depends on the parachute and the moment."}
+     ],
+     "right": [{"fig": "kalvo/chute", "f": false}],
+     "notes": "Theory slide. The net force tells the direction of the acceleration, not of the velocity."},
+
+    {"type": "esimerkki", "id": "esim1", "box": "Worked example", "title": "The parachute opens", "cols": "c46",
+     "left": [
+       {"p": "A skydiver's mass with equipment is $85.0\\,\\text{kg}$. At one moment while the parachute is opening, the air resistance is $2.40\\,\\text{kN}$, and the skydiver is still moving downward.", "f": false},
+       {"p": "**a)** How large is the acceleration?", "f": false},
+       {"p": "**b)** In which direction does it point?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex-scene", "f": false}],
+     "notes": "Let the students draw the free-body diagram themselves first."},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "box": "Solution", "title": "Solution: the parachute opens", "cols": "c64",
+     "left": [
+       {"p": "$\\qf{F_\\text{v}} = 2.40\\,\\text{kN} = 2400\\,\\text{N}$. Only the weight and air resistance; the positive direction is down.", "f": false},
+       {"h": "a) Newton's second law"},
+       {"math": "mg - \\qf{F_\\text{v}} = m\\qa{a} \\;\\Rightarrow\\; \\qa{a} = \\frac{mg - \\qf{F_\\text{v}}}{m}"},
+       {"math": "\\qa{a} = \\frac{85.0\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 - 2400\\,\\text{N}}{85.0\\,\\text{kg}} \\approx {n:ex-a:3}\\,\\text{m/s}^2"},
+       {"h": "b) The sign tells the direction"},
+       {"p": "$\\qa{a} < 0$: the acceleration points **up**, the skydiver slows down."},
+       {"answer": "${n:ex-a-abs:3}\\,\\text{m/s}^2$ upward"}
+     ],
+     "right": [{"fig": "kalvo/ex-fbd", "f": false}],
+     "notes": "Reasonableness: $F_\\text{v}$ is about ${n:ex-ratio:2}$ times the weight, so the acceleration is about two times $g$ upward."},
+
+    {"type": "kokeile", "id": "testaa-varjo", "box": "Try it", "title": "Test: the parachute opens", "poster": "kalvo/poster-chute",
+     "notes": "Choose Parachute: it is opened at 20 s. Ask: which way does the net force point right after opening?"},
+
+    {"type": "pohdi", "id": "video", "box": "Think about it", "title": "Does the skydiver rise when the parachute opens?",
+     "left": [
+       {"p": "In a video the skydiver seems to rise. The camera operator is still falling without an open parachute. Explain to a partner.", "f": false},
+       {"p": "**No, the skydiver does not rise.** Relative to the ground, the skydiver moves down all the time.", "f": "v"},
+       {"p": "The skydiver only slows down, and the camera operator falls past.", "f": "v"}
+     ],
+     "right": [{"fig": "kalvo/video", "f": false}],
+     "notes": "Finally: draw the free-body diagram at the new, small terminal velocity under the parachute."}
+  ]
+}
