@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 359cc697d13135ad
+CONTENT-HASH: e1518bcb8be6e24d
 
 ## Blocking
 None.
@@ -8,8 +8,7 @@ None.
 None.
 
 ## Checked (delta, 2026-12-23)
-- Opening picture (raster and drawn version), every wire traced: generator, red lead to the ammeter's red terminal; ammeter's black terminal to the left end of the load; right end of the load, black lead back to the generator. One closed loop, the ammeter in series.
-- The voltmeter's two leads go to the two ends of the load only: in parallel. Its red lead is on the side where the current enters the load, so both meters have the right polarity for direct current.
-- The return lead passes under the load board and the ammeter without touching either. No loose ends.
-- Agrees with the page's circuit diagram, the theory text and the new aria-label; the aria-label in the page equals the one in figures.py. Displays are blank, as described.
-- Text of the page is otherwise unchanged since round 4.
+- "mieluiten suuttimen koolla" and the tap's loss: correct. A partly closed tap turns part of the water's energy into internal energy, but P_o = (dm/dt) g h still counts it, so the calculated efficiency falls for a reason outside the turbine. The sentence asks for exactly this to be considered.
+- Order of the sentences: "Pidä toinen niistä" now directly follows the choice between flow and height, so it is clear what is kept constant.
+- Agrees with the ban on the tap when the height is varied, the fallback, the equipment line (tap or nozzles) and the system boundary, which starts at the upper water surface.
+- teacher.md: a small load resistance increases the current. Correct, and the same as in the extension's hint.

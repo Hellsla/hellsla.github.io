@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2405a2d928fa181e
+CONTENT-HASH: 5a71d0bb1362982b
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: 2405a2d928fa181e
 (none)
 
 ## Checked (delta, 2026-12-23)
-- contact-1; page-390-10 (corrected sentence in the guided box).
+- Phone and 1280 px page strips; page-390-12 (extension paragraph with the new laser sentences) full size. Reads well, no clipping.
