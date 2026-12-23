@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2f1dbcd33fa00bdd
+CONTENT-HASH: ac590c308e91f948
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] inquiry.json virhe-tehtävän palaute — "Oikein. Oikea tulos on …" toistaa sanaa — "Oikein. Tulos on …".
+- none
 
 ## Checked
-- batch delta review: changed choices, experiment question and feedback with display maths at 390 px; fig-1..8, sim-390; no KaTeX errors or horizontal overflow.
+- batch delta review: fig-1…9-390, fig-row-1280, sim-390, open-exit-1280, stage-selita-390-1.

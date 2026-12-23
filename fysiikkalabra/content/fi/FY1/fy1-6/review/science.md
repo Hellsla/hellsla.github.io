@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2cc65ebcbdf51c31
+CONTENT-HASH: 3d8aebedc38829ab
 
 ## Blocking
 None
@@ -8,4 +8,4 @@ None
 None
 
 ## Checked
-batch delta review: air table question and "Etsi virhe". Recomputed: 9,81·4,0 = 39,2 m/s; 9,81·2,0 = 19,6 m/s. The equal size of the balls, dropped from the option, is stated in its feedback, and the prompt limits the claim to air; one correct option in each.
+- batch delta review: "Kuulan nopeus kuvista". Recomputed deviations from $9{,}81t$: +0,02; +0,04; −0,04; −0,02; −0,00 m/s, at most 1,7 px in the figure against a point radius of 6,5 px, so "tuskin erottaa kuvaajasta" is right and agrees with the solution's 0,04 m/s. The drawn line's slope is 9,81 m/s² and the answer 9,8 m/s² stands. The moved label (352…535; 184…213) covers neither the line nor a point (from its coordinates; no capture opened).

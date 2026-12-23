@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e75d04cf8242b345
+CONTENT-HASH: c38ab2b621a84d36
 
 ## Blocking
 None
@@ -8,4 +8,4 @@ None
 None
 
 ## Checked
-batch delta review: reilu-koe, "Etsi virhe" and tarkistus-1. Recomputed: 0,60·0,2/0,050 = 2,4 m, the wrong work 0,024 m. The shortened hypothesis is still testable and falsifiable, and the feedback names the controlled variables; one correct option in each.
+- batch delta review: "sitä pitää verrata ennusteeseen" changes wording only. The model answer still says that one experiment supports or refutes and does not prove, and keeps the uncertainty and the conditions; the numbers are unchanged.

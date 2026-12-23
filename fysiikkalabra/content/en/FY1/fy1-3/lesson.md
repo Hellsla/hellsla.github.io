@@ -165,7 +165,7 @@ Half of the range is a simple estimate of the scatter of the results, not a gene
 ### Comparing two results
 Two measurement results are compared using their uncertainty intervals. If the intervals $x_1 \pm \Delta x_1$ and $x_2 \pm \Delta x_2$ overlap, the measurements do not show a difference: the results agree with each other. If the intervals do not overlap, the difference is larger than the uncertainty estimates explain. For example, $3.18\,\text{s} \pm 0.12\,\text{s}$ and $3.35\,\text{s} \pm 0.10\,\text{s}$ agree, because the intervals $3.06$–$3.30\,\text{s}$ and $3.25$–$3.45\,\text{s}$ partly overlap.
 
-<svg data-fig="compare-intervals" data-style="house" viewBox="0 0 600 370" role="img" aria-label="Schematic drawn to scale: two pairs of horizontal uncertainty bars on the same time axis from 3.0 seconds to 3.5 seconds. The upper bars 3.18 s ± 0.12 s and 3.35 s ± 0.10 s partly overlap, so the results agree. There is a gap between the lower bars, so the difference is larger than the uncertainties explain." style="max-width:100%;font-size:24px">
+<svg data-fig="compare-intervals" data-style="house" viewBox="0 0 600 370" role="img" aria-label="Schematic drawn to scale: two pairs of horizontal uncertainty bars on the same time axis from 3.0 seconds to 3.5 seconds. The upper bars 3.18 s ± 0.12 s and 3.35 s ± 0.10 s partly overlap, so the results agree. There is a gap between the lower bars, so the difference is larger than the uncertainty estimates explain." style="max-width:100%;font-size:24px">
   <foreignObject x="14" y="7.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{they agree}$</div></foreignObject>
   <rect x="280" y="62" width="48" height="82" fill="#b2f2bb"/>
   <foreignObject x="128" y="37.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$3.18\,\text{s} \pm 0.12\,\text{s}$</div></foreignObject>
@@ -180,7 +180,7 @@ Two measurement results are compared using their uncertainty intervals. If the i
   <foreignObject x="291" y="141.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3.35\,\text{s} \pm 0.10\,\text{s}$</div></foreignObject>
   <line x1="24" y1="180" x2="576" y2="180" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
   <foreignObject x="14" y="189.5" width="320" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{the difference is larger than}$</div></foreignObject>
-  <foreignObject x="14" y="217.5" width="295" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{the uncertainties explain}$</div></foreignObject>
+  <foreignObject x="14" y="217.5" width="382" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{the uncertainty estimates explain}$</div></foreignObject>
   <line x1="78.5" y1="262" x2="193.5" y2="262" stroke="#1971c2" stroke-width="4" stroke-linecap="butt"/>
   <line x1="78.5" y1="252" x2="78.5" y2="272" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
   <line x1="193.5" y1="252" x2="193.5" y2="272" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
@@ -192,7 +192,7 @@ Two measurement results are compared using their uncertainty intervals. If the i
   <line x1="28" y1="322" x2="532" y2="322" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
   <path d="M540,322 L528.5,327 L532,322 L528.5,317 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="40" y1="322" x2="40" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
-  <foreignObject x="30" y="333.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3$</div></foreignObject>
+  <foreignObject x="17.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3.0$</div></foreignObject>
   <line x1="136" y1="322" x2="136" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
   <foreignObject x="113.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3.1$</div></foreignObject>
   <line x1="232" y1="322" x2="232" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>

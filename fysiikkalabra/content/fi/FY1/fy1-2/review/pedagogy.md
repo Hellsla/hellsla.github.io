@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1f09e45c96894e07
+CONTENT-HASH: ee314faad88b686e
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: 1f09e45c96894e07
 - none
 
 ## Checked
-batch delta review: 'Etsi virhe' options and feedback (result and estimate moved into feedback) are consistent and clear.
+batch delta review: the nucleus size as a range 10^-15–10^-14 m is clear, agrees with the glossary and the femtometre row.

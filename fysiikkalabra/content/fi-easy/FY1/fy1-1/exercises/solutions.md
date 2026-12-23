@@ -77,7 +77,7 @@
 **Muunnokset:** Pituudet ovat samassa yksikössä, joten tulos on pelkkä luku. Miljoonina ilmaistuna $10^{6}$ jää pois: $1\text{ miljoona} = 10^{6}$.
 **Sijoitus:** $N = \dfrac{4{,}0\cdot10^{7}\,\text{m}}{1{,}7\,\text{m}} = \dfrac{4{,}0}{1{,}7}\cdot10^{7} = 2{,}35\cdot10^{7} = 23{,}5\cdot10^{6}$
 **Vastaus:** $24$ miljoonaa ihmistä eli $2{,}4\cdot10^{7}$, kaksi merkitsevää numeroa kuten annetuissa tiedoissa (kenttään sopii $23{,}5$).
-**Järkevyys:** Ihminen on noin $10^{0}\,\text{m}$ ja ympärysmitta noin $10^{7}\,\text{m}$, joten ero on seitsemän suuruusluokkaa ja jonossa on noin $10^{7}$ ihmistä. Tulos $2{,}4\cdot10^{7}$ eli noin 24 miljoonaa on tätä luokkaa.
+**Järkevyys:** Jos ihminen olisi $2\,\text{m}$ pitkä, jonoon mahtuisi $4{,}0\cdot10^{7}\,\text{m} : 2\,\text{m} = 2{,}0\cdot10^{7}$ ihmistä. Todellinen pituus on vähän pienempi, joten ihmisiä mahtuu vähän enemmän. Tulos $2{,}4\cdot10^{7}$ sopii tähän.
 
 ## fy1-1-L2-04
 **Annettu:** Auringon halkaisija $d_\text{A} = 1{,}39\cdot10^{9}\,\text{m}$, Maan halkaisija $d_\text{M} = 1{,}27\cdot10^{7}\,\text{m}$; tilavuus $V \propto d^{3}$
@@ -224,7 +224,7 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
 **Muunnokset:** Molemmat säteet ovat jo kilometreinä, joten muunnoksia ei tarvita. Luku $2$ supistuu pois.
 **Sijoitus:** $k = \dfrac{695\,700\,\text{km}}{6\,378\,\text{km}} = 109{,}08$
 **Vastaus:** $k \approx 109$, kolme merkitsevää numeroa riittää tähän vertailuun. Arvot ovat MAFY-taulukosta (Aurinkokunta). Vastaus hyväksytään, kun se poikkeaa oikeasta arvosta enintään noin $\pm 4\,\%$.
-**Järkevyys:** Suuruusluokat ovat $10^{5}\,\text{km}$ ja $10^{3}\,\text{km}$, joten suhde on noin $10^{2}$. Tulos $109$ sopii siihen. Aurinko on noin sata kertaa Maata leveämpi.
+**Järkevyys:** Suuruusluokat ovat $10^{6}\,\text{km}$ ja $10^{4}\,\text{km}$, joten suhde on noin $10^{2}$. Tulos $109$ sopii siihen. Aurinko on noin sata kertaa Maata leveämpi.
 
 ## fy1-1-L1-11
 **Kysytty:** kuinka monta vetyatomia mahtuu vierekkäin hiuksen paksuuden matkalle. Kysytään lukumäärän $N$ suuruusluokkaa.

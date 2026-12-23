@@ -1,18 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 1a0b5a057d0d1bcc
-SCOPE: delta added-exercise from c060a083accc6da4 base a8afc1694213
+VERDICT: FAIL
+CONTENT-HASH: 9e118e26ade38404
 
 ## Blocking
+- content/fi/FY1/fy1-1/exercises/solutions.md:227 (fy1-1-L1-10, Järkevyys) — A, error (older text in a solution the diff changes): "Suuruusluokat ovat $10^{5}\,\text{km}$ ja $10^{3}\,\text{km}$". The radii are $6{,}957\cdot10^{5}\,\text{km}$ and $6{,}378\cdot10^{3}\,\text{km}$; both factors are over 3, so by the rule this diff states in L2-06 the orders are $10^{6}$ and $10^{4}$. The line teaches the very mistake L2-06 asks the student to explain. — Fix: "Säteiden suuruusluokat ovat $10^{6}\,\text{km}$ ja $10^{4}\,\text{km}$, koska kertoimet $6{,}957$ ja $6{,}378$ ovat yli $3$, joten suhde on noin $10^{2}$." The rest of the line stays.
+- content/fi/FY1/fy1-1/exercises/solutions.md:80 (fy1-1-L2-03, Järkevyys) — A, the same error (older text, outside the changed solutions): "ympärysmitta noin $10^{7}\,\text{m}$, joten ero on seitsemän suuruusluokkaa". The circumference is $4{,}0\cdot10^{7}\,\text{m}$ and $4{,}0 > 3$, so its order is $10^{8}\,\text{m}$ and the difference is eight. — Fix, without orders of magnitude: "Jos ihminen olisi $2\,\text{m}$ pitkä, jonoon mahtuisi $4{,}0\cdot10^{7}\,\text{m} : 2\,\text{m} = 2{,}0\cdot10^{7}$ ihmistä. Todellinen pituus on vähän pienempi, joten ihmisiä mahtuu vähän enemmän. Tulos $2{,}4\cdot10^{7}$ sopii tähän."
 
 ## Polish
-- content/fi/FY1/fy1-1/exercises/solutions.md (fy1-1-L1-11, Arvio päässä) — $7\cdot10^{-5}$ is still rounded to $10^{-4}$ in the head estimate with no reason given. The reason ("kerroin 7 > 3") appears only in the next step. — Add the reason here as well.
+None
 
 ## Checked
-- Round-1 blocking finding is fixed: the "melkein ytimen kokoisen" claim is gone. The $10^{8}$ feedback now names the error (atom taken as $10^{-12}\,\text{m} = 1\,\text{pm}$ instead of $100\,\text{pm}$), and its result is right: $7\cdot10^{-5}/10^{-12} = 7\cdot10^{7} \approx 10^{8}$.
-- Recomputed: $N = 7\cdot10^{-5}/10^{-10} = 7\cdot10^{5}$. The mantissa 7 gives $10^{6}$ (R1: 7 lies outside 2,5…3,5). The extremes $4{,}5\cdot10^{5}$ and $1{,}1\cdot10^{6}$ both give $10^{6}$ (R2). answers.py runs and its assert holds.
-- $10^{4}$ feedback: an atom of $7\cdot10^{-9}\,\text{m}$ is 70 times the given one, and the counted step difference is wrong (4 counted instead of 6). Both statements are right.
-- $10^{5}$ feedback: the mantissa was read as the order of magnitude. The factors are right ($10^{6}/7\cdot10^{5} = 1{,}4$ and $7\cdot10^{5}/10^{5} = 7$), and the feedback follows the glossary's limit of 3.
-- Each wrong option comes from an error that can be named. Exactly one option is correct.
-- The assumption ranges hold up (hair $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, H atom $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$).
-- The solution states the model $d_\text{hius} = N d_\text{atomi}$ and solves it in symbols first. The reasonableness check is a real one.
-- The 360 px layout passed in the deterministic checks.
+- Delta review: L2-06 and L1-10, with their tasks, and the orders of magnitude the other solutions state.
+- L2-06: the new reason (factor 9,46 is over 3) is right and agrees with the solution's Periaate and Sijoitus and with the glossary. Recomputed: exponents 0, 7, 9, 21; difference 21.
+- L1-10: $695\,700 : 6\,378 = 109{,}08$, answer 109. The new rounding reason is right: the table values have four figures or more, so the old "kuten taulukon arvoissa" was wrong.
+- Orders of magnitude in the other solutions (L1-05, L2-01, L2-06, L3-02, L3-04, L1-11) follow the limit of 3; L1-10 and L2-03 do not.

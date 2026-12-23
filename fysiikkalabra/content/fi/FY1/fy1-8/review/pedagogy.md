@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e75d04cf8242b345
+CONTENT-HASH: c38ab2b621a84d36
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: e75d04cf8242b345
 - none
 
 ## Checked
-batch delta review: 'Reilu koe?', 'Etsi virhe' and hypothesis options are clear and match their feedback; lesson.md change is teacher-approved text.
+batch delta review: "sitä pitää verrata ennusteeseen" is correct Finnish and matches the prompt and criteria.

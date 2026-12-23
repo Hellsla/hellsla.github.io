@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 72050bcdae1493f7
+CONTENT-HASH: 1d79566e1bf3bd0a
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] sim control "Nopeus" — still plain text beside LaTeX labels (carried); write $\text{Nopeus}$ on the next edit.
-- [Minor] sim canvas, 40 readings — the mean line passes over the dots of the central stack (carried, harmless).
+- [Minor] inquiry.json line 164 — "Rivillä $n = 1$ se on nolla": "se" is far from its noun — write "Rivillä $n = 1$ vaihteluvälin puolikas on nolla".
+- [Minor] lesson.md "Kahden tuloksen vertaaminen" (theory-1280) — the range "$3{,}25$–$3{,}45\,\text{s}$" breaks after the dash — write "välit $3{,}06\,\text{s}$–$3{,}30\,\text{s}$" or reorder the sentence.
 
 ## Checked
-- Delta: sim.js only; the decimal sign in canvas LaTeX now follows the page language. In fi-easy it stays the decimal comma.
-- fy1-3-sim-390.png: scene, plot card, readout and controls intact. Decimal commas are unchanged and nothing is clipped.
-- fy1-3-sim-t100-1280.png: the run is intact at the wide width. Dots, mean line and T are legible, the latest dot is highlighted, and the readout and sliders are not clipped.
+- batch delta review: sim-390, all fig-390, fig-row-1280, theory-1280 (new comparison section), open-ennusta/tarkista 1280. Text edited during the review (prediction feedback): re-rendered and checked at 390 px for this hash.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

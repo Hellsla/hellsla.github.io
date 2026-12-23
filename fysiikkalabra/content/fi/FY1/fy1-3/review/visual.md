@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c5b5cd495320fffc
+CONTENT-HASH: 20c8505d58b96bf7
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] inquiry.json exp-1, oikean vaihtoehdon palaute — vaihtoehto sanoo nyt "asettuu noin $0{,}25\,\text{s}$:iin", palaute yhä "pysyy noin … s:ssa" — "Vaihteluvälin puolikas asettuu noin $0{,}25\,\text{s}$:iin eikä pienene, koska …".
+- [Minor] lessons/FY1/fy1-3/figures.py, figure 4 — first tick reads "3" beside "3,1"…"3,5" — write "3,0".
 
 ## Checked
-- batch delta review: changed choice and its feedback rendered at 390 px (own capture); fy1-3-sim-390, fig-1..4-390, fig-row-1280; maths and case ending correct, nothing clipped.
+- batch delta review: fig-1…5-390, fig-row-1280, sim-390, stage-selita-390-2…5 (new subsection and its figure).

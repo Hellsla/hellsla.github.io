@@ -77,7 +77,7 @@
 **Conversions:** The lengths are in the same unit, so the result is just a number. When given in millions, the $10^{6}$ is left out: $1\text{ million} = 10^{6}$.
 **Substitution:** $N = \dfrac{4.0\cdot10^{7}\,\text{m}}{1.7\,\text{m}} = \dfrac{4.0}{1.7}\cdot10^{7} = 2.35\cdot10^{7} = 23.5\cdot10^{6}$
 **Answer:** $24$ million people, that is $2.4\cdot10^{7}$, two significant figures like the given data ($23.5$ also fits in the field).
-**Reasonableness:** A person is about $10^{0}\,\text{m}$ and the circumference about $10^{7}\,\text{m}$, so the difference is seven orders of magnitude and the line has about $10^{7}$ people. The result $2.4\cdot10^{7}$, about 24 million, is of this order.
+**Reasonableness:** If a person were $2\,\text{m}$ tall, $4.0\cdot10^{7}\,\text{m} : 2\,\text{m} = 2.0\cdot10^{7}$ people would fit in the line. The real height is a little smaller, so a few more people fit. The result $2.4\cdot10^{7}$ agrees with this.
 
 ## fy1-1-L2-04
 **Given:** the diameter of the Sun $d_\text{S} = 1.39\cdot10^{9}\,\text{m}$, the diameter of Earth $d_\text{E} = 1.27\cdot10^{7}\,\text{m}$; volume $V \propto d^{3}$
@@ -240,7 +240,7 @@ The value $1.5\cdot10^{8}\,\text{m}$ is less than half the distance of the Moon,
 **Conversions:** Both radii are already in kilometres, so no conversions are needed; the factor $2$ cancels.
 **Substitution:** $k = \dfrac{695\,700\,\text{km}}{6\,378\,\text{km}} = 109.08$
 **Answer:** $k \approx 109$, three significant figures are enough for this comparison. The values are from the MAFY table (Aurinkokunta); an answer within about $\pm 4\,\%$ is accepted.
-**Reasonableness:** The orders of magnitude are $10^{5}\,\text{km}$ and $10^{3}\,\text{km}$, so the ratio is about $10^{2}$. The result $109$ agrees, and the Sun is known to be about a hundred times wider than the Earth.
+**Reasonableness:** The orders of magnitude are $10^{6}\,\text{km}$ and $10^{4}\,\text{km}$, so the ratio is about $10^{2}$. The result $109$ agrees, and the Sun is known to be about a hundred times wider than the Earth.
 
 ## fy1-1-L1-11
 **Asked:** the order of magnitude of the number $N$ of hydrogen atoms that fit side by side across the thickness of a hair.

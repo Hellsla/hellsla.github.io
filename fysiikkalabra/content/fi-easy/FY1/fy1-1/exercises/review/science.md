@@ -1,20 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: a8642f37b24ee20c
-SCOPE: delta added-exercise from d972efe1d484b07f base a8afc1694213
+VERDICT: FAIL
+CONTENT-HASH: c716aa210539c0a4
 
 ## Blocking
+- content/fi-easy/FY1/fy1-1/exercises/solutions.md:227 — A (error, definition and internal consistency), in the solution of fy1-1-L1-10 whose Vastaus the diff changes: the Järkevyys row gives the orders of magnitude as $10^{5}\,\text{km}$ and $10^{3}\,\text{km}$. By the glossary's rule, which this set teaches in fy1-1-L2-06, $6{,}957\cdot10^{5}$ and $6{,}378\cdot10^{3}$ have mantissas over $3$, so they are $10^{6}\,\text{km}$ and $10^{4}\,\text{km}$. The ratio $10^{2}$ is unaffected. The row is older than this diff and I missed it before — fix: "Suuruusluokat ovat $10^{6}\,\text{km}$ ja $10^{4}\,\text{km}$, joten suhde on noin $10^{2}$." The same row is in content/fi (line 227) and content/en (line 243).
 
 ## Polish
-- exercises.json (fy1-1-L1-11, option $10^{4}$) — "neljä askelta" names the miscount but not where four comes from; a student may not recognise the slip. Optional: "eksponentit luettiin väärin (esim. $10^{-6}$:sta $10^{-10}$:een)".
 
 ## Checked
-- Round-1 blocker fixed: option $10^{8}$ now names the error (atom taken as $10^{-12}\,\text{m} = 1\,\text{pm}$) and computes its consequence $N = 7\cdot10^{7}\approx10^{8}$; the wrong "melkein ytimen kokoinen" claim is gone.
-- Round-1 polish fixed: every wrong option names a reasoning error ($10^{4}$ exponent miscount, $10^{5}$ mantissa 7 dropped instead of rounded up, $10^{8}$ wrong atom size).
-- Recomputed: $N = 7\cdot10^{-5}/10^{-10} = 7{,}0\cdot10^{5}$, mantissa 7 → $10^{6}$; R1 holds (7 outside 2,5…3,5).
-- R2: extremes $5\cdot10^{-5}/1{,}1\cdot10^{-10} = 4{,}5\cdot10^{5}$ and $10^{-4}/0{,}9\cdot10^{-10} = 1{,}1\cdot10^{6}$, both $10^{6}$; ranges defensible (hair 50–100 µm, H atom ≈ $10^{-10}\,\text{m}$).
-- $10^{4}$ feedback: implied atom $7\cdot10^{-5}/10^{4} = 7\cdot10^{-9}\,\text{m}$, 70 × the H atom: right.
-- $10^{5}$ feedback: ratios $10^{6}/7\cdot10^{5} = 1{,}4$ and $7\cdot10^{5}/10^{5} = 7$: right.
-- Exactly one correct option, matching `answer`; solution solves $N = d_\text{hius}/d_\text{atomi}$ symbolically first, Järkevyys is a real range check.
-- answers.py assertion matches my values; inside FY1 scope (powers of ten, ratio).
-- Options are short ($10^{n}$ kpl) and fit 360 px.
+- L1-10: $695\,700/6\,378=109{,}08$; the new three-figures and tolerance wording is right.
+- L2-06: $9{,}46>3$ gives $10^{21}$, difference $21$; the new reason matches the rule and answers the task's question.
+- L3-05: $119{,}0+23{,}46=142{,}46\,\text{AU}$, difference $0{,}55\approx0{,}6\,\text{AU}$, below the at most about $1\,\text{AU}$ the task now states.
+- Approved exercises.json wording (L1-10, L3-05) is right and agrees with the solutions.
 - Hash the same at start and end.

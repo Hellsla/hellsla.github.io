@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e75d04cf8242b345
+CONTENT-HASH: c38ab2b621a84d36
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- batch delta review: changed choices and feedback opened at 390 px; Δt paragraph (stage-selita-390-3..5); fig-1..5; no KaTeX errors or horizontal overflow.
+- batch delta review: fig-1…5-390, fig-row-1280; the reworded model answer judged from the diff (it sits behind a locked button).

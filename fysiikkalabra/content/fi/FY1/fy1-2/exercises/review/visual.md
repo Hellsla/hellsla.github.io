@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e0780dd22ec79110
+CONTENT-HASH: b9257eb8f6256f64
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy1-2-L2-09 correct reason — "kun GHz on muunnettu hertseiksi" hints at the conversion; acceptable, optional neutral wording.
+- none
 
 ## Checked
-- fy1-2-open-exercises-L2-1280-10 (reasons, feedback, solution open): formulas \tfrac, units 1/s and rows read well.
+- Delta: fy1-2-L2-05 solution (70,376 km/h, 19,549 m/s), own element renders of the current preview build at 390 and 1280 px: rows aligned, decimal commas, nothing clipped, Vastaus 19,5 m/s set apart.
+- exercises.json change is teacher-approved text; not re-judged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

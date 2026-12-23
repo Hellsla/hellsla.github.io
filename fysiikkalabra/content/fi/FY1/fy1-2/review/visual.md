@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1f09e45c96894e07
+CONTENT-HASH: ee314faad88b686e
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] inquiry.json, Virhe-tehtävän palaute — "Oikein. Oikea tulos on …" toistaa sanaa — "Oikein. Tulos on …".
+- none
 
 ## Checked
-- batch delta review: inquiry "virhe" choices and feedback with display maths, Voyager cards opened at 390 px; fig-1..5, sim-390; no KaTeX errors or horizontal overflow.
+- batch delta review: fig-1…5-390, fig-row-1280, sim-390, theory-1280-1/2 (table row Atomiydin).

@@ -35,7 +35,7 @@
         },
         {
           "text": "The ball rolls exactly $2.40\\,\\text{s}$ and not a bit more.",
-          "feedback": "A measurement result does not give an exact value. The number of significant figures tells how far you can trust the result, not that the true value is exactly that."
+          "feedback": "A measurement result does not give an exact value. Here the significant figures tell that the stopwatch shows hundredths. They do not tell how close the result is to the true value: the uncertainty of a hand-timed result is much larger than a hundredth."
         },
         {
           "text": "The zero tells that the stopwatch has been set correctly.",

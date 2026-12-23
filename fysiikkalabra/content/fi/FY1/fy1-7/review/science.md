@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 647fc196d671f33e
+CONTENT-HASH: 574a953bb4b4a9a3
 
 ## Blocking
 None
@@ -8,4 +8,4 @@ None
 None
 
 ## Checked
-batch delta review: neste, correct option ("Kokonaismassa ei ole suoraan verrannollinen"). Recomputed: increments 15,8; 15,6; 16,1; 15,5 g, slope 63,0 g : 80 cm³ = 0,79 g/cm³, intercept 42,1 g, ratios 2,9; 1,8; 1,5; 1,3 g/cm³. The option now names the total mass, so it does not contradict m = ρV for the liquid alone; feedback agrees; exactly one correct option.
+- batch delta review: the added largest/smallest-value rule is a right estimate for a result that depends on an uncertain value (e.g. the largest density comes from the smallest volume). It claims no guaranteed limits and agrees with the next paragraph's worst case, $0{,}5\,\text{ml} + 0{,}5\,\text{ml} = 1{,}0\,\text{ml}$.

@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 647fc196d671f33e
+CONTENT-HASH: 574a953bb4b4a9a3
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] inquiry.json neste, oikea vaihtoehto — "ei ole suoraan verrannollinen" jättää sanomatta, mihin; vaihtoehtojen järjestys vaihtelee — "Kokonaismassa ei ole suoraan verrannollinen tilavuuteen: …".
+- [Minor] content/fi/FY1/fy1-7/lesson.md, line starting "Kun lähtöarvossa on epävarmuutta" — the procedure comes before the paragraph saying the cylinder reading is uncertain — move it to the end of the following "Mittalasin lukemassa…" paragraph or right after it.
 
 ## Checked
-- batch delta review: changed choice and its feedback rendered at 390 px (own capture); fy1-7-fig-1..8-390, fig-row-1280; maths readable, nothing clipped.
+- batch delta review: fig-1…8-390, fig-row-1280, theory-1280-2/3.

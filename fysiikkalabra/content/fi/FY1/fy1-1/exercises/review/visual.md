@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1a0b5a057d0d1bcc
+CONTENT-HASH: d710a15a749f51d1
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy1-1-L1-11 — options fit 360 px; round 1 fixes (10^4 and 10^8 feedback) verified.
+- none
 
 ## Checked
-- fy1-1-open-exercises-1280-9, -10 (L1-11 feedback open, full solution). Rest from the deterministic 360 px check; options are short.
+- Delta: fy1-1-L2-06 solution (Vastaus: "koska kerroin 9,46 on yli 3"), own element render of the current preview build at 390 and 1280 px, 390 px image inspected: reads naturally, matches Periaate and Sijoitus, rows inside the card, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 222149cf0b14126f
+CONTENT-HASH: 87fbc103f4f00f1e
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- inquiry.json:186 — "ei ole suoraan verrannollinen" lacks its object — "Kokonaismassa ei ole suoraan verrannollinen tilavuuteen."
+- lesson.md:201 — the two-calculations advice does not say what to conclude — add "Oikea arvo on näiden tulosten välissä."
 
 ## Checked
-- Graph-task solution: the fit is now named as a line through the origin with slope $8{,}97\,\text{g/cm}^3$, as in the approved Finnish; this agrees with the model $m = \rho V$ used in the Periaate step.
-- The two-point value $8{,}96\,\text{g/cm}^3$ and the fit $8{,}97\,\text{g/cm}^3$ are close enough for the closing sentence to hold.
-- Self-assessment criterion: the comma removal is correct Finnish and the criterion is unchanged.
-- Hash at start and end: 222149cf0b14126f.
+- batch delta review: shortened options and the moved results in feedback are clear, nothing is disclosed before choosing; new uncertainty paragraph fits the next one; density and displacement figures are legible with labels beside colour.

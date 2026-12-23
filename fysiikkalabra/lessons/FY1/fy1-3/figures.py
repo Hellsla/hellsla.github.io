@@ -65,12 +65,12 @@ def _dots(f, X, ya, values, binw, color=COLD, step=16, r=7):
     return top
 
 
-def _axis(f, X, ya, lo, hi, ticks, title=r"t\ (\text{s})", ext=24):
+def _axis(f, X, ya, lo, hi, ticks, title=r"t\ (\text{s})", ext=24, digits=None):
     """A time axis with an arrowhead, ticks with LaTeX numbers (decimal comma) and the title at the arrow end."""
     f.arrow(X(lo) - 12, ya, X(hi) + ext, ya, INK, 2.5, 13)
     for t in ticks:
         f.line(X(t), ya, X(t), ya + 7, INK, 2)
-        f.tex(X(t), ya + 26, fi(t), "middle")
+        f.tex(X(t), ya + 26, fi(t, digits), "middle")
     if title:
         f.tex(X(hi) + ext + 6, ya, title, "start")
 
@@ -129,7 +129,7 @@ def range_half():
 def compare_intervals():
     f = Fig("fy13-compare", 370, "Kaavakuva mittakaavassa: kaksi paria vaakasuoria epävarmuusjanoja samalla aika-akselilla 3,0 sekunnista "
             "3,5 sekuntiin. Ylemmät janat 3,18 s ± 0,12 s ja 3,35 s ± 0,10 s menevät osittain päällekkäin, joten tulokset sopivat yhteen. "
-            "Alempien janojen väliin jää rako, joten ero on suurempi kuin epävarmuudet selittävät.")
+            "Alempien janojen väliin jää rako, joten ero on suurempi kuin epävarmuusarviot selittävät.")
     X = lambda t: 40 + (t - 3.0) * 960
 
     def bar(m, d, y, col):
@@ -145,10 +145,10 @@ def compare_intervals():
     f.tex(X(3.35), 156, r"3{,}35\,\text{s} \pm 0{,}10\,\text{s}", "middle")
     f.line(24, 180, 576, 180, MUTED, 1.5, "8 6")
     f.tex(14, 204, r"\text{ero on suurempi kuin}", "start")
-    f.tex(14, 232, r"\text{epävarmuudet selittävät}", "start")
+    f.tex(14, 232, r"\text{epävarmuusarviot selittävät}", "start")
     bar(3.10, 0.06, 262, COLD)
     bar(3.36, 0.07, 292, INK)
-    _axis(f, X, 322, 3.0, 3.5, [3.0, 3.1, 3.2, 3.3, 3.4, 3.5], ext=20)
+    _axis(f, X, 322, 3.0, 3.5, [3.0, 3.1, 3.2, 3.3, 3.4, 3.5], ext=20, digits=1)
     return f.svg()
 
 

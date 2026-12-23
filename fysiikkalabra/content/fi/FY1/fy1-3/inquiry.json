@@ -35,7 +35,7 @@
         },
         {
           "text": "Kuula vierii täsmälleen $2{,}40\\,\\text{s}$ eikä yhtään enempää.",
-          "feedback": "Mittaustulos ei kerro täsmällistä arvoa. Merkitsevien numeroiden määrä kertoo, mihin asti tulokseen voi luottaa, ei sitä, että oikea arvo olisi juuri tuo."
+          "feedback": "Mittaustulos ei kerro täsmällistä arvoa. Merkitsevät numerot kertovat tässä, että kello näyttää sadasosat. Ne eivät kerro, kuinka lähellä oikeaa arvoa tulos on: käsin otetun ajan epävarmuus on paljon suurempi kuin sadasosa."
         },
         {
           "text": "Nolla kertoo, että kello on säädetty oikein.",

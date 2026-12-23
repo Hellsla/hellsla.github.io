@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2cc65ebcbdf51c31
+CONTENT-HASH: 3d8aebedc38829ab
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: 2cc65ebcbdf51c31
 - none
 
 ## Checked
-batch delta review: shortened options read clearly against their prompts; fig-3 and fig-4 captures legible with labels carrying the physics.
+batch delta review: the added sentence explains clearly why the points seem to lie on the line; the moved fit-line label stays clear of line and points (judged from the SVG coordinates).

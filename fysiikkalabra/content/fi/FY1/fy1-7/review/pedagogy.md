@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 647fc196d671f33e
+CONTENT-HASH: 574a953bb4b4a9a3
 
 ## Blocking
 
 ## Polish
-- inquiry.json, "Mikä väite on oikein?": the correct option could name the relation in full, "Kokonaismassa ei ole suoraan verrannollinen tilavuuteen: ...", as the first option does.
+- lesson.md:201: the calculate-twice instruction comes before the paragraph that says where the uncertainty comes from, and "tulos" has no referent yet. Move it after "Mittalasin lukemassa on epävarmuutta ..." (needs the teacher's approval of the text).
 
 ## Checked
-batch delta review: the added subject makes the correct option clear and parallel with the other options and consistent with its feedback.
+batch delta review: the min/max sentence is understandable to the target reader and fits the worst-case reasoning that follows.
