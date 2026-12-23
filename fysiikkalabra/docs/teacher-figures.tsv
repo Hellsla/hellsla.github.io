@@ -1614,3 +1614,5 @@ date	figure	hash
 2026-12-23	fy10-kaasu/hero	4f7438407b2abe53
 2026-12-23	fy10-kaasu/setup	b17d12fe1d8e622d
 2026-12-23	fy7-2/syklotroni	59bae6a4de1c313d
+# Pysyvä hyväksyntä A2, docs/hyvaksynnat.md (opettaja 2026-11-28): fy7-8/grid, nimiö "20 kV" siirretty (check_layout)
+2026-12-23	fy7-8/grid	a123c0a1cac01938
