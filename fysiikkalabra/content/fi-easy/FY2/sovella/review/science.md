@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f07b3a1c43f43552
+CONTENT-HASH: 12b75ab7d25c00c1
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md fy2-s1 a) Annettu — "… ja kaupungin vuosikulutus … ja elinkaaren päästökertoimet": replace the first "ja" with a comma (carried, form only).
+None.
 
 ## Checked
-- Delta from git: the last question of fy2-s1 a). It now names gas and wind against coal (previous Polish done) and asks exactly what the answers, the solution and the criterion give.
-- s1 a) recomputed: 14,016 GWh per turbine; 27,1, so 28; 311 600, 186 200 and 4180 t; lower than coal by 40,2 % and 98,7 %.
-- The percentage is relative to coal's emission in the question, in Kaava (1 − e/e_hiili) and in the criterion.
-- s1 b): 58,1 MW. s1 d): 252 + 88 + 40 GWh, 14 103 t. All agree with tasks.json and answers.py.
-- s2 is unchanged; the solutions and answers.py were read again and hold.
-- Scope FY2; invented data are marked as examples; the biomass factor is stated as an assumption.
-- Hash f07b3a1c43f43552 at the start and at the end.
+- Compared with the last passed version (git): only the peak paragraph of fy2-s1 d) in solutions.md has changed. Judged that change and its context; the rest stands as passed earlier.
+- Peak: 40 + 20 = 60 MW with no wind; with at most 0,05 · 90 = 4,5 MW of wind, 64,5 MW. So "at least 60, at most about 65 MW" is right, with both adjustable plants at full power.
+- Missing power: 80 - 64,5 = 15,5 MW to 80 - 60 = 20 MW, so "about 15–20 MW" is right and matches the 80 MW demand. answers.py gives the 64,5 / 15,5 MW end.
+- The counter-argument "over 50 MW from the grid without biomass" still agrees: 55,5–60 MW.
+- Part d) recomputed: 252,3 + 87,6 + 40,1 GWh; capacity factor 0,114; 14 103 t; 95 % below coal.
+- tasks.json: the d) criterion asks for an estimate of the missing power without a fixed number, so it needs no change.
+- Hash 12b75ab7d25c00c1 at the start and at the end.

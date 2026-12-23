@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2f3a5f37b94477fa
+CONTENT-HASH: 207a4a659690be07
 
 ## Blocking
 
 ## Polish
-- [Minor] fy7-k2 graph — the white boxes of the two point labels hide stretches of the fit line and sit beside neighbouring points (unchanged since the last review) — move them clear of the line.
-- [Minor] k7 c) substitution (390 px) — the inline \tfrac fractions with units are very small (unchanged since the last review) — use \dfrac.
+- [Minor] fy7-k7 c) substitution (page-390-58) — the inline \tfrac fractions with units are still very small — use \dfrac.
+- [Minor] solutions.md fy7-k5 a) Järkevyys — "Hilavakio on muutaman aallonpituuden kokoinen, ja vastaa" has a wrong comma (shared subject) — "kokoinen ja vastaa".
 
 ## Checked
-- Delta: two sentences in solutions.md (FM-radio order; ääriarvosuorista).
-- Own 390 px renders of preview/FY7-koe.html: the h) reasoning and the common-mistakes list.
-- 1280 px not re-inspected; unchanged text and figures rely on the last PASS. No KaTeX errors, page width 390 px.
+- Delta: terms kuori, magneettivuon tiheys, hilavakio; Δ(r²) sentence; k7 c uncertainty sum; moved graph labels.
+- fig-2-390: both point labels now clear of the fit line and points (earlier Polish fixed).
+- page-390-13, -53, -58; contact-2 and contact-5: layout intact, no clipping seen.
+- 1280 px not re-inspected; unchanged layout relies on the last PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

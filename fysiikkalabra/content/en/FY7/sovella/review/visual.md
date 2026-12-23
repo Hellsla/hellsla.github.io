@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b4d0a53f102cee26
+CONTENT-HASH: d3b61ba9e4d7165b
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md line 211 (also fi and fi-easy line 193), "Amount of aluminium" — the second formula starts with `\cdot`, set as a unary sign with uneven spacing — begin it with `{}\cdot 150 \cdot …`.
 
 ## Checked
-- Delta: "not converted to volts" and "long-distance transmission" (solutions.md, tasks.json).
-- Own 390 px renders of preview/en/FY7-sovella.html: the ion implanter's common mistakes, the d) conclusion and its scoring item.
-- 1280 px not re-inspected; unchanged text and figures rely on the last PASS. No KaTeX errors, page width 390 px.
+- Delta (solutions.md, tasks.json): boron ratio line break, "not converted to volts", "0.9549 N", "long-distance transmission" in the d) conclusion and its scoring item.
+- `screenshot.py` cannot capture this translated Sovella, so I made my own browser renders of preview/en/FY7-sovella.html.
+- 390 px opened: ratio, volts, substitution, reasonableness, d) conclusion, scoring item, aluminium mass (surrounding layout).
+- 1280 px opened: ratio, force substitution/answer/reasonableness.
+- No KaTeX errors; page width equals viewport at 390 and 1280 px. Figures and unchanged text rely on the previous PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish (English prose) 4 · accessibility 4
