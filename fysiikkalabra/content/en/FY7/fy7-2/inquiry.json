@@ -65,7 +65,7 @@
         },
         {
           "text": "The speed decreases, because the magnetic field brakes the motion.",
-          "feedback": "The values of the model contradict this: at the end the speed is the same as at the start, for example $1.00 \\cdot 10^{6}\\,\\text{m/s}$. A force that is perpendicular to the motion all the time neither brakes nor accelerates but turns the direction of the motion."
+          "feedback": "The values of the model contradict this: at the end the speed is the same as at the start, for example $1.00 \\cdot 10^{6}\\,\\text{m/s}$. A force that is perpendicular to the motion all the time neither increases nor decreases the speed but turns the direction of the motion."
         },
         {
           "text": "The speed stays the same, but the direction of the motion changes.",

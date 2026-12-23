@@ -65,7 +65,7 @@
         },
         {
           "text": "Vauhti pienenee, koska magneettikenttä jarruttaa liikettä.",
-          "feedback": "Mallin arvot kumoavat tämän: vauhti on lopussa sama kuin alussa, esimerkiksi $1{,}00 \\cdot 10^{6}\\,\\text{m/s}$. Voima, joka on koko ajan kohtisuorassa liikettä vastaan, ei jarruta eikä kiihdytä vaan kääntää liikkeen suuntaa."
+          "feedback": "Mallin arvot kumoavat tämän: vauhti on lopussa sama kuin alussa, esimerkiksi $1{,}00 \\cdot 10^{6}\\,\\text{m/s}$. Voima, joka on koko ajan kohtisuorassa liikettä vastaan, ei kasvata eikä pienennä vauhtia vaan kääntää liikkeen suuntaa."
         },
         {
           "text": "Vauhti pysyy samana, mutta liikkeen suunta muuttuu.",
