@@ -353,6 +353,7 @@ E_\text{k} &= 2{,}794 \cdot 10^{-15}\,\text{J} \\
 &= 854\,\text{eV}
 \end{aligned}
 $$.
+<svg data-fig="fy8-4/liikemaarat"></svg>
 **Vastaus:** $1{,}57 \cdot 10^{-23}\,\text{kg}\cdot\text{m/s}$, kolme merkitsevää numeroa. Aallonpituuden muutos $$
 \begin{aligned}
 \Delta\lambda &= 0{,}07476\,\text{nm} - 0{,}07110\,\text{nm} \\

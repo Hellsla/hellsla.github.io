@@ -218,8 +218,41 @@ def opt_leveahuippu(): return _screen_option("fy84-opt-leveahuippu", _SP + "Käy
 def opt_kaksiviivaa(): return _screen_option("fy84-opt-kaksiviivaa", _SP + "Käyrässä on kaksi kapeaa korkeaa huippua kummallakin puolella keskikohtaa, ja niiden ulkopuolella osumia on lähes nolla.", lambda x: 0.95 * (math.exp(-((x - 3) / 0.6) ** 2) + math.exp(-((x + 3) / 0.6) ** 2)))
 def opt_matalaraidat(): return _screen_option("fy84-opt-matalaraidat", _SP + "Käyrässä on useita matalia aaltoja tasaisin välein, mutta osumat eivät putoa nollaan huippujen välissäkään; aaltojen korkeus pienenee keskeltä reunoille.", lambda x: 0.95 * _sinc2(x) * (1 + 0.25 * math.cos(math.pi * x)) / 1.25)
 
+
+# ---- the momentum triangle of exercise fy8-4-L3-05 b (its solution)
+def liikemaarat():
+    """fy8-4-L3-05 b: p = 9,32, p' = 8,86 (·10⁻²⁴), θ = 120°; p_e = p − p' = 15,75."""
+    p, q, th = 6.626e-34 / 0.07110e-9 / 1e-24, 6.626e-34 / 0.07476e-9 / 1e-24, 120.0
+    pe = math.sqrt(p * p + q * q - 2 * p * q * math.cos(math.radians(th)))
+    assert round(p, 2) == 9.32 and round(q, 2) == 8.86 and round(pe, 1) == 15.7
+    k = 30.0
+    O = (270.0, 320.0)
+    P = (O[0] + p * k, O[1])
+    Q = (O[0] + q * k * math.cos(math.radians(th)), O[1] - q * k * math.sin(math.radians(th)))
+    assert abs(math.dist(P, Q) - pe * k) < 1e-6
+    f = Fig("fy84-liikemaarat", 500, "Liikemäärien vektorikolmio mittakaavassa. Tulevan fotonin liikemäärä p osoittaa pisteestä "
+            "oikealle. Sironneen fotonin liikemäärä p' lähtee samasta pisteestä 120 asteen kulmassa ylös vasemmalle. "
+            "Elektronin liikemäärä p_e piirretään vektorin p' kärjestä vektorin p kärkeen, koska p = p' + p_e; se on "
+            "kolmion pisin sivu ja osoittaa oikealle alas.")
+    f.line(O[0], O[1], 60, O[1], MUTED, 1.5, "6 5")
+    f.arrow(O[0], O[1], P[0], P[1], HEAT, 5, 18)
+    f.arrow(O[0], O[1], Q[0], Q[1], MOMENTUM, 5, 18)
+    f.arrow(Q[0], Q[1], P[0], P[1], COLD, 5, 18)
+    r = 56
+    f.path(f"M{n(O[0] + r)},{n(O[1])} A{r},{r} 0 0 0 {n(O[0] - r / 2)},{n(O[1] - r * math.sin(math.radians(60)))}", "none", INK, 2)
+    f.tex(O[0] + 68, O[1] - 28, r"\theta = 120^\circ", "start")
+    f.circle(O[0], O[1], 6, INK)
+    f.tex((O[0] + P[0]) / 2, O[1] + 30, r"\overline{p}", "middle", HEAT)
+    f.tex((O[0] + Q[0]) / 2 - 16, (O[1] + Q[1]) / 2 + 6, r"\overline{p}'", "end", MOMENTUM)
+    f.tex((Q[0] + P[0]) / 2 + 14, (Q[1] + P[1]) / 2 - 22, r"\overline{p}_\text{e}", "start", COLD)
+    f.tex(20, 396, r"p = 9{,}32 \cdot 10^{-24}\,\text{kg}\cdot\text{m/s}", "start", HEAT)
+    f.tex(20, 432, r"p' = 8{,}86 \cdot 10^{-24}\,\text{kg}\cdot\text{m/s}", "start", MOMENTUM)
+    f.tex(20, 468, r"p_\text{e} = 15{,}7 \cdot 10^{-24}\,\text{kg}\cdot\text{m/s}", "start", COLD)
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "buildup": buildup, "patterns": patterns, "compton": compton,
-           "opt-raidat": opt_raidat, "opt-leveahuippu": opt_leveahuippu, "opt-kaksiviivaa": opt_kaksiviivaa, "opt-matalaraidat": opt_matalaraidat}
+           "opt-raidat": opt_raidat, "opt-leveahuippu": opt_leveahuippu, "opt-kaksiviivaa": opt_kaksiviivaa, "opt-matalaraidat": opt_matalaraidat, "liikemaarat": liikemaarat}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "buildup": "reveals: random single hits build up the fringe pattern of the wave model",
@@ -229,4 +262,5 @@ REUSE = {
     "opt-leveahuippu": "safe: one option of Ennusta 2 ((x, N) hit distribution on the screen: one wide smooth peak, the sum of two one-slit patterns), no verdict",
     "opt-kaksiviivaa": "safe: one option of Ennusta 2 ((x, N) hit distribution on the screen: two narrow peaks at the positions of the slits), no verdict",
     "opt-matalaraidat": "safe: one option of Ennusta 2 ((x, N) hit distribution on the screen: shallow fringes that do not reach zero), no verdict",
+    "liikemaarat": "reveals: the momentum triangle and p_e of exercise fy8-4-L3-05 b (its solution)",
 }
