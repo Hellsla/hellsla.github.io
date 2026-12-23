@@ -222,15 +222,15 @@ $$. Tarkistus: P-aallon kulkuaika on $134{,}4\,\text{km} : 6{,}0\,\text{km/s} = 
 **Järkevyys:** Kaiun kulkema matka on $$1402{,}4\,\text{m/s} \cdot 0{,}020\,\text{s} = 28\,\text{m}$$, josta puolet on $14\,\text{m}$. Kudoksen arvolla $1540\,\text{m/s}$ tulos olisi $15{,}4\,\text{m}$. Se on noin $10\,\%$ liikaa, joten oikean väliaineen arvo on tärkeä.
 
 ## fy5-17-L2-09
-**Annettu:** kuvasta kaiun C hetki, äänen nopeus kudoksessa $v = 1540\,\text{m/s}$
-**Kysytty:** luun pinnan syvyys $d$ ihon pinnasta senttimetreinä
-**Periaate:** Pulssi kulkee ihon pinnalla olevasta anturista rajapintaan ja takaisin. Kaiun aikana kuljettu matka on siis kaksi kertaa syvyys.
-**Kuvaajan lukeminen:** Kaiku C on korkea piikki aika-akselilla kohdassa $t = 90\,\mu\text{s}$; se luetaan piikin kohdalta apuviivoja vasten.
-**Kaava:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= vt \\ s &= 2d \\ d &= \dfrac{s}{2} \\ &= \dfrac{vt}{2} \end{aligned}$$
-**Muunnokset:** $90\,\mu\text{s} = 90 \cdot 10^{-6}\,\text{s}$; lopuksi $1\,\text{m} = 100\,\text{cm}$.
-**Sijoitus:** $d = \dfrac{1540\,\text{m/s} \cdot 90 \cdot 10^{-6}\,\text{s}}{2} = 0{,}0693\,\text{m} = 6{,}93\,\text{cm}$
-**Vastaus:** $6{,}9\,\text{cm}$. Vastauksessa on kaksi merkitsevää numeroa, koska kaiun hetki luetaan kuvaajasta noin $1\,\mu\text{s}$:n tarkkuudella.
-**Järkevyys:** Kaiun kulkema matka on $$\begin{aligned} &1540\,\text{m/s} \cdot 90 \cdot 10^{-6}\,\text{s} \\ &= 13{,}9\,\text{cm} \end{aligned}$$, josta puolet on $6{,}9\,\text{cm}$. Reisiluun pinta noin seitsemän senttimetrin syvyydessä on järkevä, ja se on syvemmällä kuin kaikuja A ja B vastaavat rajapinnat.
+**Annettu:** kuvasta kaikujen A ja C hetket, äänen nopeus kudoksessa $v = 1540\,\text{m/s}$
+**Kysytty:** rajapintojen A ja C välimatka $d$ syvyyssuunnassa senttimetreinä
+**Periaate:** Pulssi kulkee anturista rajapintaan ja takaisin. Siksi kaikujen C ja A aikaerossa ääni kulkee rajapintojen välin kaksi kertaa.
+**Kuvaajan lukeminen:** Kaiku A on aika-akselilla kohdassa $t_\text{A} = 20\,\mu\text{s}$ ja kaiku C kohdassa $t_\text{C} = 90\,\mu\text{s}$; hetket luetaan piikkien kohdalta apuviivoja vasten.
+**Kaava:** $$\begin{aligned} v &= \dfrac{s}{\Delta t} \\ s &= v\Delta t \\ s &= 2d \\ d &= \dfrac{s}{2} \\ &= \dfrac{v\Delta t}{2} \end{aligned}$$
+**Muunnokset:** $\Delta t = 90\,\mu\text{s} - 20\,\mu\text{s} = 70\,\mu\text{s} = 70 \cdot 10^{-6}\,\text{s}$; lopuksi $1\,\text{m} = 100\,\text{cm}$.
+**Sijoitus:** $d = \dfrac{1540\,\text{m/s} \cdot 70 \cdot 10^{-6}\,\text{s}}{2} = 0{,}0539\,\text{m} = 5{,}39\,\text{cm}$
+**Vastaus:** $5{,}4\,\text{cm}$. Vastauksessa on kaksi merkitsevää numeroa, koska kaikujen hetket luetaan kuvaajasta noin $1\,\mu\text{s}$:n tarkkuudella.
+**Järkevyys:** Kuvasta saadaan, että rajapinta A on noin $1{,}5\,\text{cm}$:n ja rajapinta C noin $6{,}9\,\text{cm}$:n syvyydessä. Niiden erotus on noin $5{,}4\,\text{cm}$. Se on reiden kudoksille järkevä väli.
 
 ## fy5-17-L2-10
 **Annettu:** aineistosta valitun järistyksen aika, paikka, syvyys ja magnitudi (kohta a); $v_\text{P} = 6{,}0\,\text{km/s}$, $v_\text{S} = 3{,}5\,\text{km/s}$ ja matka $d = 100\,\text{km}$ (kohta c)
