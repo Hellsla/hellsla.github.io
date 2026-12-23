@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b5318ea3246baf3f
+CONTENT-HASH: 53696e7d95e65d76
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Delta (en): built preview; wrong values typed in L2-03 (both), L3-01 and L3-05 to open the new feedback, at 390 and 1280 px: scratchpad vis816ex en-{390,1280}-L2-03-fb0/fb1, L3-01-fb0, L3-05-fb0.
-- Feedback reads naturally, $z = 0$ renders, decimal point in the answer fields; cards and open solutions intact, nothing clipped.
-- No KaTeX errors; page width equals viewport.
+- Delta: new wavelength and solution of task 16-1, three-figure answer of 16-20, reworded Principle of 16-21, mistake feedback.
+- Opened 16-1 and 16-20 at 360 px with solutions (side by side), 16-21 at 1280 px, and 16-11 at 360 px with a wrong value entered (preview page).
+- New numbers agree between task, solution and answer; calculation rows aligned; feedback wraps inside the card; no clipping, KaTeX errors or horizontal overflow at 360 and 1280 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

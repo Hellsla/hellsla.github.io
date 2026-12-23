@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: be0cbb457345e624
+CONTENT-HASH: 3f210516cd49f1ee
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] solutions.md fy8-4-L3-05 (task 4-25), Reasonableness — the calculation inside parentheses is set as its own block, leaving "(" at a line end and "), and the wavelength" starting a line (390 and 1280 px) — make it a sentence of its own: "The photon energy is $E = …$."
-- [Minor] solutions.md fy8-4-L3-05, same paragraph — "the wavelength grew by about 5 %, which is of the same order of magnitude" does not say what is compared — "so the two changes are of the same order of magnitude".
+- [Minor] solutions.md fy8-4-L3-05 (task 4-25) — the new momentum triangle stands after part c, though part b describes the drawing — place it directly after the b paragraph.
+- [Minor] figure fy8-4/liikemaarat — p is orange and p_e blue (acceleration and velocity colours elsewhere) while only p′ has the momentum violet — note for the next figure change; line styles or labels already tell them apart.
+- [Minor] task 4-25 Reasonableness (carried) — the energy formula in parentheses is set as its own block, leaving "(" and ")," stranded — make it a sentence of its own.
 
 ## Checked
-- Delta: the seven new mistake feedbacks (4-12, 4-14 and two level 3 tasks), each triggered with its wrong value and captured at 390 and 1280 px from the built English page.
-- The changed Reasonableness blocks of L2-04 (power) and L3-05 (momentum triangle) at 390 and 1280 px.
-- English contact-7 for the surrounding level 2 layout.
-- No KaTeX errors; no page errors.
+- Delta: "stripe" to "fringe" in task 4-6 and its solution, task 4-24 wording and solution, the new figure in task 4-25.
+- Opened 4-6 at 360 px, 4-24 at 1280 px, 4-25 at 360 px (all with solutions) and the triangle alone at 360 and 1280 px (preview page).
+- Triangle geometry, decimal points and labels match the description; no clipping, KaTeX errors or horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

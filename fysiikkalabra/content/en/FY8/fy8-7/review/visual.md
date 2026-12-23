@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 303fd35cbfd190a5
+CONTENT-HASH: 0f1f11f0956db0a5
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json, "Apply to a new situation" solution — the second step is headed "Asked" while exercise solutions on the same page use "Find" — use one heading.
+- [Minor] inquiry.json, simulation "How to use" — "On the right, the graph" is below the level bars on a phone — "Next to the level bars (below them on a phone)".
 
 ## Checked
-- Delta, at 360 and 1280 px: reworded transfer task with its hints open (situation and question split, unit field, no clipping).
-- Its opened model solution at 360 px (Asked, Principle, Formula, Substitution, 97 W, Reasonableness): reads naturally, calculation rows aligned, no overflow.
-- Prior knowledge box, five cards, at 360 px; scrollWidth equals viewport at both widths.
-- figures.json changes are description text only; figures and simulation not reopened.
+- Delta: the model curve that now ends at the highest pump power used, and the reworded "How to use" box.
+- Opened own captures of the preview simulation after setting the pump to 3.5 W and back to 1.5 W (sim1-360, sim1-1280) and the opened info boxes at 360 px (info-360).
+- The curve stops at 3.5 W, the current point lies on it, axis labels and readouts are legible; no clipping or horizontal overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

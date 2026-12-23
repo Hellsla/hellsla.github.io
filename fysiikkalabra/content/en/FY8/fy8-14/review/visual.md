@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a2a4eedaaa6dd499
+CONTENT-HASH: bc68d2c8b2b3390b
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json, "How the calculation works" — "always generated at random in the same sequence" reads as a contradiction — "The annihilations come from the same random sequence every time, so …".
+- [Minor] simulation at 360 px (not changed by this delta) — the y-axis tick "−15" overlaps the detector ring, its "1" drawn on the ring — move the image panel a little right or shrink the ring on narrow screens.
+- [Minor] figure sadehoito — for science: the beams are wider than the tumour, so they also overlap just around it, while the description says they intersect only at the tumour.
 
 ## Checked
-- Delta, at 360 and 1280 px: the X-ray imaging figure (the two new leader lines reach the light bone shadows; labels clear, nothing clipped).
-- Reworded layers paragraph with its formula, the third learning goal and the opened "How the calculation works" box (360 px).
-- Prior knowledge box, five cards, at 360 px; no horizontal overflow at either width.
+- Delta: radiotherapy picture with the narrower body outline (compared with the previous picture) and the simulation after the sim.js change.
+- Opened sade-1280, sade-360, sim-360 (with a crop) and sim-1280 (preview page, idle state).
+- All five sources are now outside the body; leader lines and dose labels are clear; no KaTeX errors or horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

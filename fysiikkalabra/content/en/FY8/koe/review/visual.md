@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 95b930d6b7c79f05
+CONTENT-HASH: e7d5ffebf033b223
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md and tasks.json, task 3 (model answer, rubric tick, "Also accepted") — "A smooth, curve that is concave up" has a stray comma left from the edit, three places — "A smooth curve that is concave up".
-- [Minor] Exam opening — one paragraph of about 170 words holds the scope, constants and marking rules — split into three paragraphs.
+- [Minor] solutions.md line 375 and tasks.json line 367 (task 3) — "A smooth, curve that is concave up" has a stray comma — "A smooth curve that is concave up".
+- [Minor] task 4 self-assessment at 360 px — the mass-defect equation and "28.3 MeV > 2.2 MeV + 8.5 MeV" are set visibly smaller than the other maths — split each at a relation or operator instead of shrinking.
+- [Minor] task 3 model answer b, Substitution — "N0/2 = 800/2" writes the division with a slash — use a colon or a fraction.
+- [Minor] lang/en.json, exam score note — "listed under Skills from chapters" differs from the heading "Skills from the chapters:" — use the same words.
 
 ## Checked
-- Delta from my previous report (d6d1bc2f), at 360 and 1280 px of the English page, every box open: the opening paragraph with the new marking sentence, task 3 text and table, its parts, model answer, graph, rubric tick and accepted list.
-- The changed wavelength 6.56, the 0.5–0.8 uncertainty range, coal wording, the binding-energy and "using either" ticks, the fluorine-18 part.
-- Maths renders, no clipping, scrollWidth equals viewport. Unchanged tasks and figures not reread (figures.json change is description text).
+- Full: top-360, top-1280, all five figures at 360 (fig0–fig4), the steepest/shallowest figure at 1280.
+- All seven tasks at 360 px with model answers, marking lists, common mistakes and accepted alternatives open (slices of fy8-k1…k7).
+- Task 6 at 1280 px, the exam score section and footer at 1280 px, a zoom of task 4's marking list.
+- No clipping, KaTeX errors or horizontal overflow; graph points, error bars, fitted lines and extrapolation are distinct.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4
