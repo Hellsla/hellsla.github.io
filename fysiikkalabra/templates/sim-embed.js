@@ -437,8 +437,7 @@ window.flSimPanels = ({ onChange, names } = {}) => {
         const rc = p.resizeCanvas;           // a sketch that stacks its panels on a phone asks for p.resizeCanvas(600, taller): the box keeps its 600 width
         p.resizeCanvas = function (w, h, ...r) {
           if (internal) return rc.call(p, w, h, ...r);
-          // asked from inside draw(), the resize drops that frame's scale: draw it again, or its labels stay full size and widen the page
-          if (w === W && h !== H) { H = h; s = 0; fit(); requestAnimationFrame(() => p.redraw()); }
+          if (w === W && h !== H) { H = h; s = 0; fit(); }
         };
         p.setup = () => {
           keep(document.getElementById('sim-root'), 'clientWidth');
