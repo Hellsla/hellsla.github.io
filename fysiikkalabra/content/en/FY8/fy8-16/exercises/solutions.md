@@ -425,7 +425,7 @@ Reasonableness: the line of galaxy B has shifted about $3\,\%$ and the line of g
 
 **Asked:** a) the relative changes of the speeds between $10$–$30\,\text{kpc}$; b) the ratio $\tfrac{v_\text{obs}}{v_\text{vis}}$ at the distance $30\,\text{kpc}$; c) the interpretation about mass and dark matter
 
-**Principle:** If all the matter of the galaxy were visible as stars, gas and dust, the orbital speed should fall towards the edges, because the mass further out no longer grows but the distance grows. This is the column $v_\text{vis}$.
+**Principle:** If all the matter of the galaxy were visible as stars, gas and dust, the orbital speed should fall towards the edges, because further out the mass inside the orbit no longer grows while the distance does. This is the column $v_\text{vis}$.
 
 If the observed speed stays high, the galaxy contains other matter in addition to the visible matter, and it affects the stars through its gravity.
 

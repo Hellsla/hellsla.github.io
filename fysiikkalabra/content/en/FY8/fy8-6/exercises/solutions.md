@@ -321,7 +321,7 @@ The line fitted to these five points is $I = k(U - U_\text{k})$ with the slope $
 
 **Conversions:** Not needed in part b); in part c) $\lambda = 650\,\text{nm} = 650 \cdot 10^{-9}\,\text{m}$ and $1\,\tfrac{\text{J}}{\text{C}} = 1\,\text{V}$.
 
-**Substitution:** The fitted line passes through the midpoint of the points $(2.10\,\text{V};\ 14.92\,\text{mA})$, so $U_\text{k} = 2.10\,\text{V} - \dfrac{14.92\,\text{mA}}{61.5\,\text{mA/V}} = 2.10\,\text{V} - 0.243\,\text{V} = 1.857\,\text{V}$. Comparison: $\dfrac{hc}{e\lambda} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 650 \cdot 10^{-9}\,\text{m}} = 1.908\,\text{V}$
+**Substitution:** The fitted line passes through the mean point of these five points $(2.10\,\text{V};\ 14.92\,\text{mA})$, so $U_\text{k} = 2.10\,\text{V} - \dfrac{14.92\,\text{mA}}{61.5\,\text{mA/V}} = 2.10\,\text{V} - 0.243\,\text{V} = 1.857\,\text{V}$. Comparison: $\dfrac{hc}{e\lambda} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 650 \cdot 10^{-9}\,\text{m}} = 1.908\,\text{V}$
 
 **Answer:** $U_\text{k} = 1.86\,\text{V}$, three significant figures like the voltages. The measured threshold voltage is about $0.05\,\text{V}$ smaller than $\tfrac{hc}{e\lambda} = 1.91\,\text{V}$, which is a usual small difference.
 
