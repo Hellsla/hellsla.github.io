@@ -278,7 +278,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja yhtälöön $eU_\\text{k} \\approx hf$. Palaa sitten alun kysymykseen: miksi sininen LED tarvitsee syttyäkseen suuremman jännitteen kuin punainen?",
+      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja yhtälöön $eU_\\text{k} \\approx hf$. Palaa sitten alun kysymykseen: miksi eriväriset LEDit syttyvät eri jännitteillä?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"

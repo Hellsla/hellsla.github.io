@@ -1,20 +1,18 @@
-VERDICT: PASS
-CONTENT-HASH: 06d9580f40051a04
+VERDICT: FAIL
+CONTENT-HASH: 80250bb6bff37506
 
 ## Blocking
+- inquiry.json:19 (B) — the UV-C lamp has just discharged the plate and the leaves have dropped; "Sitten saman levyn eteen tuodaan kirkas punainen lamppu … Painuvatko lehdet nyt nopeammin?" then asks about leaves that are already down. The comparison needs the same initial charge, and the text does not state it (the old text said the leaves stay apart, which implied it) — write "Sitten levy varataan uudelleen negatiiviseksi, ja sen eteen tuodaan kirkas punainen lamppu, …".
 
 ## Polish
-- lesson.md:186 — "yhä harvempi elektroni pääsee anodille" is tied to switching the voltage on, but the number falls as the voltage is increased — write "Kun jännitettä kasvatetaan, yhä harvempi elektroni pääsee anodille".
-- lesson.md:251 — 0,6 eV and 3,6 eV give a ratio of six; "yli viisinkertaiseksi" is true but less exact — write "kuusinkertaiseksi".
-- lesson.md:320 — the summary drops the theory's condition — write "Samanvärisen valon intensiteetti määrää irtoavien elektronien määrän".
+- inquiry.json:20, lesson.md:3 — the new question "valon väri voi ratkaista, irtoaako metallista elektroneja" is almost word for word the correct option of Ennuste 2 (inquiry.json:93, "koska valon väri ratkaisee, irtoaako elektroneja"), so it gives that prediction away — change the option or the question, e.g. option "Elektroneja ei irtoa millään intensiteetillä, koska yhden fotonin energia ei riitä".
+- lesson.md:5 — the hero picture, by its description, still shows the red lamp's result (leaves apart), which the hook now asks — for the pedagogy and visual reviewers.
+- lesson.md:186, 251, 320 — the three polish items of the previous report concern text this diff does not change.
 
 ## Checked
-- Full packet read: lesson, inquiry, lesson-answers.py, exit ticket, sim-spec, sim.js. New since the last PASS: the photocell figure and its lead sentence.
-- Photocell circuit in the rendered figure: the source's plus pole is on the cathode's side and the minus pole on the anode's side, so the voltage retards the electrons; light falls on the cathode. The alt text says the same, and that the poles are swapped on the accelerating side.
-- I–U sketch: same frequency, two powers; both curves reach zero at the same −U_s, the brighter one saturates at twice the current. Agrees with eU_s = hf − W.
-- Other figures as rendered: energy arrows 1,91 / 2,36 / 3,06 eV to scale; lines parallel, thresholds 5,7 and 10,5 · 10¹⁴ Hz, end values 4,3 and 2,3 eV.
-- Recomputed with own formulas: E(405) = 3,062 eV, E_k,max 0,702 eV; λ₀ 525,4 (Na), 285,7 (Zn), 652,6 nm (transfer); LED 2,756 eV; delay 6,9 · 10³ s; exit ticket 4,1 eV, 2,10 and 2,64 eV.
-- Experiment values: 1,908 eV at 650 nm; 0,025 eV at 520 nm, none at 530 nm; 8 and 16 electrons per second.
-- Choices: one right option each, distractor feedback right. Each experiment varies only I or λ.
-- Simulation code (read, not run): implements E = hc/λ, E_k,max = E − W and I = I_sat(1 − eU/E_k,max); the even spread of energies is stated in the model box.
-- Hash the same at start and end.
+- Delta review. Read: the diff, the previous report, and by search the passages on zinc, colour and the opening question in lesson.md, inquiry.json and the exit ticket. The rest of the lesson was not read again.
+- The new question is true: colour, that is frequency, sets the photon energy hf, which is compared with W. "Voi" is right, since for zinc no visible light is enough. Calling UV a "colour" is a fair simplification (C); the sim's howto says the eye does not see it.
+- Photon energies recomputed: 4.88 eV at 254 nm, 1.91 eV at 650 nm; zinc's threshold 286 nm. So the hook's answer is no, and check question 1 (UV-C against red lamp on zinc) gives it with the right reason.
+- The reflection prompt repeats the new question, and the theory answers it.
+- No screenshot opened, simulation not run: neither is in the diff.
+- Hash the same at the start and the end.

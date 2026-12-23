@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 1ef5f890f0cc72ae
+CONTENT-HASH: 3e057c76925b51b8
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Full packet read: hook, retrieval, two predictions, two experiments, conclusion, six-LED data task, theory, example, error item, transfer and checks follow one path; nothing answers the opening question before the student commits.
-- Each prediction can be refuted by the model readings; each option has its own feedback.
-- Band diagram, spectra, $(U,I)$ and fit figures and the four option graphs viewed at 390 px: legible, distinct, placed with their text.
-- Simulation at 390 px: circuit, meters, graph and readout understandable.
-- The check figure fy8-6/ryhma is needed; the grid points used by the solution can be read.
-- Worked example staged; values agree with the figures (slope, $-0{,}05\,\text{V}$ intercept).
+- Delta review: previous report, diff, hook, lead and both predictions with their options.
+- The new lead no longer says that blue needs the higher voltage, so it does not give away which colour's current is largest in prediction 1.
+- The reflect prompt matches the new lead; the correct Finnish keeps the opening question answerable.
+- Rest of the lesson rests on the earlier PASS; not re-read. No captures opened.

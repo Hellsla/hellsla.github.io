@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: b9627e0914017471
+CONTENT-HASH: 43a0ffc0611292c9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Read the full text diff since the last PASS: only the word joiner in "Pro -⁠ohjelma" in lesson.md and inquiry.json; unchanged text was not reread.
-- The changed scatter in the fit figure and the other theory and option figures are shared with the Finnish version, viewed at 390 px: legible and consistent with the six-LED table.
-- The polish of the previous report (model values called measurements) is not part of this change.
+- Delta review: previous report, diff, hook, lead and prediction 1 with its options.
+- The new lead no longer says that blue needs the higher voltage, so it does not give away which colour's current is largest in prediction 1.
+- The reflect prompt matches the new lead; the plain Finnish is correct.
+- Rest of the lesson rests on the earlier PASS; not re-read. No captures opened.

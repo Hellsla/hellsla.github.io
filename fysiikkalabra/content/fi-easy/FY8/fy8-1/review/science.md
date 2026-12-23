@@ -1,22 +1,19 @@
-VERDICT: PASS
-CONTENT-HASH: 81ef92654f92caf4
+VERDICT: FAIL
+CONTENT-HASH: d0fcad8c977bd680
 
 ## Blocking
+- inquiry.json:19 (B) — the UV-C lamp has just discharged the plate and the leaves have dropped; "Sitten saman levyn eteen tuodaan kirkas punainen lamppu. … Painuvatko lehdet nyt nopeammin?" then asks about leaves that are already down. The comparison needs the same initial charge, and the text does not state it (the old text said the leaves stay apart, which implied it) — write "Sitten levy varataan uudelleen negatiiviseksi. Sen eteen tuodaan kirkas punainen lamppu."
 
 ## Polish
-- lesson.md:94 — "Aaltoliikkeen perusyhtälö on $c = f\lambda$. Sijoitetaan siihen $f = \tfrac{c}{\lambda}$": "siihen" points to the wrong equation, the substitution belongs in $E = hf$ (the result is right) — write "Siitä saadaan $f = \tfrac{c}{\lambda}$. Kun tämä sijoitetaan yhtälöön $E = hf$, saadaan".
-- lesson.md:186 — "Silloin yhä harvempi elektroni pääsee anodille" is tied to connecting the voltage — write "Kun jännitettä kasvatetaan, yhä harvempi elektroni pääsee anodille".
-- lesson.md:251 — 0,6 eV and 3,6 eV give a ratio of six — write "kuusinkertaiseksi" for "yli viisinkertaiseksi".
-- lesson.md:320 — the summary drops the theory's condition — write "Samanvärisen valon intensiteetti määrää irtoavien elektronien määrän".
-- inquiry.json, koe-3 solution — the step "Kuvaajan lukeminen" reads a table, not a graph — write "Taulukon lukeminen".
+- inquiry.json:20, lesson.md:3 — the new question "valon väri voi ratkaista, irtoaako metallista elektroneja" is almost word for word the correct option of Ennuste 2 (inquiry.json:93, "koska valon väri ratkaisee, irtoaako elektroneja"), so it gives that prediction away — change the option or the question, together with the Finnish.
+- lesson.md:5 — the hero picture shows the red lamp's result, which the hook now asks (judged from the Finnish description) — for the pedagogy and visual reviewers.
+- The polish items of the previous report (lesson.md:94, 186, 251, 320; the koe-3 solution) concern text this diff does not change.
 
 ## Checked
-- Every passage that differs from the Finnish page was read against it; the rest is identical and was read there. New since the last PASS: the photocell figure and its lead sentences.
-- Lead sentences: same frequency, two light powers, circuit and sketch of I against U. Right and the same as the Finnish.
-- Photocell figure (viewed on the Finnish page, same drawing code): plus pole on the cathode's side, so the voltage retards; both curves end at the same −U_s, saturation currents 2 : 1.
-- Recomputed with own formulas: E_k,max 0,702 eV; λ₀ 525,4, 285,7 and 652,6 nm; LED 2,756 eV; delay 6,9 · 10³ s = 1,9 h; exit ticket 4,1 eV, 2,10 and 2,64 eV.
-- Feedback numbers: 8 and 16 electrons per second, 0,70 eV, 1,91 eV < 2,36 eV. All agree with the simulation's model.
-- Choices: one right option each, distractor feedback right in the easy wording too.
-- Model box and experiment texts say the same physics as the Finnish ones; the even spread of kinetic energies is stated.
-- Simulation: shared code, read, not run.
-- Hash the same at start and end.
+- Delta review. Read: the diff, the previous report, and by search the passages on zinc, colour and the opening question in lesson.md, inquiry.json and the exit ticket (long lines only in part). The rest of the lesson was not read again.
+- The new question is true: colour, that is frequency, sets the photon energy hf, which is compared with W. "Voi" is right, since for zinc no visible light is enough. Calling UV a "colour" is a fair simplification (C).
+- Photon energies recomputed: 4.88 eV at 254 nm, 1.91 eV at 650 nm; zinc's threshold 286 nm. So the hook's answer is no.
+- The diff says the same as the Finnish one, the missing recharging included.
+- The reflection prompt repeats the new question, and the theory answers it.
+- No screenshot opened, simulation not run: neither is in the diff.
+- Hash the same at the start and the end.

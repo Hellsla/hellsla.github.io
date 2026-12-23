@@ -1,16 +1,13 @@
-VERDICT: PASS
-CONTENT-HASH: 183439e29f909ed2
+VERDICT: FAIL
+CONTENT-HASH: e48916208a98a120
 
 ## Blocking
+- lesson.md:3 and inquiry.json:20 — the new lead and opening question ("the colour of light decide whether electrons leave a metal") repeat the correct option of the brighter red light prediction (ennuste-1: "the colour of the light decides whether electrons are released"), so the student reads the answer before committing. — Lead: "**Why** can light sometimes release electrons from a metal and sometimes not?" Question: "What decides whether an illuminated metal releases electrons, and what does this tell us about the energy of light?" Use the new lead wording also in the reflect prompt.
 
 ## Polish
-- content/en/FY8/fy8-1/inquiry.json:463 — prediction 2 is revealed only by koe-1, which sits under "More to investigate", and the conclusion also asks about red light — keep koe-1 on the core path (source-wide).
+- inquiry.json:19 — after UV-C the leaves have already dropped, so "Do the leaves now drop faster?" needs a recharged plate. — "Then the plate is charged again and a bright red lamp ... is placed in front of it."
 
 ## Checked
-- Full packet read (lesson, inquiry, exit ticket, sim spec): predictions precede evidence; experiments, conclusion, theory, example and checks follow the slot's goals.
-- Values agree: 3.06 and 1.91 eV, 0.70 eV, threshold 525 nm, transfer 653 nm.
-- Option feedback names each misconception; example staged; solutions can be followed step by step.
-- Built preview captured at 390 px: ilmio, energia, kuvaaja, photocell circuit with I–U graph and exercise graph labelled in English and legible; photocell polarity slows the electrons.
-- No horizontal overflow or page errors at 390 and 1280 px.
-- Simulation not re-operated (change is in figures).
-- Exercises not judged. Hash unchanged.
+- Delta review: previous report, the diff, the new hook and lead, and the two predictions (red-light correct option checked in English).
+- The intensity-doubling prediction (first shown) is not given away by the opening.
+- Rest of the lesson rests on the earlier PASS; not re-read. No captures opened.

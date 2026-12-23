@@ -1,6 +1,6 @@
 # Maailmankaikkeuden kehitys
 
-> **Miksi** kaukaisten galaksien spektriviivat ovat siirtyneet punaiseen päin, ja sitä enemmän, mitä kauempana galaksi on?
+> **Miksi** kaukaisten galaksien spektriviivat ovat siirtyneet punaiseen päin, ja miten siirtymä riippuu galaksin etäisyydestä?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: tähtitaivaalla hehkuu noin kymmenen galaksia. Lähellä olevat galaksit näyttävät suurilta ja kaukana olevat pieniltä. Alhaalla mäellä on observatorio eli tähtitorni. Sen kupolin raosta kaukoputki osoittaa taivaalle." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-16-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>

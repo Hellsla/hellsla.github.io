@@ -1,6 +1,6 @@
 # Valosähköinen ilmiö ja fotoni
 
-> **Miksi** heikkokin lyhytaaltoinen ultraviolettivalo irrottaa elektroneja sinkkilevystä, mutta kirkaskaan punainen valo ei irrota yhtäkään?
+> **Miksi** valon väri voi ratkaista, irtoaako metallista elektroneja?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: laboratorion pöydällä on kaksi lasikupuista elektroskooppia, joiden päällä on kiiltävä sinkkilevy. Vasemman yllä pieni ultraviolettilamppu loistaa violettina, levystä lentää pieniä sinisiä elektroneja ja elektroskoopin lehdet riippuvat alhaalla. Oikean yllä suuri punainen lamppu loistaa kirkkaasti, mutta elektroneja ei irtoa ja elektroskoopin lehdet ovat yhä erillään." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-1-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>

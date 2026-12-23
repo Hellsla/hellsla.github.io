@@ -278,7 +278,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the values of the model in the experiments and with the equation $eU_\\text{k} \\approx hf$. Then return to the question at the beginning: why does a blue LED need a higher voltage than a red one to light up?",
+      "prompt": "Compare your predictions with the values of the model in the experiments and with the equation $eU_\\text{k} \\approx hf$. Then return to the question at the beginning: why do LEDs of different colours light up at different voltages?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"

@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 621b1127b01f220f
+CONTENT-HASH: 8560741f6ae1f719
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] lesson.md opening question and inquiry.json reflection prompt — "pienenee näin säännöllisesti": "näin" points back to something the reader has not yet seen at the top of the page — "pienenee niin säännöllisesti".
 
 ## Checked
-- Delta (figure `aktiivisuus`: curve readings added to its description). Own captures of preview/fy8-9.html: task "3. Laskutehtävä: Lue puoliintumisaika kuvaajasta" at 1280 px with hints and solution open; the figure at 390 px; exercise 9-19 at 390 and 1280 px.
-- The description read from the DOM; graph unchanged, legible, no KaTeX errors or page overflow (390, 1280).
+- Delta: opening question, hook text (third activity value removed), reflection prompt.
+- Own Playwright captures of preview/fy8-9.html at 360 and 1280 px (top, hook, reflection), viewed as contact sheets (1280 scaled down).
+- The hook reads coherently with two values; LaTeX values render; no clipping or horizontal overflow (the sticky bar covering the 360 px reflection crop is a capture artefact).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

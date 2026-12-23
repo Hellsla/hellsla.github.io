@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c1ca43baedeec8d6
+CONTENT-HASH: d4229dfd1e757b62
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review: the packet read in full, and the changed feedback judged inside its whole question (recap on absorption lines) and against the Finnish text. The rest of the lesson was not reviewed again and stands on the earlier PASS.
-- "An ionising photon can have any large enough energy" is right: every energy above the ionisation energy will do, so ionisation gives a continuous absorption and no narrow lines. The old wording lacked the lower limit.
-- The rest of the feedback holds: the lines come from transitions between levels, where the photon energy must equal the difference.
-- The option is still a wrong answer to the question asked, and exactly one option is correct.
-- The Finnish sentence says the same ("mikä tahansa riittävän suuri energia").
-- meta.json: the diff gives only a teacher-approved text change; the current file was read, and its values (13.6 eV; fusion releases energy up to iron and nickel) are right.
+- Delta review. Read: the diff (one sentence, the opening question), the previous report, the hook, the reflection prompt, and by search the passages on Hubble's law in lesson.md. The rest of the lesson was not read again.
+- The new question is sound: "how does the shift depend on the distance of the galaxy" has one answer in the lesson: the farther, the larger, with v = H₀d and v = cz for a small z.
+- The theory answers both halves in words and as a formula, and the worked example uses the same relation.
+- The question no longer gives the direction of the dependence before the theory, and the hook does not state it either.
+- It says the same as the Finnish question.
+- The reflection prompt returns to the hook's own question, which did not change; no contradiction.
+- No screenshot opened: no figure is in the diff.
+- Hash the same at the start and the end.

@@ -1,18 +1,13 @@
-VERDICT: PASS
-CONTENT-HASH: 81ef92654f92caf4
+VERDICT: FAIL
+CONTENT-HASH: d0fcad8c977bd680
 
 ## Blocking
+- lesson.md:3 and inquiry.json:20 — the new lead and opening question ("valon väri voi ratkaista, irtoaako metallista elektroneja") repeat almost word for word the correct option of the brighter red light prediction (ennuste-1: "valon väri ratkaisee, irtoaako elektroneja"), so the student reads the answer before committing. — Lead: "**Miksi** valolla voi joskus irrottaa elektroneja metallista ja joskus ei?" Question: "Mikä ratkaisee, irtoaako metallista elektroneja, kun sitä valaistaan? Mitä tämä kertoo valon energiasta?" Use the new lead wording also in the reflect prompt.
 
 ## Polish
-- content/fi-easy/FY8/fy8-1/inquiry.json:285 — ”Kuvaajan lukeminen” otsikoi taulukon lukemista — ”**Taulukon lukeminen:**”.
-- content/fi-easy/FY8/fy8-1/inquiry.json:285 — ”noin $525\,\text{nm}$ kohdalla” — ”noin $525\,\text{nm}$:n kohdalla”.
-- content/fi-easy/FY8/fy8-1/lesson.md (pysäytysjännite) — esimerkissä on $0{,}78\,\text{eV}$, vaikka esimerkki ja kokeet antavat 0,70 eV — käytä arvoa 0,70.
-- content/fi-easy/FY8/fy8-1/inquiry.json:165 — punaisen valon ennuste paljastuu vain valinnaisella kokeella 3 — siirrä koe-1 ydinpolulle.
+- inquiry.json:19 — after UV-C the leaves have already dropped, so "Painuvatko lehdet nyt nopeammin?" needs a recharged plate. — "Sitten levy varataan uudelleen. Sen eteen tuodaan kirkas punainen lamppu."
 
 ## Checked
-- Read the lesson text of this version in full; inquiry.json and exit ticket are unchanged since the last PASS and were checked by diff only.
-- Plain Finnish keeps every condition and reasoning step, including the new stopping-voltage section.
-- Values agree: 0,70 eV, 525 nm, 286 nm.
-- New photocell figure follows its introduction and is legible at 390 px; curves differ by thickness and label.
-- Worked example staged, one step per stage.
-- Exercises not judged here.
+- Delta review: previous report, the diff, the new hook and lead, and the two predictions (red-light correct option checked in fi-easy).
+- The intensity-doubling prediction (first shown) is not given away by the opening.
+- Rest of the lesson rests on the earlier PASS; not re-read. No captures opened.

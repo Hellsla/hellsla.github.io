@@ -1,15 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: 621b1127b01f220f
+VERDICT: PASS
+CONTENT-HASH: 8560741f6ae1f719
 
 ## Blocking
-- inquiry.json:17 (hook) and lesson.md:3 (lead) — the answer to Ennuste 1 is disclosed before the student acts: the hook gives 740, then 370 after six hours, then 185 after six more, and the lead says the activity "puolittuu aina". So the second half-life halves what is left, and both distractors are ruled out. (Older than the latest change; already on main.) — Hook: stop at the first interval ("Aamulla ... $740\,\text{MBq}$ ja kuuden tunnin kuluttua noin $370\,\text{MBq}$. Sama toistuu joka päivä ..."). Lead: "**Miksi** ... aktiivisuus on noin kuuden tunnin kuluttua puolittunut, vaikka ..."
 
 ## Polish
-- inquiry.json (sovitus) — this non-optional task needs Graphical Analysis Pro; only hint 3 lets a student without it finish. — Add to the text: "Jos ohjelmaa ei ole, avaa vihje 3."
-- inquiry.json — two predictions, three experiments, a fit and three further application tasks make a full hour. — Mark "virhe" `optional`.
+- inquiry.json:5 — "Tällä tunnilla opit" (first screen) says the number "puoliintuu aina samassa ajassa", which hints at Ennuste 1. — "selittämään, miten satunnaisesti hajoavista ytimistä muodostuu säännöllinen hajoamislaki."
+- lesson.md:3 — "näin säännöllisesti" points at nothing yet shown. — "niin säännöllisesti".
+- inquiry.json (sovitus) — a non-optional task needs Graphical Analysis Pro; only hint 3 lets a student without it finish. — Add: "Jos ohjelmaa ei ole, avaa vihje 3."
+- inquiry.json — two predictions, three experiments, a fit and further application tasks make a full hour. — Mark "virhe" optional.
 
 ## Checked
-- Read the whole packet: lesson, inquiry, exercises, solutions, exit ticket, sim-spec.
-- Captures: contact sheets 1 and 3, sim 390, Tutki 1280, Esimerkit 390 (part 2), theory 1280 (parts 1, 3), Tarkista 1280 (part 2), level 1 open (part 7).
-- Diff of this round for fy8-9: curve readings added to the activity graph's description; they give the data, not the half-life.
-- Not opened in Playwright; mechanics rest on the passed tests.
+- Read the whole packet: lesson, inquiry, exit ticket, sim-spec.
+- The earlier Blocking is resolved: "740, after six hours about 370 MBq" shows one interval only, so it does not answer Ennuste 1 (a second half-life); "none left" stays arguable.
+- Lead, hook question and reflect prompt no longer say "halves"; theory answers the opening question.
+- Predictions can be refuted by the three experiments; variables locked; feedback names each misconception.
+- Example staged, numbers agree; exit ticket tests the core.
+- Captures: contact sheets 1–4, figures 2, 4 and 12, first screen, experiment 1. They predate the text change (old lead and hook); new first screen checked in the built preview.
+- Exercises not judged here.

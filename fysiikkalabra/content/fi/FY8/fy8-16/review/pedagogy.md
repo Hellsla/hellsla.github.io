@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dde71977b898ff29
+CONTENT-HASH: 12c50a54374f1c9e
 
 ## Blocking
 
 ## Polish
-- lesson.md:3 — older than this change, outside this delta, for the teacher: the lead "ja sitä enemmän, mitä kauempana galaksi on" shows on the first screen and leaves only one plausible option in Ennuste 1. In a full review I would class it as Blocking (answer disclosed before the student acts). — Lead: "Miksi kaukaisten galaksien spektriviivat ovat siirtyneet punaiseen päin?"
+- inquiry.json:95 — older than this change: the prompt of Ennuste 2 says "sitä nopeammin, mitä kauempana ne ovat", which answers Ennuste 1 if the closed "Lisää ennusteita" box is opened first. — "Lähes kaikki galaksit loittonevat meistä. Mikä selitys sopii havaintoon?"
 
 ## Checked
-- Delta only: the one changed feedback sentence in the retrieval item; correct Finnish, repairs the misconception (a continuum of sufficient energies cannot give narrow lines).
-- For the known disclosure: lesson lead, hook, Ennuste 1, and captures top-390, Pohdinta, Ennusta (part 1).
+- Delta review: previous report, diff, hook, lead and both predictions with their options.
+- The new lead asks how the shift depends on distance and no longer gives the direction; all four graphs of Ennuste 1 stay plausible. The earlier polish on the lead is resolved.
+- Ennusta capture (part 1) opened; it predates this change, which does not touch that stage.
+- Ennuste 2 box checked closed by default in the built preview.
 - Rest of the lesson rests on the earlier PASS; not re-read.

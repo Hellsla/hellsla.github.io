@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: dde71977b898ff29
+CONTENT-HASH: 12c50a54374f1c9e
 
 ## Blocking
 
 ## Polish
-- inquiry.json, "kertaus" (correct option) and `prior` — they say the atom absorbs "vain" photons that match two levels, while the changed feedback speaks of ionising photons too — optionally add "ellei fotoni ionisoi atomia", as the exam now does. Unchanged text.
+- inquiry.json, "kertaus" and `prior` — the previous report's optional item ("vain" and ionising photons) concerns text this diff does not change.
 
 ## Checked
-- Delta review: the whole delta packet read, and the changed feedback judged in context (inquiry.json lines 1–60). The rest of the lesson was not read again.
-- The new sentence is right: a photon that ionises may have any energy that is large enough (from hydrogen's ground state at least 13.6 eV). That gives continuous absorption, not narrow lines, so the feedback's reason for the option being wrong holds.
-- Exactly one correct option remains in the item.
-- No screenshot opened: the change is one feedback sentence.
+- Delta review. Read: the diff (one sentence, the opening question), the previous report, the hook, the reflection prompt, and by search the passages on Hubble's law in lesson.md. The rest of the lesson was not read again.
+- The new question is sound: the lines of distant galaxies are shifted towards red, and "miten siirtymä riippuu galaksin etäisyydestä" has one answer in the lesson: the farther, the larger, with v = H₀d and v = cz for a small z.
+- The theory answers both halves in words and as a formula, and the worked example uses the same relation.
+- The question no longer gives the direction of the dependence before the theory, and the hook does not state it either.
+- "Kaukaisten galaksien" keeps the condition that nearby galaxies can be exceptions; the hook says "lähes jokaisen".
+- The reflection prompt returns to the hook's own question, which did not change; no contradiction.
+- No screenshot opened: no figure is in the diff.
 - Hash the same at the start and the end.
