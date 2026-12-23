@@ -1,6 +1,6 @@
 # FY3:n kaavojen nimet (opettaja 2026-11-12: nimi vain kaavalle, joka on MAFY-taulukoissa samoin tunnuksin; ladontaero sallitaan).
 # = on yllä nimetyn kaavan toinen muoto, + on lisätieto. Rivit tunnin tekstin järjestyksessä.
-tunti	rivi	kaava	kaava_en	nimi	name_en	lähde	MAFY-sivu	huomio
+tunti	rivi	kaava	kaava_en	nimi	name_en	lähde	MAFY-sivu	huomio	sivun_huomautus	page_note
 fy3-1	213	G = m g	G = m g	kappaleeseen vaikuttava painovoima Maan pinnalla	gravitational force on a body at the Earth's surface	MAFY	Mekaniikan kaavoja	MAFY vektorina G = mg; opettaja 2026-11-12: vektorimerkintä voidaan jättää pois
 fy3-1	285	G_\text{Maa} = m g_\text{Maa}	G_\text{Earth} = m g_\text{Earth}					
 fy3-1	285	G_\text{Mars} = m g_\text{Mars}	G_\text{Mars} = m g_\text{Mars}					
@@ -130,7 +130,7 @@ fy3-10	464	m = nM	m = nM
 fy3-10	464	= 0{,}2073\,\text{mol} \cdot 4{,}0\,\text{g/mol}	= 0.2073\,\text{mol} \cdot 4.0\,\text{g/mol}					
 fy3-10	464	\approx 0{,}83\,\text{g}	\approx 0.83\,\text{g}					
 fy3-11	118	W = p\,\Delta V	W = p\,\Delta V	kaasun tekemä laajenemistyö / kaasuun tehty puristustyö	work done by a gas in expansion / on a gas in compression	MAFY	Termodynamiikan kaavoja	kirjoitettu MAFY:n muotoon 2026-11-12
-fy3-11	122	\Delta U = Q + W	\Delta U = Q + W	lämpöopin 1. pääsääntö	first law of thermodynamics	MAFY	Termodynamiikan kaavoja	kirjoitettu MAFY:n muotoon 2026-11-12
+fy3-11	122	\Delta U = Q + W	\Delta U = Q + W	lämpöopin 1. pääsääntö	first law of thermodynamics	MAFY	Termodynamiikan kaavoja	kirjoitettu MAFY:n muotoon 2026-11-12	Pääsäännössä $\Delta U = Q + W$ työ $W$ on kaasuun tehty työ, joten laajenevalle kaasulle $\Delta U = Q - p\,\Delta V$.	In the first law $\Delta U = Q + W$ the work $W$ is the work done on the gas, so for an expanding gas $\Delta U = Q - p\,\Delta V$.
 fy3-11	128	W = Q_1 - Q_2	W = Q_1 - Q_2					
 fy3-11	131	\eta = \frac{W}{Q_1} = \frac{Q_1 - Q_2}{Q_1}	\eta = \frac{W}{Q_1} = \frac{Q_1 - Q_2}{Q_1}	lämpövoimakoneen hyötysuhde	efficiency of a heat engine	MAFY	Termodynamiikan kaavoja	kirjoitettu MAFY:n muotoon 2026-11-12
 fy3-11	169	\varepsilon = \frac{Q_1}{W} = \frac{Q_1}{Q_1 - Q_2}	\varepsilon = \frac{Q_1}{W} = \frac{Q_1}{Q_1 - Q_2}	lämpöpumpun suorituskyky	coefficient of performance of a heat pump	MAFY	Termodynamiikan kaavoja	kirjoitettu MAFY:n muotoon 2026-11-12

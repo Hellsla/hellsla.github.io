@@ -444,7 +444,7 @@
   {
    "id": "fy4-noste",
    "moduuli": "FY4",
-   "luku": "fy4-6",
+   "luku": "fy4-17",
    "aihe": "fy4-kitka-ja-vastusvoimat",
    "kasite": "Buoyancy",
    "maaritelma": "The upward force a liquid or gas exerts on an object."
@@ -760,6 +760,16 @@
    "aihe": "fy4-tyo-ja-mekaaninen-energia",
    "kasite": "Flow rate",
    "maaritelma": "Tells how many cubic metres of water pass through the turbines per second; unit $\\text{m}^3\\text{/s}$.",
+   "kaava": "Q = \\dfrac{V}{t}",
+   "kaava_puhe": "Q equals V divided by t"
+  },
+  {
+   "id": "fy4-vesivoimalan-teho",
+   "moduuli": "FY4",
+   "luku": "fy4-15",
+   "aihe": "fy4-tyo-ja-mekaaninen-energia",
+   "kasite": "Power of a hydroelectric plant",
+   "maaritelma": "The electrical power of the plant depends on the efficiency $\\eta$, the density of water $\\rho$, the flow rate $Q$ and the head $h$.",
    "kaava": "P = \\eta \\rho Q g h",
    "kaava_puhe": "P equals eta times rho times Q times g times h"
   },
