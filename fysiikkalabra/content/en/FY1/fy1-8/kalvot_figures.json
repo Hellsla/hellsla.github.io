@@ -21,7 +21,7 @@
  "montako toistoa": "how many repeats",
  "mitä vakioidaan": "what is kept constant",
  "Mittauspöytäkirjan taulukko: matka ja kolme mitattua aikaa.": "A table of the lab record: distance and three measured times.",
- "Suhteellinen epävarmuus ajan funktiona, kun ajan epävarmuus on 0,2 s: 1 s antaa 20 %, 4 s antaa 5,0 % ja 10 s antaa 2,0 %.": "Relative uncertainty as a function of time when the time uncertainty is 0.2 s: 1 s gives 20 %, 4 s gives 5.0 % and 10 s gives 2.0 %.",
+ "Suhteellinen epävarmuus ajan funktiona, kun ajan epävarmuus on 0,2 s: 1 s antaa 20 % ja 4 s antaa 5,0 %.": "Relative uncertainty as a function of time when the time uncertainty is 0.2 s: 1 s gives 20 % and 4 s gives 5.0 %.",
  "Suhteellinen epävarmuus ajan funktiona, kun ajan epävarmuus on 0,2 s: 2,0 % tai pienempi, kun aika on vähintään 10 s.": "Relative uncertainty as a function of time when the time uncertainty is 0.2 s: 2.0 % or less when the time is at least 10 s.",
  "Leluauto ajaa lähtöviivalta maaliviivalle nopeudella 0,42 m/s; ajan epävarmuus on 0,2 s ja lyhintä matkaa kysytään.": "A toy car drives from the start line to the finish line at 0.42 m/s; the time uncertainty is 0.2 s and the shortest distance is asked.",
  "Raportin viisi osaa järjestyksessä.": "The five parts of a report in order.",
