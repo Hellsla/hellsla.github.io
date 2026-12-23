@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6f43fd0896f4891b
+CONTENT-HASH: 06e3a1dc5d32d86c
 
 ## Blocking
 - none
@@ -9,8 +9,10 @@ CONTENT-HASH: 6f43fd0896f4891b
 - [Minor] exp-exp-2/3-390 (narrow card, pre-existing) — the graph's v (m/s) title crosses the edge of the graph panel next to the drop tube; legible — move it a few px right.
 
 ## Checked
-- contact-1, lab-1280, exp-exp-1/2/3-390-1.
-- Delta: simulation code and one corrected criterion text ('eivät mittauksia', read in the diff).
+- Delta over the previous visual review and its full audit, limited to fix18.diff: the exit-ticket question (air resistance condition).
+- Own 360 px capture of the exit ticket with the answer open, from the rebuilt preview.
+- Reads naturally, wraps cleanly, no KaTeX errors, no overflow.
+- Not reopened: everything unchanged, including figures and simulation.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

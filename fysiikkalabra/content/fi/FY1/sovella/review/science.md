@@ -1,21 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c38c383eb8e2bf9b
+CONTENT-HASH: 0c749ba8e58e15ab
 
 ## Blocking
+None.
 
 ## Polish
-- content/fi/FY1/sovella/solutions.md fy1-s2 a) item 4 (carried over, not part of this delta): "Ero 0,33 s voi olla kokonaan mittausvirhettä". With a hand-timing uncertainty of about 0.1–0.2 s, much of the difference more likely comes from the push and the lowered ramp (item 1). Suggest "ilman epävarmuusarviota ei tiedetä, onko ero mittausepävarmuutta suurempi".
+- fy1-s1 d, criterion 1: the interval is 0,4–2,0 s only, though part b also accepts points from 0,6 s.
 
 ## Checked
-- Delta since the version I passed (4ff3f721fe80c18c), from git diff of the content folder and lessons/FY1/sovella: one sentence in tasks.json (intro), one in solutions.md (fy1-s1 c), and one added fit in answers.py. figures.py is unchanged.
-- fy1-s1 c), new sentence with two fits. My own least-squares fit gives:
-  - points t ≥ 0.4 s: 0.7998 m/s, which rounds to 0.800 m/s; standard error 0.0010 m/s;
-  - points t ≥ 0.6 s: 0.7993 m/s, which rounds to 0.799 m/s; standard error 0.0012 m/s.
-  - Both agree with the text and with answers.py. The fits differ by 0.0006 m/s and the standard errors are about 0.001 m/s, so "the third significant figure can be justified, the fourth cannot" holds.
-- The two fits now match the b) criterion and the accepted-answers line, which both allow t ≥ 0.4 s or t ≥ 0.6 s.
-- Intro, new sentence on reasonableness: it agrees with the reasonableness lines of s1 b) and s2 b). No rubric point depends on it.
-- Other numbers recomputed, all agree:
-  - s1: 0.80 m/s from the line; constant term −0.16 m; 7.8 m at 10 s with either fit; largest deviation from the line 1.9 mm;
-  - s2: means 2.37 s and 2.40 s; half-ranges 0.08 s and 0.07 s; standard errors 0.031 s and 0.025 s; difference 0.03 s; original difference 0.328 s.
-- Rubric points add up in every part (12, 15 and 14). Scope stays within FY1; the data is labelled as made up.
-- The hash was c38c383eb8e2bf9b at the start and at the end.
+- This is a delta review, not a new full review. It rests on the full audit in audit-science.md (version c38c383eb8e2bf9b, PASS) and judges only the lines changed since then, read with their tasks, rubrics and solutions. No page was built and no captures were viewed.
+- fy1-s2, accepted answers, bullet 1: now "the difference is not clearly larger than the uncertainty". Recomputed: means 2.37 s and 2.40 s, difference 0.03 s; standard errors 0.031 s and 0.025 s, for the difference 0.040 s. The sentence holds against each of these and agrees with part b.
+- Everything else, and the polish items above, stands as in the full audit.

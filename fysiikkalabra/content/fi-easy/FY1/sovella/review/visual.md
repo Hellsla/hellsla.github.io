@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ba50dc23ba762251
+CONTENT-HASH: 78cbc085624c921e
 
 ## Blocking
 
@@ -8,10 +8,14 @@ CONTENT-HASH: ba50dc23ba762251
 - [Minor] fy1-s1-graph — carried: "ramppi" sits on the dashed guide and the $v$ fraction crosses a grid line; move them clear or give them a paper background.
 - [Minor] fy1-s2 report quotation at 390 px — carried: the headed paragraphs run together; add a little space between them.
 
+## Known open items (rated Major in the audit; deferred by the coordinator)
+- Self-assessment criteria mix first and third person (s1 c "Arvioi…" reads like a command): queued; may wait because each criterion's scoring content stays clear.
+
 ## Checked
-- Changes since cbfaa47f63e3946a: the intro's added sentence and the second fitted value in fy1-s1 c).
-- No stored captures for this language. I rendered preview/fi-easy/FY1-sovella.html at 390 px with my own browser script (scratchpad, not screenshot.py) and opened the first screen, the edited paragraph and the graph.
-- No clipping or horizontal overflow (scroll width 390), no KaTeX errors. The report quotation was not reopened.
+- Delta over the full audit (review/audit-visual.md), limited to fix18.diff.
+- Own 360 px element captures from the rebuilt preview: the 'also accepted' bullet (and the matching criterion).
+- Wraps cleanly, no KaTeX errors, page scroll width 360.
+- Not reopened: everything unchanged, including the figure and 1280 px.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

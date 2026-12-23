@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c08bc3c483d962f9
+CONTENT-HASH: 857fa1d6bef1ebd2
 
 ## Blocking
 None.
 
 ## Polish
-- fy1-k4 b:n rajaus opiskelijoihin $1$–$5$ vihjaa vielä, että tulos 6 jätetään pois, mutta ei enää kerro virheen lajia, syytä eikä varmistamisen ehtoa (a-kohdan pisteet).
-- Johdanto pyytää järkevyysarviota laskutehtävissä, mutta vain osassa niistä on järkevyyskriteeri.
-- k1 a (ennallaan): "kerroin" voisi saada esimerkin; sanamuoto on opettajan hyväksymä (B 588).
+- OPEN TEACHER DECISION, not resolved and not cleared by this PASS: fy1-k7 b, visible under a, shows stacks of several sheet counts, a graph and a fitted line, which gives away much of a's plan. The full audit rated this Blocking.
+- fy1-k4 b: the rubric assumes five results and gives no follow-through for a student who in a keeps $16.8\,\text{s}$ until the cause is confirmed.
+- Other audit points stand: k3 b reveals the intersection's meaning; k4 d wording; k1 b glosses ease elimination; k5 b copper sentence unclear; k6 b and k7 c read measured points as line points; a few glosses missing.
 
 ## Checked
-- Delta edellisestä PASS-raportista: johdanto, k3 a ja c, k4 b ja d, k5 b, c ja d, k7 a sekä ratkaisut k3 c, k5 c ja k6 b.
-- Uusilla pyynnöillä on vastaavat kriteerit (k3 a leikkauspiste, k4 d virheen havaitseminen, k5 d kolme tapaa, k7 a poikkeava tulos).
-- k3 c:n purettu selitys "erotusnopeus on nopeus, jolla Aaron ja Elinan välinen ero pienenee" on S2-lukijalle selvempi kuin aiempi kielikuva.
-- k5 b ja c sekä k6 b:n 9,71 ovat yhtäpitäviä suomenkielisen version ja answers.py:n kanssa.
-- Deterministinen tarkistus OK; tiiviste alussa ja lopussa c08bc3c483d962f9.
-- Lisädelta (82341cc00b): k4 b:n alkulause ja ratkaisun Annettu-rivi ovat yhtäpitävät ja selkeät; rubriikki ja luvut ennallaan.
+- Delta over the full audit (review/audit-pedagogy.md, FAIL), not a new full review; only the changed lines and their context were judged.
+- k4 b's new opening: hints only that some result may be unreliable; it no longer says which, nor the error type, cause or condition asked in a. The audit's k4 finding is resolved.
+- k7 a: rubric and solution now accept repeating one stack and agree with the prompt; $d_1$ matches the solutions.
+- k1 g: the revised gloss (true value) defines the interval correctly without naming the answer. k1 solution: unit list clear.
+- practice.py hash 857fa1d6bef1ebd2.

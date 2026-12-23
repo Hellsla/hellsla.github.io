@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1561785c518d65ee
+CONTENT-HASH: 1ee3a2b5937c7010
 
 ## Blocking
 - none
@@ -9,8 +9,10 @@ CONTENT-HASH: 1561785c518d65ee
 - [Minor] exp-exp-2/3-390 (narrow card, pre-existing) — the graph's v (m/s) title crosses the edge of the graph panel next to the drop tube; legible — move it a few px right.
 
 ## Checked
-- contact-1, sim-390, sim-t25-390, sim-1280, sim-t50-1280, exp-exp-1/2/3-390-1, lab-1280.
-- open-ennusta-1280, open-tarkista-1280-1…4, fig-row-1280. Delta: locked clock, knob steps and the one changed criterion text (diff).
+- Delta over the previous visual review and its full audit, limited to fix18.diff: the exit-ticket question (air resistance condition).
+- Own 360 px capture of the exit ticket with the answer open, from the rebuilt preview.
+- Reads naturally, wraps cleanly, no KaTeX errors, no overflow.
+- Not reopened: everything unchanged, including figures and simulation.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c38c383eb8e2bf9b
+CONTENT-HASH: 0c749ba8e58e15ab
 
 ## Blocking
 
@@ -11,9 +11,10 @@ CONTENT-HASH: c38c383eb8e2bf9b
 - [Minor] fy1-s2 report quotation at 390 px — the headed paragraphs run together; add a little space between them.
 
 ## Checked
-- Changes since 4ff3f721fe80c18c: the intro's added sentence and the second fitted value in fy1-s1 c).
-- Captures (current): contact-1 to contact-4, top-390, fig-1-390, page-390-5.
-- The intro wraps cleanly; the edited paragraph has no clipping; the graph has axis units and data points distinct from the line.
+- Delta over the full audit (review/audit-visual.md), limited to fix18.diff.
+- Own 360 px element captures from the rebuilt preview: the 'also accepted' bullet (and the matching criterion).
+- Wraps cleanly, no KaTeX errors, page scroll width 360.
+- Not reopened: everything unchanged, including the figure and 1280 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

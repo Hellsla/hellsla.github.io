@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c38c383eb8e2bf9b
+CONTENT-HASH: 0c749ba8e58e15ab
 
 ## Blocking
 None.
 
 ## Polish
-- fy1-s2 a: mallivastauksen kohdat 2 ja 4 menevät päällekkäin (yksi mittaus, epävarmuus arvioimatta).
-- fy1-s2 a on 8 pisteen avoin luettelo; rubriikissa voisi sanoa, että korjaus saa pisteen vain, jos puute on pätevä.
+- Audit points stand: s2 a's new table and b hint at some flaws; the s2 a rubric is generic; s1 and s2 share the ramp context; the negative intercept is not visible in the s1 figure.
 
 ## Checked
-- Delta edellisestä PASS-raportista: johdannon lause järkevyysarviosta ja fy1-s1 c:n ratkaisun sovitusluvut.
-- Lause on selvä ja sopii s1:n ja s2:n laskukohtiin; se ei paljasta mallia eikä kaavaa.
-- s1 c nimeää nyt, mihin pisteisiin sovitus tehtiin: $t \geq 0{,}4$ s antaa 0,800 ja $t \geq 0{,}6$ s 0,799 m/s (answers.py). Tämä on johdonmukaista a-kohdan kanssa (lattiapisteet hetkestä 0,4 s) ja tukee päätelmää merkitsevistä numeroista.
-- Tehtävät, rubriikit, kattavuus ja työmäärä ennallaan.
-- practice.py check OK; tiiviste alussa ja lopussa c38c383eb8e2bf9b.
+- Delta over the full audit (review/audit-pedagogy.md, PASS), not a new full review.
+- fy1-s2 solution, also-accepted line: "not clearly larger than the uncertainty" now matches the principle and the c rubric; the 'smaller than the uncertainty' statements elsewhere remain true for these data.
+- Tasks, rubrics and workload unchanged; practice.py hash 0c749ba8e58e15ab.
