@@ -466,7 +466,7 @@ The gradient is read from the line using two points far from each other; one of 
 **Formula:** $$\begin{aligned} a &= \dfrac{\Delta \sin\theta}{\Delta (k\lambda)} = \dfrac{1}{d} \\ d &= \dfrac{1}{a} \\ N &= \dfrac{1\,\text{mm}}{d} \end{aligned}$$
 **Conversions:** $1\,\text{mm} = 10^{6}\,\text{nm}$
 **Substitution:** $d = \dfrac{1}{6.00 \cdot 10^{-4}\,\tfrac{1}{\text{nm}}} = 1667\,\text{nm}$ and $N = \dfrac{10^{6}\,\text{nm}}{1667\,\text{nm}} = 600$
-**Answer:** The grating spacing is $d \approx 1.67\,\mu\text{m}$, so the grating has about $600$ lines per millimetre, three significant figures like the point read from the graph.
+**Answer:** The grating constant is $d \approx 1.67\,\mu\text{m}$, so the grating has about $600$ lines per millimetre, three significant figures like the point read from the graph.
 **Reasonableness:** Gratings for teaching use typically have $100$–$600$ lines per millimetre, so the result is a common one. The grating spacing is about three times the wavelength of visible light, so the first-order maxima are at angles of about $15$–$25^\circ$, as measured.
 
 ### c)

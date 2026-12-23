@@ -273,7 +273,7 @@ diff --git a/fysiikkalabra/content/fi/FY7/sovella/solutions.md b/fysiikkalabra/c
 +**Vastaus:** Hilavakio on $d \approx 1{,}67\,\mu\text{m}$, joten hilassa on noin $600$ viivaa millimetrillä, kolme merkitsevää numeroa kuten kuvaajalta luetussa pisteessä.
 ```
 
-## B 970: kaksi sanamuotoa
+## B 970: kaksi sanamuotoa (peruttu junasta 7, siirretty Polish-erään)
 
 - sovella s4 e (fi, fi-easy): NYT "levyn spektrin huipun" -> UUSI "aihion spektrin huipun"
 - sovella s5 b (en): NYT "The grating constant is" -> UUSI "The grating spacing is"

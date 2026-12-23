@@ -1,7 +1,10 @@
 # FY7: katselmoijien Polish-huomiot (ei tehty)
 
 Koordinaattori 2026-12-23: erillinen pieni erä junan 7 jälkeen. Koottu koneellisesti tämän kierroksen raporttien Polish-osista (NYT/UUSI raporttien omin sanoin); päällekkäisyyksiä ei ole poistettu.
-Jo tehty (B 970), ohita: sovella s4 e "aihion spektrin", s5 b "grating spacing".
+B 970 (hyväksytty, EI tehty: peruttu junasta 7, koordinaattori 2026-12-23; Sovella katselmoidaan kerralla tässä erässä):
+
+- sovella s4 e, tasks.json (fi, fi-easy): NYT "levyn spektrin huipun" -> UUSI "aihion spektrin huipun"
+- sovella s5 b, solutions.md (en): NYT "The grating constant is" -> UUSI "The grating spacing is"
 
 ## en/FY7/fy7-12/exercises/review/visual.md
 
