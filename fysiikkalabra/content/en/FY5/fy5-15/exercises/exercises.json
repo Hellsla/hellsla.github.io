@@ -409,7 +409,7 @@
     {
       "id": "fy5-15-L3-01",
       "level": 3,
-      "text": "There are $12\\,000$ spectators in an ice hall.\n\nWhen one spectator shouts, the voice produces an average level of $42\\,\\text{dB}$ at the centre of the rink. At the same time the public address system of the hall is playing, and alone it produces a level of $80\\,\\text{dB}$ at the centre of the rink.\n\nThe public address system is playing. By how many decibels does the sound intensity level at the centre of the rink rise when all the spectators start shouting at once? Assume that every shout produces the same intensity at the centre of the rink and that all the sound sources are independent of each other. Give the answer in decibels.",
+      "text": "There are $12\\,000$ spectators in an ice hall.\n\nWhen one spectator shouts, the voice produces an average level of $42.0\\,\\text{dB}$ at the centre of the rink. At the same time the public address system of the hall is playing, and alone it produces a level of $80.0\\,\\text{dB}$ at the centre of the rink.\n\nThe public address system is playing. By how many decibels does the sound intensity level at the centre of the rink rise when all the spectators start shouting at once? Assume that every shout produces the same intensity at the centre of the rink and that all the sound sources are independent of each other. Give the answer to one decimal place.",
       "answer": 4.63,
       "unit": "dB",
       "tolerance": 0.02

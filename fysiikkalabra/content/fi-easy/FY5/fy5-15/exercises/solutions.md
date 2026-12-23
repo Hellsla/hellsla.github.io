@@ -108,7 +108,7 @@ $\dfrac{I_2}{I_1} = 10^{4}$
 Kadun intensiteetti on siis noin $10\,000$-kertainen. Suhde $2$ syntyy, kun desibelilukemia verrataan kuin tavallisia lukuja. Suhde $40$ syntyy, kun erotus luetaan suoraan suhteeksi. Suhde $10^{40}$ syntyy, kun erotus jätetään jakamatta $10\,\text{dB}$:llä.
 
 ## fy5-15-L3-01
-**Annettu:** katsojia $N = 12\,000$, yhden huudon taso kentän keskellä $L_1 = 42\,\text{dB}$ ja kuulutusjärjestelmän taso yksinään $L_K = 80\,\text{dB}$. Huudot ovat yhtä voimakkaita, ja kaikki lähteet ovat toisistaan riippumattomia.
+**Annettu:** katsojia $N = 12\,000$, yhden huudon taso kentän keskellä $L_1 = 42{,}0\,\text{dB}$ ja kuulutusjärjestelmän taso yksinään $L_K = 80{,}0\,\text{dB}$. Huudot ovat yhtä voimakkaita, ja kaikki lähteet ovat toisistaan riippumattomia.
 **Kysytty:** intensiteettitason nousu $\Delta L$ desibeleinä tasosta $L_K$ kaikkien äänien yhteistasoon $L$
 **Periaate:** Riippumattomien lähteiden intensiteetit lasketaan yhteen. Desibelejä ei lasketa yhteen. Ensin lasketaan huutojen yhteistaso. Jokainen huuto tuottaa saman intensiteetin $I_1$, joten huutojen intensiteetti on $N I_1$. Sitten huutojen ja kuulutuksen intensiteetit lasketaan yhteen.
 **Kaava:** $$\begin{aligned} L_H &= 10\,\text{dB} \cdot \lg \dfrac{N I_1}{I_0} \\ &= L_1 + 10\,\text{dB} \cdot \lg N \\ I_H &= I_0 \cdot 10^{\,L_H/(10\,\text{dB})} \\ I_K &= I_0 \cdot 10^{\,L_K/(10\,\text{dB})} \\ L &= 10\,\text{dB} \cdot \lg \dfrac{I_H + I_K}{I_0} \\ \Delta L &= L - L_K \end{aligned}$$

@@ -409,7 +409,7 @@
     {
       "id": "fy5-15-L3-01",
       "level": 3,
-      "text": "Jäähallissa on $12\\,000$ katsojaa.\n\nKun yksi katsoja huutaa, hänen äänensä tuottaa kentän keskelle keskimäärin tason $42\\,\\text{dB}$. Samaan aikaan hallin kuulutusjärjestelmä soi, ja se tuottaa kentän keskelle yksinään tason $80\\,\\text{dB}$.\n\nKuulutus soi. Kuinka monta desibeliä intensiteettitaso kentän keskellä nousee, kun kaikki katsojat alkavat huutaa yhtä aikaa? Oletetaan, että jokainen huuto tuottaa kentän keskelle saman intensiteetin ja että kaikki äänilähteet ovat toisistaan riippumattomia. Anna vastaus desibeleinä.",
+      "text": "Jäähallissa on $12\\,000$ katsojaa.\n\nKun yksi katsoja huutaa, hänen äänensä tuottaa kentän keskelle keskimäärin tason $42{,}0\\,\\text{dB}$. Samaan aikaan hallin kuulutusjärjestelmä soi, ja se tuottaa kentän keskelle yksinään tason $80{,}0\\,\\text{dB}$.\n\nKuulutus soi. Kuinka monta desibeliä intensiteettitaso kentän keskellä nousee, kun kaikki katsojat alkavat huutaa yhtä aikaa? Oletetaan, että jokainen huuto tuottaa kentän keskelle saman intensiteetin ja että kaikki äänilähteet ovat toisistaan riippumattomia. Anna vastaus yhden desimaalin tarkkuudella.",
       "answer": 4.63,
       "unit": "dB",
       "tolerance": 0.02

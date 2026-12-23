@@ -108,7 +108,7 @@ $\dfrac{I_2}{I_1} = 10^{4}$
 So the intensity on the street is about $10\,000$ times as great. The ratio $2$ results when the decibel readings are compared like ordinary numbers, the ratio $40$ when the difference is read directly as the ratio, and the ratio $10^{40}$ when the difference is not divided by $10\,\text{dB}$.
 
 ## fy5-15-L3-01
-**Given:** spectators $N = 12\,000$, level of one shout at the centre of the rink $L_1 = 42\,\text{dB}$, level of the public address system alone $L_K = 80\,\text{dB}$; the shouts are equally strong and all sources are independent
+**Given:** spectators $N = 12\,000$, level of one shout at the centre of the rink $L_1 = 42.0\,\text{dB}$, level of the public address system alone $L_K = 80.0\,\text{dB}$; the shouts are equally strong and all sources are independent
 **Find:** the rise $\Delta L$ of the sound intensity level in decibels, from the level $L_K$ to the combined level $L$ of all the sounds
 **Principle:** The intensities of independent sources add up, the decibels do not. First the combined level of the shouts is calculated: when each shout produces the same intensity $I_1$, the intensity of the shouts is $N I_1$. Then the intensities of the shouts and of the public address system are added.
 **Formula:** $$\begin{aligned} L_H &= 10\,\text{dB} \cdot \lg \dfrac{N I_1}{I_0} \\ &= L_1 + 10\,\text{dB} \cdot \lg N \\ I_H &= I_0 \cdot 10^{\,L_H/(10\,\text{dB})} \\ I_K &= I_0 \cdot 10^{\,L_K/(10\,\text{dB})} \\ L &= 10\,\text{dB} \cdot \lg \dfrac{I_H + I_K}{I_0} \\ \Delta L &= L - L_K \end{aligned}$$
