@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 71699ca0a6dca766
+CONTENT-HASH: 7bba268e3481139f
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta only: the order-of-magnitude definition sentences in L1-10.
-- The new rule matches the model solution (15 kV, factor 1,5 is under 3, so 10^4 V) and the keyed option.
-- The wording is clear easy Finnish and does not disclose the answer.
+- Delta only (packet diff).
+- hints checked against L2-04 and L3-01: they state what stays constant without the answer; solution c) is clearer.

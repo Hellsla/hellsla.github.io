@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ed993aad931e353c
+CONTENT-HASH: d39d0410f0d0403c
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi-easy/FY6/fy6-11/lesson.md — "Sähkökenttä on se alue varauksen ympärillä, ..." — "Sähkökenttä on tilan ominaisuus varauksen ympärillä: siellä toiseen varaukseen kohdistuu sähköinen voima."
+None.
 
 ## Checked
-- Learning path, activities, staged example and figures (captures) against the packet.
-- Feedback does not disclose answers before the student acts; Finnish (selkosuomi) readable.
+- batch delta review: the reworded force comparison question is clear and discloses nothing.

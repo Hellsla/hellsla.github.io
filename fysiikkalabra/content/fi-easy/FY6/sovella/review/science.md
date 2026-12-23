@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b3359594d48627a3
+CONTENT-HASH: f3c38da5a2b1f34a
 
 ## Blocking
 
 ## Polish
-- tasks.json:87, s1 c (likewise solutions.md:105) — "siirtyy lämpönä pariston sisäiseen resistanssiin" gives heat a direction into the resistance; the fi text has "sisäisessä resistanssissa" — write "siirtyy lämpönä pariston sisäisessä resistanssissa".
+- tasks.json, s1 c (carried over) — "siirtyy lämpönä pariston sisäiseen resistanssiin" — "siirtyy lämpönä pariston sisäisessä resistanssissa".
+- tasks.json, s1 text — "ryömimiseksi", but the solution uses "ryömintä" — "sanotaan ryöminnäksi".
 
 ## Checked
-- Delta after the full review of the same day: only commit ca2e056400 changed the content since that version (git diff read).
-- s1 d: "jyrkimmän mahdollisen suoran" and "jyrkimmän ja loivimman pisteisiin vielä sopivan suoran" say the same as the solution of d. 2 · 0,02 V / 0,50 A = 0,08 Ω, so (1,20 ± 0,08) Ω holds. Own fit: −1,194 V/A, largest deviation 0,02 V. Lines kept within 0,02 V of every point run from −1,13 to −1,23 V/A, so ±0,08 Ω is a cautious estimate and a somewhat smaller reading by the alternative method is also right.
-- The alternative method in Hyväksytään myös gives the size of the uncertainty the named tick asks for.
-- s4 b: ½ · 330 · 10⁻⁶ F · (220 V)² = 7,99 J; 14,85 J − 7,99 J = 6,86 J (46,2 %). Only the row break changed; factors, units and order are the same.
-- Everything else is as passed in the full review: numbers recomputed, points, scope and accepted methods checked there. Its Polish items are repeated above, as they are still open.
-- Hash the same at the start and at the end.
+- Delta after the last PASS (git diff read): two rubric wordings and the drift paragraph of s1 d. Hash the same at the start and at the end.
+- All four tasks and their solutions were read again.
+- s1 d: drift is described by the rate of change of the voltage and kept apart from the carriers' drift speed; 0.5 A in 0.5 mm² of copper gives 0.073 mm/s; 0.03 V in 6 min = 0.005 V/min.
+- s2 a: the rubric still asks for formulas solved before substitution. s2 c: smaller current, smaller cable drop, higher voltage for lamp A: the causality is now explicit.
+- Safety: s2 d (the fuse may not blow at 1.4 times its rating, the lamp is not to be connected) and s4 d (300 V stays, about 15 J, 0.30 A, servicing for a professional) are right.

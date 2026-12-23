@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: e582b63683ce63a5
+CONTENT-HASH: 1c3e316ff7795fa6
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
 - Delta only (packet diff).
-- Solution wording without power factor and effective value is followable.
+- hints and the solution's precision reason are clear.

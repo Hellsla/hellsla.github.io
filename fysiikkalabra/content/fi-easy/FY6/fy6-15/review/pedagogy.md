@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 263e73fb194dd88f
+CONTENT-HASH: 1efd0b150036401d
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-1. "lasku on mutkikkaampi": "vaikeampi" olisi selkeämpi (lesson.md, formula section).
+- lesson.md Turvallinen toiminta: "valaisinliittimellä" has lost its gloss. "valaisinliittimellä (pienellä liittimellä, joka yhdistää johdot)".
 
 ## Checked
-- batch delta review: "kolmeen kysymykseen" now matches the three questions in the prompt; the earthing, RCD and mains-voltage rewrites are clearer than before; no leftover TN, maasulku or tehokerroin; figures in the captures read well.
+- batch delta review: kammiovärinä explanation, fuse sentence and permitted-work list are clear.

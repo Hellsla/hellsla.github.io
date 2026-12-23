@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: ed993aad931e353c
+CONTENT-HASH: d39d0410f0d0403c
 
 ## Blocking
 
 ## Polish
-- meta.json:49, card:fy3-mekaaninen-tyo — "Tasaisen voiman tekemä työ" stands for the fi "Vakiovoiman"; "tasainen" is used in this chapter for the field — write "Vakiovoiman tekemä työ on $W = Fs$."
 
 ## Checked
-- batch delta review: the five `prior` sentences: Coulomb force falls with distance, 1 V = 1 J/C, ΣF = ma, balance at rest, W = Fs. The shared batch packet held the fi diffs, so the diff was taken from `reviews.py scope --lang fi-easy` (the same generator). Hash the same at the start and the end.
+- batch delta review: only the diff, in its context. Hash the same at the start and at the end.
+- The reworded question still asks for the comparison of the force magnitudes at A, B and C; choices unchanged.

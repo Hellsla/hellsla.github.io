@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d396a5506221d390
+CONTENT-HASH: 7fc99abaef4afb33
 
 ## Blocking
 
 ## Polish
-- solutions.md:587, k7 c Vastaus — "Noin $76\,\text{W}$ siitä syntyy akustossa": energy is not created — "Noin $76\,\text{W}$ siitä muuttuu sisäenergiaksi akustossa ja $38\,\text{W}$ kaapelissa."
-- tasks.json:312, :329 and solutions.md:233, :234, :246, k2 d — "sarjakytkentä"; the chapters' term is "sarjaankytkentä" — use the chapters' term.
+- solutions.md, k7 c Vastaus (carried over) — "syntyy akustossa" — "muuttuu sisäenergiaksi akustossa".
+- k2 d (carried over) — "sarjakytkentä" — the chapters' term "sarjaankytkentä".
 
 ## Checked
-- Hash the same at the start and the end.
-- Every task text, criterion and solution read beside the fi one; numbers and formulas identical by script.
-- All of k2–k7 recomputed with own formulas: k2 18 Ω, 0,19 A, 2,6 V; k3 (13,5 ± 0,8) mA, 40 % and 80 %; k4 1,4 · 10⁶ V/m, 40 km/s, 0,21 kg, 1,9 kW; k5 255 s, 411 s, 542 s; k6 25 nC, 12 %; k7 7,6 kWh, 98 A, 6,4 kA, 391 A, 610 W (470 A, 870 W).
-- k1: one correct option in each of the ten items, the same as in fi; the added glosses give no answer away.
-- Criteria points add up in every part; every tick named under Hyväksytään myös exists in the rubric.
-- Safety statements of k7 (short circuit, 120 V limit, insulated tools) keep their full meaning.
+- Delta after the last PASS (git diff from f8700671c6): three task texts; solutions, figures and answers.py are unchanged, so the earlier recomputation stands. Hash the same at the start and at the end.
+- k1 g: the force on A is exerted by B and the force on B by A, as before; F_A = F_B and doubling the distance gives a quarter: exactly one correct option (the fourth).
+- k3 and k6: "resoluutio eli pienin näyttöaskel" is a more exact definition than the old one and agrees with the guardrail; 0.01 V and 0.001 g unchanged.
+- Safety statements of k7 d (short circuit before the fuse, bare terminals not safe under 120 V, insulated tools) read again: right.

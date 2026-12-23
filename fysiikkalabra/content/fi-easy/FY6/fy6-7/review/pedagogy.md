@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 259b20cab565b718
+CONTENT-HASH: 7334bd5a9e0889e5
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi-easy/FY6/fy6-7/inquiry.json (virhe feedback) — "Watit kertaa minuutit ei ole kilowattitunteja." — "Watit kertaa minuutit eivät ole kilowattitunteja."
-- content/fi-easy/FY6/fy6-7/lesson.md (Tiivistelmä) — the condition reads as a fact — "Kun laite toimii samalla teholla, sen käyttämä sähköenergia on $E = Pt = UIt$."
+None.
 
 ## Checked
-- Learning path, activities, staged example and figures (captures) against the packet.
-- Feedback does not disclose answers before the student acts; Finnish (selkosuomi) readable.
+- batch delta review: the summary bullet now states the constant-power condition.

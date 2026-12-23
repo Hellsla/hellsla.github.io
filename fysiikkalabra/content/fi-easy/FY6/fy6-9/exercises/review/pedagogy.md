@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ab8b6f4aa3d58c81
+CONTENT-HASH: 054f9a45476b3c02
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
 - Delta only (packet diff).
-- "oppilas" and "varauksen avulla" are consistent with the tasks.
+- the mAh hint and L3 wording are clear; no answer disclosed.

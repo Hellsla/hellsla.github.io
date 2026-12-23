@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 25b137b7839164c2
+CONTENT-HASH: d8c4430e945190fd
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Reviewed only commit 91f30cc2 (wrong-answer hints, `mistakes`) against the fi-easy task and the standard fi hint of the same task.
-- Each new hint keeps the meaning of the fi hint, points to the error in plain language and does not state the answer.
-- Other differences in the packet diff belong to the base pull request, reviewed by another session: not judged or reported; no screenshots for them.
-- Hash unchanged at start and end.
+- Delta only (packet diff).
+- L2-07 b) now says which resistances to average.

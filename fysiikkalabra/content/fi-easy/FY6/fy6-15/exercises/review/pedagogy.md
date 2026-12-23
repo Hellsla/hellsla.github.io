@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ca92a829568f9453
+CONTENT-HASH: ae6a05d8143f8a7a
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
 - Delta only (packet diff).
-- Removed effective-value and yes/no sentences leave the tasks solvable.
-- L3-04 and L3-05 round limits to the safe side and say why.
+- L2-08: the two short questions are clear, the solution can answer the comparison with the fuse rating, and the answer box unit is stated.

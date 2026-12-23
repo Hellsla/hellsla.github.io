@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: e70d8ff5a64b5d5d
+CONTENT-HASH: 535c5d13018a9c32
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
 - Delta only (packet diff).
-- L2-03: 15 V as a limit rounded down is explained in the solution; the box accepts it.
-- L2-05 and later solution wording reads correctly.
+- L1-05 hint points to a second graph point without the answer.

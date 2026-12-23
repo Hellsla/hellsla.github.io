@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c046b28753e4e77b
+CONTENT-HASH: 378dc5fa37384e62
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- batch delta review: the changed sentences are clear, physically consistent and fit their context.
+- batch delta review: the capacity sentence is clearer and consistent with the tasks.

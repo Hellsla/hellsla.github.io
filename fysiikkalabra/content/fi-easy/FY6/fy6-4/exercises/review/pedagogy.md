@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d2d9f1e3426e9c8c
+CONTENT-HASH: a843994ea5e9721d
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Reviewed only commit 91f30cc2 (wrong-answer hints, `mistakes`) against the fi-easy task and the standard fi hint of the same task.
-- Each new hint keeps the meaning of the fi hint, points to the error in plain language and does not state the answer.
-- Other differences in the packet diff belong to the base pull request, reviewed by another session: not judged or reported; no screenshots for them.
-- Hash unchanged at start and end.
+- Delta only (packet diff).
+- series and single-resistor hints give a usable check (same current or same voltage) without the answer; matched against the tasks; L2-09 ideal battery is explained.
