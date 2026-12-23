@@ -95,13 +95,13 @@ def nuclei():
     return f.svg()
 
 
-def distance():
-    f = Fig("kal-mo-etaisyys", 420, "Pistemäinen lähde ja mittari etäisyydellä r ja etäisyydellä kaksi r.", size=38)
+def distance(ask=True):
+    f = Fig("kal-mo-etaisyys" if ask else "kal-mo-etaisyys-t", 420, "Pistemäinen lähde ja mittari etäisyydellä r ja etäisyydellä kaksi r.", size=38)
     f.circle(70, 180, 30, RAD, INK, 4)
     for a in (-24, -8, 8, 24):
         t = math.radians(a)
         f.arrow(70 + 42 * math.cos(t), 180 + 42 * math.sin(t), 70 + 190 * math.cos(t), 180 + 190 * math.sin(t), RAD, 4, 16)
-    for x, lab in ((300, r"\dot{H}_1"), (530, r"\dot{H}_2 = \,?")):
+    for x, lab in ((300, r"\dot{H}_1"), (530, r"\dot{H}_2 = \,?" if ask else r"\dot{H}_2")):
         f.rect(x - 22, 140, 44, 80, ALUMINIUM, INK, 4, 8)
         f.tex(x, 95, lab, "middle", INK, 40, 160)
     for x1, y, lab in ((300, 300, "r"), (530, 370, "2r")):
@@ -173,5 +173,5 @@ def binding():
     return f.svg()
 
 
-FIGURES = {"tunnista": tunnista, "zinc": zinc, "levels": levels, "decay": decay, "nuclei": nuclei, "distance": distance,
+FIGURES = {"tunnista": tunnista, "zinc": zinc, "levels": levels, "decay": decay, "nuclei": nuclei, "distance": distance, "distance-theory": lambda: distance(False),
            "tc": tc, "tc-solved": tc_solved, "scale": scale, "binding": binding}

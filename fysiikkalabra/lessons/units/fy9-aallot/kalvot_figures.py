@@ -5,6 +5,22 @@ from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, COLD, COLD_LIGHT, GOOD, G
 from fbd import VELOCITY
 
 
+def xt():
+    f = Fig("kal-aa-xt", 350, "Harmonisen värähtelyn paikka x ajan t funktiona on sinimuotoinen käyrä, joka alkaa kohdasta x = A. "
+            "Amplitudi A on merkitty tasapainoasemasta huippuun ja jaksonaika T kahden huipun väliin.", size=30)
+    f.arrow(80, 310, 80, 30, INK, 3, 16); f.arrow(80, 191, 560, 191, INK, 3, 16)
+    f.tex(62, 30, "x", "end", INK, 30, 40); f.tex(575, 191, "t", "start", INK, 30, 30)
+    f.line(80, 96, 500, 96, MUTED, 2, "8 6")
+    pts = " ".join(f"{80 + i},{191 - 95 * math.cos(2 * math.pi * i / 150):.1f}" for i in range(0, 376, 3))
+    f.path("M" + pts, "none", INK, 4)
+    f.tex(68, 96, "A", "end", INK, 30, 40); f.tex(68, 286, "-A", "end", INK, 30, 60)
+    f.line(80, 70, 230, 70, INK, 2.5)
+    for x in (80, 230): f.line(x, 60, x, 80, INK, 2.5)
+    f.tex(155, 45, "T", "middle", INK, 30, 40)
+    f.arrow(500, 191, 500, 98, INK, 3, 16); f.tex(516, 144, "A", "start", INK, 30, 40)
+    return f.svg()
+
+
 def _fy5(chapter, name):
     path = pathlib.Path(__file__).resolve().parents[2] / "FY5" / chapter / "figures.py"
     spec = importlib.util.spec_from_file_location(f"kal_aa_{chapter.replace('-', '_')}", path)
@@ -30,7 +46,7 @@ def chart(fid, label, rows, lw=620, height=None):
 
 def tunnista():
     return chart("kal-aa-tunnista", "Tunnistuskaavio: mitä tehtävässä kerrotaan ja mitä käytetään.", [
-        ("jousivärähtelijä, heiluri (pieni kulma)", r"$T = 2\pi\sqrt{m/k},\ T = 2\pi\sqrt{l/g}$"),
+        ("jousi tai heiluri (pieni kulma)", r"$T = 2\pi\sqrt{m/k},\ T = 2\pi\sqrt{l/g}$"),
         ("aallon nopeus, taajuus, pituus", r"$v = f\lambda$"),
         ("kaksi lähdettä samassa vaiheessa", r"$\text{matkaero } \Delta s \text{ ja } \lambda$"),
         ("kieli tai putki soi", "seisova aalto: päiden ehdot"),
@@ -183,7 +199,7 @@ def interference():
 def media():
     f = Fig("kal-aa-aineet", 520, "Sama 3,0 kHz vihellys ilmassa ja vedessä yhden metrin matkalla. Ilmassa aallonpituus on lyhyt, "
             "vedessä pitkä.", size=40)
-    for y, cycles, lab, back in ((150, 8.57, r"\text{ilma } 350\,\text{m/s}: \lambda \approx 0{,}12\,\text{m}", "#f8f6f0"),
+    for y, cycles, lab, back in ((150, 8.82, r"\text{ilma } 340\,\text{m/s}: \lambda \approx 0{,}11\,\text{m}", "#f8f6f0"),
                                  (390, 2, r"\text{vesi } 1500\,\text{m/s}: \lambda \approx 0{,}50\,\text{m}", WATER_LIGHT)):
         f.rect(20, y - 70, 560, 140, back, RULE, 3, 10)
         if cycles > 3: _sine(f, 40, 560, y, 45, cycles, INK, 6)
@@ -199,4 +215,4 @@ def media():
 
 FIGURES = {"seisova": standing, "interf": interference, "aineet": media, "tunnista": tunnista, "opt-same": opt_same, "opt-half": opt_half, "opt-double": opt_double, "kuvaajat": graphs,
            "kaiku": echo, "kaiku-q": lambda: echo(True), "doppler": doppler, "jousi": spring, "putket": tubes,
-           "xt": _fy5("fy5-9", "xt")}
+           "xt": xt}

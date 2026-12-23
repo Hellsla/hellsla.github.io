@@ -128,12 +128,12 @@ def rod():
 
 def rod_solved():
     f = Fig("kal-mv-tanko2", 420, "Tanko kiskoilla: induktiovirta kiertää vastapäivään, ja tankoon kohdistuva magneettinen voima osoittaa vasemmalle, liikettä vastaan.", size=38)
-    _rails(f, skip=((100, 240, 340, 300),))
+    _rails(f, skip=((100, 225, 340, 300), (340, 225, 580, 300)))
     f.arrow(378, 170, 540, 170, VEL, 9, 28)
     f.tex(556, 170, r"\overline{v}", "start", VEL, 46)
-    f.arrow(344, 250, 196, 250, FORCE, 9, 28)
+    f.arrow(361, 250, 213, 250, FORCE, 9, 28)
     f.tex(260, 298, r"\overline{F}_\text{M}", "middle", FORCE, 46)
-    f.arrow(378, 250, 526, 250, FORCE, 9, 28)
+    f.arrow(361, 250, 509, 250, FORCE, 9, 28)
     f.tex(452, 298, r"\overline{F}", "middle", FORCE, 46)
     f.arrow(280, 30, 200, 30, CUR, 8, 24)
     f.tex(300, 30, "I", "start", CUR, 44)

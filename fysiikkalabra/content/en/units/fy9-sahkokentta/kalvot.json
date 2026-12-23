@@ -39,7 +39,7 @@
    "left": [{"p": "An **LED** conducts in the forward direction, and its voltage $U_\\text{D}$ stays almost the same.", "f": false},
      {"math": "R = \\frac{U - U_\\text{D}}{I}", "main": true},
      {"p": "A **fuse** protects the wiring, a **residual current device** the person."},
-     {"p": "The danger comes from the current through the body: $I = \\tfrac{U}{R}$."}],
+     {"p": "The danger comes from a current through the body, driven by the voltage between two points: $I = \\tfrac{U}{R}$."}],
    "right": [{"fig": "fy9-sahkokentta/etuvastus", "f": false}]},
 
   {"type": "teoria", "id": "tunnista", "title": "How do I recognise what I need?",

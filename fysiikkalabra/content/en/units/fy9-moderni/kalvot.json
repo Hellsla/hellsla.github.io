@@ -72,8 +72,8 @@
      "math": "hf = E_\\text{u} - E_\\text{l}"
     },
     {
-     "p": "$1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$ and $hc \\approx 1240\\,\\text{eV}\\,\\text{nm}$"
-    }
+     "p": "$1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$"
+    }, {"p": "$hc \\approx 1240\\,\\text{eV}\\,\\text{nm}$"}
    ],
    "right": [
     {
@@ -128,12 +128,12 @@
      "math": "I = I_0 e^{-\\mu x}"
     }, {"p": "The attenuation law applies to gamma rays and X-rays."},
     {
-     "p": "Protect yourself with **time**, **distance** and **shielding**."
-    }
+     "p": "Protection against radiation uses **time**, **distance** and **shielding**."
+    }, {"symbols": [["$\\dot{H}$", "dose rate ($\\text{Sv/h}$)"]]}
    ],
    "right": [
     {
-     "fig": "kalvo/distance",
+     "fig": "kalvo/distance-theory",
      "f": false
     }
    ]

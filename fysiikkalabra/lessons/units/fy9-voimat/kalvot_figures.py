@@ -52,7 +52,7 @@ def book():
 
 
 def car_trailer():
-    f = _diagram("kal-vo-kytkin", "Auto vetää kärryä voimalla F1 eteenpäin, ja kärry vetää autoa yhtä suurella voimalla F2 taaksepäin.", height=380)
+    f = _diagram("kal-vo-kytkin", "Auto vetää kärryä voimalla F1 eteenpäin, ja kärry vetää autoa yhtä suurella voimalla F2 taaksepäin.", height=430)
     _floor(f, 290)
     for x, w, col, name in ((80, 170, COLD_LIGHT, r"\text{kärry}"), (350, 210, "#c92a2a", r"\text{auto}")):
         f.rect(x, 170, w, 90, col, INK, 3, 12)
@@ -61,9 +61,11 @@ def car_trailer():
         f.tex(x + w / 2, 224, name, "middle", INK if name.endswith("kärry}") else WHITE, 36, 200)
     f.line(250, 215, 350, 215, INK, 6)
     f.add('<g class="f" data-f="v">')
-    f.arrow(130, 130, 240, 130, FORCE, 9, 26); f.tex(180, 98, r"\overline{F}_1", "middle", FORCE, 40)
-    f.arrow(505, 130, 395, 130, FORCE, 9, 26); f.tex(450, 98, r"\overline{F}_2", "middle", FORCE, 40)
-    f.tex(300, 360, r"\overline{F}_2 = -\overline{F}_1", "middle", FORCE, 40, 360)
+    f.arrow(248, 196, 338, 196, FORCE, 9, 26); f.tex(292, 150, r"\overline{F}_1", "middle", FORCE, 40)
+    f.circle(248, 196, 7, FORCE)
+    f.arrow(352, 240, 262, 240, FORCE, 9, 26); f.tex(300, 330, r"\overline{F}_2", "middle", FORCE, 40)
+    f.circle(352, 240, 7, FORCE)
+    f.tex(300, 395, r"\overline{F}_2 = -\overline{F}_1", "middle", FORCE, 40, 360)
     f.add("</g>")
     return f.svg()
 

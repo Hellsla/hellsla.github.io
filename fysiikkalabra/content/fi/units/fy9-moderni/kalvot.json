@@ -72,8 +72,8 @@
      "math": "hf = E_\\text{y} - E_\\text{a}"
     },
     {
-     "p": "$1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$ ja $hc \\approx 1240\\,\\text{eV}\\,\\text{nm}$"
-    }
+     "p": "$1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$"
+    }, {"p": "$hc \\approx 1240\\,\\text{eV}\\,\\text{nm}$"}
    ],
    "right": [
     {
@@ -128,12 +128,12 @@
      "math": "I = I_0 e^{-\\mu x}"
     }, {"p": "Vaimenemislaki koskee gamma- ja röntgensäteilyä."},
     {
-     "p": "Suojaudu **ajalla**, **etäisyydellä** ja **suojalla**."
-    }
+     "p": "Säteilyltä suojaudutaan **ajalla**, **etäisyydellä** ja **suojalla**."
+    }, {"symbols": [["$\\dot{H}$", "annosnopeus ($\\text{Sv/h}$)"]]}
    ],
    "right": [
     {
-     "fig": "kalvo/distance",
+     "fig": "kalvo/distance-theory",
      "f": false
     }
    ]

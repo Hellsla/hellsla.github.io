@@ -39,7 +39,7 @@
    "left": [{"p": "**LED** johtaa päästösuuntaan, ja sen jännite $U_\\text{D}$ pysyy lähes samana.", "f": false},
      {"math": "R = \\frac{U - U_\\text{D}}{I}", "main": true},
      {"p": "**Sulake** suojaa johtoa, **vikavirtasuoja** ihmistä."},
-     {"p": "Vaara syntyy kehon läpi kulkevasta virrasta: $I = \\tfrac{U}{R}$."}],
+     {"p": "Vaara syntyy kehon kautta kulkevasta virrasta, jonka ajaa kahden kohdan välinen jännite: $I = \\tfrac{U}{R}$."}],
    "right": [{"fig": "fy9-sahkokentta/etuvastus", "f": false}]},
 
   {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
