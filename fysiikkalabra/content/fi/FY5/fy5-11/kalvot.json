@@ -1,7 +1,7 @@
 {
  "title": "Aalto kohtaa esteen tai raon",
  "calc": {
-  "huyg_r": "0.30*2.0",
+  "huyg_r": "0.25*3.0",
   "h_lam": "8.0/0.16",
   "h_s": "15/(8.0/0.16)"
  },
@@ -119,10 +119,10 @@
      "p": "Uusi aaltorintama **sivuaa** kaikkia alkeisaaltoja."
     },
     {
-     "p": "Aalto $0{,}30\\,\\text{m/s}$, aika $2{,}0\\,\\text{s}$: alkeisaallon säde?"
+     "p": "Aalto $0{,}25\\,\\text{m/s}$, aika $3{,}0\\,\\text{s}$: alkeisaallon säde?"
     },
     {
-     "math": "r = vt = 0{,}30\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s} = {n:huyg_r:2}\\,\\text{m}"
+     "math": "r = vt = 0{,}25\\,\\text{m/s} \\cdot 3{,}0\\,\\text{s} = {n:huyg_r:2}\\,\\text{m}"
     }
    ],
    "right": [
@@ -304,7 +304,7 @@
    "type": "kokeile",
    "id": "rako",
    "title": "Valitse Tilanne: aallot ja rako. Kavenna rakoa.",
-   "poster": "kalvo/gap-setup",
+   "poster": "kalvo/title",
    "notes": "Pidä λ = 2,0 cm ja säädä b: 8,0 → 4,0 → 2,0 → 1,0 cm. Seuraa leviämiskulmaa θ. Näytä alkeisaallot. Sama sim: Tilanne aallot ja seinä näyttää β = α."
   },
   {

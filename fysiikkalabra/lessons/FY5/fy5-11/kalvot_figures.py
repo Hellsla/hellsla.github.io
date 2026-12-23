@@ -83,12 +83,11 @@ def huygens_why():
 
 
 def title():
-    f = Fig("kal-title", 470, "Aaltoallas ylhäältä: suorat aaltorintamat tulevat seinän rakoon ja leviävät raon takana puoliympyröinä.", width=460, size=36)
+    f = Fig("kal-title", 470, "Aaltoallas ylhäältä: suorat aaltorintamat tulevat seinän rakoon; kysymysmerkki raon takana.", width=460, size=36)
     f.rect(0, 0, 460, 470, GLASS, None, 0, 16)
     for y in (40, 90, 140, 190):
         front(f, 20, y, 440, y, 5)
-    for k, r in enumerate((45, 95, 145, 195)):
-        half(f, 230, 232, r, 1 - 0.14 * k, 5)
+    f.tex(230, 345, r"\text{?}", "middle", INK, 120, 100)
     wall_h(f, 0, 205, 214, 24); wall_h(f, 255, 460, 214, 24)
     f.arrow(52, 25, 52, 170, VELOCITY, 8, 26)
     f.tex(92, 165, r"\overline{v}", "middle", VELOCITY, 50)
@@ -205,30 +204,35 @@ def _gap_panel(f, x0, half_w, label, q):
 def gap_setup():
     f = Fig("kal-gaps", 440, "Sama tasoaalto kahdessa raossa: leveässä 8,0 senttimetrin raossa ja kapeassa 1,0 senttimetrin raossa.", size=34)
     _gap_panel(f, 4, 104, r"b = 8{,}0\,\text{cm}", False)
-    for y in (242, 294, 346, 398):
-        front(f, 4 + 145 - 104, y, 4 + 145 + 104, y, 5)
+    xc, yw, half_w = 4 + 145, 190, 104
+    f.defs_add('<clipPath id="kal-gapclip"><rect x="4" y="199" width="290" height="231" rx="10"/></clipPath>')
+    f.add('<g clip-path="url(#kal-gapclip)">')
+    for r in (52, 104, 156, 208):
+        f.path(f"M{n(xc - half_w - r)},{n(yw)} A{r},{r} 0 0 0 {n(xc - half_w)},{n(yw + r)} L{n(xc + half_w)},{n(yw + r)} "
+               f"A{r},{r} 0 0 0 {n(xc + half_w + r)},{n(yw)}", "none", WATER, 5)
+    f.add("</g>")
     _gap_panel(f, 306, 13, r"b = 1{,}0\,\text{cm}", True)
     return f.svg()
 
 
 def _harbour(f, spread):
     f.rect(0, 0, 600, 440, GLASS, None, 0, 14)
-    for y in (40, 100, 160):
+    for y in (30, 110, 190):
         front(f, 20, y, 580, y, 5)
-    f.arrow(60, 24, 60, 190, VELOCITY, 8, 26)
-    f.tex(100, 182, r"\overline{v}", "middle", VELOCITY, 46)
+    f.arrow(60, 40, 60, 176, VELOCITY, 8, 26)
+    f.tex(102, 150, r"\overline{v}", "middle", VELOCITY, 42)
     if spread:
-        for k, r in enumerate((60, 120, 180)):
+        for k, r in enumerate((80, 160)):
             half(f, 300, 232, r, 1 - 0.18 * k, 5)
-    wall_h(f, 0, 270, 218, 28); wall_h(f, 330, 600, 218, 28)
+    wall_h(f, 0, 288, 218, 28); wall_h(f, 312, 600, 218, 28)
 
 
 def harbour():
     f = Fig("kal-harb", 440, "Aallonmurtaja ylhäältä: suorat aallot tulevat 15 metrin levyiseen aukkoon.", size=36)
     _harbour(f, False)
-    for x in (270, 330):
+    for x in (288, 312):
         f.line(x, 254, x, 286, INK, 3)
-    f.line(270, 270, 330, 270, INK, 3)
+    f.line(288, 270, 312, 270, INK, 3)
     f.tex(300, 312, r"b = 15\,\text{m}", "middle", INK, 36, 220)
     f.tex(300, 405, r"\text{ei mittakaavassa}", "middle", INK, 34, 320)
     return f.svg()
