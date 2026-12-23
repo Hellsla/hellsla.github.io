@@ -1,22 +1,29 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>")."""
+import importlib.util
 import math
+import pathlib
 from figlib import Fig, INK, MUTED, HOT, HEAT_LIGHT, COPPER, COLD
 
 GREEN = "#2b8a3e"
 
 
-def _flows(fid, label, sent, kept, lost, part):
+def _flows(fid, label, sent, kept, lost, part, keys=(None, None, None)):
+    """keys: the step with which the sent, delivered and lost values appear."""
+    def value(key, *args):
+        if key: f.add(f'<g class="f" data-f="{key}">')
+        f.tex(*args)
+        if key: f.add("</g>")
     f = Fig(fid, 420, label, size=34)
     f.block_arrow(40, 200, 270, 200, COPPER, shaft=100, head=140, headlen=50)
     up = 100 * part  # widths to scale: sent 100, delivered and lost in proportion
     f.block_arrow(290, 150 + up / 2, 560, 150 + up / 2, GREEN, shaft=up, head=up + 30, headlen=56)
     f.block_arrow(290, 262, 420, 340, HOT, shaft=100 - up, head=100 - up + 30, headlen=34)
     f.tex(40, 90, r"\text{lähtevä}", "start", INK, 34, 230)
-    f.tex(40, 320, sent, "start", INK, 36, 230)
+    value(keys[0], 40, 320, sent, "start", INK, 36, 230)
     f.tex(560, 60, r"\text{perille}", "end", GREEN, 34, 260)
-    f.tex(560, 100, kept, "end", GREEN, 36, 260)
+    value(keys[1], 560, 100, kept, "end", GREEN, 36, 260)
     f.tex(590, 360, r"\text{häviö}", "end", HOT, 34, 160)
-    f.tex(590, 405, lost, "end", HOT, 36, 160)
+    value(keys[2], 590, 405, lost, "end", HOT, 36, 160)
     return f.svg()
 
 
@@ -27,7 +34,7 @@ def heat():
 
 def heat_end():
     return _flows("kal27-h2", "Energiavirta: 245 MWh lähtee, 223 MWh tulee perille, 22 MWh häviää.",
-                  r"245\,\text{MWh}", r"223\,\text{MWh}", r"22\,\text{MWh}", 0.91)
+                  r"245\,\text{MWh}", r"223\,\text{MWh}", r"22\,\text{MWh}", 0.91, (None, "a", "b"))
 
 
 def block():
@@ -37,7 +44,7 @@ def block():
 
 def block_end():
     return _flows("kal27-b2", "Energiavirta: 466 MWh lähtee, 410 MWh tulee perille, 55,9 MWh häviää.",
-                  r"466\,\text{MWh}", r"410\,\text{MWh}", r"55{,}9\,\text{MWh}", 0.88)
+                  r"466\,\text{MWh}", r"410\,\text{MWh}", r"55{,}9\,\text{MWh}", 0.88, ("a", None, "b"))
 
 
 def _vbars(fid, label, rows, top):
@@ -115,4 +122,31 @@ def leaks():
     return f.svg()
 
 
-FIGURES = {"pylons": pylons, "voltages": voltages, "heatnet": heatnet, "leaks": leaks, "heat": heat, "heat-end": heat_end, "block": block, "block-end": block_end}
+def grid():
+    """The chapter's grid figure; a longer word for "muuntaja" (English) is raised above the chimney and the pylon."""
+    spec = importlib.util.spec_from_file_location("fy27_page_figures", pathlib.Path(__file__).with_name("figures.py"))
+    page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+
+    class Moved(page.Fig):
+        raised = False
+
+        def tex(self, x, y, s, *a, **k):
+            if s == r"\text{muuntaja}" and k.get("size") == 20: x, y, self.raised = 135, 30, True
+            return super().tex(x, y, s, *a, **k)
+
+        def line(self, x1, y1, *a, **k):
+            if self.raised and (x1, y1) == (130, 118): y1 = 48      # its leader line reaches up to the raised word
+            return super().line(x1, y1, *a, **k)
+
+    page.Fig = Moved
+    wire = page.wire
+
+    def fed(f, x1, y1, x2, y2, *a):      # the chapter figure leads a wire from the plant past the transformer to the pylon
+        if (x1, y1, x2, y2) == (106, 160, 164, 124): return wire(f, 106, 182, 118, 182, 2)
+        return wire(f, x1, y1, x2, y2, *a)
+
+    page.wire = fed
+    return page.grid()
+
+
+FIGURES = {"grid": grid, "pylons": pylons, "voltages": voltages, "heatnet": heatnet, "leaks": leaks, "heat": heat, "heat-end": heat_end, "block": block, "block-end": block_end}

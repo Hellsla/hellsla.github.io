@@ -34,10 +34,10 @@ def turbine():
 
 
 def turbine_end():
-    return _turbine("kal26-t2", r"P_\text{ka} = 1{,}6\,\text{MW}")
+    return _turbine("kal26-t2", r"P_\text{ka} = 1{,}6\,\text{MW}", "v")
 
 
-def _turbine(fid, result):
+def _turbine(fid, result, key=None):
     f = Fig(fid, 420, "Kaavakuva: tuulivoimalan nimellisteho on 5,0 MW ja vuosituotanto 14 GWh.", size=34)
     f.path("M135,400 L148,160 L160,160 L173,400 Z", "#ffffff", INK, 3)
     for x2, y2 in ((154, 40), (50, 220), (258, 220)):
@@ -47,7 +47,9 @@ def _turbine(fid, result):
     f.tex(300, 110, r"P_\text{nim} = 5{,}0\,\text{MW}", "start", INK, 34, 300)
     f.tex(300, 190, r"E = 14\,\text{GWh}", "start", INK, 34, 300)
     f.tex(300, 270, r"t = 8760\,\text{h}", "start", INK, 34, 300)
+    if key: f.add(f'<g class="f" data-f="{key}">')
     f.tex(300, 360, result, "start", HOT, 38, 300)
+    if key: f.add("</g>")
     return f.svg()
 
 
@@ -56,10 +58,10 @@ def solar():
 
 
 def solar_end():
-    return _solar("kal26-s2", r"P_\text{ka} = 0{,}22\,\text{MW}")
+    return _solar("kal26-s2", r"P_\text{ka} = 0{,}22\,\text{MW}", "a")
 
 
-def _solar(fid, result):
+def _solar(fid, result, key=None):
     f = Fig(fid, 420, "Kaavakuva: aurinkopuiston nimellisteho on 2,0 MW ja vuosituotanto 1,9 GWh.", size=34)
     f.circle(70, 80, 42, HEAT_LIGHT, HOT, 3)
     for x, y in ((40, 230), (140, 230), (90, 330)):
@@ -67,7 +69,9 @@ def _solar(fid, result):
     f.tex(300, 110, r"P_\text{nim} = 2{,}0\,\text{MW}", "start", INK, 34, 300)
     f.tex(300, 190, r"E = 1{,}9\,\text{GWh}", "start", INK, 34, 300)
     f.tex(300, 270, r"t = 8760\,\text{h}", "start", INK, 34, 300)
+    if key: f.add(f'<g class="f" data-f="{key}">')
     f.tex(300, 360, result, "start", HOT, 38, 300)
+    if key: f.add("</g>")
     return f.svg()
 
 

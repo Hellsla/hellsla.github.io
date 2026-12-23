@@ -17,14 +17,21 @@ def _bars(fid, label, rows, top, result=None):
     return f.svg()
 
 
+def _stepped(key, svg):
+    """The whole drawing appears with one step of the slide: its bars and labels are all the result."""
+    start = svg.index(">", svg.index("<svg")) + 1
+    end = svg.rindex("</svg>")
+    return f'{svg[:start]}<g class="f" data-f="{key}">{svg[start:end]}</g>{svg[end:]}'
+
+
 def family():
     return _bars("kal28-f", "Kaavakuva: perheen 4800 kWh sähköä maakaasulla, päästökerroin 490 g/kWh.",
                  [("maakaasu", 490, DARK, r"490\,\tfrac{\text{g}}{\text{kWh}}")], 490, r"E = 4800\,\text{kWh}, \ m = ?")
 
 
 def family_end():
-    return _bars("kal28-f2", "Pylväskaavio: maakaasulla 2,4 t ja tuulivoimalla 58 kg samasta sähköstä.",
-                 [("maakaasu", 2352, DARK, r"2{,}4\,\text{t}"), ("tuulivoima", 58, LIGHT, r"58\,\text{kg}")], 2352)
+    return _stepped("a", _bars("kal28-f2", "Pylväskaavio: maakaasulla 2,4 t ja tuulivoimalla 58 kg samasta sähköstä.",
+                 [("maakaasu", 2352, DARK, r"2{,}4\,\text{t}"), ("tuulivoima", 58, LIGHT, r"58\,\text{kg}")], 2352))
 
 
 def hall():
@@ -33,8 +40,8 @@ def hall():
 
 
 def hall_end():
-    return _bars("kal28-h2", "Pylväskaavio: 25 MWh sähköä biomassalla 5,8 t ja vesivoimalla 0,60 t.",
-                 [("biomassa", 5.75, DARK, r"5{,}8\,\text{t}"), ("vesivoima", 0.6, LIGHT, r"0{,}60\,\text{t}")], 5.75, r"\text{erotus } 5{,}2\,\text{t}")
+    return _stepped("a", _bars("kal28-h2", "Pylväskaavio: 25 MWh sähköä biomassalla 5,8 t ja vesivoimalla 0,60 t.",
+                 [("biomassa", 5.75, DARK, r"5{,}8\,\text{t}"), ("vesivoima", 0.6, LIGHT, r"0{,}60\,\text{t}")], 5.75, r"\text{erotus } 5{,}2\,\text{t}"))
 
 
 def _vbars(fid, label, rows, top):

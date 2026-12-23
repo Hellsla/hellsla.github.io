@@ -10,7 +10,7 @@ def _page():
     return page
 
 
-def _split(fid, label, src, total, useful_name, useful, heat, part):
+def _split(fid, label, src, total, useful_name, useful, heat, part, key=None):
     """One energy stream splitting downwards into a useful part and heat: the widths are not to scale."""
     f = Fig(fid, 640, label, size=44)
     f.tex(300, 40, rf"\text{{{src}}}", "middle", INK, 46, 420)
@@ -22,7 +22,9 @@ def _split(fid, label, src, total, useful_name, useful, heat, part):
     f.tex(130, 520, rf"\text{{{useful_name}}}", "middle", INK, 44, 260)
     f.tex(130, 585, useful, "middle", INK, 46, 260)
     f.tex(450, 520, r"\text{lämpöenergia}", "middle", HOT, 40, 290)
-    f.tex(450, 585, heat, "middle", HOT, 46, 260)
+    if key: f.add(f'<g class="f" data-f="{key}">')
+    if heat: f.tex(450, 585, heat, "middle", HOT, 46, 260)
+    if key: f.add("</g>")
     return f.svg()
 
 
@@ -112,10 +114,12 @@ def battery():
     f.rect(100, 150, 200, 380, "#fffdf8", INK, 8, rx=20)
     f.rect(160, 110, 80, 40, INK, INK, 4, rx=8)
     f.rect(120, 430, 160, 80, HEAT_LIGHT, INK, 3, rx=8)
+    f.tex(200, 570, r"\text{akku}", "middle", INK, 44, 200)
+    f.add('<g class="f" data-f="v">')
     f.block_arrow(330, 340, 470, 340, HOT, shaft=44, head=100, headlen=54)
     for x in (410, 470, 530): f.path(f"M{x},250 q-22,-30 0,-60 q22,-30 0,-60", "none", HOT, 7)
-    f.tex(200, 570, r"\text{akku}", "middle", INK, 44, 200)
     f.tex(486, 430, r"\text{lämpöenergia}", "middle", HOT, 40, 320)
+    f.add("</g>")
     return f.svg()
 
 
@@ -126,7 +130,7 @@ def banana():
 
 def banana_end():
     return _split("kal22-b2", "Kaavakuva: banaanin kemiallinen energia 450 kJ jakautuu liikkeeksi 110 kJ ja lämpöenergiaksi 340 kJ.",
-                  "banaani", r"450\,\text{kJ}", "liike", r"110\,\text{kJ}", r"340\,\text{kJ}", 0.244)
+                  "banaani", r"450\,\text{kJ}", "liike", r"110\,\text{kJ}", r"340\,\text{kJ}", 0.244, "v")
 
 
 def stove():
@@ -136,7 +140,22 @@ def stove():
 
 def stove_end():
     return _split("kal22-s2", "Kaavakuva: kaasupullon energia 11,0 MJ jakautuu veteen 4,4 MJ ja ympäristöön 6,6 MJ.",
-                  "kaasupullo", r"11{,}0\,\text{MJ}", "veteen", r"4{,}4\,\text{MJ}", r"6{,}6\,\text{MJ}", 0.400)
+                  "kaasupullo", r"11{,}0\,\text{MJ}", "veteen", r"4{,}4\,\text{MJ}", r"6{,}6\,\text{MJ}", 0.400, "b")
 
 
-FIGURES = {"chain": chain, "breakfast": breakfast, "fuel": fuel, "steps": steps, "sun": sun_earth, "ladder": ladder, "battery": battery, "banana": banana, "banana-end": banana_end, "stove": stove, "stove-end": stove_end}
+def title():
+    """The chapter's opening picture without the Sun and the arrows: they answer the next slide's question."""
+    page = _page()
+    hero, sun = page.H.hero, page.H.sun
+
+    def bare(fid, label, *a, **k):
+        f = hero(fid, "Kuvitus: viljapelto, leipä leikkuulaudalla ja pyöräilijä maantiellä.", *a, **k)
+        f.block_arrow = lambda *a, **k: f
+        return f
+
+    page.H.hero, page.H.sun = bare, lambda *a, **k: None
+    try: return page.hero()
+    finally: page.H.hero, page.H.sun = hero, sun
+
+
+FIGURES = {"title": title, "chain": chain, "breakfast": breakfast, "fuel": fuel, "steps": steps, "sun": sun_earth, "ladder": ladder, "battery": battery, "banana": banana, "banana-end": banana_end, "stove": stove, "stove-end": stove_end}
