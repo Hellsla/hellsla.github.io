@@ -117,7 +117,7 @@
         "concept",
         "reasoning"
       ],
-      "text": "In a yard there is a long taut rope with a light red ribbon tied to its midpoint. The end of the rope is shaken steadily up and down, and a periodic wave travels along the rope. The values of the situation are example values.\n\nThe ribbon makes $12$ full oscillations in $8.0\\,\\text{s}$.\n\nIn a photograph of the rope the distance between successive crests is $1.2\\,\\text{m}$.\n\nReason which statements are true and which are false.",
+      "text": "In a yard there is a long taut rope with a lightweight red ribbon tied to its midpoint. The end of the rope is shaken steadily up and down, and a periodic wave travels along the rope. The values of the situation are example values.\n\nThe ribbon makes $12$ full oscillations in $8.0\\,\\text{s}$.\n\nIn a photograph of the rope the distance between successive crests is $1.2\\,\\text{m}$.\n\nReason which statements are true and which are false.",
       "answer": "1 true, 2 true, 3 false, 4 false, 5 false",
       "unit": "",
       "tolerance": 0.02,
@@ -333,7 +333,7 @@
         },
         {
           "text": "$10^{4}\\,\\text{m}$",
-          "feedback": "This comes from multiplying the speed by the frequency: $\\lambda \\approx 6.9 \\cdot 10^{3}\\,\\text{m}$. A product like that does not have the unit of a wavelength, and a wavelength of thousands of metres is not an audible room sound."
+          "feedback": "This comes from multiplying the speed by the frequency: $\\lambda \\approx 6.9 \\cdot 10^{3}\\,\\text{m}$. A product like that does not have the unit of a wavelength, and a sound heard in a room cannot have a wavelength of thousands of metres."
         }
       ],
       "reason_prompt": "Which reasoning gives your answer?",

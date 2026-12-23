@@ -114,7 +114,7 @@ The line has been extended as a dashed line to the vertical axis so that the poi
 
 According to the loop rule the source voltage is divided between the internal resistance and the resistor: $E - R_\text{int} I - R I = 0$.
 
-Of the electric power, heat is produced both in the resistor and inside the battery, and the whole power of the battery is the sum of these, $E I$.
+Electric power is transferred as heat both in the resistor and inside the battery, and the whole power of the battery is the sum of these, $E I$.
 **Formula:** $$\begin{aligned} E - R_\text{int} I - R I &= 0 \\ I &= \dfrac{E}{R + R_\text{int}} \\ P &= UI \\ &= R I \cdot I \\ &= R I^2 \\ P_\text{int} &= R_\text{int} I^2 \\ \dfrac{P_\text{int}}{P + P_\text{int}} &= \dfrac{R_\text{int} I^2}{R I^2 + R_\text{int} I^2} \\ &= \dfrac{R_\text{int}}{R + R_\text{int}} \end{aligned}$$
 **Conversions:** Not needed, all quantities are in base units.
 **Substitution:** $I = \dfrac{4.60\,\text{V}}{8.0\,\Omega + 1.2\,\Omega} = \dfrac{4.60\,\text{V}}{9.2\,\Omega} = 0.50\,\text{A}$, $P = 8.0\,\Omega \cdot (0.50\,\text{A})^2 = 2.0\,\text{W}$ and $P_\text{int} = 1.2\,\Omega \cdot (0.50\,\text{A})^2 = 0.30\,\text{W}$. The fraction is $\dfrac{0.30\,\text{W}}{2.0\,\text{W} + 0.30\,\text{W}} = 0.13$.
@@ -214,7 +214,6 @@ The resistances of the lamps were calculated from the rated values, so the resul
 ### Hyväksytään myös
 - Part a may be calculated from the rated currents of the lamps $I = \tfrac{P}{U}$ and the resistances $R = \tfrac{U}{I}$, as long as the results are the same: $2.0\,\text{A}$ and $1.0\,\text{A}$, $6.0\,\Omega$ and $12\,\Omega$.
 - In part b the voltage of the lamp may also be calculated directly as $U_\text{L} = R_\text{par} I = 4.0\,\Omega \cdot 2.5\,\text{A}$.
-- In part d the voltage of the lamps ($8.6\,\text{V}$) may also be calculated and it may be stated that the lamps shine dimmer than before.
 
 ### Yleisiä virheitä
 - The resistances of the lamps are calculated with the formula $R = \tfrac{P}{U}$ or $R = \tfrac{U}{P}$.

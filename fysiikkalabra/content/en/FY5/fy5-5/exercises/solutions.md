@@ -205,7 +205,7 @@ Motion does not affect the force, and even a small body pulls a large one.
 The changes do not cancel, because the effect of the distance is stronger. The change in the mass alone would give the factor $2$ and the change in the distance alone the factor $\tfrac{1}{4}$, but both changes must be taken into account.
 
 ## fy5-5-L1-08
-**Find:** what the error is in the student's calculation, when they use the distance $r = 400\,\text{km}$ and gets too large a force.
+**Find:** what the error is in the student's calculation, when they use the distance $r = 400\,\text{km}$ and get too large a force.
 **Principle:** In Newton's law of gravitation $r$ is the distance between the centres of the bodies. A spherically symmetric Earth attracts an outside body as if all its mass were at its centre, so $r$ is measured from the centre of the Earth, not from the surface.
 **Model answer:** The student uses the height above the surface, although the distance must be measured from the centre of the Earth to the satellite. The correct distance is the radius of the Earth plus the height, about $6378\,\text{km} + 400\,\text{km} \approx 6800\,\text{km}$.
 
@@ -291,7 +291,7 @@ The sum of the products is $19.944 \cdot 10^{14}$, so the mean is $\tfrac{19.944
 **Answer:** the mean is $3.99 \cdot 10^{14}\,\text{m}^3/\text{s}^2$, three significant figures as in the field strengths. Part b: the product corresponds to the quantity $\gamma M$.
 
 Its staying approximately constant shows that $g$ is inversely proportional to the square of the distance from the centre of the Earth. If $g$ is plotted against $\tfrac{1}{(R + h)^2}$, the points lie on a straight line through the origin whose slope is $\gamma M$.
-**Reasonableness:** The products differ from each other by about $0.2\,\%$. With the known values $\gamma M \approx 3.98 \cdot 10^{14}\,\text{m}^3/\text{s}^2$, which corresponds to the mean. The field decreases with height: at a height of $3000\,\text{km}$ it is only less than half of the surface value, because $\left(\tfrac{6378}{9378}\right)^2 \approx 0.46$.
+**Reasonableness:** The products differ from each other by about $0.2\,\%$. The known values give $\gamma M \approx 3.98 \cdot 10^{14}\,\text{m}^3/\text{s}^2$, which corresponds to the mean. The field decreases with height: at a height of $3000\,\text{km}$ it is only less than half of the surface value, because $\left(\tfrac{6378}{9378}\right)^2 \approx 0.46$.
 
 ## fy5-5-L3-04
 **Given:** $g = 9.81\,\text{m/s}^2$, mean radius of the Earth $R = 6371\,\text{km}$, $\gamma = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$; densities of rocks: granite $2700\,\text{kg/m}^3$, basalt $3000\,\text{kg/m}^3$, sandstone $2400\,\text{kg/m}^3$

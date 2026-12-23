@@ -132,7 +132,7 @@ Suora laskee liian jyrkästi, ja $R_\text{s}$ tulee liian suureksi. Lämpenemine
 ### Yleisiä virheitä
 - Pisteet yhdistetään murtoviivaksi tai suora pakotetaan kulkemaan origon kautta, vaikka $U$ ei ole nolla virran ollessa nolla.
 - Kulmakerroin luetaan kahdesta peräkkäisestä mittauspisteestä eikä kaukana toisistaan olevista suoran pisteistä.
-- Kulmakertoimen etumerkki jätetään huomiotta, tai $R_\text{s}$ laskee $U : I$ yksittäisestä mittauksesta, jolloin saadaan ulkoisen vastuksen arvo, ei sisäistä resistanssia.
+- Kulmakertoimen etumerkki jätetään huomiotta, tai $R_\text{s}$ lasketaan $U : I$ yksittäisestä mittauksesta, jolloin saadaan ulkoisen vastuksen arvo, ei sisäistä resistanssia.
 - c-kohdassa vastuksen jännitteeksi otetaan koko lähdejännite $E$ ja unohdetaan sisäisen resistanssin jännitehäviö.
 - Epävarmuudeksi kirjoitetaan mittarin lukematarkkuus $0{,}01\,\text{V}$ sellaisenaan eikä oteta huomioon pisteiden hajontaa eikä systemaattista virhettä.
 

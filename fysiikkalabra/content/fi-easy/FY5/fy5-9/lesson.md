@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Luvussa *Jousivoima ja jousen energia* jousen voima oli $F = -kx$. Voima on suoraan verrannollinen poikkeamaan $x$ tasapainoasemasta. Se osoittaa aina kohti tasapainoasemaa. Tasapainoasema on kohta, jossa kappale on levossa, kun jousi ei vedä eikä työnnä.
+Luvussa *Jousivoima ja jousen energia* jousen voima oli $F = -kx$. Voima on suoraan verrannollinen poikkeamaan $x$ tasapainoasemasta. Se osoittaa aina kohti tasapainoasemaa. Tasapainoasema on kohta, jossa kappale voi pysyä levossa, koska siihen vaikuttavat voimat kumoavat toisensa.
 
 Vedetään kappale sivuun ja päästetään irti. Voima kiihdyttää kappaletta kohti tasapainoasemaa. Tasapainoasemassa voima on nolla, mutta kappaleella on nopeutta. Siksi se jatkaa toiselle puolelle. Siellä voima jarruttaa kappaleen, pysäyttää sen ääriasennossa ja kääntää takaisin. Sama liike toistuu: kappale värähtelee. Kun värähtelyn aiheuttaa harmoninen voima, liikettä sanotaan **harmoniseksi värähtelyksi**.
 
@@ -248,7 +248,7 @@ Toinen virhe on luulla, että suurempi heilahdus kestää kauemmin. Harmonisella
 ## Vaimeneminen
 Todellisissa värähtelijöissä ilmanvastus ja kitka muuttavat osan mekaanisesta energiasta sisäenergiaksi. Silloin energia $E = \tfrac{1}{2}kA^2$ pienenee, ja amplitudi pienenee jakso jaksolta. Tätä sanotaan **vaimenemiseksi**.
 
-Kun vaimeneminen on pientä, jaksonaika pysyy lähes samana kuin ilman vaimenemista. Heilurin jaksonaika riippuu kuitenkin hieman amplitudista. Siksi tarkassa heilurikellossa amplitudin on pysyttävä samana. Kellon paino tai jousi antaa heilurille energiaa vaimenemisen tilalle, ja heilahdukset pidetään pieninä. Silloin kello ei edistä eikä jätätä. Auton iskunvaimentimet taas on tehty vaimentamaan värähtely nopeasti. Niiden ansiosta auto ei jää keinumaan jokaisen kuopan jälkeen.
+Kun vaimeneminen on pientä, jaksonaika pysyy lähes samana kuin ilman vaimenemista. Heilurin jaksonaika riippuu kuitenkin hieman amplitudista. Siksi tarkassa heilurikellossa amplitudin on pysyttävä samana. Kellon paino tai jousi antaa heilurille energiaa vaimenemisen tilalle, ja heilahdukset pidetään pieninä. Silloin amplitudi pysyy lähes samana, eikä kello edistä eikä jätätä. Auton iskunvaimentimet taas on tehty vaimentamaan värähtely nopeasti. Niiden ansiosta auto ei jää keinumaan jokaisen kuopan jälkeen.
 
 <svg data-fig="vaimeneva" viewBox="0 0 600 320" role="img" aria-label="Kaavakuva: vaimenevan värähtelyn paikka x ajan t funktiona. Käyrä heilahtelee tasapainoaseman molemmin puolin, ja sen huiput pienenevät tasaisesti. Katkoviivat huippujen kautta näyttävät, miten amplitudi pienenee. Peräkkäisten huippujen väli eli jaksonaika pysyy lähes samana." style="max-width:100%;font-size:24px">
   <line x1="80" y1="290" x2="80" y2="181" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>

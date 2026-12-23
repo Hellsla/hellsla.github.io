@@ -360,7 +360,7 @@
         },
         {
           "text": "Pallon pinta-ala on $r^2$, joten intensiteetti on $P/r^2$.",
-          "feedback": "Pallon pinta-ala on $4\\pi r^2$, ei $r^2$. Kerroin $4\\pi \\approx 12{,}6$ muuttaa tuloksen yli kymmenesosaan, joten suuruusluokka vaihtuu."
+          "feedback": "Pallon pinta-ala on $4\\pi r^2$, ei $r^2$. Kerroin $4\\pi \\approx 12{,}6$ muuttaa tulosta yli kymmenkertaisesti, joten suuruusluokka vaihtuu."
         },
         {
           "text": "Etäisyys kannattaa sijoittaa senttimetreinä, koska se on tarkempi yksikkö.",

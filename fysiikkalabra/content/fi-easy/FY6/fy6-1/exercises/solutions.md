@@ -87,7 +87,7 @@
 **Muunnokset:** Virrat ovat ampeereina ja ajat sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $Q = 0{,}40\,\text{A}\cdot 20\,\text{s} + 0{,}10\,\text{A}\cdot 30\,\text{s} = 8{,}0\,\text{C} + 3{,}0\,\text{C} = 11\,\text{C}$
 **Vastaus:** $11\,\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta luetuissa virroissa on kaksi.
-**Järkevyys:** Jos virta olisi ollut koko ajan $50\,\text{s}$ suurempi arvo $0{,}40\,\text{A}$, varaus olisi $20\,\text{C}$. Jos virta olisi ollut pienempi arvo $0{,}10\,\text{A}$, varaus olisi $5{,}0\,\text{C}$. Tulos $11\,\text{C}$ on näiden välissä, kuten pitääkin.
+**Järkevyys:** Jos virta olisi ollut koko ajan eli $50\,\text{s}$ suurempi arvo $0{,}40\,\text{A}$, varaus olisi $20\,\text{C}$. Jos virta olisi ollut pienempi arvo $0{,}10\,\text{A}$, varaus olisi $5{,}0\,\text{C}$. Tulos $11\,\text{C}$ on näiden välissä, kuten pitääkin.
 
 ## fy6-1-L3-01
 **Annettu:** pariston varaus $Q = 2{,}0\,\text{Ah}$, lampun virta $I = 0{,}25\,\text{A}$

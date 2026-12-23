@@ -113,7 +113,7 @@
 ## fy6-13-L3-03
 **Annettu:** kapasitanssi $C = 1{,}0\,\text{nF}$, jännite $U = 6{,}0\,\text{kV}$, polystyreenin $\varepsilon_\text{r} = 2{,}6$ ja $E_\text{max} = 24\,\text{MV/m}$, kenttä enintään $\tfrac{1}{2} E_\text{max}$, $\varepsilon_0 = 8{,}854 \cdot 10^{-12}\,\text{F/m}$
 **Kysytty:** levyn pinta-ala $A$ neliösenttimetreinä
-**Periaate:** Levyjen välinen kenttä on $E = \tfrac{U}{d}$. Kenttä saa olla enintään puolet läpilyöntilujuudesta. Siksi eristeen on oltava vähintään niin paksu, että kenttä on tämä raja-arvo. Kun paksuus tunnetaan, levykondensaattorin kaavasta ratkaistaan pinta-ala. Sillä kapasitanssi on haluttu.
+**Periaate:** Levyjen välinen kenttä on $E = \tfrac{U}{d}$. Kenttä saa olla enintään puolet läpilyöntilujuudesta. Siksi eristeen on oltava vähintään niin paksu, että kenttä on tämä raja-arvo. Kun paksuus tunnetaan, levykondensaattorin kaavasta ratkaistaan pinta-ala, jolla kapasitanssi on haluttu.
 **Kaava:** $$\begin{aligned} \tfrac{1}{2} E_\text{max} &= \dfrac{U}{d} \\ d &= \dfrac{2U}{E_\text{max}} \\ C &= \dfrac{\varepsilon_0 \varepsilon_\text{r} A}{d} \\ A &= \dfrac{C d}{\varepsilon_0 \varepsilon_\text{r}} \end{aligned}$$
 **Muunnokset:** $U = 6{,}0\,\text{kV} = 6000\,\text{V}$, $E_\text{max} = 24 \cdot 10^{6}\,\text{V/m}$, $C = 1{,}0 \cdot 10^{-9}\,\text{F}$ ja lopuksi $1\,\text{m}^2 = 100\,\text{cm} \cdot 100\,\text{cm} = 10\,000\,\text{cm}^2$
 **Sijoitus:** $d = \dfrac{2 \cdot 6000\,\text{V}}{24 \cdot 10^{6}\,\text{V/m}} = 5{,}0 \cdot 10^{-4}\,\text{m}$ ja $A = \dfrac{1{,}0 \cdot 10^{-9}\,\text{F} \cdot 5{,}0 \cdot 10^{-4}\,\text{m}}{8{,}854 \cdot 10^{-12}\,\text{F/m} \cdot 2{,}6} \approx 0{,}0217\,\text{m}^2 = 217\,\text{cm}^2$

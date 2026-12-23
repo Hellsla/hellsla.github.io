@@ -628,9 +628,9 @@ The result could be improved, for example, by repeats at each distance, longer d
 **Given:** $L = 103\,\text{dB}$, the reference dose, that is the upper action value $85\,\text{dB}$ for $8\,\text{h}$, the assumed real attenuation of the earplugs $22\,\text{dB} - 10\,\text{dB} = 12\,\text{dB}$, shift $4.0\,\text{h}$
 **Find:** the reference time without protectors and whether the dose of the shift with earplugs stays below the reference dose
 **Principle:** The levels are A-weighted sound pressure levels. With the assumptions of the task (free sound field, A-weighting hardly changes the reading) they are treated as intensity levels. The reference time is the time in which the energy dose corresponding to the upper action value accumulates. It halves for each $3\,\text{dB}$ increase, and the halving holds continuously, so the number of steps $n$ can also be a fraction. Calculate how many steps the level is above the action value. The earplugs reduce the level reaching the ear by their real attenuation.
-**Formula:** $t_\text{v} = \dfrac{8\,\text{h}}{2^{\,n}}$, where $n = \dfrac{L - 85\,\text{dB}}{3\,\text{dB}}$
+**Formula:** $t_\text{ref} = \dfrac{8\,\text{h}}{2^{\,n}}$, where $n = \dfrac{L - 85\,\text{dB}}{3\,\text{dB}}$
 **Conversions:** $1\,\text{h} = 60\,\text{min}$
-**Substitution:** Without protectors $n = \dfrac{103\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = 6$ and $t_\text{v} = \dfrac{8\,\text{h}}{2^6} = 0.125\,\text{h} = 7.5\,\text{min}$. With earplugs the ear receives $103\,\text{dB} - 12\,\text{dB} = 91\,\text{dB}$, so $n = 2$ and $t_\text{v} = \dfrac{8\,\text{h}}{2^2} = 2.0\,\text{h}$.
+**Substitution:** Without protectors $n = \dfrac{103\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = 6$ and $t_\text{ref} = \dfrac{8\,\text{h}}{2^6} = 0.125\,\text{h} = 7.5\,\text{min}$. With earplugs the ear receives $103\,\text{dB} - 12\,\text{dB} = 91\,\text{dB}$, so $n = 2$ and $t_\text{ref} = \dfrac{8\,\text{h}}{2^2} = 2.0\,\text{h}$.
 **Answer:** Without hearing protectors the reference dose would accumulate in front of the stage in only about $7.5\,\text{min}$. With the real attenuation of the earplugs the reference time is $2.0\,\text{h}$, so the earplugs are not enough for a four-hour shift: the dose would be twice the reference dose.
 **Reasonableness:** With the manufacturer's attenuation $22\,\text{dB}$ the ear would receive $81\,\text{dB}$, below the reference level $85\,\text{dB}$, and the dose would have stayed below the reference dose. The difference shows how much the fitting of the protector matters.
 
@@ -638,9 +638,9 @@ The result could be improved, for example, by repeats at each distance, longer d
 **Given:** $L_1 = 103\,\text{dB}$ at $r_1 = 10\,\text{m}$; $r_2 = 25\,\text{m}$; real attenuation of the earplugs $12\,\text{dB}$
 **Find:** the noise level $L_2$ at the new place and whether the dose with earplugs stays below the reference dose
 **Principle:** The loudspeaker tower is a point source, so the intensity is inversely proportional to the square of the distance. The level reaching the ear with earplugs is compared with the reference level for four hours.
-**Formula:** $L_2 = L_1 + 10\,\text{dB} \cdot \lg\left(\dfrac{r_1}{r_2}\right)^2$ and $t_\text{v} = \dfrac{8\,\text{h}}{2^{\,n}}$
+**Formula:** $L_2 = L_1 + 10\,\text{dB} \cdot \lg\left(\dfrac{r_1}{r_2}\right)^2$ and $t_\text{ref} = \dfrac{8\,\text{h}}{2^{\,n}}$
 **Conversions:** Not needed.
-**Substitution:** $L_2 = 103\,\text{dB} + 10\,\text{dB} \cdot \lg\left(\dfrac{10\,\text{m}}{25\,\text{m}}\right)^2 \approx 103\,\text{dB} - 8\,\text{dB} = 95\,\text{dB}$. With earplugs the ear receives $95\,\text{dB} - 12\,\text{dB} = 83\,\text{dB}$, so $n = \dfrac{83\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} \approx -0.67$ and $t_\text{v} = \dfrac{8\,\text{h}}{2^{-0.67}} \approx 12.7\,\text{h}$.
+**Substitution:** $L_2 = 103\,\text{dB} + 10\,\text{dB} \cdot \lg\left(\dfrac{10\,\text{m}}{25\,\text{m}}\right)^2 \approx 103\,\text{dB} - 8\,\text{dB} = 95\,\text{dB}$. With earplugs the ear receives $95\,\text{dB} - 12\,\text{dB} = 83\,\text{dB}$, so $n = \dfrac{83\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} \approx -0.67$ and $t_\text{ref} = \dfrac{8\,\text{h}}{2^{-0.67}} \approx 12.7\,\text{h}$.
 **Answer:** At the new place the noise level is about $95\,\text{dB}$.
 
 With earplugs the ear receives about $83\,\text{dB}$, at which the reference time is about $13\,\text{h}$, so the dose of a four-hour shift stays below the reference dose when the earplugs are worn for the whole shift.
@@ -654,9 +654,9 @@ The $83\,\text{dB}$ reaching the ear stays below the limit value $87\,\text{dB(A
 **Given:** level $95\,\text{dB}$ without earplugs for a total of $4 \cdot 15\,\text{min} = 1.0\,\text{h}$, $83\,\text{dB}$ with earplugs for $3.0\,\text{h}$, reference time at the level $83\,\text{dB}$ $12.7\,\text{h}$ (part c)
 **Find:** the dose of the noise exposure of the shift as a percentage of the reference dose
 **Principle:** The dose accumulates from the periods: the share of each period in the reference dose is its duration divided by the reference time at the same level. The shares are added.
-**Formula:** $D = \dfrac{t_1}{t_\text{v,1}} + \dfrac{t_2}{t_\text{v,2}}$, where $t_\text{v} = \dfrac{8\,\text{h}}{2^{\,n}}$
+**Formula:** $D = \dfrac{t_1}{t_\text{ref,1}} + \dfrac{t_2}{t_\text{ref,2}}$, where $t_\text{ref} = \dfrac{8\,\text{h}}{2^{\,n}}$
 **Conversions:** $1\,\text{h} = 60\,\text{min}$
-**Substitution:** At the level $95\,\text{dB}$ $n = \dfrac{10\,\text{dB}}{3\,\text{dB}} \approx 3.33$ and $t_\text{v,1} = \dfrac{8\,\text{h}}{2^{3.33}} \approx 0.794\,\text{h} \approx 48\,\text{min}$. The dose is $D = \dfrac{1.0\,\text{h}}{0.794\,\text{h}} + \dfrac{3.0\,\text{h}}{12.7\,\text{h}} \approx 1.26 + 0.24 = 1.50$.
+**Substitution:** At the level $95\,\text{dB}$ $n = \dfrac{10\,\text{dB}}{3\,\text{dB}} \approx 3.33$ and $t_\text{ref,1} = \dfrac{8\,\text{h}}{2^{3.33}} \approx 0.794\,\text{h} \approx 48\,\text{min}$. The dose is $D = \dfrac{1.0\,\text{h}}{0.794\,\text{h}} + \dfrac{3.0\,\text{h}}{12.7\,\text{h}} \approx 1.26 + 0.24 = 1.50$.
 **Answer:** The noise exposure of the shift is about $150\,\%$ of the reference dose, so it exceeds the reference dose. Almost the whole dose accumulates in the hour without earplugs.
 **Reasonableness:** If the earplugs were in the ears all the time, the dose would be only $4.0\,\text{h} : 12.7\,\text{h} \approx 31\,\%$. Without the earplugs the level is $12\,\text{dB}$, that is four $3\,\text{dB}$ steps, higher, so an hour without earplugs corresponds to $2^4 = 16$ hours with earplugs.
 
@@ -664,9 +664,9 @@ The $83\,\text{dB}$ reaching the ear stays below the limit value $87\,\text{dB(A
 **Given:** $L = 103\,\text{dB}$ at $10\,\text{m}$, real attenuation of the ear defenders $25\,\text{dB}$, shift $4.0\,\text{h}$
 **Find:** the dose given by the ear defenders, a recommendation and the limitations of the model
 **Principle:** The level reaching the ear is the noise level minus the attenuation. The dose is the duration of the shift divided by the reference time at this level. The recommendation compares the results of parts b–e.
-**Formula:** $D = \dfrac{t}{t_\text{v}}$, where $t_\text{v} = \dfrac{8\,\text{h}}{2^{\,n}}$ and $n = \dfrac{L - 25\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}}$
+**Formula:** $D = \dfrac{t}{t_\text{ref}}$, where $t_\text{ref} = \dfrac{8\,\text{h}}{2^{\,n}}$ and $n = \dfrac{L - 25\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}}$
 **Conversions:** Not needed.
-**Substitution:** The ear receives $103\,\text{dB} - 25\,\text{dB} = 78\,\text{dB}$, so $n = \dfrac{78\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} \approx -2.33$, $t_\text{v} = \dfrac{8\,\text{h}}{2^{-2.33}} \approx 40\,\text{h}$ and $D = \dfrac{4.0\,\text{h}}{40.3\,\text{h}} \approx 0.099$.
+**Substitution:** The ear receives $103\,\text{dB} - 25\,\text{dB} = 78\,\text{dB}$, so $n = \dfrac{78\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} \approx -2.33$, $t_\text{ref} = \dfrac{8\,\text{h}}{2^{-2.33}} \approx 40\,\text{h}$ and $D = \dfrac{4.0\,\text{h}}{40.3\,\text{h}} \approx 0.099$.
 **Answer:** With the ear defenders the dose is about $10\,\%$ of the reference dose.
 
 I recommend ear defenders through which a radio can be listened to: they need not be taken off, and according to part d even a short break without protectors multiplies the dose.
@@ -680,7 +680,7 @@ The loudspeaker tower is not a point source, so the level decreases more slowly 
 The noise level varies with the songs, and the average does not tell about strong peaks.
 
 In addition the real attenuation of the protectors and the sensitivity of people's hearing vary, so staying below the reference dose does not guarantee the safety of hearing, and the exposure should be kept clearly below it.
-**Reasonableness:** The ear defenders attenuate $13\,\text{dB}$ more than the earplugs do in reality, that is a little over four $3\,\text{dB}$ steps: the dose decreases to about $2^{4.33} \approx 20$ times smaller than the $200\,\%$ of part b, to about $10\,\%$.
+**Reasonableness:** The ear defenders attenuate $13\,\text{dB}$ more than the earplugs do in reality, that is a little over four $3\,\text{dB}$ steps: the dose decreases to about one twentieth ($2^{4.33} \approx 20$) of the $200\,\%$ of part b, to about $10\,\%$.
 
 ### Yleisiä virheitä
 - In part a the intensity is calculated from the formula $I = I_0 \cdot 10^{L}$ without dividing the level by ten.
@@ -690,6 +690,6 @@ In addition the real attenuation of the protectors and the sensitivity of people
 - The attenuation is subtracted from the decibels twice, or the reference time is doubled in the wrong direction.
 
 ### Hyväksytään myös
-- The reference time calculated with the formula $t_\text{v} = 8\,\text{h} \cdot 2^{(85\,\text{dB} - L)/(3\,\text{dB})}$.
+- The reference time calculated with the formula $t_\text{ref} = 8\,\text{h} \cdot 2^{(85\,\text{dB} - L)/(3\,\text{dB})}$.
 - In part c the justification by comparing the level reaching the ear with the reference level for four hours, $88\,\text{dB}$.
 - In part e another justified recommendation, when it rests on the calculated doses and names at least two limitations of the model.

@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "The capacitor as two charged plates: capacitance as the ratio of charge to voltage, the structure of a parallel-plate capacitor and the effect of a dielectric, energy as the area under the (Q, U) graph, charging and discharging qualitatively, and dielectric strength; the model explains why a flash charges slowly and flashes quickly.",
   "learn": [
-    "calculate the charge and capacitance of a capacitor, and the capacitance of a parallel-plate capacitor from its dimensions.",
+    "calculate the charge and capacitance of a capacitor, and the capacitance of a parallel-plate capacitor from its dimensions and dielectric.",
     "calculate the energy of a capacitor and explain how a dielectric changes the charge, the voltage and the energy.",
     "describe the charging and discharging of a capacitor and estimate the maximum allowed voltage from the dielectric strength."
   ],

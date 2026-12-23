@@ -1106,7 +1106,7 @@
           "id": "d",
           "kind": "calc",
           "points": 4,
-          "text": "Asentajalta putoaa jakoavain niin, että se yhdistää akuston navat ennen sulaketta. Arvioi oikosulkuvirta ja sen aiheuttamat vaarat. Oikosulku tarkoittaa, että akun navat yhdistyvät johtimella, jonka resistanssi on lähes nolla.\n\nAkuston nimellisjännite on noin $51\\,\\text{V}$. Tasajännitteen suojajänniteraja on $120\\,\\text{V}$. Suojajänniteraja on jännite, jota pienempi jännite ei yleensä aiheuta vaarallista sähköiskua kuivissa oloissa. Miksi nimellisjännitteen vertaaminen suojajänniterajaan ei yksin riitä arvioimaan akuston käsittelyn turvallisuutta?",
+          "text": "Asentajalta putoaa jakoavain niin, että se yhdistää akuston navat ennen sulaketta. Arvioi oikosulkuvirta ja sen aiheuttamat vaarat. Oikosulku tarkoittaa, että akun navat yhdistyvät johtimella, jonka resistanssi on lähes nolla.\n\nAkuston nimellisjännite on noin $51\\,\\text{V}$. Tasajännitteen suojajänniteraja on $120\\,\\text{V}$. Miksi nimellisjännitteen vertaaminen suojajänniterajaan ei yksin riitä arvioimaan akuston käsittelyn turvallisuutta?",
           "answer": {
             "value": 6400,
             "unit": "A",

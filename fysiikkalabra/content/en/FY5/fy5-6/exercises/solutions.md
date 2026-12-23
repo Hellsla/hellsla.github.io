@@ -109,7 +109,7 @@ The rotation period of Mars is almost the same as that of the Earth, but its mas
 **Substitution:** $v_1 = \sqrt{\dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6.771 \cdot 10^{6}\,\text{m}}} = 7671.03\,\text{m/s}$, $v_2 = \sqrt{\dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6.769 \cdot 10^{6}\,\text{m}}} = 7672.17\,\text{m/s}$, so $\Delta v = 7672.17\,\text{m/s} - 7671.03\,\text{m/s} = 1.13\,\text{m/s}$
 **Answer:** The orbital speed increases by about $1.13\,\text{m/s}$. Three significant figures as in the mass of the Earth $5.97 \cdot 10^{24}\,\text{kg}$: the altitudes are here treated as exact values of the model, because the task gives no measurement uncertainty for them.
 
-The difference $2\,\text{km}$ of altitudes measured to the nearest kilometre would have only one significant figure, and the result would be about $1\,\text{m/s}$.
+The difference of $2\,\text{km}$ between altitudes measured to the nearest kilometre would have only one significant figure, and the result would be about $1\,\text{m/s}$.
 **Reasonableness:** The radius decreases by only $2\,\text{km}$, about $0.03\,\%$, so the change in speed is small: $1.13\,\text{m/s}$ is about $0.015\,\%$ of the speed $7671\,\text{m/s}$, which fits such a small change in radius. The sign is positive, although the air brakes the station: the orbit descends, and lower down gravity requires a greater speed.
 
 ## fy5-6-L3-03

@@ -109,7 +109,7 @@ Tasaisella kääntämisellä ei ole nostotyössä juuri merkitystä. Äkillinen 
 - e-kohdassa kulman saa myös piirtämällä voimat mittakaavaan, kun normaalikiihtyvyys on laskettu oikein. Vastaukseksi hyväksytään $0{,}6^\circ$.
 
 ### Yleisiä virheitä
-- Momentit lasketaan tornin pystysuoran kääntöakselin suhteen. Pystysuorat painot eivät kuitenkaan kierrä puomia sen ympäri. Painojen momentit lasketaan vaakasuoran momenttiakselin A suhteen.
+- Ajatellaan, että momentit lasketaan tornin pystysuoran kääntöakselin suhteen. Pystysuorat painot eivät kuitenkaan kierrä puomia sen ympäri. Painojen momentit lasketaan vaakasuoran momenttiakselin A suhteen.
 - Puomin oma paino unohdetaan, tai sen momentti lasketaan puomin päästä eikä painopisteestä.
 - Momenttien kiertosuunnat sekoitetaan, jolloin vastapaino ja puomin paino lasketaan samaan suuntaan.
 - b-kohdassa raja tulkitaan niin, että kokonaismomentin pitää olla nolla. Silloin kärjen kuormaksi saadaan vain $42\,000\,\text{kg}\cdot\text{m} : 40\,\text{m} \approx 1{,}1\,\text{t}$.
@@ -370,9 +370,9 @@ Pystysuorassa jousessa paino vain siirtää tasapainoasemaa. Siksi poikkeama mit
 - b-kohdassa kulmakertoimet $1{,}95\text{–}2{,}02\,\text{s}^2/\text{kg}$ ja niistä lasketut jousivakiot $19{,}5\text{–}20{,}2\,\text{N/m}$ hyväksytään. Myös laskimen tai taulukkolaskennan suoran sovitus ($19{,}9\,\text{N/m}$) hyväksytään.
 - a-kohdan kuvaajan voi piirtää myös suureista $m$ ja $T^2$ niin, että massa on gramma-asteikolla. Silloin b-kohdassa yksikkö pitää muuttaa.
 - c-kohdassa poikkeaman voi selittää myös massan systemaattisella virheellä (esimerkiksi punnuksen koukun massa puuttuu). Selityksen pitää olla perusteltu, ja siinä pitää todeta, että massan vakiosuuruinen lisäys ei muuta kulmakerrointa.
-- d-kohdassa massattoman jousen mallilla laskettu $v_\text{max} \approx 0{,}45\,\text{m/s}$ saa kaksi pistettä: energiaperiaatteen pisteen (ensimmäinen kriteeri ilman tehollista massaa) ja yhtälön pisteen (massana $m$). Tuloksen piste edellyttää tehtävän mukaista mallia.
+- d-kohdassa massattoman jousen mallilla laskettu $v_\text{max} \approx 0{,}45\,\text{m/s}$ saa kaksi pistettä, kun opiskelija kertoo jättävänsä jousen massan huomiotta ja perustelee oletuksen: energiaperiaatteen pisteen (ensimmäinen kriteeri ilman tehollista massaa) ja yhtälön pisteen (massana $m$). Tuloksen piste edellyttää tehtävän mukaista mallia.
 
-Opiskelijan pitää kertoa, että hän jättää jousen massan huomiotta, ja perustella oletus. Myös c-kohdan leikkauskohdasta saatu lisämassa $14\,\text{g}$ hyväksytään. Sillä tulos on sama $0{,}43\,\text{m/s}$.
+Myös c-kohdan leikkauskohdasta saatu lisämassa $14\,\text{g}$ hyväksytään. Sillä tulos on sama $0{,}43\,\text{m/s}$.
 
 ### Yleisiä virheitä
 - Kuvaajaksi piirretään $(m, T)$-kuvaaja, ja sen kaarevaan pisteistöön sovitetaan suora.

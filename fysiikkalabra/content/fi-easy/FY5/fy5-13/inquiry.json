@@ -396,7 +396,7 @@
           "feedback": "Tämä kuvaa kielen toista ominaistaajuutta. Silloin kielessä on kaksi silmukkaa ja keskellä solmu. Perustaajuudella silmukoita on yksi, joten kielen pituus on vain puolet aallonpituudesta."
         },
         {
-          "text": "Kielen pituus on puolet aallonpituudesta, ja kielen päät ovat kuvut.",
+          "text": "Kielen pituus on puolet aallonpituudesta, ja kielen päät ovat kupuja.",
           "figure": "fy5-13/opt-free",
           "feedback": "Kiinnitetyt päät eivät pääse liikkumaan, joten niissä on aina solmu. Kupu on paikka, jossa liike on suurin. Perustaajuudella se on kielen keskellä."
         },

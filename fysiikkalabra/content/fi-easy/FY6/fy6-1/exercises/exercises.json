@@ -219,7 +219,7 @@
     {
       "id": "fy6-1-L2-05",
       "level": 2,
-      "text": "Taulukossa on esimerkkitiedot. Ne ovat mittaus lampun läpi kulkevasta virrasta. Lamppu on kulahtaneessa paristossa, ja virta heikkenee ajan kuluessa. Virta on mitattu $10\\,\\text{s}$:n välein.\n\na) Arvioi, kuinka suuri varaus kulkee lampun läpi $60\\,\\text{s}$:n aikana. Oleta, että virta muuttuu tasaisesti jokaisella $10\\,\\text{s}$:n välillä. Silloin välin keskivirta on välin päiden virtojen keskiarvo.\n\nb) Laske virran keskiarvo koko $60\\,\\text{s}$:n ajalta.\n\nc) Lampun jälkeiseen johtoon kytketään toinen ampeerimittari. Mitä se näyttää hetkellä $30\\,\\text{s}$? Miksi?\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
+      "text": "Taulukossa on esimerkkitiedot. Ne ovat mittaus lampun läpi kulkevasta virrasta. Lamppu on kytketty kulahtaneeseen paristoon, ja virta heikkenee ajan kuluessa. Virta on mitattu $10\\,\\text{s}$:n välein.\n\na) Arvioi, kuinka suuri varaus kulkee lampun läpi $60\\,\\text{s}$:n aikana. Oleta, että virta muuttuu tasaisesti jokaisella $10\\,\\text{s}$:n välillä. Silloin välin keskivirta on välin päiden virtojen keskiarvo.\n\nb) Laske virran keskiarvo koko $60\\,\\text{s}$:n ajalta.\n\nc) Lampun jälkeiseen johtoon kytketään toinen ampeerimittari. Mitä se näyttää hetkellä $30\\,\\text{s}$? Miksi?\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
       "kind": [
         "data",
         "reasoning"

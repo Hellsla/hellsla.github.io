@@ -126,7 +126,7 @@
   {
    "id": "fy5-3-L1-10",
    "level": 1,
-   "text": "The figure shows a carousel seen from above. The carousel makes one revolution in $5.0\\,\\text{s}$. Read the distance of the point $B$ from the centre from the figure. What is the orbital speed of the point $B$?",
+   "text": "The figure shows a carousel seen from above. The carousel makes one revolution in $5.0\\,\\text{s}$. Read the distance of the point $B$ from the centre from the figure. What is the speed of the point $B$?",
    "answer": 2.262,
    "unit": "m/s",
    "tolerance": 0.02,
@@ -303,7 +303,7 @@
   {
    "id": "fy5-3-L2-08",
    "level": 2,
-   "text": "The carousel in the figure rotates steadily and makes $20\\,\\tfrac{1}{\\text{min}}$. Read the distances of the points $A$ and $B$ from the centre from the figure. How much greater is the orbital speed of the point $B$ than that of the point $A$?",
+   "text": "The carousel in the figure rotates steadily and makes $20\\,\\tfrac{1}{\\text{min}}$. Read the distances of the points $A$ and $B$ from the centre from the figure. How much greater is the speed of the point $B$ than that of the point $A$?",
    "answer": 2.513,
    "unit": "m/s",
    "tolerance": 0.02,

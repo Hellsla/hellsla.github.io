@@ -184,7 +184,7 @@ The kettle alone ($8.7\,\text{A}$) fits in the circuit, but no other device fits
 ## fy6-15-L2-07
 **Given:** fuse $16\,\text{A}$, touch voltage $U = 230\,\text{V}$, resistance of the current path $R = 2.00\,\text{k}\Omega$
 **Find:** a) the error in the student's claim and the device that cuts off a small current; b) the current $I$ through the body in milliamperes
-**Principle:** A fuse protects the cable from overheating, and its rated current is tens of amperes. The current through a person is tens or hundreds of milliamperes, that is, hundreds of times smaller, so the fuse does not notice it at all.
+**Principle:** A fuse protects the cable from overheating, and its rated current is of the order of ten amperes. The current through a person is tens or hundreds of milliamperes, that is, hundreds of times smaller, so the fuse does not notice it at all.
 
 The small current flowing through a person is cut off by the residual current device, which trips at a fault current of about $30\,\text{mA}$. The current through the body is obtained from Ohm's law.
 **Formula:** $U = RI$, so $I = \dfrac{U}{R}$
@@ -200,7 +200,7 @@ The current through the body is cut off by the residual current device.
 The current $115\,\text{mA}$ is over twice the limit for the danger of ventricular fibrillation, $50\,\text{mA}$, and also many times the tripping current of the residual current device, $30\,\text{mA}$, so the residual current device would trip.
 
 ## fy6-15-L2-08
-**Given:** from the graph the total power $P(t)$ of the circuit; rated current of the fuse $I_\text{s} = 16\,\text{A}$, voltage $U = 230\,\text{V}$
+**Given:** from the graph the total power $P(t)$ of the circuit; rated current of the fuse $I_\text{f} = 16\,\text{A}$, voltage $U = 230\,\text{V}$
 **Find:** the current $I$ in the circuit wiring at the highest total power, in amperes
 **Principle:** The devices of the circuit are in parallel at the same voltage, so the current in the circuit wiring is the total power divided by the voltage. The current is largest when the total power is largest, so we look for the highest point of the graph.
 **Reading the graph:** The power is a step function. The steps are $1000\,\text{W}$, $3000\,\text{W}$, $4000\,\text{W}$, $2000\,\text{W}$ and $3500\,\text{W}$. The highest step is between $10$ and $16\,\text{min}$, and its value is on a gridline, $P_\text{max} = 4000\,\text{W}$.
@@ -211,7 +211,7 @@ The current $115\,\text{mA}$ is over twice the limit for the danger of ventricul
 **Reasonableness:** The largest allowed power of the circuit is $230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W}$. The steps $1000\,\text{W}$, $3000\,\text{W}$, $2000\,\text{W}$ and $3500\,\text{W}$ are below it, but $4000\,\text{W}$ is above, and $4000\,\text{W} : 230\,\text{V} \approx 17\,\text{A}$ is slightly over $16\,\text{A}$. The excess is short and small, so the fuse does not necessarily trip at once.
 
 ## fy6-15-L2-09
-**Given:** from the source material ([the notice of Tukes](https://tukes.fi/-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia), in Finnish): the title of the notice, “Do not use a solar panel that plugs into a socket”; from the task the power $P = 800\,\text{W}$, the voltage $U = 230\,\text{V}$, the power calculated as for a direct voltage, the rated current of the fuse $I_\text{s} = 16\,\text{A}$ and the fact that a web shop sells such panels
+**Given:** from the source material ([the notice of Tukes](https://tukes.fi/-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia), in Finnish): the title of the notice, “Do not use a solar panel that plugs into a socket”; from the task the power $P = 800\,\text{W}$, the voltage $U = 230\,\text{V}$, the power calculated as for a direct voltage, the rated current of the fuse $I_\text{f} = 16\,\text{A}$ and the fact that a web shop sells such panels
 **Find:** a) the kind of system the notice warns about, the dangers it names and the direction of the energy transfer; b) the current $I$ in amperes that corresponds to the power; c) how an electric shock and overheating can arise and how large a current can flow in a part of the circuit wiring; d) an evaluation of the claim
 **Principle:** The mains voltage $230\,\text{V}$ is an alternating voltage. The power is calculated with $P = UI$ as for a direct voltage.
 
@@ -230,7 +230,7 @@ The inverter of the panel feeds energy in the opposite direction, through the so
 
 Assume that the socket of the panel is between the board and the other devices of the circuit. The current of the panel does not flow through the fuse, but after the panel it flows in the same cable as the current from the board.
 
-When the devices take a lot of power, the current in this part of the cable can be $$\begin{aligned} I_\text{j} &= I_\text{s} + I \\ &= 16\,\text{A} + 3.478\,\text{A} \\ &\approx 19.5\,\text{A} \end{aligned}$$ without the rated current of the fuse being exceeded.
+When the devices take a lot of power, the current in this part of the cable can be $$\begin{aligned} I_\text{c} &= I_\text{f} + I \\ &= 16\,\text{A} + 3.478\,\text{A} \\ &\approx 19.5\,\text{A} \end{aligned}$$ without the rated current of the fuse being exceeded.
 
 A conductor heats with the power $P = RI^2$, so the heating power is $\left(\dfrac{19.478\,\text{A}}{16\,\text{A}}\right)^2 \approx 1.48$ times that at the current $16\,\text{A}$ for which the fuse was chosen.
 
@@ -293,7 +293,7 @@ Farther away the curve levels off: the voltage between $4.0\,\text{m}$ and $6.0\
 ## fy6-15-L3-04
 **Given:** resistance of the conductors $R = 0.40\,\Omega$; from the table the currents $I = 4.0$; $8.0$; $12.0$; $16.0\,\text{A}$ and the rises in temperature $\Delta T = 2.1$; $7.6$; $17.2$; $30.4\,\text{K}$; limit of the insulation $\Delta T_\text{max} = 50\,\text{K}$
 **Find:** a) the slope $k$ in the unit $\text{K/W}$; b) the current $I_\text{max}$ at which the rise in temperature is $50\,\text{K}$, in amperes; c) whether the $16\,\text{A}$ and $25\,\text{A}$ fuses are enough
-**Principle:** In the resistance of a conductor a thermal power $P = RI^2$ is produced (chapter *Electric power and heating of a resistor*). When the temperature has settled, the cord gives off to the surroundings the same power that is produced in it, and the measurement shows the rise in temperature growing with the power.
+**Principle:** In the resistance of a conductor a thermal power $P = RI^2$ is produced (chapter *Electric power and the heating of a resistor*). When the temperature has settled, the cord gives off to the surroundings the same power that is produced in it, and the measurement shows the rise in temperature growing with the power.
 
 If the points $(P, \Delta T)$ lie on a straight line through the origin, $\Delta T = kP$, that is, the rise in temperature is directly proportional to the power.
 
