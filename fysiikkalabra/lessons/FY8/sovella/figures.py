@@ -2,7 +2,7 @@
 solutions.md. One task figure (the oxygen atom's three lowest levels for the aurora task, no transitions drawn) and the
 two model graphs of the GM tube task (data as in answers.py)."""
 import math
-from figlib import Fig, Axes, INK, MUTED, WHITE, COLD, HEAT, HOT, IRON, n, fi
+from figlib import Fig, Axes, INK, MUTED, COLD, fi
 
 # fy8-s3 data (answers.py): distances (cm), pulses in 1,0 min, background 112 pulses in 5,0 min
 RS = [2.0, 3.0, 4.0, 5.0, 6.0, 8.0, 10.0, 14.0, 20.0]
@@ -81,48 +81,10 @@ def linearised():
     return f.svg()
 
 
-# ---- the distances of task fy8-s3 b: source to window r, window to the effective detection point d (no value of d)
-DEPTH = "#7048e8"
-
-
-def gm_distance():
-    """fy8-s3 b: etäisyys r lähteestä ikkunaan, d ikkunasta teholliseen havaintokohtaan. d:n arvoa ei näytetä."""
-    f = Fig("fy8-s3-gm", 368, "Periaatekuva, ei mittakaavassa. Vasemmalla pieni cesium-137-lähde, oikealla GM-putki, jonka "
-            "vasemmassa päässä on ikkuna. Säteily leviää lähteestä ja osuu ikkunaan. Havaitseminen tapahtuu keskimäärin "
-            "putken sisällä, tehollisessa havaintokohdassa ikkunan takana. Mittanauha näyttää etäisyyden r lähteestä ikkunaan, "
-            "etäisyyden d ikkunasta havaintokohtaan ja niiden summan r + d.")
-    sx, wx, ex, y = 80.0, 320.0, 420.0, 130.0
-    for dy in (-60, -30, 0, 30, 60):
-        k = 1.0
-        x1, y1 = sx + (wx - sx) * k, y + dy * .9
-        ang = math.atan2(y1 - y, x1 - sx)
-        f.arrow(sx + 26 * math.cos(ang), y + 26 * math.sin(ang), sx + 232 * math.cos(ang), y + 232 * math.sin(ang), HEAT, 2.5, 12)
-    f.circle(sx, y, 20, "#ffe3c4", HEAT, 3); f.circle(sx, y, 6, HOT)
-    f.rect(wx, y - 62, 240, 124, "#e9ecef", INK, 3, 10)
-    f.line(wx, y - 56, wx, y + 56, COLD, 8)
-    f.line(wx + 20, y, wx + 230, y, IRON, 4)
-    f.circle(ex, y, 10, DEPTH, WHITE, 2)
-    f.tex(sx, 40, r"\text{lähde}", "middle")
-    f.tex(wx, 40, r"\text{ikkuna}", "middle", COLD)
-    f.tex(470, 40, r"\text{GM-putki}", "middle")
-    f.tex(ex + 4, y - 34, r"\text{havaintokohta}", "middle", DEPTH, bg=True)
-
-    def dim(x1, x2, yy, lab, col=INK):
-        f.line(x1, yy, x2, yy, col, 2.5)
-        for x in (x1, x2): f.line(x, yy - 9, x, yy + 9, col, 2.5)
-        f.tex((x1 + x2) / 2, yy - 18, lab, "middle", col)
-    f.tex(590, 346, r"\text{ei mittakaavassa}", "end", MUTED)
-    for x in (sx, wx, ex): f.line(x, y + 24 if x != wx else y + 62, x, 318 if x != wx else 250, MUTED, 1.5, "5 5")
-    dim(sx, wx, 248, "r"); dim(wx, ex, 248, "d", DEPTH)
-    dim(sx, ex, 316, r"r + d", DEPTH)
-    return f.svg()
-
-
-FIGURES = {"fy8-s1-levels": oxygen_levels, "fy8-s3-inv": inverse_square, "fy8-s3-lin": linearised, "fy8-s3-gm": gm_distance}
+FIGURES = {"fy8-s1-levels": oxygen_levels, "fy8-s3-inv": inverse_square, "fy8-s3-lin": linearised}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "fy8-s1-levels": "safe: the oxygen atom's levels 0, 1,97 and 4,19 eV without transitions (task fy8-s1)",
     "fy8-s3-inv": "reveals: the model graph of task fy8-s3 a (R against 1/r² bends below the origin line)",
     "fy8-s3-lin": "reveals: the model graph of task fy8-s3 b (the linearised fit and d = 1,3 cm)",
-    "fy8-s3-gm": "reveals: the effective detection point lies behind the window (the conclusion of task fy8-s3 a); d is not given",
 }

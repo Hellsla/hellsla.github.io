@@ -383,7 +383,6 @@
      "id": "b",
      "kind": "graph",
      "points": 5,
-     "figure": "fy8-sovella/fy8-s3-gm",
      "text": "Opettaja huomauttaa, että GM-putken herkkä tilavuus on ikkunan takana. Malli voi olla pätevä, jos etäisyydeksi otetaan $r + d$, missä $d$ on ikkunan ja putken tehollisen havaintokohdan välimatka. Muodosta aineistosta kuvaaja, jonka pisteiden tämän mallin mukaan pitäisi olla suoralla, ja määritä siitä $d$.",
      "answer": {
       "value": 1.3,
