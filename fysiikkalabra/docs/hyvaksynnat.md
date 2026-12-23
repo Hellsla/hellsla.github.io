@@ -521,6 +521,9 @@ Opettajan vastaus sanatarkasti (kysymykseen, mitä "Vahvistan" koskee): "Hyväks
 | 899 | FY5: työmelun toiminta-arvot (fy5-16) ja tehtävä fy5-17-L2-09 | Sama tiedosto, kohdat 7 ja 8 muodossa UUSI. | Opettajan sana kuten rivillä 895: "Hyväksyn". Kohdat 7 ja 8. |
 | 900 | FY6: kokeen 7 d poikkeama, Sovella 3 c pisteytys ja kolme turvallisuuslausetta (fy6-1, fy6-13, fy6-15-L3-02) | Sama tiedosto, kohdat 9–13 muodossa UUSI. | Opettajan sana kuten rivillä 895: "Hyväksyn". Kohdat 9–13. |
 | 901 | Kertauskortti "Vesivoimalan teho": määritelmä (#2038) | Sama tiedosto, kohta 14; en samansisältöisenä. | Opettajan sana kuten rivillä 895: "Hyväksyn". Kohta 14. |
+| 902 | FY7 luku 6: induktiokuvan värit | `docs/audits/2026-12-23-hyvaksyntanippu-7/KOHDAT.md`, kohta A; `kuvat/fy7-6-induktio-ennen-jalkeen-1280.png` ja `-360.png` (f0fb8d69). | Opettajan sana koordinaattorin chatissa 23.12.2026 noin klo 17.40 (Suomen aikaa), kysymykseen "Hyväksytkö kohdat A, B ja C?": "Hyväksyn". Kohta A. |
+| 903 | FY8: fy8-7-L3-01, vastausraja | Sama tiedosto, kohta B: mallivastaus "vähintään 1,9 J", hyväksytään 1,80–1,91 J. Korvaa rivin 873 kohdan "raja 6 %". | Opettajan sana kuten rivillä 902: "Hyväksyn". Kohta B. |
+| 904 | FY9 Säilymislait, Sovella 7 d ja 8 b: ei vastausruutua | Sama tiedosto, kohta C. Korvaa näiltä osin rivin 873. Muutos `scripts/practice.py`:hin (LONG_CHECK_SKIP) omassa PR:ssä. | Opettajan sana kuten rivillä 902: "Hyväksyn". Kohta C. |
 
 
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-11-28 1–30, docs/hyvaksynnat.md`. Kohdat 1–29: PR #907; kohta 30: PR #903. Tarkistus: kirjattava suomenkielinen teksti on merkki merkiltä taulukon uusi-sarakkeen mukainen (näissä teksteissä ei sisältötiivistettä).
