@@ -58,7 +58,8 @@
           ],
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "I determined the slope from two marked points far apart on the line or with the line fit of a calculator.",
+              "tag": "graph",
               "points": 1,
               "detail": "The slope $\\tfrac{\\Delta U}{\\Delta I} \\approx -1.2\\,\\text{V/A}$ has been read from two points of the drawn line that are far apart, for example $(0.10\\,\\text{A};\\ 4.48\\,\\text{V})$ and $(0.60\\,\\text{A};\\ 3.88\\,\\text{V})$, not from adjacent measurement points."
             },
@@ -70,7 +71,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$R_\\text{int} = \\tfrac{0.60\\,\\text{V}}{0.50\\,\\text{A}}$ and $E = 4.48\\,\\text{V} + R_\\text{int} \\cdot 0.10\\,\\text{A}$, or the intercept read from the line."
+              "detail": "$R_\\text{int} = \\tfrac{0.60\\,\\text{V}}{0.50\\,\\text{A}}$ and $E = 4.48\\,\\text{V} + R_\\text{int} \\cdot 0.10\\,\\text{A}$, or the intercept read from the line. Or: the values directly from the fit."
             },
             {
               "key": "units_precision",
@@ -349,14 +350,14 @@
           },
           "criteria": [
             {
-              "text": "I used the principle of energy, in which the work $qU$ of the field becomes kinetic energy, and wrote the assumption that weight and air resistance are left out.",
+              "text": "I used the energy principle or the acceleration given by the force and wrote the assumption that weight and air resistance are left out.",
               "tag": "transfer",
               "points": 1
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "$q U = \\tfrac{1}{2} m v^2$, so $v = \\sqrt{\\tfrac{2 q U}{m}}$; $U$ is the potential difference between the nozzle plate and the workpiece."
+              "detail": "$q U = \\tfrac{1}{2} m v^2$, so $v = \\sqrt{\\tfrac{2 q U}{m}}$; $U$ is the potential difference between the nozzle plate and the workpiece. Or: $a = \\tfrac{F}{m}$ and $v = \\sqrt{2ad}$."
             },
             {
               "key": "calculation",
@@ -496,19 +497,19 @@
           ],
           "criteria": [
             {
-              "text": "I calculated the energy transferred to the flash by subtracting the energy after the flash from the energy before it, not from the voltage change $\\Delta U$ alone.",
+              "text": "I calculated the transferred energy or its share using the squares of the voltages, not only the change in voltage $\\Delta U$.",
               "tag": "transfer",
               "points": 1
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "$\\Delta W = \\tfrac{1}{2} C U_1^2 - \\tfrac{1}{2} C U_2^2$"
+              "detail": "$\\Delta W = \\tfrac{1}{2} C U_1^2 - \\tfrac{1}{2} C U_2^2$ Or: share $= 1 - \\left(\\tfrac{U_2}{U_1}\\right)^2$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\\begin{aligned} W_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\cdot (220\\,\\text{V})^2 \\\\ &= 7.99\\,\\text{J} \\end{aligned}$$ and $$\\begin{aligned} \\Delta W &= 14.85\\,\\text{J} - 7.99\\,\\text{J} \\\\ &= 6.86\\,\\text{J} \\end{aligned}$$."
+              "detail": "$$\\begin{aligned} W_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\cdot (220\\,\\text{V})^2 \\\\ &= 7.99\\,\\text{J} \\end{aligned}$$ and $$\\begin{aligned} \\Delta W &= 14.85\\,\\text{J} - 7.99\\,\\text{J} \\\\ &= 6.86\\,\\text{J} \\end{aligned}$$. Or: $\\Delta W = 0.462 \\cdot 14.85\\,\\text{J} = 6.86\\,\\text{J}$."
             },
             {
               "text": "I compared the share of the energy (about $46\\,\\%$) with the drop in voltage (about $27\\,\\%$) and wrote that the energy depends on the square of the voltage.",

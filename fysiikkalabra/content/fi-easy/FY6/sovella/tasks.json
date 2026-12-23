@@ -58,7 +58,8 @@
           ],
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "Määritin kulmakertoimen suoralta kahdesta pisteestä, jotka ovat kaukana toisistaan ja merkitty näkyviin. Tai määritin sen laskimen suoran sovituksella.",
+              "tag": "graph",
               "points": 1,
               "detail": "Kulmakerroin $\\tfrac{\\Delta U}{\\Delta I} \\approx -1{,}2\\,\\text{V/A}$ on luettu piirretyn suoran kahdesta pisteestä, jotka ovat kaukana toisistaan. Pisteet ovat esimerkiksi $(0{,}10\\,\\text{A};\\ 4{,}48\\,\\text{V})$ ja $(0{,}60\\,\\text{A};\\ 3{,}88\\,\\text{V})$. Kulmakerrointa ei ole luettu vierekkäisistä mittauspisteistä."
             },
@@ -70,7 +71,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$R_\\text{s} = \\tfrac{0{,}60\\,\\text{V}}{0{,}50\\,\\text{A}}$ ja $E = 4{,}48\\,\\text{V} + R_\\text{s} \\cdot 0{,}10\\,\\text{A}$ tai leikkauskohta luettuna suoralta."
+              "detail": "$R_\\text{s} = \\tfrac{0{,}60\\,\\text{V}}{0{,}50\\,\\text{A}}$ ja $E = 4{,}48\\,\\text{V} + R_\\text{s} \\cdot 0{,}10\\,\\text{A}$ tai leikkauskohta luettuna suoralta. Tai: arvot suoraan sovituksesta."
             },
             {
               "key": "units_precision",
@@ -349,14 +350,14 @@
           },
           "criteria": [
             {
-              "text": "Käytin energiaperiaatetta: sähkökentän työ $qU$ muuttuu liike-energiaksi. Kirjoitin oletuksen, että paino ja ilmanvastus jätetään pois.",
+              "text": "Käytin energiaperiaatetta tai voiman antamaa kiihtyvyyttä. Kirjoitin oletuksen, että paino ja ilmanvastus jätetään pois.",
               "tag": "transfer",
               "points": 1
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "$q U = \\tfrac{1}{2} m v^2$, josta $v = \\sqrt{\\tfrac{2 q U}{m}}$. Tässä $U$ on suutinlevyn ja työkappaleen potentiaaliero."
+              "detail": "$q U = \\tfrac{1}{2} m v^2$, josta $v = \\sqrt{\\tfrac{2 q U}{m}}$. Tässä $U$ on suutinlevyn ja työkappaleen potentiaaliero. Tai: $a = \\tfrac{F}{m}$ ja $v = \\sqrt{2ad}$."
             },
             {
               "key": "calculation",
@@ -496,19 +497,19 @@
           ],
           "criteria": [
             {
-              "text": "Laskin salamaan siirtyneen energian kondensaattorin energian muutoksena ennen salamaa ja sen jälkeen. En käyttänyt pelkkää jännitteen muutosta $\\Delta U$.",
+              "text": "Laskin siirtyneen energian tai sen osuuden jännitteiden neliöiden avulla. En käyttänyt pelkkää jännitteen muutosta $\\Delta U$.",
               "tag": "transfer",
               "points": 1
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "$\\Delta W = \\tfrac{1}{2} C U_1^2 - \\tfrac{1}{2} C U_2^2$"
+              "detail": "$\\Delta W = \\tfrac{1}{2} C U_1^2 - \\tfrac{1}{2} C U_2^2$ Tai: osuus $= 1 - \\left(\\tfrac{U_2}{U_1}\\right)^2$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\\begin{aligned} W_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\cdot (220\\,\\text{V})^2 \\\\ &= 7{,}99\\,\\text{J} \\end{aligned}$$ ja $$\\begin{aligned} \\Delta W &= 14{,}85\\,\\text{J} - 7{,}99\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$."
+              "detail": "$$\\begin{aligned} W_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\cdot (220\\,\\text{V})^2 \\\\ &= 7{,}99\\,\\text{J} \\end{aligned}$$ ja $$\\begin{aligned} \\Delta W &= 14{,}85\\,\\text{J} - 7{,}99\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$. Tai: $\\Delta W = 0{,}462 \\cdot 14{,}85\\,\\text{J} = 6{,}86\\,\\text{J}$."
             },
             {
               "text": "Vertasin energian osuutta (noin $46\\,\\%$) jännitteen pienenemiseen (noin $27\\,\\%$). Kirjoitin, että energia riippuu jännitteen neliöstä.",

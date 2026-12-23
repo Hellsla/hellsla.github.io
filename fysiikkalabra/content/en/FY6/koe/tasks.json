@@ -246,12 +246,13 @@
      },
      "criteria": [
       {
-       "key": "graph_read",
+       "text": "I read two points far apart on the line of the resistor, fitted a line with a calculator or calculated the $U : I$ values of the measured points.",
+       "tag": "graph",
        "points": 1,
        "detail": "The slope is read from the line, for example from the points $(0;\\ 0)$ and $(300\\,\\text{mA};\\ 5.4\\,\\text{V})$."
       },
       {
-       "text": "I calculated the resistance as the ratio $R = \\Delta U : \\Delta I$ of the voltage and current differences read from the line.",
+       "text": "I calculated the resistance as the ratio $\\Delta U : \\Delta I$, as the slope of the fitted line or as the mean of the $U : I$ values.",
        "tag": "graph",
        "points": 1
       },
@@ -592,7 +593,7 @@
      },
      "criteria": [
       {
-       "text": "I wrote that the work $eU$ of the electric force becomes kinetic energy: $eU = \\tfrac{1}{2}mv^2$.",
+       "text": "I wrote an equation from which the speed is obtained: $eU = \\tfrac{1}{2}mv^2$, or $a = \\tfrac{eE}{m}$ and $v^2 = 2ad$.",
        "tag": "math",
        "points": 1,
        "detail": "The electric force does work $eU$ on the ion, which changes into kinetic energy: $eU = \\tfrac{1}{2}mv^2$."
@@ -821,7 +822,7 @@
        "points": 1
       },
       {
-       "text": "I compared the currents at the end and at the start and wrote that the voltage drops more than twice as fast at the end.",
+       "text": "I compared the currents at the end and at the start with numbers and linked the comparison to the fact that the voltage falls faster at the end.",
        "tag": "concept",
        "points": 1
       }
@@ -964,7 +965,8 @@
      },
      "criteria": [
       {
-       "key": "graph_read",
+       "text": "I read the slope from a point far from the origin on a line through the origin (or from two points), or I fitted the line with the method of least squares.",
+       "tag": "graph",
        "points": 1,
        "detail": "The slope $\\approx 5.6 \\cdot 10^{-6}\\,\\text{N} \\cdot \\text{m}^2$, for example from the point $(400\\,\\text{m}^{-2};\\ 2.24\\,\\text{mN})$ of the line."
       },
@@ -1235,17 +1237,17 @@
      ],
      "criteria": [
       {
-       "text": "I calculated the current in the $12.8\\,\\text{V}$ pack, about $390\\,\\text{A}$, and wrote that it exceeds the fuse rating, $125\\,\\text{A}$.",
+       "text": "I calculated the current in the $12.8\\,\\text{V}$ battery bank, about $390\\,\\text{A}$ (more precisely $470\\,\\text{A}$), and wrote that it exceeds the rated current $125\\,\\text{A}$ of the fuse.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "I calculated that the heating power of the cable becomes $16$ times as large, about $610\\,\\text{W}$.",
+       "text": "I calculated the heating power of the cable, about $610\\,\\text{W}$ (more precisely $870\\,\\text{W}$), and compared it with the result of part c.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "I calculated the internal resistance of the pack, $0.50\\,\\text{m}\\Omega$, and wrote that its heating power stays the same, about $76\\,\\text{W}$.",
+       "text": "I calculated the internal resistance $0.50\\,\\text{m}\\Omega$ of the battery bank and its heating power, about $76\\,\\text{W}$ (more precisely $110\\,\\text{W}$).",
        "tag": "transfer",
        "points": 1
       },

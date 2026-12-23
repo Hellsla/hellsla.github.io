@@ -144,7 +144,7 @@ Warming also changes $R_\text{int}$ during the measurement (usually it makes it 
 
 ### Hyväksytään myös
 - In part a the vertical axis of the graph may start from zero as long as the points and $E$ can be distinguished; then the line may also be extended to the horizontal axis, where $I_\text{sc} = \tfrac{E}{R_\text{int}} \approx 3.8\,\text{A}$. This earns the ticks *I labelled both axes…* (a) and *I drew a straight…* (a).
-- In part b a slope reading of $-1.1\ldots-1.3\,\text{V/A}$ (answer $R_\text{int}$ about $1.1\ldots1.3\,\Omega$) and a source voltage of $4.5\ldots4.7\,\text{V}$ are accepted. A fit made with a calculator or a spreadsheet is also accepted. This earns the ticks *I substituted the values…* (b) and *I wrote the unit…* (b).
+- In part b a slope reading of $-1.1\ldots-1.3\,\text{V/A}$ (answer $R_\text{int}$ about $1.1\ldots1.3\,\Omega$) and a source voltage of $4.5\ldots4.7\,\text{V}$ are accepted. A fit made with a calculator or a spreadsheet is also accepted. This earns the ticks *I determined the slope…* (b), *I wrote the starting…* (b), *I substituted the values…* (b) and *I wrote the unit…* (b).
 - In part d the uncertainty may also be estimated by fitting the extreme lines and reading their slopes. This earns the tick *I wrote a size…* (d).
 
 ### Yleisiä virheitä
@@ -284,7 +284,7 @@ This is part of the reason why the spray widens after the nozzle.
 
 ### Hyväksytään myös
 - In part a the strength of the field may be given in the unit $\text{kV/m}$: $300\,\text{kV/m}$. This earns the tick *I wrote the unit…* (a).
-- Part b may also be solved through the acceleration: $a = \tfrac{F}{m} = 450\,\text{m/s}^2$ and $v = \sqrt{2 a d}$, as long as the solution is based on the force of part a and the distance $0.20\,\text{m}$. This earns the ticks *I wrote the starting…* (b) and *I substituted the values…* (b).
+- Part b may also be solved through the acceleration: $a = \tfrac{F}{m} = 450\,\text{m/s}^2$ and $v = \sqrt{2 a d}$, as long as the solution is based on the force of part a and the distance $0.20\,\text{m}$. This earns the ticks *I used the energy…* (b), *I wrote the starting…* (b), *I substituted the values…* (b) and *I wrote the unit…* (b).
 
 ### Yleisiä virheitä
 - The potential difference $60\,\text{kV}$ is substituted in kilovolts, so the field comes out wrong by a factor of a thousand.
@@ -344,7 +344,7 @@ The calculated current is an idealised order-of-magnitude estimate and not a des
 
 ### Hyväksytään myös
 - In part a the energy may also be calculated with the formula $W = \tfrac{1}{2} Q U$, where $Q = C U = 0.099\,\text{C}$. This earns the ticks *I wrote the starting…* (a) and *I substituted the values…* (a).
-- In part b the fraction may be calculated directly from the ratio of the voltages, $1 - \left(\tfrac{U_2}{U_1}\right)^2$. This earns the tick *I compared the share…* (b).
+- In part b the fraction may be calculated directly from the ratio of the voltages, $1 - \left(\tfrac{U_2}{U_1}\right)^2$. This earns the ticks *I calculated the transferred…* (b), *I wrote the starting…* (b), *I substituted the values…* (b) and *I compared the share…* (b).
 - In part c the result may also be calculated as the ratio of charge and time without a separate calculation of $\Delta Q$: $I = \tfrac{C\,\Delta U}{\Delta t}$. This earns the ticks *I wrote the starting…* (c) and *I substituted the values…* (c).
 
 ### Yleisiä virheitä
