@@ -75,6 +75,7 @@
       "id": "pred-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 2: magneetin kyljessä",
       "justify": true,
       "reveal": {
@@ -85,19 +86,23 @@
       "choices": [
         {
           "text": "Länteen, magneetin suuntaisesti kohti sen etelänapaa.",
+          "figure": "fy7-1/opt-needle-west",
           "correct": true,
           "feedback": "Oikein. Mallin arvoissa neula osoittaa magneetin keskikohdan kohdalla tarkalleen länteen, $\\theta = -90^\\circ$. Kenttäviivat kaartuvat pohjoisnavasta magneetin ympäri etelänapaan, joten magneetin kyljessä ne kulkevat magneetin suuntaisesti pohjoisnavan puolelta etelänavan puolelle."
         },
         {
           "text": "Etelään, suoraan kohti magneetin keskikohtaa.",
+          "figure": "fy7-1/opt-needle-south",
           "feedback": "Magneetin keskikohdassa ei ole napaa, joka vetäisi neulaa. Mallin arvoissa neula osoittaa länteen eli magneetin suuntaisesti: kenttäviivat kaartuvat kyljen ohi pohjoisnavasta etelänapaan."
         },
         {
           "text": "Pohjoiseen, suoraan poispäin magneetista.",
+          "figure": "fy7-1/opt-needle-north",
           "feedback": "Kenttä osoittaa navasta poispäin vain pohjoisnavan lähellä. Kyljessä kenttäviivat kulkevat magneetin suuntaisesti, ja mallin arvoissa neula osoittaa länteen, kohti etelänapaa."
         },
         {
           "text": "Itään, kohti magneetin pohjoisnapaa.",
+          "figure": "fy7-1/opt-needle-east",
           "feedback": "Neulan pohjoispää on itsekin pohjoisnapa, ja samannimiset navat hylkivät toisiaan. Mallin arvoissa neula osoittaa länteen, poispäin magneetin pohjoisnavasta."
         }
       ]
