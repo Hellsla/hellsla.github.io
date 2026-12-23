@@ -60,7 +60,7 @@ def rope_panel(f, x0, y0, fixed, after):
     else:
         f.rect(xe - 3, y0 - 62, 6, 124, METAL_EDGE, rx=3)
         f.add(f'<ellipse cx="{xe}" cy="{y0}" rx="11" ry="5" fill="none" stroke="{INK}" stroke-width="2.5"/>')
-    xc = x0 + (162 if after else 90)
+    xc = x0 + (174 if after else 90)
     sgn = -1 if (fixed and after) else 1
     pts = []
     for i in range(0, 221):
