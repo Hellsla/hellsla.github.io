@@ -14,6 +14,46 @@ def cut(svg, x, y, w, h):
     return re.sub(r'viewBox="[^"]*"', f'viewBox="{x} {y} {w} {h}"', svg, count=1)
 
 
+def moved(draw, arrows, labels=None):
+    """The page's figure with every force arrow starting on the body it acts on (teacher B 815): arrows maps a page arrow
+    (x1, y1, x2, y2) to the slide's, labels maps the place of its label (x, y). Every entry must be used."""
+    labels = labels or {}
+    used, arrow, tex = set(), Fig.arrow, Fig.tex
+
+    def a(f, x1, y1, x2, y2, *args, **kw):
+        k = (x1, y1, x2, y2)
+        if k in arrows: used.add(k); k = arrows[k]
+        return arrow(f, *k, *args, **kw)
+
+    def t(f, x, y, *args, **kw):
+        if (x, y) in labels: used.add((x, y)); x, y = labels[(x, y)]
+        return tex(f, x, y, *args, **kw)
+    Fig.arrow, Fig.tex = a, t
+    try: svg = draw()
+    finally: Fig.arrow, Fig.tex = arrow, tex
+    assert used == set(arrows) | set(labels), set(arrows) | set(labels) - used
+    return svg
+
+
+def testivaraus():
+    return moved(P.testivaraus, {(194, 170, 276, 170): (191, 170, 273, 170), (466, 170, 388, 170): (469, 170, 391, 170)})
+
+
+def plates():
+    return moved(P.levyt, {(x, y + 13, x, y + 54): (x, y + 10, x, y + 51) for x, y in ((212, 138), (408, 178))})
+
+
+def work():
+    return moved(P.tyo, {(330, 134, 330, 194): (330, 130, 330, 190)})
+
+
+def electron():
+    # F starts on the electron; the acceleration may stand beside it
+    ye = 196 - 70 * ((320 - 150) / (530 - 150)) ** 2
+    return moved(P.elektroni, {(312, ye - 14, 312, ye - 60): (320, ye - 10, 320, ye - 60),
+                               (330, ye - 14, 330, ye - 50): (338, ye - 14, 338, ye - 50)}, {(302, ye - 46): (310, ye - 46)})
+
+
 def _plates(f, top, bot, x0=90, x1=510, step=60, marks=11):
     for x in range(x0 + step // 2 + 10, x1, step):
         f.arrow(x, top + 6, x, bot - 6, FIELD, 2.5, 13)
@@ -26,7 +66,7 @@ def title():
             "vihreät kenttäviivat ja positiivinen pallo, johon kohdistuu voima alaspäin.", size=34)
     _plates(f, 115, 325)
     P.charge(f, 300, 195, 1, 20)
-    f.arrow(300, 218, 300, 296, FORCE, 8, 26)
+    f.arrow(300, 213, 300, 296, FORCE, 8, 26)
     f.tex(318, 265, r"\overline{F}", "start", FORCE, 46, 50, True)
     f.tex(548, 220, r"\overline{E}", "middle", FIELD, 46, 50)
     return cut(f.svg(), 30, 50, 560, 340)
@@ -40,7 +80,7 @@ def double():
         x = ox + 122
         P.charge(f, x, 130, 1, 18)
         f.tex(x - 24, 130, "q" if k == 1 else "2q", "end", INK, 36, 48, True)
-        f.arrow(x, 150, x, 150 + 60 * k, FORCE, 8, 24)
+        f.arrow(x, 146, x, 146 + 60 * k, FORCE, 8, 24)
         f.tex(x + 14, 150 + 30 * k, r"\overline{F}" if k == 1 else r"2\overline{F}", "start", FORCE, 40, 56, True)
     return cut(f.svg(), 10, 30, 580, 320)
 
@@ -100,7 +140,7 @@ def purifier():
     P.polyline(f, pts, MUTED, 3, "8 7")
     x, y = 270, 190 + 90 * (4 / 9) ** 2
     P.charge(f, x, y, 1, 16)
-    f.arrow(x, y + 18, x, y + 68, FORCE, 6, 20)
+    f.arrow(x, y + 14, x, y + 68, FORCE, 6, 20)
     f.tex(x + 14, y + 46, r"\overline{F}", "start", FORCE, 38, 46, True)
     for dx in (1, 21, 39):
         f.circle(450 + dx, 281, 9, "#a97a35", INK, 2)
@@ -140,4 +180,5 @@ def drop_fbd():
 
 
 FIGURES = {"title": title, "double": double, "gap": gap, "two-gaps": two_gaps, "electron-start": electron_start,
-           "purifier": purifier, "drop": drop, "drop-fbd": drop_fbd}
+           "purifier": purifier, "drop": drop, "drop-fbd": drop_fbd,
+           "testivaraus": testivaraus, "plates": plates, "work": work, "electron": electron}
