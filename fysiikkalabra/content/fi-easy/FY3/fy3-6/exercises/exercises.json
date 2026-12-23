@@ -4,7 +4,7 @@
       "id": "fy3-6-L1-01",
       "level": 1,
       "core": true,
-      "text": "Kahvinkeittimen säiliöön kaadetaan $1{,}8\\,\\text{kg}$ vettä, jonka lämpötila on $12\\,{}^\\circ\\text{C}$. Keitin lämmittää veden $96\\,{}^\\circ\\text{C}$:seen. Kuinka suuri lämpömäärä veteen siirtyy? Anna vastaus megajouleina.",
+      "text": "Kahvinkeittimen säiliöön kaadetaan $1{,}8\\,\\text{kg}$ vettä, jonka lämpötila on $12\\,{}^\\circ\\text{C}$. Keitin lämmittää veden $96\\,{}^\\circ\\text{C}$:seen. Kuinka suuri lämpömäärä veteen siirtyy? Anna vastaus megajouleina. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "answer": 0.63,
       "unit": "MJ",
       "tolerance": 0.02
@@ -12,7 +12,7 @@
     {
       "id": "fy3-6-L1-02",
       "level": 1,
-      "text": "Valurautainen paistinpannu, jonka massa on $2{,}4\\,\\text{kg}$, nostetaan liedeltä mökin pöydälle. Pannun lämpötila laskee $220\\,{}^\\circ\\text{C}$:sta $25\\,{}^\\circ\\text{C}$:seen. Kuinka suuren lämpömäärän pannu luovuttaa ympäristöön? Anna vastaus kilojouleina.",
+      "text": "Valurautainen paistinpannu, jonka massa on $2{,}4\\,\\text{kg}$, nostetaan liedeltä mökin pöydälle. Pannun lämpötila laskee $220\\,{}^\\circ\\text{C}$:sta $25\\,{}^\\circ\\text{C}$:seen. Kuinka suuren lämpömäärän pannu luovuttaa ympäristöön? Anna vastaus kilojouleina. Pannun ominaislämpökapasiteetti on $450\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "answer": 210,
       "unit": "kJ",
       "tolerance": 0.02
@@ -20,7 +20,7 @@
     {
       "id": "fy3-6-L1-03",
       "level": 1,
-      "text": "Lasten hiekkalaatikossa on $50\\,\\text{kg}$ hiekkaa. Aurinko lämmittää hiekan aamupäivän aikana $14\\,{}^\\circ\\text{C}$:sta $32\\,{}^\\circ\\text{C}$:seen. Kuinka suuri lämpömäärä hiekkaan siirtyy? Anna vastaus kilojouleina.",
+      "text": "Lasten hiekkalaatikossa on $50\\,\\text{kg}$ hiekkaa. Aurinko lämmittää hiekan aamupäivän aikana $14\\,{}^\\circ\\text{C}$:sta $32\\,{}^\\circ\\text{C}$:seen. Kuinka suuri lämpömäärä hiekkaan siirtyy? Anna vastaus kilojouleina. Hiekan ominaislämpökapasiteetti on $800\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "answer": 720,
       "unit": "kJ",
       "tolerance": 0.02
@@ -28,7 +28,7 @@
     {
       "id": "fy3-6-L1-04",
       "level": 1,
-      "text": "Mökin paljussa on $1200\\,\\text{kg}$ vettä. Yön aikana vesi jäähtyy $38{,}0\\,{}^\\circ\\text{C}$:sta $31{,}0\\,{}^\\circ\\text{C}$:seen. Kuinka suuri on veteen siirtyvä lämpömäärä $Q$? Anna vastaus etumerkkeineen megajouleina (negatiivinen $Q$ tarkoittaa, että vesi luovuttaa lämpöä).",
+      "text": "Mökin paljussa on $1200\\,\\text{kg}$ vettä. Yön aikana vesi jäähtyy $38{,}0\\,{}^\\circ\\text{C}$:sta $31{,}0\\,{}^\\circ\\text{C}$:seen. Kuinka suuri on veteen siirtyvä lämpömäärä $Q$? Anna vastaus etumerkkeineen megajouleina (negatiivinen $Q$ tarkoittaa, että vesi luovuttaa lämpöä). Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "answer": -35,
       "unit": "MJ",
       "tolerance": 0.02
@@ -36,7 +36,7 @@
     {
       "id": "fy3-6-L1-05",
       "level": 1,
-      "text": "Kylmälaukkuun laitetaan pakastimesta $0{,}50\\,\\text{kg}$:n jääpussi. Jään lämpötila nousee $-22\\,{}^\\circ\\text{C}$:sta $-4{,}0\\,{}^\\circ\\text{C}$:seen, eikä jää vielä sula. Kuinka suuri lämpömäärä jäähän siirtyy? Anna vastaus kilojouleina.",
+      "text": "Kylmälaukkuun laitetaan pakastimesta $0{,}50\\,\\text{kg}$:n jääpussi. Jään lämpötila nousee $-22\\,{}^\\circ\\text{C}$:sta $-4{,}0\\,{}^\\circ\\text{C}$:seen, eikä jää vielä sula. Kuinka suuri lämpömäärä jäähän siirtyy? Anna vastaus kilojouleina. Jään ominaislämpökapasiteetti on $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "answer": 19,
       "unit": "kJ",
       "tolerance": 0.02
@@ -75,7 +75,7 @@
     {
       "id": "fy3-6-L1-07",
       "level": 1,
-      "text": "Kuparisen kahvipannun massa on $0{,}50\\,\\text{kg}$. Pannu saa liedeltä lämpömäärän $15\\,\\text{kJ}$. Pannusta ei siirry lämpöä ympäristöön. Kuinka monta kelviniä pannun lämpötila nousee?",
+      "text": "Kuparisen kahvipannun massa on $0{,}50\\,\\text{kg}$. Pannu saa liedeltä lämpömäärän $15\\,\\text{kJ}$. Pannusta ei siirry lämpöä ympäristöön. Kuinka monta kelviniä pannun lämpötila nousee? Kuparin ominaislämpökapasiteetti on $385\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "answer": 78,
       "unit": "K",
       "tolerance": 0.02
@@ -83,7 +83,7 @@
     {
       "id": "fy3-6-L1-08",
       "level": 1,
-      "text": "Alumiinisen keittokattilan massa on $0{,}60\\,\\text{kg}$.\n\na) Laske kattilan lämpökapasiteetti $C$.\n\nb) Kuinka suuri lämpömäärä tarvitaan kattilan lämmittämiseen $18\\,{}^\\circ\\text{C}$:sta $78\\,{}^\\circ\\text{C}$:seen? Anna b)-kohdan tulos kilojouleina vastauslaatikkoon.",
+      "text": "Alumiinisen keittokattilan massa on $0{,}60\\,\\text{kg}$. Alumiinin ominaislämpökapasiteetti on $900\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Laske kattilan lämpökapasiteetti $C$.\n\nb) Kuinka suuri lämpömäärä tarvitaan kattilan lämmittämiseen $18\\,{}^\\circ\\text{C}$:sta $78\\,{}^\\circ\\text{C}$:seen? Anna b)-kohdan tulos kilojouleina vastauslaatikkoon.",
       "answer": 32,
       "unit": "kJ",
       "tolerance": 0.02
@@ -154,7 +154,7 @@
     {
       "id": "fy3-6-L2-03",
       "level": 2,
-      "text": "Mökin lämminvesivaraajassa on $80\\,\\text{kg}$ vettä, jonka lämpötila on $9{,}0\\,{}^\\circ\\text{C}$. Varaajan sähkövastus luovuttaa veteen lämpömäärän $15\\,\\text{MJ}$. Mikä on veden loppulämpötila? Lämpöhäviöitä ei oteta huomioon.",
+      "text": "Mökin lämminvesivaraajassa on $80\\,\\text{kg}$ vettä, jonka lämpötila on $9{,}0\\,{}^\\circ\\text{C}$. Varaajan sähkövastus luovuttaa veteen lämpömäärän $15\\,\\text{MJ}$. Mikä on veden loppulämpötila? Lämpöhäviöitä ei oteta huomioon. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "answer": 54,
       "unit": "°C",
       "tolerance": 0.02
@@ -162,7 +162,7 @@
     {
       "id": "fy3-6-L2-04",
       "level": 2,
-      "text": "Saunan lauteilla on lämmennyt alumiininen kauha. Kauhan massa on $0{,}25\\,\\text{kg}$ ja lämpötila $95\\,{}^\\circ\\text{C}$. Kauha pudotetaan kiuluun, jossa on $0{,}40\\,\\text{kg}$ vettä, jonka lämpötila on $18\\,{}^\\circ\\text{C}$. Mikä on veden ja kauhan yhteinen loppulämpötila? Oleta, ettei lämpöä siirry kiuluun eikä ilmaan.",
+      "text": "Saunan lauteilla on lämmennyt alumiininen kauha. Kauhan massa on $0{,}25\\,\\text{kg}$ ja lämpötila $95\\,{}^\\circ\\text{C}$. Kauha pudotetaan kiuluun, jossa on $0{,}40\\,\\text{kg}$ vettä, jonka lämpötila on $18\\,{}^\\circ\\text{C}$. Mikä on veden ja kauhan yhteinen loppulämpötila? Oleta, ettei lämpöä siirry kiuluun eikä ilmaan. Alumiinin ominaislämpökapasiteetti on $900\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "answer": 27,
       "unit": "°C",
       "tolerance": 0.02
@@ -216,7 +216,7 @@
     {
       "id": "fy3-6-L2-06",
       "level": 2,
-      "text": "Kahta nestettä, A ja B, lämmitetään kahdessa samanlaisessa kalorimetrissä. Sähkövastuksen teho on kummassakin sama. Kummassakin on $0{,}40\\,\\text{kg}$ nestettä. Toinen neste on vettä ja toinen öljyä. Lämpötilat mitataan puolen minuutin välein (esimerkkiaineisto). Oleta, että kaikki vastuksen energia siirtyy nesteeseen.\n\na) Kumpi neste on vettä? Perustele.\n\nb) Laske öljyn ominaislämpökapasiteetti käyttämällä veden taulukkoarvoa. Vertaa nesteiden lämpötilan nousua ajassa $120\\,\\text{s}$.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
+      "text": "Kahta nestettä, A ja B, lämmitetään kahdessa samanlaisessa kalorimetrissä. Sähkövastuksen teho on kummassakin sama. Kummassakin on $0{,}40\\,\\text{kg}$ nestettä. Toinen neste on vettä ja toinen öljyä. Lämpötilat mitataan puolen minuutin välein (esimerkkiaineisto). Oleta, että kaikki vastuksen energia siirtyy nesteeseen. Veden ominaislämpökapasiteetin taulukkoarvo on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Kumpi neste on vettä? Perustele.\n\nb) Laske öljyn ominaislämpökapasiteetti käyttämällä veden taulukkoarvoa. Vertaa nesteiden lämpötilan nousua ajassa $120\\,\\text{s}$.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "data",
         "reasoning"
@@ -263,7 +263,7 @@
     {
       "id": "fy3-6-L2-07",
       "level": 2,
-      "text": "Eristettyyn astiaan, jossa on $0{,}50\\,\\text{kg}$ vettä lämpötilassa $20\\,{}^\\circ\\text{C}$, pudotetaan $0{,}20\\,\\text{kg}$:n kuparikappale. Kappaleen lämpötila on $100\\,{}^\\circ\\text{C}$. Astian oma lämpökapasiteetti ja lämpöhäviöt jätetään huomiotta.\n\nOppilaan ratkaisu: ”Lämpötilat tasoittuvat, joten loppulämpötila on alkulämpötilojen keskiarvo: $(100 + 20) : 2 = 60\\,{}^\\circ\\text{C}$.”\n\na) Selitä, miksi oppilaan ratkaisu on väärä.\n\nb) Laske oikea loppulämpötila.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
+      "text": "Eristettyyn astiaan, jossa on $0{,}50\\,\\text{kg}$ vettä lämpötilassa $20\\,{}^\\circ\\text{C}$, pudotetaan $0{,}20\\,\\text{kg}$:n kuparikappale. Kappaleen lämpötila on $100\\,{}^\\circ\\text{C}$. Astian oma lämpökapasiteetti ja lämpöhäviöt jätetään huomiotta.\n\nOppilaan ratkaisu: ”Lämpötilat tasoittuvat, joten loppulämpötila on alkulämpötilojen keskiarvo: $(100 + 20) : 2 = 60\\,{}^\\circ\\text{C}$.” Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Kuparin ominaislämpökapasiteetti on $385\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Selitä, miksi oppilaan ratkaisu on väärä.\n\nb) Laske oikea loppulämpötila.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "error"
       ],
@@ -333,7 +333,7 @@
     {
       "id": "fy3-6-L3-01",
       "level": 3,
-      "text": "Ennen vanhaan savusaunan pesuvesi lämmitettiin pudottamalla kiukaan kuumia kiviä puusaaviin.\n\nSaavissa on $20\\,\\text{kg}$ järvivettä, jonka lämpötila on $10\\,{}^\\circ\\text{C}$. Kiuas on kuumentanut kivet $300\\,{}^\\circ\\text{C}$:een.\n\nKuinka monta kilogrammaa kiviä saaviin on pudotettava, jotta veden lämpötila nousee $40\\,{}^\\circ\\text{C}$:seen? Kivien ominaislämpökapasiteetti on $800\\,\\text{J/(kg}\\cdot\\text{K)}$. Oleta, ettei lämpöä siirry saaviin eikä ilmaan. Oleta myös, ettei vettä höyrysty. Perustele, mikä on kivien loppulämpötila.",
+      "text": "Ennen vanhaan savusaunan pesuvesi lämmitettiin pudottamalla kiukaan kuumia kiviä puusaaviin.\n\nSaavissa on $20\\,\\text{kg}$ järvivettä, jonka lämpötila on $10\\,{}^\\circ\\text{C}$. Kiuas on kuumentanut kivet $300\\,{}^\\circ\\text{C}$:een.\n\nKuinka monta kilogrammaa kiviä saaviin on pudotettava, jotta veden lämpötila nousee $40\\,{}^\\circ\\text{C}$:seen? Kivien ominaislämpökapasiteetti on $800\\,\\text{J/(kg}\\cdot\\text{K)}$. Oleta, ettei lämpöä siirry saaviin eikä ilmaan. Oleta myös, ettei vettä höyrysty. Perustele, mikä on kivien loppulämpötila. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "answer": 12,
       "unit": "kg",
       "tolerance": 0.02
@@ -341,7 +341,7 @@
     {
       "id": "fy3-6-L3-02",
       "level": 3,
-      "text": "Mökin rannassa on matala lahdelma. Sen pinta-ala on $2000\\,\\text{m}^2$ ja keskisyvyys $1{,}2\\,\\text{m}$.\n\nAurinkoisena kesäpäivänä lahden vesi saa auringosta energiaa $18\\,\\text{MJ}$ jokaista pinnan neliömetriä kohti. Kuutiometrissä vettä on $1000\\,\\text{kg}$. Oleta, että energia jää veteen ja vesi sekoittuu tasaisesti.\n\nKuinka monta kelviniä lahden veden lämpötila nousee päivän aikana? Perustele myös, miksi tulos ei riipu lahden pinta-alasta.",
+      "text": "Mökin rannassa on matala lahdelma. Sen pinta-ala on $2000\\,\\text{m}^2$ ja keskisyvyys $1{,}2\\,\\text{m}$.\n\nAurinkoisena kesäpäivänä lahden vesi saa auringosta energiaa $18\\,\\text{MJ}$ jokaista pinnan neliömetriä kohti. Kuutiometrissä vettä on $1000\\,\\text{kg}$. Oleta, että energia jää veteen ja vesi sekoittuu tasaisesti.\n\nKuinka monta kelviniä lahden veden lämpötila nousee päivän aikana? Perustele myös, miksi tulos ei riipu lahden pinta-alasta. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "answer": 3.6,
       "unit": "K",
       "tolerance": 0.02
@@ -349,7 +349,7 @@
     {
       "id": "fy3-6-L3-03",
       "level": 3,
-      "text": "Mökille suunnitellaan lämpövarastoa, johon kesän aurinkolämpöä talletetaan.\n\nVaihtoehtoja on kaksi. Ensimmäinen on $1{,}0\\,\\text{m}^3$ vettä, jonka massa on $1000\\,\\text{kg}$. Toinen on kuiva hiekka, jota on $1600\\,\\text{kg}$ kuutiometrissä. Kummankin varaston lämpötila vaihtelee $20\\,{}^\\circ\\text{C}$:n ja $70\\,{}^\\circ\\text{C}$:n välillä.\n\nKuinka monta kuutiometriä hiekkaa tarvitaan, jotta siihen varastoituu yhtä paljon energiaa kuin vesivarastoon? Perustele, miksi tilavuuksien suhde on pienempi kuin ominaislämpökapasiteettien suhde.",
+      "text": "Mökille suunnitellaan lämpövarastoa, johon kesän aurinkolämpöä talletetaan.\n\nVaihtoehtoja on kaksi. Ensimmäinen on $1{,}0\\,\\text{m}^3$ vettä, jonka massa on $1000\\,\\text{kg}$. Toinen on kuiva hiekka, jota on $1600\\,\\text{kg}$ kuutiometrissä. Kummankin varaston lämpötila vaihtelee $20\\,{}^\\circ\\text{C}$:n ja $70\\,{}^\\circ\\text{C}$:n välillä.\n\nKuinka monta kuutiometriä hiekkaa tarvitaan, jotta siihen varastoituu yhtä paljon energiaa kuin vesivarastoon? Perustele, miksi tilavuuksien suhde on pienempi kuin ominaislämpökapasiteettien suhde. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Hiekan ominaislämpökapasiteetti on $800\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "answer": 3.3,
       "unit": "m³",
       "tolerance": 0.02
@@ -357,7 +357,7 @@
     {
       "id": "fy3-6-L3-04",
       "level": 3,
-      "text": "Kalorimetrissä lämmitetään sähkövastuksella $0{,}50\\,\\text{kg}$ vettä. Teho on koko ajan sama, $200\\,\\text{W}$. Veden lämpötila mitataan minuutin välein (esimerkkiaineisto). Huoneen lämpötila on $20\\,{}^\\circ\\text{C}$. Astian oma lämpökapasiteetti jätetään huomiotta.\n\na) Laske veden ominaislämpökapasiteetti ensimmäisen minuutin mittauksesta. Oleta, että lämpöhäviöt ovat vielä mitättömiä. Vertaa tulosta taulukkoarvoon.\n\nb) Selitä, miksi kuvaaja kaartuu, vaikka teho on vakio. Perustele, miksi ominaislämpökapasiteetti kannattaa sovittaa kuvaajan alkuosaan.\n\nc) Käytä veden taulukkoarvoa ja laske, kuinka suuri keskimääräinen lämpöhäviön teho on välillä $480\\text{–}600\\,\\text{s}$. Anna c)-kohdan tulos watteina vastauslaatikkoon.",
+      "text": "Kalorimetrissä lämmitetään sähkövastuksella $0{,}50\\,\\text{kg}$ vettä. Teho on koko ajan sama, $200\\,\\text{W}$. Veden lämpötila mitataan minuutin välein (esimerkkiaineisto). Huoneen lämpötila on $20\\,{}^\\circ\\text{C}$. Astian oma lämpökapasiteetti jätetään huomiotta. Veden ominaislämpökapasiteetin taulukkoarvo on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Laske veden ominaislämpökapasiteetti ensimmäisen minuutin mittauksesta. Oleta, että lämpöhäviöt ovat vielä mitättömiä. Vertaa tulosta taulukkoarvoon.\n\nb) Selitä, miksi kuvaaja kaartuu, vaikka teho on vakio. Perustele, miksi ominaislämpökapasiteetti kannattaa sovittaa kuvaajan alkuosaan.\n\nc) Käytä veden taulukkoarvoa ja laske, kuinka suuri keskimääräinen lämpöhäviön teho on välillä $480\\text{–}600\\,\\text{s}$. Anna c)-kohdan tulos watteina vastauslaatikkoon.",
       "kind": [
         "data",
         "experiment",
@@ -423,7 +423,7 @@
     {
       "id": "fy3-6-L3-05",
       "level": 3,
-      "text": "Eristämättömässä mukissa on $0{,}300\\,\\text{kg}$ kuumaa vettä. Huoneen lämpötila on $20{,}0\\,{}^\\circ\\text{C}$. Veden lämpötila mitataan kymmenen minuutin välein (esimerkkiaineisto). Mukin lämpökapasiteetti ja haihtuminen jätetään huomiotta. Ehdotetun mallin mukaan veden luovuttama lämpöteho on suoraan verrannollinen veden ja huoneen lämpötilaeroon: $P = k\\,(T_\\text{ka} - T_\\text{huone})$. Tässä $T_\\text{ka}$ on veden lämpötilan keskiarvo tarkasteltavalla välillä.\n\na) Laske veden luovuttama lämpömäärä ja keskimääräinen lämpöteho jokaisella kymmenen minuutin välillä.\n\nb) Laske jokaiselle välille kerroin $k$. Anna ensimmäisen välin $k$ vastauslaatikkoon.\n\nc) Arvioi $k$-arvojen perusteella, sopiiko malli mittauksiin. Perustele, miksi veden jäähtyminen hidastuu.",
+      "text": "Eristämättömässä mukissa on $0{,}300\\,\\text{kg}$ kuumaa vettä. Huoneen lämpötila on $20{,}0\\,{}^\\circ\\text{C}$. Veden lämpötila mitataan kymmenen minuutin välein (esimerkkiaineisto). Mukin lämpökapasiteetti ja haihtuminen jätetään huomiotta. Ehdotetun mallin mukaan veden luovuttama lämpöteho on suoraan verrannollinen veden ja huoneen lämpötilaeroon: $P = k\\,(T_\\text{ka} - T_\\text{huone})$. Tässä $T_\\text{ka}$ on veden lämpötilan keskiarvo tarkasteltavalla välillä. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Laske veden luovuttama lämpömäärä ja keskimääräinen lämpöteho jokaisella kymmenen minuutin välillä.\n\nb) Laske jokaiselle välille kerroin $k$. Anna ensimmäisen välin $k$ vastauslaatikkoon.\n\nc) Arvioi $k$-arvojen perusteella, sopiiko malli mittauksiin. Perustele, miksi veden jäähtyminen hidastuu.",
       "kind": [
         "data",
         "model",
