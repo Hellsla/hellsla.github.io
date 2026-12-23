@@ -2,7 +2,6 @@
 the colours are those of the page's figures (figures.py, whose pieces are called here): positive charges red, negative
 blue, field lines green, energy orange."""
 import re
-import figlib
 from figlib import translate
 import pathlib
 import importlib.util
@@ -165,36 +164,6 @@ def _opt(fid, factor, word):
     f.line(30, base, 280, base, INK, 4)
     f.tex(150, 295, r"\text{%s}" % word, "middle", INK, 44, 300)
     return crop(f.svg(), 0, 0, 310, 330)
-
-# English labels of these figures; the page's own strings come from the chapter's figures.json.
-EN = {
-    '2-kertainen': '2 times',
-    '4-kertainen': '4 times',
-    'Jännite häviää.': 'The voltage vanishes.',
-    'Jännite kasvaa.': 'The voltage increases.',
-    'Jännite pienenee.': 'The voltage decreases.',
-    'Jännite pysyy samana.': 'The voltage stays the same.',
-    'Kaksi kytkentää, joissa levyjen välissä on eriste: vasemmalla lähde on kytkettynä kytkimen ollessa kiinni, oikealla lähde on irrotettu kytkimen ollessa auki.': 'Two circuits with an insulator between the plates: on the left the source is connected with the switch closed, on the right the source is disconnected with the switch open.',
-    'Ladattu levykondensaattori: toisella levyllä varaus plus Q ja toisella miinus Q.': 'A charged parallel plate capacitor: charge plus Q on one plate and minus Q on the other.',
-    'Levykondensaattori: vasemman levyn positiiviset ja oikean levyn negatiiviset varaukset, välissä homogeeninen sähkökenttä.': 'Parallel plate capacitor: positive charges on the left plate and negative on the right, a uniform electric field between them.',
-    'Levykondensaattorin mitat: levyn pinta-ala A ja levyjen välinen etäisyys d.': 'Dimensions of a parallel plate capacitor: plate area A and distance d between the plates.',
-    'Läpilyönti: kun kenttä ylittää eristeen läpilyöntilujuuden, levyjen välillä purkautuu kipinä.': 'Breakdown: when the field exceeds the dielectric strength of the insulator, a spark discharges between the plates.',
-    'Pylväskuvio: energia ennen ja jälkeen, 2-kertainen.': 'Bar chart: energy before and after, 2 times.',
-    'Pylväskuvio: energia ennen ja jälkeen, 4-kertainen.': 'Bar chart: energy before and after, 4 times.',
-    'Pylväskuvio: energia ennen ja jälkeen, puolet.': 'Bar chart: energy before and after, half.',
-    'Pylväskuvio: energia ennen ja jälkeen, sama.': 'Bar chart: energy before and after, the same.',
-    'Sama kondensaattori kahdella jännitteellä: kun jännite kaksinkertaistuu, levyjen varaus ja kentän voimakkuus kaksinkertaistuvat.': 'The same capacitor at two voltages: when the voltage doubles, the charge on the plates and the field strength double.',
-    'häviää': 'vanishes',
-    'irrotettu': 'disconnected',
-    'kasvaa': 'increases',
-    'kytketty': 'connected',
-    'max': 'max',
-    'pienenee': 'decreases',
-    'puolet': 'half',
-    'sama': 'same',
-}
-if figlib.DECIMAL != "{,}":
-    for k, v in EN.items(): figlib.TEXTS.setdefault(k, v)
 
 
 FIGURES = {

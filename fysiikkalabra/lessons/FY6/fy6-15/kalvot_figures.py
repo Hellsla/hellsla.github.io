@@ -3,7 +3,6 @@ this chapter's figures.py."""
 import importlib.util
 import pathlib
 import re
-import figlib
 from figlib import Fig, INK, MUTED, WHITE, RULE_LIGHT, SAND, SAND_LIGHT, SAND_DARK, IRON, ALUMINIUM, HEAT, HOT, COLD, GOOD
 
 _spec = importlib.util.spec_from_file_location("fy615_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -111,23 +110,6 @@ def bird():
     f.line(270, 268, 270, 292, INK, 3); f.line(325, 268, 325, 292, INK, 3)
     f.tex(298, 325, r"\Delta V \approx 0", "middle", w=200)
     return f.svg()
-
-# English labels of these figures; the page's own strings come from the chapter's figures.json.
-EN = {
-    'Kaavakuva: lintu istuu paljaalla 20 kilovoltin johtimella, ja sen molemmat jalat ovat samalla johtimella lähekkäin.': 'Diagram: a bird sits on a bare 20-kilovolt conductor, with both feet close together on the same conductor.',
-    'Kaavakuva: nostokoneen puomi tuodaan lähelle paljasta suurjännitejohdinta, ja valokaari hyppää ilman kosketusta johtimesta puomiin.': 'Diagram: the boom of a crane is brought close to a bare high-voltage conductor, and an electric arc jumps from the conductor to the boom without contact.',
-    'Kaksi sulaketta: 10 ampeerin ryhmässä laitteiden yhteisteho saa olla enintään 2300 wattia ja 16 ampeerin ryhmässä enintään 3680 wattia.': 'Two fuses: on a 10-ampere circuit the total power of the appliances may be at most 2300 watts, and on a 16-ampere circuit at most 3680 watts.',
-    'Kytkentäkaavio: 10 ampeerin sulakkeen takana rinnan silitysrauta 1,6 kilowattia ja pölynimuri 0,90 kilowattia, jännite 230 volttia.': 'Circuit diagram: behind a 10-ampere fuse, an iron of 1.6 kilowatts and a vacuum cleaner of 0.90 kilowatts in parallel, voltage 230 volts.',
-    'Ryhmäjohdon johdin, jonka resistanssi on R: johdossa kulkee virta I ja johto lämpenee.': 'A conductor of a branch circuit with resistance R: a current I flows in the cable and the cable warms up.',
-    'Sama kytkentäkaavio, johon on merkitty kokonaisvirta I ja laitteiden virrat I1 ja I2.': 'The same circuit diagram, marked with the total current I and the appliance currents I1 and I2.',
-    'imuri': 'vacuum',
-    'paljas johdin': 'bare conductor',
-    'puomi': 'boom',
-    'silitysrauta': 'iron',
-    'valokaari': 'arc',
-}
-if figlib.DECIMAL != "{,}":
-    for k, v in EN.items(): figlib.TEXTS.setdefault(k, v)
 
 
 FIGURES = {"title": title, "limits": limits, "cord": cord, "esim": esim, "ratk": ratk, "boom": boom, "bird": bird}

@@ -3,7 +3,6 @@ source, node, meter, current arrowhead), the bird and the colours are those of t
 import re
 import pathlib
 import importlib.util
-import figlib
 from figlib import Fig, INK, MUTED, WHITE, RULE, IRON, METAL_EDGE, ICE
 
 _spec = importlib.util.spec_from_file_location("fy65_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -164,24 +163,6 @@ def two_series():
     P.current_head(f, 320, B, "l")
     f.tex(320, B - 34, "I", "middle", CUR, w=40)
     return crop(f.svg(), 8, 25, 562, 310)
-
-# English labels of these figures; the page's own strings come from the chapter's figures.json.
-EN = {
-    'Haarautumispisteeseen tulee virta 0,80 ampeeria, ja johdin jakautuu kahteen haaraan.': 'A current of 0.80 amperes arrives at a junction, and the wire splits into two branches.',
-    'Kytkentäkaavio: 12 voltin lähde, vastus R1 = 20 ohmia, haarautumispiste B ja rinnan vastukset R2 = 60 ohmia ja R3 = 30 ohmia; miinusnapa on nollakohta.': 'Circuit diagram: a 12-volt source, resistor R1 = 20 ohms, junction B and the parallel resistors R2 = 60 ohms and R3 = 30 ohms; the negative terminal is the zero point.',
-    'Kytkentäkaavio: jännitelähde, vastus R1 ja sen jälkeen rinnan vastukset R2 ja R3. Pääjohtimen virta I1 jakautuu haaravirroiksi I2 ja I3.': 'Circuit diagram: a voltage source, resistor R1 and after it the parallel resistors R2 and R3. The current I1 of the main wire splits into the branch currents I2 and I3.',
-    'Lintu istuu paljaalla suurjännitejohdolla. Jalat ovat saman johtimen kahdessa kohdassa; lähes koko virta kulkee johdinta pitkin.': 'A bird sits on a bare high-voltage line. Its feet are at two points of the same conductor; almost all the current flows along the conductor.',
-    'Paristoon on kytketty sarjaan lamppu ja vastus. Virtamittari ennen lamppua näyttää 0,40 ampeeria; toisen mittarin lukema lampun ja vastuksen välissä kysytään.': 'A lamp and a resistor are connected in series to a battery. An ammeter before the lamp reads 0.40 amperes; the reading of a second meter between the lamp and the resistor is asked for.',
-    'Pisteiden A, B ja F potentiaalit tasoina. Kun nollakohta on miinusnapa, ne ovat 9,0 V, 6,0 V ja 0 V; kun nollakohta on B, ne ovat 3,0 V, 0 V ja miinus 6,0 V. Tasojen väliset erot eivät muutu.': 'The potentials of points A, B and F as levels. With the zero point at the negative terminal they are 9.0 V, 6.0 V and 0 V; with the zero point at B they are 3.0 V, 0 V and minus 6.0 V. The differences between the levels do not change.',
-    'Sama kytkentä ratkaistuna: pisteen B potentiaali 6,0 V, virrat I1 = 0,30 A, I2 = 0,10 A ja I3 = 0,20 A.': 'The same circuit solved: the potential of point B is 6.0 V, the currents I1 = 0.30 A, I2 = 0.10 A and I3 = 0.20 A.',
-    'Yhden silmukan piiri: jännitelähde ja sarjassa vastukset R1 = 20 ohmia ja R2 = 10 ohmia.': 'A single-loop circuit: a voltage source and in series the resistors R1 = 20 ohms and R2 = 10 ohms.',
-    'lamppu': 'lamp',
-    'lähes koko virta': 'almost all the current',
-    'nolla: ': 'zero: ',
-    'vastus': 'resistor',
-}
-if figlib.DECIMAL != "{,}":
-    for k, v in EN.items(): figlib.TEXTS.setdefault(k, v)
 
 
 FIGURES = {"two-series": two_series, "title": title, "junction-080": junction_080, "meters": meters, "zero": zero, "example": example,

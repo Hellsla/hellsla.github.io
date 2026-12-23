@@ -3,7 +3,6 @@ battery, node, current arrow) and their colours are the functions of the page's 
 import re
 import pathlib
 import importlib.util
-import figlib
 from figlib import Fig, INK, MUTED, WHITE, RULE
 
 _spec = importlib.util.spec_from_file_location("fy64_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -198,26 +197,6 @@ def branches():
             f.tex(x0 + I1 * k + I2 * k / 2, y + 81, rf"{I2:.0f}", "middle", INK, w=90)
         step(f, f"r{i}", row)
     return f.svg()
-
-# English labels of these figures; the page's own strings come from the chapter's figures.json.
-EN = {
-    'Kolme pylvästä: kun R2 on 200, 100 tai 50 ohmia, haaravirta I1 on aina 60 mA, I2 on 30, 60 tai 120 mA ja pariston virta niiden summa.': 'Three bars: when R2 is 200, 100 or 50 ohms, the branch current I1 is always 60 mA, I2 is 30, 60 or 120 mA, and the battery current is their sum.',
-    'Kytkentä, jossa R1 on sarjassa rinnakkaisten vastusten R2 ja R3 kanssa, ja sen alla sama kytkentä, jossa R2 ja R3 on korvattu vastuksella R23.': 'A connection with R1 in series with the parallel resistors R2 and R3, and below it the same connection with R2 and R3 replaced by the resistor R23.',
-    'Kytkentäkaavio: 6,0 voltin paristoon on kytketty sarjaan vastukset 10 ohmia ja 20 ohmia.': 'Circuit diagram: resistors of 10 ohms and 20 ohms are connected in series to a 6.0-volt battery.',
-    'Kytkentäkaavio: 6,0 voltin paristoon on kytketty sarjaan vastukset 100 ohmia ja 50 ohmia.': 'Circuit diagram: resistors of 100 ohms and 50 ohms are connected in series to a 6.0-volt battery.',
-    'Kytkentäkaavio: 6,0 voltin paristoon on kytketty vastus R1, 100 ohmia, ja sen rinnalle vastus R2, 100 ohmia.': 'Circuit diagram: a 100-ohm resistor R1 is connected to a 6.0-volt battery, and a 100-ohm resistor R2 in parallel with it.',
-    'Kytkentäkaavio: 9,0 voltin paristoon on kytketty 60 ohmin vastus R1 ja sen kanssa sarjaan rinnakkain vastukset R2, 90 ohmia, ja R3, 45 ohmia.': 'Circuit diagram: a 60-ohm resistor R1 is connected to a 9.0-volt battery, in series with the parallel resistors R2, 90 ohms, and R3, 45 ohms.',
-    'Kytkentäkaavio: vastukset 10 ohmia ja 1000 ohmia on kytketty rinnan paristoon.': 'Circuit diagram: resistors of 10 ohms and 1000 ohms are connected in parallel to a battery.',
-    'Kytkentäkaavio: vastus R1 sarjassa kahden rinnakkaisen vastuksen R2 ja R3 kanssa; virrat I, I2 ja I3.': 'Circuit diagram: resistor R1 in series with two parallel resistors R2 and R3; currents I, I2 and I3.',
-    'Rinnankytkentä, jossa toisen haaran vastus on katkennut: toisen haaran kautta on yhä kulkureitti.': 'A parallel connection in which the resistor of one branch is broken: there is still a path through the other branch.',
-    'Sama kytkentäkaavio, johon on merkitty paristosta lähtevä virta I ja vastuksen R2 läpi kulkeva virta I2.': 'The same circuit diagram, marked with the current I from the battery and the current I2 through resistor R2.',
-    'Sarjaankytkentä, jossa toinen vastus on katkennut: virralla ei ole kulkureittiä.': 'A series connection in which one resistor is broken: there is no path for the current.',
-    'Ylhäällä paristo ja kaksi vastusta sarjassa, alhaalla sama paristo ja yksi vastus R, josta paristo antaa saman virran.': 'Above, a battery and two resistors in series; below, the same battery and one resistor R that draws the same current from the battery.',
-    'Ylhäällä sarjaankytkentä, jossa sama virta I kulkee vastusten R1 ja R2 läpi; alhaalla rinnankytkentä, jossa virta I jakautuu haaravirroiksi I1 ja I2.': 'Above, a series connection in which the same current I flows through resistors R1 and R2; below, a parallel connection in which the current I splits into the branch currents I1 and I2.',
-    'katkos': 'break',
-}
-if figlib.DECIMAL != "{,}":
-    for k, v in EN.items(): figlib.TEXTS.setdefault(k, v)
 
 
 FIGURES = {"mixed-steps": mixed_steps, "both": both, "branches": branches, "title": title, "series-q": series_q, "par-q": par_q, "broken-series": broken_series, "broken-parallel": broken_parallel,

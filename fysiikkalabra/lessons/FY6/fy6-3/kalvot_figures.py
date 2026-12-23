@@ -3,7 +3,6 @@ the page's figures.py; colours as there (conventional current violet)."""
 import re
 import pathlib
 import importlib.util
-import figlib
 from figlib import Fig, Axes, INK, MUTED, WHITE, HEAT, HEAT_LIGHT, COPPER, METAL_EDGE, n
 
 _spec = importlib.util.spec_from_file_location("fy63_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -136,28 +135,6 @@ def res_circuit():
     page.current_arrow(f, 315, B, "left")
     f.tex(315, B + 42, "I = ?", "middle", page.CURRENT, 40, 120)
     return crop(f.svg(), 20, 40, 580, 370)
-
-# English labels of these figures; the page's own strings come from the chapter's figures.json.
-EN = {
-    '(I,U)-kuvaaja: nouseva suora origosta: virta kaksinkertaistuu.': '(I,U) graph: a rising straight line from the origin: the current doubles.',
-    '(I,U)-kuvaaja: origosta lähtevä käyrä, joka jyrkkenee: virta kasvaa alle kaksinkertaiseksi.': '(I,U) graph: a curve from the origin that gets steeper: the current less than doubles.',
-    '(I,U)-kuvaaja: origosta lähtevä käyrä, joka loivenee: virta kasvaa yli kaksinkertaiseksi.': '(I,U) graph: a curve from the origin that levels off: the current more than doubles.',
-    '(I,U)-kuvaaja: pystysuora suora: virta ei muutu.': '(I,U) graph: a vertical line: the current does not change.',
-    'Kaksi johdinta: jatkojohdon paksu kuparijohdin ja paahtimen ohut hehkuva kromnikkelilanka. Molemmissa kulkee virta.': 'Two conductors: the thick copper conductor of an extension cord and the thin glowing nichrome wire of a toaster. Both carry a current.',
-    'Kaksi kuparilankaa: vasemmalla alkuperäinen lanka, jonka pituus on l ja poikkipinta-ala A, alla uusi lanka, jonka pituus on puolet ja poikkipinta-ala kaksinkertainen.': 'Two copper wires: on the left the original wire with length l and cross-sectional area A, below it a new wire with half the length and twice the cross-sectional area.',
-    'Konstantaanilanka, jonka poikkipinta-ala on 0,20 neliömillimetriä ja resistanssi 12 ohmia; pituus l on kysytty.': 'A constantan wire with a cross-sectional area of 0.20 square millimetres and a resistance of 12 ohms; the length l is asked for.',
-    'Kytkentäkaavio: 6,0 voltin paristo, virtamittari ja 12 ohmin vastus sarjassa; virta I on kysytty.': 'Circuit diagram: a 6.0-volt battery, an ammeter and a 12-ohm resistor in series; the current I is asked for.',
-    'Kytkentäkaavio: paristo, virtamittari A1, vastus R ja virtamittari A2 ovat samassa virtapiirissä peräkkäin.': 'Circuit diagram: a battery, ammeter A1, resistor R and ammeter A2 are one after another in the same circuit.',
-    'Pylväskaavio resistiivisyyksistä mittakaavassa: kupari 1,7, rauta 10, konstantaani 50 ja kromnikkeli 110 kertaa kymmenen potenssiin miinus kahdeksan ohmimetriä.': 'Bar chart of resistivities to scale: copper 1.7, iron 10, constantan 50 and nichrome 110 times ten to the power of minus eight ohm metres.',
-    'jatkojohto: paksua kuparia': 'extension cord: thick copper',
-    'konstantaani': 'constantan',
-    'kromnikkeli': 'nichrome',
-    'kupari': 'copper',
-    'paahdin: ohutta kromnikkeliä': 'toaster: thin nichrome',
-    'rauta': 'iron',
-}
-if figlib.DECIMAL != "{,}":
-    for k, v in EN.items(): figlib.TEXTS.setdefault(k, v)
 
 
 FIGURES = {"measure": measure, "wire-l": wire_l, "res-circuit": res_circuit, "title": title, "two-wires": two_wires, "series": series, "rho": rho, "lengths": lengths,

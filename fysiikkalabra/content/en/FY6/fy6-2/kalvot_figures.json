@@ -1,0 +1,21 @@
+{
+ "Jännitemittari V on sarjassa lampun ja vastuksen kanssa, pariston jännite on 4,5 volttia.": "The voltmeter V is in series with the lamp and the resistor; the battery voltage is 4.5 volts.",
+ "Jännitemittari lampun rinnalla näyttää 1,50 V, ja lamppu palaa. Sarjassa lampun kanssa on vastus.": "A voltmeter in parallel with the lamp reads 1.50 V, and the lamp is lit. There is a resistor in series with the lamp.",
+ "Jännitemittari lampun rinnalla. Punainen johto on lampun siinä navassa, joka on kauempana pariston plusnavasta.": "A voltmeter in parallel with the lamp. The red lead is at the lamp terminal that is farther from the positive terminal of the battery.",
+ "Kolme näyttöä: alueella 20 V lukema 1,50 V, alueella 2 V lukema 1,500 V, ja yli alueen menevä jännite näkyy merkintänä OL.": "Three displays: on the 20 V range the reading is 1.50 V, on the 2 V range 1.500 V, and a voltage over the range is shown as OL.",
+ "Lukema 2 on nolla.": "Reading 2 is zero.",
+ "Lukema 2 on pienempi kuin lukema 1.": "Reading 2 is smaller than reading 1.",
+ "Lukema 2 on suurempi kuin lukema 1.": "Reading 2 is greater than reading 1.",
+ "Lukemat 1 ja 2 ovat yhtä suuret.": "Readings 1 and 2 are equal.",
+ "Lukuakselilla lukema x ja sen molemmin puolin virheraja: väli x miinus delta x, x plus delta x.": "On a number line, the reading x with the error limit on both sides: the interval from x minus delta x to x plus delta x.",
+ "Näyttö: alueella 10 A lukema 0,02 A.": "Display: on the 10 A range the reading is 0.02 A.",
+ "Näyttö: alueella 2 V lukema 0,100 V.": "Display: on the 2 V range the reading is 0.100 V.",
+ "Piiri, jossa virtamittari A on sarjassa ja jännitemittari V lampun rinnalla.": "A circuit with the ammeter A in series and the voltmeter V in parallel with the lamp.",
+ "Saman lampun jännite kahdella alueella: 1,50 V alueella 20 V ja 1,500 V alueella 2 V.": "The voltage of the same lamp on two ranges: 1.50 V on the 20 V range and 1.500 V on the 2 V range.",
+ "V, yli alueen": "V, over range",
+ "Virtamittari A on kytketty lampun rinnalle. Sarjassa lampun kanssa on vastus.": "The ammeter A is connected in parallel with the lamp. There is a resistor in series with the lamp.",
+ "Virtamittari näyttää 97,8 mA sekä kohdassa 1 että kohdassa 2.": "The ammeter reads 97.8 mA both at point 1 and at point 2.",
+ "musta": "black",
+ "punainen": "red",
+ "OL": "OL"
+}

@@ -3,7 +3,6 @@ heads and the colours are those of the chapter's own figures.py (called, not cop
 import re
 import pathlib
 import importlib.util
-import figlib
 from figlib import Fig, INK, MUTED, WHITE, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT, GLASS, IRON, n
 
 _spec = importlib.util.spec_from_file_location("fy66_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -181,21 +180,6 @@ def cord():
     page.current_head(f, 380, 110, "r"); page.current_head(f, 280, 300, "l")
     f.tex(280, 345, r"I = 3{,}9\,\text{A}", "middle", CUR, 36, 220)
     return crop(f.svg(), 5, 15, 610, 360)
-
-# English labels of these figures; the page's own strings come from the chapter's figures.json.
-EN = {
-    'Kaksi vesilasia, joissa on vastukset 4 ohmia ja 8 ohmia sekä lämpömittarit.': 'Two glasses of water containing resistors of 4 ohms and 8 ohms, with thermometers.',
-    'Kytkentäkaavio: lisälämmittimen vastukset R1 = 15 ohmia ja R2 = 30 ohmia rinnan 12 voltin akkuun.': 'Circuit diagram: the auxiliary heater resistors R1 = 15 ohms and R2 = 30 ohms in parallel on a 12-volt car battery.',
-    'Kytkentäkaavio: paahtimen johto 0,050 ohmia ja vastuslanka 59 ohmia sarjassa, liitettynä pistorasian 230 volttiin. Molempien läpi kulkee sama virta 3,9 ampeeria.': "Circuit diagram: a toaster's cord of 0.050 ohms and resistance wire of 59 ohms in series, connected to the 230 volts of a socket. The same current of 3.9 amperes flows through both.",
-    'Kytkentäkaavio: vastukset 4 ohmia ja 8 ohmia rinnan 12 voltin jännitelähteeseen.': 'Circuit diagram: resistors of 4 ohms and 8 ohms in parallel on a 12-volt voltage source.',
-    'Kytkentäkaavio: vastukset 4 ohmia ja 8 ohmia sarjassa 12 voltin jännitelähteeseen.': 'Circuit diagram: resistors of 4 ohms and 8 ohms in series on a 12-volt voltage source.',
-    'Kytkentäkaavio: vastukset 4 ohmia ja 8 ohmia sarjassa 12 voltin lähteeseen. Vastuksen 8 ohmia jännitettä U2 ei ole annettu.': 'Circuit diagram: resistors of 4 ohms and 8 ohms in series on a 12-volt source. The voltage U2 across the 8-ohm resistor is not given.',
-    'Sama vastus R kahdesti: ensin virta I ja teho P, sitten virta 3I ja tuntematon teho.': 'The same resistor R twice: first current I and power P, then current 3I and an unknown power.',
-    'johto ': 'cord ',
-    'lanka': 'wire',
-}
-if figlib.DECIMAL != "{,}":
-    for k, v in EN.items(): figlib.TEXTS.setdefault(k, v)
 
 
 FIGURES = {"title": title, "opt-4": opt_4, "opt-8": opt_8, "opt-same": opt_same, "series": series, "series-u": series_u,

@@ -4,7 +4,6 @@ import math
 import re
 import pathlib
 import importlib.util
-import figlib
 from figlib import Fig, INK, MUTED, WHITE, GOOD, GOOD_LIGHT, HEAT, HEAT_LIGHT, SAND_LIGHT, IRON, ALUMINIUM
 
 _spec = importlib.util.spec_from_file_location("fy69_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -161,28 +160,6 @@ def fast():
 def potential():
     """The page's potential graph without the top gridline, which struck through the labels of the four parts."""
     return re.sub(r'<line x1="9[67]" y1="82\.5" x2="500"[^>]*/>', "", P.potential())
-
-# English labels of these figures; the page's own strings come from the chapter's figures.json.
-EN = {
-    'Kenno, jonka lähdejännite on 4,04 V ja sisäinen resistanssi 0,10 ohmia, on kytketty 0,40 ohmin resistanssin kautta laturiin, jonka jännite on 3,6 V.': 'A cell with a source voltage of 4.04 V and an internal resistance of 0.10 ohms is connected through a resistance of 0.40 ohms to a charger with a voltage of 3.6 V.',
-    'Latauspiiri: laturi, resistanssi R ja akku, jonka mallissa ovat lähdejännite E ja sisäinen resistanssi Rs. Virta kulkee laturin plusnavasta akun plusnapaan.': 'Charging circuit: a charger, a resistance R and a battery whose model has the source voltage E and the internal resistance Rs. The current flows from the positive terminal of the charger to the positive terminal of the battery.',
-    'Latauspiiri: laturin jännite 4,20 V, laturin ja johtojen resistanssi 0,15 ohmia, kennon sisäinen resistanssi 0,10 ohmia ja lähdejännite 3,70 V.': 'Charging circuit: charger voltage 4.20 V, resistance of charger and wires 0.15 ohms, internal resistance of the cell 0.10 ohms and source voltage 3.70 V.',
-    'Latausvirta ajan funktiona: virta kasvaa ensin ja pienenee sitten.': 'Charging current as a function of time: the current first increases and then decreases.',
-    'Latausvirta ajan funktiona: virta kasvaa.': 'Charging current as a function of time: the current increases.',
-    'Latausvirta ajan funktiona: virta pienenee, aluksi nopeasti ja sitten hitaammin.': 'Charging current as a function of time: the current decreases, quickly at first and then more slowly.',
-    'Latausvirta ajan funktiona: virta pysyy samana.': 'Charging current as a function of time: the current stays the same.',
-    'Mallin latausvirta ajan funktiona: tyhjä kenno, laturi 4,5 V. Virta on alussa 2,2 A, tunnin kuluttua noin 1,0 A ja juuri ennen täyttymistä 0,60 A, jolloin laturi katkaisee virran.': 'Charging current of the model as a function of time: an empty cell, a 4.5 V charger. The current is 2.2 A at the start, about 1.0 A after an hour and 0.60 A just before the cell is full, when the charger cuts off the current.',
-    'Pylväät: täysi lataus tyhjästä laturin jännitteillä 4,4 V, 4,6 V ja 5,0 V. Akkuun varastoituu joka kerta 7,6 Wh; laturi antaa 8,8 Wh, 9,2 Wh ja 10 Wh.': 'Bars: a full charge from empty with charger voltages of 4.4 V, 4.6 V and 5.0 V. Each time 7.6 Wh is stored in the battery; the charger supplies 8.8 Wh, 9.2 Wh and 10 Wh.',
-    'Sama latauspiiri: virta I kulkee laturin plusnavasta akun plusnapaan.': 'The same charging circuit: the current I flows from the positive terminal of the charger to the positive terminal of the battery.',
-    'Varavirtalähde, 10 000 mAh ja 3,7 V, sekä kannettavan tietokoneen akku, 4000 mAh ja 11,4 V.': 'A power bank, 10,000 mAh and 3.7 V, and a laptop battery, 4000 mAh and 11.4 V.',
-    'akkuun': 'to battery',
-    'kannettava': 'laptop',
-    'sisäenergiaksi': 'to internal energy',
-    'täysi': 'full',
-    'varavirtalähde': 'power bank',
-}
-if figlib.DECIMAL != "{,}":
-    for k, v in EN.items(): figlib.TEXTS.setdefault(k, v)
 
 
 FIGURES = {"potential": potential, "title": title, "ex": example, "ex-i": example_i, "low": low, "it": current, "banks": banks, "fast": fast,

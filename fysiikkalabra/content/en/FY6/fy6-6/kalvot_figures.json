@@ -1,0 +1,11 @@
+{
+ "Kaksi vesilasia, joissa on vastukset 4 ohmia ja 8 ohmia sekä lämpömittarit.": "Two glasses of water containing resistors of 4 ohms and 8 ohms, with thermometers.",
+ "Kytkentäkaavio: lisälämmittimen vastukset R1 = 15 ohmia ja R2 = 30 ohmia rinnan 12 voltin akkuun.": "Circuit diagram: the auxiliary heater resistors R1 = 15 ohms and R2 = 30 ohms in parallel on a 12-volt car battery.",
+ "Kytkentäkaavio: paahtimen johto 0,050 ohmia ja vastuslanka 59 ohmia sarjassa, liitettynä pistorasian 230 volttiin. Molempien läpi kulkee sama virta 3,9 ampeeria.": "Circuit diagram: a toaster's cord of 0.050 ohms and resistance wire of 59 ohms in series, connected to the 230 volts of a socket. The same current of 3.9 amperes flows through both.",
+ "Kytkentäkaavio: vastukset 4 ohmia ja 8 ohmia rinnan 12 voltin jännitelähteeseen.": "Circuit diagram: resistors of 4 ohms and 8 ohms in parallel on a 12-volt voltage source.",
+ "Kytkentäkaavio: vastukset 4 ohmia ja 8 ohmia sarjassa 12 voltin jännitelähteeseen.": "Circuit diagram: resistors of 4 ohms and 8 ohms in series on a 12-volt voltage source.",
+ "Kytkentäkaavio: vastukset 4 ohmia ja 8 ohmia sarjassa 12 voltin lähteeseen. Vastuksen 8 ohmia jännitettä U2 ei ole annettu.": "Circuit diagram: resistors of 4 ohms and 8 ohms in series on a 12-volt source. The voltage U2 across the 8-ohm resistor is not given.",
+ "Sama vastus R kahdesti: ensin virta I ja teho P, sitten virta 3I ja tuntematon teho.": "The same resistor R twice: first current I and power P, then current 3I and an unknown power.",
+ "johto ": "cord ",
+ "lanka": "wire"
+}
