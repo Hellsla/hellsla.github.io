@@ -1,0 +1,99 @@
+/* Lesson slides (work queue 87.20): the named boxes and the sizes for a classroom. Loaded after esitykset/kalvot.css,
+   whose fonts, tokens (light and dark), engine and print rules this builds on. Each box has a colour, a border style,
+   an icon and a name of its own, so the kinds are told apart without colour. */
+:root{--muisti:var(--accent);--esim:var(--hot);--ratk:#135e5a;--tilanne:#4b5563;--ennusta:#7a5200;--kokeile:#245a7a;
+ --q-v:#1971c2;--q-f:#c92a2a;--q-a:#c2440a}
+@media (prefers-color-scheme:dark){:root{--ratk:#6fd0c8;--tilanne:#b4bccb;--ennusta:#f0c56a;--kokeile:#8fc7ea;--q-v:#7cbcff;--q-f:#ff8a80;--q-a:#ffab70}}
+@media print{:root{--ratk:#135e5a;--tilanne:#4b5563;--ennusta:#7a5200;--kokeile:#245a7a;--q-v:#1971c2;--q-f:#c92a2a;--q-a:#c2440a}}
+.katex .qv{color:var(--q-v)}.katex .qa{color:var(--q-a)}.katex .qf{color:var(--q-f)}
+
+.js .stage{width:min(100cqw,100cqh*16/9)}
+.js .slide{font-size:2.05cqw;padding:1em 1.2em .9em}
+.slide h1{font-size:2.35em}
+.slide h2{font-size:1.45em;margin:0}
+.slide .katex{font-size:1.1em}
+.slide .katex-display{margin:.15em 0;text-align:left}.slide .katex-display>.katex{text-align:left}
+.ik{width:1.4em;height:1.4em;flex:none}
+
+/* ---------- the box ---------- */
+.kbox{--c:var(--muisti);flex:1;min-height:0;display:flex;flex-direction:column;gap:.5em;border:.2em solid var(--c);border-radius:.8em;background:var(--surface);padding:.45em .9em .6em;position:relative}
+.bh{display:flex;align-items:center;gap:.7em;min-height:2.2em;padding-right:2.6em}
+.bh h2{flex:1;min-width:0}
+.badge{display:inline-flex;align-items:center;gap:.35em;font:800 .74em/1 var(--sans);letter-spacing:.05em;text-transform:uppercase;color:var(--surface);background:var(--c,var(--kokeile));border-radius:.5em;padding:.45em .7em;flex:none}
+.pen{position:absolute;right:.45em;top:.3em;color:var(--c);line-height:0}.pen .ik{width:2em;height:2em}
+.k-muisti .kbox{--c:var(--muisti)}
+.k-esim .kbox{--c:var(--esim);border-style:solid;border-width:.2em .2em .2em .55em}
+.k-ratk .kbox{--c:var(--ratk);border-style:double;border-width:.42em}
+.k-tilanne .kbox{--c:var(--tilanne);border-width:.1em}
+.k-ennusta .kbox{--c:var(--ennusta);border-style:dashed}
+.cols{gap:1.2em;align-items:stretch}
+.kbox .cols>.stack{justify-content:center;gap:.4em}
+.kbox .stack.one{flex:1;justify-content:center}
+.slide p{margin:0 0 .3em;line-height:1.28}
+.h{font:700 .92em/1.2 var(--sans);color:var(--c);margin:.25em 0 0!important}
+.math{margin:0}
+.sym{margin:.1em 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 .8em;font-size:.9em}
+.sym div{display:flex;gap:.45em;align-items:baseline}.sym dt{font-weight:700}.sym dd{margin:0}
+.ans{margin-top:.2em;font-weight:700}.ans-l{font:800 .74em/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin-right:.5em}
+.ul2{text-decoration:underline double var(--c);text-underline-offset:.28em;text-decoration-thickness:.07em}
+.ul2 .katex{border-bottom:.14em double var(--c);padding-bottom:.08em}
+/* pictures sit on light paper whatever the theme: their labels are dark ink */
+.slide figure{margin:0}
+.kbox .fig{flex:1 1 0;min-height:0;display:flex;align-items:center;justify-content:center}
+.kbox .fig>.sfig,.k-title .sfig{width:100%;height:100%;max-height:100%;background:#fffdf8;border-radius:.5em}
+.sfig text{font-family:var(--sans)}
+.sfig .fig-tex{color:#1f2933}
+.sfig g.f{transform:none}
+.photo img{max-width:100%;max-height:100%;border-radius:.6em;object-fit:cover;width:100%;height:100%}
+
+/* ---------- the four options of a prediction ---------- */
+.opts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:.6em;flex:1;min-height:0}
+.slide .opts li{position:relative;margin:0;padding:0;border:.12em solid var(--line);border-radius:.6em;background:#fffdf8;display:flex;align-items:center;justify-content:center}
+.slide ol.opts>li::before{display:none}
+.opts .sfig{width:100%;height:auto;max-height:100%}
+.opt-k{position:absolute;left:.4em;top:.2em;font:800 1.15em/1 var(--sans);color:#1f2933}
+.has-opts .kbox>.stack.one{justify-content:flex-start;gap:.5em}
+.has-opts .kbox>.stack.one>.opts{flex:1 1 0;max-height:60%}
+.slide ol.opts>li[data-right]{transition:box-shadow .3s}
+.slide:has(.stack.one>p.f.on) ol.opts>li[data-right]{border-color:var(--c,var(--ennusta));box-shadow:0 0 0 .22em var(--ennusta)}
+
+/* ---------- title ---------- */
+.k-title .title-grid{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr);gap:1.2em;align-items:center}
+.k-title .fig{width:100%;height:100%;min-height:0;display:flex;align-items:center}
+.k-title .keys{font-size:1.05em;margin:1em 0 .8em}
+.penline{display:flex;align-items:center;gap:.4em;font-weight:700;color:var(--accent)}
+
+/* ---------- simulation slides ---------- */
+.k-kokeile{--c:var(--kokeile)}
+.slide.k-kokeile{padding:.5em .6em}
+.kh{display:flex;align-items:center;gap:.6em;margin:0 0 .3em}
+.kh h2{font-size:1.2em}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.bare .kh{position:absolute;z-index:2;left:.6em;top:.5em;margin:0}
+.simbox{flex:1;min-height:0;position:relative;border:.16em solid var(--kokeile);border-radius:.6em;overflow:hidden;background:#fff}
+.simbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:auto!important;background:transparent}
+.poster-fig{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:1em}
+.poster-fig .sfig{width:auto;height:100%;max-width:100%}
+.simbox iframe[src]{background:#fff}
+
+/* ---------- reading mode, phone and paper ---------- */
+.kv-read .slide .kbox .fig>.sfig,.kv-read .sfig{height:auto}
+.kv-read .simbox{aspect-ratio:16/9;flex:none}
+@media (max-width:759px){
+ .js .slide{font-size:17px}
+ .opts{grid-template-columns:repeat(2,1fr)}
+ .k-title .title-grid,.cols{display:flex;flex-direction:column}
+ .kbox .fig>.sfig,.k-title .sfig{height:auto}
+ .kbox .fig{flex:none}
+ .simbox{min-height:70vh}
+ .sym{grid-template-columns:1fr}
+}
+@media print{
+ .js .slide,.slide{font-size:2.05cqw}
+ .simbox iframe{display:none}
+ .poster-fig::after{content:"Simulaatio: kokeile näytöllä";position:absolute;bottom:.5em;font:600 .7em var(--sans);color:#474c5b}
+ .slide:has(.opts) ol.opts>li[data-right]{box-shadow:0 0 0 .22em var(--ennusta)}
+}
+
+.notes{display:none}
+.nw{white-space:nowrap}
