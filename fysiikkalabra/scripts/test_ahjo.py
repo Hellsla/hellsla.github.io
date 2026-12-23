@@ -122,7 +122,7 @@ for lang in i18n.languages():
         if c["code"] == "AHJO1":
             units = re.findall(r'<section class="ahjo-unit" id="kokonaisuus-(\d)".*?</section>', m, re.S)
             expect("B 767: every lesson card of Ahjo 1 has its 10 minute timer link",
-                   len(re.findall(r'<a class="ahjo-lcard-timer" href="tyokalut/luokka/(?:en/)?ajastin\.html\?min=10">', m)) == 16)
+                   len(re.findall(r'<a class="ahjo-lcard-timer" href="(?:\.\./)?tyokalut/luokka/(?:en/)?ajastin\.html\?min=10">', m)) == 16)
             cards = re.findall(r'<a class="ahjo-lcard" id="kortti-(\d+)" href="([^"]+)">(.*?)</a>', m, re.S)
             expect(f"{lang} AHJO1: the 16 lessons in five parts ({len(units)}), each a card with its number, picture, what you make and a link",
                    len(units) == len(c["units"]) == 5 and len(cards) == 16 and all('class="ahjo-art"' in x and 'class="ahjo-lcard-t"' in x and 'class="ahjo-lcard-x"' in x for _, _, x in cards)
