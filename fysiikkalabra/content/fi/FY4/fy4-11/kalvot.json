@@ -169,7 +169,16 @@
      "fig": "kalvo/brake-fbd"
     },
     {
-     "math": "\\mu m g = m\\qa{a} \\;\\Rightarrow\\; \\qa{a} = \\mu g"
+     "p": "Kun jarrutetaan niin lujaa kuin pito sallii:",
+     "f": "k"
+    },
+    {
+     "math": "\\mu m g = m\\qa{a} \\;\\Rightarrow\\; \\qa{a} = \\mu g",
+     "f": "k"
+    },
+    {
+     "p": "$\\mu$: renkaiden ja tien välinen kitkakerroin",
+     "f": "k"
     }
    ],
    "notes": "Teoriakalvo. Kitkakerroin μ pätee, kun jarrutetaan niin lujaa kuin pito sallii. Kysy: miksi jarrutusmatka on jäällä pidempi?"
@@ -275,7 +284,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Auto on juuri pysähtynyt seinään.",
+     "p": "Auto on törmännyt seinään ja hidastuu.",
      "f": false
     },
     {

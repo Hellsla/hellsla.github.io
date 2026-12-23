@@ -216,7 +216,7 @@ def tyres():
 
 
 def _cabin(f, y, belted):
-    """A car seen from the side, cut open, just stopped against a wall; floor at y."""
+    """A car seen from the side, cut open, crashed into a wall and still slowing down; floor at y."""
     f.rect(516, y - 262, 40, 294, SAND, INK, 3)
     f.path(f"M40,{y} V{y - 130} Q60,{y - 255} 160,{y - 262} H330 L430,{y - 140} L505,{y - 120} l-14,30 l30,20 l-22,30 l28,16 V{y} Z",
            "#eef0f2", INK, 4)
@@ -231,14 +231,15 @@ def _cabin(f, y, belted):
 
 
 def crash():
-    f = Fig("kal411-crash", 760, "Kaksi autoa, jotka ovat juuri pysähtyneet seinään. Ylemmässä matkustaja on ilman vyötä ja "
-            "liikkuu yhä eteenpäin. Alemmassa vyö on pysäyttänyt matkustajan auton mukana.", size=40)
+    f = Fig("kal411-crash", 760, "Kaksi autoa, jotka ovat törmänneet seinään ja hidastuvat. Ylemmässä matkustaja on ilman vyötä ja "
+            "jatkaa eteenpäin suurella nopeudella. Alemmassa vyöllinen matkustaja hidastuu auton mukana, ja hänen nopeutensa on "
+            "jo selvästi pienempi.", size=40)
     _cabin(f, 330, False)
-    f.arrow(345, 34, 455, 34, VELOCITY, 7, 22); f.tex(485, 32, r"\overline{v}", "middle", VELOCITY, 46)
+    f.arrow(345, 34, 485, 34, VELOCITY, 7, 22); f.tex(515, 32, r"\overline{v}", "middle", VELOCITY, 46)
     f.tex(20, 30, r"\text{ilman vyötä}", "start", INK, 40, 320)
     _cabin(f, 710, True)
     f.tex(20, 405, r"\text{vyössä}", "start", INK, 40, 260)
-    f.tex(430, 405, r"v = 0", "middle", VELOCITY, 42, 180)
+    f.arrow(345, 409, 395, 409, VELOCITY, 7, 22); f.tex(425, 407, r"\overline{v}", "middle", VELOCITY, 46)
     return view(f.svg(), 0, 0, 600, 745)
 
 
@@ -302,9 +303,10 @@ def force_graph():
     ax.line([(0, Fb), (0.10, Fb), (0.10, 0)], VELOCITY, 3)
     ax.area([(0.09, 0), (0.09, Fn), (0.10, Fn), (0.10, 0)], COPPER, 0.6)
     ax.line([(0.09, 0), (0.09, Fn), (0.10, Fn), (0.10, 0)], COPPER, 3)
-    f.tex(ax.X(0.004), ax.Y(30), r"\text{vyössä: } 10\,\text{kN}", "start", VELOCITY, 32, 300, True)
+    f.tex(ax.X(0.052), ax.Y(42), r"\text{vyössä:}", "middle", VELOCITY, 32, 220, True)
+    f.tex(ax.X(0.052), ax.Y(23), r"\text{noin } 10\,\text{kN}", "middle", VELOCITY, 32, 260, True)
     f.tex(ax.X(0.052), ax.Y(88), r"\text{ilman vyötä:}", "middle", COPPER, 32, 260, True)
-    f.tex(ax.X(0.052), ax.Y(68), r"100\,\text{kN}", "middle", COPPER, 32, 180, True)
+    f.tex(ax.X(0.052), ax.Y(68), r"\text{noin } 100\,\text{kN}", "middle", COPPER, 32, 260, True)
     return f.svg()
 
 
