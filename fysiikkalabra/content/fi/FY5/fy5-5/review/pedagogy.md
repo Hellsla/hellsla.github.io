@@ -1,22 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 868be97319692030
+CONTENT-HASH: cd84700621d71f1d
 
 ## Blocking
 
 ## Polish
-- itsearvio/fi.json (fy5-5, shown under "Arvioi, mitä opit") — "Osaan laskea gravitaatiovoiman ja gravitaatiokentän voimakkuuden" counts the field strength as core, the lesson calls it syventävä — "Osaan laskea gravitaatiovoiman Newtonin gravitaatiolain avulla."
-- lesson.md (Kaava, Cavendish sentence) — case error — "Henry Cavendish määritti vuonna 1798 Maan keskitiheyden mittaamalla lyijypallojen välistä heikkoa gravitaatiovuorovaikutusta."
-- meta.json:goals — still lists field strength as core, unlike curriculum.json (syventävänä, teacher 2026-11-15) — copy that wording.
-- Simulation, Koe 2 after Alkutila (capture #38) — the graph holds a point at r = 4 m that the student did not visit — clear the graph after the initial values are set.
-- lesson.md (Ydinajatus, first paragraph) — two ideas (gravitation as universal; its smallness) — split before "Kahden ihmisen".
+- content/fi/FY5/fy5-5/lesson.md:143 — Ungrammatical Cavendish sentence. "Henry Cavendish määritti vuonna 1798 Maan keskitiheyden mittaamalla lyijypallojen välistä heikkoa gravitaatiovuorovaikutusta."
+- content/fi/FY5/fy5-5/inquiry.json:342 (`siirto`, mistake 6378) — Argues with g, which the lesson marks syventävä. Write "koska $F \\propto \\tfrac{1}{r^2}$".
+- assets/sims/fy5/fy5-5/sim.js:75 (`record`) — Koe 2's "Alkutila" leaves a graph point at r = 4,0 m that the student never chose (masses are set before r), although Käyttöohje says points come from visited distances. Record only after all preset values are set, or clear the graph then.
+- assets/sims/fy5/fy5-5/sim.js (force arrows) — At 390 px, Koe 1's start-state forces (83,4 µN) are small red triangles inside the rocks, hard to compare by length. The readout and labels carry the evidence. A longer fixed narrow-layout force scale would help, if it still fits at r = 2 m.
 
 ## Checked
-- Read: the whole packet (lines 1-829); captures contact-1, -2, -3, lab-1280, theory-1280-2, exp-koe-2-390-1. Exercises not judged.
-- Predictions precede evidence; each distractor has its own repairing feedback.
-- Equal forces and the inverse square are built into the model (labelled model values); the readouts still contradict each distractor; the optional Moon test adds real data.
-- Variables controlled: m2 alone in Koe 1, r alone in Koe 2.
-- Field-strength subsection, Moon test and error item match the 2026-11-15 decision (syventävä or optional).
-- Worked example staged, symbolic first, followable.
-- Figures beside their paragraphs, legible at 366 px; forces red, accelerations orange.
-- Opening question answered in Ydinajatus.
-- Phone: sim controls and readout clear, nothing clipped in the captures opened.
+- Slot goals covered: gravitation law, weight, field (marked syventävä), cosmic structures. The opening question is answered.
+- Both predictions precede the evidence; each experiment varies one quantity and its readings discriminate between the options.
+- Pohjatiedot (closed) names prerequisites without answering the predictions.
+- Conclusion asks for reasoning from the recorded tables; option feedback names the misconception.
+- Sim moved at 390 px (m1 = 1 and 10 t, r = 2, 6, 10 m): readings, arrows and graph behave sensibly.
+- Worked example is staged in seven steps and can be followed.
+- Theory figures sit beside their paragraphs at 1280 px; no wall of text.
+- Tarkista and exit ticket test core ideas with followable solutions; workload fits one lesson.

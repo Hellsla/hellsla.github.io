@@ -1,17 +1,21 @@
-VERDICT: FAIL
-CONTENT-HASH: a7ea1911a8aaaa1a
+VERDICT: PASS
+CONTENT-HASH: bc830b2810cc392f
 
 ## Blocking
-- inquiry.json:115 (simulation `assets/sims/fy5/fy5-5/sim.js`) — the arrow scale changes with masses and distance, so the picture contradicts the lesson's relation: in the preview the force arrow at $r = 9\,\text{m}$ (82 µN) is longer than at $3\,\text{m}$ (742 µN), and raising $m_2$ from 2 to 10 t (83 to 417 µN) leaves the arrows about the same length. An S2 student reads "the force stays the same", one of the wrong options of ennuste 2; only the small scale bar says otherwise. — Use a fixed force-arrow scale and update the howto sentence "Mittakaava vaihtuu …". Branch `origin/claude/voimanuolet-fy5-5` already has this change (approval B 911); it is not in this tree.
+None.
 
 ## Polish
-- inquiry.json (tarkistus and self-assessment) — the self-assessment line "Osaan laskea gravitaatiovoiman ja gravitaatiokentän voimakkuuden" includes the part the theory calls "Syventävä osio" — mark the field strength there as syventävä too, if the shared component allows.
+- content/fi-easy/FY5/fy5-5/inquiry.json (koe-2) — puhelimella Koe 2 ja johtopäätös jäävät suljetun "Lisää tutkittavaa" -laatikon sisään (kaappaus stage-tutki-390-2), vaikka neliölaki on luvun ydin — lisää Kokeelle 2 `"core": true`.
+- assets/sims/fy5/fy5-5/sim.js (voimanuolet) — Kokeen 1 alkutilassa (83,4 µN) voimanuolet ovat puhelimella vain muutaman pikselin kärkiä kivien päällä, vaikka nuolia pyydetään vertaamaan — kasvata lyhimmän nuolen vähimmäispituutta tai voima-asteikkoa. Lukuarvot kantavat vertailun.
+- assets/sims/fy5/fy5-5/sim.js (scaleBar) ja lesson.md (kuva planeetat) — koko näytön painike peittää voima-asteikon yksikköä 1280 px:n leveydellä ja Jupiterin arvon "24,8 m/s²" yksikköä 390 px:n leveydellä (stage-selita-390-5) — siirrä janoja ja oikeanpuoleisinta lukua vasemmalle tai alemmas.
+- content/fi-easy/FY5/fy5-5/inquiry.json (ennuste-1) — vain oikeassa vaihtoehdossa ei ole perustelua, mikä voi vihjata vastauksen — "Kumpaankin vaikuttaa yhtä suuri voima, koska voima syntyy niiden yhteisestä vuorovaikutuksesta."
+- content/fi-easy/FY5/fy5-5/lesson.md ("Syventävä osio") — kentän voimakkuus merkitään syventäväksi, vaikka luvun tavoitteet mainitsevat sen ja itsearvioinnissa kysytään sen laskemista — yhtenäistä merkintä tai itsearviointi (opettajan päätös).
 
 ## Checked
-- Read the whole full packet (lines 1–817): lesson text, inquiry, exit ticket, sim spec.
-- Captures: contact sheets 1 and 3. Exercises not judged.
-- Moved $m_2$ and $r$ in the built preview (four states).
-- Predictions precede evidence; the table values of koe 1 and koe 2 (83,4; 742, 185, 82,4 µN) refute the wrong options; feedback repairs the misconceptions.
-- Opening question answered; marking field strength as syventävä follows the teacher's decision of 2026-11-15.
-- Worked example staged and complete; numeric tasks, hints and solutions can be followed.
-- Checks and exit ticket test the core idea; optional parts keep the workload to about one lesson.
+- Alun kysymys saa vastauksen; ennusteet tehdään ennen kokeita.
+- Koe 1 ja Koe 2 pystyvät kumoamaan väärät ennusteet; vakioidut suureet ovat oikein. Simulaatio arvioitu kaappauksista ja koodista (selainajoa ei tehty: Playwright puuttuu).
+- Johtopäätöksen ja selitystehtävän kriteerit ovat havaittavia; työmäärä sopii yhteen tuntiin.
+- Teorian kuvat ovat kappaleidensa yhteydessä ja luettavia; esimerkki etenee vaiheittain.
+- Exit ticket ja Testaa ja arvioi testaavat ydinajatusta; väärät vaihtoehdot saavat korjaavan palautteen.
+- Suomi on selkeää ja sanasto yhtenäistä.
+- Tehtäväsarjaa ei arvioitu (oma tarkastuksensa).

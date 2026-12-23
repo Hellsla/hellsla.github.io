@@ -3,19 +3,19 @@
 // (density 3000 kg/m³, drawn to scale: 40 px per metre), so each attracts as if its mass were at its centre;
 // F = γ m1 m2 / r² on each body, towards the other (Newton III: F1 = F2); the accelerations a1 = F/m1 = γ m2/r² and
 // a2 = F/m2 = γ m1/r². The bodies are shown at one instant (they are not animated: at these accelerations they would
-// move at most about 0,3 mm in a minute), so there is no speed control. Above the bodies the forces (red, one shared
-// scale), below them the accelerations (orange, one shared scale); each scale is a 1-2-5 step chosen so that the
-// longer arrow is 52–130 px, and a bar at the top right shows it. Under the picture a graph of F against r collects a
-// point for every distance visited at the current masses (cleared when a mass changes or by the button).
+// move at most about 0,3 mm in a minute), so there is no speed control. The forces (red) start at the bodies, the accelerations
+// (orange) are below them. Each colour has one fixed scale for all masses and distances (the longest arrow: 10 t and 10 t at
+// 2,0 m), a bar at the top right shows it, and a very small value is drawn as the shortest arrow. Under the picture a graph of
+// F against r collects a point for every distance visited at the current masses (cleared when a mass changes or by the button).
 // simState: m1, m2 (t), r (m), F1, F2 (µN), a1, a2 (nm/s²), Fr2 (µN·m²), npts, uF (µN per bar), uA (nm/s² per bar).
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
-  const GAMMA = 6.674e-11, RHO = 3000, PPM = 40, BAR = 50, LMAX = 130;
+  const GAMMA = 6.674e-11, RHO = 3000, PPM = 40, BAR = 50, LMAX = 130, FMAX = 175;
   const RED = [201, 42, 42], ORANGE = [232, 89, 12], INKC = [31, 41, 51], MUTEDC = [107, 116, 128], RULEC = [227, 220, 203];
-  const WIDE = { H: 400, x1: 95, yS1: 16, yS2: 38, yF1: 40, yF2: 66, cy: 122, yA1: 178, yA2: 200, yR: 222, gTop: 236,
+  const WIDE = { H: 400, x1: 105, yS1: 16, yS2: 38, yF1: 40, yF2: 66, cy: 122, yA1: 178, yA2: 200, yR: 222, gTop: 236,
                  gx0: 70, gy0: 368, gy1: 274, gx1: 470 };
-  const NARROW = { H: 700, x1: 95, yS1: 24, yS2: 60, yF1: 104, yF2: 146, cy: 214, yA1: 278, yA2: 318, yR: 358, gTop: 386,
-                   gx0: 96, gy0: 632, gy1: 440, gx1: 470 };
+  const NARROW = { H: 720, x1: 105, yS1: 24, yS2: 60, yF1: 104, yF2: 146, cy: 214, yA1: 298, yA2: 338, yR: 378, gTop: 406,
+                   gx0: 96, gy0: 652, gy1: 460, gx1: 470 };
   let L = WIDE, narrow = false, laid = false, labels = [], pts = new Map(), massKey = '';
   let slM1, slM2, slR, lM1, lM2, lR, readout;
 
@@ -60,11 +60,13 @@ new p5((p) => {
     lR.html(__('etaisyys', { r: tx(M.r, 1) }));
     readout.html(__('lukemat', { F1: sig(M.F1), F2: sig(M.F2), a1: sig(M.a1), a2: sig(M.a2) }));
     const fh = Math.round((narrow ? 15 : 13) * k), U = narrow ? 1.6 : 1;
-    const uF = unit(Math.max(M.F1, M.F2)), uA = unit(Math.max(M.a1, M.a2));
+    // fixed scales: the longest arrows are those of two 10 t boulders at r = 2,0 m
+    const F10 = GAMMA * 1e4 * 1e4 / 4, kF = FMAX / (F10 * 1e6), kA = LMAX / (F10 / 1e4 * 1e9);   // px per µN, px per nm/s²
+    const uF = unit(kF), uA = unit(kA);
     window.simState = state(M, null, uF, uA);
     labels = [];
     p.background(250);
-    picture(M, fh, U, uF, uA);
+    picture(M, fh, U, uF, uA, kF, kA);
     graph(M, fh, U);
     window.simState.labels = labels;
   };
@@ -82,16 +84,16 @@ new p5((p) => {
     p.resizeCanvas(600, L.H);
     return true;
   }
-  // the smallest 1-2-5 step u for which the longer arrow (value / u · BAR px) is at most LMAX px
-  function unit(v) {
-    if (!(v > 0)) return 1;
-    let e = Math.floor(Math.log10(v / (LMAX / BAR)));
-    for (let i = 0; i < 4; i++, e++) for (const s of [1, 2, 5]) { const u = s * Math.pow(10, e); if (v / u * BAR <= LMAX + 1e-9) return u; }
+  // the largest 1-2-5 step u whose scale bar (u · k px) is at most BAR px
+  function unit(k) {
+    if (!(k > 0 && k < Infinity)) return 1;
+    let e = Math.floor(Math.log10(BAR / k)) + 1;
+    for (let i = 0; i < 4; i++, e--) for (const m of [5, 2, 1]) { const u = m * Math.pow(10, e); if (u * k <= BAR + 1e-9) return u; }
     return Math.pow(10, e);
   }
 
   // --- space with two boulders: forces above, accelerations below, the distance under them ---
-  function picture(M, fh, U, uF, uA) {
+  function picture(M, fh, U, uF, uA, kF, kA) {
     const H = L.gTop - 6, x1 = L.x1, x2 = x1 + M.r * PPM, R1 = radius(M.m1), R2 = radius(M.m2), cy = L.cy;
     const c = p.drawingContext, gr = c.createLinearGradient(0, 0, 0, H);
     gr.addColorStop(0, 'rgb(19,25,40)'); gr.addColorStop(0.6, 'rgb(31,40,58)'); gr.addColorStop(1, 'rgb(43,54,74)');
@@ -108,20 +110,25 @@ new p5((p) => {
       if (i % 9 === 0) { p.fill(255, 255, 255, 30); p.circle(sx, sy, 5 * d); p.stroke(255, 255, 255, al * 0.6); p.strokeWeight(0.7); p.line(sx - 3 * d, sy, sx + 3 * d, sy); p.line(sx, sy - 3 * d, sx, sy + 3 * d); }
     }
     rock(x1, cy, R1, 1); rock(x2, cy, R2, 2);
-    lab('$m_1$', x1 - R1 - 6 * U, cy + fh * 0.35, 'r', fh, [255, 255, 255]);
-    lab('$m_2$', x2 + R2 + 6 * U, cy + fh * 0.35, 'l', fh, [255, 255, 255]);
-    // forces: from above each centre, towards the other body, the same scale
-    const LF1 = M.F1 / uF * BAR, LF2 = M.F2 / uF * BAR;
-    guide(x1, cy - R1, L.yF1); guide(x2, cy - R2, L.yF2);
-    arrow(x1, L.yF1, x1 + LF1, L.yF1, RED, 3.2 * U, 12 * U);
-    arrow(x2, L.yF2, x2 - LF2, L.yF2, RED, 3.2 * U, 12 * U);
-    lab('$\\overline{F}_1$', x1 - 8 * U, L.yF1 + fh * 0.35, 'r', fh, [255, 168, 168]);
-    lab('$\\overline{F}_2$', x2 + 8 * U, L.yF2 + fh * 0.35, 'l', fh, [255, 168, 168]);
+    // forces: each starts at its body's centre line and is drawn over the rocks, F1 a little above it and F2 below (teacher B 815);
+    // a very small force still gets a short arrow, so its direction shows
+    const LF1 = M.F1 * kF, LF2 = M.F2 * kF, D1 = Math.max(LF1, 3 * U), D2 = Math.max(LF2, 3 * U);
+    window.simState.LF = LF1;
+    lab('$m_1$', x1 - R1 * 0.75, cy + R1 + fh * 0.5, 'r', fh, [255, 255, 255]);
+    lab('$m_2$', x2 + R2 * 0.75, cy + R2 + fh * 0.5, 'l', fh, [255, 255, 255]);
+    arrow(x1, cy - 7 * U, x1 + D1, cy - 7 * U, RED, 3.2 * U, 12 * U);
+    arrow(x2, cy + 7 * U, x2 - D2, cy + 7 * U, RED, 3.2 * U, 12 * U);
+    // the magnitudes of the forces (no overline) above the rocks: side by side when there is room, else F2 a row higher
+    const s1 = `$F_1 = ${sig(M.F1)}\\,\\mu\\text{N}$`, s2 = `$F_2 = ${sig(M.F2)}\\,\\mu\\text{N}$`;
+    p.textSize(fh); const w1 = p.textWidth(s1), w2 = p.textWidth(s2), mid = (c, w) => Math.min(Math.max(c, w / 2 + 6), 594 - w / 2);
+    const c1 = mid(x1, w1), c2 = mid(x2, w2), yF = cy - Math.max(R1, R2, 1.1 * fh) - 6 * U;
+    lab(s1, c1, yF, 'c', fh, [255, 168, 168]);
+    lab(s2, c2, c2 - c1 > (w1 + w2) / 2 + 12 ? yF : yF - 1.45 * fh, 'c', fh, [255, 168, 168]);
     // accelerations: from below each centre, towards the other body, the same scale
-    const LA1 = M.a1 / uA * BAR, LA2 = M.a2 / uA * BAR;
+    const LA1 = M.a1 * kA, LA2 = M.a2 * kA;
     guide(x1, cy + R1, L.yA1); guide(x2, cy + R2, L.yA2);
-    arrow(x1, L.yA1, x1 + Math.max(LA1, 1), L.yA1, ORANGE, 2.6 * U, 10 * U, true);
-    arrow(x2, L.yA2, x2 - Math.max(LA2, 1), L.yA2, ORANGE, 2.6 * U, 10 * U, true);
+    arrow(x1, L.yA1, x1 + Math.max(LA1, 3 * U), L.yA1, ORANGE, 2.6 * U, 10 * U, true);
+    arrow(x2, L.yA2, x2 - Math.max(LA2, 3 * U), L.yA2, ORANGE, 2.6 * U, 10 * U, true);
     lab('$\\overline{a}_1$', x1 - 8 * U, L.yA1 + fh * 0.35, 'r', fh, [255, 192, 120]);
     lab('$\\overline{a}_2$', x2 + 8 * U, L.yA2 + fh * 0.35, 'l', fh, [255, 192, 120]);
     // the distance between the centres
@@ -129,9 +136,9 @@ new p5((p) => {
     const sR = `$r = ${tx(M.r, 1)}\\,\\text{m}$`; p.textSize(fh); const wR = p.textWidth(sR) + 10 * U;
     p.noStroke(); p.fill(31, 41, 51); p.rect((x1 + x2) / 2 - wR / 2, L.yR - fh * 0.7, wR, fh * 1.3, 3);
     lab(sR, (x1 + x2) / 2, L.yR + fh * 0.35, 'c', fh, [255, 255, 255]);
-    // the scales at the top right: a bar of BAR px and what it stands for
-    scaleBar(L.yS1, RED, `$${num(uF)}\\,\\mu\\text{N}$`, fh, U);
-    scaleBar(L.yS2, ORANGE, `$${num(uA)}\\,\\text{nm/s}^2$`, fh, U);
+    // the scales at the top right: a bar and what it stands for
+    scaleBar(L.yS1, RED, `$${num(uF)}\\,\\mu\\text{N}$`, uF * kF, fh, U);
+    scaleBar(L.yS2, ORANGE, `$${num(uA)}\\,\\text{nm/s}^2$`, uA * kA, fh, U);
   }
   function rock(x, y, R, seed) {
     const c = p.drawingContext; c.save();
@@ -156,7 +163,7 @@ new p5((p) => {
     p.stroke(200, 206, 214); p.strokeWeight(1.2); p.drawingContext.setLineDash([3, 4]); p.line(x, yFrom, x, yTo); p.drawingContext.setLineDash([]);
   }
   function arrow(xa, ya, xb, yb, col, w, H, open) {                       // forces solid with a filled head, accelerations thin and open
-    const dx = xb - xa, len = Math.abs(dx), s = Math.sign(dx) || 1, h = Math.min(H, len * 0.8);
+    const dx = xb - xa, len = Math.abs(dx), s = Math.sign(dx) || 1, h = Math.min(H, open ? len * 0.8 : len);
     const DK = [14, 20, 32, 200];                                         // a dark rim keeps the arrow clear over the stars
     if (open) {
       for (const [c2, w2] of [[DK, w + 2.6], [col, w]]) { p.stroke(...c2); p.strokeWeight(w2); p.line(xa, ya, xb, yb); p.line(xb, yb, xb - s * h, yb - h * 0.55); p.line(xb, yb, xb - s * h, yb + h * 0.55); }
@@ -164,11 +171,12 @@ new p5((p) => {
     }
     p.strokeCap(p.SQUARE); p.stroke(...DK); p.strokeWeight(w + 2.6); p.line(xa, ya, xb - s * h * 0.8, yb);
     p.stroke(...col); p.strokeWeight(w); p.line(xa, ya, xb - s * h * 0.8, yb); p.strokeCap(p.ROUND);
-    p.stroke(...DK); p.strokeWeight(1.3); p.strokeJoin(p.MITER); p.fill(...col); p.triangle(xb, yb, xb - s * h, yb - h * 0.45, xb - s * h, yb + h * 0.45);
+    p.stroke(...DK); p.strokeWeight(1.3); p.strokeJoin(p.ROUND); p.fill(...col); const hw = Math.min(Math.max(h * 0.45, H * 0.38), h * 0.65);   // the head stays wide enough to see when the force is small
+    p.triangle(xb, yb, xb - s * h, yb - hw, xb - s * h, yb + hw);
     p.strokeJoin(p.ROUND); p.noStroke();
   }
-  function scaleBar(y, col, s, fh, U) {
-    p.textSize(fh); const w = p.textWidth(s), xr = 590, xb1 = xr - w - 8 * U, xb0 = xb1 - BAR;
+  function scaleBar(y, col, s, len, fh, U) {
+    p.textSize(fh); const w = p.textWidth(s), xr = 590, xb1 = xr - w - 8 * U, xb0 = xb1 - len;
     p.stroke(...col); p.strokeWeight(3 * U); p.line(xb0, y, xb1, y);
     p.strokeWeight(1.5 * U); p.line(xb0, y - 5 * U, xb0, y + 5 * U); p.line(xb1, y - 5 * U, xb1, y + 5 * U);
     lab(s, xr, y + fh * 0.35, 'r', fh, [235, 238, 242]);
