@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: dc04450c39a2ddd3
+CONTENT-HASH: 2c171197c85ccbd3
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta review of both changes after the merge.
 
 ## Blocking
 None.
@@ -10,4 +10,4 @@ None.
 None.
 
 ## Checked
-- Only the answer tolerance changed (diff, three languages); questions unchanged. The wider limits accept the reasonable rounded or graph-read answers the audit lists.
+- Merged bank (fi, en, fi-easy): main p-8, p-25, p-26 changes and the branch tolerances (p-20 0,025, p-23 0,04) are both in place and independent. Main report has no open Blocking.

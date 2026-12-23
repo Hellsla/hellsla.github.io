@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: cbdabaf211183c12
+CONTENT-HASH: 1cdd0c8fdbbdfead
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta review of both changes after the merge.
 
 ## Blocking
 None.
@@ -10,4 +10,4 @@ None.
 None.
 
 ## Checked
-- This round changes no lesson, inquiry or exercise file of this unit.
+- Merged unit: main s4 b glare-ice answer and the branch s1 c (19,65, round up to 20°, hint) and s7 c changes are both in place and do not conflict. Main report has no open Blocking.

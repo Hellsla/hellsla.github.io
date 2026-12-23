@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 6319ee9a6aa6c257
+CONTENT-HASH: 5cc82f8ccca92ccf
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta review of both changes after the merge.
 
 ## Blocking
 None.
@@ -10,5 +10,4 @@ None.
 None.
 
 ## Checked
-- s1 c: question ("at least"), last hint (rounding direction), rubric and solution agree on 19.3° rounded up to 20°.
-- s7 c: tolerance fits rubric and hints.
+- Merged unit: main s4 b glare-ice answer and the branch s1 c (19,65, round up to 20°, hint) and s7 c changes are both in place and do not conflict. Main report has no open Blocking.

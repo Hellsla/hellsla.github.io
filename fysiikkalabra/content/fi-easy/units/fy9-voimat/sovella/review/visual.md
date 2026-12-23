@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 7e957fa1cf1841d7
+CONTENT-HASH: 4b6f2b30d16694dc
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta review of both changes after the merge.
 
 ## Blocking
 None.
@@ -10,5 +10,5 @@ None.
 None.
 
 ## Checked
-- Captures kuvat4/fi-easy-fy9-voimat-s1-c, fi-easy-fy9-voimat-s7-c (360 px; solution crops rechecked after recapture): wrapping, formulas, units, decimal mark, language, no overflow.
-- Changed scoring details read from the source diff.
+- Merged source: main's glare-ice paragraph (Sovella solutions) and this branch's limiting-angle changes (20°, key, tolerance) are both in place and consistent.
+- No new captures after the merge: main's change judged from source and main's visual report (PASS, no open Blocking); own change was checked earlier on 360 px captures.

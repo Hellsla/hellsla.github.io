@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 6319ee9a6aa6c257
+CONTENT-HASH: 5cc82f8ccca92ccf
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta review of both changes after the merge; the rest not re-judged.
 
 ## Blocking
 - None.
@@ -10,4 +10,4 @@ Delta review of the answer-key and tolerance changes; the rest not re-judged.
 - None.
 
 ## Checked
-s1 c: arctan 0.35 = 19.29°; key 19.65 accepts 19.15–20.15° (19.3 and 20 in, 19 and the sine error 20.5 out). s7 c: 44.5·sqrt(735.75/623.25) = 48.35 m/s; accepts 47.38–49.32, the graph's last point 47.3 is out, a₂ = 1.4–1.6 m/s² stays in. The new hint on the rounding direction is right: up, since the boat stays at 19°. Question, hints, criteria and solution agree.
+Both changes are present and do not touch each other. Mine: s1 c key 19.65 accepts 19.15–20.15° (limit 19.29° and 20° in, 19° out); s7 c 48.35 m/s accepts 47.38–49.32 (47.3 out). From main: the paragraph on glare ice now says that the car speeds up slowly because the greatest possible friction is small, and that the wheels spin if driven too hard; this is correct and fits the friction model of s1. Main's reports have no open blocking item.
