@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a6080b12cc41bb01
+CONTENT-HASH: 4f60bef439678c55
 
+Delta review of tarkistus-1 (heat is supplied to the ice); the rest not re-judged.
 ## Blocking
-- Ei estäviä.
-
+None.
 ## Polish
-- `sovella/solutions.md` ja `tasks.json` s9: ratkaisu, kriteeri ja vihje käyttävät yhä arvoja 70 % = 0,70, 40 m³, 20 °C ja 10 °C, kun tehtävä antaa nyt 70,0 %, 40,0 m³, 20,0 °C ja 10,0 °C. Päivitä Annettu-, Muunnokset- ja Sijoitus-rivit (0,700; 40,0 m³), jotta kolmen numeron perustelu näkyy.
-
+- s9 (earlier, still open), `sovella/solutions.md`: the solution uses 70 % = 0.70, 40 m³ and 20 °C while the task gives 70.0 %, 40.0 m³ and 20.0 °C. Write 0.700 and 40.0 m³, so that the reason for three figures shows.
 ## Checked
-Delta: s9 laskettu uudelleen: 1,637 kPa, 484 g, 108 g; kolme merkitsevää numeroa vastaa nyt lähtötietoja. Tehtäviä on 10, joten muita on yhdeksän.
+tarkistus-1: with heat supplied, Q = sm > 0, so the internal energy grows at constant temperature and the mean kinetic energy of the particles does not change. Exactly one option is correct, and the feedback about incoming energy now fits the prompt. The old "insulated container" contradicted it (Q = 0 would mean no melting).
+teacher.md already said "energy" and is unchanged.
+The text says the same as the other two languages.

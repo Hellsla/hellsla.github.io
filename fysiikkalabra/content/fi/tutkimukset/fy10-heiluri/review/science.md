@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 073f1b49cded14fc
+CONTENT-HASH: c2660e7771ff31ab
 
 ## Blocking
 None.
 
 ## Polish
-- Laajennus, Vihjeitä (pre-existing): "mittaa harvempien heilahdusten aika" now pulls against the corrected check measurement, which keeps ten swings so that the small difference shows. Fewer swings enlarge $\Delta T = \Delta t/N$ exactly where the threshold angle is sought. A minimum number of swings would settle it.
+None.
 
 ## Checked (delta, 2026-12-23)
-- Ten swings at 40°: exact ratio $T/T_0 = 1{,}031$, so $10T$ grows by 0,44 s (0,5 m) to 0,62 s (1,0 m), against 0,13–0,19 s for three swings. The new reason is right, and starting at once limits the loss of amplitude.
-- The exception to "odota pari heilahdusta" is stated in the text.
-- `fy5-7` defines the period; `fy5-9` derives $T = 2\pi\sqrt{l/g}$ for small angles and treats the 40° case. The `why` texts hold.
+- Extension hint: starting the clock at the first pass of the lowest point and still timing ten swings is right. At l = 1.0 m the ten-swing time grows by 0.15 s (20 degrees), 0.35 s (30) and 0.80 s (45); three swings would show only 0.05, 0.10 and 0.24 s, which hand timing can hide. This settles the polish item of the previous report.
+- The model T0(1 + theta^2/16) gives 1.0386 at 45 degrees against the exact 1.0400, so the hint's line still holds; recording how much the angle shrinks is needed because the period follows the angle.
+- Agrees with the check measurement at 40 degrees (same start, ten swings) and with the timing hint. "Wait a couple of swings" concerns the small-angle series. teacher.md does not contradict it.

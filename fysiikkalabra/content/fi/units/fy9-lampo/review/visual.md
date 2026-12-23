@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 29bd67c681163f9a
+CONTENT-HASH: 32f7d7b34e6892d1
 
+Delta review of check task 'concept' prompt (heat supplied to ice) and teacher.md wording; the rest not re-judged.
 ## Blocking
 None.
-
 ## Polish
-- [Minor] sovella s9 (huurtuva juomalasi) — the task now gives $70{,}0\,\%$ and $40{,}0\,\text{m}^3$ (en: decimal points), while hints and solutions still write $70\,\%$ and $40\,\text{m}^3$ — use the same precision in the given-data lines.
-
+- [Minor] sovella s9 (earlier, still open) — the task gives $70{,}0\,\%$ and $40{,}0\,\text{m}^3$, the hints write $70\,\%$ — use one precision.
 ## Checked
-- Delta B 614/616: changed text read in the word diff; teacher-guide or solution text only, no figure or layout change (not screenshotted).
+- tark1-fi-360 (prompt, options, opened feedback). teacher.md read in the diff.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
