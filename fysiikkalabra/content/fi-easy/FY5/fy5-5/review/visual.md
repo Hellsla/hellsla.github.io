@@ -1,18 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: 773aed6931810af5
+VERDICT: PASS
+CONTENT-HASH: bc830b2810cc392f
 
 ## Blocking
-- [Major] sim-390, sim-1280, lab-1280, exp-koe-1-390-1 (`assets/sims/fy5/fy5-5/sim.js`, force arrows) — With the new fixed scale, at the default state and in Koe 1's starting state (10 t, 2 t, 4,0 m) the force arrows $\overline{F}_1$, $\overline{F}_2$ are only slivers of arrowhead inside the rocks, a few pixels long, looking like craters. $\overline{a}_1$ is also just a dot-like head. At 390 px direction and equal length can hardly be seen. — Comparing the force arrows is the simulation's main instruction and the point of Koe 1 (Newton III); the student sees mainly numbers. — Make the forces clearly visible at the starting states: restore the mass-dependent scale of the passed version (its bar shows the change). If the fixed scale must stay (commit cites B 911), enlarge the arrows' visibility without hiding the proportion, e.g. a longer force scale with starting states chosen so that the arrows clearly extend beyond the rocks (checking that they stay clear at $r = 2{,}0\,\text{m}$), and check every experiment state at 390 px. A longer minimum alone is not enough, since unequal values would then look equal.
 
 ## Polish
-- [Minor] sim-1280, lab-1280 — the fullscreen button covers part of "$\text{N}$" in the "$500\,\mu\text{N}$" scale label — move the scale bars left or down in the wide layout.
-- [Minor] inquiry.json howto — "piirretään lyhimpänä nuolena" reads awkwardly — "Hyvin pientäkin voimaa tai kiihtyvyyttä kuvaa lyhyt nuoli, jotta suunta näkyy."
+- [Minor] sim-390, exp-koe-1, Koe 2 at $r = 9{,}0\,\text{m}$ (`assets/sims/fy5/fy5-5/sim.js`) — small forces ($83\,\mu\text{N}$) show only as arrowheads about 6 px wide inside the rocks. This was my previous Major; it may now wait: the fixed scale is decided (B 911), the two heads are equal and point towards each other, the values are printed above, and the arrows visibly grow to $250$ and $417\,\mu\text{N}$ in Koe 1. — If improved later, fade the craters so they do not compete with the heads, without changing the scale.
+- [Minor] sim-1280, lab-1280 — the fullscreen button still covers part of "N" in "$200\,\mu\text{N}$" — move the scale bars left or down in the wide layout.
+- [Minor] example-390-2, stage-sovella-390-2 — in $\gamma \tfrac{M}{r^2}$ the symbol $M$ is not named beside a calculation that used $m_1$, $m_2$ — add "…, missä $M$ on Maan massa".
+- [Minor] example-390-2 — the sentence continues after the display block with "koska" and no visible comma after the result — check that the split chain keeps the comma, or start a new sentence: "Syy on se, että Kuu on kaukana Maasta."
 
 ## Checked
-- sim-390, sim-1280, lab-1280 (also enlarged crops of the pictures in sim-390 and exp-koe-1).
-- exp-koe-1-390-1, exp-koe-2-390-1 (arrows readable at 10 t, 10 t, 3,0 m).
-- example-390-2 and stage-sovella-390-2: the changed Järkevyys text and the split chain render cleanly.
-- Changed howto and sim.js read from the packet diff and source.
+- sim-390 (also a 4x crop), sim-1280, lab-1280.
+- exp-koe-1-390-1, exp-koe-2-390-1.
+- example-390-2, stage-sovella-390-2 (new Järkevyys text and chain).
+- Own 390 px renders of the sim canvas: $m_2 = 6$ and $10\,\text{t}$ at $4{,}0\,\text{m}$, $10\,\text{t}$ at $9{,}0\,\text{m}$.
+- Changed howto and `sim.js` against the source; figures unchanged, not reopened.
 
 ## Scores
-illustrations 3 · typography 5 · Finnish 4 · accessibility 3
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

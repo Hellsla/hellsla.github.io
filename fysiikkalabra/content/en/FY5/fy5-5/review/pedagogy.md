@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 2144b9e7160fb983
+CONTENT-HASH: 2dc7e2de42d5a44b
 
 ## Blocking
 None.
 
 ## Polish
-- assets/sims/fy5/fy5-5/sim.js:65 (force scale, state of inquiry.json:120) — At 360 px in experiment 1's start state (10 t, 2 t, 4 m) each red arrow is a sliver about 2–3 px long and 7 px tall, on the boulder's centre: noticeable if looked for, direction barely readable, equality only convincing from the labels. Raising m2 is visible (about 7 px at 6 t, 12 px at 10 t), but proportionality cannot be judged by eye. Not blocking, because the labels and table carry the evidence. Fix: centre the pair (the right half of the canvas is empty) and draw forces on about twice the scale, checking r = 2 m does not clip.
-- itsearvio/en.json:55 — "I can calculate the gravitational force and field strength" includes field strength, which is extension (inquiry.json:9, lesson.md "Extension section"). Say only "gravitational force", or mark the rest as extension.
+- assets/sims/fy5/fy5-5/sim.js:113-116 — At r = 2.0 m with 10 t + 10 t (slider minimum) the 175 px force arrows cross and overshoot the other boulder. The left-pointing F2 arrow ends left of m1, under the F1 label, so at a glance the boulders seem to repel. Only the white centre dots show the origins (acceleration arrows cross too). Fix: separate F1 and F2 vertically by more and put each label at its own arrow's tail, or shorten the maximum length.
+- assets/sims/fy5/fy5-5/sim.js:114-116 — In experiment 1's start state at 390 px (83.4 µN) the force arrows are only small heads; direction and equality are barely readable, though the feedback says "the force arrows are equally long". Labels and table carry the evidence, and the m2 = 10 t arrows are clear. Fix: in the feedback, point to the readings.
+- content/en/FY5/fy5-5 self-assessment, goal 2 — "I can calculate the gravitational force and field strength" includes field strength, which the lesson marks as extension. Fix: "I can calculate the gravitational force."
+- content/en/FY5/fy5-5/inquiry.json (kuukoe solution, Reasonableness) — display maths sits mid-sentence before the full stop, which can leave a lone "." on the next line. Fix: end the sentence after the result, with inline maths.
 
 ## Checked
-- 360 px render (preview, experiments 1 and 2; m2 = 2, 6, 10 t; r = 2, 3, 6, 10 m): labels unclipped, arrows equal and opposite, graph collects points, no page errors.
-- Phone arrows question: visible only barely at the start; growth is visible (first Polish item).
-- Predictions precede the investigation; both experiments can refute them, one variable each.
-- Option feedback addresses the specific misconceptions; model values are called model values.
-- Opening question answered (accelerations, theory and reflection).
+- Path from prerequisites: interaction and third law, inverse-square law, weight, structures of the universe; opening question answered.
+- Predictions precede the investigation; each experiment varies one quantity and its readings refute the wrong options.
+- Option feedback and numeric mistakes repair specific misconceptions; model values are called model values.
+- Field strength is marked extension (teacher's decision 2026-11-15); core checks do not depend on the extension table.
 - Theory figures sit beside their paragraphs at 1280 px and are legible at 390 px.
-- Worked example staged, seven steps, followable from the prerequisites.
-- Checks and exit ticket test core ideas; workload fits one lesson with optional items marked.
+- Worked example staged in seven steps, nothing skipped.
+- Checks and exit ticket test core ideas; workload fits a lesson with optional items.
+- Simulation moved at 360 px (r = 2 and 10 m, extreme masses): no page errors.
