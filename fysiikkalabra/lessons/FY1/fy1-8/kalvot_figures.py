@@ -58,6 +58,7 @@ def setup():
     f.path("M100,190 h80 l-6,24 h-68 Z", HEAT, INK, 3)
     f.circle(116, 218, 14, INK); f.circle(164, 218, 14, INK)
     f.arrow(200, 190, 290, 190, COLD, 6, 22)
+    f.tex(245, 155, "v", "middle", COLD, 40, 60)
     f.line(80, 290, 500, 290, INK, 3); f.line(80, 274, 80, 306, INK, 3); f.line(500, 274, 500, 306, INK, 3)
     f.tex(290, 334, r"\text{matka } s\text{: muutettava}", "middle", INK, 34, 420)
     f.circle(330, 90, 52, WHITE, INK, 5); f.rect(318, 20, 24, 18, INK, None, 0, 4)
