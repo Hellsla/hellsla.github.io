@@ -286,7 +286,7 @@ print("fy3-7 pisteet", pts)
 p = "lessons/FY3/fy3-7/figures.py"
 sub(p, "pts = [(0, -30), (18, 0), (54, 0), (174, 100), (360, 100), (372, 120)]", f"pts = {pts}")
 sub(p, '''f.tex(ax.X(3), ax.Y(32), r"\\text{jää}", "start", bg=True)''', '''f.tex(ax.X(9), ax.Y(-12), r"\\text{jää}", "start")''')
-sub(p, '''f.tex(ax.X(60), ax.Y(-17), r"\\text{sulaa}\\quad Q = sm", "start")''', '''f.tex(ax.X(22), ax.Y(-35), r"\\text{sulaa}\\quad Q = sm", "start")''')
+sub(p, '''f.tex(ax.X(60), ax.Y(-17), r"\\text{sulaa}\\quad Q = sm", "start")''', '''f.tex(ax.X(22), ax.Y(-38), r"\\text{sulaa}\\quad Q = sm", "start")''')
 sub(p, '''f.tex(ax.X(150), ax.Y(22), r"\\text{vesi}", "start")''', '''f.tex(ax.X(86), ax.Y(42), r"\\text{vesi}", "start")''')
 sub(p, '''f.tex(ax.X(267), ax.Y(120), r"\\text{kiehuu}\\quad Q = rm", "middle")''', '''f.tex(ax.X(238), ax.Y(120), r"\\text{kiehuu}\\quad Q = rm", "middle")''')
 s = (ROOT / p).read_text(encoding="utf-8")
@@ -468,7 +468,7 @@ s = s.replace(old, "if (col === ORANGE) lab(name, xx + side * 7, (yc + y2) / 2 +
 # fy3-1 simulaatio: vain käyttöohjeen teksti
 sub("content/fi/FY3/fy3-1/inquiry.json",
     "Seuraa jousen venymää, punaista painon nuolta ja palkkikaaviota, jossa sama massa on punnittu kaikilla neljällä taivaankappaleella.",
-    "Seuraa jousen venymää ja palkkikaaviota, jossa sama massa on punnittu kaikilla neljällä taivaankappaleella. Punainen nuoli näyttää painon suunnan; alle 70 N:n painoilla sen pituus ei ole mittakaavassa.")
+    "Seuraa jousen venymää ja palkkikaaviota, jossa sama massa on punnittu kaikilla neljällä taivaankappaleella. Punainen nuoli näyttää painon suunnan; alle $70\\\\,\\\\text{N}$:n painoilla sen pituus ei ole mittakaavassa.")
 # fy3-3 KUVA 10: vain teksti
 sub("content/fi/FY3/fy3-3/exercises/solutions.md",
     "Pystyakselin leikkauspiste $p_0 = 75\\,\\text{kPa}$ luetaan ruudukon viivalta.",
