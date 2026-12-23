@@ -207,7 +207,7 @@ def gap_setup():
     xc, yw, half_w = 4 + 145, 190, 104
     f.defs_add('<clipPath id="kal-gapclip"><rect x="4" y="199" width="290" height="231" rx="10"/></clipPath>')
     f.add('<g clip-path="url(#kal-gapclip)">')
-    for r in (52, 104, 156, 208):
+    for r in (32, 84, 136, 188):
         f.path(f"M{n(xc - half_w - r)},{n(yw)} A{r},{r} 0 0 0 {n(xc - half_w)},{n(yw + r)} L{n(xc + half_w)},{n(yw + r)} "
                f"A{r},{r} 0 0 0 {n(xc + half_w + r)},{n(yw)}", "none", WATER, 5)
     f.add("</g>")
@@ -222,7 +222,7 @@ def _harbour(f, spread):
     f.arrow(60, 40, 60, 176, VELOCITY, 8, 26)
     f.tex(102, 150, r"\overline{v}", "middle", VELOCITY, 42)
     if spread:
-        for k, r in enumerate((80, 160)):
+        for k, r in enumerate((38, 118)):
             half(f, 300, 232, r, 1 - 0.18 * k, 5)
     wall_h(f, 0, 288, 218, 28); wall_h(f, 312, 600, 218, 28)
 

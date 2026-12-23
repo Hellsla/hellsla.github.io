@@ -152,6 +152,7 @@ def pogo():
     f.path("M" + " L".join(f"{n(x)},{n(y)}" for x, y in pts), stroke=INK, w=3.5)
     f.line(cx, 180, cx, 228, IRON, 14)                              # the upper rod reaches into the tube
     f.rect(cx - 25, 224, 50, 9, IRON, INK, 2.5, 2)                 # and its plate holds the spring's upper end
+    f.rect(cx - 25, 352, 50, 14, IRON, INK, 2.5, 2)                 # the lower plate under the spring
     f.rect(cx - 70, 366, 140, 16, IRON, INK, 2.5, 6)                # footrests
     f.line(cx, 180, cx, 60, IRON, 14)
     f.line(cx - 70, 58, cx + 70, 58, INK, 14)

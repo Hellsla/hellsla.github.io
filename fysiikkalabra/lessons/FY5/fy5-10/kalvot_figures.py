@@ -39,14 +39,13 @@ def vel(f, x1, x2, y, label=r"\overline{v}", size=40):
 
 
 def title():
-    f = Fig("kal-title", 500, "Narussa etenevä aalto: sininen nuoli näyttää etenemissuunnan, mittajana aallonpituuden ja kaksoisnuoli narun kohdan liikkeen.", size=34)
+    f = Fig("kal-title", 500, "Narussa etenevä aalto: sininen nuoli näyttää etenemissuunnan ja mittajana aallonpituuden.", size=34)
     vel(f, 360, 540, 60)
     y0, A, lam, xs = 250, 85, 300, 46
     f.line(xs, y0, 575, y0, RULE, 2, "8 7")
     wave(f, xs, 575, y0, A, lam, xs, w=9)
     hand(f, xs, y0)
     xp = xs + lam             # a point at the equilibrium position
-    both_ways(f, xp, y0 - A, y0 + A)
     f.circle(xp, y0, 13, INK, WHITE, 3)
     f.tex(xp + 36, y0 + 30, r"\text{P}", "middle", INK, 34, 60)
     dim(f, xs + lam / 4, xs + 5 * lam / 4, 135, r"\lambda", 42, below=False)

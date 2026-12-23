@@ -99,7 +99,7 @@ def echo():
 def spectrum():
     f = Fig("k14-spec", 420, "Äänen spektri: piikit taajuuksilla 250, 500 ja 750 hertsiä.", size=30)
     ax = Axes(f, (80, 340), (470, 60), x=(0, 1000), y=(0, 1.15), xticks=[250, 500, 750], yticks=[],
-              xlabel=r"f\ (\text{Hz})", ylabel=r"\text{korkeus}")
+              xlabel=r"f\ (\text{Hz})", ylabel=r"\text{voimakkuus}")
     for fr, h in ((250, 1.0), (500, 0.6), (750, 0.35)):
         f.rect(ax.X(fr) - 9, ax.Y(h), 18, ax.Y(0) - ax.Y(h), HEAT)
     return f.svg()
