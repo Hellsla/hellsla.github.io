@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: c24efa7647528e01
+CONTENT-HASH: e8f47ce86b9251be
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:74 — kappale on noin 125 sanaa — aloita uusi kappale virkkeestä "Kaava pätee myös pystysuoraan riippuvaan jouseen."
-- lesson.md:82 — "osuus x/A" annetaan perustelematta — lisää "(kolmiot ovat yhdenmuotoiset: säde A, poikkeama x)", mieluiten pieni kuva ympyrästä ja varjosta.
+- content/fi/FY5/fy5-9/lesson.md ("Kaavan voi perustella ympyräliikkeen avulla") — "osuus x/A" annetaan perustelematta ja varjo pitää kuvitella — lisää "(yhdenmuotoiset kolmiot: säde A ja poikkeama x)", mieluiten pieni kuva ympyrästä ja varjosta.
+- content/fi/FY5/fy5-9/lesson.md ("Jousi ja kappale") — kaavan jälkeinen kappale on liian pitkä — aloita uusi kappale virkkeestä "Kaava pätee myös pystysuoraan riippuvaan jouseen."
+- content/fi/FY5/fy5-9/exit-ticket.json (kysymys 1) — "Jousen ja kappaleen jousi vaihdetaan" on kömpelö — "Jousivärähtelijän jousi vaihdetaan jouseen, jonka jousivakio on nelinkertainen."
+- assets/sims/fy5/fy5-9 (1280 px) — koko näytön painike peittää jaksolaskurin "n = …" kuvaajan yläkulmassa — siirrä laskuria vasemmalle.
+- assets/sims/fy5/fy5-9 (heiluri) — nuoliselite alkaa "Jousella …" myös heilurilla — näytä heilurille oma: "Sininen nuoli on nopeus ja oranssi kiihtyvyys."
 
 ## Checked
-- Delta: neljä lisäystä (käyrän alkuvaihe, pystyjousi, ympyräliikeperustelu, pienen kulman lukuesimerkki).
-- Kosini- ja sinikäyrän ero selitetään luvun Värähtelyn suureet yhtälöön nähden; estää todellisen sekaannuksen.
-- Pystyjousen päättely (kx0 = mg, kokonaisvoima kx) on seurattavissa vaihe vaiheelta.
-- Ympyräliikeperustelu etenee v, a_n, komponentti, vertailu jousen yhtälöön; hyppyä ei ole.
-- Luku 10° = 0,1745 rad, sin 10° = 0,1736 tekee likiarvon käsin kosketeltavaksi.
-- Lisäykset ovat teoriavaiheessa kokeiden jälkeen: ennusteiden vastaus ei paljastu aiemmin.
-- Teorian sivu 1280 px: kuvat kappaleidensa vieressä, ei leikkautumista.
+- Polku: kertaus, kaksi ennustetta, yhden muuttujan kokeet, johtopäätös, teoria, soveltaminen; avauskysymykseen vastataan.
+- Ennusteiden väärät vaihtoehdot ovat aitoja virhekäsityksiä; kokeet voivat kumota ne; T mitataan integroidusta liikkeestä.
+- Alkutila ja Kirjaa kokeiltu (kokeet 1 ja 3): taulukon arvot ja yksiköt täsmäävät.
+- Teoriakuvat kappaleidensa vieressä ja luettavia 390 ja 1280 px:llä.
+- Esimerkki vaiheistettu (7 vaihetta); heilurimittaus sisältää datan ja epävarmuuden.
+- Tarkista-kuvaaja on tarpeellinen ja luettava; kuvaus antaa saman datan ilman vastausta; teoriakuva ei paljasta lukuja.
+- Exit ticket testaa ydinajatuksen; harjoitussarjaa ei arvioitu.

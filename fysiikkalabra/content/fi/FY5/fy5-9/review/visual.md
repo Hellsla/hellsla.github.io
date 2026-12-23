@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c24efa7647528e01
+CONTENT-HASH: e8f47ce86b9251be
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, "Kaavan voi perustella" — "ympyrää, jonka säde on $A$, kierrosajalla $T$," reads as a loose insert — "Kun kappale kiertää tasaisesti $A$-säteistä ympyrää kierrosajalla $T$, sen ratanopeus on …".
+- [Minor] sim-1280, sim-t25-1280, lab-1280 — the fullscreen button covers part of the period counter "$n = \ldots$" at the top right of the canvas (not caused by this change) — move the counter left or down in the wide layout.
 
 ## Checked
-- batch delta review: theory-1280-1..2, stage-selita-390-1..6, sim-390, listed fig-1..5, fig-9, fig-row-1280; new derivations fit at 390 and 1280 px, the cosine-curve explanation matches fig-3.
+- contact-1 and contact-6; fig-1-390, fig-2-390, fig-row-1280, theory-1280-1, intro-1280; the jousi webp at full size.
+- sim-390, sim-t25-390, sim-t50-390, sim-t100-390, sim-1280, sim-t25-1280, lab-1280.
+- Delta: in the spring figure the force arrows now start at the block, their labels sit beside them, and nothing is clipped at 390 or 1280 px. The force, acceleration and velocity colours are consistent. In the simulation the force arrow starts inside the block and stays readable, including when short.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
