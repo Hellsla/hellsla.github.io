@@ -20,5 +20,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy8-fotonin-energia": "The energy of a photon is $E = hf = \\tfrac{hc}{\\lambda}$.",
+    "card:fy8-elektronivoltti": "The electronvolt is a unit of energy: $1\\,\\text{eV} = 1.602\\cdot10^{-19}\\,\\text{J}$.",
+    "card:fy7-hila": "A grating spreads light into its wavelengths, showing the spectrum.",
+    "fy7-9": "A hot solid emits a continuous spectrum containing all wavelengths."
+  }
 }

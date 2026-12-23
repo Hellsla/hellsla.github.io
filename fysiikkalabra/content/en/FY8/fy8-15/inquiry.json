@@ -246,26 +246,26 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Apply to a new situation",
-      "prompt": "In collisions of cosmic rays in the upper atmosphere, muons are produced, and they arrive at the ground all the time. The muon decays by the reaction $\\mu^- \\to e^- + \\bar{\\nu}_e + \\nu_\\mu$. How much energy is released in the decay? The masses are $m_\\mu = 105.658\\,\\tfrac{\\text{MeV}}{c^2}$ and $m_e = 0.511\\,\\tfrac{\\text{MeV}}{c^2}$; the masses of the neutrinos are negligibly small. Answer in megaelectronvolts.",
-      "answer": 105.147,
+      "prompt": "In collisions of cosmic rays in the upper atmosphere, pions are produced, and they decay quickly. The negative pion decays by the reaction $\\pi^- \\to \\mu^- + \\bar{\\nu}_\\mu$. How much energy is released in the decay? The masses are $m_\\pi = 139.570\\,\\tfrac{\\text{MeV}}{c^2}$ and $m_\\mu = 105.658\\,\\tfrac{\\text{MeV}}{c^2}$; the mass of the antineutrino is negligibly small. Answer in megaelectronvolts.",
+      "answer": 33.912,
       "unit": "MeV",
       "tolerance": 0.002,
       "hints": [
         "The energy released is the energy corresponding to the mass difference, $Q = (m_\\text{initial} - m_\\text{final})\\,c^2$.",
-        "At the start there is only the muon, at the end an electron and two neutrinos, whose masses are left out.",
-        "$$\n\\begin{aligned}\nQ &= (105.658 - 0.511)\\,\\text{MeV}\n\\end{aligned}\n$$."
+        "At the start there is only the pion, at the end a muon and an antineutrino, whose mass is left out.",
+        "$$\n\\begin{aligned}\nQ &= (139.570 - 105.658)\\,\\text{MeV}\n\\end{aligned}\n$$."
       ],
       "mistakes": [
         {
-          "value": 106.2,
-          "feedback": "You added the masses together. The energy released is the difference between the masses of the initial and final states, so the mass of the electron in the final state is subtracted from the mass of the muon."
+          "value": 245.2,
+          "feedback": "You added the masses together. The energy released is the difference between the masses of the initial and final states, so the mass of the muon in the final state is subtracted from the mass of the pion."
         },
         {
-          "value": 105.7,
-          "feedback": "This is the entire rest energy of the muon. The electron is in the final state, so the energy corresponding to its mass $0.511\\,\\tfrac{\\text{MeV}}{c^2}$ is not released; subtract it."
+          "value": 139.6,
+          "feedback": "This is the entire rest energy of the pion. The muon is in the final state, so the energy corresponding to its mass $105.658\\,\\tfrac{\\text{MeV}}{c^2}$ is not released; subtract it."
         }
       ],
-      "solution": "**Given:** $\\mu^- \\to e^- + \\bar{\\nu}_e + \\nu_\\mu$, $m_\\mu = 105.658\\,\\tfrac{\\text{MeV}}{c^2}$, $m_e = 0.511\\,\\tfrac{\\text{MeV}}{c^2}$, the masses of the neutrinos negligibly small\n\n**Asked:** the energy $Q$ released in the decay, in megaelectronvolts\n\n**Principle:** The mass of the decaying particle is greater than the sum of the masses of the particles produced, and the energy corresponding to the difference is released as the kinetic energy of the particles produced ($E = mc^2$). The decay is allowed: the charge $-1 = -1 + 0 + 0$ and the lepton number $1 = 1 + (-1) + 1$ are conserved.\n\n**Formula:** $Q = (m_\\text{initial} - m_\\text{final})\\,c^2$, so $Q = (m_\\mu - m_e)\\,c^2$\n\n**Conversions:** Not needed: the masses are in the unit $\\tfrac{\\text{MeV}}{c^2}$, so $c^2$ cancels and $Q$ comes out in megaelectronvolts.\n\n**Substitution:** $Q = (105.658 - 0.511)\\,\\tfrac{\\text{MeV}}{c^2} \\cdot c^2 = 105.147\\,\\text{MeV}$\n\n**Answer:** $105.147\\,\\text{MeV}$, to the precision of a thousandth like the given masses.\n\n**Reasonableness:** The electron is about $200$ times lighter than the muon, so almost the entire rest energy of the muon, about $106\\,\\text{MeV}$, is released. The energy is over a hundred times that of the decay of the neutron, $0.782\\,\\text{MeV}$, because the mass difference between the muon and the electron is much greater than that between the neutron and the proton."
+      "solution": "**Given:** $\\pi^- \\to \\mu^- + \\bar{\\nu}_\\mu$, $m_\\pi = 139.570\\,\\tfrac{\\text{MeV}}{c^2}$, $m_\\mu = 105.658\\,\\tfrac{\\text{MeV}}{c^2}$, the mass of the antineutrino negligibly small\n\n**Asked:** the energy $Q$ released in the decay, in megaelectronvolts\n\n**Principle:** The mass of the decaying particle is greater than the sum of the masses of the particles produced, and the energy corresponding to the difference is released as the kinetic energy of the particles produced ($E = mc^2$). The decay is allowed: the charge $-1 = -1 + 0$ and the lepton number $0 = 1 + (-1)$ are conserved.\n\n**Formula:** $Q = (m_\\text{initial} - m_\\text{final})\\,c^2$, so $Q = (m_\\pi - m_\\mu)\\,c^2$\n\n**Conversions:** Not needed: the masses are in the unit $\\tfrac{\\text{MeV}}{c^2}$, so $c^2$ cancels and $Q$ comes out in megaelectronvolts.\n\n**Substitution:** $Q = (139.570 - 105.658)\\,\\tfrac{\\text{MeV}}{c^2} \\cdot c^2 = 33.912\\,\\text{MeV}$\n\n**Answer:** $33.912\\,\\text{MeV}$, to the precision of a thousandth like the given masses.\n\n**Reasonableness:** The mass of the muon is about three quarters of the mass of the pion, so about a quarter of the rest energy of the pion, about $140\\,\\text{MeV}$, is released. The energy is over forty times that of the decay of the neutron, $0.782\\,\\text{MeV}$, because the mass difference between the pion and the muon is much greater than that between the neutron and the proton."
     },
     {
       "id": "harjoitukset",

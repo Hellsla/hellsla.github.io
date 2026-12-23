@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b6ea210b3a13cc30
+CONTENT-HASH: e59568d553cb3657
 
 ## Blocking
 (none)
@@ -8,10 +8,8 @@ CONTENT-HASH: b6ea210b3a13cc30
 (none)
 
 ## Checked
-- Round 2 delta. The hash was b6ea210b3a13cc30 at the start and again at the end. The source has one occurrence of "Perustele kynnysjännitteen määritelmällä…", so the duplicate is gone.
-- fy8-6-open-exercises-L2-1280-6.png: task 6-14 now reads cleanly. Part b) has the one added sentence, and part c) has "Poikkeama kertoo vain virheen suuruuden…". The LaTeX quantities render correctly.
-- fy8-6-open-exercises-L2-1280-7.png and -8.png: table, answer box, opened solution, aligned rows and the Vastaus text are intact. There is no clipping.
-- Round-1 changes (L1-04 solution, L2-01 and L2-02 answers) were already read and found fluent.
+- Rebuilt preview: task 6-4 with its mistake feedback triggered, fi at 390 and 1280 px: h and c are now typeset, the case endings attach, nothing clips; no .katex-error; page width 390 and 1280.
+- The only change to exercises.json since the previous round is that feedback line. That round's captures (scratchpad vis86): at 390 px tasks 6-1, 6-4, 6-5, 6-12, 6-15, 6-19, 6-21, 6-22; at 1280 px 6-15 and the start of 6-22; no other findings.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

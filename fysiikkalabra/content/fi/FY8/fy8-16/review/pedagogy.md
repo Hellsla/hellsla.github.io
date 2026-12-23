@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 73b797148c6241fd
+CONTENT-HASH: 24d46756fa1c1f8a
 
 ## Blocking
-None.
 
 ## Polish
-- lesson.md (figure alkuaineet) — the right-hand label now reads "neutronisieppaus tähdissä", while the left one reads "fuusio tähdissä", which blurs the contrast. -> "jättiläistähdissä, supernovissa ja" (check the width).
 
 ## Checked
-- Red giants (slow neutron capture) are added consistently to the text, summary, figure label and figure description; the learning path stays clear.
-- Supernova paragraph: "pressure against gravity" explains the collapse better than before.
-- Exit-ticket criterion naming supernovae or neutron star collisions for gold remains correct.
-- Inquiry feedback: 365.25 days now matches the result $3.156\cdot10^7$ s.
-- The packet was a full-mode packet; I judged the git diff only, as instructed. The widened label fits inside the 600-unit viewBox by its coordinates; not checked in a capture.
+- Scope reads as full because inquiry.json changed; as instructed, only the last commit's changes were judged, the rest rests on the earlier PASS.
+- Calcium K transfer now uses 417.0 nm (z about 0.06, within the lesson's small-redshift limit z < 0.1); hints, mistake values and solution agree. The rounded answer 260 Mpc is accepted by the page's 2 % rule.

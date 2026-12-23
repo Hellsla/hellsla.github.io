@@ -172,7 +172,11 @@
       "text": "Neodyymilaseria pumpataan laserdiodilla, jonka valon aallonpituus on $808\\,\\text{nm}$, ja laser lähettää valoa aallonpituudella $1064\\,\\text{nm}$. Jokainen pumppausfotoni tuottaa enintään yhden laserfotonin. Kuinka monta prosenttia pumppausfotonin energiasta voi enintään päätyä laserfotonin energiaksi?",
       "answer": 75.9,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 131.7, "feedback": "Voiko laserfotonilla olla enemmän energiaa kuin sen tuottaneella pumppausfotonilla? Tarkista, miten energia riippuu aallonpituudesta."},
+        {"value": 24.06, "feedback": "Tämä on se osa, joka hukkaantuu. Kumpaa osuutta kysyttiin?"}
+      ]
     },
     {
       "id": "fy8-7-L2-02",
@@ -181,7 +185,10 @@
       "text": "Punaisen laserosoittimen aallonpituus on $650\\,\\text{nm}$ ja violetin $405\\,\\text{nm}$. Molempien teho on $5{,}0\\,\\text{mW}$. Kuinka monta kertaa enemmän fotoneja punainen laserosoitin lähettää sekunnissa kuin violetti?",
       "answer": 1.6,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.6231, "feedback": "Vertaa yhden fotonin energioita: kumpi laser tarvitsee samaan tehoon enemmän fotoneja?"}
+      ]
     },
     {
       "id": "fy8-7-L2-03",
@@ -190,7 +197,10 @@
       "text": "Lisätietotehtävä.\n\nKvanttipiste, jonka halkaisija on $6{,}0\\,\\text{nm}$, lähettää valoa aallonpituudella $620\\,\\text{nm}$. Samasta aineesta tehdyn pienemmän kvanttipisteen fotonien energia on $0{,}35\\,\\text{eV}$ suurempi. Laske pienemmän pisteen valon aallonpituus nanometreinä ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).",
       "answer": 528,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 751.5, "feedback": "Pienemmän pisteen fotonien energia on suurempi. Tarkista, lisäsitkö vai vähensitkö."}
+      ]
     },
     {
       "id": "fy8-7-L2-04",
@@ -319,7 +329,7 @@
     {
       "id": "fy8-7-L2-08",
       "level": 2,
-      "text": "Kuvassa on yhden laserin lähettämien fotonien määrä sekunnissa aallonpituuden funktiona. Piste kuvaa laseria, jonka teho on tuntematon. Lue kuvasta pisteen aallonpituus ja fotonien määrä sekunnissa ja laske laserin teho milliwatteina ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).",
+      "text": "Kuvassa on pisteenä erään laserin aallonpituus ja sen sekunnissa lähettämien fotonien määrä. Laserin teho on tuntematon. Lue kuvasta pisteen aallonpituus ja fotonien määrä sekunnissa ja laske laserin teho milliwatteina ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).",
       "figure": "fy8-7/rate-task",
       "kind": [
         "graph",
@@ -335,17 +345,24 @@
       "id": "fy8-7-L3-01",
       "level": 3,
       "text": "Rubiinilaserin sauvassa on $1{,}0 \\cdot 10^{19}$ kromi-ionia, ja lasersiirtymä päättyy perustilaan. Pumppauslampun vihreän valon aallonpituus on $550\\,\\text{nm}$, ja jokainen absorboitunut pumppausfotoni nostaa yhden ionin ylemmälle lasertasolle.\n\nArvioi, kuinka paljon pumppausvalon energiaa ionien on vähintään absorboitava, jotta populaatioinversio syntyy. Oleta, että ionit eivät ehdi purkautua pumppauksen aikana. Anna vastaus jouleina ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).",
-      "answer": 1.8,
+      "answer": 1.855,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.612, "feedback": "Populaatioinversio ei vaadi, että kaikki ionit viritetään. Kuinka suuri osa riittää?"}
+      ]
     },
     {
       "id": "fy8-7-L3-02",
       "level": 3,
       "text": "Vihreässä laserosoittimessa infrapunalaserdiodin valo ($808\\,\\text{nm}$, teho $1{,}0\\,\\text{W}$) pumppaa kidettä, joka lähettää laservaloa aallonpituudella $1064\\,\\text{nm}$.\n\nToinen kide yhdistää aina kaksi $1064\\,\\text{nm}$:n fotonia yhdeksi $532\\,\\text{nm}$:n fotoniksi.\n\nKuinka monta vihreää fotonia laserosoitin voi enintään lähettää sekunnissa, kun jokainen pumppausfotoni tuottaa enintään yhden $1064\\,\\text{nm}$:n fotonin ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$)?",
       "answer": 2.03e+18,
-      "unit": "kpl",
-      "tolerance": 0.02
+      "unit": "1/s",
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.068e18, "feedback": "Toinen kide yhdistää kaksi fotonia yhdeksi. Paljonko vihreitä fotoneja silloin syntyy?"},
+        {"value": 2.678e18, "feedback": "Teho $1{,}0\\,\\text{W}$ on pumppausvalon teho, ei laservalon. Seuraa fotonien määrää vaihe vaiheelta."}
+      ]
     },
     {
       "id": "fy8-7-L3-03",
@@ -362,10 +379,13 @@
         "model",
         "reasoning"
       ],
-      "text": "Kuitulaseria pumpataan laserdiodeilla, joiden valon aallonpituus on $976\\,\\text{nm}$ ja yhteenlaskettu teho $20{,}0\\,\\text{W}$. Laser lähettää valoa aallonpituudella $1070\\,\\text{nm}$ ja sen lähtöteho on $15{,}0\\,\\text{W}$.\n\nOleta, että kaikki pumppausvalo absorboituu aineeseen ja että se osa pumppausenergiasta, joka ei lähde laservalona, muuttuu sisäenergiaksi.\n\nMääritellään kvanttihyötysuhde $\\eta_\\text{q}$ laserfotonien lukumäärän ja pumppausfotonien lukumäärän suhteeksi samana aikana ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).\n\na) Laske pumppausfotonien ja laserfotonien määrät sekunnissa.\n\nb) Laske kvanttihyötysuhde prosentteina.\n\nc) Laske aineeseen sekunnissa muuttuva lämpöteho ja sen osa, joka syntyy siitä, että laserfotonin energia on pienempi kuin pumppausfotonin energia.\n\nd) Perustele laskettujen lukujen avulla, miksi laserin energiahyötysuhde on pienempi kuin kvanttihyötysuhde.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
+      "text": "Kuitulaseria pumpataan laserdiodeilla, joiden valon aallonpituus on $976\\,\\text{nm}$ ja yhteenlaskettu teho $20{,}0\\,\\text{W}$. Laser lähettää valoa aallonpituudella $1070\\,\\text{nm}$ ja sen lähtöteho on $15{,}0\\,\\text{W}$.\n\nOleta, että kaikki pumppausvalo absorboituu aineeseen ja että se osa pumppausenergiasta, joka ei lähde laservalona, muuttuu sisäenergiaksi.\n\nMääritellään kvanttihyötysuhde $\\eta_\\text{q}$ laserfotonien lukumäärän ja pumppausfotonien lukumäärän suhteeksi samana aikana ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).\n\na) Laske pumppausfotonien ja laserfotonien määrät sekunnissa.\n\nb) Laske kvanttihyötysuhde prosentteina.\n\nc) Laske aineessa syntyvä lämpöteho ja sen osa, joka syntyy siitä, että laserfotonin energia on pienempi kuin pumppausfotonin energia.\n\nd) Perustele laskettujen lukujen avulla, miksi laserin energiahyötysuhde on pienempi kuin kvanttihyötysuhde.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
       "answer": 82.2,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 75, "feedback": "Tämä on tehojen suhde. Kvanttihyötysuhde vertaa fotonien lukumääriä."}
+      ]
     },
     {
       "id": "fy8-7-L3-05",

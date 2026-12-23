@@ -7,7 +7,11 @@
       "text": "Isotooppikuvausta varten valmistetun teknetium-$99\\text{m}$-valmisteen aktiivisuus on $740\\,\\text{MBq}$. Teknetium-$99\\text{m}$:n puoliintumisaika on $6{,}01\\,\\text{h}$. Kuinka suuri valmisteen aktiivisuus on $18{,}0\\,\\text{h}$ myöhemmin? Anna vastaus megabecquereleinä.",
       "answer": 92.8,
       "unit": "MBq",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 247.1, "feedback": "Aktiivisuus ei pienene tasaisesti. Mitä sille tapahtuu jokaisen puoliintumisajan aikana?"},
+        {"value": 37.03, "feedback": "Tarkista hajoamislaki: hajoamisvakio ei ole sama kuin 1 jaettuna puoliintumisajalla."}
+      ]
     },
     {
       "id": "fy8-9-L1-02",
@@ -15,7 +19,10 @@
       "text": "Radonia sisältävä ilmanäyte suljetaan tiiviiseen astiaan. Radon-222:n puoliintumisaika on $3{,}82\\,\\text{d}$. Kuinka monta prosenttia radonytimistä on hajoamatta $10{,}0\\,\\text{d}$:n kuluttua? Oletetaan, ettei astiaan synny uutta radonia.",
       "answer": 16.3,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 83.71, "feedback": "Tämä on hajonneiden ytimien osuus. Kumpia kysyttiin?"}
+      ]
     },
     {
       "id": "fy8-9-L1-03",
@@ -23,7 +30,10 @@
       "text": "Cesium-137:n puoliintumisaika on $30{,}1\\,\\text{a}$. Mikä on sen hajoamisvakio? Anna vastaus yksikössä $\\tfrac{1}{\\text{a}}$.",
       "answer": 0.023,
       "unit": "1/a",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.03322, "feedback": "Hajoamisvakion ja puoliintumisajan välillä on kerroin. Johda se: mitä hajoamislaista saadaan, kun aktiivisuus on puolittunut?"}
+      ]
     },
     {
       "id": "fy8-9-L1-04",
@@ -39,7 +49,11 @@
       "text": "Näytteen aktiivisuus pienenee $48{,}0\\,\\text{h}$:ssa arvosta $800\\,\\text{kBq}$ arvoon $200\\,\\text{kBq}$. Mikä on näytteen isotoopin puoliintumisaika? Anna vastaus tunteina.",
       "answer": 24.0,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 48, "feedback": "Kuinka monta kertaa aktiivisuus puolittuu tässä ajassa?"},
+        {"value": 12, "feedback": "Aktiivisuus pieneni neljäsosaan. Montako puolittumista se on?"}
+      ]
     },
     {
       "id": "fy8-9-L1-06",
@@ -86,7 +100,10 @@
       "text": "Koboltti-60-säteilylähteen aktiivisuus on alussa $A_0$. Koboltti-60:n puoliintumisaika on $5{,}27\\,\\text{a}$. Kuinka kauan kuluu siihen, että lähteen aktiivisuus on pienentynyt $10{,}0\\,\\%$:iin alkuarvostaan? Anna vastaus vuosina.",
       "answer": 17.5,
       "unit": "a",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.8011, "feedback": "Lopuksi jäljellä on $10\\,\\%$, ei $90\\,\\%$. Tarkista, kumman sijoitit."}
+      ]
     },
     {
       "id": "fy8-9-L1-09",
@@ -131,7 +148,11 @@
       "text": "Jodi-131:n puoliintumisaika on $8{,}02\\,\\text{d}$. Mikä on sen hajoamisvakio yksikössä $\\tfrac{1}{\\text{s}}$? Anna vastaus yksikössä $10^{-6}\\,\\tfrac{1}{\\text{s}}$.",
       "answer": 1.0,
       "unit": "10⁻⁶ 1/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 86430, "feedback": "Vastauksen yksikkö on $\\tfrac{1}{\\text{s}}$. Missä yksikössä puoliintumisajan pitää silloin olla?"},
+        {"value": 0.08643, "feedback": "Vastauksen yksikkö on $\\tfrac{1}{\\text{s}}$. Missä yksikössä puoliintumisajan pitää silloin olla?"}
+      ]
     },
     {
       "id": "fy8-9-L2-02",
@@ -140,7 +161,11 @@
       "text": "Vanhan savuilmaisimen säteilylähteessä on amerikium-241:tä, ja lähteen aktiivisuus on $37\\,\\text{kBq}$. Amerikium-241:n puoliintumisaika on $433\\,\\text{a}$. Kuinka monta amerikiumydintä lähteessä on? Käytä $1\\,\\text{a} = 365{,}25\\,\\text{d}$. Anna vastaus yksikössä $10^{14}$.",
       "answer": 7.3,
       "unit": "· 10¹⁴",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.311e-7, "feedback": "Becquerel on hajoamisia sekunnissa. Missä yksikössä puoliintumisajan pitää olla?"},
+        {"value": 5.056, "feedback": "Hajoamisvakio ei ole 1 jaettuna puoliintumisajalla. Mikä kerroin puuttuu?"}
+      ]
     },
     {
       "id": "fy8-9-L2-03",
@@ -148,7 +173,11 @@
       "text": "PET-kuvauksessa käytettävää fluori-18-valmistetta, jonka aktiivisuus on $2{,}00\\,\\text{GBq}$, kuljetetaan tuotantolaitokselta sairaalaan. Matka kestää $2\\,\\text{h}\\ 30\\,\\text{min}$. Fluori-18:n puoliintumisaika on $110\\,\\text{min}$. Mikä on valmisteen aktiivisuus sen saapuessa? Anna vastaus megabecquereleinä.",
       "answer": 777,
       "unit": "MBq",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1969, "feedback": "Matka-ajan ja puoliintumisajan pitää olla samassa yksikössä."},
+        {"value": 838.3, "feedback": "Tarkista, miten muunsit matka-ajan: tunnissa on 60 minuuttia, ei sata."}
+      ]
     },
     {
       "id": "fy8-9-L2-04",
@@ -270,7 +299,10 @@
             "43"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 70, "feedback": "Taustasäteily on mukana lukemissa. Mitä sille pitää tehdä ennen puolittumisen etsimistä?"}
+      ]
     },
     {
       "id": "fy8-9-L2-07",
@@ -454,7 +486,11 @@
       "text": "Elävässä kasvissa hiili-14:n osuus hiilestä pysyy vakiona, koska kasvi ottaa ilmasta jatkuvasti uutta hiiltä. Kasvin kuoltua hiili-14 hajoaa, eikä uutta tule tilalle.\n\nArkeologisesta puunpalasta mitattu hiili-14:n aktiivisuus grammaa hiiltä kohti on $38{,}0\\,\\%$ elävän puun vastaavasta aktiivisuudesta. Hiili-14:n puoliintumisaika on $5700\\,\\text{a}$.\n\nKuinka kauan sitten puu kuoli? Anna vastaus vuosina.",
       "answer": 7960,
       "unit": "a",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3931, "feedback": "Tarkista, sijoititko jäljellä olevan vai hajonneen osuuden."},
+        {"value": 3534, "feedback": "Hajoaminen ei etene tasaisesti ajan suhteen. Käytä hajoamislakia."}
+      ]
     },
     {
       "id": "fy8-9-L3-02",
@@ -462,7 +498,10 @@
       "text": "Säteilymittari näyttää radioaktiivisen näytteen lähellä alussa $820$ pulssia minuutissa ja $10{,}0\\,\\text{min}$ myöhemmin $230$ pulssia minuutissa. Kun näyte viedään pois, mittari näyttää taustasäteilyä $30$ pulssia minuutissa. Mikä on näytteen isotoopin puoliintumisaika? Anna vastaus minuutteina.",
       "answer": 5.05,
       "unit": "min",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.453, "feedback": "Mittari laskee myös taustaa. Mikä osa lukemista on näytteen omaa säteilyä?"}
+      ]
     },
     {
       "id": "fy8-9-L3-03",

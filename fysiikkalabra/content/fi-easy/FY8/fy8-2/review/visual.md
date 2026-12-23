@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: dc87c18276f02dd9
+CONTENT-HASH: e44693793ce431e8
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim 1280 capture — the controls sit below the readout, in a different order than at 390 px; only a layout note, not blocking.
+- [Minor] figure 8 (fluorescence) — for science: the arrows are still labelled "lämpöä", while the edited text now says the energy goes in small steps to the vibrations of the molecule — relabel to match, if the teacher approves a figure change.
 
 ## Checked
-- delta review (sim.js background gradient, teacher figure): opened fy8-2-sim-390, fy8-2-sim-1280 and fig-1-390.
-- The paper background gradient and the soft shadow under the picture are smooth. The level lines, the labels with LaTeX, the tube, the spectroscope and the spectrum bar keep their contrast and are not clipped, at either width.
-- fig-1 (slit, prism, spectrum) is clear and uncluttered at 390 px.
+- Batch delta review: changed passages captured at 390 px from the built fi-easy page (details and choices opened; scratchpad snip-les2-fi-easy); no KaTeX errors, page width 390.
+- fig-6, fig-7, fig-8, fig-9 captures at 390 px; translated aria-labels read.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

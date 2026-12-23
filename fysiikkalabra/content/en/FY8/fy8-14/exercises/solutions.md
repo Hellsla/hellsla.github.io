@@ -395,7 +395,7 @@ The dose of the PET part, $4.2\,\text{mSv}$, is of the same order of magnitude a
 
 **Principle:** If the radiation is attenuated according to the half-value thickness, every additional layer of equal thickness reduces the count rate by the same factor. The count rate is proportional to the intensity of the radiation reaching the detector, so $R = R_0 \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, and the unknown thickness has to be solved with a logarithm.
 
-**Reading the graph:** The count rates of all the plates are read from the table. In part a) the ratios are calculated: $689 : 1006 = 0.685$, $468 : 689 = 0.679$, $327 : 468 = 0.699$ and $221 : 327 = 0.676$. They are almost the same, about $0.68$, although the measurement has small random variation.
+**Reading the table:** The count rates of all the plates are read from the table. In part a) the ratios are calculated: $689 : 1006 = 0.685$, $468 : 689 = 0.679$, $327 : 468 = 0.699$ and $221 : 327 = 0.676$. They are almost the same, about $0.68$, although the measurement has small random variation.
 
 So every $5.0\,\text{mm}$ of plate reduces the count rate to the same fraction, which fits exponential attenuation. In part b) the half-value thickness is calculated from the first and the last row of the table. As a check, a line fitted to all five points between $\ln R$ and $d$ gives $d_{1/2} = 9.18\,\text{mm}$ and $d_x = 12.1\,\text{mm}$, that is, the same answer.
 

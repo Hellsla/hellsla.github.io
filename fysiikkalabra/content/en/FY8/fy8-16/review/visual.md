@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 981e0559e723dc36
+CONTENT-HASH: bf709b3c79be776c
 
 ## Blocking
 
 ## Polish
-- [Minor] experiment koe-1 panel — the "Initial state" row reads "galaxy: galaxy 1" and the sim's "Assumptions of the model and explanation" link sits above "Assumptions of the model", which looks like a duplicate. This is not part of the delta, so it can wait.
+- [Minor] content/en/FY8/fy8-16/meta.json, prior card "Doppler effect" — "is observed longer (Doppler effect)" is awkward and repeats the card title — "The wavelength from a receding source is observed to be longer."
 
 ## Checked
-- Delta round 3: names.galaksi "galaksi" → "galaxy". I opened fy8-16-exp-koe-1-390-1 and -390-2 (Initial state, Varied, the readings table header and the galaxy selector label) and fy8-16-lab-1280 (the same panel on a laptop).
-- "galaxy" now shows in the Initial state line, the Varied line and the table header ("galaxy d (Mpc) Δλ (nm) z v (km/s)") in English. No Finnish word is left and nothing is clipped or overflowing.
-- The layout of the rest of the panel and the simulation survived the change.
+- Delta, own captures of the built en page at 390 and 1280 px: Prior knowledge box; Prediction 2 pending note with quoted part name; calcium-line transfer task with hints and solution (417.0 nm, 260 Mpc) and wrong-value feedback; year-conversion feedback (365.25, 390 px).
+- Binding-energy figure at 390 px.
+- No KaTeX errors, page width 390/1280.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

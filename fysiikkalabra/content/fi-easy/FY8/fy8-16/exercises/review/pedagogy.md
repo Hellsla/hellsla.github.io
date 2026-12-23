@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 1ebb2bc21a5f7437
+CONTENT-HASH: 733a2bf0c142fe0b
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- The helium-fusion answer is now 7.27 MeV (three figures); exercises.json, the answer line and the reasonableness check agree, and the tolerance still accepts 7.274.
-- The solution's substitution still shows 7.2741 MeV before rounding, so a student can follow it.
-- Judged the text changes since the last verdict; earlier checks stand. No new captures.
+- L1-01 new data 511,0 nm: z = 24,9/486,1 = 0,0512; substitution, three figures and the reasonableness check agree; dividing by the wrong wavelength (0,0487) is no longer accepted.
+- L3-03: H0 = 70,0 and 1,30 · 10² Mpc consistent in task and solution; 126 Mpc is not accepted as correct.
+- New mistake feedback (L2-03, L3-01, L3-05): each value matches one recognisable error; the short questions repair it without giving the answer.
+- Selkeä suomi of the changed sentences.
+- No capture opened (numbers and feedback only).

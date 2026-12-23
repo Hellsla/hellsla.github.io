@@ -16,5 +16,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy8-kaksoisrakokoe": "Even electrons sent one at a time build up an interference pattern.",
+    "card:fy5-seisova-aalto": "On a string fixed at both ends only certain standing waves can form.",
+    "card:fy8-vetyatomin-energia": "The energy levels of hydrogen are $E_n = -13.6\\,\\text{eV}/n^2$.",
+    "card:fy8-emissio": "The photon from a transition has the energy difference of two energy levels."
+  }
 }

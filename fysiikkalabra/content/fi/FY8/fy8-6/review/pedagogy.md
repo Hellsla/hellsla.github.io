@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 87f6de9f4b819a46
+CONTENT-HASH: 28bb4735856e4975
 
 ## Blocking
 
-(none)
-
 ## Polish
 
-(none new; the five Polish items of round 1 stand as reported)
-
 ## Checked
-
-- Delta: lesson-answers.py exit-1 now uses 405 nm, matching exit-ticket.json question 1 (violetti laserdiodi, 405 nm). The answer 3,06 V equals hc/(e*405 nm) and the ticket text.
-- The model answer says the measured threshold is slightly below 3,06 V; the lesson table gives 2,95 V for violet, so the sentence is true.
-- The ticket still tests the core idea (eU_k ~ hf) with numbers different from the example (630 nm) and the exercises (470 nm).
-- No student-facing text changed; the earlier pass otherwise stands.
+- Read: delta packet, lesson.md (whole), inquiry.json, exit-ticket.json. No page captures (packet lists none); figures read only as source.
+- Worked example: 1,602·10^-19 C · 1,22 V : 3,00·10^14 Hz = 6,5148·10^-34 J s, so Tulos 6,51·10^-34 J s is right and follows directly from the Sijoitus row (6,52 came from double rounding).
+- Deviation (6,5148 − 6,626) : 6,626 = −1,7 %, consistent with Järkevyys; the unrounded intermediate lets a student reproduce it.
+- Stage structure and the three-figure justification are unchanged.
+- No other 6,52 or 6,515 in the lesson, inquiry or exit ticket.

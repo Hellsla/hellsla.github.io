@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f10c648b51137f16
-SCOPE: delta added-exercise from d13c797269e79827 base 267855b7335a
+CONTENT-HASH: e7a23a0f54113109
 
 ## Blocking
+None.
 
 ## Polish
-- fy8-3-L2-10 — the fact that the Bohr ground-state kinetic energy is 13.6 eV is given, good; say in the solution that it equals the ionisation energy so the student sees where the number comes from.
+None.
 
 ## Checked
-- Level 2 fits: eV to J conversion, rearranging, square root, order of magnitude; not a repeat of the other L2 tasks.
-- Reasoning options catch real errors (no square root, eV not converted, speed of light assumption); feedback numbers match the 3-rule.
-- Non-relativistic check (0,7 % of c) included in the reasonableness.
-- Solution complete and followable.
+- L3-04: the solution answers $366\,\text{THz}$, rounds up from $365.3\,\text{THz}$ and says why (smallest sufficient frequency); a student can follow it.
+- Box check with key 372.6, tolerance 2 % (templates/virhe.js): $365.3$ and $366\,\text{THz}$ are accepted; $365\,\text{THz}$ is only "close". Values up to about $380\,\text{THz}$ are also accepted, the price of the one-sided limit; the shown answer is $366$.
+- Teacher-approved text changes not re-judged. No captures needed.

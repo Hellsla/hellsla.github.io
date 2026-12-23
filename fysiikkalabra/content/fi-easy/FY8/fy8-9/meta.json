@@ -36,5 +36,10 @@
       "term": "hajoamisvakio",
       "explain": "Luku, joka kertoo ytimen hajoamistodennäköisyyden aikayksikössä. Sen suuruus saadaan puoliintumisajasta."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy8-radioaktiivisuus": "Radioaktiivinen ydin hajoaa satunnaisesti. Silloin syntyy säteilyä.",
+    "math:potenssit": "Kun luku kerrotaan $(\\tfrac12)^n$:llä, se puolittuu $n$ kertaa.",
+    "math:logaritmi": "Logaritmilla eksponentti saadaan alas: $\\ln a^b = b\\ln a$."
+  }
 }

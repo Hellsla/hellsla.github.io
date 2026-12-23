@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8f55126b61de61e8
+CONTENT-HASH: f3f897f9e8ebf2ca
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim canvas, 390 px — the soft shadow under the bench and the highlight on the tube are subtle at phone size. They do no harm, so no change is needed.
-- [Minor] carried over from the previous report (not new) — "enintään-arvo pyöristetään alas" is clumsy. Suggest "enimmäismäärä pyöristetään alas".
+- [Minor] GM figure `aria-label` — the positive ion now labelled "ioni" is not mentioned — add that the gas atom is left as a positive ion.
+- [Minor] GM figure, for science: the wire crosses the right metal end wall with no insulator drawn, so (+) wire and (−) wall appear to touch — consider a small insulating bushing at the next figure change.
 
 ## Checked
-- fy8-12-sim-390: the sim at rest. The gradients on the holder, bench, tube and counter work. The labels, the N and t readout and the controls are legible, with no clipping or overflow.
-- fy8-12-sim-t50-1280: the sim running with gamma. The wavy photons have a white edge and stay legible, and the avalanche glow reads clearly. The counter display is intact.
-- docs/audits/2026-12-19-sim-grafiikka-fy8/fy8-12-ennen-jalkeen.png: the before/after states at 360, 390 and 1280 px for gamma, beta, alpha and background. The alpha balls (purple) and beta balls (blue) with a short fading trail are clearly distinct from each other and from the gamma (orange), so colour coding is unchanged. They are readable against the plates, and the heat glow in the plate does not hide the labels. Beta and alpha look as intended at all three widths.
-- The diff touches only sim drawing (graphics helpers) and no text, formulas or labels, so the theory pages were not re-read.
+- Delta only; packet captures were stale, so own captures from the built preview.
+- Opened: GM figure in context at 390 and 1280 px; $W$ paragraphs at 390 and 1280 px; aria-label text. The drawing is shared with the Finnish page, whose window crop was also enlarged.
+- Thin window distinct with β passing through it; "ikkuna" and "ioni" labels clear; all electrons blue.
+- "Tämä $34\,\text{eV}$ on enemmän kuin…" is unambiguous; paragraph break and formula layout fine. No KaTeX errors, no page overflow.
+- Not opened: contact sheets and other captures.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

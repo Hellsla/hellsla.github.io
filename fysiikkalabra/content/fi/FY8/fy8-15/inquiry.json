@@ -246,26 +246,26 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Kosmisen säteilyn törmäyksissä yläilmakehässä syntyy myoneja, joita tulee maanpinnalle jatkuvasti. Myoni hajoaa reaktiolla $\\mu^- \\to e^- + \\bar{\\nu}_e + \\nu_\\mu$. Kuinka paljon energiaa hajoamisessa vapautuu? Massat ovat $m_\\mu = 105{,}658\\,\\tfrac{\\text{MeV}}{c^2}$ ja $m_e = 0{,}511\\,\\tfrac{\\text{MeV}}{c^2}$; neutriinojen massat ovat merkityksettömän pieniä. Vastaa megaelektronivoltteina.",
-      "answer": 105.147,
+      "prompt": "Kosmisen säteilyn törmäyksissä yläilmakehässä syntyy pioneja, jotka hajoavat nopeasti. Negatiivinen pioni hajoaa reaktiolla $\\pi^- \\to \\mu^- + \\bar{\\nu}_\\mu$. Kuinka paljon energiaa hajoamisessa vapautuu? Massat ovat $m_\\pi = 139{,}570\\,\\tfrac{\\text{MeV}}{c^2}$ ja $m_\\mu = 105{,}658\\,\\tfrac{\\text{MeV}}{c^2}$; antineutriinon massa on merkityksettömän pieni. Vastaa megaelektronivoltteina.",
+      "answer": 33.912,
       "unit": "MeV",
       "tolerance": 0.002,
       "hints": [
         "Vapautuva energia on massojen erotusta vastaava energia $Q = (m_\\text{alku} - m_\\text{loppu})\\,c^2$.",
-        "Alussa on vain myoni, lopussa elektroni ja kaksi neutriinoa, joiden massat jätetään pois.",
-        "$$\n\\begin{aligned}\nQ &= (105{,}658 - 0{,}511)\\,\\text{MeV}\n\\end{aligned}\n$$."
+        "Alussa on vain pioni, lopussa myoni ja antineutriino, jonka massa jätetään pois.",
+        "$$\n\\begin{aligned}\nQ &= (139{,}570 - 105{,}658)\\,\\text{MeV}\n\\end{aligned}\n$$."
       ],
       "mistakes": [
         {
-          "value": 106.2,
-          "feedback": "Laskit massat yhteen. Vapautuva energia on alkutilan ja lopputilan massojen erotus, joten lopputilan elektronin massa vähennetään myonin massasta."
+          "value": 245.2,
+          "feedback": "Laskit massat yhteen. Vapautuva energia on alkutilan ja lopputilan massojen erotus, joten lopputilan myonin massa vähennetään pionin massasta."
         },
         {
-          "value": 105.7,
-          "feedback": "Tämä on myonin koko lepoenergia. Elektroni on lopputilassa, joten sen massaa $0{,}511\\,\\tfrac{\\text{MeV}}{c^2}$ vastaava energia ei vapaudu; vähennä se."
+          "value": 139.6,
+          "feedback": "Tämä on pionin koko lepoenergia. Myoni on lopputilassa, joten sen massaa $105{,}658\\,\\tfrac{\\text{MeV}}{c^2}$ vastaava energia ei vapaudu; vähennä se."
         }
       ],
-      "solution": "**Annettu:** $\\mu^- \\to e^- + \\bar{\\nu}_e + \\nu_\\mu$, $m_\\mu = 105{,}658\\,\\tfrac{\\text{MeV}}{c^2}$, $m_e = 0{,}511\\,\\tfrac{\\text{MeV}}{c^2}$, neutriinojen massat merkityksettömän pienet\n\n**Kysytty:** hajoamisessa vapautuva energia $Q$ megaelektronivoltteina\n\n**Periaate:** Hajoavan hiukkasen massa on suurempi kuin syntyvien hiukkasten massojen summa, ja erotusta vastaava energia vapautuu syntyvien hiukkasten liike-energiaksi ($E = mc^2$). Hajoaminen on sallittu: varaus $-1 = -1 + 0 + 0$ ja leptoniluku $1 = 1 + (-1) + 1$ säilyvät.\n\n**Kaava:** $Q = (m_\\text{alku} - m_\\text{loppu})\\,c^2$, josta $Q = (m_\\mu - m_e)\\,c^2$\n\n**Muunnokset:** Ei tarvita: massat ovat yksikössä $\\tfrac{\\text{MeV}}{c^2}$, joten $c^2$ supistuu ja $Q$ saadaan megaelektronivoltteina.\n\n**Sijoitus:** $Q = (105{,}658 - 0{,}511)\\,\\tfrac{\\text{MeV}}{c^2} \\cdot c^2 = 105{,}147\\,\\text{MeV}$\n\n**Vastaus:** $105{,}147\\,\\text{MeV}$, tuhannesosan tarkkuudella kuten annetut massat.\n\n**Järkevyys:** Elektroni on noin $200$ kertaa myonia kevyempi, joten lähes koko myonin lepoenergia, noin $106\\,\\text{MeV}$, vapautuu. Energia on yli sata kertaa neutronin hajoamisen $0{,}782\\,\\text{MeV}$, koska myonin ja elektronin massaero on paljon suurempi kuin neutronin ja protonin."
+      "solution": "**Annettu:** $\\pi^- \\to \\mu^- + \\bar{\\nu}_\\mu$, $m_\\pi = 139{,}570\\,\\tfrac{\\text{MeV}}{c^2}$, $m_\\mu = 105{,}658\\,\\tfrac{\\text{MeV}}{c^2}$, antineutriinon massa merkityksettömän pieni\n\n**Kysytty:** hajoamisessa vapautuva energia $Q$ megaelektronivoltteina\n\n**Periaate:** Hajoavan hiukkasen massa on suurempi kuin syntyvien hiukkasten massojen summa, ja erotusta vastaava energia vapautuu syntyvien hiukkasten liike-energiaksi ($E = mc^2$). Hajoaminen on sallittu: varaus $-1 = -1 + 0$ ja leptoniluku $0 = 1 + (-1)$ säilyvät.\n\n**Kaava:** $Q = (m_\\text{alku} - m_\\text{loppu})\\,c^2$, josta $Q = (m_\\pi - m_\\mu)\\,c^2$\n\n**Muunnokset:** Ei tarvita: massat ovat yksikössä $\\tfrac{\\text{MeV}}{c^2}$, joten $c^2$ supistuu ja $Q$ saadaan megaelektronivoltteina.\n\n**Sijoitus:** $Q = (139{,}570 - 105{,}658)\\,\\tfrac{\\text{MeV}}{c^2} \\cdot c^2 = 33{,}912\\,\\text{MeV}$\n\n**Vastaus:** $33{,}912\\,\\text{MeV}$, tuhannesosan tarkkuudella kuten annetut massat.\n\n**Järkevyys:** Myonin massa on noin kolme neljäsosaa pionin massasta, joten pionin noin $140\\,\\text{MeV}$:n lepoenergiasta vapautuu noin neljäsosa. Energia on yli neljäkymmentä kertaa neutronin hajoamisen $0{,}782\\,\\text{MeV}$, koska pionin ja myonin massaero on paljon suurempi kuin neutronin ja protonin."
     },
     {
       "id": "harjoitukset",
