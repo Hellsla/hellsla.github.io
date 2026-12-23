@@ -69,16 +69,19 @@ def flux():
 
 
 def dynamo():
-    f = Fig("kal-dynamo", 372, "Periaatekuva: kestomagneetti pyörii paikallaan olevan käämin sisällä, ja käämi on kytketty lamppuun.", size=34)
+    f = Fig("kal-dynamo", 372, "Periaatekuva: kestomagneetti pyörii paikallaan olevan käämin sisällä. Käämi on piirretty halkileikkauksena, sen akseli on vaakasuorassa, ja se on kytketty lamppuun.", size=34)
     f.w = 560
-    for k in range(5):
-        f.circle(200, 170, 120 + 7 * k, "none", COPPER, 3)
+    # the coil seen from the side, cut open: its axis lies level in the picture, the wires are cut above and below the
+    # magnet. The magnet turns in the plane of the picture, so the flux through the coil changes.
+    for y in (48, 70, 270, 292):
+        for k in range(7): f.circle(134 + 22 * k, y, 10, COPPER, INK, 2)
+    f.line(70, 170, 330, 170, MUTED, 2.5, "12 8")
     f.rect(120, 140, 80, 60, NPOLE, INK, 3, 6); f.rect(200, 140, 80, 60, SPOLE, INK, 3, 6)
     f.tex(160, 170, r"\text{N}", "middle"); f.tex(240, 170, r"\text{S}", "middle")
     f.circle(200, 170, 8, INK)
     f.path("M250,115 A75,75 0 0 0 160,105", stroke=INK, w=4)
     f.path("M148,113 L157,93 L170,112 Z", INK)
-    f.path("M300,95 H470 V145", stroke=INK, w=4); f.path("M300,245 H470 V195", stroke=INK, w=4)
+    f.path("M278,59 H470 V145", stroke=INK, w=4); f.path("M278,281 H470 V195", stroke=INK, w=4)
     f.circle(470, 170, 26, HEAT_LIGHT, INK, 3)
     f.line(452, 152, 488, 188, INK, 3); f.line(488, 152, 452, 188, INK, 3)
     f.tex(200, 346, r"\text{käämi paikallaan}", "middle", INK, 34, 320)
@@ -92,16 +95,16 @@ def coil_dims():
     for x in (90, 560): f.arrow(x, 92, x, 428, FIELD, 4, 20)
     f.tex(600, 150, r"\overline{B}", "middle", FIELD, 40)
     f.line(24, 260, 160, 260, INK, 5); f.line(360, 260, 430, 260, INK, 5)
-    f.rect(160, 165, 200, 190, "none", COPPER, 9)
+    f.rect(160, 180, 200, 160, "none", COPPER, 9)
     f.path("M52,226 A18,36 0 1 0 62,292", stroke=INK, w=4)
     f.path("M66,300 L48,290 L66,280 Z", INK)
     f.line(160, 130, 360, 130, INK, 3)
     for x in (160, 360): f.line(x, 118, x, 142, INK, 3)
     f.tex(260, 104, r"5{,}0\,\text{cm}", "middle", INK, 34, 160)
-    f.line(392, 165, 392, 355, INK, 3)
-    for y in (165, 355): f.line(380, y, 404, y, INK, 3)
-    f.tex(416, 318, r"4{,}0\,\text{cm}", "start", INK, 34, 140)
-    f.tex(260, 392, r"250\ \text{kierrosta}", "middle", INK, 34, 240)
+    f.line(392, 180, 392, 340, INK, 3)
+    for y in (180, 340): f.line(380, y, 404, y, INK, 3)
+    f.tex(416, 308, r"4{,}0\,\text{cm}", "start", INK, 34, 140)
+    f.tex(260, 380, r"250\ \text{kierrosta}", "middle", INK, 34, 240)
     return f.svg()
 
 
