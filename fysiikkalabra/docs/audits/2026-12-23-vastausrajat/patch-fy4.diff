@@ -1,0 +1,781 @@
+diff --git a/fysiikkalabra/content/en/FY4/fy4-13/exercises/exercises.json b/fysiikkalabra/content/en/FY4/fy4-13/exercises/exercises.json
+index 5bd106bec..26710a838 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-13/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY4/fy4-13/exercises/exercises.json
+@@ -328,7 +328,7 @@
+       "id": "fy4-13-L3-01",
+       "level": 3,
+       "text": "An elevator cabin of mass $800\\,\\text{kg}$ hangs from the end of a light, inextensible rope. The rope passes over a light, frictionless wheel, and at its other end is a counterweight of mass $1200\\,\\text{kg}$.\n\nThe counterweight descends and the cabin rises. Friction and air resistance are neglected.\n\nDraw the free-body diagrams of the cabin and the counterweight. What is the force that the rope exerts on the axle of the wheel, when the wheel is light and the axle holds it in place?",
+-      "answer": 19000,
++      "answer": 18835.2,
+       "unit": "N",
+       "tolerance": 0.02,
+       "fbd": "equations"
+diff --git a/fysiikkalabra/content/en/FY4/fy4-13/exercises/solutions.md b/fysiikkalabra/content/en/FY4/fy4-13/exercises/solutions.md
+index 9dd2b03b7..db2697a3f 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-13/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY4/fy4-13/exercises/solutions.md
+@@ -203,7 +203,7 @@ a alas
+ **Formula:** Newton's second law for each body separately, $\Sigma F = ma$, with the positive direction along the motion. $T - m_1 g = m_1 a$ and $m_2 g - T = m_2 a$, so $T = \dfrac{2 m_1 m_2}{m_1 + m_2}\cdot g$. For the wheel $\Sigma F = 0$, that is, $F_\text{axle} - 2T = 0$, so $F_\text{axle} = 2T$
+ **Conversions:** All quantities are in SI units, so no conversions are needed.
+ **Substitution:** $$\begin{aligned} &T \\ &= \dfrac{2 \cdot 800\,\text{kg} \cdot 1200\,\text{kg}}{800\,\text{kg} + 1200\,\text{kg}} \\ &\cdot 9.81\,\text{m/s}^2 \\ &= 960\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\ &= 9418\,\text{N} \end{aligned}$$ and $F_\text{axle} = 2 \cdot 9418\,\text{N} = 18\,835\,\text{N}$
+-**Answer:** $19000\,\text{N}$, that is $19\,\text{kN}$, two significant figures, because the masses are given to the nearest hundred kilograms.
++**Answer:** $18\,800\,\text{N}$, that is $18.8\,\text{kN}$, three significant figures like the mass $800\,\text{kg}$.
+ **Reasonableness:** The weights are $m_1 g \approx 7850\,\text{N}$ and $m_2 g \approx 11\,770\,\text{N}$, and $T = 9418\,\text{N}$ lies between them. The force on the axle, $18\,835\,\text{N}$, is smaller than the sum of the weights, $19\,620\,\text{N}$, because the counterweight accelerates downward.
+ 
+ ## fy4-13-L3-02
+diff --git a/fysiikkalabra/content/en/FY4/fy4-16/exercises/exercises.json b/fysiikkalabra/content/en/FY4/fy4-16/exercises/exercises.json
+index 76b339082..32b0d1858 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-16/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY4/fy4-16/exercises/exercises.json
+@@ -127,7 +127,7 @@
+       "text": "A student of mass $60.0\\,\\text{kg}$ stands on a bathroom scale in a lift. The scale measures the normal force and shows it in kilograms, that is, divides it by $9.81\\,\\text{m/s}^2$. For a moment the scale shows $66.5\\,\\text{kg}$. How large is the acceleration of the lift at this moment, and in which direction does it point?",
+       "answer": 1.06275,
+       "unit": "m/s²",
+-      "tolerance": 0.02,
++      "tolerance": 0.04,
+       "fbd": "equations"
+     },
+     {
+@@ -368,7 +368,7 @@
+       "figure": "fy4-16/hissi-kuvaaja",
+       "answer": 0.6433,
+       "unit": "m/s²",
+-      "tolerance": 0.02,
++      "tolerance": 0.03,
+       "mistakes": [
+         {"value": 9.167, "feedback": "You divided the normal force by the mass. The weight also acts on the person: find the net force first."},
+         {"value": 38.6, "feedback": "This is the net force. The question asks for the acceleration: which law connects the two?"}
+@@ -452,7 +452,7 @@
+       ],
+       "answer": 2.205,
+       "unit": "kN",
+-      "tolerance": 0.03,
++      "tolerance": 0.02,
+       "fbd": "equations",
+       "data": {
+         "caption": "Speed of the skydiver after the parachute opens",
+diff --git a/fysiikkalabra/content/en/FY4/fy4-16/exercises/solutions.md b/fysiikkalabra/content/en/FY4/fy4-16/exercises/solutions.md
+index 310e3b285..b2b297e16 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-16/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY4/fy4-16/exercises/solutions.md
+@@ -107,7 +107,7 @@ a ylös
+ **Formula:** Newton's second law $\Sigma F = ma$. Positive direction up: $N - mg = ma$, so $a = \dfrac{N - mg}{m}$. When the reading is $L = \tfrac{N}{g}$, $N = Lg$ and $a = g\left(\dfrac{L}{m} - 1\right)$
+ **Conversions:** The reading is changed into the normal force by multiplying by $g$: $N = 66.5\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 652.4\,\text{N}$.
+ **Substitution:** $a = 9.81\,\text{m/s}^2\cdot\left(\dfrac{66.5\,\text{kg}}{60.0\,\text{kg}} - 1\right) = 9.81\,\text{m/s}^2\cdot 0.10833 = 1.063\,\text{m/s}^2$
+-**Answer:** $1.06\,\text{m/s}^2$ upwards, three significant figures like the mass $60.0\,\text{kg}$ and the reading $66.5\,\text{kg}$.
++**Answer:** $1.1\,\text{m/s}^2$ upwards, two significant figures, because the difference $66.5\,\text{kg} - 60.0\,\text{kg} = 6.5\,\text{kg}$ is known to two figures.
+ **Reasonableness:** The reading is about $11\,\%$ larger than the mass, so the acceleration is about $11\,\%$ of the acceleration of free fall, about $1\,\text{m/s}^2$. The lift either starts up or slows down while moving down: both give an acceleration pointing up.
+ 
+ ## fy4-16-L2-02
+diff --git a/fysiikkalabra/content/en/FY4/fy4-17/exercises/exercises.json b/fysiikkalabra/content/en/FY4/fy4-17/exercises/exercises.json
+index 963aafe14..c3dba5d4e 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-17/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY4/fy4-17/exercises/exercises.json
+@@ -172,7 +172,7 @@
+       "id": "fy4-17-L2-03",
+       "level": 2,
+       "text": "A cargo ship floats in sea water. The mass of the ship with its cargo is $5.00 \\cdot 10^3$ tonnes. The density of sea water is $1.02 \\cdot 10^3\\,\\text{kg/m}^3$ (MAFY). Draw the free-body diagram of the ship. How large a volume of water does the ship displace? Answer in cubic metres.",
+-      "answer": 4901.9607843137255,
++      "answer": 4900,
+       "unit": "m³",
+       "tolerance": 0.02,
+       "fbd": "equations"
+diff --git a/fysiikkalabra/content/en/FY4/fy4-17/exercises/solutions.md b/fysiikkalabra/content/en/FY4/fy4-17/exercises/solutions.md
+index 0ba895f06..218b54833 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-17/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY4/fy4-17/exercises/solutions.md
+@@ -228,7 +228,7 @@ a 0
+ **Formula:** $\rho_\text{sea} V_\text{disp} g = \rho_\text{ice} V g$, so $V_\text{disp} = \dfrac{\rho_\text{ice}}{\rho_\text{sea}} V$ and $V_\text{above} = V - V_\text{disp}$
+ **Conversions:** The ratio of the densities has no unit, so no conversions are needed.
+ **Substitution:** $\dfrac{\rho_\text{ice}}{\rho_\text{sea}} = \dfrac{917}{1020} = 0.89902$ and $V_\text{above} = (1 - 0.89902) \cdot 1.00 \cdot 10^5\,\text{m}^3 = 10098\,\text{m}^3$
+-**Answer:** $1.01 \cdot 10^4\,\text{m}^3$, three significant figures like the densities; the difference of the densities, $103\,\text{kg/m}^3$, is accurate to three figures.
++**Answer:** $1.0 \cdot 10^4\,\text{m}^3$, two significant figures, because the density of sea water, and so also the difference of the densities, $103\,\text{kg/m}^3$, is known to the nearest ten.
+ **Reasonableness:** The density of ice is about $90\,\%$ of the density of sea water, so about $90\,\%$ of the iceberg is under water and about $10\,\%$, that is, about $1 \cdot 10^4\,\text{m}^3$, above the surface. The result fits the fact that only a small part of an iceberg can be seen.
+ 
+ ## fy4-17-L3-02
+diff --git a/fysiikkalabra/content/en/FY4/fy4-2/exercises/solutions.md b/fysiikkalabra/content/en/FY4/fy4-2/exercises/solutions.md
+index dcdc0025f..8bbb712e6 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-2/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY4/fy4-2/exercises/solutions.md
+@@ -257,7 +257,7 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, that is $s_2 = 16\,\text{m}$
+ **Conversions:** All quantities are in SI units, so no conversions are needed.
+ **Substitution:** $t = \sqrt{\dfrac{2 \cdot 20\,\text{m}}{24.79\,\text{m/s}^2}} = \sqrt{1.614\,\text{s}^2} \approx 1.270\,\text{s}$
+ **Answer:** $1.27\,\text{s}$. The height $20\,\text{m}$ is taken as exact, and the table value $24.79\,\text{m/s}^2$ has four significant figures. The result is still given with three, because different tables differ already in the fourth figure, and the answer is accepted within about $\pm 4\,\%$.
+-**Reasonableness:** On Earth the same drop would take $$\sqrt{2 \cdot 20\,\text{m} : 9.81\,\text{m/s}^2} \approx 2.02\,\text{s}$$. Jupiter's free-fall acceleration is about $2.5$ times as large, and the time is $\sqrt{2.5} \approx 1.6$ times shorter: $2.02\,\text{s} : 1.6 \approx 1.27\,\text{s}$.
++**Reasonableness:** On Earth the same drop would take $$\sqrt{2 \cdot 20\,\text{m} : 9.81\,\text{m/s}^2} \approx 2.02\,\text{s}$$. Jupiter's free-fall acceleration is about $2.53$ times as large, and the time is $\sqrt{2.53} \approx 1.59$ times shorter: $2.02\,\text{s} : 1.59 \approx 1.27\,\text{s}$.
+ 
+ ## fy4-2-L1-10
+ **Asked:** the order of magnitude of the distance $s$ travelled along the runway.
+diff --git a/fysiikkalabra/content/en/FY4/fy4-3/exercises/solutions.md b/fysiikkalabra/content/en/FY4/fy4-3/exercises/solutions.md
+index 7cb3606e7..bf0038c2c 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-3/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY4/fy4-3/exercises/solutions.md
+@@ -70,7 +70,7 @@ a 0
+ **Formula:** First law: $\Sigma F = F - F_\text{d} - F_\text{r} = 0$, so $F_\text{r} = F - F_\text{d}$
+ **Conversions:** The forces are in newtons, so no conversions are needed.
+ **Substitution:** $F_\text{r} = 620\,\text{N} - 380\,\text{N} = 240\,\text{N}$
+-**Answer:** $240\,\text{N}$, to the nearest ten newtons like the given forces, so two significant figures.
++**Answer:** $240\,\text{N}$, three significant figures like the forces $620\,\text{N}$ and $380\,\text{N}$.
+ **Reasonableness:** The sum of the resistances $380\,\text{N} + 240\,\text{N} = 620\,\text{N}$ is as large as the force driving forwards, so the velocity does not change. The rolling resistance is smaller than the air resistance, which fits motorway speeds, at which air resistance is the largest resistance on a car.
+ 
+ ## fy4-3-L1-05
+@@ -111,7 +111,7 @@ a 0
+ **Formula:** First law: $\Sigma F = N - G_1 - F_2 = 0$ and $F_2 = G_2$, so $F = N = G_1 + G_2$
+ **Conversions:** The forces are in newtons, so no conversions are needed.
+ **Substitution:** $F = 8.0\,\text{N} + 5.0\,\text{N} = 13\,\text{N}$
+-**Answer:** $13\,\text{N}$ downwards. The sum is to the nearest tenth of a newton like the weights $8.0\,\text{N}$ and $5.0\,\text{N}$, so it has two significant figures.
++**Answer:** $13.0\,\text{N}$ downwards. The sum is to the nearest tenth of a newton like the weights $8.0\,\text{N}$ and $5.0\,\text{N}$, so it has three significant figures.
+ **Reasonableness:** The table supports both books, so it must support their combined weight. The upper book does not touch the table, however: its weight is transmitted to the table through the lower book as a chain of force pairs.
+ 
+ ## fy4-3-L2-02
+@@ -314,7 +314,7 @@ a 0
+ **Conversions:** The forces are in newtons, so no conversions are needed.
+ **Substitution:** $T = 410\,\text{N} + 40\,\text{N} = 450\,\text{N}$ and
+ $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
+-**Answer:** a) $450\,\text{N}$ and b) $480\,\text{N}$ forwards, two significant figures like the given forces. c) The force of the horse on the cart and the force of the cart on the horse are equally large and oppositely directed, but they act on different objects, so they do not cancel each other. The motion of the cart is decided only by the forces acting on the cart, and the motion of the horse only by the forces acting on the horse. The horse gets going because the road pushes its hooves forwards with a force that is larger than the force of the cart on the horse.
++**Answer:** a) $450\,\text{N}$ and b) $480\,\text{N}$ forwards. The forces are given to the nearest newton, so the sum has three significant figures. c) The force of the horse on the cart and the force of the cart on the horse are equally large and oppositely directed, but they act on different objects, so they do not cancel each other. The motion of the cart is decided only by the forces acting on the cart, and the motion of the horse only by the forces acting on the horse. The horse gets going because the road pushes its hooves forwards with a force that is larger than the force of the cart on the horse.
+ **Reasonableness:** The force of the road $480\,\text{N}$ is as large as the sum of all the resistances $$\begin{aligned} &410\,\text{N} + 40\,\text{N} + 30\,\text{N} \\ &= 480\,\text{N} \end{aligned}$$, so the whole system moves at constant velocity. The friction between the road and the hooves points forwards, because it opposes the hoof slipping backwards.
+ 
+ ## fy4-3-L3-05
+diff --git a/fysiikkalabra/content/en/FY4/fy4-6/exercises/exercises.json b/fysiikkalabra/content/en/FY4/fy4-6/exercises/exercises.json
+index eed3d849f..e927c76fd 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-6/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY4/fy4-6/exercises/exercises.json
+@@ -171,10 +171,10 @@
+       "id": "fy4-6-L2-01",
+       "level": 2,
+       "core": true,
+-      "text": "A sled starts from rest and slides down a hill with an angle of inclination of $12^\\circ$, and reaches a velocity of $3.0\\,\\text{m/s}$ in $4.0\\,\\text{s}$. The acceleration is constant. How large is the coefficient of sliding friction between the sled and the snow? Air drag is ignored.",
+-      "answer": 0.13,
++      "text": "A sled starts from rest and slides down a hill with an angle of inclination of $20^\\circ$, and reaches a velocity of $8.0\\,\\text{m/s}$ in $4.0\\,\\text{s}$. The acceleration is constant. How large is the coefficient of sliding friction between the sled and the snow? Air drag is ignored.",
++      "answer": 0.14701,
+       "unit": "",
+-      "tolerance": 0.04,
++      "tolerance": 0.02,
+       "fbd": "equations"
+     },
+     {
+diff --git a/fysiikkalabra/content/en/FY4/fy4-6/exercises/solutions.md b/fysiikkalabra/content/en/FY4/fy4-6/exercises/solutions.md
+index 091bf11a6..93951ea10 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-6/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY4/fy4-6/exercises/solutions.md
+@@ -97,24 +97,24 @@ komponentit G
+ **Reasonableness:** At $30^\circ$ the sine is exactly $0.5$, so the component along the slope is half of the weight $118\,\text{N}$. The component is always smaller than the weight itself.
+ 
+ ## fy4-6-L2-01
+-**Given:** $\alpha = 12^\circ$, the sled starts from rest, $v = 3.0\,\text{m/s}$ in the time $t = 4.0\,\text{s}$, the acceleration is constant, air drag is ignored; $g = 9.81\,\text{m/s}^2$
++**Given:** $\alpha = 20^\circ$, the sled starts from rest, $v = 8.0\,\text{m/s}$ in the time $t = 4.0\,\text{s}$, the acceleration is constant, air drag is ignored; $g = 9.81\,\text{m/s}^2$
+ **Find:** the coefficient of sliding friction $\mu$ (no unit)
+ **Principle:** The acceleration is obtained from the change of velocity, and Newton's second law along the slope gives the friction. The sled slides, so sliding friction $F_\mu = \mu N$ acts on it. In the perpendicular direction the sled does not accelerate.
+ **Free-body diagram:** The sled as a rectangle along the slope, $x$ down the slope and $y$ perpendicular to the surface, outward. The weight $\overline{G}$ straight down and its components dashed, the normal force $\overline{N}$ perpendicular to the surface, outward, and the sliding friction $\overline{F}_\mu$ up the slope. The acceleration $\overline{a}$ is drawn separately as an orange arrow down the slope.
+ ```voimakuvio
+-pinta -12
++pinta -20
+ G 196,2
+-N 191,9
+-F_mu 25,79 ylös
++N 184,4
++F_mu 27,10 ylös
+ a alas
+-akselit -12
++akselit -20
+ komponentit G
+ ```
+ **Formula:** Acceleration $a = \dfrac{\Delta v}{\Delta t} = \dfrac{v - 0}{t}$. $\Sigma\overline{F} = m\overline{a}$. $y$: $N - mg\cos\alpha = 0$, so $N = mg\cos\alpha$. $x$: $mg\sin\alpha - F_\mu = ma$, and $F_\mu = \mu N = \mu mg\cos\alpha$. So $mg\sin\alpha - \mu mg\cos\alpha = ma$, the mass cancels, and $\mu = \dfrac{g\sin\alpha - a}{g\cos\alpha}$
+ **Conversions:** All quantities are in SI units, so no conversions are needed, and the mass cancels.
+-**Substitution:** $a = \dfrac{3.0\,\text{m/s}}{4.0\,\text{s}} = 0.75\,\text{m/s}^2$ and $\mu = \dfrac{9.81\,\text{m/s}^2\cdot\sin 12^\circ - 0.75\,\text{m/s}^2}{9.81\,\text{m/s}^2\cdot\cos 12^\circ} = \dfrac{2.040 - 0.75}{9.596} = 0.134$
+-**Answer:** $0.13$, two significant figures like the velocity $3.0\,\text{m/s}$ and the time $4.0\,\text{s}$.
+-**Reasonableness:** Without friction the acceleration would be $g\sin 12^\circ \approx 2.0\,\text{m/s}^2$, so friction reduces it, as it should. The coefficient $0.13$ is smaller than $\tan 12^\circ = 0.21$, at which the sled would slide at a constant velocity, and it fits between a plastic sled and snow ($0.05$–$0.3$).
++**Substitution:** $a = \dfrac{8.0\,\text{m/s}}{4.0\,\text{s}} = 2.0\,\text{m/s}^2$ and $\mu = \dfrac{9.81\,\text{m/s}^2\cdot\sin 20^\circ - 2.0\,\text{m/s}^2}{9.81\,\text{m/s}^2\cdot\cos 20^\circ} = \dfrac{3.355 - 2.0}{9.218} = 0.147$
++**Answer:** $0.15$, two significant figures like the velocity $8.0\,\text{m/s}$ and the time $4.0\,\text{s}$.
++**Reasonableness:** Without friction the acceleration would be $g\sin 20^\circ \approx 3.4\,\text{m/s}^2$, so friction reduces it, as it should. The coefficient $0.15$ is smaller than $\tan 20^\circ = 0.36$, at which the sled would slide at a constant velocity, and it fits between a plastic sled and snow ($0.05$–$0.3$).
+ 
+ ## fy4-6-L2-02
+ **Given:** $m = 40\,\text{kg}$, the horizontal tension of the rope $T = 150\,\text{N}$, $\mu = 0.30$; $g = 9.81\,\text{m/s}^2$
+diff --git a/fysiikkalabra/content/en/FY4/fy4-8/exercises/exercises.json b/fysiikkalabra/content/en/FY4/fy4-8/exercises/exercises.json
+index 8651a8a90..63bbbe289 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-8/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY4/fy4-8/exercises/exercises.json
+@@ -415,8 +415,8 @@
+     {
+       "id": "fy4-8-L3-02",
+       "level": 3,
+-      "text": "A roller coaster car with a mass of $500\\,\\text{kg}$ including passengers goes over the top of a $35.0\\,\\text{m}$ high hill at a speed of $2.0\\,\\text{m/s}$. The track to the top of the next hill is $120\\,\\text{m}$ long, and an average resistive force of $150\\,\\text{N}$ acts on the car all the way. What is the greatest height the next hill may have so that the car reaches its top?",
+-      "answer": 31.534149,
++      "text": "A roller coaster car with a mass of $500\\,\\text{kg}$ including passengers goes over the top of a $35.0\\,\\text{m}$ high hill at a speed of $6.0\\,\\text{m/s}$. The track to the top of the next hill is $120\\,\\text{m}$ long, and an average resistive force of $150\\,\\text{N}$ acts on the car all the way. What is the greatest height the next hill may have so that the car reaches its top?",
++      "answer": 33.165138,
+       "unit": "m",
+       "tolerance": 0.02
+     },
+diff --git a/fysiikkalabra/content/en/FY4/fy4-8/exercises/solutions.md b/fysiikkalabra/content/en/FY4/fy4-8/exercises/solutions.md
+index e20fe4ea7..2bec675c4 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-8/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY4/fy4-8/exercises/solutions.md
+@@ -103,16 +103,16 @@ The resistive force points against the motion all the way, so its work is $-F_\t
+ **Reasonableness:** The resistive forces took $3.3\,\text{kJ}$, about a third of the potential energy $9.4\,\text{kJ}$. At a speed of about $13\,\text{m/s}$ the air resistance on a cyclist is a few tens of newtons, so the average $22\,\text{N}$ for the whole hill is believable.
+ 
+ ## fy4-8-L3-02
+-**Given:** $m = 500\,\text{kg}$, height of the first top $h_1 = 35.0\,\text{m}$, speed there $v_1 = 2.0\,\text{m/s}$, track distance $s = 120\,\text{m}$, resistive force $F_\text{res} = 150\,\text{N}$, $g = 9.81\,\text{m/s}^2$
++**Given:** $m = 500\,\text{kg}$, height of the first top $h_1 = 35.0\,\text{m}$, speed there $v_1 = 6.0\,\text{m/s}$, track distance $s = 120\,\text{m}$, resistive force $F_\text{res} = 150\,\text{N}$, $g = 9.81\,\text{m/s}^2$
+ **Find:** the greatest height $h_2$ of the next hill in $\text{m}$
+ **Principle:** The weight, the normal force of the track and the resistive force act on the car. The normal force does no work, and the resistive force does the work $-F_\text{res} s$, so we use the work–energy principle.
+ 
+ The car reaches the highest possible hill when its speed at the top is just zero. The zero level is chosen at the ground.
+ **Formula:** Work–energy principle: $E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$. The zero level is at the ground: $E_{\text{p}0} = mgh_1$, $E_{\text{k}0} = \tfrac{1}{2} mv_1^2$, $E_\text{p} = mgh_2$ and at the top $E_\text{k} = 0$. The resistive force opposes the motion, so $W = -F_\text{res} s$. Hence $$\begin{aligned} &mgh_1 + \tfrac{1}{2} mv_1^2 - F_\text{res} s \\ &= mgh_2 \end{aligned}$$, so $h_2 = h_1 + \dfrac{v_1^2}{2 \cdot g} - \dfrac{F_\text{res} s}{mg}$
+ **Conversions:** The quantities are in SI units, so no conversions are needed.
+-**Substitution:** $\dfrac{v_1^2}{2g} = \dfrac{(2.0\,\text{m/s})^2}{2 \cdot 9.81\,\text{m/s}^2} = 0.204\,\text{m}$ and $\dfrac{F_\text{res} s}{mg} = \dfrac{150\,\text{N} \cdot 120\,\text{m}}{500\,\text{kg} \cdot 9.81\,\text{m/s}^2} = 3.670\,\text{m}$, so $h_2 = (35.0 + 0.204 - 3.670)\,\text{m} = 31.53\,\text{m}$
+-**Answer:** at most $31.5\,\text{m}$, three significant figures like the height $35.0\,\text{m}$.
+-**Reasonableness:** The resistive force takes $150\,\text{N} \cdot 120\,\text{m} = 18\,\text{kJ}$, which corresponds to a height of about $3.7\,\text{m}$ for a $500\,\text{kg}$ car, and the small initial speed adds only $0.2\,\text{m}$. So the hill is a little lower than the previous one, as in roller coasters.
++**Substitution:** $\dfrac{v_1^2}{2g} = \dfrac{(6.0\,\text{m/s})^2}{2 \cdot 9.81\,\text{m/s}^2} = 1.835\,\text{m}$ and $\dfrac{F_\text{res} s}{mg} = \dfrac{150\,\text{N} \cdot 120\,\text{m}}{500\,\text{kg} \cdot 9.81\,\text{m/s}^2} = 3.670\,\text{m}$, so $h_2 = (35.0 + 1.835 - 3.670)\,\text{m} = 33.165\,\text{m}$
++**Answer:** at most $33.1\,\text{m}$. The result is given with three significant figures like the height $35.0\,\text{m}$, and an upper limit is rounded down so that the car certainly reaches the top.
++**Reasonableness:** The resistive force takes $150\,\text{N} \cdot 120\,\text{m} = 18\,\text{kJ}$, which corresponds to a height of about $3.7\,\text{m}$ for a $500\,\text{kg}$ car, and the speed at the first top adds $1.8\,\text{m}$. So the hill is a little lower than the previous one, as in roller coasters.
+ 
+ In reality the hill is made even lower so that the car goes over the top at speed.
+ 
+diff --git a/fysiikkalabra/content/en/FY4/fy4-9/exercises/solutions.md b/fysiikkalabra/content/en/FY4/fy4-9/exercises/solutions.md
+index c3de06146..d9e644909 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-9/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY4/fy4-9/exercises/solutions.md
+@@ -108,7 +108,7 @@ When the force and the time are at their greatest, the momentum to be stopped, a
+ **Formula:** $I = \Delta p$, $I = F\,\Delta t$ and $p = mv$, so $F\,\Delta t = mv_0 - 0$, so $v_0 = \dfrac{F\,\Delta t}{m}$
+ **Conversions:** $F = 10\,\text{kN} = 10\,000\,\text{N}$; finally the answer is converted to $\text{km/h}$ by multiplying by $3.6$, since $1\,\text{m/s} = 3.6\,\text{km/h}$.
+ **Substitution:** $v_0 = \dfrac{10\,000\,\text{N} \cdot 0.12\,\text{s}}{75\,\text{kg}} = \dfrac{1200\,\text{N}\cdot\text{s}}{75\,\text{kg}} = 16\,\text{m/s} = 16 \cdot 3.6\,\text{km/h} = 57.6\,\text{km/h}$
+-**Answer:** $58\,\text{km/h}$, two significant figures like the mass $75\,\text{kg}$ and the time $0.12\,\text{s}$.
++**Answer:** at most $57\,\text{km/h}$. The calculated limit $57.6\,\text{km/h}$ is rounded down so that the force does not exceed $10\,\text{kN}$.
+ **Reasonableness:** The velocity corresponds to an ordinary speed on a country road or a main city street, and seat belt tests use velocities of the same order of magnitude. The force of the belt, $10\,\text{kN}$, is about $14$ times the weight of the passenger, $75\,\text{kg} \cdot 9.81\,\text{m/s}^2 \approx 740\,\text{N}$, which shows why a higher collision velocity would be dangerous.
+ 
+ ## fy4-9-L3-03
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-13/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY4/fy4-13/exercises/exercises.json
+index 1e864d00b..98cee295f 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-13/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-13/exercises/exercises.json
+@@ -328,7 +328,7 @@
+       "id": "fy4-13-L3-01",
+       "level": 3,
+       "text": "Hissin kori, jonka massa on $800\\,\\text{kg}$, roikkuu kevyen ja venymättömän köyden päässä. Köysi kulkee kevyen ja kitkattoman pyörän yli. Köyden toisessa päässä on vastapaino, jonka massa on $1200\\,\\text{kg}$.\n\nVastapaino laskee ja kori nousee. Kitka ja ilmanvastus jätetään huomiotta.\n\nPiirrä korin ja vastapainon voimakuviot. Kuinka suuri voima köydestä kohdistuu pyörän akseliin? Pyörä on kevyt, ja akseli pitää sen paikallaan.",
+-      "answer": 19000,
++      "answer": 18835.2,
+       "unit": "N",
+       "tolerance": 0.02,
+       "fbd": "equations"
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-13/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY4/fy4-13/exercises/solutions.md
+index 1479be6f7..ab137d089 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-13/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-13/exercises/solutions.md
+@@ -199,7 +199,7 @@ a alas
+ **Kaava:** Kirjoita Newtonin toinen laki $\Sigma F = ma$ jokaiselle kappaleelle erikseen. Positiivinen suunta on liikkeen suunta. $T - m_1 g = m_1 a$ ja $m_2 g - T = m_2 a$, joten $T = \dfrac{2 m_1 m_2}{m_1 + m_2}\cdot g$. Pyörä ei kiihdy, joten $\Sigma F = 0$, eli $F_\text{akseli} - 2T = 0$, joten $F_\text{akseli} = 2T$
+ **Muunnokset:** Kaikki suureet ovat SI-yksiköissä. Muunnoksia ei tarvita.
+ **Sijoitus:** $$\begin{aligned} &T \\ &= \dfrac{2 \cdot 800\,\text{kg} \cdot 1200\,\text{kg}}{800\,\text{kg} + 1200\,\text{kg}} \\ &\cdot 9{,}81\,\text{m/s}^2 \\ &= 960\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &= 9418\,\text{N} \end{aligned}$$ ja $F_\text{akseli} = 2 \cdot 9418\,\text{N} = 18\,835\,\text{N}$
+-**Vastaus:** $19000\,\text{N}$ eli $19\,\text{kN}$. Vastauksessa on kaksi merkitsevää numeroa, koska massat on annettu sadan kilogramman tarkkuudella.
++**Vastaus:** $18\,800\,\text{N}$ eli $18{,}8\,\text{kN}$. Vastauksessa on kolme merkitsevää numeroa kuten massassa $800\,\text{kg}$.
+ **Järkevyys:** Painot ovat $m_1 g \approx 7850\,\text{N}$ ja $m_2 g \approx 11\,770\,\text{N}$. Jännitysvoima $T = 9418\,\text{N}$ on niiden välissä. Akselin voima $18\,835\,\text{N}$ on pienempi kuin painojen summa $19\,620\,\text{N}$, koska vastapaino kiihtyy alas.
+ 
+ ## fy4-13-L3-02
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-16/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY4/fy4-16/exercises/exercises.json
+index 03fb241c8..551e95f7f 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-16/exercises/exercises.json
+@@ -127,7 +127,7 @@
+       "text": "Opiskelijan massa on $60{,}0\\,\\text{kg}$, ja hän seisoo hississä kylpyhuonevaa'alla. Vaaka mittaa tukivoiman ja näyttää sen kilogrammoina eli jakaa sen luvulla $9{,}81\\,\\text{m/s}^2$. Hetken ajan vaaka näyttää $66{,}5\\,\\text{kg}$. Kuinka suuri on hissin kiihtyvyys tällä hetkellä? Mihin suuntaan kiihtyvyys osoittaa?",
+       "answer": 1.06275,
+       "unit": "m/s²",
+-      "tolerance": 0.02,
++      "tolerance": 0.04,
+       "fbd": "equations"
+     },
+     {
+@@ -368,7 +368,7 @@
+       "figure": "fy4-16/hissi-kuvaaja",
+       "answer": 0.6433,
+       "unit": "m/s²",
+-      "tolerance": 0.02,
++      "tolerance": 0.03,
+       "mistakes": [
+         {"value": 9.167, "feedback": "Jaoit tukivoiman massalla. Ihmiseen vaikuttaa myös paino. Laske ensin kokonaisvoima."},
+         {"value": 38.6, "feedback": "Tämä on kokonaisvoima. Kysytään kiihtyvyyttä. Mikä laki yhdistää voiman ja kiihtyvyyden?"}
+@@ -452,7 +452,7 @@
+       ],
+       "answer": 2.205,
+       "unit": "kN",
+-      "tolerance": 0.03,
++      "tolerance": 0.02,
+       "fbd": "equations",
+       "data": {
+         "caption": "Hyppääjän nopeus varjon avautumisen jälkeen",
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-16/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY4/fy4-16/exercises/solutions.md
+index d4b4285db..8a908d208 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-16/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-16/exercises/solutions.md
+@@ -101,7 +101,7 @@ a ylös
+ **Kaava:** Newtonin toinen laki $\Sigma F = ma$. Positiivinen suunta ylös: $N - mg = ma$, joten $a = \dfrac{N - mg}{m}$. Kun lukema on $L = \tfrac{N}{g}$, $N = Lg$ ja $a = g\left(\dfrac{L}{m} - 1\right)$
+ **Muunnokset:** Lukema muutetaan tukivoimaksi kertomalla se luvulla $g$: $N = 66{,}5\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 652{,}4\,\text{N}$.
+ **Sijoitus:** $a = 9{,}81\,\text{m/s}^2\cdot\left(\dfrac{66{,}5\,\text{kg}}{60{,}0\,\text{kg}} - 1\right) = 9{,}81\,\text{m/s}^2\cdot 0{,}10833 = 1{,}063\,\text{m/s}^2$
+-**Vastaus:** $1{,}06\,\text{m/s}^2$ ylöspäin. Vastauksessa on kolme merkitsevää numeroa, kuten lähtöarvoissa (massassa $60{,}0\,\text{kg}$ ja lukemassa $66{,}5\,\text{kg}$).
++**Vastaus:** $1{,}1\,\text{m/s}^2$ ylöspäin. Vastauksessa on kaksi merkitsevää numeroa, koska erotus $66{,}5\,\text{kg} - 60{,}0\,\text{kg} = 6{,}5\,\text{kg}$ tunnetaan kahdella numerolla.
+ **Järkevyys:** Lukema on noin $11\,\%$ suurempi kuin massa. Siksi kiihtyvyys on noin $11\,\%$ putoamiskiihtyvyydestä eli noin $1\,\text{m/s}^2$. Hissi joko lähtee ylös tai hidastaa alaspäin mennessään. Kummassakin kiihtyvyys osoittaa ylös.
+ 
+ ## fy4-16-L2-02
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-17/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY4/fy4-17/exercises/exercises.json
+index 0ebb98ee2..ca4a4660c 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-17/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-17/exercises/exercises.json
+@@ -172,7 +172,7 @@
+       "id": "fy4-17-L2-03",
+       "level": 2,
+       "text": "Rahtilaiva kelluu merivedessä. Laivan massa lasteineen on $5{,}00 \\cdot 10^3$ tonnia. Meriveden tiheys on $1{,}02 \\cdot 10^3\\,\\text{kg/m}^3$ (MAFY). Piirrä laivan voimakuvio. Kuinka suuren vesitilavuuden laiva syrjäyttää? Vastaa kuutiometreinä.",
+-      "answer": 4901.9607843137255,
++      "answer": 4900,
+       "unit": "m³",
+       "tolerance": 0.02,
+       "fbd": "equations"
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-17/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY4/fy4-17/exercises/solutions.md
+index 939d92f57..572e589da 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-17/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-17/exercises/solutions.md
+@@ -228,7 +228,7 @@ a 0
+ **Kaava:** $\rho_\text{meri} V_\text{syrj} g = \rho_\text{jää} V g$, joten $V_\text{syrj} = \dfrac{\rho_\text{jää}}{\rho_\text{meri}} V$ ja $V_\text{yl} = V - V_\text{syrj}$
+ **Muunnokset:** Tiheyksien suhde on yksikötön, joten muunnoksia ei tarvita.
+ **Sijoitus:** $\dfrac{\rho_\text{jää}}{\rho_\text{meri}} = \dfrac{917}{1020} = 0{,}89902$ ja $V_\text{yl} = (1 - 0{,}89902) \cdot 1{,}00 \cdot 10^5\,\text{m}^3 = 10098\,\text{m}^3$
+-**Vastaus:** $1{,}01 \cdot 10^4\,\text{m}^3$. Vastauksessa on kolme merkitsevää numeroa, kuten tiheyksissä. Tiheyksien erotus $103\,\text{kg/m}^3$ on kolmen numeron tarkkuudella.
++**Vastaus:** $1{,}0 \cdot 10^4\,\text{m}^3$. Vastauksessa on kaksi merkitsevää numeroa. Meriveden tiheys tunnetaan kymmenien tarkkuudella, joten myös tiheyksien erotus $103\,\text{kg/m}^3$ tunnetaan vain kymmenien tarkkuudella.
+ **Järkevyys:** Jään tiheys on noin $90\,\%$ meriveden tiheydestä. Siksi noin $90\,\%$ jäävuoresta on veden alla ja noin $10\,\%$ eli noin $1 \cdot 10^4\,\text{m}^3$ pinnan yläpuolella. Tulos sopii siihen, että jäävuoresta näkyy vain pieni osa.
+ 
+ ## fy4-17-L3-02
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-2/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY4/fy4-2/exercises/solutions.md
+index c84fe3496..f9a6d4ad0 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-2/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-2/exercises/solutions.md
+@@ -231,7 +231,7 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, eli $s_2 = 16\,\text{m}$
+ **Muunnokset:** Kaikki suureet ovat jo SI-yksiköissä. Muunnoksia ei tarvita.
+ **Sijoitus:** $t = \sqrt{\dfrac{2 \cdot 20\,\text{m}}{24{,}79\,\text{m/s}^2}} = \sqrt{1{,}614\,\text{s}^2} \approx 1{,}270\,\text{s}$
+ **Vastaus:** $1{,}27\,\text{s}$. Korkeus $20\,\text{m}$ on tarkka arvo, ja taulukon arvossa $24{,}79\,\text{m/s}^2$ on neljä merkitsevää numeroa. Vastaus annetaan silti kolmella numerolla, koska eri taulukoiden arvot eroavat jo neljännessä numerossa, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+-**Järkevyys:** Maassa sama pudotus kestäisi $$\sqrt{2 \cdot 20\,\text{m} : 9{,}81\,\text{m/s}^2} \approx 2{,}02\,\text{s}$$. Jupiterin putoamiskiihtyvyys on noin $2{,}5$-kertainen, joten aika on $\sqrt{2{,}5} \approx 1{,}6$ kertaa lyhyempi: $2{,}02\,\text{s} : 1{,}6 \approx 1{,}27\,\text{s}$.
++**Järkevyys:** Maassa sama pudotus kestäisi $$\sqrt{2 \cdot 20\,\text{m} : 9{,}81\,\text{m/s}^2} \approx 2{,}02\,\text{s}$$. Jupiterin putoamiskiihtyvyys on noin $2{,}53$-kertainen, joten aika on $\sqrt{2{,}53} \approx 1{,}59$ kertaa lyhyempi: $2{,}02\,\text{s} : 1{,}59 \approx 1{,}27\,\text{s}$.
+ 
+ ## fy4-2-L1-10
+ **Kysytty:** kiitotiellä kuljetun matkan $s$ suuruusluokka.
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-3/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY4/fy4-3/exercises/solutions.md
+index bb32a8c28..629c3a18d 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-3/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-3/exercises/solutions.md
+@@ -66,7 +66,7 @@ a 0
+ **Kaava:** Ensimmäinen laki, voimien summa on nolla: $\Sigma F = F - F_\text{i} - F_\text{r} = 0$, joten $F_\text{r} = F - F_\text{i}$
+ **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
+ **Sijoitus:** $F_\text{r} = 620\,\text{N} - 380\,\text{N} = 240\,\text{N}$
+-**Vastaus:** $240\,\text{N}$, kymmenen newtonin tarkkuudella kuten annetut voimat, joten kaksi merkitsevää numeroa.
++**Vastaus:** $240\,\text{N}$, kolme merkitsevää numeroa kuten voimissa $620\,\text{N}$ ja $380\,\text{N}$.
+ **Järkevyys:** Vastusten summa $380\,\text{N} + 240\,\text{N} = 620\,\text{N}$ on yhtä suuri kuin eteenpäin vievä voima, joten nopeus ei muutu. Vierimisvastus on pienempi kuin ilmanvastus. Se sopii maantienopeuksiin, joilla ilmanvastus on autolle suurin vastus.
+ 
+ ## fy4-3-L1-05
+@@ -101,7 +101,7 @@ a 0
+ **Kaava:** Ensimmäinen laki, voimien summa on nolla: $\Sigma F = N - G_1 - F_2 = 0$ ja $F_2 = G_2$, joten $F = N = G_1 + G_2$
+ **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
+ **Sijoitus:** $F = 8{,}0\,\text{N} + 5{,}0\,\text{N} = 13\,\text{N}$
+-**Vastaus:** $13\,\text{N}$ alaspäin. Summa on kymmenesosanewtonin tarkkuudella kuten painot $8{,}0\,\text{N}$ ja $5{,}0\,\text{N}$, joten siinä on kaksi merkitsevää numeroa.
++**Vastaus:** $13{,}0\,\text{N}$ alaspäin. Summa on kymmenesosanewtonin tarkkuudella kuten painot $8{,}0\,\text{N}$ ja $5{,}0\,\text{N}$, joten siinä on kolme merkitsevää numeroa.
+ **Järkevyys:** Pöytä kannattelee molempia kirjoja, joten sen on tuettava niiden yhteistä painoa. Ylempi kirja ei kuitenkaan koske pöytää. Sen paino välittyy pöytään alemman kirjan kautta voimaparien ketjuna.
+ 
+ ## fy4-3-L2-02
+@@ -284,7 +284,7 @@ a 0
+ **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
+ **Sijoitus:** $T = 410\,\text{N} + 40\,\text{N} = 450\,\text{N}$ ja
+ $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
+-**Vastaus:** a) $450\,\text{N}$ ja b) $480\,\text{N}$ eteenpäin, kaksi merkitsevää numeroa kuten annetuissa voimissa. c) Hevosen voima kärryyn ja kärryn voima hevoseen ovat yhtä suuret ja vastakkaissuuntaiset. Ne vaikuttavat kuitenkin eri kappaleisiin, joten ne eivät kumoa toisiaan. Kärryn liikkeen ratkaisevat vain kärryyn vaikuttavat voimat. Hevosen liikkeen ratkaisevat vain hevoseen vaikuttavat voimat. Hevonen pääsee liikkeelle, koska tie työntää sen kavioita eteenpäin voimalla, joka on suurempi kuin kärryn voima hevoseen.
++**Vastaus:** a) $450\,\text{N}$ ja b) $480\,\text{N}$ eteenpäin. Voimat on annettu newtonin tarkkuudella, joten summassa on kolme merkitsevää numeroa. c) Hevosen voima kärryyn ja kärryn voima hevoseen ovat yhtä suuret ja vastakkaissuuntaiset. Ne vaikuttavat kuitenkin eri kappaleisiin, joten ne eivät kumoa toisiaan. Kärryn liikkeen ratkaisevat vain kärryyn vaikuttavat voimat. Hevosen liikkeen ratkaisevat vain hevoseen vaikuttavat voimat. Hevonen pääsee liikkeelle, koska tie työntää sen kavioita eteenpäin voimalla, joka on suurempi kuin kärryn voima hevoseen.
+ **Järkevyys:** Tien voima $480\,\text{N}$ on yhtä suuri kuin kaikkien vastusten summa $$\begin{aligned} &410\,\text{N} + 40\,\text{N} + 30\,\text{N} \\ &= 480\,\text{N} \end{aligned}$$. Siksi koko järjestelmä liikkuu tasaisella nopeudella. Kitka tien ja kavioiden välillä osoittaa eteenpäin, koska se vastustaa kavion liukumista taaksepäin.
+ 
+ ## fy4-3-L3-05
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-6/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY4/fy4-6/exercises/exercises.json
+index 64abb2201..0217110cd 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-6/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-6/exercises/exercises.json
+@@ -171,10 +171,10 @@
+       "id": "fy4-6-L2-01",
+       "level": 2,
+       "core": true,
+-      "text": "Pulkka lähtee levossa liukumaan mäessä, jonka kaltevuuskulma on $12^\\circ$. Se saavuttaa $4{,}0\\,\\text{s}$:ssa nopeuden $3{,}0\\,\\text{m/s}$. Kiihtyvyys on vakio. Kuinka suuri on pulkan ja lumen välinen liukukitkakerroin? Ilmanvastus jätetään huomiotta.",
+-      "answer": 0.13,
++      "text": "Pulkka lähtee levossa liukumaan mäessä, jonka kaltevuuskulma on $20^\\circ$. Se saavuttaa $4{,}0\\,\\text{s}$:ssa nopeuden $8{,}0\\,\\text{m/s}$. Kiihtyvyys on vakio. Kuinka suuri on pulkan ja lumen välinen liukukitkakerroin? Ilmanvastus jätetään huomiotta.",
++      "answer": 0.14701,
+       "unit": "",
+-      "tolerance": 0.04,
++      "tolerance": 0.02,
+       "fbd": "equations"
+     },
+     {
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-6/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY4/fy4-6/exercises/solutions.md
+index a2382af9c..374b7a8f2 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-6/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-6/exercises/solutions.md
+@@ -97,24 +97,24 @@ komponentit G
+ **Järkevyys:** Kulmalla $30^\circ$ sini on tasan $0{,}5$. Siksi rinteen suuntainen komponentti on puolet painosta $118\,\text{N}$. Komponentti on aina pienempi kuin paino itse.
+ 
+ ## fy4-6-L2-01
+-**Annettu:** $\alpha = 12^\circ$, pulkka lähtee levossa, $v = 3{,}0\,\text{m/s}$ ajassa $t = 4{,}0\,\text{s}$, kiihtyvyys vakio, ilmanvastus jätetään huomiotta; $g = 9{,}81\,\text{m/s}^2$
++**Annettu:** $\alpha = 20^\circ$, pulkka lähtee levossa, $v = 8{,}0\,\text{m/s}$ ajassa $t = 4{,}0\,\text{s}$, kiihtyvyys vakio, ilmanvastus jätetään huomiotta; $g = 9{,}81\,\text{m/s}^2$
+ **Kysytty:** liukukitkakerroin $\mu$ (ei yksikköä)
+ **Periaate:** Kiihtyvyys saadaan nopeuden muutoksesta. Newtonin toinen laki rinteen suuntaan antaa kitkan. Pulkka liukuu, joten siihen vaikuttaa liukukitka $F_\mu = \mu N$. Kohtisuorassa suunnassa pulkka ei kiihdy.
+ **Voimakuvio:** Pulkka on piirretty suorakulmiona rinteen suuntaisesti. Akseli $x$ osoittaa rinnettä alas ja akseli $y$ kohtisuoraan pinnasta ulos. Paino $\overline{G}$ osoittaa suoraan alas, ja sen komponentit on piirretty katkoviivoin. Tukivoima $\overline{N}$ osoittaa kohtisuoraan pinnasta ulos ja liukukitka $\overline{F}_\mu$ rinnettä ylös. Kiihtyvyys $\overline{a}$ piirretään erikseen oranssina nuolena rinnettä alas.
+ ```voimakuvio
+-pinta -12
++pinta -20
+ G 196,2
+-N 191,9
+-F_mu 25,79 ylös
++N 184,4
++F_mu 27,10 ylös
+ a alas
+-akselit -12
++akselit -20
+ komponentit G
+ ```
+ **Kaava:** Kiihtyvyys $a = \dfrac{\Delta v}{\Delta t} = \dfrac{v - 0}{t}$. $\Sigma\overline{F} = m\overline{a}$. $y$: $N - mg\cos\alpha = 0$, joten $N = mg\cos\alpha$. $x$: $mg\sin\alpha - F_\mu = ma$, ja $F_\mu = \mu N = \mu mg\cos\alpha$. Siis $mg\sin\alpha - \mu mg\cos\alpha = ma$, massa supistuu ja $\mu = \dfrac{g\sin\alpha - a}{g\cos\alpha}$
+ **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Massa supistuu.
+-**Sijoitus:** $a = \dfrac{3{,}0\,\text{m/s}}{4{,}0\,\text{s}} = 0{,}75\,\text{m/s}^2$ ja $\mu = \dfrac{9{,}81\,\text{m/s}^2\cdot\sin 12^\circ - 0{,}75\,\text{m/s}^2}{9{,}81\,\text{m/s}^2\cdot\cos 12^\circ} = \dfrac{2{,}040 - 0{,}75}{9{,}596} = 0{,}134$
+-**Vastaus:** $0{,}13$. Vastauksessa on kaksi merkitsevää numeroa kuten nopeudessa $3{,}0\,\text{m/s}$ ja ajassa $4{,}0\,\text{s}$.
+-**Järkevyys:** Ilman kitkaa kiihtyvyys olisi $g\sin 12^\circ \approx 2{,}0\,\text{m/s}^2$. Kitka pienentää kiihtyvyyttä, kuten pitääkin. Kerroin $0{,}13$ on pienempi kuin $\tan 12^\circ = 0{,}21$, jolla pulkka liukuisi tasaisella nopeudella. Kerroin sopii muovipulkan ja lumen välille ($0{,}05$–$0{,}3$).
++**Sijoitus:** $a = \dfrac{8{,}0\,\text{m/s}}{4{,}0\,\text{s}} = 2{,}0\,\text{m/s}^2$ ja $\mu = \dfrac{9{,}81\,\text{m/s}^2\cdot\sin 20^\circ - 2{,}0\,\text{m/s}^2}{9{,}81\,\text{m/s}^2\cdot\cos 20^\circ} = \dfrac{3{,}355 - 2{,}0}{9{,}218} = 0{,}147$
++**Vastaus:** $0{,}15$. Vastauksessa on kaksi merkitsevää numeroa kuten nopeudessa $8{,}0\,\text{m/s}$ ja ajassa $4{,}0\,\text{s}$.
++**Järkevyys:** Ilman kitkaa kiihtyvyys olisi $g\sin 20^\circ \approx 3{,}4\,\text{m/s}^2$. Kitka pienentää kiihtyvyyttä, kuten pitääkin. Kerroin $0{,}15$ on pienempi kuin $\tan 20^\circ = 0{,}36$, jolla pulkka liukuisi tasaisella nopeudella. Kerroin sopii muovipulkan ja lumen välille ($0{,}05$–$0{,}3$).
+ 
+ ## fy4-6-L2-02
+ **Annettu:** $m = 40\,\text{kg}$, narun vaakasuora jännitysvoima $T = 150\,\text{N}$ (voima, jolla naru vetää lavaa), $\mu = 0{,}30$; $g = 9{,}81\,\text{m/s}^2$
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-8/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY4/fy4-8/exercises/exercises.json
+index e4f751a9b..0871076ed 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-8/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-8/exercises/exercises.json
+@@ -415,8 +415,8 @@
+     {
+       "id": "fy4-8-L3-02",
+       "level": 3,
+-      "text": "Vuoristoradan vaunun massa matkustajineen on $500\\,\\text{kg}$. Vaunu ylittää $35{,}0\\,\\text{m}$ korkean mäen huipun nopeudella $2{,}0\\,\\text{m/s}$. Seuraavan mäen huipulle on rataa $120\\,\\text{m}$. Vaunuun vaikuttaa koko matkan keskimäärin $150\\,\\text{N}$:n vastusvoima. Kuinka korkea seuraava mäki saa enintään olla, jotta vaunu pääsee sen huipulle?",
+-      "answer": 31.534149,
++      "text": "Vuoristoradan vaunun massa matkustajineen on $500\\,\\text{kg}$. Vaunu ylittää $35{,}0\\,\\text{m}$ korkean mäen huipun nopeudella $6{,}0\\,\\text{m/s}$. Seuraavan mäen huipulle on rataa $120\\,\\text{m}$. Vaunuun vaikuttaa koko matkan keskimäärin $150\\,\\text{N}$:n vastusvoima. Kuinka korkea seuraava mäki saa enintään olla, jotta vaunu pääsee sen huipulle?",
++      "answer": 33.165138,
+       "unit": "m",
+       "tolerance": 0.02
+     },
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-8/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY4/fy4-8/exercises/solutions.md
+index 1385e08e2..c0502fa7a 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-8/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-8/exercises/solutions.md
+@@ -99,14 +99,14 @@
+ **Järkevyys:** Vastusvoimat veivät $3{,}3\,\text{kJ}$ eli noin kolmanneksen potentiaalienergiasta $9{,}4\,\text{kJ}$. Noin $13\,\text{m/s}$:n nopeudella pyöräilijän ilmanvastus on muutamia kymmeniä newtoneja. Keskiarvo $22\,\text{N}$ koko mäelle on siis uskottava.
+ 
+ ## fy4-8-L3-02
+-**Annettu:** $m = 500\,\text{kg}$, ensimmäisen huipun korkeus $h_1 = 35{,}0\,\text{m}$, nopeus siellä $v_1 = 2{,}0\,\text{m/s}$, ratamatka $s = 120\,\text{m}$, vastusvoima $F_\text{vast} = 150\,\text{N}$, $g = 9{,}81\,\text{m/s}^2$
++**Annettu:** $m = 500\,\text{kg}$, ensimmäisen huipun korkeus $h_1 = 35{,}0\,\text{m}$, nopeus siellä $v_1 = 6{,}0\,\text{m/s}$, ratamatka $s = 120\,\text{m}$, vastusvoima $F_\text{vast} = 150\,\text{N}$, $g = 9{,}81\,\text{m/s}^2$
+ **Kysytty:** seuraavan mäen suurin korkeus $h_2$ yksikössä $\text{m}$
+ **Periaate:** Vaunuun vaikuttavat paino, radan tukivoima ja vastusvoima. Tukivoima ei tee työtä. Vastusvoima tekee työn $-F_\text{vast} s$, joten käytetään energiaperiaatetta. Vaunu pääsee korkeimmalle mäelle, kun sen nopeus huipulla on juuri ja juuri nolla. Nollataso valitaan maahan.
+ **Kaava:** Energiaperiaate: $E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$. Nollataso on maassa: $E_{\text{p}0} = mgh_1$, $E_{\text{k}0} = \tfrac{1}{2} mv_1^2$, $E_\text{p} = mgh_2$ ja huipulla $E_\text{k} = 0$. Vastusvoima on liikettä vastaan, joten $W = -F_\text{vast} s$. Siis $$\begin{aligned} &mgh_1 + \tfrac{1}{2} mv_1^2 - F_\text{vast} s \\ &= mgh_2 \end{aligned}$$. Siis $h_2 = h_1 + \dfrac{v_1^2}{2 \cdot g} - \dfrac{F_\text{vast} s}{mg}$
+ **Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
+-**Sijoitus:** $\dfrac{v_1^2}{2g} = \dfrac{(2{,}0\,\text{m/s})^2}{2 \cdot 9{,}81\,\text{m/s}^2} = 0{,}204\,\text{m}$ ja $\dfrac{F_\text{vast} s}{mg} = \dfrac{150\,\text{N} \cdot 120\,\text{m}}{500\,\text{kg} \cdot 9{,}81\,\text{m/s}^2} = 3{,}670\,\text{m}$. Siis $h_2 = (35{,}0 + 0{,}204 - 3{,}670)\,\text{m} = 31{,}53\,\text{m}$
+-**Vastaus:** enintään $31{,}5\,\text{m}$. Vastaus on annettu kolmella merkitsevällä numerolla, koska korkeus $35{,}0\,\text{m}$ on annettu kolmella.
+-**Järkevyys:** Vastusvoima vie $150\,\text{N} \cdot 120\,\text{m} = 18\,\text{kJ}$. Se vastaa noin $3{,}7\,\text{m}$:n korkeutta $500\,\text{kg}$:n vaunulle. Alun pieni nopeus lisää vain $0{,}2\,\text{m}$. Mäki on siis vähän matalampi kuin edellinen, kuten vuoristoradoissa. Oikeasti mäki tehdään vielä matalammaksi, jotta vaunu ylittää huipun vauhdilla.
++**Sijoitus:** $\dfrac{v_1^2}{2g} = \dfrac{(6{,}0\,\text{m/s})^2}{2 \cdot 9{,}81\,\text{m/s}^2} = 1{,}835\,\text{m}$ ja $\dfrac{F_\text{vast} s}{mg} = \dfrac{150\,\text{N} \cdot 120\,\text{m}}{500\,\text{kg} \cdot 9{,}81\,\text{m/s}^2} = 3{,}670\,\text{m}$. Siis $h_2 = (35{,}0 + 1{,}835 - 3{,}670)\,\text{m} = 33{,}165\,\text{m}$
++**Vastaus:** enintään $33{,}1\,\text{m}$. Vastaus on annettu kolmella merkitsevällä numerolla, koska korkeus $35{,}0\,\text{m}$ on annettu kolmella. Yläraja pyöristetään alaspäin, jotta vaunu varmasti pääsee huipulle.
++**Järkevyys:** Vastusvoima vie $150\,\text{N} \cdot 120\,\text{m} = 18\,\text{kJ}$. Se vastaa noin $3{,}7\,\text{m}$:n korkeutta $500\,\text{kg}$:n vaunulle. Nopeus ensimmäisellä huipulla lisää $1{,}8\,\text{m}$. Mäki on siis vähän matalampi kuin edellinen, kuten vuoristoradoissa. Oikeasti mäki tehdään vielä matalammaksi, jotta vaunu ylittää huipun vauhdilla.
+ 
+ ## fy4-8-L3-03
+ **Annettu:** korkeus $h = 20{,}0\,\text{m}$, alkunopeus $v_1 = 12{,}0\,\text{m/s}$ kulmassa $35^\circ$ vaakatasoon nähden, $g = 9{,}81\,\text{m/s}^2$; ilmanvastus jätetään huomiotta
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-9/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY4/fy4-9/exercises/solutions.md
+index 153843505..25fab9993 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-9/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-9/exercises/solutions.md
+@@ -106,7 +106,7 @@
+ **Kaava:** $I = \Delta p$, $I = F\,\Delta t$ ja $p = mv$, joten $F\,\Delta t = mv_0 - 0$, joten $v_0 = \dfrac{F\,\Delta t}{m}$
+ **Muunnokset:** $F = 10\,\text{kN} = 10\,000\,\text{N}$. Vastaus muunnetaan lopuksi yksikköön $\text{km/h}$ kertomalla luvulla $3{,}6$, koska $1\,\text{m/s} = 3{,}6\,\text{km/h}$.
+ **Sijoitus:** $v_0 = \dfrac{10\,000\,\text{N} \cdot 0{,}12\,\text{s}}{75\,\text{kg}} = \dfrac{1200\,\text{N}\cdot\text{s}}{75\,\text{kg}} = 16\,\text{m/s} = 16 \cdot 3{,}6\,\text{km/h} = 57{,}6\,\text{km/h}$
+-**Vastaus:** $58\,\text{km/h}$. Vastauksessa on kaksi merkitsevää numeroa, kuten massassa $75\,\text{kg}$ ja ajassa $0{,}12\,\text{s}$.
++**Vastaus:** enintään $57\,\text{km/h}$. Laskettu raja on $57{,}6\,\text{km/h}$. Se pyöristetään alaspäin, jotta voima ei ole yli $10\,\text{kN}$.
+ **Järkevyys:** Nopeus vastaa tavallista maantien tai kaupungin pääkadun nopeutta. Turvavöiden testeissä käytetään samaa suuruusluokkaa olevia nopeuksia. Vyön voima $10\,\text{kN}$ on noin $14$ kertaa matkustajan paino $75\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \approx 740\,\text{N}$. Siksi suurempi törmäysnopeus olisi vaarallinen.
+ 
+ ## fy4-9-L3-03
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-13/exercises/exercises.json b/fysiikkalabra/content/fi/FY4/fy4-13/exercises/exercises.json
+index a047a7177..d6d6ae8fa 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-13/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY4/fy4-13/exercises/exercises.json
+@@ -328,7 +328,7 @@
+       "id": "fy4-13-L3-01",
+       "level": 3,
+       "text": "Hissin kori, jonka massa on $800\\,\\text{kg}$, roikkuu kevyen ja venymättömän köyden päässä. Köysi kulkee kevyen ja kitkattoman pyörän yli, ja sen toisessa päässä on vastapaino, jonka massa on $1200\\,\\text{kg}$.\n\nVastapaino laskee ja kori nousee. Kitka ja ilmanvastus jätetään huomiotta.\n\nPiirrä korin ja vastapainon voimakuviot. Kuinka suuri voima köydestä kohdistuu pyörän akseliin, kun pyörä on kevyt ja akseli pitää sen paikallaan?",
+-      "answer": 19000,
++      "answer": 18835.2,
+       "unit": "N",
+       "tolerance": 0.02,
+       "fbd": "equations"
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-13/exercises/solutions.md b/fysiikkalabra/content/fi/FY4/fy4-13/exercises/solutions.md
+index 529aaf80b..e795ee7f5 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-13/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY4/fy4-13/exercises/solutions.md
+@@ -199,7 +199,7 @@ a alas
+ **Kaava:** Newtonin toinen laki kullekin kappaleelle erikseen, $\Sigma F = ma$, positiivinen suunta liikkeen suuntaan. $T - m_1 g = m_1 a$ ja $m_2 g - T = m_2 a$, joten $T = \dfrac{2 m_1 m_2}{m_1 + m_2}\cdot g$. Pyörälle $\Sigma F = 0$, eli $F_\text{akseli} - 2T = 0$, joten $F_\text{akseli} = 2T$
+ **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
+ **Sijoitus:** $$\begin{aligned} &T \\ &= \dfrac{2 \cdot 800\,\text{kg} \cdot 1200\,\text{kg}}{800\,\text{kg} + 1200\,\text{kg}} \\ &\cdot 9{,}81\,\text{m/s}^2 \\ &= 960\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &= 9418\,\text{N} \end{aligned}$$ ja $F_\text{akseli} = 2 \cdot 9418\,\text{N} = 18\,835\,\text{N}$
+-**Vastaus:** $19000\,\text{N}$, eli $19\,\text{kN}$, kaksi merkitsevää numeroa, koska massat on annettu sadan kilogramman tarkkuudella.
++**Vastaus:** $18\,800\,\text{N}$ eli $18{,}8\,\text{kN}$, kolme merkitsevää numeroa kuten massassa $800\,\text{kg}$.
+ **Järkevyys:** Painot ovat $m_1 g \approx 7850\,\text{N}$ ja $m_2 g \approx 11\,770\,\text{N}$, ja $T = 9418\,\text{N}$ on niiden välissä. Akselin voima $18\,835\,\text{N}$ on pienempi kuin painojen summa $19\,620\,\text{N}$, koska vastapaino kiihtyy alas.
+ 
+ ## fy4-13-L3-02
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-16/exercises/exercises.json b/fysiikkalabra/content/fi/FY4/fy4-16/exercises/exercises.json
+index 0c7da9ed4..7c9f90223 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY4/fy4-16/exercises/exercises.json
+@@ -127,7 +127,7 @@
+    "text": "Opiskelija, jonka massa on $60{,}0\\,\\text{kg}$, seisoo hississä kylpyhuonevaa'alla. Vaaka mittaa tukivoiman ja näyttää sen kilogrammoina eli jakaa sen luvulla $9{,}81\\,\\text{m/s}^2$. Hetken ajan vaaka näyttää $66{,}5\\,\\text{kg}$. Kuinka suuri on hissin kiihtyvyys tällä hetkellä, ja mihin suuntaan se osoittaa?",
+    "answer": 1.06275,
+    "unit": "m/s²",
+-   "tolerance": 0.02,
++   "tolerance": 0.04,
+    "fbd": "equations"
+   },
+   {
+@@ -368,7 +368,7 @@
+    "figure": "fy4-16/hissi-kuvaaja",
+    "answer": 0.6433,
+    "unit": "m/s²",
+-   "tolerance": 0.02,
++   "tolerance": 0.03,
+    "mistakes": [
+     {"value": 9.167, "feedback": "Jaoit tukivoiman massalla. Ihmiseen vaikuttaa myös paino: laske kokonaisvoima ensin."},
+     {"value": 38.6, "feedback": "Tämä on kokonaisvoima. Kysyttiin kiihtyvyyttä: mikä laki yhdistää ne?"}
+@@ -452,7 +452,7 @@
+    ],
+    "answer": 2.205,
+    "unit": "kN",
+-   "tolerance": 0.03,
++   "tolerance": 0.02,
+    "fbd": "equations",
+    "data": {
+     "caption": "Hyppääjän nopeus varjon avautumisen jälkeen",
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-16/exercises/solutions.md b/fysiikkalabra/content/fi/FY4/fy4-16/exercises/solutions.md
+index 93a7834ac..93943cd24 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-16/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY4/fy4-16/exercises/solutions.md
+@@ -101,7 +101,7 @@ a ylös
+ **Kaava:** Newtonin toinen laki $\Sigma F = ma$. Positiivinen suunta ylös: $N - mg = ma$, joten $a = \dfrac{N - mg}{m}$. Kun lukema on $L = \tfrac{N}{g}$, $N = Lg$ ja $a = g\left(\dfrac{L}{m} - 1\right)$
+ **Muunnokset:** Lukema muutetaan tukivoimaksi kertomalla luvulla $g$: $N = 66{,}5\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 652{,}4\,\text{N}$.
+ **Sijoitus:** $a = 9{,}81\,\text{m/s}^2\cdot\left(\dfrac{66{,}5\,\text{kg}}{60{,}0\,\text{kg}} - 1\right) = 9{,}81\,\text{m/s}^2\cdot 0{,}10833 = 1{,}063\,\text{m/s}^2$
+-**Vastaus:** $1{,}06\,\text{m/s}^2$ ylöspäin, kolme merkitsevää numeroa kuten massassa $60{,}0\,\text{kg}$ ja lukemassa $66{,}5\,\text{kg}$.
++**Vastaus:** $1{,}1\,\text{m/s}^2$ ylöspäin, kaksi merkitsevää numeroa, koska erotus $66{,}5\,\text{kg} - 60{,}0\,\text{kg} = 6{,}5\,\text{kg}$ tunnetaan kahdella numerolla.
+ **Järkevyys:** Lukema on noin $11\,\%$ suurempi kuin massa, joten kiihtyvyys on noin $11\,\%$ putoamiskiihtyvyydestä, noin $1\,\text{m/s}^2$. Hissi joko lähtee ylös tai hidastaa liikkuessaan alas: kumpikin antaa ylöspäin osoittavan kiihtyvyyden.
+ 
+ ## fy4-16-L2-02
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-17/exercises/exercises.json b/fysiikkalabra/content/fi/FY4/fy4-17/exercises/exercises.json
+index 3a62d2e95..e52e82b6a 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-17/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY4/fy4-17/exercises/exercises.json
+@@ -172,7 +172,7 @@
+       "id": "fy4-17-L2-03",
+       "level": 2,
+       "text": "Rahtilaiva kelluu merivedessä. Laivan massa lasteineen on $5{,}00 \\cdot 10^3$ tonnia. Meriveden tiheys on $1{,}02 \\cdot 10^3\\,\\text{kg/m}^3$ (MAFY). Piirrä laivan voimakuvio. Kuinka suuren vesitilavuuden laiva syrjäyttää? Vastaa kuutiometreinä.",
+-      "answer": 4901.9607843137255,
++      "answer": 4900,
+       "unit": "m³",
+       "tolerance": 0.02,
+       "fbd": "equations"
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-17/exercises/solutions.md b/fysiikkalabra/content/fi/FY4/fy4-17/exercises/solutions.md
+index f57583337..1de75bdb9 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-17/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY4/fy4-17/exercises/solutions.md
+@@ -228,7 +228,7 @@ a 0
+ **Kaava:** $\rho_\text{meri} V_\text{syrj} g = \rho_\text{jää} V g$, joten $V_\text{syrj} = \dfrac{\rho_\text{jää}}{\rho_\text{meri}} V$ ja $V_\text{yl} = V - V_\text{syrj}$
+ **Muunnokset:** Tiheyksien suhde on yksikötön, joten muunnoksia ei tarvita.
+ **Sijoitus:** $\dfrac{\rho_\text{jää}}{\rho_\text{meri}} = \dfrac{917}{1020} = 0{,}89902$ ja $V_\text{yl} = (1 - 0{,}89902) \cdot 1{,}00 \cdot 10^5\,\text{m}^3 = 10098\,\text{m}^3$
+-**Vastaus:** $1{,}01 \cdot 10^4\,\text{m}^3$, kolme merkitsevää numeroa kuten tiheyksissä; tiheyksien erotus $103\,\text{kg/m}^3$ on kolmen numeron tarkkuudella.
++**Vastaus:** $1{,}0 \cdot 10^4\,\text{m}^3$, kaksi merkitsevää numeroa, koska meriveden tiheys ja siksi myös tiheyksien erotus $103\,\text{kg/m}^3$ tunnetaan kymmenien tarkkuudella.
+ **Järkevyys:** Jään tiheys on noin $90\,\%$ meriveden tiheydestä, joten noin $90\,\%$ jäävuoresta on veden alla ja noin $10\,\%$ eli noin $1 \cdot 10^4\,\text{m}^3$ pinnan yläpuolella. Tulos sopii siihen, että jäävuoresta näkyy vain pieni osa.
+ 
+ ## fy4-17-L3-02
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-2/exercises/solutions.md b/fysiikkalabra/content/fi/FY4/fy4-2/exercises/solutions.md
+index 9c51ef45f..6bed53e78 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-2/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY4/fy4-2/exercises/solutions.md
+@@ -231,7 +231,7 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, eli $s_2 = 16\,\text{m}$
+ **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
+ **Sijoitus:** $t = \sqrt{\dfrac{2 \cdot 20\,\text{m}}{24{,}79\,\text{m/s}^2}} = \sqrt{1{,}614\,\text{s}^2} \approx 1{,}270\,\text{s}$
+ **Vastaus:** $1{,}27\,\text{s}$. Korkeus $20\,\text{m}$ tulkitaan tarkaksi arvoksi, ja taulukon arvossa $24{,}79\,\text{m/s}^2$ on neljä merkitsevää numeroa. Tulos annetaan silti kolmella, koska eri taulukoiden arvot poikkeavat toisistaan jo neljännessä numerossa, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+-**Järkevyys:** Maassa sama pudotus kestäisi $$\sqrt{2 \cdot 20\,\text{m} : 9{,}81\,\text{m/s}^2} \approx 2{,}02\,\text{s}$$. Jupiterin putoamiskiihtyvyys on noin $2{,}5$-kertainen, ja aika on $\sqrt{2{,}5} \approx 1{,}6$ kertaa lyhyempi: $2{,}02\,\text{s} : 1{,}6 \approx 1{,}27\,\text{s}$.
++**Järkevyys:** Maassa sama pudotus kestäisi $$\sqrt{2 \cdot 20\,\text{m} : 9{,}81\,\text{m/s}^2} \approx 2{,}02\,\text{s}$$. Jupiterin putoamiskiihtyvyys on noin $2{,}53$-kertainen, ja aika on $\sqrt{2{,}53} \approx 1{,}59$ kertaa lyhyempi: $2{,}02\,\text{s} : 1{,}59 \approx 1{,}27\,\text{s}$.
+ 
+ ## fy4-2-L1-10
+ **Kysytty:** kiitotiellä kuljetun matkan $s$ suuruusluokka.
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-3/exercises/solutions.md b/fysiikkalabra/content/fi/FY4/fy4-3/exercises/solutions.md
+index f17915b9d..b4e66b9a7 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-3/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY4/fy4-3/exercises/solutions.md
+@@ -66,7 +66,7 @@ a 0
+ **Kaava:** Ensimmäinen laki: $\Sigma F = F - F_\text{i} - F_\text{r} = 0$, joten $F_\text{r} = F - F_\text{i}$
+ **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
+ **Sijoitus:** $F_\text{r} = 620\,\text{N} - 380\,\text{N} = 240\,\text{N}$
+-**Vastaus:** $240\,\text{N}$, kymmenen newtonin tarkkuudella kuten annetut voimat, joten kaksi merkitsevää numeroa.
++**Vastaus:** $240\,\text{N}$, kolme merkitsevää numeroa kuten voimissa $620\,\text{N}$ ja $380\,\text{N}$.
+ **Järkevyys:** Vastusten summa $380\,\text{N} + 240\,\text{N} = 620\,\text{N}$ on yhtä suuri kuin eteenpäin vievä voima, joten nopeus ei muutu. Vierimisvastus on pienempi kuin ilmanvastus, mikä sopii maantienopeuksiin, joilla ilmanvastus on autolle suurin vastus.
+ 
+ ## fy4-3-L1-05
+@@ -101,7 +101,7 @@ a 0
+ **Kaava:** Ensimmäinen laki: $\Sigma F = N - G_1 - F_2 = 0$ ja $F_2 = G_2$, joten $F = N = G_1 + G_2$
+ **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
+ **Sijoitus:** $F = 8{,}0\,\text{N} + 5{,}0\,\text{N} = 13\,\text{N}$
+-**Vastaus:** $13\,\text{N}$ alaspäin. Summa on kymmenesosanewtonin tarkkuudella kuten painot $8{,}0\,\text{N}$ ja $5{,}0\,\text{N}$, joten siinä on kaksi merkitsevää numeroa.
++**Vastaus:** $13{,}0\,\text{N}$ alaspäin. Summa on kymmenesosanewtonin tarkkuudella kuten painot $8{,}0\,\text{N}$ ja $5{,}0\,\text{N}$, joten siinä on kolme merkitsevää numeroa.
+ **Järkevyys:** Pöytä kannattelee molempia kirjoja, joten sen on tuettava niiden yhteistä painoa. Ylempi kirja ei kuitenkaan koske pöytää: sen paino välittyy pöytään alemman kirjan kautta voimaparien ketjuna.
+ 
+ ## fy4-3-L2-02
+@@ -284,7 +284,7 @@ a 0
+ **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
+ **Sijoitus:** $T = 410\,\text{N} + 40\,\text{N} = 450\,\text{N}$ ja
+ $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
+-**Vastaus:** a) $450\,\text{N}$ ja b) $480\,\text{N}$ eteenpäin, kaksi merkitsevää numeroa kuten annetuissa voimissa. c) Hevosen voima kärryyn ja kärryn voima hevoseen ovat yhtä suuret ja vastakkaissuuntaiset, mutta ne vaikuttavat eri kappaleisiin, joten ne eivät kumoa toisiaan. Kärryn liikkeen ratkaisevat vain kärryyn vaikuttavat voimat, ja hevosen liikkeen vain hevoseen vaikuttavat. Hevonen pääsee liikkeelle, koska tie työntää sen kavioita eteenpäin voimalla, joka on suurempi kuin kärryn voima hevoseen.
++**Vastaus:** a) $450\,\text{N}$ ja b) $480\,\text{N}$ eteenpäin. Voimat on annettu newtonin tarkkuudella, joten summassa on kolme merkitsevää numeroa. c) Hevosen voima kärryyn ja kärryn voima hevoseen ovat yhtä suuret ja vastakkaissuuntaiset, mutta ne vaikuttavat eri kappaleisiin, joten ne eivät kumoa toisiaan. Kärryn liikkeen ratkaisevat vain kärryyn vaikuttavat voimat, ja hevosen liikkeen vain hevoseen vaikuttavat. Hevonen pääsee liikkeelle, koska tie työntää sen kavioita eteenpäin voimalla, joka on suurempi kuin kärryn voima hevoseen.
+ **Järkevyys:** Tien voima $480\,\text{N}$ on yhtä suuri kuin kaikkien vastusten summa $$\begin{aligned} &410\,\text{N} + 40\,\text{N} + 30\,\text{N} \\ &= 480\,\text{N} \end{aligned}$$, joten koko järjestelmä liikkuu tasaisella nopeudella. Kitka tien ja kavioiden välillä osoittaa eteenpäin, koska se vastustaa kavion liukumista taaksepäin.
+ 
+ ## fy4-3-L3-05
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-6/exercises/exercises.json b/fysiikkalabra/content/fi/FY4/fy4-6/exercises/exercises.json
+index a31123acc..2dd76127a 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-6/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY4/fy4-6/exercises/exercises.json
+@@ -171,10 +171,10 @@
+       "id": "fy4-6-L2-01",
+       "level": 2,
+       "core": true,
+-      "text": "Pulkka lähtee levossa liukumaan $12^\\circ$:n kaltevuuskulman mäessä ja saavuttaa $4{,}0\\,\\text{s}$:ssa nopeuden $3{,}0\\,\\text{m/s}$. Kiihtyvyys on vakio. Kuinka suuri on pulkan ja lumen välinen liukukitkakerroin? Ilmanvastus jätetään huomiotta.",
+-      "answer": 0.13,
++      "text": "Pulkka lähtee levossa liukumaan $20^\\circ$:n kaltevuuskulman mäessä ja saavuttaa $4{,}0\\,\\text{s}$:ssa nopeuden $8{,}0\\,\\text{m/s}$. Kiihtyvyys on vakio. Kuinka suuri on pulkan ja lumen välinen liukukitkakerroin? Ilmanvastus jätetään huomiotta.",
++      "answer": 0.14701,
+       "unit": "",
+-      "tolerance": 0.04,
++      "tolerance": 0.02,
+       "fbd": "equations"
+     },
+     {
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-6/exercises/solutions.md b/fysiikkalabra/content/fi/FY4/fy4-6/exercises/solutions.md
+index 2eb7d45ae..a3ecdd7ad 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-6/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY4/fy4-6/exercises/solutions.md
+@@ -97,24 +97,24 @@ komponentit G
+ **Järkevyys:** Kulmalla $30^\circ$ sini on tasan $0{,}5$, joten rinteen suuntainen komponentti on puolet painosta $118\,\text{N}$. Komponentti on aina pienempi kuin paino itse.
+ 
+ ## fy4-6-L2-01
+-**Annettu:** $\alpha = 12^\circ$, pulkka lähtee levossa, $v = 3{,}0\,\text{m/s}$ ajassa $t = 4{,}0\,\text{s}$, kiihtyvyys vakio, ilmanvastus jätetään huomiotta; $g = 9{,}81\,\text{m/s}^2$
++**Annettu:** $\alpha = 20^\circ$, pulkka lähtee levossa, $v = 8{,}0\,\text{m/s}$ ajassa $t = 4{,}0\,\text{s}$, kiihtyvyys vakio, ilmanvastus jätetään huomiotta; $g = 9{,}81\,\text{m/s}^2$
+ **Kysytty:** liukukitkakerroin $\mu$ (ei yksikköä)
+ **Periaate:** Kiihtyvyys saadaan nopeuden muutoksesta, ja Newtonin toinen laki rinteen suuntaan antaa kitkan. Pulkka liukuu, joten siihen vaikuttaa liukukitka $F_\mu = \mu N$. Kohtisuorassa suunnassa pulkka ei kiihdy.
+ **Voimakuvio:** Pulkka suorakulmiona rinteen suuntaisesti, $x$ rinnettä alas ja $y$ kohtisuoraan pinnasta ulos. Paino $\overline{G}$ suoraan alas ja sen komponentit katkoviivoin, tukivoima $\overline{N}$ kohtisuoraan pinnasta ulos ja liukukitka $\overline{F}_\mu$ rinnettä ylös. Kiihtyvyys $\overline{a}$ piirretään erikseen oranssina nuolena rinnettä alas.
+ ```voimakuvio
+-pinta -12
++pinta -20
+ G 196,2
+-N 191,9
+-F_mu 25,79 ylös
++N 184,4
++F_mu 27,10 ylös
+ a alas
+-akselit -12
++akselit -20
+ komponentit G
+ ```
+ **Kaava:** Kiihtyvyys $a = \dfrac{\Delta v}{\Delta t} = \dfrac{v - 0}{t}$. $\Sigma\overline{F} = m\overline{a}$. $y$: $N - mg\cos\alpha = 0$, joten $N = mg\cos\alpha$. $x$: $mg\sin\alpha - F_\mu = ma$, ja $F_\mu = \mu N = \mu mg\cos\alpha$. Siis $mg\sin\alpha - \mu mg\cos\alpha = ma$, massa supistuu ja $\mu = \dfrac{g\sin\alpha - a}{g\cos\alpha}$
+ **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita, ja massa supistuu.
+-**Sijoitus:** $a = \dfrac{3{,}0\,\text{m/s}}{4{,}0\,\text{s}} = 0{,}75\,\text{m/s}^2$ ja $\mu = \dfrac{9{,}81\,\text{m/s}^2\cdot\sin 12^\circ - 0{,}75\,\text{m/s}^2}{9{,}81\,\text{m/s}^2\cdot\cos 12^\circ} = \dfrac{2{,}040 - 0{,}75}{9{,}596} = 0{,}134$
+-**Vastaus:** $0{,}13$, kaksi merkitsevää numeroa kuten nopeudessa $3{,}0\,\text{m/s}$ ja ajassa $4{,}0\,\text{s}$.
+-**Järkevyys:** Ilman kitkaa kiihtyvyys olisi $g\sin 12^\circ \approx 2{,}0\,\text{m/s}^2$, joten kitka pienentää sitä kuten pitääkin. Kerroin $0{,}13$ on pienempi kuin $\tan 12^\circ = 0{,}21$, jolla pulkka liukuisi tasaisella nopeudella, ja se sopii muovipulkan ja lumen välille ($0{,}05$–$0{,}3$).
++**Sijoitus:** $a = \dfrac{8{,}0\,\text{m/s}}{4{,}0\,\text{s}} = 2{,}0\,\text{m/s}^2$ ja $\mu = \dfrac{9{,}81\,\text{m/s}^2\cdot\sin 20^\circ - 2{,}0\,\text{m/s}^2}{9{,}81\,\text{m/s}^2\cdot\cos 20^\circ} = \dfrac{3{,}355 - 2{,}0}{9{,}218} = 0{,}147$
++**Vastaus:** $0{,}15$, kaksi merkitsevää numeroa kuten nopeudessa $8{,}0\,\text{m/s}$ ja ajassa $4{,}0\,\text{s}$.
++**Järkevyys:** Ilman kitkaa kiihtyvyys olisi $g\sin 20^\circ \approx 3{,}4\,\text{m/s}^2$, joten kitka pienentää sitä kuten pitääkin. Kerroin $0{,}15$ on pienempi kuin $\tan 20^\circ = 0{,}36$, jolla pulkka liukuisi tasaisella nopeudella, ja se sopii muovipulkan ja lumen välille ($0{,}05$–$0{,}3$).
+ 
+ ## fy4-6-L2-02
+ **Annettu:** $m = 40\,\text{kg}$, narun vaakasuora jännitysvoima $T = 150\,\text{N}$, $\mu = 0{,}30$; $g = 9{,}81\,\text{m/s}^2$
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-8/exercises/exercises.json b/fysiikkalabra/content/fi/FY4/fy4-8/exercises/exercises.json
+index 4178b6ee7..0c6596be2 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-8/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY4/fy4-8/exercises/exercises.json
+@@ -415,8 +415,8 @@
+   {
+    "id": "fy4-8-L3-02",
+    "level": 3,
+-   "text": "Vuoristoradan vaunu, jonka massa matkustajineen on $500\\,\\text{kg}$, ylittää $35{,}0\\,\\text{m}$ korkean mäen huipun nopeudella $2{,}0\\,\\text{m/s}$. Seuraavan mäen huipulle on rataa $120\\,\\text{m}$, ja vaunuun vaikuttaa koko matkan keskimäärin $150\\,\\text{N}$:n vastusvoima. Kuinka korkea seuraava mäki saa enintään olla, jotta vaunu pääsee sen huipulle?",
+-   "answer": 31.534149,
++   "text": "Vuoristoradan vaunu, jonka massa matkustajineen on $500\\,\\text{kg}$, ylittää $35{,}0\\,\\text{m}$ korkean mäen huipun nopeudella $6{,}0\\,\\text{m/s}$. Seuraavan mäen huipulle on rataa $120\\,\\text{m}$, ja vaunuun vaikuttaa koko matkan keskimäärin $150\\,\\text{N}$:n vastusvoima. Kuinka korkea seuraava mäki saa enintään olla, jotta vaunu pääsee sen huipulle?",
++   "answer": 33.165138,
+    "unit": "m",
+    "tolerance": 0.02
+   },
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-8/exercises/solutions.md b/fysiikkalabra/content/fi/FY4/fy4-8/exercises/solutions.md
+index e59dfb19c..db81bd6eb 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-8/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY4/fy4-8/exercises/solutions.md
+@@ -99,14 +99,14 @@
+ **Järkevyys:** Vastusvoimat veivät $3{,}3\,\text{kJ}$ eli noin kolmanneksen potentiaalienergiasta $9{,}4\,\text{kJ}$. Noin $13\,\text{m/s}$:n nopeudella pyöräilijän ilmanvastus on muutamia kymmeniä newtoneja, joten keskiarvo $22\,\text{N}$ koko mäelle on uskottava.
+ 
+ ## fy4-8-L3-02
+-**Annettu:** $m = 500\,\text{kg}$, ensimmäisen huipun korkeus $h_1 = 35{,}0\,\text{m}$, nopeus siellä $v_1 = 2{,}0\,\text{m/s}$, ratamatka $s = 120\,\text{m}$, vastusvoima $F_\text{vast} = 150\,\text{N}$, $g = 9{,}81\,\text{m/s}^2$
++**Annettu:** $m = 500\,\text{kg}$, ensimmäisen huipun korkeus $h_1 = 35{,}0\,\text{m}$, nopeus siellä $v_1 = 6{,}0\,\text{m/s}$, ratamatka $s = 120\,\text{m}$, vastusvoima $F_\text{vast} = 150\,\text{N}$, $g = 9{,}81\,\text{m/s}^2$
+ **Kysytty:** seuraavan mäen suurin korkeus $h_2$ yksikössä $\text{m}$
+ **Periaate:** Vaunuun vaikuttavat paino, radan tukivoima ja vastusvoima. Tukivoima ei tee työtä, ja vastusvoima tekee työn $-F_\text{vast} s$, joten käytetään energiaperiaatetta. Korkeimmalle mäelle vaunu pääsee, kun sen nopeus huipulla on juuri ja juuri nolla. Nollataso valitaan maahan.
+ **Kaava:** Energiaperiaate: $E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$. Nollataso on maassa: $E_{\text{p}0} = mgh_1$, $E_{\text{k}0} = \tfrac{1}{2} mv_1^2$, $E_\text{p} = mgh_2$ ja huipulla $E_\text{k} = 0$. Vastusvoima on liikettä vastaan, joten $W = -F_\text{vast} s$. Siis $$\begin{aligned} &mgh_1 + \tfrac{1}{2} mv_1^2 - F_\text{vast} s \\ &= mgh_2 \end{aligned}$$, josta $h_2 = h_1 + \dfrac{v_1^2}{2 \cdot g} - \dfrac{F_\text{vast} s}{mg}$
+ **Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
+-**Sijoitus:** $\dfrac{v_1^2}{2g} = \dfrac{(2{,}0\,\text{m/s})^2}{2 \cdot 9{,}81\,\text{m/s}^2} = 0{,}204\,\text{m}$ ja $\dfrac{F_\text{vast} s}{mg} = \dfrac{150\,\text{N} \cdot 120\,\text{m}}{500\,\text{kg} \cdot 9{,}81\,\text{m/s}^2} = 3{,}670\,\text{m}$, joten $h_2 = (35{,}0 + 0{,}204 - 3{,}670)\,\text{m} = 31{,}53\,\text{m}$
+-**Vastaus:** enintään $31{,}5\,\text{m}$, kolme merkitsevää numeroa kuten korkeudessa $35{,}0\,\text{m}$.
+-**Järkevyys:** Vastusvoima vie $150\,\text{N} \cdot 120\,\text{m} = 18\,\text{kJ}$, mikä vastaa noin $3{,}7\,\text{m}$:n korkeutta $500\,\text{kg}$:n vaunulle, ja alun pieni nopeus lisää vain $0{,}2\,\text{m}$. Mäki on siis vähän matalampi kuin edellinen, kuten vuoristoradoissa. Todellisuudessa mäki tehdään vielä matalammaksi, jotta vaunu ylittää huipun vauhdilla.
++**Sijoitus:** $\dfrac{v_1^2}{2g} = \dfrac{(6{,}0\,\text{m/s})^2}{2 \cdot 9{,}81\,\text{m/s}^2} = 1{,}835\,\text{m}$ ja $\dfrac{F_\text{vast} s}{mg} = \dfrac{150\,\text{N} \cdot 120\,\text{m}}{500\,\text{kg} \cdot 9{,}81\,\text{m/s}^2} = 3{,}670\,\text{m}$, joten $h_2 = (35{,}0 + 1{,}835 - 3{,}670)\,\text{m} = 33{,}165\,\text{m}$
++**Vastaus:** enintään $33{,}1\,\text{m}$. Tulos annetaan kolmella merkitsevällä numerolla kuten korkeus $35{,}0\,\text{m}$, ja yläraja pyöristetään alaspäin, jotta vaunu varmasti pääsee huipulle.
++**Järkevyys:** Vastusvoima vie $150\,\text{N} \cdot 120\,\text{m} = 18\,\text{kJ}$, mikä vastaa noin $3{,}7\,\text{m}$:n korkeutta $500\,\text{kg}$:n vaunulle, ja nopeus ensimmäisellä huipulla lisää $1{,}8\,\text{m}$. Mäki on siis vähän matalampi kuin edellinen, kuten vuoristoradoissa. Todellisuudessa mäki tehdään vielä matalammaksi, jotta vaunu ylittää huipun vauhdilla.
+ 
+ ## fy4-8-L3-03
+ **Annettu:** korkeus $h = 20{,}0\,\text{m}$, alkunopeus $v_1 = 12{,}0\,\text{m/s}$ kulmassa $35^\circ$ vaakatasoon nähden, $g = 9{,}81\,\text{m/s}^2$; ilmanvastus jätetään huomiotta
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-9/exercises/solutions.md b/fysiikkalabra/content/fi/FY4/fy4-9/exercises/solutions.md
+index 704a31d2b..97d0c3993 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-9/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY4/fy4-9/exercises/solutions.md
+@@ -106,7 +106,7 @@
+ **Kaava:** $I = \Delta p$, $I = F\,\Delta t$ ja $p = mv$, joten $F\,\Delta t = mv_0 - 0$, joten $v_0 = \dfrac{F\,\Delta t}{m}$
+ **Muunnokset:** $F = 10\,\text{kN} = 10\,000\,\text{N}$; vastaus muunnetaan lopuksi yksikköön $\text{km/h}$ kertomalla luvulla $3{,}6$, koska $1\,\text{m/s} = 3{,}6\,\text{km/h}$.
+ **Sijoitus:** $v_0 = \dfrac{10\,000\,\text{N} \cdot 0{,}12\,\text{s}}{75\,\text{kg}} = \dfrac{1200\,\text{N}\cdot\text{s}}{75\,\text{kg}} = 16\,\text{m/s} = 16 \cdot 3{,}6\,\text{km/h} = 57{,}6\,\text{km/h}$
+-**Vastaus:** $58\,\text{km/h}$, kaksi merkitsevää numeroa kuten massassa $75\,\text{kg}$ ja ajassa $0{,}12\,\text{s}$.
++**Vastaus:** enintään $57\,\text{km/h}$. Laskettu raja $57{,}6\,\text{km/h}$ pyöristetään alaspäin, jotta voima ei ylitä arvoa $10\,\text{kN}$.
+ **Järkevyys:** Nopeus vastaa tavallista maantien tai kaupungin pääkadun nopeutta, ja turvavöiden testeissä käytetään samaa suuruusluokkaa olevia nopeuksia. Vyön voima $10\,\text{kN}$ on noin $14$ kertaa matkustajan paino $75\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \approx 740\,\text{N}$, mikä kertoo, miksi suurempi törmäysnopeus olisi vaarallinen.
+ 
+ ## fy4-9-L3-03
+diff --git a/fysiikkalabra/lessons/FY4/fy4-13/answers.py b/fysiikkalabra/lessons/FY4/fy4-13/answers.py
+index 8e8a7a1d2..c2ce97b13 100644
+--- a/fysiikkalabra/lessons/FY4/fy4-13/answers.py
++++ b/fysiikkalabra/lessons/FY4/fy4-13/answers.py
+@@ -31,7 +31,7 @@ m1, acc = 0.60, 2.0
+ a["fy4-13-L2-04"] = within(m1 * (g + acc) / (g - acc), 0.91, 0.02)     # two hanging bodies, the lighter 0,60 kg, the heavier falls with a = 2,0 m/s²: m2 = m1 (g + a)/(g − a) = 0,9073 kg
+ # Level 3: reasoning with two ideas
+ m1, m2 = 800.0, 1200.0
+-a["fy4-13-L3-01"] = within(2 * (2 * m1 * m2 * g / (m1 + m2)), 19000, 0.02)  # cabin 800 kg, counterweight 1200 kg: T = 9418 N, force on the light pulley axle 2T = 18835 N
++a["fy4-13-L3-01"] = 2 * (2 * m1 * m2 * g / (m1 + m2))  # cabin 800 kg, counterweight 1200 kg: T = 9418 N, force on the light pulley axle 2T = 18835 N
+ Tmax, m1 = 3.0, 1.0
+ a["fy4-13-L3-02"] = within(Tmax * m1 / (m1 * g - Tmax), 0.44, 0.02)    # T = m1 m2 g/(m1 + m2) ≤ Tmax → m2 ≤ Tmax m1/(m1 g − Tmax) = 0,4405 kg
+ m1, m2, s = 1.5, 0.50, 0.90
+diff --git a/fysiikkalabra/lessons/FY4/fy4-6/answers.py b/fysiikkalabra/lessons/FY4/fy4-6/answers.py
+index 12d8e9032..0e4802f49 100644
+--- a/fysiikkalabra/lessons/FY4/fy4-6/answers.py
++++ b/fysiikkalabra/lessons/FY4/fy4-6/answers.py
+@@ -28,7 +28,7 @@ a["fy4-6-L1-03"] = sf(120 / (40 * g), 2)                          # constant vel
+ a["fy4-6-L1-04"] = sf(0.80 * g * math.cos(r(20)), 2)              # book on a 20° lid: y: N − mg cos α = 0 → N = 7,37 N
+ a["fy4-6-L1-05"] = sf(12 * g * math.sin(r(30)), 2)                # component along the slope: G_x = mg sin α = 58,9 N
+ # Level 2: two steps
+-a["fy4-6-L2-01"] = sf((g * math.sin(r(12)) - 3.0 / 4.0) / (g * math.cos(r(12))), 2)   # sled from rest, v = 3,0 m/s after 4,0 s (a = 0,75 m/s²): mu = (g sin α − a)/(g cos α) = 0,134
++a["fy4-6-L2-01"] = (g * math.sin(r(20)) - 8.0 / 4.0) / (g * math.cos(r(20)))   # sled from rest, v = 8,0 m/s after 4,0 s (a = 2,0 m/s²): mu = (g sin α − a)/(g cos α) = 0,147 (with N = mg 0,138)
+ a["fy4-6-L2-02"] = sf((150 - 0.30 * 40 * g) / 40, 2)              # pallet pulled by a level rope: x: T − mu mg = ma → a = 0,807 m/s²
+ pts = [(5.0, 1.1), (10.0, 2.1), (15.0, 3.3), (20.0, 4.2), (25.0, 5.4)]   # graph: (N, F_mu) of the figure "mittaus"
+ a["fy4-6-L2-03"] = sf(sum(n * f for n, f in pts) / sum(n * n for n, f in pts), 2)   # slope of the line through the origin = 0,213
+diff --git a/fysiikkalabra/lessons/FY4/fy4-8/answers.py b/fysiikkalabra/lessons/FY4/fy4-8/answers.py
+index b279e2e54..7292fabb0 100644
+--- a/fysiikkalabra/lessons/FY4/fy4-8/answers.py
++++ b/fysiikkalabra/lessons/FY4/fy4-8/answers.py
+@@ -29,8 +29,8 @@ a["fy4-8-L2-04"] = math.sqrt(2 * 120 * 0.30 / 0.16)      # puck: F s = ½mv² 
+ m, h, v1, v2, s = 80, 12.0, 4.0, 13.0, 150
+ W = 0.5 * m * (v2 ** 2 - v1 ** 2) - m * g * h            # cyclist: W_muut = ΔE_k + ΔE_p = 6120 − 9417,6 = −3297,6 J
+ a["fy4-8-L3-01"] = -W / s                                # mean resistive force F = −W_muut / s = 21,98 N
+-m, h1, v0, F, s = 500, 35.0, 2.0, 150, 120
+-a["fy4-8-L3-02"] = h1 + v0 ** 2 / (2 * g) - F * s / (m * g)   # highest second hill: ½mv0² + mgh1 − Fs = mgh2 → 31,534 m
++m, h1, v0, F, s = 500, 35.0, 6.0, 150, 120
++a["fy4-8-L3-02"] = h1 + v0 ** 2 / (2 * g) - F * s / (m * g)   # highest second hill: ½mv0² + mgh1 − Fs = mgh2 → 33,165 m, rounded down to 33,1 m (without the first speed 31,33 m)
+ a["fy4-8-L3-03"] = math.sqrt(12.0 ** 2 + 2 * g * 20.0)   # stone thrown at any angle from 20,0 m: v = √(v0² + 2gh) = 23,16 m/s
+ # Added tasks (L1-06..08, L2-05..07, L3-04..05)
+ a["fy4-8-L1-07"] = 0.5 * 58.0 * (4.50 ** 2 - 7.50 ** 2) / 1000   # skater: W_kok = ΔE_k = ½m(v2² − v1²) = −1044 J = −1,044 kJ

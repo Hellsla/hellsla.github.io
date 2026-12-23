@@ -1,0 +1,295 @@
+diff --git a/fysiikkalabra/content/en/FY1/fy1-1/exercises/exercises.json b/fysiikkalabra/content/en/FY1/fy1-1/exercises/exercises.json
+index 19d09ce1d..608e39318 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-1/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY1/fy1-1/exercises/exercises.json
+@@ -270,6 +270,7 @@
+       "answer": 21,
+       "unit": "orders of magnitude",
+       "tolerance": 0.02,
++      "exact": true,
+       "data": {
+         "caption": "Sizes of the objects $d = a\\cdot10^{n}\\,\\text{m}$",
+         "columns": [
+@@ -363,7 +364,8 @@
+       "text": "The Planck length is $1.6\\cdot10^{-35}\\,\\text{m}$, the size of a proton $1.7\\cdot10^{-15}\\,\\text{m}$ and the height of a person $1.7\\,\\text{m}$. Which difference of orders of magnitude is larger: between the Planck length and the proton, or between the proton and a person? Give the larger difference as a number of powers of ten.",
+       "answer": 20,
+       "unit": "orders of magnitude",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy1-1-L3-03",
+diff --git a/fysiikkalabra/content/en/FY1/fy1-3/exercises/exercises.json b/fysiikkalabra/content/en/FY1/fy1-3/exercises/exercises.json
+index ce9635a5a..27f68cb1d 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-3/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY1/fy1-3/exercises/exercises.json
+@@ -176,7 +176,7 @@
+     {
+       "id": "fy1-3-L2-05",
+       "level": 2,
+-      "text": "The time of ten revolutions of a record on a turntable was measured eight times with a hand-held stopwatch, and the results are in the table. Take half of the range as the error estimate of the time of 10 revolutions and round the mean to the precision of the error estimate. Give the time of one revolution in the form $\\bar{T} \\pm \\Delta T$.",
++      "text": "The time of ten revolutions of a record on a turntable was measured eight times with a hand-held stopwatch, and the results are in the table. Take half of the range as the error estimate of the time of 10 revolutions and round the mean to the precision of the error estimate. Give the time of one revolution in the form $\\bar{T} \\pm \\Delta T$. In the answer box, enter only the mean in seconds.",
+       "kind": [
+         "data",
+         "reasoning"
+@@ -285,7 +285,8 @@
+       ],
+       "answer": 14,
+       "unit": "swings",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy1-3-L2-08",
+diff --git a/fysiikkalabra/content/en/FY1/fy1-8/exercises/exercises.json b/fysiikkalabra/content/en/FY1/fy1-8/exercises/exercises.json
+index b98f57f00..b3f4f179e 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-8/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY1/fy1-8/exercises/exercises.json
+@@ -206,7 +206,7 @@
+     {
+       "id": "fy1-8-L2-03",
+       "level": 2,
+-      "text": "In a lab record the position of a car is $90\\,\\text{cm}$ when $2.0\\,\\text{s}$ has passed, and $342\\,\\text{cm}$ when $8.0\\,\\text{s}$ has passed. Assume the motion is uniform. What is the speed of the car? Answer in m/s.",
++      "text": "In a lab record the position of a car is $110\\,\\text{cm}$ when $2.0\\,\\text{s}$ has passed, and $362\\,\\text{cm}$ when $8.0\\,\\text{s}$ has passed. Assume the motion is uniform. What is the speed of the car? Answer in m/s.",
+       "answer": 0.42,
+       "unit": "m/s",
+       "tolerance": 0.02
+@@ -363,9 +363,10 @@
+       "id": "fy1-8-L3-03",
+       "level": 3,
+       "text": "A time of $60\\,\\text{min}$ has been set aside for an investigation. Assembling and testing the equipment takes $12\\,\\text{min}$, and the measurement is made at six different distances. Each measurement repeat takes $2.0\\,\\text{min}$, including returning to the start and recording. How many repeats can be done for each distance, when the number of repeats is the same at every distance?",
+-      "answer": 4.0,
++      "answer": 4,
+       "unit": "repeats",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy1-8-L3-04",
+diff --git a/fysiikkalabra/content/en/FY1/fy1-8/exercises/solutions.md b/fysiikkalabra/content/en/FY1/fy1-8/exercises/solutions.md
+index 5644efdf5..7bfce8a03 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-8/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY1/fy1-8/exercises/solutions.md
+@@ -69,14 +69,14 @@
+ **Reasonableness:** In a two-second measurement, the timing uncertainty $0.20\,\text{s}$ is a tenth of the total time. The result is twice a limit of, for example, $5\,\%$, which is why the short distance is a poor choice.
+ 
+ ## fy1-8-L2-03
+-**Given:** points $(t_1, s_1) = (2.0\,\text{s}, 90\,\text{cm})$ and $(t_2, s_2) = (8.0\,\text{s}, 342\,\text{cm})$
++**Given:** points $(t_1, s_1) = (2.0\,\text{s}, 110\,\text{cm})$ and $(t_2, s_2) = (8.0\,\text{s}, 362\,\text{cm})$
+ **Find:** the speed $v$ in $\text{m/s}$
+ **Principle:** The motion is uniform, so the distance changes steadily with time, and the speed is the ratio of the change in distance to the change in time, that is, the slope between two points.
+ **Formula:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
+-**Conversions:** Convert the distances to metres: $90\,\text{cm} = 0.90\,\text{m}$ and $342\,\text{cm} = 3.42\,\text{m}$.
+-**Substitution:** $v = \dfrac{3.42\,\text{m} - 0.90\,\text{m}}{8.0\,\text{s} - 2.0\,\text{s}} = \dfrac{2.52\,\text{m}}{6.0\,\text{s}} = 0.42\,\text{m/s}$
++**Conversions:** Convert the distances to metres: $110\,\text{cm} = 1.10\,\text{m}$ and $362\,\text{cm} = 3.62\,\text{m}$.
++**Substitution:** $v = \dfrac{3.62\,\text{m} - 1.10\,\text{m}}{8.0\,\text{s} - 2.0\,\text{s}} = \dfrac{2.52\,\text{m}}{6.0\,\text{s}} = 0.42\,\text{m/s}$
+ **Answer:** $0.42\,\text{m/s}$, two significant figures, because the time difference $6.0\,\text{s}$ is given with two figures.
+-**Reasonableness:** Between the points $6.0\,\text{s}$ has passed and the distance has grown by just under three metres, so the speed is about $\tfrac{2.5\,\text{m}}{6\,\text{s}} \approx 0.4\,\text{m/s}$. The line crosses the distance axis at $s_0 = 0.90\,\text{m} - 0.42\,\text{m/s} \cdot 2.0\,\text{s} \approx 0.06\,\text{m}$, so it passes almost through the origin.
++**Reasonableness:** Between the points $6.0\,\text{s}$ has passed and the distance has grown by just under three metres, so the speed is about $\tfrac{2.5\,\text{m}}{6\,\text{s}} \approx 0.4\,\text{m/s}$. The line crosses the distance axis at $s_0 = 1.10\,\text{m} - 0.42\,\text{m/s} \cdot 2.0\,\text{s} = 0.26\,\text{m}$, so it does not pass through the origin, and the speed must not be calculated from the ratio $s_2 : t_2$.
+ 
+ ## fy1-8-L2-04
+ **Given:** speed predicted by the hypothesis $v_\text{pred} = 0.500\,\text{m/s}$, measured speed $v_\text{meas} = 0.420\,\text{m/s}$
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/exercises.json
+index f1643f1fb..2c064caa0 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/exercises.json
+@@ -270,6 +270,7 @@
+       "answer": 21,
+       "unit": "suuruusluokkaa",
+       "tolerance": 0.02,
++      "exact": true,
+       "data": {
+         "caption": "Kohteiden koot $d = a\\cdot10^{n}\\,\\text{m}$",
+         "columns": [
+@@ -363,7 +364,8 @@
+       "text": "Planckin pituus on $1{,}6\\cdot10^{-35}\\,\\text{m}$, protonin koko $1{,}7\\cdot10^{-15}\\,\\text{m}$ ja ihmisen pituus $1{,}7\\,\\text{m}$. Kumpi suuruusluokkien ero on suurempi: Planckin pituuden ja protonin vai protonin ja ihmisen? Anna suurempi ero kymmenpotenssien lukumääränä.",
+       "answer": 20,
+       "unit": "suuruusluokkaa",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy1-1-L3-03",
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/exercises.json
+index 0ca383866..4245bc3dc 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/exercises.json
+@@ -176,7 +176,7 @@
+     {
+       "id": "fy1-3-L2-05",
+       "level": 2,
+-      "text": "Levysoittimen levyn kymmenen kierroksen aika mitattiin käsikellolla kahdeksan kertaa. Tulokset ovat taulukossa. Ota 10 kierroksen ajan virhearvioksi vaihteluvälin puolikas ja pyöristä keskiarvo virhearvion tarkkuuteen. Ilmoita yhden kierroksen aika muodossa $\\bar{T} \\pm \\Delta T$.",
++      "text": "Levysoittimen levyn kymmenen kierroksen aika mitattiin käsikellolla kahdeksan kertaa. Tulokset ovat taulukossa. Ota 10 kierroksen ajan virhearvioksi vaihteluvälin puolikas ja pyöristä keskiarvo virhearvion tarkkuuteen. Ilmoita yhden kierroksen aika muodossa $\\bar{T} \\pm \\Delta T$. Kirjoita vastauskenttään vain keskiarvo sekunteina.",
+       "kind": [
+         "data",
+         "reasoning"
+@@ -285,7 +285,8 @@
+       ],
+       "answer": 14,
+       "unit": "heilahdusta",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy1-3-L2-08",
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-8/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY1/fy1-8/exercises/exercises.json
+index 091a5067b..de6275b84 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-8/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-8/exercises/exercises.json
+@@ -206,7 +206,7 @@
+     {
+       "id": "fy1-8-L2-03",
+       "level": 2,
+-      "text": "Mittauspöytäkirjassa auton paikka on $90\\,\\text{cm}$, kun aikaa on kulunut $2{,}0\\,\\text{s}$. Kun aikaa on kulunut $8{,}0\\,\\text{s}$, paikka on $342\\,\\text{cm}$. Oleta liike tasaiseksi. Mikä on auton nopeus? Vastaa yksikössä m/s.",
++      "text": "Mittauspöytäkirjassa auton paikka on $110\\,\\text{cm}$, kun aikaa on kulunut $2{,}0\\,\\text{s}$. Kun aikaa on kulunut $8{,}0\\,\\text{s}$, paikka on $362\\,\\text{cm}$. Oleta liike tasaiseksi. Mikä on auton nopeus? Vastaa yksikössä m/s.",
+       "answer": 0.42,
+       "unit": "m/s",
+       "tolerance": 0.02
+@@ -363,9 +363,10 @@
+       "id": "fy1-8-L3-03",
+       "level": 3,
+       "text": "Tutkimukseen on varattu $60\\,\\text{min}$. Laitteiden kasaamiseen ja testaamiseen menee $12\\,\\text{min}$. Mittaus tehdään kuudella eri matkalla. Jokainen mittauskerta kestää $2{,}0\\,\\text{min}$. Tähän aikaan kuuluu myös palautus alkuun ja kirjaaminen. Jokaisella matkalla on yhtä monta toistoa. Kuinka monta toistoa jokaiselle matkalle ehtii?",
+-      "answer": 4.0,
++      "answer": 4,
+       "unit": "toistoa",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy1-8-L3-04",
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-8/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY1/fy1-8/exercises/solutions.md
+index b1bef4016..2eba8c1df 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-8/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-8/exercises/solutions.md
+@@ -69,14 +69,14 @@
+ **Järkevyys:** Kahden sekunnin mittauksessa ajanoton epävarmuus $0{,}20\,\text{s}$ on kymmenesosa kokonaisajasta. Tulos on kaksinkertainen esimerkiksi $5\,\%$:n rajaan verrattuna. Siksi lyhyt matka on huono valinta.
+ 
+ ## fy1-8-L2-03
+-**Annettu:** pisteet $(t_1, s_1) = (2{,}0\,\text{s}, 90\,\text{cm})$ ja $(t_2, s_2) = (8{,}0\,\text{s}, 342\,\text{cm})$
++**Annettu:** pisteet $(t_1, s_1) = (2{,}0\,\text{s}, 110\,\text{cm})$ ja $(t_2, s_2) = (8{,}0\,\text{s}, 362\,\text{cm})$
+ **Kysytty:** nopeus $v$ yksikössä $\text{m/s}$
+ **Periaate:** Liike on tasaista, joten matka muuttuu ajan mukana tasaisesti. Nopeus on matkan muutoksen ja ajan muutoksen suhde. Se on sama asia kuin kulmakerroin kahden pisteen välillä.
+ **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
+-**Muunnokset:** Muutetaan matkat metreiksi: $90\,\text{cm} = 0{,}90\,\text{m}$ ja $342\,\text{cm} = 3{,}42\,\text{m}$.
+-**Sijoitus:** $v = \dfrac{3{,}42\,\text{m} - 0{,}90\,\text{m}}{8{,}0\,\text{s} - 2{,}0\,\text{s}} = \dfrac{2{,}52\,\text{m}}{6{,}0\,\text{s}} = 0{,}42\,\text{m/s}$
++**Muunnokset:** Muutetaan matkat metreiksi: $110\,\text{cm} = 1{,}10\,\text{m}$ ja $362\,\text{cm} = 3{,}62\,\text{m}$.
++**Sijoitus:** $v = \dfrac{3{,}62\,\text{m} - 1{,}10\,\text{m}}{8{,}0\,\text{s} - 2{,}0\,\text{s}} = \dfrac{2{,}52\,\text{m}}{6{,}0\,\text{s}} = 0{,}42\,\text{m/s}$
+ **Vastaus:** $0{,}42\,\text{m/s}$, kaksi merkitsevää numeroa, koska aikojen erotus $6{,}0\,\text{s}$ on annettu kahdella numerolla.
+-**Järkevyys:** Pisteiden välillä on kulunut $6{,}0\,\text{s}$, ja matka on kasvanut vajaat kolme metriä. Siksi nopeus on noin $\tfrac{2{,}5\,\text{m}}{6\,\text{s}} \approx 0{,}4\,\text{m/s}$. Suora leikkaa matka-akselin kohdassa $s_0 = 0{,}90\,\text{m} - 0{,}42\,\text{m/s} \cdot 2{,}0\,\text{s} \approx 0{,}06\,\text{m}$. Suora kulkee siis lähes origon kautta.
++**Järkevyys:** Pisteiden välillä on kulunut $6{,}0\,\text{s}$, ja matka on kasvanut vajaat kolme metriä. Siksi nopeus on noin $\tfrac{2{,}5\,\text{m}}{6\,\text{s}} \approx 0{,}4\,\text{m/s}$. Suora leikkaa matka-akselin kohdassa $s_0 = 1{,}10\,\text{m} - 0{,}42\,\text{m/s} \cdot 2{,}0\,\text{s} = 0{,}26\,\text{m}$. Suora ei siis kulje origon kautta. Siksi nopeutta ei saa laskea suhteesta $s_2 : t_2$.
+ 
+ ## fy1-8-L2-04
+ **Annettu:** hypoteesin ennustama nopeus $v_\text{enn} = 0{,}500\,\text{m/s}$, mitattu nopeus $v_\text{mit} = 0{,}420\,\text{m/s}$
+diff --git a/fysiikkalabra/content/fi/FY1/fy1-1/exercises/exercises.json b/fysiikkalabra/content/fi/FY1/fy1-1/exercises/exercises.json
+index 9f6f9acbd..c445d7c70 100644
+--- a/fysiikkalabra/content/fi/FY1/fy1-1/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY1/fy1-1/exercises/exercises.json
+@@ -270,6 +270,7 @@
+       "answer": 21,
+       "unit": "suuruusluokkaa",
+       "tolerance": 0.02,
++      "exact": true,
+       "data": {
+         "caption": "Kohteiden koot $d = a\\cdot10^{n}\\,\\text{m}$",
+         "columns": [
+@@ -363,7 +364,8 @@
+       "text": "Planckin pituus on $1{,}6\\cdot10^{-35}\\,\\text{m}$, protonin koko $1{,}7\\cdot10^{-15}\\,\\text{m}$ ja ihmisen pituus $1{,}7\\,\\text{m}$. Kumpi suuruusluokkien ero on suurempi: Planckin pituuden ja protonin vai protonin ja ihmisen? Anna suurempi ero kymmenpotenssien lukumääränä.",
+       "answer": 20,
+       "unit": "suuruusluokkaa",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy1-1-L3-03",
+diff --git a/fysiikkalabra/content/fi/FY1/fy1-3/exercises/exercises.json b/fysiikkalabra/content/fi/FY1/fy1-3/exercises/exercises.json
+index 8e0cb61b7..e60e386e9 100644
+--- a/fysiikkalabra/content/fi/FY1/fy1-3/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY1/fy1-3/exercises/exercises.json
+@@ -176,7 +176,7 @@
+     {
+       "id": "fy1-3-L2-05",
+       "level": 2,
+-      "text": "Levysoittimen levyn kymmenen kierroksen aika mitattiin käsikellolla kahdeksan kertaa, ja tulokset ovat taulukossa. Ota 10 kierroksen ajan virhearvioksi vaihteluvälin puolikas ja pyöristä keskiarvo virhearvion tarkkuuteen. Ilmoita yhden kierroksen aika muodossa $\\bar{T} \\pm \\Delta T$.",
++      "text": "Levysoittimen levyn kymmenen kierroksen aika mitattiin käsikellolla kahdeksan kertaa, ja tulokset ovat taulukossa. Ota 10 kierroksen ajan virhearvioksi vaihteluvälin puolikas ja pyöristä keskiarvo virhearvion tarkkuuteen. Ilmoita yhden kierroksen aika muodossa $\\bar{T} \\pm \\Delta T$. Kirjoita vastauskenttään vain keskiarvo sekunteina.",
+       "kind": [
+         "data",
+         "reasoning"
+@@ -285,7 +285,8 @@
+       ],
+       "answer": 14,
+       "unit": "heilahdusta",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy1-3-L2-08",
+diff --git a/fysiikkalabra/content/fi/FY1/fy1-8/exercises/exercises.json b/fysiikkalabra/content/fi/FY1/fy1-8/exercises/exercises.json
+index 2dfdde22e..fca301df9 100644
+--- a/fysiikkalabra/content/fi/FY1/fy1-8/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY1/fy1-8/exercises/exercises.json
+@@ -206,7 +206,7 @@
+     {
+       "id": "fy1-8-L2-03",
+       "level": 2,
+-      "text": "Mittauspöytäkirjassa auton paikka on $90\\,\\text{cm}$, kun aikaa on kulunut $2{,}0\\,\\text{s}$, ja $342\\,\\text{cm}$, kun aikaa on kulunut $8{,}0\\,\\text{s}$. Oleta liike tasaiseksi. Mikä on auton nopeus? Vastaa yksikössä m/s.",
++      "text": "Mittauspöytäkirjassa auton paikka on $110\\,\\text{cm}$, kun aikaa on kulunut $2{,}0\\,\\text{s}$, ja $362\\,\\text{cm}$, kun aikaa on kulunut $8{,}0\\,\\text{s}$. Oleta liike tasaiseksi. Mikä on auton nopeus? Vastaa yksikössä m/s.",
+       "answer": 0.42,
+       "unit": "m/s",
+       "tolerance": 0.02
+@@ -363,9 +363,10 @@
+       "id": "fy1-8-L3-03",
+       "level": 3,
+       "text": "Tutkimukseen on varattu $60\\,\\text{min}$. Laitteiden kasaamiseen ja testaamiseen menee $12\\,\\text{min}$, ja mittaus tehdään kuudella eri matkalla. Jokainen mittauskerta kuluttaa $2{,}0\\,\\text{min}$, kun palautus alkuun ja kirjaaminen lasketaan mukaan. Kuinka monta toistoa jokaiselle matkalle ehtii, kun toistoja on yhtä monta joka matkalla?",
+-      "answer": 4.0,
++      "answer": 4,
+       "unit": "toistoa",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy1-8-L3-04",
+diff --git a/fysiikkalabra/content/fi/FY1/fy1-8/exercises/solutions.md b/fysiikkalabra/content/fi/FY1/fy1-8/exercises/solutions.md
+index ed7655804..95c9cab7e 100644
+--- a/fysiikkalabra/content/fi/FY1/fy1-8/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY1/fy1-8/exercises/solutions.md
+@@ -69,14 +69,14 @@
+ **Järkevyys:** Kahden sekunnin mittauksessa ajanoton epävarmuus $0{,}20\,\text{s}$ on kymmenesosa kokonaisajasta. Tulos on kaksinkertainen esimerkiksi $5\,\%$:n rajaan verrattuna, ja siksi lyhyt matka on huono valinta.
+ 
+ ## fy1-8-L2-03
+-**Annettu:** pisteet $(t_1, s_1) = (2{,}0\,\text{s}, 90\,\text{cm})$ ja $(t_2, s_2) = (8{,}0\,\text{s}, 342\,\text{cm})$
++**Annettu:** pisteet $(t_1, s_1) = (2{,}0\,\text{s}, 110\,\text{cm})$ ja $(t_2, s_2) = (8{,}0\,\text{s}, 362\,\text{cm})$
+ **Kysytty:** nopeus $v$ yksikössä $\text{m/s}$
+ **Periaate:** Liike on tasaista, joten matka muuttuu ajan mukana tasaisesti ja nopeus on matkan muutoksen ja ajan muutoksen suhde eli kulmakerroin kahden pisteen välillä.
+ **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
+-**Muunnokset:** Muutetaan matkat metreiksi: $90\,\text{cm} = 0{,}90\,\text{m}$ ja $342\,\text{cm} = 3{,}42\,\text{m}$.
+-**Sijoitus:** $v = \dfrac{3{,}42\,\text{m} - 0{,}90\,\text{m}}{8{,}0\,\text{s} - 2{,}0\,\text{s}} = \dfrac{2{,}52\,\text{m}}{6{,}0\,\text{s}} = 0{,}42\,\text{m/s}$
++**Muunnokset:** Muutetaan matkat metreiksi: $110\,\text{cm} = 1{,}10\,\text{m}$ ja $362\,\text{cm} = 3{,}62\,\text{m}$.
++**Sijoitus:** $v = \dfrac{3{,}62\,\text{m} - 1{,}10\,\text{m}}{8{,}0\,\text{s} - 2{,}0\,\text{s}} = \dfrac{2{,}52\,\text{m}}{6{,}0\,\text{s}} = 0{,}42\,\text{m/s}$
+ **Vastaus:** $0{,}42\,\text{m/s}$, kaksi merkitsevää numeroa, koska aikojen erotus $6{,}0\,\text{s}$ on annettu kahdella numerolla.
+-**Järkevyys:** Pisteiden välillä on kulunut $6{,}0\,\text{s}$ ja matka kasvanut vajaat kolme metriä, joten nopeus on noin $\tfrac{2{,}5\,\text{m}}{6\,\text{s}} \approx 0{,}4\,\text{m/s}$. Suora leikkaa matka-akselin kohdassa $s_0 = 0{,}90\,\text{m} - 0{,}42\,\text{m/s} \cdot 2{,}0\,\text{s} \approx 0{,}06\,\text{m}$ eli kulkee lähes origon kautta.
++**Järkevyys:** Pisteiden välillä on kulunut $6{,}0\,\text{s}$ ja matka kasvanut vajaat kolme metriä, joten nopeus on noin $\tfrac{2{,}5\,\text{m}}{6\,\text{s}} \approx 0{,}4\,\text{m/s}$. Suora leikkaa matka-akselin kohdassa $s_0 = 1{,}10\,\text{m} - 0{,}42\,\text{m/s} \cdot 2{,}0\,\text{s} = 0{,}26\,\text{m}$, joten se ei kulje origon kautta, eikä nopeutta saa laskea suhteesta $s_2 : t_2$.
+ 
+ ## fy1-8-L2-04
+ **Annettu:** hypoteesin ennustama nopeus $v_\text{enn} = 0{,}500\,\text{m/s}$, mitattu nopeus $v_\text{mit} = 0{,}420\,\text{m/s}$
+diff --git a/fysiikkalabra/lessons/FY1/fy1-8/answers.py b/fysiikkalabra/lessons/FY1/fy1-8/answers.py
+index eadc8c6d3..e6c8fc098 100644
+--- a/fysiikkalabra/lessons/FY1/fy1-8/answers.py
++++ b/fysiikkalabra/lessons/FY1/fy1-8/answers.py
+@@ -16,7 +16,7 @@ t = [7.8, 8.2, 7.9, 8.1, 8.0]
+ a["fy1-8-L2-01"] = (max(t) - min(t)) / 2 / (sum(t) / len(t)) * 100   # half-range 0,2 s, mean 8,0 s -> 0,2 / 8,0 = 2,5 %
+ t_run = 3.0 / 1.5                                         # t = s / v = 3,0 m / 1,5 m/s = 2,0 s
+ a["fy1-8-L2-02"] = 0.2 / t_run * 100                      # eps = 0,2 s / 2,0 s = 10 %
+-a["fy1-8-L2-03"] = (342 - 90) / (8.0 - 2.0) / 100         # slope = 252 cm / 6,0 s = 42 cm/s = 0,42 m/s
++a["fy1-8-L2-03"] = (362 - 110) / (8.0 - 2.0) / 100         # slope = 252 cm / 6,0 s = 42 cm/s = 0,42 m/s
+ a["fy1-8-L2-04"] = abs(0.500 - 0.420) / 0.500 * 100       # |0,500 - 0,420| m/s / 0,500 m/s = 0,080 / 0,500 = 0,16 -> 16 %
+ # Level 3: reasoning or an unfamiliar context
+ a["fy1-8-L3-01"] = (0.463 - 0.397) / 2                    # uncertainty of the slope = half the gap of the steepest and shallowest line = 0,033 m/s

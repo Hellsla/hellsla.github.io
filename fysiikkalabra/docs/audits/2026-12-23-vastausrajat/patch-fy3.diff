@@ -1,0 +1,546 @@
+diff --git a/fysiikkalabra/content/en/FY3/fy3-10/exercises/exercises.json b/fysiikkalabra/content/en/FY3/fy3-10/exercises/exercises.json
+index 954977beb..3fc7649c1 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-10/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY3/fy3-10/exercises/exercises.json
+@@ -79,7 +79,7 @@
+       "kind": [
+         "reasoning"
+       ],
+-      "answer": 2.3,
++      "answer": 2.313753,
+       "unit": "l",
+       "tolerance": 0.02
+     },
+diff --git a/fysiikkalabra/content/en/FY3/fy3-15/exercises/exercises.json b/fysiikkalabra/content/en/FY3/fy3-15/exercises/exercises.json
+index ba2f28e1a..196fab2b4 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-15/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY3/fy3-15/exercises/exercises.json
+@@ -114,7 +114,7 @@
+       "level": 2,
+       "core": true,
+       "text": "The fuel power of a peat-burning condensing power plant is $300\\,\\text{MW}$. The efficiency of the boiler is 0.880, of the steam cycle (turbine and condenser) 0.420 and of the generator 0.980. How large is the electric power of the plant? Give your answer in megawatts.",
+-      "answer": 109,
++      "answer": 108.6624,
+       "unit": "MW",
+       "tolerance": 0.02
+     },
+@@ -170,7 +170,7 @@
+           ],
+           [
+             "2022",
+-            "2500",
++            "2550",
+             "800",
+             "1410"
+           ],
+diff --git a/fysiikkalabra/content/en/FY3/fy3-15/exercises/solutions.md b/fysiikkalabra/content/en/FY3/fy3-15/exercises/solutions.md
+index 059caa872..e10d29dbf 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-15/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY3/fy3-15/exercises/solutions.md
+@@ -172,7 +172,7 @@ $$
+ **Principle:** In a combined heat and power plant both electricity and district heating are put to use, so both are counted in the overall efficiency. The ratio is the same for energies as for powers, because the plant runs for the same time.
+ **Formula:** $\eta_\text{s} = \dfrac{E_\text{s}}{E_\text{o}}$ and $\eta_\text{tot} = \dfrac{E_\text{s} + E_\text{k}}{E_\text{o}}$
+ **Conversions:** All energies are in gigawatt-hours, so the units cancel and no conversions are needed. The results are multiplied by one hundred to get percentages.
+-**Substitution:** In 2023 the sum of electricity and district heating is $$\begin{aligned} &735\,\text{GWh} + 1470\,\text{GWh} \\ &= 2205\,\text{GWh} \end{aligned}$$, so $\eta_\text{tot} = \dfrac{2205\,\text{GWh}}{2450\,\text{GWh}} = 0.900 = 90.0\,\%$. The electrical efficiencies are $\eta_\text{s} = \tfrac{840}{2400} = 35.0\,\%$ (2021), $\tfrac{800}{2500} = 32.0\,\%$ (2022) and $\tfrac{735}{2450} = 30.0\,\%$ (2023). The overall efficiencies are $\tfrac{2030}{2400} = 84.6\,\%$ (2021) and $\tfrac{2210}{2500} = 88.4\,\%$ (2022).
++**Substitution:** In 2023 the sum of electricity and district heating is $$\begin{aligned} &735\,\text{GWh} + 1470\,\text{GWh} \\ &= 2205\,\text{GWh} \end{aligned}$$, so $\eta_\text{tot} = \dfrac{2205\,\text{GWh}}{2450\,\text{GWh}} = 0.900 = 90.0\,\%$. The electrical efficiencies are $\eta_\text{s} = \tfrac{840}{2400} = 35.0\,\%$ (2021), $\tfrac{800}{2550} = 31.4\,\%$ (2022) and $\tfrac{735}{2450} = 30.0\,\%$ (2023). The overall efficiencies are $\tfrac{2030}{2400} = 84.6\,\%$ (2021) and $\tfrac{2210}{2550} = 86.7\,\%$ (2022).
+ **Answer:** $90.0\,\%$, three significant figures like the energies in the table.
+ **Reasonableness:** The overall efficiency is at most $100\,\%$ and greater than the electrical efficiency, as it should be. In 2023 the waste heat is $$\begin{aligned} &2450\,\text{GWh} - 2205\,\text{GWh} \\ &= 245\,\text{GWh} \end{aligned}$$, about a tenth.
+ 
+diff --git a/fysiikkalabra/content/en/FY3/fy3-16/exercises/exercises.json b/fysiikkalabra/content/en/FY3/fy3-16/exercises/exercises.json
+index 00429cd27..22657ecb4 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-16/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY3/fy3-16/exercises/exercises.json
+@@ -374,7 +374,7 @@
+       ],
+       "answer": 590,
+       "unit": "kW",
+-      "tolerance": 0.03
++      "tolerance": 0.02
+     }
+   ]
+ }
+diff --git a/fysiikkalabra/content/en/FY3/fy3-3/exercises/exercises.json b/fysiikkalabra/content/en/FY3/fy3-3/exercises/exercises.json
+index 98196a2bd..60973b3ac 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-3/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY3/fy3-3/exercises/exercises.json
+@@ -349,7 +349,7 @@
+       "figure": "fy3-3/extrapolation-points",
+       "answer": 90.9,
+       "unit": "°C",
+-      "tolerance": 0.08
++      "tolerance": 0.05
+     }
+   ],
+   "level3": [
+diff --git a/fysiikkalabra/content/en/FY3/fy3-3/exercises/solutions.md b/fysiikkalabra/content/en/FY3/fy3-3/exercises/solutions.md
+index 2c24fe0ad..dc1fa0f54 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-3/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY3/fy3-3/exercises/solutions.md
+@@ -319,5 +319,5 @@ Check: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, so $c\,T$ is
+ \end{aligned}$$
+ **Conversions:** No conversions are needed: the pressure is in kilopascals and the temperature in degrees Celsius.
+ **Substitution:** $\theta = \dfrac{(100 - 75)\,\text{kPa}}{0.275\,\text{kPa}/{}^\circ\text{C}} = 90.9\,{}^\circ\text{C}$
+-**Answer:** $\theta \approx 91\,{}^\circ\text{C}$, two significant figures, because the pressure can be read from the graph to about one kilopascal. Because of the reading error, a value within $8\,\%$, $84$ to $98\,{}^\circ\text{C}$, is accepted.
++**Answer:** $\theta \approx 91\,{}^\circ\text{C}$, two significant figures, because the pressure can be read from the graph to about one kilopascal. Because of the reading error, a value within $5\,\%$, $87$ to $95\,{}^\circ\text{C}$, is accepted.
+ **Reasonableness:** The pressure $100\,\text{kPa}$ lies between the points $(75\,{}^\circ\text{C};\ 96\,\text{kPa})$ and $(100\,{}^\circ\text{C};\ 102.5\,\text{kPa})$, closer to the latter, so the temperature must be between $75$ and $100\,{}^\circ\text{C}$, nearer the upper end. Check: $$\begin{aligned} &75\,\text{kPa} + 0.275\,\text{kPa}/{}^\circ\text{C} \cdot 90.9\,{}^\circ\text{C} \\ &= 100\,\text{kPa} \end{aligned}$$.
+\ No newline at end of file
+diff --git a/fysiikkalabra/content/en/FY3/fy3-5/exercises/solutions.md b/fysiikkalabra/content/en/FY3/fy3-5/exercises/solutions.md
+index a046c8749..ff9d95599 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-5/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY3/fy3-5/exercises/solutions.md
+@@ -66,7 +66,7 @@
+ **Formula:** $$\begin{aligned} \Delta U &= Q + W \\ W &= 0 \\ Q_\text{in} &= Pt \\ Q &= Q_\text{in} - Q_\text{out} \\ \Delta U &= Pt - Q_\text{out} \end{aligned}$$
+ **Conversions:** $P = 2.0\,\text{kW} = 2000\,\text{W}$, so that $Pt$ comes out in joules. Finally $1\,\text{kJ} = 1000\,\text{J}$.
+ **Substitution:** $Pt = 2000\,\text{W} \cdot 90\,\text{s} = 180\,000\,\text{J} = 180\,\text{kJ}$. So $\Delta U = 180\,\text{kJ} - 20\,\text{kJ} + 0 = 160\,\text{kJ}$
+-**Answer:** $160\,\text{kJ}$, two significant figures: the difference $180\,\text{kJ} - 20\,\text{kJ}$ is known to within ten kilojoules, because the heat $20\,\text{kJ}$ is given only that precisely.
++**Answer:** $160\,\text{kJ}$, two significant figures: the difference $180\,\text{kJ} - 20\,\text{kJ}$ is known to within ten kilojoules, because the energy $2.0\,\text{kW} \cdot 90\,\text{s} = 180\,\text{kJ}$ is known to two significant figures.
+ **Reasonableness:** About $\tfrac{160}{180} \approx 89\,\%$ of the energy from the heating element stays in the water and only a small part escapes through the casing, which fits a well-insulated kettle. Roughly: $2\,\text{kW}$ for two minutes would be $240\,\text{kJ}$, so $90\,\text{s}$ gives about three quarters of that, or $180\,\text{kJ}$.
+ 
+ ## fy3-5-L2-03
+@@ -177,7 +177,7 @@
+ **Formula:** $$\begin{aligned} \Delta U_\text{quick} &= Q + W = W \\ W &= \sum_i h\,\dfrac{F_i + F_{i+1}}{2} \\ \Delta U_\text{slow} &= Q_\text{slow} + W_\text{slow} = 0 \\ Q_\text{slow} &= -W_\text{slow} \end{aligned}$$
+ **Conversions:** None needed: the force is in newtons and the distance in metres, so $1\,\text{N}\cdot\text{m} = 1\,\text{J}$.
+ **Substitution:** Each force has two adjacent intervals around it, except at the ends; that is why half of each end force is taken. The sum is $$\begin{aligned} &25\,\text{N} + 62\,\text{N} + 78\,\text{N} \\ &+ 98\,\text{N} + 125\,\text{N} + 80\,\text{N} \\ &= 468\,\text{N} \end{aligned}$$. So $W = 0.04\,\text{m} \cdot 468\,\text{N} = 18.72\,\text{J}$, and $\Delta U = 0 + 18.72\,\text{J} = 18.72\,\text{J}$. In part c) $Q = -14.0\,\text{J}$.
+-**Answer:** a) $W \approx 18.7\,\text{J}$. b) $\Delta U \approx 18.7\,\text{J}$, three significant figures. c) $Q = -14.0\,\text{J}$. In the quick compression there is no time for heat to be transferred out, so all the work stays as internal energy of the air and the temperature rises. In the slow compression the same energy is transferred as heat through the walls of the cylinder to the surroundings, so the internal energy and the temperature stay the same.
++**Answer:** a) $W \approx 19\,\text{J}$. b) $\Delta U \approx 19\,\text{J}$ (calculated $18.72\,\text{J}$), two significant figures like the distance $0.20\,\text{m}$. c) $Q = -14.0\,\text{J}$. In the quick compression there is no time for heat to be transferred out, so all the work stays as internal energy of the air and the temperature rises. In the slow compression the same energy is transferred as heat through the walls of the cylinder to the surroundings, so the internal energy and the temperature stay the same.
+ **Reasonableness:** The average force is $\dfrac{18.72\,\text{J}}{0.20\,\text{m}} \approx 94\,\text{N}$, which lies between the initial force $50\,\text{N}$ and the final force $160\,\text{N}$. In the quick compression the internal energy increases more than the work needed in the slow one: $18.7\,\text{J} > 14.0\,\text{J}$. This fits the fact that when the piston is pushed quickly the pump gets hot and the air pressure rises higher, so the compression needs a larger force.
+ 
+ ## fy3-5-L3-05
+diff --git a/fysiikkalabra/content/en/FY3/fy3-6/exercises/exercises.json b/fysiikkalabra/content/en/FY3/fy3-6/exercises/exercises.json
+index a6afb3623..ee90c26f6 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-6/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY3/fy3-6/exercises/exercises.json
+@@ -365,7 +365,7 @@
+       ],
+       "answer": 81,
+       "unit": "W",
+-      "tolerance": 0.04,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Temperature of the water during heating",
+         "columns": [
+diff --git a/fysiikkalabra/content/en/FY3/fy3-8/exercises/exercises.json b/fysiikkalabra/content/en/FY3/fy3-8/exercises/exercises.json
+index 5b315f2b4..db6a1f449 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-8/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY3/fy3-8/exercises/exercises.json
+@@ -263,7 +263,7 @@
+         "experiment",
+         "reasoning"
+       ],
+-      "text": "A group is planning an experiment in which the temperature coefficient of the length of steel ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) is measured from a steel tube. At $20\\,{}^\\circ\\text{C}$ the tube is $1.00\\,\\text{m}$ long, and it is heated with steam to $100\\,{}^\\circ\\text{C}$. The group intends to measure the length with a tape measure whose reading accuracy is $0.5\\,\\text{mm}$.\n\na) Calculate how much the tube gets longer.\n\nb) Explain why the tape measure is not suitable for this measurement, and suggest an instrument with which a small change in length can be measured reliably.\n\nc) How long should the steel tube be so that the reading accuracy of the tape measure is at most $5.0\\,\\%$ of the change in length, when the change in temperature is the same? Give the answer in metres.\n\nThe answer field takes the result of part c).",
++      "text": "A group is planning an experiment in which the temperature coefficient of the length of steel ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) is measured from a steel tube. At $20\\,{}^\\circ\\text{C}$ the tube is $1.00\\,\\text{m}$ long, and it is heated with steam to $100\\,{}^\\circ\\text{C}$. The group intends to measure the length with a tape measure whose reading accuracy is $0.5\\,\\text{mm}$.\n\na) Calculate how much the tube gets longer.\n\nb) Explain why the tape measure is not suitable for this measurement, and suggest an instrument with which a small change in length can be measured reliably.\n\nc) How long should the steel tube be so that the reading accuracy of the tape measure is at most $5.0\\,\\%$ of the change in length, when the change in temperature is the same? Give the answer in metres, rounded up to a tenth of a metre.\n\nThe answer field takes the result of part c).",
+       "answer": 10.5,
+       "unit": "m",
+       "tolerance": 0.03
+@@ -394,7 +394,7 @@
+       "id": "fy3-8-L3-03",
+       "level": 3,
+       "text": "A $20.0\\,\\textsf{l}$ steel can for a motorboat is filled to the brim at a filling station with petrol at $10\\,{}^\\circ\\text{C}$ and closed.\n\nOn the jetty the sun heats the can and the petrol to $35\\,{}^\\circ\\text{C}$. For petrol $\\gamma = 0.95 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$ and for steel $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. The inner volume of the can grows in the same way as the volume of a steel object of the same size.\n\nHow many cubic centimetres of petrol would try to overflow if the cap is opened? Justify why a can is not filled to the brim even though the can also expands.",
+-      "answer": 460,
++      "answer": 457,
+       "unit": "cm³",
+       "tolerance": 0.02
+     },
+@@ -442,7 +442,7 @@
+       "text": "The glass bulb of a liquid thermometer contains ethanol, whose volume at $10\\,{}^\\circ\\text{C}$ is $1.00\\,\\text{cm}^3$ and which fills the bulb exactly. The ethanol rises from the bulb into a glass capillary tube with an inner radius of $0.30\\,\\text{mm}$. Use $\\gamma = 1.1 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$ for ethanol and $\\alpha = 9.0 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$ for glass, and assume that the coefficients are constant over the temperature range $10\\,{}^\\circ\\text{C} \\ldots 30\\,{}^\\circ\\text{C}$. The inner volume of the bulb grows in the same way as an equal piece of glass, and the cross-sectional area of the capillary is assumed to be constant.\n\na) Calculate how many millimetres the column of ethanol rises in the capillary when the temperature rises from $10\\,{}^\\circ\\text{C}$ to $30\\,{}^\\circ\\text{C}$.\n\nb) By what percentage would the rise be greater if the expansion of the bulb were ignored?\n\nc) Calculate how much water would rise in the same device, and use it to justify why water is not suitable as the liquid of a liquid thermometer.\n\nThe answer field takes the result of part a) in millimetres.",
+       "answer": 75.9,
+       "unit": "mm",
+-      "tolerance": 0.03
++      "tolerance": 0.02
+     }
+   ]
+ }
+diff --git a/fysiikkalabra/content/en/FY3/fy3-8/exercises/solutions.md b/fysiikkalabra/content/en/FY3/fy3-8/exercises/solutions.md
+index 0a0736111..92c220e33 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-8/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY3/fy3-8/exercises/solutions.md
+@@ -249,7 +249,7 @@ $$
+ **Conversions:** $\Delta T = 100\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 80\,\text{K}$, the same in kelvins. The change in length $10\,\text{mm} = 0.010\,\text{m}$, so that $l_0$ comes out in metres.
+ **Substitution:** a) $\Delta l = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1.00\,\text{m} \cdot 80\,\text{K} = 0.00096\,\text{m} = 0.96\,\text{mm}$. c) The required change is $\Delta l = \dfrac{0.5\,\text{mm}}{0.050} = 10\,\text{mm} = 0.010\,\text{m}$, so
+ $l_0 = \dfrac{0.010\,\text{m}}{12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 80\,\text{K}} = 10.42\,\text{m}$
+-**Answer:** c) $l_0 \approx 10.42\,\text{m}$. The length is a lower limit, so it is rounded up: the tube must be at least $10.5\,\text{m}$ long.
++**Answer:** c) The tube must be at least $10.5\,\text{m}$ long. The calculated lower limit $10.42\,\text{m}$ is rounded up.
+ 
+ Model answer b): the change in part a), $0.96\,\text{mm}$, is only about twice the reading accuracy of the tape measure, $0.5\,\text{mm}$, so the measurement uncertainty could be over half of the result ($52\,\%$) and the coefficient $\alpha$ could not be obtained reliably.
+ 
+@@ -274,7 +274,7 @@ Here $g_\text{limit}$ is the greatest gap allowed in winter.
+ **Substitution:** a)
+ $g_\text{min} = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25.0\,\text{m} \cdot 44\,\text{K} = 0.0132\,\text{m} = 13.2\,\text{mm}$
+ b) The change in winter is $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25.0\,\text{m} \cdot 40\,\text{K} = 0.0120\,\text{m} = 12.0\,\text{mm}$, so $g_\text{max} = 30\,\text{mm} - 12.0\,\text{mm} = 18\,\text{mm}$.
+-**Answer:** a) $g_\text{min} = 13.2\,\text{mm}$ (the lower limit is rounded up: at least $14\,\text{mm}$), and b) $g_\text{max} = 18\,\text{mm}$. The coefficient $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ is a two-figure value, so the results are good to two figures; a lower limit is still always rounded up.
++**Answer:** a) $g_\text{min} = 13.2\,\text{mm}$. In whole millimetres the gap must be at least $14\,\text{mm}$. b) $g_\text{max} = 18\,\text{mm}$. The coefficient $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ is a two-figure value, so the results are good to two figures; a lower limit is still always rounded up.
+ 
+ Model answer c): the gap $15\,\text{mm}$ is in the range $13.2\,\text{mm} \ldots 18\,\text{mm}$, so it is acceptable when installing at $8\,{}^\circ\text{C}$: in summer a gap of $15\,\text{mm} - 13.2\,\text{mm} = 1.8\,\text{mm}$ is left, and in winter it is $$\begin{aligned} &15\,\text{mm} + 12.0\,\text{mm} \\ &= 27\,\text{mm} \\ &< 30\,\text{mm} \end{aligned}$$.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-10/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY3/fy3-10/exercises/exercises.json
+index ca25e093e..751136e4b 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-10/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-10/exercises/exercises.json
+@@ -79,7 +79,7 @@
+       "kind": [
+         "reasoning"
+       ],
+-      "answer": 2.3,
++      "answer": 2.313753,
+       "unit": "l",
+       "tolerance": 0.02
+     },
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/exercises.json
+index d5261b881..0d8c4e4ca 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/exercises.json
+@@ -114,7 +114,7 @@
+       "level": 2,
+       "core": true,
+       "text": "Turvetta polttavan lauhdevoimalaitoksen polttoaineteho on $300\\,\\text{MW}$. Kattilan hyötysuhde on 0,880, höyrykierron (turbiini ja lauhdutin) 0,420 ja generaattorin 0,980. Kuinka suuri on laitoksen sähköteho? Anna vastaus megawatteina.",
+-      "answer": 109,
++      "answer": 108.6624,
+       "unit": "MW",
+       "tolerance": 0.02
+     },
+@@ -170,7 +170,7 @@
+           ],
+           [
+             "2022",
+-            "2500",
++            "2550",
+             "800",
+             "1410"
+           ],
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/solutions.md
+index 481c7fe2a..8fe3d42fc 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/solutions.md
+@@ -155,7 +155,7 @@ $$
+ **Periaate:** Yhteistuotantolaitoksessa sekä sähkö että kaukolämpö ovat hyötyä. Kokonaishyötysuhteessa lasketaan siis molemmat. Suhde on sama energioilla kuin tehoilla, koska laitos toimii saman ajan.
+ **Kaava:** $\eta_\text{s} = \dfrac{E_\text{s}}{E_\text{o}}$ ja $\eta_\text{kok} = \dfrac{E_\text{s} + E_\text{k}}{E_\text{o}}$
+ **Muunnokset:** Kaikki energiat ovat gigawattitunteina, joten yksiköt supistuvat. Muunnoksia ei tarvita. Tulokset kerrotaan sadalla, jolloin saat prosentit.
+-**Sijoitus:** Vuonna 2023 sähkön ja kaukolämmön summa on $$\begin{aligned} &735\,\text{GWh} + 1470\,\text{GWh} \\ &= 2205\,\text{GWh} \end{aligned}$$, joten $\eta_\text{kok} = \dfrac{2205\,\text{GWh}}{2450\,\text{GWh}} = 0{,}900 = 90{,}0\,\%$. Sähköhyötysuhteet ovat $\eta_\text{s} = \tfrac{840}{2400} = 35{,}0\,\%$ (2021), $\tfrac{800}{2500} = 32{,}0\,\%$ (2022) ja $\tfrac{735}{2450} = 30{,}0\,\%$ (2023). Kokonaishyötysuhteet ovat $\tfrac{2030}{2400} = 84{,}6\,\%$ (2021) ja $\tfrac{2210}{2500} = 88{,}4\,\%$ (2022).
++**Sijoitus:** Vuonna 2023 sähkön ja kaukolämmön summa on $$\begin{aligned} &735\,\text{GWh} + 1470\,\text{GWh} \\ &= 2205\,\text{GWh} \end{aligned}$$, joten $\eta_\text{kok} = \dfrac{2205\,\text{GWh}}{2450\,\text{GWh}} = 0{,}900 = 90{,}0\,\%$. Sähköhyötysuhteet ovat $\eta_\text{s} = \tfrac{840}{2400} = 35{,}0\,\%$ (2021), $\tfrac{800}{2550} = 31{,}4\,\%$ (2022) ja $\tfrac{735}{2450} = 30{,}0\,\%$ (2023). Kokonaishyötysuhteet ovat $\tfrac{2030}{2400} = 84{,}6\,\%$ (2021) ja $\tfrac{2210}{2550} = 86{,}7\,\%$ (2022).
+ **Vastaus:** $90{,}0\,\%$, kolme merkitsevää numeroa kuten taulukon energioissa.
+ **Järkevyys:** Kokonaishyötysuhde on enintään $100\,\%$ ja suurempi kuin sähköhyötysuhde, kuten pitääkin. Hukkalämpöä jää vuonna 2023 $$\begin{aligned} &2450\,\text{GWh} - 2205\,\text{GWh} \\ &= 245\,\text{GWh} \end{aligned}$$. Se on noin kymmenesosa. Kylmänä vuonna kaukolämpöä tarvitaan enemmän.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-16/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY3/fy3-16/exercises/exercises.json
+index fe77c7af2..5fbb7b470 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-16/exercises/exercises.json
+@@ -374,7 +374,7 @@
+       ],
+       "answer": 590,
+       "unit": "kW",
+-      "tolerance": 0.03
++      "tolerance": 0.02
+     }
+   ]
+ }
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/exercises.json
+index 91e5aa771..7f066024b 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/exercises.json
+@@ -349,7 +349,7 @@
+       "figure": "fy3-3/extrapolation-points",
+       "answer": 90.9,
+       "unit": "°C",
+-      "tolerance": 0.08
++      "tolerance": 0.05
+     }
+   ],
+   "level3": [
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/solutions.md
+index 9bcc5aab7..552bc1dec 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/solutions.md
+@@ -293,5 +293,5 @@ Tarkistus: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, joten $c\
+ \end{aligned}$$
+ **Muunnokset:** Muunnoksia ei tarvita. Paine on kilopascaleina ja lämpötila celsiusasteina.
+ **Sijoitus:** $\theta = \dfrac{(100 - 75)\,\text{kPa}}{0{,}275\,\text{kPa}/{}^\circ\text{C}} = 90{,}9\,{}^\circ\text{C}$
+-**Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin yhden kilopascalin tarkkuudella. Luentavirheen takia $8\,\%$ sisällä oleva arvo $84$–$98\,{}^\circ\text{C}$ hyväksytään.
++**Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin yhden kilopascalin tarkkuudella. Luentavirheen takia $5\,\%$ sisällä oleva arvo $87$–$95\,{}^\circ\text{C}$ hyväksytään.
+ **Järkevyys:** Paine $100\,\text{kPa}$ on pisteiden $(75\,{}^\circ\text{C};\ 96\,\text{kPa})$ ja $(100\,{}^\circ\text{C};\ 102{,}5\,\text{kPa})$ välissä, lähempänä jälkimmäistä. Lämpötilan pitää siis olla välillä $75$–$100\,{}^\circ\text{C}$, lähempänä sataa. Tarkistus: $$\begin{aligned} &75\,\text{kPa} + 0{,}275\,\text{kPa}/{}^\circ\text{C} \cdot 90{,}9\,{}^\circ\text{C} \\ &= 100\,\text{kPa} \end{aligned}$$.
+\ No newline at end of file
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-5/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-5/exercises/solutions.md
+index fade4e56d..0a70a078b 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-5/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-5/exercises/solutions.md
+@@ -66,7 +66,7 @@
+ **Kaava:** $$\begin{aligned} \Delta U &= Q + W \\ W &= 0 \\ Q_\text{sis} &= Pt \\ Q &= Q_\text{sis} - Q_\text{ulos} \\ \Delta U &= Pt - Q_\text{ulos} \end{aligned}$$
+ **Muunnokset:** $P = 2{,}0\,\text{kW} = 2000\,\text{W}$, jolloin $Pt$ tulee jouleina. Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
+ **Sijoitus:** $Pt = 2000\,\text{W} \cdot 90\,\text{s} = 180\,000\,\text{J} = 180\,\text{kJ}$. Siis $\Delta U = 180\,\text{kJ} - 20\,\text{kJ} + 0 = 160\,\text{kJ}$
+-**Vastaus:** $160\,\text{kJ}$, kaksi merkitsevää numeroa. Erotus $180\,\text{kJ} - 20\,\text{kJ}$ tunnetaan kymmenen kilojoulen tarkkuudella, koska lämpö $20\,\text{kJ}$ on annettu vain niin tarkasti.
++**Vastaus:** $160\,\text{kJ}$, kaksi merkitsevää numeroa. Erotus $180\,\text{kJ} - 20\,\text{kJ}$ tunnetaan kymmenen kilojoulen tarkkuudella, koska energia $2{,}0\,\text{kW} \cdot 90\,\text{s} = 180\,\text{kJ}$ tunnetaan kahdella merkitsevällä numerolla.
+ **Järkevyys:** Veteen jää $\tfrac{160}{180} \approx 89\,\%$ vastuksen energiasta. Vain pieni osa karkaa kuoren läpi, mikä sopii hyvin eristettyyn keittimeen. Karkea arvio: $2\,\text{kW}$ kahden minuutin ajan olisi $240\,\text{kJ}$. Ajassa $90\,\text{s}$ tulee noin kolme neljäsosaa siitä, eli $180\,\text{kJ}$.
+ 
+ ## fy3-5-L2-03
+@@ -177,7 +177,7 @@
+ **Kaava:** $$\begin{aligned} \Delta U_\text{nopea} &= Q + W = W \\ W &= \sum_i h\,\dfrac{F_i + F_{i+1}}{2} \\ \Delta U_\text{hidas} &= Q_\text{hidas} + W_\text{hidas} = 0 \\ Q_\text{hidas} &= -W_\text{hidas} \end{aligned}$$
+ **Muunnokset:** Ei tarvita: voima on newtoneina ja matka metreinä, joten $1\,\text{N}\cdot\text{m} = 1\,\text{J}$.
+ **Sijoitus:** Jokaisen voiman vieressä on kaksi väliä, paitsi päissä. Siksi päiden voimista otetaan puolet. Summa on $$\begin{aligned} &25\,\text{N} + 62\,\text{N} + 78\,\text{N} \\ &+ 98\,\text{N} + 125\,\text{N} + 80\,\text{N} \\ &= 468\,\text{N} \end{aligned}$$. Siis $W = 0{,}04\,\text{m} \cdot 468\,\text{N} = 18{,}72\,\text{J}$, joten $\Delta U = 0 + 18{,}72\,\text{J} = 18{,}72\,\text{J}$. Kohdassa c) $Q = -14{,}0\,\text{J}$.
+-**Vastaus:** a) $W \approx 18{,}7\,\text{J}$. b) $\Delta U \approx 18{,}7\,\text{J}$, kolme merkitsevää numeroa. c) $Q = -14{,}0\,\text{J}$. Nopeassa puristuksessa lämpöä ei ehdi siirtyä pois, joten kaikki työ jää ilman sisäenergiaksi ja lämpötila nousee. Hitaassa puristuksessa sama energia siirtyy lämpönä sylinterin seinien kautta ympäristöön, joten sisäenergia ja lämpötila pysyvät ennallaan.
++**Vastaus:** a) $W \approx 19\,\text{J}$. b) $\Delta U \approx 19\,\text{J}$ (laskettu $18{,}72\,\text{J}$), kaksi merkitsevää numeroa kuten matkassa $0{,}20\,\text{m}$. c) $Q = -14{,}0\,\text{J}$. Nopeassa puristuksessa lämpöä ei ehdi siirtyä pois, joten kaikki työ jää ilman sisäenergiaksi ja lämpötila nousee. Hitaassa puristuksessa sama energia siirtyy lämpönä sylinterin seinien kautta ympäristöön, joten sisäenergia ja lämpötila pysyvät ennallaan.
+ **Järkevyys:** Keskimääräinen voima on $\dfrac{18{,}72\,\text{J}}{0{,}20\,\text{m}} \approx 94\,\text{N}$. Se on alkuvoiman $50\,\text{N}$ ja loppuvoiman $160\,\text{N}$ välissä. Nopeassa puristuksessa sisäenergia kasvaa enemmän kuin hitaassa tarvittu työ: $18{,}7\,\text{J} > 14{,}0\,\text{J}$. Se sopii siihen, että nopeasti painettaessa pumppu kuumenee ja ilman paine nousee korkeammaksi. Silloin puristus vaatii suuremman voiman.
+ 
+ ## fy3-5-L3-05
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-6/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY3/fy3-6/exercises/exercises.json
+index d019dc317..1d423d060 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-6/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-6/exercises/exercises.json
+@@ -365,7 +365,7 @@
+       ],
+       "answer": 81,
+       "unit": "W",
+-      "tolerance": 0.04,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Veden lämpötila lämmityksen aikana",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-8/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY3/fy3-8/exercises/exercises.json
+index 5f565d685..dbf19f246 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-8/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-8/exercises/exercises.json
+@@ -263,7 +263,7 @@
+         "experiment",
+         "reasoning"
+       ],
+-      "text": "Ryhmä suunnittelee koetta. Siinä mitataan teräksen pituuden lämpötilakerroin ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) teräsputkesta. Putki on $20\\,{}^\\circ\\text{C}$:ssa $1{,}00\\,\\text{m}$ pitkä. Sitä lämmitetään höyryllä $100\\,{}^\\circ\\text{C}$:seen. Ryhmä aikoo mitata pituuden mittanauhalla. Mittanauhan lukematarkkuus on $0{,}5\\,\\text{mm}$.\n\na) Laske, kuinka paljon putki pitenee.\n\nb) Selitä, miksi mittanauha ei sovi tähän mittaukseen. Ehdota väline, jolla pienen pituuden muutoksen voi mitata luotettavasti.\n\nc) Kuinka pitkä teräsputken pitäisi olla, jotta mittanauhan lukematarkkuus olisi enintään $5{,}0\\,\\%$ pituuden muutoksesta? Lämpötilan muutos on sama. Anna vastaus metreinä.\n\nVastauskenttään tulee kohdan c) tulos.",
++      "text": "Ryhmä suunnittelee koetta. Siinä mitataan teräksen pituuden lämpötilakerroin ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) teräsputkesta. Putki on $20\\,{}^\\circ\\text{C}$:ssa $1{,}00\\,\\text{m}$ pitkä. Sitä lämmitetään höyryllä $100\\,{}^\\circ\\text{C}$:seen. Ryhmä aikoo mitata pituuden mittanauhalla. Mittanauhan lukematarkkuus on $0{,}5\\,\\text{mm}$.\n\na) Laske, kuinka paljon putki pitenee.\n\nb) Selitä, miksi mittanauha ei sovi tähän mittaukseen. Ehdota väline, jolla pienen pituuden muutoksen voi mitata luotettavasti.\n\nc) Kuinka pitkä teräsputken pitäisi olla, jotta mittanauhan lukematarkkuus olisi enintään $5{,}0\\,\\%$ pituuden muutoksesta? Lämpötilan muutos on sama. Anna vastaus metreinä. Pyöristä se ylöspäin kymmenesosametrin tarkkuuteen.\n\nVastauskenttään tulee kohdan c) tulos.",
+       "answer": 10.5,
+       "unit": "m",
+       "tolerance": 0.03
+@@ -394,7 +394,7 @@
+       "id": "fy3-8-L3-03",
+       "level": 3,
+       "text": "Mökkiveneen teräskanisteri on $20{,}0\\,\\textsf{l}$:n kokoinen. Se täytetään huoltoasemalla piripintaan $10\\,{}^\\circ\\text{C}$:n bensiinillä ja suljetaan.\n\nLaiturilla aurinko lämmittää kanisterin ja bensiinin $35\\,{}^\\circ\\text{C}$:seen. Bensiinin $\\gamma = 0{,}95 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$ ja teräksen $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. Kanisterin sisätilavuus kasvaa samoin kuin yhtä suuren teräskappaleen tilavuus.\n\nKuinka monta kuutiosenttimetriä bensiiniä pyrkisi valumaan yli, jos korkki avataan? Perustele myös, miksi kanisteria ei täytetä piripintaan, vaikka myös kanisteri laajenee.",
+-      "answer": 460,
++      "answer": 457,
+       "unit": "cm³",
+       "tolerance": 0.02
+     },
+@@ -442,7 +442,7 @@
+       "text": "Nestelämpömittarin lasipallossa on etanolia. Etanolin tilavuus on $10\\,{}^\\circ\\text{C}$:ssa $1{,}00\\,\\text{cm}^3$, ja se täyttää pallon täsmälleen. Etanoli nousee pallosta ohueen lasiputkeen eli kapillaariputkeen. Putken sisäsäde on $0{,}30\\,\\text{mm}$. Käytä etanolille $\\gamma = 1{,}1 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$ ja lasille $\\alpha = 9{,}0 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. Oleta kertoimet vakioiksi lämpötilavälillä $10\\,{}^\\circ\\text{C} \\ldots 30\\,{}^\\circ\\text{C}$. Pallon sisätilavuus kasvaa kuin yhtä suuri lasikappale. Kapillaarin poikkipinta-ala oletetaan vakioksi.\n\na) Laske, kuinka monta millimetriä etanolipylväs nousee kapillaarissa, kun lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $30\\,{}^\\circ\\text{C}$:seen.\n\nb) Kuinka monta prosenttia suurempi nousu saataisiin, jos pallon laajeneminen jätettäisiin huomiotta?\n\nc) Laske, kuinka paljon vesi nousisi samassa laitteessa. Perustele laskulla, miksi vesi ei sovi nestelämpömittarin nesteeksi.\n\nVastauskenttään tulee kohdan a) tulos millimetreinä.",
+       "answer": 75.9,
+       "unit": "mm",
+-      "tolerance": 0.03
++      "tolerance": 0.02
+     }
+   ]
+ }
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-8/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-8/exercises/solutions.md
+index ae7c65769..60227fcdc 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-8/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-8/exercises/solutions.md
+@@ -246,7 +246,7 @@ $$
+ **Muunnokset:** $\Delta T = 100\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 80\,\text{K}$, sama kelvineinä. Pituuden muutos $10\,\text{mm} = 0{,}010\,\text{m}$, jotta $l_0$ tulee metreinä.
+ **Sijoitus:** a) $\Delta l = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1{,}00\,\text{m} \cdot 80\,\text{K} = 0{,}00096\,\text{m} = 0{,}96\,\text{mm}$. c) Vaadittu muutos on $\Delta l = \dfrac{0{,}5\,\text{mm}}{0{,}050} = 10\,\text{mm} = 0{,}010\,\text{m}$, joten
+ $l_0 = \dfrac{0{,}010\,\text{m}}{12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 80\,\text{K}} = 10{,}42\,\text{m}$
+-**Vastaus:** c) $l_0 \approx 10{,}42\,\text{m}$. Pituus on alaraja. Siksi se pyöristetään ylöspäin: putken pitää olla vähintään $10{,}5\,\text{m}$ pitkä.
++**Vastaus:** c) Putken pitää olla vähintään $10{,}5\,\text{m}$ pitkä. Laskettu alaraja on $10{,}42\,\text{m}$. Se pyöristetään ylöspäin.
+ 
+ Mallivastaus b): kohdan a) muutos $0{,}96\,\text{mm}$ on vain noin kaksi kertaa mittanauhan lukematarkkuus $0{,}5\,\text{mm}$. Mittausepävarmuus voisi olla yli puolet tuloksesta ($52\,\%$), eikä kerrointa $\alpha$ saataisi luotettavasti.
+ 
+@@ -272,7 +272,7 @@ Tässä $g_\text{raja}$ on talven suurin sallittu rako.
+ **Sijoitus:** a)
+ $g_\text{min} = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25{,}0\,\text{m} \cdot 44\,\text{K} = 0{,}0132\,\text{m} = 13{,}2\,\text{mm}$
+ b) Talven muutos on $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25{,}0\,\text{m} \cdot 40\,\text{K} = 0{,}0120\,\text{m} = 12{,}0\,\text{mm}$, joten $g_\text{max} = 30\,\text{mm} - 12{,}0\,\text{mm} = 18\,\text{mm}$.
+-**Vastaus:** a) $g_\text{min} = 13{,}2\,\text{mm}$ (alaraja pyöristetään ylöspäin: vähintään $14\,\text{mm}$), ja b) $g_\text{max} = 18\,\text{mm}$. Kerroin $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ on kahden numeron arvo, joten tulokset kelpaavat kahden numeron tarkkuudella; alaraja pyöristetään kuitenkin aina ylöspäin.
++**Vastaus:** a) $g_\text{min} = 13{,}2\,\text{mm}$. Kokonaisina millimetreinä raon on oltava vähintään $14\,\text{mm}$. b) $g_\text{max} = 18\,\text{mm}$. Kerroin $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ on kahden numeron arvo, joten tulokset kelpaavat kahden numeron tarkkuudella; alaraja pyöristetään kuitenkin aina ylöspäin.
+ 
+ Mallivastaus c): rako $15\,\text{mm}$ on välillä $13{,}2\,\text{mm} \ldots 18\,\text{mm}$, joten se kelpaa asennettaessa lämpötilassa $8\,{}^\circ\text{C}$. Kesällä rakoa jää $15\,\text{mm} - 13{,}2\,\text{mm} = 1{,}8\,\text{mm}$. Talvella rako on $$\begin{aligned} &15\,\text{mm} + 12{,}0\,\text{mm} \\ &= 27\,\text{mm} \\ &< 30\,\text{mm} \end{aligned}$$.
+ 
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-10/exercises/exercises.json b/fysiikkalabra/content/fi/FY3/fy3-10/exercises/exercises.json
+index b77a18397..4a9ec3afd 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-10/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY3/fy3-10/exercises/exercises.json
+@@ -79,7 +79,7 @@
+       "kind": [
+         "reasoning"
+       ],
+-      "answer": 2.3,
++      "answer": 2.313753,
+       "unit": "l",
+       "tolerance": 0.02
+     },
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-15/exercises/exercises.json b/fysiikkalabra/content/fi/FY3/fy3-15/exercises/exercises.json
+index 742e2258b..cc74809ca 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-15/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY3/fy3-15/exercises/exercises.json
+@@ -114,7 +114,7 @@
+       "level": 2,
+       "core": true,
+       "text": "Turvetta polttavan lauhdevoimalaitoksen polttoaineteho on $300\\,\\text{MW}$. Kattilan hyötysuhde on 0,880, höyrykierron (turbiini ja lauhdutin) 0,420 ja generaattorin 0,980. Kuinka suuri on laitoksen sähköteho? Anna vastaus megawatteina.",
+-      "answer": 109,
++      "answer": 108.6624,
+       "unit": "MW",
+       "tolerance": 0.02
+     },
+@@ -170,7 +170,7 @@
+           ],
+           [
+             "2022",
+-            "2500",
++            "2550",
+             "800",
+             "1410"
+           ],
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-15/exercises/solutions.md b/fysiikkalabra/content/fi/FY3/fy3-15/exercises/solutions.md
+index 718f62c6a..da6986c9e 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-15/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY3/fy3-15/exercises/solutions.md
+@@ -155,7 +155,7 @@ $$
+ **Periaate:** Yhteistuotantolaitoksessa hyödyksi saadaan sekä sähkö että kaukolämpö, joten kokonaishyötysuhteessa lasketaan molemmat. Sama suhde energioina kuin tehoina, koska laitos toimii saman ajan.
+ **Kaava:** $\eta_\text{s} = \dfrac{E_\text{s}}{E_\text{o}}$ ja $\eta_\text{kok} = \dfrac{E_\text{s} + E_\text{k}}{E_\text{o}}$
+ **Muunnokset:** Kaikki energiat ovat gigawattitunteina, joten yksiköt supistuvat eikä muunnoksia tarvita. Tulokset kerrotaan sadalla prosenteiksi.
+-**Sijoitus:** Vuonna 2023 sähkön ja kaukolämmön summa on $$\begin{aligned} &735\,\text{GWh} + 1470\,\text{GWh} \\ &= 2205\,\text{GWh} \end{aligned}$$, joten $\eta_\text{kok} = \dfrac{2205\,\text{GWh}}{2450\,\text{GWh}} = 0{,}900 = 90{,}0\,\%$. Sähköhyötysuhteet ovat $\eta_\text{s} = \tfrac{840}{2400} = 35{,}0\,\%$ (2021), $\tfrac{800}{2500} = 32{,}0\,\%$ (2022) ja $\tfrac{735}{2450} = 30{,}0\,\%$ (2023). Kokonaishyötysuhteet ovat $\tfrac{2030}{2400} = 84{,}6\,\%$ (2021) ja $\tfrac{2210}{2500} = 88{,}4\,\%$ (2022).
++**Sijoitus:** Vuonna 2023 sähkön ja kaukolämmön summa on $$\begin{aligned} &735\,\text{GWh} + 1470\,\text{GWh} \\ &= 2205\,\text{GWh} \end{aligned}$$, joten $\eta_\text{kok} = \dfrac{2205\,\text{GWh}}{2450\,\text{GWh}} = 0{,}900 = 90{,}0\,\%$. Sähköhyötysuhteet ovat $\eta_\text{s} = \tfrac{840}{2400} = 35{,}0\,\%$ (2021), $\tfrac{800}{2550} = 31{,}4\,\%$ (2022) ja $\tfrac{735}{2450} = 30{,}0\,\%$ (2023). Kokonaishyötysuhteet ovat $\tfrac{2030}{2400} = 84{,}6\,\%$ (2021) ja $\tfrac{2210}{2550} = 86{,}7\,\%$ (2022).
+ **Vastaus:** $90{,}0\,\%$, kolme merkitsevää numeroa kuten taulukon energioissa.
+ **Järkevyys:** Kokonaishyötysuhde on enintään $100\,\%$ ja suurempi kuin sähköhyötysuhde, kuten pitääkin. Hukkalämpöä jää vuonna 2023 $$\begin{aligned} &2450\,\text{GWh} - 2205\,\text{GWh} \\ &= 245\,\text{GWh} \end{aligned}$$, noin kymmenesosa.
+ 
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-16/exercises/exercises.json b/fysiikkalabra/content/fi/FY3/fy3-16/exercises/exercises.json
+index 062cfd445..9a390e580 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY3/fy3-16/exercises/exercises.json
+@@ -374,7 +374,7 @@
+       ],
+       "answer": 590,
+       "unit": "kW",
+-      "tolerance": 0.03
++      "tolerance": 0.02
+     }
+   ]
+ }
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-3/exercises/exercises.json b/fysiikkalabra/content/fi/FY3/fy3-3/exercises/exercises.json
+index 6974490d1..70a659d63 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-3/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY3/fy3-3/exercises/exercises.json
+@@ -349,7 +349,7 @@
+       "figure": "fy3-3/extrapolation-points",
+       "answer": 90.9,
+       "unit": "°C",
+-      "tolerance": 0.08
++      "tolerance": 0.05
+     }
+   ],
+   "level3": [
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-3/exercises/solutions.md b/fysiikkalabra/content/fi/FY3/fy3-3/exercises/solutions.md
+index 040357434..081f1b68b 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-3/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY3/fy3-3/exercises/solutions.md
+@@ -291,5 +291,5 @@ Tarkistus: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, joten $c\
+ \end{aligned}$$
+ **Muunnokset:** Muunnoksia ei tarvita. Paine on kilopascaleina ja lämpötila celsiusasteina.
+ **Sijoitus:** $\theta = \dfrac{(100 - 75)\,\text{kPa}}{0{,}275\,\text{kPa}/{}^\circ\text{C}} = 90{,}9\,{}^\circ\text{C}$
+-**Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin yhden kilopascalin tarkkuudella. Luentavirheen takia $8\,\%$ sisällä oleva arvo $84$–$98\,{}^\circ\text{C}$ hyväksytään.
++**Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin yhden kilopascalin tarkkuudella. Luentavirheen takia $5\,\%$ sisällä oleva arvo $87$–$95\,{}^\circ\text{C}$ hyväksytään.
+ **Järkevyys:** Paine $100\,\text{kPa}$ on pisteiden $(75\,{}^\circ\text{C};\ 96\,\text{kPa})$ ja $(100\,{}^\circ\text{C};\ 102{,}5\,\text{kPa})$ välissä, lähempänä jälkimmäistä. Lämpötilan pitää siis olla välillä $75$–$100\,{}^\circ\text{C}$, lähempänä sataa. Tarkistus: $$\begin{aligned} &75\,\text{kPa} + 0{,}275\,\text{kPa}/{}^\circ\text{C} \cdot 90{,}9\,{}^\circ\text{C} \\ &= 100\,\text{kPa} \end{aligned}$$.
+\ No newline at end of file
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-5/exercises/solutions.md b/fysiikkalabra/content/fi/FY3/fy3-5/exercises/solutions.md
+index 6853686d5..812503fc0 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-5/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY3/fy3-5/exercises/solutions.md
+@@ -66,7 +66,7 @@
+ **Kaava:** $$\begin{aligned} \Delta U &= Q + W \\ W &= 0 \\ Q_\text{sis} &= Pt \\ Q &= Q_\text{sis} - Q_\text{ulos} \\ \Delta U &= Pt - Q_\text{ulos} \end{aligned}$$
+ **Muunnokset:** $P = 2{,}0\,\text{kW} = 2000\,\text{W}$, jolloin $Pt$ tulee jouleina. Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
+ **Sijoitus:** $Pt = 2000\,\text{W} \cdot 90\,\text{s} = 180\,000\,\text{J} = 180\,\text{kJ}$. Siis $\Delta U = 180\,\text{kJ} - 20\,\text{kJ} + 0 = 160\,\text{kJ}$
+-**Vastaus:** $160\,\text{kJ}$, kaksi merkitsevää numeroa: erotus $180\,\text{kJ} - 20\,\text{kJ}$ tunnetaan kymmenen kilojoulen tarkkuudella, koska lämpö $20\,\text{kJ}$ on annettu vain niin tarkasti.
++**Vastaus:** $160\,\text{kJ}$, kaksi merkitsevää numeroa: erotus $180\,\text{kJ} - 20\,\text{kJ}$ tunnetaan kymmenen kilojoulen tarkkuudella, koska energia $2{,}0\,\text{kW} \cdot 90\,\text{s} = 180\,\text{kJ}$ tunnetaan kahdella merkitsevällä numerolla.
+ **Järkevyys:** Veteen jää $\tfrac{160}{180} \approx 89\,\%$ vastuksen energiasta ja vain pieni osa karkaa kuoren läpi, mikä sopii hyvin eristettyyn keittimeen. Karkeasti: $2\,\text{kW}$ kahden minuutin ajan olisi $240\,\text{kJ}$, joten $90\,\text{s}$:ssa tulee noin kolme neljäsosaa siitä eli $180\,\text{kJ}$.
+ 
+ ## fy3-5-L2-03
+@@ -177,7 +177,7 @@
+ **Kaava:** $$\begin{aligned} \Delta U_\text{nopea} &= Q + W = W \\ W &= \sum_i h\,\dfrac{F_i + F_{i+1}}{2} \\ \Delta U_\text{hidas} &= Q_\text{hidas} + W_\text{hidas} = 0 \\ Q_\text{hidas} &= -W_\text{hidas} \end{aligned}$$
+ **Muunnokset:** Ei tarvita: voima on newtoneina ja matka metreinä, joten $1\,\text{N}\cdot\text{m} = 1\,\text{J}$.
+ **Sijoitus:** Jokaisen voiman ympärillä on kaksi vierekkäistä väliä, paitsi päissä; siksi päiden voimista lasketaan puolet. Summa on $$\begin{aligned} &25\,\text{N} + 62\,\text{N} + 78\,\text{N} \\ &+ 98\,\text{N} + 125\,\text{N} + 80\,\text{N} \\ &= 468\,\text{N} \end{aligned}$$. Siis $W = 0{,}04\,\text{m} \cdot 468\,\text{N} = 18{,}72\,\text{J}$, joten $\Delta U = 0 + 18{,}72\,\text{J} = 18{,}72\,\text{J}$. Kohdassa c) $Q = -14{,}0\,\text{J}$.
+-**Vastaus:** a) $W \approx 18{,}7\,\text{J}$. b) $\Delta U \approx 18{,}7\,\text{J}$, kolme merkitsevää numeroa. c) $Q = -14{,}0\,\text{J}$. Nopeassa puristuksessa lämpöä ei ehdi siirtyä pois, joten kaikki työ jää ilman sisäenergiaksi ja lämpötila nousee. Hitaassa puristuksessa sama energia siirtyy lämpönä sylinterin seinien kautta ympäristöön, joten sisäenergia ja lämpötila pysyvät ennallaan.
++**Vastaus:** a) $W \approx 19\,\text{J}$. b) $\Delta U \approx 19\,\text{J}$ (laskettu $18{,}72\,\text{J}$), kaksi merkitsevää numeroa kuten matkassa $0{,}20\,\text{m}$. c) $Q = -14{,}0\,\text{J}$. Nopeassa puristuksessa lämpöä ei ehdi siirtyä pois, joten kaikki työ jää ilman sisäenergiaksi ja lämpötila nousee. Hitaassa puristuksessa sama energia siirtyy lämpönä sylinterin seinien kautta ympäristöön, joten sisäenergia ja lämpötila pysyvät ennallaan.
+ **Järkevyys:** Keskimääräinen voima on $\dfrac{18{,}72\,\text{J}}{0{,}20\,\text{m}} \approx 94\,\text{N}$, mikä on alkuvoiman $50\,\text{N}$ ja loppuvoiman $160\,\text{N}$ välissä. Nopeassa puristuksessa sisäenergia kasvaa enemmän kuin hitaassa tarvittu työ: $18{,}7\,\text{J} > 14{,}0\,\text{J}$. Tämä sopii siihen, että nopeasti painettaessa pumppu kuumenee ja ilman paine nousee korkeammaksi, joten puristus vaatii suuremman voiman.
+ 
+ ## fy3-5-L3-05
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-6/exercises/exercises.json b/fysiikkalabra/content/fi/FY3/fy3-6/exercises/exercises.json
+index 924a74da1..6af4c0cef 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-6/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY3/fy3-6/exercises/exercises.json
+@@ -365,7 +365,7 @@
+       ],
+       "answer": 81,
+       "unit": "W",
+-      "tolerance": 0.04,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Veden lämpötila lämmityksen aikana",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-8/exercises/exercises.json b/fysiikkalabra/content/fi/FY3/fy3-8/exercises/exercises.json
+index c48b1c733..b50402796 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-8/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY3/fy3-8/exercises/exercises.json
+@@ -263,7 +263,7 @@
+         "experiment",
+         "reasoning"
+       ],
+-      "text": "Ryhmä suunnittelee koetta, jossa teräksen pituuden lämpötilakerroin ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) mitataan teräsputkesta. Putki on $20\\,{}^\\circ\\text{C}$:ssa $1{,}00\\,\\text{m}$ pitkä, ja sitä lämmitetään höyryllä $100\\,{}^\\circ\\text{C}$:seen. Ryhmä aikoo mitata pituuden mittanauhalla, jonka lukematarkkuus on $0{,}5\\,\\text{mm}$.\n\na) Laske, kuinka paljon putki pitenee.\n\nb) Selitä, miksi mittanauha ei sovi tähän mittaukseen, ja ehdota välinettä, jolla pieni pituuden muutos voidaan mitata luotettavasti.\n\nc) Kuinka pitkä teräsputken pitäisi olla, jotta mittanauhan lukematarkkuus olisi enintään $5{,}0\\,\\%$ pituuden muutoksesta, kun lämpötilan muutos on sama? Anna vastaus metreinä.\n\nVastauskenttään tulee kohdan c) tulos.",
++      "text": "Ryhmä suunnittelee koetta, jossa teräksen pituuden lämpötilakerroin ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) mitataan teräsputkesta. Putki on $20\\,{}^\\circ\\text{C}$:ssa $1{,}00\\,\\text{m}$ pitkä, ja sitä lämmitetään höyryllä $100\\,{}^\\circ\\text{C}$:seen. Ryhmä aikoo mitata pituuden mittanauhalla, jonka lukematarkkuus on $0{,}5\\,\\text{mm}$.\n\na) Laske, kuinka paljon putki pitenee.\n\nb) Selitä, miksi mittanauha ei sovi tähän mittaukseen, ja ehdota välinettä, jolla pieni pituuden muutos voidaan mitata luotettavasti.\n\nc) Kuinka pitkä teräsputken pitäisi olla, jotta mittanauhan lukematarkkuus olisi enintään $5{,}0\\,\\%$ pituuden muutoksesta, kun lämpötilan muutos on sama? Anna vastaus metreinä kymmenesosametrin tarkkuudella ylöspäin pyöristettynä.\n\nVastauskenttään tulee kohdan c) tulos.",
+       "answer": 10.5,
+       "unit": "m",
+       "tolerance": 0.03
+@@ -394,7 +394,7 @@
+       "id": "fy3-8-L3-03",
+       "level": 3,
+       "text": "Mökkiveneen $20{,}0\\,\\textsf{l}$:n teräskanisteri täytetään huoltoasemalla piripintaan $10\\,{}^\\circ\\text{C}$:n bensiinillä ja suljetaan.\n\nLaiturilla aurinko lämmittää kanisterin ja bensiinin $35\\,{}^\\circ\\text{C}$:seen. Bensiinin $\\gamma = 0{,}95 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$ ja teräksen $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. Kanisterin sisätilavuus kasvaa samoin kuin yhtä suuren teräskappaleen tilavuus.\n\nKuinka monta kuutiosenttimetriä bensiiniä pyrkisi valumaan yli, jos korkki avataan? Perustele, miksi kanisteria ei täytetä piripintaan, vaikka myös kanisteri laajenee.",
+-      "answer": 460,
++      "answer": 457,
+       "unit": "cm³",
+       "tolerance": 0.02
+     },
+@@ -442,7 +442,7 @@
+       "text": "Nestelämpömittarin lasipallossa on etanolia, jonka tilavuus on $10\\,{}^\\circ\\text{C}$:ssa $1{,}00\\,\\text{cm}^3$ ja joka täyttää pallon täsmälleen. Etanoli nousee pallosta lasiseen kapillaariputkeen, jonka sisäsäde on $0{,}30\\,\\text{mm}$. Käytä etanolille $\\gamma = 1{,}1 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$ ja lasille $\\alpha = 9{,}0 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$ ja oleta kertoimet vakioiksi lämpötilavälillä $10\\,{}^\\circ\\text{C} \\ldots 30\\,{}^\\circ\\text{C}$. Pallon sisätilavuus kasvaa kuin yhtä suuri lasikappale, ja kapillaarin poikkipinta-ala oletetaan vakioksi.\n\na) Laske, kuinka monta millimetriä etanolipylväs nousee kapillaarissa, kun lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $30\\,{}^\\circ\\text{C}$:seen.\n\nb) Kuinka monta prosenttia suurempi nousu saataisiin, jos pallon laajeneminen jätettäisiin huomiotta?\n\nc) Laske, kuinka paljon vesi nousisi samassa laitteessa, ja perustele sen avulla, miksi vesi ei sovi nestelämpömittarin nesteeksi.\n\nVastauskenttään tulee kohdan a) tulos millimetreinä.",
+       "answer": 75.9,
+       "unit": "mm",
+-      "tolerance": 0.03
++      "tolerance": 0.02
+     }
+   ]
+ }
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-8/exercises/solutions.md b/fysiikkalabra/content/fi/FY3/fy3-8/exercises/solutions.md
+index c0bdb6db2..724b17b4a 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-8/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY3/fy3-8/exercises/solutions.md
+@@ -250,7 +250,7 @@ $$
+ **Muunnokset:** $\Delta T = 100\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 80\,\text{K}$, sama kelvineinä. Pituuden muutos $10\,\text{mm} = 0{,}010\,\text{m}$, jotta $l_0$ tulee metreinä.
+ **Sijoitus:** a) $\Delta l = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1{,}00\,\text{m} \cdot 80\,\text{K} = 0{,}00096\,\text{m} = 0{,}96\,\text{mm}$. c) Vaadittu muutos on $\Delta l = \dfrac{0{,}5\,\text{mm}}{0{,}050} = 10\,\text{mm} = 0{,}010\,\text{m}$, joten
+ $l_0 = \dfrac{0{,}010\,\text{m}}{12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 80\,\text{K}} = 10{,}42\,\text{m}$
+-**Vastaus:** c) $l_0 \approx 10{,}42\,\text{m}$. Pituus on alaraja, joten se pyöristetään ylöspäin: putken pitää olla vähintään $10{,}5\,\text{m}$ pitkä.
++**Vastaus:** c) Putken pitää olla vähintään $10{,}5\,\text{m}$ pitkä. Laskettu alaraja $10{,}42\,\text{m}$ pyöristetään ylöspäin.
+ 
+ Mallivastaus b): kohdan a) muutos $0{,}96\,\text{mm}$ on vain noin kaksi kertaa mittanauhan lukematarkkuus $0{,}5\,\text{mm}$, joten mittausepävarmuus voisi olla yli puolet tuloksesta ($52\,\%$) eikä kerrointa $\alpha$ saataisi luotettavasti.
+ 
+@@ -274,7 +274,7 @@ Tässä $g_\text{raja}$ on talven suurin sallittu rako.
+ **Sijoitus:** a)
+ $g_\text{min} = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25{,}0\,\text{m} \cdot 44\,\text{K} = 0{,}0132\,\text{m} = 13{,}2\,\text{mm}$
+ b) Talven muutos on $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25{,}0\,\text{m} \cdot 40\,\text{K} = 0{,}0120\,\text{m} = 12{,}0\,\text{mm}$, joten $g_\text{max} = 30\,\text{mm} - 12{,}0\,\text{mm} = 18\,\text{mm}$.
+-**Vastaus:** a) $g_\text{min} = 13{,}2\,\text{mm}$ (alaraja pyöristetään ylöspäin: vähintään $14\,\text{mm}$), ja b) $g_\text{max} = 18\,\text{mm}$. Kerroin $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ on kahden numeron arvo, joten tulokset kelpaavat kahden numeron tarkkuudella; alaraja pyöristetään kuitenkin aina ylöspäin.
++**Vastaus:** a) $g_\text{min} = 13{,}2\,\text{mm}$. Kokonaisina millimetreinä raon on oltava vähintään $14\,\text{mm}$. b) $g_\text{max} = 18\,\text{mm}$. Kerroin $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ on kahden numeron arvo, joten tulokset kelpaavat kahden numeron tarkkuudella; alaraja pyöristetään kuitenkin aina ylöspäin.
+ 
+ Mallivastaus c): rako $15\,\text{mm}$ on välillä $13{,}2\,\text{mm} \ldots 18\,\text{mm}$, joten se kelpaa asennettaessa lämpötilassa $8\,{}^\circ\text{C}$: kesällä rakoa jää $15\,\text{mm} - 13{,}2\,\text{mm} = 1{,}8\,\text{mm}$ ja talvella se on $$\begin{aligned} &15\,\text{mm} + 12{,}0\,\text{mm} \\ &= 27\,\text{mm} \\ &< 30\,\text{mm} \end{aligned}$$.
+ 
+diff --git a/fysiikkalabra/lessons/FY3/fy3-16/answers.py b/fysiikkalabra/lessons/FY3/fy3-16/answers.py
+index 6b339f1bb..ab9c3f7f3 100644
+--- a/fysiikkalabra/lessons/FY3/fy3-16/answers.py
++++ b/fysiikkalabra/lessons/FY3/fy3-16/answers.py
+@@ -47,7 +47,7 @@ cost_B = E_season / (0.70 * 15 / 3.6) * 0.18              # wood: 5443 / (0,70 
+ a["fy3-16-L3-04"] = cost_A - cost_B                       # saving 480,6 € -> 480 € (tolerance 0,03)
+ m_ice = 1000 * 60 * 30 * 0.030                            # 0,030 m layer of WATER (rho 1000): 54 m³ -> 54 000 kg
+ Q_rink = m_ice * (c_vesi * 12 + s + c_jaa * 5.0)          # 2,715 + 18,04 + 0,567 GJ = 21,32 GJ
+-a["fy3-16-L3-05"] = Q_rink / (10 * 3600) / 1e3            # P = 21,32 GJ / 36 000 s = 592 kW -> 590 kW (tolerance 0,03)
++a["fy3-16-L3-05"] = Q_rink / (10 * 3600) / 1e3            # P = 21,32 GJ / 36 000 s = 592 kW -> 590 kW (tolerance 0,02)
+ a["fy3-16-L1-09"] = 2260 * 0.30                        # MAFY: r = 2260 kJ/kg; Q = rm = 2260 kJ/kg · 0,30 kg = 678 kJ
+ a["fy3-16-L2-09"] = 400.0 * 180.0 / (2.0 * (60.0 - 20.0))   # fy3-6/heating-line: 20 °C -> 60 °C in 180 s; c = Pt/(mΔT) = 72 000 J / (2,0 kg · 40 K) = 900 J/(kg·K)
+ a["fy3-16-L2-10"] = 220e3 / 25.0 / 3600                 # fy3-7/melting-curve: all 0,60 kg ice melted at Q = 220 kJ; t = Q/P = 220 000 J / 25 W = 8800 s = 2,444 h
+diff --git a/fysiikkalabra/lessons/FY3/fy3-3/answers.py b/fysiikkalabra/lessons/FY3/fy3-3/answers.py
+index fe7d2cb90..85377fe0d 100644
+--- a/fysiikkalabra/lessons/FY3/fy3-3/answers.py
++++ b/fysiikkalabra/lessons/FY3/fy3-3/answers.py
+@@ -29,5 +29,5 @@ a["fy3-3-L3-04"] = round(sum(mouth) / 5 - sum(fore) / 5, 1)   # 37,0 - 36,4 = 0,
+ p1, p3 = 600 + 101, 900 + 101                  # L3-05: total pressures 701 kPa and 1001 kPa; T1 = 293,15 K
+ a["fy3-3-L3-05"] = round((20.0 + C0) * p3 / p1 - C0)   # T3 = 418,6 K -> 145,5 °C -> 145 °C (at 60,0 °C: 796,7 kPa total, 695,7 kPa gauge, KE +13,6 %)
+ a["fy3-3-L1-10"] = -196 + C0                       # MAFY (Aineiden olomuodon muutokset: Kaasut) N2 boiling point -196 °C -> 77,15 K -> 77 K
+-a["fy3-3-L2-08"] = (100 - 75) / ((102.5 - 75) / (100 - 0))   # figure fy3-3/extrapolation-points (values read from the graph; p0 = 75 kPa on a grid line, last point ~102,5 kPa): slope 0,275 kPa/°C, p = 100 kPa at theta = 25 / 0,275 = 90,9 °C -> 91 °C; tolerance 0,08 covers reading error of about 1 kPa
++a["fy3-3-L2-08"] = (100 - 75) / ((102.5 - 75) / (100 - 0))   # figure fy3-3/extrapolation-points (values read from the graph; p0 = 75 kPa on a grid line, last point ~102,5 kPa): slope 0,275 kPa/°C, p = 100 kPa at theta = 25 / 0,275 = 90,9 °C -> 91 °C; tolerance 0,05 covers readings 102–103 kPa (92,6–89,3 °C) and leaves out p ~ theta (97,6 °C)
+ print(json.dumps(a))

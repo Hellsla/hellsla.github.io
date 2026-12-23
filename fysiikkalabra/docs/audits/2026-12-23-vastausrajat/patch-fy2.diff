@@ -1,0 +1,820 @@
+diff --git a/fysiikkalabra/content/en/FY2/fy2-2/exercises/exercises.json b/fysiikkalabra/content/en/FY2/fy2-2/exercises/exercises.json
+index 80814d541..0ddb1c158 100644
+--- a/fysiikkalabra/content/en/FY2/fy2-2/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY2/fy2-2/exercises/exercises.json
+@@ -310,7 +310,8 @@
+       "text": "In Finland, on average about $790\\,\\text{TJ}$ of electrical energy is consumed per day (calculated from Statistics Finland data for 2023). An Olkiluoto 3 nuclear power plant unit produces electrical energy of $140\\,\\text{TJ}$ per day. What is the smallest number of such units whose output would cover the whole consumption? Give the answer as a whole number.",
+       "answer": 6,
+       "unit": "units",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy2-2-L3-02",
+diff --git a/fysiikkalabra/content/en/FY2/fy2-3/exercises/exercises.json b/fysiikkalabra/content/en/FY2/fy2-3/exercises/exercises.json
+index 9438a39d8..aa661f502 100644
+--- a/fysiikkalabra/content/en/FY2/fy2-3/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY2/fy2-3/exercises/exercises.json
+@@ -180,7 +180,7 @@
+       ],
+       "answer": 1.96,
+       "unit": "kWh",
+-      "tolerance": 0.02,
++      "tolerance": 0.03,
+       "data": {
+         "caption": "Power and daily operating time of appliances",
+         "columns": [
+diff --git a/fysiikkalabra/content/en/FY2/fy2-5/exercises/exercises.json b/fysiikkalabra/content/en/FY2/fy2-5/exercises/exercises.json
+index d406e5618..3217a9079 100644
+--- a/fysiikkalabra/content/en/FY2/fy2-5/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY2/fy2-5/exercises/exercises.json
+@@ -435,7 +435,7 @@
+       ],
+       "answer": 940,
+       "unit": "kg",
+-      "tolerance": 0.01,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Three boiler options",
+         "columns": [
+diff --git a/fysiikkalabra/content/en/FY2/fy2-5/exercises/solutions.md b/fysiikkalabra/content/en/FY2/fy2-5/exercises/solutions.md
+index 82ca7fc29..6dbcdaf0c 100644
+--- a/fysiikkalabra/content/en/FY2/fy2-5/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY2/fy2-5/exercises/solutions.md
+@@ -239,7 +239,7 @@ A drop in efficiency increases the consumption, because the same useful energy h
+ **Principle:** A model: the energy released from the fuel is $E_\text{in} = Hm$, and only the share $\eta$ of it becomes useful energy, $E_\text{useful} = \eta H m$. The smaller the heat of combustion and the efficiency, the larger the mass. The model is simple: the efficiency of the boiler is assumed to stay constant.
+ **Formula:** $E_\text{in} = Hm$ and $\eta = \dfrac{E_\text{useful}}{E_\text{in}}$, so $E_\text{useful} = \eta H m$ and $m = \dfrac{E_\text{useful}}{\eta H}$; $\Delta m = m_\text{wood} - m_\text{pellet} = \dfrac{E_\text{useful}}{\eta_\text{wood} H_\text{wood}} - \dfrac{E_\text{useful}}{\eta_\text{pellet} H_\text{pellet}}$
+ **Conversions:** Not needed: the energy is in megajoules and the heats of combustion in megajoules per kilogram. The percentages as ratios are $70\,\% = 0.70$, $85\,\% = 0.85$ and $90\,\% = 0.90$.
+-**Substitution:** $m_\text{wood} = \dfrac{36\,000\,\text{MJ}}{0.70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg}$, $m_\text{pellet} = \dfrac{36\,000\,\text{MJ}}{0.85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 2491\,\text{kg}$ and $m_\text{oil} = \dfrac{36\,000\,\text{MJ}}{0.90 \cdot 40.6\,\tfrac{\text{MJ}}{\text{kg}}} = 985\,\text{kg}$. The difference is $\Delta m = \dfrac{36\,000\,\text{MJ}}{0.70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} - \dfrac{36\,000\,\text{MJ}}{0.85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg} - 2491\,\text{kg} = 938\,\text{kg}$.
++**Substitution:** $m_\text{wood} = \dfrac{36\,000\,\text{MJ}}{0.70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg}$, $m_\text{pellet} = \dfrac{36\,000\,\text{MJ}}{0.85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 2491\,\text{kg}$ and $m_\text{oil} = \dfrac{36\,000\,\text{MJ}}{0.90 \cdot 40.6\,\tfrac{\text{MJ}}{\text{kg}}} = 985\,\text{kg}$. The difference is $\Delta m = \dfrac{36\,000\,\text{MJ}}{0.70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} - \dfrac{36\,000\,\text{MJ}}{0.85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 3428.6\,\text{kg} - 2491.3\,\text{kg} = 937\,\text{kg}$.
+ **Answer:** in the answer box, the result of part b), $940\,\text{kg}$.
+ 
+ a) The wood used is $3400\,\text{kg}$, the pellets $2500\,\text{kg}$ and the oil $990\,\text{kg}$.
+diff --git a/fysiikkalabra/content/en/FY2/fy2-6/exercises/exercises.json b/fysiikkalabra/content/en/FY2/fy2-6/exercises/exercises.json
+index 923755ac6..87a32c5db 100644
+--- a/fysiikkalabra/content/en/FY2/fy2-6/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY2/fy2-6/exercises/exercises.json
+@@ -232,10 +232,10 @@
+         "data",
+         "reasoning"
+       ],
+-      "answer": 1.6,
++      "answer": 1.705,
+       "unit": "million t",
+       "tolerance": 0.02,
+-      "text": "The table gives example emission factors of four ways of producing electricity (an example data set) and the lifetime of the plant. The emission factors describe the greenhouse gas emissions of the whole life cycle as carbon dioxide equivalent per kilowatt-hour of electricity produced. An example city uses $2.0\\,\\text{TWh}$ of electricity per year.\n\na) Take the part of the life-cycle emissions that belongs to one year's electricity production. How many million tonnes of carbon dioxide equivalent per year would be saved if the city's electricity were produced with wind power instead of coal? Use the emission factors and convert $1\\,\\text{t} = 10^{6}\\,\\text{g}$.\n\nb) Which production method would be the best choice on the basis of emissions and lifetime? What does the table not tell, even though the choice would have to be made?",
++      "text": "The table gives example emission factors of four ways of producing electricity (an example data set) and the lifetime of the plant. The emission factors describe the greenhouse gas emissions of the whole life cycle as carbon dioxide equivalent per kilowatt-hour of electricity produced. An example city uses $2.2\\,\\text{TWh}$ of electricity per year.\n\na) Take the part of the life-cycle emissions that belongs to one year's electricity production. How many million tonnes of carbon dioxide equivalent per year would be saved if the city's electricity were produced with solar power instead of coal? Use the emission factors and convert $1\\,\\text{t} = 10^{6}\\,\\text{g}$.\n\nb) Which production method would be the best choice on the basis of emissions and lifetime? What does the table not tell, even though the choice would have to be made?",
+       "data": {
+         "caption": "Life-cycle emissions and lifetime of production methods",
+         "columns": [
+diff --git a/fysiikkalabra/content/en/FY2/fy2-6/exercises/solutions.md b/fysiikkalabra/content/en/FY2/fy2-6/exercises/solutions.md
+index 1f7f47a62..8f1aeaf12 100644
+--- a/fysiikkalabra/content/en/FY2/fy2-6/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY2/fy2-6/exercises/solutions.md
+@@ -232,27 +232,27 @@ o_\text{C} &= 4.0\,\text{MW} : 12\,\text{MW} = 0.33
+ **Reasonableness:** If farm B ran at its rated power the whole year, it would produce $60\,\text{MW} \cdot 8760\,\text{h} = 525\,600\,\text{MWh} \approx 526\,\text{GWh}$, and $150 : 526 = 0.29$. All the shares are below one and of the order of a third, as is typical for wind power, because the wind varies.
+ 
+ ## fy2-6-L2-07
+-**Given:** emission factors coal $820\,\text{g/kWh}$ and wind power $12\,\text{g/kWh}$, the city's electricity $E = 2.0\,\text{TWh}$ per year
+-**Find:** the emission saved, in carbon dioxide equivalent, from the life-cycle emissions that belong to one year's electricity production, in millions of tonnes, when coal is replaced by wind power; the best choice
+-**Principle:** The emission is the emission factor multiplied by the energy produced. The saving is the difference between the emissions of coal and wind power, because the energy is the same in both.
+-**Formula:** $m = kE$, so $\Delta m = m_\text{coal} - m_\text{wind} = k_\text{coal} E - k_\text{wind} E = (k_\text{coal} - k_\text{wind})\, E$
+-**Conversions:** $2.0\,\text{TWh} = 2.0 \cdot 10^{9}\,\text{kWh}$. Finally grams into tonnes: $1.616 \cdot 10^{12}\,\text{g} = 1.616 \cdot 10^{12} : 10^{6}\,\text{t} = 1.616 \cdot 10^{6}\,\text{t}$.
++**Given:** emission factors coal $820\,\text{g/kWh}$ and solar power $45\,\text{g/kWh}$, the city's electricity $E = 2.2\,\text{TWh}$ per year
++**Find:** the emission saved, in carbon dioxide equivalent, from the life-cycle emissions that belong to one year's electricity production, in millions of tonnes, when coal is replaced by solar power; the best choice
++**Principle:** The emission is the emission factor multiplied by the energy produced. The saving is the difference between the emissions of coal and solar power, because the energy is the same in both.
++**Formula:** $m = kE$, so $\Delta m = m_\text{coal} - m_\text{solar} = k_\text{coal} E - k_\text{solar} E = (k_\text{coal} - k_\text{solar})\, E$
++**Conversions:** $2.2\,\text{TWh} = 2.2 \cdot 10^{9}\,\text{kWh}$. Finally grams into tonnes: $1.705 \cdot 10^{12}\,\text{g} = 1.705 \cdot 10^{12} : 10^{6}\,\text{t} = 1.705 \cdot 10^{6}\,\text{t}$.
+ **Substitution:** $$
+ \begin{aligned}
+-\Delta m &= (820\,\text{g/kWh} - 12\,\text{g/kWh}) \\
+-&\cdot 2.0 \cdot 10^{9}\,\text{kWh} \\
+-&= 808\,\text{g/kWh} \cdot 2.0 \\
++\Delta m &= (820\,\text{g/kWh} - 45\,\text{g/kWh}) \\
++&\cdot 2.2 \cdot 10^{9}\,\text{kWh} \\
++&= 775\,\text{g/kWh} \cdot 2.2 \\
+ &\cdot 10^{9}\,\text{kWh} \\
+-&= 1.616 \cdot 10^{12}\,\text{g} \\
+-&= 1.616 \cdot 10^{6}\,\text{t}
++&= 1.705 \cdot 10^{12}\,\text{g} \\
++&= 1.705 \cdot 10^{6}\,\text{t}
+ \end{aligned}
+ $$
+-**Answer:** About $1.6$ million tonnes of carbon dioxide equivalent per year, two significant figures like the energy $2.0\,\text{TWh}$.
++**Answer:** About $1.7$ million tonnes of carbon dioxide equivalent per year, two significant figures like the energy $2.2\,\text{TWh}$.
+ 
+ On the basis of emissions and lifetime the best choice is nuclear power: its emission factor $12\,\text{g/kWh}$ is the smallest (as small as that of wind power) and its lifetime $60\,\text{a}$ is the longest.
+ 
+ The table does not tell the controllability of power, the costs, the weather dependence, the land use or the waste, all of which affect the choice. For example, wind power and solar power are weather-dependent and need regulating power.
+-**Reasonableness:** The emissions of coal are $820 : 12 \approx 68$ times the emissions of wind power, so almost the whole emission of coal, $820\,\text{g/kWh} \cdot 2.0 \cdot 10^{9}\,\text{kWh} = 1.64 \cdot 10^{6}\,\text{t}$, is saved, and $1.616 : 1.64 = 0.99$.
++**Reasonableness:** The emissions of coal are $820 : 45 \approx 18$ times the emissions of solar power, so most of the emission of coal, $820\,\text{g/kWh} \cdot 2.2 \cdot 10^{9}\,\text{kWh} = 1.804 \cdot 10^{6}\,\text{t}$, is saved, and $1.705 : 1.804 \approx 0.95$.
+ 
+ ## fy2-6-L3-01
+ **Given:** consumption $11\,\text{GW}$, nuclear power $3.5\,\text{GW}$, rated power of wind power $9.0\,\text{GW}$ and actual power $4.0\,\%$ of it
+diff --git a/fysiikkalabra/content/en/FY2/fy2-7/exercises/exercises.json b/fysiikkalabra/content/en/FY2/fy2-7/exercises/exercises.json
+index e7ca99adc..7c3012724 100644
+--- a/fysiikkalabra/content/en/FY2/fy2-7/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY2/fy2-7/exercises/exercises.json
+@@ -448,12 +448,12 @@
+     {
+       "id": "fy2-7-L3-04",
+       "level": 3,
+-      "text": "The table contains an example data set of the average power of the heat losses of a detached house during the heating season, by building part. The house gets its heat from a district heating network whose loss is $9.0\\,\\%$ of the sent energy. Assume that the loss of the network is $9.0\\,\\%$ of the sent energy also after the improvement. The heating season is $5000\\,\\text{h}$. Three improvements are considered: A) insulating the external walls reduces the loss power of the walls by $50\\,\\%$, B) replacing the windows reduces the loss power of the windows by $40\\,\\%$, and C) extra insulation of the roof (top-floor ceiling) reduces the loss power of the roof by $60\\,\\%$.\n\na) Calculate the thermal energy that each improvement saves in the house during the heating season and choose the improvement that saves the most.\n\nb) How much less energy must the heating plant feed into the network during the heating season when the house carries out this improvement? Give your answer in megawatt-hours.\n\nc) Justify your choice in writing, and explain why the saving of the heating plant is greater than the saving of the house.",
++      "text": "The table contains an example data set of the average power of the heat losses of a detached house during the heating season, by building part. The house gets its heat from a small district heating network whose loss is $20\\,\\%$ of the sent energy. Assume that the loss of the network is $20\\,\\%$ of the sent energy also after the improvement. The heating season is $5000\\,\\text{h}$. Three improvements are considered: A) insulating the external walls reduces the loss power of the walls by $50\\,\\%$, B) replacing the windows reduces the loss power of the windows by $40\\,\\%$, and C) extra insulation of the roof (top-floor ceiling) reduces the loss power of the roof by $60\\,\\%$.\n\na) Calculate the thermal energy that each improvement saves in the house during the heating season and choose the improvement that saves the most.\n\nb) How much less energy must the heating plant feed into the network during the heating season when the house carries out this improvement? Give your answer in megawatt-hours.\n\nc) Justify your choice in writing, and explain why the saving of the heating plant is greater than the saving of the house.",
+       "kind": [
+         "data",
+         "reasoning"
+       ],
+-      "answer": 6.6,
++      "answer": 7.5,
+       "unit": "MWh",
+       "tolerance": 0.02,
+       "data": {
+diff --git a/fysiikkalabra/content/en/FY2/fy2-7/exercises/solutions.md b/fysiikkalabra/content/en/FY2/fy2-7/exercises/solutions.md
+index e722aba1a..53ee5ca80 100644
+--- a/fysiikkalabra/content/en/FY2/fy2-7/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY2/fy2-7/exercises/solutions.md
+@@ -286,11 +286,11 @@ The loss is not the disappearance of energy: electrical energy is converted into
+ About $4\,\%$ of the sent energy is lost in the electricity grid, and that is why a high voltage, which reduces the current, reduces the loss.
+ 
+ ## fy2-7-L3-04
+-**Given:** from the table, the loss powers: external walls $2.4\,\text{kW}$, roof (top-floor ceiling) $1.5\,\text{kW}$, windows $1.8\,\text{kW}$; reductions $50\,\%$, $60\,\%$ and $40\,\%$; loss of the district heating network $9.0\,\%$ of the sent energy; time $t = 5000\,\text{h}$
++**Given:** from the table, the loss powers: external walls $2.4\,\text{kW}$, roof (top-floor ceiling) $1.5\,\text{kW}$, windows $1.8\,\text{kW}$; reductions $50\,\%$, $60\,\%$ and $40\,\%$; loss of the district heating network $20\,\%$ of the sent energy; time $t = 5000\,\text{h}$
+ **Find:** the energy that the best improvement saves at the heating plant in megawatt-hours; the justification of the choice
+ **Principle:** An improvement reduces the loss power by a certain share, and energy is obtained from power and time. The saving of the house is heat that has arrived. The loss of the network is calculated from the sent energy, so the saving of the heating plant is the saving of the house divided by the efficiency.
+ **Formula:** $\Delta P = r\, P_\text{loss}$, $\Delta E_\text{house} = \Delta P\, t$ and $\eta = \dfrac{E_\text{arrived}}{E_\text{sent}}$, so $\Delta E_\text{plant} = \dfrac{\Delta E_\text{house}}{\eta} = \dfrac{r\, P_\text{loss}\, t}{\eta}$
+-**Conversions:** $\eta = 100\,\% - 9.0\,\% = 91.0\,\% = 0.910$ and $r$ is the reduction as a decimal number, for example $50\,\% = 0.50$. A kilowatt times an hour is directly a kilowatt-hour, and $1000\,\text{kWh} = 1\,\text{MWh}$.
++**Conversions:** $\eta = 100\,\% - 20\,\% = 80\,\% = 0.80$ and $r$ is the reduction as a decimal number, for example $50\,\% = 0.50$. A kilowatt times an hour is directly a kilowatt-hour, and $1000\,\text{kWh} = 1\,\text{MWh}$.
+ **Substitution:** A: $\Delta P = 0.50 \cdot 2.4\,\text{kW} = 1.2\,\text{kW}$ and $\Delta E_\text{house} = 1.2\,\text{kW} \cdot 5000\,\text{h} = 6000\,\text{kWh}$. B: $$
+ \begin{aligned}
+ &0.40 \cdot 1.8\,\text{kW} \cdot 5000\,\text{h} \\
+@@ -301,21 +301,21 @@ $$. C: $$
+ &0.60 \cdot 1.5\,\text{kW} \cdot 5000\,\text{h} \\
+ &= 4500\,\text{kWh}
+ \end{aligned}
+-$$. A saves the most, and $\Delta E_\text{plant} = \dfrac{0.50 \cdot 2.4\,\text{kW} \cdot 5000\,\text{h}}{0.910} = \dfrac{6.0\,\text{MWh}}{0.910} = 6.593\,\text{MWh}$
+-**Answer:** $6.6\,\text{MWh}$, two significant figures as in the loss power $2.4\,\text{kW}$.
++$$. A saves the most, and $\Delta E_\text{plant} = \dfrac{0.50 \cdot 2.4\,\text{kW} \cdot 5000\,\text{h}}{0.80} = \dfrac{6.0\,\text{MWh}}{0.80} = 7.5\,\text{MWh}$
++**Answer:** $7.5\,\text{MWh}$, two significant figures as in the loss power $2.4\,\text{kW}$.
+ 
+ Choice: insulating the external walls, because the loss power of the walls is the greatest and its reduction of $50\,\%$ is large, so the saving of $6000\,\text{kWh}$ beats improvements B ($3600\,\text{kWh}$) and C ($4500\,\text{kWh}$).
+ 
+-The extra saving of the plant is a result of this model: it follows from the assumption that the loss of the network is always $9.0\,\%$ of the sent energy. The loss of a real pipe depends mainly on its temperature and hardly at all on the demand of one house, so in practice the extra saving may be smaller. In the model the saving of the plant is greater than the saving of the house, because the heat that the house needs passes through the network: when the house needs $6.0\,\text{MWh}$ less, the plant also saves the part that would be lost on the way.
++The extra saving of the plant is a result of this model: it follows from the assumption that the loss of the network is always $20\,\%$ of the sent energy. The loss of a real pipe depends mainly on its temperature and hardly at all on the demand of one house, so in practice the extra saving may be smaller. In the model the saving of the plant is greater than the saving of the house, because the heat that the house needs passes through the network: when the house needs $6.0\,\text{MWh}$ less, the plant also saves the part that would be lost on the way.
+ 
+ The improvement should be aimed at the greatest loss, and in reality the price and the effect on living also influence the decision.
+ 
+ **Reasonableness:** The part of the saving that is the loss of the network is $$
+ \begin{aligned}
+-&6.593\,\text{MWh} - 6.0\,\text{MWh} \\
+-&= 0.593\,\text{MWh}
++&7.5\,\text{MWh} - 6.0\,\text{MWh} \\
++&= 1.5\,\text{MWh}
+ \end{aligned}
+-$$, and $0.593\,\text{MWh} : 6.593\,\text{MWh} = 0.090 = 9.0\,\%$, as the loss of the network. The total loss power of the house, $8.0\,\text{kW}$, is more than $1.2\,\text{kW}$, so the saving is a sensible part of it.
++$$, and $1.5\,\text{MWh} : 7.5\,\text{MWh} = 0.20 = 20\,\%$, as the loss of the network. The total loss power of the house, $8.0\,\text{kW}$, is more than $1.2\,\text{kW}$, so the saving is a sensible part of it.
+ 
+ ## fy2-7-L3-05
+ **Given:** from the table, the durations of the periods $7$, $5$, $7$ and $5\,\text{h}$, the fed-in powers $18$, $42$, $50$ and $66\,\text{MW}$, and the loss shares $1.5\,\%$, $3.5\,\%$, $4.2\,\%$ and $5.5\,\%$
+diff --git a/fysiikkalabra/content/en/FY2/fy2-8/exercises/exercises.json b/fysiikkalabra/content/en/FY2/fy2-8/exercises/exercises.json
+index 0d65ba9ff..732f335e1 100644
+--- a/fysiikkalabra/content/en/FY2/fy2-8/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY2/fy2-8/exercises/exercises.json
+@@ -141,8 +141,8 @@
+       "id": "fy2-8-L2-02",
+       "level": 2,
+       "core": true,
+-      "text": "An example household uses $3600\\,\\text{kWh}$ of electricity a year. The electricity was first produced with coal ($820\\,\\text{g/kWh}$), but the household switches to buying wind electricity ($12\\,\\text{g/kWh}$). By how many tonnes of carbon dioxide equivalent do the yearly emissions decrease? Give the answer in tonnes.",
+-      "answer": 2.9,
++      "text": "An example household uses $3600\\,\\text{kWh}$ of electricity a year. The electricity was first produced with coal ($820\\,\\text{g/kWh}$), but the household switches to buying electricity produced with rooftop solar panels ($41\\,\\text{g/kWh}$). By how many tonnes of carbon dioxide equivalent do the yearly emissions decrease? Give the answer in tonnes.",
++      "answer": 2.8044,
+       "unit": "t",
+       "tolerance": 0.02
+     },
+@@ -552,15 +552,15 @@
+     {
+       "id": "fy2-8-L3-04",
+       "level": 3,
+-      "text": "The table shows the carbon dioxide concentration $c$ of the atmosphere in different years (yearly averages of the NOAA Mauna Loa measuring station, rounded to whole ppm values).\n\na) Calculate the average rate of growth of the concentration in each twenty-year period.\n\nb) Predict the concentration in $2040$ with a straight line that continues from the point $2020$ with the rate of growth of the last period ($2000$–$2020$). Give the prediction in the unit ppm.\n\nc) Compare the prediction with the prediction that would be obtained with the rate of growth of the whole data ($1960$–$2020$), and justify which prediction is more credible and how far a straight line can be trusted as a model.",
++      "text": "The table shows the carbon dioxide concentration $c$ of the atmosphere in different years (yearly averages of the NOAA Mauna Loa measuring station, rounded to whole ppm values).\n\na) Calculate the average rate of growth of the concentration in each twenty-year period.\n\nb) Predict the concentration in $2040$ with a straight line that continues from the point $2020$ with the rate of growth of the last period ($2000$–$2020$). Give the prediction in the unit ppm.\n\nc) Compare the prediction with the prediction that would be obtained with the rate of growth of the whole data ($1960$–$2020$), and justify which prediction is more credible and how far a straight line can be trusted as a model.\n\nThe answer box takes the predicted increase of part b) from $2020$ to $2040$ in ppm.",
+       "kind": [
+         "data",
+         "model",
+         "reasoning"
+       ],
+-      "answer": 458,
++      "answer": 44,
+       "unit": "ppm",
+-      "tolerance": 0.01,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Carbon dioxide concentration of the atmosphere, Mauna Loa (NOAA)",
+         "columns": [
+diff --git a/fysiikkalabra/content/en/FY2/fy2-8/exercises/solutions.md b/fysiikkalabra/content/en/FY2/fy2-8/exercises/solutions.md
+index 7658e2bd7..061183a2b 100644
+--- a/fysiikkalabra/content/en/FY2/fy2-8/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY2/fy2-8/exercises/solutions.md
+@@ -61,25 +61,25 @@ $$, close to the result. The emission is only under a quarter of a kilogram per
+ **Reasonableness:** With rounded numbers $200\,\text{g/kWh} \cdot 2 \cdot 10^{6}\,\text{kWh} = 4 \cdot 10^{8}\,\text{g} = 4 \cdot 10^{8} \cdot 10^{-6}\,\text{t} = 400\,\text{t}$, close to the result. With biomass, one kilowatt-hour causes $0.23\,\text{kg}$, and two million kilowatt-hours give $0.23\,\text{kg} \cdot 2 \cdot 10^{6} = 460\,000\,\text{kg} = 460\,000 \cdot 0.001\,\text{t} = 460\,\text{t}$.
+ 
+ ## fy2-8-L2-02
+-**Given:** energy $E = 3600\,\text{kWh}$; for coal $e_1 = 820\,\text{g/kWh}$ and for wind power $e_2 = 12\,\text{g/kWh}$
++**Given:** energy $E = 3600\,\text{kWh}$; for coal $e_1 = 820\,\text{g/kWh}$ and for rooftop solar panels $e_2 = 41\,\text{g/kWh}$
+ **Find:** decrease in the emission $m_1 - m_2$ in tonnes
+ **Principle:** The amount of energy stays the same, only the way of producing it changes. The decrease in the emission is the difference between the old and the new emission, and each emission is the factor times the energy.
+ **Formula:** $m_1 = e_1 \cdot E$ and $m_2 = e_2 \cdot E$, so $m_1 - m_2 = e_1 \cdot E - e_2 \cdot E = (e_1 - e_2) \cdot E$
+ **Conversions:** The kilowatt-hours cancel, so the result comes out in grams. Finally $1\,\text{g} = 10^{-6}\,\text{t}$.
+ **Substitution:** $$
+ \begin{aligned}
+-m_1 - m_2 &= (820\,\text{g/kWh} - 12\,\text{g/kWh}) \\
++m_1 - m_2 &= (820\,\text{g/kWh} - 41\,\text{g/kWh}) \\
+ &\cdot 3600\,\text{kWh} \\
+-&= 808\,\text{g/kWh} \\
++&= 779\,\text{g/kWh} \\
+ &\cdot 3600\,\text{kWh} \\
+-&= 2\,908\,800\,\text{g} \\
+-&= 2\,908\,800 \\
++&= 2\,804\,400\,\text{g} \\
++&= 2\,804\,400 \\
+ &\cdot 10^{-6}\,\text{t} \\
+-&= 2.9088\,\text{t}
++&= 2.8044\,\text{t}
+ \end{aligned}
+ $$
+-**Answer:** $2.9\,\text{t}$, two significant figures like the factors $820\,\text{g/kWh}$ and $12\,\text{g/kWh}$ (rounded medians; the zeros of the energy $3600\,\text{kWh}$ do not show precision).
+-**Reasonableness:** With coal the emission is $820 \cdot 3600\,\text{g} = 2\,952\,000\,\text{g} = 2\,952\,000 \cdot 10^{-6}\,\text{t} \approx 2.95\,\text{t}$ and with wind $12 \cdot 3600\,\text{g} = 43\,200\,\text{g} = 43\,200 \cdot 10^{-6}\,\text{t} \approx 0.043\,\text{t}$. With wind the emission is almost zero compared with coal, so the saving is almost the whole emission of coal.
++**Answer:** $2.8\,\text{t}$, two significant figures like the factors $820\,\text{g/kWh}$ and $41\,\text{g/kWh}$ (rounded medians; the zeros of the energy $3600\,\text{kWh}$ do not show precision).
++**Reasonableness:** With coal the emission is $820 \cdot 3600\,\text{g} = 2\,952\,000\,\text{g} = 2\,952\,000 \cdot 10^{-6}\,\text{t} \approx 2.95\,\text{t}$ and with rooftop solar panels $41 \cdot 3600\,\text{g} = 147\,600\,\text{g} = 147\,600 \cdot 10^{-6}\,\text{t} \approx 0.15\,\text{t}$. The emission of the solar panels is only $5\,\%$ of the emission of coal, so the saving is slightly smaller than the emission of coal.
+ 
+ ## fy2-8-L2-03
+ **Given:** emission $m = 12\,\text{t}$; emission factor of natural gas $e = 490\,\text{g/kWh}$
+@@ -235,7 +235,7 @@ c(2040) &= 414\,\text{ppm} \\
+ \end{aligned}
+ $$
+ c) The rate of growth of the whole data is $k = (414 - 317)\,\text{ppm} : 60\,\text{a} = 97\,\text{ppm} : 60\,\text{a} \approx 1.6\,\text{ppm/a}$, and the prediction is $414\,\text{ppm} + 1.6\,\text{ppm/a} \cdot 20\,\text{a} \approx 414\,\text{ppm} + 32\,\text{ppm} = 446\,\text{ppm}$.
+-**Answer:** b) The prediction for $2040$ is about $458\,\text{ppm}$, three significant figures. c) The line of the whole data would give about $446\,\text{ppm}$, that is, $12\,\text{ppm}$ less.
++**Answer:** b) The concentration increases by $44\,\text{ppm}$, so the prediction for $2040$ is about $458\,\text{ppm}$. c) The line of the whole data would give about $446\,\text{ppm}$, that is, $12\,\text{ppm}$ less.
+ **Reasonableness:** The change of the last period $44\,\text{ppm}$ is twice the change of the first period $22\,\text{ppm}$. The prediction $458\,\text{ppm}$ is larger than the present $414\,\text{ppm}$, as it should be for a growing concentration.
+ **Conclusion:** The points of the table are not on the same line; the rate of growth has increased in every period ($1.1$, $1.6$ and $2.2\,\text{ppm/a}$), so the growth is accelerating.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY2/fy2-2/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY2/fy2-2/exercises/exercises.json
+index 458efc708..f780adbfd 100644
+--- a/fysiikkalabra/content/fi-easy/FY2/fy2-2/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY2/fy2-2/exercises/exercises.json
+@@ -310,7 +310,8 @@
+       "text": "Suomessa kulutetaan sähköenergiaa keskimäärin noin $790\\,\\text{TJ}$ vuorokaudessa (laskettu Tilastokeskuksen vuoden 2023 tiedoista). Olkiluoto 3 -ydinvoimalayksikkö tuottaa vuorokaudessa sähköenergiaa $140\\,\\text{TJ}$. Kuinka monta samanlaista yksikköä tarvittaisiin vähintään, jotta niiden tuotanto kattaisi koko kulutuksen? Anna vastaus kokonaislukuna.",
+       "answer": 6,
+       "unit": "kpl",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy2-2-L3-02",
+diff --git a/fysiikkalabra/content/fi-easy/FY2/fy2-3/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY2/fy2-3/exercises/exercises.json
+index 673f8bffa..634b3509c 100644
+--- a/fysiikkalabra/content/fi-easy/FY2/fy2-3/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY2/fy2-3/exercises/exercises.json
+@@ -180,7 +180,7 @@
+       ],
+       "answer": 1.96,
+       "unit": "kWh",
+-      "tolerance": 0.02,
++      "tolerance": 0.03,
+       "data": {
+         "caption": "Laitteiden teho ja käyttöaika vuorokaudessa",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi-easy/FY2/fy2-5/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY2/fy2-5/exercises/exercises.json
+index 8f4bf1642..2164551c1 100644
+--- a/fysiikkalabra/content/fi-easy/FY2/fy2-5/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY2/fy2-5/exercises/exercises.json
+@@ -435,7 +435,7 @@
+       ],
+       "answer": 940,
+       "unit": "kg",
+-      "tolerance": 0.01,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Kolme kattilavaihtoehtoa",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi-easy/FY2/fy2-5/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY2/fy2-5/exercises/solutions.md
+index f0abe2442..4bf5d6881 100644
+--- a/fysiikkalabra/content/fi-easy/FY2/fy2-5/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY2/fy2-5/exercises/solutions.md
+@@ -239,7 +239,7 @@ Kun hyötysuhde laskee, kulutus kasvaa. Sama hyötyenergia pitää saada suuremm
+ **Periaate:** Malli: polttoaineesta vapautuva energia on $E_\text{sisään} = Hm$. Siitä vain osa $\eta$ tulee hyötyenergiaksi, $E_\text{hyöty} = \eta H m$. Mitä pienempi lämpöarvo ja hyötysuhde ovat, sitä suurempi massa tarvitaan. Malli on yksinkertainen: kattilan hyötysuhteen oletetaan pysyvän vakiona.
+ **Kaava:** $E_\text{sisään} = Hm$ ja $\eta = \dfrac{E_\text{hyöty}}{E_\text{sisään}}$, joten $E_\text{hyöty} = \eta H m$ ja $m = \dfrac{E_\text{hyöty}}{\eta H}$; $\Delta m = m_\text{puu} - m_\text{pelletti} = \dfrac{E_\text{hyöty}}{\eta_\text{puu} H_\text{puu}} - \dfrac{E_\text{hyöty}}{\eta_\text{pelletti} H_\text{pelletti}}$
+ **Muunnokset:** Ei tarvita: energia on megajouleina ja lämpöarvot ovat megajouleina kilogrammaa kohti. Prosentit suhdelukuina ovat $70\,\% = 0{,}70$, $85\,\% = 0{,}85$ ja $90\,\% = 0{,}90$.
+-**Sijoitus:** $m_\text{puu} = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg}$, $m_\text{pelletti} = \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 2491\,\text{kg}$ ja $m_\text{öljy} = \dfrac{36\,000\,\text{MJ}}{0{,}90 \cdot 40{,}6\,\tfrac{\text{MJ}}{\text{kg}}} = 985\,\text{kg}$. Erotus on $\Delta m = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} - \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg} - 2491\,\text{kg} = 938\,\text{kg}$.
++**Sijoitus:** $m_\text{puu} = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg}$, $m_\text{pelletti} = \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 2491\,\text{kg}$ ja $m_\text{öljy} = \dfrac{36\,000\,\text{MJ}}{0{,}90 \cdot 40{,}6\,\tfrac{\text{MJ}}{\text{kg}}} = 985\,\text{kg}$. Erotus on $\Delta m = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} - \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 3428{,}6\,\text{kg} - 2491{,}3\,\text{kg} = 937\,\text{kg}$.
+ **Vastaus:** vastauslaatikkoon kohdan b) tulos $940\,\text{kg}$.
+ 
+ a) Puuta kuluu $3400\,\text{kg}$, pellettejä $2500\,\text{kg}$ ja öljyä $990\,\text{kg}$.
+diff --git a/fysiikkalabra/content/fi-easy/FY2/fy2-6/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY2/fy2-6/exercises/exercises.json
+index bb14c7266..c3361c1f4 100644
+--- a/fysiikkalabra/content/fi-easy/FY2/fy2-6/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY2/fy2-6/exercises/exercises.json
+@@ -232,10 +232,10 @@
+         "data",
+         "reasoning"
+       ],
+-      "answer": 1.6,
++      "answer": 1.705,
+       "unit": "milj. t",
+       "tolerance": 0.02,
+-      "text": "Taulukossa on esimerkkilukuja (esimerkkiaineisto) neljästä tuotantotavasta. Taulukon päästökertoimet kertovat koko elinkaaren kasvihuonekaasupäästöt yhtä tuotettua sähkön kilowattituntia kohti. Päästöt on ilmoitettu hiilidioksidiekvivalentteina. Se tarkoittaa, että kaikki kasvihuonekaasut on muutettu hiilidioksidin määräksi, jolla on sama lämmittävä vaikutus. Taulukossa on myös voimalan käyttöikä. Esimerkkikaupunki käyttää sähköä $2{,}0\\,\\text{TWh}$ vuodessa.\n\na) Kuinka monta miljoonaa tonnia hiilidioksidiekvivalenttia vuodessa säästyisi, jos kaupungin sähkö tuotettaisiin kivihiilen sijasta tuulivoimalla? Laske elinkaaren päästöistä se osa, joka kuuluu yhden vuoden sähköntuotannolle. Käytä päästökertoimia ja muunna $1\\,\\text{t} = 10^{6}\\,\\text{g}$.\n\nb) Mikä tuotantotapa olisi päästöjen ja käyttöiän perusteella paras valinta? Mitä taulukko ei kerro, vaikka valinta pitäisi tehdä?",
++      "text": "Taulukossa on esimerkkilukuja (esimerkkiaineisto) neljästä tuotantotavasta. Taulukon päästökertoimet kertovat koko elinkaaren kasvihuonekaasupäästöt yhtä tuotettua sähkön kilowattituntia kohti. Päästöt on ilmoitettu hiilidioksidiekvivalentteina. Se tarkoittaa, että kaikki kasvihuonekaasut on muutettu hiilidioksidin määräksi, jolla on sama lämmittävä vaikutus. Taulukossa on myös voimalan käyttöikä. Esimerkkikaupunki käyttää sähköä $2{,}2\\,\\text{TWh}$ vuodessa.\n\na) Kuinka monta miljoonaa tonnia hiilidioksidiekvivalenttia vuodessa säästyisi, jos kaupungin sähkö tuotettaisiin kivihiilen sijasta aurinkosähköllä? Laske elinkaaren päästöistä se osa, joka kuuluu yhden vuoden sähköntuotannolle. Käytä päästökertoimia ja muunna $1\\,\\text{t} = 10^{6}\\,\\text{g}$.\n\nb) Mikä tuotantotapa olisi päästöjen ja käyttöiän perusteella paras valinta? Mitä taulukko ei kerro, vaikka valinta pitäisi tehdä?",
+       "data": {
+         "caption": "Tuotantotapojen elinkaaripäästöt ja käyttöikä",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi-easy/FY2/fy2-6/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY2/fy2-6/exercises/solutions.md
+index 68138c00f..8ea481399 100644
+--- a/fysiikkalabra/content/fi-easy/FY2/fy2-6/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY2/fy2-6/exercises/solutions.md
+@@ -232,27 +232,27 @@ o_\text{C} &= 4{,}0\,\text{MW} : 12\,\text{MW} = 0{,}33
+ **Järkevyys:** Jos puisto B toimisi koko vuoden nimellisteholla, se tuottaisi $60\,\text{MW} \cdot 8760\,\text{h} = 525\,600\,\text{MWh} \approx 526\,\text{GWh}$. Lasku $150 : 526 = 0{,}29$. Kaikki osuudet ovat alle yksi ja noin kolmasosan luokkaa. Se on tyypillistä tuulivoimalle, koska tuuli vaihtelee.
+ 
+ ## fy2-6-L2-07
+-**Annettu:** päästökertoimet kivihiili $820\,\text{g/kWh}$ ja tuulivoima $12\,\text{g/kWh}$, kaupungin sähkö $E = 2{,}0\,\text{TWh}$ vuodessa
+-**Kysytty:** säästyvä päästö miljoonina tonneina hiilidioksidiekvivalenttia, kun kivihiili korvataan tuulivoimalla (elinkaaren päästöistä yhden vuoden tuotannolle kuuluva osa); paras valinta
+-**Periaate:** Päästö on päästökerroin kerrottuna tuotetulla energialla. Säästö on kivihiilen ja tuulivoiman päästöjen erotus, koska energia on molemmissa sama.
+-**Kaava:** $m = kE$, joten $\Delta m = m_\text{hiili} - m_\text{tuuli} = k_\text{hiili} E - k_\text{tuuli} E = (k_\text{hiili} - k_\text{tuuli})\, E$
+-**Muunnokset:** $2{,}0\,\text{TWh} = 2{,}0 \cdot 10^{9}\,\text{kWh}$. Lopuksi grammat tonneiksi: $1{,}616 \cdot 10^{12}\,\text{g} = 1{,}616 \cdot 10^{12} : 10^{6}\,\text{t} = 1{,}616 \cdot 10^{6}\,\text{t}$.
++**Annettu:** päästökertoimet kivihiili $820\,\text{g/kWh}$ ja aurinkosähkö $45\,\text{g/kWh}$, kaupungin sähkö $E = 2{,}2\,\text{TWh}$ vuodessa
++**Kysytty:** säästyvä päästö miljoonina tonneina hiilidioksidiekvivalenttia, kun kivihiili korvataan aurinkosähköllä (elinkaaren päästöistä yhden vuoden tuotannolle kuuluva osa); paras valinta
++**Periaate:** Päästö on päästökerroin kerrottuna tuotetulla energialla. Säästö on kivihiilen ja aurinkosähkön päästöjen erotus, koska energia on molemmissa sama.
++**Kaava:** $m = kE$, joten $\Delta m = m_\text{hiili} - m_\text{aurinko} = k_\text{hiili} E - k_\text{aurinko} E = (k_\text{hiili} - k_\text{aurinko})\, E$
++**Muunnokset:** $2{,}2\,\text{TWh} = 2{,}2 \cdot 10^{9}\,\text{kWh}$. Lopuksi grammat tonneiksi: $1{,}705 \cdot 10^{12}\,\text{g} = 1{,}705 \cdot 10^{12} : 10^{6}\,\text{t} = 1{,}705 \cdot 10^{6}\,\text{t}$.
+ **Sijoitus:** $$
+ \begin{aligned}
+-\Delta m &= (820\,\text{g/kWh} - 12\,\text{g/kWh}) \\
+-&\cdot 2{,}0 \cdot 10^{9}\,\text{kWh} \\
+-&= 808\,\text{g/kWh} \cdot 2{,}0 \\
++\Delta m &= (820\,\text{g/kWh} - 45\,\text{g/kWh}) \\
++&\cdot 2{,}2 \cdot 10^{9}\,\text{kWh} \\
++&= 775\,\text{g/kWh} \cdot 2{,}2 \\
+ &\cdot 10^{9}\,\text{kWh} \\
+-&= 1{,}616 \cdot 10^{12}\,\text{g} \\
+-&= 1{,}616 \cdot 10^{6}\,\text{t}
++&= 1{,}705 \cdot 10^{12}\,\text{g} \\
++&= 1{,}705 \cdot 10^{6}\,\text{t}
+ \end{aligned}
+ $$
+-**Vastaus:** Noin $1{,}6$ miljoonaa tonnia hiilidioksidiekvivalenttia vuodessa, kaksi merkitsevää numeroa kuten energiassa $2{,}0\,\text{TWh}$.
++**Vastaus:** Noin $1{,}7$ miljoonaa tonnia hiilidioksidiekvivalenttia vuodessa, kaksi merkitsevää numeroa kuten energiassa $2{,}2\,\text{TWh}$.
+ 
+ Päästöjen ja käyttöiän perusteella paras valinta on ydinvoima. Sen päästökerroin $12\,\text{g/kWh}$ on pienin (yhtä pieni kuin tuulivoimalla), ja käyttöikä $60\,\text{a}$ on pisin.
+ 
+ Taulukko ei kerro tehon säädettävyyttä, kustannuksia, sääriippuvuutta, maankäyttöä eikä jätteitä. Ne kaikki vaikuttavat valintaan. Esimerkiksi tuulivoima ja aurinkosähkö ovat sääriippuvaisia ja tarvitsevat säätövoimaa.
+-**Järkevyys:** Kivihiilen päästöt ovat $820 : 12 \approx 68$ kertaa tuulivoiman päästöt. Siksi lähes koko kivihiilen päästö säästyy: $820\,\text{g/kWh} \cdot 2{,}0 \cdot 10^{9}\,\text{kWh} = 1{,}64 \cdot 10^{6}\,\text{t}$, ja $1{,}616 : 1{,}64 = 0{,}99$.
++**Järkevyys:** Kivihiilen päästöt ovat $820 : 45 \approx 18$ kertaa aurinkosähkön päästöt. Siksi suurin osa kivihiilen päästöstä säästyy. Kivihiilen päästö on $820\,\text{g/kWh} \cdot 2{,}2 \cdot 10^{9}\,\text{kWh} = 1{,}804 \cdot 10^{6}\,\text{t}$, ja $1{,}705 : 1{,}804 \approx 0{,}95$.
+ 
+ ## fy2-6-L3-01
+ **Annettu:** kulutus $11\,\text{GW}$, ydinvoima $3{,}5\,\text{GW}$, tuulivoiman nimellisteho $9{,}0\,\text{GW}$ ja toteutunut teho $4{,}0\,\%$ siitä
+diff --git a/fysiikkalabra/content/fi-easy/FY2/fy2-7/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY2/fy2-7/exercises/exercises.json
+index 0997137d3..5b83164e2 100644
+--- a/fysiikkalabra/content/fi-easy/FY2/fy2-7/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY2/fy2-7/exercises/exercises.json
+@@ -448,12 +448,12 @@
+     {
+       "id": "fy2-7-L3-04",
+       "level": 3,
+-      "text": "Taulukossa on esimerkkiaineisto omakotitalon lämpöhäviöiden keskitehosta lämmityskauden aikana. Teho on annettu rakenneosittain. Talon lämpö tulee kaukolämpöverkosta, jonka häviö on $9{,}0\\,\\%$ lähtevästä energiasta. Oletetaan, että verkon häviö on $9{,}0\\,\\%$ lähtevästä energiasta myös parannuksen jälkeen. Lämmityskausi on $5000\\,\\text{h}$. Harkitaan kolmea parannusta: A) ulkoseinien eristys pienentää seinien häviötehoa $50\\,\\%$, B) ikkunoiden uusiminen pienentää ikkunoiden häviötehoa $40\\,\\%$ ja C) yläpohjan lisäeristys pienentää yläpohjan häviötehoa $60\\,\\%$.\n\na) Laske, kuinka paljon lämpöenergiaa kukin parannus säästää talossa lämmityskaudessa. Valitse parannus, joka säästää eniten.\n\nb) Kuinka paljon vähemmän energiaa lämpölaitoksen on syötettävä verkkoon lämmityskaudessa, kun talo tekee tämän parannuksen? Anna vastaus megawattitunteina.\n\nc) Perustele valintasi kirjoittamalla. Perustele myös, miksi lämpölaitoksen säästö on suurempi kuin talon säästö.",
++      "text": "Taulukossa on esimerkkiaineisto omakotitalon lämpöhäviöiden keskitehosta lämmityskauden aikana. Teho on annettu rakenneosittain. Talon lämpö tulee pienestä kaukolämpöverkosta, jonka häviö on $20\\,\\%$ lähtevästä energiasta. Oletetaan, että verkon häviö on $20\\,\\%$ lähtevästä energiasta myös parannuksen jälkeen. Lämmityskausi on $5000\\,\\text{h}$. Harkitaan kolmea parannusta: A) ulkoseinien eristys pienentää seinien häviötehoa $50\\,\\%$, B) ikkunoiden uusiminen pienentää ikkunoiden häviötehoa $40\\,\\%$ ja C) yläpohjan lisäeristys pienentää yläpohjan häviötehoa $60\\,\\%$.\n\na) Laske, kuinka paljon lämpöenergiaa kukin parannus säästää talossa lämmityskaudessa. Valitse parannus, joka säästää eniten.\n\nb) Kuinka paljon vähemmän energiaa lämpölaitoksen on syötettävä verkkoon lämmityskaudessa, kun talo tekee tämän parannuksen? Anna vastaus megawattitunteina.\n\nc) Perustele valintasi kirjoittamalla. Perustele myös, miksi lämpölaitoksen säästö on suurempi kuin talon säästö.",
+       "kind": [
+         "data",
+         "reasoning"
+       ],
+-      "answer": 6.6,
++      "answer": 7.5,
+       "unit": "MWh",
+       "tolerance": 0.02,
+       "data": {
+diff --git a/fysiikkalabra/content/fi-easy/FY2/fy2-7/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY2/fy2-7/exercises/solutions.md
+index d847cc701..a194c4031 100644
+--- a/fysiikkalabra/content/fi-easy/FY2/fy2-7/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY2/fy2-7/exercises/solutions.md
+@@ -268,11 +268,11 @@ $$-kertaiseksi. Tulos on pienempi kuin $0{,}25\,\text{MW}$ mutta positiivinen, k
+ **Mallivastaus:** Väite on virheellinen, koska nopeus ei kerro häviöistä. Virta lämmittää johdinta, ja tämä lämpö ei tule käyttäjälle asti. Siksi perille tulee vähemmän energiaa kuin lähtee. Häviö ei ole energian katoamista. Sähköenergiaa muuttuu johtimessa lämmöksi. Lämpö siirtyy ympäristöön. Sähköverkossa häviää noin $4\,\%$ lähtevästä energiasta. Siksi korkea jännite, joka pienentää virtaa, vähentää häviötä.
+ 
+ ## fy2-7-L3-04
+-**Annettu:** taulukosta häviötehot: ulkoseinät $2{,}4\,\text{kW}$, yläpohja $1{,}5\,\text{kW}$, ikkunat $1{,}8\,\text{kW}$; vähennykset $50\,\%$, $60\,\%$ ja $40\,\%$; kaukolämpöverkon häviö $9{,}0\,\%$ lähtevästä energiasta; aika $t = 5000\,\text{h}$
++**Annettu:** taulukosta häviötehot: ulkoseinät $2{,}4\,\text{kW}$, yläpohja $1{,}5\,\text{kW}$, ikkunat $1{,}8\,\text{kW}$; vähennykset $50\,\%$, $60\,\%$ ja $40\,\%$; kaukolämpöverkon häviö $20\,\%$ lähtevästä energiasta; aika $t = 5000\,\text{h}$
+ **Kysytty:** parhaan parannuksen lämpölaitoksella säästämä energia megawattitunteina; valinnan perustelu
+ **Periaate:** Parannus pienentää häviötehoa tietyn osuuden. Energia saadaan tehosta ja ajasta. Talon säästö on perille tulevaa lämpöä. Verkon häviö lasketaan lähtevästä energiasta. Siksi lämpölaitoksen säästö on talon säästö jaettuna hyötysuhteella.
+ **Kaava:** $\Delta P = r\, P_\text{häviö}$, $\Delta E_\text{talo} = \Delta P\, t$ ja $\eta = \dfrac{E_\text{perille}}{E_\text{lähtö}}$, joten $\Delta E_\text{laitos} = \dfrac{\Delta E_\text{talo}}{\eta} = \dfrac{r\, P_\text{häviö}\, t}{\eta}$
+-**Muunnokset:** $\eta = 100\,\% - 9{,}0\,\% = 91{,}0\,\% = 0{,}910$. Luku $r$ on vähennys desimaalilukuna, esimerkiksi $50\,\% = 0{,}50$. Kilowatti kertaa tunti on suoraan kilowattitunti, ja $1000\,\text{kWh} = 1\,\text{MWh}$.
++**Muunnokset:** $\eta = 100\,\% - 20\,\% = 80\,\% = 0{,}80$. Luku $r$ on vähennys desimaalilukuna, esimerkiksi $50\,\% = 0{,}50$. Kilowatti kertaa tunti on suoraan kilowattitunti, ja $1000\,\text{kWh} = 1\,\text{MWh}$.
+ **Sijoitus:** A: $\Delta P = 0{,}50 \cdot 2{,}4\,\text{kW} = 1{,}2\,\text{kW}$ ja $\Delta E_\text{talo} = 1{,}2\,\text{kW} \cdot 5000\,\text{h} = 6000\,\text{kWh}$. B: $$
+ \begin{aligned}
+ &0{,}40 \cdot 1{,}8\,\text{kW} \cdot 5000\,\text{h} \\
+@@ -283,17 +283,17 @@ $$. C: $$
+ &0{,}60 \cdot 1{,}5\,\text{kW} \cdot 5000\,\text{h} \\
+ &= 4500\,\text{kWh}
+ \end{aligned}
+-$$. Eniten säästää A, ja $\Delta E_\text{laitos} = \dfrac{0{,}50 \cdot 2{,}4\,\text{kW} \cdot 5000\,\text{h}}{0{,}910} = \dfrac{6{,}0\,\text{MWh}}{0{,}910} = 6{,}593\,\text{MWh}$
+-**Vastaus:** $6{,}6\,\text{MWh}$, kaksi merkitsevää numeroa kuten häviötehossa $2{,}4\,\text{kW}$. Valinta: ulkoseinien eristys. Seinien häviöteho on suurin ja vähennys $50\,\%$ on suuri. Säästö $6000\,\text{kWh}$ on suurempi kuin parannuksissa B ($3600\,\text{kWh}$) ja C ($4500\,\text{kWh}$).
++$$. Eniten säästää A, ja $\Delta E_\text{laitos} = \dfrac{0{,}50 \cdot 2{,}4\,\text{kW} \cdot 5000\,\text{h}}{0{,}80} = \dfrac{6{,}0\,\text{MWh}}{0{,}80} = 7{,}5\,\text{MWh}$
++**Vastaus:** $7{,}5\,\text{MWh}$, kaksi merkitsevää numeroa kuten häviötehossa $2{,}4\,\text{kW}$. Valinta: ulkoseinien eristys. Seinien häviöteho on suurin ja vähennys $50\,\%$ on suuri. Säästö $6000\,\text{kWh}$ on suurempi kuin parannuksissa B ($3600\,\text{kWh}$) ja C ($4500\,\text{kWh}$).
+ 
+-Laitoksen lisäsäästö on tämän mallin tulos. Se seuraa oletuksesta, että verkon häviö on aina $9{,}0\,\%$ lähtevästä energiasta. Oikean putken häviö riippuu pääasiassa putken lämpötilasta eikä juuri yhden talon tarpeesta. Siksi lisäsäästö voi käytännössä olla pienempi. Mallissa laitoksen säästö on suurempi kuin talon säästö, koska talon tarvitsema lämpö kulkee verkon läpi. Kun talo tarvitsee $6{,}0\,\text{MWh}$ vähemmän, laitos säästää myös sen osan, joka muuten häviäisi matkalla. Parannus kannattaa kohdistaa suurimpaan häviöön. Päätökseen vaikuttavat todellisuudessa myös hinta ja vaikutus asumiseen.
++Laitoksen lisäsäästö on tämän mallin tulos. Se seuraa oletuksesta, että verkon häviö on aina $20\,\%$ lähtevästä energiasta. Oikean putken häviö riippuu pääasiassa putken lämpötilasta eikä juuri yhden talon tarpeesta. Siksi lisäsäästö voi käytännössä olla pienempi. Mallissa laitoksen säästö on suurempi kuin talon säästö, koska talon tarvitsema lämpö kulkee verkon läpi. Kun talo tarvitsee $6{,}0\,\text{MWh}$ vähemmän, laitos säästää myös sen osan, joka muuten häviäisi matkalla. Parannus kannattaa kohdistaa suurimpaan häviöön. Päätökseen vaikuttavat todellisuudessa myös hinta ja vaikutus asumiseen.
+ 
+ **Järkevyys:** Se osa säästöstä, joka on verkon häviötä, on $$
+ \begin{aligned}
+-&6{,}593\,\text{MWh} - 6{,}0\,\text{MWh} \\
+-&= 0{,}593\,\text{MWh}
++&7{,}5\,\text{MWh} - 6{,}0\,\text{MWh} \\
++&= 1{,}5\,\text{MWh}
+ \end{aligned}
+-$$. Lisäksi $0{,}593\,\text{MWh} : 6{,}593\,\text{MWh} = 0{,}090 = 9{,}0\,\%$, kuten verkon häviö. Talon kokonaishäviöteho $8{,}0\,\text{kW}$ on yli $1{,}2\,\text{kW}$, joten säästö on järkevä osa siitä.
++$$. Lisäksi $1{,}5\,\text{MWh} : 7{,}5\,\text{MWh} = 0{,}20 = 20\,\%$, kuten verkon häviö. Talon kokonaishäviöteho $8{,}0\,\text{kW}$ on yli $1{,}2\,\text{kW}$, joten säästö on järkevä osa siitä.
+ 
+ ## fy2-7-L3-05
+ **Annettu:** taulukosta jaksojen kestot $7$, $5$, $7$ ja $5\,\text{h}$, syöttötehot $18$, $42$, $50$ ja $66\,\text{MW}$ sekä häviöosuudet $1{,}5\,\%$, $3{,}5\,\%$, $4{,}2\,\%$ ja $5{,}5\,\%$
+diff --git a/fysiikkalabra/content/fi-easy/FY2/fy2-8/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY2/fy2-8/exercises/exercises.json
+index ad83f841c..616933f3b 100644
+--- a/fysiikkalabra/content/fi-easy/FY2/fy2-8/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY2/fy2-8/exercises/exercises.json
+@@ -141,8 +141,8 @@
+       "id": "fy2-8-L2-02",
+       "level": 2,
+       "core": true,
+-      "text": "Esimerkkitalous käyttää sähköä $3600\\,\\text{kWh}$ vuodessa. Sähkö tuotettiin ensin kivihiilellä ($820\\,\\text{g/kWh}$), mutta talous siirtyy ostamaan tuulisähköä ($12\\,\\text{g/kWh}$). Kuinka monta tonnia hiilidioksidiekvivalenttia vuosittaiset päästöt pienenevät? Anna vastaus tonneina.",
+-      "answer": 2.9,
++      "text": "Esimerkkitalous käyttää sähköä $3600\\,\\text{kWh}$ vuodessa. Sähkö tuotettiin ensin kivihiilellä ($820\\,\\text{g/kWh}$), mutta talous siirtyy ostamaan kattopaneeleilla tuotettua sähköä ($41\\,\\text{g/kWh}$). Kuinka monta tonnia hiilidioksidiekvivalenttia vuosittaiset päästöt pienenevät? Anna vastaus tonneina.",
++      "answer": 2.8044,
+       "unit": "t",
+       "tolerance": 0.02
+     },
+@@ -552,15 +552,15 @@
+     {
+       "id": "fy2-8-L3-04",
+       "level": 3,
+-      "text": "Taulukossa on ilmakehän hiilidioksidipitoisuus $c$ eri vuosina (NOAA:n Mauna Loan mittausaseman vuosikeskiarvot, pyöristetty kokonaisiksi ppm-arvoiksi).\n\na) Laske pitoisuuden keskimääräinen kasvunopeus kullakin kahdenkymmenen vuoden jaksolla.\n\nb) Ennusta pitoisuus vuonna $2040$ suoralla. Suora jatkuu pisteestä $2020$ viimeisen jakson ($2000$–$2020$) kasvunopeudella. Anna ennuste yksikössä ppm.\n\nc) Vertaa ennustetta ennusteeseen, jonka saisit koko aineiston kasvunopeudella ($1960$–$2020$). Perustele, kumpi ennuste on uskottavampi ja kuinka pitkälle suoraan mallina voi luottaa.",
++      "text": "Taulukossa on ilmakehän hiilidioksidipitoisuus $c$ eri vuosina (NOAA:n Mauna Loan mittausaseman vuosikeskiarvot, pyöristetty kokonaisiksi ppm-arvoiksi).\n\na) Laske pitoisuuden keskimääräinen kasvunopeus kullakin kahdenkymmenen vuoden jaksolla.\n\nb) Ennusta pitoisuus vuonna $2040$ suoralla. Suora jatkuu pisteestä $2020$ viimeisen jakson ($2000$–$2020$) kasvunopeudella. Anna ennuste yksikössä ppm.\n\nc) Vertaa ennustetta ennusteeseen, jonka saisit koko aineiston kasvunopeudella ($1960$–$2020$). Perustele, kumpi ennuste on uskottavampi ja kuinka pitkälle suoraan mallina voi luottaa.\n\nKirjoita vastauskenttään, kuinka paljon pitoisuus kasvaa kohdan b) ennusteessa vuodesta $2020$ vuoteen $2040$. Käytä yksikköä ppm.",
+       "kind": [
+         "data",
+         "model",
+         "reasoning"
+       ],
+-      "answer": 458,
++      "answer": 44,
+       "unit": "ppm",
+-      "tolerance": 0.01,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Ilmakehän hiilidioksidipitoisuus, Mauna Loa (NOAA)",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi-easy/FY2/fy2-8/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY2/fy2-8/exercises/solutions.md
+index 41811758d..57ae8709d 100644
+--- a/fysiikkalabra/content/fi-easy/FY2/fy2-8/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY2/fy2-8/exercises/solutions.md
+@@ -61,25 +61,25 @@ $$. Tämä on lähellä tulosta. Päästö on vain vajaa neljännes kilogrammaa
+ **Järkevyys:** Pyöristetyillä luvuilla $200\,\text{g/kWh} \cdot 2 \cdot 10^{6}\,\text{kWh} = 4 \cdot 10^{8}\,\text{g} = 4 \cdot 10^{8} \cdot 10^{-6}\,\text{t} = 400\,\text{t}$. Tämä on lähellä tulosta. Biomassalla kilowattitunnista syntyy $0{,}23\,\text{kg}$. Kaksi miljoonaa kilowattituntia antaa $0{,}23\,\text{kg} \cdot 2 \cdot 10^{6} = 460\,000\,\text{kg} = 460\,000 \cdot 0{,}001\,\text{t} = 460\,\text{t}$.
+ 
+ ## fy2-8-L2-02
+-**Annettu:** energia $E = 3600\,\text{kWh}$; kivihiilen $e_1 = 820\,\text{g/kWh}$ ja tuulivoiman $e_2 = 12\,\text{g/kWh}$
++**Annettu:** energia $E = 3600\,\text{kWh}$; kivihiilen $e_1 = 820\,\text{g/kWh}$ ja kattopaneelien $e_2 = 41\,\text{g/kWh}$
+ **Kysytty:** päästöjen pieneneminen $m_1 - m_2$ tonneina
+ **Periaate:** Energian määrä pysyy samana. Vain tuotantotapa vaihtuu. Päästöjen pieneneminen on vanhan ja uuden päästön erotus. Kummankin päästö on kerroin kertaa energia.
+ **Kaava:** $m_1 = e_1 \cdot E$ ja $m_2 = e_2 \cdot E$, joten $m_1 - m_2 = e_1 \cdot E - e_2 \cdot E = (e_1 - e_2) \cdot E$
+ **Muunnokset:** Kilowattitunnit supistuvat, joten tulos tulee grammoina. Lopuksi $1\,\text{g} = 10^{-6}\,\text{t}$.
+ **Sijoitus:** $$
+ \begin{aligned}
+-m_1 - m_2 &= (820\,\text{g/kWh} - 12\,\text{g/kWh}) \\
++m_1 - m_2 &= (820\,\text{g/kWh} - 41\,\text{g/kWh}) \\
+ &\cdot 3600\,\text{kWh} \\
+-&= 808\,\text{g/kWh} \\
++&= 779\,\text{g/kWh} \\
+ &\cdot 3600\,\text{kWh} \\
+-&= 2\,908\,800\,\text{g} \\
+-&= 2\,908\,800 \\
++&= 2\,804\,400\,\text{g} \\
++&= 2\,804\,400 \\
+ &\cdot 10^{-6}\,\text{t} \\
+-&= 2{,}9088\,\text{t}
++&= 2{,}8044\,\text{t}
+ \end{aligned}
+ $$
+-**Vastaus:** $2{,}9\,\text{t}$. Tuloksessa on kaksi merkitsevää numeroa, kuten kertoimissa $820\,\text{g/kWh}$ ja $12\,\text{g/kWh}$ (pyöristettyjä mediaaneja; energian $3600\,\text{kWh}$ nollat eivät kerro tarkkuutta).
+-**Järkevyys:** Kivihiilellä päästö on $820 \cdot 3600\,\text{g} = 2\,952\,000\,\text{g} = 2\,952\,000 \cdot 10^{-6}\,\text{t} \approx 2{,}95\,\text{t}$ ja tuulella $12 \cdot 3600\,\text{g} = 43\,200\,\text{g} = 43\,200 \cdot 10^{-6}\,\text{t} \approx 0{,}043\,\text{t}$. Tuulella päästö on lähes nolla kivihiileen verrattuna. Säästö on siis lähes koko kivihiilen päästö.
++**Vastaus:** $2{,}8\,\text{t}$. Tuloksessa on kaksi merkitsevää numeroa, kuten kertoimissa $820\,\text{g/kWh}$ ja $41\,\text{g/kWh}$ (pyöristettyjä mediaaneja; energian $3600\,\text{kWh}$ nollat eivät kerro tarkkuutta).
++**Järkevyys:** Kivihiilellä päästö on $820 \cdot 3600\,\text{g} = 2\,952\,000\,\text{g} = 2\,952\,000 \cdot 10^{-6}\,\text{t} \approx 2{,}95\,\text{t}$ ja kattopaneeleilla $41 \cdot 3600\,\text{g} = 147\,600\,\text{g} = 147\,600 \cdot 10^{-6}\,\text{t} \approx 0{,}15\,\text{t}$. Kattopaneelien päästö on vain $5\,\%$ kivihiilen päästöstä. Säästö on siis hieman pienempi kuin kivihiilen päästö.
+ 
+ ## fy2-8-L2-03
+ **Annettu:** päästö $m = 12\,\text{t}$; maakaasun päästökerroin $e = 490\,\text{g/kWh}$
+@@ -210,7 +210,7 @@ c(2040) &= 414\,\text{ppm} \\
+ \end{aligned}
+ $$
+ c) Koko aineiston kasvunopeus on $k = (414 - 317)\,\text{ppm} : 60\,\text{a} = 97\,\text{ppm} : 60\,\text{a} \approx 1{,}6\,\text{ppm/a}$, ja ennuste on $414\,\text{ppm} + 1{,}6\,\text{ppm/a} \cdot 20\,\text{a} \approx 414\,\text{ppm} + 32\,\text{ppm} = 446\,\text{ppm}$.
+-**Vastaus:** b) Ennuste vuodelle $2040$ on noin $458\,\text{ppm}$. Tuloksessa on kolme merkitsevää numeroa. c) Koko aineiston suora antaisi noin $446\,\text{ppm}$ eli $12\,\text{ppm}$ vähemmän.
++**Vastaus:** b) Pitoisuus kasvaa $44\,\text{ppm}$. Ennuste vuodelle $2040$ on siis noin $458\,\text{ppm}$. c) Koko aineiston suora antaisi noin $446\,\text{ppm}$ eli $12\,\text{ppm}$ vähemmän.
+ **Järkevyys:** Viimeisen jakson muutos $44\,\text{ppm}$ on kaksi kertaa ensimmäisen jakson muutos $22\,\text{ppm}$. Ennuste $458\,\text{ppm}$ on suurempi kuin nykyinen $414\,\text{ppm}$. Näin pitää olla, kun pitoisuus kasvaa.
+ **Johtopäätös:** Taulukon pisteet eivät ole samalla suoralla. Kasvunopeus on kasvanut joka jaksolla ($1{,}1$, $1{,}6$ ja $2{,}2\,\text{ppm/a}$), eli kasvu kiihtyy. Siksi koko aineiston keskimääräinen kasvunopeus aliarvioi nykyistä kasvua. Viimeisen jakson suora on uskottavampi ennuste. Sekin voi silti aliarvioida, jos kasvu jatkaa kiihtymistä.
+ 
+diff --git a/fysiikkalabra/content/fi/FY2/fy2-2/exercises/exercises.json b/fysiikkalabra/content/fi/FY2/fy2-2/exercises/exercises.json
+index e978e70e3..c48f64bac 100644
+--- a/fysiikkalabra/content/fi/FY2/fy2-2/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY2/fy2-2/exercises/exercises.json
+@@ -310,7 +310,8 @@
+       "text": "Suomessa kulutetaan sähköenergiaa keskimäärin noin $790\\,\\text{TJ}$ vuorokaudessa (Tilastokeskuksen vuoden 2023 tiedoista laskettu). Olkiluoto 3 -ydinvoimalayksikkö tuottaa vuorokaudessa sähköenergiaa $140\\,\\text{TJ}$. Kuinka monta samanlaista yksikköä tarvittaisiin vähintään, jotta niiden tuotanto kattaisi koko kulutuksen? Anna vastaus kokonaislukuna.",
+       "answer": 6,
+       "unit": "kpl",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy2-2-L3-02",
+diff --git a/fysiikkalabra/content/fi/FY2/fy2-3/exercises/exercises.json b/fysiikkalabra/content/fi/FY2/fy2-3/exercises/exercises.json
+index 486fa5205..e89c6c297 100644
+--- a/fysiikkalabra/content/fi/FY2/fy2-3/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY2/fy2-3/exercises/exercises.json
+@@ -180,7 +180,7 @@
+       ],
+       "answer": 1.96,
+       "unit": "kWh",
+-      "tolerance": 0.02,
++      "tolerance": 0.03,
+       "data": {
+         "caption": "Laitteiden teho ja käyttöaika vuorokaudessa",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi/FY2/fy2-5/exercises/exercises.json b/fysiikkalabra/content/fi/FY2/fy2-5/exercises/exercises.json
+index d1acf50e5..1c31bbe22 100644
+--- a/fysiikkalabra/content/fi/FY2/fy2-5/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY2/fy2-5/exercises/exercises.json
+@@ -435,7 +435,7 @@
+       ],
+       "answer": 940,
+       "unit": "kg",
+-      "tolerance": 0.01,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Kolme kattilavaihtoehtoa",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi/FY2/fy2-5/exercises/solutions.md b/fysiikkalabra/content/fi/FY2/fy2-5/exercises/solutions.md
+index 358356400..cf7df71ca 100644
+--- a/fysiikkalabra/content/fi/FY2/fy2-5/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY2/fy2-5/exercises/solutions.md
+@@ -235,7 +235,7 @@ Hyötysuhteen lasku kasvattaa kulutusta, koska sama hyötyenergia pitää saada
+ **Periaate:** Malli: polttoaineesta vapautuva energia on $E_\text{sisään} = Hm$, ja siitä vain osa $\eta$ päätyy hyötyenergiaksi, $E_\text{hyöty} = \eta H m$. Massa on sitä suurempi, mitä pienempi on lämpöarvo ja hyötysuhde. Malli on yksinkertainen: kattilan hyötysuhteen oletetaan pysyvän vakiona.
+ **Kaava:** $E_\text{sisään} = Hm$ ja $\eta = \dfrac{E_\text{hyöty}}{E_\text{sisään}}$, joten $E_\text{hyöty} = \eta H m$ ja $m = \dfrac{E_\text{hyöty}}{\eta H}$; $\Delta m = m_\text{puu} - m_\text{pelletti} = \dfrac{E_\text{hyöty}}{\eta_\text{puu} H_\text{puu}} - \dfrac{E_\text{hyöty}}{\eta_\text{pelletti} H_\text{pelletti}}$
+ **Muunnokset:** Ei tarvita: energia on megajouleina ja lämpöarvot megajouleina kilogrammaa kohti. Prosentit ovat suhdelukuina $70\,\% = 0{,}70$, $85\,\% = 0{,}85$ ja $90\,\% = 0{,}90$.
+-**Sijoitus:** $m_\text{puu} = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg}$, $m_\text{pelletti} = \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 2491\,\text{kg}$ ja $m_\text{öljy} = \dfrac{36\,000\,\text{MJ}}{0{,}90 \cdot 40{,}6\,\tfrac{\text{MJ}}{\text{kg}}} = 985\,\text{kg}$. Erotus on $\Delta m = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} - \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg} - 2491\,\text{kg} = 938\,\text{kg}$.
++**Sijoitus:** $m_\text{puu} = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg}$, $m_\text{pelletti} = \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 2491\,\text{kg}$ ja $m_\text{öljy} = \dfrac{36\,000\,\text{MJ}}{0{,}90 \cdot 40{,}6\,\tfrac{\text{MJ}}{\text{kg}}} = 985\,\text{kg}$. Erotus on $\Delta m = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} - \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 3428{,}6\,\text{kg} - 2491{,}3\,\text{kg} = 937\,\text{kg}$.
+ **Vastaus:** vastauslaatikkoon kohdan b) tulos $940\,\text{kg}$.
+ 
+ a) Puuta kuluu $3400\,\text{kg}$, pellettejä $2500\,\text{kg}$ ja öljyä $990\,\text{kg}$.
+diff --git a/fysiikkalabra/content/fi/FY2/fy2-6/exercises/exercises.json b/fysiikkalabra/content/fi/FY2/fy2-6/exercises/exercises.json
+index 1e634ef59..4960c535c 100644
+--- a/fysiikkalabra/content/fi/FY2/fy2-6/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY2/fy2-6/exercises/exercises.json
+@@ -232,10 +232,10 @@
+         "data",
+         "reasoning"
+       ],
+-      "answer": 1.6,
++      "answer": 1.705,
+       "unit": "milj. t",
+       "tolerance": 0.02,
+-      "text": "Taulukossa on neljän sähköntuotantotavan päästökertoimet esimerkkiaineistona sekä voimalan käyttöikä. Päästökertoimet kuvaavat koko elinkaaren kasvihuonekaasupäästöjä hiilidioksidiekvivalentteina tuotettua sähkön kilowattituntia kohti. Esimerkkikaupunki käyttää sähköä $2{,}0\\,\\text{TWh}$ vuodessa.\n\na) Kuinka monta miljoonaa tonnia hiilidioksidiekvivalenttia vuodessa säästyisi elinkaaren päästöistä vuoden sähköntuotannolle kuuluvana osuutena, jos kaupungin sähkö tuotettaisiin kivihiilen sijasta tuulivoimalla? Käytä päästökertoimia ja muunna $1\\,\\text{t} = 10^{6}\\,\\text{g}$.\n\nb) Mikä tuotantotapa olisi päästöjen ja käyttöiän perusteella paras valinta? Mitä taulukko ei kerro, vaikka valinta pitäisi tehdä?",
++      "text": "Taulukossa on neljän sähköntuotantotavan päästökertoimet esimerkkiaineistona sekä voimalan käyttöikä. Päästökertoimet kuvaavat koko elinkaaren kasvihuonekaasupäästöjä hiilidioksidiekvivalentteina tuotettua sähkön kilowattituntia kohti. Esimerkkikaupunki käyttää sähköä $2{,}2\\,\\text{TWh}$ vuodessa.\n\na) Kuinka monta miljoonaa tonnia hiilidioksidiekvivalenttia vuodessa säästyisi elinkaaren päästöistä vuoden sähköntuotannolle kuuluvana osuutena, jos kaupungin sähkö tuotettaisiin kivihiilen sijasta aurinkosähköllä? Käytä päästökertoimia ja muunna $1\\,\\text{t} = 10^{6}\\,\\text{g}$.\n\nb) Mikä tuotantotapa olisi päästöjen ja käyttöiän perusteella paras valinta? Mitä taulukko ei kerro, vaikka valinta pitäisi tehdä?",
+       "data": {
+         "caption": "Tuotantotapojen elinkaaripäästöt ja käyttöikä",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi/FY2/fy2-6/exercises/solutions.md b/fysiikkalabra/content/fi/FY2/fy2-6/exercises/solutions.md
+index 6647a7789..706c5c8e3 100644
+--- a/fysiikkalabra/content/fi/FY2/fy2-6/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY2/fy2-6/exercises/solutions.md
+@@ -232,27 +232,27 @@ o_\text{C} &= 4{,}0\,\text{MW} : 12\,\text{MW} = 0{,}33
+ **Järkevyys:** Jos puisto B toimisi koko vuoden nimellisteholla, se tuottaisi $60\,\text{MW} \cdot 8760\,\text{h} = 525\,600\,\text{MWh} \approx 526\,\text{GWh}$, ja $150 : 526 = 0{,}29$. Kaikki osuudet ovat alle yksi ja noin kolmasosan luokkaa, kuten tuulivoimalle on tyypillistä, koska tuuli vaihtelee.
+ 
+ ## fy2-6-L2-07
+-**Annettu:** päästökertoimet kivihiili $820\,\text{g/kWh}$ ja tuulivoima $12\,\text{g/kWh}$, kaupungin sähkö $E = 2{,}0\,\text{TWh}$ vuodessa
+-**Kysytty:** elinkaaren päästöistä vuoden sähköntuotannolle kuuluva säästyvä päästö miljoonina tonneina hiilidioksidiekvivalenttia, kun kivihiili korvataan tuulivoimalla; paras valinta
+-**Periaate:** Päästö on päästökerroin kerrottuna tuotetulla energialla. Säästö on kivihiilen ja tuulivoiman päästöjen erotus, koska energia on molemmissa sama.
+-**Kaava:** $m = kE$, joten $\Delta m = m_\text{hiili} - m_\text{tuuli} = k_\text{hiili} E - k_\text{tuuli} E = (k_\text{hiili} - k_\text{tuuli})\, E$
+-**Muunnokset:** $2{,}0\,\text{TWh} = 2{,}0 \cdot 10^{9}\,\text{kWh}$. Lopuksi grammat tonneiksi: $1{,}616 \cdot 10^{12}\,\text{g} = 1{,}616 \cdot 10^{12} : 10^{6}\,\text{t} = 1{,}616 \cdot 10^{6}\,\text{t}$.
++**Annettu:** päästökertoimet kivihiili $820\,\text{g/kWh}$ ja aurinkosähkö $45\,\text{g/kWh}$, kaupungin sähkö $E = 2{,}2\,\text{TWh}$ vuodessa
++**Kysytty:** elinkaaren päästöistä vuoden sähköntuotannolle kuuluva säästyvä päästö miljoonina tonneina hiilidioksidiekvivalenttia, kun kivihiili korvataan aurinkosähköllä; paras valinta
++**Periaate:** Päästö on päästökerroin kerrottuna tuotetulla energialla. Säästö on kivihiilen ja aurinkosähkön päästöjen erotus, koska energia on molemmissa sama.
++**Kaava:** $m = kE$, joten $\Delta m = m_\text{hiili} - m_\text{aurinko} = k_\text{hiili} E - k_\text{aurinko} E = (k_\text{hiili} - k_\text{aurinko})\, E$
++**Muunnokset:** $2{,}2\,\text{TWh} = 2{,}2 \cdot 10^{9}\,\text{kWh}$. Lopuksi grammat tonneiksi: $1{,}705 \cdot 10^{12}\,\text{g} = 1{,}705 \cdot 10^{12} : 10^{6}\,\text{t} = 1{,}705 \cdot 10^{6}\,\text{t}$.
+ **Sijoitus:** $$
+ \begin{aligned}
+-\Delta m &= (820\,\text{g/kWh} - 12\,\text{g/kWh}) \\
+-&\cdot 2{,}0 \cdot 10^{9}\,\text{kWh} \\
+-&= 808\,\text{g/kWh} \cdot 2{,}0 \\
++\Delta m &= (820\,\text{g/kWh} - 45\,\text{g/kWh}) \\
++&\cdot 2{,}2 \cdot 10^{9}\,\text{kWh} \\
++&= 775\,\text{g/kWh} \cdot 2{,}2 \\
+ &\cdot 10^{9}\,\text{kWh} \\
+-&= 1{,}616 \cdot 10^{12}\,\text{g} \\
+-&= 1{,}616 \cdot 10^{6}\,\text{t}
++&= 1{,}705 \cdot 10^{12}\,\text{g} \\
++&= 1{,}705 \cdot 10^{6}\,\text{t}
+ \end{aligned}
+ $$
+-**Vastaus:** Noin $1{,}6$ miljoonaa tonnia hiilidioksidiekvivalenttia vuodessa, kaksi merkitsevää numeroa kuten energiassa $2{,}0\,\text{TWh}$.
++**Vastaus:** Noin $1{,}7$ miljoonaa tonnia hiilidioksidiekvivalenttia vuodessa, kaksi merkitsevää numeroa kuten energiassa $2{,}2\,\text{TWh}$.
+ 
+ Päästöjen ja käyttöiän perusteella paras valinta on ydinvoima: sen päästökerroin $12\,\text{g/kWh}$ on pienin (yhtä pieni kuin tuulivoimalla) ja käyttöikä $60\,\text{a}$ on pisin.
+ 
+ Taulukko ei kerro tehon säädettävyyttä, kustannuksia, sääriippuvuutta, maankäyttöä eikä jätteitä, jotka kaikki vaikuttavat valintaan. Esimerkiksi tuulivoima ja aurinkosähkö ovat sääriippuvaisia ja tarvitsevat säätövoimaa.
+-**Järkevyys:** Kivihiilen päästöt ovat $820 : 12 \approx 68$ kertaa tuulivoiman päästöt, joten lähes koko kivihiilen päästö $820\,\text{g/kWh} \cdot 2{,}0 \cdot 10^{9}\,\text{kWh} = 1{,}64 \cdot 10^{6}\,\text{t}$ säästyy, ja $1{,}616 : 1{,}64 = 0{,}99$.
++**Järkevyys:** Kivihiilen päästöt ovat $820 : 45 \approx 18$ kertaa aurinkosähkön päästöt, joten suurin osa kivihiilen päästöstä $820\,\text{g/kWh} \cdot 2{,}2 \cdot 10^{9}\,\text{kWh} = 1{,}804 \cdot 10^{6}\,\text{t}$ säästyy, ja $1{,}705 : 1{,}804 \approx 0{,}95$.
+ 
+ ## fy2-6-L3-01
+ **Annettu:** kulutus $11\,\text{GW}$, ydinvoima $3{,}5\,\text{GW}$, tuulivoiman nimellisteho $9{,}0\,\text{GW}$ ja toteutunut teho $4{,}0\,\%$ siitä
+diff --git a/fysiikkalabra/content/fi/FY2/fy2-7/exercises/exercises.json b/fysiikkalabra/content/fi/FY2/fy2-7/exercises/exercises.json
+index 02b88ddb8..49412a705 100644
+--- a/fysiikkalabra/content/fi/FY2/fy2-7/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY2/fy2-7/exercises/exercises.json
+@@ -448,12 +448,12 @@
+     {
+       "id": "fy2-7-L3-04",
+       "level": 3,
+-      "text": "Taulukossa on esimerkkiaineisto omakotitalon lämpöhäviöiden keskitehosta lämmityskauden aikana rakenneosittain. Talon lämpö tulee kaukolämpöverkosta, jonka häviö on $9{,}0\\,\\%$ lähtevästä energiasta. Oletetaan, että verkon häviö on $9{,}0\\,\\%$ lähtevästä energiasta myös parannuksen jälkeen. Lämmityskausi on $5000\\,\\text{h}$. Harkitaan kolmea parannusta: A) ulkoseinien eristys pienentää seinien häviötehoa $50\\,\\%$, B) ikkunoiden uusiminen pienentää ikkunoiden häviötehoa $40\\,\\%$ ja C) yläpohjan lisäeristys pienentää yläpohjan häviötehoa $60\\,\\%$.\n\na) Laske kunkin parannuksen talossa säästämä lämpöenergia lämmityskaudessa ja valitse eniten säästävä parannus.\n\nb) Kuinka paljon vähemmän energiaa lämpölaitoksen on syötettävä verkkoon lämmityskaudessa, kun talo toteuttaa tämän parannuksen? Anna vastaus megawattitunteina.\n\nc) Perustele kirjallisesti valintasi ja se, miksi lämpölaitoksen säästö on suurempi kuin talon säästö.",
++      "text": "Taulukossa on esimerkkiaineisto omakotitalon lämpöhäviöiden keskitehosta lämmityskauden aikana rakenneosittain. Talon lämpö tulee pienestä kaukolämpöverkosta, jonka häviö on $20\\,\\%$ lähtevästä energiasta. Oletetaan, että verkon häviö on $20\\,\\%$ lähtevästä energiasta myös parannuksen jälkeen. Lämmityskausi on $5000\\,\\text{h}$. Harkitaan kolmea parannusta: A) ulkoseinien eristys pienentää seinien häviötehoa $50\\,\\%$, B) ikkunoiden uusiminen pienentää ikkunoiden häviötehoa $40\\,\\%$ ja C) yläpohjan lisäeristys pienentää yläpohjan häviötehoa $60\\,\\%$.\n\na) Laske kunkin parannuksen talossa säästämä lämpöenergia lämmityskaudessa ja valitse eniten säästävä parannus.\n\nb) Kuinka paljon vähemmän energiaa lämpölaitoksen on syötettävä verkkoon lämmityskaudessa, kun talo toteuttaa tämän parannuksen? Anna vastaus megawattitunteina.\n\nc) Perustele kirjallisesti valintasi ja se, miksi lämpölaitoksen säästö on suurempi kuin talon säästö.",
+       "kind": [
+         "data",
+         "reasoning"
+       ],
+-      "answer": 6.6,
++      "answer": 7.5,
+       "unit": "MWh",
+       "tolerance": 0.02,
+       "data": {
+diff --git a/fysiikkalabra/content/fi/FY2/fy2-7/exercises/solutions.md b/fysiikkalabra/content/fi/FY2/fy2-7/exercises/solutions.md
+index b68c6c8df..2d5c3bb8a 100644
+--- a/fysiikkalabra/content/fi/FY2/fy2-7/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY2/fy2-7/exercises/solutions.md
+@@ -269,11 +269,11 @@ $$-kertaiseksi. Tulos on pienempi kuin $0{,}25\,\text{MW}$ mutta positiivinen, k
+ **Mallivastaus:** Väite on virheellinen, koska nopeus ei kerro häviöistä. Virta lämmittää johdinta, ja tämä lämpö ei tule käyttäjälle asti, joten perille tulee vähemmän energiaa kuin lähtee. Häviö ei ole energian katoamista: sähköenergiaa muuttuu johtimessa lämmöksi, joka siirtyy ympäristöön. Sähköverkossa häviää noin $4\,\%$ lähtevästä energiasta, ja siksi korkea jännite, joka pienentää virtaa, vähentää häviötä.
+ 
+ ## fy2-7-L3-04
+-**Annettu:** taulukosta häviötehot: ulkoseinät $2{,}4\,\text{kW}$, yläpohja $1{,}5\,\text{kW}$, ikkunat $1{,}8\,\text{kW}$; vähennykset $50\,\%$, $60\,\%$ ja $40\,\%$; kaukolämpöverkon häviö $9{,}0\,\%$ lähtevästä energiasta; aika $t = 5000\,\text{h}$
++**Annettu:** taulukosta häviötehot: ulkoseinät $2{,}4\,\text{kW}$, yläpohja $1{,}5\,\text{kW}$, ikkunat $1{,}8\,\text{kW}$; vähennykset $50\,\%$, $60\,\%$ ja $40\,\%$; kaukolämpöverkon häviö $20\,\%$ lähtevästä energiasta; aika $t = 5000\,\text{h}$
+ **Kysytty:** parhaan parannuksen lämpölaitoksella säästämä energia megawattitunteina; valinnan perustelu
+ **Periaate:** Parannus pienentää häviötehoa tietyn osuuden, ja energia saadaan tehosta ja ajasta. Talon säästö on perille tulevaa lämpöä. Verkon häviö lasketaan lähtevästä energiasta, joten lämpölaitoksen säästö on talon säästö jaettuna hyötysuhteella.
+ **Kaava:** $\Delta P = r\, P_\text{häviö}$, $\Delta E_\text{talo} = \Delta P\, t$ ja $\eta = \dfrac{E_\text{perille}}{E_\text{lähtö}}$, joten $\Delta E_\text{laitos} = \dfrac{\Delta E_\text{talo}}{\eta} = \dfrac{r\, P_\text{häviö}\, t}{\eta}$
+-**Muunnokset:** $\eta = 100\,\% - 9{,}0\,\% = 91{,}0\,\% = 0{,}910$ ja $r$ on vähennys desimaalilukuna, esimerkiksi $50\,\% = 0{,}50$. Kilowatti kertaa tunti on suoraan kilowattitunti, ja $1000\,\text{kWh} = 1\,\text{MWh}$.
++**Muunnokset:** $\eta = 100\,\% - 20\,\% = 80\,\% = 0{,}80$ ja $r$ on vähennys desimaalilukuna, esimerkiksi $50\,\% = 0{,}50$. Kilowatti kertaa tunti on suoraan kilowattitunti, ja $1000\,\text{kWh} = 1\,\text{MWh}$.
+ **Sijoitus:** A: $\Delta P = 0{,}50 \cdot 2{,}4\,\text{kW} = 1{,}2\,\text{kW}$ ja $\Delta E_\text{talo} = 1{,}2\,\text{kW} \cdot 5000\,\text{h} = 6000\,\text{kWh}$. B: $$
+ \begin{aligned}
+ &0{,}40 \cdot 1{,}8\,\text{kW} \cdot 5000\,\text{h} \\
+@@ -284,17 +284,17 @@ $$. C: $$
+ &0{,}60 \cdot 1{,}5\,\text{kW} \cdot 5000\,\text{h} \\
+ &= 4500\,\text{kWh}
+ \end{aligned}
+-$$. Eniten säästää A, ja $\Delta E_\text{laitos} = \dfrac{0{,}50 \cdot 2{,}4\,\text{kW} \cdot 5000\,\text{h}}{0{,}910} = \dfrac{6{,}0\,\text{MWh}}{0{,}910} = 6{,}593\,\text{MWh}$
+-**Vastaus:** $6{,}6\,\text{MWh}$, kaksi merkitsevää numeroa kuten häviötehossa $2{,}4\,\text{kW}$. Valinta: ulkoseinien eristys, koska seinien häviöteho on suurin ja sen vähennys $50\,\%$ on suuri, joten säästö $6000\,\text{kWh}$ ohittaa parannukset B ($3600\,\text{kWh}$) ja C ($4500\,\text{kWh}$).
++$$. Eniten säästää A, ja $\Delta E_\text{laitos} = \dfrac{0{,}50 \cdot 2{,}4\,\text{kW} \cdot 5000\,\text{h}}{0{,}80} = \dfrac{6{,}0\,\text{MWh}}{0{,}80} = 7{,}5\,\text{MWh}$
++**Vastaus:** $7{,}5\,\text{MWh}$, kaksi merkitsevää numeroa kuten häviötehossa $2{,}4\,\text{kW}$. Valinta: ulkoseinien eristys, koska seinien häviöteho on suurin ja sen vähennys $50\,\%$ on suuri, joten säästö $6000\,\text{kWh}$ ohittaa parannukset B ($3600\,\text{kWh}$) ja C ($4500\,\text{kWh}$).
+ 
+-Laitoksen lisäsäästö on tämän mallin tulos: se seuraa oletuksesta, että verkon häviö on aina $9{,}0\,\%$ lähtevästä energiasta. Todellisen putken häviö riippuu pääasiassa sen lämpötilasta eikä juuri yhden talon tarpeesta, joten käytännössä lisäsäästö voi olla pienempi. Mallissa laitoksen säästö on suurempi kuin talon säästö, koska talon tarvitsema lämpö kulkee verkon läpi: kun talo tarvitsee $6{,}0\,\text{MWh}$ vähemmän, laitos säästää myös sen matkalla häviävän osan. Parannus kannattaa kohdistaa suurimpaan häviöön, ja päätökseen vaikuttavat todellisuudessa myös hinta ja vaikutus asumiseen.
++Laitoksen lisäsäästö on tämän mallin tulos: se seuraa oletuksesta, että verkon häviö on aina $20\,\%$ lähtevästä energiasta. Todellisen putken häviö riippuu pääasiassa sen lämpötilasta eikä juuri yhden talon tarpeesta, joten käytännössä lisäsäästö voi olla pienempi. Mallissa laitoksen säästö on suurempi kuin talon säästö, koska talon tarvitsema lämpö kulkee verkon läpi: kun talo tarvitsee $6{,}0\,\text{MWh}$ vähemmän, laitos säästää myös sen matkalla häviävän osan. Parannus kannattaa kohdistaa suurimpaan häviöön, ja päätökseen vaikuttavat todellisuudessa myös hinta ja vaikutus asumiseen.
+ 
+ **Järkevyys:** Verkon häviön osuus säästöstä on $$
+ \begin{aligned}
+-&6{,}593\,\text{MWh} - 6{,}0\,\text{MWh} \\
+-&= 0{,}593\,\text{MWh}
++&7{,}5\,\text{MWh} - 6{,}0\,\text{MWh} \\
++&= 1{,}5\,\text{MWh}
+ \end{aligned}
+-$$, ja $0{,}593\,\text{MWh} : 6{,}593\,\text{MWh} = 0{,}090 = 9{,}0\,\%$, kuten verkon häviö. Talon kokonaishäviöteho $8{,}0\,\text{kW}$ on yli $1{,}2\,\text{kW}$, joten säästö on järkevä osa siitä.
++$$, ja $1{,}5\,\text{MWh} : 7{,}5\,\text{MWh} = 0{,}20 = 20\,\%$, kuten verkon häviö. Talon kokonaishäviöteho $8{,}0\,\text{kW}$ on yli $1{,}2\,\text{kW}$, joten säästö on järkevä osa siitä.
+ 
+ ## fy2-7-L3-05
+ **Annettu:** taulukosta jaksojen kestot $7$, $5$, $7$ ja $5\,\text{h}$, syöttötehot $18$, $42$, $50$ ja $66\,\text{MW}$ sekä häviöosuudet $1{,}5\,\%$, $3{,}5\,\%$, $4{,}2\,\%$ ja $5{,}5\,\%$
+diff --git a/fysiikkalabra/content/fi/FY2/fy2-8/exercises/exercises.json b/fysiikkalabra/content/fi/FY2/fy2-8/exercises/exercises.json
+index 153cdd827..0fa3d8ad5 100644
+--- a/fysiikkalabra/content/fi/FY2/fy2-8/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY2/fy2-8/exercises/exercises.json
+@@ -141,8 +141,8 @@
+       "id": "fy2-8-L2-02",
+       "level": 2,
+       "core": true,
+-      "text": "Esimerkkitalous käyttää sähköä $3600\\,\\text{kWh}$ vuodessa. Sähkö tuotettiin ensin kivihiilellä ($820\\,\\text{g/kWh}$), mutta talous siirtyy ostamaan tuulisähköä ($12\\,\\text{g/kWh}$). Kuinka monta tonnia hiilidioksidiekvivalenttia vuosittaiset päästöt pienenevät? Anna vastaus tonneina.",
+-      "answer": 2.9,
++      "text": "Esimerkkitalous käyttää sähköä $3600\\,\\text{kWh}$ vuodessa. Sähkö tuotettiin ensin kivihiilellä ($820\\,\\text{g/kWh}$), mutta talous siirtyy ostamaan kattopaneeleilla tuotettua sähköä ($41\\,\\text{g/kWh}$). Kuinka monta tonnia hiilidioksidiekvivalenttia vuosittaiset päästöt pienenevät? Anna vastaus tonneina.",
++      "answer": 2.8044,
+       "unit": "t",
+       "tolerance": 0.02
+     },
+@@ -552,15 +552,15 @@
+     {
+       "id": "fy2-8-L3-04",
+       "level": 3,
+-      "text": "Taulukossa on ilmakehän hiilidioksidipitoisuus $c$ eri vuosina (NOAA:n Mauna Loan mittausaseman vuosikeskiarvot, pyöristetty kokonaisiksi ppm-arvoiksi).\n\na) Laske pitoisuuden keskimääräinen kasvunopeus kullakin kahdenkymmenen vuoden jaksolla.\n\nb) Ennusta pitoisuus vuonna $2040$ suoralla, joka jatkaa viimeisen jakson ($2000$–$2020$) kasvunopeudella pisteestä $2020$. Anna ennuste yksikössä ppm.\n\nc) Vertaa ennustetta ennusteeseen, joka saataisiin koko aineiston kasvunopeudella ($1960$–$2020$), ja perustele, kumpi ennuste on uskottavampi ja kuinka pitkälle suoraan mallina voi luottaa.",
++      "text": "Taulukossa on ilmakehän hiilidioksidipitoisuus $c$ eri vuosina (NOAA:n Mauna Loan mittausaseman vuosikeskiarvot, pyöristetty kokonaisiksi ppm-arvoiksi).\n\na) Laske pitoisuuden keskimääräinen kasvunopeus kullakin kahdenkymmenen vuoden jaksolla.\n\nb) Ennusta pitoisuus vuonna $2040$ suoralla, joka jatkaa viimeisen jakson ($2000$–$2020$) kasvunopeudella pisteestä $2020$. Anna ennuste yksikössä ppm.\n\nc) Vertaa ennustetta ennusteeseen, joka saataisiin koko aineiston kasvunopeudella ($1960$–$2020$), ja perustele, kumpi ennuste on uskottavampi ja kuinka pitkälle suoraan mallina voi luottaa.\n\nVastauskenttään tulee kohdan b) ennustettu kasvu vuodesta $2020$ vuoteen $2040$ yksikössä ppm.",
+       "kind": [
+         "data",
+         "model",
+         "reasoning"
+       ],
+-      "answer": 458,
++      "answer": 44,
+       "unit": "ppm",
+-      "tolerance": 0.01,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Ilmakehän hiilidioksidipitoisuus, Mauna Loa (NOAA)",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi/FY2/fy2-8/exercises/solutions.md b/fysiikkalabra/content/fi/FY2/fy2-8/exercises/solutions.md
+index d554586f1..0ee3eab1e 100644
+--- a/fysiikkalabra/content/fi/FY2/fy2-8/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY2/fy2-8/exercises/solutions.md
+@@ -61,25 +61,25 @@ $$, lähellä tulosta. Päästö on vain vajaan neljänneskilon verran sadalta k
+ **Järkevyys:** Pyöristetyillä luvuilla $200\,\text{g/kWh} \cdot 2 \cdot 10^{6}\,\text{kWh} = 4 \cdot 10^{8}\,\text{g} = 4 \cdot 10^{8} \cdot 10^{-6}\,\text{t} = 400\,\text{t}$, lähellä tulosta. Biomassalla kilowattitunnista syntyy $0{,}23\,\text{kg}$, ja kaksi miljoonaa kilowattituntia antaa $0{,}23\,\text{kg} \cdot 2 \cdot 10^{6} = 460\,000\,\text{kg} = 460\,000 \cdot 0{,}001\,\text{t} = 460\,\text{t}$.
+ 
+ ## fy2-8-L2-02
+-**Annettu:** energia $E = 3600\,\text{kWh}$; kivihiilen $e_1 = 820\,\text{g/kWh}$ ja tuulivoiman $e_2 = 12\,\text{g/kWh}$
++**Annettu:** energia $E = 3600\,\text{kWh}$; kivihiilen $e_1 = 820\,\text{g/kWh}$ ja kattopaneelien $e_2 = 41\,\text{g/kWh}$
+ **Kysytty:** päästöjen pieneneminen $m_1 - m_2$ tonneina
+ **Periaate:** Energian määrä pysyy samana, vain tuotantotapa vaihtuu. Päästöjen pieneneminen on vanhan ja uuden päästön erotus, ja kummankin päästö on kerroin kertaa energia.
+ **Kaava:** $m_1 = e_1 \cdot E$ ja $m_2 = e_2 \cdot E$, joten $m_1 - m_2 = e_1 \cdot E - e_2 \cdot E = (e_1 - e_2) \cdot E$
+ **Muunnokset:** Kilowattitunnit supistuvat, joten tulos tulee grammoina. Lopuksi $1\,\text{g} = 10^{-6}\,\text{t}$.
+ **Sijoitus:** $$
+ \begin{aligned}
+-m_1 - m_2 &= (820\,\text{g/kWh} - 12\,\text{g/kWh}) \\
++m_1 - m_2 &= (820\,\text{g/kWh} - 41\,\text{g/kWh}) \\
+ &\cdot 3600\,\text{kWh} \\
+-&= 808\,\text{g/kWh} \\
++&= 779\,\text{g/kWh} \\
+ &\cdot 3600\,\text{kWh} \\
+-&= 2\,908\,800\,\text{g} \\
+-&= 2\,908\,800 \\
++&= 2\,804\,400\,\text{g} \\
++&= 2\,804\,400 \\
+ &\cdot 10^{-6}\,\text{t} \\
+-&= 2{,}9088\,\text{t}
++&= 2{,}8044\,\text{t}
+ \end{aligned}
+ $$
+-**Vastaus:** $2{,}9\,\text{t}$, kaksi merkitsevää numeroa kuten kertoimissa $820\,\text{g/kWh}$ ja $12\,\text{g/kWh}$ (pyöristettyjä mediaaneja; energian $3600\,\text{kWh}$ nollat eivät kerro tarkkuutta).
+-**Järkevyys:** Kivihiilellä päästö on $820 \cdot 3600\,\text{g} = 2\,952\,000\,\text{g} = 2\,952\,000 \cdot 10^{-6}\,\text{t} \approx 2{,}95\,\text{t}$ ja tuulella $12 \cdot 3600\,\text{g} = 43\,200\,\text{g} = 43\,200 \cdot 10^{-6}\,\text{t} \approx 0{,}043\,\text{t}$. Tuulella päästö on lähes nolla kivihiileen verrattuna, joten säästö on lähes koko kivihiilen päästö.
++**Vastaus:** $2{,}8\,\text{t}$, kaksi merkitsevää numeroa kuten kertoimissa $820\,\text{g/kWh}$ ja $41\,\text{g/kWh}$ (pyöristettyjä mediaaneja; energian $3600\,\text{kWh}$ nollat eivät kerro tarkkuutta).
++**Järkevyys:** Kivihiilellä päästö on $820 \cdot 3600\,\text{g} = 2\,952\,000\,\text{g} = 2\,952\,000 \cdot 10^{-6}\,\text{t} \approx 2{,}95\,\text{t}$ ja kattopaneeleilla $41 \cdot 3600\,\text{g} = 147\,600\,\text{g} = 147\,600 \cdot 10^{-6}\,\text{t} \approx 0{,}15\,\text{t}$. Kattopaneelien päästö on vain $5\,\%$ kivihiilen päästöstä, joten säästö on hieman pienempi kuin kivihiilen päästö.
+ 
+ ## fy2-8-L2-03
+ **Annettu:** päästö $m = 12\,\text{t}$; maakaasun päästökerroin $e = 490\,\text{g/kWh}$
+@@ -210,7 +210,7 @@ c(2040) &= 414\,\text{ppm} \\
+ \end{aligned}
+ $$
+ c) Koko aineiston kasvunopeus on $k = (414 - 317)\,\text{ppm} : 60\,\text{a} = 97\,\text{ppm} : 60\,\text{a} \approx 1{,}6\,\text{ppm/a}$, ja ennuste on $414\,\text{ppm} + 1{,}6\,\text{ppm/a} \cdot 20\,\text{a} \approx 414\,\text{ppm} + 32\,\text{ppm} = 446\,\text{ppm}$.
+-**Vastaus:** b) Ennuste vuodelle $2040$ on noin $458\,\text{ppm}$, kolme merkitsevää numeroa. c) Koko aineiston suora antaisi noin $446\,\text{ppm}$, eli $12\,\text{ppm}$ vähemmän.
++**Vastaus:** b) Pitoisuus kasvaa $44\,\text{ppm}$, joten ennuste vuodelle $2040$ on noin $458\,\text{ppm}$. c) Koko aineiston suora antaisi noin $446\,\text{ppm}$, eli $12\,\text{ppm}$ vähemmän.
+ **Järkevyys:** Viimeisen jakson muutos $44\,\text{ppm}$ on kaksi kertaa ensimmäisen jakson muutos $22\,\text{ppm}$. Ennuste $458\,\text{ppm}$ on suurempi kuin nykyinen $414\,\text{ppm}$, kuten kasvavan pitoisuuden pitääkin.
+ **Johtopäätös:** Taulukon pisteet eivät ole samalla suoralla, vaan kasvunopeus on kasvanut joka jaksolla ($1{,}1$, $1{,}6$ ja $2{,}2\,\text{ppm/a}$), eli kasvu kiihtyy. Siksi koko aineiston keskimääräinen kasvunopeus aliarvioi nykyistä kasvua, ja viimeisen jakson suora on uskottavampi ennuste.
+ 
+diff --git a/fysiikkalabra/lessons/FY2/fy2-6/answers.py b/fysiikkalabra/lessons/FY2/fy2-6/answers.py
+index 31a398320..0bd1af278 100644
+--- a/fysiikkalabra/lessons/FY2/fy2-6/answers.py
++++ b/fysiikkalabra/lessons/FY2/fy2-6/answers.py
+@@ -21,7 +21,7 @@ a["fy2-6-L2-03"] = 31e9 / 12e6              # nuclear 31·10^9 kWh : 12·10^6 kW
+ a["fy2-6-L2-04"] = 1.6e6 * h_year / 5000 / 1e6   # OL3 at full power 1,6·10^6 kW · 8760 h = 14,0·10^9 kWh; : 5000 kWh = 2,80·10^6 households (millions)
+ a["fy2-6-L2-05"] = round(100 * (20.0 / (32.0 + 14.0 + 20.0 + 14.0) - 1.5 / (22.0 + 16.0 + 1.5 + 28.5)))   # wind share 25 % - 2,2 % = 22,8 -> 23 percentage points
+ a["fy2-6-L2-06"] = 100 * 35e3 / 8760 / 12   # best farm C: 35 000 MWh : 8760 h = 4,0 MW of 12 MW = 33 % (A 32 %, B 29 %)
+-a["fy2-6-L2-07"] = (820 - 12) * 2.0e9 / 1e6 / 1e6   # (820 - 12) g/kWh · 2,0·10^9 kWh = 1,616·10^12 g = 1,616 million t
++a["fy2-6-L2-07"] = (820 - 45) * 2.2e9 / 1e6 / 1e6   # coal -> solar: (820 - 45) g/kWh · 2,2·10^9 kWh = 1,705·10^12 g = 1,705 million t
+ # Level 3: reasoning
+ a["fy2-6-L3-01"] = 11 - 3.5 - 0.040 * 9.0   # demand 11 GW - nuclear 3,5 GW - wind 4,0 % of 9,0 GW = 7,14 GW
+ a["fy2-6-L3-02"] = 0.90 / 0.33              # same rated 600 MW, same year: energy ratio = 0,90 : 0,33 = 2,727
+diff --git a/fysiikkalabra/lessons/FY2/fy2-7/answers.py b/fysiikkalabra/lessons/FY2/fy2-7/answers.py
+index b70bc02ef..ed8e2c6f5 100644
+--- a/fysiikkalabra/lessons/FY2/fy2-7/answers.py
++++ b/fysiikkalabra/lessons/FY2/fy2-7/answers.py
+@@ -33,7 +33,7 @@ a["fy2-7-L1-08"] = 800 - 728                          # power sent 800 kW, deliv
+ a["fy2-7-L2-05"] = (2650 - 2395) / 2650 * 100         # sent 820+760+640+430 = 2650 MWh, delivered 745+692+577+381 = 2395 MWh: 255/2650 = 9,62 %
+ a["fy2-7-L2-06"] = 0.25 / 4                           # loss power quarters when voltage doubles (16, 4,0, 1,0, 0,25 MW): 320 kV -> 0,0625 MW
+ E_house = 0.50 * 2.4 * 5000                           # option A: walls 2,4 kW cut 50 % = 1,2 kW for 5000 h = 6000 kWh (B 3600, C 4500)
+-a["fy2-7-L3-04"] = E_house / 0.910 / 1000             # plant must send 6,0 MWh : 0,910 = 6,593 MWh less
++a["fy2-7-L3-04"] = E_house / 0.80 / 1000              # plant must send 6,0 MWh : 0,80 = 7,5 MWh less
+ E_in = 7 * 18 + 5 * 42 + 7 * 50 + 5 * 66              # energy sent in a day: 126 + 210 + 350 + 330 = 1016 MWh
+ E_lo = 0.015 * 7 * 18 + 0.035 * 5 * 42 + 0.042 * 7 * 50 + 0.055 * 5 * 66   # losses 1,89 + 7,35 + 14,70 + 18,15 = 42,09 MWh
+ a["fy2-7-L3-05"] = E_lo / E_in * 100                  # 42,09 / 1016 = 4,14 %
+diff --git a/fysiikkalabra/lessons/FY2/fy2-8/answers.py b/fysiikkalabra/lessons/FY2/fy2-8/answers.py
+index 08aad6517..c97a19a13 100644
+--- a/fysiikkalabra/lessons/FY2/fy2-8/answers.py
++++ b/fysiikkalabra/lessons/FY2/fy2-8/answers.py
+@@ -13,7 +13,7 @@ a["fy2-8-L1-04"] = e_kaasu / e_katto                  # same energy, gas vs roof
+ a["fy2-8-L1-05"] = e_kaasu * 2.4 / 1e3                 # gas, laundry, e read off fy2-8/emissions: m = 490 · 2,4 kWh = 1176 g -> 1,2 kg
+ # Level 2: a conversion or a rearrangement
+ a["fy2-8-L2-01"] = e_biomassa * 2.0e6 / 1e6            # biomass, 2,0 GWh = 2,0·10^6 kWh: m = 230 · 2,0·10^6 g = 4,6·10^8 g -> 460 t
+-a["fy2-8-L2-02"] = (e_kivihiili - e_tuuli) * 3600 / 1e6   # switch coal -> wind, 3600 kWh: saving (820 − 12) · 3600 g = 2 908 800 g -> 2,9 t
++a["fy2-8-L2-02"] = (e_kivihiili - e_katto) * 3600 / 1e6   # switch coal -> rooftop PV, 3600 kWh: saving (820 − 41) · 3600 g = 2 804 400 g -> 2,8 t
+ a["fy2-8-L2-03"] = 12e6 / e_kaasu                      # 12 t = 12·10^6 g; E = m / e = 12·10^6 g / (490 g/kWh) = 24 490 kWh -> 24 000 kWh
+ a["fy2-8-L2-04"] = 69 * 3.6                            # petrol 69 g/MJ · 3,6 MJ/kWh = 248,4 g/kWh -> 250 g/kWh
+ # Level 3: reasoning or an unfamiliar context
+@@ -31,7 +31,7 @@ a["fy2-8-L2-05"] = (414 - 380) / (2020 - 2005)          # CO2 data (NOAA, rounde
+ m10, m20 = 30 + 12 + 10 + 6 + 3, 18 + 10 + 9 + 6 + 2   # sector data: totals 61 Mt and 45 Mt
+ a["fy2-8-L2-06"] = (m10 - m20) / m10 * 100             # reduction 16 / 61 = 26,2 % -> 26 %
+ k_viim = (414 - 370) / 20                                # last period 2000-2020: 2,2 ppm/a (earlier: 1,1 and 1,55)
+-a["fy2-8-L3-04"] = 414 + k_viim * 20                    # forecast 2040: 414 + 44 = 458 ppm (whole-data slope 97/60 gives 446)
++a["fy2-8-L3-04"] = k_viim * 20                          # forecast increase 2020-2040: 2,2 ppm/a · 20 a = 44 ppm, 414 + 44 = 458 ppm (whole-data slope 97/60 gives 32 ppm, 446)
+ m_nyt = (820 * 40 + 490 * 30 + 230 * 20 + 12 * 10) * 1e6 / 1e6   # g/kWh · GWh -> t: 52 220 t
+ m_uusi = (490 * 40 + 230 * 20 + 12 * 40) * 1e6 / 1e6            # coal -> 30 GWh wind + 10 GWh gas: 24 680 t
+ a["fy2-8-L3-05"] = (m_nyt - m_uusi) / m_nyt * 100       # reduction 27 540 / 52 220 = 52,7 % -> 53 %
