@@ -189,9 +189,9 @@ def _mo_fotoni(f):
 def _mo_valosahko(f):
     f.rect(6, 52, 132, 12, "#adb5bd", INK, 2, 1)
     for x in range(14, 132, 14): f.line(x, 64, x - 5, 70, MUTED, 1.5, cap="round")
-    _sine(f, 14, 14 + 44, 20, 5, 18, COLD, 2)
-    f.path("M58,20 l-7,-4 l0,8 z", COLD)
-    _t(f, 22, 6, r"hf", INK, "start", 20)
+    f.add('<g transform="translate(38,14) rotate(42)">'); _sine(f, 0, 46, 0, 5, 18, COLD, 2)   # the light meets the metal
+    f.path("M54,0 l-8,-4 l0,8 z", COLD); f.add("</g>")
+    _t(f, 12, 18, r"hf", INK, "start", 20)
     f.circle(96, 40, 6, COLD_LIGHT, VELOCITY, 2); f.line(93, 40, 99, 40, INK, 2)
     _arr(f, 96, 33, 96, 8, VELOCITY, "motion"); _t(f, 104, 10, r"E_\text{k}", VELOCITY, "start", 20)
     _t(f, 118, 46, r"W", INK, "start", 8)

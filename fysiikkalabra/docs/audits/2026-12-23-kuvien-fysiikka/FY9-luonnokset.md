@@ -3,9 +3,9 @@
 Luonnokset perustuvat kuvien fysiikan tarkistukseen 23.12.2026 (raportti `FY7-9.md`, haara `claude/kuvien-fysiikka-fy7-9`). Opettaja ei ole vielä hyväksynyt näitä. Vasemmalla kuva ennen, oikealla luonnos.
 Kaikki parit yhdellä arkilla: [FY9-luonnokset-arkki.webp](FY9-luonnokset-arkki.webp)
 
-Kohdat 9.1, 9.2, 9.4 ja 9.5 ovat virheitä, muut harhaanjohtavia. Kohdat 9.3, 9.7, 9.8, 9.10, 9.11 ja 9.12 ovat lopussa opettajan päätettävinä, eikä niistä ole luonnosta.
+Kohdat 9.1, 9.2, 9.4 ja 9.5 ovat virheitä, muut harhaanjohtavia. Kohdat 9.3, 9.7, 9.8, 9.10, 9.11 ja 9.12 ovat lopussa omana osanaan, koska niissä opettaja päättää, muutetaanko kuvaa.
 
-**Tiedekatselmointi:** PASS kaikissa 11 kohdassa, ei vakavia löydöksiä. Neljä pientä huomiota on otettu mukaan kohtiin 9.4, 9.15, 9.8 ja 9.11.
+**Tiedekatselmointi:** PASS kaikissa 11 kohdassa, ei vakavia löydöksiä. Pienet huomiot on otettu mukaan. 
 
 ## 9.1 Auto ja pyöräilijä (fy4-12, fy9-liike pankki)
 
@@ -49,7 +49,7 @@ Muutos: vaihtoteksti antaa pisteet ja suoran päätepisteet eikä kerro, että s
 
 Muutos: vaaka- ja pystyvoimat ovat omissa mittakaavoissaan, joten vaakanuolten summa osoittaa nyt eteenpäin: reki A 296,2 − 118,5 − 117,7 = +60 N ja reki B 118,5 − 78,5 = +40 N.
 
-**Tarvitsee jaetun muutoksen.** Kuva on piirretty muutoksella [FY9-fbdspec-erikseen.diff](FY9-fbdspec-erikseen.diff) (`scripts/fbdspec.py`), jota ei ole viety tähän haaraan. Muutos pitää viedä ensin yksin. Ilman sitä T₁:n kärki yltää reen B kylkeen. Muutos koskee vain kahden kappaleen kuvioita, joissa on `erikseen`; niitä on sisällössä vain tämä. Vertasin kaikki suomenkieliset voimakuviolohkot ennen ja jälkeen: yksikään muu ei muuttunut.
+**Tarvitsee jaetun muutoksen.** Kuva on piirretty muutoksella [FY9-fbdspec-erikseen.diff](FY9-fbdspec-erikseen.diff) (`scripts/fbdspec.py`), jota ei ole viety tähän haaraan. Muutos pitää viedä ensin yksin. Ilman sitä T₁:n kärki yltää reen B kylkeen. Muutos koskee vain kahden kappaleen kuvioita, joissa on `erikseen`; niitä on sisällössä vain tämä. Vertasin suomenkieliset voimakuviolohkot ennen ja jälkeen: yksikään muu ei muuttunut.
 
 ![9.4: ennen ja luonnos](kuvat/fy9-luonnos-reet.webp)
 
@@ -178,7 +178,7 @@ Muutos: ilmanvastus työntää auton etupintaa, ja vierimisvastus vaikuttaa tien
 
 ## 9.16 Geostationaarinen rata (fy9-ympyraliike)
 
-Muutos: Maa on piirretty pohjoisnavan suunnasta, ja kuvassa lukee katselusuunta. Antenni on noin 60. leveyspiirillä, joten se näkyy navan ja Maan reunan välissä. Kuva on piirretty kokonaan uudelleen. Tunnus "6 h myöhemmin" osuu ratakaareen ja Maan reunaan kuten ennenkin.
+Muutos: Maa on piirretty pohjoisnavan suunnasta, ja kuvassa lukee katselusuunta. Antenni on noin 60. leveyspiirillä, joten se näkyy navan ja Maan reunan välissä. Kuva on piirretty kokonaan uudelleen. Tunnus "6 h myöhemmin" on siirretty irti ratakaaresta ja Maasta ja pienennetty hieman, jotta se mahtuu.
 
 ![9.16: ennen ja luonnos](kuvat/fy9-luonnos-geo.webp)
 
@@ -218,21 +218,114 @@ Muutos: jokainen voima työntää ovea, ja nuolen kärki koskettaa ovea tai kahv
 - NYT: Ovi ylhäältä katsottuna. Vasemmalla on seinä ja sarana. Ovi lähtee saranasta oikealle vaakasuorana lautana. Kuvassa on kolme yhtä pitkää punaista voimanuolta. Voima F1 vaikuttaa kahvassa kohtisuoraan ovea vastaan. Voima F2 vaikuttaa lähellä saranaa, myös kohtisuoraan. Voima F3 vaikuttaa oven päässä oven suuntaisesti kohti saranaa. Katkoviivainen kaari näyttää, mihin suuntaan ovi aukeaa. Kuva on kaavakuva, eikä se ole mittakaavassa.
 - UUSI: Ovi ylhäältä katsottuna. Vasemmalla on seinä ja sarana. Ovi lähtee saranasta oikealle vaakasuorana lautana. Kuvassa on kolme yhtä pitkää punaista voimanuolta. Voima F1 vaikuttaa kahvassa kohtisuoraan ovea vastaan. Voima F2 vaikuttaa lähellä saranaa, myös kohtisuoraan. Voima F3 vaikuttaa oven päässä oven suuntaisesti kohti saranaa. Kaikki voimat työntävät ovea. Nuolten kärjet koskettavat ovea. Katkoviivainen kaari näyttää, mihin suuntaan ovi aukeaa. Kuva on kaavakuva, eikä se ole mittakaavassa.
 
-## Opettajan päätettävät
+# Päätettävien kohtien luonnokset
 
-Näistä ei ole luonnosta. Kaavioiden (9.7, 9.8, 9.10 ja 9.12) nykyinen muoto on hyväksytty, joten jokainen muutos tarvitsee uuden hyväksynnän.
+Opettaja ei ole vielä päättänyt näistä. Luonnokset on tehty suosituksen mukaan. Kaavioiden (9.7, 9.8, 9.10 ja 9.12) nykyinen muoto on hyväksytty (B 764), joten jokainen muutos tarvitsee uuden hyväksynnän. Parit yhdellä arkilla: [FY9-luonnokset-arkki-2.webp](FY9-luonnokset-arkki-2.webp)
 
-| Kohta | Asia | Suositus |
+**Tiedekatselmointi:** PASS kaikissa kuudessa kohdassa ja uudelleen piirretyissä kohdissa 9.4 ja 9.16, ei vakavia löydöksiä. Pienet huomiot kohdista 9.8 ja 9.11 on korjattu katselmoinnin jälkeen.
+
+## 9.3 Kova ja pehmeä puskuri (fy9-sailymislait, tehtävä)
+
+Muutos: uusi tehtäväversio `fy4-9/pysaytys-ilman`, josta puuttuu teksti "yhtä suuret pinta-alat". Teksti sulki pois molemmat väärät vaihtoehdot. Luvun fy4-9 teoriakuva ei muutu. Käyttö oli aiemmin kirjattu tarkoitukselliseksi, joten opettaja päättää.
+
+![9.3: ennen ja luonnos](kuvat/fy9-luonnos-puskurit.webp)
+
+**Vaihtoteksti, suomi**
+
+- NYT: Kuvaaja mittakaavassa, simulaation mallin arvoja: puskurin kärryyn kohdistaman voiman x-komponentti F_x newtoneina ajan funktiona, kun 1,0 kilogramman kärry pysähtyy nopeudesta 2,0 metriä sekunnissa. Kärry liikkuu positiiviseen suuntaan ja voima osoittaa negatiiviseen suuntaan, joten käyrät ovat vaaka-akselin alapuolella. Kova puskuri: voima on suurimmillaan miinus 80 newtonia ja törmäys kestää 0,039 sekuntia, kapea ja syvä käyrä. Pehmeä puskuri: voima on suurimmillaan vain miinus 20 newtonia, mutta törmäys kestää 0,157 sekuntia, matala ja leveä käyrä. Käyrien ja vaaka-akselin väliset alueet on varjostettu, ja ne ovat yhtä suuret: kummankin impulssi on miinus 2,0 newtonsekuntia.
+- UUSI: Kuvaaja mittakaavassa, simulaation mallin arvoja: puskurin kärryyn kohdistaman voiman x-komponentti F_x newtoneina ajan funktiona, kun 1,0 kilogramman kärry pysähtyy nopeudesta 2,0 metriä sekunnissa. Kärry liikkuu positiiviseen suuntaan ja voima osoittaa negatiiviseen suuntaan, joten käyrät ovat vaaka-akselin alapuolella. Kova puskuri: voima on suurimmillaan miinus 80 newtonia ja törmäys kestää 0,039 sekuntia, kapea ja syvä käyrä. Pehmeä puskuri: voima on suurimmillaan vain miinus 20 newtonia, mutta törmäys kestää 0,157 sekuntia, matala ja leveä käyrä. Käyrien ja vaaka-akselin väliset alueet on varjostettu.
+
+**Vaihtoteksti, englanti**
+
+- NYT: Graph to scale, model values of the simulation: the x component F_x of the force of the bumper on the cart in newtons as a function of time when a 1.0 kilogram cart stops from a velocity of 2.0 metres per second. The cart moves in the positive direction and the force points in the negative direction, so the curves are below the horizontal axis. Hard bumper: the force reaches minus 80 newtons and the collision lasts 0.039 seconds, a narrow and deep curve. Soft bumper: the force reaches only minus 20 newtons, but the collision lasts 0.157 seconds, a low and wide curve. The areas between the curves and the horizontal axis are shaded, and they are equal: each impulse is minus 2.0 newton seconds.
+- UUSI: Graph to scale, model values of the simulation: the x component F_x of the force of the bumper on the cart in newtons as a function of time when a 1.0 kilogram cart stops from a velocity of 2.0 metres per second. The cart moves in the positive direction and the force points in the negative direction, so the curves are below the horizontal axis. Hard bumper: the force reaches minus 80 newtons and the collision lasts 0.039 seconds, a narrow and deep curve. Soft bumper: the force reaches only minus 20 newtons, but the collision lasts 0.157 seconds, a low and wide curve. The areas between the curves and the horizontal axis are shaded.
+
+**Vaihtoteksti, selkosuomi**
+
+- NYT: Kuvaaja mittakaavassa, simulaation mallin arvoja. Kuvaajassa on puskurin kärryyn kohdistaman voiman x-komponentti F_x newtoneina ajan funktiona, kun 1,0 kilogramman kärry pysähtyy nopeudesta 2,0 metriä sekunnissa. Kärry liikkuu positiiviseen suuntaan, mutta voima osoittaa negatiiviseen suuntaan. Siksi käyrät ovat vaaka-akselin alapuolella. Kova puskuri: voima on suurimmillaan miinus 80 newtonia ja törmäys kestää 0,039 sekuntia. Käyrä on kapea ja syvä. Pehmeä puskuri: voima on suurimmillaan vain miinus 20 newtonia, mutta törmäys kestää 0,157 sekuntia. Käyrä on matala ja leveä. Käyrien ja vaaka-akselin väliset alueet on varjostettu. Ne ovat yhtä suuret: kummankin impulssi on miinus 2,0 newtonsekuntia.
+- UUSI: Kuvaaja mittakaavassa, simulaation mallin arvoja. Kuvaajassa on puskurin kärryyn kohdistaman voiman x-komponentti F_x newtoneina ajan funktiona, kun 1,0 kilogramman kärry pysähtyy nopeudesta 2,0 metriä sekunnissa. Kärry liikkuu positiiviseen suuntaan, mutta voima osoittaa negatiiviseen suuntaan. Siksi käyrät ovat vaaka-akselin alapuolella. Kova puskuri: voima on suurimmillaan miinus 80 newtonia ja törmäys kestää 0,039 sekuntia. Käyrä on kapea ja syvä. Pehmeä puskuri: voima on suurimmillaan vain miinus 20 newtonia, mutta törmäys kestää 0,157 sekuntia. Käyrä on matala ja leveä. Käyrien ja vaaka-akselin väliset alueet on varjostettu.
+
+## 9.7 Kaavion kortti "jää sulaa tai vesi jäätyy" (fy9-lampo)
+
+Muutos: lämpönuoli Q osoittaa jäähän, ja harmaa nuoli näyttää muutoksen jäästä vedeksi. Sama muutos on kaavion molemmissa asetteluissa.
+
+![9.7: ennen ja luonnos](kuvat/fy9-luonnos-sulaminen.webp)
+
+Vaihtoteksti: ei muutu.
+
+## 9.8 Kaavion kortti "kulmakertoimen epävarmuus" (fy9-mittaaminen)
+
+Muutos: pisteillä on epävarmuusjanat, ja jyrkin ja loivin suora kulkevat niiden kaikkien kautta. Raportti mainitsi myös yksikön fy9-kokeellisuus, mutta siellä tätä kuvaa ei käytetä.
+
+![9.8: ennen ja luonnos](kuvat/fy9-luonnos-aariviivat.webp)
+
+**Vaihtoteksti, suomi**
+
+- NYT: Tunnistuskaavio: mistä tunnistan, mitä menetelmää käytän? Katso, mitä tehtävä antaa ja mitä siinä kysytään. Jokaisen tunnusmerkin alla on kuva. Toistettu mittaus: paras arvio on keskiarvo ja hajonta on vaihteluvälin puolikas, tulos on keskiarvo plus miinus epävarmuus. Kuvassa mittaustulokset ovat lukusuoralla ja keskiarvo on katkoviivalla. Kuinka suuri virhe on: suhteellinen epävarmuus on epävarmuus jaettuna keskiarvolla. Kuvassa keskiarvoa kuvaavan palkin päässä on epävarmuuden delta x väli. Yksi poikkeava tulos: karkea virhe, tarkista tulos äläkä poista sitä perustelematta. Kuvassa yksi tulos on kaukana muista ja merkitty ympyrällä. Poikkeama aina samaan suuntaan: systemaattinen virhe, toisto ei poista sitä. Kuvassa kaikki tulokset ovat samalla puolella oikeaa arvoa x nolla. Pisteet asettuvat suoralle: sovita suora, y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa kuvaajassa. Kysytään kuvaajan jyrkkyyttä: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y jaettuna delta x:llä. Kuvassa on suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. Kulmakertoimen epävarmuus: piirrä ääriviivat, epävarmuus on suurimman ja pienimmän kulmakertoimen erotuksen puolikas. Kuvassa pisteiden kautta kulkee kaksi suoraa, jyrkin k yksi ja loivin k kaksi. Pisteet muodostavat käyrän: muuta akselin suuretta, esimerkiksi matka ajan neliön funktiona, jolloin kuvaaja on suora. Kuvassa on matka s ajan neliön t toiseen funktiona suorana.
+- UUSI: Tunnistuskaavio: mistä tunnistan, mitä menetelmää käytän? Katso, mitä tehtävä antaa ja mitä siinä kysytään. Jokaisen tunnusmerkin alla on kuva. Toistettu mittaus: paras arvio on keskiarvo ja hajonta on vaihteluvälin puolikas, tulos on keskiarvo plus miinus epävarmuus. Kuvassa mittaustulokset ovat lukusuoralla ja keskiarvo on katkoviivalla. Kuinka suuri virhe on: suhteellinen epävarmuus on epävarmuus jaettuna keskiarvolla. Kuvassa keskiarvoa kuvaavan palkin päässä on epävarmuuden delta x väli. Yksi poikkeava tulos: karkea virhe, tarkista tulos äläkä poista sitä perustelematta. Kuvassa yksi tulos on kaukana muista ja merkitty ympyrällä. Poikkeama aina samaan suuntaan: systemaattinen virhe, toisto ei poista sitä. Kuvassa kaikki tulokset ovat samalla puolella oikeaa arvoa x nolla. Pisteet asettuvat suoralle: sovita suora, y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa kuvaajassa. Kysytään kuvaajan jyrkkyyttä: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y jaettuna delta x:llä. Kuvassa on suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. Kulmakertoimen epävarmuus: piirrä ääriviivat, epävarmuus on suurimman ja pienimmän kulmakertoimen erotuksen puolikas. Kuvassa pisteiden epävarmuusjanojen kautta kulkee kaksi suoraa, jyrkin k yksi ja loivin k kaksi. Pisteet muodostavat käyrän: muuta akselin suuretta, esimerkiksi matka ajan neliön funktiona, jolloin kuvaaja on suora. Kuvassa on matka s ajan neliön t toiseen funktiona suorana.
+
+**Vaihtoteksti, englanti**
+
+- NYT: Recognition chart: which method do I use? See what the task gives and what it asks. Under each sign is a picture. Repeated measurement: the best estimate is the mean and the spread is half the range, the result is the mean plus or minus the uncertainty. The picture shows the measurement results on a number line with the mean as a dashed line. How large is the error: the relative uncertainty is the uncertainty divided by the mean. The picture shows a bar for the mean with the span of the uncertainty delta x at its end. One deviating result: a gross error, check the result and do not remove it without a reason. The picture shows one result far from the others, circled. Always deviating in the same direction: a systematic error, repetition does not remove it. The picture shows all results on the same side of the true value x zero. Points lie on a line: fit a line, y is k x plus b. The picture shows measurement points near a straight line in a graph. The steepness of the graph is asked: read the slope from two points far apart on the line, k is delta y over delta x. The picture shows a line and its slope triangle with sides delta x and delta y. Uncertainty of the slope: draw the extreme lines, the uncertainty is half the difference between the greatest and the smallest slope. The picture shows two lines through the points, the steepest k one and the gentlest k two. Points form a curve: change the quantity of an axis, for example distance as a function of the square of time, so that the graph is a straight line. The picture shows the distance s as a straight line against the square of time t.
+- UUSI: Recognition chart: which method do I use? See what the task gives and what it asks. Under each sign is a picture. Repeated measurement: the best estimate is the mean and the spread is half the range, the result is the mean plus or minus the uncertainty. The picture shows the measurement results on a number line with the mean as a dashed line. How large is the error: the relative uncertainty is the uncertainty divided by the mean. The picture shows a bar for the mean with the span of the uncertainty delta x at its end. One deviating result: a gross error, check the result and do not remove it without a reason. The picture shows one result far from the others, circled. Always deviating in the same direction: a systematic error, repetition does not remove it. The picture shows all results on the same side of the true value x zero. Points lie on a line: fit a line, y is k x plus b. The picture shows measurement points near a straight line in a graph. The steepness of the graph is asked: read the slope from two points far apart on the line, k is delta y over delta x. The picture shows a line and its slope triangle with sides delta x and delta y. Uncertainty of the slope: draw the extreme lines, the uncertainty is half the difference between the greatest and the smallest slope. The picture shows two lines through the error bars of the points, the steepest k one and the gentlest k two. Points form a curve: change the quantity of an axis, for example distance as a function of the square of time, so that the graph is a straight line. The picture shows the distance s as a straight line against the square of time t.
+
+**Vaihtoteksti, selkosuomi**
+
+- NYT: Tunnistuskaavio: mistä tunnistan, mitä menetelmää käytän? Katso, mitä tehtävä antaa ja mitä siinä kysytään. Jokaisen tunnusmerkin alla on kuva. Toistettu mittaus: paras arvio on keskiarvo ja hajonta on vaihteluvälin puolikas, tulos on keskiarvo plus miinus epävarmuus. Kuvassa mittaustulokset ovat lukusuoralla ja keskiarvo on katkoviivalla. Kuinka suuri virhe on: suhteellinen epävarmuus on epävarmuus jaettuna keskiarvolla. Kuvassa keskiarvoa kuvaavan palkin päässä on epävarmuuden delta x väli. Yksi poikkeava tulos: karkea virhe, tarkista tulos äläkä poista sitä perustelematta. Kuvassa yksi tulos on kaukana muista ja merkitty ympyrällä. Poikkeama aina samaan suuntaan: systemaattinen virhe, toisto ei poista sitä. Kuvassa kaikki tulokset ovat samalla puolella oikeaa arvoa x nolla. Pisteet asettuvat suoralle: sovita suora, y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa kuvaajassa. Kysytään kuvaajan jyrkkyyttä: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y jaettuna delta x:llä. Kuvassa on suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. Kulmakertoimen epävarmuus: piirrä ääriviivat, epävarmuus on suurimman ja pienimmän kulmakertoimen erotuksen puolikas. Kuvassa pisteiden kautta kulkee kaksi suoraa, jyrkin k yksi ja loivin k kaksi. Pisteet muodostavat käyrän: muuta akselin suuretta, esimerkiksi matka ajan neliön funktiona, jolloin kuvaaja on suora. Kuvassa on matka s ajan neliön t toiseen funktiona suorana.
+- UUSI: Tunnistuskaavio: mistä tunnistan, mitä menetelmää käytän? Katso, mitä tehtävä antaa ja mitä siinä kysytään. Jokaisen tunnusmerkin alla on kuva. Toistettu mittaus: paras arvio on keskiarvo ja hajonta on vaihteluvälin puolikas, tulos on keskiarvo plus miinus epävarmuus. Kuvassa mittaustulokset ovat lukusuoralla ja keskiarvo on katkoviivalla. Kuinka suuri virhe on: suhteellinen epävarmuus on epävarmuus jaettuna keskiarvolla. Kuvassa keskiarvoa kuvaavan palkin päässä on epävarmuuden delta x väli. Yksi poikkeava tulos: karkea virhe, tarkista tulos äläkä poista sitä perustelematta. Kuvassa yksi tulos on kaukana muista ja merkitty ympyrällä. Poikkeama aina samaan suuntaan: systemaattinen virhe, toisto ei poista sitä. Kuvassa kaikki tulokset ovat samalla puolella oikeaa arvoa x nolla. Pisteet asettuvat suoralle: sovita suora, y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa kuvaajassa. Kysytään kuvaajan jyrkkyyttä: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y jaettuna delta x:llä. Kuvassa on suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. Kulmakertoimen epävarmuus: piirrä ääriviivat, epävarmuus on suurimman ja pienimmän kulmakertoimen erotuksen puolikas. Kuvassa pisteiden epävarmuusjanojen kautta kulkee kaksi suoraa, jyrkin k yksi ja loivin k kaksi. Pisteet muodostavat käyrän: muuta akselin suuretta, esimerkiksi matka ajan neliön funktiona, jolloin kuvaaja on suora. Kuvassa on matka s ajan neliön t toiseen funktiona suorana.
+
+## 9.10 Kaavion kortti "valo irrottaa elektroneja" (fy9-moderni)
+
+Muutos: valo osuu metallilevyn pintaan.
+
+![9.10: ennen ja luonnos](kuvat/fy9-luonnos-valosahko.webp)
+
+Vaihtoteksti: ei muutu.
+
+## 9.11 Kapasitanssi ja 1/d (fy9-sahkokentta, Sovella 3)
+
+Muutos: kulmakerroin luetaan suoran pisteistä (0,40; 164) ja (0,90; 341), jotka eivät ole mittauspisteitä. Kulmakertoimen tunnus ja tunnus 22 pF on siirretty pois viivan ja pisteiden päältä. Myös ratkaisun ja pisteytyksen luvut muuttuvat, katso taulukko.
+
+![9.11: ennen ja luonnos](kuvat/fy9-luonnos-kapasitanssi.webp)
+
+**Vaihtoteksti, suomi**
+
+- NYT: Kuvaaja: kapasitanssi C pikofaradeina suureen yksi jaettuna d funktiona yksikössä yksi jaettuna millimetri. Seitsemän mustaa pistettä välillä 0,17–1,00, kapasitanssit 82 pF:stä 375 pF:iin. Pisteisiin on sovitettu nouseva suora, jota on jatkettu katkoviivana pystyakselille: se leikkaa pystyakselin noin 22 pF:n kohdalla eikä kulje origon kautta. Suoralta on ympyröity kaksi pistettä, (0,20; 93) ja (1,00; 376), joista luetaan kulmakerroin noin 354 pF kertaa millimetri.
+- UUSI: Kuvaaja: kapasitanssi C pikofaradeina suureen yksi jaettuna d funktiona yksikössä yksi jaettuna millimetri. Seitsemän mustaa pistettä välillä 0,17–1,00, kapasitanssit 82 pF:stä 375 pF:iin. Pisteisiin on sovitettu nouseva suora, jota on jatkettu katkoviivana pystyakselille: se leikkaa pystyakselin noin 22 pF:n kohdalla eikä kulje origon kautta. Suoralta on ympyröity kaksi pistettä, (0,40; 164) ja (0,90; 341), joista luetaan kulmakerroin noin 354 pF kertaa millimetri.
+
+**Vaihtoteksti, englanti**
+
+- NYT: Graph: the capacitance C in picofarads as a function of the quantity one divided by d in the unit one per millimetre. Seven black points between 0.17 and 1.00, capacitances from 82 pF to 375 pF. A rising straight line has been fitted to the points and extended as a dashed line to the vertical axis: it crosses the vertical axis at about 22 pF and does not pass through the origin. Two points on the line are circled, (0.20, 93) and (1.00, 376), from which the slope of about 354 pF times millimetre is read.
+- UUSI: Graph: the capacitance C in picofarads as a function of the quantity one divided by d in the unit one per millimetre. Seven black points between 0.17 and 1.00, capacitances from 82 pF to 375 pF. A rising straight line has been fitted to the points and extended as a dashed line to the vertical axis: it crosses the vertical axis at about 22 pF and does not pass through the origin. Two points on the line are circled, (0.40, 164) and (0.90, 341), from which the slope of about 354 pF times millimetre is read.
+
+**Vaihtoteksti, selkosuomi**
+
+- NYT: Kuvaaja: kapasitanssi C pikofaradeina suureen yksi jaettuna d funktiona yksikössä yksi jaettuna millimetri. Kuvaajassa on seitsemän mustaa pistettä välillä 0,17–1,00. Kapasitanssit ovat 82 pF:stä 375 pF:iin. Pisteisiin on sovitettu nouseva suora. Suoraa on jatkettu katkoviivana pystyakselille. Se leikkaa pystyakselin noin 22 pF:n kohdalla eikä kulje origon kautta. Suoralta on ympyröity kaksi pistettä, (0,20; 93) ja (1,00; 376). Niistä luetaan kulmakerroin, joka on noin 354 pF kertaa millimetri.
+- UUSI: Kuvaaja: kapasitanssi C pikofaradeina suureen yksi jaettuna d funktiona yksikössä yksi jaettuna millimetri. Kuvaajassa on seitsemän mustaa pistettä välillä 0,17–1,00. Kapasitanssit ovat 82 pF:stä 375 pF:iin. Pisteisiin on sovitettu nouseva suora. Suoraa on jatkettu katkoviivana pystyakselille. Se leikkaa pystyakselin noin 22 pF:n kohdalla eikä kulje origon kautta. Suoralta on ympyröity kaksi pistettä, (0,40; 164) ja (0,90; 341). Niistä luetaan kulmakerroin, joka on noin 354 pF kertaa millimetri.
+
+**Ratkaisun ja pisteytyksen luvut, kaikki kielet**
+
+| Kohta | NYT | UUSI |
 |---|---|---|
-| 9.3 fy4-9/pysaytys, fy9-sailymislait | Kuvan teksti "yhtä suuret pinta-alat" ja vaihtoteksti sulkevat pois molemmat väärät vaihtoehdot. Käyttö on aiemmin kirjattu tarkoitukselliseksi. | Tehtävään versio ilman tekstiä, teoriakuva ennallaan. |
-| 9.11 fy9-sahkokentta-s3-lin | Kulmakertoimen lukupisteet on ympyröity mittauspisteiden päälle, vaikka ohje kieltää sen. | Pisteiksi (0,40; 164) ja (0,90; 341). Ne ovat mittausalueella mutta eivät mittauspisteitä. Kulmakerroin on 354 pF·mm ja d-kohdan vastaus pysyy 22 pF:ssa. Raportin ehdottama piste (0,10; 58) on mittausalueen ulkopuolella ja muuttaisi vastauksen 23 pF:iin. |
-| 9.7 kartta ja kartta-2, fy9-lampo | Lämpönuoli Q osoittaa jäästä poispäin, vaikka sulaessa lämpöä siirtyy jäähän. | Q-nuoli jäähän ja erillinen harmaa nuoli jäästä veteen. Tämä ensin, koska suunta on väärä. |
-| 9.12 kartta, fy9-sailymislait | Seinän voima on piirretty, vaikka pallo ei kosketa seinää. | Pallo seinään kiinni ja nuolen kärki pallon pintaan. |
-| 9.10 kartta, fy9-moderni | Valoaalto kulkee metallilevyn yläpuolella eikä osu siihen. | Aalto vinosti levyn pintaan. |
-| 9.8 kartta, fy9-mittaaminen | Loivin suora ei kulje pisteiden epävarmuusjanojen kautta, joten epävarmuus näyttää liian suurelta. Sama kuva on yksikössä fy9-kokeellisuus. | Suorat janojen läpi molemmissa yksiköissä. Raportin koordinaateilla loivin suora ohittaa ensimmäisen janan niukasti, joten janoiksi ±4,5 tai suora 0,3 yksikköä ylemmäs. |
+| c, suoran pisteet | (0,20; 93) ja (1,00; 376) | (0,40; 164) ja (0,90; 341) |
+| c, kulmakerroin | 283 pF : 0,80 1/mm = 353,8 pF·mm | 177 pF : 0,50 1/mm = 354,0 pF·mm |
+| c, välitulos | 8,84 · 10⁻¹² F/m | 8,85 · 10⁻¹² F/m |
+| c, vastaus | (8,8 ± 0,3) · 10⁻¹² F/m | (8,9 ± 0,3) · 10⁻¹² F/m |
+| c, ero taulukkoarvoon | noin 0,1 % | noin 0,05 % |
+| d, lasku | 93 pF − 70,8 pF = 22,2 pF | 164 pF − 141,6 pF = 22,4 pF |
+| d, vastaus | 22 pF | 22 pF (ei muutu) |
+| c, pisteytys | välitulos 8,84 hyväksytään | välitulos 8,85 hyväksytään, samoin 8,8 |
+
+## 9.12 Kaavion kortti "voima vaikuttaa tietyn ajan" (fy9-sailymislait)
+
+Muutos: pallo koskettaa seinää, ja seinän työntövoiman kärki on pallon pinnassa.
+
+![9.12: ennen ja luonnos](kuvat/fy9-luonnos-impulssi.webp)
+
+Vaihtoteksti: ei muutu.
 
 ## Huomaa ennen yhdistämistä
 
-- Kohta 9.4 vaatii ensin jaetun muutoksen `scripts/fbdspec.py`:hen.
-- Kohdat 9.1, 9.2, 9.5 ja 9.17 muuttavat FY4:n, FY1:n ja FY5:n tiedostoja, joten ne näkyvät myös niiden kurssien sivuilla.
+- Kohta 9.4 vaatii ensin jaetun muutoksen `scripts/fbdspec.py`:hen (haara `claude/fbdspec-erikseen`).
+- Kohdat 9.1, 9.2, 9.3, 9.5 ja 9.17 muuttavat FY4:n, FY1:n ja FY5:n tiedostoja, joten ne näkyvät myös niiden kurssien sivuilla.
 - Muutettujen lukujen, yksiköiden ja pankkien katselmoinnit vanhenevat. Ne tehdään vasta opettajan hyväksynnän jälkeen, eikä mitään ole viety sivuille.

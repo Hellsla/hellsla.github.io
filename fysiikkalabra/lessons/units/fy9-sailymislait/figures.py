@@ -231,10 +231,10 @@ def _sl_kimmoisa(f):
 
 def _sl_impulssi(f):
     f.rect(114, 8, 10, 58, "#adb5bd", INK, 2, 1)
-    _sl_ball(f, 92, 37, 8)
+    _sl_ball(f, 105, 37, 8)
     _arr(f, 30, 28, 70, 28, VELOCITY, "motion"); _t(f, 50, 16, r"\overline{v}", VELOCITY)
     _arr(f, 70, 48, 30, 48, VELOCITY, "motion"); _t(f, 50, 60, r"\overline{v}'", VELOCITY)
-    _arr(f, 100, 37, 78, 37); _t(f, 88, 14, r"\overline{F}", FORCE)
+    _arr(f, 140, 37, 114, 37); _t(f, 134, 22, r"\overline{F}", FORCE)      # the wall pushes: the tip on the ball
 
 
 def _sl_hyoty(f):

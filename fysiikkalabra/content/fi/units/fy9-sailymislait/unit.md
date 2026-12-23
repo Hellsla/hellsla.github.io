@@ -170,7 +170,7 @@ Liikemäärä säilyy, kun ulkoisten voimien summa on nolla tai niiden impulssi 
   <rect x="40" y="1594" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
   <g transform="translate(86,1598) scale(1.6)">
   <rect x="114" y="8" width="10" height="58" rx="1" fill="#adb5bd" stroke="#1f2933" stroke-width="2"/>
-  <circle cx="92" cy="37" r="8" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <circle cx="105" cy="37" r="8" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
   <line x1="30" y1="28" x2="69" y2="28" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
   <line x1="70" y1="28" x2="62" y2="32.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
   <line x1="70" y1="28" x2="62" y2="23.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
@@ -179,9 +179,9 @@ Liikemäärä säilyy, kun ulkoisten voimien summa on nolla tai niiden impulssi 
   <line x1="30" y1="48" x2="38" y2="43.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
   <line x1="30" y1="48" x2="38" y2="52.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
   <foreignObject x="37.5" y="53.5" width="25" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1971c2">$\overline{v}'$</div></foreignObject>
-  <line x1="100" y1="37" x2="85" y2="37" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M78,37 L86,33.5 L86,40.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="78.5" y="7.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <line x1="140" y1="37" x2="121" y2="37" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M114,37 L122,33.5 L122,40.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="124.5" y="15.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   </g>
   <line x1="14" y1="1846" x2="30" y2="1846" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
   <rect x="30" y="1742" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
