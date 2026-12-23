@@ -1,0 +1,340 @@
+{
+ "title": "Motion as graphs",
+ "calc": {
+  "v1": "0.60*25",
+  "A1": "0.5*25*0.60*25",
+  "A2": "0.60*25*50",
+  "s": "0.5*25*0.60*25+0.60*25*50"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY9 · revision",
+   "fig": "fy9-liike/hero",
+   "keys": [
+    "Slope and area",
+    "Uniform and uniformly accelerated motion",
+    "Signs tell the direction"
+   ],
+   "notes": "Revision lesson: prediction, summary, recognising the method, common mistakes, one worked example and discussion."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Which cart is ahead at time $t_1$?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The carts start from the same point at $t = 0$. The lines cross at time $t_1$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "text": "A is ahead"
+      },
+      {
+       "text": "B is ahead"
+      },
+      {
+       "text": "They are at the same point"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**A** is ahead: the area under A is twice as large. At the crossing only the velocities are equal."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/racers",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason before the reveal. A's area is the rectangle v·t₁, B's triangle is half of it."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "mallit",
+   "title": "Two models of motion",
+   "cols": "c46",
+   "left": [
+    {
+     "h": "Uniform motion: $v$ is constant",
+     "f": false
+    },
+    {
+     "math": "x = x_0 + vt",
+     "main": true
+    },
+    {
+     "h": "Uniformly accelerated: $a$ is constant"
+    },
+    {
+     "math": "v = v_0 + at",
+     "f": "k"
+    },
+    {
+     "math": "x = x_0 + v_0 t + \\tfrac{1}{2}at^2",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "symbols": [
+      [
+       "$x_0$",
+       "initial position ($\\text{m}$)"
+      ],
+      [
+       "$v_0$",
+       "initial velocity ($\\text{m/s}$)"
+      ],
+      [
+       "$a$",
+       "acceleration ($\\text{m/s}^2$)"
+      ],
+      [
+       "$t$",
+       "time ($\\text{s}$)"
+      ]
+     ],
+     "f": "k"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/models",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "kaksi-toimintoa",
+   "title": "Slope goes down, area goes up",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The **slope** takes you from position to velocity and from velocity to acceleration.",
+     "f": false
+    },
+    {
+     "math": "v = \\frac{\\Delta x}{\\Delta t}, \\quad a = \\frac{\\Delta v}{\\Delta t}"
+    },
+    {
+     "p": "The **area** takes you from velocity to displacement."
+    },
+    {
+     "p": "Area below the time axis is **negative** displacement."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy9-liike/puolisuunnikas",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "tunnista",
+   "title": "How do I recognise what I need?",
+   "left": [
+    {
+     "fig": "kalvo/tunnista",
+     "f": false
+    }
+   ],
+   "notes": "Ask the class first: how do you know from a task that you need the area?"
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-radasta",
+   "title": "Mistake 1: a graph is not a picture of the path",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A student says: “The line rises and levels off, so the car drives up a hill.” What does the graph tell?",
+     "f": false
+    },
+    {
+     "p": "The **position increases** steadily, then the car stays where it is. The height of the line is position, not a hill."
+    },
+    {
+     "p": "Also remember: velocity is $\\Delta x : \\Delta t$, not $x : t$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/not-a-map",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-etumerkki",
+   "title": "Mistake 2: minus does not always mean slowing down",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Both cars have negative acceleration. Which one slows down?",
+     "f": false
+    },
+    {
+     "p": "**The upper one.** Speed decreases when $\\overline{a}$ and $\\overline{v}$ point in **opposite directions**."
+    },
+    {
+     "p": "The lower car speeds up, because the directions are the same."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/braking",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-laki",
+   "title": "Mistake 3: at the top the acceleration is not zero",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A ball is thrown upwards at an angle. What is its acceleration at the highest point, ignoring air resistance?",
+     "f": false
+    },
+    {
+     "p": "**$g = 9.81\\,\\text{m/s}^2$ downwards**, during the whole flight."
+    },
+    {
+     "p": "In a throw straight up the velocity is momentarily zero at the top, but it keeps changing all the time."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/top",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "A bus leaves a stop",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A bus starts from rest and accelerates uniformly for $25\\,\\text{s}$ at $0.60\\,\\text{m/s}^2$. It then drives at constant velocity for $50\\,\\text{s}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is the bus's velocity at the end of the acceleration?",
+     "f": false
+    },
+    {
+     "p": "**b)** How far does the bus travel altogether?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bus",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "pen": true,
+   "title": "Solution: a bus leaves a stop",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Velocity in uniformly accelerated motion"
+    },
+    {
+     "math": "v = v_0 + at = 0 + 0.60\\,\\text{m/s}^2 \\cdot 25\\,\\text{s} = {n:v1:2}\\,\\text{m/s}"
+    },
+    {
+     "h": "b) Distance is the area under the $(t,v)$ graph"
+    },
+    {
+     "math": "s = A_1 + A_2 = \\tfrac{1}{2}\\,v\\,t_1 + v\\,t_2",
+     "main": true
+    },
+    {
+     "math": "A_1 = \\tfrac{1}{2} \\cdot {n:v1:2}\\,\\text{m/s} \\cdot 25\\,\\text{s} \\approx {n:A1:3}\\,\\text{m}"
+    },
+    {
+     "math": "A_2 = {n:v1:2}\\,\\text{m/s} \\cdot 50\\,\\text{s} = {n:A2:2}\\,\\text{m}"
+    },
+    {
+     "math": "s = {n:s:3}\\,\\text{m} \\approx {n:s:2}\\,\\text{m}"
+    },
+    {
+     "answer": "$v = {n:v1:2}\\,\\text{m/s}$ and $s \\approx {n:s:2}\\,\\text{m}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bus-area",
+     "f": false
+    }
+   ],
+   "notes": "Sense check: 940 m in 75 s is about 13 m/s on average, less than the top speed of 15 m/s."
+  },
+  {
+   "type": "pohdi",
+   "id": "edella",
+   "title": "Which cyclist is ahead?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Two cyclists ride along the same road. The position axis points east, and both ride **west**.",
+     "f": false
+    },
+    {
+     "p": "**B** is ahead: its position coordinate is smaller, and the ride goes towards smaller values."
+    },
+    {
+     "p": "A meeting would show as a crossing point: $x_\\text{A}(t) = x_\\text{B}(t)$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cyclists",
+     "f": false
+    }
+   ],
+   "notes": "Ask also: how can you see from the graph which one rides faster? (From the steepness.)"
+  },
+  {
+   "type": "teoria",
+   "id": "kooste",
+   "title": "Summary",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "**Slope:** $x \\to v \\to a$",
+      "**Area:** $v \\to \\Delta x$",
+      "The sign tells the **direction**.",
+      "Meeting: positions equal. The greatest gap is often when the velocities are equal.",
+      "Convert $\\text{km/h} \\to \\text{m/s}$ before substituting."
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/models",
+     "f": false
+    }
+   ]
+  }
+ ]
+}
