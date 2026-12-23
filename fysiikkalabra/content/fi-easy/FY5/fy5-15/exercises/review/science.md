@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a1f52ac3228abde0
+CONTENT-HASH: 7ed3a78490cf3bfd
 
 ## Blocking
 
 ## Polish
-- exercises.json:399 (L2-10, third reason) — "muuttaa tuloksen yli kymmenkertaisesti" — the Finnish version now has "muuttaa tulosta yli kymmenkertaisesti"; use the same form.
+- exercises.json:399 (L2-10, third reason) — "muuttaa tuloksen yli kymmenkertaisesti" — the Finnish version has "muuttaa tulosta yli kymmenkertaisesti"; use the same form.
+- solutions.md (L2-10, Muunnos) — "Ei tarvita: teho on watteina", but the task gives 1,0 mW and the conversion is made in Oletukset — say that the milliwatts were converted to watts above.
 
 ## Checked
-- Delta, round 1: 17 mistake hints, new task L2-10, Kaava steps, L1-04 Sijoitus, L2-07 Järkevyys, paragraph splits. Recomputed in one script.
-- Mistake values: 0,0045; 150,1 and 172,8; 0,0032 and 0,001019; 100; 10⁻⁴ (the 2 m point); 97,45 and 92,48; 85 and 3; 78,98 and 21,25; 6 and 2; 1,257; 500. Each comes from the error its hint describes, and no hint gives the answer.
-- L2-10: 7,96·10⁻⁷ W/m², 59 dB; 5,5·10⁻⁷ at 12 m and 1,2·10⁻⁶ at 8 m. The task defines suuruusluokka as the nearest power of ten. One option and one reason are right; each distractor's number is right.
-- Kaava steps read from the file, where the rows are separate: identical to the Finnish ones, correct, and leading to the form the Sijoitus uses.
-- L1-04: 2,546·10⁻⁴ W/m². L2-07: 10^0,5 = 3,2 stated correctly. L3-04: 315 m. L3-05: 84,9 dB, 44,6 m.
-- Script comparison with the Finnish: same numbers in every solution.
+- Delta, round 1: only the task text of L2-10 changed (the rule for suuruusluokka). Judged with its options, reasons, solution and answers.py lines.
+- Recomputed: I = 7,96·10⁻⁷ W/m² at 10 m, 5,53·10⁻⁷ at 12 m, 1,24·10⁻⁶ at 8 m; level 59,0 dB.
+- The new rule (coefficient over 3: next larger power) gives 10⁻⁶ at 8, 10 and 12 m, so the answer does not depend on the "noin".
+- The rule agrees with the correct option's feedback and the solution ("Kerroin on yli 3"), and with the asserts in answers.py.
+- Exactly one option is right under the rule. Distractors: 7,96·10⁻¹¹ (distance in cm) gives 10⁻¹⁰; P/r² gives 10⁻⁵; the power itself gives 10⁻³.
+- The rule does not give the answer away: the student still has to find the coefficient.
 - Hash the same at the start and the end.
