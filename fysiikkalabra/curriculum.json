@@ -1208,6 +1208,16 @@
           "LOPS FY5: momentti ja kappaleen kiertyminen"
         ],
         "prerequisites": [],
+        "prior": [
+          {
+            "to": "card:fy4-voimakuvio",
+            "use": "Voimalla on suuruus, suunta ja vaikutuskohta."
+          },
+          {
+            "to": "math:trigonometria-suorakulmainen",
+            "use": "Suorakulmaisessa kolmiossa vastainen kateetti on hypotenuusa kertaa $\\sin\\alpha$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "momentti",
@@ -1226,6 +1236,24 @@
         "prerequisites": [
           "fy5-1"
         ],
+        "prior": [
+          {
+            "to": "card:fy5-momentti",
+            "use": "Voiman momentti on $M = Fr$, ja etumerkki kertoo kiertosuunnan."
+          },
+          {
+            "to": "card:fy4-voimakuvio",
+            "use": "Voimakuvioon piirretään vain kappaleeseen kohdistuvat voimat."
+          },
+          {
+            "to": "card:fy4-tasapainoehto",
+            "use": "Levossa olevalle kappaleelle $\\Sigma\\overline{F} = \\overline{0}$."
+          },
+          {
+            "to": "math:trigonometria-suorakulmainen",
+            "use": "Vinon voiman komponentit ovat $F\\cos\\alpha$ (kulman viereinen) ja $F\\sin\\alpha$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "tasapaino",
@@ -1242,6 +1270,24 @@
           "Täsmennys: nopeuden suunta muuttuu ympyräliikkeessä; ratanopeus v = 2πr/T, kierrosaika ja pyörimistaajuus; kulmasuureita ei tarvitse käsitellä ympyräliikkeen yhteydessä; pyörimisliike ei kuulu keskeisiin sisältöihin"
         ],
         "prerequisites": [],
+        "prior": [
+          {
+            "to": "card:fy4-nopeus",
+            "use": "Nopeudella on suuruus ja suunta, ja kumpikin voi muuttua."
+          },
+          {
+            "to": "card:fy4-newtonin-ensimmainen-laki",
+            "use": "Kun kokonaisvoima on nolla, kappale on levossa tai liikkuu tasaisesti suoraan."
+          },
+          {
+            "to": "card:fy4-kiihtyvyys",
+            "use": "Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu."
+          },
+          {
+            "to": "math:vektorit",
+            "use": "Nopeuden muutos on erotus $\\Delta\\overline{v} = \\overline{v}_2 - \\overline{v}_1$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "ympyräliike",
@@ -1260,6 +1306,28 @@
         "prerequisites": [
           "fy5-3"
         ],
+        "prior": [
+          {
+            "to": "card:fy5-ratanopeus",
+            "use": "Ratanopeus on $v = \\tfrac{2\\pi r}{T}$, ja nopeuden suunta muuttuu koko ajan."
+          },
+          {
+            "to": "card:fy4-newtonin-toinen-laki",
+            "use": "Kokonaisvoima ja kiihtyvyys ovat samaan suuntaan: $\\Sigma\\overline{F} = m\\overline{a}$."
+          },
+          {
+            "to": "card:fy4-voimakuvio",
+            "use": "Voimakuviosta nähdään, mitkä voimat muodostavat kokonaisvoiman."
+          },
+          {
+            "to": "card:fy4-paino",
+            "use": "Nyppylässä ja notkossa yksi voimista on paino $G = mg$."
+          },
+          {
+            "to": "card:fy4-lepokitka",
+            "use": "Lepokitka on enintään $\\mu_0 N$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "normaalikiihtyvyys",
@@ -1276,6 +1344,28 @@
         ],
         "prerequisites": [
           "fy5-4"
+        ],
+        "prior": [
+          {
+            "to": "card:fy4-voima-ja-vastavoima",
+            "use": "Muistat Newtonin kolmannen lain voimasta ja vastavoimasta."
+          },
+          {
+            "to": "card:fy4-paino",
+            "use": "Kappaleen paino Maan pinnalla on $G = mg$."
+          },
+          {
+            "to": "card:fy4-newtonin-toinen-laki",
+            "use": "Kokonaisvoimasta saadaan kiihtyvyys: $a = \\tfrac{F}{m}$."
+          },
+          {
+            "to": "card:fy1-suoraan-verrannollisuus",
+            "use": "Suoraan verrannollinen suure kaksinkertaistuu, kun toinen suure kaksinkertaistuu."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Suurilla ja pienillä luvuilla lasketaan kymmenen potensseina."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -1295,6 +1385,28 @@
         "prerequisites": [
           "fy5-5"
         ],
+        "prior": [
+          {
+            "to": "card:fy5-normaalikiihtyvyys",
+            "use": "Ympyräliikkeessä kiihtyvyys keskipistettä kohti on $a_\\text{n} = \\tfrac{v^2}{r}$."
+          },
+          {
+            "to": "card:fy5-ratanopeus",
+            "use": "Ratanopeus ja kiertoaika liittyvät toisiinsa: $v = \\tfrac{2\\pi r}{T}$."
+          },
+          {
+            "to": "card:fy5-gravitaatiovoima",
+            "use": "Gravitaatiovoima on $F = \\gamma \\tfrac{Mm}{r^2}$, missä $r$ on keskipisteiden väli."
+          },
+          {
+            "to": "card:fy5-gravitaatiokentan-voimakkuus",
+            "use": "Putoamiskiihtyvyys etäisyydellä $r$ keskipisteestä on $g = \\gamma \\tfrac{M}{r^2}$."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Ratanopeus ratkaistaan neliöjuurella, ja luvut ovat kymmenen potensseina."
+          }
+        ],
         "sim": true,
         "glossary": [
           "kiertorata",
@@ -1311,6 +1423,16 @@
           "Taidot: sinifunktion sovittaminen"
         ],
         "prerequisites": [],
+        "prior": [
+          {
+            "to": "card:fy4-paikan-kuvaaja",
+            "use": "$(t, x)$-kuvaaja näyttää kappaleen paikan ajan funktiona."
+          },
+          {
+            "to": "math:sinifunktio",
+            "use": "Sinifunktio $\\sin x$ toistuu samanlaisena aina, kun kulma kasvaa $2\\pi$ radiaania."
+          }
+        ],
         "sim": true,
         "glossary": [
           "jaksollinen liike",
@@ -1332,6 +1454,28 @@
         "prerequisites": [
           "fy5-7"
         ],
+        "prior": [
+          {
+            "to": "card:fy5-poikkeama",
+            "use": "Poikkeama $x$ mitataan tasapainoasemasta etumerkin kanssa."
+          },
+          {
+            "to": "card:fy4-voima-ja-vastavoima",
+            "use": "Kaksi kappaletta vaikuttaa toisiinsa yhtä suurilla, vastakkaissuuntaisilla voimilla."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Mittauspisteisiin sovitetun suoran kulmakerroin lasketaan suoran kahdesta pisteestä."
+          },
+          {
+            "to": "card:fy3-mekaaninen-tyo",
+            "use": "Liikkeen suuntaisen vakiovoiman työ on $W = Fs$, ja työ siirtää energiaa."
+          },
+          {
+            "to": "card:fy4-potentiaalienergia",
+            "use": "Jännitetyllä jousella on potentiaalienergiaa."
+          }
+        ],
         "sim": true,
         "glossary": [
           "harmoninen voima",
@@ -1351,6 +1495,28 @@
         "prerequisites": [
           "fy5-8"
         ],
+        "prior": [
+          {
+            "to": "card:fy5-jaksonaika",
+            "use": "Jaksonaika $T$ on yhden jakson kesto, ja taajuus on $f = \\tfrac{1}{T}$."
+          },
+          {
+            "to": "card:fy5-hooken-laki",
+            "use": "Harmoninen voima $F = -kx$ osoittaa kohti tasapainoasemaa."
+          },
+          {
+            "to": "card:fy5-jousen-potentiaalienergia",
+            "use": "Venytetyn tai puristetun jousen potentiaalienergia on $\\tfrac{1}{2}kx^2$."
+          },
+          {
+            "to": "card:fy4-mekaaninen-energia",
+            "use": "Ilman kitkaa ja ilmanvastusta summa $\\tfrac{1}{2}mv^2 + E_\\text{p}$ säilyy."
+          },
+          {
+            "to": "card:fy4-voimakomponentti",
+            "use": "Painosta $mg$ saadaan radan suuntainen komponentti sinin avulla."
+          }
+        ],
         "sim": true,
         "glossary": [
           "harmoninen värähtely",
@@ -1369,6 +1535,20 @@
         ],
         "prerequisites": [
           "fy5-7"
+        ],
+        "prior": [
+          {
+            "to": "card:fy5-jaksonaika",
+            "use": "Jaksonaika $T$ on yhteen värähdykseen kuluva aika, ja taajuus on $f = \\tfrac{1}{T}$."
+          },
+          {
+            "to": "card:fy5-amplitudi",
+            "use": "Amplitudi $A$ on suurin poikkeama tasapainoasemasta."
+          },
+          {
+            "to": "card:fy4-nopeus",
+            "use": "Tasaisessa etenemisessä nopeus on matka jaettuna ajalla, $v = \\tfrac{s}{t}$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -1390,6 +1570,16 @@
         "prerequisites": [
           "fy5-10"
         ],
+        "prior": [
+          {
+            "to": "card:fy5-aallonpituus",
+            "use": "Aallonpituus $\\lambda$ on kahden peräkkäisen aallonharjan etäisyys."
+          },
+          {
+            "to": "card:fy5-aaltoliikkeen-perusyhtalo",
+            "use": "Aallon nopeus, taajuus ja aallonpituus: $v = f\\lambda$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "heijastuminen",
@@ -1408,6 +1598,16 @@
         "prerequisites": [
           "fy5-11"
         ],
+        "prior": [
+          {
+            "to": "card:fy5-aaltoliikkeen-perusyhtalo",
+            "use": "Aallonpituus saadaan nopeudesta ja taajuudesta: $v = f\\lambda$."
+          },
+          {
+            "to": "card:fy5-diffraktio",
+            "use": "Pienestä raosta aalto leviää kaarevina aaltorintamina eli diffraktoituu."
+          }
+        ],
         "sim": true,
         "glossary": [
           "interferenssi",
@@ -1425,6 +1625,20 @@
         ],
         "prerequisites": [
           "fy5-12"
+        ],
+        "prior": [
+          {
+            "to": "card:fy5-aaltoliikkeen-perusyhtalo",
+            "use": "Aallon nopeus, taajuus ja aallonpituus: $v = f\\lambda$."
+          },
+          {
+            "to": "card:fy5-heijastuminen",
+            "use": "Narun kiinteästä päästä aalto heijastuu vastakkaisvaiheisena."
+          },
+          {
+            "to": "card:fy5-summa-aalto",
+            "use": "Kohtaavien aaltojen poikkeamat lasketaan yhteen etumerkkeineen."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -1446,6 +1660,24 @@
         ],
         "prerequisites": [
           "fy5-13"
+        ],
+        "prior": [
+          {
+            "to": "card:fy5-pitkittainen-aaltoliike",
+            "use": "Pitkittäisessä aallossa värähtely on etenemissuunnan suuntaista."
+          },
+          {
+            "to": "card:fy5-aaltoliikkeen-perusyhtalo",
+            "use": "Aallon nopeus, taajuus ja aallonpituus: $v = f\\lambda$."
+          },
+          {
+            "to": "card:fy5-summa-aalto",
+            "use": "Kohtaavien aaltojen poikkeamat lasketaan yhteen."
+          },
+          {
+            "to": "card:fy5-perustaajuus",
+            "use": "Kielen ja molemmista päistä avoimen putken taajuudet ovat perustaajuuden monikertoja."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -1470,6 +1702,24 @@
         "prerequisites": [
           "fy5-14"
         ],
+        "prior": [
+          {
+            "to": "card:fy5-aani",
+            "use": "Ääni on pitkittäinen aalto väliaineessa, esimerkiksi ilmassa."
+          },
+          {
+            "to": "card:fy5-aaltoliike",
+            "use": "Aalto kuljettaa energiaa lähteestä ympäristöön."
+          },
+          {
+            "to": "card:fy2-teho",
+            "use": "Teho on energia aikayksikköä kohti, $P = \\tfrac{\\Delta E}{\\Delta t}$."
+          },
+          {
+            "to": "math:logaritmi",
+            "use": "Kymmenkantainen logaritmi: jos $\\lg x = y$, niin $x = 10^y$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "intensiteetti",
@@ -1491,6 +1741,28 @@
         "prerequisites": [
           "fy5-15"
         ],
+        "prior": [
+          {
+            "to": "card:fy5-intensiteettitaso",
+            "use": "Kun intensiteettitaso $L$ kasvaa $3\\,\\text{dB}$, intensiteetti noin kaksinkertaistuu."
+          },
+          {
+            "to": "card:fy5-heijastuminen",
+            "use": "Aalto heijastuu esteestä heijastuslain mukaan."
+          },
+          {
+            "to": "card:fy5-interferenssi",
+            "use": "Kohtaavat aallot voivat vahvistaa tai heikentää toisiaan."
+          },
+          {
+            "to": "card:fy5-diffraktio",
+            "use": "Aalto taipuu esteen reunan taakse, sitä enemmän mitä pidempi aallonpituus on."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Kahden potenssi: $2^n$ on tulo, jossa luku 2 on tekijänä $n$ kertaa."
+          }
+        ],
         "sim": false,
         "glossary": [
           "melu",
@@ -1510,6 +1782,28 @@
         "prerequisites": [
           "fy5-10",
           "fy5-14"
+        ],
+        "prior": [
+          {
+            "to": "card:fy5-aaltoliikkeen-perusyhtalo",
+            "use": "Aallon nopeus, taajuus ja aallonpituus: $v = f\\lambda$."
+          },
+          {
+            "to": "card:fy5-poikittainen-aaltoliike",
+            "use": "Aalto voi olla poikittainen tai pitkittäinen."
+          },
+          {
+            "to": "card:fy5-heijastuminen",
+            "use": "Kahden aineen rajapinnalta osa aallosta heijastuu takaisin."
+          },
+          {
+            "to": "card:fy5-diffraktio",
+            "use": "Aalto taipuu sitä enemmän, mitä pidempi aallonpituus on esteeseen verrattuna."
+          },
+          {
+            "to": "card:fy5-kuuloalue",
+            "use": "Ihminen kuulee taajuudet noin $20\\,\\text{Hz}$:stä $20\\,\\text{kHz}$:iin."
+          }
         ],
         "sim": false,
         "glossary": [

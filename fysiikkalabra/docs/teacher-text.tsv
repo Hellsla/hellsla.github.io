@@ -260,3 +260,75 @@ date	lang	id	file	before	after	source
 2026-12-22	fi-easy	fy7-8	content/fi-easy/FY7/fy7-8/inquiry.json	fc0bd93794d02a3d	6eff4670840027a0	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
 2026-12-22	fi-easy	fy7-15	content/fi-easy/FY7/fy7-15/lesson.md	2bd1b9feeaf9ba85	1a570ab1971bc577	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
 2026-12-22	fi-easy	fy7-15	content/fi-easy/FY7/fy7-15/exercises/solutions.md	3bec93777ac40788	a0067c2311a1ffaa	Koordinaattori 2026-12-22 opettajan yövaltuudella B 635, docs/hyvaksynnat.md B 662
+2026-12-22	en	fy5-1	content/en/FY5/fy5-1/meta.json	4f47009edf213bb0	97e83a6c2ac59174	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-1	prior:fy5-1.json	e3b0c44298fc1c14	14b27a662e9e7419	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-1	content/fi-easy/FY5/fy5-1/meta.json	51b6dd6cfb04890c	f80e4a5bb15c289c	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-2	content/en/FY5/fy5-2/meta.json	9813a7ae7f4166e4	3dcd51b42cb3c378	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-2	prior:fy5-2.json	e3b0c44298fc1c14	22b6dd6669251d80	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-2	content/fi-easy/FY5/fy5-2/meta.json	152b6c3257dd6f21	2ed53190c3df618f	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-3	content/en/FY5/fy5-3/meta.json	eaf1cddc075a5d87	06d6c49a481c2e00	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-3	prior:fy5-3.json	e3b0c44298fc1c14	d4895a8aa633ddec	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-3	content/fi-easy/FY5/fy5-3/meta.json	e892bfcdf09c4da2	f871148e47831c37	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-4	content/en/FY5/fy5-4/meta.json	60974a2438753690	69afdaaa78eeb554	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-4	prior:fy5-4.json	e3b0c44298fc1c14	0fb476ced10e3640	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-4	content/fi-easy/FY5/fy5-4/meta.json	cca9b70fb23d8ae4	33ba054a2399514b	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-5	content/en/FY5/fy5-5/meta.json	444991e698ee4049	bc850c5b0603410a	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-5	prior:fy5-5.json	e3b0c44298fc1c14	a4a7e53ef9591625	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-5	content/fi-easy/FY5/fy5-5/meta.json	9e999b5dd2147f96	03c36a79ade0d547	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-6	content/en/FY5/fy5-6/meta.json	28cf74a0ac3d92d3	11b402dead044318	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-6	prior:fy5-6.json	e3b0c44298fc1c14	617453a494287b00	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-6	content/fi-easy/FY5/fy5-6/meta.json	3e663fa02cf1c040	faf1082e50f49472	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-7	content/en/FY5/fy5-7/meta.json	c1b8091f3ab5f0d6	30404ee8f683158f	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-7	prior:fy5-7.json	e3b0c44298fc1c14	4ae6a022a48bfdaa	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-7	content/fi-easy/FY5/fy5-7/meta.json	d4536e5c858db51b	9eae3b570f3c78c8	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-8	content/en/FY5/fy5-8/meta.json	ca50bcd59f2f1bc9	6ff04f761aabe1ce	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-8	prior:fy5-8.json	e3b0c44298fc1c14	5fadd538f1bc5160	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-8	content/fi-easy/FY5/fy5-8/meta.json	cf2680001445c3a1	b3c810686fb3113c	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-9	content/en/FY5/fy5-9/meta.json	9637937b8900a222	0388a938069d1374	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-9	prior:fy5-9.json	e3b0c44298fc1c14	2f150f29a134dd8b	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-9	content/fi-easy/FY5/fy5-9/meta.json	a7fc059ddc752459	32f2b7a22364c3c1	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-10	content/en/FY5/fy5-10/meta.json	cbffc8b62d0304ae	91af07ce4ff4d3eb	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-10	prior:fy5-10.json	e3b0c44298fc1c14	6e012cb9c4fab1f8	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-10	content/fi-easy/FY5/fy5-10/meta.json	1fa41f26f9a40b39	bbae54b7dd5e3ad8	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-11	content/en/FY5/fy5-11/meta.json	0d41a8e7fa3d3649	d8ade5a2a652cabe	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-11	prior:fy5-11.json	e3b0c44298fc1c14	cca36f4b1c2616e8	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-11	content/fi-easy/FY5/fy5-11/meta.json	47bb4f9971a983a8	284db14e190cbf22	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-12	content/en/FY5/fy5-12/meta.json	246e135b58989502	a73e09d1a9a11090	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-12	prior:fy5-12.json	e3b0c44298fc1c14	d06011d48b8d8f53	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-12	content/fi-easy/FY5/fy5-12/meta.json	f25fc3ff27d774ec	3807b2166235b53a	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-13	content/en/FY5/fy5-13/meta.json	31a7cf4844a32a43	e14c7f5c4b33c3f9	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-13	prior:fy5-13.json	e3b0c44298fc1c14	9ed186351e677f69	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-13	content/fi-easy/FY5/fy5-13/meta.json	0e6cc7052c53b400	98d4d64cc2b624d5	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-14	content/en/FY5/fy5-14/meta.json	dd537483ed4caa02	c00e867e26658fcc	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-14	prior:fy5-14.json	e3b0c44298fc1c14	a8469f45fe9741b4	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-14	content/fi-easy/FY5/fy5-14/meta.json	9c48f3fcf2e98afc	8d205facc7b1528a	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-15	content/en/FY5/fy5-15/meta.json	c85ad72cb6161859	41b8a2678e047693	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-15	prior:fy5-15.json	e3b0c44298fc1c14	76ed6bb2d24844aa	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-15	content/fi-easy/FY5/fy5-15/meta.json	3a03e1db4095a2aa	adb75c6cf237c69d	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-16	content/en/FY5/fy5-16/meta.json	d1148ec84ecb93bf	cca5d3b3e127ade0	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-16	prior:fy5-16.json	e3b0c44298fc1c14	f2502ab4a4818bc1	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-16	content/fi-easy/FY5/fy5-16/meta.json	193580c2870a603c	fe2399b7f2691ee3	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-17	content/en/FY5/fy5-17/meta.json	666cf80fe8abade3	b2d84620f10c0abc	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy5-17	prior:fy5-17.json	e3b0c44298fc1c14	fd182ffe6519b0e9	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy5-17	content/fi-easy/FY5/fy5-17/meta.json	60f364505ddc2c4e	f217952f516abf11	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-23	en	fy5-5	content/en/FY5/fy5-5/meta.json	444991e698ee4049	1b76430457e8da9d	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	en	fy5-5	prior:fy5-5.json	e3b0c44298fc1c14	925428601f9f0967	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	fi-easy	fy5-5	content/fi-easy/FY5/fy5-5/meta.json	9e999b5dd2147f96	391654ab98bc1b31	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	en	fy5-6	content/en/FY5/fy5-6/meta.json	28cf74a0ac3d92d3	ef8b5ba441cbba9b	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	en	fy5-6	prior:fy5-6.json	e3b0c44298fc1c14	9309c98aa1efffaf	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	fi-easy	fy5-6	content/fi-easy/FY5/fy5-6/meta.json	3e663fa02cf1c040	e283d09795aef23d	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	en	fy5-8	content/en/FY5/fy5-8/meta.json	ca50bcd59f2f1bc9	ffbbaff06aa527e3	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	en	fy5-8	prior:fy5-8.json	e3b0c44298fc1c14	4da0baca1a19291f	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	fi-easy	fy5-8	content/fi-easy/FY5/fy5-8/meta.json	cf2680001445c3a1	43dd6f395066eb18	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	en	fy5-9	content/en/FY5/fy5-9/meta.json	9637937b8900a222	fa2c2fc314c7cbf4	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	en	fy5-9	prior:fy5-9.json	e3b0c44298fc1c14	3540331886c0056b	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	fi-easy	fy5-9	content/fi-easy/FY5/fy5-9/meta.json	a7fc059ddc752459	628f5a19af789bc4	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	en	fy5-14	content/en/FY5/fy5-14/meta.json	dd537483ed4caa02	f4984ee9f55e23df	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	en	fy5-14	prior:fy5-14.json	e3b0c44298fc1c14	c6f98425771aba17	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	fi-easy	fy5-14	content/fi-easy/FY5/fy5-14/meta.json	9c48f3fcf2e98afc	ec2ed48cb2cedf8c	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	en	fy5-15	content/en/FY5/fy5-15/meta.json	c85ad72cb6161859	d560eb7cbd84b3c7	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	en	fy5-15	prior:fy5-15.json	e3b0c44298fc1c14	6df2675bc034e0b3	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	fi-easy	fy5-15	content/fi-easy/FY5/fy5-15/meta.json	3a03e1db4095a2aa	54e51228d51b7293	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	fi	fy5-16	prior:fy5-16.json	e3b0c44298fc1c14	74645f3d711c8ea0	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	en	fy5-16	content/en/FY5/fy5-16/meta.json	d1148ec84ecb93bf	16bf4e43efc2769d	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)
+2026-12-23	fi-easy	fy5-16	content/fi-easy/FY5/fy5-16/meta.json	193580c2870a603c	d170df4ebe918443	B 590, B 649, B 658, B 664, B 687 (docs/hyvaksynnat.md mainissa; yövaltuus B 635)

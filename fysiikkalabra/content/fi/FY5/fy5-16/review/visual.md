@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b23cd29c00b2e05e
+CONTENT-HASH: e445a50f46f46992
 
 ## Blocking
 
-## Polish
-- [Minor] lesson.md, 2. Pysähdy ja mieti — "Melutaso korvalla on $115\,\text{dB}$" while the section's formula uses the A-weighted level: write $115\,\text{dB(A)}$.
-- [Minor] lesson.md, 3. Pysähdy ja mieti — the answer repeats almost word for word the "Jälkikaiunta" paragraph just above (tavut sotkeutuvat, ihmiset korottavat ääntään); the question only recalls the paragraph. Acceptable; a "why does this lead to a higher level" angle would add more.
-- [Minor] lesson.md, 1. block — answer "Kipu alkaa vasta noin 120 dB:n tasolla" is correct per the paragraph; "paljon pienemmällä tasolla" could name 85 dB(A) for concreteness. Optional.
+The previous finding (cramped chains in English) is fixed. The four baked arrows are gone, and each panel has one centred label with two $\to$ arrows. It is the same size as the other labels and legible at 390 px in fi, en and fi-easy. Nothing is clipped or crosses the dashed divider or the drawings.
 
-## Vanhan sisällön löydökset
-- none noted.
+## Polish
+- [Minor] en figure "transducers" (for science:) the chain starts with "signal" (fi "sähkö") under "energy conversion", while the en body text says "electrical energy". "electricity → motion → sound" (and the reverse) might match better; check that it fits the half panel.
 
 ## Checked
-Preview render at 360 px (scrollWidth 360, no katex-error), all three blocks with answers opened; theory-1280-1/-2 (blocks 1 and 2 in place at 1280 px); stage-selita-390-2. Three blocks placed after the paragraph (and figure) they test; answers derivable from the paragraph; nothing given away from the chapter's exercises (no 115 dB task; the ruokala inquiry task asks about measures, not the cause).
+- fig-8-390 in fi, en and fi-easy, each viewed at 3x.
+- fi theory-1280-2 (surrounding layout intact).
+- en aria-label and the loudspeaker and microphone paragraphs.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

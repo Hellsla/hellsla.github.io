@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 4c081d3d12c30a93
+CONTENT-HASH: 66c5104148f64b08
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390 — the Earth fills only about half the canvas width at 390 px; a slightly larger Earth radius on the narrow layout would enlarge the satellite and arrows (carried over from the previous report).
+- [Minor] Pohjatiedot, "Potenssit": "Ratanopeus ratkaistaan neliöjuurella" is loose. Write: "Ratanopeuden ratkaisemiseen tarvitaan neliöjuurta, ja luvut ovat kymmenen potensseina."
 
 ## Checked
-- delta (only inquiry.json changed: the wrong-answer value 30.8 → 31.6 in Koe 1's numeric question): opened fy5-6-stage-tutki-390-1 (simulation, controls, Koe 1 start) and fy5-6-stage-tutki-390-3 (data table, numeric answer row, hint and solution buttons, Johtopäätös). The changed value is a hidden mistake trigger; its feedback text is unchanged and uses LaTeX quantities with the case ending after the maths ($400\,\text{km}$, $6771\,\text{km}$). Layout, table, input and buttons are intact and nothing is clipped. Whether the value 31.6 matches the intended mistake is for science.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: Pohjatiedot opened at 390 and 1280 px in my own render of a scratch build (the listed captures do not show the open rows): rows, KaTeX, wrapping, links, no overflow.
