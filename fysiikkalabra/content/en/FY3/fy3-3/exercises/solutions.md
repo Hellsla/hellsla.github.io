@@ -313,7 +313,7 @@ Check: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, so $c\,T$ is 
 **Given:** points read from the graph: the first point $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$ is at a grid crossing, and the last point, at $100\,{}^\circ\text{C}$, is a little above the grid line $100\,\text{kPa}$, about $102.5\,\text{kPa}$. The pressure is $p = 100\,\text{kPa}$.
 **Find:** the temperature $\theta$ in degrees Celsius when the pressure is $100\,\text{kPa}$
 **Principle:** When the volume and the amount of the gas stay the same, the pressure depends linearly on the temperature: $p = p_0 + k\theta$. The slope comes from two points far apart, and the temperature at which the pressure is $100\,\text{kPa}$ is solved from it.
-**Reading the graph:** The points lie nearly on one line. The pressure $p_0 = 75\,\text{kPa}$ at the temperature $0\,{}^\circ\text{C}$ is read from a grid line. The pressure of the last point is read just above the $100\,\text{kPa}$ line: about $102.5\,\text{kPa}$. The slope is $k = \dfrac{(102.5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0.275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
+**Reading the graph:** The points lie nearly on one line. The pressure at the temperature $0\,{}^\circ\text{C}$ is $p_0 = 75\,\text{kPa}$: the first point is at a grid intersection. The vertical axis of the picture is at $-150\,{}^\circ\text{C}$, so $p_0$ is not read from it. The pressure of the last point is read just above the $100\,\text{kPa}$ line: about $102.5\,\text{kPa}$. The slope is $k = \dfrac{(102.5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0.275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
 **Formula:** $$\begin{aligned} p &= p_0 + k\theta \\
 \theta &= \dfrac{p - p_0}{k}
 \end{aligned}$$

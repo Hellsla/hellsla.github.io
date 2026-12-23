@@ -226,7 +226,7 @@ def _wall_option(name, desc, kind):
     elif kind == "equal":
         f.arrow(28, 100, 272, 100, HEAT, 4, 18); f.arrow(272, 150, 28, 150, HEAT, 4, 18)
     elif kind == "net":
-        f.arrow(28, 100, 272, 100, HEAT, 7, 24); f.arrow(272, 150, 28, 150, HEAT, 2.5, 12)
+        f.arrow(28, 125, 272, 125, HEAT, 4, 18)
     elif kind == "hole": f.arrow(28, 125, 272, 125, HEAT, 4, 18)
     return f.svg()
 
@@ -234,7 +234,7 @@ def _wall_option(name, desc, kind):
 _WG = "Vaihtoehto: kaavakuva seinän poikkileikkauksesta. Vasemmalla sisällä on 21 °C ja oikealla ulkona -15 °C. "
 def pick_wall_cold(): return _wall_option("wall-cold", _WG + "Sininen nuoli kulkee seinän läpi ulkoa sisälle.", "cold")
 def pick_wall_equal(): return _wall_option("wall-equal", _WG + "Kaksi yhtä paksua oranssia nuolta kulkee seinän läpi, toinen sisältä ulos ja toinen ulkoa sisälle.", "equal")
-def pick_wall_net(): return _wall_option("wall-net", _WG + "Kaksi oranssia nuolta kulkee seinän läpi: paksu sisältä ulos ja ohut ulkoa sisälle.", "net")
+def pick_wall_net(): return _wall_option("wall-net", _WG + "Yksi oranssi nuoli kulkee umpinaisen seinän läpi sisältä ulos.", "net")
 def pick_wall_hole(): return _wall_option("wall-hole", _WG + "Seinässä on aukko. Yksi oranssi nuoli kulkee aukon kautta sisältä ulos; umpinaisessa seinän osassa ei ole nuolia.", "hole")
 
 

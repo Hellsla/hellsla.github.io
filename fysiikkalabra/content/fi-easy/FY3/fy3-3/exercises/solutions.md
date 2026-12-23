@@ -287,7 +287,7 @@ Tarkistus: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, joten $c\
 **Annettu:** kuvaajasta luetut pisteet: ensimmäinen piste $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$ on ruudukon ristikohdassa ja viimeinen piste on lämpötilassa $100\,{}^\circ\text{C}$ vähän ruudukon $100\,\text{kPa}$-viivan yläpuolella, noin $102{,}5\,\text{kPa}$. Paine on $p = 100\,\text{kPa}$.
 **Kysytty:** lämpötila $\theta$ celsiusasteina, kun paine on $100\,\text{kPa}$
 **Periaate:** Kaasun tilavuus ja ainemäärä pysyvät samoina. Silloin paine riippuu lämpötilasta lineaarisesti: $p = p_0 + k\theta$. Suoran kulmakerroin saadaan kahdesta kaukana toisistaan olevasta pisteestä. Sen avulla ratkaistaan lämpötila, jossa paine on $100\,\text{kPa}$.
-**Kuvaajan lukeminen:** Pisteet ovat lähes samalla suoralla. Paine $p_0 = 75\,\text{kPa}$ lämpötilassa $0\,{}^\circ\text{C}$ luetaan ruudukon viivalta. Viimeisen pisteen paine luetaan viivan $100\,\text{kPa}$ yläpuolelta: se on noin $102{,}5\,\text{kPa}$. Kulmakerroin on $k = \dfrac{(102{,}5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0{,}275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
+**Kuvaajan lukeminen:** Pisteet ovat lähes samalla suoralla. Paine lämpötilassa $0\,{}^\circ\text{C}$ on $p_0 = 75\,\text{kPa}$. Ensimmäinen piste on ruudukon ristikohdassa. Kuvan pystyakseli on kohdassa $-150\,{}^\circ\text{C}$, joten arvoa $p_0$ ei lueta siltä. Viimeisen pisteen paine luetaan viivan $100\,\text{kPa}$ yläpuolelta: se on noin $102{,}5\,\text{kPa}$. Kulmakerroin on $k = \dfrac{(102{,}5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0{,}275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
 **Kaava:** $$\begin{aligned} p &= p_0 + k\theta \\
 \theta &= \dfrac{p - p_0}{k}
 \end{aligned}$$
