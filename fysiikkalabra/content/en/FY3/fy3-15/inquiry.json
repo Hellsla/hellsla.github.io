@@ -87,11 +87,11 @@
           "feedback": "District heating requires the steam to be condensed so hot that its heat is good enough to heat buildings. Then the difference in pressure and temperature of the steam across the turbine gets smaller, and the turbine does less work. The second table in the Investigate part shows how much electricity is lost."
         },
         {
-          "text": "Bea: The electric power decreases by as much as district heating is obtained, because there is only a certain amount of energy in the fuel.",
-          "feedback": "District heating is taken from the waste heat of the condenser, not from electricity. If the electric power decreased by as much as heat is obtained, combined production would gain nothing. In the table in the Investigate part, electricity decreases by only a small part of the added heat."
+          "text": "Bea: The electric power decreases by exactly as much power as is obtained as district heating, because there is only a certain amount of energy in the fuel.",
+          "feedback": "District heating is taken from the waste heat of the condenser, not from electricity. If the electric power decreased by exactly the amount of heat power obtained, combined production would gain nothing. In the table in the Investigate part, electricity decreases by only a small part of the added heat."
         },
         {
-          "text": "Cem: The electric power decreases, but much less than district heating is obtained, because the heat of the condenser was wasted before anyway.",
+          "text": "Cem: The electric power decreases, but by much less than the district heating power obtained, because the heat of the condenser was wasted before anyway.",
           "correct": true,
           "feedback": "The second table in the Investigate part supports this: when $232\\,\\text{MW}$ of district heating is taken, the electric power decreases by only $40\\,\\text{MW}$. For every megawatt of district heating about $0.17\\,\\text{MW}$ of electricity is lost."
         },
@@ -350,7 +350,7 @@
         {
           "text": "The denominators of the efficiencies are different things: bought fuel in a coal power plant, the power of the air flow in a wind turbine, which is neither bought nor used up. The numbers do not tell about the use of fuel.",
           "correct": true,
-          "feedback": "Correct. The $\\eta = 0.40$ of a coal power plant means that 2.5 times as much coal has to be burned as the energy of the electricity. The $\\eta = 0.42$ of a wind turbine tells what fraction of the kinetic energy of the air flowing through the rotor is turned into electricity, but the wind blows without anything being burned. The comparison requires looking at fuel use, emissions and costs."
+          "feedback": "Correct. The $\\eta = 0.40$ of a coal power plant means that the coal burned must contain 2.5 times as much energy as the electricity produced. The $\\eta = 0.42$ of a wind turbine tells what fraction of the kinetic energy of the air flowing through the rotor is turned into electricity, but the wind blows without anything being burned. The comparison requires looking at fuel use, emissions and costs."
         },
         {
           "text": "The efficiency of the wind turbine has been calculated wrongly, because no power plant can exceed an efficiency of 0.40.",

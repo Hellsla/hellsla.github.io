@@ -132,7 +132,7 @@ c_\text{w} m_\text{w} \Delta T_\text{w} &= c_\text{i} m_\text{i} \Delta T_\text{
 &= m_\text{i} (c_\text{i} \Delta T_\text{i} + s) \\
 m_\text{i} &= \dfrac{c_\text{w} m_\text{w} \Delta T_\text{w}}{c_\text{i} \Delta T_\text{i} + s}
 \end{aligned}$$
-**Conversions:** The temperature differences are the same in kelvins: the water falls by $35\,\text{K}$ and the ice rises by $\Delta T_\text{i} = 0 - (-20) = 20\,\text{K}$. The latent heat of fusion is $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$ and finally $1\,\text{kg} = 1000\,\text{g}$.
+**Conversions:** The temperature differences are the same in kelvins: the temperature of the water falls by $35\,\text{K}$ and that of the ice rises by $\Delta T_\text{i} = 0 - (-20) = 20\,\text{K}$. The latent heat of fusion is $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$ and finally $1\,\text{kg} = 1000\,\text{g}$.
 **Substitution:** $m_\text{i} = \dfrac{4190 \cdot 0.600 \cdot 35.0\,\text{J}}{2100 \cdot 20\,\tfrac{\text{J}}{\text{kg}} + 334\,000\,\tfrac{\text{J}}{\text{kg}}} = \dfrac{87\,990\,\text{J}}{376\,000\,\tfrac{\text{J}}{\text{kg}}} = 0.23401\,\text{kg} = 234.0\,\text{g}$
 **Answer:** $234\,\text{g}$, three significant figures, because the mass of the water $0.600\,\text{kg}$ and its temperature $35.0\,{}^\circ\text{C}$ have three figures; the sum in the denominator $42\,000 + 334\,000 = 376\,000\,\tfrac{\text{J}}{\text{kg}}$ is precise to thousands, that is also to three figures.
 **Reasonableness:** If there were more ice, some of it would be left unmelted and the temperature would be $0\,{}^\circ\text{C}$. If there were less, all of it would melt and the temperature would be above $0\,{}^\circ\text{C}$.
@@ -150,7 +150,7 @@ We check by comparing the heat given out by the water with the quantities of hea
 Q_\text{w} &= c_\text{i} m_\text{i} \Delta T_\text{i} + s m_\text{melt} \\
 m_\text{melt} &= \dfrac{Q_\text{w} - c_\text{i} m_\text{i} \Delta T_\text{i}}{s}
 \end{aligned}$$, when $c_\text{i} m_\text{i} \Delta T_\text{i} \le Q_\text{w} < c_\text{i} m_\text{i} \Delta T_\text{i} + s m_\text{i}$. The mass left is $m_\text{i} - m_\text{melt}$
-**Conversions:** The temperature differences are the same in kelvins: the water falls by $15\,\text{K}$ and the ice rises by $\Delta T_\text{i} = 10\,\text{K}$. The latent heat of fusion is $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$ and finally $1\,\text{kg} = 1000\,\text{g}$.
+**Conversions:** The temperature differences are the same in kelvins: the temperature of the water falls by $15\,\text{K}$ and that of the ice rises by $\Delta T_\text{i} = 10\,\text{K}$. The latent heat of fusion is $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$ and finally $1\,\text{kg} = 1000\,\text{g}$.
 
 **Substitution:** $Q_\text{w} = 4190 \cdot 0.200 \cdot 15.0\,\text{J} = 12\,570\,\text{J}$, $c_\text{i} m_\text{i} \Delta T_\text{i} = 2100 \cdot 0.300 \cdot 10.0\,\text{J} = 6300\,\text{J}$ and $s m_\text{i} = 100\,200\,\text{J}$. The water is enough to warm the ice but not to melt all of it, so $T = 0\,{}^\circ\text{C}$. $m_\text{melt} = \dfrac{12\,570\,\text{J} - 6300\,\text{J}}{334\,000\,\tfrac{\text{J}}{\text{kg}}} = 0.018772\,\text{kg}$, so the ice left is $0.300\,\text{kg} - 0.018772\,\text{kg} = 0.28123\,\text{kg} = 281.2\,\text{g}$
 **Answer:** $281\,\text{g}$, three significant figures, because the masses $0.200\,\text{kg}$ and $0.300\,\text{kg}$ and the temperatures $15.0\,{}^\circ\text{C}$ and $-10.0\,{}^\circ\text{C}$ have three figures; the subtraction $0.300 - 0.0188$ gives the result to the nearest gram.
@@ -174,7 +174,7 @@ $$\begin{aligned} &c_\text{w} m_\text{w} \Delta T_\text{w} + s m_\text{w} - c_\t
 &\quad = c_\text{i} (m_\text{i} + m_\text{w})\,T \\
 T &= \dfrac{c_\text{w} m_\text{w} \Delta T_\text{w} + s m_\text{w} + c_\text{i} m_\text{i} T_\text{i}}{c_\text{i} (m_\text{i} + m_\text{w})}
 \end{aligned}$$. The water gives out the heat $c_\text{w} m_\text{w} \Delta T_\text{w}$ when it cools to $0\,{}^\circ\text{C}$, $s m_\text{w}$ when it freezes and $c_\text{i} m_\text{w} (0 - T)$ when the ice formed cools to the temperature $T$. The original ice takes the heat $c_\text{i} m_\text{i} (T - T_\text{i})$ when it warms from $T_\text{i}$ to $T$
-**Conversions:** The temperature differences are the same in kelvins: the water falls by $10\,\text{K}$ and the ice rises by $0 - (-40) = 40\,\text{K}$. The latent heat of fusion is $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$.
+**Conversions:** The temperature differences are the same in kelvins: the temperature of the water falls by $10\,\text{K}$ and that of the ice rises by $0 - (-40) = 40\,\text{K}$. The latent heat of fusion is $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$.
 **Substitution:** The water can give out at most $$\begin{aligned} &4190 \cdot 0.100 \cdot 10.0\,\text{J} \\ &+ 334\,000 \cdot 0.100\,\text{J} \\ &= 37\,590\,\text{J} \end{aligned}$$, but warming the ice to $0\,{}^\circ\text{C}$ needs $$\begin{aligned} &2100 \cdot 0.500 \cdot 40.0\,\text{J} \\ &= 42\,000\,\text{J} \end{aligned}$$, so all the water freezes.
 
 The terms in the numerator are $4190\,\text{J}$, $33\,400\,\text{J}$ and $$\begin{aligned} &2100 \cdot 0.500 \cdot (-40.0)\,\text{J} \\ &= -42\,000\,\text{J} \end{aligned}$$, and the denominator is $2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.600\,\text{kg} = 1260\,\tfrac{\text{J}}{\text{K}}$, so
@@ -344,7 +344,7 @@ T_\text{i} &= 0\,{}^\circ\text{C} \\
 \Delta T_\text{w,min} &= \dfrac{Q_\text{i}}{c_\text{w} m_\text{w}} \\
 T_\text{w,min} &= 0\,{}^\circ\text{C} \\
 &\quad + \Delta T_\text{w,min}
-\end{aligned}$$. The first two rows hold in a row where all the ice melts. The limit is $T_\text{w,min}$
+\end{aligned}$$. The first two lines of the formula hold for any table row in which all the ice melts. The limit is $T_\text{w,min}$
 **Conversions:** The changes in temperature are the same in degrees Celsius and in kelvins, and the cooling of the water to $0\,{}^\circ\text{C}$ is $\Delta T_\text{w} = T_\text{w} - 0\,{}^\circ\text{C}$, the same number in kelvins. The latent heat of fusion is $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$.
 **Substitution:** b) $$\begin{aligned} Q_\text{i} &= 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.300\,\text{kg} \cdot 40\,\text{K} \\ &- 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.400\,\text{kg} \cdot 8.1\,\text{K} \\ &= 50\,280\,\text{J} - 13\,575.6\,\text{J} \\ &= 36\,704.4\,\text{J} \end{aligned}$$. Melting needs $s m_\text{i} = 334\,000 \cdot 0.100\,\text{J} = 33\,400\,\text{J}$, so $\Delta T_\text{i} = \dfrac{36\,704.4\,\text{J} - 33\,400\,\text{J}}{2100 \cdot 0.100\,\tfrac{\text{J}}{\text{K}}} = 15.7\,\text{K}$, that is $T_\text{i} = -15.7\,{}^\circ\text{C}$.
 

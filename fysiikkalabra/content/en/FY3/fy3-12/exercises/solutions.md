@@ -189,10 +189,10 @@ According to the table, the temperature of cup B falls from $80.0\,{}^\circ\text
 **Conversions:** A temperature difference is the same in degrees Celsius and in kelvins, so no conversions are needed: $\Delta T = 21\,{}^\circ\text{C} - (-15\,{}^\circ\text{C}) = 36\,\text{K}$. The other units are already $\text{m}^2$ and $\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$.
 **Substitution:** $P = 1.0\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}} \cdot 1.6\,\text{m}^2 \cdot 36\,\text{K} = 57.6\,\text{W}$
 **Answer:** $58\,\text{W}$, two significant figures. The limiting data are $U = 1.0$, $A = 1.6\,\text{m}^2$ and the difference of whole degrees $\Delta T = 36\,\text{K}$.
-**Reasonableness:** The student calculated $21 - 15 = 6$, that is, treated the frost reading of the outdoor temperature as a positive number. The correct difference is $21 + 15 = 36\,\text{K}$.
+**Reasonableness:** The student calculated $21 - 15 = 6$, that is, treated the below-zero outdoor temperature as a positive number. The correct difference is $21 + 15 = 36\,\text{K}$.
 
-The error can be noticed with rounded numbers: the temperature difference between the room and the frost is about $20 + 15 = 35\,\text{K}$, so the power is about $1.0 \cdot 1.6 \cdot 35 \approx 56\,\text{W}$, not $9.6\,\text{W}$. The student's value is $36 / 6 = 6$ times too small. Back-calculation: $57.6 / (1.0 \cdot 1.6) = 36\,\text{K}$.
-**Model answer a):** The student calculated the temperature difference incorrectly: they subtracted $15$ from $21$ instead of subtracting $-15$. With rounded numbers the error can be noticed, because the difference between the room and the frost is clearly over $30\,\text{K}$, so the result $9.6\,\text{W}$ is about six times too small.
+The error can be noticed with rounded numbers: the temperature difference between the room and the freezing air outside is about $20 + 15 = 35\,\text{K}$, so the power is about $1.0 \cdot 1.6 \cdot 35 \approx 56\,\text{W}$, not $9.6\,\text{W}$. The student's value is $36 / 6 = 6$ times too small. Back-calculation: $57.6 / (1.0 \cdot 1.6) = 36\,\text{K}$.
+**Model answer a):** The student calculated the temperature difference incorrectly: they subtracted $15$ from $21$ instead of subtracting $-15$. With rounded numbers the error can be noticed, because the difference between the room and the freezing air outside is clearly over $30\,\text{K}$, so the result $9.6\,\text{W}$ is about six times too small.
 
 ## fy3-12-L2-07
 **Given:** $A = 0.50\,\text{m}^2$; the points $(\Delta T, P)$ of the table; the line passes approximately through the points $(0\,\text{K};\ 0\,\text{W})$ and $(50.0\,\text{K};\ 8.75\,\text{W})$
@@ -229,7 +229,7 @@ In reality the radiation of the Sun varies strongly with the season, the albedo 
 
 The loss of ice cannot continue indefinitely, because there is only a limited amount of ice.
 
-The biggest simplification is that the loss of the September minimum is calculated as if the sea were open all year round at the annual mean of $90\,\tfrac{\text{W}}{\text{m}^2}$, so the estimate is an upper limit.
+The biggest simplification is that the ice loss measured at the September minimum is treated as if the sea were open all year round at the annual mean of $90\,\tfrac{\text{W}}{\text{m}^2}$, so the estimate is an upper limit.
 
 ## fy3-12-L3-05
 **Given:** $P_\text{abs} = 239\,\tfrac{\text{W}}{\text{m}^2}$, the share absorbed by the atmosphere $f = 0.80$, the remaining $1 - f = 0.20$ goes straight into space; the atmosphere radiates half upwards and half downwards; the points $(T, P)$ of the table
@@ -238,7 +238,7 @@ The biggest simplification is that the loss of the September minimum is calculat
 **Formula:** $$\begin{aligned} P_\text{abs} &= (1 - f)S + \dfrac{fS}{2} \\ &= \left(1 - \dfrac{f}{2}\right)S \\ S &= \dfrac{P_\text{abs}}{1 - f/2} \end{aligned}$$. Check at the surface: $S = 239\,\tfrac{\text{W}}{\text{m}^2} + \tfrac{fS}{2}$. The temperature is interpolated between the points $(T_1, P_1)$ and $(T_2, P_2)$ of the table: $T = T_1 + \dfrac{S - P_1}{P_2 - P_1}\,(T_2 - T_1)$
 **Conversions:** A temperature in kelvins is converted to degrees Celsius by subtracting $273.15$: $T_\text{C} = T - 273.15\,\text{K}$.
 **Substitution:** $S = \dfrac{239\,\tfrac{\text{W}}{\text{m}^2}}{1 - 0.40} = 398.3\,\tfrac{\text{W}}{\text{m}^2}$. Check: $239 + 0.40 \cdot 398.3 = 398.3\,\tfrac{\text{W}}{\text{m}^2}$. The value $398.3$ is between the points $288\,\text{K}$ ($390$) and $303\,\text{K}$ ($478$) of the table: $T = 288\,\text{K} + \dfrac{398.3 - 390}{478 - 390} \cdot 15\,\text{K} = 289.4\,\text{K}$. $T_\text{C} = 289.4\,\text{K} - 273.15\,\text{K} = 16.3\,{}^\circ\text{C}$
-**Answer:** $16\,{}^\circ\text{C}$ (calculated $16.3\,{}^\circ\text{C}$), two significant figures, because linear interpolation on a curved table limits the result to an accuracy of about $\pm 0.5\,\text{K}$.
+**Answer:** $16\,{}^\circ\text{C}$ (calculated $16.3\,{}^\circ\text{C}$), two significant figures, because linear interpolation between table points of a curved relationship limits the result to an accuracy of about $\pm 0.5\,\text{K}$.
 **Reasonableness:** A temperature of $16\,{}^\circ\text{C}$ is close to the real mean temperature of the Earth, about $+15\,{}^\circ\text{C}$. The power $398.3\,\tfrac{\text{W}}{\text{m}^2}$ is larger than $239\,\tfrac{\text{W}}{\text{m}^2}$, as it should be, because the surface receives extra energy from the atmosphere. The limiting case $f = 0$ gives $S = 239\,\tfrac{\text{W}}{\text{m}^2}$, which corresponds in the table to about $255\,\text{K}$.
 **Model answer c):** Without the atmosphere the surface would radiate only the power it absorbs, $239\,\tfrac{\text{W}}{\text{m}^2}$, which corresponds in the table to $255\,\text{K}$, that is, $255 - 273.15 \approx -18\,{}^\circ\text{C}$.
 

@@ -91,9 +91,9 @@ The figure shows the same comparison on an axis: first find between which limits
   <line x1="186" y1="200" x2="580" y2="200" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
   <foreignObject x="143" y="185.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{i}$</div></foreignObject>
   <line x1="186" y1="380" x2="580" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
-  <foreignObject x="56" y="365.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{ice,warm}$</div></foreignObject>
+  <foreignObject x="81" y="365.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{i,warm}$</div></foreignObject>
   <line x1="186" y1="560" x2="580" y2="560" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
-  <foreignObject x="6" y="545.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{ice,warm} - s m_\text{v}$</div></foreignObject>
+  <foreignObject x="31" y="545.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{i,warm} - s m_\text{v}$</div></foreignObject>
   <rect x="260" y="88" width="100" height="62" fill="#a9d1f0"/>
   <path d="M260,60 V150 H360 V60" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
   <foreignObject x="380" y="61.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{only water}$</div></foreignObject>
@@ -128,7 +128,7 @@ The figure shows the same comparison on an axis: first find between which limits
   <foreignObject x="380" y="669.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{all the water freezes}$</div></foreignObject>
   <foreignObject x="138" y="729.5" width="324" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{start: water } {>}\,0\,{}^\circ\text{C},\ \text{ice } {\le}\,0\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="102.5" y="759.5" width="395" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{the lowest regions are possible only}$</div></foreignObject>
-  <foreignObject x="102.5" y="787.5" width="395" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{with cold ice (the lowest: also a lot)}$</div></foreignObject>
+  <foreignObject x="84" y="787.5" width="432" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{with cold ice (the lowest: a lot of it too)}$</div></foreignObject>
 </svg>
 
 So before calculating the temperature, you must work out which phases are present in the end state.
@@ -159,7 +159,7 @@ m_\text{melt} = \frac{Q_\text{w} - c_\text{i} m_\text{i} \Delta T_\text{i}}{s}
 ```
 The mass of ice that is left is $m_\text{i} - m_\text{melt}$. The graph shows how the final temperature depends on the initial temperature of the water when there is $0.30\,\text{kg}$ of water and $0.10\,\text{kg}$ of ice at 0 °C: until the heat given out by the water is enough to melt the ice, the temperature stays at $0\,{}^\circ\text{C}$, and after that it rises. The black dot is the glass of the first figure, where the water is at 20 °C.
 
-<svg viewBox="0 0 600 394" role="img" aria-label="Graph of the formula: final temperature T of 0.30 kg of water and 0.10 kg of ice at 0 °C as a function of the initial temperature of the water Tv. When Tv is below 26.6 °C, some ice is left over and T is 0 °C; at the limit all the ice only just melts and T is still 0 °C. After that all the ice melts and T rises in a straight line, to 40 °C when the water starts at 80 °C. The axes are drawn to scale." style="max-width:100%;font-size:24px">
+<svg viewBox="0 0 600 394" role="img" aria-label="Graph of the formula: final temperature T of 0.30 kg of water and 0.10 kg of ice at 0 °C as a function of the initial temperature of the water Tw. When Tw is below 26.6 °C, some ice is left over and T is 0 °C; at the limit all the ice only just melts and T is still 0 °C. After that all the ice melts and T rises in a straight line, to 40 °C when the water starts at 80 °C. The axes are drawn to scale." style="max-width:100%;font-size:24px">
   <rect x="100" y="70" width="152.8" height="240" fill="#d0e6fb" fill-opacity="0.55"/>
   <line x1="100" y1="250.0" x2="560" y2="250.0" stroke="#e3dccb" stroke-width="1.5"/>
   <line x1="100" y1="190.0" x2="560" y2="190.0" stroke="#e3dccb" stroke-width="1.5"/>
@@ -190,7 +190,7 @@ The mass of ice that is left is $m_\text{i} - m_\text{melt}$. The graph shows ho
   <foreignObject x="108" y="76" width="128" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:left">$\text{ice left over}$</div></foreignObject>
   <foreignObject x="108" y="110" width="128" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:left">$T = 0\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="350" y="256.0" width="220" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:left">$\text{all ice melts}$</div></foreignObject>
-  <foreignObject x="135.0" y="260.0" width="110" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:center">$\text{initial glass}$</div></foreignObject>
+  <foreignObject x="135.0" y="260.0" width="110" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:center">$\text{glass at start}$</div></foreignObject>
 </svg>
 
 In case 3 the cold ice freezes some of the water. As long as some water is left, ice and water are present together and the temperature is $0\,{}^\circ\text{C}$. In case 4 all the water freezes, and the temperature of the ice is found from the same energy balance in the Level 3 exercise.

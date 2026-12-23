@@ -260,7 +260,7 @@
         },
         {
           "text": "Series A, because its pressure falls more slowly as the volume increases, so the gas is warmer.",
-          "feedback": "Wrong: in both series the product $pV$ stays constant, so the pressure decreases in the same way as the volume increases, in inverse proportion. How fast the pressure decreases does not tell the temperature."
+          "feedback": "Wrong: in both series the product $pV$ stays constant, so as the volume increases, the pressure decreases in the same way in both series, in inverse proportion. How fast the pressure decreases does not tell the temperature."
         },
         {
           "text": "It cannot be deduced, because the volumes of the series are different and the pressure decreases in both.",
@@ -403,7 +403,7 @@
     {
       "id": "fy3-10-L3-01",
       "level": 3,
-      "text": "At rest, a person breathes into the lungs with one inhalation air that takes up a volume of $0.55\\,\\textsf{l}$ at a temperature of $37\\,{}^\\circ\\text{C}$. The pressure of the air in the lungs is $101\\,\\text{kPa}$.\n\nHow many molecules are in one breath? The Avogadro constant is $6.022 \\cdot 10^{23}\\,\\tfrac{1}{\\text{mol}}$ and $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Give the answer in the form $a \\cdot 10^{22}$. Justify why the calculation does not need information about which gases the air consists of.",
+      "text": "At rest, a person draws into the lungs, in one breath, air that takes up a volume of $0.55\\,\\textsf{l}$ at a temperature of $37\\,{}^\\circ\\text{C}$. The pressure of the air in the lungs is $101\\,\\text{kPa}$.\n\nHow many molecules are in one breath? The Avogadro constant is $6.022 \\cdot 10^{23}\\,\\tfrac{1}{\\text{mol}}$ and $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Give the answer in the form $a \\cdot 10^{22}$. Justify why the calculation does not need information about which gases the air consists of.",
       "answer": 1.3,
       "unit": "· 10²²",
       "tolerance": 0.02

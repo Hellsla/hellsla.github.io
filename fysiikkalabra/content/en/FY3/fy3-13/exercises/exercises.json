@@ -328,7 +328,7 @@
         },
         {
           "text": "The pressure does not change with the temperature, because the difference between the readings $102.0\\,\\text{kPa}$ and $102.8\\,\\text{kPa}$ stays within the uncertainty.",
-          "feedback": "Too strong a conclusion. When a difference cannot be shown, that does not prove that there is no difference: two close temperatures do not separate a small change. In the whole data the pressure clearly increases, and the difference $13.5\\,\\text{kPa}$ is much greater than the uncertainty."
+          "feedback": "Too strong a conclusion. When a difference cannot be shown, that does not prove that there is no difference: two temperatures that are close together cannot resolve a small change. In the whole data the pressure clearly increases, and the difference $13.5\\,\\text{kPa}$ is much greater than the uncertainty."
         },
         {
           "text": "The pressure increased from the temperature $20.0\\,{}^\\circ\\text{C}$ to the temperature $60.0\\,{}^\\circ\\text{C}$, because the difference $13.5\\,\\text{kPa}$ is much greater than $\\Delta p$.",

@@ -349,7 +349,7 @@
     {
       "id": "fy3-6-L3-03",
       "level": 3,
-      "text": "A heat store is being planned for a cabin, in which summer solar heat is stored.\n\nThe options are $1.0\\,\\text{m}^3$ of water, whose mass is $1000\\,\\text{kg}$, or dry sand, of which there is $1600\\,\\text{kg}$ in a cubic metre. The temperature of each store varies between $20\\,{}^\\circ\\text{C}$ and $70\\,{}^\\circ\\text{C}$.\n\nHow many cubic metres of sand are needed for it to store as much energy as the water store? Justify why the ratio of the volumes is smaller than the ratio of the specific heat capacities. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and the specific heat capacity of sand is $800\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
+      "text": "A heat store, in which summer solar heat is stored, is being planned for a cabin.\n\nThe options are $1.0\\,\\text{m}^3$ of water, whose mass is $1000\\,\\text{kg}$, or dry sand, of which there is $1600\\,\\text{kg}$ in a cubic metre. The temperature of each store varies between $20\\,{}^\\circ\\text{C}$ and $70\\,{}^\\circ\\text{C}$.\n\nHow many cubic metres of sand are needed for it to store as much energy as the water store? Justify why the ratio of the volumes is smaller than the ratio of the specific heat capacities. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and the specific heat capacity of sand is $800\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "answer": 3.3,
       "unit": "m³",
       "tolerance": 0.02

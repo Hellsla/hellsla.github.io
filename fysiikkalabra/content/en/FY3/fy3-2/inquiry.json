@@ -366,7 +366,7 @@
         {
           "text": "About $98\\,\\text{J}$.",
           "correct": true,
-          "feedback": "Correct. In the lift the force is upwards and the motion is upwards, so $$\\begin{aligned} W &= G h \\\\ &= 98.1\\,\\text{N} \\cdot 1.0\\,\\text{m} \\\\ &\\approx 98\\,\\text{J} \\end{aligned}$$. When carrying horizontally, the supporting force is vertical and the motion is horizontal, so the force is perpendicular to the motion and does no work."
+          "feedback": "Correct. While lifting, the force is upwards and the motion is upwards, so $$\\begin{aligned} W &= G h \\\\ &= 98.1\\,\\text{N} \\cdot 1.0\\,\\text{m} \\\\ &\\approx 98\\,\\text{J} \\end{aligned}$$. When carrying horizontally, the supporting force is vertical and the motion is horizontal, so the force is perpendicular to the motion and does no work."
         },
         {
           "text": "About $590\\,\\text{J}$.",
@@ -378,7 +378,7 @@
         },
         {
           "text": "$0\\,\\text{J}$, because the speed of the crate does not change.",
-          "feedback": "The work done by a force does not depend on whether the speed changes. In the lift the supporting force and the displacement point in the same direction, so the force does positive work, $98\\,\\text{J}$. Only over the horizontal part is the work zero."
+          "feedback": "The work done by a force does not depend on whether the speed changes. While lifting, the supporting force and the displacement point in the same direction, so the force does positive work, $98\\,\\text{J}$. Only over the horizontal part is the work zero."
         }
       ]
     },
