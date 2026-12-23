@@ -46,7 +46,6 @@ if SITE.name == "site.tmp":
     atexit.register(lambda: shutil.rmtree(SITE, ignore_errors=True))   # a failed build leaves nothing behind (already gone after the swap)
 else:
     SITE.mkdir(exist_ok=True)                         # preview/ is shared by agents building at the same time, so it is never wiped
-LEFT = {p: p.stat().st_mtime_ns for p in SITE.rglob("*.html")}   # pages of earlier builds: one this run does not write again may predate a page it builds
 TPL = ROOT / "templates"
 for f in ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "mediafilter.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "qr-siirto.js", "edistyminen.js", "poista.js", "virhe.js", "haku.js"): shutil.copy(TPL / f, SITE / f)
 card_files = concept_cards.publish(SITE)   # site/kortit/<module>.json, read by Käsitetakomo (scripts/concept_cards.py)
@@ -1079,13 +1078,12 @@ def link_languages():
                 return (f'<details class="lang-menu"><summary><span class="visually-hidden">{esc(here("site.language"))}: </span>'
                         f'<span class="lang-current">{esc(here("format.language_name"))}</span></summary>'
                         f'<ul class="lang-list" aria-label="{esc(here("site.language_choose"))}">{"".join(items)}</ul></details>')
-            old = f.read_text()
-            html = re.sub(r"<!--fl-languages:([\w.-]+)-->", control, old)
+            html = re.sub(r"<!--fl-languages:([\w.-]+)-->", control, f.read_text())
             if lang != i18n.SOURCE:   # a link in the text to a page only the source language has (FY10's investigations from FY9): that page
                 src = OUTS[i18n.SOURCE]
                 html = re.sub(r'\bhref="([\w.-]+\.html)([#?][^"]*)?"', lambda m: m.group(0) if (OUTS[lang] / m.group(1)).is_file() or not (src / m.group(1)).is_file()
                               else f'href="{os.path.relpath(src / m.group(1), OUTS[lang]).replace(os.sep, "/")}{m.group(2) or ""}"', html)
-            if html != old: f.write_text(html)   # an untouched page of an earlier build keeps its time (needs.fatal_errors)
+            f.write_text(html)
 
 
 def chapter_card(html):
@@ -2085,7 +2083,6 @@ for _page in SITE.rglob("*.html"):
     if 'class="prior-link"' in _new or 'class="prior-row"' in _new:   # check 12: a prior-knowledge link must lead to a built page
         _new, _w, _e = needs.fix_links(_new, _page.parent)
         for _m in _w: print(f"WARNING {_page.relative_to(SITE)}: {_m}")
-        _e = needs.fatal_errors(_e, _page, LEFT)
         if _e: sys.exit("\n".join(f"{_page.relative_to(SITE)}: {_m}" for _m in _e))
     if tablefit.EN_ONLY in _new and "\u00ad" in _new:   # 71.5: a unit written in English never carries Finnish soft hyphens, in any site language
         sys.exit(f"{_page.relative_to(SITE)}: English-only unit content has soft hyphens (Finnish hyphenation of English words, scripts/tablefit.py finnish_page)")
