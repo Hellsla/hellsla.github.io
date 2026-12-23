@@ -196,3 +196,8 @@ ja sivunvaihto pysyvät ennallaan. Toteutetaan vain, jos opettaja haluaa.
   luvuissa; kaikki kuvasanat on käännetty; kalvolle ei jää suomea; yksikään nimiö ei leikkaudu kuvan reunaan.
 - **Voimakuviot (opettaja B 815, sanatarkasti):** "Huom voimia ei piirretä irti kappaleista". Voimanuoli alkaa kappaleesta;
   nopeus ja kiihtyvyys saavat olla erillään.
+- **Työntävät voimat (opettaja B 820, tapa A):** työntö-, paine- ja vastusvoiman nuolen kärki koskettaa kappaletta
+  ulkopuolelta, ΣF kappaleen viereen, muut voimat alkavat kappaleesta.
+- **Ei valkoista taustaa (opettaja B 825, sanatarkasti):** "En halua valkoistq taustaa kalvojen kuviib". Kuvien,
+  vaihtoehtokorttien ja simulaatiokehyksen alla näkyy kalvon paperi; kalvot ovat aina vaaleat. Kuvaan ei piirretä
+  valkoista taustapintaa (testi kaatuu); valkoiset esineet ja paperit ovat sallittuja.
