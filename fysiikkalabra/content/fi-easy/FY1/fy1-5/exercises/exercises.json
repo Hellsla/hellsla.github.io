@@ -252,7 +252,7 @@
     {
       "id": "fy1-5-L2-09",
       "level": 2,
-      "text": "Helsingistä Tampereelle on tietä pitkin noin $180\\,\\text{km}$. Kuvittele, että kävelet koko matkan. Kävelet tasaisesti tavallista kävelyvauhtia etkä pidä taukoja. Arvioi ensin päässä, mikä suuruusluokka ajalle tulee sekunteina. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
+      "text": "Helsingistä Tampereelle on tietä pitkin noin $180\\,\\text{km}$. Kuvittele, että kävelet koko matkan. Kävelet tasaisesti tavallista kävelyvauhtia etkä pidä taukoja. Arvioi ensin päässä, mikä suuruusluokka ajalle tulee sekunteina. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"

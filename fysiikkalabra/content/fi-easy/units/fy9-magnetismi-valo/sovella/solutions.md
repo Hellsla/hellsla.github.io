@@ -1294,7 +1294,7 @@ P &= 0{,}012\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\
 \end{aligned}
 $$
 **Vastaus:** Nopeus on $v \approx 0{,}15\,\text{m/s}$ ja teho on $P \approx 17\,\text{mW}$. Tuloksissa on kaksi merkitsevää numeroa, kuten massassa ja ajassa.
-**Järkevyys:** Nopeus on noin $3\,\%$ vapaan pudotuksen loppunopeudesta ($4{,}4\,\text{m/s}$). Tämä vastaa aikojen suhdetta $0{,}45/6{,}8$. Teho on pieni, koska magneetti on kevyt ja liike on hidasta. Yksikkö: $\text{kg} \cdot \text{m/s}^2 \cdot \text{m/s} = \text{W}$.
+**Järkevyys:** Nopeus on noin $7\,\%$ vapaan pudotuksen keskinopeudesta ($2{,}2\,\text{m/s}$). Tämä vastaa aikojen suhdetta $0{,}45/6{,}8$. Teho on pieni, koska magneetti on kevyt ja liike on hidasta. Yksikkö: $\text{kg} \cdot \text{m/s}^2 \cdot \text{m/s} = \text{W}$.
 
 ### c)
 **Kysytty:** miksi magneetti putoaa hitaasti kuparisessa putkessa ja mihin sen potentiaalienergia muuttuu
@@ -1308,7 +1308,7 @@ Potentiaalienergia ei katoa. Pyörrevirrat kulkevat kuparin resistanssin läpi, 
 ### d)
 **Kysytty:** putoamisaika rakoputkessa ja magneetin kääntämisen vaikutus
 **Periaate:** Pyörrevirta tarvitsee suljetun reitin (luku *Lenzin laki ja pyörrevirrat*). Lenzin laki vastustaa vuon muutosta riippumatta kentän suunnasta.
-**Mallivastaus:** Pitkittäinen rako katkaisee kuparirenkaat, joten virta ei voi kiertää putken ympäri. Pyörrevirrat heikkenevät ja kulkevat vain pieninä silmukoina raon vierellä. Vastusvoima on pieni, ja magneetti putoaa lähes vapaasti. Putoamisaika on lähellä aikaa $0{,}45\,\text{s}$, vähän sitä pidempi.
+**Mallivastaus:** Pitkittäinen rako estää virtaa kiertämästä koko putken ympäri. Pyörrevirrat eivät silti häviä. Magneetin yläpuolella virta kiertää yhteen suuntaan ja alapuolella toiseen suuntaan. Siksi virta pääsee sulkeutumaan raon reunoja pitkin. Vastusvoima pienenee vähän. Magneetti putoaa nopeammin kuin ehjässä putkessa, mutta selvästi hitaammin kuin vapaassa pudotuksessa.
 
 Jos magneetti käännetään toisin päin, vuo muuttuu samalla nopeudella. Vain kentän suunta on toinen. Induktiovirran kiertosuunta vaihtuu. Lenzin lain mukaan virran kenttä vastustaa silti vuon muutosta, joten vastusvoima ja putoamisaika pysyvät samoina.
 

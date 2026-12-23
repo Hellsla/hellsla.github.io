@@ -54,6 +54,10 @@
     {
      "value": 12.05,
      "feedback": "Summasi on oikein. Keskiarvoon tarvitaan vielä jakolasku: jaa summa mittausten lukumäärällä $n = 5$."
+    },
+    {
+     "value": 3.013,
+     "feedback": "Tarkista, millä luvulla jaat. Laske, montako mittausta on."
     }
    ],
    "ratkaisu": [
@@ -220,6 +224,10 @@
     {
      "value": 129.6,
      "feedback": "Kerroit luvulla $3{,}6$. Kun muunnat yksiköstä $\\text{km/h}$ yksikköön $\\text{m/s}$, jaat luvulla $3{,}6$."
+    },
+    {
+     "value": 36000,
+     "feedback": "Muutit vain kilometrit metreiksi. Muuta myös tunti sekunneiksi."
     }
    ],
    "ratkaisu": [
@@ -287,6 +295,10 @@
     {
      "value": 13.6,
      "feedback": "Luit vain oikean pään lukeman. Tanko alkaa kohdasta $2{,}0\\,\\text{cm}$. Vähennä siis vasemman pään lukema."
+    },
+    {
+     "value": 116,
+     "feedback": "Lukusi näyttää olevan millimetreinä. Vastaus pitää antaa senttimetreinä."
     }
    ],
    "ratkaisu": [
@@ -317,6 +329,10 @@
     {
      "value": 50,
      "feedback": "Luit vain lopputilavuuden. Kappaleen tilavuus on veden pinnan nousu eli lopputilavuus miinus alkutilavuus."
+    },
+    {
+     "value": 40,
+     "feedback": "Tämä on veden tilavuus ennen kuin kappale laitettiin veteen. Katso, paljonko vedenpinta nousee."
     }
    ],
    "ratkaisu": [
@@ -637,6 +653,10 @@
     {
      "value": 2.9,
      "feedback": "Käytit koko vaihteluväliä. Epävarmuus on vaihteluvälin puolikas eli $0{,}3\\,\\text{cm}$."
+    },
+    {
+     "value": 0.01463,
+     "feedback": "Annoit suhteen desimaalilukuna. Vastaus pitää antaa prosentteina."
     }
    ],
    "ratkaisu": [

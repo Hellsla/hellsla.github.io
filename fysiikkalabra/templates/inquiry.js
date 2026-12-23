@@ -80,6 +80,34 @@
     }
     t.value = text; t.rows = Math.min(12, text.split('\n').length + 1); t.hidden = false; t.focus(); t.select();
   };
+  // 3c. the CSV export of an experiment with an `export` key (work queue 52.1, teacher 2026-12-05 B 245/B 255/B 276, tested 2026-12-13):
+  // one icon button next to Kopioi taulukko, no text; it downloads the recorded rows as a CSV that Graphical Analysis Pro opens
+  // (header "h (m),p (kPa)", comma separator, decimal point, UTF-8, LF, no meta row). A column with `noise` (sigma) carries the built-in
+  // scatter: a function of the experiment's state (FNV-1a of the key -> mulberry32 -> Box-Muller, clamped to +-2 sigma), never a random
+  // number, so the same state gives the same file on every device. scripts/export_noise.py is the Python mirror and test_export_noise.py
+  // checks both on every state. The file is made in the browser; nothing is sent. window.flExport is the pure part.
+  const flExport = (() => {
+    const fnv = (t) => { let h = 0x811c9dc5; new TextEncoder().encode(t).forEach((b) => { h = Math.imul(h ^ b, 0x01000193) >>> 0; }); return h >>> 0; };
+    const mulberry = (a) => () => { a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    const short = (v) => String(Math.round(Number(v) * 1e6) / 1e6);
+    const keyOf = (page, id, column, locked, vary, value) =>
+      [page, id, column, Object.keys(locked).sort().map((k) => k + '=' + short(locked[k])).join(','), vary + '=' + short(value)].join('|');
+    const z = (key) => { const next = mulberry(fnv(key)); const u1 = next() || 1 / 4294967296, u2 = next(); return Math.max(-2, Math.min(2, Math.sqrt(-2 * Math.log(u1)) * Math.cos(2 * Math.PI * u2))); };
+    const noise = (key, sigma) => sigma * z(key);
+    const num = (x, d) => { let t = Number(x).toFixed(d); if (t.includes('.')) t = t.replace(/0+$/, '').replace(/\.$/, ''); return t === '-0' ? '0' : t; };
+    const header = (cols) => cols.map((c) => (c.unit ? c.name + ' (' + c.unit + ')' : c.name)).join(',');
+    const has = (v) => v !== null && v !== undefined && v !== '' && typeof v !== 'boolean' && Number.isFinite(Number(v));   // a NaN comes back from localStorage as null
+    const csv = (page, id, cols, locked, vary, data) => [header(cols)].concat(data
+      .filter((r) => cols.every((c) => has(c.key === vary ? r.vary : r[c.key])))   // never 0, NaN or an empty line in the file
+      .map((r) => cols.map((c) => {
+        let v = Number(c.key === vary ? r.vary : r[c.key]);
+        if (c.noise && c.key !== vary) v += noise(keyOf(page, id, c.key, locked, vary, r.vary), c.noise);
+        return num(v, c.decimals == null ? 1 : c.decimals);
+      }).join(','))).join('\n') + '\n';
+    return { fnv, short, keyOf, z, noise, num, csv };
+  })();
+  window.flExport = flExport;
+  const ICON_OK = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5 10 17.5 19 7"/></svg>';
   const bus = new EventTarget();
 
   // 1. a prediction linked to a theory section is revealed once that section has been on screen
@@ -295,7 +323,7 @@
     const varyName = ex.dataset.varyName || vary, lockedNames = ex.dataset.lockedNames ? JSON.parse(ex.dataset.lockedNames) : locked;
     const start = ex.querySelector('.exp-start'), rec = ex.querySelector('.exp-record'), reset = ex.querySelector('.exp-reset');
     const tbody = ex.querySelector('tbody'), status = ex.querySelector('.exp-status'), question = ex.querySelector('.exp-question');
-    const copyBtn = ex.querySelector('.exp-copy'), expStatus = ex.querySelector('.exp-export-status');
+    const copyBtn = ex.querySelector('.exp-copy'), expStatus = ex.querySelector('.exp-export-status'), csvBtn = ex.querySelector('.exp-export');
     const n = [...document.querySelectorAll('.experiment')].indexOf(ex) + 1;   // Koe 1, Koe 2, … in page order
     ex.dataset.koe = n;   // the number in the key, fixed here: the box moved in front of it later (promote) changes the DOM order, never the key
     const skey = 'ruukkilabra:' + pageId + ':koe' + n;
@@ -351,12 +379,14 @@
     };
     whenAdapter((A) => {
       const unit = (k) => (A && A.params && A.params[k] && A.params[k].unit ? A.params[k].unit : '');
-      const td = (x, u, k, raw) => (words[k] && String(x) in words[k] ? `<td data-plain="${attr(cell('', words[k][String(x)]))}" data-value="${attr(cell(x, words[k][String(x)]))}">${words[k][String(x)]}</td>`   // a select's value or a switch in words ("values" of the experiment)
+      const td = (x, u, k, raw) => (x == null ? '<td data-plain="–" data-value="">–</td>'   // no value to measure (the ray does not leave the prism, fy7-11): a dash, never the word "null"
+        : words[k] && String(x) in words[k] ? `<td data-plain="${attr(cell('', words[k][String(x)]))}" data-value="${attr(cell(x, words[k][String(x)]))}">${words[k][String(x)]}</td>`   // a select's value or a switch in words ("values" of the experiment)
         : `<td data-plain="${fi(x)}${u ? ' ' + u : ''}" data-value="${attr(cell(raw === undefined ? x : raw, x))}">${fiTex(x, u)}</td>`);   // plain text for the notes, the bare number for the export
       const shown = (x) => (typeof x === 'string' && !(words[vary] && x in words[vary]) && typeof window.__v === 'function' ? window.__v(x) : x);   // a body or material named in the page's language (sim "values")
       const rowEl = (r) => { const tr = document.createElement('tr'); tr.innerHTML = td(shown(r.vary), unit(vary), vary, r.vary) + measure.map((k) => td(r[k], unit(k), k)).join(''); return tr; };
       const changed = () => {
         if (copyBtn) copyBtn.disabled = !rows.length;
+        if (csvBtn) csvBtn.disabled = !rows.length;
         if (expStatus) expStatus.textContent = '';
         keep(rows);
       };
@@ -386,6 +416,25 @@
         });
       }
       if (saved && saved.length) { rows = saved; kept = savedText; render(); announce(); }   // the measurements of an earlier visit, already stored as they are
+      if (csvBtn) {   // 3c: the download; a failure leaves the button as it was (Kopioi taulukko is the fallback), no text either way
+        const cfg = JSON.parse(ex.dataset.export || '{"columns":[]}'), lockedValues = {};
+        locked.forEach((k) => { lockedValues[k] = initial[k]; });
+        const idle = csvBtn.innerHTML;
+        csvBtn.addEventListener('click', () => {
+          if (!rows.length) return;
+          try {
+            const scatter = cfg.columns.some((c) => c.noise && c.key !== vary);
+            const text = flExport.csv(pageId, id, cfg.columns, lockedValues, vary, rows);
+            const url = URL.createObjectURL(new Blob([text], { type: 'text/csv;charset=utf-8' }));
+            const a = document.createElement('a');
+            a.href = url; a.download = 'ruukkilabra-' + pageId + '-koe' + n + '-' + msg(scatter ? 'export_tag_noise' : 'export_tag') + '.csv';
+            a.style.display = 'none'; document.body.appendChild(a); a.click(); a.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 4000);
+            csvBtn.innerHTML = ICON_OK; csvBtn.dataset.done = '1';
+            setTimeout(() => { csvBtn.innerHTML = idle; delete csvBtn.dataset.done; }, 1500);
+          } catch (e) { /* the button stays as it was */ }
+        });
+      }
       if (copyBtn) copyBtn.addEventListener('click', () => {
         const text = asTsv(tableRows(ex.querySelector('table.exp-table')));
         if (!text) return;
