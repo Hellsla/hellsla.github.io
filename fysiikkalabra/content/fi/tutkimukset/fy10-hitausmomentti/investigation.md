@@ -28,7 +28,7 @@ Kirjoita ennusteesi vihkoon tai työselostuksen hypoteesiksi ennen kuin luet ete
 
 1. Umpinainen sylinteri ja ontto putki päästetään levosta yhtä aikaa samalta korkeudelta vierimään kaltevaa tasoa alas. Kumpi ehtii alas ensin, vai tulevatko ne yhtä aikaa? Miksi?
 2. Onko vierivän sylinterin nopeus tason alapäässä suurempi, yhtä suuri vai pienempi kuin sellaisen kappaleen nopeus, joka liukuu kitkatta alas samalta korkeudelta? Mihin sylinterin potentiaalienergia muuttuu?
-3. Jos osa sylinterin energiasta muuttuu matkalla lämmöksi, esimerkiksi vierimisvastuksen takia, tuleeko mittaamastasi hitausmomentista liian suuri vai liian pieni?
+3. Jos osa sylinterin mekaanisesta energiasta muuttuu matkalla sisäenergiaksi, esimerkiksi vierimisvastuksen takia, tuleeko mittaamastasi hitausmomentista liian suuri vai liian pieni?
 4. Mikä mittauksessasi on todennäköisesti suurin epävarmuuden lähde?
 
 Perustele ennusteesi fysiikan avulla. Palaat siihen johtopäätöksissä.
@@ -77,7 +77,7 @@ E_\text{r} = \tfrac{1}{2}\, I \omega^2
 
 Vierivä sylinteri sekä etenee että pyörii, joten sen liike-energia on etenemisen ja pyörimisen liike-energioiden summa $\tfrac{1}{2}\, m v^2 + \tfrac{1}{2}\, I \omega^2$, missä $v$ on sylinterin keskipisteen nopeus.
 
-**Vieriminen ilman liukumista.** Kun sylinteri vierii liukumatta, sen keskipisteen nopeus ja kulmanopeus liittyvät toisiinsa yhtälöllä $v = r\omega$. Sylinterin ja tason kosketuskohta on silloin joka hetki levossa tason suhteen, joten lepokitka ei tee työtä eikä muuta mekaanista energiaa lämmöksi. Jos lisäksi vierimisvastus ja ilmanvastus ovat merkityksettömän pieniä, sylinterin mekaaninen energia säilyy: kun sylinterin keskipiste laskee korkeuden $h$, potentiaalienergiaa $mgh$ muuttuu etenemisen ja pyörimisen liike-energiaksi. [[apua:fy4-8|Mekaanisen energian säilyminen]]
+**Vieriminen ilman liukumista.** Kun sylinteri vierii liukumatta, sen keskipisteen nopeus ja kulmanopeus liittyvät toisiinsa yhtälöllä $v = r\omega$. Sylinterin ja tason kosketuskohta on silloin joka hetki levossa tason suhteen, joten lepokitka ei tee työtä eikä muuta mekaanista energiaa sisäenergiaksi. Jos lisäksi vierimisvastus ja ilmanvastus ovat merkityksettömän pieniä, sylinterin mekaaninen energia säilyy: kun sylinterin keskipiste laskee korkeuden $h$, potentiaalienergiaa $mgh$ muuttuu etenemisen ja pyörimisen liike-energiaksi. [[apua:fy4-8|Mekaanisen energian säilyminen]]
 
 <svg data-fig="setup" viewBox="0 0 600 400" role="img" aria-label="Kaaviokuva. Umpinainen sylinteri lähtee levosta kaltevan tason yläosasta ja vierii alas. Matka tason suuntaisesti lähtökohdasta loppukohtaan on s. Sylinterin keskipisteen korkeus laskee matkalla h:n verran. Loppukohdassa sylinterin keskipisteen nopeus v osoittaa tason suuntaisesti alas, ja sylinteri pyörii myötäpäivään kulmanopeudella omega. Sylinterin säde on r." style="max-width:100%;font-size:24px">
   <image href="pics/fy10/fy10-hitausmomentti-setup.webp" x="0" y="-1.2" width="600" height="406.2" preserveAspectRatio="none"/>
@@ -209,8 +209,8 @@ Ilmoita mittaamasi hitausmomentti muodossa $I = (I \pm \Delta I)\,\text{kg}\cdot
 ::: tuki OO
 **Epävarmuuden arviointi.** Määritä ensin kulmakertoimen epävarmuus $\Delta a$ sovitusohjelman keskivirheestä tai jyrkimmän ja loivimman suoran avulla: $\Delta a = \dfrac{a_\text{max} - a_\text{min}}{2}$. Etene sitten vaihe kerrallaan:
 
-- Suureen $\dfrac{2g}{a}$ suhteellinen epävarmuus on sama kuin kulmakertoimen, $\dfrac{\Delta a}{a}$.
-- Kun suureesta $\dfrac{2g}{a}$ vähennetään luku $1$, absoluuttinen epävarmuus pysyy samana, mutta erotus on pienempi kuin $\dfrac{2g}{a}$. Erotuksen suhteellinen epävarmuus on siksi selvästi suurempi kuin kulmakertoimen suhteellinen epävarmuus. Tämä on tämän menetelmän heikkous: pienikin virhe nopeudessa näkyy hitausmomentissa suurena.
+- Kaikki korkeudet $h$ on laskettu samoista mitoista $H$ ja $L$, joten niiden virhe muuttaa kulmakerrointa mutta ei näy pisteiden hajonnassa. Lisää se kulmakertoimen suhteelliseen epävarmuuteen: $\dfrac{\Delta a}{a} + \dfrac{\Delta H}{H} + \dfrac{\Delta L}{L}$. Tämä summa on suureen $\dfrac{2g}{a}$ suhteellinen epävarmuus.
+- Kun suureesta $\dfrac{2g}{a}$ vähennetään luku $1$, absoluuttinen epävarmuus pysyy samana, mutta erotus on pienempi kuin $\dfrac{2g}{a}$. Erotuksen suhteellinen epävarmuus on siksi selvästi suurempi kuin suureen $\dfrac{2g}{a}$ suhteellinen epävarmuus. Tämä on tämän menetelmän heikkous: pienikin virhe nopeudessa näkyy hitausmomentissa suurena.
 - Hitausmomentissa on lisäksi tekijä $m r^2$. Suhteelliset epävarmuudet lasketaan yhteen, ja koska säde on toisessa potenssissa, sen suhteellinen epävarmuus lasketaan kahdesti: $\dfrac{\Delta m}{m} + 2 \cdot \dfrac{\Delta r}{r}$.
 - Mallin arvon $\tfrac{1}{2}\, m r^2$ suhteellinen epävarmuus on $\dfrac{\Delta m}{m} + 2 \cdot \dfrac{\Delta r}{r}$.
 

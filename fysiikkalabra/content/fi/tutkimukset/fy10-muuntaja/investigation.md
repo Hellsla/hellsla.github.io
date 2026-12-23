@@ -55,7 +55,7 @@ Todellinen muuntaja ei täytä näitä ehtoja täsmälleen. Tässä työssä sel
 \eta = \frac{P_2}{P_1}
 ```
 
-[[apua:fy2-4|Hyötysuhde]] Kuormitusvastukselle teho on $P_2 = U_2 I_2$. Ensiökäämille tulo $U_1 I_1$ ei kuitenkaan ole aivan sama kuin käämiin tuleva teho: osa ensiövirrasta vain magnetoi rautasydäntä, ja sen kuljettama energia palaa jännitelähteeseen saman jakson aikana. Siksi $U_1 I_1$ on vähintään yhtä suuri kuin ensiöpuolelle todella tuleva teho. Kun lasket hyötysuhteen tulosta $\eta = \dfrac{U_2 I_2}{U_1 I_1}$, saat arvon, joka ei ole todellista hyötysuhdetta suurempi.
+[[apua:fy2-4|Hyötysuhde]] Kuormitusvastukselle teho on $P_2 = U_2 I_2$. Ensiökäämille tulo $U_1 I_1$ ei kuitenkaan ole sama kuin käämiin tuleva teho, ja ero voi olla suuri, kun kuormitus on pieni: osa ensiövirrasta vain magnetoi rautasydäntä, ja sen kuljettama energia palaa jännitelähteeseen saman jakson aikana. Siksi $U_1 I_1$ on vähintään yhtä suuri kuin ensiöpuolelle todella tuleva teho. Kun lasket hyötysuhteen tulosta $\eta = \dfrac{U_2 I_2}{U_1 I_1}$, saat arvon, joka ei ole todellista hyötysuhdetta suurempi.
 
 **Mittarien kytkeminen.** Virtamittari kytketään **sarjaan** sen käämin tai vastuksen kanssa, jonka läpi kulkeva sähkövirta mitataan. Jännitemittari kytketään **rinnan** käämin kanssa, sen kahden navan väliin. Virtamittaria ei koskaan kytketä yksin käämin napoihin, sillä se oikosulkisi käämin.
 
@@ -131,7 +131,7 @@ Ennen mittaamista päätä ja kirjaa ylös, mitä muutat, mitä mittaat ja mitä
 **Ohjattu.** Kokoa muuntaja niin, että rautasydän on suljettu. Tee mittaukset kahdessa osassa.
 
 - **Osa A, jännitteiden suhde.** Kytke toisiokäämin napoihin vain jännitemittari. Kytke ensiökäämiin opettajan ilmoittama jännite ja mittaa ensiöjännite $U_1$ ja toisiojännite $U_2$. Toista mittaus kaikilla opettajan hyväksymillä käämiyhdistelmillä, ja vaihda myös käämien rooleja niin, että sama käämi on vuorollaan ensiö- ja toisiokäämi. Tavoite on vähintään viisi eri kierroslukujen suhdetta, sekä ykköstä pienempiä että suurempia. Kirjaa jokaisella kerralla molemmat kierrosluvut. Lue kullakin yhdistelmällä lukemat kerran: toistoja ei tarvita, koska kuvaajan useat pisteet tasoittavat yksittäisten lukemien satunnaisia virheitä.
-- **Osa B, hyötysuhde.** Valitse opettajan neuvoma käämiyhdistelmä. Mittaa ensin toisiojännite ilman kuormaa. Kytke sitten toisiopiiriin kuormitusvastus ja sen kanssa sarjaan virtamittari sekä ensiöpiiriin virtamittari. Lue kaikki neljä mittaria $U_1$, $I_1$, $U_2$ ja $I_2$ samalla kuormituksella. Katkaise virta, kytke se uudelleen ja lue lukemat vielä kahdesti, niin että saat kolme lukemasarjaa.
+- **Osa B, hyötysuhde.** Valitse opettajan neuvoma käämiyhdistelmä. Mittaa ensin ensiöjännite $U_1$ ja toisiojännite $U_2$ ilman kuormaa. Kytke sitten toisiopiiriin kuormitusvastus ja sen kanssa sarjaan virtamittari sekä ensiöpiiriin virtamittari. Lue kaikki neljä mittaria $U_1$, $I_1$, $U_2$ ja $I_2$ samalla kuormituksella. Katkaise virta, kytke se uudelleen ja lue lukemat vielä kahdesti, niin että saat kolme lukemasarjaa.
 
 Pidä sähkövirrat opettajan ilmoittamien rajojen alapuolella.
 :::
@@ -163,7 +163,7 @@ Voit käyttää esimerkiksi tällaisia taulukoita:
 | | | | | | |
 | | | | | | |
 
-**Osa B.** Kirjaa taulukon yläpuolelle käämien kierrosluvut ja toisiojännite ilman kuormaa.
+**Osa B.** Kirjaa taulukon yläpuolelle käämien kierrosluvut sekä ensiö- ja toisiojännite ilman kuormaa.
 
 | $U_1\ (\text{V})$ | $I_1\ (\text{A})$ | $U_2\ (\text{V})$ | $I_2\ (\text{A})$ | $P_1 = U_1 I_1\ (\text{W})$ | $P_2 = U_2 I_2\ (\text{W})$ | $\eta = P_2/P_1$ |
 |---|---|---|---|---|---|---|
@@ -189,7 +189,7 @@ Kirjoita sovitetun suoran yhtälö ja vastaa:
 1. Miksi valitsit juuri nämä akselit? Mitä mallin mukaan pitäisi näkyä kuvaajassa?
 2. Ovatko pisteet suoralla koko mittausalueella? Jos eivät, millä kierroslukujen suhteilla ne poikkeavat?
 3. Mikä on suoran kulmakerroin, ja poikkeaako se mallin arvosta enemmän kuin epävarmuus selittää? Kulkeeko suora origon kautta?
-4. Muuttuiko toisiojännite, kun kytkit kuormitusvastuksen? Jos muuttui, kuinka paljon, suhteessa mittarin tarkkuuteen?
+4. Muuttuiko toisiojännite, kun kytkit kuormitusvastuksen? Jos muuttui, kuinka paljon, suhteessa mittarin tarkkuuteen? Vertaa myös suhdetta $U_2/U_1$ ilman kuormaa ja kuormitettuna: jos ensiöjännite muuttui, osa toisiojännitteen muutoksesta johtuu siitä eikä muuntajasta.
 5. Laske hyötysuhde $\eta = \dfrac{U_2 I_2}{U_1 I_1}$ jokaisesta lukemasarjasta ja niiden keskiarvo $\bar{\eta}$.
 
 ::: tuki O OO
