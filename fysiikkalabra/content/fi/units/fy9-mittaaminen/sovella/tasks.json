@@ -642,7 +642,7 @@
      "id": "a",
      "kind": "word",
      "points": 5,
-     "text": "Arvioi raportin menetelmää ja johtopäätöstä. Nimeä ainakin neljä puutetta ja kerro, miksi kukin heikentää tulosta.",
+     "text": "Arvioi raportin menetelmää ja johtopäätöstä. Nimeä viisi puutetta ja kerro, miksi kukin heikentää tulosta.",
      "hints": [
       "Käy raportin jokainen vaihe läpi ja kysy: onko tapa perusteltu aineistosta? Mitä yhden pisteen virhe tekee kussakin vaiheessa?",
       "Malli on yksi yhtälö, jonka vakiot sovitetaan koko aineistoon. Tasaisella nopeudella kulkevan auton paikka on $x = x_0 + vt$, ja vakiotermi $x_0$ on paikka hetkellä $t = 0$.",
@@ -1479,7 +1479,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Rivit $t = 0\\ldots 2\\,\\text{s}$ ovat reaktioaikaa, vakionopeutta, ja rivit $t = 7$ ja $8\\,\\text{s}$ pysähtyneen auton nopeus $0$: kumpikaan ei kuulu jarrutuksen suoralle, joka on välillä $2\\ldots 7\\,\\text{s}$."
+       "detail": "Välillä $0\\ldots 2\\,\\text{s}$ nopeus on vakio (reaktioaika), ja hetkestä $7\\,\\text{s}$ alkaen auto on pysähtynyt. Jarrutuksen suora on vain välillä $2\\ldots 7\\,\\text{s}$: rivi $t = 2\\,\\text{s}$ on sen alkupiste, mutta rivit $t = 0$, $1$ ja $8\\,\\text{s}$ eivät kuulu sille."
       },
       {
        "key": "assumptions",
