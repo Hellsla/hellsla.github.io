@@ -331,7 +331,7 @@ Poikkeamalle on siis löytynyt todennäköinen syy: karkea virhe. Siksi piste j�
 
 ### c)
 **Annettu:** b-kohdan sovitettu suora
-**Kysytty:** suoran kulmakerroin $k$ ja vakiotermi $b$ yksiköineen sekä niiden merkitys
+**Kysytty:** suoran kulmakerroin $k$ ja vakiotermi $b$ yksikköineen sekä niiden merkitys
 **Periaate:** Vaaka punnitsee mittalasin ja nesteen: $m = \rho V + m_0$. Mittalasin massa $m_0$ ei muutu, kun nestettä lisätään. Siksi massan muutos johtuu vain nesteestä. Kulmakerroin on siis nesteen tiheys, ja vakiotermi on tyhjän mittalasin massa.
 **Kuvaajan lukeminen:** Suoralta luetaan kaksi pistettä, jotka ovat kaukana toisistaan: $(V_1;\ m_1) = (20\,\text{ml};\ 137{,}0\,\text{g})$ ja $(V_2;\ m_2) = (100\,\text{ml};\ 210{,}5\,\text{g})$.
 **Kaava:** $k = \dfrac{m_2 - m_1}{V_2 - V_1}$ ja $b = m_1 - k V_1$
@@ -423,7 +423,7 @@ Vakiotermi on nolla. Kun vakiotermi on nolla, nollakohta on oikein. Kulmakerroin
 
 Toistaminen pienentää satunnaisvirheen vaikutusta keskiarvossa. Syy: liian suuret ja liian pienet lukemat kumoavat osittain toisensa. Systemaattinen virhe on kuitenkin sama jokaisessa punnituksessa. Siksi keskiarvo on yhtä paljon väärin kuin yksi lukema. Virhe korjataan niin, että lukemat jaetaan kulmakertoimella $1{,}02$. Toinen tapa on kalibroida vaaka punnuksen avulla.
 
-Akselit nimetään yksiköineen: vaaka-akselilla $m_\text{punnus}\ (\text{g})$ ja pystyakselilla lukemien keskiarvo $(\text{g})$. Kulmakertoimella ei ole yksikköä, koska se on kahden massan suhde.
+Akselit nimetään yksikköineen: vaaka-akselilla $m_\text{punnus}\ (\text{g})$ ja pystyakselilla lukemien keskiarvo $(\text{g})$. Kulmakertoimella ei ole yksikköä, koska se on kahden massan suhde.
 
 ### Yleisiä virheitä
 - Kaikkia poikkeamia pidetään satunnaisina, koska ne ovat pieniä. Ne ovat kuitenkin kaikki samaan suuntaan.

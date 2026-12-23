@@ -384,7 +384,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Määritä suoran kulmakerroin ja vakiotermi yksiköineen. Mitä kumpikin kertoo?",
+     "text": "Määritä suoran kulmakerroin ja vakiotermi yksikköineen. Mitä kumpikin kertoo?",
      "hints": [
       "Mitä suoran kulmakerroin ja vakiotermi tarkoittavat, kun $V$ on nesteen tilavuus ja $m$ koko punnitus?",
       "Suoralle $m = kV + b$ kulmakerroin on $k = \\dfrac{\\Delta m}{\\Delta V}$. Lue se sovitetun suoran kahdesta pisteestä, jotka ovat kaukana toisistaan. Mittauspisteitä saa käyttää vain, jos ne ovat suoralla.",
@@ -615,7 +615,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Akselit nimetty yksiköineen: vaaka-akselilla $m_\\text{punnus}\\ (\\text{g})$ ja pystyakselilla lukemien keskiarvo $(\\text{g})$; kulmakertoimella ei ole yksikköä, koska se on kahden massan suhde."
+       "detail": "Akselit nimetty yksikköineen: vaaka-akselilla $m_\\text{punnus}\\ (\\text{g})$ ja pystyakselilla lukemien keskiarvo $(\\text{g})$; kulmakertoimella ei ole yksikköä, koska se on kahden massan suhde."
       }
      ]
     }

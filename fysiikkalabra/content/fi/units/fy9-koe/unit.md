@@ -159,7 +159,7 @@ Kokeen tehtävät eivät ole yhtä ainoaa lajia. Tunnista tehtävän tyyppi ensi
 | Tyyppi | Mitä kysytään | Miten vastaat |
 |---|---|---|
 | Monivalinta | oikea vaihtoehto tai väittämien arviointi | poista väärät vaihtoehdot fysiikan lailla, älä arvaa; kirjoita perustelu, jos sitä pyydetään |
-| Laskennallinen | suureen arvo | täydellinen ratkaisu: malli, yhtälö, symbolinen ratkaisu, tulos yksiköineen |
+| Laskennallinen | suureen arvo | täydellinen ratkaisu: malli, yhtälö, symbolinen ratkaisu, tulos yksikköineen |
 | Sanallinen selitys | miksi jokin tapahtuu | käsite, laki, syy-seuraus-ketju ja suureyhtälö perusteluna |
 | Graafinen | kuvaaja tai tulos kuvaajasta | akselit, pisteet, sovite ja sen tulkinta ja tarkkuus |
 | Aineisto | väite tai päätelmä aineistosta | viittaa aineistoon, yhdistä se fysiikkaan ja arvioi kriittisesti |
@@ -172,12 +172,12 @@ Seuraavat luvut näyttävät, miten kukin tyyppi vastataan.
 
 **Hyvästä vastauksesta lukija näkee, miten tulokseen päädyttiin, eikä vain lopputulosta.** Siksi laskussa kirjoitetaan näkyviin seitsemän vaihetta, joita tämän kirjan esimerkit ja mallivastaukset käyttävät. Perustelu kertoo, miksi juuri tämä laki pätee juuri tässä tilanteessa: kitkaa ei ole, olomuoto ei muutu, tilavuus pysyy vakiona.
 
-<svg data-fig="steps" viewBox="0 0 600 452" role="img" aria-label="Kaavio: täydellisen ratkaisun seitsemän vaihetta allekkain numeroituina kortteina. 1 Annettu ja kysytty: suureet yksiköineen. 2 Periaate: laki ja miksi se pätee. 3 Kaava ratkaistuna: kysytty symboleilla. 4 Muunnokset: perusyksiköihin. 5 Sijoitus: luvut yksiköineen. 6 Vastaus: yksikkö ja tarkkuus. 7 Järkevyys: arvio tai vertailu. Korttien välissä on nuolet ylhäältä alas." style="max-width:100%;font-size:24px">
+<svg data-fig="steps" viewBox="0 0 600 452" role="img" aria-label="Kaavio: täydellisen ratkaisun seitsemän vaihetta allekkain numeroituina kortteina. 1 Annettu ja kysytty: suureet yksikköineen. 2 Periaate: laki ja miksi se pätee. 3 Kaava ratkaistuna: kysytty symboleilla. 4 Muunnokset: perusyksiköihin. 5 Sijoitus: luvut yksikköineen. 6 Vastaus: yksikkö ja tarkkuus. 7 Järkevyys: arvio tai vertailu. Korttien välissä on nuolet ylhäältä alas." style="max-width:100%;font-size:24px">
   <rect x="16" y="14" width="568" height="50" rx="8" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
   <circle cx="46" cy="39" r="17" fill="#1f2933"/>
   <foreignObject x="36.5" y="26" width="19" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#ffffff">$1$</div></foreignObject>
   <foreignObject x="76" y="24.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Annettu ja kysytty}$</div></foreignObject>
-  <foreignObject x="367" y="26.5" width="205" height="25" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:21px;color:#6b7480">$\text{suureet yksiköineen}$</div></foreignObject>
+  <foreignObject x="357" y="26.5" width="215" height="25" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:21px;color:#6b7480">$\text{suureet yksikköineen}$</div></foreignObject>
   <line x1="46" y1="64" x2="46" y2="76" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
   <rect x="16" y="76" width="568" height="50" rx="8" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
   <circle cx="46" cy="101" r="17" fill="#1f2933"/>
@@ -201,7 +201,7 @@ Seuraavat luvut näyttävät, miten kukin tyyppi vastataan.
   <circle cx="46" cy="287" r="17" fill="#1f2933"/>
   <foreignObject x="36.5" y="274" width="19" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#ffffff">$5$</div></foreignObject>
   <foreignObject x="76" y="272.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Sijoitus}$</div></foreignObject>
-  <foreignObject x="389" y="274.5" width="183" height="25" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:21px;color:#6b7480">$\text{luvut yksiköineen}$</div></foreignObject>
+  <foreignObject x="378" y="274.5" width="194" height="25" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:21px;color:#6b7480">$\text{luvut yksikköineen}$</div></foreignObject>
   <line x1="46" y1="312" x2="46" y2="324" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
   <rect x="16" y="324" width="568" height="50" rx="8" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
   <circle cx="46" cy="349" r="17" fill="#1f2933"/>
@@ -227,7 +227,7 @@ Seitsemän vaihetta kantaa ajatusta, joka kulkee ilmiöstä tulokseen. Taulukko 
 | malli tai laki, sen perustelu ja oletukset | 2 Periaate |
 | lähtöyhtälö ja kysytty suure yksin | 3 Kaava ratkaistuna |
 | olennaiset vaiheet | 4 Muunnokset ja 5 Sijoitus |
-| tulos yksiköineen sopivalla tarkkuudella | 6 Vastaus |
+| tulos yksikköineen sopivalla tarkkuudella | 6 Vastaus |
 | tuloksen mielekkyys | 7 Järkevyys |
 
 ### Vaiheet eivät ole lomake
@@ -251,7 +251,7 @@ $$
 
 Molemmissa on sama luku, mutta A ei kerro, miksi laskun saa tehdä näin. Lukija ei tiedä, tunnistiko vastaaja energian säilymisen vai muistiko hän kaavan. Oletus ilmanvastuksesta ja mallin perustelu puuttuvat. B osoittaa, että vastaaja ymmärtää ilmiön.
 
-Pisteytys on aina tehtäväkohtaista. Jos tämä olisi 6 pisteen tehtävä, ohje voisi antaa pisteen kustakin: mallin valinta, mallin perustelu ja oletus, lähtöyhtälö, ratkaisu symboleilla, tulos yksiköineen sekä järkevyys. A saisi silloin vain tuloksen pisteen tai pari, B kaikki. Toisen tehtävän pisteet jakautuisivat toisin.
+Pisteytys on aina tehtäväkohtaista. Jos tämä olisi 6 pisteen tehtävä, ohje voisi antaa pisteen kustakin: mallin valinta, mallin perustelu ja oletus, lähtöyhtälö, ratkaisu symboleilla, tulos yksikköineen sekä järkevyys. A saisi silloin vain tuloksen pisteen tai pari, B kaikki. Toisen tehtävän pisteet jakautuisivat toisin.
 
 Sama pätee ohjelmaan. Laskin tai symbolinen ohjelma antaa luvun tai lausekkeen, mutta se ei kerro, miksi malli pätee, eikä se huomaa väärin valittua oletusta. Ohjelman tulos on vastauksen väline, ei sen perustelu.
 
@@ -291,7 +291,7 @@ Tehtävän sana kertoo, millainen vastaus kelpaa. Taulukon esimerkit ovat saman 
 
 | Sana | Esimerkki | Mitä vastaukselta odotetaan |
 |---|---|---|
-| laske | Laske nopeus juuri ennen maahan osumista. | täydellinen ratkaisu: malli ja sen perustelu, yhtälö, tulos yksiköineen |
+| laske | Laske nopeus juuri ennen maahan osumista. | täydellinen ratkaisu: malli ja sen perustelu, yhtälö, tulos yksikköineen |
 | määritä | Määritä nopeus. | tulos valitulla menetelmällä, laskemalla, kuvaajasta tai aineistosta, ja menetelmä näkyviin |
 | selitä | Selitä, miksi nopeus kasvaa. | syy-seuraus-ketju fysiikan käsittein: ilmiö, laki, päätelmä |
 | perustele | Perustele, että ilmanvastuksen voi jättää huomiotta. | väite ja sen tueksi laki, laskelma tai havainto |
@@ -456,7 +456,7 @@ siirtynyt lämpömäärä :: Q = cm\Delta T
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan arvot yksiköineen ja muunnetaan tulos:
+**Sijoitus.** Sijoitetaan arvot yksikköineen ja muunnetaan tulos:
 ```latex
 \begin{aligned}
 &Q = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 145\,\text{kg} \cdot 28{,}0\,\text{K} \\

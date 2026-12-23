@@ -325,7 +325,7 @@ Osan I kymmenen kohtaa ovat kukin $2$ p, yhteensä $20$ p:
 Jako kymmeneen kahden pisteen kohtaan on tämän harjoituskokeen ratkaisu. Varsinaisen ylioppilaskokeen Osassa I kohtien määrä, pisteytys ja kysymysmuodot voivat olla toisenlaiset.
 
 ### Osat II ja III
-Osan II ja III tehtävät ovat sivun lopussa kohdassa Tehtävät, ja niiden otsikossa lukee, kumpaan osaan tehtävä kuuluu. Osan II tehtävät ovat $15$ p ja Osan III aineistotehtävät $20$ p. Kunkin tehtävän kohtien pisteet on merkitty kohtaan. Kirjoita jokaiseen laskuun täydellinen ratkaisu: annetut ja kysytyt suureet, periaate, kaava ratkaistuna, sijoitus yksiköineen, vastaus oikealla tarkkuudella ja järkevyystarkastelu.
+Osan II ja III tehtävät ovat sivun lopussa kohdassa Tehtävät, ja niiden otsikossa lukee, kumpaan osaan tehtävä kuuluu. Osan II tehtävät ovat $15$ p ja Osan III aineistotehtävät $20$ p. Kunkin tehtävän kohtien pisteet on merkitty kohtaan. Kirjoita jokaiseen laskuun täydellinen ratkaisu: annetut ja kysytyt suureet, periaate, kaava ratkaistuna, sijoitus yksikköineen, vastaus oikealla tarkkuudella ja järkevyystarkastelu.
 
 ### Apuvälineet
 Käytä samoja apuvälineitä kuin oikeassa kokeessa: tietokoneen laskinohjelmaa, taulukkolaskentaa, kuvaajaohjelmaa ja kaavaeditoria sekä kokeen taulukoita ja kaavoja. Erillistä laskinta tai taulukkokirjaa fysiikan kokeessa ei saa käyttää. Muistiinpanot, oppikirja, internet ja tämän sivun mallivastaukset ovat kiinni koko kokeen ajan. Oikean kokeen sallitut ohjelmat ja aineistot kerrotaan ylioppilastutkintolautakunnan määräyksissä, joten tarkista ne ennen koetta.
@@ -385,7 +385,7 @@ Kirjaa kokeen aikana, kuinka kauan kukin tehtävä kesti. Itsearvioinnissa näet
 Arvioi koe vasta, kun kuusi tuntia on kulunut tai olet vastannut kaikkiin valitsemiisi tehtäviin.
 
 ### Osa I
-Sivu tarkistaa Osan I kohdat. Anna itsellesi monivalinnasta ja väitteestä $2$ p, jos ensimmäinen valintasi oli oikein, muuten $0$ p. Oikeassa kokeessa vastausta ei voi muuttaa palautteen nähtyään, joten älä vaihda valintaasi. Lyhyestä laskusta saat $2$ p, jos tulos on oikein ja ratkaisussasi on kaava, sijoitus yksiköineen ja vastaus yksikköineen, ja $1$ p, jos menetelmä on oikein mutta tulos väärin tai yksikkö puuttuu.
+Sivu tarkistaa Osan I kohdat. Anna itsellesi monivalinnasta ja väitteestä $2$ p, jos ensimmäinen valintasi oli oikein, muuten $0$ p. Oikeassa kokeessa vastausta ei voi muuttaa palautteen nähtyään, joten älä vaihda valintaasi. Lyhyestä laskusta saat $2$ p, jos tulos on oikein ja ratkaisussasi on kaava, sijoitus yksikköineen ja vastaus yksikköineen, ja $1$ p, jos menetelmä on oikein mutta tulos väärin tai yksikkö puuttuu.
 
 ### Osat II ja III
 1. Avaa tehtävän mallivastaus ja pisteytysohje vasta, kun olet merkinnyt tehtävän tehdyksi.
