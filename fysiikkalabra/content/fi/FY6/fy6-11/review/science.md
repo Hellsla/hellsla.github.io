@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: f1bcaa7e4d770e9d
+CONTENT-HASH: 0964a76d59780623
 
 ## Blocking
 
 ## Polish
-- content/fi/FY6/fy6-11/lesson.md:81 — the clash of the symbol E is now explained twice (also at line 15); one place would do.
+- curriculum.json, prior of fy6-11, "Vakiovoiman tekemä työ on $W = Fs$.": true when s is the distance in the force's direction, as the linked card says. In this chapter the force is always along the motion, so nothing goes wrong; "liikkeen suuntaisen vakiovoiman" would be exact.
 
 ## Checked
-- Delta only: the new sentence on the symbol E.
-- "Tästä luvusta alkaen" holds: in fy6-12 and fy6-13 E is the field strength, fy6-13 writes energy as W, and no chapter from fy6-11 on uses E for the source voltage.
-- Unit V/m = N/C right; 2000 V : 0,040 m = 5,0·10⁴ V/m recomputed.
-- Hash the same at the start and at the end.
+- batch delta review: the five prerequisite lines. Coulomb force weakening with distance, 1 V = 1 J/C, ΣF = ma, balanced forces on a particle that stays at rest, and work are right for this chapter's use. No choice item is touched by the diff shown. Hash the same at the start and the end.

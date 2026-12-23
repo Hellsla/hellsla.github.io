@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6ff87d0c5367655b
+CONTENT-HASH: 956cb8f6259a527a
 
 ## Blocking
-- none
 
 ## Polish
-- content/fi/FY6/fy6-12/exercises/exercises.json:155 (fy6-12-L2-03, value 310500) — the same value also comes from the right charge 2e with the factor ½ of the kinetic energy forgotten (both give v = √(2eU/m)) — add "Tarkista myös liike-energian kaavan kerroin."
-- content/fi/FY6/fy6-12/exercises/exercises.json:373 (fy6-12-L3-04, value 5.56) — forgetting ½ in the kinetic energy of part a also doubles the deflection — add "Tarkista myös kohdan a) nopeus."
 
 ## Checked
-- Hash 6ff87d0c5367655b at start and end.
-- Scope: only commit 91f30cc2 (the `mistakes` hints). The other differences in the packet come from the base pull request, which another session reviews; not judged here.
-- All 9 tasks with hints recomputed in one script from the task data: the right answer agrees with the key, and every hint value is what the described error gives.
-- No hint window reaches the right answer or the "Lähellä" band; en and fi-easy have the same values.
-- L3-01: 7,764·10⁶ m/s uses 160 V instead of 120 V; L3-03: 15,66 mm is the distance travelled; L3-02: 1837 is the mass ratio.
-- L2-02: −300 eV is the potential energy at the positive plate.
+- Delta only: L1-01's product and the fit in L2-05.
+- L1-01: 1,602·10⁻¹⁹ C · 240 V = 3,8448·10⁻¹⁷ J, rounds to 3,84.
+- L2-05: least squares through the origin gives 5,0127 V/cm; the line passes (5,0 cm; 25,1 V), and the reading 25,1 : 5,0 = 5,02 V/cm is right. The point is on the fitted line, not the measured 25,3 V.
+- U = 30,1 V by both ways, inside the tolerance.
+- The task allows both methods, and the solution now shows both.
+- Content hash the same at the start and the end.

@@ -1,22 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 890f2ffcdce07c5e
+CONTENT-HASH: b9120e6e1c3b483b
 
 ## Blocking
 
 ## Polish
-- solutions.md fy6-s2 d, Vastaus: "ei välttämättä polta sulaketta pitkään aikaan" and the new "ei välttämättä suojaa kaapelia heti" say nearly the same thing one after the other. Join them.
+- solutions.md fy6-s1, Yleisiä virheitä: "$R_\text{s}$ laskee $U : I$ yksittäisestä mittauksesta" — write "$R_\text{s}$ lasketaan suhteena $U : I$ yksittäisestä mittauksesta".
 - solutions.md fy6-s2 d, Kysytty: the lamps' voltage is missing, although the task asks for it.
-- tasks.json fy6-s3 source_note: say that the 5,0 m/s of part c is also made up for the task.
-- solutions.md fy6-s1, Yleisiä virheitä: "R_s laskee U : I" should be "R_s lasketaan jakolaskulla U : I".
+- tasks.json fy6-s3 source_note: say that the 5,0 m/s of part c is also made up for the task (the text calls it a measurement).
 
 ## Checked
-- Changes since the last pass: two sentences in s2 d and "lähtee levosta" in s3. All are right.
-- s2 d: 4,29 A : 3,15 A = 1,36 ≈ 1,4, so the fuse may carry the overcurrent for a long time. The answer now says how far the protection works, and it agrees with the rubric.
-- s2 d: the cable takes 0,80 Ω · (4,3 A)² ≈ 15 W until the fuse blows. The old condition "jos sulaketta ei olisi" was misleading; this Polish item is resolved.
-- Recomputed every answer in my own script: all agree with tasks.json, solutions.md and answers.py.
-- s1: fit −1,194 V/A and 4,598 V, largest deviation 0,02 V; 2,0 W; 13 %; ±0,08 Ω; 0,06 Ω. s2: 2,5 A; 16,7 W; 18,7 W without B; 8,6 V with C.
-- s3: 1,8·10⁻⁷ N; 13,4 m/s; 14 %; 3,2·10⁻⁹ N. s4: 14,85 J; 6,86 J; 46,2 %; 26,4 A; 0,30 A.
-- Criterion points add up in every part (60 in all), and each criterion asks only what the task gives and asks.
-- Scope, heat wording, capacitor safety, assumptions, rounding reasons and accepted methods are right.
-- figures.py and answers.py have not changed since the last pass.
-- Content hash the same at the start and the end.
+- Every number recomputed in my own script; all agree with tasks.json, solutions.md and answers.py.
+- s1: fit −1,194 V/A and 4,598 V, largest deviation 0,02 V; 0,50 A, 2,0 W, 13 %; ±0,08 Ω; drift 0,06 Ω; charge-carrier drift speed 0,07 mm/s.
+- s2: 2,5 A, 10,0 V, 16,7 W; without B 1,76 A, 18,7 W, cable 2,5 W; with C 4,3 A, 8,6 V, cable 15 W. Fuse and cable limits are judged correctly.
+- s3: 3,0·10⁵ V/m, 1,8·10⁻⁷ N, weight 2 %; 13,4 m/s; 14 % kinetic; 3,2·10⁻⁹ N. The drag on such a droplet (radius about 46 µm) at 5 m/s is about 2·10⁻⁷ N, so the given 5,0 m/s and the balance explanation fit.
+- s4: 14,85 J; 6,86 J, 46,2 % against 27 %; 26,4 A, 6,9 kW; 0,30 A as an initial, idealised value.
+- Criteria match what is asked and sum to each part's points (15 + 15 + 16 + 14 = 60). Other valid methods are accepted.
+- Figures: polarity, meter positions, field direction and the fitted line are right.
+- Scope, heat wording, assumptions and rounding reasons are right. The invented data is marked as such, apart from the Polish item.
+- Hash the same at the start and the end.

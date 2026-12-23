@@ -1,35 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 2b004e45c0abcf7b
+CONTENT-HASH: 3b0a03c88d965a02
 
 ## Blocking
-None.
 
 ## Polish
-- fy6-k3 b Kaava: name $p$ (the percentage error), $n$ (the number of digits) and $r$ (the resolution) in $\Delta U = p \cdot U_R + n \cdot r$.
-- fy6-k6 c: the slope is read at the measured point $(400\,\text{m}^{-2};\ 2{,}24\,\text{mN})$. That point lies on the fitted line ($5{,}62 \cdot 10^{-6} \cdot 400 \approx 2{,}25\,\text{mN}$), but a line point near $1000\,\text{m}^{-2}$ would fit graph_read ("kaukana origosta") better.
+- fy6-k1 b: the intro says sources have negligible internal resistance, but the lamp goes out only because the battery's internal resistance and the wires are large compared with the meter's. The solution says "Todellisuudessa …", and the keyed option is still the only possible one; adding "Pariston sisäinen resistanssi otetaan tässä huomioon." to the item would remove the clash.
+- fy6-k3 b, Kaava: $p$, $n$ and $r$ in $\Delta U = p \cdot U_R + n \cdot r$ are not named.
+- fy6-k7 d, Järkevyys: "yläraja" holds for the nominal 51,2 V; a full pack (about 58 V) gives slightly more. "Arvio nimellisjännitteellä" would be exact.
 
 ## Checked
-- **Delta (B 536) from b1a896e1400b409c; earlier checks stand.** Only fy6-k7 d changed: a short circuit "can release a large part of" the $10\,\text{kWh}$ as an arc and heat. This is right: a short need not empty the pack, and "can" is kept. It agrees with the $6.4\,\text{kA}$ of the same part. No number changed. Hash 2b004e45c0abcf7b at start and end.
-- Round 1 blocking item, fy6-k1 b: fixed. The distractor is now described as a meter of very large resistance (almost no current, reads about zero, lamp unchanged) and is ruled out because an ammeter has a small resistance. The internal-resistance sentence now begins "Todellisuudessa", so it no longer clashes with the intro's ideal-source assumption.
-- One script recomputed every number from the task data with my own formulas. All agree with answers.py and the solutions, rounding included:
-  - k2: $18\,\Omega$; $8{,}9$ and $20\,\Omega$; series point $188{,}6\,\text{mA}$, $2{,}6\,\text{V}$
-  - k3: $200\,\Omega$; $13{,}6\,\text{mA}$; $(13{,}5 \pm 0{,}8)\,\text{mA}$; extreme values $12{,}7$ to $14{,}4\,\text{mA}$; $136$ and $74\,\text{mW}$; $40$ and $80\,\%$; the current ranges in d ($\pm 3\,\%$ and $\pm 20\,\%$)
-  - k4: $1{,}375 \cdot 10^{6}\,\text{V/m}$; $2{,}2 \cdot 10^{-13}\,\text{N}$; $40{,}2\,\text{km/s}$; $1{,}10 \cdot 10^{19}\,\text{1/s}$; $0{,}207\,\text{kg}$; $1936\,\text{W}$ by both routes
-  - k5: $2{,}1\,\text{C}$; $4{,}76$ and $3{,}82\,\text{J}$; $255\,\text{s}$; $3{,}3$ and $7{,}5\,\text{mA}$; $7$ and $16\,\text{mV/s}$; $411$ and $542\,\text{s}$
-  - k6: $2{,}24\,\text{mN}$; slope $5{,}62 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2$; $25\,\text{nC}$; $12\,\%$ shortfall; the uncertainty budget in d
-  - k7: $51{,}2\,\text{V}$; $10{,}24$, $7{,}58$ and $9{,}22\,\text{kWh}$; $97{,}7\,\text{A}$ and $114\,\text{W}$; $6{,}4\,\text{kA}$ ($4{,}3\,\text{kA}$ with the cable); $391\,\text{A}$, $610$ and $76\,\text{W}$, $14\,\%$
-  - the exact solutions of $P = (E - RI)\,I$: $100\,\text{A}$; $467\,\text{A}$, $874$ and $109\,\text{W}$
-  - Osa 1 items c, d, e, f and j
-- Physics:
-  - k1 a–j each have exactly one correct option, and every distractor's feedback is correct;
-  - field direction, and why the grid gap does not matter;
-  - Newton III;
-  - charge redistribution on the conducting spheres;
-  - constant-power discharge;
-  - series and parallel internal resistance;
-  - the safety-voltage limit;
-  - "siirtyy lämpönä".
-- Every Kaava step starts from a basic equation and is solved symbolically before substitution.
-- Scope: charging is treated qualitatively only, and there are no capacitor connections.
-- Every rubric sums to its part's points, and other valid methods are accepted. All data is marked `source: example`.
-- The hash was the same at the start and the end.
+- Every number recomputed in my own script; all agree with answers.py, tasks.json and the solutions.
+- k1: a–j each have exactly one correct option, and the explanations of the wrong ones are right. Checked numerically: c, d, e (2,5), f (0,40 Ω, 4,0 A), j (only 3100 W exceeds 2300 W).
+- k2: 18 Ω; 8,9 and 20 Ω; 0,189 A and 2,6 V. k3: 200 Ω, 13,6 mA; (13,5 ± 0,8) mA; 136 and 74 mW, 40 and 80 %; ranges ±3 % and ±20 %.
+- k4: 1,375·10⁶ V/m, 2,2·10⁻¹³ N, 40,2 km/s, 1,10·10¹⁹ 1/s, 0,207 kg, 1936 W. k5: 2,1 C, 4,76 and 3,82 J, 255 s; 3,3 and 7,5 mA; 411 and 542 s.
+- k6: 2,24 mN, 5,6·10⁻⁶ N·m², 25 nC, 12 % shortfall. The induced-charge estimate 1 − 4(a/r)³ gives about 15 % at 3 cm and 6 % at 4 cm, so the data and the explanation fit.
+- k7: 51,2 V, 10,24, 7,58 and 9,2 kWh; 97,7 A, 114 W; 6,4 kA; 391 A, 610 and 76 W; exact 467 A, 874 and 109 W.
+- Rubrics sum to 15 or 20 per task and ask only what the task gives; other valid methods are accepted.
+- Figures: circuits, polarity, LED directions, the four charging graphs and both model graphs are right. Capacitor charging stays qualitative.
+- Hash the same at the start and the end.
