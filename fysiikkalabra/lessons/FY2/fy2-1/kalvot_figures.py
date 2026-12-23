@@ -144,7 +144,7 @@ def _throw(fid, label, end):
     f.tex(x + 45, 396, r"E_\text{k} = 12{,}0\,\text{J}", "start", INK, 34, 330)
     if end:
         f.tex(x + 45, 120, r"E_\text{k} = 0\,\text{J}", "start", INK, 34, 260)
-        f.tex(x + 45, 240, r"E_\text{lämpö} = 0{,}8\,\text{J}", "start", THM, 36, 360)
+        f.tex(x + 45, 172, r"E_\text{lämpö} = 0{,}8\,\text{J}", "start", THM, 36, 360)
     return f.svg()
 
 

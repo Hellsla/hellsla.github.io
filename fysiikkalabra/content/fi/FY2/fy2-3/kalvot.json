@@ -1,0 +1,376 @@
+{
+ "title": "Teho",
+ "calc": {
+  "tv_E": "0.080*120",
+  "tv_eur": "0.080*120*0.20",
+  "c_t": "8.0/60*30",
+  "c_E": "0.900*8.0/60*30",
+  "c_eur": "0.900*8.0/60*30*0.20",
+  "c_MJ": "0.900*8.0/60*30*3.6"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY2 · luku 3",
+   "fig": "fy2-3/hero",
+   "keys": [
+    "**Teho** kertoo, kuinka nopeasti energiaa muuntuu",
+    "$P = \\dfrac{\\Delta E}{\\Delta t}$ ja $E = P\\,t$",
+    "**Kilowattitunti** on energian yksikkö"
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "lasku",
+   "title": "Miksi sähkölaskua ei voi päätellä pelkästä tehosta?",
+   "left": [
+    {
+     "p": "Vedenkeitin kuumentaa veden parissa minuutissa. Eteisen lamppu palaa tuntikausia.",
+     "f": false
+    },
+    {
+     "p": "Kumpi vaikuttaa enemmän sähkölaskuun? Mitä pitäisi tietää?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-3/hero",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "teho",
+   "title": "Teho",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Teho** kertoo, kuinka nopeasti energiaa muuntuu tai siirtyy.",
+     "f": false
+    },
+    {
+     "math": "P = \\frac{\\Delta E}{\\Delta t}",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$P$",
+       "teho ($\\text{W}$)"
+      ],
+      [
+       "$\\Delta E$",
+       "muuntunut energia ($\\text{J}$)"
+      ],
+      [
+       "$\\Delta t$",
+       "aika ($\\text{s}$)"
+      ]
+     ]
+    },
+    {
+     "p": "Yksikkö **watti**: $1\\,\\text{W} = 1\\,\\text{J/s}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bars",
+     "f": false
+    }
+   ],
+   "notes": "Epätasaisella muuntumisella kaava antaa keskitehon."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Kuinka kauan lampun pitää palaa?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Hiustenkuivaimen teho on $1800\\,\\text{W}$, ja sitä käytetään $5{,}0\\,\\text{min}$. Eteisen lampun teho on $10\\,\\text{W}$. Kuinka kauan lampun pitää palaa, jotta se muuntaa saman energian?",
+     "f": false
+    },
+    {
+     "p": "**A:** $5\\,\\text{min}$",
+     "f": false
+    },
+    {
+     "p": "**B:** $1\\,\\text{h}$",
+     "f": false
+    },
+    {
+     "p": "**C:** $15\\,\\text{h}$",
+     "f": false
+    },
+    {
+     "p": "**D:** $150\\,\\text{h}$",
+     "f": false
+    },
+    {
+     "p": "**Oikea on C:** lampun teho on $180$ kertaa pienempi, joten aikaa tarvitaan $180$-kertaisesti: $15\\,\\text{h}$."
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kuvaaja",
+   "title": "Energia ajan funktiona",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Tasaisella teholla energia–aika-kuvaaja on **suora origosta**.",
+     "f": false
+    },
+    {
+     "p": "Suoran **jyrkkyys on teho**: mitä suurempi teho, sitä jyrkemmin energia kasvaa."
+    },
+    {
+     "math": "P = \\frac{40\\,000\\,\\text{J}}{20\\,\\text{s}} = 2000\\,\\text{W}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-3/graph",
+     "f": false
+    }
+   ],
+   "notes": "Vedenkeittimen suoralla energia kasvaa $40\\,\\text{kJ}$ ajassa $20\\,\\text{s}$."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaavat",
+   "title": "Energia ja aika tehosta",
+   "left": [
+    {
+     "p": "Kun teho on tasaista:",
+     "f": false
+    },
+    {
+     "math": "E = P\\,t",
+     "main": true
+    },
+    {
+     "math": "t = \\frac{E}{P}",
+     "main": true
+    },
+    {
+     "p": "$1\\,\\text{kW} = 1000\\,\\text{W}$ ja $1\\,\\text{MW} = 10^{6}\\,\\text{W}$."
+    }
+   ],
+   "right": [
+    {
+     "p": "Olkiluoto 3:n sähköteho on noin $1600\\,\\text{MW}$, noin $800\\,000$ vedenkeittimen verran."
+    },
+    {
+     "p": "**Teho ei kerro**, kuinka paljon energiaa yhteensä käytetään."
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kwh",
+   "title": "Kilowattitunti",
+   "left": [
+    {
+     "p": "$1\\,\\text{kWh}$ on energia, jonka $1\\,\\text{kW}$:n laite muuntaa tunnissa.",
+     "f": false
+    },
+    {
+     "math": "1\\,\\text{kWh} = 1000\\,\\text{W} \\cdot 3600\\,\\text{s} = 3{,}6\\,\\text{MJ}",
+     "main": true
+    },
+    {
+     "p": "$\\text{kW} \\cdot \\text{h} = \\text{kWh}$: kilowattitunti on **energian** yksikkö, ei tehon."
+    },
+    {
+     "p": "Sähkölasku: energia ($\\text{kWh}$) · yksikköhinta."
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "tehot",
+   "title": "Tyypillisiä tehoja",
+   "left": [
+    {
+     "p": "LED-lamppu $8\\,\\text{W}$",
+     "f": false
+    },
+    {
+     "p": "kannettava tietokone $50\\,\\text{W}$",
+     "f": false
+    },
+    {
+     "p": "televisio $80\\,\\text{W}$",
+     "f": false
+    },
+    {
+     "p": "jääkaappi $100\\,\\text{W}$",
+     "f": false
+    },
+    {
+     "p": "hiustenkuivain $1800\\,\\text{W}$",
+     "f": false
+    },
+    {
+     "p": "vedenkeitin $2000\\,\\text{W}$",
+     "f": false
+    },
+    {
+     "p": "sähkökiuas $8\\,\\text{kW}$",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Valmiustilassa laite ottaa alle watista muutamaan wattiin."
+    },
+    {
+     "p": "Vuodessa on $8760\\,\\text{h}$."
+    }
+   ],
+   "notes": "Oikea teho lukee arvokilvessä. Jääkaapin teho on kompressorin käydessä."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Television sähkölasku",
+   "box": "Esimerkki 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Television teho on $80\\,\\text{W}$, ja se on päällä $4{,}0\\,\\text{h}$ vuorokaudessa $30\\,\\text{vrk}$ ajan.",
+     "f": false
+    },
+    {
+     "p": "Sähkön hinta on $20\\,\\text{snt/kWh}$.",
+     "f": false
+    },
+    {
+     "p": "Mitä television katsominen maksaa kuukaudessa?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tv",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Ratkaisu: televisio",
+   "box": "Ratkaisu 1",
+   "left": [
+    {
+     "p": "$P = 80\\,\\text{W} = 0{,}080\\,\\text{kW}$, $\\ t = 4{,}0\\,\\text{h} \\cdot 30 = 120\\,\\text{h}$",
+     "f": false
+    },
+    {
+     "p": "**Periaate:** tasaisella teholla energia on teho kertaa aika."
+    },
+    {
+     "math": "E = P\\,t = 0{,}080\\,\\text{kW} \\cdot 120\\,\\text{h} = {n:tv_E:2}\\,\\text{kWh}"
+    },
+    {
+     "math": "\\text{hinta} = E \\cdot \\text{yksikköhinta}",
+     "main": true
+    },
+    {
+     "math": "\\text{hinta} = {n:tv_E:2}\\,\\text{kWh} \\cdot 0{,}20\\,\\text{€/kWh} \\approx {n:tv_eur:2}\\,\\text{€}"
+    },
+    {
+     "answer": "Noin ${n:tv_eur:2}\\,\\text{€}$ kuukaudessa"
+    }
+   ],
+   "notes": "Järkevyys: $1\\,\\text{kWh}$ riittää televisiolle noin $12\\,\\text{h}$:ksi, joten $120\\,\\text{h}$ on noin $10\\,\\text{kWh}$."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "Kahvinkeitin",
+   "box": "Esimerkki 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Kahvinkeittimen teho on $900\\,\\text{W}$, ja sitä käytetään $8{,}0\\,\\text{min}$ vuorokaudessa $30\\,\\text{vrk}$ ajan. Sähkön hinta on $20\\,\\text{snt/kWh}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka paljon energiaa keitin muuntaa kuukaudessa?",
+     "f": false
+    },
+    {
+     "p": "**b)** Mitä käyttö maksaa kuukaudessa?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/coffee",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Ratkaisu: kahvinkeitin",
+   "box": "Ratkaisu 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$P = 0{,}900\\,\\text{kW}$, $\\ t = 8{,}0\\,\\text{min} \\cdot 30 = 240\\,\\text{min} = {n:c_t:2}\\,\\text{h}$",
+     "f": false
+    },
+    {
+     "h": "a) Energia on teho kertaa aika"
+    },
+    {
+     "math": "E = P\\,t = 0{,}900\\,\\text{kW} \\cdot {n:c_t:2}\\,\\text{h} = {n:c_E:2}\\,\\text{kWh}",
+     "main": true
+    },
+    {
+     "h": "b) Hinta on energia kertaa yksikköhinta"
+    },
+    {
+     "math": "\\text{hinta} = {n:c_E:2}\\,\\text{kWh} \\cdot 0{,}20\\,\\text{€/kWh} = {n:c_eur:2}\\,\\text{€}"
+    },
+    {
+     "answer": "a) ${n:c_E:2}\\,\\text{kWh}$, b) noin ${n:c_eur:2}\\,\\text{€}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/coffee-end",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: $900\\,\\text{W}$ noin neljä tuntia on vajaa $4\\,\\text{kWh}$."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "virhe",
+   "title": "Suuri teho ei tarkoita suurta kulutusta",
+   "left": [
+    {
+     "p": "Hiustenkuivain ($1800\\,\\text{W}$) käy $5\\,\\text{min}$: $0{,}15\\,\\text{kWh}$.",
+     "f": false
+    },
+    {
+     "p": "$10\\,\\text{W}$:n lamppu palaa vuorokauden: $0{,}24\\,\\text{kWh}$."
+    },
+    {
+     "p": "Teho kertoo vauhdin, **energia = teho · aika**."
+    },
+    {
+     "p": "\"Teho on $2\\,\\text{kWh}$\" on virhe: teho on watteina, energia kilowattitunteina."
+    }
+   ]
+  }
+ ]
+}

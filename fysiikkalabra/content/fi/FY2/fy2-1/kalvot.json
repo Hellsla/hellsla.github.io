@@ -3,7 +3,7 @@
   "calc": {"ex_loss": "840-0.72*1000", "throw_loss": "12.0-11.2"},
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY2 · luku 1", "fig": "kalvo/title",
-     "keys": ["Seitsemän **energialajia**", "Energia **säilyy**: $E_\\text{alussa} = E_\\text{lopussa}$", "Kitka muuttaa mekaanista energiaa **lämpöenergiaksi**"],
+     "keys": ["Seitsemän **energialajia**", "Eristetyssä systeemissä energia **säilyy**: $E_\\text{alussa} = E_\\text{lopussa}$", "Kitka muuttaa mekaanista energiaa **lämpöenergiaksi**"],
      "notes": "Kysy ennen aloitusta: missä muodoissa energiaa olette tavanneet? Kerää vastaukset taululle."},
 
     {"type": "pohdi", "id": "pallo", "title": "Pomppiva pallo pysähtyy. Minne energia meni?",
@@ -29,7 +29,7 @@
      "left": [
        {"p": "**Potentiaalienergia** $E_\\text{p}$: kappaleen asema", "f": "p"},
        {"p": "**Liike-energia** $E_\\text{k}$: kappaleen liike", "f": "k"},
-       {"p": "**Lämpöenergia** $E_\\text{lämpö}$: hiukkasten liike", "f": "l"},
+       {"p": "**Lämpöenergia** $E_\\text{lämpö}$: hiukkasten liike ja vuorovaikutukset", "f": "l"},
        {"p": "**Kemiallinen energia**: sidokset", "f": "c"},
        {"p": "**Säteilyenergia**: säteily, myös tyhjiössä", "f": "s"},
        {"p": "**Sähköenergia**: sähkövirta", "f": "sa"},
@@ -41,10 +41,10 @@
 
     {"type": "tilanne", "id": "lamppu", "title": "Energia muuttaa muotoa", "cols": "c64",
      "left": [{"fig": "fy2-1/energian-muuttuminen", "f": false}],
-     "right": [{"p": "Taskulamppu: **kemiallinen** → **sähkö** → **valo** ja **lämpöenergia**."},
+     "right": [{"p": "Taskulamppu: **kemiallinen** → **sähköenergia** → **valo** ja **lämpöenergia**."},
        {"p": "Kasvi: säteily → kemiallinen."},
        {"p": "Lihas: kemiallinen → liike-energia ja lämpöenergia."},
-       {"p": "Ydinvoimala: ydinenergia → lopulta sähkö."}]},
+       {"p": "Ydinvoimala: ydinenergia → lopulta sähköenergia."}]},
 
     {"type": "pohdi", "id": "kahvi", "title": "Kahvi jäähtyy. Mitä lämpö tarkoittaa?",
      "left": [
@@ -77,8 +77,8 @@
 
     {"type": "muistiinpano", "id": "kitka", "title": "Kitka ei luo energiaa",
      "left": [
-       {"p": "Kun kitka vaikuttaa, mekaaninen energia $E_\\text{p} + E_\\text{k}$ **pienenee**.", "f": false},
-       {"p": "Lämpöenergia $E_\\text{lämpö}$ **kasvaa** saman verran."},
+       {"p": "Kun skeittari laskee ja kitka vaikuttaa, mekaaninen energia $E_\\text{p} + E_\\text{k}$ **pienenee**.", "f": false},
+       {"p": "**Eristetyssä systeemissä** lämpöenergia $E_\\text{lämpö}$ kasvaa saman verran:"},
        {"math": "E_\\text{p} + E_\\text{k} + E_\\text{lämpö} = \\text{vakio}", "main": true},
        {"p": "Renkaat, ramppi ja ilma lämpenevät hieman."}
      ],
@@ -132,7 +132,7 @@
      "left": [
        {"p": "Palaa alun arvaukseesi. Mitä siinä piti paikkansa?", "f": false},
        {"p": "Potentiaalienergia muuttui liike-energiaksi, ja jokaisessa pompussa osa mekaanisesta energiasta muuttui **lämpöenergiaksi**."},
-       {"p": "Se siirtyi palloon, lattiaan ja ilmaan. Kokonaisenergia pysyi samana."},
+       {"p": "Pallo, lattia ja ilma lämpenivät hieman. Niiden yhteinen kokonaisenergia pysyi samana."},
        {"p": "Energian **kuluminen** on muuttumista muotoon, jota on vaikea hyödyntää. Se ei ole häviämistä."}
      ],
      "right": [{"fig": "kalvo/bounce", "f": false}],
