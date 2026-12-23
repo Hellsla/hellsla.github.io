@@ -78,9 +78,9 @@
 
     {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: kelluva puukuutio", "box": "Ratkaisu 1", "cols": "c64",
      "left": [
-       {"p": "Kuutio ja vesi levossa; kuutioon vaikuttavat vain paino ja noste.", "f": false},
-       {"h": "a) Levossa: noste = paino"},
-       {"math": "\\rho g V_\\text{syrj} = mg \\Rightarrow V_\\text{syrj} = \\frac{m}{\\rho} = {n:Vs4:3}\\cdot 10^{-4}\\,\\text{m}^3"},
+       {"h": "a) Levossa, vain paino ja noste"},
+       {"math": "\\rho g V_\\text{syrj} = mg \\Rightarrow V_\\text{syrj} = \\frac{m}{\\rho}"},
+       {"math": "V_\\text{syrj} = \\frac{0{,}640\\,\\text{kg}}{1000\\,\\text{kg/m}^3} = {n:Vs4:3}\\cdot 10^{-4}\\,\\text{m}^3"},
        {"math": "\\frac{V_\\text{syrj}}{V} = \\frac{{n:Vs4:3}\\cdot 10^{-4}\\,\\text{m}^3}{(0{,}100\\,\\text{m})^3} = {n:ex-frac:3}"},
        {"h": "b) Kuutio on tasapaksu"},
        {"math": "h = \\frac{V_\\text{syrj}}{L^2} = \\frac{{n:Vs4:3}\\cdot 10^{-4}\\,\\text{m}^3}{(0{,}100\\,\\text{m})^2} = {n:ex-h:3}\\,\\text{cm}"},
@@ -100,7 +100,7 @@
     {"type": "tilanne", "id": "ilma", "title": "Noste ilmassa: pallo katossa", "cols": "c46",
      "left": [
        {"p": "Myös ilma aiheuttaa nosteen $\\rho_\\text{ilma}Vg$.", "f": false},
-       {"p": "Heliumpallo painuu kattoa vasten, ja katto työntää sitä alas. $G$: pallon ja heliumin paino."},
+       {"p": "Heliumpallo on levossa kattoa vasten: katto työntää sitä alas. $G$: pallon ja heliumin paino."},
        {"math": "\\qf{F_\\text{noste}} = \\qf{G} + \\qf{N}"},
        {"p": "Ihmisen ($0{,}070\\,\\text{m}^3$) noste on vain noin ${n:person-Fn:1}\\,\\text{N}$, paino noin ${n:person-G:2}\\,\\text{N}$."}
      ],

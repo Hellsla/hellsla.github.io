@@ -32,27 +32,19 @@ def step(f, key, draw):
 
 
 def title():
-    f = Fig("kal-title", 520, "Puukuutio kelluu vedessä levossa: paino alas ja noste ylös, yhtä suuret.", size=34)
-    tank(f, 30, 60, 440, 430, 200, "kal-t-w")
-    wood(f, 120, 140, 180)          # 60 px above the surface, 120 px below (two thirds)
-    cx, cy = 210, 230
-    def G():
-        f.arrow(cx + 25, cy, cx + 25, cy + 150, FORCE, 10, 30)
-        f.tex(cx + 65, cy + 130, r"\overline{G}", "middle", FORCE, 44)
-    def F():
-        f.arrow(cx - 45, 320, cx - 45, 170, FORCE, 10, 30)
-        f.tex(cx - 45, 110, FN, "middle", FORCE, 44, 160)
-    step(f, "G", G); step(f, "F", F)
-    return crop(f.svg(), 20, 40, 460, 460)
-
-
-def ball():
-    f = Fig("kal-ball", 420, "Tilannekuva: alumiinikappale on kokonaan veden alla ja juuri vapautettu, sen nopeus on vielä nolla.", size=34)
-    tank(f, 90, 40, 420, 340, 110, "kal-b-w")
-    f.rect(250, 190, 100, 100, ALUMINIUM, INK, 3, 4)
-    f.line(260, 202, 340, 202, WHITE, 3)
-    f.tex(300, 340, r"v = 0", "middle", INK, 36)
-    return crop(f.svg(), 70, 20, 460, 380)
+    f = Fig("kal-title", 520, "Puukuutio kelluu vedessä levossa. Erillisessä voimakuviossa paino alas ja noste ylös, yhtä pitkinä.", size=34)
+    tank(f, 30, 60, 320, 430, 200, "kal-t-w")
+    wood(f, 100, 128, 180)          # 60 % of the height under the surface
+    f.line(375, 30, 375, 505, "#c9c2b2", 2, "6 6")
+    cx, cy = 490, 260
+    def draw(sym):
+        d = FBD(f, 1.0, body=(cx, cy, 120, 80), a_dir=None, wrong="one force at a time (a reveal step)", draw_body=False)
+        if sym == "G": d.force("G", (0, -150), (cx, cy), "gravity", lab=(36, -8))
+        else: d.force("F_noste", (0, 150), (cx - 32, cy + 40), "buoyancy", tex=FN, lab=(-10, 34), push=True)
+        d.draw()
+    f.rect(cx - 60, cy - 40, 120, 80, "#f6f1e6", INK, 3)
+    step(f, "G", lambda: draw("G")); step(f, "F", lambda: draw("F"))
+    return crop(f.svg(), 20, 30, 580, 490)
 
 
 def _opt(name, desc, Fn, wrong):
@@ -108,19 +100,22 @@ def lump():
 
 
 def depth():
-    """Same rigid metal cube on a thread at two depths; the same buoyancy."""
-    f = Fig("kal-depth", 430, "Sama metallikuutio langassa kahdella syvyydellä. Noste on kummassakin yhtä suuri.", width=700, size=34)
-    tank(f, 30, 40, 340, 370, 90, "kal-d-w")
+    """Same rigid metal cube on a thread at two depths; the same three forces, so the same buoyancy."""
+    f = Fig("kal-depth", 430, "Sama metallikuutio langassa kahdella syvyydellä. Molemmissa voimakuvioissa paino alas sekä jännitysvoima ja noste ylös, "
+            "samanpituisina kuvioiden välillä.", width=750, size=34)
+    tank(f, 30, 40, 330, 370, 90, "kal-d-w")
     for x, y, lab in ((100, 130, "1"), (240, 300, "2")):
         f.line(x + 30, 20, x + 30, y, INK, 3)
         f.rect(x, y, 60, 60, ALUMINIUM, INK, 3, 3)
         f.tex(x - 24, y + 30, lab, "middle", INK, 36, 40)
-    for cx, lab in ((450, "1"), (610, "2")):
-        f.tex(cx, 96, lab, "middle", INK, 36, 40)
+    for cx, lab in ((480, "1"), (660, "2")):
+        f.tex(cx, 50, lab, "middle", INK, 36, 40)
         def arrows(cx=cx):
-            f.rect(cx - 35, 180, 70, 44, "#f6f1e6", INK, 3)
-            f.arrow(cx, 318, cx, 226, FORCE, 6, 20)
-            f.tex(cx, 352, FN, "middle", FORCE, 34, 100)
+            d = FBD(f, 1.0, body=(cx, 200, 70, 44), a_dir=(0, 0))
+            d.force("G", (0, -110), (cx, 200), "gravity", lab=(34, -8))
+            d.force("T", (0, 70), (cx + 18, 178), "tension", rope=(0, 1), lab=(28, 0))
+            d.force("F_noste", (0, 40), (cx - 20, 222), "buoyancy", tex=FN, lab=(-34, 28), push=True)
+            d.draw()
         step(f, "eq", arrows)
     return f.svg()
 
@@ -137,7 +132,7 @@ def states():
         if ox == 0:
             f.rect(ox + 75, by, 50, 50, ALUMINIUM, INK, 3, 3)
         else:
-            wood(f, ox + 75, by if ox == 400 else 55, 50)
+            wood(f, ox + 75, by if ox == 400 else 60, 50)
         d = FBD(f, 1.0, body=(ox + 100, 300, 70, 44), a_dir=(0, -1) if ox == 0 else (0, 0) if ox == 200 else (0, 1))
         d.force("G", (0, -Gn), (ox + 100, 300), "gravity", lab=(38, -6))
         d.force("F_noste", (0, Fn), (ox + 78, 322), "buoyancy", tex=FN, lab=(-36 if ox == 0 else -24, 24), push=True)
@@ -151,11 +146,11 @@ def floating():
     """A floating block with its whole and submerged height marked, and the force diagram."""
     f = Fig("kal-float", 430, "Puukuutio kelluu levossa: koko tilavuus V ja veden alla oleva tilavuus V syrj. Voimakuviossa paino ja noste yhtä pitkinä.", size=34)
     tank(f, 90, 40, 260, 340, 170, "kal-f-w")
-    wood(f, 150, 100, 140)
-    f.line(60, 100, 60, 240, MUTED, 2); f.line(50, 100, 70, 100, MUTED, 2); f.line(50, 240, 70, 240, MUTED, 2)
-    f.tex(34, 170, "V", "middle", MUTED, 36, 40)
-    f.line(375, 170, 375, 240, MUTED, 2); f.line(365, 170, 385, 170, MUTED, 2); f.line(365, 240, 385, 240, MUTED, 2)
-    f.tex(420, 210, r"V_\text{syrj}", "middle", MUTED, 34, 90)
+    wood(f, 150, 114, 140)          # 60 % under the surface
+    f.line(60, 114, 60, 254, MUTED, 2); f.line(50, 114, 70, 114, MUTED, 2); f.line(50, 254, 70, 254, MUTED, 2)
+    f.tex(34, 184, "V", "middle", MUTED, 36, 40)
+    f.line(375, 170, 375, 254, MUTED, 2); f.line(365, 170, 385, 170, MUTED, 2); f.line(365, 254, 385, 254, MUTED, 2)
+    f.tex(420, 218, r"V_\text{syrj}", "middle", MUTED, 34, 90)
     d = FBD(f, 1.0, body=(530, 190, 90, 56), a_dir=(0, 0))
     d.force("G", (0, -110), (530, 190), "gravity", lab=(32, -8))
     d.force("F_noste", (0, 110), (504, 218), "buoyancy", tex=FN, lab=(-14, 34), push=True)
@@ -166,12 +161,12 @@ def floating():
 def cube():
     f = Fig("kal-cube", 420, "Tilannekuva: puukuutio, jonka sivu on 10,0 senttimetriä, kelluu vedessä. Alapinnan syvyys h on kysytty.", size=34)
     tank(f, 60, 40, 340, 340, 170, "kal-c-w")
-    wood(f, 140, 62, 168)            # 64 % of 168 = 108 px under the surface
+    wood(f, 140, 110, 168)           # 64 % of 168 = 108 px under the surface
     f.line(140, 30, 308, 30, INK, 2.5)
     for x in (140, 308): f.line(x, 18, x, 42, INK, 2.5)
     f.tex(224, -4, r"10{,}0\,\text{cm}", "middle", INK, 36, 220)
-    f.line(335, 170, 335, 230, INK, 2.5); f.line(325, 170, 345, 170, INK, 2.5); f.line(325, 230, 345, 230, INK, 2.5)
-    f.tex(372, 202, "h", "middle", INK, 40, 40)
+    f.line(335, 170, 335, 278, INK, 2.5); f.line(325, 170, 345, 170, INK, 2.5); f.line(325, 278, 345, 278, INK, 2.5)
+    f.tex(372, 224, "h", "middle", INK, 40, 40)
     return crop(f.svg(), 40, -36, 380, 436)
 
 
@@ -219,5 +214,5 @@ def hang():
     return f.svg()
 
 
-FIGURES = {"title": title, "ball": ball, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d, "pressure": pressure,
+FIGURES = {"title": title, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d, "pressure": pressure,
            "lump": lump, "states": states, "depth": depth, "floating": floating, "cube": cube, "cube-fbd": cube_fbd, "balloon": balloon, "hang": hang}
