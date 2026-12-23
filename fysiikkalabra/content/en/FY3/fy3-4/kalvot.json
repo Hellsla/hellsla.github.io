@@ -1,0 +1,507 @@
+{
+ "title": "Pressure and hydrostatic pressure",
+ "calc": {
+  "p60": "60/2.0e-4/1000",
+  "pool": "1000*9.81*2.0/1000",
+  "over10": "1000*9.81*10/1000",
+  "over20": "1000*9.81*20/1000",
+  "p10": "101+1000*9.81*10/1000",
+  "p20": "101+1000*9.81*20/1000",
+  "ex_overk": "1000*9.81*12.0/1000",
+  "ex_p": "101+1000*9.81*12.0/1000",
+  "ex_F": "1000*9.81*12.0*150e-4/1000",
+  "dam": "1000*9.81*30/1000",
+  "virhe": "1000*9.81*3.0/1000"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · chapter 4",
+   "fig": "kalvo/title",
+   "keys": [
+    "Pressure: **force per unit area**, $p = F/A$",
+    "In a liquid the pressure increases with **depth**",
+    "Why is the wall of a dam thick at the bottom?"
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "What shape of dam would you build?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "The water is on the left. The same water presses against the dam over its whole depth.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/dam-a"
+      },
+      {
+       "fig": "kalvo/dam-b"
+      },
+      {
+       "fig": "kalvo/dam-c",
+       "right": true
+      },
+      {
+       "fig": "kalvo/dam-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** thick at the bottom. Deeper down, the water pushes the wall harder."
+    }
+   ],
+   "notes": "Everyone chooses and justifies before the reveal. We return to the justification on the dam slide."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "paine",
+   "title": "Pressure",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Pressure** is the force perpendicular to a surface divided by the area.",
+     "f": false
+    },
+    {
+     "math": "p = \\frac{F}{A}",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$p$",
+       "pressure ($\\text{Pa}$)"
+      ],
+      [
+       "$F$",
+       "force ($\\text{N}$)"
+      ],
+      [
+       "$A$",
+       "area ($\\text{m}^2$)"
+      ]
+     ]
+    },
+    {
+     "p": "$1\\,\\text{Pa} = 1\\,\\text{N/m}^2$, $\\ 1\\,\\text{kPa} = 1000\\,\\text{Pa}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bricks",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "ala",
+   "title": "The same force, a different area",
+   "box": "Think",
+   "left": [
+    {
+     "fig": "kalvo/snow",
+     "f": false
+    },
+    {
+     "p": "Why do skis carry you on snow, but shoes sink in?",
+     "f": false
+    },
+    {
+     "p": "The same weight, a larger area: **smaller pressure**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tack",
+     "f": false
+    },
+    {
+     "p": "Why does a drawing pin sink into a wall tip first?",
+     "f": false
+    },
+    {
+     "p": "The same force, a smaller area: **greater pressure**."
+    }
+   ],
+   "notes": "Ask the pairs first. Stress that pressure and force are different quantities."
+  },
+  {
+   "type": "pohdi",
+   "id": "laske",
+   "title": "How large is the pressure?",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A force of $60\\,\\text{N}$ acts on an area of $2.0\\,\\text{cm}^2$.",
+     "f": false
+    },
+    {
+     "p": "Conversion: $2.0\\,\\text{cm}^2 = 2.0 \\cdot 10^{-4}\\,\\text{m}^2$"
+    },
+    {
+     "math": "p = \\frac{F}{A} = \\frac{60\\,\\text{N}}{2.0 \\cdot 10^{-4}\\,\\text{m}^2}"
+    },
+    {
+     "math": "p = {n:p60:2}\\,\\text{kPa}",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/press60",
+     "f": false
+    }
+   ],
+   "notes": "A common mistake: $1\\,\\text{cm}^2$ is $10^{-4}\\,\\text{m}^2$, not $10^{-2}\\,\\text{m}^2$."
+  },
+  {
+   "type": "tilanne",
+   "id": "patsas",
+   "title": "Where does the pressure of a liquid come from?",
+   "box": "Reason it out",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A horizontal surface of area $A$ is pressed by the **column of water** above it.",
+     "f": false
+    },
+    {
+     "p": "Mass: $m = \\rho V = \\rho A h$"
+    },
+    {
+     "p": "Weight: $G = mg = \\rho A h g$"
+    },
+    {
+     "math": "p = \\frac{G}{A} = \\frac{\\rho A h g}{A} = \\rho g h",
+     "main": true
+    },
+    {
+     "p": "The area cancels. This is **hydrostatic pressure**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/column",
+     "f": false
+    }
+   ],
+   "notes": "Let students suggest the next line before the reveal. In a gas, pressure arises from the collisions of particles with the wall."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Pressure in a liquid",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The pressure in a liquid at depth $h$:",
+     "f": false
+    },
+    {
+     "math": "p = p_0 + \\rho g h",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$p_0$",
+       "pressure at the surface"
+      ],
+      [
+       "$\\rho$",
+       "density of the liquid"
+      ],
+      [
+       "$g$",
+       "$9.81\\,\\text{m/s}^2$"
+      ],
+      [
+       "$h$",
+       "depth below the surface"
+      ]
+     ]
+    },
+    {
+     "p": "$\\rho g h$ = **hydrostatic pressure**, that is, **gauge pressure** $\\Delta p$"
+    },
+    {
+     "p": "Atmospheric pressure: about $101\\,\\text{kPa}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/graph",
+     "f": false
+    }
+   ],
+   "notes": "The graph is a straight line: the constant term is the pressure at the surface, the slope is ρg."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "saanto",
+   "title": "Pressure in a liquid at rest",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Depends only on the **depth**, the **density** and the **pressure at the surface**, not on the shape of the container.",
+     "f": false
+    },
+    {
+     "p": "Acts equally **in every direction**."
+    },
+    {
+     "p": "The force caused by pressure is **perpendicular** to the surface."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/shapes",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "putki",
+   "title": "A narrow tube or a wide pool?",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The pool holds much more water. In which one is the pressure at the bottom greater?",
+     "f": false
+    },
+    {
+     "p": "**The same.** The depth and the density are the same."
+    },
+    {
+     "math": "\\rho g h = 1000\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 2.0\\,\\text{m}"
+    },
+    {
+     "math": "\\rho g h \\approx {n:pool:2}\\,\\text{kPa}"
+    },
+    {
+     "p": "The greater weight is spread over a larger area."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tube-pool",
+     "f": false
+    }
+   ],
+   "notes": "Vote first: the tube, the pool or the same."
+  },
+  {
+   "type": "pohdi",
+   "id": "syvemmalle",
+   "title": "Does the pressure double?",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A gauge is lowered from a depth of $10\\,\\text{m}$ to a depth of $20\\,\\text{m}$.",
+     "f": false
+    },
+    {
+     "math": "p_{10} = 101\\,\\text{kPa} + {n:over10:2}\\,\\text{kPa} \\approx {n:p10:3}\\,\\text{kPa}"
+    },
+    {
+     "math": "p_{20} = 101\\,\\text{kPa} + {n:over20:3}\\,\\text{kPa} \\approx {n:p20:3}\\,\\text{kPa}"
+    },
+    {
+     "p": "**No.** Only the gauge pressure $\\rho g h$ doubles."
+    },
+    {
+     "p": "About $10\\,\\text{m}$ of water adds one atmosphere."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/depths",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Try the simulation",
+   "poster": "kalvo/title",
+   "notes": "Ask for a prediction before you adjust anything."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim1",
+   "title": "A diver and a window",
+   "box": "Example 1",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A diver is in a lake at a depth of $12.0\\,\\text{m}$, next to the window of an observation room. Atmospheric pressure is $101\\,\\text{kPa}$, and the density of the lake water is $1.00 \\cdot 10^3\\,\\text{kg/m}^3$.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is the pressure around the diver?",
+     "f": false
+    },
+    {
+     "p": "**b)** How large a force does the pressure difference exert on a window of area $150\\,\\text{cm}^2$? The room is at normal pressure.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/window",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Solution: a diver and a window",
+   "box": "Solution 1",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Total pressure = atmospheric pressure + pressure of the water"
+    },
+    {
+     "math": "p = p_0 + \\rho g h"
+    },
+    {
+     "math": "\\rho g h = 1000\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 12.0\\,\\text{m} = {n:ex_overk:5}\\,\\text{kPa}"
+    },
+    {
+     "math": "p = 101\\,\\text{kPa} + {n:ex_overk:5}\\,\\text{kPa} \\approx {n:ex_p:3}\\,\\text{kPa}"
+    },
+    {
+     "h": "b) The atmospheric pressures cancel, leaving the gauge pressure"
+    },
+    {
+     "math": "F = \\rho g h \\cdot A",
+     "main": true
+    },
+    {
+     "p": "$A = 150\\,\\text{cm}^2 = 0.0150\\,\\text{m}^2$"
+    },
+    {
+     "math": "F = {n:ex_overk:5}\\,\\text{kPa} \\cdot 0.0150\\,\\text{m}^2 \\approx {n:ex_F:3}\\,\\text{kN}"
+    },
+    {
+     "answer": "$p \\approx {n:ex_p:3}\\,\\text{kPa}$ and $F \\approx {n:ex_F:3}\\,\\text{kN}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/window-force",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: about $10\\,\\text{kPa/m} \\cdot 12\\,\\text{m} + 101\\,\\text{kPa} \\approx 220\\,\\text{kPa}$. The force equals the weight of a mass of about $180\\,\\text{kg}$."
+  },
+  {
+   "type": "tilanne",
+   "id": "pato",
+   "title": "Back to the dam",
+   "box": "Application",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Atmospheric pressure acts on the wall **from both sides**.",
+     "f": false
+    },
+    {
+     "p": "The wall is loaded only by the gauge pressure $\\rho g h$ of the water."
+    },
+    {
+     "math": "\\Delta p = \\rho g h \\approx {n:dam:2}\\,\\text{kPa}"
+    },
+    {
+     "p": "At a depth of $30\\,\\text{m}$ every square metre feels a force of about ${n:dam:2}\\,\\text{kN}$."
+    },
+    {
+     "p": "That is why the wall is **thick at the bottom**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/dam30",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe",
+   "title": "Find the mistake",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A student calculates the hydrostatic pressure of the water at the marked point. What went wrong?",
+     "f": false
+    },
+    {
+     "math": "\\rho g h = 1000\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 1.0\\,\\text{m}",
+     "f": false
+    },
+    {
+     "p": "**Depth is measured from the surface**, not from the bottom."
+    },
+    {
+     "math": "h = 4.0\\,\\text{m} - 1.0\\,\\text{m} = 3.0\\,\\text{m}"
+    },
+    {
+     "math": "\\rho g h \\approx {n:virhe:2}\\,\\text{kPa}",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pool-error",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Three things to take with you",
+   "box": "Recap",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "**Pressure** is force per unit area: $p = F/A$.",
+      "In a liquid $p = p_0 + \\rho g h$.",
+      "The shape and the amount of water have no effect, the **depth** does."
+     ]
+    },
+    {
+     "p": "Why do you feel pressure in your ears already at the bottom of a swimming pool?"
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy3/scuba-diver.webp",
+     "alt": "A diver deep under water.",
+     "f": false
+    }
+   ],
+   "notes": "Answer: the outside pressure increases by the gauge pressure, while the air in the middle ear is at first at atmospheric pressure."
+  }
+ ]
+}

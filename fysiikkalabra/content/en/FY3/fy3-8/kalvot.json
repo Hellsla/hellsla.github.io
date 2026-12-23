@@ -1,0 +1,447 @@
+{
+ "title": "Thermal expansion",
+ "calc": {
+  "rod1": "12e-6*10*50*1000",
+  "rod2": "12e-6*10*100*1000",
+  "dT": "30-(-30)",
+  "ex_m": "12e-6*120*60",
+  "ex_mm": "12e-6*120*60*1000"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · chapter 8",
+   "fig": "kalvo/title",
+   "keys": [
+    "Why does a substance **expand**?",
+    "Length and volume: $\\Delta l$ and $\\Delta V$",
+    "Why is there a **gap** at the end of a bridge?"
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "silta",
+   "title": "Why is there a comb-shaped joint at the end of a bridge?",
+   "box": "Think",
+   "cols": "",
+   "left": [
+    {
+     "img": "pics/fy3/bridge-expansion-joint.webp",
+     "alt": "An expansion joint of a bridge, with patterned steel plates.",
+     "f": false
+    },
+    {
+     "p": "Nobody pulls the bridge. Still, the gap in the joint changes.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-8/hero",
+     "f": false
+    },
+    {
+     "p": "The steel deck is **shorter** in a frost than in a heatwave. The joint lets it move."
+    }
+   ],
+   "notes": "Ask before the reveal: what can change the length of rigid steel? An expansion joint of the Kruunuvuori bridge in Helsinki in August 2026, before renovation."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "A rod warms and gets longer. What happens to the particles?",
+   "box": "Predict",
+   "left": [
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-grow"
+      },
+      {
+       "fig": "kalvo/opt-apart",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-more"
+      },
+      {
+       "fig": "kalvo/opt-ends"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** the particles do not grow or increase in number. The **gaps** between them grow."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason before the reveal. A is the most common misconception."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ilmio",
+   "title": "Thermal expansion",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Almost all substances **expand** when heated and contract when cooled.",
+     "f": false
+    },
+    {
+     "p": "When heated, the particles' **vibration gets stronger**."
+    },
+    {
+     "p": "The **average distance** between the particles grows."
+    },
+    {
+     "p": "The particles themselves do not grow."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/particles",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "miksi",
+   "title": "Why do the gaps grow and not stay the same?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A particle vibrates around its equilibrium position. In which direction can it go farther?",
+     "f": false
+    },
+    {
+     "p": "Close together, particles **repel** strongly. Moving apart, the **attraction** weakens gradually.",
+     "f": "r"
+    },
+    {
+     "p": "So a particle swings farther out than in. As the vibration **gets stronger**, the average distance grows.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/swing",
+     "f": false
+    }
+   ],
+   "notes": "Comparison: you cannot go through a wall, but it is easy to move away from it."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "pituus",
+   "title": "Linear thermal expansion",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "\\Delta l = \\alpha l_0 \\Delta T",
+     "main": true,
+     "f": false
+    },
+    {
+     "math": "l = l_0(1 + \\alpha \\Delta T)",
+     "f": false
+    },
+    {
+     "symbols": [
+      [
+       "$l_0$",
+       "original length"
+      ],
+      [
+       "$\\Delta T$",
+       "change in temperature"
+      ]
+     ]
+    },
+    {
+     "p": "$\\alpha$ = coefficient of linear expansion ($\\tfrac{1}{\\text{K}}$), in units of $10^{-6}\\,\\tfrac{1}{\\text{K}}$: steel 12, copper 17, aluminium 23, glass 9."
+    },
+    {
+     "p": "Conditions: the object can expand **freely** and $\\Delta T$ is moderate (for solids at most about $100\\,\\text{K}$)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rod",
+     "f": false
+    }
+   ],
+   "notes": "A rod twice as long has twice as many gaps between particles. On cooling $\\Delta T < 0$, so $\\Delta l < 0$ too."
+  },
+  {
+   "type": "pohdi",
+   "id": "lammot",
+   "title": "Is the change at 120 degrees 120/70 times as large?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A $10\\,\\text{m}$ steel rod is initially at $20\\,{}^\\circ\\text{C}$. Compare the lengthening at $70\\,{}^\\circ\\text{C}$ and at $120\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "math": "\\Delta T = 50\\,\\text{K}: \\quad \\Delta l_1 = {n:rod1:2}\\,\\text{mm}",
+     "f": "r"
+    },
+    {
+     "math": "\\Delta T = 100\\,\\text{K}: \\quad \\Delta l_2 = {n:rod2:2}\\,\\text{mm}",
+     "f": "r"
+    },
+    {
+     "p": "**Twice as large.** What matters is the change $\\Delta T$, not the temperature $T$.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/three-temps",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Try the simulation",
+   "poster": "kalvo/title",
+   "notes": "Ask for a prediction before you adjust."
+  },
+  {
+   "type": "tilanne",
+   "id": "johdot",
+   "title": "Why do power lines hang lower in a heatwave?",
+   "box": "Application",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A power line looks different in summer and in winter. What causes the difference?",
+     "f": false
+    },
+    {
+     "p": "A warm wire is **longer**, so it hangs lower."
+    },
+    {
+     "p": "If the ends of a steel structure are fixed, the expanding steel pushes on them with an **enormous force**. That is why expansion joints are needed."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wires",
+     "f": false
+    }
+   ],
+   "notes": "Ask: where else have you seen an expansion joint or a gap?"
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim1",
+   "title": "How much does the bridge deck move?",
+   "box": "Example",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The deck of a steel bridge is $120\\,\\text{m}$ long. During the year the temperature varies from $-30\\,{}^\\circ\\text{C}$ to $+30\\,{}^\\circ\\text{C}$. For steel, $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$.",
+     "f": false
+    },
+    {
+     "p": "How much must the expansion joint give at least?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bridge",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Solution: the bridge deck",
+   "box": "Solution",
+   "cols": "",
+   "left": [
+    {
+     "p": "The deck can expand freely: ${\\Delta l = \\alpha l_0 \\Delta T}$"
+    },
+    {
+     "math": "\\Delta T = 30\\,{}^\\circ\\text{C} - (-30\\,{}^\\circ\\text{C}) = {n:dT:2}\\,\\text{K}"
+    },
+    {
+     "math": "\\Delta l = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}} \\cdot 120\\,\\text{m} \\cdot 60\\,\\text{K}"
+    },
+    {
+     "math": "\\Delta l = {n:ex_m:3}\\,\\text{m} = {n:ex_mm:3}\\,\\text{mm}"
+    },
+    {
+     "answer": "at least $87\\,\\text{mm}$ (rounded up)"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/joint",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: $10^{-5}\\,\\tfrac{1}{\\text{K}} \\cdot 100\\,\\text{m} \\cdot 60\\,\\text{K} = 60\\,\\text{mm}$, the right order of magnitude. A minimum value is rounded to the safe side."
+  },
+  {
+   "type": "ennusta",
+   "id": "reika",
+   "title": "A plate has a hole. The plate warms up. What happens to the hole?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "The dashed line shows the cold plate and hole.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "fy3-8/opt-hole-smaller"
+      },
+      {
+       "fig": "fy3-8/opt-hole-same"
+      },
+      {
+       "fig": "fy3-8/opt-hole-larger",
+       "right": true
+      },
+      {
+       "fig": "fy3-8/opt-hole-oval"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** the hole gets bigger. All dimensions grow in the same proportion, as when a photograph is enlarged."
+    }
+   ],
+   "notes": "Shrink fit: a heated steel ring is slipped onto an axle, and as it cools it is pressed tightly in place."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tilavuus",
+   "title": "Volume thermal expansion",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "\\Delta V = \\gamma V_0 \\Delta T",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "$\\gamma$ = coefficient of volume expansion. For a solid, $\\gamma \\approx 3\\alpha$."
+    },
+    {
+     "p": "Usually **solid < liquid ≪ gas**"
+    },
+    {
+     "p": "$\\gamma$ ($10^{-3}\\,\\tfrac{1}{\\text{K}}$, $20\\,{}^\\circ\\text{C}$): water 0.21, ethanol 1.1, air 3.4 (at constant pressure)."
+    },
+    {
+     "p": "The $\\gamma$ of a liquid changes with temperature: the table value holds close to $20\\,{}^\\circ\\text{C}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/volume",
+     "f": false
+    }
+   ],
+   "notes": "The volume of a gas also depends on pressure. We return to this in the chapter Changes of state of a gas and Boyle's law."
+  },
+  {
+   "type": "pohdi",
+   "id": "mittari",
+   "title": "Why is the tube of a thermometer thin?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The bulbs are identical and the liquid warms by the same amount. In which does the level rise more?",
+     "f": false
+    },
+    {
+     "p": "**In the thin one.** The same increase in volume $\\Delta V$ needs a longer column in a narrow tube.",
+     "f": "r"
+    },
+    {
+     "p": "So even a small change in temperature shows.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/thermometer",
+     "f": false
+    }
+   ],
+   "notes": "The glass bulb expands too, but much less than the liquid."
+  },
+  {
+   "type": "tilanne",
+   "id": "vesi",
+   "title": "The exception: water",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Between $0\\,{}^\\circ\\text{C}$ and $4\\,{}^\\circ\\text{C}$, water **contracts** when it warms up.",
+     "f": false
+    },
+    {
+     "p": "The density is greatest at about $4\\,{}^\\circ\\text{C}$, so this water sinks to the bottom."
+    },
+    {
+     "p": "Colder water stays at the surface and freezes: a lake freezes **from the surface**."
+    },
+    {
+     "p": "Water also expands when it freezes, so ice floats."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lake",
+     "f": false
+    }
+   ],
+   "notes": "Fish survive the winter in the water of about 4 degrees at the bottom."
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Three things to take with you",
+   "box": "Summary",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "The vibration gets stronger, and the **gaps** between the particles grow.",
+      "$\\Delta l = \\alpha l_0 \\Delta T$ and $\\Delta V = \\gamma V_0 \\Delta T$.",
+      "All dimensions grow, **holes too**."
+     ]
+    },
+    {
+     "p": "Why is a gap left between railway rails?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-8/scene",
+     "f": false
+    }
+   ],
+   "notes": "Answer: a rail gets longer in a heatwave, and without a gap the rails would push each other with a large force."
+  }
+ ]
+}

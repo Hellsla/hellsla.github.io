@@ -1,0 +1,443 @@
+{
+ "title": "Changes of state of a gas and Boyle's law",
+ "calc": {
+  "ex_V": "101*0.80/78",
+  "ex_pV": "101*0.80",
+  "T1": "20+273",
+  "T2": "40+273",
+  "ratio": "(40+273)/(20+273)"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · chapter 9",
+   "fig": "kalvo/title",
+   "keys": [
+    "Why does a bag of crisps **swell up**?",
+    "Boyle's law: $pV$ is constant",
+    "Why must temperature be in **kelvins**?"
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "pussi",
+   "title": "Why does a bag of crisps swell up on an aeroplane?",
+   "box": "Think",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy3/fy3-9-hero.webp",
+     "alt": "On an aeroplane tray table there are a swollen bag of crisps and a mug of water.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The bag has not been opened, and the cabin is no warmer than the departure gate.",
+     "f": false
+    },
+    {
+     "p": "What changes that affects the air in the bag?",
+     "f": false
+    },
+    {
+     "p": "The cabin **pressure drops**, and the air in the bag expands."
+    }
+   ],
+   "notes": "Collect suggestions before revealing. On the ground the bag is slack, and you can press its sides in."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "The plunger is pushed in slowly. What is the pressure?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "No air can escape, and the temperature stays the same: $50\\,\\text{ml} \\to 25\\,\\text{ml}$, initially $100\\,\\text{kPa}$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-100"
+      },
+      {
+       "fig": "kalvo/opt-150"
+      },
+      {
+       "fig": "kalvo/opt-200",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-400"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** the pressure **doubles**."
+    }
+   ],
+   "notes": "Everyone chooses and justifies before the reveal. B: the pressure does not increase by the same percentage as the volume decreases. D: the particles do not hit any harder."
+  },
+  {
+   "type": "tilanne",
+   "id": "mikromalli",
+   "title": "Why does the pressure double?",
+   "box": "Micro model",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Pressure comes from particles **colliding** with the walls.",
+     "f": false
+    },
+    {
+     "p": "Same temperature: the particles move **just as fast**.",
+     "f": "r"
+    },
+    {
+     "p": "Half the space: **twice as many** hits per unit area.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/micro",
+     "f": false
+    }
+   ],
+   "notes": "The pressure of a gas in a small closed container does not come from the weight of the gas: it is equal everywhere in the container."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tilanmuutos",
+   "title": "Changes of state of a gas",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The state of a fixed amount of gas is described by its **pressure** $p$, **volume** $V$ and **temperature** $T$.",
+     "f": false
+    },
+    {
+     "p": "In a **change of state** these change."
+    },
+    {
+     "p": "We study them by keeping **one of them constant**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/types",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "boyle",
+   "title": "Boyle's law",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "p_1 V_1 = p_2 V_2",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "The pressure is **inversely proportional** to the volume: $pV$ is constant."
+    },
+    {
+     "p": "Conditions: the **temperature** and the **amount of gas** stay the same; ordinary pressures and temperatures."
+    },
+    {
+     "p": "$p$ is the **total pressure**, not the gauge pressure."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/areas",
+     "f": false
+    }
+   ],
+   "notes": "The area of each rectangle is pV, and it is the same for both."
+  },
+  {
+   "type": "tilanne",
+   "id": "todennus",
+   "title": "How is the law verified?",
+   "box": "Investigate",
+   "cols": "",
+   "left": [
+    {
+     "p": "The plunger of a syringe is moved slowly, and $p$ and $V$ are read.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/pv-points",
+     "f": false
+    },
+    {
+     "p": "A curve. Is it exactly inverse proportionality?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Plot $p$ as a function of $1/V$.",
+     "f": "r"
+    },
+    {
+     "fig": "kalvo/inv-points",
+     "f": "r"
+    },
+    {
+     "p": "A straight line through the origin within the measurement uncertainty, with slope $pV$.",
+     "f": "r"
+    }
+   ],
+   "notes": "Why slowly? The temperature of the air has time to return to room temperature."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Try the simulation",
+   "poster": "kalvo/title",
+   "notes": "Keep the change of state isothermal. The isochoric setting fits only after slide 13."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "pen": false,
+   "title": "A bag of crisps in flight",
+   "box": "Example",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The bag contains $0.80\\,\\textsf{l}$ of air at a pressure of $101\\,\\text{kPa}$.",
+     "f": false
+    },
+    {
+     "p": "During the flight the cabin pressure is $78\\,\\text{kPa}$. The temperature does not change, and the bag can expand freely.",
+     "f": false
+    },
+    {
+     "p": "What is the volume of the air during the flight?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bags",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "pen": true,
+   "title": "Solution: the bag of crisps",
+   "box": "Solution",
+   "cols": "",
+   "left": [
+    {
+     "p": "The amount and the temperature do not change, so Boyle's law holds."
+    },
+    {
+     "math": "p_1 V_1 = p_2 V_2 \\quad\\Rightarrow\\quad V_2 = \\frac{p_1 V_1}{p_2}"
+    },
+    {
+     "math": "V_2 = \\frac{101\\,\\text{kPa} \\cdot 0.80\\,\\textsf{l}}{78\\,\\text{kPa}} = {n:ex_V:4}\\,\\textsf{l}"
+    },
+    {
+     "answer": "$V_2 \\approx {n:ex_V:2}\\,\\textsf{l}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bag-free",
+     "f": false
+    }
+   ],
+   "notes": "No unit conversions are needed: the pressures cancel. Reasonableness: the pressure decreases, so the volume must increase (by about 30 %). The product pV is about 81 kPa·l at the start and at the end."
+  },
+  {
+   "type": "tilanne",
+   "id": "lammitys",
+   "title": "What if the gas is heated?",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "What happens to the particles and the piston?",
+     "f": false
+    },
+    {
+     "p": "The particles move **faster**.",
+     "f": "r"
+    },
+    {
+     "p": "The free piston rises: the gas **expands**, and the pressure stays the same.",
+     "f": "r"
+    },
+    {
+     "p": "If the volume cannot increase, the **pressure increases**.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heating",
+     "f": false
+    }
+   ],
+   "notes": "The weight of the piston and the load and the pressure of the outside air stay the same, so the pressure of the gas is constant."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kelvin",
+   "title": "Always calculate in kelvins",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Isobaric ($p$ constant):",
+     "f": false
+    },
+    {
+     "math": "\\frac{V_1}{T_1} = \\frac{V_2}{T_2}",
+     "f": false
+    },
+    {
+     "p": "Isochoric ($V$ constant):"
+    },
+    {
+     "math": "\\frac{p_1}{T_1} = \\frac{p_2}{T_2}",
+     "f": "g1"
+    },
+    {
+     "p": "Conditions: a **dilute** gas, **the same amount**."
+    },
+    {
+     "p": "$T = \\theta + 273.15\\,\\text{K}$, where $\\theta$ is the Celsius temperature as a number."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two",
+     "f": false
+    }
+   ],
+   "notes": "In calculations 273 K is enough."
+  },
+  {
+   "type": "pohdi",
+   "id": "kaksinkert",
+   "title": "Does the pressure double?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A gas in a rigid, closed container warms up $20\\,{}^\\circ\\text{C} \\to 40\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "**No.** In kelvins ${n:T1:3}\\,\\text{K} \\to {n:T2:3}\\,\\text{K}$.",
+     "f": "r"
+    },
+    {
+     "math": "\\frac{p_2}{p_1} = \\frac{T_2}{T_1} \\approx {n:ratio:3}",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rigid",
+     "f": false
+    }
+   ],
+   "notes": "The zero of the Celsius scale is just the freezing point of water, so a ratio of Celsius values tells nothing."
+  },
+  {
+   "type": "tilanne",
+   "id": "nollapiste",
+   "title": "Where does the line point?",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Dilute gas, constant volume and amount: the measurements lie approximately on a straight line.",
+     "f": false
+    },
+    {
+     "p": "Its extension passes through the origin, that is, **absolute zero**.",
+     "f": "r"
+    },
+    {
+     "p": "This is a **prediction of the model**: a real gas condenses into a liquid before that.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/zero",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "pallo",
+   "title": "Why is the balloon only partly filled?",
+   "box": "Application",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Helium is put only into the top of a research balloon.",
+     "f": false
+    },
+    {
+     "p": "As the balloon rises, the outside **pressure decreases**."
+    },
+    {
+     "p": "The gas **expands** and fills the balloon."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy3/barrel-balloon.webp",
+     "alt": "Researchers fill a large transparent gas balloon on a snowy plain.",
+     "f": false
+    }
+   ],
+   "notes": "Filling a NASA BARREL research balloon in Antarctica. High up the temperature changes too, so Boyle's law alone is not enough for the calculation."
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Three things to take with you",
+   "box": "Summary",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "A closed amount of gas:",
+      "$T$ constant: $p_1 V_1 = p_2 V_2$.",
+      "$p$ or $V$ constant: proportionality to the **temperature in kelvins**.",
+      "$T$ constant: you get a straight line when $p$ is plotted as a function of $1/V$."
+     ]
+    },
+    {
+     "p": "Why is the bag slack again after landing?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/summary",
+     "f": false
+    }
+   ],
+   "notes": "Answer: the cabin pressure rises back, so the air in the bag is compressed to its original volume."
+  }
+ ]
+}

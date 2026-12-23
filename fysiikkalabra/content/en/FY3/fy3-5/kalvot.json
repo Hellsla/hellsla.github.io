@@ -1,0 +1,442 @@
+{
+ "title": "Internal energy, heat and conservation of energy",
+ "calc": {
+  "dU_exp": "0+(-30)",
+  "dU_ex": "-40+150",
+  "Q_slow": "-150"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · chapter 5",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Internal energy** is a property of a system",
+    "**Heat** and **work** transfer energy",
+    "Why does a bicycle pump get hot?"
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Why does the air in the pump get hot?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "The outlet of the pump is blocked, and the piston is pushed down **quickly**.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-c"
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** work transfers energy into the air."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason before the reveal. Return to the reasons after the first law."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sisaenergia",
+   "title": "Internal energy",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The **internal energy** $U$ of a system is",
+     "f": false
+    },
+    {
+     "list": [
+      "the sum of the kinetic energy of its particles and",
+      "the energy of the interactions between the particles."
+     ]
+    },
+    {
+     "p": "It also depends on the **amount of substance**."
+    },
+    {
+     "p": "Temperature is **not** the same thing as internal energy."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/particles",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "jaa",
+   "title": "Ice melts",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Pure ice melts at normal pressure.",
+     "f": false
+    },
+    {
+     "p": "What happens to the internal energy and the temperature?",
+     "f": false
+    },
+    {
+     "p": "The internal energy **increases**.",
+     "f": "vastaus"
+    },
+    {
+     "p": "The temperature **stays** at $0\\,{}^\\circ\\text{C}$.",
+     "f": "vastaus"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ice",
+     "f": false
+    }
+   ],
+   "notes": "Vote before the reveal. Internal energy and temperature do not always change together."
+  },
+  {
+   "type": "pohdi",
+   "id": "kipina",
+   "title": "Which is hotter, which has more energy?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Which has the **higher temperature**?",
+     "f": false
+    },
+    {
+     "p": "Which has **more internal energy**?",
+     "f": false
+    },
+    {
+     "p": "The spark is **hotter**.",
+     "f": "vastaus"
+    },
+    {
+     "p": "The lake has **much more** internal energy: it contains vastly more matter.",
+     "f": "vastaus"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spark-lake",
+     "f": false
+    }
+   ],
+   "notes": "Ask for the reason: what makes the internal energy large?"
+  },
+  {
+   "type": "tilanne",
+   "id": "kaksi-tapaa",
+   "title": "Internal energy is changed in two ways",
+   "box": "Explanation",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Work:** the compressing piston hits the particles, and they bounce off faster."
+    },
+    {
+     "p": "**Heat:** energy transfers by itself from hotter to colder."
+    },
+    {
+     "p": "The amount of energy transferred **as heat** is the **quantity of heat** $Q$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-5/two-ways",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "teekuppi",
+   "title": "“Hot tea contains a lot of heat”",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Is the claim correct in physics?",
+     "f": false
+    },
+    {
+     "p": "**No, it is not.** The cup has **internal energy**."
+    },
+    {
+     "p": "Heat is the **transfer** of energy, not a property of matter."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/teacup",
+     "f": false
+    }
+   ],
+   "notes": "Ask students to correct the claim in their own words."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "paasaanto",
+   "title": "The first law of thermodynamics",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "When the kinetic and potential energy of the system do not change:",
+     "f": false
+    },
+    {
+     "math": "\\Delta U = Q + W",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$\\Delta U$",
+       "change in internal energy (J)"
+      ],
+      [
+       "$Q$",
+       "quantity of heat transferred into the system (J)"
+      ],
+      [
+       "$W$",
+       "work done on the system by the surroundings (J)"
+      ]
+     ]
+    },
+    {
+     "p": "It is **conservation of energy** for heat and work."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/balance",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "merkit",
+   "title": "The signs tell the direction",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Energy transferred **into the system** is **positive**:",
+     "f": false
+    },
+    {
+     "list": [
+      "$Q > 0$: heat comes in",
+      "$W > 0$: the surroundings do work (compression)"
+     ]
+    },
+    {
+     "p": "Energy transferred **out** is **negative**:"
+    },
+    {
+     "list": [
+      "$Q < 0$: heat goes out",
+      "$W < 0$: the system does work (expansion)"
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/signs",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "laajenee",
+   "title": "A gas expands",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A gas pushes a piston and does work of $30\\,\\text{J}$. No heat is transferred.",
+     "f": false
+    },
+    {
+     "p": "By how much does the internal energy change?",
+     "f": false
+    },
+    {
+     "math": "Q = 0,\\quad W = -30\\,\\text{J}"
+    },
+    {
+     "math": "\\Delta U = Q + W = {n:dU_exp:2}\\,\\text{J}",
+     "main": true
+    },
+    {
+     "p": "The internal energy **decreases** by $30\\,\\text{J}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/expand",
+     "f": false
+    }
+   ],
+   "notes": "Common mistake: the sign. Who does work on whom?"
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Try the simulation",
+   "poster": "kalvo/title",
+   "notes": "Ask for a prediction before you adjust."
+  },
+  {
+   "type": "tilanne",
+   "id": "eristetty",
+   "title": "An isolated system",
+   "box": "Explanation",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A closed system into which, or out of which, no energy is transferred as **heat** or as **work**.",
+     "f": false
+    },
+    {
+     "p": "Its total energy **stays constant**."
+    },
+    {
+     "p": "Inside, energy can still be transferred and change form."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/isolated",
+     "f": false
+    }
+   ],
+   "notes": "Ask: is any real container perfectly isolated?"
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim1",
+   "title": "The air in the pump",
+   "box": "Example",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The piston of a pump is pushed down, and the surroundings do $150\\,\\text{J}$ of work on the air. At the same time, a quantity of heat of $40\\,\\text{J}$ is transferred from the air through the cylinder walls to the surroundings.",
+     "f": false
+    },
+    {
+     "p": "**a)** By how much does the internal energy of the air change?",
+     "f": false
+    },
+    {
+     "p": "**b)** The pumping is done so slowly that the internal energy does not change. The work is still $150\\,\\text{J}$. What is $Q$?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pump-example",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Solution: the air in the pump",
+   "box": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "System: the air. $W = +150\\,\\text{J}$, $\\ Q = -40\\,\\text{J}$",
+     "f": false
+    },
+    {
+     "h": "a) The first law"
+    },
+    {
+     "math": "\\Delta U = Q + W",
+     "main": true
+    },
+    {
+     "math": "\\Delta U = -40\\,\\text{J} + 150\\,\\text{J} = {n:dU_ex:3}\\,\\text{J}"
+    },
+    {
+     "h": "b) Now $\\Delta U = 0$"
+    },
+    {
+     "math": "0 = Q + W \\;\\Rightarrow\\; Q = -W = {n:Q_slow:3}\\,\\text{J}"
+    },
+    {
+     "p": "$150\\,\\text{J}$ is transferred out of the air as heat."
+    },
+    {
+     "answer": "a) ${n:dU_ex:3}\\,\\text{J}$, b) ${n:Q_slow:3}\\,\\text{J}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pump-example-a",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: the work brought in more than left as heat, so the internal energy increases and the temperature rises."
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Take these with you",
+   "box": "Summary",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "**Internal energy** $U$: the sum of the kinetic energy of the particles and the energy of their interactions.",
+      "**Heat:** the transfer of energy due to a temperature difference; the amount transferred is the quantity of heat $Q$.",
+      "$\\Delta U = Q + W$, signs according to the direction.",
+      "In an isolated system, the total energy is conserved."
+     ]
+    },
+    {
+     "p": "Where does the extra energy of the air in the pump come from?"
+    },
+    {
+     "p": "**From the work done by the piston.**"
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy3/glowing-metal-furnace.webp",
+     "alt": "A piece of metal glowing orange seen through the opening of an industrial furnace.",
+     "f": false
+    }
+   ],
+   "notes": "Answer: from the work done by the piston. As the pump cools, the energy is transferred to the surroundings as heat."
+  }
+ ]
+}

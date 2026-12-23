@@ -1,0 +1,491 @@
+{
+ "title": "Work done by a gas and the heat engine",
+ "calc": {
+  "WA": "200000*0.001",
+  "WB": "100000*0.003",
+  "Wloop": "(200000-100000)*0.001",
+  "eta1": "190/500*100",
+  "waste1": "500-190",
+  "useful2": "150+290",
+  "eta2": "(150+290)/500*100",
+  "waste2": "500-(150+290)",
+  "eta_el2": "150/500*100",
+  "Qin": "3*1.0",
+  "Qout": "3*1.0-1.0"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · chapter 11",
+   "fig": "kalvo/title",
+   "keys": [
+    "When does a gas **do work**?",
+    "The heat engine and **efficiency**",
+    "Where does **the rest of the energy** go?"
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "voimala",
+   "title": "Where does the rest of the energy go?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A power plant is supplied with fuel energy at a power of $1000\\,\\text{MW}$. Only about $400\\,\\text{MW}$ goes out to the grid.",
+     "f": false
+    },
+    {
+     "p": "Could better technology turn **all** of it into electricity?",
+     "f": false
+    },
+    {
+     "p": "Energy is conserved. The rest is transferred as **heat** to the air and water.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-11/hero",
+     "f": false
+    }
+   ],
+   "notes": "Collect the answers on the board and return to them at the end of the lesson. Do not yet answer why it cannot all become electricity."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "In which case does the gas do work?",
+   "box": "Predict",
+   "left": [
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-bottle"
+      },
+      {
+       "fig": "kalvo/opt-locked"
+      },
+      {
+       "fig": "kalvo/opt-rising",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-heavy"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** only there does the **volume** of the gas **change** and the piston move. High pressure alone is not enough."
+    }
+   ],
+   "notes": "Everyone chooses and justifies before the reveal. A common mistake: high pressure already means work."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tyo",
+   "title": "Work done by a gas",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "When a gas **expands** and pushes a piston, it **does work**.",
+     "f": false
+    },
+    {
+     "p": "When a gas is compressed, the surroundings do **compression work** on the gas."
+    },
+    {
+     "p": "Work is done only when the **volume changes**."
+    },
+    {
+     "p": "A gas that does work gives up energy."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/piston-work",
+     "crop": "30 30 560 280",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Work at constant pressure",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "F = pA, \\quad W = F\\,\\Delta s = pA\\,\\Delta s",
+     "f": false
+    },
+    {
+     "math": "W = p\\,\\Delta V",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$W$",
+       "work done by the gas (J)"
+      ],
+      [
+       "$p$",
+       "pressure (Pa), **stays constant**"
+      ],
+      [
+       "$\\Delta V$",
+       "change in volume ($\\text{m}^3$)"
+      ]
+     ]
+    },
+    {
+     "p": "In the $(V, p)$ graph the work is the **area** under the graph."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pv-work",
+     "crop": "44 0 540 320",
+     "f": false
+    }
+   ],
+   "notes": "The same idea as in the $(s, F)$ graph: the area is the work."
+  },
+  {
+   "type": "pohdi",
+   "id": "kumpi",
+   "title": "Which gas does more work?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "In A the pressure is higher, in B the volume increases more. The pressure stays constant in both.",
+     "f": false
+    },
+    {
+     "math": "W_\\text{A} = 200\\,000\\,\\text{Pa} \\cdot 0.0010\\,\\text{m}^3 = {n:WA:2}\\,\\text{J}",
+     "f": "r"
+    },
+    {
+     "math": "W_\\text{B} = 100\\,000\\,\\text{Pa} \\cdot 0.0030\\,\\text{m}^3 = {n:WB:2}\\,\\text{J}",
+     "f": "r"
+    },
+    {
+     "p": "**B.** The work is decided by the **area**, not by the pressure alone.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-graphs",
+     "f": false
+    }
+   ],
+   "notes": "Remind them of the units: $1\\,\\textsf{l} = 0.001\\,\\text{m}^3$."
+  },
+  {
+   "type": "tilanne",
+   "id": "paasaanto",
+   "title": "Where does the heat brought to a gas go?",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "First law: $\\Delta U = Q + W$, where $W$ is the work done **on the gas**.",
+     "f": false
+    },
+    {
+     "p": "When a gas expands at **constant pressure**, the work done on it is **negative**: $W = -p\\,\\Delta V$."
+    },
+    {
+     "math": "\\Delta U = Q - p\\,\\Delta V"
+    },
+    {
+     "p": "The internal energy increases by **less** than the heat brought to the gas."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/first-law",
+     "f": false
+    }
+   ],
+   "notes": "Note the signs: in $W = p\\,\\Delta V$ the work is done by the gas, in the first law on the gas."
+  },
+  {
+   "type": "pohdi",
+   "id": "paluu",
+   "title": "How is the piston brought back?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The engine repeats its motion. **A:** the piston is pressed back at the same pressure. **B:** the gas is first cooled.",
+     "f": false
+    },
+    {
+     "p": "**A:** the return takes all the work done by the gas.",
+     "f": "a"
+    },
+    {
+     "p": "**B:** lower pressure, less return work. **Net work** of the cycle:",
+     "f": "b"
+    },
+    {
+     "math": "W = (p_1 - p_2)\\,\\Delta V = {n:Wloop:2}\\,\\text{J}",
+     "f": "b"
+    },
+    {
+     "p": "The price: in the cooling **heat is transferred to something colder**.",
+     "f": "b"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/return-ways",
+     "f": false
+    }
+   ],
+   "notes": "In the figure $W$ is the net work."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Try the simulation",
+   "poster": "kalvo/title",
+   "notes": "With the starting values $Q = 500\\,\\text{J}$, $p_1 = 200\\,\\text{kPa}$ and $\\Delta V = 1.0\\,\\textsf{l}$ the gas does $200\\,\\text{J}$ of work. Returning at the same pressure takes $200\\,\\text{J}$, net work $0\\,\\text{J}$. Then choose “cool first” ($p_2 = 100\\,\\text{kPa}$): the return takes $100\\,\\text{J}$, net work $100\\,\\text{J}$."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kone",
+   "title": "The heat engine and efficiency",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Second law:** a heat engine cannot turn all the heat into work. Part of it, $Q_2$, must **always** be given up to something colder.",
+     "f": false
+    },
+    {
+     "p": "During one cycle:",
+     "f": "k"
+    },
+    {
+     "math": "W = Q_1 - Q_2",
+     "f": "k"
+    },
+    {
+     "math": "\\eta = \\frac{W}{Q_1} = \\frac{Q_1 - Q_2}{Q_1}",
+     "main": true
+    },
+    {
+     "p": "The same ratio can be calculated from powers."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-11/heat-engine",
+     "crop": "10 0 580 340",
+     "f": false
+    }
+   ],
+   "notes": "$Q_1$ from the hot source, $W$ the work done by the engine, $Q_2$ to the colder environment."
+  },
+  {
+   "type": "pohdi",
+   "id": "lauhdutin",
+   "title": "Could a power plant work without a condenser?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Your friend says: “Without the condenser all the energy of the fuel would turn into electricity.” What do you answer?",
+     "f": false
+    },
+    {
+     "p": "**It would not work.** The steam has to be condensed so that the cycle can continue.",
+     "f": "r"
+    },
+    {
+     "p": "The heat $Q_2$ has to be given up even in principle, not only because of friction.",
+     "f": "r"
+    },
+    {
+     "p": "The heat can still be **put to use** as district heating.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cycle",
+     "f": false
+    }
+   ],
+   "notes": "The cycle: boiler, turbine, condenser and back to the boiler."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim1",
+   "title": "Biopower plant: electricity and district heating",
+   "box": "Example",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Wood chip energy is fed into the boiler at a power of $500\\,\\text{MW}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Electricity only: electric power $190\\,\\text{MW}$.",
+     "f": false
+    },
+    {
+     "p": "**b)** In winter: $150\\,\\text{MW}$ of electricity and $290\\,\\text{MW}$ of district heating.",
+     "f": false
+    },
+    {
+     "p": "Calculate the efficiency and the waste power transferred to the environment.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/plant",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Solution: biopower plant",
+   "box": "Solution",
+   "cols": "",
+   "left": [
+    {
+     "p": "$\\eta = \\dfrac{P_\\text{a}}{P_1}$, $\\ P_2 = P_1 - P_\\text{a}$ ($P_\\text{a}$: useful power)",
+     "f": false
+    },
+    {
+     "h": "a) Only the electricity is useful"
+    },
+    {
+     "math": "\\eta_1 = \\frac{190\\,\\text{MW}}{500\\,\\text{MW}} = {n:eta1:3}\\,\\%"
+    },
+    {
+     "math": "P_2 = 500\\,\\text{MW} - 190\\,\\text{MW} = {n:waste1:3}\\,\\text{MW}"
+    },
+    {
+     "h": "b) Electricity and heat are both useful"
+    },
+    {
+     "math": "\\eta_2 = \\frac{(150 + 290)\\,\\text{MW}}{500\\,\\text{MW}} = {n:eta2:3}\\,\\%"
+    },
+    {
+     "math": "P_2 = 500\\,\\text{MW} - 440\\,\\text{MW} = {n:waste2:2}\\,\\text{MW}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/plant-solved",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: $190 + 310 = 500$ and $150 + 290 + 60 = 500$ (MW). Both efficiencies are below $100\\,\\%$."
+  },
+  {
+   "type": "pohdi",
+   "id": "yhteistuotanto",
+   "title": "Is the plant a better electricity producer in winter?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "In winter the overall efficiency is $88\\,\\%$. What about the efficiency of **electricity production**?",
+     "f": false
+    },
+    {
+     "math": "\\frac{150\\,\\text{MW}}{500\\,\\text{MW}} = {n:eta_el2:2}\\,\\% < 38\\,\\%",
+     "f": "r"
+    },
+    {
+     "p": "**No.** Less electricity is obtained, but the heat of the condenser is used as **district heating**.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/share-bars",
+     "f": false
+    }
+   ],
+   "notes": "Orders of magnitude: condensing power plant about $40\\,\\%$ to electricity, nuclear power plant about $35\\,\\%$, car engine about $30\\,\\%$, overall efficiency of combined production 85–$90\\,\\%$."
+  },
+  {
+   "type": "tilanne",
+   "id": "pumppu",
+   "title": "Heat pump: the engine in reverse",
+   "box": "Application",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Electricity is used to transfer heat **from cold to warm**: $Q_1 = Q_2 + W$.",
+     "f": false
+    },
+    {
+     "math": "\\varepsilon = \\frac{Q_1}{W} = \\frac{Q_1}{Q_1 - Q_2}",
+     "f": false
+    },
+    {
+     "p": "The coefficient of performance is $3.0$ and $1.0\\,\\text{kWh}$ of electricity is used. How much heat is delivered indoors, and where does it come from?"
+    },
+    {
+     "p": "$Q_1 = {n:Qin:2}\\,\\text{kWh}$, of which ${n:Qout:2}\\,\\text{kWh}$ comes from the outdoor air.",
+     "f": "v"
+    },
+    {
+     "p": "$\\varepsilon$ **is not an efficiency**: it can be greater than 1, and no energy is created out of nothing.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-11/heat-pump",
+     "crop": "10 0 580 340",
+     "f": false
+    }
+   ],
+   "notes": "A refrigerator also works like this: it transfers heat from inside the cabinet to the room."
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Three things to take with you",
+   "box": "Summary",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "At constant pressure $W = p\\,\\Delta V$: the area in the $(V, p)$ graph.",
+      "A heat engine **always** gives up part of the heat to something colder.",
+      "$\\eta = W/Q_1$. The $\\varepsilon$ of a heat pump is a different thing."
+     ]
+    },
+    {
+     "p": "In the cylinder of a steam locomotive: where is the work done, and where does the rest of the heat go?"
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy3/steam-locomotive-wheel.webp",
+     "alt": "The large red driving wheel and connecting rod of a steam locomotive.",
+     "f": false
+    }
+   ],
+   "notes": "Answer: the steam does work as it pushes the piston; the rest of the energy is transferred as heat to the environment. Return to the answers from the start of the lesson."
+  }
+ ]
+}
