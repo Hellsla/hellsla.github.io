@@ -126,7 +126,7 @@
      "notes": "Järkevyys: $F_\\text{v}$ on noin ${n:ex-ratio:2}$ kertaa paino, joten kiihtyvyys on noin kaksi kertaa $g$ ylöspäin."},
 
     {"type": "kokeile", "id": "testaa-varjo", "title": "Testaa: varjo aukeaa", "poster": "kalvo/poster-chute",
-     "notes": "Avaa varjo simulaatiossa. Kysy: mihin kokonaisvoima osoittaa heti avaamisen jälkeen?"},
+     "notes": "Valitse Laskuvarjo: avataan 20 s kohdalla. Kysy: mihin kokonaisvoima osoittaa heti avaamisen jälkeen?"},
 
     {"type": "pohdi", "id": "video", "title": "Nouseeko hyppääjä, kun varjo aukeaa?",
      "left": [
