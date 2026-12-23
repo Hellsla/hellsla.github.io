@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7e979be5267ff1a4
+CONTENT-HASH: c4c75127f5a736bc
 
 ## Blocking
 
 ## Polish
+- exercises.json:186 (L2-04) — the stored key 357.8 with ±2 % accepts 350.6 to 365.0 nm, so a value 4 % below the limit also passes — acceptable, since the key is placed so that 365 nm fails.
 
 ## Checked
-- Delta: `"exact": true` added to five answers (L1-01, L1-08, L2-02, L3-01, L3-02); no text, number, unit, solution or answers.py line changed.
-- Every one of the five is a whole-number count, so an exact check is right physics, not a rounding choice: shell $n = 5$ holds $2n^2 = 50$ electrons; 4f has 7 orbitals, $2 \cdot 7 = 14$; argon's outermost shell $18 - 2 - 8 = 8$; half-full 3p gives $2+2+6+2+3 = 15$.
-- L3-01 recomputed: $E = hc/\lambda = 12{,}74\,\text{eV}$, $E_n = -0{,}856\,\text{eV}$, $n = 3{,}99 \to 4$, $n^2 = 16$ orbitals. The count is an integer and the near-integer $n$ is resolved before it, so exact matching does not punish a rounding step.
-- Units (electrons, orbitals) fit counts; no other exercise was touched.
-- Hash 7e979be5267ff1a4 at the start and at the end.
+- The key of L2-04 changed from 364 to 357.8 during the review (commit 4cde7836f5); this report is for the later version.
+- L2-04 recomputed: hc/(3.40 eV) = 364.70 nm, rounded down to 364 nm because the question is a maximum. The check accepts 364 and 364.7 and does not accept 365. Text, solution and answers.py agree.
+- The 365 nm in another task's Reasonableness step is the series limit rounded normally, not an "at most" answer; no contradiction.
+- New `mistakes`: 91.18 nm is the ground-state limit, -2.72 eV is 13.6/5; each feedback fits its value.
+- Changed wording: "the first two classes cover the distances below 0.10 nm" and "there are 3 2p orbitals" are right.

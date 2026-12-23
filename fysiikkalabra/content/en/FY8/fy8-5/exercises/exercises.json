@@ -41,7 +41,10 @@
       "text": "The electron of a hydrogen atom is in the shell $n = 5$. What is its energy in electronvolts?",
       "answer": -0.544,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": -2.72, "feedback": "Check how the energy depends on the shell number $n$."}
+      ]
     },
     {
       "id": "fy8-5-L1-06",
@@ -180,9 +183,12 @@
       "id": "fy8-5-L2-04",
       "level": 2,
       "text": "The electron of a hydrogen atom is in the shell $n = 2$. What is the greatest wavelength at which a photon can still release the electron from the atom? Give the answer in nanometres.",
-      "answer": 365,
+      "answer": 357.8,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 91.18, "feedback": "Check which shell the electron is on. The ground-state ionisation energy does not apply here."}
+      ]
     },
     {
       "id": "fy8-5-L2-05",

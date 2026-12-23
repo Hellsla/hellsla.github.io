@@ -602,7 +602,7 @@ jobs:
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
       - name: submission and grading trial (part 2 of 3), FY3-1 (Lataa ratkaisut, Apps Script import and grading view against a mock; teacher 2026-11-05)
-        run: python scripts/palautus_tasks.py && python scripts/test_valmentaja_coach.py && python scripts/test_axe.py && python scripts/test_kirjasto.py && python scripts/test_valmentaja_steps.py && python scripts/test_long_check.py && python scripts/test_valmentaja_polku.py && python scripts/test_koetila.py && python scripts/test_rutiini_selain.py
+        run: python scripts/palautus_tasks.py && python scripts/test_valmentaja_coach.py && python scripts/test_axe.py && python scripts/test_kirjasto.py && python scripts/test_valmentaja_steps.py && python scripts/test_long_check.py && python scripts/test_part_figure.py && python scripts/test_valmentaja_polku.py && python scripts/test_koetila.py && python scripts/test_rutiini_selain.py
 
   checks-7:   # the submission and grading trial, part 3 of 3 (the twenty-one commands of the former checks-5 step, palautus_tasks.py first in each; work queue 83.2)
     needs: [mode, plan, build-preview]

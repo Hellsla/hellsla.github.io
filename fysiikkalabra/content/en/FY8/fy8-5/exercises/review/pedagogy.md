@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7e979be5267ff1a4
-SCOPE: delta wording from da32a3af6a2cd795 base 29052af
+CONTENT-HASH: c4c75127f5a736bc
 
 ## Blocking
+None.
 
 ## Polish
+- content/en/FY8/fy8-5/exercises/solutions.md:417 — "there are $3$ $2\text{p}$ orbitals" puts two numbers side by side — "the task says there are three $2\text{p}$ orbitals".
 
 ## Checked
-- Delta only: `"exact": true` added to answers that are whole counts (orders, dots, electrons, orbitals, levels, transitions); no text, number, unit, tolerance or solution changed.
-- Each flagged answer is a count or an index that cannot sensibly be rounded, so the exact check fits the task and does not make it harder to read.
-- No effect on the learning path, levels, figures, Finnish wording or phone layout; the earlier PASS stands.
-- Language checked: en. Hash 7e979be5267ff1a4 at start and end.
+- L2-04: the answer is $364\,\text{nm}$, rounded down with the reason (greatest wavelength that works); $364.70\,\text{nm}$ is shown first, so the step can be followed.
+- Box check (key 357.8, 2 %): $364$ and $364.7\,\text{nm}$ accepted, $365\,\text{nm}$ only "close".
+- New mistake feedback: $-2.72\,\text{eV}$ (energy divided by $n$, not $n^2$) and $91.18\,\text{nm}$ (ionisation from the ground state) each name the misconception without giving the answer.
+- "The first two classes cover the distances below $0.10\,\text{nm}$" is clearer than before.
+- Teacher-approved figure text not re-judged.

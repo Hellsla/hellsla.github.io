@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "The chapter brings the electrical measurement of the energy of a photon: the operation of an LED through the energy gap of a semiconductor and the photon, the threshold voltage and the equation $eU_\\text{k} \\approx hf = \\tfrac{hc}{\\lambda}$, determining the threshold voltage from a $(U, I)$ graph, the Planck constant from the slope of the graph $(f, U_\\text{k})$ with Graphical Analysis Pro, and comparing the spectra of an LED, a laser diode and an incandescent lamp.",
+  "contribution": "The chapter introduces the electrical measurement of the energy of a photon: the operation of an LED through the energy gap of a semiconductor and the photon, the threshold voltage and the equation $eU_\\text{k} \\approx hf = \\tfrac{hc}{\\lambda}$, determining the threshold voltage from a $(U, I)$ graph, the Planck constant from the slope of the graph $(f, U_\\text{k})$ with Graphical Analysis Pro, and comparing the spectra of an LED, a laser diode and an incandescent lamp.",
   "learn": [
     "explain why the threshold voltage of an LED depends on the wavelength of its light.",
     "determine the threshold voltage of an LED from a current–voltage graph.",

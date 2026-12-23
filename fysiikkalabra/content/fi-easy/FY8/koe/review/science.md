@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 889c330e0029a65d
+CONTENT-HASH: 14419401961fa91b
 
 ## Blocking
 
 ## Polish
-- tasks.json:639 and solutions.md:393 (k5 b) — "absorbs only a photon whose energy is exactly the difference of two levels" stands beside part c, where a 6.2 eV photon ionises the atom. It is true for the photons of part b (below 13.6 eV) — add "unless the photon ionises the atom".
-- solutions.md (k6 b, c) — R is the measured rate in the task table and the net rate in the solution. The solution says so; a separate symbol for the net rate would be clearer.
+- k2 c, tasks.json:277 — the tolerance 0.33 means 0.40–0.80, while "Hyväksytään myös" accepts 0.5–0.8. The exam page has no answer field for this part, so no student answer is judged by it.
+- k3 d, solutions.md:312 — Kysytty does not mention the comparison with √N that the task now asks for; the answer step does make it.
 
 ## Checked
-- Tasks, criteria and solutions read; the Given, Formula and Conversion lines were compared with the Finnish ones by script (numbers), not read. `practice.py check` passes.
-- Delta from 3fc219f163af225e: only the sentence in k6 c changed; the other checks below stand from that version. μ is now the constant of the attenuation law written for the net pulse rate. The condition is right and agrees with parts a and b, the solution and fy8-12; the printed formula no longer gives away part b.
-- k6 c recomputed: net rates give μ = 0.1137 mm⁻¹ and d½ = 6.10 mm; gross rates would give 0.110, listed as a common mistake.
-- k1 recomputed: 5.4, 2.7 V, 2.32 eV, 20 h, 5·10⁷; every distractor is wrong and its explanation right.
-- k2: h = 6.8·10⁻³⁴ J·s; own search of the extreme lines through all error bars 7.37 and 6.18, so ±0.6; intercept −0.11 V.
-- k3: T½ 3.2 min, λ 0.22 min⁻¹, 31 pulses, 3.5 %. k4: 28.3 and 7.07 MeV, 17.59 MeV, 3.37·10¹⁴ J/kg, about 10⁷.
-- k5: 656 nm, 122 nm, 2.8 eV. k6: 31.4 mm, rounded up to 32 mm; 3.9 %.
-- k7: 0.32, 1.54 GBq, 511 keV, 2.43 pm, 5.3 mSv, 0.90; carbon-11 0.0022 and 2.7 TBq.
-- Accepted alternatives are correct physics; scope stays within FY8 and earlier courses.
-- Numbers, points and keys are the same as in the Finnish version (script comparison).
+- Delta review: judged only the changes since the version I passed: the intro sentence and k2 c, k3 text, k3 d, k4 d, k5 a and k7 a.
+- k2 c: 7.37 and 6.18 · 10⁻³⁴ J s from the error bars, half the difference 0.597 · 10⁻³⁴; the model answer 0.6 lies inside both intervals.
+- k3: "taulukon hetkistä alkaen" fits the table, which lacks the minutes 5, 7 and 9.
+- k3 d: deviations 3–16 pulses against √N of 9–28; √803/803 = 3.5 %. The task asks for the comparison in a sentence of its own, as tick 2 requires.
+- k4 d: 28.30, 2.22 and 8.48 MeV from the masses; 28.3 − 2.2 − 8.5 = 17.6 MeV. The tick split into two sentences keeps both right explanations.
+- k5 a: 6.563 · 10⁻⁷ m from the numbers shown, so 6.56 is right and agrees with 656 nm.
+- k7 a: 0.5^(180/109.8) = 0.321 of the nuclei at the start of the transport.
+- Intro: the reasonableness ticks of k3 c, k5 a and k7 b are now asked for.
+- The changed texts say the same as the Finnish exam; practice.py check: OK, 120 points offered.

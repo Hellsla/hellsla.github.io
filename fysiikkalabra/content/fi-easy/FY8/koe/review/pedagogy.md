@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 889c330e0029a65d
+CONTENT-HASH: 14419401961fa91b
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/fi-easy/FY8/koe/solutions.md:199 (fy8-k2 d) — the accepted remark names no error source, yet it earns the tick "Nimesin virhelähteen ..." although the task asks to name one — say how the remark satisfies the tick, or also ask for a named source.
 
 ## Checked
-- k6 c: the printed formula is gone, so part b's model is no longer disclosed; my earlier Blocking is resolved.
-- k6 c still defines $\mu$ as the attenuation-law constant for the net pulse rate and gives the chapter, so the student knows what to determine; rubric and solution agree.
-- k5 b: visible-photon range 1.7–3.3 eV leaves the conclusion (below 10.2 eV) unchanged.
-- k2 d: the energy-gap term is used consistently in rubric and solution.
-- Delta since the last PASS; earlier checks and Polish stand. No new captures.
+- Delta since commit c7c9d1e001 (tasks.json, solutions.md); earlier findings on unchanged text stand.
+- k3 d now asks to compare the deviations with $\sqrt{N}$, as a short sentence of its own; its tick already required it.
+- k4 d's tick accepts the binding-energy argument; k7 a says which nuclei the fraction refers to; k3's measuring times match the table.
+- The intro's short sentence tells the student to assess reasonableness in calculation tasks.
+- k2 c: accepted range and tolerance 0.33 now agree closely; k5 a shows $6{,}56 \cdot 10^{-7}\,\text{m}$.

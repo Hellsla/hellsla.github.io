@@ -60,7 +60,9 @@ $n = \tfrac{6{,}0 \cdot 10^{4}\,\text{eV}}{12{,}6\,\text{eV}} \approx 4761{,}9$.
 ```
 
 ### Ionisaatio siirtää säteilyn energiaa aineeseen
-Ionisoiva hiukkanen ei yleensä menetä energiaansa kerralla. Se irrottaa matkallaan elektronin toisensa perään. Ilmassa yksi ionipari vie keskimäärin energian $W \approx 34\,\text{eV}$. Tässä luvussa tunnus $W$ on energia, jonka yksi ionipari vaatii. Se ei ole irrotustyö, kuten luvussa *Valosähköinen ilmiö ja fotoni*. Se on enemmän kuin molekyylien ionisaatioenergia, koska osa energiasta kuluu molekyylien virittämiseen eli energiatilan nostamiseen. Osa jää myös irronneiden elektronien liike-energiaksi. Siitä osa kuluu myöhemmin uusiin ionisaatioihin, mutta hitaimmat elektronit eivät enää pysty ionisoimaan, vaan niiden energia jää aineen sisäenergiaksi. Kun hiukkasen koko liike-energia $E$ siirtyy aineeseen, ioniparien määrä on
+Ionisoiva hiukkanen ei yleensä menetä energiaansa kerralla. Se irrottaa matkallaan elektronin toisensa perään. Ilmassa yksi ionipari vie keskimäärin energian $W \approx 34\,\text{eV}$. Tässä luvussa tunnus $W$ on energia, jonka yksi ionipari vaatii. Se ei ole irrotustyö, kuten luvussa *Valosähköinen ilmiö ja fotoni*.
+
+Tämä $34\,\text{eV}$ on enemmän kuin molekyylien ionisaatioenergia, koska osa energiasta kuluu molekyylien virittämiseen eli energiatilan nostamiseen. Osa jää myös irronneiden elektronien liike-energiaksi. Siitä osa kuluu myöhemmin uusiin ionisaatioihin, mutta hitaimmat elektronit eivät enää pysty ionisoimaan, vaan niiden energia jää aineen sisäenergiaksi. Kun hiukkasen koko liike-energia $E$ siirtyy aineeseen, ioniparien määrä on
 ```latex
 n_\text{i} = \frac{E}{W}
 ```
@@ -88,7 +90,7 @@ Neutraalit **neutronit** ionisoivat samaan tapaan epäsuorasti. Ne törmäävät
   <foreignObject x="224" y="347.5" width="374" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{ionipari: positiivinen ioni ja}\ e^-$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy8/hfir-refueling.webp" alt="Syvä vesiallas ylhäältä. Pohjalla on reaktori, josta loistaa sinistä valoa."><figcaption>Tutkimusreaktori vesialtaan pohjalla. Sininen valo syntyy, kun varatut hiukkaset, enimmäkseen elektronit, kulkevat vedessä nopeammin kuin valo vedessä. Paksu vesi vaimentaa säteilyä eli heikentää sitä, niin että vähemmän pääsee läpi. Siksi altaan reunalla voi olla turvallisesti.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy8/hfir-refueling.webp" alt="Syvä vesiallas ylhäältä. Pohjalla on reaktori, josta loistaa sinistä valoa."><figcaption>Tutkimusreaktorin sydän vesialtaan pohjalla. Kuva on otettu polttoaineen vaihdon aikana. Sininen valo syntyy, kun varatut hiukkaset, enimmäkseen elektronit, kulkevat vedessä nopeammin kuin valo vedessä. Paksu vesi vaimentaa säteilyä eli heikentää sitä, niin että vähemmän pääsee läpi. Siksi altaan reunalla voi olla turvallisesti.</figcaption></figure>
 
 ```pysahdy
 Alfa- ja beetahiukkasen liike-energia on kummallakin $4{,}0\,\text{MeV}$, ja ne pysähtyvät ilmaan. Oleta, että kummallekin $W \approx 34\,\text{eV}$. Vertaa niiden tuottamia ionipareja ensin yhteensä ja sitten yhden sentin matkalla.
@@ -108,7 +110,7 @@ Taulukon sarake "Ilmassa" kertoo kantaman eli matkan, jonka jälkeen hiukkanen p
 | gamma $\gamma$ | fotoni | $0$ | ei kantamaa | lyijy, betoni |
 | neutroni $n$ | neutroni | $0$ | ei kantamaa | vesi, betoni |
 
-Gammasäteilyllä ei ole kantamaa. Kantama tarkoittaa matkaa, jonka jälkeen hiukkanen pysähtyy varmasti. Gammasäteilyä vaimentaa jokainen kerros saman osuuden, joten paksukaan este ei pysäytä sitä kokonaan. Neutroneja hidastavat tehokkaimmin vetypitoiset aineet. Neutroni menettää eniten energiaa törmätessään protoniin, koska protonin massa on lähes sama kuin neutronin massa.
+Gammasäteilyllä ei ole kantamaa. Kantama tarkoittaa matkaa, jonka jälkeen hiukkanen pysähtyy varmasti. Gammasäteilystä jokainen kerros vaimentaa saman osuuden, joten paksukaan este ei pysäytä sitä kokonaan. Neutroneja hidastavat tehokkaimmin vetypitoiset aineet. Neutroni menettää eniten energiaa törmätessään protoniin, koska protonin massa on lähes sama kuin neutronin massa.
 
 <svg data-fig="lapaisy" viewBox="0 0 600 360" role="img" aria-label="Kaavakuva, ei mittakaavassa: vasemmalla on säteilylähde, josta lähtee kolme sädettä oikealle. Violetti alfasäteily pysähtyy ensimmäiseen esteeseen, paperiarkkiin. Paperin paksuus on 0,1 millimetriä. Sininen beetasäteily menee paperin läpi, mutta pysähtyy toiseen esteeseen, 5 millimetrin paksuiseen alumiinilevyyn. Oranssi aaltoileva gammasäteily menee paperin ja alumiinin läpi. Se heikkenee 5 senttimetrin lyijykerroksessa. Lyijyn jälkeen gammasäteily on piirretty ohuempana, koska siitä pääsee läpi vain pieni osa." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-12-lapaisy.webp" x="1.2" y="0" width="597" height="365.7" preserveAspectRatio="none"/>
@@ -131,17 +133,18 @@ Kun ionisoiva hiukkanen kulkee kaasun läpi, se irrottaa elektronin. Sähkökent
 
 <svg data-fig="gm" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva, ei mittakaavassa: Geigerin ja Müllerin putki leikattuna pitkittäin. Putki on metallinen lieriö, ja sen sisällä on jalokaasua. Vasemmassa päässä on ohut ikkuna. Putken keskellä kulkee ohut metallilanka. Lanka on positiivisessa ja putken seinä negatiivisessa jännitteessä. Jännite on noin 500 volttia. Sininen beetahiukkanen tulee ikkunan läpi ja irrottaa kaasuatomista elektronin. Elektroni kiihtyy kohti lankaa ja irrottaa matkalla uusia elektroneja. Siksi langan lähelle syntyy elektronien vyöry. Vyöry näkyy sähkövirran pulssina, jonka laskuri laskee." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-12-gm.webp" x="-2.5" y="0" width="603" height="351.8" preserveAspectRatio="none"/>
-  <foreignObject x="78.5" y="71.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ikkuna}$</div></foreignObject>
+  <foreignObject x="31" y="177.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{ikkuna}$</div></foreignObject>
   <foreignObject x="200.5" y="71.5" width="199" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{metalliseinä}\ (-)$</div></foreignObject>
-  <foreignObject x="480" y="181.5" width="112" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{lanka}\ (+)$</span></div></foreignObject>
+  <foreignObject x="472" y="181.5" width="112" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$\text{lanka}\ (+)$</div></foreignObject>
   <foreignObject x="28.5" y="99" width="23" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px;color:#1971c2">$\beta$</div></foreignObject>
-  <foreignObject x="225" y="191.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{vyöry}$</div></foreignObject>
+  <foreignObject x="183" y="125.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\text{ioni}$</div></foreignObject>
+  <foreignObject x="225" y="191.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{vyöry}$</span></div></foreignObject>
   <foreignObject x="365" y="125.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{kaasu}$</div></foreignObject>
   <foreignObject x="492.5" y="83.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{laskuri}$</div></foreignObject>
   <foreignObject x="300" y="301.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$U \approx 500\,\text{V}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy8/dosimeter-chernobyl.webp" alt="Käsi pitää keltaista säteilymittaria."><figcaption>Säteilymittari Tšernobylin alueella. Mittarin sisällä on yleensä Geiger-putki. Putki laskee säteilyn aiheuttamia tapahtumia.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy8/dosimeter-chernobyl.webp" alt="Käsi pitää keltaista säteilymittaria."><figcaption>Säteilymittari Tšernobylin alueella. Mittarin sisällä on yleensä Geiger-putki. Putki laskee säteilyn aiheuttamia tapahtumia. Kalibroinnin avulla mittari muuttaa niiden määrän annosnopeudeksi.</figcaption></figure>
 
 Jokainen ionisoiva tapahtuma laukaisee samanlaisen vyöryn. Pulssi on siis yhtä suuri riippumatta säteilyn lajista ja energiasta. GM-mittari laskee tapahtumia mutta ei kerro, mitä säteilyä se havaitsee.
 

@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8513f35e18e13a9c
+CONTENT-HASH: 80fa71e4ede2e8f0
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta (sim.js: gradient rendering of reactor vessel, rods, neutrons, flash glow, graph halo). Captures current for this hash.
-- fy8-11-sim-390: water gradient, rods and neutron spheres read clearly; labels, graph, controls, readout and closed boxes intact, no clipping.
-- fy8-11-sim-1280: canvas and graph side by side, halo marks the current generation without hiding the point; readout and controls legible.
-- Colours stay in the palette (orange heat, grey rods); canvas labels remain LaTeX.
+- Batch delta review: changed passages captured at 390 px from the built fi-easy page (details and choices opened; scratchpad snip-les11-fi-easy); no KaTeX errors, page width 390.
+- fig-1…fig-8 and fig-11 captures at 390 px.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

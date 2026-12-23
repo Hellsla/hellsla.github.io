@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 845aa99665244ae6
+CONTENT-HASH: 847c2f8b0551e5c7
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, "Measuring the kinetic energy" — the example "if E_k,max = 0.78 eV, then U_s = 0.78 V" keeps the old value while the worked example now gives 0.70 eV — use 0.70 in both places (teacher-approved text, needs approval).
-- [Minor] same subsection — the photocell circuit has no figure — a simple set-up diagram would help; for the teacher.
-- [Minor] sim-390 — energy-bar tick numbers and the E_k,max label are small but legible — enlarge only with a later sim edit.
+- [Minor] inquiry.json, simulaatio "howto" — the list of readouts omits the two new ones — add "the current and the stopping voltage".
+- [Minor] sim at 1280 px — the label "Retarding voltage U = 0.35 V" wraps to two lines, so its slider sits lower than the other two — a shorter label or equal column alignment at a later sim edit.
+- [Minor] lesson.md line 190, measuring the kinetic energy — the illustration still uses 0.78 eV and 0.78 V while the sodium case gives 0.70 eV — use 0.70 (teacher-approved text, needs approval).
 
 ## Checked
-- Delta: energy picture, graph coordinates, work functions 2.36/4.34 eV, teacher-approved text, new stopping-voltage subsection.
-- Opened contact-1, contact-5, fig-3-390, fig-4-390, sim-390, theory-1280-3.
-- Fig 3 arrows and labels (650/525/405 nm) and fig 4 threshold points match; sim readout, worked example and exit answers show the new values with decimal points; no clipping or overlap seen.
+- Delta: retarding-voltage slider, current and stopping-voltage readouts, + and − marks, renumbered predictions and experiments, solution wording.
+- Opened stage-ennusta-390-1, stage-tutki-390-1 and -2, lab-1280-1, exp-koe-3-390-2, stage-selita-390-2.
+- Also opened own captures of the simulation at U = 0.35 V, 390 and 1280 px.
+- Prediction and experiment numbers agree; new controls and readouts render in LaTeX; no clipping or overlap seen. Contact sheets were not generated.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
