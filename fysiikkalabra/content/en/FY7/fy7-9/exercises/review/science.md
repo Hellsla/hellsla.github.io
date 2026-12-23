@@ -1,18 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: fc06b9c9c13f3b2c
+CONTENT-HASH: 19d1a9997853c80e
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:202 — the reasonableness check still gives star B as $6.0 \cdot 10^{3}\,\text{K}$, while the answer is now $6.04 \cdot 10^{3}\,\text{K}$ — write 6.04.
 
 ## Checked
-- Delta: common-mistake values added to seven exercises, and three answers given to three significant figures.
-- Temperatures recomputed with b = 2.898·10⁻³ m·K: 290 nm → 9993 K = 9.99·10³ K; 830/480/260 nm → 3492/6038/11 146 K = 3.49/6.04/11.1·10³ K; 350 nm → 8280 K = 8.28·10³ K. Three figures match the data.
-- Inverted wave equation 0.3133; double distance 134.7 ms and 768 000 km.
-- Celsius in Wien's law: 6.44 µm (450), 98.47 µm (27 and 327) and 1.932 µm (1500).
-- L2-03: 9.66 µm is the peak at 300 K alone (or b divided by the 300 K difference); the feedback repairs both. Answer 4.83 µm.
-- L3-02: 14 µm gives −66.15 °C, 8.0 µm gives 89.1 °C; the shortest wavelength belongs to the highest temperature.
-- No mistake value falls inside the tolerance of a right answer.
-- Answers, tolerances and mistake values are the same as in Finnish.
-- Hash fc06b9c9c13f3b2c at the start and at the end.
+- Delta review: only the two changed reasonableness checks in solutions.md were judged.
+- Star B: $2.898 \cdot 10^{-3} : (480 \cdot 10^{-9}) = 6038\,\text{K} = 6.04 \cdot 10^{3}\,\text{K}$; the check now agrees with the answer (the earlier polish item is fixed).
+- L2-10: the edges 0.75 µm and 0.38 µm give $4.0 \cdot 10^{14}$ and $7.9 \cdot 10^{14}$ Hz; B04 $4.51 \cdot 10^{14}$ and B02 $6.1 \cdot 10^{14}$ Hz are between them and B08 $3.56 \cdot 10^{14}$ Hz is below, so "the grouping in part a)" is right.
+- Hash identical at the start and the end.

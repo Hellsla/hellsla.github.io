@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b9d4e07b43c995c8
+CONTENT-HASH: d33fd953f97c57de
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: b9d4e07b43c995c8
 - none
 
 ## Checked
-- Recomputed all new mistake values (L1-04, L1-05, L1-08, L2-01, L2-03, L2-04, L3-01, L3-02, L3-05): each matches the one slip its feedback names.
-- Feedback prompts a correction without giving the answer.
-- Braking-force feedback now says opposite to the velocity: correct.
-- Right-hand rule in the L2 solution now matches the lesson and inquiry (thumb, fingers, palm).
-- No screenshots needed: the changes are feedback strings and short wording.
+- Delta only: $2\pi$ and $\tfrac{1}{2}$ in three numeric-mistake feedbacks are set as mathematics; the feedback script typesets strings containing `$`, and the meaning is unchanged.
+- Distractor feedback "$r \propto v$, and does not grow any faster than that" still names the misconception and repairs it; clearer than "not steeper".
+- solutions.md wording change (ion beam in the vacuum chamber) reads correctly and drops the unsupported "so" causation.
+- No screenshots needed: wording and math markup only.
+- Hash d33fd953f97c57de at start and end.
