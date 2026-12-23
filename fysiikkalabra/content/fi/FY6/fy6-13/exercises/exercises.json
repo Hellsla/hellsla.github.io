@@ -379,7 +379,7 @@
       "unit": "mJ",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 127, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen."}
+        {"value": 127, "feedback": "Sait saman tuloksen kuin oppilas. Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen."}
       ]
     },
     {

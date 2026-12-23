@@ -68,7 +68,7 @@
         },
         {
           "text": "Price, because the electricity company bills electricity in periods of one hour at a time.",
-          "feedback": "The kilowatt-hour is a physical quantity, not money. The price is calculated by multiplying the energy used by a price, which is for example $15\\,\\text{c/kWh}$."
+          "feedback": "The kilowatt-hour is a unit of energy, not of money. The price is calculated by multiplying the energy used by a price, which is for example $15\\,\\text{c/kWh}$."
         }
       ]
     },

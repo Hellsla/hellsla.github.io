@@ -208,13 +208,13 @@ Rakennuksen kiinteään sähköverkkoon liitettävän laitteiston asentaa sähk�
 **Järkevyys:** Virta on vähän yli kaksinkertainen, joten teho on vähän yli nelinkertainen, sillä $2^2 = 4$. Johto kuumenee siis paljon enemmän kuin mitä sen on suunniteltu kestämään. Eriste voi sulaa ja syttyä palamaan. Tästä syystä sulaketta ei saa vaihtaa suurempaan.
 
 ## fy6-15-L3-02
-**Annettu:** jännite $U = 230\,\text{V}$, kehon resistanssi $R_\text{keho} = 1{,}5\,\text{k}\Omega$, kenkien ja lattian resistanssi $R_\text{k} = 100\,\text{k}\Omega$
+**Annettu:** jännite $U = 230\,\text{V}$, kehon resistanssi $R_\text{keho} = 1{,}5\,\text{k}\Omega$, kenkien ja lattian resistanssi $R_\text{k} = 30\,\text{k}\Omega$
 **Kysytty:** kehon läpi kulkeva virta $I$ milliampeereina
 **Periaate:** Virta kulkee kehon, kenkien ja lattian läpi peräkkäin. Resistanssit ovat siis sarjassa, ja kokonaisresistanssi on niiden summa (luku *Vastusten sarja- ja rinnankytkennät*). Sama virta kulkee jokaisen läpi, ja se saadaan Ohmin laista kokonaisresistanssin avulla.
 **Kaava:** $$\begin{aligned} U_\text{keho} &= R_\text{keho}I \\ U_\text{k} &= R_\text{k}I \\ U &= U_\text{keho} + U_\text{k} \\ &= (R_\text{keho} + R_\text{k})I \\ I &= \dfrac{U}{R_\text{keho} + R_\text{k}} \end{aligned}$$
-**Muunnokset:** $R_\text{keho} = 1{,}5 \cdot 1000\,\Omega = 1500\,\Omega$ ja $R_\text{k} = 100 \cdot 1000\,\Omega = 100\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
-**Sijoitus:** $I = \dfrac{230\,\text{V}}{1500\,\Omega + 100\,000\,\Omega} = \dfrac{230\,\text{V}}{101\,500\,\Omega} = 0{,}002266\,\text{A} = 2{,}3\,\text{mA}$
-**Vastaus:** $2{,}3\,\text{mA}$, kaksi merkitsevää numeroa kuten kehon resistanssissa $1{,}5\,\text{k}\Omega$.
+**Muunnokset:** $R_\text{keho} = 1{,}5 \cdot 1000\,\Omega = 1500\,\Omega$ ja $R_\text{k} = 30 \cdot 1000\,\Omega = 30\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
+**Sijoitus:** $I = \dfrac{230\,\text{V}}{1500\,\Omega + 30\,000\,\Omega} = \dfrac{230\,\text{V}}{31\,500\,\Omega} = 0{,}007302\,\text{A} = 7{,}3\,\text{mA}$
+**Vastaus:** $7{,}3\,\text{mA}$, kaksi merkitsevää numeroa kuten kehon resistanssissa $1{,}5\,\text{k}\Omega$.
 **Järkevyys:** Ilman kenkiä virta olisi $230\,\text{V} : 1500\,\Omega \approx 150\,\text{mA}$, joka on yli kammiovärinän vaaran rajan. Kengät ja kuiva lattia pienentävät virran alle irrottamiskynnyksen $10\,\text{mA}$. Virta kuitenkin tuntuu, koska se on yli tuntokynnyksen $0{,}5\,\text{mA}$. Märkä lattia, vahingoittunut kenkä tai samanaikainen kosketus esimerkiksi hanaan tai maadoitettuun laitteeseen ohittaisi kengät kokonaan. Kengät eivät siis ole suoja.
 
 ## fy6-15-L3-03

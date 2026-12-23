@@ -309,8 +309,8 @@
     {
       "id": "fy6-15-L3-02",
       "level": 3,
-      "text": "A person touches the frame of a faulty device whose voltage relative to the ground is $230\\,\\text{V}$. The resistance of the body from hand to feet is $1.5\\,\\text{k}\\Omega$, but they wear undamaged, dry rubber-soled shoes, and the resistance of the shoes and the dry floor together is $100\\,\\text{k}\\Omega$. They do not touch anything else earthed at the same time.\n\nHow large a current flows through the body? Answer in milliamperes.",
-      "answer": 2.26601,
+      "text": "A person touches the frame of a faulty device whose voltage relative to the ground is $230\\,\\text{V}$. The resistance of the body from hand to feet is $1.5\\,\\text{k}\\Omega$, but they wear undamaged, dry rubber-soled shoes, and the resistance of the shoes and the dry floor together is $30\\,\\text{k}\\Omega$. They do not touch anything else earthed at the same time.\n\nHow large a current flows through the body? Answer in milliamperes.",
+      "answer": 7.301587,
       "unit": "mA",
       "tolerance": 0.02,
       "mistakes": [

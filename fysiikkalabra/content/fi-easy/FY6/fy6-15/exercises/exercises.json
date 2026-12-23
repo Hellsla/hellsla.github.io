@@ -309,8 +309,8 @@
     {
       "id": "fy6-15-L3-02",
       "level": 3,
-      "text": "Ihminen koskettaa rikkinäisen laitteen runkoa, jonka jännite maahan nähden on $230\\,\\text{V}$. Kehon resistanssi kädestä jalkoihin on $1{,}5\\,\\text{k}\\Omega$. Hänellä on kuitenkin ehjät, kuivat kumipohjaiset kengät, ja kenkien ja kuivan lattian resistanssi on yhteensä $100\\,\\text{k}\\Omega$. Hän ei koske samalla mihinkään muuhun maadoitettuun.\n\nKuinka suuri virta kulkee kehon läpi? Vastaa milliampeereina.",
-      "answer": 2.26601,
+      "text": "Ihminen koskettaa rikkinäisen laitteen runkoa, jonka jännite maahan nähden on $230\\,\\text{V}$. Kehon resistanssi kädestä jalkoihin on $1{,}5\\,\\text{k}\\Omega$. Hänellä on kuitenkin ehjät, kuivat kumipohjaiset kengät, ja kenkien ja kuivan lattian resistanssi on yhteensä $30\\,\\text{k}\\Omega$. Hän ei koske samalla mihinkään muuhun maadoitettuun.\n\nKuinka suuri virta kulkee kehon läpi? Vastaa milliampeereina.",
+      "answer": 7.301587,
       "unit": "mA",
       "tolerance": 0.02,
       "mistakes": [
