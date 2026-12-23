@@ -43,9 +43,9 @@
   const fiTex = (x, u) => {
     if (typeof x !== 'number' || !Number.isFinite(x)) return String(x);
     const n = fi(x).replace(/,/g, '{,}').replace('−', '-');
-    const unitTex = u ? '\\,' + (u === '%' ? '\\%' : '\\text{' + u + '}') : '';
-    return '$' + n + unitTex + '$';
+    return '$' + n + (u ? '\\,' + unitTex(u) : '') + '$';
   };
+  const unitTex = (u) => (u === '%' ? '\\%' : '\\text{' + u.replace(/·/g, '}\\cdot\\text{') + '}');   // J/(kg·K): KaTeX has no · inside \text
   const typeset = (el) => { if (window.renderMathInElement) window.renderMathInElement(el, { delimiters: [{ left: '$', right: '$', display: false }], throwOnError: false }); if (window.flGlueMath) window.flGlueMath(el); };
   // an element's content without its form controls, as HTML: rendered formulas stay formulas (textContent would read
   // KaTeX's hidden MathML copy as well and repeat every formula as plain letters)
@@ -314,7 +314,10 @@
     if (window.ResizeObserver) new ResizeObserver(queue).observe(labSide);
     fit();
   }
-  const bringSim = (ex, id) => { activeExp = { ex, id }; markActive(); placeSim(); };
+  // the sim keeps running while the experiment in use is in view (sim-embed.js rests it off screen): Kirjaa stands far below the picture on a phone
+  const inView = new Set();
+  const keepSim = () => { if (window.flSimKeep) window.flSimKeep(!!activeExp && inView.has(activeExp.id)); };
+  const bringSim = (ex, id) => { activeExp = { ex, id }; markActive(); placeSim(); keepSim(); };
   let resizing = false;
   window.addEventListener('resize', () => { if (!resizing) { resizing = true; requestAnimationFrame(() => { resizing = false; placeSim(); }); } });
   document.querySelectorAll('.experiment').forEach((ex) => {
@@ -348,7 +351,7 @@
       input: pform.querySelector('input'), out: pform.querySelector('output'), btn: pform.querySelector('button'), value: null, text: '' } : null;
     const dec = (L10N.format || {}).decimal || ',';
     const decimals = (t) => { const m = /[.,](\d+)$/.exec(t); return m ? m[1].length : 0; };
-    const numTex = (t, u) => '$' + t.replace('−', '-').replace(/[.,]/, '{' + dec + '}') + (u ? '\\,' + (u === '%' ? '\\%' : '\\text{' + u + '}') : '') + '$';
+    const numTex = (t, u) => '$' + t.replace('−', '-').replace(/[.,]/, '{' + dec + '}') + (u ? '\\,' + unitTex(u) : '') + '$';
     const predicted = () => !P || P.value !== null;
     const compare = () => {        // a pure function of the locked prediction and the table
       if (!P || !presult) return;
@@ -452,6 +455,7 @@
       start.disabled = false;
       // the locked quantities as the initial state left them. A row is recorded only in this state: another koe's Alkutila,
       // or the sim's own buttons (Alusta, playback), can change a locked control although the student cannot
+      if ('IntersectionObserver' in window) new IntersectionObserver((es) => { if (es[es.length - 1].isIntersecting) inView.add(id); else inView.delete(id); keepSim(); }).observe(ex);
       let held = {};
       const now = (k) => { const e = A.params[k].input, el = typeof e === 'string' ? document.querySelector(e) : e; return el ? String(el.value) : ''; };
       const moved = () => locked.filter((k) => now(k) !== held[k]);
