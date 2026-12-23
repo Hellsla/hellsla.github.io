@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ea06ace57da3fcd9
+CONTENT-HASH: 85e73a66af2581ee
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: the Formula steps became derivations from $I_1 = \tfrac12 I_0$ and Malus's law; no number, answer, unit or tolerance changed.
-- Three polarisers: $I_3 = \tfrac12 I_0\cos^2\theta\sin^2\theta = \tfrac18 I_0\sin^2 2\theta$, greatest at $45^\circ$, where it is $1/8$. Right.
-- Brewster: $\alpha_\text{B} + \alpha_2 = 90^\circ$, so $\alpha_2 = 90^\circ - \tan^{-1}(n_2/n_1)$. Right.
-- The sensor tasks: $E = E_0\cos^2\theta + E_\text{b}$ with $E_0 = E_\text{max} - E_\text{b}$, the slope $E_0 = \Delta E/\Delta(\cos^2\theta)$, and the inversion for $\theta$. All consistent.
-- Malus's law and Brewster's law are extension content, as the scope note allows.
-- The English Formula LaTeX is the same as the passed Finnish one in all 22 solutions (compared by script).
-- Hash ea06ace57da3fcd9 at the start and at the end.
+- Delta, the principle of L1-06: "Light reflected from the surface of water is partially polarised along the surface" is right; the Fresnel reflectances of water (1.33) and glass (1.50), recomputed at 10–85°, are larger for the oscillation parallel to the surface at every angle, and the other component is zero at Brewster's angle (53.1° and 56.3°). It no longer calls water an insulator.
+- The conclusion still follows: a horizontal water surface gives mostly horizontal polarisation, and the vertical transmission axis absorbs it. The principle, the model answer and the keyed option agree.
+- The other uses of "insulator" (lines 36, 276, 296) concern acrylic and glass and are right.
+- No number, answer, unit or tolerance is in the diff, so the answers were not recomputed.

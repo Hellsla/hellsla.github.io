@@ -1,6 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 89245a96de8c6c60
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 09666e1310eb30bb
 
-1. Blocking: none
-2. Checked: every stop-think box at 390 and 1280 px (DOM checks: no horizontal overflow, no raw $ or \n, answer details open cleanly; captures of each box with surrounding text/figures); boxes sit after a complete paragraph or figure, none between a sentence and its formula/figure. Consistent look across units. Note: the unit was first built with literal *...* asterisks in boxes of fy14-fr-bonjour/fy14-fr-lire (fixed by the hash change; rebuilt output shows em tags, no asterisks).
+## Blocking
+- none
+
+## Polish
+- none
+
+## Checked
+- Delta `42feddc1..HEAD`; hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), tiles blocked.
+- Viewed: the Geiger and Marsden timeline card (only change here). Wraps cleanly; no overflow or KaTeX error.
+
+## Scores
+illustrations 4 · typography 5 · English 4 · accessibility 4

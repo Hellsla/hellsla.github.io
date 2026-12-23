@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 82175993dbe4271b
+CONTENT-HASH: c818f91745cedb65
 
 ## Blocking
 
 ## Polish
-- [Minor] pick-figures — the current arrow I is violet, close to the momentum colour; consider blue-grey or black (project colour convention, for the teacher).
+- [Minor] pick-figures — the current arrow I is violet, close to the momentum colour (project colour convention, for the teacher).
+- [Minor] solutions.md 4-20, Periaate — a long single block on a phone; start a new paragraph at "Pystykomponentin aiheuttama vaakasuora voima".
 
 ## Checked
-- delta: own captures of task 4-16 (four pick figures pick-oikea/katsoja/pois/nolla) at 360 px (one column) and 768 px (2x2), no overflow. Equal base drawing, N/S, B, I, F labels in LaTeX, force red, not colour alone (dot, cross, arrow, F=0 label).
+- Own 390 px renders from preview/: all four L2-08 (4-16) option figures: same base drawing, only the force mark differs; B, I, F labels legible; arrow, dot, cross and F = 0 distinct without colour; no clipping.
+- Own 390 px render of the 4-20 solution with the changed Periaate: wraps cleanly, maths intact.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
