@@ -6,7 +6,7 @@
   <image href="pics/fy10/fy10-jousivakio-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
-Jousivaa'an, auton jousituksen ja trampoliinin toiminta perustuu siihen, että jousi venyy sitä enemmän, mitä suurempi voima sitä venyttää. Tässä tutkimuksessa selvität mittaamalla, millainen riippuvuus on, ja määrität jousivakion, joka kertoo jousen jäykkyyden. Mittaa, piirrä ja päättele itse: tämä sivu kertoo, mitä tutkitaan, ja tukee sinua niin paljon kuin valitsemasi työtapa lupaa.
+Jousivaa'an, auton jousituksen ja trampoliinin toiminta perustuu siihen, että jousen pituus muuttuu sitä enemmän, mitä suurempi voima sitä venyttää tai puristaa. Tässä tutkimuksessa selvität mittaamalla, millainen riippuvuus on, ja määrität jousivakion, joka kertoo jousen jäykkyyden. Mittaa, piirrä ja päättele itse: tämä sivu kertoo, mitä tutkitaan, ja tukee sinua niin paljon kuin valitsemasi työtapa lupaa.
 
 ## Tutkimustehtävä
 

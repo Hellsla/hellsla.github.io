@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e4e7fc0f129edfd9
+CONTENT-HASH: f060400bf851b7c5
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] investigation.md line 17 sends the reader to "Suunnittele", whose Turvallisuus paragraph sends back to the top list. NEW "noudata sivun alun ja kohdan Suunnittele turvallisuusohjeita".
 
 ## Checked (delta, 2026-12-23)
-- Diff: three chapter-link prerequisites (fy5-10, fy5-13, fy7-9 teach what "why" says), "vähintään kolme, mieluiten neljä", fallback Δf. Recomputed: 0,05 GHz covers 2,4–2,5 GHz around 2,45.
-- contact-1; page-390-2, -7, -8, -9, -10 at full size. Chapter list reads well; spots figure (four spots, 3 väliä) agrees; formulas unclipped.
+- Fresh captures, Turvallisuus paragraph and intro: page-390-4, 6; page-1280-3, 5. Aria-labels, safety list and teacher page agree on who uses the oven (students with permission and supervision, teacher removes the turntable).
