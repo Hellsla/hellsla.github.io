@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c721fac7cdb7fb15
+CONTENT-HASH: c08bc3c483d962f9
 
 ## Blocking
 None.
 
 ## Polish
-- fy1-k4 b:n uusi alkuehto paljastaa osan a-kohdan vastauksesta. Sanamuoto on opettajan hyväksymä (B 867), joten muutos vain opettajan kautta.
+- fy1-k4 b:n rajaus opiskelijoihin $1$–$5$ vihjaa vielä, että tulos 6 jätetään pois, mutta ei enää kerro virheen lajia, syytä eikä varmistamisen ehtoa (a-kohdan pisteet).
 - Johdanto pyytää järkevyysarviota laskutehtävissä, mutta vain osassa niistä on järkevyyskriteeri.
 - k1 a (ennallaan): "kerroin" voisi saada esimerkin; sanamuoto on opettajan hyväksymä (B 588).
 
@@ -14,4 +14,5 @@ None.
 - Uusilla pyynnöillä on vastaavat kriteerit (k3 a leikkauspiste, k4 d virheen havaitseminen, k5 d kolme tapaa, k7 a poikkeava tulos).
 - k3 c:n purettu selitys "erotusnopeus on nopeus, jolla Aaron ja Elinan välinen ero pienenee" on S2-lukijalle selvempi kuin aiempi kielikuva.
 - k5 b ja c sekä k6 b:n 9,71 ovat yhtäpitäviä suomenkielisen version ja answers.py:n kanssa.
-- Deterministinen tarkistus OK; tiiviste alussa ja lopussa c721fac7cdb7fb15.
+- Deterministinen tarkistus OK; tiiviste alussa ja lopussa c08bc3c483d962f9.
+- Lisädelta (82341cc00b): k4 b:n alkulause ja ratkaisun Annettu-rivi ovat yhtäpitävät ja selkeät; rubriikki ja luvut ennallaan.

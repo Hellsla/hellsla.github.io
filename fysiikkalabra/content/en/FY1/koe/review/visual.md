@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a0ca8b2ef60ea8a3
+CONTENT-HASH: 75216fa60774bd23
 
 ## Blocking
 (none)
@@ -13,6 +13,7 @@ CONTENT-HASH: a0ca8b2ef60ea8a3
 - Opened the 360 px sheets 1–6 (tasks 1–7, including the changed intro, 3 a, 4 b and d, 5 b–d, 6 b, 7 a), 1280 px sheet 2, fig-1…5 and the 7 b table.
 - Not opened: 360 px sheet 7 and the other 1280 px sheets.
 - Automated: no KaTeX errors, no raw TeX, no page-level horizontal overflow at 360 or 1280 px. check_a11y.py was not run.
+- Delta 82341cc00b (k4 b opening and the Given line): own captures of the task 4 card from the preview page at 360 and 1280 px; both render cleanly and name students 1–5. The other items above were seen before this change.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4
