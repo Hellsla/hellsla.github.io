@@ -280,7 +280,6 @@ def head(f, x, y, ang, color, s=12):
     f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in (tip, b1, b2)) + " Z", color)
 
 
-PUSH = "#2b8a3e"      # the force arrow of the figure
 
 
 def induktio():
@@ -310,14 +309,14 @@ def induktio():
 
     f.tex(12, 18, r"1.\ \text{Vuo sisään kasvaa}", "start")
     panel(0, 1)
-    f.arrow(398, 141, 448, 141, INK, 5, 18); f.tex(452, 141, r"\overline{v}", "start", bg=True)
+    f.arrow(397, 141, 448, 141, VEL, 5, 18); f.tex(452, 141, r"\overline{v}", "start", VEL, bg=True)
     cross_mark(f, 24, 56, color=MUTED); f.tex(40, 56, r"\overline{B}\ \text{sisään}", "start", MUTED)
     f.tex(240, 141, r"\Phi\ \text{kasvaa}", "middle")
     f.line(12, 234, 588, 234, RULE, 1.5, "6 6")
 
     f.tex(12, 268, r"2.\ \text{Induktiovirran kenttä vastustaa}", "start")
     panel(250, 2)
-    f.arrow(398, 391, 448, 391, INK, 5, 18); f.tex(452, 391, r"\overline{v}", "start", bg=True)
+    f.arrow(397, 391, 448, 391, VEL, 5, 18); f.tex(452, 391, r"\overline{v}", "start", VEL, bg=True)
     dot_mark(f, 24, 306, CURRENT); f.tex(44, 306, r"\overline{B}_\text{ind}\ \text{ulos}", "start", CURRENT)
     f.line(12, 484, 588, 484, RULE, 1.5, "6 6")
 
@@ -330,8 +329,8 @@ def induktio():
     head(f, xl, bot - 16, 270, CURRENT, 14)      # vasemmalla alas
     head(f, xr, y0 + 100, 90, CURRENT, 14)       # tangossa ylös
     f.tex(240, top + 24, r"I", "middle", CURRENT)
-    f.arrow(398, y0 + 122, 448, y0 + 122, INK, 5, 18); f.tex(452, y0 + 122, r"\overline{v}", "start", bg=True)
-    f.arrow(382, y0 + 160, 282, y0 + 160, PUSH, 6, 20); f.tex(276, y0 + 160, r"\overline{F}", "end", PUSH, bg=True)
+    f.arrow(397, y0 + 122, 448, y0 + 122, VEL, 5, 18); f.tex(452, y0 + 122, r"\overline{v}", "start", VEL, bg=True)
+    f.arrow(383, y0 + 160, 282, y0 + 160, FORCE, 6, 20); f.tex(276, y0 + 160, r"\overline{F}", "end", FORCE, bg=True)
     f.tex(300, 750, r"\text{Virta: oikea käsi, koukistetut sormet}", "middle", MUTED)
     f.tex(300, 790, r"\text{Voima: oikea käsi ojennettuna}", "middle", MUTED)
     f.h = 816

@@ -83,9 +83,9 @@ Tulos sopii voimaan. Kenttä osoittaa paperiin sisään. Ylöspäin kulkevaan vi
   <rect x="77" y="111" width="26" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
   <foreignObject x="48" y="126.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$R$</div></foreignObject>
   <rect x="383" y="62" width="14" height="158" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
-  <line x1="398" y1="141" x2="431" y2="141" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
-  <path d="M448,141 L430,149 L430,133 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <foreignObject x="452" y="126.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
+  <line x1="397" y1="141" x2="431" y2="141" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M448,141 L430,149 L430,133 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="452" y="126.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
   <line x1="16" y1="48" x2="32" y2="64" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
   <line x1="16" y1="64" x2="32" y2="48" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
   <foreignObject x="40" y="41.5" width="112" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\overline{B}\ \text{sisään}$</div></foreignObject>
@@ -131,9 +131,9 @@ Tulos sopii voimaan. Kenttä osoittaa paperiin sisään. Ylöspäin kulkevaan vi
   <rect x="77" y="361" width="26" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
   <foreignObject x="48" y="376.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$R$</div></foreignObject>
   <rect x="383" y="312" width="14" height="158" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
-  <line x1="398" y1="391" x2="431" y2="391" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
-  <path d="M448,391 L430,399 L430,383 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <foreignObject x="452" y="376.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
+  <line x1="397" y1="391" x2="431" y2="391" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M448,391 L430,399 L430,383 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="452" y="376.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
   <circle cx="24" cy="306" r="12" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
   <circle cx="24" cy="306" r="4" fill="#7048e8"/>
   <foreignObject x="44" y="291.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$\overline{B}_\text{ind}\ \text{ulos}$</div></foreignObject>
@@ -163,12 +163,12 @@ Tulos sopii voimaan. Kenttä osoittaa paperiin sisään. Ylöspäin kulkevaan vi
   <path d="M90,704 L79,676 L101,676 Z" fill="#7048e8" stroke-linejoin="round"/>
   <path d="M390,586 L401,614 L379,614 Z" fill="#7048e8" stroke-linejoin="round"/>
   <foreignObject x="230" y="585.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
-  <line x1="398" y1="622" x2="431" y2="622" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
-  <path d="M448,622 L430,630 L430,614 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <foreignObject x="452" y="607.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
-  <line x1="382" y1="660" x2="301" y2="660" stroke="#2b8a3e" stroke-width="6" stroke-linecap="butt"/>
-  <path d="M282,660 L302,651 L302,669 Z" fill="#2b8a3e" stroke-linejoin="round"/>
-  <foreignObject x="243" y="645.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#2b8a3e"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
+  <line x1="397" y1="622" x2="431" y2="622" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M448,622 L430,630 L430,614 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="452" y="607.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
+  <line x1="383" y1="660" x2="301" y2="660" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M282,660 L302,651 L302,669 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="243" y="645.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
   <foreignObject x="90" y="735.5" width="420" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{Virta: oikea käsi, koukistetut sormet}$</div></foreignObject>
   <foreignObject x="134" y="775.5" width="332" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{Voima: oikea käsi ojennettuna}$</div></foreignObject>
 </svg>
