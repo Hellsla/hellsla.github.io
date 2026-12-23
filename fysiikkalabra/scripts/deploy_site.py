@@ -91,6 +91,8 @@ def write_extras(out):
     urls = []
     for p in pages(out):
         rel = p.relative_to(out).as_posix()
+        if rel.startswith("kalvot/"):
+            continue                            # the teacher's lesson slides are not listed anywhere (noindex, no link; work queue 87.20)
         if rel.split("/")[-1] == "index.html":
             rel = rel[: -len("index.html")]
         elif (p.with_suffix("")).is_dir():
