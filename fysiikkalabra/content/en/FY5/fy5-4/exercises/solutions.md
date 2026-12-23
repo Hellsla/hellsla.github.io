@@ -118,7 +118,7 @@ akselit 0
 **Principle:** In a bend the only horizontal force on the car is the static friction of the road, and by Newton's second law it must be $m\tfrac{v^2}{r}$ towards the centre. Static friction can be at most $\mu_0 N$. At the greatest speed the friction is at its maximum.
 **Force diagram:** The car seen from behind as a rectangle, the centre of the bend on the right, $x$ towards the centre and $y$ up.
 
-The weight $\overline{G}$ from the centre downwards, the support force $\overline{N}$ from the bottom face upwards and equally long, and the maximum static friction $\overline{F}_\mu$ from the corner of the bottom face towards the centre, one tenth of the length of the weight. The acceleration separately towards the centre.
+The weight $\overline{G}$ from the centre downwards, the support force $\overline{N}$ from the bottom face upwards and equally long, and the maximum static friction $\overline{F}_\mu$ from the corner of the bottom face towards the centre, one tenth of the weight in magnitude (the horizontal direction has its own scale in the figure). The acceleration separately towards the centre.
 ```voimakuvio
 pinta 0
 G 100
@@ -162,7 +162,7 @@ akselit 0
 **Principle:** In a bend the only horizontal force on the car is the friction of the road, and by Newton's second law it must be $m\tfrac{v^2}{r}$ towards the centre. The smaller the radius, the greater the friction needed, so the smallest allowed radius is found when the friction is the greatest allowed.
 **Force diagram:** The car seen from behind as a rectangle, the centre of the bend on the right, $x$ towards the centre and $y$ up.
 
-The weight $\overline{G}$ from the centre downwards, the support force $\overline{N}$ from the bottom face upwards and equally long, and the friction $\overline{F}_\mu$ from the corner of the bottom face towards the centre, a quarter of the length of the weight. The acceleration separately towards the centre.
+The weight $\overline{G}$ from the centre downwards, the support force $\overline{N}$ from the bottom face upwards and equally long, and the friction $\overline{F}_\mu$ from the corner of the bottom face towards the centre, a quarter of the weight in magnitude (the horizontal direction has its own scale in the figure). The acceleration separately towards the centre.
 ```voimakuvio
 pinta 0
 G 100

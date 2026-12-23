@@ -79,7 +79,7 @@ n = \frac{L - L_0}{3\,\text{dB}}
 
 missä $L$ on A-painotettu melutaso korvalla (laskuissa lyhyesti dB), $L_0 = 85\,\text{dB}$ ylempi toiminta-arvo, $t_0 = 8\,\text{h}$ sitä vastaava aika ja $n$ kertoo, montako $3\,\text{dB}$:n askelta $L$ on toiminta-arvon yläpuolella. Esimerkiksi tasolla $94\,\text{dB}$ on $n = 3$, joten aika puolittuu kolmesti: $8\,\text{h} : 8 = 1\,\text{h}$. Kun $n$ ei ole kokonaisluku, potenssi lasketaan laskimella.
 
-<svg data-fig="exposure" viewBox="0 0 600 340" role="img" aria-label="Pylväskuvaaja mittakaavassa: päivittäinen vertailuaika t tunteina melutason L funktiona. Melutasolla 85 dB aika on 8 tuntia, 88 dB 4 tuntia, 91 dB 2 tuntia, 94 dB 1 tunti, 97 dB 0,5 tuntia ja 100 dB 0,25 tuntia. Jokainen kolmen desibelin nousu puolittaa pylvään korkeuden." style="max-width:100%;font-size:24px">
+<svg data-fig="exposure" viewBox="0 0 600 340" role="img" aria-label="Pylväskuvaaja mittakaavassa: päivittäinen vertailuaika t v tunteina melutason L funktiona. Melutasolla 85 dB aika on 8 tuntia, 88 dB 4 tuntia, 91 dB 2 tuntia, 94 dB 1 tunti, 97 dB 0,5 tuntia ja 100 dB 0,25 tuntia. Jokainen kolmen desibelin nousu puolittaa pylvään korkeuden." style="max-width:100%;font-size:24px">
   <line x1="155" y1="300" x2="155" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="214" y1="300" x2="214" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="273" y1="300" x2="273" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -115,7 +115,7 @@ missä $L$ on A-painotettu melutaso korvalla (laskuissa lyhyesti dB), $L_0 = 85\
   <line x1="89" y1="83" x2="96" y2="83" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="64" y="68.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$8$</div></foreignObject>
   <foreignObject x="502" y="285.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$L\ (\text{dB})$</div></foreignObject>
-  <foreignObject x="86" y="-0.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{h})$</div></foreignObject>
+  <foreignObject x="86" y="-0.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t_\text{v}\ (\text{h})$</div></foreignObject>
   <rect x="141.5" y="83" width="27.5" height="217" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
   <foreignObject x="145" y="50.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$8$</div></foreignObject>
   <rect x="200.5" y="191.5" width="27.5" height="108.5" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
@@ -128,7 +128,7 @@ missä $L$ on A-painotettu melutaso korvalla (laskuissa lyhyesti dB), $L_0 = 85\
   <foreignObject x="369" y="254" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$0{,}5$</div></foreignObject>
   <rect x="436.5" y="293" width="27.5" height="7" rx="2" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
   <foreignObject x="421.5" y="260.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$0{,}25$</div></foreignObject>
-  <foreignObject x="296" y="79.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$+3\,\text{dB} \;\Rightarrow\; t : 2$</div></foreignObject>
+  <foreignObject x="296" y="79.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$+3\,\text{dB} \;\Rightarrow\; t_\text{v} : 2$</div></foreignObject>
 </svg>
 
 ```pysahdy
@@ -161,7 +161,7 @@ Torjunta lähteessä on tehokkainta, koska se suojaa kaikkia. Kuulonsuojain suoj
 
 Huoneessa ääni tulee kuulijalle suoraan ja seinien, katon ja lattian kautta heijastuneena. Heijastunut ääni kulkee pidemmän matkan, joten se saapuu hieman myöhemmin. Kovat ja sileät pinnat, kuten betoni, lasi ja laatat, heijastavat suurimman osan äänestä. Pehmeät ja huokoiset materiaalit, kuten mineraalivillalevyt, tekstiilit ja ihmisten vaatteet, vaimentavat ääntä: niissä ilman värähtely muuttuu materiaalin sisäenergiaksi. Kaikuvassa tilassa heijastunut ääni täyttää koko huoneen, joten taso pienenee kauempana lähteestä vähemmän kuin ulkona.
 
-<svg data-fig="room" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva huoneesta sivulta, ei mittakaavassa. Vasemmalla kaiutin, oikealla kuulijan pää samalla korkeudella. Suora ääni kulkee vaakasuoraan kaiuttimesta kuulijaan. Katkoviivoilla piirretyt heijastuneet äänet kulkevat katon ja lattian kautta: ne heijastuvat pinnoista heijastuslain mukaan ja saapuvat kuulijalle pidemmän matkan jälkeen eli myöhemmin kuin suora ääni." style="max-width:100%;font-size:24px">
+<svg data-fig="room" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva huoneesta sivulta, ei mittakaavassa. Vasemmalla kaiutin, oikealla kuulijan pää samalla korkeudella. Suora ääni kulkee vaakasuoraan kaiuttimesta kuulijaan. Heijastuneet äänet kulkevat katkoviivaa pitkin kattoon ja lattiaan ja niistä yhtenäistä nuolta pitkin kuulijalle: ne heijastuvat pinnoista heijastuslain mukaan ja saapuvat kuulijalle pidemmän matkan jälkeen eli myöhemmin kuin suora ääni." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-16-room.webp" x="1.2" y="5" width="597" height="349.5" preserveAspectRatio="none"/>
   <foreignObject x="202.5" y="15.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{heijastunut ääni}$</div></foreignObject>
   <foreignObject x="240" y="229.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{suora ääni}$</div></foreignObject>

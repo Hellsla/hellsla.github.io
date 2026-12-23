@@ -110,7 +110,7 @@ akselit 0
 **Annettu:** kaarteen säde $r = 60\,\text{m}$, lepokitkakerroin $\mu_0 = 0{,}10$, tie vaakasuora; $g = 9{,}81\,\text{m/s}^2$; ilmanvastus ja vierimisvastus jätetään huomiotta
 **Kysytty:** suurin nopeus $v$ yksikössä $\text{km/h}$
 **Periaate:** Kaarteessa ainoa vaakasuora voima autoon on tien lepokitka, ja Newtonin toisen lain mukaan sen on oltava $m\tfrac{v^2}{r}$ kohti keskipistettä. Lepokitka voi olla enintään $\mu_0 N$. Suurimmalla nopeudella kitka on suurimmillaan.
-**Voimakuvio:** Auto takaa katsottuna suorakulmiona, kaarteen keskipiste oikealla, $x$ kohti keskipistettä ja $y$ ylös. Paino $\overline{G}$ keskipisteestä alas, tukivoima $\overline{N}$ alapinnasta ylös yhtä pitkänä ja täysin kehittynyt lepokitka eli lähtökitka $\overline{F}_\mu$ alapinnan kulmasta kohti keskipistettä, kymmenesosa painon pituudesta. Kiihtyvyys erikseen kohti keskipistettä.
+**Voimakuvio:** Auto takaa katsottuna suorakulmiona, kaarteen keskipiste oikealla, $x$ kohti keskipistettä ja $y$ ylös. Paino $\overline{G}$ keskipisteestä alas, tukivoima $\overline{N}$ alapinnasta ylös yhtä pitkänä ja täysin kehittynyt lepokitka eli lähtökitka $\overline{F}_\mu$ alapinnan kulmasta kohti keskipistettä, suuruudeltaan kymmenesosa painosta (kuvassa vaakasuunnalla on oma mittakaava). Kiihtyvyys erikseen kohti keskipistettä.
 ```voimakuvio
 pinta 0
 G 100
@@ -148,7 +148,7 @@ akselit 0
 **Annettu:** mitoitusnopeus $v = 80\,\text{km/h}$, sivuttainen kitka enintään $0{,}25\,mg$, tie vaakasuora; $g = 9{,}81\,\text{m/s}^2$; ilmanvastus ja vierimisvastus jätetään huomiotta
 **Kysytty:** pienin kaarteen säde $r$ yksikössä $\text{m}$
 **Periaate:** Kaarteessa ainoa vaakasuora voima autoon on tien kitka, ja Newtonin toisen lain mukaan sen on oltava $m\tfrac{v^2}{r}$ kohti keskipistettä. Mitä pienempi säde, sitä suurempi kitka tarvitaan, joten pienin sallittu säde saadaan, kun kitka on suurin sallittu.
-**Voimakuvio:** Auto takaa katsottuna suorakulmiona, kaarteen keskipiste oikealla, $x$ kohti keskipistettä ja $y$ ylös. Paino $\overline{G}$ keskipisteestä alas, tukivoima $\overline{N}$ alapinnasta ylös yhtä pitkänä ja kitka $\overline{F}_\mu$ alapinnan kulmasta kohti keskipistettä, neljäsosa painon pituudesta. Kiihtyvyys erikseen kohti keskipistettä.
+**Voimakuvio:** Auto takaa katsottuna suorakulmiona, kaarteen keskipiste oikealla, $x$ kohti keskipistettä ja $y$ ylös. Paino $\overline{G}$ keskipisteestä alas, tukivoima $\overline{N}$ alapinnasta ylös yhtä pitkänä ja kitka $\overline{F}_\mu$ alapinnan kulmasta kohti keskipistettä, suuruudeltaan neljäsosa painosta (kuvassa vaakasuunnalla on oma mittakaava). Kiihtyvyys erikseen kohti keskipistettä.
 ```voimakuvio
 pinta 0
 G 100

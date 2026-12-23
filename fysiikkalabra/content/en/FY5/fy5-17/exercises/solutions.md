@@ -259,7 +259,7 @@ The formula applies in the last section, because the wavelength is over $10\,\te
 **Formula:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= vt \\ s &= 2d \\ d &= \dfrac{s}{2} \\ &= \dfrac{vt}{2} \end{aligned}$$
 **Conversions:** $90\,\mu\text{s} = 90 \cdot 10^{-6}\,\text{s}$; finally $1\,\text{m} = 100\,\text{cm}$.
 **Substitution:** $d = \dfrac{1540\,\text{m/s} \cdot 90 \cdot 10^{-6}\,\text{s}}{2} = 0.0693\,\text{m} = 6.93\,\text{cm}$
-**Answer:** $6.93\,\text{cm}$, three significant figures as in the speed $1540\,\text{m/s}$.
+**Answer:** $6.9\,\text{cm}$, two significant figures, because the time of the echo is read from the graph to about $1\,\mu\text{s}$.
 **Reasonableness:** The echo travels $$\begin{aligned} &1540\,\text{m/s} \cdot 90 \cdot 10^{-6}\,\text{s} \\ &= 13.9\,\text{cm} \end{aligned}$$, half of which is $6.9\,\text{cm}$. A femur lying about seven centimetres below the skin is sensible, deeper than the boundaries of echoes A and B.
 
 ## fy5-17-L2-10

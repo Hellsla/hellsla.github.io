@@ -74,7 +74,7 @@
       "type": "choice",
       "layout": "figures",
       "title": "Ennuste 2: mallin jaksonaika",
-      "prompt": "Mallikäyrän $x = A \\sin\\left(\\tfrac{2\\pi t}{T}\\right)$ jaksonaika $T$ muutetaan arvosta $0{,}80\\,\\text{s}$ arvoon $1{,}60\\,\\text{s}$. Amplitudi pysyy samana. Miten käyrä muuttuu kuvaajan aikavälillä $0$–$5\\,\\text{s}$?",
+      "prompt": "Mallikäyrän $x = A \\sin\\left(\\tfrac{2\\pi t}{T}\\right)$ jaksonaika $T$ muutetaan arvosta $0{,}80\\,\\text{s}$ arvoon $1{,}60\\,\\text{s}$. Amplitudi pysyy samana. Vaihtoehtojen kuvissa harmaa katkoviiva on käyrä ennen muutosta. Sininen käyrä on käyrä muutoksen jälkeen. Miten käyrä muuttuu kuvaajan aikavälillä $0$–$5\\,\\text{s}$?",
       "justify": true,
       "reveal": {
         "after": "koe-2",

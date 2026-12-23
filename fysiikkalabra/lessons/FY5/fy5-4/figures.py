@@ -278,8 +278,8 @@ def esimerkki():
 def virhe():
     """Find the error: a car at the top of a bump, with an extra upward 'centrifugal force' drawn by a student."""
     f = Fig("fy54-virhe", 340, "Opiskelijan piirtämä voimakuvio autosta, joka ajaa nyppylän huipun yli; auto suorakulmiona. "
-            "Keskipisteestä nuoli G suoraan alas. Alapinnasta nuoli N suoraan ylös, lyhyempi kuin G. Yläpinnan keskeltä nuoli "
-            "F kp suoraan ylös. Nuolet N ja F kp ovat yhteensä yhtä pitkät kuin G.")
+            "Keskipisteestä nuoli G suoraan alas. Alapinnasta nuoli N suoraan ylös, lyhyempi kuin G. Yläpinnasta, hieman keskikohdan "
+            "vasemmalta puolelta, nuoli F kp suoraan ylös. Nuolet N ja F kp ovat yhteensä yhtä pitkät kuin G.")
     bx, by, w, h = 300, 180, 140, 50
     ground(f, 160, 440, by + h / 2)
     d = FBD(f, 1.1, body=(bx, by, w, h), wrong="an invented upward 'centrifugal force' F_kp: nothing exerts it, and with it the forces sum to zero although the car accelerates down towards the centre")

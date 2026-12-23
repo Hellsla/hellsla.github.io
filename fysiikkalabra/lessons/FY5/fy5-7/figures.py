@@ -310,7 +310,7 @@ def sovitus():
 def l1_kuvaaja():
     return sine_graph("fy57-l1", "Kuvaaja: punnuksen poikkeama x senttimetreinä ajan t funktiona nollasta kolmeen sekuntiin. "
                       "Pystyakselilla on apuviivat puolen senttimetrin välein ja lukuarvot kokonaisina senttimetreinä miinus "
-                      "kolmesta kolmeen, aika-akselilla apuviivat 0,2 sekunnin välein. Käyrä on sinikäyrä, joka lähtee nollasta "
+                      "kahdesta kolmeen, aika-akselilla apuviivat 0,2 sekunnin välein. Käyrä on sinikäyrä, joka lähtee nollasta "
                       "ylöspäin ja värähtelee tasapainoaseman molemmin puolin. Ensimmäinen huippu on hetkellä 0,3 s ja se osuu "
                       "apuviivalle, joka on kahden ja kolmen senttimetrin puolivälissä; pohjat ovat samalla etäisyydellä "
                       "tasapainoaseman alapuolella.", 2.5, 1.2, 3.0, 0.2, 0.6, 3.0, 0.5,

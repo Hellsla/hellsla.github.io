@@ -212,8 +212,10 @@ where $E_\text{p}$ is the elastic potential energy ($\text{J}$), $k$ the spring 
   <line x1="395.5" y1="306" x2="395.5" y2="95.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <polyline points="100,306 425,74.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <foreignObject x="184" y="260" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$E_\text{p}$</div></foreignObject>
-  <foreignObject x="409.5" y="233.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$4E_\text{p}$</div></foreignObject>
-  <path d="M401.5,304 h6 V97.5 h-6" fill="none" stroke="#e8590c" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M100,306 L395.5,306 V95.5 Z" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="407.5" y1="248" x2="297" y2="236" stroke="#e8590c" stroke-width="1.5" stroke-linecap="butt"/>
+  <circle cx="297" cy="236" r="4" fill="#e8590c"/>
+  <foreignObject x="411.5" y="233.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$4E_\text{p}$</div></foreignObject>
   <foreignObject x="200" y="65.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$F_\text{v} = kx$</div></foreignObject>
 </svg>
 
@@ -248,12 +250,12 @@ A fisherman weighs a fish with a spring balance. When a fish of mass $1.20\,\tex
   <line x1="148" y1="118" x2="154" y2="118" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="148" y1="134" x2="154" y2="134" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="148" y1="150" x2="154" y2="150" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="130" y1="168" x2="130" y2="186" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="130" y1="160" x2="130" y2="186" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M130,186 q8,0 8,8 q0,8 -8,8" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
   <path d="M72,250 Q130,196 190,250 Q130,300 72,250 Z" fill="url(#fy58-fish)" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
   <path d="M190,250 L224,226 L220,274 Z" fill="#2f74b5" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
   <circle cx="92" cy="244" r="4" fill="#1f2933"/>
-  <path d="M130,202 L130,212" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M130,202 L130,224" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
   <line x1="270" y1="30" x2="270" y2="320" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <rect x="370" y="150" width="120" height="60" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
   <line x1="430" y1="180" x2="430" y2="263" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>

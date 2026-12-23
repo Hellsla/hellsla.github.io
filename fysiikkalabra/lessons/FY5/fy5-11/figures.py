@@ -367,21 +367,23 @@ def tank_gap():
     f = Fig("fy511-tank", 372, "Kuva mittakaavassa: aaltoaltaan pohja ylhäältä katsottuna ruudukkona, jossa yksi ruutu on 2,0 cm. "
             "Ruudukossa on 16 ruutua vaakasuunnassa ja 8 ruutua pystysuunnassa. Vasemmalta oikealle etenevän tasoaallon kaksi "
             "aaltorintamaa ovat pystysuoria viivoja ruudukon pystyviivoilla 1 ja 5 vasemmasta reunasta laskettuna. Pystyviivalla 9 on "
-            "seinä, jossa on rako: raon reunat ovat ruudukon vaakaviivoilla 1 ja 7 ylhäältä laskettuna. Raon takana aaltorintamat "
-            "ovat kaaria raon keskipisteen ympärillä. Aallonpituutta ja raon leveyttä ei ole merkitty.")
+            "seinä, jossa on rako: raon reunat ovat ruudukon vaakaviivoilla 1 ja 7 ylhäältä laskettuna. Raossa on yksi "
+            "aaltorintama, ja raon takana on yksi reunoiltaan kaartuva aaltorintama. Aallonpituutta ja raon leveyttä ei ole merkitty.")
     sq, x0, y0, cols, rows = 30, 40, 50, 16, 8
     f.defs_add(f'<clipPath id="fy511-tankclip"><rect x="{x0}" y="{y0}" width="{cols * sq}" height="{rows * sq}" rx="6"/></clipPath>')
     f.rect(x0, y0, cols * sq, rows * sq, GLASS, rx=6)
     for i in range(1, cols):
-        f.line(x0 + i * sq, y0, x0 + i * sq, y0 + rows * sq, RULE_LIGHT, 1.2)
+        f.line(x0 + i * sq, y0, x0 + i * sq, y0 + rows * sq, RULE, 1.2)
     for j in range(1, rows):
-        f.line(x0, y0 + j * sq, x0 + cols * sq, y0 + j * sq, RULE_LIGHT, 1.2)
+        f.line(x0, y0 + j * sq, x0 + cols * sq, y0 + j * sq, RULE, 1.2)
     xw, yc = x0 + 9 * sq, y0 + 4 * sq
     g = ['<g clip-path="url(#fy511-tankclip)">']
     for col in (1, 5):
         g.append(f'<line x1="{x0 + col * sq}" y1="{y0}" x2="{x0 + col * sq}" y2="{y0 + rows * sq}" stroke="{WATER}" stroke-width="3.5"/>')
-    for r in (4 * sq, 8 * sq):
-        g.append(f'<path d="M{n(xw)},{n(yc - r)} A{r},{r} 0 0 1 {n(xw)},{n(yc + r)}" fill="none" stroke="{WATER}" stroke-width="3.5" stroke-opacity="{1 - 0.1 * r / sq / 2:.2f}"/>')
+    top, bot, r = y0 + sq, y0 + 7 * sq, 4 * sq                   # the front in the gap and the next one, a wavelength on: straight, bent at the edges
+    g.append(f'<line x1="{xw}" y1="{top}" x2="{xw}" y2="{bot}" stroke="{WATER}" stroke-width="3.5"/>')
+    g.append(f'<path d="M{n(xw)},{n(top - r)} A{r},{r} 0 0 1 {n(xw + r)},{n(top)} V{n(bot)} A{r},{r} 0 0 1 {n(xw)},{n(bot + r)}" fill="none" '
+             f'stroke="{WATER}" stroke-width="3.5" stroke-opacity="0.8"/>')
     g.append("</g>")
     f.add("".join(g))
     f.rect(xw - 5, y0, 10, sq, ALUMINIUM, INK, 2)
