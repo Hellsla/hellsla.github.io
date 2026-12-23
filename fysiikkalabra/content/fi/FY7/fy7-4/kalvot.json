@@ -46,6 +46,7 @@
 
     {"type": "muistiinpano", "id": "kaava", "pen": true, "title": "Voima suoraan virtajohtimeen",
      "left": [
+       {"p": "Suora johdin homogeenisessa kentässä:", "f": false},
        {"math": "\\qf{F} = I l B \\sin\\alpha", "main": true, "f": false},
        {"symbols": [["$\\qf{F}$", "voima ($\\text{N}$)"], ["$I$", "virta ($\\text{A}$)"], ["$l$", "pituus kentässä ($\\text{m}$)"], ["$B$", "vuon tiheys ($\\text{T}$)"], ["$\\alpha$", "johtimen ja kentän kulma"]]},
        {"p": "Voimaa synnyttää vain johtimeen kohtisuora komponentti $B\\sin\\alpha$."},
@@ -82,7 +83,7 @@
 
     {"type": "muistiinpano", "id": "johtimet", "pen": true, "title": "Kaksi rinnakkaista virtajohdinta", "cols": "c64",
      "left": [
-       {"p": "Johdin 2 on johtimen 1 magneettikentässä:", "f": false},
+       {"p": "Johdin 2 on pitkän suoran johtimen 1 magneettikentässä:", "f": false},
        {"math": "B_1 = \\frac{\\mu_0 I_1}{2\\pi r}, \\qquad \\qf{F} = I_2 l B_1", "f": "j1"},
        {"math": "\\qf{F} = \\frac{\\mu_0 I_1 I_2 l}{2\\pi r}", "main": true},
        {"symbols": [["$r$", "johtimien väli ($\\text{m}$)"], ["$l$", "rinnakkainen osa ($\\text{m}$)"]]},
@@ -92,7 +93,7 @@
      "notes": "Suunta kahdessa vaiheessa: koukistetut sormet antavat kentän $B_1$, ojennettu käsi voiman. Johtimeen 1 kohdistuu yhtä suuri vastakkainen voima (Newtonin III laki). $\\mu_0 \\approx 4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$."},
 
     {"type": "tilanne", "id": "moottori", "title": "Tasavirtamoottori",
-     "left": [{"fig": "kalvo/loop", "f": false}, {"p": "Vastakkaissuuntaiset voimat **kääntävät** virtasilmukkaa."}],
+     "left": [{"fig": "kalvo/loop", "f": false}, {"p": "Vastakkaissuuntaiset voimat eivät ole samalla suoralla, joten ne **kääntävät** virtasilmukkaa."}],
      "right": [{"fig": "kalvo/commutator"}, {"p": "**Kommutaattori** kääntää silmukan virran joka puolikierroksella, joten pyöriminen jatkuu samaan suuntaan."}],
      "notes": "Kysy ennen kommutaattoria: mitä tapahtuu, kun silmukka on kohtisuorassa kenttää vastaan? Ilman kommutaattoria voimat alkaisivat kääntää silmukkaa takaisin."},
 

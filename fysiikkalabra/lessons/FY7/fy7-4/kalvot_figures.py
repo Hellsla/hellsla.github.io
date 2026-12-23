@@ -196,8 +196,8 @@ def wires():
         f.tex(x1, y + 60, r"I_1", "middle", CURRENT, 40)
         f.tex(x2 + 30, y + 56, r"I_2", "start", CURRENT, 40)
         if same:
-            f.arrow(x2 - 25, y, x2 - 86, y, FORCE, 8, 24); f.arrow(x1 + 25, y, x1 + 62, y, FORCE, 8, 22)
-            f.tex(x2 - 54, y - 34, r"\overline{F}", "middle", FORCE, 40)
+            f.arrow(x2 - 25, y, x2 - 71, y, FORCE, 8, 22); f.arrow(x1 + 25, y, x1 + 71, y, FORCE, 8, 22)
+            f.tex(x2 - 48, y - 34, r"\overline{F}", "middle", FORCE, 40)
         else:
             f.arrow(x2 + 25, y, x2 + 100, y, FORCE, 8, 24); f.arrow(x1 - 25, y, x1 - 100, y, FORCE, 8, 24)
             f.tex(x2 + 70, y - 34, r"\overline{F}", "middle", FORCE, 40)
