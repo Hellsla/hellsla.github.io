@@ -1,5 +1,5 @@
 {
-  "intro": "Three problems bring together the motion, forces, energy and momentum of the module. In each one, you decide which laws and models fit the situation and justify your choice.",
+  "intro": "Three problems bring together the motion, forces, energy and momentum of the module. In each one, you decide which laws and models fit the situation and justify your choice. Use $g = 9.81\\,\\text{m/s}^2$ for the acceleration of free fall.",
   "tasks": [
     {
       "id": "fy4-s1",

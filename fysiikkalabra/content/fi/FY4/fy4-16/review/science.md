@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bd4cce2151e9babf
+CONTENT-HASH: 84746f5bfb978a8e
 
 ## Blocking
 
 ## Polish
-- `content/en/FY4/fy4-16/meta.json` prior, card:fy4-rajanopeus — "terminal speed"; the en lesson and card say "terminal velocity" — "At terminal velocity, …".
 
 ## Checked
-- batch delta review: sliding friction Fμ = μN on the slope (N = mg cos α in the row above and in the lesson); at terminal velocity Fv = mg, as in the lesson and the fy4-14 card; prerequisites fy4-6 and fy4-14 are the chapters the lesson names for the slope and terminal velocity; en and fi-easy say the same as fi.
+- Scope of this pass: only the change since the last PASS was re-checked; the rest of the lesson was not reviewed or recomputed again.
+- inquiry.json:266, third hint: "jouleet" → "joulet", a spelling correction; no number, symbol, unit or step changed.
+- The hint's physics holds: the losses mgh and ½m(v₁² − v₂²) are both positive in the descent and are added, then J → kJ.

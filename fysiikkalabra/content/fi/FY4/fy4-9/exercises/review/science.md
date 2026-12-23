@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f7c887067ef7229c
-SCOPE: delta added-exercise from 5c5e2726a63ff9d8 base 7c23a78e2fbb
+CONTENT-HASH: e81f5af3f1b727c3
 
 ## Blocking
 
 ## Polish
-- content/fi/FY4/fy4-9/exercises/solutions.md (L2-10 Järkevyys) and the last reason's feedback — "voima on vain $620\,\text{N}$" is the net force, less than the weight $687\,\text{N}$. The floor pushes with about $1{,}3\,\text{kN}$. Write "kokonaisvoima" there so it cannot be read as the floor's force.
 
 ## Checked
-- Round 1 blocker fixed: the $10^{3}$ option now stands for $\Delta t$ read as $0{,}5\,\text{s}$, which gives $620\,\text{N}$ (mantissa $6{,}2$, decade 3, unambiguous). answers.py asserts it.
-- Recomputed: $v = \sqrt{2gh} = 4{,}43\,\text{m/s}$, $p = 310\,\text{kg·m/s}$ and $F = 6{,}20\cdot10^{3}\,\text{N}$, so $10^{4}\,\text{N}$. The extremes $4{,}62\ldots8{,}49\cdot10^{3}\,\text{N}$ stay in the same decade.
-- The other options: $5\,\text{s}$ gives $62\,\text{N}$ ($10^{2}$) and $5\,\text{ms}$ gives $6{,}2\cdot10^{4}\,\text{N}$ ($10^{5}$). Exactly one option is correct.
-- Reasons: exactly one is correct. The numbers $a = 88{,}6\,\text{m/s}^2$ and $F/mg \approx 9$ are right, as is the unit argument against $mv$ as a force.
-- The task asks for the net force, so $F = \Delta p/\Delta t$ applies. The solution states its assumptions.
-- answers.py runs, and its asserts hold.
-- Hash f7c887067ef7229c at start and end.
+- Delta only: the trapezoid area rule added to the texts of L2-07 and L3-04, two example areas to the solution of L2-07; no answer or tolerance changed.
+- Rule $\tfrac{1}{2}(F_1 + F_2)\,\Delta t$ with adjacent readings is right; $\Delta t$ is the $10\,\text{ms}$ interval of both tables. The end strips ($F = 0$ at one side) are covered by the same formula.
+- L2-07 recomputed from the table: strips $0{,}055$ and $0{,}185\,\text{N}\cdot\text{s}$; seven strips sum to $1{,}44\,\text{N}\cdot\text{s}$, equal to $\Delta t \cdot 144{,}0\,\text{N}$; $\Delta v = 2{,}88\,\text{m/s}$.
+- "Jokainen sisäpiste on mukana kahdessa puolisuunnikkaassa puolikkaana, eli yhteensä kerran" is right and explains the short sum, since both end readings are zero.
+- L3-04 recomputed: ten strips sum to $981\,\text{N}\cdot\text{s}$; $v_0 = 14{,}01\,\text{m/s} = 50{,}45\,\text{km/h}$; $F_\text{ka} = 39{,}2\,\text{kN}$ in $25\,\text{ms}$.
+- The added rule gives the method of the area only, not the impulse principle or a result.
+- Hash e81f5af3f1b727c3 at start and end.

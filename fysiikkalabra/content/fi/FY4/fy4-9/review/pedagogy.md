@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 33ef64f21155f249
+CONTENT-HASH: 7db77a65b3862a66
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- batch delta review: new Pohjatiedot rows checked against concept names, predictions and retrieval questions; other rows are clear about why to go back.
+- batch delta review: "vähintään yhtä suuri kuin" is clear and agrees with the surrounding text on average force.

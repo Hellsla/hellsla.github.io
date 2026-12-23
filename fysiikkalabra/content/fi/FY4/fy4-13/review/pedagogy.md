@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a904fdfcd0cd3190
+CONTENT-HASH: 28b23e11d138a8c3
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- batch delta review: the three rewordings now name "kappale" and are clear; no Pohjatiedot row tells how $T$ compares with the weights (pred-1, pred-2).
+- batch delta review: "ja" joins the two reasons of the exit-ticket answer without the false contrast.

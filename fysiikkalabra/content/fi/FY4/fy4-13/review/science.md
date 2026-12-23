@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: a904fdfcd0cd3190
+CONTENT-HASH: 28b23e11d138a8c3
 
 ## Blocking
 
 ## Polish
-- `content/en/FY4/fy4-13/meta.json` prior, card:fy4-newtonin-toinen-laki — "added side by side" can be read as placed next to each other; the sense is left sides together and right sides together (puolittain) — e.g. "are added, left sides together and right sides together".
+- lesson.md:215 — the same sentence still reads "eri kappaleisiin mutta kuuluvat eri vuorovaikutuksiin" — change to "ja kuuluvat", as in the exit ticket.
 
 ## Checked
-- batch delta review: the string's forces on two bodies belong to two interactions, so they are no third-law pair; adding the equations cancels T; s = ½at² holds from rest; en and fi-easy say the same as fi.
+- batch delta review: T₁ and T₂ act on different bodies and belong to different interactions, so they are no third-law pair; the partner of T₁ (the cart's pull on the string) and the conditions for T₁ = T₂ are right.

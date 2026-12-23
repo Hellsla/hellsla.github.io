@@ -378,4 +378,4 @@ A third mistake is to read the intersection of a $(t,v)$ graph as a meeting. The
 - The bodies meet when $x_\text{A}(t) = x_\text{B}(t)$. The equation gives the time of the meeting, and substituting it into a position function gives the place.
 - In a $(t,x)$ graph the meeting is the intersection of the lines. At a meeting the velocities are usually different.
 - When one motion is uniformly accelerated, the equation is quadratic. Every positive root is a meeting (there can be two), and a negative root is before the start and does not belong to the situation.
-- When the one behind starts slower, the lead is greatest when the velocities are equal, and that is not the moment of meeting.
+- When the one behind starts slower and eventually becomes faster, the lead is greatest when the velocities are equal, and that is not the moment of meeting.

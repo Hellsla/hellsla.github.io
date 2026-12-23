@@ -230,7 +230,7 @@
       "id": "fy4-15-L2-07",
       "level": 2,
       "core": true,
-      "text": "Oppilas laski tuulivoimalan sähkötehon ja sai oudon pienen tuloksen. Hänen ratkaisunsa on tässä.\n\n”Roottorin halkaisija on $60\\,\\text{m}$, tuulen nopeus $7{,}0\\,\\text{m/s}$, ilman tiheys $1{,}25\\,\\text{kg/m}^3$ ja hyötysuhde $0{,}40$. Pinta-ala on $A = \\pi r^2 = 2827\\,\\text{m}^2$ ja teho $P = \\tfrac{1}{2}\\eta\\rho A v = 0{,}5 \\cdot 0{,}40 \\cdot 1{,}25 \\cdot 2827 \\cdot 7{,}0 = 4948\\,\\text{W} \\approx 4{,}9\\,\\text{kW}$.”\n\nSelitä, mikä oppilaan kaavassa on virhe. Laske sitten voimalan oikea sähköteho. Vastauskenttään tulee oikea teho kilowatteina.",
+      "text": "Oppilas laski tuulivoimalan sähkötehon ja sai oudon pienen tuloksen. Hänen ratkaisunsa on tässä.\n\n”Roottorin halkaisija on $60\\,\\text{m}$, tuulen nopeus $7{,}0\\,\\text{m/s}$, ilman tiheys $1{,}25\\,\\text{kg/m}^3$ ja hyötysuhde $0{,}40$. Pinta-ala on $A = \\pi r^2 = 2827\\,\\text{m}^2$ ja teho $P = \\tfrac{1}{2}\\eta\\rho A v$ $= 0{,}5 \\cdot 0{,}40 \\cdot 1{,}25 \\cdot 2827 \\cdot 7{,}0$ $= 4948\\,\\text{W}$ $\\approx 4{,}9\\,\\text{kW}$.”\n\nSelitä, mikä oppilaan kaavassa on virhe. Laske sitten voimalan oikea sähköteho. Vastauskenttään tulee oikea teho kilowatteina.",
       "kind": [
         "error"
       ],

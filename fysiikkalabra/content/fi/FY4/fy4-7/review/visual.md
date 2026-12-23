@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f5590d240f1444f4
+CONTENT-HASH: 8ed5095044b67ce3
 
 ## Blocking
 
 ## Polish
+- [Minor] lesson.md, kinetic-energy derivation paragraph — carried over from the previous report, not re-checked: a long block on a phone; split it.
 
 ## Checked
-- batch delta review: opened content/fi/FY4/fy4-7/review/shots/pohjatiedot-390.png and pohjatiedot-1280.png (new wording, Finnish, maths typesetting, readability; no clipping or overflow).
+- Delta (no wording change): fy4-7-sim-390 opened. The bar label and readout show E_mek, aligned, nothing clipped.
+
+## Scores
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

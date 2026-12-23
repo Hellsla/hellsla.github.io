@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9271fec62217a95b
+CONTENT-HASH: 6370d19b2c91da23
 
 ## Blocking
 (none)
@@ -8,10 +8,9 @@ CONTENT-HASH: 9271fec62217a95b
 (none)
 
 ## Checked
-- Delta round 1: the diff only removes the prefix "Esimerkkiaineisto: " and capitalises the next word; no numbers, symbols, formulas or figures changed.
-- Opened (content/fi-easy/FY4/fy4-16/review/shots/): fy4-16-open-exercises-L2-1280-10 (the sled task, now "Oppilaat laskivat …"), -11 (the neighbouring lift task and graph).
-- The sled task starts naturally with a capital letter; the options, Kysytty, Periaate and Mallivastaus sit inside the card; no layout change. The simulated nature of the data is still given by the surrounding text.
-- Hash re-run at the end: unchanged.
+- Delta: only the Vastaus of the lift braking task (17-17, fy4-16-L2-09) changed.
+- Own 390 px capture of that card from the built preview with the solution open: graph, aligned Sijoitus, the answer 0,64 m/s² with its direction and the reason for two figures, Järkevyys. No clipping; LaTeX quantities and layout intact.
+- Hash run at the start and end: unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

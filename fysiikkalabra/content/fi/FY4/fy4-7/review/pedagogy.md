@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f5590d240f1444f4
+CONTENT-HASH: 8ed5095044b67ce3
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- `curriculum.json` (fy4-7, powers row, unchanged in this round) — "Liike-energia riippuu $v^2$:stä" states a chapter result before pred-1; the learning goals on the same page already say it, so no new disclosure. — "Neliöön korotettu nopeus ratkaistaan neliöjuurella."
+None.
 
 ## Checked
-- batch delta review: "lasketaan tällä yhtälöllä" refers clearly to the named card; all Pohjatiedot rows checked against pred-1 and pred-2.
+- Only the change was re-checked (caller's brief); the rest rests on the previous PASS.
+- The energy bar label now comes from lang/fi.json and is unchanged ($E_\text{mek}$); no captures opened.

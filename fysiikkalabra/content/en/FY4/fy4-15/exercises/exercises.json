@@ -230,7 +230,7 @@
       "id": "fy4-15-L2-07",
       "level": 2,
       "core": true,
-      "text": "A student calculated the electric power of a wind turbine and got a strangely small result. Here is the student's solution.\n\n“The diameter of the rotor is $60\\,\\text{m}$, the wind speed $7.0\\,\\text{m/s}$, the density of air $1.25\\,\\text{kg/m}^3$ and the efficiency $0.40$. The area is $A = \\pi r^2 = 2827\\,\\text{m}^2$ and the power $P = \\tfrac{1}{2}\\eta\\rho A v = 0.5 \\cdot 0.40 \\cdot 1.25 \\cdot 2827 \\cdot 7.0 = 4948\\,\\text{W} \\approx 4.9\\,\\text{kW}$.”\n\nExplain what the error in the student's formula is, and calculate the correct electric power of the turbine. The answer field takes the correct power in kilowatts.",
+      "text": "A student calculated the electric power of a wind turbine and got a strangely small result. Here is the student's solution.\n\n“The diameter of the rotor is $60\\,\\text{m}$, the wind speed $7.0\\,\\text{m/s}$, the density of air $1.25\\,\\text{kg/m}^3$ and the efficiency $0.40$. The area is $A = \\pi r^2 = 2827\\,\\text{m}^2$ and the power $P = \\tfrac{1}{2}\\eta\\rho A v$ $= 0.5 \\cdot 0.40 \\cdot 1.25 \\cdot 2827 \\cdot 7.0$ $= 4948\\,\\text{W}$ $\\approx 4.9\\,\\text{kW}$.”\n\nExplain what the error in the student's formula is, and calculate the correct electric power of the turbine. The answer field takes the correct power in kilowatts.",
       "kind": [
         "error"
       ],

@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4c585b219f97b49c
+CONTENT-HASH: 9f78bd55686d5f42
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- [Minor] 2-22 Substitution a) — the three fraction rows are tight (a denominator almost meets the next numerator at 390 px), though they no longer overlap — add a little row space (\\[6pt]) when next edited.
+- [Minor] 2-22 Sijoitus — "(laskettu pyöristämättömillä nopeuksilla)." starts a line alone after the display blocks — move it before them.
 
 ## Checked
-- Delta round 2: changed feedback and solution text of the order-of-magnitude task. Opened fy4-2-open-exercises-1280-8 (task, answer box, Järkevyys block at 1280 px); changed feedback source read: LaTeX units with thin spaces, decimal comma, no clipping, layout intact. Hash unchanged at the end.
+- Own 390 px capture of the built 2-22 (solution open): the accelerations are in display blocks, no overlap, nothing past the card.
+- fy4-2-open-exercises-L3-1280-6.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

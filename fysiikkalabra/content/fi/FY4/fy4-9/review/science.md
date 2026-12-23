@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 33ef64f21155f249
+CONTENT-HASH: 7db77a65b3862a66
 
 ## Blocking
 
 ## Polish
-- Row 49, en: "impulse principle"; the English lesson's name is "impulse–momentum principle".
 
 ## Checked
-- batch delta review: 4 rows against the lesson: derivation from ΣF = ma, a = Δv/Δt, impulse as the signed area of the (t, F) graph, direction shown by the sign; fi-easy says the same.
+- batch delta review: the largest absolute value of a force is at least the magnitude of its mean (equal when the force is constant), so "vähintään yhtä suuri" is right in every case; the rest of the section and the simulation's values (80,0 N and 20,0 N peaks for the same impulse) agree with it.

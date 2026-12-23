@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5dfb8f0221acc776
+CONTENT-HASH: 9990ffd1a81f5cd8
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- content/fi/FY4/fy4-1/inquiry.json:301 — spelling in the exp-3 hint — "kahdelta rivilta" -> "kahdelta riviltä".
 
 ## Checked
-- batch delta review: changed Pohjatiedot rows checked against the predictions; the Kulmakerroin row no longer says the slope is the velocity; pred-1 to pred-3 stay open.
+- Read lesson.md, inquiry and exit ticket in the packet: predictions precede evidence and each can be refuted by its experiment.
+- The new s -> x notation bridge to FY1 and the "Käytän käsitteitä ..." criterion match what the task asks.
+- Worked example staged, seven steps; transfer and three checks have misconception feedback.
+- The packet lists no captures; figures (unchanged since 5df19228de) were not re-inspected.

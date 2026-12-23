@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a904fdfcd0cd3190
+CONTENT-HASH: 28b23e11d138a8c3
 
 ## Blocking
 
 ## Polish
-- [Minor] Voima ja vastavoima row — 'eivät ole voima ja vastavoima' is sharper as 'eivät ole toistensa voima ja vastavoima'.
 
 ## Checked
-- batch delta review: opened content/fi/FY4/fy4-13/review/shots/pohjatiedot-390.png and pohjatiedot-1280.png (new wording, Finnish, maths typesetting, readability; no clipping or overflow).
+- fy4-13-open-exit-1280.png: the changed exit-ticket answer reads well, $\overline{T}_1$, $\overline{T}_2$ correct.
+- exp-2 solution opened at 390 px from the built preview with local Chromium: force diagram, rows and the new precision sentence fit and read well.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

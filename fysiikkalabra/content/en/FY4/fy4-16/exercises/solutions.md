@@ -145,7 +145,7 @@ v alas
 **Principle:** By the work–energy principle the change in mechanical energy is the work done by forces other than the weight, here the negative work done by air resistance. Both the kinetic energy and the potential energy decrease, and the change in both is counted.
 **Formula:** Mechanical energy $E_\text{mech} = E_\text{k} + E_\text{p}$, where $E_\text{k} = \tfrac12 mv^2$ and $E_\text{p} = mgh$. Zero level at the height of the final situation: $E_\text{initial} = \tfrac12 mv_1^2 + mgh$ and $E_\text{final} = \tfrac12 mv_2^2$. The change is $\Delta E_\text{mech} = E_\text{final} - E_\text{initial}$, so $|\Delta E_\text{mech}| = \dfrac{m\left(v_1^2 - v_2^2\right)}{2} + mgh$
 **Conversions:** We calculate in joules and finally change to kilojoules: $1\,\text{kJ} = 1000\,\text{J}$.
-**Substitution:** $|\Delta E_\text{mech}| = \tfrac12\cdot 80.0\,\text{kg}\cdot\left(52.0^2 - 6.0^2\right)\,\text{m}^2/\text{s}^2 + 80.0\,\text{kg}\cdot 9.81\,\text{m/s}^2\cdot 145\,\text{m} = 106\,720\,\text{J} + 113\,796\,\text{J} = 220\,516\,\text{J} \approx 221\,\text{kJ}$
+**Substitution:** $$\begin{aligned} &|\Delta E_\text{mech}| \\ &= \tfrac12\cdot 80.0\,\text{kg}\cdot\left(52.0^2 - 6.0^2\right)\,\text{m}^2/\text{s}^2 \\ &+ 80.0\,\text{kg}\cdot 9.81\,\text{m/s}^2\cdot 145\,\text{m} \\ &= 106\,720\,\text{J} + 113\,796\,\text{J} \\ &= 220\,516\,\text{J} \\ &\approx 221\,\text{kJ} \end{aligned}$$
 **Answer:** $221\,\text{kJ}$, three significant figures like the mass $80.0\,\text{kg}$ and the speed $52.0\,\text{m/s}$.
 **Reasonableness:** Each part is about $110\,\text{kJ}$: the kinetic energy decreases almost completely ($\tfrac12\cdot 80\cdot 52^2\,\text{J} \approx 108\,\text{kJ}$), and the potential energy decreases by $mgh \approx 800\,\text{N}\cdot 145\,\text{m} \approx 116\,\text{kJ}$. The energy does not disappear but turns into motion of the air and finally into internal energy.
 
@@ -479,5 +479,5 @@ The result is reasonable: the ratio $h : x \approx 0.10$ is almost the same in e
 **Formula:** Newton's second law $\Sigma F = ma$. Positive direction up: $N - mg = ma$, so $a = \dfrac{N - mg}{m}$
 **Conversions:** All quantities are in SI units, so no conversions are needed.
 **Substitution:** $a = \dfrac{550\,\text{N} - 60.0\,\text{kg} \cdot 9.81\,\text{m/s}^2}{60.0\,\text{kg}} = \dfrac{550\,\text{N} - 588.6\,\text{N}}{60.0\,\text{kg}} = -0.643\,\text{m/s}^2$
-**Answer:** the magnitude of the acceleration is $0.643\,\text{m/s}^2$ and its direction is down, three significant figures like the mass $60.0\,\text{kg}$.
+**Answer:** the magnitude of the acceleration is $0.64\,\text{m/s}^2$ and its direction is down, two significant figures, because the result is a difference of forces.
 **Reasonableness:** The reading is only about $7\,\%$ smaller than the weight, so the acceleration is a small part of the free-fall acceleration: $0.643 : 9.81 \approx 0.066$. A lift usually slows down at about $0.5\ldots1\,\text{m/s}^2$, so the result fits.

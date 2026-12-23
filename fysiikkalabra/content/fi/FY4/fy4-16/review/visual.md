@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: bd4cce2151e9babf
+CONTENT-HASH: 84746f5bfb978a8e
 
 ## Blocking
 
 ## Polish
-- [Minor] Pohjatiedot block, both widths — the Matematiikka tag wraps under the long heading, slightly indented and tight against the text — shared component: align the wrapped tag left with the usual gap.
+- [Minor] inquiry.json hissi-data, Vastaus — carried over: "koska tulos on erotus" is a thin reason; for science: consider "koska erotuksen tarkkuus määräytyy desimaalien mukaan".
 
 ## Checked
-- batch delta review: opened content/fi/FY4/fy4-16/review/shots/pohjatiedot-390.png and pohjatiedot-1280.png (new wording, Finnish, maths typesetting, readability; no clipping or overflow).
+- Delta: one word in a hint, "jouleet" to "joulet"; correct Finnish. Judged from the diff and the source file; the hint is not shown in the captures I looked at (none opened), and a one-letter change does not alter the layout.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

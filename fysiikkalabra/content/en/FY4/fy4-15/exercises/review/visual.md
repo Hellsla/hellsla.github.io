@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1187d639bb600898
+CONTENT-HASH: 48aca985b476aff2
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Round 2 delta: opened fy4-15-open-exercises-L2-1280-13.png (L2-11 choices, reasons, start of solution). The changed feedback now carries $125\,\text{N}$ with its unit (earlier polish item fixed) and the efficiency range 0.4...0.5 reads cleanly in the source diff. No figure involved.
+- Own 390 px capture of the built 13-16 with solution open: the quoted chain P = … = 4948 W ≈ 4.9 kW breaks cleanly; no overflow, solution layout intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

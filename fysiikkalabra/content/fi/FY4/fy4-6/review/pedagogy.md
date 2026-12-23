@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 0c2687e9931f76ed
+CONTENT-HASH: 55ebc6d6768d68f6
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- content/fi/FY4/fy4-6/inquiry.json:111 — on a phone the graph is not on the left: "Vasemmalla on tilannekuva ja kuvaaja kitkavoimasta, …" — name the phone position of both.
 
 ## Checked
-- batch delta review: changed Pohjatiedot rows checked against the predictions; $\mu_0 = \tan\alpha_0$ and the slope-is-$\mu$ claim are gone; pred-1 and pred-2 stay open.
+- Diff HEAD~1: only the friction graph's screen-reader description changed. It now names the floor's normal force on the box (100 N), matches the graph data and discloses no answer.
+- Unchanged content rests on the previous PASS; no captures opened.

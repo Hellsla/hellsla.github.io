@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c395bf7162fdf0e4
-SCOPE: delta added-exercise from bf5ae79a8c20ac83 base 7c23a78e2fbb
+CONTENT-HASH: 249c2007967552e7
 
 ## Blocking
 
-
 ## Polish
-- [Minor] fy4-8-L1-10 — ei huomautuksia.
 
 ## Checked
-- Delta: uusi suuruusluokkatehtävä fy4-8-L1-10: tehtävän teksti ja vaihtoehtojen palautteet lähteestä, avoin ratkaisu kuvasta fy4-8-open-exercises-1280-8 (taso 1 loppu) (1280 px): KSM-lohkot, aligned-ketju, Vastaus ja Järkevyys ehjät, yksiköt ja suuruusluokat LaTeXina, ei leikkautumista; ei kuvia.
+- Delta: the slope $19{,}53\,\text{m/s}^2$ (pendulum graph task, both places) and the shortened Järkevyys of the seat-belt solution.
+- Own element captures of the opened solution texts from preview/fy4-8.html: pendulum at 390 and 1280 px, seat belt at 390 px (the packet's opened states are 1280 px only).
+- Chains break with equals signs aligned, unit kept with its number, the new sentence reads well; nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

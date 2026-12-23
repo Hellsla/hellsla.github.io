@@ -425,7 +425,7 @@
    "type": "choice",
    "title": "Etsi virhe",
    "optional": true,
-   "prompt": "Ilmatyynyradalla $0{,}50\\,\\text{kg}$:n vaunu liikkuu nopeudella $0{,}40\\,\\text{m/s}$ oikealle ja $0{,}30\\,\\text{kg}$:n vaunu nopeudella $0{,}60\\,\\text{m/s}$ vasemmalle. Vaunut törmäävät ja jäävät kiinni toisiinsa. Opiskelija laskee: $v' = \\dfrac{0{,}50 \\cdot 0{,}40 + 0{,}30 \\cdot 0{,}60}{0{,}80}\\,\\text{m/s} \\approx 0{,}48\\,\\text{m/s}$ oikealle. Missä on virhe?",
+   "prompt": "Ilmatyynyradalla $0{,}50\\,\\text{kg}$:n vaunu liikkuu nopeudella $0{,}40\\,\\text{m/s}$ oikealle ja $0{,}30\\,\\text{kg}$:n vaunu nopeudella $0{,}60\\,\\text{m/s}$ vasemmalle. Vaunut törmäävät ja jäävät kiinni toisiinsa. Opiskelija laskee: $v' = \\dfrac{0{,}50 \\cdot 0{,}40 + 0{,}30 \\cdot 0{,}60}{0{,}80}\\,\\text{m/s}$ $\\approx 0{,}48\\,\\text{m/s}$ oikealle. Missä on virhe?",
    "choices": [
     {
      "text": "Vasemmalle liikkuvan vaunun nopeus ja liikemäärä ovat negatiivisia: $0{,}30 \\cdot (-0{,}60)$.",

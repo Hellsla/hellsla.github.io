@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 85c8c2ba783c3023
-SCOPE: delta added-exercise from 228beb400ac948b4 base 7c23a78e2fbb
+CONTENT-HASH: c6ed7081d0cadd39
 
 ## Blocking
 (none)
@@ -9,6 +8,6 @@ SCOPE: delta added-exercise from 228beb400ac948b4 base 7c23a78e2fbb
 (none)
 
 ## Checked
-- Diff: the 10^3 choice no longer reads momentum as a force (that duplicated the reason option "F = mv") but misreads the time as 0.5 s (620 N); a real misreading, number checks (310/0.5), and the 10^2 and 10^5 choices still give a graded ladder of time errors.
-- Level 2 fit, staged solution and the knee-bending link are unchanged and still consistent (620 N appears in the reasonableness note).
-- Reasons still cover the momentum-as-force, weight-as-stopping-force and time-irrelevant misconceptions.
+- Judged the diff since 5df19228de against the previous PASS; the unchanged text was not reread and no captures were opened.
+- The trapezoid-area formula in both graph tasks gives the needed method without giving the result.
+- The worked sum of the first two trapezoids in the solution (0.055 and 0.185 N s) is right and helps a student follow it.

@@ -122,7 +122,7 @@ def kitka():
     """Ydinajatus: friction on a box on a level floor as the horizontal pull F grows (N = 100 N, mu0 = 0,50, mu = 0,35)."""
     N, mu0, mu = 100.0, 0.50, 0.35
     f = Fig("fy46-kitka", 360, "Kuvaaja mittakaavassa: vaaka-akselilla laatikkoa vetävä vaakasuora voima F newtoneina nollasta 80:een, "
-            "pystyakselilla lattian kitkavoima newtoneina nollasta 60:een. Laatikkoa painaa lattiaa vasten tukivoima 100 newtonia. "
+            "pystyakselilla lattian kitkavoima newtoneina nollasta 60:een. Lattian tukivoima laatikkoon on 100 newtonia. "
             "Aluksi kitkavoima kasvaa yhtä suureksi kuin veto: suora nousee origosta pisteeseen, jossa veto ja kitka ovat 50 newtonia. "
             "Se on lepokitkan suurin arvo eli lähtökitka, myy nolla kertaa N. Siinä laatikko lähtee liikkeelle, ja kitkavoima putoaa katkoviivaa pitkin "
             "35 newtoniin, myy kertaa N, ja pysyy siinä vedon kasvaessa.")

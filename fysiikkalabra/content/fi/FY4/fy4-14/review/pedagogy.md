@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: dcf2b28d5d40982b
+CONTENT-HASH: 32a5619c17280d4b
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- batch delta review: "suunta alaspäin valitaan positiiviseksi" is clear; no Pohjatiedot row discloses terminal speed, the mass effect or the canopy opening before pred-1 to pred-3.
+- batch delta review: "noin yhdeksäsosa" matches 5,5 m/s against 47,6 m/s in the lesson and is more accurate than a tenth.

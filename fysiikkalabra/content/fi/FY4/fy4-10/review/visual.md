@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 33133281aa0f2b10
+CONTENT-HASH: ed6af804e63a67bc
 
 ## Blocking
 
 ## Polish
 
+
 ## Checked
-- batch delta review: opened content/fi/FY4/fy4-10/review/shots/pohjatiedot-390.png and pohjatiedot-1280.png (Finnish, maths typesetting, readability; no clipping or overflow).
+- batch delta review: virhe (Etsi virhe, all feedback shown) rendered from preview/fy4-10.html at 360, 390 and 1280 px; contact-1. The prompt breaks before ≈ 0,48 m/s; nothing clipped.

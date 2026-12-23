@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7880a1cacc3719b9
+CONTENT-HASH: ccf3e5b53278619f
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- batch delta review: changed Pohjatiedot rows checked against the predictions; $v=\sqrt{2gh}$ is gone; the kinetic-energy form does not settle the mass or slope predictions.
+- Read lesson.md, inquiry and exit ticket in the packet: predictions are refutable by the three experiments; energy principle staged in the example.
+- The new fourth misconception (weight's work counted twice) is clear and agrees with the theory.
+- Simulation capture at 390 px: bars stack below the picture, as the reworded lead says.

@@ -1362,6 +1362,9 @@
       "lukemat": "$G = {{G}}\\,\\text{N}$, $F_\\text{v} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$<br>$t = {{t}}\\,\\text{s}$, $v = {{v}}\\,\\text{m/s}$, $a = {{a}}\\,\\text{m/s}^2$ (positiivinen suunta alas)<br>Hypyn lopussa <strong>$v = {{vT}}\\,\\text{m/s}$</strong>, suurin $F_\\text{v} = {{Fmax}}\\,\\text{N}$"
     },
     "fy4-17": {
+      "F_noste": "$\\overline{F}_\\text{noste}$",
+      "F_sauva": "$\\overline{F}_\\text{p}$",
+      "F_vastus": "$\\overline{F}_\\text{v}$",
       "kaynnista": "Käynnistä",
       "tauko": "Tauko",
       "jatka": "Jatka",
@@ -1485,6 +1488,7 @@
       "liukuu": "laatikko liukuu"
     },
     "fy4-7": {
+      "E_mek": "$E_\\text{mek}$",
       "kaynnista": "Käynnistä",
       "tauko": "Tauko",
       "alusta": "Alusta",
