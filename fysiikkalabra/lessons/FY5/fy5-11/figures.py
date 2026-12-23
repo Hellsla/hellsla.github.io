@@ -70,7 +70,7 @@ def rope_panel(f, x0, y0, fixed, after):
     d = -1 if after else 1
     ya = y0 - 66
     f.arrow(xc - d * 26, ya, xc + d * 26, ya, COLD, 3, 13)
-    f.tex(xc + d * 34, ya, "v", "start" if d > 0 else "end", COLD)
+    f.tex(xc + d * 34, ya, r"\overline{v}", "start" if d > 0 else "end", COLD)
 
 
 def rope():
