@@ -397,7 +397,7 @@ Nopeuden kasvaessa ilmanvastus kasvaa, joten suodattimen nopeuden kasvu hidastuu
 ### a)
 **Kysytty:** kahden virhelähteen vaikutus, laji ja havaitseminen tai välttäminen
 **Periaate:** Satunnaisvirhe näkyy hajontana. Systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan.
-**Mallivastaus:** Arkkien väliin jäävä ilma tekee pinosta paksumman. Siksi mitattu paksuus on liian suuri. Vaikutusta pienennetään, kun pino puristetaan joka kerta samalla tavalla, esimerkiksi kirjan alla. Jos viivoittimen nollakohta on väärä, jokainen lukema on yhtä paljon väärin samaan suuntaan. Virhe on systemaattinen. Se näkyy siitä, että $(N, d)$-kuvaajan suora ei kulje origon kautta. Virhe vältetään, kun pinon ala- ja yläpinta luetaan ja lasketaan lukemien erotus.
+**Mallivastaus:** Arkkien väliin jäävä ilma tekee pinosta paksumman. Siksi mitattu paksuus on liian suuri. Virhe on systemaattinen, koska se tekee tuloksesta aina liian suuren. Vaikutusta pienennetään, kun pino puristetaan joka kerta samalla tavalla, esimerkiksi kirjan alla. Jos viivoittimen nollakohta on väärä, jokainen lukema on yhtä paljon väärin samaan suuntaan. Virhe on systemaattinen. Se näkyy siitä, että $(N, d)$-kuvaajan suora ei kulje origon kautta. Virhe vältetään, kun pinon ala- ja yläpinta luetaan ja lasketaan lukemien erotus.
 
 ### b)
 **Kysytty:** $(N, d)$-kuvaaja ja siihen sovitettu suora

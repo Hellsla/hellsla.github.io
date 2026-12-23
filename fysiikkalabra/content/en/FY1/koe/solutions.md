@@ -397,7 +397,7 @@ As the speed grows, air resistance grows, so the increase in the filter's speed 
 ### a)
 **Find:** the effect of two sources of error, their kind, and how they are noticed or avoided
 **Principle:** Random error shows as spread; systematic error shifts all results in the same direction.
-**Model answer:** Air between the sheets makes the stack thicker than the sheets together, so the measured thickness is too large. The effect is reduced by pressing the stack in the same way every time, for example under a book. If the zero of the ruler is wrong, every reading is off by the same amount in the same direction: the error is systematic. It shows in an $(N, d)$ graph whose line does not pass through the origin, and it is avoided by calculating the thickness as the difference of the readings at the bottom and the top of the stack.
+**Model answer:** Air between the sheets makes the stack thicker than the sheets together, so the measured thickness is too large. The error is systematic because it always makes the result too large. The effect is reduced by pressing the stack in the same way every time, for example under a book. If the zero of the ruler is wrong, every reading is off by the same amount in the same direction: the error is systematic. It shows in an $(N, d)$ graph whose line does not pass through the origin, and it is avoided by calculating the thickness as the difference of the readings at the bottom and the top of the stack.
 
 ### b)
 **Find:** the $(N, d)$ graph and a line fitted to it

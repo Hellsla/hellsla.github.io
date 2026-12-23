@@ -847,7 +847,7 @@
      "text": "Pinoa mitatessa arkkien väliin voi jäädä ilmaa, ja viivoittimen nollakohta voi olla väärässä kohdassa. Miten kumpikin vaikuttaa mitattuun paksuuteen, millainen virhe se on ja miten se huomataan tai vältetään?",
      "criteria": [
       {
-       "text": "Arkkien väliin jäävä ilma kasvattaa mitattua paksuutta.",
+       "text": "Arkkien väliin jäävä ilma kasvattaa mitattua paksuutta: virhe on systemaattinen.",
        "tag": "experiment",
        "points": 1
       },
@@ -862,7 +862,7 @@
        "points": 1
       },
       {
-       "text": "Nollakohdan virhe huomataan siitä, että suora ei kulje origon kautta, tai vältetään lukemalla pinon paksuus kahden asteikon kohdan erotuksena.",
+       "text": "Nollakohdan virhe huomataan siitä, että suora ei kulje origon kautta, tai vältetään lukemalla pinon paksuus kahden asteikon kohdan erotuksena. Myös muu perusteltu tapa, esimerkiksi nollakohdan tarkistaminen toisella viivoittimella, hyväksytään.",
        "tag": "experiment",
        "points": 1
       }

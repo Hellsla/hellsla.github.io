@@ -847,7 +847,7 @@
      "text": "When a stack is measured, air can be left between the sheets, and the zero mark of the ruler can be in the wrong place. How does each of these affect the measured thickness, what kind of error is it, and how is it noticed or avoided?",
      "criteria": [
       {
-       "text": "Air left between the sheets makes the measured thickness larger.",
+       "text": "Air left between the sheets makes the measured thickness larger: the error is systematic.",
        "tag": "experiment",
        "points": 1
       },
@@ -862,7 +862,7 @@
        "points": 1
       },
       {
-       "text": "The zero error is noticed when the line does not pass through the origin, or avoided by taking the thickness as the difference of two scale readings.",
+       "text": "The zero error is noticed when the line does not pass through the origin, or avoided by taking the thickness as the difference of two scale readings. Another justified way, for example checking the zero against another ruler, is also accepted.",
        "tag": "experiment",
        "points": 1
       }
