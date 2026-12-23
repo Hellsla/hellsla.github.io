@@ -1,8 +1,8 @@
 VERDICT: PASS
-CONTENT-HASH: b21d1c5184fc4986
+CONTENT-HASH: 0c08a8eec855e722
 ## Blocking
 ## Polish
 ## Checked
-- delta L1-07: both lengthened distractors are grammatical Finnish, still clearly poor research questions, and their unchanged feedback still fits; the correct option and concept tested are unchanged.
-- delta L1-07 solution quotes both new distractor texts exactly; reasoning unchanged.
-- delta L2-07: the merged inline math in "Annettu" is notation only; data unchanged.
+- delta L1-07: "vaikuttaa heilahdusaikaan" is correct, tighter Finnish than "heilahdusajan pituuteen"; the question and the concept tested are unchanged, and the feedback still fits.
+- delta L1-07: answer, correct choice and the solution's quotation use identical text.
+- delta L1-07: the shorter correct option is now close in length to two distractors, so length does not single it out.

@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 2dab197d81d3c1c6
+CONTENT-HASH: 647fc196d671f33e
 
 ## Blocking
 
 ## Polish
+- [Minor] inquiry.json neste, oikea vaihtoehto — "ei ole suoraan verrannollinen" jättää sanomatta, mihin; vaihtoehtojen järjestys vaihtelee — "Kokonaismassa ei ole suoraan verrannollinen tilavuuteen: …".
 
 ## Checked
-- batch delta review: changed choices, feedback, hints and solution opened at 390 px; cylinder paragraph (stage-selita-390-3..5); fig-1..8; stage-tutki/sovella/tarkista; no KaTeX errors or horizontal overflow.
+- batch delta review: changed choice and its feedback rendered at 390 px (own capture); fy1-7-fig-1..8-390, fig-row-1280; maths readable, nothing clipped.

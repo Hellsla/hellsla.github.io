@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b21d1c5184fc4986
+CONTENT-HASH: 0c08a8eec855e722
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:129 (L1-07) — The Mallivastaus puts the correct option in quotation marks as "…heilahdusajan pituuteen?", but the option and `answer` say "…heilahdusaikaan?". The meaning is the same, but the quote is not exact. — Fix: quote the option as it stands.
-- lessons/FY1/fy1-8/figures.py:251 (fy1-8/two-balls-ramp) — Still open from the previous report: the description names the materials of the balls but not their different sizes. — Fix: add a size word.
+- lessons/FY1/fy1-8/figures.py:213 (fy1-8/two-balls-ramp) — Still open from the previous report: the description names the materials of the balls but not their different sizes. — Fix: add a size word.
 
 ## Checked
-- The diff has three changes: two lengthened distractors in L1-07, the same two quotes in its Mallivastaus, and moved math delimiters in the Annettu line of L2-07.
-- L1-07 "Millainen heiluri on ja mistä osista se on tehty?": still wrong. It names no variable to change and none to measure; it asks for a description. Its feedback fits the longer text.
-- L1-07 "Miksi heiluri ylipäätään heiluu edestakaisin?": still wrong. It asks for an explanation and names no variables, and its feedback fits. The added word makes no false physics claim.
-- L1-07 has exactly one correct option (string length and period), which matches `answer`. The two new distractor texts are quoted exactly in the solution.
-- L2-07: the five $(t; s)$ points are unchanged and only the equals sign moved inside the math. My least-squares slope is 0,2995 m/s and 1/3,3 = 0,303 m/s; both agree with the answer 0,30 m/s.
-- The old option texts are no longer in exercises.json or solutions.md.
-- The hash was b21d1c5184fc4986 at the start and at the end.
+- The diff has one change: the quoted correct option in the Mallivastaus of L1-07 (solutions.md:129).
+- The quote "Miten heilurin langan pituus vaikuttaa heilahdusaikaan?" now matches the correct option and `answer` in exercises.json word for word. The previous Polish item is closed.
+- Physics of the quote: string length is the variable to change and the period is the one to measure. The rest of the solution ("heilahdusajan voi mitata") says the same.
+- The three wrong options quoted in the solution match exercises.json, and L1-07 still has exactly one correct option.
+- The old wording "heilahdusajan pituuteen" is no longer in the exercise set's files.
+- The diff touches no number, unit or formula, so no answer was recomputed.
+- The hash was 0c08a8eec855e722 at the start and at the end.

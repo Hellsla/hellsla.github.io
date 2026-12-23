@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 5256f1a4ff9de08c
+CONTENT-HASH: c5b5cd495320fffc
 
 ## Blocking
 
 ## Polish
-- inquiry.json, taulukkohavainto, correct option: 'vaihteluvälin puolikas pysyy noin 0,25 s:ssa' ignores the row n = 1 (0 s), explained only in feedback; e.g. 'asettuu noin 0,25 s:iin'.
+- inquiry.json, "Mitä taulukko osoittaa, kun $n$ kasvaa?": the correct option now says "asettuu noin 0,25 s:iin", but its feedback still says "pysyy noin 0,25 s:ssa"; use the same verb.
 
 ## Checked
-batch delta review: shortened options, moved explanations and the two new hints (no answer numbers disclosed) work with their prompts and feedback.
+batch delta review: the reworded correct option is clear, grammatical and fits the row n = 1, the prompt, distractors and feedback.

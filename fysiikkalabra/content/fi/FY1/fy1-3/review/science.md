@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5256f1a4ff9de08c
+CONTENT-HASH: c5b5cd495320fffc
 
 ## Blocking
 None
 
 ## Polish
-1. inquiry.json exp-1, correct option: "vaihteluvälin puolikas pysyy noin 0,25 s:ssa" does not hold for the student's own row n = 1, where it is 0 (the old option said so). The feedback states the exception and no distractor becomes defensible, so the key stands. "asettuu noin 0,25 s:iin" would be exact at the same length.
+None
 
 ## Checked
-batch delta review: all eight changed choices, two hints. Recomputed: 0,525/0,085 = 6,2; 2,70 − 2,40 = 0,30 s; outlier shifts the mean 0,19 s, half-range 0,09 → 0,62 s. The outlier option keeps "only with a found reason", and its feedback keeps recording and repeating; 0,2 s hand-timing uncertainty agrees with the guardrails; one correct option in each.
+batch delta review: exp-1, correct option ("asettuu noin 0,25 s:iin"). Recomputed from the sim's number series (0,15 s, 0 s): half-range 0 at n = 1, 0,25 s at n = 5–20, 0,26 s at n = 40; difference −0,22, +0,08 and −0,0005 s. The new verb also covers the row n = 1, which "pysyy" did not. Feedback, prediction 1 and the model answer agree; exactly one correct option.

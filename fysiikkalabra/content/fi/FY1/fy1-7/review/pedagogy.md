@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 2dab197d81d3c1c6
+CONTENT-HASH: 647fc196d671f33e
 
 ## Blocking
 
 ## Polish
-- inquiry.json, 'Mikä väite on oikein?', correct option 'Ei ole suoraan verrannollinen: ...' has no subject while the other options have one; begin 'Kokonaismassa ei ole suoraan verrannollinen: ...'.
+- inquiry.json, "Mikä väite on oikein?": the correct option could name the relation in full, "Kokonaismassa ei ole suoraan verrannollinen tilavuuteen: ...", as the first option does.
 
 ## Checked
-batch delta review: other shortened options, the revised solution sentence (origin-constrained fit) and feedback are consistent; option graphs legible; figure and lesson text changes are teacher-approved.
+batch delta review: the added subject makes the correct option clear and parallel with the other options and consistent with its feedback.
