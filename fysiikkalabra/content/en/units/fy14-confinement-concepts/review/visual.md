@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: eeeebed4535dc308
+CONTENT-HASH: b684964b89ef5ee7
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] figure `icf`, aria-label (older than this change) — it says the X-rays are "orange wavy arrows", the picture shows straight orange lines — "drawn as short orange lines pointing at the capsule".
+- none
 
 ## Checked
-- Delta review of the figure change in commit 81d865dcc only, not a full review. Fresh English build of the current tree (session scratchpad), served locally; the figures captured with their labels at 360 and 1280 px and compared with the approved drafts in `uudet-versiot/`. No KaTeX error, horizontal overflow or missing picture file.
-- Figure `pinch` matches the draft: current arrowheads on the near side of the theta-pinch coil (down, consistent with B to the right), the stray arrow gone; labels in place.
-- Figure `icf` matches the draft: hohlraum open at both ends, beams enter through the openings; labels in place. Both picture files also viewed at full size: no leftover marks, colour steps or broken outlines.
+- Delta review of commit bf0cff288 (aria-label of one figure) only, not a full review. unit.md is identical to 81d865dcc apart from the aria-label, and no file under assets/pics/fy14 or assets/units/fy14 changed, so nothing visible changed; no new build or captures. The picture is byte-identical to the one I viewed in the 81d865dcc review (360 and 1280 px and the file at full size); the new description was read against it.
+- Figure `icf`: "straight orange lines between the wall and the capsule" matches panel 2; the other panels' wording still fits. My earlier polish item is resolved.
 
 ## Scores (delta; unchanged content not re-judged)
-illustrations 4 · typography 5 · English 4 · accessibility 4
+illustrations 4 · typography 5 · English 4 · accessibility 5

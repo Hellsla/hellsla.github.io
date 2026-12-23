@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c32c679e501037e9
+CONTENT-HASH: ac9d49c4a61d5146
 
 ## Blocking
 None.
 
 ## Polish
-1. `unit.md`, aria-label of `hero`: "large D-shaped blue coils, surrounded by pipes" fits the new picture loosely: the coils look oval and two pipes are seen on the left. Suggested: "a grey ring-shaped vacuum vessel with large blue coils around its tube, a central column in the hole of the ring and two pipes on the left".
+None.
 
 ## Checked
-Delta review of the changed figures only (commit 81d865dcc against b3e991052) and the aria-label and text beside them; the rest of the unit was not judged again. The picture was looked at as a file, not on the built page, so the placement of the labels on it was not checked.
+Delta review of one changed aria-label (commit bf0cff288); the rest of the unit was not judged again. The picture file has not changed since the previous science review (81d865dcc), where it was opened and its physics was judged; the new label was compared with that viewing. `figures.py` has the same wording as `unit.md`. The built page was not opened.
 
-Figure `hero`: the vessel is now a closed ring (torus). Each blue coil goes round the tube and through the hole of the ring, as toroidal field coils do, and a column stands in the centre, where a tokamak has its central solenoid. The old picture showed a straight cylinder. The box on legs to the right points a tube into the ring, like a neutral beam injector. The machine is about four people high, which fits "a three-storey house"; five people in different coloured shirts are there. The text beside the figure still matches.
+Whole aria-label of `hero` against the picture: a hall with a crane under the roof; a grey ring-shaped vessel; blue coils that each go round the tube; a column in the hole of the ring; two pipes on the left; on the right a box on legs whose tube points into the ring; five people in different coloured shirts. The machine is about four people high, which fits "a three-storey house". The physics is right for a tokamak: coils around the tube and a column in the centre.

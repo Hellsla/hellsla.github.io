@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: eeeebed4535dc308
+CONTENT-HASH: b684964b89ef5ee7
 
 ## Blocking
 None.
 
 ## Polish
-1. `unit.md`, aria-label of `icf`: "drawn as orange wavy arrows towards the capsule" does not describe the picture, which has straight orange lines without arrowheads (the old picture had them too). Replace with "drawn as straight orange lines between the wall and the capsule".
+None.
 
 ## Checked
-Delta review of the changed figures only (commit 81d865dcc against b3e991052) and the aria-label and text beside them; the rest of the unit was not judged again. The picture was looked at as a file, not on the built page, so the placement of the labels on it was not checked.
+Delta review of one changed aria-label (commit bf0cff288); the rest of the unit was not judged again. The picture file has not changed since the previous science review (81d865dcc), where it was opened and its physics was judged; the new label was compared with that viewing. `figures.py` has the same wording as `unit.md`. The built page was not opened.
 
-Figure `pinch`: Z-pinch, I to the right gives B out of the page above and into it below, and I × B points inward: right. Theta-pinch: the dark half of each ring is the near side and its current runs down; the right-hand rule then gives B along the axis to the right, as drawn. The current induced in the plasma runs the opposite way round, so the force on it is inward, as the red arrows show. The aria-label and the text match.
-
-Figure `icf`: the beams now enter through the open ends, cross in the openings and hit the inner side wall, not the capsule: right for a hohlraum, and as the text and the aria-label say. The X-ray panel shows the same open cylinder. The implosion and ignition panels are right.
+Whole aria-label of `icf` against the picture. One: green beams enter the open gold cylinder through both ends, with the capsule in the centre. Two: the orange lines are straight, have no arrowheads and lie between the wall and the capsule; the words "gives off X-rays" keep the direction right. Three: red arrows point to the centre and dashed lines run outward. Four: a bright spot in the centre. All four sentences are right, and the text below the figure (NIF, hohlraum, X-rays, rocket) agrees.

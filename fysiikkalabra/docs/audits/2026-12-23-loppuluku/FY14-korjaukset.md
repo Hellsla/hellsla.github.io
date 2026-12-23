@@ -254,12 +254,11 @@ Opettaja hyväksyi 23.12.2026 neljä kuvaa (rivi B 866). Ne korvaavat rivin B 85
 
 I-merkki nuolen päällä ja "≥ 13.6 eV" ruudun reunalla näkyivät vain ensimmäisissä luonnoksissa, eivät sivulla.
 
+### Kuvien vaihtotekstit
+
+Opettaja hyväksyi 23.12.2026 kaksi vaihtotekstiä ruudunlukijalle (rivi B 890): `confinement-icf` ja `big-machines-hero`. Ne ovat haarassa `claude/fy14-jatko`. Näkyvä sivu ei muutu.
+
 ### Pienet ehdotukset kuviin, ei toteutettu
 
-Kuvien tekstivastineet (ruudunlukijalle) ovat vanhojen kuvien mukaisia. Näkyvä sivu ei muuttuisi:
-
-- `confinement-icf`: "orange wavy arrows towards the capsule" → "orange lines towards the capsule".
-- `big-machines-hero`: "large D-shaped blue coils, surrounded by pipes" → "large oval blue coils, with two pipes on its left".
-
-Kuviin: `plasma-ionisation`: yksi elektroni on lähellä protonia (protoni kohtaan x = 545); `confinement-icf`: säteille nuolenkärjet; `confinement-pinch`: ylempi B-merkki lähemmäs kentän merkkejä.
+`plasma-ionisation`: yksi elektroni on lähellä protonia (protoni kohtaan x = 545); `confinement-icf`: säteille nuolenkärjet; `confinement-pinch`: ylempi B-merkki lähemmäs kentän merkkejä.
 
