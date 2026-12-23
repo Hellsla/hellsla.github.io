@@ -1,0 +1,119 @@
+{
+  "title": "Resistanssi ja Ohmin laki",
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY6 · luku 3", "fig": "kalvo/title",
+     "keys": ["**Resistanssi** $R = U : I$", "**Ohmin laki** ja ominaiskäyrä", "**Resistiivisyys** $\\rho$"],
+     "notes": "Kysy: miksi paahtimen lanka hehkuu mutta jatkojohto ei? Palataan vastaukseen tunnin aikana."},
+
+    {"type": "pohdi", "id": "miksi", "title": "Miksi paahtimen lanka hehkuu mutta jatkojohto ei?",
+     "left": [
+       {"p": "Sama virta kulkee jatkojohdossa ja paahtimen lämmityslangassa.", "f": false},
+       {"p": "Mikä komponentin ominaisuus ratkaisee, kuinka suuren virran jännite saa aikaan?", "f": false},
+       {"p": "**Resistanssi.** Se riippuu aineesta, pituudesta, paksuudesta ja lämpötilasta."}
+     ],
+     "right": [{"fig": "kalvo/two-wires", "f": false}],
+     "notes": "Kerää arvauksia ennen paljastusta: aine, paksuus, pituus. Sama virta, suurempi resistanssi: langan jännite U = RI on suurempi, joten siinä muuttuu enemmän sähköenergiaa sisäenergiaksi."},
+
+    {"type": "kokeile", "id": "mittaa", "title": "Säädä jännitettä. Mitä virta tekee?", "poster": "fy6-3/measure-circuit",
+     "notes": "Komponentti: vastus. Lue U ja I kolmella jännitteellä ja laske U : I yhdessä."},
+
+    {"type": "muistiinpano", "id": "resistanssi", "title": "Resistanssi", "cols": "c46",
+     "left": [
+       {"p": "**Resistanssi** kertoo, kuinka voimakkaasti komponentti vastustaa sähkövirtaa.", "f": false},
+       {"math": "R = \\frac{U}{I}", "main": true},
+       {"p": "Yksikkö on ohmi: $1\\,\\Omega = 1\\,\\text{V/A}$."},
+       {"p": "Virtamittari kytketään **sarjaan**, jännitemittari **rinnan**."}
+     ],
+     "right": [{"fig": "kalvo/measure", "f": false}],
+     "notes": "Vastus: komponentti, joka on valmistettu tietyn suuruiseksi resistanssiksi. Piirrosmerkki on suorakulmio."},
+
+    {"type": "tilanne", "id": "synty", "title": "Mistä resistanssi syntyy?",
+     "left": [
+       {"fig": "fy6-3/micro", "f": false},
+       {"p": "Elektronit törmäilevät värähteleviin ioneihin. Kuumassa langassa törmäyksiä on enemmän, joten resistanssi on suurempi."}
+     ],
+     "notes": "Törmäyksissä sähköenergiaa muuttuu johtimen sisäenergiaksi, joten johdin lämpenee."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Lampun jännite kaksinkertaistetaan. Entä virta?",
+     "left": [
+       {"p": "Hehkulampun jännite nostetaan $1{,}5\\,\\text{V}$:sta $3{,}0\\,\\text{V}$:iin. Mikä kuvaajista kuvaa lamppua?", "f": false},
+       {"options": [{"fig": "kalvo/opt-double"}, {"fig": "kalvo/opt-more"}, {"fig": "kalvo/opt-less", "right": true}, {"fig": "kalvo/opt-same"}], "f": false},
+       {"p": "**C:** virta kasvaa alle kaksinkertaiseksi, koska lanka kuumenee ja resistanssi kasvaa."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Testataan seuraavalla kalvolla."},
+
+    {"type": "kokeile", "id": "lamppu", "title": "Testaa: hehkulamppu", "poster": "fy6-3/lamp-curve",
+     "notes": "Valitse Komponentti: hehkulamppu. Merkitse pisteet jännitteillä 1,5 V ja 3,0 V. Virta kasvaa 0,182 A:sta 0,250 A:iin ja U : I noin 8 ohmista 12 ohmiin."},
+
+    {"type": "muistiinpano", "id": "ohmi", "title": "Ohmin laki ja ominaiskäyrä", "cols": "c46",
+     "left": [
+       {"p": "Metallijohtimen virta on **suoraan verrannollinen** jännitteeseen, kun lämpötila pysyy samana.", "f": false},
+       {"math": "U = R I", "main": true},
+       {"p": "**Ominaiskäyrä:** komponentin jännite virran funktiona."},
+       {"p": "Vastus: suora origon kautta. Hehkulamppu: kaareva käyrä."}
+     ],
+     "right": [{"fig": "fy6-3/curves", "crop": "30 -10 540 360", "f": false}],
+     "notes": "Jokaisessa pisteessä R = U : I eli origosta pisteeseen piirretyn suoran kulmakerroin. Virhekäsitys: ohmisen vastuksen resistanssi ei kasva jännitteen mukana, kun lämpötila pysyy samana."},
+
+    {"type": "pohdi", "id": "kuluu", "title": "Kuluuko virta vastuksessa?",
+     "left": [
+       {"p": "Kumpi virtamittari näyttää suurempaa lukemaa, $\\text{A}_1$ vai $\\text{A}_2$?", "f": false},
+       {"p": "**Yhtä suurta.** Varausta ei katoa matkalla. Vastuksessa muuttuu sähköenergiaa sisäenergiaksi, ei virtaa."}
+     ],
+     "right": [{"fig": "kalvo/series", "f": false}],
+     "notes": "Äänestys ennen paljastusta: suurempi ennen vastusta, sen jälkeen vai yhtä suuri."},
+
+    {"type": "muistiinpano", "id": "resistiivisyys", "title": "Johtimen resistanssi", "cols": "c46",
+     "left": [
+       {"p": "Tasapaksun johtimen resistanssi:", "f": false},
+       {"math": "R = \\rho\\,\\frac{l}{A}", "main": true, "f": false},
+       {"p": "$l$ pituus ($\\text{m}$)", "f": "s"},
+       {"p": "$A$ poikkipinta-ala ($\\text{m}^2$)", "f": "s"},
+       {"p": "$\\rho$ resistiivisyys ($\\Omega\\cdot\\text{m}$)", "f": "s"},
+       {"math": "1\\,\\text{mm}^2 = 10^{-6}\\,\\text{m}^2"}
+     ],
+     "right": [{"fig": "fy6-3/wire", "crop": "30 20 540 320", "f": false}],
+     "notes": "Kaksi kertaa pidempi lanka: kaksinkertainen R. Kaksinkertainen poikkipinta-ala: puolet. Kysy ennuste ennen kuin osoitat kuvaa."},
+
+    {"type": "tilanne", "id": "aineet", "title": "Miksi juuri lanka lämpenee?", "cols": "c64",
+     "left": [{"fig": "kalvo/rho", "f": false}],
+     "right": [
+       {"p": "Kupariin verrattuna kromnikkelin resistiivisyys on **yli 60-kertainen**."},
+       {"p": "Lisäksi lanka on ohut, joten sen resistanssi on suuri."}
+     ],
+     "notes": "Arvot huoneenlämmössä (20 °C). Konstantaanin resistiivisyys muuttuu lämpötilan mukana hyvin vähän, joten siitä tehdään tarkkoja vastuksia."},
+
+    {"type": "kokeile", "id": "lanka", "title": "Kokeile: langan pituus ja paksuus", "poster": "fy6-3/wire",
+     "notes": "Komponentti: konstantaanilanka, U = 1,5 V. Pituus 1,00 → 2,00 m (A = 0,20 mm²): R 2,50 → 5,00 ohmia. Sitten A 0,20 → 0,40 mm²: R puolittuu."},
+
+    {"type": "esimerkki", "id": "esim", "title": "Vastus konstantaanilangasta", "box": "Esimerkki 1", "cols": "c64",
+     "left": [
+       {"p": "Konstantaanilangasta, jonka poikkipinta-ala on $0{,}20\\,\\text{mm}^2$, tehdään vastus, jonka resistanssi on $12\\,\\Omega$. Konstantaanin resistiivisyys on $5{,}0 \\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$.", "f": false},
+       {"p": "**a)** Kuinka pitkä lanka tarvitaan?", "f": false},
+       {"p": "**b)** Kuinka suuri virta vastuksen läpi kulkee jännitteellä $6{,}0\\,\\text{V}$?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/wire-l", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: konstantaanivastus", "box": "Ratkaisu 1", "cols": "c64",
+     "left": [
+       {"p": "$R = 12\\,\\Omega$, $\\ A = 0{,}20 \\cdot 10^{-6}\\,\\text{m}^2$, $\\ \\rho = 5{,}0 \\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$", "f": false},
+       {"h": "a) Tasapaksu lanka samaa ainetta"},
+       {"math": "R = \\rho\\frac{l}{A} \\;\\Rightarrow\\; l = \\frac{RA}{\\rho}"},
+       {"math": "l = \\frac{12\\,\\Omega \\cdot 0{,}20 \\cdot 10^{-6}\\,\\text{m}^2}{5{,}0 \\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}} = {n:ex-l:2}\\,\\text{m}"},
+       {"h": "b) Resistanssin määritelmä"},
+       {"math": "I = \\frac{U}{R} = \\frac{6{,}0\\,\\text{V}}{12\\,\\Omega} = {n:ex-check-I:2}\\,\\text{A}"},
+       {"answer": "$l = {n:ex-l:2}\\,\\text{m}$ ja $I = {n:ex-check-I:2}\\,\\text{A}$"}
+     ],
+     "right": [{"fig": "kalvo/res-circuit", "f": false}],
+     "notes": "Järkevyys: yksi metri tätä lankaa on 2,5 ohmia, joten 12 ohmia vaatii vajaat viisi metriä."},
+
+    {"type": "pohdi", "id": "lopuksi", "title": "Lopuksi: lyhyempi ja paksumpi lanka",
+     "left": [
+       {"p": "Kuparilangan pituus puolitetaan ja sen poikkipinta-ala kaksinkertaistetaan. Miten resistanssi muuttuu?", "f": false},
+       {"math": "R = \\rho\\,\\frac{l}{A}", "f": false},
+       {"p": "**Neljäsosaan:** puolet lyhyempi lanka puolittaa resistanssin, ja kaksinkertainen poikkipinta-ala puolittaa sen uudelleen."}
+     ],
+     "right": [{"fig": "kalvo/lengths", "f": false}],
+     "notes": "Pohdintatehtävä: jokainen kirjoittaa perustelun ennen paljastusta."}
+  ]
+}
