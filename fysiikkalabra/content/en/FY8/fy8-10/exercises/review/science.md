@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d2c7eb4cdba6f082
+CONTENT-HASH: 87da14503c95dafd
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals.
-- U-235 235.043928 u and U-238 238.050787 u are the AME2020 values rounded to six decimals.
-- Recomputed: Δm = 0.186022 u, Q = 173.28 MeV, from E_B/A 173.28 MeV; m = 3.90300e-25 kg, N = 2.562e21, E = 7.11e10 J. All printed values and the stored answer agree; no old value is left in the solution or answers.py.
-- U-238: E_B/A = 7.570 MeV, unchanged by the last digit.
-- The changed lines say the same as the Finnish ones, with the same numbers.
+- Delta review: only the changed lines and what they touch were judged; earlier checks stand.
+- Uranium-238 mass defect recomputed: 92 · 1.007825 u + 146 · 1.008665 u - 238.050787 u = 1.934203 u, so the new last digit is right; E_B/A = 7.570 MeV is unchanged. The old value is nowhere else in the set.
+- L3-03: the specific heat capacity of water is now c_w in all places; no c_v is left, and it stays apart from the speed of light c. Recomputed: 4190 · 1.00 · 60.0 / c² = 2.797·10⁻¹² kg.
+- Changed option "greatest total binding energy of all nuclei": still wrong, and its feedback (uranium-238 about 1800 MeV, iron-56 about 490 MeV) still answers it.

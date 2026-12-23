@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d71d127daa381a75
+CONTENT-HASH: bcaa8360645c2cc7
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals. (`reviews.py scope` classed the change as full because inquiry.json's answer data changed.)
-- Mistake rows 71.8 and 69.5 s removed; the +B warning is now in hint 2. Own least-squares fit: with B, C = 0.010127 1/s and T½ = 68.45 s; without B, 71.8 s. So "without it the half-life becomes too long" is right.
-- Answer 68.4 s ± 1 % accepts 68.6 s from the hint's C = 0.0101 and rejects 71.8 s and the literature value 69.5 s. The remaining mistakes (98.7 s, 0.0101) are right.
-- Changed items compared with the Finnish text mechanically: the same numbers in the changed tasks, hints, feedback and solutions.
+- Delta review: one Reasonableness step changed (the protactinium-234m fit); earlier checks stand.
+- "After subtracting the background" is the right operation: 380 - 5 = 375, half of it 188; 211 - 5 = 206 at 60 s and 165 - 5 = 160 at 80 s, so the half falls at about 67-68 s by interpolation.
+- T½ = ln 2 / 0.01013 = 68.43 s recomputed; 68.4 s differs from 69.5 s by 1.6 %.
+- The brackets moved out of the formulas change no number.

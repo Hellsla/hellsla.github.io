@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f13ef606b0831274
+CONTENT-HASH: 103b36fcd28e9112
 
 ## Blocking
 
 ## Polish
-- solutions.md:303 — this Level 1 solution uses sqrt(N) as the random variation of a count without saying so; the rule is first stated in the text of a Level 2 task — say once that the variation of a count N is about sqrt(N) (teacher-approved text, so only with the teacher; carried over).
+- solutions.md:303 — this Level 1 solution uses sqrt(N) as the random variation of a count without saying so — say once that the variation of a count N is about sqrt(N) (carried over; teacher-approved text).
 
 ## Checked
-- Read (English): the diff since the passed version (nine new `mistakes` in six tasks); exercises.json in full; the solutions of L1-01, L1-03, L1-04, L1-07, L2-01 and L2-02; answers.py. The other solutions are unchanged and were not read again.
-- Answers, units and tolerances are the same as in the Finnish set.
-- L1-01 (81.1) and L1-04 (92.33): "the part removed from the beam" is right for a narrow beam whether a photon is absorbed or scattered, and agrees with this set's beta/gamma task.
-- All nine values recomputed from the task texts: 100 - 18.896 = 81.104; 18/8 = 2.25; 100 - 7.675 = 92.325; 1215/0.75 = 1620; 1215 - 90 = 1125; 1260/180 = 7.0; lead only 28.358; concrete only 2.859; sum 31.217. All agree.
-- The six answers recomputed: 18.9 %, 6.0 mm, 7.67 %, 1530 per min, 6.60 1/s, 0.811 %; the solutions reach the same values.
-- The answer check (`flJudge` in templates/virhe.js) answers "no" for all nine, so each feedback can show.
-- L2-02: 28.36 is the lead alone, 2.859 the concrete alone (the lead comes first), 31.22 the sum of the shares; each feedback fits its value. L1-03, L1-07 and L2-01 name the error too. None gives the answer away.
+- Delta review: only the changed lines and what they touch were judged; earlier checks stand.
+- Background subscript: every N_t and R_t is now N_b and R_b, also N_b,mean, in the task texts and the solutions; a search finds no old one left.
+- Concrete is now d_c and d_1/2,c, so the subscript b means only the background; lead stays d_Pb. No clash.
+- All changed formula lines read: the same relations as before (net count N - N_b, attenuation law, d_1/2 solved with a logarithm); no number changed.
+- L2 lead-plate task: the formula in the task text and the one in its solution use the same symbols.
+- Feedback for 1125 (1215 - 90, no conversion to one minute) and 7 (1260/180, background left in): "pulses" is the right word and the physics is unchanged.
+- L2-08: "issued a notice about ten products" and "what must be determined from the measured pulse rate" are right; the 5G photon energy recomputed, 14.5 µeV.
