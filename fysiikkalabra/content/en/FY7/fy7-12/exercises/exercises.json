@@ -517,7 +517,7 @@
         ]
       },
             "mistakes": [
-              {"value": 32.11, "feedback": "Check the core radius a. The task gives the diameter."}
+              {"value": 32.11, "feedback": "Check the core radius $a$. The task gives the diameter."}
             ]
     }
   ]

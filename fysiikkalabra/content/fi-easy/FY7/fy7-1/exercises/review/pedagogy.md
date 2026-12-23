@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a333bc8b517c9804
+CONTENT-HASH: 6053cca9d1f6ea8b
 
 ## Blocking
 (none)
 
 ## Polish
-- content/fi-easy/FY7/fy7-1/exercises/solutions.md:140 — "noin $7{,}3$:nteen osaan" reads badly with a decimal — "Silloin kenttä heikkenee noin $7{,}3$-kertaisesti eikä vain puoleen."
+- content/fi-easy/FY7/fy7-1/exercises/exercises.json:187 — "Unohdit yhden osan" uses a vaguer word than the task's "komponentit" — "Unohdit yhden komponentin. Kentällä on kolme komponenttia."
+- content/fi-easy/FY7/fy7-1/exercises/exercises.json:305 — "Tämä on tehtävän väärä ratkaisu" does not say clearly that this is the student's result shown in the task — "Tämä on opiskelijan virheellinen tulos. Piirrä kolmio. Kumpi kenttä on kulmaa vastapäätä?"
 
 ## Checked
-- Delta review of the changes since the previous PASS (delta for stale reviews relayed by the launching agent); the rest was not reread.
-- "mikrotesloina", "korkea lämpötila" and the factor sentence keep the meaning, the numbers and the demand.
-- The inquiry and lesson.md changes belong to the lesson, not judged here.
+- Delta review: only the added `mistakes` feedback; the rest was not reread.
+- All listed wrong values follow from the error each feedback names (51.19, 62, 12.82, 29.25, 65, 13, 231.2, 25.02, 53.1-task 36.87, 39).
+- Each feedback fits its task's solution, guides with a question or a hint, and states no correct numerical answer.
+- Finnish is short and fits the reading level.

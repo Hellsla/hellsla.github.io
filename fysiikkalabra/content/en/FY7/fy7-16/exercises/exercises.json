@@ -115,7 +115,7 @@
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.56, "feedback": "Check the factor 2π. The rotation frequency and the angular frequency are different quantities."},
+        {"value": 0.56, "feedback": "Check the factor $2\\pi$. The rotation frequency and the angular frequency are different quantities."},
         {"value": 0.3519, "feedback": "You found the voltage of one turn only. The turns of a coil are connected in series."},
         {"value": 2.488, "feedback": "This is the rms value. The question asks for the peak value."}
       ]
@@ -334,7 +334,7 @@
       "unit": "kW",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 3.192, "feedback": "This is the peak value, or uses it as it is. The quantity asked for is found from rms (effective) values."}
+        {"value": 3.192, "feedback": "You calculated the power from peak values. The average power is found from rms (effective) values."}
       ]
     },
     {

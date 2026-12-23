@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f9f62eb3ead1942a
+CONTENT-HASH: cbe8e5f55ad47734
 
 ## Blocking
 
 ## Polish
-- [Minor] opt-* figures (Testaa ja arvioi, 390 px) — the last digit of the n labels sits on the frame's right border; move the labels about 8 px left (all four figures).
-- [Minor] opt-* figures — the rays are slanted although the prompt says normal incidence; say in the description that the slant only separates the rays.
 
 ## Checked
-batch delta review: stage-tarkista-390-1 (new option figures), figures 2 and 5, sim-390.
+- sim-390, sim-1280 (default 550 nm; the colour change above 680 nm is not visible there, judged from the sim.js diff).
+- theory-1280-1…3: figures, colour strip, coating graph; layout intact.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

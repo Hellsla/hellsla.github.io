@@ -159,7 +159,7 @@
         {
           "text": "Noin $1$–$2\\,\\%$, koska lasi vaimentaa valoa jokaisella kilometrillä samassa suhteessa.",
           "correct": true,
-          "feedback": "Oikein. Vaimennus on enintään $0{,}18\\,\\text{dB/km}$, joten $100\\,\\text{km}$:n matkalla se on $18\\,\\text{dB}$, ja tehosta on jäljellä $10^{-1{,}8} \\approx 1{,}6\\,\\%$. Vastaanotin tunnistaa pulssit silti, ja pidemmillä yhteyksillä valo vahvistetaan välillä."
+          "feedback": "Oikein. Vaimennus on enintään $0{,}18\\,\\text{dB/km}$, joten $100\\,\\text{km}$:n matkalla se on enintään $18\\,\\text{dB}$, ja tehosta on jäljellä vähintään $10^{-1{,}8} \\approx 1{,}6\\,\\%$. Vastaanotin tunnistaa pulssit silti, ja pidemmillä yhteyksillä valo vahvistetaan välillä."
         },
         {
           "text": "Ei käytännössä mitään, koska valo vaimenee kokonaan jo muutamassa kilometrissä.",

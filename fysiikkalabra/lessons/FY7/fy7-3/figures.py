@@ -364,10 +364,24 @@ def opt_axis_up():
     return _opt_axis("fy73-opt-up", _AXIS + "pysyy keskellä lähes tasaisena ja kasvaa käämin päässä arvoon noin 1,4.", 1.4)
 
 
+# --- task figures (teacher B 725): only the given situation ---
+def task_two_wires():
+    f = Fig("fy73-task-wires", 320, "Kaavakuva: kaksi pitkää yhdensuuntaista suoraa johdinta 10 cm:n etäisyydellä toisistaan. "
+            "Vasemman johtimen virta on 4,0 A ja oikean 6,0 A, ja virrat ovat samansuuntaiset.")
+    for x, t in ((180, r"4{,}0\,\text{A}"), (420, r"6{,}0\,\text{A}")):
+        f.line(x, 30, x, 240, COPPER, 8, cap="round")
+        f.arrow(x + 24, 170, x + 24, 90, CURRENT, 3, 14)
+        f.tex(x + 38, 130, t, "start", CURRENT, w=90)
+    f.arrow(300, 274, 184, 274, INK, 2, 12); f.arrow(300, 274, 416, 274, INK, 2, 12)
+    f.line(180, 254, 180, 290, INK, 1.5); f.line(420, 254, 420, 290, INK, 1.5)
+    f.tex(300, 300, r"10\,\text{cm}", "middle", w=90)
+    return f.svg()
+
+
 FIGURES = {"opt-wire-ccw": opt_wire_ccw, "opt-wire-cw": opt_wire_cw, "opt-wire-out": opt_wire_out, "opt-wire-same": opt_wire_same, "opt-axis-flat": opt_axis_flat, "opt-axis-half": opt_axis_half, "opt-axis-zero": opt_axis_zero, "opt-axis-up": opt_axis_up,
            "hero": hero, "wire-field": wire_field, "coil-field": coil_field, "electromagnet": electromagnet,
            "wire-graph": wire_graph, "coil-dims": coil_dims, "coil-fit": coil_fit,
-           "wire-graph-task": wire_graph_task}
+           "wire-graph-task": wire_graph_task, "task-two-wires": task_two_wires}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "opt-wire-ccw": "safe: one option of Tarkistus 1 (needles tangent counterclockwise), no verdict",

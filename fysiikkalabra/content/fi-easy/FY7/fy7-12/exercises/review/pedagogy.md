@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6a3c66e28814db12
+CONTENT-HASH: fb61aabb400df213
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- exercises.json fy7-12-L2-08 option figures (lessons/FY7/fy7-12/figures.py, pick-vesi-*) — the descriptions give the incidence angle from the normal (50 degrees), which the student is meant to derive from the 40 degrees to the surface — say "40 degrees to the surface" ("40 asteen kulmassa vedenpintaan nähden") and translate.
+- lessons/FY7/fy7-12/figures.py pick-vesi-* (carried from the previous report): the descriptions give 50° from the normal, which the student is meant to derive; say '40 asteen kulmassa vedenpintaan nähden'.
 
 ## Checked
-- Delta review of the changes since the previous PASS (delta for stale reviews relayed by the launching agent); the rest was not reread.
-- Reworded fibre sentences (acceptance angle; ray meeting the wall at the critical angle) are clearer and follow the solution's logic.
-- L2-08 option pictures (rendered): one per option, same incoming ray, no verdict or favoured drawing, direction carried by arrows as well as colour; order matches the option texts.
+- Delta: mistake values recomputed (angle from surface, air instead of the second medium, cosine, diameter, total time, core radius); messages fit.
+- L2-02 now rounds the minimum index up (1,42), consistent with the house rule; the answer stays within tolerance.
+- L2-08 distractor feedback on kilometres and the L3-05 answer line are clear.
+- No message discloses the answer.
+- Language checked: fi-easy.

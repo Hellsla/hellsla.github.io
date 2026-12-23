@@ -386,7 +386,7 @@
       ]
     },
     {
-      "id": "fy7-3-L3-03",
+      "id": "fy7-3-L3-03", "figure": "fy7-3/task-two-wires",
       "level": 3,
       "text": "Two long parallel wires are $10\\,\\text{cm}$ apart. The wires carry currents of $4.0\\,\\text{A}$ and $6.0\\,\\text{A}$ in the same direction. At which point between the wires is their combined magnetic field zero? Give the answer as the distance from the $4.0\\,\\text{A}$ wire in centimetres.",
       "answer": 4.0,

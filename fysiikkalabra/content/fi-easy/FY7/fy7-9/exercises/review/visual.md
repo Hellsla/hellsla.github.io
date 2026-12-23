@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 66a0f965db33bd71
-SCOPE: delta added-exercise from 3a6d16d67c977e97 base 267855b7335a
+CONTENT-HASH: 306b2fcf8b391da3
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] exercises.json mistakes (value 1,932) — "Tämä on tehtävän väärä ratkaisu." is unclear — "Sait saman tuloksen kuin tehtävän virheellisessä ratkaisussa."
 
 ## Checked
-- Delta: new order-of-magnitude exercise 9-10 (task, options, solution), captures fy7-9-open-exercises-1280-8/9 opened at full size (KaTeX renders, units upright, powers of ten, aligned blocks, nothing clipped, feedback and solution inside the card). Only 1280 px captures exist for exercises.
-- Language: natural Selkeä suomi, glossary terms consistent, S2 phrasing clear.
+- open-exercises-1280-1…9 and L3-1280-4…8: new significant figures, star temperatures, cooling-rod task; nothing clipped.
+- Text only in wrong-answer feedback or closed boxes was read from the diff, not seen in a capture.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
