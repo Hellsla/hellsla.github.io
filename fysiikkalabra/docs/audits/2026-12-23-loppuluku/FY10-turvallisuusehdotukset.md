@@ -16,6 +16,8 @@ Opettaja hyväksyi kaikki neljä muodossa UUSI (B 927), ja ne on viety sisältö
 - NYT: (ei mainintaa)
 - UUSI, uusi kohta: "Aseta säteiden puolelle varjostimet, joihin taittunut ja heijastunut säde pysähtyvät kaikilla tulokulmilla."
 - Miksi: kun tulokulma kasvaa, taittunut ja heijastunut säde kääntyvät jopa noin 90 astetta, ja mittaus tehdään normaalin kummallakin puolella.
+- Välineluettelo (B 929), NYT: "valkoinen paperi varjostimeksi, jolta taittuneen säteen paikan näkee"
+- UUSI: "valkoinen paperi varjostimeksi, jolta taittuneen säteen paikan näkee, ja pystyssä pysyviä himmeäpintaisia varjostimia, esimerkiksi pahvia, taittuneen ja heijastuneen säteen pysäyttämiseen"
 
 **4. Hitausmomentti: ripustettu pyörivä rengas** (`fy10-hitausmomentti/investigation.md`, rivi 263)
 - NYT: "Ripusta pyörivä rengas narusta toisesta akselin päästä akseli vaakasuorassa ja havainnoi, mitä akseli tekee."
