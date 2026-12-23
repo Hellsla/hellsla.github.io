@@ -14,7 +14,7 @@
     "**Periaate.** Kappaleen luovuttama lämpö siirtyy veteen: luovutettu lämpö on yhtä suuri kuin vastaanotettu.",
     "**Kaava.** $Q_1=Q_2$, eli $c_1m_1(t_1-t)=c_2m_2(t-t_2)$. Siitä $t=\\dfrac{c_1m_1t_1+c_2m_2t_2}{c_1m_1+c_2m_2}$",
     "**Muunnokset.** Ei muunnoksia: yhtälössä on vain lämpötilojen eroja, joten celsiusasteet käyvät.",
-    "**Sijoitus.** $t=\\dfrac{{{c}}\\cdot {{m1}}\\cdot {{t1}}+{{cw}}\\cdot {{m2}}\\cdot {{t2}}}{{{c}}\\cdot {{m1}}+{{cw}}\\cdot {{m2}}}\\,{}^\\circ\\text{C}$",
+    "**Sijoitus.** Lämpökapasiteetit ovat: $C_1={{c}}\\cdot {{m1}}\\,\\tfrac{\\text{J}}{\\text{K}}$ ja $C_2={{cw}}\\cdot {{m2}}\\,\\tfrac{\\text{J}}{\\text{K}}$ Näillä: $t=\\dfrac{C_1\\cdot {{t1}}+C_2\\cdot {{t2}}}{C_1+C_2}\\,{}^\\circ\\text{C}$",
     "**Vastaus.** $t\\approx {{a}}\\,{}^\\circ\\text{C}$ (kolme merkitsevää numeroa).",
     "**Järkevyys.** Loppulämpötila on alkulämpötilojen välissä ja lähempänä veden lämpötilaa, koska veden ominaislämpökapasiteetti on suuri."
    ],

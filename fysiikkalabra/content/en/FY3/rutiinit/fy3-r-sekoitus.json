@@ -14,7 +14,7 @@
     "**Principle.** The heat given by the block goes into the water: heat released equals heat received.",
     "**Equation.** $Q_1=Q_2$, that is $c_1m_1(t_1-t)=c_2m_2(t-t_2)$. Solved for the temperature: $t=\\dfrac{c_1m_1t_1+c_2m_2t_2}{c_1m_1+c_2m_2}$",
     "**Conversions.** None: only temperature differences appear in the equation, so degrees Celsius work.",
-    "**Substitution.** $t=\\dfrac{{{c}}\\cdot {{m1}}\\cdot {{t1}}+{{cw}}\\cdot {{m2}}\\cdot {{t2}}}{{{c}}\\cdot {{m1}}+{{cw}}\\cdot {{m2}}}\\,{}^\\circ\\text{C}$",
+    "**Substitution.** The heat capacities are: $C_1={{c}}\\cdot {{m1}}\\,\\tfrac{\\text{J}}{\\text{K}}$ and $C_2={{cw}}\\cdot {{m2}}\\,\\tfrac{\\text{J}}{\\text{K}}$ With these: $t=\\dfrac{C_1\\cdot {{t1}}+C_2\\cdot {{t2}}}{C_1+C_2}\\,{}^\\circ\\text{C}$",
     "**Answer.** $t\\approx {{a}}\\,{}^\\circ\\text{C}$ (three significant figures).",
     "**Check.** The final temperature lies between the starting temperatures and closer to that of the water, because water has a large specific heat capacity."
    ],
