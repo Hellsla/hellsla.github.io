@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 444a09e045f87549
+CONTENT-HASH: e99b79fef75ecb01
 
 ## Blocking
 
 ## Polish
-- exercises.json:177 (L2-03) — the feedback writes $NBA\omega$, but the set and its formula use $2\pi f$ and never define ω — write $NBA \cdot 2\pi f$.
 
 ## Checked
-- Every new `mistakes` value recomputed in one script with my own formulas from the task text: each one is the result of the error its feedback names, and none lies within the tolerance of the right answer. The answers themselves were recomputed too and agree. (15 tasks, 19 values.)
-- L2-08: 0.5 mV is both the slow push and one turn in the fast push; the feedback names both.
-- Rewritten Formula chains (L1-02, L2-02, L2-03, L2-06, L2-07, L3-02, L3-03, L3-04): each line follows from the previous ones and ends in the expression that is substituted.
-- L3-04: in a bottle dynamo the magnet turns with the roller and the coil is at rest; the corrected text is right, and $e_0 = NBA \cdot 2\pi f$ depends only on the relative rotation. Own fit: $k = 0.308\,\text{V}\cdot\text{s}$, $B = 0.340\,\text{T}$.
-- The other changes in solutions.md are paragraph splits: no number, reason or condition lost.
-- Hash identical at the start and the end.
+- Delta review: only the diff (six feedback texts in exercises.json) was judged; the rest stands as approved earlier. Hash identical at start and end.
+- The diff changes notation only: no task text, `answer`, `unit`, `tolerance` or `value` changed.
+- The previous polish item is fixed: L2-03 now writes $NBA\cdot 2\pi f$, the lesson's own formula for the peak value; the undefined ω is gone.
+- Recomputed from the task text, answer / missing-$2\pi$ value: L1-01 8.48 V / 1.35 V; L2-01 22.6 V / 3.6 V; L2-02 0.127 T / 0.80 T; L2-03 9.00 Hz / 56.6 Hz. Each agrees with the file, so the feedback names the right error.
+- L2-03: the effective value used as the peak gives 6.37 Hz, as the feedback says.
+- L3-01: at $t = 0$ the plane is perpendicular to the field, the flux is greatest and the voltage zero, so sine: 10.0 V; cosine gives 17.3 V.
