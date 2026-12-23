@@ -110,7 +110,7 @@ The distance is squared in the formula. When the distance doubles, the force fal
 ```pysahdy
 According to the graph the force is $417\,\mu\text{N}$ when the distance is $4\,\text{m}$. What is it when the distance is $8\,\text{m}$?
 ---
-The distance doubles, so the force falls to a quarter: $417\,\mu\text{N} : 4 \approx 104\,\mu\text{N}$. The graph shows the same value.
+The distance doubles, so the force falls to a quarter: $417\,\mu\text{N} : 4 \approx 104\,\mu\text{N}$. From the graph you can read about $100\,\mu\text{N}$.
 ```
 
 ## Weight and the gravitational field {Painovoima ja gravitaatiokenttä}

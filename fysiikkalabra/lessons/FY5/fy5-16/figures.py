@@ -211,7 +211,7 @@ def transducers():
     f.rect(436, 100, 8, 140, ALUMINIUM, INK, 2, 2)
     for r in (56, 86, 116):
         a = math.radians(32)
-        f.path(f"M{n(640 - r * math.cos(a))},{n(170 - r * math.sin(a))} A{r},{r} 0 0 0 {n(640 - r * math.cos(a))},{n(170 + r * math.sin(a))}",
+        f.path(f"M{n(626 - r * math.cos(a))},{n(170 - r * math.sin(a))} A{r},{r} 0 0 0 {n(626 - r * math.cos(a))},{n(170 + r * math.sin(a))}",
                stroke=COLD, w=3, extra='stroke-linecap="round"')
     f.tex(450, 26, r"\text{mikrofoni}", "middle")
     f.tex(372, 100, r"\text{magneetti}", "middle")

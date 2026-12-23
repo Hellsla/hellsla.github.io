@@ -308,11 +308,11 @@ def malli_laatikko():
             "tukivoima N alapinnasta ylös yhtä pitkänä. Jousen voima F oikean sivun keskeltä vaakasuoraan oikealle ja "
             "liukukitka F μ alapinnan vasemmasta kulmasta vasemmalle, yhtä pitkinä, noin kolmasosa painon pituudesta. "
             "Erillään sininen nopeusnuoli v oikealle. Nurkassa akselit x oikealle ja y ylös.")
-    bx, by, w, h = 300, 170, 140, 70
+    bx, by, w, h = 300, 170, 140, 79
     ground(f, 120, 500, by + h / 2)
     d = FBD(f, 110 / G, body=(bx, by, w, h), m=m, a=(0, 0))
     d.force("G", (0, -G), (bx, by), "gravity", lab=(26, -4))
-    d.force("N", (0, G), (bx + 14, by + h / 2), "normal", surface=0, lab=(-28, 8))     # ahead of the centre: balances the moment of the friction
+    d.force("N", (0, G), (bx + 12.1, by + h / 2), "normal", surface=0, lab=(-28, 8))   # ahead of the centre: balances the moment of the friction, 18 · 39,5 = 58,86 · 12,1
     d.force("F", (Fmu, 0), (bx + w / 2, by), "spring", lab=(10, -22))
     d.force("F_mu", (-Fmu, 0), (bx - w / 2, by + h / 2), "friction", surface=0, lab=(-8, 22))
     d.draw()

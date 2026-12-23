@@ -110,7 +110,7 @@ Etäisyys on kaavassa toisessa potenssissa. Kun etäisyys kaksinkertaistuu, voim
 ```pysahdy
 Kuvaajan mukaan voima on $417\,\mu\text{N}$, kun etäisyys on $4\,\text{m}$. Mikä se on, kun etäisyys on $8\,\text{m}$?
 ---
-Etäisyys kaksinkertaistuu, joten voima pienenee neljäsosaan: $417\,\mu\text{N} : 4 \approx 104\,\mu\text{N}$. Sama arvo näkyy kuvaajassa.
+Etäisyys kaksinkertaistuu, joten voima pienenee neljäsosaan: $417\,\mu\text{N} : 4 \approx 104\,\mu\text{N}$. Kuvaajasta luetaan noin $100\,\mu\text{N}$.
 ```
 
 ## Painovoima ja gravitaatiokenttä
