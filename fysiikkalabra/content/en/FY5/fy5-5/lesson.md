@@ -215,7 +215,7 @@ F = \gamma \frac{M m}{r^2}
 
 <!-- vaihe -->
 
-**Reasonableness.** With rounded numbers $7 \cdot 10^{-11} \cdot \tfrac{6 \cdot 10^{24} \cdot 7 \cdot 10^{22}}{(4 \cdot 10^{8})^2}\,\text{N} \approx 1.8 \cdot 10^{20}\,\text{N}$, so the order of magnitude is right. The force is enormous, but the acceleration of the Moon is still only $a = \tfrac{F}{m} \approx 2.7 \cdot 10^{-3}\,\text{m/s}^2$, because the mass of the Moon is large.
+**Reasonableness.** With rounded numbers $7 \cdot 10^{-11} \cdot \tfrac{6 \cdot 10^{24} \cdot 7 \cdot 10^{22}}{(4 \cdot 10^{8})^2}\,\text{N} \approx 1.8 \cdot 10^{20}\,\text{N}$, so the order of magnitude is right. The force is enormous, but the acceleration of the Moon is still only $a = \tfrac{F}{m} = \gamma \tfrac{M}{r^2} \approx 2.7 \cdot 10^{-3}\,\text{m/s}^2$, because the Moon is far from the Earth. The Moon's own mass cancels out.
 
 ## Common misconception
 "The Earth pulls the Moon harder than the Moon pulls the Earth, because the Earth is much bigger." Gravitation is an interaction, so by Newton's third law the forces are always equal and opposite. The difference in mass shows in the accelerations: the same force accelerates the lighter body more. Another common belief is that gravitation ends above the atmosphere. In fact it only weakens as the distance grows: for example, at a height of $300\,\text{km}$ the field strength is still about $8.9\,\text{m/s}^2$.

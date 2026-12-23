@@ -3,10 +3,10 @@
 // (density 3000 kg/m³, drawn to scale: 40 px per metre), so each attracts as if its mass were at its centre;
 // F = γ m1 m2 / r² on each body, towards the other (Newton III: F1 = F2); the accelerations a1 = F/m1 = γ m2/r² and
 // a2 = F/m2 = γ m1/r². The bodies are shown at one instant (they are not animated: at these accelerations they would
-// move at most about 0,3 mm in a minute), so there is no speed control. Above the bodies the forces (red, one shared
-// scale), below them the accelerations (orange, one shared scale); each scale is a 1-2-5 step chosen so that the
-// longer arrow is 52–130 px, and a bar at the top right shows it. Under the picture a graph of F against r collects a
-// point for every distance visited at the current masses (cleared when a mass changes or by the button).
+// move at most about 0,3 mm in a minute), so there is no speed control. The forces (red) start at the bodies, the accelerations
+// (orange) are below them. Each colour has one fixed scale for all masses and distances (the longest arrow: 10 t and 10 t at
+// 2,0 m), a bar at the top right shows it, and a very small value is drawn as the shortest arrow. Under the picture a graph of
+// F against r collects a point for every distance visited at the current masses (cleared when a mass changes or by the button).
 // simState: m1, m2 (t), r (m), F1, F2 (µN), a1, a2 (nm/s²), Fr2 (µN·m²), npts, uF (µN per bar), uA (nm/s² per bar).
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
@@ -60,8 +60,8 @@ new p5((p) => {
     lR.html(__('etaisyys', { r: tx(M.r, 1) }));
     readout.html(__('lukemat', { F1: sig(M.F1), F2: sig(M.F2), a1: sig(M.a1), a2: sig(M.a2) }));
     const fh = Math.round((narrow ? 15 : 13) * k), U = narrow ? 1.6 : 1;
-    // the scales follow the masses only, so an arrow shrinks when the distance grows: the longest arrows are those at r = 2,0 m
-    const near = (M.r / 2) ** 2, kF = FMAX / (Math.max(M.F1, M.F2) * near), kA = LMAX / (Math.max(M.a1, M.a2) * near);   // px per µN, px per nm/s²
+    // fixed scales: the longest arrows are those of two 10 t boulders at r = 2,0 m
+    const F10 = GAMMA * 1e4 * 1e4 / 4, kF = FMAX / (F10 * 1e6), kA = LMAX / (F10 / 1e4 * 1e9);   // px per µN, px per nm/s²
     const uF = unit(kF), uA = unit(kA);
     window.simState = state(M, null, uF, uA);
     labels = [];
@@ -112,7 +112,7 @@ new p5((p) => {
     rock(x1, cy, R1, 1); rock(x2, cy, R2, 2);
     // forces: each starts at its body's centre line and is drawn over the rocks, F1 a little above it and F2 below (teacher B 815);
     // a very small force still gets a short arrow, so its direction shows
-    const LF1 = M.F1 * kF, LF2 = M.F2 * kF, D1 = Math.max(LF1, 8 * U), D2 = Math.max(LF2, 8 * U);
+    const LF1 = M.F1 * kF, LF2 = M.F2 * kF, D1 = Math.max(LF1, 3 * U), D2 = Math.max(LF2, 3 * U);
     window.simState.LF = LF1;
     lab('$m_1$', Math.min(x1 - R1, x2 - D2) - 6 * U, cy + fh * 0.35, 'r', fh, [255, 255, 255]);
     lab('$m_2$', Math.max(x2 + R2, x1 + D1) + 6 * U, cy + fh * 0.35, 'l', fh, [255, 255, 255]);
@@ -127,8 +127,8 @@ new p5((p) => {
     // accelerations: from below each centre, towards the other body, the same scale
     const LA1 = M.a1 * kA, LA2 = M.a2 * kA;
     guide(x1, cy + R1, L.yA1); guide(x2, cy + R2, L.yA2);
-    arrow(x1, L.yA1, x1 + Math.max(LA1, 8 * U), L.yA1, ORANGE, 2.6 * U, 10 * U, true);
-    arrow(x2, L.yA2, x2 - Math.max(LA2, 8 * U), L.yA2, ORANGE, 2.6 * U, 10 * U, true);
+    arrow(x1, L.yA1, x1 + Math.max(LA1, 3 * U), L.yA1, ORANGE, 2.6 * U, 10 * U, true);
+    arrow(x2, L.yA2, x2 - Math.max(LA2, 3 * U), L.yA2, ORANGE, 2.6 * U, 10 * U, true);
     lab('$\\overline{a}_1$', x1 - 8 * U, L.yA1 + fh * 0.35, 'r', fh, [255, 192, 120]);
     lab('$\\overline{a}_2$', x2 + 8 * U, L.yA2 + fh * 0.35, 'l', fh, [255, 192, 120]);
     // the distance between the centres
