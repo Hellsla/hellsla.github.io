@@ -1,0 +1,317 @@
+diff --git a/fysiikkalabra/content/en/FY6/fy6-12/exercises/exercises.json b/fysiikkalabra/content/en/FY6/fy6-12/exercises/exercises.json
+index 953c0276..f8462c9c 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-12/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY6/fy6-12/exercises/exercises.json
+@@ -376,7 +376,7 @@
+     {
+       "id": "fy6-12-L3-05",
+       "level": 3,
+-      "text": "The kinetic energies of the electrons in an electron beam vary. The distribution is studied with a retarding voltage: the electrons arrive at a grid whose potential is lower than that of the source by $U_\\text{r}$, so an electron gets through the grid only if its kinetic energy is at least $eU_\\text{r}$. The share of the electrons that get through is measured at different retarding voltages. The values in the table are example data.\n\nUse the values $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$ and $m = 9.109 \\cdot 10^{-31}\\,\\text{kg}$. The speeds are so small compared with the speed of light that the expression $\\tfrac{1}{2}mv^2$ holds.\n\na) What share of the electrons has a kinetic energy of at least $40\\,\\text{eV}$ but less than $60\\,\\text{eV}$? Justify.\n\nb) Calculate the shares for each $20\\,\\text{eV}$ energy interval and estimate the mean kinetic energy of the electrons, assuming that the energy of the electrons of each interval is at the midpoint of the interval.\n\nc) Calculate the speed that corresponds to this mean kinetic energy.\n\nd) Justify briefly why the result of part b) is an estimate and not an exact value.\n\nThe answer box takes the speed of part c).",
++      "text": "The kinetic energies of the electrons in an electron beam vary. The distribution is studied with a retarding voltage: the electrons arrive at a grid, that is, a thin metal mesh, whose potential is lower than that of the source by $U_\\text{r}$, so an electron gets through the grid only if its kinetic energy is at least $eU_\\text{r}$. The share of the electrons that get through is measured at different retarding voltages. The values in the table are example data.\n\nUse the values $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$ and $m = 9.109 \\cdot 10^{-31}\\,\\text{kg}$. The speeds are so small compared with the speed of light that the expression $\\tfrac{1}{2}mv^2$ holds.\n\na) What share of the electrons has a kinetic energy of at least $40\\,\\text{eV}$ but less than $60\\,\\text{eV}$? Justify.\n\nb) Calculate the shares for each $20\\,\\text{eV}$ energy interval and estimate the mean kinetic energy of the electrons, assuming that the energy of the electrons of each interval is at the midpoint of the interval.\n\nc) Calculate the speed that corresponds to this mean kinetic energy.\n\nd) Justify briefly why the result of part b) is an estimate and not an exact value.\n\nThe answer box takes the speed of part c).",
+       "kind": [
+         "data",
+         "model",
+diff --git a/fysiikkalabra/content/en/FY6/fy6-15/exercises/solutions.md b/fysiikkalabra/content/en/FY6/fy6-15/exercises/solutions.md
+index 712184ed..c4f26a1c 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-15/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY6/fy6-15/exercises/solutions.md
+@@ -101,7 +101,7 @@ $I_\text{D} = 1000\,\text{V} : 25\,\text{k}\Omega = 40\,\text{mA}$
+ 
+ The current $I_\text{C}$ is given with two significant figures like the resistance $1.6\,\text{k}\Omega$. By the current, from the smallest to the greatest, the order is A, B, D, C.
+ 
+-By the voltage the order would be different, A, B and C, D: the voltage of situation D, $1000\,\text{V}$, is the greatest, but the small resistance of a wet hand makes the current of situation C the greatest.
++By the voltage the order would be different: first A, then B and C, which have the same voltage, and last D. The voltage of situation D, $1000\,\text{V}$, is the greatest, but the small resistance of a wet hand makes the current of situation C the greatest.
+ 
+ The resistance alone does not decide either: the resistance of situation A is smaller than those of situations B and D, but its voltage is so small that the current remains the smallest.
+ 
+diff --git a/fysiikkalabra/content/en/FY6/fy6-15/inquiry.json b/fysiikkalabra/content/en/FY6/fy6-15/inquiry.json
+index cddebff4..aad4598a 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-15/inquiry.json
++++ b/fysiikkalabra/content/en/FY6/fy6-15/inquiry.json
+@@ -262,7 +262,7 @@
+           "feedback": "You used the formula $U^2 : R$ with the mains voltage. The voltage across the extension cord is not $230\\,\\text{V}$ but only a few volts. Calculate the current in the cord from the powers of the devices and use the formula $P = RI^2$."
+         }
+       ],
+-      "solution": "**Given:** powers $P_1 = 2.0\\,\\text{kW}$ and $P_2 = 1.4\\,\\text{kW}$, voltage $U = 230\\,\\text{V}$, resistance of the extension cord $R = 0.60\\,\\Omega$\n\n**Find:** the thermal power $P_\\text{c}$ produced in the extension cord\n\n**Principle:** The devices are in parallel at the end of the extension cord, so the sum of their currents flows through the cord, and it is obtained from the total power. In the resistance of the cord, electrical energy is transformed into internal energy at the rate $RI^2$. By the assumption, the small voltage drop in the cord does not change the currents of the devices.\n\n**Formula:** $I = \\dfrac{P_1 + P_2}{U}$ and $P_\\text{c} = RI^2$, so $P_\\text{c} = R\\left(\\dfrac{P_1 + P_2}{U}\\right)^2$\n\n**Conversions:** $P_1 + P_2 = 2.0\\,\\text{kW} + 1.4\\,\\text{kW} = 3.4\\,\\text{kW} = 3.4 \\cdot 1000\\,\\text{W} = 3400\\,\\text{W}$\n\n**Substitution:** $I = \\dfrac{3400\\,\\text{W}}{230\\,\\text{V}} = 14.78\\,\\text{A}$ and $P_\\text{c} = 0.60\\,\\Omega \\cdot (14.78\\,\\text{A})^2 = 131.1\\,\\text{W}$\n\n**Answer:** $130\\,\\text{W}$, two significant figures like the resistance $0.60\\,\\Omega$ and the powers.\n\n**Reasonableness:** The current $14.8\\,\\text{A}$ is below $16\\,\\text{A}$, so the fuse does not trip, but the cord heats with a power of $130\\,\\text{W}$. The voltage across the cord is $0.60\\,\\Omega \\cdot 14.8\\,\\text{A} \\approx 8.9\\,\\text{V}$, small compared with $230\\,\\text{V}$, so the assumption holds. Wound on a reel, a cord cannot cool, so on a building site the cord is unwound from the reel completely."
++      "solution": "**Given:** powers $P_1 = 2.0\\,\\text{kW}$ and $P_2 = 1.4\\,\\text{kW}$, voltage $U = 230\\,\\text{V}$, resistance of the extension cord $R = 0.60\\,\\Omega$\n\n**Find:** the thermal power $P_\\text{c}$ produced in the extension cord\n\n**Principle:** The devices are in parallel at the end of the extension cord, so the sum of their currents flows through the cord, and it is obtained from the total power. In the resistance of the cord, electrical energy is transformed into internal energy at the rate $RI^2$. By the assumption, the small voltage drop in the cord does not change the currents of the devices.\n\n**Formula:** $I = \\dfrac{P_1 + P_2}{U}$ and $P_\\text{c} = RI^2$, so $P_\\text{c} = R\\left(\\dfrac{P_1 + P_2}{U}\\right)^2$\n\n**Conversions:** $P_1 + P_2 = 2.0\\,\\text{kW} + 1.4\\,\\text{kW} = 3.4\\,\\text{kW} = 3.4 \\cdot 1000\\,\\text{W} = 3400\\,\\text{W}$\n\n**Substitution:** $I = \\dfrac{3400\\,\\text{W}}{230\\,\\text{V}} = 14.78\\,\\text{A}$ and $P_\\text{c} = 0.60\\,\\Omega \\cdot (14.78\\,\\text{A})^2 = 131.1\\,\\text{W}$\n\n**Answer:** $130\\,\\text{W}$, two significant figures like the resistance $0.60\\,\\Omega$ and the powers.\n\n**Reasonableness:** The current $14.8\\,\\text{A}$ is below $16\\,\\text{A}$, so the fuse does not trip, but the cord heats with a power of $130\\,\\text{W}$. The voltage across the cord is $0.60\\,\\Omega \\cdot 14.8\\,\\text{A} \\approx 8.9\\,\\text{V}$, small compared with $230\\,\\text{V}$, so the assumption holds. Wound on a reel, a cord cannot cool, so on a building site the cord must be unwound from the reel completely."
+     },
+     {
+       "id": "harjoitukset",
+diff --git a/fysiikkalabra/content/en/FY6/fy6-15/lesson.md b/fysiikkalabra/content/en/FY6/fy6-15/lesson.md
+index c9fcf1cf..b1d94850 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-15/lesson.md
++++ b/fysiikkalabra/content/en/FY6/fy6-15/lesson.md
+@@ -110,7 +110,7 @@ It compares the current in the line conductor and in the neutral conductor. When
+ The plastic sheath of cables, the body of a plug and the insulators of high-voltage lines separate the live parts from people. Every insulator, however, withstands only an electric field of a certain size. When the field exceeds the **dielectric strength** of the insulator, the insulator starts to conduct and a spark discharges through it (chapter *The capacitor and its energy*). In a uniform field, an insulating layer of thickness $d$ withstands a voltage $E_\text{max} d$. A larger voltage therefore needs a thicker insulator or a longer air gap, and the insulator must be intact: a crack, moisture or dirt weakens the insulation.
+ 
+ ### High-voltage lines and step voltage
+-Electricity is transmitted from power plants at a high voltage, in the national grid as much as $400\,\text{kV}$, because for the same power a high voltage means a small current and thus small thermal losses $RI^2$ in the lines. High-voltage conductors are bare, and they are insulated by the surrounding air. The dielectric strength of air is about $3\,\text{MV/m}$, so you do not need to touch a conductor to get a shock: an electric arc can jump from the conductor to an object brought near it, such as the boom of a crane, a fishing rod or the string of a kite. The voltage of the overhead line of trains is $25\,\text{kV}$, so you must not climb on the roof of the carriages.
++Electricity is transmitted from power plants at a high voltage, in the national grid as much as $400\,\text{kV}$, because for the same power a high voltage means a small current and thus small thermal losses $RI^2$ in the lines. High-voltage conductors are bare, and they are insulated by the surrounding air. The dielectric strength of air is about $3\,\text{MV/m}$, so you do not need to touch a conductor to get a shock: an electric arc can jump from the conductor to an object brought near it, such as the boom of a crane, a fishing rod or the string of a kite. The voltage of the overhead line of trains, which runs above the track, is $25\,\text{kV}$, so you must not climb on the roof of the carriages.
+ 
+ A bird can sit on a bare conductor because both its feet are at almost the same potential: the potential difference between the feet is very small, so only a very small current flows through the bird. The danger arises when a body connects two points at different potentials, for example a conductor and the ground.
+ 
+diff --git a/fysiikkalabra/content/en/FY6/fy6-2/inquiry.json b/fysiikkalabra/content/en/FY6/fy6-2/inquiry.json
+index e0557bd8..6c5963a1 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-2/inquiry.json
++++ b/fysiikkalabra/content/en/FY6/fy6-2/inquiry.json
+@@ -335,7 +335,7 @@
+       "criteria": [
+         "I said that the reading of the ammeter was the same in both series places, and explained it by the fact that charge does not disappear.",
+         "I gave the readings of the voltmeter in parallel ($1.50\\,\\text{V}$, the lamp is lit) and in series ($4.50\\,\\text{V}$, the lamp goes out).",
+-        "I explained that the large resistance of the voltmeter stops the current in series and the small resistance of the ammeter bypasses the lamp in parallel.",
++        "I explained that the large resistance of the voltmeter stops the current in series and because of the small resistance of an ammeter connected in parallel, the current bypasses the lamp.",
+         "I stated that the readings are values of the model."
+       ]
+     },
+diff --git a/fysiikkalabra/content/en/FY6/fy6-9/exercises/solutions.md b/fysiikkalabra/content/en/FY6/fy6-9/exercises/solutions.md
+index 45a5ca67..5b783424 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-9/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY6/fy6-9/exercises/solutions.md
+@@ -259,7 +259,7 @@ If a cell is damaged and a short circuit forms inside it, the current passes thr
+ 
+ The battery heats up strongly and may catch fire. A person who is present notices the heating in time and can unplug the charger, if that can be done safely.
+ 
+-A non-combustible surface does not catch fire from a battery that heats up. As a third example, a cold battery is typically not charged; this solution does not claim a reason for it as the source's reason, and it lies outside the physics of this chapter.
++A non-combustible surface does not catch fire from a battery that heats up. As a third example, a cold battery is typically not charged; no reason is given for this, because it lies outside the physics of this chapter.
+ **Answer:** $4.2\,\text{h}$ is the shortest charging time. The energy of the battery is $504\,\text{Wh} \approx 0.50\,\text{kWh}$, that is, $1.8\,\text{MJ}$. The results have two significant figures like the voltage $36\,\text{V}$ and the capacity $14\,\text{Ah}$.
+ **Reasonableness:** The same time follows by another route: the charging current would be $I = 120\,\text{W} : 36\,\text{V} \approx 3.33\,\text{A}$, and $t = 14\,\text{Ah} : 3.33\,\text{A} \approx 4.2\,\text{h}$.
+ 
+diff --git a/fysiikkalabra/content/en/FY6/fy6-9/inquiry.json b/fysiikkalabra/content/en/FY6/fy6-9/inquiry.json
+index 833a9f40..4d76a373 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-9/inquiry.json
++++ b/fysiikkalabra/content/en/FY6/fy6-9/inquiry.json
+@@ -211,7 +211,7 @@
+       "type": "experiment",
+       "title": "Experiment 3: fast charging and losses",
+       "optional": true,
+-      "intro": "Charge the cell from empty to full with different charger voltages. The duration of charging is $4.0$ hours, so the cell has time to fill, and the resistance stays constant; change only the voltage of the charger between $4.4$ and $5.0\\,\\text{V}$. Record the charging time, the energy delivered by the charger and the efficiency. Every time the same energy is stored in the cell, $7.6\\,\\text{Wh}$. What does faster charging cost?",
++      "intro": "Charge the cell from empty to full with different charger voltages. The duration of charging is $4.0$ hours, so the cell has time to fill, and the resistance stays constant; change only the voltage of the charger between $4.4$ and $5.0\\,\\text{V}$. Record the charging time, the energy delivered by the charger and the efficiency. Every time the same energy is stored in the cell, $7.6\\,\\text{Wh}$. What is the downside of faster charging?",
+       "initial": {
+         "t": 4.0,
+         "Ulat": 4.4,
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-12/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-12/exercises/exercises.json
+index f0df95b4..5cb57de2 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-12/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-12/exercises/exercises.json
+@@ -376,7 +376,7 @@
+     {
+       "id": "fy6-12-L3-05",
+       "level": 3,
+-      "text": "Elektronisuihkun elektronien liike-energiat vaihtelevat. Jakaumaa tutkitaan vastajännitteellä. Elektronit saapuvat hilalle, jonka potentiaali on $U_\\text{v}$ verran pienempi kuin lähteen. Elektroni pääsee hilan läpi vain, jos sen liike-energia on vähintään $eU_\\text{v}$. Läpi päässeiden elektronien osuus mitataan eri vastajännitteillä. Taulukon arvot ovat esimerkkiaineistoa.\n\nKäytä arvoja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja $m = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$. Nopeudet ovat niin pieniä valon nopeuteen verrattuna, että lauseke $\\tfrac{1}{2}mv^2$ pätee.\n\na) Kuinka suuri osuus elektroneista on liike-energialtaan vähintään $40\\,\\text{eV}$ mutta alle $60\\,\\text{eV}$? Perustele.\n\nb) Laske osuudet jokaiselle $20\\,\\text{eV}$:n energiavälille. Arvioi elektronien keskimääräinen liike-energia. Oleta, että jokaisen välin elektronien energia on välin keskikohdassa.\n\nc) Laske nopeus, joka vastaa tätä keskimääräistä liike-energiaa.\n\nd) Perustele lyhyesti, miksi kohdan b) tulos on arvio eikä tarkka arvo.\n\nVastauslaatikkoon tulee kohdan c) nopeus.",
++      "text": "Elektronisuihkun elektronien liike-energiat vaihtelevat. Jakaumaa tutkitaan vastajännitteellä. Elektronit saapuvat hilalle eli ohuelle metalliverkolle, jonka potentiaali on $U_\\text{v}$ verran pienempi kuin lähteen. Elektroni pääsee hilan läpi vain, jos sen liike-energia on vähintään $eU_\\text{v}$. Läpi päässeiden elektronien osuus mitataan eri vastajännitteillä. Taulukon arvot ovat esimerkkiaineistoa.\n\nKäytä arvoja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja $m = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$. Nopeudet ovat niin pieniä valon nopeuteen verrattuna, että lauseke $\\tfrac{1}{2}mv^2$ pätee.\n\na) Kuinka suuri osuus elektroneista on liike-energialtaan vähintään $40\\,\\text{eV}$ mutta alle $60\\,\\text{eV}$? Perustele.\n\nb) Laske osuudet jokaiselle $20\\,\\text{eV}$:n energiavälille. Arvioi elektronien keskimääräinen liike-energia. Oleta, että jokaisen välin elektronien energia on välin keskikohdassa.\n\nc) Laske nopeus, joka vastaa tätä keskimääräistä liike-energiaa.\n\nd) Perustele lyhyesti, miksi kohdan b) tulos on arvio eikä tarkka arvo.\n\nVastauslaatikkoon tulee kohdan c) nopeus.",
+       "kind": [
+         "data",
+         "model",
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/solutions.md
+index 27050ae5..e83e633b 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/solutions.md
+@@ -85,7 +85,7 @@ $I_\text{D} = 1000\,\text{V} : 25\,\text{k}\Omega = 40\,\text{mA}$
+ 
+ Virta $I_\text{C}$ on ilmoitettu kahdella merkitsevällä numerolla, kuten resistanssi $1{,}6\,\text{k}\Omega$. Virran mukaan pienimmästä suurimpaan järjestys on A, B, D, C.
+ 
+-Jännitteen mukaan järjestys olisi eri, A, B ja C, D. Tilanteen D jännite $1000\,\text{V}$ on suurin, mutta märän käden pieni resistanssi tekee tilanteen C virrasta suurimman. Pelkkä resistanssikaan ei ratkaise. Tilanteen A resistanssi on pienempi kuin tilanteiden B ja D, mutta sen jännite on niin pieni, että virta jää pienimmäksi.
++Jännitteen mukaan järjestys olisi eri: ensin A, sitten B ja C, joiden jännite on sama, ja viimeisenä D. Tilanteen D jännite $1000\,\text{V}$ on suurin, mutta märän käden pieni resistanssi tekee tilanteen C virrasta suurimman. Pelkkä resistanssikaan ei ratkaise. Tilanteen A resistanssi on pienempi kuin tilanteiden B ja D, mutta sen jännite on niin pieni, että virta jää pienimmäksi.
+ 
+ Tilanteen A virta ylittää vain tuntokynnyksen eli rajan, jolla virran vasta tuntee. Tilanteen B virta jää näillä arvoilla alle irrottamiskynnyksen $10\,\text{mA}$. Kenkiä ei kuitenkaan voi pitää sähköiskulta suojaavina. Märkä lattia, vaurioitunut kenkä tai samanaikainen hanan kosketus ohittaa ne. Mitään virtaa ei voi pitää varmasti turvallisena.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-15/inquiry.json b/fysiikkalabra/content/fi-easy/FY6/fy6-15/inquiry.json
+index f74f8612..6d40f827 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-15/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-15/inquiry.json
+@@ -262,7 +262,7 @@
+           "feedback": "Käytit kaavaa $U^2 : R$ verkkojännitteellä. Jatkojohdon yli ei ole $230\\,\\text{V}$, vaan vain muutama voltti. Laske johdon virta laitteiden tehoista ja käytä kaavaa $P = RI^2$."
+         }
+       ],
+-      "solution": "**Annettu:** tehot $P_1 = 2{,}0\\,\\text{kW}$ ja $P_2 = 1{,}4\\,\\text{kW}$, jännite $U = 230\\,\\text{V}$, jatkojohdon resistanssi $R = 0{,}60\\,\\Omega$\n\n**Kysytty:** jatkojohdossa syntyvä lämpöteho $P_\\text{j}$\n\n**Periaate:** Laitteet ovat jatkojohdon päässä rinnan. Johdon läpi kulkee siis niiden virtojen summa, joka saadaan yhteistehosta. Johdon resistanssissa sähköenergia muuttuu sisäenergiaksi teholla $RI^2$. Oletuksen mukaan johdon pieni jännitehäviö ei muuta laitteiden virtoja.\n\n**Kaava:** $I = \\dfrac{P_1 + P_2}{U}$ ja $P_\\text{j} = RI^2$, joten $P_\\text{j} = R\\left(\\dfrac{P_1 + P_2}{U}\\right)^2$\n\n**Muunnokset:** $P_1 + P_2 = 2{,}0\\,\\text{kW} + 1{,}4\\,\\text{kW} = 3{,}4\\,\\text{kW} = 3{,}4 \\cdot 1000\\,\\text{W} = 3400\\,\\text{W}$\n\n**Sijoitus:** $I = \\dfrac{3400\\,\\text{W}}{230\\,\\text{V}} = 14{,}78\\,\\text{A}$ ja $P_\\text{j} = 0{,}60\\,\\Omega \\cdot (14{,}78\\,\\text{A})^2 = 131{,}1\\,\\text{W}$\n\n**Vastaus:** $130\\,\\text{W}$, kaksi merkitsevää numeroa kuten resistanssissa $0{,}60\\,\\Omega$ ja tehoissa.\n\n**Järkevyys:** Virta $14{,}8\\,\\text{A}$ on alle $16\\,\\text{A}$, joten sulake ei laukea. Johto kuitenkin lämpenee $130\\,\\text{W}$:n teholla. Johdon jännite on $0{,}60\\,\\Omega \\cdot 14{,}8\\,\\text{A} \\approx 8{,}9\\,\\text{V}$, pieni verrattuna $230\\,\\text{V}$:iin, joten oletus pitää. Kelalle rullattuna johto ei pääse jäähtymään, joten työmaalla johto puretaan kelalta kokonaan."
++      "solution": "**Annettu:** tehot $P_1 = 2{,}0\\,\\text{kW}$ ja $P_2 = 1{,}4\\,\\text{kW}$, jännite $U = 230\\,\\text{V}$, jatkojohdon resistanssi $R = 0{,}60\\,\\Omega$\n\n**Kysytty:** jatkojohdossa syntyvä lämpöteho $P_\\text{j}$\n\n**Periaate:** Laitteet ovat jatkojohdon päässä rinnan. Johdon läpi kulkee siis niiden virtojen summa, joka saadaan yhteistehosta. Johdon resistanssissa sähköenergia muuttuu sisäenergiaksi teholla $RI^2$. Oletuksen mukaan johdon pieni jännitehäviö ei muuta laitteiden virtoja.\n\n**Kaava:** $I = \\dfrac{P_1 + P_2}{U}$ ja $P_\\text{j} = RI^2$, joten $P_\\text{j} = R\\left(\\dfrac{P_1 + P_2}{U}\\right)^2$\n\n**Muunnokset:** $P_1 + P_2 = 2{,}0\\,\\text{kW} + 1{,}4\\,\\text{kW} = 3{,}4\\,\\text{kW} = 3{,}4 \\cdot 1000\\,\\text{W} = 3400\\,\\text{W}$\n\n**Sijoitus:** $I = \\dfrac{3400\\,\\text{W}}{230\\,\\text{V}} = 14{,}78\\,\\text{A}$ ja $P_\\text{j} = 0{,}60\\,\\Omega \\cdot (14{,}78\\,\\text{A})^2 = 131{,}1\\,\\text{W}$\n\n**Vastaus:** $130\\,\\text{W}$, kaksi merkitsevää numeroa kuten resistanssissa $0{,}60\\,\\Omega$ ja tehoissa.\n\n**Järkevyys:** Virta $14{,}8\\,\\text{A}$ on alle $16\\,\\text{A}$, joten sulake ei laukea. Johto kuitenkin lämpenee $130\\,\\text{W}$:n teholla. Johdon jännite on $0{,}60\\,\\Omega \\cdot 14{,}8\\,\\text{A} \\approx 8{,}9\\,\\text{V}$, pieni verrattuna $230\\,\\text{V}$:iin, joten oletus pitää. Kelalle rullattuna johto ei pääse jäähtymään, joten työmaalla johto pitää vetää kelalta kokonaan auki."
+     },
+     {
+       "id": "harjoitukset",
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-15/lesson.md b/fysiikkalabra/content/fi-easy/FY6/fy6-15/lesson.md
+index ce2d303a..c8398b58 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-15/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-15/lesson.md
+@@ -118,7 +118,7 @@ Johtojen muovikuori, pistotulpan runko ja suurjännitejohtojen eristimet erottav
+ Tasaisessa kentässä eristekerros, jonka paksuus on $d$, kestää jännitteen $E_\text{max} d$. Siksi suurempi jännite vaatii paksumman eristeen tai pidemmän ilmavälin. Eristeen pitää myös olla ehjä: halkeama, kosteus tai lika heikentää eristystä.
+ 
+ ### Suurjännitejohdot ja askeljännite
+-Sähkö siirretään voimalaitoksilta suurella jännitteellä, kantaverkossa jopa $400\,\text{kV}$:lla. Samalla teholla suuri jännite tarkoittaa pientä virtaa, ja siksi johdoissa syntyy vain pieniä lämpöhäviöitä $RI^2$. Suurjännitejohtimet ovat paljaita, ja niitä eristää ympäröivä ilma. Ilman läpilyöntilujuus on noin $3\,\text{MV/m}$. Siksi johdinta ei tarvitse koskettaa, jotta saa iskun: valokaari voi hypätä johtimesta lähelle tuotuun esineeseen. Esine voi olla esimerkiksi nostokoneen puomi, onkivapa tai leijan naru. Junien ajojohdossa jännite on $25\,\text{kV}$, joten vaunujen katolle ei kiivetä.
++Sähkö siirretään voimalaitoksilta suurella jännitteellä, kantaverkossa jopa $400\,\text{kV}$:lla. Samalla teholla suuri jännite tarkoittaa pientä virtaa, ja siksi johdoissa syntyy vain pieniä lämpöhäviöitä $RI^2$. Suurjännitejohtimet ovat paljaita, ja niitä eristää ympäröivä ilma. Ilman läpilyöntilujuus on noin $3\,\text{MV/m}$. Siksi johdinta ei tarvitse koskettaa, jotta saa iskun: valokaari voi hypätä johtimesta lähelle tuotuun esineeseen. Esine voi olla esimerkiksi nostokoneen puomi, onkivapa tai leijan naru. Junien ajojohdossa, joka kulkee radan yläpuolella, jännite on $25\,\text{kV}$, joten vaunujen katolle ei saa kiivetä.
+ 
+ Lintu voi istua paljaalla johtimella, koska sen molemmat jalat ovat lähes samassa potentiaalissa. Potentiaali tarkoittaa tässä sitä, kuinka suuri jännite paikassa on maahan verrattuna. Jalkojen välinen potentiaaliero on hyvin pieni. Siksi linnun kautta kulkee vain erittäin pieni virta. Vaara syntyy, kun keho yhdistää kaksi kohtaa, joiden potentiaali on eri. Tällainen yhdistelmä on esimerkiksi johdin ja maa.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-2/inquiry.json b/fysiikkalabra/content/fi-easy/FY6/fy6-2/inquiry.json
+index 6ab41e3e..cec0cc88 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-2/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-2/inquiry.json
+@@ -335,7 +335,7 @@
+       "criteria": [
+         "Kerroin, että virtamittarin lukema oli molemmissa sarjapaikoissa sama. Selitin sen sillä, ettei varausta katoa.",
+         "Kerroin jännitemittarin lukemat rinnalla ($1{,}50\\,\\text{V}$, lamppu palaa) ja sarjassa ($4{,}50\\,\\text{V}$, lamppu sammuu).",
+-        "Selitin, että jännitemittarin suuri resistanssi pysäyttää virran sarjassa. Selitin myös, että virtamittarin pieni resistanssi ohittaa lampun rinnalla.",
++        "Selitin, että jännitemittarin suuri resistanssi pysäyttää virran sarjassa. Selitin myös, että rinnalle kytketyn virtamittarin pienen resistanssin takia virta ohittaa lampun.",
+         "Totesin, että lukemat ovat mallin arvoja."
+       ]
+     },
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json
+index 34a58a43..71179209 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json
+@@ -83,7 +83,7 @@
+       "id": "fy6-4-L1-07",
+       "level": 1,
+       "core": true,
+-      "text": "Ideaaliseen paristoon (sen jännite ei laske, vaikka virta kasvaa) on kytketty kaksi samanlaista lamppua rinnan. Sitten paristoon kytketään vielä kolmas samanlainen lamppu rinnan kahden ensimmäisen kanssa. Mitä tapahtuu kytkennän kokonaisresistanssille ja paristosta lähtevälle virralle?",
++      "text": "Ihanteelliseen paristoon (sen jännite ei laske, vaikka virta kasvaa) on kytketty kaksi samanlaista lamppua rinnan. Sitten paristoon kytketään vielä kolmas samanlainen lamppu rinnan kahden ensimmäisen kanssa. Mitä tapahtuu kytkennän kokonaisresistanssille ja paristosta lähtevälle virralle?",
+       "kind": [
+         "concept"
+       ],
+@@ -106,7 +106,7 @@
+         },
+         {
+           "text": "Resistanssi pienenee ja virta pienenee, koska paristo joutuu syöttämään useampaa lamppua.",
+-          "feedback": "Resistanssi todella pienenee. Ohmin lain $I = U : R$ mukaan virta kuitenkin kasvaa, kun jännite pysyy samana ja resistanssi pienenee. Ideaalisen pariston jännite ei laske, vaikka kuormitus kasvaa."
++          "feedback": "Resistanssi todella pienenee. Ohmin lain $I = U : R$ mukaan virta kuitenkin kasvaa, kun jännite pysyy samana ja resistanssi pienenee. Ihanteellisen pariston jännite ei laske, vaikka kuormitus kasvaa."
+         }
+       ]
+     },
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-9/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY6/fy6-9/exercises/solutions.md
+index a0301335..bbce3708 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-9/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-9/exercises/solutions.md
+@@ -224,7 +224,7 @@ Toinen tyypillinen ohje on, että akkua ladataan, kun joku on paikalla, ja palam
+ 
+ Oikosulku tarkoittaa, että virta pääsee kulkemaan hyvin pienen resistanssin läpi. Jos kenno on vaurioitunut, sen sisälle voi syntyä oikosulku. Silloin varastoitunut energia muuttuu nopeasti sisäenergiaksi. Akku kuumenee voimakkaasti ja voi syttyä. Kun ihminen on paikalla, hän huomaa kuumenemisen ajoissa.
+ 
+-Hän voi irrottaa laturin, jos se onnistuu turvallisesti. Palamaton alusta ei syty, vaikka akku kuumenee. Kolmas esimerkki: kylmää akkua ei tyypillisesti ladata. Sen syytä ei tässä väitetä aineiston syyksi, ja se jää tämän luvun fysiikan ulkopuolelle.
++Hän voi irrottaa laturin, jos se onnistuu turvallisesti. Palamaton alusta ei syty, vaikka akku kuumenee. Kolmas esimerkki: kylmää akkua ei tyypillisesti ladata. Syytä tähän ei anneta, koska se jää tämän luvun fysiikan ulkopuolelle.
+ **Vastaus:** $4{,}2\,\text{h}$ on lyhin latausaika. Akun energia on $504\,\text{Wh} \approx 0{,}50\,\text{kWh}$ eli $1{,}8\,\text{MJ}$. Tuloksissa on kaksi merkitsevää numeroa kuten jännitteessä $36\,\text{V}$ ja kapasiteetissa $14\,\text{Ah}$.
+ **Järkevyys:** Sama aika saadaan toista reittiä. Latausvirta olisi $I = 120\,\text{W} : 36\,\text{V} \approx 3{,}33\,\text{A}$, ja $t = 14\,\text{Ah} : 3{,}33\,\text{A} \approx 4{,}2\,\text{h}$. Energia $504\,\text{Wh}$ riittäisi $1000\,\text{W}$:n vedenkeittimelle noin puoleksi tunniksi, koska $504\,\text{Wh} : 1000\,\text{W} \approx 0{,}50\,\text{h}$. Sähköpyörän akku ladataan tavallisesti muutamassa tunnissa, joten suuruusluokka on oikea.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-9/inquiry.json b/fysiikkalabra/content/fi-easy/FY6/fy6-9/inquiry.json
+index 198b6987..14c61925 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-9/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-9/inquiry.json
+@@ -211,7 +211,7 @@
+       "type": "experiment",
+       "title": "Koe 3: pikalataus ja häviöt",
+       "optional": true,
+-      "intro": "Lataa kenno tyhjästä täyteen eri laturin jännitteillä. Latauksen kesto on $4{,}0$ tuntia, jolloin kenno ehtii täyttyä. Resistanssi pysyy samana. Muuta vain laturin jännitettä välillä $4{,}4$–$5{,}0\\,\\text{V}$. Kirjaa latausaika, laturin antama energia ja hyötysuhde. Kennoon varastoituu joka kerta sama energia, $7{,}6\\,\\text{Wh}$. Mitä nopeampi lataus maksaa?",
++      "intro": "Lataa kenno tyhjästä täyteen eri laturin jännitteillä. Latauksen kesto on $4{,}0$ tuntia, jolloin kenno ehtii täyttyä. Resistanssi pysyy samana. Muuta vain laturin jännitettä välillä $4{,}4$–$5{,}0\\,\\text{V}$. Kirjaa latausaika, laturin antama energia ja hyötysuhde. Kennoon varastoituu joka kerta sama energia, $7{,}6\\,\\text{Wh}$. Mitä haittaa nopeammasta latauksesta on?",
+       "initial": {
+         "t": 4.0,
+         "Ulat": 4.4,
+diff --git a/fysiikkalabra/content/fi/FY6/fy6-12/exercises/exercises.json b/fysiikkalabra/content/fi/FY6/fy6-12/exercises/exercises.json
+index d7bad653..dd062083 100644
+--- a/fysiikkalabra/content/fi/FY6/fy6-12/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY6/fy6-12/exercises/exercises.json
+@@ -376,7 +376,7 @@
+     {
+       "id": "fy6-12-L3-05",
+       "level": 3,
+-      "text": "Elektronisuihkun elektronien liike-energiat vaihtelevat. Jakaumaa tutkitaan vastajännitteellä: elektronit saapuvat hilalle, jonka potentiaali on $U_\\text{v}$ verran pienempi kuin lähteen, joten elektroni pääsee hilan läpi vain, jos sen liike-energia on vähintään $eU_\\text{v}$. Läpi päässeiden elektronien osuus mitataan eri vastajännitteillä. Taulukon arvot ovat esimerkkiaineistoa.\n\nKäytä arvoja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja $m = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$. Nopeudet ovat niin pieniä valon nopeuteen verrattuna, että lauseke $\\tfrac{1}{2}mv^2$ pätee.\n\na) Kuinka suuri osuus elektroneista on liike-energialtaan vähintään $40\\,\\text{eV}$ mutta alle $60\\,\\text{eV}$? Perustele.\n\nb) Laske osuudet kullekin $20\\,\\text{eV}$:n energiavälille ja arvioi elektronien keskimääräinen liike-energia olettaen, että jokaisen välin elektronien energia on välin keskikohdassa.\n\nc) Laske nopeus, joka vastaa tätä keskimääräistä liike-energiaa.\n\nd) Perustele lyhyesti, miksi kohdan b) tulos on arvio eikä tarkka arvo.\n\nVastauslaatikkoon tulee kohdan c) nopeus.",
++      "text": "Elektronisuihkun elektronien liike-energiat vaihtelevat. Jakaumaa tutkitaan vastajännitteellä: elektronit saapuvat hilalle eli ohuelle metalliverkolle, jonka potentiaali on $U_\\text{v}$ verran pienempi kuin lähteen, joten elektroni pääsee hilan läpi vain, jos sen liike-energia on vähintään $eU_\\text{v}$. Läpi päässeiden elektronien osuus mitataan eri vastajännitteillä. Taulukon arvot ovat esimerkkiaineistoa.\n\nKäytä arvoja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja $m = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$. Nopeudet ovat niin pieniä valon nopeuteen verrattuna, että lauseke $\\tfrac{1}{2}mv^2$ pätee.\n\na) Kuinka suuri osuus elektroneista on liike-energialtaan vähintään $40\\,\\text{eV}$ mutta alle $60\\,\\text{eV}$? Perustele.\n\nb) Laske osuudet kullekin $20\\,\\text{eV}$:n energiavälille ja arvioi elektronien keskimääräinen liike-energia olettaen, että jokaisen välin elektronien energia on välin keskikohdassa.\n\nc) Laske nopeus, joka vastaa tätä keskimääräistä liike-energiaa.\n\nd) Perustele lyhyesti, miksi kohdan b) tulos on arvio eikä tarkka arvo.\n\nVastauslaatikkoon tulee kohdan c) nopeus.",
+       "kind": [
+         "data",
+         "model",
+diff --git a/fysiikkalabra/content/fi/FY6/fy6-15/exercises/solutions.md b/fysiikkalabra/content/fi/FY6/fy6-15/exercises/solutions.md
+index 820f6693..670dc160 100644
+--- a/fysiikkalabra/content/fi/FY6/fy6-15/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY6/fy6-15/exercises/solutions.md
+@@ -83,7 +83,7 @@ $I_\text{D} = 1000\,\text{V} : 25\,\text{k}\Omega = 40\,\text{mA}$
+ 
+ Virta $I_\text{C}$ on ilmoitettu kahdella merkitsevällä numerolla kuten resistanssi $1{,}6\,\text{k}\Omega$. Virran mukaan pienimmästä suurimpaan järjestys on A, B, D, C.
+ 
+-Jännitteen mukaan järjestys olisi eri, A, B ja C, D: tilanteen D jännite $1000\,\text{V}$ on suurin, mutta märän käden pieni resistanssi tekee tilanteen C virrasta suurimman. Pelkkä resistanssikaan ei ratkaise: tilanteen A resistanssi on pienempi kuin tilanteiden B ja D, mutta sen jännite on niin pieni, että virta jää pienimmäksi.
++Jännitteen mukaan järjestys olisi eri: ensin A, sitten B ja C, joiden jännite on sama, ja viimeisenä D. Tilanteen D jännite $1000\,\text{V}$ on suurin, mutta märän käden pieni resistanssi tekee tilanteen C virrasta suurimman. Pelkkä resistanssikaan ei ratkaise: tilanteen A resistanssi on pienempi kuin tilanteiden B ja D, mutta sen jännite on niin pieni, että virta jää pienimmäksi.
+ 
+ Tilanteen A virta ylittää vain tuntokynnyksen. Tilanteen B virta jää näillä arvoilla alle irrottamiskynnyksen $10\,\text{mA}$, mutta kenkiä ei voi pitää sähköiskulta suojaavina: märkä lattia, vaurioitunut kenkä tai samanaikainen hanan kosketus ohittaa ne, eikä mitään virtaa voi pitää varmasti turvallisena. Tilanteen D virta ylittää hengityksen vaikeutumisen rajan $30\,\text{mA}$, ja tilanteen C virta ylittää kammiovärinän vaaran rajan $50\,\text{mA}$.
+ 
+diff --git a/fysiikkalabra/content/fi/FY6/fy6-15/inquiry.json b/fysiikkalabra/content/fi/FY6/fy6-15/inquiry.json
+index 138e7afc..5ac9a8d4 100644
+--- a/fysiikkalabra/content/fi/FY6/fy6-15/inquiry.json
++++ b/fysiikkalabra/content/fi/FY6/fy6-15/inquiry.json
+@@ -262,7 +262,7 @@
+           "feedback": "Käytit kaavaa $U^2 : R$ verkkojännitteellä. Jatkojohdon yli ei ole $230\\,\\text{V}$, vaan vain muutama voltti. Laske johdon virta laitteiden tehoista ja käytä kaavaa $P = RI^2$."
+         }
+       ],
+-      "solution": "**Annettu:** tehot $P_1 = 2{,}0\\,\\text{kW}$ ja $P_2 = 1{,}4\\,\\text{kW}$, jännite $U = 230\\,\\text{V}$, jatkojohdon resistanssi $R = 0{,}60\\,\\Omega$\n\n**Kysytty:** jatkojohdossa kehittyvä lämpöteho $P_\\text{j}$\n\n**Periaate:** Laitteet ovat jatkojohdon päässä rinnan, joten johdon läpi kulkee niiden virtojen summa, joka saadaan yhteistehosta. Johdon resistanssissa sähköenergia muuttuu sisäenergiaksi teholla $RI^2$. Oletuksen mukaan johdon pieni jännitehäviö ei muuta laitteiden virtoja.\n\n**Kaava:** $I = \\dfrac{P_1 + P_2}{U}$ ja $P_\\text{j} = RI^2$, joten $P_\\text{j} = R\\left(\\dfrac{P_1 + P_2}{U}\\right)^2$\n\n**Muunnokset:** $P_1 + P_2 = 2{,}0\\,\\text{kW} + 1{,}4\\,\\text{kW} = 3{,}4\\,\\text{kW} = 3{,}4 \\cdot 1000\\,\\text{W} = 3400\\,\\text{W}$\n\n**Sijoitus:** $I = \\dfrac{3400\\,\\text{W}}{230\\,\\text{V}} = 14{,}78\\,\\text{A}$ ja $P_\\text{j} = 0{,}60\\,\\Omega \\cdot (14{,}78\\,\\text{A})^2 = 131{,}1\\,\\text{W}$\n\n**Vastaus:** $130\\,\\text{W}$, kaksi merkitsevää numeroa kuten resistanssissa $0{,}60\\,\\Omega$ ja tehoissa.\n\n**Järkevyys:** Virta $14{,}8\\,\\text{A}$ on alle $16\\,\\text{A}$, joten sulake ei laukea, mutta johto lämpenee $130\\,\\text{W}$:n teholla. Johdon jännite on $0{,}60\\,\\Omega \\cdot 14{,}8\\,\\text{A} \\approx 8{,}9\\,\\text{V}$, pieni verrattuna $230\\,\\text{V}$:iin, joten oletus pitää. Kelalle rullattuna johto ei pääse jäähtymään, joten työmaalla johto puretaan kelalta kokonaan."
++      "solution": "**Annettu:** tehot $P_1 = 2{,}0\\,\\text{kW}$ ja $P_2 = 1{,}4\\,\\text{kW}$, jännite $U = 230\\,\\text{V}$, jatkojohdon resistanssi $R = 0{,}60\\,\\Omega$\n\n**Kysytty:** jatkojohdossa kehittyvä lämpöteho $P_\\text{j}$\n\n**Periaate:** Laitteet ovat jatkojohdon päässä rinnan, joten johdon läpi kulkee niiden virtojen summa, joka saadaan yhteistehosta. Johdon resistanssissa sähköenergia muuttuu sisäenergiaksi teholla $RI^2$. Oletuksen mukaan johdon pieni jännitehäviö ei muuta laitteiden virtoja.\n\n**Kaava:** $I = \\dfrac{P_1 + P_2}{U}$ ja $P_\\text{j} = RI^2$, joten $P_\\text{j} = R\\left(\\dfrac{P_1 + P_2}{U}\\right)^2$\n\n**Muunnokset:** $P_1 + P_2 = 2{,}0\\,\\text{kW} + 1{,}4\\,\\text{kW} = 3{,}4\\,\\text{kW} = 3{,}4 \\cdot 1000\\,\\text{W} = 3400\\,\\text{W}$\n\n**Sijoitus:** $I = \\dfrac{3400\\,\\text{W}}{230\\,\\text{V}} = 14{,}78\\,\\text{A}$ ja $P_\\text{j} = 0{,}60\\,\\Omega \\cdot (14{,}78\\,\\text{A})^2 = 131{,}1\\,\\text{W}$\n\n**Vastaus:** $130\\,\\text{W}$, kaksi merkitsevää numeroa kuten resistanssissa $0{,}60\\,\\Omega$ ja tehoissa.\n\n**Järkevyys:** Virta $14{,}8\\,\\text{A}$ on alle $16\\,\\text{A}$, joten sulake ei laukea, mutta johto lämpenee $130\\,\\text{W}$:n teholla. Johdon jännite on $0{,}60\\,\\Omega \\cdot 14{,}8\\,\\text{A} \\approx 8{,}9\\,\\text{V}$, pieni verrattuna $230\\,\\text{V}$:iin, joten oletus pitää. Kelalle rullattuna johto ei pääse jäähtymään, joten työmaalla johto pitää vetää kelalta kokonaan auki."
+     },
+     {
+       "id": "harjoitukset",
+diff --git a/fysiikkalabra/content/fi/FY6/fy6-15/lesson.md b/fysiikkalabra/content/fi/FY6/fy6-15/lesson.md
+index 8959fbaa..976bebb8 100644
+--- a/fysiikkalabra/content/fi/FY6/fy6-15/lesson.md
++++ b/fysiikkalabra/content/fi/FY6/fy6-15/lesson.md
+@@ -110,7 +110,7 @@ Se vertaa vaihejohtimen ja nollajohtimen virtaa. Kun virtojen ero ylittää lauk
+ Johtojen muovikuori, pistotulpan runko ja suurjännitejohtojen eristimet erottavat jännitteiset osat ihmisestä. Jokainen eriste kestää kuitenkin vain tietyn suuruisen sähkökentän. Kun kenttä ylittää eristeen **läpilyöntilujuuden**, eriste alkaa johtaa ja sen läpi purkautuu kipinä (luku *Kondensaattori ja sen energia*). Tasaisessa kentässä eristekerros, jonka paksuus on $d$, kestää jännitteen $E_\text{max} d$. Siksi suurempi jännite vaatii paksumman eristeen tai pidemmän ilmavälin, ja eristeen pitää olla ehjä: halkeama, kosteus tai lika heikentää eristystä.
+ 
+ ### Suurjännitejohdot ja askeljännite
+-Sähkö siirretään voimalaitoksilta suurella jännitteellä, kantaverkossa jopa $400\,\text{kV}$:lla, koska samalla teholla suuri jännite tarkoittaa pientä virtaa ja siten pieniä lämpöhäviöitä $RI^2$ johdoissa. Suurjännitejohtimet ovat paljaita, ja niitä eristää ympäröivä ilma. Ilman läpilyöntilujuus on noin $3\,\text{MV/m}$, joten johdinta ei tarvitse koskettaa saadakseen iskun: valokaari voi hypätä johtimesta lähelle tuotuun esineeseen, kuten nostokoneen puomiin, onkivapaan tai leijan naruun. Junien ajojohdossa jännite on $25\,\text{kV}$, joten vaunujen katolle ei kiivetä.
++Sähkö siirretään voimalaitoksilta suurella jännitteellä, kantaverkossa jopa $400\,\text{kV}$:lla, koska samalla teholla suuri jännite tarkoittaa pientä virtaa ja siten pieniä lämpöhäviöitä $RI^2$ johdoissa. Suurjännitejohtimet ovat paljaita, ja niitä eristää ympäröivä ilma. Ilman läpilyöntilujuus on noin $3\,\text{MV/m}$, joten johdinta ei tarvitse koskettaa saadakseen iskun: valokaari voi hypätä johtimesta lähelle tuotuun esineeseen, kuten nostokoneen puomiin, onkivapaan tai leijan naruun. Junien ajojohdossa, joka kulkee radan yläpuolella, jännite on $25\,\text{kV}$, joten vaunujen katolle ei saa kiivetä.
+ 
+ Lintu voi istua paljaalla johtimella, koska sen molemmat jalat ovat lähes samassa potentiaalissa: jalkojen välinen potentiaaliero on hyvin pieni, joten linnun kautta kulkee vain erittäin pieni virta. Vaara syntyy, kun keho yhdistää kaksi eri potentiaalissa olevaa kohtaa, esimerkiksi johtimen ja maan.
+ 
+diff --git a/fysiikkalabra/content/fi/FY6/fy6-2/inquiry.json b/fysiikkalabra/content/fi/FY6/fy6-2/inquiry.json
+index 76fd1a3f..6ed01057 100644
+--- a/fysiikkalabra/content/fi/FY6/fy6-2/inquiry.json
++++ b/fysiikkalabra/content/fi/FY6/fy6-2/inquiry.json
+@@ -335,7 +335,7 @@
+       "criteria": [
+         "Kerroin, että virtamittarin lukema oli molemmissa sarjapaikoissa sama, ja selitin sen sillä, ettei varausta katoa.",
+         "Kerroin jännitemittarin lukemat rinnalla ($1{,}50\\,\\text{V}$, lamppu palaa) ja sarjassa ($4{,}50\\,\\text{V}$, lamppu sammuu).",
+-        "Selitin, että jännitemittarin suuri resistanssi pysäyttää virran sarjassa ja virtamittarin pieni resistanssi ohittaa lampun rinnalla.",
++        "Selitin, että jännitemittarin suuri resistanssi pysäyttää virran sarjassa ja rinnalle kytketyn virtamittarin pienen resistanssin takia virta ohittaa lampun.",
+         "Totesin, että lukemat ovat mallin arvoja."
+       ]
+     },
+diff --git a/fysiikkalabra/content/fi/FY6/fy6-4/exercises/exercises.json b/fysiikkalabra/content/fi/FY6/fy6-4/exercises/exercises.json
+index 9ec01a68..fab56234 100644
+--- a/fysiikkalabra/content/fi/FY6/fy6-4/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY6/fy6-4/exercises/exercises.json
+@@ -83,7 +83,7 @@
+       "id": "fy6-4-L1-07",
+       "level": 1,
+       "core": true,
+-      "text": "Ideaaliseen paristoon on kytketty kaksi samanlaista lamppua rinnan. Paristoon kytketään vielä kolmas samanlainen lamppu rinnan kahden ensimmäisen kanssa. Mitä kytkennän kokonaisresistanssille ja paristosta lähtevälle virralle tapahtuu?",
++      "text": "Ihanteelliseen paristoon on kytketty kaksi samanlaista lamppua rinnan. Paristoon kytketään vielä kolmas samanlainen lamppu rinnan kahden ensimmäisen kanssa. Mitä kytkennän kokonaisresistanssille ja paristosta lähtevälle virralle tapahtuu?",
+       "kind": [
+         "concept"
+       ],
+@@ -106,7 +106,7 @@
+         },
+         {
+           "text": "Resistanssi pienenee ja virta pienenee, koska paristo joutuu syöttämään useampaa lamppua.",
+-          "feedback": "Resistanssi todella pienenee, mutta Ohmin lain $I = U : R$ mukaan virta kasvaa, kun jännite pysyy samana ja resistanssi pienenee. Ideaalisen pariston jännite ei laske kuormituksen kasvaessa."
++          "feedback": "Resistanssi todella pienenee, mutta Ohmin lain $I = U : R$ mukaan virta kasvaa, kun jännite pysyy samana ja resistanssi pienenee. Ihanteellisen pariston jännite ei laske kuormituksen kasvaessa."
+         }
+       ]
+     },
+diff --git a/fysiikkalabra/content/fi/FY6/fy6-9/exercises/solutions.md b/fysiikkalabra/content/fi/FY6/fy6-9/exercises/solutions.md
+index 5784c508..50812762 100644
+--- a/fysiikkalabra/content/fi/FY6/fy6-9/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY6/fy6-9/exercises/solutions.md
+@@ -248,7 +248,7 @@ Sisäisessä resistanssissa energiaa muuttuu sisäenergiaksi teholla $R_\text{s}
+ Sopiva laturi rajoittaa jännitteen ja virran akulle mitoitettuihin arvoihin ja lopettaa latauksen, kun akku on täynnä.
+ 
+ Sopimaton laturi voi ladata liian suurella virralla tai jatkaa täyden akun lataamista, jolloin akku kuumenee ja voi vaurioitua.
+-Toinen tyypillinen ohje on, että akkua ladataan paikalla ollessa ja palamattomalla alustalla. Fysiikan perusteella täydessä akussa on kohdan a) mukaan noin $1{,}8\,\text{MJ}$ energiaa. Jos kenno on vaurioitunut ja sen sisälle syntyy oikosulku, virta kulkee hyvin pienen resistanssin läpi ja varastoitunut energia muuttuu nopeasti sisäenergiaksi. Akku kuumenee voimakkaasti ja voi syttyä. Paikalla oleva ihminen huomaa kuumenemisen ajoissa ja voi irrottaa laturin, jos se onnistuu turvallisesti. Palamaton alusta ei syty kuumenevasta akusta. Kolmantena esimerkkinä: kylmää akkua ei tyypillisesti ladata; tämän syytä ei tässä väitetä aineiston syyksi, ja se jää tämän luvun fysiikan ulkopuolelle.
++Toinen tyypillinen ohje on, että akkua ladataan paikalla ollessa ja palamattomalla alustalla. Fysiikan perusteella täydessä akussa on kohdan a) mukaan noin $1{,}8\,\text{MJ}$ energiaa. Jos kenno on vaurioitunut ja sen sisälle syntyy oikosulku, virta kulkee hyvin pienen resistanssin läpi ja varastoitunut energia muuttuu nopeasti sisäenergiaksi. Akku kuumenee voimakkaasti ja voi syttyä. Paikalla oleva ihminen huomaa kuumenemisen ajoissa ja voi irrottaa laturin, jos se onnistuu turvallisesti. Palamaton alusta ei syty kuumenevasta akusta. Kolmantena esimerkkinä: kylmää akkua ei tyypillisesti ladata; syytä tähän ei anneta, koska se jää tämän luvun fysiikan ulkopuolelle.
+ **Vastaus:** $4{,}2\,\text{h}$ on lyhin latausaika. Akun energia on $504\,\text{Wh} \approx 0{,}50\,\text{kWh}$ eli $1{,}8\,\text{MJ}$. Tuloksissa on kaksi merkitsevää numeroa kuten jännitteessä $36\,\text{V}$ ja kapasiteetissa $14\,\text{Ah}$.
+ **Järkevyys:** Sama aika saadaan toista reittiä: latausvirta olisi $I = 120\,\text{W} : 36\,\text{V} \approx 3{,}33\,\text{A}$, ja $t = 14\,\text{Ah} : 3{,}33\,\text{A} \approx 4{,}2\,\text{h}$. Energia $504\,\text{Wh}$ riittäisi $1000\,\text{W}$:n vedenkeittimelle noin puoleksi tunniksi, koska $504\,\text{Wh} : 1000\,\text{W} \approx 0{,}50\,\text{h}$. Sähköpyörän akku ladataan tavallisesti muutamassa tunnissa, joten suuruusluokka on oikea.
+ 
+diff --git a/fysiikkalabra/content/fi/FY6/fy6-9/inquiry.json b/fysiikkalabra/content/fi/FY6/fy6-9/inquiry.json
+index d90eb4e1..1cea16d8 100644
+--- a/fysiikkalabra/content/fi/FY6/fy6-9/inquiry.json
++++ b/fysiikkalabra/content/fi/FY6/fy6-9/inquiry.json
+@@ -211,7 +211,7 @@
+       "type": "experiment",
+       "title": "Koe 3: pikalataus ja häviöt",
+       "optional": true,
+-      "intro": "Lataa kenno tyhjästä täyteen eri laturin jännitteillä. Latauksen kesto on $4{,}0$ tuntia, jolloin kenno ehtii täyttyä, ja resistanssi pysyy vakiona; muuta vain laturin jännitettä välillä $4{,}4$–$5{,}0\\,\\text{V}$. Kirjaa latausaika, laturin antama energia ja hyötysuhde. Kennoon varastoituu joka kerta sama energia, $7{,}6\\,\\text{Wh}$. Mitä nopeampi lataus maksaa?",
++      "intro": "Lataa kenno tyhjästä täyteen eri laturin jännitteillä. Latauksen kesto on $4{,}0$ tuntia, jolloin kenno ehtii täyttyä, ja resistanssi pysyy vakiona; muuta vain laturin jännitettä välillä $4{,}4$–$5{,}0\\,\\text{V}$. Kirjaa latausaika, laturin antama energia ja hyötysuhde. Kennoon varastoituu joka kerta sama energia, $7{,}6\\,\\text{Wh}$. Mitä haittaa nopeammasta latauksesta on?",
+       "initial": {
+         "t": 4.0,
+         "Ulat": 4.4,
