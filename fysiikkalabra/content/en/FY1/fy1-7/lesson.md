@@ -198,6 +198,8 @@ The volume of a regular object is calculated from its dimensions: the volume of 
   <foreignObject x="245" y="331.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$V_2 = 70\,\text{ml}$</div></foreignObject>
 </svg>
 
+When a given value has uncertainty, calculate the result twice: once with the value that makes the result largest, and once with the value that makes it smallest.
+
 A reading of a measuring cylinder contains uncertainty, for example because the scale is read at a curved liquid surface. The difference of two readings is a smaller number than the readings themselves, but it includes the uncertainty of both readings, so the difference may have fewer significant figures than either reading. In the worst case the readings are off in opposite directions, so the uncertainty of the difference is the sum of the uncertainties of the readings: if each reading is known to within $0.5\,\text{ml}$, the volume is known to within $1.0\,\text{ml}$. This limits the accuracy of the density.
 
 ### The mass of a container in a measurement

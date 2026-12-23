@@ -126,6 +126,32 @@ def range_half():
     return f.svg()
 
 
+def compare_intervals():
+    f = Fig("fy13-compare", 370, "Kaavakuva mittakaavassa: kaksi paria vaakasuoria epävarmuusjanoja samalla aika-akselilla 3,0 sekunnista "
+            "3,5 sekuntiin. Ylemmät janat 3,18 s ± 0,12 s ja 3,35 s ± 0,10 s menevät osittain päällekkäin, joten tulokset sopivat yhteen. "
+            "Alempien janojen väliin jää rako, joten ero on suurempi kuin epävarmuudet selittävät.")
+    X = lambda t: 40 + (t - 3.0) * 960
+
+    def bar(m, d, y, col):
+        f.line(X(m - d), y, X(m + d), y, col, 4)
+        for t in (m - d, m + d): f.line(X(t), y - 10, X(t), y + 10, col, 3)
+        f.circle(X(m), y, 7, col, WHITE, 2)
+
+    f.tex(14, 22, r"\text{sopivat yhteen}", "start")
+    f.rect(X(3.25), 62, X(3.30) - X(3.25), 82, GOOD_LIGHT)
+    f.tex(X(3.18), 52, r"3{,}18\,\text{s} \pm 0{,}12\,\text{s}", "middle", COLD)
+    bar(3.18, 0.12, 80, COLD)
+    bar(3.35, 0.10, 126, INK)
+    f.tex(X(3.35), 156, r"3{,}35\,\text{s} \pm 0{,}10\,\text{s}", "middle")
+    f.line(24, 180, 576, 180, MUTED, 1.5, "8 6")
+    f.tex(14, 204, r"\text{ero on suurempi kuin}", "start")
+    f.tex(14, 232, r"\text{epävarmuudet selittävät}", "start")
+    bar(3.10, 0.06, 262, COLD)
+    bar(3.36, 0.07, 292, INK)
+    _axis(f, X, 322, 3.0, 3.5, [3.0, 3.1, 3.2, 3.3, 3.4, 3.5], ext=20)
+    return f.svg()
+
+
 def _scale(f, x0, reading, empty, obj_label=None):
     """A kitchen scale: body, pan and a display with the reading. x0 is the left edge of the 200 px wide body."""
     f.rect(x0, 206, 200, 100, ALUMINIUM, INK, 2.5, 10)
@@ -231,10 +257,11 @@ def pendulum_timing():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "paper-stack": paper_stack, "pendulum-timing": pendulum_timing, "error-types": error_types, "range-half": range_half, "zero-scale": zero_scale, "example-plot": example_plot,
+FIGURES = {"hero": hero, "paper-stack": paper_stack, "pendulum-timing": pendulum_timing, "error-types": error_types, "range-half": range_half, "compare-intervals": compare_intervals, "zero-scale": zero_scale, "example-plot": example_plot,
            "pendulum-dots": pendulum_dots}
 
 REUSE = {
+    "compare-intervals": "reveals: overlapping intervals agree, separated ones do not (3,18 s ± 0,12 s and 3,35 s ± 0,10 s)",
     "paper-stack": "safe: the situation only, a paper stack beside a ruler; no readings",
     "pendulum-timing": "safe: the situation only, a pendulum and a hand-held stopwatch; no numbers",
     "pendulum-dots": "safe: five repeated readings on a time axis, no mean or range marked",

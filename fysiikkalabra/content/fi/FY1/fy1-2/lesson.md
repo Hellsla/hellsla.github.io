@@ -134,7 +134,7 @@ Yksikkö valitaan niin, että lukuarvo on helppo lukea. Luvussa *Fysiikka tietee
 
 | Rakenne | Koko tai etäisyys | Yksikkö | Yksikön arvo |
 |---|---|---|---|
-| **Atomiydin** | noin $10^{-15}\,\text{m}$ | femtometri | $1\,\text{fm} = 10^{-15}\,\text{m}$ |
+| **Atomiydin** | $10^{-15}$–$10^{-14}\,\text{m}$ | femtometri | $1\,\text{fm} = 10^{-15}\,\text{m}$ |
 | **Atomi** | noin $10^{-10}\,\text{m}$ | nanometri | $1\,\text{nm} = 10^{-9}\,\text{m}$ |
 | **Punasolu** | noin $10^{-5}\,\text{m}$ | mikrometri | $1\,\mu\text{m} = 10^{-6}\,\text{m}$ |
 | **Maa** | noin $10^{7}\,\text{m}$ | kilometri | $1\,\text{km} = 10^{3}\,\text{m}$ |

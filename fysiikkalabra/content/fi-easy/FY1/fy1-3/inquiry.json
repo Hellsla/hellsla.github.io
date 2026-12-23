@@ -161,7 +161,7 @@
           {
             "text": "Keskiarvon ero oikeaan aikaan pienenee. Vaihteluvälin puolikas asettuu noin $0{,}25\\,\\text{s}$:iin.",
             "correct": true,
-            "feedback": "Oikein. Rivillä $n = 1$ keskiarvo on yksittäinen tulos, ja ero oikeaan on $-0{,}22\\,\\text{s}$. Rivillä $n = 40$ ero on alle $0{,}01\\,\\text{s}$. Vaihteluvälin puolikas pysyy noin $0{,}25\\,\\text{s}$:ssa, koska yksittäiset mittaukset heittelevät yhä. Rivillä $n = 1$ se on nolla, koska tuloksia on vain yksi."
+            "feedback": "Oikein. Rivillä $n = 1$ keskiarvo on yksittäinen tulos, ja ero oikeaan on $-0{,}22\\,\\text{s}$. Rivillä $n = 40$ ero on alle $0{,}01\\,\\text{s}$. Vaihteluvälin puolikas asettuu noin $0{,}25\\,\\text{s}$:iin, koska yksittäiset mittaukset heittelevät yhä. Rivillä $n = 1$ se on nolla, koska tuloksia on vain yksi."
           },
           {
             "text": "Sekä keskiarvon ero että vaihteluvälin puolikas pienenevät kohti nollaa.",

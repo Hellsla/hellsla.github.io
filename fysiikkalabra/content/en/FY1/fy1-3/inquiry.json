@@ -161,7 +161,7 @@
           {
             "text": "The difference of the mean from the true time becomes smaller, but half of the range settles at about $0.25\\,\\text{s}$.",
             "correct": true,
-            "feedback": "Correct. In the row $n = 1$ the mean is a single result and the difference from the true time is $-0.22\\,\\text{s}$, in the row $n = 40$ the difference is less than $0.01\\,\\text{s}$. Half of the range stays at about $0.25\\,\\text{s}$, because the individual measurements still fluctuate. In the row $n = 1$ half of the range is zero, because there is only one result."
+            "feedback": "Correct. In the row $n = 1$ the mean is a single result and the difference from the true time is $-0.22\\,\\text{s}$, in the row $n = 40$ the difference is less than $0.01\\,\\text{s}$. Half of the range settles at about $0.25\\,\\text{s}$, because the individual measurements still fluctuate. In the row $n = 1$ half of the range is zero, because there is only one result."
           },
           {
             "text": "Both the difference of the mean and half of the range become smaller towards zero.",

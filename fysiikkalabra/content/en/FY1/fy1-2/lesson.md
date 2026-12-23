@@ -134,7 +134,7 @@ A unit is chosen so that the numerical value is easy to read. In the chapter *Ph
 
 | Structure | Size or distance | Unit | Value of the unit |
 |---|---|---|---|
-| **Atomic nucleus** | about $10^{-15}\,\text{m}$ | femtometre | $1\,\text{fm} = 10^{-15}\,\text{m}$ |
+| **Atomic nucleus** | $10^{-15}$–$10^{-14}\,\text{m}$ | femtometre | $1\,\text{fm} = 10^{-15}\,\text{m}$ |
 | **Atom** | about $10^{-10}\,\text{m}$ | nanometre | $1\,\text{nm} = 10^{-9}\,\text{m}$ |
 | **Red blood cell** | about $10^{-5}\,\text{m}$ | micrometre | $1\,\mu\text{m} = 10^{-6}\,\text{m}$ |
 | **Earth** | about $10^{7}\,\text{m}$ | kilometre | $1\,\text{km} = 10^{3}\,\text{m}$ |

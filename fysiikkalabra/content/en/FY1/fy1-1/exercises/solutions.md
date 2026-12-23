@@ -239,7 +239,7 @@ The value $1.5\cdot10^{8}\,\text{m}$ is less than half the distance of the Moon,
 **Formula:** $$\begin{aligned} k &= \dfrac{d_\text{S}}{d_\text{E}} \\ &= \dfrac{2r_\text{S}}{2r_\text{E}} \\ &= \dfrac{r_\text{S}}{r_\text{E}} \end{aligned}$$
 **Conversions:** Both radii are already in kilometres, so no conversions are needed; the factor $2$ cancels.
 **Substitution:** $k = \dfrac{695\,700\,\text{km}}{6\,378\,\text{km}} = 109.08$
-**Answer:** $k \approx 109$, three significant figures as in the table values. The values are from the MAFY table (Aurinkokunta); an answer within about $\pm 4\,\%$ is accepted.
+**Answer:** $k \approx 109$, three significant figures are enough for this comparison. The values are from the MAFY table (Aurinkokunta); an answer within about $\pm 4\,\%$ is accepted.
 **Reasonableness:** The orders of magnitude are $10^{5}\,\text{km}$ and $10^{3}\,\text{km}$, so the ratio is about $10^{2}$. The result $109$ agrees, and the Sun is known to be about a hundred times wider than the Earth.
 
 ## fy1-1-L1-11

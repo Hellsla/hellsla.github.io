@@ -123,7 +123,7 @@
 ## fy1-6-L1-06
 **Kysytty:** osuuko vasara vai höyhen ensin Kuun pintaan vai osuvatko ne yhtä aikaa.
 **Periaate:** Kuussa ei ole ilmakehää, joten ilmanvastusta ei ole. Kappaleet ovat vapaassa pudotuksessa. Silloin levosta lähteneen kappaleen nopeus on $v = g\,t$. Putoamiskiihtyvyys $g$ on sama kaikille kappaleille. Massalla ei ole väliä.
-**Mallivastaus:** Vasara ja höyhen osuvat maahan yhtä aikaa. Molempien nopeus kasvaa joka sekunti saman verran ($1{,}62\,\text{m/s}$ Kuussa). Niillä on siis koko matkan sama nopeus. Maassa höyhen putoaa hitaammin vain siksi, että ilma hidastaa eniten kevyttä ja leveää kappaletta.
+**Mallivastaus:** Vasara ja höyhen osuvat maahan yhtä aikaa. Molempien nopeus kasvaa joka sekunti saman verran ($1{,}62\,\text{m/s}$ Kuussa). Niiden nopeudet ovat siis joka hetki yhtä suuret. Maassa höyhen putoaa hitaammin vain siksi, että ilma hidastaa eniten kevyttä ja leveää kappaletta.
 
 ## fy1-6-L1-07
 **Kysytty:** mitä $(t, v)$-suoran kulmakerroin $9{,}8\,\text{m/s}^2$ kertoo.

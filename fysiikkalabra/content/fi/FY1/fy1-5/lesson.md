@@ -38,6 +38,23 @@ Aika kolminkertaistuu, joten myös matka kolminkertaistuu: $18\,\text{m}$. Matka
 ### Lineaarinen malli
 Tasainen liike on malli, ei todellisuus. Pyöräilijä polkee epätasaisesti, ja Voyager 2 hidastuu hieman Auringon vetovoiman takia. Malli on silti hyvä, kun nopeus muuttuu tarkasteltavana aikana vain vähän. Sen kuvaaja on suora, ja suoraa kuvaa lineaarinen malli: paikka muuttuu yhtä paljon jokaista sekuntia kohti. Mallilla lasketut arvot ovat mallin arvoja, joita verrataan mittauksiin. Suunta kuuluu malliin: jos kappale liikkuu valittuun positiiviseen suuntaan, $v > 0$ ja $(t, s)$-suora nousee, ja jos se liikkuu vastakkaiseen suuntaan, $v < 0$ ja suora laskee. Silloin kulmakerroin on negatiivinen, ja vauhti eli nopeuden suuruus on kulmakertoimen itseisarvo $|v|$.
 
+<svg data-fig="directions" data-style="house" viewBox="0 0 600 360" role="img" aria-label="Kaavakuva, ei lukuarvoja: kolme suoraa samassa (t, s)-koordinaatistossa lähtee samasta alkupaikasta. Nouseva suora kuvaa positiivista nopeutta v &gt; 0, vaakasuora suora nopeutta v = 0 ja laskeva suora negatiivista nopeutta v &lt; 0." style="max-width:100%;font-size:24px">
+  <line x1="95" y1="300" x2="458" y2="300" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <path d="M466,300 L454.5,305 L458,300 L454.5,295 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="301" x2="96" y2="42" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <path d="M96,34 L101,45.5 L96,42 L91,45.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="472" y="285.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t$</div></foreignObject>
+  <foreignObject x="86" y="3.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$s$</div></foreignObject>
+  <polyline points="96,180 440,108" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="96,180 440,180" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="96,180 440,252" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="96" cy="180" r="5.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="51" y="165.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$s_0$</div></foreignObject>
+  <foreignObject x="452" y="93.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$v > 0$</div></foreignObject>
+  <foreignObject x="452" y="165.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$v = 0$</div></foreignObject>
+  <foreignObject x="452" y="237.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$v < 0$</div></foreignObject>
+</svg>
+
 ```pysahdy
 Kävelijä on hetkellä $0\,\text{s}$ paikassa $12\,\text{m}$ ja hetkellä $4{,}0\,\text{s}$ paikassa $4{,}0\,\text{m}$. Paikka pienenee tasaisesti. Mikä on suoran kulmakerroin ja mikä kävelijän vauhti?
 ---
