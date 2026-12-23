@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f1a8f9b6560b6eb1
+CONTENT-HASH: eff179880a88aacb
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] 11-17/11-18 ripple-tank figure: the grid the student must count is pale at 390 px; darken the grid lines at the next picture change.
 
 ## Checked
-- Delta: new common-mistake feedback. Entered every mistake value in preview/en/fy5-11.html at 390 px: all 18 feedbacks of the set show, no horizontal overflow; opened a crop of one rendered feedback (longest, maths included).
-- Opened task 11-15 (ex-sateet drawing) from the preview at 390 px: rays, arrows, 64° arc and wall labels legible, nothing clipped, no answer given away.
-- Opened fy5-11-open-exercises-1280-2.png: layout around the tasks intact.
+- Delta review, current en preview at 390 px: all three exercise figures (new gap wavefronts); opened 11-17 task and solution.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

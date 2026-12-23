@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8a954c9ce23a0285
+CONTENT-HASH: 987501a393c28ade
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md 15-5 and 15-19 Answer lines (older text) — after the answer box the rest begins with a stray semicolon — make the reason its own sentence.
+- [Minor] solutions.md 15-19 Answer (older text): after the answer box the sentence still starts with a stray semicolon ('; reasoning:'); start it as its own sentence.
 
 ## Checked
-- Delta: read the diff. Opened open-exercises-1280 L1 and L2 captures (all parts, montages): 15-4 Substitution with four figures aligned, 15-16 Reasonableness sentence, choice cards.
-- The changed correct-choice feedback and new wrong-value feedback are not shown by any capture; judged from source.
-- No clipping or overflow; units upright, decimal separator right for the language.
+- Delta review, current en preview at 390 px: both level graphs (axis origin labels); opened 15-16, 15-19, 15-23 tasks and solutions.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

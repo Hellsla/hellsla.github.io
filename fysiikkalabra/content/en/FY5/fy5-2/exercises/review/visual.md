@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d16aae9c803d7a86
+CONTENT-HASH: 2ca1cb7faace2607
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] 2-14 solution, first formula box: scrolls sideways by about 30 px on a phone; break the longest line.
+- [Minor] ex-hylly figure (2-11): the d/2 and h/2 labels are very small at 390 px; use non-compact fractions at the next figure change.
+- [Minor] 2-21 table caption: 'as a function of the lean' reads as cut off; write 'of the lean angle'.
 
 ## Checked
-- Delta; captures current for this hash.
-- contact-6, contact-7, contact-8 (all levels with solutions: ex-sorkkarauta "nail"/"pivot", ex-purkki "plank 160 N", ladder solution with mu_0 and 4.5 m).
-- stage-exercises-390-1..3 (ex-lankku, bookshelf figure, force-sensor table).
-- preview/en/fy5-2.html labels and aria-labels: English. Previous blockers fixed.
-- New wrong-answer feedback judged from the diff.
+- Delta review, current en preview at 390 px: all five exercise figures (bookshelf included); opened tasks and solutions 2-11, 2-14, 2-20, 2-21.
 
 ## Scores
-illustrations 5 · typography 5 · language 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

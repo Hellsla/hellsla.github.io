@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 06593b0ac88e48c9
+CONTENT-HASH: 49857de32fa37632
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390: the speed arrow is labelled plain $v$, figure 6 uses $\overline{v}$; unify at the next sim change.
 
 ## Checked
-batch delta review: sim-390, contact-1 and -2 (figures 1-8, 10, 12, example, predictions), fig-row-1280; rope-problem feedback read in source (not opened in any capture).
+- Delta review from the current en captures: fig-1 to -8, -10, -12 (types picture, rope options = fig-2 to -5) at 390 px (viewed as composites).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

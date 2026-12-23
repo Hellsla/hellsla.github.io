@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f8c3d9ac2e3415fb
+CONTENT-HASH: c9a5120d4faa9088
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta ("points towards the centre of the circle" in lesson.md), rendered at 390 px from the current preview, with the velocity-change figure and the "Stop and think" box below it: wording natural, vectors with overlines, figure legible, nothing clipped.
-- Contact sheet contact-1 (downscaled): layout of the opening, simulation and figures intact.
+- Delta review from the current en captures: fig-1 to -13 (new hero, two-radii) at 390 px (viewed as composites).
+- Changed alt texts read in the diff.
 
 ## Scores
-illustrations 5 · typography 5 · language 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

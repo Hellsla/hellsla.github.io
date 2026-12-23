@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3470d5f2cc2837f0
+CONTENT-HASH: 4766109c620dafd8
 
 ## Blocking
 
 ## Polish
-- None.
 
 ## Checked
-- batch delta review: fig-1 to -11 and sim at 390 px, theory-1280-2 and -3; the added sentence about more precise masses sits well beside the table.
+- Delta review from the current en captures: fig-1 to -11 at 390 px (viewed as composites).
+- theory-1280-1 to -4: text and maths render cleanly.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

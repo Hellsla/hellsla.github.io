@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1621158e230d7804
+CONTENT-HASH: 27fa132b1cd998f3
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] Example 2 prompt — $\gamma M$ is split by hand into three inline formulas, so a row starts with a bare "$\cdot 5.97\ldots$" with no indent; legible, but one aligned block or one chain would set it better.
-- [Minor] for science: same chain — the first factor $6.674\cdot10^{-11}$ has no unit.
+- [Minor] opt-iss-in (prediction option, 390 px): the ΣF label sits on the Earth disc's outline; move it beside the arrow.
 
 ## Checked
-- Delta rendered at 390 px from the current preview: Example 2 prompt and options, and the opened correct-choice feedback ("about four times the correct speed"); maths renders, wording natural, nothing clipped.
-- Contact sheet contact-1 (downscaled): opening, simulation and figures intact.
+- Delta review from the current en captures: fig-1, -6 to -14 and the four opt-iss options (rendered from preview) at 390 px (viewed as composites).
+- theory-1280-1 to -3: new section 'Orbital period and orbital radius' renders cleanly.
 
 ## Scores
-illustrations 5 · typography 4 · language 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
