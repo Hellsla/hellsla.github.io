@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c0f6b89bbc9cf416
+CONTENT-HASH: 74eb35626a8b2691
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- batch delta review: reworded exit-ticket question says what to argue and which terms to use; both terms are in the lesson and the model answer.
+- Palaute ohjaa nyt taulukon lukuihin eikä pylväisiin, eikä se paljasta vastausta.

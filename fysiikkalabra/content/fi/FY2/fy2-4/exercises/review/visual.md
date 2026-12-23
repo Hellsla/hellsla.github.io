@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e8ae6e1e2b5d6fc1
+CONTENT-HASH: 2a5f31b6da40a5aa
 
 ## Blocking
 - none
 
 ## Polish
-- (none)
+- [Minor] same task, correct-answer feedback at 390 px (not changed by this diff) — the stacked fractions of eta_B and eta_A touch across the two lines — separate them with a display block or use a colon form.
 
 ## Checked
-- Delta: the changed distractor of fy2-4-L1-06 in stage-exercises-390-1 and -2 (task card, options; the new feedback is closed there and was read from the diff).
-- open-exercises-1280-3, -4 (level 1 layout), open-tarkista-1280-1..4.
+- 390 px: the motor-efficiency task with all four lengthened options, before and after commit, with two feedbacks and the correct answer shown; options wrap cleanly, no overflow.
+- contact-1 (page layout).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

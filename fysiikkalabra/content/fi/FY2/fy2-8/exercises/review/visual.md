@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 02af8cee349cf80a
+CONTENT-HASH: b9a6a6363929f450
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy2-8-L2-11, Järkevyys (open-exercises-L2-1280-13) — "tarkkaa kerrointa ei voi laskea" can be read as päästökerroin, and "ja Fingridin arvio ei ole" is clipped Finnish — "Luku 820 on elinkaariarvo, toisin kuin Fingridin arvio, joten päästöjen tarkkaa suhdetta ei voi laskea".
+- [Minor] same options at 390 px — the inline \tfrac fractions with the subscript "hyöty" are small — \dfrac would read better.
 
 ## Checked
-- stage-exercises-390-1..3 (L1-06 options and the four pick figures: legible, unclipped).
-- open-exercises-1280-1..8 (L1-08 new task and solution), L2-1280-1..15 (layout; -13 at full size).
-- open-tarkista-1280-1..5. L1-06 feedback read from the diff (closed in captures).
+- 390 px: the fuel-mass reasoning fieldset with all four reworded options, committed twice (wrong and right, feedback open); inline fractions legible, no overflow, document width 390 px.
+- Fresh captures of the page built (katex errors 0).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

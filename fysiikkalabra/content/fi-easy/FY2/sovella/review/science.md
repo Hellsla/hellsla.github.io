@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 38a0b1d4b006ded3
+CONTENT-HASH: f07b3a1c43f43552
 
 ## Blocking
+None.
 
 ## Polish
-- tasks.json, fy2-s1 a) — the text now lists three cases, and then asks about "kummassakin vaihtoehdossa", which means the two others. — "Kuinka monta prosenttia päästö pienenee maakaasulla ja tuulivoimalla, kun vertaat kivihiileen?"
-- solutions.md, fy2-s1 a) Annettu — "… ja kaupungin vuosikulutus … ja elinkaaren päästökertoimet": replace the first "ja" with a comma. Form only.
-- fy2-s1 a) and b) — carried: Kaava of a) ends in N = E/(kP_n t) while Sijoitus computes E_1 first, and in b) E has two meanings. Form only.
+- solutions.md fy2-s1 a) Annettu — "… ja kaupungin vuosikulutus … ja elinkaaren päästökertoimet": replace the first "ja" with a comma (carried, form only).
 
 ## Checked
-- Full packet read; hash 38a0b1d4b006ded3 at the start and the end. The new change since the last pass is the Annettu line of s1 a): the consumption is given once and nothing is missing.
-- s1 a) and b) recomputed: 14,016 GWh; 27,1, so 28; 311 600, 186 200 and 4180 t; 40 and 99 %; 58,1, 54,5, 7 and 73 MW.
-- s1 c): 385 GWh, of which 15,4 GWh in winter, 7,1 MW.
-- s1 d): 252 + 88 + 40 GWh; k = 0,11; 14 103 t; 95 %; 64,5 and 15,5 MW. Alternatives 473 GWh, 4560 t; 0,54, 87 400 t, 72 %.
-- s2 c): elinkaari runs from construction to dismantling, as in the solution.
-- s2 e): 33, 0 and 2460 kg; 21–168 kg; "vain pieni osa kivihiilen päästöstä" is right (1,3 %).
-- All agree with answers.py, and every number is the same as in fi (script).
-- Points 16 and 16; the criteria add up and ask only what is given. Other methods accepted.
-- Scope FY2; invented data marked; the biomass factor is stated as an assumption.
+- Delta from git: the last question of fy2-s1 a). It now names gas and wind against coal (previous Polish done) and asks exactly what the answers, the solution and the criterion give.
+- s1 a) recomputed: 14,016 GWh per turbine; 27,1, so 28; 311 600, 186 200 and 4180 t; lower than coal by 40,2 % and 98,7 %.
+- The percentage is relative to coal's emission in the question, in Kaava (1 − e/e_hiili) and in the criterion.
+- s1 b): 58,1 MW. s1 d): 252 + 88 + 40 GWh, 14 103 t. All agree with tasks.json and answers.py.
+- s2 is unchanged; the solutions and answers.py were read again and hold.
+- Scope FY2; invented data are marked as examples; the biomass factor is stated as an assumption.
+- Hash f07b3a1c43f43552 at the start and at the end.

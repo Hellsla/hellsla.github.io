@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: dc44dd2074528251
+CONTENT-HASH: 98e5dc058e4da2c9
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy2-s1 a) Given — "annual consumption E = 380 GWh" is stated twice (as in fi) — delete the repetition.
+- none
 
 ## Checked
-- Captures made from the built translation preview with a scratchpad copy of screenshot.py (it captures practice pages in fi only).
-- contact-1 to -7 (contact-8 not opened); FY2-sovella-page-390-3 and -10 at full size (materials list; changed solar-park sentence). No figures.
-- The changed sentence reads correctly; no clipping or overflow seen.
+- Own 390 px captures of preview/en/FY2-sovella.html (packet captures stale), all boxes open: the whole page in tiles on a contact image; the turbine-number paragraph at full size.
+- No figures; no clipping, overflow or KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4

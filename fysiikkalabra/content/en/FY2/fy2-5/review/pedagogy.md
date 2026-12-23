@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: fc259c4c0deca275
+CONTENT-HASH: bb281240237b2f03
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- batch delta review: the added boiler question uses efficiency from the previous chapter, asks for a reason, and its model answer matches the lesson's flue-gas explanation; teacher-approved text changes accepted.
+- kWh conversion now points to the Power chapter, the joule to the transformations chapter; consistent in prior knowledge and hint.
+- Chocolate and firewood prompt and the model answer are clearer, with the same physics.

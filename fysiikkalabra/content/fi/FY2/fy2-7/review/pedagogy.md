@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 57a9b2fdf334e605
+CONTENT-HASH: ea818c19a0632bad
 
 ## Blocking
+- none
 
 ## Polish
-- `lesson.md`, korkea jännite: "kukin varausmäärä" on epämääräinen; "jokainen yhtä suuri varausmäärä" tai "jokainen varausyksikkö" olisi selvempi.
+- none
 
 ## Checked
-batch delta review: added current/voltage explanation closes the gap before the high-voltage argument; "lämmöksi" used consistently (no "sisäenergia" left); approved figures and text not re-judged.
+- Check 2: four short parallel options; correct one (heats conductors and air) is no longer cued by length.
+- Each distractor (vanishes, stored, returns to plant) is one misconception and its existing feedback still fits.

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 06c16e6472f6e00c
+CONTENT-HASH: 5553e55e7b41e5a6
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] figure of fy2-2-L1-11 (unchanged here) — the dashed leader of "salama" runs through the label "teeveden kiehautus" at 390 px — shift that label left or the leader clear of it.
+- none
 
 ## Checked
-- Delta: cards L2-06, L1-10, L1-11 at 390 px with hint, answer and solution open (own captures of preview/fi-easy/fy2-2.html): "samassa yksikössä", "±4 %:n tarkkuudella", "huoneenlämmöstä kiehumispisteeseen".
-- Finnish reads well; no KaTeX errors, no clipping.
+- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: L1-12 card with all option feedback (new phone-battery sentences).
+- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

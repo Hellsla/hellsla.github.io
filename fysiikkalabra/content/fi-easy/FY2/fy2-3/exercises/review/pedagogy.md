@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c4f3c88fd15749c2
+CONTENT-HASH: ce16553fa173ed49
 
 ## Blocking
 - none
@@ -8,5 +8,6 @@ CONTENT-HASH: c4f3c88fd15749c2
 - none
 
 ## Checked
-- "noin ±4 %:n tarkkuudella" is correct Finnish and keeps the same tolerance.
-- "lähes kaksi kertaa vedenkeittimen tehon suuruinen": 3,7 kW against the 2 kW kettle of the exercises; more accurate than "vähän suurempi".
+- Perustelut ovat nyt rinnakkaisia; oikea ei erotu pituudella.
+- Jokaisessa häiritsijässä on yksi tunnistettava virhe, ja palaute sopii yhä siihen.
+- 30 kW / 2 kW = 15, oikein.

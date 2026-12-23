@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 57a9b2fdf334e605
+CONTENT-HASH: ea818c19a0632bad
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] lesson.md, "Miksi pitkä matka…" (theory-1280-1) — "kuinka paljon energiaa kukin varausmäärä kuljettaa mukanaan" is unclear Finnish — "kuinka paljon energiaa tietty määrä sähkövarausta kuljettaa mukanaan" (for science: confirm the wording).
-- [Minor] same paragraph — definitions of virta and jännite and the transmission argument form one block — start a new paragraph at "Saman tehon voi siirtää…".
+- none
 
 ## Checked
-batch delta review: all figure captures at 390, fig-row-1280, theory-1280 (1-3), open-exit-1280
+- 390 px: the loss question with all four shortened options; the Sankey prediction options including opt-loss-4 (0,1 % sliver visible); the voltage and table-conclusion choices with feedback.
+- contact-1 (opening, figures): layout intact; no overflow.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

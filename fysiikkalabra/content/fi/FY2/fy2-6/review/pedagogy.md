@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ef0f001ee43375f5
+CONTENT-HASH: 6dd11a72a33fe132
 
 ## Blocking
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-batch delta review: reworded exit-ticket question asks a clear reason, its two required words occur in the lesson and the model answer uses them.
+- Feedback now points to the table in the Tutki stage, which exists (2024 production by source), not to bars.
+- Feedback does not add disclosure beyond what it gave before.

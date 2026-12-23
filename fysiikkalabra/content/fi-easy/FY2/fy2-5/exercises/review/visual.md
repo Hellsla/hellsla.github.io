@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 17e6707b82b10dd2
+CONTENT-HASH: fb179a5af8d62bce
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta: fy2-5-stage-exercises-390-1/2 (5-6 changed choices), open-exercises-1280-2..4 (new 5-4 task and solution), open-exercises-L3-1280-3..8 (5-24 without the removed part, lettering a to c consistent). No clipping, chains aligned.
+- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: L1-06 card (reworded option, feedback); Mallivastaus block with its aligned chain.
+- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

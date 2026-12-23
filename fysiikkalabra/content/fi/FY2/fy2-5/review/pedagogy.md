@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d2480b75acb16991
+CONTENT-HASH: fbfe6912deeca2e3
 
 ## Blocking
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-batch delta review: added exit-ticket task (heat value plus efficiency, 1,4 · 10^2 MJ, reason asked) is clear, one step harder than task 1 and builds on fy2-4; teacher-approved text not re-judged.
+- Prior and hint now cite the Teho chapter for 1 kWh = 3,6 MJ, which is where the lesson teaches it.
+- Explain model answer rewording is correct Finnish and unchanged in content.

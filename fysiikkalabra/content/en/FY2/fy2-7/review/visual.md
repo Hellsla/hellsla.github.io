@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f6e5990c0841e7ec
+CONTENT-HASH: 82eb3e27bdf5999b
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] lesson.md "Why long distances use high voltage" — the paragraph is now about 150 words — split before "The same power can be transferred".
+- none
 
 ## Checked
-- batch delta review: fig-1..9,12..15-390, fig-row-1280, theory-1280-1/2, open-exit-1280.
+- Own 390 px captures of the built preview/en page (packet captures stale), every details and feedback opened: check-c2 card (four shortened options, feedback).
+- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

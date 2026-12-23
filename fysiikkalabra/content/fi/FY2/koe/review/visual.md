@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 6f85610ecedfd3c8
+CONTENT-HASH: 847b6eabc221dbae
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] tasks.json fy2-k6 c, scoring criterion (page-390-43) — "Loppu vaje katettiin" is a split compound — write "Loppuvaje katettiin".
-- [Minor] fy2-k4 a) graph (fig-1-390, page-390-23) — tick labels are small on a phone and the x axis says only "kk" — enlarge the SVG text and label the axis "kuukausi".
-- [Minor] solutions.md fy2-k4 b) Järkevyys (page-390-25) — "900 kWh kilowattia kohti" is terse — "noin 900 kWh huipputehon kilowattia kohti vuodessa".
-- [Minor] fy2-k6 b) Sijoitus (page-390-39) — the house count (≈ 4600) runs straight on from the energy chain with no lead-in — add "Talojen määrä:" before it.
-- [Minor] fy2-k2 c) Kaava and Sijoitus (page-390-11) — "hinta" is split from "= 42,7 kWh · …", and the product dot after E_verkko is unevenly spaced — set "hinta = …" as one formula with \text{hinta}.
+- [Minor] tasks.json fy2-k6 c and its criterion — "Loppu vaje" is a split compound — "Loppuvaje".
+- [Minor] fy2-k4 a) graph — tick labels are small on a phone and the x axis says only "kk" — larger text, "kuukausi".
+- [Minor] fy2-k4 b) Järkevyys — "900 kWh kilowattia kohti" is terse — "noin 900 kWh huipputehon kilowattia kohti vuodessa".
+- [Minor] fy2-k6 b) Sijoitus — the house count (≈ 4600) has no lead-in — add "Talojen määrä:".
+- [Minor] fy2-k2 c) — "hinta" is split from "= 42,7 kWh · …" — set it as one formula.
 
 ## Checked
-- Full review: FY2-koe-page-390-1 to -51 (every part, all boxes open).
-- fig-1-390, top-390, top-1280, page-1280-1, -14, -15, -22, -23.
-- Not opened: the other 1280 parts and the stage captures (same content at 390 px).
+- Full review: all page-390 tiles 1–52 (every part and box open), so every monivalinta option at phone width.
+- page-1280-1..3, fig-1-390.
+- Not opened: other 1280 tiles and stage captures (same content).
+- Lengthened options (a, b) and the reworded fy2-k4 text wrap cleanly; no clipping or overflow.
 
 ## Scores
 illustrations 3 · typography 4 · Finnish 4 · accessibility 4

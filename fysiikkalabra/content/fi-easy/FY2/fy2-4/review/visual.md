@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 373cc5a4435b46e7
+CONTENT-HASH: 3de117e48ff84ce2
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] inquiry.json hints — the third hint repeats "Valitse ... yksi rivi" from the first; optionally start it at "Jaa sarakkeen ...".
+- none
 
 ## Checked
-- batch delta review: fig 1–5, 10, 11, sim-390, fig-row-1280, open-exit-1280; changed hint and feedback judged from the diff.
+- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: Ennusta 2 card (three shortened options with their flow figures and feedback).
+- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

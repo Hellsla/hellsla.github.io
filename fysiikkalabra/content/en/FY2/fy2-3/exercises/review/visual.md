@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2ad546de2c8147ef
+CONTENT-HASH: 44145f9030584dc3
 
 ## Blocking
 - none
@@ -8,8 +8,9 @@ CONTENT-HASH: 2ad546de2c8147ef
 - none
 
 ## Checked
-- Delta: L3-06 and L1-09 cards at 390 px with hint, answer and solution open (own captures of preview/en/fy2-3.html): date format "16 August 2023" in task and solution, C_margin row, "almost twice the power of a kettle".
-- "snt" matches the answer field; no KaTeX errors, no clipping.
+- Own 390 px captures of the built preview/en page (packet captures stale), every details and feedback opened: L2-09 card (four reworded options, all feedback); solution reasonableness paragraph ("about 15 times").
+- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
+- "snt" kept as a known limitation.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

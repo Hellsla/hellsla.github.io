@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 06c16e6472f6e00c
+CONTENT-HASH: 5553e55e7b41e5a6
 
 ## Blocking
 - none
@@ -9,7 +9,5 @@ CONTENT-HASH: 06c16e6472f6e00c
 - exercises.json:176 — 10^9-palaute yhdistää kaksi virhettä (kilo luettiin megaksi ja kerroin unohtui) — nimeä mieluiten yksi virhe.
 
 ## Checked
-- Delta: 'samassa yksikössä' is the right concept (the old 'samaa kokoluokkaa' was wrong).
-- The tolerance sentence '±4 %:n tarkkuudella' is correct and easier to read.
-- Adding 'huoneenlämmöstä' makes the 90 kJ check followable (about 0.25 kg heated by 80 degrees).
-- Levels and counts unchanged.
+- Akkuvertailu (8,4 kJ < 54 kJ) on oikea ja konkreettinen; lyhyet lauseet ovat selkokielisiä.
+- Rest of the diff judged in context; teacher-approved text changes not re-judged.

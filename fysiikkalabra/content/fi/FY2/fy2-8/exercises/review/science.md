@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 02af8cee349cf80a
+CONTENT-HASH: b9a6a6363929f450
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md L1-06 Mallivastaus (line 143) — still says "yksinkertainen säteilytasapainomalli" and "efektiivinen säteilylämpötila", while the option's feedback now explains -18 °C in plain words; use the same sentence (same number and claim, so consistent).
-- solutions.md fy2-8-L2-12 Periaate — "lämmöksi" could be "lämpöenergiaksi" (carried from the previous report, outside this diff).
+None.
 
 ## Checked
-- Delta: L1-06 (options, feedback), L1-08 (new task), the Järkevyys row on Fingrid's emission estimate, answers.py.
-- L1-08: equal emissions give E = 820 · 1 / 12 = 68,3 kWh → 68 kWh; symbolic first; check 12 · 68 = 816 g ≈ 820 g; answer, unit, tolerance and answers.py agree. Both factors are life-cycle values, so the comparison is fair.
-- L1-06: the three rewritten distractors are false, their feedback still fits, one correct option; the figure descriptions match the new texts.
-- The -18 °C sentence is right (recomputed -18,6 °C with albedo 0,30).
-- Järkevyys: 820 · 10 = 8200 g against 150 g; dropping the ratio is right, because a life-cycle factor and Fingrid's estimate have different boundaries.
-- Hash 02af8cee349cf80a at the start and at the end.
+- Delta: the four reasons of fy2-8-L2-12 and one wording in solutions.md ("kaikki vuodet").
+- L2-12: 72 000 MJ / 0,90 = 80 000 MJ; / 47 MJ/kg = 1,70 · 10^3 kg → 10^3 kg.
+- The correct reason m = E_hyöty/(ηH) is the lesson's efficiency combined with E = Hm; its formula and feedback agree.
+- Distractors: m = HE has the wrong unit (3,8 · 10^6 MJ²/kg); m = ηE_hyöty/H gives 1379 kg, whose useful energy is 16 200 kWh, too little; 50 kg gives 588 kWh, about 3 %. Exactly one reason is correct.
+- The wrong formula with η also lands on 10^3 kg, but the reason asked for is the method, and its feedback shows why it fails.
+- The rewording in solutions.md changes no claim.
+- Hash b9a6a6363929f450 at the start and at the end.

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 11350c354311a2b9
+CONTENT-HASH: f07b3a1c43f43552
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy2-s1 a) Annettu — "vuosikulutus E = 380 GWh" mainitaan kahdesti (kuten fi) — poista toisto.
+- none
 
 ## Checked
-- Captures made from the built translation preview with a scratchpad copy of screenshot.py (it captures practice pages in fi only).
-- contact-1, -2, -3 and -5 (-4, -6 to -8 not opened): tasks a)–e), model answers, marking. No figures.
-- Changed sentences (s1 a three cases, s2 c "koko aikaa", s2 e "Moninkertaisesti pienempi") read naturally; layout intact.
+- Own 390 px captures of preview/fi-easy/FY2-sovella.html (packet captures stale), all boxes open: the whole page in tiles on a contact image; task s1 a) question at full size (reworded sentence).
+- No figures; no clipping, overflow or KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

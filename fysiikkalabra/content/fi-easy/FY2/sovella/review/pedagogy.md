@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 38a0b1d4b006ded3
+CONTENT-HASH: f07b3a1c43f43552
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md:4 (fy2-s1 a, Annettu) — kaksi 'ja'-sanaa peräkkäin — jaa: '... vuoden pituus $t = 8760\,\text{h}$ ja kaupungin vuosikulutus $E = 380\,\text{GWh}$. Lisäksi elinkaaren päästökertoimet: ...'
+- solutions.md:4 (fy2-s1 a, Annettu) — kaksi 'ja'-sanaa peräkkäin — '... $t = 8760\,\text{h}$ ja kaupungin vuosikulutus $E = 380\,\text{GWh}$. Lisäksi elinkaaren päästökertoimet: ...'
 
 ## Checked
-- Change since the passed version: only the duplicated annual consumption in fy2-s1 a) Annettu is removed.
-- The earlier judgement of the tasks, rubrics and solutions stands; Finnish stays easy to read.
-- practice.py check FY2 OK for fi-easy.
-- docs/coverage/FY2.md does not exist and is not in the packet, so coverage was not judged.
+- Muutos viime hyväksynnän (c6e31a3) jälkeen: s1-tehtävän kysymys 'Kuinka monta prosenttia päästö on pienempi ... kuin kivihiilellä?' on selvempi ja vastaa samoja vastauskenttiä.
+- Aiempi arvio tehtävistä, arviointikriteereistä ja ratkaisuista pätee.
+- docs/coverage/FY2.md ei ole, eikä se ole paketissa; kattavuutta ei arvioitu.

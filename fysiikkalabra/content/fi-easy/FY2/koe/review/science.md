@@ -1,20 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 44eccf3e187c0c98
+CONTENT-HASH: a8e2d6db5eb3b716
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md, fy2-k4 e) — not physics, but `practice.py check FY2/koe` fails: "formulas differ from Finnish". The two equations now end in a full stop; fi has a comma. The punctuation fits the fi-easy sentences, and the numbers are the same. — Move the full stop out of the formula or make fi match, so that the check passes.
-- solutions.md, fy2-k4 e) Periaate — "Ero on todellinen vain, jos se on suurempi kuin lukemien epävarmuus": a smaller difference can also be real; it only cannot be shown. The model answer says this rightly ("ei voi olla varma"), so no wrong picture is left (C). The same sentence is in fi and en. — "Eroa voi pitää todellisena vain, jos …"
-- solutions.md, fy2-k1 j) — carried: "säteilytasapainomalli" and "efektiivinen säteilylämpötila" go beyond FY2's qualitative greenhouse effect (C).
+- solutions.md fy2-k4 e) — the two equations now end in a comma, but the next sentence starts with a capital ("Erotuksen …", "Se on …"). Form only.
+- solutions.md fy2-k4 e) Annettu/Periaate — "jokaisen lukeman" means the three listed readings and is right in place. "Ero on todellinen vain, jos …": a smaller difference may be real, it only cannot be shown (carried, C). — "Eroa voi pitää todellisena vain, jos …"
+- solutions.md fy2-k1 j) — "säteilytasapainomalli" and "efektiivinen säteilylämpötila" go beyond FY2's qualitative greenhouse effect; say it in plain words (carried, C).
 
 ## Checked
-- Full packet read; hash 44eccf3e187c0c98 at the start and the end.
-- The previous Blocking item is fixed in both places (tasks.json criterion and solutions.md, k4 e): "väli, jolla oikea arvo todennäköisesti on".
-- k1: exactly one correct option in each of a–j; 43,2 kJ, 50 and 60 Wh, 70 %, 12,5 MW.
-- k2: 38,4 and 42,7 kWh, 3,88 h, 5,12 €, loss 4,3 kWh. k3: 4484 and 1686 kg; 8538 and 5328 kg.
-- k4: 5325 kWh, 35,5 %, 0,61 kW, 10,1 %; differences 20 and 440 kWh against 40 kWh.
-- k5: 175,2 GWh, 8176 houses (8400 from the rounded value).
-- k6: 40,9 and 7,8 %, export 3500 and import 1900 MW, 69,6 GWh, 4640, 23,7 and 34,7 TWh. k7: 2,16 MJ, 4,8, 2,67 h.
-- All agree with answers.py, and every number is the same as in fi (script).
-- Points: 20; 15 for each Osa 2 task; 20 for each Osa 3 task; the criteria add up.
+- Delta from git: options of k1 a) and b), the uncertainty sentence and skill links of k4, punctuation in solutions k4 e). The delta, k1 a)–b) and k4 e) were read; the rest is unchanged since the last pass.
+- The changed texts say the same physics as the Finnish ones; correct options are at the same places in all ten items.
+- k1 a): only the chain food → kinetic → electrical → radiant is right; the lengthened distractors start from electricity or light, or put chemical energy where the dynamo has none.
+- k1 b): energy to thermal energy and sound, total unchanged, is right; "disappears", "stored as potential energy on the floor" and "conserved only if it bounces as high" are false. The solutions still answer the options.
+- k1 c–j: unchanged, one correct option in each.
+- k4: the ± 20 kWh now covers the June, July and September readings, exactly those part e) uses; no other part needs an uncertainty, and December's 15 kWh can no longer be negative. The skill link to fy1-3 (measurement and uncertainty) is right.
+- k2: 38,4 and 42,7 kWh, 3,88 h, 5,12 €. k3: 4484 and 1686 kg; 8538 and 5328 kg. k4: 5325 kWh, 35,5 %, 0,61 kW, 10,1 %.
+- k5: 175,2 GWh, 8176 → 8200 houses. k6: 40,9 and 7,8 %, 69,6 GWh, 4640, 23,7 and 34,7 TWh. k7: 2,16 MJ, 4,8, 2,67 h. All agree with tasks.json and answers.py.
+- Points: 20, 15 for each Osa 2 task, 20 for each Osa 3 task; the criteria add up.
+- Hash a8e2d6db5eb3b716 at the start and at the end.

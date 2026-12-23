@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 60396b6711e36608
+CONTENT-HASH: bfd28f0c6d0b3ba4
 
 ## Blocking
 - none
@@ -8,7 +8,5 @@ CONTENT-HASH: 60396b6711e36608
 - solutions.md:384 — 'tarvittaisiin kaikki vuodet, jotka sivu näyttää' — 'tarvittaisiin kaikkien sivulla näkyvien vuosien luvut.'
 
 ## Checked
-- Delta: the lifecycle boundary now runs from construction to dismantling of the plant in the tasks, which is consistent and teaches the right meaning of 'elinkaari'.
-- The reworded tasks still ask the same thing; no answer is disclosed.
-- The tolerance sentence '±4 %:n tarkkuudella' is correct.
-- Levels and counts unchanged.
+- Perustelut ovat nyt rinnakkaisia: jokainen kuvaa laskutoimituksen, joten oikea ei erotu.
+- Jokaisessa häiritsijässä on yksi virhe, ja palaute sopii siihen.

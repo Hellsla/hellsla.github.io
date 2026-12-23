@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: bc498b9b67e813c2
+CONTENT-HASH: 1093b260c6e00fbb
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- inquiry.json:134 — P_t still means a wind turbine here while the other task now writes P_wind — use P_wind (or P_turbine) in both.
 
 ## Checked
-- batch delta review: the exit-ticket question is now clearer: it names the two terms to use, both taught in the lesson, and the model answer matches.
+- Feedback now sends the student to the numbers in the table, not to bars, and does not give the answer.
+- P_wind and P_other are used consistently in the consumption task's hint and solution.

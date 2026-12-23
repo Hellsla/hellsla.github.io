@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 60396b6711e36608
+CONTENT-HASH: bfd28f0c6d0b3ba4
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy2-8-L3-06 solution e) — "tarvittaisiin kaikki vuodet, jotka sivu näyttää" is slightly unclear — "tarvittaisiin jokaisen vuoden arvo; sivulta ne näkee".
+- none
 
 ## Checked
-- Delta: cards L1-09, L2-07, L2-08, L2-09, L3-06 at 390 px with solutions open (own captures of preview/fi-easy/fy2-8.html): tolerance wording, life-cycle definitions, "yksikössä g/kWh oli suurin", table and bar chart.
-- No KaTeX errors, no clipping.
+- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: L2-12 card (reworded options including the inline fractions, all feedback).
+- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
