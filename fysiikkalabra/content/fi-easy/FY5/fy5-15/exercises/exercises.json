@@ -73,7 +73,7 @@
         },
         {
           "text": "Ääni on kipukynnyksellä, koska asteikon nollakohta on valittu kaikkein voimakkaimman äänen mukaan.",
-          "feedback": "Kipukynnys on moninkertainen kuulokynnykseen verrattuna, joten se on asteikon yläpäässä. Asteikon nollakohta on valittu päinvastoin kuulokynnyksen mukaan. Kuulokynnys on heikoin ääni, jonka kuulee."
+          "feedback": "Kipukynnys on moninkertainen kuulokynnykseen verrattuna, joten se on asteikon yläpäässä. Asia on päinvastoin: asteikon nollakohta on valittu kuulokynnyksen mukaan. Kuulokynnys on heikoin ääni, jonka kuulee."
         },
         {
           "text": "Intensiteetti on $I_0$, koska silloin $\\lg(I/I_0) = \\lg 1 = 0$.",

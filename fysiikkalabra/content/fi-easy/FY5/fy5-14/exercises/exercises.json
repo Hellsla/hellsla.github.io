@@ -195,7 +195,7 @@
         },
         {
           "text": "$10^{-2}\\,\\text{m}$",
-          "feedback": "Virhe: kilo on luettu kymmenentuhatta kertaa, $2{,}0\\,\\text{kHz} = 2{,}0\\cdot10^{4}\\,\\text{Hz}$. Silloin $\\lambda \\approx 1{,}7\\cdot10^{-2}\\,\\text{m}$. Kilo tarkoittaa tuhatta: $1\\,\\text{kHz} = 10^{3}\\,\\text{Hz}$."
+          "feedback": "Virhe: etuliite kilo on tulkittu kymmeneksituhanneksi, $2{,}0\\,\\text{kHz} = 2{,}0\\cdot10^{4}\\,\\text{Hz}$. Silloin $\\lambda \\approx 1{,}7\\cdot10^{-2}\\,\\text{m}$. Kilo tarkoittaa tuhatta: $1\\,\\text{kHz} = 10^{3}\\,\\text{Hz}$."
         },
         {
           "text": "$10^{-1}\\,\\text{m}$",
@@ -400,7 +400,7 @@
     {
       "id": "fy5-14-L3-02",
       "level": 3,
-      "text": "Viulisti soittaa A-kieltä yhtä aikaa $440\\,\\text{Hz}$:n viritysäänen kanssa. Hän kuulee huojuntataajuuden $4\\,\\text{Hz}$ eli neljä voimakasta hetkeä joka sekunti. Kun hän kiristää kieltä hieman, huojuntataajuus kasvaa arvoon $6\\,\\text{Hz}$. Mikä oli kielen taajuus ennen kiristämistä? Perustele, miksi vastaus on yksikäsitteinen.",
+      "text": "Viulisti soittaa A-kieltä yhtä aikaa $440\\,\\text{Hz}$:n viritysäänen kanssa. Hän kuulee huojuntataajuuden $4\\,\\text{Hz}$ eli neljä voimakasta hetkeä joka sekunti. Kun hän kiristää kieltä hieman, huojuntataajuus kasvaa arvoon $6\\,\\text{Hz}$. Mikä oli kielen taajuus ennen kiristämistä? Perustele, miksi vain yksi vastaus on mahdollinen.",
       "answer": 444,
       "unit": "Hz",
       "tolerance": 0.002

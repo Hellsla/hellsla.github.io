@@ -39,7 +39,7 @@ Aallot jaetaan kahteen lajiin. Jako riippuu siitä, mihin suuntaan väliaineen h
 ```pysahdy
 Kierrejousen päätä työnnetään edestakaisin. Mihin suuntaan jousen kierrokset värähtelevät, kun katsotaan aallon etenemissuuntaa?
 ---
-Samaan suuntaan kuin aalto etenee. Aalto on siis pitkittäinen. Tihentymät etenevät, mutta jokainen kierros heilahtelee vain paikallaan.
+Edestakaisin samassa linjassa, jossa aalto etenee, eli etenemissuunnan suuntaisesti. Aalto on siis pitkittäinen. Tihentymät etenevät, mutta jokainen kierros heilahtelee vain paikallaan.
 ```
 
 ## Kaava: Aaltoliikkeen perusyhtälö

@@ -371,7 +371,7 @@
       "unit": "%",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 100, "feedback": "Desibeleistä ei voi ottaa keskiarvoa. Laske kummankin jakson annos erikseen."}
+        {"value": 100, "feedback": "Desibeleistä ei voi ottaa keskiarvoa. Laske ensin kummankin jakson annos erikseen. Yhdistä sitten annokset."}
       ]
     },
     {

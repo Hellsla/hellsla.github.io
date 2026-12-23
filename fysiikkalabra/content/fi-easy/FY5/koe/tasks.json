@@ -1100,7 +1100,7 @@
        "detail": "$$\\begin{aligned} t &= 8\\,\\text{h} : 2^6 \\\\ &= 0{,}125\\,\\text{h} \\\\ &= 7{,}5\\,\\text{min} \\end{aligned}$$."
       },
       {
-       "text": "Laskin tulppien todellisella vaimennuksella korvan tason $91\\,\\text{dB}$. Laskin sitä vastaavan vertailuajan $2{,}0\\,\\text{h}$.",
+       "text": "Laskin tulppien todellisella vaimennuksella, että korvalle tulee $91\\,\\text{dB}$. Laskin sitä vastaavan vertailuajan $2{,}0\\,\\text{h}$.",
        "tag": "math",
        "points": 1
       },

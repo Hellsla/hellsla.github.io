@@ -367,7 +367,7 @@ Vaaka-akselilla on langan pituus $l\ (\text{m})$ ja pystyakselilla $T^2\ (\text{
   <foreignObject x="285.5" y="324" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 4{,}02\,\text{s}^2/\text{m}$</span></div></foreignObject>
 </svg>
 
-**Mallivastaus:** Pisteet ovat lähes suoralla. Siksi jaksonajan neliö riippuu lineaarisesti mitatusta langan pituudesta $l$. Heilurin mallin mukaan $T^2$ on suoraan verrannollinen heilurin pituuteen $L$. Mitattu $l$ eroaa heilurin pituudesta lisäyksellä. Suora piirretään pisteiden joukon keskeltä. Pisteitä ei yhdistetä murtoviivaksi, koska mittauspisteet eivät yleensä ole täsmälleen samalla suoralla mittausepävarmuuden vuoksi. Kun suoraa jatketaan pystyakselille, se leikkaa akselin hieman origon yläpuolella, noin kohdassa $0{,}09\,\text{s}^2$.
+**Mallivastaus:** Pisteet ovat lähes suoralla. Siksi jaksonajan neliö riippuu lineaarisesti mitatusta langan pituudesta $l$. Heilurin mallin mukaan $T^2$ on suoraan verrannollinen heilurin pituuteen $L$. Mitattu $l$ ei ole sama kuin heilurin pituus, vaan niiden erona on lisäys. Suora piirretään pisteiden joukon keskeltä. Pisteitä ei yhdistetä murtoviivaksi, koska mittauspisteet eivät yleensä ole täsmälleen samalla suoralla mittausepävarmuuden vuoksi. Kun suoraa jatketaan pystyakselille, se leikkaa akselin hieman origon yläpuolella, noin kohdassa $0{,}09\,\text{s}^2$.
 
 ### c)
 **Annettu:** b-kohdan suora

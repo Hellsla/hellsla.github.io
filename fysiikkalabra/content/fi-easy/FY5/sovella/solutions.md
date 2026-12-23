@@ -5,7 +5,7 @@
 **Kysytty:** vaunun etäisyys $r$ tornin akselista, kun painojen kokonaismomentti on nolla
 **Periaate:** Puomiin vaikuttaa kolme painoa. Ne ovat kuorman paino vaunun kohdalla (vaijerin kautta), puomin oma paino sen painopisteessä ja vastapainon paino. Puomi kääntyy tornin pystysuoran akselin ympäri. Pystysuorat painot ovat kuitenkin tämän akselin suuntaisia, eivätkä ne kierrä puomia sen ympäri.
 
-Painot pyrkivät kallistamaan puomia sen pystytasossa. Siksi momentit lasketaan vaakasuoran momenttiakselin A suhteen. Akseli A kulkee tornin kohdalla, ja se on kohtisuorassa tätä tasoa vastaan. Voiman varsi on matka akselilta A voiman vaikutussuoralle.
+Painot pyrkivät kallistamaan puomia sen pystytasossa. Siksi momentit lasketaan vaakasuoran momenttiakselin A suhteen. Akseli A kulkee tornin kohdalla, ja se on kohtisuorassa tätä tasoa vastaan. Voiman varsi on voiman vaikutussuoran kohtisuora etäisyys akselista A.
 
 Painot ovat pystysuoria ja akseli on vaakasuora. Siksi varsi on painon vaakasuora etäisyys tornin akselista. Kuorma ja puomin paino kiertävät puomia kuorman puolelle. Vastapaino kiertää puomia vastakkaiseen suuntaan. Tasapainossa momenttien summa on nolla.
 **Kaava:** $$\begin{aligned} M &= Fr,\quad F = mg \\ \Sigma M &= m_\text{p} g r_\text{p} + m g r - m_\text{v} g r_\text{v} = 0 \\ m g r &= m_\text{v} g r_\text{v} - m_\text{p} g r_\text{p} \\ r &= \dfrac{m_\text{v} r_\text{v} - m_\text{p} r_\text{p}}{m} \end{aligned}$$

@@ -61,7 +61,7 @@
         },
         {
           "text": "Kaksi kertaa niin suuren kuin ennen.",
-          "feedback": "Kitkan tarve kasvaa nopeammin kuin nopeus. Nopeammalla autolla nopeusnuoli on pidempi, joten saman suunnanmuutoksen nopeuden muutos on suurempi. Lisäksi nopeampi auto kääntyy saman kulman lyhyemmässä ajassa. Sen nopeuden suunta muuttuu siis nopeammin. Mallin arvoissa tarvittava kitka kasvaa $3{,}0\\,\\text{kN}$:sta $12\\,\\text{kN}$:iin eli nelinkertaiseksi, kun nopeus kasvaa $10\\,\\text{m/s}$:sta $20\\,\\text{m/s}$:iin."
+          "feedback": "Kitkan tarve kasvaa nopeammin kuin nopeus. Nopeammalla autolla nopeusnuoli on pidempi. Siksi nopeus muuttuu enemmän, vaikka suunta kääntyy saman verran. Lisäksi nopeampi auto kääntyy saman kulman lyhyemmässä ajassa. Sen nopeuden suunta muuttuu siis nopeammin. Mallin arvoissa tarvittava kitka kasvaa $3{,}0\\,\\text{kN}$:sta $12\\,\\text{kN}$:iin eli nelinkertaiseksi, kun nopeus kasvaa $10\\,\\text{m/s}$:sta $20\\,\\text{m/s}$:iin."
         },
         {
           "text": "Yhtä suuren, koska rata on sama.",
@@ -469,7 +469,7 @@
       "criteria": [
         {
           "key": "fbd_object",
-          "detail": "Kuviossa on vain kiekko. Siinä ei ole narua, tappia eikä jäätä voimineen."
+          "detail": "Kuviossa on vain kiekko. Narua, tappia ja jäätä ei piirretä, eikä niihin vaikuttavia voimia."
         },
         {
           "key": "fbd_forces",
@@ -485,7 +485,7 @@
         },
         {
           "key": "fbd_magnitudes",
-          "detail": "Tukivoima on yhtä pitkä kuin paino. Jännitysvoima on vajaa puolet painon pituudesta. Kiihtyvyys piirretään, jos se piirretään, erikseen kiekon viereen."
+          "detail": "Tukivoima on yhtä pitkä kuin paino. Jännitysvoima on vajaa puolet painon pituudesta. Jos piirrät kiihtyvyyden, piirrä se erikseen kiekon viereen."
         },
         {
           "key": "fbd_equations",

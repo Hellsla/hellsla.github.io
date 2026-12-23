@@ -10,7 +10,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.1265, "feedback": "Tarkista jaksonajan kaava. Kaikki osat eivät ole mukana."},
-        {"value": 0.1005, "feedback": "Tarkista jaksonajan kaava. Mitä luvuille tehdään ennen kertolaskua?"}
+        {"value": 0.1005, "feedback": "Tarkista jaksonajan kaava. Massa jaetaan jousivakiolla. Mitä tälle tulokselle tehdään ennen kertolaskua?"}
       ]
     },
     {
@@ -22,7 +22,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.2473, "feedback": "Tarkista jaksonajan kaava. Kaikki osat eivät ole mukana."},
-        {"value": 0.3843, "feedback": "Tarkista jaksonajan kaava. Mitä luvuille tehdään ennen kertolaskua?"}
+        {"value": 0.3843, "feedback": "Tarkista jaksonajan kaava. Pituus jaetaan putoamiskiihtyvyydellä. Mitä tälle tulokselle tehdään ennen kertolaskua?"}
       ]
     },
     {
@@ -46,7 +46,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.3, "feedback": "Vertaa laskuasi energian kaavaan. Ovatko kaikki kertoimet mukana?"},
-        {"value": 3, "feedback": "Katso kaavasta, onko amplitudi potenssissa. Yksi neliö näyttää puuttuvan."}
+        {"value": 3, "feedback": "Katso kaavasta, mihin potenssiin amplitudi on korotettu. Yksi neliö näyttää puuttuvan."}
       ]
     },
     {
@@ -203,7 +203,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 1.2, "feedback": "Tämä on uusi massa yhteensä. Kysytään, paljonko massaa lisätään."},
-        {"value": 0.3, "feedback": "Jaksonaika ei kasva suoraan massan mukana. Katso kaavasta, miten massa vaikuttaa."}
+        {"value": 0.3, "feedback": "Jaksonaika ei ole suoraan verrannollinen massaan. Katso kaavasta, miten massa vaikuttaa."}
       ]
     },
     {

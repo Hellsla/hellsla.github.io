@@ -43,7 +43,7 @@
       "unit": "N",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 117.7, "feedback": "Lankkua kannattaa useampi tuki. Miten paino jakautuu tuille?"},
+        {"value": 117.7, "feedback": "Lankku on useamman kuin yhden tuen varassa. Miten paino jakautuu tuille?"},
         {"value": 6, "feedback": "Kysytään voimaa. Massa ja paino ovat eri asioita."}
       ]
     },
@@ -77,7 +77,7 @@
         },
         {
           "text": "Tanko lähtee liikkumaan ylöspäin, koska ylöspäin vetävä voima on vasemmassa päässä.",
-          "feedback": "Voimat ovat yhtä suuret ja vastakkaiset, joten voimien summa on nolla. Silloin tangon painopisteen liike ei muutu. Voiman vaikutuspiste ei ratkaise liikettä eteenpäin vaan kiertymistä."
+          "feedback": "Voimat ovat yhtä suuret ja vastakkaiset, joten voimien summa on nolla. Silloin tangon painopisteen liike ei muutu. Voiman vaikutuspiste ei vaikuta siihen, lähteekö tanko etenemään. Se vaikuttaa siihen, kiertyykö tanko."
         },
         {
           "text": "Tanko alkaa kiertyä, koska voimien momentit kiertävät sitä samaan suuntaan.",

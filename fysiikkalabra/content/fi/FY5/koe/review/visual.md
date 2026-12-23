@@ -1,19 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: c61ee8616728117c
+VERDICT: PASS
+CONTENT-HASH: 68f857152ca27f40
 
 ## Blocking
-- [Critical] tasks.json fy5-k2 b, ensimmäisen rastin selite (page-390-14) — 390 px:n leveydellä kaava "$N \cdot 1{,}2\,\text{m} = G \cdot 2{,}0\,\text{m} + F_\text{h} \cdot 4{,}0\,\text{m}$" katkeaa oikeasta reunasta: näkyviin jää "$F_\text{h} \cdot 4{,}$" (mitattu 21 px yli) — opiskelija ei näe pisteytysehdon lukua ja yksikköä — jaa kaava kahdeksi kaavaksi kuten saman selitteen ensimmäinen: "$N \cdot 1{,}2\,\text{m} = G \cdot 2{,}0\,\text{m}$ $+ F_\text{h} \cdot 4{,}0\,\text{m}$".
 
 ## Polish
-- [Minor] Pisteytysotsikko "… enintään 15 p" — 390 px:llä "p" jää yksin riville — sitomaton välilyönti (jaettu malli).
+- [Minor] Pisteytysotsikko "… enintään 20 p" — 390 px:llä "p" jää yksin riville — sitomaton välilyönti (jaettu malli).
 - [Minor] Osien ohjerivi "vastaa kaikkiin kohtiin …" alkaa pienellä kirjaimella omalla rivillään — iso alkukirjain (jaettu malli).
 - [Minor] fy5-k3-fbd — $\overline{a}$ alkaa erillään $\overline{F}$:stä ja nuoli näyttää irralliselta — vain, jos kuvaa muutenkin muutetaan.
 
 ## Checked
-- contact-1…6 ja 14…16; fig-1…fig-8 (390 px); top-1280; page-390-14; page-1280-5.
-- Leikkautumismittaus koko sivulta 360 ja 390 px:llä, kaikki avattuna: yksi osuma (yllä).
-- tasks.json-tekstit luettu kokonaan.
-- Avaamatta: muut contact-arkit (vaihekaappaukset ja 1280 px:n loppuosa).
+- Round 1:n leikkautunut kaava (fy5-k2 b) on jaettu ja näkyy kokonaan: page-390-14 ja oma rajaus fi-k2b-390.
+- Muutetut tekstit 390 px:llä: fi-k6e-390 (kriteeri) ja fi-k2d-390 (Periaate).
+- contact-1, top-390, figures fig-1…fig-8 (390 px, koostekuvana).
+- Leikkautumismittaus 360, 390 ja 1280 px:llä kaikki avattuna: ei osumia, ei KaTeX-virheitä, ei ylivuotoa.
+- Muita sivun osia en avannut uudelleen; round 1 tarkasti contact-1…6 ja 14…16.
 
 ## Scores
-illustrations 4 · typography 3 · Finnish 4 · accessibility 3
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

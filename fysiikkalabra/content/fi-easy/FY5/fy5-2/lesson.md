@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Kaksi tasapainoehtoa
-Luvussa *Momentti: voiman kiertävä vaikutus* opittiin, että voima kiertää kappaletta sitä enemmän, mitä suurempi on voiman momentti $M = Fr$. Levossa olevalle kappaleelle ei riitä, että voimat kumoavat toisensa. Kappale on **tasapainossa**, kun se ei lähde liikkeelle eikä kiertymään. Liikkeen suhteen ehto on tuttu Newtonin laeista: voimien summa on nolla. Kiertymisen suhteen ehto on uusi: voimien momenttien summa on nolla. Kuvassa viivaimeen vaikuttaa kahdessa tapauksessa kaksi yhtä suurta ja vastakkaista voimaa. Siksi voimien summa on nolla. Vasemmalla voimat ovat samalla suoralla, eivätkä ne kierrä viivainta. Oikealla voimat ovat eri suorilla, ja niiden momentit kiertävät viivainta samaan suuntaan. Viivain alkaa kiertyä, vaikka sen keskipiste ei lähde liikkeelle.
+Luvussa *Momentti: voiman kiertävä vaikutus* opittiin, että voima kiertää kappaletta sitä enemmän, mitä suurempi on voiman momentti $M = Fr$. Levossa olevalle kappaleelle ei riitä, että voimat kumoavat toisensa. Kappale on **tasapainossa**, kun se ei lähde etenemään eikä kiertymään. Etenemisen suhteen ehto on tuttu Newtonin laeista: voimien summa on nolla. Kiertymisen suhteen ehto on uusi: voimien momenttien summa on nolla. Kuvassa viivaimeen vaikuttaa kahdessa tapauksessa kaksi yhtä suurta ja vastakkaista voimaa. Siksi voimien summa on nolla. Vasemmalla voimat ovat samalla suoralla, eivätkä ne kierrä viivainta. Oikealla voimat ovat eri suorilla, ja niiden momentit kiertävät viivainta samaan suuntaan. Viivain alkaa kiertyä, vaikka sen keskipiste ei lähde liikkeelle.
 
 <svg data-fig="pari" viewBox="0 0 600 330" role="img" aria-label="Kaavakuva, viivain pöydällä ylhäältä katsottuna, kaksi tapausta. Vasemmalla yhtä suuret ja vastakkaiset voimat F1 ja F2 vetävät viivaimen päistä viivaimen suuntaisesti samalla suoralla: voimien summa ja momenttien summa ovat nolla, eikä viivain kierry. Oikealla yhtä suuret ja vastakkaiset voimat vaikuttavat viivaimen päihin kohtisuoraan sitä vastaan eri suorilla: voimien summa on nolla, mutta momenttien summa ei, ja viivain alkaa kiertyä, mitä kuvaa kaareva nuoli." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-2-pari.webp" x="0" y="0" width="600" height="340" preserveAspectRatio="none"/>
@@ -58,7 +58,7 @@ Kappale on tasapainossa, kun voimien summa on nolla ja voimien momenttien summa 
 &\Sigma M = 0
 \end{aligned}
 ```
-Tässä $\Sigma\overline{F}$ on kappaleeseen vaikuttavien voimien vektorisumma ($\text{N}$). $\Sigma M$ on voimien momenttien summa jonkin pisteen suhteen ($\text{Nm}$). Ensimmäinen on **tasapainoehto liikkeen suhteen**. Toinen on **momenttiehto** eli tasapainoehto kiertymisen suhteen. Komponenteittain ensimmäinen ehto on $\Sigma F_x = 0$ ja $\Sigma F_y = 0$. Momentit lasketaan kuten luvussa *Momentti: voiman kiertävä vaikutus*: $M = Fr$, missä $r$ on voiman varsi. Etumerkki kertoo kiertosuunnan. Tässä luvussa vastapäivään kiertävä momentti on positiivinen.
+Tässä $\Sigma\overline{F}$ on kappaleeseen vaikuttavien voimien vektorisumma ($\text{N}$). $\Sigma M$ on voimien momenttien summa jonkin pisteen suhteen ($\text{Nm}$). Ensimmäinen on **tasapainoehto etenemisen suhteen**. Toinen on **momenttiehto** eli tasapainoehto kiertymisen suhteen. Komponenteittain ensimmäinen ehto on $\Sigma F_x = 0$ ja $\Sigma F_y = 0$. Momentit lasketaan kuten luvussa *Momentti: voiman kiertävä vaikutus*: $M = Fr$, missä $r$ on voiman varsi. Etumerkki kertoo kiertosuunnan. Tässä luvussa vastapäivään kiertävä momentti on positiivinen.
 
 ### Momenttipisteen valinta
 Levossa oleva kappale ei kierry minkään pisteen ympäri. Siksi momenttiehto pätee jokaisen pisteen suhteen. Momenttipisteeksi kannattaa valita tuntemattoman voiman vaikutuspiste. Silloin sen voiman varsi on nolla, eikä voima näy momenttiehdossa. Jos voima ei ole kohtisuorassa sauvamaista kappaletta (lankku, tanko) vastaan, se jaetaan komponentteihin. Kun momenttipiste on sauvan suoralla, momentin antaa sauvaa vastaan kohtisuora komponentti kerrottuna etäisyydellä momenttipisteestä. Kuvassa tangon päähän vaikuttava voima $\overline{F}$ muodostaa tangon kanssa kulman $\alpha$. Tangon suuntainen komponentti $F\cos\alpha$ kulkee saranan kautta eikä kierrä tankoa. Kohtisuora komponentti $F\sin\alpha$ antaa momentin $M = F\sin\alpha \cdot r$. Tässä $r$ on kohtisuoran komponentin varsi eli vaikutuskohdan etäisyys saranasta. Se on sama pituus, jota luvussa *Momentti: voiman kiertävä vaikutus* merkittiin $d$:llä. Tapa antaa saman tuloksen kuin koko voiman varsi. Koko voiman varsi on $r\sin\alpha$, ja $M = F \cdot r\sin\alpha$.
@@ -78,7 +78,7 @@ Kuvan lankku on kahden tuen varassa. Lasketaan momentit painopisteen suhteen. Pa
 ```latex
 N_1 r_1 = N_2 r_2
 ```
-Tässä $N_1$ ja $N_2$ ovat tukivoimat ($\text{N}$) ja $r_1$ ja $r_2$ ovat tukien etäisyydet painopisteestä ($\text{m}$). Painopistettä lähempänä oleva tuki kantaa siis suuremman osan painosta. Liikkeen suhteen ehdosta saadaan, että tukivoimien summa on $N_1 + N_2 = G$.
+Tässä $N_1$ ja $N_2$ ovat tukivoimat ($\text{N}$) ja $r_1$ ja $r_2$ ovat tukien etäisyydet painopisteestä ($\text{m}$). Painopistettä lähempänä oleva tuki kantaa siis suuremman osan painosta. Etenemisen suhteen ehdosta saadaan, että tukivoimien summa on $N_1 + N_2 = G$.
 
 <svg data-fig="lankku" viewBox="0 0 600 290" role="img" aria-label="Voimakuvio: tasa-aineinen lankku kahden tuen varassa, suorakulmiona. Paino G lähtee lankun keskeltä painopisteestä alas. Tukivoimat N1 ja N2 osoittavat ylös ja päättyvät lankun alapintaan tukien kohdalla. Tuki 1 on etäisyydellä r1 painopisteestä ja tuki 2 lyhyemmällä etäisyydellä r2. Nuolten pituudet ovat mittakaavassa: N2 on pidempi kuin N1, ja yhdessä ne ovat yhtä pitkät kuin G." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-2-lankku.webp" x="17.9" y="14.4" width="574.2" height="285.9" preserveAspectRatio="none"/>
@@ -127,7 +127,7 @@ Kysytään kantajien voimia $N_\text{A}$ ja $N_\text{B}$.
 
 <!-- vaihe -->
 
-**Periaate.** Hirsi on levossa. Siksi se on tasapainossa sekä liikkeen että kiertymisen suhteen. Kappaleeksi valitaan hirsi. Voimakuviossa siihen vaikuttavat paino $\overline{G}$ painopisteestä alas sekä kantajien voimat $\overline{N}_\text{A}$ ja $\overline{N}_\text{B}$ ylös. Momenttipisteeksi valitaan A. Silloin $N_\text{A}$:n varsi on nolla. Vastapäivään kiertävä momentti on positiivinen. Tuntematon $N_\text{B}$ saadaan momenttiehdosta. Sen jälkeen $N_\text{A}$ saadaan voimien summasta.
+**Periaate.** Hirsi on levossa. Siksi se on tasapainossa sekä etenemisen että kiertymisen suhteen. Kappaleeksi valitaan hirsi. Voimakuviossa siihen vaikuttavat paino $\overline{G}$ painopisteestä alas sekä kantajien voimat $\overline{N}_\text{A}$ ja $\overline{N}_\text{B}$ ylös. Momenttipisteeksi valitaan A. Silloin $N_\text{A}$:n varsi on nolla. Vastapäivään kiertävä momentti on positiivinen. Tuntematon $N_\text{B}$ saadaan momenttiehdosta. Sen jälkeen $N_\text{A}$ saadaan voimien summasta.
 
 <!-- vaihe -->
 
@@ -178,7 +178,7 @@ Toinen virhe on luulla, että kuormitettu lankku kaatuu heti, kun kuorma on tuen
 Kolmas virhe on uskoa, että momentit pitää laskea vain painopisteen tai tuen suhteen. Momenttiehto pätee minkä tahansa pisteen suhteen. Eri pisteistä laskettuna saadaan samat voimat. Hyvä valinta vain lyhentää laskua.
 
 ## Tiivistelmä
-- Kappale on tasapainossa, kun voimien summa on nolla, $\Sigma\overline{F} = \overline{0}$ (liikkeen suhteen), ja voimien momenttien summa on nolla, $\Sigma M = 0$ (kiertymisen suhteen).
+- Kappale on tasapainossa, kun voimien summa on nolla, $\Sigma\overline{F} = \overline{0}$ (etenemisen suhteen), ja voimien momenttien summa on nolla, $\Sigma M = 0$ (kiertymisen suhteen).
 - Momenttiehto pätee minkä tahansa pisteen suhteen. Momenttipisteeksi kannattaa valita tuntemattoman voiman vaikutuspiste.
 - Paino vaikuttaa painopisteessä. Tasa-aineisen symmetrisen kappaleen painopiste on keskellä. Kahden tuen varassa olevalle lankulle pätee $N_1 r_1 = N_2 r_2$: painopistettä lähempänä oleva tuki kantaa enemmän.
 - Tuettu kappale pysyy pystyssä, kun painopisteen kautta kulkeva pystysuora osuu tukipinnan kohdalle. Muuten se kaatuu.

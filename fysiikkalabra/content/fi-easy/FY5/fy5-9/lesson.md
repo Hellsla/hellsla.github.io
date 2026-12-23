@@ -67,7 +67,7 @@ Amplitudi $A$ on suurin poikkeama tasapainoasemasta. Jaksonaika $T$ on aika, jon
 <figure class="unit-photo"><img src="pics/fy5/foucault-pendulum.webp" alt="Kiiltävä metallipallo roikkuu ohuen vaijerin varassa. Alla on värikäs pyöreä alusta."><figcaption>Foucault'n heiluri tiedemuseossa Japanissa. Kun heilahdus on pieni, heilurin jaksonaika ei riipu amplitudista. Se riippuu vain heilurin pituudesta ja putoamiskiihtyvyydestä.</figcaption></figure>
 
 ### Miksi amplitudi ei muuta jaksonaikaa
-Harmonisella värähtelijällä on erikoinen ominaisuus. Kaksinkertaista amplitudi. Silloin kappale kulkee yhden jakson aikana kaksinkertaisen matkan. Samalla voima jokaisessa vastaavassa kohdassa kaksinkertaistuu, koska $F$ on verrannollinen poikkeamaan.
+Harmonisella värähtelijällä on erikoinen ominaisuus. Oletetaan, että amplitudi kaksinkertaistetaan. Silloin kappale kulkee yhden jakson aikana kaksinkertaisen matkan. Samalla voima jokaisessa vastaavassa kohdassa kaksinkertaistuu, koska $F$ on verrannollinen poikkeamaan.
 
 Kaksinkertainen voima antaa kaksinkertaisen kiihtyvyyden. Samassa ajassa kaksinkertainen kiihtyvyys kasvattaa nopeutta kaksinkertaisesti. Pidempi matka kuljetaan siis suuremmalla nopeudella, ja aikaa kuluu yhtä paljon. Harmonisen värähtelijän jaksonaika ei riipu amplitudista. Se riippuu vain siitä, kuinka suuri massa liikkuu ja kuinka jäykkä jousi palauttaa sitä.
 

@@ -312,7 +312,7 @@
         "concept",
         "reasoning"
       ],
-      "text": "Kaksi seismografiasemaa A ja B mittaa saman maanjäristyksen. Asemalla A S-aalto saapuu $8{,}0\\,\\text{s}$ P-aallon jälkeen. Asemalla B S-aalto saapuu $24{,}0\\,\\text{s}$ P-aallon jälkeen. Asemat eivät tiedä, milloin järistys tapahtui.\n\nOletetaan, että P-aallon nopeus on $6{,}0\\,\\text{km/s}$ ja S-aallon nopeus $3{,}5\\,\\text{km/s}$ koko matkalla kummallekin asemalle. Luvut ovat esimerkkiarvoja.\n\nMiten asemien etäisyydet järistyksen alkukohdasta suhtautuvat toisiinsa eli kumpi on kauempana ja kuinka paljon?",
+      "text": "Kaksi seismografiasemaa A ja B mittaa saman maanjäristyksen. Asemalla A S-aalto saapuu $8{,}0\\,\\text{s}$ P-aallon jälkeen. Asemalla B S-aalto saapuu $24{,}0\\,\\text{s}$ P-aallon jälkeen. Asemat eivät tiedä, milloin järistys tapahtui.\n\nOletetaan, että P-aallon nopeus on $6{,}0\\,\\text{km/s}$ ja S-aallon nopeus $3{,}5\\,\\text{km/s}$ koko matkalla kummallekin asemalle. Luvut ovat esimerkkiarvoja.\n\nMiten asemien etäisyydet järistyksen alkukohdasta suhtautuvat toisiinsa eli kumpi on kauempana ja kuinka monta kertaa kauempana?",
       "answer": "Asema B on kolme kertaa niin kaukana järistyksestä kuin asema A.",
       "unit": "",
       "tolerance": 0.02,
@@ -454,7 +454,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Merenpohjan järistys synnyttää tsunamin. Tsunami etenee suoraan rannikolle kolmen osuuden kautta. Taulukossa on osuuksien pituudet ja veden syvyydet (esimerkkiaineisto). Oletetaan, että syvyys on jokaisella osuudella vakio. Oletetaan myös, että aallonpituus on valtamerellä noin $200\\,\\text{km}$ ja rannikollakin yli $10\\,\\text{km}$, eli se on kaikilla osuuksilla paljon suurempi kuin veden syvyys. Aallon nopeus noudattaa kaavaa $v = \\sqrt{g h}$.\n\na) Laske tsunamin kulkuaika jokaisella osuudella ja koko matkalla.\n\nb) Vertaa osuuksien 1 ja 3 kulkuaikoja. Selitä, miksi lyhyin osuus vie kuitenkin yli puolet osuuden 1 ajasta. Perustele myös, miksi kaava on käypä viimeisellä osuudella.\n\nVastauslaatikkoon kirjoitetaan a-kohdan koko matkan kulkuaika minuutteina.",
+      "text": "Merenpohjan järistys synnyttää tsunamin. Tsunami etenee suoraan rannikolle kolmen osuuden kautta. Taulukossa on osuuksien pituudet ja veden syvyydet (esimerkkiaineisto). Oletetaan, että syvyys on jokaisella osuudella vakio. Oletetaan myös, että aallonpituus on valtamerellä noin $200\\,\\text{km}$ ja rannikollakin yli $10\\,\\text{km}$, eli se on kaikilla osuuksilla paljon suurempi kuin veden syvyys. Aallon nopeus noudattaa kaavaa $v = \\sqrt{g h}$.\n\na) Laske tsunamin kulkuaika jokaisella osuudella ja koko matkalla.\n\nb) Vertaa osuuksien 1 ja 3 kulkuaikoja. Selitä, miksi lyhyin osuus vie kuitenkin yli puolet osuuden 1 ajasta. Perustele myös, miksi kaavaa voi käyttää viimeisellä osuudella.\n\nVastauslaatikkoon kirjoitetaan a-kohdan koko matkan kulkuaika minuutteina.",
       "answer": 57,
       "unit": "min",
       "tolerance": 0.03,

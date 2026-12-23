@@ -168,7 +168,7 @@ akselit 0
 ## fy5-4-L1-06
 **Kysytty:** mikä selittää, miksi matkustaja painautuu kaarteessa ovea vasten.
 **Periaate:** Tasaisessa ympyräliikkeessä nopeuden suunta muuttuu. Siksi kiihtyvyys ja kokonaisvoima osoittavat kohti kaarteen keskipistettä. Voima tarvitaan, jotta matkustaja kääntyy auton mukana. Ulospäin osoittavaa voimaa ei tarvita, eikä sellaista ole.
-**Mallivastaus:** Matkustajan keho pyrkii jatkamaan suoraan, kun auto kääntyy. Ovi painaa matkustajaa sisäänpäin ja pakottaa hänet kaarteeseen. Tämä voima tuntuu siltä, että matkustaja painuu ulospäin ovea vasten.
+**Mallivastaus:** Matkustajan keho pyrkii jatkamaan suoraan, kun auto kääntyy. Ovi painaa matkustajaa sisäänpäin ja pakottaa hänet kaarteeseen. Matkustajasta tämä voima tuntuu siltä kuin hän painautuisi ulospäin ovea vasten.
 
 Väite keskipakoisvoimasta on väärä, koska mikään kappale ei vedä matkustajaa ulospäin. Väite, ettei sivuttaista voimaa ole, on väärä. Vauhti pysyy samana, mutta nopeuden suunta muuttuu. Kitka istuimen ja matkustajan välillä vastustaa liukumista ulospäin, joten se osoittaa sisäänpäin.
 

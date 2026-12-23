@@ -118,7 +118,7 @@
         },
         {
           "text": "Voima on $2F$, koska voima on suoraan verrannollinen massaan eikä etäisyys vaikuta siihen.",
-          "feedback": "Massa kaksinkertaistaa voiman. Etäisyyden kaksinkertaistuminen kuitenkin pienentää sitä, ja sitä ei otettu huomioon."
+          "feedback": "Massa kaksinkertaistaa voiman. Etäisyyden kaksinkertaistuminen kuitenkin pienentää voimaa, ja tätä etäisyyden muutosta ei otettu huomioon."
         }
       ]
     },
@@ -149,7 +149,7 @@
         {
           "text": "Hän mittaa etäisyyden pinnalta, vaikka sen pitää olla etäisyys Maan keskipisteestä.",
           "correct": true,
-          "feedback": "Oikein: pallon muotoinen Maa vetää kuin sen massa olisi keskipisteessä. Siksi $r = R + h \\approx 6800\\,\\text{km}$. Pienellä $r$:llä voima tulee aivan liian suureksi."
+          "feedback": "Oikein: pallosymmetrinen (joka suuntaan samanlainen) Maa vetää kuin sen massa olisi keskipisteessä. Siksi $r = R + h \\approx 6800\\,\\text{km}$. Pienellä $r$:llä voima tulee aivan liian suureksi."
         }
       ]
     },
@@ -394,7 +394,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Kuun massa on $7{,}346\\cdot10^{22}\\,\\text{kg}$ ja säde $1737\\,\\text{km}$. Gravitaatiovakio on $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Kuu on pallon muotoinen, joten laske sen keskipisteestä. Arvioi ensin päässä, kuinka suuri putoamiskiihtyvyys on Kuun pinnalla. Valitse suuruusluokka. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
+      "text": "Kuun massa on $7{,}346\\cdot10^{22}\\,\\text{kg}$ ja säde $1737\\,\\text{km}$. Gravitaatiovakio on $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Käsittele Kuuta pallosymmetrisenä kappaleena eli joka suuntaan samanlaisena pallona. Arvioi ensin päässä, kuinka suuri putoamiskiihtyvyys on Kuun pinnalla. Valitse suuruusluokka. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "answer": "$10^{0}\\,\\text{m/s}^2$",
       "unit": "",
       "tolerance": 0.02,
@@ -425,7 +425,7 @@
         },
         {
           "text": "Kuun pinnalla kappale on melkein kiinni Kuussa, joten etäisyys on pinnan ja kappaleen väli eli melkein nolla.",
-          "feedback": "Etäisyys mitataan kappaleiden keskipisteiden välillä. Pallon muotoinen Kuu vetää niin kuin sen koko massa olisi keskipisteessä. Siksi $r = R = 1737\\,\\text{km}$."
+          "feedback": "Etäisyys mitataan kappaleiden keskipisteiden välillä. Pallosymmetrinen (joka suuntaan samanlainen) Kuu vetää niin kuin sen koko massa olisi keskipisteessä. Siksi $r = R = 1737\\,\\text{km}$."
         },
         {
           "text": "Kuun pinnalla $g = \\gamma\\tfrac{M}{R^2}$, kun $R$ on Kuun säde metreinä. Pudotettavan kappaleen massa supistuu pois.",

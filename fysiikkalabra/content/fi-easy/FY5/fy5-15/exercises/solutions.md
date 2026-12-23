@@ -11,7 +11,7 @@
 ## fy5-15-L1-02
 **Annettu:** intensiteetti $I = 3{,}2 \cdot 10^{-5}\,\text{W/m}^2$, kuulokynnys $I_0 = 1{,}0 \cdot 10^{-12}\,\text{W/m}^2$
 **Kysytty:** intensiteettitaso $L$ desibeleinä
-**Periaate:** Intensiteettitaso vertaa intensiteettiä kuulokynnykseen logaritmin avulla. Se kertoo, kuinka monta kymmenkertaistusta intensiteetti on kuulokynnyksen yläpuolella, kerrottuna kymmenellä.
+**Periaate:** Intensiteettitaso vertaa intensiteettiä kuulokynnykseen logaritmin avulla. Taso saadaan näin: ensin lasketaan, kuinka monta kertaa kuulokynnys $I_0$ pitää kertoa kymmenellä, jotta saadaan intensiteetti. Sitten tämä määrä kerrotaan kymmenellä.
 **Kaava:** $L = 10\lg\left(\dfrac{I}{I_0}\right)\,\text{dB}$
 **Muunnokset:** Niitä ei tarvita. Kumpikin intensiteetti on yksikössä $\text{W/m}^2$, ja yksiköt supistuvat osamäärässä.
 **Sijoitus:** $L = 10\,\text{dB} \cdot \lg \dfrac{3{,}2 \cdot 10^{-5}\,\text{W/m}^2}{1{,}0 \cdot 10^{-12}\,\text{W/m}^2} = 10\,\text{dB} \cdot \lg (3{,}2 \cdot 10^{7}) = 10\,\text{dB} \cdot 7{,}505 = 75{,}05\,\text{dB}$
@@ -26,7 +26,7 @@
 **Muunnokset:** Niitä ei tarvita. Desibelit supistuvat: $\dfrac{L}{10\,\text{dB}} = \dfrac{95\,\text{dB}}{10\,\text{dB}} = 9{,}5$.
 **Sijoitus:** $I = 1{,}0 \cdot 10^{-12}\,\text{W/m}^2 \cdot 10^{9{,}5} = 3{,}16 \cdot 10^{-3}\,\text{W/m}^2 = 0{,}00316\,\text{W/m}^2$
 **Vastaus:** $0{,}0032\,\text{W/m}^2$. Vastauksessa on kaksi merkitsevää numeroa, koska taso on annettu kokonaisina desibeleinä.
-**Järkevyys:** $90\,\text{dB}$ vastaa intensiteettiä $10^{-3}\,\text{W/m}^2$ ja $100\,\text{dB}$ intensiteettiä $10^{-2}\,\text{W/m}^2$, joten $95\,\text{dB}$:n intensiteetin pitää olla näiden välissä. Puolen kymmenkertaistuksen kerroin on $\sqrt{10} \approx 3{,}16$. Tulos $3{,}16 \cdot 10^{-3}\,\text{W/m}^2$ on juuri tämä.
+**Järkevyys:** $90\,\text{dB}$ vastaa intensiteettiä $10^{-3}\,\text{W/m}^2$ ja $100\,\text{dB}$ intensiteettiä $10^{-2}\,\text{W/m}^2$, joten $95\,\text{dB}$:n intensiteetin pitää olla näiden välissä. Taso $95\,\text{dB}$ on näiden tasojen puolivälissä. Silloin intensiteetti on $\sqrt{10} \approx 3{,}16$ kertaa niin suuri kuin tasolla $90\,\text{dB}$. Tulos $3{,}16 \cdot 10^{-3}\,\text{W/m}^2$ on juuri tämä.
 
 ## fy5-15-L1-04
 **Annettu:** sireenin ääniteho $P = 2{,}0\,\text{W}$ ja etäisyys $r = 25\,\text{m}$. Ääni leviää tasaisesti joka suuntaan eikä heijastu.

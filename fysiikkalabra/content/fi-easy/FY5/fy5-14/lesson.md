@@ -386,7 +386,7 @@ Mikrofoni mittaa ilmanpaineen vaihtelua ajan funktiona. Mittausohjelma laskee mi
 ## Kaava: Huojunta ja Dopplerin ilmiö
 
 ### Huojunta
-Ajatellaan, että kaksi ääntä soi yhtä aikaa. Niiden taajuudet $f_1$ ja $f_2$ eroavat vain vähän. Äänten painevaihtelut summautuvat. Välillä aallot ovat samassa vaiheessa ja vahvistavat toisiaan. Välillä ne ovat vastakkaisissa vaiheissa ja heikentävät toisiaan. Kuulemme yhden äänen. Sen korkeus vastaa taajuuksien keskiarvoa, ja sen voimakkuus vuoroin kasvaa ja heikkenee. Tätä kutsutaan huojunnaksi. Sekunnissa toinen aalto ehtii tehdä $|f_1 - f_2|$ värähdystä enemmän kuin toinen. Joka kerta aallot palaavat samaan vaiheeseen. Voimakkaita hetkiä on siis sekunnissa
+Ajatellaan, että kaksi ääntä soi yhtä aikaa. Niiden taajuudet $f_1$ ja $f_2$ eroavat vain vähän. Äänten painevaihtelut summautuvat. Välillä aallot ovat samassa vaiheessa ja vahvistavat toisiaan. Välillä ne ovat vastakkaisissa vaiheissa ja heikentävät toisiaan. Kuulemme yhden äänen. Sen korkeus vastaa taajuuksien keskiarvoa, ja sen voimakkuus vuoroin kasvaa ja heikkenee. Tätä kutsutaan huojunnaksi. Sekunnissa toinen aalto ehtii tehdä $|f_1 - f_2|$ värähdystä enemmän kuin toinen. Aina kun toinen aalto on tehnyt yhden värähdyksen enemmän kuin toinen, aallot ovat taas samassa vaiheessa. Voimakkaita hetkiä on siis sekunnissa
 ```kaavat
 huojunta :: f_\text{H} = |f_1 - f_2|
 ```
