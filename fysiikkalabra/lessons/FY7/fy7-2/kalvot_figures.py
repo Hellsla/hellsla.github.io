@@ -112,11 +112,15 @@ def opt_up():
 
 
 def opt_spiral():
-    pts = []
-    for i in range(41):                                # an opening spiral: the radius grows, as if the speed grew
-        a = math.radians(i * 3)
-        R = 55 + 1.5 * i
-        pts.append((110 + R * math.sin(a) * 1.5, 185 - R * (1 - math.cos(a)) * 1.05))
+    pts, x, y = [(110.0, 185.0)], 110.0, 185.0
+    n_steps, turn = 60, math.radians(100)              # heading 0 -> 100 degrees, radius of curvature R0 + k*heading growing all the way
+    dth = turn / n_steps
+    for i in range(n_steps):
+        th = (i + 0.5) * dth
+        R = 60 + 75 * th
+        x += R * math.cos(th) * dth
+        y -= R * math.sin(th) * dth
+        pts.append((x, y))
     d = "M" + " L".join(f"{n(x)},{n(y)}" for x, y in pts)
     (x1, y1), (x2, y2) = pts[-4], pts[-1]
     return _option("fy72k-optD", _O + "Rata kaartuu ylöspäin yhä loivemmin avautuvana kierteenä.", d, (x1, y1, x2 + (x2 - x1) * 1.2, y2 + (y2 - y1) * 1.2))

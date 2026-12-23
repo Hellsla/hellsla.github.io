@@ -12,7 +12,7 @@
      "left": [
        {"p": "Hiukkanen tulee vasemmalta magneettikenttään, joka osoittaa **paperiin sisään** ($\\times$).", "f": false},
        {"options": [{"fig": "kalvo/opt-straight"}, {"fig": "kalvo/opt-down"}, {"fig": "kalvo/opt-up", "right": true}, {"fig": "kalvo/opt-spiral"}], "f": false},
-       {"p": "**C:** oikean käden sääntö antaa voiman ylöspäin. Vauhti ei muutu, joten rata on ympyränkaari."}
+       {"p": "**C:** oikean käden sääntö antaa voiman ylöspäin. Voima on yhtä suuri ja koko ajan kohtisuorassa nopeutta vastaan, joten rata on ympyränkaari."}
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. D houkuttelee, jos ajattelee kentän kiihdyttävän hiukkasta."},
 
@@ -46,7 +46,7 @@
     {"type": "muistiinpano", "id": "ymparata", "title": "Rata on ympyrä", "cols": "c46", "pen": true,
      "left": [
        {"p": "Voima on kohtisuorassa nopeutta vastaan: **ei työtä**, vauhti ei muutu.", "f": false},
-       {"p": "Kun $\\qv{\\overline{v}} \\perp \\overline{B}$, magneettinen voima on **keskeisvoima**:"},
+       {"p": "Homogeenisessa kentässä, kun $\\qv{\\overline{v}} \\perp \\overline{B}$, magneettinen voima on **keskeisvoima**:"},
        {"math": "|q| \\qv{v} B = \\frac{m \\qv{v}^2}{r}"},
        {"math": "r = \\frac{m \\qv{v}}{|q| B}", "main": true},
        {"p": "Raskas tai nopea hiukkanen kaartuu loivasti, voimakas kenttä taivuttaa jyrkästi."}
@@ -93,7 +93,7 @@
      "notes": "Varaus supistuu: massa, varaus ja varauksen merkki eivät vaikuta."},
 
     {"type": "kokeile", "id": "kokeile-valitsin", "title": "Nopeusvalitsin: miten nopeampi hiukkanen kulkee?", "poster": "fy7-2/spectrometer",
-     "notes": "Aseta protoni, $B = 0{,}15\\,\\text{T}$ paperista ulos, $E = 150\\,\\text{kV/m}$ ja $v = 1{,}0 \\cdot 10^{6}\\,\\text{m/s}$: rata on suora. Ennustakaa ja kokeilkaa sitten vauhdit $1{,}5$ ja $0{,}7$ ($\\cdot 10^{6}\\,\\text{m/s}$). Vaihda lopuksi hiukkaseksi alfahiukkanen."},
+     "notes": "Aseta protoni, $B = 0{,}15\\,\\text{T}$ paperista ulos, $E = 150\\,\\text{kV/m}$ ja $v = 1{,}0 \\cdot 10^{6}\\,\\text{m/s}$: rata on suora. Ennustakaa ja kokeilkaa sitten vauhdit $1{,}5$ ja $0{,}7$ ($\\cdot 10^{6}\\,\\text{m/s}$). Palauta vauhti $1{,}0 \\cdot 10^{6}\\,\\text{m/s}$ ennen alfahiukkasta ja vaihda sitten hiukkaseksi alfahiukkanen."},
 
     {"type": "muistiinpano", "id": "massaspektrometri", "title": "Massaspektrometri", "cols": "c46", "pen": false,
      "left": [
@@ -101,7 +101,7 @@
        {"p": "Toisessa kentässä $B_2$ ne kulkevat puoliympyrän."},
        {"p": "Osumakohdan etäisyys raosta on $d = 2r$."},
        {"math": "m = \\frac{|q| B_2 r}{v}", "main": true},
-       {"p": "**Raskaammat ionit osuvat kauemmas**: isotoopit erottuvat."}
+       {"p": "Samalla varauksella **raskaammat ionit osuvat kauemmas**: isotoopit erottuvat."}
      ],
      "right": [{"fig": "fy7-2/spectrometer", "f": false, "crop": "0 0 590 385"}]},
 
@@ -130,7 +130,7 @@
     {"type": "pohdi", "id": "kiihdytin", "title": "Miksi kiihdytin tarvitsee molemmat kentät?", "cols": "c64",
      "left": [{"img": "pics/fy7/berkeley-cyclotron.webp", "alt": "Mustavalkoinen valokuva suuren syklotronin sähkömagneetista ja tyhjiökammiosta.", "f": false}],
      "right": [
-       {"p": "Magneettinen voima ei tee työtä. Vain **sähkökenttä** kasvattaa energiaa:"},
+       {"p": "Magneettinen voima ei tee työtä. Vain **sähkökenttä** kasvattaa energiaa. Levosta lähtevälle hiukkaselle:"},
        {"math": "|q| U = \\tfrac{1}{2} m v^2"},
        {"p": "**Magneetit** taivuttavat suihkua, jotta hiukkanen kulkee saman kiihdytysvälin läpi yhä uudelleen."}
      ],
