@@ -157,6 +157,8 @@
     "lesson_n": "Lesson {n}",
     "lesson_of": "Lesson {n}/{m}",
     "lesson_open": "Open lesson {n}",
+    "lesson_timer": "10-minute timer",
+    "lesson_timer_href": "tyokalut/luokka/en/ajastin.html?min=10",
     "lesson_back": "Back to {t}",
     "lesson_prev": "Previous lesson",
     "lesson_next": "Next lesson",

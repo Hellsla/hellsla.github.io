@@ -98,10 +98,19 @@
     const pool = ppl.filter((p) => !keep.has(p)), free = tables.filter((t) => !t.locked);
     const sz = R.spread(pool.length, free.map((t) => t.seats));
     if (!sz) { msg.textContent = f(T.few, { s: free.reduce((a, t) => a + t.seats, 0), n: pool.length }); return; }
+    past.push({ placed, people: new Map(tables.map((t) => [t.id, t.people.slice()])) });
     const mixed = R.shuffle(pool); let k = 0;
     free.forEach((t, i) => { t.people = mixed.slice(k, k + sz[i]); k += sz[i]; });
     placed = true; $('place').textContent = T.again; render();
     say(f(T.done, { t: tables.length }));
+  }
+
+  // Kumoa in the large view: who sat where before the last seating
+  const past = [];
+  function undo() {
+    const p = past.pop(); if (!p) return;
+    tables.forEach((t) => { t.people = (p.people.get(t.id) || []).slice(0, t.seats); });
+    placed = p.placed; $('place').textContent = placed ? T.again : T.place; render();
   }
 
   // ---- dragging, keys, arrow buttons ------------------------------------------------------------------------
@@ -215,5 +224,5 @@
   $('png').addEventListener('click', exportPng);
   $('svg').addEventListener('click', exportSvg);
 
-  window.LuokkaTables = { state: () => ({ view: mount.dataset.view, sel, seatsAll, tables: tables.map((t) => ({ name: t.name, colour: t.colour, seats: t.seats, x: t.x, y: t.y, locked: t.locked, people: t.people.slice() })) }) };
+  window.LuokkaTables = { undo, canUndo: () => past.length > 0, state: () => ({ view: mount.dataset.view, sel, seatsAll, tables: tables.map((t) => ({ name: t.name, colour: t.colour, seats: t.seats, x: t.x, y: t.y, locked: t.locked, people: t.people.slice() })) }) };
 })();

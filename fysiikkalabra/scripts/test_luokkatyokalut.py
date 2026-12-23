@@ -458,6 +458,26 @@ with sync_playwright() as pw:
     check(look[0] == "0:00" and contrast("#%02x%02x%02x" % tuple(int(x) for x in re.findall(r"\d+", look[1])[:3]), "#%02x%02x%02x" % tuple(int(x) for x in re.findall(r"\d+", look[2])[:3])) >= 4.5 and "0, 0, 0, 0" not in look[2], f"timer: the finished time stands out {look}")
     ctx.close()
 
+    # B 767: the timer's full screen, ?min=, the measurement view's name
+    for w, h in [(360, 740), (1280, 720), (1920, 1080)]:
+        ctx, pg, log = newpage(TOOLS_PAGES["ajastin"]["fi"].as_uri() + "?min=10", "fi", viewport={"width": w, "height": h})
+        fr = pg.frame_locator("iframe.ajastin-kehys"); fr.locator("#time").wait_for()
+        inner = next(f for f in pg.frames if "kehaajastin" in f.url)
+        check(fr.locator("#time").inner_text() == "10:00", f"timer {w}: ajastin.html?min=10 sets the time ({fr.locator('#time').inner_text()})")
+        fr.locator("#fsBtn").click(); pg.wait_for_timeout(600)
+        box = fr.locator("#time").bounding_box()
+        check(box["height"] >= 0.15 * h and box["width"] >= 0.7 * w and box["x"] >= 0 and box["x"] + box["width"] <= w, f"timer {w}: the digits fill the full screen ({box['width']:.0f}x{box['height']:.0f})")
+        check(not fr.locator(".ring").is_visible(), f"timer {w}: no animation in full screen")
+        fr.locator('#startBtn').click(); pg.clock.run_for(601_000)
+        card = inner.evaluate("getComputedStyle(document.querySelector('.card')).backgroundColor")
+        check(fr.locator("#time").inner_text() == "0:00" and card == "rgb(252, 165, 199)", f"timer {w}: time up turns the whole screen pink ({card})")
+        ctx.close()
+    ctx, pg, log = newpage((TOOLS_PAGES["ajastin"]["fi"].parent.parent / "kehaajastin.html").as_uri() + "?min=5", "fi")
+    check(pg.locator("#fsBtn").count() == 1, "ring timer card (Ruukkitaulu): has the full screen button")
+    ctx.close()
+    ctx, pg, log = newpage(TOOLS_PAGES["sekuntikello"]["fi"].as_uri(), "fi")
+    check("Mittausnäkymä" in pg.locator('[data-r="exp"]').inner_text(), "stopwatch: the view is called Mittausnäkymä")
+    ctx.close()
     br.close()
 
 print("\n" + ("FAILED: %d" % len(fails) if fails else "all ok"))

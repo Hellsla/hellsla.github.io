@@ -9,12 +9,12 @@
   const T = {
     fi: { h1: 'Onnenpyörä', mode: 'Pyörän sisältö', nums: 'Numerot', list: 'Oma lista', count: 'Numeroita', count_u: '1 – N',
       listLabel: 'Yksi vaihtoehto per rivi', ph: 'Esimerkiksi:\nTehtävä 3\nEnergia\nVoima', spin: 'Pyöräytä', skip: 'Ohita animaatio',
-      drop: 'Poista arvottu', restore: 'Palauta kaikki', bigOpen: 'Suuri näyttö', bigClose: 'Sulje', drawn: 'Arvotut', none: '–',
+      drop: 'Poista arvottu', restore: 'Palauta kaikki', redo: 'Uudelleen', undo: 'Kumoa', bigOpen: 'Suuri näyttö', bigClose: 'Sulje', drawn: 'Arvotut', none: '–',
       empty: 'Lisää vaihtoehtoja', allDone: 'Kaikki arvottu', more: 'Pyörässä on enintään {n} vaihtoehtoa',
       got: 'Arvottiin: {x}', wheel: 'Onnenpyörä: {n} vaihtoehtoa', names: 'Nimillä ja pisteillä: Ruukkitaulu', left: '{n} jäljellä' },
     en: { h1: 'Lucky wheel', mode: 'Wheel contents', nums: 'Numbers', list: 'Own list', count: 'Numbers', count_u: '1 – N',
       listLabel: 'One option per line', ph: 'For example:\nTask 3\nEnergy\nForce', spin: 'Spin', skip: 'Skip animation',
-      drop: 'Remove the drawn one', restore: 'Restore all', bigOpen: 'Large view', bigClose: 'Close', drawn: 'Drawn', none: '–',
+      drop: 'Remove the drawn one', restore: 'Restore all', redo: 'Start over', undo: 'Undo', bigOpen: 'Large view', bigClose: 'Close', drawn: 'Drawn', none: '–',
       empty: 'Add options', allDone: 'All drawn', more: 'The wheel takes at most {n} options',
       got: 'Drawn: {x}', wheel: 'Lucky wheel: {n} options', names: 'With names and marks: Ruukkitaulu', left: '{n} left' },
   }[LANG];
@@ -25,7 +25,7 @@
 
   const mount = document.getElementById('tool');
   mount.innerHTML =
-    `<div class="tool-head"><h1>${esc(T.h1)}</h1><button type="button" class="btn ghost" id="bigOpen" aria-expanded="false">${esc(T.bigOpen)}</button><button type="button" class="btn ghost bigonly" id="bigClose">${esc(T.bigClose)}</button></div>` +
+    `<div class="tool-head"><h1>${esc(T.h1)}</h1><button type="button" class="btn ghost" id="bigOpen" aria-expanded="false">${esc(T.bigOpen)}</button><button type="button" class="btn bigonly" id="bigAgain">${esc(T.redo)}</button><button type="button" class="btn bigonly" id="bigUndo" disabled>${esc(T.undo)}</button><button type="button" class="btn ghost bigonly" id="bigClose">${esc(T.bigClose)}</button></div>` +
     `<div class="tool-grid">` +
     `<section class="stage" aria-label="${esc(T.h1)}"><div class="wheel-box"><svg id="wheel" viewBox="-110 -110 220 220" role="img" aria-label=""></svg><svg class="pointer" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M20 38 L6 6 Q20 -2 34 6 Z" fill="#012169" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><circle cx="20" cy="13" r="4" fill="#fca5c7"/></svg></div>` +
     `<p class="result" id="result" aria-hidden="true">${esc(T.none)}</p>` +
@@ -97,7 +97,11 @@
   const rot = () => svg.querySelector('#rot');
 
   // ---- result, state -------------------------------------------------------------------------
+  // Kumoa: the states before each draw or restore
+  const past = [];
+  const keep = () => { past.push({ out: new Set(out), drawn: drawnList.slice(), result: $('result').textContent }); };
   function status() {
+    $('bigUndo').disabled = !past.length || !!spinning;
     const act = active();
     const msg = $('msg');
     if (mode === 'list' && items.length === 0) msg.textContent = T.empty;
@@ -131,13 +135,14 @@
   function spin() {
     if (spinning) return;
     const act = active(); if (!act.length) return;
+    keep();
     if (shown !== null) { shown = null; draw(); }
     $('result').textContent = T.none;
     const stop = R.wheelStop(act.length, angle, 4 + R.int(3));
     if (reduce()) { angle = stop.angle; finish(stop, act); return; }
     const from = angle, dur = 3200, t0 = performance.now();
     spinning = { stop, act };
-    $('skip').hidden = false; $('spin').disabled = true;
+    $('skip').hidden = false; $('spin').disabled = true; $('bigUndo').disabled = true;
     const tick = (t) => {
       if (!spinning) return;
       const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
@@ -153,7 +158,7 @@
   // ---- wiring --------------------------------------------------------------------------------
   function rebuild() {
     const was = new Set(out);
-    shown = null;
+    shown = null; past.length = 0;
     items = readItems();
     out = new Set(items.filter((x) => was.has(x.key)).map((x) => x.key));
     draw(); status();
@@ -171,8 +176,14 @@
   $('lines').addEventListener('input', rebuild);
   $('spin').addEventListener('click', spin);
   $('skip').addEventListener('click', skip);
-  $('restore').addEventListener('click', () => { skip(); out = new Set(); shown = null; drawnList = []; $('result').textContent = T.none; draw(); status(); say(f(T.wheel, { n: items.length })); });
+  $('restore').addEventListener('click', () => { skip(); if (out.size || drawnList.length) keep(); out = new Set(); shown = null; drawnList = []; $('result').textContent = T.none; draw(); status(); say(f(T.wheel, { n: items.length })); });
   $('drop').addEventListener('change', status);
+  $('bigAgain').addEventListener('click', () => $('restore').click());
+  $('bigUndo').addEventListener('click', () => {
+    const p = past.pop(); if (!p || spinning) return;
+    out = p.out; drawnList = p.drawn; shown = null; $('result').textContent = p.result;
+    draw(); status(); say(T.undo);
+  });
   document.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { if (spinning && !(e.target.closest && e.target.closest('textarea, input'))) { e.preventDefault(); skip(); } } });
   big(mount, $('bigOpen'), $('bigClose'));
   keepWork(() => !!spinning || drawnList.length > 0 || $('lines').value.trim() !== '');
