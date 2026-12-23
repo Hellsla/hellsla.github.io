@@ -137,7 +137,7 @@
     {
       "id": "fy4-6-L1-10",
       "level": 1,
-      "text": "Jääkaappi on paikallaan vaakasuoralla lattialla. Sen massa on noin $100\\,\\text{kg}$. Lepokitkakerroin jääkaapin ja lattian välillä on noin $0{,}5$. Arvioi ensin päässä, minkä suuruusluokan vaakasuoran voiman tarvitset vähintään, jotta jääkaappi lähtee liikkeelle. Suuruusluokka on lähin kymmenpotenssi.",
+      "text": "Jääkaappi on paikallaan vaakasuoralla lattialla. Sen massa on noin $100\\,\\text{kg}$. Lepokitkakerroin jääkaapin ja lattian välillä on noin $0{,}5$. Arvioi ensin päässä, minkä suuruusluokan vaakasuoran voiman tarvitset vähintään, jotta jääkaappi lähtee liikkeelle.",
       "kind": [
         "model",
         "reasoning"
@@ -156,7 +156,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{N}$",
-          "feedback": "Oikein: tukivoima on $N \\approx 981\\,\\text{N}$. Suurin lepokitka on $F = \\mu_0 N \\approx 490\\,\\text{N}$. Se on satoja newtoneita.",
+          "feedback": "Oikein: tukivoima on $N \\approx 981\\,\\text{N}$. Suurin lepokitka on $F = \\mu_0 N \\approx 490\\,\\text{N}$. Se on $4{,}9\\cdot10^{2}\\,\\text{N}$. Kerroin $4{,}9$ on yli $3$. Siksi suuruusluokka on $10^{3}\\,\\text{N}$.",
           "correct": true
         },
         {

@@ -500,7 +500,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Concept",
-      "prompt": "A bow's string is drawn and an arrow is shot. In another situation a box sliding on the floor stops because of friction. With which force is potential energy associated?",
+      "prompt": "The spring of a spring gun is compressed and a ball is shot. In another situation a box sliding on the floor stops because of friction. With which force is potential energy associated?",
       "choices": [
         {
           "text": "With the spring force, because the spring returns the energy put into it as motion.",

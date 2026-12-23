@@ -55,7 +55,7 @@
       "choices": [
         {
           "text": "Vesi virtaa korkeammalta pudotessaan kaksi kertaa nopeammin, joten turbiinin läpi kulkee kaksi kertaa enemmän vettä.",
-          "feedback": "Virtaama on tehtävässä kummallakin voimalalla sama, joten turbiinin läpi kulkee sekunnissa yhtä paljon vettä. Teho kasvaa, koska jokaisesta vesikilogramma saatava energia kasvaa."
+          "feedback": "Virtaama on tehtävässä kummallakin voimalalla sama, joten turbiinin läpi kulkee sekunnissa yhtä paljon vettä. Teho kasvaa, koska jokaisesta vesikilogrammasta saatava energia kasvaa."
         },
         {
           "text": "Vesi muuttuu korkeammalta pudotessaan raskaammaksi, joten sen massa ja siten sen tuoma teho kaksinkertaistuvat.",

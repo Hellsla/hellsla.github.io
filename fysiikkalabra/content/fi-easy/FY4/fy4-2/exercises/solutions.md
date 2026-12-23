@@ -226,7 +226,7 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, eli $s_2 = 16\,\text{m}$
 ## fy4-2-L1-09
 **Annettu:** pudotuskorkeus $h = 20\,\text{m}$, alkunopeus $v_0 = 0$ (kivi on aluksi levossa); taulukosta (MAFY-taulukko, Aurinkokunta, Jupiter) putoamiskiihtyvyys $g = 24{,}79\,\text{m/s}^2$
 **Kysytty:** putoamisaika $t$ yksikössä $\text{s}$
-**Periaate:** Ilmanvastusta ei ole, joten kivi putoaa vapaasti. Sen kiihtyvyys ei muutu: $a = g$. Siksi liike on tasaisesti kiihtyvää, ja voimme käyttää paikan yhtälöä.
+**Periaate:** Ilmanvastus jätetään huomiotta, joten kivi putoaa vapaasti. Sen kiihtyvyys ei muutu: $a = g$. Siksi liike on tasaisesti kiihtyvää, ja voimme käyttää paikan yhtälöä.
 **Kaava:** Alaspäin on positiivinen suunta, ja alkupaikka on origo. Silloin $x_0 = 0$ ja $x = h$. Yhtälö $x = x_0 + v_0\,t + \tfrac{1}{2}\,a\,t^2$ muuttuu muotoon $h = \tfrac{1}{2}\,g\,t^2$. Siitä saadaan $t = \sqrt{\dfrac{2h}{g}}$
 **Muunnokset:** Kaikki suureet ovat jo SI-yksiköissä. Muunnoksia ei tarvita.
 **Sijoitus:** $t = \sqrt{\dfrac{2 \cdot 20\,\text{m}}{24{,}79\,\text{m/s}^2}} = \sqrt{1{,}614\,\text{s}^2} \approx 1{,}270\,\text{s}$

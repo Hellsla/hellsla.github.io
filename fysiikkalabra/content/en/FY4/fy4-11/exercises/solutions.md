@@ -84,7 +84,7 @@ The belt does not slow the passenger before the collision and does not take part
 **Conversions:** $90\,\text{km/h} = \dfrac{90 \cdot 1000\,\text{m}}{3600\,\text{s}} = 25\,\text{m/s}$
 **Substitution:** $s_\text{stop} = 25\,\text{m/s} \cdot 1.5\,\text{s} + \dfrac{(25\,\text{m/s})^2}{2 \cdot 7.5\,\text{m/s}^2} = 37.5\,\text{m} + 41.67\,\text{m} = 79.17\,\text{m}$
 **Answer:** $79\,\text{m}$, two significant figures like the reaction time $1.5\,\text{s}$ and the deceleration $7.5\,\text{m/s}^2$.
-**Reasonableness:** The reaction distance and the braking distance are of the same order of magnitude, about $40\,\text{m}$ each. The stopping distance is almost $80\,\text{m}$, as can be expected at motorway speed. A long reaction time adds as much distance as the whole braking.
+**Reasonableness:** The reaction distance and the braking distance are of the same order of magnitude, about $40\,\text{m}$ each. The stopping distance is almost $80\,\text{m}$, as can be expected at highway speed. A long reaction time adds as much distance as the whole braking.
 
 ## fy4-11-L2-02
 **Given:** $v_0 = 100\,\text{km/h}$, coefficient of friction $\mu = 0.30$, horizontal road; $g = 9.81\,\text{m/s}^2$

@@ -58,7 +58,7 @@
           "feedback": "Virtaama on tehtävässä kummallakin voimalalla sama. Turbiinin läpi kulkee siis sekunnissa yhtä paljon vettä. Teho kasvaa, koska jokaisesta vesikilogrammasta saadaan enemmän energiaa."
         },
         {
-          "text": "Vesi muuttuu pudotessaan raskaammaksi, joten sen massa ja sen tuoma teho kaksinkertaistuvat.",
+          "text": "Vesi muuttuu korkeammalta pudotessaan raskaammaksi, joten sen massa ja sen tuoma teho kaksinkertaistuvat.",
           "feedback": "Veden massa ei muutu pudotessa. Turbiinin läpi kulkeva massa sekunnissa, $\\rho Q$, on kummallakin voimalalla sama. Ero syntyy siitä, että jokainen kilogramma menettää enemmän potentiaalienergiaa."
         },
         {

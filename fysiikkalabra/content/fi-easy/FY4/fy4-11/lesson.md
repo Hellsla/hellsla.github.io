@@ -165,7 +165,7 @@ Auto pysähtyy törmäyksessä. Miksi vyötön matkustaja jatkaa eteenpäin, vai
 Mikään voima ei hidasta häntä. Newtonin ensimmäisen lain mukaan hän jatkaa liikettä entisellä nopeudella, kun auto pysähtyy hänen ympärillään.
 ```
 
-<figure class="unit-photo"><img src="pics/fy4/side-impact-crash-test.webp" alt="Keltainen auto testihallissa. Auton kylki on painunut sisään."><figcaption>Auto törmäystestin jälkeen Yhdysvalloissa. Auton kylki on painunut sisään.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy4/side-impact-crash-test.webp" alt="Keltainen auto testihallissa. Auton kylki on painunut sisään."><figcaption>Auto sivutörmäystestin jälkeen Yhdysvalloissa. Auton kylki on painunut sisään.</figcaption></figure>
 
 Tämä on vastaus alun kysymyksen toiseen osaan. Ero näkyy myös onnettomuustilastoissa. Onnettomuustietoinstituutti on koonnut tiedot kuolemaan johtaneista onnettomuuksista vuosina 2017–2021. Tutkijalautakunnat tutkivat nämä onnettomuudet. Henkilö- ja pakettiautoissa kuoli 278 ihmistä, joilla oli turvavyö, ja 198 ihmistä ilman turvavyötä. Lautakuntien arvion mukaan 114 vyötöntä olisi voinut selvitä, jos vyö olisi ollut kiinni. Liikenneturvan seurannan mukaan lähes kaikki etupenkillä istuvat käyttävät vyötä.
 

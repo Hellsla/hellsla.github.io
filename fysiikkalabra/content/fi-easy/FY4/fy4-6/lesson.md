@@ -135,7 +135,7 @@ Kitkan lisäksi kappaleeseen voi vaikuttaa muitakin kosketusvoimia. **Noste** on
 ```pysahdy
 Kävelet eteenpäin. Mihin suuntaan maan kitka vaikuttaa jalkaasi?
 ---
-Eteenpäin, samaan suuntaan kuin kävelet. Jalkasi työntää maata taaksepäin, ja maan kitka työntää jalkaa eteenpäin.
+Eteenpäin, samaan suuntaan kuin kävelet. Jalkasi työntää maata taaksepäin, ja maan lepokitka työntää jalkaa eteenpäin.
 ```
 
 ## Kaava: Kitkavoima ja kalteva taso

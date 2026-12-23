@@ -258,7 +258,7 @@ Tulos on järkevä. Tuulen teho on $P : \eta \approx 4{,}9\,\text{MW}$, ja siit�
 **Muunnokset:** $P = 511\,\text{kW} = 0{,}511\,\text{MW}$. Aika pidetään tunteina, joten energia tulee megawattitunteina.
 **Sijoitus:** $E = 0{,}511\,\text{MW} \cdot 120\,\text{h} = 61{,}32\,\text{MWh} \approx 61{,}3\,\text{MWh}$
 **Vastaus:** $61{,}3\,\text{MWh}$. Vastauksessa on kolme merkitsevää numeroa, koska kuvaajasta luettu teho $511\,\text{kW}$ on annettu kolmella numerolla.
-**Järkevyys:** Teho on noin $0{,}5\,\text{MW}$ ja aikaa on noin $100\,\text{h}$, joten energia on noin $50\,\text{MWh}$. Arvio sopii vain siksi, että tuuli on oletettu tasaiseksi.
+**Järkevyys:** Teho on noin $0{,}5\,\text{MW}$ ja aikaa on noin $100\,\text{h}$, joten energia on noin $50\,\text{MWh}$. Energia on tehon ja ajan tulo vain siksi, että tuuli on oletettu tasaiseksi. Vaihtelevassa tuulessa teho muuttuu koko ajan. Silloin keskinopeudesta luettu teho ei anna oikeaa energiaa.
 
 ## fy4-15-L2-10
 **Annettu:** tehokäyrä pisteinä, tuulen nopeus kasvaa nopeudesta $9\,\text{m/s}$ nopeuteen $12\,\text{m/s}$

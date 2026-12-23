@@ -267,7 +267,7 @@
       "choices": [
         {
           "text": "The tension becomes four times as large.",
-          "feedback": "Here the tension has been assumed to depend on the weight of the hanging mass, which becomes four times as large. When the objects accelerate, the net force on the hanging mass points down, so $T$ is smaller than the weight of the hanging mass."
+          "feedback": "Here the tension has been assumed to be the weight of the hanging mass, which becomes four times as large. When the objects accelerate, the net force on the hanging mass points down, so $T$ is smaller than the weight of the hanging mass."
         },
         {
           "text": "The tension stays the same.",
