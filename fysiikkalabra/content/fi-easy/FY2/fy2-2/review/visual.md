@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: da3d02c509cc6c12
+CONTENT-HASH: 2121973ce5b5e19d
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390, sim-1280 (assets/sims/fy2/fy2-2/sim.js) — at the initial view the topmost dot (kaasupullo) sits on the upper edge of the drawing band and looks cut; not caused by this change — keep a small top margin, or draw a rung only when its whole dot fits.
+- [Minor] fig-4-390, theory-1280-2 (lesson.md, figure "tikapuut"; outside this delta) — the bottom note reads "×10" and "×1000", while the project notation forbids × — reword without the sign, e.g. "pieni väli 10-kertainen, merkitty väli 1000-kertainen" (needs the teacher's approval if the figure is approved).
 
 ## Checked
-- Delta (simulation code: button listeners only): sim-390, sim-1280, lab-1280, exp-koe-1-390-1, exp-koe-2-390-1.
-- Canvas labels, readout, buttons, select and experiment layout render intact at 390 and 1280 px.
-- Button click behaviour cannot be judged from still captures; no figures changed.
+- Delta (one paragraph before the energy-scale figure): theory-1280-2, stage-selita-390-3, fig-4-390.
+- Context: stage-selita-390-2, contact-3.
+- The new sentences are short, natural plain Finnish; "samassa yksikössä" agrees with the paragraph above. The division is written with a colon, and LaTeX quantities render.
+- Layout holds at 390 and 1280 px: the figure stays beside or below its paragraph, with nothing clipped.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
