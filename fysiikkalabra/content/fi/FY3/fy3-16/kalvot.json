@@ -358,7 +358,7 @@
      "math": "t = \\frac{{n:QskJ:4}\\,\\text{kJ} - {n:QjkJ:3}\\,\\text{kJ}}{{n:P:4}\\,\\text{W}} \\approx {n:tks:3} \\cdot 10^3\\,\\text{s}"
     },
     {
-     "answer": "Jäätä riittää noin $t \\approx {n:th:2}\\,\\text{h}$."
+     "answer": "Jäätä riittää noin ${n:th:2}\\,\\text{h}$."
     }
    ],
    "right": [

@@ -153,8 +153,8 @@ def exchange():
     f.tex(175, 250, "T_1", "middle", HOT, 46, 80)
     f.block_arrow(280, 220, 370, 220, HEAT, 28, 64, 44)
     f.tex(322, 155, "Q", "middle", HEAT, 50, 60)
-    f.tex(455, 190, r"\text{2: kylmä}", "middle", INK, 30, 150)
-    f.tex(455, 250, "T_2", "middle", COLD, 46, 80)
+    f.tex(440, 190, r"\text{2: kylmä}", "middle", INK, 28, 150)
+    f.tex(440, 250, "T_2", "middle", COLD, 46, 80)
     f.tex(300, 335, r"\text{lopuksi molemmat } T", "middle", INK, 38, 420)
     return f.svg()
 

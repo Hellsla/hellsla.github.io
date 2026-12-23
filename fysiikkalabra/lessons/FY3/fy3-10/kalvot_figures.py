@@ -132,7 +132,7 @@ def _cyl(f, x0, level, count, w=200, bottom=420, top=90):
 
 
 def cyl_base():
-    f = Fig("k310-cylbase", 540, "Männällä suljettu kaasusylinteri: hiukkasmäärä N, kelvinlämpötila T, tilavuus V ja paine p.", size=44)
+    f = Fig("k310-cylbase", 580, "Männällä suljettu kaasusylinteri: hiukkasmäärä N, kelvinlämpötila T, tilavuus V ja paine p.", size=44)
     _cyl(f, 180, 210, 9, 240)
     f.tex(300, 470, r"N,\ T,\ V", "middle", INK, 46, 360)
     f.tex(300, 520, r"\text{paine } p", "middle", INK, 46, 360)
@@ -140,7 +140,7 @@ def cyl_base():
 
 
 def cyl_pair():
-    f = Fig("k310-cylpair", 540, "Sama kaasumäärä ennen ja jälkeen: kelvinlämpötila ja tilavuus kaksinkertaistuvat. Painetta kysytään.", size=42)
+    f = Fig("k310-cylpair", 580, "Sama kaasumäärä ennen ja jälkeen: kelvinlämpötila ja tilavuus kaksinkertaistuvat. Painetta kysytään.", size=42)
     _cyl(f, 60, 300, 6, 200)
     _cyl(f, 340, 180, 6, 200)
     for cx, lab, p in ((160, r"T,\ V", "p"), (440, r"2T,\ 2V", "?")):

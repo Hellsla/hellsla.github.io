@@ -271,7 +271,7 @@
    "cols": "",
    "left": [
     {
-     "p": "Kansi saa laajeta vapaasti: $\\Delta l = \\alpha l_0 \\Delta T$"
+     "p": "Kansi saa laajeta vapaasti: ${\\Delta l = \\alpha l_0 \\Delta T}$"
     },
     {
      "math": "\\Delta T = 30\\,{}^\\circ\\text{C} - (-30\\,{}^\\circ\\text{C}) = {n:dT:2}\\,\\text{K}"
