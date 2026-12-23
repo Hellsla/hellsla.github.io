@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ba50dc23ba762251
+CONTENT-HASH: 78cbc085624c921e
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- Audit points stand: s2 a hints and overlapping b and c criteria; s1 d reveals the straight-line model; s1 b points nearly coincide with measurements; small Easy Finnish wording points.
 
 ## Checked
-- Delta edellisestä PASS-raportista: johdannon lause järkevyysarviosta ja fy1-s1 c:n ratkaisun sovitusluvut.
-- Lause on lyhyt ja selvä eikä paljasta mallia.
-- s1 c:n sovitusluvut (0,800 ja 0,799 m/s) vastaavat answers.py:tä ja a-kohtaa, jossa lattiapisteet alkavat hetkestä 0,4 s.
-- Tehtävät, rubriikit, kattavuus ja työmäärä ennallaan.
-- Deterministinen tarkistus OK; tiiviste alussa ja lopussa ba50dc23ba762251.
+- Delta over the full audit (review/audit-pedagogy.md, PASS), not a new full review.
+- fy1-s2 solution, also-accepted line: "not clearly larger than the uncertainty" now matches the principle and the c rubric; the 'smaller than the uncertainty' statements elsewhere remain true for these data.
+- Tasks, rubrics and workload unchanged; practice.py hash 78cbc085624c921e.

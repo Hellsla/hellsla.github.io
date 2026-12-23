@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 7fc2701040caaff2
+CONTENT-HASH: b3f5230a8c8dfd33
 
 ## Blocking
 None.
 
 ## Polish
-- fy1-k4 b:n rajaus opiskelijoihin $1$–$5$ vihjaa vielä, että tulos 6 jätetään pois, mutta ei enää kerro virheen lajia, syytä eikä varmistamisen ehtoa (a-kohdan pisteet).
-- Johdanto pyytää arvioimaan tuloksen järkevyyttä laskutehtävissä, mutta vain osassa niistä on järkevyyskriteeri.
-- k3 c on raskas Osaan 2; k6 ja k7 ovat molemmat Osan 3 mittausaineistotehtäviä (ennallaan).
+- fy1-k7 b "must the line pass through the origin" faintly hints at a's zero-error detection. A student who, after a, answers "ideally yes, but a zero error would give an intercept" should clearly get the b point.
+- fy1-k7 a: the pressing criterion is tagged `math` (self-assessment then points to the maths skill); `experiment` fits. The common mistakes have nothing on a.
+- fy1-k4 b: the rubric assumes five results and gives no follow-through for a student who in a keeps $16.8\,\text{s}$ until the cause is confirmed.
+- Other audit points stand: k4 a accepts only miscounting; k3 c is heavy; the last k6 a criterion is not asked; Osa 1 lacks a compulsory fy1-4 or fy1-8 item; mixed rubric voice.
 
 ## Checked
-- Delta edellisestä PASS-raportista (B 867, 868, 871, 888): johdanto, k3 a, k4 b ja d, k5 b, c ja d, k7 a sekä ratkaisujen k5 c ja k6 b.
-- Uudet pyynnöt vastaavat kriteerejä: k3 a leikkauspiste (viestintäpiste), k4 d havaitseminen (vertailumenetelmä), k7 a poikkeavan tuloksen huomaaminen (useita arkkimääriä), k5 d kolme tapaa (3 p).
-- k5 b:n uusi kysymys on selvä; alumiini suljetaan pois ja kupari hyväksytään perusteltuna. Ylärajan 8,4 hyväksyminen ei muuta messinkipäätelmää; edellisen raportin 8,3/8,35-huomio on hoidettu.
-- k6 b: origon kautta kulkeva sovitus 9,71 vastaa answers.py:tä.
-- practice.py check OK; tiiviste alussa ja lopussa 7fc2701040caaff2.
-- Lisädelta (82341cc00b): k4 b:n alkulause ja ratkaisun Annettu-rivi ovat yhtäpitävät ja selvät; rubriikki ja luvut ennallaan.
+- Delta over the full audit (review/audit-pedagogy.md, FAIL), not a new full review. Read all of fy1-k7 (stem, parts a-d, rubric) and its solution.
+- The earlier blocking finding (b disclosing a) is resolved: b's stacks, graph and fit give away neither the air effect nor the error kinds; only the faint origin hint remains.
+- a discloses no answer to b: the zero-of-zero-sheets justification and the graph still need doing. Checked the data: free and origin fits both give 102 um/sheet with intercept 0.
+- Other polish carries over unchanged from the previous delta.
+- Second delta (commit 224bbdd230): k7 a model answer and criterion 1 now classify the air error as systematic, and criterion 4 accepts another justified way. The earlier polish on the air error's kind is resolved; no new disclosure or finding.
+- practice.py hash b3f5230a8c8dfd33.

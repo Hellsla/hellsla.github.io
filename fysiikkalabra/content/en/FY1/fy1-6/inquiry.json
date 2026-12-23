@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "In 1971, on the Apollo 15 mission, astronaut David Scott held a hammer in one hand and a falcon feather in the other on the surface of the Moon and let them go at the same time. They hit the lunar surface at the same moment. At home the same experiment does not work: the hammer falls straight down, but the feather drifts slowly.",
+      "text": "In 1971, on the Apollo 15 mission, astronaut David Scott held a hammer in one hand and a falcon feather in the other on the surface of the Moon and let them go at the same time. In a similar experiment at home, the hammer falls straight down, but the feather drifts slowly.",
       "question": "Does the speed of a falling object increase steadily, and does a heavy object fall faster than a light one?"
     },
     {

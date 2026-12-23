@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a1fd4fb919e5e1bf
+CONTENT-HASH: c66e8aef0a88d312
 
 ## Blocking
 
@@ -8,9 +8,10 @@ CONTENT-HASH: a1fd4fb919e5e1bf
 - [Minor] fy1-s1-graph — "ramp" sits on the dashed guide and the $v$ fraction crosses a grid line; move them clear or give them a paper background.
 
 ## Checked
-- Changes since 9fa139dd20159877: the intro's added sentence and the second fitted value in fy1-s1 c).
-- No stored captures for this language. I rendered preview/en/FY1-sovella.html at 390 px with my own browser script (scratchpad, not screenshot.py) and opened the first screen, the edited paragraph and the graph.
-- No clipping or horizontal overflow (scroll width 390), no KaTeX errors; English decimal points and units correct.
+- Delta over the full audit (review/audit-visual.md), limited to fix18.diff.
+- Own 360 px element captures from the rebuilt preview: the 'also accepted' bullet (and the matching criterion).
+- Wraps cleanly, no KaTeX errors, page scroll width 360.
+- Not reopened: everything unchanged, including the figure and 1280 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 5 · accessibility 4

@@ -10,7 +10,7 @@
 **Justification:** The seven base quantities of the SI system are length, mass, time, electric current, temperature, amount of substance and luminous intensity. Speed, density and area are derived quantities, defined using the base quantities: density, for example, using mass and volume, and volume in turn using length.
 
 ### d)
-**Justification:** The product $\rho V$ is a mass, so $\dfrac{m}{\rho V}$ is a number with no unit. The unit of the expression $\dfrac{m\,s}{\rho V t}$ is therefore the same as that of the quotient $\dfrac{s}{t}$, that is, $\text{m/s}$. The units of the others are $\dfrac{\rho V}{m\,t}$: $\tfrac{1}{\text{s}}$, $\dfrac{\rho\,s}{m\,t}$: $\tfrac{1}{\text{m}^2 \cdot \text{s}}$ and $\dfrac{m\,t}{\rho V s}$: $\tfrac{\text{s}}{\text{m}}$.
+**Justification:** The product $\rho V$ is a mass, so $\dfrac{m}{\rho V}$ is a number with no unit. The unit of the expression $\dfrac{m\,s}{\rho V t}$ is therefore the same as that of the quotient $\dfrac{s}{t}$, that is, $\text{m/s}$. The units of the other expressions are: $\dfrac{\rho V}{m\,t}$ gives $\tfrac{1}{\text{s}}$, $\dfrac{\rho\,s}{m\,t}$ gives $\tfrac{1}{\text{m}^2 \cdot \text{s}}$ and $\dfrac{m\,t}{\rho V s}$ gives $\tfrac{\text{s}}{\text{m}}$.
 
 ### e)
 **Justification:** The prefix nano is $10^{-9}$, so $45\,\text{nm} = 45 \cdot 10^{-9}\,\text{m}$, that is, $4.5 \cdot 10^{-8}\,\text{m}$. The option $4.5 \cdot 10^{-5}\,\text{m}$ arises if nano is confused with micro ($10^{-6}$).
@@ -395,13 +395,9 @@ As the speed grows, air resistance grows, so the increase in the filter's speed 
 ## fy1-k7
 
 ### a)
-**Find:** a plan for determining the thickness of one sheet
-**Principle:** When the quantity to be measured is much smaller than the reading precision of the instrument, the combined quantity of many identical objects (for example their total thickness) is measured and divided by the number of objects.
-**Model answer:** The reading precision of the ruler is about $1\,\text{mm}$ and one sheet is much thinner, so the thickness of one sheet cannot be measured directly. The thickness of a stack of sheets is therefore measured and divided by the number of sheets. Then the uncertainty of the reading is shared by all the sheets and the relative uncertainty becomes smaller.
-
-The stack is pressed flat in the same way every time, for example by placing a book on top, so that the air between the sheets does not change the result.
-
-Several numbers of sheets are measured, an $(N, d)$ graph is drawn, and the thickness of one sheet is determined from the slope of the line: an outlying measurement shows in the graph at once.
+**Find:** the effect of two sources of error, their kind, and how they are noticed or avoided
+**Principle:** Random error shows as spread; systematic error shifts all results in the same direction.
+**Model answer:** Air between the sheets makes the stack thicker than the sheets together, so the measured thickness is too large. The error is systematic because it always makes the result too large. The effect is reduced by pressing the stack in the same way every time, for example under a book. If the zero of the ruler is wrong, every reading is off by the same amount in the same direction: the error is systematic. It shows in an $(N, d)$ graph whose line does not pass through the origin, and it is avoided by calculating the thickness as the difference of the readings at the bottom and the top of the stack.
 
 ### b)
 **Find:** the $(N, d)$ graph and a line fitted to it

@@ -140,7 +140,7 @@ Keskiarvojen ero on $2{,}40\,\text{s} - 2{,}37\,\text{s} = 0{,}03\,\text{s}$.
 **Mallivastaus:** Mittauksissa ei havaittu, että kuulan massa vaikuttaisi vierimisaikaan. Mahdollinen ero jäi mittausepävarmuutta pienemmäksi. Teräskuulan ($110\,\text{g}$) vierimisaika oli $(2{,}37 \pm 0{,}08)\,\text{s}$ ja muovikuulan ($16\,\text{g}$) $(2{,}40 \pm 0{,}07)\,\text{s}$. Ero $0{,}03\,\text{s}$ on pienempi kuin mittausten epävarmuus. Siksi hypoteesi raskaan kuulan nopeammasta vierimisestä ei saanut tukea. Tulos koskee samankokoisia umpinaisia kuulia tällä rampilla. Pienemmän eron havaitsemiseen tarvittaisiin tarkempi ajanotto, esimerkiksi valoportit.
 
 ### Hyväksytään myös
-- Epävarmuuden voi arvioida muullakin perustellulla tavalla, esimerkiksi keskiarvon keskivirheellä. Päätelmä on sama: ero on epävarmuutta pienempi.
+- Epävarmuuden voi arvioida muullakin perustellulla tavalla, esimerkiksi keskiarvon keskivirheellä. Päätelmä on sama: ero ei ole selvästi epävarmuutta suurempi.
 - Mikä tahansa muu aiheellinen puute kelpaa, kun siihen on perustelu ja korjaus. Neljä riittää.
 
 ### Yleisiä virheitä

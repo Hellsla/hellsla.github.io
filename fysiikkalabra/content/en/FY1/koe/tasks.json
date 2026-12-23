@@ -461,7 +461,7 @@
      "id": "b",
      "kind": "calc",
      "points": 6,
-     "text": "In this part, use only the results of students $1$–$5$. Give the duration $T$ of one swing with its uncertainty.",
+     "text": "Give the duration $T$ of one swing with its uncertainty. Use the results that you consider reliable on the basis of part a.",
      "answer": [
       {
        "name": "T",
@@ -844,25 +844,25 @@
      "id": "a",
      "kind": "word",
      "points": 4,
-     "text": "Design how the thickness of one sheet can be determined with a ruler. Say what is measured and why. Design the measurement so that an outlier is noticed.",
+     "text": "When a stack is measured, air can be left between the sheets, and the zero mark of the ruler can be in the wrong place. How does each of these affect the measured thickness, what kind of error is it, and how is it noticed or avoided?",
      "criteria": [
       {
-       "text": "Measures the thickness of a stack of sheets, not a single sheet, because the reading precision of the ruler is about $1\\,\\text{mm}$ and a sheet is much thinner.",
+       "text": "Air left between the sheets makes the measured thickness larger: the error is systematic.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Divides the thickness of the stack by the number of sheets, so the relative uncertainty becomes smaller.",
+       "text": "The effect of the air is reduced by pressing the stack in the same way every time.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Presses the stack flat in the same way every time so that the air between the sheets does not change the result.",
+       "text": "A wrong zero shifts all the results by the same amount: the error is systematic.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Measures several numbers of sheets and determines the thickness from the slope of a graph, so an outlier shows.",
+       "text": "The zero error is noticed when the line does not pass through the origin, or avoided by taking the thickness as the difference of two scale readings. Another justified way, for example checking the zero against another ruler, is also accepted.",
        "tag": "experiment",
        "points": 1
       }
@@ -927,7 +927,7 @@
       {
        "key": "uncertainty",
        "points": 2,
-       "detail": "The given reading uncertainty $1\\,\\text{mm}$ divided by $500$ sheets is $2\\,\\mu\\text{m}$: $d = (102 \\pm 2)\\,\\mu\\text{m}$."
+       "detail": "The given reading uncertainty $1\\,\\text{mm}$ divided by $500$ sheets is $2\\,\\mu\\text{m}$: $d_1 = (102 \\pm 2)\\,\\mu\\text{m}$."
       }
      ]
     },
@@ -943,7 +943,7 @@
      },
      "criteria": [
       {
-       "text": "The volume of a sheet of one square metre is $V = 1\\,\\text{m}^2 \\cdot d$.",
+       "text": "The volume of a sheet of one square metre is $V = 1\\,\\text{m}^2 \\cdot d_1$.",
        "tag": "transfer",
        "points": 1
       },

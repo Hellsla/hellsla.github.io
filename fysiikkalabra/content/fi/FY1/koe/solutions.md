@@ -10,7 +10,7 @@
 **Perustelu:** SI-järjestelmän seitsemän perussuuretta ovat pituus, massa, aika, sähkövirta, lämpötila, ainemäärä ja valovoima. Nopeus, tiheys ja pinta-ala ovat johdannaissuureita, jotka määritellään perussuureiden avulla, esimerkiksi tiheys massan ja tilavuuden avulla, ja tilavuus puolestaan pituuden avulla.
 
 ### d)
-**Perustelu:** Tulo $\rho V$ on massa, joten $\dfrac{m}{\rho V}$ on yksikötön luku. Lausekkeen $\dfrac{m\,s}{\rho V t}$ yksikkö on siis sama kuin osamäärän $\dfrac{s}{t}$ eli $\text{m/s}$. Muiden yksiköt ovat $\dfrac{\rho V}{m\,t}$: $\tfrac{1}{\text{s}}$, $\dfrac{\rho\,s}{m\,t}$: $\tfrac{1}{\text{m}^2 \cdot \text{s}}$ ja $\dfrac{m\,t}{\rho V s}$: $\tfrac{\text{s}}{\text{m}}$.
+**Perustelu:** Tulo $\rho V$ on massa, joten $\dfrac{m}{\rho V}$ on yksikötön luku. Lausekkeen $\dfrac{m\,s}{\rho V t}$ yksikkö on siis sama kuin osamäärän $\dfrac{s}{t}$ eli $\text{m/s}$. Muiden lausekkeiden yksiköt ovat: $\dfrac{\rho V}{m\,t}$ antaa $\tfrac{1}{\text{s}}$, $\dfrac{\rho\,s}{m\,t}$ antaa $\tfrac{1}{\text{m}^2 \cdot \text{s}}$ ja $\dfrac{m\,t}{\rho V s}$ antaa $\tfrac{\text{s}}{\text{m}}$.
 
 ### e)
 **Perustelu:** Etuliite nano on $10^{-9}$, joten $45\,\text{nm} = 45 \cdot 10^{-9}\,\text{m}$ eli $4{,}5 \cdot 10^{-8}\,\text{m}$. Vaihtoehto $4{,}5 \cdot 10^{-5}\,\text{m}$ syntyy, jos nano sekoitetaan mikroon ($10^{-6}$).
@@ -395,13 +395,9 @@ Nopeuden kasvaessa ilmanvastus kasvaa, joten suodattimen nopeuden kasvu hidastuu
 ## fy1-k7
 
 ### a)
-**Kysytty:** suunnitelma yhden arkin paksuuden määrittämiseksi
-**Periaate:** Kun mitattava suure on paljon pienempi kuin mittarin lukematarkkuus, mitataan monen samanlaisen kappaleen yhteinen suure ja jaetaan kappaleiden määrällä.
-**Mallivastaus:** Viivoittimen lukematarkkuus on noin $1\,\text{mm}$, ja yksi arkki on paljon ohuempi, joten yhden arkin paksuutta ei voi mitata suoraan. Siksi mitataan arkkipinon paksuus ja jaetaan se arkkien määrällä. Silloin lukeman epävarmuus jakautuu kaikille arkeille ja suhteellinen epävarmuus pienenee.
-
-Pino puristetaan joka kerta samalla tavalla tasaiseksi, esimerkiksi painamalla sen päälle kirja, jotta arkkien väliin jäävä ilma ei muuta tulosta.
-
-Mitataan useita eri arkkimääriä, piirretään $(N, d)$-kuvaaja ja määritetään yhden arkin paksuus suoran kulmakertoimesta: poikkeava mittaus näkyy kuvaajassa heti.
+**Kysytty:** kahden virhelähteen vaikutus, laji ja havaitseminen tai välttäminen
+**Periaate:** Satunnaisvirhe näkyy hajontana, systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan.
+**Mallivastaus:** Arkkien väliin jäävä ilma tekee pinosta paksumman kuin arkit ovat yhteensä, joten mitattu paksuus on liian suuri. Virhe on systemaattinen, koska se tekee tuloksesta aina liian suuren. Vaikutusta pienennetään puristamalla pino joka kerta samalla tavalla, esimerkiksi kirjan alla. Jos viivoittimen nollakohta on väärä, jokainen lukema poikkeaa saman verran samaan suuntaan: virhe on systemaattinen. Se näkyy siinä, että $(N, d)$-kuvaajan suora ei kulje origon kautta, ja se vältetään, kun paksuus lasketaan pinon ala- ja yläpinnan lukemien erotuksena.
 
 ### b)
 **Kysytty:** $(N, d)$-kuvaaja ja siihen sovitettu suora

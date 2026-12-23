@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 75216fa60774bd23
+CONTENT-HASH: 4038c3c08e9ad9ed
 
 ## Blocking
 None.
 
 ## Polish
-- fy1-k4 b: limiting the data to students $1$–$5$ still hints that result 6 is left out, but no longer gives the kind of error, its cause or the confirmation condition asked in a.
-- The intro asks for a reasonableness check in calculation tasks, but only some of them have a criterion for it.
-- Earlier points stand: k3 c is demanding for Part 2; choosing k4 and k5 gives no graph from data; solutions k5 c neglects the mass uncertainty without saying so; solutions k1 i has a display equation mid-sentence; the reason for the $10^{2}$ distractor in k1 a is weak.
+- fy1-k7 b "must the line pass through the origin" faintly hints at a's zero-error detection. A student who, after a, answers "ideally yes, but a zero error would give an intercept" should clearly get the b point.
+- fy1-k7 a: the pressing criterion is tagged `math` (self-assessment then points to the maths skill); `experiment` fits. The common mistakes have nothing on a.
+- fy1-k4 b: the rubric assumes five results and gives no follow-through for a student who in a keeps $16.8\,\text{s}$ until the cause is confirmed.
+- Other audit points stand: k5 c gives no clear yes or no on brass; k5 b and c differ on copper; some calculations lack a reasonableness point; k6 d names the model.
 
 ## Checked
-- Delta since the previous PASS: intro, k3 a, k4 b and d, k5 b, c and d, k7 a; solutions k4 c, k5 c and d, k6 b.
-- Each new request has a matching criterion: the intersection and its meaning (k3 a), how to notice the error (k4 d), noticing an outlier (k7 a), three improvements for 3 p (k5 d).
-- k5 b is clear: aluminium is ruled out and copper is accepted with a justification. Accepting an upper limit of 8.4 does not change the brass conclusion.
-- k6 b: the line through the origin, 9.71, matches answers.py. The English changes read naturally.
-- Deterministic check OK; hash at start and end 75216fa60774bd23.
-- Further delta (82341cc00b): the opening of k4 b and the Given line agree and read clearly; rubric and values unchanged.
+- Delta over the full audit (review/audit-pedagogy.md, FAIL), not a new full review. Read all of fy1-k7 (stem, parts a-d, rubric) and its solution.
+- The earlier blocking finding (b disclosing a) is resolved: b's stacks, graph and fit give away neither the air effect nor the error kinds; only the faint origin hint remains.
+- a discloses no answer to b: the zero-of-zero-sheets justification and the graph still need doing. Checked the data: free and origin fits both give 102 um/sheet with intercept 0.
+- Other polish carries over unchanged from the previous delta.
+- Second delta (commit 224bbdd230): k7 a model answer and criterion 1 now classify the air error as systematic, and criterion 4 accepts another justified way. The earlier polish on the air error's kind is resolved; no new disclosure or finding.
+- practice.py hash 4038c3c08e9ad9ed.

@@ -122,7 +122,7 @@
      "id": "g",
      "kind": "choice",
      "points": 2,
-     "text": "Kaksi ryhmää mittasi saman pallon putoamisajan samalta korkeudelta. Ryhmä A sai tulokseksi $(1{,}42 \\pm 0{,}03)\\,\\text{s}$ ja ryhmä B $(1{,}47 \\pm 0{,}04)\\,\\text{s}$. Epävarmuusväli on väli, jolle tulos todennäköisesti osuu. Mikä päätelmä on perusteltu?",
+     "text": "Kaksi ryhmää mittasi saman pallon putoamisajan samalta korkeudelta. Ryhmä A sai tulokseksi $(1{,}42 \\pm 0{,}03)\\,\\text{s}$ ja ryhmä B $(1{,}47 \\pm 0{,}04)\\,\\text{s}$. Epävarmuusväli on väli, jolla todellinen arvo todennäköisesti on. Mikä päätelmä on perusteltu?",
      "options": [
       "Tulokset sopivat yhteen, koska niiden epävarmuusvälit menevät osittain päällekkäin.",
       "Tulokset ovat ristiriidassa, koska ne ovat eri suuret.",
@@ -461,7 +461,7 @@
      "id": "b",
      "kind": "calc",
      "points": 6,
-     "text": "Käytä tässä kohdassa vain opiskelijoiden $1$–$5$ tuloksia. Ilmoita yhden heilahduksen kesto $T$ epävarmuuksineen.",
+     "text": "Ilmoita yhden heilahduksen kesto $T$ epävarmuuksineen. Käytä tuloksia, joita pidät a-kohdan perusteella luotettavina.",
      "answer": [
       {
        "name": "T",
@@ -844,25 +844,25 @@
      "id": "a",
      "kind": "word",
      "points": 4,
-     "text": "Suunnittele, miten yhden arkin paksuus voidaan määrittää viivoittimella. Kerro, mitä mitataan ja miksi. Suunnittele mittaus niin, että poikkeava tulos huomataan.",
+     "text": "Kun mittaat pinoa, arkkien väliin voi jäädä ilmaa. Viivoittimen nollakohta voi myös olla väärässä kohdassa. Miten kumpikin asia vaikuttaa mitattuun paksuuteen? Millainen virhe se on? Miten se huomataan tai vältetään?",
      "criteria": [
       {
-       "text": "Mitataan arkkipinon paksuus eikä yksittäisen arkin paksuutta. Viivoittimen lukematarkkuus on noin $1\\,\\text{mm}$, ja arkki on paljon ohuempi.",
+       "text": "Arkkien väliin jäävä ilma kasvattaa mitattua paksuutta: virhe on systemaattinen.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Pinon paksuus jaetaan arkkien määrällä. Silloin suhteellinen epävarmuus pienenee.",
+       "text": "Ilman vaikutusta pienennetään, kun pino puristetaan joka kerta samalla tavalla.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Pino puristetaan joka kerta samalla tavalla tasaiseksi. Näin väliin jäävä ilma ei muuta tulosta.",
+       "text": "Väärä nollakohta siirtää kaikkia tuloksia yhtä paljon. Virhe on systemaattinen.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Mitataan usealla arkkimäärällä, ja paksuus määritetään kuvaajan kulmakertoimesta. Silloin poikkeava tulos näkyy.",
+       "text": "Nollakohdan virhe huomataan, kun suora ei kulje origon kautta. Tai virhe vältetään, kun paksuus lasketaan kahden lukeman erotuksena. Myös muu perusteltu tapa, esimerkiksi nollakohdan tarkistaminen toisella viivoittimella, hyväksytään.",
        "tag": "experiment",
        "points": 1
       }
@@ -927,7 +927,7 @@
       {
        "key": "uncertainty",
        "points": 2,
-       "detail": "Annettu lukeman epävarmuus $1\\,\\text{mm}$ jaetaan $500$ arkilla, jolloin saadaan $2\\,\\mu\\text{m}$. Tulos on $d = (102 \\pm 2)\\,\\mu\\text{m}$."
+       "detail": "Annettu lukeman epävarmuus $1\\,\\text{mm}$ jaetaan $500$ arkilla, jolloin saadaan $2\\,\\mu\\text{m}$. Tulos on $d_1 = (102 \\pm 2)\\,\\mu\\text{m}$."
       }
      ]
     },
@@ -943,7 +943,7 @@
      },
      "criteria": [
       {
-       "text": "Yhden neliömetrin kokoisen arkin tilavuus on $V = 1\\,\\text{m}^2 \\cdot d$.",
+       "text": "Yhden neliömetrin kokoisen arkin tilavuus on $V = 1\\,\\text{m}^2 \\cdot d_1$.",
        "tag": "transfer",
        "points": 1
       },

@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: c08bc3c483d962f9
+CONTENT-HASH: 4cd3eacf2a64073f
 
 ## Blocking
 None.
 
 ## Polish
-- fy1-k4 b:n rajaus opiskelijoihin $1$–$5$ vihjaa vielä, että tulos 6 jätetään pois, mutta ei enää kerro virheen lajia, syytä eikä varmistamisen ehtoa (a-kohdan pisteet).
-- Johdanto pyytää järkevyysarviota laskutehtävissä, mutta vain osassa niistä on järkevyyskriteeri.
-- k1 a (ennallaan): "kerroin" voisi saada esimerkin; sanamuoto on opettajan hyväksymä (B 588).
+- fy1-k7 b "must the line pass through the origin" faintly hints at a's zero-error detection. A student who, after a, answers "ideally yes, but a zero error would give an intercept" should clearly get the b point.
+- fy1-k7 a: the pressing criterion is tagged `math` (self-assessment then points to the maths skill); `experiment` fits. The common mistakes have nothing on a.
+- fy1-k4 b: the rubric assumes five results and gives no follow-through for a student who in a keeps $16.8\,\text{s}$ until the cause is confirmed.
+- Other audit points stand: k3 b reveals the intersection's meaning; k4 d wording; k1 b glosses ease elimination; k5 b copper sentence unclear; k6 b and k7 c read measured points as line points; a few glosses missing.
 
 ## Checked
-- Delta edellisestä PASS-raportista: johdanto, k3 a ja c, k4 b ja d, k5 b, c ja d, k7 a sekä ratkaisut k3 c, k5 c ja k6 b.
-- Uusilla pyynnöillä on vastaavat kriteerit (k3 a leikkauspiste, k4 d virheen havaitseminen, k5 d kolme tapaa, k7 a poikkeava tulos).
-- k3 c:n purettu selitys "erotusnopeus on nopeus, jolla Aaron ja Elinan välinen ero pienenee" on S2-lukijalle selvempi kuin aiempi kielikuva.
-- k5 b ja c sekä k6 b:n 9,71 ovat yhtäpitäviä suomenkielisen version ja answers.py:n kanssa.
-- Deterministinen tarkistus OK; tiiviste alussa ja lopussa c08bc3c483d962f9.
-- Lisädelta (82341cc00b): k4 b:n alkulause ja ratkaisun Annettu-rivi ovat yhtäpitävät ja selkeät; rubriikki ja luvut ennallaan.
+- Delta over the full audit (review/audit-pedagogy.md, FAIL), not a new full review. Read all of fy1-k7 (stem, parts a-d, rubric) and its solution.
+- The earlier blocking finding (b disclosing a) is resolved: b's stacks, graph and fit give away neither the air effect nor the error kinds; only the faint origin hint remains.
+- a discloses no answer to b: the zero-of-zero-sheets justification and the graph still need doing. Checked the data: free and origin fits both give 102 um/sheet with intercept 0.
+- Other polish carries over unchanged from the previous delta.
+- Second delta (commit 224bbdd230): k7 a model answer and criterion 1 now classify the air error as systematic, and criterion 4 accepts another justified way. The earlier polish on the air error's kind is resolved; no new disclosure or finding.
+- practice.py hash 4cd3eacf2a64073f.
