@@ -768,8 +768,8 @@
    "moduuli": "FY4",
    "luku": "fy4-15",
    "aihe": "fy4-tyo-ja-mekaaninen-energia",
-   "kasite": "Power of a hydroelectric plant",
-   "maaritelma": "The electrical power of the plant depends on the efficiency $\\eta$, the density of water $\\rho$, the flow rate $Q$ and the head $h$.",
+   "kasite": "Power of a hydropower plant",
+   "maaritelma": "The electrical power of the plant depends on the efficiency $\\eta$, the density of water $\\rho$, the flow rate $Q$ and the head $h$. In the formula $g$ is the acceleration due to gravity.",
    "kaava": "P = \\eta \\rho Q g h",
    "kaava_puhe": "P equals eta times rho times Q times g times h"
   },
