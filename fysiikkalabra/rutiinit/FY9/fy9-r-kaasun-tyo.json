@@ -1,0 +1,499 @@
+{
+ "v": 1,
+ "id": "fy9-r-kaasun-tyo",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-kaasut"
+ ],
+ "taito": "kaasun-tyo",
+ "siemen": 20261604,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "tyo-j",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "p": {
+     "yksikko": "kPa",
+     "sn": 3
+    },
+    "dV": {
+     "yksikko": "L",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ilmapallo",
+     "alue": {
+      "p": [
+       "101",
+       "110"
+      ],
+      "dV": [
+       "1.00",
+       "5.00"
+      ]
+     }
+    },
+    {
+     "id": "manta",
+     "alue": {
+      "p": [
+       "100",
+       "300"
+      ],
+      "dV": [
+       "0.500",
+       "2.00"
+      ]
+     }
+    },
+    {
+     "id": "sylinteri",
+     "alue": {
+      "p": [
+       "200",
+       "500"
+      ],
+      "dV": [
+       "0.100",
+       "0.500"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "p * dV",
+    "yksikko": "J",
+    "sn": [
+     "p",
+     "dV"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "tyo-j-ei-litroja",
+     "kaava": "p * dV * 1000"
+    },
+    {
+     "id": "tyo-j-ei-kilopascaleja",
+     "kaava": "p * dV / 1000"
+    },
+    {
+     "id": "tyo-j-jako",
+     "kaava": "p / dV"
+    }
+   ]
+  },
+  {
+   "id": "tyo-kj",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "p": {
+     "yksikko": "kPa",
+     "sn": 3
+    },
+    "dV": {
+     "yksikko": "m^3",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "hoyry",
+     "alue": {
+      "p": [
+       "400",
+       "900"
+      ],
+      "dV": [
+       "0.100",
+       "0.300"
+      ]
+     }
+    },
+    {
+     "id": "kuumailma",
+     "alue": {
+      "p": [
+       "101",
+       "101"
+      ],
+      "dV": [
+       "1.00",
+       "9.00"
+      ]
+     }
+    },
+    {
+     "id": "astia",
+     "alue": {
+      "p": [
+       "200",
+       "600"
+      ],
+      "dV": [
+       "0.200",
+       "1.50"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "p * dV",
+    "yksikko": "kJ",
+    "sn": [
+     "p",
+     "dV"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "tyo-kj-joulina",
+     "kaava": "p * dV * 1000"
+    },
+    {
+     "id": "tyo-kj-ei-kilopascaleja",
+     "kaava": "p * dV / 1000"
+    },
+    {
+     "id": "tyo-kj-jako",
+     "kaava": "p / dV"
+    }
+   ]
+  },
+  {
+   "id": "tyo-cm3",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "p": {
+     "yksikko": "kPa",
+     "sn": 3
+    },
+    "dV": {
+     "yksikko": "cm^3",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ruisku",
+     "alue": {
+      "p": [
+       "101",
+       "150"
+      ],
+      "dV": [
+       "10.0",
+       "50.0"
+      ]
+     }
+    },
+    {
+     "id": "manta",
+     "alue": {
+      "p": [
+       "200",
+       "800"
+      ],
+      "dV": [
+       "50.0",
+       "200"
+      ]
+     }
+    },
+    {
+     "id": "moottori",
+     "alue": {
+      "p": [
+       "300",
+       "600"
+      ],
+      "dV": [
+       "30.0",
+       "100"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "p * dV",
+    "yksikko": "J",
+    "sn": [
+     "p",
+     "dV"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 1.00"
+   ],
+   "virheet": [
+    {
+     "id": "tyo-cm3-ei-muunnoksia",
+     "kaava": "p * dV"
+    },
+    {
+     "id": "tyo-cm3-ei-kilopascaleja",
+     "kaava": "p * dV / 1000000"
+    },
+    {
+     "id": "tyo-cm3-kuutiokerroin",
+     "kaava": "p * dV * 10"
+    }
+   ]
+  },
+  {
+   "id": "tyo-dv",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "W": {
+     "yksikko": "J",
+     "sn": 3
+    },
+    "p": {
+     "yksikko": "kPa",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ilmapallo",
+     "alue": {
+      "W": [
+       "100",
+       "500"
+      ],
+      "p": [
+       "101",
+       "110"
+      ]
+     }
+    },
+    {
+     "id": "sylinteri",
+     "alue": {
+      "W": [
+       "20.0",
+       "200"
+      ],
+      "p": [
+       "200",
+       "400"
+      ]
+     }
+    },
+    {
+     "id": "manta",
+     "alue": {
+      "W": [
+       "200",
+       "900"
+      ],
+      "p": [
+       "100",
+       "300"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "W / p",
+    "yksikko": "L",
+    "sn": [
+     "W",
+     "p"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 0.0500"
+   ],
+   "virheet": [
+    {
+     "id": "tyo-dv-ei-kilopascaleja",
+     "kaava": "W / p * 1000"
+    },
+    {
+     "id": "tyo-dv-ei-litroja",
+     "kaava": "W / p / 1000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "tyo-j",
+   "syote": {
+    "p": "250",
+    "dV": "1.20"
+   },
+   "vastaus": "300"
+  },
+  {
+   "variantti": "tyo-j",
+   "syote": {
+    "p": "200",
+    "dV": "0.100"
+   },
+   "vastaus": "20.0"
+  },
+  {
+   "variantti": "tyo-j",
+   "syote": {
+    "p": "300",
+    "dV": "2.00"
+   },
+   "vastaus": "600"
+  },
+  {
+   "variantti": "tyo-j",
+   "syote": {
+    "p": "137",
+    "dV": "1.45"
+   },
+   "vastaus": "199"
+  },
+  {
+   "variantti": "tyo-j",
+   "syote": {
+    "p": "101",
+    "dV": "1.17"
+   },
+   "vastaus": "118"
+  },
+  {
+   "variantti": "tyo-kj",
+   "syote": {
+    "p": "500",
+    "dV": "0.400"
+   },
+   "vastaus": "200"
+  },
+  {
+   "variantti": "tyo-kj",
+   "syote": {
+    "p": "400",
+    "dV": "0.100"
+   },
+   "vastaus": "40.0"
+  },
+  {
+   "variantti": "tyo-kj",
+   "syote": {
+    "p": "900",
+    "dV": "0.300"
+   },
+   "vastaus": "270"
+  },
+  {
+   "variantti": "tyo-kj",
+   "syote": {
+    "p": "101",
+    "dV": "1.23"
+   },
+   "vastaus": "124"
+  },
+  {
+   "variantti": "tyo-kj",
+   "syote": {
+    "p": "101",
+    "dV": "4.55"
+   },
+   "vastaus": "460"
+  },
+  {
+   "variantti": "tyo-cm3",
+   "syote": {
+    "p": "200",
+    "dV": "50.0"
+   },
+   "vastaus": "10.0"
+  },
+  {
+   "variantti": "tyo-cm3",
+   "syote": {
+    "p": "101",
+    "dV": "10.0"
+   },
+   "vastaus": "1.01"
+  },
+  {
+   "variantti": "tyo-cm3",
+   "syote": {
+    "p": "800",
+    "dV": "200"
+   },
+   "vastaus": "160"
+  },
+  {
+   "variantti": "tyo-cm3",
+   "syote": {
+    "p": "137",
+    "dV": "47.0"
+   },
+   "vastaus": "6.44"
+  },
+  {
+   "variantti": "tyo-cm3",
+   "syote": {
+    "p": "253",
+    "dV": "52.0"
+   },
+   "vastaus": "13.2"
+  },
+  {
+   "variantti": "tyo-dv",
+   "syote": {
+    "W": "200",
+    "p": "101"
+   },
+   "vastaus": "1.98"
+  },
+  {
+   "variantti": "tyo-dv",
+   "syote": {
+    "W": "20.0",
+    "p": "400"
+   },
+   "vastaus": "0.0500"
+  },
+  {
+   "variantti": "tyo-dv",
+   "syote": {
+    "W": "900",
+    "p": "100"
+   },
+   "vastaus": "9.00"
+  },
+  {
+   "variantti": "tyo-dv",
+   "syote": {
+    "W": "333",
+    "p": "170"
+   },
+   "vastaus": "1.96"
+  },
+  {
+   "variantti": "tyo-dv",
+   "syote": {
+    "W": "250",
+    "p": "300"
+   },
+   "vastaus": "0.833"
+  }
+ ]
+}

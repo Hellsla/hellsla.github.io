@@ -1,0 +1,27 @@
+{
+ "v": 1,
+ "nimi": "Coefficient of sliding friction",
+ "variantit": {
+  "kerroin": {
+   "tilanne": {
+    "laatikko": "A box of mass $m={{m}}\\,\\text{kg}$ is pulled horizontally on a floor with a force $F={{F}}\\,\\text{N}$. The box moves at a constant velocity, and $g={{g}}\\,\\text{m/s}^2$.",
+    "palikka": "A wooden block of mass $m={{m}}\\,\\text{kg}$ is pulled horizontally on a table with a spring balance with a force $F={{F}}\\,\\text{N}$. The block moves at a constant velocity, and $g={{g}}\\,\\text{m/s}^2$.",
+    "arkku": "A chest of mass $m={{m}}\\,\\text{kg}$ is pulled horizontally on a storeroom floor with a force $F={{F}}\\,\\text{N}$. The chest moves at a constant velocity, and $g={{g}}\\,\\text{m/s}^2$."
+   },
+   "kysymys": "How large is the coefficient of sliding friction $\\mu$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $F={{F}}\\,\\text{N}$, $g={{g}}\\,\\text{m/s}^2$. Asked: the coefficient of sliding friction $\\mu$.",
+    "**Principle.** In uniform motion the net force is zero. So the sliding friction $F_\\mu$ equals the pull $F$, and the normal force $N$ equals the weight $mg$.",
+    "**Formula.** $F_\\mu=\\mu N$, which gives $\\mu=\\dfrac{F_\\mu}{N}=\\dfrac{F}{mg}$.",
+    "**Conversions.** None needed: the units are newton, kilogram and $\\text{m/s}^2$.",
+    "**Substitution.** $\\mu=\\dfrac{ {{F}}\\,\\text{N} }{ {{m}}\\,\\text{kg}\\cdot {{g}}\\,\\text{m/s}^2 }$",
+    "**Answer.** $\\mu={{a}}$. The coefficient of friction has no unit. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** On ordinary surfaces the coefficient of sliding friction is usually below 1, so the pull is smaller than the weight."
+   ]
+  }
+ },
+ "virheet": {
+  "kk-massa": "You divided the force by the mass. The coefficient of friction is the ratio of the friction force to the normal force. On a horizontal surface the normal force is as large as the weight $mg$, which is in newtons.",
+  "kk-nurin": "You divided the normal force by the friction force. The coefficient of friction is the friction force divided by the normal force."
+ }
+}

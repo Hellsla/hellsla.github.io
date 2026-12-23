@@ -86,11 +86,11 @@ def _norm(t): return re.sub(r"\s+", " ", t.strip().lower())
 
 
 def title_index():
-    """{normalised title: lesson id}: the full title or its part before ':' (the rule of inquiry.chapter_href); the first lesson wins a repeated title."""
+    """{normalised title: lesson id}: the names of inquiry.title_keys, the rule of inquiry.chapter_href; the first lesson wins a repeated title."""
+    import inquiry
     out = {}
     for lid, l in lesson_slots().items():
-        full = _norm(l.get("title", ""))
-        for t in (full, _norm(full.split(":")[0])): out.setdefault(t, lid)
+        for t in inquiry.title_keys(l.get("title", "")): out.setdefault(_norm(t), lid)
     return out
 
 

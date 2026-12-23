@@ -1,0 +1,374 @@
+{
+ "v": 1,
+ "id": "fy9-r-paine",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-kaasut"
+ ],
+ "taito": "paine",
+ "siemen": 20261601,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "paine-kpa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "F": {
+     "yksikko": "N",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "cm^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jalka",
+     "alue": {
+      "F": [
+       "400",
+       "900"
+      ],
+      "A": [
+       "150",
+       "300"
+      ]
+     }
+    },
+    {
+     "id": "manta",
+     "alue": {
+      "F": [
+       "100",
+       "900"
+      ],
+      "A": [
+       "20.0",
+       "80.0"
+      ]
+     }
+    },
+    {
+     "id": "rengas",
+     "alue": {
+      "F": [
+       "300",
+       "700"
+      ],
+      "A": [
+       "10.0",
+       "25.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "F / A",
+    "yksikko": "kPa",
+    "sn": [
+     "F",
+     "A"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "paine-kpa-ei-muunnoksia",
+     "kaava": "F / A"
+    },
+    {
+     "id": "paine-kpa-tulo",
+     "kaava": "F * A"
+    },
+    {
+     "id": "paine-kpa-neliokerroin",
+     "kaava": "F / (A / 100) / 1000"
+    }
+   ]
+  },
+  {
+   "id": "paine-pa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "F": {
+     "yksikko": "N",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "m^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kirja",
+     "alue": {
+      "F": [
+       "3.00",
+       "15.0"
+      ],
+      "A": [
+       "0.0400",
+       "0.0800"
+      ]
+     }
+    },
+    {
+     "id": "patja",
+     "alue": {
+      "F": [
+       "600",
+       "900"
+      ],
+      "A": [
+       "1.20",
+       "1.80"
+      ]
+     }
+    },
+    {
+     "id": "laatikko",
+     "alue": {
+      "F": [
+       "100",
+       "600"
+      ],
+      "A": [
+       "0.200",
+       "0.800"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "F / A",
+    "yksikko": "Pa",
+    "sn": [
+     "F",
+     "A"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 1.00",
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "paine-pa-kaanteinen",
+     "kaava": "A / F"
+    }
+   ]
+  },
+  {
+   "id": "paine-voima",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "p": {
+     "yksikko": "kPa",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "cm^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "rengas",
+     "alue": {
+      "p": [
+       "200",
+       "400"
+      ],
+      "A": [
+       "10.0",
+       "20.0"
+      ]
+     }
+    },
+    {
+     "id": "manta",
+     "alue": {
+      "p": [
+       "100",
+       "500"
+      ],
+      "A": [
+       "5.00",
+       "15.0"
+      ]
+     }
+    },
+    {
+     "id": "imukuppi",
+     "alue": {
+      "p": [
+       "30.0",
+       "80.0"
+      ],
+      "A": [
+       "10.0",
+       "40.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "p * A",
+    "yksikko": "N",
+    "sn": [
+     "p",
+     "A"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "paine-voima-ei-muunnoksia",
+     "kaava": "p * A"
+    },
+    {
+     "id": "paine-voima-neliokerroin",
+     "kaava": "p * A * 10"
+    },
+    {
+     "id": "paine-voima-jako",
+     "kaava": "p / A"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "paine-kpa",
+   "syote": {
+    "F": "400",
+    "A": "200"
+   },
+   "vastaus": "20.0"
+  },
+  {
+   "variantti": "paine-kpa",
+   "syote": {
+    "F": "100",
+    "A": "80.0"
+   },
+   "vastaus": "12.5"
+  },
+  {
+   "variantti": "paine-kpa",
+   "syote": {
+    "F": "700",
+    "A": "11.0"
+   },
+   "vastaus": "636"
+  },
+  {
+   "variantti": "paine-kpa",
+   "syote": {
+    "F": "451",
+    "A": "24.0"
+   },
+   "vastaus": "188"
+  },
+  {
+   "variantti": "paine-kpa",
+   "syote": {
+    "F": "333",
+    "A": "17.0"
+   },
+   "vastaus": "196"
+  },
+  {
+   "variantti": "paine-pa",
+   "syote": {
+    "F": "10.0",
+    "A": "0.0500"
+   },
+   "vastaus": "200"
+  },
+  {
+   "variantti": "paine-pa",
+   "syote": {
+    "F": "4.00",
+    "A": "0.0800"
+   },
+   "vastaus": "50.0"
+  },
+  {
+   "variantti": "paine-pa",
+   "syote": {
+    "F": "900",
+    "A": "1.20"
+   },
+   "vastaus": "750"
+  },
+  {
+   "variantti": "paine-pa",
+   "syote": {
+    "F": "7.00",
+    "A": "0.0600"
+   },
+   "vastaus": "117"
+  },
+  {
+   "variantti": "paine-pa",
+   "syote": {
+    "F": "623",
+    "A": "1.30"
+   },
+   "vastaus": "479"
+  },
+  {
+   "variantti": "paine-voima",
+   "syote": {
+    "p": "300",
+    "A": "12.0"
+   },
+   "vastaus": "360"
+  },
+  {
+   "variantti": "paine-voima",
+   "syote": {
+    "p": "100",
+    "A": "5.00"
+   },
+   "vastaus": "50.0"
+  },
+  {
+   "variantti": "paine-voima",
+   "syote": {
+    "p": "400",
+    "A": "20.0"
+   },
+   "vastaus": "800"
+  },
+  {
+   "variantti": "paine-voima",
+   "syote": {
+    "p": "237",
+    "A": "12.0"
+   },
+   "vastaus": "284"
+  },
+  {
+   "variantti": "paine-voima",
+   "syote": {
+    "p": "123",
+    "A": "13.0"
+   },
+   "vastaus": "160"
+  }
+ ]
+}

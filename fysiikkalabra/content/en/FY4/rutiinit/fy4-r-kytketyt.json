@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Connected bodies",
+ "variantit": {
+  "kytketyt-a": {
+   "tilanne": {
+    "pieni": "A string is tied to a cart on a table (mass $m_1=$ ${{m1}}\\,\\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\\,\\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kuormattu": "A loaded cart of mass $m_1=$ ${{m1}}\\,\\text{kg}$ is on a table. A string runs from it over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\\,\\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\\,\\text{m/s}^{2}$.",
+    "mittaus": "In a physics measurement, a cart (mass $m_1=$ ${{m1}}\\,\\text{kg}$) moves on a table while a hanging weight (mass $m_2=$ ${{m2}}\\,\\text{kg}$) pulls it with a string that runs over a pulley. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "What is the acceleration of the cart?",
+   "kuva_alt": "A cart of mass m1 is on a table, and a string tied to it runs over a pulley to a hanging weight of mass m2. Next to it are free-body diagrams: the cart (normal force N, weight G1, tension T1) and the weight (tension T2 upwards, weight G2 downwards).",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the acceleration $a$.",
+    "**Principle.** The string does not stretch, so the bodies have the same acceleration $a$. The string and the pulley are light, so the tension force $T$ is the same at both ends of the string. For each one, write the equation of motion $\\Sigma F=ma$ from Newton's second law.",
+    "**Formula.** Cart and weight: $T=m_1a$ and $m_2g-T=m_2a$. Adding the equations cancels $T$: $m_2g=(m_1+m_2)a$, so $a=\\dfrac{m_2g}{m_1+m_2}$.",
+    "**Conversions.** None needed: the masses are in kilograms.",
+    "**Substitution.** $a=\\dfrac{ {{m2}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2} }{ {{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg} }$",
+    "**Answer.** $a={{a}}\\,\\text{m/s}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness check.** The acceleration is smaller than $g$, because the weight of the hanging mass also accelerates the cart."
+   ]
+  },
+  "kytketyt-t": {
+   "tilanne": {
+    "pieni": "A string is tied to a cart on a table (mass $m_1=$ ${{m1}}\\,\\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\\,\\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kuormattu": "A loaded cart of mass $m_1=$ ${{m1}}\\,\\text{kg}$ is on a table. A string runs from it over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\\,\\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\\,\\text{m/s}^{2}$.",
+    "mittaus": "In a physics measurement, a cart (mass $m_1=$ ${{m1}}\\,\\text{kg}$) moves on a table while a hanging weight (mass $m_2=$ ${{m2}}\\,\\text{kg}$) pulls it with a string that runs over a pulley. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "What is the tension force in the string?",
+   "kuva_alt": "A cart of mass m1 is on a table, and a string tied to it runs over a pulley to a hanging weight of mass m2. Next to it are free-body diagrams: the cart (normal force N, weight G1, tension T1) and the weight (tension T2 upwards, weight G2 downwards).",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the tension force $T$ in the string.",
+    "**Principle.** The string does not stretch, so the bodies have the same acceleration $a$. The string and the pulley are light, so the tension force $T$ is the same at both ends of the string. For each one, write the equation of motion $\\Sigma F=ma$.",
+    "**Formula.** Cart and weight: $T=m_1a$ and $m_2g-T=m_2a$. Adding them gives $a=\\dfrac{m_2g}{m_1+m_2}$, and from the cart's equation $T=m_1a=\\dfrac{m_1m_2g}{m_1+m_2}$.",
+    "**Conversions.** None needed: the masses are in kilograms.",
+    "**Substitution.** $T=\\dfrac{ {{m1}}\\cdot{{m2}}\\cdot{{g}} }{ {{m1}}+{{m2}} }\\,\\dfrac{\\text{kg}\\cdot\\text{m}}{\\text{s}^{2}}$",
+    "**Answer.** $T={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness check.** The tension force is smaller than the weight $m_2g$ of the hanging mass, because the mass accelerates downwards."
+   ]
+  }
+ },
+ "virheet": {
+  "kytketyt-a-vain-karry": "You divided by the mass of the cart only. The weight of the hanging mass accelerates both the cart and the hanging mass, so the denominator is the total mass $m_1+m_2$.",
+  "kytketyt-a-karryn-paino": "You used the weight of the cart as the driving force. The cart's weight and the support force of the table cancel each other; only the weight $m_2g$ of the hanging mass accelerates the bodies.",
+  "kytketyt-t-punnuksen-paino": "The tension force is not the weight of the hanging mass. The mass accelerates downwards, so the string holds it with a force smaller than its weight. Calculate the force from the equation of motion.",
+  "kytketyt-t-vaara-massa": "You multiplied the acceleration by the hanging mass. The only horizontal force on the cart is the tension force, so the cart's equation of motion uses the cart's mass: $T=m_1a$."
+ }
+}

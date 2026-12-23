@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "nimi": "Activity of a sample",
+ "variantit": {
+  "akt-i131": {
+   "tilanne": {
+    "sairaala": "A sample delivered to a hospital nuclear medicine department contains ${{m}}\\,\\text{ng}$ of iodine-131. The half-life is $T_{1/2}=8.02\\,\\text{d}$, the molar mass $M=131\\,\\text{g/mol}$ and the Avogadro constant $N_\\text{A}=6.022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
+    "kalibrointi": "A calibration source for a meter contains ${{m}}\\,\\text{ng}$ of iodine-131. The half-life is $T_{1/2}=8.02\\,\\text{d}$, the molar mass $M=131\\,\\text{g/mol}$ and the Avogadro constant $N_\\text{A}=6.022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
+    "laboratorio": "A laboratory sample contains ${{m}}\\,\\text{ng}$ of iodine-131. The half-life is $T_{1/2}=8.02\\,\\text{d}$, the molar mass $M=131\\,\\text{g/mol}$ and the Avogadro constant $N_\\text{A}=6.022\\cdot10^{23}\\,\\text{mol}^{-1}$."
+   },
+   "kysymys": "What is the activity of the sample in $\\text{MBq}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{ng}$, $T_{1/2}$, $M$ and $N_\\text{A}$. Asked: the activity $A$ in $\\text{MBq}$.",
+    "**Principle.** Activity is the number of decays per second, $A=\\lambda N$. The number of nuclei $N$ follows from the mass and the decay constant $\\lambda$ from the half-life.",
+    "**Formula.** $\\begin{aligned}N&=\\dfrac{mN_\\text{A}}{M}\\\\[4pt]\\lambda&=\\dfrac{\\ln 2}{T_{1/2}}\\\\[4pt]A&=\\lambda N\\\\[4pt]&=\\dfrac{\\ln 2}{T_{1/2}}\\cdot\\dfrac{mN_\\text{A}}{M}\\end{aligned}$",
+    "**Conversions.** $m={{m}}\\cdot10^{-9}\\,\\text{g}$ and $T_{1/2}=8.02\\,\\text{d}\\cdot86\\,400\\,\\tfrac{\\text{s}}{\\text{d}}$. Finally $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$.",
+    "**Substitution.** $\\begin{aligned}A&=\\dfrac{\\ln 2}{8.02\\,\\text{d}\\cdot86\\,400\\,\\tfrac{\\text{s}}{\\text{d}}}\\\\&\\quad\\cdot\\dfrac{{{m}}\\cdot10^{-9}\\,\\text{g}}{131\\,\\text{g/mol}}\\\\&\\quad\\cdot6.022\\cdot10^{23}\\,\\text{mol}^{-1}\\end{aligned}$",
+    "**Answer.** $A={{a}}\\,\\text{MBq}$. The mass, half-life and molar mass have three significant figures, so the answer has three.",
+    "**Reasonableness.** The number of nuclei $N=mN_\\text{A}/M$ is about $10^{12}$–$10^{14}$, and only a small part of them decays per second. A shorter half-life would give a larger activity from the same number of nuclei."
+   ]
+  },
+  "akt-f18": {
+   "tilanne": {
+    "pet": "A dose measured out for a PET scan contains ${{m}}\\,\\text{pg}$ of fluorine-18. The half-life is $T_{1/2}=110\\,\\text{min}$, the molar mass $M=18.0\\,\\text{g/mol}$ and the Avogadro constant $N_\\text{A}=6.022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
+    "tutkimus": "A research laboratory sample contains ${{m}}\\,\\text{pg}$ of fluorine-18. The half-life is $T_{1/2}=110\\,\\text{min}$, the molar mass $M=18.0\\,\\text{g/mol}$ and the Avogadro constant $N_\\text{A}=6.022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
+    "elain": "A dose measured out for a PET scan of a laboratory animal contains ${{m}}\\,\\text{pg}$ of fluorine-18. The half-life is $T_{1/2}=110\\,\\text{min}$, the molar mass $M=18.0\\,\\text{g/mol}$ and the Avogadro constant $N_\\text{A}=6.022\\cdot10^{23}\\,\\text{mol}^{-1}$."
+   },
+   "kysymys": "What is the activity of the sample in $\\text{MBq}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{pg}$, $T_{1/2}$, $M$ and $N_\\text{A}$. Asked: the activity $A$ in $\\text{MBq}$.",
+    "**Principle.** Activity is the number of decays per second, $A=\\lambda N$. The number of nuclei $N$ follows from the mass and the decay constant $\\lambda$ from the half-life.",
+    "**Formula.** $\\begin{aligned}N&=\\dfrac{mN_\\text{A}}{M}\\\\[4pt]\\lambda&=\\dfrac{\\ln 2}{T_{1/2}}\\\\[4pt]A&=\\lambda N\\\\[4pt]&=\\dfrac{\\ln 2}{T_{1/2}}\\cdot\\dfrac{mN_\\text{A}}{M}\\end{aligned}$",
+    "**Conversions.** $m={{m}}\\cdot10^{-12}\\,\\text{g}$ and $T_{1/2}=110\\,\\text{min}\\cdot60\\,\\tfrac{\\text{s}}{\\text{min}}$. Finally $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$.",
+    "**Substitution.** $\\begin{aligned}A&=\\dfrac{\\ln 2}{110\\,\\text{min}\\cdot60\\,\\tfrac{\\text{s}}{\\text{min}}}\\\\&\\quad\\cdot\\dfrac{{{m}}\\cdot10^{-12}\\,\\text{g}}{18.0\\,\\text{g/mol}}\\\\&\\quad\\cdot6.022\\cdot10^{23}\\,\\text{mol}^{-1}\\end{aligned}$",
+    "**Answer.** $A={{a}}\\,\\text{MBq}$. The mass, half-life and molar mass have three significant figures, so the answer has three.",
+    "**Reasonableness.** The number of nuclei $N=mN_\\text{A}/M$ is about $10^{10}$–$10^{13}$, and only a small part of them decays per second. A shorter half-life would give a larger activity from the same number of nuclei."
+   ]
+  },
+  "akt-tc99m": {
+   "tilanne": {
+    "kuvaus": "A dose for a radionuclide scan contains ${{m}}\\,\\text{ng}$ of technetium-99m. The half-life is $T_{1/2}=6.01\\,\\text{h}$, the molar mass $M=99.0\\,\\text{g/mol}$ and the Avogadro constant $N_\\text{A}=6.022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
+    "generaattori": "A sample taken from a technetium generator contains ${{m}}\\,\\text{ng}$ of technetium-99m. The half-life is $T_{1/2}=6.01\\,\\text{h}$, the molar mass $M=99.0\\,\\text{g/mol}$ and the Avogadro constant $N_\\text{A}=6.022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
+    "laboratorio": "A laboratory sample contains ${{m}}\\,\\text{ng}$ of technetium-99m. The half-life is $T_{1/2}=6.01\\,\\text{h}$, the molar mass $M=99.0\\,\\text{g/mol}$ and the Avogadro constant $N_\\text{A}=6.022\\cdot10^{23}\\,\\text{mol}^{-1}$."
+   },
+   "kysymys": "What is the activity of the sample in $\\text{MBq}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{ng}$, $T_{1/2}$, $M$ and $N_\\text{A}$. Asked: the activity $A$ in $\\text{MBq}$.",
+    "**Principle.** Activity is the number of decays per second, $A=\\lambda N$. The number of nuclei $N$ follows from the mass and the decay constant $\\lambda$ from the half-life.",
+    "**Formula.** $\\begin{aligned}N&=\\dfrac{mN_\\text{A}}{M}\\\\[4pt]\\lambda&=\\dfrac{\\ln 2}{T_{1/2}}\\\\[4pt]A&=\\lambda N\\\\[4pt]&=\\dfrac{\\ln 2}{T_{1/2}}\\cdot\\dfrac{mN_\\text{A}}{M}\\end{aligned}$",
+    "**Conversions.** $m={{m}}\\cdot10^{-9}\\,\\text{g}$ and $T_{1/2}=6.01\\,\\text{h}\\cdot3600\\,\\tfrac{\\text{s}}{\\text{h}}$. Finally $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$.",
+    "**Substitution.** $\\begin{aligned}A&=\\dfrac{\\ln 2}{6.01\\,\\text{h}\\cdot3600\\,\\tfrac{\\text{s}}{\\text{h}}}\\\\&\\quad\\cdot\\dfrac{{{m}}\\cdot10^{-9}\\,\\text{g}}{99.0\\,\\text{g/mol}}\\\\&\\quad\\cdot6.022\\cdot10^{23}\\,\\text{mol}^{-1}\\end{aligned}$",
+    "**Answer.** $A={{a}}\\,\\text{MBq}$. The mass, half-life and molar mass have three significant figures, so the answer has three.",
+    "**Reasonableness.** The number of nuclei $N=mN_\\text{A}/M$ is about $10^{12}$–$10^{14}$, and only a small part of them decays per second. A shorter half-life would give a larger activity from the same number of nuclei."
+   ]
+  }
+ },
+ "virheet": {
+  "akt-i131-ei-sek": "The half-life has not been converted to seconds. A becquerel is one decay per second, so $T_{1/2}$ must be in seconds.",
+  "akt-i131-ei-ln2": "The factor $\\ln 2$ is missing. The decay constant is $\\lambda=\\ln 2/T_{1/2}$, not $1/T_{1/2}$.",
+  "akt-i131-ei-ng": "The mass has been used as grams without converting. Convert the nanograms: $1\\,\\text{ng}=10^{-9}\\,\\text{g}$.",
+  "akt-f18-ei-sek": "The half-life has not been converted to seconds. A becquerel is one decay per second, so $T_{1/2}$ must be in seconds.",
+  "akt-f18-ei-ln2": "The factor $\\ln 2$ is missing. The decay constant is $\\lambda=\\ln 2/T_{1/2}$, not $1/T_{1/2}$.",
+  "akt-tc-ei-sek": "The half-life has not been converted to seconds. A becquerel is one decay per second, so $T_{1/2}$ must be in seconds.",
+  "akt-tc-ei-ln2": "The factor $\\ln 2$ is missing. The decay constant is $\\lambda=\\ln 2/T_{1/2}$, not $1/T_{1/2}$.",
+  "akt-tc-ei-ng": "The mass has been used as grams without converting. Convert the nanograms: $1\\,\\text{ng}=10^{-9}\\,\\text{g}$.",
+  "akt-f18-ei-pg": "The mass has been used as grams without converting. Convert the picograms: $1\\,\\text{pg}=10^{-12}\\,\\text{g}$."
+ }
+}

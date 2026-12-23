@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "nimi": "Magnetic field of a straight wire",
+ "variantit": {
+  "kentta": {
+   "tilanne": {
+    "kaapeli": "A long straight wire carries a current of ${{i}}\\,\\text{A}$."
+   },
+   "kysymys": "What is the magnetic flux density caused by the wire ${{r}}\\,\\text{cm}$ away from it? Answer in $\\mu\\text{T}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $I={{i}}\\,\\text{A}$, $r={{r}}\\,\\text{cm}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Asked: the magnetic flux density $B$.",
+    "**Principle.** A magnetic field forms around a straight current-carrying wire and weakens as the distance grows.",
+    "**Formula.** $B=\\dfrac{\\mu_0 I}{2\\pi r}$",
+    "**Conversions.** The length is in centimetres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+    "**Substitution.** $B=\\dfrac{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot{{i}}\\,\\text{A}}{2\\pi\\cdot{{r}}\\cdot0.01\\,\\text{m}}$",
+    "**Answer.** $B={{a}}\\,\\mu\\text{T}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The Earth's magnetic field is about $50\\,\\mu\\text{T}$. The larger the current and the closer to the wire, the stronger the field."
+   ],
+   "kuva_alt": "The magnetic field of a straight current-carrying wire: the field lines are circles around the wire. On the right the same seen from the end of the wire, with compasses."
+  },
+  "virta": {
+   "tilanne": {
+    "kaapeli": "A long straight wire carries a direct current. The magnetic flux density caused by the wire ${{r}}\\,\\text{cm}$ away from it is ${{B}}\\,\\mu\\text{T}$."
+   },
+   "kysymys": "How large is the current in the wire?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $B={{B}}\\,\\mu\\text{T}$, $r={{r}}\\,\\text{cm}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Asked: the current $I$.",
+    "**Principle.** A magnetic field forms around a straight current-carrying wire and weakens as the distance grows.",
+    "**Formula.** $B=\\dfrac{\\mu_0 I}{2\\pi r}\\;\\Rightarrow\\; I=\\dfrac{2\\pi r B}{\\mu_0}$",
+    "**Conversions.** $1\\,\\text{cm}=0.01\\,\\text{m}$ and $1\\,\\mu\\text{T}=10^{-6}\\,\\text{T}$.",
+    "**Substitution.** $I=\\dfrac{2\\pi\\cdot{{r}}\\cdot0.01\\,\\text{m}}{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}}\\cdot{{B}}\\cdot10^{-6}\\,\\text{T}$",
+    "**Answer.** $I={{a}}\\,\\text{A}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** A current of a few amperes or tens of amperes is ordinary in household and industrial wires."
+   ],
+   "kuva_alt": "The magnetic field of a straight current-carrying wire: the field lines are circles around the wire. On the right the same seen from the end of the wire, with compasses."
+  },
+  "etaisyys": {
+   "tilanne": {
+    "kaapeli": "A long straight wire carries a current of ${{i}}\\,\\text{A}$."
+   },
+   "kysymys": "At what distance is the flux density caused by the wire ${{B}}\\,\\mu\\text{T}$? Answer in $\\text{cm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $I={{i}}\\,\\text{A}$, $B={{B}}\\,\\mu\\text{T}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Asked: the distance $r$.",
+    "**Principle.** A magnetic field forms around a straight current-carrying wire and weakens as the distance grows.",
+    "**Formula.** $B=\\dfrac{\\mu_0 I}{2\\pi r}\\;\\Rightarrow\\; r=\\dfrac{\\mu_0 I}{2\\pi B}$",
+    "**Conversions.** $1\\,\\mu\\text{T}=10^{-6}\\,\\text{T}$. The result is converted to centimetres.",
+    "**Substitution.** $r=\\dfrac{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot{{i}}\\,\\text{A}}{2\\pi\\cdot{{B}}\\cdot10^{-6}\\,\\text{T}}$",
+    "**Answer.** $r={{a}}\\,\\text{cm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The weaker the field, the farther from the wire one is."
+   ],
+   "kuva_alt": "The magnetic field of a straight current-carrying wire: the field lines are circles around the wire. On the right the same seen from the end of the wire, with compasses."
+  }
+ },
+ "virheet": {
+  "kentta-2pi": "The formula for a straight wire has $2\\pi$ in the denominator too.",
+  "kentta-cm": "Convert the distance to metres before substituting.",
+  "virta-2pi": "The solved formula has $2\\pi$ in the numerator.",
+  "etaisyys-2pi": "There is $2\\pi$ in the denominator too."
+ }
+}

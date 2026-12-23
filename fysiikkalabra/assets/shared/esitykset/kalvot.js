@@ -251,7 +251,7 @@
     var back = k === 'ArrowLeft' || k === 'PageUp' || k === 'ArrowUp' || (k === ' ' && e.shiftKey);
     var fwd = !back && (k === 'ArrowRight' || k === 'PageDown' || k === ' ' || k === 'ArrowDown');
     if (!back && !fwd) {
-      if (k === 'Home') show(0, 0); else if (k === 'End') show(n - 1, 0); else if (k === 'f' || k === 'F') fs();
+      if (k === 'Home') { show(0, 0); e.preventDefault(); } else if (k === 'End') { show(n - 1, 0); e.preventDefault(); } else if (k === 'f' || k === 'F') fs();
       return;
     }
     var vertical = k === 'ArrowUp' || k === 'ArrowDown' || k === 'PageUp' || k === 'PageDown' || k === ' ';
