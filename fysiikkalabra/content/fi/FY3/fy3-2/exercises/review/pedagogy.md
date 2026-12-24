@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 19e439ddedef2175
+CONTENT-HASH: 22ae2b22c38f14ac
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Delta: the Periaate sentence of the table task now says how one strip's area is formed (width times mean of the end forces); clearer and followable.
-- It matches the Kaava line below it; levels, data and answers unchanged.
+- Delta: the added clause states the no-losses condition first and then applies conservation of energy to equate spring work and lifting work mgh.
+- Condition and law are now in the right order; symbols, numbers and answers unchanged.
+- Judged from the packet diff; captures not opened.

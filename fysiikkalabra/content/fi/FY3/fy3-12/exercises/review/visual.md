@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b7756901e7b31dad
+CONTENT-HASH: 030a71790f202f10
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] exercises/solutions.md, 15-23 Järkevyys (chain itself unchanged) — the division is written with a slash ($3{,}6 \cdot 10^{12} / 5{,}1 \cdot 10^{14}$) — use a colon when next edited.
 
 ## Checked
-- Delta: four wall drawings as options of 15-8 (fy3-12-L1-08) and the re-broken chain in the 15-15 task text (L2-06).
-- fy3-12-open-exercises-1280-6 and -7 (drawings, feedback, model answer), fy3-12-open-exercises-L2-1280-7 (15-15), contact sheets 2, 4, 5.
-- Own 390 px capture of the 15-8 option group (not in the packet's set): one column, temperatures and arrows readable, nothing clipped.
-- Drawings share one geometry and palette and match their option texts; alt descriptions read in figures.py.
-- 15-15 chain reads on one row at 1280 px with numbers and units intact; 360/390 layout checks are clean per packet.
-- Hash same at start and end.
+- Delta: the reworded opening in 1 solution Principle paragraph(s).
+- Own element captures from the current preview page: each changed paragraph at 390 px, and its surrounding block at 1280 px.
+- Natural wording, terms and maths render correctly; no clipping.
+- Also the other changed sentence, 15-23 Järkevyys (own 390 px capture): renders, nothing clipped.
+- Hash run at start and end, unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

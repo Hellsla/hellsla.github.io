@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c82ef429a9a4f8e1
+CONTENT-HASH: 7ddff47220dada08
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta: open-exercises-L3 captures (calorimeter task): new wording "määrittää kuvaajan alkuosasta" in task and solution; table, aligned calculation and answer render, nothing clipped.
+- Delta: the reworded opening in 2 solution Principle paragraph(s).
+- Own element captures from the current preview page: each changed paragraph at 390 px, and its surrounding block at 1280 px.
+- Natural wording, terms and maths render correctly; no clipping.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

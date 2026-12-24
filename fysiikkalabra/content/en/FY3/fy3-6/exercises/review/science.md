@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9b0bfa55087c27b4
+CONTENT-HASH: 260d639e895a70df
 
 ## Blocking
 None.
@@ -8,7 +8,10 @@ None.
 None.
 
 ## Checked
-- L3-05 recomputed for all six intervals: k = 0.599, 0.587, 0.612, 0.582, 0.614 and 0.590 W/K, within about 3 % of their mean.
-- The scatter shows no trend, so attributing it to measurement uncertainty and calling the model supported is sound.
-- The heat capacity of the mug and evaporation are stated as ignored.
-- Every stored numeric answer was compared with the answers.py output: all are within tolerance; every choice item has exactly one correct option.
+- Delta review: the changed Principle of fy3-6-L2-01 and L2-02, read with their tasks and solutions, and the exercises.json diff since the last report (L3-03 word order, L3-04 tolerance 0.04 to 0.02). The rest was not re-read.
+- L2-01: no heat to the mug or the air is the task's assumption, and conservation of energy then gives heat out = heat in. Recomputed 77.6 °C, answer 78 °C.
+- L2-02: all the heater's energy goes to the object, as the task says, so Pt = cmΔT. Recomputed 900 J/(kg·K).
+- L3-04 c: 200 W − 4190 · 0.50 · 6.8 / 120 W = 81.3 W; the 2 % tolerance accepts 81 and 81.3.
+- L3-03: the new word order changes no physics; "in which summer solar heat is stored" still describes the store.
+- All 22 stored numeric answers agree with the answers.py output within tolerance.
+- Hash the same at the start and the end.

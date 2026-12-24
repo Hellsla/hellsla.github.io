@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c82ef429a9a4f8e1
+CONTENT-HASH: 7ddff47220dada08
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: one word in the task text of fy3-6-L3-04 (b) and its tolerance (0.04 to 0.02).
-- Recomputed: a) 4286 J/(kg·K); c) 200 W − 4190 · 0.50 · 6.8 / 120 W = 81.3 W, answer 81 W.
-- 2 % accepts 79.4–82.6 W, so 81 and 81.3 W pass; the measured c instead of the table value (78.6 W) is rejected, as the task tells to use the table value.
-- 'Määrittää kuvaajan alkuosasta' is right: heat losses are smallest at the start.
-- All 22 numeric answers agree with answers.py within tolerance. Hash the same at the start and the end.
+- Delta review: the changed Periaate of fy3-6-L2-01 and L2-02, read with their tasks and solutions. The rest of the set was not re-read.
+- L2-01: the condition (no heat to the mug or the air) is stated first and is the task's own assumption; conservation of energy then gives heat out = heat in. Recomputed 77,6 °C, answer 78 °C.
+- L2-02: the condition (all the heater's energy goes to the object) is stated first and is in the task; then Pt = cmΔT. Recomputed 900 J/(kg·K).
+- The wording matches the lesson brief's ("Energian säilymislain mukaan … luovuttama lämpömäärä on yhtä suuri kuin … vastaanottama").
+- All 22 stored numeric answers agree with the answers.py output within tolerance.
+- Hash the same at the start and the end.

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7ee5ec900467225c
+CONTENT-HASH: fff273831cb4ef69
 
 ## Blocking
 
 ## Polish
-- [Minor] lessons/FY3/fy3-6/sim.js (sim-390, sim-t50-390): the water is drawn grey-blue to grey, weak against the palette's water blue. Use the water colours.
-- [Minor] content/en/FY3/fy3-6/lesson.md fig-3 and the sim: the object is "m" (T_m, m_m) in the figure but "o" (T_o, m_o) in the simulation. Use one subscript.
 
 ## Checked
-- Delta: sim-390, sim-t50-390, sim-t100-1280 (Immerse runs, curves meet at 24.6 °C, no clipping).
-- fig-3-390 (T_w, m_w now correct), theory-1280-1.
+- Delta: the reworded opening in lesson theory and worked example 1.
+- Own element captures from the current preview page: each changed paragraph at 390 px, and its surrounding block at 1280 px.
+- Natural wording, terms and maths render correctly; no clipping.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

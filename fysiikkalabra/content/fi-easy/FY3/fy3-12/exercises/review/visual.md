@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 01760a2b1337da6e
+CONTENT-HASH: ccbf3ffec03ab969
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: open-exercises-1280-6..8 (task 15-8 new choice wording, three wall drawings, solution).
-- Own 390 px element capture of the hole-wall choice from preview/fi-easy/fy3-12.html: legible, unclipped. fig-13..16-390.
-- Contact sheets were not opened.
+- Delta: the reworded opening in 1 solution Principle paragraph(s).
+- Own element captures from the current preview page: each changed paragraph at 390 px, and its surrounding block at 1280 px.
+- Natural wording, terms and maths render correctly; no clipping.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

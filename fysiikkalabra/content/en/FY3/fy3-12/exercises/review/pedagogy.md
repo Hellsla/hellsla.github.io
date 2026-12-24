@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: bee70eca4a4c93a5
+CONTENT-HASH: f1a7492763847102
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/en/FY3/fy3-12/exercises/solutions.md:238 — a full stop follows the closing $$ and the Check and interpolation sentences are glued to it — give them their own paragraphs.
+None.
 
 ## Checked
-- Delta: below-zero and freezing-air wording is clear.
-- Ice-albedo reasonableness now says the increase is spread over the whole surface of the Earth.
-- Interpolation accuracy sentence is correct.
+- Delta: flask task: conservation of energy now leads directly to the equality of the coffee's energy decrease and Pt.
+- Condition and law are now in the right order; symbols, numbers and answers unchanged.
+- Judged from the packet diff; captures not opened.

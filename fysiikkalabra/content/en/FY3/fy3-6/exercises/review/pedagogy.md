@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9b0bfa55087c27b4
+CONTENT-HASH: 260d639e895a70df
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: cooling solution now attributes the small spread in k to measurement uncertainty; correct and understandable.
+- Delta: each justification now gives the isolation condition first, then conservation of energy, then the heat (or energy) equality.
+- Condition and law are now in the right order; symbols, numbers and answers unchanged.
+- Judged from the packet diff; captures not opened.
