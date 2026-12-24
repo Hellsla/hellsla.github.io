@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: a1a478e4a14ac0fe
+CONTENT-HASH: 0114b3e13c1db6ce
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 4-23 Vastaus a) — "siitä alkaen, kun … eli hetkestä t = 4,0 s alkaen" repeats "alkaen" — "… eli hetkestä $t = 4{,}0\,\text{s}$ lähtien."
+- [Minor] 4-23 (L3-05) Kuvaajan lukeminen — "hetkistä $t = 4{,}0\,\text{s}$ alkaen" occurs twice — write "hetkestä".
+- [Minor] 4-10 (L2-01) — Sijoitus ends in $13\,\text{N}$ while Vastaus now says $13{,}0\,\text{N}$ with three significant figures — write $13{,}0\,\text{N}$ in Sijoitus too.
+- [Minor] 4-23 Vastaus a) — "siitä alkaen … alkaen" repeats — "… eli hetkestä $t = 4{,}0\,\text{s}$ lähtien".
 
 ## Checked
-- Delta: own 390 px captures from preview of 4-15 (L2-06), 4-3 (L1-03), 4-23 (L3-05), 4-9 (L1-09), every solution open; no KaTeX errors, width 390 px. Wider layouts not captured.
+- Own captures from preview/ (packet captures stale; screenshot.py not run).
+- New diagrams of 4-14 and 4-23 and the 4-22 figure at 360 px, 2x; solutions of 4-14 (360) and 4-23 (390) read.
+- 360 and 390 px, details open: no .katex-error, no horizontal overflow. 1280 px not captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

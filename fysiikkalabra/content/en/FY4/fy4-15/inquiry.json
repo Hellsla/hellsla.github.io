@@ -308,7 +308,7 @@
       "hints": [
         "Which energy is converted into electricity, and what does the flow rate $12\\,\\text{m}^3\\text{/s}$ tell you?",
         "Use the formula for the power of a hydropower plant, $P = \\eta\\rho Q g h$.",
-        "$P = 0.85 \\cdot 1000 \\cdot 12 \\cdot 9.81 \\cdot 8.0\\,\\text{W}$; convert to kilowatts at the end."
+        "$P = 0.85 \\cdot 1000 \\cdot 12 \\cdot{}$ $9.81 \\cdot 8.0\\,\\text{W}$; convert to kilowatts at the end."
       ],
       "mistakes": [
         {

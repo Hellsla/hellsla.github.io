@@ -90,8 +90,8 @@
           "feedback": "The pull of the Earth on the book is the weight of the book, and it belongs to the interaction between the Earth and the book. The normal force is caused by the table, so its reaction force belongs to the interaction between the table and the book."
         },
         {
-          "text": "The weight of the table on the floor, because the table supports the book and the floor supports the table",
-          "feedback": "The weight of the table acts on the table and the floor supports it, but this is a different interaction. The reaction force of the normal force is the force that the cause of the normal force receives from the book."
+          "text": "The force of the table on the floor, because the table supports the book and the floor supports the table",
+          "feedback": "The table presses on the floor and the floor supports the table, but this is a different interaction. The reaction force of the normal force is the force that the book exerts on whatever causes the normal force."
         },
         {
           "text": "The force of the book on the table, because the normal force is an interaction between the book and the table",

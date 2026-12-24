@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 283493f4b88328b0
+CONTENT-HASH: cd6c1a5e3b105178
 
 ## Blocking
 
 ## Polish
-- [Minor] fig fy4-15 ilmalierio (all languages) — an air-particle circle sits on the ρ of "m = ρAvt" — move that particle clear of the label.
+- [Minor] fig fy4-15 ilmalierio (carried, not re-checked) — an air-particle circle sits on the ρ of "m = ρAvt" — move that particle clear of the label.
 
 ## Checked
-- fy4-15-fig-1, -3, -4 and -5-390 (hero, hydro plant, air cylinder, power curve): the new pictures sit correctly under their labels, legible, no clipping. Also contact-1, theory-1280-2 and intro-1280.
-- Text changes (criteria and prompt wording) read in the diff; the hidden criteria were not opened on screen.
+- Own 390 px capture of the built preview page: inquiry check "2", hint 3 opened; the product wraps after a multiplication dot, 9.81 · 8.0 W stays together, inside the hint box.
+- No KaTeX errors, page width 390 px. Delta only: figures and the rest of the page not re-captured.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 5

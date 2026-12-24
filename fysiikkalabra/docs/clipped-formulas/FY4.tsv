@@ -1,15 +1,6 @@
 # Formulas that were clipped on a phone (360 or 390 px, solutions open) when check_layout.py learned to see them (teacher 2026-11-15, work queue 5b).
 # page<TAB>formula. A page may keep them until its text changes; any other clipped formula fails the check. Rows are only ever removed
 # (fix the formula and delete its row; the file with its last row); written by `check_layout.py --write-known`, never by hand.
-en/fy4-10	= (0.40 \cdot 0.50 + 0.25 \cdot (-0.60))\,\text{kg}\cdot\text{m/s}
-en/fy4-10	v' = \dfrac{0.60 \cdot 0.80 + 0.20 \cdot 0.40}{0.60 + 0.20}\,\text{m/s
 en/fy4-11	\sqrt{(22.22\,\text{m/s})^2 - 2 \cdot 5.1\,\text{m/s}^2 \cdot (55 - 26
-en/fy4-15	P = 0.85 \cdot 1000 \cdot 12 \cdot 9.81 \cdot 8.0\,\text{W}
-fi-easy/fy4-10	= (0{,}40 \cdot 0{,}50 + 0{,}25 \cdot (-0{,}60))\,\text{kg}\cdot\text{
-fi-easy/fy4-10	v' = \dfrac{0{,}60 \cdot 0{,}80 + 0{,}20 \cdot 0{,}40}{0{,}60 + 0{,}20
 fi-easy/fy4-11	\sqrt{(22{,}22\,\text{m/s})^2 - 2 \cdot 5{,}1\,\text{m/s}^2 \cdot (55 
-fi-easy/fy4-15	P = 0{,}85 \cdot 1000 \cdot 12 \cdot 9{,}81 \cdot 8{,}0\,\text{W}
-fy4-10	= (0{,}40 \cdot 0{,}50 + 0{,}25 \cdot (-0{,}60))\,\text{kg}\cdot\text{
-fy4-10	v' = \dfrac{0{,}60 \cdot 0{,}80 + 0{,}20 \cdot 0{,}40}{0{,}60 + 0{,}20
 fy4-11	\sqrt{(22{,}22\,\text{m/s})^2 - 2 \cdot 5{,}1\,\text{m/s}^2 \cdot (55 
-fy4-15	P = 0{,}85 \cdot 1000 \cdot 12 \cdot 9{,}81 \cdot 8{,}0\,\text{W}

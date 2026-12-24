@@ -402,8 +402,6 @@ def ex_pulkka():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "kolme": kolme, "kitkatyo": kitkatyo, "esimerkki": esimerkki, "malli-laukku": malli_laukku,
-           "hissi-kuvaaja": hissi_kuvaaja, "ex-hissi": ex_hissi, "ex-pulkka": ex_pulkka}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "ex-pulkka": "safe: situation picture of task fy4-16-L1-05; the slope angle is not to scale, no forces",
@@ -414,3 +412,15 @@ REUSE = {
     "hissi-kuvaaja": "safe: a force plate's reading in a lift going up (example data); the accelerations are not given",
     "ex-hissi": "safe: a force plate's reading in a lift going down (example data); the accelerations and the speed are not given",
 }
+
+
+def kitka_tosi():
+    """Exercise L3-04: the two sleds with every force on one linear scale (friction 5,82 and 15 of G = 100)."""
+    import fbdspec
+    old, fbdspec.MIN_SHOWN = fbdspec.MIN_SHOWN, 0
+    try: return fbdspec.sized(fbdspec.draw('pinta -14\nG 100\nN 97,03\nF_mu 5,82 ylös\na alas\n---\npinta 0\nG 100\nN 100\nF_mu 15 vasen\na vasen\n', "fy416-tosi"))
+    finally: fbdspec.MIN_SHOWN = old
+
+
+FIGURES = {"hero": hero, "kolme": kolme, "kitkatyo": kitkatyo, "esimerkki": esimerkki, "malli-laukku": malli_laukku,
+           "hissi-kuvaaja": hissi_kuvaaja, "ex-hissi": ex_hissi, "ex-pulkka": ex_pulkka, "kitka-tosi": kitka_tosi}
