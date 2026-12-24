@@ -2,7 +2,6 @@
 gas and heat orange, force red, work ink, work done on the gas blue, cold blue, metal grey."""
 import importlib.util
 import pathlib
-import inspect
 import re
 import figlib
 from figlib import (Fig, Axes, INK, MUTED, WHITE, RULE, GLASS, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT,
@@ -29,9 +28,6 @@ def _flame(f, cx, y, s=1.0):
 def _page(name):
     spec = importlib.util.spec_from_file_location("fy311_page_figures", pathlib.Path(__file__).with_name("figures.py"))
     page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
-    if name == "piston-work":
-        _gas_side(page)
-        return page.piston_work()
     return page.FIGURES[name]()
 
 
@@ -46,7 +42,7 @@ def _widen(svg, tex, width, shift=0, dy=0):
 
 
 def piston_work():
-    svg = _widen(_page("piston-work"), r"F = pA", 120, 8, -12)
+    svg = _widen(_page("piston-work"), r"F = pA", 120)
     return _widen(svg, r"W = F\,\Delta s = pA\,\Delta s = p\,\Delta V", 480)
 
 
@@ -265,16 +261,6 @@ def cycle():
     f.block_arrow(500, 95, 598, 95, INK, 20, 44, 30)
     f.tex(550, 42, r"W", "middle", INK, 44, 80)
     return f.svg()
-
-
-def _gas_side(page):
-    """The page's piston with the force drawn as it pushes: its tip on the piston, from the gas's side."""
-    src = inspect.getsource(page.piston_work)
-    for a, b in (("f.arrow(p2 + 9, 130, 536, 130,", "f.arrow(296, 130, p2 - 7, 130,"), ("f.tex(478, 100,", "f.tex(358, 100,"),
-                 ('f.tex(335, 130, r"\\Delta V"', 'f.tex(335, 172, r"\\Delta V"')):
-        if a not in src: raise ValueError(f"piston: {a}")
-        src = src.replace(a, b)
-    exec(src, page.__dict__)
 
 
 FIGURES = {"title": title, "opt-bottle": opt_bottle, "opt-locked": opt_locked, "opt-rising": opt_rising, "opt-heavy": opt_heavy,

@@ -103,7 +103,7 @@
 
     {"type": "tilanne", "id": "verkko", "title": "Sähkön matka kotiin",
      "left": [
-       {"fig": "fy7-8/grid", "f": false},
+       {"fig": "kalvo/grid", "f": false},
        {"p": "Jännite **nostetaan** voimalaitoksella ja **lasketaan** vaiheittain. Kantaverkko: $400$, $220$ ja $110\\,\\text{kV}$."},
        {"p": "Suurjännitettä ei tuoda koteihin: se olisi hengenvaarallinen."}
      ],

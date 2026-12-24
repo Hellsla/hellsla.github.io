@@ -103,7 +103,7 @@
 
     {"type": "tilanne", "id": "verkko", "title": "The journey of electricity to your home",
      "left": [
-       {"fig": "fy7-8/grid", "f": false},
+       {"fig": "kalvo/grid", "f": false},
        {"p": "The voltage is **raised** at the power plant and **lowered** step by step. Transmission grid: $400$, $220$ and $110\\,\\text{kV}$."},
        {"p": "High voltage is not brought into homes: it would be lethal."}
      ],

@@ -1,6 +1,10 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). Colours as on the page: current
 violet, magnetic flux green, heat (losses) orange, copper coils on an iron core."""
+import importlib.util
 import math
+import pathlib
+import re
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, COPPER, IRON, METAL_EDGE, ALUMINIUM, SAND_LIGHT, HEAT_LIGHT, HEAT, GOOD, COLD, COLD_LIGHT, n
 
 CURRENT, FIELD = "#7048e8", GOOD
@@ -269,6 +273,20 @@ def line_tall():
     return f.svg()
 
 
-FIGURES = {"substation-tall": substation_tall, "line-tall": line_tall, "title": title, "trafo": trafo, "turns": turns, "power": power, "acdc": acdc, "switch": switch,
+def grid():
+    """The page's grid; a two-word name of the muuntamo ("local substation") stands on two lines, clear of the roof."""
+    spec = importlib.util.spec_from_file_location("fy78_page_figures", pathlib.Path(__file__).with_name("figures.py"))
+    page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+    svg = page.grid()
+    words = figlib.TEXTS.get("muuntamo", "muuntamo").split()
+    if len(words) != 2:
+        return svg
+    label = next(m for m in re.finditer(r"<foreignObject.*?</foreignObject>", svg, re.S) if "{%s}" % " ".join(words) in m[0])
+    y = float(re.search(r' y="([\d.]+)"', label[0])[1])
+    lines = "".join(label[0].replace(" ".join(words), word).replace(f' y="{y:g}"', f' y="{y - up:g}"') for word, up in zip(words, (28, 0)))
+    return svg[:label.start()] + lines + svg[label.end():]
+
+
+FIGURES = {"grid": grid, "substation-tall": substation_tall, "line-tall": line_tall, "title": title, "trafo": trafo, "turns": turns, "power": power, "acdc": acdc, "switch": switch,
            "opt-const": opt_const, "opt-pulse": opt_pulse, "opt-ramp": opt_ramp, "opt-zero": opt_zero,
            "substation": substation, "line": line_fig, "circuit": circuit, "drop": drop}

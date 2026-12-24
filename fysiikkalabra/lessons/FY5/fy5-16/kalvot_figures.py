@@ -172,7 +172,7 @@ def transducers():
     """The page's figure without the two energy lines at the bottom (they wrap when enlarged; the slide says them)."""
     svg = page().transducers()
     svg, k = re.subn(r"<foreignObject(?:(?!</foreignObject>).)*?\\to(?:(?!</foreignObject>).)*</foreignObject>", "", svg, flags=re.S)
-    assert k == 2, k
+    assert k == 4, k
     return crop(svg, 0, 0, 600, 320)
 
 
@@ -210,5 +210,12 @@ def hall():
     return re.sub(r'(<rect\b[^>]*?)fill="#eef5f9"', r'\1fill="none"', page().room())
 
 
-FIGURES = {"hall": hall, "title": title, "clock-7": opt7, "clock-4": opt4, "clock-1": opt1, "clock-15": opt15, "haircells": haircells,
+def exposure():
+    """The page's bars with the box of "+3 dB ⇒ …" wide enough for one line."""
+    svg, k = re.subn(r'(<foreignObject x="296" y="[\d.]+" width=")[\d.]+(")', r"\g<1>290\2", page().exposure())
+    assert k == 1, k
+    return svg
+
+
+FIGURES = {"exposure": exposure, "hall": hall, "title": title, "clock-7": opt7, "clock-4": opt4, "clock-1": opt1, "clock-15": opt15, "haircells": haircells,
            "loud": loud, "limits": limits, "drummer": drummer, "decay": decay, "transducers": transducers, "anc-mask": anc_mask, "anc-phase": anc_phase, "anc-cups": anc_cups}
