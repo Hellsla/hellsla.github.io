@@ -3221,3 +3221,4 @@ date	lang	id	file	before	after	source
 2026-12-24	fi	fy1-8	prior:fy1-8.json	e3b0c44298fc1c14	1282e5f1d504b332	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
 2026-12-24	en	fy1-8	content/en/FY1/fy1-8/meta.json	1ce0f94e1c158214	ba44e00d7469163a	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
 2026-12-24	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/meta.json	01cdf63224446fcd	bb93953549727db5	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/meta.json	26feacec359d556d	bb93953549727db5	B 590 (Pohjatiedot, opettaja 2026-12-22 "Kyl") ja aiemmin tälle luvulle kirjatut hyväksynnät (tsv:n rivit 2026-12-22 ja 2026-12-23)
