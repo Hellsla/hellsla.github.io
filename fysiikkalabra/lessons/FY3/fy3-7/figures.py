@@ -33,17 +33,18 @@ def heating_curve():
     f = Fig("fy37-curve", 350, "Veden lämpenemiskäyrä, kaavakuva: lämpötila siirretyn energian Q funktiona. Jää lämpenee "
             "jyrkästi, sulaa vaakasuoralla osalla 0 asteessa (Q = sm), vesi lämpenee loivemmin 0:sta 100 asteeseen, "
             "kiehuu pitkällä vaakasuoralla osalla 100 asteessa (Q = rm) ja höyry lämpenee jyrkästi. Jään ja höyryn "
-            "osien jyrkkyys on noin kaksinkertainen veden osaan verrattuna; vaakasuorien osien pituudet eivät ole "
-            "mittakaavassa.")
-    ax = Axes(f, (96, 296), (476, 60), x=(0, 380), y=(-50, 150), xticks=[], yticks=[0, 100],
+            "osien jyrkkyys on noin kaksinkertainen veden osaan verrattuna. Vaakasuorien osien pituudet ovat "
+            "mittakaavassa: kiehuminen vaatii noin 6,8 kertaa niin paljon energiaa kuin sulaminen.")
+    # the y axis reaches 5 px below -50 degrees (same scale), so the label "sulaa Q = sm" stays clear of the Q axis
+    ax = Axes(f, (96, 301), (476, 60), x=(0, 380), y=(-50 - 5 / 1.18, 150), xticks=[], yticks=[0, 100],
               xlabel=r"Q", ylabel=r"T\ (^\circ\text{C})", origin_label=False)
-    pts = [(0, -30), (18, 0), (54, 0), (174, 100), (360, 100), (372, 120)]
+    pts = [(0, -30), (7.6, 0), (48.4, 0), (99.5, 100), (375.1, 100), (380.0, 120)]
     ax.line(pts, HOT, 3.5)
     f.tex(ax.X(380) + 8, ax.Y(120) - 2, r"\text{höyry}", "start", HOT)
-    f.tex(ax.X(3), ax.Y(32), r"\text{jää}", "start", bg=True)
-    f.tex(ax.X(60), ax.Y(-17), r"\text{sulaa}\quad Q = sm", "start")
-    f.tex(ax.X(150), ax.Y(22), r"\text{vesi}", "start")
-    f.tex(ax.X(267), ax.Y(120), r"\text{kiehuu}\quad Q = rm", "middle")
+    f.tex(ax.X(9), ax.Y(-12), r"\text{jää}", "start")
+    f.tex(ax.X(22), ax.Y(-38), r"\text{sulaa}\quad Q = sm", "start")
+    f.tex(ax.X(86), ax.Y(42), r"\text{vesi}", "start")
+    f.tex(ax.X(238), ax.Y(120), r"\text{kiehuu}\quad Q = rm", "middle")
     return f.svg()
 
 

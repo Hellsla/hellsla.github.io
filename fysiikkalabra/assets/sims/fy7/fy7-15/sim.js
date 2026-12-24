@@ -16,7 +16,7 @@ new p5((p) => {
     const n = Number(sel.value()), t = sl.map((s) => Number(s.value()));
     const i1 = 50, i2 = n === 3 ? i1 * c2(t[1] - t[0]) : i1;
     const i3 = n === 3 ? i2 * c2(t[2] - t[1]) : i1 * c2(t[2] - t[0]);
-    return { n, theta1: t[0], theta2: t[1], theta3: t[2], i1, i2, i3, d: Math.abs(t[2] - t[0]), cos2: c2(t[2] - t[0]) };
+    return { n, theta1: t[0], theta2: t[1], theta3: t[2], i1, i2, i3, d: Math.min(Math.abs(t[2] - t[0]), 180 - Math.abs(t[2] - t[0])), cos2: c2(t[2] - t[0]) };
   };
 
   p.setup = () => {

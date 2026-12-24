@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2ad7083dd45f5c91
-none
+CONTENT-HASH: eff179880a88aacb
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Formula block, stacked fraction rows (e.g. fy5-11 L2 speed-of-sound task, fy5-13 L2 standing-wave task): the denominator of one row sits very close to the numerator of the next; legible, only tight. Shared component spacing, not per lesson.
+- [Minor] 11-17/11-18 ripple-tank figure: the grid the student must count is pale at 390 px; darken the grid lines at the next picture change.
 
 ## Checked
-- Delta (solutions.md Kaava rewrites; teacher-approved figure/caption changes carry over). Opened open-exercises-L2-1280-6 and L3-1280-4: Formula blocks aligned at =, one equation per row, no clipping or overflow; Substitution, Answer, Reasonableness unchanged and consistent; units thin-spaced and upright.
-- Did not open every capture: layout and a11y checks cover the rest.
+- Delta review, current en preview at 390 px: all three exercise figures (new gap wavefronts); opened 11-17 task and solution.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

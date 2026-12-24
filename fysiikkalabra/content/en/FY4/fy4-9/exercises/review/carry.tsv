@@ -20,9 +20,6 @@ date	reviewer	from	to	base	categories
 2026-12-23	science	33b310f298c7dc63	c3a9c915bdcec250	6a46d561ff9f	figure-words-added,teacher-figure,teacher-text
 2026-12-23	pedagogy	33b310f298c7dc63	c3a9c915bdcec250	6a46d561ff9f	figure-words-added,teacher-figure,teacher-text
 2026-12-23	visual	33b310f298c7dc63	c3a9c915bdcec250	6a46d561ff9f	figure-words-added,teacher-figure,teacher-text
-2026-12-23	science	c4ab3672cf1cbf1d	9974818876d51518	3301d2f6bb0c	teacher-text
-2026-12-23	pedagogy	c4ab3672cf1cbf1d	9974818876d51518	3301d2f6bb0c	teacher-text
-2026-12-23	visual	c4ab3672cf1cbf1d	9974818876d51518	3301d2f6bb0c	teacher-text
 2026-12-23	science	85c8c2ba783c3023	59d1a447f35f8f54	d0b7e0366825	teacher-figure
 2026-12-23	pedagogy	85c8c2ba783c3023	59d1a447f35f8f54	d0b7e0366825	teacher-figure
 2026-12-23	visual	85c8c2ba783c3023	59d1a447f35f8f54	d0b7e0366825	teacher-figure
@@ -32,3 +29,9 @@ date	reviewer	from	to	base	categories
 2026-12-24	science	c4ab3672cf1cbf1d	79a6357111077536	45da14a8bf41	teacher-figure,teacher-text
 2026-12-24	pedagogy	c4ab3672cf1cbf1d	79a6357111077536	45da14a8bf41	teacher-figure,teacher-text
 2026-12-24	visual	c4ab3672cf1cbf1d	79a6357111077536	45da14a8bf41	teacher-figure,teacher-text
+2026-12-23	science	c4ab3672cf1cbf1d	9974818876d51518	3301d2f6bb0c	teacher-text
+2026-12-23	pedagogy	c4ab3672cf1cbf1d	9974818876d51518	3301d2f6bb0c	teacher-text
+2026-12-23	visual	c4ab3672cf1cbf1d	9974818876d51518	3301d2f6bb0c	teacher-text
+2026-12-23	science	c4ab3672cf1cbf1d	79a6357111077536	45da14a8bf41	teacher-figure,teacher-text
+2026-12-23	pedagogy	c4ab3672cf1cbf1d	79a6357111077536	45da14a8bf41	teacher-figure,teacher-text
+2026-12-23	visual	c4ab3672cf1cbf1d	79a6357111077536	45da14a8bf41	teacher-figure,teacher-text

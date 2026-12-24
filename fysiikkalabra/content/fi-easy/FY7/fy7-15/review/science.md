@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 9dd02a75ec73ac73
+CONTENT-HASH: 04e5291407e63677
 
 ## Blocking
 
 ## Polish
-- inquiry.json:7 — the goal "selittämään heijastuneen valon polarisaation avulla … miten näytöt ja 3D-lasit toimivat" ties displays and 3D glasses to reflected light; they work with polarising films (the theory says so) — attach "reflected light" to the sunglasses only.
-- inquiry.json:402 — "kallistaa eli kääntää päätään sivulle 90°": turning the head sideways (looking to the side) does not rotate the lenses' transmission axes, tilting does — gloss it as "kallistaa päätään olkapäätä kohti".
-- assets/sims/fy7/fy7-15/sim.js:19 — with two polarisers the readout "angle between the transmission axes" is |θ3 − θ1|, so θ3 = 180° reads 180° although the axes coincide (cos² is right) — show min(d, 180° − d).
-- lessons/FY7/fy7-15/lesson-answers.py:39 — the comment says the slope is "≈ 359 lx"; the code gives 360,7 lx — correct the comment.
+- inquiry.json, `ennuste-kierto` (correct option), and lesson.md, Malusin laki — "aluksi hitaasti ja vasta sitten nopeammin" leaves out that the decrease slows again near 90° — add "ja lähellä $90^\circ$:ta taas hitaasti". (Repeated.)
+- inquiry.json, `tarkistus-3`, last criterion — asks for reading the table, which the prompt does not — accept a calculated 12,5 % too. (Repeated.)
 
 ## Checked
-- Delta review: the only change is in lesson.md:166, where the sentence "Näin käy myös veden ja märän asfaltin pinnassa" moved from the middle to the end of the paragraph.
-- In its new place the sentence refers to partial polarisation along the surface and to mostly horizontal glare; both are true for water and wet asphalt.
-- The causal order is now unbroken: the component along the surface reflects more strongly, so the reflected light is partially polarised along the surface, so glare from a horizontal surface is mostly horizontal.
-- Glass is still the example of an insulator, and water and wet asphalt are still not called non-conductors.
-- The paragraph agrees with the next one (Brewster's angle, metals), the summary (lesson.md:371), meta.json's Brewster card and the glossary.
-- No number, formula or symbol changed, so nothing was recomputed and the simulation was not run again; the earlier results are carried by the previous PASS.
-- The four polish items were checked against the current files and are still open.
+- Changed assertion (simState.d = 20 for θ1 = 170°, θ3 = 10°) is right: a transmission axis is a line, so 160° apart is the acute angle 20°; cos² 160° = cos² 20° = 0.883 and I3 = 44.15 % either way.
+- Run on this page: 170°/10° shows 20°, 180°/0° shows 0°, 0°/90° shows 90°, 0°/95° shows 85°; I3 and cos² agree with each. `test_sims.py fy7-15` passes.
+- No text, `calc` box or experiment contradicts the acute angle; the experiments with two films use 0–90°.
+- lesson.md, inquiry.json and exit ticket read against the Finnish: same physics. Numbers of inquiry.json (solutions included) and the exit ticket compared by script: no differences. The solutions' prose was compared by numbers only.
+- Figures: judged on the Finnish page; this page's labels were not viewed.
+- Recomputed: Malus shares, two- and three-film series, Brewster 53.1° and 56.3°, worked example 281.8 W/m², fit 360.7 lx, 14.6 lx and ±2.4 lx, lake 2.128 m, laser 2.066 mW, every listed mistake value.
+- Experiments: each locks the other parameters that matter and varies one; model limits are stated.
+- One correct option in each choice task; distractors and feedback right.

@@ -16,7 +16,7 @@
     "**Answer.** $e={{a}}\\,\\text{V}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The voltage is small, but it grows in direct proportion to the speed."
    ],
-   "kuva_alt": "A conducting rod moves to the right on two rails in a magnetic field pointing into the picture. A meter is connected between the rails, and the segment on the right marks their separation."
+   "kuva_alt": "A conducting rod moves to the right on two rails in a magnetic field pointing into the picture. A voltmeter is connected between the rails, and the segment l on the right marks their separation. On an electron in the rod the magnetic force points downwards and the electric force upwards. In the rod the electric field points from top to bottom; the upper end is positive and the lower end negative."
   },
   "nopeus": {
    "tilanne": {
@@ -32,7 +32,7 @@
     "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** In the same field and with the same rod, a larger voltage means a larger speed."
    ],
-   "kuva_alt": "A conducting rod moves to the right on two rails in a magnetic field pointing into the picture. A meter is connected between the rails, and the segment on the right marks their separation."
+   "kuva_alt": "A conducting rod moves to the right on two rails in a magnetic field pointing into the picture. A voltmeter is connected between the rails, and the segment l on the right marks their separation. On an electron in the rod the magnetic force points downwards and the electric force upwards. In the rod the electric field points from top to bottom; the upper end is positive and the lower end negative."
   }
  },
  "virheet": {

@@ -122,7 +122,17 @@ In one revolution the satellite travels the circumference $2\pi r$ of the circle
 ```latex
 T = \frac{2\pi r}{v}
 ```
-where $T$ is the orbital period ($\text{s}$). The orbit of a faraway satellite is longer and its speed lower, so the orbital period grows quickly as the distance grows: the ISS goes round the Earth in about an hour and a half, the Moon in about $27\,\text{d}$. When the radius and the orbital period of a satellite are measured, the same equation can also be solved for the mass $M$ of the central body. This is how, for example, the masses of the Earth, the Sun and Mars have been determined.
+where $T$ is the orbital period ($\text{s}$). The orbit of a faraway satellite is longer and its speed lower, so the orbital period grows quickly as the distance grows: the ISS goes round the Earth in about an hour and a half, the Moon in about $27\,\text{d}$. When the orbital radius and the orbital period of a satellite are measured, the mass $M$ of the central body can also be calculated (see the next section). This is how, for example, the masses of the Earth, the Sun and Mars have been determined.
+
+### Orbital period and orbital radius
+Often the orbital period is known but the speed is not. Then the speed is eliminated from the equations: $v = \tfrac{2\pi r}{T}$ is substituted into the equation $v^2 = \tfrac{\gamma M}{r}$.
+```latex
+\begin{aligned}
+\frac{4\pi^2 r^2}{T^2} &= \frac{\gamma M}{r} \\
+r^3 &= \frac{\gamma M T^2}{4\pi^2}
+\end{aligned}
+```
+where $r$ is the radius of the orbit ($\text{m}$), $T$ the orbital period ($\text{s}$), $M$ the mass of the central body ($\text{kg}$) and $\gamma$ the gravitational constant. The radius is obtained with a cube root, and the same equation gives the mass of the central body: $M = \tfrac{4\pi^2 r^3}{\gamma T^2}$. So the orbital period determines the orbital radius. With $T = 23\,\text{h}\;56\,\text{min} = 86\,160\,\text{s}$ we get $r \approx 4.22 \cdot 10^{7}\,\text{m}$, so the orbit is about $35\,800\,\text{km}$ above the surface of the Earth.
 
 ```pysahdy
 A satellite orbits in a circle at a speed of $3.0\,\text{km/s}$, and one revolution takes $4.0\,\text{h}$. How long is the orbit?
@@ -190,7 +200,7 @@ The distance of Halley's comet from the Sun is $88\,\text{million km}$ at its sm
 No. The greatest distance is about $60$ times the smallest, but on a circular orbit the distance from the central body would stay constant.
 ```
 
-Small deviations from the model show up in precise measurements. The orbital speed of the Moon calculated from measured values, $1.023\,\text{km/s}$, is about $0.5\,\%$ greater than the $1.018\,\text{km/s}$ given by the model, because the mass of the Moon is about $\tfrac{1}{81}$ of the mass of the Earth: the Earth and the Moon go round their common centre of mass, and the Earth does not stay in place. At the altitude of the ISS thin air brakes the station and its orbit slowly descends, so the station is raised with engines regularly.
+Small deviations from the model show up in precise measurements. The orbital speed of the Moon calculated from measured values, $1.023\,\text{km/s}$, is about $0.5\,\%$ greater than the $1.018\,\text{km/s}$ given by the model, because the mass of the Moon is about $\tfrac{1}{81}$ of the mass of the Earth: the Earth and the Moon go round their common centre of mass, and the Earth does not stay in place. At the altitude of the ISS the thin air slows the station down and its orbit slowly descends, so the station is raised with engines regularly.
 
 ## Worked example
 The International Space Station ISS orbits the Earth in a nearly circular orbit at an altitude of about $420\,\text{km}$. Calculate the orbital speed and the orbital period of the station. The mass of the Earth is $M = 5.97 \cdot 10^{24}\,\text{kg}$ and its radius $R = 6371\,\text{km}$. Air resistance is ignored.

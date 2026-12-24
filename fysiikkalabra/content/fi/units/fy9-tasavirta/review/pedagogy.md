@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9e0282f89e0876f0
+CONTENT-HASH: c007a03adbd804a3
 
-Delta review of the merge of two FY9 change sets (23.12.2026); only their combination is judged, the rest is not re-judged.
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+none
 
 ## Polish
-None.
+none
 
 ## Checked
-- Battery circuit (piiri): one unbroken series circuit with E and R_s; same symbols in figure, theory, derivation and s2; no old emf or r symbols left.
-- s2 b: 1,387 h agrees in solution and rubric and gives 27,7 km.
-- Both change sets present (every added line survives); figures match figures.py.
+s-tehtävän pisteytys: t = 10,4/7,5 = 1,387 h ja s = 27,7 km, laskettu; vanhaa 1,39 h -muotoa ei jäänyt jakson md- eikä json-teksteihin. figures.py:n piiri-johdinmuutos: sivun kuva on webp-kuvitus, jossa sarjapiiri on katkeamaton (katsottu); unit.md ei muuttunut. Aiemmasta deltasta: energia on W koko jaksossa (myös exit-ticket ja s6 d), jäljelle jäävät E:t ovat lähdejännitettä. Lähdekieli fi.

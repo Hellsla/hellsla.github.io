@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ece94f09a84b82fd
+CONTENT-HASH: 3a513dd3674b95b5
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: chain efficiency error task (one correct option left, the remaining distractors and their feedback are right), 0,342 and 900 → 360 → 342 MW. Hash the same at the start and the end.
+- Delta review: one goal and one sentence of the CHP solution.
+- The new goal is what the table and tasks do: 0,40 → 0,88 total, 160 → 120 MW electricity.
+- Recomputed: 160 − 0,75 · 40 = 130 MW; (130 + 174)/400 = 0,76.
+- Hash the same at the start and the end.

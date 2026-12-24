@@ -43,5 +43,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-aaltoliikkeen-perusyhtalo": "Aallonpituus saadaan nopeudesta ja taajuudesta: $v = f\\lambda$.",
+    "card:fy5-diffraktio": "Pienestä raosta aalto leviää kaarevina aaltorintamina. Tämä on diffraktio."
+  }
 }

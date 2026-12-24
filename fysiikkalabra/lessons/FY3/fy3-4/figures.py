@@ -34,7 +34,7 @@ def n_(v):
 
 def water_column():
     f = Fig("fy34-col", 300, "Vesipatsas, jonka pohjan pinta-ala on A ja korkeus syvyys h. Patsaan paino G = ρAhg painaa "
-            "pohjaa alaspäin, ja paine on paino jaettuna alalla, p = G/A = ρgh: pinta-ala supistuu pois. Kaaviokuva, "
+            "patsaan alapintaa alaspäin, ja veden aiheuttama paine on paino jaettuna alalla, Δp = G/A = ρgh: pinta-ala supistuu pois. Kaaviokuva, "
             "ei mittakaavassa.")
     f.defs_add('<linearGradient id="fy34-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/>'
                '<stop offset="1" stop-color="#2f74b5"/></linearGradient>')
@@ -53,8 +53,9 @@ def water_column():
     f.tex(290, 135, "h", "start", size=30)
     f.tex(392, 40, r"\text{patsaan paino}", "start")
     f.tex(392, 76, r"G = \rho A h g", "start", size=28)
-    f.tex(392, 130, r"\text{paine pohjalla}", "start")
-    f.tex(392, 188, r"p = \dfrac{G}{A} = \rho g h", "start", size=28)
+    f.tex(392, 118, r"\text{veden paine}", "start")
+    f.tex(392, 148, r"\text{alalla } A", "start")
+    f.tex(392, 202, r"\Delta p = \dfrac{G}{A} = \rho g h", "start", size=28)
     return f.svg()
 
 

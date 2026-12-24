@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 85a47d1933e65089
+CONTENT-HASH: 75b1373a10e13ad0
 
 ## Blocking
 
 ## Polish
+- inquiry.json:151 and 197 — the table (three significant digits) shows Q = 196 mJ for copper and aluminium, but the model answer quotes $196.0$ and $173.9$ and compares with $196.2\,\text{mJ}$ — add `"decimals": 1` to `lampo` in both experiments, as in fy7-4.
+- lesson.md:233 — "teho, jolla liike-energia muuttuu sisäenergiaksi" follows the steady fall, where potential energy is converted — "teho, jolla mekaaninen energia muuttuu sisäenergiaksi" (C).
+- Figure induktio — $\overline{B}_\text{ind}$ is violet like the current and $\overline{B}$ grey; the other figures draw the field green — green if redrawn (approved by the teacher).
 
 ## Checked
-- Hash identical at start and end. Every number of the lesson, inquiry and sim texts recomputed with own formulas; the falls by numerical integration of ma = mg − kv.
-- Fall times 0,45 / 4,24 / 6,68 / 0,82 s, end speeds 4,43 / 0,24 / 0,15 / 1,49 m/s and Q 0 / 195,6 / 196,0 / 173,9 mJ (plastic / aluminium / copper / slit) agree with the feedback and the model answer.
-- Worked example 0,15 m/s, 0,294 J, 0,003 K; siirto 21 kN (mistakes 25, 9, 42); check 2 42 mW (mistakes 4,32 and 0,518); all right.
-- Ring figure (picture and label coordinates in the source): F now starts on the magnet, points left on approach and right on withdrawal, against v in both; currents and B_ind follow the right-hand rule.
-- Tube figure: G down and F_j up both start on the magnet and are equally long, as constant speed requires; v is separate and blue; the lower current is anticlockwise from above with B_ind up, the upper one reversed.
-- Simulation, from the code: the diff moves only the force arrows and labels and changes their common scale (45 to 32 px for mg); G and F_j keep one scale, F_j = kv, and the steel piece and the plastic tube have no F_j. The equations of motion and simState are unchanged.
-- The page and the simulation were not rendered in this review: Playwright and the CI container were not available in this session. Label placement on the page is for the visual review.
-- Rod on rails: flux in and growing, current anticlockwise, force to the left; right.
-- Inquiry: one correct option in each choice, distractor feedback right, experiments lock the body and vary only the tube.
-- Model limits (F_j = kv, slit k estimated, no end effects or air resistance) are stated in the model box.
+- Own integration of ma = mg − kv: 0.45, 4.24, 6.68, 0.82 s; 4.43, 0.24, 0.15, 1.49 m/s; Q 0, 195.6, 196.0, 173.9 mJ (plastic, aluminium, copper, slit); simState, feedback and model answer agree.
+- Worked example 0.29402 J, 0.1 %, 0.003 K; pause task 0.059 W; roller coaster 21 kN (mistakes 25, 9, 42), 8.8 m/s²; check 2 42.4 mW (4.32, 0.518).
+- Simulation run in the browser: `pending` names the three measured keys until the fall ends and is then empty; finished values right for four tubes and the steel piece; a changed tube makes them pending again. Physics unchanged.
+- This branch's recording button does not read `pending` yet (templates/inquiry.js): the shared change 0a268700e6 must be merged; until then a row of zeros can be recorded, as before.
+- Ring and tube figures (rendered): currents, $\overline{B}_\text{ind}$, poles and forces follow the right-hand rule and Lenz's law; $\overline{G}$ and $\overline{F}_\text{j}$ equal at steady speed.
+- Rod on rails (rendered): flux in and growing, induced field out, current anticlockwise, force left; text agrees.
+- Core figure: loops inside the laminations; energy bars to scale.
+- One correct option each, distractor feedback right; experiments vary only the tube.
+- Energy argument, eddy currents, applications and exit ticket: mechanisms and conditions right; model limits stated.
+- Hash identical at the start and the end.

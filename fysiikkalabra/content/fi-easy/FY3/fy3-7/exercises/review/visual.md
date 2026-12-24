@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c3e81eb50e13e7d3
+CONTENT-HASH: 3bfedce3d4f7eae0
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] exercises.json (tasks that gained a constant) — the data sentence follows the question or instruction — move it before the question in a later edit.
-- [Minor] for science: solutions.md:396 fy3-7-L1-10 — Oletukset uses s = 333 kJ/kg (MAFY), the other tasks now give s = 334 kJ/kg — check which value the chapter should use.
+- [Minor] open-exercises-L3-1280-1, Kaava (unchanged) — the numerator of $T$ is stacked on two rows ($cm_1T_1$ above $+cm_2T_0 - sm_2$) although there is room — keep the numerator on one row at laptop width.
+- [Minor] for science: open exercise with jähmettyminen (contact sheet 9, unchanged) — a difference written in °C gives a result in K/min — confirm, or write one unit.
 
 ## Checked
-- Delta: constants in task texts, the pick-melt choice drawings (task 8-6), L1-10 and L3-04 Järkevyys.
-- Captures (current for this hash): stage-exercises-390-1, -2; open-exercises-1280-4, -5, -6, -7, -10; L3-1280-8; contact montage of level 1 and tarkista.
-- Four sketch graphs distinct and legible at 390 px, axes T and t labelled, choices whole clickable rows; long task texts wrap cleanly; nothing clipped.
+- Delta: open-exercises-L2-1280-1, L3-1280-1 and L3-1280-9 (all three changed Periaate passages render, read well, nothing clipped).
+- Contact sheets 7, 8 and 9.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

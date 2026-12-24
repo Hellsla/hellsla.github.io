@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b0727d7f660f25b9
+CONTENT-HASH: d7b16ca9d83de4c1
 
 ## Blocking
-(none)
+None. The earlier finding is fixed: the fy7-k4-sin description (figures.py and figures.json) now gives zeros and extremes instead of stating the peak value and period as answers.
 
 ## Polish
-- Carried over (tasks.json unchanged): k7-c rubric detail "The sum of the temperature ±50 K and the wavelength ±15 nm" reads as adding kelvins to nanometres; say "the sum of the relative uncertainties".
-- Carried over: k1 items e, f and j have a clearly longest right option; some substitution steps (k3-c, k4-c, k6-a, k6-c) do not use the last symbolic form; "produces the energy corresponding to the power 12 MW" (k6) is heavy.
+- tasks.json k7 a: "Fit to the points a straight line according to Wien's displacement law." names the model -> "Present the data so that a straight line can be fitted to them, and fit it."
+- tasks.json k6 b: "Determine the number of turns on the $20\,\text{kV}$ side and the current." -> "Determine the number of turns and the current on the $20\,\text{kV}$ side." The current is already found in a.
+- k6 closely repeats Sovella fy7-s3.
+- solutions.md k2 "Hyväksytään myös": accept extreme lines through the origin, about (1.76 ± 0.02)·10¹¹ C/kg.
 
 ## Checked
-- Delta: five English wording fixes in solutions.md (k1 i, k1 j, k2 common mistake, k3 accepted alternative, k4 graph reading); the rest was not reread.
-- No value, formula, criterion or conclusion changes. Each sentence is now clearer: the k1 i boundary wording, the k2 error-bar mistake ("used unchanged") and the k4 reading of the peak (17.5 V, midway between 15 V and 20 V).
-- Hash unchanged between the start and the end of the review.
+Full read (earlier round) + delta f60eb315eb..HEAD: k1 c and e justifications, k2 b reasonableness (6.6 cm agrees with the data), k3 task text (now unambiguous without a sketch), k5 d principle, k7 graph label move (viewed in the built page), k4 figure description (read in the built page).

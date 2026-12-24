@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 34ef10f8280bc5cf
+CONTENT-HASH: ed69ab731eb533e7
 
 ## Blocking
+- none
 
 ## Polish
-- inquiry.json:275 — `johtopaatos` lacks `"core": true`, so the conclusion folds into "Lisää tutkittavaa" with Koe 2 — add the flag so it stays in view.
-- inquiry.json:180 — Koe 1's readout and table already show "osuus (%)", so the question "Laske taulukkosi jännitteistä" can be copied without calculating — drop `osuus` from `measure`, or ask something the readout does not show (e.g. the distance where half of the 3 mm voltage remains).
-- lesson.md:18 — one paragraph holds the distance explanation, the figure key and the ferrite plate — start a new paragraph at "Käämien taakse asetetaan ohut ferriittilevy."
-- lesson.md:62 — one long paragraph on steel and aluminium — split before "Alumiini ja kupari eivät ole ferromagneettisia".
+- inquiry.json:108, :140 — four predictions on the core path (the rule is 1–2); the two answered by reading add workload — NYT "ennuste-kattila", "ennuste-kuitu" required -> UUSI add "optional": true.
+- inquiry.json, simulaatio howto — at z = 20 mm both R1 = 20 mm and 40 mm show one line per side although e0 is 0,87 V and 1,23 V — NYT "viivojen määrä kertoo vuon suuruuden" -> UUSI "viivojen määrä kertoo vuon suuruuden karkeasti; pienet erot näet lukemista".
+- lesson.md:18 — one paragraph holds distance, figure key and ferrite plate — NYT one paragraph -> UUSI new paragraph at "Käämien taakse asetetaan".
+- lesson.md:62 — long steel and aluminium paragraph — NYT one paragraph -> UUSI split before "Alumiini ja kupari eivät".
 
 ## Checked
-- Prerequisites to transfer task: e₀ = N·2πfΦ₀ and Φ = BA are recalled with their chapter names.
-- Opening question answered for all three devices; slot goals covered.
-- Predictions 1–2 can be refuted by the model values of Koe 1–2; 3–4 open after the theory.
-- Real charging data with source and a numeric task with common-mistake feedback.
-- Worked example staged in seven steps, not repeated by checks or transfer.
-- Figures sit beside or after their paragraphs and are legible at 390 px.
-- Simulation controls and readout usable at 390 and 1280 px; texts behind closed boxes.
-- Check and exit ticket test core ideas with misconception-based distractors.
-- Finnish and glossary terms: no errors found in the texts read.
+- Full lesson and inquiry: three devices, each with its phenomenon and limit; opening question answered.
+- Koe 1 and koe 2 run at 390 px: 0,869 V at 20 mm and 1,229 V at R1 = 40 mm, matching feedback.
+- Both experiments can refute their predictions; locked parameter shown as constant.
+- Measured charging data used with source; question and mistakes sound.
+- Theory figures at 390 px legible beside their text.
+- Worked example staged; siirto recomputed (0,775 mT); exit ticket sound.

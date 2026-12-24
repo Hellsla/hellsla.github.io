@@ -169,7 +169,7 @@ In a right triangle with an angle of $30^\circ$ the opposite leg is half of the 
 **Find:** the distance $x$ of the shadow from the middle of its motion in centimetres
 **Principle:** The button is in uniform circular motion, and the horizontal light casts on the wall its height above the level of the axis. The height of a point in circular motion oscillates sinusoidally: the amplitude is the radius of the circle and the frequency is the rotation frequency.
 
-The light comes from far away and is parallel, so the shadow is as large as the height of the button above the level of the axis. The time is counted from the pass through the middle going up, so the sine model is used.
+The light comes from far away and is parallel, so the height of the shadow above the middle of its motion equals the height of the button above the level of the axis. The time is counted from the pass through the middle going up, so the sine model is used.
 **Formula:** $$\begin{aligned} x &= A \sin(2\pi f t) \\ A &= r \\ x &= r \sin(2\pi f t) \end{aligned}$$
 **Conversions:** $f = 45\,\tfrac{1}{\text{min}} = \dfrac{45}{60\,\text{s}} = 0.75\,\text{Hz}$
 **Substitution:** $x = 15\,\text{cm} \cdot \sin(2\pi \cdot 0.75\,\text{Hz} \cdot 0.20\,\text{s}) = 15\,\text{cm} \cdot \sin 0.9425 = 15\,\text{cm} \cdot 0.8090 = 12.14\,\text{cm}$

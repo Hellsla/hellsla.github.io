@@ -25,10 +25,10 @@ Aallot jaetaan kahteen lajiin sen mukaan, mihin suuntaan väliaineen hiukkaset v
 <svg data-fig="types" viewBox="0 0 600 412" role="img" aria-label="Kaavakuva, ei mittakaavassa. Ylhäällä poikittainen aalto: naru on siniaallon muotoinen, ja sininen nuoli osoittaa aallon etenemissuunnan oikealle. Kolmessa narun kohdassa pystysuora kaksipäinen nuoli näyttää, että kohta liikkuu ylös ja alas eli kohtisuoraan etenemissuuntaa vastaan. Alhaalla pitkittäinen aalto: pitkän kierrejousen kierrokset ovat paikoin tiheässä (tihentymä) ja paikoin harvassa (harventuma). Yhden kierroksen yllä vaakasuora kaksipäinen nuoli näyttää, että kierros liikkuu edestakaisin jousen suuntaisesti. Sininen nuoli osoittaa tämänkin aallon etenemissuunnan oikealle." class="fig-anim" style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-10-types.webp" x="0" y="0" width="600" height="420" preserveAspectRatio="none"/>
   <foreignObject x="24" y="9.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{poikittainen aalto}$</div></foreignObject>
-  <foreignObject x="412" y="9.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$v$</div></foreignObject>
+  <foreignObject x="399" y="9.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
   <foreignObject x="37.5" y="169.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kohdan liike}$</div></foreignObject>
   <foreignObject x="24" y="211.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{pitkittäinen aalto}$</div></foreignObject>
-  <foreignObject x="412" y="211.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$v$</div></foreignObject>
+  <foreignObject x="399" y="211.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
   <foreignObject x="165" y="247.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{kierroksen liike}$</div></foreignObject>
   <foreignObject x="100" y="339.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{tihentymä}$</div></foreignObject>
   <foreignObject x="300" y="339.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{tihentymä}$</div></foreignObject>
@@ -45,13 +45,13 @@ Etenemissuunnan suuntaisesti. Aalto on siis pitkittäinen: tihentymät etenevät
 ## Kaava: Aaltoliikkeen perusyhtälö
 **Aallonpituus** $\lambda$ on kahden peräkkäisen harjan tai kahden peräkkäisen tihentymän välinen etäisyys. Se on lyhin etäisyys kahden sellaisen kohdan välillä, jotka liikkuvat täsmälleen samalla tavalla. Kun lähde tekee yhden täyden värähdyksen eli yhden jaksonajan $T$ aikana, aalto etenee tasan yhden aallonpituuden. Kuvan neljä hetkeä näyttävät, miten jokainen jaksonajan neljännes vie aaltoa neljäsosan aallonpituudesta eteenpäin.
 
-<svg data-fig="birth" viewBox="0 0 600 420" role="img" aria-label="Kaavakuva: narun pää alkaa heilua ylös ja alas, ja narusta on piirretty neljä kuvaa allekkain hetkillä neljäsosa jaksonajasta, puolet, kolme neljäsosaa ja koko jaksonaika. Katkoviiva näyttää, mihin asti aalto on kunakin hetkenä edennyt: neljäsosan aallonpituudesta, puolet, kolme neljäsosaa ja koko aallonpituuden. Alimman kuvan alla mittajana näyttää, että yhden jaksonajan aikana aalto on edennyt yhden aallonpituuden. Rintaman takana naru on levossa." class="fig-anim" style="max-width:100%;font-size:24px">
+<svg data-fig="birth" viewBox="0 0 600 420" role="img" aria-label="Kaavakuva: narun pää alkaa heilua ylös ja alas, ja narusta on piirretty neljä kuvaa allekkain hetkillä neljäsosa jaksonajasta, puolet, kolme neljäsosaa ja koko jaksonaika. Katkoviiva näyttää, mihin asti aalto on kunakin hetkenä edennyt: neljäsosan aallonpituudesta, puolet, kolme neljäsosaa ja koko aallonpituuden. Alimman kuvan alla mittajana näyttää, että yhden jaksonajan aikana aalto on edennyt yhden aallonpituuden. Rintaman edellä naru on levossa." class="fig-anim" style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-10-birth.webp" x="0" y="0" width="600" height="425" preserveAspectRatio="none"/>
   <foreignObject x="40" y="43.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$t = \tfrac{1}{4}T$</div></foreignObject>
   <foreignObject x="40" y="125.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$t = \tfrac{1}{2}T$</div></foreignObject>
   <foreignObject x="40" y="207.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$t = \tfrac{3}{4}T$</div></foreignObject>
   <foreignObject x="53" y="289.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$t = T$</div></foreignObject>
-  <foreignObject x="442" y="331.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$v$</div></foreignObject>
+  <foreignObject x="429" y="331.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
   <foreignObject x="270" y="371.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\lambda$</div></foreignObject>
 </svg>
 
@@ -160,7 +160,7 @@ Aaltoa voi kuvata kahdella kuvaajalla, jotka näyttävät samanlaisilta siniaall
 </svg>
 
 ## Esimerkki
-Pitkä naru on vedetty kireälle pihan poikki. Kun narun päätä heilautetaan kerran, syntyvä pulssi kulkee $6{,}0\,\text{m}$:n matkan $2{,}5\,\text{s}$:ssa. Sitten samaa narua heilutetaan tasaisesti taajuudella $3{,}0\,\text{Hz}$, eikä narun jännitys muutu. Kuinka pitkä on syntyvän aallon aallonpituus?
+Pitkä, paksu köysi on viritetty löysästi pihan poikki. Kun köyden päätä heilautetaan kerran, syntyvä pulssi kulkee $6{,}0\,\text{m}$:n matkan $2{,}5\,\text{s}$:ssa. Sitten samaa köyttä heilutetaan tasaisesti taajuudella $3{,}0\,\text{Hz}$, eikä köyden jännitys muutu. Kuinka pitkä on syntyvän aallon aallonpituus?
 
 <!-- vaihe -->
 
@@ -170,7 +170,7 @@ Kysytään aallonpituutta $\lambda$.
 
 <!-- vaihe -->
 
-**Periaate.** Aallon nopeus riippuu väliaineen ominaisuuksista, tässä narun jännityksestä ja massasta pituusyksikköä kohti, ei siitä, tehdäänkö narussa pulssi vai jaksollinen aalto. Siksi jaksollinen aalto etenee samalla nopeudella $v$ kuin pulssi, ja pulssi etenee tasaisesti, joten $v = \tfrac{s}{t}$. Aallonpituus saadaan sitten perusyhtälöstä $v = f\lambda$.
+**Periaate.** Aallon nopeus riippuu väliaineen ominaisuuksista, tässä köyden jännityksestä ja massasta pituusyksikköä kohti, ei siitä, tehdäänkö köydessä pulssi vai jaksollinen aalto. Siksi jaksollinen aalto etenee samalla nopeudella $v$ kuin pulssi, ja pulssi etenee tasaisesti, joten $v = \tfrac{s}{t}$. Aallonpituus saadaan sitten perusyhtälöstä $v = f\lambda$.
 
 <!-- vaihe -->
 

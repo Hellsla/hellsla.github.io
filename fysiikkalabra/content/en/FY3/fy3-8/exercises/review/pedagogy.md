@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2bffcbd6d2379854
+CONTENT-HASH: 6717636076b545ec
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/en/FY3/fy3-8/exercises/solutions.md:258 — the check still uses 10.4 m, shorter than the stated minimum length — use 10.42 m.
+None.
 
 ## Checked
-- Delta: rail task L2-11 states the coefficient rule; 0.48 m gives 10^0 m in answer, feedback and solution.
-- The head estimate (4e1 K rounds to 1e2 K) now agrees with the exact result.
-- All four distractor powers and their feedback hold under the rule.
-- Judged from the diff and the exercise files; captures not opened.
+- Delta: only the NASA source link (sea-level to sea-leve). The odd spelling is right: requested today, sea-leve answers 200 and sea-level 404.
+- Task text, data, answer and unit unchanged in the diff.
+- Read the packet (diff, brief, previous report) only; no captures or other tasks re-read.

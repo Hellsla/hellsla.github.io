@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 50ffe8c82ceb5c83
-none
+CONTENT-HASH: c0d0b070e730b701
 
 ## Blocking
-(none)
+none
 
 ## Polish
-(none)
+- content/fi/FY5/fy5-8/exercises/exercises.json:415 — "eri painoisia punnuksia" — "Kuminauhan venyttämistä tutkittiin ripustamalla siihen eripainoisia punnuksia ja mittaamalla nauhan venymä."
 
 ## Checked
-- The diff changes one Kaava, the toy-spring task (solutions.md:105). It now starts from the basic principle, $E_\text{alku} = E_\text{loppu}$, the same one that Periaate names (mechanical energy is conserved).
-- The second row puts in the two energies, $\tfrac{1}{2}kx^2 = mgh$, and the third solves $h = kx^2/(2mg)$ symbolically to the end. The old rows, which listed $E_\text{p}$ twice with the same left side, are gone.
-- One equation per row, equals signs aligned. The chain stays readable on a phone.
-- Muunnokset and Sijoitus are unchanged and use the last symbolic form. The answer 0,1835 m and the numbers are unchanged.
-- Periaate defines the zero level at the start point, so the student can see why the final energy is only $mgh$. Nothing is skipped.
-- No new terms, symbols or numbers, so tasks and levels are untouched by this diff. My earlier PASS stands.
+- Delta only: L3-04 stem, "voimia" replaced by weights.
+- Hanging weights is a more concrete, recognisable set-up; the next sentence still defines F_v as the stretching force, so no jump.
+- Parts a–c and the data are unchanged; nothing disclosed.
+- No captures needed for a one-phrase change.

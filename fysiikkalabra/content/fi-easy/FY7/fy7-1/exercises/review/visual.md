@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 6053cca9d1f6ea8b
+CONTENT-HASH: 61b3cabe5e06b3c8
 
 ## Blocking
 
 ## Polish
-- [Minor] exercises.json fy7-1-L2-07, mistake feedback (25,02) — "Tämä on tehtävän väärä ratkaisu" is slightly unclear. — "Sait saman väärän tuloksen kuin tehtävän opiskelija. Piirrä kolmio. Kumpi kenttä on kulmaa vastapäätä?"
-- [Minor] exercises.json fy7-1-L2-02, mistake feedback (13) — "yhden osan" is vaguer than the term used in the next sentence. — "Unohdit yhden komponentin. Kentällä on kolme komponenttia."
+- [Minor] exercises.json fy7-1-L3-02 — "Sen jälkeen" begins two sentences close together — "Nyt se ei enää nosta nastoja."
+- [Minor] solutions.md fy7-1-L3-02 Mallivastaus — "Vedä magneetin napaa..." is a leftover imperative now that the task is passive — "Kun liitintä vedetään useita kertoja samaan suuntaan magneetin napaa pitkin, magneetin kenttä kääntää alkeisalueita..."
+- [Minor] exercises.json fy7-1-L2-02 feedback (21,6) — "yhden osan" is vague — "Unohdit yhden komponentin."
+- [Minor] exercises.json fy7-1-L2-07 feedback (25,02), unchanged — "tehtävän väärä ratkaisu" is unclear — "Tämä on tehtävässä annettu väärä ratkaisu."
 
 ## Checked
-- Delta: the new common-mistake feedback in nine numeric tasks.
-- The stored captures do not show this feedback. I entered each of the ten mistake values in preview/fi-easy/fy7-1.html and opened my own renders at 390 px (all ten: tasks 1-2, 1-3, 1-8, 1-10, 1-11 twice, 1-12, 1-16, 1-17, 1-19) and at 1280 px (1-11, 1-16, 1-17).
-- Feedback stays inside its card, reads clearly, and marks the error with a cross and colour. No page errors, KaTeX errors or horizontal overflow.
-- Unchanged text and figures rely on the last PASS.
+- Own 390 px renders (screenshot.py run and card captures in a scratch copy): cards 1-11 (L2-02), 1-15 (L2-06, table and new values), 1-20 (L3-02), solutions open.
+- All 10 mistake values entered: no KaTeX errors or overflow; samples viewed (L1-03, L2-01).
+- New numbers consistent in task, table, solution; nothing clipped. figures.json change not opened as a figure; unchanged content relies on the last PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

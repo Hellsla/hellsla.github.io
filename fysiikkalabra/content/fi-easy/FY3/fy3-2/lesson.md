@@ -205,7 +205,7 @@ W &= A_\text{kolmio} \\
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan arvot yksiköineen:
+**Sijoitus.** Sijoitetaan arvot yksikköineen:
 ```latex
 \begin{aligned}
 W &= A_\text{kolmio} \\

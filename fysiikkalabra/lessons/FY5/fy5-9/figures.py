@@ -173,7 +173,7 @@ def energy_graph():
 def damped():
     """Vaimeneminen: a schematic damped x(t) curve inside its shrinking envelope."""
     f = Fig("fy59-vaimeneva", 320, "Kaavakuva: vaimenevan värähtelyn paikka x ajan t funktiona. Käyrä heilahtelee tasapainoaseman "
-            "molemmin puolin, ja sen huiput pienenevät tasaisesti. Katkoviivat huippujen kautta näyttävät, miten amplitudi "
+            "molemmin puolin, ja sen huiput pienenevät jakso jaksolta, aluksi nopeammin ja sitten hitaammin. Katkoviivat huippujen kautta näyttävät, miten amplitudi "
             "pienenee. Peräkkäisten huippujen väli eli jaksonaika pysyy lähes samana.")
     ax = Axes(f, (80, 290), (470, 72), x=(0, 5.2), y=(-1.2, 1.2), xticks=[], yticks=[], xlabel="t", ylabel="x",
               grid=False, origin_label=False, x_at=0)

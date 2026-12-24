@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 520bb360e1b564f0
+CONTENT-HASH: 14f0d1f0af8483b5
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- pV = nRT is stated for an ideal gas, with kelvins and pascals. Limits of the model are said.
-- Recomputed: 0.2075 mol, R = 8.30 J/(mol·K), N = 50, ratio 3.0 and the mistake values. 2640 kg and the example's amounts agree.
-- Simulation run in Chromium with its own code and the plain Finnish strings, outside the built page (the page build was too slow to wait for); no script errors. Two-second averages of p/p_ref follow (N/100)(T/300 K)(100 %/V): five settings with model values 1, 2, 1, 2 and 3 gave means within about 2 %, single readings within about 5 %.
-- While the pressure settles, the measured key is missing from the adapter, so a table row cannot take a premature value. It returns after 0.5 s of simulated time.
-- The reset button works from the keyboard. Normal speed runs 1.0 s of simulated time in 2 s, as the text says.
-- The 2D box is a fair model: pA = NkT gives the same proportionalities.
-- The hash was the same at the start and the end.
+- Delta review: the diff, read in the context of lesson.md (text of all sections). inquiry.json, exit-ticket.json and the simulation were not reopened: the diff does not touch them.
+- Changed sentences: the mean amount "Kun käytetään tätä ainemäärää" leads correctly to R; the volume and the molar mass (two figures each) limit the precision of n and m, while 101 kPa and 293 K (three figures) do not. "Rajoittaa tarkkuutta" is more exact than before.
+- Hero picture opened: two balloons of equal size, the helium one against the ceiling with its string hanging, the air one resting on the floor. Agrees with the opening question, the aria-label and the theory.
+- Recomputed: m/M 0,2075, 0,2064, 0,2076 and 0,2068 mol, mean 0,2071 mol; R = 8,32 ≈ 8,3 J/(mol·K); example n = 0,2073 ≈ 0,21 mol, m = 0,829 ≈ 0,83 g. All as printed.
+- Hash the same at the start and the end.

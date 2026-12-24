@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 88c2d3d8f024f5e2
+CONTENT-HASH: f3ac2295ce657308
 
-Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); kolmas delta 0b27a439 → 10354317; muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 - Ei estäviä.
@@ -10,7 +10,6 @@ Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); kolmas delta 0b
 - Ei huomautettavaa.
 
 ## Checked
-- Gammalähde: 16 µSv/h jaettuna luvun fy8-13 taustalla 0,05–0,30 µSv/h on 53–320, joten ”noin 50–300” on oikein.
-- s1 b: 2400 · 0,5^(36/30,1) = 1048 Bq/kg, vähän alle puolikkaan 1200 Bq/kg. Järkevyysrivi sopii tähän.
-- s3 d: taulukon lyhyemmät aallonpituudet 365–505 nm ovat kaikki rajan c/f₀ = 552 nm alapuolella ja 590 nm yläpuolella. Oikein; 365 nm on ultraviolettia, joten vanha värinimitys oli väärä.
-- Kolmas delta, tiivis tunnistuskaavio: yhdeksän kuvaketta ja kaavaa ovat oikein: hf = W + E_k,max, viritystilan purkautuminen lähettää fotonin, N₀e^(−λt), A = λN, Δmc², H = w_R D, 1/r² (kaaret etäisyyksillä r ja 2r) ja I₀e^(−µx). Kaikissa kolmessa asettelussa on samat tunnukset, kaavat ja vaihtoteksti (”vieressä” / ”Beside”), ja muu teoriasivu on ennallaan.
+- Syaani viiva: 13,6 eV · (1/4 − 1/16) = 2,55 eV antaa nelinumeroisilla vakioilla 486,3 nm. Uusi sanamuoto on oikea: arvo on energiaerosta laskettu, ei laboratoriossa mitattu.
+- Vaimeneminen: 4 / 10 cm = 0,40 1/cm (virhearvo) ja ln 8 / 15 cm = 0,139 1/cm. Murtolukumuoto ei muuttanut arvoja; koko ln 8 on osoittajassa.
+- Seinä 18 cm: 80 · 0,5^3,6 = 6,6 µSv/h on arvojen 10 ja 5,0 µSv/h välissä.

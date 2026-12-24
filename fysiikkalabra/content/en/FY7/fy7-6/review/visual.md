@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 9ff29f478c633d82
+CONTENT-HASH: 0b1911272a9f68ed
 
 ## Blocking
 
 ## Polish
-- [Minor] figure `ring` (teacher-approved) — each force arrow runs along the magnet's lower outline, so it is less distinct at 390 px than the velocity and field arrows — if the figure is reopened, move the arrow a few units clear of the outline or start it at the magnet's centre.
+- [Minor] figure induktio, panel 2 title — NYT: "2. Field of the induced current opposes" — UUSI: "2. Field of the induced current opposes the growth".
+- [Minor] figure induktio (teacher-approved) — NYT: $\overline{B}$ grey and $\overline{B}_\text{ind}$ purple (the current's colour), while the ring and tube figures draw $\overline{B}_\text{ind}$ green — UUSI: if reopened, draw both fields green and keep purple for $I$.
+- [Minor] content/en/FY7/fy7-6/meta.json prior (carried) — NYT: "If a weight falls without resisting forces" — UUSI: "If a body falls without resisting forces".
+- [Minor] figure ring (carried, teacher-approved) — NYT: the $\overline{F}$ arrows run along the magnet's lower outline — UUSI: if reopened, move them clear of the outline.
 
 ## Checked
-- Delta: ring-390, tube-390, tube-1280; simulation canvas during a copper-tube fall (early and mid at 390, mid at 1280).
-- Force arrows start on the body, weight and braking force are distinct and equal at steady speed, labels are clear of the tube, nothing clipped or overlapping.
-- screenshot.py could not run (no Python playwright). Captures were made with Node playwright from the existing preview/en page, with the two current figure SVGs inserted and no rebuild; its sim.js is identical to the current one.
-- Surrounding page layout was not re-captured.
+- Captures regenerated in a scratch copy of the project (hash as above).
+- fig-1…6 at 390 px, including the induktio figure; theory-1280.
+- sim-t25-390, sim-t50-390, sim-t100-390: arrows, readout and energy bars unchanged and unclipped; the `pending` flag has no visible effect in these.
+- theory-1280-1, -2.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -74,7 +74,7 @@
       "type": "choice",
       "layout": "figures",
       "title": "Prediction 2: period of the model",
-      "prompt": "The period $T$ of the model curve $x = A \\sin\\left(\\tfrac{2\\pi t}{T}\\right)$ is changed from $0.80\\,\\text{s}$ to $1.60\\,\\text{s}$, and the amplitude stays the same. How does the curve change in the time interval $0$–$5\\,\\text{s}$ of the graph?",
+      "prompt": "The period $T$ of the model curve $x = A \\sin\\left(\\tfrac{2\\pi t}{T}\\right)$ is changed from $0.80\\,\\text{s}$ to $1.60\\,\\text{s}$, and the amplitude stays the same. In the figures of the options the grey dashed line is the curve before the change and the blue line the curve after it. How does the curve change in the time interval $0$–$5\\,\\text{s}$ of the graph?",
       "justify": true,
       "reveal": {
         "after": "koe-2",

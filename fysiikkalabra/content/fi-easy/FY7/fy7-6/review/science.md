@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 39fb36d8da7c07c6
+CONTENT-HASH: 55a2dd24754ed519
 
 ## Blocking
 
 ## Polish
-- pics/fy7/fy7-6-tube.webp — $\overline{G}$ and $\overline{F}_\text{j}$ share a line of action at the magnet's right side, not through its centre; both are equal, so no wrong conclusion follows — centre them if the figure is redrawn.
-- assets/sims/fy7/fy7-6/sim.js:945 — the magnet starts partly above the tube, yet $\overline{F}_\text{j}$ is already full size; the model box says end effects are ignored — no change needed.
+- inquiry.json:151 and 197 — the table (three significant digits) shows Q = 196 mJ for copper and aluminium, but the model answer quotes $196.0$ and $173.9$ and compares with $196.2\,\text{mJ}$ — add `"decimals": 1` to `lampo` in both experiments, as in fy7-4.
+- lesson.md:260 — "teho, jolla liike-energia muuttuu sisäenergiaksi" follows the steady fall, where potential energy is converted — "teho, jolla mekaaninen energia muuttuu sisäenergiaksi" (C).
 
 ## Checked
-- Ring figure: approaching N pole, current in at the top and out at the bottom, induced field and force on the magnet to the left; receding, all reversed. Right-hand rule, Lenz and the alt text agree.
-- Tube figure: the lower ring's field is up (anticlockwise from above), the upper one's down; $\overline{G}$ and $\overline{F}_\text{j}$ are equally long, start on the magnet and have their labels beside the right arrows. Velocity is separate and blue.
-- Simulation run in a browser: weight and braking force on one scale, equal at terminal speed; labels beside their arrows; ring directions right.
-- Own numerical integration against simState: 0,45; 4,24; 6,68; 0,82 s; Q 0; 195,6; 196,0; 173,9 mJ. All feedback and model answers agree.
-- Worked example: 0,15 m/s, 0,294 J, 0,1 %, 0,003 K recomputed.
-- Transfer: 21 kN, mistakes 25, 9 and 42, 8,75 m/s². Check 2: 42,4 mW, mistakes 4,32 and 0,518. Pause task 0,059 W.
-- Energy figure: 196 mJ and 0,2 mJ bars to scale.
-- Every choice has one correct option; feedback, both experiments' controls, exit ticket, theory and summary agree.
-- "Tavallisilla vauhdeilla" states the condition for braking growing with speed.
+- Text, summary, inquiry and exit ticket read against the Finnish: same claims, directions, conditions and numbers.
+- Added explanations are right: like poles repel, unlike attract; flux tells how much field passes through the loop; braking weakens near standstill.
+- Own integration of ma = mg − kv: 0.45, 4.24, 6.68, 0.82 s; 4.43, 0.24, 0.15, 1.49 m/s; Q 0, 195.6, 196.0, 173.9 mJ (plastic, aluminium, copper, slit); simState, feedback and model answer agree.
+- Worked example 0.29402 J, 0.1 %, 0.003 K; pause task 0.059 W; roller coaster 21 kN (mistakes 25, 9, 42), 8.8 m/s²; check 2 42.4 mW (4.32, 0.518).
+- Simulation run in the browser: `pending` names the three measured keys until the fall ends and is then empty; finished values right for four tubes and the steel piece; a changed tube makes them pending again. Physics unchanged.
+- This branch's recording button does not read `pending` yet (templates/inquiry.js): the shared change 0a268700e6 must be merged; until then a row of zeros can be recorded, as before.
+- One correct option each, feedback right; hints and mistakes as in Finnish.
 - Hash identical at the start and the end.

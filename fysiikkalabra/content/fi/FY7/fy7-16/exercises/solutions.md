@@ -232,11 +232,11 @@ Hyvin johtavassa pohjassa (alumiini, kupari) pyörrevirran oma kenttä kumoaa su
 **Annettu:** $e_0 = 4{,}2\,\text{V}$ etäisyydellä $3\,\text{mm}$, taajuus, kierrosluku ja lähetinkäämin virta eivät muutu, kuvasta luettavat viivamäärät
 **Kysytty:** jännitteen huippuarvo $e_0'$ etäisyydellä $6\,\text{mm}$ voltteina
 **Periaate:** Jännitteen huippuarvo on $e_0 = N \cdot 2\pi f \cdot \Phi_0$. Kun $N$ ja $f$ pysyvät samoina, $e_0$ on verrannollinen vuohon $\Phi_0$. Kuvan kenttäviivat on piirretty yhtä suurin vuoaskelin, joten vastaanotinkäämin läpi kulkevien viivojen lukumäärä $n$ on verrannollinen vuohon ja siten jännitteeseen.
-**Kuvaajan lukeminen:** Lasketaan tummennetut viivat, jotka kulkevat vastaanotinkäämin läpi. Vasemmalla ($3\,\text{mm}$) niitä on $6$ ja oikealla ($6\,\text{mm}$) $4$.
+**Kuvaajan lukeminen:** Lasketaan tummennetut viivat, jotka kulkevat vastaanotinkäämin läpi. Vasemmalla ($3\,\text{mm}$) niitä on $6$ ja oikealla ($6\,\text{mm}$) $4$ käämin keskilinjan kummallakin puolella. Jos lasket molemmat puolet, saat $12$ ja $8$; suhde on sama.
 **Kaava:** $$\begin{aligned} e_0 &= N \cdot 2\pi f \cdot \Phi_0 \\ e_0' &= N \cdot 2\pi f \cdot \Phi_0' \\ \frac{e_0'}{e_0} &= \frac{\Phi_0'}{\Phi_0} \\ &= \frac{n'}{n} \\ e_0' &= e_0 \cdot \frac{n'}{n} \end{aligned}$$
 **Muunnokset:** Ei tarvita: viivamäärien suhde on yksikötön, ja jännite pysyy voltteina.
 **Sijoitus:** $e_0' = 4{,}2\,\text{V} \cdot \dfrac{4}{6} = 2{,}8\,\text{V}$
-**Vastaus:** $2{,}8\,\text{V}$, kaksi merkitsevää numeroa kuten annettu jännite. Viivojen laskeminen on karkea, joten arvo on suuntaa antava.
+**Vastaus:** $2{,}8\,\text{V}$, kaksi merkitsevää numeroa kuten annettu jännite. Viivojen laskeminen on karkeaa, joten arvo on suuntaa antava.
 **Järkevyys:** Puhelin on kauempana ja vuo pienempi, joten jännite pienenee: $2{,}8\,\text{V}$ on pienempi kuin $4{,}2\,\text{V}$. Vuo pienenee kolmanneksella jo $3\,\text{mm}$:n lisämatkalla, mikä sopii simulaatioon: mallin mukaan jännite pienenee $4{,}40\,\text{V}$:sta $2{,}95\,\text{V}$:iin eli kolmanneksella.
 
 ## fy7-16-L2-10

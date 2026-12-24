@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e2ffaa347317a310
+CONTENT-HASH: e3094134cc5bed6f
 
 ## Blocking
 (none)
@@ -8,7 +8,5 @@ CONTENT-HASH: e2ffaa347317a310
 (none)
 
 ## Checked
-- Delta: vain answers.py:n kommentin toleranssi 0,03 → 0,02 näkyy diffissä.
-- L3-05: laskettu 592 kW, vastaus 590 kW; toleranssi 0,02 hyväksyy molemmat.
-- Tehtävänanto antaa tarvittavat vakiot.
-- Kuvakaappauksia ei avattu.
+- Delta (L1-09 Periaate): lauseen "Energia säilyy." poisto ei jätä aukkoa; vakiolämpötila, lämmön kuluminen olomuodon muutokseen ja r:n merkitys selitetään edelleen.
+- Jäljelle jäävä lause "Lämpö otetaan keittolevyltä." on selkeä.

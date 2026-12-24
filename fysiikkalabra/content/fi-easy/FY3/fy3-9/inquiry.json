@@ -151,7 +151,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: vain tilavuus muuttuu",
-      "intro": "Testaa ennusteet 1 ja 3. Tilanmuutos on isoterminen, joten lämpötila pysyy $20\\,{}^\\circ\\text{C}$:ssa. Muuta vain tilavuutta. Kirjaa mittaus ainakin tilavuuksilla $50\\,\\text{ml}$, $25\\,\\text{ml}$ ja $100\\,\\text{ml}$. Taulukko näyttää tilavuuden millilitroina, kuten liukusäädin. Paine on pascaleina ($100\\,\\text{kPa} = 100\\,000\\,\\text{Pa}$). Tulo $pV$ on jouleina ($1\\,\\text{kPa} \\cdot 1\\,\\text{ml} = 0{,}001\\,\\text{J}$).",
+      "intro": "Testaa ennusteet 1 ja 3. Tilanmuutos on isoterminen, joten lämpötila pysyy $20\\,{}^\\circ\\text{C}$:ssa. Muuta vain tilavuutta. Kirjaa mittaus ainakin tilavuuksilla $50\\,\\text{ml}$, $25\\,\\text{ml}$ ja $100\\,\\text{ml}$. Kirjaa mittaukset simulaation alla olevalla painikkeella *Kirjaa*. Painike *Tallenna mittaus* lisää vain pisteen simulaation kuvaajaan. Taulukko näyttää tilavuuden millilitroina, kuten liukusäädin. Paine on pascaleina ($100\\,\\text{kPa} = 100\\,000\\,\\text{Pa}$). Tulo $pV$ on jouleina ($1\\,\\text{kPa} \\cdot 1\\,\\text{ml} = 0{,}001\\,\\text{J}$).",
       "initial": {
         "mode": "isoterminen",
         "Tc": 20,
@@ -194,7 +194,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: vain lämpötila muuttuu, paine pysyy samana",
-      "intro": "Testaa ennuste 2. Mäntä pääsee liikkumaan. Sen päällä oleva paino pitää paineen $100\\,\\text{kPa}$:ssa, joten tilanmuutos on isobaarinen. Muuta vain lämpötilaa. Kirjaa mittaus ainakin lämpötiloissa $20\\,{}^\\circ\\text{C}$ ja $80\\,{}^\\circ\\text{C}$, mielellään myös $150\\,{}^\\circ\\text{C}$ ja $-50\\,{}^\\circ\\text{C}$. Katso $(T, V)$-kuvaajasta, mihin kohtaan pisteiden kautta piirretty suora osuisi, jos sitä jatkettaisiin. Taulukko näyttää celsiuslämpötilan $\\theta$, jonka säädät, ja kelvinlämpötilan $T$. Se näyttää myös ilman tilavuuden millilitroina ja suhteen $V/T$ yksikössä ml/K.",
+      "intro": "Testaa ennuste 2. Mäntä pääsee liikkumaan. Sen päällä oleva paino pitää paineen $100\\,\\text{kPa}$:ssa, joten tilanmuutos on isobaarinen. Muuta vain lämpötilaa. Kirjaa mittaus ainakin lämpötiloissa $20\\,{}^\\circ\\text{C}$ ja $80\\,{}^\\circ\\text{C}$, mielellään myös $150\\,{}^\\circ\\text{C}$ ja $-50\\,{}^\\circ\\text{C}$. Kirjaa mittaukset simulaation alla olevalla painikkeella *Kirjaa*. Painike *Tallenna mittaus* lisää vain pisteen simulaation kuvaajaan. Punainen piste liikkuu $(T, V)$-kuvaajassa suoraa pitkin, kun muutat lämpötilaa. Mihin kohtaan katkoviiva jatkaa suoran? Mikä lämpötila siinä on? Taulukko näyttää celsiuslämpötilan $\\theta$, jonka säädät, ja kelvinlämpötilan $T$. Se näyttää myös ilman tilavuuden millilitroina ja suhteen $V/T$ yksikössä ml/K.",
       "initial": {
         "mode": "isobaarinen",
         "Tc": 20

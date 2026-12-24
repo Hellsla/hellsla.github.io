@@ -66,7 +66,7 @@ Merkinnät:
   <foreignObject x="290" y="5.5" width="306" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{vesi } 0{,}30\,\text{kg},\ 20\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="290" y="41.5" width="306" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{jää } 0{,}10\,\text{kg},\ {-10}\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="472" y="135.5" width="128" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{jäätä jää}$</div></foreignObject>
-  <foreignObject x="356" y="155.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$s\,m_\text{j}$</div></foreignObject>
+  <foreignObject x="260" y="235.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$s\,m_\text{j}$</div></foreignObject>
   <foreignObject x="472" y="295" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{lämmitys}$</div></foreignObject>
   <foreignObject x="130" y="145.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$25{,}1\,\text{kJ}$</div></foreignObject>
   <foreignObject x="330" y="83.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$35{,}5\,\text{kJ}$</div></foreignObject>
@@ -221,7 +221,7 @@ Kysytään myös lopputilan lämpötilaa $T$.
 
 <!-- vaihe -->
 
-**Periaate.** Energia säilyy. Kalorimetri ei ota lämpöä, eikä lämpöä karkaa ympäristöön. Siksi veden luovuttama lämpömäärä on yhtä suuri kuin jään vastaanottama. Jää lämpenee ensin $0\,{}^\circ\text{C}$:seen. Sitten se sulaa vakiolämpötilassa.
+**Periaate.** Kalorimetri ei ota lämpöä, eikä lämpöä karkaa ympäristöön. Energian säilymislain mukaan veden luovuttama lämpö on siis yhtä suuri kuin jään vastaanottama. Jää lämpenee ensin $0\,{}^\circ\text{C}$:seen. Sitten se sulaa vakiolämpötilassa.
 
 Lopuksi sulamisvesi lämpenee lopputilan lämpötilaan. Siksi on ensin tarkistettava, riittääkö veden luovuttama lämpö kaiken jään lämmittämiseen ja sulattamiseen. Jos riittää, jää sulaa kokonaan. Silloin lopputilan lämpötila ei ole alle $0\,{}^\circ\text{C}$:n.
 

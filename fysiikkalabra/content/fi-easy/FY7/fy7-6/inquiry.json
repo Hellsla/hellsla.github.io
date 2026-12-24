@@ -149,7 +149,7 @@
         },
         {
           "key": "lampo",
-          "label": "Q (mJ)"
+          "label": "Q (mJ)", "decimals": 1
         }
       ],
       "min": 3
@@ -195,7 +195,7 @@
         },
         {
           "key": "lampo",
-          "label": "Q (mJ)"
+          "label": "Q (mJ)", "decimals": 1
         }
       ],
       "min": 2

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e1b46c2fca213721
+CONTENT-HASH: d7231ca5554df4ae
 
 ## Blocking
 
 ## Polish
-- [Minor] koe-3 intro — "jonka sisällä aalto on voimakas kaukana raosta" is clear, but the sentence is long; optional split before "Katkoviivat". No change needed.
+- [Minor] figure "koysi" — the v-bar labels sit very close to the arrowheads (fixed end "ennen", free end "jälkeen"), without touching; uneven against the other two — next time the picture or label is redrawn, give all four the same gap.
+- [Minor] figure "koysi" — "ennen" and "jälkeen" start about 6–8 viewBox units from the left edge and the divider, under the 12-unit margin; nothing is clipped — widen the margin when the figure is redrawn.
 
 ## Checked
-- fy5-11-theory-1280-2: the ripple-tank photo with its changed caption ("heikompi, ja se heikkenee sivuille päin"). It reads fluently, the glossary terms fit, the layout beside the text survived, and nothing is clipped.
-- fy5-11-exp-koe-3-390-1: the changed koe-3 intro at 390 px, with the sim, controls and readout. The sentence reads well, the maths renders, and nothing overflows.
-- fy5-11-theory-1280-1: the surrounding theory page and figures.
-- Delta: only these two sentences changed. The figures and the sim code are as in round 1 (PASS).
+- Delta: own captures of figure "koysi" from the current preview page (fi-easy) at 360, 390 and 1280 px; 2x enlargement of fi 360.
+- All four v-bar labels clear of the arrowheads; "ennen"/"jälkeen" clear of arrows, divider and edge; no page overflow, KaTeX or script errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

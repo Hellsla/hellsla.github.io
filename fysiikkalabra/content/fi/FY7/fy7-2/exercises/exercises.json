@@ -244,7 +244,7 @@
       "choices": [
         {
           "text": "Magneettinen voima kiihdyttää hiukkasta jatkuvasti, joten vauhti kasvaa itsestään ja kierrosaika lyhenee.",
-          "feedback": "Magneettinen voima on kohtisuorassa nopeutta vastaan, joten se ei tee työtä eikä kiihdytä hiukkasta. Vauhti pysyy kentässä vakiona, ja kierrosaika ei lyhene, koska rata kasvaa vauhdin mukana."
+          "feedback": "Magneettinen voima on kohtisuorassa nopeutta vastaan, joten se ei tee työtä eikä muuta hiukkasen vauhtia, vaan kääntää vain nopeuden suuntaa. Vauhti pysyy kentässä vakiona, ja kierrosaika ei lyhene, koska rata kasvaa vauhdin mukana."
         },
         {
           "text": "Säde pienenee vauhdin kasvaessa, koska suurempi voima kaartaa rataa tiukemmin ja kehä lyhenee.",

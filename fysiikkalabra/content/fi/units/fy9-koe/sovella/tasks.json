@@ -511,7 +511,7 @@
      "text": "Yhdessä mittauksessa keittimessä on $0{,}500\\,\\text{kg}$ vettä, joka lämpenee $15{,}0\\,{}^\\circ\\text{C}$:sta $95{,}0\\,{}^\\circ\\text{C}$:een, ja energiamittari näyttää $0{,}054\\,\\text{kWh}$. Laske keittimen hyötysuhde.",
      "hints": [
       "Mikä on hyödyksi saatu ja mikä kulutettu energia tässä mittauksessa, ja mistä kumpikin saadaan?",
-      "$\\eta = \\dfrac{Q}{E}$, jossa veden lämpenemiseen tarvittava energia on $Q = cm\\Delta T$ ja $c = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
+      "$\\eta = \\dfrac{Q}{E}$, jossa veden lämpenemiseen tarvittava energia on $Q = cm\\Delta T$. Veden ominaislämpökapasiteetti on $c = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "Energiamittari näyttää kilowattitunteina. Muunna lukema jouleiksi ennen jakamista: $1\\,\\text{kWh} = 3{,}6\\cdot 10^{6}\\,\\text{J}$."
      ],
      "answer": {

@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7a95ac8e8202bcb7
-none
+CONTENT-HASH: 7199a38f1d6714dd
 
 ## Blocking
-(none)
+none
 
 ## Polish
-- solutions.md common-period task, Kaava — `\quad (\text{pienin kokonaisluku }k)` is a hand-placed spacing and an aside inside the chain; put the condition in Periaate or on its own row.
-- solutions.md one-step tasks (f = 1/T, T = 1/f) — the symbolic rows are trivial but correct; no change needed.
+- content/fi-easy/FY5/fy5-7/exercises/exercises.json:190 — 'Vertaa sinifunktion lausekkeeseen' lacks an object — 'Vertaa sitä sinifunktion lausekkeeseen'.
 
 ## Checked
-- Kaava steps now start from the defining relation (f = 1/T, t = nT, t_6 = 6T, d_max − d_min = 2A) and simplify to the asked quantity before Sijoitus.
-- The pendulum timing tasks (ten oscillations, the five-crossing count) show how the number of periods in the measured time gives T before f = 1/T.
-- The amplitude-half task writes x = A sin(2πt/T), sets x = A/2, and solves to t = T/12 row by row; A visibly cancels.
-- Offset-and-amplitude task derives D and A from d_max = D + A and d_min = D − A.
-- Sijoitus, answers and tolerances unchanged; substitution uses the last symbolic form.
-- Paragraph splits in Mallivastaus, Periaate and Vastaus shorten long blocks without losing a step.
-- Finnish unchanged and correct.
+- Scope: changes since the passed version only; unchanged tasks not re-read, although the regenerated packet says full (a figure changed).
+- L2-06 b now asks to divide half the range by ten; it matches the solution (0,03 s).
+- l1-kuvaaja rendered at 360 px: axis labels -2 to 3 match the corrected description; no answer added.
+- B typeset as a symbol; solution wording changes are consistent.

@@ -1,23 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 23608905e7361515
+CONTENT-HASH: 35b55428254a0176
 
 ## Blocking
 
 ## Polish
-- lesson.md "Kaavan voi perustella ympyräliikkeen avulla" — kappale on tiivis ja vaatii normaalikiihtyvyyden komponentin päättelyn, ja siinä on neljä askelta yhdessä virkkeistössä. Jaa se kolmeen lyhyyeen lauseryhmään tai merkitse valinnaiseksi (tavoite on vain T = 2π√(m/k)).
-- lesson.md "Alle 10° heilahduksilla ero on alle 0,2 %" — taulukossa 10°:n kohdalla suhde on 1,002 eli täsmälleen 0,2 %. Korjaus: "enintään 10° heilahduksilla ero on enintään 0,2 %".
-- fy5-9-lab-1280.png — simulaation oikeassa yläkulmassa koko ruudun painike peittää osan merkinnästä "n = 0". Siirrä painike tai merkintä.
-- inquiry.json epavarmuus — vaihtoehto "Sama 0,02 s" sekoittaa 10 jakson mittauksen oikean arvon (0,02 s) ja väärän perustelun; vaihda luku esim. "Sama kuin kymmenen jakson mittauksessa, koska kello ja mittaaja ovat samat."
-- inquiry.json koe-4 — kysymys "kuinka moninkertaiseksi" on vain intro-tekstissä eikä tarkistettava kohta; johtopäätös kattaa sen, mutta pieni valinta (kuten koe-2:ssa) tekisi sen näkyväksi. Työmäärä on muutenkin täysi: neljä koetta, valinnaisia ja 20 tehtävää.
+- lesson.md:90 — the circle-shadow derivation is a geometric argument with no figure, and "Kappale" switches from the oscillator to a circling body — add a small figure (circle, shadow, $a_\text{n}$ and its component) and begin "Ajatellaan toinen kappale, joka kiertää tasaisesti ympyrää...".
+- inquiry.json:449 — the last sentence of the measurement text nearly answers "Miksi kymmenen jaksoa?" below it — delete "Kun mitataan kymmenen jaksoa, sama epävarmuus jakautuu kymmenelle jaksolle."
+- inquiry.json:475 — the hour is heavy (two predictions, four experiments, measurement, uncertainty item, transfer) — add "optional": true to "epavarmuus".
+- inquiry.json:103 — spring arrows and the graph's $x$-axis rescale with the settings (±10 cm becomes ±20 cm), so a doubled amplitude looks unchanged; only a closed box mentions the arrows — keep one fixed scale in the simulation.
+- lesson.md:246 — "Kolmas virhe on sekoittaa jakso puolikkaaseen." — "Kolmas virhe on sekoittaa koko jakso ja puoli jaksoa."
 
 ## Checked
-- Opening question (mikä määrää jaksonajan, mikä ei) answered by experiments, conclusion and the reflect item on swing and bird toy; goals of the slot (T-kaavat, energia, heilurin mittaus, vaimeneminen valinnainen) all met, nothing extra.
-- Predictions 1 and 2 are arguable before evidence; wrong options have misconception-repairing feedback gated after commitment; koe-1 to koe-4 lock controls and vary exactly one parameter, so each can refute its prediction (T values 0,993 / 2,010 match formulas).
-- Simulation (390 and 1280 px): legible, energy bar, F red / v blue / a orange, model assumptions behind named boxes; wide layout puts sim beside experiments.
-- Figure 9 (kuvaaja-k): needed to answer, peaks readable at 0, 0,40, 0,80 s; description gives data without answer.
-- Worked example staged one step per stage, with units and sanity check; not repeated in exercises (siirto uses astronaut chair, new context).
-- Measurement task (10T, uncertainty) fulfils the experimental goal; hints and mistake values are realistic; solutions followable.
-- Numbers checked: 0,49 s; 61,69 N/m; 9,83 m/s2; 73,76 kg; 2,06 s.
-- Finnish: terms match glossary; case after number+unit fine; reading level suits fi-easy.
-- Exit ticket tests the core idea (k and T; where a and v peak).
-- Exercise set not judged (reviewed apart).
+- Read the whole full packet (lines 1–1069): lesson, inquiry, exit ticket, sim spec.
+- Captures: contact sheet 1, koe 3 and Esimerkit parts 2–3 at 390 px; ran the spring at amplitude 0.20 m in the preview. Exercises not judged.
+- Path from harmonic force to motion, both period formulas and energy is followable; slot goals covered, including measurement with uncertainty; Miksi answered.
+- Predictions precede evidence; period readouts refute every wrong option.
+- Experiments lock controlled variables; the conclusion compares spring and pendulum.
+- Theory figures are legible and follow the experiments; damping is optional.
+- Worked example is staged with symbolic solution and check.
+- Numeric tasks' mistake values match the named errors; the check graph is readable on a phone.
+- Checks and exit ticket test dependence, acceleration and speed.

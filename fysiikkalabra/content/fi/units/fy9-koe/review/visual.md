@@ -1,17 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 87f7632c047e30e2
+CONTENT-HASH: b379df92e5b62ea3
+
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- [Minor] sovella, kertaustestin otsikko (teoria-390-06) — otsikko "Lähtötasotesti", mutta teksti alla ja oppimistavoite puhuvat kertaustestistä, ja Ennustassa on jo "Lähtötaso 1–6" — NYT "Lähtötasotesti", UUSI "Kertaustesti".
+- [Minor] fy9-koe-s2-graph (tehtavat-390-05) — pistemerkinnät (20 px) ovat puhelimella noin 10 px; suora on yhtenäinen myös mitatun alueen ulkopuolella (0–0,2 m); "suoralta luetut" renkaat osuvat mittauspisteisiin — merkinnät 24 px, ekstrapolaatio katkoviivalla.
+- [Minor] inquiry.json, Vastaus B (teoria-390-02) — yksi luettelokohta on pelkkä kaavalaatikko, ja luettelomerkki jää irralleen — lisää alkuun "Voima:" kuten "Muunnos:" ja "Sijoitus:".
+- [Minor] kuva steps (teoria-390-04) — harmaat selitteet ovat puhelimella pieniä (noin 11 px) — suurempi koko tai muste-väri.
 
 ## Checked
-- Delta 7ab19d66..f4a2cd24. Kieli fi; vertailtu muuttuneet rivit fi-lähteeseen.
-- Tekstit: konstantaanilangan resistanssiväli $0{,}5$–$3\,\Omega$ sekä ratkaisussa että pisteytysperusteessa; lauseet yhtäpitävät.
-- Muutokset katselmoitu lähdetekstistä (sivua ei rakennettu eikä niistä otettu kuvakaappauksia); merkinnät, desimaalierotin, oikeinkirjoitus ja JSON kunnossa.
-- Toinen delta f4a2cd24..0b27a439, vain lähdetekstistä (ei renderöintiä): konstantaanilangan sanamuoto ”suurempi kuin kosketusresistanssi” ratkaisussa ja pisteytyksessä; kieli, välit, merkinnät ja JSON kunnossa.
+- full review; kuvat-390-1, kuvat-1280-1 (kaikki viisi kuvaa ja kaaviota)
+- teoria-390-01–07, 10, 12, 14, 17, 20, 22, 24, 26, 29, 31
+- tehtavat-390-01, 02, 04, 05, 08, 11, 12; contact-1, 6, 9
+- Ei avattu: muut teoria- ja tehtavat-koosteet, muut contact-arkit, 1280 px:n kaappaukset täysikokoisina.
+- Delta 2026-12-23: s4 b:n vihje 2 diffistä ja renderöitynä 390 px: ”ja” ei enää jää pois; muuta ei muuttunut.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

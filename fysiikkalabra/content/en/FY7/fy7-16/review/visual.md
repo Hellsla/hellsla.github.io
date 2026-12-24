@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 03ef08d6cc4a9be2
+CONTENT-HASH: ec085371f7ca83fb
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] sim canvas (390 px, small z) — the "phone" and "receiver coil" labels sit over field lines and the glow makes them slightly busier; this was already so before the change — optional label backing.
+- [Minor] inquiry.json, koe-1 solution, Reasonableness (carried): NYT "In the picture on each side of the centre line six field lines pass through the receiver at 3 mm and only one at 20 mm" -> UUSI "In the picture, six field lines on each side of the centre line pass through the receiver at $3\,\text{mm}$ and only one at $20\,\text{mm}$".
 
 ## Checked
-- Opened en sim-390 and sim-1280; Finnish extras ennen/jalkeen for before/after; delta covers only drawing code in sim.js (gradients, glow, shadow, copper wires): geometry, positions, labels and colours unchanged; labels, readout and sliders intact; field lines, wires and graph point stay distinct and legible at 390 and 1280 px.
+- en-16-sim-locked-390 (after Aseta alkutila, koe-1): share line gone, so the answer is not shown; flux, voltage and locked slider intact.
+- en-16-sol: trimmed solution renders, no KaTeX errors.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c94095de4450cf29
+CONTENT-HASH: 82e27ba60cba53dd
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:110 — the caption says the particles hit "happi- ja typpiatomeihin"; at auroral heights nitrogen is mostly molecules (the green light in the photo is from oxygen atoms), and the solution of fy7-2-L2-10 says "atomeihin ja molekyyleihin" — "happiatomeihin ja typpimolekyyleihin" (C, the Finnish lesson has the same wording).
+None.
 
 ## Checked
-- Prior knowledge split into two items: $F = |q|E$ and $W = |q|U$ stay right, each with its own chapter.
-- New sentence "Kierrosaika on radan pituus jaettuna vauhdilla": $T = 2\pi r/v$, right for uniform circular motion.
-- Alt text of the electron-beam picture (electron gun added): no physics changed.
-- The parts marked as approved by the teacher (figures, meta, prior) carry no diff in the packet and were not judged.
-- Delta review; hash identical at the start and the end.
+- Delta review: only the diff (one sentence in lesson.md, feedback text in inquiry.json) was judged; the rest stands as approved earlier.
+- The blocking finding of the previous report (lesson.md:338) is fixed.
+- lesson.md:338: the misconception is now that the field increases the speed. That is really false for a magnetic field, and the correction after it (perpendicular force, no work, speed unchanged) answers it. The normal acceleration is no longer denied anywhere in the lesson.
+- inquiry.json:328: 4.57 cm · √2 = 6.463 cm, which rounds to 6.46 cm. The equality is now right, and it agrees with the radius computed from the task data (6.463 cm; without the factor ½ 4.570 cm).
+- The rest of the diff since the last PASS (first goal; feedback of the option "the speed decreases") was judged in the previous round and is right: a perpendicular force changes the direction, not the speed.
+- Hash identical at the start and the end.

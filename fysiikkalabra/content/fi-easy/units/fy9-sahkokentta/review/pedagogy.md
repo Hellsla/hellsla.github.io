@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: eb9b3a1358908d31
+CONTENT-HASH: 219131d45f16920c
 
-Delta review of the merge of two FY9 change sets (23.12.2026); only their combination is judged, the rest is not re-judged.
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+none
 
 ## Polish
-None.
+none
 
 ## Checked
-- Capacitance task s3: reading points (0,40; 164) and (0,90; 341), slope 354, intercept 22 pF and 8,9 agree in graph, solution and rubric; 8,8 is also accepted.
-- Capacitor energy written W in the recognition chart and theory, consistent with the text beside the plates.
-- Both change sets present (every added line survives); figures match figures.py.
+s3 c–d: lukupisteet (0,40; 164) ja (0,90; 341) ovat suoralla mittauspisteiden välissä (vihjeen "ei mittauspisteitä" mukaisesti). Laskettu: k = 177/0,50 = 354,0 pF·mm, ε0 = 8,85 → 8,9 · 10⁻¹² F/m, b = 22,4 pF. Pisteytys, tarkistusarvot (toleranssi suhteellinen, 8,8 kelpaa) ja "Hyväksytään myös" (353,7 → 8,8) ovat keskenään ristiriidattomat; vanhoja lukuja (93, 376, 353,8, 22,2, 8,84) ei jäänyt jaksoon. Kuvaaja renderöity omassa testisivussa (fi, noin 340 px, ei valmis sivu): laput eivät peitä pisteitä. Aiemmasta deltasta: k:n sovitus tehtävän taulukosta 353,73 pF·mm, teacher.md:n kuvaviittaukset luettavia. fi-easy vastaa fi-lähdettä muutetuilla riveillä (pisteet, luvut, kysymyksen merkitys).

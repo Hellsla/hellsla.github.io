@@ -327,7 +327,7 @@ Yhteensä $Q = 21{,}32 \cdot 10^{9}\,\text{J}$, ja teho $P = \dfrac{21{,}32 \cdo
 ## fy3-16-L1-09
 **Annettu:** veden massa $m = 0{,}30\,\text{kg}$, lämpötila $100\,{}^\circ\text{C}$. Taulukosta (MAFY-taulukko, aineiden olomuodon muutokset, vesi) $r = 2260\,\text{kJ/kg}$.
 **Kysytty:** höyrystymiseen sitoutuva lämpö $Q$ kilojouleina
-**Periaate:** Vesi on jo kiehumispisteessä. Siksi sen lämpötila ei muutu. Kaikki lämpö kuluu olomuodon muutokseen. Ominaishöyrystymislämpö $r$ kertoo, kuinka paljon lämpöä tarvitaan yhden kilogramman höyrystämiseen. Lämpö otetaan keittolevyltä. Energia säilyy.
+**Periaate:** Vesi on jo kiehumispisteessä. Siksi sen lämpötila ei muutu. Kaikki lämpö kuluu olomuodon muutokseen. Ominaishöyrystymislämpö $r$ kertoo, kuinka paljon lämpöä tarvitaan yhden kilogramman höyrystämiseen. Lämpö otetaan keittolevyltä.
 **Kaava:** $Q = rm$
 **Muunnokset:** Ei tarvita. Luku $r$ on yksikössä $\text{kJ/kg}$ ja massa on kilogrammoina. Tulos tulee suoraan kilojouleina.
 **Sijoitus:** $Q = 2260\,\dfrac{\text{kJ}}{\text{kg}} \cdot 0{,}30\,\text{kg} = 678\,\text{kJ}$
@@ -349,7 +349,7 @@ $$
 **Muunnokset:** Lämpötilan muutos on yhtä suuri celsiusasteina ja kelvineinä, $\Delta T = 40\,\text{K}$. Teho $\text{W}$ kertaa aika $\text{s}$ on jouleina. Muita muunnoksia ei tarvita.
 **Sijoitus:** $c = \dfrac{400\,\text{W} \cdot 180\,\text{s}}{2{,}0\,\text{kg} \cdot 40\,\text{K}} = \dfrac{72\,000\,\text{J}}{80\,\text{kg}\cdot\text{K}} = 900\,\dfrac{\text{J}}{\text{kg}\cdot\text{K}}$
 **Vastaus:** $c \approx 900\,\text{J/(kg}\cdot\text{K)}$. Vastaus annetaan kahdella merkitsevällä numerolla, kuten massa $2{,}0\,\text{kg}$.
-**Järkevyys:** Arvo on metallille tyypillinen. Se vastaa alumiinin ominaislämpökapasiteettia $900\,\text{J/(kg}\cdot\text{K)}$. Se on selvästi pienempi kuin veden $4190\,\text{J/(kg}\cdot\text{K)}$. Metalleilla näin onkin. Oletus häviöttömyydestä tekee todellisesta arvosta hieman pienemmän.
+**Järkevyys:** Arvo on metallille tyypillinen. Se vastaa alumiinin ominaislämpökapasiteettia $900\,\text{J/(kg}\cdot\text{K)}$. Se on selvästi pienempi kuin veden $4190\,\text{J/(kg}\cdot\text{K)}$. Metalleilla näin onkin. Häviöitä ei otettu huomioon, joten todellinen arvo on hieman laskettua pienempi.
 
 ## fy3-16-L2-10
 **Annettu:** jään massa $m = 0{,}60\,\text{kg}$, alkulämpötila $-16\,{}^\circ\text{C}$ ja siirtyvä teho $P = 25\,\text{W}$. Kuvaajasta luettuna kaiken jään sulaminen vaatii energian $Q$.

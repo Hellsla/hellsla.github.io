@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c20352cb9b8b18de
-SCOPE: delta added-exercise from 5479add3843adb41 base 16be6589b711
+CONTENT-HASH: 9d5a6a7b5094f2ea
 
 ## Blocking
-(none)
+none
 
 ## Polish
-- solutions.md (fy5-14-L1-11) — the stray blank line before "The factor 1.7 is below 3" is outside the aligned block; keep the sentence in the paragraph after the block.
+- content/en/FY5/fy5-14/exercises/solutions.md:278 — part b) gives the difference as 1.4 cm while part a) and the answer box give 1.44 cm — use one value, or say that b) rounds it.
 
 ## Checked
-- Level 1 fits: one formula and a kilo prefix; no repeat of other exercises.
-- Distractors are real errors (T taken as λ, kilo = 10^4, kilo forgotten); numbers verified (5·10^-4 s, 1.7·10^-2 m, 1.7·10^2 m).
-- Feedback explains the cause of each error, not only the answer.
-- Solution: principle, symbols, conversion, estimate, exact calculation and reasonableness.
+- Delta only; no captures needed.
+- L2-09: the box now asks for the wavelength difference; text, answer 1.44 cm, unit, Find, Formula, Conversions, Substitution and Answer agree.
+- L2-09: a student subtracting the rounded wavelengths (1.4 cm) is inside the 3 % tolerance.
+- L1-01: the reasonableness text quantifies the hand-timing uncertainty and fits the task's timing app.
+- The "exact" flags change no task wording or answer.

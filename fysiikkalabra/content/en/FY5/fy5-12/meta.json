@@ -21,5 +21,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-aaltoliikkeen-perusyhtalo": "The wavelength follows from speed and frequency: $v = f\\lambda$.",
+    "card:fy5-diffraktio": "From a narrow gap a wave spreads in curved wavefronts, that is, it diffracts."
+  }
 }

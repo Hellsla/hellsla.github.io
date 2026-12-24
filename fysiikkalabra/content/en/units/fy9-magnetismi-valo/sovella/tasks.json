@@ -2365,7 +2365,7 @@
           "text": "How many turns does the secondary coil have when the transformer is assumed to be ideal with respect to the voltages?",
           "hints": [
             "Which quantity in a transformer follows the ratio of the turns?",
-            "The voltages of a transformer are like the numbers of turns: $\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1}$."
+            "The ratio of the voltages of a transformer equals the ratio of the numbers of turns: $\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1}$."
           ],
           "answer": {
             "value": 100,

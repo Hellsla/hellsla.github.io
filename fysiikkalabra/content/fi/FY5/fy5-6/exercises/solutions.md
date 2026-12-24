@@ -103,8 +103,8 @@
 **Kysytty:** ratanopeuden muutos $\Delta v = v_2 - v_1$ metreinä sekunnissa
 **Periaate:** Rata pysyy lähes ympyränä koko ajan, joten kummallakin korkeudella ratanopeus on ympyräradan nopeus, jonka gravitaatio määrää. Jarrutus madaltaa rataa, ja alempana ympyräradan nopeus on suurempi, joten asema päätyy liikkumaan nopeammin.
 **Kaava:** $$\begin{aligned} \Sigma F &= m a_\text{n} \\ \gamma\dfrac{Mm}{r^2} &= m\dfrac{v^2}{r} \\ v &= \sqrt{\dfrac{\gamma M}{r}} \\ \Delta v &= v_2 - v_1 \\ v_1 &= \sqrt{\dfrac{\gamma M}{R + h_1}} \\ v_2 &= \sqrt{\dfrac{\gamma M}{R + h_2}} \end{aligned}$$
-**Muunnokset:** $r_1 = 6771\,\text{km} = 6{,}771 \cdot 10^{6}\,\text{m}$, $r_2 = 6769\,\text{km} = 6{,}769 \cdot 10^{6}\,\text{m}$, ja $\gamma M = 3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. Kaksi nopeutta on lähes yhtä suuria ja niiden erotus on vain noin yksi metri sekunnissa, joten välituloksia ei pyöristetä ennen vähennystä: nopeudet lasketaan kahden desimaalin tarkkuudella ja vähennetään vasta sitten.
-**Sijoitus:** $v_1 = \sqrt{\dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6{,}771 \cdot 10^{6}\,\text{m}}} = 7671{,}03\,\text{m/s}$, $v_2 = \sqrt{\dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6{,}769 \cdot 10^{6}\,\text{m}}} = 7672{,}17\,\text{m/s}$, joten $\Delta v = 7672{,}17\,\text{m/s} - 7671{,}03\,\text{m/s} = 1{,}13\,\text{m/s}$
+**Muunnokset:** $r_1 = 6771\,\text{km} = 6{,}771 \cdot 10^{6}\,\text{m}$, $r_2 = 6769\,\text{km} = 6{,}769 \cdot 10^{6}\,\text{m}$, ja $\gamma M = 3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. Kaksi nopeutta on lähes yhtä suuria ja niiden erotus on vain noin yksi metri sekunnissa, joten välituloksia ei pyöristetä ennen vähennystä: nopeudet lasketaan kolmen desimaalin tarkkuudella ja vähennetään vasta sitten.
+**Sijoitus:** $v_1 = \sqrt{\dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6{,}771 \cdot 10^{6}\,\text{m}}} = 7671{,}033\,\text{m/s}$, $v_2 = \sqrt{\dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6{,}769 \cdot 10^{6}\,\text{m}}} = 7672{,}166\,\text{m/s}$, joten $\Delta v = 7672{,}166\,\text{m/s} - 7671{,}033\,\text{m/s} = 1{,}133\,\text{m/s}$
 **Vastaus:** Ratanopeus kasvaa noin $1{,}13\,\text{m/s}$. Kolme merkitsevää numeroa kuten Maan massassa $5{,}97 \cdot 10^{24}\,\text{kg}$: korkeudet käsitellään tässä mallin tarkkoina arvoina, koska tehtävä ei anna niille mittausepävarmuutta. Kilometrin tarkkuudella mitattujen korkeuksien erotuksessa $2\,\text{km}$ olisi vain yksi merkitsevä numero, ja tulos olisi noin $1\,\text{m/s}$.
 **Järkevyys:** Säde pienenee vain $2\,\text{km}$ eli noin $0{,}03\,\%$, joten nopeuden muutos on pieni: $1{,}13\,\text{m/s}$ on noin $0{,}015\,\%$ nopeudesta $7671\,\text{m/s}$, mikä sopii niin pieneen säteen muutokseen. Etumerkki on positiivinen, vaikka ilma jarruttaa: rata madaltuu, ja alempana gravitaatio vaatii suuremman nopeuden.
 
@@ -120,8 +120,8 @@
 
 ## fy5-6-L1-06
 **Kysytty:** miksi astronautti leijuu avaruusasemalla, vaikka Maan gravitaatio vaikuttaa häneen.
-**Periaate:** Aseman korkeudella etäisyys Maan keskipisteestä on noin $6\,\%$ suurempi kuin maanpinnalla, joten gravitaatiovoima on edelleen noin $88\,\%$ maanpinnan arvosta. Asema ja astronautti liikkuvat vain gravitaation varassa samalla kiihtyvyydellä, eli ne putoavat vapaasti. Painottomuus tarkoittaa tukivoiman puuttumista, ei gravitaation puuttumista.
-**Mallivastaus:** Astronautti ja asema putoavat vapaasti samalla kiihtyvyydellä, joten asema ei työnnä astronauttia tukivoimalla. Hän leijuu aseman sisällä, vaikka gravitaatiovoima vaikuttaa häneen. Vaihtoehto, jonka mukaan gravitaatio on korkeudella lähes olematon, on väärä, koska voima on yhä noin $88\,\%$ maanpinnan arvosta.
+**Periaate:** Aseman korkeudella etäisyys Maan keskipisteestä on noin $6\,\%$ suurempi kuin maanpinnalla, joten gravitaatiovoima on edelleen noin $89\,\%$ maanpinnan arvosta. Asema ja astronautti liikkuvat vain gravitaation varassa samalla kiihtyvyydellä, eli ne putoavat vapaasti. Painottomuus tarkoittaa tukivoiman puuttumista, ei gravitaation puuttumista.
+**Mallivastaus:** Astronautti ja asema putoavat vapaasti samalla kiihtyvyydellä, joten asema ei työnnä astronauttia tukivoimalla. Hän leijuu aseman sisällä, vaikka gravitaatiovoima vaikuttaa häneen. Vaihtoehto, jonka mukaan gravitaatio on korkeudella lähes olematon, on väärä, koska voima on yhä noin $89\,\%$ maanpinnan arvosta.
 
 Keskipakovoima ei ole voima, joka vaikuttaa astronauttiin inertiaalikoordinaatistossa, joten sitä ei tarvita selitykseen: gravitaatio on ainoa voima ja se on ympyräliikkeen kokonaisvoima, joten voimat eivät kumoa toisiaan. Vaihtoehto, jonka mukaan vauhti poistaa gravitaation vaikutuksen, on väärä: suuri sivuttaisvauhti ei kumoa gravitaatiota, vaan se saa aseman putoamaan koko ajan Maan ohi.
 
@@ -173,7 +173,7 @@ Keskipakovoima ei ole voima, joka vaikuttaa astronauttiin inertiaalikoordinaatis
 **Muunnokset:** $r = 6371\,\text{km} + 800\,\text{km} = 7171\,\text{km} = 7{,}171 \cdot 10^{6}\,\text{m}$; lopuksi $1\,\text{km/s} = 1000\,\text{m/s}$.
 **Sijoitus:** $\gamma M = 3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. a) $F_1 = \dfrac{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 500\,\text{kg}}{(7{,}171 \cdot 10^{6}\,\text{m})^2} = 3874\,\text{N}$ ja $F_2 = \dfrac{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 2000\,\text{kg}}{(7{,}171 \cdot 10^{6}\,\text{m})^2} = 15\,496\,\text{N}$. b) $v = \sqrt{\dfrac{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{7{,}171 \cdot 10^{6}\,\text{m}}} = 7454\,\text{m/s} = 7{,}454\,\text{km/s}$
 **Vastaus:** raskaamman satelliitin ratanopeus on $7{,}45\,\text{km/s}$, kolme merkitsevää numeroa kuten Maan massassa. Voimat ovat $3{,}87\,\text{kN}$ ja $15{,}5\,\text{kN}$, ja voima on neljä kertaa suurempi raskaammalla. Virhe: oppilas ottaa huomioon vain voiman kasvun mutta ei sitä, että myös kiihdytettävä massa kasvaa nelinkertaiseksi. Kevyen satelliitin ratanopeus on sama $7{,}45\,\text{km/s}$.
-**Järkevyys:** Voima ja ympyräliike täsmäävät: $\tfrac{m v^2}{r} = \tfrac{2000\,\text{kg} \cdot (7454\,\text{m/s})^2}{7{,}171 \cdot 10^{6}\,\text{m}} = 15\,496\,\text{N}$, sama kuin $F_2$. ISS kiertää $400\,\text{km}$:n korkeudella nopeudella $7{,}66\,\text{km/s}$, ja $800\,\text{km}$:n korkeudella nopeuden pitääkin olla hieman pienempi.
+**Järkevyys:** Voima ja ympyräliike täsmäävät: $\tfrac{m v^2}{r} = \tfrac{2000\,\text{kg} \cdot (7454\,\text{m/s})^2}{7{,}171 \cdot 10^{6}\,\text{m}} = 15\,496\,\text{N}$, sama kuin $F_2$. ISS kiertää $400\,\text{km}$:n korkeudella nopeudella $7{,}67\,\text{km/s}$, ja $800\,\text{km}$:n korkeudella nopeuden pitääkin olla hieman pienempi.
 
 ## fy5-6-L3-04
 **Annettu:** taulukosta $r$ ja $T$ planeetoille b, c, d ja e, $\gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$; tähden massa tuntematon
@@ -296,7 +296,7 @@ $$
 
 Kohta c): aineisto tukee lakia, sillä viiden planeetan pisteet ovat samalla origon kautta kulkevalla suoralla, vaikka $a^3$ kasvaa Merkuriuksesta Jupiteriin yli $2000$-kertaiseksi. Viisi planeettaa ei silti todista lakia yleisesti.
 
-NASAn arvoilla suhde $\tfrac{T^2}{a^3}$ pysyy samana noin $0{,}2\,\%$:n tarkkuudella Merkuriuksesta Marsiin ja Jupiteriin, ja viiden planeetan taulukossa suhteet eroavat toisistaan alle $0{,}4\,\%$. Uloimmilla planeetoilla poikkeama on suurempi: Uranuksen suhde on noin $0{,}3\,\%$, Saturnuksen noin $1{,}3\,\%$ ja Neptunuksen noin $2{,}5\,\%$ Maan arvoa pienempi.
+NASAn arvoilla suhde $\tfrac{T^2}{a^3}$ pysyy samana noin $0{,}2\,\%$:n tarkkuudella Merkuriuksesta Marsiin ja Jupiteriin, ja viiden planeetan taulukossa suhteet eroavat toisistaan alle $0{,}4\,\%$. Uloimmilla planeetoilla taulukon luvuista laskettu suhde poikkeaa enemmän, Neptunuksella noin $2{,}5\,\%$. Se ei ole poikkeama Keplerin laista: näillä planeetoilla taulukon keskietäisyys ja kiertoaika eivät vastaa tarkasti toisiaan.
 
 Kohta d): NASAn arvo on $687{,}0\,\text{d}$, joten ero on $0{,}1\,\text{d}$ eli noin $0{,}02\,\%$.
 

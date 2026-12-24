@@ -88,10 +88,10 @@ def piston_work():
     f.rect(x0 - 6, top - 6, 458, 6, ALUMINIUM, INK, 2.5)
     f.rect(x0 - 6, bot, 458, 6, ALUMINIUM, INK, 2.5)
     f.rect(p2 - 7, top + 1, 14, bot - top - 2, IRON, INK, 2.5)
-    f.arrow(p2 + 9, 130, 536, 130, HOT, 5, 22)                                       # a force is red (teacher 2026-11-11)
-    f.tex(478, 100, r"F = pA", "middle", HOT)
+    f.arrow(300, 142, p2 - 7, 142, HOT, 5, 22)                                       # a force is red (teacher 2026-11-11)
+    f.tex(350, 171, r"F = pA", "middle", HOT, bg=True)
     f.tex(180, 130, r"\text{kaasu},\ p", "middle")
-    f.tex(335, 130, r"\Delta V", "middle", bg=True)
+    f.tex(335, 100, r"\Delta V", "middle", bg=True)
     # A: the piston's area, as the height of the cylinder
     f.arrow(76, 130, 76, top + 1, INK, 2, 12); f.arrow(76, 130, 76, bot - 1, INK, 2, 12)
     f.tex(66, 130, r"A", "end", bg=True)

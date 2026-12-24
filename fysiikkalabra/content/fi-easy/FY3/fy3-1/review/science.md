@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: a774e6ab3ae9b754
+CONTENT-HASH: 861e966bb618aa24
 
 ## Blocking
 None.
 
 ## Polish
-- lessons/FY3/fy3-1/sim-spec.md:1 — the specification still asks for "massa (sama kaikkialla)" in the readout, which the simulation no longer shows — update the specification (not student text).
+- lesson.md:89 — "Kuun vuorovaikutus on heikompi" names one party only — "Kuun ja astronautin välinen vuorovaikutus" (repeated from the previous report).
 
 ## Checked
-- Full review of the regenerated packet. The latest edit removes a parenthesis from the prior-knowledge row in inquiry.json; no physics changed.
-- Force as the measure of an interaction, mass against weight, and G = mg with its place-dependent g agree in theory, summary, options, feedback and exit ticket. Nothing from FY4 is used.
-- Recomputed: 72.7 N and 8.8 m/s², and the mistake values 19.44, 117.72, 7.41 and 44.9.
-- Spring stretch, 98.1 N, 294 N, 248 N and the exit-ticket weights agree.
-- Simulation run in Chromium with its own code and the plain Finnish strings, outside the built page (the page build was too slow to wait for); no script errors. 10 kg gives 16.2, 37.1, 98.1 and 248 N on the Moon, Mars, Earth and Jupiter.
-- The readout no longer reveals before the experiment that mass stays the same.
-- The hash changed during the review because of that edit; this report is for the new version, and its hash was the same after the last check.
+- Delta review: read the packet, the changed `howto` and exp-1 `intro` with their neighbours, the formula section and most of sim.js. The rest of the lesson was not reread, and its unchanged exercises and checks were not recomputed.
+- The lesson was edited during this review: the packet's version said 70 N in `howto`, which was wrong; the version judged here says 20 N. That number is the only difference between the two (git diff), so the review was redone for it alone.
+- "Below 20 N not to scale" is right: only the 3 px floor (sim.js:112) breaks the proportion, at 3 · 750 N/110 = 20.5 N. Drawn lengths in the browser: 16.2 N → 3.00 px (floor), 22.3 N → 3.26 px, 37.1 N → 5.44 px, 98.1 N → 14.39 px, 744 N → 109.12 px; from 22.3 N up all 0.1467 px/N.
+- Simulation run on the built Finnish page (its sim.js is identical to the lesson's; the languages share it) at 12 settings, 1–30 kg on all four bodies: G = mg right at all of them.
+- "The bar height does not change": true; bars stay 14.4, 32.9, 87.0 and 220 px at every mass, because the scale is m · 24.8 m/s².
+- "Read the weight above the bar": each bar has its value above it (98.1 N at 10 kg on Earth in the capture).
+- exp-1 still locks the body, varies the mass and records G; 10, 20 and 30 kg lie on the slider.
+- Force meter figure's new alt text (G on the left, 2G on the right, twice as long) agrees with the figure. The other lesson.md change ("yksikköineen") is wording only.
+- Hash the same before and after writing this final version.

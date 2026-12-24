@@ -178,13 +178,13 @@
     {
       "id": "fy7-1-L2-02",
       "level": 2,
-      "text": "The magnetometer application of a smartphone shows the components of the Earth's magnetic field $B_x = 12\\,\\mu\\text{T}$, $B_y = -5.0\\,\\mu\\text{T}$ and $B_z = -48\\,\\mu\\text{T}$. The components are perpendicular to each other. What is the magnetic flux density of the Earth's magnetic field in microtesla?",
-      "answer": 49.7,
+      "text": "The magnetometer application of a smartphone shows the components of the Earth's magnetic field $B_x = 12\\,\\mu\\text{T}$, $B_y = -18\\,\\mu\\text{T}$ and $B_z = -48\\,\\mu\\text{T}$. The components are perpendicular to each other. What is the magnetic flux density of the Earth's magnetic field in microtesla?",
+      "answer": 52.65,
       "unit": "µT",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 65, "feedback": "You added the magnitudes directly. The fields are perpendicular: how do you add perpendicular vectors?"},
-        {"value": 13, "feedback": "You left out one component. The field vector has three components."}
+        {"value": 78, "feedback": "You added the magnitudes directly. The fields are perpendicular: how do you add perpendicular vectors?"},
+        {"value": 21.6, "feedback": "You left out one component. The field vector has three components."}
       ]
     },
     {
@@ -258,7 +258,7 @@
       "kind": [
         "data"
       ],
-      "answer": 70.7,
+      "answer": 74.76,
       "unit": "µT",
       "tolerance": 0.02,
       "data": {
@@ -285,7 +285,7 @@
           [
             "desk",
             "31",
-            "14",
+            "28",
             "-62"
           ]
         ]

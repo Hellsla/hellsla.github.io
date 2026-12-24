@@ -1,22 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 21fd1389f4583a37
-
-Delta review of the diff since 79fb969f2e (previous PASS): two lines of solutions.md; tasks.json, answers.py and figures.py unchanged.
+CONTENT-HASH: 1be560d98ac4a7fc
 
 ## Blocking
-None.
+None. The earlier finding (s2 c, smallest speed rounded down) is fixed: the solution, the criterion, the answer value and the accepted range (11,4-12 km/h) now agree, and the exact 11,42 km/h is inside the 5 % tolerance.
 
 ## Polish
-Carried over from the previous report; the delta does not touch them.
-- fy7-s3 d: in m = ρlA, ρ is density, but in part a it is resistivity. Part e writes ρ_Al for density; use it here too.
-- fy7-s5 d: the solution presents only the second order with a further improvement. A "Hyväksytään myös" bullet for the other two improvements would match the tick.
-- fy7-s1 e: the 27,3 kV bullet omits the comparison with the 10 % variation that its tick requires.
-- fy7-s2 c: the peak-value bullet shows numbers only; its tick requires symbols first.
-- fy7-s5 c: the graph-reading bullet does not say whether the equation tick is earned.
-- fy7-s5 d tick 3: the three accepted improvements run together in one comma list. Separate them so that each is clearly enough alone.
+- s1 d) Järkevyys: the slit size is not given. NYT "Ero on paljon suurempi kuin raon koko, joten magneetti erottaa isotoopit varmasti." -> UUSI "Ero on useita senttimetrejä, joten kapea rako erottaa isotoopit."
+- s4 e, tasks.json: the source of the spectrum is called "aihio" everywhere else, and "levyn" can be read as the window glass. NYT "mahdollisimman vähän levyn spektrin huipun aallonpituudella (a-kohta)" -> UUSI "mahdollisimman vähän aihion spektrin huipun aallonpituudella (a-kohta)".
 
 ## Checked
-- fy7-s2 e: recomputed, F = (3,0 W : 0,60) : 5,236 m/s = 0,95493 N. The new intermediate value 0,9549 N is right and rounds to the stated 0,95 N; the old 0,955 N invited a second rounding to 0,96 N. The answer, the tick detail (0,95 N), the stored answer 0,95 N and "about a tenth of 10 N" agree with it. No 0,955 is left in tasks.json or solutions.md.
-- fy7-s1 e: only the formula is split before ≈; numbers and signs are the same. 1,6627 : 1,8281 = 0,9095 ≈ 0,91, so about 9 % less energy, inside the 10 % variation. The tick and the 27,3 kV bullet use the same 0,91.
-- The other numbers were not recomputed in this round: the text, tasks and answers.py they come from are unchanged since the previous PASS.
-- Hash same at start and end.
+Full read in the earlier round (tasks.json, solutions.md, figures.json, figures.py, answers.py, all 6 figures; hash d65544249047ee3d), with my own calculation of s1 b-e, s2 a-c and e, s3 a-e, s4 a, c, d, e and s5 a-d. All agreed.
+
+Delta f60eb315eb..HEAD, every change read:
+- s2 c: the fix above, in solutions.md and tasks.json.
+- s3 e: the force is about 710 times the normal one and 2,1 times the weight. Both are right.
+- s4 e: the wavelength is now taken from part a (2,0 um), which the student has read there. The answer 362 nm is unchanged.
+- s1 d, s2 a, s3 a-c, s4 a, c and s5 b: only words added to the answer sentences; quantities named correctly and the numbers unchanged.
+
+No figure changed. practice.py check: OK. The built page was not opened in this round.

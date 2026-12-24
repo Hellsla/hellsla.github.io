@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 78203f3f1e46374a
+CONTENT-HASH: 99b30cf17da74042
 
 ## Blocking
+(none)
 
 ## Polish
-- Ei huomautettavaa.
+(none)
 
 ## Checked
-batch delta review: muutettu teksti, palautteet ja ratkaisut luettu diffistä; tehtäväkohtien nimijärjestys ja viittaukset tarkistettu; ei paljasta vastausta ennen valintaa.
+- Delta: kolmas tavoite vastaa yhteistuotantotehtäviä (sähköteho ja kokonaishyötysuhde).
+- Mallivastaus kertoo nyt selvemmin, milloin yhteistuotanto kannattaa; arviointikriteerit sopivat edelleen.

@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 46da9858d8204a2b
+CONTENT-HASH: cdf001fe863fad19
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json ennuste-1 — the four option pictures should read the same to a screen-reader user (descriptions begin "Option: a plank ..."); optional check.
+- content/en/FY5/fy5-2/inquiry.json:295 — the prompt asks in which direction the bolt "pull[s]" the board; with the bolt below the board, "pull" nearly gives away "down". — "In which direction is the force of the bolt on the board?"
+- content/en/FY5/fy5-2/lesson.md:64 — "Choosing the reference point" is one paragraph of well over 120 words. — Split after "does not appear in the moment condition" and before the figure's explanation.
 
 ## Checked
-- Full review reason is the simulation's graphics only; sim captures at 390 and 1280 px (sim-390, sim-1280, lab-1280) inspected.
-- Situation picture: shaded plank, trestles, box, ground scale and dashed x_cm line are recognisable and uncluttered; supports 1 and 2 are labelled with numbers, so colour is not the only cue.
-- Free-body diagram: weight, box force and support forces stay red as force arrows, labels with overlines are legible at both widths; no new colours compete.
-- Texts, readouts (N1, N2, G, F_b, x_cm, moments), sliders, Reset and the mass menu are unchanged and unclipped at 390 px.
-- Backdrop and gradients do not hide the scale or the centre-of-mass marker; the decorative graphics teach nothing false.
-- Learning path, activities (two refutable predictions, koe-1 and koe-2), staged example, transfer, checks and exit ticket unchanged from the passed review; one lesson's workload.
-- Slot goals met (both equilibrium conditions, reference point, support forces, toppling, components); opening question answered.
-- Page form at 1280 px: simulation beside the experiments, readable layout.
+- Read the whole packet (lesson.md, inquiry.json, exercises, solutions, exit ticket, sim spec); viewed contact sheets 1, 2 and the 1280 px simulation capture; docs/force-diagrams.md rules and checklist.
+- Path from moment to two conditions, centre of mass and toppling answers the opening question; slot goals only.
+- Both predictions are refutable by their experiments (values checked: 147/49 N; topple at 3.5 m); controls locked correctly.
+- Option feedback repairs each misconception with model values.
+- Force diagrams: error, draw and equations tasks present; lesson solutions show the diagram before the equations.
+- Figures legible at 390 px; worked example staged in seven steps.
+- Workload fits a lesson; transfer task optional with progressive hints.

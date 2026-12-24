@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 593bb6ca7e337721
+CONTENT-HASH: 4f74e970734eccf7
 
 ## Blocking
 
 ## Polish
-- [Minor] exercises.json, 7-18 feedback (value 17.32) — "kun käämi on kohtisuorassa kenttää vastaan" drops "taso", which the task text uses — write "kun käämin taso on kohtisuorassa kenttää vastaan".
-- [Minor] exercises.json, feedback for value 0.3689 — "Tämä on tehtävän väärä ratkaisu." can read as "the wrong solution to this task" — write "Tämä on tehtävässä annettu väärä ratkaisu."
+- [Minor] exercises.json, feedback for value 0.3689 (unchanged) — "Tämä on tehtävän väärä ratkaisu." can read as a wrong solution to the task — "Tämä on tehtävässä annettu väärä ratkaisu."
 
 ## Checked
-- contact-7 (level 3 solutions), open-exercises-L2-1280-3 (7-13 new question sentence: clear, question last), L2-1280-4 (rest of 7-13), L3-1280-5 (7-21 Periaate, new wording). Maths renders, nothing clipped.
-- The new mistake feedback and the graph C choice feedback appear only after a student's action and are in no opened capture: judged from the source.
+- Delta: one feedback string ("käämin taso") and one tolerance.
+- Own 390 px renders (scratch copy): all 19 mistake values entered; no KaTeX errors or overflow. Viewed feedback for L1-01, L2-01, L2-02, L2-03, L2-07, L2-08, L3-01 (the changed one: reads well, maths renders, inside the card).
+- Unchanged text and figures rely on the last PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: c054aeb8d3962ffe
+CONTENT-HASH: a32bada8732ac3b7
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: open-ennusta-1280-1 and -2 (Ennuste 3 with swapped speaker names, four choices laid out cleanly).
-- "Etsi virhe" is collapsed in the captures: judged from source; the shortened correct choice reads well and the feedback still gives the result. No other text refers to the names.
+- Delta: fig-2-390, sim-390 (lowered bond graph clear of the spacing text), sim-1280, example-390-2.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

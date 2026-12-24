@@ -70,7 +70,7 @@ def rope_panel(f, x0, y0, fixed, after):
     d = -1 if after else 1
     ya = y0 - 66
     f.arrow(xc - d * 26, ya, xc + d * 26, ya, COLD, 3, 13)
-    f.tex(xc + d * 34, ya, "v", "start" if d > 0 else "end", COLD)
+    f.tex(xc + d * 34, ya, r"\overline{v}", "start" if d > 0 else "end", COLD)
 
 
 def rope():
@@ -84,9 +84,9 @@ def rope():
     f.line(300, 40, 300, 368, RULE, 2, "6 6")
     f.line(12, 204, 588, 204, RULE_LIGHT, 1.5)
     for x0, fixed in ((12, True), (312, False)):
-        f.tex(x0 + 4, 60, r"\text{ennen}", "start", MUTED)
+        f.tex(x0 - 6, 60, r"\text{ennen}", "start", MUTED)
         rope_panel(f, x0, 140, fixed, False)
-        f.tex(x0 + 4, 226, r"\text{jälkeen}", "start", MUTED)
+        f.tex(x0 - 6, 226, r"\text{jälkeen}", "start", MUTED)
         rope_panel(f, x0, 300, fixed, True)
     return f.svg()
 
@@ -94,7 +94,7 @@ def rope():
 def diffraction():
     f = Fig("fy511-diff", 360, "Kaavakuva, ei mittakaavassa: tasoaalto tulee vasemmalta esteeseen, jossa on rako, ylhäältä "
             "katsottuna. Vasemmalla rako on noin neljän aallonpituuden levyinen: raon kohdalla aaltorintamat jatkavat "
-            "suorina, ja vain reunoilla ne kaartuvat hieman varjoon. Raon pisteisiin on piirretty pienet Huygensin "
+            "suorina, ja vain reunoilla ne kaartuvat hieman varjoon ja heikkenevät siellä nopeasti. Raon pisteisiin on piirretty pienet Huygensin "
             "alkeisaallot. Oikealla rako on aallonpituutta kapeampi: raon takana aaltorintamat ovat "
             "puoliympyröitä, ja aalto leviää koko alueelle raon taakse.")
     lam = 26
@@ -107,14 +107,18 @@ def diffraction():
         f.rect(x0, 44, 276, 292, GLASS, rx=8)
         xb, yc = x0 + 70, 190
         g = [f'<g clip-path="url(#{cid})">']
-        for x in (x0 + 14, x0 + 40, x0 + 66):
+        for x in (x0 + 18, x0 + 44, x0 + 70):       # one wavelength apart, the last one in the slit
             g.append(f'<line x1="{x}" y1="44" x2="{x}" y2="336" stroke="{WATER}" stroke-width="3"/>')
         for m in range(1, 9):
             r = m * lam
-            if half > lam:            # wide gap: straight in the beam, quarter circles round the edges
-                top, bot = yc - half, yc + half
-                g.append(f'<path d="M{n(xb)},{n(top - r)} A{r},{r} 0 0 1 {n(xb + r)},{n(top)} L{n(xb + r)},{n(bot)} '
-                         f'A{r},{r} 0 0 1 {n(xb)},{n(bot + r)}" fill="none" stroke="{WATER}" stroke-width="3" stroke-opacity="{1 - 0.06 * m:.2f}"/>')
+            if half > lam:            # wide gap: straight in the beam, short arcs round the edges that fade fast in the shadow
+                top, bot, op = yc - half, yc + half, 1 - 0.06 * m
+                g.append(f'<path d="M{n(xb + r)},{n(top)} V{n(bot)}" fill="none" stroke="{WATER}" stroke-width="3" stroke-opacity="{op:.2f}"/>')
+                for a0, a1, k_op in [(q, q + 5, 0.85 * (1 - q / 45) ** 1.5) for q in range(0, 45, 5)]:
+                    c0, s0, c1, s1 = (fn(math.radians(q)) * r for q in (a0, a1) for fn in (math.cos, math.sin))
+                    for y_e, sg, sw in ((top, -1, 0), (bot, 1, 1)):
+                        g.append(f'<path d="M{n(xb + c0)},{n(y_e + sg * s0)} A{r},{r} 0 0 {sw} {n(xb + c1)},{n(y_e + sg * s1)}" fill="none" '
+                                 f'stroke="{WATER}" stroke-width="3" stroke-opacity="{op * k_op:.2f}"/>')
             else:
                 g.append(f'<path d="M{n(xb)},{n(yc - r)} A{r},{r} 0 0 1 {n(xb)},{n(yc + r)}" fill="none" stroke="{WATER}" stroke-width="3" stroke-opacity="{1 - 0.08 * m:.2f}"/>')
         g.append("</g>")
@@ -363,21 +367,23 @@ def tank_gap():
     f = Fig("fy511-tank", 372, "Kuva mittakaavassa: aaltoaltaan pohja ylhäältä katsottuna ruudukkona, jossa yksi ruutu on 2,0 cm. "
             "Ruudukossa on 16 ruutua vaakasuunnassa ja 8 ruutua pystysuunnassa. Vasemmalta oikealle etenevän tasoaallon kaksi "
             "aaltorintamaa ovat pystysuoria viivoja ruudukon pystyviivoilla 1 ja 5 vasemmasta reunasta laskettuna. Pystyviivalla 9 on "
-            "seinä, jossa on rako: raon reunat ovat ruudukon vaakaviivoilla 1 ja 7 ylhäältä laskettuna. Raon takana aaltorintamat "
-            "ovat kaaria raon keskipisteen ympärillä. Aallonpituutta ja raon leveyttä ei ole merkitty.")
+            "seinä, jossa on rako: raon reunat ovat ruudukon vaakaviivoilla 1 ja 7 ylhäältä laskettuna. Raossa on yksi "
+            "aaltorintama, ja raon takana on yksi reunoiltaan kaartuva aaltorintama. Aallonpituutta ja raon leveyttä ei ole merkitty.")
     sq, x0, y0, cols, rows = 30, 40, 50, 16, 8
     f.defs_add(f'<clipPath id="fy511-tankclip"><rect x="{x0}" y="{y0}" width="{cols * sq}" height="{rows * sq}" rx="6"/></clipPath>')
     f.rect(x0, y0, cols * sq, rows * sq, GLASS, rx=6)
     for i in range(1, cols):
-        f.line(x0 + i * sq, y0, x0 + i * sq, y0 + rows * sq, RULE_LIGHT, 1.2)
+        f.line(x0 + i * sq, y0, x0 + i * sq, y0 + rows * sq, RULE, 1.2)
     for j in range(1, rows):
-        f.line(x0, y0 + j * sq, x0 + cols * sq, y0 + j * sq, RULE_LIGHT, 1.2)
+        f.line(x0, y0 + j * sq, x0 + cols * sq, y0 + j * sq, RULE, 1.2)
     xw, yc = x0 + 9 * sq, y0 + 4 * sq
     g = ['<g clip-path="url(#fy511-tankclip)">']
     for col in (1, 5):
         g.append(f'<line x1="{x0 + col * sq}" y1="{y0}" x2="{x0 + col * sq}" y2="{y0 + rows * sq}" stroke="{WATER}" stroke-width="3.5"/>')
-    for r in (4 * sq, 8 * sq):
-        g.append(f'<path d="M{n(xw)},{n(yc - r)} A{r},{r} 0 0 1 {n(xw)},{n(yc + r)}" fill="none" stroke="{WATER}" stroke-width="3.5" stroke-opacity="{1 - 0.1 * r / sq / 2:.2f}"/>')
+    top, bot, r = y0 + sq, y0 + 7 * sq, 4 * sq                   # the front in the gap and the next one, a wavelength on: straight, bent at the edges
+    g.append(f'<line x1="{xw}" y1="{top}" x2="{xw}" y2="{bot}" stroke="{WATER}" stroke-width="3.5"/>')
+    g.append(f'<path d="M{n(xw)},{n(top - r)} A{r},{r} 0 0 1 {n(xw + r)},{n(top)} V{n(bot)} A{r},{r} 0 0 1 {n(xw)},{n(bot + r)}" fill="none" '
+             f'stroke="{WATER}" stroke-width="3.5" stroke-opacity="0.8"/>')
     g.append("</g>")
     f.add("".join(g))
     f.rect(xw - 5, y0, 10, sq, ALUMINIUM, INK, 2)
@@ -390,9 +396,36 @@ def tank_gap():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "rintamat": fronts, "koysi": rope, "diffraktio": diffraction, "heijastuslaki": law, "huygens": huygens, "rako-ruudukko": tank_gap}
+def ex_kaksi_sadetta():
+    """Exercise L2-07: the incident and the reflected ray at a straight wall, 64 degrees between them. No normal (it would
+    show the error the student must find)."""
+    f = Fig("fy511-ex-sateet", 350, "Aaltoallas ylhäältä katsottuna. Suora seinä on vaakasuorassa alhaalla. Tuleva säde kulkee vinosti "
+            "ylhäältä vasemmalta seinän kohtaan, ja heijastunut säde lähtee siitä vinosti ylös oikealle. Säteiden välinen kulma on "
+            "64 astetta.")
+    O = (300, 270); R = 240
+    s, c = math.sin(math.radians(32)), math.cos(math.radians(32))
+    f.rect(12, 30, 576, O[1] - 30, ICE, extra='fill-opacity="0.18"')
+    f.rect(12, O[1], 576, 22, ALUMINIUM)
+    for x in range(20, 588, 18): f.line(x, O[1] + 20, x + 14, O[1] + 4, METAL_EDGE, 1.5)
+    f.line(12, O[1], 588, O[1], INK, 3)
+    A = (O[0] - R * s, O[1] - R * c); B = (O[0] + R * s, O[1] - R * c)
+    f.line(A[0], A[1], O[0], O[1], INK, 3); f.line(O[0], O[1], B[0], B[1], INK, 3)
+    mid = lambda p, q, t: (p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t)
+    for p, q in ((A, O), (O, B)):
+        m = mid(p, q, 0.45); e = mid(p, q, 0.55)
+        f.arrow(m[0], m[1], e[0], e[1], INK, 3, 17)
+    arc(f, *O, 86, 90 - 32, 90 + 32, GOOD, 3)
+    f.tex(O[0], O[1] - 112, r"64^\circ", "middle", GOOD)
+    f.tex(A[0], A[1] - 22, r"\text{tuleva säde}", "middle")
+    f.tex(B[0], B[1] - 22, r"\text{heijastunut säde}", "middle")
+    f.tex(580, 318, r"\text{seinä}", "end")
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "rintamat": fronts, "koysi": rope, "diffraktio": diffraction, "heijastuslaki": law, "huygens": huygens, "rako-ruudukko": tank_gap, "ex-sateet": ex_kaksi_sadetta}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "ex-sateet": "safe: the two rays of task fy5-11-L2-07 with the 64 degree angle; no normal",
     "rintamat": "safe: plane and circular wavefronts with rays perpendicular to them, λ marked",
     "koysi": "reveals: a fixed end inverts the pulse, a free end does not",
     "diffraktio": "reveals: a gap about λ wide spreads the wave into the whole region behind it",

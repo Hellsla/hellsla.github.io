@@ -232,7 +232,7 @@ Lenzin lain mukaan se vastustaa vuon muutosta, joten todellinen virta ja teho ov
 **Annettu:** $e_0 = 4{,}2\,\text{V}$ etäisyydellä $3\,\text{mm}$, taajuus, kierrosluku ja lähetinkäämin virta eivät muutu, kuvasta luettavat viivamäärät
 **Kysytty:** jännitteen huippuarvo $e_0'$ etäisyydellä $6\,\text{mm}$ voltteina
 **Periaate:** Jännitteen huippuarvo on $e_0 = N \cdot 2\pi f \cdot \Phi_0$. Kun $N$ ja $f$ pysyvät samoina, $e_0$ on verrannollinen vuohon $\Phi_0$. Kuvan kenttäviivat on piirretty yhtä suurin vuoaskelin. Siksi vastaanotinkäämin läpi kulkevien viivojen määrä $n$ on verrannollinen vuohon ja jännitteeseen.
-**Kuvaajan lukeminen:** Lasketaan tummat viivat, jotka kulkevat vastaanotinkäämin läpi. Vasemmalla ($3\,\text{mm}$) niitä on $6$. Oikealla ($6\,\text{mm}$) niitä on $4$.
+**Kuvaajan lukeminen:** Lasketaan tummat viivat, jotka kulkevat vastaanotinkäämin läpi. Vasemmalla ($3\,\text{mm}$) niitä on $6$. Oikealla ($6\,\text{mm}$) niitä on $4$. Nämä luvut ovat käämin keskilinjan yhdeltä puolelta. Jos lasket molemmat puolet, saat $12$ ja $8$. Suhde on sama.
 **Kaava:** $$\begin{aligned} e_0 &= N \cdot 2\pi f \cdot \Phi_0 \\ e_0' &= N \cdot 2\pi f \cdot \Phi_0' \\ \frac{e_0'}{e_0} &= \frac{\Phi_0'}{\Phi_0} \\ &= \frac{n'}{n} \\ e_0' &= e_0 \cdot \frac{n'}{n} \end{aligned}$$
 **Muunnokset:** Ei tarvita: viivamäärien suhteella ei ole yksikköä, ja jännite pysyy voltteina.
 **Sijoitus:** $e_0' = 4{,}2\,\text{V} \cdot \dfrac{4}{6} = 2{,}8\,\text{V}$

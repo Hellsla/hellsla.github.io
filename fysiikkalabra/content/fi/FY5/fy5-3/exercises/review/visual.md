@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 5d77f8e0c894b7d4
-SCOPE: delta added-exercise from a87d1199dc24605e base 16be6589b711
+CONTENT-HASH: 30c6af0739be5b9a
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy5-3-L1-12 solution, "Arvio päässä": the rough estimate ends at v ≈ 4,4·10^2 m/s while the correct-choice feedback and "Tarkempi lasku" say 4,6·10^2 m/s; say "noin 4,4·10^2 m/s" in the feedback for consistency.
+- [Minor] solutions.md 3-18 Järkevyys (#80 range) — the substitution now gives $3074{,}5\,\text{m/s}$ but the check still multiplies $3075\,\text{m/s}$ — use one value (for science: confirm the rounding).
+- [Minor] figure fy5-3/karuselli (3-10, 3-20; unchanged) — the label $r_\text{B} = 1{,}80\,\text{m}$ and point B cross the circle outline, and the circle looks slightly flattened at top and bottom — widen the viewBox margin and keep the label inside.
+- [Minor] exercises.json 3-12, feedback of $10^{2}$ (unchanged) — "seuraavaan kymmenen potenssiin" — "seuraavaan kymmenpotenssiin".
 
 ## Checked
-- Opened fy5-3-open-exercises-1280-11.png and -12.png: KaTeX clean, chains aligned at "=", nothing clipped, order principle → formula → substitution → result → check holds.
-- The `{D}` defect of round 1 is fixed (exercises.json line 170 reads $v \approx 1{,}7\cdot10^{6}\,\text{m/s}$).
-- The other exercises were not re-reviewed (delta).
+- Delta. Captures current for this hash.
+- Full size: open-exercises-1280-2, -4, -5, -6, -9, L2-1280-5, -7 (3-7 shortened answer, satellite chain 3074,5, carousel tasks). Layout intact, no clipping in the changed rows.
+- 3-6 model-answer sentence and the new wrong-answer feedback judged from the diff.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
-
-(Written by the coordinator from the visual reviewer's returned report; the reviewer had no write step in its instructions.)
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

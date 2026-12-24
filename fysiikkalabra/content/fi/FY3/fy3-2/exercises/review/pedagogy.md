@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 64cc1c92af6aa020
+CONTENT-HASH: 19e439ddedef2175
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: fy3-2-L3-03 now asks for the shortest sufficient time ("vähintään"), answer 46 min; 45,42 min rounded up and the reason is stated.
-- Tolerance 0,02 rejects 45 min (rounded down, not enough) and accepts 45,4 and 46.
-- Sanity check (648 kJ per hour, about 45,4 min) agrees with the Sijoitus.
-- Judged from the diff; captures not opened.
+- Delta: the Periaate sentence of the table task now says how one strip's area is formed (width times mean of the end forces); clearer and followable.
+- It matches the Kaava line below it; levels, data and answers unchanged.

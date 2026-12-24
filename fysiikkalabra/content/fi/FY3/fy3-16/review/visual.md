@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7216797fb64b705d
+CONTENT-HASH: c7d73edb57071729
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] inquiry.json exercises `text` — the new default-values line is never shown (scripts/inquiry.py sets the exercises' lead to "", teacher 2026-11-04), so the change has no visible effect; the values remain in the theory and worked example — put them in the tasks that need them, or ask the teacher about showing the line.
 
 ## Checked
-- batch delta review: fig-1…5 and 8…11-390, stage-sovella-390, stage-tarkista-390, stage-exercises-390-1; the changed "Etsi virhe" choice/feedback is collapsed in the captures and was judged from the diff.
+- Delta: top-390, intro-1280, stage-herata-390, open-tarkista-1280-2 to -4 (new task values, hints, solution, Vastaus).
+- Changed wrong-value feedback and the reflect prompt: judged from source.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

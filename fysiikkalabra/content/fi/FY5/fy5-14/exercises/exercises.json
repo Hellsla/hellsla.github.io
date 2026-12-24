@@ -6,7 +6,10 @@
       "text": "Opiskelija seisoo $86{,}0\\,\\text{m}$:n päässä koulun seinästä ja lyö kaksi puukapulaa yhteen. Puhelimen ajanottosovellus mittaa, että kaiku palaa $0{,}505\\,\\text{s}$ iskun jälkeen. Mikä on mittauksen mukaan äänen nopeus?",
       "answer": 341,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 170.3, "feedback": "Tarkista, minkä matkan ääni kulkee mitatussa ajassa: vain menomatkan vai myös paluun?"}
+      ]
     },
     {
       "id": "fy5-14-L1-02",
@@ -22,15 +25,22 @@
       "text": "Sellon D-kielen perustaajuus on $147\\,\\text{Hz}$. Kieli värähtelee yhtä aikaa harmonisen sarjan taajuuksilla. Mikä on sarjan neljännen jäsenen eli kolmannen yläsävelen taajuus?",
       "answer": 588,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 441, "feedback": "Harmonisen sarjan ensimmäinen jäsen on perustaajuus. Tarkista, monesko jäsen kysyttiin."},
+        {"value": 735, "feedback": "Harmonisen sarjan ensimmäinen jäsen on perustaajuus. Tarkista, monesko jäsen kysyttiin."}
+      ]
     },
     {
       "id": "fy5-14-L1-04",
       "level": 1,
-      "text": "Syventävä tehtävä. Jäätelöauto ajaa suoraan poispäin kuulijasta nopeudella $15{,}0\\,\\text{m/s}$ ja soittaa melodiaa, jonka yksi sävel on $415\\,\\text{Hz}$. Minkä taajuuden paikallaan oleva kuulija kuulee tästä sävelestä? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
-      "answer": 397,
+      "text": "Syventävä tehtävä. Juna ajaa suoraan poispäin kuulijasta nopeudella $60{,}0\\,\\text{m/s}$ ja antaa äänimerkin, jonka taajuus on $415\\,\\text{Hz}$. Minkä taajuuden paikallaan oleva kuulija kuulee? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
+      "answer": 353,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 503.9, "feedback": "Lähde loittonee. Kasvaako vai pieneneekö kuultu taajuus?"}
+      ]
     },
     {
       "id": "fy5-14-L1-05",
@@ -112,7 +122,10 @@
       "text": "Kaksi äänirautaa, joiden taajuudet ovat $392\\,\\text{Hz}$ ja $398\\,\\text{Hz}$, soi yhtä aikaa. Kuinka pitkä aika kuluu kahden peräkkäisen voimakkaan hetken välillä eli huojunnan jaksonaika? Anna vastaus sekunteina.",
       "answer": 0.167,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6, "feedback": "Tämä on huojuntataajuus. Kysyttiin huojunnan jaksonaikaa."}
+      ]
     },
     {
       "id": "fy5-14-L1-09",
@@ -159,7 +172,10 @@
       "figure": "fy5-14/spektri-tehtava",
       "answer": 1400,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1600, "feedback": "Harmonisen sarjan ensimmäinen jäsen on perustaajuus. Tarkista, monesko jäsen kysyttiin."}
+      ]
     },
     {
       "id": "fy5-14-L1-11",
@@ -200,7 +216,8 @@
       "text": "Pianonvirittäjä lyö äänirautaa, jonka taajuus on $262\\,\\text{Hz}$, ja soittaa samalla pianon kieltä, joka kuulostaa hieman ääniraudan ääntä matalammalta. Hän laskee $15$ voimakasta hetkeä eli huojahdusta $5{,}0\\,\\text{s}$:ssa. Mikä on kielen taajuus?",
       "answer": 259,
       "unit": "Hz",
-      "tolerance": 0.003
+      "tolerance": 0.003,
+      "exact": true
     },
     {
       "id": "fy5-14-L2-02",
@@ -208,15 +225,22 @@
       "text": "Kaiutin lähettää ilmassa ääntä, jonka aallonpituus on $0{,}850\\,\\text{m}$. Ääni siirtyy järven pinnasta veteen. Mikä on äänen aallonpituus vedessä? Äänen nopeus ilmassa on $340\\,\\text{m/s}$ ja vedessä $1480\\,\\text{m/s}$.",
       "answer": 3.7,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.1953, "feedback": "Nopeus kasvaa vedessä ja taajuus pysyy samana. Mitä aallonpituudelle tapahtuu?"},
+        {"value": 0.85, "feedback": "Kun aine vaihtuu, mikä pysyy samana: aallonpituus vai taajuus?"}
+      ]
     },
     {
       "id": "fy5-14-L2-03",
       "level": 2,
-      "text": "Syventävä tehtävä. Autoilija ajaa nopeudella $90{,}0\\,\\text{km/h}$ suoraan kohti risteystä, jossa paikallaan oleva hälytyssireeni soi taajuudella $650\\,\\text{Hz}$. Minkä taajuuden autoilija kuulee? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
-      "answer": 698,
+      "text": "Syventävä tehtävä. Junan kuljettaja ajaa nopeudella $180\\,\\text{km/h}$ suoraan kohti asemaa, jossa paikallaan oleva hälytyssireeni soi taajuudella $650\\,\\text{Hz}$. Minkä taajuuden kuljettaja kuulee? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
+      "answer": 746,
       "unit": "Hz",
-      "tolerance": 0.003
+      "tolerance": 0.003,
+      "mistakes": [
+        {"value": 554.4, "feedback": "Kuljettaja lähestyy sireeniä. Kuuleeko kuulija korkeamman vai matalamman äänen?"}
+      ]
     },
     {
       "id": "fy5-14-L2-04",
@@ -313,11 +337,11 @@
     {
       "id": "fy5-14-L2-07",
       "level": 2,
-      "text": "Syventävä tehtävä. Opiskelija ratkaisee tehtävän: auto ajaa nopeudella $30{,}0\\,\\text{m/s}$ suoraan kohti paikallaan olevaa kuulijaa ja soittaa torvea, jonka taajuus on $500\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$.\n\nOpiskelija käyttää kaavaa $f = f_0 \\cdot \\tfrac{v + v_\\text{H}}{v}$ ja saa kuulluksi taajuudeksi $544\\,\\text{Hz}$.\n\nMikä virhe opiskelijan ratkaisussa on? Laske oikea kuultu taajuus.",
+      "text": "Syventävä tehtävä. Opiskelija ratkaisee tehtävän: juna ajaa nopeudella $60{,}0\\,\\text{m/s}$ kohti kuulijaa, joka seisoo paikallaan radan vieressä, ja soittaa torvea, jonka taajuus on $500\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$.\n\nOpiskelija käyttää kaavaa $f = f_0 \\cdot \\tfrac{v + v_\\text{H}}{v}$ ja saa kuulluksi taajuudeksi $588\\,\\text{Hz}$.\n\nMikä virhe opiskelijan ratkaisussa on? Laske oikea kuultu taajuus.",
       "kind": [
         "error"
       ],
-      "answer": 548,
+      "answer": 607,
       "unit": "Hz",
       "tolerance": 0.002
     },
@@ -355,14 +379,14 @@
     {
       "id": "fy5-14-L2-09",
       "level": 2,
-      "text": "Aineisto: <a href=\"https://yle.fi/a/3-11158392\" target=\"_blank\" rel=\"noopener\">Yle – 440 vai 432 hertsiä?</a>\n\nOnko $432\\,\\text{Hz}$ luonnon parantava taajuus? Tutustu Ylen artikkeliin ja kuuntele sen ääninäytteet.\n\na) Laske taajuuksia $432\\,\\text{Hz}$ ja $440\\,\\text{Hz}$ vastaavat äänen aallonpituudet ilmassa. Käytä äänen nopeutena $343\\,\\text{m/s}$.\n\nb) Vertaa taajuuksia ja aallonpituuksia. Arvioi, mitä fysikaalista merkitystä tällä erolla on.\n\nc) Selvitä artikkelista, millaisia erityisiä vaikutuksia $432\\,\\text{Hz}$:n viritystasoon väitetään liittyvän. Luokittele väitteet kolmeen ryhmään: kuulijaan kohdistuva vaikutus, jonka voisi periaatteessa testata; fysiikkaa koskeva väite; lukumystiikka tai salaliittoteoria.\n\nd) Arvioi kunkin ryhmän väitteiden tieteellisiä perusteita. Millaisella tutkimuksella mahdollisia terveysvaikutuksia voitaisiin luotettavasti selvittää?\n\nVastaa laatikkoon kohdan a) aallonpituus taajuudella $432\\,\\text{Hz}$ metreinä.",
+      "text": "Aineisto: <a href=\"https://yle.fi/a/3-11158392\" target=\"_blank\" rel=\"noopener\">Yle – 440 vai 432 hertsiä?</a>\n\nOnko $432\\,\\text{Hz}$ luonnon parantava taajuus? Tutustu Ylen artikkeliin ja kuuntele sen ääninäytteet.\n\na) Laske taajuuksia $432\\,\\text{Hz}$ ja $440\\,\\text{Hz}$ vastaavat äänen aallonpituudet ilmassa. Käytä äänen nopeutena $343\\,\\text{m/s}$.\n\nb) Vertaa taajuuksia ja aallonpituuksia. Arvioi, mitä fysikaalista merkitystä tällä erolla on.\n\nc) Selvitä artikkelista, millaisia erityisiä vaikutuksia $432\\,\\text{Hz}$:n viritystasoon väitetään liittyvän. Luokittele väitteet kolmeen ryhmään: kuulijaan kohdistuva vaikutus, jonka voisi periaatteessa testata; fysiikkaa koskeva väite; lukumystiikka tai salaliittoteoria.\n\nd) Arvioi kunkin ryhmän väitteiden tieteellisiä perusteita. Millaisella tutkimuksella mahdollisia terveysvaikutuksia voitaisiin luotettavasti selvittää?\n\nVastaa laatikkoon kohdan a) aallonpituuksien ero senttimetreinä.",
       "kind": [
         "data",
         "reasoning"
       ],
-      "answer": 0.794,
-      "unit": "m",
-      "tolerance": 0.02
+      "answer": 1.44,
+      "unit": "cm",
+      "tolerance": 0.03
     }
   ],
   "level3": [
@@ -377,10 +401,11 @@
     {
       "id": "fy5-14-L3-02",
       "level": 3,
-      "text": "Kitaristi soittaa A-kieltä yhtä aikaa $440\\,\\text{Hz}$:n viritysäänen kanssa ja kuulee huojuntataajuuden $4\\,\\text{Hz}$ eli neljä voimakasta hetkeä joka sekunti. Kun hän kiristää kieltä hieman, huojuntataajuus kasvaa arvoon $6\\,\\text{Hz}$. Mikä oli kielen taajuus ennen kiristämistä? Perustele, miksi vastaus on yksikäsitteinen.",
+      "text": "Viulisti soittaa A-kieltä yhtä aikaa $440\\,\\text{Hz}$:n viritysäänen kanssa ja kuulee huojuntataajuuden $4\\,\\text{Hz}$ eli neljä voimakasta hetkeä joka sekunti. Kun hän kiristää kieltä hieman, huojuntataajuus kasvaa arvoon $6\\,\\text{Hz}$. Mikä oli kielen taajuus ennen kiristämistä? Perustele, miksi vastaus on yksikäsitteinen.",
       "answer": 444,
       "unit": "Hz",
-      "tolerance": 0.002
+      "tolerance": 0.002,
+      "exact": true
     },
     {
       "id": "fy5-14-L3-03",
@@ -433,7 +458,10 @@
             "0.29"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 0.9509, "feedback": "Heijastuksessa Doppler-siirtymä tapahtuu kahdesti. Otitko molemmat huomioon?"}
+      ]
     },
     {
       "id": "fy5-14-L3-05",
@@ -485,7 +513,10 @@
             "0.09"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 127.4, "feedback": "Tarkista, miten ominaisvärähtelyn aallonpituus suhtautuu kielen tai putken pituuteen. Piirrä seisova aalto."}
+      ]
     }
   ]
 }

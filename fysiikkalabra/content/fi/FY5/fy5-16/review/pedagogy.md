@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: b23cd29c00b2e05e
+CONTENT-HASH: 98c4bf2c8e51f46e
 
 ## Blocking
 
 ## Polish
-- Block 3 (canteen): the answer largely restates the jälkikaiunta paragraph just above, so it is a recall check, not a reasoning one. Acceptable for a stop-and-think; if wanted, ask what happens to the level at the far end of the room.
-
-## Vanhan sisällön löydökset
-- inquiry.json ennuste-1/ennuste-2 `pending`: "Teoriatiivistelmän" instead of the house stage name "Teoria" (CLAUDE.md Lesson page 5).
+- content/fi/FY5/fy5-16/lesson.md:66 — the Työmelu laissa paragraph is a wall of about 170 words with three parallel limits — put 80, 85 and 87 dB(A) with their consequences in a small table and keep the prose for why they are not safety limits.
+- content/fi/FY5/fy5-16/lesson.md:140 — one paragraph covers the reference time's meaning, the level rules and protector attenuation — split before "Melutaso korvalla saadaan".
+- content/fi/FY5/fy5-16/inquiry.json:103 — "eikä matalaa huminaa saada kuntoon ilman paksuja kupuja" is colloquial — "eikä matalaa huminaa saada vaimennettua ilman paksuja kupuja."
 
 ## Checked
-Scope: only the three pysahdy blocks (teacher 2026-11-20).
-- Block 1 (pain, after the hearing-damage paragraph and scale figure): answerable from the paragraph (pain only at about 120 dB, hair cells do not regenerate); does not give away the hook's answer (level and time).
-- Block 2 (115 dB, after the formula and exposure figure): n = 30/3 = 10, 8 h / 1024 = 28,1 s correct; uses the just-taught formula; differs from the 94 dB of the prediction and the 100 dB of the worked example, so nothing later is given away.
-- Block 3 (canteen, after the decay figure): physics correct (reflections fill the room, slow decay, raised voices); consistent with the text; sits in Teoria, after the Tutki stage, so it does not pre-empt the investigation.
-- Rendering at 360 px with answers opened: no overflow (page width 360), 17 px text, summary 40 px high, formulas intact (checked block 2 visually).
-- Hash at start and end equal.
+- Read: full pedagogy packet (lesson, inquiry, exit ticket); contact sheet 1, tutki-390-1, ennusta-390-1, theory-1280 1–2. Exercise set not judged.
+- Opening and hook questions answered (dose from level and time; protection at source, path, ear); goals match slot.
+- Predictions committed before feedback; evidence is a model table and theory, suited to a topic without a simulation.
+- Tutki 2 data (field −6 dB per doubling, classroom only −7 dB in all) refutes the offered alternative explanations; data marked as invented.
+- Figures sit beside their sections and are legible at 390 px.
+- Worked example staged in seven steps with a sensibility check.
+- Error item targets dividing decibels; three transfer hints and three mistake feedbacks.
+- Checked numbers: 7,5 min, 4,0 h, 2,0 h, 9 dB, 48 min.
+- Exit ticket tests dose and the persisting-damage misconception.

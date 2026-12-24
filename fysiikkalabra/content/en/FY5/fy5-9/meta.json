@@ -19,5 +19,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-jaksonaika": "The period $T$ is the duration of one cycle, and the frequency is $f = \\tfrac{1}{T}$.",
+    "card:fy5-hooken-laki": "A harmonic force $F = -kx$ points towards the equilibrium position.",
+    "card:fy5-jousen-potentiaalienergia": "The potential energy of a stretched or compressed spring is $\\tfrac{1}{2}kx^2$.",
+    "card:fy4-mekaaninen-energia": "Without friction and air resistance, the sum $\\tfrac{1}{2}mv^2 + E_\\text{p}$ is conserved.",
+    "card:fy4-voimakomponentti": "The sine gives the component of the weight $mg$ along the path."
+  }
 }

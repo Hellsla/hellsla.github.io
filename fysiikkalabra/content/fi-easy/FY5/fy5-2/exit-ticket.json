@@ -1,7 +1,7 @@
 [
   {
-    "q": "Kirjoita kappaleen kaksi tasapainoehtoa: liikkeen ja kiertymisen suhteen.",
-    "a": "Liikkeen suhteen voimien summa on nolla, $\\Sigma\\overline{F} = \\overline{0}$. Kiertymisen suhteen voimien momenttien summa on nolla, $\\Sigma M = 0$. Tämä pätee minkä tahansa pisteen suhteen."
+    "q": "Kirjoita kappaleen kaksi tasapainoehtoa: etenemisen ja kiertymisen suhteen.",
+    "a": "Etenemisen suhteen voimien summa on nolla, $\\Sigma\\overline{F} = \\overline{0}$. Kiertymisen suhteen voimien momenttien summa on nolla, $\\Sigma M = 0$. Tämä pätee minkä tahansa pisteen suhteen."
   },
   {
     "q": "Kappaleeseen vaikuttavien voimien summa on nolla, mutta momenttien summa ei ole nolla. Mitä kappaleelle tapahtuu?",

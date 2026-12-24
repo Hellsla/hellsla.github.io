@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f93ad982c48ddc0e
+CONTENT-HASH: 30bacae5ca0409f4
 
 ## Blocking
 
 ## Polish
-- [Minor] content/en/FY3/fy3-4/lesson.md, text under p = p0 + ρgh (theory-1280-3): the box is titled "Hydrostatic pressure" for p while the new sentence reserves that name for ρgh, and "The term ρgh is the hydrostatic pressure" repeats it; drop the repetition ("The term $\rho g h$ is also the gauge pressure ...") and start a new paragraph at "In the MAFY tables".
+
 
 ## Checked
-- batch delta review: theory-1280-1..3, open-ennusta-1280-1..2 (Aino/Bea swap), open-tarkista-1280-1..4, open-exit-1280, stage-sovella-390. The Find-the-error card (optional Example 2) is collapsed in every capture; its change was judged from the packet diff, not seen rendered.
+- fig-row-1280, fig-2-390, sim-390, sim-1280, exp-exp-1-390-1: pressure-area and column figures legible; sim gauge arrows, depth scale and graph unclipped with the shortened depth mapping (seen at h = 5 m and 10 m, not 20 m).
+- New mistake feedback for 49: from the diff only (not opened in a capture).
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

@@ -60,7 +60,7 @@
       "choices": [
         {
           "text": "Noin $45\\,\\text{dB}$, koska kaksinkertaisella etäisyydellä ääni on puolet heikompi.",
-          "feedback": "Mallin arvot näyttävät, että tämä on väärin: $4{,}0\\,\\text{m}$:ssä taso on $84{,}0\\,\\text{dB}$. Intensiteetti kyllä pienenee, jopa neljäsosaan ($0{,}995 \\to 0{,}249\\,\\text{mW/m}^2$). Desibeliasteikko on kuitenkin logaritminen. Kun intensiteetti muuttuu tietyllä kertoimella, taso muuttuu vain muutaman desibelin."
+          "feedback": "Mallin arvot näyttävät, että tämä on väärin: $4{,}0\\,\\text{m}$:ssä taso on $84{,}0\\,\\text{dB}$. Intensiteetti kyllä pienenee, jopa neljäsosaan ($0{,}995 \\to 0{,}249\\,\\text{mW/m}^2$). Desibeliasteikko on kuitenkin logaritminen. Siksi intensiteetin pieneneminen neljäsosaan näkyy tasossa vain muutaman desibelin muutoksena."
         },
         {
           "text": "Noin $22\\,\\text{dB}$, koska sama teho jakautuu nelinkertaiselle alalle.",

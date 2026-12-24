@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ac2431a7bbc0df04
+CONTENT-HASH: d6b1427883c3081a
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] exercises.json — the appended constants follow the question or 'Give your answer' sentence — move them before the question (situation first, question last).
-- [Minor] solutions.md:148 (task 8-21) — the hand-stacked numerator reads as two lines above the bar — split with aligned rows.
+
 
 ## Checked
-- Captures: L1-1280-1..10, L2-1280-1..13, L3-1280-1..10, stage-exercises 390 (core tasks, melting-choice figures).
-- Delta: constants added to task texts render without clipping.
-- Hash re-run at start and end; unchanged.
+- open-exercises-L3-1280-3..8 and L2-1280-10..13 (before the last edit).
+- After it: open-exercises-L3-1280-8/-9 and 1280-2..5; revised "There are no losses" wording (milk principle) renders and reads well.
+- The juice principle and figures.json translation: from the diff only.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

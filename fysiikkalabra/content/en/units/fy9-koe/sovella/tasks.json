@@ -511,7 +511,7 @@
           "text": "In one measurement the kettle holds $0.500\\,\\text{kg}$ of water, which warms from $15.0\\,{}^\\circ\\text{C}$ to $95.0\\,{}^\\circ\\text{C}$, and the energy meter shows $0.054\\,\\text{kWh}$. Calculate the efficiency of the kettle.",
           "hints": [
             "What is the useful energy and what is the energy used in this measurement, and where does each come from?",
-            "$\\eta = \\dfrac{Q}{E}$, where the energy needed to warm the water is $Q = cm\\Delta T$ and $c = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
+            "$\\eta = \\dfrac{Q}{E}$, where the energy needed to warm the water is $Q = cm\\Delta T$. The specific heat capacity of water is $c = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
             "The energy meter shows kilowatt-hours. Convert the reading to joules before dividing: $1\\,\\text{kWh} = 3.6\\cdot 10^{6}\\,\\text{J}$."
           ],
           "answer": {

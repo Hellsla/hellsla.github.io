@@ -11,7 +11,7 @@ Kun kaksi kappaletta vaikuttaa toisiinsa eli vetää tai työntää toisiaan, ne
 
 Voiman voi mitata voimamittarilla. Siinä on jousi. Jousi venyy sitä enemmän, mitä suurempi voima siihen vaikuttaa.
 
-<svg data-fig="forcemeter" viewBox="0 0 600 410" role="img" aria-label="Voimamittari, periaatekuva, ei mittakaavassa. Telineessä on kaksi samanlaista jousta. Vasemmassa jousessa riippuu kappale, jonka massa on m. Oikeassa jousessa riippuu kaksi samanlaista kappaletta. Kaksinkertainen paino venyttää jousta kaksinkertaisen matkan. Kunkin kappaleen paino G on nuoli, joka osoittaa alaspäin." style="max-width:100%;font-size:24px">
+<svg data-fig="forcemeter" viewBox="0 0 600 410" role="img" aria-label="Voimamittari, periaatekuva, ei mittakaavassa. Telineessä on kaksi samanlaista jousta. Vasemmassa jousessa riippuu kappale, jonka massa on m. Oikeassa jousessa riippuu kaksi samanlaista kappaletta. Kaksinkertainen paino venyttää jousta kaksinkertaisen matkan. Alaspäin osoittava nuoli on vasemmalla kappaleen paino G. Oikealla nuoli on kahden kappaleen yhteinen paino 2G. Se on kaksi kertaa niin pitkä." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-1-forcemeter.webp" x="-1.3" y="0" width="603" height="417.1" preserveAspectRatio="none"/>
   <foreignObject x="160" y="176.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$m$</div></foreignObject>
   <foreignObject x="184" y="219.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$G$</div></foreignObject>
@@ -186,7 +186,7 @@ G_\text{Mars} &= m g_\text{Mars}
 
 <!-- vaihe -->
 
-**Sijoitus.** Arvot sijoitetaan yksiköineen kumpaankin kaavaan:
+**Sijoitus.** Arvot sijoitetaan yksikköineen kumpaankin kaavaan:
 ```latex
 \begin{aligned}
 &G_\text{Maa} = m g_\text{Maa} \\

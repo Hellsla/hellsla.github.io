@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4ccb5e6651c96b17
+CONTENT-HASH: 16fa4e13f563d746
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] fig-1 (crane, solutions a): at 390 px the labels $r_\text{v}$, $r_\text{p}$, $A$ are small beside the strokes; the figure is legible but at the lower limit. A slightly larger label size would help.
-- [Minor] solutions.md, Kaava blocks (fy5-s1 a, b, e): the first row $M = Fr,\ F = mg$ is centred apart from the $=$ column of the rows below, so the chain does not align at $=$; give the definitions their own line or align them.
-- [Minor] fig-5 (signal graph): the vertical axis has no ticks or unit (arbitrary signal); a short "(suht.)" or note in the caption would make the scale explicit.
-- [Minor] fy5-s1 c: several display formulas stand mid-sentence and are followed by a comma or full stop; an own line for each would read better.
-- [Minor] The Selkeä suomi page cannot be captured (screenshot.py takes only fi for a Sovella set), so layout was judged from the Finnish captures (figure labels and decimal commas are identical); the easy-Finnish wording was judged from the packet source. If the gate requires its own capture, this verdict needs it.
+- [Minor] solutions.md fy5-s1 d, fy5-s2 d — list items show as lines starting with a hyphen — add a blank line before each list.
+- [Minor] solutions.md fy5-s4 a Vastaus — "kaksi tai kolme merkitsevää numeroa" is undecided — state one.
+- [Minor] tasks.json fy5-s4 d — "toiminta-arvo" is not explained — add after its first use: "(raja, jonka ylittyessä työnantajan pitää toimia)".
+- [Minor] fig-3 and fig-5 — two moons unnamed; fig-5 has vertical ticks without numbers — name the points, drop the ticks.
 
 ## Checked
-- contact-1 (triage; the page opening, task 1, solutions a to e at 390 px) and top-1280, page-390-20 (task 2 solution, formulas, Järkevyys box).
-- fig-1 to fig-5 at 390 px: crane set-up, free-body pair (G, S red, a_n orange, x/y axes), v^2 against 1/r graph, T^2 against m graph (data points, fitted line, dashed extrapolation, marked points), signal graph.
-- fi-easy source of task 1 read: short sentences, terms explained (normaalikiihtyvyys), notation consistent.
+- Own captures of preview/fi-easy/FY5-sovella.html (screenshot.py captures only the Finnish Sovella), ?ratkaisut=1, every box open: the whole page at 390 px in 48 tiles, including all figures.
+- No horizontal overflow and no KaTeX errors at 390 and 1280 px (scripted); 1280 layout judged from the identical Finnish page.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

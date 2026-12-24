@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 35372f1dff82afd6
+CONTENT-HASH: aa4afd9432d5afb9
 
 ## Blocking
 
 ## Polish
-- [Minor] k7 c) substitution and Kaava (390 and 1280 px) — the \tfrac uncertainty sum with units is very small — use \dfrac.
+- [Minor] tasks.json, fy7-k1 d. NYT: "magneettivuon $\Phi$ muutos ajan funktiona näkyy kuvassa" -> UUSI: "magneettivuo $\Phi$ ajan funktiona näkyy kuvassa".
+- [Minor] tasks.json, rubric details k6 a, k7 b, k7 d. NYT: "Muuntaa …" -> UUSI: "Muunsin …".
+- [Minor] tasks.json, fy7-k7 c rubric. NYT: "kaikki pisteet ovat samalla puolella" -> UUSI: "kaikki tulot $\lambda_\text{max} T$ ovat kirjallisuuden arvoa pienempiä".
+- [Minor] Shared fi-easy strings. NYT: "vastaa kaikkiin kohtiin." -> UUSI: "Vastaa kaikkiin kohtiin." (likewise "valitse …").
 
 ## Checked
-- Delta: changed option, task and solution wordings; the k2 graph label move; the new k7 uncertainty text.
-- Figures fig-1 to fig-4 at 390 px; the k2 point labels are now clear of the line and points.
-- 390 px: copper-pipe options, polariser and fibre tasks, fibre solution, k2 a) task, common-mistakes list, k2 b) Kysytty, k3 300 viivaa note, k7 Kaava, Sijoitus and criterion.
-- 1280 px: k3 parts b–d, k7 Sijoitus.
-- Captures made with my own Playwright (Node) script from preview/fi-easy/FY7-koe.html, built after the edits (screenshot.py and build.py could not run here). No KaTeX errors, page width 390 px.
+- Full read (earlier round) + delta of these changes (diff f60eb315eb..HEAD): k1 c and e, k2 b Järkevyys, k3 situation, k5 d Periaate, k6 d Mallivastaus, k7 graph label, the e(t) figure description.
+- Captures of preview/fi-easy/FY7-koe.html at 390 and 1280 px of the changed places (the figure description read from the diff).
+- The earlier Major (k6 d) is fixed, as is the k7 label that cut the line. No new error found; no KaTeX errors or overflow.
+- Computed values: none (visual role).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
