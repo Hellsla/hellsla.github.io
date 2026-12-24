@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 9a91d23fe497b65c
+CONTENT-HASH: c597eb253bfaabf0
 
 ## Blocking
 
 ## Polish
-- solutions.md (fy5-14-L2-09, Vastaus) — a student who subtracts the rounded wavelengths gets $1{,}4\,\text{cm}$ (inside the tolerance); add one clause: "Pyöristetyistä aallonpituuksista saadaan noin $1{,}4\,\text{cm}$."
-- exercises.json:411 (L2-09) — four parts, an external article and open evaluation at level 2 while only a) is checked; level 3 fits better.
+- exercises.json (L2-09) — four parts, an external article and open evaluation at level 2 while only a) is checked; level 3 fits better (carried over).
 
 ## Checked
-- Delta judged: L1-01 reasonableness check, L2-09 text, answer box, solution and answers.py, `exact` flags.
-- L1-01's new check explains with numbers why a hand-timed $0{,}505\,\text{s}$ would not do.
-- L2-09 now asks for the wavelength difference, which serves part b)'s comparison; the question is still last.
-- The solution shows both wavelengths, the subtraction and the unit conversion step by step.
+- Delta: L2-09 b) now shows 0,0144 m and 1,44 cm, the same as part a) and the answer box; the earlier finding is resolved.

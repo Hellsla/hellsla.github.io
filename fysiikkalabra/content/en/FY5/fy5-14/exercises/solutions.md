@@ -276,9 +276,9 @@ $$. The lower sound has the longer wave, as the wave equation requires, and a wa
 $$, so $432\,\text{Hz}$ is about $1.8\,\%$ lower than $440\,\text{Hz}$. The wavelengths differ by $$
 \begin{aligned}
 \Delta\lambda &= 0.79398\,\text{m} - 0.77955\,\text{m} \\
-&\approx 0.014\,\text{m}
+&\approx 0.0144\,\text{m}
 \end{aligned}
-$$, that is $1.4\,\text{cm}$: the wave of the lower sound is about $1.9\,\%$ longer. The changes go in opposite directions, because the product $f\lambda = v$ stays the same.
+$$, that is $1.44\,\text{cm}$: the wave of the lower sound is about $1.9\,\%$ longer. The changes go in opposite directions, because the product $f\lambda = v$ stays the same.
 
 The difference can be heard: according to the article a trained ear notices a difference of even $2\,\text{Hz}$, and sounding together the two tones would beat at the frequency $f_\text{H} = |f_1 - f_2| = 8\,\text{Hz}$. In music the difference is still small.
 

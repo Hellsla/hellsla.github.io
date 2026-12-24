@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 552f926b55ec4a1c
+CONTENT-HASH: 18cc95f4d7bc04bb
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta review, current en preview at 390 px: both exercise figures; opened 6-6 (89 % feedback), 6-23, 6-25 tasks and solutions: maths and units render, nothing clipped.
+- Delta: voima-maa-astronautti (L2-04), English, standalone captures at 360 and 1280 px: label F ≈ 650 N without overline; translated labels (astronaut, radial direction, centre of the Earth) clear and unclipped.
+- Air-resistance sentence and figure descriptions read in the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

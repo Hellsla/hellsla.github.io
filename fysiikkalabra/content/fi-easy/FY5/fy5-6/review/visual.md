@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 823926f1b10b02b4
+CONTENT-HASH: 148a2ed8e1720428
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] lesson.md, "Kiertoaika" paragraphs (unchanged) — that M can be solved from r and T is said twice — drop one.
-- [Minor] stage-selita-390-1 satellite figure (unchanged) — the zoom button covers the end of "ilman gravitaatiota" — move the label inwards.
+- none
 
 ## Checked
-- Delta: experiment 1 question (now multiple choice) and the Mars mass task (unit 10^23 kg).
-- Both rendered at 390 px from the current preview, hints and solution open: options, chains and answer legible, nothing clipped.
-- Option feedback read in the source: short, clear sentences.
+- Delta: new figure iss-voimat in the worked example (easy Finnish), captured at 360 px from a fresh preview with all boxes open: labels clear of lines and each other; colours consistent; alt text fits.
+- No KaTeX errors, page width 360.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5
