@@ -21,7 +21,7 @@
   {
    "type": "pohdi",
    "id": "miksi",
-   "title": "Miksi bensiinikilosta ja puukilosta saa eri määrän energiaa?",
+   "cols": "wide", "title": "Miksi bensiinikilosta ja puukilosta saa eri määrän energiaa?",
    "left": [
     {
      "p": "Huoltoasemalla tankataan bensiiniä, takassa poltetaan puuta, suklaalevyssä lukee energiaa.",
@@ -34,8 +34,7 @@
    "right": [
     {
      "fig": "fy2-5/hero",
-     "f": false,
-     "crop": "60 130 560 420"
+     "f": false
     }
    ]
   },
@@ -160,20 +159,13 @@
     },
     {
      "p": "Lisäksi osa vapautuvasta energiasta kuluu veden höyrystämiseen."
-    },
-    {
-     "p": "Kuvassa louhitaan ruskohiiltä, joka on kosteaa ja jonka lämpöarvo on pieni."
     }
    ],
    "right": [
-    {
-     "img": "pics/fy2/garzweiler-excavator.webp",
-     "alt": "Kauhapyöräkaivinkone avolouhoksella.",
-     "f": false
-    }
+    {"fig": "kalvo/wood", "f": false}
    ],
-   "notes": "Kuvassa louhitaan ruskohiiltä, joka on kosteaa ja jonka lämpöarvo on pieni.",
-   "cols": "c46"
+   
+   "cols": "c46 readfull"
   },
   {
    "type": "teoria",
@@ -229,7 +221,7 @@
    "id": "esim1",
    "title": "Puuta takkaan",
    "box": "Esimerkki 1",
-   "cols": "c64",
+   "cols": "c46",
    "left": [
     {
      "p": "Takassa poltetaan $6{,}0\\,\\text{kg}$ ilmakuivaa polttopuuta, jonka lämpöarvo on $15\\,\\text{MJ/kg}$.",
@@ -291,7 +283,7 @@
    "id": "esim2",
    "title": "Suklaata vai puuta?",
    "box": "Esimerkki 2",
-   "cols": "c64",
+   "cols": "c46",
    "left": [
     {
      "p": "Retkellä syöt $150\\,\\text{g}$ maitosuklaata, jonka energiasisältö on $22\\,\\text{MJ/kg}$.",

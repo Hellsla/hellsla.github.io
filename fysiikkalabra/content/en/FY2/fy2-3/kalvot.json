@@ -244,7 +244,7 @@
    "id": "esim1",
    "title": "The electricity cost of a television",
    "box": "Example 1",
-   "cols": "c64",
+   "cols": "c46",
    "left": [
     {
      "p": "A television has a power of $80\\,\\text{W}$, and it is on for $4.0\\,\\text{h}$ a day for $30$ days.",
@@ -309,7 +309,7 @@
    "id": "esim2",
    "title": "Coffee maker",
    "box": "Example 2",
-   "cols": "c64",
+   "cols": "c46",
    "left": [
     {
      "p": "A coffee maker has a power of $900\\,\\text{W}$, and it is used for $8.0\\,\\text{min}$ a day for $30$ days. Electricity costs $20\\,\\text{c/kWh}$.",

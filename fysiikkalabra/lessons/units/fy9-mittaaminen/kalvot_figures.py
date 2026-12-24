@@ -192,7 +192,16 @@ def hero():
     return svg
 
 
+def range_x():
+    """The fy1-3 page's range figure with the slide's quantity, x, for t (the page's figure stays as it is)."""
+    svg = _fy("fy1-3", "range-half")()
+    for old, new in ((r"\bar{t}", r"\bar{x}"), (r"t_\text", r"x_\text"), (r"\Delta t", r"\Delta x"), ("$t$", "$x$"),
+                     ("t_max", "x_max"), ("t_min", "x_min"), ("Δt", "Δx"), ("aika-akselilla", "x-akselilla"), ("time axis", "x-axis")):
+        svg = svg.replace(old, new)
+    return svg
+
+
 FIGURES = {"hero": hero, "tunnista": tunnista, "pendulum": pendulum, "slope-points": slope_points, "bad-graph": bad_graph, "ruler": ruler,
-           "tap": tap, "times": times, "growth": growth, "range": _fy("fy1-3", "range-half"),
+           "tap": tap, "times": times, "growth": growth, "range": range_x,
            "errors": _fy("fy1-3", "error-types"), "slope": _fy("fy1-4", "slope"), "tangent": tangent,
            "linearise": _own("linearisointi"), "anatomy": _own("anatomia")}

@@ -249,13 +249,13 @@ def bigaxis():
 
 
 def atom():
-    f = Fig("kal-atom", 460, "Vetyatomi ja protoni kaaviona: atomin halkaisija noin 1,1·10⁻¹⁰ m, protonin noin 1,7·10⁻¹⁵ m. Ei mittakaavassa.", size=34)
+    f = Fig("kal-atom", 490, "Vetyatomi ja protoni kaaviona: atomin halkaisija noin 1,1·10⁻¹⁰ m, protonin noin 1,7·10⁻¹⁵ m. Ei mittakaavassa.", size=34)
     f.circle(200, 210, 170, COLD_LIGHT, COLD, 4)
     f.circle(200, 210, 9, HEAT)
     f.circle(470, 210, 80, HEAT_LIGHT, HEAT, 4)
     f.line(207, 204, 420, 148, MUTED, 3, "8 6"); f.line(207, 216, 420, 272, MUTED, 3, "8 6")
     _t(f, 200, 416, "vetyatomi"); _t(f, 470, 330, "protoni", INK, 34, 200)
-    _t(f, 450, 438, "ei mittakaavassa", MUTED, 30, 300)
+    _t(f, 450, 470, "ei mittakaavassa", MUTED, 30, 300)
     return f.svg()
 
 

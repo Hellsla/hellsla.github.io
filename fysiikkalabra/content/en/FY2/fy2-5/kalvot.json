@@ -21,7 +21,7 @@
   {
    "type": "pohdi",
    "id": "miksi",
-   "title": "Why do a kilogram of petrol and a kilogram of wood give different amounts of energy?",
+   "cols": "wide", "title": "Why do a kilogram of petrol and a kilogram of wood give different amounts of energy?",
    "left": [
     {
      "p": "Petrol is filled up at a service station, wood burns in a fireplace, and a chocolate bar states its energy.",
@@ -34,8 +34,7 @@
    "right": [
     {
      "fig": "fy2-5/hero",
-     "f": false,
-     "crop": "60 130 560 420"
+     "f": false
     }
    ]
   },
@@ -161,20 +160,13 @@
     },
     {
      "p": "Also, part of the released energy goes into vaporising the water."
-    },
-    {
-     "p": "The picture shows lignite being mined; it is moist and has a low heat of combustion."
     }
    ],
    "right": [
-    {
-     "img": "pics/fy2/garzweiler-excavator.webp",
-     "alt": "A bucket-wheel excavator in an open-pit mine.",
-     "f": false
-    }
+    {"fig": "kalvo/wood", "f": false}
    ],
-   "notes": "The picture shows lignite being mined; it is moist and has a low heat of combustion.",
-   "cols": "c46"
+
+   "cols": "c46 readfull"
   },
   {
    "type": "teoria",
@@ -230,7 +222,7 @@
    "id": "esim1",
    "title": "Wood for the fireplace",
    "box": "Example 1",
-   "cols": "c64",
+   "cols": "c46",
    "left": [
     {
      "p": "$6.0\\,\\text{kg}$ of air-dry firewood with a heat of combustion of $15\\,\\text{MJ/kg}$ is burned in a fireplace.",
@@ -292,7 +284,7 @@
    "id": "esim2",
    "title": "Chocolate or wood?",
    "box": "Example 2",
-   "cols": "c64",
+   "cols": "c46",
    "left": [
     {
      "p": "On a hike you eat $150\\,\\text{g}$ of milk chocolate with an energy content of $22\\,\\text{MJ/kg}$.",
