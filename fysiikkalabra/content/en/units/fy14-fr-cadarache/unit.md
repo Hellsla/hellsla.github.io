@@ -140,5 +140,5 @@ Go up one level. In France the ground floor is the <span lang="fr">rez-de-chauss
 | check you understood | <span lang="fr">Vous pouvez répéter plus lentement ?</span> <span lang="fr">À gauche, puis tout droit ?</span> |
 | thank | <span lang="fr">Merci beaucoup, c'est très gentil.</span> |
 
-Countries: <span lang="fr">de Finlande</span>, <span lang="fr">d'Inde</span>, <span lang="fr">d'Italie</span> (feminine countries, and every country that starts with a vowel), but
+Countries: <span lang="fr">de Finlande</span>, <span lang="fr">d'Inde</span>, <span lang="fr">d'Italie</span> (feminine countries, and every singular country that starts with a vowel), but
 <span lang="fr">du Japon</span>, <span lang="fr">du Canada</span> (masculine) and <span lang="fr">des <span class="nobr">États-Unis</span></span> (plural).
