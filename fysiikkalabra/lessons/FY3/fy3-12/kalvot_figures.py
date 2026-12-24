@@ -74,14 +74,18 @@ def conduction():
                 f.path(f"M{x + s * 21},{y - 10} q{s * (2 + amp * 2)},10 0,20", "none", INK, 2)
             f.circle(x, y, 17, col, INK, 2.5)
     # electrons move every way, faster (longer arrow) towards the hot end
+    f.add('<g class="f" data-f="g1">')
     for x, y, dx, dy in ((86, 177, 52, 14), (147, 232, -50, -12), (205, 177, 30, -36), (266, 232, 40, 10),
                          (327, 177, -34, 12), (388, 232, -20, -24), (449, 177, 24, 6), (510, 232, -20, 4)):
         f.circle(x, y, 7, COLD); f.arrow(x, y, x + dx, y + dy, COLD, 4, 12)
+    f.add("</g>")
     f.tex(40, 68, r"\text{kuuma}", "start", HOT, 40, 140)
     f.tex(560, 68, r"\text{kylmä}", "end", COLD, 40, 130)
     f.block_arrow(215, 68, 385, 68, HEAT, 14, 34, 28)
     f.circle(40, 355, 17, ALUMINIUM, INK, 2.5); f.tex(68, 355, r"\text{hiukkanen}", "start", INK, 32, 200)
+    f.add('<g class="f" data-f="g1">')
     f.circle(285, 355, 8, COLD); f.tex(306, 355, r"\text{vapaa elektroni}", "start", COLD, 32, 290)
+    f.add("</g>")
     return f.svg()
 
 
@@ -141,7 +145,7 @@ def compare():
     f.rect(400, 70, 110, 270, ALUMINIUM, INK, 3); f.rect(428, 92, 20, 226, GLASS, METAL_EDGE, 2); f.rect(462, 92, 20, 226, GLASS, METAL_EDGE, 2)
     f.tex(125, 372, r"\text{seinä}", "middle", INK, 36, 120); f.tex(455, 372, r"\text{ikkuna}", "middle", INK, 36, 140)
     f.tex(125, 418, r"U = 0{,}17", "middle", INK, 34, 200); f.tex(455, 418, r"U = 1{,}0", "middle", INK, 34, 200)
-    for x in (125, 455): f.tex(x, 462, r"\text{W/(m}^2\text{K)}", "middle", INK, 32, 200)
+    for x in (125, 455): f.tex(x, 462, r"\text{W/(m}^2\cdot\text{K)}", "middle", INK, 32, 200)
     def arrows():
         f.block_arrow(30, 205, 260, 205, HEAT, 8, 26, 24)
         f.block_arrow(340, 205, 590, 205, HEAT, 8 * 1.0 / 0.17, 86, 50)
@@ -204,8 +208,9 @@ def greenhouse():
     f.tex(122, 50, r"\text{Aurinko}", "start", INK, 32, 150)
     f.tex(298, 40, r"\text{heijastuu}", "start", INK, 32, 160)
     f.tex(450, 80, r"\text{CO}_2", "middle", INK, 34, 90)
-    f.tex(446, 202, r"\text{takaisin}", "middle", INK, 28, 120)
-    f.tex(442, 253, r"\text{lämpösäteily}", "middle", INK, 28, 176)
+    f.tex(494, 226, r"\text{takaisin}", "end", INK, 26, 104)       # left of the ray coming down
+    f.tex(312, 162, r"\text{lämpö-}", "middle", INK, 27, 100)      # above and left of the ray going up
+    f.tex(312, 192, r"\text{säteily}", "middle", INK, 27, 100)
     f.tex(300, 310, r"\text{maanpinta}", "middle", INK, 32, 200)
     return f.svg()
 

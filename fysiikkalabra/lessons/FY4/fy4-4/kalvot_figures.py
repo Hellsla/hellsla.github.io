@@ -233,7 +233,9 @@ def element_fbd():
     d.force("T", (0, T), (cx, cy - h / 2), "tension", rope=(0, 1), lab=(32, 16))
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(32, -6))
     d.draw()
+    f.add('<g class="f" data-f="suunta">')   # part b asks the direction, so the arrow comes with the answer
     d.motion(r"\overline{a}", (0, 1), (300, 260), 80, lab=(28, 8))
+    f.add("</g>")
     f.line(390, 380, 390, 302, MUTED, 3); open_head(f, 390, 298, 0, -1, MUTED, 3, 14)
     f.tex(390, 272, "y", "middle", MUTED, 36)
     return f.svg().replace('viewBox="0 0 600 440"', 'viewBox="40 0 400 440"')

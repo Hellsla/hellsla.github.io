@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d0b9021dd9e65382
+CONTENT-HASH: 53696e7d95e65d76
 
 ## Blocking
 None.
@@ -8,6 +8,6 @@ None.
 None.
 
 ## Checked
-- The helium-fusion answer is now 7.27 MeV (three figures); exercises.json, the answer line and the reasonableness check agree, and the tolerance still accepts 7.274.
-- The solution's substitution still shows 7.2741 MeV before rounding, so a student can follow it.
-- Judged the text changes since the last verdict; earlier checks stand. No new captures.
+- Delta: the principle at solutions.md:429 now says the mass inside the orbit no longer grows while the distance does.
+- This is clearer than "the mass further out no longer grows" and states why the speed should fall; a student can follow it.
+- Hash identical at start and end.

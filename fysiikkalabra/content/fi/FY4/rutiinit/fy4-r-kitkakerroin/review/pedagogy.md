@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6ab075dfc54043c0
+CONTENT-HASH: 99db6bd37dcb5bb0
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- "Periaate" derives N = mg from uniform motion; it follows from the vertical balance (and the pull being horizontal). Add "pystysuunnassa" in the three languages.
+(none)
 
 ## Checked
-Delta 72f6a1a4e9: kk-massa feedback now says "horizontal surface" (fits the table context too) and that N is as large as mg, in fi, en and fi-easy; clear and correct. Rest as reviewed before. No rendered-page captures.
+Delta-katselmointi: vain testisyöte (60,0 N, 18,0 kg: 0,340) ja pudotetut rivit. Virhearvot vastaavat palautteiden virheitä.

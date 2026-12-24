@@ -38,8 +38,7 @@ def suunta():
 
 def pari():
     """The page's figure fy5-8/pari with both arrows starting on their own body: F_v at the spring's end, F in the hand."""
-    f = Fig("kal58-pari", 330, "Kaksi kuvaa allekkain. Ylhäällä käsi venyttää seinään kiinnitettyä jousta. Alhaalla jousi ja käsi on "
-            "piirretty erilleen: käden voima F v vaikuttaa jousen päähän oikealle ja jousen voima F käteen vasemmalle, yhtä suurina.")
+    f = Fig("kal58-pari", 330, "Kaksi kuvaa allekkain. Ylhäällä käsi venyttää seinään kiinnitettyä jousta. Alhaalla jousi ja käsi on piirretty erilleen.")
     page.wall(f, 44, 40, 130)
     page.spring(f, 44, 330, 86, coils=11, amp=9)
     f.circle(336, 86, 6, WHITE, INK, 2.5)
@@ -50,20 +49,30 @@ def pari():
     page.wall(f, 44, 196, 276)
     page.spring(f, 44, 250, y, coils=9, amp=9)
     f.circle(256, y, 6, WHITE, INK, 2.5)
-    f.arrow(256, y, 351, y, FORCE, 4, 18)
-    f.circle(256, y, 4, FORCE)
-    f.tex(307, y - 30, r"\overline{F}_\text{v}", "middle", FORCE)
-    f.tex(160, y + 54, r"\text{käsi vetää jousta}", "middle")
     page.hand(f, 470, y, -1)
-    f.arrow(470, y, 375, y, FORCE, 4, 18)
-    f.circle(470, y, 4, FORCE)
-    f.tex(421, y - 30, r"\overline{F}", "middle", FORCE)
-    f.tex(470, y + 54, r"\text{jousi vetää kättä}", "middle")
+
+    def on_spring():
+        f.arrow(256, y, 351, y, FORCE, 4, 18)
+        f.circle(256, y, 4, FORCE)
+        f.tex(307, y - 30, r"\overline{F}_\text{v}", "middle", FORCE)
+        f.tex(160, y + 54, r"\text{käsi vetää jousta}", "middle")
+
+    def on_hand():
+        f.arrow(470, y, 375, y, FORCE, 4, 18)
+        f.circle(470, y, 4, FORCE)
+        f.tex(421, y - 30, r"\overline{F}", "middle", FORCE)
+        f.tex(470, y + 54, r"\text{jousi vetää kättä}", "middle")
+
+    step(f, "v", on_spring); step(f, "j", on_hand)
     return nowrap(f.svg())
 
 
 def slope(): return nowrap(page.kulmakerroin())
-def area(): return nowrap(page.pinta_ala())
+def area():
+    """The page's figure with 4E_p a little further from the orange bracket."""
+    svg, k = re.subn(r'(<foreignObject x=")([\d.]+)("(?:(?!</foreignObject>).)*?4E_)', lambda m: f"{m[1]}{float(m[2]) + 8:g}{m[3]}", page.pinta_ala(), flags=re.S)
+    assert k == 1, k
+    return nowrap(svg)
 
 
 def title():
@@ -133,16 +142,17 @@ def cart_fbd():
 
 
 def hidden_spring():
-    f = Fig("kal58-hidden", 330, "Kärryn jousi on peitetty laatikolla. Jousen voima F osoittaa x-akselin positiiviseen suuntaan.", size=40)
+    f = Fig("kal58-hidden", 330, "Kärryn jousi on peitetty laatikolla, ja x-akseli osoittaa oikealle.", size=40)
     y, cx = 210, 390
     page.wall(f, 44, 120, 260)
     f.line(44, 252, 580, 252, INK, 3)
     f.rect(46, y - 45, cx - 55 - 46, 84, RULE_LIGHT, INK, 2.5, 10)
-    f.tex((46 + cx - 55) / 2, y, "?", "middle", INK, 52)
+    f.tex(110, y, "?", "middle", INK, 52)
     page.cart(f, cx, y, 110, 56)
-    f.arrow(cx - 55, y, cx + 180, y, FORCE, 7, 24)       # acts where the spring meets the cart: its left face
-    f.circle(cx - 55, y, 6, FORCE)
-    f.tex(cx + 130, y - 42, r"\overline{F}", "middle", FORCE, 48)
+    def force():                                         # a push: from outside, its tip on the cart's left face; with the answer
+        f.arrow(cx - 215, y, cx - 55, y, FORCE, 7, 24)
+        f.tex(cx - 135, y - 74, r"\overline{F}", "middle", FORCE, 48)
+    step(f, "a", force)
     f.arrow(230, 80, 390, 80, MUTED, 3, 16)
     f.tex(415, 80, "x", "middle", MUTED, 44)
     return page_crop(f.svg(), 20, 50, 565, 230)

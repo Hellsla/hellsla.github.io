@@ -5,12 +5,12 @@
  "Avainta vedetään voimalla, joka on 90 asteen kulmassa varren jatkeeseen nähden.": "The spanner is pulled with a force at an angle of 90 degrees to the extension of the handle.",
  "Avainta vedetään voimalla, joka on 150 asteen kulmassa varren jatkeeseen nähden.": "The spanner is pulled with a force at an angle of 150 degrees to the extension of the handle.",
  "Voima kohtisuorassa avaimen vartta vastaan: voiman varsi r on sama kuin otekohdan etäisyys d.": "A force perpendicular to the handle of the spanner: the lever arm r equals the distance d of the grip from the axis.",
- "Ovi ylhäältä: voiman F1 varsi r1 on pitkä, voiman F2 varsi r2 lyhyt ja oven suuntaisen voiman F3 vaikutussuora kulkee saranan kautta.": "A door from above: force F1 has a long lever arm r1, force F2 a short lever arm r2, and the line of action of force F3, parallel to the door, passes through the hinge.",
+ "Ovi ylhäältä: kolme yhtä suurta voimaa. F1 vaikuttaa kahvan puolella, F2 lähellä saranaa ja F3 oven päässä oven suuntaisesti.": "A door from above: three forces of equal size. F1 acts near the handle, F2 near the hinge and F3 at the end of the door, along the door.",
  "Kiintoavain mutterissa: käsi tarttuu varteen 0,35 metrin päässä akselista ja vetää 240 newtonin voimalla 65 asteen kulmassa varren jatkeeseen nähden.": "A spanner on a nut: a hand grips the handle 0.35 metres from the axis and pulls with a force of 240 newtons at an angle of 65 degrees to the extension of the handle.",
  "Keinulauta, jonka keskellä on akseli. Aino, 25 kilogrammaa, istuu 1,8 metrin päässä akselista vasemmalla ja Eetu, 32 kilogrammaa, 1,5 metrin päässä oikealla.": "A seesaw with its axis in the middle. Aino, 25 kilograms, sits 1.8 metres to the left of the axis and Eetu, 32 kilograms, 1.5 metres to the right.",
  "Aino": "Aino",
  "Eetu": "Eetu",
  "Lasten painot laudan päissä: Ainon paino kiertää vastapäivään ja Eetun paino myötäpäivään.": "The weights of the children at the ends of the plank: Aino's weight turns it anticlockwise and Eetu's weight clockwise.",
  "akseli": "axis",
- "Lyhyt ja pitkä avain, yhtä suuri voima: pitkän avaimen voiman varsi on kaksinkertainen.": "A short and a long spanner, equal forces: the force on the long spanner has twice the lever arm."
+ "Lyhyt ja pitkä kiintoavain mutterissa; kummankin päähän on piirretty voimanuoli F, ja alla on mittajana.": "A short and a long spanner on a nut; a force arrow F is drawn at the end of each, with a dimension line below."
 }

@@ -2,6 +2,7 @@
 amplitude and period are ink dimension arrows, as in the page's figures (figures.py)."""
 import math
 import pathlib
+import figlib
 import re
 import importlib.util
 from figlib import Fig, INK, MUTED, WHITE, RULE, IRON, METAL_EDGE, COLD, n
@@ -78,8 +79,7 @@ def offset():
 
 
 def extremes():
-    f = Fig("kal57-ext", 440, "Jousessa värähtelevän punnuksen ylimmän ja alimman aseman välinen etäisyys on 12 "
-            "senttimetriä, ja tasapainoasema on niiden puolivälissä.", size=30)
+    f = Fig("kal57-ext", 440, "Jousessa värähtelevän punnuksen ylimmän ja alimman aseman välinen etäisyys on 12 senttimetriä. Tasapainoasema on merkitty katkoviivalla.", size=30)
     cx, yeq, amp = 130, 240, 120
     ceiling(f, cx)
     f.line(60, yeq, 450, yeq, MUTED, 2, "9 7")
@@ -141,13 +141,15 @@ def ex_setup():
 
 def ex_graph():
     def marks(f, ax):
+        step(f, "x", lambda: answer(f, ax))
+
+    def answer(f, ax):
         x, y = ax.X(0.50), ax.Y(-5.0 * math.sqrt(2) / 2)
         f.line(x, ax.Y(0), x, y, COLD, 2.5, "6 5")
         f.line(ax.X(0), y, x, y, COLD, 2.5, "6 5")
         f.circle(x, y, 8, COLD, WHITE, 2)
         f.tex(ax.X(0.48), ax.Y(2.5), r"x \approx -3{,}5\,\text{cm}", "start", COLD, 26, 170, bg=True)
-    return page.sine_graph("kal57-exg", "Kuvaaja: punnuksen poikkeama ajan funktiona, amplitudi 5,0 senttimetriä ja "
-                           "jaksonaika 0,80 sekuntia. Hetkellä 0,50 sekuntia poikkeama on noin miinus 3,5 senttimetriä.", 5.0, 0.80,
+    return page.sine_graph("kal57-exg", "Kuvaaja: punnuksen poikkeama ajan funktiona, amplitudi 5,0 senttimetriä ja jaksonaika 0,80 sekuntia.", 5.0, 0.80,
                            1.0, 0.2, 0.2, 6.0, 1.0, 2.0, marks=marks, height=520)
 
 
@@ -175,16 +177,21 @@ def sovitus():
 
     def marks(f, ax):
         y = ax.Y(-4.4)
+        step(f, "T", lambda: period(f, ax, y))
+        step(f, "A", lambda: amp(f, ax))
+
+    def period(f, ax, y):
         for t in (0, 3.6):
             f.line(ax.X(t), ax.Y(0), ax.X(t), y - 8, MUTED, 1.5)
         page.darrow(f, ax.X(0), y, ax.X(3.6), y)
         f.tex(ax.X(1.8), y - 4, r"3T = 3{,}6\,\text{s}", "middle", INK, 24, 230, bg=True)
+
+    def amp(f, ax):
         xa = ax.X(3.9) + 20
         f.line(ax.X(3.3), ax.Y(3.0), xa + 8, ax.Y(3.0), MUTED, 1.5, "6 5")
         page.darrow(f, xa, ax.Y(0), xa, ax.Y(3.0))
         f.tex(xa + 10, ax.Y(1.5), "A", "start")
-    return page.sine_graph("kal57-sov", "Kuvaaja: simuloidut mittauspisteet ja niihin sovitettu sinikäyrä. Kolme värähdystä "
-                           "kestää 3,6 sekuntia, ja amplitudi A on 3 senttimetriä.", 3.0, 1.20, 4.0, 0.4, 1.2, 6.0, 1.0, 2.0,
+    return page.sine_graph("kal57-sov", "Kuvaaja: simuloidut mittauspisteet, punnuksen poikkeama ajan funktiona, ja niihin sovitettu sinikäyrä.", 3.0, 1.20, 4.0, 0.4, 1.2, 6.0, 1.0, 2.0,
                            points=pts, height=440, marks=marks)
 
 
@@ -221,7 +228,14 @@ def opt_low():
     return _opt("low", "Sininen käyrä: amplitudi 2 cm, jaksonaika 0,80 s; harmaa alkuperäinen.", 2, 0.8)
 
 
-FIGURES = {"title": title, "offset": offset, "extremes": extremes, "cycle": cycle, "ex-setup": ex_setup, "ex-graph": ex_graph,
+def sovitus_poster():
+    """The page's figure fy5-7/sovitus as a poster: its label does not tell the answer of the slides' question."""
+    label = "Kuvaaja: simuloidut mittauspisteet ja niiden läpi piirretty sinikäyrä."
+    label = figlib.TEXTS.get(label, label)
+    return re.sub(r'aria-label="[^"]*"', lambda m: f'aria-label="{label}"', page.FIGURES["sovitus"](), count=1)
+
+
+FIGURES = {"sovitus-poster": sovitus_poster, "title": title, "offset": offset, "extremes": extremes, "cycle": cycle, "ex-setup": ex_setup, "ex-graph": ex_graph,
            "amplitude": amplitude, "sovitus": sovitus, "opt-high": opt_high, "opt-fast": opt_fast, "opt-slow": opt_slow, "opt-low": opt_low}
 
 

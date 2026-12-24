@@ -58,7 +58,7 @@
   {
    "type": "tilanne",
    "id": "omena",
-   "title": "The Earth pulls an apple",
+   "title": "Why does an apple fall?",
    "box": "Think",
    "left": [
     {
@@ -172,7 +172,7 @@
    "cols": "c64",
    "left": [
     {
-     "fig": "fy3-1/force-extension",
+     "fig": "kalvo/force-ext",
      "f": false,
      "crop": "20 5 560 325"
     }
@@ -183,7 +183,8 @@
      "f": false
     },
     {
-     "p": "A straight line through the origin: the extension is **directly proportional** to the force."
+     "p": "A straight line through the origin: the extension is **directly proportional** to the force.",
+     "f": "g1"
     },
     {
      "p": "How far does this spring stretch when the force is $7.5\\,\\text{N}$?"
@@ -271,12 +272,12 @@
       [
        "$m$",
        "mass (kg)"
+      ],
+      [
+       "$g$",
+       "acceleration of free fall ($\\text{m/s}^2$)"
       ]
      ]
-    },
-    {
-     "p": "$g$ acceleration of free fall ($\\text{m/s}^2$)",
-     "f": false
     },
     {
      "p": "At the surface of the Earth $g = 9.81\\,\\text{m/s}^2$."

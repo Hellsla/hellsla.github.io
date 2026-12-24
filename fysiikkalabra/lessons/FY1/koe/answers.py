@@ -47,6 +47,7 @@ k6, b6 = fit(T6, V6)
 read6 = (3.87 - 0.0) / (0.40 - 0.0)                         # the drawn line through (0; 0) and (0,40 s; 3,87 m/s)
 out["fy1-k6-b"] = round(read6, 2); out["k6-fit"] = (round(k6, 3), round(b6, 3))
 out["fy1-k6-b-dev"] = round(100 * (9.81 - read6) / 9.81, 1)
+out["k6-fit-origin"] = round(sum(a * b for a, b in zip(T6, V6)) / sum(a * a for a in T6), 2)   # line through the origin: 9,71 m/s2
 out["k6-d-ms"] = round(read6 * 1.2, 1); out["fy1-k6-d"] = round(read6 * 1.2 * 3.6, 0)
 # fy1-k7: sheets of paper
 N7 = [100, 200, 300, 400, 500]; D7 = [10, 21, 30, 41, 51]   # mm

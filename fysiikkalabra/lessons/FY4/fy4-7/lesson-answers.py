@@ -55,11 +55,11 @@ a["ex-check"] = 0.5 * 70 * 150 + 70 * 10 * 25         # round numbers: 5 250 J +
 # Etsi virhe: car 1000 kg at 36 km/h
 a["err-wrong"] = 0.5 * 1000 * 36 ** 2                 # 648 000 J with km/h
 a["err-right"] = 0.5 * 1000 * (36 / 3.6) ** 2         # 36 km/h = 10 m/s: 50 000 J
-# Transfer: the height whose E_p equals E_k at 50 km/h: m g h = ½ m v² -> h = v² / (2g)
-v50 = 50 * 1000 / 3600
-a["siirto"] = v50 ** 2 / (2 * g)                      # 9,83 m
-a["siirto-kmh"] = 50 ** 2 / (2 * g)                   # mistake: no conversion, 127 m
-a["siirto-noHalf"] = v50 ** 2 / g                     # mistake: no ½, 19,7 m
+# Transfer: the height whose E_p equals E_k at 60 km/h: m g h = ½ m v² -> h = v² / (2g)
+v60 = 60 * 1000 / 3600
+a["siirto"] = v60 ** 2 / (2 * g)                      # 14,16 m
+a["siirto-kmh"] = 60 ** 2 / (2 * g)                   # mistake: no conversion, 183 m
+a["siirto-noHalf"] = v60 ** 2 / g                     # mistake: no ½, 28,3 m
 # Check 2: graph E_k(v) of a ball, point (4,0 m/s; 4,0 J): m = 2 E_k / v²
 a["check2"] = 2 * 4.0 / 4.0 ** 2                      # 0,50 kg
 a["check2-noTwo"] = 4.0 / 4.0 ** 2                    # 0,25 kg

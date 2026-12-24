@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d8f764e465cf7fc8
+CONTENT-HASH: 5fee7fb190f180b6
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json "siirto" solution, Periaate — "Paineen suuruus ei muuta tilannetta" is a bit vague; better: "Kaasun alkupaine ei muuta suoran nollakohtaa: kun ainemäärä ja tilavuus pysyvät vakioina, paine on lämpötilan lineaarinen funktio."
-- Earlier polish items (aariviiva core, "yli 270 °C" in ennuste-2, long Ydinajatus paragraph, term "mittausepävarmuus", longest-correct-option) are unchanged and still open as Polish.
+- content/fi/FY3/fy3-13/inquiry.json:127 — ”tekemään siitä päätelmiä mittausalueen ulkopuolelle” on kömpelö — ”tekemään sen perusteella päätelmiä mittausalueen ulkopuolisista arvoista”.
+- content/fi/FY3/fy3-13/inquiry.json:339 — ”Paras arvio on sen keskellä” vs. the lesson's rule that the result is the best line's value (still open) — ”Paras arvio on parhaan suoran antama arvo”.
 
 ## Checked
-- Diff only rewords the optional transfer task: "isompi pullo" became "kaasu oli korkeammassa paineessa". The numbers are unchanged (answer -277 still holds).
-- The old wording invited the misconception that bottle size matters. The new one is physically consistent: 133 kPa at 30 °C means a higher fill pressure, and the line still reaches zero near -273 °C.
-- The Järkevyys paragraph matches the new prompt (pressure and slope are larger in the same ratio, so the zero point stays the same). The prompt, hints, mistake feedback and solution do not contradict each other. No "isompi pullo" wording remains elsewhere in inquiry.json or lesson.md.
-- The task is still optional and keeps the three hints. Nothing else in the lesson is affected.
+- Delta review: the packet's diff (word-level comparison) in this language: learning goals, opening hook, deleted rounding clause, s1/s2 figure description.
+- s1/s2 description values checked against the SVG geometry and error bars; it gives the data without the judgement.
+- New hero picture viewed in the fi captures at 390 and 1280 px: clear, uncluttered.
+- Not reread: the unchanged rest of the lesson; exercises are reviewed separately.

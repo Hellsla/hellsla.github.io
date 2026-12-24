@@ -394,7 +394,7 @@
       "unit": "m/s",
       "tolerance": 0.02,
       "hints": [
-        "Miksi energiaksi jousen potentiaalienergia muuttuu, kun jousi palaa lepopituuteensa?",
+        "Mihin energiaan jousen potentiaalienergia muuttuu, kun jousi palaa lepopituuteensa?",
         "Jousen potentiaalienergia muuttuu kuulan liike-energiaksi: $\\tfrac{1}{2}kx^2 = \\tfrac{1}{2}mv^2$.",
         "Ratkaise nopeus: $v = x\\sqrt{\\dfrac{k}{m}}$. Muuta senttimetrit ja grammat SI-yksiköiksi."
       ],

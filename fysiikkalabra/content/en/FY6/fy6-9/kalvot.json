@@ -1,0 +1,158 @@
+{
+ "title": "Batteries and the charging circuit",
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY6 · chapter 9", "fig": "kalvo/title",
+   "keys": ["**Disposable** and **rechargeable** battery", "Battery **capacity** $Q$ and energy $W$", "**Charging circuit** and charging current $I$"],
+   "notes": "Reveal the direction of the current. Ask first: in which direction does the current pass through the battery when it is being charged?"},
+
+  {"type": "tilanne", "id": "miksi", "title": "Why do the last few percent take so long?", "cols": "c64",
+   "left": [{"img": "pics/fy6/fy6-9-hero.webp", "alt": "A smartphone charging on a wooden table in the evening.", "f": false}],
+   "right": [
+     {"p": "A phone battery has $10\\,\\%$ left.", "f": false},
+     {"p": "In half an hour the charge level rises to about half."},
+     {"p": "The last ten percent take almost as long as the whole first part."},
+     {"p": "The charger is the same all the time. **What changes?**"}
+   ],
+   "notes": "Collect explanations and write them on the board. Return to them on slide 14."},
+
+  {"type": "ennusta", "id": "ennuste1", "title": "How does the charging current change?", "box": "Predict",
+   "left": [
+     {"p": "An empty battery cell is charged with a charger whose voltage stays at $4.5\\,\\text{V}$. At the start the current is ${n:sim-I:2}\\,\\text{A}$.", "f": false},
+     {"options": [{"fig": "kalvo/opt-const"}, {"fig": "kalvo/opt-rise"}, {"fig": "kalvo/opt-fall", "right": true}, {"fig": "kalvo/opt-hump"}], "f": false},
+     {"p": "**C:** the source voltage grows, so its difference from the voltage of the charger decreases."}
+   ],
+   "notes": "Everyone chooses and justifies before the reveal. Check with the experiment on the next slide."},
+
+  {"type": "kokeile", "id": "koe1", "title": "Experiment 1: change only the duration", "poster": "fy6-9/latauspiiri",
+   "notes": "$U_\\text{ch} = 4.5\\,\\text{V}$, $R = 0.40\\,\\Omega$, empty at the start. Durations $0$, $0.5$, $1.0$ and $1.5\\,\\text{h}$. Current of the model: ${n:koe1-t0.0-I:2}$, ${n:koe1-t0.5-I:2}$, ${n:koe1-t1.0-I:2}$ and ${n:koe1-t1.5-I:2}\\,\\text{A}$."},
+
+  {"type": "tilanne", "id": "akku", "title": "Batteries and the direction of current", "cols": "c46",
+   "left": [
+     {"p": "A **disposable battery** is single-use, a **rechargeable battery** can be charged.", "f": false},
+     {"p": "In discharging, chemical energy becomes electrical energy."},
+     {"p": "In charging, the current passes inside the battery **from the positive terminal to the negative terminal**."},
+     {"p": "A battery is electrically neutral both full and empty."}
+   ],
+   "right": [{"fig": "fy6-9/purku-lataus", "crop": "0 0 600 384", "f": false}],
+   "notes": "A battery does not store electric charge but chemical energy."},
+
+  {"type": "muistiinpano", "id": "kapasiteetti", "title": "Battery capacity", "cols": "c46",
+   "left": [
+     {"p": "**Capacity** $Q$: the charge that a full battery moves through the circuit before it is empty.", "f": false},
+     {"p": "When the current is constant:", "f": false},
+     {"math": "Q = It", "main": true},
+     {"p": "$1\\,\\text{Ah} = 3600\\,\\text{C}$"},
+     {"p": "Energy of a battery ($U$ nominal voltage):", "f": "w"},
+     {"math": "W = UQ", "main": true, "f": "w"},
+     {"p": "$1\\,\\text{Wh} = 3600\\,\\text{J}$", "f": "w"}
+   ],
+   "right": [{"fig": "fy6-9/kapasiteetti", "crop": "20 0 566 336", "f": false}],
+   "notes": "The area under the graph is the charge: $0.50\\,\\text{A} \\cdot 4.0\\,\\text{h} = 2.0\\,\\text{Ah}$."},
+
+  {"type": "pohdi", "id": "vertailu", "title": "Which holds more energy?", "cols": "c46",
+   "left": [
+     {"p": "A power bank or a laptop battery?", "f": false},
+     {"p": "Power bank:", "f": "a"},
+     {"math": "W = 3.7\\,\\text{V} \\cdot 10.0\\,\\text{Ah} = {n:mis-pb:2}\\,\\text{Wh}", "f": "a"},
+     {"p": "Laptop:", "f": "a"},
+     {"math": "W = 11.4\\,\\text{V} \\cdot 4.0\\,\\text{Ah} = {n:mis-laptop:3}\\,\\text{Wh}", "f": "a"},
+     {"answer": "**The laptop battery.**", "f": "a"},
+     {"p": "The ampere-hour is a unit of charge, not of energy.", "f": "a"}
+   ],
+   "right": [{"fig": "kalvo/banks", "f": false}],
+   "notes": "Many compare only the milliampere-hours. Ask for a guess before the calculation."},
+
+  {"type": "muistiinpano", "id": "latauspiiri", "title": "Charging circuit and current", "cols": "c46",
+   "left": [
+     {"p": "Voltage law in the loop:", "f": false},
+     {"math": "U_\\text{ch} - RI - R_\\text{s} I - E = 0", "f": false},
+     {"math": "I = \\frac{U_\\text{ch} - E}{R + R_\\text{s}}", "main": true},
+     {"p": "The battery charges only when $U_\\text{ch} > E$."},
+     {"p": "Terminal voltage during charging:", "f": "u"},
+     {"math": "U = E + R_\\text{s} I", "f": "u"}
+   ],
+   "right": [{"fig": "fy6-9/latauspiiri", "crop": "30 26 564 326", "f": false}],
+   "notes": "$R$ is the resistance of the charger and wires, $R_\\text{s}$ the internal resistance of the battery and $E$ the source voltage."},
+
+  {"type": "tilanne", "id": "potentiaali", "title": "Potential in the charging loop", "cols": "c64",
+   "left": [{"fig": "kalvo/potential", "crop": "28 0 572 340", "f": false}],
+   "right": [
+     {"p": "Point $A$ is the negative terminal of the charger. In the charger the potential **rises** by $4.5\\,\\text{V}$.", "f": false},
+     {"p": "In the resistor $R$ and in the internal resistance it **drops**."},
+     {"p": "In the battery it also drops by $E$ after point $C$."},
+     {"p": "The potential of the positive terminal of the battery (point $B$), $3.62\\,\\text{V}$, is the terminal voltage."}
+   ],
+   "notes": "$R = 0.40\\,\\Omega$, $R_\\text{s} = 0.10\\,\\Omega$, $E = 3.40\\,\\text{V}$, $I = 2.2\\,\\text{A}$. Rise $4.5\\,\\text{V} = 0.88 + 0.22 + 3.40\\,\\text{V}$."},
+
+  {"type": "esimerkki", "id": "esim", "title": "Charging a battery cell", "cols": "c46",
+   "left": [
+     {"p": "The source voltage of a battery cell is $3.70\\,\\text{V}$ and its internal resistance is $0.10\\,\\Omega$. The voltage of the charger is $4.20\\,\\text{V}$, and the resistance of the charger and wires is $0.15\\,\\Omega$.", "f": false},
+     {"p": "**a)** How large is the charging current?", "f": false},
+     {"p": "**b)** What is the terminal voltage of the cell during charging?", "f": false}
+   ],
+   "right": [{"fig": "kalvo/ex", "f": false}],
+   "notes": "The same example is on the chapter page. Ask first: which of the numbers is $E$ and which is $U_\\text{ch}$?"},
+
+  {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Solution: charging a battery cell", "cols": "c64",
+   "left": [
+     {"h": "a) Voltage law, solve for the current"},
+     {"math": "I = \\frac{U_\\text{ch} - E}{R + R_\\text{s}}", "main": true},
+     {"math": "I = \\frac{4.20\\,\\text{V} - 3.70\\,\\text{V}}{0.15\\,\\Omega + 0.10\\,\\Omega} = {n:ex-I:2}\\,\\text{A}"},
+     {"h": "b) In charging the terminal voltage is greater than $E$"},
+     {"math": "U = E + R_\\text{s} I = 3.70\\,\\text{V} + 0.10\\,\\Omega \\cdot {n:ex-I:2}\\,\\text{A} = {n:ex-U:3}\\,\\text{V}"},
+     {"answer": "$I = {n:ex-I:2}\\,\\text{A}$ and $U = {n:ex-U:3}\\,\\text{V}$"}
+   ],
+   "right": [{"fig": "kalvo/ex-i", "f": false}],
+   "notes": "Reasonableness: $4.20\\,\\text{V} - 0.15\\,\\Omega \\cdot 2.0\\,\\text{A} = 3.90\\,\\text{V}$. Without $E$ the current would be ${n:ex-noE:3}\\,\\text{A}$."},
+
+  {"type": "ennusta", "id": "ennuste2", "title": "What happens if the charger voltage is too low?", "box": "Predict", "cols": "c46",
+   "left": [
+     {"p": "The source voltage of the cell is $4.04\\,\\text{V}$ and the voltage of the charger only $3.6\\,\\text{V}$. The charger has no diode.", "f": false},
+     {"p": "**A** The cell charges more slowly.", "f": false},
+     {"p": "**B** No current passes.", "f": false},
+     {"p": "**C** The cell discharges into the charger.", "f": false},
+     {"p": "**D** The cell charges as before.", "f": false},
+     {"answer": "**C.** The current reverses: $I = {n:koe2-U3.6-I:2}\\,\\text{A}$.", "f": "a"}
+   ],
+   "right": [{"fig": "kalvo/low", "f": false}],
+   "notes": "Everyone chooses before the reveal. $I = (3.6 - 4.04)\\,\\text{V} : 0.50\\,\\Omega$."},
+
+  {"type": "kokeile", "id": "koe2", "title": "Experiment 2: change only the charger voltage", "poster": "fy6-9/latauspiiri",
+   "notes": "Charge level at the start $80\\,\\%$, duration $0$, $R = 0.40\\,\\Omega$. $U_\\text{ch} = 3.6$, $4.0$, $4.2$ and $4.6\\,\\text{V}$. Current of the model: ${n:koe2-U3.6-I:2}$, ${n:koe2-U4.0-I:1}$, ${n:koe2-U4.2-I:2}$ and ${n:koe2-U4.6-I:3}\\,\\text{A}$."},
+
+  {"type": "pohdi", "id": "hidastuu", "title": "Explain now: why does charging slow down?", "cols": "c46",
+   "left": [
+     {"p": "The voltage of the charger stays the same.", "f": false},
+     {"p": "The source voltage $E$ of the battery **grows** as the battery charges.", "f": "a"},
+     {"p": "The difference $U_\\text{ch} - E$ decreases, so the current $I$ decreases.", "f": "a"},
+     {"p": "(The graph is from the model.) A real Li-ion battery: first the current is roughly constant, and at the upper voltage limit the current gradually decreases.", "f": "b"}
+   ],
+   "right": [{"fig": "kalvo/it", "f": false}],
+   "notes": "Return to the explanations from the start. The graph is from the simplified model; a real battery is controlled by electronics."},
+
+  {"type": "muistiinpano", "id": "energia", "title": "Energy in charging", "cols": "c46",
+   "left": [
+     {"p": "Energy delivered by the charger:", "f": false},
+     {"math": "W_\\text{ch} = U_\\text{ch} Q", "f": false},
+     {"p": "Only the part given by the source voltage is stored as chemical energy."},
+     {"p": "The rest becomes internal energy of the resistances $R$ and $R_\\text{s}$."},
+     {"math": "\\eta = \\frac{W_\\text{batt}}{W_\\text{ch}}", "main": true, "f": "e"},
+     {"p": "Battery in the figure: $\\eta \\approx {n:full-eta:2}\\,\\%$", "f": "e"}
+   ],
+   "right": [{"fig": "fy6-9/energia", "crop": "24 24 560 310", "f": false}],
+   "notes": "In the figure a $2.0\\,\\text{Ah}$ battery is charged from empty to full with a $4.5\\,\\text{V}$ charger: $9.0\\,\\text{Wh}$ from the charger, $7.6\\,\\text{Wh}$ into the battery."},
+
+  {"type": "pohdi", "id": "pikalataus", "title": "What does faster charging cost?", "cols": "c46",
+   "left": [
+     {"p": "An empty cell is charged to full with a $4.4\\,\\text{V}$, $4.6\\,\\text{V}$ or $5.0\\,\\text{V}$ charger.", "f": false},
+     {"p": "Cell of the model: $2.0\\,\\text{Ah}$, $R + R_\\text{s} = 0.50\\,\\Omega$.", "f": false},
+     {"p": "How do the charging time and the share changed into internal energy change as the voltage increases?", "f": false},
+     {"p": "Greater voltage: greater current and faster charging.", "f": "a"},
+     {"p": "Charging time: ${n:koe3-U4.4-tfull:2}\\,\\text{h}$, ${n:koe3-U4.6-tfull:2}\\,\\text{h}$ and ${n:koe3-U5.0-tfull:2}\\,\\text{h}$", "f": "a"},
+     {"p": "Efficiency: ${n:koe3-U4.4-eta:2}\\,\\%$, ${n:koe3-U4.6-eta:2}\\,\\%$ and ${n:koe3-U5.0-eta:2}\\,\\%$", "f": "b"},
+     {"answer": "A greater part of the energy becomes internal energy.", "f": "b"}
+   ],
+   "right": [{"fig": "kalvo/fast", "f": "b"}],
+   "notes": "Ask first what a greater charger voltage does to the current. The numbers are calculated by the model, not measurements."}
+ ]
+}

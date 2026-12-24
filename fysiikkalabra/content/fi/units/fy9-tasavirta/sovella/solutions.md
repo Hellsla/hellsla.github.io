@@ -8,7 +8,7 @@
 **Muunnokset:** Suureet ovat perusyksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $P = 13{,}5\,\text{V} \cdot 12{,}0\,\text{A} = 162\,\text{W}$, $I_1 = \dfrac{12{,}0\,\text{A}}{10} = 1{,}20\,\text{A}$ ja $R_1 = \dfrac{13{,}5\,\text{V}}{1{,}20\,\text{A}} = 11{,}25\,\Omega$
 **Vastaus:** Lämmittimen teho on $P \approx 162\,\text{W}$ ja yhden raidan resistanssi $R_1 \approx 11{,}3\,\Omega$, kolme merkitsevää numeroa kuten jännite ja virta.
-**Järkevyys:** Koko lämmittimen resistanssi on $\tfrac{11{,}25\,\Omega}{10} = 1{,}125\,\Omega$, ja $\tfrac{13{,}5\,\text{V}}{1{,}125\,\Omega} = 12{,}0\,\text{A}$, kuten mitattiin. Muutaman sadan watin teho riittää sulattamaan ohuen huurteen lasista muutamassa minuutissa.
+**Järkevyys:** Koko lämmittimen resistanssi on $\tfrac{11{,}25\,\Omega}{10} = 1{,}125\,\Omega$, ja $\tfrac{13{,}5\,\text{V}}{1{,}125\,\Omega} = 12{,}0\,\text{A}$, kuten mitattiin. Runsaan sadan watin teho riittää sulattamaan ohuen huurteen lasista muutamassa minuutissa.
 
 ### b)
 **Annettu:** raidan resistanssi $R_1 = 11{,}25\,\Omega$ (a-kohta), pituus $l = 1{,}10\,\text{m}$, leveys $b = 3{,}0\,\text{mm}$, resistiivisyys $\rho = 3{,}0 \cdot 10^{-7}\,\Omega\cdot\text{m}$
@@ -50,7 +50,7 @@ $$, ja $\tfrac{(12{,}38\,\text{V})^2}{1{,}125\,\Omega} \approx 136\,\text{W}$, s
 ### Yleisiä virheitä
 - a-kohdassa raidan resistanssiksi lasketaan koko lämmittimen resistanssi $\tfrac{13{,}5\,\text{V}}{12{,}0\,\text{A}} = 1{,}125\,\Omega$, tai raidat oletetaan sarjaan, jolloin resistanssi jaetaan kymmenellä väärään suuntaan.
 - b-kohdassa millimetrejä ei muuteta metreiksi, tai poikkipinta-alaksi otetaan $\pi r^2$, vaikka raita on litteä.
-- c-kohdassa oletetaan, että muiden raitojen virta kasvaa, koska kokonaisvirta "jakautuu" yhdeksälle.
+- c-kohdassa oletetaan, että muiden raitojen virta kasvaa, koska kokonaisvirta ”jakautuu” yhdeksälle.
 - d-kohdassa sisäinen resistanssi unohdetaan tai teho lasketaan lähdejännitteellä $\tfrac{(12{,}6\,\text{V})^2}{1{,}125\,\Omega} = 141\,\text{W}$.
 
 ### Hyväksytään myös
@@ -417,10 +417,10 @@ $$ ja $t = \dfrac{6{,}914 \cdot 10^{7}\,\text{J}}{3000\,\text{W}} = 23\,045\,\te
 **Järkevyys:** Veden saama energia on $\tfrac{6{,}914 \cdot 10^{7}\,\text{J}}{3{,}6 \cdot 10^{6}\,\text{J/kWh}} = 19{,}2\,\text{kWh}$, ja $3{,}0\,\text{kW} \cdot 6{,}4\,\text{h} = 19{,}2\,\text{kWh}$. Lämmitys mahtuu yön tunteihin, ja se maksaa noin $19{,}2\,\text{kWh} \cdot 0{,}14\,\tfrac{\text{€}}{\text{kWh}} \approx 2{,}7\,\text{€}$. Lämpöhäviöt pidentävät aikaa hieman.
 
 ### b)
-**Annettu:** lämpöhäviö $E = 1{,}6\,\text{kWh}$ vuorokaudessa, hinta $a = 14\,\text{snt/kWh}$
+**Annettu:** lämpöhäviö $W = 1{,}6\,\text{kWh}$ vuorokaudessa, hinta $a = 14\,\text{snt/kWh}$
 **Kysytty:** häviöiden keskimääräinen teho $P$ ja vuoden kustannus $K$
 **Periaate:** Keskimääräinen teho on energia jaettuna ajalla (luku *Sähköteho ja vastuksen lämpeneminen*). Varaajan termostaatti korvaa häviöt sähköllä, joten häviöenergia maksaa saman kuin sähkö (luku *Sähköenergia kotona*).
-**Kaava:** $P = \dfrac{E}{t}$ ja $K = a \cdot 365E$
+**Kaava:** $P = \dfrac{W}{t}$ ja $K = a \cdot 365W$
 **Muunnokset:** $1{,}6\,\text{kWh} = 1600\,\text{Wh}$, $1\,\text{vrk} = 24\,\text{h}$ ja $14\,\text{snt/kWh} = 0{,}14\,\text{€/kWh}$
 **Sijoitus:** $P = \dfrac{1600\,\text{Wh}}{24\,\text{h}} = 66{,}7\,\text{W}$, vuodessa $365 \cdot 1{,}6\,\text{kWh} = 584\,\text{kWh}$ ja $K = 0{,}14\,\tfrac{\text{€}}{\text{kWh}} \cdot 584\,\text{kWh} = 81{,}8\,\text{€}$
 **Vastaus:** Häviöiden keskimääräinen teho on $P \approx 67\,\text{W}$, ja häviöt maksavat noin $82\,\text{€}$ vuodessa. Tarkkuus on kaksi merkitsevää numeroa kuten häviö $1{,}6\,\text{kWh}$ ja hinta $14\,\text{snt/kWh}$.
@@ -438,19 +438,19 @@ $$ ja $t = \dfrac{6{,}914 \cdot 10^{7}\,\text{J}}{3000\,\text{W}} = 23\,045\,\te
 
 ### d)
 **Annettu:** suihkun kesto $10\,\text{min}$, vesivirta $8{,}0\,\text{l/min}$, suihkuveden lämpötila $40\,{}^\circ\text{C}$, kylmän veden lämpötila $15\,{}^\circ\text{C}$, $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
-**Kysytty:** suihkun lämpimän veden vaatima sähköenergia $E$
+**Kysytty:** suihkun lämpimän veden vaatima sähköenergia $W$
 **Periaate:** Suihkuvesi on lämmitetty $15\,{}^\circ\text{C}$:sta $40\,{}^\circ\text{C}$:een, joten sen saama energia on $cm\Delta T$ (luku *Aineen lämpeneminen ja jäähtyminen*). Sama energia on tullut varaajan vastuksesta sähköenergiana, koska vastuksen hyötysuhde on käytännössä $100\,\%$; ei ole väliä, sekoitetaanko $70\,{}^\circ\text{C}$:n vettä kylmään, koska lopputulos on sama määrä $40\,{}^\circ\text{C}$:n vettä.
-**Kaava:** $E = cm\Delta T$
+**Kaava:** $W = cm\Delta T$
 **Muunnokset:** $m = 10 \cdot 8{,}0\,\text{kg} = 80\,\text{kg}$, $\Delta T = 40\,{}^\circ\text{C} - 15\,{}^\circ\text{C} = 25\,\text{K}$ ja lopuksi $1\,\text{kWh} = 3{,}6 \cdot 10^{6}\,\text{J}$
 **Sijoitus:** $$
 \begin{aligned}
-E &= 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 80\,\text{kg} \cdot 25\,\text{K} \\
+W &= 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 80\,\text{kg} \cdot 25\,\text{K} \\
 &= 8{,}38 \cdot 10^{6}\,\text{J} \\
 &= \dfrac{8{,}38 \cdot 10^{6}\,\text{J}}{3{,}6 \cdot 10^{6}\,\text{J/kWh}} \\
 &= 2{,}33\,\text{kWh}
 \end{aligned}
 $$
-**Vastaus:** Suihku vastaa noin $E \approx 2{,}3\,\text{kWh}$ sähköenergiaa, kaksi merkitsevää numeroa kuten vesivirta $8{,}0\,\text{l/min}$.
+**Vastaus:** Suihku vastaa noin $W \approx 2{,}3\,\text{kWh}$ sähköenergiaa, kaksi merkitsevää numeroa kuten vesivirta $8{,}0\,\text{l/min}$.
 **Järkevyys:** Suihku maksaa noin $2{,}33\,\text{kWh} \cdot 0{,}14\,\tfrac{\text{€}}{\text{kWh}} \approx 33\,\text{snt}$. Täysi varaaja ($19{,}2\,\text{kWh}$) riittää noin $\tfrac{19{,}2}{2{,}33} \approx 8$ tällaiseen suihkuun; samaan tulokseen päästään, kun huomataan, että suihkuveteen tarvitaan $70\,{}^\circ\text{C}$:n vettä noin $36\,\text{l}$.
 
 ### Yleisiä virheitä
@@ -550,7 +550,7 @@ $$
 
 ### Yleisiä virheitä
 - a-kohdassa resistanssi otetaan käyrän kulmakertoimesta tai lasketaan $R = I/U$, jolloin tulos on käänteisluku $0{,}105\,\text{S}$ eikä resistanssi.
-- b-kohdassa oletetaan, että lamppu noudattaa Ohmin lakia ja resistanssi pysyy samana, tai selitykseksi sanotaan vain "käyrä kaartuu" ilman lämpenemistä.
+- b-kohdassa oletetaan, että lamppu noudattaa Ohmin lakia ja resistanssi pysyy samana, tai selitykseksi sanotaan vain ”käyrä kaartuu” ilman lämpenemistä.
 - c-kohdassa vastus kytketään lampun kanssa rinnan, tai vastuksen jännitteeksi otetaan $4{,}0\,\text{V}$ eikä $1{,}0\,\text{V}$.
 - d-kohdassa vastuksen tehoksi lasketaan $R I^2$ väärällä virralla, tai lampun osuus jaetaan vastuksen tehosta ($0{,}75 : 0{,}25 = 3{,}0$) eikä kokonaistehosta.
 

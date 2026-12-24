@@ -2,7 +2,7 @@
 
 > **Why** does very weak light or an electron beam draw first random single points on the screen, from which a fringe pattern arises only after thousands of hits?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a dim laboratory. On the table are a laser, whose light is dimmed with filters, a double-slit plate and a screen. The beam of light is so weak that it is drawn as a dashed line. On the screen are red dots that become denser into vertical fringes. Next to the table, a counter shows on the screen of a detector." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a dim laboratory. On the table are a laser, whose light is dimmed with filters, a double-slit plate and a screen. The beam of light is so weak that it is drawn as a dashed line. On the screen are red dots that become denser into horizontal fringes. Next to the table, a counter shows on the screen of a detector." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-4-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

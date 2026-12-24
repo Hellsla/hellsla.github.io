@@ -40,5 +40,11 @@
       "term": "Snellin laki",
       "explain": "Taittumislaki $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$, jossa kulmat mitataan normaalista. Optisesti tiheämpään aineeseen valo taittuu kohti normaalia."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy7-valon-nopeus": "Valo on sähkömagneettista aaltoa. Tyhjiössä $c = 3{,}00\\cdot10^8\\,\\text{m/s}$.",
+    "card:fy5-heijastuminen": "Heijastuskulma = tulokulma. Kulma mitataan pinnan normaalista.",
+    "card:fy5-aaltoliikkeen-perusyhtalo": "Aallon nopeus on $v = f\\lambda$.",
+    "math:trigonometria-suorakulmainen": "Suorakulmaisessa kolmiossa $\\sin\\alpha$ = vastainen kateetti : hypotenuusa."
+  }
 }

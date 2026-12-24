@@ -319,7 +319,7 @@
      "p": "Conditions: a **dilute** gas, **the same amount**."
     },
     {
-     "p": "$T = \\theta + 273.15\\,\\text{K}$, where $\\theta$ is the Celsius temperature as a number."
+     "p": "$T = (\\theta + 273.15)\\,\\text{K}$, where $\\theta$ is the Celsius temperature as a number."
     }
    ],
    "right": [
@@ -420,8 +420,11 @@
    "cols": "c46",
    "left": [
     {
+     "p": "A closed amount of gas:",
+     "f": false
+    },
+    {
      "list": [
-      "A closed amount of gas:",
       "$T$ constant: $p_1 V_1 = p_2 V_2$.",
       "$p$ or $V$ constant: proportionality to the **temperature in kelvins**.",
       "$T$ constant: you get a straight line when $p$ is plotted as a function of $1/V$."

@@ -5,12 +5,12 @@
            "c_u": "1.602e-19*0.350*(0.213/2)/(7.50e4/0.250)/1.661e-27"},
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY7 · luku 2", "fig": "kalvo/title",
-     "keys": ["**Magneettinen voima** kääntää, sähkökenttä kiihdyttää", "**Ympyrärata** magneettikentässä", "**Nopeusvalitsin** ja massaspektrometri"],
+     "keys": ["**Magneettinen voima** kääntää, sähkökenttä kiihdyttää", "**Hiukkasen rata** magneettikentässä", "**Nopeusvalitsin** ja massaspektrometri"],
      "notes": "Paljasta nuolet yksi kerrallaan: ensin nopeus, sitten voima. Kysy ennen voimaa, mihin se osoittaa. Koukku: miten hiili-14-atomit erotetaan tavallisista hiiliatomeista?"},
 
     {"type": "ennusta", "id": "ennuste", "title": "Mitä rataa positiivinen hiukkanen kulkee?",
      "left": [
-       {"p": "Hiukkanen tulee vasemmalta magneettikenttään, joka osoittaa **paperiin sisään** ($\\times$).", "f": false},
+       {"p": "Hiukkanen tulee vasemmalta magneettikenttään, joka osoittaa **paperiin sisään** ($\\times$). C:ssä radan säde pysyy samana, D:ssä se kasvaa koko ajan.", "f": false},
        {"options": [{"fig": "kalvo/opt-straight"}, {"fig": "kalvo/opt-down"}, {"fig": "kalvo/opt-up", "right": true}, {"fig": "kalvo/opt-spiral"}], "f": false},
        {"p": "**C:** oikean käden sääntö antaa voiman ylöspäin. Voima on yhtä suuri ja koko ajan kohtisuorassa nopeutta vastaan, joten rata on ympyränkaari."}
      ],

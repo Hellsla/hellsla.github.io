@@ -1,6 +1,6 @@
 # Putoamiskiihtyvyys: $v = g\,t$
 
-> **Miksi** vasara ja höyhen osuivat Kuun pintaan yhtä aikaa, kun astronautti pudotti ne samaan aikaan, vaikka Maassa höyhen leijailee hitaasti alas?
+> **Miten** vasara ja höyhen putoavat, kun astronautti pudottaa ne Kuussa samaan aikaan, ja miksi Maassa höyhen leijailee hitaasti alas?
 
 <svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: astronautti Kuun harmaalla pinnalla mustaa taivasta vasten, taustalla kuumoduuli ja taivaalla Maa. Astronautti on pudottanut vasaran ja höyhenen samaan aikaan; haaleat välikuvat näyttävät, että ne ovat joka hetki samalla korkeudella ja että peräkkäisten välikuvien välit kasvavat putoamisen aikana." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-6-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>

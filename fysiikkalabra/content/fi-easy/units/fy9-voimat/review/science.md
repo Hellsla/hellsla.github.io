@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: abc0f07034e445e8
+CONTENT-HASH: 9d6053c518ed9be8
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the force diagrams of the volleyball task and s4 c; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- s7a: the sf rule in the calculation criterion (two sf) matches the model answer, but the read value 18,6 m/s has three sf; the same holds in the unchanged model solution, so it is not a new defect.
-- s7d (unchanged part): the criterion shows k ≈ 0,31 and then uses 0,315; rounding only.
+None.
 
 ## Checked
-Recomputed s7 (a: 9,3 and 1,5 m/s²; b: 623 N, 85 %; sums 3+4+4+4=15) and s8 (d: 12,25 m, 17,6 m; sums 5+3+4+5+3=20); criteria match the model solutions.
-New calculation criteria (s7a, s7b) and the new reasonableness criterion (s8d) are physically correct; sf statements consistent with the data.
+- Volleyball: the ball rises, so the air pushes from above, downwards, tip on the upper side; G = 0.270 · 9.81 = 2.649 N from the centre; a down, v up. a = 9.81 + 0.60/0.270 = 12.03 m/s². The arrows agree with mg + F_v = ma.
+- s4 c: the car moves right; air resistance pushes on the front, to the left; rolling resistance is at the road surface, to the left; static friction on the driving wheels to the right. 30 − 6 − 10 > 0 agrees with a to the right; N = G. No third-law pair or velocity among the forces.
+- The plain Finnish text has the same changed numbers as the other two languages (answers and tolerances compared by script).

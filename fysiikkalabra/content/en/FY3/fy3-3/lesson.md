@@ -10,7 +10,7 @@
 When you study a phenomenon, you separate the part of the world you are looking at from the rest. The separated part is the thermodynamic system, and everything outside it is the surroundings. The air in a bicycle tyre is an example of a system. If no matter can leave or enter the system, the system is closed. The state of a system is described by state variables: temperature, pressure and volume, and the amount of substance. Pressure is force per unit area; its unit is the pascal (Pa), and $1\,\text{kPa} = 1000\,\text{Pa}$. Pressure is studied in more detail later. When you change one state variable of a gas system, at least one of the others changes too.
 
 ```pysahdy
-The air in a bicycle tyre is the system. What is the surroundings then?
+The air in a bicycle tyre is the system. What are the surroundings then?
 ---
 The surroundings are everything outside the system, for example the tyre, the rim and the outside air.
 ```
@@ -18,7 +18,7 @@ The surroundings are everything outside the system, for example the tyre, the ri
 <svg data-fig="system" viewBox="0 0 600 340" role="img" aria-label="Principle diagram, not to scale: gas in a cylinder whose upper end is closed by a movable piston. The gas is a thermodynamic system; its boundary is drawn as a dashed line around the gas. The walls of the cylinder, the piston and the rest of the world are the surroundings. The state variables that describe the state of the system are pressure p, volume V and temperature T." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-3-system.webp" x="0" y="0" width="600" height="351.2" preserveAspectRatio="none"/>
   <foreignObject x="180" y="175.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T$</div></foreignObject>
-  <foreignObject x="224" y="154.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$p$</div></foreignObject>
+  <foreignObject x="224" y="158.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$p$</div></foreignObject>
   <foreignObject x="72" y="205.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$V$</div></foreignObject>
   <foreignObject x="412" y="220.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{system}$</div></foreignObject>
   <foreignObject x="412" y="175.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{boundary}$</div></foreignObject>

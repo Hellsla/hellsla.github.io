@@ -3,6 +3,7 @@ figures: force red, motion and distance muted or ink."""
 import importlib.util
 import pathlib
 import re
+import figlib
 from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, SAND, SAND_LIGHT, IRON, METAL_EDGE, ALUMINIUM, COLD_LIGHT, HEAT, HEAT_LIGHT, fi
 from fbd import FBD, FORCE, dashed_arrow
 
@@ -248,7 +249,22 @@ def forces():
     return f.svg()
 
 
-FIGURES = {"carry-lift": lambda: page_figure("carry-lift"), "joule": lambda: page_figure("joule", 1.6),
+def _stepped(draw, keys):
+    """The page's figure with the named labels revealed by the slide's steps (keys: label source text -> step)."""
+    orig = figlib.Fig.tex
+
+    def tex(self, x, y, s, *a, **k):
+        if s in keys: self.add(f'<g class="f" data-f="{keys[s]}">')
+        orig(self, x, y, s, *a, **k)
+        if s in keys: self.add("</g>")
+    figlib.Fig.tex = tex
+    try: svg = draw()
+    finally: figlib.Fig.tex = orig
+    first = "".join(f'<g class="f" data-f="{k}"></g>' for k in sorted(set(keys.values())))
+    return re.sub(r"(<svg\b[^>]*>)", lambda m: m[1] + first, svg, count=1)
+
+
+FIGURES = {"carry-lift": lambda: page_figure("carry-lift"), "joule": lambda: _stepped(lambda: page_figure("joule", 1.6), {r"\text{vesi lämpenee}": "g1", r"\text{työ} \to \text{sisäenergia}": "g2"}),
            "work-graphs": lambda: page_figure("work-graphs", 1.6), "lift": lift, "graph": graph, "title": title, "opt-hold": opt_hold, "opt-carry": opt_carry, "opt-lift": opt_lift, "opt-wall": opt_wall,
            "component": component, "double": double, "spring": spring, "clocks": clocks, "stairs": stairs, "forces": forces}
 
@@ -263,5 +279,13 @@ def _padded(draw, left, top, right, bottom):
     return wider
 
 
+def _longer(name, left, right):
+    """Room for "motion" at the edge, only where the word for "liike" is longer (checked when the figure is drawn)."""
+    draw = FIGURES[name]
+    return lambda: _padded(draw, left, 0, right, 0)() if figlib.TEXTS.get("liike", "liike") != "liike" else draw()
+
+
 for _name, _pad in (("component", (0, 0, 50, 0)),):
     FIGURES[_name] = _padded(FIGURES[_name], *_pad)
+for _name, _pad in (("carry-lift", (0, 45)), ("lift", (40, 0))):
+    FIGURES[_name] = _longer(_name, *_pad)

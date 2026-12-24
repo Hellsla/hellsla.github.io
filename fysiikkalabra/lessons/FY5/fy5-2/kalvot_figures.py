@@ -5,6 +5,8 @@ from fbd import FBD, FORCE
 import herolib as H
 import importlib.util
 import pathlib
+import figlib
+import re
 
 _spec = importlib.util.spec_from_file_location("fy52_page_figures", pathlib.Path(__file__).with_name("figures.py"))
 page = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(page)
@@ -70,8 +72,14 @@ def _opt(fid, l1, l2, label):
 
 
 def opt_equal(): return _opt("kal2-opteq", 60, 60, "Tukivoimat N1 ja N2 ovat yhtä pitkät, kumpikin puolet painon G nuolesta.")
-def opt_moved(): return _opt("kal2-optmoved", 35, 85, "Keskikohtaa lähempänä olevan tuen voima N2 on pidempi kuin N1; yhdessä paino G:n pituiset.")
-def opt_far(): return _opt("kal2-optfar", 85, 35, "Kauempana keskikohdasta olevan tuen voima N1 on pidempi kuin N2; yhdessä paino G:n pituiset.")
+# Arm lengths from the centre of gravity (x = 120) to the drawn forces (x = 34 and 172): 86 and 52. The lengths are G/2
+# = 60 each, so G = 120, and only N1 · 86 = N2 · 52 with N1 + N2 = 120 is in equilibrium.
+_N1 = 120 * (172 - 120) / (172 - 34)
+_N2 = 120 - _N1
+
+
+def opt_moved(): return _opt("kal2-optmoved", _N1, _N2, "Keskikohtaa lähempänä olevan tuen voima N2 on pidempi kuin N1; yhdessä paino G:n pituiset.")
+def opt_far(): return _opt("kal2-optfar", _N2, _N1, "Kauempana keskikohdasta olevan tuen voima N1 on pidempi kuin N2; yhdessä paino G:n pituiset.")
 def opt_both(): return _opt("kal2-optboth", 78, 78, "Tukivoimat ovat yhtä pitkät ja kumpikin pidempi kuin puolet painon nuolesta.")
 
 
@@ -126,7 +134,7 @@ def _log_scene(xb, fid, label):
     for x, shirt in ((X(0) + 26, COLD), (X(xb), HOT)):
         H.person(f, x, yfeet, shirt=shirt, trousers=INK, sc=0.62, arms="up")
     f.rect(X(0), top - 14, 440, 40, SAND_DARK, INK, 3, 18)
-    for x in (X(0) + 24, X(xb) - 24, X(xb) + 24):
+    for x in (X(0) + 2, X(0) + 50, X(xb) - 24, X(xb) + 24):
         f.circle(x, yfeet - 207, 9, SAND_LIGHT, INK, 1.5)
     f.tex(X(0) - 20, 340, r"\text{A}", "end")
     f.tex(X(xb) + 52, 340, r"\text{B}", "start")
@@ -136,7 +144,7 @@ def _log_scene(xb, fid, label):
 def log():
     f, X = _log_scene(3.0, "kal2-log", "Kaksi kantajaa kantaa 4,00 m pitkää hirttä. A on etupäässä ja B 1,00 m:n päässä takapäästä.")
     dim(f, X(0), X(4), 70, r"4{,}00\,\text{m}", 36, 200)
-    dim(f, X(3), X(4), 140, r"1{,}00\,\text{m}", 36, 200)
+    dim(f, X(3), X(4), 140, r"1{,}00\,\text{m}", 30, 200)
     return f.svg()
 
 
@@ -221,6 +229,13 @@ def tip_b(): return _tip(3.5, "kal2-tipb")
 def tip_c(): return _tip(3.78, "kal2-tipc")
 
 
-FIGURES = {"title": title, "pair": pair, "centre": centre, "log": log, "log-solution": log_solution, "log-end": log_end, "log-end-fbd": log_end_fbd,
+def lankku_poster():
+    """The page's figure fy5-2/lankku as a poster: its label does not tell the answer of the slides' question."""
+    label = "Voimakuvio: lankku kahden tuen varassa; paino G alas ja tukivoimat N1 ja N2 ylös."
+    label = figlib.TEXTS.get(label, label)
+    return re.sub(r'aria-label="[^"]*"', lambda m: f'aria-label="{label}"', page.FIGURES["lankku"](), count=1)
+
+
+FIGURES = {"lankku-poster": lankku_poster, "title": title, "pair": pair, "centre": centre, "log": log, "log-solution": log_solution, "log-end": log_end, "log-end-fbd": log_end_fbd,
            "cradle": cradle, "cradle-fbd": cradle_fbd, "tip-a": tip_a, "tip-b": tip_b, "tip-c": tip_c,
            "opt-equal": opt_equal, "opt-moved": opt_moved, "opt-far": opt_far, "opt-both": opt_both}

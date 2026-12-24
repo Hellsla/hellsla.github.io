@@ -4,6 +4,7 @@ import base64
 import importlib.util
 import pathlib
 import re
+import figlib
 from figlib import Fig, fi, n, INK, MUTED, WHITE, RULE, ALUMINIUM, METAL_EDGE, IRON, COPPER, SAND, SAND_LIGHT, HEAT, \
     HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT, GOOD, GOOD_LIGHT, ICE
 
@@ -46,7 +47,7 @@ def home():
     f.tex(200, 180, r"3 \cdot 25\,\text{A}", "start", w=190, bg=True)
     f.tex(640, 250, r"\text{kiuas}", "middle", w=190, bg=True)
     f.tex(640, 395, r"\text{pistorasiat}", "middle", w=240, bg=True)
-    f.tex(690, 505, r"\text{oma ryhmä}", "middle", w=260, bg=True)
+    f.tex(690 if figlib.DECIMAL == "{,}" else 650, 505, r"\text{oma ryhmä}", "middle", w=260, bg=True)
     f.tex(435, 492, r"30\,\text{mA}", "middle", w=170, bg=True)
     return crop(f.svg(), 20, 20, 970, 620)
 
@@ -71,7 +72,7 @@ def three():
     f = Fig("kal-three", 440, "Kolme vaihejohdinta L1, L2, L3 ja nollajohdin N sähkökeskuksesta latausasemalle. Jokaisen vaiheen ja "
             "nollan välillä on 230 volttia.", size=34)
     f.rect(20, 40, 120, 360, ALUMINIUM, INK, 3, 10)
-    f.tex(80, 425, r"\text{keskus}", "middle")
+    f.tex(80 if figlib.DECIMAL == "{,}" else 125, 425, r"\text{keskus}", "middle")   # "consumer unit" is wider
     f.rect(470, 110, 110, 220, WHITE, INK, 3.5, 14)
     f.rect(490, 135, 70, 30, COLD_LIGHT, INK, 2, 4)
     f.circle(525, 240, 24, IRON, INK, 2.5)
@@ -235,13 +236,10 @@ def fuse():
 
 
 def curve():
-    """The page's charging curve with the label of 99 % moved off the line."""
+    """The page's charging curve (its label of 99 % is already clear of the line)."""
     spec = importlib.util.spec_from_file_location("fy616_page_figures", pathlib.Path(__file__).with_name("figures.py"))
     page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
-    svg = page.curve()
-    m = re.search(r'<foreignObject x="([\d.]+)" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*99\\,)', svg)
-    assert m
-    return svg[:m.start()] + f'<foreignObject x="{float(m[1]) + 66:g}" y="{float(m[2]) - 36:g}"' + svg[m.end():]
+    return page.curve()
 
 
 FIGURES = {"title": title, "home": home, "flow": flow, "three": three, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c,

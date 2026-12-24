@@ -110,6 +110,7 @@
     const box = e.target;
     if (!unit || !box || !box.matches || !box.open || box.querySelector('.hardstep')) return;
     if (!box.matches('details.solution') && !box.matches('.practice-task > details.reveal')) return;
+    if (box.matches('.johda-sol')) return;   // a theory derivation is not a task (76.5-G)
     const task = box.closest(TASK); if (!task || !task.id || !read()) return;
     const k = taskKey(task.id), row = document.createElement('div'), q = document.createElement('p'), chips = document.createElement('div');
     row.className = 'hardstep'; row.setAttribute('role', 'group'); q.className = 'hardstep-q'; q.id = 'hs-' + task.id; q.textContent = UI.q;

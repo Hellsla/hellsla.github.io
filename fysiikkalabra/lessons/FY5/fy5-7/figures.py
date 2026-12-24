@@ -310,7 +310,7 @@ def sovitus():
 def l1_kuvaaja():
     return sine_graph("fy57-l1", "Kuvaaja: punnuksen poikkeama x senttimetreinä ajan t funktiona nollasta kolmeen sekuntiin. "
                       "Pystyakselilla on apuviivat puolen senttimetrin välein ja lukuarvot kokonaisina senttimetreinä miinus "
-                      "kolmesta kolmeen, aika-akselilla apuviivat 0,2 sekunnin välein. Käyrä on sinikäyrä, joka lähtee nollasta "
+                      "kahdesta kolmeen, aika-akselilla apuviivat 0,2 sekunnin välein. Käyrä on sinikäyrä, joka lähtee nollasta "
                       "ylöspäin ja värähtelee tasapainoaseman molemmin puolin. Ensimmäinen huippu on hetkellä 0,3 s ja se osuu "
                       "apuviivalle, joka on kahden ja kolmen senttimetrin puolivälissä; pohjat ovat samalla etäisyydellä "
                       "tasapainoaseman alapuolella.", 2.5, 1.2, 3.0, 0.2, 0.6, 3.0, 0.5,
@@ -389,11 +389,11 @@ def _opt_curve(fid, label, amp, period):
 
 
 def opt_curve_slow():
-    return _opt_curve("fy57-opt-slow", "Vaihtoehto: (t,x)-kuvaaja, aika 0–5 sekuntia ja poikkeama miinus 8 sentistä 8 senttiin. Harmaa katkoviiva on alkuperäinen värähtely, jonka amplitudi on 4 senttiä ja jaksonaika 0,80 sekuntia. Sininen käyrä on yhtä korkea mutta aaltoilee puolta harvemmin: sen jaksonaika on 1,60 sekuntia.", 4, 1.6)
+    return _opt_curve("fy57-opt-slow", "Vaihtoehto: (t,x)-kuvaaja, aika 0–5 sekuntia ja poikkeama miinus 8 sentistä 8 senttiin. Harmaa katkoviiva on alkuperäinen värähtely, jonka amplitudi on 4 senttiä ja jaksonaika 0,80 sekuntia. Sinisen käyrän huiput ovat 4 sentin korkeudella hetkillä 0,4 s, 2,0 s ja 3,6 s.", 4, 1.6)
 
 
 def opt_curve_fast():
-    return _opt_curve("fy57-opt-fast", "Vaihtoehto: (t,x)-kuvaaja, aika 0–5 sekuntia ja poikkeama miinus 8 sentistä 8 senttiin. Harmaa katkoviiva on alkuperäinen värähtely, jonka amplitudi on 4 senttiä ja jaksonaika 0,80 sekuntia. Sininen käyrä on yhtä korkea mutta aaltoilee kaksi kertaa tiheämmin: sen jaksonaika on 0,40 sekuntia.", 4, 0.4)
+    return _opt_curve("fy57-opt-fast", "Vaihtoehto: (t,x)-kuvaaja, aika 0–5 sekuntia ja poikkeama miinus 8 sentistä 8 senttiin. Harmaa katkoviiva on alkuperäinen värähtely, jonka amplitudi on 4 senttiä ja jaksonaika 0,80 sekuntia. Sinisen käyrän huiput ovat 4 sentin korkeudella hetkillä 0,1 s, 0,5 s, 0,9 s ja niin edelleen samoin välein.", 4, 0.4)
 
 
 def opt_curve_high():

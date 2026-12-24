@@ -1,15 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 75ce231c53960aec
+CONTENT-HASH: 20f525ee79c1e5f1
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] solutions.md fy3-k3 a) Kaava — five independent equations are one aligned block, so the left sides are right-aligned at the equals signs and the block looks ragged with a wide empty box at 1280 px — acceptable; optional: leave as is, or split the block where the idea changes (G, p, then pV).
-- [Minor] solutions.md Kaava blocks of k5 b), k6 c) — a row that starts with = (continuation) sits under the equation it continues, correct; no change needed. Equals signs are in one column in every block I opened.
+- [Minor] koe/solutions.md:191 (k3 d) — "Vain loput energiasta jäi" agrees wrongly — "Vain loppu energiasta jäi".
+- [Minor] koe/solutions.md:427 (k6 e) — the overall conclusion sits inside the third error-source bullet — start a new paragraph after the list.
+- [Minor] 2a graph — label θ0 ≈ −273 °C, the answer beside it "noin −270 °C"; 2d says "noin 9 °C", its rubric "noin 10 °C" — use one value each (for science).
+- [Minor] ranges at 390 px ("3,0–5,0 m", "7–8 min", "290–330") — break at the dash, so the second part reads as negative — keep each range in one formula.
+- [Minor] Part instructions under "Osa" headings start in lower case; "Pisteytä oma vastauksesi · enintään 15 p" drops "p" to its own line — capitalise, non-breaking space (shared template).
 
 ## Checked
-- Earlier full review: contact-2.png, contact-3.png (Kaava blocks of k2–k7 at 390 px); page-390-29, page-390-35, page-1280-14; fig-1-390 (k1 work graph).
-- Delta (task 88.4b, k5 d): read git diff HEAD and the diff against origin/claude/88-4-koe-kielipariteetti-fy3 for content/fi/FY3/koe. Only three lines changed, as approved: Sijoitus "≈ 51{,}8 m", Vastaus "enintään noin 51 m", rubric units_precision "h ≈ 51,8 m, enintään noin 51 m". Decimal comma, units and LaTeX are correct. No other mention of 52 m remains. The Järkevyys line (35 m + about 17 m, 156 kPa / (947·9,81) ≈ 16,8 m) is compatible with 51,8 m. `practice.py check FY3/koe` is OK. No capture was needed: the change is text only and the layout is unchanged.
+- Own captures of preview/FY3-koe.html, all details opened: every tile at 390 px and the whole page at 1280 px (reduced montages).
+- All figures; no KaTeX errors, raw dollar signs, script errors or horizontal overflow.
+- Content changed during the review (k6 e bullet and rubric line): preview still showed the old sentences, so I substituted the two new ones into the page in memory and checked them at 390 px. Hash rechecked afterwards.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

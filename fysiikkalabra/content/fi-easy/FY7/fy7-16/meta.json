@@ -44,5 +44,12 @@
       "term": "desibeli",
       "explain": "Yksikkö dB, jolla esimerkiksi kuidun vaimennus ilmoitetaan. Jokainen $10\\,\\text{dB}$:n vaimennus pienentää tehon kymmenesosaan, ja noin $3\\,\\text{dB}$ puolittaa tehon."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy7-faradayn-induktiolaki": "Muuttuva vuo saa aikaan käämiin jännitteen $e = -N\\tfrac{\\Delta\\Phi}{\\Delta t}$.",
+    "card:fy7-lenzin-laki": "Muuttuva kenttä saa metalliin pyörrevirtoja. Ne lämmittävät metallia.",
+    "card:fy7-kokonaisheijastus": "Kokonaisheijastus pitää valon kuidussa. Nopeus kuidussa on $\\tfrac cn$.",
+    "card:fy5-intensiteettitaso": "Desibeli: $+10\\,\\text{dB}$ on 10-kertainen intensiteetti.",
+    "card:fy6-joulen-laki": "Vastuksessa sisäenergiaksi muuttuva teho on $P = RI^2$."
+  }
 }

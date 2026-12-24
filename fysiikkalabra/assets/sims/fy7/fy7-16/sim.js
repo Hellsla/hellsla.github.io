@@ -74,7 +74,9 @@ new p5((p) => {
   p.draw = () => {
     const s = state();
     lZ.html(__('z', { z: tx(s.z, 0) })); lR.html(__('R1', { r: tx(s.R1, 0) }));
-    readout.html(__('lukemat', { phi: tx(s.phi0, 3), e: tx(s.e0, 3), o: tx(s.osuus, 1) }));
+    let text = __('lukemat', { phi: tx(s.phi0, 3), e: tx(s.e0, 3), o: tx(s.osuus, 1) });
+    if (slR.elt.disabled) text = text.slice(0, text.lastIndexOf('<br>'));   // koe-1 locks R1 and asks for this share: the student works it out
+    readout.html(text);
     const cw = document.getElementById('sim-root').clientWidth || 600, k = Math.max(1, 600 / cw);
     const fh = Math.round((k > 1.2 ? 14 : 13) * k);
     labels = [];

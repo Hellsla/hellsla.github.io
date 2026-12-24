@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2c8e64e6c3a1c418
+CONTENT-HASH: e422b7f23ed8d623
 
-Checked: Tehtävät cards (task 1, hints closed and open) at 390 and 1280 px, fi, fi-easy and en; no horizontal overflow, no clipped formulas in ol.parts; open hint boxes readable, formulas (fractions, units, \cdot) typeset cleanly; language and typography of the new texts read through.
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
 
 ## Polish
-1. All parts, 390 px: the three closed hints stack on three rows (the labels do not fit one row at that width); at 1280 px two fit on the first row and the third wraps. Harmless; optional: shorten the labels on narrow screens. (Shared: templates/site.css ol.parts>li>.hints.)
+
+## Checked
+- Delta 0bdb018c: s3 b -kuvaaja, levykuva ja muuttuneet ratkaisu- ja pisteytysrivit; vastaavuus fi-lähteeseen; haku vanhoista arvoista.
+- preview/-sivut olivat vanhentuneet, joten HEADin SVG:t ja muuttuneet tekstirivit upotettiin sivupohjaan ja renderöitiin 390 ja 1280 px:llä; lopullista rivitystä (mathlayout, check_layout) ei tarkistettu.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1eb737de74e10c91
+CONTENT-HASH: 95bb9b84b900f2c0
 
 ## Blocking
 
 ## Polish
-- [Minor] Simulation canvas, data set 3 (extra-fy1-4-360-a3): the first point (t = 0) sits on the y-axis and its white ring is partly clipped by the plot edge; same as before the change, optional: widen the left margin of the plot.
-- [Minor] Simulation canvas at 360 px: the glow bands around both lines make the orange and green lines touch where they are close (data set 3); the lines still read apart by dash and colour.
+- [Minor] lesson.md, Δ-kappale (theory-1280-2) — kappale on pitkä, ja "Muutos lasketaan kahden arvon erotuksena." toistaa aiemman lauseen "Muutos on loppuarvo miinus alkuarvo" — poista toistava lause ja aloita "Kulmakertoimen yksikkö" omana kappaleenaan.
+- [Minor] for science: inquiry.json ennuste-2, 3. vaihtoehdon palaute — "$78{,}5\,\text{g} - 16\,\text{g}$ eli noin $61$–$63\,\text{g}$" näyttää ristiriitaiselta (erotus on 62,5 g) — sano, mistä vaihteluväli tulee.
 
 ## Checked
-- extra-fy1-4-ennen-jalkeen-390 (before and after, data sets 2 and 3): same positions, colours and scales; only shading added (soft paper, glow, bead points). Points, student line (orange), best-fit line (green, dashed), deviations (red) stay clearly distinct.
-- extra-fy1-4-1280-a2 and extra-fy1-4-360-a3: axes, ticks, LaTeX labels and units intact; the faint half-step grid does not compete with the numbered grid; nothing clipped.
-- fy1-4-sim-1280: canvas, controls, readout and closed boxes laid out as before; readout with LaTeX values.
-- The DEC change only affects the decimal sign of canvas numbers (decimal comma kept in Finnish; allowed).
+- Delta: poistettu lause, Δ-merkinnän selitys, ennuste-2:n palaute.
+- fy1-4-stage-selita-390-1 and -2 (theory flow, removed sentence), fy1-4-theory-1280-2 (Δ paragraph beside the slope figure).
+- The ennuste-2 feedback of choice 3 is not in any capture; judged from source (plain short sentences, units in LaTeX).
+- Text is clear and level-appropriate; formulas and figure render well; no clipping.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

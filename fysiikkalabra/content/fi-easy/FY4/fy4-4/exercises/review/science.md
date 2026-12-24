@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: aca89470ffe02a4c
+CONTENT-HASH: 431e115dad61f359
 
 ## Blocking
+None.
 
 ## Polish
-- exercises.json:346 (fy4-4-L2-10, reason $F = mg$) — "about 26 times": 3.92·10^6 : 1.48·10^5 = 26.5 — "over 25" or "about 27" is more exact.
-- solutions.md:203–205 and :216 ($(F, a)$ and $(1/m, a)$ tasks) — Kaava says "Kitkaa ei oteta huomioon", Periaate "Kitka on pieni" — state the assumption once in the same words.
-- solutions.md:178 (hissi) — the paragraph opens "Väite nollasta kokonaisvoimasta …" without the context of the options (wording).
-- solutions.md:103 — $a = |v - v_0|/\Delta t$ with "ylöspäin" stays outside the signed $\Sigma F = ma$ chain; correct, but $a = \Delta v/\Delta t$ would match the other steps.
+- content/fi-easy/FY4/fy4-4/exercises/exercises.json, L2-10, last reason's feedback (carried over, file unchanged) — the weight is 26.5 times the force, "noin 26" — "noin 27" or "yli 26".
 
 ## Checked
-- Delta: only the Principle of fy4-4-L2-10 changed. The rest was not reviewed again. The earlier Polish item on this Principle is resolved.
-- Recomputed: 4.0·10^5 kg · 22.2 m/s / 60 s = 1.48·10^5 N, 1.5 < 3 → 10^5 N = key and answers.py; 50…70 s gives 1.27…1.78·10^5 N, still 10^5.
-- Wrong options under the rule: 148 N → 10^2, 1.48·10^4 N → 10^4, 5.33·10^5 N (5.3 > 3) → 10^6; exactly one is correct.
-- The over-3 rule in the Principle agrees with "the factor 1.5 is below 3" in the closer calculation and in the correct option's feedback.
-- answers.py runs. The hash was the same at the start and the end.
+- Reach of this review: only the change since my FAIL on hash 3be49da97b979642 was read (git diff from commit dc3cac1e0c: four lines of L1-07 in solutions.md, lines 185–188; exercises.json and answers.py unchanged). The rest of the set was not read again.
+- The blocking item is fixed: 170 g = 0.170 kg, the answer is 68.0 N, and the text gives three significant figures "kuten lähtötiedoissa", which fits 170 g and 400 m/s².
+- Recomputed: 0.170 · 400 = 68.0 N; weight 0.170 · 9.81 = 1.668 N ≈ 1.67 N; 400 : 9.81 = 40.8 ≈ 41, so "noin 40 kertaa" is right.
+- L1-07 in exercises.json (68 N, tolerance 2 %) agrees with the new solution. The Finnish L1-07 solution has the same numbers and the same reason.
+- Covered by the earlier full reading (the FAIL report, not repeated now): all 22 numeric answers recomputed, the least-squares data tasks L2-05, L2-06 and L3-04, the choice tasks and their feedback, the mistake values of L1-10 and L2-09, the solutions' force diagrams and the figure kuvaaja-ab. L1-07 was its only blocking item.
+- Still open from that reading: the Moon's 1.622 m/s² in L1-09 was not checked in MAFY.
+- Hash the same at the start and the end.

@@ -5,6 +5,7 @@ import math
 import pathlib
 import re
 import importlib.util
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, GLASS, WATER_LIGHT, WATER, SAND_LIGHT, COLD_LIGHT, COLD, IRON, HOT, GOOD, n
 
 _spec = importlib.util.spec_from_file_location("fy711_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -47,7 +48,7 @@ def _move_label(svg, tex, dy):
 
 def n_graph():
     """The page's graph with the label "punainen" above the curve instead of on it."""
-    return _move_label(page.n_graph(), "{punainen}", -18)
+    return _move_label(page.n_graph(), "{%s}" % figlib.TEXTS.get("punainen", "punainen"), -18)
 
 
 def prism_angles():
@@ -128,12 +129,12 @@ def newton():
     T2, C1, C2 = prism(T2, 160, turn)
     Q, d2 = through(T2, C2, X, d, 1.53, turn)
     F = along(Q, d2, 130)
-    f.line(E[0], E[1], X[0], X[1], GREEN, 4); f.line(X[0], X[1], Q[0], Q[1], GREEN, 4)
-    f.line(Q[0], Q[1], F[0], F[1], GREEN, 4); page.arrowhead(f, F, d2, GREEN, 20)
+    f.line(E[0], E[1], X[0], X[1], GREEN, 4)
+    step(f, "a", lambda: (f.line(X[0], X[1], Q[0], Q[1], GREEN, 4), f.line(Q[0], Q[1], F[0], F[1], GREEN, 4),
+                          page.arrowhead(f, F, d2, GREEN, 20), f.tex(F[0] - 24, F[1] - 4, r"\text{yhä vihreä}", "end", GREEN)))
     f.tex(xs + 30, 62, r"\text{rako}", "start")
     f.tex(20, 265, r"\text{1. prisma}", "start")
     f.tex(590, 170, r"\text{2. prisma}", "end")
-    f.tex(F[0] - 24, F[1] - 4, r"\text{yhä vihreä}", "end", GREEN)
     return f.svg()
 
 
@@ -226,6 +227,9 @@ def wave_sol():
 
 
 # --- the secondary bow: two reflections, light escapes at each ---
+def step(f, key, draw):
+    f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
+
 def secondary():
     f = Fig("kal711-second", 470, "Periaatekuva: auringonvalon säde tulee pisaran alaosaan, heijastuu pisaran sisällä "
             "kahdesti ja lähtee vinosti alas. Jokaisessa heijastuskohdassa osa valosta pääsee ulos, mikä on piirretty "
@@ -246,14 +250,14 @@ def secondary():
     for P, d in ((P2, d1), (P3, d2)):
         out = page.refract(d, (-nrm(P)[0], -nrm(P)[1]), nn)
         E = along(P, out, 75)
-        f.line(P[0], P[1], E[0], E[1], HOT, 3, "8 7"); page.arrowhead(f, along(P, out, 92), out, HOT, 18)
+        step(f, "a", lambda: (f.line(P[0], P[1], E[0], E[1], HOT, 3, "8 7"), page.arrowhead(f, along(P, out, 92), out, HOT, 18)))
     for A, B in ((P1, P2), (P2, P3), (P3, P4)):
         f.line(A[0], A[1], B[0], B[1], RED, 4)
     E = along(P4, d4, 170)
     f.line(P4[0], P4[1], E[0], E[1], RED, 4); page.arrowhead(f, E, d4, RED, 22)
     beam(f, (20, P1[1]), P1, 10); page.arrowhead(f, (190, P1[1]), (1, 0), INK, 22)
     f.tex(20, P1[1] + 44, r"\text{auringonvalo}", "start")
-    f.tex(20, 60, r"\text{osa valosta ulos}", "start", HOT)
+    step(f, "a", lambda: f.tex(20, 60, r"\text{osa valosta ulos}", "start", HOT))
     f.tex(E[0] - 18, E[1] - 6, r"\text{silmään}", "end", RED, w=160)
     return f.svg()
 

@@ -1,6 +1,10 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). Colours as on the page: current
 violet, magnetic flux green, heat (losses) orange, copper coils on an iron core."""
+import importlib.util
 import math
+import pathlib
+import re
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, COPPER, IRON, METAL_EDGE, ALUMINIUM, SAND_LIGHT, HEAT_LIGHT, HEAT, GOOD, COLD, COLD_LIGHT, n
 
 CURRENT, FIELD = "#7048e8", GOOD
@@ -220,15 +224,20 @@ def circuit():
     return f.svg().replace('viewBox="0 0 600 440"', 'viewBox="30 15 540 400"')
 
 
+def step(f, key, draw):
+    f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
+
 def drop():
     f = Fig("kal-drop", 440, "Siirtojännite U on johtimien välinen jännite, mutta kummankin johtimen resistanssin yli on vain RI/2, pieni osa siirtojännitteestä.", size=36)
     _circuit(f, 120, 320)
     f.line(160, 140, 160, 300, MUTED, 3, "10 8")
     f.tex(178, 220, r"U = 400\,\text{kV}", "start", INK, 36, 240)
-    f.path("M250,88 V72 H350 V88", "none", HEAT, 4)
-    f.path("M250,352 V368 H350 V352", "none", HEAT, 4)
-    f.tex(300, 42, r"RI/2", "middle", HEAT, 40, 130)
-    f.tex(300, 402, r"RI/2", "middle", HEAT, 40, 130)
+    def halves():
+        f.path("M250,88 V72 H350 V88", "none", HEAT, 4)
+        f.path("M250,352 V368 H350 V352", "none", HEAT, 4)
+        f.tex(300, 42, r"RI/2", "middle", HEAT, 40, 130)
+        f.tex(300, 402, r"RI/2", "middle", HEAT, 40, 130)
+    step(f, "d", halves)
     return f.svg().replace('viewBox="0 0 600 440"', 'viewBox="30 10 540 430"')
 
 
@@ -264,6 +273,20 @@ def line_tall():
     return f.svg()
 
 
-FIGURES = {"substation-tall": substation_tall, "line-tall": line_tall, "title": title, "trafo": trafo, "turns": turns, "power": power, "acdc": acdc, "switch": switch,
+def grid():
+    """The page's grid; a two-word name of the muuntamo ("local substation") stands on two lines, clear of the roof."""
+    spec = importlib.util.spec_from_file_location("fy78_page_figures", pathlib.Path(__file__).with_name("figures.py"))
+    page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+    svg = page.grid()
+    words = figlib.TEXTS.get("muuntamo", "muuntamo").split()
+    if len(words) != 2:
+        return svg
+    label = next(m for m in re.finditer(r"<foreignObject.*?</foreignObject>", svg, re.S) if "{%s}" % " ".join(words) in m[0])
+    y = float(re.search(r' y="([\d.]+)"', label[0])[1])
+    lines = "".join(label[0].replace(" ".join(words), word).replace(f' y="{y:g}"', f' y="{y - up:g}"') for word, up in zip(words, (28, 0)))
+    return svg[:label.start()] + lines + svg[label.end():]
+
+
+FIGURES = {"grid": grid, "substation-tall": substation_tall, "line-tall": line_tall, "title": title, "trafo": trafo, "turns": turns, "power": power, "acdc": acdc, "switch": switch,
            "opt-const": opt_const, "opt-pulse": opt_pulse, "opt-ramp": opt_ramp, "opt-zero": opt_zero,
            "substation": substation, "line": line_fig, "circuit": circuit, "drop": drop}

@@ -112,7 +112,7 @@
    "virheet": [
     {
      "id": "kapasitanssi-kerto",
-     "kaava": "Q*U"
+     "kaava": "Q*U*1000"
     },
     {
      "id": "kapasitanssi-milli",

@@ -142,7 +142,7 @@ $$
 ### d)
 **Kysytty:** millä ehdoilla pellettilämmitys voi olla ilmaston kannalta öljylämmitystä parempi
 **Periaate:** Ilmastovaikutus riippuu kahdesta asiasta. Ensimmäinen on se, lisääkö poltto ilmakehän hiilidioksidia pysyvästi vai sitoutuuko hiili takaisin. Toinen on se, kuinka pitkää aikaa tarkastellaan.
-**Mallivastaus:** Pellettien hiili on peräisin puusta, joka on sitonut sen ilmakehän hiilidioksidista lähivuosikymmeninä. Öljyn hiili taas on ollut miljoonia vuosia maan alla, ja sen poltto lisää ilmakehän hiilidioksidia pysyvästi. Pellettilämmitys voi olla ilmaston kannalta parempi vain, jos hakatun puun tilalle kasvaa uutta puuta eikä metsän hiilivarasto pienene. Näin on esimerkiksi silloin, kun pelletit tehdään sahauksen sivutuotteista eikä metsää hakata niitä varten lisää. Tarkastelujakso eli tarkasteltava aika ratkaisee. Pellettien poltossa vapautuu energiaa kohti enemmän hiilidioksidia kuin öljyn poltossa, ja hiilen sitoutuminen kestää vuosikymmeniä. Siksi lyhyellä aikavälillä pellettien poltto lisää ilmakehän hiilidioksidia enemmän kuin öljyn poltto. Etu voi syntyä vasta pitkällä aikavälillä. Puun uusiutuvuus ei siis takaa ilmastohyötyä automaattisesti, eikä pellettilämmitys ole päästötöntä. Lisäksi pellettien valmistus ja kuljetus vaativat energiaa.
+**Mallivastaus:** Pellettien hiili on peräisin puusta, joka on sitonut sen ilmakehän hiilidioksidista viime vuosikymmeninä. Öljyn hiili taas on ollut miljoonia vuosia maan alla, ja sen poltto lisää ilmakehän hiilidioksidia pysyvästi. Pellettilämmitys voi olla ilmaston kannalta parempi vain, jos hakatun puun tilalle kasvaa uutta puuta eikä metsän hiilivarasto pienene. Näin on esimerkiksi silloin, kun pelletit tehdään sahauksen sivutuotteista eikä metsää hakata niitä varten lisää. Tarkastelujakso eli tarkasteltava aika ratkaisee. Pellettien poltossa vapautuu energiaa kohti enemmän hiilidioksidia kuin öljyn poltossa, ja hiilen sitoutuminen kestää vuosikymmeniä. Siksi lyhyellä aikavälillä pellettien poltto lisää ilmakehän hiilidioksidia enemmän kuin öljyn poltto. Etu voi syntyä vasta pitkällä aikavälillä. Puun uusiutuvuus ei siis takaa ilmastohyötyä automaattisesti, eikä pellettilämmitys ole päästötöntä. Lisäksi pellettien valmistus ja kuljetus vaativat energiaa.
 
 ### Yleisiä virheitä
 - Hyötysuhteella kerrotaan, kun pitäisi jakaa, jolloin polttoainetta näyttää tarvittavan vähemmän kuin lämpöä.
@@ -284,7 +284,7 @@ Se on yli $10$ kertaa suurempi kuin epävarmuus $40\,\text{kWh}$, ja välit ovat
 **Järkevyys:** Se on sama määrä kuin noin $12\,000$ omakotitalon vuoden sähkönkulutus. Se sopii suurelle datakeskukselle.
 
 ### b)
-**Kysytty:** mihin palvelinten käyttämä sähköenergia päätyy
+**Kysytty:** mihin palvelinten käyttämä sähköenergia päätyy ja miksi kaikkea ei saada talteen
 **Periaate:** Energia säilyy. Laite, joka ei varastoi energiaa eikä tee työtä ympäristöönsä, luovuttaa ottamansa energian lopulta lämpönä.
 **Mallivastaus:** Palvelimet eivät varastoi energiaa eivätkä liikuta mitään merkittävästi. Tiedon käsittely ei sido energiaa. Siksi lähes kaikki sähköenergia muuttuu piireissä lämmöksi, ja lämpö on johdettava pois jäähdytyksellä. Energia ei häviä, vaan siirtyy palvelinten kautta ympäristöön lämpönä. Osa lämmöstä karkaa ilmaan ja rakennuksiin, joten kaikkea ei saada talteen.
 
@@ -412,7 +412,7 @@ $$
 ### d)
 **Kysytty:** kumpi on energian kannalta tehokkaampi ja mitä pelkkä hyötysuhdevertailu ohittaa
 **Periaate:** Vertailussa on katsottava koko ketju energialähteestä liikkeeseen sekä energian tuotannon ympäristövaikutukset.
-**Mallivastaus:** Laitteen tasolla sähkömoottori on selvästi tehokkaampi. Sen hyötysuhde $80\,\%$ on yli kolminkertainen lihasten $25\,\%$:iin verrattuna, joten saman matkan energiasta kuluu sähkönä noin kolmasosa ravintoenergian määrästä. Vertailu ei kuitenkaan ota huomioon, miten ravinto ja sähkö tuotetaan. Ruoan viljely, jalostus ja kuljetus vaativat energiaa. Sähkön tuotannon hyötysuhde ja päästöt riippuvat tuotantotavasta: tuulisähkö on lähes päästötöntä, fossiilinen sähkö ei. Lisäksi pyöräilijä syö joka tapauksessa, joten vertailun tulos riippuu siitä, lasketaanko hänen ravintonsa liikkumisen energiankulutukseksi. Energian kannalta sähköpyörä on tehokas, mutta paras valinta riippuu koko ketjusta ja tavoitteesta.
+**Mallivastaus:** Laitteen tasolla sähkömoottori on selvästi tehokkaampi. Sen hyötysuhde $80\,\%$ on yli kolminkertainen lihasten $25\,\%$:iin verrattuna, joten samaan matkaan tarvitaan sähköenergiaa noin kolmasosa siitä, mitä tarvitaan ravintoenergiaa. Vertailu ei kuitenkaan ota huomioon, miten ravinto ja sähkö tuotetaan. Ruoan viljely, jalostus ja kuljetus vaativat energiaa. Sähkön tuotannon hyötysuhde ja päästöt riippuvat tuotantotavasta: tuulisähkö on lähes päästötöntä, fossiilinen sähkö ei. Lisäksi pyöräilijä syö joka tapauksessa, joten vertailun tulos riippuu siitä, lasketaanko hänen ravintonsa liikkumisen energiankulutukseksi. Energian kannalta sähköpyörä on tehokas, mutta paras valinta riippuu koko ketjusta ja tavoitteesta.
 
 ### Yleisiä virheitä
 - Kohdassa b hyötysuhteella kerrotaan, kun pitäisi jakaa.

@@ -169,7 +169,8 @@ def directions():
 
     m.FBD = Attached
     svg = m.suunnat()
-    for text, dx, dy in ((r"\overline{F}_{\mu}", 16, 10), (r"\overline{F}_\text{noste}", 24, -4)):
+    for text, dx, dy in ((r"\overline{F}_{\mu}", 16, 10), (r"\overline{F}_\text{noste}", 24, -4),
+                         (r"\text{lamppu}", 30, 0), (r"\text{heliumpallo}", 40, 0)):
         text = figlib.translate(text)     # the subscript is a word (noste) in Finnish, b in English
         m = [m for m in re.finditer(r'<foreignObject x="([\d.]+)" y="([\d.]+)"(?:(?!</foreignObject>).)*</foreignObject>', svg, re.S) if text in m[0]]
         assert len(m) == 1, (text, len(m))
@@ -265,5 +266,22 @@ def three():
     return crop(f.svg(), 0, -30, 1500, 550)
 
 
-FIGURES = {"title": title, "pull-push": pull_push, "interact": interact, "puck": puck, "puck-fbd": puck_fbd, "push": push_sled,
+def option(name):
+    """The page's prediction options for the slide: the force diagram without the ground line (only the chosen body and
+    the forces), and the lift's N label clear of the body."""
+    m = page()
+
+    class Clear(m.FBD):
+        def force(self, *a, **kw):
+            if name.startswith("hissi") and a and a[0] == "N": kw.update(lab=(-32, 6))
+            return super().force(*a, **kw)
+
+    m.FBD = Clear
+    m.ground = lambda *a, **kw: None
+    return getattr(m, name.replace("-", "_"))()
+
+
+FIGURES = {**{k: (lambda k=k: option(k)) for k in ("opt-normal-equal", "opt-normal-less", "opt-normal-more", "opt-normal-half",
+                                                  "hissi-a", "hissi-b", "hissi-c", "hissi-d")},
+           "title": title, "pull-push": pull_push, "interact": interact, "puck": puck, "puck-fbd": puck_fbd, "push": push_sled,
            "push-fbd": push_fbd, "directions": directions, "components": components, "doubled": doubled, "dashed": dashed, "example": example, "ex-fbd": example_fbd, "three": three}

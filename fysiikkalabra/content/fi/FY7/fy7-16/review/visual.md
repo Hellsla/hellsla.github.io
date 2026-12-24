@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 824db2506382584f
+CONTENT-HASH: ed69ab731eb533e7
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] sim canvas (390 px, small z) — the "puhelin" and "vastaanotinkäämi" labels sit over field lines and the glow makes them slightly busier; this was already so before the change — optional label backing.
+- [Minor] inquiry.json, koe-1 solution, Järkevyys (carried): NYT "vain yksi (keskilinjan kummallakin puolella)" -> UUSI "Kuvassa keskilinjan kummallakin puolella vastaanottimen läpi kulkee $3\,\text{mm}$:n päässä kuusi kenttäviivaa ja $20\,\text{mm}$:n päässä vain yksi".
 
 ## Checked
-- Opened fi sim-390, sim-1280 and extras (jalkeen z3/z8/z40, ennen z3/z8); delta covers only drawing code in sim.js (gradients, glow, shadow, copper wires): geometry, positions, labels and colours unchanged; labels, readout and sliders intact; field lines, wires and graph point stay distinct and legible at 390 and 1280 px.
+- fi-16-sim-locked-390 (after Aseta alkutila, koe-1): share line gone, so the answer is not shown; flux, voltage and locked slider intact.
+- fi-16-sol: trimmed solution renders, no KaTeX errors.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

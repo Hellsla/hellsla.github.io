@@ -105,7 +105,7 @@
       "type": "sim",
       "text": "Simulaatiossa avataan juuttunutta mutteria kiintoavaimella. Säädä käden voimaa, otekohtaa ja vetokulmaa. Kokeile, aukeaako mutteri.",
       "howto": "Säädä voimaa $F$, otekohdan etäisyyttä $d$ mutterin keskeltä ja kulmaa $\\alpha$ eli voiman ja varren jatkeen välistä kulmaa. Paina *Väännä*. Joko mutteri aukeaa ja avain kääntyy, tai avain vain nytkähtää. Jokainen yritys piirtyy kuvaajaan. Pisteen vaakakoordinaatti on voiman varsi $r$ ja pystykoordinaatti on voima $F$. Vihreä täytetty piste tarkoittaa, että mutteri aukesi. Ontto rengas tarkoittaa, että mutteri ei liikkunut. Punainen risti näyttää nykyisen asetuksen. *Mutteri*-valinta vaihtaa tiukassa ja ruosteessa olevan mutterin ja tyhjentää kuvaajan. Myös *Alusta* tyhjentää kuvaajan. *Nopeus* muuttaa vain kääntymisen tahtia. Ruutu *Näytä voiman varsi* piirtää akselista vaikutussuoralle kohtisuoran janan $r$. Lukemat ovat kuvan alla.",
-      "model": "Arvot ovat simulaation laskemia mallin arvoja. Mutteri voi vain kiertyä pultin ympäri. Kiertoakseli kulkee mutterin keskeltä. Mutteri aukeaa, kun käden voiman momentti on vähintään yhtä suuri kuin mutterin kitkan vaatima momentti. Tätä arvoa ei näytetä, vaan se selvitetään kokeilemalla. Kaikki kulmat $0^\\circ$–$180^\\circ$ kiertävät mutteria aukeamissuuntaan eli vastapäivään. Avaimen paino jätetään huomiotta. Kääntyminen on vain kuva tuloksesta. Simulaatio ei laske, kuinka nopeasti mutteri kiertyy.",
+      "model": "Arvot ovat simulaation laskemia mallin arvoja. Mutteri voi vain kiertyä pultin ympäri. Kiertoakseli kulkee mutterin keskeltä. Mutteri aukeaa, kun käden voiman momentti on vähintään yhtä suuri kuin mutterin kitkan vaatima momentti. Tätä arvoa ei näytetä, vaan se selvitetään kokeilemalla. Kaikki kulmat $0^\\circ$:n ja $180^\\circ$:n välillä kiertävät mutteria aukeamissuuntaan eli vastapäivään. Päätearvoilla momentti on nolla. Avaimen paino jätetään huomiotta. Kääntyminen on vain kuva tuloksesta. Simulaatio ei laske, kuinka nopeasti mutteri kiertyy.",
       "calc": "Voiman varsi on akselin kohtisuora etäisyys voiman vaikutussuorasta, $r = d\\sin\\alpha$. Momentti on $M = Fr$ yksikössä $\\text{Nm}$. Yritys onnistuu, kun $M$ on vähintään mutterin vaatima momentti."
     },
     {
@@ -149,10 +149,6 @@
         {
           "key": "F",
           "label": "voima F"
-        },
-        {
-          "key": "M",
-          "label": "M (Nm)"
         },
         {
           "key": "tulos",
@@ -273,7 +269,7 @@
         "Vastaus kertoo, että vinon voiman varsi $r = d\\sin\\alpha$ on lyhyempi kuin $d$, joten momentti pienenee.",
         "Vastaus käyttää kokeen 2 tulosta, esimerkiksi momenttia kulmilla $90^\\circ$ ja $30^\\circ$."
       ],
-      "model": "Kokeessa 1 pienin avaava voima oli mallin arvoissa $300\\,\\text{N}$ otekohdasta $0{,}10\\,\\text{m}$, $150\\,\\text{N}$ otekohdasta $0{,}20\\,\\text{m}$ ja $100\\,\\text{N}$ otekohdasta $0{,}30\\,\\text{m}$. Voima ei siis ole sama, mutta voiman ja etäisyyden tulo on joka kerta $30\\,\\text{Nm}$. Mutterin aukeamisen ratkaisee voiman momentti $M = Fr$. Kokeessa 2 voima ja otekohta pysyivät samoina. Kulman pienentyessä vaikutussuora siirtyi lähemmäs akselia. Voiman varsi $r = d\\sin\\alpha$ lyheni $0{,}40\\,\\text{m}$:stä $0{,}20\\,\\text{m}$:iin kulmalla $30^\\circ$, ja momentti putosi $80\\,\\text{Nm}$:stä $40\\,\\text{Nm}$:iin. Kulmalla $150^\\circ$ momentti oli sama kuin kulmalla $30^\\circ$, koska varsi on yhtä pitkä. Kuvaajassa saman mutterin yritykset jakautuvat samalla rajalla, koska aukeaminen riippuu vain tulosta $Fr$."
+      "model": "Kokeessa 1 pienin avaava voima oli mallin arvoissa $300\\,\\text{N}$ otekohdasta $0{,}10\\,\\text{m}$, $150\\,\\text{N}$ otekohdasta $0{,}20\\,\\text{m}$ ja $100\\,\\text{N}$ otekohdasta $0{,}30\\,\\text{m}$. Voima ei siis ole sama, mutta voiman ja etäisyyden tulo on joka kerta $30\\,\\text{Nm}$. Mutterin aukeamisen ratkaisee voiman momentti $M = Fr$. Kokeessa 2 voima ja otekohta pysyivät samoina. Kulman pienentyessä vaikutussuora siirtyi lähemmäs akselia. Voiman varsi $r = d\\sin\\alpha$ lyheni $0{,}40\\,\\text{m}$:stä $0{,}20\\,\\text{m}$:iin kulmalla $30^\\circ$, ja momentti putosi $80\\,\\text{Nm}$:stä $40\\,\\text{Nm}$:iin. Kulmalla $150^\\circ$ momentti oli sama kuin kulmalla $30^\\circ$, koska varsi on yhtä pitkä. Kuvaajassa sama raja erottaa aina onnistuneet ja epäonnistuneet yritykset, kun mutteri on sama. Tämä johtuu siitä, että aukeaminen riippuu vain tulosta $Fr$."
     },
     {
       "id": "theory",
@@ -318,11 +314,11 @@
         },
         {
           "text": "Varsi lasketaan kosinilla, $d\\cos 30^\\circ \\approx 0{,}35\\,\\text{m}$, joten $M \\approx 17\\,\\text{Nm}$.",
-          "feedback": "Kulma on voiman ja varren jatkeen välinen. Siksi varsi on suorakulmaisessa kolmiossa kulman vastainen kateetti $d\\sin\\alpha$. Lauseke $Fd\\cos\\alpha$ vastaisi voiman varren suuntaista komponenttia, joka ei kierrä mutteria. Oikea momentti on $10\\,\\text{Nm}$."
+          "feedback": "Kulma on voiman ja varren jatkeen välinen. Siksi varsi on suorakulmaisessa kolmiossa kulman vastainen kateetti $d\\sin\\alpha$. Lausekkeessa $Fd\\cos\\alpha$ on käytetty avaimen varren suuntaista komponenttia $F\\cos\\alpha$, joka ei kierrä mutteria. Oikea momentti on $10\\,\\text{Nm}$."
         },
         {
           "text": "Voima pitää jakaa etäisyydellä, joten $M = \\tfrac{F}{d} = 125\\,\\text{Nm}$.",
-          "feedback": "Pidempi etäisyys tekee voimasta tehokkaamman kiertäjän, joten etäisyys kertoo voiman. Virhe on se, että etäisyys $d$ ei ole tässä voiman varsi: $r = d\\sin 30^\\circ = 0{,}20\\,\\text{m}$ ja $M = 10\\,\\text{Nm}$."
+          "feedback": "Pidempi etäisyys tekee voimasta tehokkaamman kiertäjän, joten voima kerrotaan etäisyydellä. Virhe on se, että etäisyys $d$ ei ole tässä voiman varsi: $r = d\\sin 30^\\circ = 0{,}20\\,\\text{m}$ ja $M = 10\\,\\text{Nm}$."
         },
         {
           "text": "Laskussa ei ole virhettä, koska $d$ on mitattu otekohtaan asti.",

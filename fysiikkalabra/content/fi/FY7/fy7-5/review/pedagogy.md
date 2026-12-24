@@ -1,22 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 6fa6daae410a1023
+CONTENT-HASH: 3b884fa663c95b70
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json `ennuste-sisalla`, `simulaatio` — "magneettivuo" is used before Teoria introduces it, and only the correct option names it — add to the sim lead: "Magneettivuo $\Phi$ kertoo, kuinka paljon magneettikenttää kulkee käämin läpi."
-- inquiry.json `tarkistus-2.title` — the page shows "3. Laskutehtävä: Laske: liikkuva tanko" — "2. Liikkuva tanko".
-- inquiry.json `tarkistus-2` hint 1 — "Mikä tangon elektroneihin kohdistuu" lacks its noun — "Mikä voima kohdistuu tangon elektroneihin, kun tanko liikkuu kentässä, ja mihin elektronit siirtyvät?"
-- exit-ticket.json q2 — "kasvaa, kääntyy tasaisesti kaartuen huippuunsa" is clumsy — "Käämin läpi kulkeva magneettivuo kasvaa, kaartuu loivasti huippuunsa hetkellä $t_1$ ja alkaa sitten pienentyä."
-- lesson.md:61 — the paragraph after the induktiolaki formula holds symbols, average and instantaneous value, units and sign (about 130 words) — split at "Jos vuo muuttuu tasaisella nopeudella" and "Miinusmerkki kertoo".
+- `inquiry.json` check-1 (ambiguous). NYT: "Käämi liikkuu suoraviivaisesti kääntymättä kokonaan homogeenisen kentän sisällä." -> UUSI: "Käämi on kokonaan homogeenisen kentän sisällä ja liikkuu suoraviivaisesti, eikä se käänny."
+- `exit-ticket.json` q2. NYT: "kasvaa, kääntyy tasaisesti kaartuen huippuunsa hetkellä $t_1$ ja alkaa sitten pienentyä" -> UUSI: "kasvaa, saavuttaa pyöreän huipun hetkellä $t_1$ ja alkaa sitten pienentyä"
+- `inquiry.json` koe-2 readings table. NYT: kierroksia "5,00", "20,0" -> UUSI: "5", "20" (a turn count is exact).
+- `lesson.md` Induktiolaki paragraph is one dense block. NYT: "... Kierrokset ovat sarjassa ..." in the same paragraph -> UUSI: start a new paragraph there (units and minus sign).
+- `inquiry.json` tarkistus-3, fourth criterion asks for something the prompt does not. NYT: "Selitä, miksi tangon päiden välille syntyy jännite, ja miksi jännite ei kasva rajatta" -> UUSI: add "Mitä tapahtuu, jos tanko on paikallaan?"
 
 ## Checked
-- Path: Faraday's observation, flux, induction law, graph slope, moving rod; fits the slot; no self-induction.
-- Both predictions can be refuted by Koe 1; wrong options carry real misconceptions and their feedback repairs them.
-- Experiments lock the other variables; the e·Δt product leads to the law; conclusion criteria observable.
-- Simulation with the new drawing is clear at 390 and 1280 px; labels and values only, explanations behind the named boxes.
-- Worked example staged in seven steps with the unit conversion explicit.
-- Figures sit beside their paragraphs and are legible; the flux graph comes after the predictions.
-- Checks and exit ticket test the core idea; transfer task has hints and real mistake feedback.
-- Workload fits one lesson.
+- Read in full: packet (lesson.md, inquiry.json, exit ticket, sim spec). Exercises not judged.
+- Captures 390/1280 of site/fy7-5.html: full page, hero, Faraday, photo, flux, graph, rod, scene figures.
+- Page states: Example 1 all seven stages, misconception, summary, Etsi virhe options, siirto with hints and solution, prediction 1 after evidence.
+- Simulation run at several v and N; koe-1 and koe-2 recorded; values match the feedback and can refute both predictions.
+- Computed in code: koe values and e·Δt, retrieval, both theory stop questions, rod stop, example, virhe, siirto with mistakes, tarkistus-2 with mistakes, exit q1. All agree.
+- Not exercised: drag mode, the other options' feedback on screen, 360/768 px (automated checks).

@@ -114,11 +114,11 @@
       "justify": true,
       "choices": [
         {
-          "text": "Aino: in the pool, because it has more water and the water weighs more.",
+          "text": "Bea: in the pool, because it has more water and the water weighs more.",
           "feedback": "The water in the pool does weigh more in total, but the weight is also spread over a bottom that is a thousand times larger. Pressure is force divided by area, $p = F/A$. In the theory summary the weight of the column of water is divided by the area of its base; see what happens to the area."
         },
         {
-          "text": "Bea: the pressure is the same, because above every point of the bottom there is a column of water of the same height.",
+          "text": "Aino: the pressure is the same, because above every point of the bottom there is a column of water of the same height.",
           "correct": true,
           "feedback": "Exactly: the pressure depends on how tall and how dense the column of liquid above the point is, not on the width of the container. The theory summary derives this from the weight of the column of water: the area cancels."
         },
@@ -180,6 +180,10 @@
           {
             "value": 19.9,
             "feedback": "You divided the total pressure by the depth ($199.1\\,\\text{kPa} / 10\\,\\text{m}$). The total pressure includes atmospheric pressure, which does not grow with depth. Calculate the increase from the difference between two depths: $(199.1 - 150.1)\\,\\text{kPa} / 5\\,\\text{m}$."
+          },
+          {
+            "value": 49,
+            "feedback": "This is the increase over five metres. The question asked for the increase per one metre: divide the increase in pressure by the change in depth, $49\\,\\text{kPa} / 5\\,\\text{m}$."
           }
         ],
         "solution": "**Given:** water, $\\rho = 1000\\,\\text{kg/m}^3$ constant; measurements at two depths with $\\Delta h = 10.0\\,\\text{m} - 5.0\\,\\text{m} = 5.0\\,\\text{m}$ between them: at the depth $5.0\\,\\text{m}$ the total pressure is $p_1 = 150.1\\,\\text{kPa}$ and at the depth $10.0\\,\\text{m}$ the pressure is $p_2 = 199.1\\,\\text{kPa}$\n\n**Find:** the increase in pressure per metre of depth, $\\dfrac{\\Delta p}{\\Delta h}$, in $\\text{kPa/m}$\n\n**Principle:** In a liquid $p = p_0 + \\rho g h$, and because only the depth changes ($\\rho$ and $p_0$ stay the same), the pressure grows steadily: the increase per metre is always the same number $\\rho g$. Atmospheric pressure $p_0$ does not change with depth, so it cancels when we take the difference between the pressures at two depths.\n\n**Formula:** $p_2 - p_1 = \\rho g (h_2 - h_1)$, so\n\n$$\\frac{\\Delta p}{\\Delta h} = \\frac{p_2 - p_1}{h_2 - h_1} \\;(= \\rho g)$$\n\n**Conversions:** The pressures are already in kilopascals and the depths in metres, so the result comes directly in $\\text{kPa/m}$ and no conversions are needed. For comparison, $\\rho g = 1000 \\cdot 9.81\\,\\text{Pa/m} = 9.81\\,\\text{kPa/m}$.\n\n**Substitution:** $\\dfrac{\\Delta p}{\\Delta h} = \\dfrac{199.1\\,\\text{kPa} - 150.1\\,\\text{kPa}}{10.0\\,\\text{m} - 5.0\\,\\text{m}} = \\dfrac{49.0\\,\\text{kPa}}{5.0\\,\\text{m}} = 9.80\\,\\tfrac{\\text{kPa}}{\\text{m}}$\n\n**Answer:** $9.8\\,\\text{kPa/m}$ (from your readings), two significant figures, because the depth difference $5.0\\,\\text{m}$ is known to two figures, although the pressure difference $49.0\\,\\text{kPa}$ has three. The value of the model is $\\rho g = 9.81\\,\\text{kPa/m}$.\n\n**Reasonableness:** The increase is about $10\\,\\text{kPa}$ per metre, which fits the fact that $10\\,\\text{m}$ of water adds about one atmosphere ($101\\,\\text{kPa}$). Pressure grows in the same proportion as depth only for the gauge pressure: $5\\,\\text{m}$ gives $49\\,\\text{kPa}$ and $10\\,\\text{m}$ gives $98\\,\\text{kPa}$, which is double. The total pressure does not double ($150 \\to 199\\,\\text{kPa}$), because $101\\,\\text{kPa}$ is included in both."
@@ -279,7 +283,7 @@
       "prompt": "The water in a pool is $4.0\\,\\text{m}$ deep. A student calculates the hydrostatic pressure at a point $1.0\\,\\text{m}$ above the bottom of the pool: $$\\begin{aligned} \\rho g h &= 1000\\,\\text{kg/m}^3 \\\\ &\\cdot 9.81\\,\\text{m/s}^2 \\cdot 1.0\\,\\text{m} \\\\ &\\approx 9.8\\,\\text{kPa} \\end{aligned}$$. Where is the error?",
       "choices": [
         {
-          "text": "The depth is measured from the surface, not from the bottom: $h = 3.0\\,\\text{m}$, so $\\rho g h \\approx 29\\,\\text{kPa}$.",
+          "text": "The depth is measured from the surface, not from the bottom.",
           "correct": true,
           "feedback": "Correct. The pressure is determined by the column of water above the point, and its height is $4.0\\,\\text{m} - 1.0\\,\\text{m} = 3.0\\,\\text{m}$. So $$\\begin{aligned} \\rho g h &= 1000\\,\\text{kg/m}^3 \\\\ &\\cdot 9.81\\,\\text{m/s}^2 \\cdot 3.0\\,\\text{m} \\\\ &\\approx 29\\,\\text{kPa} \\end{aligned}$$."
         },
@@ -290,10 +294,6 @@
         {
           "text": "The result should be multiplied by the area of the bottom.",
           "feedback": "Multiplying by the area would give a force, $F = pA$, not a pressure. The pressure $\\rho g h$ does not depend on the area. Check where the depth $h$ is measured from."
-        },
-        {
-          "text": "There is no error in the calculation.",
-          "feedback": "The form of the calculation is correct, but $h$ is wrong. Depth is measured downwards from the surface of the liquid; a point $1.0\\,\\text{m}$ above the bottom is at a depth of $3.0\\,\\text{m}$."
         }
       ],
       "optional": true

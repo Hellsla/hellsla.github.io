@@ -348,7 +348,7 @@ def page_body(code, d):
     cards = "".join(f'<section class="rutiini-kortti" data-id="{esc(c["id"])}" aria-labelledby="r-{esc(c["id"])}"><h2 id="r-{esc(c["id"])}">{esc(c["nimi"])}</h2>'
                     f'<div class="rutiini-tehtava"></div></section>' for c in d["cards"])
     blob = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    return (f'<div class="rutiini">{cards}<p class="rutiini-tyhjenna" hidden><button type="button" id="rutiini-tyhjenna">{esc(d["t"]["clear"])}</button></p></div>'
+    return (f'<div class="rutiini"><h1 class="visually-hidden">{esc(d["t"]["title"])}</h1>{cards}<p class="rutiini-tyhjenna" hidden><button type="button" id="rutiini-tyhjenna">{esc(d["t"]["clear"])}</button></p></div>'
             f'<script id="rutiini-data" type="application/json">{blob}</script>')
 
 

@@ -27,7 +27,7 @@
 **Conversions:** None needed: the distance is in metres and the time in seconds.
 **Substitution:** $v = \dfrac{20\,\text{m} - 0\,\text{m}}{8\,\text{s} - 0\,\text{s}} = 2.5\,\dfrac{\text{m}}{\text{s}}$ and $t = \dfrac{150\,\text{m}}{2.5\,\frac{\text{m}}{\text{s}}} = 60\,\text{s}$
 **Answer:** $60\,\text{s}$, that is one minute; the speed was read with two significant figures, so the answer is given with the same precision.
-**Reasonableness:** The speed $2.5\,\text{m/s}$ is about $9\,\text{km/h}$, a slow jog; for a walker a very brisk pace. In the graph $10\,\text{s}$ takes $25\,\text{m}$, so $150\,\text{m}$, a distance six times as long, takes six times as long, $60\,\text{s}$.
+**Reasonableness:** The speed $2.5\,\text{m/s}$ is about $9\,\text{km/h}$, a slow jog; for a walker a very brisk pace. In the graph, $10\,\text{s}$ corresponds to $25\,\text{m}$, so $150\,\text{m}$, a distance six times as long, takes six times as long, $60\,\text{s}$.
 
 ## fy1-5-L1-04
 **Given:** $s_1 = 18\,\text{m}$ in time $t_1 = 4.0\,\text{s}$; the time asked about is $t_2 = 10\,\text{s}$; the motion starts from the starting point, so $s_0 = 0$
@@ -210,7 +210,7 @@ It is still not vertical: the imaging interval always takes a time $\Delta t > 0
 
 ## fy1-5-L2-08
 **Find:** which of the four graphs shows the position $s$ of the walker as a function of time $t$, when she first stands at $6.0\,\text{m}$ and then walks steadily at a speed of $1.0\,\text{m/s}$ back to the starting point.
-**Principle:** The height of a $(t, s)$ graph is the position, and the slope $\Delta s : \Delta t$ is the speed. When an object is at rest, $\Delta s = 0$ and the line is horizontal.
+**Principle:** The height of a $(t, s)$ graph is the position, and the slope $\Delta s : \Delta t$ is the velocity. When an object is at rest, $\Delta s = 0$ and the line is horizontal.
 
 In uniform motion the line is straight; if the position increases, the line goes up, and if the position decreases, the line goes down. The steepness of the line gives the speed, the magnitude of the velocity.
 

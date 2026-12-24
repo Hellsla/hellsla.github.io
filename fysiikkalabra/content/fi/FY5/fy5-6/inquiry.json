@@ -197,27 +197,27 @@
       ],
       "min": 2,
       "question": {
-        "type": "numeric",
-        "prompt": "Millä lähtönopeudella satelliitti kiertää $400\\,\\text{km}$:n korkeudella ympyrärataa? Vastaa kilometreinä sekunnissa kahden desimaalin tarkkuudella.",
-        "answer": 7.67,
-        "unit": "km/s",
-        "tolerance": 0.001,
-        "hints": [
-          "Kun nopeus on liian pieni, alin korkeus jää alle $400\\,\\text{km}$:n; kun se on liian suuri, ylin korkeus nousee yli $400\\,\\text{km}$:n. Kumpaan suuntaan nopeutta pitää muuttaa?",
-          "Puolita väliä: jos $7{,}60\\,\\text{km/s}$ on liian pieni ja $7{,}70\\,\\text{km/s}$ liian suuri, kokeile $7{,}65\\,\\text{km/s}$ ja jatka siitä.",
-          "Ympyrärata syntyy, kun gravitaatiovoima on juuri ympyräliikkeen vaatima voima: $\\gamma \\tfrac{Mm}{r^2} = \\tfrac{mv^2}{r}$. Voit tarkistaa tuloksen laskemalla $v = \\sqrt{\\tfrac{\\gamma M}{r}}$, kun $r = 6771\\,\\text{km}$."
-        ],
-        "mistakes": [
+        "type": "choice",
+        "prompt": "Millä näistä lähtönopeuksista rata $400\\,\\text{km}$:n korkeudelta on lähimpänä ympyrää?",
+        "choices": [
           {
-            "value": 7.6,
-            "feedback": "Nopeudella $7{,}60\\,\\text{km/s}$ alin korkeus on noin $155\\,\\text{km}$, joten rata ei ole ympyrä. Kasvata nopeutta pienin askelin, kunnes alin ja ylin korkeus ovat lähes samat."
+            "text": "$7{,}60\\,\\text{km/s}$",
+            "feedback": "Alin korkeus on noin $155\\,\\text{km}$ ja ylin $400\\,\\text{km}$, joten rata ei ole ympyrä."
           },
           {
-            "value": 31.6,
-            "feedback": "Sijoitit laskussa korkeuden $h = 400\\,\\text{km}$ etäisyyden $r$ paikalle. Radan säde mitataan Maan keskipisteestä: $r = 6371\\,\\text{km} + 400\\,\\text{km} = 6771\\,\\text{km}$."
+            "text": "$7{,}67\\,\\text{km/s}$",
+            "correct": true,
+            "feedback": "Alin korkeus on noin $396\\,\\text{km}$ ja ylin $400\\,\\text{km}$, joten rata on lähes ympyrä. Sama saadaan laskemalla kaavalla $v = \\sqrt{\\tfrac{\\gamma M}{r}}$. Tässä $\\gamma M \\approx 3{,}984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2$ ja $r = R + h = 6771\\,\\text{km}$, joten $v \\approx 7{,}67\\,\\text{km/s}$."
+          },
+          {
+            "text": "$7{,}70\\,\\text{km/s}$",
+            "feedback": "Alin korkeus on noin $400\\,\\text{km}$ ja ylin $503\\,\\text{km}$, joten rata ei ole ympyrä."
+          },
+          {
+            "text": "$7{,}75\\,\\text{km/s}$",
+            "feedback": "Alin korkeus on noin $400\\,\\text{km}$ ja ylin $686\\,\\text{km}$, joten rata ei ole ympyrä."
           }
-        ],
-        "solution": "**Annettu:** lähtökorkeus $h = 400\\,\\text{km}$; simulaatiossa $M = 5{,}97 \\cdot 10^{24}\\,\\text{kg}$ ja $R = 6371\\,\\text{km}$; $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$\n\n**Kysytty:** ympyräradan lähtönopeus $v$ yksikössä km/s\n\n**Periaate:** Simulaatiossa ympyrärata löytyy nopeudella, jolla radan alin ja ylin korkeus ovat yhtä suuret. Tulos voidaan tarkistaa laskemalla: satelliittiin vaikuttaa vain gravitaatio, joten se on ympyräliikkeen kokonaisvoima, $\\gamma \\tfrac{Mm}{r^2} = \\tfrac{mv^2}{r}$.\n\n**Kaava:** $\\gamma \\tfrac{Mm}{r^2} = \\tfrac{mv^2}{r}$, josta massa $m$ supistuu ja $v = \\sqrt{\\dfrac{\\gamma M}{r}}$, missä $r = R + h$\n\n**Muunnokset:** $r = 6371\\,\\text{km} + 400\\,\\text{km} = 6771\\,\\text{km} = 6{,}771 \\cdot 10^{6}\\,\\text{m}$\n\n**Sijoitus:** $$\\begin{aligned} \\gamma M &= 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2} \\\\ &\\quad \\cdot 5{,}97 \\cdot 10^{24}\\,\\text{kg} \\\\ &= 3{,}984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2 \\end{aligned}$$, joten $v = \\sqrt{\\dfrac{3{,}984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2}{6{,}771 \\cdot 10^{6}\\,\\text{m}}} = 7671\\,\\text{m/s} = 7{,}671\\,\\text{km/s}$\n\n**Vastaus:** $7{,}67\\,\\text{km/s}$, kahdella desimaalilla, koska simulaation nopeussäätimen askel on $0{,}01\\,\\text{km/s}$.\n\n**Järkevyys:** Simulaatiossa nopeudella $7{,}67\\,\\text{km/s}$ alin korkeus on noin $396\\,\\text{km}$ ja ylin $400\\,\\text{km}$, ja nopeudella $7{,}68\\,\\text{km/s}$ ylin korkeus nousee noin $432\\,\\text{km}$:iin, joten ympyräradan nopeus on näiden välissä. Tulos on hieman suurempi kuin esimerkin ISS:n $7{,}66\\,\\text{km/s}$, koska rata on $20\\,\\text{km}$ alempana."
+        ]
       }
     },
     {
@@ -372,7 +372,7 @@
       "type": "choice",
       "title": "Etsi virhe",
       "optional": true,
-      "prompt": "Opiskelija laskee ISS:n ratanopeuden, kun asema kiertää $420\\,\\text{km}$:n korkeudella. Hän kirjoittaa\n\n$$\\begin{aligned} v &= \\sqrt{\\frac{\\gamma M}{h}} \\\\ &= \\sqrt{\\frac{3{,}984 \\cdot 10^{14}}{420\\,000}}\\,\\text{m/s} \\\\ &\\approx 30{,}8\\,\\text{km/s} \\end{aligned}$$\n\nmissä hän on laskenut $\\gamma M = 6{,}674 \\cdot 10^{-11} \\cdot 5{,}97 \\cdot 10^{24}\\,\\text{m}^3/\\text{s}^2 = 3{,}984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2$.\n\nMissä on virhe?",
+      "prompt": "Opiskelija laskee ISS:n ratanopeuden, kun asema kiertää $420\\,\\text{km}$:n korkeudella. Hän kirjoittaa\n\n$$\\begin{aligned} v &= \\sqrt{\\frac{\\gamma M}{h}} \\\\ &= \\sqrt{\\frac{3{,}984 \\cdot 10^{14}}{420\\,000}}\\,\\text{m/s} \\\\ &\\approx 30{,}8\\,\\text{km/s} \\end{aligned}$$\n\nmissä hän on laskenut $\\gamma M = 6{,}674 \\cdot 10^{-11}$ $\\cdot 5{,}97 \\cdot 10^{24}\\,\\text{m}^3/\\text{s}^2$ $= 3{,}984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2$.\n\nMissä on virhe?",
       "choices": [
         {
           "text": "Kaavaan on sijoitettu korkeus $h$, vaikka radan säde mitataan Maan keskipisteestä: $r = R + h = 6791\\,\\text{km}$.",
@@ -452,9 +452,9 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "2. Marsin massa sen kuun radasta",
-      "prompt": "Marsin kuu Phobos kiertää Marsia lähes ympyrärataa, jonka säde on $9376\\,\\text{km}$, ja sen kiertoaika on $7\\,\\text{h}\\;39\\,\\text{min}$. Laske Marsin massa kilogrammoina. Kirjoita kymmenen potenssi e-merkinnällä: esimerkiksi $5{,}00 \\cdot 10^{23}$ kirjoitetaan 5,00e23.",
-      "answer": 6.43e+23,
-      "unit": "kg",
+      "prompt": "Marsin kuu Phobos kiertää Marsia lähes ympyrärataa, jonka säde on $9376\\,\\text{km}$, ja sen kiertoaika on $7\\,\\text{h}\\;39\\,\\text{min}$. Laske Marsin massa. Anna vastaus yksikössä $10^{23}\\,\\text{kg}$.",
+      "answer": 6.43,
+      "unit": "10²³ kg",
       "tolerance": 0.02,
       "hints": [
         "Phobokseen vaikuttaa vain Marsin gravitaatio. Mikä yhtälö kertoo, että gravitaatiovoima on ympyräliikkeen kokonaisvoima?",
@@ -463,7 +463,7 @@
       ],
       "mistakes": [
         {
-          "value": 6.89e+23,
+          "value": 6.89,
           "feedback": "Kirjoitit kiertoajan muodossa $7{,}39\\,\\text{h}$. Aika $7\\,\\text{h}\\;39\\,\\text{min}$ on $7 \\cdot 3600\\,\\text{s} + 39 \\cdot 60\\,\\text{s} = 27\\,540\\,\\text{s}$."
         }
       ],

@@ -1,21 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 6dd5cfbeeca7fc22
+CONTENT-HASH: 097333cd89d22135
 
-Delta review of the changed text and figure under B 312; the rest not re-judged.
+Delta-katselmointi 2026-12-23 (s8 a:n voimakuvio, d93cbbe5 → 102a33da); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] plan figure at 390 px — the labels (about 11 px rendered) are small but legible; the same size as before the redraw, so it is unchanged. Nothing to do.
-- [Minor] Rakenne — the new sentence "Oikeassa kokeessa Osassa II on seitsemän tehtävää…" stands after the table; "kahdeksasta" is in the table first. Optionally put the sentence before the table.
+- [Minor] inquiry.json, Osa I:n johdanto ja kohtien otsikot — pisteet pelkkänä tekstinä ($2$ p, (2 p)), kun unit.md:ssä on nyt $2\,\text{p}$ — yhtenäistä, missä otsikko sallii LaTeXin.
 
 ## Checked
-- stage-sovella-1280-1 and 390-1: the new Rakenne sentence, the table, the text; no clipping.
-- stage-sovella-1280-2, 390-2 and 390-3: the redrawn plan figure and the updated bullets (25/60/140/110/25 min).
-- The figure's bar order and proportions match the bullets. The hour marks, leader lines and labels do not overlap. The Osa II dividers are even.
-- intro-390 and intro-1280: the layout survived.
-- The captures predate the aria-label-only fix, which is not visible.
+- Delta 0bdb018c: s9- ja s10-kuvaajat, muuttuneet ratkaisu- ja tehtävärivit sekä unit.md:n pisterivien $\text{p}$; vastaavuus fi-lähteeseen; haku vanhoista arvoista.
+- preview/-sivut olivat vanhentuneet, joten HEADin SVG:t ja muuttuneet tekstirivit upotettiin sivupohjaan ja renderöitiin 390 ja 1280 px:llä; lopullista rivitystä (mathlayout, check_layout) ei tarkistettu.
+- Delta 102a33da: uusi kuva fy9-harjoituskoe-s8-fbd, v-ez-360.png ja v-ez-1280.png (erilliset kuvarenderöinnit): voimien suunnat, kiinnityskohdat, pituussuhteet, värit, nimet, mahtuminen; tekstivastine, s8:n tehtävä, pisteytys ja a-kohdan mallivastaus yhtäpitävät. Kuvaa ei katsottu koko ratkaisusivun osana (rivitys, väljyys).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

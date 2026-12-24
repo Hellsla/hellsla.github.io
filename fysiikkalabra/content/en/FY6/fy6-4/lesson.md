@@ -100,7 +100,7 @@ R = \frac{R_1 R_2}{R_1 + R_2}
 ```
 When two equal resistors are connected in parallel, the total resistance is half the resistance of one resistor.
 
-In the graph the resistor $R_1 = 100\,\Omega$ stays the same and $R_2$ changes. The total resistance of the series connection grows by as much as $R_2$ and is always over $100\,\Omega$. The total resistance of the parallel connection always stays smaller than either resistor; when $R_2 = 100\,\Omega$, it is $50\,\Omega$.
+In the graph the resistor $R_1 = 100\,\Omega$ stays the same and $R_2$ changes. The total resistance of the series connection grows by as much as $R_2$ and is always at least $100\,\Omega$. When $R_2$ is greater than zero, the total resistance of the parallel connection is smaller than either resistor; when $R_2 = 100\,\Omega$, it is $50\,\Omega$.
 
 <svg data-fig="graph" viewBox="0 0 600 352" role="img" aria-label="Graph to scale: the total resistance R in ohms as a function of the resistor R2, when the other resistor R1 is 100 ohms. The line of the series connection rises from 100 ohms to 300 ohms as R2 grows from zero to 200 ohms. The curve of the parallel connection rises from zero to about 67 ohms and always stays below the dashed line at 100 ohms; at R2 = 100 ohms it is 50 ohms." style="max-width:100%;font-size:24px">
   <line x1="192" y1="300" x2="192" y2="64" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

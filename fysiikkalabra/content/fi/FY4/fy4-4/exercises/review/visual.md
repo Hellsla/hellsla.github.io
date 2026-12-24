@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d5b69a8b3b378ff9
+CONTENT-HASH: 04130725f75d8bcb
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta: the changed sentence(s) in the worked solution fy4-4-L2-10. Finnish changed sentences read naturally.
-- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
-- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
+- Delta with no changed lines since the passed hash.
+- Fresh captures: fy4-4-open-exercises-L2-1280-1 and L3-1280-9: layout intact, maths renders, nothing clipped.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

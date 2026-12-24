@@ -3,8 +3,8 @@ Force diagrams are drawn with fbd.py: the body a plain rectangle, every force fr
 one scale per figure (docs/force-diagrams.md). Numbers come from lesson-answers.py (g = 9,81 m/s²)."""
 import math
 from figlib import (Fig, INK, MUTED, WHITE, RULE, RULE_LIGHT, HOT, HOT_LIGHT, GOOD, GOOD_LIGHT, SAND, SAND_LIGHT, SAND_DARK, GRAIN,
-                    WATER, WATER_LIGHT, GLASS, ICE, IRON, ALUMINIUM, METAL_EDGE, COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, n)
-from fbd import FBD, ground
+                    WATER, WATER_LIGHT, GLASS, ICE, IRON, ALUMINIUM, METAL_EDGE, COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, n, translate)
+from fbd import FBD, ground, open_head
 import herolib as H
 
 g = 9.81
@@ -363,8 +363,8 @@ def components():
     f.rect(hx, hy - 8, L, 16, SAND_LIGHT, GRAIN, 2.5, 3)
     tx, ty = ex - 150 * ca, hy - 150 * sa
     f.line(tx, ty, ex, ty, MUTED, 1.5, "5 4"); f.line(tx, ty, tx, hy, MUTED, 1.5, "5 4")
-    dashed_arrow(f, ex, hy - 8, ex, ty, FORCE)                            # the component across the rod
-    dashed_arrow(f, ex - 6, hy - 14, tx + 2, hy - 14, FORCE)              # the component along the rod
+    dashed_arrow(f, ex, hy, ex, ty, FORCE)                                # the component across the rod
+    dashed_arrow(f, ex, hy, tx, hy, FORCE)                                # the component along the rod: its line goes through the hinge
     f.arrow(ex, hy, tx, ty, FORCE, 4, 18)
     f.circle(hx, hy, 7, WHITE, INK, 2.5)
     f.path(f"M{n(ex - 66)},{n(hy)} A66,66 0 0 1 {n(ex - 66 * ca)},{n(hy - 66 * sa)}", stroke=INK, w=1.5)
@@ -406,15 +406,18 @@ def shelf():
     f.path(f"M{n(px)},{n(py - r)} A{r},{r} 0 0 1 {n(px + r * sa)},{n(py - r * ca)}", stroke=INK, w=1.5)
     f.tex(px + r * sa + 26, py - r * ca - 4, r"\alpha", "middle")
     f.tex(px + 14, py + 36, r"\text{etureuna }P", "start")
-    # half the depth, under the floor: from the foot of M to P
-    f.line(mx, my + 2, mx, py + 26, MUTED, 1.5, "4 4")
-    dim(f, mx, px, py + 26, r"\tfrac{d}{2}", above=False)
-    # half the height, beside the front face
-    o = (34 * ca, 34 * sa)
-    f.line(px + o[0], py + o[1], cx + o[0], cy + o[1], INK, 1.5)
-    for q in ((px, py), (cx, cy)):
-        f.line(q[0] + o[0] - 7 * u[0], q[1] + o[1] - 7 * u[1], q[0] + o[0] + 7 * u[0], q[1] + o[1] + 7 * u[1], INK, 1.5)
-    f.tex((px + cx) / 2 + o[0] + 24, (py + cy) / 2 + o[1], r"\tfrac{h}{2}", "start")
+    # half the depth, along the tilted base: from the middle of the base M to P, 26 units below it
+    b0, b1 = P(d / 2, -26), P(0, -26)
+    for q, e in (((mx, my), P(d / 2, -33)), ((px, py), P(0, -33))): f.line(*q, *e, MUTED, 1.5, "4 4")
+    f.line(*b0, *b1, INK, 1.5)
+    for q in (b0, b1): f.line(q[0] - 7 * v[0], q[1] - 7 * v[1], q[0] + 7 * v[0], q[1] + 7 * v[1], INK, 1.5)
+    f.tex((b0[0] + b1[0]) / 2 - 22 * v[0], (b0[1] + b1[1]) / 2 - 22 * v[1], r"\tfrac{d}{2}", "middle")
+    # half the height, parallel to the front face: from the level of P to the level of the centre of mass
+    h0, h1 = P(-34, 0), P(-34, h / 2)
+    for t in (0, h / 2): f.line(*P(-5 if t else -8, t), *P(-41, t), MUTED, 1.5, "4 4")
+    f.line(*h0, *h1, INK, 1.5)
+    for q in (h0, h1): f.line(q[0] - 7 * u[0], q[1] - 7 * u[1], q[0] + 7 * u[0], q[1] + 7 * u[1], INK, 1.5)
+    f.tex((h0[0] + h1[0]) / 2 + 16, (h0[1] + h1[1]) / 2, r"\tfrac{h}{2}", "start")
     return f.svg()
 
 
@@ -481,12 +484,160 @@ def opt_support_both():
                         "N1 ja N2. Tukivoimat ovat yhtä pitkät ja kumpikin pidempi kuin puolet painon nuolen pituudesta.", 78, 78)
 
 
+def _support(f, x, ytop, yg, name=None):
+    """A wedge support whose tip is at (x, ytop) on the plank's underside."""
+    f.path(f"M{n(x)},{n(ytop)} L{n(x + 24)},{n(yg)} L{n(x - 24)},{n(yg)} Z", ALUMINIUM, INK, 2.5)
+    if name: f.tex(x, yg + 26, r"\text{%s}" % name, "middle")
+
+
+def ex_sorkkarauta():
+    """Exercise L1-01: the crowbar pulling a nail, to scale (660 units per metre): the pivot 0,050 m and the hand a further
+    0,60 m horizontally from it. The hand's 80 N is given; the force on the nail is not drawn."""
+    f = Fig("fy52-ex-sorkkarauta", 360, "Kuva mittakaavassa. Sorkkaraudan koukku on lankusta törröttävän naulan kannan alla, ja raudan "
+            "mutka nojaa lankkuun: se on tukipiste. Pitkä varsi nousee viistosti oikealle. Käsi painaa varren päätä pystysuoraan "
+            "alas 80 newtonin voimalla. Tukipiste on vaakasuunnassa 0,050 metrin päässä naulasta ja 0,60 metrin päässä käden "
+            "painamiskohdasta. Raudan voimaa naulaan ei ole piirretty.")
+    k = 660
+    xn = 118
+    xf, yb = xn + 0.050 * k, 244
+    xh = xf + 0.60 * k
+    f.rect(40, yb, 340, 40, SAND_LIGHT, GRAIN, 2.5, 3)
+    for dy in (14, 28): f.line(52, yb + dy, 368, yb + dy, SAND, 2)
+    yn = 204
+    f.rect(xn - 4, yn, 8, yb - yn, IRON, INK, 1.5)
+    yh = 142
+    path = (f"M{n(xn - 13)},{n(yn + 9)} L{n(xn + 6)},{n(yn + 11)} C{n(xf - 10)},{n(yn + 20)} {n(xf - 14)},{n(yb - 7)} {n(xf)},{n(yb - 7)} "
+            f"C{n(xf + 14)},{n(yb - 7)} {n(xf + 30)},{n(yb - 17)} {n(xf + 62)},{n(yb - 28)} L{n(xh + 24)},{n(yh - 5)}")
+    f.path(path, stroke=INK, w=13, extra='stroke-linecap="round"')
+    f.path(path, stroke=METAL_EDGE, w=8, extra='stroke-linecap="round"')
+    f.rect(xn - 12, yn - 6, 24, 8, IRON, INK, 2, 2)                       # the nail's head on the claw
+    f.circle(xf, yb, 5, INK)
+    slope = (yb - 28 - (yh - 5)) / (xh + 24 - (xf + 62))
+    ytop = yh - 5 + slope * 24 - 8
+    f.arrow(xh, 40, xh, ytop, HOT, 4, 18)
+    f.tex(xh - 14, 66, r"80\,\text{N}", "end", HOT)
+    f.tex(xn, 160, r"\text{naula}", "middle")
+    f.line(xn, 174, xn, yn - 10, MUTED, 1.5)
+    f.tex(xf + 66, 170, r"\text{tukipiste}", "middle")
+    f.line(xf + 44, 184, xf + 4, yb - 14, MUTED, 1.5)
+    y = 320
+    f.line(xn, yb + 2, xn, y + 9, MUTED, 1.5, "5 4"); f.line(xf, yb + 4, xf, y + 9, MUTED, 1.5, "5 4")
+    f.line(xh, ytop + 26, xh, y + 9, MUTED, 1.5, "5 4")
+    for a, b in ((xn, xf), (xf, xh)):
+        f.line(a, y, b, y, INK, 1.8)
+    for x in (xn, xf, xh): f.line(x, y - 8, x, y + 8, INK, 1.8)
+    f.tex(xn - 8, y, r"0{,}050\,\text{m}", "end")
+    f.tex((xf + xh) / 2, y + 22, r"0{,}60\,\text{m}", "middle")
+    return f.svg()
+
+
+def ex_lankku():
+    """Exercise L2-01: the plank on two supports, to scale (130 units per metre): 4,00 m, supports at 0,50 m and 3,00 m
+    from the left end. No weight and no support forces drawn."""
+    f = Fig("fy52-ex-lankku", 350, "Kuva mittakaavassa: tasa-aineinen lankku, pituus 4,00 metriä ja massa 25,0 kilogrammaa, on vaakasuorassa "
+            "kahden tuen varassa. Vasen tuki on 0,50 metrin ja oikea tuki 3,00 metrin päässä lankun vasemmasta päästä.")
+    k, x0, yt = 130, 40, 100
+    X = lambda m: x0 + m * k
+    f.rect(x0, yt, 4 * k, 20, SAND_DARK, GRAIN, 2.5, 2)
+    for m in (0.5, 3.0): _support(f, X(m), yt + 20, yt + 74)
+    ground(f, 20, 580, yt + 74)
+    f.tex(X(2), 72, r"m = 25{,}0\,\text{kg}", "middle")
+    for m, y in ((0.5, 214), (3.0, 262), (4.0, 310)):
+        f.line(X(m), (yt + 92) if m < 4 else (yt + 22), X(m), y + 9, MUTED, 1.5, "5 4")
+        f.line(x0, y, X(m), y, INK, 1.8)
+        for x in (x0, X(m)): f.line(x, y - 8, x, y + 8, INK, 1.8)
+    f.line(x0, yt + 22, x0, 319, MUTED, 1.5, "5 4")
+    f.tex(X(0.5) + 10, 214, r"0{,}50\,\text{m}", "start")
+    f.tex((x0 + X(3)) / 2, 244, r"3{,}00\,\text{m}", "middle")
+    f.tex((x0 + X(4)) / 2, 330, r"4{,}00\,\text{m}", "middle")
+    return f.svg()
+
+
+def ex_purkki():
+    """Exercise L2-08: the plank on supports A (left end) and B (2,0 m), the paint can at the right end, to scale (160 units
+    per metre). The weights are labels, no arrows; no forces drawn."""
+    f = Fig("fy52-ex-purkki", 340, "Kuva mittakaavassa: tasa-aineinen lankku, pituus 3,0 metriä ja paino 160 newtonia, on vaakasuorassa "
+            "kahden tuen varassa. Tuki A on lankun vasemmassa päässä ja tuki B 2,0 metrin päässä vasemmasta päästä. Lankun "
+            "oikeaan päähän on ripustettu maalipurkki, jonka paino on 40 newtonia.")
+    k, x0, yt = 160, 40, 90
+    X = lambda m: x0 + m * k
+    xe = X(3.0)
+    f.rect(x0, yt, 3 * k, 20, SAND_DARK, GRAIN, 2.5, 2)
+    for m, nm in ((0.0, "A"), (2.0, "B")): _support(f, X(m), yt + 20, yt + 90)
+    ground(f, 12, 400, yt + 90)
+    f.tex(X(0) + 34, yt + 62, r"\text{A}", "start"); f.tex(X(2) + 30, yt + 62, r"\text{B}", "start")
+    f.path(f"M{n(xe - 4)},{n(yt + 2)} V{n(yt - 4)} Q{n(xe)},{n(yt - 8)} {n(xe + 4)},{n(yt - 2)} V{n(yt + 30)}", stroke=INK, w=2.5)
+    cy = yt + 46
+    f.path(f"M{n(xe - 24)},{n(cy + 4)} Q{n(xe)},{n(cy - 36)} {n(xe + 24)},{n(cy + 4)}", stroke=INK, w=2.5)
+    f.rect(xe - 26, cy + 4, 52, 54, ALUMINIUM, INK, 2.5, 4)
+    f.rect(xe - 26, cy + 18, 52, 26, HOT_LIGHT, INK, 1.5)
+    f.tex(xe, cy + 82, r"40\,\text{N}", "middle")
+    f.tex(X(1.5), 56, r"\text{lankku }160\,\text{N}", "middle")
+    for m, y, x_up in ((2.0, 242, yt + 92), (3.0, 290, yt + 22)):
+        f.line(x0, y, X(m), y, INK, 1.8)
+        for x in (x0, X(m)): f.line(x, y - 8, x, y + 8, INK, 1.8)
+    f.line(X(2), yt + 92, X(2), 251, MUTED, 1.5, "5 4")
+    f.line(xe, cy + 100, xe, 299, MUTED, 1.5, "5 4")
+    f.line(x0, yt + 92, x0, 299, MUTED, 1.5, "5 4")
+    f.tex((x0 + X(2)) / 2, 222, r"2{,}0\,\text{m}", "middle")
+    f.tex((x0 + xe) / 2, 312, r"3{,}0\,\text{m}", "middle")
+    return f.svg()
+
+
+def ladder_fbd():
+    """Task L3-04 a: the force diagram of the ladder, the person at s = 3,5 m (a value chosen for the drawing; the label says s).
+    Forces to scale; the friction is below its limit (268 N < 341 N)."""
+    g, a = 9.81, math.radians(65)
+    Gt, Gh, sh, Lm = 12 * g, 75 * g, 3.5, 5.0
+    N = Gt + Gh
+    Ns = math.cos(a) * (Gt * Lm / 2 + Gh * sh) / (Lm * math.sin(a))
+    assert Ns <= 0.40 * N
+    bx, by, L = 190, 390, 340
+    tx, ty = bx + L * math.cos(a), by - L * math.sin(a)
+    cx, cy = (bx + tx) / 2, (by + ty) / 2
+    T = 30
+    px, py = T / 2 * math.sin(a), T / 2 * math.cos(a)
+    f = Fig("fy52-tikkaat", 450, "Voimakuvio: tikkaat vinona suorakulmiona. Alapäässä lattian tukivoima ylös ja kitka seinää "
+            "kohti, yläpäässä seinän tukivoima seinästä poispäin, keskellä tikkaiden paino alas ja sen yläpuolella, matkan s päässä alapäästä, henkilön paino alas.")
+    corner = (bx + px, by + py)
+    ground(f, 120, tx + px + 2, corner[1] + 2.5)
+    wx = tx + px + 2
+    f.line(wx, 50, wx, corner[1] + 2.5, INK, 3)
+    for y in range(60, int(corner[1]) - 10, 16): f.line(wx, y, wx + 12, y - 10, MUTED, 1.5)
+    d = FBD(f, 0.2, body=(cx, cy, L, T, 65), a_dir=(0, 0))
+    sx, sy = bx + L * sh / Lm * math.cos(a), by - L * sh / Lm * math.sin(a)
+    wide = translate(r"\text{h\relax}") != r"\text{h\relax}"      # longer subscripts (lad, pers): the person's weight labelled under its tip
+    d.force("G_t", (0, -Gt), (cx, cy), kind="gravity", tex=r"\overline{G}_\text{t}", lab=(-48, -64))
+    d.force("G_h", (0, -Gh), (sx, sy), kind="applied", tex=r"\overline{G}_\text{h\relax}", lab=(4, 20) if wide else (28, -12))
+    d.force("N", (0, N), (bx, by), kind="normal", surface=0, lab=(-19, 97))
+    d.force("f", (Ns, 0), corner, kind="friction", surface=0, tex=r"\overline{f}", lab=(16, -16))
+    d.force("N_s", (-Ns, 0), (tx, ty), kind="normal", surface=90, outward=(-1, 0), tex=r"\overline{N}_\text{s}", lab=(-22, -4))
+    d.draw()
+    f.line(232, 213, 258, 243, MUTED, 1)
+    ox, oy = -95 * math.sin(a), -95 * math.cos(a)      # the dimension line of s, beside the ladder
+    for x0, y0 in ((bx, by), (sx, sy)): f.line(x0 + ox * 0.2, y0 + oy * 0.2, x0 + ox * 1.06, y0 + oy * 1.06, MUTED, 1)
+    f.line(bx + ox, by + oy, sx + ox, sy + oy, MUTED, 1.5)
+    for x0, y0, k in ((bx + ox, by + oy, 1), (sx + ox, sy + oy, -1)):
+        for w in (-1, 1):
+            f.line(x0, y0, x0 + k * (10 * math.cos(a) + w * 4 * math.sin(a)), y0 + k * (-10 * math.sin(a) + w * 4 * math.cos(a)), MUTED, 1.5)
+    f.tex((bx + sx) / 2 + ox - 20, (by + sy) / 2 + oy, r"s", "middle", MUTED)
+    for dx, dy, lab, lx, ly in ((60, 0, "x", 16, 0), (0, -60, "y", 0, -16)):
+        f.line(480, 390, 480 + dx, 390 + dy, MUTED, 2)
+        open_head(f, 480 + dx, 390 + dy, dx / 60, dy / 60, MUTED, 2)
+        f.tex(480 + dx + lx, 390 + dy + ly, lab, "middle", MUTED)
+    return f.svg()
+
+
 FIGURES = {"opt-equal": opt_support_equal, "opt-moved": opt_support_moved, "opt-far": opt_support_far, "opt-both": opt_support_both,
            "hero": hero, "pari": couple, "kaatuu": tipping, "lankku": kaava_plank, "komponentit": components, "hirsi": log_fbd,
            "virhe": error_plank, "lauta": board_scene, "lauta-voimat": board_fbd, "keinu-voimat": seesaw_fbd,
-           "hylly": shelf, "kyltti": sign}
+           "hylly": shelf, "kyltti": sign, "ex-sorkkarauta": ex_sorkkarauta, "ex-lankku": ex_lankku, "ex-purkki": ex_purkki,
+           "tikkaat-voimat": ladder_fbd}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "ex-sorkkarauta": "safe: situation picture of task fy5-2-L1-01 (distances and the hand's 80 N); no force on the nail or at the pivot",
+    "ex-lankku": "safe: situation picture of task fy5-2-L2-01 (lengths, support positions, mass); no forces",
+    "ex-purkki": "safe: situation picture of task fy5-2-L2-08 (lengths, weights as labels); no forces",
     "opt-equal": "safe: one option of Ennuste 1 (equal support forces), no verdict",
     "opt-moved": "safe: one option of Ennuste 1 (the nearer support carries more), no verdict",
     "opt-far": "safe: one option of Ennuste 1 (the farther support carries more), no verdict",
@@ -499,6 +650,7 @@ REUSE = {
     "lauta": "safe: situation picture of a diving board, data only",
     "lauta-voimat": "reveals: the model force diagram of the diving board",
     "keinu-voimat": "reveals: the model force diagram of the seesaw (the solution of its check)",
+    "tikkaat-voimat": "reveals: the force diagram of the ladder (the solution of part a)",
     "komponentit": "reveals: only the component across the rod gives a moment about the hinge",
     "hylly": "safe: geometry of the tilted shelf at the limit, symbols d, h and alpha only",
     "kyltti": "safe: situation picture of the sign, rod and wire with the angle and length, no forces",

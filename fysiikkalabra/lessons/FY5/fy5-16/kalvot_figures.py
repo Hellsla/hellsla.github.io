@@ -90,8 +90,11 @@ def haircells():
     f = Fig("kal-hair", 420, "Kaavakuva: sisäkorvan aistinkarvasoluja. Vasemmalla terveet solut, joiden karvat ovat pystyssä; "
             "oikealla vaurioituneet solut, joiden karvat ovat taipuneet ja osittain katkenneet.", size=36)
     f.rect(30, 300, 250, 24, SAND, INK, 2.5, 4)
-    f.rect(320, 300, 250, 24, SAND, INK, 2.5, 4)
+    f.tex(155, 368, r"\text{terveet}", "middle", INK, 36, 220)
     for side, x0 in ((0, 40), (1, 330)):
+        if side:   # the damaged cells answer the slide's question: a step of their own with their text
+            f.add('<g class="f" data-f="vaur">')
+            f.rect(320, 300, 250, 24, SAND, INK, 2.5, 4)
         for k in range(3):
             x = x0 + 80 * k
             f.rect(x, 190, 70, 112, SAND_LIGHT, INK, 3, 26)
@@ -105,8 +108,8 @@ def haircells():
                         f.line(hx, 190, hx + 4, 168, HOT, 5)
                     else:
                         f.path(f"M{hx},190 q{2 + j * 3},-40 {26 if j % 2 else -24},{-44 - 6 * k}", stroke=HOT, w=5, extra='stroke-linecap="round"')
-    f.tex(155, 368, r"\text{terveet}", "middle", INK, 36, 220)
     f.tex(445, 368, r"\text{vaurioituneet}", "middle", HOT, 36, 260)
+    f.add("</g>")
     return crop(f.svg(), 20, 50, 560, 350)
 
 
@@ -169,7 +172,7 @@ def transducers():
     """The page's figure without the two energy lines at the bottom (they wrap when enlarged; the slide says them)."""
     svg = page().transducers()
     svg, k = re.subn(r"<foreignObject(?:(?!</foreignObject>).)*?\\to(?:(?!</foreignObject>).)*</foreignObject>", "", svg, flags=re.S)
-    assert k == 2, k
+    assert k == 4, k
     return crop(svg, 0, 0, 600, 320)
 
 
@@ -207,5 +210,12 @@ def hall():
     return re.sub(r'(<rect\b[^>]*?)fill="#eef5f9"', r'\1fill="none"', page().room())
 
 
-FIGURES = {"hall": hall, "title": title, "clock-7": opt7, "clock-4": opt4, "clock-1": opt1, "clock-15": opt15, "haircells": haircells,
+def exposure():
+    """The page's bars with the box of "+3 dB ⇒ …" wide enough for one line."""
+    svg, k = re.subn(r'(<foreignObject x="296" y="[\d.]+" width=")[\d.]+(")', r"\g<1>290\2", page().exposure())
+    assert k == 1, k
+    return svg
+
+
+FIGURES = {"exposure": exposure, "hall": hall, "title": title, "clock-7": opt7, "clock-4": opt4, "clock-1": opt1, "clock-15": opt15, "haircells": haircells,
            "loud": loud, "limits": limits, "drummer": drummer, "decay": decay, "transducers": transducers, "anc-mask": anc_mask, "anc-phase": anc_phase, "anc-cups": anc_cups}

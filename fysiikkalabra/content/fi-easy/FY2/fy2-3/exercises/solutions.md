@@ -261,7 +261,7 @@ $$.
 
 Uusi $600\,\text{€}$ maksava jääkaappi maksaisi itsensä takaisin vasta ajassa $600\,\text{€} : 43\,\text{€/a} \approx 14\,\text{a}$. Pelkän sähkön säästön vuoksi ostaminen ei siis kannata, jos vanha jääkaappi toimii.
 
-Tulokseen vaikuttavat oletukset: mitatut neljä jaksoa kuvaavat tavallista käyntiä. Huoneen lämpötila, oven avaaminen tai jään kertyminen ei muuta käyntiaikaa vuoden aikana. Muut kulutukset, kuten valo ja sulatus, jätetään huomiotta.
+Tulokseen vaikuttavat oletukset: mitatut neljä jaksoa kuvaavat tavallista käyntiä. Lisäksi oletetaan, että huoneen lämpötila, oven avaaminen tai jään kertyminen ei muuta käyntiaikaa vuoden aikana. Muut kulutukset, kuten valo ja sulatus, jätetään huomiotta.
 **Järkevyys:** Keskiteho $40\,\text{W}$ on alle puolet käyntitehosta, koska kompressori käy noin kaksi viidesosaa ajasta. Vuosikulutus, joka on muutamia satoja kilowattitunteja, on tavallinen vanhalle laitteelle. Sähkön hinta $0{,}20\,\text{€/kWh}$ antaa muutaman kymmenen euron vuosikustannuksen.
 
 ## fy2-3-L2-08

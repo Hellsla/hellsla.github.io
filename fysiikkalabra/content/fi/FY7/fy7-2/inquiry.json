@@ -2,12 +2,13 @@
   "version": 1,
   "contribution": "Varattu hiukkanen sähkö- ja magneettikentässä: magneettinen voima $F = |q|vB$ kääntää liikettä muuttamatta vauhtia, rata on ympyrä $r = mv : (|q|B)$, ja nopeusvalitsin, massaspektrometri ja hiukkaskiihdytin yhdistävät sähkökentän kiihdytyksen ja magneettikentän taivutuksen.",
   "learn": [
-    "selittämään, miksi magneettinen voima kääntää varatun hiukkasen rataa mutta ei muuta sen vauhtia.",
+    "selittämään, miten magneettikenttä vaikuttaa varatun hiukkasen liikkeeseen ja miksi.",
     "määrittämään magneettisen voiman suunnan ja laskemaan sen suuruuden sekä ympyräradan säteen.",
     "laskemaan hiukkasen vauhdin nopeusvalitsimessa ja massan massaspektrometrissä."
   ],
   "prior": [
-    "Sähkökentässä varattuun hiukkaseen vaikuttaa voima, jonka suuruus on $F = |q|E$ (luku *Homogeeninen sähkökenttä*), ja kiihdyttävän jännitteen $U$ yli kulkiessaan hiukkanen saa energiaa $W = |q|U$ (luku *Potentiaalienergia ja potentiaali sähkökentässä*)",
+    "Sähkökentässä varattuun hiukkaseen vaikuttaa voima, jonka suuruus on $F = |q|E$ (luku *Homogeeninen sähkökenttä*)",
+    "Kiihdyttävän jännitteen $U$ yli kulkiessaan hiukkanen saa energiaa $W = |q|U$ (luku *Potentiaalienergia ja potentiaali sähkökentässä*)",
     "Magneettikentän voimakkuus on magneettivuon tiheys $B$, jonka yksikkö on tesla (luku *Magneetit, magneettinen dipoli ja magneettikenttä*)",
     "Tasaisessa ympyräliikkeessä kokonaisvoima osoittaa kohti radan keskipistettä ja on suuruudeltaan $\\tfrac{mv^2}{r}$ (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*)"
   ],
@@ -64,7 +65,7 @@
         },
         {
           "text": "Vauhti pienenee, koska magneettikenttä jarruttaa liikettä.",
-          "feedback": "Mallin arvot kumoavat tämän: vauhti on lopussa sama kuin alussa, esimerkiksi $1{,}00 \\cdot 10^{6}\\,\\text{m/s}$. Voima, joka on koko ajan kohtisuorassa liikettä vastaan, ei jarruta eikä kiihdytä vaan kääntää liikkeen suuntaa."
+          "feedback": "Mallin arvot kumoavat tämän: vauhti on lopussa sama kuin alussa, esimerkiksi $1{,}00 \\cdot 10^{6}\\,\\text{m/s}$. Voima, joka on koko ajan kohtisuorassa liikettä vastaan, ei kasvata eikä pienennä vauhtia vaan kääntää liikkeen suuntaa."
         },
         {
           "text": "Vauhti pysyy samana, mutta liikkeen suunta muuttuu.",
@@ -142,7 +143,7 @@
       "type": "sim",
       "text": "Valitse hiukkanen ja kentät ja paina *Laukaise*. Seuraa, miten rata kaartuu, mihin hiukkanen osuu ja mitä sen vauhdille tapahtuu.",
       "howto": "Hiukkanen tulee kammioon vasemman seinän raosta ja liikkuu aluksi oikealle. Valitse hiukkanen, sen vauhti $v$, magneettikentän $B$ suuruus ja suunta sekä levyjen välisen sähkökentän $E$ voimakkuus, ja paina *Laukaise*. Sininen nuoli on nopeus, punaiset nuolet ovat magneettinen voima $\\overline{F}_\\text{m}$ ja sähköinen voima $\\overline{F}_\\text{s}$; voimanuolista pidempi on aina yhtä pitkä, ja lyhyempi on piirretty samassa suhteessa. Vasen seinä on ilmaisin: lukema $d$ on osumakohdan etäisyys raosta. Jos hiukkanen tulee ulos oikeasta reunasta, lukemissa näkyy sen poikkeama $y$ raon korkeudesta. Ruudukon ruudun sivu on $5\\,\\text{cm}$. Kun muutat jotakin arvoa, hiukkanen palaa raolle. *Nopeus* muuttaa vain animaation tahtia.",
-      "model": "Kammio on tyhjiö, ja kentät ovat homogeenisia koko kammiossa. Magneettikenttä on kohtisuorassa paperia vastaan, ja sähkökenttä osoittaa alalevystä ($+$) ylälevyyn ($-$). Hiukkasten massat ja varaukset ovat todellisia: protoni $1{,}673 \\cdot 10^{-27}\\,\\text{kg}$ ja $+e$, deuteroni $3{,}344 \\cdot 10^{-27}\\,\\text{kg}$ ja $+e$, alfahiukkanen $6{,}645 \\cdot 10^{-27}\\,\\text{kg}$ ja $+2e$ sekä negatiivinen vetyioni $1{,}674 \\cdot 10^{-27}\\,\\text{kg}$ ja $-e$. Painovoima jätetään pois, koska se on noin $10^{12}$ kertaa magneettista voimaa pienempi. Vauhdit ovat alle $1\\,\\%$ valon nopeudesta, joten klassinen mekaniikka riittää. Liike näytetään hidastettuna: normaalinopeudella yksi sekunti animaatiota vastaa $1{,}0 \\cdot 10^{-7}\\,\\text{s}$:a. Lukemat ovat mallin arvoja, eivät mittauksia.",
+      "model": "Kammio on tyhjiö, ja kentät ovat homogeenisia koko kammiossa. Magneettikenttä on kohtisuorassa paperia vastaan, ja sähkökenttä osoittaa alalevystä ($+$) ylälevyyn ($-$). Hiukkasten massat ja varaukset ovat todellisia: protoni $1{,}673 \\cdot 10^{-27}\\,\\text{kg}$ ja $+e$, deuteroni $3{,}344 \\cdot 10^{-27}\\,\\text{kg}$ ja $+e$, alfahiukkanen $6{,}645 \\cdot 10^{-27}\\,\\text{kg}$ ja $+2e$ sekä negatiivinen vetyioni $1{,}674 \\cdot 10^{-27}\\,\\text{kg}$ ja $-e$. Painovoima jätetään pois, koska se on noin $10^{12}$ kertaa magneettista voimaa pienempi. Vauhdit ovat enintään noin $1{,}4\\,\\%$ valon nopeudesta, joten klassinen mekaniikka riittää. Liike näytetään hidastettuna: normaalinopeudella yksi sekunti animaatiota vastaa $1{,}0 \\cdot 10^{-7}\\,\\text{s}$:a. Lukemat ovat mallin arvoja, eivät mittauksia.",
       "calc": "Simulaatio laskee radan pienin aika-askelin Newtonin toisesta laista. Hiukkaseen vaikuttavat sähköinen voima $q\\overline{E}$ ja magneettinen voima, jonka suuruus on $|q|vB$ ja suunta kohtisuorassa sekä nopeutta että kenttää vastaan; positiivisen varauksen voiman suunta saadaan oikean käden säännöllä. Osumakohta $d$, poikkeama $y$ ja vauhti saadaan lasketusta radasta, eikä niissä käytetä säteen kaavaa. Lukemien voimat $F_\\text{m} = |q|vB$ ja $F_\\text{s} = |q|E$ on laskettu lähtövauhdilla."
     },
     {
@@ -266,6 +267,7 @@
     },
     {
       "id": "johtopaatos",
+      "core": true,
       "stage": "tutki",
       "type": "explain",
       "title": "Johtopäätös: mitä magneettikenttä tekee?",
@@ -324,11 +326,11 @@
         {
           "text": "Liike-energia on $\\tfrac{1}{2}mv^2$, joten oikea vauhti on $6{,}19 \\cdot 10^{5}\\,\\text{m/s}$ ja säde $6{,}46\\,\\text{cm}$.",
           "correct": true,
-          "feedback": "Oikein. Kentän tekemä työ $qU$ on yhtä suuri kuin liike-energia $\\tfrac{1}{2}mv^2$, joten $v = \\sqrt{2qU : m}$. Kun kerroin $\\tfrac{1}{2}$ unohtuu, vauhti ja säde jäävät tekijällä $\\sqrt{2} \\approx 1{,}41$ liian pieniksi: $4{,}57\\,\\text{cm} \\cdot 1{,}41 = 6{,}46\\,\\text{cm}$."
+          "feedback": "Oikein. Kentän tekemä työ $qU$ on yhtä suuri kuin liike-energia $\\tfrac{1}{2}mv^2$, joten $v = \\sqrt{2qU : m}$. Kun kerroin $\\tfrac{1}{2}$ unohtuu, vauhti ja säde jäävät tekijällä $\\sqrt{2} \\approx 1{,}41$ liian pieniksi: $4{,}57\\,\\text{cm} \\cdot \\sqrt{2} = 6{,}46\\,\\text{cm}$."
         },
         {
           "text": "Jännite olisi pitänyt sijoittaa kilovoltteina eli lukuna $2{,}0$ eikä volteissa.",
-          "feedback": "SI-yksikköinen jännite on volteissa, $$\\begin{aligned} 2{,}0\\,\\text{kV} &= 2{,}0 \\cdot 1000\\,\\text{V} \\\\ &= 2000\\,\\text{V} \\end{aligned}$$, ja opiskelija käytti sitä oikein. Virhe on energiayhtälössä."
+          "feedback": "SI-yksikköinen jännite on volteissa ($2{,}0\\,\\text{kV} = 2000\\,\\text{V}$), ja opiskelija käytti sitä oikein. Virhe on energiayhtälössä."
         },
         {
           "text": "Säteen kaava on väärin päin: oikea kaava on $r = qB : (mv)$, joten säde on paljon pienempi.",

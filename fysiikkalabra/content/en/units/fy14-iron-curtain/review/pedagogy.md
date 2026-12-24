@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8dec908a1f4c66c3
+CONTENT-HASH: b773ef943522fc77
 
 ## Blocking
 None.
 
 ## Polish
-- '(if it does not also move along the laser beam)' interrupts the simple Doppler picture just before the Stop and think box; it could be its own short sentence after the pair of cases.
+- (carried over) Check question 3 repeats three statements of the sorting task, which students can see. It still works as retrieval practice.
 
 ## Checked
-- Delta review: diff f811d9ee..HEAD only. One added condition in the Thomson scattering paragraph. The main idea (towards: shorter, away: longer) still reads through, and the following question and answer are unaffected.
-- Delta review: "your notes" is now "your notebook" in the reflection line of one Tarkista prompt (inquiry.json only since the last report). Natural in context, task and workload unchanged; no captures needed.
+Delta review of commit 17749dc609, not a full review. Read the whole sorting task: the new prompt "Sort each statement" fits all seven items, including the one from the introduction (old item closed).

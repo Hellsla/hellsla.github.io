@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7893f2cef22234f0
+CONTENT-HASH: c0d83c8ddf398608
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- exercises/solutions.md:217 — (fy7-15-L3-04) no text leads to the new figure, and it says "kalvo" where the task says "polarisaattori" — add before it: "Kuva näyttää kulman $45^\circ$. Kuvan kalvot ovat tehtävän polarisaattorit."
 
 ## Checked
-- No fi-easy packet existed; delta judged from git diff against origin/main: only the Periaate of solutions.md fy7-15-L1-06 changed; water is no longer called an insulator.
-- The principle still explains the chain (horizontal glare, vertical transmission axis) and matches the model answer.
-- Language fi-easy: nothing to correct in the changed sentence. Levels, tasks, answers and figures unchanged.
-- Other solutions that mention insulators (Brewster tasks, glass) remain correct.
+- Delta from git diff against 35ed246166 (the packet's "none" was wrong): one figure added to the solution of fy7-15-L3-04.
+- Figure matches the derivation (I0/2, I0/4, I0/8 = 12,5 % at 45°), legible at 360 px, with a description; solution only, so the task is not disclosed.
+- Tasks, levels, answers and feedback unchanged.

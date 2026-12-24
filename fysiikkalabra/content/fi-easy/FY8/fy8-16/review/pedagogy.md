@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d760fea3cee7d4bb
+CONTENT-HASH: 506df3569a2ee7b4
 
 ## Blocking
-None.
 
 ## Polish
-- lesson.md (figure alkuaineet) — both labels now say "tähdissä", which blurs the fusion/neutron-capture contrast. -> "jättiläistähdissä, supernovissa ja" (check the width).
+- inquiry.json:95 — older than this change: the prompt of Ennuste 2 says "sitä nopeammin, mitä kauempana ne ovat", which answers Ennuste 1 if the closed box of further predictions is opened first. — "Lähes kaikki galaksit loittonevat meistä. Mikä selitys sopii havaintoon?"
 
 ## Checked
-- Red giants (slow neutron capture) are added consistently to the text, summary, figure label and figure description; the learning path stays clear.
-- Supernova paragraph: "pressure against gravity" explains the collapse better than before.
-- Exit-ticket criterion naming supernovae or neutron star collisions for gold remains correct.
-- Inquiry feedback: 365.25 days now matches the result $3.156\cdot10^7$ s.
-- The packet was a full-mode packet; I judged the git diff only, as instructed. The widened label fits inside the 600-unit viewBox by its coordinates; not checked in a capture.
+- Delta review: previous report, diff, hook, lead, Ennuste 1 with its options and the Ennuste 2 prompt.
+- The new lead no longer gives the direction of the dependence; the earlier polish on the lead is resolved. Plain Finnish correct.
+- Rest of the lesson rests on the earlier PASS; not re-read. No fi-easy captures opened.

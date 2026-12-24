@@ -10,9 +10,9 @@
  "uusi rintama": "new front",
  "Aallonmurtaja ylhäältä: suorat aaltorintamat lähestyvät seinää ja muodostavat sen kanssa 50 asteen kulman.": "A breakwater from above: straight wavefronts approach the wall and make an angle of 50 degrees with it.",
  "aallonmurtaja": "breakwater",
- "Seinä, pinnan normaali, tuleva säde 50 asteen ja heijastunut säde 50 asteen kulmassa normaaliin; säteen ja pinnan välinen kulma on 40 astetta.": "A wall, the normal of the surface, an incoming ray at 50 degrees and a reflected ray at 50 degrees to the normal; the angle between the ray and the surface is 40 degrees.",
+ "Seinä, pinnan normaali sekä seinään tuleva ja siitä heijastuva säde; kulmat on merkitty kaarilla.": "A wall, the normal of the surface, and the incident and reflected rays; the angles are marked with arcs.",
  "Sama tasoaalto kahdessa raossa: leveässä 8,0 senttimetrin raossa ja kapeassa 1,0 senttimetrin raossa.": "The same plane wave at two slits: a wide slit of 8.0 centimetres and a narrow slit of 1.0 centimetre.",
  "Aallonmurtaja ylhäältä: suorat aallot tulevat 15 metrin levyiseen aukkoon.": "A breakwater from above: straight waves approach a gap 15 metres wide.",
  "ei mittakaavassa": "not to scale",
- "Aallonmurtaja ylhäältä: aalto leviää kapean aukon takana puoliympyröinä koko altaaseen.": "A breakwater from above: behind a narrow gap the wave spreads as semicircles over the whole basin."
+ "Aallonmurtaja ylhäältä: suorat aallot tulevat aukkoon, ja aukon taakse on piirretty aaltorintamia.": "A breakwater from above: straight waves arrive at an opening, and wavefronts are drawn behind it."
 }

@@ -15,5 +15,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-ohmin-laki": "Voltage, current and resistance of a resistor: $U = RI$.",
+    "fy6-2": "An ammeter is connected in series and a voltmeter in parallel with the component.",
+    "card:fy6-sahkovirta": "In the external circuit, the agreed direction of current is from plus to minus."
+  }
 }

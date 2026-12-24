@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6f344b963464a77e
+CONTENT-HASH: 2f99d7ca471eaa27
 
 ## Blocking
 
 ## Polish
-- [Minor] Simulation at -10 C (ice state, 390 px): the point and its halo sit under the "sulaa 167 s" label box, which clips the halo slightly. Existing layout, not new; optional: nudge the label right while the point is left of it.
+- [Minor] lesson.md, sentence above figure "saturation" — it names "kastepiste" two paragraphs before the term is explained and repeats "höyrynpainekäyrä" — move the sentence and figure after the humidity paragraph.
+- [Minor] inquiry.json, new solution wording — "… kaikki energia kuluu höyrystämiseen, $Q = rm$. Kun häviöitä ei ole, kaikki kuumentimen energia kuluu höyrystämiseen" says the same twice (also "siirtyy veteen" variant) — "Häviöitä ei ole, joten teho on energia jaettuna ajalla."
 
 ## Checked
-- Delta (sim.js drawing only): extra captures ice (jaa-390), melting (sulaa-390), boiling running (kiehuu-ajo-390 and 1280), steam (hoyry-390), end (loppu-390). The new gradients, glass, heater halo, white plot panel, curve glow and point halo all render cleanly. Labels, units and the temperature colour code (blue to red) are unchanged and legible, and nothing is clipped. Every position is as before.
+- Delta: fig-8-390, fig-9-390 (heating curve), sim-t50-390, sim-t100-1280, theory-1280-2 and -3, example-390-1.
+- Content changed mid-review (b32de680df, solution wording): recaptured for this hash; the changed inquiry solutions are locked in captures, judged from the diff.
+- Curve now drawn over its labels, plateaus visible; nothing clipped. Contact sheets not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5

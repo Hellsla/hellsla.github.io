@@ -11,7 +11,7 @@
 ## fy6-16-L1-02
 **Given:** voltage $U = 230\,\text{V}$, charging current $I = 8.0\,\text{A}$
 **Find:** charging power $P$ taken from the grid in kilowatts
-**Principle:** A socket uses one phase, so the power is voltage times current, like the power of any single-phase device. The mains voltage $230\,\text{V}$ is the effective value of an alternating voltage. The power factor of the charging equipment is assumed to be approximately one, so the power is calculated as with a direct voltage.
+**Principle:** A socket uses one phase, so the power is voltage times current, like the power of any single-phase device. The mains voltage $230\,\text{V}$ is an alternating voltage, and the power of the charging equipment is calculated with it as with a direct voltage.
 **Formula:** $P = UI$
 **Conversions:** The result in watts is converted to kilowatts: $1\,\text{W} = 0.001\,\text{kW}$.
 **Substitution:** $P = 230\,\text{V} \cdot 8.0\,\text{A} = 1840\,\text{W} \approx 1.8\,\text{kW}$
@@ -64,7 +64,7 @@ From an ordinary socket, charging is done with a current of at most $8\,\text{A}
 ## fy6-16-L2-02
 **Given:** $U = 230\,\text{V}$, $I = 16\,\text{A}$, one phase, energy of the battery $60\,\text{kWh}$, charge level $20\,\% \to 80\,\%$, $\eta = 90\,\%$
 **Find:** charging time $t$ in hours
-**Principle:** $60\,\%$ of its energy has to be transferred to the battery. The power is constant, so the energy taken from the grid is power times time, and the fraction given by the efficiency of it is stored in the battery. The power of a single-phase station is voltage times current.
+**Principle:** $60\,\%$ of its energy has to be transferred to the battery. The power is constant, so the energy taken from the grid is power times time, and a fraction of it, given by the efficiency, is stored in the battery. The power of a single-phase station is voltage times current.
 **Formula:** $$\begin{aligned} \eta &= \dfrac{W_\text{battery}}{W_\text{grid}} \\ W_\text{grid} &= Pt \\ P &= UI \\ W_\text{battery} &= \eta U I t \\ t &= \dfrac{W_\text{battery}}{\eta U I} \end{aligned}$$
 **Conversions:** $W_\text{battery} = (0.80 - 0.20) \cdot 60\,\text{kWh} = 36\,\text{kWh}$; $UI = 230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W} = 3.68\,\text{kW}$; $\eta = 0.90$
 **Substitution:** $t = \dfrac{36\,\text{kWh}}{0.90 \cdot 3.68\,\text{kW}} = \dfrac{36\,\text{kWh}}{3.312\,\text{kW}} = 10.87\,\text{h}$
@@ -259,7 +259,7 @@ b) The petrol car costs about $1.37 \cdot 10^{3}\,\text{€}$ more in a year.
 c) With public charging $$\begin{aligned} K_\text{e} &= 0.45\,\text{€/kWh} \cdot 2602.7\,\text{kWh} \\ &= 1171.2\,\text{€} \end{aligned}$$, which is still less than the $1760.5\,\text{€}$ of the petrol car.
 
 The saving decreases to $1760.5\,\text{€} - 1171.2\,\text{€} = 589.3\,\text{€}$, that is, by about $780\,\text{€}$, but the electric car is still cheaper, because its energy consumption is small and its cost is about two thirds of the cost of the petrol car.
-**Reasonableness:** Estimate: $15\,000\,\text{km}$ is $150$ times $100\,\text{km}$. The electric car costs about $150 \cdot 2.7\,\text{€} \approx 400\,\text{€}$ ($100\,\text{km}$ costs $17.8\,\text{kWh} \cdot 0.15\,\text{€/kWh} \approx 2.7\,\text{€}$) and the petrol car $150 \cdot 12\,\text{€} = 1800\,\text{€}$ ($100\,\text{km}$ costs $6.5\,\textsf{l} \cdot 1.85\,\text{€/}\textsf{l} \approx 12\,\text{€}$), so the difference is about $1400\,\text{€}$.
+**Reasonableness:** Estimate: $15\,000\,\text{km}$ is $150$ times $100\,\text{km}$. The electric car costs about $150 \cdot 2.7\,\text{€} \approx 400\,\text{€}$ ($100\,\text{km}$ costs $17.8\,\text{kWh} \cdot 0.15\,\text{€/kWh}$ $\approx 2.7\,\text{€}$) and the petrol car $150 \cdot 12\,\text{€} = 1800\,\text{€}$ ($100\,\text{km}$ costs $6.5\,\textsf{l} \cdot 1.85\,\text{€/}\textsf{l} \approx 12\,\text{€}$), so the difference is about $1400\,\text{€}$.
 
 The energy taken from the grid, $17.8\,\text{kWh}$ per hundred kilometres, is larger than the $16.0\,\text{kWh}$ consumed from the battery, as it should be because of the losses.
 

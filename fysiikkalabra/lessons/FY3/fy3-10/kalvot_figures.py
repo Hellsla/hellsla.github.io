@@ -72,7 +72,7 @@ def factors():
 
 def weigh():
     f = Fig("k310-weigh", 560, "5,00 litran lasipallo vaa'alla. Pallossa on kaasua 101 kilopascalin paineessa ja 20 asteen lämpötilassa.", size=40)
-    f.tex(300, 34, r"V = 5{,}00\,\text{l}", "middle", INK, 42, 420)
+    f.tex(300, 34, r"V = 5{,}00\,\textsf{l}", "middle", INK, 42, 420)
     f.tex(300, 92, r"p = 101\,\text{kPa},\ \theta = 20\,{}^\circ\text{C}", "middle", INK, 40, 560)
     f.rect(280, 122, 40, 40, ALUMINIUM, INK, 4, 4)
     f.circle(300, 290, 135, GLASSY, INK, 4)
@@ -113,12 +113,14 @@ def particles():
             iny = 1 if y == 30 else -1 if y == 390 else 0
             tx, ty = -iny, inx
             f.line(x + inx * 8 + tx * 12 * k, y + iny * 8 + ty * 12 * k, x + inx * 24 + tx * 22 * k, y + iny * 24 + ty * 22 * k, HOT, 4)
+    f.add('<g class="f" data-f="g1">')
     f.tex(300, 440, r"\text{törmäykset} \rightarrow \text{paine}", "middle", INK, 42, 560)
+    f.add("</g>")
     return f.svg()
 
 
-def _cyl(f, x0, level, count, w=200, bottom=420, top=90):
-    f.rect(x0, level, w, bottom - level, COLD_LIGHT)
+def _cyl(f, x0, level, count, w=200, bottom=420, top=90, fast=False):
+    f.rect(x0, level, w, bottom - level, HOT_LIGHT if fast else COLD_LIGHT)
     f.path(f"M{x0},{top} V{bottom} H{x0 + w} V{top}", stroke=INK, w=5)
     f.rect(x0 + 5, level - 20, w - 10, 20, ALUMINIUM, INK, 3, 3)
     f.rect(x0 + w / 2 - 8, level - 70, 16, 50, IRON, INK, 3)
@@ -129,6 +131,9 @@ def _cyl(f, x0, level, count, w=200, bottom=420, top=90):
         x = x0 + 40 + col * (w - 80) / 2 + (8 if row % 2 else -8)
         y = level + 34 + row * ((bottom - level - 68) / max(1, rows - 1))
         f.circle(x, y, 13, IRON)
+        if fast:
+            for dy in (-6, 6):
+                f.line(x - 18, y + dy, x - 32, y + dy, HOT, 3)
 
 
 def cyl_base():
@@ -142,7 +147,7 @@ def cyl_base():
 def cyl_pair():
     f = Fig("k310-cylpair", 580, "Sama kaasumäärä ennen ja jälkeen: kelvinlämpötila ja tilavuus kaksinkertaistuvat. Painetta kysytään.", size=42)
     _cyl(f, 60, 300, 6, 200)
-    _cyl(f, 340, 180, 6, 200)
+    _cyl(f, 340, 180, 6, 200, fast=True)
     for cx, lab, p in ((160, r"T,\ V", "p"), (440, r"2T,\ 2V", "?")):
         f.tex(cx, 468, lab, "middle", INK, 44, 260)
         f.tex(cx, 518, r"\text{paine }" + p, "middle", INK, 44, 260)
@@ -155,7 +160,7 @@ def _party(fid, known):
     y = balloon(f, 300, 180, 1.65, COLD)
     f.path(f"M300,{y:g} q -14,14 0,24 t 0,20", stroke=INK, w=3)
     if known:
-        f.tex(300, 430, r"V = 5{,}0\,\text{l},\ \theta = 20\,{}^\circ\text{C}", "middle", INK, 42, 580)
+        f.tex(300, 430, r"V = 5{,}0\,\textsf{l},\ \theta = 20\,{}^\circ\text{C}", "middle", INK, 42, 580)
         f.tex(300, 490, r"p = 101\,\text{kPa}", "middle", INK, 42, 420)
     return f.svg()
 
@@ -172,10 +177,10 @@ def thermo():
     f = Fig("k310-thermo", 540, "Lämpömittari, jossa on rinnakkain celsius- ja kelvinasteikko: 0 astetta on 273,15 kelviniä ja 20 astetta 293,15 kelviniä.", size=40)
     f.rect(278, 40, 44, 400, WHITE, INK, 4, 22)
     f.circle(300, 460, 48, HOT, INK, 4)
-    f.rect(290, 200, 20, 230, HOT)
+    f.rect(290, 260, 20, 170, HOT)
     f.tex(150, 30, r"{}^\circ\text{C}", "middle", INK, 44, 200)
     f.tex(450, 30, r"\text{K}", "middle", INK, 44, 200)
-    for y, c, k in ((100, "100", "373{,}15"), (200, "20", "293{,}15"), (300, "0", "273{,}15")):
+    for y, c, k in ((100, "100", "373{,}15"), (260, "20", "293{,}15"), (300, "0", "273{,}15")):
         f.line(250, y, 350, y, INK, 4)
         f.tex(150, y, c, "middle", INK, 42, 180)
         f.tex(460, y, k, "middle", INK, 42, 200)

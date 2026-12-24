@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 525436d49c3063f1
+CONTENT-HASH: 9487978ec8867bb3
 
 ## Blocking
 
 ## Polish
-- Box 1: "can exist free" could add "(the pion is unstable and soon decays)" so that "free" is not read as "stable". Optional; the decay chapter text covers it.
-- Box 1: the reason $ud$ does not occur could also name the strong interaction (line 204: quarks stay bound in hadrons), linking it to confinement and not only to the naming of meson and baryon.
-
-## Vanhan sisällön löydökset
-None.
 
 ## Checked
-batch delta review: two changed Pysähdy boxes (lines 233–239 and 380–386). Previous Blocking finding (a "detector cannot see" answer that contradicted confinement) is gone: the new box asks for charges and which combinations can exist free, which matches lines 202–204 and the summary line 499. Recomputed: $u\bar{d}$: $+\tfrac23 + \tfrac13 = +1$; $uud$: $+1$; $ud$: $+\tfrac13$. Correct, and the identification of $u\bar{d}$ as a meson ($\pi^+$, line 202) and $uud$ as a baryon is consistent. Q box: $(135 - 140)\,\text{MeV} = -5\,\text{MeV}$, correct, and the conclusion matches the condition $Q > 0$ stated at line 503 (a free particle at rest has no other energy to draw on).
+- Full review: lesson, inquiry and exit ticket read; the chapter has no simulation. The change since the last PASS is the person in the hero picture.
+- Hero picture: the person is about a ninth of the detector's height, so the detector is about 15 m high, right for a large detector; agrees with the alt text.
+- All seven figures rendered: particle table charges, uud and udd sums, annihilation, pair production near a nucleus, beta decay d → u + W⁻; right. The atom picture is clean, with five electrons and five protons.
+- Neutron decay: q, B and L conserved, Q = 939.565 − 938.272 − 0.511 = 0.782 MeV.
+- Transfer: 139.570 − 105.658 = 33.912 MeV; mistakes 245.2 and 139.6 right; charge and lepton number conserved.
+- Reaction tables: q, B and L summed for all seven reactions; exactly the three unobserved ones break a law, as the model answer says.
+- Quark charges: Δ⁺⁺ gives +2/3 e; D⁺ gives +1 e, mistake 0.333 right.
+- Choice tasks: one correct option each; electron capture needs a neutrino.
+- Conservation laws are called necessary, not sufficient, and proton decay "not observed", with the limit for one named decay.

@@ -187,6 +187,17 @@ def jogger_read():
     return f.svg()
 
 
-FIGURES = {"title": title, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d, "signs": signs, "dog": dog,
+def two_carts_start():
+    """Print picture of the simulation slide: the two carts start from the same place (case 1 of the sim)."""
+    f = Fig("k41-start", 460, "(t,x)-kuvaaja kahdesta tasaisesta liikkeestä: A ja B lähtevät origosta, ja B:n suora nousee jyrkemmin kuin A:n.", size=30)
+    a = Axes(f, (90, 400), (490, 60), x=(0, 10), y=(0, 40), xticks=[2, 4, 6, 8, 10], yticks=[10, 20, 30, 40], xlabel=r"t\ (\text{s})", ylabel=r"x\ (\text{m})")
+    a.line([(0, 0), (10, 20)], HEAT, 6)
+    a.line([(0, 0), (10, 40)], COLD, 6)
+    f.tex(a.X(10) + 14, a.Y(20), r"\text{A}", "start", HEAT)
+    f.tex(a.X(10) + 14, a.Y(40), r"\text{B}", "start", COLD)
+    return f.svg()
+
+
+FIGURES = {"two-start": two_carts_start, "title": title, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d, "signs": signs, "dog": dog,
            "falling": falling, "two-lines": two_lines, "jogger-read": jogger_read, "cart-e": cart_e,
            "jogger-full": jogger_full, "displacement": displacement, "graph-slope": graph_slope, "round-trip": round_trip}

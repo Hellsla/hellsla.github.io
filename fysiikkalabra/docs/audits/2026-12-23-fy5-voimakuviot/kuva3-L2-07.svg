@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" role="img" aria-label="Kaksi voimakuviota: 500 kg:n ja 2000 kg:n satelliitit samalla radalla. Voima F2 on nelinkertainen F1:een verrattuna, kiihtyvyys on sama." style="max-width:100%;font-size:24px">
+  <rect x="115" y="48" width="100" height="44" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="165" y1="70" x2="165" y2="98" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M165,115 L157,97 L173,97 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="172.5" y="94.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{1}$</div></foreignObject>
+  <line x1="95" y1="70" x2="95" y2="158" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M88.5,147 L95,160 L101.5,147" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="68.5" y="169.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}_\text{n}$</div></foreignObject>
+  <foreignObject x="105" y="11.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$m_1 = 500\,\text{kg}$</div></foreignObject>
+  <rect x="385" y="48" width="100" height="44" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="435" y1="70" x2="435" y2="233" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M435,250 L427,232 L443,232 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="442.5" y="229.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{2}$</div></foreignObject>
+  <line x1="365" y1="70" x2="365" y2="158" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M358.5,147 L365,160 L371.5,147" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="338.5" y="169.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}_\text{n}$</div></foreignObject>
+  <foreignObject x="368.5" y="11.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$m_2 = 2000\,\text{kg}$</div></foreignObject>
+  <foreignObject x="158.5" y="277.5" width="283" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$F_1 \approx 3{,}87\,\text{kN},\quad F_2 \approx 15{,}5\,\text{kN}$</div></foreignObject>
+</svg>

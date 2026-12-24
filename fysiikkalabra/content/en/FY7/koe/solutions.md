@@ -11,7 +11,7 @@ The option in which the pieces are just poles comes from the idea that the poles
 The option in which the period doubles forgets that the speed increases in the same proportion as the path. The option in which the radius becomes four times as large comes from the square of the speed in the formula for kinetic energy, but the radius depends directly on the speed.
 
 ### c)
-**Justification:** The field caused by one conductor at the location of the other is $B = \tfrac{\mu_0 I_1}{2\pi r}$, and the force per unit length is $\tfrac{F}{l} = I_2 B = \tfrac{\mu_0 I_1 I_2}{2\pi r}$. The force is directly proportional to the current $I_1$ and inversely proportional to the distance $r$ (not to its square), so a doubled current and a doubled distance cancel each other: the force stays $F$.
+**Justification:** A conductor carrying the current $I_1$ causes, at the location of the other conductor (current $I_2$) at the distance $r$, the field $B = \tfrac{\mu_0 I_1}{2\pi r}$, and the force per unit length is $\tfrac{F}{l} = I_2 B = \tfrac{\mu_0 I_1 I_2}{2\pi r}$. The force is directly proportional to the current $I_1$ and inversely proportional to the distance $r$ (not to its square), so a doubled current and a doubled distance cancel each other: the force stays $F$.
 
 The option $F/2$ arises if the force is thought to depend on the square of the distance as between point charges, and $2F$ if the effect of the distance is forgotten.
 
@@ -19,9 +19,9 @@ The option $F/2$ arises if the force is thought to depend on the square of the d
 **Justification:** The induced voltage is $|e| = N\tfrac{\Delta\Phi}{\Delta t}$, and the moment $4.5\,\text{s}$ is in the interval $4.0\,\text{s}$–$5.5\,\text{s}$, in which the flux decreases by $0.6\,\text{mWb}$ in $1.5\,\text{s}$. So $|e| = 200 \cdot \tfrac{0.6 \cdot 10^{-3}\,\text{Wb}}{1.5\,\text{s}} = 0.08\,\text{V}$. The value $0.06\,\text{V}$ is the voltage of the first interval ($0$–$2\,\text{s}$), and $0.12\,\text{V}$ is obtained if the time interval is forgotten ($200 \cdot 0.6\,\text{mWb}$). The value $0.40\,\text{mV}$ is the rate of change of the flux $\tfrac{0.6\,\text{mWb}}{1.5\,\text{s}}$ without the number of turns $200$.
 
 ### e)
-**Justification:** The falling magnet changes the magnetic flux through the wall of the tube, and in electromagnetic induction an electric field arises in the copper and drives eddy currents. By Lenz's law the magnetic field of the currents opposes the change of the flux, that is, the motion of the magnet, and the mechanical energy of the magnet (the potential energy that decreases as it falls, when the speed is constant) is changed into internal energy of the tube.
+**Justification:** The falling magnet changes the magnetic flux through the wall of the tube, and in electromagnetic induction an electric field arises in the copper and drives eddy currents. By Lenz's law the magnetic field of the currents opposes the change of the flux, that is, the motion of the magnet, and the mechanical energy of the magnet (the potential energy that decreases as it falls, when, after a short start, the speed is almost constant) is changed into internal energy of the tube.
 
-Plastic is an insulator, so no eddy currents arise in it and the magnet falls almost freely. Copper is not ferromagnetic: the magnet does not attract it, and the air resistance is the same in both tubes. The magnet does not become charged either.
+Plastic is an insulator, so no eddy currents arise in it and the magnet falls almost freely. Copper is not ferromagnetic: the magnet does not attract it. The air resistance on a slowly falling magnet is small, so it does not explain the difference. The magnet does not become charged either.
 
 ### f)
 **Justification:** The first filter lets through only light polarised along one direction, and the second filter, perpendicular to it, stops that light. When a filter at an angle of $45^\circ$ is placed between them, it lets through the component of the light from the first filter that lies along its transmission direction, and the light that has passed is polarised along the direction of this filter. This light has a component along the transmission direction of the last filter too, so some of the light gets through, although the intensity is lower than at the start. A filter therefore does not only attenuate: it changes the direction of polarisation.
@@ -39,12 +39,12 @@ One tenth is obtained if the square dependence on the current is not taken into 
 The order in which microwaves and FM radio are swapped compares the frequencies the wrong way round: a lower frequency means a longer wavelength. The option in which FM radio is first lists the radiations in order of increasing frequency and not of wavelength: as the frequency increases, the wavelength decreases.
 
 ### i)
-**Justification:** Total internal reflection from the core to the cladding begins at the critical angle $\alpha_\text{r}$, for which $n_1\sin\alpha_\text{r} = n_2\sin 90^\circ$, so $\sin\alpha_\text{r} = \tfrac{1.44}{1.50} = 0.96$ and $\alpha_\text{r} \approx 73.7^\circ$. At $76^\circ$ the angle is greater than the critical angle, and the light is totally reflected; at $70^\circ$ it is smaller, and some of the light is refracted into the cladding.
+**Justification:** Total internal reflection at the boundary between the core and the cladding begins at the critical angle $\alpha_\text{r}$, for which $n_1\sin\alpha_\text{r} = n_2\sin 90^\circ$, so $\sin\alpha_\text{r} = \tfrac{1.44}{1.50} = 0.96$ and $\alpha_\text{r} \approx 73.7^\circ$. At $76^\circ$ the angle is greater than the critical angle, and the light is totally reflected; at $70^\circ$ it is smaller, and some of the light is refracted into the cladding.
 
 Coming from the optically denser medium is a necessary but not a sufficient condition, so the claim of total reflection in both cases does not work. A smaller angle does not increase total reflection: on the contrary.
 
 ### j)
-**Justification:** When light is reflected from air onto a denser medium, the wave changes phase by half a wavelength, but at the back surface of the film (from film to air) the phase does not change. When the film is much thinner than the wavelength, the path difference is almost zero, so the waves reflected from the two surfaces are in opposite phases and cancel each other for all wavelengths: the edge is black.
+**Justification:** When light travelling in air is reflected from a denser medium, the wave changes phase by half a wavelength, but at the back surface of the film (from film to air) the phase does not change. When the film is much thinner than the wavelength, the path difference is almost zero, so the waves reflected from the two surfaces are in opposite phases and cancel each other for all wavelengths: the edge is black.
 
 The film does not absorb light; the light passes through it and cancels only in the reflection. The option in which cancellation requires the thickness $\tfrac{\lambda}{2}$ is wrong: because of the one phase change, the reflection is strongest at the thickness $\tfrac{\lambda}{4n}$, and at the thickness $\tfrac{\lambda}{2n}$ the path difference $2nd = \lambda$ cancels only that one wavelength, not all of them; the edge, however, is much thinner than a wavelength.
 
@@ -124,8 +124,8 @@ The film does not absorb light; the light passes through it and cancels only in 
   <line x1="100" y1="284.5" x2="218.5" y2="284.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="455" y1="112" x2="455" y2="370" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="100" y1="112" x2="455" y2="112" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <foreignObject x="228.5" y="246" width="112" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(80;\ 1.4)$</span></div></foreignObject>
-  <foreignObject x="321" y="125.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(240;\ 4.3)$</span></div></foreignObject>
+  <foreignObject x="230.5" y="298" width="112" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(80;\ 1.4)$</span></div></foreignObject>
+  <foreignObject x="319" y="71.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(240;\ 4.3)$</span></div></foreignObject>
 </svg>
 
 **Model answer:** The points lie on a rising line, so $r^2$ is approximately directly proportional to the voltage $U$. The line passes close to all the error bars, and the points are not joined into a broken line. The error bar $\pm 2r\Delta r$ is obtained because squaring doubles the relative error: $\Delta(r^2) = 2r\Delta r$.
@@ -138,8 +138,8 @@ The film does not absorb light; the light passes through it and cancels only in 
 **Formula:** $$\begin{aligned} eU &= \tfrac{1}{2} m_\text{e} v^2 \\ F_\text{m} &= |q| v B \sin 90^\circ = evB \\ evB &= \dfrac{m_\text{e} v^2}{r} \\ v &= \sqrt{\dfrac{2eU}{m_\text{e}}} \\ r &= \dfrac{m_\text{e} v}{eB} \\ r^2 &= \dfrac{m_\text{e}^2 v^2}{e^2 B^2} = \dfrac{2m_\text{e}}{eB^2}\,U \\ k &= \dfrac{2m_\text{e}}{eB^2} \\ \dfrac{e}{m_\text{e}} &= \dfrac{2}{B^2 k} \end{aligned}$$
 **Conversions:** $B = 0.80\,\text{mT} = 0.80 \cdot 10^{-3}\,\text{T}$. The values of $r^2$ read from the graph are already in square metres, and the factor $10^{-3}$ is kept in the calculation.
 **Substitution:** $k = \dfrac{(4.3 - 1.4) \cdot 10^{-3}\,\text{m}^2}{(240 - 80)\,\text{V}} = 1.81 \cdot 10^{-5}\,\text{m}^2/\text{V}$, and $B^2 = (0.80 \cdot 10^{-3}\,\text{T})^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, so $$\begin{aligned} B^2 k &= 6.4 \cdot 10^{-7}\,\text{T}^2 \\ &\cdot 1.81 \cdot 10^{-5}\,\text{m}^2/\text{V} \\ &= 1.16 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V} \end{aligned}$$ and $\dfrac{e}{m_\text{e}} = \dfrac{2}{1.16 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $\approx 1.7 \cdot 10^{11}\,\text{C/kg}$
-**Answer:** The specific charge of the electron is about $1.7 \cdot 10^{11}\,\text{C/kg}$ (a least-squares fit gives $1.74 \cdot 10^{11}\,\text{C/kg}$).
-**Reasonableness:** The value is close to the known $1.76 \cdot 10^{11}\,\text{C/kg}$. The unit $\tfrac{1}{\text{T}^2 \cdot \text{m}^2/\text{V}} = \tfrac{\text{V}}{\text{T}^2\text{m}^2}$ is the same as $\text{C/kg}$. A path radius of $\approx 6\,\text{cm}$ at the voltage $240\,\text{V}$ is a usual laboratory size.
+**Answer:** The specific charge of the electron is about $1.7 \cdot 10^{11}\,\text{C/kg}$ (a least-squares fit gives $1.74 \cdot 10^{11}\,\text{C/kg}$, which is used in part c).
+**Reasonableness:** The value is close to the known $1.76 \cdot 10^{11}\,\text{C/kg}$. The unit $\tfrac{1}{\text{T}^2 \cdot \text{m}^2/\text{V}} = \tfrac{\text{V}}{\text{T}^2\text{m}^2}$ is the same as $\text{C/kg}$. A path radius of about $6.6\,\text{cm}$ at the voltage $240\,\text{V}$ is a usual laboratory size.
 
 ### c)
 **Given:** five points with error bars, $B = 0.80\,\text{mT}$, $e / m_\text{e} \approx 1.74 \cdot 10^{11}\,\text{C/kg}$
@@ -149,23 +149,24 @@ The film does not absorb light; the light passes through it and cancels only in 
 **Conversions:** The slopes are calculated in $\text{m}^2/\text{V}$.
 **Substitution:** The steepest line passes through the points $(80\,\text{V};\ 1.368 \cdot 10^{-3}\,\text{m}^2)$ and $(200\,\text{V};\ 3.599 \cdot 10^{-3}\,\text{m}^2)$ (slope $1.859 \cdot 10^{-5}\,\text{m}^2/\text{V}$), the shallowest through the points $(80\,\text{V};\ 1.520 \cdot 10^{-3}\,\text{m}^2)$ and $(240\,\text{V};\ 4.224 \cdot 10^{-3}\,\text{m}^2)$ ($1.690 \cdot 10^{-5}\,\text{m}^2/\text{V}$).
 
-With $B^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, for the steepest line $B^2 k = 1.190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ and $(e/m_\text{e})_\text{min} = \dfrac{2}{1.190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $= 1.68 \cdot 10^{11}\,\text{C/kg}$. For the shallowest line $B^2 k = 1.082 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ and $(e/m_\text{e})_\text{max} = 1.85 \cdot 10^{11}\,\text{C/kg}$, so $\Delta\dfrac{e}{m_\text{e}} = \dfrac{(1.85 - 1.68) \cdot 10^{11}\,\text{C/kg}}{2}$ $\approx 0.08 \cdot 10^{11}\,\text{C/kg}$
+With $B^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, for the steepest line $B^2 k = 1.190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ and $(e/m_\text{e})_\text{min} = \dfrac{2}{1.190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $= 1.68 \cdot 10^{11}\,\text{C/kg}$. For the shallowest line $B^2 k = 1.082 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ and $(e/m_\text{e})_\text{max} = 1.85 \cdot 10^{11}\,\text{C/kg}$, so $\Delta\dfrac{e}{m_\text{e}} = \dfrac{(1.849 - 1.681) \cdot 10^{11}\,\text{C/kg}}{2}$ $\approx 0.084 \cdot 10^{11}\,\text{C/kg}$ $\approx 0.08 \cdot 10^{11}\,\text{C/kg}$
 **Answer:** $(1.74 \pm 0.08) \cdot 10^{11}\,\text{C/kg}$. The known value of the specific charge $e / m_\text{e}$, $1.759 \cdot 10^{11}\,\text{C/kg}$, lies in the interval, so the measurement is consistent.
-**Reasonableness:** The relative uncertainty is about $5\,\%$, which fits the reading of the radius, $\pm 1\,\text{mm}$ or $2$–$3\,\%$, and its squaring.
+**Reasonableness:** The relative uncertainty is about $5\,\%$, which fits the reading uncertainty of the radius, $\pm 1\,\text{mm}$ or $2$–$3\,\%$, and its squaring.
 
 ### d)
 **Find:** why the path is a circle and why the magnitude of the velocity does not change
-**Principle:** The magnetic force $F_\text{m} = |q| v B \sin\alpha$ is perpendicular to both the velocity and the field, when the velocity is perpendicular to the field.
+**Principle:** The magnetic force $F_\text{m} = |q| v B \sin\alpha$ is always perpendicular to both the velocity and the field. Here the velocity is also perpendicular to the field.
 **Model answer:** The force is always perpendicular to the velocity, so it changes only the direction of the velocity. Because the magnitude of the force, $evB$, is constant and it always points towards the centre, it acts as a centripetal force and the electron moves in a circular path. A force perpendicular to the direction of motion does no work, so the kinetic energy and the magnitude of the velocity stay constant; only the accelerating voltage gives the electron energy.
 
 ### Yleisiä virheitä
-- The error of the radius, $\pm 1\,\text{mm}$, is marked as such as the error bar in the graph of the square $r^2$.
+- The error of the radius, $\pm 1\,\text{mm}$, is used unchanged as the error bar in the graph of the square $r^2$.
 - The slope of the graph is confused with the specific charge: $e/m_\text{e}$ is $\tfrac{2}{B^2 k}$, not $k$ or $\tfrac{k B^2}{2}$.
-- The uncertainty is calculated from one point and not from the extreme lines.
+- The uncertainty is estimated from one point and not from the extreme lines.
 - It is said that the magnetic field accelerates the electron to a higher speed.
 
 ### Hyväksytään myös
-- In part b the slope from the least-squares fit of a computing program ($1.74 \cdot 10^{11}\,\text{C/kg}$) instead of the slope read from the graph, when the result is in the interval $(1.65\text{–}1.83) \cdot 10^{11}\,\text{C/kg}$.
+- In part b the slope from the least-squares fit of a computing program ($1.74 \cdot 10^{11}\,\text{C/kg}$) instead of the slope read from the graph, when the result is in the interval $(1.65\text{–}1.83) \cdot 10^{11}\,\text{C/kg}$. Earns the tick *I determined the slope from two …*.
+- Lines through the origin drawn within the error bars, and the smaller uncertainty obtained from them, are accepted.
 
 ## fy7-k3
 
@@ -177,7 +178,7 @@ With $B^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, for the steepest line $B^2 k = 1.190
 **Conversions:** Not needed; everything is in SI units.
 **Substitution:** $e = 2.5\,\text{m/s} \cdot 0.40\,\text{T} \cdot 0.30\,\text{m} = 0.30\,\text{V}$
 **Answer:** The voltage induced in the rod is $0.30\,\text{V}$ (two significant figures, like the data).
-**Reasonableness:** The unit is $\text{m/s} \cdot \text{T} \cdot \text{m} = \text{V}$, and at small speeds and fields the voltage is of the order of a tenth of a volt.
+**Reasonableness:** The unit is $\text{m/s} \cdot \text{T} \cdot \text{m} = \text{V}$, and at small speeds and fields the voltage is of the order of a few tenths of a volt.
 
 ### b)
 **Find:** the direction of the current in the rod
@@ -199,7 +200,7 @@ The same is obtained from the force on the charges of the rod: $\overline{v}$ to
 ### d)
 **Find:** why the direction of the current cannot be the opposite and where the pulling power ends up
 **Principle:** Conservation of energy: electrical energy cannot be created from nothing.
-**Model answer:** If the current flowed in the opposite direction, the magnetic force would push the rod forward. The rod would accelerate, the change of flux and the voltage would increase and the current would grow still more: the rod would gain kinetic energy and the resistor heat without external work, which breaks the conservation of energy. In the real situation the magnetic force opposes the motion, so the pulling force does the work and it is changed into electrical energy.
+**Model answer:** If the current flowed in the opposite direction, the magnetic force would push the rod forward. The rod would accelerate, the change of flux and the voltage would increase and the current would grow still more: the rod would gain kinetic energy and the resistor internal energy without external work, which breaks the conservation of energy. In the real situation the magnetic force on the rod opposes the motion and does negative work on the rod, so the pulling force does the work and it is changed into electrical energy.
 
 The electrical power $eI = 0.30\,\text{V} \cdot 0.50\,\text{A} = 0.15\,\text{W}$ is changed in the resistor into internal energy, which is transferred to the surroundings as heat, so it equals the pulling power.
 
@@ -210,7 +211,7 @@ The electrical power $eI = 0.30\,\text{V} \cdot 0.50\,\text{A} = 0.15\,\text{W}$
 - It is said that the induced current "creates energy" (d).
 
 ### Hyväksytään myös
-- In part b the direction of the current from the force on the charges, $q\overline{v} \times \overline{B}$, when the result is upwards in the rod and the justification is clear; the justification by Lenz's law is still being assessed.
+- In part b the direction of the current from the force on the charges, $q\overline{v} \times \overline{B}$, when the result is upwards in the rod and the justification is clear; the justification by Lenz's law is still assessed. Earns the tick *I wrote that by Lenz's law …*, when the reasoning with Lenz’s law is also written.
 
 ## fy7-k4
 
@@ -218,7 +219,7 @@ The electrical power $eI = 0.30\,\text{V} \cdot 0.50\,\text{A} = 0.15\,\text{W}$
 **Given:** a graph of the voltage $e(t)$
 **Find:** the peak value $e_0$, the period $T$, the frequency $f$ and the rms voltage $U$
 **Principle:** The peak value and the period of a sinusoidal alternating voltage are read from the graph. The frequency is the reciprocal of the period, and the rms voltage is the peak value divided by $\sqrt{2}$.
-**Reading the graph:** The top of the curve is on the grid of five volts between $15\,\text{V}$ and $20\,\text{V}$, in the middle: $e_0 = 17.5\,\text{V}$. The curve rises from zero and returns to zero at $12.5\,\text{ms}$ and completes one period at $25\,\text{ms}$: $T = 25\,\text{ms}$.
+**Reading the graph:** The top of the curve is halfway between the grid lines of $15\,\text{V}$ and $20\,\text{V}$: $e_0 = 17.5\,\text{V}$. The curve rises from zero and returns to zero at $12.5\,\text{ms}$ and completes one period at $25\,\text{ms}$: $T = 25\,\text{ms}$.
 **Formula:** $f = \dfrac{1}{T}$ and $U = \dfrac{e_0}{\sqrt{2}}$
 **Conversions:** $T = 25\,\text{ms} = 0.025\,\text{s}$
 **Substitution:** $f = \dfrac{1}{0.025\,\text{s}} = 40\,\text{Hz}$ and $U = \dfrac{17.5\,\text{V}}{\sqrt{2}} = 12.4\,\text{V}$
@@ -272,13 +273,13 @@ At the same power $P = UI$ a higher voltage means a smaller current, and the pow
 
 ### b)
 **Given:** $x = 0.243$, $0.503$ and $0.822\,\text{m}$ at orders $1$, $2$ and $3$, $\Delta x = 2\,\text{mm}$
-**Find:** the grating spacing from each order, as the best estimate, and the most reliable order
+**Find:** the grating spacing from each order, its best estimate and the most reliable order
 **Principle:** The grating spacing can be calculated from each maximum. The reading uncertainty propagates to the result: $x$ is shifted by $\pm\Delta x$ and we see how much $d$ changes.
 **Formula:** $$\begin{aligned} d\sin\theta &= k\lambda \\ \theta &= \arctan\dfrac{x}{L} \\ d &= \dfrac{k\lambda}{\sin\theta} \\ \Delta d &= \dfrac{d_{x-\Delta x} - d_{x+\Delta x}}{2} \end{aligned}$$
 **Conversions:** Not needed.
 **Substitution:** $k = 1$: $d = 3.327\,\mu\text{m}$, $k = 2$: $\theta = 18.54^\circ$, $d = \dfrac{2 \cdot 0.532\,\mu\text{m}}{\sin 18.54^\circ} = 3.347\,\mu\text{m}$ and $k = 3$: $\theta = 28.72^\circ$, $d = \dfrac{3 \cdot 0.532\,\mu\text{m}}{\sin 28.72^\circ} = 3.321\,\mu\text{m}$. The mean is $\dfrac{3.327 + 3.347 + 3.321}{3}\,\mu\text{m} = 3.33\,\mu\text{m}$. The uncertainties are $\pm 27\,\text{nm}$, $\pm 12\,\text{nm}$ and $\pm 6\,\text{nm}$, that is, $0.8\,\%$, $0.4\,\%$ and $0.2\,\%$.
 **Answer:** The best estimate of the grating spacing is $3.33\,\mu\text{m}$ (about $300$ lines/mm). The order $k = 3$ gives the most reliable result.
-**Reasonableness:** All three results are within $0.8\,\%$ of each other, so they agree. At the highest order $x$ is greatest, so the same reading error of $2\,\text{mm}$ is the smallest part of it. The results of orders $2$ and $3$ differ by $0.026\,\mu\text{m}$, which is more than the sum of their reading uncertainties, $0.018\,\mu\text{m}$, so there are other errors too (for example in the distance $L$ and in the perpendicularity of the beam).
+**Reasonableness:** All three results are within $0.8\,\%$ of each other. At the highest order $x$ is greatest, so the same reading error of $2\,\text{mm}$ is the smallest part of it. The results of orders $2$ and $3$ differ by $0.026\,\mu\text{m}$, which is more than the sum of their reading uncertainties, $0.018\,\mu\text{m}$, so there are other errors too (for example in the distance $L$ and in the perpendicularity of the beam).
 
 ### c)
 **Given:** $d = 3.33\,\mu\text{m}$, $\lambda = 532\,\text{nm}$
@@ -292,7 +293,7 @@ At the same power $P = UI$ a higher voltage means a smaller current, and the pow
 
 ### d)
 **Find:** the pattern with white light and its explanation
-**Principle:** The condition for a maximum is that the path difference $d\sin\theta = k\lambda$ is a whole number of wavelengths, and the direction angle depends on the wavelength.
+**Principle:** A maximum arises when the path difference $d\sin\theta$ is a whole number of wavelengths, $d\sin\theta = k\lambda$, and the direction angle depends on the wavelength.
 **Model answer:** At the central maximum $k = 0$ the path difference is zero for all wavelengths, so all the colours reinforce each other at the same place and the central maximum is white. The maximum of the first order forms when the path difference from adjacent slits is exactly one wavelength, $d\sin\theta = \lambda$. For a longer wavelength the same path difference is reached at a larger angle, so the light is split into a spectrum: violet is closest to the central maximum and red farthest. On both sides of the central maximum there is a spectrum of its own.
 
 At higher orders the spreading is wider and the spectra overlap; for example, the violet of order $3$ ($3 \cdot 400\,\text{nm} = 1200\,\text{nm}$) is closer to the central maximum than the red of order $2$ ($2 \cdot 700\,\text{nm} = 1400\,\text{nm}$).
@@ -338,7 +339,7 @@ At higher orders the spreading is wider and the spectra overlap; for example, th
 ### d)
 **Find:** an evaluation of the assumptions and the choice of an option
 **Principle:** The results of a model are only as reliable as its assumptions. The choice is justified with numbers and the limits of the model are taken into account.
-**Model answer:** The model assumed that the transmission is like direct current, the power and the voltage are constant and the resistance of the cable is constant. In reality the production varies with the wind, and the loss depends on the square of the current, so a lower power reduces the losses more than in proportion; the resistance of the cable increases with temperature; in three-phase alternating current the power factor and the capacitance have an effect; the transformers also have their own losses (about $0.5\,\%$), which were not taken into account; and the price of electricity may change. These do not, however, change the order of magnitude: in option A the loss is $14\,\%$ and in B less than one per cent.
+**Model answer:** The model assumed that the transmission is like direct current, the power and the voltage are constant and the resistance of the cable is constant. In reality the production varies with the wind, and the loss depends on the square of the current, so a lower power reduces the losses more than in proportion; the resistance of the cable increases with temperature; in three-phase alternating current the power factor and the capacitance have an effect; the transformers also have their own losses (about $0.5\,\%$), which were not taken into account; and the price of electricity may change. These do not, however, change the conclusion: in option A the loss is $14\,\%$ and in B, including the losses of the transformers, only about $1.5\,\%$.
 
 B saves about $0.33\,\text{M€}$ per year and pays back the extra cost of $3.0\,\text{M€}$ in about $9$–$10$ years, so B is worth it if the service life of the equipment is clearly longer than this (transformers often last for decades). The insulation and safety of B may bring extra costs, but in A the voltage drops by $14\,\%$ at the end of the cable, which is a problem in itself.
 
@@ -405,7 +406,7 @@ Two transformers with a loss of $0.5\,\%$ each would waste about $120\,\text{kW}
   <line x1="100" y1="252" x2="220" y2="252" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="340" y1="133.5" x2="340" y2="370" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="100" y1="133.5" x2="340" y2="133.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <foreignObject x="230" y="215.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(2.0;\ 550)$</span></div></foreignObject>
+  <foreignObject x="230" y="251.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(2.0;\ 550)$</span></div></foreignObject>
   <foreignObject x="352" y="149" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(4.0;\ 1100)$</span></div></foreignObject>
   <circle cx="372.5" cy="99.5" r="7.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
   <circle cx="350" cy="126" r="7.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
@@ -433,7 +434,7 @@ Two transformers with a loss of $0.5\,\%$ each would waste about $120\,\text{kW}
 **Principle:** The deviation is compared with the random uncertainty of the measurement: if the deviation is greater, the cause is probably systematic.
 **Formula:** relative deviation $\dfrac{b_\text{lit} - b}{b_\text{lit}}$ and the sum of the relative uncertainties $\tfrac{\Delta T}{T} + \tfrac{\Delta\lambda}{\lambda}$
 **Conversions:** The deviation as a percentage: multiply by $100\,\%$.
-**Substitution:** $\dfrac{2.898 - 2.76}{2.898} = 0.048$. The random uncertainty at the lowest temperature is $\tfrac{50\,\text{K}}{2200\,\text{K}} + \tfrac{15\,\text{nm}}{1262\,\text{nm}} = 0.023 + 0.012 = 0.035$, that is, about $3.5\,\%$.
+**Substitution:** $\dfrac{2.898 - 2.76}{2.898} = 0.048$. The random uncertainty at the lowest temperature is $\dfrac{50\,\text{K}}{2200\,\text{K}} + \dfrac{15\,\text{nm}}{1262\,\text{nm}} = 0.023 + 0.012 = 0.035$, that is, about $3.5\,\%$.
 **Answer:** The result is about $4.8\,\%$ smaller than the literature value. The deviation is greater than the random uncertainty, and all the individual products $\lambda_\text{max} T$ are on the same side of the literature value, so the difference is probably systematic. A possible source of error is that tungsten is not a black body: its emissivity decreases as the wavelength increases, so the peak shifts slightly to a shorter wavelength and $b$ comes out too small.
 **Reasonableness:** A deviation of only a few per cent is plausible when the filament is not a perfect black body and the temperature has been estimated indirectly.
 
@@ -445,7 +446,7 @@ Two transformers with a loss of $0.5\,\%$ each would waste about $120\,\text{kW}
 **Conversions:** $T = 33 + 273.15 = 306.15\,\text{K}$
 **Substitution:** $\lambda_\text{max} = \dfrac{2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{306.15\,\text{K}} = 9.47 \cdot 10^{-6}\,\text{m}$
 **Answer:** The wavelength of the peak is about $9.5\,\mu\text{m}$, which is infrared radiation. A thermal camera detects infrared, which a person cannot see, and the skin radiates in the range of visible light so little that it cannot be seen in the dark.
-**Reasonableness:** The peak is far from visible light ($400$–$700\,\text{nm}$), as it should be for an object at room temperature; a hot filament would radiate at a shorter wavelength, which agrees with part b.
+**Reasonableness:** The peak is far from visible light ($400$–$700\,\text{nm}$), as it should be for an object near room temperature; a hot filament would radiate at a shorter wavelength, which agrees with part b.
 
 ### e)
 **Given:** $\lambda_\text{max} = 550\,\text{nm}$, $b = 2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, melting point of tungsten $3695\,\text{K}$
@@ -456,7 +457,7 @@ Two transformers with a loss of $0.5\,\%$ each would waste about $120\,\text{kW}
 **Substitution:** $T = \dfrac{2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{5.50 \cdot 10^{-7}\,\text{m}} = 5269\,\text{K}$
 **Answer:** The temperature would have to be about $5270\,\text{K}$, which is clearly higher than the melting point of tungsten, $3695\,\text{K}$.
 
-In the measured temperature range $2200$–$3000\,\text{K}$ the peak is at wavelengths $1.3\,\mu\text{m}$–$0.97\,\mu\text{m}$, that is, in the infrared, and even near the melting point ($3695\,\text{K}$) the peak is only at $0.78\,\mu\text{m}$, so most of the radiation is invisible thermal radiation and the efficiency of the lamp in producing light is low. The reasoning is based on a model that was measured only in the range $2200$–$3000\,\text{K}$, so it is extrapolation; a real filament is not a perfect black body, and Wien's law alone does not tell what fraction of the radiation is visible (the whole spectrum would be needed for that).
+In the measured temperature range $2200$–$3000\,\text{K}$ the peak is at wavelengths $1.3\,\mu\text{m}$–$0.97\,\mu\text{m}$, that is, in the infrared, and even near the melting point ($3695\,\text{K}$) the peak is only at $0.78\,\mu\text{m}$, so most of the radiation is invisible thermal radiation and the efficiency of the lamp in producing light is low. The reasoning is based on a model that has been tested only in the range $2200$–$3000\,\text{K}$, so it is extrapolation; a real filament is not a perfect black body, and Wien's law alone does not tell what fraction of the radiation is visible (the whole spectrum would be needed for that).
 **Reasonableness:** The temperature $5270\,\text{K}$ is close to the surface temperature of the Sun, whose spectrum peaks in visible light; a solid filament does not withstand such a temperature.
 
 ### Yleisiä virheitä
@@ -466,5 +467,7 @@ In the measured temperature range $2200$–$3000\,\text{K}$ the peak is at wavel
 - Extrapolation (e) is considered as reliable as the measured range.
 
 ### Hyväksytään myös
-- In part a a graph $(1/\lambda_\text{max}, T)$ with $T$ on the vertical axis: the line passes through the origin and its slope is $b$.
+- In part a a graph $(1/\lambda_\text{max}, T)$ with $T$ on the vertical axis: the line passes through the origin and its slope is $b$. Earns the ticks *I chose variables that give a …* and *I drew the line through the …*.
 - In part b the slope from the fit of a computing program through the origin ($2.76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$) instead of two read points.
+ Earns the tick *I determined the slope from two …*.
+- In part c the deviation calculated from your own value of part b. If the deviation is of the size of the random uncertainty ($3$–$3.5\,\%$), the conclusion that a systematic error cannot be shown is also accepted.

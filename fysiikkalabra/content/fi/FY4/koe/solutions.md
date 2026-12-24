@@ -156,7 +156,8 @@ Kuviossa B on keksitty voima $\overline{F}$ liikkeen suuntaan, vaikka mikään e
 - Massa sijoitetaan tonneina.
 
 ### Hyväksytään myös
-- Matka kuvaajan ruutuja laskemalla, kun tulos on noin $75$–$77\,\text{m}$.
+- Matka kuvaajan ruutuja laskemalla, kun tulos on noin $75$–$77\,\text{m}$. Täyttää c-kohdan rastin *Jaoin alueen kolmioon …*.
+- Kohdassa c matka liikeyhtälöillä vaiheittain: tasaisesti kiihtyvä liike $0$–$8\,\text{s}$ ja tasainen liike $8$–$14\,\text{s}$, kun tulos on noin $75$–$77\,\text{m}$. Täyttää c-kohdan kaikki rastit.
 
 ## fy4-k3
 
@@ -181,7 +182,7 @@ Lepokitka osoittaa eteenpäin, koska ilman sitä laatikko jäisi paikalleen ja l
 **Annettu:** $\mu_0 = 0{,}40$, $m = 40\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** suurin kiihtyvyys $a_\text{max}$, jolla laatikko ei liu'u
 **Periaate:** a-kohdan voimakuviosta: valitaan positiiviseksi suunnaksi auton kulkusuunta ja ylös. Pystysuunnassa $N - G = 0$, joten $N = mg$. Vaakasuunnassa ainoa voima on lepokitka, joten $F_{\mu 0} = ma$. Lepokitka voi olla enintään $\mu_0 N$, joten laatikko pysyy paikallaan vain, kun $ma \le \mu_0 mg$.
-**Kaava:** $\Sigma F = ma$ ja $F_{\mu 0} \le \mu_0 N = \mu_0 mg$, joten $ma \le \mu_0 mg \quad\Rightarrow\quad a \le \mu_0 g \quad\Rightarrow\quad a_\text{max} = \mu_0 g$
+**Kaava:** $\Sigma F = ma$ ja $F_{\mu 0} \le \mu_0 N = \mu_0 mg$, joten $ma \le \mu_0 mg$ $\quad\Rightarrow\quad a \le \mu_0 g$ $\quad\Rightarrow\quad a_\text{max} = \mu_0 g$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $a_\text{max} = 0{,}40 \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \approx 3{,}9\,\tfrac{\text{m}}{\text{s}^2}$
 **Vastaus:** Auton kiihtyvyys saa olla enintään noin $3{,}9\,\text{m/s}^2$. Kaksi merkitsevää numeroa, kuten kitkakertoimessa. Massa supistuu pois, joten raja on sama painavalle ja kevyelle laatikolle.
@@ -201,7 +202,7 @@ Lepokitka osoittaa eteenpäin, koska ilman sitä laatikko jäisi paikalleen ja l
 **Annettu:** $\mu = 0{,}30$, auton hidastuvuus $5{,}0\,\text{m/s}^2$ (c-kohta)
 **Kysytty:** laatikkoon vaikuttavat voimat, laatikon hidastuvuus tien suhteen ja laatikon liike lavan suhteen
 **Periaate:** Laatikkoon vaikuttavat paino, tukivoima ja liukukitka. Laatikko liukuu lavan suhteen eteenpäin, joten liukukitka osoittaa taaksepäin. Pystysuunnassa $N = mg$, ja vaakasuunnassa Newtonin II lain mukaan $\mu mg = ma$.
-**Kaava:** $\Sigma F = ma$ ja $F_\mu = \mu N = \mu mg$, joten $\mu mg = ma \quad\Rightarrow\quad a = \mu g$
+**Kaava:** $\Sigma F = ma$ ja $F_\mu = \mu N = \mu mg$, joten $\mu mg = ma$ $\quad\Rightarrow\quad a = \mu g$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $a = 0{,}30 \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \approx 2{,}9\,\tfrac{\text{m}}{\text{s}^2}$
 **Vastaus:** Laatikkoon vaikuttavat paino alas, tukivoima ylös ja liukukitka taaksepäin; eteenpäin osoittavaa voimaa ei ole. Laatikko hidastuu tien suhteen noin $2{,}9\,\text{m/s}^2$, vähemmän kuin auto. Newtonin I lain mukaan laatikko jatkaisi liikettään ennallaan ilman voimia, ja kitka hidastaa sitä vain osittain. Auto hidastuu laatikon alta nopeammin, joten lavan suhteen laatikko liikkuu eteenpäin, vaikka mikään ei työnnä sitä.
@@ -215,7 +216,7 @@ Lepokitka osoittaa eteenpäin, koska ilman sitä laatikko jäisi paikalleen ja l
 - Kohdassa d laatikon sanotaan liikkuvan eteenpäin, koska ”jarrutus työntää” sitä.
 
 ### Hyväksytään myös
-- Kohdassa c vertailu jarrutusmatkojen avulla, kun päättely on oikein.
+- Kohdassa c vertailu jarrutusmatkojen avulla, kun päättely on oikein. Täyttää c-kohdan rastin *Vertasin hidastuvuutta b-kohdan suurimpaan …*.
 
 ## fy4-k4
 
@@ -223,7 +224,7 @@ Lepokitka osoittaa eteenpäin, koska ilman sitä laatikko jäisi paikalleen ja l
 **Annettu:** $v = 1{,}50\,\text{m/s}$, $s = 0{,}46\,\text{m}$, $m = 0{,}20\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** liukukitkakerroin $\mu$
 **Periaate:** Mekaniikan energiaperiaate: pöytä on vaakasuora, joten potentiaalienergia ei muutu, ja liukumisen aikana ainoa työtä tekevä voima on liukukitka. Sen työ on negatiivinen ja kuluttaa koko liike-energian. Vaakasuoralla pinnalla tukivoima on painon suuruinen, $N = mg$, joten kitka on $F_\mu = \mu mg$.
-**Kaava:** Työperiaate $E_{\text{k}0} + W = E_\text{k}$, missä $W = -F_\mu s = -\mu mg\,s$, $E_{\text{k}0} = \tfrac{1}{2}mv^2$ ja $E_\text{k} = 0$, joten $\tfrac{1}{2}mv^2 - \mu mg\,s = 0 \quad\Rightarrow\quad \mu = \dfrac{v^2}{2gs}$
+**Kaava:** Työperiaate $E_{\text{k}0} + W = E_\text{k}$, missä $W = -F_\mu s = -\mu mg\,s$, $E_{\text{k}0} = \tfrac{1}{2}mv^2$ ja $E_\text{k} = 0$, joten $\tfrac{1}{2}mv^2 - \mu mg\,s = 0$ $\quad\Rightarrow\quad \mu = \dfrac{v^2}{2gs}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $\mu = \dfrac{\left(1{,}50\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 0{,}46\,\text{m}} = \dfrac{2{,}25\,\tfrac{\text{m}^2}{\text{s}^2}}{9{,}03\,\tfrac{\text{m}^2}{\text{s}^2}} \approx 0{,}249$
 **Vastaus:** Liukukitkakerroin on $\mu \approx 0{,}25$. Kertoimella ei ole yksikköä. Massa supistuu pois, joten sitä ei tarvita.
@@ -258,8 +259,9 @@ Siksi kannattaa parantaa nopeuden mittausta: mitataan valoportin katkaisijan pit
 - Kohdassa d ennustetaan matkan puolittuvan, koska ”painava palikka kitkaantuu enemmän”.
 
 ### Hyväksytään myös
-- Kohdassa a ratkaisu liikeyhtälöstä $-\mu mg = ma$ ja yhtälöstä $v^2 = 2as$.
-- Kohdassa b epävarmuus suhteellisten epävarmuuksien summana, $2 \cdot 2\,\% + 2{,}2\,\% \approx 6\,\%$.
+- Kohdassa a ratkaisu liikeyhtälöstä $-\mu mg = ma$ ja yhtälöstä $0 = v^2 + 2as$. Täyttää a-kohdan rastin *Kirjoitin lähtöyhtälön, jossa kitka …*.
+- Kohdassa b epävarmuus suhteellisten epävarmuuksien summana, $2 \cdot 2\,\% + 2{,}2\,\% \approx 6\,\%$. Täyttää b-kohdan kaikki rastit.
+- Kohdassa c vertailu muuttamalla yhtä mittaustulosta kerrallaan: nopeus muuttaa kerrointa noin $0{,}010$ ($4\,\%$), matka noin $0{,}005$ ($2\,\%$). Täyttää c-kohdan kaksi ensimmäistä rastia.
 
 ## fy4-k5
 
@@ -267,7 +269,7 @@ Siksi kannattaa parantaa nopeuden mittausta: mitataan valoportin katkaisijan pit
 **Annettu:** $m_\text{A} = 24\,\text{t}$, $v_\text{A} = 1{,}5\,\text{m/s}$, $m_\text{B} = 36\,\text{t}$, $v_\text{B} = 0$
 **Kysytty:** yhteinen nopeus $u$
 **Periaate:** Tarkastellaan kahden vaunun systeemiä. Paino ja tukivoima kumoavat toisensa, eikä kitkaa oteta huomioon, joten systeemiin ei vaikuta vaakasuoria ulkoisia voimia: liikemäärä säilyy. Positiivinen suunta on vaunun A kulkusuunta.
-**Kaava:** $p_\text{ennen} = p_\text{jälkeen}$, missä $p = mv$ ja $v_\text{B} = 0$, joten $m_\text{A}v_\text{A} = (m_\text{A} + m_\text{B})\,u \quad\Rightarrow\quad u = \dfrac{m_\text{A}v_\text{A}}{m_\text{A} + m_\text{B}}$
+**Kaava:** $p_\text{ennen} = p_\text{jälkeen}$, missä $p = mv$ ja $v_\text{B} = 0$, joten $m_\text{A}v_\text{A} = (m_\text{A} + m_\text{B})\,u$ $\quad\Rightarrow\quad u = \dfrac{m_\text{A}v_\text{A}}{m_\text{A} + m_\text{B}}$
 **Muunnokset:** Massat voi sijoittaa tonneina, koska yksikkö supistuu: $24\,\text{t} = 24\,000\,\text{kg}$ ja $36\,\text{t} = 36\,000\,\text{kg}$.
 **Sijoitus:** $u = \dfrac{24\,000\,\text{kg} \cdot 1{,}5\,\tfrac{\text{m}}{\text{s}}}{60\,000\,\text{kg}} = 0{,}60\,\tfrac{\text{m}}{\text{s}}$
 **Vastaus:** Vaunut jatkavat yhdessä nopeudella $0{,}60\,\text{m/s}$ vaunun A alkuperäiseen kulkusuuntaan.
@@ -287,7 +289,7 @@ Siksi kannattaa parantaa nopeuden mittausta: mitataan valoportin katkaisijan pit
 **Annettu:** $m_\text{B} = 36\,\text{t}$, $u = 0{,}60\,\text{m/s}$, $\Delta t = 0{,}80\,\text{s}$
 **Kysytty:** vaunuun B kohdistunut keskimääräinen voima $F$
 **Periaate:** Impulssiperiaate vaunulle B: siihen kytkeytymisen aikana kohdistuvan voiman impulssi on yhtä suuri kuin sen liikemäärän muutos. Vaunu B oli aluksi levossa.
-**Kaava:** $I = \Delta p$, $I = F\,\Delta t$ ja $p = mv$, joten $F\,\Delta t = m_\text{B}u - 0 \quad\Rightarrow\quad F = \dfrac{m_\text{B}u}{\Delta t}$
+**Kaava:** $I = \Delta p$, $I = F\,\Delta t$ ja $p = mv$, joten $F\,\Delta t = m_\text{B}u - 0$ $\quad\Rightarrow\quad F = \dfrac{m_\text{B}u}{\Delta t}$
 **Muunnokset:** $36\,\text{t} = 36\,000\,\text{kg}$
 **Sijoitus:** $\Delta p = 36\,000\,\text{kg} \cdot 0{,}60\,\tfrac{\text{m}}{\text{s}} = 21\,600\,\text{N}\cdot\text{s}$ ja $F = \dfrac{21\,600\,\text{N}\cdot\text{s}}{0{,}80\,\text{s}} = 27\,000\,\text{N}$
 **Vastaus:** Vaunuun B kohdistui keskimäärin noin $27\,\text{kN}$:n voima vaunun A kulkusuuntaan.
@@ -304,12 +306,12 @@ Sama impulssi muuttaa raskaamman vaunun nopeutta vähemmän, koska $\Delta v = \
 
 ### Yleisiä virheitä
 - Liike-energian oletetaan säilyvän, jolloin yhteiseksi nopeudeksi saadaan väärä arvo.
-- Vaunun B voimaksi lasketaan vaunun A alkuperäisen liikemäärän muutos koko liikemäärästä.
+- Vaunun B voimaa laskettaessa liikemäärän muutokseksi otetaan vaunun A koko alkuperäinen liikemäärä.
 - Nopeuden muutosten erosta päätellään, että raskaampi vaunu kohdisti suuremman voiman.
 - Tonneja ei muunneta kilogrammoiksi energian laskussa.
 
 ### Hyväksytään myös
-- Kohdassa c vaunuun A kohdistuvan voiman laskeminen: $$\begin{aligned} &24\,000\,\text{kg} \cdot 0{,}90\,\tfrac{\text{m}}{\text{s}} : 0{,}80\,\text{s} \\ &= 27\,\text{kN} \end{aligned}$$, kun todetaan voimien olevan yhtä suuret.
+- Kohdassa c vaunuun A kohdistuvan voiman laskeminen: $$\begin{aligned} &24\,000\,\text{kg} \cdot 0{,}90\,\tfrac{\text{m}}{\text{s}} : 0{,}80\,\text{s} \\ &= 27\,\text{kN} \end{aligned}$$, kun todetaan voimien olevan yhtä suuret. Täyttää c-kohdan kaikki rastit.
 
 ## fy4-k6
 
@@ -317,7 +319,7 @@ Sama impulssi muuttaa raskaamman vaunun nopeutta vähemmän, koska $\Delta v = \
 **Annettu:** levyn lukema levossa $687\,\text{N}$, $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** opiskelijan massa $m$ ja perustelu
 **Periaate:** Levossa opiskelijaan vaikuttavat paino $\overline{G}$ alas ja levyn tukivoima $\overline{N}$ ylös. Kiihtyvyys on nolla, joten Newtonin I lain mukaan voimat kumoavat toisensa: $N = G$. Levy mittaa voimaa, jolla opiskelija painaa levyä. Se on tukivoiman vastavoima, joten Newtonin III lain mukaan se on yhtä suuri kuin tukivoima. Levyn lukema on siis levossa painon suuruinen.
-**Kaava:** $\Sigma \overline{F} = \overline{0}$, joten $N = G$, ja $G = mg \quad\Rightarrow\quad m = \dfrac{G}{g}$
+**Kaava:** $\Sigma \overline{F} = \overline{0}$, joten $N = G$, ja $G = mg$ $\quad\Rightarrow\quad m = \dfrac{G}{g}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $m = \dfrac{687\,\text{N}}{9{,}81\,\tfrac{\text{m}}{\text{s}^2}} \approx 70{,}0\,\text{kg}$
 **Vastaus:** Opiskelijan massa on noin $70{,}0\,\text{kg}$.
@@ -386,7 +388,7 @@ Siellä missä käyrä on painon viivan yläpuolella, kokonaisvoima osoittaa yl�
 **Kysytty:** nopeus $v$ irtoamishetkellä
 **Periaate:** Opiskelijaan vaikuttavat levyn tukivoima ylös ja paino alas, ja tukivoima on yhtä suuri kuin levyn lukema $F$. Impulssiperiaatteen mukaan kokonaisvoiman $F - G$ impulssi on liikemäärän muutos, ja alkunopeus on nolla. Levyn voiman impulssi on käyrän ja aika-akselin väliin jäävä pinta-ala, ja painon impulssi on $G \cdot 0{,}40\,\text{s}$.
 **Kuvaajan lukeminen:** Arvioidaan käyrän alle jäävä ala puolisuunnikkailla, joiden leveys on $0{,}05\,\text{s}$: korkeuksien keskiarvot ovat $894$, $1250$, $1460$, $1510$, $1440$, $1240$, $850$ ja $300\,\text{N}$, ja niiden summa on $8944\,\text{N}$.
-**Kaava:** $I = \Sigma F\,\Delta t = \Delta p$ ja $\Sigma F = F - G$, joten $A - G\,\Delta t = mv - 0 \quad\Rightarrow\quad v = \dfrac{A - G\,\Delta t}{m}$, missä $A$ on käyrän alle jäävä pinta-ala
+**Kaava:** $I = \Sigma F\,\Delta t = \Delta p$ ja $\Sigma F = F - G$, joten $A - G\,\Delta t = mv - 0$ $\quad\Rightarrow\quad v = \dfrac{A - G\,\Delta t}{m}$, missä $A$ on käyrän alle jäävä pinta-ala
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $A = 8944\,\text{N} \cdot 0{,}05\,\text{s} \approx 447\,\text{N}\cdot\text{s}$ ja $G\,\Delta t = 687\,\text{N} \cdot 0{,}40\,\text{s} \approx 275\,\text{N}\cdot\text{s}$, joten $I = 447\,\text{N}\cdot\text{s} - 275\,\text{N}\cdot\text{s} = 172\,\text{N}\cdot\text{s}$ ja $v = \dfrac{172\,\text{N}\cdot\text{s}}{70{,}0\,\text{kg}} \approx 2{,}46\,\tfrac{\text{m}}{\text{s}}$
 **Vastaus:** Opiskelijan nopeus irtoamishetkellä on noin $2{,}5\,\text{m/s}$ ylöspäin. Kaksi merkitsevää numeroa riittää, koska pinta-ala on arvio ja impulssi on kahden lähes yhtä suuren luvun erotus.
@@ -396,7 +398,7 @@ Siellä missä käyrä on painon viivan yläpuolella, kokonaisvoima osoittaa yl�
 **Annettu:** $v = 2{,}46\,\text{m/s}$ (c-kohta), $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** painopisteen nousukorkeus $h$ irtoamiskohdasta
 **Periaate:** Ilmassa opiskelijaan vaikuttaa vain paino, joten mekaaninen energia säilyy. Lakipisteessä nopeus on nolla, ja liike-energia on muuttunut potentiaalienergiaksi.
-**Kaava:** $E_\text{k} = \tfrac{1}{2}mv^2$, $E_\text{p} = mgh$ ja $E_\text{k} = E_\text{p}$, joten $\tfrac{1}{2}mv^2 = mgh \quad\Rightarrow\quad h = \dfrac{v^2}{2g}$
+**Kaava:** $E_\text{k} = \tfrac{1}{2}mv^2$, $E_\text{p} = mgh$ ja $E_\text{k} = E_\text{p}$, joten $\tfrac{1}{2}mv^2 = mgh$ $\quad\Rightarrow\quad h = \dfrac{v^2}{2g}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $h = \dfrac{\left(2{,}46\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2}} \approx 0{,}31\,\text{m}$
 **Vastaus:** Painopiste nousee noin $0{,}31\,\text{m}$ irtoamiskohdasta.
@@ -421,9 +423,9 @@ Videon tarkkuutta rajoittaa kuvanopeus: suurempi kuvanopeus pienentäisi epävar
 - Kuvaaja piirretään murtoviivana tai painon viiva unohtuu.
 
 ### Hyväksytään myös
-- Kohdassa c pinta-ala ruutuja laskemalla tai painon viivan yläpuolisen alueen ja lopun negatiivisen alueen erotuksena, kun nopeus on noin $2{,}3$–$2{,}6\,\text{m/s}$.
-- Kohdassa d korkeus laskettuna opiskelijan omasta c-kohdan nopeudesta (esimerkiksi $2{,}3$–$2{,}6\,\text{m/s}$ antaa $0{,}27$–$0{,}34\,\text{m}$).
-- Kohdassa e nousukorkeus lentoajan puolikkaan ja yhtälön $v = g\tfrac{t}{2}$ kautta.
+- Kohdassa c pinta-ala ruutuja laskemalla tai painon viivan yläpuolisen alueen ja lopun negatiivisen alueen erotuksena, kun nopeus on noin $2{,}3$–$2{,}6\,\text{m/s}$. Täyttää c-kohdan rastit *Laskin käyrän ja aika-akselin …* ja *Vähensin painon impulssin …*.
+- Kohdassa d korkeus laskettuna opiskelijan omasta c-kohdan nopeudesta (esimerkiksi $2{,}3$–$2{,}6\,\text{m/s}$ antaa $0{,}27$–$0{,}34\,\text{m}$). Täyttää d-kohdan kaikki rastit.
+- Kohdassa e nousukorkeus lentoajan puolikkaan ja yhtälön $v = g\tfrac{t}{2}$ kautta. Täyttää e-kohdan rastin *Käytin lentoajan puolikasta nousuaikana …*.
 
 ## fy4-k7
 
@@ -431,7 +433,7 @@ Videon tarkkuutta rajoittaa kuvanopeus: suurempi kuvanopeus pienentäisi epävar
 **Annettu:** $h = 1{,}50\,\text{m}$, $g = 9{,}81\,\text{m/s}^2$, alkunopeus nolla
 **Kysytty:** nopeus $v$ juuri ennen osumaa
 **Periaate:** Ilmanvastus on merkityksetön, joten pudotuksessa mekaaninen energia säilyy: potentiaalienergia muuttuu liike-energiaksi.
-**Kaava:** $E_\text{p} = mgh$, $E_\text{k} = \tfrac{1}{2}mv^2$ ja $E_\text{k} = E_\text{p}$, joten $mgh = \tfrac{1}{2}mv^2 \quad\Rightarrow\quad v = \sqrt{2gh}$
+**Kaava:** $E_\text{p} = mgh$, $E_\text{k} = \tfrac{1}{2}mv^2$ ja $E_\text{k} = E_\text{p}$, joten $mgh = \tfrac{1}{2}mv^2$ $\quad\Rightarrow\quad v = \sqrt{2gh}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $v = \sqrt{2 \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 1{,}50\,\text{m}} \approx 5{,}42\,\tfrac{\text{m}}{\text{s}}$
 **Vastaus:** Päämallin nopeus on juuri ennen osumaa noin $5{,}4\,\text{m/s}$ eli noin $20\,\text{km/h}$.
@@ -445,14 +447,14 @@ Videon tarkkuutta rajoittaa kuvanopeus: suurempi kuvanopeus pienentäisi epävar
 **Kaava:** $a = \dfrac{\Delta v}{\Delta t}$
 **Muunnokset:** $9{,}0\,\text{ms} = 0{,}0090\,\text{s}$
 **Sijoitus:** $a = \dfrac{5{,}42\,\tfrac{\text{m}}{\text{s}}}{0{,}0090\,\text{s}} \approx 600\,\tfrac{\text{m}}{\text{s}^2}$
-**Vastaus:** Pysähtyminen kestää $9{,}0\,\text{ms}$, ja keskimääräinen kiihtyvyys on noin $600\,\text{m/s}^2$ eli noin $61$ kertaa $g$. Huippuarvo $950\,\text{m/s}^2$ on suurempi, koska kiihtyvyys ei ole vakio: iskun alussa vaahtomuovi on vasta alkanut painua ja lopussa nopeus on jo pieni, joten kiihtyvyys on näinä hetkinä pieni. Keskiarvon on siksi oltava huippuarvoa pienempi.
+**Vastaus:** Pysähtyminen kestää $9{,}0\,\text{ms}$, ja keskimääräinen kiihtyvyys on noin $600\,\text{m/s}^2$ eli noin $61$ kertaa $g$. Huippuarvo $950\,\text{m/s}^2$ on suurempi, koska kiihtyvyys ei ole vakio: iskun alussa ja lopussa vaahtomuovin voima ja siksi kiihtyvyys ovat kuvaajan mukaan pieniä. Keskiarvon on siksi oltava huippuarvoa pienempi.
 **Järkevyys:** Kuvaajan alle jäävä pinta-ala on nopeuden muutos. Kaaren alle jää noin $0{,}64$ kertaa sitä ympäröivän suorakulmion ala: $0{,}64 \cdot 950\,\tfrac{\text{m}}{\text{s}^2} \cdot 0{,}0090\,\text{s} \approx 5{,}5\,\text{m/s}$, lähes sama kuin a-kohdan nopeus.
 
 ### c)
-**Annettu:** $m = 5{,}0\,\text{kg}$, $a = 600\,\text{m/s}^2$ ylöspäin (b-kohta), $g = 9{,}81\,\text{m/s}^2$
+**Annettu:** $m = 5{,}0\,\text{kg}$, $a \approx 603\,\text{m/s}^2$ ylöspäin (b-kohdan pyöristämätön arvo), $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** kypärän päämalliin kohdistama keskimääräinen voima $F$
 **Periaate:** Valitaan kappaleeksi päämalli. Siihen vaikuttavat paino $\overline{G}$ alas ja kypärän voima $\overline{F}$ ylös. Päämalli hidastuu alaspäin liikkuessaan, joten kiihtyvyys osoittaa ylös. Valitaan positiivinen suunta ylös, ja Newtonin II laki antaa $F - G = ma$.
-**Kaava:** $\Sigma F = ma$, $\Sigma F = F - G$ ja $G = mg$, joten $F - mg = ma \quad\Rightarrow\quad F = m\,(a + g)$
+**Kaava:** $\Sigma F = ma$, $\Sigma F = F - G$ ja $G = mg$, joten $F - mg = ma$ $\quad\Rightarrow\quad F = m\,(a + g)$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $F = 5{,}0\,\text{kg} \cdot \left(603\,\tfrac{\text{m}}{\text{s}^2} + 9{,}81\,\tfrac{\text{m}}{\text{s}^2}\right) \approx 3060\,\text{N}$
 **Vastaus:** Kypärä kohdistaa päämalliin keskimäärin noin $3{,}1\,\text{kN}$:n voiman ylöspäin.
@@ -462,7 +464,7 @@ Videon tarkkuutta rajoittaa kuvanopeus: suurempi kuvanopeus pienentäisi epävar
 **Annettu:** painuma $s_1 = 2{,}4\,\text{cm}$ ja huippuarvo $950\,\text{m/s}^2$ (mittaus), uusi painuma $s_2 = 1{,}0\,\text{cm}$, $v = 5{,}42\,\text{m/s}$, raja $2450\,\text{m/s}^2$
 **Kysytty:** ohuemman kypärän suurin kiihtyvyys ja läpäiseekö kypärä iskutestin
 **Periaate:** Nopeus $v$ pysähtyy painuman matkalla $s$. Kun kiihtyvyys korvataan keskiarvollaan, liike on tasaisesti hidastuvaa, ja $v^2 = 2as$, joten keskimääräinen kiihtyvyys on kääntäen verrannollinen painumaan. Koska kuvaajan muoto pysyy samana, myös huippuarvo on yhtä monta kertaa keskiarvo kuin mittauksessa.
-**Kaava:** Työperiaate $E_{\text{k}0} + W = E_\text{k}$, missä $W = -Fs$, $E_{\text{k}0} = \tfrac{1}{2}mv^2$, $E_\text{k} = 0$ ja $F = ma$, joten $\tfrac{1}{2}mv^2 = mas \quad\Rightarrow\quad a = \dfrac{v^2}{2s}$, ja $a_\text{huippu,2} = a_2 \cdot \dfrac{a_\text{huippu,1}}{a_1}$
+**Kaava:** Työperiaate $E_{\text{k}0} + W = E_\text{k}$, missä $W = -Fs$, $E_{\text{k}0} = \tfrac{1}{2}mv^2$, $E_\text{k} = 0$ ja $F = ma$, joten $\tfrac{1}{2}mv^2 = mas$ $\quad\Rightarrow\quad a = \dfrac{v^2}{2s}$, ja $a_\text{huippu,2} = a_2 \cdot \dfrac{a_\text{huippu,1}}{a_1}$
 **Muunnokset:** $2{,}4\,\text{cm} = 0{,}024\,\text{m}$ ja $1{,}0\,\text{cm} = 0{,}010\,\text{m}$
 **Sijoitus:** Mitattu kypärä: $a_1 = \dfrac{\left(5{,}42\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 0{,}024\,\text{m}} \approx 613\,\tfrac{\text{m}}{\text{s}^2}$, joten huippuarvo on $\tfrac{950}{613} \approx 1{,}55$ kertaa keskiarvo. Tämä matkan suhteen laskettu keskiarvo eroaa hieman b-kohdan ajan suhteen lasketusta $603\,\text{m/s}^2$:stä, koska painuma on pyöristetty $2{,}4\,\text{cm}$:iin; ero ei muuta johtopäätöstä. Ohuempi kypärä: $a_2 = \dfrac{\left(5{,}42\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 0{,}010\,\text{m}} \approx 1470\,\tfrac{\text{m}}{\text{s}^2}$ ja $a_\text{huippu,2} \approx 1{,}55 \cdot 1470\,\tfrac{\text{m}}{\text{s}^2} \approx 2280\,\tfrac{\text{m}}{\text{s}^2}$.
 **Vastaus:** Ohuemman kypärän suurin kiihtyvyys olisi noin $2300\,\text{m/s}^2$ eli noin $230$ kertaa $g$. Se jää rajan $2450\,\text{m/s}^2$ alle, joten kypärä läpäisisi tämän iskutestin, mutta vain noin $7\,\%$:n marginaalilla.
@@ -489,5 +491,5 @@ Testi on siis vähimmäisvaatimus: kypärä vähentää vammoja tavallisissa kaa
 - Millisekunteja tai senttimetrejä ei muunneta perusyksiköiksi.
 
 ### Hyväksytään myös
-- Kohdassa c ratkaisu impulssiperiaatteella, kun painon impulssi otetaan huomioon.
-- Kohdassa d skaalaus suoraan painumien suhteella, keskiarvo laskettuna yhtälöllä $a = \tfrac{\Delta v}{\Delta t}$ tai puolisinikaaren huipun ja keskiarvon suhde $\tfrac{\pi}{2} \approx 1{,}57$, kun huippuarvoksi saadaan $2200$–$2400\,\text{m/s}^2$.
+- Kohdassa c ratkaisu impulssiperiaatteella, kun painon impulssi otetaan huomioon. Täyttää c-kohdan kaikki rastit.
+- Kohdassa d skaalaus suoraan painumien suhteella, keskiarvo laskettuna yhtälöllä $a = \tfrac{\Delta v}{\Delta t}$ tai puolisinikaaren huipun ja keskiarvon suhde $\tfrac{\pi}{2} \approx 1{,}57$, kun huippuarvoksi saadaan $2200$–$2400\,\text{m/s}^2$. Täyttää d-kohdan kaikki rastit.

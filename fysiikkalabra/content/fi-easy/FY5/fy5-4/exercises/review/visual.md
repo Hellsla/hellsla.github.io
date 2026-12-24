@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 1d513d89dd494e99
-SCOPE: delta answers,numbers from f1b67e3925bfc7d6 base 48ff417
+CONTENT-HASH: 568afd434df88ea8
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Delta: L3-01 and L3-03 (4-20) limit values rounded to the safe side (27 km/h, 210 m).
-- Opened open-exercises-L3-1280-1, -2 (4-18 question, Sijoitus, Vastaus 27 km/h, Järkevyys) and -4, -5 (4-20 question, Kaava, Sijoitus, Vastaus 210 m) for this language.
-- KaTeX clean, rows aligned at =, units upright with thin space, no clipping or overflow; the answer box, the exact value and the rounding-direction sentence read in logical order; force diagrams unchanged.
+- Delta review of the fi-easy exercise set since the previous visual report (source diff read).
+- Cards 4-6, 4-16, 4-18, 4-20 at 390 px, all open: option diagrams and force diagrams readable, own horizontal scale stated.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

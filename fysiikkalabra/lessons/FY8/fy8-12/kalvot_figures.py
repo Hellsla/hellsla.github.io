@@ -2,7 +2,7 @@
 alpha violet, beta blue, gamma orange and wavy; a positive ion red, an electron a small blue dot."""
 import importlib.util, math, pathlib, re
 from figlib import (Fig, n, INK, MUTED, WHITE, RULE, RULE_LIGHT, PAPER, ICE, ICE_EDGE, IRON, METAL_EDGE, ALUMINIUM, HEAT,
-                    HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT, SAND, SAND_LIGHT, GOOD_LIGHT)
+                    HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT, SAND, SAND_LIGHT, GOOD_LIGHT, translate)
 
 _spec = importlib.util.spec_from_file_location("fy812_page_figures", pathlib.Path(__file__).with_name("figures.py"))
 PAGE = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(PAGE)
@@ -31,25 +31,15 @@ def decay():
     svg = PAGE.vaimeneminen()
     svg = label(svg, "I = I_0", y=-200)
     svg = re.sub(r'<foreignObject x="[\d.-]+" y="-200".*?</foreignObject>', "", svg, count=1, flags=re.S)
-    y = float(re.search(r'<foreignObject x="[\d.-]+" y="([\d.-]+)"(?:(?!</foreignObject>).)*alumiini', svg, re.S)[1])
-    svg = label(svg, "alumiini", y=y - 28)
+    al = translate(r"\text{alumiini}")     # the label as the language being drawn writes it
+    y = float(re.search(r'<foreignObject x="[\d.-]+" y="([\d.-]+)"(?:(?!</foreignObject>).)*' + re.escape(al), svg, re.S)[1])
+    svg = label(svg, al, y=y - 28)
     return label(svg, "d_{1/2} = 5", width=260)
 
 
 def tube():
-    """The page's GM tube with the voltage and wire labels clear of the lines, and the source the right way round:
-    the short (-) plate on the wall's side, the long (+) plate on the wire's side."""
-    svg = PAGE.gm()
-    def swap(svg, pattern, new):
-        out, k = re.subn(pattern, new, svg)
-        assert k == 1, pattern
-        return out
-    svg = swap(svg, r'<line x1="410" y1="276" x2="410" y2="304"', '<line x1="410" y1="282" x2="410" y2="298"')
-    svg = swap(svg, r'<line x1="420" y1="282" x2="420" y2="298"', '<line x1="420" y1="276" x2="420" y2="304"')
-    svg = swap(svg, r'<line x1="300" y1="290" x2="540" y2="290"([^>]*)/>',
-               r'<line x1="300" y1="290" x2="410" y2="290"\1/><line x1="420" y1="290" x2="540" y2="290"\1/>')
-    svg = label(svg, "500", x=150, y=272, width=140)
-    return label(svg, "lanka", x=334, y=180)
+    """The page's GM tube with the voltage label on one line."""
+    return label(label(PAGE.gm(), "500", width=240), translate(r"\text{lanka}"), x=325)
 
 
 def step(f, key, draw):

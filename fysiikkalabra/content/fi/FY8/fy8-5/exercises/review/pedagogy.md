@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 94ec7083fba52991
+CONTENT-HASH: 2a9349ed748b4c9e
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- All five flagged answers are whole counts (electrons in a shell or subshell, outer-shell electrons, orbitals, atom electrons) with unit kpl; exact:true is right, since a near integer is a wrong count and the old 2 % band (e.g. 49 or 51 for 50) would have accepted it.
-- Task texts and solutions unchanged.
+- Delta: "exact": true on the electron count (10, fy8-5-L2-08) and one rewritten sentence in the point-cloud model answer.
+- A count must match exactly.
+- The new sentence names the measurement-noise explanation and says why it fails; the Finnish is correct and the step can be followed.

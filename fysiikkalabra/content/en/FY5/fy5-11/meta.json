@@ -18,5 +18,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-aallonpituus": "The wavelength $\\lambda$ is the distance between two successive wave crests.",
+    "card:fy5-aaltoliikkeen-perusyhtalo": "Wave speed, frequency and wavelength: $v = f\\lambda$."
+  }
 }

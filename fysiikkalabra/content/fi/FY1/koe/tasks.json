@@ -1,5 +1,5 @@
 {
- "intro": "Koe kattaa koko moduulin: fysiikka tieteenä ja maailmankaikkeuden mittasuhteet, suureet ja yksiköt, mittaaminen ja tulosten luotettavuus, kuvaajat ja lineaarinen malli, tasainen liike, putoamiskiihtyvyys, tiheys sekä kokeellinen tutkiminen. Pisteytyksessä sama virhe vähentää pisteitä vain kerran: jos jatkat väärällä välituloksella oikein, saat myöhemmistä vaiheista pisteet.",
+ "intro": "Koe kattaa koko moduulin: fysiikka tieteenä ja maailmankaikkeuden mittasuhteet, suureet ja yksiköt, mittaaminen ja tulosten luotettavuus, kuvaajat ja lineaarinen malli, tasainen liike, putoamiskiihtyvyys, tiheys sekä kokeellinen tutkiminen. Pisteytyksessä sama virhe vähentää pisteitä vain kerran: jos jatkat väärällä välituloksella oikein, saat myöhemmistä vaiheista pisteet. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -322,7 +322,7 @@
      "id": "a",
      "kind": "graph",
      "points": 4,
-     "text": "Piirrä Elinan ja Aaron $(t, s)$-kuvaajat samaan koordinaatistoon ensimmäisten $12$ minuutin ajalta.",
+     "text": "Piirrä Elinan ja Aaron $(t, s)$-kuvaajat samaan koordinaatistoon ensimmäisten $12$ minuutin ajalta. Merkitse kuvaajien leikkauspiste ja kerro, mitä se tarkoittaa.",
      "criteria": [
       {
        "key": "graph_axes",
@@ -461,7 +461,7 @@
      "id": "b",
      "kind": "calc",
      "points": 6,
-     "text": "Ilmoita yhden heilahduksen kesto $T$ epävarmuuksineen.",
+     "text": "Ilmoita yhden heilahduksen kesto $T$ epävarmuuksineen. Käytä tuloksia, joita pidät a-kohdan perusteella luotettavina.",
      "answer": [
       {
        "name": "T",
@@ -526,7 +526,7 @@
      "id": "d",
      "kind": "word",
      "points": 3,
-     "text": "Eräs opiskelija huomasi pysäyttäneensä kellon jokaisella kerralla hieman myöhässä. Millainen virhe tämä on? Paljastuuko se, kun mittausta toistetaan?",
+     "text": "Eräs opiskelija huomasi pysäyttäneensä kellon jokaisella kerralla hieman myöhässä. Millainen virhe tämä on? Paljastuuko se, kun mittausta toistetaan? Miten virheen voisi huomata?",
      "criteria": [
       {
        "text": "Virhe on systemaattinen, koska se siirtää kaikkia tuloksia samaan suuntaan.",
@@ -598,7 +598,7 @@
      "id": "b",
      "kind": "word",
      "points": 3,
-     "text": "Mistä metallista ruuvit todennäköisimmin on tehty? Perustele.",
+     "text": "Mistä metallista ruuvit todennäköisimmin on tehty? Minkä taulukon metallin voit sulkea pois varmasti? Perustele.",
      "criteria": [
       {
        "text": "Päättelee, että ruuvit ovat todennäköisimmin terästä.",
@@ -611,7 +611,7 @@
        "points": 1
       },
       {
-       "text": "Toteaa, että alumiini on selvästi poissuljettu, koska sen tiheys on noin kolmasosa.",
+       "text": "Toteaa, että alumiini on selvästi poissuljettu, koska sen tiheys on noin kolmasosa. Myös kupari hyväksytään, jos se perustellaan mittausepävarmuudella.",
        "tag": "math",
        "points": 1
       }
@@ -645,7 +645,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Tiheys on todennäköisesti välillä $7{,}1$–$8{,}3\\,\\text{g/cm}^3$."
+       "detail": "Tiheys on todennäköisesti välillä $7{,}1$–$8{,}3\\,\\text{g/cm}^3$. Myös ylärajan arvo $8{,}4\\,\\text{g/cm}^3$ hyväksytään."
       },
       {
        "key": "conclusion",
@@ -658,7 +658,7 @@
      "id": "d",
      "kind": "word",
      "points": 3,
-     "text": "Miten mittausta voisi parantaa?",
+     "text": "Kerro kolme tapaa parantaa mittausta ja perustele ne.",
      "criteria": [
       {
        "text": "Käytetään enemmän ruuveja, jolloin tilavuuden muutos on suurempi ja sen suhteellinen epävarmuus pienempi.",
@@ -671,7 +671,7 @@
        "points": 1
       },
       {
-       "text": "Huolehditaan, ettei ruuveihin jää ilmakuplia ja että ne punnitaan kuivina.",
+       "text": "Huolehditaan, ettei ruuveihin jää ilmakuplia ja että ne punnitaan kuivina. Myös muu perusteltu tapa hyväksytään.",
        "tag": "experiment",
        "points": 1
       }
@@ -844,25 +844,25 @@
      "id": "a",
      "kind": "word",
      "points": 4,
-     "text": "Suunnittele, miten yhden arkin paksuus voidaan määrittää viivoittimella. Kerro, mitä mitataan ja miksi.",
+     "text": "Pinoa mitatessa arkkien väliin voi jäädä ilmaa, ja viivoittimen nollakohta voi olla väärässä kohdassa. Miten kumpikin vaikuttaa mitattuun paksuuteen, millainen virhe se on ja miten se huomataan tai vältetään?",
      "criteria": [
       {
-       "text": "Mitataan arkkipinon paksuus eikä yksittäisen arkin, koska viivoittimen lukematarkkuus on noin $1\\,\\text{mm}$ ja arkki on paljon ohuempi.",
+       "text": "Arkkien väliin jäävä ilma kasvattaa mitattua paksuutta: virhe on systemaattinen.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Pinon paksuus jaetaan arkkien määrällä, jolloin suhteellinen epävarmuus pienenee.",
+       "text": "Ilman vaikutus vältetään tai sitä pienennetään puristamalla pino joka kerta samalla tavalla.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Pino puristetaan joka kerta samalla tavalla tasaiseksi, jotta väliin jäävä ilma ei muuta tulosta.",
+       "text": "Väärä nollakohta siirtää kaikkia tuloksia yhtä paljon: virhe on systemaattinen.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Mitataan usealla arkkimäärällä ja määritetään paksuus kuvaajan kulmakertoimesta, jolloin poikkeava tulos näkyy.",
+       "text": "Nollakohdan virhe huomataan siitä, että suora ei kulje origon kautta, tai vältetään lukemalla pinon paksuus kahden asteikon kohdan erotuksena. Myös muu perusteltu tapa, esimerkiksi nollakohdan tarkistaminen toisella viivoittimella, hyväksytään.",
        "tag": "experiment",
        "points": 1
       }
@@ -927,7 +927,7 @@
       {
        "key": "uncertainty",
        "points": 2,
-       "detail": "Annettu lukeman epävarmuus $1\\,\\text{mm}$ jaettuna $500$ arkilla on $2\\,\\mu\\text{m}$: $d = (102 \\pm 2)\\,\\mu\\text{m}$."
+       "detail": "Annettu lukeman epävarmuus $1\\,\\text{mm}$ jaettuna $500$ arkilla on $2\\,\\mu\\text{m}$: $d_1 = (102 \\pm 2)\\,\\mu\\text{m}$."
       }
      ]
     },
@@ -943,7 +943,7 @@
      },
      "criteria": [
       {
-       "text": "Yhden neliömetrin arkin tilavuus on $V = 1\\,\\text{m}^2 \\cdot d$.",
+       "text": "Yhden neliömetrin arkin tilavuus on $V = 1\\,\\text{m}^2 \\cdot d_1$.",
        "tag": "transfer",
        "points": 1
       },

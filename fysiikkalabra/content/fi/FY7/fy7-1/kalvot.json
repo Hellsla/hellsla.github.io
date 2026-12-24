@@ -34,8 +34,8 @@
        {"p": "Magneetin kenttä järjestää alueet: rauta **magnetoituu**."},
        {"p": "Alumiini, kupari ja puu eivät tartu magneettiin."}
      ],
-     "right": [{"fig": "fy7-1/domains", "crop": "0 8 596 316"}],
-     "notes": "Pehmeä rauta menettää magnetoitumansa lähes kokonaan, kovasta teräksestä ja neodyymiseoksesta tehdään kestomagneetteja. Raudalla ferromagnetismi katoaa noin $770\\,^\\circ\\text{C}$:ssa."},
+     "right": [{"fig": "fy7-1/domains", "crop": "0 8 596 316", "f": false}],
+     "notes": "Pehmeä rauta menettää magnetoitumansa lähes kokonaan, kovasta teräksestä ja neodyymiseoksesta tehdään kestomagneetteja. Raudalla ferromagnetismi katoaa noin $770\\,{}^\\circ\\text{C}$:ssa."},
 
     {"type": "muistiinpano", "id": "kentta", "title": "Magneettikenttä ja kenttäviivat", "cols": "c46", "pen": true,
      "left": [
@@ -44,7 +44,7 @@
        {"p": "Viivat ovat **suljettuja silmukoita**, eivätkä ne leikkaa."},
        {"p": "Tiheät viivat: **voimakas** kenttä."}
      ],
-     "right": [{"fig": "kalvo/field", "crop": "8 8 584 364"}]},
+     "right": [{"fig": "kalvo/field", "crop": "8 8 584 364", "f": false}]},
 
     {"type": "tilanne", "id": "viila", "title": "Miksi rauta hakeutuu magneettiin?",
      "left": [{"img": "pics/fy7/horseshoe-magnet-filings.webp", "alt": "Hevosenkenkämagneetin navoille ja ympärille tarttunutta rautaviilaa.", "f": false}],
@@ -58,7 +58,7 @@
        {"p": "Geomagnetismissa samaa kohtaa kutsutaan **magneettiseksi pohjoisnavaksi**."},
        {"p": "Suomessa kenttä painuu jyrkästi maahan: **inklinaatio** on noin $73^\\circ\\text{–}79^\\circ$."}
      ],
-     "right": [{"fig": "kalvo/earth", "crop": "40 0 520 376"}],
+     "right": [{"fig": "kalvo/earth", "crop": "40 0 520 376", "f": false}],
      "notes": "Kenttä syntyy Maan ulkoytimen sulan raudan liikkeistä ja niihin liittyvistä sähkövirroista."},
 
     {"type": "muistiinpano", "id": "vuontiheys", "title": "Magneettivuon tiheys", "cols": "c46", "pen": true,

@@ -97,8 +97,8 @@ def _radius(fid, label, hlab, rlab):
     f.circle(cx, cy, 6, INK)
     f.line(cx, cy, cx, cy - E, INK, 4)
     f.line(cx, cy - E, cx, cy - R, COLD, 5)
-    f.tex(cx + 16, cy - 46, rlab, "start", INK, 32, 240, bg=True)
-    f.tex(cx + 16, cy - E - 44, hlab, "start", COLD, 32, 240, bg=True)
+    f.tex(cx + 16, cy - 46, rlab, "start", INK, 32, 240)
+    f.tex(cx + 16, cy - E - 44, hlab, "start", COLD, 32, 240)
     x = cx - 40
     f.line(x, cy, x, cy - R, INK, 2.5)
     for y in (cy, cy - R): f.line(x - 12, y, x + 12, y, INK, 2.5)
@@ -119,16 +119,16 @@ def iss():
 
 
 def mass():
-    f = Fig("kal6-mass", 460, "Kuutiosatelliitti ja avaruusasema samalla ympyräradalla: nopeusnuolet ovat yhtä pitkät.", size=34)
+    f = Fig("kal6-mass", 460, "Kuutiosatelliitti ja avaruusasema samalla ympyräradalla Maan ympäri; kummallakin on nopeusnuoli.", size=34)
     cx, cy, R = 300, 250, 165
     ring(f, cx, cy, R)
     page.earth_disc(f, "kal6m", cx, cy, 74)
     top, bot = cy - R, cy + R
     f.rect(cx - 10, top - 10, 20, 20, ALUMINIUM, INK, 2.5, 3)
-    f.arrow(cx + 30, top, cx + 150, top, VELOCITY, 7, 22)
+    step(f, "v", lambda: f.arrow(cx + 30, top, cx + 150, top, VELOCITY, 7, 22))
     f.tex(cx, top - 40, r"1\,\text{kg}", "middle", INK, 34, 200)
     page.satellite(f, cx, bot, 2.0)
-    f.arrow(cx - 80, bot, cx - 200, bot, VELOCITY, 7, 22)
+    step(f, "v", lambda: f.arrow(cx - 80, bot, cx - 200, bot, VELOCITY, 7, 22))
     f.tex(cx, bot + 46, r"420\,000\,\text{kg}", "middle", INK, 34, 260)
     return crop(f.svg(), 90, 14, 420, 468)
 

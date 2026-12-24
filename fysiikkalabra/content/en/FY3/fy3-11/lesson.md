@@ -11,9 +11,9 @@ When a gas expands and pushes a piston, it does work. The gas pushes the piston 
 
 <svg data-fig="piston-work" viewBox="0 0 600 330" role="img" aria-label="Principle drawing of the work done by a gas on a piston. The cross-sectional area of the cylinder is A. The pressure p of the gas pushes the piston with a force F = pA, and the piston moves a distance Δs to the right. The volume of the gas grows by the shaded part, ΔV = AΔs. The work is W = FΔs = pAΔs = pΔV. The picture is not to scale." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-11-piston-work.webp" x="1.2" y="0" width="597" height="339.6" preserveAspectRatio="none"/>
-  <foreignObject x="449" y="85.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$F = pA$</div></foreignObject>
+  <foreignObject x="321" y="156.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$F = pA$</span></div></foreignObject>
   <foreignObject x="143" y="115.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{gas},\ p$</div></foreignObject>
-  <foreignObject x="318.5" y="115.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\Delta V$</span></div></foreignObject>
+  <foreignObject x="318.5" y="85.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\Delta V$</span></div></foreignObject>
   <foreignObject x="46" y="115.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$A$</div></foreignObject>
   <foreignObject x="318.5" y="228.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\Delta s$</div></foreignObject>
   <foreignObject x="190" y="275.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W = F\,\Delta s = pA\,\Delta s = p\,\Delta V$</div></foreignObject>
@@ -28,9 +28,41 @@ $W = p\,\Delta V$, so $W = 1.0\,\text{kJ}$ ($100\,000\,\text{Pa} \cdot 0.010\,\t
 ### A heat engine repeats its motion
 A heat engine turns heat into work continuously, so it has to repeat its motion. The piston has to be brought back down. If it is pressed down at the same pressure, the return takes all the work done by the gas. The return takes less work if the gas is first cooled to a lower pressure, but then the gas gives up heat to a colder environment. In a steam power plant, water boils in the boiler, the hot steam expands in the turbine and turns the generator, and the steam coming out of the turbine condenses back into water in the condenser, which is cooled by seawater. The working substance goes round the same path again and again, so at the end of a cycle its internal energy is the same as at the start. Energy is conserved: the heat $Q_1$ from the hot source equals the work $W$ done by the engine plus the heat $Q_2$ given up to the colder environment.
 
+The figure shows a simplified cycle. The area enclosed by the cycle is the net work.
+
+<svg data-fig="cycle" viewBox="0 0 600 440" role="img" aria-label="Schematic (V, p) graph of a heat engine cycle: (1) the gas is heated and expands at the higher pressure, (2) the gas is cooled at the same volume to a lower pressure, (3) the gas is cooled and compressed back at the lower pressure and (4) the gas is heated at the same volume back to the higher pressure. The area of the rectangle enclosed by the cycle is the net work of the gas: the work done in expansion is larger than the work needed for the return." style="max-width:100%;font-size:24px">
+  <line x1="79" y1="360" x2="514" y2="360" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,360 L513,366 L513,354 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="361" x2="80" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,34 L86,47 L74,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="50" y="365.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="532" y="345.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$V$</div></foreignObject>
+  <foreignObject x="70" y="3.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$p$</div></foreignObject>
+  <polygon points="206,280 416,280 416,130 206,130" fill="#e8590c" fill-opacity="0.3"/>
+  <polyline points="206,130 416,130 416,280 206,280 206,130" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="298.5" y1="130" x2="302.5" y2="130" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M323.5,130 L301.5,140 L301.5,120 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="416" y1="190" x2="416" y2="199" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M416,220 L406,198 L426,198 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="323.5" y1="280" x2="319.5" y2="280" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M298.5,280 L320.5,270 L320.5,290 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="206" y1="220" x2="206" y2="211" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M206,190 L216,212 L196,212 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="238.5" y="63.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{1. expansion}$</div></foreignObject>
+  <foreignObject x="263.5" y="93.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\text{heating}$</div></foreignObject>
+  <foreignObject x="426" y="180.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{2.}$</div></foreignObject>
+  <foreignObject x="426" y="224" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{cooling}$</div></foreignObject>
+  <foreignObject x="226" y="289.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{3. compression}$</div></foreignObject>
+  <foreignObject x="263.5" y="319.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{cooling}$</div></foreignObject>
+  <foreignObject x="163" y="180.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{4.}$</div></foreignObject>
+  <foreignObject x="101" y="224" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\text{heating}$</div></foreignObject>
+  <foreignObject x="256" y="188" width="110" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{net work}$</div></foreignObject>
+  <foreignObject x="90" y="405.5" width="420" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{area = work of expansion} - \text{work of return}$</div></foreignObject>
+</svg>
+
 <figure class="unit-photo"><img src="pics/fy3/steam-locomotive-wheel.webp" alt="Close-up of the large driving wheel of a red steam locomotive and the connecting rod attached to it."><figcaption>In a steam locomotive the expanding steam pushes a piston, and the connecting rod turns the piston's back-and-forth motion into the rotation of the wheels.</figcaption></figure>
 
-Experience shows that a heat engine cannot turn all the heat it receives into work; part of it must always be given up to a colder environment. This is the content of the second law of thermodynamics. The larger the temperature difference between the hot source and the cold environment compared with the temperature of the hot source (both in kelvins), the larger the share of the heat the engine can turn into work. Cyclic processes are not calculated in this course; the simulation only shows why the heat $Q_2$ cannot be avoided.
+Experience shows that a heat engine cannot turn all the heat it receives into work; part of it must always be given up to a colder environment. This is the content of the second law of thermodynamics. The larger the temperature difference between the hot source and the cold environment compared with the temperature of the hot source (both in kelvins), the larger the share of the heat the engine can turn into work. The theory of cyclic processes is not covered in this course; the simulation uses an example to show why the heat $Q_2$ cannot be avoided.
 
 <svg data-fig="heat-engine" viewBox="0 0 600 340" role="img" aria-label="The energy flows of a heat engine as arrows whose width shows the energy flow, that is, the power: from the hot source, whose temperature is T_1, the heat Q_1 enters the engine. The engine does work W, which is 40 per cent of Q_1, and gives up the rest, the heat Q_2, to the cold environment, whose temperature is T_2. The widths of the arrows are to scale: Q_1 is 60, W is 24 and Q_2 is 36 units, so the Q_1 arrow is as wide as the W and Q_2 arrows together." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-11-heat-engine.webp" x="1.2" y="0" width="597" height="349.5" preserveAspectRatio="none"/>
@@ -139,9 +171,9 @@ Wood chip energy is fed into the boiler of a biopower plant at a power of $500\,
 
 <!-- vaihe -->
 
-**Given and find.** Fuel power $P_1 = 500\,\text{MW}$. When only electricity is produced, the electric power is $P_\text{e} = 190\,\text{MW}$; in combined production $P_\text{e} = 150\,\text{MW}$ and the district heating power is $P_\text{dh} = 290\,\text{MW}$.
+**Given and find.** Fuel power, that is, the input power $P_\text{o} = 500\,\text{MW}$. When only electricity is produced, the electric power is $P_\text{e} = 190\,\text{MW}$; in combined production $P_\text{e} = 150\,\text{MW}$ and the district heating power is $P_\text{dh} = 290\,\text{MW}$.
 
-The efficiencies $\eta$ and the power of the waste heat $P_2$ are asked for in both cases.
+The efficiencies $\eta$ and the power of the waste heat $P_\text{h}$ are asked for in both cases.
 
 <!-- vaihe -->
 
@@ -154,8 +186,8 @@ Energy is conserved, so the fuel power is divided into the useful power and the 
 **Rearranged formula.** Solve for the quantities asked for, with symbols before numbers:
 ```latex
 \begin{aligned}
-\eta &= \frac{P_\text{a}}{P_1} \\
-P_2 &= P_1 - P_\text{a}
+\eta &= \frac{P_\text{a}}{P_\text{o}} \\
+P_\text{h} &= P_\text{o} - P_\text{a}
 \end{aligned}
 ```
 The useful (output) power is $P_\text{a}$: for electricity alone $P_\text{a} = P_\text{e}$, and for combined production $P_\text{a} = P_\text{e} + P_\text{dh}$.
@@ -169,16 +201,16 @@ The useful (output) power is $P_\text{a}$: for electricity alone $P_\text{a} = P
 **Substitution.** For electricity alone and for combined production separately:
 ```latex
 \begin{aligned}
-\eta_1 &= \frac{P_\text{e}}{P_1} \\
+\eta_\text{e} &= \frac{P_\text{e}}{P_\text{o}} \\
 &= \frac{190\,\text{MW}}{500\,\text{MW}} \\
 &= 0.380 \\
-P_{2,1} &= P_1 - P_\text{e} \\
+P_\text{h} &= P_\text{o} - P_\text{e} \\
 &= 500\,\text{MW} - 190\,\text{MW} \\
 &= 310\,\text{MW} \\[6pt]
-\eta_2 &= \frac{P_\text{e} + P_\text{dh}}{P_1} \\
+\eta_\text{tot} &= \frac{P_\text{e} + P_\text{dh}}{P_\text{o}} \\
 &= \frac{150\,\text{MW} + 290\,\text{MW}}{500\,\text{MW}} \\
 &= 0.880 \\
-P_{2,2} &= P_1 - (P_\text{e} + P_\text{dh}) \\
+P_\text{h} &= P_\text{o} - (P_\text{e} + P_\text{dh}) \\
 &= 500\,\text{MW} - 440\,\text{MW} \\
 &= 60\,\text{MW}
 \end{aligned}
@@ -186,9 +218,9 @@ P_{2,2} &= P_1 - (P_\text{e} + P_\text{dh}) \\
 
 <!-- vaihe -->
 
-**Result.** With electricity production alone the efficiency is $\eta_1 = 0.380 = 38.0\,\%$ and $310\,\text{MW}$ of waste heat is transferred to the environment, most of it through the condenser to the sea.
+**Result.** With electricity production alone the efficiency is $\eta_\text{e} = 0.380 = 38.0\,\%$ and $310\,\text{MW}$ of waste heat is transferred to the environment, most of it through the condenser to the sea.
 
-In combined production the overall efficiency is $\eta_2 = 0.880 = 88.0\,\%$ and there is only $60\,\text{MW}$ of waste heat. The powers are given in whole megawatts, so the differences $310\,\text{MW}$ and $60\,\text{MW}$ are known to the nearest megawatt.
+In combined production the overall efficiency is $\eta_\text{tot} = 0.880 = 88.0\,\%$ and there is only $60\,\text{MW}$ of waste heat. The powers are given in whole megawatts, so the differences $310\,\text{MW}$ and $60\,\text{MW}$ are known to the nearest megawatt.
 
 The efficiencies are quotients, so they have as many figures as the least precise power: $190\,\text{MW}$, $150\,\text{MW}$, $290\,\text{MW}$ and $500\,\text{MW}$ all have three figures, so the efficiencies are given with three figures.
 

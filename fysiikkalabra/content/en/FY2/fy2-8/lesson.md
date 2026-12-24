@@ -121,7 +121,7 @@ For comparison, methane and other greenhouse gases are converted into carbon dio
 ### Emissions are not the only criterion
 Besides the effect on the climate, ways of producing energy are weighed by land use, transport, waste and safety:
 
-- **Coal and natural gas:** the largest emissions. The fuels are mined and transported by ship, train or pipeline, and the flue gases also contain other pollutants.
+- **Coal and natural gas:** the largest emissions. Coal is mined and natural gas is extracted by drilling. The fuels are transported by ship, train or pipeline, and the flue gases also contain other pollutants.
 - **Biomass:** takes up forest and field area. Biomass is bulky and its energy content per unit mass is small, so it is not worth transporting far.
 - **Solar and wind power:** need a lot of area per unit of energy produced, and wind power affects the landscape and birds. Production depends on the weather, so regulating power or storage is needed.
 - **Hydropower:** dams and reservoirs change the river environment and block the passage of fish, but production can be regulated.

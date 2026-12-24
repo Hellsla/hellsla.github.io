@@ -56,7 +56,7 @@ a["virhe-wrong"] = 2.0 * 0.50                           # his v = fλ = 2,0 Hz �
 v_s = 2.5 * 0.60                                        # v = fλ = 1,5 m/s
 a["siirto-v"] = v_s
 a["siirto"] = 6.0 / v_s                                 # t = s/v = 4,0 s
-a["siirto-mist-lf"] = 6.0 / (0.60 / 2.5)                # v = λ/f = 0,24 m/s -> 25 s
+a["siirto-mist-lf"] = 6.0 / (0.60 / 2.5)                # v = λ/f = 0,24 m·s -> 25 s
 a["siirto-mist-fl"] = 6.0 * 2.5 * 0.60                  # t = s·f·λ = 9,0
 # tarkistus 2: snapshot figure valokuva, crests at 0,5, 2,0 and 3,5 m: λ = 1,5 m; f = 1,8 Hz
 lam_c = 2.0 - 0.5

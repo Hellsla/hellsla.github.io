@@ -1,23 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 8f7846df7039553c
+CONTENT-HASH: a18c7eb1f31009aa
+
+Delta-katselmointi 2026-12-23 (s8 a:n voimakuvio, d93cbbe5 → 102a33da); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei estäviä.
 
 ## Polish
-- s4 c Järkevyys: the line power is 114 W and the devices receive 3,17 kW. That is about 3,6 %, so "noin $4\,\%$" fits better than "noin $3\,\%$".
-- s3 d: with the unrounded $f_1 = 65{,}50\,\text{Hz}$ the overtones are 196 Hz and 327 Hz. The solution gives 197 Hz and 328 Hz, which come from the rounded chain.
-- s1 Hyväksytään myös d: the accepted answer is 3,12 MJ "kun tarkkuus perustellaan veden lämpökapasiteetilla". But 1,2 l has only two significant figures, so a third figure cannot be justified that way.
-- s9 f Periaate: "ytimen sidosenergiaa vapautuu" is loose. The energy released equals the increase in the total binding energy of the products. The model answer ("vapautuu energiaa") is fine.
-- answers.py, Osa I item 1: the stale line `12.40 * 3.1` (38 cm²) should be the item's 14,62 · 6,8 = 99 cm². Students do not see it.
+- Ei huomautettavaa.
 
 ## Checked
-- Time plan: 25 + 60 + 4·35 + 2·55 + 25 = 360 min. Osa I gets 60/10 = 6 min per item, which matches "kuusi minuuttia". The same numbers appear in the unit.md bullets, the aria-label of the plan figure, teacher.md (fi, en and fi-easy) and `PLAN` in figures.py. The figure is to scale at 560 px per 360 min: the block edges at 39 px, 152 px and 370 px, the Osa II dividers at 206,5 px, 261 px and 315,5 px, and the leader lines at X(12,5) and X(347,5) all match. The support version is 25 + 60 + 70 + 55 = 210 min ≈ 3,5 h, and 20 + 30 + 20 = 70 p.
-- The new Rakenne sentence (in the real exam Osa II has 7 tasks and you choose 4; here 8) agrees with the table, unit.json, teacher.md, the koetila setting "Osa II 4 of 7" and the en and fi-easy versions. 20 + 60 + 40 = 120 p.
-- I wrote one script with my own formulas that recomputes all 30 answers in tasks.json. Every relative difference is 0,4 % or less. Every rounded value in the solutions is within its tolerance.
-- The same script recomputes every intermediate value in the solutions and the Osa I answers and mistake values (99 cm², 11 %, 1,07, 0,497 s, 35,3 Ω, 3,06 eV).
-- Points: 8 · 15 + 3 · 20 = 180. Every part's criteria add up to its points.
-- Physics checked: the direction of static friction, $a_\text{max} = \mu_0 g$ independent of mass, the open and stopped pipe, Lenz's law and induction, the critical angle and the net force from hydrostatic pressure, the C-14 decay, and the drag model (v² through the origin).
-- The fits: s9 residuals are under 0,5 °C, and s10 gives $m_\text{j} \approx m_\text{s}/3$.
-- Significant figures and their reasons are correct. Scope is FY1–FY8. The hash is the same at the start and the end.
-- teacher.md, 75-minute lessons: session (1) is 25 + 8·6 = 73 min and session (4) is 55 + 2·6 = 67 min, both within 75 min; 8 + 2 = 10 Osa I items, and the earlier 85-minute concern is resolved. The hash changed only by this line.
+- s8 a, voimakuvio katsottu (360 ja 1280 px): kohteena vain pino; paino keskipisteestä alas, ilmanvastus liikettä vastaan ylös, tulee ulkoa ja kärki koskettaa pinon alareunaa. Ei muita voimia eikä vastavoimaparia; v (sininen) ja a (oranssi) ovat kappaleen vieressä, eivät voimina.
+- s8 a, pituudet laskettu itse: G = 4 · 1,20 g · 9,81 m/s² = 47,1 mN (122 yksikköä). Vasemmalla v = 1,00 m/s ja 0,0107 kg/m antavat 10,7 mN (28 yksikköä), joten a = 7,6 m/s² alas; oikealla F_v = G (122 yksikköä) ja a = 0. SVG:n nuolet ovat näiden mukaiset, nopeusnuolet suhteessa 1,00 : 2,08.
+- s8 a: kuva, tekstivastine, mallivastaus ja neljä pisteytyskriteeriä sanovat saman; merkinnät G ja F_v ovat samat kuin tekstissä, ja arvo sopii b-kohdan 47,1 mN:iin.
+- Aiemmin tarkistettu: s9 b: oma sovite 17,11 °C/km ja 6,67 °C antaa pisteissä 0,75 ja 2,75 km 19,5 ja 53,7 °C; 34,2 °C / 2,00 km = 17,1 °C/km. c-kohdan 109,4 °C ≈ 110 °C ennallaan. Järkevyys: 17,1 on hieman yli välin 12–16, kuten teksti sanoo (väli on toimeksiannon mukaan opettajan hyväksymä; GTK:n lähdettä ei avattu).
+- Aiemmin tarkistettu: s10 b: oma sovite 1,578 s²/kg ja 0,0324 s² antaa 0,269 ja 0,900 s²; 0,631 / 0,400 ≈ 1,578 ja 4π²/1,578 = 25,02 ≈ 25,0 N/m. c: 0,0324 / 1,578 = 20,5 g ≈ 21 g; ”kuinka monta grammaa” kysyy samaa kuin vastaus ja pisteytys.
+- Aiemmin tarkistettu: Kuvat s9 ja s10 katsottu suomenkielisestä kuva-arkista (360 ja 1280 px): ympyrät ovat suoralla mittauspisteiden välissä, leikkauspisteet 6,7 °C ja 0,032 s² oranssilla. Vanhoja lukupisteitä ei ole jäljellä.
+- Aiemmin tarkistettu: s11 b, kuva katsottu: katkoviivat on katkaistu lukujen 10 ja 30 kohdalta, ja ne yhdistävät yhä samat hetket. B:n huipuissa e = 0, ja B:n laskevissa nollakohdissa (10 ja 30 ms) e on suurin, kuten e = −ΔΦ/Δt vaatii.
+- Aiemmin tarkistettu: Pisteet: 4 · 2 + 3 · 2 + 3 · 2 = 20 ja 20 + 4 · 15 + 2 · 20 = 120. Vain merkintä muuttui.

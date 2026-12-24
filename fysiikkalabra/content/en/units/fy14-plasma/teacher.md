@@ -5,7 +5,7 @@
 - **12–30 min, Investigate.** Pairs: the plasma-or-not sorting task, the data table and its ratio question, then the comparison with the word bank and sentence starters (one student speaks, the other writes, then both write their own version).
 - **30–45 min, Theory summary.** Read *What is a plasma?* and *Plasma in nature* together; the vocabulary match; then the key idea and the triple product; back to the predictions.
 - **45–60 min, Apply.** The worked example step by step on the board; the confinement-time task individually. The error-spotting task and the misconception text follow.
-- **60–75 min, Check your understanding.** Three checks individually, the explanation to a friend (sentence starters above it), the summary and the French corner in pairs.
+- **60–75 min, Check your understanding.** Three checks individually, the headline task (sentence starters above it), the summary and the French corner in pairs.
 
 ## Organisation and preparation
 - One device per student is best (predictions and written answers are kept per device); pairs share the discussion.
@@ -17,7 +17,7 @@
 - **Running out of time:** set the French corner and check 3 as homework; in Investigate, skip the written comparison and keep only the oral pair discussion.
 
 ## Assessment
-- Written answers are self-assessed against the criteria shown after the student has written something. For a grade, use the same criteria: the comparison names a similarity and two differences with numbers and links pressure to both density and temperature; the explanation separates temperature from power and pressure, says why a reactor must be hotter than the Sun and why the wall does not melt.
+- Written answers are self-assessed against the criteria shown after the student has written something. For a grade, use the same criteria: the comparison names a similarity and two differences with numbers and links pressure to both density and temperature; the headline judgement separates the temperature of the plasma from the load on the walls, uses $p = nkT$ with a number to show that the plasma is thin and at low pressure, and says that magnetic fields keep the plasma away from the walls.
 - Language: correct use of at least three key words (ion, ionisation, plasma, density, pressure, confinement time) and at least one linking word (whereas, because, both … and …).
 
 ## Common difficulties

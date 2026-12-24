@@ -1,21 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4ad3f525c5c3781f
-SCOPE: delta added-exercise from 093bce03ecb85ed2 base 7c23a78e2fbb
+CONTENT-HASH: 33a62c5a406d1dbf
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- fy3-6-L1-10: $Q = cm\Delta T$ is used with water that does not change state. The Periaate states that condition, as the guardrail asks. $\Delta T$ is the celsius difference, $28\,\text{K}$.
-- Recomputed: $4182\cdot150\cdot28 = 1{,}756\cdot10^{7}\,\text{J}$, which is the decade $10^{7}$. The extremes ($120\,\textsf{l}$ and $24\,\text{K}$; $180\,\textsf{l}$ and $32\,\text{K}$) give $1{,}20\cdot10^{7}$ and $2{,}41\cdot10^{7}\,\text{J}$, so the decade stays the same.
-- Distractors recomputed, each really wrong, with its error named correctly:
-  - $1{,}5\,\text{kg}$ gives $1{,}8\cdot10^{5}\,\text{J}$
-  - $15\,\textsf{l}$ gives $1{,}8\cdot10^{6}\,\text{J}$
-  - using $311\,\text{K}$ as $\Delta T$ gives $1{,}95\cdot10^{8}\,\text{J}$
-  - Exactly one option is correct.
-- The Järkevyys holds: $17{,}6\,\text{MJ} = 4{,}9\,\text{kWh}$, and $3\,\text{kW}$ takes $1{,}6\,\text{h}$.
-- The task gives $c = 4{,}182\,\text{kJ/(kg·K)}$ (MAFY) and the lesson uses 4190. That is a P9 small difference, not a contradiction.
-- The litre-to-kilogram step is stated in the task.
-- answers.py: the asserts match my own decade computation.
-- The hash was the same at the start and the end.
+- Delta review: principles of L2-01 and L2-02 and the exercises.json change (tolerance of L3-04 from 0,04 to 0,02); other tasks not re-read.
+- L2-01 and L2-02: the no-loss conditions are assumptions the task texts state; they now justify the energy balance, not conservation itself. Correct.
+- Recomputed: L2-01 77,6 °C (78); L2-02 900 J/(kg·K).
+- L3-04 c): 200 W − 4190 · 0,50 · 6,8 / 120 W = 81,3 W; the answer 81 W with tolerance 2 % accepts the unrounded value.
+- Hash the same at the start and the end.

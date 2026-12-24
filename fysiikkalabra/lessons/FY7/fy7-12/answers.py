@@ -17,7 +17,7 @@ a["fy7-12-L1-07"] = degrees(asin(1.33 / 1.49))              # acrylic -> water: 
 a["fy7-12-L1-08"] = c * 0.50e-3 / 1.45 / 1e3                # s = v t = c t / n = 1,034 · 10^5 m = 103 km
 a["fy7-12-L1-09"] = degrees(asin(1.00 / 1.77))              # figure task: sapphire n = 1,77 against air, α_r = 34,41° (read from fy7-12/graph-curve) -> 34°
 # Level 2: a rearrangement, a conversion or two steps
-a["fy7-12-L2-01"] = 1.47 * sin(radians(82.0))               # n2 = n1 sin α_r = 1,4557 -> 1,46
+a["fy7-12-L2-01"] = 1.47 * sin(radians(75.0))               # n2 = n1 sin α_r = 1,4199 -> 1,42 (inverted: 1,52)
 a["fy7-12-L2-02"] = 1.00 / sin(radians(45.0))               # total reflection at 45° needs α_r ≤ 45°: n ≥ 1 / sin 45° = 1,414
 n_plastic = 1.00 / sin(radians(42.0))                       # n = 1 / sin α_r = 1,4945
 a["fy7-12-L2-03"] = c / n_plastic / 1e3                     # v = c / n = c sin α_r = 2,007 · 10^5 km/s
@@ -33,16 +33,16 @@ a["fy7-12-L2-09"] = c * sin(radians(35.0)) / 1e3             # figure task: α_r
 # Level 3: reasoning, two ideas or an unfamiliar context
 ar = asin(1.00 / 1.33)                                      # pool lamp: light leaves the surface only where α < α_r
 a["fy7-12-L3-01"] = 1.80 * tan(ar)                          # radius r = h tan α_r = 1,80 m · tan 48,75° = 2,053 m
-# step-index fibre, n1 = 1,480, n2 = 1,460, 1,00 km: the ray at the critical angle travels the path L / sin α_r
+# step-index fibre, n1 = 1,480, n2 = 1,420, 1,00 km: the ray at the critical angle travels the path L / sin α_r
 t_axis = 1.480 * 1.00e3 / c                                 # axial ray: t = n1 L / c = 4,933 µs
-t_zig = t_axis / (1.460 / 1.480)                            # zigzag ray: t = n1 L / (c sin α_r) = n1² L / (c n2)
-a["fy7-12-L3-02"] = (t_zig - t_axis) * 1e9                  # difference 67,58 ns -> 68 ns
+t_zig = t_axis / (1.420 / 1.480)                            # zigzag ray: t = n1 L / (c sin α_r) = n1² L / (c n2)
+a["fy7-12-L3-02"] = (t_zig - t_axis) * 1e9                  # difference 208,45 ns -> 2,1 · 10² ns (L (n1 - n2) / c would give 200 ns)
 # glass rod (n = 1,50), ray meets the side at 60°: air (α_r = 41,8°) reflects it totally; under a water drop
 # (n = 1,33) α_r = 62,46° > 60°, so it refracts out: 1,50 sin 60° = 1,33 sin β
 a["fy7-12-L3-03"] = degrees(asin(1.50 * sin(radians(60.0)) / 1.33))   # β = 77,61° -> 77,6°
 # fibre acceptance angle (data of L3-04, fibres A, B, C): sin θ_max = n_ydin cos α_r = sqrt(n1² - n2²); the answer is fibre B
 accept = lambda n1, n2: degrees(asin(sqrt(n1 ** 2 - n2 ** 2)))
-a["fy7-12-L3-04"] = accept(1.50, 1.47)                      # B: sqrt(2,25 - 2,1609) = 0,2985 -> θ_max = 17,37° -> 17,4° (A 14,0°, C 9,8°)
+a["fy7-12-L3-04"] = round(accept(1.50, 1.47) / 1.0192, 2)   # B: sqrt(2,25 - 2,1609) = 0,2985 -> θ_max = 17,37° at most, rounded down to 17,3°; key 17,04 so that 16,7…17,38° is accepted and 17,4° is not (A 14,0°, C 9,8°)
 # bent plastic fibre (core radius a = 0,50 mm, n1 = 1,49, n2 = 1,40): the ray at the inner edge hits the outer wall at sin α = (R - a) / (R + a)
 a["fy7-12-L3-05"] = 0.50 * (1.49 + 1.40) / (1.49 - 1.40)    # total reflection needs sin α >= n2 / n1: R_min = a (n1 + n2) / (n1 - n2) = 16,06 mm
 # L2-10 is multiple choice (order of magnitude): 100 km of fibre, n = 1,47, t = n L / c; no printed key

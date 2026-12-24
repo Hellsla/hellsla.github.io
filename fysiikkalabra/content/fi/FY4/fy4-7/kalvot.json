@@ -78,7 +78,8 @@
      "main": true
     },
     {
-     "p": "Summa pysyy samana, kun kitkaa ja ilmanvastusta ei ole eikä kappaletta työnnetä tai vedetä."
+     "p": "Summa pysyy samana, kun kitkaa ja ilmanvastusta ei ole eikä kappaletta työnnetä tai vedetä.",
+     "f": "summa"
     }
    ],
    "right": [
@@ -264,7 +265,7 @@
      "p": "**Kitka** ei ole konservatiivinen: liike-energia muuttuu sisäenergiaksi eikä palaa. Kitkaan ei liity potentiaalienergiaa."
     }
    ],
-   "notes": "Muita konservatiivisia: sähkövarausten välinen voima. Myös ilmanvastus ei ole konservatiivinen."
+   "notes": "Muita konservatiivisia: sähkövarausten välinen voima. Ilmanvastuskaan ei ole konservatiivinen."
   },
   {
    "type": "tilanne",

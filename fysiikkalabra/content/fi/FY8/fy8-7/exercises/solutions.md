@@ -173,7 +173,7 @@ $$
 ## fy8-7-L3-01
 **Annettu:** kromi-ionien määrä $N = 1{,}0 \cdot 10^{19}$, pumppausvalon aallonpituus $\lambda = 550\,\text{nm}$, yksi pumppausfotoni nostaa yhden ionin ylemmälle lasertasolle, lasersiirtymä päättyy perustilaan, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$
 **Kysytty:** pienin absorboituva pumppausenergia $E$ jouleina
-**Periaate:** Populaatioinversiossa ylemmällä lasertasolla on enemmän ioneja kuin alemmalla. Koska alempi lasertaso on perustila, ylemmälle tasolle on nostettava yli puolet ioneista, eli vähintään $\tfrac{N}{2}$, ja kukin tarvitsee yhden pumppausfotonin. Oletuksen mukaan ionit eivät purkaudu kesken pumppauksen.
+**Periaate:** Populaatioinversiossa ylemmällä lasertasolla on enemmän ioneja kuin alemmalla. Koska alempi lasertaso on perustila, ylemmälle tasolle on nostettava yli puolet ioneista, joten raja-arvo on $\tfrac{N}{2}$, ja kukin tarvitsee yhden pumppausfotonin. Oletuksen mukaan ionit eivät purkaudu kesken pumppauksen.
 **Kaava:** $$\begin{aligned} E &= \dfrac{N}{2} \cdot hf \\
 f &= \dfrac{c}{\lambda} \\
 E &= \dfrac{N}{2} \cdot \dfrac{hc}{\lambda}
@@ -181,7 +181,7 @@ E &= \dfrac{N}{2} \cdot \dfrac{hc}{\lambda}
 $$
 **Muunnokset:** $\lambda = 550\,\text{nm} = 550 \cdot 10^{-9}\,\text{m}$.
 **Sijoitus:** $E = \dfrac{1{,}0 \cdot 10^{19}}{2} \cdot \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 5{,}0 \cdot 10^{18} \cdot 3{,}6118 \cdot 10^{-19}\,\text{J} = 1{,}8059\,\text{J}$
-**Vastaus:** $1{,}8\,\text{J}$, kaksi merkitsevää numeroa kuten ionien määrässä $1{,}0 \cdot 10^{19}$; inversio vaatii hieman tätä enemmän.
+**Vastaus:** vähintään $1{,}9\,\text{J}$, kaksi merkitsevää numeroa kuten ionien määrässä $1{,}0 \cdot 10^{19}$. Raja $1{,}81\,\text{J}$ pyöristetään ylöspäin, koska pienempi energia ei riitä inversioon.
 **Järkevyys:** Arvio on alaraja: todellisuudessa ionit purkautuvat jo pumppauksen aikana ja salamalampun valosta vain pieni osa absorboituu, joten lampun on tuotettava paljon enemmän energiaa. Tästä syystä kolmitasoinen rubiinilaser tarvitsee voimakkaan salamalampun. Yksi pumppausfotoni, $3{,}6 \cdot 10^{-19}\,\text{J}$ eli $2{,}25\,\text{eV}$, on vihreää valoa, kuten pitää.
 
 ## fy8-7-L3-02
@@ -377,7 +377,7 @@ P_\text{pak} &= 8{,}080 \cdot 10^{19}\,\tfrac{1}{\text{s}} \\
 \end{aligned}
 $$, eli noin $29\,\%$ lämpötehosta.
 
-d) Energiahyötysuhde on $\tfrac{15{,}0\,\text{W}}{20{,}0\,\text{W}} = 0{,}750 = 75{,}0\,\%$, joten se on pienempi kuin $\eta_\text{q} = 82{,}2\,\%$. Syy on, että jokaisen laserfotonin energia on pienempi kuin pumppausfotonin: energioiden suhde on $\eta_\text{q}$ kerrottuna fotonin energioiden suhteella $\tfrac{976}{1070} = 0{,}912$, ja $0{,}8222 \cdot 0{,}912 = 0{,}750$. Pumppausfotonin ja laserfotonin energioiden erotus jää aineeseen sisäenergiaksi, vaikka jokainen pumppausfotoni tuottaisi laserfotonin.
+d) Energiahyötysuhde on $\tfrac{15{,}0\,\text{W}}{20{,}0\,\text{W}} = 0{,}750 = 75{,}0\,\%$, joten se on pienempi kuin $\eta_\text{q} = 82{,}2\,\%$. Syy on, että jokaisen laserfotonin energia on pienempi kuin pumppausfotonin: energiahyötysuhde on $\eta_\text{q}$ kerrottuna fotonien energioiden suhteella $\tfrac{976}{1070} = 0{,}912$, ja $0{,}8222 \cdot 0{,}912 = 0{,}750$. Pumppausfotonin ja laserfotonin energioiden erotus jää aineeseen sisäenergiaksi, vaikka jokainen pumppausfotoni tuottaisi laserfotonin.
 
 **Vastaus:** $82{,}2\,\%$, kolme merkitsevää numeroa kuten tehossa $20{,}0\,\text{W}$. Lämpöteho $5{,}0\,\text{W}$ ja sen pakollinen osa $1{,}4\,\text{W}$ eivät kuulu vastauslaatikkoon.
 **Järkevyys:** Kvanttihyötysuhde on alle $100\,\%$, koska laserfotoneja ei synny enempää kuin pumppausfotoneja. Energiahyötysuhteen yläraja on $\tfrac{976}{1070} = 91{,}2\,\%$, ja todellinen $75{,}0\,\%$ on sen alla, kuten pitää. Pakollinen lämpö $1{,}44\,\text{W}$ on pienempi kuin koko lämpöteho $5{,}0\,\text{W}$, kuten pitää.

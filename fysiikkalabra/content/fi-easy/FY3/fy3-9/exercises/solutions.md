@@ -179,7 +179,7 @@ p &= kT \\
 **Kuvaajan lukeminen:** Taulukosta lasketaan jokaisen rivin tulo $pV$. Kohtaan b) valitaan ensimmäinen rivi $(10{,}0\,\text{ml};\ 200\,\text{kPa})$ ja viimeinen rivi $(40{,}0\,\text{ml};\ 57{,}1\,\text{kPa})$.
 **Mallivastaus a):** Tulot ovat $pV = 2000$; $2180$; $2250$; $2284\,\text{kPa}\cdot\text{ml}$. Ne kasvavat tilavuuden mukana. Ilmaa on nimittäin aina $V_\text{h}$ enemmän kuin asteikolta luetaan. Kun $V$ on pieni, tämä lisätilavuus on suuri osa kokonaistilavuudesta. Silloin tulo $pV$ jää todellista pienemmäksi.
 
-Kun $V$ on suuri, osuus on pienempi ja tulo on lähempänä todellista arvoa. Virhe on systemaattinen. Se on joka mittauksessa samaan suuntaan ja yhtä suuri, joten se ei vaihtele satunnaisesti. Mittausten toistaminen ei poistaisi sitä. Virhe korjataan ottamalla letkun tilavuus huomioon.
+Kun $V$ on suuri, osuus on pienempi ja tulo on lähempänä todellista arvoa. Virhe on systemaattinen. Se on joka mittauksessa samaan suuntaan, ja puuttuva tilavuus on aina sama, joten virhe ei vaihtele satunnaisesti. Mittausten toistaminen ei poistaisi sitä. Virhe korjataan ottamalla letkun tilavuus huomioon.
 **Kaava:** $$\begin{aligned} p_1 (V_1 + V_\text{h}) &= p_4 (V_4 + V_\text{h}) \\ p_1 V_1 + p_1 V_\text{h} &= p_4 V_4 + p_4 V_\text{h} \\ p_1 V_\text{h} - p_4 V_\text{h} &= p_4 V_4 - p_1 V_1 \\ V_\text{h}\,(p_1 - p_4) &= p_4 V_4 - p_1 V_1 \\ V_\text{h} &= \dfrac{p_4 V_4 - p_1 V_1}{p_1 - p_4} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Kilopascalit ja millilitrat ovat samoja yhtälön molemmilla puolilla. Tulos tulee millilitroina.
 **Sijoitus:** Tulot ovat $p_4 V_4 = 57{,}1\,\text{kPa} \cdot 40{,}0\,\text{ml} = 2284\,\text{kPa}\cdot\text{ml}$ ja $p_1 V_1 = 200\,\text{kPa} \cdot 10{,}0\,\text{ml} = 2000\,\text{kPa}\cdot\text{ml}$. Paine-ero on $p_1 - p_4 = 142{,}9\,\text{kPa}$.
@@ -216,7 +216,7 @@ $$\begin{aligned}
 &= -276{,}1\,{}^\circ\text{C}
 \end{aligned}$$
 
-**Vastaus:** $\theta_0 \approx -276\,{}^\circ\text{C}$, kolme merkitsevää numeroa kuten paineissa. Kuvaajalta lukeminen ja jatkaminen ovat arvioita, joten hyväksytään $\pm 3\,\%$.
+**Vastaus:** $\theta_0 \approx -276\,{}^\circ\text{C}$, kolme merkitsevää numeroa. Tarkkuutta rajoittavat kuvaajan lukeminen ja suoran jatkaminen. Siksi hyväksytään $\pm 3\,\%$.
 **Järkevyys:** Kun $\theta = -276\,{}^\circ\text{C}$, paine on $$\begin{aligned} &100{,}1\,\text{kPa} \\ &+ 0{,}3625\,\tfrac{\text{kPa}}{\text{K}} \cdot (-276{,}1\,\text{K}) \\ &\approx 0\,\text{kPa} \end{aligned}$$. Tulos on lähellä tunnettua arvoa $-273{,}15\,{}^\circ\text{C}$. Jos tulokseksi tulisi esimerkiksi $-100\,{}^\circ\text{C}$ tai $-500\,{}^\circ\text{C}$, kulmakerroin olisi luettu väärin.
 
 ## fy3-9-L3-04
@@ -245,7 +245,7 @@ T_2 &= \dfrac{293{,}15\,\text{K} \cdot 481\,\text{kPa}}{404\,\text{kPa}} \\
 \end{aligned}$$
 
 joten $\theta_2 = (349{,}0 - 273{,}15)\,{}^\circ\text{C} = 75{,}9\,{}^\circ\text{C}$.
-**Vastaus:** $\theta_2 \approx 76\,{}^\circ\text{C}$, kokonaisina celsiusasteina. Paine $481\,\text{kPa}$ on kolmen numeron arvo. Alkulämpötila $20{,}0\,{}^\circ\text{C}$ rajoittaa tuloksen kokonaisiin asteisiin.
+**Vastaus:** $\theta_2 \approx 76\,{}^\circ\text{C}$, kokonaisina celsiusasteina. Paine $481\,\text{kPa}$ on kolmen numeron arvo. Tulos ilmoitetaan kokonaisina asteina.
 **Järkevyys:** Lämpötila nousee noin $56\,\text{K}$, kun puristus on nopea ja tilavuus pienenee neljäsosaan. Pyöräpumppu lämpenee pumpatessa, joten suuruusluokka on järkevä. Tarkistus: kun kaasu jäähtyy takaisin lämpötilaan $293{,}15\,\text{K}$ vakiotilavuudessa, paine on $481\,\text{kPa} \cdot \dfrac{293{,}15}{349{,}0} \approx 404\,\text{kPa}$. Se on sama kuin Boylen lain antama paine. Paineiden suhde $481 : 404 \approx 1{,}19$ on sama kuin kelvinlämpötilojen suhde $349{,}0 : 293{,}15 \approx 1{,}19$.
 
 ## fy3-9-L3-05

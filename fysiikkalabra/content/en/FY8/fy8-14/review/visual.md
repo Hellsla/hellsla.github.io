@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 75c7f25401f27e18
+CONTENT-HASH: bc68d2c8b2b3390b
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390 canvas — the y-axis tick "−15" sits on the detector ring, so its minus sign is faint (not from this delta) — shift the image panel and its ticks a few px right.
-- [Minor] lang sims.fy8-14.lukemat, two tumours — the share now counts lines through either tumour; "lines through the tumour" could say "lines through a tumour".
-- [Minor] lesson.md, after the layered-attenuation formula — "the radiation entering the beam" is awkward (not from this delta) — "the radiation that enters".
+- [Minor] simulation at 360 px (not changed by this delta) — the y-axis tick "−15" overlaps the detector ring, its "1" drawn on the ring — move the image panel a little right or shrink the ring on narrow screens.
+- [Minor] figure sadehoito — for science: the beams are wider than the tumour, so they also overlap just around it, while the description says they intersect only at the tumour.
 
 ## Checked
-- Delta: share of lines counted for both tumours, americium half-life 433 a, PET ratio 150 000–300 000.
-- fy8-14-sim-390, sim-t100-390, sim-t100-1280: controls and readout intact, units LaTeX, nothing overflows. The captures show one tumour only; the two-tumour change alters a number, not the layout.
-- theory-1280: the smoke-detector paragraph and the PET ratio sentence render cleanly with the range dash and thin-space thousands.
-- Captures match the current content hash (shots/stamp.txt). Other captures not opened; the diff does not touch them.
+- Delta: radiotherapy picture with the narrower body outline (compared with the previous picture) and the simulation after the sim.js change.
+- Opened sade-1280, sade-360, sim-360 (with a crop) and sim-1280 (preview page, idle state).
+- All five sources are now outside the body; leader lines and dose labels are clear; no KaTeX errors or horizontal overflow.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish (English text) 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

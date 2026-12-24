@@ -58,7 +58,7 @@
   {
    "type": "tilanne",
    "id": "omena",
-   "title": "Maa vetää omenaa",
+   "title": "Miksi omena putoaa?",
    "box": "Ajattele",
    "left": [
     {
@@ -172,7 +172,7 @@
    "cols": "c64",
    "left": [
     {
-     "fig": "fy3-1/force-extension",
+     "fig": "kalvo/force-ext",
      "f": false,
      "crop": "20 5 560 325"
     }
@@ -183,7 +183,8 @@
      "f": false
     },
     {
-     "p": "Suora origon kautta: venymä on **suoraan verrannollinen** voimaan."
+     "p": "Suora origon kautta: venymä on **suoraan verrannollinen** voimaan.",
+     "f": "g1"
     },
     {
      "p": "Kuinka paljon tämä jousi venyy, kun voima on $7{,}5\\,\\text{N}$?"
@@ -271,12 +272,12 @@
       [
        "$m$",
        "massa (kg)"
+      ],
+      [
+       "$g$",
+       "putoamiskiihtyvyys ($\\text{m/s}^2$)"
       ]
      ]
-    },
-    {
-     "p": "$g$ putoamiskiihtyvyys ($\\text{m/s}^2$)",
-     "f": false
     },
     {
      "p": "Maan pinnalla $g = 9{,}81\\,\\text{m/s}^2$."

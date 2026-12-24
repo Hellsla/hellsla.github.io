@@ -51,7 +51,7 @@
         "after": "exp-1",
         "min": 2
       },
-      "prompt": "A cart of mass $1.0\\,\\text{kg}$ travels at $2.0\\,\\text{m/s}$ and stops against a bumper on a wall. First the bumper is hard, then soft. How do the greatest force of the bumper and the impulse the bumper gives the cart change when the bumper is switched to the soft one?",
+      "prompt": "A cart of mass $1.0\\,\\text{kg}$ travels at $2.0\\,\\text{m/s}$ and stops against a bumper on a wall. First the bumper is hard, then soft. Impulse describes the total effect of a force during a collision: the average force times the duration of the collision. How do the greatest force of the bumper and the impulse the bumper gives the cart change when the bumper is switched to the soft one?",
       "choices": [
         {
           "text": "The greatest force decreases, but the impulse stays the same.",

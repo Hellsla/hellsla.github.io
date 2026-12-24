@@ -21,29 +21,7 @@ def _page():
 
 
 def maapallo():
-    """The page's figure with the S ray that meets the outer core ending (with its cross) where it first meets it."""
-    svg = _page().maapallo()
-    cx, cy, R = 214, 196, 166                       # as in figures.py
-    rc = R * 3480 / 6371
-    ex, ey = cx, cy - R
-    x2, y2 = cx - rc / 2, cy + rc * math.sqrt(3) / 2
-    dx, dy = x2 - ex, y2 - ey
-    a, b, c = dx * dx + dy * dy, 2 * ((ex - cx) * dx + (ey - cy) * dy), (ex - cx) ** 2 + (ey - cy) ** 2 - rc * rc
-    t = (-b - math.sqrt(b * b - 4 * a * c)) / (2 * a)
-    hx, hy = ex + t * dx, ey + t * dy
-
-    def move(svg, old, new):
-        tags = [m for m in re.finditer(r"<line [^>]*/>", svg)
-                if all(f'{k}="{n(v)}"' in m[0] for k, v in zip(("x1", "y1", "x2", "y2"), old))]
-        assert len(tags) == 1, (old, len(tags))
-        tag = tags[0][0]
-        for k, v in zip(("x1", "y1", "x2", "y2"), new):
-            tag = re.sub(rf' {k}="[^"]*"', f' {k}="{n(v)}"', tag)
-        return svg[:tags[0].start()] + tag + svg[tags[0].end():]
-
-    svg = move(svg, (ex, ey, x2, y2), (ex, ey, hx, hy))
-    svg = move(svg, (x2 - 8, y2 - 8, x2 + 8, y2 + 8), (hx - 8, hy - 8, hx + 8, hy + 8))
-    return move(svg, (x2 - 8, y2 + 8, x2 + 8, y2 - 8), (hx - 8, hy + 8, hx + 8, hy - 8))
+    return _page().maapallo()
 
 
 def kulkuaika():
@@ -62,7 +40,13 @@ def taajuus():
     svg, k = re.subn(r'<foreignObject x="([\d.]+)" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*\\lambda)',
                      lambda m: f'<foreignObject x="{m[1]}" y="{float(m[2]) + 24:g}"', svg, flags=re.S)
     assert k == 2, k
-    return re.sub(r'viewBox="[^"]*"', 'viewBox="0 0 600 400"', svg, count=1)
+    note = next(m for m in re.finditer(r"<foreignObject.*?</foreignObject>", svg, re.S) if ' width="530"' in m[0])
+    words = re.search(r"\\text\{([^{}]*)\}", note[0])[1].split()          # the scale note: two lines, so that it fits
+    lines = "".join(note[0].replace(" ".join(words), " ".join(part)).replace(' y="373.5"', f' y="{y}"')
+                    for part, y in ((words[:3], 400), (words[3:], 432)))
+    assert ' y="373.5"' in note[0] and len(words) > 3, words
+    svg = svg[:note.start()] + lines + svg[note.end():]
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="0 0 600 466"', svg, count=1)
 
 
 def title():
@@ -102,11 +86,11 @@ def opt10():
 
 
 def opt5():
-    return _opt("kal-o5", r"5{,}0\,\text{cm}", 160)
+    return _opt("kal-o5", r"5{,}0\,\text{cm}", 140)
 
 
 def opt25():
-    return _opt("kal-o25", r"2{,}5\,\text{cm}", 80)
+    return _opt("kal-o25", r"2{,}5\,\text{cm}", 70)
 
 
 def optf():
@@ -185,18 +169,21 @@ def quake():
     f.arrow(472, 153.4, 500, 142, HEAT, 5, 22)          # the head lies on the same straight line
     f.tex(260, 176, r"\text{P}", "middle", INK, 46)
     f.tex(340, 262, r"\text{S}", "middle", HEAT, 46)
-    f.tex(90, 345, r"\text{järistys}", "middle", INK, 40, 200)
+    f.tex(108, 345, r"\text{järistys}", "middle", INK, 40, 200)
     f.tex(430, 345, r"d = \,?", "middle", INK, 46, 200)
     return f.svg()
 
 
 def summary():
     f = Fig("kal-summary", 480, "Vertailu: ultraäänessä yksi aalto kulkee rajapintaan ja takaisin; maanjäristyksessä kaksi aaltoa kulkee saman matkan yhteen suuntaan.", size=38)
+    f.add('<g class="f" data-f="kaiku">')   # each half appears with its text
     f.tex(20, 34, r"\text{kaiku: edestakaisin}", "start", INK, 40, 500)
     probe(f, 20, 90, 80, 60)
     f.line(540, 70, 540, 200, INK, 7)
     f.arrow(112, 112, 528, 112, COLD, 6, 22)
     f.arrow(528, 160, 112, 160, COLD, 4, 20)
+    f.add("</g>")
+    f.add('<g class="f" data-f="jarist">')
     f.line(20, 235, 580, 235, RULE, 3)
     f.tex(20, 280, r"\text{järistys: kaksi aaltoa}", "start", INK, 40, 500)
     f.path(" ".join(("M" if k == 0 else "L") + f"{n(50 + (30 if k % 2 == 0 else 13) * math.sin(k * math.pi / 8))},{n(390 - (30 if k % 2 == 0 else 13) * math.cos(k * math.pi / 8))}" for k in range(16)) + " Z", HEAT, INK, 2)
@@ -206,6 +193,7 @@ def summary():
     f.arrow(468, 416, 498, 416, HEAT, 5, 22)
     f.tex(300, 340, r"\text{P}", "middle", INK, 42)
     f.tex(300, 452, r"\text{S}", "middle", HEAT, 42)
+    f.add("</g>")
     return f.svg()
 
 

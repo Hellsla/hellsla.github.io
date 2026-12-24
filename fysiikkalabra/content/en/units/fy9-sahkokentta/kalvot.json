@@ -15,7 +15,7 @@
   {"type": "muistiinpano", "id": "kentta", "title": "Charge, force and field", "cols": "c46",
    "left": [{"math": "F_E = k\\,\\frac{Q_1 Q_2}{r^2}", "main": true},
      {"math": "\\overline{F}_E = Q\\overline{E}", "main": true, "f": "k"},
-     {"symbols": [["$Q$", "charge ($\\text{C}$)"], ["$Q_1$, $Q_2$", "magnitudes of the charges ($\\text{C}$)"], ["$r$", "distance ($\\text{m}$)"], ["$E$", "field strength ($\\text{V/m} = \\text{N/C}$)"]], "f": "k"},
+     {"symbols": [["$Q$", "charge ($\\text{C}$)"], ["$Q_1$, $Q_2$", "charge magnitudes ($\\text{C}$)"], ["$r$", "distance ($\\text{m}$)"], ["$E$", "field strength ($\\text{V/m} = \\text{N/C}$)"]], "f": "k"},
      {"p": "On a **positive** charge the force points along the field, on a **negative** charge against it."}],
    "right": [{"fig": "kalvo/voima", "f": false}]},
 

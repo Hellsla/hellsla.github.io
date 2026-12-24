@@ -44,7 +44,7 @@ When the quantities are in SI units and $r = 1.0\,\text{m}$, the force is $F = 6
 
 So $F \approx 2.4 \cdot 10^{-7}\,\text{N}$.
 
-The number $2.4$ is closer to $1$ than to $10$, so the order of magnitude is $10^{-7}\,\text{N}$, so small that it cannot be noticed.
+The factor $2.4$ is less than $3$, so the order of magnitude is $10^{-7}\,\text{N}$, so small that it cannot be noticed.
 
 The option $10^{-11}\,\text{N}$ arises if the distance is substituted in centimetres ($2.4 \cdot 10^{-11}\,\text{N}$), and $10^{-1}\,\text{N}$ if the masses are substituted in grams ($0.24\,\text{N}$).
 
@@ -132,17 +132,17 @@ The board is at rest, so the sum of the forces is zero and the sum of the moment
 
 The direction of the force from the bolt is obtained from the moment condition about the support B.
 
-<svg data-fig="fy5-k2-fbd" viewBox="0 0 600 440" role="img" aria-label="Model figure: free-body diagram of the diving board. The board is a long horizontal rectangle. From the left end A the force from the bolt F A points down. From the support B, 1.2 metres from the end A, the support force N points up; it is the longest arrow in the figure. From the middle of the board the weight of the board G points down, a short arrow. To the right end of the board the force of the diver&#x27;s feet F h points down from above. The lengths of the arrows are to scale." style="max-width:100%;font-size:24px">
+<svg data-fig="fy5-k2-fbd" viewBox="0 0 600 440" role="img" aria-label="Model figure: free-body diagram of the diving board. The board is a long horizontal rectangle. From the left end A the force from the bolt F A points down. From the support B, 1.2 metres from the end A, the support force N points up; it is the longest arrow in the figure. From the middle of the board the weight of the board G points down, a short arrow. To the right end of the board the force of the diver&#x27;s feet F d points down from above. The lengths of the arrows are to scale." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-koe-fy5-k2-fbd.webp" x="1.2" y="1.2" width="597" height="441.5" preserveAspectRatio="none"/>
   <foreignObject x="317.5" y="287" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <foreignObject x="223.5" y="42" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
   <foreignObject x="81.5" y="391.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{A}$</div></foreignObject>
-  <foreignObject x="483.5" y="192.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{h}$</div></foreignObject>
+  <foreignObject x="483.5" y="192.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{d}$</div></foreignObject>
   <foreignObject x="74" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{A}$</div></foreignObject>
   <foreignObject x="178" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{B}$</div></foreignObject>
 </svg>
 
-**Model answer:** The forces on the board are the weight $\overline{G}$ from the middle of the board downwards, the force of the diver's feet $\overline{F}_\text{h}$ from the tip downwards, the support force $\overline{N}$ of the support from B upwards and the force from the bolt $\overline{F}_\text{A}$ from the rear end A.
+**Model answer:** The forces on the board are the weight $\overline{G}$ from the middle of the board downwards, the force of the diver's feet $\overline{F}_\text{d}$ from the tip downwards, the support force $\overline{N}$ of the support from B upwards and the force from the bolt $\overline{F}_\text{A}$ from the rear end A.
 
 Choose the support B as the point of rotation, so that the support force has no moment.
 
@@ -153,26 +153,26 @@ For the board to stay at rest, the force from the bolt must turn the board in th
 So the bolt pulls the rear end of the board down, and the support force is the sum of all three downward forces, the longest arrow in the figure.
 
 ### b)
-**Given:** $m_\text{l} = 40\,\text{kg}$, $m_\text{h} = 60\,\text{kg}$, length of the board $4.0\,\text{m}$, support B $1.2\,\text{m}$ from the rear end, $g = 9.81\,\text{m/s}^2$
+**Given:** $m_\text{b} = 40\,\text{kg}$, $m_\text{d} = 60\,\text{kg}$, length of the board $4.0\,\text{m}$, support B $1.2\,\text{m}$ from the rear end, $g = 9.81\,\text{m/s}^2$
 **Find:** the force from the bolt $F_\text{A}$ and the support force $N$
-**Principle:** The moment condition about the support B, because the unknown support force does not appear in it. The weight of the board acts at its middle, $2.0\,\text{m}$ from the rear end, that is $r_G = 0.8\,\text{m}$ from the support. The lever arm of the diver's force is $r_\text{h} = 2.8\,\text{m}$ and that of the force from the bolt $r_\text{A} = 1.2\,\text{m}$. The support force is then obtained from the balance of the vertical forces, with up as the positive direction: $N - F_\text{A} - G - F_\text{h} = 0$.
-**Formula:** $$\begin{aligned} \Sigma M_\text{B} &= 0 \\ F_\text{A} r_\text{A} &= G r_G + F_\text{h} r_\text{h} \\ F_\text{A} &= \dfrac{G r_G + F_\text{h} r_\text{h}}{r_\text{A}} \\ \Sigma F_y &= 0 \\ N &= F_\text{A} + G + F_\text{h} \end{aligned}$$
+**Principle:** The moment condition about the support B, because the unknown support force does not appear in it. The weight of the board acts at its middle, $2.0\,\text{m}$ from the rear end, that is $r_G = 0.8\,\text{m}$ from the support. The lever arm of the diver's force is $r_\text{d} = 2.8\,\text{m}$ and that of the force from the bolt $r_\text{A} = 1.2\,\text{m}$. The support force is then obtained from the balance of the vertical forces, with up as the positive direction: $N - F_\text{A} - G - F_\text{d} = 0$.
+**Formula:** $$\begin{aligned} \Sigma M_\text{B} &= 0 \\ F_\text{A} r_\text{A} &= G r_G + F_\text{d} r_\text{d} \\ F_\text{A} &= \dfrac{G r_G + F_\text{d} r_\text{d}}{r_\text{A}} \\ \Sigma F_y &= 0 \\ N &= F_\text{A} + G + F_\text{d} \end{aligned}$$
 **Conversions:** Not needed.
-**Substitution:** $G = 40\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 392.4\,\text{N}$ and $F_\text{h} = 60\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 588.6\,\text{N}$. With the forces in newtons and the lever arms in metres, $F_\text{A} = \dfrac{392.4 \cdot 0.8 + 588.6 \cdot 2.8}{1.2}\,\text{N} \approx 1635\,\text{N}$ and $N = 1635\,\text{N} + 392.4\,\text{N} + 588.6\,\text{N} \approx 2616\,\text{N}$.
+**Substitution:** $G = 40\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 392.4\,\text{N}$ and $F_\text{d} = 60\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 588.6\,\text{N}$. With the forces in newtons and the lever arms in metres, $F_\text{A} = \dfrac{392.4 \cdot 0.8 + 588.6 \cdot 2.8}{1.2}\,\text{N} \approx 1635\,\text{N}$ and $N = 1635\,\text{N} + 392.4\,\text{N} + 588.6\,\text{N} \approx 2616\,\text{N}$.
 **Answer:** The bolt pulls the board down with a force of about $1.6\,\text{kN}$, and the support pushes it up with a force of about $2.6\,\text{kN}$. Two significant figures, as in the masses and lengths.
 **Reasonableness:** The moment condition about the rear end A gives the same support force: $N = \dfrac{392.4 \cdot 2.0 + 588.6 \cdot 4.0}{1.2}\,\text{N} \approx 2616\,\text{N}$. The support force is more than two and a half times the combined weight of the board and the diver, $981\,\text{N}$, because the short rear part of the board acts as a lever that the bolt holds down.
 
 ### c)
-**Given:** $G = 392.4\,\text{N}$, $F_\text{h} = 588.6\,\text{N}$, the centre of mass of the board $r_G = 0.8\,\text{m}$ from the support B on the side of the tip, the support $1.2\,\text{m}$ from the rear end
+**Given:** $G = 392.4\,\text{N}$, $F_\text{d} = 588.6\,\text{N}$, the centre of mass of the board $r_G = 0.8\,\text{m}$ from the support B on the side of the tip, the support $1.2\,\text{m}$ from the rear end
 **Find:** how the force from the bolt changes, and the position of the diver at which $F_\text{A} = 0$
-**Principle:** The moment condition about the support B: $$F_\text{A} \cdot 1.2\,\text{m} = G \cdot 0.8\,\text{m} + F_\text{h} r_\text{h}$$, where $r_\text{h}$ is the distance of the diver from the support on the side of the tip.
+**Principle:** The moment condition about the support B: $$F_\text{A} \cdot 1.2\,\text{m} = G \cdot 0.8\,\text{m} + F_\text{d} r_\text{d}$$, where $r_\text{d}$ is the distance of the diver from the support on the side of the tip.
 
-When the diver walks towards the support, $r_\text{h}$ and therefore also the force from the bolt decrease.
+When the diver walks towards the support, $r_\text{d}$ and therefore also the force from the bolt decrease.
 
-Above the support $r_\text{h} = 0$, but the weight of the board still requires a force from the bolt $392.4 \cdot 0.8 : 1.2\,\text{N} \approx 262\,\text{N}$.
+Above the support $r_\text{d} = 0$, but the weight of the board still requires a force from the bolt $392.4 \cdot 0.8 : 1.2\,\text{N} \approx 262\,\text{N}$.
 
 The force from the bolt is zero only when the diver is behind the support at a distance $x$ such that the diver's moment cancels the moment of the weight of the board.
-**Formula:** $$\begin{aligned} \Sigma M &= 0 \\ F_\text{h} x &= G r_G \\ x &= \dfrac{G r_G}{F_\text{h}} \end{aligned}$$ The distance from the rear end is $1.2\,\text{m} - x$.
+**Formula:** $$\begin{aligned} \Sigma M &= 0 \\ F_\text{d} x &= G r_G \\ x &= \dfrac{G r_G}{F_\text{d}} \end{aligned}$$ The distance from the rear end is $1.2\,\text{m} - x$.
 **Conversions:** Not needed.
 **Substitution:** $x = \dfrac{392.4\,\text{N} \cdot 0.8\,\text{m}}{588.6\,\text{N}} \approx 0.533\,\text{m}$, so the distance from the rear end is $1.2\,\text{m} - 0.533\,\text{m} \approx 0.67\,\text{m}$.
 **Answer:** The force from the bolt decreases as the diver walks towards the support. It is zero when the diver stands between the support and the rear end about $0.67\,\text{m}$ from the rear end, that is about $0.53\,\text{m}$ behind the support.
@@ -181,7 +181,7 @@ The force from the bolt is zero only when the diver is behind the support at a d
 ### d)
 **Given:** depression of the tip $x = 9.0\,\text{cm}$, $m = 60\,\text{kg}$, $g = 9.81\,\text{m/s}^2$, mass of the board negligible
 **Find:** the spring constant $k$ and the period $T$
-**Principle:** When the diver stands at rest at the tip, the tip is at the equilibrium position: the spring force of the board cancels the diver's weight, $kx = mg$. When the tip is displaced from the equilibrium position, the spring force is a harmonic force, and the diver and the tip oscillate like an object at the end of a spring.
+**Principle:** When the diver stands at rest at the tip, the tip is at the equilibrium position: the spring force of the board cancels the diver's weight, $kx = mg$. When the tip is displaced from the equilibrium position, the sum of the spring force and the weight is a harmonic force: its magnitude is proportional to the displacement from equilibrium, and the diver and the tip oscillate like an object at the end of a spring.
 **Formula:** $$\begin{aligned} kx &= mg \\ k &= \dfrac{mg}{x} \\ T &= 2\pi\sqrt{\dfrac{m}{k}} \end{aligned}$$
 **Conversions:** $9.0\,\text{cm} = 0.090\,\text{m}$
 **Substitution:** $k = \dfrac{60\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2}}{0.090\,\text{m}} \approx 6540\,\tfrac{\text{N}}{\text{m}}$ and $T = 2\pi\sqrt{\dfrac{60\,\text{kg}}{6540\,\text{N/m}}} \approx 0.60\,\text{s}$
@@ -196,8 +196,8 @@ The force from the bolt is zero only when the diver is behind the support at a d
 - In part d the depression is not converted to metres.
 
 ### Hyväksytään myös
-- In part b first the moment condition about the rear end A for the support force and then the force from the bolt from the balance of forces.
-- In the free-body diagram the diver's force named as a force equal to the diver's weight, when the arrow starts from the tip of the board.
+- In part b first the moment condition about the rear end A for the support force and then the force from the bolt from the balance of forces. This earns the ticks *I wrote the moment…* (b), *I solved the unknown…* (b), *I chose the axes…* (b), *I substituted the values…* (b) and *I wrote the unit…* (b).
+- In the free-body diagram the diver's force named as a force equal to the diver's weight, when the arrow starts from the tip of the board. This earns the ticks *I drew every force…* (a) and *I started each force…* (a).
 
 ## fy5-k3
 
@@ -270,8 +270,8 @@ Lower down the air is denser, the braking grows and the orbit sinks ever faster;
 - In part d air resistance is assumed to reduce the orbital speed.
 
 ### Hyväksytään myös
-- In part a the share directly as the square of the ratio of the distances $\left(\tfrac{R}{R + h}\right)^2$, and the share as $85\,\%$ or $86\,\%$.
-- In part b the speed from the normal acceleration $a_\text{n} = \tfrac{F}{m}$ and the equation $a_\text{n} = \tfrac{v^2}{r}$.
+- In part a the share directly as the square of the ratio of the distances $\left(\tfrac{R}{R + h}\right)^2$, and the share as $85\,\%$ or $86\,\%$. This earns the ticks *I wrote the starting…* (a) and *I substituted the values…* (a).
+- In part b the speed from the normal acceleration $a_\text{n} = \tfrac{F}{m}$ and the equation $a_\text{n} = \tfrac{v^2}{r}$. This earns the ticks *I wrote that the gravitational…* (b), *I solved the orbital…* (b) and *I substituted the values…* (b).
 
 ## fy5-k4
 
@@ -372,7 +372,7 @@ The horizontal axis shows the length of the string $l\ (\text{m})$ and the verti
 **Reading the graph:** The points $(0.10\,\text{m};\ 0.49\,\text{s}^2)$ and $(1.30\,\text{m};\ 5.31\,\text{s}^2)$ are read from the line.
 **Formula:** $k = \dfrac{\Delta (T^2)}{\Delta l}$ and $g = \dfrac{4\pi^2}{k}$
 **Conversions:** Not needed.
-**Substitution:** $k = \dfrac{5.31\,\text{s}^2 - 0.49\,\text{s}^2}{1.30\,\text{m} - 0.10\,\text{m}} \approx 4.02\,\tfrac{\text{s}^2}{\text{m}}$ and $g = \dfrac{4\pi^2}{4.02\,\text{s}^2/\text{m}} \approx 9.83\,\tfrac{\text{m}}{\text{s}^2}$
+**Substitution:** $k = \dfrac{5.31\,\text{s}^2 - 0.49\,\text{s}^2}{1.30\,\text{m} - 0.10\,\text{m}} \approx 4.017\,\tfrac{\text{s}^2}{\text{m}}$ and $g = \dfrac{4\pi^2}{4.017\,\text{s}^2/\text{m}} \approx 9.83\,\tfrac{\text{m}}{\text{s}^2}$
 **Answer:** According to the measurement the free-fall acceleration is about $9.8\,\text{m/s}^2$.
 **Reasonableness:** The result differs from the table value $9.81\,\text{m/s}^2$ by only about $0.2\,\%$. A least-squares line gives the same slope $4.02\,\tfrac{\text{s}^2}{\text{m}}$.
 
@@ -399,8 +399,8 @@ Determining the acceleration from the slope therefore removes this systematic er
 - In part d the intercept is assumed to change the value of $g$.
 
 ### Hyväksytään myös
-- In part c the slope and $g$ from a line fitted by eye, when the result is $9.5$–$10.2\,\text{m/s}^2$.
-- In part d an estimate of the radius of $1$–$3\,\text{cm}$.
+- In part c the slope and $g$ from a line fitted by eye, when the result is $9.5$–$10.2\,\text{m/s}^2$. This earns the ticks *I read the slope…* (c) and *I wrote the unit…* (c).
+- In part d an estimate of the radius of $1$–$3\,\text{cm}$. This earns the tick *I read from the graph…* (d).
 
 ## fy5-k5
 
@@ -439,7 +439,7 @@ Because the speed of the wave on the string is constant, only the frequencies $f
 **Conversions:** Not needed.
 **Substitution:** $\lambda_1 = 2 \cdot 0.550\,\text{m} = 1.10\,\text{m}$ and $v = 196\,\text{Hz} \cdot 1.10\,\text{m} \approx 216\,\tfrac{\text{m}}{\text{s}}$. The natural frequencies are $f_2 = 2 \cdot 196\,\text{Hz} = 392\,\text{Hz}$ and $f_3 = 3 \cdot 196\,\text{Hz} = 588\,\text{Hz}$.
 **Answer:** The wave travels along the string at about $216\,\text{m/s}$, and the next two natural frequencies of the string are $392\,\text{Hz}$ and $588\,\text{Hz}$.
-**Reasonableness:** In the strings of instruments the wave speed is typically about $100$–$400\,\text{m/s}$. The frequency $392\,\text{Hz}$ is an octave higher than the fundamental frequency, which is the second note of the harmonic series.
+**Reasonableness:** In the strings of instruments the wave speed is typically about $100$–$400\,\text{m/s}$. The frequency $392\,\text{Hz}$ is an octave higher than the fundamental frequency; it is the second note of the harmonic series.
 
 ### c)
 **Given:** $f_1 = 196\,\text{Hz}$, speed of sound in air $343\,\text{m/s}$, wavelength on the string $1.10\,\text{m}$ (part b)
@@ -468,8 +468,8 @@ Because the speed of the wave on the string is constant, only the frequencies $f
 - In part d the level is assumed to decrease in direct proportion to the distance, for example $62\,\text{dB} : 8 \approx 8\,\text{dB}$.
 
 ### Hyväksytään myös
-- In part d the level with the rule $6\,\text{dB}$ for each doubling of the distance.
-- In part a a description in words, when the positions of the nodes and antinodes are stated.
+- In part d the level with the rule $6\,\text{dB}$ for each doubling of the distance. This earns the ticks *I used the ratio…* (d), *I wrote the expression…* (d) and *I wrote the unit…* (d).
+- In part a a description in words, when the positions of the nodes and antinodes are stated. This earns the ticks *I drew or wrote…* (a) and *I named the nodes…* (a).
 
 ## fy5-k6
 
@@ -480,7 +480,7 @@ Because the speed of the wave on the string is constant, only the frequencies $f
 **Formula:** $v = \dfrac{2d}{t}$
 **Conversions:** Not needed.
 **Substitution:** $v = \dfrac{2 \cdot 15.0\,\text{m}}{0.090\,\text{s}} \approx 333\,\tfrac{\text{m}}{\text{s}}$
-**Answer:** In the time $t$ the sound travels to the wall and back, that is the distance $2d$. According to the first measurement the speed of sound is about $333\,\text{m/s}$.
+**Answer:** In the time $t$ the sound travels to the wall and back, that is the distance $2d$. According to the first measurement the speed of sound is about $330\,\text{m/s}$ (calculator value $333\,\text{m/s}$).
 **Reasonableness:** The speed of sound in air is about $330$–$345\,\text{m/s}$, so the result is believable. Without the factor $2$ the speed would be about $167\,\text{m/s}$, which is clearly too small.
 
 ### b)
@@ -607,10 +607,10 @@ The result could be improved, for example, by repeats at each distance, longer d
 - In part e the lack of an echo is explained with the word "small" without a justification.
 
 ### Hyväksytään myös
-- A $(t, d)$ graph whose slope is $\tfrac{v}{2}$, or $(2d, t)$ whose slope is $\tfrac{1}{v}$, when the speed is calculated from it correctly.
-- In part c $330$–$342\,\text{m/s}$ from a line fitted by eye.
-- In part d the difference of the levels with the rule $6\,\text{dB}$ for each doubling of the distance, when the result is about $13\,\text{dB}$.
-- In part e only the justification by short wavelengths: a narrow, round post reflects back only a small part of the sound and scatters it sideways.
+- A $(t, d)$ graph whose slope is $\tfrac{v}{2}$, or $(2d, t)$ whose slope is $\tfrac{1}{v}$, when the speed is calculated from it correctly. This earns the ticks *I chose time $t$ and distance…* (b) and *I substituted the values…* (c).
+- In part c $330$–$342\,\text{m/s}$ from a line fitted by eye. This earns the ticks *I read the slope…* (c) and *I substituted the values…* (c).
+- In part d the difference of the levels with the rule $6\,\text{dB}$ for each doubling of the distance, when the result is about $13\,\text{dB}$. This earns the tick *I calculated the change…* (d).
+- In part e only the justification by short wavelengths: a narrow, round post reflects back only a small part of the sound and scatters it sideways. This earns the ticks *I wrote that long…* (e) and *I wrote that at…* (e).
 
 ## fy5-k7
 
@@ -628,9 +628,9 @@ The result could be improved, for example, by repeats at each distance, longer d
 **Given:** $L = 103\,\text{dB}$, the reference dose, that is the upper action value $85\,\text{dB}$ for $8\,\text{h}$, the assumed real attenuation of the earplugs $22\,\text{dB} - 10\,\text{dB} = 12\,\text{dB}$, shift $4.0\,\text{h}$
 **Find:** the reference time without protectors and whether the dose of the shift with earplugs stays below the reference dose
 **Principle:** The levels are A-weighted sound pressure levels. With the assumptions of the task (free sound field, A-weighting hardly changes the reading) they are treated as intensity levels. The reference time is the time in which the energy dose corresponding to the upper action value accumulates. It halves for each $3\,\text{dB}$ increase, and the halving holds continuously, so the number of steps $n$ can also be a fraction. Calculate how many steps the level is above the action value. The earplugs reduce the level reaching the ear by their real attenuation.
-**Formula:** $t_\text{v} = \dfrac{8\,\text{h}}{2^{\,n}}$, where $n = \dfrac{L - 85\,\text{dB}}{3\,\text{dB}}$
+**Formula:** $t_\text{ref} = \dfrac{8\,\text{h}}{2^{\,n}}$, where $n = \dfrac{L - 85\,\text{dB}}{3\,\text{dB}}$
 **Conversions:** $1\,\text{h} = 60\,\text{min}$
-**Substitution:** Without protectors $n = \dfrac{103\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = 6$ and $t_\text{v} = \dfrac{8\,\text{h}}{2^6} = 0.125\,\text{h} = 7.5\,\text{min}$. With earplugs the ear receives $103\,\text{dB} - 12\,\text{dB} = 91\,\text{dB}$, so $n = 2$ and $t_\text{v} = \dfrac{8\,\text{h}}{2^2} = 2.0\,\text{h}$.
+**Substitution:** Without protectors $n = \dfrac{103\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = 6$ and $t_\text{ref} = \dfrac{8\,\text{h}}{2^6} = 0.125\,\text{h} = 7.5\,\text{min}$. With earplugs the ear receives $103\,\text{dB} - 12\,\text{dB} = 91\,\text{dB}$, so $n = 2$ and $t_\text{ref} = \dfrac{8\,\text{h}}{2^2} = 2.0\,\text{h}$.
 **Answer:** Without hearing protectors the reference dose would accumulate in front of the stage in only about $7.5\,\text{min}$. With the real attenuation of the earplugs the reference time is $2.0\,\text{h}$, so the earplugs are not enough for a four-hour shift: the dose would be twice the reference dose.
 **Reasonableness:** With the manufacturer's attenuation $22\,\text{dB}$ the ear would receive $81\,\text{dB}$, below the reference level $85\,\text{dB}$, and the dose would have stayed below the reference dose. The difference shows how much the fitting of the protector matters.
 
@@ -638,9 +638,9 @@ The result could be improved, for example, by repeats at each distance, longer d
 **Given:** $L_1 = 103\,\text{dB}$ at $r_1 = 10\,\text{m}$; $r_2 = 25\,\text{m}$; real attenuation of the earplugs $12\,\text{dB}$
 **Find:** the noise level $L_2$ at the new place and whether the dose with earplugs stays below the reference dose
 **Principle:** The loudspeaker tower is a point source, so the intensity is inversely proportional to the square of the distance. The level reaching the ear with earplugs is compared with the reference level for four hours.
-**Formula:** $L_2 = L_1 + 10\,\text{dB} \cdot \lg\left(\dfrac{r_1}{r_2}\right)^2$ and $t_\text{v} = \dfrac{8\,\text{h}}{2^{\,n}}$
+**Formula:** $L_2 = L_1 + 10\,\text{dB} \cdot \lg\left(\dfrac{r_1}{r_2}\right)^2$ and $t_\text{ref} = \dfrac{8\,\text{h}}{2^{\,n}}$
 **Conversions:** Not needed.
-**Substitution:** $L_2 = 103\,\text{dB} + 10\,\text{dB} \cdot \lg\left(\dfrac{10\,\text{m}}{25\,\text{m}}\right)^2 \approx 103\,\text{dB} - 8\,\text{dB} = 95\,\text{dB}$. With earplugs the ear receives $95\,\text{dB} - 12\,\text{dB} = 83\,\text{dB}$, so $n = \dfrac{83\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} \approx -0.67$ and $t_\text{v} = \dfrac{8\,\text{h}}{2^{-0.67}} \approx 12.7\,\text{h}$.
+**Substitution:** $L_2 = 103\,\text{dB} + 10\,\text{dB} \cdot \lg\left(\dfrac{10\,\text{m}}{25\,\text{m}}\right)^2 \approx 103\,\text{dB} - 8\,\text{dB} = 95\,\text{dB}$. With earplugs the ear receives $95\,\text{dB} - 12\,\text{dB} = 83\,\text{dB}$, so $n = \dfrac{83\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} \approx -0.67$ and $t_\text{ref} = \dfrac{8\,\text{h}}{2^{-0.67}} \approx 12.7\,\text{h}$.
 **Answer:** At the new place the noise level is about $95\,\text{dB}$.
 
 With earplugs the ear receives about $83\,\text{dB}$, at which the reference time is about $13\,\text{h}$, so the dose of a four-hour shift stays below the reference dose when the earplugs are worn for the whole shift.
@@ -654,9 +654,9 @@ The $83\,\text{dB}$ reaching the ear stays below the limit value $87\,\text{dB(A
 **Given:** level $95\,\text{dB}$ without earplugs for a total of $4 \cdot 15\,\text{min} = 1.0\,\text{h}$, $83\,\text{dB}$ with earplugs for $3.0\,\text{h}$, reference time at the level $83\,\text{dB}$ $12.7\,\text{h}$ (part c)
 **Find:** the dose of the noise exposure of the shift as a percentage of the reference dose
 **Principle:** The dose accumulates from the periods: the share of each period in the reference dose is its duration divided by the reference time at the same level. The shares are added.
-**Formula:** $D = \dfrac{t_1}{t_\text{v,1}} + \dfrac{t_2}{t_\text{v,2}}$, where $t_\text{v} = \dfrac{8\,\text{h}}{2^{\,n}}$
+**Formula:** $D = \dfrac{t_1}{t_\text{ref,1}} + \dfrac{t_2}{t_\text{ref,2}}$, where $t_\text{ref} = \dfrac{8\,\text{h}}{2^{\,n}}$
 **Conversions:** $1\,\text{h} = 60\,\text{min}$
-**Substitution:** At the level $95\,\text{dB}$ $n = \dfrac{10\,\text{dB}}{3\,\text{dB}} \approx 3.33$ and $t_\text{v,1} = \dfrac{8\,\text{h}}{2^{3.33}} \approx 0.794\,\text{h} \approx 48\,\text{min}$. The dose is $D = \dfrac{1.0\,\text{h}}{0.794\,\text{h}} + \dfrac{3.0\,\text{h}}{12.7\,\text{h}} \approx 1.26 + 0.24 = 1.50$.
+**Substitution:** At the level $95\,\text{dB}$ $n = \dfrac{10\,\text{dB}}{3\,\text{dB}} \approx 3.33$ and $t_\text{ref,1} = \dfrac{8\,\text{h}}{2^{3.33}} \approx 0.794\,\text{h} \approx 48\,\text{min}$. The dose is $D = \dfrac{1.0\,\text{h}}{0.794\,\text{h}} + \dfrac{3.0\,\text{h}}{12.7\,\text{h}} \approx 1.26 + 0.24 = 1.50$.
 **Answer:** The noise exposure of the shift is about $150\,\%$ of the reference dose, so it exceeds the reference dose. Almost the whole dose accumulates in the hour without earplugs.
 **Reasonableness:** If the earplugs were in the ears all the time, the dose would be only $4.0\,\text{h} : 12.7\,\text{h} \approx 31\,\%$. Without the earplugs the level is $12\,\text{dB}$, that is four $3\,\text{dB}$ steps, higher, so an hour without earplugs corresponds to $2^4 = 16$ hours with earplugs.
 
@@ -664,9 +664,9 @@ The $83\,\text{dB}$ reaching the ear stays below the limit value $87\,\text{dB(A
 **Given:** $L = 103\,\text{dB}$ at $10\,\text{m}$, real attenuation of the ear defenders $25\,\text{dB}$, shift $4.0\,\text{h}$
 **Find:** the dose given by the ear defenders, a recommendation and the limitations of the model
 **Principle:** The level reaching the ear is the noise level minus the attenuation. The dose is the duration of the shift divided by the reference time at this level. The recommendation compares the results of parts b–e.
-**Formula:** $D = \dfrac{t}{t_\text{v}}$, where $t_\text{v} = \dfrac{8\,\text{h}}{2^{\,n}}$ and $n = \dfrac{L - 25\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}}$
+**Formula:** $D = \dfrac{t}{t_\text{ref}}$, where $t_\text{ref} = \dfrac{8\,\text{h}}{2^{\,n}}$ and $n = \dfrac{L - 25\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}}$
 **Conversions:** Not needed.
-**Substitution:** The ear receives $103\,\text{dB} - 25\,\text{dB} = 78\,\text{dB}$, so $n = \dfrac{78\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} \approx -2.33$, $t_\text{v} = \dfrac{8\,\text{h}}{2^{-2.33}} \approx 40\,\text{h}$ and $D = \dfrac{4.0\,\text{h}}{40.3\,\text{h}} \approx 0.099$.
+**Substitution:** The ear receives $103\,\text{dB} - 25\,\text{dB} = 78\,\text{dB}$, so $n = \dfrac{78\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} \approx -2.33$, $t_\text{ref} = \dfrac{8\,\text{h}}{2^{-2.33}} \approx 40\,\text{h}$ and $D = \dfrac{4.0\,\text{h}}{40.3\,\text{h}} \approx 0.099$.
 **Answer:** With the ear defenders the dose is about $10\,\%$ of the reference dose.
 
 I recommend ear defenders through which a radio can be listened to: they need not be taken off, and according to part d even a short break without protectors multiplies the dose.
@@ -680,7 +680,7 @@ The loudspeaker tower is not a point source, so the level decreases more slowly 
 The noise level varies with the songs, and the average does not tell about strong peaks.
 
 In addition the real attenuation of the protectors and the sensitivity of people's hearing vary, so staying below the reference dose does not guarantee the safety of hearing, and the exposure should be kept clearly below it.
-**Reasonableness:** The ear defenders attenuate $13\,\text{dB}$ more than the earplugs do in reality, that is a little over four $3\,\text{dB}$ steps: the dose decreases to about $2^{4.33} \approx 20$ times smaller than the $200\,\%$ of part b, to about $10\,\%$.
+**Reasonableness:** The ear defenders attenuate $13\,\text{dB}$ more than the earplugs do in reality, that is a little over four $3\,\text{dB}$ steps: the dose decreases to about one twentieth ($2^{4.33} \approx 20$) of the $200\,\%$ of part b, to about $10\,\%$.
 
 ### Yleisiä virheitä
 - In part a the intensity is calculated from the formula $I = I_0 \cdot 10^{L}$ without dividing the level by ten.
@@ -690,6 +690,6 @@ In addition the real attenuation of the protectors and the sensitivity of people
 - The attenuation is subtracted from the decibels twice, or the reference time is doubled in the wrong direction.
 
 ### Hyväksytään myös
-- The reference time calculated with the formula $t_\text{v} = 8\,\text{h} \cdot 2^{(85\,\text{dB} - L)/(3\,\text{dB})}$.
-- In part c the justification by comparing the level reaching the ear with the reference level for four hours, $88\,\text{dB}$.
-- In part e another justified recommendation, when it rests on the calculated doses and names at least two limitations of the model.
+- The reference time calculated with the formula $t_\text{ref} = 8\,\text{h} \cdot 2^{(85\,\text{dB} - L)/(3\,\text{dB})}$. This earns the ticks *I determined the reference…* (b) and *I substituted the values…* (b).
+- In part c the justification by comparing the level reaching the ear with the reference level for four hours, $88\,\text{dB}$. This earns the ticks *I calculated that $83\,\text{dB}$ reaches…* (c) and *I wrote a conclusion…* (c).
+- In part e another justified recommendation, when it rests on the calculated doses and names at least two limitations of the model. This earns the ticks *I wrote a conclusion…* (e), *I wrote one limitation…* (e) and *I wrote a second…* (e).

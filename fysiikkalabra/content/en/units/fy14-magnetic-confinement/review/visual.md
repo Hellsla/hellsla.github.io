@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ac131b526c6a1993
+CONTENT-HASH: f8f176aed2b32983
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] Theory, magnetic-mirror paragraph — the new bracketed sentence now sits between "the particle turns back" and "The condition for this is below", so "this" seems to point to the drawing — write "The condition for turning back is below" (or move the brackets after that sentence).
+- none
 
 ## Checked
-- Delta review only: git diff f811d9ee HEAD (correction pass); unchanged content not re-judged.
-- Captures: stage-selita-390-2 (redrawn mirror figure: both "turns back" labels and arrows, v, v parallel, v perpendicular, theta clear, no overlap or clipping), 390-3; the figure's picture file.
-- Paragraph crop at 390: mirror paragraph.
-- Source only: simulation model note, choice feedback.
-- Preview page at 390 px: no KaTeX errors, no horizontal overflow.
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Mirror paragraph: "The condition for turning back is below" reads clearly after the bracketed sentence (the earlier Polish item is resolved).
 
-## Scores
+## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4

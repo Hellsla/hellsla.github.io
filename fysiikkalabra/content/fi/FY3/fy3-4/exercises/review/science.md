@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 11e8b3c1e37e8ad7
+CONTENT-HASH: 265cacc52f973511
 
 ## Blocking
 
 ## Polish
-- solutions.md:219 (fy3-4-L1-09) — the conclusion still argues that $9.81\cdot10^{6}$ is closer to $10^{7}$ than to $10^{6}$, while the changed Principle gives the limit 3. Both give $10^{7}$ (C) — "the factor 9.81 is over 3, so $10^{7}\,\text{Pa}$".
-- solutions.md:257 (fy3-4-L2-09) — the row substitutes $1.01\cdot10^{5}\,\text{Pa}$ but writes $F = 1013\,\text{N}$; the shown value gives $1010\,\text{N}$ — write $1.013\cdot10^{5}\,\text{Pa}$ or $F \approx 1010\,\text{N}$. The order of magnitude does not change.
+- exercises/solutions.md:257 (fy3-4-L2-09), carried over, outside this delta: the row substitutes 1,01·10⁵ Pa but writes 1013 N; write 1,013·10⁵ Pa or F ≈ 1010 N.
 
 ## Checked
-- Delta: only the Principle of fy3-4-L1-09 changed (the over-3 rule; earlier Polish item resolved). The rest was not reviewed again.
-- Recomputed: 1000 · 9.81 · 1000 = 9.81·10^6 Pa, 9.81 > 3 → 10^7 Pa = key.
-- Wrong options under the rule: 10 m → 9.8·10^4 → 10^5, 100 m → 10^6, 10 km → 10^8; each matches the solution and exactly one option is correct.
-- "A rough calculation is enough" holds: 9.8 is far from the limit 3.
-- fy3-4-L2-09 uses the same rule: 1013 N → 10^3 N; the extremes 665 N and 1365 N → 10^3 N.
-- answers.py runs. The hash was the same at the start and the end.
+- Delta only: the volumes of the vessels widening downwards and upwards in the table of fy3-4-L2-06 changed places. The rest of the set was not re-reviewed.
+- With the same base and height, a vessel widening downwards holds less than the straight one (0.8 l < 1.5 l) and one widening upwards more (2.4 l > 1.5 l): the new order is right.
+- The solution of L2-06 read in full: the range 0.8…2.4 l and the ratio 2.4 : 0.8 = 3 name no vessel, so they still hold; ρgh = 2.943 kPa, the readings differ by 0.04 and 0.06 kPa. The answer 2.94 is unaffected.
+- The English and easy-Finnish tables have the same volumes for the same vessels.
+- Hash the same at the start and the end.

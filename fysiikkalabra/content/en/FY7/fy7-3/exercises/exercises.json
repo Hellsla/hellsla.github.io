@@ -7,7 +7,10 @@
       "text": "A current of $12\\,\\text{A}$ flows in a long straight wire. How great is the magnetic flux density at a distance of $3.0\\,\\text{cm}$ from the wire? Give the answer in microtesla.",
       "answer": 80,
       "unit": "µT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 251.3, "feedback": "A factor of $\\pi$ is missing. Check the formula for the field of a straight wire in your formula book."}
+      ]
     },
     {
       "id": "fy7-3-L1-02",
@@ -16,7 +19,10 @@
       "text": "A coil has $500$ turns, and its length is $25\\,\\text{cm}$. A current of $1.2\\,\\text{A}$ flows in the coil. How great is the magnetic flux density at the centre of the coil? The coil is long compared with its width. Give the answer in millitesla.",
       "answer": 3.0,
       "unit": "mT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.754, "feedback": "You did not use the length of the coil. The field of a coil depends on how closely the turns are packed."}
+      ]
     },
     {
       "id": "fy7-3-L1-03",
@@ -24,7 +30,10 @@
       "text": "A current of $800\\,\\text{A}$ momentarily flows in one wire of a power line. How great is the magnetic flux density of this wire at ground level, $16\\,\\text{m}$ below the wire? Assume that the fields of the other wires have no effect. Give the answer in microtesla.",
       "answer": 10,
       "unit": "µT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 31.42, "feedback": "A factor of $\\pi$ is missing. Check the formula for the field of a straight wire in your formula book."}
+      ]
     },
     {
       "id": "fy7-3-L1-04",
@@ -32,7 +41,10 @@
       "text": "A current of $2.5\\,\\text{A}$ flows in one wire of the cord of a desk lamp. How great is the magnetic flux density of this wire at a distance of $5.0\\,\\text{mm}$ from it, when the effect of the other wire is not taken into account? Give the answer in millitesla.",
       "answer": 0.1,
       "unit": "mT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.3142, "feedback": "A factor of $\\pi$ is missing. Check the formula for the field of a straight wire in your formula book."}
+      ]
     },
     {
       "id": "fy7-3-L1-05",
@@ -40,7 +52,10 @@
       "text": "A coil in the physics classroom has $300$ turns, and its length is $15\\,\\text{cm}$. A current of $0.40\\,\\text{A}$ flows in the coil. How great is the magnetic flux density at the centre of the coil? The coil is long compared with its width. Give the answer in millitesla.",
       "answer": 1.0,
       "unit": "mT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.1508, "feedback": "You did not use the length of the coil. The field of a coil depends on how closely the turns are packed."}
+      ]
     },
     {
       "id": "fy7-3-L1-06",
@@ -60,7 +75,7 @@
         },
         {
           "text": "The field lines are straight lines pointing away from the wire, and reversing the current reverses them towards the wire, because the current pushes the field out.",
-          "feedback": "The field lines of a current-carrying wire do not start from the wire or end at it: they are concentric circles around the wire. The field does not radiate outwards from the wire the way the electric field radiates from an electric charge."
+          "feedback": "The field lines of a current-carrying wire do not start from the wire or end at it: they are concentric circles around the wire. The magnetic field does not point outwards from the wire. The electric field of a charge points away from the charge or towards it."
         },
         {
           "text": "The field lines are circles anticlockwise, and reversing the current reverses the circulation, because the direction is determined by the right-hand rule.",
@@ -109,7 +124,7 @@
       "choices": [
         {
           "text": "$10^{-6}\\,\\text{T}$",
-          "feedback": "Mistake: the number of turns was not divided by the length of the coil, so $\\tfrac{N}{l}$ is missing and only $B = \\mu_0 I \\approx 2.5 \\cdot 10^{-6}\\,\\text{T}$ is left. The turns of a coil strengthen the field by the factor $\\tfrac{N}{l} = 2000\\,\\tfrac{1}{\\text{m}}$."
+          "feedback": "Mistake: the turn density $\\tfrac{N}{l}$ has been left out altogether, so only $B = \\mu_0 I \\approx 2.5 \\cdot 10^{-6}\\,\\text{T}$ is left. The turns of a coil strengthen the field by the factor $\\tfrac{N}{l} = 2000\\,\\tfrac{1}{\\text{m}}$."
         },
         {
           "text": "$10^{-4}\\,\\text{T}$",
@@ -134,7 +149,10 @@
       "text": "An experiment needs a coil in which the magnetic flux density is $20\\,\\text{mT}$. The coil has $1200$ turns, and its length is $0.30\\,\\text{m}$. How great a current must flow in the coil? The coil is long compared with its width.",
       "answer": 4.0,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 13.26, "feedback": "You did not use the length of the coil. The field of a coil depends on how closely the turns are packed."}
+      ]
     },
     {
       "id": "fy7-3-L2-02",
@@ -142,7 +160,10 @@
       "text": "A current of $6.0\\,\\text{A}$ flows in a long straight wire. How far from the wire is its magnetic flux density equal to the horizontal component of the Earth's magnetic field, $14\\,\\mu\\text{T}$? Give the answer in centimetres.",
       "answer": 8.6,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 53.86, "feedback": "Part of the expression is missing. Write the whole formula for the field of a straight wire and solve it for the distance."}
+      ]
     },
     {
       "id": "fy7-3-L2-03",
@@ -150,7 +171,11 @@
       "text": "A student winds $25\\,\\text{m}$ of insulated copper wire in a single layer round a cardboard tube. The diameter of the tube is $4.0\\,\\text{cm}$, and the length of the finished coil is $0.20\\,\\text{m}$. How great is the magnetic flux density at the centre of the coil when a current of $2.0\\,\\text{A}$ flows in it? The thickness of the wire is not taken into account. Give the answer in millitesla.",
       "answer": 2.5,
       "unit": "mT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.25, "feedback": "Check the length of one turn. It is the circumference of a circle: keep radius and diameter apart."},
+        {"value": 5, "feedback": "Check the length of one turn. It is the circumference of a circle: keep radius and diameter apart."}
+      ]
     },
     {
       "id": "fy7-3-L2-04",
@@ -158,7 +183,11 @@
       "text": "Two long parallel wires are $10\\,\\text{cm}$ apart. A current of $10\\,\\text{A}$ flows in each, but in opposite directions. How great is the magnetic flux density midway between the wires? Give the answer in microtesla.",
       "answer": 80,
       "unit": "µT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0, "feedback": "You subtracted the fields. Use the right-hand rule to find the direction of each wire's field at the midpoint: the currents are opposite."},
+        {"value": 40, "feedback": "Check two things: how far the midpoint is from each wire, and that the fields of both wires are included."}
+      ]
     },
     {
       "id": "fy7-3-L2-05",
@@ -337,7 +366,12 @@
       "text": "A compass is on a table, and its needle points north. A north–south wire is stretched directly above the compass, at a height of $5.0\\,\\text{cm}$.\n\nWhen a current is switched on in the wire, the needle turns through $30^\\circ$. The horizontal component of the Earth's magnetic field is $14\\,\\mu\\text{T}$, and the field of the wire at the compass is horizontal and perpendicular to the horizontal component of the Earth's field.\n\nHow great is the current in the wire?",
       "answer": 2.0,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.062, "feedback": "The ratio of the legs is the wrong way round. Draw the triangle and mark the given angle: which field is opposite to it?"},
+        {"value": 3.5, "feedback": "You used the Earth's field as the field of the wire. The needle turns only $30^\\circ$: what does that say about the sizes of the two fields?"},
+        {"value": 1.75, "feedback": "Check the trigonometric function. Both the known field and the unknown field are legs of the triangle."}
+      ]
     },
     {
       "id": "fy7-3-L3-02",
@@ -345,15 +379,23 @@
       "text": "The superconducting coil of an MRI scanner produces a magnetic field of $1.5\\,\\text{T}$ inside it. The length of the coil is $1.6\\,\\text{m}$, its diameter is $1.0\\,\\text{m}$, and a current of $400\\,\\text{A}$ flows in it. Estimate how many kilometres of superconducting wire are needed for the coil. Assume the coil is long, and assume that all the turns have a diameter of $1.0\\,\\text{m}$.",
       "answer": 15,
       "unit": "km",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 4.775, "feedback": "Check the length of one turn. The diameter is not the same as the circumference."},
+        {"value": 30, "feedback": "Check the length of one turn. It is the circumference of a circle: keep radius and diameter apart."}
+      ]
     },
     {
-      "id": "fy7-3-L3-03",
+      "id": "fy7-3-L3-03", "figure": "fy7-3/task-two-wires",
       "level": 3,
       "text": "Two long parallel wires are $10\\,\\text{cm}$ apart. The wires carry currents of $4.0\\,\\text{A}$ and $6.0\\,\\text{A}$ in the same direction. At which point between the wires is their combined magnetic field zero? Give the answer as the distance from the $4.0\\,\\text{A}$ wire in centimetres.",
       "answer": 4.0,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6, "feedback": "Check which wire the distance is measured from, and which wire the zero point should be closer to."},
+        {"value": 5, "feedback": "At the midpoint the fields would be equal only if the currents were equal."}
+      ]
     },
     {
       "id": "fy7-3-L3-04",
@@ -363,7 +405,7 @@
         "graph",
         "reasoning"
       ],
-      "text": "A compass is on a table, and its needle points north. A long north–south wire is stretched directly above the compass, at a height of $4.0\\,\\text{cm}$. The field of the wire at the compass is horizontal and perpendicular to the horizontal component $B_\\text{h}$ of the Earth's field. When a current $I$ is switched on in the wire, the needle turns through an angle $\\alpha$. In the experiment the current is changed five times, and the angle of the needle is read at each current. The data are example data.\n\na) Find the quantity whose graph as a function of the current is a straight line, and justify your choice. Fit a straight line to the points.\n\nb) Using the slope of the line, determine the horizontal component $B_\\text{h}$ of the Earth's magnetic field in microtesla.\n\nc) Explain why the angle $\\alpha$ itself is not directly proportional to the current, and why the angle of the needle approaches $90^\\circ$ even if the current is increased a great deal.\n\nGive the result of part b) in the answer field.",
+      "text": "A compass is on a table, and its needle points north. A long north–south wire is stretched directly above the compass, at a height of $4.0\\,\\text{cm}$. The field of the wire at the compass is horizontal and perpendicular to the horizontal component $B_\\text{h}$ of the Earth's field. When a current $I$ is switched on in the wire, the needle turns through an angle $\\alpha$. In the experiment the current is changed five times, and the angle of the needle is read at each current. The data are example data.\n\na) Find the quantity whose graph as a function of the current is a straight line, and justify your choice. Fit a straight line to the points.\n\nb) Using the slope of the line, determine the horizontal component $B_\\text{h}$ of the Earth's magnetic field in microtesla.\n\nc) Explain why the angle $\\alpha$ itself is not directly proportional to the current, and why the angle of the needle approaches $90^\\circ$ but never reaches it, even if the current is increased a great deal.\n\nGive the result of part b) in the answer field.",
       "answer": 16,
       "unit": "µT",
       "tolerance": 0.03,
@@ -407,7 +449,12 @@
       "text": "A student is designing an electromagnet. She has $30\\,\\text{m}$ of insulated copper wire whose metal has a diameter of $0.50\\,\\text{mm}$ and which with its insulation has a diameter of $0.55\\,\\text{mm}$. The resistivity of copper is $\\rho = 1.7 \\cdot 10^{-8}\\,\\Omega\\,\\text{m}$. She winds the wire in a single layer, tightly side by side, round a cardboard tube. The outer diameter of the tube is $3.0\\,\\text{cm}$, and the length of wire in one turn is $\\pi \\cdot 3.0\\,\\text{cm}$. The coil is connected to a power supply whose voltage is $6.0\\,\\text{V}$. Assume that the power supply gives the current needed and that the resistance of the circuit is only the resistance of the wire. The coil is long enough for the formula for a long coil to hold.\n\na) Calculate the number of turns $N$ and the length $l$ of the coil.\n\nb) Calculate the resistance of the wire, $R = \\rho L : A$, and the current $I$ of the coil.\n\nc) Calculate the magnetic flux density at the centre of the coil in millitesla.\n\nd) Justify what would happen to the field at the centre of the coil if the wire were $60\\,\\text{m}$ long and the voltage stayed the same. Would the field increase, decrease or stay the same? The coil stays a single layer.\n\nGive the result of part c) in the answer field.",
       "answer": 5.3,
       "unit": "mT",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 6.386, "feedback": "Check the cross-sectional area. The current flows only in the metal, not in the insulation."},
+        {"value": 5.806, "feedback": "Check the length of the coil. Which diameter of the wire decides how much room one turn takes?"},
+        {"value": 21.11, "feedback": "Check the cross-sectional area: did you use the diameter in place of the radius?"}
+      ]
     }
   ]
 }

@@ -101,7 +101,7 @@ $$, so $|e| = 20 \cdot 7.5 \cdot 10^{-4}\,\text{Wb} : 0.20\,\text{s} = 0.075\,\t
 ## fy7-5-L3-01
 **Given:** speed of the train $v = 200\,\text{km/h}$, length of the axle from rail to rail $l = 1524\,\text{mm}$, vertical component of the Earth's magnetic field $B_\text{v} = 50\,\mu\text{T}$
 **Find:** induced voltage $e$ between the ends of the axle in millivolts
-**Principle:** The axle is a metal rod that moves horizontally, perpendicular to itself. The magnetic force on the electrons is perpendicular to the velocity and the field; a component along the axle arises only from the vertical component of the field, because the horizontal component is either parallel to the velocity or gives a vertical force.
+**Principle:** The axle is a metal rod that moves horizontally, perpendicular to its own length. The magnetic force on the electrons is perpendicular to the velocity and the field; a component along the axle arises only from the vertical component of the field, because the horizontal component is either parallel to the velocity or gives a vertical force.
 
 The voltage is therefore given by $e = vB_\text{v}l$.
 **Formula:** $e = vB_\text{v}l$
@@ -140,7 +140,7 @@ At the end of the pulse the voltage is zero, because the flux is at its greatest
 **Reasonableness:** If the cross-sectional area of the coil is about $2\,\text{cm}^2 = 2 \cdot 10^{-4}\,\text{m}^2$, the average field through a turn is $$\begin{aligned} &6.0 \cdot 10^{-5}\,\text{Wb} : 2 \cdot 10^{-4}\,\text{m}^2 \\ &= 0.3\,\text{T} \end{aligned}$$, which suits a small strong magnet. When the magnet leaves the coil, a pulse of opposite sign appears, with an equal area.
 
 ## fy7-5-L1-06
-**Find:** why no induced voltage appears between a magnet at rest and a coil even though the flux is large
+**Find:** why no induced voltage appears between the ends of the coil when the magnet is at rest in the coil, even though the flux is large
 **Principle:** According to the law of induction, the voltage appearing in the coil is $e = -N\dfrac{\Delta\Phi}{\Delta t}$, that is, it depends on the rate of change of the flux and not on the size of the flux. When the magnet is at rest relative to the coil, the flux stays constant, so $\Delta\Phi = 0$.
 **Model answer:** The flux through the coil is large, but it does not change, because the magnet and the coil are at rest relative to each other. A voltage appears only when the flux changes, so the voltmeter reads zero.
 

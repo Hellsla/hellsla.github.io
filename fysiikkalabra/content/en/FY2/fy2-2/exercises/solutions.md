@@ -82,7 +82,7 @@ $$. The energy of lightning is large, but it is released in an instant; the same
 **Conversions:** Not needed: all energies are given in kilojoules.
 **Substitution:** $E_\text{heat} = (6.0\,\text{kJ} - 1.5\,\text{kJ}) + 1.5\,\text{kJ} = 4.5\,\text{kJ} + 1.5\,\text{kJ} = 6.0\,\text{kJ}$
 **Answer:** $6.0\,\text{kJ}$, two significant figures as in the given electrical energy.
-**Reasonableness:** All the electrical energy ends up as thermal energy, as at the end of a chain whenever nothing is stored. The light is not stored anywhere but heats the surfaces.
+**Reasonableness:** All the electrical energy ends up as thermal energy, as at the end of a chain whenever nothing is stored. The light does not remain as light; it heats the surfaces.
 
 ## fy2-2-L2-04
 **Given:** a tonne of TNT $E_\text{TNT} = 4.2\,\text{GJ}$ and a chocolate bar ($200\,\text{g}$) $E_\text{chocolate} = 4.4\,\text{MJ}$
@@ -168,7 +168,7 @@ $$ litres, so about ten million litres is the right order of magnitude. The litr
 **Model answer:** The correct answer is $1000\,\text{kJ}$. The value $1000\,\text{J}$ is only $1\,\text{kJ}$, the value $1\,000\,000\,\text{kJ}$ is $1\,\text{GJ}$, and the value $1000\,\text{GJ}$ is a million times too large.
 **Reasonableness:** The megajoule is a larger unit than the kilojoule, so the same energy is a greater number in kilojoules. Check: $$
 \begin{aligned}
-&1000\,\text{kJ} \cdot 1000 \\
+&1000 \cdot 1000\,\text{J} \\
 &= 1\,000\,000\,\text{J}
 \end{aligned}
 $$.
@@ -235,7 +235,7 @@ That is why the smallest number of the table, the $3.2$ of district heating, is 
 $$ houses), and energies are not compared by their numbers; the units must be converted.
 
 ## fy2-2-L3-05
-**Given:** energies of the food $1.4\,\text{MJ}$, $3200\,\text{kJ}$, $650\,\text{kJ}$, $0.0042\,\text{GJ}$ and $900\,\text{kJ}$; use $E_\text{basic} = 10.2\,\text{MJ}$ per day; walking $s = 5.0\,\text{km}$ per day, $250\,\text{kJ/km}$; energy of fat $37\,\text{MJ/kg}$; time $30$ days
+**Given:** energies of the food $1.4\,\text{MJ}$, $3200\,\text{kJ}$, $650\,\text{kJ}$, $0.0042\,\text{GJ}$ and $900\,\text{kJ}$; energy used $E_\text{basic} = 10.2\,\text{MJ}$ per day; walking $s = 5.0\,\text{km}$ per day, $250\,\text{kJ/km}$; energy of fat $37\,\text{MJ/kg}$; time $30$ days
 **Find:** mass of the fat used up $m$ in kilograms
 **Principle:** Energy is conserved. If the energy obtained from food is less than the use, the missing energy is taken from the body's fat store, whose chemical energy turns into motion and thermal energy. The daily deficit is multiplied by the number of days and divided by the energy of fat per kilogram.
 **Formula:** $E_\text{use} = E_\text{basic} + s \cdot E_\text{km}$, $\Delta E = E_\text{use} - E_\text{food}$ and the energy of the burnt fat $30 \cdot \Delta E = m \cdot H$, where $H = 37\,\text{MJ/kg}$, so $m = \dfrac{30 \cdot \Delta E}{H} = \dfrac{30 \cdot \Delta E}{37\,\text{MJ/kg}}$

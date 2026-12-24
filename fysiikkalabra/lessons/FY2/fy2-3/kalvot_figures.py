@@ -56,7 +56,7 @@ def devices():
     f.path("M80,110 H340 Q390,110 390,170 Q390,230 340,230 H80 Z", COLD, INK, 6)
     f.path("M250,230 L290,230 L330,380 L270,390 Z", COLD, INK, 6)
     for y in (135, 170, 205): f.line(20, y, 62, y, HOT, 8)
-    f.tex(480, 170, r"1800\,\text{W}", "middle", INK, 48, 220)
+    f.tex(495, 170, r"1800\,\text{W}", "middle", INK, 48, 220)
     f.circle(170, 480, 70, HEAT_LIGHT, INK, 6)
     f.rect(142, 548, 56, 55, "#c4cdd4", INK, 4)
     f.tex(400, 500, r"10\,\text{W}", "middle", INK, 48, 220)
@@ -102,10 +102,11 @@ def powers():
 def compare():
     f = Fig("kal23-compare", 600, "Pylväskaavio: hiustenkuivain 5 minuutissa 0,15 kWh, 10 W:n lamppu vuorokaudessa 0,24 kWh.", size=42)
     base, per = 440, 1400
-    for x, val, color, name, lab in ((90, 0.15, COPPER, "kuivain 5 min", r"0{,}15\,\text{kWh}"), (350, 0.24, HEAT_LIGHT, "lamppu 24 h", r"0{,}24\,\text{kWh}")):
+    for x, val, color, name, lab in ((90, 0.15, COPPER, ("kuivain", "5 min"), r"0{,}15\,\text{kWh}"), (350, 0.24, HEAT_LIGHT, ("lamppu", "24 h"), r"0{,}24\,\text{kWh}")):
         f.rect(x, base - val * per, 160, val * per, color, INK, 3)
         f.tex(x + 80, base - val * per - 35, lab, "middle", INK, 44, 230)
-        f.tex(x + 80, base + 50, rf"\text{{{name}}}", "middle", INK, 40, 270)
+        for i, line in enumerate(name):
+            f.tex(x + 80, base + 50 + 52 * i, rf"\text{{{line}}}", "middle", INK, 40, 270)
     f.line(40, base, 560, base, INK, 4)
     return f.svg()
 

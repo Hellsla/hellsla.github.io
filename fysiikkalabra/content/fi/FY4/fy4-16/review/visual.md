@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d50324318465ce01
+CONTENT-HASH: 4806674ded57777e
 
 ## Blocking
-- (none)
 
 ## Polish
-- (none)
+- [Minor] inquiry.json hissi-data, Vastaus — carried over, not re-checked: "koska tulos on erotus" is a thin reason.
 
 ## Checked
-- Delta: the one changed word ("Muuta lopuksi joulet kilojouleiksi").
-- Own render of the changed sentence at 360 px (preview/ build, state opened): third hint of the Sovella task "siirto"; correct Finnish plural, renders cleanly, no horizontal overflow.
-- Capture opened: review/shots/fy4-16-stage-sovella-390-2.png (stage layout; the hint itself is not in this part).
+- The packet diff is empty and the hash equals the version passed before; fy4-16 contact-1 (current captures) shows the opening, figures and first stages intact.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

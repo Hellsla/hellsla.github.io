@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b3398921a8aaa1ca
+CONTENT-HASH: a18c4c8cff197de4
 
 ## Blocking
-None.
 
 ## Polish
-- Simulaation tähtitaustan tekstit (50 µN, 20 nm/s² -mittakaavat) ovat pienellä 390 px:n kuvalla tummaa taustaa vasten hieman pieniä mutta luettavia; ei muutostarvetta.
+- inquiry.json:438 (koe-2) — the experiment that tests Ennuste 2, and the conclusion that needs it, sit inside the closed "Lisää tutkittavaa" box (capture #20); mark koe-2 `"core": true` so it stays in view beside Koe 1.
 
 ## Checked
-Full review triggered by sim.js graphics change only (shading, gradients, backdrop); no text, numbers or UI meant to change.
-- Sim at 1280 and 390 px: m1/m2 labels, F and a arrows (red force, orange acceleration, each also labelled with symbol and legend scale), r dimension line and graph axes all legible against the dark backdrop; colour never alone. Shaded spheres stay recognisable as bodies, uncluttered; the graph point is clear.
-- Mass spheres still drawn to scale as the caption says; arrow lengths still readable against the new background.
-- Learning path, predictions, experiments (variable control, Alkutila/Vakiona/Muutetaan), theory, exercises and exit ticket unchanged and consistent with FY5 slot goals (gravitaatiolaki, kenttä, painovoima); inquiry tests 111 passed. No premature disclosure; experiment can refute prediction 1 (only m2 varied, readout shows F1=F2, a differ).
-- Finnish in the viewed captures correct. Did not open the preview in a browser; judged from captures.
+- Opening question (does the apple pull the Earth, why does the Earth not move) is left to the student, then answered by Koe 1, the theory and the reflection.
+- Koe 1 and Koe 2 can refute every wrong option of the two predictions; each lock and variable is controlled.
+- Slot goals covered (law, equal forces, field strength, role in structure formation); the field section is clearly marked Syventävä.
+- Figures sit by their paragraphs and are legible at 390 px; the force arrows are equal where the text says so.
+- Worked example is staged 7/7, symbolic first, with an order-of-magnitude check.
+- Transfer task asks for a new quantity (height for half the force), with hints and two recognisable mistakes.
+- Checks and exit ticket test mass against weight, proportionality and the structure argument with observable criteria.
+- Simulation at 390 and 1280 px: arrows, scales, readout and controls readable.

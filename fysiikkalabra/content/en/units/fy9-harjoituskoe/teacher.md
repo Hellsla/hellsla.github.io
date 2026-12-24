@@ -29,4 +29,4 @@ The practice exam is full length: $6\,\text{h}$, $12$ problems, of which the stu
 ## Differentiation
 - **Fast students**: if time is left, the student solves one of the unchosen problems without the model answer and marks it separately. It is not counted in the points of the exam.
 - **Students who need support**: a shorter version with Part I, two problems of Part II and one problem of Part III ($70$ p, about $3.5\,\text{h}$). Special arrangements, such as extra time, are made in the same way as in the real exam.
-- The page does not save the answers or the points anywhere; only the student sees the results.
+- The page does not send the answers or the points anywhere. The page saves them only in the student's own browser, so on a shared computer the next user may see them.

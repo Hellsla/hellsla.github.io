@@ -157,7 +157,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: the radius changes",
-      "intro": "Test prediction 2. The period is $4.0\\,\\text{s}$ and stays constant. Change only the radius and record the speed at least at the radii $1.0\\,\\text{m}$ and $2.0\\,\\text{m}$, and if you like also at $3.0\\,\\text{m}$. Start now and then and compare the length of the blue arrow.",
+      "intro": "Test prediction 2. The period is $4.0\\,\\text{s}$ and stays constant. Change only the radius and record the speed at least at the radii $1.0\\,\\text{m}$ and $2.0\\,\\text{m}$, and if you like also at $3.0\\,\\text{m}$. Press *Start* now and then and compare the length of the blue arrow.",
       "initial": {
         "r": 1,
         "T": 4

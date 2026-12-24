@@ -1,0 +1,113 @@
+{
+ "v": 1,
+ "id": "fy5-r-paikka",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-7"
+ ],
+ "taito": "paikka-ajan-funktiona",
+ "siemen": 20261721,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "sini",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "A": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "T": {
+     "yksikko": "s",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "liike",
+     "alue": {
+      "A": [
+       "2.00",
+       "9.50"
+      ],
+      "T": [
+       "1.20",
+       "4.80"
+      ],
+      "t": [
+       "0.100",
+       "2.10"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "A * sin(360 * t / T)",
+    "yksikko": "cm",
+    "sn": [
+     "A",
+     "T",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "t <= 0.45 * T",
+    "t >= 0.05 * T"
+   ],
+   "virheet": [
+    {
+     "id": "asteet",
+     "kaava": "A * sin(2 * 3.141592653589793 * t / T)"
+    },
+    {
+     "id": "ilman-kaksipii",
+     "kaava": "A * sin(t / T * 57.29577951308232)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "sini",
+   "syote": {
+    "A": "6.50",
+    "T": "2.40",
+    "t": "0.370"
+   },
+   "vastaus": "5.36"
+  },
+  {
+   "variantti": "sini",
+   "syote": {
+    "A": "2.00",
+    "T": "4.80",
+    "t": "0.500"
+   },
+   "vastaus": "1.22"
+  },
+  {
+   "variantti": "sini",
+   "syote": {
+    "A": "9.50",
+    "T": "1.20",
+    "t": "0.135"
+   },
+   "vastaus": "6.17"
+  },
+  {
+   "variantti": "sini",
+   "syote": {
+    "A": "4.25",
+    "T": "3.15",
+    "t": "1.15"
+   },
+   "vastaus": "3.19"
+  }
+ ]
+}

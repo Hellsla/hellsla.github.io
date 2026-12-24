@@ -19,13 +19,13 @@ Langattoman laturin alustassa on litteä **lähetinkäämi**. Puhelimen takakuor
 Kun vuo muuttuu, vastaanotinkäämiin indusoituu vaihtojännite. Jännite noudattaa induktiolakia: jännitteen hetkellinen arvo riippuu siitä, kuinka nopeasti vuo muuttuu kullakin hetkellä. Puhelimen elektroniikka tasasuuntaa jännitteen eli muuttaa sen tasajännitteeksi, ja sillä ladataan akkua. Laite on kuin muuntaja (luku *Muuntaja ja sähköenergian siirto*), mutta käämejä ei yhdistä rautasydän. Niiden välissä on vain ilmaa ja muovia.
 
 ### Miksi etäisyys ratkaisee
-Muuntajassa rautasydän ohjaa lähes koko vuon toisiokäämin läpi. Ilman sydäntä lähetinkäämin kenttäviivat kiertävät käämin johtimien ympäri ja kääntyvät takaisin jo lähellä käämiä. Kun puhelin on aivan alustan päällä, suuri osa vuosta kulkee vastaanottimen läpi. Kun puhelinta nostetaan, yhä harvempi kenttäviiva yltää vastaanottimeen asti. Silloin vuo ja jännite pienenevät jyrkästi.
+Muuntajassa rautasydän ohjaa lähes koko vuon toisiokäämin läpi. Ilman sydäntä lähetinkäämin kenttäviivat kiertävät käämin johtimien ympäri ja kääntyvät takaisin jo lähellä käämiä. Kun puhelin on aivan alustan päällä, suuri osa vuosta kulkee vastaanottimen läpi. Kun puhelinta nostetaan, yhä harvempi kenttäviiva yltää vastaanottimeen asti. Silloin vuo ja jännite pienenevät jyrkästi. Siksi laturin ja puhelimen väli on vain muutamia millimetrejä.
 
-Kuvassa vihreät viivat ovat lähetinkäämin kenttäviivoja. Vihreä kolmio näyttää kentän suunnan käämin keskellä. Vastaanotinkäämin läpi kulkevat viivat on piirretty tummemmin. Siksi laturin ja puhelimen väli on vain muutamia millimetrejä.
+Kuvassa vihreät viivat ovat lähetinkäämin kenttäviivoja. Vihreä kolmio näyttää kentän suunnan käämin keskellä. Vastaanotinkäämin läpi kulkevat viivat on piirretty tummemmin.
 
 Käämien taakse asetetaan ohut ferriittilevy. Ferriitti on aine, joka magnetoituu ferromagneettisen aineen tavoin, mutta se johtaa sähköä huonosti. Siksi siihen ei synny suuria pyörrevirtoja. Levy kokoaa kenttää käämien väliin ja estää kenttää kuumentamasta puhelimen metalliosia.
 
-<svg data-fig="charger" viewBox="0 0 600 380" role="img" aria-label="Periaatekuva langattomasta laturista sivulta leikattuna. Kentän muoto on laskettu. Kuvassa on kaksi paneelia. Kummassakin alhaalla on latausalusta, jonka sisällä on lähetinkäämi. Sen yläpuolella on puhelin, jonka pohjassa on samankokoinen vastaanotinkäämi. Lähetinkäämin vaihtovirta synnyttää magneettikentän. Kentän vihreät kenttäviivat kiertävät käämin johtimien ympäri ja kulkevat käämin keskeltä ylöspäin. Vihreä kolmio käämin keskellä näyttää kentän suunnan. Vasemmalla puhelin on 3 millimetrin päässä, ja kuusi kenttäviivaa kulkee vastaanotinkäämin läpi. Oikealla puhelin on 20 millimetrin päässä, ja vastaanottimen läpi kulkee vain yksi viiva. Muut viivat kääntyvät takaisin jo ennen puhelinta. Vastaanottimen läpi kulkevat viivat on piirretty tummemmin." style="max-width:100%;font-size:24px">
+<svg data-fig="charger" viewBox="0 0 600 380" role="img" aria-label="Periaatekuva langattomasta laturista sivulta leikattuna. Kentän muoto on laskettu. Kuvassa on kaksi paneelia. Kummassakin alhaalla on latausalusta, jonka sisällä on lähetinkäämi. Sen yläpuolella on puhelin, jonka pohjassa on samankokoinen vastaanotinkäämi. Lähetinkäämin vaihtovirta synnyttää magneettikentän. Kentän vihreät kenttäviivat kiertävät käämin johtimien ympäri ja kulkevat käämin keskeltä ylöspäin. Vihreä kolmio käämin keskellä näyttää kentän suunnan. Vasemmalla puhelin on 3 millimetrin päässä, ja kuusi kenttäviivaa kulkee vastaanotinkäämin läpi keskilinjan kummallakin puolella. Oikealla puhelin on 20 millimetrin päässä, ja vastaanottimen läpi kulkee vain yksi viiva kummallakin puolella. Muut viivat kääntyvät takaisin jo ennen puhelinta. Vastaanottimen läpi kulkevat viivat on piirretty tummemmin." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-16-charger.webp" x="0" y="0" width="600" height="388.8" preserveAspectRatio="none"/>
   <foreignObject x="102.5" y="214.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{puhelin}$</span></div></foreignObject>
   <foreignObject x="402.5" y="146.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{puhelin}$</span></div></foreignObject>
@@ -53,7 +53,7 @@ Jos laturin ja puhelimen välissä on kolikko tai avain, siihen syntyy pyörrevi
 ### Induktioliesi: kattilan pohja toisiopuolena
 Induktiolieden lasilevyn alla on litteä kuparikela. Kelassa kulkee vaihtovirta, jonka taajuus on kymmeniä kilohertsejä. Kelan vaihtuva magneettikenttä kulkee lasin läpi kattilan pohjaan. Pohjan läpi kulkeva vuo muuttuu jatkuvasti, joten pohjaan indusoituu pyörrevirtoja. Lenzin lain mukaan ne kiertävät niin, että niiden oma kenttä vastustaa vuon muutosta.
 
-Pohjan resistanssissa pyörrevirtojen sähköenergia muuttuu pohjan sisäenergiaksi, ja kuuma pohja lämmittää ruoan. Induktioliesi toimii siis samaan tapaan kuin muuntaja. Kattilan metallipohja on muuntajan toisiopuoli. Pohjaan ei kuitenkaan synny yhtä tavallisen käämin kierrosta. Muuttuva magneettikenttä synnyttää pohjaan monta pyörrevirtojen reittiä.
+Pohjan resistanssissa pyörrevirtojen sähköenergia muuttuu pohjan sisäenergiaksi, ja kuuma pohja lämmittää ruoan. Induktioliesi toimii siis samaan tapaan kuin muuntaja. Kattilan metallipohja on muuntajan toisiopuoli. Pohja ei kuitenkaan ole tavallinen käämi, jossa on selvät kierrokset. Pyörrevirrat voivat kulkea pohjassa monta reittiä.
 
 Lasi ei johda sähköä, joten siihen ei synny virtoja. Lasi lämpenee vain siksi, että kuuma kattila lämmittää sen.
 
@@ -75,9 +75,9 @@ Lasi ei johda sähköä, joten muuttuva magneettikenttä ei saa siinä aikaan vi
 ```
 
 ### Miksi kattilan on oltava terästä tai valurautaa
-Tavalliset kotien induktioliedet on suunniteltu kattiloille, joiden pohjassa on ferromagneettista ainetta, kuten terästä tai valurautaa. Induktiolämmitys ei kuitenkaan aina vaadi ferromagneettista ainetta. Myös muut johteet lämpenevät, jos laite on suunniteltu niille. Ferromagneettinen pohja vahvistaa kelan kenttää ja kokoaa vuon itseensä (luku *Magneetit, magneettinen dipoli ja magneettikenttä*).
+Tavalliset kotien induktioliedet on suunniteltu kattiloille, joiden pohjassa on ferromagneettista ainetta, kuten terästä tai valurautaa. Kaikki teräs ei ole ferromagneettista. Osa ruostumattomista teräksistä ei sovi induktioliedelle, jos pohjassa ei ole ferromagneettista kerrosta. Sopivan pohjan tunnistaa siitä, että magneetti tarttuu siihen. Induktiolämmitys ei kuitenkaan aina vaadi ferromagneettista ainetta. Myös muut johteet lämpenevät, jos laite on suunniteltu niille. Ferromagneettinen pohja vahvistaa kelan kenttää ja kokoaa vuon itseensä (luku *Magneetit, magneettinen dipoli ja magneettikenttä*).
 
-Lisäksi teräs johtaa sähköä huonommin kuin alumiini. Pyörrevirrat kulkevat teräksessä vain ohuessa pintakerroksessa, jonka resistanssi on suuri. Siksi pohjan sisäenergia kasvaa nopeasti samalla kelan virralla.
+Lisäksi teräs johtaa sähköä huonommin kuin alumiini. Pyörrevirrat kulkevat teräksessä vain ohuessa pintakerroksessa, jonka resistanssi on suuri. Siksi pohjan sisäenergia kasvaa nopeasti, vaikka kelan virta on sama.
 
 Alumiini ja kupari eivät ole ferromagneettisia, ja ne johtavat sähköä erittäin hyvin. Niissä pyörrevirrat leviävät paksummalle alueelle ja resistanssi jää pieneksi. Siksi lämpenemistä tulee vähän. Tavallinen induktioliesi tunnistaa sopimattoman kattilan eikä yleensä käynnisty alumiinikattilalla. Monessa kattilassa on pohjan alla teräslevy juuri tätä varten.
 
@@ -91,7 +91,7 @@ Kokonaisheijastuminen ei hukkaa valoa, mutta lasi itse vaimentaa sitä. Osa valo
 ### Vaimennus rajoittaa yhteyden pituutta
 Yleisen tietoliikennekuidun vaimennus on valmistajan mukaan enintään $0{,}18\,\text{dB/km}$ aallonpituudella $1550\,\text{nm}$ ja $0{,}32\,\text{dB/km}$ aallonpituudella $1310\,\text{nm}$ (Corning, SMF-28 Ultra -kuidun tuotetiedote, 2016). Vaimennus kertoo, kuinka paljon valon teho pienenee.
 
-Desibeli on tuttu luvusta *Intensiteetti ja desibeliasteikko* (FY5). Jokainen $10\,\text{dB}$ tarkoittaa, että teho pienenee kymmenesosaan. Noin $3\,\text{dB}$ puolittaa tehon. Aallonpituudella $1550\,\text{nm}$ teho siis puolittuu noin $17\,\text{km}$:n matkalla. Matkan $100\,\text{km}$ jälkeen tehosta on jäljellä alle $2\,\%$.
+Desibeli on tuttu luvusta *Intensiteetti ja desibeliasteikko* (FY5). Jokainen $10\,\text{dB}$ tarkoittaa, että teho pienenee kymmenesosaan. Noin $3\,\text{dB}$ puolittaa tehon. Aallonpituudella $1550\,\text{nm}$ teho siis puolittuu noin $17\,\text{km}$:n matkalla. Matkan $100\,\text{km}$ jälkeen tehosta on jäljellä vähintään noin $1{,}6\,\%$.
 
 Vastaanotin tunnistaa pulssit vielä hyvin heikostakin valosta. Pitkillä yhteyksillä valo on silti vahvistettava optisella vahvistimella noin $50$–$100\,\text{km}$:n välein.
 

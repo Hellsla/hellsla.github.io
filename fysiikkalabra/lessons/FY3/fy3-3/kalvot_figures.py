@@ -64,10 +64,12 @@ def tyre():
         f.circle(x, y, 8, WATER, WHITE, 2)
     f.line(cx + 150, cy - 30, 505, 150, INK, 2.5); f.circle(cx + 150, cy - 30, 5, INK)
     f.tex(512, 118, r"\text{ilma}", "middle", INK, 40, 120)
+    f.add('<g class="f" data-f="env">')
     f.line(cx + 190, cy + 80, 505, 390, INK, 2.5); f.circle(cx + 190, cy + 80, 5, WHITE)
     f.tex(520, 426, r"\text{kumi}", "middle", INK, 40, 120)
     f.tex(cx, cy, r"\text{vanne}", "middle", INK, 40, 140)
     f.line(cx, cy + 30, cx, cy + 108, INK, 2.5); f.circle(cx, cy + 108, 5, INK)
+    f.add("</g>")
     return crop(f.svg(), 30, 40, 570, 460)
 
 
@@ -139,8 +141,8 @@ def rule():
         f.tex(x0 - 20, Y(p), pl, "end", INK, 40, 70)
     f.tex(x0 - 20, y0 + 30, "0", "end", INK, 36)
     f.tex(x0 + 24, 42, "p", "start", INK, 44)
-    f.tex(545, y0 - 34, r"T\,(\text{K})", "middle", INK, 36, 110)
-    return crop(f.svg(), 30, 15, 570, 460)
+    f.tex(556, y0 + 70, r"T\,(\text{K})", "middle", INK, 36, 110)
+    return crop(f.svg(), 5, 15, 610, 485)
 
 
 def thermo():
@@ -148,7 +150,7 @@ def thermo():
     for x, lev, c, k in ((150, 250, r"10\,{}^\circ\text{C}", r"283\,\text{K}"), (420, 225, r"20\,{}^\circ\text{C}", r"293\,\text{K}")):
         _thermometer(f, x, 90, 420, lev)
         f.tex(x, 45, c, "middle", INK, 44, 200)
-        f.tex(x, 490, k, "middle", INK, 44, 200)
+        f.add('<g class="f" data-f="g1">'); f.tex(x, 490, k, "middle", INK, 44, 200); f.add("</g>")
     f.arrow(240, 240, 330, 240, INK, 5, 20)
     return crop(f.svg(), 40, 10, 490, 510)
 
@@ -185,19 +187,25 @@ def extrap():
     X = lambda t: x0 + (t + 300) * 1.18
     Y = lambda p: y0 - 2.35 * p
     f.arrow(x0, y0, 600, y0, INK, 4, 18); f.arrow(x0, y0, x0, 30, INK, 4, 18)
-    for t, lab in ((-270, "-270"), (-100, "-100"), (0, "0"), (100, "100")):
+    for t, lab in ((-100, "-100"), (0, "0"), (100, "100")):
         f.line(X(t), y0, X(t), y0 + 9, INK, 3)
         f.tex(X(t), y0 + 34, lab, "middle", INK, 34, 90)
     for p in (50, 100):
         f.line(x0 - 9, Y(p), x0, Y(p), INK, 3)
         f.tex(x0 - 16, Y(p), str(p), "end", INK, 34, 70)
+    f.add('<g class="f" data-f="g3">')
     f.line(X(-270.27), Y(0), X(0), Y(100), MUTED, 5, "12 10")
+    f.tex(X(-55), Y(27), r"\text{ekstrapolointi}", "middle", MUTED, 34, 250)
+    f.add("</g>")
     f.line(X(0), Y(100), X(100), Y(137), INK, 5)
     for t, p in ((0, 100), (20, 107), (40, 115), (60, 122), (80, 129), (100, 137)):
         f.circle(X(t), Y(p), 8, INK, WHITE, 2)
+    f.add('<g class="f" data-f="g6">')
+    f.line(X(-270), y0, X(-270), y0 + 9, INK, 3)
+    f.tex(X(-270), y0 + 34, "-270", "middle", INK, 34, 90)
     f.circle(X(-270.27), Y(0), 12, WHITE, COLD, 5)
     f.tex(X(-185), Y(10), r"p = 0", "middle", COLD, 38, 120)
-    f.tex(X(-55), Y(27), r"\text{ekstrapolointi}", "middle", MUTED, 34, 250)
+    f.add("</g>")
     f.tex(X(-5), Y(137), r"\text{mittaukset}", "end", INK, 34, 200)
     f.tex(x0 + 24, 40, r"p\,(\text{kPa})", "start", INK, 36, 140)
     f.tex(555, y0 + 76, r"\theta\,({}^\circ\text{C})", "middle", INK, 36, 120)
@@ -221,7 +229,7 @@ def system():
     """The page's system figure without the two arrows by p: they stood in the gas, not on the piston they push."""
     spec = importlib.util.spec_from_file_location("fy33_page_figures", pathlib.Path(__file__).with_name("figures.py"))
     page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
-    svg, n = re.subn(r'<line x1="(262|302)" y1="176"[^>]*/>\s*<path d="M\1,158[^>]*/>', "", page.system())
+    svg, n = re.subn(r'<line x1="(262|302)" y1="169"[^>]*/>\s*<path d="M\1,151[^>]*/>', "", page.system())
     assert n == 2
     return svg
 

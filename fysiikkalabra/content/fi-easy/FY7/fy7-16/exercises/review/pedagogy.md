@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 328f42eda8a13503
+CONTENT-HASH: 15f5f72a95023747
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- content/fi-easy/FY7/fy7-16/exercises/exercises.json:349 — "Liitokset vaimentavat myös." on epäselvä (carried over) — "Myös liitokset vaimentavat valoa. Paljonko vaimennusta jää itse kuidulle?"
 
 ## Checked
-- Delta: Kaava step now in order basic law, derived formula, simplification, then substitution, as aligned lines; the order teaches the derivation.
-- Each Kaava derivation read for algebra (sign, inequality, interpolation, ratios): consistent with the Sijoitus step.
-- Long derivations are split over lines, so they stay readable at 360 px.
-- Split paragraphs in Mallivastaus and Kuvaajan lukeminen (fy7-13) read better; content unchanged.
+- Delta only; diff judged in context, previous findings still hold.
+- Hash unchanged at start and end.
+- New feedback and solution wording is plain and correct; no answer disclosed.
+- Language checked: fi-easy.

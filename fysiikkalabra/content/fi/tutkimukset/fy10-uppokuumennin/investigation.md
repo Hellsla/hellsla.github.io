@@ -136,7 +136,7 @@ Lämpötila ajan funktiona on silloin suora, jonka kulmakerroin on $a = \dfrac{\
   <foreignObject x="152" y="54.5" width="58" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$a = \dfrac{\Delta T}{\Delta t}$</div></foreignObject>
 </svg>
 
-Kummankin mallin ehto on, että hyötysuhde pysyy vakiona. Se ei ole itsestään selvää: lämmin vesi luovuttaa ympäristöön sitä enemmän lämpöä, mitä suurempi on sen ja huoneilman lämpötilaero, ja lämmityksen alussa kuumennin ja astia lämpenevät ennen kuin vesi ehtii lämmetä. Mittaus näyttää, pysyvätkö pisteet suoralla koko mittausalueella.
+Kummankin mallin ehto on, että hyötysuhde pysyy vakiona. Se ei ole itsestään selvää: lämmin vesi luovuttaa ympäristöön sitä enemmän lämpöä, mitä suurempi on sen ja huoneilman lämpötilaero, ja lämmityksen alussa kuumennin lämpenee ennen kuin vesi ehtii lämmetä. Mittaus näyttää, pysyvätkö pisteet suoralla koko mittausalueella.
 :::
 
 ## Suunnittele
@@ -176,7 +176,7 @@ Voit käyttää esimerkiksi tällaista taulukkoa:
 Jos lämpötila-anturi kirjaa lämpötilan itse, kirjaa jännite ja sähkövirta käsin muutaman kerran mittauksen aikana. Jos ne muuttuvat, laske sähköenergia osissa.
 :::
 
-Muista mittausepävarmuus: kirjaa, kuinka tarkasti voit lukea lämpötilan, ja selvitä mittarien tarkkuus mittarin ohjeesta tai opettajalta. Jos lasket hyötysuhteen yksittäisestä lukemasta, lämpötilan muutoksen epävarmuuteen vaikuttavat molemmat lukemat, sekä $T$ että $T_0$. Kuvaajan kulmakertoimeen alkulämpötilan virhe ei vaikuta, koska se siirtää kaikkia pisteitä yhtä paljon. [[apua:fy1-3|Mittausepävarmuuden arvioiminen]]
+Muista mittausepävarmuus: kirjaa, kuinka tarkasti voit lukea lämpötilan, ja selvitä mittarien tarkkuus mittarin ohjeesta tai opettajalta. Jos lasket hyötysuhteen yksittäisestä lukemasta, lämpötilan muutoksen epävarmuuteen vaikuttavat molemmat lukemat, sekä veden lämpötila $T$ että alkulämpötila $T_0$. Kuvaajan kulmakertoimeen alkulämpötilan virhe ei vaikuta, koska se siirtää kaikkia pisteitä yhtä paljon. [[apua:fy1-3|Mittausepävarmuuden arvioiminen]]
 
 ## Käsittele tulokset
 
@@ -196,7 +196,7 @@ Kirjoita sovitetun suoran yhtälö ja vastaa:
 ::: tuki O OO
 Tarkista vastauksesi tästä.
 
-**Kuvaajan alku ja loppu.** Lämmityksen alussa kuumennin, astia ja lämpömittari lämpenevät, ennen kuin vesi ja lämpömittarin lukema ehtivät seurata. Siksi ensimmäiset pisteet voivat jäädä suoran alapuolelle, ja suora voi leikata akselin muualla kuin origossa. Tämä ei muuta suoran osan kulmakerrointa. Astia kuitenkin lämpenee veden mukana koko mittauksen ajan, ja sen saama lämpö pienentää kulmakerrointa ja siis hyötysuhdetta: tässä työssä se lasketaan häviöksi. Lopussa, kun vesi on selvästi huoneilmaa lämpimämpää, häviöt kasvavat ja pisteet voivat kaartua suoran alapuolelle. Sovita suora siihen osaan, jossa pisteet ovat suoralla, ja kerro raportissa, mitkä pisteet jätit pois ja miksi.
+**Kuvaajan alku ja loppu.** Lämmityksen alussa kuumennin lämpenee ensin, ja vesi ja lämpömittarin lukema seuraavat viiveellä. Siksi $Q$ kasvaa aluksi hitaammin kuin myöhemmin, ja vasta sen jälkeen pisteet asettuvat suoralle. Kun $Q$ piirretään $E$:n funktiona, suoraan osaan sovitettu suora leikkaa silloin pystyakselin origon alapuolella, ja aivan ensimmäiset pisteet voivat jäädä tämän suoran yläpuolelle. Viive ei muuta suoran osan kulmakerrointa. Astia kuitenkin lämpenee veden mukana koko mittauksen ajan, ja sen saama lämpö pienentää kulmakerrointa ja siis hyötysuhdetta: tässä työssä se lasketaan häviöksi. Lopussa, kun vesi on selvästi huoneilmaa lämpimämpää, häviöt kasvavat ja pisteet voivat kaartua suoran alapuolelle. Sovita suora siihen osaan, jossa pisteet ovat suoralla, ja kerro raportissa, mitkä pisteet jätit pois ja miksi.
 
 **Miksi kuvaaja eikä yksi piste?** Yhdestä mittauspisteestä laskettu $\eta = Q/E$ sisältää lämmityksen alun viiveen ja yksittäisen lukeman virheen, ja viimeisessä pisteessä myös lopun suuremmat häviöt. Kulmakerroin kertoo, kuinka paljon lämpöä vesi saa jokaista lisää tuotua joulea kohden, ja kuvaaja näyttää samalla, onko suhde vakio.
 :::
@@ -213,7 +213,7 @@ Kulmakertoimen epävarmuuden $\Delta a$ voit arvioida jommallakummalla tavalla:
 - **Sovitusohjelman keskivirhe.** Monet ohjelmat ilmoittavat kulmakertoimen keskivirheen. Käytä sitä epävarmuutena $\Delta a$.
 - **Jyrkin ja loivin suora.** Piirrä jyrkin ja loivin suora, jotka vielä sopivat pisteisiin niiden epävarmuuksien rajoissa. Määritä niiden kulmakertoimet $a_\text{max}$ ja $a_\text{min}$ ja arvioi epävarmuus vaihteluvälin puolikkaana: $\Delta a = \dfrac{a_\text{max} - a_\text{min}}{2}$.
 
-Sovitus näkee vain pisteiden hajonnan. Jos veden massa, jännite tai sähkövirta on mitattu hieman väärin, kaikki pisteet siirtyvät samassa suhteessa, ja kulmakerroin muuttuu ilman, että pisteet hajoavat. Lisää siksi niiden suhteelliset epävarmuudet kulmakertoimen suhteelliseen epävarmuuteen. Kummassakin mallissa
+Sovitus näkee vain pisteiden hajonnan. Jos veden massa, jännite tai sähkövirta on mitattu hieman väärin, hyötysuhde muuttuu ilman, että pisteet hajoavat: mallissa 1 kaikki pisteet siirtyvät samassa suhteessa ja kulmakerroin muuttuu, mallissa 2 virhe tulee mukaan vasta, kun $\eta$ lasketaan kulmakertoimesta. Lisää siksi niiden suhteelliset epävarmuudet kulmakertoimen suhteelliseen epävarmuuteen. Kummassakin mallissa
 
 ```latex
 \frac{\Delta \eta}{\eta} \approx \frac{\Delta a}{a} + \frac{\Delta m}{m} + \frac{\Delta U}{U} + \frac{\Delta I}{I}
@@ -237,7 +237,7 @@ Kirjoita työstä työselostus FY10:n työselostuspohjalla ja käy läpi sen kai
 - **Tausta ja teoria:** miten sähköenergia ja veden saama lämpö lasketaan ja miksi valitsemasi kuvaajan kulmakertoimesta saadaan hyötysuhde.
 - **Koejärjestely ja menetelmä:** kytkentäkaavio, jossa näkyy, miten mittarit on kytketty, sekä työturvallisuus.
 - **Mittaustulokset:** alkuperäiset lukemat omissa sarakkeissaan ja johdetut suureet niiden oikealla puolella, sekä veden massa, alkulämpötila ja huoneen lämpötila.
-- **Tulosten käsittely ja tulos:** kuvaaja, sovitettu suora, mahdollisesti pois jätetyt pisteet perusteluineen $\eta \pm \Delta\eta$ oikein pyöristettynä sekä perustelu sille, miksi tulos määritettiin kulmakertoimesta eikä yksittäisestä pisteestä.
+- **Tulosten käsittely ja tulos:** kuvaaja, sovitettu suora, mahdollisesti pois jätetyt pisteet perusteluineen, $\eta \pm \Delta\eta$ oikein pyöristettynä sekä perustelu sille, miksi tulos määritettiin kulmakertoimesta eikä yksittäisestä pisteestä.
 - **Luotettavuus:** konkreettiset epävarmuuden lähteet ja niiden vaikutuksen suunta.
 
 ## Laajennus: eristyksen vaikutus
@@ -247,7 +247,7 @@ Kalorimetrin tehtävä on vähentää lämmön siirtymistä ympäristöön. Tutk
 Vertaa kahdella järjestelyllä saatuja hyötysuhteita epävarmuuksineen: mahtuvatko ne toistensa epävarmuusväleihin? Päällekkäiset välit tarkoittavat, että tulokset ovat sopusoinnussa, eivät sitä, että ne on todistettu samoiksi. Näkyykö ero myös siinä, missä kohdassa pisteet alkavat kaartua suoralta?
 
 ::: tuki O OO
-**Vihjeitä.** Muuta vain yhtä asiaa kerrallaan: käytä samaa veden massaa, samaa alkulämpötilaa ja samaa kuumenninta ja pidä sähkövirta samana. Muuten et tiedä, mistä mahdollinen ero johtuu.
+**Vihjeitä.** Muuta vain yhtä asiaa kerrallaan: käytä samaa veden massaa, samaa alkulämpötilaa ja samaa kuumenninta ja pidä sähkövirta samana. Muuten et tiedä, mistä mahdollinen ero johtuu. Puhtaimmin eristyksen vaikutusta voit tutkia, kun poistat vain kannen. Jos vaihdat kalorimetrin dekantterilasiin, myös astian lämpökapasiteetti muuttuu: lasin lämpenemiseen kuluu eri määrä energiaa kuin kalorimetrin sisäastian lämpenemiseen, joten eristys selittää erosta vain osan.
 :::
 
 Muista turvallisuus myös laajennuksessa: kierukan on oltava koko ajan veden alla, ja lasiastia kuumenee.

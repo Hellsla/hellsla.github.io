@@ -74,7 +74,7 @@ Q &= (m_\text{before} - m_\text{after}) \cdot c^2 \\
 \end{aligned}
 ```
 
-This $Q$ is the energy of *one reaction*. Later the letter $Q$ also names the fusion gain of a whole plasma (chapter *Inside ITER: the machine and fusion gain*). The two are different quantities.
+The second form works only when the numbers of protons and of neutrons stay the same, as in D–T fusion and in the fission of uranium. If a proton turns into a neutron, as in the Sun, use the masses. This $Q$ is the energy of *one reaction*. Later the letter $Q$ also names the fusion gain of a whole plasma (chapter *Inside ITER: the machine and fusion gain*). The two are different quantities.
 
 Both sides of the peak can climb towards it:
 
@@ -182,5 +182,5 @@ Lise Meitner was an Austrian physicist who worked for about thirty years in Berl
 - Mass and energy are equivalent: $E = \Delta m \cdot c^2$, and $1\ \text{u} \cdot c^2 = 931.5\ \text{MeV}$.
 - A nucleus has less mass than its free nucleons. The mass defect times $c^2$ is the binding energy $B$, the energy needed to take the nucleus apart.
 - The binding energy per nucleon $B/A$ peaks near iron-56 and nickel-62 at about $8.8\ \text{MeV}$.
-- Fusion of light nuclei and fission of heavy nuclei both move towards the peak, so both release energy: $Q = B_\text{after} - B_\text{before}$.
+- Fusion of light nuclei and fission of heavy nuclei both move towards the peak, so both release energy: $Q = B_\text{after} - B_\text{before}$ when the numbers of protons and of neutrons stay the same.
 - D–T fusion releases $17.6\ \text{MeV}$; the fission of uranium-235 about $200\ \text{MeV}$, but fusion gives more energy per nucleon of fuel.

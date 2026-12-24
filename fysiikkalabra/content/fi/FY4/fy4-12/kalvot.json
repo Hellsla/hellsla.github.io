@@ -72,7 +72,7 @@
      "left": [
        {"p": "**Kohtaamisessa paikat ovat yhtä suuret.** Nopeudet ovat yleensä erisuuret.", "f": false},
        {"p": "$(t,v)$-kuvaajien leikkauspiste **ei** ole kohtaaminen: siinä nopeudet ovat yhtä suuret."},
-       {"p": "Kun takana oleva lähtee hitaampana ja kiihtyy tasaisesti, **etumatka** tasaisesti liikkuvaan **on suurimmillaan**, kun nopeudet ovat yhtä suuret."}
+       {"p": "Kun takana oleva lähtee hitaampana ja kiihtyy tasaisesti, tasaisesti liikkuvan **etumatka on suurimmillaan**, kun nopeudet ovat yhtä suuret."}
      ],
      "right": [{"fig": "kalvo/gap", "f": false}],
      "notes": "Sama tilanne kuin edellä. Alueiden pinta-alat: etumatka kasvaa $9\\,\\text{m}$ ja pienenee $9\\,\\text{m}$."},

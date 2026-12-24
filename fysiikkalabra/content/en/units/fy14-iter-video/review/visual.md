@@ -1,7 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bbd7244a0d911e1e
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: e00d58fd02f332d8
 
-1. Blocking: none
-   All boxes otherwise render cleanly: no overflow at 390 or 1280 px, answer opens inside the box, math renders (no raw $ or \n), consistent look and spacing.
-2. Checked: preview/en/fy14-iter-video.html, every Stop and think box with all details open, clipped context captures at 390 px and 1280 px (page overflow test, no overflow). Built with scripts/screenshot.py (review/shots/ contact sheets generated).
+## Blocking
+- none
+
+## Polish
+- none
+
+## Checked
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Claims table at both widths: the tritium cell with "mainly" wraps cleanly (the earlier Polish item is resolved).
+
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3d28316f761b3f87
-SCOPE: delta added-exercise from 3c539493529e1ad9 base 7c23a78e2fbb
+CONTENT-HASH: 260d639e895a70df
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta: only the added exercise fy3-6-L1-10. Captures current for this hash (stamp.txt matches).
-- Opened at 1280 px with answers, feedback and solution open: fy3-6-open-exercises-1280-9.
-- Question, options, reason options, feedback, solution blocks (asked, principle, assumptions, formula, estimate, calculation, answer, reasonableness) render as KaTeX, aligned rows, no clipping or overflow; units upright with thin space; the new exercise reads like its neighbours. No figure is shown by it.
-- No 390 px open-solution capture exists; layout at 360 px is in the packet's deterministic scope.
-- Hash re-run at the end: unchanged.
+- Delta: the reworded opening in 2 solution Principle paragraph(s).
+- Own element captures from the current preview page: each changed paragraph at 390 px, and its surrounding block at 1280 px.
+- Natural wording, terms and maths render correctly; no clipping.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

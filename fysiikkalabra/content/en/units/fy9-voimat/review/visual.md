@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e7d492cb14a01a51
+CONTENT-HASH: d4c965acc29f4140
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review (23.12.2026) of the pushed air-resistance force in lentopallo and the car diagram of s4 (force named with its side); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None. (Minor: the criterion mixes a chained aligned block with trailing prose; acceptable.)
+None.
 
 ## Checked
-- Changed criteria texts in packet-en.md: LaTeX for every number with unit, aligned blocks, decimal comma/point per language, wording parity across languages.
+- 360 px captures, theory card, s4 and lentopallo with their diagrams: same result.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

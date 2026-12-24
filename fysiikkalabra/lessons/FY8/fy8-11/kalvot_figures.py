@@ -144,7 +144,7 @@ def pred_linear():
 
 
 def pred_exp():
-    return _option("c", [(g, 1000 * 1.04 ** g) for g in range(31)], r"N_{30} \approx 3000")
+    return _option("c", [(g, 1000 * 1.04 ** g) for g in range(31)], r"N_{30} \approx 3200")
 
 
 def pred_explode():
@@ -231,8 +231,10 @@ def _reaktori():
         x, wd = (float(re.search(rf' {k}="([\d.]+)"', g)[1]) for k in ("x", "width"))
         if abs(x + wd / 2 - 265) < 1 and float(re.search(r' y="([\d.]+)"', g)[1]) > 300:
             svg = svg.replace(g, g.replace(f' x="{re.search(chr(32) + "x=.([0-9.]+)", g)[1]}"', f' x="{x - 13}"', 1))
+    sea = next(m for m in re.finditer(r"<foreignObject.*?</foreignObject>", svg, re.S) if ' x="452"' in m[0])   # "sea water" clear of it
+    svg = svg[:sea.start()] + sea[0].replace(' x="452"', ' x="464"', 1) + svg[sea.end():]
     f = Fig("kal811-cond", 380, "lauhdutin")
-    f.tex(395, 358, r"\text{lauhdutin}", "middle")
+    f.tex(380, 358, r"\text{lauhdutin}", "middle")
     return svg.replace("</svg>", re.search(r"<foreignObject.*</foreignObject>", f.svg(), re.S)[0] + "</svg>")
 
 

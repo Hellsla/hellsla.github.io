@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e7d492cb14a01a51
+CONTENT-HASH: d4c965acc29f4140
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the recalculation fixes and figure corrections of 23.12.2026 (change since claude/loppuluku-fy9-2-korjaukset), en fy9-voimat; the rest not re-judged.
+
 ## Blocking
 None.
+
 ## Polish
-- s8 d: the five criteria for a 5 p part are well graded; the reasonableness criterion is checkable by a student (17.6 m upper bound).
-- Merging sig-fig precision into the calculation criterion (s7 a/b, s9 a) is fine, but state in the criterion that the unrounded value is credited if the answer is rounded to two figures.
+None.
+
 ## Checked
-- Changed points sum to task totals; weights follow demand (a/b with 3-5 criteria 3-5 p, reasoning parts not over-weighted).
-- Criteria observable and non-duplicating; the new reasonableness (s8 d) and units_precision (s9 b) criteria are distinct from the neighbouring ones. No new mandatory tasks.
+- Force diagrams: the pushed force is now named with its side; one diagram captured (lentopallo, fi): recognisable, and it stands before the equation in the solution.
+- en text read in the word diff; numbers' correctness is the science role's.

@@ -46,7 +46,7 @@
      "right": [{"fig": "fy4-6/kitka", "f": false}],
      "notes": "Kuvaajasta: lepokitka kasvaa vedon mukana, lähtökitkan jälkeen kitka putoaa ja pysyy likimain vakiona."},
 
-    {"type": "pohdi", "id": "lava", "title": "Auto kiihtyy. Mihin kitka vaikuttaa laatikkoon?", "cols": "c64",
+    {"type": "pohdi", "id": "lava", "title": "Auto kiihtyy. Mihin suuntaan kitka vaikuttaa laatikkoon?", "cols": "c64",
      "left": [{"fig": "kalvo/truck", "f": false}, {"p": "Laatikko ei liu'u lavalla. Ilmanvastus jätetään huomiotta.", "f": false}],
      "right": [{"fig": "kalvo/truck-fbd", "f": "k"}, {"p": "**Eteenpäin**, liikkeen suuntaan. Kitka ei aina vastusta liikettä.", "f": "k"}],
      "notes": "Jatko: kävellessä jalka työntää maata taaksepäin, ja maan lepokitka työntää jalkaa eteenpäin."},

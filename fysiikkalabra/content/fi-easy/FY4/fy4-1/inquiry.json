@@ -330,7 +330,7 @@
         "prompt": "Valitse sovitetulta suoralta toinen piste. Sen pitää olla kaukana alkupisteestä $(0\\,\\text{s};\\, 4{,}1\\,\\text{m})$. Lue pisteen $t$ ja $x$ kuvaajasta. Laske suoran kulmakerroin eli robotin nopeus näiden kahden pisteen avulla. Vastaa yksikössä $\\text{m/s}$.",
         "answer": 1.5,
         "unit": "m/s",
-        "tolerance": 0.03,
+        "tolerance": 0.08,
         "hints": [
           "Suora ei kulje kaikkien mittauspisteiden kautta. Lue siksi piste suoralta. Älä lue sitä taulukosta. Valitse piste, joka on kaukana alkupisteestä, esimerkiksi lähellä hetkeä $t = 10\\,\\text{s}$. Kirjaa sen $t$ ja $x$.",
           "$v = \\dfrac{\\Delta x}{\\Delta t} = \\dfrac{x_2 - x_1}{t_2 - t_1}$. Alkupiste on $(0\\,\\text{s};\\, 4{,}1\\,\\text{m})$; suora päättyy noin paikkaan $19\\,\\text{m}$.",
@@ -536,7 +536,7 @@
         "Sanon, että siirtymä on paikan muutos loppupaikka miinus alkupaikka, ja se on nolla, kun loppupaikka on sama kuin alkupaikka.",
         "Sanon, että matka on reitin pituus eikä riipu suunnasta.",
         "Sanon, että nopeus on kuvaajan kulmakerroin $\\dfrac{\\Delta x}{\\Delta t}$: jyrkkyys kertoo suuruuden ja nousu tai lasku suunnan.",
-        "Käytän yksiköitä oikein: matka ja siirtymä kilometreinä."
+        "Käytän käsitteitä paikka, siirtymä ja nopeus oikein."
       ],
       "model": "Pyöräilijä ajaa kaupalle $2{,}0\\,\\text{km}$ ja takaisin. Reitin pituus eli matka on siis $4{,}0\\,\\text{km}$. Siirtymä $\\Delta x = x_2 - x_1$ on kuitenkin paikan muutos alkupaikasta loppupaikkaan. Loppupaikka on sama kuin alkupaikka, joten $\\Delta x = 0$. $(t, x)$-kuvaajassa nopeus on suoran kulmakerroin $v = \\dfrac{\\Delta x}{\\Delta t}$. Mitä jyrkempi suora, sitä suurempi on nopeuden suuruus. Nouseva suora tarkoittaa positiivista nopeutta. Laskeva suora tarkoittaa negatiivista nopeutta. Pyöräilijän kuvaajassa on nouseva osa matkalla kauppaan ja laskeva osa paluumatkalla."
     },

@@ -89,7 +89,7 @@
    "kind": [
     "error"
    ],
-   "text": "Pakettiauton massa on $1800\\,\\text{kg}$ ja nopeus $36\\,\\text{km/h}$.\n\nOpiskelija laski auton liikemäärän näin: ”$p = mv = 1800 \\cdot 36 = 64\\,800\\,\\text{kg}\\cdot\\text{m/s}$.”\n\nMikä on opiskelijan ratkaisun virhe? Laske auton liikemäärä oikein. Kirjoita vastauslaatikkoon liikemäärän suuruus.",
+   "text": "Pakettiauton massa on $1800\\,\\text{kg}$ ja nopeus $36\\,\\text{km/h}$.\n\nOpiskelija laski auton liikemäärän näin: ”$p = mv$ $= 1800 \\cdot 36 = 64\\,800\\,\\text{kg}\\cdot\\text{m/s}$.”\n\nMikä on opiskelijan ratkaisun virhe? Laske auton liikemäärä oikein. Kirjoita vastauslaatikkoon liikemäärän suuruus.",
    "answer": 18000.0,
    "unit": "kg·m/s",
    "tolerance": 0.02
@@ -247,7 +247,7 @@
     "data",
     "graph"
    ],
-   "text": "Ilmatyynyradalla kärry liikkuu nopeudella $1{,}50\\,\\text{m/s}$ kohti radan päätyä ja kimpoaa siitä takaisin. Kärryn massa on $0{,}50\\,\\text{kg}$. Päädyn voima-anturi mittasi kymmenen millisekunnin välein voiman $F$, jolla pääty työntää kärryä törmäyksen aikana. Voima osoittaa poispäin päädystä. Taulukko on esimerkkiaineisto. Radan kitka ja ilmanvastus jätetään huomiotta.\n\nPiirrä mittauspisteistä $(t, F)$-kuvaaja. Laske sen alle jäävä pinta-ala puolisuunnikkaiden summana. Laske pinta-alan avulla kärryn nopeuden muutoksen suuruus törmäyksessä. Kirjoita vastauslaatikkoon nopeuden muutoksen suuruus.",
+   "text": "Ilmatyynyradalla kärry liikkuu nopeudella $1{,}50\\,\\text{m/s}$ kohti radan päätyä ja kimpoaa siitä takaisin. Kärryn massa on $0{,}50\\,\\text{kg}$. Päädyn voima-anturi mittasi kymmenen millisekunnin välein voiman $F$, jolla pääty työntää kärryä törmäyksen aikana. Voima osoittaa poispäin päädystä. Taulukko on esimerkkiaineisto. Radan kitka ja ilmanvastus jätetään huomiotta.\n\nPiirrä mittauspisteistä $(t, F)$-kuvaaja. Laske sen alle jäävä pinta-ala puolisuunnikkaiden summana. Yhden puolisuunnikkaan pinta-ala on $\\tfrac{1}{2}(F_1 + F_2)\\,\\Delta t$. Tässä $F_1$ ja $F_2$ ovat vierekkäiset lukemat. Laske pinta-alan avulla kärryn nopeuden muutoksen suuruus törmäyksessä. Kirjoita vastauslaatikkoon nopeuden muutoksen suuruus.",
    "answer": 2.88,
    "unit": "m/s",
    "tolerance": 0.04,
@@ -303,7 +303,12 @@
    "figure": "fy4-9/tarkistus-kolmio",
    "answer": 450.0,
    "unit": "N",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 900, "feedback": "Tämä on suurin voima. Voima muuttuu koko ajan. Keskimääräinen voima saadaan impulssista."},
+    {"value": 5.4, "feedback": "Tämä on impulssi. Kysytään keskimääräistä voimaa. Jaa impulssi kosketuksen kestolla."},
+    {"value": 5400, "feedback": "Tämä on kuvaajan alle jäävä pinta-ala, ei voima. Jaa pinta-ala ajalla ja tarkista ajan yksikkö."}
+   ]
   },
   {
    "id": "fy4-9-L2-09",
@@ -378,7 +383,14 @@
    "figure": "fy4-9/ex-potku",
    "answer": 3.0,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 2, "feedback": "Impulssista saat nopeuden muutoksen. Pulkka liikkui jo ennen työntöä."},
+    {"value": 3.5, "feedback": "Laskit alueen suorakulmiona. Alussa ja lopussa voima on pienempi. Siksi alue ei ole suorakulmio."},
+    {"value": 2.25, "feedback": "Impulssisi on puolet tulosta \"suurin voima kertaa koko aika\". Se sopii vain kolmioon. Tässä voima pysyy välillä samana. Minkä muotoinen alue on?"},
+    {"value": 2.5, "feedback": "Tarkista kaksi asiaa. Impulssi on koko kuvaajan alle jäävä pinta-ala, myös nousevan ja laskevan osan alla. Pulkka myös liikkui jo ennen työntöä."},
+    {"value": 48, "feedback": "Tämä on impulssi. Kysytään nopeutta. Miten impulssi muuttaa liikemäärää?"}
+   ]
   },
   {
    "id": "fy4-9-L3-02",
@@ -404,7 +416,7 @@
     "model",
     "reasoning"
    ],
-   "text": "Törmäyskokeessa mitattiin vaakasuuntainen voima $F$, jolla turvatyyny pysäytti kuljettajaa esittävän nuken. Nuken massa on $70\\,\\text{kg}$. Nukke pysähtyi turvatyynyyn kokonaan ajassa $100\\,\\text{ms}$. Voima osoittaa ajosuuntaa vastaan. Taulukko on esimerkkiaineisto. Oletetaan, että vaakasuunnassa nukkeen vaikuttaa vain turvatyynyn voima.\n\na) Piirrä mittauspisteistä $(t, F)$-kuvaaja. Laske sen alle jäävä pinta-ala puolisuunnikkaiden summana.\n\nb) Laske pinta-alan avulla nuken nopeus ennen törmäystä yksikössä $\\text{km/h}$.\n\nc) Nukke olisi voinut osua samalla nopeudella jäykkään ohjauspyörään ja pysähtyä vain ajassa $25\\,\\text{ms}$. Laske tässä tapauksessa keskimääräinen voima. Vertaa sitä taulukon suurimpaan voimaan. Perustele, miksi turvatyyny suojaa.\n\nKirjoita vastauslaatikkoon b-kohdan tulos.",
+   "text": "Törmäyskokeessa mitattiin vaakasuuntainen voima $F$, jolla turvatyyny pysäytti kuljettajaa esittävän nuken. Nuken massa on $70\\,\\text{kg}$. Nukke pysähtyi turvatyynyyn kokonaan ajassa $100\\,\\text{ms}$. Voima osoittaa ajosuuntaa vastaan. Taulukko on esimerkkiaineisto. Oletetaan, että vaakasuunnassa nukkeen vaikuttaa vain turvatyynyn voima.\n\na) Piirrä mittauspisteistä $(t, F)$-kuvaaja. Laske sen alle jäävä pinta-ala puolisuunnikkaiden summana. Yhden puolisuunnikkaan pinta-ala on $\\tfrac{1}{2}(F_1 + F_2)\\,\\Delta t$. Tässä $F_1$ ja $F_2$ ovat vierekkäiset lukemat.\n\nb) Laske pinta-alan avulla nuken nopeus ennen törmäystä yksikössä $\\text{km/h}$.\n\nc) Nukke olisi voinut osua samalla nopeudella jäykkään ohjauspyörään ja pysähtyä vain ajassa $25\\,\\text{ms}$. Laske tässä tapauksessa keskimääräinen voima. Vertaa sitä taulukon suurimpaan voimaan. Perustele, miksi turvatyyny suojaa.\n\nKirjoita vastauslaatikkoon b-kohdan tulos.",
    "answer": 50.45,
    "unit": "km/h",
    "tolerance": 0.03,

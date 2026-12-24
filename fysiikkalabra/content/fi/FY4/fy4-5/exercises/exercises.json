@@ -17,7 +17,13 @@
       "answer": 15,
       "unit": "N",
       "tolerance": 0.02,
-      "figure": "fy4-5/ruutu"
+      "figure": "fy4-5/ruutu",
+      "mistakes": [
+        {"value": 125, "feedback": "Laskit kaikkien nuolten pituudet yhteen. Voimilla on suunta: vastakkaissuuntaiset voimat vähennetään toisistaan."},
+        {"value": 65, "feedback": "Vaakasuorat voimat vaikuttavat vastakkaisiin suuntiin. Mitä niille tehdään, kun lasketaan kokonaisvoima?"},
+        {"value": 40, "feedback": "Tämä on yksi voima. Kokonaisvoima on kaikkien voimien vektorisumma."},
+        {"value": 1.5, "feedback": "Laskit ruutuina. Muunna ruudut newtoneiksi: tehtävä kertoo, mitä yksi ruutu vastaa."}
+      ]
     },
     {
       "id": "fy4-5-L1-03",
@@ -289,7 +295,14 @@
       "unit": "m/s²",
       "tolerance": 0.02,
       "figure": "fy4-5/ruutu-vinot",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 2, "feedback": "Laskit voimat ruutuina. Muunna ne newtoneiksi ennen kuin jaat massalla."},
+        {"value": 10, "feedback": "Tämä on kokonaisvoima. Kysyttiin kiihtyvyyttä: mikä laki yhdistää ne?"},
+        {"value": 5.6, "feedback": "Laskit x- ja y-suuntaiset summat yhteen. Ne ovat kohtisuorassa, joten suuruus lasketaan Pythagoraan lauseella."},
+        {"value": 8.511, "feedback": "Laskit voimien suuruudet yhteen. Voimat osoittavat eri suuntiin, joten summaa ensin x- ja y-komponentit erikseen."},
+        {"value": 3.2, "feedback": "Huomioit vain yhden suunnan. Kokonaisvoimassa on sekä x- että y-komponentti."}
+      ]
     }
   ],
   "level3": [

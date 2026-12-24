@@ -92,7 +92,7 @@
      "left": [
        {"p": "Levosta huipulta, korkeudelta $h$, tasaiselle. Nollataso tasaisella:", "f": false},
        {"math": "mgh - \\mu m g\\,(x_1 + x_2) = 0"},
-       {"math": "x_1 + x_2 = \\frac{h}{\\mu}", "main": true},
+       {"math": "x_1 + x_2 = \\frac{h}{\\mu}", "f": "r", "main": true},
        {"p": "Kaltevuuskulma ei näy tuloksessa."},
        {"p": "**Malli:** sama $\\mu$, ilmanvastus ja juuren mutka pieniä, $\\tan\\alpha > \\mu$.", "f": false}
      ],
@@ -110,9 +110,9 @@
 
     {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: pulkka rinteessä", "box": "Ratkaisu 1", "cols": "c64",
      "left": [
-       {"h": "a) Voimakuvio: tukivoima ei tee työtä"},
+       {"h": "Voimakuvio: tukivoima ei tee työtä"},
        {"math": "\\qf{N} = mg\\cos\\alpha, \\quad \\qf{F_\\mu} = \\mu mg\\cos\\alpha"},
-       {"h": "b) Nopeus kysytään: energiaperiaate, $h = L\\sin\\alpha$"},
+       {"h": "Nopeus kysytään: energiaperiaate, $h = L\\sin\\alpha$"},
        {"math": "mgL\\sin\\alpha - \\mu mg\\cos\\alpha \\cdot L = \\tfrac12 m\\qv{v}^2"},
        {"math": "\\qv{v} = \\sqrt{2gL(\\sin\\alpha - \\mu\\cos\\alpha)}", "main": true},
        {"math": "\\qv{v} = \\sqrt{2 \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 25{,}0\\,\\text{m}\\,(\\sin 20{,}0^\\circ - 0{,}200\\cos 20{,}0^\\circ)}"},

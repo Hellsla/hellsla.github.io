@@ -1,23 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 19e8fb6cea9bc37c
+CONTENT-HASH: 4850bc598bad8044
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- s2 c: "two significant figures" for 160 s is ambiguous (160 s may read as three); unchanged wording, optional.
-- s5 c: the "over 3 % apart" rule is a rule of thumb; acceptable.
+None.
 
 ## Checked
-Point sums recomputed: s1 7+4+4=15, s2 5+3+4+3=15, s3 6+5+4=15, s4 5+4+3+3=15, s5 4+5+3+3=15, s7 3+4+4+4=15, s8 4+4+4+3=15; criterion points sum to each part total.
-Numbers recomputed: tan 25° = 0,466; t = 160 s, 8,0 kJ; g 9,70, gmax 10,67, gmin 8,92, Δg 0,87; r = 0,10/4,013 = 2,5 cm; ρ 2677, ρmax 2757, ρmin 2601, Δρ 78 kg/m³, 3 %; I = 4,9 A and check 12 mT. Added criteria match the model solutions; the three languages carry the same numbers.
-
-## Layout re-review (B 312, formulas moved into aligned blocks, no change to numbers or physics)
-## Blocking
-None.
-## Polish
-None.
-## Checked
-Only the one changed detail line. Numbers, units and formula are identical before and after. 50 W x 160 s = 8.0 kJ, and 0.200 x 2.0 x 20 = 8.0 kJ, so the check is correct. Physics unchanged.
+- s1 a: 0.1 degrees, 0.2 N and 1 g are the resolutions the task gives; each belongs to the method named.
+- s5 c: 2680 + 80 = 2760 kg/m³, 40 below 2800; basalt is reached above 2800 - 2680 = 120 kg/m³, 120/2680 = 4.5 %. The earlier Blocking finding is fixed in the solution and the rubric.
+- s6 b: free least-squares fit k = 0.121 s²/m, intercept -0.02 ± 0.14 m. s7 a: slope 0.214, intercept 0.01 N. Both agree with a line through the origin.
+- s9: the ammeter is between the battery and the junction with the voltmeter, as R = Rs + RA needs. Fit: slope -2.300 ohm, 4.522 V; the end points are 0.002 V off the line.
+- s10 a: fitted slope 1.454, end rows 1.451; the first and last rows are 0.006 and 0.005 off the line in sin α1, so "almost on the line" holds.

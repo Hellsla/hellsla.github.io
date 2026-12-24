@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 1042381a8856746d
+CONTENT-HASH: 28736f5134816233
 
 ## Blocking
 
 ## Polish
-- [Minor] tasks.json k1 d): the rule says what to do when the coefficient is over 3 but leaves the other case implied. An optional addition for S2 readers: "Muuten valitse sama kymmenpotenssi."
+- [Minor] Major, saa odottaa: lang/fi-easy.json (yhteinen teksti, ei tämän kokeen sisältöä), "Kokeen osat": "mutta kaikki tehtävät eivät lasketa" on kielioppivirhe lihavoidussa ohjeessa. Korjaa omassa yhteisen tiedoston muutoksessa: "mutta kaikkia tehtäviä ei lasketa mukaan."
+- [Minor] solutions.md k2 a ja k6 e: luettelot näkyvät yhdysmerkillä alkavina riveinä. Korjaa merkintä tai kirjoita virkkeiksi.
+- [Minor] solutions.md k2 a: "Pultti A." ei nimeä voimaa. "Pultti A: pultin voima."
+- [Minor] solutions.md k7 d Annettu: "vertailuaika tasolla 83 dB 12,7 h". Kirjoita "tasolla 83 dB vertailuaika on 12,7 h".
+- [Minor] kuvio fy5-k1-doppler: paneelien katkoviiva kulkee kuvaajien A ja B nollien läpi. Siirrä viivaa tai merkintöjä.
 
 ## Checked
-- Delta review: only the changed order-of-magnitude sentence in k1 d) was reviewed. The rest of the exam was not re-reviewed; it rests on the previous fi-easy visual PASS, whose polish notes were not rechecked.
-- `git diff origin/main` for content/fi-easy/FY5/koe: the diff is that sentence.
-- Own captures of the k1 d) card from preview/fi-easy/FY5-koe.html at 390 and 1280 px: text wraps cleanly, no clipping or overflow, options and points intact, 0 KaTeX errors.
-- Finnish: short, natural sentences in one voice. The plain "3" (no unit) reads normally. The sentence sits well between the given values and the question; negative powers in the options render clearly.
+- Delta by the caller's scope (packet says full): since the last full PASS only the panel B label in figure fy5-k oscillation moved; text unchanged, so its Polish items are carried.
+- Own captures of the current preview page: that figure at 360, 390, 1280 px (label clear); all 8 figures at 390 px; first screen at 390 px.
+- No page overflow or KaTeX errors at 360, 390, 1280 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

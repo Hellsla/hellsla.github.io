@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c5ba678147e84a10
+CONTENT-HASH: 030474959333df55
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta round 2: fy7-11-L1-05 Kaava first row split into two lines (&+ continuation); no maths, numbers or answers changed.
-- Derivation order (basic law, derived formula, Sijoitus) and the formula used in Sijoitus unchanged.
-- Layout-only change; layout checks green. Hash identical at start and end.
+- Delta: only common-mistake values and feedback added; each matches the error it names (angles instead of sines, v = c·n, missing apex angle, single travel time instead of difference, antisolar-point geometry).
+- Feedback asks or points to the step and does not give the result.
+- No mistake value within tolerance of an answer.
+- Language checked: fi. Hash unchanged at start and end.

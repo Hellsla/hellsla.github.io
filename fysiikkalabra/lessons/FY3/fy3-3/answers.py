@@ -4,9 +4,9 @@ C0 = 273.15                                   # T = theta + 273,15
 a = {}
 a["fy3-3-L1-01"] = round(21 + C0)             # 294,15 K -> 294 K
 a["fy3-3-L1-02"] = round(350 - C0)            # 76,85 °C -> 77 °C
-a["fy3-3-L1-03"] = round(77.4 - C0)           # -195,75 °C -> -196 °C
+# L1-03 is multiple choice (mean kinetic energy doubles with the kelvin temperature): no number
 a["fy3-3-L1-04"] = 45 - 20                    # dT = dtheta = 25 K
-a["fy3-3-L1-05"] = round(2.7 - C0, -1)        # -270,45 °C -> -270 °C
+a["fy3-3-L1-05"] = round((327 + C0) / (27 + C0), 1)   # 600,15 K / 300,15 K = 2,00 -> 2,0
 a["fy3-3-L2-01"] = round(288 + 45 - C0)       # T2 = 333 K -> 59,85 °C
 k = (123 - 90.0) / 100                        # slope 0,33 kPa/°C
 a["fy3-3-L2-02"] = round(90.0 + k * 35)       # 101,55 kPa
@@ -29,5 +29,5 @@ a["fy3-3-L3-04"] = round(sum(mouth) / 5 - sum(fore) / 5, 1)   # 37,0 - 36,4 = 0,
 p1, p3 = 600 + 101, 900 + 101                  # L3-05: total pressures 701 kPa and 1001 kPa; T1 = 293,15 K
 a["fy3-3-L3-05"] = round((20.0 + C0) * p3 / p1 - C0)   # T3 = 418,6 K -> 145,5 °C -> 145 °C (at 60,0 °C: 796,7 kPa total, 695,7 kPa gauge, KE +13,6 %)
 a["fy3-3-L1-10"] = -196 + C0                       # MAFY (Aineiden olomuodon muutokset: Kaasut) N2 boiling point -196 °C -> 77,15 K -> 77 K
-a["fy3-3-L2-08"] = (100 - 75) / ((102.5 - 75) / (100 - 0))   # figure fy3-3/extrapolation-points (values read from the graph; p0 = 75 kPa on a grid line, last point ~102,5 kPa): slope 0,275 kPa/°C, p = 100 kPa at theta = 25 / 0,275 = 90,9 °C -> 91 °C; tolerance 0,08 covers reading error of about 1 kPa
+a["fy3-3-L2-08"] = (100 - 75) / ((102.5 - 75) / (100 - 0))   # figure fy3-3/extrapolation-points (values read from the graph; p0 = 75 kPa on a grid line, last point ~102,5 kPa): slope 0,275 kPa/°C, p = 100 kPa at theta = 25 / 0,275 = 90,9 °C -> 91 °C; tolerance 0,05 covers readings 102–103 kPa (92,6–89,3 °C) and leaves out p ~ theta (97,6 °C)
 print(json.dumps(a))

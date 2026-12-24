@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3c81cd008f9d5321
+CONTENT-HASH: 83f57cae0ee3ceb9
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] tarkista task 4 — "Add one sentence to your notebook" sits directly above the main answer box — "Write one more sentence in your notebook (not in the box below)".
+- none
 
 ## Checked
-- Delta `HEAD~1..HEAD` (cd2200dd); hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), outside requests blocked.
-- Viewed: line under the Investigation 2 table ($2322\ \text{s}$ typeset, wraps cleanly). No KaTeX error or overflow.
-- The added source-note clause is source text only; it was not found in the rendered page.
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Stellarator paragraph with the new 2025 record sentence at both widths; it agrees with the key-ideas line.
 
-## Scores
+## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4

@@ -1,18 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 39f7d7b31a4f79c6
-SCOPE: delta md-paragraphs,numbers,typography,wording from e622704b652606af base 64d4935
+CONTENT-HASH: ed262b4bbc259aa7
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Diff parsed hunk by hunk: only Formula lines and paragraph breaks changed; no number dropped from a Formula line; answers.py, answers and tolerances untouched.
-- Formula blocks start from hf = E_u − E_l and c = fλ, then λ = hc/(E_u − E_l) symbolically (L2-01, L2-03, L3-02, L3-05, L1-07).
-- L2-02: E_n = E_2 + hc/λ with E_n = −13.6 eV/n² given as data, n = √(13.6 eV/(−E_n)): correct and inside the scope note.
-- L2-04: hf = E_ion + E_k, E_k = hc/λ − E_ion: correct.
-- L2-05: hf = E_n − E_2 gives f = E_ion/(4h) − (E_ion/h)(1/n²), slope k = −E_ion/h, E_ion = −hk: sign and form checked.
-- L3-04: hf_ion = 0 − E_m, f_ion = 13.6 eV/(m²h): correct.
-- Hash 39f7d7b31a4f79c6 at start and end.
+- Delta review: one change, `exact` added to the key 3 of L2-06; earlier checks stand.
+- L2-06 recomputed from the task: the photons have 4.13, 3.00, 2.48, 5.99 and 5.00 eV and the differences from the ground state are 3.0, 5.0 and 6.0 eV, so exactly three are absorbed (413, 248 and 207 nm). The solution says the same.
+- The answer is a count, so `exact` is right.
+- The task figure gives all four levels on a 1 eV grid and shows no transition, so it does not give the answer away.
+- Numbers, tolerances and `exact` marks of the whole set compared with the Finnish by script: the same.

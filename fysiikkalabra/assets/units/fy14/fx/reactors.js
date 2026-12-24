@@ -273,7 +273,7 @@ window.FX.reactors = (el, d, A) => {
     ['Disruptions', 'A real risk that must be avoided or softened', 'None of that kind'],
     ['Main difficulty', 'Keeping the current and the plasma stable', 'Designing and building the 3D coils precisely'],
     ['Confinement so far', 'The best results for decades', 'Worse until optimised designs such as W7-X'],
-    ['Examples', 'JET (UK, closed 2023), JT-60SA (Japan), ITER (France, being built)', 'Wendelstein 7-X (Germany), LHD (Japan)'],
+    ['Examples', 'JET (UK, closed 2023), JT-60SA (Japan), ITER (France, being built)', 'Wendelstein 7-X (Germany), LHD (Japan, closed 2025)'],
   ];
   const CHECKS = [
     { q: 'Why can a magnetic field that only goes round the ring not hold a plasma?', o: [

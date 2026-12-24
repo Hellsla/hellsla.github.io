@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a8d427d0e0cb27bf
+CONTENT-HASH: ba0c088e21675a00
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta: only the order-of-magnitude definition sentence(s) in the task text of fy4-9-L2-10 (teacher-approved wording B 588).
-- Looked at: fi-easy-fy4-9-L2-10-390.png. Finnish correct, numbers in LaTeX, wrapping clean, no clipping.
+- Delta: own 390 px element captures from the built preview of the changed spots, details opened: "lattialle jäävä pallo" in part c substitution and in Järkevyys; other rows judged from the diff.
+- The changed text reads naturally, maths renders, nothing clipped or overflowing. 1280 px not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

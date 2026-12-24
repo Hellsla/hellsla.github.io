@@ -268,7 +268,7 @@
           "feedback": "Se on paikan muutos $\\Delta x$ metreinä. Nopeus saadaan jakamalla se ajalla $4\\,\\text{s}$."
         },
         {
-          "value": 0.5,
+          "value": -0.5,
           "feedback": "Jaoit ajan paikan muutoksella. Nopeus on $\\Delta x/\\Delta t$."
         }
       ],
@@ -869,9 +869,9 @@
       ],
       "ratkaisu": [
         "**Annettu ja kysytty:** $v_0 = 20\\,\\text{m/s}$, $a = -4{,}0\\,\\text{m/s}^2$, loppunopeus $v = 0$; kysytään $s$.",
-        "**Periaate:** vakiokiihtyvyydellä $v^2 = v_0^2 + 2as$, josta $s = \\dfrac{v^2 - v_0^2}{2a}$.",
-        "**Sijoitus:** $s = \\dfrac{0 - (20\\,\\text{m/s})^2}{2\\cdot(-4{,}0\\,\\text{m/s}^2)} = \\dfrac{-400\\,\\text{m}^2/\\text{s}^2}{-8{,}0\\,\\text{m/s}^2} = 50\\,\\text{m}$.",
-        "**Järkevyys:** jarrutus kestää $\\dfrac{20}{4{,}0}\\,\\text{s} = 5{,}0\\,\\text{s}$ ja keskinopeus on $10\\,\\text{m/s}$, joten matka on $50\\,\\text{m}$."
+        "**Periaate:** vakiokiihtyvyydellä $v = v_0 + at$, josta $t = \\dfrac{v - v_0}{a}$, ja matka on $s = \\dfrac{v_0 + v}{2}\\,t$.",
+        "**Sijoitus:** $t = \\dfrac{0 - 20\\,\\text{m/s}}{-4{,}0\\,\\text{m/s}^2} = 5{,}0\\,\\text{s}$ ja $s = \\dfrac{20\\,\\text{m/s} + 0}{2}\\cdot 5{,}0\\,\\text{s} = 50\\,\\text{m}$.",
+        "**Järkevyys:** matka on puolet siitä, minkä auto kulkisi samassa ajassa täydellä nopeudella: $20\\,\\text{m/s} \\cdot 5{,}0\\,\\text{s} = 100\\,\\text{m}$."
       ]
     },
     {
@@ -884,7 +884,7 @@
       ],
       "min": 4,
       "review": [
-        "fy1-6"
+        "fy4-2"
       ],
       "nimi": "Kaivon syvyys",
       "kysymys": "Kivi pudotetaan levosta kaivoon ja se osuu veteen $1{,}8\\,\\text{s}$ kuluttua. Ääneen kuluvaa aikaa ja ilmanvastusta ei oteta huomioon. Laske vedenpinnan etäisyys kaivon suulta.",

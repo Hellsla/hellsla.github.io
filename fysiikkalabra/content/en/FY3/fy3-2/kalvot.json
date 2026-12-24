@@ -192,13 +192,16 @@
    ],
    "right": [
     {
-     "p": "A falling weight turns a paddle wheel. The water warms up, although it is not heated."
+     "p": "A falling weight turns a paddle wheel. The water warms up, although it is not heated.",
+     "f": false
     },
     {
-     "p": "The **work** done by the weight increases the **internal energy** of the water."
+     "p": "The **work** done by the weight increases the **internal energy** of the water.",
+     "f": "g1"
     },
     {
-     "p": "Work and heat are two ways of transferring energy. The unit of both is the joule."
+     "p": "Work and heat are two ways of transferring energy. The unit of both is the joule.",
+     "f": "g2"
     }
    ],
    "notes": "Ask before the reveal: why does the water warm up? The experimental result justifies the definition $W = Fs$."

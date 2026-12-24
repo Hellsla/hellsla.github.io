@@ -198,10 +198,12 @@
      "f": false
     },
     {
-     "p": "When a gas expands at **constant pressure**, the work done on it is **negative**: $W = -p\\,\\Delta V$."
+     "p": "When a gas expands at **constant pressure**, the work done on it is **negative**: $W = -p\\,\\Delta V$.",
+     "f": "g1"
     },
     {
-     "math": "\\Delta U = Q - p\\,\\Delta V"
+     "math": "\\Delta U = Q - p\\,\\Delta V",
+     "f": "g2"
     },
     {
      "p": "The internal energy increases by **less** than the heat brought to the gas."

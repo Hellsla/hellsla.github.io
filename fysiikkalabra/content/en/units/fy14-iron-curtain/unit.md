@@ -30,7 +30,7 @@ The plasma would be lost far too fast to be held long enough, so a reactor would
 
 *Type: a summary of the scientific objections, based on histories of the tokamak.*
 
-> Many Western physicists did not accept the T-3 temperature. Already in 1965, when Artsimovich had shown earlier, smaller improvements, **Lyman Spitzer** of Princeton had questioned the Soviet measurements. The critics' main argument was physical: the magnetic method measures the *total* energy of the electrons. A small group of extremely fast **runaway electrons**, accelerated by the electric field that drives the current, could carry a lot of energy while the bulk of the plasma stayed much colder. Then the true temperature would be far lower than claimed. The Soviet scientists answered that their plasma was in thermal equilibrium, but with their method they could not prove it.
+> Many Western physicists did not accept the T-3 temperature. Already in 1965, when Artsimovich had shown earlier, smaller improvements, **Lyman Spitzer** of Princeton had questioned the Soviet measurements. The critics' main argument was physical: the magnetic method measures the *total* energy of the plasma, not the temperature of most of its electrons. A small group of extremely fast **runaway electrons**, accelerated by the electric field that drives the current, could carry a lot of energy while the bulk of the plasma stayed much colder. Then the true temperature would be far lower than claimed. The Soviet scientists answered that their plasma was in thermal equilibrium, but with their method they could not prove it.
 
 ## Source C: An invitation across the Iron Curtain {Source C}
 

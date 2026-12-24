@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f7d155c20a86dec1
+CONTENT-HASH: 1d4410a27a78bf1f
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] inquiry.json (error-spotting prompt) — the two formulas opening with \cdot get unary spacing ("m⁻³ ·1.381", "J/K ·1.5") — put an empty group before the operator that opens the second formula: `$ {}\cdot 1.381 …$`, `$ {}\cdot 1.5 …$`.
+- none
 
 ## Checked
-- Delta (work queue 5d): captures current for the hash; contact-1 of the unit; own renders of the changed boxes from the built preview at 390 and 1280 px.
-- The error-spotting prompt and its feedbacks (1280 whole; 390, prompt's last row hidden by the sticky bar in my render).
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Figure `ionisation` at both widths: all ions and electrons with their arrows now lie inside the plasma panel; nothing clipped or overlapping.
+- Common-misconception paragraph ("Both conclusions are wrong") at both widths.
 
-## Scores (not re-judged)
-illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

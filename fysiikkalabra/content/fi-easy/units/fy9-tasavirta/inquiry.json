@@ -10,7 +10,7 @@
     "Sähkövirta on varauksen liikettä. Virta ei kulu komponentissa eli piirin osassa (luku *Virtapiiri, sähkövirta ja jännite*)",
     "Resistanssi on jännitteen ja virran suhde, $R = \\tfrac{U}{I}$ (luku *Resistanssi ja Ohmin laki*)",
     "Sarjaankytkennässä virta on sama, rinnankytkennässä jännite on sama (luku *Vastusten sarja- ja rinnankytkennät*)",
-    "Sähköteho on $P = UI$ ja energia $E = Pt$ (luku *Sähköteho ja vastuksen lämpeneminen*)",
+    "Sähköteho on $P = UI$ ja energia $W = Pt$ (luku *Sähköteho ja vastuksen lämpeneminen*)",
     "Pariston napajännite pienenee, kun virta kasvaa (luku *Lähdejännite ja sisäinen resistanssi*)"
   ],
   "activities": [
@@ -176,6 +176,10 @@
           {
             "value": 1.999,
             "feedback": "Käytit halkaisijaa säteenä. Silloin poikkipinta-ala tuli nelinkertaiseksi. Säde on $0{,}15\\,\\text{mm}$."
+          },
+          {
+            "value": 0.6114,
+            "feedback": "Laskit resistiivisyyden yhdestä pisteestä suhteena $\\tfrac{R}{l}$. Silloin mukana on myös mittausjohtojen resistanssi. Käytä kulmakerrointa $\\tfrac{\\Delta R}{\\Delta l}$."
           },
           {
             "value": 0.5203,
@@ -386,8 +390,8 @@
       "tolerance": 0.02,
       "hints": [
         "Kuinka monta tuntia keitin on päällä $30$ vuorokaudessa?",
-        "Keittoja on $90$, joten aika on $90 \\cdot 4{,}0\\,\\text{min} = 360\\,\\text{min} = 6{,}0\\,\\text{h}$. Energia on $E = Pt$ kilowattitunteina.",
-        "Hinta on $aE$, missä $a = 0{,}158\\,\\text{€/kWh}$."
+        "Keittoja on $90$, joten aika on $90 \\cdot 4{,}0\\,\\text{min} = 360\\,\\text{min} = 6{,}0\\,\\text{h}$. Energia on $W = Pt$ kilowattitunteina.",
+        "Hinta on $aW$, missä $a = 0{,}158\\,\\text{€/kWh}$."
       ],
       "mistakes": [
         {
@@ -403,7 +407,7 @@
           "feedback": "Käytit hintaa niin kuin se olisi euroina kilowattitunnilta. $15{,}8\\,\\text{snt/kWh} = 0{,}158\\,\\text{€/kWh}$."
         }
       ],
-      "solution": "**Annettu:** teho $P = 2{,}2\\,\\text{kW}$, $n = 3$ keittoa päivässä, yksi keitto $t_1 = 4{,}0\\,\\text{min}$, $N = 30$ vuorokautta, hinta $a = 15{,}8\\,\\text{snt/kWh}$\n\n**Kysytty:** käytön hinta $K$ euroina\n\n**Periaate:** Keittimen teho on vakio eli se ei muutu. Siksi keittimen käyttämä energia on teho kertaa käyttöaika (luku *Sähköenergia kotona*). Kun teho on kilowatteina ja aika tunteina, energia saadaan kilowattitunteina. Hinta lasketaan kilowattitunneista. Perusmaksut eivät riipu keittimen käytöstä, joten niitä ei oteta laskuun mukaan.\n\n**Kaava:** $t = N\\,n\\,t_1$, $E = Pt$ ja $K = aE$\n\n**Muunnokset:** $t = 3 \\cdot 30 \\cdot 4{,}0\\,\\text{min} = 360\\,\\text{min} = 360 \\cdot \\tfrac{1}{60}\\,\\text{h} = 6{,}0\\,\\text{h}$ ja $a = 15{,}8 \\cdot 0{,}01\\,\\text{€/kWh} = 0{,}158\\,\\text{€/kWh}$\n\n**Sijoitus:** $E = 2{,}2\\,\\text{kW} \\cdot 6{,}0\\,\\text{h} = 13{,}2\\,\\text{kWh}$ ja $K = 0{,}158\\,\\tfrac{\\text{€}}{\\text{kWh}} \\cdot 13{,}2\\,\\text{kWh} = 2{,}09\\,\\text{€}$\n\n**Vastaus:** $K \\approx 2{,}1\\,\\text{€}$, kaksi merkitsevää numeroa kuten teho $2{,}2\\,\\text{kW}$ ja keittoaika $4{,}0\\,\\text{min}$.\n\n**Järkevyys:** Keittimen teho on kodin laitteista suurimpia, mutta se ei kuluta kodin laitteista eniten energiaa. Kuukauden $13\\,\\text{kWh}$ on vain muutama prosentti tavallisen kerrostaloasunnon kulutuksesta, koska keitin on päällä vain $12\\,\\text{min}$ päivässä."
+      "solution": "**Annettu:** teho $P = 2{,}2\\,\\text{kW}$, $n = 3$ keittoa päivässä, yksi keitto $t_1 = 4{,}0\\,\\text{min}$, $N = 30$ vuorokautta, hinta $a = 15{,}8\\,\\text{snt/kWh}$\n\n**Kysytty:** käytön hinta $K$ euroina\n\n**Periaate:** Keittimen teho on vakio eli se ei muutu. Siksi keittimen käyttämä energia on teho kertaa käyttöaika (luku *Sähköenergia kotona*). Kun teho on kilowatteina ja aika tunteina, energia saadaan kilowattitunteina. Hinta lasketaan kilowattitunneista. Perusmaksut eivät riipu keittimen käytöstä, joten niitä ei oteta laskuun mukaan.\n\n**Kaava:** $t = N\\,n\\,t_1$, $W = Pt$ ja $K = aW$\n\n**Muunnokset:** $t = 3 \\cdot 30 \\cdot 4{,}0\\,\\text{min} = 360\\,\\text{min} = 360 \\cdot \\tfrac{1}{60}\\,\\text{h} = 6{,}0\\,\\text{h}$ ja $a = 15{,}8 \\cdot 0{,}01\\,\\text{€/kWh} = 0{,}158\\,\\text{€/kWh}$\n\n**Sijoitus:** $W = 2{,}2\\,\\text{kW} \\cdot 6{,}0\\,\\text{h} = 13{,}2\\,\\text{kWh}$ ja $K = 0{,}158\\,\\tfrac{\\text{€}}{\\text{kWh}} \\cdot 13{,}2\\,\\text{kWh} = 2{,}09\\,\\text{€}$\n\n**Vastaus:** $K \\approx 2{,}1\\,\\text{€}$, kaksi merkitsevää numeroa kuten teho $2{,}2\\,\\text{kW}$ ja keittoaika $4{,}0\\,\\text{min}$.\n\n**Järkevyys:** Keittimen teho on kodin laitteista suurimpia, mutta se ei kuluta kodin laitteista eniten energiaa. Kuukauden $13\\,\\text{kWh}$ on vain muutama prosentti tavallisen kerrostaloasunnon kulutuksesta, koska keitin on päällä vain $12\\,\\text{min}$ päivässä."
     },
     {
       "id": "lisaa",
@@ -439,22 +443,22 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "2. Laskeminen",
-      "prompt": "Taskulampun paristosta otetaan ensin $0{,}30\\,\\text{A}$. Silloin napajännite on $4{,}40\\,\\text{V}$. Sitten paristosta otetaan $0{,}80\\,\\text{A}$. Silloin napajännite on $4{,}10\\,\\text{V}$. Kuinka suuri on pariston lähdejännite?",
-      "answer": 4.58,
+      "prompt": "Taskulampun paristosta otetaan ensin $0{,}50\\,\\text{A}$. Silloin napajännite on $4{,}30\\,\\text{V}$. Sitten paristosta otetaan $1{,}00\\,\\text{A}$. Silloin napajännite on $4{,}00\\,\\text{V}$. Kuinka suuri on pariston lähdejännite?",
+      "answer": 4.6,
       "unit": "V",
       "tolerance": 0.02,
       "hints": [
         "Kirchhoffin 2. laista saadaan $U = E - R_\\text{s} I$. Kumpikin mittaus toteuttaa tämän yhtälön. Montako tuntematonta suuretta yhtälössä on?",
         "Kun yhtälöt vähennetään toisistaan, $E$ supistuu pois eli häviää: $R_\\text{s} = -\\tfrac{\\Delta U}{\\Delta I}$.",
-        "$R_\\text{s} = \\tfrac{4{,}40\\,\\text{V} - 4{,}10\\,\\text{V}}{0{,}80\\,\\text{A} - 0{,}30\\,\\text{A}} = 0{,}60\\,\\Omega$, ja $E = U + R_\\text{s} I$."
+        "$R_\\text{s} = \\tfrac{4{,}30\\,\\text{V} - 4{,}00\\,\\text{V}}{1{,}00\\,\\text{A} - 0{,}50\\,\\text{A}} = 0{,}60\\,\\Omega$, ja $E = U + R_\\text{s} I$."
       ],
       "mistakes": [
         {
-          "value": 4.4,
-          "feedback": "Tämä on napajännite, kun virta on $0{,}30\\,\\text{A}$. Lähdejännite on napajännite ilman virtaa, joten se on suurempi."
+          "value": 4.3,
+          "feedback": "Tämä on napajännite, kun virta on $0{,}50\\,\\text{A}$. Lähdejännite on napajännite ilman virtaa, joten se on suurempi."
         },
         {
-          "value": 4.25,
+          "value": 4.15,
           "feedback": "Laskit napajännitteiden keskiarvon. Lähdejännite on suoran $U = E - R_\\text{s} I$ arvo, kun $I = 0$."
         },
         {
@@ -463,7 +467,7 @@
         }
       ],
       "practice": "Kertaa napajännite ja sisäinen resistanssi luvussa [*Lähdejännite ja sisäinen resistanssi*](fy6-8.html).",
-      "solution": "**Annettu:** $I_1 = 0{,}30\\,\\text{A}$ ja $U_1 = 4{,}40\\,\\text{V}$, $I_2 = 0{,}80\\,\\text{A}$ ja $U_2 = 4{,}10\\,\\text{V}$\n\n**Kysytty:** pariston lähdejännite $E$\n\n**Periaate:** Paristoa kuvataan lähteellä, jonka lähdejännite $E$ ja sisäinen resistanssi $R_\\text{s}$ pysyvät vakioina eli samoina (luku *Lähdejännite ja sisäinen resistanssi*). Napajännite on pienempi kuin lähdejännite. Ero on sisäisen resistanssin jännitehäviö. Siksi kumpikin mittaus antaa yhtälön, jossa on samat kaksi tuntematonta. Kun yhtälöt vähennetään toisistaan, saadaan ensin $R_\\text{s}$ ja sitten $E$.\n\n**Kaava:** Käytetään Kirchhoffin 2. lakia. Kun piiri kierretään kerran ympäri, $E - R_\\text{s} I - RI = 0$. Tässä $R$ on lampun resistanssi. Napajännite on lampun jännite $U = RI$. Siksi $U = E - R_\\text{s} I$. Mittauksista saadaan $U_1 = E - R_\\text{s} I_1$ ja $U_2 = E - R_\\text{s} I_2$, joten $R_\\text{s} = \\dfrac{U_1 - U_2}{I_2 - I_1}$ ja $E = U_1 + R_\\text{s} I_1$\n\n**Muunnokset:** Suureet ovat perusyksiköissä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $R_\\text{s} = \\dfrac{4{,}40\\,\\text{V} - 4{,}10\\,\\text{V}}{0{,}80\\,\\text{A} - 0{,}30\\,\\text{A}} = \\dfrac{0{,}30\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}60\\,\\Omega$ ja $E = 4{,}40\\,\\text{V} + 0{,}60\\,\\Omega \\cdot 0{,}30\\,\\text{A} = 4{,}58\\,\\text{V}$\n\n**Vastaus:** $E \\approx 4{,}58\\,\\text{V}$, kolme merkitsevää numeroa kuten napajännitteissä. Korjaus $0{,}18\\,\\text{V}$ lisätään jännitteeseen, joka tunnetaan sadasosan tarkkuudella.\n\n**Järkevyys:** Toinen mittaus antaa saman tuloksen: $$\n\\begin{aligned}\n&4{,}10\\,\\text{V} + 0{,}60\\,\\Omega \\cdot 0{,}80\\,\\text{A} \\\\\n&= 4{,}58\\,\\text{V}\n\\end{aligned}\n$$. Kolmen sarjaan kytketyn AA-pariston lähdejännite on noin $4{,}5$–$4{,}8\\,\\text{V}$. Lähdejännite on suurempi kuin kumpikaan napajännite, kuten pitää."
+      "solution": "**Annettu:** $I_1 = 0{,}50\\,\\text{A}$ ja $U_1 = 4{,}30\\,\\text{V}$, $I_2 = 1{,}00\\,\\text{A}$ ja $U_2 = 4{,}00\\,\\text{V}$\n\n**Kysytty:** pariston lähdejännite $E$\n\n**Periaate:** Paristoa kuvataan lähteellä, jonka lähdejännite $E$ ja sisäinen resistanssi $R_\\text{s}$ pysyvät vakioina eli samoina (luku *Lähdejännite ja sisäinen resistanssi*). Napajännite on pienempi kuin lähdejännite. Ero on sisäisen resistanssin jännitehäviö. Siksi kumpikin mittaus antaa yhtälön, jossa on samat kaksi tuntematonta. Kun yhtälöt vähennetään toisistaan, saadaan ensin $R_\\text{s}$ ja sitten $E$.\n\n**Kaava:** Käytetään Kirchhoffin 2. lakia. Kun piiri kierretään kerran ympäri, $E - R_\\text{s} I - RI = 0$. Tässä $R$ on lampun resistanssi. Napajännite on lampun jännite $U = RI$. Siksi $U = E - R_\\text{s} I$. Mittauksista saadaan $U_1 = E - R_\\text{s} I_1$ ja $U_2 = E - R_\\text{s} I_2$, joten $R_\\text{s} = \\dfrac{U_1 - U_2}{I_2 - I_1}$ ja $E = U_1 + R_\\text{s} I_1$\n\n**Muunnokset:** Suureet ovat perusyksiköissä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $R_\\text{s} = \\dfrac{4{,}30\\,\\text{V} - 4{,}00\\,\\text{V}}{1{,}00\\,\\text{A} - 0{,}50\\,\\text{A}} = \\dfrac{0{,}30\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}60\\,\\Omega$ ja $E = 4{,}30\\,\\text{V} + 0{,}60\\,\\Omega \\cdot 0{,}50\\,\\text{A} = 4{,}60\\,\\text{V}$\n\n**Vastaus:** $E \\approx 4{,}60\\,\\text{V}$, kolme merkitsevää numeroa kuten napajännitteissä. Korjaus $0{,}30\\,\\text{V}$ lisätään jännitteeseen, joka tunnetaan sadasosan tarkkuudella.\n\n**Järkevyys:** Toinen mittaus antaa saman tuloksen: $$\n\\begin{aligned}\n&4{,}00\\,\\text{V} + 0{,}60\\,\\Omega \\cdot 1{,}00\\,\\text{A} \\\\\n&= 4{,}60\\,\\text{V}\n\\end{aligned}\n$$. Kolmen sarjaan kytketyn AA-pariston lähdejännite on noin $4{,}5$–$4{,}8\\,\\text{V}$. Lähdejännite on suurempi kuin kumpikaan napajännite, kuten pitää."
     },
     {
       "id": "tarkistus-3",

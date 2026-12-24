@@ -1,5 +1,5 @@
 {
- "intro": "Koe kattaa koko moduulin: tasaisen ja tasaisesti kiihtyvän liikkeen, Newtonin lait, voimakuvion ja liikeyhtälön, painon ja kitkan, mekaanisen energian ja energiaperiaatteen sekä liikemäärän, impulssin ja törmäykset. Käytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$. Pisteytyksessä sama virhe vähentää pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket myöhemmät vaiheet oikein, saat niistä pisteet.",
+ "intro": "Koe kattaa koko moduulin: tasaisen ja tasaisesti kiihtyvän liikkeen, Newtonin lait, voimakuvion ja liikeyhtälön, painon ja kitkan, mekaanisen energian ja energiaperiaatteen sekä liikemäärän, impulssin ja törmäykset. Käytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$. Pisteytyksessä sama virhe vähentää pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket myöhemmät vaiheet oikein, saat niistä pisteet. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -199,6 +199,7 @@
   {
    "id": "fy4-k2",
    "title": "Raitiovaunu lähtee pysäkiltä",
+   "rasti": true,
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi. Ne eivät ole oikean mittauksen tuloksia.",
    "text": "Raitiovaunu lähtee pysäkiltä suoralla ja vaakasuoralla radalla. Matkustaja mittasi vaunun nopeuden $v$ puhelimen sovelluksella kahden sekunnin välein. Vaunun massa matkustajineen on $32\\,\\text{t}$.\n\n| $t\\ (\\text{s})$ | $v\\ (\\text{m/s})$ |\n|---|---|\n| $0$ | $0{,}0$ |\n| $2$ | $1{,}8$ |\n| $4$ | $3{,}9$ |\n| $6$ | $5{,}7$ |\n| $8$ | $7{,}6$ |\n| $10$ | $7{,}7$ |\n| $12$ | $7{,}6$ |\n| $14$ | $7{,}6$ |",
@@ -219,8 +220,13 @@
       },
       {
        "key": "graph_fit",
-       "points": 2,
-       "detail": "Pisteisiin $0$–$8\\,\\text{s}$ on sovitettu origon kautta kulkeva nouseva suora. Pisteisiin $8$–$14\\,\\text{s}$ on sovitettu vaakasuora suora."
+       "points": 1,
+       "detail": "Pisteisiin $0$–$8\\,\\text{s}$ on sovitettu nouseva suora, joka kulkee origon kautta."
+      },
+      {
+       "text": "Sovitin pisteisiin $8$–$14\\,\\text{s}$ oman vaakasuoran suoran.",
+       "tag": "graph",
+       "points": 1
       }
      ]
     },
@@ -237,8 +243,13 @@
      "criteria": [
       {
        "key": "graph_read",
-       "points": 2,
-       "detail": "Kulmakerroin eli suoran jyrkkyys luetaan nousevalta suoralta, esimerkiksi pisteistä $(0\\,\\text{s};\\ 0\\,\\text{m/s})$ ja $(8{,}0\\,\\text{s};\\ 7{,}6\\,\\text{m/s})$."
+       "points": 1,
+       "detail": "Pisteet ovat nousevalta suoralta, esimerkiksi $(0\\,\\text{s};\\ 0\\,\\text{m/s})$ ja $(8{,}0\\,\\text{s};\\ 7{,}6\\,\\text{m/s})$."
+      },
+      {
+       "text": "Kirjoitin, että kiihtyvyys on kulmakerroin $a = \\dfrac{\\Delta v}{\\Delta t}$. Käytin lukemiani arvoja.",
+       "tag": "graph",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -263,9 +274,14 @@
      },
      "criteria": [
       {
-       "text": "Tunnistaa, että kuljettu matka on $(t, v)$-kuvaajan ja aika-akselin väliin jäävän alueen pinta-ala.",
+       "text": "Kirjoitin, että matka on $(t, v)$-kuvaajan ja aika-akselin väliin jäävän alueen pinta-ala.",
        "tag": "graph",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Jaoin alueen kolmioksi ($0$–$8\\,\\text{s}$) ja suorakulmioksi ($8$–$14\\,\\text{s}$), käytin puolisuunnikkaan pinta-alaa tai laskin kuvaajan ruutuja.",
+       "tag": "graph",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -301,7 +317,7 @@
        "detail": "$32\\,\\text{t} = 32\\,000\\,\\text{kg}$ ja $\\Sigma F \\approx 30\\,\\text{kN}$."
       },
       {
-       "text": "Perustelee, että kokonaisvoima on eteenpäin vievän voiman ja liikettä vastustavien voimien erotus. Vastustavia voimia ovat esimerkiksi vierimisvastus ja ilmanvastus.",
+       "text": "Kirjoitin, että kokonaisvoima on eteenpäin vievä voima miinus vastustavat voimat, kuten vierimisvastus ja ilmanvastus.",
        "tag": "concept",
        "points": 1
       }
@@ -321,6 +337,7 @@
   {
    "id": "fy4-k3",
    "title": "Laatikko lava-autossa",
+   "rasti": true,
    "source": "example",
    "text": "Lava-auton avolavalla on puulaatikko, jonka massa on $40\\,\\text{kg}$. Laatikkoa ei ole sidottu kiinni. Laatikon ja lavan välinen lepokitkakerroin on $0{,}40$ ja liukukitkakerroin on $0{,}30$. Lepokitka vaikuttaa, kun laatikko pysyy paikallaan lavan suhteen. Liukukitka vaikuttaa, kun laatikko liukuu lavan suhteen. Auto liikkuu suoralla ja vaakasuoralla tiellä. Ilmanvastusta laatikkoon ei oteta huomioon.",
    "parts": [
@@ -336,9 +353,14 @@
        "detail": "Paino, lavan tukivoima ja lepokitka. Eteenpäin vievää ”liikevoimaa” ei ole."
       },
       {
-       "key": "fbd_directions",
-       "points": 2,
-       "detail": "Lepokitka osoittaa eteenpäin, auton kiihtyvyyden suuntaan, koska juuri lepokitka kiihdyttää laatikkoa."
+       "text": "Piirsin lepokitkan eteenpäin, auton kiihtyvyyden suuntaan.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Piirsin painon suoraan alas ja lavan tukivoiman suoraan ylös.",
+       "tag": "concept",
+       "points": 1
       },
       {
        "key": "fbd_magnitudes",
@@ -391,17 +413,18 @@
      },
      "criteria": [
       {
-       "key": "units_precision",
+       "text": "Muunsin nopeuden yksikköön $\\text{m/s}$ ($54\\,\\text{km/h} = 15\\,\\text{m/s}$). Annoin hidastuvuuden tai jarrutusmatkat yksikköineen lähtötietojen tarkkuudella.",
+       "tag": "math",
        "points": 1,
        "detail": "$54\\,\\text{km/h} = 15\\,\\text{m/s}$."
       },
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Auton hidastuvuus on $5{,}0\\,\\text{m/s}^2$."
+       "detail": "Auton hidastuvuus on $5{,}0\\,\\text{m/s}^2$. Tai jarrutusmatkat: auto noin $23\\,\\text{m}$ ja laatikko lepokitkalla vähintään noin $29\\,\\text{m}$."
       },
       {
-       "text": "Vertaa hidastuvuutta b-kohdan suurimpaan arvoon. Toteaa, että lepokitka ei riitä hidastamaan laatikkoa yhtä paljon kuin autoa.",
+       "text": "Vertasin hidastuvuutta b-kohdan suurimpaan arvoon tai jarrutusmatkoja toisiinsa. Kirjoitin, että lepokitka ei riitä hidastamaan laatikkoa yhtä paljon kuin autoa.",
        "tag": "transfer",
        "points": 1
       },
@@ -424,17 +447,17 @@
      },
      "criteria": [
       {
-       "text": "Nimeää voimat: paino, tukivoima ja taaksepäin osoittava liukukitka. Eteenpäin osoittavaa voimaa ei ole.",
+       "text": "Nimesin voimat: paino, tukivoima ja taaksepäin osoittava liukukitka. Eteenpäin osoittavaa voimaa ei ole.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Laskee hidastuvuuden $a = \\mu g \\approx 2{,}9\\,\\text{m/s}^2$.",
+       "text": "Laskin hidastuvuuden $a = \\mu g \\approx 2{,}9\\,\\text{m/s}^2$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Selittää, että laatikko hidastuu vähemmän kuin auto ja jatkaa hitautensa vuoksi liikettään eli pyrkii pitämään nopeutensa (Newtonin I laki). Siksi se liikkuu lavan suhteen eteenpäin, vaikka mikään voima ei työnnä sitä eteenpäin.",
+       "text": "Kirjoitin, että laatikko hidastuu vähemmän kuin auto. Hitauden takia (Newtonin I laki) se liikkuu lavalla eteenpäin, vaikka mikään voima ei työnnä sitä.",
        "tag": "communication",
        "points": 1
       }
@@ -456,9 +479,10 @@
   {
    "id": "fy4-k4",
    "title": "Liukuva puupalikka",
+   "rasti": true,
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi.",
-   "text": "Opiskelija tutki puupalikan ja pöydän välistä liukukitkaa. Hän työnsi palikan liukumaan vaakasuoralla pöydällä. Palikan massa on $0{,}20\\,\\text{kg}$. Valoportti on laite, joka mittaa kappaleen nopeuden, kun kappale kulkee sen ohi. Valoportti mittasi palikan nopeudeksi $v = (1{,}50 \\pm 0{,}03)\\,\\text{m/s}$. Merkintä ± kertoo mittauksen epävarmuuden eli sen, kuinka paljon tulos voi poiketa. Tämän kohdan jälkeen palikka liukui vielä matkan $s = (0{,}46 \\pm 0{,}01)\\,\\text{m}$ ja pysähtyi. Ilmanvastus on merkityksetön eli niin pieni, ettei se vaikuta.",
+   "text": "Opiskelija tutki puupalikan ja pöydän välistä liukukitkaa. Hän työnsi palikan liukumaan vaakasuoralla pöydällä. Palikan massa on $0{,}20\\,\\text{kg}$. Valoportti on laite, joka mittaa kappaleen nopeuden, kun kappale kulkee sen ohi. Valoportti mittasi palikan nopeudeksi $v = (1{,}50 \\pm 0{,}03)\\,\\text{m/s}$. Merkintä ± kertoo mittauksen epävarmuuden eli sen, kuinka paljon tulos voi poiketa. Valoportin kohdalta palikka liukui vielä matkan $s = (0{,}46 \\pm 0{,}01)\\,\\text{m}$ ja pysähtyi. Ilmanvastus on merkityksetön eli niin pieni, ettei se vaikuta.",
    "parts": [
     {
      "id": "a",
@@ -472,12 +496,17 @@
      },
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
-       "detail": "Kitkan tekemä työ on negatiivinen, ja se kuluttaa liike-energian: $\\tfrac{1}{2}mv^2 - \\mu mgs = 0$, josta $\\mu = \\tfrac{v^2}{2gs}$. Myös liikeyhtälö ja tasaisesti kiihtyvän liikkeen yhtälöt kelpaavat."
+       "text": "Kirjoitin lähtöyhtälön: kitka kuluttaa liike-energian ($\\tfrac{1}{2}mv^2 - \\mu mgs = 0$). Myös liikeyhtälöt käyvät.",
+       "tag": "math",
+       "points": 1
       },
       {
-       "text": "Perustelee, että vaakasuoralla pinnalla tukivoima on painon suuruinen, joten $F_\\mu = \\mu mg$.",
+       "text": "Ratkaisin kertoimen kirjaimilla ennen kuin sijoitin lukuarvot: $\\mu = \\tfrac{v^2}{2gs}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että vaakasuoralla pinnalla tukivoima on yhtä suuri kuin paino. Siksi $F_\\mu = \\mu mg$.",
        "tag": "concept",
        "points": 1
       },
@@ -486,7 +515,8 @@
        "points": 1
       },
       {
-       "key": "units_precision",
+       "text": "Annoin kitkakertoimen ilman yksikköä. Pyöristin sen lähtötietojen tarkkuuden mukaan.",
+       "tag": "math",
        "points": 1,
        "detail": "$\\mu \\approx 0{,}25$. Sillä ei ole yksikköä."
       }
@@ -496,7 +526,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Arvioi kitkakertoimen epävarmuus. Käytä apuna mittausten epävarmuuksia.",
+     "text": "Arvioi kitkakertoimen epävarmuus. Käytä apuna mittausten epävarmuuksia. Vihje: Laske kerroin myös mittaustulosten ääriarvoilla eli suurimmilla ja pienimmillä arvoilla.",
      "answer": [
       {
        "name": "min",
@@ -513,17 +543,22 @@
      ],
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "Suurin nopeus ja pienin matka antavat suurimman kertoimen. Pienin nopeus ja suurin matka antavat pienimmän kertoimen."
+       "text": "Kirjoitin, että suurin nopeus ja pienin matka antavat suurimman kertoimen. Tai laskin nopeuden suhteellisen epävarmuuden kahdesti, koska nopeus on toisessa potenssissa.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että pienin nopeus ja suurin matka antavat pienimmän kertoimen. Tai lisäsin summaan matkan suhteellisen epävarmuuden.",
+       "tag": "experiment",
+       "points": 1
       },
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Ääriarvot ovat $0{,}234$ ja $0{,}265$."
+       "detail": "Ääriarvot ovat $0{,}234$ ja $0{,}265$. Tai suhteellisten epävarmuuksien summa, noin $6\\,\\%$."
       },
       {
-       "text": "Ilmoittaa tuloksen muodossa $\\mu = 0{,}25 \\pm 0{,}02$.",
+       "text": "Annoin tuloksen muodossa $\\mu = 0{,}25 \\pm 0{,}02$.",
        "tag": "math",
        "points": 1
       }
@@ -533,20 +568,20 @@
      "id": "c",
      "kind": "word",
      "points": 3,
-     "text": "Kumman mittauksen epävarmuus vaikuttaa tulokseen enemmän: nopeuden vai matkan? Ehdota, miten tämän mittauksen tarkkuutta voisi parantaa.",
+     "text": "Kumman mittauksen epävarmuus vaikuttaa tulokseen enemmän: nopeuden vai matkan? Ehdota, miten tämän mittauksen tarkkuutta voisi parantaa. Vihje: Laske, kuinka paljon kerroin muuttuu, kun muutat vain toista mittaustulosta.",
      "criteria": [
       {
-       "text": "Vertaa suhteellisia epävarmuuksia eli epävarmuuksia verrattuna mitattuihin arvoihin: nopeuden $2\\,\\%$ ja matkan noin $2\\,\\%$.",
+       "text": "Vertasin suhteellisia epävarmuuksia (nopeuden $2\\,\\%$ ja matkan noin $2\\,\\%$). Tai laskin, kuinka paljon kerroin muuttuu, kun vain toinen mittaustulos muuttuu (nopeus noin $0{,}010$, matka noin $0{,}005$).",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Toteaa, että nopeus on lausekkeessa toisessa potenssissa, joten sen vaikutus kaksinkertaistuu noin $4\\,\\%$:iin. Nopeuden epävarmuus vaikuttaa siis enemmän.",
+       "text": "Kirjoitin, että nopeuden vaikutus on noin $4\\,\\%$ eli kertoimessa noin $0{,}010$, joten nopeuden epävarmuus vaikuttaa enemmän. Syy: nopeus on toisessa potenssissa, tai laskemani muutos on suurempi.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Ehdottaa nopeuden mittauksen parantamista. Esimerkiksi valoportin katkaisijan (valoportin ohi kulkevan levyn) pituuden tarkempi mittaus, toistot tai videoanalyysi käyvät.",
+       "text": "Ehdotin, miten nopeuden voisi mitata tarkemmin, esimerkiksi mittaamalla valoportin katkaisijan pituuden tarkemmin, toistamalla mittauksen tai videoanalyysillä.",
        "tag": "experiment",
        "points": 1
       }
@@ -556,20 +591,21 @@
      "id": "d",
      "kind": "word",
      "points": 3,
-     "text": "Opiskelija asettaa palikan päälle punnuksen. Palikan massa kaksinkertaistuu eli on kaksi kertaa niin suuri. Hän työntää palikan liukumaan samalla nopeudella kuin ennen. Ennusta, kuinka pitkän matkan palikka nyt liukuu. Perustele vastauksesi.",
+     "text": "Opiskelija asettaa palikan päälle punnuksen. Palikan massa kaksinkertaistuu eli on kaksi kertaa niin suuri. Hän työntää palikan liukumaan samalla nopeudella kuin ennen. Ennusta, kuinka pitkän matkan palikka nyt liukuu. Perustele vastauksesi. Kerro myös, mitä oletat kitkasta.",
      "criteria": [
       {
-       "text": "Ennustaa saman liukumismatkan, noin $0{,}46\\,\\text{m}$.",
+       "text": "Kirjoitin ennusteeksi saman liukumismatkan, noin $0{,}46\\,\\text{m}$.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Perustelee: sekä liike-energia että kitkavoima kaksinkertaistuvat, joten massa ei vaikuta matkaan.",
+       "text": "Kirjoitin syyn: liike-energia ja kitkavoima kaksinkertaistuvat molemmat. Siksi massa ei vaikuta matkaan.",
        "tag": "communication",
        "points": 1
       },
       {
-       "key": "assumptions",
+       "text": "Kirjoitin oletuksen: kitkakerroin ei riipu tukivoimasta ja pinnat pysyvät samoina. Muuten matka voisi olla eri kuin ennuste.",
+       "tag": "transfer",
        "points": 1,
        "detail": "Kitkakerroin ei riipu tukivoimasta, ja pinnat pysyvät samoina."
       }
@@ -592,6 +628,7 @@
   {
    "id": "fy4-k5",
    "title": "Junavaunujen kytkeminen",
+   "rasti": true,
    "source": "example",
    "text": "Ratapihalla vaunu A vierii vaakasuoralla raiteella kohti paikallaan olevaa vaunua B. Vaunun A massa on $24\\,\\text{t}$ ja nopeus $1{,}5\\,\\text{m/s}$. Vaunun B massa on $36\\,\\text{t}$. Vaunut kytkeytyvät toisiinsa eli lukittuvat yhteen ja jatkavat yhdessä. Kitka ja vierimisvastus jätetään huomiotta eli niitä ei oteta mukaan.",
    "parts": [
@@ -608,8 +645,13 @@
      "criteria": [
       {
        "key": "equation",
-       "points": 2,
-       "detail": "Liikemäärä säilyy eli pysyy samana, koska ulkoiset voimat kumoavat toisensa: $m_\\text{A}v_\\text{A} = (m_\\text{A} + m_\\text{B})u$."
+       "points": 1,
+       "detail": "$m_\\text{A}v_\\text{A} = (m_\\text{A} + m_\\text{B})u$"
+      },
+      {
+       "text": "Kirjoitin, että liikemäärä säilyy, koska vaunuihin vaikuttavat ulkoiset voimat kumoavat toisensa.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -649,7 +691,7 @@
        "detail": "$\\Delta E \\approx 16\\,\\text{kJ}$."
       },
       {
-       "text": "Energia muuttuu kytkimen ja puskurien muodonmuutokseksi (ne painuvat kasaan tai venyvät), sisäenergiaksi (vaunut ja puskurit lämpenevät) ja ääneksi.",
+       "text": "Kirjoitin, että energiaa muuttuu kytkimen ja puskurien muodonmuutokseksi, sisäenergiaksi (ne lämpenevät) ja ääneksi.",
        "tag": "concept",
        "points": 1
       }
@@ -667,9 +709,14 @@
      },
      "criteria": [
       {
-       "text": "Käyttää impulssiperiaatetta eli voiman impulssi on yhtä suuri kuin liikemäärän muutos. Vaunuun B vaikuttavan voiman impulssi on vaunun B liikemäärän muutos, joka on $21\\,600\\,\\text{N}\\cdot\\text{s}$.",
+       "text": "Käytin impulssiperiaatetta vaunuun B. Tai käytin sitä vaunuun A ja kirjoitin, että vaunuihin kohdistuvat voimat ovat yhtä suuret.",
        "tag": "transfer",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Laskin, kuinka paljon vaunun B tai vaunun A liikemäärä muuttuu: $21\\,600\\,\\text{N}\\cdot\\text{s}$.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -690,17 +737,17 @@
      "text": "Vertaa vaunujen nopeuden muutoksia toisiinsa. Vertaa myös voimia, jotka vaikuttivat vaunuihin kytkeytymisen aikana. Selitä ero Newtonin lakien avulla.",
      "criteria": [
       {
-       "text": "Nopeuden muutokset ovat A: $-0{,}90\\,\\text{m/s}$ ja B: $+0{,}60\\,\\text{m/s}$.",
+       "text": "Kirjoitin nopeuden muutokset: A $-0{,}90\\,\\text{m/s}$ ja B $+0{,}60\\,\\text{m/s}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Newtonin III lain mukaan vaunut kohdistavat toisiinsa yhtä suuret ja vastakkaissuuntaiset voimat yhtä pitkän ajan. Siksi impulssit ovat yhtä suuret ja vastakkaiset.",
+       "text": "Kirjoitin, että Newtonin III lain mukaan voimat ovat yhtä suuret ja vastakkaiset yhtä kauan. Siksi impulssit ovat yhtä suuret ja vastakkaiset.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Sama impulssi muuttaa raskaamman vaunun nopeutta vähemmän (Newtonin II laki, $\\Delta v = \\tfrac{I}{m}$). Siksi nopeuksien muutokset ovat kääntäen verrannolliset massoihin (kun massa on suurempi, nopeuden muutos on pienempi samassa suhteessa).",
+       "text": "Kirjoitin, että sama impulssi muuttaa raskaamman vaunun nopeutta vähemmän (Newtonin II laki, $\\Delta v = \\tfrac{I}{m}$). Nopeuden muutokset ovat kääntäen verrannolliset massoihin.",
        "tag": "communication",
        "points": 1
       }
@@ -722,6 +769,7 @@
   {
    "id": "fy4-k6",
    "title": "Pystyhyppy voimalevyltä",
+   "rasti": true,
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi tällaisesta voimalevymittauksesta.",
    "text": "Opiskelija tutki pystyhyppyä voimalevyllä. Voimalevy mittaa pystysuoran voiman, jolla levyä painetaan. Ennen ponnistusta opiskelija oli kyykyssä levossa, ja levyn lukema oli $687\\,\\text{N}$. Ponnistus on jalkojen ojennus, jolla hyppääjä lähtee ilmaan. Hetkellä $t = 0$ hän alkoi ponnistaa suoraan ylöspäin. Hetkellä $t = 0{,}40\\,\\text{s}$ hänen jalkansa irtosivat levystä. Taulukossa on levyn lukema $F$ ponnistuksen aikana. Ilmanvastus on merkityksetön eli niin pieni, ettei se vaikuta.\n\n| $t\\ (\\text{s})$ | $F\\ (\\text{N})$ |\n|---|---|\n| $0{,}00$ | $687$ |\n| $0{,}05$ | $1100$ |\n| $0{,}10$ | $1400$ |\n| $0{,}15$ | $1520$ |\n| $0{,}20$ | $1500$ |\n| $0{,}25$ | $1380$ |\n| $0{,}30$ | $1100$ |\n| $0{,}35$ | $600$ |\n| $0{,}40$ | $0$ |",
@@ -738,12 +786,12 @@
      },
      "criteria": [
       {
-       "text": "Levossa opiskelijaan vaikuttava paino ja levyn tukivoima kumoavat toisensa eli ovat yhtä suuret ja vastakkaiset (Newtonin I laki). Siksi $N = G$.",
+       "text": "Kirjoitin, että levossa paino ja levyn tukivoima kumoavat toisensa (Newtonin I laki). Siksi $N = G$.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Levyn lukema on voima, jolla opiskelija painaa levyä. Newtonin III lain mukaan se on yhtä suuri kuin levyn tukivoima.",
+       "text": "Kirjoitin, että levyn lukema on voima, jolla opiskelija painaa levyä. Newtonin III lain mukaan se on yhtä suuri kuin tukivoima.",
        "tag": "concept",
        "points": 1
       },
@@ -774,7 +822,7 @@
        "detail": "Pisteet on yhdistetty sileällä eli pehmeästi kaartuvalla käyrällä, koska voima muuttuu jatkuvasti."
       },
       {
-       "text": "Painon viiva on kohdassa $687\\,\\text{N}$ koko ponnistuksen ajan.",
+       "text": "Piirsin painon viivan kohtaan $687\\,\\text{N}$ koko ponnistuksen ajalle.",
        "tag": "graph",
        "points": 1
       }
@@ -788,21 +836,21 @@
      "answer": {
       "value": 2.46,
       "unit": "m/s",
-      "tolerance": 0.06
+      "tolerance": 0.07
      },
      "criteria": [
       {
-       "text": "Käyttää impulssiperiaatetta: kokonaisvoiman $F - G$ impulssi on yhtä suuri kuin liikemäärän muutos. Alkunopeus on nolla.",
+       "text": "Käytin impulssiperiaatetta: kokonaisvoiman $F - G$ impulssi on liikemäärän muutos. Alkunopeus on nolla.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "text": "Arvioi käyrän ja aika-akselin väliin jäävän pinta-alan, noin $447\\,\\text{N}\\cdot\\text{s}$. Arvion voi tehdä esimerkiksi puolisuunnikkailla tai ruutuja laskemalla.",
+       "text": "Laskin käyrän ja aika-akselin välisen (noin $447\\,\\text{N}\\cdot\\text{s}$) tai käyrän ja painon viivan välisen pinta-alan (noin $172\\,\\text{N}\\cdot\\text{s}$), esimerkiksi ruutuja laskemalla.",
        "tag": "graph",
        "points": 1
       },
       {
-       "text": "Vähentää painon impulssin $687\\,\\text{N} \\cdot 0{,}40\\,\\text{s} \\approx 275\\,\\text{N}\\cdot\\text{s}$. Vaihtoehtoisesti hän laskee suoraan käyrän ja painon viivan välisen alueen, ja lopun alue lasketaan negatiiviseksi.",
+       "text": "Vähensin painon impulssin $275\\,\\text{N}\\cdot\\text{s}$ tai laskin käyrän ja painon viivan välisen alueen. Lopun alue on negatiivinen.",
        "tag": "math",
        "points": 1
       },
@@ -826,7 +874,7 @@
      "answer": {
       "value": 0.309,
       "unit": "m",
-      "tolerance": 0.1
+      "tolerance": 0.13
      },
      "criteria": [
       {
@@ -857,7 +905,7 @@
      },
      "criteria": [
       {
-       "text": "Käyttää lentoajan puolikasta nousuaikana, koska liike on symmetrinen eli nousu ja lasku kestävät yhtä kauan: $h = \\tfrac{1}{2}g\\left(\\tfrac{t}{2}\\right)^2$.",
+       "text": "Käytin nousuaikana puolta lentoajasta, koska liike on symmetrinen: $h = \\tfrac{1}{2}g\\left(\\tfrac{t}{2}\\right)^2$ tai $v = g\\tfrac{t}{2}$ ja $h = \\tfrac{v^2}{2g}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -879,7 +927,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Tulokset $0{,}31\\,\\text{m}$ ja $0{,}29\\,\\text{m}$ sopivat yhteen epävarmuuksien rajoissa. Lisäksi vastaus esittää perustellun ehdotuksen, esimerkiksi tiheämmän mittausvälin tai suuremman kuvanopeuden."
+       "detail": "Tulokset $0{,}31\\,\\text{m}$ ja $0{,}29\\,\\text{m}$ sopivat yhteen epävarmuuksien rajoissa. Ehdotus, jonka syy on kirjoitettu, esimerkiksi tiheämpi mittausväli tai suurempi kuvanopeus."
       }
      ]
     }
@@ -902,6 +950,7 @@
   {
    "id": "fy4-k7",
    "title": "Pyöräilykypärän iskutesti",
+   "rasti": true,
    "source": "example",
    "source_note": "Testin arvot on keksitty esimerkiksi. Todellisissa kypärästandardeissa pudotuskorkeus ja kiihtyvyyden raja vastaavat näitä.",
    "figure": "fy4-koe/fy4-k7-pulse",
@@ -946,7 +995,8 @@
      },
      "criteria": [
       {
-       "key": "graph_read",
+       "text": "Luin kuvaajasta pysähtymisajan $\\Delta t = 9{,}0\\,\\text{ms}$.",
+       "tag": "graph",
        "points": 1,
        "detail": "$\\Delta t = 9{,}0\\,\\text{ms}$."
       },
@@ -961,7 +1011,7 @@
        "detail": "$9{,}0\\,\\text{ms} = 0{,}0090\\,\\text{s}$ ja $a \\approx 600\\,\\text{m/s}^2$."
       },
       {
-       "text": "Kiihtyvyys ei ole vakio. Se on alussa ja lopussa pieni, joten keskiarvo on pienempi kuin huippuarvo $950\\,\\text{m/s}^2$.",
+       "text": "Kirjoitin, että kiihtyvyys ei pysy samana: alussa ja lopussa se on pieni. Siksi keskiarvo on pienempi kuin huippuarvo $950\\,\\text{m/s}^2$.",
        "tag": "graph",
        "points": 1
       }
@@ -979,9 +1029,15 @@
      },
      "criteria": [
       {
-       "key": "fbd_equations",
-       "points": 2,
-       "detail": "Päämalliin vaikuttavat paino alaspäin ja kypärän voima ylöspäin. Kun positiivinen suunta on ylös, $F - G = ma$."
+       "text": "Kirjoitin tai piirsin, että päämalliin vaikuttavat paino alaspäin ja kypärän voima ylöspäin.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "Valitsin positiivisen suunnan. Kirjoitin voimakuvion mukaisin etumerkein liikeyhtälön $F - G = ma$ tai impulssiperiaatteen $(F - G)\\,\\Delta t = m\\,\\Delta v$.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$F - G = ma$, kun ylöspäin on positiivinen."
       },
       {
        "key": "calculation",
@@ -1002,21 +1058,21 @@
      "answer": {
       "value": 2280,
       "unit": "m/s^2",
-      "tolerance": 0.05
+      "tolerance": 0.06
      },
      "criteria": [
       {
-       "text": "Valitsee mallin: kun nopeus $v$ pysähtyy matkalla $s$, keskimääräinen kiihtyvyys on $\\tfrac{v^2}{2s}$. Siksi se on kääntäen verrannollinen painumaan (kun painuma pienenee, kiihtyvyys kasvaa samassa suhteessa).",
+       "text": "Käytin sitä, että sama nopeus pysähtyy lyhyemmällä matkalla. Kiihtyvyys on kääntäen verrannollinen painumaan ($\\tfrac{v^2}{2s}$, $\\tfrac{\\Delta v}{\\Delta t}$ tai painumien suhde).",
        "tag": "transfer",
        "points": 1
       },
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Ohuemman kypärän keskimääräinen kiihtyvyys on noin $1500\\,\\text{m/s}^2$."
+       "detail": "Ohuemman kypärän keskimääräinen kiihtyvyys on noin $1500\\,\\text{m/s}^2$. Tai suoraan huippuarvo $2{,}4 \\cdot 950\\,\\text{m/s}^2$."
       },
       {
-       "text": "Käyttää mitatun kuvaajan huippuarvon ja keskimääräisen kiihtyvyyden suhdetta, joka on noin $1{,}6$ (puolisinikaarelle tarkasti $\\tfrac{\\pi}{2} \\approx 1{,}57$). Vaihtoehtoisesti hän kertoo huippuarvon painumien suhteella $2{,}4$.",
+       "text": "Käytin huippuarvon ja keskikiihtyvyyden suhdetta, noin $1{,}6$, tai kerroin huippuarvon painumien suhteella $2{,}4$.",
        "tag": "graph",
        "points": 1
       },
@@ -1039,17 +1095,17 @@
      "text": "Kypärän käyttöohjeen mukaan kypärä on vaihdettava jokaisen kovan iskun jälkeen, vaikka siinä ei näkyisi vaurioita. Perustele ohje. Arvioi lisäksi, kuinka hyvin testi kuvaa onnettomuutta. Onnettomuudessa pyöräilijä ajaa nopeudella $25\\,\\text{km/h}$ päin seinää.",
      "criteria": [
       {
-       "text": "Kasaan painunut vaahtomuovi ei palaudu ennalleen. Siksi seuraavassa iskussa painuma jää lyhyemmäksi, ja kiihtyvyys ja voima kasvavat, kuten d-kohdassa.",
+       "text": "Kirjoitin, että painunut vaahtomuovi ei palaudu. Seuraavassa iskussa painuma on lyhyempi, joten kiihtyvyys ja voima kasvavat.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Jos pää osuisi seinään kohtisuoraan eli suoraan päin koko etenemisnopeudella $25\\,\\text{km/h} \\approx 6{,}9\\,\\text{m/s}$, liike-energia olisi noin $(6{,}9 : 5{,}4)^2 \\approx 1{,}6$-kertainen testiin verrattuna. Pään todellinen törmäysnopeus ei kuitenkaan ole automaattisesti sama kuin etenemisnopeus.",
+       "text": "Vertasin liike-energioita: suorassa iskussa nopeudella $6{,}9\\,\\text{m/s}$ energia olisi noin $1{,}6$-kertainen testiin verrattuna. Kirjoitin, että todellinen törmäysnopeus voi olla eri.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Vaahtomuovi voi painua pohjaan asti, jolloin kiihtyvyys kasvaa jyrkästi. Testi on vähimmäisvaatimus eikä takaa suojaa suuremmissa nopeuksissa.",
+       "text": "Kirjoitin, että vaahtomuovi voi painua pohjaan, jolloin kiihtyvyys kasvaa jyrkästi. Testi on vähimmäisvaatimus eikä takaa suojaa suuremmissa nopeuksissa.",
        "tag": "transfer",
        "points": 1
       },

@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 43a91453025df046
+CONTENT-HASH: 7d23958de09b81a1
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, formula section — the grating-equation paragraph is now long for an S2 reader; start a new paragraph before "Kun valo tulee kohtisuoraan".
 
 ## Checked
-batch delta review: figures 3 and 7, sim-390, stage-selita-390-5 (new paragraph).
+- intro-1280 and top-390 (opening illustration), contact-2 (simulation, both photo captions, theory figures).
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

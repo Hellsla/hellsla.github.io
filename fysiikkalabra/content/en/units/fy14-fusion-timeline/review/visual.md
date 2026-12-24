@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2d5a24e98edb9592
+CONTENT-HASH: 55f1ebaed1aac609
 
 ## Blocking
 - none
@@ -8,8 +8,9 @@ CONTENT-HASH: 2d5a24e98edb9592
 - none
 
 ## Checked
-- Delta `42feddc1..HEAD`; hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), tiles blocked.
-- Viewed: the Geiger and Marsden timeline card. Natural wording, wraps cleanly; no overflow or KaTeX error.
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Cards bethe-1938 (date now shown as 1938 only) and plt-1975 ("metal limiter") opened at both widths in the main timeline; complete and legible.
+- A search of the unit sources found no remaining use of the removed exact date or of aluminium. Year-strip order within 1938 was not checked.
 
-## Scores
-illustrations 4 · typography 5 · Finnish (English wording) 5 · accessibility 4
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 87f6de9f4b819a46
+CONTENT-HASH: 3e057c76925b51b8
 
 ## Blocking
 
-(none)
-
 ## Polish
 
-(none new; the five Polish items of round 1 stand as reported)
-
 ## Checked
-
-- Delta: lesson-answers.py exit-1 now uses 405 nm, matching exit-ticket.json question 1 (violetti laserdiodi, 405 nm). The answer 3,06 V equals hc/(e*405 nm) and the ticket text.
-- The model answer says the measured threshold is slightly below 3,06 V; the lesson table gives 2,95 V for violet, so the sentence is true.
-- The ticket still tests the core idea (eU_k ~ hf) with numbers different from the example (630 nm) and the exercises (470 nm).
-- No student-facing text changed; the earlier pass otherwise stands.
+- Delta review: previous report, diff, hook, lead and both predictions with their options.
+- The new lead no longer says that blue needs the higher voltage, so it does not give away which colour's current is largest in prediction 1.
+- The reflect prompt matches the new lead; the correct Finnish keeps the opening question answerable.
+- Rest of the lesson rests on the earlier PASS; not re-read. No captures opened.

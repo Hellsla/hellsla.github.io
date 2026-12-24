@@ -1,8 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: eedc4e9e30f97d8c
+CONTENT-HASH: 947c36a9e08d865e
+
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+none
 
 ## Polish
-None.
+none
+
+## Checked
+Energiaerosta laskettu aallonpituus ja murtolausekkeet oikein ja selkeitä.

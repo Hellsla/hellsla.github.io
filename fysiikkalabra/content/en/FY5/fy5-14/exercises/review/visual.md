@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c20352cb9b8b18de
-SCOPE: delta added-exercise from 5479add3843adb41 base 16be6589b711
+CONTENT-HASH: 9cd6af4c84252f96
+
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy5-14-L1-11 — the 20 kHz comparison in Reasonableness could state the number: "about $1.7\,\text{cm}$".
+- none
 
 ## Checked
-- Opened fy5-14 open-exercises-1280-10 and -11 (new task, wrong-choice feedback, full solution). Aligned chain, conversion row, answer and reasonableness blocks fine.
+- Delta: wavelength difference now 0.0144 m = 1.44 cm; the changed solution captured at 360 px from a fresh preview: aligned chain, decimal point, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

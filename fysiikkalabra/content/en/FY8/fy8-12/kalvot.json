@@ -1,0 +1,463 @@
+{
+ "id": "fy8-12",
+ "title": "Ionising radiation and the body",
+ "calc": {
+  "bet": "0.5**(100/39)",
+  "betp": "100*0.5**(100/39)"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY8 · Chapter 12",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Ionisation**: an electron leaves an atom",
+    "**Penetrating power**: what stops the radiation?",
+    "**Half-value thickness** $d_{1/2}$"
+   ],
+   "notes": "Reveal the arrows one at a time. Do not tell yet what passes through the barrier."
+  },
+  {
+   "type": "pohdi",
+   "id": "miksi",
+   "title": "Paper stops alpha radiation. Why is radon still harmful?",
+   "left": [
+    {
+     "p": "Radon decays by emitting **alpha radiation**.",
+     "f": false
+    },
+    {
+     "p": "Radon in the air we breathe is the most significant source of radiation to which people in Finland are exposed.",
+     "f": false
+    },
+    {
+     "p": "Radiation cannot be seen, heard or felt. A meter detects it.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy8/dosimeter-chernobyl.webp",
+     "alt": "A hand holds a yellow pocket-sized radiation meter.",
+     "f": false
+    },
+    {
+     "p": "Picture: a radiation meter in the Chernobyl area.",
+     "f": false
+    }
+   ],
+   "notes": "Collect the guesses on the board. We return to the question at the end of the lesson."
+  },
+  {
+   "type": "pohdi",
+   "id": "valo",
+   "title": "Bright lamp or X-ray photon: which ionises water?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The lamp emits **only visible light**.",
+     "f": false
+    },
+    {
+     "p": "A single X-ray photon is enough: $60\\,\\text{keV} > 12.6\\,\\text{eV}$.",
+     "f": "out"
+    },
+    {
+     "p": "A photon of visible light is not enough, however many photons there are.",
+     "f": "out"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lamp",
+     "f": false
+    }
+   ],
+   "notes": "What decides is the energy of one photon, $E = hf$, not the total power of the radiation. A click shows the electron leaving."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "maaritelma",
+   "title": "Ionising radiation",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Radiation is **ionising** when a single particle or photon of it can remove an electron from an atom or molecule.",
+     "f": false
+    },
+    {
+     "p": "An **ion pair** is produced: a positive ion and a free electron."
+    },
+    {
+     "p": "In air one ion pair takes on average an energy of $W \\approx 34\\,\\text{eV}$. When the whole kinetic energy $E$ of a particle is transferred to matter, the number of ion pairs is",
+     "f": "w"
+    },
+    {
+     "math": "n_\\text{i} = \\frac{E}{W}",
+     "f": "w"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energy",
+     "crop": "8 8 591 274",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "What passes through $5\\,\\text{mm}$ of aluminium?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "Without the plate the GM counter counts about the same number of pulses from each source.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-all"
+      },
+      {
+       "fig": "kalvo/opt-bg"
+      },
+      {
+       "fig": "kalvo/opt-g",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-none"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** only the pulses of gamma radiation are clearly above the background."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason. We test it next with the simulation."
+  },
+  {
+   "type": "kokeile",
+   "id": "sim",
+   "title": "Which barrier stops which radiation?",
+   "poster": "fy8-12/lapaisy",
+   "notes": "Set Barrier: aluminium, Plates 5. Change only the source and press Measure. Then Barrier: paper, Plates 1. Background: choose no source. The text of the drop-down menu may be cut off (a known feature of the template). The readings are values of the model, not measurements. The $9$ pulses of the alpha source behind aluminium are random variation of the background (background on average $4$)."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "lapaisy",
+   "title": "Ionisation and penetrating power",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**The more densely radiation ionises, the faster it gives up its energy and the thinner the layer that stops it.**",
+     "f": false
+    },
+    {
+     "p": "$\\alpha$: stops in paper."
+    },
+    {
+     "p": "$\\beta$: stops in a few millimetres of aluminium."
+    },
+    {
+     "p": "$\\gamma$: is attenuated in lead and concrete, but has no range."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tracks", "crop": "0 0 611 380",
+     "f": false
+    }
+   ],
+   "notes": "An alpha particle is heavy and doubly charged. A gamma photon is neutral: only the fast electron it removes ionises its surroundings."
+  },
+  {
+   "type": "tilanne",
+   "id": "sisalla",
+   "title": "Alpha emitter on the skin or in the lungs?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Where does the energy of the alpha particles end up?",
+     "f": false
+    },
+    {
+     "p": "**On the skin:** alpha radiation does not pass through the dead outer layer of the skin: almost harmless.",
+     "f": "t"
+    },
+    {
+     "p": "**Inhaled, swallowed or in a wound:** all the energy goes into a few layers of living cells.",
+     "f": "t"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/skin", "crop": "-204 0 804 470",
+     "f": false
+    }
+   ],
+   "notes": "The picture is not to scale. In Finland the most important such source is indoor radon, whose decay products remain in the lungs. The dense track can break both strands of the DNA close together. The total risk also depends on the activity, the amount, where the substance accumulates, how it is removed and the half-life."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "Two lead plates: what gets through?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Each plate is one **half-value thickness** thick: one plate lets half of the gamma radiation through (narrow beam).",
+     "f": false
+    },
+    {
+     "p": "**A)** nothing",
+     "f": false
+    },
+    {
+     "p": "**B)** about a quarter",
+     "f": false
+    },
+    {
+     "p": "**C)** about a half",
+     "f": false
+    },
+    {
+     "answer": "**B.** The second plate halves what got through the first.",
+     "f": "ans"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/layers",
+     "f": false
+    }
+   ],
+   "notes": "The photon numbers in the picture are averages. Test in the simulation: Source gamma, Barrier lead, Plates 0, 5 and 10; subtract the background. Note: $5$ and $10\\,\\text{mm}$ are not exactly one and two half-value thicknesses ($5.5\\,\\text{mm}$): the model gives a net of about $0.56$ and $0.29$, not $0.50$ and $0.25$."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "vaimeneminen",
+   "title": "Attenuation of gamma radiation",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Half-value thickness** $d_{1/2}$: the layer that lets half through.",
+     "f": false
+    },
+    {
+     "math": "I = I_0 \\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$I_0$",
+       "intensity without a barrier"
+      ],
+      [
+       "$I$",
+       "intensity behind the barrier"
+      ],
+      [
+       "$d$",
+       "thickness of the barrier"
+      ]
+     ]
+    },
+    {
+     "p": "Only for photon radiation; narrow beam. The net pulse count can replace $I$."
+    },
+    {
+     "p": "Graph: Cs-137, $662\\,\\text{keV}$.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/decay",
+     "f": false
+    }
+   ],
+   "notes": "The same can be written $I = I_0 e^{-\\mu d}$, where $\\mu = \\tfrac{\\ln 2}{d_{1/2}}$. Net pulse count: background radiation subtracted."
+  },
+  {
+   "type": "pohdi",
+   "id": "aineet",
+   "title": "Why lead?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Compare the bars. Why is so little lead needed?",
+     "f": false
+    },
+    {
+     "p": "A high **density** and a high **atomic number**."
+    },
+    {
+     "p": "Do the same values apply to X-radiation?"
+    },
+    {
+     "p": "No: $d_{1/2}$ also depends on the **energy** of the radiation."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bars", "crop": "-45 0 653 440",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "A shield for a caesium-137 source",
+   "box": "Example",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The half-value thickness is $5.5\\,\\text{mm}$ in lead and $39\\,\\text{mm}$ in concrete (narrow beam).",
+     "f": false
+    },
+    {
+     "p": "**a)** How thick a layer of lead attenuates the intensity of the gamma radiation to $5.0\\,\\%$?",
+     "f": false
+    },
+    {
+     "p": "**b)** What percentage of the radiation passes through $100\\,\\text{mm}$ of concrete?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/walls",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: the shield",
+   "box": "Solution",
+   "left": [
+    {
+     "h": "a) $I : I_0 = 0.050$; solve for $d$"
+    },
+    {
+     "math": "I = I_0 \\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}} \\Rightarrow d = d_{1/2}\\,\\frac{\\ln (I_0 : I)}{\\ln 2}"
+    },
+    {
+     "math": "d = 5.5\\,\\text{mm} \\cdot \\frac{\\ln 20}{\\ln 2} \\approx {n:ex-d:2}\\,\\text{mm}"
+    },
+    {
+     "h": "b) The fraction behind the barrier"
+    },
+    {
+     "math": "\\frac{I}{I_0} = \\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}} = \\left(\\tfrac{1}{2}\\right)^{100\\,\\text{mm}/39\\,\\text{mm}} \\approx {n:bet:2}"
+    },
+    {
+     "answer": "a) ${n:ex-d:2}\\,\\text{mm}$ of lead, b) about ${n:betp:2}\\,\\%$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/walls",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: a) four half-value thicknesses would let through $6.25\\,\\%$ and five about $3.1\\,\\%$. b) $100\\,\\text{mm}$ lies between two ($25\\,\\%$) and three ($12.5\\,\\%$) half-value thicknesses. In a wide beam a real shield lets through more than the equation gives."
+  },
+  {
+   "type": "tilanne",
+   "id": "gm",
+   "title": "A GM tube counts events",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Ionisation → **electron avalanche** → current pulse.",
+     "f": false
+    },
+    {
+     "p": "The pulses are equally large: the meter **does not tell the type of radiation**.",
+     "f": false
+    },
+    {
+     "p": "How can the type still be estimated?",
+     "f": false
+    },
+    {
+     "p": "With barriers, when the meter and the measurement setup suit the purpose. The pulse count alone does not prove the type for certain."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tube",
+     "f": false
+    }
+   ],
+   "notes": "Background radiation (ground, building materials, radon in the air, space) is measured separately and subtracted."
+  },
+  {
+   "type": "pohdi",
+   "id": "steril",
+   "title": "Does an irradiated syringe become radioactive?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Hospital supplies are sterilised with gamma radiation.",
+     "f": false
+    },
+    {
+     "p": "**No.** Gamma, X-ray or electron radiation with an energy below about $10\\,\\text{MeV}$ only ionises atoms or transfers energy to them."
+    },
+    {
+     "p": "The energy is not enough to change nuclei."
+    },
+    {
+     "p": "Material is made radioactive mainly by **neutron radiation**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/steril",
+     "f": false
+    }
+   ],
+   "notes": "What is harmful is that radioactive material gets onto the skin or into the body, not that an object has been in radiation."
+  },
+  {
+   "type": "pohdi",
+   "id": "lopuksi",
+   "title": "Back to the start",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**1.** Why is alpha radiation, which paper stops, dangerous in the lungs?",
+     "f": false
+    },
+    {
+     "p": "All the energy is left within the length of a few cells: the ionisations are densely packed."
+    },
+    {
+     "p": "**2.** Why is a thin plate not enough against gamma radiation?",
+     "f": false
+    },
+    {
+     "p": "A gamma photon interacts rarely: a thin plate attenuates only **part** of the radiation, and there is no range."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy8-12/lapaisy",
+     "f": false
+    }
+   ],
+   "notes": "Ask the students to answer a partner first."
+  }
+ ]
+}

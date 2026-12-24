@@ -73,15 +73,14 @@ def setup():
 
 
 def uncertainty():
-    f = Fig("kal-eps", 500, "Suhteellinen epävarmuus ajan funktiona, kun ajan epävarmuus on 0,2 s: 1 s antaa 20 %, 4 s antaa 5,0 % ja 10 s antaa 2,0 %.", size=32)
+    f = Fig("kal-eps", 500, "Suhteellinen epävarmuus ajan funktiona, kun ajan epävarmuus on 0,2 s: 1 s antaa 20 % ja 4 s antaa 5,0 %.", size=32)
     a = _Ax(f, (0, 11), (0, 25), [2, 4, 6, 8, 10], [5, 10, 15, 20], r"t\ (\text{s})", r"\varepsilon\ (\%)", h=500)
     f.rect(a.X(4), a.Y(5), a.X(11) - a.X(4), a.Y(0) - a.Y(5), GOOD_LIGHT, None, 0, 0)
     pts = [(t / 10, 20 / (t / 10)) for t in range(8, 111, 2)]
     a.line(pts, INK, 4)
-    a.points([(1, 20), (4, 5), (10, 2)])
+    a.points([(1, 20), (4, 5)])
     f.tex(a.X(1) + 16, a.Y(21), r"20\,\%", "start", INK, 32, 110, True)
     f.tex(a.X(4) + 6, a.Y(8.6), r"5{,}0\,\%", "start", INK, 32, 130, True)
-    f.tex(a.X(10), a.Y(8.6), r"2{,}0\,\%", "middle", INK, 32, 130, True)
     f.tex(a.X(5.6), a.Y(1.3), r"\varepsilon \le 5\,\%", "middle", GOOD, 30, 170)
     return f.svg()
 

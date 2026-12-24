@@ -36,10 +36,10 @@
   "note": "on load: E = 4,90e-19 J (ex-EJ)"
  },
  {
-  "expr": "(() => { const R=document.querySelectorAll('#sim-root input[type=range]'); return R.length===2 && R[0].min==='200' && R[0].max==='700' && R[0].step==='5' && R[1].min==='0' && R[1].max==='100' && R[1].step==='10' ? 1 : 0 })()",
+  "expr": "(() => { const R=document.querySelectorAll('#sim-root input[type=range]'); return R.length===3 && R[0].min==='200' && R[0].max==='700' && R[0].step==='5' && R[1].min==='0' && R[1].max==='100' && R[1].step==='10' && R[2].min==='0' && R[2].max==='4' && R[2].step==='0.05' ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "two sliders: λ 200–700 nm in steps of 5; intensity 0–100 % in steps of 10"
+  "note": "three sliders: λ 200–700 nm in steps of 5; intensity 0–100 % in steps of 10; retarding voltage 0–4 V in steps of 0,05"
  },
  {
   "expr": "(() => { const L=[...document.querySelectorAll('#sim-root select')].map(s=>[...s.options].map(o=>o.value).join(',')); return L.length===2 && L[0]==='Na,Mg,Zn' && L[1]==='0.5,1,2' ? 1 : 0 })()",
@@ -60,10 +60,10 @@
   "note": "no Lisätietoja box and no legend line (the legend is in the lesson's inquiry.json)"
  },
  {
-  "expr": "(() => { const P=window.simAdapter && window.simAdapter.params; return P && Object.keys(P).sort().join(',')==='I,lambda,metal' && P.lambda.unit==='nm' && P.I.unit==='%' ? 1 : 0 })()",
+  "expr": "(() => { const P=window.simAdapter && window.simAdapter.params; return P && Object.keys(P).sort().join(',')==='I,U,lambda,metal' && P.lambda.unit==='nm' && P.I.unit==='%' ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "adapter declares lambda (nm), I (%) and metal"
+  "note": "adapter declares lambda (nm), I (%), U (V) and metal"
  },
  {
   "expr": "(() => { const c=document.querySelector('#sim-root canvas'); const w=document.getElementById('sim-root').clientWidth; return c.width===600 && c.height===(w<500?850:400) ? 1 : 0; })()",

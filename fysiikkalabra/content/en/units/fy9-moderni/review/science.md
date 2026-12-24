@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: eedc4e9e30f97d8c
+CONTENT-HASH: 947c36a9e08d865e
+
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 - Ei estäviä.
@@ -8,4 +10,7 @@ CONTENT-HASH: eedc4e9e30f97d8c
 - Ei huomautettavaa.
 
 ## Checked
-Delta: radon noin 4 mSv; sopii keskiarvoon 5,9 mSv ja lukuun fy8-13. Muualla jaksossa ei ole vanhaa arvoa 3 mSv.
+- Syaani viiva: 13,6 eV · (1/4 − 1/16) = 2,55 eV antaa nelinumeroisilla vakioilla 486,3 nm. Uusi sanamuoto on oikea: arvo on energiaerosta laskettu, ei laboratoriossa mitattu.
+- Vaimeneminen: 4 / 10 cm = 0,40 1/cm (virhearvo) ja ln 8 / 15 cm = 0,139 1/cm. Murtolukumuoto ei muuttanut arvoja; koko ln 8 on osoittajassa.
+- Seinän 18 cm rivi ei muuttunut englannissa ja on oikein (6,6 µSv/h arvojen 10 ja 5,0 välissä).
+- Muuttuneet kohdat vastaavat suomenkielistä lähdettä: samat luvut, tunnukset ja väitteet.

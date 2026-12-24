@@ -406,7 +406,7 @@
      "h": "a) The water warms by ${n:dTv:2}\\,\\text{K}$"
     },
     {
-     "math": "Q_\\text{w} = c_\\text{w} m_\\text{w} \\Delta T_\\text{w} = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.300\\,\\text{kg} \\cdot {n:dTv:2}\\,\\text{K} \\approx {n:Qv:2}\\,\\text{J}"
+     "math": "\\begin{aligned} Q_\\text{w} &= c_\\text{w} m_\\text{w} \\Delta T_\\text{w} \\\\ &= 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.300\\,\\text{kg} \\cdot {n:dTv:2}\\,\\text{K} \\approx {n:Qv:2}\\,\\text{J} \\end{aligned}"
     },
     {
      "h": "b) Energy is conserved, the metal cools by ${n:dTm:3}\\,\\text{K}$"
@@ -456,10 +456,12 @@
      "f": false
     },
     {
-     "p": "The $c$ of water is large and a lake holds a lot of water, so $C = cm$ is very large."
+     "p": "The $c$ of water is large and a lake holds a lot of water, so $C = cm$ is very large.",
+     "f": "g1"
     },
     {
-     "p": "A lake cools slowly. At night it is warmer than the air, so a lot of heat is transferred from it to the air on the shore."
+     "p": "A lake cools slowly. At night it is warmer than the air, so a lot of heat is transferred from it to the air on the shore.",
+     "f": "g2"
     },
     {
      "p": "In spring the same lake warms slowly, is colder than the air and cools the shore."

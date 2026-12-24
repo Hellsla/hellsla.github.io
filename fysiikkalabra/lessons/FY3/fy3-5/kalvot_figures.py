@@ -79,9 +79,9 @@ def particles():
     return f.svg()
 
 
-def _thermo(f, x, y):
+def _thermo(f, x, y, column=True):
     f.rect(x - 9, y - 130, 18, 130, WHITE, INK, 3, 9)
-    f.rect(x - 4, y - 40, 8, 44, HOT)
+    if column: f.rect(x - 4, y - 40, 8, 44, HOT)
     f.circle(x, y + 10, 18, HOT, INK, 3)
 
 
@@ -93,13 +93,13 @@ def ice():
         f.rect(x, y, 66, 66, ICE, ICE_EDGE, 3, 8)
     f.rect(373, 290, 204, 78, WATER_LIGHT)
     f.line(373, 290, 577, 290, WATER, 4)
-    _thermo(f, 186, 318)
-    _thermo(f, 540, 318)
+    for x in (186, 540): _thermo(f, x, 318, column=False)
     f.block_arrow(250, 260, 350, 260, HEAT, 22, 52, 36)
     f.tex(300, 205, "Q", "middle", INK, 46, 60)
     f.tex(125, 412, r"\text{jää}", "middle", INK, 40, 260)
     f.tex(475, 412, r"\text{vesi}", "middle", INK, 40, 260)
     f.add('<g class="f" data-f="vastaus">')
+    for x in (186, 540): f.rect(x - 4, 278, 8, 44, HOT)
     for x in (125, 475):
         f.tex(x, 466, r"0\,{}^\circ\text{C}", "middle", INK, 40, 200)
     f.add("</g>")
@@ -116,9 +116,9 @@ def spark_lake():
     for y in (290, 330):
         f.path(f"M330,{y} q25,-12 50,0 t50,0 t50,0 t50,0", "none", WATER, 4)
     f.tex(150, 400, r"\text{kipinä}", "middle", INK, 42, 220)
+    f.tex(445, 400, r"\text{järvi}", "middle", INK, 42, 220)
     f.add('<g class="f" data-f="vastaus">')
     f.tex(150, 455, r"\text{tuhansia asteita}", "middle", INK, 40, 320)
-    f.tex(445, 400, r"\text{järvi}", "middle", INK, 42, 220)
     f.tex(445, 455, r"\text{viileä}", "middle", INK, 40, 220)
     f.add("</g>")
     return f.svg()
@@ -158,7 +158,7 @@ def isolated():
     f.tex(175, 235, r"\text{kuuma}", "middle", INK, 40, 150)
     f.tex(425, 235, r"\text{kylmä}", "middle", INK, 40, 150)
     f.block_arrow(262, 235, 340, 235, HEAT, 20, 48, 34)
-    f.tex(300, 186, "Q", "middle", INK, 46, 60)
+    f.tex(300, 176, "Q", "middle", INK, 46, 60)
     f.tex(300, 455, r"\text{eriste: ei lämpöä, ei työtä}", "middle", INK, 40, 580)
     return f.svg()
 

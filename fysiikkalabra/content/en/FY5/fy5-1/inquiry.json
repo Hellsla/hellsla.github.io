@@ -105,7 +105,7 @@
       "type": "sim",
       "text": "In the simulation a stuck nut is loosened with a spanner. Adjust the force of the hand, the point of application and the angle of the pull, and try whether the nut comes loose.",
       "howto": "Adjust the force $F$, the distance $d$ of the point of application from the centre of the nut and the angle $\\alpha$ that the force makes with the extension of the handle. Press *Turn*: either the nut comes loose and the spanner turns, or the spanner just gives a jerk. Each attempt is drawn on the graph at the point whose horizontal coordinate is the lever arm $r$ and whose vertical coordinate is the force $F$: a filled green dot when the nut came loose and an empty ring when it did not move. The red cross shows the current setting. The *Nut* selection switches between a tight nut and a rusted nut and clears the graph, and so does *Reset*. *Speed* changes only the pace of the turning. The checkbox *Show the lever arm* draws the segment $r$ perpendicular from the axis to the line of action. The readouts are below the picture.",
-      "model": "The values are model values calculated by the simulation. The nut can only rotate about the bolt, and the axis of rotation passes through the centre of the nut. The nut comes loose when the moment of the hand's force is at least the moment required by the friction of the nut. This value is not shown but is found by trying. All angles $0^\\circ$–$180^\\circ$ turn the nut in the loosening direction, that is anticlockwise. The weight of the spanner is ignored. The turning is only a picture of the result: the simulation does not calculate how fast the nut rotates.",
+      "model": "The values are model values calculated by the simulation. The nut can only rotate about the bolt, and the axis of rotation passes through the centre of the nut. The nut comes loose when the moment of the hand's force is at least the moment required by the friction of the nut. This value is not shown but is found by trying. All angles between $0^\\circ$ and $180^\\circ$ turn the nut in the loosening direction, that is anticlockwise; at the end values the moment is zero. The weight of the spanner is ignored. The turning is only a picture of the result: the simulation does not calculate how fast the nut rotates.",
       "calc": "The lever arm of a force is the perpendicular distance from the axis to the line of action, $r = d\\sin\\alpha$. The moment is $M = Fr$ in the unit $\\text{Nm}$. An attempt succeeds when $M$ is at least the moment required by the nut."
     },
     {
@@ -149,10 +149,6 @@
         {
           "key": "F",
           "label": "force F"
-        },
-        {
-          "key": "M",
-          "label": "M (Nm)"
         },
         {
           "key": "tulos",
@@ -318,7 +314,7 @@
         },
         {
           "text": "The lever arm is calculated with cosine, $d\\cos 30^\\circ \\approx 0.35\\,\\text{m}$, so $M \\approx 17\\,\\text{Nm}$.",
-          "feedback": "The angle is between the force and the extension of the arm, so in the right-angled triangle the lever arm is the side opposite the angle, $d\\sin\\alpha$. The expression $Fd\\cos\\alpha$ would correspond to the component along the arm, which does not rotate the nut. The correct moment is $10\\,\\text{Nm}$."
+          "feedback": "The angle is between the force and the extension of the handle, so in the right-angled triangle the lever arm is the side opposite the angle, $d\\sin\\alpha$. The expression $Fd\\cos\\alpha$ uses the component of the force along the spanner handle, $F\\cos\\alpha$, which does not rotate the nut. The correct moment is $10\\,\\text{Nm}$."
         },
         {
           "text": "The force must be divided by the distance, so $M = \\tfrac{F}{d} = 125\\,\\text{Nm}$.",
@@ -397,7 +393,7 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "2. Calculation",
-      "prompt": "A driver turns a steering wheel whose radius is $0.19\\,\\text{m}$. The left hand pulls the rim along the rim with a force of $25\\,\\text{N}$, which rotates the wheel anticlockwise. The right hand acts on the rim along the rim with a force of $15\\,\\text{N}$, which rotates the wheel clockwise. What is the net moment of the hands' forces about the axis of the steering wheel? Answer in newton metres, with an anticlockwise moment positive.",
+      "prompt": "A driver turns a steering wheel whose radius is $0.19\\,\\text{m}$. The left hand pulls tangentially on the rim with a force of $25\\,\\text{N}$, which rotates the wheel anticlockwise. The right hand acts tangentially on the rim with a force of $15\\,\\text{N}$, which rotates the wheel clockwise. What is the net moment of the hands' forces about the axis of the steering wheel? Answer in newton metres, with an anticlockwise moment positive.",
       "answer": 1.9,
       "unit": "Nm",
       "tolerance": 0.03,

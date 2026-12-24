@@ -88,7 +88,8 @@
      "f": false
     },
     {
-     "p": "**Surroundings:** the rubber, the rim and the outside air, that is, everything outside the system."
+     "p": "**Surroundings:** the rubber, the rim and the outside air, that is, everything outside the system.",
+     "f": "env"
     },
     {
      "p": "When the valve is closed and the tyre does not leak, the system is **closed**."
@@ -308,7 +309,8 @@
      "f": false
     },
     {
-     "math": "\\frac{T_2}{T_1} = \\frac{293.15\\,\\text{K}}{283.15\\,\\text{K}} = {n:ratio:4}"
+     "math": "\\frac{T_2}{T_1} = \\frac{293.15\\,\\text{K}}{283.15\\,\\text{K}} = {n:ratio:4}",
+     "f": "g1"
     },
     {
      "p": "**No.** The increase is only about $3.5\\,\\%$, and in a dilute gas the kinetic energy increases by the same proportion."
@@ -375,7 +377,8 @@
      "math": "k = \\frac{\\Delta p}{\\Delta\\theta} = \\frac{37\\,\\text{kPa}}{100\\,{}^\\circ\\text{C}} = {n:k:2}\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}"
     },
     {
-     "h": "b) The line reaches zero pressure"
+     "h": "b) The line reaches zero pressure",
+     "f": "g3"
     },
     {
      "math": "0 = p_0 + k\\theta_0 \\;\\Rightarrow\\; \\theta_0 = -\\frac{p_0}{k}",
@@ -385,7 +388,8 @@
      "math": "\\theta_0 = -\\frac{100\\,\\text{kPa}}{0.37\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}} = {n:theta0:5}\\,{}^\\circ\\text{C}"
     },
     {
-     "answer": "$\\theta_0 \\approx {n:theta0:2}\\,{}^\\circ\\text{C}$"
+     "answer": "$\\theta_0 \\approx {n:theta0:2}\\,{}^\\circ\\text{C}$",
+     "f": "g6"
     }
    ],
    "right": [

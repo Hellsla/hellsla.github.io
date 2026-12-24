@@ -121,7 +121,7 @@ Vertailua varten metaani ja muut kasvihuonekaasut muutetaan hiilidioksidiekvival
 ### Päästöt eivät ole ainoa peruste
 Ilmastovaikutuksen lisäksi tuotantotapoja punnitaan eli verrataan toisiinsa maankäytön, kuljetusten, jätteen ja turvallisuuden kannalta:
 
-- **Kivihiili ja maakaasu:** suurimmat päästöt. Polttoaineet kaivetaan ja kuljetetaan laivoilla, junilla tai putkissa. Savukaasuissa on myös muita epäpuhtauksia.
+- **Kivihiili ja maakaasu:** suurimmat päästöt. Kivihiili louhitaan. Maakaasu otetaan maasta poraamalla. Polttoaineet kuljetetaan laivoilla, junilla tai putkissa. Savukaasuissa on myös muita epäpuhtauksia.
 - **Biomassa:** vie metsä- ja peltoalaa. Biomassa vie paljon tilaa, ja sen energiasisältö massaa kohti on pieni. Siksi sitä ei kannata kuljettaa kauas.
 - **Aurinko- ja tuulivoima:** tarvitsevat paljon pinta-alaa tuotettua energiaa kohti. Tuulivoima vaikuttaa maisemaan ja linnustoon. Tuotanto riippuu säästä, joten tarvitaan säätövoimaa tai varastointia.
 - **Vesivoima:** padot ja altaat muuttavat jokiympäristöä ja estävät kalojen kulun. Tuotantoa voi kuitenkin säätää.

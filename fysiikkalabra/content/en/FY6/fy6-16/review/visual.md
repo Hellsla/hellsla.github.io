@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 03c5d5d563164802
+CONTENT-HASH: 6ad66e9095847e20
 
 ## Blocking
+- None.
 
 ## Polish
-- [Minor] OLD: nothing in the new boxes; inline \\tfrac fractions in answers are small but legible.
+- [Minor] inquiry.json learn[2] — "explain with Joule's law a charging station's own circuit and residual current device, and why extension cords and loose joints heat up" is awkward — "explain with Joule's law why chargers need their own circuit and RCD, and why cords and loose joints heat up". For science: Joule's law alone does not explain an RCD.
+- [Minor] fig-3 — the "sauna heater" label fills its bar segment edge to edge — shorten to "sauna" or widen the segment.
 
 ## Checked
-batch delta review (round 2): the three "Stop and think" boxes (aside.stop-think) of fy6-16, rendered by me from a fresh build at 360 px with the answers opened (the lesson-folder captures predate the boxes): no clipping, no horizontal overflow (page width 360), no KaTeX error, decimal point and upright units correct, question and answer read clearly.
+- batch delta review (en): montage of the packet's listed figure captures at 390 px, fig-row-1280, zoomed fig-2 and fig-3; diff as given in the batch packet.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

@@ -1,23 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ad8ce9f8b98855f1
-SCOPE: delta added-exercise from 4ddc19b2fcb1d05d base 16be6589b711
+CONTENT-HASH: c597eb253bfaabf0
 
 ## Blocking
 
 ## Polish
+- solutions.md:242 (L2-09) — the difference is given as 1,44 cm, but three-figure data support about 1,4 cm after the subtraction; the reason given concerns only the wavelengths — add why the third figure is shown. The check accepts 1,4 either way.
+- solutions.md (L3-02) — a string tightened from 436 Hz past 440 Hz to 446 Hz would also give 6 Hz; uniqueness rests on "hieman" — add one sentence saying so.
+- exercises.json (L1-11) — 0,17 m "eli kymmeniä senttimetrejä" — "eli noin 17 cm".
+- exercises.json (L2-05) — the key is 30,4, the solution's answer "noin 30 m/s" — use one precision.
 
 ## Checked
-- Hash ad8ce9f8b98855f1 at the start and the end. I judged only L1-11.
-- Physics: $v = f\lambda$, so $\lambda = v/f$, solved symbolically before the numbers. The kHz→Hz conversion is shown. The speed of sound 343,4 m/s at 20 °C is given in the task and is MAFY's value. The colder-air remark (331 m/s at 0 °C) is right.
-- Recomputed in one script:
-  - $\lambda = 0{,}1717\,\text{m}$ (decade $10^{-1}$)
-  - at 331 m/s: 0,166 m, the same decade
-  - 20 kHz gives a tenth of this, as the reasonableness check says
-- Distractors recomputed:
-  - $T = 5\cdot10^{-4}\,\text{s}$ ($10^{-3}$, period taken as wavelength)
-  - $f = 2\cdot10^4$: 0,0172 m ($10^{-2}$)
-  - $f = 2\,\text{Hz}$: 172 m ($10^{2}$)
-  - Each feedback names its error correctly.
-- Exactly one option is correct.
-- Scope: the wave equation is a prerequisite from the chapter on wave propagation, and it fits level 1.
-- answers.py uses the task's 343,4 m/s rather than the file's default V = 340. This is right for this task, and the asserts match the reference and the extremes.
+- Delta: only the two changed lines of L2-09 were judged, in the context of the solution; the rest of the set was not reviewed again.
+- Recomputed: 343/432 − 343/440 = 0,01444 m = 1,44 cm; the changed lines are right.
+- The changed lines now agree with the Sijoitus and Vastaus lines (1,44 cm); 1,9 % is unchanged and right (440/432 = 1,0185).
+- Hash the same at the start and the end.

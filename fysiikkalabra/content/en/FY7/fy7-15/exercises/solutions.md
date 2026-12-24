@@ -7,7 +7,7 @@ An ideal polariser lets through the component along the transmission axis, so th
 **Formula:** $I_1 = \tfrac{1}{2} I_0$
 **Conversions:** Not needed: the intensity stays in $\text{W/m}^2$.
 **Substitution:** $I_1 = \tfrac{1}{2} \cdot 640\,\text{W/m}^2 = 320\,\text{W/m}^2$
-**Answer:** $320\,\text{W/m}^2$, two or three significant figures like the intensity $640\,\text{W/m}^2$.
+**Answer:** $320\,\text{W/m}^2$, three significant figures like the intensity $640\,\text{W/m}^2$.
 **Reasonableness:** The light that comes through is polarised, and its intensity is smaller than that of the incoming light. A real film would let through slightly less, because it also absorbs a little of the light along the transmission axis.
 
 ## fy7-15-L1-02
@@ -117,14 +117,14 @@ A refracted ray exists only if the angle of incidence is smaller than the critic
 ## fy7-15-L3-03
 **Given:** reading $E_\text{max} = 420\,\text{lx}$ when the film is aligned with the polarisation of the display; reading $E_\text{b} = 16\,\text{lx}$ when the film has been turned by $90.0^\circ$ (background light); angle of rotation $\theta = 60.0^\circ$
 **Find:** the reading $E$ of the sensor in lux at the angle $60.0^\circ$
-**Principle:** The reading is the sum of the share of the polarised light of the display and the background light. At $90^\circ$ no light of the display passes through, so the reading $16\,\text{lx}$ is background light alone.
+**Principle:** The reading is the sum of the contribution of the polarised light of the display and the background light. At $90^\circ$ no light of the display passes through, so the reading $16\,\text{lx}$ is background light alone.
 
-The share of the light of the display is at most $E_\text{max} - E_\text{b}$, and according to Malus's law it decreases by the factor $\cos^2\theta$. The reading is proportional to the intensity, so Malus's law also applies to the reading.
+The contribution of the light of the display is at most $E_\text{max} - E_\text{b}$, and according to Malus's law it decreases by the factor $\cos^2\theta$. The reading is proportional to the intensity, so Malus's law also applies to the reading.
 **Formula:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{b} \\ E_0 &= E_\text{max} - E_\text{b} \\ E &= (E_\text{max} - E_\text{b}) \cos^2\theta + E_\text{b} \end{aligned}$$
 **Conversions:** Not needed: the readings are in lux, and the angle is in degrees.
 **Substitution:** $$\begin{aligned} E &= (420\,\text{lx} - 16\,\text{lx}) \cdot \cos^2 60.0^\circ \\ &+ 16\,\text{lx} \\ &= 404\,\text{lx} \cdot 0.250 + 16\,\text{lx} \\ &= 117\,\text{lx} \end{aligned}$$
 **Answer:** $117\,\text{lx}$, three significant figures like the reading $420\,\text{lx}$.
-**Reasonableness:** Without the background light the result would be $420\,\text{lx} \cdot 0.250 = 105\,\text{lx}$. The share of the background light does not change as the film is turned, so the reading must be slightly larger, as in the result. The result lies between the largest reading and the background light, as it should.
+**Reasonableness:** Without the background light the result would be $420\,\text{lx} \cdot 0.250 = 105\,\text{lx}$. The contribution of the background light does not change as the film is turned, so the reading must be slightly larger, as in the result. The result lies between the largest reading and the background light, as it should.
 
 ## fy7-15-L1-06
 **Find:** why polarised sunglasses reduce especially the glare reflected from the surface of water.
@@ -186,13 +186,13 @@ In situation E the second polariser is crossed with the polarisation direction o
 ## fy7-15-L2-05
 **Given:** the measured points $(\theta;\ E)$ of the table at ten angles, of which the largest reading is $322\,\text{lx}$ at $0^\circ$ and the smallest $7\,\text{lx}$ at $90^\circ$
 **Find:** the reading $E_0$ that the polarised light of the display alone gives when the transmission axis is aligned with the polarisation of the display, in $\text{lx}$
-**Principle:** The light of the display is polarised, so according to Malus's law its share of the reading is $E_0 \cos^2\theta$. The background light adds the same amount $E_\text{b}$ to every reading, so the reading is $E = E_0 \cos^2\theta + E_\text{b}$.
+**Principle:** The light of the display is polarised, so according to Malus's law its contribution to the reading is $E_0 \cos^2\theta$. The background light adds the same amount $E_\text{b}$ to every reading, so the reading is $E = E_0 \cos^2\theta + E_\text{b}$.
 
 When $E$ is plotted as a function of $\cos^2\theta$, the points lie on a straight line whose slope is $E_0$ and whose constant term is $E_\text{b}$.
 **Reading the graph:** The points lie on a rising line with points on both sides of it. The angles $0^\circ$, $30^\circ$, $60^\circ$ and $90^\circ$ give the values $\cos^2\theta = 1$, $0.75$, $0.25$ and $0$.
 
 The fitted line passes approximately through the points $(0;\ 7\,\text{lx})$ and $(1;\ 321\,\text{lx})$. The constant term $7\,\text{lx}$ is the background light, and the values are read from the line, not from individual measured points.
-**Formula:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{t} \\ \Delta E &= E_0 \Delta (\cos^2\theta) \\ E_0 &= \frac{\Delta E}{\Delta (\cos^2\theta)} \\ &= \frac{E_2 - E_1}{x_2 - x_1} \end{aligned}$$ where $x = \cos^2\theta$
+**Formula:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{b} \\ \Delta E &= E_0 \Delta (\cos^2\theta) \\ E_0 &= \frac{\Delta E}{\Delta (\cos^2\theta)} \\ &= \frac{E_2 - E_1}{x_2 - x_1} \end{aligned}$$ where $x = \cos^2\theta$
 **Conversions:** Not needed: the readings are in lux, and $\cos^2\theta$ is a number without units.
 **Substitution:** $E_0 = \dfrac{321\,\text{lx} - 7\,\text{lx}}{1 - 0} = 314\,\text{lx}$
 **Answer:** $314\,\text{lx}$, three significant figures like the readings. A fit by eye varies, so about $309\text{–}319\,\text{lx}$ is a good answer.
@@ -237,6 +237,9 @@ It would be Brewster's angle only for light arriving from inside the ethanol int
 **Conversions:** Not needed: the angles are in degrees, and the share is converted to a percentage by multiplying by $100$.
 **Substitution:** $$\begin{aligned} &I_3 \\ &= \tfrac{1}{2} \cdot 960\,\text{W/m}^2 \cdot \cos^2 45^\circ \cdot \sin^2 45^\circ \\ &= 480\,\text{W/m}^2 \cdot 0.500 \cdot 0.500 \\ &= 120\,\text{W/m}^2 \end{aligned}$$ and $\dfrac{I_3}{I_0} = \dfrac{120\,\text{W/m}^2}{960\,\text{W/m}^2} = 0.125 = 12.5\,\%$
 **Answer:** $12.5\,\%$, that is $120\,\text{W/m}^2$. The result is exact, because the ideal model gives exactly $\tfrac{1}{8} = 0.125$. The intensity is greatest at the angle $45^\circ$. At the angles $15^\circ$ and $75^\circ$ the expression gives the same value, $30\,\text{W/m}^2$, because $\sin 2\theta$ is the same at the angles $\theta$ and $90^\circ - \theta$.
+
+<svg data-fig="fy7-15/polarisaattorit-ratkaisu"></svg>
+
 **Reasonableness:** The greatest reading of the table, $114\,\text{W/m}^2$, is close to the calculated $120\,\text{W/m}^2$, and the calculated $30\,\text{W/m}^2$ at $15^\circ$ agrees with the reading $32\,\text{W/m}^2$ of the table. The readings differ from the calculated ones by a few $\text{W/m}^2$ in both directions (at $60^\circ$ the reading $93\,\text{W/m}^2$ is above the calculated $90\,\text{W/m}^2$), which is measurement uncertainty.
 
 The share $12.5\,\%$ is below the $50\,\%$ that the first polariser lets through, as it should be.
@@ -283,13 +286,13 @@ If the tilt is more than $33.2^\circ$, the ordinary lens would be better. Polari
 ## fy7-15-L2-08
 **Given:** the line in the figure, passing approximately through the points $(0;\ 15\,\text{lx})$ and $(1;\ 375\,\text{lx})$ when the horizontal axis is $\cos^2\theta$; sensor reading $E = 200\,\text{lx}$
 **Asked:** the angle of the film $\theta$ in degrees
-**Principle:** The light of the display is polarised, so by Malus's law its share of the reading is $E_0 \cos^2\theta$. The background light adds a constant $E_\text{t}$ to the reading, so $E = E_0 \cos^2\theta + E_\text{t}$. The constant term of the line is $E_\text{t}$ and its slope is $E_0$. The angle is found by solving $\cos^2\theta$ and taking the inverse cosine.
-**Reading the graph:** The line starts at $\cos^2\theta = 0$ from the reading $E_\text{t} = 15\,\text{lx}$ and rises to $375\,\text{lx}$ at $\cos^2\theta = 1$, so the slope is $E_0 = 375\,\text{lx} - 15\,\text{lx} = 360\,\text{lx}$. The reading $200\,\text{lx}$ corresponds on the line to a point slightly to the right of the middle ($\cos^2\theta = 0.5$), about $\cos^2\theta = 0.51$. The value is read from the line, not from individual data points.
-**Formula:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{t} \\ \cos^2\theta &= \frac{E - E_\text{t}}{E_0} \\ \theta &= \cos^{-1}\sqrt{\frac{E - E_\text{t}}{E_0}} \end{aligned}$$
+**Principle:** The light of the display is polarised, so by Malus's law its contribution to the reading is $E_0 \cos^2\theta$. The background light adds a constant $E_\text{b}$ to the reading, so $E = E_0 \cos^2\theta + E_\text{b}$. The constant term of the line is $E_\text{b}$ and its slope is $E_0$. The angle is found by solving $\cos^2\theta$ and taking the inverse cosine.
+**Reading the graph:** The line starts at $\cos^2\theta = 0$ from the reading $E_\text{b} = 15\,\text{lx}$ and rises to $375\,\text{lx}$ at $\cos^2\theta = 1$, so the slope is $E_0 = 375\,\text{lx} - 15\,\text{lx} = 360\,\text{lx}$. The reading $200\,\text{lx}$ corresponds on the line to a point slightly to the right of the middle ($\cos^2\theta = 0.5$), about $\cos^2\theta = 0.51$. The value is read from the line, not from individual data points.
+**Formula:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{b} \\ \cos^2\theta &= \frac{E - E_\text{b}}{E_0} \\ \theta &= \cos^{-1}\sqrt{\frac{E - E_\text{b}}{E_0}} \end{aligned}$$
 **Conversions:** Not needed: all readings are in lux, and $\cos^2\theta$ is a dimensionless number.
 **Substitution:** $\cos^2\theta = \dfrac{200\,\text{lx} - 15\,\text{lx}}{360\,\text{lx}} = 0.514$ and $\theta = \cos^{-1}\sqrt{0.514} = \cos^{-1} 0.717 = 44.2^\circ$
-**Answer:** $44^\circ$, two significant figures according to the accuracy of reading the graph. A good answer is $43\text{–}46^\circ$.
-**Reasonableness:** The reading $200\,\text{lx}$ is close to $195\,\text{lx}$, which corresponds to $45^\circ$ ($\cos^2 45^\circ = 0.50$), so the angle must be slightly below $45^\circ$. Check: $360\,\text{lx} \cdot \cos^2 44.2^\circ + 15\,\text{lx} = 360\,\text{lx} \cdot 0.514 + 15\,\text{lx} = 200\,\text{lx}$.
+**Answer:** $44^\circ$, two significant figures according to the accuracy of reading the graph. A good answer is $43\text{–}45^\circ$.
+**Reasonableness:** The reading $200\,\text{lx}$ is close to the midpoint of the range of readings, $195\,\text{lx}$, which corresponds to $45^\circ$ ($\cos^2 45^\circ = 0.50$), so the angle must be slightly below $45^\circ$. Check: $360\,\text{lx} \cdot \cos^2 44.2^\circ + 15\,\text{lx} = 360\,\text{lx} \cdot 0.514 + 15\,\text{lx} = 200\,\text{lx}$.
 
 ## fy7-15-L2-09
 **Find:** why the position of a polarising filter affects the reflection in a window but hardly affects the goods behind it, and why the reflection becomes bright again after a quarter turn

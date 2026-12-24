@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f10e9d39ee6a7796
-SCOPE: delta numbers,reflow from 98f3808a9f419fe0 base 4b05399
+CONTENT-HASH: 20fb04851b644f0e
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Kaava rows: the block now stacks every step, incl. the repeated "E = hf, f = c/lambda" opener; acceptable, no change asked.
+(none)
 
 ## Checked
-- Delta (solutions.md, Kaava step re-set as aligned blocks). Source read; rendered the built fi-easy page at 390 px with every solution open and opened the three tallest Kaava blocks (own captures; the packet has no phone-width solution shots) plus lesson-level capture open-exercises-1280.
-- Result: one equation per row, equals signs aligned, fractions and subscripts legible, no clipping, scrollWidth 390, no KaTeX element beyond the viewport; the rest of the solution (Sijoitus, Vastaus, Järkevyys) unchanged.
-- Other captures not opened.
+- Delta: own Playwright captures of the built preview at 360 px (packet listed none), scratchpad vis-small/.
+- Viewed crops with solutions open: 11-23 task, graph, Reasonableness; the changed formula line with "E = Q"; the worked solution with the Onkalo sentence (L3-04: part c, graph reading, answer ending); L3-05 Given.
+- Changed wording renders well; internal id "L3-03" is gone from both solutions; previous repetition in 11-23 is fixed. No .katex-error, scrollWidth 360.
+- answers.py change is a code comment only. Not opened: 1280 px, contact sheets, unchanged cards.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

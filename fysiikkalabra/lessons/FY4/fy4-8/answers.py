@@ -29,8 +29,8 @@ a["fy4-8-L2-04"] = math.sqrt(2 * 120 * 0.30 / 0.16)      # puck: F s = ½mv² �
 m, h, v1, v2, s = 80, 12.0, 4.0, 13.0, 150
 W = 0.5 * m * (v2 ** 2 - v1 ** 2) - m * g * h            # cyclist: W_muut = ΔE_k + ΔE_p = 6120 − 9417,6 = −3297,6 J
 a["fy4-8-L3-01"] = -W / s                                # mean resistive force F = −W_muut / s = 21,98 N
-m, h1, v0, F, s = 500, 35.0, 2.0, 150, 120
-a["fy4-8-L3-02"] = h1 + v0 ** 2 / (2 * g) - F * s / (m * g)   # highest second hill: ½mv0² + mgh1 − Fs = mgh2 → 31,534 m
+m, h1, v0, F, s = 500, 35.0, 6.0, 150, 120
+a["fy4-8-L3-02"] = h1 + v0 ** 2 / (2 * g) - F * s / (m * g)   # highest second hill: ½mv0² + mgh1 − Fs = mgh2 → 33,165 m, rounded down to 33,1 m (without the first speed 31,33 m)
 a["fy4-8-L3-03"] = math.sqrt(12.0 ** 2 + 2 * g * 20.0)   # stone thrown at any angle from 20,0 m: v = √(v0² + 2gh) = 23,16 m/s
 # Added tasks (L1-06..08, L2-05..07, L3-04..05)
 a["fy4-8-L1-07"] = 0.5 * 58.0 * (4.50 ** 2 - 7.50 ** 2) / 1000   # skater: W_kok = ΔE_k = ½m(v2² − v1²) = −1044 J = −1,044 kJ

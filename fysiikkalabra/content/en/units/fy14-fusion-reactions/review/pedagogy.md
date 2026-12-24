@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e3bdb9f52ca06fbd
+CONTENT-HASH: 9f13828f6cdd5142
 
 ## Blocking
 None.
 
 ## Polish
-- The D-T model answer now carries two distances and a collision energy. A student is not expected to write these; 'would have to turn back, but some tunnel through' would be enough.
+- (carried over) lab-vs-sun asks for "three or four sentences of your own that answers"; the model has seven and there are five criteria. Ask for five or six sentences that answer.
+- (carried over) The Lab section read just before already answers that comparison and check-explain, so neither is real transfer.
+- (carried over) prior bullet 2 (tunnelling) states the idea of prediction 1 in the collapsed box above it.
+- (carried over) French tips use a different respelling style from the other units; the *tritium* hint should be confirmed by a French speaker.
+- (carried over) Hero: the reactor reads as a wheel with pegs more than a cut-open machine.
+- (carried over) Theory sections are about 1040 words (guide: about 500), in a lesson that is already very full.
 
 ## Checked
-- Delta review: diff f811d9ee..HEAD only. Model answers of the process description and the Sun/reactor comparison, word-match feedback, tunnelling history sentence, 'keeps its energy' in the theory, teacher note and source note. The model answer now shows tunnelling starting far outside the range of the strong force, which repairs the picture of nuclei first getting close.
-- Delta review: "your notes" is now "your notebook" in the reflection line of one Tarkista prompt (inquiry.json only since the last report). Natural in context, task and workload unchanged; no captures needed.
-- Delta 42feddc1..HEAD: '250 000 times fewer particles than air' replaces 'a million times thinner' in the theory, model answer and feedback, and the table gives the density in g/cm³, comparable with the Sun's 150 g/cm³. Consistent with 'more than a hundred billion times denser'; easier to reason with.
-- Delta cd2200dd: nuclei-versus-molecules wording in theory, model answer and feedback is correct and consistent; the unit.json source title no longer says 'a million times less dense' (Polish resolved).
-- Delta 622ebf2e: the nuclei-per-cubic-metre comparison is now its own plain sentence in the theory, model answer and feedback; physics and tasks unchanged (that Polish resolved).
+Delta review of commit 17749dc609, not a full review. Read check-1 with all options and feedback: exactly one option is right ("momenta of equal size, neutron lighter" is more precise than before), and the feedback fits. Read the coal-equivalent solution (answer now matches the data; old item closed). Looked at the barrier figure at 390 px: "strong force" now points into the well and "tunnelling" and "fast nucleus" are clear of the curve (old item closed).

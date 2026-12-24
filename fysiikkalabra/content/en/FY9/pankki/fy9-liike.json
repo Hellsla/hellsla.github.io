@@ -268,7 +268,7 @@
           "feedback": "That is the change of position $\\Delta x$ in metres. Divide it by the time $4\\,\\text{s}$ to get the velocity."
         },
         {
-          "value": 0.5,
+          "value": -0.5,
           "feedback": "You divided the time by the change of position. The velocity is $\\Delta x/\\Delta t$."
         }
       ],
@@ -869,9 +869,9 @@
       ],
       "ratkaisu": [
         "**Given and asked:** $v_0 = 20\\,\\text{m/s}$, $a = -4.0\\,\\text{m/s}^2$, final speed $v = 0$; find $s$.",
-        "**Principle:** with constant acceleration $v^2 = v_0^2 + 2as$, so $s = \\dfrac{v^2 - v_0^2}{2a}$.",
-        "**Substitution:** $s = \\dfrac{0 - (20\\,\\text{m/s})^2}{2\\cdot(-4.0\\,\\text{m/s}^2)} = \\dfrac{-400\\,\\text{m}^2/\\text{s}^2}{-8.0\\,\\text{m/s}^2} = 50\\,\\text{m}$.",
-        "**Reasonableness:** braking takes $\\dfrac{20}{4.0}\\,\\text{s} = 5.0\\,\\text{s}$ and the average speed is $10\\,\\text{m/s}$, so the distance is $50\\,\\text{m}$."
+        "**Principle:** with constant acceleration $v = v_0 + at$, so $t = \\dfrac{v - v_0}{a}$, and the distance is $s = \\dfrac{v_0 + v}{2}\\,t$.",
+        "**Substitution:** $t = \\dfrac{0 - 20\\,\\text{m/s}}{-4.0\\,\\text{m/s}^2} = 5.0\\,\\text{s}$ and $s = \\dfrac{20\\,\\text{m/s} + 0}{2}\\cdot 5.0\\,\\text{s} = 50\\,\\text{m}$.",
+        "**Reasonableness:** the distance is half of what the car would travel in the same time at full speed: $20\\,\\text{m/s} \\cdot 5.0\\,\\text{s} = 100\\,\\text{m}$."
       ]
     },
     {
@@ -884,7 +884,7 @@
       ],
       "min": 4,
       "review": [
-        "fy1-6"
+        "fy4-2"
       ],
       "nimi": "Depth of a well",
       "kysymys": "A stone is dropped from rest into a well and hits the water $1.8\\,\\text{s}$ later. Ignore the time the sound takes and air resistance. Calculate the distance from the top of the well to the water surface.",

@@ -87,9 +87,9 @@ Moving charge from one plate to the other requires work, because the positive pl
 <figure class="unit-photo"><img src="pics/fy6/capacitor-bank.webp" alt="An electrical substation from above: groups of capacitors on frames topped with grey insulators stand on fenced gravel, joined by conductors."><figcaption>A capacitor bank at a substation. The dielectrics of capacitors working at high voltage must withstand a strong electric field. The area is fenced because a charged capacitor can be dangerous even after it has been disconnected.</figcaption></figure>
 
 ### Dielectric strength
-Every insulator withstands only an electric field of a certain size. When the field exceeds the **dielectric strength** $E_\text{max}$ of the insulator, electrons are torn from the molecules of the insulator, the insulator starts to conduct and a spark discharges between the plates. The capacitor may then be permanently damaged. That is why the greatest allowed voltage is marked on every capacitor. The dielectric strength of air is about $3\,\text{MV/m}$, and lightning is a dielectric breakdown of air on a large scale.
+Every insulator withstands only an electric field of a certain size. When the field exceeds the **dielectric strength** $E_\text{max}$ (in the MAFY table *läpilyöntikestävyys*) of the insulator, electrons are torn from the molecules of the insulator, the insulator starts to conduct and a spark discharges between the plates. The capacitor may then be permanently damaged. That is why the greatest allowed voltage is marked on every capacitor. The dielectric strength of air is about $3\,\text{MV/m}$, and lightning is a dielectric breakdown of air on a large scale.
 
-A large capacitor can keep a dangerous voltage for a long time after the device has been disconnected from the mains. For example, the capacitors of a microwave oven and of a flash unit can give an electric shock, so an opened device is not touched until the capacitors have been discharged.
+A large capacitor can keep a dangerous voltage for a long time after the device has been disconnected from the mains. For example, the capacitors of a microwave oven and of a flash unit can give an electric shock, so an opened device must not be touched until the capacitors have been discharged. A professional does the discharging and checks by measuring that there is no voltage.
 
 ## Formula: Capacitance and the energy of a capacitor
 The capacitance of a capacitor is the ratio of the charge to the voltage:
@@ -234,7 +234,7 @@ The capacitance of the capacitor of a camera flash unit is $150\,\mu\text{F}$, a
 
 <!-- vaihe -->
 
-**Reasonableness.** The charge is $Q = CU = 0.045\,\text{C}$, and $\tfrac{1}{2} \cdot 0.045\,\text{C} \cdot 300\,\text{V} = 6.75\,\text{J}$, the same result. If about $2\,\text{W}$ is transferred to the capacitor, the charging takes at least $6.75\,\text{J} : 2\,\text{W} \approx 3.4\,\text{s}$, over three thousand times longer than the flash. This answers the opening question.
+**Reasonableness.** The charge is $Q = CU = 0.045\,\text{C}$, and $\tfrac{1}{2} \cdot 0.045\,\text{C} \cdot 300\,\text{V} = 6.75\,\text{J}$, the same result. If the capacitor is charged with a power of at most about $2\,\text{W}$, the charging takes at least $6.75\,\text{J} : 2\,\text{W} \approx 3.4\,\text{s}$, over three thousand times longer than the flash. This answers the opening question.
 
 ## Common misconception
 Many people think that a charged capacitor as a whole carries an electric charge, as if it were filled with charge. But the plates of a charged capacitor carry equal and opposite charges $+Q$ and $-Q$, because in charging the source only moves charge from one plate to the other. The total charge of the capacitor is zero, but energy is stored in the electric field between the plates.

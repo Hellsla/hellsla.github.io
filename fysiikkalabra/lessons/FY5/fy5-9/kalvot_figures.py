@@ -39,6 +39,11 @@ def pend(f, px, py, L, deg, r=22, arc=True, dash_v=True):
     return bx, by
 
 
+def step(f, key, draw):
+    """Draw inside a group that appears as one step of the slide."""
+    f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
+
+
 def angle(f, px, py, deg, r):
     a = math.radians(deg)
     f.path(f"M{n(px)},{n(py + r)} A{r},{r} 0 0 0 {n(px + r * math.sin(a))},{n(py + r * math.cos(a))}", "none", INK, 2.5)
@@ -126,19 +131,21 @@ def _person(f, x, seat, standing):
 
 
 def swings():
-    f = Fig("kal9-swing", 420, "Kaksi keinua: vasemmalla lapsi istuu, oikealla seisoo. Painopiste on merkitty pisteellä; seisovan painopiste on lähempänä kiinnityskohtaa.", size=36)
+    f = Fig("kal9-swing", 420, "Kaksi keinua: vasemmalla lapsi istuu, oikealla seisoo. Kummankin painopiste on merkitty pisteellä, ja sen etäisyys kiinnityksestä mittajanalla l1 tai l2.", size=36)
     top, seat = 40, 340
     for x, standing in ((170, False), (430, True)):
         f.rect(x - 70, top - 16, 140, 16, IRON, INK, 2)
         for dx in (-40, 40): f.line(x + dx, top, x + dx, seat, MUTED, 3)
         f.rect(x - 46, seat, 92, 12, SAND_DARK, INK, 2.5, 3)
         cm = _person(f, x, seat, standing)
-        f.circle(x, cm, 10, "#c92a2a", WHITE, 3)
-        bx = x - 92
-        f.line(bx, top, bx, cm, INK, 3)
-        for y in (top, cm): f.line(bx - 11, y, bx + 11, y, INK, 3)
-        f.line(bx, cm, x - 10, cm, INK, 1.5, "5 5")
-        f.tex(bx - 30, (top + cm) / 2, "l_2" if standing else "l_1", "middle", INK, 40)
+        def length():
+            f.circle(x, cm, 10, "#c92a2a", WHITE, 3)
+            bx = x - 92
+            f.line(bx, top, bx, cm, INK, 3)
+            for y in (top, cm): f.line(bx - 11, y, bx + 11, y, INK, 3)
+            f.line(bx, cm, x - 10, cm, INK, 1.5, "5 5")
+            f.tex(bx - 30, (top + cm) / 2, "l_2" if standing else "l_1", "middle", INK, 40)
+        step(f, "l", length)
     f.tex(170, 402, r"\text{istuu}", "middle", INK, 36)
     f.tex(430, 402, r"\text{seisoo}", "middle", INK, 36)
     return f.svg().replace('viewBox="0 0 600 420"', 'viewBox="34 14 472 414"')
@@ -164,7 +171,7 @@ def ex_spring():
 def tall():
     f = Fig("kal9-tall", 520, "Porraskäytävän katosta riippuva 12 metriä pitkä heiluri. Ei mittakaavassa: heilahdus on piirretty suureksi.", size=38)
     f.rect(60, 20, 34, 480, SAND_LIGHT, INK, 2)
-    for k in range(4):
+    for k in range(3):
         y = 140 + 120 * k
         f.rect(94, y, 90, 12, SAND_DARK, INK, 2)
     f.line(40, 500, 480, 500, INK, 4)
@@ -175,11 +182,14 @@ def tall():
     return f.svg().replace('viewBox="0 0 600 520"', 'viewBox="40 10 540 500"')
 
 
-def jousi():
-    """The block at +A, at x = 0 and at -A: force, acceleration and velocity (the page's figure, redrawn for the slide)."""
-    f = Fig("kal9-jousi", 560, "Kolme hetkeä allekkain: ääriasennoissa x = A ja x = −A voima ja kiihtyvyys osoittavat kohti tasapainoasemaa ja nopeus on nolla; tasapainoasemassa x = 0 voima on nolla ja nopeus suurin.", size=34)
-    xeq, A = 330, 130
-    # the line of x = 0 is left open beside the lowest block, where "v = 0" stands
+def jousi(poster=False):
+    """The block at +A, at x = 0 and at -A: force, acceleration and velocity (the page's figure, redrawn for the slide).
+    The zero values and the velocity are one step of the slide ("nolla"); the poster of the simulation slides leaves them out."""
+    label = ("Kolme hetkeä allekkain: kappale kohdissa x = A, x = 0 ja x = −A jousen päässä." if poster else
+             "Kolme hetkeä allekkain: ääriasennoissa x = A ja x = −A voima ja kiihtyvyys osoittavat kohti tasapainoasemaa ja nopeus on nolla; tasapainoasemassa x = 0 voima on nolla ja nopeus suurin.")
+    f = Fig("kal9-jousi-p" if poster else "kal9-jousi", 560, label, size=34)
+    xeq, A, FL = 330, 130, 90
+    # the line of x = 0 is left open beside the lowest block
     f.line(xeq, 20, xeq, 436, MUTED, 2, "7 6")
     f.line(xeq, 488, xeq, 510, MUTED, 2, "7 6")
     for y, xb, kind in ((150, xeq + A, 1), (320, xeq, 0), (490, xeq - A, -1)):
@@ -188,23 +198,32 @@ def jousi():
         top = y - 56
         if kind:
             left = xb - 35                                  # the spring is fastened here: the force's point of application
-            f.arrow(left, y - 28, left - kind * 120, y - 28, FORCE, 7, 22)
-            f.circle(left, y - 28, 6, FORCE)
+            if kind > 0:                                    # stretched: the pull starts on the block
+                f.arrow(left, y - 28, left - FL, y - 28, FORCE, 7, 22)
+                f.circle(left, y - 28, 6, FORCE)
+                f.tex(left - FL - 18, y - 62, r"\overline{F}", "middle", FORCE, 34)
+            else:                                           # compressed: the push comes from outside, its tip on the block
+                f.arrow(left - FL, y - 46, left, y - 46, FORCE, 7, 22)
+                f.tex(left - FL + 20, y - 80, r"\overline{F}", "middle", FORCE, 34)
             f.arrow(xb, top - 24, xb - kind * 90, top - 24, ACCEL, 4, 16)
-            f.tex(left - 126 if kind > 0 else left + 140, y - 72 if kind > 0 else y - 28, r"\overline{F}", "middle", FORCE, 34)
             f.tex(xb - kind * 108, top - 28, r"\overline{a}", "middle", ACCEL, 34)
-            if kind > 0:
-                f.tex(xb + 82, y - 28, r"v = 0", "middle", INK, 34, 160)
-            else:
-                f.tex(xb, top - 58, r"v = 0", "middle", INK, 34, 160)
-        else:
-            f.arrow(xb, top - 22, xb - 120, top - 22, VELOCITY, 5, 18)
-            f.tex(xb - 148, top - 24, r"\overline{v}", "middle", VELOCITY, 34)
-            f.tex(xb + 130, y - 66, r"F = 0", "middle", INK, 34, 160)
+            if not poster:
+                pos = (xb + 82, y - 28) if kind > 0 else (xb, top - 58)
+                step(f, "nolla", lambda: f.tex(*pos, r"v = 0", "middle", INK, 34, 160))
+        elif not poster:
+            def middle():
+                f.arrow(xb, top - 22, xb - 120, top - 22, VELOCITY, 5, 18)
+                f.tex(xb - 148, top - 24, r"\overline{v}", "middle", VELOCITY, 34)
+                f.tex(xb + 130, y - 66, r"F = 0", "middle", INK, 34, 160)
+            step(f, "nolla", middle)
     f.tex(xeq + A, 188, r"x = A", "middle", INK, 34, 160)
     f.tex(xeq, 540, r"x = 0", "middle", MUTED, 34, 160)
     f.tex(xeq - A, 540, r"x = -A", "middle", INK, 34, 180)
     return f.svg().replace('viewBox="0 0 600 560"', 'viewBox="22 6 568 556"')
+
+
+def jousi_poster():
+    return jousi(poster=True)
 
 
 def heiluri():
@@ -235,7 +254,7 @@ def xt():
     return f.svg().replace('viewBox="0 0 600 440"', 'viewBox="0 6 605 420"')
 
 
-FIGURES = {"jousi": jousi, "heiluri": heiluri, "xt": xt, "title": title, "opt-tri": opt_tri, "opt-cos": opt_cos, "opt-sin": opt_sin, "opt-abs": opt_abs, "spring-mk": spring_mk,
+FIGURES = {"jousi": jousi, "jousi-poster": jousi_poster, "heiluri": heiluri, "xt": xt, "title": title, "opt-tri": opt_tri, "opt-cos": opt_cos, "opt-sin": opt_sin, "opt-abs": opt_abs, "spring-mk": spring_mk,
            "pend": pend_sit, "swings": swings, "ex-spring": ex_spring, "tall": tall}
 
 

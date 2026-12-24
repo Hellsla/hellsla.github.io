@@ -26,5 +26,9 @@
  "AU": "AU",
  "Kuva mittakaavassa: alumiinitanko viivaimen vieressä. Viivain näyttää 0 cm – 15 cm, numerot joka senttimetrin kohdalla ja pienet viivat joka millimetrin kohdalla. Tangon vasen pää on kohdassa 2,0 cm ja oikea pää kohdassa 13,6 cm; tanko ei siis ala nollakohdasta.": "Scale drawing: an aluminium rod next to a ruler. The ruler shows 0 cm to 15 cm, with numbers at every centimetre and small marks at every millimetre. The left end of the rod is at 2.0 cm and the right end at 13.6 cm, so the rod does not start at the zero mark.",
  "Kuvitus: vesihana täyttää sinkkiämpäriä tasaisella vesisuihkulla. Ämpäri on lattialla puoliksi täynnä vettä.": "Illustration: a tap fills a zinc bucket with a steady stream of water. The bucket stands on the floor, half full of water.",
- "Kuvitus: pyöräilijä ajaa kypärä päässä tasaista maantietä pellon ja koivujen ohi.": "Illustration: a cyclist wearing a helmet rides along a level road past a field and birch trees."
+ "Kuvitus: pyöräilijä ajaa kypärä päässä tasaista maantietä pellon ja koivujen ohi.": "Illustration: a cyclist wearing a helmet rides along a level road past a field and birch trees.",
+ "Kaavakuva: neliö, jonka sivu on 1 km eli 1000 m, on jaettu ruutuihin, joiden sivu on 1 m. Yhdessä rivissä on 1000 ruutua ja rivejä on 1000, joten ruutuja on 1000 · 1000 = 1 000 000 = 10^6 eli 1 km² = 10^6 m². Kuva ei ole mittakaavassa: ruutuja näytetään vain muutama.": "Schematic diagram: a square with a side of 1 km, that is 1000 m, is divided into squares with a side of 1 m. There are 1000 squares in one row and 1000 rows, so there are 1000 · 1000 = 1 000 000 = 10^6 squares, that is 1 km² = 10^6 m². The figure is not to scale: only a few squares are shown.",
+ "ruutua rivissä": "squares in a row",
+ "riviä": "rows",
+ "ruutua": "squares"
 }

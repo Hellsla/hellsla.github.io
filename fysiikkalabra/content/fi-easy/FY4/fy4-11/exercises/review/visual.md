@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0d9f6781a76891b9
+CONTENT-HASH: 07b280f69fa1a0c0
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md (jarrutusmatka solution) Kaava — "Lisäksi Jarrutusmatka on kolmion ala" has a capital J mid-sentence — write "jarrutusmatka"; no blocking effect.
-- [Minor] solutions.md d-minimum and passing-distance Kaava — long Kaava paragraphs (about 90 words, three ideas) — split at 'Nopeudella v₀ ...' into its own paragraph if the shared layout does not already.
+- [Minor] solutions.md, card 16-11 Periaate at 390 px (carried over) — “(t, v)” and “-kuvaajan” split over two lines — write “nopeuden kuvaajan”.
+(Polish lines carried from the previous report; not re-checked.)
 
 ## Checked
-- Opened fy4-11-open-exercises-L3-1280-8 (crash-test task 15-24 and the preceding solution; formulas, rows and table intact).
-- Read all 21 changed lines: basic laws (Σ F = ma, F_μ = μN, I = Δp, s = ½ v₀ t) now precede the combined formulas; no number changed.
-- Delta only (Kaava lines of solutions.md rewritten as basic equation, derived formula, symbolic simplification; numbers, answers and ids untouched). Hash rechecked at the end, unchanged.
+- Delta: own 390 px element captures from the built preview of the changed spots, details opened: 16-11 Kaava, the no-collision condition.
+- The changed text reads naturally, maths renders, nothing clipped or overflowing. 1280 px not captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

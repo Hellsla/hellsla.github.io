@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 73652b446a2beff7
+CONTENT-HASH: 43001f8663455eb6
 
 ## Blocking
+None. The polish changes render correctly: no KaTeX errors and no page overflow at 360 px; the `\dfrac` terms in k7 c are readable.
 
 ## Polish
-- [Minor] fy7-k2 graph — the white boxes of the two point labels hide stretches of the fit line and sit beside neighbouring points (same shared drawing as the Finnish) — move them clear of the line.
-- [Minor] k7 c) Substitution (390 px) — the two inline \tfrac fractions with units are very small — use \dfrac.
+None.
 
 ## Checked
-- preview/en/FY7-koe.html captured at 390 px (own captures, all boxes open): k1 i ("cladding"), k2 a (Δ(r²) sentence), k5 a–b ("grating spacing"), k4 b ("magnetic flux density"), k7 c (summed uncertainty). No KaTeX errors, no horizontal overflow, natural English, decimal points.
-- Figures judged from the Finnish captures (figures 1–4, shared drawings).
-- Not re-read: unchanged text; its earlier PASS is relied on.
+- Delta against origin/main: diff of tasks.json and solutions.md (en); no figure changed.
+- preview/en/FY7-koe.html at 360 px, all details open: width and KaTeX errors.
+- Opened captures (fi): k7 c Sijoitus and k6 d model answer.
+- Values not recomputed (science role).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish (English prose) 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

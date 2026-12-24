@@ -31,7 +31,10 @@ def _arrows(f, face, top, bottom, longest, count=5, w=7):
 def title():
     f = Fig("k34-title", 540, "Pato sivulta: veden paine työntää patoa sitä voimakkaammin, mitä syvemmällä kohta on.", size=40)
     face, top, bottom = 350, 80, 490
-    _dam(f, face, top, bottom, 60, 220, 50)
+    water(f, 50, top, face - 50, bottom - top)
+    f.rect(40, bottom, 440, 24, SAND, INK, 2.5)
+    f.line(face, top - 26, face, bottom, INK, 5, "14 10")
+    f.tex(430, 300, "?", "middle", INK, 90, 120)
     _arrows(f, face, top, bottom, 200)
     dim_v(f, 80, top, bottom)
     f.tex(104, 260, "h", "start", INK, 46)
@@ -77,7 +80,7 @@ def snow():
     f.rect(10, 260, 280, 100, ICE, ICE_EDGE, 2)
     f.rect(310, 260, 280, 100, ICE, ICE_EDGE, 2)
     # boot sunk into the snow
-    f.rect(100, 250, 100, 80, WHITE, ICE_EDGE, 2)
+    f.rect(104, 250, 126, 80, WHITE, ICE_EDGE, 2)
     f.path("M112,90 H168 V270 H206 Q222,278 222,322 H112 Z", COPPER, INK, 4)
     # ski lying on the snow with the boot on it
     f.path("M320,250 H556 Q580,246 588,226", "none", INK, 10)
@@ -130,7 +133,7 @@ def graph():
     ax = Axes(f, (100, 400), (490, 70), x=(0, 10), y=(0, 220), xticks=[5, 10], yticks=[50, 100, 150, 200],
               xlabel=r"", ylabel=r"")
     p0, p10 = 101, 101 + 9.81 * 10
-    f.tex(20, 30, r"p\ (\text{kPa})", "start", INK, 36, 160)
+    f.tex(20, 14, r"p\ (\text{kPa})", "start", INK, 36, 160)
     f.tex(540, 462, r"h\ (\text{m})", "middle", INK, 36, 130)
     ax.line([(0, p0), (10, p10)], WATER, 7)
     ax.line([(0, p0), (10, p0)], MUTED, 3.5, "12 9")
@@ -139,7 +142,7 @@ def graph():
     bx = 512
     f.path(f"M{bx - 10},{n(ax.Y(p10))} H{bx} V{n(ax.Y(p0))} H{bx - 10}", "none", INK, 3)
     f.tex(bx + 10, (ax.Y(p0) + ax.Y(p10)) / 2, r"\rho g h", "start", WATER, 40, 80)
-    return f.svg()
+    return f.svg().replace('viewBox="0 0 600 490"', 'viewBox="0 -16 600 506"', 1)
 
 
 def shapes():

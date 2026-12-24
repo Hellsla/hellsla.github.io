@@ -210,7 +210,7 @@ def star_peak():
     f.tex(X(850) + 40, Y(top) - 34, r"\lambda_\text{max} = 850\,\text{nm}", "start", INK, 36, 300)
     f.tex((X(380) + X(750)) / 2, 380, r"\text{näkyvä}", "middle", INK, 34, 130)
     f.tex(X(2000), 380, r"\text{infrapuna}", "middle", INK, 34, 220)
-    f.tex(590, 305, r"\lambda", "middle", INK, 40, 40)
+    f.tex(574, 305, r"\lambda", "middle", INK, 40, 40)
     return f.svg()
 
 
@@ -237,6 +237,9 @@ def wien():
     return f.svg()
 
 
+def step(f, key, draw):
+    f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
+
 def camera():
     f = Fig("kal79-camera", 480, "Pimeässä huoneessa lämpökamera on suunnattu ihmiseen.", size=36)
     f.rect(0, 0, 600, 480, "#101a2b", None, 0, 16)
@@ -247,9 +250,11 @@ def camera():
     f.rect(50, 195, 135, 100, ALUMINIUM, WHITE, 4, 14)
     f.circle(188, 245, 32, IRON, WHITE, 4)
     f.rect(92, 295, 36, 90, METAL_EDGE, WHITE, 3, 8)
-    for y in (185, 245, 305):
-        f.path("M" + " L".join(f"{n(365 - i * 4)},{n(y + (245 - y) * i / 33 * 0.4 + 11 * math.sin(i * 0.8))}" for i in range(30)), stroke=HEAT_LIGHT, w=5)
-        f.arrow(249, y + (245 - y) * 0.36, 224, y + (245 - y) * 0.42, HEAT_LIGHT, 5, 16)
+    def waves_in():
+        for y in (185, 245, 305):
+            f.path("M" + " L".join(f"{n(365 - i * 4)},{n(y + (245 - y) * i / 33 * 0.4 + 11 * math.sin(i * 0.8))}" for i in range(30)), stroke=HEAT_LIGHT, w=5)
+            f.arrow(249, y + (245 - y) * 0.36, 224, y + (245 - y) * 0.42, HEAT_LIGHT, 5, 16)
+    step(f, "a", waves_in)
     f.tex(150, 140, r"\text{lämpökamera}", "middle", WHITE, 36, 260)
     return f.svg()
 

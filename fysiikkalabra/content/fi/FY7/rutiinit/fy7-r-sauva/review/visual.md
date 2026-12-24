@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 44ba5415a5eeb06b
+CONTENT-HASH: 1e666198c56ddc6b
 
 ## Blocking
-- none
+None. The earlier finding is fixed: the unit formula of jannite step 7 is LaTeX in fi, en and fi-easy.
 
 ## Polish
-- [Minor] figure: meter symbol is empty and the rail gap has no label l.
-- [Minor] nouseva "Sijoitus": the line breaks inside "11,2 · 0,01 m".
+None.
 
 ## Checked
-- caps/fi-fy7-r-sauva.png (360 px, solution open, all variants); delta after the previous PASS.
-- Hash same at start and end.
+- Delta against origin/main: the template's three texts.
+- jannite tilanne, step 5 and step 7 in fi, en, fi-easy filled with long sample values and typeset with KaTeX at 360 px: no errors or overflow, the substitution stays on one line.
+- The built card was not captured (draft while its reviews are stale); the picture is unchanged.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

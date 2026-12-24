@@ -3,6 +3,7 @@ gas and heat orange, force red, work ink, work done on the gas blue, cold blue, 
 import importlib.util
 import pathlib
 import re
+import figlib
 from figlib import (Fig, Axes, INK, MUTED, WHITE, RULE, GLASS, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT,
                     ALUMINIUM, METAL_EDGE, IRON, WATER_LIGHT, WATER, n)
 
@@ -41,7 +42,7 @@ def _widen(svg, tex, width, shift=0, dy=0):
 
 
 def piston_work():
-    svg = _widen(_page("piston-work"), r"F = pA", 120, 8, -12)
+    svg = _widen(_page("piston-work"), r"F = pA", 120)
     return _widen(svg, r"W = F\,\Delta s = pA\,\Delta s = p\,\Delta V", 480)
 
 
@@ -129,11 +130,11 @@ def first_law():
     f = Fig("k311-law", 500, "Energiatase: kaasuun siirtyy lämpö Q. Kaasu laajenee ja tekee työntäessään mäntää työn p ΔV. Loput kasvattaa kaasun sisäenergiaa.", size=40)
     _cylinder(f, 190, 230, 90, 380, 160)
     f.tex(305, 270, r"\text{kaasu}", "middle", INK, 40, 200)
-    f.tex(305, 325, r"\Delta U", "middle", INK, 46, 140)
+    f.add('<g class="f" data-f="g2">'); f.tex(305, 325, r"\Delta U", "middle", INK, 46, 140); f.add("</g>")
     f.block_arrow(40, 320, 215, 320, HEAT, 40, 76, 42)
     f.tex(60, 245, r"Q", "start", HEAT, 50, 80)
     f.block_arrow(305, 152, 305, 30, INK, 28, 60, 38)
-    f.tex(348, 62, r"p\,\Delta V", "start", INK, 46, 180)
+    f.add('<g class="f" data-f="g1">'); f.tex(348, 62, r"p\,\Delta V", "start", INK, 46, 180); f.add("</g>")
     for cx in (255, 305, 355): _flame(f, cx, 450)
     f.tex(305, 480, r"\text{lämmitys}", "middle", MUTED, 34, 220)
     return f.svg()
@@ -149,7 +150,8 @@ def return_ways():
             ax.line([(1, 200), (2, 200)], HEAT, 7)
             f.arrow(ax.X(1.4), ax.Y(200) - 22, ax.X(1.65), ax.Y(200) - 22, HEAT, 6, 22)
             def back():
-                f.arrow(ax.X(2), ax.Y(200) + 16, ax.X(1), ax.Y(200) + 16, COLD, 7, 24)
+                ax.line([(2, 200), (1, 200)], COLD, 7, "14 14")     # back along the same pressure
+                f.arrow(ax.X(1.65), ax.Y(200) + 18, ax.X(1.35), ax.Y(200) + 18, COLD, 6, 22)
                 f.tex(ax.X(1.5), ax.Y(100), r"W = 0", "middle", INK, 40, 180)
             step(f, key, back)
         else:
@@ -226,14 +228,15 @@ def share_bars():
         y = base
         for mw, col in parts:
             y -= mw * k
-            f.rect(x, y, 170, mw * k, col, INK, 3)
+            f.rect(x, y, 170, mw * k, "none", INK, 3)
+            step(f, key, lambda: f.rect(x, y, 170, mw * k, col, INK, 3))
         f.tex(x + 85, base + 45, r"\text{%s}" % name, "middle", INK, 36, 260)
         elec = parts[0][0] * k
         step(f, key, lambda: f.tex(x + 85, base - elec / 2, eta, "middle", INK, 44, 150))
     for i, (col, name) in enumerate((("#f2c94c", "sähkö"), (HOT_LIGHT, "kaukolämpö"), (RULE, "hukka"))):
-        x = (0, 214, 455)[i]
-        f.rect(x, 14, 30, 30, col, INK, 2.5)
-        f.tex(x + 40, 30, r"\text{%s}" % name, "start", INK, 34, 210)
+        x = ((30, 190, 440) if figlib.DECIMAL == "{,}" else (0, 214, 455))[i]   # the English words need their own spacing
+        step(f, "r", lambda: (f.rect(x, 14, 30, 30, col, INK, 2.5),
+                              f.tex(x + 40, 30, r"\text{%s}" % name, "start", INK, 34, 210)))
     return f.svg()
 
 

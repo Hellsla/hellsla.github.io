@@ -25,6 +25,11 @@ def _ramp(f, foot, yfl, top, ytop, end=None):
     f.path(f"M{n(foot)},{n(yfl)} L{n(top)},{n(ytop)} H{n(end)} V{n(yfl)} Z", SAND, INK, 3)
 
 
+def step(f, key, draw):
+    """Draw inside a group that appears as one step of the slide."""
+    f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
+
+
 def title():
     f = Fig("kal47-title", 500, "Kärry lähtee rampin juurelta nopeudella v ja pysähtyy hetkeksi korkeudelle h.", size=40)
     foot, yfl, top, ytop = 210, 430, 540, 130
@@ -41,6 +46,7 @@ def title():
     f.line(595, y, 595, yfl, INK, 3)
     for yy in (y, yfl): f.line(580, yy, 610, yy, INK, 3)
     f.tex(612, (y + yfl) / 2, "h", "start", INK, 52, 40)
+    f.add('<rect x="480" y="92" width="1" height="1" fill="none"/>')   # the slide trims to the drawing and misses the tilted cart
     return f.svg().replace('viewBox="0 0 600 500"', 'viewBox="0 0 660 500"')
 
 
@@ -171,7 +177,7 @@ def energy():
     xs = (90, 300, 500)
     _cart(f, 70, yfl, 0, 1.2)
     _cart(f, 300, yfl - 95, -ang, 1.2)
-    _cart(f, 500, ytop, -ang, 1.2)
+    _cart(f, 532, ytop, 0, 1.2)
     f.arrow(65, yfl - 52, 155, yfl - 52, V, 6, 20)
     s = math.radians(ang)
     px, py = 300 - 30 * math.sin(s), yfl - 95 - 44 * math.cos(s)
@@ -185,8 +191,8 @@ def energy():
     f.line(30, base - H, 570, base - H, INK, 2.5, "9 7")
     f.tex(195, base - 90, r"E_\text{k}", "middle", EK, 40, 100)
     f.tex(405, base - 90, r"E_\text{p}", "middle", EP, 40, 100)
-    f.tex(300, base + 32, r"E_\text{k} + E_\text{p}\ \text{pysyy samana}", "middle", INK, 34, 500)
-    return f.svg()
+    step(f, "summa", lambda: f.tex(300, base + 32, r"E_\text{k} + E_\text{p}\ \text{pysyy samana}", "middle", INK, 34, 500))
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="0 -20 600 580"', f.svg(), count=1)
 
 
 def height():
@@ -289,7 +295,7 @@ def rider():
     f.line(120, y, 120, 380, INK, 3)
     f.line(104, y, 136, y, INK, 3); f.line(104, 380, 136, 380, INK, 3)
     f.tex(136, 300, r"25\,\text{m}", "start", INK, 38, 160)
-    f.tex(522, 344, r"\text{nollataso}", "middle", INK, 36, 180)
+    f.tex(496, 344, r"\text{nollataso}", "middle", INK, 36, 180)
     return f.svg()
 
 

@@ -100,7 +100,7 @@ where $Q$ is the charge (Ah or C), $I$ is the current (A) and $t$ is the time (h
 
 The energy stored in a battery:
 ```kaavat
-work done by an electric field :: W = U Q
+battery energy :: W = U Q
 ```
 where $W$ is the energy (Wh or J), $U$ is the nominal voltage of the battery (V) and $Q$ is the capacity of the battery (Ah or C).
 
@@ -236,7 +236,7 @@ efficiency :: \eta = \frac{W_\text{batt}}{W_\text{ch}}
 ```
 where $W_\text{batt}$ is the energy stored in the battery as chemical energy (Wh) and $W_\text{ch}$ is the energy delivered by the charger (Wh).
 
-The efficiency is at most $100\,\%$. In real devices it often stays below $100\,\%$, because part of the energy taken does not go to the defined useful purpose. In charging this always happens, because the current heats the resistances $R$ and $R_\text{s}$. In the figure a battery with a capacity of $2.0\,\text{Ah}$ is charged from empty to full with a $4.5\,\text{V}$ charger. The charger delivers $9.0\,\text{Wh}$ and $7.6\,\text{Wh}$ is stored in the battery, so the efficiency is about $84\,\%$. The greater the voltage of the charger compared with the source voltage of the battery, the greater the current and the faster the charging, but the greater the part of the energy that becomes internal energy.
+The efficiency is at most $100\,\%$. In real devices it often stays below $100\,\%$, because part of the energy taken does not go to the defined useful purpose. In charging this always happens, because the current heats the resistances $R$ and $R_\text{s}$. In the figure a battery with a capacity of $2.0\,\text{Ah}$ is charged from empty to full with a $4.5\,\text{V}$ charger. During charging the source voltage of the battery rises from $3.40\,\text{V}$ to $4.20\,\text{V}$, so it is $3.8\,\text{V}$ on average. The charger delivers $9.0\,\text{Wh}$ and $7.6\,\text{Wh}$ is stored in the battery, so the efficiency is about $84\,\%$. The greater the voltage of the charger compared with the source voltage of the battery, the greater the current and the faster the charging, but the greater the part of the energy that becomes internal energy.
 
 <svg data-fig="energia" viewBox="0 0 600 340" role="img" aria-label="Energy flow diagram to scale: the width of the arrows is proportional to the energy. In a full charge from empty to full the charger delivers 9.0 Wh of energy, when the voltage of the charger is 4.5 V and the capacity of the battery is 2.0 Ah. Of this, 7.6 Wh is stored in the battery as chemical energy and continues as an arrow to the right. Two narrow arrows branch downwards: 1.1 Wh becomes internal energy of the charger and wires and 0.3 Wh internal energy of the battery, and they are transferred to the surroundings as heat." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-9-energia.webp" x="1.2" y="2.5" width="597" height="349.5" preserveAspectRatio="none"/>

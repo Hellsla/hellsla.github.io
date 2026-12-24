@@ -92,7 +92,8 @@ def _col(f, ox, title, kind, sub, Gn, Fn, a_dir, vlen, alen, rel):
     f.tex(ox + 96, 22, title, "middle", MUTED, size=24)
     tank(f, ox + 10, 44, 130, 124, 90, f"fy417-t{ox}")
     by = {"sink": 96, "float": 58, "rise": 114}[sub]                  # the body's top edge
-    block(f, ox + 50, by, 50, 50, kind, f"fy417-bl{ox}")
+    s = 36 if sub == "sink" else 50                                  # alumiini: V = (36/50)^3 = 0,37 puukappaleesta
+    block(f, ox + 75 - s / 2, by, s, s, kind, f"fy417-bl{ox}")
     if sub == "sink": vline(f, ox + 148, 90, 90 + vlen, lab_dx=8)
     if sub == "rise": vline(f, ox + 148, 150, 150 - vlen, col=COLD, lab_dx=8)
     cx, cy, w, h = ox + 96, 262, 64, 40
@@ -114,7 +115,7 @@ def ydin():
     (the body sinks), equal to it (it floats at rest, partly submerged) or larger (it rises) (example situation of the plan:
     buoyancy up, weight down, floating = equal)."""
     f = Fig("fy417-ydin", 450, "Kolme tilannetta vedessä, voimat mittakaavassa. Ylhäällä vesiastia ja kappale, alhaalla kappaleen voimakuvio, "
-            "jossa kappale on suorakulmio. Vasemmalla alumiinikappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä "
+            "jossa kappale on suorakulmio. Vasemmalla puukappaletta pienempi alumiinikappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä "
             "alas ja noste F_noste alapinnasta ylös, noin 37 prosenttia painosta, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain "
             "veden alla levossa: paino alas ja noste ylös yhtä pitkinä, kiihtyvyys on nolla. Oikealla vapautettu puukappale on kokonaan veden "
             "alla pohjan lähellä: heti vapautuksen jälkeen noste ylös on painoa pidempi (puun tiheys 600 kg/m³), ja oranssi kiihtyvyysnuoli osoittaa ylös.", size=30)

@@ -153,7 +153,7 @@ def formula():
     _line(f, wx(-p0 / k), wy(0), wx(100), wy(p0 + k * 100), INK, 5)
     f.circle(wx(0), wy(p0), 9, INK, WHITE, 2)
     f.tex(wx(0) + 14, wy(p0) + 34, "p_0", "start", INK, 40, 70)
-    a, b = -200, -60
+    a, b = -200, -90
     f.path(f"M{n(wx(a))},{n(wy(p0 + k * a))} H{n(wx(b))} V{n(wy(p0 + k * b))}", "none", COLD, 4)
     f.tex(wx((a + b) / 2), wy(p0 + k * a) + 32, r"\Delta\theta", "middle", COLD, 40, 110)
     f.tex(wx(b) + 14, wy(p0 + k * (a + b) / 2), r"\Delta p", "start", COLD, 40, 100)
@@ -174,10 +174,12 @@ def how_far():
 
 def whole_clean():
     f = Fig("kal313-meas", 500, "Koko lämpötila-alue: mitatut pisteet vain välillä 10–100 °C, muu suora on katkoviivajatketta nollapaineeseen.", size=34)
-    f.rect(wx(10), 80, wx(100) - wx(10), 320, COLD_LIGHT)
+    f.add('<g class="f" data-f="g1">'); f.rect(wx(10), 80, wx(100) - wx(10), 320, COLD_LIGHT); f.add("</g>")
     _whole(f); _extrap(f, BEST); _measured(f, 7)
+    f.add('<g class="f" data-f="g1">')
     f.tex(wx(60), 52, r"\text{mitattu}", "middle", INK, 34, 180)
     f.tex(wx(-150), wy(100), r"\text{ei mitattu}", "middle", MUTED, 36, 220)
+    f.add("</g>")
     return crop(f.svg(), 14, 6, 590, 494)
 
 
@@ -262,7 +264,7 @@ def steps():
     _extrap(f, STEEP, COLD, 3); _extrap(f, SHALLOW, HOT, 3); _extrap(f, BEST, INK, 4); _measured(f, 7)
     a, b = wx(-SHALLOW[0] / SHALLOW[1]), wx(-STEEP[0] / STEEP[1])
     f.path(f"M{n(a)},418 V434 H{n(b)} V418", "none", INK, 3)
-    for num, x, y in (("1", wx(105), 100), ("2", wx(-55), 165), ("3", wx(-215), 290), ("4", (a + b) / 2, 472)):
+    for num, x, y in (("1", wx(62), 62), ("2", wx(-55), 165), ("3", wx(-215), 290), ("4", (a + b) / 2, 472)):
         f.circle(x, y, 27, INK)
         f.tex(x, y, num, "middle", WHITE, 36, 40)
     return crop(f.svg(), 60, 0, 540, 505)

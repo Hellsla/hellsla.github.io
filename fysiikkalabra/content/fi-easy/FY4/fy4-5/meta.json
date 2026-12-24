@@ -38,5 +38,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-newtonin-toinen-laki": "Voimakuvion avulla kirjoitetaan liikeyhtälö $\\Sigma\\overline{F} = m\\overline{a}$.",
+    "math:trigonometria-suorakulmainen": "Kun voima $F$ on kulmassa $\\alpha$ vaakatasoon, sen osat ovat $F\\cos\\alpha$ ja $F\\sin\\alpha$.",
+    "card:fy4-vuorovaikutus": "Kuvioon piirretään vain voimat, jotka vaikuttavat tähän kappaleeseen.",
+    "card:fy3-paino": "Paino $G = mg$ on yksi kuvion voimista.",
+    "math:vektorit": "Voimat ovat vektoreita: ne lasketaan yhteen ja jaetaan osiin."
+  }
 }

@@ -16,7 +16,7 @@ Tutkimus etenee kierroksina. Ensin havainto herättää kysymyksen. Sitten kysym
 
 ### Koot vaihtelevat kymmenpotenssien verran
 
-Fysiikan kohteiden koot ovat valtavan erilaisia. Protoni on noin $1{,}7\cdot10^{-15}\,\text{m}$ ja havaittava maailmankaikkeus noin $8{,}8\cdot10^{26}\,\text{m}$. Näin laajaa kokoaluetta on hankala esittää ja vertailla tavallisina desimaalilukuina. Siksi käytetään **kymmenpotenssimuotoa** $a\cdot10^{n}$. Siinä $1 \le a < 10$ ja $n$ on kokonaisluku. Kun eksponentti $n$ kasvaa yhdellä, luku kymmenkertaistuu. **Planckin pituus** on noin $1{,}6\cdot10^{-35}\,\text{m}$. Tätä pienempää kokoa ei voi tutkia nykyisillä malleilla ja mittauksilla. Planckin pituutta ei ole mitattu suoraan. Se on laskettu luonnonvakioista.
+Fysiikan kohteiden koot ovat valtavan erilaisia. Protoni on noin $1{,}7\cdot10^{-15}\,\text{m}$ ja havaittava maailmankaikkeus noin $8{,}8\cdot10^{26}\,\text{m}$. Näin laajaa kokoaluetta on hankala esittää ja vertailla tavallisina desimaalilukuina. Siksi käytetään **kymmenpotenssimuotoa** $a\cdot10^{n}$. Siinä $1 \le a < 10$ ja $n$ on kokonaisluku. Kun eksponentti $n$ kasvaa yhdellä, luku kymmenkertaistuu. **Planckin pituus** on noin $1{,}6\cdot10^{-35}\,\text{m}$. Näin pienessä koossa kvanttigravitaation vaikutusten odotetaan tulevan merkittäviksi. Kvanttigravitaatio tarkoittaa painovoiman kvanttiteoriaa. Planckin pituutta ei ole mitattu suoraan. Se on laskettu luonnonvakioista.
 
 <svg data-fig="scale-axis" data-style="house" viewBox="0 0 600 346" role="img" aria-label="Kaavakuva, jossa koot on merkitty kymmenpotenssien akselille. Vaaka-akselilla on koon d suuruusluokka kymmenpotensseina. Akseli on piirretty mittakaavassa. Vasemmalta oikealle ovat protoni 10 potenssiin −15 metriä, vetyatomi −10, hius −4, ihminen 0, Maa 7, Aurinko 9, Linnunrata 21 ja havaittava maailmankaikkeus 27. Yksi asteikkoväli oikealle tarkoittaa viittä suuruusluokkaa. Koko on silloin satatuhatkertainen." style="max-width:100%;font-size:24px">
   <line x1="24" y1="236" x2="576" y2="236" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
@@ -65,6 +65,43 @@ Fysiikan kohteiden koot ovat valtavan erilaisia. Protoni on noin $1{,}7\cdot10^{
 ### Suuruusluokka kertoo karkean koon
 
 **Suuruusluokka** kertoo luvun koon suunnilleen. Se on kymmenpotenssi, joka on kymmenpotenssien akselilla lähimpänä lukua. Jos kerroin on alle noin 3, suuruusluokka on $10^{n}$. Jos kerroin on yli noin 3, suuruusluokka on $10^{n+1}$. Esimerkiksi luvun 170 suuruusluokka on 100 eli $10^{2}$. Toinen esimerkki: ihmisen pituus $1{,}7\,\text{m}$ on suuruusluokkaa $10^{0}\,\text{m}$. Mount Everestin korkeus $8{,}8\cdot10^{3}\,\text{m}$ on suuruusluokkaa $10^{4}\,\text{m}$.
+
+Raja on noin 3. Kymmenpotenssiakselilla luku 3,2 on lukujen 1 ja 10 puolivälissä.
+
+<svg data-fig="magnitude" viewBox="0 0 600 372" role="img" aria-label="Kymmenpotenssien väli 10^3–10^4 on suurennettu kymmenpotenssiakselilla. Akselin puoliväli on luvun 3,2 · 10^3 kohdalla (noin 3 · 10^3). Puolivälin vasemmalla puolella olevien lukujen suuruusluokka on 10^3. Oikealla puolella olevien lukujen suuruusluokka on 10^4. Esimerkiksi 8,8 · 10^3 on oikealla puolella, joten sen suuruusluokka on 10^4. Akseli on mittakaavassa: kertoimet 2, 3, …, 9 eivät ole tasavälein." style="max-width:100%;font-size:24px">
+  <rect x="40" y="164" width="260" height="36" fill="#d0e6fb"/>
+  <rect x="300" y="164" width="260" height="36" fill="#ffc078"/>
+  <line x1="30" y1="200" x2="570" y2="200" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="40" y1="186" x2="40" y2="214" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="196.5" y1="192" x2="196.5" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="288" y1="192" x2="288" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="353" y1="192" x2="353" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="403.5" y1="192" x2="403.5" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="444.5" y1="192" x2="444.5" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="479.5" y1="192" x2="479.5" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="509.5" y1="192" x2="509.5" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="536" y1="192" x2="536" y2="208" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="560" y1="186" x2="560" y2="214" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="186.5" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$2$</div></foreignObject>
+  <foreignObject x="278" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$3$</div></foreignObject>
+  <foreignObject x="343" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$4$</div></foreignObject>
+  <foreignObject x="393.5" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$5$</div></foreignObject>
+  <foreignObject x="469.5" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$7$</div></foreignObject>
+  <foreignObject x="12.5" y="228" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$10^{3}$</div></foreignObject>
+  <foreignObject x="532.5" y="228" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$10^{4}$</div></foreignObject>
+  <line x1="300" y1="96" x2="300" y2="214" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="7 5"/>
+  <line x1="300" y1="244" x2="300" y2="268" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="7 5"/>
+  <foreignObject x="196" y="275.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{akselin puoliväli}$</div></foreignObject>
+  <foreignObject x="215" y="307.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}2 \cdot 10^{3} \approx 3 \cdot 10^{3}$</div></foreignObject>
+  <foreignObject x="110" y="125.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{lähin: } 10^{3}$</div></foreignObject>
+  <foreignObject x="350" y="125.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\text{lähin: } 10^{4}$</div></foreignObject>
+  <circle cx="531" cy="200" r="8" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="531" y1="190" x2="531" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="456" y="27.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$8{,}8 \cdot 10^{3}$</div></foreignObject>
+  <line x1="537" y1="184" x2="543" y2="184" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M556,184 L542,190.5 L542,177.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="121.5" y="338" width="357" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$8{,}8 \cdot 10^{3} \rightarrow \text{suuruusluokka } 10^{4}$</div></foreignObject>
+</svg>
 
 ```pysahdy
 Kappaleen pituus on $4{,}2\cdot10^{5}\,\text{m}$. Mikä on sen suuruusluokka?
@@ -198,7 +235,7 @@ Aurinko on yksi Linnunradan sadoista miljardeista tähdistä. **Linnunrata** on 
 
 ### Aurinkokunnan reuna riippuu siitä, mitä mitataan
 
-Aurinkokunnalla ei ole yhtä tarkkaa reunaa. Auringosta virtaa hiukkasia. Niitä sanotaan **aurinkotuuleksi**. Aurinkotuuli puhaltaa Auringon ympärille kuplan, **heliosfäärin**. Kuplan raja on heliopaussi. Etäisyys ilmoitetaan astronomisena yksikkönä (AU). Yksi AU eli astronominen yksikkö on Maan ja Auringon keskietäisyys, noin 150 miljoonaa kilometriä. Heliopaussi on noin $120\,\text{AU}$:n päässä Auringosta, ja Voyager-luotaimet ovat ylittäneet sen. Auringon painovoima hallitsee kuitenkin paljon kauempana. Pitkäjaksoisten komeettojen radoista päätellään, että Aurinkoa kiertää kaukana komeettojen parvi, Oortin pilvi. Se on noin $2000$–$100\,000\,\text{AU}$:n päässä. Oortin pilvi on kymmeniä tai jopa satoja kertoja kauempana kuin heliopaussi. Voyagerit ovat siis tähtienvälisessä avaruudessa. Ne ovat silti yhä Auringon painovoiman piirissä.
+Aurinkokunnalla ei ole yhtä tarkkaa reunaa. Auringosta virtaa hiukkasia. Niitä sanotaan **aurinkotuuleksi**. Aurinkotuuli puhaltaa Auringon ympärille kuplan, **heliosfäärin**. Kuplan raja on heliopaussi. Etäisyys ilmoitetaan astronomisina yksikköinä (AU). Yksi AU eli astronominen yksikkö on Maan ja Auringon keskietäisyys, noin 150 miljoonaa kilometriä. Heliopaussi on noin $120\,\text{AU}$:n päässä Auringosta, ja Voyager-luotaimet ovat ylittäneet sen. Auringon painovoima hallitsee kuitenkin paljon kauempana. Pitkäjaksoisten komeettojen radoista päätellään, että Aurinkoa kiertää kaukana komeettojen parvi, Oortin pilvi. Se on noin $2000$–$100\,000\,\text{AU}$:n päässä. Oortin pilvi on kymmeniä tai jopa satoja kertoja kauempana kuin heliopaussi. Voyagerit ovat siis tähtienvälisessä avaruudessa. Ne ovat silti yhä Auringon painovoiman piirissä.
 
 ### Kohdetyyppejä, ei portaita
 
@@ -265,7 +302,7 @@ Kaikki tähtitieteelliset kohteet eivät ole portaita samassa sisäkkäisyydess�
 
 **Havaittava maailmankaikkeus** on se osa maailmankaikkeutta, josta valo on ehtinyt tulla meille. Maailmankaikkeus on noin 13,8 miljardia vuotta vanha, ja valolla on ollut sen verran aikaa. Havaittavan maailmankaikkeuden halkaisija on noin $8{,}8\cdot10^{26}\,\text{m}$ eli noin 93 miljardia valovuotta. Luku on suurempi kuin kaksi kertaa 13,8 miljardia valovuotta, koska avaruus on laajentunut valon matkan aikana. Havaittavan maailmankaikkeuden raja ei ole maailmankaikkeuden reuna. Se on vain näköpiirimme raja. Toisessa galaksissa olevan havaitsijan havaittava maailmankaikkeus on pallo hänen ympärillään. Koko maailmankaikkeuden kokoa ei tiedetä, ja se voi olla ääretön.
 
-<figure class="unit-photo"><img src="pics/fy1/webb-first-deep-field.webp" alt="Musta taivas, jossa on paljon pieniä valopisteitä. Ne ovat punaisia ja valkoisia galakseja."><figcaption>James Webb -avaruusteleskoopin kuva vuodelta 2022. Melkein jokainen valopiste on kaukainen galaksi.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy1/webb-first-deep-field.webp" alt="Musta taivas, jossa on paljon pieniä valopisteitä. Monet niistä ovat punertavia ja valkoisia galakseja. Muutama kirkas piste on tähti."><figcaption>James Webb -avaruusteleskoopin kuva vuodelta 2022. Melkein jokainen valopiste on kaukainen galaksi.</figcaption></figure>
 
 ## Perusvuorovaikutukset
 

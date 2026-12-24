@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 57cbe7c2f98cb1a9
+CONTENT-HASH: 709b27aace2d2c58
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] Esimerkki 1, vaihe 4 (example-390-1) — "aika on vuorokausina" is said twice and the AU/vrk conclusion twice — "Alkupaikka on tähtitieteellisinä yksikköinä ja aika valmiiksi vuorokausina, $t = 2922\,\text{vrk}$ (vrk eli vuorokausi). Siksi nopeus muunnetaan yksikköön AU/vrk kahdessa vaiheessa."
+- [Minor] inquiry.json line 310 — "Oikein. Oikea tulos on" repeats "oikea" — write "Oikein. Paikka on".
 
 ## Checked
-- Delta: contact-1, example-390-1, example-390-2, stage-sovella-390-1.
-- The corrected "yksikköinä" renders and reads correctly; the step's formulas render with decimal commas, nothing clipped, layout intact.
+- batch delta review: sim-390, all fig-390, fig-row-1280, open-ennusta/tarkista 1280; exit ticket has the two questions the intro names.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0c9d8336c40ac1f1
+CONTENT-HASH: cd6c1a5e3b105178
 
 ## Blocking
 
 ## Polish
-- [Minor] Stop and think answer (100 MW / 90 MW): the new sentence is long; consider splitting after "transferred to the surroundings as heat".
+- [Minor] fig fy4-15 ilmalierio (carried, not re-checked) — an air-particle circle sits on the ρ of "m = ρAvt" — move that particle clear of the label.
 
 ## Checked
-batch delta review: fy4-15-theory-1280-2 (Stop and think box with the 100 MW / 90 MW question: units in KaTeX; the changed answer is closed), fig-row-1280. The new wording is grammatical.
+- Own 390 px capture of the built preview page: inquiry check "2", hint 3 opened; the product wraps after a multiplication dot, 9.81 · 8.0 W stays together, inside the hint box.
+- No KaTeX errors, page width 390 px. Delta only: figures and the rest of the page not re-captured.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

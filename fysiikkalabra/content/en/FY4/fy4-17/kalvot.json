@@ -1,0 +1,135 @@
+{
+  "title": "Buoyancy",
+  "calc": {"Vs4": "0.640/1000*10000"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · chapter 17", "fig": "kalvo/title",
+     "keys": ["**Buoyant force** $\\qf{\\overline{F}_\\text{buoyancy}}$ upward", "**Archimedes' principle**", "**Floating** and sinking"],
+     "notes": "Reveal the weight first, then the buoyant force. Ask: which force keeps the cube at the surface?"},
+
+    {"type": "kokeile", "id": "simu", "box": "Try it", "title": "Does the cube sink or float?", "poster": "fy4-17/ydin",
+     "notes": "Use birch, pine and ice here. Ask before starting what will happen to the cube. You can show aluminium after slide 3."},
+
+    {"type": "ennusta", "id": "ennuste", "box": "Predict", "title": "Aluminium is released under water. Which diagram?",
+     "left": [
+       {"p": "At the moment of release: the speed is zero, only the weight and the buoyant force, no resistance from the water.", "f": false},
+       {"options": [{"fig": "kalvo/opt-a"}, {"fig": "kalvo/opt-c"}, {"fig": "kalvo/opt-b", "right": true}, {"fig": "kalvo/opt-d"}], "crop": "0 10 290 340", "f": false},
+       {"p": "**C:** the water pushes the body up, but the buoyant force is smaller than the weight, so the body starts to sink."}
+     ],
+     "notes": "Everyone chooses and justifies. Ask separately: does a buoyant force act on a sinking body?"},
+
+    {"type": "muistiinpano", "id": "noste", "box": "Notes", "title": "Buoyant force", "cols": "c46",
+     "left": [
+       {"p": "In a liquid or a gas the substance presses on a body from every side.", "f": false},
+       {"p": "The pressure is greater deeper down: the force on the bottom surface is greater than on the top surface."},
+       {"p": "The forces on the sides cancel each other."},
+       {"p": "What is left is the **buoyant force** $\\qf{\\overline{F}_\\text{buoyancy}}$. In a liquid at rest it points **straight up**."}
+     ],
+     "right": [{"fig": "kalvo/pressure", "f": false}],
+     "notes": "Ask: why do the forces on the sides cancel each other? (Same depth, same pressure.) The arrows in the figure only show that the pressure grows with depth."},
+
+    {"type": "muistiinpano", "id": "arkhimedes", "box": "Notes", "title": "Archimedes' principle", "cols": "c46",
+     "left": [
+       {"p": "The buoyant force is the weight of the liquid or gas that the body **displaces**.", "f": false},
+       {"math": "\\qf{F_\\text{buoyancy}} = \\rho_\\text{liquid}\\,V_\\text{disp}\\,g", "main": true},
+       {"p": "$\\rho_\\text{liquid}$: density of the liquid or gas"},
+       {"p": "$V_\\text{disp}$: volume of the part inside the liquid"},
+       {"p": "It depends neither on the substance of the body nor on its weight."}
+     ],
+     "right": [{"fig": "kalvo/lump", "f": false}],
+     "notes": "Justification: a lump of water stays in place because the surrounding water supports its weight. The same force acts on any body of the same shape."},
+
+    {"type": "pohdi", "id": "syvyys", "box": "Think about it", "title": "The same cube deeper: does the buoyant force change?",
+     "left": [
+       {"p": "A rigid metal cube is completely under water at two depths. Its volume does not change.", "f": false},
+       {"p": "The pressure grows **by the same amount** on both the top and the bottom surface.", "f": "eq"},
+       {"p": "$V_\\text{disp} = V$ stays the same, so **the buoyant force does not change**."}
+     ],
+     "right": [{"fig": "kalvo/depth", "f": false}],
+     "notes": "Ask first and let them vote: does it increase, decrease or stay the same? In reality water is almost incompressible."},
+
+    {"type": "muistiinpano", "id": "saanto", "box": "Notes", "title": "Does it sink, float or rise?", "cols": "c46",
+     "left": [
+       {"p": "Only the weight and the buoyant force (no string, no bottom and no resistance from the water):", "f": false},
+       {"p": "$\\qf{F_\\text{buoyancy}} < \\qf{G}$: the body **sinks**."},
+       {"p": "$\\qf{F_\\text{buoyancy}} > \\qf{G}$: a body completely under water **rises**."},
+       {"p": "$\\qf{F_\\text{buoyancy}} = \\qf{G}$: a body at rest **floats** partly submerged."}
+     ],
+     "right": [{"fig": "kalvo/states", "crop": "-15 0 600 540", "f": false}],
+     "notes": "The buoyant force on a rising body decreases as it sticks out above the surface, until it equals the weight. The pictures of the sinking and the rising body are from a moment when the resistance of the water is small."},
+
+    {"type": "tilanne", "id": "kelluva", "box": "Situation", "title": "How large a part is under water?", "cols": "c46",
+     "left": [
+       {"p": "A body floats at rest: only the weight and the buoyant force.", "f": false},
+       {"math": "\\qf{F_\\text{buoyancy}} = \\qf{G}"},
+       {"math": "\\rho_\\text{liquid}V_\\text{disp}g = \\rho_\\text{body}Vg"},
+       {"math": "\\frac{V_\\text{disp}}{V} = \\frac{\\rho_\\text{body}}{\\rho_\\text{liquid}}", "main": true},
+       {"p": "It floats only if $\\rho_\\text{body} < \\rho_\\text{liquid}$."}
+     ],
+     "right": [{"fig": "kalvo/floating", "f": false}],
+     "notes": "Ask: what happens to the fraction if the same wood is in sea water? (The sea is denser, the fraction decreases.)"},
+
+    {"type": "esimerkki", "id": "esim1", "title": "A floating wooden cube", "box": "Example 1", "cols": "c64",
+     "left": [
+       {"p": "A wooden cube with a side of $10.0\\,\\text{cm}$ and a mass of $0.640\\,\\text{kg}$ floats at rest in water ($\\rho = 1000\\,\\text{kg/m}^3$).", "f": false},
+       {"p": "**a)** What fraction of the volume of the cube is under water?", "f": false},
+       {"p": "**b)** How deep is the bottom surface below the surface of the water?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/cube", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Solution: a floating wooden cube", "box": "Solution 1", "cols": "c64",
+     "left": [
+       {"h": "a) At rest, only the weight and the buoyant force"},
+       {"math": "\\rho g V_\\text{disp} = mg \\Rightarrow V_\\text{disp} = \\frac{m}{\\rho}"},
+       {"math": "V_\\text{disp} = \\frac{0.640\\,\\text{kg}}{1000\\,\\text{kg/m}^3} = {n:Vs4:3}\\cdot 10^{-4}\\,\\text{m}^3"},
+       {"math": "\\frac{V_\\text{disp}}{V} = \\frac{{n:Vs4:3}\\cdot 10^{-4}\\,\\text{m}^3}{(0.100\\,\\text{m})^3} = {n:ex-frac:3}"},
+       {"h": "b) The cube has a uniform cross-section"},
+       {"math": "h = \\frac{V_\\text{disp}}{L^2} = \\frac{{n:Vs4:3}\\cdot 10^{-4}\\,\\text{m}^3}{(0.100\\,\\text{m})^2} = {n:ex-h:3}\\,\\text{cm}"},
+       {"answer": "The fraction of the volume under water is ${n:ex-frac:3}$, $h = {n:ex-h:3}\\,\\text{cm}$."}
+     ],
+     "right": [{"fig": "kalvo/cube-fbd", "f": false}],
+     "notes": "Reasonableness: the density of the cube is $640\\,\\text{kg/m}^3$, smaller than that of water, so it should indeed float."},
+
+    {"type": "pohdi", "id": "laiva", "box": "Think about it", "title": "Why does a steel ship float but a steel ball sink?",
+     "left": [
+       {"fig": "fy4-17/hero", "crop": "90 68 1060 472", "f": false},
+       {"p": "The hull of the ship is **hollow**: the ship displaces a huge amount of water."},
+       {"p": "The mean density (mass divided by the whole volume of the hull, air included) is smaller than that of water."}
+     ],
+     "notes": "Steel is denser than water. Ask: what happens if the hull gets a hole and water takes the place of the air?"},
+
+    {"type": "tilanne", "id": "ilma", "box": "Situation", "title": "Buoyant force in air: a balloon on the ceiling", "cols": "c46",
+     "left": [
+       {"p": "Air also produces a buoyant force $\\rho_\\text{air}Vg$.", "f": false},
+       {"p": "A helium balloon is at rest against the ceiling: the ceiling pushes it down. $G$: the weight of the balloon and the helium."},
+       {"math": "\\qf{F_\\text{buoyancy}} = \\qf{G} + \\qf{N}"},
+       {"p": "The buoyant force on a person ($0.070\\,\\text{m}^3$) is only about ${n:person-Fn:1}\\,\\text{N}$, the weight about ${n:person-G:2}\\,\\text{N}$."}
+     ],
+     "right": [{"fig": "kalvo/balloon", "f": false}],
+     "notes": "Ask: why do you not notice the buoyant force of air? A helium balloon rises because the buoyant force is greater than the weight of the balloon and the helium together."},
+
+    {"type": "tilanne", "id": "lanka", "box": "Situation", "title": "A stone hanging on a string in water", "cols": "c46",
+     "left": [
+       {"p": "The stone is at rest completely under water.", "f": false},
+       {"math": "\\qf{T} + \\qf{F_\\text{buoyancy}} = \\qf{G}", "f": "fbd"},
+       {"math": "\\qf{T} = \\qf{G} - \\qf{F_\\text{buoyancy}}"},
+       {"p": "The string supports the stone with a force smaller than the weight: **a spring scale shows less** than in air."}
+     ],
+     "right": [{"fig": "kalvo/hang", "f": false}],
+     "notes": "The buoyant force of air is left out. Ask them to draw the free-body diagram before the reveal."},
+
+    {"type": "kokeile", "id": "simu2", "box": "Try it", "title": "Change the liquid: does steel float?", "poster": "fy4-17/ydin",
+     "notes": "Choose steel and try water and mercury. Tell the densities: steel 7800, water 1000 and mercury 13 530 kg/m³. Ask for a prediction before starting and a justification using densities. In mercury about 58 % of the steel is under the surface."},
+
+    {"type": "pohdi", "id": "kertaus", "box": "Think about it", "title": "Review: what is wrong with the claim?", "cols": "c64",
+     "left": [
+       {"p": "1. \"Light things float, heavy things sink.\"", "f": false},
+       {"p": "**Density decides**, not weight."},
+       {"p": "2. \"The buoyant force is greater deeper down.\"", "f": "q2"},
+       {"p": "A rigid body completely submerged: **the buoyant force does not change**."},
+       {"p": "3. \"Always $\\qf{F_\\text{buoyancy}} = \\qf{G}$.\"", "f": "q3"},
+       {"p": "Only **at rest, with no other forces**."}
+     ],
+     "right": [{"fig": "kalvo/title", "f": false}],
+     "notes": "Everyone corrects the claim with a partner before the reveal. Finally: what is the displaced volume connected to?"}
+  ]
+}

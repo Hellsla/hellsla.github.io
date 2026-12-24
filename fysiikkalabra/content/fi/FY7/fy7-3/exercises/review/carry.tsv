@@ -18,3 +18,8 @@ date	reviewer	from	to	base	categories
 2026-11-16	pedagogy	74e9158eec247049	cf2338df95a049df	91518ffb68e7	reflow
 2026-11-17	science	74e9158eec247049	480116802ef413d9	cabadc3e6179	md-paragraphs,reflow
 2026-11-17	pedagogy	74e9158eec247049	480116802ef413d9	cabadc3e6179	md-paragraphs,reflow
+2026-12-23	science	5e14cfdc65bf0e28	3e44dd43a7c36a71	33ec4929efc0	teacher-text
+2026-12-23	pedagogy	5e14cfdc65bf0e28	3e44dd43a7c36a71	33ec4929efc0	teacher-text
+2026-12-23	visual	5e14cfdc65bf0e28	3e44dd43a7c36a71	33ec4929efc0	teacher-text
+2026-12-23	pedagogy	ef39a35f5a600895	b817bba88266b735	546cd7f2fad9	teacher-figure
+2026-12-23	visual	ef39a35f5a600895	b817bba88266b735	546cd7f2fad9	teacher-figure

@@ -31,5 +31,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-normaalikiihtyvyys": "Ympyräliikkeessä kiihtyvyys keskipistettä kohti on $a_\\text{n} = \\tfrac{v^2}{r}$.",
+    "card:fy5-ratanopeus": "Ratanopeus ja kiertoaika liittyvät toisiinsa: $v = \\tfrac{2\\pi r}{T}$.",
+    "card:fy5-gravitaatiovoima": "Gravitaatiovoima on $F = \\gamma \\tfrac{Mm}{r^2}$. Tässä $r$ on keskipisteiden väli.",
+    "card:fy5-gravitaatiokentan-voimakkuus": "Kun etäisyys keskipisteestä on $r$, putoamiskiihtyvyys on $g = \\gamma \\tfrac{M}{r^2}$.",
+    "math:potenssit": "Ratanopeus lasketaan neliöjuurella. Luvut ovat kymmenen potensseina."
+  }
 }

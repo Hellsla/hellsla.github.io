@@ -18,5 +18,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy7-magneettikentta": "The field points where a compass N end points; outside a magnet the lines run N→S.",
+    "card:fy6-sahkovirta": "In the external circuit the conventional current $I$ runs from plus to minus.",
+    "card:fy1-kulmakerroin": "The slope of a line is $\\Delta y / \\Delta x$, and its unit comes from the axes."
+  }
 }

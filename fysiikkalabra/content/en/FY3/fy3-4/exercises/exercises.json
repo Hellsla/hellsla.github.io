@@ -134,7 +134,7 @@
         {
           "text": "$10^{7}\\,\\text{Pa}$",
           "correct": true,
-          "feedback": "Correct: $\\rho g h \\approx 1000 \\cdot 9.81 \\cdot 1000\\,\\text{Pa}$, that is, $\\rho g h \\approx 9.8 \\cdot 10^{6}\\,\\text{Pa}$. It is closest to the power of ten $10^{7}$."
+          "feedback": "Correct: $\\rho g h \\approx 1000 \\cdot 9.81 \\cdot 1000\\,\\text{Pa}$, that is, $\\rho g h \\approx 9.8 \\cdot 10^{6}\\,\\text{Pa}$. The factor $9.8$ is greater than $3$, so the order of magnitude is $10^{7}\\,\\text{Pa}$."
         },
         {
           "text": "$10^{8}\\,\\text{Pa}$",
@@ -261,12 +261,12 @@
           ],
           [
             "widening downwards",
-            "2.4",
+            "0.8",
             "3.0"
           ],
           [
             "widening upwards",
-            "0.8",
+            "2.4",
             "3.0"
           ],
           [
@@ -279,6 +279,7 @@
     },
     {
       "id": "fy3-4-L2-07",
+      "figure": "fy3-4/manometer",
       "level": 2,
       "kind": [
         "experiment",
@@ -342,7 +343,7 @@
         },
         {
           "text": "$10^{5}\\,\\text{N}$",
-          "feedback": "Error: the area was taken as $1\\,\\text{m}^2$, but $100\\,\\text{cm}^2 = 0.01\\,\\text{m}^2$. Then $F = 1.01\\cdot10^{5}\\,\\text{N}$, a hundred times too much."
+          "feedback": "Error: the area was taken as $1\\,\\text{m}^2$, although $100\\,\\text{cm}^2 = 0.01\\,\\text{m}^2$. The wrong area gives $F = 1.01\\cdot10^{5}\\,\\text{N}$, a hundred times too much."
         },
         {
           "text": "$10^{7}\\,\\text{N}$",

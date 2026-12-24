@@ -693,7 +693,7 @@
     {
       "id": "bethe-1938",
       "year": 1938,
-      "date": "1938-03-17",
+      "date": null,
       "era": "modern-physics",
       "theme": "science",
       "title": "Bethe explains the Sun's energy",
@@ -1538,7 +1538,7 @@
       "era": "tokamak-race",
       "theme": "device",
       "title": "PLT begins operation",
-      "text": "The Princeton Large Torus was declared operational. To heat its plasma beyond what the current alone could do, the team added neutral beam injection: beams of fast neutral atoms shot into the plasma. Early tests heated poorly because metal impurities radiated the energy away, so the team replaced the aluminium limiter with graphite.",
+      "text": "The Princeton Large Torus was declared operational. To heat its plasma beyond what the current alone could do, the team added neutral beam injection: beams of fast neutral atoms shot into the plasma. Early tests heated poorly because metal impurities radiated the energy away, so the team replaced the metal limiter with graphite.",
       "people": [
         "Edwin Kintner"
       ],
@@ -1662,7 +1662,7 @@
       "people": [],
       "country": "Germany",
       "place": "Garching",
-      "facility": "asdex-upgrade",
+      "facility": "asdex",
       "biography": null,
       "sources": [
         {
@@ -2490,7 +2490,7 @@
       "era": "cooperation",
       "theme": "device",
       "title": "WEST's 22-minute plasma",
-      "text": "The WEST tokamak at Cadarache kept a plasma going for 1,337 seconds, more than 22 minutes, at the time a new record for a tokamak. It ran at lower temperatures than a reactor would, but its tungsten walls and cooling systems coped with the long heat load. Such tests show whether ITER-type components survive real conditions.",
+      "text": "The WEST tokamak at Cadarache kept a plasma going for 1,337 seconds, more than 22 minutes, which the CEA called a world record. It ran at lower temperatures than a reactor would, but its tungsten walls and cooling systems coped with the long heat load. Such tests show whether ITER-type components survive real conditions.",
       "people": [],
       "country": "France",
       "place": "Cadarache",

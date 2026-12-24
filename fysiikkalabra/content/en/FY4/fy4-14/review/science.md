@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7884c2a5adb399ae
+CONTENT-HASH: 96799275e1a2f59c
 
 ## Blocking
 
 ## Polish
-- inquiry.json check-2 solution, Reasonableness — "although the speed is a tenth of it": the model gives a terminal velocity of about 49 m/s for 64 kg belly down, so 5.5 m/s is about a ninth — "about a tenth" would be more exact.
+- lesson.md:112: "This gives the answer to the question at the start" is followed by why the speed stops growing. The new question asks what determines how fast the skydiver falls. Mass, position and shape are in the paragraph just before; name them in the answer too. (The Finnish lesson has the same wording.)
 
 ## Checked
-- The sim.js diff against origin/main is drawing only: sky gradient, two cloud layers, gradient shading on the suit, rig, skin and canopy, white-edged v/a arrows, glow and ring on the graph. The model, simState, the force diagram, labels and decimal sign are unchanged.
-- I ran the sim in Playwright on preview/en/fy4-14.html (80 kg, belly down, chute opened at 20 s). At t = 8.1 s v points down, a is a short arrow down, F_v < G. At t = 21.8 s the canopy is half open, v is short and down, a is long and up, F_v (cut arrow, drawn from the top face) > G. At the end vT = 5.11 m/s, FvMax = 3923 N, G = 785 N. The new drawing does not mislead.
-- Own Euler run of F_v = kv²: Terminal velocities: 47.6, 54.9 and 61.4 m/s (match √(mg/k)), head first 88.6 m/s, under the canopy 5.11 m/s. FvMax is 3.92 kN, 5.0 × G.
-- Figure vt checked against its pixel scale: free fall reaches 70 m/s at 7.1 s, the 100 kg curve is at 40.7 m/s at 5 s, and the plateaus are at 61.5 and 47.6 m/s.
-- Worked example: mg = 833.85 N, a = −18.4 m/s², F_v/G = 2.88 ("almost three times"). Signs and the symbolic-first steps are correct.
-- siirto: 303.9 N. The mistake values 367.9, 573.2, 671.8 and 735.8 N all match their feedback. check-2: 627.8 N; mistake m·v = 352.
-- - Predictions 1–3 and the experiment questions each have exactly one correct option, and each distractor's feedback is right. Experiments 1–3 hold the other two parameters fixed, and simState has the keys G, vT, Fv and FvMax.
-- Force diagrams checked against the checklist: pudotus, ylos, varjo, the example diagram, the valitse a–d options (one error each), the check-1 options and the check-3 model criteria.
-- Theory, summary, exit ticket and model answers agree: F_v points against the velocity, F_v = G at terminal velocity, and the net force points up while the chute opens.
+- Delta only. The packet names the inquiry.json and meta.json changes without showing them; they were read from git (1902b7c5c2 to HEAD).
+- Retrieval item: a lift moving down and slowing has its acceleration and net force upwards. One option is right, and the feedback to both wrong options is right.
+- New hook: "almost a minute" from about 4 km is realistic. With the model's k = 0.26 kg/m and 85 kg, a 2.8 km fall takes about 53 s.
+- The new hook and main question no longer give away prediction 1 (the levelling speed); the theory still answers them.
+- New goal "explain with forces how the speed changes" agrees with the theory, the conclusion task and the summary.
+- meta.json "prior" lines: positive direction down, forces cancelling, tangent slope of (t, v) as acceleration, G = mg: all right and as in the lesson.
+- "solve for the acceleration" changes no physics.
+- Lesson text and most of inquiry.json were read for context; experiments, simulation code and figures were not reviewed again.

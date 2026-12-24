@@ -10,7 +10,7 @@
 **Perustelu:** SI-järjestelmän seitsemän perussuuretta ovat pituus, massa, aika, sähkövirta, lämpötila, ainemäärä ja valovoima. Nopeus, tiheys ja pinta-ala ovat johdannaissuureita, jotka määritellään perussuureiden avulla, esimerkiksi tiheys massan ja tilavuuden avulla, ja tilavuus puolestaan pituuden avulla.
 
 ### d)
-**Perustelu:** Tulo $\rho V$ on massa, joten $\dfrac{m}{\rho V}$ on yksikötön luku. Lausekkeen $\dfrac{m\,s}{\rho V t}$ yksikkö on siis sama kuin osamäärän $\dfrac{s}{t}$ eli $\text{m/s}$. Muiden yksiköt ovat $\dfrac{\rho V}{m\,t}$: $\tfrac{1}{\text{s}}$, $\dfrac{\rho\,s}{m\,t}$: $\tfrac{1}{\text{m}^2 \cdot \text{s}}$ ja $\dfrac{m\,t}{\rho V s}$: $\tfrac{\text{s}}{\text{m}}$.
+**Perustelu:** Tulo $\rho V$ on massa, joten $\dfrac{m}{\rho V}$ on yksikötön luku. Lausekkeen $\dfrac{m\,s}{\rho V t}$ yksikkö on siis sama kuin osamäärän $\dfrac{s}{t}$ eli $\text{m/s}$. Muiden lausekkeiden yksiköt ovat: $\dfrac{\rho V}{m\,t}$ antaa $\tfrac{1}{\text{s}}$, $\dfrac{\rho\,s}{m\,t}$ antaa $\tfrac{1}{\text{m}^2 \cdot \text{s}}$ ja $\dfrac{m\,t}{\rho V s}$ antaa $\tfrac{\text{s}}{\text{m}}$.
 
 ### e)
 **Perustelu:** Etuliite nano on $10^{-9}$, joten $45\,\text{nm} = 45 \cdot 10^{-9}\,\text{m}$ eli $4{,}5 \cdot 10^{-8}\,\text{m}$. Vaihtoehto $4{,}5 \cdot 10^{-5}\,\text{m}$ syntyy, jos nano sekoitetaan mikroon ($10^{-6}$).
@@ -227,7 +227,7 @@ Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$
 **Mallivastaus:** Viisi tulosta on välillä $13{,}9$–$14{,}5\,\text{s}$, mutta $16{,}8\,\text{s}$ on yli $2\,\text{s}$ suurempi, mitä reaktioajan vaihtelu ei selitä. Yksi heilahdus kestää noin $1{,}42\,\text{s}$, ja $16{,}8\,\text{s} : 1{,}42\,\text{s} \approx 12$: mittaaja on todennäköisesti laskenut kaksi heilahdusta liikaa. Tulos tarkistetaan mittaajalta; kun syy varmistuu, tulos jätetään pois keskiarvosta, ja poisjättö syineen kirjataan raporttiin.
 
 ### b)
-**Annettu:** $t_{10}$: $14{,}2$; $14{,}5$; $13{,}9$; $14{,}4$; $14{,}1\,\text{s}$ (karkea virhe poistettu)
+**Annettu:** opiskelijoiden $1$–$5$ tulokset $t_{10}$: $14{,}2$; $14{,}5$; $13{,}9$; $14{,}4$; $14{,}1\,\text{s}$
 **Kysytty:** yhden heilahduksen kesto $T$ ja sen epävarmuus $\Delta T$
 **Periaate:** Toistojen keskiarvo on paras arvio. Tässä kurssissa tulosten hajontaa arvioidaan vaihteluvälin puolikkaalla, ja sitä käytetään varovaisena epävarmuusarviona. Yksi heilahdus on kymmenesosa kymmenen heilahduksen ajasta, joten sekä keskiarvo että epävarmuus jaetaan kymmenellä.
 **Kaava:** $$\begin{aligned} \bar{t}_{10} &= \dfrac{t_1 + \dots + t_5}{5} \\ \Delta t_{10} &= \dfrac{t_\text{max} - t_\text{min}}{2} \\ T &= \dfrac{\bar{t}_{10}}{10} \\ \Delta T &= \dfrac{\Delta t_{10}}{10} \end{aligned}$$
@@ -274,7 +274,7 @@ Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$
 **Periaate:** Tilavuus on kahden lukeman erotus, joten pahimmassa tapauksessa molempien lukemien virheet kasvattavat tai pienentävät sitä samaan suuntaan. Tiheyden ääriarvot lasketaan tilavuuden ääriarvoilla.
 **Kaava:** $$\begin{aligned} \rho &= \dfrac{m}{V} \\ \rho_\text{min} &= \dfrac{m}{V + \Delta V} \\ \rho_\text{max} &= \dfrac{m}{V - \Delta V} \\ \Delta V &= 2 \cdot 0{,}5\,\text{ml} \end{aligned}$$
 **Muunnokset:** $\Delta V = 1{,}0\,\text{ml} = 1{,}0\,\text{cm}^3$, joten $V$ on $11{,}5$–$13{,}5\,\text{cm}^3$.
-**Sijoitus:** $\rho_\text{min} = \dfrac{96\,\text{g}}{13{,}5\,\text{cm}^3} \approx 7{,}11\,\tfrac{\text{g}}{\text{cm}^3}$ ja $\rho_\text{max} = \dfrac{96\,\text{g}}{11{,}5\,\text{cm}^3} \approx 8{,}35\,\tfrac{\text{g}}{\text{cm}^3}$
+**Sijoitus:** $\rho_\text{min} = \dfrac{96\,\text{g}}{13{,}5\,\text{cm}^3} \approx 7{,}11\,\tfrac{\text{g}}{\text{cm}^3}$ ja $\rho_\text{max} = \dfrac{96\,\text{g}}{11{,}5\,\text{cm}^3} \approx 8{,}348\,\tfrac{\text{g}}{\text{cm}^3}$
 **Vastaus:** Tiheys on todennäköisesti välillä $7{,}1$–$8{,}3\,\text{g/cm}^3$. Messingin tiheys $8{,}5\,\text{g/cm}^3$ on juuri välin ulkopuolella, joten messinki on epätodennäköinen, mutta vain niukasti. Varma erottelu teräksestä vaatisi tarkemman mittauksen.
 **Järkevyys:** Tilavuuden epävarmuus on $\tfrac{1{,}0}{12{,}5} = 8\,\%$, joten tiheydenkin epävarmuus on noin $8\,\%$ eli noin $0{,}6\,\text{g/cm}^3$, mikä sopii väliin.
 
@@ -365,7 +365,7 @@ Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $g = \dfrac{3{,}87\,\tfrac{\text{m}}{\text{s}} - 0\,\tfrac{\text{m}}{\text{s}}}{0{,}40\,\text{s} - 0\,\text{s}} \approx 9{,}7\,\tfrac{\text{m}}{\text{s}^2}$
 **Vastaus:** $g \approx 9{,}7\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska aikaväli $0{,}40\,\text{s}$ on annettu kahdella. Tulos on noin $1\,\%$ pienempi kuin $9{,}81\,\text{m/s}^2$.
-**Järkevyys:** Ero on pieni: videoanalyysin tarkkuus on muutamia prosentteja, ja ilmanvastus hidastaa palloakin hieman. Pienimmän neliösumman sovitus antaa $9{,}70\,\text{m/s}^2$.
+**Järkevyys:** Ero on pieni: videoanalyysin tarkkuus on muutamia prosentteja, ja ilmanvastus hidastaa palloakin hieman. Origon kautta kulkeva pienimmän neliösumman suora antaa $9{,}71\,\text{m/s}^2$.
 
 ### c)
 **Kysytty:** miksi suodattimen kuvaaja on erilainen
@@ -395,13 +395,9 @@ Nopeuden kasvaessa ilmanvastus kasvaa, joten suodattimen nopeuden kasvu hidastuu
 ## fy1-k7
 
 ### a)
-**Kysytty:** suunnitelma yhden arkin paksuuden määrittämiseksi
-**Periaate:** Kun mitattava suure on paljon pienempi kuin mittarin lukematarkkuus, mitataan monen samanlaisen kappaleen yhteinen suure ja jaetaan kappaleiden määrällä.
-**Mallivastaus:** Viivoittimen lukematarkkuus on noin $1\,\text{mm}$, ja yksi arkki on paljon ohuempi, joten yhden arkin paksuutta ei voi mitata suoraan. Siksi mitataan arkkipinon paksuus ja jaetaan se arkkien määrällä. Silloin lukeman epävarmuus jakautuu kaikille arkeille ja suhteellinen epävarmuus pienenee.
-
-Pino puristetaan joka kerta samalla tavalla tasaiseksi, esimerkiksi painamalla sen päälle kirja, jotta arkkien väliin jäävä ilma ei muuta tulosta.
-
-Mitataan useita eri arkkimääriä, piirretään $(N, d)$-kuvaaja ja määritetään yhden arkin paksuus suoran kulmakertoimesta: poikkeava mittaus näkyy kuvaajassa heti.
+**Kysytty:** kahden virhelähteen vaikutus, laji ja havaitseminen tai välttäminen
+**Periaate:** Satunnaisvirhe näkyy hajontana, systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan.
+**Mallivastaus:** Arkkien väliin jäävä ilma tekee pinosta paksumman kuin arkit ovat yhteensä, joten mitattu paksuus on liian suuri. Virhe on systemaattinen, koska se tekee tuloksesta aina liian suuren. Vaikutusta pienennetään puristamalla pino joka kerta samalla tavalla, esimerkiksi kirjan alla. Jos viivoittimen nollakohta on väärä, jokainen lukema poikkeaa saman verran samaan suuntaan: virhe on systemaattinen. Se näkyy siinä, että $(N, d)$-kuvaajan suora ei kulje origon kautta, ja se vältetään, kun paksuus lasketaan pinon ala- ja yläpinnan lukemien erotuksena.
 
 ### b)
 **Kysytty:** $(N, d)$-kuvaaja ja siihen sovitettu suora

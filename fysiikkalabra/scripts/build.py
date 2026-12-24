@@ -71,7 +71,7 @@ if (ROOT / "assets/shared/theme-icons").is_dir():             # the chapter icon
     shutil.copytree(ROOT / "assets/shared/theme-icons", SITE / "theme-icons", dirs_exist_ok=True)
 if (ROOT / "assets/shared/brand").is_dir():                   # the Ruukkilabra logos and favicon (scripts/brand_logos.py); test copies may leave them out
     shutil.copytree(ROOT / "assets/shared/brand", SITE / "brand", dirs_exist_ok=True)
-_kalvot = oppituntikalvot.write(SITE, lang="fi")              # Finnish only until the teacher has seen the others; the teacher's lesson slides, ruukkilab.fi/kalvot/<id> (work queue 87.20; scripts/oppituntikalvot.py): no link from any page, noindex, not in the sitemap
+_kalvot = oppituntikalvot.write(SITE, only)                        # Finnish and English (B 879, B 914, B 928); the teacher's lesson slides, ruukkilab.fi/kalvot/<id> (work queue 87.20; scripts/oppituntikalvot.py): no link from any page, noindex, not in the sitemap
 if (ROOT / "assets/units").is_dir():                          # the local courses' unit components (scripts/units.py)
     shutil.copytree(ROOT / "assets/units", SITE / "units", dirs_exist_ok=True)
 if (ROOT / "assets/audio").is_dir():                          # recorded read-aloud (scripts/readaloud_audio.py): the manifests audio/fi/<page>.json, read by readaloud.js; the mp3 files are in Hellsla/ruukkilabra-audio and join the published site in the deploy
@@ -624,13 +624,9 @@ def plain_tex(s):
 def texts(html):
     """{{t:site.footer}} in a template -> the text in the language being built (lang/<lang>.json)."""
     html = re.sub(r"\{\{t:([\w.]+)\}\}", lambda m: esc(T(m.group(1))), html)
-    if grading_file():   # Työkalut in every language's footers (teacher 2026-11-08)
-        html = html.replace('<a href="tietosuoja.html">', f'<a href="{TEACHER_PAGE}">{esc(T("site.tools"))}</a><a href="tietosuoja.html">', 1)
-        # Opettajalle in every page's header and phone menu (UI audit 2026-11-10, finding 15; teacher 2026-11-11): the classroom
-        # screen and the grading page were only behind the footer's small Työkalut link. The footer link stays.
-        link = f'<a href="{TEACHER_PAGE}">{esc(T("site.teacher_nav"))}</a>'
-        html = re.sub(r'(<a class="nav-booklets" [^>]*>[^<]*</a>)', lambda m: m.group(1) + link.replace("<a ", '<a class="nav-teacher" ', 1), html, count=1)
-        html = re.sub(r'(<li><a href="vihkot\.html">[^<]*</a></li>)', lambda m: m.group(1) + f"<li>{link}</li>", html, count=1)
+    if grading_file():   # Opettajalle in every language's footers, before Sivustosta (menu plan 2026-12-23: the header and the menu hold
+        # only Moduulit, Näin opiskelet and Materiaalit; the footer's Työkalut link of 2026-11-08 led to the same page and is this one link now, teacher 2026-12-23)
+        html = html.replace(f'<a href="{ABOUT}">', f'<a href="{TEACHER_PAGE}">{esc(T("site.teacher_nav"))}</a><a href="{ABOUT}">', 1)
     return html
 
 
@@ -698,8 +694,9 @@ def search_box(lang, autofocus=False):
 
 
 def shortcuts(out):
-    """Pikalinkit (work queue 86.3): the four resource pages the language really has, in the brief's order."""
-    links = [(SIM_PAGE, T("simulaatiot.title")), (FORMULA_PAGE, T("haku.formulas")), (concept_cards.APP, T("haku.cards")), ("FY9.html", T("haku.yo"))]
+    """Pikalinkit (work queue 86.3): Simulaatiot and YO-kertaus, each when the language really has the page. Kaavat and
+    Käsitetakomo are in the menu's Materiaalit (teacher 2026-12-23, templates/page.html and lesson.html)."""
+    links = [(SIM_PAGE, T("simulaatiot.title")), ("FY9.html", T("haku.yo"))]
     items = "".join(f'<li><a href="{h}">{esc(n)}</a></li>' for h, n in links if h and (out / h).is_file())
     return f'<nav aria-label="{esc(T("haku.shortcuts"))}"><ul class="shortcuts">{items}</ul></nav>' if items else ""
 
@@ -711,11 +708,9 @@ PRIVACY = "tietosuoja.html"   # Tietosuoja (teacher 2026-11-04): no student data
 
 
 def front_chrome(html):
-    """The front page's own header and footer (teacher 2026-11-03): no Moduulit link in its header, as the front page is
-    the module list (teacher 2026-11-04), and Sivustosta after Vihkot (2026-11-04); its footer is only Ruukkilabra and
-    Tietosuoja like every page's (2026-11-04). Näin opiskelet is in every page's header (templates, teacher 2026-11-08)."""
+    """The front page's own header (teacher 2026-11-03): no Moduulit link in its header, as the front page is the module
+    list (teacher 2026-11-04). Sivustosta is in every page's footer (menu plan 2026-12-23; it was in this header 2026-11-04)."""
     html = re.sub(r'<a class="nav-modules" [^>]*>[^<]*</a>', "", html, count=1)
-    html = html.replace(f'{esc(T("site.booklets"))}</a>', f'{esc(T("site.booklets"))}</a><a class="nav-about" href="{ABOUT}">{esc(T("site.about"))}</a>', 1)   # Sivustosta in the header too (teacher 2026-11-04)
     return html
 
 
@@ -830,9 +825,9 @@ def page(title, body, crumbs, name, description, main_class="reading", full_titl
 
 def description_of(meta, lesson_md):
     """The motivating question makes the best one-line description; fall back to the first goal."""
-    why = T("lesson.why_marker")
-    m = re.search(rf"^> \*\*{re.escape(why)}\*\*\s*(.+)$", lesson_md, re.M)
-    if m: return why + " " + re.sub(r"[*_`]", "", m.group(1)).strip()
+    words = "|".join(re.escape(T(k)) for k in ("lesson.why_marker", "lesson.what_marker"))
+    m = re.search(rf"^> \*\*({words})\*\*\s*(.+)$", lesson_md, re.M)
+    if m: return m.group(1) + " " + re.sub(r"[*_`]", "", m.group(2)).strip()
     goals = [re.sub(rf"^(LOPS \w+:|{re.escape(T('lesson.goal_note'))}:)\s*", "", g) for g in meta.get("goals", [])]
     return (meta["title"] + ". " + (goals[0] if goals else "")).strip()
 
@@ -907,6 +902,15 @@ def data_table(d):
     return f'<table class="exp-table ex-data">{cap}<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>'
 
 
+def exercise_reason(e):
+    """The second stage of a two-stage task (teacher 2026-11-05): the reason for the answer, chosen from options; after
+    a multiple choice or after a number ("reasons" with its optional "reason_prompt")."""
+    if not e.get("reasons"): return ""
+    md = lambda t: nbsp_units(render_md(t))
+    return inquiry.choice_html({"prompt": e.get("reason_prompt") or T("lesson.choose_reason"), "choices": e["reasons"]},
+                               md, e["id"].rsplit("-L", 1)[0], e["id"] + "-why")
+
+
 def exercise_choice(e):
     """A conceptual multiple-choice exercise ("choices", teacher 2026-11-04): the same component as an inquiry choice
     (inquiry.choice_html, inquiry.js: feedback for the chosen option, one change, then the correct one), in an
@@ -919,9 +923,7 @@ def exercise_choice(e):
         return inquiry.order_html({"prompt": e.get("prompt") or T("lesson.choose_order"), "order": e["order"]}, md, lid, e["id"])
     layout = "figures" if any(c.get("figure") for c in e["choices"]) else "list"   # options drawn as graphs or force diagrams
     html = inquiry.choice_html({"prompt": e.get("prompt") or T("lesson.choose"), "choices": e["choices"], "layout": layout}, md, lid, e["id"])
-    if e.get("reasons"):                                       # two-stage: the answer, then the reason for it (teacher 2026-11-05)
-        html += inquiry.choice_html({"prompt": e.get("reason_prompt") or T("lesson.choose_reason"), "choices": e["reasons"]}, md, lid, e["id"] + "-why")
-    return html
+    return html + exercise_reason(e)
 
 
 
@@ -966,7 +968,8 @@ def exercise_html(e, solution_html, read=None, core=False, num=None, level=None)
     fig = figcat.figure_html(e["figure"], T.lang, read) if e.get("figure") else ""   # a figure by its id (scripts/figcat.py)
     if e.get("data") and fig: fig = f'<div class="data-fig">{data_table(e["data"])}{fig}</div>'   # a small table and a figure in a row: side by side where both fit, stacked on a phone (work queue 22, teacher 2026-11-19)
     else: fig = (data_table(e["data"]) if e.get("data") else "") + fig
-    fig = fig + (exercise_choice(e) if e.get("choices") or e.get("statements") or e.get("order") else "")
+    if e.get("choices") or e.get("statements") or e.get("order"): fig += exercise_choice(e)
+    else: check += exercise_reason(e)   # the answer first, then its reason
     # an exercise's own hints (teacher 2026-11-12, e.g. a MAFY table task: the table's name): closed boxes under the
     # task, opened by a tap, a click or the keyboard, never by hovering (a phone has no pointer to hover with)
     hints = e.get("hints") or []
@@ -1031,8 +1034,9 @@ def rebase(html):
     """A page of another language lives in site/<lang>/ and shares the assets of site/ (style, scripts, vendor/, the
     simulations and pictures): every relative src, href, poster and data-base that is not a page gets the prefix ../ .
     Every page passes here, so here a figure shown twice gets its own definition ids (svgids.py, teacher 2026-10-29)
-    and a figure is never drawn larger than it was designed (figsize.py, teacher 2026-11-12)."""
-    html = figsize.natural(svgids.namespace(html))
+    and a figure is never drawn larger than it was designed (figsize.py, teacher 2026-11-12),
+    and its number fields get a keyboard with a minus sign when an answer is negative (inquiry.minus_keys)."""
+    html = inquiry.minus_keys(figsize.natural(svgids.namespace(html)))
     if svgids.duplicates(html): sys.exit(f"ERROR: repeated ids on a page: {', '.join(svgids.duplicates(html))} (scripts/svgids.py)")
     if not UP: return html
     keep = lambda v: re.match(r"[a-z]+:|#|/|\.\./", v) or re.match(r"[\w.-]+\.html([#?]|$)", v) or v == "manifest.webmanifest"   # the manifest is each language's own
@@ -1076,7 +1080,7 @@ def link_languages():
                     items.append(f'<li><a class="lang" href="{href}" hreflang="{there("format.html_lang")}" lang="{there("format.html_lang")}"{described}>'
                                  f'{esc(there("format.language_name"))}</a>{note}</li>')
                 return (f'<details class="lang-menu"><summary><span class="visually-hidden">{esc(here("site.language"))}: </span>'
-                        f'<span class="lang-current">{esc(here("format.language_name"))}</span></summary>'
+                        f'<span class="lang-current"{" data-long" if len(here("format.language_name")) > 6 else ""}>{esc(here("format.language_name"))}</span></summary>'
                         f'<ul class="lang-list" aria-label="{esc(here("site.language_choose"))}">{"".join(items)}</ul></details>')
             html = re.sub(r"<!--fl-languages:([\w.-]+)-->", control, f.read_text())
             if lang != i18n.SOURCE:   # a link in the text to a page only the source language has (FY10's investigations from FY9): that page
@@ -1380,7 +1384,7 @@ def build_pankki(lang, out, unit_pub):
             if t.get("figure"): copy_pics(uid, [json.dumps({"figure": t["figure"]})])
         name = f"{uid}-pankki.html"; code = d["course"]
         body = (f'<header class="practice-head"><span class="eyebrow ch-no">{esc(code)} · {T("site.chapter_n", n=units.number(uid))}</span><h1>{esc(d["title"])}</h1>'
-                f'<p class="kt-abitti"><a href="{uid}.html">{esc(d["title"])}</a></p></header>'
+                f'<p class="kt-abitti bank-back"><a href="{uid}.html">{esc(d["title"])}</a></p></header>'
                 f'<section class="stage bank-stage" id="pankki"><div class="visually-hidden"><h2>{T("lesson.exercises")}</h2></div>{"".join(cards)}</section>')
         html = (texts(tpl).replace("{{title}}", esc(f'{d["title"]} · {T("coach.heat_h")}')).replace("{{course}}", code).replace("{{notice}}", "")
                 .replace("{{strings}}", strings_block(None)).replace("{{back_to_course}}", esc(T("site.back_to_course", course=code)))
@@ -2083,6 +2087,8 @@ for _page in SITE.rglob("*.html"):
     if 'class="prior-link"' in _new or 'class="prior-row"' in _new:   # check 12: a prior-knowledge link must lead to a built page
         _new, _w, _e = needs.fix_links(_new, _page.parent)
         for _m in _w: print(f"WARNING {_page.relative_to(SITE)}: {_m}")
+        for _m in _e: print(f"WARNING {_page.relative_to(SITE)}: {_m}")
+        _e = needs.fatal_errors(_e, _page.stem, only)
         if _e: sys.exit("\n".join(f"{_page.relative_to(SITE)}: {_m}" for _m in _e))
     if tablefit.EN_ONLY in _new and "\u00ad" in _new:   # 71.5: a unit written in English never carries Finnish soft hyphens, in any site language
         sys.exit(f"{_page.relative_to(SITE)}: English-only unit content has soft hyphens (Finnish hyphenation of English words, scripts/tablefit.py finnish_page)")

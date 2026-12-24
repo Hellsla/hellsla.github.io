@@ -124,8 +124,8 @@ The result is the same as lifting an object of about $60\,\text{kg}$ by a metre,
 **Formula:** $$\begin{aligned} W &= m g h \\ W &= P t \\ P t &= m g h \\ t &= \dfrac{m g h}{P} \end{aligned}$$
 **Conversions:** The mass, height and power are in SI units, so the time comes out first in seconds. Finally $1\,\text{min} = 60\,\text{s}$.
 **Substitution:** $W = 1000\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 50\,\text{m} = 490\,500\,\text{J}$; $t = \dfrac{490\,500\,\text{J}}{180\,\text{W}} = 2725\,\text{s} = \dfrac{2725}{60}\,\text{min} = 45.42\,\text{min}$
-**Answer:** $45\,\text{min}$, two significant figures like the height $50\,\text{m}$.
-**Reasonableness:** In one hour the panel produces $180\,\text{W} \cdot 3600\,\text{s} = 648\,\text{kJ}$, which is more than the required $490\,\text{kJ}$, so the time is less than an hour. The ratio $\tfrac{490.5}{648} \approx 0.76$ hours is about $45\,\text{min}$, as in the result. This matches everyday experience of solar electricity.
+**Answer:** $46\,\text{min}$. The calculated $45.42\,\text{min}$ is the shortest time that is enough, so it is rounded up.
+**Reasonableness:** In one hour the panel produces $180\,\text{W} \cdot 3600\,\text{s} = 648\,\text{kJ}$, which is more than the required $490\,\text{kJ}$, so the time is less than an hour. The ratio $\tfrac{490.5}{648} \approx 0.76$ hours is about $45.4\,\text{min}$, as in the calculation. This matches everyday experience of solar electricity.
 
 ## fy3-2-L1-06
 **Find:** why the supporting force does no work when a backpack is carried horizontally
@@ -158,7 +158,7 @@ The power is not the same either, because power tells how fast the work is done:
 ## fy3-2-L2-05
 **Given:** from the table, the force $F$ at $s = 0.0\,\text{m}$, $1.0\,\text{m}$, $2.0\,\text{m}$, $3.0\,\text{m}$ and $4.0\,\text{m}$: $18.0\,\text{N}$, $17.2\,\text{N}$, $15.1\,\text{N}$, $11.0\,\text{N}$ and $6.0\,\text{N}$; the force is in the direction of motion
 **Find:** the work $W$ done by the force in joules over the distance $0\ldots 4.0\,\text{m}$
-**Principle:** The force changes along the way, so the work is the area under the $(s,F)$ graph. For each one-metre part the area is a trapezium whose height is the average of the force at the ends of the part, and the parts are added together.
+**Principle:** The force changes along the way, so the work is the area under the $(s,F)$ graph. For each one-metre part the area is that of a trapezium: the width of the part times the average of the forces at its ends, and the parts are added together.
 **Reading the graph:** The points of the table are thought of as joined by straight segments in the $(s,F)$ coordinate system.
 
 At the ends of the part $0\ldots 1.0\,\text{m}$ the force is $18.0\,\text{N}$ and $17.2\,\text{N}$, of the part $1.0\ldots 2.0\,\text{m}$ $17.2\,\text{N}$ and $15.1\,\text{N}$, of the part $2.0\ldots 3.0\,\text{m}$ $15.1\,\text{N}$ and $11.0\,\text{N}$, and of the part $3.0\ldots 4.0\,\text{m}$ $11.0\,\text{N}$ and $6.0\,\text{N}$. The width of each part is $\Delta s = 1.0\,\text{m}$.
@@ -204,7 +204,7 @@ $$\begin{aligned} G &= 40\,\text{kg} \cdot 9.81\,\dfrac{\text{m}}{\text{s}^2} = 
 **Find:** a) how the force depends on the extension, b) the work $W$ done in stretching, c) the lifting height $h$ in centimetres
 **Principle:** The force changes with the extension, so the work is the area under the $(s,F)$ graph. If the force is proportional to the extension, the graph is a straight line through the origin and the area is a triangle.
 
-Energy is conserved without losses: the work done in stretching the spring can be used to lift an object slowly, so the lifting work $m g h$ is equal to $W$.
+There are no losses, so by conservation of energy the work done in stretching the spring can be used to lift an object slowly, so the lifting work $m g h$ is equal to $W$.
 **Reading the graph:** The force grows with the extension so that the quotient $\tfrac{F}{s}$ is about $1.0\,\text{N/cm}$ at all points: for example $\tfrac{1.9}{2.0} = 0.95$ and $\tfrac{10.0}{10.0} = 1.0$.
 
 Because of measurement uncertainty the measured points are usually not exactly on one line, so a line through the origin is fitted among them; the origin belongs on the line, because the extension is measured from the free length.

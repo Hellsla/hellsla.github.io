@@ -1,11 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 34847b75996c30de
+CONTENT-HASH: fe449cec696d9fc7
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy7-12 task 12-17 at 1280 px — empty area beside an opened feedback in the two-column option grid (shared component).
+- [Minor] exercises.json 12-24 — "…jonka säde on $R$. Säde mitataan kuidun keskiviivalle." "Säde" also means the light ray in this task. Write "Säde $R$ on mitattu kuidun keskiviivaan asti."
+- [Minor] lessons/FY7/fy7-12/figures.py `kuitu` (12-24) — the label $R+a$ lies across the inner core and cladding lines, which strike through the "+". Move it to the upper left of line OP's midpoint (anchor end).
+- [Minor] solutions.md 12-23, "Viiveluvut" — at 390 px the stacked fractions of lines B and C nearly touch. Put A, B and C on their own lines.
+- [Minor] solutions.md 12-23, Vastaus — the prose starts in lower case ("kuidun B …"). Write "Kuidun B …".
 
 ## Checked
-Opened the four pick-vesi figures at 1280 px (L2-1280-8, 9): equal surface, normal and incident ray; only the continuing ray changes; labels ilma and vesi legible. No 360 or 768 px captures exist.
+- Delta only: 12-10, 12-21, 12-23 and 12-24 (changed numbers, texts, solutions and the bent-fibre figure), every box open, at 390 and 1280 px, own captures of the current preview build.
+- Selkeä suomi of the changed passages: short, clear sentences.
+- No KaTeX errors, no horizontal overflow in these tasks.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

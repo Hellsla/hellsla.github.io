@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 69985ea23b8f8295
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 9a398310c855a2de base 68d7dfd
+CONTENT-HASH: 820406fcae42e080
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- solutions.md:59 (fy7-1-L2-02) — uusista arvoista vaakakomponentti on noin 22 µT, oppitunnin Etelä-Suomessa noin 14 µT; Järkevyys ei mainitse eroa — lisää lause, että puhelimen magnetometri on vain suuntaa antava.
 
 ## Checked
-- Diff is the Kaava step of the model solutions only: each now runs basic law, derived formula, symbolic simplification, then the Sijoitus; no number, unit or answer changes.
-- Aligned Kaava blocks read in order and each row is one step (the packet shows them flattened; solutions.md has the aligned rows).
-- Where a paragraph was split (Mallivastaus, Vastaus, Sijoitus) the content is unchanged and each paragraph is shorter.
-- Solutions stay complete (Annettu, Kysytty, Periaate, Muunnokset, Sijoitus, Järkevyys) and followable.
-- Language checked: fi. Hash 69985ea23b8f8295 at start and end.
+- Delta: L2-02 and L2-06 data, answers, mistake values and solutions recomputed; consistent.
+- Omitting one component stays outside the L2-02 tolerance.
+- Language checked: fi. Hash unchanged at start and end.

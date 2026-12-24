@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8dec908a1f4c66c3
+CONTENT-HASH: b773ef943522fc77
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: 8dec908a1f4c66c3
 - none
 
 ## Checked
-- Delta since the previous PASS: one word in the last task's prompt, "your notes" to "your notebook" (git diff, confirmed as the only content change).
-- Capture opened: stage-tarkista-390-3 (taken before the word change, so it shows the position and layout, not the new word).
-- The new word renders from plain text with no layout effect; unchanged content not re-judged.
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Changed prompt of the sorting task at both widths (the items were not re-answered; they are unchanged).
 
-## Scores
-illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

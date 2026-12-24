@@ -43,5 +43,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-kuvaajan-pinta-ala": "Reaktiomatka ja jarrutusmatka ovat $(t, v)$-kuvaajan pinta-aloja.",
+    "card:fy4-kitka": "Vaakasuoralla tiellä täysi jarrutus antaa hidastuvuuden $a = \\mu g$.",
+    "card:fy4-impulssiperiaate": "Impulssiperiaate yhdistää liikemäärän muutoksen, voiman ja ajan.",
+    "card:fy4-newtonin-toinen-laki": "Hidastuvuus ja sen suunta saadaan liikeyhtälöstä.",
+    "math:toisen-asteen-yhtalo": "Pysähtymismatkasta lasketaan nopeus toisen asteen yhtälöllä."
+  }
 }

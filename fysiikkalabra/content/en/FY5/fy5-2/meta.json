@@ -17,5 +17,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-momentti": "The moment of a force is $M = Fr$, and its sign tells the direction of rotation.",
+    "card:fy4-voimakuvio": "A free-body diagram shows only the forces acting on the body.",
+    "card:fy4-tasapainoehto": "For a body at rest, the sum of the forces acting on it is $\\Sigma\\overline{F} = \\overline{0}$.",
+    "math:trigonometria-suorakulmainen": "A slanted force splits into $F\\cos\\alpha$ next to angle $\\alpha$ and $F\\sin\\alpha$ opposite it."
+  }
 }

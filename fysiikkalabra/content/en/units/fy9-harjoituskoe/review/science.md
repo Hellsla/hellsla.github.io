@@ -1,14 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: a366ee56ba19ade4
+CONTENT-HASH: 2555e3d880f8bfe1
 
-Delta review of the changed text under B 312; the rest not re-judged.
+Delta-katselmointi 2026-12-23 (s8 a:n voimakuvio, d93cbbe5 → 102a33da); muuta sisältöä ei arvioitu uudelleen.
+
 ## Blocking
-None.
+- Ei estäviä.
+
 ## Polish
-None.
+- Ei huomautettavaa.
+
 ## Checked
-- Time plan 25 + 60 + 4·35 + 2·55 + 25 = 360 min in the unit.md bullets, the plan figure (aria-label, labels 25/60/140/110/25) and teacher.md; same numbers as fi. Figure geometry at 560 px per 360 min: edges 39, 152.5, 370 px; Part II dividers 206.5, 261, 315.5 px. Part I 60/10 = 6 min per item.
-- teacher.md 75-minute lessons: 25 + 8·6 = 73 min and 55 + 2·6 = 67 min, both at most 75 min.
-- New Rakenne sentence (real exam Part II has seven problems, choose four; this one has eight) has the same meaning as fi and agrees with the table.
-- The translation carries the same numbers and meaning as fi.
-- Plan figure aria-label (unit.md line 335) rechecked: 25, 60, 140 (4 x 35), 110 (2 x 55), 25 min; 25+60+140+110+25 = 360 min = 6 h, matching the bullets.
+- s8 a, voimakuvio katsottu (360 ja 1280 px): kohteena vain pino; paino keskipisteestä alas, ilmanvastus liikettä vastaan ylös, tulee ulkoa ja kärki koskettaa pinon alareunaa. Ei muita voimia; v ja a kappaleen vieressä.
+- s8 a, pituudet laskettu itse: G = 4 · 1,20 g · 9,81 m/s² = 47,1 mN (122 yksikköä). Vasemmalla v = 1,00 m/s ja 0,0107 kg/m antavat 10,7 mN (28 yksikköä), joten a = 7,6 m/s² alas; oikealla F_v = G (122 yksikköä) ja a = 0. SVG:n nuolet täsmäävät.
+- s8 a: kuva, tekstivastine, mallivastaus ja neljä pisteytyskriteeriä sanovat saman; arvo sopii b-kohtaan.
+- s8 a, kieli: ”speed increases”, ”constant speed” ja tekstivastine vastaavat suomenkielistä lähdettä.
+- Aiemmin: s9 b: oma sovite 17,11 °C/km ja 6,67 °C antaa pisteissä 0,75 ja 2,75 km 19,5 ja 53,7 °C; 34,2 °C / 2,00 km = 17,1 °C/km. c-kohdan 109,4 °C ≈ 110 °C ennallaan. Järkevyys: 17,1 on hieman yli välin 12–16, kuten teksti sanoo (väli on toimeksiannon mukaan opettajan hyväksymä; GTK:n lähdettä ei avattu).
+- Aiemmin: s10 b: oma sovite 1,578 s²/kg ja 0,0324 s² antaa 0,269 ja 0,900 s²; 0,631 / 0,400 ≈ 1,578 ja 4π²/1,578 = 25,02 ≈ 25,0 N/m. c: 0,0324 / 1,578 = 20,5 g ≈ 21 g; ”kuinka monta grammaa” kysyy samaa kuin vastaus ja pisteytys.
+- Aiemmin: Kuvat s9 ja s10 katsottu suomenkielisestä kuva-arkista (360 ja 1280 px): ympyrät ovat suoralla mittauspisteiden välissä, leikkauspisteet 6,7 °C ja 0,032 s² oranssilla.
+- Aiemmin: Kielet: muuttuneissa tehtävissä kaikki luvut (ratkaisut ja tasks.json) vertailtu koneellisesti suomeen, ei eroja; muuttuneet väitteet ja kuvien vaihtotekstit vastaavat lähdettä.
+- Aiemmin: s11 b, kuva katsottu: katkoviivat on katkaistu lukujen 10 ja 30 kohdalta, ja ne yhdistävät yhä samat hetket. B:n huipuissa e = 0, ja B:n laskevissa nollakohdissa (10 ja 30 ms) e on suurin, kuten e = −ΔΦ/Δt vaatii.
+- Aiemmin: Pisteet: 4 · 2 + 3 · 2 + 3 · 2 = 20 ja 20 + 4 · 15 + 2 · 20 = 120. Vain merkintä muuttui.

@@ -456,6 +456,8 @@ def write(out, lesson=None, lang=None):
     out = pathlib.Path(out); dest = out / OUT_DIR
     todo = [(p, l) for l in ([lang] if lang else LANGS) for p in sources(lesson, l)]
     if not todo: return []
+    if not ASSETS.is_dir():                                        # a test's copy of the tree without the slides' own files
+        print(f"WARNING no lesson slides: {ASSETS} is missing", file=sys.stderr); return []
     dest.mkdir(parents=True, exist_ok=True)
     for f in ("oppitunti.css", "simu.css", "simu.js", "nimiot.js"): shutil.copy(ASSETS / f, dest / f)
     made, decks = [], []

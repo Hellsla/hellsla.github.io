@@ -183,7 +183,7 @@
    "id": "rule",
    "title": "How to decide",
    "text": [
-    "If the change in the mean is larger than both ranges, as in panel A, the change probably helped. If it is smaller than either range, as in panel B, the readings of the two versions usually overlap and you cannot say. Then make the change bigger or find out why the readings spread. This is a rule of thumb for this course. Think about the spread of your readings and the sources of error.",
+    "If the change in the mean is larger than both ranges, as in panel A, and in the direction you want, the change probably helped. If it is smaller than one or both of the ranges, you cannot say: in panel B it is smaller than both, and the readings of the two versions overlap. Then make the change bigger or find out why the readings spread. This is a rule of thumb for this course. Think about the spread of your readings and the sources of error.",
     "Your team is not judged on which prototype is the fastest, strongest or best looking. Your teacher looks at whether it does its job in a stated check, and at how you worked: a clear test, evidence in your tables and graphs, and a change that you can explain."
    ]
   },
@@ -243,7 +243,7 @@
     "Essential · Read the safety rules, then read your test record and the partner feedback and list the weaknesses ($10\\,\\text{min}$).",
     "Essential · Choose one weakness, write the change and your prediction ($5\\,\\text{min}$).",
     "Essential · Make the change ($20\\,\\text{min}$).",
-    "Essential · Test version 2 in the same way, at least five tries ($15\\,\\text{min}$).",
+    "Essential · Test version 2 in the same way, at least five tries, or for a long cooling test as many as for version 1 ($15\\,\\text{min}$).",
     "Essential · Fill in the before-and-after table, decide whether the change helped and share it ($10\\,\\text{min}$)."
    ],
    "lead": "Work · $60\\,\\text{min}$. Your task for this part: find out whether version 2 is better than version 1, and show the evidence.",
@@ -366,7 +366,7 @@
    "id": "step3",
    "title": "Step 3 · Make version 2",
    "text": [
-    "Change only the thing that you chose. Take a photo and a note of version 1 first, so that you can see what changed. If the room, the battery or the water is not the same as in Lesson 8, test version 1 again too, in about five of your twenty minutes, so that both versions are tested in the same conditions. Write down what you changed, with a sketch or a picture of the object."
+    "Change only the thing that you chose. Take a photo and a note of version 1 first, so that you can see what changed. If the room, the battery or the water is not the same as in Lesson 8, test version 1 again too, in about five of your twenty minutes, so that both versions are tested in the same conditions. For a long cooling test, put one cup of version 1 beside the cups of version 2 instead. Write down what you changed, with a sketch or a picture of the object."
    ]
   },
   {
@@ -374,7 +374,7 @@
    "id": "step4",
    "title": "Step 4 · Test version 2 in the same way",
    "text": [
-    "Follow your test plan from Lesson 8: same tool, same things kept the same, and at least five tries (the same number as for version 1 or more). Use the same test record table, with a new page. Write each reading as soon as you have it and write every failure. Then find the mean and the range of version 2."
+    "Follow your test plan from Lesson 8: same tool, same things kept the same, and at least five tries (the same number as for version 1 or more; for a long cooling test, the same number as for version 1). Use the same test record table, with a new page. Write each reading as soon as you have it and write every failure. Then find the mean and the range of version 2."
    ]
   },
   {
@@ -394,8 +394,8 @@
     ],
     [
      "Readings with units",
-     "From your Lesson 8 record",
-     "Your new test record, at least five tries"
+     "From your Lesson 8 record, or from today's repeat of version 1 if you did one in Step 3",
+     "Your new test record from Step 4"
     ],
     [
      "Mean and range",
@@ -433,7 +433,7 @@
      "Plot the readings of version 2 as dots in a second column, with the same axes and the same unit, the mean marked and a bracket for the range"
     ]
    ],
-   "caption": "One table for the whole comparison. Fill the first column of numbers from Lesson 8 before you test.",
+   "caption": "One table for the whole comparison. Fill the first column of numbers from Lesson 8, or from today's repeat, before you test.",
    "lead": "Copy this table into your notebook. It is the only template you need today."
   },
   {
@@ -562,7 +562,7 @@
    "title": "Challenge steps",
    "items": [
     "Swap tables with another team and read theirs without asking questions.",
-    "Mark one claim the data supports and one it does not. Write your feedback in three sentences: “We noticed … . Could you tell us … ?”",
+    "Mark one claim the data supports and one it does not. Write your feedback in three sentences: “The data supports … . The data does not support … . Could you tell us … ?”",
     "Read the feedback that you got and correct your conclusion."
    ],
    "lead": "Do this only if your table is finished early; otherwise do it at the start of the next lesson.",

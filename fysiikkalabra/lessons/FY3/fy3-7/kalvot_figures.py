@@ -4,6 +4,7 @@ import math
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, WATER, WATER_LIGHT, GLASS, ICE, ICE_EDGE, IRON, METAL_EDGE, ALUMINIUM, HEAT, HEAT_LIGHT, HOT, COLD, COLD_LIGHT
 
 
@@ -79,7 +80,7 @@ def phase():
     f.tex(48, 36, "p", "middle", INK, 40, 40)
     f.tex(565, 448, "T", "middle", INK, 40, 40)
     f.tex(92, 160, r"\text{jää}", "start", INK, 34, 70)
-    f.tex(232, 205, r"\text{neste}", "middle", INK, 36, 140)
+    f.tex(232 if figlib.TEXTS.get("painekattila", "painekattila") == "painekattila" else 210, 150 if figlib.TEXTS.get("painekattila", "painekattila") == "painekattila" else 90, r"\text{neste}", "middle", INK, 36, 140)
     f.tex(420, 390, r"\text{kaasu}", "middle", INK, 36, 140)
 
     def bez(t):
@@ -119,9 +120,13 @@ def jar():
                  (90, 284), (119, 283), (145, 286), (175, 285), (201, 284), (228, 282), (257, 287), (284, 284), (314, 286), (341, 283)):
         f.circle(x, y, 14, WHITE, WATER, 3)
     for x, y, vx, vy in ((120, 100, 34, 18), (240, 80, -30, 26), (320, 130, -12, -36), (200, 165, 36, -10)):
-        _molecule(f, x, y, vx, vy)
-    _molecule(f, 130, 235, 0, -70)
-    _molecule(f, 300, 195, 0, 62)
+        _molecule(f, x, y)
+    _molecule(f, 130, 235)
+    _molecule(f, 300, 195)
+    f.add('<g class="f" data-f="g1">')
+    for x, y, vx, vy in ((120, 100, 34, 18), (240, 80, -30, 26), (320, 130, -12, -36), (200, 165, 36, -10), (130, 235, 0, -70), (300, 195, 0, 62)):
+        f.arrow(x, y, x + vx, y + vy, INK, 4, 14)
+    f.add("</g>")
     f.tex(405, 110, r"\text{höyry}", "start", INK, 40, 160)
     f.tex(405, 360, r"\text{neste}", "start", INK, 40, 160)
     return f.svg()

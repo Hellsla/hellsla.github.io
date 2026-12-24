@@ -368,7 +368,8 @@
      "f": false
     },
     {
-     "p": "Osa lämmittää huonetta, osa lähtee savukaasujen mukana."
+     "p": "Osa lämmittää huonetta, osa lähtee savukaasujen mukana.",
+     "f": "v"
     },
     {
      "p": "Seuraavaksi: millä energiaa tuotetaan yhteiskunnassa."
@@ -376,8 +377,8 @@
    ],
    "right": [
     {
-     "fig": "fy2-5/energia",
-     "f": false
+     "fig": "kalvo/boiler",
+     "f": "v"
     }
    ]
   }

@@ -1,6 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bbd7244a0d911e1e
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: e00d58fd02f332d8
 
-1. Blocking: none
-2. Checked: One box after the comparison paragraph: answerable from the temperature/density sentences, one idea, question last, answer teaches the reason. Placed before the sponsor note, not inside the table. Polish: none. Not checked against inquiry.json in depth.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+Delta review of commit 17749dc609, not a full review. Read the claims table and the paragraph after it: "mainly from fission reactors" is consistent and the "needs context" verdict still holds.

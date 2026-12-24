@@ -7,7 +7,11 @@
       "text": "A body of mass $0.80\\,\\text{kg}$ oscillates on a spring on a frictionless horizontal surface. The spring constant of the spring is $50\\,\\text{N/m}$. What is the period of the oscillation?",
       "answer": 0.794767,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.1265, "feedback": "Check the formula for the period: not all the factors are there."},
+        {"value": 0.1005, "feedback": "Check the formula for the period: what is done to the quotient of mass and spring constant before multiplying?"}
+      ]
     },
     {
       "id": "fy5-9-L1-02",
@@ -15,7 +19,11 @@
       "text": "A pendulum of length $0.600\\,\\text{m}$ hangs in the corner of a bookcase as a decoration. The bob of the pendulum swings with small swings, and air resistance is neglected. What is the period of the pendulum?",
       "answer": 1.553893,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2473, "feedback": "Check the formula for the period: not all the factors are there."},
+        {"value": 0.3843, "feedback": "Check the formula for the period: what is done to the quotient of length and gravitational acceleration before multiplying?"}
+      ]
     },
     {
       "id": "fy5-9-L1-03",
@@ -23,7 +31,11 @@
       "text": "In a toy a figure of mass $0.20\\,\\text{kg}$ oscillates on a spring. The spring constant of the spring is $80\\,\\text{N/m}$. What is the frequency of the oscillation?",
       "answer": 3.183099,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20, "feedback": "Check the formula for the frequency: one factor is missing."},
+        {"value": 0.3142, "feedback": "This is the period. The frequency is asked for."}
+      ]
     },
     {
       "id": "fy5-9-L1-04",
@@ -31,7 +43,11 @@
       "text": "In a school oscillation experiment the spring constant of a spring is $120\\,\\text{N/m}$. The body at the end of the spring oscillates without friction on a horizontal track, and the amplitude of the oscillation is $0.050\\,\\text{m}$. What is the energy of the oscillation?",
       "answer": 0.15,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.3, "feedback": "Compare your calculation with the energy formula: are all the factors there?"},
+        {"value": 3, "feedback": "Check in the formula which power the amplitude has. A square seems to be missing."}
+      ]
     },
     {
       "id": "fy5-9-L1-05",
@@ -39,7 +55,11 @@
       "text": "The amplitude of a body oscillating on a spring without friction is $3.0\\,\\text{cm}$. How far, in metres, does the body travel during one cycle?",
       "answer": 0.12,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.03, "feedback": "Follow the body's path for one period and count how many times it travels one amplitude."},
+        {"value": 0.06, "feedback": "Follow the body's path for one period and count how many times it travels one amplitude."}
+      ]
     },
     {
       "id": "fy5-9-L1-06",
@@ -142,6 +162,9 @@
       "tolerance": 0.04,
       "hints": [
         "The value is found in the MAFY table under *Aurinkokunta* (the Solar System)."
+      ],
+      "mistakes": [
+        {"value": 2.006, "feedback": "The pendulum is on Mars. Check the gravitational acceleration."}
       ]
     },
     {
@@ -151,7 +174,11 @@
       "figure": "fy5-9/kuvaaja-k",
       "answer": 0.054,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.108, "feedback": "Compare your calculation with the energy formula: are all the factors there?"},
+        {"value": 0.216, "feedback": "The amplitude is measured from the equilibrium position, not from trough to peak."}
+      ]
     }
   ],
   "level2": [
@@ -162,7 +189,10 @@
       "text": "A pendulum in a science centre is to make one full swing, that is, one cycle, in exactly $1.50\\,\\text{s}$. The swings are small, and air resistance is neglected. How long must the pendulum be?",
       "answer": 0.559103,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.342, "feedback": "Solve the period formula for the length with symbols. What happens to the square root?"}
+      ]
     },
     {
       "id": "fy5-9-L2-02",
@@ -170,7 +200,11 @@
       "text": "A weight of mass $0.30\\,\\text{kg}$ oscillates on a spring. The period is to be doubled with the same spring by adding mass to the weight. How much mass must be added?",
       "answer": 0.9,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.2, "feedback": "This is the new total mass. The question asks for the mass to be added."},
+        {"value": 0.3, "feedback": "The period is not directly proportional to the mass. Look in the formula for how the mass affects it."}
+      ]
     },
     {
       "id": "fy5-9-L2-03",
@@ -178,7 +212,10 @@
       "text": "A cart of mass $0.40\\,\\text{kg}$ on a frictionless air track is attached to a spring with a spring constant of $25\\,\\text{N/m}$. The cart is pulled $8.0\\,\\text{cm}$ from the equilibrium position and released from rest. What is the greatest speed of the cart?",
       "answer": 0.632456,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "Check what is done to the ratio of spring constant and mass in the speed formula."}
+      ]
     },
     {
       "id": "fy5-9-L2-04",
@@ -186,7 +223,11 @@
       "text": "At the surface of the Earth the period of a pendulum is $2.00\\,\\text{s}$. The same pendulum is taken to Mars, where the acceleration of free fall is $3.71\\,\\text{m/s}^2$. The swings are small. What is the period of the pendulum on Mars?",
       "answer": 3.252202,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.23, "feedback": "Think about whether a pendulum swings faster or slower in weaker gravity."},
+        {"value": 5.288, "feedback": "Look at how the gravitational acceleration appears in the pendulum formula."}
+      ]
     },
     {
       "id": "fy5-9-L2-05",
@@ -368,7 +409,10 @@
       "figure": "fy5-9/kuvaaja-k",
       "answer": 0.47,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.075, "feedback": "Check the expression for the maximum speed: one factor is missing."}
+      ]
     }
   ],
   "level3": [
@@ -378,15 +422,22 @@
       "text": "A body of mass $0.50\\,\\text{kg}$ oscillates without friction on a spring. The spring constant of the spring is $200\\,\\text{N/m}$ and the amplitude of the oscillation is $0.100\\,\\text{m}$. What is the speed of the body when it is $0.0500\\,\\text{m}$ from the equilibrium position?",
       "answer": 1.732051,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2, "feedback": "This is the maximum speed, reached at equilibrium. The object is somewhere else."},
+        {"value": 1, "feedback": "The speed does not change in proportion to the distance. Use conservation of energy."}
+      ]
     },
     {
       "id": "fy5-9-L3-02",
       "level": 3,
-      "text": "When a passenger of mass $80\\,\\text{kg}$ sits in a car of mass $1200\\,\\text{kg}$, the body of the car sinks $3.0\\,\\text{cm}$ lower on its suspension. Model the whole car with the passenger as one body on one spring and neglect the shock absorbers. What is the period of the vertical oscillation of the car body when the car drives into a pothole with the passenger on board?",
-      "answer": 1.389844,
+      "text": "When three passengers with a total mass of $240\\,\\text{kg}$ sit in a small car of mass $800\\,\\text{kg}$, the body of the car sinks $9.5\\,\\text{cm}$ lower on its suspension. Model the whole car with the passengers as one body on one spring and neglect the shock absorbers. What is the period of the vertical oscillation of the car body when the car drives into a pothole with the passengers on board?",
+      "answer": 1.287143,
       "unit": "s",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.6183, "feedback": "The whole car body and the passengers oscillate. Which mass belongs in the formula?"}
+      ]
     },
     {
       "id": "fy5-9-L3-03",

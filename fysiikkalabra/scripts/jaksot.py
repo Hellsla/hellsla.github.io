@@ -47,6 +47,7 @@ import json, re, sys, pathlib, html as _h
 from urllib.parse import quote
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
+from inquiry import plain_label   # a phone shows a table's head as a card label (site.css td::before): text, never LaTeX
 import i18n
 
 DIR = ROOT / "jaksot"
@@ -455,7 +456,7 @@ def _ext(u, l):
 def _table_html(b, caption):
     """A table of a taulukko block: a head, the first cell of a row its head, the caption read aloud only; used by the
     block itself and by an avattava."""
-    rows = "".join("<tr>" + f'<th scope="row">{esc(r[0])}</th>' + "".join(f'<td data-label="{esc(h)}"><span class="kr-cell">{esc(c)}</span></td>' for h, c in zip(b["head"][1:], r[1:])) + "</tr>" for r in b["rows"])
+    rows = "".join("<tr>" + f'<th scope="row">{esc(r[0])}</th>' + "".join(f'<td data-label="{esc(plain_label(h))}"><span class="kr-cell">{esc(c)}</span></td>' for h, c in zip(b["head"][1:], r[1:])) + "</tr>" for r in b["rows"])
     return (f'<table class="kr-table"><caption class="visually-hidden">{esc(caption)}</caption><thead><tr>'
             + "".join(f'<th scope="col">{esc(h)}</th>' for h in b["head"]) + f'</tr></thead><tbody>{rows}</tbody></table>'
             + (f'<p class="kr-note">{esc(b["note"])}</p>' if b.get("note") else ""))
@@ -545,8 +546,8 @@ def _projects(d, b):
     head = "".join(f'<th scope="col">{esc(h)}</th>' for h in b["head"])
     extra = ("duration", "level", "result") if len(b["head"]) == 6 else ()
     rows = "".join(f'<tr data-mission="{m}"><th scope="row"><a href="#{_card_id(c)}">{esc(c["title"])}</a></th>'
-                   f'<td data-label="{esc(b["head"][1])}">{esc(label[m])}</td><td data-label="{esc(b["head"][2])}">{esc(_first_sentence(c["text"]))}</td>'
-                   + "".join(f'<td data-label="{esc(h)}">{esc(c[k])}</td>' for h, k in zip(b["head"][3:], extra)) + "</tr>" for m, c in cards)
+                   f'<td data-label="{esc(plain_label(b["head"][1]))}">{esc(label[m])}</td><td data-label="{esc(plain_label(b["head"][2]))}">{esc(_first_sentence(c["text"]))}</td>'
+                   + "".join(f'<td data-label="{esc(plain_label(h))}">{esc(c[k])}</td>' for h, k in zip(b["head"][3:], extra)) + "</tr>" for m, c in cards)
     note = f'<p class="kr-table-note">{esc(b["note"])}</p>' if b.get("note") else ""
     table = (f'<details class="kr-open kr-compare"><summary>{esc(b["summary"])}</summary><div class="kr-open-body">'
              f'<table class="kr-table"><caption class="visually-hidden">{esc(b["summary"])}</caption><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table>{note}</div></details>')
@@ -766,7 +767,7 @@ def _block(jid, d, b, lang, ctx=None):
         def cell(c, h):
             c = c if isinstance(c, dict) else {"t": c}
             bar = f'<span class="kr-cmp-bar" aria-hidden="true" style="--rel:{float(c["rel"]):.4g}"></span>' if "rel" in c else ""
-            return f'<td data-label="{esc(h)}"><span class="kr-cell">{esc(c["t"])}</span>{bar}</td>'
+            return f'<td data-label="{esc(plain_label(h))}"><span class="kr-cell">{esc(c["t"])}</span>{bar}</td>'
         rows = "".join(f'<tr><th scope="row">{esc(r["label"])}</th>' + "".join(cell(c, h) for h, c in zip(b["head"], r["cells"])) + "</tr>" for r in b["rows"])
         inner = (f'<table class="kr-table kr-cmp" data-cmp="{esc(b["title"])}"><caption class="visually-hidden">{esc(b["title"])}</caption><thead><tr><td></td>'
                  + "".join(f'<th scope="col">{esc(h)}</th>' for h in b["head"]) + f'</tr></thead><tbody>{rows}</tbody></table>'

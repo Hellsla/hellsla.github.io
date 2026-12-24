@@ -1,12 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 2abc8a4bf0ab13d2
+CONTENT-HASH: a227f493c04dec92
 
 ## Blocking
 
 ## Polish
-- content/en/FY4/fy4-2/exercises/solutions.md:79 — (carried from the previous report, still open) the Substitution computes $t \approx 1.529\,\text{s}$, which only the Reasonableness check uses. Say so ("the rise time, for the check below") or move it there.
+- solutions.md:195, L3-04 Answer — (carried over) "The graph is convex upwards" can be read the opposite way in English mathematics — write "The graph curves downwards (concave down)".
+- solutions.md:79 — (carried over from the previous report, not reopened) the Substitution computes t ≈ 1.529 s, which only the Reasonableness check uses — say so or move it there.
 
 ## Checked
-- L1-08: the only change is a paragraph split after the display block. The student's numbers are unchanged: $v = 19.6\,\text{m/s}$, $s = vt \approx 39\,\text{m}$, against the correct $\tfrac12 gt^2 = 19.6\,\text{m}$. The error the task targets is unchanged.
-- L3-03: the only change is that the sign convention became its own sentence ("The upward direction is positive"). Recomputed $v = B + 2At = 3.10 - 2 \cdot 4.86 \cdot 0.500 = -1.76\,\text{m/s}$, which equals the answer.
-- No answer, unit, tolerance, id or answers.py line changed in the diff.
+- Delta review: only the diff in L3-05 and L1-09 and its context were judged; the other tasks stand on the previous PASS.
+- L3-05: "instant of turning" is right and removes the possible confusion with a moment of force; no number changed.
+- L3-05 refitted from the task table: a = −0.811 m/s², v₀ = 2.420 m/s, turning at 2.99 s, distance 3.61 m, return at 5.97 s, fit at 4.0 s −0.82 m/s, velocity steps 0.37–0.44 m/s, slope about 5°. All agree.
+- L1-09: g ratio 24.79/9.81 = 2.527, root 1.590, 2.02 s : 1.59 = 1.27 s, now consistent with the answer 1.270 s (1.6 gave 1.26 s).
+- L3-04 recomputed from the table: 5.00; 3.61; 2.92; 2.36 m/s² and 128.3 m.
+- figures.json (approved text change) read as it is now: descriptions, values and compass labels are right.
+- Captures opened: none for this packet.
+- Hash the same at the start and the end.

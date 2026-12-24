@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3024f111d56b6577
-SCOPE: delta added-exercise from 196d7db3114314b7 base 80871a5bf658
+CONTENT-HASH: 5ad8d9e1ab18ff71
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] solution figure "liikemaarat" at 360 px — vector labels and the three value lines are very small (about 9 px) — enlarge the figure text or shorten the figure's height.
 
 ## Checked
-- Delta only: fy8-4-L1-11 (photon momentum order of magnitude). Opened fy8-4-open-exercises-1280-9 and -10 at 1280 px (task, choices with feedback, answer, full solution). Did not open a 360 px capture; the layout checks at 360 px are green in the packet.
-- Typography: units upright with thin space, decimal comma, aligned rows, fractions and exponents render cleanly, answer boxed, Järkevyys block separate. Finnish reads naturally and matches the set's other exercises. No figure in this exercise.
+- Delta: new momentum-triangle figure in the L3-05 solution, own captures at 360 and 1280 px (lm): p = p' + p_e drawn head to tail, θ = 120°, lengths in proportion to the values, matches the alt text; nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

@@ -4,7 +4,7 @@ import importlib.util
 import math
 import pathlib
 import re
-from figlib import Fig, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, ALUMINIUM, METAL_EDGE, IRON, COLD, COLD_LIGHT, HOT
+from figlib import Fig, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, ALUMINIUM, METAL_EDGE, IRON, COLD, COLD_LIGHT, HOT, translate
 
 spec = importlib.util.spec_from_file_location("fy86_page_figures", pathlib.Path(__file__).with_name("figures.py"))
 page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
@@ -137,7 +137,8 @@ def _line(solution):
 def sovitus():
     """The page's figure with the slope label on one line when the slide enlarges it."""
     svg = page.sovitus()
-    new, count = re.subn(r'(<foreignObject x="[\d.]+" y="[\d.]+" width=")[\d.]+("(?=(?:(?!</foreignObject>).)*kulmakerroin))', r'\g<1>300\2', svg)
+    slope = re.escape(translate("kulmakerroin ", tex=False).strip())
+    new, count = re.subn(r'(<foreignObject x="[\d.]+" y="[\d.]+" width=")[\d.]+("(?=(?:(?!</foreignObject>).)*' + slope + '))', r'\g<1>300\2', svg)
     assert count == 1
     old = r"k = \tfrac{h}{e}"
     assert old in new

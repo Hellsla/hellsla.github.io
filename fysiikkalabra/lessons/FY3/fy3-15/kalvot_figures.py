@@ -1,10 +1,12 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). Numbers are those of the chapter's
 own example plants (figures.py, lesson.md); widths and heights that show a power are to scale."""
+import base64
 import re
 import pathlib
 import importlib.util
 from figlib import Fig, INK, MUTED, WHITE, RULE, RULE_LIGHT, ALUMINIUM, METAL_EDGE, IRON, HEAT, HEAT_LIGHT, COLD, COLD_LIGHT, GOOD_LIGHT, n
 
+SCENE = pathlib.Path(__file__).resolve().parents[3] / "assets/pics/fy3/fy3-15-scene.webp"
 ELEC = "#1f2933"
 HOT = "#c92a2a"
 BLUE = "#1971c2"
@@ -120,6 +122,15 @@ def sankey_end():
     return sankey("kalsk2-", False)
 
 
+def room():
+    """The page's drawing with its corners cut round, so the picture's pale corner pieces do not show on the slide."""
+    f = Fig("kal15-room", 367.1, "Talvi-ilta kotona: ikkunan alla lämmin patteri, ulkona sataa lunta.")
+    data = base64.b64encode(SCENE.read_bytes()).decode()
+    f.add('<clipPath id="kal15-room-clip"><rect x="1" y="1" width="598" height="365.1" rx="15"/></clipPath>')
+    f.add(f'<image href="data:image/webp;base64,{data}" x="0" y="0" width="600" height="367.1" preserveAspectRatio="none" clip-path="url(#kal15-room-clip)"/>')
+    return f.svg()
+
+
 def title():
     """The plant of the combined-production slide, as the title picture."""
     return chp().replace("kal-chp", "kal-title")
@@ -145,9 +156,11 @@ def hydro_vs_fuel():
     for dx, dy in ((0, -30), (26, 15), (-26, 15)):
         f.line(325, 420, 325 + dx, 420 + dy, INK, 6)
     f.arrow(366, 420, 560, 420, ELEC, 10, 24)
+    f.add('<g class="f" data-f="g2">')
     f.arrow(325, 460, 325, 520, HEAT, 14, 26)
     f.rect(200, 524, 380, 66, COLD_LIGHT, None, 0, 10)
     f.tex(390, 557, tx("lämpöä mereen"), "middle", INK, 34, 360)
+    f.add("</g>")
     return f.svg()
 
 
@@ -238,5 +251,5 @@ def chp_graph():
     return f.svg()
 
 
-FIGURES = {"title": title, "chain-q": chain_q, "chain-ex": chain_ex, "chain-up": chain_up, "chain-formula": chain_formula, "eta-box": eta_box,
+FIGURES = {"room": room, "title": title, "chain-q": chain_q, "chain-ex": chain_ex, "chain-up": chain_up, "chain-formula": chain_formula, "eta-box": eta_box,
            "sankey": sankey, "sankey-end": sankey_end, "hydro": hydro_vs_fuel, "bars": bars, "condenser": condenser, "chp": chp, "chp-graph": chp_graph}

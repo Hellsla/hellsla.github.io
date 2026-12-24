@@ -119,10 +119,10 @@ def rocket_pair():
     f.tex(110, 40, r"\text{raketti}", "middle", INK, 34, 180)
     f.tex(360, 40, r"\text{kaasut}", "middle", INK, 34, 180)
     a = FBD(f, 1.0, body=(110, 180, 90, 150), a_dir=(0, 1))
-    a.force("F_KR", (0, 120), (110, 255), "applied", push=True, tex=r"\overline{F}_\text{KR}", lab=(58, -20))
+    a.force("F_KR", (0, 120), (110, 255), "applied", push=True, tex=r"\overline{F}_{KR}", lab=(58, -20))
     a.draw()
     b = FBD(f, 1.0, body=(360, 310, 130, 90), a_dir=(0, -1))
-    b.force("F_RK", (0, -120), (360, 265), "applied", push=True, tex=r"\overline{F}_\text{RK}", lab=(58, 20))
+    b.force("F_RK", (0, -120), (360, 265), "applied", push=True, tex=r"\overline{F}_{RK}", lab=(58, 20))
     b.draw()
     return f.svg()
 
@@ -182,15 +182,15 @@ def opt_d():
 def _cart(fid, label, la, lb):
     f = Fig(fid, 420, label, size=34)
     wrong = None if la == lb else "the two forces of an interaction pair differ in length"
-    f.tex(90, 62, r"\text{kärry A}", "start", INK, 34, 200)
+    f.tex(90, 48, r"\text{kärry A}", "start", INK, 34, 200)
     f.tex(90, 262, r"\text{kärry B}", "start", INK, 34, 200)
     f.line(20, 210, 280, 210, RULE, 2, "8 8")
     a = FBD(f, 1.0, body=(75, 135, 90, 50), a_dir=(-1, 0), wrong=wrong)
     if la:
-        a.force("F_BA", (-la, 0), (120, 135), "applied", push=True, tex=r"\overline{F}_\text{BA}", lab=(-6, -34))
+        a.force("F_BA", (-la, 0), (120, 135), "applied", push=True, tex=r"\overline{F}_{BA}", lab=(-6, -34))
     a.draw()
     b = FBD(f, 1.0, body=(225, 345, 110, 70), a_dir=(1, 0), wrong=wrong)
-    b.force("F_AB", (lb, 0), (170, 345), "applied", push=True, tex=r"\overline{F}_\text{AB}", lab=(14, -34))
+    b.force("F_AB", (lb, 0), (170, 345), "applied", push=True, tex=r"\overline{F}_{AB}", lab=(14, -34))
     b.draw()
     return f.svg().replace('viewBox="0 0 600 420"', 'viewBox="0 20 300 380"')
 
@@ -266,7 +266,7 @@ def systems():
         f.rect(x0, 235, 260, 8, ICE_EDGE, None)
         page.skater(f, x0 + 80, 235, 0.65, 1, COLD, hand=(x0 + 129, 138))
         page.skater(f, x0 + 190, 235, 0.48, -1, HOT, hand=(x0 + 143, 138))
-    f.add(f'<rect x="72" y="62" width="88" height="190" rx="16" fill="none" stroke="{INK}" stroke-width="3" stroke-dasharray="10 8"/>')
+    f.add(f'<rect x="72" y="62" width="104" height="190" rx="16" fill="none" stroke="{INK}" stroke-width="3" stroke-dasharray="10 8"/>')
     f.add(f'<rect x="415" y="62" width="240" height="190" rx="16" fill="none" stroke="{INK}" stroke-width="3" stroke-dasharray="10 8"/>')
     f.line(355, 20, 355, 580, RULE, 2, "8 8")
     a = FBD(f, 1.0, body=(180, 420, 100, 80), a_dir=(-1, 0))

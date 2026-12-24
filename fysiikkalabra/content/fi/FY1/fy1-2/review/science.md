@@ -1,23 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 500d8d9a6afc7245
+CONTENT-HASH: 65a91ba452c140b0
 
 ## Blocking
+None
 
 ## Polish
-- lesson.md:160 and exit-ticket.json:8 — $350\,\text{m} = 0{,}35\,\text{km}$ drops a figure and $0{,}50\,\text{mm} = 500\,\mu\text{m}$ gains one under the lesson's own trailing-zero rule — write $0{,}350\,\text{km}$ and $5{,}0\cdot10^{2}\,\mu\text{m}$.
-- inquiry.json:351 (siirto) — the shown quotient $4{,}842\cdot10^{8} : 1{,}496\cdot10^{8}$ gives 3,237, not the printed 3,236 (which comes from the unrounded distance) — show $4{,}8416\cdot10^{8}\,\text{km}$ in the intermediate step.
-- inquiry.json:66 (ennuste-1, "Noin tunti") — $7\,\text{AU}$ is called "vähän vähemmän" than $9{,}5\,\text{AU}$; it is about a quarter less — "selvästi vähemmän".
-- inquiry.json:115 (simulaatio, `howto`) — the wheel now scrolls the picture only after the canvas has focus, but the text promises the wheel without that — add "klikkaa ensin kuvaa".
-- sim.js:444 and sim.js:462 — `lab()` calls `noStroke`, so every tick after the first label is missing: the ruler has none after the first Gm number (seen at Earth and Saturn), and the log bar has them only for 10⁶–10⁷ — set the stroke again inside both loops. Labels and positions are right.
+- lesson.md:160 — $350\,\text{m} = 0{,}35\,\text{km}$ drops the trailing zero although the lesson's own rule (Merkitsevät numerot / Significant figures) reads a value's trailing zeros as significant — write $0{,}350\,\text{km}$, or say that 350 is exact here.
+- inquiry.json:124 — the text says the slider title reads $n = 8{,}00$, but the title shows $d = 10^{8{,}00}\,\text{km}$ — say that the exponent in the title is $8{,}00$.
+- assets/sims/fy1/fy1-2/sim.js:170 — nearer the Sun than $10^6$ km (also at the start and after Reset) the slider title states $d = 10^{6{,}00}$ km while the readout right below gives $d = 0$; no measurement can be recorded there, so it does no harm in the experiments — show the title's value only when $d \ge 10^6$ km.
 
 ## Checked
-- One script recomputed the lesson and inquiry numbers: AU light time 499 s = 8,32 min; Neptune 4,50·10⁹ km and 4,17 h; Mercury 3,22 min; Saturn 79 min; siirto 3,236 AU/a; the common-mistake values.
-- Voyager 2 model: all four table rows; 1.1.2026 142,2 AU and 19,7 h; 15.2.2026 142,6 AU, within the stated 1 AU of JPL's distance from Earth; slowing about 0,08 km/s, stated as about 0,1.
-- Simulation run in Chromium: n = 7, 8, 9 give 33,4, 334 and 3336 s; dates give the expected vAU and vTh; no page errors.
-- Light pulse run at all three paces: distance/time is 299 792,458 km/s each time, so pace changes only the animation.
-- Wheel run: no movement without focus, scrolls after a click.
-- Scale from the code: Sun 401 px, Moon 110 px from Earth, Neptune 1,29·10⁶ px; Saturn's ring radii realistic. Model limits (one line, constant speed, Sun-referenced time, enlarged probe) are stated.
-- koe-1 varies only n, koe-2 only the date; `simState` gives the measured keys.
-- Choice items read: one correct option each, distractors wrong for the reason given.
-- Worked example: symbolic first, conversions, rounding from 30,1 AU, real check.
-- Definitions, SI and scale tables, unit analysis with its limit; quantity figure to scale, conversion figure's numbers right and its "not to scale" stated only in its aria-label.
+- Recomputed independently: 1 AU 499,0 s = 8,32 min; Neptune 4,503·10^9 km, 1,502·10^4 s, 4,17 h; Mercury 193,1 s = 3,22 min; Voyager 3,236 AU/a; Saturn 79 min; mistakes 484·10^6, 3236, 193, 0,0536.
+- Voyager model table for 2018, 2022, 2026 and 2030, and 1.1.2026 (142,2 AU, 19,7 h) and 15.2.2026 (142,6 AU): all agree; the Sun's pull slows the probe by 0,08 km/s, as "about 0,1" says.
+- Light: 7,2 AU in an hour, 1212 AU in a week, 63 241 AU and 9,46·10^12 km in a year.
+- Sim change: a dragged n lands on 7,00, 8,00 and 9,00 in the page of this language, and gives 33,4 s, 334 s, 3336 s (3340 to three figures) and 6,68 AU; at the Sun no n is recorded.
+- Light trip in the page: s/t = 299 792,458 km/s at all three paces; the pace changes only the animation.
+- Scale: Sun 401 px, Earth 3,7 px, Neptune 1,29 million px; the limits (one line, mean distances, enlarged probe, constant speed) are stated.
+- Experiments isolate n and the date; the measured keys carry the values the feedback quotes.
+- Every choice item has exactly one right option; distractors and their feedback are right.
+- SI table, prefixes, area conversion, unit check and its limit, significant figures, exit ticket: right and in agreement with the summary.
+- Figures: the pencil spans 0–12 on the ruler; the prefix steps, the square and the light-time figure carry the right numbers.

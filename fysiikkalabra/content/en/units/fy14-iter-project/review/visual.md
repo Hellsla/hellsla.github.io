@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 11cc0c56f088af0f
+CONTENT-HASH: 938f3bf1ad6198af
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] teacher source note (unit.json) — "about 75 km north of Marseille. The page says about 60 km" reads as a self-contradiction at first — begin with "The source says about 75 km north …".
+- none
 
 ## Checked
-- Delta `HEAD~1..HEAD` (cd2200dd); hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), outside requests blocked.
-- Viewed: site paragraph ($60\ \text{km}$ typeset, wraps cleanly). Page width 390 px; no KaTeX error. Source note unchanged (read in source).
-- Resolved: the plain "60 km" item ("104 km" beside it is untouched text).
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Its timeline lists eight ITER events, neither bethe-1938 nor plt-1975, so nothing visible changes; the page loads and builds without errors.
 
-## Scores
-illustrations 4 · typography 5 · Finnish (English wording) 5 · accessibility 4
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

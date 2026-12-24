@@ -278,8 +278,8 @@ def esimerkki():
 def virhe():
     """Find the error: a car at the top of a bump, with an extra upward 'centrifugal force' drawn by a student."""
     f = Fig("fy54-virhe", 340, "Opiskelijan piirtämä voimakuvio autosta, joka ajaa nyppylän huipun yli; auto suorakulmiona. "
-            "Keskipisteestä nuoli G suoraan alas. Alapinnasta nuoli N suoraan ylös, lyhyempi kuin G. Yläpinnan keskeltä nuoli "
-            "F kp suoraan ylös. Nuolet N ja F kp ovat yhteensä yhtä pitkät kuin G.")
+            "Keskipisteestä nuoli G suoraan alas. Alapinnasta nuoli N suoraan ylös, lyhyempi kuin G. Yläpinnasta, hieman keskikohdan "
+            "vasemmalta puolelta, nuoli F kp suoraan ylös. Nuolet N ja F kp ovat yhteensä yhtä pitkät kuin G.")
     bx, by, w, h = 300, 180, 140, 50
     ground(f, 160, 440, by + h / 2)
     d = FBD(f, 1.1, body=(bx, by, w, h), wrong="an invented upward 'centrifugal force' F_kp: nothing exerts it, and with it the forces sum to zero although the car accelerates down towards the centre")
@@ -457,13 +457,48 @@ def opt_sumf_zero():
     return _opt_sumf("fy54-opt-zero", "Vaihtoehto: tasaisesti vastapäivään pyörivä karuselli ylhäältä katsottuna ja siinä istuva lapsi. Kokonaisvoiman nuolta ei ole piirretty, ja kokonaisvoima on merkitty nollaksi.", "none")
 
 
+def ex_silmukka():
+    """Exercise L3-04: the circular vertical loop with the car at the bottom and at the top; the measured speeds as arrows to
+    one scale (5 units per m/s). No radius, no forces."""
+    f = Fig("fy54-ex-silmukka", 500, "Vuoristoradan vaunu pystysuorassa, ympyrän muotoisessa silmukassa. Vaunu on piirretty silmukan "
+            "alimpaan kohtaan ja ylimpään kohtaan, jossa se on ylösalaisin. Alhaalla nopeuden nuoli osoittaa oikealle ja nopeus on "
+            "27,2 metriä sekunnissa, ylhäällä nuoli osoittaa vasemmalle ja nopeus on 14,0 metriä sekunnissa. Alanuoli on noin "
+            "kaksi kertaa niin pitkä kuin ylänuoli.", width=460)
+    cx, cy, r = 230, 246, 150
+    f.line(10, cy + r, 450, cy + r, INK, 4, cap="round")
+    f.circle(cx, cy, r, "none", INK, 4)
+
+    def coaster(y, flip):
+        f.add(f'<g transform="translate({cx},{n(y)}) rotate({180 if flip else 0})">')
+        f.path("M-40,-12 V-26 Q-38,-36 -24,-36 H14 Q34,-34 42,-20 V-12 Z", HOT_LIGHT, INK, 2.5)
+        f.circle(-6, -44, 9, SAND_LIGHT, INK, 2)
+        f.circle(-24, -8, 7, INK); f.circle(24, -8, 7, INK)
+        f.add("</g>")
+
+    coaster(cy + r - 2, False); coaster(cy - r + 2, True)
+
+    def speed(x0, y, L, d):
+        x1 = x0 + d * L
+        f.line(x0, y, x1, y, COLD, 3)
+        f.path(f"M{n(x1 - d * 14)},{n(y - 8)} L{n(x1 + d * 1)},{n(y)} L{n(x1 - d * 14)},{n(y + 8)}", "none", COLD, 3)
+
+    speed(cx - 68, cy + r + 30, 27.2 * 5, 1)
+    f.tex(cx, cy + r + 66, r"v = 27{,}2\,\text{m/s}", "middle", COLD)
+    speed(cx + 35, 66, 14.0 * 5, -1)
+    f.tex(cx, 30, r"v = 14{,}0\,\text{m/s}", "middle", COLD)
+    f.tex(cx, cy - r + 84, r"\text{ylhäällä}", "middle")
+    f.tex(cx, cy + r - 76, r"\text{alhaalla}", "middle")
+    return f.svg()
+
+
 FIGURES = {"opt-in": opt_sumf_in, "opt-tan": opt_sumf_tan, "opt-out": opt_sumf_out, "opt-zero": opt_sumf_zero,
            "hero": hero, "muutos": muutos, "kaarre": kaarre, "kuvaaja": kuvaaja, "kuvaaja-a": kuvaaja_a, "kuvaaja-b": kuvaaja_b, "nyppyla": nyppyla, "esimerkki": esimerkki,
            "virhe": virhe, "valitse-a": valitse_a, "valitse-b": valitse_b, "valitse-c": valitse_c, "valitse-d": valitse_d,
            "malli-kiekko": malli_kiekko, "pick-alas": pick_alas, "pick-keskipako": pick_keskipako, "pick-ylos": pick_ylos,
-           "pick-nopeus": pick_nopeus}
+           "pick-nopeus": pick_nopeus, "ex-silmukka": ex_silmukka}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "ex-silmukka": "safe: the loop of task fy5-4-L3-04 with the measured speeds; no radius, no forces",
     "opt-in": "safe: one option of Tarkistus 1 (sum of forces towards the centre), no verdict",
     "opt-tan": "safe: one option of Tarkistus 1 (sum of forces along the velocity), no verdict",
     "opt-out": "safe: one option of Tarkistus 1 (sum of forces away from the centre), no verdict",

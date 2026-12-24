@@ -650,7 +650,7 @@
           "type": "teksti",
           "text": [
             "Given: $h=600\\,\\text{km}$, $R=6371\\,\\text{km}$, $G$ and $M$. Asked: $v$ and $T$.",
-            "Principle: gravity gives the centripetal acceleration of the orbit, which leads to $v=\\sqrt{GM/r}$ and $T=2\\pi r/v$, with $r=R+h$ measured from the centre of Earth. Units: $r$ is needed in metres."
+            "Principle: gravity gives the satellite its acceleration towards the centre, which leads to $v=\\sqrt{GM/r}$ and $T=2\\pi r/v$, with $r=R+h$ measured from the centre of Earth. Units: $r$ is needed in metres."
           ]
         },
         {
@@ -744,7 +744,7 @@
         {
           "type": "teksti",
           "text": [
-            "Number of orbits: $\\dfrac{24\\,\\text{h}}{13.9\\,\\text{h}}=1.73$. Answer: $T=13.9\\,\\text{h}$, $1.73$ orbits a day, so fewer than two, three significant figures. Check: the period is between that of a low orbit ($1.54\\,\\text{h}$ at $400\\,\\text{km}$) and the geostationary orbit ($23.9\\,\\text{h}$), as the height is."
+            "Number of orbits: $\\dfrac{24\\,\\text{h}}{13.92\\,\\text{h}}=1.72$. Answer: $T=13.9\\,\\text{h}$, $1.72$ orbits a day, so fewer than two, three significant figures. Check: the period is between that of a low orbit ($1.54\\,\\text{h}$ at $400\\,\\text{km}$) and the geostationary orbit ($23.9\\,\\text{h}$), as the height is."
           ]
         }
       ]
@@ -842,7 +842,7 @@
           "text": [
             "Reason 1: the season. In winter the trees may have lost their leaves, or snow lies on the ground, so fewer pixels are green although the forest is still there. Fix: compare two images from the same time of year, for example two summers, one or more years apart.",
             "Reason 2: the images may differ in other ways: clouds or shadows, different light, or a different sensor with a different pixel size. Fix: check the date, time and sensor of both images, and choose images with a clear sky and the same sensor. Also, one pair of images is only one measurement. Several years in a row would show a trend.",
-            "Check: after the fixes, the claim would say the same about a change between the same seasons, with the numbers and a limit, for example “$30\\,\\%$ fewer green pixels, but the winter image has snow”."
+            "Check: after the fixes, the claim compares two images from the same season and gives a number and a limit, for example “From summer to summer the number of green pixels fell by $5\\,\\%$, but this is only one pair of images”."
           ]
         }
       ]
@@ -887,11 +887,11 @@
       "type": "lista",
       "id": "wrapup",
       "title": "Wrap-up: Mission Log entry",
-      "lead": "$10\\,\\text{min}$, then the check yourself ($5\\,\\text{min}$). Write your entry in your notebook. Keep your table, your counts and your mission plan with it: they can be used in your Mission Project or your magazine article. Nothing on this page saves or sends what you write.",
+      "lead": "$10\\,\\text{min}$, then the check yourself ($5\\,\\text{min}$). Write your entry in your notebook. Keep your table, your counts and, later, your mission plan with it: they can be used in your Mission Project or your magazine article. Nothing on this page saves or sends what you write.",
       "items": [
         "What did I find out about orbit height, speed and period? Two sentences, with numbers and units.",
         "What does the image pair show, and how sure am I? One sentence with “but”.",
-        "Which orbit did I choose for My Satellite Mission, and why? One sentence with “because”."
+        "Which orbit would I choose for a satellite mission of my own, and why? One sentence with “because”. (You plan the mission at home.)"
       ],
       "ordered": true
     },

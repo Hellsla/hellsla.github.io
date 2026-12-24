@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 1044d5e0eb32dd28
+CONTENT-HASH: 8007179b46a14279
+
 ## Blocking
 (none)
+
 ## Polish
-(none)
+- content/en/FY3/fy3-3/exercises/exercises.json:58 — L1-05 (300 K to 600 K) repeats L1-03's pair and gives it away — use e.g. 27 to 177 °C (factor 1.5).
+
 ## Checked
-- Delta: only the Formula step of model solutions changed, plus paragraph splits in Principle/Model answer; no number, unit, answer or task text changed.
-- Formula rows now start from the basic equation and derive the asked quantity symbolically, one equation per row, as the house rule asks; the packet diff shows them flattened onto one line, the files hold aligned blocks.
-- Where the asked quantity is already alone, the row says so (no empty rearrangement step).
-- Each Formula row leads to the symbolic form that the Substitution step uses; nothing skipped.
-- Judged from the diff and solutions.md on disk; captures not opened.
+- Delta: L2-08 tolerance 0.05 (87 to 95 °C) matches the solution text and the 1 kPa reading accuracy.
+- Solution wording changes (cooling, forehead temperature, p0 reading) are clear.

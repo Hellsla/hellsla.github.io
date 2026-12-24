@@ -118,7 +118,7 @@
    "notes": "Jokainen valitsee ennen paljastusta. $I = (3{,}6 - 4{,}04)\\,\\text{V} : 0{,}50\\,\\Omega$."},
 
   {"type": "kokeile", "id": "koe2", "title": "Koe 2: muuta vain laturin jännitettä", "poster": "fy6-9/latauspiiri",
-   "notes": "Varaustaso alussa $80\\,\\%$, kesto $0$, $R = 0{,}40\\,\\Omega$. $U_\\text{lat}$ = $3{,}6$, $4{,}0$, $4{,}2$ ja $4{,}6\\,\\text{V}$. Mallin virta: ${n:koe2-U3.6-I:2}$, ${n:koe2-U4.0-I:1}$, ${n:koe2-U4.2-I:2}$ ja ${n:koe2-U4.6-I:3}\\,\\text{A}$."},
+   "notes": "Varaustaso alussa $80\\,\\%$, kesto $0$, $R = 0{,}40\\,\\Omega$. $U_\\text{lat} = 3{,}6$, $4{,}0$, $4{,}2$ ja $4{,}6\\,\\text{V}$. Mallin virta: ${n:koe2-U3.6-I:2}$, ${n:koe2-U4.0-I:1}$, ${n:koe2-U4.2-I:2}$ ja ${n:koe2-U4.6-I:3}\\,\\text{A}$."},
 
   {"type": "pohdi", "id": "hidastuu", "title": "Selitä nyt: miksi lataus hidastuu lopussa?", "cols": "c46",
    "left": [

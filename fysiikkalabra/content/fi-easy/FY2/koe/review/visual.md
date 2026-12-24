@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a8e2d6db5eb3b716
+CONTENT-HASH: 19d202e69632e1dd
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy2-k4 e) — both equations now end with a comma but the next sentence starts with a capital ("…20 kWh, Erotuksen epävarmuus…", "…440 kWh, Se on yli…") — restore the full stop in both.
+- none
 
 ## Checked
-- Own 390 px captures of preview/fi-easy/FY2-koe.html (packet captures stale), all boxes open: the whole page in tiles on two contact images, the bar chart, task 1 at full size (changed options a, b), task 4 intro and table, the June/July paragraph.
-- Options and arrow chains wrap cleanly; no overflow, no KaTeX errors.
+- Delta: fy2-k5 b Kysytty/Find line at 390 px and 1280 px (own captures, ?ratkaisut=1) wraps cleanly, no clipping or overflow. The earlier polish on this line is resolved.
+- Not re-opened: the rest of the exam; earlier findings carried over.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

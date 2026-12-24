@@ -1,6 +1,6 @@
 # The evolution of the universe
 
-> **Why** have the spectral lines of distant galaxies shifted towards red, and the more so the farther away the galaxy is?
+> **Why** have the spectral lines of distant galaxies shifted towards red, and how does the shift depend on the distance of the galaxy?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a starry sky where about ten galaxies of different sizes glow, large ones near and small ones far away. Below, on a hill, is an observatory, and a telescope points to the sky through the slit of its dome." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-16-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
