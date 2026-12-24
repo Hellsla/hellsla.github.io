@@ -395,7 +395,7 @@ jobs:
       - name: TVT-ohjeet (fields, links to and from investigations, figures; teacher 2026-10-31)
         run: python scripts/guides.py check
       - name: course units of local courses (FY14 Road to Fusion; fields, chapters, inquiry, components, sources, figures; teacher 2026-11-01)
-        run: python scripts/units.py check
+        run: python scripts/units.py check && python scripts/test_units.py
       - name: CSI course base (registry row, unit naming, the key guard; work queue 81.1 B0)
         run: python scripts/csi.py check && python scripts/test_csi_ei_avainta.py
       - name: "CSI investigation folder (tyokalut/csi: storage, export/import, 360 px; work queue 81.1 B3)"
