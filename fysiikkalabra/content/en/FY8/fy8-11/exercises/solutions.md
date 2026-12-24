@@ -151,7 +151,7 @@ $$. The result is about a fifth of the energy of the fusion of deuterium and tri
 
 **Principle:** One reaction releases the energy $Q$ that corresponds to the mass difference and uses up one deuterium atom and one tritium atom. The energy per unit mass is the energy of one reaction divided by the mass of the fuel of one reaction.
 
-**Formula:** $Q = \Delta m\,c^2$ and $E = Q$ from which $$
+**Formula:** $Q = \Delta m\,c^2$ and $E = Q$, from which $$
 
 \begin{aligned}
 
@@ -558,12 +558,12 @@ The equation of the fitted line is $\ln A = 10.311 - 0.02285\,\tfrac{1}{\text{a}
 
 **Answer:** $250\,\text{a}$ as the result of part b) (the extrapolation extends from $50$ years to $250$ years); the half-life is $30\,\text{a}$, and two significant figures are enough, because fitting a line is imprecise. Justification for part c): after about $250$ years the activity is determined by long-lived nuclides such as plutonium-239, whose activity decreases only slowly.
 
-The activity of plutonium-239 itself falls to a thousandth only in about $240\,000$ years (problem L3-03), and this is why the fuel is isolated in Onkalo for a long time.
+The activity of plutonium-239 itself falls to a thousandth only in about $240\,000$ years, and this is why the fuel is isolated in Onkalo for a long time.
 
 **Reasonableness:** In the table the activity at $30$ years is $15\,050$, about half of the initial value $30\,000$, so the half-life is about $30\,\text{a}$. Eight half-lives reduce the activity by a factor of $2^{8} = 256$, and $30\,000 : 256 \approx 117$, so $100\,\tfrac{\text{TBq}}{\text{t}}$ is reached after about $250\,\text{a}$. The model describes only the fission products.
 
 ## fy8-11-L3-05
-**Given:** (the problem continues problem L3-01 with another reactor) net electrical power $P_\text{e} = 507\,\text{MW}$, efficiency $\eta = 0.33$, operating time $92\,\%$ of the year ($365\,\text{d}$), energy of a fission $Q = 200\,\text{MeV}$, $m_\text{U} = 235.0439282\,\text{u}$, $1\,\text{u} = 1.66054 \cdot 10^{-27}\,\text{kg}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$, heating value of coal $29\,\tfrac{\text{MJ}}{\text{kg}}$
+**Given:** (another reactor) net electrical power $P_\text{e} = 507\,\text{MW}$, efficiency $\eta = 0.33$, operating time $92\,\%$ of the year ($365\,\text{d}$), energy of a fission $Q = 200\,\text{MeV}$, $m_\text{U} = 235.0439282\,\text{u}$, $1\,\text{u} = 1.66054 \cdot 10^{-27}\,\text{kg}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$, heating value of coal $29\,\tfrac{\text{MJ}}{\text{kg}}$
 
 **Asked:** a) the thermal power $P_\text{th}$ and the power $P_\text{waste}$ transferred to the cooling water, b) the mass $m$ of uranium-235 that undergoes fission in a year, c) the mass of the corresponding coal
 
@@ -645,5 +645,5 @@ In part c) about $1.5$ million tonnes of coal would be needed: in nuclear reacti
 
 **Reasonableness:** $2^{10} = 1024 \approx 1000$, so about ten half-lives are needed, that is, about $50\,\text{h}$. By the end of the figure, at $20\,\text{h}$, the activity has fallen only to $\tfrac{1}{16}$ of the initial value, about $45\,\text{kBq}$.
 
-This nuclide would be safe in a couple of days, but the half-life of plutonium-239 is $24\,100\,\text{a}$, and the same decrease then takes about $240\,000\,\text{a}$ (task L3-03). This is why long-lived waste is isolated in Onkalo.
+This nuclide would be safe in a couple of days, but the half-life of plutonium-239 is $24\,100\,\text{a}$, and the same decrease then takes about $240\,000\,\text{a}$. This is why long-lived waste is isolated in Onkalo.
 
