@@ -272,10 +272,15 @@ WHITEBG = r"""() => { const out = [], white = c => { const m = (c || '').match(/
 RAWNOTES = r"""sel => [...document.querySelectorAll(sel)].map(a => { const c = a.cloneNode(true); c.querySelectorAll('.katex, .katex-error').forEach(e => e.remove());
   return c.textContent.includes('$') || a.querySelector('.katex-error') ? a.textContent.slice(0, 40) : null; }).filter(Boolean).slice(0, 3)"""
 
-# reading mode: the smallest option card and drawing of each slide with drawn options
+# reading mode: a slide with drawn options whose cards have lost their height: a drawing squashed out of its own
+# proportion (a wide drawing is low on a phone, and that is right), a card lower than its drawing, a letter past its card
 FLAT = r"""() => [...document.querySelectorAll('.slide .opts:not(.text)')].map(o => { const li = [...o.children];
-  return [o.closest('.slide').id, Math.round(Math.min(...li.map(e => e.getBoundingClientRect().height))), Math.round(Math.min(...li.map(e => (e.querySelector('svg.sfig') || e).getBoundingClientRect().height))),
-    li.every(e => e.querySelector('.opt-k').getBoundingClientRect().bottom <= e.getBoundingClientRect().bottom + 1)]; }).filter(x => x[1] < 60 || x[2] < 50 || !x[3])"""
+  const ok = li.every(e => { const s = e.querySelector('svg.sfig'), c = e.getBoundingClientRect(), k = e.querySelector('.opt-k').getBoundingClientRect();
+    if (k.bottom > c.bottom + 1) return false;
+    if (!s) return c.height >= 40;
+    const r = s.getBoundingClientRect(), v = s.viewBox.baseVal;
+    return r.width > 40 && r.height >= 0.9 * r.width * v.height / v.width && c.height >= r.height - 1; });
+  return ok ? null : [o.closest('.slide').id, li.map(e => Math.round(e.getBoundingClientRect().height))]; }).filter(Boolean)"""
 
 
 def whole_sim(pg, frame, where):

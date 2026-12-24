@@ -93,13 +93,17 @@
   'use strict';
   var frame = window.frameElement, root = document.getElementById('sim-root'), sim = document.getElementById('sim');
   if (!frame || !root || !window.ResizeObserver) return;
-  var box = frame.parentElement, phone = window.parent.matchMedia('(max-width:759px)');
+  var box = frame.parentElement, phone = window.parent.matchMedia('(max-width:759px)'), wide = 0, full = 0;
   function tall() {
     var h = root.getBoundingClientRect().height;
     if (!phone.matches) { box.style.removeProperty('--sim-h'); return; }
     if (!h) return;                                  /* a hidden slide: measured when it is shown */
     var pad = getComputedStyle(sim);
-    box.style.setProperty('--sim-h', Math.ceil(h + parseFloat(pad.paddingTop) + parseFloat(pad.paddingBottom) + box.offsetHeight - frame.offsetHeight) + 'px');
+    h += parseFloat(pad.paddingTop) + parseFloat(pad.paddingBottom);
+    /* what sticks out under #sim-root (a table's margin, a tall formula): the frame's scroll height has it */
+    if (innerWidth !== wide) { wide = innerWidth; full = 0; }
+    if (sim.scrollHeight > sim.clientHeight + 1) full = sim.scrollHeight;
+    box.style.setProperty('--sim-h', Math.ceil(Math.max(h, full) + box.offsetHeight - frame.offsetHeight) + 'px');
   }
   new ResizeObserver(tall).observe(root);
   addEventListener('resize', tall);
