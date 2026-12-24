@@ -1814,3 +1814,7 @@ date	figure	hash
 2026-12-24	fy9-moderni/kartta-2	3dc6312ab9241ede
 2026-12-24	fy9-moderni/kartta-3	0e88b6b93373b2a2
 2026-12-24	fy9-koe/steps	4962504c741aff58
+# Hyväksynnät docs/hyvaksynnat.md:ssä: B 1001 (fy7-2/syklotroni, opettaja 2026-12-24), B 1006 ja B 1012 (fy7-16/charger-points; B 1006 fy7-koe/fy7-k4-sin), valtuutus B 910; vain nämä kolme kuvaa
+2026-12-24	fy7-2/syklotroni	46d4be2f38772b36
+2026-12-24	fy7-16/charger-points	023f48db1bdb56bc
+2026-12-24	fy7-koe/fy7-k4-sin	120484753ac9ad7f
