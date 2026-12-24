@@ -91,6 +91,78 @@ A phone battery with a capacity of $5000\,\text{mAh}$ and a nominal voltage of $
 ### Why charging slows down at the end
 The source voltage of a battery is not constant: it grows as the battery charges. The charging current is driven by the difference between the voltage of the charger and the source voltage of the battery, so when the source voltage grows, the current decreases. This is the simplified circuit model of this chapter. The charging of a real Li-ion battery is controlled by charging electronics. In the first phase of charging the current can be kept roughly constant. When the voltage of the battery reaches the permitted upper limit, the control keeps the voltage constant and the charging current gradually decreases. That is why charging the last few percent takes more time, and finally the control circuit cuts off the current. The battery also warms up in charging, because the current passes through its internal resistance.
 
+The figure shows charging in this circuit model without control electronics, when $R + R_\text{s} = 0.50\,\Omega$ and the source voltage of the battery grows steadily with the charge transferred.
+
+<svg data-fig="lataus" viewBox="0 0 600 620" role="img" aria-label="Two graphs to scale, with a shared time axis in hours; a simplified circuit model without control electronics. Upper: the voltage of the charger, 4.5 volts, is a horizontal line. The source voltage E of the battery grows from 3.40 volts to 4.20 volts, more and more slowly, in about 1.6 hours. The gap between the lines, that is, the voltage that drives the current, decreases from 1.1 volts to 0.3 volts. Lower: at the same time the charging current I decreases from 2.2 amperes to 0.6 amperes." style="max-width:100%;font-size:24px">
+  <line x1="208" y1="270" x2="208" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="320.5" y1="270" x2="320.5" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="432.5" y1="270" x2="432.5" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="209" x2="500" y2="209" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="148" x2="500" y2="148" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="86.5" x2="500" y2="86.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="95" y1="270" x2="514" y2="270" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,270 L513,276 L513,264 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="271" x2="96" y2="36" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M96,24 L102,37 L90,37 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="208" y1="270" x2="208" y2="277" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="185.5" y="279.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.5$</div></foreignObject>
+  <line x1="320.5" y1="270" x2="320.5" y2="277" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="298" y="279.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1.0$</div></foreignObject>
+  <line x1="432.5" y1="270" x2="432.5" y2="277" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="410" y="279.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1.5$</div></foreignObject>
+  <line x1="89" y1="209" x2="96" y2="209" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="194.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$3.5$</div></foreignObject>
+  <line x1="89" y1="148" x2="96" y2="148" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="133.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$4.0$</div></foreignObject>
+  <line x1="89" y1="86.5" x2="96" y2="86.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="72" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$4.5$</div></foreignObject>
+  <foreignObject x="532" y="255.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{h})$</div></foreignObject>
+  <foreignObject x="110" y="15.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$U\ (\text{V})$</span></div></foreignObject>
+  <foreignObject x="39" y="255.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$3.0$</div></foreignObject>
+  <polyline points="96,86.5 460.5,86.5" fill="none" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="96,221 99,219.5 102,218 105,217 108,215.5 111,214 114,212.5 117.5,211.5 120.5,210 123.5,208.5 126.5,207.5 129.5,206 132.5,204.5 135.5,203.5 138.5,202 141.5,201 144.5,199.5 147.5,198.5 150.5,197.5 153.5,196 157,195 160,194 163,192.5 166,191.5 169,190.5 172,189 175,188 178,187 181,186 184,185 187,184 190,183 193,181.5 196,180.5 199.5,179.5 202.5,178.5 205.5,177.5 208.5,176.5 211.5,176 214.5,175 217.5,174 220.5,173 223.5,172 226.5,171 229.5,170 232.5,169.5 235.5,168.5 239,167.5 242,166.5 245,166 248,165 251,164 254,163 257,162.5 260,161.5 263,161 266,160 269,159 272,158.5 275,157.5 278.5,157 281.5,156 284.5,155.5 287.5,154.5 290.5,154 293.5,153 296.5,152.5 299.5,152 302.5,151 305.5,150.5 308.5,149.5 311.5,149 314.5,148.5 318,147.5 321,147 324,146.5 327,145.5 330,145 333,144.5 336,144 339,143 342,142.5 345,142 348,141.5 351,141 354,140 357,139.5 360.5,139 363.5,138.5 366.5,138 369.5,137.5 372.5,137 375.5,136.5 378.5,136 381.5,135.5 384.5,134.5 387.5,134 390.5,133.5 393.5,133 396.5,132.5 400,132 403,131.5 406,131 409,130.5 412,130.5 415,130 418,129.5 421,129 424,128.5 427,128 430,127.5 433,127 436,126.5 439.5,126 442.5,126 445.5,125.5 448.5,125 451.5,124.5 454.5,124 457.5,123.5 460.5,123.5" fill="none" stroke="#b8622d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="152" y1="141.5" x2="152" y2="97.5" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M152,86.5 L157.5,98.5 L146.5,98.5 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <line x1="152" y1="141.5" x2="152" y2="185.5" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M152,196.5 L146.5,184.5 L157.5,184.5 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="161" y="127" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$U_\text{ch} - E$</span></div></foreignObject>
+  <foreignObject x="260.5" y="52" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$U_\text{ch} = 4.5\,\text{V}$</div></foreignObject>
+  <foreignObject x="203.5" y="185" width="336" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#b8622d"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{source voltage of the battery}\ E$</span></div></foreignObject>
+  <circle cx="96" cy="221" r="6.5" fill="#b8622d" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="460.5" cy="123.5" r="6.5" fill="#b8622d" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="106" y="226.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#b8622d">$3.40\,\text{V}$</div></foreignObject>
+  <foreignObject x="472.5" y="113" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#b8622d">$4.20\,\text{V}$</div></foreignObject>
+  <line x1="208" y1="560" x2="208" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="320.5" y1="560" x2="320.5" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="432.5" y1="560" x2="432.5" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="484" x2="500" y2="484" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="408" x2="500" y2="408" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="95" y1="560" x2="514" y2="560" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,560 L513,566 L513,554 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="561" x2="96" y2="356" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M96,344 L102,357 L90,357 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="208" y1="560" x2="208" y2="567" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="185.5" y="569.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.5$</div></foreignObject>
+  <line x1="320.5" y1="560" x2="320.5" y2="567" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="298" y="569.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1.0$</div></foreignObject>
+  <line x1="432.5" y1="560" x2="432.5" y2="567" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="410" y="569.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1.5$</div></foreignObject>
+  <line x1="89" y1="484" x2="96" y2="484" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="64" y="469.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="89" y1="408" x2="96" y2="408" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="64" y="393.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2$</div></foreignObject>
+  <foreignObject x="66" y="565.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="532" y="545.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{h})$</div></foreignObject>
+  <foreignObject x="86" y="313.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$I\ (\text{A})$</div></foreignObject>
+  <polyline points="96,393 99,394.5 102,396.5 105,398 108,400 111,401.5 114,403.5 117.5,405 120.5,406.5 123.5,408.5 126.5,410 129.5,411.5 132.5,413 135.5,415 138.5,416.5 141.5,418 144.5,419.5 147.5,421 150.5,422.5 153.5,424 157,425.5 160,427 163,428 166,429.5 169,431 172,432.5 175,434 178,435 181,436.5 184,438 187,439 190,440.5 193,442 196,443 199.5,444.5 202.5,445.5 205.5,447 208.5,448 211.5,449 214.5,450.5 217.5,451.5 220.5,452.5 223.5,454 226.5,455 229.5,456 232.5,457.5 235.5,458.5 239,459.5 242,460.5 245,461.5 248,462.5 251,463.5 254,465 257,466 260,467 263,468 266,469 269,470 272,471 275,471.5 278.5,472.5 281.5,473.5 284.5,474.5 287.5,475.5 290.5,476.5 293.5,477.5 296.5,478 299.5,479 302.5,480 305.5,481 308.5,481.5 311.5,482.5 314.5,483.5 318,484 321,485 324,486 327,486.5 330,487.5 333,488 336,489 339,489.5 342,490.5 345,491 348,492 351,492.5 354,493.5 357,494 360.5,495 363.5,495.5 366.5,496 369.5,497 372.5,497.5 375.5,498.5 378.5,499 381.5,499.5 384.5,500 387.5,501 390.5,501.5 393.5,502 396.5,503 400,503.5 403,504 406,504.5 409,505 412,506 415,506.5 418,507 421,507.5 424,508 427,508.5 430,509 433,509.5 436,510.5 439.5,511 442.5,511.5 445.5,512 448.5,512.5 451.5,513 454.5,513.5 457.5,514 460.5,514.5" fill="none" stroke="#7048e8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="96" cy="393" r="6.5" fill="#7048e8" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="460.5" cy="514.5" r="6.5" fill="#7048e8" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="110" y="364.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$2.2\,\text{A}$</div></foreignObject>
+  <foreignObject x="472.5" y="500" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$0.6\,\text{A}$</div></foreignObject>
+  <foreignObject x="203.5" y="427.5" width="211" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$\text{charging current}\ I$</div></foreignObject>
+  <line x1="460.5" y1="270" x2="460.5" y2="514.5" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt" stroke-dasharray="3 7"/>
+</svg>
+
 ## Formula: Battery capacity and charging current
 The capacity of a battery, that is, the charge that a constant current moves in the time $t$:
 ```latex
