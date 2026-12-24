@@ -24,7 +24,10 @@
       "figure": "fy1-3/pendulum-dots",
       "answer": 0.35,
       "unit": "s",
-      "tolerance": 0.15
+      "tolerance": 0.15,
+      "mistakes": [
+        {"value": 0.7, "feedback": "Tämä on koko vaihteluväli. Kysytään sen puolta."}
+      ]
     },
     {
       "id": "fy1-3-L1-04",
@@ -32,7 +35,10 @@
       "text": "Keittiövaaka näyttää tyhjänä lukeman $0{,}9\\,\\text{g}$. Vaa'alle pannaan kappale, ja vaaka näyttää $36{,}4\\,\\text{g}$. Mikä on kappaleen massa?",
       "answer": 35.5,
       "unit": "g",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 37.3, "feedback": "Lisäsit tyhjän vaa'an lukeman. Näyttääkö vaaka liikaa vai liian vähän?"}
+      ]
     },
     {
       "id": "fy1-3-L1-05",
@@ -147,7 +153,10 @@
       "text": "Kuulan vierimisaika mitataan kuusi kertaa: $1{,}84\\,\\text{s}$, $1{,}91\\,\\text{s}$, $1{,}78\\,\\text{s}$, $1{,}88\\,\\text{s}$, $1{,}96\\,\\text{s}$ ja $1{,}82\\,\\text{s}$. Satunnaisvirheen arvioksi otetaan vaihteluvälin puolikas. Kuinka monta prosenttia se on keskiarvosta?",
       "answer": 4.83,
       "unit": "%",
-      "tolerance": 0.04
+      "tolerance": 0.04,
+      "mistakes": [
+        {"value": 9.65147, "feedback": "Käytit koko vaihteluväliä. Virhearvio on sen puolikas."}
+      ]
     },
     {
       "id": "fy1-3-L2-02",
@@ -163,7 +172,10 @@
       "text": "Lasiputken pituus mitataan kolme kertaa. Tulokset on kirjattu eri yksiköillä: $12{,}4\\,\\text{cm}$, $0{,}125\\,\\text{m}$ ja $123\\,\\text{mm}$. Mikä on keskiarvo senttimetreinä?",
       "answer": 12.4,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 45.175, "feedback": "Tuloksilla on eri yksiköt. Muuta ne ensin samaan yksikköön."}
+      ]
     },
     {
       "id": "fy1-3-L2-04",
@@ -286,7 +298,11 @@
       "answer": 14,
       "unit": "heilahdusta",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {"value": 13, "feedback": "Pyöristit alaspäin. Tarkista, riittääkö tämä määrä."},
+        {"value": 20, "feedback": "Tämä on aika sekunteina. Kysytään heilahdusten määrää. Kauanko yksi heilahdus kestää?"}
+      ]
     },
     {
       "id": "fy1-3-L2-08",
@@ -362,7 +378,10 @@
       "text": "Käsin tehdyssä ajanotossa kello käynnistetään aina $0{,}18\\,\\text{s}$ liian myöhään. Kello pysäytetään aina $0{,}12\\,\\text{s}$ liian myöhään. Viiveet ovat joka kerralla samat. Yhdessä mittauksessa kellon lukema on $3{,}44\\,\\text{s}$. Systemaattinen virhe on lukema miinus oikea aika. Kuinka monta prosenttia se on oikeasta ajasta? Anna vastaus etumerkkeineen.",
       "answer": -1.714,
       "unit": "%",
-      "tolerance": 0.3
+      "tolerance": 0.3,
+      "mistakes": [
+        {"value": -8.02139, "feedback": "Laskit viiveet yhteen. Toinen on alussa ja toinen lopussa. Miten ne muuttavat aikaa?"}
+      ]
     },
     {
       "id": "fy1-3-L3-02",
@@ -371,7 +390,10 @@
       "figure": "fy1-3/paper-stack",
       "answer": 2.0,
       "unit": "µm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 500, "feedback": "Tämä on koko pinon virhearvio. Kysytään yhtä arkkia."}
+      ]
     },
     {
       "id": "fy1-3-L3-03",
@@ -444,7 +466,10 @@
       ],
       "answer": 0.04,
       "unit": "g/cm³",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.14, "feedback": "Tämä on tulosten ero. Kysytään välien rakoa. Mihin kumpikin väli loppuu?"}
+      ]
     },
     {
       "id": "fy1-3-L3-06",

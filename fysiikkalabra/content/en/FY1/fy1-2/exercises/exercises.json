@@ -41,7 +41,10 @@
       "text": "The diameter of the Moon is $3474\\,\\text{km}$, and it is drawn in a picture as one pixel wide. A circle corresponding to the Sun is drawn to the same scale. The diameter of the Sun is $1.392\\cdot10^{6}\\,\\text{km}$. How many pixels wide is the Sun?",
       "answer": 400.7,
       "unit": "px",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.00249569, "feedback": "The Sun is larger than the Moon, so it must be wider than one pixel. Check the order of your division."}
+      ]
     },
     {
       "id": "fy1-2-L1-06",
@@ -168,7 +171,10 @@
       "text": "The clock frequency of a computer processor is $3.2\\,\\text{GHz}$, that is 3.2 billion cycles per second. Use the values $1\\,\\text{GHz} = 10^{9}\\,\\text{Hz}$ and $1\\,\\text{Hz} = 1/\\text{s}$. How many clock cycles can the processor perform in $5.0\\,\\text{ms}$?",
       "answer": 16000000,
       "unit": "cycles",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 640000000000, "feedback": "You divided the frequency by the time. Frequency is the number of cycles per second. How do you get the number in a shorter time?"}
+      ]
     },
     {
       "id": "fy1-2-L2-02",
@@ -289,7 +295,10 @@
       ],
       "answer": 1.0,
       "unit": "min",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.4, "feedback": "You multiplied the flow rate by the volume. Check the unit of the product. It should be a unit of time."}
+      ]
     },
     {
       "id": "fy1-2-L2-08",
@@ -371,7 +380,10 @@
       "text": "The width of a screen is exactly $1920\\,\\text{px}$. In a picture the diameter of the Moon, $3474\\,\\text{km}$, is one pixel. From the Sun to Neptune is $30.07\\,\\text{AU}$ and $1\\,\\text{AU} = 1.496\\cdot10^{8}\\,\\text{km}$.\n\na) At this scale, how many times the width of one screen would the distance from the Sun to Neptune be?\n\nb) A student claims that if the screen is scrolled one screen width per second, the distance to Neptune can be scrolled through in less than a minute. Evaluate the claim by calculating the scrolling time, and justify whether a picture to scale like this is suitable for looking at the distances at a glance.\n\nEnter in the answer box the result of part a).",
       "answer": 674.4,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1294900, "feedback": "This is the distance in pixels. The question asks how many screen widths that is."}
+      ]
     },
     {
       "id": "fy1-2-L3-03",
@@ -379,7 +391,10 @@
       "text": "A control centre sends a command to Voyager 2 when the probe is $145\\,\\text{AU}$ away. The command travels at the speed of light, and the probe sends a confirmation straight back. Use the values $1\\,\\text{AU} = 1.496\\cdot10^{8}\\,\\text{km}$ and $c = 2.998\\cdot10^{5}\\,\\text{km/s}$. How many hours pass from sending the command to the arrival of the confirmation?",
       "answer": 40.2,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20.0986, "feedback": "This is the travel time one way. What happens before the confirmation has arrived?"}
+      ]
     },
     {
       "id": "fy1-2-L3-04",
@@ -395,6 +410,9 @@
       "hints": [
        "Write only the units on both sides of the equation: $\\text{s}$ on the left and $\\text{m}^{a} \\cdot (\\text{m/s}^2)^{b} \\cdot \\text{kg}^{c}$ on the right.",
        "The kilogram appears only in the mass, so $c = 0$. The second appears only in $g$: compare the exponents of the second on the two sides, then those of the metre."
+      ],
+      "mistakes": [
+        {"value": 4, "feedback": "You assumed the period is directly proportional to the length. What exponent did the units give for the length?"}
       ]
     },
     {
@@ -433,7 +451,11 @@
             "$\\text{kW}$"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 7.64706, "feedback": "This is the running time of one power bank. The question asks how much longer it runs than the other."},
+        {"value": 6.11111, "feedback": "This is the running time of one power bank. Calculate the other one too and compare."}
+      ]
     }
   ]
 }
