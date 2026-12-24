@@ -20,5 +20,8 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-merkitsevat-numerot": "A result is a number and a unit, rounded according to significant figures."
+  }
 }

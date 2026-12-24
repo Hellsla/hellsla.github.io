@@ -20,5 +20,11 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-tasainen-liike": "The example and the hypothesis use the uniform motion model $s = vt$.",
+    "card:fy1-mittausvirhe": "Relative uncertainty compares the measurement uncertainty with the result.",
+    "card:fy1-satunnaisvirhe": "Repeats show the spread from random error, and the mean is taken as the result.",
+    "card:fy1-kulmakerroin": "The slope of a fitted line is calculated from two points on the line."
+  }
 }
