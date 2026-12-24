@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 42dd3bd36c31e3aa
+CONTENT-HASH: d53cf62a42b8b594
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta review of commit 17749dc609, not a full review. The only change is in the shared timeline.json (Bethe card date removed; PLT card says "metal limiter"). The built page shows the Bethe card with the year only; the unit's ordering task and text do not depend on the exact day (text search). The PLT card is not on this page.
+Delta review of commit bd544d080d, not a full review. The only change is the shared timeline.json card zeta-retraction-1958 (energy, not direction of most neutrons). Read the new card text; the built page holds the card id and none of the old phrases, and a text search of the unit found no task or text that depends on the old claim.

@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b773ef943522fc77
+CONTENT-HASH: bd1cf459146ed4d1
 
 ## Blocking
 None.
 
 ## Polish
-None. The old item is fixed.
+None.
 
 ## Checked
-Delta review of commit 17749dc609, not a full review: only the changed places and the paragraph, question or figure around them were judged.
+Delta review of commit bd544d080d, not a full review: only the changed places and the text, question or figure around them were judged.
 
-- Sorting prompt "Sort each statement": right, since not every statement comes from Sources A-E. The invasion of August 1968 is in unit.md line 11, so the old remark that it was missing no longer holds. All seven keys and feedbacks read again with the new prompt: one right option each.
+- teacher.md: "Rose's neutron measurement" is right and fits the changed secret-fusion unit. The only other mention of ZETA (unit.md, earlier claims had been wrong) does not depend on the number of neutrons per direction.

@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 55f1ebaed1aac609
+CONTENT-HASH: f3c9aa866ad4eb63
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] assets/units/fy14/data/timeline.json, card zeta-retraction-1958 — for science: the title "ZETA's neutrons were not fusion" (unchanged) is loose, because beam ions also make neutrons by fusion — consider "ZETA's neutrons did not come from a hot plasma".
 
 ## Checked
-- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
-- Cards bethe-1938 (date now shown as 1938 only) and plt-1975 ("metal limiter") opened at both widths in the main timeline; complete and legible.
-- A search of the unit sources found no remaining use of the removed exact date or of aluminium. Year-strip order within 1938 was not checked.
+- Delta review of commit bd544d080d, not a full review. Built English preview served locally.
+- Timeline card "ZETA's neutrons were not fusion" opened at 360 and 1280 px: new text complete and legible, no overflow.
+- Changed model answer in inquiry.json read in source only.
+- No KaTeX error; the only 404 was a link to a unit absent from the preview.
+- Previous report had no open Polish items.
 
 ## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4

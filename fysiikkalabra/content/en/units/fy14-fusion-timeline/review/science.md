@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 55f1ebaed1aac609
+CONTENT-HASH: f3c9aa866ad4eb63
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- Card and sorting item title "ZETA's neutrons were not fusion" (older text, not in this change): deuterons that hit other deuterons also fuse. "ZETA's neutrons did not come from a hot plasma" would be exact.
 
 ## Checked
-Delta review of commit 17749dc609, not a full review: only the changed places and the paragraph, question or figure around them were judged.
+Delta review of commit bd544d080d, not a full review: only the changed places and the text, question or figure around them were judged.
 
-- Only the shared timeline.json changed. bethe-1938: without a date the card shows the year 1938 (timeline.js line 87), which fits a text about work done after the conference. It stays the last event of its era, and the number of events is unchanged.
-- plt-1975: "metal limiter" fits the metal impurities in the same sentence and, as far as I know, PLT's tungsten limiter; aluminium was wrong.
-- Nothing in unit.md, inquiry.json or teacher.md depends on 17 March 1938 or on aluminium.
+- Card zeta-retraction-1958: more energy in one direction, reversed with the current, same average energy in a hot plasma: right. 20 keV deuterons on deuterons at rest give 2.6 MeV forwards and 2.3 MeV backwards (recomputed).
+- inquiry.json: the model answer on the four claims and the feedback "neutron measurement" agree with the card. No other sentence in unit.md, inquiry.json or teacher.md depends on the old claim.

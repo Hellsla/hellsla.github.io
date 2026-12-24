@@ -22,7 +22,7 @@
 
 ## Common difficulties
 - *Controlled* fusion and the hydrogen bomb are confused. Ask: "Is this fusion for a bomb, or slow fusion for electricity?" The secrecy is about the shared physics and neutrons, not about a reactor exploding.
-- Students think that neutrons prove fusion. The neutron figure helps: random motion in a hot plasma gives neutrons of the same average energy in all directions, while a few ions pushed one way give faster neutrons that way. The number of neutrons differs much less (about 52 % and 48 % for deuterons of 20 keV), so the table gives energies.
+- Students think that neutrons prove fusion. The neutron figure helps: random motion in a hot plasma gives neutrons of the same average energy in all directions, while a few ions pushed one way give faster neutrons that way. The number of neutrons also differs only a little (for deuterons of 20 keV about 52 % leave in the forward half and 48 % in the backward half), so it is wrong to say that they fly mostly one way. Rose measured energies, so the table gives energies.
 - Temperatures in kelvin and energies in electronvolts: the numeric task links them with $E = k_\text{B} T$; $1\ \text{eV}$ is about $11\ 600\ \text{K}$.
 - Many names in a short time: the order task and the summary give the backbone; students do not need to learn every name.
 

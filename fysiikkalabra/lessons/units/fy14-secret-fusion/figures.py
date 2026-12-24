@@ -150,7 +150,8 @@ def neutrons():
     """Neutron speeds: from a hot plasma (random ion motion) the same average speed in all directions; from ions pushed to
     the right, faster to the right and slower to the left. Deuterons of 20 keV on deuterons at rest: 2.6 MeV forwards,
     2.3 MeV backwards, so the speed differs by 3.2 % from the mean each way; drawn ten times larger (32 %), and the figure
-    says so. The number of neutrons is almost the same in every direction (52/48), so both clouds have twelve arrows."""
+    says so. The number of neutrons differs little (52 % leave in the forward half, 48 % in the backward half), so both
+    clouds have twelve arrows."""
     f = Fig("fy14sf-neutrons", 460, "Diagram comparing the speeds of neutrons from two sources. Left, fusion in a hot plasma, "
             "where ions move at random: a round orange cloud with twelve dark arrows of equal length pointing out in all "
             "directions. Right, a few accelerated ions, pushed to the right: the same cloud with a white arrow inside it "

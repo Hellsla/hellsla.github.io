@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 938f3bf1ad6198af
+CONTENT-HASH: 0e0a86562c1551ad
 
 ## Blocking
 None.
@@ -8,7 +8,6 @@ None.
 None.
 
 ## Checked
-Delta review of commit 17749dc609, not a full review: only the changed places and the paragraph, question or figure around them were judged.
+Delta review of commit bd544d080d, not a full review: only the changed places and the text, question or figure around them were judged.
 
-- Only the shared timeline.json changed. The timeline here is limited to eight ids; neither bethe-1938 nor plt-1975 is among them, so nothing the student sees has changed.
-- Nothing in the unit depends on the exact date or on aluminium.
+- Only the shared timeline.json changed. The timeline here is limited to eight ids, and zeta-retraction-1958 is not among them. The unit's own text does not mention ZETA.

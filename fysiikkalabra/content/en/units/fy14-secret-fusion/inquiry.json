@@ -159,13 +159,13 @@
    "title": "Investigate the evidence: ZETA's neutrons",
    "source": "example",
    "source_note": "Energies calculated for this course for deuterons of $20\\ \\text{keV}$ that hit deuterons at rest. They show the kind of difference that a moving group of ions makes, not Basil Rose's raw data. The story of the measurement: Wikipedia, *ZETA (fusion reactor)*, checked 1 November 2026.",
-   "text": "Early in 1958 Basil Rose at Harwell measured the neutrons from ZETA's pulses. He compared the energy of the neutrons that left the tube **in the direction of the current** with the energy of those that left it **in the opposite direction**. Then the current was reversed and he measured again. Look back at your Prediction 2 before you read the table.\n\n| Current in the tube | Neutron energy in the direction of the original current (MeV) | Neutron energy in the opposite direction (MeV) |\n| --- | --- | --- |\n| one way | 2.6 | 2.3 |\n| reversed | 2.3 | 2.6 |",
+   "text": "Early in 1958 Basil Rose at Harwell measured the neutrons from ZETA's pulses. He compared the energy of the neutrons that left the tube **in the direction of the current** with the energy of those that left it **in the opposite direction**. Then the current was reversed and he measured again. Look back at your Prediction 2 before you read the table. Its energies are calculated for this course and show the pattern; they are not Rose's own numbers.\n\n| Current in the tube | Energy, original current's direction (MeV) | Energy, opposite direction (MeV) |\n| --- | --- | --- |\n| one way | 2.6 | 2.3 |\n| reversed | 2.3 | 2.6 |",
    "question": {
     "type": "choice",
-    "prompt": "What do these measurements show about where ZETA's neutrons came from?",
+    "prompt": "What does this pattern show about ZETA's neutrons?",
     "choices": [
      {
-      "text": "Neutrons are faster one way, and the current sets it.",
+      "text": "Neutrons are faster one way, and the current sets which way.",
       "feedback": "Right. The neutrons that leave in the direction of the current have more energy, and this direction follows the current. Ions in a hot plasma move at random, so their fusion neutrons would have the same average energy both ways. Here a few ions were pushed one way by the electric field: the next section tells the story.",
       "correct": true
      },
