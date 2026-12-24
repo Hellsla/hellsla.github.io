@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: eab42788c4bd3136
+CONTENT-HASH: 2555e3d880f8bfe1
 
-Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-23 (s8 a:n voimakuvio, d93cbbe5 → 102a33da); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 
@@ -11,6 +11,7 @@ Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta 
 ## Checked
 - Delta 0bdb018c: s9- ja s10-kuvaajat käännettyine lappuineen ja muuttuneet ratkaisu- ja tehtävärivit; vastaavuus fi-lähteeseen; haku vanhoista arvoista.
 - preview/-sivut olivat vanhentuneet, joten HEADin SVG:t ja muuttuneet tekstirivit upotettiin sivupohjaan ja renderöitiin 390 ja 1280 px:llä; lopullista rivitystä (mathlayout, check_layout) ei tarkistettu.
+- Delta 102a33da: uusi kuva fy9-harjoituskoe-s8-fbd, v-en-360.png ja v-en-1280.png (erilliset kuvarenderöinnit): voimien suunnat, kiinnityskohdat, pituussuhteet, värit, nimet, mahtuminen; tekstivastine, s8:n tehtävä, pisteytys ja a-kohdan mallivastaus yhtäpitävät. Kuvaa ei katsottu koko ratkaisusivun osana (rivitys, väljyys).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
