@@ -16,8 +16,74 @@
       fo.setAttribute('x', o.x - o.w * (g - 1) * at); fo.setAttribute('y', o.y - o.h * (g - 1) / 2);
     });
   }
-  function all() { stage.querySelectorAll('.slide').forEach(function (s) { if (s.offsetWidth) fit(s); }); }
+  /* Reading mode (work queue 107): the sheet has no fixed height, so a figure's floor comes from its own shape (--ar, used
+     by oppitunti.css), and a label that reaches past the figure's edge widens the viewBox, else it would be cut or lost there. */
+  var wide = window.matchMedia('(min-width:760px)'), root = document.documentElement;
+  function words(e) {
+    var k = e.querySelector('.katex-html'), list;
+    if (k) list = k.querySelectorAll('.base');
+    else { var g = document.createRange(); g.selectNodeContents(e); list = [g]; }
+    var r = [];
+    [].forEach.call(list, function (q) {
+      [].forEach.call(q.getClientRects(), function (c) { if (c.width > 1 && c.height > 1) r.push(c); });
+    });
+    if (!r.length) return null;
+    return { l: Math.min.apply(null, r.map(function (c) { return c.left; })), t: Math.min.apply(null, r.map(function (c) { return c.top; })),
+      r: Math.max.apply(null, r.map(function (c) { return c.right; })), b: Math.max.apply(null, r.map(function (c) { return c.bottom; })) };
+  }
+  function room(svg) {
+    var R = svg.getBoundingClientRect(), v = svg.viewBox.baseVal, m = svg.getScreenCTM(); if (!R.width || !v || !m) return false;
+    var inv = m.inverse(), x0 = v.x, y0 = v.y, x1 = v.x + v.width, y1 = v.y + v.height, grew = false;
+    [].forEach.call(svg.querySelectorAll('.fig-tex, text'), function (e) {
+      if (!e.textContent.trim() || getComputedStyle(e).visibility === 'hidden') return;
+      var w = words(e); if (!w) return;
+      var h = w.b - w.t, over = Math.max(R.left - w.l, w.r - R.right, R.top - (w.t + h * .18), (w.b - h * .18) - R.bottom);
+      if (over <= 1) return;                                          /* also a label wholly outside: the slide shows it */
+      var a = new DOMPoint(w.l - 3, w.t).matrixTransform(inv), b = new DOMPoint(w.r + 3, w.b).matrixTransform(inv);
+      x0 = Math.min(x0, a.x); y0 = Math.min(y0, a.y); x1 = Math.max(x1, b.x); y1 = Math.max(y1, b.y); grew = true;
+    });
+    if (grew) svg.setAttribute('viewBox', [x0, y0, x1 - x0, y1 - y0].join(' '));
+    return grew;
+  }
+  function figures(slide) {
+    return [].filter.call(slide.querySelectorAll('.kbox .fig > svg.sfig'), function (f) { return !f.closest('.k-title') && f.viewBox.baseVal; });
+  }
+  /* --ar: the picture's shape. --now: the height it would be drawn at without the rules of 107 (its scale then times the
+     viewBox's height), so no figure ends up smaller than it was. */
+  function shape(svg) {
+    var v = svg.viewBox.baseVal;
+    svg.style.setProperty('--ar', (v.width / v.height).toFixed(4));
+    svg.style.setProperty('--now', (svg._k * v.height).toFixed(1) + 'px');
+  }
+  function all() {
+    var reading = root.classList.contains('kv-read') && wide.matches;
+    stage.querySelectorAll('.slide').forEach(function (s) {
+      if (!s.offsetWidth) return;
+      var figs = figures(s);
+      s.removeAttribute('data-kv-grow');
+      figs.forEach(function (f) { if (f._vb !== undefined) { f.setAttribute('viewBox', f._vb); delete f._vb; } });
+      fit(s);
+      if (!reading) return;
+      figs.forEach(function (f) {
+        var r = f.getBoundingClientRect(), v = f.viewBox.baseVal;
+        f._k = Math.min(r.width / v.width, r.height / v.height);
+      });
+      figs.forEach(shape);
+      s.setAttribute('data-kv-grow', '');        /* an attribute, not a class: the class observer must not see it */
+      fit(s);
+      for (var pass = 0; pass < 3; pass++) {
+        var more = false;
+        figs.forEach(function (f) {
+          var was = f.getAttribute('viewBox');
+          if (room(f)) { if (f._vb === undefined) f._vb = was; shape(f); more = true; }
+        });
+        if (!more) break;
+        fit(s);
+      }
+    });
+  }
   new MutationObserver(all).observe(stage, { attributes: true, attributeFilter: ['class'], subtree: true });
+  new MutationObserver(all).observe(root, { attributes: true, attributeFilter: ['class'] });
   addEventListener('resize', function () { requestAnimationFrame(all); });
   addEventListener('beforeprint', all);
   if (document.fonts) document.fonts.ready.then(all);

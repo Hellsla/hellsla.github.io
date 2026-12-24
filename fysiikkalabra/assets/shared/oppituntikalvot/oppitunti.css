@@ -218,3 +218,12 @@
 /* "readfull": in reading mode the figure takes its column's width, so its labels do not run into each other */
 .kv-read .slide .kbox .cols.readfull>.stack>.fig{flex:none;height:auto}
 .kv-read.js .slide .kbox .cols.readfull>.stack>.fig>.sfig,.kv-read .slide .kbox .cols.readfull>.stack>.fig>.sfig{flex:none;width:100%;height:auto}
+/* 107: reading mode on a wide screen (teacher 2026-12-24, B 1019). --ar is set by nimiot.js. */
+@media screen and (min-width:760px){
+ /* no figure gets smaller: its height has a floor from its own shape, and it still grows with the text beside it */
+ .kv-read .slide[data-kv-grow] .kbox .stack>.fig:has(>svg.sfig){flex:1 0 auto;height:auto;min-height:0;container-type:inline-size}
+ .kv-read .slide[data-kv-grow] .kbox .stack>.fig>.sfig{flex:1 0 auto;width:100%;max-width:none;max-height:none;height:max(var(--now, 0px), min(380px, min(100cqw, 26em) / var(--ar, 1.5)))}
+ /* title slide: the box stays exactly the picture's shape (rounded corners, no seam) */
+ .kv-read .slide.k-title .fig{container-type:inline-size;height:auto}
+ .kv-read .slide.k-title .fig>.sfig{width:min(100cqw, 380px * var(--ar, 1));height:auto;max-width:none;max-height:none;margin:0 auto}
+}

@@ -1,4 +1,4 @@
-# Työjonon 107: kalvojen lukutila, pienet kuvat (luonnos, ei toteutettu)
+# Työjonon 107: kalvojen lukutila, pienet kuvat
 
 Mitattu 24.12.2026 yhteisjuna-11:n päästä: kaikki 256 kalvosarjaa (fi ja en), 3530 kuvaa 3418 dialla (vastausvaihtojen pikkukuvat ja simulaatiot pois).
 "Pienin teksti" on kuvan pienimmän nimiön koko näytöllä.
@@ -20,14 +20,13 @@ Esitystila ei muutu: kaikki säännöt ovat `.kv-read`-rajattuja.
 
 Kuvat: `nyt-uusi-1.png`, `nyt-uusi-2.png`. Erikseen havaittu, ei tähän kuuluva: fy7-2 dian 13 sana "ilmaisin" leikkautuu alareunasta jo nyt.
 
-## Luonnos-CSS (assets/shared/oppituntikalvot/oppitunti.css)
+## Toteutus (24.12.2026, B 1019)
 
-```css
-@media screen and (min-width:760px){
- .kv-read .slide .kbox .stack>.fig{flex:none;height:auto;min-height:0}
- .kv-read .slide .kbox .stack>.fig>.sfig{flex:none;width:100%;height:auto;max-width:26em;max-height:380px;overflow:hidden;margin:0 auto}
- .kv-read .slide.k-title .fig{container-type:normal;height:auto}
- .kv-read .slide.k-title .fig>.sfig{width:100%;height:auto;max-width:none;max-height:380px}
- .kv-read .slide .kbox .cols.wide>.stack.side>.fig>.sfig{max-height:none}
-}
-```
+Säännöt: `assets/shared/oppituntikalvot/oppitunti.css` ("107") ja `nimiot.js`; testi `test_oppituntikalvot.py` (`BIG`). Kuvat: `toteutus-nyt-uusi.png`. Yllä oleva taulukko on ensimmäisen luonnoksen mittaus; toteutuksessa (1280 px):
+
+- SVG-kuvien pienin nimiö alle 14 px: 121 → 0; leikkautuvia nimiöitä 117 (98 diaa) → 0.
+- Kuvan mediaanileveys 280 → 517 px. 122 kuvaa ei näkynyt lukutilassa lainkaan (korkeus 0); nyt näkyvät.
+- Pienenee 2 kuvaa: fy8-8 dia 2 (650 → 597 px) ja en fy6-9 dia 5 (650 → 645 px), koska kuvaa levennettiin, ettei nimiö leikkaudu.
+- 390 px ja esitystila: ennallaan.
+
+Havaittu, ei korjattu: puhelimella (390 px) 501 dialla nimiöitä leikkautuu tai menee päällekkäin, samoin ennen tätä muutosta (esim. fy1-3 dia 7).
