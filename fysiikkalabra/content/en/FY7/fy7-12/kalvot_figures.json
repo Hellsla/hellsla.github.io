@@ -1,0 +1,17 @@
+{
+ "Valonsäde etenee valokuidun ytimessä siksakkia kokonaisheijastuen ytimen ja kuoren rajapinnasta.": "A light ray travels in the core of an optical fibre in a zigzag, totally internally reflected at the boundary of the core and the cladding.",
+ "Lamppu veden alla: säde osuu pintaan 30 asteen tulokulmassa ja taittuu ilmaan 41,7 asteen kulmassa normaalista poispäin.": "A lamp under water: a ray meets the surface at an angle of incidence of 30 degrees and is refracted into air at an angle of 41.7 degrees, away from the normal.",
+ "Kolme sädettä vedestä ilmaan: rajakulmaa pienemmällä tulokulmalla säde taittuu ilmaan, rajakulmassa se kulkee pitkin pintaa ja sitä suuremmalla kulmalla se heijastuu kokonaan takaisin veteen.": "Three rays from water into air: at an angle of incidence smaller than the critical angle the ray is refracted into air, at the critical angle it travels along the surface and at a larger angle it is totally reflected back into the water.",
+ "Rajakulmassa vedestä tuleva säde taittuu 90 asteen kulmaan eli kulkee pitkin rajapintaa.": "At the critical angle a ray from the water is refracted at an angle of 90 degrees, that is, it travels along the boundary.",
+ "Valo tulee ilmasta veteen 60 asteen tulokulmassa.": "Light passes from air into water at an angle of incidence of 60 degrees.",
+ "Kuidun ytimessä etenevä säde osuu ytimen ja kuoren rajapintaan 83 asteen tulokulmassa.": "A ray travelling in the core of a fibre meets the boundary of the core and the cladding at an angle of incidence of 83 degrees.",
+ "kuori ": "cladding ",
+ "ydin ": "core ",
+ "Säde kokonaisheijastuu ytimen ja kuoren rajapinnasta ja pysyy ytimessä.": "The ray is totally reflected at the boundary of the core and the cladding and stays in the core.",
+ "Valokuidun pituusleikkaus: ydin, sen ympärillä kuori ja uloimpana suojapäällyste. Säde etenee ytimessä kokonaisheijastuen.": "Lengthwise section of an optical fibre: the core, around it the cladding and outermost a protective coating. A ray travels in the core by total internal reflection.",
+ "(ei mittakaavassa)": "(not to scale)",
+ "Kuitu ilmassa (ylempi) ja kuorilasin ympäröimänä (alempi).": "A fibre in air (upper) and surrounded by cladding glass (lower).",
+ "Valopulssi etenee kuidun akselin suuntaisesti matkan s nopeudella v.": "A light pulse travels a distance s parallel to the axis of the fibre at a speed v.",
+ "Kahden rakennuksen välillä kulkee 18,0 kilometrin pituinen valokuitu, jonka ytimen taitekerroin on 1,48.": "Between two buildings runs an optical fibre 18.0 kilometres long whose core has a refractive index of 1.48.",
+ "Sama pystysäde timantissa ja lasikivessä: timantissa se kokonaisheijastuu takaisin ylös, lasissa se taittuu ulos alapuolelta.": "The same vertical ray in a diamond and in a glass stone: in the diamond it is totally reflected back up, in the glass it is refracted out from below."
+}

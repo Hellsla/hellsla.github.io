@@ -1,0 +1,454 @@
+{
+ "title": "Polarisation of light",
+ "calc": {
+  "I1": "720/2",
+  "I2": "720/2*(sqrt(3)/2)**2",
+  "aB": "90-30",
+  "n2": "sqrt(3)"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY7 · chapter 15",
+   "fig": "kalvo/title",
+   "keys": [
+    "Direction of oscillation of the **electric field**",
+    "Polariser and analyser",
+    "Reflection, glare and polarised sunglasses"
+   ],
+   "notes": "Ask: why do polarised sunglasses remove glare, when ordinary glasses just as dark only dim everything? We return to this on the last slide."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "The second film is turned. How does the intensity change?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "Light from a lamp passes through two polarising films. The second one is turned: the angle $\\theta$ between the films grows $0^\\circ \\to 90^\\circ$. $I_1$ is the intensity after the first film.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b"
+      },
+      {
+       "fig": "kalvo/opt-c",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** slowly at first, then faster. At $90^\\circ$ no light gets through ideal films."
+    }
+   ],
+   "notes": "Everyone chooses and justifies before the reveal. In the graphs I is the intensity after the second film."
+  },
+  {
+   "type": "kokeile",
+   "id": "kokeile-kulma",
+   "title": "Two polarisers, $\\theta_1 = 0^\\circ$: turn the analyser",
+   "poster": "fy7-15/graph",
+   "notes": "Polarisers: two. Set θ1 = 0° and set the analyser (θ3) to 0°, 30°, 45°, 60°, 90°. Finally turn P1: does the reading I1 change?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "polarisaatio",
+   "title": "Light is a transverse wave",
+   "pen": true,
+   "cols": "",
+   "left": [
+    {
+     "p": "The **direction of polarisation** is the direction in which the **electric field** of light oscillates.",
+     "f": false
+    },
+    {
+     "p": "**Unpolarised** light: the direction of oscillation changes randomly. For example light of the Sun and of an incandescent bulb."
+    },
+    {
+     "p": "**Linearly polarised** light: oscillation in the same direction all the time."
+    },
+    {
+     "p": "Sound is a longitudinal wave, so it cannot be polarised."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/states",
+     "f": false
+    }
+   ],
+   "notes": "The electric field always oscillates perpendicular to the direction of travel. The figures are seen along the ray."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "polarisaattori",
+   "title": "Polariser",
+   "pen": true,
+   "left": [
+    {
+     "p": "A polariser has a **transmission axis**. The light that gets through is polarised in that direction.",
+     "f": false
+    },
+    {
+     "p": "An ideal polariser lets through half of **unpolarised** light, in any position:",
+     "f": "I1"
+    },
+    {
+     "math": "I_1 = \\tfrac{1}{2} I_0",
+     "main": true,
+     "f": "I1"
+    },
+    {
+     "symbols": [
+      [
+       "$I_0$",
+       "incident ($\\text{W/m}^2$)"
+      ],
+      [
+       "$I_1$",
+       "transmitted ($\\text{W/m}^2$)"
+      ]
+     ],
+     "f": "I1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/polariser",
+     "crop": "8 6 584 330",
+     "f": false
+    }
+   ],
+   "notes": "Reason: every oscillation can be split into a component along the transmission axis and one perpendicular to it; on average half falls on each. A real film lets through slightly less than half."
+  },
+  {
+   "type": "teoria",
+   "id": "analysaattori",
+   "title": "Two polarisers",
+   "pen": false,
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A second polariser in the path of polarised light is called an **analyser**.",
+     "f": false
+    },
+    {
+     "p": "$\\theta = 0^\\circ$: all the light reaching it gets through."
+    },
+    {
+     "p": "$\\theta = 90^\\circ$ (**crossed**): no light gets through."
+    },
+    {
+     "p": "If the brightness changes as a film is turned, the light is polarised."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sheets",
+     "crop": "6 6 588 306",
+     "f": false
+    }
+   ],
+   "notes": "The angle θ is between the direction of polarisation of the light and the transmission axis of the analyser. The statements concern ideal films."
+  },
+  {
+   "type": "pohdi",
+   "id": "kolme",
+   "title": "A third film is added between crossed films. What happens?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Films $\\text{P}_1$ and $\\text{P}_3$ are crossed. $\\text{P}_2$ is pushed between them at $45^\\circ$.",
+     "f": false
+    },
+    {
+     "p": "**Light gets through again.** Why?"
+    , "f": "a"},
+    {
+     "p": "After $\\text{P}_2$ the light is polarised at $45^\\circ$."
+    },
+    {
+     "p": "It has a component also along the transmission axis of $\\text{P}_3$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/three",
+     "crop": "8 60 570 392",
+     "f": false
+    }
+   ],
+   "notes": "Have students predict before the reveal. Then test: return to the simulation, choose three polarisers, θ1 = 0°, θ2 = 45°, θ3 = 90°. 12.5 % of the lamp's light reaches the screen."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "malus",
+   "title": "Malus's law (extension)",
+   "pen": true,
+   "cols": "",
+   "left": [
+    {
+     "p": "The component $E_0\\cos\\theta$ of the electric field gets through.",
+     "f": false
+    },
+    {
+     "p": "Intensity is proportional to the square of the amplitude:"
+    },
+    {
+     "math": "I = I_0 \\cos^2\\theta",
+     "main": true
+    },
+    {"p": "$I_0$: incident **polarised** light", "f": "s"},
+    {"p": "$I$: transmitted light", "f": "s"},
+    {"p": "$\\theta$: angle between polarisation and transmission axis", "f": "s"},
+    {
+     "p": "$30^\\circ \\to 75\\,\\%$, $\\ 45^\\circ \\to 50\\,\\%$, $\\ 60^\\circ \\to 25\\,\\%$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy7-15/components",
+     "crop": "30 34 540 320",
+     "f": false
+    }
+   ],
+   "notes": "Unpolarised light is halved first; Malus's law applies only to the polarisers after that."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Two films in a row",
+   "box": "Example 1",
+   "pen": false,
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Unpolarised light has an intensity of $720\\,\\text{W/m}^2$. It passes through two ideal polarisers. The angle between the transmission axes is $30^\\circ$.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is the intensity after the first polariser?",
+     "f": false
+    },
+    {
+     "p": "**b)** And after the second?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex1",
+     "crop": "10 40 580 410",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Solution: two films",
+   "box": "Solution 1",
+   "pen": true,
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$I_0 = 720\\,\\text{W/m}^2$, $\\ \\theta = 30^\\circ$. Find $I_1$ and $I_2$.",
+     "f": false
+    },
+    {
+     "h": "a) Unpolarised light is halved"
+    },
+    {
+     "math": "I_1 = \\tfrac{1}{2} I_0 = \\tfrac{1}{2}\\cdot 720\\,\\text{W/m}^2 = {n:I1:3}\\,\\text{W/m}^2"
+    },
+    {
+     "h": "b) Malus's law for polarised light"
+    },
+    {
+     "math": "I_2 = I_1\\cos^2\\theta = \\tfrac{1}{2} I_0 \\cos^2\\theta",
+     "main": true
+    },
+    {
+     "math": "I_2 = {n:I1:3}\\,\\text{W/m}^2\\cdot \\cos^2 30^\\circ = {n:I2:3}\\,\\text{W/m}^2"
+    },
+    {
+     "answer": "$I_1 = {n:I1:3}\\,\\text{W/m}^2$ and $I_2 = {n:I2:3}\\,\\text{W/m}^2$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex1-solution",
+     "crop": "10 40 580 410",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: I2 is smaller than I1 but more than half of it, because the angle is below 45°. No unit conversions needed. The incident light in Malus's law is I1 here."
+  },
+  {
+   "type": "tilanne",
+   "id": "haikaisy",
+   "title": "Glare from the surface of a lake",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy7-15/glare",
+     "crop": "10 10 580 330",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lens",
+     "crop": "20 0 480 440"
+    },
+    {
+     "p": "The reflected light is **partially polarised** parallel to the surface. The glasses absorb this oscillation."
+    }
+   ],
+   "notes": "Dot = oscillation perpendicular to the paper, that is, parallel to the water surface. Light reflected from metal is not polarised in the same way."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "brewster",
+   "title": "Brewster's law (extension)",
+   "pen": true,
+   "cols": "",
+   "left": [
+    {
+     "p": "At **Brewster's angle** the reflected light is **completely** polarised, and $\\alpha_2 = 90^\\circ - \\alpha_\\text{B}$.",
+     "f": false
+    },
+    {
+     "math": "n_1\\sin\\alpha_\\text{B} = n_2\\sin\\alpha_2 = n_2\\cos\\alpha_\\text{B}"
+    },
+    {
+     "math": "\\tan\\alpha_\\text{B} = \\frac{n_2}{n_1}",
+     "main": true,
+     "f": "b"
+    },
+    {"p": "$n_1$: substance the light comes from", "f": "b"},
+    {"p": "$n_2$: substance the light refracts into", "f": "b"},
+    {
+     "p": "From air into water $\\alpha_\\text{B} = {n:brew-water:3}^\\circ$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/brewster",
+     "crop": "12 6 576 340",
+     "f": false
+    }
+   ],
+   "notes": "The reflected and refracted rays are perpendicular to each other. Angles are measured from the normal."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "Unknown plate",
+   "box": "Example 2",
+   "pen": false,
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Light goes from air into a transparent plate, and the reflected light is completely polarised. The refracted ray travels in the plate at $30.0^\\circ$ to the normal. The refractive index of air is $1.00$.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is the angle of incidence?",
+     "f": false
+    },
+    {
+     "p": "**b)** What is the refractive index of the plate?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex2",
+     "crop": "5 40 590 430",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Solution: unknown plate",
+   "box": "Solution 2",
+   "pen": false,
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$\\alpha_2 = 30.0^\\circ$, $\\ n_1 = 1.00$. Find $\\alpha_\\text{B}$ and $n_2$.",
+     "f": false
+    },
+    {
+     "h": "a) Reflected and refracted rays are perpendicular"
+    },
+    {
+     "math": "\\alpha_\\text{B} = 90^\\circ - \\alpha_2 = 90^\\circ - 30.0^\\circ = {n:aB:3}^\\circ"
+    },
+    {
+     "h": "b) Solve the refractive index from Brewster's law"
+    },
+    {
+     "math": "\\tan\\alpha_\\text{B} = \\frac{n_2}{n_1} \\;\\Rightarrow\\; n_2 = n_1\\tan\\alpha_\\text{B}",
+     "main": true
+    },
+    {
+     "math": "n_2 = 1.00\\cdot\\tan 60.0^\\circ \\approx {n:n2:3}"
+    },
+    {
+     "answer": "$\\alpha_\\text{B} = {n:aB:3}^\\circ$ and $n_2 \\approx {n:n2:3}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex2-solved",
+     "crop": "5 40 590 430"
+    }
+   ],
+   "notes": "Check with the law of refraction: 1.00 · sin 60.0° ≈ 1.73 · sin 30.0°. No unit conversions needed."
+  },
+  {
+   "type": "pohdi",
+   "id": "lasit",
+   "title": "A fisher tilts their head. What happens to the glare?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The transmission axis of polarised sunglasses is vertical. The fisher tilts their head sideways by $90^\\circ$.",
+     "f": false
+    },
+    {
+     "p": "**The glare returns.**",
+     "f": "k"
+    },
+    {
+     "p": "The transmission axis is now horizontal, so the horizontal oscillation of the reflected light gets through."
+    },
+    {
+     "p": "An ordinary dark lens dims all light in the same proportion."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/head",
+     "crop": "5 20 510 460",
+     "f": false
+    }
+   ],
+   "notes": "Return to the opening question. Dashed line = transmission axis."
+  }
+ ]
+}

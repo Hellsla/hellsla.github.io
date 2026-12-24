@@ -1,0 +1,99 @@
+{
+ "title": "Värähtely, aallot ja ääni",
+ "calc": {"T": "2*pi*sqrt(0.40/25)", "vm": "0.060*sqrt(25/0.40)", "w2": "25/0.40"},
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "kalvo/hero", "keys": ["Värähtelijät", "Aallot ja interferenssi", "Ääni"],
+   "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja pohdinta."},
+
+  {"type": "ennusta", "id": "ennuste", "title": "Taajuus kaksinkertaistetaan. Mitä aallolle käy?",
+   "left": [{"p": "Narua heiluttaa kone, ja narun kireys pysyy samana. Harmaa katkoviiva on alkuperäinen aalto.", "f": false},
+     {"options": [{"fig": "kalvo/opt-same"}, {"fig": "kalvo/opt-half", "right": true}, {"fig": "kalvo/opt-double"}], "f": false},
+     {"p": "**B:** nopeus määräytyy narusta, joten $v = f\\lambda$ antaa puolet lyhyemmän aallonpituuden."}],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta."},
+
+  {"type": "muistiinpano", "id": "varahtelija", "title": "Värähtelijät", "cols": "c46",
+   "left": [{"math": "f = \\frac{1}{T}", "main": true},
+     {"math": "T = 2\\pi\\sqrt{\\frac{m}{k}}, \\quad T = 2\\pi\\sqrt{\\frac{l}{g}}", "main": true, "f": "k"},
+     {"symbols": [["$m$", "massa ($\\text{kg}$)"], ["$k$", "jousivakio ($\\text{N/m}$)"], ["$l$", "heilurin pituus ($\\text{m}$)"]], "f": "k"},
+     {"p": "$A$ mitataan **tasapainoasemasta**, eikä $T$ riipu siitä (heilurilla pienillä heilahduksilla)."}],
+   "right": [{"fig": "kalvo/xt", "f": false, "crop": "0 0 600 350"}]},
+
+  {"type": "muistiinpano", "id": "aallot", "title": "Aalto ja interferenssi", "cols": "c46",
+   "left": [{"p": "Aalto kuljettaa **energiaa**, ei ainetta.", "f": false},
+     {"math": "v = f\\lambda", "main": true},
+     {"symbols": [["$v$", "aallon nopeus ($\\text{m/s}$), väliaine määrää"], ["$f$", "taajuus, lähde määrää"], ["$\\lambda$", "aallonpituus ($\\text{m}$)"]]},
+     {"h": "Kaksi lähdettä samassa vaiheessa"},
+     {"math": "\\Delta s = n\\lambda \\ \\text{(vahvistuu)}, \\ n = 0, 1, 2, \\ldots", "f": "k"},
+     {"math": "\\Delta s = (n + \\tfrac{1}{2})\\lambda \\ \\text{(heikkenee)}", "f": "k"}],
+   "right": [{"fig": "kalvo/interf", "f": false}]},
+
+  {"type": "teoria", "id": "seisova", "title": "Seisova aalto", "cols": "c46",
+   "left": [{"p": "Solmujen väli on $\\tfrac{\\lambda}{2}$. Päät ratkaisevat, mitkä taajuudet soivat.", "f": false},
+     {"h": "Kieli ja avoin putki"},
+     {"math": "f_n = n\\,\\frac{v}{2L}, \\quad n = 1, 2, 3, \\ldots", "main": true},
+     {"h": "Toisesta päästä suljettu putki"},
+     {"math": "f_n = n\\,\\frac{v}{4L}, \\quad n = 1, 3, 5, \\ldots", "main": true}],
+   "right": [{"fig": "kalvo/seisova", "f": false}]},
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Missä ovat solmut ja kuvut?", "sim": "fy5-13", "poster": "kalvo/hero", "notes": "Aseta ensin $f = 100\\,\\text{Hz}$ ($f_1$). Kysy, millä taajuudella seuraava seisova aalto syntyy ($200\\,\\text{Hz}$). Vaihda sitten tilanne putkeen."},
+
+  {"type": "teoria", "id": "aani", "title": "Ääni: voimakkuus ja Doppler", "cols": "c46",
+   "left": [{"p": "Ääni on **pitkittäinen paineaalto**.", "f": false},
+     {"math": "L = 10\\lg\\left(\\frac{I}{I_0}\\right)\\text{dB}, \\quad I = \\frac{P}{A}", "main": true},
+     {"p": "Pistelähde: $A = 4\\pi r^2$. Kaksi yhtä voimakasta riippumatonta lähdettä: noin $+3\\,\\text{dB}$."},
+     {"p": "Liikkuva lähde tai kuulija: kuultu taajuus poikkeaa lähteen taajuudesta, kun etäisyys muuttuu."},
+     {"math": "f = f_0\\,\\frac{v}{v \\mp v_\\text{L}}", "f": "d"},
+     {"p": "Ylämerkki, kun lähde lähestyy.", "f": "d"}],
+   "right": [{"fig": "kalvo/doppler", "f": false}]},
+
+  {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
+   "left": [{"fig": "kalvo/tunnista", "f": false}],
+   "notes": "Kysy ensin luokalta: mikä tehtävän sana tai kuva kertoo mallin?"},
+
+  {"type": "pohdi", "id": "virhe-kuvaaja", "title": "Virhe 1: kumpi kuvaaja on kyseessä?", "cols": "c46",
+   "left": [{"p": "Kuvaajat näyttävät samalta. Mitä voit lukea kummastakin?", "f": false},
+     {"p": "**Vaaka-akseli $t$:** huippujen väli on jaksonaika $T$.", "f": "x"},
+     {"p": "**Vaaka-akseli $x$:** huippujen väli on aallonpituus $\\lambda$."},
+     {"p": "Lue aina ensin akselin nimi."}],
+   "right": [{"fig": "kalvo/kuvaajat", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-taajuus", "title": "Virhe 2: mikä muuttuu rajapinnalla?", "cols": "c46",
+   "left": [{"p": "Ääni siirtyy ilmasta veteen. Mikä muuttuu: $f$, $v$ vai $\\lambda$?", "f": false},
+     {"p": "**Nopeus ja aallonpituus muuttuvat**, taajuus säilyy, koska lähde määrää sen.", "f": "x"},
+     {"p": "Vedessä ääni etenee nopeammin, joten $\\lambda = \\tfrac{v}{f}$ kasvaa."}],
+   "right": [{"fig": "kalvo/aineet", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-kaiku", "title": "Virhe 3: kuinka kaukana kallio on?", "cols": "c46",
+   "left": [{"p": "Huuto ja kaiku erottaa aika $t$. Kuinka kaukana kallio on?", "f": false},
+     {"math": "d = \\frac{vt}{2}", "main": true, "f": "x"},
+     {"p": "Ääni kulkee **sinne ja takaisin**, siis matkan $2d$."}],
+   "right": [{"fig": "kalvo/kaiku-q", "f": false}]},
+
+  {"type": "esimerkki", "id": "esim", "title": "Vaunu jousessa", "cols": "c46",
+   "left": [{"p": "Vaunu ($0{,}40\\,\\text{kg}$) on kiinnitetty jousella ($k = 25\\,\\text{N/m}$) seinään. Se vedetään $6{,}0\\,\\text{cm}$ tasapainoasemasta ja päästetään irti. Alusta on kitkaton.", "f": false},
+     {"p": "**a)** Kuinka pitkä on jaksonaika?", "f": false},
+     {"p": "**b)** Kuinka suuri on vaunun suurin nopeus?", "f": false}],
+   "right": [{"fig": "kalvo/jousi", "f": false}]},
+
+  {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Ratkaisu: vaunu jousessa", "cols": "c64",
+   "left": [{"h": "a) Jousivärähtelijän jaksonaika"},
+     {"math": "T = 2\\pi\\sqrt{\\frac{m}{k}} = 2\\pi\\sqrt{\\frac{0{,}40\\,\\text{kg}}{25\\,\\text{N/m}}} \\approx {n:T:2}\\,\\text{s}"},
+     {"h": "b) Energia säilyy: jousienergia muuttuu liike-energiaksi"},
+     {"math": "\\tfrac{1}{2}kA^2 = \\tfrac{1}{2}mv^2 \\ \\Rightarrow \\ v = A\\sqrt{\\frac{k}{m}}", "main": true},
+     {"math": "v = 0{,}060\\,\\text{m}\\cdot\\sqrt{\\frac{25\\,\\text{N/m}}{0{,}40\\,\\text{kg}}} \\approx {n:vm:2}\\,\\text{m/s}"},
+     {"answer": "$T \\approx {n:T:2}\\,\\text{s}$ ja $v \\approx {n:vm:2}\\,\\text{m/s}$"}],
+   "right": [{"fig": "kalvo/jousi", "f": false}],
+   "notes": "Suurin nopeus on tasapainoasemassa, missä koko värähtelyenergia on liike-energiaa."},
+
+  {"type": "pohdi", "id": "putki", "title": "Mitä täyttyvän koeputken sävelelle käy?", "cols": "c46",
+   "left": [{"p": "Koeputken suulle puhalletaan. Kun vettä lisätään, sävel muuttuu. Kumpaan suuntaan ja miksi?", "f": false},
+     {"p": "**Sävel nousee.** Ilmapatsas lyhenee, joten siihen mahtuu lyhyempi aalto.", "f": "x"},
+     {"p": "Koeputki on likimain toisesta päästä suljettu putki: $f_1 = \\tfrac{v}{4L}$, joten $L$ pienenee ja $f_1$ kasvaa."}],
+   "right": [{"fig": "kalvo/putket", "f": false}],
+   "notes": "Malli on likimääräinen: putken pään korjausta ei oteta huomioon."},
+
+  {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
+   "left": [{"list": ["**Lähde** määrää taajuuden, **väliaine** nopeuden.", "$v = f\\lambda$ pätee kaikille aalloille.", "Matkaero ratkaisee interferenssin.", "Seisovassa aallossa päiden ehdot ensin.", "Kaiussa matka on $2d$."]}],
+   "right": [{"fig": "kalvo/kaiku", "f": false}]}
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "title": "Road safety: braking, seat belts and airbags",
+ "calc": {},
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY4 · chapter 11",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Stopping distance** $s_\\text{stop} = s_\\text{r} + s_\\text{b}$",
+    "The car is slowed by the **friction** of the road",
+    "The **seat belt** lengthens the collision time"
+   ],
+   "notes": "Ask first: what happens after the driver notices danger? Reveal the parts of the picture one at a time."
+  },
+  {
+   "type": "kokeile",
+   "id": "simu",
+   "box": "Try it",
+   "title": "Will the car stop in time?",
+   "poster": "kalvo/start",
+   "notes": "First choose Ahead: obstacle 25 m. Start. Ask: where does the braking begin? What does the area of the (t, v) graph tell?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "The speed doubles. What about the braking distance?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The speed is $50\\,\\text{km/h}$ or $100\\,\\text{km/h}$. A horizontal road and the same deceleration, air resistance neglected.",
+     "f": false
+    },
+    {
+     "list": [
+      "**A:** it does not change",
+      "**B:** $2$ times as long",
+      "**C:** $4$ times as long",
+      "**D:** $8$ times as long"
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** stopping takes $2$ times as long, and during that time the car moves $2$ times as fast."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/speeds",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses and justifies to a partner before the reveal."
+  },
+  {
+   "type": "kokeile",
+   "id": "testaa",
+   "box": "Try it",
+   "title": "Test: 50 km/h and 100 km/h",
+   "poster": "kalvo/start",
+   "notes": "Dry road, reaction time 1.0 s, no obstacle. Change only the speed and compare the reaction distance and the braking distance. Extra test: obstacle at 25 m, 50 and 60 km/h."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "matkat",
+   "box": "Notes",
+   "title": "Stopping distance",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Reaction time** $t_\\text{r}$: the time before braking begins, about $1\\,\\text{s}$.",
+     "f": false
+    },
+    {
+     "p": "**Reaction distance** $s_\\text{r}$: the speed stays the same."
+    },
+    {
+     "p": "**Braking distance** $s_\\text{b}$: the car slows down and stops."
+    },
+    {
+     "math": "s_\\text{stop} = s_\\text{r} + s_\\text{b}",
+     "main": true
+    },
+    {
+     "p": "$s_\\text{stop}$: **stopping distance**"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stop",
+     "f": false
+    }
+   ],
+   "notes": "Ask: what makes the reaction time longer? (Fatigue, alcohol, a phone.)"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "box": "Notes",
+   "title": "The stopping distance formula",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "s_\\text{r} = \\qv{v_0}\\,t_\\text{r}",
+     "f": false
+    },
+    {
+     "math": "s_\\text{b} = \\frac{\\qv{v_0}^2}{2\\qa{a}}"
+    },
+    {
+     "math": "s_\\text{stop} = \\qv{v_0}\\,t_\\text{r} + \\frac{\\qv{v_0}^2}{2\\qa{a}}",
+     "main": true
+    },
+    {
+     "p": "$\\qv{v_0}$: initial speed ($\\text{m/s}$), $\\qa{a}$: deceleration"
+    },
+    {
+     "p": "Assumptions: horizontal road, constant deceleration, air resistance neglected."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tv",
+     "f": false
+    }
+   ],
+   "notes": "Areas: the rectangle is the reaction distance, the triangle the braking distance. The braking time is v0 divided by the deceleration."
+  },
+  {
+   "type": "tilanne",
+   "id": "nopeus",
+   "title": "The distances to scale",
+   "box": "Situation",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/scale",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The reaction distance **doubles**."
+    },
+    {
+     "p": "The braking distance **quadruples**."
+    },
+    {
+     "p": "$t_\\text{r} = 1.0\\,\\text{s}$, $\\qa{a} = 9.0\\,\\text{m/s}^2$, horizontal road, air resistance neglected. The cars are not to scale.",
+     "f": false
+    }
+   ],
+   "notes": "Theory slide. Ask: how many times longer does the stopping distance become? (Almost three times.)"
+  },
+  {
+   "type": "tilanne",
+   "id": "kitka",
+   "title": "The road stops the car by friction",
+   "box": "Situation",
+   "left": [
+    {
+     "fig": "kalvo/brake",
+     "f": false
+    },
+    {
+     "p": "On a horizontal road friction is the only horizontal force, when air resistance is neglected."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/brake-fbd", "crop": "60 42 440 370"
+    },
+    {
+     "p": "When braking as hard as the grip allows:",
+     "f": "k"
+    },
+    {
+     "math": "\\mu m g = m\\qa{a} \\;\\Rightarrow\\; \\qa{a} = \\mu g",
+     "f": "k"
+    },
+    {
+     "p": "$\\mu$: coefficient of friction between the tyres and the road",
+     "f": "k"
+    }
+   ],
+   "notes": "Theory slide. The coefficient of friction μ applies when braking as hard as the grip allows. Ask: why is the braking distance longer on ice?"
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "A glance at the phone",
+   "box": "Worked example",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A car is driving on a dry, horizontal road at $80\\,\\text{km/h}$. The driver's reaction time is $2.0\\,\\text{s}$ and the deceleration of the car is $9.0\\,\\text{m/s}^2$. Air resistance is neglected.",
+     "f": false
+    },
+    {
+     "p": "**a)** How long is the reaction distance?",
+     "f": false
+    },
+    {
+     "p": "**b)** How long is the stopping distance?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/phone",
+     "f": false
+    }
+   ],
+   "notes": "Give 5 minutes to work on their own. First the unit conversion, then the symbolic formulas."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Solution: a glance at the phone",
+   "box": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$\\qv{v_0} = 80\\,\\text{km/h} = \\dfrac{80}{3.6}\\,\\text{m/s} \\approx {n:ex-v:4}\\,\\text{m/s}$",
+     "f": false
+    },
+    {
+     "h": "a) The speed is constant during the reaction time",
+     "f": "a"
+    },
+    {
+     "math": "s_\\text{r} = \\qv{v_0}\\,t_\\text{r} = {n:ex-v:4}\\,\\text{m/s} \\cdot 2.0\\,\\text{s} \\approx {n:ex-sr:2}\\,\\text{m}"
+    },
+    {
+     "h": "b) Constant deceleration, air resistance neglected"
+    },
+    {
+     "math": "s_\\text{stop} = s_\\text{r} + s_\\text{b} = \\qv{v_0}\\,t_\\text{r} + \\frac{\\qv{v_0}^2}{2\\qa{a}}",
+     "main": true
+    },
+    {
+     "math": "s_\\text{stop} = {n:ex-sr:4}\\,\\text{m} + \\frac{({n:ex-v:4}\\,\\text{m/s})^2}{2 \\cdot 9.0\\,\\text{m/s}^2}"
+    },
+    {
+     "math": "s_\\text{stop} = {n:ex-sr:4}\\,\\text{m} + {n:ex-sj:4}\\,\\text{m}"
+    },
+    {
+     "answer": "$s_\\text{r} \\approx {n:ex-sr:2}\\,\\text{m}$, $s_\\text{stop} \\approx {n:ex-sp:2}\\,\\text{m}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/phone-dims",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: with a reaction time of 1.0 s the stopping distance would be about 50 m. The phone adds about 22 m, although the braking distance is the same."
+  },
+  {
+   "type": "pohdi",
+   "id": "renkaat",
+   "box": "Think about it",
+   "title": "Is the stopping distance halved?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Tyres with better grip **halve the braking distance**. The speed and the reaction time stay the same, the road is horizontal and air resistance is neglected.",
+     "f": false
+    },
+    {
+     "p": "**It is not halved.** The tyres do not change the reaction distance $\\qv{v_0}\\,t_\\text{r}$.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tyres",
+     "f": false
+    }
+   ],
+   "notes": "The students first answer to a partner. Ask at the end: what would shorten the reaction distance?"
+  },
+  {
+   "type": "pohdi",
+   "id": "vyoton",
+   "box": "Think about it",
+   "title": "Why does a passenger without a belt keep moving forward?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The car has hit a wall and is slowing down.",
+     "f": false
+    },
+    {
+     "p": "No force is yet slowing down the unbelted passenger: **Newton's first law**."
+    },
+    {
+     "p": "They stop only when they hit the interior of the car, within hundredths of a second."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/crash",
+     "f": false
+    }
+   ],
+   "notes": "Ask: does something push the passenger forward? (No.)"
+  },
+  {
+   "type": "tilanne",
+   "id": "aika",
+   "title": "Same change in speed, different collision time",
+   "box": "Situation",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/vt",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "With a belt the passenger slows down with the crumpling front of the car."
+    },
+    {
+     "p": "The change in speed is the **same**, the **collision time** $\\Delta t$ is different."
+    },
+    {
+     "p": "Rounded example values.",
+     "f": false
+    }
+   ],
+   "notes": "Theory slide. Read from the graph: when does each one start to slow down, and how long does it take?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "voima",
+   "box": "Notes",
+   "title": "Longer time, smaller force",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "When the same passenger stops from the same speed, **the change in momentum is the same** with and without a belt.",
+     "f": false
+    },
+    {
+     "math": "F_\\text{avg} = \\frac{m\\,\\Delta v}{\\Delta t}",
+     "main": true
+    },
+    {
+     "p": "$F_\\text{avg}$: average force, $\\Delta t$: collision time"
+    },
+    {
+     "p": "The **seat belt** and the **airbag** lengthen the time $\\Delta t$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/Ft",
+     "f": false
+    }
+   ],
+   "notes": "Example values 75 kg and 50 km/h: change in momentum about 1040 kg·m/s. The areas are equal. The greatest force is larger than the average."
+  },
+  {
+   "type": "pohdi",
+   "id": "tyyny",
+   "box": "Think about it",
+   "title": "Can an airbag replace the seat belt?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**No.** The belt holds the passenger in place, and the airbag works together with the belt."
+    },
+    {
+     "p": "The airbag lengthens the stopping time of the head and upper body."
+    },
+    {
+     "p": "It spreads the force over a **large area**, so the pressure on the body is smaller."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/airbag",
+     "f": false
+    }
+   ],
+   "notes": "To finish: explain to your partner, using momentum, why the belt protects."
+  }
+ ]
+}

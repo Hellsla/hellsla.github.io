@@ -1,0 +1,148 @@
+{
+  "id": "fy8-12",
+  "title": "Ionisoiva säteily ja elimistö",
+  "calc": {"bet": "0.5**(100/39)", "betp": "100*0.5**(100/39)"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · luku 12", "fig": "kalvo/title",
+     "keys": ["**Ionisaatio**: elektroni irtoaa atomista", "**Läpäisykyky**: mikä pysäyttää säteilyn?", "**Puoliintumispaksuus** $d_{1/2}$"],
+     "notes": "Paljasta nuolet yksi kerrallaan. Älä vielä kerro, mikä läpäisee esteen."},
+
+    {"type": "pohdi", "id": "miksi", "title": "Paperi pysäyttää alfasäteilyn. Miksi radon on silti haitallista?",
+     "left": [
+       {"p": "Radon hajoaa lähettäen **alfasäteilyä**.", "f": false},
+       {"p": "Hengitysilman radon on Suomessa merkittävin säteilyn lähde, jolle ihmiset altistuvat.", "f": false},
+       {"p": "Säteilyä ei näe, kuule eikä tunne. Mittari havaitsee sen.", "f": false}
+     ],
+     "right": [{"img": "pics/fy8/dosimeter-chernobyl.webp", "alt": "Käsi pitää keltaista taskukokoista säteilymittaria.", "f": false}, {"p": "Kuva: säteilymittari Tšernobylin alueella.", "f": false}],
+     "notes": "Kerää arvaukset taululle. Kysymykseen palataan tunnin lopussa."},
+
+    {"type": "pohdi", "id": "valo", "title": "Kirkas lamppu vai röntgenfotoni: kumpi ionisoi vettä?", "cols": "c46",
+     "left": [
+       {"p": "Lamppu lähettää **vain näkyvää valoa**.", "f": false},
+       {"p": "Yksi röntgenfotoni riittää: $60\\,\\text{keV} > 12{,}6\\,\\text{eV}$.", "f": "out"},
+       {"p": "Näkyvän valon fotoni ei riitä, vaikka fotoneja olisi kuinka paljon.", "f": "out"}
+     ],
+     "right": [{"fig": "kalvo/lamp", "f": false}],
+     "notes": "Ratkaisee yhden fotonin energia $E = hf$, ei säteilyn kokonaisteho. Napsautus näyttää irtoavan elektronin."},
+
+    {"type": "muistiinpano", "id": "maaritelma", "title": "Ionisoiva säteily", "cols": "c46",
+     "left": [
+       {"p": "Säteily on **ionisoivaa**, kun sen yksittäinen hiukkanen tai fotoni pystyy irrottamaan elektronin atomista tai molekyylistä.", "f": false},
+       {"p": "Syntyy **ionipari**: positiivinen ioni ja vapaa elektroni."},
+       {"p": "Ilmassa yksi ionipari vie keskimäärin energian $W \\approx 34\\,\\text{eV}$. Kun hiukkasen koko liike-energia $E$ siirtyy aineeseen, ioniparien määrä on", "f": "w"},
+       {"math": "n_\\text{i} = \\frac{E}{W}", "f": "w"}
+     ],
+     "right": [{"fig": "kalvo/energy", "crop": "8 8 591 274", "f": false}]},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Mikä läpäisee $5\\,\\text{mm}$ alumiinia?", "box": "Ennusta",
+     "left": [
+       {"p": "Ilman levyä GM-mittari laskee jokaisesta lähteestä suunnilleen yhtä monta pulssia.", "f": false},
+       {"options": [{"fig": "kalvo/opt-all"}, {"fig": "kalvo/opt-bg"}, {"fig": "kalvo/opt-g", "right": true}, {"fig": "kalvo/opt-none"}], "f": false},
+       {"p": "**C:** vain gammasäteilyn pulsseja on selvästi taustaa enemmän."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee. Testataan seuraavaksi simulaatiolla."},
+
+    {"type": "kokeile", "id": "sim", "title": "Mikä este pysäyttää minkin säteilyn?", "poster": "fy8-12/lapaisy",
+     "notes": "Aseta Este: alumiini, Levyjä 5. Vaihda vain lähdettä ja paina Mittaa. Sitten Este: paperi, Levyjä 1. Tausta: valitse Ei lähdettä. Pudotusvalikon teksti voi katketa (pohjan tunnettu asia). Lukemat ovat mallin arvoja, eivät mittauksia. Alfalähteen $9$ pulssia alumiinin takana on taustan satunnaisvaihtelua (tausta keskimäärin $4$)."},
+
+    {"type": "muistiinpano", "id": "lapaisy", "title": "Ionisaatio ja läpäisykyky", "cols": "c46",
+     "left": [
+       {"p": "**Mitä tiheämmin säteily ionisoi, sitä nopeammin se luovuttaa energiansa ja sitä ohuempi kerros sen pysäyttää.**", "f": false},
+       {"p": "$\\alpha$: pysähtyy paperiin."},
+       {"p": "$\\beta$: pysähtyy muutamaan millimetriin alumiinia."},
+       {"p": "$\\gamma$: vaimenee lyijyssä ja betonissa, mutta sillä ei ole kantamaa."}
+     ],
+     "right": [{"fig": "kalvo/tracks", "f": false}],
+     "notes": "Alfahiukkanen on raskas ja kaksinkertaisesti varattu. Gammafotoni on neutraali: vasta sen irrottama nopea elektroni ionisoi ympäristöään."},
+
+    {"type": "tilanne", "id": "sisalla", "title": "Alfasäteilijä iholla vai keuhkoissa?", "cols": "c46",
+     "left": [
+       {"p": "Missä alfahiukkasten energia päätyy?", "f": false},
+       {"p": "**Iholla:** alfasäteily ei läpäise ihon kuollutta pintakerrosta: lähes vaaratonta.", "f": "t"},
+       {"p": "**Hengitettynä, nieltynä tai haavassa:** koko energia muutamaan elävään solukerrokseen.", "f": "t"}
+     ],
+     "right": [{"fig": "kalvo/skin", "f": false}],
+     "notes": "Kuva ei ole mittakaavassa. Suomessa tärkein tällainen lähde on sisäilman radon, jonka hajoamistuotteet jäävät keuhkoihin. Tiheä rata voi katkaista DNA:n molemmat juosteet lähekkäin. Kokonaisriski riippuu myös aktiivisuudesta, määrästä, kertymispaikasta, poistumisesta ja puoliintumisajasta."},
+
+    {"type": "ennusta", "id": "ennuste2", "title": "Kaksi lyijylevyä: mitä pääsee läpi?", "box": "Ennusta", "cols": "c46",
+     "left": [
+       {"p": "Kumpikin levy on **puoliintumispaksuuden** paksuinen: yksi levy päästää läpi puolet gammasäteilystä (kapea säde).", "f": false},
+       {"p": "**A)** ei mitään", "f": false},
+       {"p": "**B)** noin neljäsosa", "f": false},
+       {"p": "**C)** noin puolet", "f": false},
+       {"answer": "**B.** Toinen levy puolittaa sen, mikä pääsi ensimmäisen läpi.", "f": "ans"}
+     ],
+     "right": [{"fig": "kalvo/layers", "f": false}],
+     "notes": "Kuvan fotonimäärät ovat keskimääräisiä. Testaa simulaatiossa: Lähde gamma, Este lyijy, Levyjä 0, 5 ja 10; vähennä tausta. Huom. $5$ ja $10\\,\\text{mm}$ eivät ole tasan yksi ja kaksi puoliintumispaksuutta ($5{,}5\\,\\text{mm}$): malli antaa nettona noin $0{,}56$ ja $0{,}29$, ei $0{,}50$ ja $0{,}25$."},
+
+    {"type": "muistiinpano", "id": "vaimeneminen", "title": "Gammasäteilyn vaimeneminen", "cols": "c46",
+     "left": [
+       {"p": "**Puoliintumispaksuus** $d_{1/2}$: kerros, joka päästää läpi puolet.", "f": false},
+       {"math": "I = I_0 \\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}", "main": true},
+       {"symbols": [["$I_0$", "intensiteetti ilman estettä"], ["$I$", "intensiteetti esteen takana"], ["$d$", "esteen paksuus"]]},
+       {"p": "Vain fotonisäteilylle; kapea säde. $I$:n tilalle käy nettopulssimäärä."},
+       {"p": "Kuvaaja: Cs-137, $662\\,\\text{keV}$.", "f": false}
+     ],
+     "right": [{"fig": "kalvo/decay", "f": false}],
+     "notes": "Sama voidaan kirjoittaa $I = I_0 e^{-\\mu d}$, missä $\\mu = \\tfrac{\\ln 2}{d_{1/2}}$. Nettopulssimäärä: taustasäteily vähennetty."},
+
+    {"type": "pohdi", "id": "aineet", "title": "Miksi juuri lyijyä?", "cols": "c46",
+     "left": [
+       {"p": "Vertaa pylväitä. Miksi lyijyä tarvitaan niin vähän?", "f": false},
+       {"p": "Suuri **tiheys** ja suuri **järjestysluku**."},
+       {"p": "Käyvätkö samat arvot röntgensäteilylle?"},
+       {"p": "Eivät: $d_{1/2}$ riippuu myös säteilyn **energiasta**."}
+     ],
+     "right": [{"fig": "kalvo/bars", "crop": "0 0 608 440", "f": false}]},
+
+    {"type": "esimerkki", "id": "esim", "title": "Suoja cesium-137-lähteelle", "box": "Esimerkki", "cols": "c46",
+     "left": [
+       {"p": "Puoliintumispaksuus on lyijyssä $5{,}5\\,\\text{mm}$ ja betonissa $39\\,\\text{mm}$ (kapea säde).", "f": false},
+       {"p": "**a)** Kuinka paksu lyijykerros vaimentaa gammasäteilyn intensiteetin $5{,}0\\,\\%$:iin?", "f": false},
+       {"p": "**b)** Kuinka monta prosenttia säteilystä läpäisee $100\\,\\text{mm}$ betonia?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/walls", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: suoja", "box": "Ratkaisu",
+     "left": [
+       {"h": "a) $I : I_0 = 0{,}050$; ratkaistaan $d$"},
+       {"math": "I = I_0 \\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}} \\Rightarrow d = d_{1/2}\\,\\frac{\\ln (I_0 : I)}{\\ln 2}"},
+       {"math": "d = 5{,}5\\,\\text{mm} \\cdot \\frac{\\ln 20}{\\ln 2} \\approx {n:ex-d:2}\\,\\text{mm}"},
+       {"h": "b) Osuus esteen takana"},
+       {"math": "\\frac{I}{I_0} = \\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}} = \\left(\\tfrac{1}{2}\\right)^{100\\,\\text{mm}/39\\,\\text{mm}} \\approx {n:bet:2}"},
+       {"answer": "a) ${n:ex-d:2}\\,\\text{mm}$ lyijyä, b) noin ${n:betp:2}\\,\\%$"}
+     ],
+     "right": [{"fig": "kalvo/walls", "f": false}],
+     "notes": "Järkevyys: a) neljä puoliintumispaksuutta päästäisi läpi $6{,}25\\,\\%$ ja viisi noin $3{,}1\\,\\%$. b) $100\\,\\text{mm}$ on kahden ($25\\,\\%$) ja kolmen ($12{,}5\\,\\%$) puoliintumispaksuuden välissä. Leveässä säteessä todellinen suoja päästää läpi enemmän kuin yhtälö antaa."},
+
+    {"type": "tilanne", "id": "gm", "title": "GM-putki laskee tapahtumia", "cols": "c46",
+     "left": [
+       {"p": "Ionisaatio → **elektronivyöry** → virtapulssi.", "f": false},
+       {"p": "Pulssit ovat yhtä suuria: mittari **ei kerro säteilylajia**.", "f": false},
+       {"p": "Miten lajia voi silti arvioida?", "f": false},
+       {"p": "Esteillä, kun mittari ja mittausjärjestely sopivat tarkoitukseen. Pelkkä pulssimäärä ei osoita lajia varmasti."}
+     ],
+     "right": [{"fig": "kalvo/tube", "f": false}],
+     "notes": "Taustasäteily (maaperä, rakennusmateriaalit, ilman radon, avaruus) mitataan erikseen ja vähennetään."},
+
+    {"type": "pohdi", "id": "steril", "title": "Muuttuuko säteilytetty ruisku radioaktiiviseksi?", "cols": "c46",
+     "left": [
+       {"p": "Sairaalatarvikkeet steriloidaan gammasäteilyllä.", "f": false},
+       {"p": "**Ei.** Gamma-, röntgen- tai elektronisäteily, jonka energia on alle noin $10\\,\\text{MeV}$, vain ionisoi atomeja tai siirtää niille energiaa."},
+       {"p": "Energia ei riitä muuttamaan ytimiä."},
+       {"p": "Ainetta tekee radioaktiiviseksi lähinnä **neutronisäteily**."}
+     ],
+     "right": [{"fig": "kalvo/steril", "f": false}],
+     "notes": "Haitallista on, että radioaktiivista ainetta joutuu iholle tai elimistöön, ei se, että esine on ollut säteilyssä."},
+
+    {"type": "pohdi", "id": "lopuksi", "title": "Palataan alkuun", "cols": "c46",
+     "left": [
+       {"p": "**1.** Miksi paperiin pysähtyvä alfasäteily on vaarallista keuhkoissa?", "f": false},
+       {"p": "Koko energia jää muutaman solun matkalle: ionisaatiot ovat tiheässä."},
+       {"p": "**2.** Miksi ohut levy ei riitä gammasäteilyä vastaan?", "f": false},
+       {"p": "Gammafotoni vuorovaikuttaa harvoin: ohut levy vaimentaa vain **osan** säteilystä, eikä kantamaa ole."}
+     ],
+     "right": [{"fig": "fy8-12/lapaisy", "f": false}],
+     "notes": "Pyydä opiskelijoita vastaamaan ensin parille."}
+  ]
+}

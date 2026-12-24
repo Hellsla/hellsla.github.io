@@ -1,0 +1,15 @@
+{
+ "Kaavakuva: kaiuttimesta leviää ääniaaltoja, ja desibelimittari seisoo jalustalla niiden edessä.": "Schematic: sound waves spread from a loudspeaker, and a decibel meter stands on a stand in front of them.",
+ "Desibelimittarin näytössä lukema 45 desibeliä.": "The display of the decibel meter reads 45 decibels.",
+ "Desibelimittarin näytössä lukema 22 desibeliä.": "The display of the decibel meter reads 22 decibels.",
+ "Desibelimittarin näytössä lukema 84 desibeliä.": "The display of the decibel meter reads 84 decibels.",
+ "Desibelimittarin näytössä lukema 90 desibeliä.": "The display of the decibel meter reads 90 decibels.",
+ "Kaavakuva: kun intensiteetti I kymmenkertaistuu arvoon 10 I, intensiteettitaso L kasvaa arvoon L plus 10 desibeliä.": "Schematic: when the intensity I increases tenfold to 10 I, the intensity level L rises to L plus 10 decibels.",
+ "Kaksi samanlaista konetta käy vierekkäin ja desibelimittari mittaa niiden ääntä; toinen kone sammutetaan.": "Two identical machines run side by side and a decibel meter measures their sound; one machine is switched off.",
+ "Kaavakuva: sisätilassa mittarille tulee ääntä suoraan kaiuttimesta ja lisäksi seinästä heijastuneena.": "Schematic: indoors the meter receives sound directly from the loudspeaker and also reflected from the wall.",
+ "suora": "direct",
+ "heijastunut": "reflected",
+ "Ulkoilmakonsertti: desibelimittari näyttää 96 desibeliä 10 metrin päässä kaiutintornista. Ei mittakaavassa.": "Open-air concert: a decibel meter reads 96 decibels 10 metres from a loudspeaker tower. Not to scale.",
+ "ei mittakaavassa": "not to scale",
+ "Puhallin, yksinään 76 desibeliä, ja pumppu, yksinään 71 desibeliä, käyvät vierekkäin; desibelimittari mittaa niiden yhteistä ääntä.": "A fan, 76 decibels alone, and a pump, 71 decibels alone, run side by side; a decibel meter measures their combined sound."
+}

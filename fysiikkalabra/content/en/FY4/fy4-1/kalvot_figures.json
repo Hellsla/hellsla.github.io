@@ -1,0 +1,15 @@
+{
+ "Kärry x-akselilla ja sen paikan ja ajan kuvaaja: suora, jonka kulmakerroin on nopeus.": "A cart on the x-axis and its position–time graph: a straight line whose slope is the velocity.",
+ "(t,x)-kuvaaja kahdesta tasaisesta liikkeestä: A lähtee paikasta 12 metriä ja nousee loivasti, B lähtee origosta ja nousee jyrkemmin. Suorat leikkaavat.": "(t,x) graph of two uniform motions: A starts at the position 12 metres and rises gently, B starts at the origin and rises more steeply. The lines cross.",
+ "Kaksi suoraa origosta: B:n suora nousee loivemmin kuin A:n.": "Two lines from the origin: B's line rises less steeply than A's.",
+ "Kaksi suoraa origosta: B:n suora nousee jyrkemmin kuin A:n.": "Two lines from the origin: B's line rises more steeply than A's.",
+ "A:n ja B:n suorat ovat päällekkäin.": "The lines of A and B coincide.",
+ "Kaksi yhtä jyrkkää suoraa origosta: B:n suora ulottuu ylemmäs kuin A:n.": "Two equally steep lines from the origin: B's line reaches higher than A's.",
+ "Kaksi autoa samalla x-akselilla: toinen ajaa positiiviseen suuntaan nopeudella 2 metriä sekunnissa, toinen negatiiviseen suuntaan nopeudella 3 metriä sekunnissa. Jälkimmäisen nopeusnuoli on pidempi.": "Two cars on the same x-axis: one drives in the positive direction at 2 metres per second, the other in the negative direction at 3 metres per second. The velocity arrow of the second is longer.",
+ "(t,x)-kuvaaja: kärryn A paikka kasvaa tasaisesti 20 metriin, kärry E ajaa 8 metriin, seisoo ja palaa lähtöpaikkaan.": "(t,x) graph: the position of cart A increases uniformly to 20 metres, cart E drives to 8 metres, stands still and returns to the starting point.",
+ "(t,x)-kuvaaja koiran liikkeestä: paikka kasvaa 2 metristä 12 metriin ajassa 0–5 sekuntia, pysyy 12 metrissä hetkeen 8 sekuntia ja pienenee 4 metriin hetkeen 12 sekuntia.": "(t,x) graph of the dog's motion: the position increases from 2 metres to 12 metres between 0 and 5 seconds, stays at 12 metres until 8 seconds and decreases to 4 metres by 12 seconds.",
+ "Ylhäällä laskeva paikan ja ajan kuvaaja. Alhaalla auto ajaa vaakasuoralla tiellä negatiiviseen suuntaan.": "At the top a falling position–time graph. At the bottom a car drives along a level road in the negative direction.",
+ "(t,x)-kuvaaja hölkkääjän liikkeestä: suora paikasta 20 metriä hetkellä 0 paikkaan 120 metriä hetkellä 40 sekuntia.": "(t,x) graph of the jogger's motion: a straight line from the position 20 metres at time 0 to the position 120 metres at 40 seconds.",
+ "(t,x)-kuvaaja: suora paikasta 20 metriä hetkellä 0 paikkaan 120 metriä hetkellä 40 sekuntia.": "(t,x) graph: a straight line from the position 20 metres at time 0 to the position 120 metres at time 40 seconds.",
+ "(t,x)-kuvaaja kahdesta tasaisesta liikkeestä: A ja B lähtevät origosta, ja B:n suora nousee jyrkemmin kuin A:n.": "(t,x) graph of two uniform motions: A and B start from the origin, and B's line rises more steeply than A's."
+}

@@ -1,0 +1,450 @@
+{
+ "title": "Vastusten sarja‑ ja rinnan­kytkennät",
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · luku 4",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Sarjaankytkentä**",
+    "**Rinnankytkentä**",
+    "**Kokonaisresistanssi** $R$"
+   ],
+   "notes": "Paljasta virrat yksi kerrallaan. Kysy, mitkä vastukset ovat samalla reitillä ja mitkä eri haaroissa."
+  },
+  {
+   "type": "tilanne",
+   "id": "miksi",
+   "title": "Miksi vain valosarja pimenee?",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy6/fy6-4-hero.webp",
+     "alt": "Talvi-ilta: ikkunan valosarja on pimeä, lattiavalaisin ja pöytävalaisin palavat.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Vanhan valosarjan kaikki lamput sammuvat, kun yksi rikkoutuu.",
+     "f": false
+    },
+    {
+     "p": "Kotona lattiavalaisin palaa, vaikka pöytävalaisin sammutetaan."
+    },
+    {
+     "p": "Miten kytkentätapa vaikuttaa?"
+    }
+   ],
+   "notes": "Kerää oppilaiden selitykset. Niihin palataan kalvolla, jossa komponentti katkeaa."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "Sarjassa: miten virta ja jännite jakautuvat?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**A** Sama virta, suurempi jännite vastuksen $R_1$ yli.",
+     "f": false
+    },
+    {
+     "p": "**B** $R_1$:n läpi suurempi virta, koska se on ensimmäisenä.",
+     "f": false
+    },
+    {
+     "p": "**C** Sama virta, kummankin yli $3{,}0\\,\\text{V}$.",
+     "f": false
+    },
+    {
+     "p": "**D** $R_2$:n läpi suurempi virta, koska sen resistanssi on pienempi.",
+     "f": false
+    },
+    {
+     "answer": "**A.** Sama virta ${n:koe1-R2-50-ImA:2}\\,\\text{mA}$; $U_1 = {n:koe1-R2-50-U1:2}\\,\\text{V}$ ja $U_2 = {n:koe1-R2-50-U2:2}\\,\\text{V}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/series-q",
+     "f": false
+    }
+   ],
+   "notes": "$R_1$ on virran suunnassa ensimmäisenä. Jokainen valitsee ja perustelee ennen paljastusta. Perustelu: varausta ei katoa, ja samalla virralla $U = RI$."
+  },
+  {
+   "type": "kokeile",
+   "id": "koe1",
+   "title": "Sarjassa: muuta vain vastusta R₂",
+   "poster": "kalvo/series-q",
+   "notes": "Alussa sarja, $6{,}0\\,\\text{V}$, $R_1 = 100\\,\\Omega$ ja $R_2 = 50\\,\\Omega$. Vaihda $R_2$: $100\\,\\Omega$ ja $200\\,\\Omega$. Kysy ennen jokaista: onko virta sama kummassakin vastuksessa, ja mikä on jännitteiden summa?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "Rinnalle toinen vastus. Mikä on pariston virta?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Pelkällä $R_1$:llä ihanteellisesta paristosta lähtee $60\\,\\text{mA}$. Sen rinnalle kytketään $R_2 = 100\\,\\Omega$.",
+     "f": false
+    },
+    {
+     "p": "**A** $30\\,\\text{mA}$: resistanssia tulee lisää.",
+     "f": false
+    },
+    {
+     "p": "**B** $60\\,\\text{mA}$: virta jakautuu haaroille.",
+     "f": false
+    },
+    {
+     "p": "**C** $120\\,\\text{mA}$: kumpikin saa saman virran kuin yksin.",
+     "f": false
+    },
+    {
+     "answer": "**C.** $I = I_1 + I_2 = {n:koe2-R2-100-ImA:3}\\,\\text{mA}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/par-q",
+     "f": false
+    }
+   ],
+   "notes": "Kummankin vastuksen yli on pariston jännite, joten haaravirta on $60\\,\\text{mA}$ kummassakin. Kokonaisresistanssi on $50\\,\\Omega$."
+  },
+  {
+   "type": "kokeile",
+   "id": "sim-rinnan",
+   "title": "Kytke rinnan: muuttuuko I₁, kun R₂ muuttuu?",
+   "poster": "kalvo/par-q",
+   "notes": "Valitse kytkentä rinnan ja $R_2 = 100\\,\\Omega$. Kokeile sitten $200\\,\\Omega$ ja $50\\,\\Omega$. Seuraa $I_1$, $I$ ja $R$. Seuraava kalvo kokoaa mallin arvot."
+  },
+  {
+   "type": "tilanne",
+   "id": "koe2",
+   "title": "Rinnan: vain R₂ muuttuu",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/branches",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "$6{,}0\\,\\text{V}$ ja $R_1 = 100\\,\\Omega$. Pylväissä $I_1$ ja $I_2$ milliampeereina.",
+     "f": false
+    },
+    {
+     "p": "Haaravirta $I_1$ **ei muutu**."
+    },
+    {
+     "p": "Paristosta lähtevä virta on $I = I_1 + I_2$."
+    },
+    {
+     "p": "Kokonaisresistanssi on aina pienempi kuin pienempi vastuksista."
+    }
+   ],
+   "notes": "Mallin arvot: $R = {n:koe2-R2-200-R:3}\\,\\Omega$, ${n:koe2-R2-100-R:3}\\,\\Omega$ ja ${n:koe2-R2-50-R:3}\\,\\Omega$. Kokoa tulokset edellisen kalvon simulaatiosta."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kytkennat",
+   "title": "Sarjaankytkentä ja rinnankytkentä",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Sarjaankytkentä:** vastukset peräkkäin, yksi kulkureitti.",
+     "f": "s"
+    },
+    {
+     "p": "Sama virta $I$, jännitteet summautuvat:",
+     "f": "s"
+    },
+    {
+     "math": "U = U_1 + U_2",
+     "f": "s"
+    },
+    {
+     "p": "**Rinnankytkentä:** eri haarat samojen kahden pisteen välissä.",
+     "f": "r"
+    },
+    {
+     "p": "Sama jännite $U$, virrat summautuvat:",
+     "f": "r"
+    },
+    {
+     "math": "I = I_1 + I_2",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/both",
+     "f": false
+    }
+   ],
+   "notes": "Ihanteellinen paristo, johtimien resistanssi jätetään huomiotta."
+  },
+  {
+   "type": "pohdi",
+   "id": "katkos",
+   "title": "Yksi vastus katkeaa. Missä virta vielä kulkee?",
+   "left": [
+    {
+     "p": "**Sarjaankytkentä**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/broken-series",
+     "f": false
+    },
+    {
+     "p": "Virta lakkaa koko piiristä. Näin vanha **valosarja** pimenee.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "p": "**Rinnankytkentä**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/broken-parallel",
+     "f": false
+    },
+    {
+     "p": "Virta lakkaa vain siitä haarasta. Näin on kytketty **kotien** valaisimet.",
+     "f": "v"
+    }
+   ],
+   "notes": "Vastus kuvaa tässä lamppua. Kotien valaisimet ja pistorasiat on kytketty rinnan: jokainen laite saa saman verkkojännitteen."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kokonais",
+   "title": "Kokonaisresistanssi",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Kokonaisresistanssi** $R$: resistanssi yhdellä vastuksella, josta paristo antaa saman virran, $U = RI$.",
+     "f": false
+    },
+    {
+     "p": "Sarjaan:"
+    },
+    {
+     "math": "R = R_1 + R_2 + R_3 + \\dots",
+     "main": true
+    },
+    {
+     "p": "Rinnan:"
+    },
+    {
+     "math": "\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2} + \\frac{1}{R_3} + \\dots",
+     "main": true
+    },
+    {
+     "p": "Kaksi rinnan: $R = \\dfrac{R_1 R_2}{R_1 + R_2}$"
+    },
+    {
+     "p": "Summa on $\\tfrac{1}{R}$: muista kääntää."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/replace",
+     "f": false
+    }
+   ],
+   "notes": "Perustelu sarjaan: $RI = R_1 I + R_2 I$. Rinnan: $\\tfrac{U}{R} = \\tfrac{U}{R_1} + \\tfrac{U}{R_2}$. Kaksi yhtä suurta rinnan antaa puolet yhden resistanssista."
+  },
+  {
+   "type": "pohdi",
+   "id": "pienin",
+   "title": "Suurempi vai pienempi kuin 10 Ω?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Vastukset $10\\,\\Omega$ ja $1000\\,\\Omega$ kytketään rinnan.",
+     "f": false
+    },
+    {
+     "p": "Onko kokonaisresistanssi suurempi vai pienempi kuin $10\\,\\Omega$?",
+     "f": false
+    },
+    {
+     "answer": "**Pienempi.** Jokainen haara on uusi kulkureitti."
+    },
+    {
+     "p": "Rinnankytkennän $R$ on aina pienempi kuin pienin haarojen resistansseista."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/low-high",
+     "f": false
+    }
+   ],
+   "notes": "Laskettuna noin ${n:low:2}\\,\\Omega$."
+  },
+  {
+   "type": "tilanne",
+   "id": "kuvaaja",
+   "title": "Vastus R₂ muuttuu, R₁ = 100 Ω",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Sarjaan:** $R$ on aina yli $100\\,\\Omega$.",
+     "f": "a"
+    },
+    {
+     "p": "**Rinnan:** $R$ on aina pienempi kuin kumpikaan vastuksista.",
+     "f": "b"
+    },
+    {
+     "p": "Kun $R_2 = 100\\,\\Omega$: sarjaan $200\\,\\Omega$, rinnan $50\\,\\Omega$.",
+     "f": "c"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/graph",
+     "f": false,
+     "crop": "20 0 580 352"
+    }
+   ],
+   "notes": "Kysy ensin: kumpi käyrä on sarjaankytkentä ja miksi?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "seka",
+   "title": "Sekakytkentä: sisältä ulospäin",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**1.** Korvaa rinnakkaiset $R_2$ ja $R_3$ vastuksella $R_{23}$.",
+     "f": "1"
+    },
+    {
+     "p": "**2.** $R = R_1 + R_{23}$",
+     "f": "2"
+    },
+    {
+     "p": "**3.** Pariston virta $I = U : R$.",
+     "f": "3"
+    },
+    {
+     "p": "**4.** $U_1 = R_1 I$ ja $U_{23} = R_{23} I$.",
+     "f": "4"
+    },
+    {
+     "p": "**5.** $I_2 = U_{23} : R_2$ ja $I_3 = U_{23} : R_3$.",
+     "f": "5"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mixed-steps",
+     "f": false
+    }
+   ],
+   "notes": "Tarkistus: $I_2 + I_3 = I$ ja $U_1 + U_{23} = U$."
+  },
+  {
+   "type": "pohdi",
+   "id": "kuluuko",
+   "title": "Kumman vastuksen läpi kulkee suurempi virta?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Vastukset $10\\,\\Omega$ ja $20\\,\\Omega$ on kytketty sarjaan $6{,}0\\,\\text{V}$:n paristoon.",
+     "f": false
+    },
+    {
+     "answer": "**Yhtä suuri:** ${n:virhek-I:2}\\,\\text{A}$ kummassakin."
+    },
+    {
+     "p": "Virta ei kulu vastuksessa. Varausten sähköistä energiaa muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-series",
+     "f": false
+    }
+   ],
+   "notes": "Yleinen virhekäsitys: ensimmäinen vastus saisi eniten virtaa."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Sekakytkentä",
+   "left": [
+    {
+     "p": "Vastus $R_1 = 60\\,\\Omega$ on sarjassa kahden rinnakkaisen vastuksen, $R_2 = 90\\,\\Omega$ ja $R_3 = 45\\,\\Omega$, kanssa. Paristo $9{,}0\\,\\text{V}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuri virta paristosta lähtee?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka suuri virta kulkee vastuksen $R_2$ läpi?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/example",
+     "f": false
+    }
+   ],
+   "notes": "Paristoa pidetään ihanteellisena, ja johtimien resistanssi jätetään huomiotta. Anna oppilaiden merkitä rinnakkaisosa ensin."
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk",
+   "title": "Ratkaisu: sekakytkentä",
+   "left": [
+    {
+     "h": "a) Ensin rinnakkaisosa, sitten koko kytkentä"
+    },
+    {
+     "math": "R_{23} = \\frac{R_2 R_3}{R_2 + R_3} = \\frac{90\\,\\Omega \\cdot 45\\,\\Omega}{135\\,\\Omega} = {n:ex-R23:2}\\,\\Omega"
+    },
+    {
+     "math": "I = \\frac{U}{R_1 + R_{23}} = \\frac{9{,}0\\,\\text{V}}{{n:ex-R:2}\\,\\Omega} = {n:ex-I:2}\\,\\text{A}",
+     "main": true
+    },
+    {
+     "h": "b) Rinnakkaisosan jännite on sama kummankin haaran yli"
+    },
+    {
+     "math": "U_{23} = R_{23} I = {n:ex-U23:2}\\,\\text{V}"
+    },
+    {
+     "math": "I_2 = \\frac{U_{23}}{R_2} = \\frac{{n:ex-U23:2}\\,\\text{V}}{90\\,\\Omega} = {n:ex-I2:2}\\,\\text{A}",
+     "main": true
+    },
+    {
+     "answer": "$I = {n:ex-I:2}\\,\\text{A}$ ja $I_2 = {n:ex-I2:2}\\,\\text{A}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/example-i",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: $I_3 = {n:ex-I3:2}\\,\\text{A}$ ja $I_2 + I_3 = 0{,}10\\,\\text{A}$; $U_1 = {n:ex-U1:2}\\,\\text{V}$ ja $U_1 + U_{23} = 9{,}0\\,\\text{V}$."
+  }
+ ],
+ "calc": {
+  "low": "10*1000/(10+1000)"
+ }
+}

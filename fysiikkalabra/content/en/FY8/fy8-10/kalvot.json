@@ -1,0 +1,412 @@
+{
+ "title": "Mass defect and nuclear binding energy",
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY8 · Chapter 10",
+   "fig": "kalvo/title",
+   "keys": [
+    "Mass defect $\\Delta m$",
+    "Binding energy $E_\\text{B}$",
+    "Reaction energy $Q$"
+   ],
+   "notes": "Ask before moving on: the pans hold the same things, two protons and two neutrons. Why is the balance not level? The tilt in the picture is exaggerated."
+  },
+  {
+   "type": "pohdi",
+   "id": "hook",
+   "title": "Where has the mass gone?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The same particles: two protons, two neutrons and two electrons. As a helium-4 atom they are **lighter** than apart.",
+     "f": false
+    },
+    {
+     "p": "The missing mass is not matter that has vanished."
+    },
+    {
+     "p": "When the nucleons were bound into a nucleus, **energy was released**. The energy, and therefore also the mass, of the nucleus became smaller."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/massat",
+     "f": false
+    }
+   ],
+   "notes": "Let pairs suggest an explanation before revealing it. Point out that the vertical axis is broken."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "massavaje",
+   "title": "Mass defect",
+   "left": [
+    {
+     "p": "The **mass defect** $\\Delta m$ tells how much lighter a nucleus is than its separate nucleons.",
+     "f": false
+    },
+    {
+     "math": "\\Delta m = Z\\,m_\\text{H} + N\\,m_\\text{n} - m_\\text{atom}",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "symbols": [
+      [
+       "$Z$",
+       "number of protons"
+      ],
+      [
+       "$N = A - Z$",
+       "number of neutrons"
+      ],
+      [
+       "$m_\\text{H}$",
+       "mass of a hydrogen atom ${}^{1}\\text{H}$"
+      ],
+      [
+       "$m_\\text{n}$",
+       "mass of a neutron"
+      ],
+      [
+       "$m_\\text{atom}$",
+       "mass of the atom"
+      ]
+     ],
+     "f": "k"
+    },
+    {
+     "p": "Atomic mass unit: $1\\,\\text{u} = \\tfrac{1}{12}$ of the mass of a carbon-12 atom."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/defect",
+     "f": false
+    }
+   ],
+   "notes": "The masses in tables are masses of atoms: they include the electrons."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sidosenergia",
+   "title": "Binding energy",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The **binding energy** $E_\\text{B}$ is released when a nucleus forms, and the same energy is needed to break the nucleus into nucleons.",
+     "f": false
+    },
+    {
+     "math": "E_\\text{B} = \\Delta m\\,c^2",
+     "main": true
+    },
+    {
+     "p": "When $\\Delta m$ is in atomic mass units, substitute:"
+    },
+    {
+     "math": "1\\,\\text{u} = 931.5\\,\\tfrac{\\text{MeV}}{c^2}"
+    },
+    {
+     "p": "Then $c^2$ cancels and the energy is obtained in megaelectronvolts."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energia",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "arki",
+   "title": "Why is a change of mass not noticed in everyday life?",
+   "left": [
+    {
+     "fig": "kalvo/arki",
+     "f": false,
+     "crop": "30 110 560 310"
+    }
+   ],
+   "right": [
+    {
+     "p": "A mass of $1.00\\,\\text{g}$ corresponds to the energy $E = mc^2$, about $10^{14}\\,\\text{J}$."
+    },
+    {
+     "p": "When carbon burns, the mass decreases by only about **one ten-billionth**."
+    },
+    {
+     "p": "In most nuclei the mass defect is about $0.8$–$0.9\\,\\%$ of the mass of the atom; for helium-4 and uranium-238 about $0.8\\,\\%$."
+    }
+   ],
+   "notes": "The equivalence of mass and energy applies to every change of energy; in everyday life the change is just too small to measure."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "How does the binding energy per nucleon change from deuterium to uranium?",
+   "box": "Predict",
+   "left": [
+    {
+     "options": [
+      {
+       "fig": "fy8-10/opt-kasvaa"
+      },
+      {
+       "fig": "fy8-10/opt-vakio"
+      },
+      {
+       "fig": "fy8-10/opt-huippu",
+       "right": true
+      },
+      {
+       "fig": "fy8-10/opt-laskee"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** it first rises steeply, is highest for medium-heavy nuclei and falls gently towards the heaviest."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason. Do not reveal before the simulation if you want the students to find the shape themselves."
+  },
+  {
+   "type": "kokeile",
+   "id": "simu",
+   "title": "Weigh nuclei and build the curve",
+   "poster": "fy8-10/kayra-points",
+   "notes": "From the Nucleus menu choose hydrogen-2, helium-4, lithium-7, carbon-12, oxygen-16, then iron-56, nickel-62, lead-208 and uranium-238. Finally press Show all nuclei. The tilt of the balance is exaggerated."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sidososuus",
+   "title": "Binding energy per nucleon",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The strength of binding is compared with the quantity",
+     "f": false
+    },
+    {
+     "math": "\\frac{E_\\text{B}}{A}",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "$A$ = mass number, that is, the number of nucleons.",
+     "f": false
+    },
+    {
+     "p": "**The greater it is, the more tightly bound the nucleus.**"
+    },
+    {
+     "p": "The highest value, about $8.8\\,\\text{MeV}$, is that of **iron-56 and nickel-62**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/curve-rule",
+     "f": false,
+     "crop": "60 0 540 345"
+    }
+   ],
+   "notes": "Helium-4 is exceptionally tightly bound: it is a peak above its neighbours."
+  },
+  {
+   "type": "pohdi",
+   "id": "hopea-lyijy",
+   "title": "Which is more tightly bound, silver-107 or lead-208?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Silver-107: $E_\\text{B} = {n:Ag107-EB:4}\\,\\text{MeV}$",
+     "f": false
+    },
+    {
+     "p": "Lead-208: $E_\\text{B} = {n:Pb208-EB:6}\\,\\text{MeV}$",
+     "f": false
+    },
+    {
+     "math": "\\text{Ag:}\\ \\ \\tfrac{E_\\text{B}}{A} = \\tfrac{{n:Ag107-EB:4}\\,\\text{MeV}}{107} \\approx {n:Ag107-EBA:4}\\,\\text{MeV}"
+    },
+    {
+     "math": "\\text{Pb:}\\ \\ \\tfrac{E_\\text{B}}{A} = \\tfrac{{n:Pb208-EB:6}\\,\\text{MeV}}{208} \\approx {n:Pb208-EBA:4}\\,\\text{MeV}"
+    },
+    {
+     "p": "**Silver**, although the whole binding energy of lead is greater: lead has more nucleons."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/nuclei",
+     "f": false
+    }
+   ],
+   "notes": "Why smaller for heavy nuclei: the strong interaction acts only between nearest neighbours, the electric repulsion of the protons across the whole nucleus."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "The binding energy of nitrogen-14",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The mass of a nitrogen-14 atom ${}^{14}_{7}\\text{N}$ is $14.003074\\,\\text{u}$. $m_\\text{H} = 1.007825\\,\\text{u}$ and $m_\\text{n} = 1.008665\\,\\text{u}$.",
+     "f": false
+    },
+    {
+     "p": "The atomic mass unit $\\text{u}$ corresponds to the mass $931.5\\,\\tfrac{\\text{MeV}}{c^2}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is the binding energy of the nucleus?",
+     "f": false
+    },
+    {
+     "p": "**b)** What is the binding energy per nucleon?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/n14",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: nitrogen-14",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$Z = 7$, $N = 14 - 7 = 7$, $\\ 1\\,\\text{u} = 931.5\\,\\tfrac{\\text{MeV}}{c^2}$",
+     "f": false
+    },
+    {
+     "h": "a) The nucleus is lighter than its separate nucleons"
+    },
+    {
+     "math": "\\Delta m = Z\\,m_\\text{H} + N\\,m_\\text{n} - m_\\text{atom}"
+    },
+    {
+     "math": "\\begin{aligned} \\Delta m &= 7 \\cdot 1.007825\\,\\text{u} + 7 \\cdot 1.008665\\,\\text{u} \\\\ &\\quad - 14.003074\\,\\text{u} = {n:N14-dm:6}\\,\\text{u} \\end{aligned}"
+    },
+    {
+     "math": "E_\\text{B} = \\Delta m\\,c^2 = {n:N14-dm:6} \\cdot 931.5\\,\\text{MeV} \\approx {n:N14-EB:4}\\,\\text{MeV}"
+    },
+    {
+     "h": "b) Divide by the number of nucleons"
+    },
+    {
+     "math": "\\frac{E_\\text{B}}{A} = \\frac{{n:N14-EB:5}\\,\\text{MeV}}{14} \\approx {n:N14-EBA:4}\\,\\text{MeV}"
+    },
+    {
+     "answer": "$E_\\text{B} \\approx {n:N14-EB:4}\\,\\text{MeV}$ and $\\tfrac{E_\\text{B}}{A} \\approx {n:N14-EBA:4}\\,\\text{MeV}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/n14",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: $\\Delta m$ is about $0.8\\,\\%$ of the mass of the atom. The result can also be found in the simulation: choose nitrogen-14."
+  },
+  {
+   "type": "pohdi",
+   "id": "fuusio-fissio",
+   "title": "When does a nuclear reaction release energy?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Consider reactions in which the numbers of protons and neutrons do not change. Which way must one move on the curve?",
+     "f": false
+    },
+    {
+     "p": "Energy is released when the nuclei formed are **more tightly bound** than the original ones."
+    },
+    {
+     "p": "The joining of light nuclei is **fusion**.",
+     "f": "fu"
+    },
+    {
+     "p": "The splitting of a heavy nucleus is **fission**.",
+     "f": "fi"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/curve-arrows",
+     "f": false,
+     "crop": "60 0 540 345"
+    }
+   ],
+   "notes": "Fission and fusion are treated in more detail in the next chapter, Fission, fusion and nuclear power."
+  },
+  {
+   "type": "tilanne",
+   "id": "alfa",
+   "title": "The alpha decay of uranium-238",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "{}^{238}_{92}\\text{U} \\to {}^{234}_{90}\\text{Th} + {}^{4}_{2}\\text{He}",
+     "f": false
+    },
+    {
+     "math": "Q = (m_\\text{initial} - m_\\text{final})\\,c^2",
+     "main": true
+    },
+    {
+     "p": "The mass decreases by $0.004583\\,\\text{u}$, so",
+     "f": "q"
+    },
+    {
+     "math": "Q = 0.004583 \\cdot 931.5\\,\\text{MeV} \\approx {n:u238-alpha-Q:3}\\,\\text{MeV}",
+     "f": "q"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/reaktio",
+     "f": false
+    }
+   ],
+   "notes": "Ask before revealing: is mass conserved, is the mass number conserved? When $Q > 0$, energy is released as kinetic energy and gamma radiation. Atomic masses can be used because there are equally many electrons on both sides."
+  },
+  {
+   "type": "pohdi",
+   "id": "lopuksi",
+   "title": "To finish: why the hydrogen atom and not the proton?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The mass of a hydrogen atom is used in calculating the mass defect when the mass of the atom is used for the nucleus. Why?",
+     "f": false
+    },
+    {
+     "p": "The mass of the atom includes its $Z$ electrons. There are equally many in $Z$ hydrogen atoms.",
+     "f": "e"
+    },
+    {
+     "p": "The masses of the electrons **cancel**, and what is left is the mass defect of the nucleus.",
+     "f": "e"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/electrons",
+     "f": false
+    }
+   ],
+   "notes": "Everyone first answers in their notebook or to a partner, then reveal."
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+  "title": "Soveltava tunti: hissi, laskuvarjo ja kelkkamäki",
+  "calc": {"brake_N": "45.0*(9.81-1.40)", "brake_kg": "45.0*(9.81-1.40)/9.81", "chute_W": "80*9.81*100/1000"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · luku 16", "fig": "kalvo/title",
+     "keys": ["Ensin **voimakuvio**", "**Liikeyhtälö** $\\Sigma\\overline{F} = m\\overline{a}$", "**Energiaperiaate**"],
+     "notes": "Kertaustunti: samat kaksi työkalua kolmessa tilanteessa. Kysy: mistä tiedät, kumpaa käytät?"},
+
+    {"type": "ennusta", "id": "ennuste-pulkat", "title": "Kumpi pulkka pysähtyy kauemmas huipusta?", "cols": "c46",
+     "left": [
+       {"p": "Pulkat lähtevät levosta mäen huipulta. Rinteet ovat suoria, ja pulkka liukuu kummassakin. Kitkakerroin on sama koko matkalla, ja ilmanvastus sekä juuren mutka ovat pieniä. Matka mitataan **vaakasuunnassa**.", "f": false},
+       {"list": ["**A:** jyrkältä rinteeltä laskenut", "**B:** loivalta rinteeltä laskenut", "**C:** yhtä kauas"], "f": false},
+       {"p": "**C:** kumpikin pysähtyy yhtä kauas.", "f": "p"}
+     ],
+     "right": [{"fig": "kalvo/hill", "f": false}],
+     "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta. Perustelu lasketaan myöhemmin."},
+
+    {"type": "muistiinpano", "id": "tyokalut", "title": "Ensin voimakuvio, sitten työkalu", "cols": "c64",
+     "left": [
+       {"p": "Valitse kappale ja piirrä **voimakuvio**.", "f": false},
+       {"p": "Voima tai kiihtyvyys jollakin hetkellä: **liikeyhtälö**."},
+       {"math": "\\Sigma\\overline{F} = m\\overline{a}", "main": true, "f": "l"},
+       {"p": "Nopeus tietyssä kohdassa tai energian muutos: **energiaperiaate**.", "f": "e"},
+       {"math": "E_{\\text{p}0} + E_{\\text{k}0} + W = E_\\text{p} + E_\\text{k}", "f": "e"},
+       {"p": "$W$ on muiden voimien kuin painon tekemä työ.", "f": "e"}
+     ],
+     "right": [{"fig": "kalvo/title", "f": false}],
+     "notes": "Indeksi 0 on alkutilanne. $E_\\text{k} = \\tfrac12 mv^2$ ja $E_\\text{p} = mgh$."},
+
+    {"type": "ennusta", "id": "ennuste-hissi", "title": "Mitä vaaka näyttää?",
+     "left": [
+       {"p": "Hissi liikkuu **ylöspäin tasaisella nopeudella** $2{,}0\\,\\text{m/s}$. Vaaka näyttää paikallaan olevaan hissiin verrattuna…", "f": false},
+       {"list": ["**A:** enemmän", "**B:** vähemmän", "**C:** saman"], "f": false},
+       {"p": "**C:** nopeus on vakio, joten $\\qa{a} = 0$ ja $\\qf{N} = mg$.", "f": "p"}
+     ],
+     "right": [{"fig": "kalvo/lift", "f": false}],
+     "notes": "Yleinen virhe: vaaka näyttää enemmän, koska hissi liikkuu ylös."},
+
+    {"type": "muistiinpano", "id": "hissi", "title": "Hississä vaaka mittaa tukivoimaa", "cols": "c64",
+     "left": [
+       {"p": "Ihmiseen vaikuttavat vain paino ja tukivoima. Suunta **ylös** on positiivinen.", "f": false},
+       {"math": "\\qf{N} - mg = m\\qa{a}"},
+       {"math": "\\qf{N} = m(g + \\qa{a})", "main": true},
+       {"p": "Vaaka näyttää $\\qf{N}$ jaettuna luvulla $9{,}81\\,\\text{m/s}^2$."},
+       {"p": "Lukema riippuu **kiihtyvyydestä**, ei nopeudesta.", "f": "r"},
+       {"p": "$60{,}0\\,\\text{kg}$, $\\qa{a} = 1{,}0\\,\\text{m/s}^2$ ylös: $\\qf{N} \\approx {n:yd-hissi-N:2}\\,\\text{N}$, lukema ${n:yd-hissi-kg:2}\\,\\text{kg}$.", "f": "r"}
+     ],
+     "right": [{"fig": "kalvo/lift-fbd", "f": false}],
+     "notes": "Voimakuviossa N on painoa pidempi, koska kiihtyvyys on ylös."},
+
+    {"type": "tilanne", "id": "kolme-kiihtyvyytta", "title": "Sama ihminen, kolme kiihtyvyyttä",
+     "left": [
+       {"fig": "kalvo/lift-three", "f": false},
+       {"p": "**Kiihtyvyys ylös:** hissi lähtee ylös **tai** hidastaa alas mennessään.", "f": "y"},
+       {"p": "**Kiihtyvyys alas:** hissi lähtee alas **tai** hidastaa ylös mennessään.", "f": "a"}
+     ],
+     "notes": "Teoriakalvo. Kysy ennen paljastusta: millaisessa liikkeessä kiihtyvyys osoittaa ylös?"},
+
+    {"type": "pohdi", "id": "jarrutus", "title": "Hissi nousee ja hidastaa", "box": "Pohdi",
+     "left": [
+       {"p": "Ihmisen massa on $45{,}0\\,\\text{kg}$. Hissi nousee ja hidastaa: kiihtyvyyden suuruus on $1{,}40\\,\\text{m/s}^2$. Mitä vaaka näyttää?", "f": false},
+       {"p": "Suunta ylös positiivinen: $\\qa{a} = -1{,}40\\,\\text{m/s}^2$.", "f": "r"},
+       {"math": "\\qf{N} = m(g + \\qa{a})"},
+       {"math": "\\qf{N} = 45{,}0\\,\\text{kg} \\cdot (9{,}81 - 1{,}40)\\,\\text{m/s}^2 \\approx {n:brake_N:3}\\,\\text{N}"},
+       {"answer": "Vaaka näyttää ${n:brake_kg:3}\\,\\text{kg}$."}
+     ],
+     "right": [{"fig": "kalvo/brake", "f": false}],
+     "notes": "Anna 3 min itse. Järkevyys: lukema on pienempi kuin massa, koska kiihtyvyys on alas."},
+
+    {"type": "pohdi", "id": "varjo", "title": "Säilyykö mekaaninen energia rajanopeudella?", "cols": "c46",
+     "left": [
+       {"p": "Hyppääjä ($80\\,\\text{kg}$) laskeutuu varjon varassa **rajanopeudella** $100\\,\\text{m}$.", "f": false},
+       {"p": "$\\qa{a} = 0$, joten $\\qf{F_\\text{v}} = mg$.", "f": "a"},
+       {"p": "**Ei säily:** liike-energia ei muutu, mutta potentiaalienergia pienenee."},
+       {"math": "W_\\text{v} = -\\qf{F_\\text{v}} h = -mgh \\approx -{n:chute_W:2}\\,\\text{kJ}", "f": "w"},
+       {"p": "Energia muuttuu ilman liikkeeksi ja lopulta sisäenergiaksi.", "f": "w"}
+     ],
+     "right": [{"fig": "kalvo/chute", "f": false}],
+     "notes": "Teoriakalvo. Kumpikin työkalu: liikeyhtälöstä voima, energiaperiaatteesta energian muutos."},
+
+    {"type": "muistiinpano", "id": "kitkatyo", "title": "Liukukitkan työ", "cols": "c46",
+     "left": [
+       {"p": "Rinteessä $\\qf{N} = mg\\cos\\alpha$, tasaisella $\\qf{N} = mg$.", "f": false},
+       {"math": "W_\\mu = -\\mu m g x", "main": true},
+       {"p": "$x$ on kuljetun matkan **vaakasuora** pituus."},
+       {"p": "**Ehdot:** suora pinta, sama $\\mu$, pintaa vastaan kohtisuorassa vain paino ja tukivoima (pulkkaa ei vedetä narusta)."}
+     ],
+     "right": [{"fig": "kalvo/friction-work", "f": false}],
+     "notes": "Näytä: $\\mu mg\\cos\\alpha \\cdot L = \\mu mg x_1$, koska $x_1 = L\\cos\\alpha$."},
+
+    {"type": "tilanne", "id": "yhta-kauas", "title": "Miksi pulkat pysähtyvät yhtä kauas?", "cols": "c46",
+     "left": [
+       {"p": "Levosta huipulta, korkeudelta $h$, tasaiselle. Nollataso tasaisella:", "f": false},
+       {"math": "mgh - \\mu m g\\,(x_1 + x_2) = 0"},
+       {"math": "x_1 + x_2 = \\frac{h}{\\mu}", "f": "r", "main": true},
+       {"p": "Kaltevuuskulma ei näy tuloksessa."},
+       {"p": "**Malli:** sama $\\mu$, ilmanvastus ja juuren mutka pieniä, $\\tan\\alpha > \\mu$.", "f": false}
+     ],
+     "right": [{"fig": "kalvo/stops", "f": false}],
+     "notes": "Teoriakalvo. Palaa alun ennusteeseen. Jyrkässä mutkassa todellinen pulkka pysähtyy vähän aikaisemmin."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Pulkan nopeus rinteen juurella", "box": "Esimerkki 1", "cols": "c46",
+     "left": [
+       {"p": "Lapsi ja pulkka, yhteensä $32{,}0\\,\\text{kg}$, lähtevät levosta suoran rinteen ylimmästä kohdasta.", "f": false},
+       {"p": "Rinne on $25{,}0\\,\\text{m}$ pitkä, kaltevuuskulma $20{,}0^\\circ$ ja liukukitkakerroin $0{,}200$. Ilmanvastus jätetään huomiotta.", "f": false},
+       {"p": "Kuinka suuri on pulkan nopeus rinteen juurella?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/scene", "f": false}],
+     "notes": "Anna 7 min itse: voimakuvio, työkalun valinta, symbolinen ratkaisu."},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: pulkka rinteessä", "box": "Ratkaisu 1", "cols": "c64",
+     "left": [
+       {"h": "Voimakuvio: tukivoima ei tee työtä"},
+       {"math": "\\qf{N} = mg\\cos\\alpha, \\quad \\qf{F_\\mu} = \\mu mg\\cos\\alpha"},
+       {"h": "Nopeus kysytään: energiaperiaate, $h = L\\sin\\alpha$"},
+       {"math": "mgL\\sin\\alpha - \\mu mg\\cos\\alpha \\cdot L = \\tfrac12 m\\qv{v}^2"},
+       {"math": "\\qv{v} = \\sqrt{2gL(\\sin\\alpha - \\mu\\cos\\alpha)}", "main": true},
+       {"math": "\\qv{v} = \\sqrt{2 \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 25{,}0\\,\\text{m}\\,(\\sin 20{,}0^\\circ - 0{,}200\\cos 20{,}0^\\circ)}"},
+       {"answer": "$\\qv{v} \\approx {n:esim-v:3}\\,\\text{m/s}$"}
+     ],
+     "right": [{"fig": "kalvo/example-fbd", "f": false}],
+     "notes": "Järkevyys: ilman kitkaa $\\sqrt{2gh} \\approx {n:esim-v-kitkaton:3}\\,\\text{m/s}$, joten kitka pienentää nopeutta."},
+
+    {"type": "pohdi", "id": "massa", "title": "Onko raskaampi pulkka juurella nopeampi?", "cols": "c64",
+     "left": [
+       {"fig": "kalvo/masses", "f": false}
+     ],
+     "right": [
+       {"p": "Sama rinne, sama $\\mu$, ilmanvastus jätetään huomiotta. Perustele parille.", "f": false},
+       {"p": "**Ei.** $mgh$, kitkan työ ja $\\tfrac12 mv^2$ ovat kaikki verrannollisia massaan."},
+       {"p": "Massa supistuu pois."}
+     ],
+     "notes": "Kysy: muuttuuko kitkavoima? Kyllä, se kaksinkertaistuu, mutta niin muuttuu myös paino."},
+
+    {"type": "pohdi", "id": "tyokalu", "title": "Kumpi työkalu: liikeyhtälö vai energiaperiaate?", "cols": "c46",
+     "left": [{"fig": "kalvo/title", "f": false}],
+     "right": [
+       {"p": "**1.** Lattian tukivoima, kun hissi kiihtyy", "f": false},
+       {"p": "**Liikeyhtälö**", "f": "1"},
+       {"p": "**2.** Pulkan nopeus mäen juurella", "f": false},
+       {"p": "**Energiaperiaate**", "f": "2"},
+       {"p": "**3.** Ilmanvastuksen työ varjolaskussa", "f": false},
+       {"p": "**Energiaperiaate**", "f": "3"},
+       {"p": "Molemmat alkavat **voimakuviosta**.", "f": "4"}
+     ],
+     "notes": "Exit: jokainen kertoo parille yhden tilanteen ja siihen sopivan työkalun. Kohdassa 3 myös liikeyhtälöperustelu kelpaa: $\\qf{F_\\text{v}} = mg$, joten $W_\\text{v} = -\\qf{F_\\text{v}} h$."}
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "title": "Maailman\u00adkaikkeuden kehitys",
+  "calc": {"v4": "2.998e5*(679.3-656.3)/656.3/10000", "vt": "2.998e5*(679.3-656.3)/656.3//1000", "vr": "2.998e5*(679.3-656.3)/656.3%1000"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · luku 16", "fig": "kalvo/title",
+     "keys": ["**Punasiirtymä** $z$", "Hubblen ja Lemaîtren laki", "**Alkuräjähdys** ja taustasäteily"],
+     "notes": "Kysy: mitä tähtitaivaalta voi päätellä maailmankaikkeuden menneisyydestä?"},
+
+    {"type": "pohdi", "id": "viivat", "title": "Vedyn viivat ovat väärissä kohdissa",
+     "left": [
+       {"p": "Kaukaisen galaksin spektrissä näkyvät vedyn tutut absorptioviivat, mutta eri aallonpituuksilla.", "f": false},
+       {"p": "Onko siirtymä kummallakin viivalla yhtä suuri?", "f": false},
+       {"p": "Ei nanometreinä. Kumpikin siirtymä on kuitenkin $2{,}0\\,\\%$ viivan omasta aallonpituudesta."},
+       {"p": "Tätä siirtymää pidempiin aallonpituuksiin sanotaan **punasiirtymäksi**."}
+     ],
+     "right": [{"fig": "kalvo/hook", "f": false}],
+     "notes": "Anna parien laskea siirtymät kuvasta ennen paljastusta."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Miten galaksin nopeus riippuu sen etäisyydestä?", "box": "Ennusta",
+     "left": [
+       {"p": "Vaaka-akselilla galaksin etäisyys $d$, pystyakselilla etääntymisnopeus $v$.", "f": false},
+       {"options": [{"fig": "fy8-16/opt-vaakasuora"}, {"fig": "fy8-16/opt-laskeva"}, {"fig": "fy8-16/opt-suora", "right": true}, {"fig": "fy8-16/opt-hajonta"}], "f": false},
+       {"p": "**C:** nopeus on suoraan verrannollinen etäisyyteen."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Testaa sitten simulaatiolla."},
+
+    {"type": "kokeile", "id": "galaksit", "title": "Kokoa galaksit kuvaajaan", "poster": "fy8-16/spektri",
+     "notes": "Valitse galaksit 1–8 yksi kerrallaan. Säädä sitten liukusäädintä $H_0$ (alussa 50), kunnes suora kulkee pisteiden keskeltä. Lukemat ovat mallin arvoja. $1/H_0$ on karkea arvio maailmankaikkeuden iästä (syventävä); suoralla $H_0 \\approx 70$ se on noin $14 \\cdot 10^{9}\\,\\text{a}$."},
+
+    {"type": "muistiinpano", "id": "punasiirtyma", "title": "Punasiirtymä", "cols": "c46",
+     "left": [
+       {"p": "**Punasiirtymä** on aallonpituuden muutos suhteessa laboratorion aallonpituuteen:", "f": false},
+       {"math": "z = \\frac{\\lambda - \\lambda_0}{\\lambda_0} = \\frac{\\Delta\\lambda}{\\lambda_0}", "main": true},
+       {"p": "Sama $z$ jokaiselle spektrin viivalle."},
+       {"p": "Jos $z$ on pieni ($z < 0{,}1$), etääntymisnopeus on likimain", "f": "v"},
+       {"math": "v = c\\,z", "f": "v"}
+     ],
+     "right": [{"fig": "kalvo/spectrum", "f": false}]},
+
+    {"type": "muistiinpano", "id": "hubble", "title": "Hubblen ja Lemaîtren laki", "cols": "c46",
+     "left": [
+       {"math": "v = H_0\\,d", "main": true, "f": false},
+       {"p": "Nyt nopeus on suoraan verrannollinen etäisyyteen.", "f": false},
+       {"p": "$v$: etääntymisnopeus ($\\text{km/s}$)", "f": false},
+       {"p": "$d$: galaksin etäisyys ($\\text{Mpc}$)", "f": false},
+       {"p": "$H_0$: Hubblen vakio", "f": false},
+       {"math": "H_0 \\approx 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}"},
+       {"p": "$1\\,\\text{Mpc}$: valo kulkee sen noin $3{,}26$ miljoonassa vuodessa."}
+     ],
+     "right": [{"fig": "kalvo/hubble", "f": false}],
+     "notes": "Pisteet eivät ole täsmälleen suoralla: galakseilla on myös omaa liikettä."},
+
+    {"type": "pohdi", "id": "keskipiste", "title": "Olemmeko maailmankaikkeuden keskipisteessä?",
+     "left": [
+       {"p": "Lähes kaikki galaksit loittonevat meistä, ja sitä nopeammin, mitä kauempana ne ovat.", "f": false},
+       {"p": "Mikä selitys sopii havaintoon?", "f": false},
+       {"p": "**Emme ole keskipisteessä.** Avaruus itse laajenee, joten mistä tahansa galaksista katsottuna kaukaiset galaksit loittonevat keskimäärin samalla tavalla."}
+     ],
+     "right": [{"fig": "kalvo/center", "f": false}],
+     "notes": "Kuuntele selitykset ennen paljastusta."},
+
+    {"type": "muistiinpano", "id": "laajenee", "title": "Maailmankaikkeus laajenee", "cols": "c46",
+     "left": [
+       {"p": "**Avaruus itse laajenee:** kaukaisten galaksien väliset etäisyydet kasvavat keskimäärin samassa suhteessa.", "f": false},
+       {"p": "Laajenemisella **ei ole keskipistettä** eikä reunaa."},
+       {"p": "Galaksit ja tähdet eivät itse laajene, koska painovoima pitää ne koossa."},
+       {"p": "Laajeneminen venyttää myös valon aallonpituutta matkan aikana: siitä syntyy **punasiirtymä**."}
+     ],
+     "right": [{"fig": "kalvo/expansion", "f": false}]},
+
+    {"type": "pohdi", "id": "punainen", "title": "Onko punasiirtynyt galaksi väriltään punainen?",
+     "left": [
+       {"p": "Galaksin punasiirtymä on $z = 0{,}050$. Kumpi viiva siirtyy enemmän nanometreinä, sinivihreä vai punainen?", "f": false},
+       {"p": "**Punainen viiva**: siirtymä on sama osuus viivan omasta aallonpituudesta, $\\Delta\\lambda = z\\,\\lambda_0$.", "f": "d"},
+       {"p": "Punasiirtymä tarkoittaa viivojen siirtymää, ei galaksin väriä."}
+     ],
+     "right": [{"fig": "kalvo/two-lines", "f": false}]},
+
+    {"type": "esimerkki", "id": "esim", "title": "Galaksi ja Hubblen vakio", "cols": "c46",
+     "left": [
+       {"p": "Vedyn $\\text{H}\\alpha$-viiva on laboratoriossa $656{,}3\\,\\text{nm}$ ja galaksin valossa $679{,}3\\,\\text{nm}$. Galaksin etäisyys on mitattu muulla tavalla: $150\\,\\text{Mpc}$.", "f": false},
+       {"p": "**a)** Mikä on galaksin etääntymisnopeus?", "f": false},
+       {"p": "**b)** Minkä arvon saat Hubblen vakiolle?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/example", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: galaksi ja Hubblen vakio", "cols": "c64",
+     "left": [
+       {"h": "a) Punasiirtymä ja nopeus"},
+       {"math": "z = \\frac{679{,}3\\,\\text{nm} - 656{,}3\\,\\text{nm}}{656{,}3\\,\\text{nm}} \\approx {n:ex-z:5}"},
+       {"p": "$z < 0{,}1$, joten $v = cz$."},
+       {"math": "v = c\\,z = 2{,}998 \\cdot 10^{5}\\,\\text{km/s} \\cdot {n:ex-z:5} \\approx {n:vt:2}\\,{n:vr:3}\\,\\text{km/s}"},
+       {"h": "b) Hubblen ja Lemaîtren laista"},
+       {"math": "v = H_0\\,d \\;\\Rightarrow\\; H_0 = \\frac{v}{d}", "main": true},
+       {"math": "H_0 = \\frac{{n:vt:2}\\,{n:vr:3}\\,\\text{km/s}}{150\\,\\text{Mpc}} \\approx {n:ex-H0:3}\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}"},
+       {"answer": "$v \\approx {n:v4:3} \\cdot 10^{4}\\,\\text{km/s}$ ja $H_0 \\approx {n:ex-H0:3}\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$"}
+     ],
+     "right": [{"fig": "kalvo/solution", "f": false}],
+     "notes": "Järkevyys: nopeus on noin $3{,}5\\,\\%$ valon nopeudesta, joten $z$ on pieni ja $v = cz$ pätee."},
+
+    {"type": "tilanne", "id": "alkurajahdys", "title": "Alkuräjähdys ja jäähtyvä maailmankaikkeus", "cols": "c46",
+     "left": [
+       {"p": "Laajenemista taaksepäin seuraamalla päädytään hyvin tiheään ja kuumaan tilaan noin $13{,}8$ miljardia vuotta sitten.", "f": false},
+       {"p": "Se ei ollut räjähdys yhdessä pisteessä: avaruus alkoi laajeta kaikkialla."},
+       {"p": "Ensimmäisten minuuttien fuusiossa noin $25\\,\\%$ tavallisen aineen massasta päätyi heliumiksi ja noin $75\\,\\%$ jäi vedyksi."}
+     ],
+     "right": [{"fig": "kalvo/timeline", "f": false}]},
+
+    {"type": "pohdi", "id": "taustasateily", "title": "Miksi taustasäteily on nyt mikroaaltoja?",
+     "left": [
+       {"p": "Noin $380\\,000$ vuoden kuluttua elektronit ja protonit muodostivat vetyatomeja. Säteily ei enää juuri sironnut vapaista elektroneista, koska niitä oli vähän. Kaasun lämpötila oli noin $3000\\,\\text{K}$.", "f": false},
+       {"p": "Nyt säteilyä tulee joka suunnasta lähes tasaisesti, mikroaaltoina.", "f": false},
+       {"p": "**Laajeneminen** on venyttänyt aallonpituudet noin $1100$-kertaisiksi.", "f": "s"},
+       {"p": "Spektri vastaa nyt kappaletta, jonka lämpötila on $2{,}725\\,\\text{K}$: **kosminen taustasäteily**.", "f": "s"}
+     ],
+     "right": [{"fig": "kalvo/cmb", "f": false}]},
+
+    {"type": "tilanne", "id": "alkuaineet", "title": "Tähdet valmistavat raskaammat alkuaineet", "cols": "c46",
+     "left": [
+       {"p": "Hyvin massiivisissa tähdissä fuusio etenee rautaan asti ja vapauttaa energiaa.", "f": false},
+       {"p": "Sidosenergia nukleonia kohti on suurimmillaan raudan ja nikkelin alueella."},
+       {"p": "Rautaa raskaammat, kuten kulta, syntyvät pääosin **neutronisieppauksessa**."},
+       {"p": "Supernovat ja tähtituulet levittävät alkuaineet avaruuteen: kehomme hiili on syntynyt aiempien tähtien sisällä."}
+     ],
+     "right": [{"fig": "fy8-16/alkuaineet", "f": false}]},
+
+    {"type": "pohdi", "id": "pimea", "title": "Miksi galaksin laitamien tähdet kiertävät niin nopeasti?",
+     "left": [
+       {"p": "Tähdet ja kaasu kiertävät galaksin keskustaa. Näkyvän aineen painovoiman perusteella kaukana ratanopeuden pitäisi pienentyä. Mitattu nopeus pysyy kuitenkin lähes vakiona.", "f": false},
+       {"p": "Galakseissa on paljon enemmän massaa kuin näkyy: **pimeää ainetta**.", "f": "p"},
+       {"p": "Maailmankaikkeuden laajeneminen kiihtyy. Syytä kutsutaan **pimeäksi energiaksi**.", "f": "e"}
+     ],
+     "right": [{"fig": "kalvo/rotation", "f": false}, {"fig": "kalvo/composition", "f": "e"}],
+     "notes": "Mistä pimeä aine koostuu ja mitä pimeä energia on, ei tiedetä."},
+
+    {"type": "pohdi", "id": "lopuksi", "title": "Lopuksi: mitä punasiirtymä kertoo?",
+     "left": [
+       {"p": "Miksi kaukaisten galaksien spektriviivat ovat siirtyneet punaiseen päin, ja miten siirtymä riippuu galaksin etäisyydestä?", "f": false},
+       {"p": "Avaruus laajenee valon matkan aikana ja venyttää valon aallonpituutta."},
+       {"p": "Mitä kauempana galaksi on, sitä kauemmin valo matkaa ja sitä enemmän se venyy."},
+       {"p": "Menneisyydessä galaksit olivat lähempänä toisiaan."}
+     ],
+     "right": [{"img": "pics/fy8/hubble-deep-field.webp", "alt": "Hubblen ultrasyvä kenttä: musta taivas täynnä erilaisia galakseja.", "f": false}],
+     "notes": "Jokainen kirjoittaa ensin kaksi lausetta."}
+  ]
+}

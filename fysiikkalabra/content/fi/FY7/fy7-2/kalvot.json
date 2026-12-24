@@ -1,0 +1,142 @@
+{
+  "title": "Varatun hiukkasen liike sähkö- ja magneetti\u00adkentässä",
+  "calc": {"d_F14": "1.602e-19*8.0e5*0.35*1e14", "d_r": "3.344e-27*8.0e5/(1.602e-19*0.35)*100",
+           "c_v5": "7.50e4/0.250/1e5", "c_m26": "1.602e-19*0.350*(0.213/2)/(7.50e4/0.250)*1e26",
+           "c_u": "1.602e-19*0.350*(0.213/2)/(7.50e4/0.250)/1.661e-27"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · luku 2", "fig": "kalvo/title",
+     "keys": ["**Magneettinen voima** kääntää, sähkökenttä kiihdyttää", "**Hiukkasen rata** magneettikentässä", "**Nopeusvalitsin** ja massaspektrometri"],
+     "notes": "Paljasta nuolet yksi kerrallaan: ensin nopeus, sitten voima. Kysy ennen voimaa, mihin se osoittaa. Koukku: miten hiili-14-atomit erotetaan tavallisista hiiliatomeista?"},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Mitä rataa positiivinen hiukkanen kulkee?",
+     "left": [
+       {"p": "Hiukkanen tulee vasemmalta magneettikenttään, joka osoittaa **paperiin sisään** ($\\times$). C:ssä radan säde pysyy samana, D:ssä se kasvaa koko ajan.", "f": false},
+       {"options": [{"fig": "kalvo/opt-straight"}, {"fig": "kalvo/opt-down"}, {"fig": "kalvo/opt-up", "right": true}, {"fig": "kalvo/opt-spiral"}], "f": false},
+       {"p": "**C:** oikean käden sääntö antaa voiman ylöspäin. Voima on yhtä suuri ja koko ajan kohtisuorassa nopeutta vastaan, joten rata on ympyränkaari."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. D houkuttelee, jos ajattelee kentän kiihdyttävän hiukkasta."},
+
+    {"type": "kokeile", "id": "kokeile-kentta", "title": "Protoni, kenttä paperiin sisään: laukaise", "poster": "fy7-2/circle-path",
+     "notes": "Tarkista ennuste: aseta kentän suunta paperiin sisään ja paina Laukaise. Muuta sitten magneettikenttää ja vauhtia. Mitä vauhdille tapahtuu matkan aikana (lukemat)?"},
+
+    {"type": "muistiinpano", "id": "voima", "title": "Magneettinen voima", "pen": true,
+     "left": [
+       {"p": "Magneettikenttä vaikuttaa vain **liikkuvaan** varaukseen.", "f": false},
+       {"math": "F_\\text{m} = |q| v B \\sin\\alpha", "main": true},
+       {"p": "$|q|$\u2003varauksen suuruus ($\\text{C}$)", "f": "s"},
+       {"p": "$v$\u2003vauhti ($\\text{m/s}$)", "f": "s"},
+       {"p": "$B$\u2003magneettivuon tiheys ($\\text{T}$)", "f": "s"},
+       {"p": "$\\alpha$\u2003nopeuden ja kentän välinen kulma", "f": "s"},
+       {"p": "$\\alpha = 90^\\circ$: suurin voima. Kentän suuntaan liikkuessa voima on nolla."}
+     ],
+     "right": [{"fig": "kalvo/angle", "f": false}],
+     "notes": "Kuvassa v ja B ovat paperin tasossa, voima osoittaa paperiin sisään."},
+
+    {"type": "muistiinpano", "id": "suunta", "title": "Voiman suunta: oikean käden sääntö", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "**Peukalo** nopeuden suuntaan, **sormet** kentän suuntaan.", "f": false},
+       {"p": "**Kämmen** työntää voiman suuntaan, kun $q > 0$."},
+       {"p": "Jos $q < 0$, voima osoittaa **vastakkaiseen** suuntaan."},
+       {"math": "\\qf{\\overline{F}_\\text{m}} \\perp \\qv{\\overline{v}} \\quad \\text{ja} \\quad \\qf{\\overline{F}_\\text{m}} \\perp \\overline{B}"}
+     ],
+     "right": [{"fig": "fy7-2/force-dir", "f": false, "crop": "0 0 600 340"}]},
+
+    {"type": "tilanne", "id": "elektronisuihku", "title": "Elektronisuihku lasipallossa", "cols": "c46",
+     "left": [{"img": "pics/fy7/electron-beam-circle.webp", "alt": "Pimeässä lasipallossa hehkuu sinivihreä ympyränmuotoinen elektronisuihku.", "f": false}],
+     "right": [{"fig": "kalvo/e-fbd"}, {"p": "Voimakuvio elektronista radan ylimmässä kohdassa.", "f": false}, {"p": "Voima osoittaa koko ajan **kohti ympyrän keskipistettä**."}],
+     "notes": "Käämit tuottavat lähes homogeenisen kentän suihkua vastaan kohtisuoraan. Paino on häviävän pieni voimaan verrattuna."},
+
+    {"type": "muistiinpano", "id": "ymparata", "title": "Rata on ympyrä", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "Voima on kohtisuorassa nopeutta vastaan: **ei työtä**, vauhti ei muutu.", "f": false},
+       {"p": "Homogeenisessa kentässä, kun $\\qv{\\overline{v}} \\perp \\overline{B}$, magneettinen voima on **keskeisvoima**:"},
+       {"math": "|q| \\qv{v} B = \\frac{m \\qv{v}^2}{r}"},
+       {"math": "r = \\frac{m \\qv{v}}{|q| B}", "main": true},
+       {"p": "Raskas tai nopea hiukkanen kaartuu loivasti, voimakas kenttä taivuttaa jyrkästi."}
+     ],
+     "right": [{"fig": "kalvo/circle", "f": false}]},
+
+    {"type": "pohdi", "id": "protoni-elektroni", "title": "Protoni ja elektroni: miten radat eroavat?", "cols": "c46",
+     "left": [
+       {"p": "Sama vauhti, sama kenttä. Piirrä veikkauksesi molemmista radoista.", "f": false},
+       {"p": "Varaukset ovat erimerkkiset, joten radat kaartuvat **vastakkaisiin suuntiin**.", "f": "r"},
+       {"p": "Elektronin massa on noin $1840$ kertaa pienempi, joten sen radan säde on noin $1840$ kertaa **pienempi**.", "f": "r"}
+     ],
+     "right": [{"fig": "kalvo/pe", "f": false}]},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Deuteroni magneettikentässä", "box": "Esimerkki 1", "cols": "c64", "pen": false,
+     "left": [
+       {"p": "Deuteronin massa on $3{,}344 \\cdot 10^{-27}\\,\\text{kg}$ ja varaus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Se lentää vauhdilla ${8{,}0 \\cdot 10^{5}}\\,\\text{m/s}$ kohtisuoraan kenttään $0{,}35\\,\\text{T}$.", "f": false},
+       {"p": "**a)** Kuinka suuri magneettinen voima siihen vaikuttaa?", "f": false},
+       {"p": "**b)** Kuinka suuri on radan säde?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/deut", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: deuteroni", "box": "Ratkaisu 1", "cols": "c64", "pen": false,
+     "left": [
+       {"h": "a) Nopeus on kohtisuorassa kenttää vastaan"},
+       {"math": "F_\\text{m} = q v B \\sin 90^\\circ = q v B"},
+       {"math": "F_\\text{m} = 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 8{,}0 \\cdot 10^{5}\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot 0{,}35\\,\\text{T}"},
+       {"math": "F_\\text{m} \\approx {n:d_F14:2} \\cdot 10^{-14}\\,\\text{N}"},
+       {"h": "b) Magneettinen voima on keskeisvoima"},
+       {"math": "q v B = \\frac{m v^2}{r} \\;\\Rightarrow\\; r = \\frac{m v}{q B}", "main": true},
+       {"math": "r = \\frac{3{,}344 \\cdot 10^{-27}\\,\\text{kg} \\cdot 8{,}0 \\cdot 10^{5}\\,\\text{m/s}}{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0{,}35\\,\\text{T}} \\approx {n:d_r:2}\\,\\text{cm}"},
+       {"answer": "$F_\\text{m} \\approx {n:d_F14:2} \\cdot 10^{-14}\\,\\text{N}$ ja $r \\approx {n:d_r:2}\\,\\text{cm}$"}
+     ],
+     "right": [{"fig": "kalvo/deut-r", "f": false}],
+     "notes": "Rata kaartuu ylöspäin: positiivinen varaus, v oikealle, B sisään."},
+
+    {"type": "muistiinpano", "id": "valitsin", "title": "Nopeusvalitsin", "pen": true,
+     "left": [{"fig": "kalvo/selector", "f": false}],
+     "right": [
+       {"fig": "kalvo/selector-fbd"},
+       {"p": "Suoraan läpi, kun vastakkaiset voimat ovat yhtä suuret:"},
+       {"math": "|q| E = |q| v B \\;\\Rightarrow\\; v = E : B", "main": true}
+     ],
+     "notes": "Varaus supistuu: massa, varaus ja varauksen merkki eivät vaikuta."},
+
+    {"type": "kokeile", "id": "kokeile-valitsin", "title": "$B = 0{,}15\\,\\text{T}$, $E = 150\\,\\text{kV/m}$, $v = 1{,}0 \\cdot 10^6\\,\\text{m/s}$: entä nopeampana?", "poster": "fy7-2/spectrometer",
+     "notes": "Aseta protoni, $B = 0{,}15\\,\\text{T}$ paperista ulos, $E = 150\\,\\text{kV/m}$ ja $v = 1{,}0 \\cdot 10^{6}\\,\\text{m/s}$: rata on suora. Ennustakaa ja kokeilkaa sitten vauhdit $1{,}5$ ja $0{,}7$ ($\\cdot 10^{6}\\,\\text{m/s}$). Palauta vauhti $1{,}0 \\cdot 10^{6}\\,\\text{m/s}$ ennen alfahiukkasta ja vaihda sitten hiukkaseksi alfahiukkanen."},
+
+    {"type": "teoria", "id": "massaspektrometri", "title": "Massaspektrometri", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Valitsimesta tulevien ionien **vauhti tunnetaan**.", "f": false},
+       {"p": "Toisessa kentässä $B_2$ ne kulkevat puoliympyrän."},
+       {"p": "Osumakohdan etäisyys raosta on $d = 2r$."},
+       {"math": "m = \\frac{|q| B_2 r}{v}", "main": true},
+       {"p": "Samalla varauksella **raskaammat ionit osuvat kauemmas**: isotoopit erottuvat."}
+     ],
+     "right": [{"fig": "kalvo/spectrometer", "f": false, "crop": "0 0 590 385"}]},
+
+    {"type": "esimerkki", "id": "esim2", "title": "Mikä ioni osui ilmaisimeen?", "box": "Esimerkki 2", "cols": "c64", "pen": false,
+     "left": [
+       {"p": "Nopeusvalitsimessa $E = 7{,}50 \\cdot 10^{4}\\,\\text{V/m}$ ja $B_1 = 0{,}250\\,\\text{T}$. Yksittäin positiivisesti varattu ioni ${(q = 1{,}602 \\cdot 10^{-19}\\,\\text{C})}$ kulkee läpi ja kaartuu kentässä $B_2 = 0{,}350\\,\\text{T}$.", "f": false},
+       {"p": "Se osuu ilmaisimeen $21{,}3\\,\\text{cm}$:n päähän raosta.", "f": false},
+       {"p": "**a)** Mikä on ionin vauhti?", "f": false},
+       {"p": "**b)** Mikä on ionin massa yksikössä $\\text{u}$ ${(1\\,\\text{u} = 1{,}661 \\cdot 10^{-27}\\,\\text{kg})}$?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/carbon", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: ionin massa", "box": "Ratkaisu 2", "cols": "c64", "pen": true,
+     "left": [
+       {"h": "a) Valitsimessa voimat kumoavat toisensa"},
+       {"math": "v = \\frac{E}{B_1} = \\frac{7{,}50 \\cdot 10^{4}\\,\\text{V/m}}{0{,}250\\,\\text{T}} = {n:c_v5:3} \\cdot 10^{5}\\,\\text{m/s}"},
+       {"h": "b) Kentässä $B_2$ voima on keskeisvoima, $r = d : 2$"},
+       {"math": "q v B_2 = \\frac{m v^2}{r} \\;\\Rightarrow\\; m = \\frac{q B_2 r}{v}", "main": true},
+       {"math": "m = \\frac{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0{,}350\\,\\text{T} \\cdot 0{,}1065\\,\\text{m}}{3{,}00 \\cdot 10^{5}\\,\\text{m/s}}"},
+       {"math": "m = {n:c_m26:3} \\cdot 10^{-26}\\,\\text{kg} \\approx {n:c_u:3}\\,\\text{u}"},
+       {"answer": "$v = {n:c_v5:3} \\cdot 10^{5}\\,\\text{m/s}$ ja $m \\approx {n:c_u:3}\\,\\text{u}$ (C-12)"}
+     ],
+     "right": [{"fig": "kalvo/carbon", "f": false}],
+     "notes": "Järkevyys: hiili-12-atomin massa on $12\\,\\text{u}$. Hiili-14-ionit osuisivat samoissa kentissä kauemmas, ja siksi ne voidaan laskea erikseen."},
+
+    {"type": "pohdi", "id": "kiihdytin", "title": "Miksi kiihdytin tarvitsee molemmat kentät?", "cols": "c64",
+     "left": [{"img": "pics/fy7/berkeley-cyclotron.webp", "alt": "Mustavalkoinen valokuva suuren syklotronin sähkömagneetista ja tyhjiökammiosta.", "f": false}],
+     "right": [
+       {"p": "Magneettinen voima ei tee työtä. Vain **sähkökenttä** kasvattaa energiaa. Levosta lähtevälle hiukkaselle:"},
+       {"math": "|q| U = \\tfrac{1}{2} m v^2"},
+       {"p": "**Magneetit** taivuttavat suihkua, jotta hiukkanen kulkee saman kiihdytysvälin läpi yhä uudelleen."}
+     ],
+     "notes": "Kaava pätee levosta lähtevälle hiukkaselle. Berkeleyn syklotroni vuodelta 1939; rata laajenee vauhdin mukana."}
+  ]
+}

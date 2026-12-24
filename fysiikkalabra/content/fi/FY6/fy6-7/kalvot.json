@@ -1,0 +1,495 @@
+{
+ "title": "Sähköenergia kotona",
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · luku 7",
+   "fig": "kalvo/title",
+   "keys": [
+    "Energia on **teho kertaa aika**",
+    "**Kilowattitunti** on energian yksikkö",
+    "**Sähkölasku** ja säästökeinot"
+   ],
+   "notes": "Paljasta käsitteet yksi kerrallaan. Kysy, mitä yksikköä kotona tulevassa sähkölaskussa käytetään."
+  },
+  {
+   "type": "tilanne",
+   "id": "ilta",
+   "title": "Talvi-ilta kotona",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-7/hero",
+     "crop": "80 30 1070 505",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Kiuas lämpenee, vedenkeitin kiehuu, jääkaappi hurisee ja televisio on auki.",
+     "f": false
+    },
+    {
+     "p": "Sähkölaskussa ei yleensä lue yhtään wattia, vaan **kilowattitunteja** ja niiden hinta."
+    },
+    {
+     "p": "**Mistä riippuu, kuinka paljon laite kasvattaa sähkölaskua?**"
+    }
+   ],
+   "notes": "Kerää vastaukset taululle. Palaa niihin lopussa."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "Kumpi käyttää vuorokaudessa enemmän sähköenergiaa?",
+   "left": [
+    {
+     "p": "Vedenkeitin: $2000\\,\\text{W}$, yhteensä $12\\,\\text{min}$. Jääkaapin kompressori: $100\\,\\text{W}$, yhteensä $8\\,\\text{h}$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-kettle"
+      },
+      {
+       "fig": "kalvo/opt-fridge",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-equal"
+      },
+      {
+       "fig": "kalvo/opt-unknown"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** jääkaappi $0{,}10\\,\\text{kW} \\cdot 8{,}0\\,\\text{h} = {n:day-fridge-kWh:2}\\,\\text{kWh}$, keitin $2{,}0\\,\\text{kW} \\cdot 0{,}20\\,\\text{h} = {n:day-kettle-kWh:2}\\,\\text{kWh}$."
+    }
+   ],
+   "notes": "A keitin, B jääkaappi, C yhtä paljon, D ei voi verrata. Jokainen valitsee ja perustelee ennen paljastusta. Oikea on B: teho on kahdeskymmenesosa, mutta käyttöaika neljäkymmenkertainen."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "energia",
+   "title": "Teho ja sähköenergia",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Teho** kertoo, kuinka nopeasti laite käyttää energiaa. **Energia** kertoo, kuinka paljon.",
+     "f": false
+    },
+    {
+     "p": "Kun teho pysyy vakiona:"
+    },
+    {
+     "math": "E = Pt",
+     "main": true,
+     "f": "e"
+    },
+    {
+     "symbols": [
+      [
+       "$E$",
+       "energia (J, kWh)"
+      ],
+      [
+       "$P$",
+       "teho (W, kW)"
+      ],
+      [
+       "$t$",
+       "aika (s, h)"
+      ]
+     ],
+     "f": "e"
+    },
+    {
+     "p": "Koska $P = UI$, niin $E = UIt$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/area",
+     "crop": "20 30 540 394",
+     "f": "e"
+    }
+   ],
+   "notes": "Watit ja sekunnit antavat joulet, kilowatit ja tunnit kilowattitunnit."
+  },
+  {
+   "type": "tilanne",
+   "id": "pinta-ala",
+   "title": "Kumpi pinta-ala on suurempi?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/power-time",
+     "crop": "0 20 600 450",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Keitin: $2{,}0\\,\\text{kW}$ kuusi minuuttia.",
+     "f": false
+    },
+    {
+     "p": "Televisio: $0{,}10\\,\\text{kW}$ kaksi tuntia.",
+     "f": false
+    },
+    {
+     "p": "Energia on kuvaajan ja aika-akselin väliin jäävä **pinta-ala**.",
+     "f": false
+    },
+    {
+     "p": "Kumpikin: ${n:kettle-6min-kWh:2}\\,\\text{kWh}$.",
+     "f": "b"
+    }
+   ],
+   "notes": "Kysy ennen viimeistä paljastusta: kumpi ala on suurempi? Laskekaa molemmat."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kwh",
+   "title": "Kilowattitunti on energian yksikkö",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "$1\\,\\text{kWh}$ on energia, jonka $1\\,\\text{kW}$:n teholla toimiva laite käyttää tunnissa.",
+     "f": false
+    },
+    {
+     "math": "1\\,\\text{kWh} = 1000\\,\\text{W} \\cdot 3600\\,\\text{s}",
+     "f": "m"
+    },
+    {
+     "math": "1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}",
+     "main": true,
+     "f": "m"
+    },
+    {
+     "p": "Kilowatti **kertaa** tunti, ei kilowattia tunnissa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-7/kwh",
+     "crop": "20 20 570 334",
+     "f": false
+    }
+   ],
+   "notes": "Pysähdy: kuinka monta kilowattituntia on $10{,}8\\,\\text{MJ}$? Vastaus $3{,}0\\,\\text{kWh}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "virta",
+   "title": "Kuinka suuren virran vedenkeitin ottaa?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Lämmittävän laitteen teho on $P = UI$.",
+     "f": false
+    },
+    {
+     "math": "I = \\frac{P}{U} = \\frac{2000\\,\\text{W}}{230\\,\\text{V}} \\approx {n:kettle-I:2}\\,\\text{A}"
+    },
+    {
+     "p": "Puhelimen laturi ottaa vain murto-osan ampeerista."
+    },
+    {
+     "p": "Kodin virtapiirien sulakkeet rajoittavat, kuinka monta suuritehoista laitetta samassa piirissä voi olla päällä yhtä aikaa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/socket",
+     "crop": "40 40 550 360",
+     "f": false
+    }
+   ],
+   "notes": "Anna laskea ennen paljastusta. $230\\,\\text{V}$ on vaihtojännitteen tehollinen arvo. $P = UI$ käy, kun virta ja jännite ovat samanvaiheiset, kuten lämmittävissä laitteissa."
+  },
+  {
+   "type": "pohdi",
+   "id": "pieni",
+   "title": "Voiko pienitehoinen laite kuluttaa paljon?",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Kiukaan teho on $6{,}0\\,\\text{kW}$ ja television $100\\,\\text{W}$.",
+     "f": false
+    },
+    {
+     "answer": "**Voi**, jos se on päällä pitkään."
+    },
+    {
+     "p": "Televisio käyttää $90$ tunnissa saman verran kuin kiuas yhdellä saunomiskerralla.",
+     "f": "c"
+    },
+    {
+     "p": "Jääkaappi on kytkettynä koko vuorokauden, ja sen kompressori käy yhteensä noin $8\\,\\text{h}$."
+    },
+    {
+     "p": "Valmiustilassa $1\\,\\text{W}$:n teho kuluttaa vuodessa noin ${n:standby-1W-year-kWh:1}\\,\\text{kWh}$."
+    },
+    {
+     "p": "Eniten kuluttavat laitteet, joissa **sekä teho että aika** ovat suuria: sähkölämmitys, lämminvesivaraaja ja sähkökiuas."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sauna-tv",
+     "crop": "10 10 580 480",
+     "f": false
+    }
+   ],
+   "notes": "Lämmittävissä laitteissa sähköenergia muuttuu vastuksen sisäenergiaksi, joka siirtyy lämpönä veteen, ilmaan tai kiviin."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "lasku",
+   "title": "Sähkölasku",
+   "cols": "c64",
+   "left": [
+    {
+     "math": "K = aE + K_\\text{perus}",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "symbols": [
+      [
+       "$K$",
+       "summa (€)"
+      ],
+      [
+       "$a$",
+       "hinta (€/kWh)"
+      ],
+      [
+       "$E$",
+       "energia (kWh)"
+      ],
+      [
+       "$K_\\text{perus}$",
+       "perusmaksut (€)"
+      ]
+     ],
+     "f": "k"
+    },
+    {
+     "p": "Hintaan $a$ kuuluvat energia ja siirto."
+    },
+    {
+     "p": "Kauden energia on sähkömittarin **lukemien erotus**."
+    },
+    {
+     "p": "$18\\,\\text{snt/kWh} = 0{,}18\\,\\text{€/kWh}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/readings",
+     "crop": "5 10 590 400",
+     "f": false
+    }
+   ],
+   "notes": "Korosta: hinta kerrotaan energialla, perusmaksut lisätään kerran."
+  },
+  {
+   "type": "tilanne",
+   "id": "mittari",
+   "title": "Sähkömittari laskee energiaa",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy6/electricity-meter.webp",
+     "alt": "Vanha musta sähkömittari seinällä: numerorulla, yksikkö kWh ja pyörivä levy.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Mittarissa on numerorulla ja pyörivä levy. Kumpi kertoo tehosta, kumpi energiasta?",
+     "f": false
+    },
+    {
+     "p": "**Numerorulla: energia.** Lukema on kilowattitunteina."
+    },
+    {
+     "p": "**Levy: teho.** Se pyörii sitä nopeammin, mitä suurempi teho kodissa on käytössä."
+    }
+   ],
+   "notes": "Vastaus: levyn nopeus kertoo tehosta, numerorullan lukema energiasta."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Kylpyhuoneen lattialämmitys",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Lattialämmityksen teho on $0{,}80\\,\\text{kW}$. Termostaatti pitää sen päällä keskimäärin $6\\,\\text{h}\\ 15\\,\\text{min}$ vuorokaudessa.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka paljon sähköenergiaa lämmitys käyttää $30$ vuorokaudessa?",
+     "f": false
+    },
+    {
+     "p": "**b)** Paljonko se maksaa, kun sähkö maksaa siirtoineen $18\\,\\text{snt/kWh}$?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/floor",
+     "crop": "0 0 600 416",
+     "f": false
+    }
+   ],
+   "notes": "Anna opiskelijoiden muuntaa aika tunneiksi itse ennen ratkaisua."
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk1",
+   "title": "Ratkaisu: lattialämmitys",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$t = 30 \\cdot 6{,}25\\,\\text{h} = {n:ex-t:4}\\,\\text{h}$"
+    },
+    {
+     "h": "a) Teho on vakio: energia on teho kertaa aika"
+    },
+    {
+     "math": "E = Pt = 0{,}80\\,\\text{kW} \\cdot {n:ex-t:4}\\,\\text{h} = {n:ex-E:3}\\,\\text{kWh}"
+    },
+    {
+     "h": "b) Hinta kerrotaan energialla"
+    },
+    {
+     "math": "K = aE = 0{,}18\\,\\tfrac{\\text{€}}{\\text{kWh}} \\cdot {n:ex-E:3}\\,\\text{kWh} = {n:ex-cost:2}\\,\\text{€}"
+    },
+    {
+     "answer": "$E \\approx {n:ex-E:2}\\,\\text{kWh}$ ja $K \\approx {n:ex-cost:2}\\,\\text{€}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/floor",
+     "crop": "0 0 600 416",
+     "f": false
+    }
+   ],
+   "notes": "$15\\,\\text{min} = 0{,}25\\,\\text{h}$, ei $0{,}15\\,\\text{h}$. Järkevyys: vuorokaudessa $5{,}0\\,\\text{kWh}$ eli noin $0{,}90\\,\\text{€}$, kuukaudessa noin $27\\,\\text{€}$. Perusmaksut kuuluvat koko kodin laskuun."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "Mikä säästää vuodessa eniten sähköenergiaa?",
+   "left": [
+    {
+     "p": "**A** valmiustila pois ($3\\,\\text{W}$, $21\\,\\text{h}$ päivässä), **B** keitin ($2\\,\\text{kW}$) $10\\,\\text{min}$ päivässä vähemmän, **C** viisi $40\\,\\text{W}$:n lamppua $5\\,\\text{W}$:n LEDeiksi ($3\\,\\text{h}$ päivässä), **D** sauna ($6\\,\\text{kW}$, $1{,}5\\,\\text{h}$) kerran viikossa harvemmin.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/save-standby"
+      },
+      {
+       "fig": "kalvo/save-kettle"
+      },
+      {
+       "fig": "kalvo/save-led"
+      },
+      {
+       "fig": "kalvo/save-sauna",
+       "right": true
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**D.** Säästöt vuodessa: A ${n:save-standby-kWh:2}$, B ${n:save-kettle-kWh:2}$, C ${n:save-led-kWh:2}$ ja D ${n:save-sauna-kWh:3}\\,\\text{kWh}$."
+    }
+   ],
+   "notes": "Esimerkkiaineiston oletukset: keitin 2,0 kW, valmiustila 21 h päivässä, lamput 3,0 h päivässä, kiuas 6,0 kW ja 1,5 h, 52 viikkoa."
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe",
+   "title": "Etsi virhe",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Opiskelija laskee keittimen energian:",
+     "f": false
+    },
+    {
+     "math": "E = 2000\\,\\text{W} \\cdot 15\\,\\text{min} = 30\\,000\\,\\text{kWh}",
+     "f": false
+    },
+    {
+     "p": "Mikä on vialla?",
+     "f": false
+    },
+    {
+     "p": "Yksiköitä ei ole muunnettu:"
+    },
+    {
+     "math": "E = 2{,}0\\,\\text{kW} \\cdot 0{,}25\\,\\text{h} = {n:virhe-right:2}\\,\\text{kWh}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/kettle-time",
+     "crop": "20 40 550 370",
+     "f": false
+    }
+   ],
+   "notes": "Suuruusluokka paljastaa virheen: $30\\,000\\,\\text{kWh}$ on enemmän kuin omakotitalo käyttää vuodessa."
+  },
+  {
+   "type": "pohdi",
+   "id": "loppu",
+   "title": "Lopuksi: kaksi kysymystä",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**1.** Kuinka monta megajoulea on $2{,}0\\,\\text{kWh}$?",
+     "f": false
+    },
+    {
+     "p": "**2.** $10\\,\\text{W}$:n lamppu palaa yhteensä $100\\,\\text{h}$. Kuinka monta kilowattituntia se käyttää?",
+     "f": false
+    },
+    {
+     "p": "**1.** $2{,}0 \\cdot 3{,}6\\,\\text{MJ} = {n:exit-1:2}\\,\\text{MJ}$",
+     "f": "v1"
+    },
+    {
+     "p": "**2.** $0{,}010\\,\\text{kW} \\cdot 100\\,\\text{h} = {n:exit-2:2}\\,\\text{kWh}$",
+     "f": "v2"
+    },
+    {
+     "p": "Miksi laskussa on kilowattitunteja eikä watteja?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lamp-meter",
+     "crop": "20 40 550 320",
+     "f": false
+    }
+   ],
+   "notes": "Vastaukset ensin vihkoon tai parille. Vastaus viimeiseen: laskussa maksetaan energiasta, joka on teho kertaa aika."
+  }
+ ]
+}

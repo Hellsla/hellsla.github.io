@@ -71,7 +71,7 @@ if (ROOT / "assets/shared/theme-icons").is_dir():             # the chapter icon
     shutil.copytree(ROOT / "assets/shared/theme-icons", SITE / "theme-icons", dirs_exist_ok=True)
 if (ROOT / "assets/shared/brand").is_dir():                   # the Ruukkilabra logos and favicon (scripts/brand_logos.py); test copies may leave them out
     shutil.copytree(ROOT / "assets/shared/brand", SITE / "brand", dirs_exist_ok=True)
-_kalvot = oppituntikalvot.write(SITE)                         # the teacher's lesson slides, ruukkilab.fi/kalvot/<id> (work queue 87.20; scripts/oppituntikalvot.py): no link from any page, noindex, not in the sitemap
+_kalvot = oppituntikalvot.write(SITE)                         # Finnish and English (B 879, B 914, B 928); the teacher's lesson slides, ruukkilab.fi/kalvot/<id> (work queue 87.20; scripts/oppituntikalvot.py): no link from any page, noindex, not in the sitemap
 if (ROOT / "assets/units").is_dir():                          # the local courses' unit components (scripts/units.py)
     shutil.copytree(ROOT / "assets/units", SITE / "units", dirs_exist_ok=True)
 if (ROOT / "assets/audio").is_dir():                          # recorded read-aloud (scripts/readaloud_audio.py): the manifests audio/fi/<page>.json, read by readaloud.js; the mp3 files are in Hellsla/ruukkilabra-audio and join the published site in the deploy

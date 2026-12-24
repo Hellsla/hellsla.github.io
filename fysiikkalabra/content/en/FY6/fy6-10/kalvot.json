@@ -1,0 +1,443 @@
+{
+ "title": "Electric charge and Coulomb's law",
+ "calc": {
+  "F4": "8.988*12*8.0/0.060**2/100000"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · chapter 10",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Electric charge** and elementary charge",
+    "Charge is **conserved**",
+    "**Coulomb's law**"
+   ],
+   "notes": "Reveal the arrows: opposite signs attract, same signs repel. Ask first in which direction the forces point."
+  },
+  {
+   "type": "tilanne",
+   "id": "herata",
+   "title": "Why does a balloon stick to a wall?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "crop": "230 70 730 480",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "A balloon rubbed on a wool sweater stays on a wall without tape.",
+     "f": false
+    },
+    {
+     "p": "A comb rubbed on hair lifts small bits of paper.",
+     "f": false
+    },
+    {
+     "p": "**The wall and the paper are not charged.** Why is there an attraction?"
+    }
+   ],
+   "notes": "Show the balloon and the wall. Collect guesses on the board; return to them on slide 6."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "varaus",
+   "title": "Charge and elementary charge",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Electric charge** $Q$, unit coulomb $\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "Proton $+e$, electron $-e$. The smallest charge that occurs free is the **elementary charge** $e$.",
+     "f": false
+    },
+    {
+     "math": "Q = ne",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "p": "$Q$ here the magnitude of the charge, $n$: number of extra or missing electrons",
+     "f": "k"
+    },
+    {
+     "p": "$e = 1.602 \\cdot 10^{-19}\\,\\text{C}$",
+     "f": "k"
+    },
+    {
+     "p": "An object is charged when it has more or fewer electrons than protons."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/signs",
+     "f": false
+    }
+   ],
+   "notes": "Charge is always a whole number times the elementary charge. Ask: can a charge be $0.5e$? (No.) Balloon $-50\\,\\text{nC}$: about $3.1 \\cdot 10^{11}$ extra electrons."
+  },
+  {
+   "type": "tilanne",
+   "id": "hankaus",
+   "title": "Rubbing moves electrons",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/hankaus",
+     "crop": "0 0 600 350",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "A balloon is rubbed on wool."
+    },
+    {
+     "p": "Electrons move from the wool to the balloon."
+    },
+    {
+     "p": "The balloon gets a **negative** charge and the wool an equal **positive** charge."
+    }
+   ],
+   "notes": "Stress: rubbing does not create charge. The protons stay in the nuclei of the atoms."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sailyminen",
+   "title": "Law of conservation of charge",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Charge is **neither created nor destroyed**.",
+     "f": false
+    },
+    {
+     "p": "The total charge of an isolated system stays the same.",
+     "f": false
+    },
+    {
+     "p": "An object can be charged by **rubbing**, **contact** and **induction**."
+    },
+    {
+     "p": "Two identical metal spheres share their common charge **equally** in contact.",
+     "f": "after"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/touch",
+     "f": false
+    }
+   ],
+   "notes": "Ask before the reveal: what is the charge of each after the contact?"
+  },
+  {
+   "type": "pohdi",
+   "id": "seina",
+   "title": "Why does the balloon stay? Who is right?",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Aino:** the balloon pulls electrons out of the wall, and the wall becomes positive.",
+     "f": false
+    },
+    {
+     "p": "**Bea:** the charges in the wall's molecules shift slightly, and the nearer positive ends attract the balloon more than the negative ends repel it.",
+     "f": false
+    },
+    {
+     "p": "**Cem:** a charged object attracts all objects in the same way as the Earth.",
+     "f": false
+    },
+    {
+     "p": "**Bea.** The wall stays neutral.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wall",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses and justifies before the reveal. A negative balloon repels electrons, and no charge moves from the wall to the balloon. Cem: like charges repel, so the phenomenon is not like gravity."
+  },
+  {
+   "type": "tilanne",
+   "id": "influenssi",
+   "title": "Induction and polarisation",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/influenssi",
+     "crop": "0 0 600 348",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "**Conductor:** free electrons move. The sphere stays neutral; it is left charged only if it is connected to the ground for a moment."
+    },
+    {
+     "p": "**Insulator:** the molecules become **polarised**."
+    },
+    {
+     "p": "The charge of opposite sign is nearer, so the attraction is greater."
+    }
+   ],
+   "notes": "The force weakens as the distance grows, so the nearer charge decides."
+  },
+  {
+   "type": "tilanne",
+   "id": "kipina",
+   "title": "A spark at the door handle",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/spark",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "On a dry winter day a charge, typically **under a microcoulomb**, is discharged from your body."
+    },
+    {
+     "p": "The discharge lasts about a microsecond."
+    },
+    {
+     "p": "The current is for a moment **of the order of an ampere**: $I = Q : t$."
+    }
+   ],
+   "notes": "In lightning the current is much larger. Electric current is moving charge."
+  },
+  {
+   "type": "tilanne",
+   "id": "kentta",
+   "title": "An electric field around a charge",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/kentta",
+     "crop": "0 0 600 325",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The **direction of a field line** is the direction of the force on a small positive test charge."
+    },
+    {
+     "p": "Outwards from a positive charge, inwards into a negative one."
+    },
+    {
+     "p": "Near the charge the lines are close together: the field is strong."
+    }
+   ],
+   "notes": "The strength of the field is calculated only in the chapter Uniform electric field."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "The distance doubles. What happens to the force?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "Two $+20\\,\\text{nC}$ spheres: at a distance of $3.0\\,\\text{cm}$ the force is $F_0$. They are moved to $6.0\\,\\text{cm}$ apart.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-c"
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** the force drops to a quarter."
+    }
+   ],
+   "notes": "Everyone chooses and justifies. Check next with the simulation."
+  },
+  {
+   "type": "kokeile",
+   "id": "etaisyys",
+   "title": "Measure: force and distance",
+   "poster": "kalvo/coulomb",
+   "notes": "Charges $+20\\,\\text{nC}$. Read the force at the distances $3.0$, $6.0$ and $12\\,\\text{cm}$ ($4.0$; $1.0$; $0.25\\,\\text{mN}$). Mark the points and switch the horizontal axis to the inverse of the square of the distance. Finally show the field lines."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "coulomb",
+   "title": "Coulomb's law",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "F = k\\,\\frac{\\lvert q_1 q_2 \\rvert}{r^2}",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "p": "$F$ force ($\\text{N}$), $q_1, q_2$ charges ($\\text{C}$), $r$ distance ($\\text{m}$)",
+     "f": "k"
+    },
+    {
+     "math": "k = 8.988 \\cdot 10^{9}\\,\\tfrac{\\text{N}\\,\\text{m}^2}{\\text{C}^2}",
+     "f": "k"
+    },
+    {"p": "Holds for point charges; for small spheres $r$ is the distance between the centres.", "f": "k"}, {
+     "p": "Double the distance: a **quarter** of the force."
+    },
+    {
+     "p": "Force and reaction force: $\\qf{\\overline{F}_{12}} = -\\qf{\\overline{F}_{21}}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/coulomb",
+     "crop": "0 0 600 364",
+     "f": false
+    }
+   ],
+   "notes": "Point charges; for spheres the distance is measured between the centres. The direction is worked out from the signs."
+  },
+  {
+   "type": "pohdi",
+   "id": "vastavoima",
+   "title": "The charge of sphere 2 is doubled. How do the forces change?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "At first each charge is $+20\\,\\text{nC}$. The charge of sphere 2 is increased to $+40\\,\\text{nC}$, the distance stays the same.",
+     "f": false
+    },
+    {
+     "p": "Which force grows: the one on sphere 1 or on sphere 2?",
+     "f": false
+    },
+    {
+     "p": "**Both double** and stay equal to each other.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/unequal",
+     "f": false
+    }
+   ],
+   "notes": "Common mistake: a larger charge would act with a greater force. You can show this with the simulation."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Two spheres on insulating rods",
+   "box": "Example",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The charges of two small spheres are $+12\\,\\text{nC}$ and $-8.0\\,\\text{nC}$. The distance between their centres is $6.0\\,\\text{cm}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Do the spheres attract or repel each other?",
+     "f": false
+    },
+    {
+     "p": "**b)** How large is the electric force between the spheres?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rods",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk",
+   "title": "Solution: two spheres",
+   "box": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Direction from the signs",
+     "f": "dir"
+    },
+    {
+     "p": "Charges of opposite signs: the spheres **attract** each other.",
+     "f": "dir"
+    },
+    {
+     "h": "b) Coulomb's law, point charges"
+    },
+    {
+     "math": "F = k\\,\\frac{\\lvert q_1 q_2 \\rvert}{r^2}",
+     "main": true
+    },
+    {
+     "math": "F = 8.988 \\cdot 10^{9}\\,\\tfrac{\\text{N}\\,\\text{m}^2}{\\text{C}^2} \\cdot \\frac{12 \\cdot 10^{-9}\\,\\text{C} \\cdot 8.0 \\cdot 10^{-9}\\,\\text{C}}{(0.060\\,\\text{m})^2}"
+    },
+    {
+     "math": "F = {n:F4:4} \\cdot 10^{-4}\\,\\text{N}"
+    },
+    {
+     "answer": "The spheres attract each other with a force $F \\approx {n:esim-F:2}\\,\\text{mN}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rods-f",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: $10^{10} \\cdot 10^{-16} : 0.004 \\approx 2.5 \\cdot 10^{-4}$ (unit $\\text{N}$). The force is equal to the weight of a mass of about ${n:esim-paino-mg:2}\\,\\text{mg}$. At half the distance ${n:esim-F-puolet:2}\\,\\text{mN}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "kolme",
+   "title": "What is the net force on the middle charge?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Two equal charges of the same sign are on one line on opposite sides of the middle charge, at equal distances from it.",
+     "f": false
+    },
+    {
+     "math": "\\qf{\\overline{F}} = \\qf{\\overline{F}_1} + \\qf{\\overline{F}_2}",
+     "f": false
+    },
+    {
+     "p": "**Zero:** the forces are equal in magnitude and opposite in direction, $\\overline{F} = \\overline{0}$.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/three",
+     "f": false
+    }
+   ],
+   "notes": "The forces of several charges are calculated separately and added as vectors."
+  }
+ ]
+}

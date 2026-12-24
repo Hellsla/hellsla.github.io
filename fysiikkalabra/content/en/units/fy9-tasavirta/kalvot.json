@@ -1,0 +1,100 @@
+{
+ "title": "Direct-current circuits and electrical energy",
+ "calc": {"Rp": "10*15/(10+15)", "R": "4+10*15/(10+15)", "I": "18/(4+10*15/(10+15))", "Up": "18/(4+10*15/(10+15))*10*15/(10+15)", "I2": "18/(4+10*15/(10+15))*10*15/(10+15)/10"},
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · review", "fig": "fy9-tasavirta/hero", "keys": ["Current, voltage and resistance", "Connections and Kirchhoff's laws", "Power, energy and sources"],
+   "notes": "Review lesson: prediction, summary, recognising the law, common mistakes, one worked example and discussion."},
+
+  {"type": "ennusta", "id": "ennuste", "title": "The switch is closed. How does lamp $\\text{L}_1$ change?", "cols": "c46",
+   "left": [{"p": "The source is ideal: its terminal voltage stays the same.", "f": false},
+     {"options": [{"text": "Gets brighter"}, {"text": "Gets dimmer"}, {"text": "Does not change", "right": true}], "f": false},
+     {"p": "**No change:** the voltage across $\\text{L}_1$ is still the same. The current from the source does increase."}],
+   "right": [{"fig": "kalvo/kytkin", "f": false}],
+   "notes": "Everyone chooses and justifies before the reveal."},
+
+  {"type": "muistiinpano", "id": "suureet", "title": "Current, voltage, resistance", "cols": "c46",
+   "left": [{"math": "I = \\frac{\\Delta Q}{\\Delta t}", "main": true},
+     {"math": "U = RI, \\quad R = \\rho\\,\\frac{\\ell}{A}", "main": true, "f": "k"},
+     {"symbols": [["$I$", "current ($\\text{A}$)"], ["$U$", "voltage ($\\text{V}$)"], ["$R$", "resistance ($\\Omega$)"], ["$\\rho$", "resistivity ($\\Omega\\cdot\\text{m}$)"]], "f": "k"},
+     {"p": "An ammeter is connected **in series**, a voltmeter **in parallel**."}],
+   "right": [{"fig": "kalvo/mittarit", "f": false}]},
+
+  {"type": "muistiinpano", "id": "kytkennat", "title": "Connections and Kirchhoff's laws", "cols": "c46",
+   "left": [{"h": "In series", "f": false},
+     {"math": "R = R_1 + R_2 + \\ldots", "f": false},
+     {"h": "In parallel"},
+     {"math": "\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2} + \\ldots", "f": "r"},
+     {"h": "Kirchhoff's laws"},
+     {"math": "\\Sigma I_\\text{in} = \\Sigma I_\\text{out}", "main": true, "f": "l"},
+     {"math": "\\Sigma \\Delta V = 0", "main": true, "f": "l"}],
+   "right": [{"fig": "kalvo/kytkennat", "f": false}]},
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Series or parallel?", "sim": "fy6-4", "poster": "fy9-tasavirta/hero", "notes": "Choose the connection. Before switching, ask whether the main current grows or shrinks; compare the speed of the dots."},
+
+  {"type": "teoria", "id": "teho", "title": "Power and energy", "cols": "c46",
+   "left": [{"math": "P = UI = RI^2 = \\frac{U^2}{R}", "main": true, "f": false},
+     {"p": "The forms $RI^2$ and $\\tfrac{U^2}{R}$ hold only for a resistor."},
+     {"math": "W = P\\,\\Delta t"},
+     {"math": "1\\,\\text{kWh} = 3.6\\,\\text{MJ}"},
+     {"p": "**In series** the larger $R$ takes more power, **in parallel** the smaller one."}],
+   "right": [{"fig": "kalvo/mokki", "f": false}]},
+
+  {"type": "teoria", "id": "paristo", "title": "Battery and rechargeable battery", "cols": "c46",
+   "left": [{"p": "Model: emf $E$ and internal resistance $R_\\text{s}$ in series.", "f": false},
+     {"math": "U = E - R_\\text{s}I", "main": true},
+     {"math": "I = \\frac{E}{R + R_\\text{s}}", "main": true},
+     {"p": "$(I, U)$ line: intercept $E$ on the vertical axis, slope $-R_\\text{s}$."},
+     {"p": "The energy of a battery is $W = UQ$. $\\text{Ah}$ is a unit of charge."}],
+   "right": [{"fig": "fy9-tasavirta/napa", "f": false}]},
+
+  {"type": "teoria", "id": "tunnista", "title": "How do I recognise what I need?",
+   "left": [{"fig": "kalvo/tunnista", "f": false}],
+   "notes": "First the circuit: what is in series and what in parallel. Then the laws."},
+
+  {"type": "pohdi", "id": "virhe-virta", "title": "Mistake 1: is current used up in the lamp?", "cols": "c46",
+   "left": [{"p": "Ammeter $\\text{A}_1$ reads $0.30\\,\\text{A}$. What does $\\text{A}_2$ read after the lamp?", "f": false},
+     {"p": "**The same current**, $0.30\\,\\text{A}$.", "f": "x"},
+     {"p": "The lamp converts **energy**, not current."}],
+   "right": [{"fig": "kalvo/virta", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-jannite", "title": "Mistake 2: what is the voltage across the resistor?", "cols": "c46",
+   "left": [{"p": "How large is the voltage across the $40\\,\\Omega$ resistor?", "f": false},
+     {"p": "**$8.0\\,\\text{V}$**, not $12\\,\\text{V}$.", "f": "x"},
+     {"p": "First find the current: $I = \\tfrac{12\\,\\text{V}}{60\\,\\Omega} = 0.20\\,\\text{A}$, then $U_2 = R_2 I$."}],
+   "right": [{"fig": "kalvo/jannite", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-lamppu", "title": "Mistake 3: the filament lamp and Ohm's law", "cols": "c46",
+   "left": [{"p": "Why is the curve of the lamp not a straight line?", "f": false},
+     {"p": "**The filament heats up**, and its resistance grows."},
+     {"p": "The resistance of the lamp is found separately at each point: $R = \\tfrac{U}{I}$."}],
+   "right": [{"fig": "kalvo/lamppu", "f": false}]},
+
+  {"type": "esimerkki", "id": "esim", "title": "Three resistors", "cols": "c46",
+   "left": [{"p": "The terminal voltage of a source is $18\\,\\text{V}$. A $4.0\\,\\Omega$ resistor is in series, followed by $10\\,\\Omega$ and $15\\,\\Omega$ resistors in parallel.", "f": false},
+     {"p": "**a)** How large is the current from the source?", "f": false},
+     {"p": "**b)** How large is the current in the $10\\,\\Omega$ resistor?", "f": false}],
+   "right": [{"fig": "kalvo/esim", "f": false}]},
+
+  {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Solution: three resistors", "cols": "c64",
+   "left": [{"h": "a) First the total resistance"},
+     {"math": "\\frac{1}{R_{23}} = \\frac{1}{10\\,\\Omega} + \\frac{1}{15\\,\\Omega} \\ \\Rightarrow \\ R_{23} = {n:Rp:2}\\,\\Omega"},
+     {"math": "R = 4.0\\,\\Omega + {n:Rp:2}\\,\\Omega = {n:R:2}\\,\\Omega"},
+     {"math": "I = \\frac{U}{R} = \\frac{18\\,\\text{V}}{{n:R:2}\\,\\Omega} = {n:I:2}\\,\\text{A}", "main": true},
+     {"h": "b) Parallel branches have the same voltage"},
+     {"math": "U_{23} = R_{23}I = {n:Up:3}\\,\\text{V}"},
+     {"math": "I_2 = \\frac{U_{23}}{10\\,\\Omega} \\approx {n:I2:2}\\,\\text{A}"},
+     {"answer": "$I = {n:I:2}\\,\\text{A}$ and $I_2 \\approx {n:I2:2}\\,\\text{A}$"}],
+   "right": [{"fig": "kalvo/esim", "f": false}],
+   "notes": "Sense check: the 10 Ω branch takes a larger share of the current than the 15 Ω branch."},
+
+  {"type": "pohdi", "id": "mokki", "title": "Why does the cabin battery drain at such different rates?", "cols": "c46",
+   "left": [{"p": "A $12\\,\\text{V}$ battery holds $100\\,\\text{Ah}$. With the lights alone it lasts over a week, with the cool box about a day. Why?", "f": false},
+     {"p": "The devices are **in parallel**, so the currents add: $0.50\\,\\text{A} + 4.0\\,\\text{A} = 4.5\\,\\text{A}$."},
+     {"p": "The time is $t = \\tfrac{Q}{I}$: $200\\,\\text{h}$ with the lights alone, about $22\\,\\text{h}$ with both."}],
+   "right": [{"fig": "kalvo/mokki", "f": false}]},
+
+  {"type": "teoria", "id": "kooste", "title": "Summary", "cols": "c46",
+   "left": [{"list": ["First work out the **connection**.", "**Series:** same current. **Parallel:** same voltage.", "Current is not used up, energy is converted.", "$P = UI$ always holds.", "The terminal voltage of a battery falls when more current is drawn from it."]}],
+   "right": [{"fig": "kalvo/kytkennat", "f": false}]}
+ ]
+}

@@ -1,0 +1,142 @@
+{
+  "title": "Magneetit, magneettinen dipoli ja magneettikenttä",
+  "calc": {"tan30": "1/sqrt(3)", "bm30": "14/sqrt(3)", "b30": "sqrt(14**2+(14/sqrt(3))**2)"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · luku 1", "fig": "kalvo/title",
+     "keys": ["Magneetin navat: **magneettinen dipoli**", "**Magneettikenttä** ja kenttäviivat", "Magneettivuon tiheys $\\overline{B}$"],
+     "notes": "Aloita kysymyksellä: miksi kompassin neula osoittaa metsässä likimain pohjoiseen mutta kääntyy, kun viereen tuodaan magneetti?"},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Mihin neulan pohjoispää osoittaa?", "box": "Ennusta",
+     "left": [
+       {"p": "Magneetin pohjoisnapa $\\text{N}$ osoittaa itään. Kompassi on magneetin pohjoispuolella keskikohdan kohdalla. Maan kenttää ei ole. Kuvassa $\\text{P}$ on pohjoinen.", "f": false},
+       {"options": [{"fig": "kalvo/opt-south"}, {"fig": "kalvo/opt-west", "right": true}, {"fig": "kalvo/opt-north"}, {"fig": "kalvo/opt-east"}], "f": false},
+       {"p": "**B:** länteen, kohti etelänapaa. Kenttäviiva kulkee tässä pohjoisnavalta etelänavalle."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Tarkista seuraavan kalvon simulaatiossa."},
+
+    {"type": "kokeile", "id": "kierros", "title": "Maan kenttä pois, $\\varphi = 90^\\circ$: kierrä kompassia", "poster": "fy7-1/bar-field",
+     "notes": "Valitse Maan kenttä: pois ja Suunta φ = 90°. Vedä sitten kompassia magneetin ympäri. Näytä kompassiruudukko."},
+
+    {"type": "muistiinpano", "id": "navat", "title": "Magneetin navat", "cols": "c37", "pen": true,
+     "left": [
+       {"p": "Magneetin vaikutus on voimakkain sen päissä, **navoissa**.", "f": false},
+       {"p": "Pohjoiseen kääntyvä pää on **pohjoisnapa** $\\text{N}$, toinen **etelänapa**\u00a0$\\text{S}$."},
+       {"p": "Samannimiset navat **hylkivät**, erinimiset **vetävät** toisiaan."},
+       {"p": "Navat esiintyvät aina pareittain: magneetti on **magneettinen dipoli**."}
+     ],
+     "right": [{"fig": "fy7-1/cut-magnet", "crop": "30 8 480 286"}],
+     "notes": "Kysy ennen neljättä kohtaa: mitä saadaan, kun magneetti katkaistaan? Vertaa sähkövarauksiin: ne voi erottaa, napoja ei."},
+
+    {"type": "teoria", "id": "alkeisalueet", "title": "Ferromagnetismi ja alkeisalueet", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Rauta, nikkeli ja koboltti ovat **ferromagneettisia**.", "f": false},
+       {"p": "Niissä atomidipolit muodostavat **alkeisalueita**."},
+       {"p": "Magneetin kenttä järjestää alueet: rauta **magnetoituu**."},
+       {"p": "Alumiini, kupari ja puu eivät tartu magneettiin."}
+     ],
+     "right": [{"fig": "fy7-1/domains", "crop": "0 8 596 316", "f": false}],
+     "notes": "Pehmeä rauta menettää magnetoitumansa lähes kokonaan, kovasta teräksestä ja neodyymiseoksesta tehdään kestomagneetteja. Raudalla ferromagnetismi katoaa noin $770\\,^\\circ\\text{C}$:ssa."},
+
+    {"type": "muistiinpano", "id": "kentta", "title": "Magneettikenttä ja kenttäviivat", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "**Kentän suunta** on se, johon kompassin neulan pohjoispää osoittaa.", "f": false},
+       {"p": "Magneetin ulkopuolella viivat kulkevat $\\text{N} \\to \\text{S}$, sisällä $\\text{S} \\to \\text{N}$."},
+       {"p": "Viivat ovat **suljettuja silmukoita**, eivätkä ne leikkaa."},
+       {"p": "Tiheät viivat: **voimakas** kenttä."}
+     ],
+     "right": [{"fig": "kalvo/field", "crop": "8 8 584 364", "f": false}]},
+
+    {"type": "tilanne", "id": "viila", "title": "Miksi rauta hakeutuu magneettiin?",
+     "left": [{"img": "pics/fy7/horseshoe-magnet-filings.webp", "alt": "Hevosenkenkämagneetin navoille ja ympärille tarttunutta rautaviilaa.", "f": false}],
+     "right": [{"fig": "kalvo/nail"}, {"p": "Naulan magneetin puoleisesta päästä tulee $\\text{S}$, joten magneetti **vetää** naulaa."}],
+     "notes": "Kysy ensin kuvasta: miksi viilaa on eniten navoilla? Jokainen hippu magnetoituu ja asettuu kentän suuntaiseksi."},
+
+    {"type": "teoria", "id": "maa", "title": "Maan magneettikenttä", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Kenttä muistuttaa sauvamagneetin kenttää.", "f": false},
+       {"p": "Maantieteellisen pohjoisnavan lähellä on mallin **etelänapa** $\\text{S}$."},
+       {"p": "Geomagnetismissa samaa kohtaa kutsutaan **magneettiseksi pohjoisnavaksi**."},
+       {"p": "Suomessa kenttä painuu jyrkästi maahan: **inklinaatio** on noin $73^\\circ\\text{–}79^\\circ$."}
+     ],
+     "right": [{"fig": "kalvo/earth", "crop": "40 0 520 376", "f": false}],
+     "notes": "Kenttä syntyy Maan ulkoytimen sulan raudan liikkeistä ja niihin liittyvistä sähkövirroista."},
+
+    {"type": "muistiinpano", "id": "vuontiheys", "title": "Magneettivuon tiheys", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "Kenttää kuvaa vektorisuure **magneettivuon tiheys** $\\overline{B}$.", "f": false},
+       {"p": "Suunta on kentän suunta, suuruus $B$ kertoo kentän voimakkuuden."},
+       {"p": "Yksikkö on **tesla** $\\text{T}$."},
+       {"math": "1\\,\\text{mT} = 10^{-3}\\,\\text{T}", "f": "u"},
+       {"math": "1\\,\\mu\\text{T} = 10^{-6}\\,\\text{T}", "f": "u"}
+     ],
+     "right": [{"fig": "kalvo/tesla"}],
+     "notes": "Palkkien asteikko on logaritminen: sama pituusero tarkoittaa samaa kerrointa. Magneettien arvot ovat suuruusluokkia magneetin pinnalla."},
+
+    {"type": "muistiinpano", "id": "summa", "title": "Kentät lasketaan yhteen vektoreina", "cols": "c46", "pen": true,
+     "left": [
+       {"math": "\\overline{B} = \\overline{B}_1 + \\overline{B}_2", "main": true, "f": false},
+       {"p": "Neula kääntyy **kokonaiskentän** suuntaan."},
+       {"p": "Kun kentät ovat kohtisuorassa:", "f": "k"},
+       {"math": "B = \\sqrt{B_1^2 + B_2^2}", "main": true, "f": "k"},
+       {"math": "\\tan\\theta = \\frac{B_2}{B_1}", "main": true, "f": "k"}
+     ],
+     "right": [{"fig": "kalvo/vsum", "f": false}],
+     "notes": "Yleinen virhe: kohtisuoria kenttiä ei lasketa yhteen lukuina. $14\\,\\mu\\text{T}$ ja $18\\,\\mu\\text{T}$ antavat noin $23\\,\\mu\\text{T}$, ei $32\\,\\mu\\text{T}$."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Magneetin kenttä kompassilla", "box": "Esimerkki 1", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Maan kentän vaakakomponentti on $14\\,\\mu\\text{T}$. Kompassin itäpuolelle tuodaan magneetti, etelänapa $\\text{S}$ kompassia kohti. Neula kääntyy $30^\\circ$ itään.", "f": false},
+       {"p": "**a)** Kuinka suuri on magneetin kenttä kompassin kohdalla?", "f": false},
+       {"p": "**b)** Kuinka suuri on vaakasuora kokonaiskenttä?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/setup1", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: magneetin kenttä", "box": "Ratkaisu 1", "cols": "c64", "pen": true,
+     "left": [
+       {"p": "$B_\\text{h} = 14\\,\\mu\\text{T}$, $\\theta = 30^\\circ$, $\\overline{B}_\\text{m} \\perp \\overline{B}_\\text{h}$", "f": false},
+       {"h": "a) Neula on kokonaiskentän suuntainen"},
+       {"math": "\\tan\\theta = \\frac{B_\\text{m}}{B_\\text{h}} \\;\\Rightarrow\\; B_\\text{m} = B_\\text{h}\\tan\\theta"},
+       {"math": "B_\\text{m} = 14\\,\\mu\\text{T} \\cdot \\tan 30^\\circ = {n:bm30:3}\\,\\mu\\text{T}"},
+       {"h": "b) Kohtisuorat kentät"},
+       {"math": "B = \\sqrt{B_\\text{h}^2 + B_\\text{m}^2}"},
+       {"math": "B = \\sqrt{(14\\,\\mu\\text{T})^2 + ({n:bm30:3}\\,\\mu\\text{T})^2} = {n:b30:3}\\,\\mu\\text{T}"},
+       {"answer": "$B_\\text{m} \\approx {n:bm30:2}\\,\\mu\\text{T}$, $B \\approx {n:b30:2}\\,\\mu\\text{T}$"}
+     ],
+     "right": [{"fig": "kalvo/tri1", "f": false}],
+     "notes": "Järkevyys: kulma on alle $45^\\circ$, joten $B_\\text{m}$ on pienempi kuin $B_\\text{h}$."},
+
+    {"type": "esimerkki", "id": "esim2", "title": "Maan kentän komponentit", "box": "Esimerkki 2", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Etelä-Suomessa Maan kentän magneettivuon tiheys on noin $52\\,\\mu\\text{T}$ ja inklinaatio $74^\\circ$.", "f": false},
+       {"p": "**a)** Kuinka suuri on vaakakomponentti, joka kääntää kompassin neulaa?", "f": false},
+       {"p": "**b)** Kuinka suuri on pystykomponentti?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/incl", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: komponentit", "box": "Ratkaisu 2", "cols": "c64", "pen": false,
+     "left": [
+       {"p": "$B = 52\\,\\mu\\text{T}$, $I = 74^\\circ$", "f": false},
+       {"h": "a) Vaakakomponentti on kulman viereinen kateetti"},
+       {"math": "B_\\text{h} = B\\cos I = 52\\,\\mu\\text{T} \\cdot \\cos 74^\\circ"},
+       {"math": "B_\\text{h} = {n:kaava-Bh:3}\\,\\mu\\text{T}"},
+       {"h": "b) Pystykomponentti on vastainen kateetti"},
+       {"math": "B_\\text{v} = B\\sin I = 52\\,\\mu\\text{T} \\cdot \\sin 74^\\circ"},
+       {"math": "B_\\text{v} = {n:kaava-Bv:3}\\,\\mu\\text{T}"},
+       {"answer": "$B_\\text{h} \\approx {n:kaava-Bh:2}\\,\\mu\\text{T}$, $B_\\text{v} \\approx {n:kaava-Bv:2}\\,\\mu\\text{T}$"}
+     ],
+     "right": [{"fig": "kalvo/incl-sol", "f": false}],
+     "notes": "Järkevyys: kenttä on jyrkästi alaspäin, joten pystykomponentti on lähes koko kenttä."},
+
+    {"type": "kokeile", "id": "etaisyys", "title": "$r = 10 \\to 20\\,\\text{cm}$. Mitä kentälle käy?", "poster": "fy7-1/vector-sum",
+     "notes": "Pyydä ennuste ensin: puolet, neljäsosa vai vähemmän? Pidä Suunta φ = 0° ja muuta Etäisyys r: $10\\,\\text{cm}$ → $20\\,\\text{cm}$. Lue $B_\\text{m}$: $30{,}0 \\to 2{,}9\\,\\mu\\text{T}$."},
+
+    {"type": "pohdi", "id": "poikkeama", "title": "Miksi neula ei näytä täsmälleen pohjoiseen?",
+     "left": [
+       {"p": "Lapissa kompassin neula osoittaa noin $15^\\circ$ itään maantieteellisestä pohjoisesta.", "f": false},
+       {"p": "Magneettinen napa **ei ole** maantieteellisen navan kohdalla, ja se vaeltaa hitaasti."},
+       {"p": "Myös **paikalliset häiriöt** vaikuttavat suuntaan."}
+     ],
+     "right": [{"fig": "kalvo/declination", "f": false}],
+     "notes": "Etelä-Suomessa poikkeama on noin $10^\\circ$. Kysy: mitä häiriöitä retkellä voi olla mukana?"}
+  ]
+}

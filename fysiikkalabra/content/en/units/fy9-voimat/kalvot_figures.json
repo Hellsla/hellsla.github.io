@@ -1,0 +1,17 @@
+{
+ "Kirja pöydällä. Kirjaan vaikuttavat paino alaspäin ja pöydän tukivoima ylöspäin, yhtä suurina.": "A book on a table. The weight acts downwards on the book and the table's normal force upwards, equal in magnitude.",
+ "Auto vetää kärryä voimalla F1 eteenpäin, ja kärry vetää autoa yhtä suurella voimalla F2 taaksepäin.": "A car pulls a trailer forwards with the force F1, and the trailer pulls the car backwards with a force F2 of equal magnitude.",
+ "kärry": "trailer",
+ "auto": "car",
+ "Voimakuvio: vaakasuoralla lattialla vedettävä laatikko. Paino alas, tukivoima ylös, vetovoima oikealle ja liukukitka vasemmalle.": "Free-body diagram: a box pulled on a horizontal floor. Weight down, normal force up, pulling force to the right and sliding friction to the left.",
+ "Tunnistuskaavio: mitä tehtävä kertoo ja mitä käytetään.": "Recognition chart: what the task tells you and what to use.",
+ "levossa tai nopeus vakio": "at rest or constant velocity",
+ "kappale kiihtyy": "the body accelerates",
+ "pinnat liukuvat": "the surfaces slide",
+ "laatikko ei liiku": "the box does not move",
+ "kaksi kappaletta, lanka": "two bodies, a string",
+ "oma kuvio ja yhtälö kullekin": "own diagram and equation",
+ "Kiekko liukuu jäällä oikealle. Kiekkoon vaikuttavat vain paino ja tukivoima, ei voimaa eteenpäin.": "A puck slides to the right on ice. Only its weight and the normal force act on it, no force forwards.",
+ "Voimakuvio kiihtyvästi ylöspäin lähtevässä hississä: tukivoima on pidempi kuin paino.": "Free-body diagram in a lift starting upwards: the normal force is longer than the weight.",
+ "Putoajan voimakuvio: ilmanvastus on aluksi painoa pienempi ja kasvaa lopulta painon suuruiseksi.": "Free-body diagram of a falling body: the air resistance is at first smaller than the weight and finally grows as large as the weight."
+}

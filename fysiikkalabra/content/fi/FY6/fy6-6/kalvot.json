@@ -1,0 +1,414 @@
+{
+ "title": "Sähköteho ja vastuksen lämpeneminen",
+ "calc": {
+  "ex_EkJ": "(12**2/15+12**2/30)*300/1000",
+  "ratio": "(230**2/900)/0.050"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · luku 6",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Sähköteho** $P = UI$",
+    "**Joulen laki** $P = RI^2$",
+    "Teho **sarjaan** ja **rinnan**"
+   ],
+   "notes": "Paljasta käsitteet yksi kerrallaan. Kysy, mitä oppilaat muistavat luvusta Teho."
+  },
+  {
+   "type": "pohdi",
+   "id": "herata",
+   "title": "Miksi lanka hehkuu mutta johto ei?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Paahtimen vastuslangat hehkuvat punaisina, mutta johto pysyy viileänä. Molempien läpi kulkee **sama virta**.",
+     "f": false
+    },
+    {
+     "p": "Mikä ratkaisee, kuinka paljon jokin virtapiirin osa lämpenee, kun sen läpi kulkee virta?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy6/toaster-glowing.webp",
+     "alt": "Leivänpaahdin ylhäältä: hehkuvat oranssit vastuslangat.",
+     "f": false
+    }
+   ],
+   "notes": "Kerää arvaukset taululle äläkä vastaa vielä. Kysymykseen palataan viimeisellä kalvolla."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sahkoteho",
+   "title": "Sähköteho",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Sähköteho** kertoo, kuinka monta joulea sähköenergiaa komponentissa muuttuu sekunnissa.",
+     "f": false
+    },
+    {
+     "math": "P = UI",
+     "main": true
+    },
+    {
+     "p": "$1\\,\\text{W} = 1\\,\\text{J/s} = 1\\,\\text{V} \\cdot 1\\,\\text{A}$"
+    },
+    {
+     "p": "Ajassa $t$ muuttuva sähköenergia:"
+    },
+    {
+     "math": "E = Pt",
+     "f": "e"
+    },
+    {
+     "symbols": [
+      [
+       "$P$",
+       "teho (W)"
+      ],
+      [
+       "$U$",
+       "jännite (V)"
+      ],
+      [
+       "$I$",
+       "virta (A)"
+      ],
+      [
+       "$E$",
+       "energia (J)"
+      ]
+     ],
+     "f": "e"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-6/energia",
+     "crop": "6 8 594 320",
+     "f": false
+    }
+   ],
+   "notes": "Jännite: joulea coulombia kohti. Virta: coulombia sekunnissa. Tulo on joulea sekunnissa. Kaava pätee mille tahansa komponentille."
+  },
+  {
+   "type": "pohdi",
+   "id": "kolme",
+   "title": "Virta kolminkertaistuu. Miten teho muuttuu?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Vastuksen resistanssi pysyy samana, mutta sen läpi kulkeva virta kolminkertaistuu.",
+     "f": false
+    },
+    {
+     "p": "Ohmin laki: $U = RI$. Sijoita se kaavaan $P = UI$.",
+     "f": false
+    },
+    {
+     "math": "P = UI = RI \\cdot I = RI^2"
+    },
+    {
+     "answer": "Virta on neliössä, joten teho kasvaa $3^2 = 9$-kertaiseksi."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/triple",
+     "f": false
+    }
+   ],
+   "notes": "Anna pareille minuutti. Moni vastaa kolminkertaiseksi: tällöin unohtuu, että myös jännite kolminkertaistuu."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "joule",
+   "title": "Joulen laki",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Vastuksessa sähköenergia muuttuu **sisäenergiaksi**, ja vastus lämpenee.",
+     "f": false
+    },
+    {
+     "math": "P = RI^2 = \\frac{U^2}{R}",
+     "main": true
+    },
+    {
+     "p": "$RI^2$: kun virta tunnetaan (sarjaankytkentä)."
+    },
+    {
+     "p": "$\\dfrac{U^2}{R}$: kun jännite tunnetaan (rinnankytkentä)."
+    },
+    {
+     "p": "Virta kaksinkertaiseksi, $R$ sama: teho **nelinkertaistuu**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-6/graph",
+     "crop": "36 0 564 348",
+     "f": false
+    }
+   ],
+   "notes": "Syy: sähkökenttä kiihdyttää elektroneja, ne törmäilevät metallin ioneihin ja energia siirtyy ionien värähtelyyn. Laitteeseen merkitty teho pätee nimellisjännitteellä; pienemmällä jännitteellä vastuslaitteen teho on pienempi."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "Sarjaan: kumpi lämpenee nopeammin?",
+   "left": [
+    {
+     "p": "Vastukset $4\\,\\Omega$ ja $8\\,\\Omega$ ovat kumpikin omassa lasissaan, jossa on yhtä paljon samanlämpöistä vettä. Ne kytketään **sarjaan** $12\\,\\text{V}$:n lähteeseen.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-4"
+      },
+      {
+       "fig": "kalvo/opt-8",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-same"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** virta on sama, ${n:sarja-I:2}\\,\\text{A}$. Tehot ${n:sarja-P1:2}\\,\\text{W}$ ja ${n:sarja-P2:2}\\,\\text{W}$: suurempi resistanssi saa suuremman tehon."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. C-vaihtoehdon valinneet huomaavat virran oikein, mutta jännitteet ovat erisuuret."
+  },
+  {
+   "type": "kokeile",
+   "id": "koe1",
+   "title": "Sarjaan: seuraa tehoja ja lämpötiloja",
+   "poster": "kalvo/series",
+   "notes": "Kytkentä: sarjaan, $U = 12\\,\\text{V}$, $R_1 = 4\\,\\Omega$, $R_2 = 8\\,\\Omega$. Käynnistä. Vaihda sitten $R_2$ arvoon $16\\,\\Omega$ ja kysy ennuste ensin. Malli jättää lämpöhäviöt huomiotta."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "Rinnan: kumpi lämpenee nopeammin?",
+   "left": [
+    {
+     "p": "Samat vastukset $4\\,\\Omega$ ja $8\\,\\Omega$ samanlaisissa vesilaseissa kytketään **rinnan** samaan $12\\,\\text{V}$:n lähteeseen.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-4",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-8"
+      },
+      {
+       "fig": "kalvo/opt-same"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**A:** jännite on sama, $12\\,\\text{V}$. Tehot ${n:rinnan-P1:2}\\,\\text{W}$ ja ${n:rinnan-P2:2}\\,\\text{W}$: pienempi resistanssi saa suuremman tehon."
+    }
+   ],
+   "notes": "Vertaa ennusteeseen 1: sama järjestys ei enää päde."
+  },
+  {
+   "type": "kokeile",
+   "id": "koe2",
+   "title": "Rinnan: valitse kytkennäksi rinnan",
+   "poster": "kalvo/parallel",
+   "notes": "Vaihda kytkentä rinnan ja käynnistä. Vertaa tehopalkkeja ja lämpötiloja sarjaankytkentään. Vastusten tehot ovat yhteensä lähteen teho."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "jako",
+   "title": "Tehon jakautuminen",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Sarjaan:** sama virta, $P = RI^2$. **Suurempi** resistanssi saa suuremman tehon.",
+     "f": false
+    },
+    {
+     "p": "**Rinnan:** sama jännite, $P = \\dfrac{U^2}{R}$. **Pienempi** resistanssi saa suuremman tehon."
+    },
+    {
+     "p": "Vastusten tehot ovat yhteensä lähteen teho $UI$, koska energia säilyy."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-6/jako",
+     "crop": "20 0 570 366",
+     "f": false
+    }
+   ],
+   "notes": "Sarjaan $4{,}0 + 8{,}0 = 12\\,\\text{W}$ ja lähde $12\\,\\text{V} \\cdot 1{,}0\\,\\text{A}$. Rinnan $36 + 18 = 54\\,\\text{W}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe",
+   "title": "Mikä meni vikaan?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Vastukset $4\\,\\Omega$ ja $8\\,\\Omega$ ovat sarjassa $12\\,\\text{V}$:n lähteessä. Oppilas laskee vastuksen $8\\,\\Omega$ tehon:",
+     "f": false
+    },
+    {
+     "math": "P = \\frac{(12\\,\\text{V})^2}{8\\,\\Omega} = {n:virhe-wrong:2}\\,\\text{W}",
+     "f": false
+    },
+    {
+     "p": "Vastuksen yli on vain osa lähteen jännitteestä, $U_2 = {n:virhe-U2:2}\\,\\text{V}$."
+    },
+    {
+     "math": "P = \\frac{({n:virhe-U2:2}\\,\\text{V})^2}{8\\,\\Omega} = {n:virhe-right:2}\\,\\text{W}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/series-u",
+     "f": false
+    }
+   ],
+   "notes": "Sääntö: kaavaan $U^2 : R$ sijoitetaan juuri sen komponentin jännite, jonka teho lasketaan."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Auton lisälämmitin",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Lisälämmittimen vastukset ${R_1 = 15\\,\\Omega}$ ja ${R_2 = 30\\,\\Omega}$ on kytketty rinnan $12\\,\\text{V}$:n akkuun.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuri on kummankin vastuksen teho?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka paljon sähköenergiaa muuttuu vastusten sisäenergiaksi yhteensä $5{,}0\\,\\text{min}$:ssa?",
+     "f": false
+    },
+    {
+     "p": "Akun ja johtimien resistanssit jätetään huomiotta.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heater",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk1",
+   "title": "Ratkaisu: auton lisälämmitin",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Sama jännite $U$, joten $P = U^2 : R$"
+    },
+    {
+     "math": "P_1 = \\frac{U^2}{R_1} = \\frac{(12\\,\\text{V})^2}{15\\,\\Omega} = {n:ex-P1:2}\\,\\text{W}"
+    },
+    {
+     "math": "P_2 = \\frac{U^2}{R_2} = \\frac{(12\\,\\text{V})^2}{30\\,\\Omega} = {n:ex-P2:2}\\,\\text{W}"
+    },
+    {
+     "h": "b) Energia on kokonaisteho kertaa aika"
+    },
+    {
+     "p": "$t = 5{,}0\\,\\text{min} = 300\\,\\text{s}$"
+    },
+    {
+     "math": "E = (P_1 + P_2)\\,t",
+     "main": true
+    },
+    {
+     "math": "E = {n:ex-P:3}\\,\\text{W} \\cdot 300\\,\\text{s} = 4320\\,\\text{J}"
+    },
+    {
+     "answer": "$P_1 = {n:ex-P1:2}\\,\\text{W}$, $P_2 = {n:ex-P2:2}\\,\\text{W}$ ja $E \\approx {n:ex_EkJ:2}\\,\\text{kJ}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heater-i",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: akun virta on $0{,}80\\,\\text{A} + 0{,}40\\,\\text{A} = 1{,}2\\,\\text{A}$, ja $12\\,\\text{V} \\cdot 1{,}2\\,\\text{A} = 14{,}4\\,\\text{W}$ on sama kuin tehot yhteensä. Puolet pienempi resistanssi saa kaksinkertaisen tehon."
+  },
+  {
+   "type": "tilanne",
+   "id": "tasaantuu",
+   "title": "Lämpeneminen tasaantuu",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Mitä lämpimämpi vastus on ympäristöönsä verrattuna, sitä enemmän lämpöä siitä siirtyy ympäristöön sekunnissa."
+    },
+    {
+     "p": "Lämpötila tasaantuu, kun lämpöä siirtyy ympäristöön yhtä nopeasti kuin sähköenergiaa tulee.",
+     "f": "a"
+    },
+    {
+     "p": "Siksi vastukselle ilmoitetaan **suurin sallittu teho**, esimerkiksi $0{,}25\\,\\text{W}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/level",
+     "crop": "0 0 560 326",
+     "f": false
+    }
+   ],
+   "notes": "Kysy ensin: miksi lämpötila ei nouse loputtomiin? Suuremmalla teholla tasaantumislämpötila nousisi niin korkeaksi, että vastus vaurioituisi."
+  },
+  {
+   "type": "tilanne",
+   "id": "paahdin",
+   "title": "Paahdin ja sen johto",
+   "left": [
+    {
+     "p": "Paahtimen teho on $900\\,\\text{W}$. Lanka ja johto ovat sarjassa.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/cord",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Johto: $P = 0{,}050\\,\\Omega \\cdot (3{,}9\\,\\text{A})^2 \\approx {n:hook-cord-P:1}\\,\\text{W}$, koko johdon pituudelle."
+    },
+    {
+     "p": "Lankaan tuleva teho on **yli tuhat kertaa** suurempi: $59\\,\\Omega : 0{,}050\\,\\Omega \\approx {n:ratio:2}$."
+    },
+    {
+     "p": "Sama virta, $P = RI^2$: **suuri resistanssi** saa suuren tehon. Siksi lanka hehkuu ja johto pysyy viileänä."
+    }
+   ],
+   "notes": "Palaa toisen kalvon arvauksiin. Lopuksi luvun sivun Pohdintatehtävä: kaksi nopeaa kysymystä."
+  }
+ ]
+}

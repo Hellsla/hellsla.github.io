@@ -1,0 +1,99 @@
+{
+ "title": "Oscillation, waves and sound",
+ "calc": {"T": "2*pi*sqrt(0.40/25)", "vm": "0.060*sqrt(25/0.40)", "w2": "25/0.40"},
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · review", "fig": "kalvo/hero", "keys": ["Oscillators", "Waves and interference", "Sound"],
+   "notes": "Review lesson: prediction, summary, recognising the model, common mistakes, one worked example and discussion."},
+
+  {"type": "ennusta", "id": "ennuste", "title": "The frequency is doubled. What happens to the wave?",
+   "left": [{"p": "A machine shakes a rope, and the tension in the rope stays the same. The grey dashed line is the original wave.", "f": false},
+     {"options": [{"fig": "kalvo/opt-same"}, {"fig": "kalvo/opt-half", "right": true}, {"fig": "kalvo/opt-double"}], "f": false},
+     {"p": "**B:** the speed is set by the rope, so $v = f\\lambda$ gives half the wavelength."}],
+   "notes": "Everyone chooses and justifies before the reveal."},
+
+  {"type": "muistiinpano", "id": "varahtelija", "title": "Oscillators", "cols": "c46",
+   "left": [{"math": "f = \\frac{1}{T}", "main": true},
+     {"math": "T = 2\\pi\\sqrt{\\frac{m}{k}}, \\quad T = 2\\pi\\sqrt{\\frac{l}{g}}", "main": true, "f": "k"},
+     {"symbols": [["$m$", "mass ($\\text{kg}$)"], ["$k$", "spring constant ($\\text{N/m}$)"], ["$l$", "length of the pendulum ($\\text{m}$)"]], "f": "k"},
+     {"p": "$A$ is measured from the **equilibrium position**, and $T$ does not depend on it (for a pendulum: small swings only)."}],
+   "right": [{"fig": "kalvo/xt", "f": false, "crop": "0 0 600 350"}]},
+
+  {"type": "muistiinpano", "id": "aallot", "title": "Waves and interference", "cols": "c46",
+   "left": [{"p": "A wave carries **energy**, not matter.", "f": false},
+     {"math": "v = f\\lambda", "main": true},
+     {"symbols": [["$v$", "wave speed ($\\text{m/s}$), set by the medium"], ["$f$", "frequency, set by the source"], ["$\\lambda$", "wavelength ($\\text{m}$)"]]},
+     {"h": "Two sources in phase"},
+     {"math": "\\Delta s = n\\lambda \\ \\text{(constructive)}, \\ n = 0, 1, 2, \\ldots", "f": "k"},
+     {"math": "\\Delta s = (n + \\tfrac{1}{2})\\lambda \\ \\text{(destructive)}", "f": "k"}],
+   "right": [{"fig": "kalvo/interf", "f": false}]},
+
+  {"type": "teoria", "id": "seisova", "title": "Standing waves", "cols": "c46",
+   "left": [{"p": "Neighbouring nodes are $\\tfrac{\\lambda}{2}$ apart. The ends decide which frequencies sound.", "f": false},
+     {"h": "String and open tube"},
+     {"math": "f_n = n\\,\\frac{v}{2L}, \\quad n = 1, 2, 3, \\ldots", "main": true},
+     {"h": "Tube closed at one end"},
+     {"math": "f_n = n\\,\\frac{v}{4L}, \\quad n = 1, 3, 5, \\ldots", "main": true}],
+   "right": [{"fig": "kalvo/seisova", "f": false}]},
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Where are the nodes and antinodes?", "sim": "fy5-13", "poster": "kalvo/hero", "notes": "First set $f = 100\\,\\text{Hz}$ ($f_1$). Ask at which frequency the next standing wave appears ($200\\,\\text{Hz}$). Then switch to a tube."},
+
+  {"type": "teoria", "id": "aani", "title": "Sound: loudness and Doppler", "cols": "c46",
+   "left": [{"p": "Sound is a **longitudinal pressure wave**.", "f": false},
+     {"math": "L = 10\\lg\\left(\\frac{I}{I_0}\\right)\\text{dB}, \\quad I = \\frac{P}{A}", "main": true},
+     {"p": "Point source: $A = 4\\pi r^2$. Two equally loud independent sources: about $+3\\,\\text{dB}$."},
+     {"p": "When the distance changes, $f \\neq f_0$."},
+     {"math": "f = f_0\\,\\frac{v}{v \\mp v_\\text{L}}", "f": "d"},
+     {"p": "Upper sign: source approaching.", "f": "d"}],
+   "right": [{"fig": "kalvo/doppler", "f": false}]},
+
+  {"type": "teoria", "id": "tunnista", "title": "How do I recognise what I need?",
+   "left": [{"fig": "kalvo/tunnista", "f": false}],
+   "notes": "Ask the class first: which word or picture in the task tells you the model?"},
+
+  {"type": "pohdi", "id": "virhe-kuvaaja", "title": "Mistake 1: which graph is it?", "cols": "c46",
+   "left": [{"p": "The graphs look the same. What can you read from each?", "f": false},
+     {"p": "**Horizontal axis $t$:** peak to peak is the period $T$.", "f": "x"},
+     {"p": "**Horizontal axis $x$:** peak to peak is the wavelength $\\lambda$."},
+     {"p": "Always read the axis label first."}],
+   "right": [{"fig": "kalvo/kuvaajat", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-taajuus", "title": "Mistake 2: what changes at a boundary?", "cols": "c46",
+   "left": [{"p": "Sound passes from air into water. What changes: $f$, $v$ or $\\lambda$?", "f": false},
+     {"p": "**The speed and the wavelength change**; the frequency stays the same because the source sets it.", "f": "x"},
+     {"p": "Sound travels faster in water, so $\\lambda = \\tfrac{v}{f}$ grows."}],
+   "right": [{"fig": "kalvo/aineet", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-kaiku", "title": "Mistake 3: how far away is the cliff?", "cols": "c46",
+   "left": [{"p": "A shout and its echo are separated by the time $t$. How far is the cliff?", "f": false},
+     {"math": "d = \\frac{vt}{2}", "main": true, "f": "x"},
+     {"p": "Sound goes **there and back**, a distance of $2d$."}],
+   "right": [{"fig": "kalvo/kaiku-q", "f": false}]},
+
+  {"type": "esimerkki", "id": "esim", "title": "A cart on a spring", "cols": "c46",
+   "left": [{"p": "A cart ($0.40\\,\\text{kg}$) is attached to a wall by a spring ($k = 25\\,\\text{N/m}$). It is pulled $6.0\\,\\text{cm}$ from the equilibrium position and released. The surface is frictionless.", "f": false},
+     {"p": "**a)** How long is the period?", "f": false},
+     {"p": "**b)** What is the greatest speed of the cart?", "f": false}],
+   "right": [{"fig": "kalvo/jousi", "f": false}]},
+
+  {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Solution: a cart on a spring", "cols": "c64",
+   "left": [{"h": "a) Period of a mass–spring oscillator"},
+     {"math": "T = 2\\pi\\sqrt{\\frac{m}{k}} = 2\\pi\\sqrt{\\frac{0.40\\,\\text{kg}}{25\\,\\text{N/m}}} \\approx {n:T:2}\\,\\text{s}"},
+     {"h": "b) Energy is conserved: spring energy becomes kinetic energy"},
+     {"math": "\\tfrac{1}{2}kA^2 = \\tfrac{1}{2}mv^2 \\ \\Rightarrow \\ v = A\\sqrt{\\frac{k}{m}}", "main": true},
+     {"math": "v = 0.060\\,\\text{m}\\cdot\\sqrt{\\frac{25\\,\\text{N/m}}{0.40\\,\\text{kg}}} \\approx {n:vm:2}\\,\\text{m/s}"},
+     {"answer": "$T \\approx {n:T:2}\\,\\text{s}$ and $v \\approx {n:vm:2}\\,\\text{m/s}$"}],
+   "right": [{"fig": "kalvo/jousi", "f": false}],
+   "notes": "The speed is greatest at the equilibrium position, where all the energy of the oscillation is kinetic."},
+
+  {"type": "pohdi", "id": "putki", "title": "What happens to the pitch of a filling test tube?", "cols": "c46",
+   "left": [{"p": "You blow across the mouth of a test tube. As water is added, the note changes. Which way, and why?", "f": false},
+     {"p": "**The pitch rises.** The air column gets shorter, so a shorter wave fits in it.", "f": "x"},
+     {"p": "The test tube is roughly a tube closed at one end: $f_1 = \\tfrac{v}{4L}$, so $L$ decreases and $f_1$ increases."}],
+   "right": [{"fig": "kalvo/putket", "f": false}],
+   "notes": "The model is approximate: the end correction of the tube is ignored."},
+
+  {"type": "teoria", "id": "kooste", "title": "Summary", "cols": "c46",
+   "left": [{"list": ["The **source** sets the frequency, the **medium** the speed.", "$v = f\\lambda$ holds for all waves.", "The path difference decides interference.", "For standing waves, check the ends first.", "In an echo the distance is $2d$."]}],
+   "right": [{"fig": "kalvo/kaiku", "f": false}]}
+ ]
+}

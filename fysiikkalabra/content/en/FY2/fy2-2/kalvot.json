@@ -1,0 +1,379 @@
+{
+ "title": "Energy transformations and the joule",
+ "calc": {
+  "banana_heat": "0.45*1000-110",
+  "cups": "4.4*1000/84",
+  "heat": "11.0-4.4"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY2 · chapter 2",
+   "fig": "kalvo/title",
+   "keys": [
+    "Energy **is transformed** in a chain, step by step",
+    "The unit **joule** and its prefixes",
+    "Energies in the **same unit** before calculating"
+   ],
+   "notes": "Ask: where does the energy for the morning bike ride come from?"
+  },
+  {
+   "type": "pohdi",
+   "id": "pyora",
+   "title": "Where does a cyclist's energy ultimately come from?",
+   "left": [
+    {
+     "p": "You eat porridge in the morning and cycle to school. The tyres warm up, and you brake when you arrive.",
+     "f": false
+    },
+    {
+     "p": "Draw the chain in your notebook: where does the energy come from and where does it go?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/breakfast",
+     "f": false
+    }
+   ],
+   "notes": "Collect chains before the next slide.",
+   "cols": "c46"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ketju",
+   "title": "Energy is transformed in a chain",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Radiation** (Sun) → **chemical** (oats, porridge) → **motion** → braking: **thermal energy**",
+     "f": false
+    },
+    {
+     "p": "At every step part of the energy turns into thermal energy, which is transferred to the surroundings as heat and spreads out."
+    },
+    {
+     "p": "No energy disappears: there is as much at the end of the chain as at the start."
+    },
+    {
+     "p": "Thermal energy that has spread out is hard to use, so energy seems to “run out”."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chain",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Which holds more chemical energy: a litre of petrol or a day's food?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "**A:** a day's food, because it keeps you going all day",
+     "f": false
+    },
+    {
+     "p": "**B:** a litre of petrol, about three times as much",
+     "f": false
+    },
+    {
+     "p": "**C:** the same amount",
+     "f": false
+    },
+    {
+     "p": "**B is right:** a litre of petrol holds about $32\\,\\text{MJ}$ and a day's food about $10\\,\\text{MJ}$."
+    }
+   ],
+   "notes": "Everyone chooses before the reveal.",
+   "cols": "c64",
+   "right": [
+    {
+     "fig": "kalvo/fuel"
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "joule",
+   "title": "The joule, the unit of energy",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Symbol $E$, unit **joule**, $\\text{J}$.",
+     "f": false
+    },
+    {
+     "p": "$1\\,\\text{J}$ is a small amount of energy: about what it takes to lift a $0.1\\,\\text{kg}$ apple by one metre."
+    },
+    {
+     "p": "The chemical energy of rocket fuel turns into the kinetic energy of the rocket, thermal energy, light and sound."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy2/artemis-i-launch.webp",
+     "alt": "A rocket lifts off from its launch pad at night.",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "muistiinpano",
+   "id": "etuliitteet",
+   "title": "Multiples of the unit",
+   "left": [
+    {
+     "p": "Each step is **a thousand times** the one before.",
+     "f": false
+    },
+    {
+     "math": "1\\,\\text{kJ} = 1000\\,\\text{J}",
+     "main": true
+    },
+    {
+     "p": "A prefix is **replaced by its value**:"
+    },
+    {
+     "math": "2.5\\,\\text{kJ} = 2.5 \\cdot 1000\\,\\text{J} = 2500\\,\\text{J}"
+    },
+    {
+     "p": "And back: $3000\\,\\text{J} = 3\\,\\text{kJ}$."
+    },
+    {
+     "p": "Add energies only when they are in the **same unit**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/steps",
+     "f": false
+    }
+   ],
+   "notes": "Wrong calculation: $1.5\\,\\text{MJ} + 300\\,\\text{kJ} = 301.5$. A prefix is a factor.",
+   "cols": "c46",
+   "pen": true
+  },
+  {
+   "type": "tilanne",
+   "id": "tikapuut",
+   "title": "A ladder of everyday energies",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/ladder",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Each small step up means **ten times** as much energy."
+    },
+    {
+     "p": "A litre of petrol (not shown) $32\\,\\text{MJ}$ and a day's food $10\\,\\text{MJ}$: a ratio of about $3$."
+    }
+   ]
+  },
+  {
+   "type": "kokeile",
+   "id": "tikkaat",
+   "title": "Orders of magnitude of energy: climb the ladder",
+   "poster": "kalvo/ladder",
+   "notes": "First find a day's food and a litre of petrol: how many times larger is one?"
+  },
+  {
+   "type": "ennusta",
+   "id": "aurinko",
+   "title": "The Sun and humankind",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "Humankind's total energy use over how long a time equals the sunlight reaching the Earth in **one hour**?",
+     "f": false
+    },
+    {
+     "p": "**A:** about an hour",
+     "f": false
+    },
+    {
+     "p": "**B:** about a year",
+     "f": false
+    },
+    {
+     "p": "**C:** about a thousand years",
+     "f": false
+    },
+    {
+     "p": "**B is right:** one hour of sunlight is about $6.2 \\cdot 10^{20}\\,\\text{J}$, roughly humankind's use in one year."
+    }
+   ],
+   "cols": "c64",
+   "right": [
+    {
+     "fig": "kalvo/sun",
+     "f": false
+    }
+   ],
+   "notes": "In the simulation: compare an hour of sunlight with humankind's use in a year."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "A banana and cycling",
+   "box": "Example 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A cyclist eats a banana with a chemical energy of $0.45\\,\\text{MJ}$. The muscles turn $110\\,\\text{kJ}$ of it into the motion of cycling, and the rest turns into thermal energy.",
+     "f": false
+    },
+    {
+     "p": "How much energy turns into thermal energy? Answer in kilojoules.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/banana",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Solution: banana",
+   "box": "Solution 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$E_\\text{initial} = 0.45\\,\\text{MJ} = 450\\,\\text{kJ}$, $\\ E_\\text{motion} = 110\\,\\text{kJ}$",
+     "f": false
+    },
+    {
+     "p": "**Principle:** energy is conserved."
+    },
+    {
+     "math": "E_\\text{initial} = E_\\text{motion} + E_\\text{thermal}"
+    },
+    {
+     "math": "E_\\text{thermal} = E_\\text{initial} - E_\\text{motion}",
+     "main": true
+    },
+    {
+     "math": "E_\\text{thermal} = 450\\,\\text{kJ} - 110\\,\\text{kJ} = {n:banana_heat:2}\\,\\text{kJ}",
+     "f": "v"
+    },
+    {
+     "answer": "${n:banana_heat:2}\\,\\text{kJ}$ turns into thermal energy."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/banana-end",
+     "f": false
+    }
+   ],
+   "notes": "Precision: to the nearest ten kilojoules. Check: $110 + 340 = 450\\,\\text{kJ}$; the body warms up when cycling.",
+   "pen": true
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "Camping stove",
+   "box": "Example 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The gas canister of a camping stove holds $11.0\\,\\text{MJ}$ of energy. Of this, $4.4\\,\\text{MJ}$ is transferred to water and the rest warms the surroundings. Heating one cupful takes $84\\,\\text{kJ}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** How many cupfuls of water can be made hot with one canister?",
+     "f": false
+    },
+    {
+     "p": "**b)** How much energy turns into thermal energy of the surroundings?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stove",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Solution: camping stove",
+   "box": "Solution 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$E_\\text{water} = 4.4\\,\\text{MJ} = 4400\\,\\text{kJ}$, $E_1 = 84\\,\\text{kJ}$",
+     "f": false
+    },
+    {
+     "h": "a) The number is the ratio of the energies"
+    },
+    {
+     "math": "N = \\frac{E_\\text{water}}{E_1} = \\frac{4400\\,\\text{kJ}}{84\\,\\text{kJ}} \\approx {n:cups:2}",
+     "main": true
+    },
+    {
+     "h": "b) Energy is conserved"
+    },
+    {
+     "math": "E_\\text{thermal} = E_\\text{canister} - E_\\text{water} = 11.0\\,\\text{MJ} - 4.4\\,\\text{MJ} = {n:heat:2}\\,\\text{MJ}",
+     "f": "b"
+    },
+    {
+     "answer": "a) ${n:cups:2}$ full cupfuls, b) ${n:heat:2}\\,\\text{MJ}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stove-end",
+     "f": false
+    }
+   ],
+   "notes": "Check: over half of the energy of the gas misses the water, which is usual with an open flame.",
+   "pen": false
+  },
+  {
+   "type": "pohdi",
+   "id": "loppu",
+   "title": "Does energy get used up?",
+   "left": [
+    {
+     "p": "A battery runs down and the speed drops. Has energy disappeared?",
+     "f": false
+    },
+    {
+     "p": "No. It **changes form**, and much of it ends up as heat in the surroundings, where it is not easy to get back.",
+     "f": "v"
+    },
+    {
+     "p": "Next: how fast energy is used, that is, **power**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/battery",
+     "f": false
+    }
+   ],
+   "cols": "c64"
+  }
+ ]
+}
