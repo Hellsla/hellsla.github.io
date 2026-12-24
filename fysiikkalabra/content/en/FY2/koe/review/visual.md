@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 75bca501a4df2c0c
+CONTENT-HASH: 319b8003295f6f38
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: 75bca501a4df2c0c
 - none
 
 ## Checked
-- Delta: fy2-k5 b Kysytty/Find line at 390 px (own captures, ?ratkaisut=1) wraps cleanly, no clipping or overflow. The earlier polish on this line is resolved.
-- Not re-opened: the rest of the exam; earlier findings carried over.
+- The packet says full; by the caller's instruction only the change since the last PASS (self-assessment tick criteria) was judged; the rest was not re-viewed.
+- Own preview/en captures, all boxes expanded; viewed tick lists at 390 px and 1280 px (samples, including fy2-k2), the solar bar chart; 106 ticks, no overflow or KaTeX errors.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

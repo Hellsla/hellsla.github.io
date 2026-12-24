@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 26ec72690e99d07f
+CONTENT-HASH: 47f990330d36cb80
 
 ## Blocking
 - none
@@ -8,7 +8,8 @@ CONTENT-HASH: 26ec72690e99d07f
 - none
 
 ## Checked
-- Delta: hp to hv in the outboard-motor task and Given line, defined as metric horsepower; order-of-magnitude instruction clear (no capture: a short in-line text change that cannot affect layout; judged from the diff).
+- Delta, own captures of the built preview/en page at 390 px (packet capture list not opened): every mistake hint of this set was triggered; all appear, no KaTeX errors, no horizontal overflow.
+- Opened: the two exercise-set graph figures (energy against time).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

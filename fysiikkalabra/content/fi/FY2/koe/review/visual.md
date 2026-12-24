@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4357f7192cb6de92
+CONTENT-HASH: 5223fd401f7c640b
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] tasks.json fy2-k6 c criterion (carried) — "Loppu vaje" is a split compound — "Loppuvaje".
+- [Minor] tasks.json fy2-k6 c tick row (carried) — "loppu vaje" is a split compound — "loppuvaje".
 
 ## Checked
-- Delta: fy2-k5 b Kysytty/Find line at 390 px and 1280 px (own captures, ?ratkaisut=1) wraps cleanly, no clipping or overflow. The earlier polish on this line is resolved.
-- Not re-opened: the rest of the exam; earlier findings carried over.
+- Tick criteria (rasti) for k2–k7: contact-1, -2, -3, -4 (390 px), page-390-16 at full size: rows and boxes consistent, no clipping or overflow.
+- fig-1-390 (monthly bar graph).
+- Not opened: contact-5 to -12 (incl. 1280 px).
 
 ## Scores
-illustrations 3 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

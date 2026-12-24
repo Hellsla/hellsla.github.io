@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 74639dfd6d5fafa3
+CONTENT-HASH: 7b7a4a1f254499b9
 
 ## Blocking
 - none
@@ -8,7 +8,8 @@ CONTENT-HASH: 74639dfd6d5fafa3
 - none
 
 ## Checked
-- Delta: L1-11 feedback, "noin 60 miljoonaa joulea" agrees with $6 \cdot 10^{7}$ J (no capture: a short in-line text change that cannot affect layout; judged from the diff).
+- Delta diff of exercises.json: added mistake hints, hidden until that wrong value is typed, so not in the standard captures.
+- open-exercises-1280-5 (card layout, choice feedback, solution).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

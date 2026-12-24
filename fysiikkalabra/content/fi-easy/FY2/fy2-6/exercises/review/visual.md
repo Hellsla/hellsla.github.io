@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7bfa9d44cb725117
+CONTENT-HASH: 194678b9bdc051c5
 
 ## Blocking
+- none
 
 ## Polish
 - none
 
 ## Checked
-- Delta: exercises.json diff (L1-09, L1-10 moved to L2-09, L2-10; 8800 h), solutions.md headings and 4,73 : 1,73 chain, answers.py read as text.
-- Captures opened: L2-1280-10 (end of 6-17's solution, 6-18 task, hint, Annettu to Sijoitus). Units upright, display blocks on their own rows, nothing clipped; wording clear.
+- Delta. Own 390 px captures of the fi-easy preview built now: cards 6-1, 6-6, 6-15; mistake feedback visible, KaTeX set, no clipping.
+- Script: every numeric exercise mistake value of the set typed in at 390 px; each showed its own feedback.
+- Other changed strings judged from the diff. Packet contact sheets not opened; unchanged page not re-reviewed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

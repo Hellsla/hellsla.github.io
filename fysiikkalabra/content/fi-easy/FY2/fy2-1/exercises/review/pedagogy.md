@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 26594d93c09e54c0
+CONTENT-HASH: 8ce8380f10c1ad1b
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json fy2-1-L1-11: oikean vaihtoehdon palaute jää 60 miljoonaan jouleen; lisää 'kerroin 6 on yli 3, joten suuruusluokka on $10^{8}\,\text{J}$'.
+- content/fi-easy/FY2/fy2-1/exercises/exercises.json:20 — L1-02: 'Lisäsit energian' is vague; 'Lisäsit kemiallisen energian.'
+- content/fi-easy/FY2/fy2-1/exercises/exercises.json:32 — L1-03: 'lämpöenergia kohtaan B asti'.
+- content/fi-easy/FY2/fy2-1/exercises/exercises.json:373 — L3-02: 'Kysytään lämpöenergiaksi muuttunutta energiaa.'
 
 ## Checked
-- L1-11 feedback: '60 million joules' now matches 6·10^7 J; the earlier wording (a hundred million) contradicted it.
-- The solution states the factor-3 rounding to 10^8 J.
-- L3 model answer 'päätyy lämpöenergiaksi' reads correctly and keeps the conservation point.
+- Each new mistake hint fits its wrong value and task, names the slip and does not state the answer.
+- Hints are short, plain Finnish.

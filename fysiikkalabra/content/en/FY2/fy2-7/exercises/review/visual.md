@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 606a310183904b78
+CONTENT-HASH: 03e44b4d09d3df77
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: 606a310183904b78
 - none
 
 ## Checked
-- Own 390 px captures of the built preview/en page (packet captures stale), every details and feedback opened: L2-11 card (four reworded options, all feedback).
-- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
-- "snt" kept as a known limitation.
+- Delta, own captures of the built preview/en page at 390 px (packet capture list not opened): every mistake hint of this set was triggered; all appear, no KaTeX errors, no horizontal overflow.
+- Opened: the energy-flow figures (9 % matches the tasks that use them); the insulation solution (20 %, 7.5 MWh).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

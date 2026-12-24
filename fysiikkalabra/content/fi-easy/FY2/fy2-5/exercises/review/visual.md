@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fb179a5af8d62bce
+CONTENT-HASH: 4939da8c35b75de3
 
 ## Blocking
 - none
@@ -8,8 +8,9 @@ CONTENT-HASH: fb179a5af8d62bce
 - none
 
 ## Checked
-- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: L1-06 card (reworded option, feedback); Mallivastaus block with its aligned chain.
-- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
+- Delta. Own 390 px captures of the fi-easy preview built now: cards 5-1, 5-10; mistake feedback visible, KaTeX set, no clipping.
+- Script: every numeric exercise mistake value of the set typed in at 390 px; each showed its own feedback.
+- Other changed strings judged from the diff. Packet contact sheets not opened; unchanged page not re-reviewed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

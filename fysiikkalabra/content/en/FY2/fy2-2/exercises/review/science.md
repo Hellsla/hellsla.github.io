@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: ff67e720992b63fb
-SCOPE: delta added-exercise from b542695c96818401 base 16be6589b711
+CONTENT-HASH: d934019a7fcfa6dc
 
 ## Blocking
+None.
 
 ## Polish
-- content/en/FY2/fy2-2/exercises/exercises.json (fy2-2-L1-12, option 10^6) — "the unit kcal was taken as one kilojoule" is right, but the closing "which already belongs to the next power of ten" could state the rule used (factor 8.4 above 3) as the correct option's feedback does (C).
+None.
 
 ## Checked
-- Hash ff67e720992b63fb at the start and the end. Delta judged: fy2-2-L1-12 only.
-- Recomputed in one script: 1800 / 2000 / 2500 kcal × 1000 × 4.1868 J = 7.5e6 / 8.37e6 / 1.05e7 J, all 10^7 J; agrees with answers.py and the key.
-- Distractors: calorie 8.4e3 J → 10^4; kJ 2.0e6 J → 10^6; MJ 2.0e9 J → 10^9. Each feedback's error and number correct; exactly one option correct.
-- 1 cal = 4.1868 J is MAFY's (international table) calorie; 1 kcal = 1000 cal right.
-- "One small battery": 8.4 kJ is below the AA battery's 10 kJ the set uses in L1-05, so consistent.
-- Reasonableness consistent with the set's "a day's food about 10 MJ" (L1-02). Food energy is a label value, no guardrail break (food vs fuel wording not touched).
-- Solution complete; inside FY2 (joule, prefixes, conversion).
+- Delta judged: the mistake hints of nine tasks, the L1-12 feedback, the L2-05 task text, `exact` on L3-01 and the changed lines of solutions.md.
+- Every hint value recomputed from the task data with the mistake its hint describes; all agree (0.44; 5; 4800; 802.2; 4.5; 4.045; 1.65085; 5; 5138.89 and 1944.44).
+- L1-12: 2000 cal = 8.4 kJ, less than a phone battery's 54 kJ (15 Wh); the feedback is right.
+- L2-05: the new sentence defines E_100 as the table uses it; 1610 kJ : 220 kJ/km = 7.3 km.
+- L3-01: 790 : 140 = 5.64, so at least 6; `exact` fits a whole-number count.
+- L3-02: 230 TJ goes to the sea; the hints separate 370 TJ and 140 TJ correctly.
+- solutions.md: 1000 · 1000 J = 1 000 000 J is right (the old line had kJ); the reworded light sentence is right.
+- No hint value is inside its answer's tolerance, and no two of one task overlap.
+- Hash the same at the start and at the end. The built page was not opened.

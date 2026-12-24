@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 70181af109a218d4
+CONTENT-HASH: fdaa0b1ca0e161a4
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] lang/fi-easy.json "howto" and "calculation" (shared file, outside this delta) — still "yksiköineen" on this page — "vastaukset yksikköineen", "lukuarvot yksikköineen".
+- none
 
 ## Checked
-- Delta: only "yksiköineen" to "yksikköineen" since the last report (word diff).
-- The built page predates the commit: at 390 px (?ratkaisut=1, all opened) the word was replaced by script in the open page. Every holding element kept its height, the word stays on one line, no overflow.
-- Opened those elements' captures. The rest of the set was not re-viewed.
+- screenshot.py captures only Finnish for this page, so I built the fi-easy preview and captured every rubric myself (?ratkaisut=1) at 390 and 1280 px: 2 rubrics, 32 ticks.
+- Ticks, details, points and the display equation wrap cleanly; no overflow, no raw LaTeX.
+- Change is the rasti criteria only; the rest of the page was not re-reviewed (the floating navigation in captures is a capture artefact).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

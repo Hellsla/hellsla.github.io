@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 5553e55e7b41e5a6
+CONTENT-HASH: 5e3c0817841d125f
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md:190 — 'eivät ole samassa yksikössä, vaikka niiden lukuarvot laskee yhteen' on kankea — 'eivät ole samassa yksikössä, joten niiden lukuarvoja ei voi laskea suoraan yhteen.'
-- exercises.json:176 — 10^9-palaute yhdistää kaksi virhettä (kilo luettiin megaksi ja kerroin unohtui) — nimeä mieluiten yksi virhe.
+- content/fi-easy/FY2/fy2-2/exercises/exercises.json:266 — L2-05: 'Laskit yhteen energiat 100 grammaa kohti.' is clearer.
 
 ## Checked
-- Akkuvertailu (8,4 kJ < 54 kJ) on oikea ja konkreettinen; lyhyet lauseet ovat selkokielisiä.
-- Rest of the diff judged in context; teacher-approved text changes not re-judged.
+- Each new mistake hint fits its wrong value and task, names the slip and does not state the answer.
+- Clarified task texts (E100, magnitude rule, uranium sentence) read well.
