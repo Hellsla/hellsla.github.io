@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: e851981edb0f280b
+CONTENT-HASH: 2ffe768614ef5f85
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] s1 a graph — the 40–60 min aid line (blue, dashed) lies on the orange curve and is hard to tell apart at 390 px — add a slope triangle or thin the curve there.
-- [Minor] s3 d Mallivastaus — "Laskettu aika on suuntaa antava arvio…" sits inside the third bullet — new paragraph after the list.
-- [Minor] s3 a Järkevyys — "Paine pienenee noustessa noin 2,5-osaan" is unnatural — "Pinnalla paine on noin 2,5 kertaa pienempi kuin pohjalla."; s1 e "Alussa ei oletettu häviöitä" — "Alussa oletettiin, ettei häviöitä ole".
-- [Minor] s2 b — "Ruoka kypsyy…" starts on a new line inside a paragraph; s2 d answer starts in lower case ("noin 3 %") — join or separate the paragraph, capitalise.
-- [Minor] s1 — the graph says 0,43 K/min, the text 0,425, the rubric 0,42 (for science).
+- [Minor] s1 c, s2 c — after a two-row formula the "1 p" drops onto its own line, and in s1 c "ja jaoin hyödyllisen tehon sillä" reads detached — keep the formula after the sentence, e.g. "Laskin tulevan säteilytehon ja jaoin hyödyllisen tehon sillä:" followed by the chain.
 
 ## Checked
-- Own captures of preview/FY3-sovella.html, all details opened, no rebuild: every tile at 390 px and at 1280 px.
-- Solar graph: axes, units, points, curve and tangent legible; tables, formulas and rubric controls fit.
-- No KaTeX errors, raw dollar signs, script errors or horizontal overflow. Figure enlargement not tested.
+Delta review of the tick-box change (rasti) only; the rest of the page was not re-judged.
+- contact-3 (sovella/review/shots) and an overview of FY3-sovella-page-1280-1…21.
+- Own 390 px captures of every rubric in preview/FY3-sovella.html (3 tasks, all parts).
+- No KaTeX errors, no rubric formula clipped or scrolling at 360 and 390 px; box text, grey model details and points are legible and clearly separated.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
