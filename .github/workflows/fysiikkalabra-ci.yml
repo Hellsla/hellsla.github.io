@@ -823,11 +823,8 @@ jobs:
         run: python scripts/test_cleanurls.py && python scripts/test_deploy_site.py
       - name: the copy published at https://ruukkilab.fi/ (site/ at the root) names none of the teacher's other sites and has no broken relative link (scripts/deploy_site.py, teacher 2026-11-04)
         run: python scripts/deploy_site.py /tmp/ruukkilab
-      - run: |
-          for d in content/fi/*/*/; do
-            case "$d" in *_gold*) continue;; esac
-            python scripts/check_latex.py "$d"
-          done
+      - name: every LaTeX fragment of every content folder of every language parses, JSON embedded in a text decoded first (work queue 103.8)
+        run: python scripts/test_check_latex.py && python scripts/check_latex.py content/{fi,en,fi-easy}/*/*/
 
   checks-16:   # a course unit's translation through translate_kit, the checks, the reviews and the build
     needs: [mode, plan, build-preview]

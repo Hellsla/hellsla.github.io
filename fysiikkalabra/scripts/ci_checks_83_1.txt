@@ -1,5 +1,5 @@
 cp -r palautus/apps-script/Tehtavat.gs palautus/apps-script/Virhe.gs palautus/arviointi-*.html generated-palautus/
-for d in content/fi/*/*/; do case "$d" in *_gold*) continue;; esac python scripts/check_latex.py "$d" done
+python scripts/check_latex.py content/{fi,en,fi-easy}/*/*/
 mkdir -p generated-palautus
 python scripts/ahjo.py
 python scripts/answers_shown.py
