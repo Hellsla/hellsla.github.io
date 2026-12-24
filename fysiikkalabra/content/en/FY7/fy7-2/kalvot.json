@@ -16,7 +16,7 @@
      ],
      "notes": "Everyone chooses and justifies before the reveal. D is tempting if you think the field accelerates the particle."},
 
-    {"type": "kokeile", "id": "kokeile-kentta", "start": {"Direction of the field B": "sisaan"}, "title": "Proton, field into the page: launch", "poster": "fy7-2/circle-path",
+    {"type": "kokeile", "id": "kokeile-kentta", "start": {"Direction of the field B": "sisaan"}, "title": "Proton, field into the page: launch", "poster": "kalvo/circle-into",
      "notes": "Check the prediction: set the direction of the field to into the page and press Launch. Then change the magnetic field and the speed. What happens to the speed during the flight (readings)?"},
 
     {"type": "muistiinpano", "id": "voima", "title": "Magnetic force", "pen": true,

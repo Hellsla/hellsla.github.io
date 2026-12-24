@@ -8,5 +8,9 @@
  "takka": "fireplace",
  "Kaavakuva: takassa poltetaan 6,0 kg ilmakuivaa polttopuuta, jonka lämpöarvo on 15 MJ/kg.": "Diagram: 6.0 kg of air-dry firewood with a heat of combustion of 15 MJ/kg is burned in a fireplace.",
  "Kaavakuva: 150 g maitosuklaata, energiasisältö 22 MJ/kg; kuinka suuri puun massa vastaa sitä.": "Diagram: 150 g of milk chocolate with an energy content of 22 MJ/kg; what mass of wood corresponds to it.",
- "100 g kohti": "per 100 g"
+ "100 g kohti": "per 100 g",
+ "Kaavakuva: kaksi 1 kg:n halkoa, kuiva ja märkä. Kummankin alla palkki näyttää puun ja veden osuuden: märässä halossa on paljon enemmän vettä.": "Schematic: two logs of 1 kg, one dry and one wet. A bar under each shows the shares of wood and water: the wet log holds much more water.",
+ "kuiva halko, 1 kg": "dry log, 1 kg",
+ "märkä halko, 1 kg": "wet log, 1 kg",
+ "vesi": "water"
 }

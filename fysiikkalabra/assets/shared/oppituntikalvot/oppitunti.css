@@ -205,3 +205,15 @@
 .kv-read .bar>a.kv-link:not(.kv-mode){display:inline-flex}
 @media (max-width:759px){.bar a.kv-link{flex:1 1 40%}}      /* phone: the two links share a row of their own */
 .kv-hint{position:fixed;left:50%;bottom:5rem;transform:translateX(-50%);margin:0;max-width:90vw;padding:.6em 1em;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:.6em;font:16px/1.4 var(--sans);z-index:5}
+/* 106.5: a whole opening picture (2 : 1) under the text, sized to its own ratio so nothing outside it shows */
+@media (min-width:760px){
+ .js .kbox .cols.wide{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:.6em}
+ .kbox .cols.wide>.stack.side>.fig{container-type:size;flex:1 1 0;min-height:0}
+ .js .kbox .cols.wide>.stack.side>.fig>.sfig{flex:none;width:min(100cqw,200cqh);height:min(100cqh,50cqw)}
+}
+.kv-read .slide .kbox .cols.wide{display:flex;flex-direction:column}
+.kv-read .slide .kbox .cols.wide>.stack.side>.fig{container-type:normal;flex:none;height:auto}
+.kv-read.js .slide .kbox .cols.wide>.stack.side>.fig>.sfig,.kv-read .slide .kbox .cols.wide>.stack.side>.fig>.sfig{width:100%;max-width:40em;height:auto;margin:0 auto}
+/* "readfull": in reading mode the figure takes its column's width, so its labels do not run into each other */
+.kv-read .slide .kbox .cols.readfull>.stack>.fig{flex:none;height:auto}
+.kv-read.js .slide .kbox .cols.readfull>.stack>.fig>.sfig,.kv-read .slide .kbox .cols.readfull>.stack>.fig>.sfig{flex:none;width:100%;height:auto}

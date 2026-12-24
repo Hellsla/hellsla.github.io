@@ -116,7 +116,7 @@
    "type": "pohdi",
    "id": "kynnys",
    "title": "Piidiodi: jännite 0,30 V. Kulkeeko merkittävä virta?",
-   "cols": "c64",
+   "cols": "c64 readfull",
    "left": [
     {
      "fig": "kalvo/curves",

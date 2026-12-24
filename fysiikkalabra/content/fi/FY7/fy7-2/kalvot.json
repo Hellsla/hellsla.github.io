@@ -16,7 +16,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. D houkuttelee, jos ajattelee kentän kiihdyttävän hiukkasta."},
 
-    {"type": "kokeile", "id": "kokeile-kentta", "start": {"Kentän B suunta": "sisaan"}, "title": "Protoni, kenttä paperiin sisään: laukaise", "poster": "fy7-2/circle-path",
+    {"type": "kokeile", "id": "kokeile-kentta", "start": {"Kentän B suunta": "sisaan"}, "title": "Protoni, kenttä paperiin sisään: laukaise", "poster": "kalvo/circle-into",
      "notes": "Tarkista ennuste: aseta kentän suunta paperiin sisään ja paina Laukaise. Muuta sitten magneettikenttää ja vauhtia. Mitä vauhdille tapahtuu matkan aikana (lukemat)?"},
 
     {"type": "muistiinpano", "id": "voima", "title": "Magneettinen voima", "pen": true,

@@ -24,6 +24,26 @@ def _mass(fid, result, key=None):
     return f.svg()
 
 
+def wood():
+    """A dry and a wet log of a kilogram each, and under each the share of wood and water (no numbers)."""
+    f = Fig("kal25-w", 340, "Kaavakuva: kaksi 1 kg:n halkoa, kuiva ja märkä. Kummankin alla palkki näyttää puun ja veden osuuden: märässä halossa on paljon enemmän vettä.", width=620, size=32)
+    for x0, name, water, wet in ((0, "kuiva halko, 1 kg", 0.16, False), (320, "märkä halko, 1 kg", 0.45, True)):
+        f.rect(x0 + 20, 60, 220, 110, "#8a5f22" if wet else COPPER, INK, 4, 14)
+        for y, n in ((84, 120), (114, 160), (146, 100)): f.line(x0 + 40, y, x0 + 40 + n, y, INK, 1.5)
+        for rx, ry, fill in ((34, 55, "#f0d9b0"), (22, 36, "none"), (10, 17, "none")):
+            f.add(f'<ellipse cx="{x0 + 240}" cy="115" rx="{rx}" ry="{ry}" fill="{fill}" stroke="{INK}" stroke-width="3"/>')
+        if wet:
+            for a, b in ((60, 96), (120, 122), (180, 88), (95, 184), (170, 188)):
+                f.path(f"M{x0 + a},{b}q12,18 0,25q-12,-7 0,-25z", COLD, "#ffffff", 2)
+        bw = 260 * (1 - water)
+        f.rect(x0 + 14, 250, bw, 44, "#e0b377", INK, 2)
+        f.rect(x0 + 14 + bw, 250, 260 - bw, 44, "#a5d0f5", INK, 2)
+        f.tex(x0 + 144, 30, rf"\text{{{name}}}", "middle", INK, 30, 300)
+        f.tex(x0 + 14 + bw / 2, 272, r"\text{puu}", "middle", INK, 30, 110)
+        f.tex(x0 + 14 + bw + (260 - bw) / 2, 272 if water > 0.3 else 322, r"\text{vesi}", "middle", INK, 30, 110)
+    return f.svg()
+
+
 def chocolate():
     f = Fig("kal25-c", 420, "Kaavakuva: 150 g maitosuklaata, energiasisältö 22 MJ/kg; kuinka suuri puun massa vastaa sitä.", size=34)
     f.rect(60, 120, 250, 150, COPPER, INK, 4, 10)
@@ -101,4 +121,4 @@ def boiler():
     return f.svg()
 
 
-FIGURES = {"fuels": fuels, "boiler": boiler, "label": label, "mass-end": mass_end, "mass": mass, "chocolate": chocolate}
+FIGURES = {"wood": wood, "fuels": fuels, "boiler": boiler, "label": label, "mass-end": mass_end, "mass": mass, "chocolate": chocolate}
