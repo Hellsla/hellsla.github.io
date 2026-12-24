@@ -7,7 +7,10 @@
       "text": "The average power of a wind turbine over a week ($168\\,\\text{h}$) is $2.5\\,\\text{MW}$. How much electricity does it produce in a week? Give the answer in megawatt-hours.",
       "answer": 420,
       "unit": "MWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 17.5, "feedback": "You used the time in days. A megawatt-hour uses hours."}
+      ]
     },
     {
       "id": "fy2-6-L1-02",
@@ -15,7 +18,10 @@
       "text": "A hydropower plant runs for $8.0\\,\\text{h}$ at a power of $120\\,\\text{MW}$ when the consumption of electricity is high in the evening. How much energy does the plant produce during this time? Give the answer in megawatt-hours.",
       "answer": 960,
       "unit": "MWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15, "feedback": "You divided power by time. Solve the definition of power for energy."}
+      ]
     },
     {
       "id": "fy2-6-L1-03",
@@ -40,7 +46,10 @@
       "text": "The power of the solar panels of a detached house in the middle of a summer day is $4.0\\,\\text{kW}$. How much electricity do the panels produce in $3.5\\,\\text{h}$, when the power stays the same? Give the answer in kilowatt-hours.",
       "answer": 14,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.14286, "feedback": "You divided power by time. A kilowatt-hour is a kilowatt times an hour."}
+      ]
     },
     {
       "id": "fy2-6-L1-06",
@@ -119,7 +128,10 @@
       "text": "An example wind farm has a rated power of $25\\,\\text{MW}$, and its average power over the year is $32\\,\\%$ of the rated power. How much electricity does the farm produce in a year, when a year has $8760\\,\\text{h}$? Give the answer in gigawatt-hours.",
       "answer": 70,
       "unit": "GWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 219, "feedback": "You used the rated power. The park does not run at full power all year."}
+      ]
     },
     {
       "id": "fy2-6-L2-02",
@@ -185,7 +197,11 @@
             "14.0"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 25, "feedback": "This is wind power's share in the later year. The question asks for the change in share."},
+        {"value": 18.5, "feedback": "This is the change in energy in terawatt-hours. The question asks for the change in share in percentage points."}
+      ]
     },
     {
       "id": "fy2-6-L2-06",
@@ -223,7 +239,10 @@
             "35"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 28.5388, "feedback": "This is park B's figure. The most energy does not mean the best use: compare all three."}
+      ]
     },
     {
       "id": "fy2-6-L2-07",
@@ -274,7 +293,10 @@
       "figure": "fy2-6/fi-bars",
       "answer": 2.3,
       "unit": "GW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.60519, "feedback": "You read the wrong bar. The question is about wind power."}
+      ]
     },
     {
       "id": "fy2-6-L2-09",
@@ -326,7 +348,11 @@
       "text": "An example frosty evening: the consumption of electricity in Finland is $11\\,\\text{GW}$. Nuclear power plants run at a power of $3.5\\,\\text{GW}$. The combined rated power of wind turbines is $9.0\\,\\text{GW}$, but the wind is weak and they produce only $4.0\\,\\%$ of their rated power. How much power must other power plants and imported electricity produce? Give the answer in gigawatts.",
       "answer": 7.1,
       "unit": "GW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.5, "feedback": "You left out wind power. It produces a little even in weak wind."},
+        {"value": -1.5, "feedback": "You used wind's rated power. What share of it are the turbines producing now?"}
+      ]
     },
     {
       "id": "fy2-6-L3-02",
@@ -334,7 +360,10 @@
       "text": "An example wind farm and nuclear power plant have the same rated power, $600\\,\\text{MW}$. The average power of the wind farm is $33\\,\\%$ and that of the nuclear power plant $90\\,\\%$ of the rated power. How many times as much energy does the nuclear power plant produce in a year? Give the answer as a factor.",
       "answer": 2.7,
       "unit": "times",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.366667, "feedback": "You formed the ratio the wrong way round. Which produces more?"}
+      ]
     },
     {
       "id": "fy2-6-L3-03",
@@ -342,7 +371,10 @@
       "text": "An example municipality proposes a solar park that would replace Olkiluoto 3 ($1600\\,\\text{MW}$). The average power of the solar park over the year is $11\\,\\%$ and that of Olkiluoto 3 $90\\,\\%$ of the rated power.\n\nHow large should the rated power of the solar park be for it to produce as much energy in a year as Olkiluoto 3? Give the answer in gigawatts. Also consider whether such a park would replace Olkiluoto 3 on a January evening.",
       "answer": 13,
       "unit": "GW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 14.5455, "feedback": "You assumed Olkiluoto 3 runs at rated power all year."}
+      ]
     },
     {
       "id": "fy2-6-L3-04",
@@ -400,7 +432,10 @@
             "8.4"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 7.1, "feedback": "You subtracted only nuclear power. Wind also covers part, and it varies daily."}
+      ]
     },
     {
       "id": "fy2-6-L3-05",
@@ -453,7 +488,10 @@
             "Steady"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 415.11, "feedback": "You divided the cost by one year's energy. The plant runs for its whole lifetime."}
+      ]
     }
   ]
 }
