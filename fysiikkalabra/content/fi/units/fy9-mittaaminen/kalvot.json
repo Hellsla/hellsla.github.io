@@ -69,7 +69,7 @@
    "right": [{"fig": "kalvo/ruler", "f": false}]},
 
   {"type": "esimerkki", "id": "esim", "title": "Kuinka nopeasti hanasta valuu vettä?", "cols": "c46",
-   "left": [{"p": "Hanan alla olevaan astiaan valutetaan $1{,}50\\,\\text{l}$ vettä. Täyttöajat ovat $8{,}1\\,\\text{s}$, $8{,}7\\,\\text{s}$, $8{,}4\\,\\text{s}$, $8{,}2\\,\\text{s}$ ja $8{,}6\\,\\text{s}$. Tilavuuden epävarmuus on merkityksettömän pieni.", "f": false},
+   "left": [{"p": "Hanan alla olevaan astiaan valutetaan $1{,}50\\,\\text{L}$ vettä. Täyttöajat ovat $8{,}1\\,\\text{s}$, $8{,}7\\,\\text{s}$, $8{,}4\\,\\text{s}$, $8{,}2\\,\\text{s}$ ja $8{,}6\\,\\text{s}$. Tilavuuden epävarmuus on merkityksettömän pieni.", "f": false},
      {"p": "**a)** Ilmoita täyttöaika epävarmuuksineen.", "f": false},
      {"p": "**b)** Määritä virtaama $Q = V : t$ epävarmuuksineen.", "f": false}],
    "right": [{"fig": "kalvo/tap", "f": false}]},
@@ -79,9 +79,9 @@
      {"math": "\\bar{t} = \\frac{(8{,}1 + 8{,}7 + 8{,}4 + 8{,}2 + 8{,}6)\\,\\text{s}}{5} = {n:tb:2}\\,\\text{s}"},
      {"math": "\\Delta t = \\frac{8{,}7\\,\\text{s} - 8{,}1\\,\\text{s}}{2} = {n:dt:1}\\,\\text{s}"},
      {"h": "b) Virtaama ja sen rajat"},
-     {"math": "Q = \\frac{1{,}50\\,\\text{l}}{8{,}4\\,\\text{s}} \\approx {n:Q:3}\\,\\text{l/s}"},
-     {"math": "\\Delta Q = \\frac{Q_\\text{max} - Q_\\text{min}}{2}"}, {"math": "= \\tfrac{1}{2}\\left(\\frac{1{,}50\\,\\text{l}}{8{,}1\\,\\text{s}} - \\frac{1{,}50\\,\\text{l}}{8{,}7\\,\\text{s}}\\right) \\approx {n:dQ:1}\\,\\text{l/s}"},
-     {"answer": "a) $(8{,}4 \\pm 0{,}3)\\,\\text{s}$ b) $({n:Q:3} \\pm {n:dQ:1})\\,\\text{l/s}$"}],
+     {"math": "Q = \\frac{1{,}50\\,\\text{L}}{8{,}4\\,\\text{s}} \\approx {n:Q:3}\\,\\text{L/s}"},
+     {"math": "\\Delta Q = \\frac{Q_\\text{max} - Q_\\text{min}}{2}"}, {"math": "= \\tfrac{1}{2}\\left(\\frac{1{,}50\\,\\text{L}}{8{,}1\\,\\text{s}} - \\frac{1{,}50\\,\\text{L}}{8{,}7\\,\\text{s}}\\right) \\approx {n:dQ:1}\\,\\text{L/s}"},
+     {"answer": "a) $(8{,}4 \\pm 0{,}3)\\,\\text{s}$ b) $({n:Q:3} \\pm {n:dQ:1})\\,\\text{L/s}$"}],
    "right": [{"fig": "kalvo/times", "f": false}],
    "notes": "Suurin virtaama saadaan lyhimmällä ajalla. Suhteellinen epävarmuus on noin 4 %."},
 
