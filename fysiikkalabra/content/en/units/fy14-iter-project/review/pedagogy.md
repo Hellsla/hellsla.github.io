@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 19aa332695307b31
+CONTENT-HASH: f294d313db7ed169
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta review up to commit 50cdb26834 (from bd544d080d, which had its own delta review), not a full review. The only change for this unit is the shared card title "ZETA's neutrons did not come from a hot plasma". It reads correctly, is in the rebuilt page, and the old title is gone.
+Delta review of commit 7cf42db1bc, not a full review. Read the new sentence on the seventh module ("As of December 2026"), the model answer of the big question, the source row and the timeline card. Dates are consistent, July statements stay dated, and no task or check in the unit depends on the module count (text search).

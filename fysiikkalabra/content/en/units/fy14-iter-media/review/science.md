@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: eda51fa8adf92f21
+CONTENT-HASH: 814b2fedf0a01acb
 
 ## Blocking
 None.
@@ -8,7 +8,8 @@ None.
 None.
 
 ## Checked
-Delta review of commits up to 3e5e98dda5 (B 992 and B 993), not a full review: only the changed places and the paragraph, question or figure around them were judged.
+Delta review of commit 7cf42db1bc, not a full review: only the changed places and the text, question or table around them were judged.
 
-- check-2, first option: "In 2022 the 2016 baseline, with 2025, had not yet been replaced" is right (replaced in July 2024) and agrees with the table, the self-check box and the iter-video unit.
-- The option is still wrong as an answer, and the newest baseline on iter.org is the only correct one.
+- Table row "7 of 9 vessel modules in the pit (November 2026)" agrees with the column "Official in November 2026", with iter-project and with the timeline card.
+- check-1, "In July 2026 a sixth vessel module was installed": still true and still the only result among the options.
+- The fact itself (seventh module, November 2026) rests on the teacher's reading of iter.org/node/20506; I could not open the page.

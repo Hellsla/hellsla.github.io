@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 66a51e89c6748de0
+CONTENT-HASH: 7bd00af19bed00b8
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta review up to commit 50cdb26834 (from bd544d080d, which had its own delta review), not a full review. The only change for this unit is the shared card title "ZETA's neutrons did not come from a hot plasma". It reads correctly, is in the rebuilt page, and the old title is gone.
+Delta review of commit 7cf42db1bc, not a full review. The only change for this unit is the shared timeline card "Two-thirds of ITER's core in place", which now adds that the seventh module followed in late November 2026. The card reads consistently with its July 2026 title and date, and a text search of the unit found nothing that depends on the module count.
