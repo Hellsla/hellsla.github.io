@@ -16,7 +16,7 @@ def crop(svg, x, y, w, h):
 def title():
     svg = page.hero()
     # the box is nearly square: the floor is continued below the page's drawing, so it fills the box
-    pad = f'<rect x="0" y="600" width="1200" height="60" fill="{SAND_LIGHT}"/>'
+    pad = f'<rect x="0" y="596" width="1200" height="64" fill="{SAND_LIGHT}"/>'
     wall = f'fill="{PAPER}"'
     assert wall in svg
     svg = svg.replace(wall, 'fill="none"')                                  # no pale wall behind the scene
