@@ -190,3 +190,12 @@
 /* the white patch under a label that sits on gridlines takes the colour of what is under the picture */
 .sfig .fig-tex span[style*="background"]{background:var(--paper)!important}
 .k-title .sfig .fig-tex span[style*="background"]{background:var(--front)!important}
+/* reading mode: a slide is as tall as what is on it, so nothing may take its height from the slide: the drawn options keep
+   their own proportion (flex:0 would leave them no height) and the poster under a simulation stays inside its box */
+@media screen{
+ .kv-read .slide .opts,.kv-read .slide.has-opts .kbox>.stack.one>.opts{flex:none;max-height:none}
+ .kv-read .slide .opts .sfig{height:auto;max-height:none}
+ .kv-read .slide .poster-fig .sfig{height:100%}
+}
+/* a phone: the simulation's frame is as tall as what is in it (simu.js sets --sim-h), so the card scrolls, not the frame */
+@media screen and (max-width:759px){.slide .simbox{min-height:max(70vh,var(--sim-h,0px))}}

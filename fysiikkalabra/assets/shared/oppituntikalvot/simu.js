@@ -87,3 +87,20 @@
   /* the simulation builds its picture and controls in its own time: measured again from full size once it has */
   [300, 800, 1600].forEach(function (ms) { setTimeout(fit, ms); });
 })();
+/* A phone (the deck's slides are cards under 760 px): the frame grows to the simulation's own height, so no control is
+   left under its lower edge. The height goes to the box around the frame (--sim-h, oppitunti.css). */
+(function () {
+  'use strict';
+  var frame = window.frameElement, root = document.getElementById('sim-root'), sim = document.getElementById('sim');
+  if (!frame || !root || !window.ResizeObserver) return;
+  var box = frame.parentElement, phone = window.parent.matchMedia('(max-width:759px)');
+  function tall() {
+    var h = root.getBoundingClientRect().height;
+    if (!phone.matches) { box.style.removeProperty('--sim-h'); return; }
+    if (!h) return;                                  /* a hidden slide: measured when it is shown */
+    var pad = getComputedStyle(sim);
+    box.style.setProperty('--sim-h', Math.ceil(h + parseFloat(pad.paddingTop) + parseFloat(pad.paddingBottom) + box.offsetHeight - frame.offsetHeight) + 'px');
+  }
+  new ResizeObserver(tall).observe(root);
+  addEventListener('resize', tall);
+})();

@@ -16,6 +16,7 @@ html,body{height:100%;margin:0;background:#fffefa;overflow:hidden}
  .simpage #sim #sim-root{display:block}
  .simpage #sim #sim-root>.readout{font-size:16px}
  .simpage #sim #sim-root label,.simpage #sim #sim-root button,.simpage #sim #sim-root select{font-size:17px}
+  .simpage #sim #sim-root>.controls{flex-wrap:nowrap}     /* one column, as wide as the frame and no wider: a wrapped column takes the width of its longest words */
 }
 /* the drawing fills the frame and the controls keep a column of their own, whatever their words are: everything in the
    column wraps inside it. The canvas is scaled by CSS only; the simulation is not changed. */
