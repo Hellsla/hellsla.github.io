@@ -579,7 +579,7 @@
    ],
    "ratkaisu": [
     "**Kuvasta:** Annosnopeus on seinän edessä $80\\,\\mu\\text{Sv/h}$ ja puolittuu arvoon $40\\,\\mu\\text{Sv/h}$ paksuudella $5{,}0\\,\\text{cm}$. Siis $d_{1/2} = 5{,}0\\,\\text{cm}$.",
-    "**Periaate:** $\\dot{H} = \\dot{H}_0\\left(\\dfrac{1}{2}\\right)^{x/d_{1/2}}$. Puoliintumispaksuuksia on $\\dfrac{15\\,\\text{cm}}{5{,}0\\,\\text{cm}} = 3$.",
+    "**Periaate:** $\\dot{H} = \\dot{H}_0\\left(\\dfrac{1}{2}\\right)^{d/d_{1/2}}$. Puoliintumispaksuuksia on $\\dfrac{15\\,\\text{cm}}{5{,}0\\,\\text{cm}} = 3$.",
     "**Sijoitus:** $\\dot{H} = 80\\,\\mu\\text{Sv/h} \\cdot \\left(\\dfrac{1}{2}\\right)^{3} = 10\\,\\mu\\text{Sv/h}$.",
     "**Järkevyys:** Kuvaajan mukaan arvo $10\\,\\mu\\text{Sv/h}$ vastaa kohtaa $15\\,\\text{cm}$: käyrä laskee $80 \\to 40 \\to 20 \\to 10$ viiden senttimetrin välein."
    ]

@@ -185,7 +185,7 @@ Kuvaajan sovitukseen käytä Graphical Analysis Pro -ohjelmaa. Ruukkilabran ohje
 
 ## Epävarmuus ja luotettavuus
 
-Ilmoita jäähtymistä kuvaava vakio epävarmuuksineen ja yksiköineen ja perustele, miten arvioit epävarmuuden.
+Ilmoita jäähtymistä kuvaava vakio epävarmuuksineen ja yksikköineen ja perustele, miten arvioit epävarmuuden.
 
 ::: tuki O OO
 Ilmoita tulos muodossa arvo $\pm$ epävarmuus ja yksikkö, esimerkiksi vakiolle $k$ yksikössä $\dfrac{1}{\text{min}}$ ja puoliintumisajalle $\bar{t}_{1/2} \pm \Delta t_{1/2}$ minuutteina. Epävarmuuden voit arvioida esimerkiksi näin:

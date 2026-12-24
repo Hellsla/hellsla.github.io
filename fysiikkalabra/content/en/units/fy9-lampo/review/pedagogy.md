@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4f60bef439678c55
+CONTENT-HASH: 0b7a33c3dc93f2b3
 
-Delta review of Tarkista question 1 prompt (heat is supplied to the ice), teacher.md Tutki line (energy, not time); the rest not re-judged.
+Delta review 2026-12-24 (changes origin/main 291637f6db → efa7904ce5); other content was not re-assessed.
+
 ## Blocking
-None.
+none
+
 ## Polish
-None.
+none
+
 ## Checked
-The prompt no longer contradicts itself (an insulated container with melting ice and no heat source); the three options and their feedback still fit, and the answer is not disclosed. The teacher line now matches the curve's energy axis.
+- unit.md: $T = \theta + 273.15\,\text{K}$ with its surrounding text ($T$ in kelvins, $\theta$ in degrees Celsius).

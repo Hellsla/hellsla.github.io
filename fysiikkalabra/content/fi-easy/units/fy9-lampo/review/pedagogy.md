@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8e4036664b963909
+CONTENT-HASH: f447a3631a533eec
 
-Delta review of Tarkista question 1 prompt (heat is supplied to the ice), teacher.md Tutki line (energy, not time); the rest not re-judged.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+
 ## Blocking
-None.
+Ei ole.
+
 ## Polish
-None.
+Ei ole.
+
 ## Checked
-The prompt no longer contradicts itself (an insulated container with melting ice and no heat source); the three options and their feedback still fit, and the answer is not disclosed. The teacher line now matches the curve's energy axis.
+- unit.md: $T = \theta + 273{,}15\,\text{K}$ ja sen ympärillä oleva teksti ($T$ kelvineinä, $\theta$ celsiusasteina); docs/fy9/kaavanimet.tsv:n rivi vastaa.

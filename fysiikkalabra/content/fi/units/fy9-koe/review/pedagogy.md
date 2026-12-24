@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b379df92e5b62ea3
+CONTENT-HASH: 58d275ec42dfad11
 
-Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-none
+Ei ole.
 
 ## Polish
-none
+Ei ole.
 
 ## Checked
-Vihjeen jako kahdeksi virkkeeksi: ominaislämpökapasiteetti nimetty, sisältö ennallaan.
+- unit.md: "yksiköineen" -> "yksikköineen" on oikea komitatiivin muoto (vahva aste) taulukoissa, kuvan "steps" teksteissä ja aria-labelissa sekä pisteytyskohdassa; inquiry.json: sama kohdissa learn, pisteytysohje ja palaute, merkitys ei muutu.
+- Lisätty pyöristyslause (summa $102\,\%$): aria-labelin osuudet 3+6+15+16+17+14+15+16 = 102, vastaa kuvaa.
+- Kuvan "steps" levennetyt tekstilaatikot vain lähteestä; renderöinti kuuluu visuaaliselle katselmoinnille.

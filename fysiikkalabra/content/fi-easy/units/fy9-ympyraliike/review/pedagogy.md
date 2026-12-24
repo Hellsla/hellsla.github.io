@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 975d0ea4b94cd160
+CONTENT-HASH: be1f17ccfd07b7c8
 
-Delta review of the recalculation fixes and figure corrections of 23.12.2026 (change since claude/loppuluku-fy9-2-korjaukset), fi-easy fy9-ympyraliike; the rest not re-judged.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+Ei ole.
 
 ## Polish
-None.
+Ei ole.
 
 ## Checked
-- aineisto-geo: description and North Pole viewpoint label are understandable; answer 24,0 h matches the three-figure reading (capture, fi).
-- fi-easy text read in the word diff; numbers' correctness is the science role's.
+- sovella/tasks.json: "yksiköineen" -> "yksikköineen" on oikea komitatiivin muoto (vahva aste) yhdessä pisteytysrivissä; muu rivi ennallaan.

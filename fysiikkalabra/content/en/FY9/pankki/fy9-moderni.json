@@ -579,7 +579,7 @@
    ],
    "ratkaisu": [
     "**From the figure:** The dose rate is $80\\,\\mu\\text{Sv/h}$ in front of the wall and halves to $40\\,\\mu\\text{Sv/h}$ at a thickness of $5.0\\,\\text{cm}$. So $d_{1/2} = 5.0\\,\\text{cm}$.",
-    "**Principle:** $\\dot{H} = \\dot{H}_0\\left(\\dfrac{1}{2}\\right)^{x/d_{1/2}}$. The number of half-value thicknesses is $\\dfrac{15\\,\\text{cm}}{5.0\\,\\text{cm}} = 3$.",
+    "**Principle:** $\\dot{H} = \\dot{H}_0\\left(\\dfrac{1}{2}\\right)^{d/d_{1/2}}$. The number of half-value thicknesses is $\\dfrac{15\\,\\text{cm}}{5.0\\,\\text{cm}} = 3$.",
     "**Substitution:** $\\dot{H} = 80\\,\\mu\\text{Sv/h} \\cdot \\left(\\dfrac{1}{2}\\right)^{3} = 10\\,\\mu\\text{Sv/h}$.",
     "**Reasonableness:** According to the graph, the value $10\\,\\mu\\text{Sv/h}$ corresponds to the point $15\\,\\text{cm}$: the curve falls $80 \\to 40 \\to 20 \\to 10$ at intervals of five centimetres."
    ]

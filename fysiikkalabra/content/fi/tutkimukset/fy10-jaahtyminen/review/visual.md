@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6de64a02a1fcd9d6
+CONTENT-HASH: bca0a714492b9cff
+
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
-## Checked (delta, 2026-12-23)
-- Fresh captures, equipment row: page-390-3, page-1280-2; guided box (55 °C, agrees with the mixing step): page-390-7, page-1280-5.
+## Checked
+- Muutettu sana (”yksikköineen”) luettu renderöidyltä sivulta 390 px; lause on oikein ja yhtenäinen. Ei KaTeX-virheitä eikä vaakaylivuotoa 390 ja 1280 px.

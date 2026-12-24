@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 38325c9368d025e8
+CONTENT-HASH: 06df615d12e534d1
 
-Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+Ei ole.
 
 ## Polish
-None.
+Ei ole.
 
 ## Checked
-The unit page for the change under this item: Circuit aria-label and the changed tasks as they affect the unit.
-The follow-up wording changes (commit b092206e) re-reviewed.
+- unit.md: "yksiköineen" -> "yksikköineen" on oikea komitatiivin muoto (vahva aste) esimerkin tulosten käsittelyssä; lause on muuten ennallaan.
