@@ -207,7 +207,8 @@
 .kv-hint{position:fixed;left:50%;bottom:5rem;transform:translateX(-50%);margin:0;max-width:90vw;padding:.6em 1em;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:.6em;font:16px/1.4 var(--sans);z-index:5}
 /* 106.5: a whole opening picture (2 : 1) under the text, sized to its own ratio so nothing outside it shows */
 @media (min-width:760px){
- .js .kbox .cols.wide{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:.6em}
+ .js .kbox .cols.wide{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:.4em}
+ .js .kbox .cols.wide>.stack:not(.side){padding-bottom:.2em}   /* room for a subscript on the last line (CO₂) */
  .kbox .cols.wide>.stack.side>.fig{container-type:size;flex:1 1 0;min-height:0}
  .js .kbox .cols.wide>.stack.side>.fig>.sfig{flex:none;width:min(100cqw,200cqh);height:min(100cqh,50cqw)}
 }
