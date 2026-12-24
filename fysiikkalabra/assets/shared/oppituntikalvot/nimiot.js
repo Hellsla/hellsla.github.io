@@ -140,3 +140,21 @@
   if (document.fonts) document.fonts.ready.then(function () { setTimeout(once, 60); });
   else setTimeout(once, 200);
 })();
+/* Reading mode: the deck (kalvot.js) loads a simulation when its slide is shown; in reading mode no slide is "shown",
+   so each one is loaded when it comes near the window. */
+(function () {
+  'use strict';
+  var frames = document.querySelectorAll('.slide iframe[data-src]');
+  if (!frames.length || !window.IntersectionObserver) return;
+  var root = document.documentElement, seen;
+  function load(f) { if (!f.getAttribute('src')) f.src = f.getAttribute('data-src'); }
+  function watch() {
+    var on = root.classList.contains('kv-read');
+    if (!on) { if (seen) seen.disconnect(); seen = null; return; }
+    if (seen) return;
+    seen = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) load(e.target); }); }, { rootMargin: '50% 0px' });
+    frames.forEach(function (f) { seen.observe(f); });
+  }
+  new MutationObserver(watch).observe(root, { attributes: true, attributeFilter: ['class'] });
+  watch();
+})();

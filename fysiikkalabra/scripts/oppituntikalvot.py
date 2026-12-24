@@ -269,7 +269,7 @@ def slide(n, s, figs, deck):
 
 KATEX_CONFIG = r"""<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
 renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
-trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+trust:function(c){return c.command==='\\htmlClass';}});
 document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>"""
 
 
@@ -294,7 +294,7 @@ def deck_html(deck, figs, lang):
     slides = "\n".join(slide(n, s, figs, deck) for n, s in enumerate(deck["slides"], 1))
     title = plain(f'{deck["title"]} ({W("decks")})')
     return f"""<!doctype html>
-<html lang="{lang}" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="{lang}" data-kalvot="notes window"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
 <title>Ruukkilabra | {html.escape(title)}</title>
 <link rel="icon" href="../brand/ruukkilabra-32.png">

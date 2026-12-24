@@ -268,6 +268,97 @@ WHITEBG = r"""() => { const out = [], white = c => { const m = (c || '').match(/
 }"""
 
 
+# a note's formulas are typeset: no "$" left outside KaTeX's own markup, no formula KaTeX could not read
+RAWNOTES = r"""sel => [...document.querySelectorAll(sel)].map(a => { const c = a.cloneNode(true); c.querySelectorAll('.katex, .katex-error').forEach(e => e.remove());
+  return c.textContent.includes('$') || a.querySelector('.katex-error') ? a.textContent.slice(0, 40) : null; }).filter(Boolean).slice(0, 3)"""
+
+# reading mode: a slide with drawn options whose cards have lost their height: a drawing squashed out of its own
+# proportion (a wide drawing is low on a phone, and that is right), a card lower than its drawing, a letter past its card
+FLAT = r"""() => [...document.querySelectorAll('.slide .opts:not(.text)')].map(o => { const li = [...o.children];
+  const ok = li.every(e => { const s = e.querySelector('svg.sfig'), c = e.getBoundingClientRect(), k = e.querySelector('.opt-k').getBoundingClientRect();
+    if (k.bottom > c.bottom + 1) return false;
+    if (!s) return c.height >= 40;
+    const r = s.getBoundingClientRect(), v = s.viewBox.baseVal;
+    return r.width > 40 && r.height >= 0.9 * r.width * v.height / v.width && c.height >= r.height - 1; });
+  return ok ? null : [o.closest('.slide').id, li.map(e => Math.round(e.getBoundingClientRect().height))]; }).filter(Boolean)"""
+
+
+def whole_sim(pg, frame, where):
+    """The simulation of one kokeile slide is there and whole: loaded, every control inside the frame, nothing to
+    scroll inside the frame, and the picture under it (the poster) no larger than its box."""
+    loc = pg.locator(f"#{frame} iframe")
+    loc.scroll_into_view_if_needed()
+    fr = pg.frame_locator(f"#{frame} iframe")
+    try: fr.locator("#sim-root :is(canvas, svg)").first.wait_for(timeout=8000)
+    except Exception:
+        check(f"{where}: the simulation loads", False, loc.get_attribute("src"))
+    else:
+        pg.wait_for_timeout(1900)
+        out = fr.locator("body").evaluate(CONTROLS)
+        check(f"{where}: every control of the simulation is inside its frame", not out, out)
+        over = fr.locator("#sim").evaluate("e => e.scrollHeight - e.clientHeight")
+        check(f"{where}: the simulation is not cut off by its frame", over <= 2, f"{over} px below the frame")
+    size = pg.evaluate("id => { const b = document.querySelector(`#${id} .simbox`).getBoundingClientRect(), p = document.querySelector(`#${id} .poster-fig .sfig`).getBoundingClientRect(); return [p.width - b.width, p.height - b.height]; }", frame)
+    check(f"{where}: the poster fits its box", max(size) <= 1, size)
+
+
+def modes(b, url, lid):
+    """Reading mode (?tila=lue) on a laptop and a phone, the notes, and a simulation slide on a phone."""
+    for w, h in ((1600, 900), (390, 844)):
+        where = f"{lid} at {w} px"
+        pg = b.new_page(viewport={"width": w, "height": h}, reduced_motion="reduce")
+        pg.goto(url); pg.wait_for_function("window.kalvot")
+        sims = pg.evaluate("[...document.querySelectorAll('.slide.k-kokeile')].map(s => [...document.querySelectorAll('.slide')].indexOf(s))")
+        ids = pg.evaluate("[...document.querySelectorAll('.slide.k-kokeile')].map(s => s.id)")
+        raw = pg.evaluate(RAWNOTES, ".slide aside.notes")
+        check(f"{where}: the formulas of the notes are typeset", not raw, raw)
+        if w > 760: presenter(pg, where)
+        if w < 760:
+            for k, sid in zip(sims, ids):
+                pg.evaluate(f"kalvot.show({k})")
+                whole_sim(pg, sid, f"{where} slide {k + 1}")
+        pg.goto(url + "?tila=lue"); pg.wait_for_function("window.kalvot"); pg.wait_for_timeout(500)
+        seen = pg.evaluate("[...document.querySelectorAll('.notes, .kv-notes, .kv-hint')].filter(e => e.getClientRects().length).length")
+        check(f"{where}, reading: no note on the screen", not seen, seen)
+        flat = pg.evaluate(FLAT)
+        check(f"{where}, reading: the drawn options keep their size", not flat, flat[:3])
+        for k, sid in zip(sims, ids):
+            whole_sim(pg, sid, f"{where}, reading, slide {k + 1}")
+        pg.close()
+
+
+NOTE_ON_SCREEN = "() => [...document.querySelectorAll('.notes, .kv-notes')].filter(e => e.getClientRects().length).length"
+
+
+def presenter(pg, where):
+    """N opens the notes in a window of their own that follows the deck; the deck's screen never shows one."""
+    a, b = pg.evaluate("(() => { const S = [...document.querySelectorAll('.slide')]; const n = S.map((s, i) => s.querySelector('aside.notes .katex') ? i : -1).filter(i => i >= 0 && i < S.length - 1); return [n[0], n[1]]; })()")
+    if a is None: return
+    pg.evaluate(f"kalvot.show({a})")
+    try:
+        with pg.context.expect_page(timeout=5000) as info: pg.keyboard.press("n")
+    except Exception:
+        check(f"{where}: N opens the notes window", False); return
+    win = info.value
+    win.wait_for_selector("#kv-m *")
+    note = "i => document.querySelectorAll('.slide')[i].querySelector('aside.notes').textContent"
+    title = "i => document.querySelectorAll('.slide')[i].querySelector('h1,h2').textContent"
+    check(f"{where}: the window shows the slide's note", win.inner_text("#kv-m").strip() and win.evaluate("document.getElementById('kv-m').textContent") == pg.evaluate(note, a))
+    check(f"{where}: the window's formulas are typeset", win.locator("#kv-m .katex").count() and not win.evaluate(RAWNOTES, "#kv-m") and win.evaluate("!!document.styleSheets.length && [...document.styleSheets].some(s => /katex/.test(s.href || ''))"))
+    check(f"{where}: the window names the next slide", pg.evaluate(title, a + 1)[:12] in win.evaluate("document.getElementById('kv-next').textContent"))
+    check(f"{where}: no note on the deck's screen", not pg.evaluate(NOTE_ON_SCREEN))
+    if b is not None:
+        pg.evaluate(f"kalvot.show({b})")
+        check(f"{where}: the window follows the deck", win.evaluate("document.getElementById('kv-m').textContent") == pg.evaluate(note, b))
+    before = pg.evaluate("location.hash")
+    win.keyboard.press("ArrowRight"); pg.wait_for_timeout(200)
+    check(f"{where}: an arrow in the notes window moves the deck", pg.evaluate("location.hash") != before, before)
+    pg.keyboard.press("n"); pg.wait_for_timeout(300)
+    check(f"{where}: N closes the window", win.is_closed())
+    pg.evaluate("window.open = () => null"); pg.keyboard.press("n"); pg.wait_for_timeout(200)
+    check(f"{where}: a blocked window gets a short line and no note", pg.locator(".kv-hint").is_visible() and not pg.evaluate(NOTE_ON_SCREEN))
+
+
 def keys(pg, lid, k):
     """Whatever the simulation has (a button, a select, a slider, or only its picture), it does not keep the next key."""
     pg.evaluate(f"kalvot.show({k})")
@@ -411,6 +502,7 @@ def browser(paths, shots, template=True):
                     if ph.evaluate("document.scrollingElement.scrollWidth > innerWidth + 1"): wide.append(k + 1)
                 check(f"{lid}: no sideways scroll on a phone", not wide, wide)
                 ph.close()
+                modes(b, url, lid)
             if template: extras(b, tmp, f"http://127.0.0.1:{srv.server_address[1]}/kalvot/", shots)
             b.close()
         srv.shutdown()
