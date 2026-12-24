@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a932843e755483a5
+CONTENT-HASH: d548ef820b978662
 
 ## Blocking
 None.
@@ -7,13 +7,13 @@ None.
 ## Polish
 1. (carried over) inquiry.json line 192: "superconductor at about 20 K" can read as a critical temperature. "superconductor used at about 20 K" is exact.
 2. (carried over) figures.py, aspect() docstring says "the same plasma minor radius a", but the two drawings use different sizes.
-3. unit.md line 38, icf aria-label: the X-rays are "drawn as straight orange lines"; the picture now has arrows from the wall side towards the capsule. Say "orange arrows pointing at the capsule".
-4. icf figure, panel 2: the top and bottom X-ray arrows start in line with the open laser holes, though X-rays come from the walls. The slanted and side arrows show it correctly.
+3. inquiry.json, claims-talk model answer: it still gives Helion's promise "from 2028" with no word of the new date, which the theory and the sorting feedback now have. The answer stays correct (the promise was made so).
+4. unit.md, Helion, and the sorting feedback: "it was reported that" is weaker than the source; according to Wikipedia the company itself revised the date in June 2026. "the company said" would be exact.
 
 ## Checked
-Delta review of commit 17749dc609, not a full review: only the changed places and the paragraph, question or figure around them were judged.
+Delta review of commits up to 3e5e98dda5 (B 992 and B 993), not a full review: only the changed places and the paragraph, question or figure around them were judged.
 
-- Pinch figure viewed: Z-pinch, current right, field out of the page above and into it below, force inward on both sides; theta-pinch, front of the coil current downward, field right. Both agree with the right-hand rule. The moved field label stands beside a field symbol.
-- ICF picture compared with the old one: laser arrows go in through the ends to the inner wall, X-ray arrows go to the capsule, implosion arrows inward. Right for indirect drive.
-- Recomputed: 3.15 : 2.05 = 1.54. The added meaning of ignition agrees with the misconception section (G > 1).
-- check-3: exactly one established result; the SPARC option is a prediction and no longer dates the gain to 2027; the new grid option is false and its feedback right.
+- icf picture compared with the old one, and viewed on the built page: in panel 2 all ten X-ray arrows start at the gold wall and point at the capsule; none starts in an open laser hole. Right for indirect drive. The other panels are unchanged. The text alternative and figures.py say the same. Both old items on this figure are fixed.
+- Helion: 2028 agreed in 2023, full power not before 2029 or 2030 said in June 2026 (Wikipedia, Helion Energy). Theory and feedback agree; "company claim" is still the only right answer of the item.
+- General Fusion is listed as Nasdaq: GFUZ (Wikipedia). Right.
+- "No fusion device has yet produced net electricity" is kept.

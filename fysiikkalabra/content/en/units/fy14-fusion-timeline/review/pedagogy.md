@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 55f1ebaed1aac609
+CONTENT-HASH: 11b62245ad7b5a84
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta review of commit 17749dc609, not a full review. The only change is in the shared timeline.json (Bethe card date removed; PLT card says "metal limiter"). Both cards were found in the built page (Bethe shows the year 1938); no text, task or figure script of the unit refers to the removed day or to aluminium (text search).
+Delta review of commit 7cf42db1bc, not a full review. The only change for this unit is the shared timeline card "Two-thirds of ITER's core in place", which now adds that the seventh module followed in late November 2026. The card reads consistently with its July 2026 title and date, and a text search of the unit found nothing that depends on the module count.

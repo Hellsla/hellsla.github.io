@@ -1,6 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d5e62f5155f5e995
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 814b2fedf0a01acb
 
-1. Blocking: none
-2. Checked: Box 1: 2018 article with first plasma 2025: table row 'first plasma 2025 (2016 baseline)' and new baseline 2024 (research operation 2034); answer 'not wrong at the time, check newest baseline' matches the paragraph and the Common misconception. Box 2: 17.6 MeV from mass defect, E = Delta m c^2; correct and matches the physics paragraph; LaTeX correct. Hash recomputed at start and end (identical). Rest of the unit not re-judged (covered by the previous report).
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+Delta review of commit 7cf42db1bc, not a full review: only the changed places and the text, question or table around them were judged.
+
+- Table row "7 of 9 vessel modules in the pit (November 2026)" agrees with the column "Official in November 2026", with iter-project and with the timeline card.
+- check-1, "In July 2026 a sixth vessel module was installed": still true and still the only result among the options.
+- The fact itself (seventh module, November 2026) rests on the teacher's reading of iter.org/node/20506; I could not open the page.

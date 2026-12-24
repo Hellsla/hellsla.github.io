@@ -77,21 +77,21 @@
    },
    "choices": [
     {
-     "text": "The neutrons fly out equally in all directions.",
-     "feedback": "Right. In a hot plasma the ions move at random in every direction, so fusion neutrons leave equally in all directions. Basil Rose found the opposite at ZETA: most neutrons flew one way, and the direction reversed with the current. So they came from a few accelerated ions, not from a hot plasma.",
+     "text": "Neutrons have the same average energy in all directions.",
+     "feedback": "Right. In a hot plasma the ions move at random in every direction, so fusion neutrons have the same average energy in all directions. Basil Rose found something else at ZETA: the neutrons had more energy one way than the other, and the difference reversed with the current. So they came from a few accelerated ions, not from a hot plasma.",
      "correct": true
     },
     {
      "text": "The number of neutrons in each pulse is very large.",
-     "feedback": "A large number shows that *some* nuclear reactions happen, but not why. A few fast ions can also make many neutrons. ZETA's million neutrons per pulse turned out to come from accelerated ions: Rose's measurement of their directions showed it."
+     "feedback": "A large number shows that *some* nuclear reactions happen, but not why. A few fast ions can also make many neutrons. ZETA's million neutrons per pulse turned out to come from accelerated ions: Rose's measurement of their energies showed it."
     },
     {
      "text": "Neutrons appear only while the current flows.",
-     "feedback": "In ZETA everything happens while the current flows: the current both heats the gas and accelerates a few ions. So this cannot tell the two causes apart. Rose measured the *directions* of the neutrons instead, and they flew mostly one way."
+     "feedback": "In ZETA everything happens while the current flows: the current both heats the gas and accelerates a few ions. So this cannot tell the two causes apart. Rose measured the *energies* of the neutrons in opposite directions instead, and they were not the same."
     },
     {
      "text": "Famous scientists agree at a press conference.",
-     "feedback": "This is what happened in January 1958, and it was wrong. Agreement among experts is not a measurement. Rose's measurement of the neutron directions in early 1958 showed that the neutrons did not come from a hot plasma."
+     "feedback": "This is what happened in January 1958, and it was wrong. Agreement among experts is not a measurement. Rose's measurement of the neutron energies in early 1958 showed that the neutrons did not come from a hot plasma."
     }
    ]
   },
@@ -158,28 +158,28 @@
    "type": "interpret",
    "title": "Investigate the evidence: ZETA's neutrons",
    "source": "example",
-   "source_note": "Numbers simplified for the lesson. They show the pattern that Basil Rose reported at Harwell in early 1958 (Wikipedia, *ZETA (fusion reactor)*, checked 1 November 2026), not his raw data.",
-   "text": "Early in 1958 Basil Rose at Harwell measured the neutrons from ZETA's pulses. He compared the neutrons that left the tube **in the direction of the current** with those that left it **in the opposite direction**. Then the current was reversed and he measured again. Look back at your Prediction 2 before you read the table.\n\n| Current in the tube | Share of neutrons in the direction of the original current (%) | Share in the opposite direction (%) |\n| --- | --- | --- |\n| one way | 70 | 30 |\n| reversed | 30 | 70 |",
+   "source_note": "Energies calculated for this course for deuterons of $20\\ \\text{keV}$ that hit deuterons at rest. They show the kind of difference that a moving group of ions makes, not Basil Rose's raw data. The story of the measurement: Wikipedia, *ZETA (fusion reactor)*, checked 1 November 2026.",
+   "text": "Early in 1958 Basil Rose at Harwell measured the neutrons from ZETA's pulses. He compared the energy of the neutrons that left the tube **in the direction of the current** with the energy of those that left it **in the opposite direction**. Then the current was reversed and he measured again. Look back at your Prediction 2 before you read the table. Its energies are calculated for this course and show the pattern; they are not Rose's own numbers.\n\n| Current in the tube | Energy, <span class=\"nobr\">original</span> <span class=\"nobr\">current's</span> <span class=\"nobr\">direction</span> (MeV) | Energy, <span class=\"nobr\">opposite</span> <span class=\"nobr\">direction</span> (MeV) |\n| --- | --- | --- |\n| one way | 2.6 | 2.3 |\n| <span class=\"nobr\">reversed</span> | 2.3 | 2.6 |",
    "question": {
     "type": "choice",
-    "prompt": "What do these measurements show about where ZETA's neutrons came from?",
+    "prompt": "What does this pattern show about ZETA's neutrons?",
     "choices": [
      {
-      "text": "Most fly one way, and the current sets the way.",
-      "feedback": "Right. The neutrons leave mostly in one direction, and that direction follows the current. Ions in a hot plasma move at random, so their fusion neutrons would leave equally both ways. Here a few ions were pushed one way by the electric field: the next section tells the story.",
+      "text": "Neutrons are faster one way, and the current sets which way.",
+      "feedback": "Right. The neutrons that leave in the direction of the current have more energy, and this direction follows the current. Ions in a hot plasma move at random, so their fusion neutrons would have the same average energy both ways. Here a few ions were pushed one way by the electric field: the next section tells the story.",
       "correct": true
      },
      {
-      "text": "The neutrons fly out equally in both directions.",
-      "feedback": "Look at the table again: 70 % go one way and only 30 % the other. Equal shares, 50 and 50, would be the sign of a hot plasma with randomly moving ions."
+      "text": "The neutrons are equally fast in both directions.",
+      "feedback": "Look at the table again: $2.6\\ \\text{MeV}$ one way and only $2.3\\ \\text{MeV}$ the other. Equal energies would be the sign of a hot plasma with randomly moving ions."
      },
      {
       "text": "Reversing the current stops the neutrons.",
-      "feedback": "The neutrons do not stop: the shares only swap, 70/30 becomes 30/70. The direction of the neutrons follows the current."
+      "feedback": "The neutrons do not stop: the two energies only swap places. The direction of the faster neutrons follows the current."
      },
      {
       "text": "The plasma gets hotter when the current reverses.",
-      "feedback": "The table gives no temperatures, only directions, and the two rows are mirror images. What changes is the direction in which most neutrons leave, and it follows the current."
+      "feedback": "The table gives no temperatures, only neutron energies, and the two rows are mirror images. What changes is the direction of the faster neutrons, and it follows the current."
      }
     ]
    }
@@ -279,14 +279,14 @@
      "feedback": "This is the energy for $1.0 \\cdot 10^{6}\\ \\text{K}$, the lowest value. Use the highest value, $5.0 \\cdot 10^{6}\\ \\text{K}$."
     }
    ],
-   "solution": "**Given:** the highest ZETA temperature $T = 5.0 \\cdot 10^{6}\\ \\text{K}$; the Boltzmann constant $k_\\text{B} = 1.381 \\cdot 10^{-23}\\ \\text{J/K}$; $1\\ \\text{eV} = 1.602 \\cdot 10^{-19}\\ \\text{J}$\n\n**Find:** the typical thermal energy $E$ of one particle, in electronvolts\n\n**Principle:** In a gas or a plasma at temperature $T$, the typical energy of one particle's random motion is about $k_\\text{B} T$. Temperature is a measure of this energy, so this formula turns kelvins into an energy per particle.\n\n**Formula:** $E = k_\\text{B} T$, and in electronvolts $E_\\text{eV} = \\dfrac{k_\\text{B} T}{1.602 \\cdot 10^{-19}\\ \\text{J/eV}}$\n\n**Unit conversions:** None for the temperature, which is already in kelvins. The answer in joules is converted to electronvolts with $1\\ \\text{eV} = 1.602 \\cdot 10^{-19}\\ \\text{J}$.\n\n**Substitution:**\n\n$$\\begin{aligned} E &= 1.381 \\cdot 10^{-23}\\ \\text{J/K} \\cdot 5.0 \\cdot 10^{6}\\ \\text{K} \\\\ &= 6.905 \\cdot 10^{-17}\\ \\text{J} \\\\ E_\\text{eV} &= \\frac{6.905 \\cdot 10^{-17}\\ \\text{J}}{1.602 \\cdot 10^{-19}\\ \\text{J/eV}} \\\\ &= 431\\ \\text{eV} \\end{aligned}$$\n\n**Answer:** $E \\approx 430\\ \\text{eV}$, about $0.43\\ \\text{keV}$. The temperature is given to two significant figures, so the answer is too.\n\n**Reasonableness:** A useful deuterium–tritium plasma needs about $10\\ \\text{keV}$, which is about $10\\ 000 : 431 \\approx 23$ times more, or about $120$ million kelvin. So even the highest ZETA value was far too cold for useful fusion. Later measurements showed that even this temperature estimate was too high, and measuring the directions of the neutrons settled where they came from. As a check, $1\\ \\text{eV}$ corresponds to about $11\\ 600\\ \\text{K}$, and $5.0 \\cdot 10^{6} : 11\\ 600 \\approx 431$."
+   "solution": "**Given:** the highest ZETA temperature $T = 5.0 \\cdot 10^{6}\\ \\text{K}$; the Boltzmann constant $k_\\text{B} = 1.381 \\cdot 10^{-23}\\ \\text{J/K}$; $1\\ \\text{eV} = 1.602 \\cdot 10^{-19}\\ \\text{J}$\n\n**Find:** the typical thermal energy $E$ of one particle, in electronvolts\n\n**Principle:** In a gas or a plasma at temperature $T$, the typical energy of one particle's random motion is about $k_\\text{B} T$. Temperature is a measure of this energy, so this formula turns kelvins into an energy per particle.\n\n**Formula:** $E = k_\\text{B} T$, and in electronvolts $E_\\text{eV} = \\dfrac{k_\\text{B} T}{1.602 \\cdot 10^{-19}\\ \\text{J/eV}}$\n\n**Unit conversions:** None for the temperature, which is already in kelvins. The answer in joules is converted to electronvolts with $1\\ \\text{eV} = 1.602 \\cdot 10^{-19}\\ \\text{J}$.\n\n**Substitution:**\n\n$$\\begin{aligned} E &= 1.381 \\cdot 10^{-23}\\ \\text{J/K} \\cdot 5.0 \\cdot 10^{6}\\ \\text{K} \\\\ &= 6.905 \\cdot 10^{-17}\\ \\text{J} \\\\ E_\\text{eV} &= \\frac{6.905 \\cdot 10^{-17}\\ \\text{J}}{1.602 \\cdot 10^{-19}\\ \\text{J/eV}} \\\\ &= 431\\ \\text{eV} \\end{aligned}$$\n\n**Answer:** $E \\approx 430\\ \\text{eV}$, about $0.43\\ \\text{keV}$. The temperature is given to two significant figures, so the answer is too.\n\n**Reasonableness:** A useful deuterium–tritium plasma needs about $10\\ \\text{keV}$, which is about $10\\ 000 : 431 \\approx 23$ times more, or about $120$ million kelvin. So even the highest ZETA value was far too cold for useful fusion. Later measurements showed that even this temperature estimate was too high, and measuring the energies of the neutrons settled where they came from. As a check, $1\\ \\text{eV}$ corresponds to about $11\\ 600\\ \\text{K}$, and $5.0 \\cdot 10^{6} : 11\\ 600 \\approx 431$."
   },
   {
    "id": "sort-claims",
    "stage": "sovella",
    "type": "text",
    "title": "Claim, evidence or motive?",
-   "text": "<div class=\"fx\" data-fx=\"match\" id=\"fx-sf-sort\"><script type=\"application/json\">{\"prompt\": \"Historians separate three kinds of statement: a **claim** (someone says something is true), **evidence** (an observation or measurement that others can check) and a **motive** (a reason why someone acts). Sort each statement, then press *Check*.\", \"options\": [\"claim\", \"evidence\", \"motive\"], \"items\": [{\"text\": \"Perón tells the press that Argentina has produced controlled fusion.\", \"answer\": \"claim\", \"feedback\": \"Perón *says* it is true, but he shows no measurements. It is a claim.\"}, {\"text\": \"Balseiro's team finds no sign of nuclear reactions on Huemul Island.\", \"answer\": \"evidence\", \"feedback\": \"An inspection with observations that others could repeat: evidence. It showed that the claim was false.\"}, {\"text\": \"Governments feared that fusion neutrons could make bomb fuel.\", \"answer\": \"motive\", \"feedback\": \"This is a reason why governments made the work secret: a motive for their actions.\"}, {\"text\": \"Cockcroft says he is 90 percent certain that ZETA's neutrons come from fusion.\", \"answer\": \"claim\", \"feedback\": \"A careful claim with a probability, but still a claim: the test came later.\"}, {\"text\": \"Most of ZETA's neutrons fly in one direction, which reverses with the current.\", \"answer\": \"evidence\", \"feedback\": \"Rose's measurement: an observation that showed the neutrons came from accelerated ions.\"}, {\"text\": \"Governments fear that a rival country could be ahead in fusion.\", \"answer\": \"motive\", \"feedback\": \"Fear of a rival explains why governments paid for secret programmes: a motive.\"}, {\"text\": \"All three countries' plasmas lose heat much faster than expected.\", \"answer\": \"evidence\", \"feedback\": \"The results shown at Geneva in 1958: measurements from many machines, which everyone could now compare.\"}], \"done\": \"All right. A claim needs evidence before scientists accept it, and a motive explains why people act, but it is not evidence about nature.\"}</script></div>"
+   "text": "<div class=\"fx\" data-fx=\"match\" id=\"fx-sf-sort\"><script type=\"application/json\">{\"prompt\": \"Historians separate three kinds of statement: a **claim** (someone says something is true), **evidence** (an observation or measurement that others can check) and a **motive** (a reason why someone acts). Sort each statement, then press *Check*.\", \"options\": [\"claim\", \"evidence\", \"motive\"], \"items\": [{\"text\": \"Perón tells the press that Argentina has produced controlled fusion.\", \"answer\": \"claim\", \"feedback\": \"Perón *says* it is true, but he shows no measurements. It is a claim.\"}, {\"text\": \"Balseiro's team finds no sign of nuclear reactions on Huemul Island.\", \"answer\": \"evidence\", \"feedback\": \"An inspection with observations that others could repeat: evidence. It showed that the claim was false.\"}, {\"text\": \"Governments feared that fusion neutrons could make bomb fuel.\", \"answer\": \"motive\", \"feedback\": \"This is a reason why governments made the work secret: a motive for their actions.\"}, {\"text\": \"Cockcroft says he is 90 percent certain that ZETA's neutrons come from fusion.\", \"answer\": \"claim\", \"feedback\": \"A careful claim with a probability, but still a claim: the test came later.\"}, {\"text\": \"ZETA's neutrons have more energy in one direction, which reverses with the current.\", \"answer\": \"evidence\", \"feedback\": \"Rose's measurement: an observation that showed the neutrons came from accelerated ions.\"}, {\"text\": \"Governments fear that a rival country could be ahead in fusion.\", \"answer\": \"motive\", \"feedback\": \"Fear of a rival explains why governments paid for secret programmes: a motive.\"}, {\"text\": \"All three countries' plasmas lose heat much faster than expected.\", \"answer\": \"evidence\", \"feedback\": \"The results shown at Geneva in 1958: measurements from many machines, which everyone could now compare.\"}], \"done\": \"All right. A claim needs evidence before scientists accept it, and a motive explains why people act, but it is not evidence about nature.\"}</script></div>"
   },
   {
    "id": "find-error",
@@ -297,7 +297,7 @@
    "choices": [
     {
      "text": "Neutrons alone do not show a hot, fusing plasma.",
-     "feedback": "Right. Neutrons can also come from a few fast ions, and a few reactions are far from a power plant. Rose's later measurement showed that ZETA's neutrons were not from a hot plasma, and even real fusion reactions would not have been \"fusion power\": ZETA used much more energy than it released.",
+     "feedback": "Right. Neutrons can also come from a few fast ions, and a few reactions are far from a power plant. Rose's later measurement showed that ZETA's neutrons were not from a hot plasma, and even fusion in a hot plasma would not have been \"fusion power\": ZETA used much more energy than it released.",
      "correct": true
     },
     {
@@ -328,7 +328,7 @@
    "title": "Write: did secrecy help or harm?",
    "prompt": "After the discussion, write a balanced paragraph of five or six sentences: did the secrecy of the 1950s help or harm fusion research? Give at least one argument on each side and one example from the reading, and end with your own conclusion.\n\n<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>On the one hand, …</li><li>On the other hand, …</li><li>For example, in 1958 …</li><li>In my view, secrecy …, because …</li></ul></div>",
    "pair": "Pair work: argue first (A: helped, B: harmed), then write on your own.",
-   "model": "On the one hand, secrecy came with a lot of government money. Because fusion was linked to national security, the United States, Britain and the Soviet Union all funded large programmes, and Spitzer received money a few months after the Huemul claim. On the other hand, secrecy meant that teams in different countries repeated the same experiments without knowing it, and nobody outside could check a result. The ZETA announcement of 1958 shows the danger: the claim reached the newspapers before the neutron directions had been measured. When the work was declassified at Geneva in 1958, scientists found that they all faced the same unstable plasmas. In my view secrecy harmed the science more than it helped, because science depends on others checking results, but it helped to start the funding.",
+   "model": "On the one hand, secrecy came with a lot of government money. Because fusion was linked to national security, the United States, Britain and the Soviet Union all funded large programmes, and Spitzer received money a few months after the Huemul claim. On the other hand, secrecy meant that teams in different countries repeated the same experiments without knowing it, and nobody outside could check a result. The ZETA announcement of 1958 shows the danger: the claim reached the newspapers before the neutron energies had been measured. When the work was declassified at Geneva in 1958, scientists found that they all faced the same unstable plasmas. In my view secrecy harmed the science more than it helped, because science depends on others checking results, but it helped to start the funding.",
    "criteria": [
     "The paragraph gives at least one argument that secrecy helped and one that it harmed.",
     "It uses at least one concrete example with a date or a name (Huemul, ZETA, Geneva, Spitzer's funding).",
@@ -363,7 +363,7 @@
     },
     {
      "text": "So the neutrons fly out in every direction.",
-     "feedback": "Neutron directions were the test for ZETA's claim, not a design aim. The figure-eight cancels the sideways drift of the charged particles, which would otherwise carry them to the wall."
+     "feedback": "Neutrons were the test for ZETA's claim, not a design aim. The figure-eight cancels the sideways drift of the charged particles, which would otherwise carry them to the wall."
     }
    ]
   },

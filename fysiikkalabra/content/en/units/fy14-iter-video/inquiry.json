@@ -58,7 +58,7 @@
     {
      "text": "2025",
      "correct": true,
-     "feedback": "Right. In 2022 the official plan (the 2016 baseline) still had first plasma in 2025, and the video gives 2025. The 2024 baseline later replaced it: research operation in 2034."
+     "feedback": "Right. In 2022 the 2016 baseline, with first plasma in 2025, had not yet been replaced, although ITER already said that 2025 could not be reached. The video gives 2025. The 2024 baseline later replaced it: research operation in 2034."
     },
     {
      "text": "2030",
@@ -332,7 +332,7 @@
     },
     {
      "text": "\"The video lied about the date of ITER's first plasma.\"",
-     "feedback": "The video correctly reported the plan of April 2022. The plan changed later; that makes the date outdated, not a lie."
+     "feedback": "In April 2022 the 2016 baseline, with first plasma in 2025, had not yet been replaced, so the date is not a lie. But ITER had said since October 2020 that 2025 could no longer be reached."
     },
     {
      "text": "\"ITER has had no schedule at all since the year 2024.\"",

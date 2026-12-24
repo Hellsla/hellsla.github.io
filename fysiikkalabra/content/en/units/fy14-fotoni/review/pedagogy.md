@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f2fe2fd817d53af2
+CONTENT-HASH: 3678aed3d15c3270
 
 ## Blocking
 None.
 
 ## Polish
-- Carried over, not re-checked: the sentence starter 'Classical physics predicted ..., but we saw ...' does not fit the electron-beam station.
+- (carried over) the sentence starter "Classical physics predicted …, but we saw …" does not fit the electron-beam station.
 
 ## Checked
-- Delta review (git diff origin/main HEAD of this unit and the shared fy14 assets it uses); judged from the source and diff, no page captures.
-- Notebook instead of worksheet for the plan; teacher.md research-question wording; model uncertainty 0.21 rounded up to 0.3, as the worked example does; systematic versus random error, consistent with the model text in inquiry.json.
+Delta review of commits up to 3e5e98dda5, not a full review (diff d4370623b0..3e5e98dda5). Read the station table and saw it at 360 px: the video link sits in the double-slit row, is marked (in Finnish) and keeps its length; the page does not scroll sideways. The YouTube video itself was not opened.

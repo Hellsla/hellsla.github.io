@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f2fe2fd817d53af2
+CONTENT-HASH: 3678aed3d15c3270
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta review (diff against origin/main, working tree), not a full review.
-- Worked example with all steps shown (Reasonableness, systematic error), pair-work line ("notebook"), teacher note on the worksheet, the model answer text in the built page (rounded up to 0.3).
-- English-only build of the working tree, opened at 390 and 1280 px; no KaTeX errors and no horizontal overflow.
+- Delta review of commits up to 3e5e98dda5, not a full review. Built English preview served locally, changed places captured at 360 and 1280 px; no KaTeX error, horizontal overflow or raw markup.
+- Station table at both widths: the new video link in the double-slit row is visible, wraps cleanly and keeps "(in Finnish), about 7 min".
+
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

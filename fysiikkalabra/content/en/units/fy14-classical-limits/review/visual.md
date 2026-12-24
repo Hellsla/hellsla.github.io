@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 42dd3bd36c31e3aa
+CONTENT-HASH: 7bd00af19bed00b8
 
 ## Blocking
 - none
@@ -8,9 +8,10 @@ CONTENT-HASH: 42dd3bd36c31e3aa
 - none
 
 ## Checked
-- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
-- Its own timeline: card bethe-1938 opened at both widths, date shown as 1938; plt-1975 is not in this timeline.
-- A search of the unit sources found nothing that depends on the removed exact date.
+- Delta review of commit 7cf42db1bc, not a full review. Built English preview served locally.
+- Only the shared timeline.json changed; the card is not rendered on this page, so nothing visible changes.
+- Page loaded at 360 and 1280 px: no KaTeX or page error, no horizontal overflow.
+- Previous report had no open Polish items.
 
 ## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4

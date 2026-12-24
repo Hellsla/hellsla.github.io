@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 938f3bf1ad6198af
+CONTENT-HASH: f294d313db7ed169
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta review of commit 17749dc609, not a full review. The only change is in the shared timeline.json (Bethe card date removed; PLT card says "metal limiter"). A text search of the unit finds no reference to either card, the removed day or aluminium; nothing the student does there changes.
+Delta review of commit 7cf42db1bc, not a full review. Read the new sentence on the seventh module ("As of December 2026"), the model answer of the big question, the source row and the timeline card. Dates are consistent, July statements stay dated, and no task or check in the unit depends on the module count (text search).
