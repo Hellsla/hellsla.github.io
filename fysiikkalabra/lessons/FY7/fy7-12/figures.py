@@ -476,7 +476,7 @@ def kuitu():
     f.tex(O[0] - 14, O[1] + 4, "O", "end")
     f.tex(T[0] - 12, T[1] - 22, "T", "end"); f.tex(P[0] + 12, P[1] - 16, "P", "start")
     f.tex(T[0] - 12, (O[1] + T[1]) / 2 + 10, r"R - a", "end")
-    f.tex((O[0] + P[0]) / 2 + 30, (O[1] + P[1]) / 2 + 24, r"R + a", "start")
+    f.tex((O[0] + P[0]) / 2 - 12, (O[1] + P[1]) / 2 - 12, r"R + a", "end")
     # ytimen halkaisija ja kuori
     xa = 56
     f.arrow(xa, O[1] - R, xa, O[1] - Ro, INK, 2.5, 11); f.arrow(xa, O[1] - R, xa, O[1] - Ri, INK, 2.5, 11)

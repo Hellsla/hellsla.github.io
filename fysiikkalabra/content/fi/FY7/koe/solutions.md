@@ -19,7 +19,7 @@ Vaihtoehto $F/2$ syntyy, jos voiman luullaan riippuvan etäisyyden neliöstä ku
 **Perustelu:** Indusoituva jännite on $|e| = N\tfrac{\Delta\Phi}{\Delta t}$, ja hetki $4{,}5\,\text{s}$ on jaksolla $4{,}0\,\text{s}$–$5{,}5\,\text{s}$, jolla vuo pienenee $0{,}6\,\text{mWb}$ ajassa $1{,}5\,\text{s}$. Siis $|e| = 200 \cdot \tfrac{0{,}6 \cdot 10^{-3}\,\text{Wb}}{1{,}5\,\text{s}} = 0{,}08\,\text{V}$. Arvo $0{,}06\,\text{V}$ on ensimmäisen jakson ($0$–$2\,\text{s}$) jännite, ja $0{,}12\,\text{V}$ saadaan, kun aikaväli unohdetaan ($200 \cdot 0{,}6\,\text{mWb}$). Arvo $0{,}40\,\text{mV}$ on vuon muutosnopeus $\tfrac{0{,}6\,\text{mWb}}{1{,}5\,\text{s}}$ ilman kierroslukua $200$.
 
 ### e)
-**Perustelu:** Putoava magneetti muuttaa putken seinämän läpi kulkevaa magneettivuota, ja sähkömagneettisessa induktiossa kuparissa syntyy sähkökenttä, joka ajaa pyörrevirtoja. Lenzin lain mukaan virtojen magneettikenttä vastustaa vuon muutosta eli magneetin liikettä, ja magneetin mekaanista energiaa (putoamisen myötä pienenevää potentiaalienergiaa, kun nopeus on vakio) muuttuu putken sisäenergiaksi.
+**Perustelu:** Putoava magneetti muuttaa putken seinämän läpi kulkevaa magneettivuota, ja sähkömagneettisessa induktiossa kuparissa syntyy sähkökenttä, joka ajaa pyörrevirtoja. Lenzin lain mukaan virtojen magneettikenttä vastustaa vuon muutosta eli magneetin liikettä, ja magneetin mekaanista energiaa (putoamisen myötä pienenevää potentiaalienergiaa, kun nopeus on lyhyen alun jälkeen lähes vakio) muuttuu putken sisäenergiaksi.
 
 Muovi on eriste, joten siinä pyörrevirtoja ei synny ja magneetti putoaa lähes vapaasti. Kupari ei ole ferromagneettista: magneetti ei vedä sitä puoleensa. Hitaasti putoavaan magneettiin vaikuttava ilmanvastus on pieni, joten se ei selitä eroa. Magneetti ei myöskään varaudu.
 
@@ -151,11 +151,11 @@ Kalvo ei absorboi valoa; sen läpi valo kulkee ja kumoutuu vain heijastuksessa. 
 
 Kun $B^2 = 6{,}4 \cdot 10^{-7}\,\text{T}^2$, jyrkimmälle suoralle $B^2 k = 1{,}190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ ja $(e/m_\text{e})_\text{min} = \dfrac{2}{1{,}190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $= 1{,}68 \cdot 10^{11}\,\text{C/kg}$. Loivimmalle suoralle $B^2 k = 1{,}082 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ ja $(e/m_\text{e})_\text{max} = 1{,}85 \cdot 10^{11}\,\text{C/kg}$, joten $\Delta\dfrac{e}{m_\text{e}} = \dfrac{(1{,}849 - 1{,}681) \cdot 10^{11}\,\text{C/kg}}{2}$ $\approx 0{,}084 \cdot 10^{11}\,\text{C/kg}$ $\approx 0{,}08 \cdot 10^{11}\,\text{C/kg}$
 **Vastaus:** $(1{,}74 \pm 0{,}08) \cdot 10^{11}\,\text{C/kg}$. Ominaisvarauksen $e / m_\text{e}$ tunnettu arvo $1{,}759 \cdot 10^{11}\,\text{C/kg}$ kuuluu väliin, joten mittaus on sopusoinnussa.
-**Järkevyys:** Suhteellinen epävarmuus on noin $5\,\%$, mikä sopii säteen lukemaan $\pm 1\,\text{mm}$ eli $2$–$3\,\%$ ja sen neliöintiin.
+**Järkevyys:** Suhteellinen epävarmuus on noin $5\,\%$, mikä sopii säteen lukuepävarmuuteen $\pm 1\,\text{mm}$ eli $2$–$3\,\%$ ja sen neliöintiin.
 
 ### d)
 **Kysytty:** miksi rata on ympyrä ja miksi nopeuden suuruus ei muutu
-**Periaate:** Magneettinen voima $F_\text{m} = |q| v B \sin\alpha$ on kohtisuorassa sekä nopeutta että kenttää vastaan, kun nopeus on kohtisuorassa kenttään.
+**Periaate:** Magneettinen voima $F_\text{m} = |q| v B \sin\alpha$ on aina kohtisuorassa sekä nopeutta että kenttää vastaan. Tässä myös nopeus on kohtisuorassa kenttää vastaan.
 **Mallivastaus:** Voima on aina kohtisuorassa nopeutta vastaan, joten se muuttaa vain nopeuden suuntaa. Koska voiman suuruus $evB$ on vakio ja se osoittaa aina kohti keskipistettä, se toimii keskeisvoimana ja elektroni kulkee ympyrärataa. Kohtisuorassa liikesuuntaa vastaan oleva voima ei tee työtä, joten liike-energia ja nopeuden suuruus pysyvät vakiona; vain kiihdytysjännite antaa elektronille energiaa.
 
 ### Yleisiä virheitä
@@ -166,6 +166,7 @@ Kun $B^2 = 6{,}4 \cdot 10^{-7}\,\text{T}^2$, jyrkimmälle suoralle $B^2 k = 1{,}
 
 ### Hyväksytään myös
 - Kohdassa b kulmakerroin laskentaohjelman pienimmän neliösumman sovituksesta ($1{,}74 \cdot 10^{11}\,\text{C/kg}$) kuvaajalta luetun kulmakertoimen sijaan, kun tulos on välillä $(1{,}65\text{–}1{,}83) \cdot 10^{11}\,\text{C/kg}$. Täyttää rastin *Määritin kulmakertoimen kahdesta kaukana toisistaan olevasta …*.
+- Origon kautta virhepalkkien sisään piirretyt suorat ja niistä saatu pienempi epävarmuus hyväksytään.
 
 ## fy7-k3
 
@@ -177,7 +178,7 @@ Kun $B^2 = 6{,}4 \cdot 10^{-7}\,\text{T}^2$, jyrkimmälle suoralle $B^2 k = 1{,}
 **Muunnokset:** Ei tarvita; kaikki ovat SI-yksiköissä.
 **Sijoitus:** $e = 2{,}5\,\text{m/s} \cdot 0{,}40\,\text{T} \cdot 0{,}30\,\text{m} = 0{,}30\,\text{V}$
 **Vastaus:** Sauvaan indusoituu jännite $0{,}30\,\text{V}$ (kaksi merkitsevää numeroa, kuten lähtötiedoissa).
-**Järkevyys:** Yksikkö $\text{m/s} \cdot \text{T} \cdot \text{m} = \text{V}$, ja pienillä nopeuksilla ja kentillä jännite on kymmenesosavoltin luokkaa.
+**Järkevyys:** Yksikkö $\text{m/s} \cdot \text{T} \cdot \text{m} = \text{V}$, ja pienillä nopeuksilla ja kentillä jännite on muutaman kymmenesosavoltin luokkaa.
 
 ### b)
 **Kysytty:** virran suunta sauvassa
@@ -199,7 +200,7 @@ Sama saadaan voimasta sauvan varauksiin: $\overline{v}$ oikealle ja $\overline{B
 ### d)
 **Kysytty:** miksi virran suunta ei voi olla päinvastainen ja mihin vetoteho päätyy
 **Periaate:** Energian säilyminen: sähköenergiaa ei voi syntyä tyhjästä.
-**Mallivastaus:** Jos virta kulkisi päinvastaiseen suuntaan, magneettinen voima työntäisi sauvaa eteenpäin. Sauva kiihtyisi, vuon muutos ja jännite kasvaisivat ja virta kasvaisi lisää: sauva saisi liike-energiaa ja vastus sisäenergiaa ilman ulkoista työtä, mikä rikkoo energian säilymisen. Todellisessa tilanteessa magneettinen voima vastustaa liikettä, joten vetävä voima tekee työn ja se muuttuu sähköenergiaksi.
+**Mallivastaus:** Jos virta kulkisi päinvastaiseen suuntaan, magneettinen voima työntäisi sauvaa eteenpäin. Sauva kiihtyisi, vuon muutos ja jännite kasvaisivat ja virta kasvaisi lisää: sauva saisi liike-energiaa ja vastus sisäenergiaa ilman ulkoista työtä, mikä rikkoo energian säilymisen. Oikeassa tilanteessa sauvaan vaikuttava magneettinen voima vastustaa liikettä ja tekee sauvaan negatiivista työtä, joten vetävä voima tekee työn ja se muuttuu sähköenergiaksi.
 
 Sähköteho $eI = 0{,}30\,\text{V} \cdot 0{,}50\,\text{A} = 0{,}15\,\text{W}$ muuttuu vastuksessa sisäenergiaksi, joka siirtyy lämpönä ympäristöön, joten se on sama kuin vetoteho.
 
@@ -218,7 +219,7 @@ Sähköteho $eI = 0{,}30\,\text{V} \cdot 0{,}50\,\text{A} = 0{,}15\,\text{W}$ mu
 **Annettu:** kuvaaja jännitteestä $e(t)$
 **Kysytty:** huippuarvo $e_0$, jakso $T$, taajuus $f$ ja tehollinen jännite $U$
 **Periaate:** Sinimuotoisen vaihtojännitteen huippuarvo ja jakso luetaan kuvaajalta. Taajuus on jakson käänteisluku, ja tehollinen jännite on huippuarvo jaettuna luvulla $\sqrt{2}$.
-**Kuvaajan lukeminen:** Käyrän ylin kohta on viiden voltin ruudukon kohdalla $15\,\text{V}$ ja $20\,\text{V}$ välissä, keskellä: $e_0 = 17{,}5\,\text{V}$. Käyrä nousee nollasta ja palaa nollaan kohdassa $12{,}5\,\text{ms}$ ja täyttää yhden jakson kohdassa $25\,\text{ms}$: $T = 25\,\text{ms}$.
+**Kuvaajan lukeminen:** Käyrän huippu on ruudukon $15\,\text{V}$:n ja $20\,\text{V}$:n viivojen puolivälissä: $e_0 = 17{,}5\,\text{V}$. Käyrä nousee nollasta ja palaa nollaan kohdassa $12{,}5\,\text{ms}$ ja täyttää yhden jakson kohdassa $25\,\text{ms}$: $T = 25\,\text{ms}$.
 **Kaava:** $f = \dfrac{1}{T}$ ja $U = \dfrac{e_0}{\sqrt{2}}$
 **Muunnokset:** $T = 25\,\text{ms} = 0{,}025\,\text{s}$
 **Sijoitus:** $f = \dfrac{1}{0{,}025\,\text{s}} = 40\,\text{Hz}$ ja $U = \dfrac{17{,}5\,\text{V}}{\sqrt{2}} = 12{,}4\,\text{V}$
@@ -272,7 +273,7 @@ Samalla teholla $P = UI$ suuremman jännitteen virta on pienempi, ja johdon häv
 
 ### b)
 **Annettu:** $x = 0{,}243$, $0{,}503$ ja $0{,}822\,\text{m}$ kertaluvuilla $1$, $2$ ja $3$, $\Delta x = 2\,\text{mm}$
-**Kysytty:** hilavakio kustakin kertaluvusta, parhaana arviona ja luotettavin kertaluku
+**Kysytty:** hilavakio kustakin kertaluvusta, sen paras arvio ja luotettavin kertaluku
 **Periaate:** Jokaisesta maksimista voi laskea hilavakion. Lukemaepävarmuus etenee tulokseen: siirretään $x$ arvon $\pm\Delta x$ verran ja katsotaan, kuinka paljon $d$ muuttuu.
 **Kaava:** $$\begin{aligned} d\sin\theta &= k\lambda \\ \theta &= \arctan\dfrac{x}{L} \\ d &= \dfrac{k\lambda}{\sin\theta} \\ \Delta d &= \dfrac{d_{x-\Delta x} - d_{x+\Delta x}}{2} \end{aligned}$$
 **Muunnokset:** Ei tarvita.
@@ -338,7 +339,7 @@ Korkeammilla kertaluvuilla hajaantuminen on leveämpää ja spektrit menevät p�
 ### d)
 **Kysytty:** oletusten arviointi ja vaihtoehdon valinta
 **Periaate:** Mallin tulokset ovat yhtä luotettavia kuin sen oletukset. Valinta perustellaan luvuilla ja huomioidaan mallin rajat.
-**Mallivastaus:** Malli oletti, että siirto tapahtuu tasavirralla, teho ja jännite ovat vakioita ja kaapelin resistanssi on vakio. Todellisuudessa tuotanto vaihtelee tuulen mukaan, ja häviö riippuu virran neliöstä, joten tehon pienentyessä häviöteho pienenee suhteellisesti enemmän kuin teho; kaapelin resistanssi kasvaa lämpötilan mukana; kolmivaiheisessa vaihtovirrassa tehokerroin ja kapasitiivisuus vaikuttavat; muuntajillakin on omat häviönsä (noin $0{,}5\,\%$), joita ei otettu huomioon; sähkön hinta voi muuttua. Nämä eivät kuitenkaan muuta suuruusluokkaa: vaihtoehdossa A häviö on $14\,\%$ ja B:ssä alle prosentin.
+**Mallivastaus:** Malli oletti, että siirto tapahtuu tasavirralla, teho ja jännite ovat vakioita ja kaapelin resistanssi on vakio. Todellisuudessa tuotanto vaihtelee tuulen mukaan, ja häviö riippuu virran neliöstä, joten tehon pienentyessä häviöteho pienenee suhteellisesti enemmän kuin teho; kaapelin resistanssi kasvaa lämpötilan mukana; kolmivaiheisessa vaihtovirrassa tehokerroin ja kapasitiivisuus vaikuttavat; muuntajillakin on omat häviönsä (noin $0{,}5\,\%$), joita ei otettu huomioon; sähkön hinta voi muuttua. Nämä eivät kuitenkaan muuta johtopäätöstä: vaihtoehdossa A häviö on $14\,\%$ ja B:ssä muuntajien häviötkin mukaan lukien vain noin $1{,}5\,\%$.
 
 B säästää noin $0{,}33\,\text{M€}$ vuodessa ja maksaa $3{,}0\,\text{M€}$:n lisäkustannuksen takaisin noin $9$–$10$ vuodessa, joten B kannattaa, jos laitteiden käyttöikä on tätä selvästi pidempi (muuntajat kestävät usein vuosikymmeniä). B:n eristys ja turvallisuus voivat tuoda lisäkustannuksia, mutta A:ssa jännite laskee $14\,\%$ kaapelin päässä, mikä on jo itsessään ongelma.
 
@@ -433,7 +434,7 @@ Kaksi muuntajaa, joiden häviö on $0{,}5\,\%$ kummallakin, hukkaisi noin $120\,
 **Periaate:** Verrataan poikkeamaa mittauksen satunnaiseen epävarmuuteen: jos poikkeama on suurempi, syy on todennäköisesti systemaattinen.
 **Kaava:** suhteellinen poikkeama $\dfrac{b_\text{kirj} - b}{b_\text{kirj}}$ ja suhteellisten epävarmuuksien summa $\tfrac{\Delta T}{T} + \tfrac{\Delta\lambda}{\lambda}$
 **Muunnokset:** Poikkeama prosentteina: kerrotaan $100\,\%$:lla.
-**Sijoitus:** $\dfrac{2{,}898 - 2{,}76}{2{,}898} = 0{,}048$. Satunnainen epävarmuus pienimmällä lämpötilalla on $\tfrac{50\,\text{K}}{2200\,\text{K}} + \tfrac{15\,\text{nm}}{1262\,\text{nm}} = 0{,}023 + 0{,}012 = 0{,}035$, eli noin $3{,}5\,\%$.
+**Sijoitus:** $\dfrac{2{,}898 - 2{,}76}{2{,}898} = 0{,}048$. Satunnainen epävarmuus pienimmällä lämpötilalla on $\dfrac{50\,\text{K}}{2200\,\text{K}} + \dfrac{15\,\text{nm}}{1262\,\text{nm}} = 0{,}023 + 0{,}012 = 0{,}035$, eli noin $3{,}5\,\%$.
 **Vastaus:** Tulos on noin $4{,}8\,\%$ pienempi kuin kirjallisuuden arvo. Poikkeama on suurempi kuin satunnainen epävarmuus, ja kaikki yksittäiset $\lambda_\text{max} T$-tulot ovat samalla puolella kirjallisuuden arvoa, joten ero on todennäköisesti systemaattinen. Mahdollinen virhelähde on, että volframi ei ole musta kappale: sen emissiokyky pienenee aallonpituuden kasvaessa, jolloin huippu siirtyy hieman lyhyemmälle aallonpituudelle ja $b$ tulee liian pieneksi.
 **Järkevyys:** Vain muutaman prosentin poikkeama on uskottava, kun lanka ei ole täydellinen musta kappale ja lämpötila on arvioitu epäsuorasti.
 
@@ -445,7 +446,7 @@ Kaksi muuntajaa, joiden häviö on $0{,}5\,\%$ kummallakin, hukkaisi noin $120\,
 **Muunnokset:** $T = 33 + 273{,}15 = 306{,}15\,\text{K}$
 **Sijoitus:** $\lambda_\text{max} = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{306{,}15\,\text{K}} = 9{,}47 \cdot 10^{-6}\,\text{m}$
 **Vastaus:** Huipun aallonpituus on noin $9{,}5\,\mu\text{m}$, mikä on infrapunasäteilyä. Lämpökamera havaitsee infrapunan, jota ihminen ei näe, ja iho säteilee näkyvän valon alueella niin vähän, ettei se näy pimeässä.
-**Järkevyys:** Huippu on kaukana näkyvästä valosta ($400$–$700\,\text{nm}$), kuten huoneenlämpöiselle kappaleelle kuuluukin; kuuma lanka säteilisi lyhyemmällä aallonpituudella, mikä on kohdan b mukaista.
+**Järkevyys:** Huippu on kaukana näkyvästä valosta ($400$–$700\,\text{nm}$), kuten lähellä huoneenlämpöä olevalle kappaleelle kuuluukin; kuuma lanka säteilisi lyhyemmällä aallonpituudella, mikä on kohdan b mukaista.
 
 ### e)
 **Annettu:** $\lambda_\text{max} = 550\,\text{nm}$, $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, volframin sulamispiste $3695\,\text{K}$
@@ -456,7 +457,7 @@ Kaksi muuntajaa, joiden häviö on $0{,}5\,\%$ kummallakin, hukkaisi noin $120\,
 **Sijoitus:** $T = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{5{,}50 \cdot 10^{-7}\,\text{m}} = 5269\,\text{K}$
 **Vastaus:** Lämpötilan olisi oltava noin $5270\,\text{K}$, mikä on selvästi volframin sulamispistettä $3695\,\text{K}$ korkeampi.
 
-Mitatulla lämpötila-alueella $2200$–$3000\,\text{K}$ huippu on aallonpituuksilla $1{,}3\,\mu\text{m}$–$0{,}97\,\mu\text{m}$ eli infrapunassa, ja sulamispisteen lähelläkin ($3695\,\text{K}$) huippu on vasta $0{,}78\,\mu\text{m}$:n kohdalla, joten suurin osa säteilystä on näkymätöntä lämpösäteilyä ja lampun hyötysuhde valon tuotossa on pieni. Päättely perustuu malliin, joka on mitattu vain välillä $2200$–$3000\,\text{K}$, joten päättely on ekstrapolointia; todellinen lanka ei ole täydellinen musta kappale, eikä Wienin laki yksin kerro, kuinka suuri osa säteilystä on näkyvää (siihen tarvittaisiin koko spektri).
+Mitatulla lämpötila-alueella $2200$–$3000\,\text{K}$ huippu on aallonpituuksilla $1{,}3\,\mu\text{m}$–$0{,}97\,\mu\text{m}$ eli infrapunassa, ja sulamispisteen lähelläkin ($3695\,\text{K}$) huippu on vasta $0{,}78\,\mu\text{m}$:n kohdalla, joten suurin osa säteilystä on näkymätöntä lämpösäteilyä ja lampun hyötysuhde valon tuotossa on pieni. Päättely perustuu malliin, jota on testattu vain välillä $2200$–$3000\,\text{K}$, joten päättely on ekstrapolointia; todellinen lanka ei ole täydellinen musta kappale, eikä Wienin laki yksin kerro, kuinka suuri osa säteilystä on näkyvää (siihen tarvittaisiin koko spektri).
 **Järkevyys:** Lämpötila $5270\,\text{K}$ on lähellä Auringon pintalämpötilaa, jonka spektrin huippu on näkyvässä valossa; kiinteä lanka ei tällaista lämpötilaa kestä.
 
 ### Yleisiä virheitä

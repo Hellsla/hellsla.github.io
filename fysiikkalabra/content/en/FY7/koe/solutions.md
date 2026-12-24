@@ -19,7 +19,7 @@ The option $F/2$ arises if the force is thought to depend on the square of the d
 **Justification:** The induced voltage is $|e| = N\tfrac{\Delta\Phi}{\Delta t}$, and the moment $4.5\,\text{s}$ is in the interval $4.0\,\text{s}$–$5.5\,\text{s}$, in which the flux decreases by $0.6\,\text{mWb}$ in $1.5\,\text{s}$. So $|e| = 200 \cdot \tfrac{0.6 \cdot 10^{-3}\,\text{Wb}}{1.5\,\text{s}} = 0.08\,\text{V}$. The value $0.06\,\text{V}$ is the voltage of the first interval ($0$–$2\,\text{s}$), and $0.12\,\text{V}$ is obtained if the time interval is forgotten ($200 \cdot 0.6\,\text{mWb}$). The value $0.40\,\text{mV}$ is the rate of change of the flux $\tfrac{0.6\,\text{mWb}}{1.5\,\text{s}}$ without the number of turns $200$.
 
 ### e)
-**Justification:** The falling magnet changes the magnetic flux through the wall of the tube, and in electromagnetic induction an electric field arises in the copper and drives eddy currents. By Lenz's law the magnetic field of the currents opposes the change of the flux, that is, the motion of the magnet, and the mechanical energy of the magnet (the potential energy that decreases as it falls, when the speed is constant) is changed into internal energy of the tube.
+**Justification:** The falling magnet changes the magnetic flux through the wall of the tube, and in electromagnetic induction an electric field arises in the copper and drives eddy currents. By Lenz's law the magnetic field of the currents opposes the change of the flux, that is, the motion of the magnet, and the mechanical energy of the magnet (the potential energy that decreases as it falls, when, after a short start, the speed is almost constant) is changed into internal energy of the tube.
 
 Plastic is an insulator, so no eddy currents arise in it and the magnet falls almost freely. Copper is not ferromagnetic: the magnet does not attract it. The air resistance on a slowly falling magnet is small, so it does not explain the difference. The magnet does not become charged either.
 
@@ -151,11 +151,11 @@ The film does not absorb light; the light passes through it and cancels only in 
 
 With $B^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, for the steepest line $B^2 k = 1.190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ and $(e/m_\text{e})_\text{min} = \dfrac{2}{1.190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $= 1.68 \cdot 10^{11}\,\text{C/kg}$. For the shallowest line $B^2 k = 1.082 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ and $(e/m_\text{e})_\text{max} = 1.85 \cdot 10^{11}\,\text{C/kg}$, so $\Delta\dfrac{e}{m_\text{e}} = \dfrac{(1.849 - 1.681) \cdot 10^{11}\,\text{C/kg}}{2}$ $\approx 0.084 \cdot 10^{11}\,\text{C/kg}$ $\approx 0.08 \cdot 10^{11}\,\text{C/kg}$
 **Answer:** $(1.74 \pm 0.08) \cdot 10^{11}\,\text{C/kg}$. The known value of the specific charge $e / m_\text{e}$, $1.759 \cdot 10^{11}\,\text{C/kg}$, lies in the interval, so the measurement is consistent.
-**Reasonableness:** The relative uncertainty is about $5\,\%$, which fits the reading of the radius, $\pm 1\,\text{mm}$ or $2$–$3\,\%$, and its squaring.
+**Reasonableness:** The relative uncertainty is about $5\,\%$, which fits the reading uncertainty of the radius, $\pm 1\,\text{mm}$ or $2$–$3\,\%$, and its squaring.
 
 ### d)
 **Find:** why the path is a circle and why the magnitude of the velocity does not change
-**Principle:** The magnetic force $F_\text{m} = |q| v B \sin\alpha$ is perpendicular to both the velocity and the field, when the velocity is perpendicular to the field.
+**Principle:** The magnetic force $F_\text{m} = |q| v B \sin\alpha$ is always perpendicular to both the velocity and the field. Here the velocity is also perpendicular to the field.
 **Model answer:** The force is always perpendicular to the velocity, so it changes only the direction of the velocity. Because the magnitude of the force, $evB$, is constant and it always points towards the centre, it acts as a centripetal force and the electron moves in a circular path. A force perpendicular to the direction of motion does no work, so the kinetic energy and the magnitude of the velocity stay constant; only the accelerating voltage gives the electron energy.
 
 ### Yleisiä virheitä
@@ -166,6 +166,7 @@ With $B^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, for the steepest line $B^2 k = 1.190
 
 ### Hyväksytään myös
 - In part b the slope from the least-squares fit of a computing program ($1.74 \cdot 10^{11}\,\text{C/kg}$) instead of the slope read from the graph, when the result is in the interval $(1.65\text{–}1.83) \cdot 10^{11}\,\text{C/kg}$. Earns the tick *I determined the slope from two …*.
+- Lines through the origin drawn within the error bars, and the smaller uncertainty obtained from them, are accepted.
 
 ## fy7-k3
 
@@ -177,7 +178,7 @@ With $B^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, for the steepest line $B^2 k = 1.190
 **Conversions:** Not needed; everything is in SI units.
 **Substitution:** $e = 2.5\,\text{m/s} \cdot 0.40\,\text{T} \cdot 0.30\,\text{m} = 0.30\,\text{V}$
 **Answer:** The voltage induced in the rod is $0.30\,\text{V}$ (two significant figures, like the data).
-**Reasonableness:** The unit is $\text{m/s} \cdot \text{T} \cdot \text{m} = \text{V}$, and at small speeds and fields the voltage is of the order of a tenth of a volt.
+**Reasonableness:** The unit is $\text{m/s} \cdot \text{T} \cdot \text{m} = \text{V}$, and at small speeds and fields the voltage is of the order of a few tenths of a volt.
 
 ### b)
 **Find:** the direction of the current in the rod
@@ -199,7 +200,7 @@ The same is obtained from the force on the charges of the rod: $\overline{v}$ to
 ### d)
 **Find:** why the direction of the current cannot be the opposite and where the pulling power ends up
 **Principle:** Conservation of energy: electrical energy cannot be created from nothing.
-**Model answer:** If the current flowed in the opposite direction, the magnetic force would push the rod forward. The rod would accelerate, the change of flux and the voltage would increase and the current would grow still more: the rod would gain kinetic energy and the resistor internal energy without external work, which breaks the conservation of energy. In the real situation the magnetic force opposes the motion, so the pulling force does the work and it is changed into electrical energy.
+**Model answer:** If the current flowed in the opposite direction, the magnetic force would push the rod forward. The rod would accelerate, the change of flux and the voltage would increase and the current would grow still more: the rod would gain kinetic energy and the resistor internal energy without external work, which breaks the conservation of energy. In the real situation the magnetic force on the rod opposes the motion and does negative work on the rod, so the pulling force does the work and it is changed into electrical energy.
 
 The electrical power $eI = 0.30\,\text{V} \cdot 0.50\,\text{A} = 0.15\,\text{W}$ is changed in the resistor into internal energy, which is transferred to the surroundings as heat, so it equals the pulling power.
 
@@ -218,7 +219,7 @@ The electrical power $eI = 0.30\,\text{V} \cdot 0.50\,\text{A} = 0.15\,\text{W}$
 **Given:** a graph of the voltage $e(t)$
 **Find:** the peak value $e_0$, the period $T$, the frequency $f$ and the rms voltage $U$
 **Principle:** The peak value and the period of a sinusoidal alternating voltage are read from the graph. The frequency is the reciprocal of the period, and the rms voltage is the peak value divided by $\sqrt{2}$.
-**Reading the graph:** On the grid with five-volt squares, the top of the curve is midway between $15\,\text{V}$ and $20\,\text{V}$: $e_0 = 17.5\,\text{V}$. The curve rises from zero and returns to zero at $12.5\,\text{ms}$ and completes one period at $25\,\text{ms}$: $T = 25\,\text{ms}$.
+**Reading the graph:** The top of the curve is halfway between the grid lines of $15\,\text{V}$ and $20\,\text{V}$: $e_0 = 17.5\,\text{V}$. The curve rises from zero and returns to zero at $12.5\,\text{ms}$ and completes one period at $25\,\text{ms}$: $T = 25\,\text{ms}$.
 **Formula:** $f = \dfrac{1}{T}$ and $U = \dfrac{e_0}{\sqrt{2}}$
 **Conversions:** $T = 25\,\text{ms} = 0.025\,\text{s}$
 **Substitution:** $f = \dfrac{1}{0.025\,\text{s}} = 40\,\text{Hz}$ and $U = \dfrac{17.5\,\text{V}}{\sqrt{2}} = 12.4\,\text{V}$
@@ -272,7 +273,7 @@ At the same power $P = UI$ a higher voltage means a smaller current, and the pow
 
 ### b)
 **Given:** $x = 0.243$, $0.503$ and $0.822\,\text{m}$ at orders $1$, $2$ and $3$, $\Delta x = 2\,\text{mm}$
-**Find:** the grating spacing from each order, as the best estimate, and the most reliable order
+**Find:** the grating spacing from each order, its best estimate and the most reliable order
 **Principle:** The grating spacing can be calculated from each maximum. The reading uncertainty propagates to the result: $x$ is shifted by $\pm\Delta x$ and we see how much $d$ changes.
 **Formula:** $$\begin{aligned} d\sin\theta &= k\lambda \\ \theta &= \arctan\dfrac{x}{L} \\ d &= \dfrac{k\lambda}{\sin\theta} \\ \Delta d &= \dfrac{d_{x-\Delta x} - d_{x+\Delta x}}{2} \end{aligned}$$
 **Conversions:** Not needed.
@@ -338,7 +339,7 @@ At higher orders the spreading is wider and the spectra overlap; for example, th
 ### d)
 **Find:** an evaluation of the assumptions and the choice of an option
 **Principle:** The results of a model are only as reliable as its assumptions. The choice is justified with numbers and the limits of the model are taken into account.
-**Model answer:** The model assumed that the transmission is like direct current, the power and the voltage are constant and the resistance of the cable is constant. In reality the production varies with the wind, and the loss depends on the square of the current, so a lower power reduces the losses more than in proportion; the resistance of the cable increases with temperature; in three-phase alternating current the power factor and the capacitance have an effect; the transformers also have their own losses (about $0.5\,\%$), which were not taken into account; and the price of electricity may change. These do not, however, change the order of magnitude: in option A the loss is $14\,\%$ and in B less than one per cent.
+**Model answer:** The model assumed that the transmission is like direct current, the power and the voltage are constant and the resistance of the cable is constant. In reality the production varies with the wind, and the loss depends on the square of the current, so a lower power reduces the losses more than in proportion; the resistance of the cable increases with temperature; in three-phase alternating current the power factor and the capacitance have an effect; the transformers also have their own losses (about $0.5\,\%$), which were not taken into account; and the price of electricity may change. These do not, however, change the conclusion: in option A the loss is $14\,\%$ and in B, including the losses of the transformers, only about $1.5\,\%$.
 
 B saves about $0.33\,\text{M€}$ per year and pays back the extra cost of $3.0\,\text{M€}$ in about $9$–$10$ years, so B is worth it if the service life of the equipment is clearly longer than this (transformers often last for decades). The insulation and safety of B may bring extra costs, but in A the voltage drops by $14\,\%$ at the end of the cable, which is a problem in itself.
 
@@ -433,7 +434,7 @@ Two transformers with a loss of $0.5\,\%$ each would waste about $120\,\text{kW}
 **Principle:** The deviation is compared with the random uncertainty of the measurement: if the deviation is greater, the cause is probably systematic.
 **Formula:** relative deviation $\dfrac{b_\text{lit} - b}{b_\text{lit}}$ and the sum of the relative uncertainties $\tfrac{\Delta T}{T} + \tfrac{\Delta\lambda}{\lambda}$
 **Conversions:** The deviation as a percentage: multiply by $100\,\%$.
-**Substitution:** $\dfrac{2.898 - 2.76}{2.898} = 0.048$. The random uncertainty at the lowest temperature is $\tfrac{50\,\text{K}}{2200\,\text{K}} + \tfrac{15\,\text{nm}}{1262\,\text{nm}} = 0.023 + 0.012 = 0.035$, that is, about $3.5\,\%$.
+**Substitution:** $\dfrac{2.898 - 2.76}{2.898} = 0.048$. The random uncertainty at the lowest temperature is $\dfrac{50\,\text{K}}{2200\,\text{K}} + \dfrac{15\,\text{nm}}{1262\,\text{nm}} = 0.023 + 0.012 = 0.035$, that is, about $3.5\,\%$.
 **Answer:** The result is about $4.8\,\%$ smaller than the literature value. The deviation is greater than the random uncertainty, and all the individual products $\lambda_\text{max} T$ are on the same side of the literature value, so the difference is probably systematic. A possible source of error is that tungsten is not a black body: its emissivity decreases as the wavelength increases, so the peak shifts slightly to a shorter wavelength and $b$ comes out too small.
 **Reasonableness:** A deviation of only a few per cent is plausible when the filament is not a perfect black body and the temperature has been estimated indirectly.
 
@@ -445,7 +446,7 @@ Two transformers with a loss of $0.5\,\%$ each would waste about $120\,\text{kW}
 **Conversions:** $T = 33 + 273.15 = 306.15\,\text{K}$
 **Substitution:** $\lambda_\text{max} = \dfrac{2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{306.15\,\text{K}} = 9.47 \cdot 10^{-6}\,\text{m}$
 **Answer:** The wavelength of the peak is about $9.5\,\mu\text{m}$, which is infrared radiation. A thermal camera detects infrared, which a person cannot see, and the skin radiates in the range of visible light so little that it cannot be seen in the dark.
-**Reasonableness:** The peak is far from visible light ($400$–$700\,\text{nm}$), as it should be for an object at room temperature; a hot filament would radiate at a shorter wavelength, which agrees with part b.
+**Reasonableness:** The peak is far from visible light ($400$–$700\,\text{nm}$), as it should be for an object near room temperature; a hot filament would radiate at a shorter wavelength, which agrees with part b.
 
 ### e)
 **Given:** $\lambda_\text{max} = 550\,\text{nm}$, $b = 2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, melting point of tungsten $3695\,\text{K}$
@@ -456,7 +457,7 @@ Two transformers with a loss of $0.5\,\%$ each would waste about $120\,\text{kW}
 **Substitution:** $T = \dfrac{2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{5.50 \cdot 10^{-7}\,\text{m}} = 5269\,\text{K}$
 **Answer:** The temperature would have to be about $5270\,\text{K}$, which is clearly higher than the melting point of tungsten, $3695\,\text{K}$.
 
-In the measured temperature range $2200$–$3000\,\text{K}$ the peak is at wavelengths $1.3\,\mu\text{m}$–$0.97\,\mu\text{m}$, that is, in the infrared, and even near the melting point ($3695\,\text{K}$) the peak is only at $0.78\,\mu\text{m}$, so most of the radiation is invisible thermal radiation and the efficiency of the lamp in producing light is low. The reasoning is based on a model that was measured only in the range $2200$–$3000\,\text{K}$, so it is extrapolation; a real filament is not a perfect black body, and Wien's law alone does not tell what fraction of the radiation is visible (the whole spectrum would be needed for that).
+In the measured temperature range $2200$–$3000\,\text{K}$ the peak is at wavelengths $1.3\,\mu\text{m}$–$0.97\,\mu\text{m}$, that is, in the infrared, and even near the melting point ($3695\,\text{K}$) the peak is only at $0.78\,\mu\text{m}$, so most of the radiation is invisible thermal radiation and the efficiency of the lamp in producing light is low. The reasoning is based on a model that has been tested only in the range $2200$–$3000\,\text{K}$, so it is extrapolation; a real filament is not a perfect black body, and Wien's law alone does not tell what fraction of the radiation is visible (the whole spectrum would be needed for that).
 **Reasonableness:** The temperature $5270\,\text{K}$ is close to the surface temperature of the Sun, whose spectrum peaks in visible light; a solid filament does not withstand such a temperature.
 
 ### Yleisiä virheitä

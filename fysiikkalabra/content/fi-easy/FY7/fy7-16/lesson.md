@@ -19,9 +19,9 @@ Langattoman laturin alustassa on litteä **lähetinkäämi**. Puhelimen takakuor
 Kun vuo muuttuu, vastaanotinkäämiin indusoituu vaihtojännite. Jännite noudattaa induktiolakia: jännitteen hetkellinen arvo riippuu siitä, kuinka nopeasti vuo muuttuu kullakin hetkellä. Puhelimen elektroniikka tasasuuntaa jännitteen eli muuttaa sen tasajännitteeksi, ja sillä ladataan akkua. Laite on kuin muuntaja (luku *Muuntaja ja sähköenergian siirto*), mutta käämejä ei yhdistä rautasydän. Niiden välissä on vain ilmaa ja muovia.
 
 ### Miksi etäisyys ratkaisee
-Muuntajassa rautasydän ohjaa lähes koko vuon toisiokäämin läpi. Ilman sydäntä lähetinkäämin kenttäviivat kiertävät käämin johtimien ympäri ja kääntyvät takaisin jo lähellä käämiä. Kun puhelin on aivan alustan päällä, suuri osa vuosta kulkee vastaanottimen läpi. Kun puhelinta nostetaan, yhä harvempi kenttäviiva yltää vastaanottimeen asti. Silloin vuo ja jännite pienenevät jyrkästi.
+Muuntajassa rautasydän ohjaa lähes koko vuon toisiokäämin läpi. Ilman sydäntä lähetinkäämin kenttäviivat kiertävät käämin johtimien ympäri ja kääntyvät takaisin jo lähellä käämiä. Kun puhelin on aivan alustan päällä, suuri osa vuosta kulkee vastaanottimen läpi. Kun puhelinta nostetaan, yhä harvempi kenttäviiva yltää vastaanottimeen asti. Silloin vuo ja jännite pienenevät jyrkästi. Siksi laturin ja puhelimen väli on vain muutamia millimetrejä.
 
-Kuvassa vihreät viivat ovat lähetinkäämin kenttäviivoja. Vihreä kolmio näyttää kentän suunnan käämin keskellä. Vastaanotinkäämin läpi kulkevat viivat on piirretty tummemmin. Siksi laturin ja puhelimen väli on vain muutamia millimetrejä.
+Kuvassa vihreät viivat ovat lähetinkäämin kenttäviivoja. Vihreä kolmio näyttää kentän suunnan käämin keskellä. Vastaanotinkäämin läpi kulkevat viivat on piirretty tummemmin.
 
 Käämien taakse asetetaan ohut ferriittilevy. Ferriitti on aine, joka magnetoituu ferromagneettisen aineen tavoin, mutta se johtaa sähköä huonosti. Siksi siihen ei synny suuria pyörrevirtoja. Levy kokoaa kenttää käämien väliin ja estää kenttää kuumentamasta puhelimen metalliosia.
 
@@ -53,7 +53,7 @@ Jos laturin ja puhelimen välissä on kolikko tai avain, siihen syntyy pyörrevi
 ### Induktioliesi: kattilan pohja toisiopuolena
 Induktiolieden lasilevyn alla on litteä kuparikela. Kelassa kulkee vaihtovirta, jonka taajuus on kymmeniä kilohertsejä. Kelan vaihtuva magneettikenttä kulkee lasin läpi kattilan pohjaan. Pohjan läpi kulkeva vuo muuttuu jatkuvasti, joten pohjaan indusoituu pyörrevirtoja. Lenzin lain mukaan ne kiertävät niin, että niiden oma kenttä vastustaa vuon muutosta.
 
-Pohjan resistanssissa pyörrevirtojen sähköenergia muuttuu pohjan sisäenergiaksi, ja kuuma pohja lämmittää ruoan. Induktioliesi toimii siis samaan tapaan kuin muuntaja. Kattilan metallipohja on muuntajan toisiopuoli. Pohjaan ei kuitenkaan synny yhtä tavallisen käämin kierrosta. Muuttuva magneettikenttä synnyttää pohjaan monta pyörrevirtojen reittiä.
+Pohjan resistanssissa pyörrevirtojen sähköenergia muuttuu pohjan sisäenergiaksi, ja kuuma pohja lämmittää ruoan. Induktioliesi toimii siis samaan tapaan kuin muuntaja. Kattilan metallipohja on muuntajan toisiopuoli. Pohja ei kuitenkaan ole tavallinen käämi, jossa on selvät kierrokset. Pyörrevirrat voivat kulkea pohjassa monta reittiä.
 
 Lasi ei johda sähköä, joten siihen ei synny virtoja. Lasi lämpenee vain siksi, että kuuma kattila lämmittää sen.
 
@@ -77,7 +77,7 @@ Lasi ei johda sähköä, joten muuttuva magneettikenttä ei saa siinä aikaan vi
 ### Miksi kattilan on oltava terästä tai valurautaa
 Tavalliset kotien induktioliedet on suunniteltu kattiloille, joiden pohjassa on ferromagneettista ainetta, kuten terästä tai valurautaa. Kaikki teräs ei ole ferromagneettista. Osa ruostumattomista teräksistä ei sovi induktioliedelle, jos pohjassa ei ole ferromagneettista kerrosta. Sopivan pohjan tunnistaa siitä, että magneetti tarttuu siihen. Induktiolämmitys ei kuitenkaan aina vaadi ferromagneettista ainetta. Myös muut johteet lämpenevät, jos laite on suunniteltu niille. Ferromagneettinen pohja vahvistaa kelan kenttää ja kokoaa vuon itseensä (luku *Magneetit, magneettinen dipoli ja magneettikenttä*).
 
-Lisäksi teräs johtaa sähköä huonommin kuin alumiini. Pyörrevirrat kulkevat teräksessä vain ohuessa pintakerroksessa, jonka resistanssi on suuri. Siksi pohjan sisäenergia kasvaa nopeasti samalla kelan virralla.
+Lisäksi teräs johtaa sähköä huonommin kuin alumiini. Pyörrevirrat kulkevat teräksessä vain ohuessa pintakerroksessa, jonka resistanssi on suuri. Siksi pohjan sisäenergia kasvaa nopeasti, vaikka kelan virta on sama.
 
 Alumiini ja kupari eivät ole ferromagneettisia, ja ne johtavat sähköä erittäin hyvin. Niissä pyörrevirrat leviävät paksummalle alueelle ja resistanssi jää pieneksi. Siksi lämpenemistä tulee vähän. Tavallinen induktioliesi tunnistaa sopimattoman kattilan eikä yleensä käynnisty alumiinikattilalla. Monessa kattilassa on pohjan alla teräslevy juuri tätä varten.
 

@@ -22,7 +22,8 @@
               "points": 1
             },
             {
-              "text": "Kirjoitin, että magneettinen voima on kohtisuorassa nopeutta ja kenttää vastaan ja osoittaa ylöspäin, sähköinen voima alaspäin. Voimat ovat yhtä suuret, koska ioni kulkee suoraan tasaisella nopeudella.",
+              "text": "Kirjoitin, että magneettinen voima on kohtisuorassa nopeutta ja kenttää vastaan ja osoittaa oikean käden säännön mukaan ylöspäin, sähköinen voima alaspäin. Voimat ovat yhtä suuret, koska ioni kulkee suoraan tasaisella nopeudella.",
+              "detail": "Magneettinen voima osoittaa ylöspäin ja sähköinen voima alaspäin.",
               "tag": "concept",
               "points": 1
             },
@@ -649,7 +650,7 @@
           "id": "e",
           "kind": "calc",
           "points": 3,
-          "text": "Suojaikkunan kalvo on suunniteltu niin, että ikkuna heijastaa mahdollisimman vähän levyn spektrin huipun aallonpituudella (a-kohta), kun valo tulee kohtisuoraan. Kuinka paksu on ohuin kalvo, joka toimii näin? Asentaja huomaa, että ikkunasta heijastuu päivänvalossa vihertävää valoa, ja epäilee kalvon olevan väärä. Arvioi epäilyä.",
+          "text": "Suojaikkunan kalvo on suunniteltu niin, että ikkuna heijastaa mahdollisimman vähän aihion spektrin huipun aallonpituudella (a-kohta), kun valo tulee kohtisuoraan. Kuinka paksu on ohuin kalvo, joka toimii näin? Asentaja huomaa, että ikkunasta heijastuu päivänvalossa vihertävää valoa, ja epäilee kalvon olevan väärä. Arvioi epäilyä.",
           "answer": {
             "value": 362,
             "unit": "nm",

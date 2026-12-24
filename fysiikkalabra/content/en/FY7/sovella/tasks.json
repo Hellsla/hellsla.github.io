@@ -22,7 +22,8 @@
               "points": 1
             },
             {
-              "text": "I wrote that the magnetic force is perpendicular to velocity and field and points up, the electric force points down, and they are equal because the ion travels straight at constant velocity.",
+              "text": "I wrote that the magnetic force is perpendicular to velocity and field and, by the right-hand rule, points up, the electric force points down, and they are equal because the ion travels straight at constant velocity.",
+              "detail": "The magnetic force points up and the electric force points down.",
               "tag": "concept",
               "points": 1
             },
@@ -568,7 +569,7 @@
               "points": 1
             },
             {
-              "text": "I wrote that the large radiated power of the billet makes even a small visible share enough for the eye.",
+              "text": "I wrote that the large radiated power of the slab makes even a small visible share enough for the eye.",
               "tag": "communication",
               "points": 1
             }

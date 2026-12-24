@@ -140,7 +140,7 @@
       "unit": "min",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 4.452, "feedback": "Kaikki sähköteho ei siirry veteen."},
+        {"value": 4.452, "feedback": "Koko sähköteho ei siirry veteen."},
         {"value": 3.784, "feedback": "Hyötysuhde on väärin päin. Pidentääkö vai lyhentääkö hukkateho lämmitysaikaa?"}
       ]
     },
@@ -152,7 +152,7 @@
       "unit": "kWh",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 6.75, "feedback": "Tämä on yhden päivän ero. Kysytään koko vuotta kilowattitunteina."}
+        {"value": 6.75, "feedback": "Tämä on yhden päivän ero. Kysytään koko vuoden eroa kilowattitunteina."}
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the whole module: the magnetic field and its sources, the motion of a charged particle in fields, the force on a current-carrying conductor, electromagnetic induction, the generator, alternating current and the transformer, electromagnetic radiation and the spectrum of a black body, and the reflection, refraction, interference and polarisation of light. If needed, use the speed of light in vacuum $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$. Other constants you need are given in the tasks. A calculator and a spreadsheet are allowed. In marking, the same error reduces the points only once: if you continue correctly with a wrong intermediate result, you get the points for the later steps. In calculation tasks, also briefly assess whether the result is reasonable.",
+ "intro": "The exam covers the whole module: the magnetic field and its sources, the motion of a charged particle in fields, the force on a current-carrying conductor, electromagnetic induction, the generator, alternating current and the transformer, electromagnetic radiation and the spectrum of a black body, and the reflection, refraction, interference and polarisation of light. If needed, use the speed of light in vacuum $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$. Other constants you need are given in the tasks. A calculator, a data booklet, a spreadsheet and graphing software are allowed. In marking, the same error reduces the points only once: if you continue correctly with a wrong intermediate result, you get the points for the later steps. In calculation tasks, also briefly assess whether the result is reasonable.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -482,7 +482,7 @@
    "title": "A rotating coil and a transformer",
    "source": "example",
    "source_note": "The measurement and the values have been made up as an example.",
-   "text": "The coil of a small generator has $90$ turns and its area is $0.0150\\,\\text{m}^2$. The coil rotates uniformly in a uniform magnetic field, and its voltage $e$ was measured with an oscilloscope. The generator feeds the primary coil, which has $150$ turns, of an ideal transformer. The secondary voltage of the transformer is $230\\,\\text{V}$ (rms value), and a load of power $46\\,\\text{W}$ is connected to the secondary. The resistance of the coil is neglected, so the voltage of the coil is the same as the primary voltage of the transformer.",
+   "text": "The coil of a small generator has $90$ turns and its area is $0.0150\\,\\text{m}^2$. The coil rotates uniformly in a uniform magnetic field with its axis perpendicular to the field, and its voltage $e$ was measured with an oscilloscope. The generator feeds the primary coil, which has $150$ turns, of an ideal transformer. The secondary voltage of the transformer is $230\\,\\text{V}$ (rms value), and a load of power $46\\,\\text{W}$ is connected to the secondary. The resistance of the coil is neglected, so the voltage of the coil is the same as the primary voltage of the transformer.",
    "parts": [
     {
      "id": "a",
@@ -509,7 +509,7 @@
        "text": "I read the peak value and the period of the voltage from the graph.",
        "tag": "graph",
        "points": 1,
-       "detail": "The peak value is $e_0 \\approx 17.5\\,\\text{V}$ and the period $T = 25\\,\\text{ms}$ (for example, the interval between successive zeros is $12.5\\,\\text{ms}$)."
+       "detail": "The peak value is $e_0 \\approx 17.5\\,\\text{V}$ and the period $T = 25\\,\\text{ms}$ (for example, the interval between every other zero is $25\\,\\text{ms}$)."
       },
       {
        "key": "equation",
@@ -849,7 +849,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Converts kilovolts and megawatts to SI units; the losses are $14\\,\\%$ and $0.48\\,\\%$ of the power."
+       "detail": "I converted kilovolts and megawatts to SI units; the losses are $14\\,\\%$ and $0.48\\,\\%$ of the power."
       },
       {
        "key": "reasonableness",
@@ -867,7 +867,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "In option B an ideal transformer raises the voltage from $20\\,\\text{kV}$ to $110\\,\\text{kV}$. On its $110\\,\\text{kV}$ side there are $2750$ turns. Determine the number of turns on the $20\\,\\text{kV}$ side and the current.",
+     "text": "In option B an ideal transformer raises the voltage from $20\\,\\text{kV}$ to $110\\,\\text{kV}$. On its $110\\,\\text{kV}$ side there are $2750$ turns. Determine the number of turns and the current on the $20\\,\\text{kV}$ side.",
      "answer": [
       {
        "name": "N",
@@ -1003,7 +1003,7 @@
      "id": "a",
      "kind": "graph",
      "points": 5,
-     "text": "Use a suitable graph to investigate how the wavelength of the peak of the spectrum depends on the temperature. Fit to the points a straight line according to Wien's displacement law.",
+     "text": "Use a suitable graph to investigate how the wavelength of the peak of the spectrum depends on the temperature. Fit a straight line to the points in accordance with Wien's displacement law.",
      "criteria": [
       {
        "text": "I chose variables that give a straight line ($\\lambda_\\text{max}$ and $1/T$, or $T$ and $1/\\lambda_\\text{max}$) and calculated the reciprocals.",
@@ -1057,7 +1057,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Converts nanometres to metres: $b \\approx 2.75 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$."
+       "detail": "I converted nanometres to metres: $b \\approx 2.75 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$."
       }
      ]
     },
@@ -1091,7 +1091,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "The deviation is greater than the random uncertainty and all the points are on the same side, so the difference is probably systematic."
+       "detail": "The deviation is greater than the random uncertainty and all the products $\\lambda_\\text{max} T$ are smaller than the literature value, so the difference is probably systematic."
       }
      ]
     },
@@ -1114,7 +1114,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Converts the temperature to kelvins: $T = 306.15\\,\\text{K}$."
+       "detail": "I converted the temperature to kelvins: $T = 306.15\\,\\text{K}$."
       },
       {
        "key": "units_precision",

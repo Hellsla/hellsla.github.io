@@ -47,7 +47,7 @@
       "type": "choice",
       "layout": "figures",
       "title": "Prediction 1: two films",
-      "prompt": "The unpolarised light of a lamp passes through two polarising films. The transmission axis of the second film, the analyser, is at first the same as that of the first. The analyser is turned gradually through $90^\\circ$. How does the intensity of the light passing through the analyser change?",
+      "prompt": "The unpolarised light of a lamp passes through two polarising films. The transmission axis of the second film, the analyser, is at first the same as that of the first. The analyser is turned gradually through $90^\\circ$. How does the intensity of the light passing through the analyser change? In the graphs $I_1$ is the intensity after the first film.",
       "justify": true,
       "reveal": {
         "after": "koe-1",
@@ -60,7 +60,7 @@
           "feedback": "The values of the model refute this: if it decreased steadily, at $30^\\circ$ two thirds would remain, that is $33.3\\,\\%$ of the light of the lamp, but the model gives $37.5\\,\\%$. The intensity first decreases slowly and only then quickly: at $60^\\circ$ $12.5\\,\\%$ remains."
         },
         {
-          "text": "It decreases slowly at first and then faster, and at $90^\\circ$ no light passes through.",
+          "text": "It decreases slowly at first, then faster, and finally more slowly again, and at $90^\\circ$ no light passes through.",
           "figure": "fy7-15/opt-kierto-cos2",
           "correct": true,
           "feedback": "The values of the model support this: of the light of the lamp $50.0\\,\\%$ passes through at $0^\\circ$, $46.7\\,\\%$ at $15^\\circ$, $37.5\\,\\%$ at $30^\\circ$, $12.5\\,\\%$ at $60^\\circ$ and $0\\,\\%$ at $90^\\circ$. No light passes through crossed films."
@@ -158,7 +158,8 @@
       },
       "locked": [
         "n",
-        "theta1"
+        "theta1",
+        "theta2"
       ],
       "vary": "theta3",
       "names": {
@@ -323,7 +324,7 @@
       "criteria": [
         "I said that the first film lets through half of the unpolarised light.",
         "I said that no light passes through crossed films.",
-        "I used the values in the table to state that the intensity decreases slowly at first and then faster.",
+        "I used the values in the table to state that the intensity decreases slowly at first, then faster, and finally more slowly again.",
         "I said that all the light that came through the first film also passes through when the films are aligned."
       ],
       "core": true
@@ -429,7 +430,7 @@
       "type": "explain",
       "core": true,
       "title": "Polarised glasses and the reflection from a lake",
-      "prompt": "A fisher looks at a calm lake through polarised sunglasses, and the glare from the surface fades clearly. When the fisher tilts their head against their shoulder, the glare returns. Explain both observations.",
+      "prompt": "An angler looks at a calm lake through polarised sunglasses, and the glare from the surface fades clearly. When the angler tilts their head against their shoulder, the glare returns. Explain both observations.",
       "model": "Light reflected from a horizontal water surface is partly polarised, and its electric field oscillates mostly in the horizontal direction. The transmission axis of the glasses is vertical, so they absorb the horizontal oscillation and the reflection fades. When the head tilts by $90^\\circ$, the transmission axis turns horizontal, the same as the polarisation direction of the reflected light, and the reflection gets through.",
       "criteria": [
         "I say that light reflected from the surface of water is partially polarised in the horizontal direction.",
@@ -555,7 +556,7 @@
         "I say that the brightness seen through two polarised lenses changes as one is turned and is smallest when the transmission axes are perpendicular.",
         "I say that a lens that is only dark does not change the brightness when it is turned.",
         "I say that the first polariser lets through half of the unpolarised light.",
-        "I read from the table of Experiment 1 that at an angle of $60^\\circ$ $12.5\\,\\%$ gets through."
+        "I say, from the table of Experiment 1 or by calculation, that at an angle of $60^\\circ$ $12.5\\,\\%$ gets through."
       ],
       "core": true
     },

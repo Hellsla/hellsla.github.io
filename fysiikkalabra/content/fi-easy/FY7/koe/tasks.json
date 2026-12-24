@@ -80,7 +80,7 @@
      "id": "d",
      "kind": "choice",
      "points": 2,
-     "text": "Käämissä on $200$ kierrosta. Käämin läpi kulkevan magneettivuon $\\Phi$ muutos ajan funktiona näkyy kuvassa. Magneettivuo kertoo, kuinka paljon magneettikenttää kulkee käämin läpi. Kuinka suuri on käämiin indusoituvan jännitteen itseisarvo hetkellä $t = 4{,}5\\,\\text{s}$?",
+     "text": "Käämissä on $200$ kierrosta. Käämin läpi kulkevan magneettivuo $\\Phi$ ajan funktiona näkyy kuvassa. Magneettivuo kertoo, kuinka paljon magneettikenttää kulkee käämin läpi. Kuinka suuri on käämiin indusoituvan jännitteen itseisarvo hetkellä $t = 4{,}5\\,\\text{s}$?",
      "options": [
       "$0{,}12\\,\\text{V}$",
       "$0{,}08\\,\\text{V}$",
@@ -482,7 +482,7 @@
    "title": "Pyörivä käämi ja muuntaja",
    "source": "example",
    "source_note": "Mittaus ja arvot on keksitty esimerkiksi.",
-   "text": "Pienen generaattorin käämissä on $90$ kierrosta, ja käämin pinta-ala on $0{,}0150\\,\\text{m}^2$. Käämi pyörii tasaisesti tasaisessa magneettikentässä. Käämin jännitettä $e$ mitattiin oskilloskoopilla. Generaattori syöttää ideaalisen muuntajan ensiökäämiä, jossa on $150$ kierrosta. Ideaalinen muuntaja ei hukkaa energiaa. Muuntajan toisiojännite on $230\\,\\text{V}$ (tehollisarvo). Toisioon on kytketty kuorma, jonka teho on $46\\,\\text{W}$. Käämin resistanssi jätetään huomiotta. Käämin jännite on siis sama kuin muuntajan ensiöjännite.",
+   "text": "Pienen generaattorin käämissä on $90$ kierrosta, ja käämin pinta-ala on $0{,}0150\\,\\text{m}^2$. Käämi pyörii tasaisesti tasaisessa magneettikentässä. Akseli on kohtisuorassa kenttää vastaan. Käämin jännitettä $e$ mitattiin oskilloskoopilla. Generaattori syöttää ideaalisen muuntajan ensiökäämiä, jossa on $150$ kierrosta. Ideaalinen muuntaja ei hukkaa energiaa. Muuntajan toisiojännite on $230\\,\\text{V}$ (tehollisarvo). Toisioon on kytketty kuorma, jonka teho on $46\\,\\text{W}$. Käämin resistanssi jätetään huomiotta. Käämin jännite on siis sama kuin muuntajan ensiöjännite.",
    "parts": [
     {
      "id": "a",
@@ -509,7 +509,7 @@
        "text": "Luin kuvaajasta jännitteen huippuarvon ja jakson.",
        "tag": "graph",
        "points": 1,
-       "detail": "Huippuarvo on $e_0 \\approx 17{,}5\\,\\text{V}$ ja jakso on $T = 25\\,\\text{ms}$. Peräkkäisten nollakohtien väli on esimerkiksi $12{,}5\\,\\text{ms}$."
+       "detail": "Huippuarvo on $e_0 \\approx 17{,}5\\,\\text{V}$ ja jakso on $T = 25\\,\\text{ms}$. Joka toisen nollakohdan väli on esimerkiksi $25\\,\\text{ms}$."
       },
       {
        "key": "equation",
@@ -849,7 +849,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Muuntaa kilovoltit ja megawatit SI-yksiköiksi. Häviöt ovat $14\\,\\%$ ja $0{,}48\\,\\%$ tehosta."
+       "detail": "Muunnin kilovoltit ja megawatit SI-yksiköiksi. Häviöt ovat $14\\,\\%$ ja $0{,}48\\,\\%$ tehosta."
       },
       {
        "key": "reasonableness",
@@ -1057,7 +1057,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Muuntaa nanometrit metreiksi: $b \\approx 2{,}75 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$."
+       "detail": "Muunnin nanometrit metreiksi: $b \\approx 2{,}75 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$."
       }
      ]
     },
@@ -1091,7 +1091,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Poikkeama on suurempi kuin satunnainen epävarmuus, ja kaikki pisteet ovat samalla puolella. Siksi ero on todennäköisesti systemaattinen."
+       "detail": "Poikkeama on suurempi kuin satunnainen epävarmuus, ja kaikki tulot $\\lambda_\\text{max} T$ ovat kirjallisuuden arvoa pienempiä. Siksi ero on todennäköisesti systemaattinen."
       }
      ]
     },
@@ -1114,7 +1114,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Muuntaa lämpötilan kelvineiksi: $T = 306{,}15\\,\\text{K}$."
+       "detail": "Muunnin lämpötilan kelvineiksi: $T = 306{,}15\\,\\text{K}$."
       },
       {
        "key": "units_precision",

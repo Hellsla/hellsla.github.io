@@ -2650,7 +2650,7 @@
       "poistuu": "Poistuu oikeasta reunasta. Poikkeama on $y = {{y}}\\,\\text{cm}$",
       "ylareuna": "Osuu kammion yläreunaan.",
       "alareuna": "Osuu kammion alareunaan.",
-      "lukemat": "{{nimi}}: $q = {{q}}$, $m = {{m}}\\,\\text{kg}$<br>Vauhti nyt: $v = {{vn}}\\,\\text{m/s}$<br>$F_\\text{m} = {{Fm}}\\,\\text{N}$, $F_\\text{s} = {{Fs}}\\,\\text{N}$<br>{{tila}}"
+      "lukemat": "{{nimi}}: $q = {{q}}$, $m = {{m}}\\,\\text{kg}$<br>Vauhti nyt: $v = {{vn}}\\,\\text{m/s}$<br>$F_\\text{m} = {{Fm}}\\,\\text{N}$ (lähtövauhdilla), $F_\\text{s} = {{Fs}}\\,\\text{N}$<br>{{tila}}"
     },
     "fy7-3": {
       "virta": "Virta $I = {{I}}\\,\\text{A}$",

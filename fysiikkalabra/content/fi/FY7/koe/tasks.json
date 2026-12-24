@@ -482,7 +482,7 @@
    "title": "Pyörivä käämi ja muuntaja",
    "source": "example",
    "source_note": "Mittaus ja arvot on laadittu esimerkiksi.",
-   "text": "Pienen generaattorin käämissä on $90$ kierrosta ja sen pinta-ala on $0{,}0150\\,\\text{m}^2$. Käämi pyörii tasaisesti homogeenisessa magneettikentässä, ja sen jännitettä $e$ mitattiin oskilloskoopilla. Generaattori syöttää ideaalisen muuntajan ensiökäämiä, jossa on $150$ kierrosta. Muuntajan toisiojännite on $230\\,\\text{V}$ (tehollisarvo), ja toisioon on kytketty kuorma, jonka teho on $46\\,\\text{W}$. Käämin resistanssi jätetään huomiotta, joten käämin jännite on sama kuin muuntajan ensiöjännite.",
+   "text": "Pienen generaattorin käämissä on $90$ kierrosta ja sen pinta-ala on $0{,}0150\\,\\text{m}^2$. Käämi pyörii tasaisesti homogeenisessa magneettikentässä, akseli kohtisuorassa kenttää vastaan, ja sen jännitettä $e$ mitattiin oskilloskoopilla. Generaattori syöttää ideaalisen muuntajan ensiökäämiä, jossa on $150$ kierrosta. Muuntajan toisiojännite on $230\\,\\text{V}$ (tehollisarvo), ja toisioon on kytketty kuorma, jonka teho on $46\\,\\text{W}$. Käämin resistanssi jätetään huomiotta, joten käämin jännite on sama kuin muuntajan ensiöjännite.",
    "parts": [
     {
      "id": "a",
@@ -509,7 +509,7 @@
        "text": "Luin kuvaajalta jännitteen huippuarvon ja jakson.",
        "tag": "graph",
        "points": 1,
-       "detail": "Huippuarvo $e_0 \\approx 17{,}5\\,\\text{V}$ ja jakso $T = 25\\,\\text{ms}$ (esimerkiksi peräkkäisten nollakohtien väli on $12{,}5\\,\\text{ms}$)."
+       "detail": "Huippuarvo $e_0 \\approx 17{,}5\\,\\text{V}$ ja jakso $T = 25\\,\\text{ms}$ (esimerkiksi joka toisen nollakohdan väli on $25\\,\\text{ms}$)."
       },
       {
        "key": "equation",
@@ -849,7 +849,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Muuntaa kilovoltit ja megawatit SI-yksiköiksi; häviöt $14\\,\\%$ ja $0{,}48\\,\\%$ tehosta."
+       "detail": "Muunnin kilovoltit ja megawatit SI-yksiköiksi; häviöt $14\\,\\%$ ja $0{,}48\\,\\%$ tehosta."
       },
       {
        "key": "reasonableness",
@@ -1057,7 +1057,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Muuntaa nanometrit metreiksi: $b \\approx 2{,}75 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$."
+       "detail": "Muunnin nanometrit metreiksi: $b \\approx 2{,}75 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$."
       }
      ]
     },
@@ -1091,7 +1091,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Poikkeama on suurempi kuin satunnainen epävarmuus ja kaikki pisteet ovat samalla puolella, joten ero on todennäköisesti systemaattinen."
+       "detail": "Poikkeama on suurempi kuin satunnainen epävarmuus ja kaikki tulot $\\lambda_\\text{max} T$ ovat kirjallisuuden arvoa pienempiä, joten ero on todennäköisesti systemaattinen."
       }
      ]
     },
@@ -1114,7 +1114,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Muuntaa lämpötilan kelvineiksi: $T = 306{,}15\\,\\text{K}$."
+       "detail": "Muunnin lämpötilan kelvineiksi: $T = 306{,}15\\,\\text{K}$."
       },
       {
        "key": "units_precision",

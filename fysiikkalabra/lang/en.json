@@ -2650,7 +2650,7 @@
       "poistuu": "Leaves through the right edge, deflection $y = {{y}}\\,\\text{cm}$",
       "ylareuna": "Hits the top of the chamber.",
       "alareuna": "Hits the bottom of the chamber.",
-      "lukemat": "{{nimi}}: $q = {{q}}$, $m = {{m}}\\,\\text{kg}$<br>Speed now: $v = {{vn}}\\,\\text{m/s}$<br>$F_\\text{m} = {{Fm}}\\,\\text{N}$, $F_\\text{s} = {{Fs}}\\,\\text{N}$<br>{{tila}}"
+      "lukemat": "{{nimi}}: $q = {{q}}$, $m = {{m}}\\,\\text{kg}$<br>Speed now: $v = {{vn}}\\,\\text{m/s}$<br>$F_\\text{m} = {{Fm}}\\,\\text{N}$ (at launch speed), $F_\\text{s} = {{Fs}}\\,\\text{N}$<br>{{tila}}"
     },
     "fy7-3": {
       "virta": "Current $I = {{I}}\\,\\text{A}$",
