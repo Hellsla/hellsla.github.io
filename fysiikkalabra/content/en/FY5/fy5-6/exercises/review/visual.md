@@ -1,12 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 552f926b55ec4a1c
+VERDICT: FAIL
+CONTENT-HASH: 18cc95f4d7bc04bb
 
 ## Blocking
+- [Major] figure fy5-6/voima-maa-astronautti (L2-04), lessons/FY5/fy5-6/figures.py, `_orbit_figure` — the label reads vector F ≈ 650 N: a vector set equal to a magnitude with a unit — broken notation the student may copy — set `"force": r"F\approx 650\,\text{N}"` (scalar F, no overline), or label the arrow `\overline{F}` only.
 
 ## Polish
+- [Minor] orbit force diagrams in the solutions — at 360 px labels are about 11 px — narrow the viewBox around the drawing.
 
 ## Checked
-- Delta review, current en preview at 390 px: both exercise figures; opened 6-6 (89 % feedback), 6-23, 6-25 tasks and solutions: maths and units render, nothing clipped.
+- Delta: all distinct orbit diagrams and voima-massat (English), captured at 360 px from a fresh preview with solutions open: translated labels unclipped and uncrossed, no KaTeX errors.
+- L3-02 air-resistance sentence read in the diff/source.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

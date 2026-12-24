@@ -607,13 +607,13 @@ def ladder_fbd():
     d = FBD(f, 0.2, body=(cx, cy, L, T, 65), a_dir=(0, 0))
     sx, sy = bx + L * sh / Lm * math.cos(a), by - L * sh / Lm * math.sin(a)
     wide = translate(r"\text{h\relax}") != r"\text{h\relax}"      # longer subscripts (lad, pers): the person's weight labelled under its tip
-    d.force("G_t", (0, -Gt), (cx, cy), kind="gravity", tex=r"\overline{G}_\text{t}", lab=(-40, -12))
+    d.force("G_t", (0, -Gt), (cx, cy), kind="gravity", tex=r"\overline{G}_\text{t}", lab=(-48, -64))
     d.force("G_h", (0, -Gh), (sx, sy), kind="applied", tex=r"\overline{G}_\text{h\relax}", lab=(4, 20) if wide else (28, -12))
     d.force("N", (0, N), (bx, by), kind="normal", surface=0, lab=(-19, 97))
     d.force("f", (Ns, 0), corner, kind="friction", surface=0, tex=r"\overline{f}", lab=(16, -16))
     d.force("N_s", (-Ns, 0), (tx, ty), kind="normal", surface=90, outward=(-1, 0), tex=r"\overline{N}_\text{s}", lab=(-22, -4))
     d.draw()
-    f.line(235.0, 247.5, 257.5, 247.5, MUTED, 1)
+    f.line(232, 213, 258, 243, MUTED, 1)
     ox, oy = -95 * math.sin(a), -95 * math.cos(a)      # the dimension line of s, beside the ladder
     for x0, y0 in ((bx, by), (sx, sy)): f.line(x0 + ox * 0.2, y0 + oy * 0.2, x0 + ox * 1.06, y0 + oy * 1.06, MUTED, 1)
     f.line(bx + ox, by + oy, sx + ox, sy + oy, MUTED, 1.5)

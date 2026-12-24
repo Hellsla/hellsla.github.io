@@ -264,7 +264,7 @@ def _orbit_figure(name):
     body, to, of, centre = ORBIT[name]
     kw, size = {}, ""
     if name == "voima-maa-astronautti":
-        kw = {"force": r"\overline{F}\approx 650\,\text{N}", "lab": (-80, -8)}
+        kw = {"force": r"F\approx 650\,\text{N}", "lab": (-80, -8)}
         size = " Voima on noin 650 newtonia."
     return _orbit_fbd("fy56-" + name, f"Voimakuvio: {to} vaikuttaa vain {of} gravitaatiovoima kohti {of} keskipistettä. "
                       f"Nopeus on radan tangentin suuntainen ja kiihtyvyys osoittaa kohti keskipistettä.{size}", body, centre, **kw)

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9d5a6a7b5094f2ea
+CONTENT-HASH: 9cd6af4c84252f96
 
 ## Blocking
 None.
 
 ## Polish
+- solutions.md:264 (L2-09) — the difference is given as 1.44 cm, but three-figure data support about 1.4 cm after the subtraction; the reason given concerns only the wavelengths — add why the third figure is shown.
 
 ## Checked
-- Delta: L2-09 (new asked quantity), the L1-01 wording and the `exact` flag of L2-01 and L3-02.
-- L2-09 recomputed: 343/432 − 343/440 m = 0.79398 − 0.77955 m = 1.44 cm; text, answer, unit and solution agree. The difference of the rounded wavelengths, 1.4 cm, is also accepted by the 3 % tolerance.
-- L2-01: 262 − 15/5.0 = 259 Hz; L3-02: 440 + 4 = 444 Hz, because tightening raises the beat frequency. Both are whole numbers that follow exactly from the data, so exact checking is fair.
-- L1-01: 0.2/0.505 is about 40 %, as written.
-- Hash the same at the end.
+- Delta: only the two changed lines of L2-09, part b), were judged, in the context of the solution; the rest of the set was not reviewed again.
+- Recomputed: 343/432 − 343/440 = 0.01444 m = 1.44 cm; the changed lines are right.
+- They now agree with the Substitution and Answer lines (1.44 cm); 1.9 % is unchanged and right (440/432 = 1.0185).
+- Hash the same at the start and the end.

@@ -1,15 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 53c66744e27545f2
+VERDICT: FAIL
+CONTENT-HASH: 15f181c2edc81d51
 
 ## Blocking
+- [Major] figure fy5-2/tikkaat-voimat (L3-04), lessons/FY5/fy5-2/figures.py, `ladder_fbd` — at 360 px the ladder's left edge line runs through the subscript of the label G_t — the force name is hard to read — move the label up into the free space: in the `G_t` call use `lab=(-48, -64)` and replace `f.line(235.0, 247.5, 257.5, 247.5, MUTED, 1)` with `f.line(232, 213, 258, 243, MUTED, 1)`; recapture at 360 px in all three languages.
 
 ## Polish
-- [Minor] exercise 2-13 table — the long caption wraps into a very narrow column on a phone — shorten the caption or let it span the card (shared table style).
-- [Minor] bench and chair solutions, "Formula" step: the hand-made row break stays on the laptop too, and in the chair chain (`gathered`) the "=" alignment is lost and "+ m x" stands centred alone — keep `aligned` with an aligned continuation row, or wrap on phones only in the shared layout. May wait: correct and readable.
+- none
 
 ## Checked
-- Delta (c8e480ef46), own captures of the current preview page, solutions open: the bench and chair formula chains and the neighbouring formula blocks at 360, 390, 1280 px (montages viewed).
-- Measured: no sideways scroll in these blocks, no page overflow or KaTeX errors.
+- Delta: the ladder force diagram (easy Finnish) captured at 360 px from a fresh preview with solutions open; other labels, s dimension and axes clear; no KaTeX errors.
+- L3-04 task a), answer line and aria text read in the source.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 3 · typography 4 · Finnish 4 · accessibility 4
