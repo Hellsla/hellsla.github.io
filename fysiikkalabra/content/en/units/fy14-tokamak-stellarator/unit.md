@@ -46,7 +46,7 @@ The current is driven like the current in a transformer: the **central solenoid*
 
 The **stellarator** was invented by Lyman Spitzer at Princeton in 1951. Its **coils**, bent into complicated three-dimensional shapes, make the whole twist. No large plasma current is needed, so there are no disruptions of the tokamak kind.
 
-Early stellarators confined plasma worse than tokamaks. Modern ones are **optimised**: computers search for coil shapes that hold the plasma well. Wendelstein 7-X in Greifswald, Germany, has 50 non-planar and 20 planar superconducting coils. It made its first plasma in December 2015 and held a plasma for about eight minutes in February 2023. The price is the coils: they are very hard to design, build and place accurately.
+Early stellarators confined plasma worse than tokamaks. Modern ones are **optimised**: computers search for coil shapes that hold the plasma well. Wendelstein 7-X in Greifswald, Germany, has 50 non-planar and 20 planar superconducting coils. It made its first plasma in December 2015 and held a plasma for about eight minutes in February 2023. In 2025 it set a record triple product for long plasmas. The price is the coils: they are very hard to design, build and place accurately.
 
 <figure class="unit-photo"><img src="units/fy14/pics/wendelstein-7x-2.jpg" alt="Colour photograph of a large twisted superconducting magnet coil on display." width="1490" height="1600" loading="lazy"><figcaption>One of the 50 twisted (non-planar) superconducting coils of Wendelstein 7-X. Their shape creates the magnetic cage without a plasma current. <span class="photo-credit">Photo: Siarhei Besarab, CC BY-SA 4.0, via Wikimedia Commons</span></figcaption></figure>
 

@@ -20,7 +20,7 @@ The video *We Went Inside the Largest Nuclear Fusion Reactor* was published by T
 | a cost of 22 billion dollars | official estimates €18–22 billion; others far higher | needs context |
 | first power-on and plasma in 2025 | 2024 baseline: research 2034, $\text{D–T}$ 2039 | outdated |
 | no reactor has made more fusion energy than it takes in | true for magnetic fusion; in 2022 NIF's target gave more than the laser light it received | needs context |
-| fuel: hydrogen isotopes from water | deuterium yes; tritium comes from fission reactors today, and a power plant must breed it from lithium | needs context |
+| fuel: hydrogen isotopes from water | deuterium yes; tritium comes mainly from fission reactors today, and a power plant must breed it from lithium | needs context |
 | goal: "net energy" | goal $Q = 10$; no electricity | needs context |
 
 Some rows need more words than a table cell. **Nations:** "35" was ITER's long-used count: the 28 EU states of that time, Switzerland and six other Members. The United Kingdom left after Brexit, so today the count is 34. **Temperature:** the plasma is at about $150$ million $^\circ\text{C}$ and the Sun's core at about $15$ million $^\circ\text{C}$, but the Sun's core is far denser. **Cost:** official estimates are about €18–22 billion; a US estimate of 65 billion dollars counts much more and is disputed by ITER, and the repairs of 2024 added about 5 billion euros. **Energy:** in December 2022 the NIF laser target released more energy than the laser delivered, but not more than the facility used. **Net energy:** ITER's goal is a plasma gain $Q = 10$; ITER produces no electricity.
