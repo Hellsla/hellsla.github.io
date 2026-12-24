@@ -3,7 +3,7 @@ Circuit diagrams with IEC symbols: resistor a rectangle, source two plates (long
 their letter; conventional current from + to − as violet arrows (#7048e8, as in the other FY6 chapters); energy flow
 as filled orange arrows; potentials in blue; every label LaTeX. The numbers are those of lesson-answers.py."""
 import math
-from figlib import Fig, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT, \
+from figlib import Fig, translate, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT, \
     GLASS, ALUMINIUM, METAL_EDGE, IRON, GOOD, GOOD_LIGHT, SAND, SAND_LIGHT, SAND_DARK, GRAIN, PAPER, COPPER, n
 import herolib as H
 
@@ -329,7 +329,9 @@ def lataus():
     f.arrow(up.X(0.25), up.Y((Ul + E(0.25)) / 2), up.X(0.25), up.Y(E(0.25)), CUR, 2.5, 12)
     f.tex(up.X(0.29), up.Y((Ul + E(0.25)) / 2), r"U_\text{lat} - E", "start", CUR, bg=True)
     f.tex(up.X(1.0), up.Y(Ul) - 20, r"U_\text{lat} = 4{,}5\,\text{V}", "middle")
-    f.tex(up.X(1.05), up.Y(E(1.05)) + 46, r"\text{akun lähdejännite}\ E", "middle", COPPER, bg=True)
+    lab = r"\text{akun lähdejännite}\ E"
+    dx = 40 if translate(lab) != lab else 0      # a longer translated label moves right, off the curve
+    f.tex(up.X(1.05) + dx, up.Y(E(1.05)) + 46, lab, "middle", COPPER, bg=True)
     up.point(0, E0, COPPER); up.point(T, 4.20, COPPER)
     f.tex(up.X(0) + 10, up.Y(E0) + 20, r"3{,}40\,\text{V}", "start", COPPER)
     f.tex(up.X(T) + 12, up.Y(4.20) + 4, r"4{,}20\,\text{V}", "start", COPPER)
