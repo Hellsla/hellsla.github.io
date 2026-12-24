@@ -210,7 +210,7 @@ def star_peak():
     f.tex(X(850) + 40, Y(top) - 34, r"\lambda_\text{max} = 850\,\text{nm}", "start", INK, 36, 300)
     f.tex((X(380) + X(750)) / 2, 380, r"\text{näkyvä}", "middle", INK, 34, 130)
     f.tex(X(2000), 380, r"\text{infrapuna}", "middle", INK, 34, 220)
-    f.tex(590, 305, r"\lambda", "middle", INK, 40, 40)
+    f.tex(574, 305, r"\lambda", "middle", INK, 40, 40)
     return f.svg()
 
 
