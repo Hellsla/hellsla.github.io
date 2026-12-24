@@ -5,6 +5,7 @@ import math
 from figlib import (Fig, Axes, INK, MUTED, RULE, RULE_LIGHT, WHITE, GLASS, WATER_LIGHT, WATER, SAND_LIGHT, SAND, SAND_DARK,
                     GRAIN, HEAT_LIGHT, HEAT, HOT, COLD, COLD_LIGHT, ALUMINIUM, METAL_EDGE, IRON, COPPER, ICE, ICE_EDGE,
                     GOOD, GOOD_LIGHT, fi, n)
+from fbd import VELOCITY, ACCEL
 import herolib as H
 from herolib import grad, rnd
 
@@ -341,12 +342,57 @@ def pick_up():
     return _car_pick("fy42-pick-up", _CP.format(what="oranssi kiihtyvyysnuoli osoittaa ylöspäin"), "up")
 
 
-FIGURES = {"hero": hero, "strobe": strobe, "tv-graph": tv_graph, "tangent": tangent, "area": area,
+g = 9.81
+
+
+def heitto():
+    """Ylös heitetty pallo, v0 = 10 m/s, ylöspäin positiivinen; kolme hetkeä t_huippu − 0,60 s, t_huippu, t_huippu + 0,60 s."""
+    v0 = 10.0; tt = v0 / g; dt = 0.60
+    ts = [tt - dt, tt, tt + dt]; vs = [v0 - g * t for t in ts]; hs = [v0 * t - g * t * t / 2 for t in ts]
+    f = Fig("fy42-heitto", 714, "Ylös heitetty pallo kolmella hetkellä ja sen kuvaajat. Ylhäällä pallo nousussa, lakipisteessä ja "
+            "laskussa. Nopeusnuoli osoittaa nousussa ylös, lakipisteessä nopeus on nolla ja laskussa nuoli osoittaa alas yhtä "
+            "pitkänä kuin nousussa. Kiihtyvyysnuoli osoittaa kaikissa kolmessa alas ja on yhtä pitkä. Keskellä (t, v)-kuvaaja: "
+            "laskeva suora arvosta 10 m/s arvoon −10 m/s, ja se leikkaa aika-akselin lakipisteen hetkellä 1,02 s. Alhaalla "
+            "(t, a)-kuvaaja: vaakasuora suora arvossa −9,81 m/s² koko lennon ajan, myös lakipisteessä. Kuvaajissa suunta ylös on positiivinen.")
+    xs = [110, 300, 490]; base = 232; Y = lambda h: base - h * 30
+    f.line(30, base + 16, 570, base + 16, INK, 2.5)
+    for x, v, h, name in zip(xs, vs, hs, ("nousu", "lakipiste", "lasku")):
+        y = Y(h)
+        f.circle(x, y, 14, SAND, INK, 2.5)
+        if abs(v) > 0.01:
+            f.arrow(x - 34, y + v * 4.5, x - 34, y - v * 4.5, VELOCITY, 3, 13)
+            f.tex(x - 56, y, r"\overline{v}", "middle", VELOCITY)
+        else:
+            f.tex(x - 52, y, r"\overline{v} = \overline{0}", "end", VELOCITY, w=90)
+        f.arrow(x + 34, y - 26, x + 34, y + 30, ACCEL, 3, 13)
+        f.tex(x + 56, y, r"\overline{a}", "middle", ACCEL)
+        f.tex(x, base + 40, r"\text{" + name + "}", "middle")
+    T = 2 * tt
+    ax = Axes(f, (96, 456), (500, 366), x=(0, 2.2), y=(-10, 10), xticks=[0, 0.5, 1.0, 1.5, 2.0], yticks=[-10, 0, 10],
+              xlabel=r"t\ (\text{s})", ylabel=r"v\ (\text{m/s})", x_at=0, xfmt=lambda s: "", origin_label=False)
+    ax.line([(0, v0), (T, -v0)], VELOCITY, 3.5)
+    for t, v in zip(ts, vs): ax.point(t, v, VELOCITY)
+    Ya = lambda a: 568 - a * 9.0; Xa = ax.X
+    f.line(96, Ya(-10), 500, Ya(-10), RULE_LIGHT, 1.5)
+    f.arrow(95, Ya(0), 526, Ya(0), INK, 2.5, 13); f.arrow(96, 688, 96, 540, INK, 2.5, 13)
+    f.line(89, Ya(-10), 96, Ya(-10), INK, 2)
+    f.tex(84, Ya(0), "0", "end"); f.tex(84, Ya(-10), "-10", "end")
+    f.tex(110, 516, r"a\ (\text{m/s}^2)", "start"); f.tex(532, Ya(0), r"t\ (\text{s})", "start")
+    for t in (0.5, 1.0, 1.5, 2.0):
+        f.line(Xa(t), Ya(0), Xa(t), Ya(0) + 7, INK, 2); f.tex(Xa(t), Ya(0) - 20, f"{t:.1f}".replace(".", "{,}"), "middle")
+    f.line(Xa(0), Ya(-g), Xa(T), Ya(-g), ACCEL, 3.5)
+    for t in ts: f.circle(Xa(t), Ya(-g), 6.5, ACCEL, WHITE, 2)
+    f.tex(Xa(1.0), Ya(-g) + 30, r"a = -9{,}81\,\text{m/s}^2", "middle", ACCEL)
+    return f.svg()
+
+
+FIGURES = {"heitto": heitto, "hero": hero, "strobe": strobe, "tv-graph": tv_graph, "tangent": tangent, "area": area,
            "fall-points": fall_points, "ex-tv": ex_tv, "ex-tangent": ex_tangent, "check-tv": check_tv,
            "pick-west": pick_west, "pick-east": pick_east, "pick-zero": pick_zero, "pick-up": pick_up}
 
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "heitto": 'reveals: velocity and acceleration of a ball thrown upwards, a = -9,81 m/s² also at the highest point (a theory figure)',
     "strobe": "reveals: velocity arrows growing and shrinking at constant acceleration, the acceleration at the turning point (a theory figure)",
     "tv-graph": "safe: schematic (t,v) lines with symbols only, no values",
     "tangent": "safe: schematic tangent of a (t,x) curve, symbols only",

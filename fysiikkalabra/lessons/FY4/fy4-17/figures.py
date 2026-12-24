@@ -8,7 +8,7 @@ import math
 import figlib
 from figlib import (Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, SAND_LIGHT, SAND, SAND_DARK, GRAIN, COPPER, ICE, GLASS,
                     COLD, COLD_LIGHT, HOT, HEAT, HEAT_LIGHT, GOOD, GOOD_LIGHT, IRON, ALUMINIUM, METAL_EDGE, WATER, WATER_LIGHT, n, fi)
-from fbd import FBD, open_head
+from fbd import FBD, open_head, FORCE
 import herolib as H
 from herolib import grad, rnd
 
@@ -245,11 +245,46 @@ def ex_nosto_points():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "ydin": ydin, "kaava": kaava, "esimerkki": esimerkki, "esimerkki-tulos": esimerkki_tulos,
+def noste():
+    """Painevoima pinnalla ∝ syvyys (vain veden aiheuttama osa): F = ρ g h A."""
+    f = Fig("fy417-noste", 420, "Vesiastiaan kokonaan upotettu kuutio ja veden siihen kohdistamat painevoimat punaisina nuolina; "
+            "nuolen pituus on verrannollinen syvyyteen. Yläpintaan kohdistuu lyhyt voima alas ja alapintaan pidempi voima ylös. "
+            "Kummallakin sivulla on kaksi nuolta kuutiota kohti, alemmat pidempiä, ja vastakkaiset nuolet ovat yhtä pitkät. "
+            "Ylä- ja alapinnalle on piirretty kolme nuolta. Oikealla noste ylös: sen pituus on yhden alapinnan nuolen ja yhden yläpinnan nuolen erotus.")
+    ys, x0, a = 56, 130, 150            # pinta, kuution vasen reuna, särmä
+    top = 150; bot = top + a
+    k = 0.36                            # nuolen pituus / syvyys (kuvayksikköinä)
+    L = lambda y: k * (y - ys)
+    f.rect(14, 30, 382, 376, GLASS, None)
+    f.rect(14, ys, 382, 350, WATER_LIGHT, None)
+    f.line(14, ys, 396, ys, WATER, 3)
+    f.path("M14,30 V406 H396 V30", "none", INK, 3)
+    f.rect(x0, top, a, a, "#c4ccd4", INK, 2.5)
+    for x in (x0 + 25, x0 + a / 2, x0 + a - 25):
+        f.arrow(x, top - L(top), x, top, FORCE, 4, 16)
+        f.arrow(x, bot + L(bot), x, bot, FORCE, 4, 16)
+    for y in (top + 35, bot - 35):
+        f.arrow(x0 - L(y), y, x0, y, FORCE, 4, 16)
+        f.arrow(x0 + a + L(y), y, x0 + a, y, FORCE, 4, 16)
+    f.tex(x0 + a + 4, top - 26, r"\overline{F}_\text{ylä}", "start", FORCE)
+    f.tex(x0 + a + 4, bot + 40, r"\overline{F}_\text{ala}", "start", FORCE)
+    f.tex(24, ys + 22, r"\text{veden pinta}", "start", INK)
+    # tulos
+    net = L(bot) - L(top)
+    f.tex(498, 150, r"\text{yhteensä:}", "middle", MUTED)
+    f.arrow(498, 251 + net / 2, 498, 251 - net / 2, FORCE, 5, 18)
+    f.tex(498, 251 - net / 2 - 26, r"\overline{F}_\text{noste}", "middle", FORCE)
+    f.tex(498, 312, r"\text{sivuvoimat}", "middle", MUTED)
+    f.tex(498, 342, r"\text{kumoutuvat}", "middle", MUTED)
+    return f.svg()
+
+
+FIGURES = {"noste": noste, "hero": hero, "ydin": ydin, "kaava": kaava, "esimerkki": esimerkki, "esimerkki-tulos": esimerkki_tulos,
            "check-a": check_a, "check-b": check_b, "check-c": check_c, "check-d": check_d,
            "malli-lanka": malli_lanka, "ex-nosto-points": ex_nosto_points}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "noste": 'reveals: the pressure forces on a submerged cube and that the buoyancy is their difference, upwards (a theory figure)',
     "ydin": "reveals: the force diagrams of a body sinking, floating and rising with F_noste smaller than, equal to and larger than G",
     "kaava": "reveals: a floating block of density 600 kg/m³ is 60 % under the surface, with F_noste = G",
     "esimerkki": "reveals: the force diagram of the worked example (a floating cube, F_noste = G = 6,28 N)",

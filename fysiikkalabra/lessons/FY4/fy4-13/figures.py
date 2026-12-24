@@ -5,7 +5,7 @@ Two bodies joined by a light string over a light, frictionless pulley: each body
 with a force of the same size T (a different arrow on each body)."""
 import math
 from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, SAND_LIGHT, SAND, SAND_DARK, GRAIN, ICE, GLASS, COLD, COLD_LIGHT, IRON, ALUMINIUM, METAL_EDGE, COPPER, HOT, GOOD, n, fi
-from fbd import FBD, ground
+from fbd import FBD, ground, FORCE, ACCEL
 import herolib as H
 from herolib import grad, rnd
 
@@ -311,6 +311,7 @@ def ex_kaksi_koetta():
 
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "pulkat": 'reveals: the force diagrams of two sledges when one is pulled (a theory figure)',
     "ex-atwood": "safe: situation picture of task fy4-13-L2-04 (0,60 kg, a = 2,0 m/s2, heavier mass unknown); no forces",
     "ex-kaksi-koetta": "safe: situation picture of the two experiments of task fy4-13-L2-08; no forces, no tension",
     "esimerkki": "reveals: the situation picture and the two force diagrams of the worked example (cart 1,5 kg, weight 0,60 kg)",
@@ -353,4 +354,44 @@ def vaunut():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "tilanne": tilanne, "esimerkki": esimerkki, "atwood": atwood, "virhe": virhe, "malli-atwood": malli_atwood, "malli-ketju": malli_ketju, "karry-vt-points": karry_vt_points, "ex-atwood": ex_atwood, "ex-kaksi-koetta": ex_kaksi_koetta, "vaunut": vaunut}
+def pulkat():
+    """Kaksi pulkkaa, vain etumaista vedetään. Mallimassat 2,5 kg (etu) ja 1,5 kg (taka), F = 16 N → a = 4,0 m/s², T = 6,0 N."""
+    m1, m2, F = 2.5, 1.5, 16.0
+    a = F / (m1 + m2); T = m2 * a
+    assert (a, T) == (4.0, 6.0)
+    k = 5.0                          # kuvayksikköä / N
+    f = Fig("fy413-pulkat", 520, "Kaksi narulla yhdistettyä pulkkaa jäällä; kitka ja ilmanvastus jätetään huomiotta. Ylhäällä tilannekuva: oikeanpuoleista etupulkkaa, massa "
+            "m1, vedetään oikealle voimalla F, ja sen perässä kulkee takapulkka, massa m2. Alhaalla kummankin oma voimakuvio "
+            "mittakaavassa. Takapulkkaan vaikuttavat paino G2, tukivoima N2 ja eteenpäin narun jännitysvoima T2. Etupulkkaan "
+            "vaikuttavat paino G1, tukivoima N1, eteenpäin vetävä voima F ja taaksepäin narun jännitysvoima T1, yhtä suuri kuin T2 "
+            "ja selvästi lyhyempi kuin F. Vetävä voima F on vain etupulkan kuviossa.")
+    f.tex(14, 22, r"\text{tilannekuva}", "start", MUTED)
+    ground(f, 40, 560, 108)
+    for x, lab in ((110, "m_2"), (320, "m_1")):
+        f.rect(x, 68, 90, 30, SAND, INK, 2.5, 4)
+        f.path(f"M{x-6},104 H{x+94} q14,0 14,-14", "none", INK, 3)
+        f.tex(x + 45, 83, lab, "middle")
+    f.line(200, 84, 320, 84, INK, 2.5)
+    f.arrow(410, 84, 500, 84, FORCE, 4, 18); f.tex(520, 84, r"\overline{F}", "middle", FORCE)
+    f.arrow(230, 40, 300, 40, ACCEL, 2.5, 13); f.tex(318, 40, r"\overline{a}", "middle", ACCEL)
+    f.line(14, 134, 586, 134, RULE, 1.5, "6 6")
+    f.tex(14, 158, r"\text{voimakuvio: takapulkka}", "start", MUTED)
+    f.tex(586, 192, r"\text{voimakuvio: etupulkka}", "end", MUTED)
+    f.line(300, 178, 300, 500, RULE, 1.5, "6 6")
+    for cx, m, front in ((135, m2, False), (425, m1, True)):
+        cy, w, h = 340, 90, 56
+        G = m * g
+        d = FBD(f, k, body=(cx, cy, w, h), m=m, a=(a, 0))
+        i = "1" if front else "2"
+        d.force("G_" + i, (0, -G), (cx, cy), kind="gravity")
+        d.force("N_" + i, (0, G), (cx - 28, cy + h / 2), kind="normal", surface=0, lab=(-24, -6))
+        if front:
+            d.force("F", (F, 0), (cx + w / 2, cy), kind="applied")
+            d.force("T_1", (-T, 0), (cx - w / 2, cy), kind="tension", rope=(-1, 0), lab=(-4, 30))
+        else:
+            d.force("T_2", (T, 0), (cx + w / 2, cy), kind="tension", rope=(1, 0), lab=(10, 30))
+        d.draw()
+    return f.svg()
+
+
+FIGURES = {"pulkat": pulkat, "hero": hero, "tilanne": tilanne, "esimerkki": esimerkki, "atwood": atwood, "virhe": virhe, "malli-atwood": malli_atwood, "malli-ketju": malli_ketju, "karry-vt-points": karry_vt_points, "ex-atwood": ex_atwood, "ex-kaksi-koetta": ex_kaksi_koetta, "vaunut": vaunut}

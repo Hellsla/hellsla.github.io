@@ -104,6 +104,86 @@ missä $m_2 > m_1$. Jännitysvoima on kappaleiden painojen $m_1 g$ ja $m_2 g$ v�
 4. **Ratkaise** kaksi yhtälöä. Laske ne yhteen, jolloin $T$ poistuu. Tai sijoita toisesta yhtälöstä saatu $T$ toiseen yhtälöön.
 5. **Tarkista** etumerkit ja vertaa. Kun kappaleet kiihtyvät, jännitysvoima ei ole yhtä suuri kuin riippuvan kappaleen paino.
 
+Sama menetelmä toimii, kun molemmat kappaleet ovat vaakapinnalla. Kuvassa kitka ja ilmanvastus jätetään huomiotta. Vetävä voima kuuluu vain sen kappaleen voimakuvioon, jota vedetään.
+
+<svg data-fig="pulkat" viewBox="0 0 600 520" role="img" aria-label="Kaksi pulkkaa on jäällä, ja ne on sidottu toisiinsa narulla. Kitka ja ilmanvastus jätetään huomiotta. Ylhäällä on tilannekuva. Oikealla olevaa etupulkkaa (massa m1) vedetään oikealle voimalla F. Sen perässä tulee takapulkka (massa m2). Alhaalla on kummankin pulkan oma voimakuvio mittakaavassa. Takapulkkaan vaikuttavat paino G2, tukivoima N2 ja eteenpäin narun jännitysvoima T2. Etupulkkaan vaikuttavat paino G1, tukivoima N1, eteenpäin vetävä voima F ja taaksepäin narun jännitysvoima T1. T1 on yhtä suuri kuin T2 ja selvästi lyhyempi kuin F. Vetävä voima F on vain etupulkan kuviossa." style="max-width:100%;font-size:24px">
+  <foreignObject x="14" y="7.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{tilannekuva}$</div></foreignObject>
+  <line x1="40" y1="108" x2="560" y2="108" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/>
+  <line x1="40" y1="108" x2="30" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="56" y1="108" x2="46" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="72" y1="108" x2="62" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="88" y1="108" x2="78" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="104" y1="108" x2="94" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="108" x2="110" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="136" y1="108" x2="126" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="152" y1="108" x2="142" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="168" y1="108" x2="158" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="184" y1="108" x2="174" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="200" y1="108" x2="190" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="216" y1="108" x2="206" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="232" y1="108" x2="222" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="248" y1="108" x2="238" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="264" y1="108" x2="254" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="280" y1="108" x2="270" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="296" y1="108" x2="286" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="312" y1="108" x2="302" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="328" y1="108" x2="318" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="344" y1="108" x2="334" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="360" y1="108" x2="350" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="376" y1="108" x2="366" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="392" y1="108" x2="382" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="408" y1="108" x2="398" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="424" y1="108" x2="414" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="440" y1="108" x2="430" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="456" y1="108" x2="446" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="472" y1="108" x2="462" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="488" y1="108" x2="478" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="504" y1="108" x2="494" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="520" y1="108" x2="510" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="536" y1="108" x2="526" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="552" y1="108" x2="542" y2="120" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <rect x="110" y="68" width="90" height="30" rx="4" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M104,104 H204 q14,0 14,-14" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="138.5" y="68.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$m_2$</div></foreignObject>
+  <rect x="320" y="68" width="90" height="30" rx="4" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M314,104 H414 q14,0 14,-14" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="348.5" y="68.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$m_1$</div></foreignObject>
+  <line x1="200" y1="84" x2="320" y2="84" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="410" y1="84" x2="483" y2="84" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M500,84 L482,92 L482,76 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="503.5" y="69.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <line x1="230" y1="40" x2="288" y2="40" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M300,40 L287,46 L287,34 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="301.5" y="25.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <line x1="14" y1="134" x2="586" y2="134" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="14" y="143.5" width="270" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{voimakuvio: takapulkka}$</div></foreignObject>
+  <foreignObject x="328" y="177.5" width="258" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{voimakuvio: etupulkka}$</div></foreignObject>
+  <line x1="300" y1="178" x2="300" y2="500" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <rect x="90" y="312" width="90" height="56" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="135" y1="340" x2="135" y2="396.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M135,413.5 L127,395.5 L143,395.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="112.5" y="423" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}_{2}$</div></foreignObject>
+  <line x1="107" y1="368" x2="107" y2="311.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M107,294.5 L115,312.5 L99,312.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="60.5" y="274" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}_{2}$</div></foreignObject>
+  <line x1="180" y1="340" x2="193" y2="340" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M210,340 L192,348 L192,332 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="197.5" y="355.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{T}_{2}$</div></foreignObject>
+  <rect x="380" y="312" width="90" height="56" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="425" y1="340" x2="425" y2="445.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M425,462.5 L417,444.5 L433,444.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="402.5" y="472" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}_{1}$</div></foreignObject>
+  <line x1="397" y1="368" x2="397" y2="262.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M397,245.5 L405,263.5 L389,263.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="350.5" y="225" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}_{1}$</div></foreignObject>
+  <line x1="470" y1="340" x2="533" y2="340" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M550,340 L532,348 L532,332 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="557.5" y="325.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <line x1="380" y1="340" x2="367" y2="340" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M350,340 L368,332 L368,348 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="323.5" y="355.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{T}_{1}$</div></foreignObject>
+</svg>
+
 ## Esimerkki
 Pöydällä on kärry, jonka massa on $1{,}5\,\text{kg}$. Kärryyn sidottu lanka kulkee pöydän reunalla olevan kevyen väkipyörän yli. Langan toisessa päässä roikkuu punnus, jonka massa on $0{,}60\,\text{kg}$. Kärry päästetään liikkeelle levosta. Kitka ja ilmanvastus jätetään huomiotta. Lanka on kevyt ja venymätön. Kuinka suuri on kärryn kiihtyvyys ja kuinka suuri on langan jännitysvoima?
 
