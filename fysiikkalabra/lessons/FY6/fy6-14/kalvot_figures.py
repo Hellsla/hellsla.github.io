@@ -174,9 +174,9 @@ def curves():
     for c, col in (("pii", INK), ("punainen", HOT), ("sininen", "#1971c2")):
         ax.curve(lambda u, c=c: page.i_led(c, u), 0, page.u_led(c, 30), col, 4, steps=300)
     f.tex(ax.X(0.98), ax.Y(33), r"\text{pii}", "start", INK, 32, 60)
-    f.tex(ax.X(2.0), ax.Y(33), r"\text{punainen}", "middle", HOT, 32, 130)
-    f.tex(ax.X(3.4), ax.Y(33), r"\text{sininen}", "middle", "#1971c2", 32, 110)
-    return crop(f.svg(), 20, 10, 660, 410)
+    f.tex(ax.X(2.0), ax.Y(33) - 34, r"\text{punainen}", "middle", HOT, 32, 130)
+    f.tex(ax.X(2.95), ax.Y(33), r"\text{sininen}", "middle", "#1971c2", 32, 110)
+    return crop(f.svg(), 20, -16, 660, 436)
 
 
 def kenno():

@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: bd82981037e47e18
+CONTENT-HASH: b3b633c3c4be4f73
+Round: 1
 
 ## Blocking
-- Ei ole.
+- None.
 
 ## Polish
-- Järkevyys-rivi palauttaa usein annetun arvon (kehäpäätelmä); suuruusluokkavertailu opettaisi enemmän.
-- fi-easy: otsikko "Onko järkevä?" on korjattu (yksi välimerkki), \text{cm}^{3} ja "watteina" korjattu mekaanisesti.
+- None.
 
 ## Checked
-- Delta (git diff origin/main, fi ja fi-easy): vain "joulina" -> "jouleina" ratkaisuaskelissa tai virhepalautteissa. Muoto on oikea.
-- Taito, arvoalueet, askelrakenne ja palautteen sisältö ennallaan.
+- Diff: "small" dropped from the electric motor; 30-333 W is believable.
+- Wording agrees in fi, en, fi-easy; feedback unaffected.

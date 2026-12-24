@@ -21,7 +21,7 @@
   {
    "type": "pohdi",
    "id": "miksi",
-   "title": "Miksi tarvitaan monta erilaista voimalaa?",
+   "cols": "wide", "title": "Miksi tarvitaan monta erilaista voimalaa?",
    "left": [
     {
      "p": "Pakkasaamuna kello kahdeksan sähköä kuluu paljon.",
@@ -37,8 +37,7 @@
    "right": [
     {
      "fig": "fy2-6/hero",
-     "f": false,
-     "crop": "420 0 520 450"
+     "f": false
     }
    ]
   },

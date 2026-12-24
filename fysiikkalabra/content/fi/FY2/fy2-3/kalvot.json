@@ -244,7 +244,7 @@
    "id": "esim1",
    "title": "Television sähkölasku",
    "box": "Esimerkki 1",
-   "cols": "c64",
+   "cols": "c46",
    "left": [
     {
      "p": "Television teho on $80\\,\\text{W}$, ja se on päällä $4{,}0\\,\\text{h}$ vuorokaudessa $30\\,\\text{vrk}$ ajan.",
@@ -309,7 +309,7 @@
    "id": "esim2",
    "title": "Kahvinkeitin",
    "box": "Esimerkki 2",
-   "cols": "c64",
+   "cols": "c46",
    "left": [
     {
      "p": "Kahvinkeittimen teho on $900\\,\\text{W}$, ja sitä käytetään $8{,}0\\,\\text{min}$ vuorokaudessa $30\\,\\text{vrk}$ ajan. Sähkön hinta on $20\\,\\text{snt/kWh}$.",

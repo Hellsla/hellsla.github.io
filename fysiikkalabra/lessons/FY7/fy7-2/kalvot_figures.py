@@ -55,7 +55,11 @@ def spectrometer():
     svg = page.spectrometer()
     m = re.search(r'<foreignObject x="[\d.]+" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*%s)' % re.escape(figlib.TEXTS.get("nopeusvalitsin", "nopeusvalitsin")), svg, re.S)
     assert m
-    return svg[:m.start(1)] + f"{float(m[1]) - 6:g}" + svg[m.end(1):]
+    svg = svg[:m.start(1)] + f"{float(m[1]) - 6:g}" + svg[m.end(1):]
+    # F_m's subscript clear of the lower plate
+    m = re.search(r'<foreignObject x="[\d.]+" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*F\}_\\text\{m\})', svg, re.S)
+    assert m
+    return svg[:m.start(1)] + f"{float(m[1]) - 5:g}" + svg[m.end(1):]
 
 
 def chamber(f, x, y, w, h):
@@ -165,7 +169,11 @@ def e_fbd():
     d = FBD(f, 1.0, body=(250, 125, 170, 80), a_dir=(0, -1))
     d.force("F_m", (0, -130), (250, 165), "other", tex=r"\overline{F}_\text{m}", lab=(46, -18))
     d.draw()
-    return crop(f.svg(), 110, 60, 280, 260)
+    f.circle(250, 165, 26, "#d0e6fb", INK, 3)              # the electron: a small ball with its sign, not a box
+    f.line(237, 165, 263, 165, INK, 4)
+    svg, n = re.subn(r'<rect [^>]*width="170"[^>]*/>', "", f.svg())
+    assert n == 1
+    return crop(svg, 110, 60, 280, 260)
 
 
 def _deut_base(fid, label):
@@ -294,3 +302,32 @@ def carbon():
 FIGURES = {"title": title, "opt-straight": opt_straight, "opt-down": opt_down, "opt-up": opt_up, "opt-spiral": opt_spiral,
            "angle": angle, "e-fbd": e_fbd, "deut": deut, "deut-r": deut_r, "pe": pe, "selector": selector,
            "selector-fbd": selector_fbd, "carbon": carbon, "circle": circle, "spectrometer": spectrometer}
+
+
+def circle_into():
+    f = Fig("fy72k-into", 360, "Kaavakuva: positiivinen hiukkanen kiertää ympyrärataa vastapäivään magneettikentässä, joka osoittaa paperiin sisään.")
+    cx, cy, R = 300, 180, 120
+    pts = [(cx + R * math.cos(math.radians(a)), cy - R * math.sin(math.radians(a)), math.radians(a)) for a in (90, 180, 270, 0)]
+    for i in range(-3, 4):
+        for j in range(-2, 3):
+            x, y = cx + 76 * i, cy + 66 * j
+            if abs(math.hypot(x - cx, y - cy) - R) < 26 or (i == 0 and j == 0) or x < 40 or x > 560: continue
+            if any(math.hypot(x - px, y - py) < 62 for px, py, _ in pts) or (x > 380 and y < 60) or (x < 240 and y < 62 and x > 180): continue
+            cross(f, x, y, 6)
+    f.circle(cx, cy, R, "none", INK, 2.5)
+    f.line(cx, cy, cx + R * math.cos(math.radians(225)), cy - R * math.sin(math.radians(225)), MUTED, 2, "7 5")
+    f.circle(cx, cy, 4, INK)
+    f.tex(cx - 52, cy + 22, "r", "middle")
+    for x, y, a in pts:
+        f.arrow(x, y, x - 62 * math.sin(a), y - 62 * math.cos(a), "#1971c2", 3.5, 15)
+        f.arrow(x, y, x + (cx - x) * 0.46, y + (cy - y) * 0.46, "#c92a2a", 3.5, 15)
+        charge(f, x, y, True, 11)
+    x, y, _ = pts[0]
+    f.tex(x - 70, y - 4, r"\overline{v}", "end", "#1971c2")
+    f.tex(x + 14, y + 44, r"\overline{F}_\text{m}", "start", "#c92a2a")
+    f.tex(584, 24, r"\overline{B}\ \text{paperiin}", "end", "#2b8a3e", w=260)
+    f.tex(584, 336, r"\text{vastapäivään}", "end", w=170)
+    return f.svg()
+
+
+FIGURES["circle-into"] = circle_into

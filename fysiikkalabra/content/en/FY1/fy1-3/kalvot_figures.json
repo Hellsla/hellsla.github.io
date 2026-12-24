@@ -14,7 +14,6 @@
  "kaikki tulokset": "all results",
  "Neljä maalitaulua: osumat tiiviisti keskellä, tiiviisti sivussa, hajallaan keskikohdan ympärillä ja hajallaan sivussa.": "Four targets: hits tight in the middle, tight off centre, scattered around the middle and scattered off centre.",
  "ei kumpaakaan": "neither",
- "Kuusi mittaustulosta aika-akselilla: suurin ja pienin tulos rajaavat vaihteluvälin, keskiarvo on keskellä ja virhearvio on vaihteluvälin puolikas.": "Six results on a time axis: the largest and smallest bound the range, the mean is in the middle and the error estimate is half the range.",
  "vaihteluväli": "range",
  "Sama 0,5 mm:n epävarmuus on 0,05 % metrin mittauksessa ja 50 % millimetrin paksuisen langan mittauksessa. Ei mittakaavassa.": "The same 0.5 mm uncertainty is 0.05 % when measuring a metre and 50 % when measuring a wire one millimetre thick. Not to scale.",
  "paksuus ": "thickness ",
@@ -31,5 +30,6 @@
  "toistettava,": "repeatable,",
  "ei oikea": "not accurate",
  "oikea,": "accurate,",
- "ei toistettava": "not repeatable"
+ "ei toistettava": "not repeatable",
+ "Kuusi mittaustulosta lukusuoralla: suurin ja pienin tulos rajaavat vaihteluvälin, keskiarvo on keskellä ja virhearvio on vaihteluvälin puolikas.": "Six results on a number line: the largest and smallest bound the range, the mean is in the middle and the error estimate is half the range."
 }

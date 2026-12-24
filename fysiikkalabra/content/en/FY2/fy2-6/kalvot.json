@@ -21,7 +21,7 @@
   {
    "type": "pohdi",
    "id": "miksi",
-   "title": "Why are many different kinds of power station needed?",
+   "cols": "wide", "title": "Why are many different kinds of power station needed?",
    "left": [
     {
      "p": "At eight o'clock on a freezing morning a lot of electricity is used.",
@@ -37,8 +37,7 @@
    "right": [
     {
      "fig": "fy2-6/hero",
-     "f": false,
-     "crop": "420 0 520 450"
+     "f": false
     }
    ]
   },

@@ -19,7 +19,7 @@
   {
    "type": "pohdi",
    "id": "miksi",
-   "title": "Miksi sähkön tuotantotapa ratkaisee?",
+   "cols": "wide", "title": "Miksi sähkön tuotantotapa ratkaisee?",
    "left": [
     {
      "p": "Pistorasiasta tulee aina samanlaista sähköä.",
@@ -32,8 +32,7 @@
    "right": [
     {
      "fig": "fy2-8/hero",
-     "f": false,
-     "crop": "0 20 580 540"
+     "f": false
     }
    ]
   },

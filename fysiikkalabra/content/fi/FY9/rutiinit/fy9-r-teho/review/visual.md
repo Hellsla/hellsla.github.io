@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bd82981037e47e18
+CONTENT-HASH: b3b633c3c4be4f73
+Round: 1
 
 ## Blocking
-- (none)
+None.
 
 ## Polish
-- [Minor] Pre-existing: a full stop or ", joten" drops to its own line after a display formula in the solution; earlier polish points stay optional.
+None.
 
 ## Checked
-- Delta: "joulina" corrected to "jouleina" in fi and fi-easy (git diff against origin/main); en unchanged.
-- Card rendered at 360 px, fi and fi-easy, from a scratch harness of rutiini_sivu (templates are unpublished while this review is stale): the step "Ei tarvita: energia on jouleina ja aika sekunteina" seen in the solution of both languages. Correct Finnish, KaTeX renders, no horizontal overflow.
-- en was not rendered (no change).
+- Captures fi, en, fi-easy for fy9-r-teho (360 px phone, 2x, solution open, first random task); made with the page's own player and styles, without the site top bar. No clipping, horizontal overflow or broken formulas seen.
+- Motor sentence rendered in fi-easy; fi and en motor wording checked in the diff. 9,72 W, 1.35 kW and 90,3 W are right.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 5 · accessibility 5

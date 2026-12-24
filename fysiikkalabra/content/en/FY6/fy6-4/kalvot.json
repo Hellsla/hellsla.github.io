@@ -77,7 +77,7 @@
   {
    "type": "kokeile",
    "id": "koe1",
-   "title": "In series: change only the resistor R₂",
+   "title": "In series: change only the resistor $R_2$",
    "poster": "kalvo/series-q",
    "notes": "At the start in series, $6.0\\,\\text{V}$, $R_1 = 100\\,\\Omega$ and $R_2 = 50\\,\\Omega$. Change $R_2$: $100\\,\\Omega$ and $200\\,\\Omega$. Ask before each: is the current the same in both resistors, and what is the sum of the voltages?"
   },
@@ -119,14 +119,14 @@
   {
    "type": "kokeile",
    "id": "sim-rinnan", "start": {"Connection": "rinnan", "Resistor R2": 100},
-   "title": "In parallel: does I₁ change when R₂ changes?",
+   "title": "In parallel: does $I_1$ change when $R_2$ changes?",
    "poster": "kalvo/par-q",
    "notes": "Choose the connection in parallel and $R_2 = 100\\,\\Omega$. Then try $200\\,\\Omega$ and $50\\,\\Omega$. Follow $I_1$, $I$ and $R$. The next slide collects the model's values."
   },
   {
    "type": "tilanne",
    "id": "koe2",
-   "title": "In parallel: only R₂ changes",
+   "title": "In parallel: only $R_2$ changes",
    "cols": "c64",
    "left": [
     {
@@ -295,7 +295,7 @@
   {
    "type": "tilanne",
    "id": "kuvaaja",
-   "title": "Resistor R₂ changes, R₁ = 100 Ω",
+   "title": "Resistor $R_2$ changes, $R_1 = 100\\,\\Omega$",
    "cols": "c46",
    "left": [
     {

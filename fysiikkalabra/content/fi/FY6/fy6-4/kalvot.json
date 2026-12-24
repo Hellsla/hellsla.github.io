@@ -77,7 +77,7 @@
   {
    "type": "kokeile",
    "id": "koe1",
-   "title": "Sarjassa: muuta vain vastusta R₂",
+   "title": "Sarjassa: muuta vain vastusta $R_2$",
    "poster": "kalvo/series-q",
    "notes": "Alussa sarja, $6{,}0\\,\\text{V}$, $R_1 = 100\\,\\Omega$ ja $R_2 = 50\\,\\Omega$. Vaihda $R_2$: $100\\,\\Omega$ ja $200\\,\\Omega$. Kysy ennen jokaista: onko virta sama kummassakin vastuksessa, ja mikä on jännitteiden summa?"
   },
@@ -119,14 +119,14 @@
   {
    "type": "kokeile",
    "id": "sim-rinnan", "start": {"Kytkentä": "rinnan", "Vastus R2": 100},
-   "title": "Kytke rinnan: muuttuuko I₁, kun R₂ muuttuu?",
+   "title": "Kytke rinnan: muuttuuko $I_1$, kun $R_2$ muuttuu?",
    "poster": "kalvo/par-q",
    "notes": "Valitse kytkentä rinnan ja $R_2 = 100\\,\\Omega$. Kokeile sitten $200\\,\\Omega$ ja $50\\,\\Omega$. Seuraa $I_1$, $I$ ja $R$. Seuraava kalvo kokoaa mallin arvot."
   },
   {
    "type": "tilanne",
    "id": "koe2",
-   "title": "Rinnan: vain R₂ muuttuu",
+   "title": "Rinnan: vain $R_2$ muuttuu",
    "cols": "c64",
    "left": [
     {
@@ -295,7 +295,7 @@
   {
    "type": "tilanne",
    "id": "kuvaaja",
-   "title": "Vastus R₂ muuttuu, R₁ = 100 Ω",
+   "title": "Vastus $R_2$ muuttuu, $R_1 = 100\\,\\Omega$",
    "cols": "c46",
    "left": [
     {

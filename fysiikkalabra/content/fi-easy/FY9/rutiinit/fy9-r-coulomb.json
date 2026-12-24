@@ -37,7 +37,7 @@
   "co-metri": {
    "tilanne": {
     "vaunut": "Pöydällä on kaksi varattua generaattorin palloa. Varaukset ovat ${{q1}}\\,\\mu\\text{C}$ ja ${{q2}}\\,\\mu\\text{C}$. Ne ovat samanmerkkiset. Keskipisteiden etäisyys on ${{r}}\\,\\text{m}$. Coulombin vakio on $k={{k}}\\cdot10^{9}\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$.",
-    "ilmassa": "Kaksi varattua metallikuulaa roikkuu eristävissä langoissa. Varaukset ovat ${{q1}}\\,\\mu\\text{C}$ ja ${{q2}}\\,\\mu\\text{C}$. Ne ovat samanmerkkiset. Keskipisteiden etäisyys on ${{r}}\\,\\text{m}$. Coulombin vakio on $k={{k}}\\cdot10^{9}\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$."
+    "ilmassa": "Kaksi varattua onttoa metallipalloa roikkuu eristävissä langoissa. Varaukset ovat ${{q1}}\\,\\mu\\text{C}$ ja ${{q2}}\\,\\mu\\text{C}$. Ne ovat samanmerkkiset. Keskipisteiden etäisyys on ${{r}}\\,\\text{m}$. Coulombin vakio on $k={{k}}\\cdot10^{9}\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$."
    },
    "kysymys": "Laske, kuinka suuri sähköinen voima varausten välillä on.",
    "ratkaisu": [

@@ -19,7 +19,7 @@
   {
    "type": "pohdi",
    "id": "miksi",
-   "title": "Why does it matter how electricity is produced?",
+   "cols": "wide", "title": "Why does it matter how electricity is produced?",
    "left": [
     {
      "p": "The electricity from the socket is always the same.",
@@ -32,8 +32,7 @@
    "right": [
     {
      "fig": "fy2-8/hero",
-     "f": false,
-     "crop": "0 20 580 540"
+     "f": false
     }
    ]
   },

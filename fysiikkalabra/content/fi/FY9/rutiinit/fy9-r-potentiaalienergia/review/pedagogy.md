@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2c66fea509fa52c0
+CONTENT-HASH: 163b14eb9cbb4906
+Round: 2
 
 ## Blocking
-- Ei ole.
+- None.
 
 ## Polish
-- Järkevyys-rivi palauttaa usein annetun arvon (kehäpäätelmä); suuruusluokkavertailu opettaisi enemmän.
-- fi-easy: otsikko "Onko järkevä?" on korjattu (yksi välimerkki), \text{cm}^{3} ja "watteina" korjattu mekaanisesti.
+- None.
 
 ## Checked
-- Delta (git diff origin/main, fi ja fi-easy): vain "joulina" -> "jouleina" ratkaisuaskelissa tai virhepalautteissa. Muoto on oikea.
-- Taito, arvoalueet, askelrakenne ja palautteen sisältö ennallaan.
+- Diff in fi, en, fi-easy: "less than 20 J" is true for every `ep-g-cm` range (maximum about 17.6 J); the round 1 point is resolved.

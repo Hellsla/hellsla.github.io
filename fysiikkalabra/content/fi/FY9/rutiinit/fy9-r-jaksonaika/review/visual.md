@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c3e414218ad8df24
+CONTENT-HASH: 4c1ce61f2874d969
+Round: 1
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] Round 1 Polish items remain as noted in the earlier report.
+- [Minor] fi capture (spring weight) — mixes "värähdys" and "heilahdus" — use "värähdys" throughout that variant.
 
 ## Checked
-- Round 2 delta: text changes limited to fi-easy heading "Onko järkevä?" (verified by grep, no stray period) and the mechanical fixes; no new problem seen. Not rendered. Hash at start and end the same.
+- Captures fi, en, fi-easy for fy9-r-jaksonaika (360 px phone, 2x, solution open, first random task); made with the page's own player and styles, without the site top bar. No clipping, horizontal overflow or broken formulas seen.
+- Only value ranges changed (rutiini JSON). fi, en and fi-easy show correct numbers and clean layout.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 5

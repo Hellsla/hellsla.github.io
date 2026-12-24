@@ -50,7 +50,7 @@
     "**Conversions.** The mass is in grams and the height in centimetres: $1\\,\\text{g}=0.001\\,\\text{kg}$ and $1\\,\\text{cm}=0.01\\,\\text{m}$, so $m={{m}}\\cdot0.001\\,\\text{kg}$ and $h={{h}}\\cdot0.01\\,\\text{m}$.",
     "**Substitution.** $\\begin{aligned}E_\\text{p}&={{m}}\\cdot0.001\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\\\&\\cdot{{h}}\\cdot0.01\\,\\text{m}\\end{aligned}$",
     "**Answer.** $E_\\text{p}={{a}}\\,\\text{J}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: for a mass of about ${{m}}\\,\\text{g}$ at a height of about ${{h}}\\,\\text{cm}$ the potential energy is ${{a}}\\,\\text{J}$. The energy of a small object is of the order of a joule."
+    "**Reasonableness.** Check: for a mass of about ${{m}}\\,\\text{g}$ at a height of about ${{h}}\\,\\text{cm}$ the potential energy is ${{a}}\\,\\text{J}$. At these heights the potential energy of a small object is less than $20\\,\\text{J}$."
    ]
   }
  },

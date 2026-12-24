@@ -5,7 +5,7 @@
   "teho-w": {
    "tilanne": {
     "lamppu": "LED-lamppu muuttaa sähköenergiaa valoksi ja sisäenergiaksi. Aikana ${{t}}\\,\\text{s}$ energiaa muuttuu ${{E}}\\,\\text{J}$.",
-    "moottori": "Pieni sähkömoottori tekee työtä ${{E}}\\,\\text{J}$ ajassa ${{t}}\\,\\text{s}$.",
+    "moottori": "Sähkömoottori tekee työtä ${{E}}\\,\\text{J}$ ajassa ${{t}}\\,\\text{s}$.",
     "laturi": "Puhelimen laturi siirtää akkuun sähköenergiaa ${{E}}\\,\\text{J}$ ajassa ${{t}}\\,\\text{s}$."
    },
    "kysymys": "Laske teho yksikössä $\\text{W}$.",

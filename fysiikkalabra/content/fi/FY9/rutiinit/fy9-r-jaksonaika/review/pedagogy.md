@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c3e414218ad8df24
+CONTENT-HASH: 4c1ce61f2874d969
+Round: 1
 
 ## Blocking
-None.
+- None.
 
 ## Polish
-- Järkevyys-rivi 10 T ≈ t on kehäpäätelmä; suuruusluokkaperustelu opettaisi enemmän.
+- None.
 
 ## Checked
-Kierros 2: ei Blocking-kohtia aiemmin; hash vaihtunut vain mekaanisten muutosten takia ("Onko järkevä?", yksikkömuoto); muutokset luettu, ei uusia ongelmia. Aiempi fi-easy-selitys "merkitsevää numeroa" ennallaan. Hash alussa ja lopussa sama.
+- Diff: swing 25-32 s for ten swings (T 2,5-3,2 s) is believable; test value updated to 3,20.
+- Unchanged fi texts and error feedback still fit the new range.

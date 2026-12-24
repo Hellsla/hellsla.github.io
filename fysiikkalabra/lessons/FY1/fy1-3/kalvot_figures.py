@@ -39,19 +39,19 @@ def errors():
 
 
 def range_():
-    f = Fig("kal-range", 420, "Kuusi mittaustulosta aika-akselilla: suurin ja pienin tulos rajaavat vaihteluvälin, keskiarvo on keskellä ja virhearvio on vaihteluvälin puolikas.", size=34)
+    f = Fig("kal-range", 420, "Kuusi mittaustulosta lukusuoralla: suurin ja pienin tulos rajaavat vaihteluvälin, keskiarvo on keskellä ja virhearvio on vaihteluvälin puolikas.", size=34)
     f.arrow(20, 250, 580, 250, INK, 3, 16)
     xs = (100, 200, 250, 360, 390, 500)
     for x in xs: f.circle(x, 250, 11, COLD, WHITE, 2)
     mean = sum(xs) / 6
     f.line(mean, 180, mean, 280, GOOD, 4)
-    f.tex(mean, 150, r"\bar{t}", "middle", GOOD, 38, 60)
-    f.tex(100, 205, r"t_\text{min}", "middle", INK, 34, 100)
-    f.tex(500, 205, r"t_\text{max}", "middle", INK, 34, 100)
+    f.tex(mean, 150, r"\bar{x}", "middle", GOOD, 38, 60)
+    f.tex(100, 205, r"x_\text{min}", "middle", INK, 34, 100)
+    f.tex(500, 205, r"x_\text{max}", "middle", INK, 34, 100)
     f.line(100, 320, 500, 320, MUTED, 3); f.line(100, 306, 100, 334, MUTED, 3); f.line(500, 306, 500, 334, MUTED, 3)
     f.tex(300, 366, r"\text{vaihteluväli}", "middle", INK, 34, 300)
     f.line(mean, 90, 500, 90, HEAT, 4); f.line(mean, 76, mean, 104, HEAT, 4); f.line(500, 76, 500, 104, HEAT, 4)
-    f.tex((mean + 500) / 2, 50, r"\Delta t", "middle", HEAT, 38, 100)
+    f.tex((mean + 500) / 2, 50, r"\Delta x", "middle", HEAT, 38, 100)
     return f.svg()
 
 

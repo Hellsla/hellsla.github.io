@@ -208,6 +208,7 @@ def unlisted():
         out = pathlib.Path(tmp)
         index = (out / "kalvot/index.html").read_text()
         check("the list is noindex", '<meta name="robots" content="noindex">' in index)
+        check("every course of the list is named, the local course FY9 too", not re.search(r'<section id="FY\d+"><h2>FY\d+</h2>', index) and "<h2>FY9 · Fysiikan ylioppilaskertaus</h2>" in index)
         for p in ok.sources():
             check(f"the list links {p.parent.name}", f'href="{p.parent.name}.html"' in index)
         (out / "index.html").write_text("<!doctype html><title>x</title><body>x</body>")
@@ -489,6 +490,21 @@ def parallel(paths, shots, jobs):
             for l in warn + bad: print(l)
 
 
+def links(b, url, lid, deck, lang):
+    """The control row's two links (work queue 106.3): the list of decks and the chapter's own lesson page, in
+    presentation and reading mode, at both sizes; full screen hides the whole row, and the slide itself has neither."""
+    lesson = f"../{'en/' if lang == 'en' else ''}{deck}.html"
+    for size in ({"width": 1600, "height": 900}, {"width": 390, "height": 844}):
+        for mode in ("", "?tila=lue"):
+            pg = b.new_page(viewport=size, reduced_motion="reduce"); pg.goto(url + mode); pg.wait_for_function("window.kalvot")
+            got = pg.evaluate("[...document.querySelectorAll('.bar a.kv-link')].map(a => [a.getAttribute('href'), a.textContent, a.getClientRects().length > 0])")
+            where = f"{lid} {size['width']} px{mode}"
+            check(f"{where}: the bar links the list of decks and the lesson", [x[0] for x in got] == ["index.html", lesson] and all(x[1] and x[2] for x in got), got)
+            check(f"{where}: no link to them inside a slide", pg.evaluate("!document.querySelector('.stage a.kv-link')"))
+            check(f"{where}: the bar with the links stays in the window's width", pg.evaluate("document.scrollingElement.scrollWidth <= innerWidth + 1"))
+            pg.close()
+
+
 def browser(paths, shots, template=True):
     from playwright.sync_api import sync_playwright
     with tempfile.TemporaryDirectory() as tmp:
@@ -562,6 +578,7 @@ def browser(paths, shots, template=True):
                 check(f"{lid}: no sideways scroll on a phone", not wide, wide)
                 ph.close()
                 modes(b, url, lid)
+                links(b, url, lid, p.parent.name, lang)
             if template: extras(b, tmp, f"http://127.0.0.1:{srv.server_address[1]}/kalvot/", shots)
             b.close()
         srv.shutdown()

@@ -9,6 +9,7 @@
    slide under the slide (a panel; presenting mode); in reading mode the note is shown in the slide as its explanation. A deck without the attribute is as before.
    data-kalvot="notes window" (the lesson slides, work queue 105): the class never sees a note. N opens the presenter's own window (the note, the slide's and the
    next slide's title; it follows the deck and its keys move the deck); no panel and no explanation in reading mode. A blocked window gets one short line.
+   data-kv-index / data-kv-lesson on <html>: links to the list of decks and the lesson page in the control row.
    Two languages: a deck that has <l-t lang> (or .L[lang]) pairs gets a language button. The page opens in its own
    language (<html lang>) unless the address says ?lang=fi or ?lang=en; kalvot.css hides the other language.
    Addresses (work queue 87.4): #agentti is a slide by its id, #agentti/3 the slide with three steps shown, #7 and #7.3 (the old number form) still work; the address is
@@ -25,8 +26,8 @@
   var two = !!document.querySelector('l-t,.L[lang]');
   var q = /[?&]lang=(fi|en)(&|$)/.exec(location.search); if (two && q) lang = q[1];
   q = !!q;
-  var TT = { en: { prev: 'Previous', next: 'Next', fs: 'Full screen', slide: 'Slide', of: 'of', role: 'slide', other: 'Suomeksi', read: 'Read', present: 'Present', toc: 'Contents', notes: 'Notes', expl: 'Explanation', blocked: 'The browser blocked the window. Allow pop-ups and press N.' },
-             fi: { prev: 'Edellinen', next: 'Seuraava', fs: 'Koko näyttö', slide: 'Dia', of: '/', role: 'dia', other: 'In English', read: 'Lue', present: 'Esitä', toc: 'Sisällys', notes: 'Muistiinpanot', expl: 'Selitys', blocked: 'Selain esti ikkunan. Salli ponnahdusikkunat ja paina N.' } };
+  var TT = { en: { prev: 'Previous', next: 'Next', fs: 'Full screen', slide: 'Slide', of: 'of', role: 'slide', other: 'Suomeksi', read: 'Read', present: 'Present', toc: 'Contents', notes: 'Notes', expl: 'Explanation', blocked: 'The browser blocked the window. Allow pop-ups and press N.', decks: 'All slides', lesson: 'Lesson' },
+             fi: { prev: 'Edellinen', next: 'Seuraava', fs: 'Koko näyttö', slide: 'Dia', of: '/', role: 'dia', other: 'In English', read: 'Lue', present: 'Esitä', toc: 'Sisällys', notes: 'Muistiinpanot', expl: 'Selitys', blocked: 'Selain esti ikkunan. Salli ponnahdusikkunat ja paina N.', decks: 'Kaikki kalvot', lesson: 'Oppitunti' } };
   var T = TT[lang];
 
   // the steps of a slide, in order; elements with the same data-f form one step
@@ -63,6 +64,10 @@
   if (two) bar.appendChild(bLang);
   bar.appendChild(bMode);
   if (wrap.requestFullscreen) bar.appendChild(bFs);
+  // opt-in links of a deck (data-kv-index: the list of decks, data-kv-lesson: the deck's own lesson page); full screen hides the row
+  var links = [['data-kv-index', 'decks'], ['data-kv-lesson', 'lesson']].filter(function (l) { return root.getAttribute(l[0]); }).map(function (l) {
+    var a = document.createElement('a'); a.className = 'kv-link'; a.href = root.getAttribute(l[0]); a.textContent = T[l[1]]; bar.appendChild(a); return a;
+  });
   if (useNotes && !winNotes) wrap.appendChild(panel);
   wrap.appendChild(bar);
   // the note of the slide on show goes into the panel (a copy: the language pairs inside it follow <html lang>)

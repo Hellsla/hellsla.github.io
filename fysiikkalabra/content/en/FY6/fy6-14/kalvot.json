@@ -116,7 +116,7 @@
    "type": "pohdi",
    "id": "kynnys",
    "title": "Silicon diode at 0.30 V. Does a significant current flow?",
-   "cols": "c64",
+   "cols": "c64 readfull",
    "left": [
     {
      "fig": "kalvo/curves",
