@@ -1,23 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 5ba9c840c98e91de
+CONTENT-HASH: d42e84278cd9d17e
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json:411 (exp-1/exp-2 intro, `johtopaatos` criteria, `model`) — "tasanne" and "vakio-osa" are used but the lesson text only says "vaakasuora osa" — use one term, "vaakasuora osa", everywhere (e.g. "Kerroin, että vaakasuora osa pysyi $100\,{}^\circ\text{C}$:ssa tehosta riippumatta.").
-- inquiry.json:287 (hook) — "Mutta nouseeko se tasaisesti koko ajan, kunnes kattila on tyhjä?" already hints at the answer. Neutral wording: "Miten lämpömittarin lukema muuttuu, kunnes kattila on tyhjä?"
-- sim readout (sim.js, captures #2, #5) — the durations "sm/P = 167 s" and "rm/P = 1130 s" and the graph labels show on the first screen of Tutki, before any run. This is not premature (the predictions are already committed), but the experiments mainly read back $Q=sm$, $Q=rm$ (the durations are table values divided by P). Only the plateau temperature emerges from the run. Consider hiding the labels until *Lämmitä* has been pressed, or say it in `exp-1` intro: "Tämä koe tarkistaa vain, että malli laskee johdonmukaisesti; mittaus on esimerkissä."
-- inquiry.json:386 (pred-3) — the key explanation prediction cannot be refuted by exp-2 (feedback admits this, which is honest). Say in `exp-2` intro that the experiment cannot choose between the explanations and that the exercises and the example give the evidence, so that the student does not expect it.
-- lesson.md:263 (scene figure, lake freezing) — it sits after Tiivistelmä and teaches nothing; place it with the freezing text or drop it.
+- content/fi-easy/FY3/fy3-7/inquiry.json:310 — the new sentence "Häviöitä ei ole, joten kaikki kuumentimen energia kuluu höyrystämiseen" repeats the sentence before it — "Häviöitä ei ole, joten tämä on kuumentimen koko energia. Teho on energia jaettuna ajalla."
+- content/fi-easy/FY3/fy3-7/inquiry.json:400 — the no-losses justification now follows the step it justifies ("all the heater's energy goes to vaporisation") — state no losses first, then that all of Pt vaporises water.
+- content/fi-easy/FY3/fy3-7/inquiry.json (check-c2) — still open: repeats pred-1 and the theory stop question — test transfer instead, e.g. power lowered while boiling continues.
+- content/fi-easy/FY3/fy3-7/inquiry.json:400 (check-2 solution) — still open: "Vesi vei lämpenemiseen vain 2,0 min" — "Veden lämpeneminen vei vain 2,0 min".
 
 ## Checked
-- Learning path: hook, retrieval (fy3-6, Q = Pt), three predictions, sim, two single-variable experiments, theory, example, exercises, checks, exit; opening question answered in `johtopaatos`, `reflect` and Bea's explanation; goals "olomuodon muutokset, mikromalli, r-määritys" covered. Saturated vapour, dew point stay qualitative (scope addition).
-- Predictions: pred-1 and pred-2 are refutable by the experiments (temperature emerges from the run, durations from the model); each wrong option's feedback names its misconception; model values are called model values.
-- Variable control: exp-1 locks m, varies P; exp-2 locks P, varies m; `min` 2.
-- Misconceptions: "energy leaks", "thermometer lag", "molecules split or grow" are real and repaired by feedback with the particle model.
-- Example: seven stages, units, significance, sanity check with the table value, invented data labelled as such.
-- Numbers verified: 334/419 about 0.8 (80 °C), r/s = 6.8, 264 J and 2.5 kJ per gram, 188 W, 0.597 kg.
-- Figures: hero, micro-model, phase diagram, heating curve legible at 390 px; the option graphs are simple and unlabelled by colour alone; sim fits at 390 px with readout under it.
-- Workload: pred-2, pred-3 reflection, error spotting, transfer and check 4 are optional; core path fits one lesson.
-- Finnish: no blocking errors; reading level fits; case endings after number+unit correct.
-- Exercises not judged (reviewed apart).
+- Read: the delta packet (diff and previous report) and a grep of the changed lines; not the whole lesson.
+- Diff: the two solution principles replace "energy is conserved because there are no losses" with "no losses, so the energy goes to vaporisation/the water"; the causal direction is now right and a student can follow both.
+- No answer, number, option or feedback changed.
+- Captures and figure source not opened (wording-only diff); the figure-label finding from earlier was not re-checked. Simulation not run.

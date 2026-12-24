@@ -46,7 +46,7 @@
 **Formula:** $$\begin{aligned} k &= \dfrac{d_\text{larger}}{d_\text{smaller}} \\ &= \dfrac{d_\text{hair}}{d_\text{cell}} \end{aligned}$$
 **Conversions:** Not needed: both lengths are in metres, so the units cancel and $k$ is just a number.
 **Substitution:** $k = \dfrac{7.0\cdot10^{-5}\,\text{m}}{7.5\cdot10^{-6}\,\text{m}} = 9.33$
-**Answer:** $9.3$ times; two significant figures like the given measurements ($9.33$ also fits in the field).
+**Answer:** $9.3$ times; two significant figures like the given measurements ($9.33$ is also accepted in the answer box).
 **Reasonableness:** The orders of magnitude are $10^{-4}\,\text{m}$ and $10^{-5}\,\text{m}$, so the difference is one order of magnitude, that is, about tenfold. The result $9.3$ is close to ten, so it makes sense.
 
 ## fy1-1-L2-01
@@ -66,7 +66,7 @@
 **Formula:** $$\begin{aligned} s &= c\,t \\ t &= \dfrac{s}{c} \end{aligned}$$
 **Conversions:** One year is $3.156\cdot10^{7}\,\text{s}$, so the number of years is found by dividing the seconds by the seconds in one year: how many times a year fits in the time.
 **Substitution:** $t = \dfrac{4.0\cdot10^{16}\,\text{m}}{2.998\cdot10^{8}\,\text{m/s}} = 1.334\cdot10^{8}\,\text{s}$ and in years $$\begin{aligned} &1.334\cdot10^{8}\,\text{s} : 3.156\cdot10^{7}\,\text{s} \\ &= 4.23 \end{aligned}$$, so $t = 4.23\,\text{a}$
-**Answer:** $4.2\,\text{a}$, two significant figures like the distance $4.0\cdot10^{16}\,\text{m}$ ($4.23$ also fits in the field).
+**Answer:** $4.2\,\text{a}$, two significant figures like the distance $4.0\cdot10^{16}\,\text{m}$ ($4.23$ is also accepted in the answer box).
 **Reasonableness:** One light-year is $9.46\cdot10^{15}\,\text{m}$ and the distance is about $4$ light-years ($4.0\cdot10^{16} : 9.46\cdot10^{15}$ $\approx 4.2$), so the time is about $4$ years. The result agrees.
 
 ## fy1-1-L2-03
@@ -76,8 +76,8 @@
 **Formula:** $$\begin{aligned} s &= N\,h \\ N &= \dfrac{s}{h} \end{aligned}$$
 **Conversions:** The lengths are in the same unit, so the result is just a number. When given in millions, the $10^{6}$ is left out: $1\text{ million} = 10^{6}$.
 **Substitution:** $N = \dfrac{4.0\cdot10^{7}\,\text{m}}{1.7\,\text{m}} = \dfrac{4.0}{1.7}\cdot10^{7} = 2.35\cdot10^{7} = 23.5\cdot10^{6}$
-**Answer:** $24$ million people, that is $2.4\cdot10^{7}$, two significant figures like the given data ($23.5$ also fits in the field).
-**Reasonableness:** A person is about $10^{0}\,\text{m}$ and the circumference about $10^{7}\,\text{m}$, so the difference is seven orders of magnitude and the line has about $10^{7}$ people. The result $2.4\cdot10^{7}$, about 24 million, is of this order.
+**Answer:** $24$ million people, that is $2.4\cdot10^{7}$, two significant figures like the given data ($23.5$ is also accepted in the answer box).
+**Reasonableness:** If a person were $2\,\text{m}$ tall, $4.0\cdot10^{7}\,\text{m} : 2\,\text{m} = 2.0\cdot10^{7}$ people would fit in the line. The real height is a little smaller, so a few more people fit. The result $2.4\cdot10^{7}$ agrees with this.
 
 ## fy1-1-L2-04
 **Given:** the diameter of the Sun $d_\text{S} = 1.39\cdot10^{9}\,\text{m}$, the diameter of Earth $d_\text{E} = 1.27\cdot10^{7}\,\text{m}$; volume $V \propto d^{3}$
@@ -98,7 +98,7 @@ As solid spheres, fewer Earths would fit, because there would be empty space bet
 **Formula:** $$\begin{aligned} \dfrac{r_\text{model}}{r} &= \dfrac{d_\text{model}}{d_\text{E}} \\ r_\text{model} &= r\cdot\dfrac{d_\text{model}}{d_\text{E}} \\ &= d_\text{model}\cdot\dfrac{r}{d_\text{E}} \end{aligned}$$
 **Conversions:** $d_\text{model} = 1.0\,\text{cm} = 0.010\,\text{m}$, so that the result comes out in metres.
 **Substitution:** $r_\text{model} = 0.010\,\text{m}\cdot\dfrac{1.50\cdot10^{11}\,\text{m}}{1.27\cdot10^{7}\,\text{m}} = 0.010\,\text{m}\cdot1.18\cdot10^{4} = 118\,\text{m}$
-**Answer:** $120\,\text{m}$, that is $1.2\cdot10^{2}\,\text{m}$, two significant figures like the diameter $1.0\,\text{cm}$ ($118$ also fits in the field).
+**Answer:** $120\,\text{m}$, that is $1.2\cdot10^{2}\,\text{m}$, two significant figures like the diameter $1.0\,\text{cm}$ ($118$ is also accepted in the answer box).
 **Reasonableness:** The distance is about $10^{4}$ Earth diameters, so $10^{4}\cdot1\,\text{cm} = 10^{4}\,\text{cm} = 100\,\text{m}$. The result $118\,\text{m}$ is of this order: space is mostly empty.
 
 ## fy1-1-L3-02
@@ -118,7 +118,7 @@ As solid spheres, fewer Earths would fit, because there would be empty space bet
 **Formula:** $$\begin{aligned} M &= \dfrac{w_\text{v}}{d_\text{v}} \\ w_\text{c} &= M\,d_\text{c} \end{aligned}$$
 **Conversions:** $w_\text{v} = 5.0\,\text{cm} = 0.050\,\text{m}$, so that the lengths are in the same unit.
 **Substitution:** $M = \dfrac{0.050\,\text{m}}{1.0\cdot10^{-7}\,\text{m}} = 5.0\cdot10^{5}$ and $w_\text{c} = 5.0\cdot10^{5}\cdot7.5\cdot10^{-6}\,\text{m} = 3.75\,\text{m} = 375\,\text{cm}$
-**Answer:** $380\,\text{cm}$, that is $3.8\cdot10^{2}\,\text{cm}$, two significant figures like the given measurements ($375$ also fits in the field).
+**Answer:** $380\,\text{cm}$, that is $3.8\cdot10^{2}\,\text{cm}$, two significant figures like the given measurements ($375$ is also accepted in the answer box).
 **Reasonableness:** The red blood cell is about $75$ times the size of the virus ($7.5\cdot10^{-6} : 1.0\cdot10^{-7} = 75$), so in the picture it is also $75\cdot5.0\,\text{cm} = 375\,\text{cm}$. The result is the same, and the picture would be over three metres wide.
 
 ## fy1-1-L1-06
@@ -161,7 +161,7 @@ The ratio of the given orders of magnitude is exactly $10^{4}$, but it does not 
 **Formula:** $$\begin{aligned} \dfrac{r_\text{model,J}}{r_\text{model,N}} &= \dfrac{r_\text{Jupiter}}{r_\text{Neptune}} \\ r_\text{model,J} &= r_\text{model,N}\cdot\dfrac{r_\text{Jupiter}}{r_\text{Neptune}} \end{aligned}$$
 **Conversions:** $r_\text{model,N} = 2.0\,\text{m} = 2.0\cdot100\,\text{cm} = 200\,\text{cm}$. The astronomical units cancel from the ratio.
 **Substitution:** $r_\text{model,J} = 200\,\text{cm}\cdot\dfrac{5.20\,\text{AU}}{30.1\,\text{AU}} = 200\,\text{cm}\cdot0.1727 = 34.6\,\text{cm}$
-**Answer:** $35\,\text{cm}$, two significant figures like the length $2.0\,\text{m}$ of the model ($34.6$ also fits in the field). The planet closest to the point $1.0\,\text{m}$ is Uranus: the point $100\,\text{cm}$ corresponds to the real distance $$\begin{aligned} &100\,\text{cm} : 200\,\text{cm} \\ &\cdot30.1\,\text{AU} \\ &= 15.05\,\text{AU} \end{aligned}$$, which is closer to the value of Uranus, $19.2\,\text{AU}$ (difference $4.15\,\text{AU}$), than to the value of Saturn, $9.58\,\text{AU}$ (difference $5.47\,\text{AU}$).
+**Answer:** $35\,\text{cm}$, two significant figures like the length $2.0\,\text{m}$ of the model ($34.6$ is also accepted in the answer box). The planet closest to the point $1.0\,\text{m}$ is Uranus: the point $100\,\text{cm}$ corresponds to the real distance $$\begin{aligned} &100\,\text{cm} : 200\,\text{cm} \\ &\cdot30.1\,\text{AU} \\ &= 15.05\,\text{AU} \end{aligned}$$, which is closer to the value of Uranus, $19.2\,\text{AU}$ (difference $4.15\,\text{AU}$), than to the value of Saturn, $9.58\,\text{AU}$ (difference $5.47\,\text{AU}$).
 **Reasonableness:** Jupiter is about $5\,\text{AU}$ away and Neptune about $30\,\text{AU}$, so Jupiter is about a sixth of the distance of Neptune. A sixth of $200\,\text{cm}$ is about $33\,\text{cm}$, and the result $34.6\,\text{cm}$ is close to it. The Earth would be only about $6.6\,\text{cm}$ from the Sun in the model.
 
 ## fy1-1-L2-06
@@ -173,7 +173,7 @@ The ratio of the given orders of magnitude is exactly $10^{4}$, but it does not 
 **Substitution:** Human $1.7 < 3$, so $10^{0}\,\text{m}$. Earth $1.27 < 3$, so $10^{7}\,\text{m}$. Sun $1.39 < 3$, so $10^{9}\,\text{m}$. Milky Way $9.46 > 3$, so $10^{20+1} = 10^{21}\,\text{m}$. Thus $\text{steps} = 21 - 0 = 21$.
 **Answer:** $21$, that is, there are $21$ orders of magnitude between a human and the Milky Way; the number is an integer because the orders of magnitude are whole powers of ten.
 
-The order of magnitude of the Milky Way is $10^{21}\,\text{m}$ because the factor $9.46$ is closer to $10$ than to $1$: $9.46\cdot10^{20}\,\text{m}$ is closer to $10^{21}\,\text{m}$ than to $10^{20}\,\text{m}$.
+The order of magnitude of the Milky Way is $10^{21}\,\text{m}$ because the factor $9.46$ is greater than $3$.
 **Reasonableness:** The Milky Way is about $10^{21}\,\text{m}$ and a human about $1\,\text{m}$, so the ratio is $$\begin{aligned} &9.46\cdot10^{20}\,\text{m} : 1.7\,\text{m} \\ &\approx 5.6\cdot10^{20} \end{aligned}$$, that is, about $10^{21}$. This fits 21 steps.
 
 ## fy1-1-L2-07
@@ -191,7 +191,7 @@ The height of the stack is read from the fitted line at $N = 300$, not directly 
 
 When a value is read from the scale of an instrument, the uncertainty of the reading can in a simple case be estimated as half of the reading precision $0.5\,\text{mm}$, here about $0.25\,\text{mm}$.
 
-The height of the stack, $30.6\,\text{mm}$, is large compared with that, and the share of the reading is divided among $300$ sheets: $0.25\,\text{mm} : 300 \approx 0.001\,\text{mm}$ per sheet. This is only the share of the reading.
+The height of the stack, $30.6\,\text{mm}$, is large compared with that, and the reading uncertainty is divided among $300$ sheets: $0.25\,\text{mm} : 300 \approx 0.001\,\text{mm}$ per sheet. This is only the contribution of the reading uncertainty.
 
 The total uncertainty of the measurement is also affected by other sources of error, such as the stack pressed by hand and the scatter of the points of about $\pm0.3\,\text{mm}$, so the total uncertainty is larger and the answer is given with two significant figures.
 **Reasonableness:** A sheet of copy paper is, as is familiar, about $0.1\,\text{mm}$ thick, and a ream of $500$ sheets is $500\cdot0.10\,\text{mm} = 50\,\text{mm}$, about five centimetres thick.
@@ -203,7 +203,7 @@ The total uncertainty of the measurement is also affected by other sources of er
 **Formula:** $$\begin{aligned} V_\text{rain} &= h\,A \\ V_\text{drop} &= \dfrac{4}{3}\pi r^{3} \\ N &= \dfrac{V_\text{rain}}{V_\text{drop}} \end{aligned}$$
 **Conversions:** $h = 5.0\,\text{mm/h}\cdot(10 : 60)\,\text{h} = 0.833\,\text{mm} = 8.33\cdot10^{-4}\,\text{m}$ and $r = 2.0\,\text{mm} : 2 = 1.0\cdot10^{-3}\,\text{m}$.
 **Substitution:** $V_\text{rain} = 8.33\cdot10^{-4}\,\text{m}\cdot6.0\cdot10^{3}\,\text{m}^2 = 5.0\,\text{m}^3$ and $V_\text{drop} = \dfrac{4}{3}\pi\left(1.0\cdot10^{-3}\,\text{m}\right)^{3} = 4.19\cdot10^{-9}\,\text{m}^3$, so $N = \dfrac{5.0\,\text{m}^3}{4.19\cdot10^{-9}\,\text{m}^3} = 1.19\cdot10^{9}$
-**Answer:** about $1.2$ billion drops, two significant figures like the measured given values ($1.19$ fits in the field).
+**Answer:** about $1.2$ billion drops, two significant figures like the measured given values ($1.19$ is accepted in the answer box).
 
 The duration $10\,\text{min}$ is an exact, chosen time span, so it does not limit the precision. If the intensity of the rain, the duration or the area is $20\,\%$ too large, $N$ increases by $20\,\%$.
 
@@ -225,22 +225,22 @@ So the model and the observation agree as closely as the comparison allows, and 
 
 ## fy1-1-L1-09
 **Given:** distance of the Moon $3.84\cdot10^{8}\,\text{m}$, diameter of the Moon $3.47\cdot10^{6}\,\text{m}$, diameter of the Sun $1.39\cdot10^{9}\,\text{m}$; in an eclipse the Sun and the Moon look equally large.
-**Find:** the distance of the Earth from the Sun $d_\text{A}$, chosen from four options that differ in order of magnitude.
-**Principle:** An object looks equally large when its distance is as many times the distance of the Moon as its diameter is times the diameter of the Moon. In the eclipse assumed in the task the Sun and the Moon look approximately equally large, so the ratio of the distances is approximately the same as the ratio of the diameters.
-**Model answer:** The ratio of the diameters is $\dfrac{1.39\cdot10^{9}\,\text{m}}{3.47\cdot10^{6}\,\text{m}}\approx400$, so $$\begin{aligned} d_\text{A}&\approx400\cdot3.84\cdot10^{8}\,\text{m} \\ &\approx1.5\cdot10^{11}\,\text{m} \end{aligned}$$. This is the correct answer.
+**Find:** the distance of the Earth from the Sun $d_\text{S}$, chosen from four options that differ in order of magnitude.
+**Principle:** An object looks as large as the Moon when it is as many times farther away than the Moon as it is wider than the Moon. In the eclipse assumed in the task the Sun and the Moon look approximately equally large, so the ratio of the distances is approximately the same as the ratio of the diameters.
+**Model answer:** The ratio of the diameters is $\dfrac{1.39\cdot10^{9}\,\text{m}}{3.47\cdot10^{6}\,\text{m}}\approx400$, so $$\begin{aligned} d_\text{S}&\approx400\cdot3.84\cdot10^{8}\,\text{m} \\ &\approx1.5\cdot10^{11}\,\text{m} \end{aligned}$$. This is the correct answer.
 
 The value $1.5\cdot10^{8}\,\text{m}$ is less than half the distance of the Moon, so the Sun would be closer than the Moon. The value $1.5\cdot10^{9}\,\text{m}$ is only about $4$ times the distance of the Moon, and the value $1.5\cdot10^{13}\,\text{m}$ about $39\,000$ times; neither matches the factor $400$.
 **Reasonableness:** Light travels the distance $1.5\cdot10^{11}\,\text{m} : 3.0\cdot10^{8}\,\text{m/s} = 5.0\cdot10^{2}\,\text{s}$, that is about $8\,\text{min}$, which is the well-known travel time of sunlight.
 
 ## fy1-1-L1-10
-**Given:** from the table (MAFY table, Aurinkokunta) the Sun's mean radius $r_\text{A} = 695\,700\,\text{km}$ and the Earth's radius at the equator $r_\text{M} = 6\,378\,\text{km}$
+**Given:** from the table (MAFY table, Aurinkokunta) the Sun's mean radius $r_\text{S} = 695\,700\,\text{km}$ and the Earth's radius at the equator $r_\text{E} = 6\,378\,\text{km}$
 **Asked:** the ratio $k$ of the diameters of the Sun and the Earth
 **Principle:** The diameter of a sphere is twice its radius, $d = 2r$. The ratio of the sizes is the larger size divided by the smaller; when both are in the same unit, the units cancel.
-**Formula:** $$\begin{aligned} k &= \dfrac{d_\text{A}}{d_\text{M}} \\ &= \dfrac{2r_\text{A}}{2r_\text{M}} \\ &= \dfrac{r_\text{A}}{r_\text{M}} \end{aligned}$$
+**Formula:** $$\begin{aligned} k &= \dfrac{d_\text{S}}{d_\text{E}} \\ &= \dfrac{2r_\text{S}}{2r_\text{E}} \\ &= \dfrac{r_\text{S}}{r_\text{E}} \end{aligned}$$
 **Conversions:** Both radii are already in kilometres, so no conversions are needed; the factor $2$ cancels.
 **Substitution:** $k = \dfrac{695\,700\,\text{km}}{6\,378\,\text{km}} = 109.08$
-**Answer:** $k \approx 109$, three significant figures as in the table values. The values are from the MAFY table (Aurinkokunta); an answer within about $\pm 4\,\%$ is accepted.
-**Reasonableness:** The orders of magnitude are $10^{5}\,\text{km}$ and $10^{3}\,\text{km}$, so the ratio is about $10^{2}$. The result $109$ agrees, and the Sun is known to be about a hundred times wider than the Earth.
+**Answer:** $k \approx 109$, three significant figures are enough for this comparison. The values are from the MAFY table (Aurinkokunta); an answer within about $\pm 4\,\%$ is accepted.
+**Reasonableness:** The orders of magnitude are $10^{6}\,\text{km}$ and $10^{4}\,\text{km}$, so the ratio is about $10^{2}$. The result $109$ agrees, and the Sun is known to be about a hundred times wider than the Earth.
 
 ## fy1-1-L1-11
 **Asked:** the order of magnitude of the number $N$ of hydrogen atoms that fit side by side across the thickness of a hair.
@@ -251,4 +251,4 @@ The value $1.5\cdot10^{8}\,\text{m}$ is less than half the distance of the Moon,
 **Estimate in your head.** $N \approx 10^{-4}\,\text{m} : 10^{-10}\,\text{m} = 10^{6}$, about a million.
 **More exact calculation.** $N = \dfrac{7\cdot10^{-5}\,\text{m}}{1\cdot10^{-10}\,\text{m}} = 7\cdot10^{5}$. The factor $7$ is above $3$, so the order of magnitude is $10^{6}$.
 **Answer:** $10^{6}$.
-**Reasonableness:** With different assumptions (hair thickness $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, atom diameter $0.9\ldots1.1\cdot10^{-10}\,\text{m}$) the number is $4.5\cdot10^{5}\ldots1.1\cdot10^{6}$, always the same order of magnitude. The result fits: a hair is barely thin enough to see and an atom is about $7\cdot10^{5}$ times smaller than a hair, which rounds to six steps of powers of ten (from $10^{-4}$ to $10^{-10}$).
+**Reasonableness:** With different assumptions (hair thickness $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, atom diameter $0.9\ldots1.1\cdot10^{-10}\,\text{m}$) the number is $4.5\cdot10^{5}\ldots1.1\cdot10^{6}$, always the same order of magnitude. The result fits: a hair is barely thick enough to see and an atom is about $7\cdot10^{5}$ times smaller than a hair, which rounds to six steps of powers of ten (from $10^{-4}$ to $10^{-10}$).

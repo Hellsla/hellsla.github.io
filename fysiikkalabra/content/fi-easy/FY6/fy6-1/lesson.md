@@ -39,7 +39,7 @@ Kaikki aine koostuu atomeista. Atomeissa on positiivisesti varattuja protoneja j
 Aine, jossa varaukset pääsevät liikkumaan, on **johde**. Metalleissa osa elektroneista ei ole sidottu yhteen atomiin. Ne liikkuvat vapaasti metalli-ionien välissä. Niitä kutsutaan vapaiksi elektroneiksi. Siksi kupari, alumiini ja muut metallit johtavat hyvin sähköä. Aine, jossa varaukset eivät pääse liikkumaan, on **eriste**. Eristeitä ovat muovi, kumi, lasi ja kuiva puu. Sähköjohdossa on kuparinen johdin, jonka ympärillä on muovinen eristekuori. Eriste estää virtaa kulkemasta sinne, minne sen ei kuulu kulkea.
 
 ```pysahdy
-Sähkömies käyttää kumikäsineitä. Miksi kumi suojaa sähkövirralta?
+Sähkömies käyttää jännitetyöhön tehtyjä, ehjiä eristäviä käsineitä. Miksi niiden kumi suojaa sähkövirralta?
 ---
 Kumi on eriste. Sen varaukset eivät pääse liikkumaan. Siksi virta ei pääse käsineen läpi.
 ```
@@ -199,7 +199,7 @@ Kysytään lampun läpi kulkenutta varausta $Q$.
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan lukuarvot yksiköineen. Muista, että $1\,\text{A}\cdot\text{s} = 1\,\text{C}$:
+**Sijoitus.** Sijoitetaan lukuarvot yksikköineen. Muista, että $1\,\text{A}\cdot\text{s} = 1\,\text{C}$:
 ```latex
 \begin{aligned}
 Q &= I t \\

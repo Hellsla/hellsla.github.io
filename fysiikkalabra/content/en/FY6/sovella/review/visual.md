@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 62888764831fc4c0
+CONTENT-HASH: 4a8aafda5034fd42
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-- [Minor] tasks.json s1 text and solutions.md — "creep of the reading" is unusual and makes the sentence on drift velocity odd — "This slow change … is called drift of the reading. It is not the same thing as the drift velocity …".
-- [Minor] s1 — internal resistance is R_int here but R_s in the chapters and the example exam — use R_s.
-- [Minor] s1 graph at 360 px (model answer) — tick labels very small — a full-width figure on phones would help.
+- [Minor] sovella — internal resistance is $R_\text{int}$ here, but $R_\text{s}$ in chapters fy6-8, fy6-9 and the example exam — use one symbol, or say they are the same.
+- [Minor] solutions.md fy6-s1 d — the "The size of the creep" paragraph is about 160 words — break it after the definition of creep and drift velocity.
+- [Minor] solutions.md fy6-s1 b Answer (390 px) — first value boxed, then "And $R_\text{int} \approx 1.2\,\Omega$" — begin with words, e.g. "The source voltage is …".
+- [Minor] tasks.json fy6-s4 b — full stop missing before "Or: share" — add it.
+- [Minor] sovella — "rated voltage of the battery" — "nominal voltage of the battery".
 
 ## Checked
-- Delta (commit ca2e056400): own 360 px captures of preview en/FY6-sovella.html, all details open: s4 b rubric row (the earlier Major, now re-broken and fits), s1 d rubric row and accepted-answer text; overflow and KaTeX-error probe clean. Earlier findings on unchanged text kept.
+- Full review. Read line by line: sovella tasks.json strings, solutions.md, figure texts (en).
+- Own captures of preview/en/FY6-sovella.html, every hint, rubric and solution open: the whole page at 390 px in readable tiles (all 11), and at 1280 px as a scaled-down overview (layout only).
+- 390 and 1280 px: page width = viewport, no KaTeX errors, no raw TeX.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish n/a (English: 4) · accessibility 4

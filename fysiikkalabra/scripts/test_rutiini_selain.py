@@ -59,6 +59,7 @@ _tpl2 = [({"id": "fy2-r-teho", "luvut": ["fy2-%d" % i for i in range(1, 9)]}, No
 expect("101.1a: FY2 links from fy2-3, 2-4, 2-5, 2-7 and 2-8 only (B 531)", set(rutiini_sivu.lesson_links("FY2", _d2, _tpl2)) == {"fy2-3", "fy2-4", "fy2-5", "fy2-7", "fy2-8"})
 expect("101.1a: a template that is not on the page (not reviewed) gets no link", rutiini_sivu.lesson_links("FY2", {"cards": []}, _tpl2) == {} and rutiini_sivu.lesson_links("FY2", None, _tpl2) == {})
 key = rutiini_sivu.storage_key("FY1")
+expect("76.5-G: the routine page has one h1, for screen readers only", rutiini_sivu.page_body("FY9", {"cards": [], "t": {"title": "X", "clear": "Y"}}).count('<h1 class="visually-hidden">X</h1>') == 1)
 expect("the storage key", key == "ruukkilabra:fy1-rutiinit", key)
 pad = (ROOT / "templates" / "padstore.js").read_text(encoding="utf-8")
 expect("the whole-work file carries the key with the module's own (padstore.js KEY_RE, kaikki.js MODULE_ID)",
@@ -224,6 +225,23 @@ try:
             page.click(".rutiini-uusi")
         expect("T7 only in the variant that asks for it (and the other variant says Oikein)", got_note and got_none, (got_note, got_none))
         expect("no script error", not errors, errors)
+        ctx.close()
+
+        # two error values whose 2 % windows overlap: the nearer one gives the feedback, whatever the order of the list
+        d = json.loads(json.dumps(data["fi"]))
+        for v in d["cards"][0]["varianttia"]:
+            for row in v["rivit"]:
+                x = float(row[2]) * 2
+                row[4] = [["kerrottu", "%.4g" % x], ["ei-muunnosta", "%.4g" % (x * 1.015)]]
+        html = (site / "fi.html").read_text(encoding="utf-8")
+        start = html.index('<script id="rutiini-data" type="application/json">'); start = html.index(">", start) + 1
+        (site / "lahella.html").write_text(html[:start] + json.dumps(d, ensure_ascii=False).replace("</", "<\\/") + html[html.index("</script>", start):], encoding="utf-8")
+        ctx, page, errors = open_page("lahella")
+        x = float(info(page)["a"]) * 2
+        out = answer(page, fmt_in("%.4g" % (x * 1.015)))
+        expect("overlapping error values: the nearer one's feedback, though it is second in the list", out == TEXTS["fi"]["virheet"]["ei-muunnosta"], out)
+        out = answer(page, fmt_in("%.4g" % x))
+        expect("overlapping error values: the first one's own value still gets its feedback", out == TEXTS["fi"]["virheet"]["kerrottu"], out)
         ctx.close()
 
         # layout at 360 and 1280, solution open

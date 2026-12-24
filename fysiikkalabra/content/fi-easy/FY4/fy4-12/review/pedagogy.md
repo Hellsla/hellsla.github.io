@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: cbaaf8d75aec5ff0
+CONTENT-HASH: 8a16a3650b97c396
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- Case 5 (exp-3, optional) tells the student A is a bus and B a runner, but the sim draws a car and a cyclist. This was already so before the change. The text is clear, so it only confuses a little. A bus and runner sprite, or a plain note, would fix it.
-- At 390 px the velocity and acceleration arrows sit over the car body. They are readable now, with a white edge, and they carry labels in the legend, so this is not a problem.
+- content/fi-easy/FY4/fy4-12/inquiry.json:102 — "Nopeudet voi verrata heti" — "Nopeuksia voi verrata heti, kun hetki tunnetaan."
+- content/fi-easy/FY4/fy4-12/lesson.md:214 — paragraph over 120 words; split before "Niin kauan kuin auto on pyöräilijää hitaampi" (carried).
+- content/fi-easy/FY4/fy4-12/inquiry.json:280 — "juoksija ja bussi" lists B before A — "bussi ja juoksija" (also the case name; carried).
+- content/fi-easy/FY4/fy4-12/lesson.md:83 — in the figure "kaava" the label "lähtö" sits on the lines at the origin — move it clear of them.
 
 ## Checked
-Read the whole packet: course goals, slot, glossary terms, lesson.md (Ydinajatus, Kaava, Esimerkki in seven stages, Yleinen virhekäsitys, Tiivistelmä), and inquiry.json in full (hook, retrieval, the three predictions, the sim text, experiments 1 to 3, the "no meeting" interpret task, the conclusion, reflect, Etsi virhe, transfer, the three checks), the exit ticket (3 questions) and the sim-spec.
-Opened before and after captures (t3 at 390 px, t5 at 1280 px, and the before t5). The text, positions, labels, controls and values are the same. The new ground and lanes, the car, the cyclist, the white-edged arrows, the ruler markers, the graph glow and the rings make each thing easier to tell apart. Colour never works alone: lines have different markers (circle and square), arrows are labelled in the legend, and the meeting ring is black. The arrow's length and direction are still readable. The graph still draws only the visited moments, and the prediction is not given away before the student acts.
-Learning path, predictions (each wrong option repairs its misconception), experiments (they can refute the predictions, with locked parameters) and the exit ticket are unchanged and sound. Finnish is clear. I did not run the preview; I judged from captures.
+- Full lesson and inquiry text read: short sentences, terms explained (origo, etumatka, juuri); glossary use of kohtaaminen and ohitus is correct.
+- Path and predictions: each can be refuted by its experiment; no answer is shown before the student acts; the opening question is answered.
+- Staged example, one step per stage; exit ticket and checks test the core idea.
+- Finnish sim at 390 px: controls, readout and boxes legible, nothing clipped.
+- Sim behaviour driven on the en page only (same simulation code).
+- Captures read: contact sheet 1, the sim at 390 px and figure "kaava"; not every capture.

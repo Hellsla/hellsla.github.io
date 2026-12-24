@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4d564811745a6aec
+CONTENT-HASH: 099cfae485e31029
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Full review of lesson text, inquiry sequence and exit ticket: learning path fits the slot, predictions are committed before the evidence, experiments vary one thing, feedback repairs the misconception.
-- Changed figure "model" (source and internal resistance reordered to match the potential graph; the sentence on order is consistent): viewed in the fresh preview at 390 px; legible, colour not alone.
-- Page captures predate the change; unchanged figures and the simulation were not re-opened.
+- Delta packet read: previous report and diff; koe-1 to koe-3 and predictions compared in the Finnish inquiry.json.
+- Three decimals in the tables for I and U match the values quoted in hints, feedback and the model answer; the slope calculation stays followable.
+- No captures or simulation opened.

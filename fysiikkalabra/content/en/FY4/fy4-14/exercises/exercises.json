@@ -163,9 +163,9 @@
     {
       "id": "fy4-14-L2-01",
       "level": 2,
-      "text": "A shuttlecock whose mass is $5.10\\,\\text{g}$ falls at terminal velocity. What is the air resistance?",
-      "answer": 0.050031,
-      "unit": "N",
+      "text": "A shuttlecock whose mass is $5.10\\,\\text{g}$ is falling. At one moment the air resistance is $60.0\\,\\%$ of the weight of the shuttlecock. What is the acceleration of the shuttlecock at this moment?",
+      "answer": 3.92,
+      "unit": "m/s²",
       "tolerance": 0.02,
       "fbd": "equations"
     },
@@ -375,7 +375,12 @@
       "unit": "N",
       "tolerance": 0.05,
       "figure": "fy4-14/hyppy-vt-points",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 735.8, "feedback": "You calculated the weight. The skydiver is still speeding up, so the forces are not balanced."},
+        {"value": 112.5, "feedback": "This is the net force. Which two forces make it up, and which of them is the air resistance?"},
+        {"value": 848.2, "feedback": "Check the directions of the forces: air resistance opposes the motion, so it points upwards."}
+      ]
     }
   ],
   "level3": [
@@ -405,7 +410,13 @@
       "unit": "N",
       "tolerance": 0.05,
       "figure": "fy4-14/ex-tangentti",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 1.472, "feedback": "You calculated the weight. The ball's velocity is changing, so the air resistance does not yet equal the weight."},
+        {"value": 0.975, "feedback": "This is the net force. The net force consists of the weight and the air resistance: solve for the air resistance."},
+        {"value": 2.447, "feedback": "Check the directions of the forces: air resistance opposes the motion."},
+        {"value": 0.3465, "feedback": "The slope is calculated from the change in velocity. The tangent does not start at zero velocity."}
+      ]
     },
     {
       "id": "fy4-14-L3-04",

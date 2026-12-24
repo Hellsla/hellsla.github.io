@@ -99,7 +99,7 @@ def pinches():
     for x in (135, 275, 415):
         f.arrow(x, y0 - 82, x, y0 - 32, F_COL, 4, 14)
         f.arrow(x, y0 + 82, x, y0 + 32, F_COL, 4, 14)
-    f.tex(548, y0 - 52, r"\overline{B}", "start", color=B_COL)
+    f.tex(472, y0 - 52, r"\overline{B}", "start", color=B_COL)
     f.tex(423, y0 - 70, r"\overline{F}", "start", color=F_COL, bg=True)
     f.tex(14, 222, r"\text{theta-pinch}", "start")
     y1 = 310
@@ -108,7 +108,7 @@ def pinches():
     for k in range(10):
         x = 92 + k * 46
         f.add(f'<ellipse cx="{x}" cy="{y1}" rx="9" ry="56" fill="none" stroke="{I_COL}" stroke-width="5"/>')
-    f.arrow(196, y1 - 70, 236, y1 - 62, I_COL, 3, 12)
+    f.arrow(175, y1 + 4, 176, y1 + 30, I_COL, 5, 18)      # the current runs along the ring: down on the near side, B to the right
     f.tex(244, y1 - 82, r"I\ \text{around the tube}", "start", color=I_COL)
     f.arrow(180, y1, 420, y1, B_COL, 4, 16); f.tex(430, y1 + 2, r"\overline{B}", "start", color=B_COL, bg=True)
     for x in (207, 345):
@@ -120,8 +120,8 @@ def pinches():
 def icf():
     """Inertial confinement with indirect drive in four steps."""
     f = Fig("fy14cc-icf", 300, "Four panels in a row. One: laser beams, green, enter a small gold cylinder, the hohlraum, through "
-            "its two ends; a tiny fuel capsule sits in its centre. Two: the hot inner wall of the cylinder gives off X-rays, drawn "
-            "as orange wavy arrows towards the capsule. Three: the outer layer of the capsule boils away outward and pushes the "
+            "its two ends; a tiny fuel capsule sits in its centre. Two: the hot inner wall of the cylinder gives off X-rays, drawn as straight orange "
+            "lines between the wall and the capsule. Three: the outer layer of the capsule boils away outward and pushes the "
             "rest inward: red arrows point to the centre. Four: the compressed fuel in the centre ignites, a bright spot, before "
             "it can fly apart.")
     xs = [75, 225, 375, 525]
@@ -134,9 +134,11 @@ def icf():
         f.rect(x - 34, cy - 56, 68, 112, SAND_LIGHT, "#b08900", 3, 6)
         f.rect(x - 28, cy - 50, 56, 100, "#fff9db")
         f.circle(x, cy, 12, COLD_LIGHT, COLD, 2)
+    for sy in (-1, 1):                                   # the open ends of the hohlraum, where the beams enter
+        f.rect(xs[0] - 26, cy + sy * 53 - 6, 52, 12, "#fff9db")
     for dy in (-30, 30):
         for s in (-1, 1):
-            f.line(xs[0] + s * 66, cy - s * 0 + dy * 2.2, xs[0] + s * 20, cy + dy * 0.6, LASER, 3)
+            f.line(xs[0] + s * 34, cy + dy * 3.0, xs[0] - s * 27, cy + dy * 0.75, LASER, 3)
     for a in range(8):
         ang = 2 * math.pi * a / 8
         x0, y0 = xs[1] + 26 * math.cos(ang), cy + 44 * math.sin(ang)
@@ -171,7 +173,8 @@ def energy():
     for k, (name, e, col, val) in enumerate(rows):
         y = 54 + k * 56
         f.tex(x0 - 10, y, name, "end")
-        f.rect(x0, y - 16, max(6, X(e) - x0), 32, col, rx=2)
+        if e > 100: f.rect(x0, y - 16, X(e) - x0, 32, col, rx=2)
+        else: f.add(f'<rect x="{x0}" y="{y - 16}" width="{X(e) - x0:.2f}" height="32" fill="{col}"/>')   # exact: f.rect rounds to 0.5, and the ratio is 1.54
         if e > 100: f.tex(X(e) - 10, y, val, "end", color=WHITE)
         else: f.tex(X(e) + 10, y, val, "start", bg=True)
     return f.svg()

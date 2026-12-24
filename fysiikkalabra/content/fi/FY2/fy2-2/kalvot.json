@@ -1,0 +1,379 @@
+{
+ "title": "Energian muuntuminen ja yksikkö joule",
+ "calc": {
+  "banana_heat": "0.45*1000-110",
+  "cups": "4.4*1000/84",
+  "heat": "11.0-4.4"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY2 · luku 2",
+   "fig": "kalvo/title",
+   "keys": [
+    "Energia **muuntuu** ketjussa vaiheesta toiseen",
+    "Yksikkö **joule** ja etuliitteet",
+    "Energiat **samaan yksikköön** ennen laskua"
+   ],
+   "notes": "Kysy: mistä aamun pyöräilyn energia on peräisin?"
+  },
+  {
+   "type": "pohdi",
+   "id": "pyora",
+   "title": "Mistä pyöräilijän energia on lopulta peräisin?",
+   "left": [
+    {
+     "p": "Syöt aamulla kaurapuuron ja lähdet pyörällä kouluun. Renkaat lämpenevät, ja perillä jarrutat.",
+     "f": false
+    },
+    {
+     "p": "Piirrä vihkoon ketju: mistä energia tulee ja mihin se menee?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/breakfast",
+     "f": false
+    }
+   ],
+   "notes": "Kerää ketjuja ennen seuraavaa kalvoa.",
+   "cols": "c46"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ketju",
+   "title": "Energia muuntuu ketjussa",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Säteily** (Aurinko) → **kemiallinen** (kaura, puuro) → **liike** → jarrutus: **lämpöenergia**",
+     "f": false
+    },
+    {
+     "p": "Joka vaiheessa osa energiasta muuttuu lämpöenergiaksi, joka siirtyy lämpönä ympäristöön ja hajaantuu."
+    },
+    {
+     "p": "Energiaa ei katoa: ketjun alussa ja lopussa sitä on yhtä paljon."
+    },
+    {
+     "p": "Hajaantunutta lämpöenergiaa on vaikea hyödyntää, siksi energia tuntuu ”kuluvan loppuun”."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chain",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Kumpi sisältää enemmän kemiallista energiaa: litra bensiiniä vai päivän ruoka?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "**A:** päivän ruoka, koska sillä jaksaa koko päivän",
+     "f": false
+    },
+    {
+     "p": "**B:** litra bensiiniä, noin kolminkertaisesti",
+     "f": false
+    },
+    {
+     "p": "**C:** yhtä paljon",
+     "f": false
+    },
+    {
+     "p": "**Oikea on B:** litra bensiiniä on noin $32\\,\\text{MJ}$ ja päivän ruoka noin $10\\,\\text{MJ}$."
+    }
+   ],
+   "notes": "Jokainen valitsee ennen paljastusta.",
+   "cols": "c64",
+   "right": [
+    {
+     "fig": "kalvo/fuel"
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "joule",
+   "title": "Energian yksikkö joule",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Symboli $E$, yksikkö **joule**, $\\text{J}$.",
+     "f": false
+    },
+    {
+     "p": "$1\\,\\text{J}$ on pieni energia: noin $0{,}1\\,\\text{kg}$:n omenan nostaminen metrin verran."
+    },
+    {
+     "p": "Raketin polttoaineen kemiallinen energia muuttuu raketin liike-energiaksi, lämpöenergiaksi, valoksi ja ääneksi."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy2/artemis-i-launch.webp",
+     "alt": "Raketti nousee yöllä laukaisualustalta.",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "muistiinpano",
+   "id": "etuliitteet",
+   "title": "Kerrannaisyksiköt",
+   "left": [
+    {
+     "p": "Jokainen porras on **tuhatkertainen** edelliseen verrattuna.",
+     "f": false
+    },
+    {
+     "math": "1\\,\\text{kJ} = 1000\\,\\text{J}",
+     "main": true
+    },
+    {
+     "p": "Etuliite **korvataan sen arvolla**:"
+    },
+    {
+     "math": "2{,}5\\,\\text{kJ} = 2{,}5 \\cdot 1000\\,\\text{J} = 2500\\,\\text{J}"
+    },
+    {
+     "p": "Takaisin päin: $3000\\,\\text{J} = 3\\,\\text{kJ}$."
+    },
+    {
+     "p": "Laske yhteen vasta, kun energiat ovat **samassa yksikössä**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/steps",
+     "f": false
+    }
+   ],
+   "notes": "Väärä lasku: $1{,}5\\,\\text{MJ} + 300\\,\\text{kJ} = 301{,}5$. Etuliite on kerroin.",
+   "cols": "c46",
+   "pen": true
+  },
+  {
+   "type": "tilanne",
+   "id": "tikapuut",
+   "title": "Arjen energioiden tikapuut",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/ladder",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Jokainen pieni väli on **kymmenkertainen**."
+    },
+    {
+     "p": "Bensiinilitra (ei kuvassa) $32\\,\\text{MJ}$ ja päivän ruoka $10\\,\\text{MJ}$: suhde noin $3$."
+    }
+   ]
+  },
+  {
+   "type": "kokeile",
+   "id": "tikkaat",
+   "title": "Energian suuruusluokat: kiipeä tikkailla",
+   "poster": "kalvo/ladder",
+   "notes": "Etsi ensin päivän ruoka ja bensiinilitra: kuinka moninkertainen ero?"
+  },
+  {
+   "type": "ennusta",
+   "id": "aurinko",
+   "title": "Aurinko ja ihmiskunta",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Kuinka pitkän ajan ihmiskunnan koko energiankäyttö on yhtä suuri kuin **yhden tunnin** auringonsäteily Maahan?",
+     "f": false
+    },
+    {
+     "p": "**A:** noin tunnin",
+     "f": false
+    },
+    {
+     "p": "**B:** noin vuoden",
+     "f": false
+    },
+    {
+     "p": "**C:** noin tuhat vuotta",
+     "f": false
+    },
+    {
+     "p": "**Oikea on B:** tunnin auringonsäteily on noin $6{,}2 \\cdot 10^{20}\\,\\text{J}$, suunnilleen ihmiskunnan yhden vuoden käyttö."
+    }
+   ],
+   "cols": "c64",
+   "right": [
+    {
+     "fig": "kalvo/sun",
+     "f": false
+    }
+   ],
+   "notes": "Simulaatiossa: vertaa tunnin auringonsäteilyä ja ihmiskunnan vuoden käyttöä."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Banaani ja pyöräily",
+   "box": "Esimerkki 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Pyöräilijä syö banaanin, jonka kemiallinen energia on $0{,}45\\,\\text{MJ}$. Lihakset muuttavat siitä pyöräilyn liikkeeksi $110\\,\\text{kJ}$, ja loppu muuttuu lämpöenergiaksi.",
+     "f": false
+    },
+    {
+     "p": "Kuinka paljon energiaa muuttuu lämpöenergiaksi? Vastaa kilojouleina.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/banana",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Ratkaisu: banaani",
+   "box": "Ratkaisu 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$E_\\text{alussa} = 0{,}45\\,\\text{MJ} = 450\\,\\text{kJ}$, $\\ E_\\text{liike} = 110\\,\\text{kJ}$",
+     "f": false
+    },
+    {
+     "p": "**Periaate:** energia säilyy."
+    },
+    {
+     "math": "E_\\text{alussa} = E_\\text{liike} + E_\\text{lämpö}"
+    },
+    {
+     "math": "E_\\text{lämpö} = E_\\text{alussa} - E_\\text{liike}",
+     "main": true
+    },
+    {
+     "math": "E_\\text{lämpö} = 450\\,\\text{kJ} - 110\\,\\text{kJ} = {n:banana_heat:2}\\,\\text{kJ}",
+     "f": "v"
+    },
+    {
+     "answer": "Lämpöenergiaksi muuttuu ${n:banana_heat:2}\\,\\text{kJ}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/banana-end",
+     "f": false
+    }
+   ],
+   "notes": "Tarkkuus: kymmenen kilojoulen tarkkuus. Järkevyys: $110 + 340 = 450\\,\\text{kJ}$, keho lämpenee pyöräillessä.",
+   "pen": true
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "Retkikeitin",
+   "box": "Esimerkki 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Retkikeittimen kaasupullossa on energiaa $11{,}0\\,\\text{MJ}$. Siitä siirtyy veteen $4{,}4\\,\\text{MJ}$ ja loppu lämmittää ympäristöä. Yhden kupillisen kuumentamiseen tarvitaan $84\\,\\text{kJ}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka monta kupillista vettä pullolla saadaan kuumaksi?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka paljon energiaa muuttuu ympäristön lämpöenergiaksi?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stove",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Ratkaisu: retkikeitin",
+   "box": "Ratkaisu 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$E_\\text{vesi} = 4{,}4\\,\\text{MJ} = 4400\\,\\text{kJ}$, $E_1 = 84\\,\\text{kJ}$",
+     "f": false
+    },
+    {
+     "h": "a) Lukumäärä on energioiden suhde"
+    },
+    {
+     "math": "N = \\frac{E_\\text{vesi}}{E_1} = \\frac{4400\\,\\text{kJ}}{84\\,\\text{kJ}} \\approx {n:cups:2}",
+     "main": true
+    },
+    {
+     "h": "b) Energia säilyy"
+    },
+    {
+     "math": "E_\\text{lämpö} = E_\\text{pullo} - E_\\text{vesi} = 11{,}0\\,\\text{MJ} - 4{,}4\\,\\text{MJ} = {n:heat:2}\\,\\text{MJ}",
+     "f": "b"
+    },
+    {
+     "answer": "a) ${n:cups:2}$ täyttä kupillista, b) ${n:heat:2}\\,\\text{MJ}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stove-end",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: yli puolet kaasun energiasta menee ohi veden, mikä on tavallista avoliekillä.",
+   "pen": false
+  },
+  {
+   "type": "pohdi",
+   "id": "loppu",
+   "title": "Kuluuko energia loppuun?",
+   "left": [
+    {
+     "p": "Akku tyhjenee ja vauhti hidastuu. Onko energia hävinnyt?",
+     "f": false
+    },
+    {
+     "p": "Ei ole. Se **muuttaa muotoa**, ja suuri osa päätyy lämpönä ympäristöön, josta sitä ei helposti saa takaisin.",
+     "f": "v"
+    },
+    {
+     "p": "Seuraavaksi: kuinka nopeasti energiaa käytetään, eli **teho**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/battery",
+     "f": false
+    }
+   ],
+   "cols": "c64"
+  }
+ ]
+}

@@ -4,7 +4,7 @@
  "variantit": {
   "jannite": {
    "tilanne": {
-    "kisko": "${{l}}\\,\\text{cm}$ pitkä sauva liikkuu kiskoilla nopeudella ${{v}}\\,\\text{m/s}$ kohtisuorassa ${{B}}\\,\\text{T}$:n magneettikenttää vastaan."
+    "kisko": "Kiskot ovat ${{l}}\\,\\text{cm}$:n päässä toisistaan. Niitä vastaan kohtisuora sauva liukuu ${{B}}\\,\\text{T}$:n magneettikentässä kiskoja pitkin nopeudella ${{v}}\\,\\text{m/s}$. Kenttä on kohtisuorassa sauvaa ja sen liikettä vastaan."
    },
    "kysymys": "Kuinka suuri jännite sauvan päiden välille indusoituu?",
    "ratkaisu": [
@@ -12,11 +12,11 @@
     "**Periaate.** Kun sauva liikkuu kentässä, sen päiden välille syntyy jännite.",
     "**Kaava.** $e=vBl$",
     "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
-    "**Laskeminen.** $e={{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot{{l}}\\cdot0{,}01\\,\\text{m}$",
+    "**Laskeminen.** $e={{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot{ {{l}}\\cdot0{,}01\\,\\text{m} }$",
     "**Vastaus.** $e={{a}}\\,\\text{V}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Jännite on pieni. Se kasvaa, kun nopeus kasvaa."
+    "**Onko järkevä?** Yksiköt sopivat: $\\text{m/s}\\cdot\\text{T}\\cdot\\text{m}=\\text{V}$. Kun nopeus kaksinkertaistuu, jännitekin kaksinkertaistuu."
    ],
-   "kuva_alt": "Sauva liikkuu oikealle kahden kiskon päällä. Magneettikenttä osoittaa kuvaan sisään. Kiskojen välissä on mittari. Oikea viiva näyttää kiskojen välin."
+   "kuva_alt": "Sauva liikkuu oikealle kahden kiskon päällä. Magneettikenttä osoittaa kuvaan sisään. Kiskojen välissä on jännitemittari. Oikealla oleva jana l näyttää kiskojen välin. Sauvassa on elektroni. Magneettinen voima osoittaa alaspäin ja sähköinen voima ylöspäin. Sähkökenttä osoittaa ylhäältä alas. Sauvan yläpää on positiivinen ja alapää negatiivinen."
   },
   "nopeus": {
    "tilanne": {
@@ -32,7 +32,7 @@
     "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Kun jännite on suurempi, myös nopeus on suurempi."
    ],
-   "kuva_alt": "Sauva liikkuu oikealle kahden kiskon päällä. Magneettikenttä osoittaa kuvaan sisään. Kiskojen välissä on mittari. Oikea viiva näyttää kiskojen välin."
+   "kuva_alt": "Sauva liikkuu oikealle kahden kiskon päällä. Magneettikenttä osoittaa kuvaan sisään. Kiskojen välissä on jännitemittari. Oikealla oleva jana l näyttää kiskojen välin. Sauvassa on elektroni. Magneettinen voima osoittaa alaspäin ja sähköinen voima ylöspäin. Sähkökenttä osoittaa ylhäältä alas. Sauvan yläpää on positiivinen ja alapää negatiivinen."
   }
  },
  "virheet": {

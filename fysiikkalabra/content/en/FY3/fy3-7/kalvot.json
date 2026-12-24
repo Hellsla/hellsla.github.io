@@ -1,0 +1,465 @@
+{
+ "id": "fy3-7",
+ "title": "Changes of state",
+ "calc": {
+  "ratio": "2260/334",
+  "r_ex": "1000*300/0.128/1000000",
+  "dm_tab": "1000*300/2260000",
+  "rh": "100*1.227/2.339"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · chapter 7",
+   "fig": "kalvo/title",
+   "keys": [
+    "Solid, liquid and **gas**",
+    "Latent heat of fusion and vaporisation",
+    "Where does the **energy** go?"
+   ],
+   "notes": "Ask: the hob is on full and the water is boiling. Does the water keep getting hotter?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Which takes longer?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "The same heater, the same power: first ice at $0\\,{}^\\circ\\text{C}$ melts, and later the same amount of water boils away completely.",
+     "f": false
+    },
+    {
+     "p": "All the energy goes into the substance.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/bars-a"
+      },
+      {
+       "fig": "kalvo/bars-b"
+      },
+      {
+       "fig": "kalvo/bars-c"
+      },
+      {
+       "fig": "kalvo/bars-d",
+       "right": true
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**D:** boiling takes about seven times as long as melting."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason using particles before the reveal. Assumption: all the energy of the heater goes into the substance."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "olomuodot",
+   "title": "States of matter and changes of state",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The states of matter are **solid**, **liquid** and **gas**.",
+     "f": false
+    },
+    {
+     "p": "In a **change of state**, the interactions between the particles change. The particles themselves do not change."
+    },
+    {
+     "p": "melting ↔ freezing"
+    },
+    {
+     "p": "vaporisation ↔ condensation"
+    },
+    {
+     "p": "**Sublimation:** from solid straight to gas."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-7/micro-model",
+     "f": false
+    }
+   ],
+   "notes": "When water boils, the chemical bonds inside the water molecules do not break."
+  },
+  {
+   "type": "pohdi",
+   "id": "tasanteet",
+   "title": "Why does the curve have horizontal parts?",
+   "box": "Think",
+   "left": [
+    {
+     "fig": "kalvo/curve-flat",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Ice is heated with constant power at constant pressure.",
+     "f": false
+    },
+    {
+     "p": "On the horizontal parts the substance **changes its state**: first it melts, then it boils."
+    },
+    {
+     "p": "The energy increases the **interaction energy** between the particles."
+    },
+    {
+     "p": "The average kinetic energy of the particles does not increase."
+    }
+   ],
+   "notes": "Schematic: the lengths of the horizontal parts are not to scale."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "saanto",
+   "title": "Temperature during a change of state",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "When a **pure substance** changes state at **constant pressure**, the temperature stays **constant**.",
+     "f": false
+    },
+    {
+     "p": "Energy is still transferred into the substance all the time during melting and vaporisation."
+    },
+    {
+     "p": "Greater power: the change is faster, but the substance is not hotter."
+    },
+    {
+     "p": "In freezing and condensation, energy is **released**."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy3/melting-ice.webp",
+     "alt": "Partly melted pieces of ice.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Latent heat of fusion and vaporisation",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "To melt a mass $m$:",
+     "f": false
+    },
+    {
+     "math": "Q = sm",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "To vaporise a mass $m$:"
+    },
+    {
+     "math": "Q = rm",
+     "main": true,
+     "f": "r"
+    },
+    {
+     "symbols": [
+      [
+       "$Q$",
+       "quantity of heat (J)"
+      ],
+      [
+       "$m$",
+       "mass (kg)"
+      ],
+      [
+       "$s$",
+       "specific latent heat of fusion (J/kg)"
+      ],
+      [
+       "$r$",
+       "specific latent heat of vaporisation (J/kg)"
+      ]
+     ]
+    },
+    {
+     "p": "Water: $s = 334\\,\\text{kJ/kg}$, $\\ r = 2260\\,\\text{kJ/kg}$"
+    },
+    {
+     "p": "$\\dfrac{r}{s} \\approx {n:ratio:2}$: that is why boiling takes so long."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy3/la-palma-eruption.webp",
+     "alt": "Glowing lava in a volcanic eruption at night.",
+     "f": false
+    }
+   ],
+   "notes": "The same $Q$ is released when the substance freezes (lava) or condenses."
+  },
+  {
+   "type": "pohdi",
+   "id": "osat",
+   "title": "Which formula belongs to which part?",
+   "box": "Think",
+   "left": [
+    {
+     "fig": "kalvo/curve-num",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "**1, 3 and 5:** the substance warms up.",
+     "f": "a"
+    },
+    {
+     "math": "Q = cm\\Delta T",
+     "f": "a"
+    },
+    {
+     "p": "**2:** the ice melts.",
+     "f": "b"
+    },
+    {
+     "math": "Q = sm",
+     "f": "b"
+    },
+    {
+     "p": "**4:** the water boils.",
+     "f": "c"
+    },
+    {
+     "math": "Q = rm",
+     "f": "c"
+    },
+    {
+     "p": "On the horizontal parts there is no temperature change $\\Delta T$."
+    }
+   ],
+   "notes": "Recap: $c$ is the specific heat capacity. Ask: why are the parts for ice and steam steeper than the part for water? (Their $c$ is about half as large.) Schematic: the lengths of the horizontal parts are not to scale."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Try the simulation",
+   "poster": "kalvo/title",
+   "notes": "Here the horizontal parts are to scale: boiling takes about $6.8$ times as long as melting."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim1",
+   "title": "Measuring the latent heat of vaporisation of water",
+   "box": "Example",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Water boils in an open container on a balance, heated by a $1000\\,\\text{W}$ immersion heater. In $300\\,\\text{s}$ the balance reading falls by $128\\,\\text{g}$ (an invented figure). All the energy is assumed to go into the water.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is the specific latent heat of vaporisation of water according to this measurement?",
+     "f": false
+    },
+    {
+     "p": "**b)** How much water would have vaporised if $r = 2260\\,\\text{kJ/kg}$?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/boiler",
+     "f": false
+    }
+   ],
+   "notes": "The reading is an invented figure, not the result of a real measurement."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Solution: measuring the latent heat of vaporisation",
+   "box": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) The water does not warm up, so the energy vaporises water"
+    },
+    {
+     "math": "Pt = r\\,\\Delta m \\;\\Rightarrow\\; r = \\frac{Pt}{\\Delta m}"
+    },
+    {
+     "math": "r = \\frac{1000\\,\\text{W} \\cdot 300\\,\\text{s}}{0.128\\,\\text{kg}} \\approx {n:r_ex:3}\\,\\tfrac{\\text{MJ}}{\\text{kg}}"
+    },
+    {
+     "h": "b) Solve for the mass"
+    },
+    {
+     "math": "\\Delta m = \\frac{Pt}{r} = \\frac{300\\,\\text{kJ}}{2260\\,\\text{kJ/kg}} \\approx {n:dm_tab:3}\\,\\text{kg}"
+    },
+    {
+     "answer": "$r \\approx {n:r_ex:3}\\,\\text{MJ/kg}$ and $\\Delta m \\approx {n:dm_tab:3}\\,\\text{kg}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/boiler-dm",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: the measured $r$ is slightly greater than the table value, because some of the energy goes into the surroundings and does not vaporise water."
+  },
+  {
+   "type": "tilanne",
+   "id": "faasi",
+   "title": "The boiling point depends on pressure",
+   "box": "Application",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A **phase diagram** shows the state of a substance at different temperatures and pressures.",
+     "f": false
+    },
+    {
+     "p": "Why does food cook faster in a pressure cooker?",
+     "f": false
+    },
+    {
+     "p": "A higher pressure **raises the boiling point** above $100\\,{}^\\circ\\text{C}$: the water is hotter."
+    },
+    {
+     "p": "On a mountain the pressure is lower, and water boils below $100\\,{}^\\circ\\text{C}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/phase",
+     "f": false
+    }
+   ],
+   "notes": "Schematic: the curves are not to scale."
+  },
+  {
+   "type": "pohdi",
+   "id": "kyllainen",
+   "title": "The amount of liquid no longer changes. Have the particles stopped?",
+   "box": "Think",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Liquid has been in a closed vessel at a constant temperature for a long time.",
+     "f": false
+    },
+    {
+     "p": "**No.** In a unit of time, as many particles vaporise as condense: a **dynamic equilibrium**.",
+     "f": "g1"
+    },
+    {
+     "p": "The vapour is then **saturated**, and its pressure is the saturated vapour pressure."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/jar",
+     "f": false
+    }
+   ],
+   "notes": "Ask first: what happened right at the start, when the vessel was closed? (Vaporisation was faster than condensation.)"
+  },
+  {
+   "type": "tilanne",
+   "id": "hoyrynpaine",
+   "title": "When does a liquid boil?",
+   "box": "Reason it out",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The saturated vapour pressure rises quickly as the temperature rises.",
+     "f": false
+    },
+    {
+     "p": "A liquid **boils** when its saturated vapour pressure equals the external pressure."
+    },
+    {
+     "p": "Then the vapour bubbles formed inside the liquid are not crushed."
+    },
+    {
+     "p": "For water, $101.3\\,\\text{kPa}$ is reached at $100\\,{}^\\circ\\text{C}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vapour-curve",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "kosteus",
+   "title": "Why does a cold glass mist up?",
+   "box": "Consider",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A room is at $20\\,{}^\\circ\\text{C}$, and the partial pressure of water vapour is $1.227\\,\\text{kPa}$. The saturated vapour pressure is $2.339\\,\\text{kPa}$.",
+     "f": false
+    },
+    {
+     "p": "**Relative humidity** is the partial pressure compared with the saturated vapour pressure:"
+    },
+    {
+     "math": "\\frac{1.227\\,\\text{kPa}}{2.339\\,\\text{kPa}} \\approx {n:rh:2}\\,\\%"
+    },
+    {
+     "p": "At the surface of the glass the air cools. At $10\\,{}^\\circ\\text{C}$ the saturated vapour pressure is $1.227\\,\\text{kPa}$."
+    },
+    {
+     "p": "So $10\\,{}^\\circ\\text{C}$ is the **dew point**: vapour condenses on a surface colder than that."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/glass",
+     "f": false
+    }
+   ],
+   "notes": "Follow-up question: what happens to the relative humidity when the air is heated and the amount of water vapour does not change? (It decreases.)"
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Where does the energy go?",
+   "box": "Summary",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "In a change of state, the **interactions** between the particles change.",
+      "At constant pressure, the temperature of a pure substance then does not change.",
+      "Melting $Q = sm$, vaporisation $Q = rm$.",
+      "The boiling point depends on **pressure**."
+     ]
+    },
+    {
+     "p": "Why does boiling water stay at $100\\,{}^\\circ\\text{C}$ at normal pressure, even though the hob is on full?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/winter",
+     "f": false
+    }
+   ],
+   "notes": "Answer: the energy transferred vaporises water and does not raise its temperature."
+  }
+ ]
+}

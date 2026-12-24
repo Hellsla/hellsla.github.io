@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 69985ea23b8f8295
+CONTENT-HASH: 820406fcae42e080
 
 ## Blocking
+None.
 
 ## Polish
+- exercises.json:186 (L2-02, mistake 78) — the task has three components of one field, not several fields (carried over) — "Laskit suuruudet suoraan yhteen. Kentät ovat kohtisuorassa toisiaan vastaan: miten kohtisuorat vektorit lasketaan yhteen?" → "Laskit suuruudet suoraan yhteen. Komponentit ovat kohtisuorassa toisiaan vastaan: miten kohtisuorat vektorit lasketaan yhteen?"
 
 ## Checked
-- Delta (8g): every rewritten Kaava read in the source file as aligned blocks (the packet's diff shows them flattened onto one line; the file has the `\\` row breaks).
-- L1-03, L2-02, L2-06, L2-08, L2-09: the vector sum comes first, then B² as the sum of squares for perpendicular components, then B. Each Periaate states the perpendicularity, so the step is valid.
-- L2-04: tan θ₁ = B₁/B_h and tan θ₂ = B₂/B_h, then k = B₁/B₂ with B_h cancelling. Recomputed 9,82.
-- L3-01: B̄ = B̄_h + B̄_m, then B_y = B_h + (−B_m). The sign is right for a magnet field pointing south at the side of the magnet.
-- L3-03: B_h = B cos I for each place, then the ratio. Recomputed 2,03. L3-04: B_h = B cos I, then tan θ, then θ.
-- L3-05: tan θ, B_m = B_h tan θ, k = B_m r³, then k/r₀³ = B_h and r₀ = ∛(k/B_h). The algebra is right.
-- Other changes are paragraph splits in L3-02, L1-06, L1-07 and L3-05 (Sijoitus). Their text is unchanged.
-- No answer, answers.py line or figure changed. Hash identical at start and end.
+- L2-02 recomputed from the task text: √(12² + 18² + 48²) = √2772 = 52.65 µT → 53 µT; it agrees with answers.py, the key and the solution. Close to Finland's 52 µT, so the data are realistic.
+- L2-02 mistakes: 78 = 12 + 18 + 48; 21.6 = √(12² + 18²), the third component left out. Leaving out B_y gives 49.5 µT, now outside the ±2 % tolerance.
+- L2-06: desk √(31² + 28² + 62²) = √5589 = 74.76 µT → 75 µT, about 25 µT above 50 µT; window 48.5 and sofa 50.6 µT unchanged. All three desk components differ from the other places, as the answer says.
+- No old value (49.7, 70.7, 2473, 5001) is left in the set.
+- Answers, tolerances, mistake values and the numbers of the solutions are the same in fi, en and fi-easy (compared by script).
+- Delta review of the diff and the solutions it touches. Hash 820406fcae42e080 at the start and the end.

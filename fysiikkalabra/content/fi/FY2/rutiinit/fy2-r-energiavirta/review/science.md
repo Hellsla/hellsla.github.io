@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7e315e390e900f6e
+CONTENT-HASH: 2de4413b30b5f34d
 
 ## Blocking
 - None.
 
 ## Polish
-- fi-easy situation (carried over, text unchanged): "nuolen paksuus kertoo, kuinka paljon energiaa on" leaves out the proportionality that fi and en state and the solution uses. Suggest: "Kun nuoli on kaksi kertaa niin paksu, energiaa on kaksi kertaa niin paljon."
+- fi-easy situations (carried over, unchanged): "nuolen paksuus kertoo, kuinka paljon energiaa on" leaves out the proportionality; the solution now states it. Suggest adding: "Kun nuoli on kaksi kertaa niin paksu, energiaa on kaksi kertaa niin paljon."
 
 ## Checked
-Delta review: since the passed version (3d0d245f5a627f28) only the fi-easy text has changed, with "energia, jonka haluamme saada" added to "hyötyenergia". Checked in each place: the `hyoty` question and the `otto` situations of the toy car, fan and pump. All are physically right: the words mean the motor's useful output E_a (green arrow), not the input E_o, and agree with "Häviö tarkoittaa energiaa, josta ei ole hyötyä" and E_o = E_a + E_h in the solutions. Given values, units and what is asked are unchanged. Recomputed the answers of all 900 rows with own formulas: no difference. Error values, hand tests and the picture were not rechecked; they have not changed.
+Delta re-review. The previous PASS hash (7e315e390e900f6e) equals the hash of the committed version, and the diff from it is fi-easy text only: template, unit table, fi and en are unchanged. Changed text: the principle of `hyoty`, `havio` and `otto` now says that arrow thickness is proportional to energy and that the ratio of thicknesses (in squares) therefore equals the ratio of energies. This is right, matches fi, and agrees with the 2/8, 6/8 and 8/2 of the formulas and with E_o = E_a + E_h. Recomputed with own formulas: all 900 rows, 1800 error values, no difference. The picture was not reopened (unchanged).

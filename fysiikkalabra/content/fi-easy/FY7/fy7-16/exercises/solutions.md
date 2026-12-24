@@ -170,11 +170,11 @@ Väite, että sulamislämpötila estää lämpenemisen, on väärä: lämpenemin
 ## fy7-16-L2-07
 **Annettu:** vaimennus $A = 20\,\text{dB}$; opiskelijan väite: teho pienenee $20\,\%$ ja perille saapuu $80\,\%$
 **Kysytty:** a) opiskelijan päättelyn virhe; b) perille saapuva osuus lähetetystä tehosta prosentteina
-**Periaate:** Desibeli ei ole prosentti vaan logaritminen yksikkö. Vaimennus $A = 10\,\text{dB} \cdot \lg \dfrac{P_0}{P}$ kertoo tehojen suhteen kymmenpotenssina. Jokainen $10\,\text{dB}$ pienentää tehon kymmenesosaan. Siksi $20\,\text{dB}$ tarkoittaa, että teho pienenee kaksi kertaa kymmenesosaan.
+**Periaate:** Desibeli ei ole prosentti vaan logaritminen yksikkö. Vaimennus $A = 10\,\text{dB} \cdot \lg \dfrac{P_0}{P}$ kertoo tehojen suhteen kymmenpotenssina. Jokainen $10\,\text{dB}$ pienentää tehon kymmenesosaan. Siksi $20\,\text{dB}$ tarkoittaa, että teho pienenee kymmenesosan kymmenesosaan.
 **Kaava:** $$\begin{aligned} A &= 10\,\text{dB} \cdot \lg\frac{P_0}{P} \\ \lg\frac{P_0}{P} &= \frac{A}{10\,\text{dB}} \\ \frac{P_0}{P} &= 10^{A / (10\,\text{dB})} \\ \frac{P}{P_0} &= 10^{-A / (10\,\text{dB})} \end{aligned}$$
 **Muunnokset:** Lopuksi suhde kerrotaan sadalla, jolloin saadaan prosentit.
 **Sijoitus:** $\dfrac{P}{P_0} = 10^{-20\,\text{dB} / (10\,\text{dB})} = 10^{-2} = 0{,}010$, joten perille saapuu $0{,}010 \cdot 100\,\% = 1{,}0\,\%$
-**Vastaus:** a) Virhe on se, että desibelit tulkittiin prosenteiksi. Desibelit lasketaan yhteen, mutta tehojen suhteet kerrotaan: kaksi $10\,\text{dB}$:n osaa pienentää tehon kaksi kertaa kymmenesosaan. b) Perille saapuu $1{,}0\,\%$ lähetetystä tehosta. Opiskelijan arvo $80\,\%$ vastaisi vaimennusta vain noin $1\,\text{dB}$.
+**Vastaus:** a) Virhe on se, että desibelit tulkittiin prosenteiksi. Desibelit lasketaan yhteen, mutta tehojen suhteet kerrotaan: kaksi $10\,\text{dB}$:n osaa pienentää tehon kymmenesosan kymmenesosaan. b) Perille saapuu $1{,}0\,\%$ lähetetystä tehosta. Opiskelijan arvo $80\,\%$ vastaisi vaimennusta vain noin $1\,\text{dB}$.
 **Järkevyys:** Vaimennus $20\,\text{dB}$ on $2 \cdot 10\,\text{dB}$, joten teho on $\tfrac{1}{10} \cdot \tfrac{1}{10} = \tfrac{1}{100}$ eli $1\,\%$. Tarkistetaan opiskelijan arvo: $10\,\text{dB} \cdot \lg \dfrac{1}{0{,}80} = 0{,}97\,\text{dB}$. Arvo $80\,\%$ vastaisi siis noin $1\,\text{dB}$:n vaimennusta eikä $20\,\text{dB}$:ä.
 
 ## fy7-16-L2-08
@@ -217,7 +217,7 @@ c) Sama vuo muuttuu taajuudella $100\,\text{kHz}$ hitaammin kuin taajuudella $13
 **Annettu:** $f = 30\,\text{kHz}$, $B_0 = 3{,}0\,\text{mT}$, $r = 9{,}0\,\text{cm}$, $R_\text{A} = 0{,}040\,\Omega$, $R_\text{B} = 0{,}050\,\Omega$, $R_\text{C} = 0{,}080\,\Omega$, kenttä homogeeninen ja kohtisuorassa pohjaa vastaan
 **Kysytty:** taajuus $f_\text{C}$ kilohertseinä, jolla kattilan C pohja lämpenee samalla teholla kuin kattilan A pohja taajuudella $30\,\text{kHz}$
 **Periaate:** Silmukan vuo $\Phi = BA$ vaihtelee sinimuotoisesti, joten huippujännite on $e_0 = 2\pi f \cdot \Phi_0$. Teho on $P = U^2 : R$, kun $U = e_0 : \sqrt{2}$ on tehollinen jännite. Huippujännite on suoraan verrannollinen taajuuteen. Siksi teho on suoraan verrannollinen taajuuden neliöön ja kääntäen verrannollinen resistanssiin.
-**Kaava:** $$\begin{aligned} \Phi_0 &= B_0 \cdot \pi r^2 \\ e_0 &= 2\pi f \cdot \Phi_0 \\ P &= \frac{e_0^2}{2R} \\ &= \frac{(2\pi f \cdot \Phi_0)^2}{2R} \\ &\sim \frac{f^2}{R} \\ \frac{f_\text{C}^2}{R_\text{C}} &= \frac{f^2}{R_\text{A}} \\ f_\text{C}^2 &= f^2 \cdot \frac{R_\text{C}}{R_\text{A}} \\ f_\text{C} &= f \cdot \sqrt{\frac{R_\text{C}}{R_\text{A}}} \end{aligned}$$
+**Kaava:** $$\begin{aligned} \Phi_0 &= B_0 \cdot \pi r^2 \\ e_0 &= 2\pi f \cdot \Phi_0 \\ P &= \frac{e_0^2}{2R} \\ &= \frac{(2\pi f \cdot \Phi_0)^2}{2R} \\ &\propto \frac{f^2}{R} \\ \frac{f_\text{C}^2}{R_\text{C}} &= \frac{f^2}{R_\text{A}} \\ f_\text{C}^2 &= f^2 \cdot \frac{R_\text{C}}{R_\text{A}} \\ f_\text{C} &= f \cdot \sqrt{\frac{R_\text{C}}{R_\text{A}}} \end{aligned}$$
 **Muunnokset:** $f = 3{,}0 \cdot 10^{4}\,\text{Hz}$, $B_0 = 3{,}0 \cdot 10^{-3}\,\text{T}$, $r = 0{,}090\,\text{m}$ ja $1\,\text{kW} = 1000\,\text{W}$.
 **Sijoitus:** a) $\Phi_0 = 3{,}0 \cdot 10^{-3}\,\text{T} \cdot \pi \cdot (0{,}090\,\text{m})^2 = 7{,}63 \cdot 10^{-5}\,\text{Wb}$ ja $$\begin{aligned} e_0 &= 2\pi \cdot 3{,}0 \cdot 10^{4}\,\text{Hz} \\ &\cdot 7{,}63 \cdot 10^{-5}\,\text{Wb} \\ &= 14{,}39\,\text{V} \end{aligned}$$. Tehot $P = \dfrac{(14{,}39\,\text{V})^2}{2R}$ ovat kattilalle A $2{,}59\,\text{kW}$, B $2{,}07\,\text{kW}$ ja C $1{,}29\,\text{kW}$.
 b) $f_\text{C} = 30\,\text{kHz} \cdot \sqrt{\dfrac{0{,}080\,\Omega}{0{,}040\,\Omega}} = 30\,\text{kHz} \cdot \sqrt{2} = 42{,}43\,\text{kHz}$
@@ -232,12 +232,12 @@ Lenzin lain mukaan se vastustaa vuon muutosta, joten todellinen virta ja teho ov
 **Annettu:** $e_0 = 4{,}2\,\text{V}$ etäisyydellä $3\,\text{mm}$, taajuus, kierrosluku ja lähetinkäämin virta eivät muutu, kuvasta luettavat viivamäärät
 **Kysytty:** jännitteen huippuarvo $e_0'$ etäisyydellä $6\,\text{mm}$ voltteina
 **Periaate:** Jännitteen huippuarvo on $e_0 = N \cdot 2\pi f \cdot \Phi_0$. Kun $N$ ja $f$ pysyvät samoina, $e_0$ on verrannollinen vuohon $\Phi_0$. Kuvan kenttäviivat on piirretty yhtä suurin vuoaskelin. Siksi vastaanotinkäämin läpi kulkevien viivojen määrä $n$ on verrannollinen vuohon ja jännitteeseen.
-**Kuvaajan lukeminen:** Lasketaan tummat viivat, jotka kulkevat vastaanotinkäämin läpi. Vasemmalla ($3\,\text{mm}$) niitä on $6$. Oikealla ($6\,\text{mm}$) niitä on $4$.
+**Kuvaajan lukeminen:** Lasketaan tummat viivat, jotka kulkevat vastaanotinkäämin läpi. Vasemmalla ($3\,\text{mm}$) niitä on $6$. Oikealla ($6\,\text{mm}$) niitä on $4$. Nämä luvut ovat käämin keskilinjan yhdeltä puolelta. Jos lasket molemmat puolet, saat $12$ ja $8$. Suhde on sama.
 **Kaava:** $$\begin{aligned} e_0 &= N \cdot 2\pi f \cdot \Phi_0 \\ e_0' &= N \cdot 2\pi f \cdot \Phi_0' \\ \frac{e_0'}{e_0} &= \frac{\Phi_0'}{\Phi_0} \\ &= \frac{n'}{n} \\ e_0' &= e_0 \cdot \frac{n'}{n} \end{aligned}$$
 **Muunnokset:** Ei tarvita: viivamäärien suhteella ei ole yksikköä, ja jännite pysyy voltteina.
 **Sijoitus:** $e_0' = 4{,}2\,\text{V} \cdot \dfrac{4}{6} = 2{,}8\,\text{V}$
 **Vastaus:** $2{,}8\,\text{V}$, kaksi merkitsevää numeroa kuten annettu jännite. Viivojen laskeminen on karkeaa, joten arvo on suuntaa antava.
-**Järkevyys:** Puhelin on kauempana ja vuo on pienempi, joten jännite pienenee: $2{,}8\,\text{V}$ on pienempi kuin $4{,}2\,\text{V}$. Vuo pienenee kolmanneksella jo $3\,\text{mm}$:n lisämatkalla. Se sopii luvun mittauksiin, joissa hyötysuhde laski jyrkästi muutamassa millimetrissä.
+**Järkevyys:** Puhelin on kauempana ja vuo on pienempi, joten jännite pienenee: $2{,}8\,\text{V}$ on pienempi kuin $4{,}2\,\text{V}$. Vuo pienenee kolmanneksella jo $3\,\text{mm}$:n lisämatkalla. Se sopii simulaatioon. Käämit ovat yhtä suuret, ja niiden säde on $20\,\text{mm}$. Silloin mallin mukaan jännite on $3\,\text{mm}$:n etäisyydellä $4{,}40\,\text{V}$ ja $6\,\text{mm}$:n etäisyydellä $2{,}95\,\text{V}$.
 
 ## fy7-16-L2-10
 **Annettu:** kuvaajan käyrä $P : P_0$ pituuden $L$ funktiona, uuden kuidun pituus $L = 70\,\text{km}$

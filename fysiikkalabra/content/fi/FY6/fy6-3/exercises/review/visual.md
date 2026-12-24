@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dfa5a74c49b83866
+CONTENT-HASH: 71f9066adcb82697
 
 ## Blocking
-(none)
+-
 
 ## Polish
-(none)
+- [Minor] exercise 3-15 (fy6-3-L2-05) — 'Opiskelija mittasi' while other sets now say 'oppilas' — 'Oppilas mittasi'.
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-3-1.png (390 px): all 8 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
-- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
-- Standard page captures not opened or regenerated: the hints do not show in them.
+- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-3.html: L1-06, L2-05. Contact sheets not reopened.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 5 · accessibility 4
+illustrations · typography · Finnish · accessibility: 4 · 5 · 5 · 5

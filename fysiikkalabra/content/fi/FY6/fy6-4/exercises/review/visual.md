@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9f3ec8651fee1f25
+CONTENT-HASH: 729b950d9289c39e
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-- [Minor] exercises.json fy6-4-L1-02, L1-05, L1-08, L2-04 (hint after the reciprocal value) — the quantity is plain text with a slash, "suureen 1/R" — write "suureen $\frac{1}{R}$".
+- None.
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-4-1.png (390 px): all 21 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
-- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
-- Standard page captures not opened or regenerated: the hints do not show in them.
+- Delta review of the diff.
+- Own 390 px captures from preview (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the changed answer-box sentence of the task card.
+- The added "exact" flag changes no visible text; wrong-number feedback not triggered.
 
 ## Scores
-illustrations n/a · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 96185b7a20f1f179
+CONTENT-HASH: 216c4dca7a768154
 
 ## Blocking
 None.
@@ -8,4 +8,7 @@ None.
 None.
 
 ## Checked
-- batch delta review: ½ · 220 µF · (330 V)² = 12 J recomputed; the safety instruction is now a prohibition in both the lesson and the model answer.
+- Delta review: read only the diff and the paragraph on dielectric strength around it.
+- New sentence: a professional discharges the capacitors and checks by measuring that no voltage is left. Right, and it closes the gap where a student could think of discharging one.
+- It agrees with the sentence before it (dangerous voltage after unplugging). No number, formula or condition changed.
+- Content hash the same at the start and at the end.

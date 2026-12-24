@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 7930c68349d99fde
+CONTENT-HASH: a0ec2b767b25d746
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] Mallivastaus Kaava rows (s1 b): the four-row derivation (Q = PΔt, Q = cmΔT, ...) is aligned at "=" but the first rows sit indented relative to the last; acceptable, could share one left edge.
-- [Minor] fig fy3-s1-graph at 390 px: labels render at about 12 px (figure shown at half scale); readable, but a larger tick/label size would help on phones.
-- [Minor] Wide screens: the Mallivastaus column leaves the right half empty at 1280 px (one-column rule, not a defect).
+- [Minor] 3a Järkevyys — "Paine pienenee noustessa noin 2,5-osaan" is unnatural and hard for an S2 reader — "Pinnalla paine on noin 2,5 kertaa pienempi kuin pohjalla."
+- [Minor] 2b mallivastaus — "Ruoka kypsyy…" starts on a new line inside a paragraph; 2d answer starts in lower case ("noin 3 %") — join or separate the paragraph, capitalise.
+- [Minor] 3d mallivastaus — "Laskettu aika on suuntaa antava arvio…" sits inside the third bullet — new paragraph after the list.
+- [Minor] 1a graph — the 40–60 min aid line lies on the curve and is hard to tell apart at 390 px — add a slope triangle or thin the curve there.
+- [Minor] "Pisteytä oma vastauksesi · enintään 15 p" at 390 px — "p" drops to its own line — non-breaking space (shared template).
 
 ## Checked
-- Captures opened (Finnish folder): top-390, fig-1-390, stage-fy3-s1-390-1/-2/-7, stage-fy3-s2-390-1/-5, stage-fy3-s3-390-1/-6, page-1280-3 and -12.
-- Task statements, data tables, parts a-e, open model answers, formulas (aligned chains, thin-space units, fractions), the graph (axes with units, data markers distinct from the curve, dashed tangent and line labelled) all readable, nothing clipped or overflowing.
-- The graph's labels and prose were judged for the Finnish version from the packet text (same LaTeX labels, same structure); no captures exist for it.
+- Own captures of preview/fi-easy/FY3-sovella.html, all details opened, no rebuild: every tile at 390 px and the whole page at 1280 px (reduced montages).
+- Solar graph: axes, units, points, curve and tangent legible; decimal commas; tables, formulas and rubric controls fit.
+- No KaTeX errors, raw dollar signs, script errors or horizontal overflow. Figure enlargement not tested.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

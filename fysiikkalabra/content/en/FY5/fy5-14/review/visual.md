@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b65b3de4d420a42f
+CONTENT-HASH: 372398d3398bb343
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] sim canvas, 1280 px — the soft shadow under the picture panel and the darker floor are fine, but the ear ring on listener B (orange) is small against the new gradient background; optionally thicken its stroke a little.
+- [Minor] lesson.md, FFT spectrum — the paragraph is now about 160 words (house limit about 120) — start a new paragraph at "In the spectrum of an instrument".
+- [Minor] lesson.md, FFT spectrum — "pipe" here, "tube" in the rest of the chapter — use "tube" in both places.
 
 ## Checked
-- Delta: simulation drawing only (gradients, shadows, wheels, arrow rim, graph-paper plot area); figures.json carries only the approval header line.
-- fy5-14-sim-390 and fy5-14-sim-1280: canvas, labels (LaTeX, units), readout and controls intact, no clipping or overflow.
-- docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-14-ennen-jalkeen.png: all five states at 360, 390 and 1280 px before and after. The velocity arrows (blue) keep their colour and gain a white rim. The orange ear rings, the wavefronts and the frequency dots stay legible, and the convention of colours is unchanged.
-- Text and the rest of the page not re-opened (unchanged).
+- Delta. Opened: theory-1280-2, theory-1280-3, stage-selita-390-3 and -4; FFT paragraph renders cleanly at both widths, layout intact.
+- Yleinen virhekäsitys box is closed in the captures; its change (words removed) judged from the diff.
+- No figure changed.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

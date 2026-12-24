@@ -117,7 +117,7 @@ Nor is the action value a safety limit, so the measurement does not show working
 **Formula:** Let $I_\text{ref}$ be the intensity at level $L_0$. $$\begin{aligned} n_i &= \dfrac{L_i - L_0}{3\,\text{dB}} \\ I_i &= 2^{\,n_i}\,I_\text{ref} \\ I_i\,t_{\text{ref},i} &= I_\text{ref}\,t_0 \\ t_{\text{ref},i} &= \dfrac{t_0}{2^{\,n_i}} \\ \text{dose} &= \left(\dfrac{t_1}{t_{\text{ref},1}} + \dfrac{t_2}{t_{\text{ref},2}}\right)\cdot 100\,\% \end{aligned}$$
 **Conversions:** Not needed: the times are in hours, and the unit cancels.
 **Substitution:** $n_1 = 1$, so $t_{\text{ref},1} = 8\,\text{h} : 2 = 4.0\,\text{h}$. $n_2 = \dfrac{82\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = -1$, so $t_{\text{ref},2} = 8\,\text{h} \cdot 2 = 16\,\text{h}$. The dose $D = \dfrac{4.0\,\text{h}}{4.0\,\text{h}} + \dfrac{4.0\,\text{h}}{16\,\text{h}} = 1 + 0.25 = 1.25 = 125\,\%$
-**Answer:** $125\,\%$. The times are given to two figures, so the result is an estimate, about $1.3$ times the dose. The daily exposure exceeds the upper action value, so hearing protectors must be used and the noise must be reduced.
+**Answer:** $125\,\%$. The times are given to two figures, so the result is an estimate, about $1.3$ times the reference dose. The daily exposure exceeds the upper action value, so hearing protectors must be used and the noise must be reduced.
 **Reasonableness:** The $4\,\text{h}$ at the loading dock alone fill the whole dose, so the result must be over $100\,\%$. The share of the packing room is small, because there the intensity is only a quarter of the intensity at the dock.
 
 ## fy5-16-L3-02
@@ -235,7 +235,10 @@ D &= 2.0 + 1.0 + 0.375 \\
 \end{aligned}$$
 Part b:
 $$\begin{aligned}
-2^{\,\Delta L / (3\,\text{dB})} &\ge 3.375 \\
+2^{\,\Delta L / (3\,\text{dB})} &\ge 3.375
+\end{aligned}$$
+The unknown is in the exponent, so we take $\lg$ of both sides. Since $\lg(2^x) = x \cdot \lg 2$, we get $\dfrac{\Delta L}{3\,\text{dB}} \cdot \lg 2 \ge \lg 3.375$.
+$$\begin{aligned}
 \Delta L &\ge 3\,\text{dB} \cdot \frac{\lg 3.375}{\lg 2} \\
 &= 3\,\text{dB} \cdot 1.755 \\
 &= 5.26\,\text{dB}
@@ -269,23 +272,23 @@ That does not guarantee safe hearing, but it reduces the strain clearly.
 
 ## fy5-16-L1-09
 **Given:** from the figure, the lawn mower's level $L = 90\,\text{dB}$; reference $L_0 = 85\,\text{dB}$ and $t_0 = 8\,\text{h}$
-**Asked:** the reference time $t_\text{v}$ in hours
+**Asked:** the reference time $t_\text{ref}$ in hours
 **Principle:** Noise exposure is calculated as an energy average: every rise of $3\,\text{dB}$ doubles the intensity and halves the time in which the same dose builds up.
 **Reading the graph:** On the scale the lawn mower's mark is at $90\,\text{dB}$, inside the red hearing-damage range that starts at $85\,\text{dB}$.
-**Formula:** Let $I_\text{v}$ be the intensity at level $L_0$. $$\begin{aligned} n &= \dfrac{L - L_0}{3\,\text{dB}} \\ I &= 2^{\,n}\,I_\text{v} \\ I\,t_\text{v} &= I_\text{v}\,t_0 \\ t_\text{v} &= t_0\,\dfrac{I_\text{v}}{I} = \dfrac{t_0}{2^{\,n}} \end{aligned}$$
+**Formula:** Let $I_\text{ref}$ be the intensity at level $L_0$. $$\begin{aligned} n &= \dfrac{L - L_0}{3\,\text{dB}} \\ I &= 2^{\,n}\,I_\text{ref} \\ I\,t_\text{ref} &= I_\text{ref}\,t_0 \\ t_\text{ref} &= t_0\,\dfrac{I_\text{ref}}{I} = \dfrac{t_0}{2^{\,n}} \end{aligned}$$
 **Conversions:** None needed: the levels are in decibels and the time comes out in hours.
-**Substitution:** $n = \dfrac{90\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = \dfrac{5}{3}$, $t_\text{v} = \dfrac{8\,\text{h}}{2^{5/3}} = \dfrac{8\,\text{h}}{3.175} = 2.52\,\text{h}$
+**Substitution:** $n = \dfrac{90\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = \dfrac{5}{3}$, $t_\text{ref} = \dfrac{8\,\text{h}}{2^{5/3}} = \dfrac{8\,\text{h}}{3.175} = 2.52\,\text{h}$
 **Answer:** $2.5\,\text{h}$. The level is read from the figure as a whole decibel and the rule is an estimate, so two significant figures are enough.
 **Reasonableness:** $90\,\text{dB}$ lies between $88\,\text{dB}$ ($4\,\text{h}$) and $91\,\text{dB}$ ($2\,\text{h}$), closer to the higher level $91\,\text{dB}$, and $2.5\,\text{h}$ lies between two and four hours, closer to two hours.
 
 ## fy5-16-L2-09
 **Given:** from the figure, the rock concert's level $L = 105\,\text{dB}$; the earplugs' attenuation $\Delta L = 12\,\text{dB}$; reference $L_0 = 85\,\text{dB}$ and $t_0 = 8\,\text{h}$
-**Asked:** the reference time $t_\text{v}$ in minutes
+**Asked:** the reference time $t_\text{ref}$ in minutes
 **Principle:** The earplugs lower the level at the ear, and the dose depends on the level at the ear. Every rise of $3\,\text{dB}$ halves the reference time, because noise exposure is calculated as an energy average.
 **Reading the graph:** The rock concert's mark is on the scale at $105\,\text{dB}$, in the hearing-damage range.
-**Formula:** Let $I_\text{v}$ be the intensity at level $L_0$. $$\begin{aligned} L_\text{ear} &= L - \Delta L \\ n &= \dfrac{L_\text{ear} - L_0}{3\,\text{dB}} \\ I &= 2^{\,n}\,I_\text{v} \\ I\,t_\text{v} &= I_\text{v}\,t_0 \\ t_\text{v} &= t_0\,\dfrac{I_\text{v}}{I} = \dfrac{t_0}{2^{\,n}} \end{aligned}$$
+**Formula:** Let $I_\text{ref}$ be the intensity at level $L_0$. $$\begin{aligned} L_\text{ear} &= L - \Delta L \\ n &= \dfrac{L_\text{ear} - L_0}{3\,\text{dB}} \\ I &= 2^{\,n}\,I_\text{ref} \\ I\,t_\text{ref} &= I_\text{ref}\,t_0 \\ t_\text{ref} &= t_0\,\dfrac{I_\text{ref}}{I} = \dfrac{t_0}{2^{\,n}} \end{aligned}$$
 **Conversions:** $t_0 = 8\,\text{h} = 8 \cdot 60\,\text{min} = 480\,\text{min}$.
-**Substitution:** $L_\text{ear} = 105\,\text{dB} - 12\,\text{dB} = 93\,\text{dB}$, $n = \dfrac{93\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = \dfrac{8}{3}$, $t_\text{v} = \dfrac{480\,\text{min}}{2^{8/3}} = \dfrac{480\,\text{min}}{6.350} = 75.6\,\text{min}$
+**Substitution:** $L_\text{ear} = 105\,\text{dB} - 12\,\text{dB} = 93\,\text{dB}$, $n = \dfrac{93\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = \dfrac{8}{3}$, $t_\text{ref} = \dfrac{480\,\text{min}}{2^{8/3}} = \dfrac{480\,\text{min}}{6.350} = 75.6\,\text{min}$
 **Answer:** $76\,\text{min}$. The level is read from the figure as a whole decibel and the rule is an estimate, so two significant figures are enough.
 **Reasonableness:** The level at the ear is $8\,\text{dB}$ above the reference, between $6\,\text{dB}$ ($120\,\text{min}$) and $9\,\text{dB}$ ($60\,\text{min}$), so about $76\,\text{min}$ is right. Without earplugs the time would be only $4.7\,\text{min}$, so the earplugs lengthen it about sixteenfold.
 
@@ -324,7 +327,7 @@ $$\begin{aligned}
 t_2 &= \frac{8\,\text{h}}{7.943} \\
 &\approx 1.007\,\text{h}
 \end{aligned}$$
-**Answer:** $t_2 \approx 1.0\,\text{h}$ is the time of part c) with two significant figures, because the levels are given in whole decibels.
+**Answer:** $t_2 \approx 1.0\,\text{h}$. The time in part c) is given to two significant figures because the levels are given in whole decibels.
 
 a) The level is not proportional to the intensity $I$ but to its logarithm: an equal increase of the level always corresponds to an equal factor in the intensity.
 
@@ -332,7 +335,7 @@ That is why the intensities of the range of hearing, which grow by a factor of a
 
 b) An increase of $3\,\text{dB}$ about doubles the intensity (a factor of $2.0$), and an increase of $10\,\text{dB}$ makes it tenfold.
 
-c) At the level $85\,\text{dB}$ the employer must, according to the source, draw up a noise-control programme, hearing protectors must be used and the areas where such exposure can occur must be marked.
+c) When the exposure reaches or exceeds the upper action value of $85\,\text{dB}$, hearing protectors must be used. If the value is exceeded, the employer must also draw up a noise-control programme and mark the areas where such exposure can occur.
 
 The three values of the table are exposure levels of an eight-hour working day, because the energy dose of noise is always determined for a working day of eight hours.
 

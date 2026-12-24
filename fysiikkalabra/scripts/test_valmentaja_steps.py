@@ -70,6 +70,8 @@ with sync_playwright() as p:
            and all(chips.nth(i).get_attribute("aria-pressed") == "false" for i in range(9)) and chips.nth(5).inner_text() == "Sijoitus" and chips.nth(0).inner_text() == "Tehtävän tulkinta", chips.all_inner_texts())
     expect("the row is inside the solution box, after its steps", pg.evaluate("(() => { const r = document.querySelector('[id=\"nosturi\"] .hardstep'); return r.parentElement.matches('details.solution') && !!r.previousElementSibling; })()"))
     expect("an open solution alone writes nothing", pg.evaluate(STORE) is None)
+    pg.evaluate("document.querySelectorAll('details.johda-sol').forEach((d) => { d.open = true; })"); pg.wait_for_timeout(100)
+    expect("a theory derivation gets no row (76.5-G)", pg.locator(".johda-sol .hardstep").count() == 0)
     chips.nth(5).click()
     expect("a chip pressed: pressed, and kept in steps (the log untouched)", chips.nth(5).get_attribute("aria-pressed") == "true" and pg.evaluate(STORE) == {"v": 1, "log": [], "steps": {"fy9-voimat#nosturi": ["sijoitus"]}}, pg.evaluate(STORE))
     chips.nth(2).focus(); pg.keyboard.press("Space")

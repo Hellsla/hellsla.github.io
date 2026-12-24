@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 093c0fa5246d3cda
+CONTENT-HASH: 969a80add5e92125
 
 ## Blocking
+- None.
 
 ## Polish
-- [Minor] lesson.md, "The efficiency is at most 100 %" — the paragraph is now about 140 words — break before "In the figure a battery".
+- None.
 
 ## Checked
-batch delta review: fy6-9 sim-390, fig-1 to fig-6-390, fig-row-1280, the added sentence.
+- batch delta review (en): montage of the packet's listed figure captures at 390 px; diff as given in the batch packet.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

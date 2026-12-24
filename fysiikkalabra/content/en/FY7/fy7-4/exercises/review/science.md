@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 758c489bb579f75b
+CONTENT-HASH: 8eaaa08ff412a728
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- exercises.json fy7-4-L2-02 (mistake 0.007543) — carried over from the previous report, not in this diff: the value comes from the rounded 0.074 T, while the graph's 0.300 g/A gives 0.0075 — optionally write 0.0075.
 
 ## Checked
-- Delta review: new task fy7-4-L2-09, the rewritten Formula chains, the split paragraphs and the changed L3-03 principle, read in the current files.
-- All 20 numeric answers recomputed with own formulas; every one agrees with answers.py and exercises.json within tolerance.
-- L2-09: B = 0.45 N / (6.0 A · 0.25 m) = 0.30 T. Law, perpendicular condition, unit, 3 % tolerance and two figures are right; the 30° check gives 0.30 T.
-- Graph fy7-4/force-angle: the curve is 0.45 sin α, points within 0.005 N of it, and an own fit gives F_max = 0.451 N. The point (90°; 0.45 N) can be read from the grid; no B or formula is shown; the English description gives the same data.
-- Aligned Formula chains (L1-07, L1-08, L2-02, L2-04 to L2-07, L3-01, L3-03 to L3-05): each line follows from the law and ends in the expression that is substituted.
-- L3-03: horizontal force / weight = tan 74° = 3.49, so "about 3.5 times" and the need for sideways supports are right; 1.813 kA is unchanged.
-- L2-08 option figures (code): current down, field to the right, force towards the viewer; exactly one correct option, and the feedback agrees.
-- Paragraph splits lose no reason or condition.
+- Delta review: only the three changed feedback lines were judged; the rest stands as approved earlier. Answers, mistake values, units and tolerances are unchanged by the diff.
+- L1-02: "the angle between the current and the field" matches the angle $\alpha$ of the lesson's $F = IlB\sin\alpha$; the velocity is gone. Recomputed 0.193 N; without the angle 0.30 N.
+- L2-01: recomputed 3.20 mN; without $\pi$ 10.05 mN, so the feedback names the right error.
+- L3-05: recomputed 54.2 A; without $\pi$ 30.61 A, so the feedback names the right error.
+- All three mistake values lie outside the accepted range of the right answer.
+- The LaTeX form of π changes no meaning.
+- Hash identical at the start and the end.

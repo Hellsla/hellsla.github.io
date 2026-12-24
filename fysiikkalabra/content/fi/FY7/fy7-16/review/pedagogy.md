@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 824db2506382584f
+CONTENT-HASH: ed69ab731eb533e7
 
 ## Blocking
 - none
 
 ## Polish
-- Simulaatio 390 px:n kuvassa tekstit "vastaanotinkäämi" ja "puhelin" ovat kenttäviivojen päällä, ja kun z = 3 mm, vastaanottimen kuparipisteet osuvat lähettimen johdinmerkkien päälle. Geometria on entinen, uusi piirtotapa ei pahenna asiaa.
-- Kuvaajan käyrä alkaa kohdasta z = 3 mm, mutta akselin merkinnät ovat 0, 10, 20 ...; merkintä kohtaan 3 mm auttaisi.
+- inquiry.json:108, :140 — four predictions on the core path (the rule is 1–2); the two answered by reading add workload — NYT "ennuste-kattila", "ennuste-kuitu" required -> UUSI add "optional": true.
+- inquiry.json, simulaatio howto — at z = 20 mm both R1 = 20 mm and 40 mm show one line per side although e0 is 0,87 V and 1,23 V — NYT "viivojen määrä kertoo vuon suuruuden" -> UUSI "viivojen määrä kertoo vuon suuruuden karkeasti; pienet erot näet lukemista".
+- lesson.md:18 — one paragraph holds distance, figure key and ferrite plate — NYT one paragraph -> UUSI new paragraph at "Käämien taakse asetetaan".
+- lesson.md:62 — long steel and aluminium paragraph — NYT one paragraph -> UUSI split before "Alumiini ja kupari eivät".
 
 ## Checked
-- Luin koko paketin suomeksi, myös jokaisen inquiry.jsonin otsikon, vaihtoehdon, palautteen, vihjeen ja virhearvon, lähtölipun ja simulaation tekstit. Ei käännösvirheitä, eikä mikään teksti paljasta vastausta ennen sitoutumista.
-- Polku vastaa paikkaa: induktio, pyörrevirrat ja kokonaisheijastuminen yhdistetään kolmessa laitteessa. Neljä ennustetta: 1 ja 2 kumoutuvat mallin arvoilla, 3 ja 4 odottavat teoriaa. Väärien vaihtoehtojen palaute korjaa virhekäsityksen.
-- Kokeissa vain yksi suure vaihtuu ja toinen on lukittu. Koe 1 kumoaa vaihtoehdot "lähes kaikki", "puolet" ja "ei mitään", koe 2 kumoaa vaihtoehdon "samankokoinen on paras" etäisyydellä 20 mm. Johtopäätöksen kriteerit ovat havaittavia ja vastaavat mallivastausta. Mittausaineistolla (Ravenscraft) on lähde ja varaus.
-- Esimerkki on porrastettu seitsemään vaiheeseen. Siirtotehtävässä on kolme vihjettä ja todellisia virhearvoja. Tarkistuskysymykset testaavat käsitteitä.
-- Simulaation muutos (vain piirtokoodi, git diffin mukaan): avasin kaikki jälkeen-kuvat (alku z3, z8/R10, z15/R20, z40/R40, koko sim 1280 px). Vastaanottimen läpi kulkevien viivojen hehku säilyttää värin ja viivan paksuuden, joten väri ei ole ainoa tieto. Kuvaajan piste ja käyrä erottuvat paremmin. Tekstit ja paikat ovat ennallaan ja luettavissa, ja 1280 px:n asettelu (sim kokeiden vieressä) toimii.
-- Tiiviste sama alussa ja lopussa.
+- Full lesson and inquiry: three devices, each with its phenomenon and limit; opening question answered.
+- Koe 1 and koe 2 run at 390 px: 0,869 V at 20 mm and 1,229 V at R1 = 40 mm, matching feedback.
+- Both experiments can refute their predictions; locked parameter shown as constant.
+- Measured charging data used with source; question and mistakes sound.
+- Theory figures at 390 px legible beside their text.
+- Worked example staged; siirto recomputed (0,775 mT); exit ticket sound.

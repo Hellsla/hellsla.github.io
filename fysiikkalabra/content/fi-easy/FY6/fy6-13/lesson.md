@@ -89,7 +89,7 @@ Varauksen siirtäminen levystä toiseen vaatii työtä. Positiivinen levy vetä�
 ### Läpilyöntilujuus
 Jokainen eriste kestää vain tietyn suuruisen sähkökentän. Eristeen **läpilyöntilujuus** $E_\text{max}$ (MAFY-taulukossa läpilyöntikestävyys) on suurin kenttä, jonka eriste kestää. Kun kenttä ylittää sen, eristeen molekyyleistä irtoaa elektroneja. Eriste alkaa johtaa, ja levyjen välillä purkautuu kipinä. Kondensaattori voi silloin vaurioitua pysyvästi. Siksi jokaiseen kondensaattoriin on merkitty suurin sallittu jännite. Ilman läpilyöntilujuus on noin $3\,\text{MV/m}$. Salama on ilman läpilyönti suuressa mittakaavassa.
 
-Suuri kondensaattori voi säilyttää vaarallisen jännitteen pitkään sen jälkeen, kun laite on irrotettu sähköverkosta. Esimerkiksi mikroaaltouunin ja salamalaitteen kondensaattorit voivat antaa sähköiskun. Siksi avattua laitetta ei kosketa, ennen kuin kondensaattorit on purettu.
+Suuri kondensaattori voi säilyttää vaarallisen jännitteen pitkään sen jälkeen, kun laite on irrotettu sähköverkosta. Esimerkiksi mikroaaltouunin ja salamalaitteen kondensaattorit voivat antaa sähköiskun. Siksi avattua laitetta ei kosketa, ennen kuin kondensaattorit on purettu. Purkamisen tekee ammattilainen, joka varmistaa mittaamalla, ettei jännitettä ole.
 
 ## Kaava: Kapasitanssi ja kondensaattorin energia
 Kondensaattorin kapasitanssi on varauksen ja jännitteen suhde:

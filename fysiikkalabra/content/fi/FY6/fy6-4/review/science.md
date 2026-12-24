@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1d3081325e111496
+CONTENT-HASH: 15d081b558112512
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: the three prerequisite lines (U = RI for a resistor, meter connections, conventional current from + to − in the outer circuit) are right and agree with the earlier chapters' wording. No choice item is touched by the diff shown. Hash the same at the start and the end.
+- Whole text and inquiry. Mixed circuit 90 ohm, 0.10 A, 0.033 A; transfer 0.30 A, 5.4 V; wrong values 0.109 and 0.6: agree.
+- New pictures mixed, siirto-mixed, task-mixed: one resistor in series with a parallel pair; right part of mixed is the correct equivalent circuit; battery polarity right.
+- Simulation code is unchanged since the last pass; its model and limits were judged from the packet, it was not run again.

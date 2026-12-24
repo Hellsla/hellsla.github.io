@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Kuormitettu paristo",
+ "variantit": {
+  "virta": {
+   "tilanne": {
+    "aa": "AA-pariston lähdejännite on ${{E}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Paristoon kytketään vastus ${{R}}\\,\\Omega$.",
+    "yhdeksan": "Yhdeksän voltin pariston lähdejännite on ${{E}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Paristoon kytketään vastus ${{R}}\\,\\Omega$."
+   },
+   "kysymys": "Kuinka suuri virta paristosta otetaan? Vastaa ampeereina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{V}$, $R_\\text{s}={{rs}}\\,\\Omega$ ja $R={{R}}\\,\\Omega$. Kysytty: virta $I$.",
+    "**Periaate.** Sisäinen resistanssi on sarjassa kuorman kanssa.",
+    "**Kaava.** $E-R_\\text{s}I-RI=0$, joten $I=\\dfrac{E}{R+R_\\text{s}}$.",
+    "**Muunnos.** Yksikkömuunnoksia ei tarvita.",
+    "**Sijoitus.** $I=\\dfrac{ {{E}}\\,\\text{V} }{ {{R}}\\,\\Omega+{{rs}}\\,\\Omega }$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Virta on pienempi kuin $E:R$, koska myös sisäinen resistanssi vastustaa."
+   ],
+   "kuva_alt": "Kytkentäkaavio: katkoviivalla rajattu paristo, jossa on lähdejännite E ja sisäinen resistanssi Rs sarjassa, sekä pariston napoihin kytketty kuormavastus R."
+  },
+  "napajannite": {
+   "tilanne": {
+    "aa": "AA-pariston lähdejännite on ${{E}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Paristoon kytketään vastus ${{R}}\\,\\Omega$.",
+    "yhdeksan": "Yhdeksän voltin pariston lähdejännite on ${{E}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Paristoon kytketään vastus ${{R}}\\,\\Omega$."
+   },
+   "kysymys": "Mikä on pariston napajännite?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{V}$, $R_\\text{s}={{rs}}\\,\\Omega$ ja $R={{R}}\\,\\Omega$. Kysytty: napajännite $U$.",
+    "**Periaate.** Sisäisessä resistanssissa on jännitehäviö, joten napajännite on lähdejännitettä pienempi.",
+    "**Kaava.** $I=\\dfrac{E}{R+R_\\text{s}}$ ja $U=RI$.",
+    "**Muunnos.** Yksikkömuunnoksia ei tarvita.",
+    "**Sijoitus.** $U=\\dfrac{ {{R}}\\,\\Omega\\cdot {{E}}\\,\\text{V} }{ {{R}}\\,\\Omega+{{rs}}\\,\\Omega }$",
+    "**Vastaus.** $U={{a}}\\,\\text{V}$. Lähtöarvoista epätarkin on sisäinen resistanssi. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Napajännite on pienempi kuin lähdejännite."
+   ],
+   "kuva_alt": "Kytkentäkaavio: katkoviivalla rajattu paristo, jossa on lähdejännite E ja sisäinen resistanssi Rs sarjassa, sekä pariston napoihin kytketty kuormavastus R."
+  }
+ },
+ "virheet": {
+  "virta-ei-sisainen": "Sisäinen resistanssi puuttuu: se on sarjassa kuorman kanssa.",
+  "virta-vain-sisainen": "Tämä on oikosulkuvirta. Piirissä on myös kuorma $R$.",
+  "napajannite-lahde": "Tämä on lähdejännite. Virran kulkiessa sisäisessä resistanssissa on jännitehäviö.",
+  "napajannite-havio": "Tämä on sisäisen resistanssin jännitehäviö, ei napajännite."
+ }
+}

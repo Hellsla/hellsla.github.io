@@ -1,0 +1,368 @@
+{
+ "title": "Kvantti-ilmiöt, ydin ja säteily",
+ "calc": {
+  "A15": "500*0.5**(15/6.0)",
+  "lam5": "0.693147/(6.0*3600)*100000",
+  "N13": "500*6.0*3600/0.693147/10000000"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY9 · kertaus",
+   "fig": "fy9-moderni/hero",
+   "keys": [
+    "Energia on kvantittunut",
+    "Puoliintumisaika ja hajoamislaki",
+    "Säteilyannos ja suojautuminen"
+   ],
+   "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja pohdinta."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Mikä irrottaa elektroneja sinkkilevystä?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Punainen valo ei irrota sinkkilevystä yhtään elektronia. Mikä auttaa?",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "text": "Punaista valoa lisää"
+      },
+      {
+       "text": "Valaistaan pidempään"
+      },
+      {
+       "text": "Himmeä UV-valo",
+       "right": true
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C.** Yksi fotoni luovuttaa energiansa yhdelle elektronille, ja fotonin energian $hf$ määrää taajuus. UV-fotonille $hf > W$ (sinkki: $W \\approx 4{,}3\\,\\text{eV}$, eli $\\lambda < 290\\,\\text{nm}$)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/zinc",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "fotonit",
+   "title": "Fotoni ja atomi",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "E = hf = \\frac{hc}{\\lambda}",
+     "main": true,
+     "f": false
+    },
+    {
+     "math": "hf = W + E_\\text{k,max}"
+    },
+    {
+     "math": "hf = E_\\text{y} - E_\\text{a}"
+    },
+    {
+     "p": "$1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$"
+    }, {"p": "$hc \\approx 1240\\,\\text{eV}\\,\\text{nm}$"}
+   ],
+   "right": [
+    {
+     "fig": "kalvo/levels",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ydin",
+   "title": "Hajoaminen ja ydinenergia",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "N = N_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}",
+     "main": true,
+     "f": false
+    },
+    {
+     "math": "A = \\lambda N, \\quad \\lambda = \\frac{\\ln 2}{T_{1/2}}"
+    },
+    {
+     "math": "E = \\Delta m\\,c^2"
+    },
+    {
+     "p": "Hajoamisyhtälössä massaluku ja varausluku säilyvät."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/decay",
+     "f": false
+    }
+   ]
+  },
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Sattuma ja puoliintumisaika", "sim": "fy8-9", "poster": "fy9-moderni/hero", "notes": "Katkoviiva ennustaa 100 ydintä hetkellä 40 s. Arvaa, onko jäljellä täsmälleen 100. Vertaa pientä ja suurta ydinmäärää ja toista arvonta."},
+  {
+   "type": "teoria",
+   "id": "sateily",
+   "title": "Säteily ja annos",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "D = \\frac{E}{m}, \\quad H = w_\\text{R} D",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "$w_\\text{R}$: alfa $20$, beeta ja gamma $1$."
+    },
+    {
+     "math": "I = I_0 e^{-\\mu x}"
+    }, {"p": "Vaimenemislaki koskee gamma- ja röntgensäteilyä."},
+    {
+     "p": "Säteilyltä suojaudutaan **ajalla**, **etäisyydellä** ja **suojalla**."
+    }, {"symbols": [["$\\dot{H}$", "annosnopeus ($\\text{Sv/h}$)"]]}
+   ],
+   "right": [
+    {
+     "fig": "kalvo/distance-theory",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "tunnista",
+   "title": "Mistä tunnistan, mitä tarvitsen?",
+   "left": [
+    {
+     "fig": "kalvo/tunnista",
+     "f": false
+    }
+   ],
+   "notes": "Kysy ensin: mitä yksi hiukkanen tekee? Vasta sitten lasketaan, kuinka monta niitä on."
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-taso",
+   "title": "Virhe 1: onko fotonin energia $1{,}51\\,\\text{eV}$?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "”Vetyatomi siirtyy tasolta $3$ tasolle $2$, joten fotonin energia on $1{,}51\\,\\text{eV}$.” Mikä on vialla?",
+     "f": false
+    },
+    {
+     "p": "Fotonin energia on tasojen **erotus**:"
+    },
+    {
+     "math": "hf = E_3 - E_2 = 1{,}89\\,\\text{eV}",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/levels",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-puoli",
+   "title": "Virhe 2: montako ydintä jää?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Näytteessä on $16$ ydintä. Kuinka monta on keskimäärin jäljellä kahden puoliintumisajan kuluttua?",
+     "f": false
+    },
+    {
+     "p": "**Neljä.** Ensin $16 \\to 8$, sitten $8 \\to 4$."
+    },
+    {
+     "p": "Jokainen puoliintumisaika puolittaa **jäljellä olevan**. Hajoamislaki kuvaa suurta ydinjoukkoa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/nuclei",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-etaisyys",
+   "title": "Virhe 3: kaksinkertainen etäisyys",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Etäisyys pistemäiseen lähteeseen kaksinkertaistetaan. Mitä annosnopeudelle käy?",
+     "f": false
+    },
+    {
+     "p": "Se pienenee **neljäsosaan**, koska säteily jakautuu nelinkertaiselle pallon pinnalle."
+    },
+    {
+     "math": "\\dot{H}_2 = \\dot{H}_1 \\left(\\frac{r_1}{r_2}\\right)^2",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/distance",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Merkkiaine sairaalassa",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Teknetium-99m-näytteen aktiivisuus on aluksi $500\\,\\text{MBq}$, ja puoliintumisaika on $6{,}0\\,\\text{h}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuri on aktiivisuus $15\\,\\text{h}$ kuluttua?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka monta teknetium-99m-ydintä näytteessä on aluksi?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tc",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "pen": true,
+   "title": "Ratkaisu: merkkiaine sairaalassa",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Jokainen puoliintumisaika puolittaa aktiivisuuden"
+    },
+    {
+     "math": "A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}} = 500\\,\\text{MBq} \\cdot \\left(\\tfrac{1}{2}\\right)^{15\\,\\text{h}/6{,}0\\,\\text{h}}"
+    },
+    {
+     "math": "A \\approx {n:A15:2}\\,\\text{MBq}"
+    },
+    {
+     "h": "b) Aktiivisuus ja ytimien määrä: $A = \\lambda N$"
+    },
+    {
+     "math": "\\lambda = \\frac{\\ln 2}{T_{1/2}} = \\frac{\\ln 2}{21\\,600\\,\\text{s}} \\approx {n:lam5:3} \\cdot 10^{-5}\\,\\tfrac{1}{\\text{s}}"
+    },
+    {
+     "math": "N = \\frac{A_0}{\\lambda} = \\frac{5{,}00 \\cdot 10^{8}\\,\\text{Bq}}{{n:lam5:3} \\cdot 10^{-5}\\,\\tfrac{1}{\\text{s}}} \\approx {n:N13:2} \\cdot 10^{13}"
+    },
+    {
+     "answer": "$A \\approx {n:A15:2}\\,\\text{MBq}$ ja $N \\approx {n:N13:2} \\cdot 10^{13}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tc-solved",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: 15 h on 2,5 puoliintumisaikaa, joten aktiivisuus on 1/4:n (125 MBq) ja 1/8:n (62,5 MBq) välillä."
+  },
+  {
+   "type": "pohdi",
+   "id": "kasvivalo",
+   "title": "Miksi kasvivalo ei vaurioita DNA:ta?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kasvivalojen teho on kilowatteja, hammasröntgenin paljon pienempi. Kumpi voi ionisoida, ja miksi?",
+     "f": false
+    },
+    {
+     "p": "**Röntgen.** Suurempi teho tuo vain enemmän samanlaisia fotoneja, eikä yksikään punainen fotoni irrota elektronia molekyylistä.",
+     "f": "x"
+    },
+    {
+     "p": "Yksi röntgenfotoni kantaa yli $30\\,000$-kertaisen energian.",
+     "f": "x"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/scale",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "sidos",
+   "title": "Miksi sekä fissio että fuusio vapauttavat energiaa?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Voimala halkaisee uraania, Aurinko yhdistää vetyä. Miten kumpikin voi vapauttaa energiaa?",
+     "f": false
+    },
+    {
+     "p": "Kummassakin tuotteiden **sidosenergia nukleonia kohti** on suurempi.",
+     "f": "x"
+    },
+    {
+     "p": "Tuotteiden massa on silloin pienempi: $E = \\Delta m\\,c^2$.",
+     "f": "x"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/binding",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "kooste",
+   "title": "Kooste",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "**Fotoni:** energian määrää taajuus, $E = hf$.",
+      "**Siirtymä:** fotonin energia on tasojen erotus.",
+      "**Puoliintumisaika** puolittaa jäljellä olevan.",
+      "**Ydinreaktio:** $E = \\Delta m\\,c^2$.",
+      "**Annos:** $D = \\frac{E}{m}$, $H = w_\\text{R}D$."
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/decay",
+     "f": false
+    }
+   ]
+  }
+ ]
+}

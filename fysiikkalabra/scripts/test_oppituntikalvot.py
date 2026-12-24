@@ -9,7 +9,7 @@ address outside the folder; no page of the site's sources and not the presentati
 Browser: at 1920x1080 (full screen: no bar, no padding) no console error, nothing outside its slide or scrolled, running
 text at least 36 px and figure labels at least as large as the running text; the simulation's frame is loaded only on its slide, and Page Down
 from inside it moves the deck; at 390 px no sideways scroll of the page; printed, every step is shown."""
-import argparse, functools, http.server, json, pathlib, re, shutil, socketserver, sys, tempfile, threading
+import argparse, concurrent.futures, functools, http.server, inspect, json, os, pathlib, re, shutil, socketserver, subprocess, sys, tempfile, threading
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -17,12 +17,14 @@ import _browser, oppituntikalvot as ok
 
 ROOT = HERE.parent
 passed = failed = 0
+FAILED = []
 
 
 def check(name, good, detail=""):
     global passed, failed
     if good: passed += 1
-    else: failed += 1; print(f"FAIL {name}" + (f": {detail}" if detail else ""))
+    else:
+        failed += 1; FAILED.append(f"FAIL {name}" + (f": {detail}" if detail else "")); print(FAILED[-1])
 
 
 class Quiet(http.server.SimpleHTTPRequestHandler):
@@ -54,37 +56,51 @@ MEASURE = r"""() => {
 }"""
 
 
+def static(p):
+    """The checks of one deck that need no browser."""
+    folder, deck = ok.load(p, "fi")
+    files = ok.render(p)
+    page = files[f"{folder.name}.html"]
+    check(f"{folder.name}: 12-17 slides", 12 <= len(deck["slides"]) <= 17, len(deck["slides"]))
+    for name, text in files.items():
+        check(f"{name}: noindex", '<meta name="robots" content="noindex">' in text)
+        check(f"{name}: nothing from outside", not re.search(r'(?:src|href)="(?:https?:)?//', text))
+    ids = re.findall(r'<[^<>]*\sid="([^"]+)"', page)
+    check(f"{folder.name}: every id on the page is one of a kind (a figure used twice keeps its parts)", len(ids) == len(set(ids)), sorted({i for i in ids if ids.count(i) > 1})[:4])
+    photos = re.findall(r'<figure[^>]*\bcredited\b[^>]*>.*?</figure>', page, re.S)
+    check(f"{folder.name}: every photograph has its creator and licence on the slide", all("<figcaption>" in f for f in photos), photos[:1])
+    check(f"{folder.name}: no unfilled number and no raw maths delimiter left open", "{n:" not in page)
+    pencils(folder.name, deck)
+    nums = ok.computed(folder, deck.get("calc"))
+    for key in ("ex-v", "ex-T", "sim-v-r1", "sim-v-r2"):
+        if key in nums: check(f"{folder.name}: {key} is computed", nums[key] > 0)
+    ex_file = folder / "exercises/exercises.json"                # a FY9 unit has no exercises of its own
+    exs = json.loads(ex_file.read_text()) if ex_file.is_file() else {}
+    source = p.read_text()
+    given = [e for v in exs.values() if isinstance(v, list) for e in v]
+    check(f"{folder.name}: no exercise is used on a slide (its solution would be shown in class)", not [e["id"] for e in given if e["id"] in source])
+    # nor under another name: no two-number set of a task's text stands on one example slide
+    num = lambda s: {x.replace("{,}", ".") for x in re.findall(r"\d+(?:(?:\{,\}|\.)\d+)?(?=\\,\\text)", s)}
+    for s in (s for s in deck["slides"] if s["type"] == "esimerkki"):
+        mine = num(json.dumps(s.get("left", []), ensure_ascii=False).replace("\\\\", "\\"))
+        same = [e["id"] for e in given if len(num(e.get("text", ""))) > 1 and num(e.get("text", "")) <= mine]
+        check(f"{folder.name} {s['id']}: the example is no task of the chapter", not same, same)
+
+
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--shots"); a = ap.parse_args()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--shots"); ap.add_argument("--jobs", type=int, default=(os.cpu_count() or 2) * 3 // 2, help="decks tested at a time")
+    ap.add_argument("--deck", help="one deck only, without the checks of the template (what a parallel run starts)")
+    a = ap.parse_args()
     paths = ok.sources()
+    if a.deck:
+        paths = [p for p in paths if p.parent.name == a.deck]
+        check(f"there is a deck {a.deck}", paths)
+        for p in paths: static(p)
+        browser(paths, a.shots, template=False)
+        return report()
     check("there is at least one deck", paths)
-    for p in paths:
-        folder, deck = ok.load(p, "fi")
-        files = ok.render(p)
-        page = files[f"{folder.name}.html"]
-        check(f"{folder.name}: 12-17 slides", 12 <= len(deck["slides"]) <= 17, len(deck["slides"]))
-        for name, text in files.items():
-            check(f"{name}: noindex", '<meta name="robots" content="noindex">' in text)
-            check(f"{name}: nothing from outside", not re.search(r'(?:src|href)="(?:https?:)?//', text))
-        ids = re.findall(r'<[^<>]*\sid="([^"]+)"', page)
-        check(f"{folder.name}: every id on the page is one of a kind (a figure used twice keeps its parts)", len(ids) == len(set(ids)), sorted({i for i in ids if ids.count(i) > 1})[:4])
-        photos = re.findall(r'<figure[^>]*\bcredited\b[^>]*>.*?</figure>', page, re.S)
-        check(f"{folder.name}: every photograph has its creator and licence on the slide", all("<figcaption>" in f for f in photos), photos[:1])
-        check(f"{folder.name}: no unfilled number and no raw maths delimiter left open", "{n:" not in page)
-        pencils(folder.name, deck)
-        nums = ok.computed(folder, deck.get("calc"))
-        for key in ("ex-v", "ex-T", "sim-v-r1", "sim-v-r2"):
-            if key in nums: check(f"{folder.name}: {key} is computed", nums[key] > 0)
-        exs = json.loads((folder / "exercises/exercises.json").read_text())
-        source = p.read_text()
-        given = [e for v in exs.values() if isinstance(v, list) for e in v]
-        check(f"{folder.name}: no exercise is used on a slide (its solution would be shown in class)", not [e["id"] for e in given if e["id"] in source])
-        # nor under another name: no two-number set of a task's text stands on one example slide
-        num = lambda s: set(re.findall(r"\d+(?:\{,\}\d+)?(?=\\,\\text)", s))
-        for s in (s for s in deck["slides"] if s["type"] == "esimerkki"):
-            mine = num(json.dumps(s.get("left", []), ensure_ascii=False).replace("\\\\", "\\"))
-            same = [e["id"] for e in given if len(num(e.get("text", ""))) > 1 and num(e.get("text", "")) <= mine]
-            check(f"{folder.name} {s['id']}: the example is no task of the chapter", not same, same)
+    english()
     linked = [f.relative_to(ROOT).as_posix() for d in ("templates", "content", "assets/shared/esitykset") for f in (ROOT / d).rglob("*")
               if f.suffix in (".html", ".js", ".md") and f.is_file() and "vendor" not in f.parts and re.search(r"""["'(/]kalvot/[a-z]+\d*-\d+""", f.read_text(errors="ignore"))]
     check("no page or the presentations' catalogue links a deck", not linked, linked[:3])
@@ -92,7 +108,14 @@ def main():
               and re.search(r"""["'/]kalvot/""", f.read_text(errors="ignore"))]
     check("no script (the search index and the front pages among them) writes an address of a deck", not others, others)
     unlisted()
-    browser(paths, a.shots)
+    published()
+    parallel(paths, a.shots, max(1, a.jobs))
+    browser([], a.shots)                 # the kinds of slide that no deck may happen to have
+    report()
+
+
+def report():
+    if FAILED and not any(x == "--deck" for x in sys.argv): print("\nFAILED:\n  " + "\n  ".join(FAILED))
     print(f"test_oppituntikalvot: {passed} passed, {failed} failed")
     sys.exit(1 if failed else 0)
 
@@ -103,6 +126,52 @@ def pencils(lid, deck):
     check(f"{lid}: at most 5 pencils and at most a third of the slides", sum(pen) <= min(5, len(pen) // 3), sum(pen))
     check(f"{lid}: never a pencil on three slides in a row", not any(all(pen[i:i + 3]) for i in range(len(pen) - 2)))
     check(f"{lid}: at most one solution has a pencil", sum(p for p, s in zip(pen, deck["slides"]) if s["type"] == "ratkaisu") <= 1)
+
+
+# Finnish words that no English sentence has
+FINNISH = re.compile(r"(?<![\w-])(ja|että|kun|joka|mikä|kuinka|miksi|sekä|vastaus|kirjoita|vihkoon|ratkaisu|esimerkki|kumpi|ovat|sama|suurempi|nopeus|voima|aika|massa|simulaatio)(?![\w-])", re.I)
+
+
+def english():
+    """The English decks: the same slides and pencils as the Finnish ones, every figure word translated, no Finnish left."""
+    fi = {p.parent.relative_to(ok.ROOT / "content/fi").as_posix(): p for p in ok.sources(lang="fi")}
+    en = {p.parent.relative_to(ok.ROOT / "content/en").as_posix(): p for p in ok.sources(lang="en")}
+    check("every English deck has its Finnish one", not set(en) - set(fi), sorted(set(en) - set(fi)))
+    started = {k.split("/")[0] for k in en}
+    lacking = sorted(k for k in set(fi) - set(en) if k.split("/")[0] in started)
+    check("a course with English decks has every chapter in English", not lacking, lacking)
+    for key in sorted(set(en) & set(fi)):
+        (_, a), (folder, b) = ok.load(fi[key], "fi"), ok.load(en[key], "en")
+        shape = lambda d: [(s.get("id"), s["type"], s.get("pen", ok.KINDS[s["type"]][2])) for s in d["slides"]]
+        check(f"{key} en: the same slides and pencils as in Finnish", shape(a) == shape(b), [x for x in zip(shape(a), shape(b)) if x[0] != x[1]][:3] or (len(shape(a)), len(shape(b))))
+        missing = []
+        page = ok.render(en[key], "en", missing)[f"{folder.name}-en.html"]
+        check(f"{key} en: every word of the figures is translated (kalvot_figures.json)", not missing, missing[:8])
+        seen = re.sub(r"<(script|style)\b.*?</\1>", " ", page, flags=re.S)
+        seen = " ".join(re.findall(r'(?:alt|aria-label|title)="([^"]*)"', seen)) + " " + re.sub(r"<[^>]+>", " ", seen)
+        left = sorted({m.group(1) for m in FINNISH.finditer(seen)})
+        check(f"{key} en: no Finnish on the slides", not left, left)
+        check(f"{key} en: says it is English", '<html lang="en"' in page)
+
+
+def published():
+    """Every language of the decks is published (B 879, B 914, B 928); each page is noindex and not in the sitemap."""
+    import deploy_site
+    build = (ok.ROOT / "scripts/build.py").read_text(encoding="utf-8")
+    check("build: the lesson slides are written in every language", re.findall(r"oppituntikalvot\.write\(([^)]*)\)", build) == ["SITE, only"])   # only: the one lesson of a single-lesson build, None in a full build; no language is chosen
+    check("write: the second argument is a lesson, not a language", list(inspect.signature(ok.write).parameters) == ["out", "lesson", "lang"])
+    with tempfile.TemporaryDirectory() as tmp:
+        made = ok.write(tmp)
+        out = pathlib.Path(tmp)
+        english = [p for p in ok.sources(lang="en")]
+        check("every English deck is written", all(f"{ok.OUT_DIR}/{p.parent.name}-en.html" in made for p in english), len(english))
+        open_ = [f.name for f in (out / ok.OUT_DIR).glob("*.html") if '<meta name="robots" content="noindex">' not in f.read_text(encoding="utf-8")]
+        check("every page of the slides is noindex", not open_, open_[:3])
+        index = (out / ok.OUT_DIR / "index.html").read_text(encoding="utf-8")
+        check("the list links every English deck", all(f'href="{p.parent.name}-en.html"' in index for p in english))
+        (out / "index.html").write_text("<!doctype html><title>x</title><body>x</body>")
+        deploy_site.write_extras(out)
+        check("no deck of any language is in the sitemap", "kalvot" not in (out / "sitemap.xml").read_text())
 
 
 def unlisted():
@@ -173,6 +242,32 @@ def sim_ready(pg):
     return True
 
 
+# a label that runs past its picture's edge is cut off (a translated word is often longer)
+CUT = r"""() => { const out = [];
+  for (const s of document.querySelectorAll('.slide.cur svg.sfig')) { const r = s.getBoundingClientRect(); if (!r.width) continue;
+    for (const k of s.querySelectorAll('foreignObject .katex-html')) { const b = k.getBoundingClientRect();
+      if (b.width && (b.left < r.left - 3 || b.right > r.right + 3 || b.top < r.top - 3 || b.bottom > r.bottom + 3)) out.push(k.textContent.trim().slice(0, 30)); } }
+  return out.slice(0, 3);
+}"""
+
+
+# no white sheet behind a picture (teacher 2026-12-23, B 825): a white or nearly white shape that covers most of the
+# drawing, or a large part of it up to two of its edges, is a background; a white object (a mug, a clock face, a paper) is not
+WHITEBG = r"""() => { const out = [], white = c => { const m = (c || '').match(/[\d.]+/g); return m && m[0] >= 245 && m[1] >= 245 && m[2] >= 245 && (m.length < 4 || +m[3] > .5); };
+  for (const s of document.querySelectorAll('.slide.cur svg.sfig, .slide.cur .simbox:not(:has(iframe[src])) svg.sfig')) {
+    const r = s.getBoundingClientRect(); if (!r.width) continue;
+    if (white(getComputedStyle(s).backgroundColor)) out.push('svg background');
+    for (const e of s.querySelectorAll('rect, path, polygon')) {
+      if (e.closest('defs, clipPath, mask, marker, pattern')) continue;
+      const cs = getComputedStyle(e); if (!white(cs.fill) || +cs.fillOpacity < .5) continue;
+      const b = e.getBoundingClientRect(), w = Math.max(0, Math.min(b.right, r.right) - Math.max(b.left, r.left)), h = Math.max(0, Math.min(b.bottom, r.bottom) - Math.max(b.top, r.top));
+      const part = w * h / (r.width * r.height), edges = (b.left <= r.left + 3) + (b.top <= r.top + 3) + (b.right >= r.right - 3) + (b.bottom >= r.bottom - 3);
+      if (part > .6 || (part > .25 && edges >= 2)) out.push(e.tagName + ' ' + Math.round(part * 100) + ' % of the drawing');
+    } }
+  return out.slice(0, 3);
+}"""
+
+
 def keys(pg, lid, k):
     """Whatever the simulation has (a button, a select, a slider, or only its picture), it does not keep the next key."""
     pg.evaluate(f"kalvot.show({k})")
@@ -217,7 +312,8 @@ def extras(b, tmp, url, shots):
     if shots: pg.screenshot(path=str(pathlib.Path(shots) / "extra-ennusta.png"))
     pg.evaluate("kalvot.show(2, true)"); pg.wait_for_timeout(600)
     check("options beside a side column: the right card is marked on the answer's step", pg.evaluate("getComputedStyle(document.querySelector('#c li[data-right]')).boxShadow") != "none")
-    check("three cards stand in three columns", pg.evaluate("getComputedStyle(document.querySelector('#c .opts')).gridTemplateColumns.split(' ').length") == 3)
+    check("three text cards keep two columns, clear of the side column", pg.evaluate("getComputedStyle(document.querySelector('#c .opts')).gridTemplateColumns.split(' ').length") == 2
+          and pg.evaluate("Math.max(...[...document.querySelectorAll('#c .opts li')].map(e => e.getBoundingClientRect().right)) <= document.querySelector('#c .side').getBoundingClientRect().left + 1"))
     pg.set_viewport_size({"width": 1880, "height": 975})
     pg.goto(url + "fy3-5-sim.html")
     try: pg.locator("#sim-root canvas").first.wait_for(timeout=20000); pg.wait_for_timeout(800); loaded = True
@@ -228,15 +324,34 @@ def extras(b, tmp, url, shots):
     pg.close()
 
 
-def browser(paths, shots):
+def parallel(paths, shots, jobs):
+    """Every deck in a process and a browser of its own, `jobs` at a time."""
+    global passed, failed
+    def one(p):
+        cmd = [sys.executable, __file__, "--deck", p.parent.name] + (["--shots", shots] if shots else [])
+        try: r = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+        except subprocess.TimeoutExpired: return p.parent.name, 0, [f"FAIL {p.parent.name}: the deck's run took over 10 minutes"], []
+        lines = r.stdout.splitlines()
+        total = re.search(r"test_oppituntikalvot: (\d+) passed, (\d+) failed", r.stdout)
+        bad = [l for l in lines if l.startswith("FAIL")]
+        if not total: bad.append(f"FAIL {p.parent.name}: the deck's run stopped: " + (r.stderr.strip().splitlines() or ["no output"])[-1])
+        return p.parent.name, int(total[1]) if total else 0, bad, [l for l in lines if l.startswith("WARN")]
+    with concurrent.futures.ThreadPoolExecutor(jobs) as pool:
+        for _, good, bad, warn in pool.map(one, paths):
+            passed += good; failed += len(bad); FAILED.extend(bad)
+            for l in warn + bad: print(l)
+
+
+def browser(paths, shots, template=True):
     from playwright.sync_api import sync_playwright
     with tempfile.TemporaryDirectory() as tmp:
-        ok.write(tmp)
+        for p in paths: ok.write(tmp, p.parent.name)
+        if not paths: ok.write(tmp, "fy5-3")
         srv = Server(("127.0.0.1", 0), functools.partial(Quiet, directory=tmp)); threading.Thread(target=srv.serve_forever, daemon=True).start()
         with sync_playwright() as pw:
             b = _browser.launch(pw)
-            for p in paths:
-                lid = p.parent.name; url = f"http://127.0.0.1:{srv.server_address[1]}/kalvot/{lid}.html"
+            for p, lang in [(p, l) for l in ok.LANGS for p in (paths if l == "fi" else [q for q in ok.sources(lang=l) if q.parent.name in {r.parent.name for r in paths}])]:
+                lid = p.parent.name + ok.suffix(lang); url = f"http://127.0.0.1:{srv.server_address[1]}/kalvot/{lid}.html"
                 errors = []
                 pg = b.new_page(viewport={"width": 1920, "height": 1080}, reduced_motion="reduce")
                 pg.on("pageerror", lambda e: errors.append(str(e))); pg.on("console", lambda m: m.type == "error" and errors.append(m.text))
@@ -259,6 +374,10 @@ def browser(paths, shots):
                         if k == 0:
                             bad = pg.evaluate("() => { const s = document.querySelector('.slide.cur .fig > .sfig'); if (!s) return 0; const r = s.getBoundingClientRect(), v = s.viewBox.baseVal; return Math.abs(r.width / r.height - v.width / v.height) > .03 ? [r.width, r.height, v.width, v.height] : 0; }")
                             check(f"{lid}: the title's picture box is the shape of the picture (no empty bands)", not bad, bad)
+                        cut = pg.evaluate(CUT)
+                        check(f"{lid} slide {k + 1}: no label cut off at its picture's edge", not cut, cut)
+                        white = pg.evaluate(WHITEBG)
+                        check(f"{lid} slide {k + 1}: no white background behind a picture", not white, white)
                         empty = pg.evaluate(EMPTY)
                         if empty > 45: print(f"WARN {lid} slide {k + 1}: {empty} % of the sheet is empty")
                     if shots:
@@ -292,7 +411,7 @@ def browser(paths, shots):
                     if ph.evaluate("document.scrollingElement.scrollWidth > innerWidth + 1"): wide.append(k + 1)
                 check(f"{lid}: no sideways scroll on a phone", not wide, wide)
                 ph.close()
-            extras(b, tmp, f"http://127.0.0.1:{srv.server_address[1]}/kalvot/", shots)
+            if template: extras(b, tmp, f"http://127.0.0.1:{srv.server_address[1]}/kalvot/", shots)
             b.close()
         srv.shutdown()
 

@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 85e73a66af2581ee
+CONTENT-HASH: 9b9032f321646b90
 
 ## Blocking
 
 ## Polish
-- [Minor] exercises/solutions.md fy7-15-L1-06 — the Principle now repeats "surface of (the) water" twice in one sentence — "... along the surface, so the glare from it is polarised in the horizontal direction."
+- [Minor] solutions.md fy7-15 (three solutions, e.g. 15-10 and 15-19) — "**Asked:**" where the other solutions use "Find" — change to "**Find:**".
 
 ## Checked
-- Delta: one sentence in the Principle of fy7-15-L1-06 (no maths, no figure). Opened fy7-15-stage-exercises-390-1: the task card (15-6) is intact.
-- Its solution is closed in that capture and no other capture opened shows it; the new wording was judged from the diff. No exercise visual packet existed, so the diff was read with git.
+- Own 390 px captures (scratch copy), solutions open: 15-1, 15-10, 15-16, 15-19, 15-21, 15-24.
+- New solution figure in 15-24 (three polarisers): labels about 12 px, zoom available, dashed components distinct, order 0°, 45°, 90° clear.
+- E_b now consistent with "background"; "contribution" wording reads well; chains aligned, nothing clipped.
+- All 33 mistake values entered: no KaTeX errors or overflow; samples viewed, the strings read from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5

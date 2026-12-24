@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b735f3d0ac92b639
+CONTENT-HASH: c007a03adbd804a3
 
-Delta review round 2 (work queue 11c): the hints changed since round 1 (s2 c h3, s3 a h3, s4 a h3, s5 b h3, s5 c h3, s6 a h2, s7 b h2), and all other hints re-read against each part's rubric, answer and `sovella/solutions.md`.
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei estäviä.
 
 ## Polish
-None. Round 1 item 1 (s6 a, hint 2: $E = Pt$) is fixed: the hint now writes $W = Pt$, and $E$ again means only the source voltage.
+- Ei huomautettavaa.
 
 ## Checked
-- s2 c, hint 3: during charging the terminal voltage is $E + R_\text{s} I$; this agrees with $U_\text{lat} = E + (R + R_\text{s})I$ and the solution's sign, and gives no number.
-- s3 a, hint 3: asks what line the model $U = E - R_\text{s}I$ gives and how far to extend it; agrees with the solution (one straight line, extended to the vertical axis) without dictating it.
-- s4 a, hint 3: $1\,\text{mm}^2 = 10^{-6}\,\text{m}^2$ is correct; the solution's $0{,}75\cdot10^{-6}\,\text{m}^2$ follows from it.
-- s5 b, hint 3: "is the change larger than the error limits; check with $P = UI$" matches the solution ($(96 \pm 9)$, $(100 \pm 4)$, $(102 \pm 3)\,\Omega$ all cover $100\,\Omega$; $P_\text{max} \approx 0{,}09\,\text{W}$) and leaves the conclusion to the student.
-- s5 c, hint 3: the three factors (number and spread of points, reading accuracy, temperature) are those of the solution and rubric.
-- s7 b, hint 2: shortened; still points correctly at the filament temperature, which the rubric's explanation needs.
-- Unchanged hints: as in round 1, the conversions and the answers they lead to were recomputed and agree; no hint states a final answer; LaTeX with decimal commas.
+- s2 b: 10,4 Ah / 7,5 A = 1,387 h ja 20 km/h · 1,387 h = 27,7 km; pisteytys ja ratkaisu käyttävät samaa lukua (1,39 h antaisi 27,8 km). Vanhaa arvoa 1,39 h ei ole jäljellä.
+- Kuva piiri, uusi pohja ja koodi katsottu: lähde E ja R_s ovat katkeamattomasti sarjassa, pitkä levy (+) on ylhäällä ja virta kulkee plusnavasta R:n kautta miinusnapaan.
+- Aiemmin tarkistettu: Energia on nyt W ja lähdejännite E kaikissa muuttuneissa kohdissa (keitin, varaajan häviöt, suihku) vihjeissä, ratkaisuissa ja pisteytyksessä, kuten teoria sanoo.
+- Aiemmin tarkistettu: Keitin: 2,2 kW · 6,0 h = 13,2 kWh ja aW = 2,09 €. Varaaja: 1600 Wh / 24 h = 66,7 W ja 0,14 €/kWh · 584 kWh = 81,8 €. Suihku: 4190 · 80 · 25 J = 8,38 MJ = 2,33 kWh. Oikein.
+- Aiemmin tarkistettu: Lisäkorjaus bd04c4f4 → 2d2e4b29: lopputarkistuksen vastaus (W = Pt = 1,5 kW · 4,0 h = 6,0 kWh) ja s6 d:n pisteytys (W = 8,38 MJ = 2,33 kWh) käyttävät nyt W:tä; ensimmäinen tarkistus ei löytänyt näitä kahta E:tä. Kaikki E:t on nyt haettu puretusta JSON-tekstistä ja md-tiedostoista: jokainen on lähdejännite.

@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: d396a5506221d390
+CONTENT-HASH: 6ea1543f28f0644e
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-- [Minor] Part headings — "vastaa kaikkiin kohtiin …" and "valitse 4 tehtävästä 2 …" start with a lower-case letter on their own line — capitalise.
-- [Minor] fy6 k6 solution graph at 360 px — red labels "3,0 cm", "4,0 cm" sit close to their points — move them a few pixels further.
-- [Minor] graphs in model answers (k2 U–I, k6 F–r⁻²) — tick labels are small (about 11 px) at 360 px — enlarge when the figures are next edited.
+- [Minor] solutions.md fy6-k7 b Järkevyys — "Ilta käyttää noin kolme neljäsosaa akuston energiasta" — "Illan aikana kuluu noin kolme neljäsosaa akuston energiasta".
+- [Minor] solutions.md fy6-k7 d — "Sisäenergiaksi muuttuu satoja kilowatteja" — "Sisäenergiaksi muuttuva teho on satoja kilowatteja"; same in the next sentence.
+- [Minor] solutions.md fy6-k6 a — "neljäsosagramman painavan kappaleen paino" — "neljäsosagramman massaisen kappaleen paino".
+- [Minor] solutions.md fy6-k3 Hyväksytään myös (390 px) — stacked inline fractions collide — "$2{,}945\,\text{V} : 231\,\Omega$" and "$3{,}015\,\text{V} : 209\,\Omega$".
+- [Minor] koe fy6-k6 figure — "vaaka" touches the balance outline — move the label a few px right.
 
 ## Checked
-- Own captures of preview/fi-easy/FY6-koe.html at 360 px, all boxes open, top to footer (Osa 1–3, rubrics, model answers, score summary).
-- All seven figures (switch circuit, battery graph, charging graphs A–D, lamp graph, LED circuits, balance set-up, F–r⁻² graph) shot separately at 360 px.
-- 1280 px viewport shots (opening and several figures with surrounding text) viewed; no page overflow or KaTeX errors at 360 or 1280 px.
+- Full review. Read line by line: koe tasks.json strings, solutions.md, figure texts (fi-easy).
+- Own captures of preview/fi-easy/FY6-koe.html, every hint, rubric and solution open: the whole page at 390 px in readable tiles (all 18), and at 1280 px as a scaled-down overview (layout only).
+- 390 and 1280 px: page width = viewport, no KaTeX errors, no raw TeX.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

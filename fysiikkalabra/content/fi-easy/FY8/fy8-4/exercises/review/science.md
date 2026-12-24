@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1932f7d9202acd7d
+CONTENT-HASH: aac54e7f8992c1e7
 
 ## Blocking
+(none)
 
 ## Polish
-- exercises.json (L1-10) — the task asks for the value in megaelectronvolts, while the MAFY row gives the rest mass 0.511 MeV/c² — name the row "rest mass" in the task.
-- solutions.md:384 (L1-10) — "Massa ja energia ovat sama asia eri muodossa" is looser than the Finnish text — "Elektronin massaa vastaa energia $m_\text{e}c^2$".
+- solutions.md:385 (L1-10) — "Massa ja energia ovat sama asia eri muodossa" is looser than the Finnish text — write "Elektronin massaa vastaa energia $m_\text{e}c^2$" (carried).
+- exercises.json (L1-10) — the task asks for megaelectronvolts, while the MAFY row gives the rest mass 0,511 MeV/c² — name the row "lepomassa" (carried).
 
 ## Checked
-- Delta review: only the changed lines and what they touch were judged; earlier checks stand.
-- L1-11 reasonableness: one photon's momentum goes unnoticed, and the push of light shows only with very many photons and a sensitive measurement. This is true and no longer denies radiation pressure; the previous A finding is fixed.
-- L1-11 recomputed with p = h/λ: 1.325·10⁻²⁷ and 1.104·10⁻²⁷ kg·m/s; the ratio to the mosquito, 6.0·10⁻²², is right.
-- L1-10 recomputed: photon 17.44 keV, 3.41 % of the rest energy 511 keV.
-- answers.py agrees with all 21 stored numeric answers within tolerance.
+- Delta review: since my FAIL (hash 87bddeb416e06c0a) only exercises.json:92 and 109 changed, the `answer` and the correct option of L1-08. The packet itself says "No review needed" (translation of the passed Finnish set); this review was asked for by the coordinator.
+- The blocking item is fixed: "peili saa sitä heijastuksessa" no longer says that the mirror gets only a part of the photon's momentum. "Sitä" refers to momentum, and the wording is the same as in the Finnish set.
+- It agrees with the option's feedback, the model answer (the mirror gets the change of momentum) and L2-03 (Δp = 2h/λ).
+- `answer` and the option text are identical; still exactly one correct option, and the three other options are wrong for the reasons their feedback gives.
+- Not reviewed again: the rest of the set, which is unchanged since my full reading and recomputation in the previous report (all numeric answers and mistake values agreed).
+- Hash the same at start and end.

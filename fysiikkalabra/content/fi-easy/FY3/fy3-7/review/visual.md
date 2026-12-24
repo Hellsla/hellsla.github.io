@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 5ba9c840c98e91de
+CONTENT-HASH: d42e84278cd9d17e
 
 ## Blocking
 
 ## Polish
-- [Minor] fy3-7 simulation canvas — the pale glass reflections and the plot-area shadow are subtle at 390 px; fine, no change needed unless the teacher wants stronger contrast.
+- [Minor] inquiry.json, Lämpenemiskäyrä solution (open-tarkista-1280-3), Periaate — "Häviöitä ei ole, joten kaikki kuumentimen energia siirtyy veteen" comes after the sentence that already says all of it goes into boiling — "Häviöitä ei ole. Siksi $Pt = rm$."
+- [Minor] inquiry.json, "Sovella uuteen tilanteeseen" solution (source diff), Periaate — "kaikki … energia kuluu höyrystämiseen" is now said twice — drop the second sentence or write "Häviöitä ei ole. Siksi $Pt = rm$."
+- [Minor] inquiry.json, same solution, Järkevyys (source, unchanged) — written division uses "/" — use a colon.
 
 ## Checked
-- delta (sim.js graphics only): opened sim-1280 (t0), sim-t50-1280 (water heating), sim-t100-1280 (boiling, steam and bubbles), sim-t25-390 (ice and water melting), lab-1280 (sim beside the experiments).
-- Gradients, glass, ice cubes, heater halo, thermometer and the chart panel with its glow line and moving-point halo render cleanly. Labels (jää, vesi, vesi ja höyry, kuumennin 1000 W, 0 °C reading, kiehuu 1130 s, sulaa 167 s) stay legible and unclipped. Temperature colours stay blue to red. The data curve is clearly distinct from the pale ghost curve. Axes and units are intact. Layout is unchanged; nothing overflows at 390 px.
+- Delta: open-tarkista-1280-3 and -4 (changed sentence renders, nothing clipped), fig-8-390 and theory-1280-3 (both saturation graphs: axes, ticks and units readable).
+- Contact sheets 4 and 6.
+- The optional "Sovella" solution is collapsed in the captures: its changed sentence (words only) was judged from the source diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 5

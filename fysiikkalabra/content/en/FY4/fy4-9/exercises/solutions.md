@@ -108,7 +108,7 @@ When the force and the time are at their greatest, the momentum to be stopped, a
 **Formula:** $I = \Delta p$, $I = F\,\Delta t$ and $p = mv$, so $F\,\Delta t = mv_0 - 0$, so $v_0 = \dfrac{F\,\Delta t}{m}$
 **Conversions:** $F = 10\,\text{kN} = 10\,000\,\text{N}$; finally the answer is converted to $\text{km/h}$ by multiplying by $3.6$, since $1\,\text{m/s} = 3.6\,\text{km/h}$.
 **Substitution:** $v_0 = \dfrac{10\,000\,\text{N} \cdot 0.12\,\text{s}}{75\,\text{kg}} = \dfrac{1200\,\text{N}\cdot\text{s}}{75\,\text{kg}} = 16\,\text{m/s} = 16 \cdot 3.6\,\text{km/h} = 57.6\,\text{km/h}$
-**Answer:** $58\,\text{km/h}$, two significant figures like the mass $75\,\text{kg}$ and the time $0.12\,\text{s}$.
+**Answer:** at most $57\,\text{km/h}$. The calculated limit $57.6\,\text{km/h}$ is rounded down so that the force does not exceed $10\,\text{kN}$.
 **Reasonableness:** The velocity corresponds to an ordinary speed on a country road or a main city street, and seat belt tests use velocities of the same order of magnitude. The force of the belt, $10\,\text{kN}$, is about $14$ times the weight of the passenger, $75\,\text{kg} \cdot 9.81\,\text{m/s}^2 \approx 740\,\text{N}$, which shows why a higher collision velocity would be dangerous.
 
 ## fy4-9-L3-03
@@ -186,7 +186,7 @@ When a soft bumper lengthens the stopping time $\Delta t$, the product must stay
 By the impulse–momentum principle the impulse equals the change in momentum. The positive direction is away from the end, that is, the direction of the force.
 **Reading the graph:** The points are plotted in the $(t, F)$ coordinate system and joined with a broken line, so seven trapezoids lie under the graph. The width of each is $10\,\text{ms}$ and the heights are the values of adjacent measurements.
 
-At the end points $F = 0$, so the sum of the areas of the trapezoids is $\Delta t$ times the sum of the forces at the interior points. The sum of the interior points is $144.0\,\text{N}$.
+The first is $\tfrac{1}{2}(0 + 11.0)\,\text{N} \cdot 0.010\,\text{s} = 0.055\,\text{N}\cdot\text{s}$ and the second $\tfrac{1}{2}(11.0 + 26.0)\,\text{N} \cdot 0.010\,\text{s} = 0.185\,\text{N}\cdot\text{s}$. Each interior point is in two trapezoids as a half, that is, once in total. At the end points $F = 0$, so the sum of the areas of the trapezoids is $\Delta t$ times the sum of the forces at the interior points. The sum of the interior points is $144.0\,\text{N}$.
 **Formula:** The impulse is the area under the graph, $I = \Delta t \cdot \Sigma F$. From the impulse principle $I = \Delta p = m\,\Delta v$, so $\Delta v = \dfrac{I}{m}$
 **Conversions:** $\Delta t = 10\,\text{ms} = 0.010\,\text{s}$
 **Substitution:** $I = 0.010\,\text{s} \cdot 144.0\,\text{N} = 1.44\,\text{N}\cdot\text{s}$ and $\Delta v = \dfrac{1.44\,\text{N}\cdot\text{s}}{0.50\,\text{kg}} = 2.88\,\text{m/s}$
@@ -208,17 +208,17 @@ Justification for c: with a rigid obstacle the average force $39\,\text{kN}$ is 
 
 ## fy4-9-L3-05
 **Given:** mass of the ball $m = 0.60\,\text{kg}$, $g = 9.81\,\text{m/s}^2$; times from the table (example data): release $0.000\,\text{s}$, hits the floor $0.500\,\text{s}$, leaves the floor $0.512\,\text{s}$, highest point $0.912\,\text{s}$; air resistance is neglected
-**Find:** b) the average force of the floor on the ball $N_\text{avg}$ in $\text{N}$; a) the velocities before the hit and after the bounce; c) the comparison force for a clay ball and an explanation
+**Find:** b) the average force of the floor on the ball $N_\text{avg}$ in $\text{N}$; a) the velocities before the hit and after the bounce; c) the comparison force for a ball that stays on the floor and an explanation
 **Principle:** In the air the acceleration of the ball is $g$ downwards, so the velocity before the hit follows from the falling time and the velocity after the bounce from the rising time, because the ball is at rest at the highest point. The positive direction is up.
 
 During the contact the force of the floor $N$ upwards and the weight $G = mg$ downwards act on the ball, so the net force is $N - G$. By the impulse–momentum principle its impulse equals the change in the ball's momentum.
 **Formula:** For uniformly accelerated motion $v = v_0 + at$ and $a = -g$, so in the fall $v_1 = -g\,t_\text{fall}$ and in the rise to the top $0 = v_2 - g\,t_\text{rise}$, that is $v_2 = g\,t_\text{rise}$. From the impulse principle $I = \Delta p$, $I = \Sigma F\,\Delta t$, $\Sigma F = N_\text{avg} - mg$ and $p = mv$ we get $(N_\text{avg} - mg)\,\Delta t = mv_2 - mv_1$, so $N_\text{avg} = mg + \dfrac{m(v_2 - v_1)}{\Delta t}$
 **Conversions:** The falling time is $0.500\,\text{s}$, the contact time $\Delta t = 0.512\,\text{s} - 0.500\,\text{s} = 0.012\,\text{s}$ and the rising time $0.912\,\text{s} - 0.512\,\text{s} = 0.400\,\text{s}$.
-**Substitution:** a) $v_1 = -9.81\,\text{m/s}^2 \cdot 0.500\,\text{s} = -4.905\,\text{m/s}$ and $v_2 = 9.81\,\text{m/s}^2 \cdot 0.400\,\text{s} = 3.924\,\text{m/s}$. b) The change in momentum is $$\begin{aligned} &m(v_2 - v_1) \\ &= 0.60\,\text{kg} \\ &\cdot (3.924 + 4.905)\,\text{m/s} \\ &= 5.297\,\text{kg}\cdot\text{m/s} \end{aligned}$$, and the weight is $mg = 0.60\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 5.886\,\text{N}$. So $N_\text{avg} = 5.886\,\text{N} + \dfrac{5.297\,\text{N}\cdot\text{s}}{0.012\,\text{s}} = 5.886\,\text{N} + 441.5\,\text{N} = 447.3\,\text{N}$. c) For the clay ball $v_2 = 0$, so $$\begin{aligned} &N_\text{avg} = 5.886\,\text{N} \\ &+ \dfrac{0.60\,\text{kg} \cdot 4.905\,\text{m/s}}{0.012\,\text{s}} \\ &= 5.886\,\text{N} + 245.3\,\text{N} \\ &= 251.1\,\text{N} \end{aligned}$$.
-**Answer:** b) $4.5 \cdot 10^2\,\text{N}$, two significant figures like the mass $0.60\,\text{kg}$ and the contact time $0.012\,\text{s}$. The velocities in part a are $-4.9\,\text{m/s}$ and $+3.9\,\text{m/s}$, and for the clay ball of part c the force is $2.5 \cdot 10^2\,\text{N}$.
+**Substitution:** a) $v_1 = -9.81\,\text{m/s}^2 \cdot 0.500\,\text{s} = -4.905\,\text{m/s}$ and $v_2 = 9.81\,\text{m/s}^2 \cdot 0.400\,\text{s} = 3.924\,\text{m/s}$. b) The change in momentum is $$\begin{aligned} &m(v_2 - v_1) \\ &= 0.60\,\text{kg} \\ &\cdot (3.924 + 4.905)\,\text{m/s} \\ &= 5.297\,\text{kg}\cdot\text{m/s} \end{aligned}$$, and the weight is $mg = 0.60\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 5.886\,\text{N}$. So $N_\text{avg} = 5.886\,\text{N} + \dfrac{5.297\,\text{N}\cdot\text{s}}{0.012\,\text{s}} = 5.886\,\text{N} + 441.5\,\text{N} = 447.3\,\text{N}$. c) For the ball that stays on the floor $v_2 = 0$, so $$\begin{aligned} &N_\text{avg} = 5.886\,\text{N} \\ &+ \dfrac{0.60\,\text{kg} \cdot 4.905\,\text{m/s}}{0.012\,\text{s}} \\ &= 5.886\,\text{N} + 245.3\,\text{N} \\ &= 251.1\,\text{N} \end{aligned}$$.
+**Answer:** b) $4.5 \cdot 10^2\,\text{N}$, two significant figures like the mass $0.60\,\text{kg}$ and the contact time $0.012\,\text{s}$. The velocities in part a are $-4.9\,\text{m/s}$ and $+3.9\,\text{m/s}$, and for the ball of part c, which stays on the floor, the force is $2.5 \cdot 10^2\,\text{N}$.
 **Reasonableness:** The weight $5.9\,\text{N}$ is only about $1.3\,\%$ of the force of the floor. The ball fell about $1.2\,\text{m}$ and rose about $0.78\,\text{m}$, which fits a basketball.
 
-Explanation for c: the change in momentum of the clay ball is $2.9\,\text{kg}\cdot\text{m/s}$, but the momentum of the rebounding ball also changes upwards to $+2.4\,\text{kg}\cdot\text{m/s}$, so its change $5.3\,\text{kg}\cdot\text{m/s}$ is greater and a greater force is needed in the same time.
+Explanation for c: the change in momentum of the ball that stays on the floor is $2.9\,\text{kg}\cdot\text{m/s}$, but the momentum of the rebounding ball also changes upwards to $+2.4\,\text{kg}\cdot\text{m/s}$, so its change $5.3\,\text{kg}\cdot\text{m/s}$ is greater and a greater force is needed in the same time.
 
 ## fy4-9-L1-09
 **Find:** the order of magnitude of the average force $F_\text{avg}$ when the roof stops a $20\,\text{g}$ hailstone from a speed of $20\,\text{m/s}$ in a time of $1.0\,\text{ms}$
@@ -314,7 +314,7 @@ Reasonableness: $80\,\text{kg}$ is of the order of the mass of an adult, and wit
 **Principle:** In the fall the speed grows to $v = \sqrt{2gh}$. When you stop, the momentum changes from $mv$ to zero, and the average net force is the change in momentum per unit of time, $F = \Delta p : \Delta t$.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
-**Assumptions.** Height $h \approx 1.0\,\text{m}$ (given; a reasonable range is $0.8\ldots1.2\,\text{m}$). Stopping time $\Delta t \approx 0.05\,\text{s}$ (given; a reasonable range is $0.04\ldots0.06\,\text{s}$). Mass $m = 70\,\text{kg}$ (given). Only gravity acts during the fall, with $g = 9.81\,\text{m/s}^2$. The force is constant during the stop.
+**Assumptions.** Height $h \approx 1.0\,\text{m}$ (given; a reasonable range is $0.8\ldots1.2\,\text{m}$). Stopping time $\Delta t \approx 0.05\,\text{s}$ (given; a reasonable range is $0.04\ldots0.06\,\text{s}$). Mass $m = 70\,\text{kg}$ (given). Only gravity acts during the fall, with $g = 9.81\,\text{m/s}^2$. The force is constant during the stop, and the net force is the sum of the support force of the floor and the weight.
 
 **Formula in symbols.** $v = \sqrt{2gh}$, $p = mv$ and $F = \dfrac{\Delta p}{\Delta t}$.
 
@@ -324,4 +324,4 @@ Reasonableness: $80\,\text{kg}$ is of the order of the mass of an adult, and wit
 
 **Answer:** $10^{4}\,\text{N}$. Reasoning: $v = \sqrt{2gh}$, $p = mv$ and $F = \Delta p : \Delta t$.
 
-**Reasonableness:** With $h = 0.8\ldots1.2\,\text{m}$ and $\Delta t = 0.04\ldots0.06\,\text{s}$ the force is $4.6\cdot10^{3}\ldots8.5\cdot10^{3}\,\text{N}$, always the same order of magnitude. The force is about nine times the weight ($mg \approx 690\,\text{N}$). If you bend your knees and stopping takes $0.5\,\text{s}$, the force is only $620\,\text{N}$.
+**Reasonableness:** With $h = 0.8\ldots1.2\,\text{m}$ and $\Delta t = 0.04\ldots0.06\,\text{s}$ the force is $4.6\cdot10^{3}\ldots8.5\cdot10^{3}\,\text{N}$, always the same order of magnitude. The force is about nine times the weight ($mg \approx 690\,\text{N}$). If you bend your knees and stopping takes $0.5\,\text{s}$, the net force is only $620\,\text{N}$ (the force of the floor is about $1.3\,\text{kN}$).

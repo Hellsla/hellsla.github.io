@@ -1,26 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5693bba3c03cd8c5
-SCOPE: delta added-exercise from e2c8ce659288c7b2 base 16be6589b711
+CONTENT-HASH: a108a57ca5d6c78b
 
 ## Blocking
 
 ## Polish
-- solutions.md:301 (L2-09 Järkevyys) — "ja siksi sitä ei saa pienestä kaiuttimesta" overstates it: small speakers and headphones do produce 20 Hz, only weakly, because a source much smaller than the wavelength radiates it poorly. — "ja siksi pieni kaiutin tuottaa sitä heikosti".
-- exercises.json (L2-09, choice $10^{4}\,\text{m}$) — the first sentence ("ei voi olla tuhansia metrejä huoneessa kuultavalla äänellä") is still a weak argument, because the correct 17 m does not fit in a room either. The unit argument (the product $vf$ has the unit m/s², not m) is the real reason. Keep only that half.
 
 ## Checked
-- Hash 5693bba3c03cd8c5 at the start and the end. I judged only the added L2-09.
-- The earlier blocking item is fixed. The Järkevyys now says correctly that a long wavelength diffracts round obstacles, so bass is heard through a door.
-- Physics: $v = f\lambda$, solved for $\lambda = v/f$ before the numbers. 343,4 m/s at 20 °C is MAFY's value, and 20 Hz–20 kHz is the standard range. The task fits the course's central content on sound.
-- Recomputed in one script (decade rule: mantissa < 3 rounds down):
-  - $\lambda = 17{,}17$ m → $10^1$
-  - the mental estimate 300/20 = 15 m → $10^1$
-  - the extremes 16,6 m and 21,5 m → $10^1$
-- Distractors recomputed:
-  - 20 kHz: 0,0172 m → $10^{-2}$
-  - $f/v$ = 0,058 → $10^{-1}$
-  - $vf$ = 6868 → $10^{4}$
-  - Each feedback names its error and its number correctly.
-- Exactly one choice and exactly one reason are correct. The feedback on the other three reasons is right physics, including that the wavelengths 17 m and 1,7 cm both follow from the same speed.
-- answers.py runs: the L2-09 asserts hold, and it adds no numeric key, which is right for a multiple-choice task.
-- The solution is complete: given, principle, symbols, conversions, estimate, exact value, answer and a real sensitivity check.
+- Scope narrowed by the coordinator: only the added `mistakes` hints (diff against origin/claude/5d-fy5) were judged. Any other change in the packet's diff was not reviewed here.
+- One script recomputed every right answer and wrong value from the task data. All match, every wrong value is at least 10 % from the answer (beyond tolerance and the 5 % "Lähellä" band), and no two wrong values in a task overlap.
+- Wrong values: f/λ, inverted λ, v·λ, λ·T, half period in the graph 5 m/s, 12/18·1,40, 18·1,40 = 25,2 (a distance), unchanged λ and inverted speed ratio in water, 0,50/1,5 = 0,33, crest speed 3 m/s, 1/0,15 = 6,67 Hz, 5100·0,50 = 2550 m, 440·0,050 = 22 s.
+- Figures: yt-kuvaaja T = 0,40 s, valokuva λ = 1,5 m.
+- L2-03: frequency unchanged and wavelength longer in water is right.
+- No hint gives the answer.
+- Hash a108a57ca5d6c78b at the start and the end.

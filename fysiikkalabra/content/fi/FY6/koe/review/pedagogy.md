@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3b0a03c88d965a02
+CONTENT-HASH: 933216c0fc5b0ac4
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- koe/tasks.json:890 (k6, Osa 3) — the title names the law that part b asks the student to find — ”Varatut pallot vaa'alla”; part e may still name it.
-- koe/tasks.json:743 (k5 a) — the calculation and units_precision ticks have identical details — units_precision: ”Yksiköt C ja J, kaksi merkitsevää numeroa.”
-- koe k4 and k5 have no graph or uncertainty part; k6 e is tight for 4 p; k7 c and e name the method (still open from before).
-- koe k3 b gives 13,5 mA where part a gives 13,6 mA.
-- koe k1 g — say ”pallon A kokema voima” for F_A.
+- k5-a: "calculation" and "units_precision" have the same detail, so one result earns two points. Calculation could be "Q = 0,47 F · 4,5 V ja W = ½ · 0,47 F · (4,5 V)²".
+- Intro asks for a reasonableness check, but no rubric row awards it.
+- k3-a: the first criterion's detail already contains the second criterion.
+- k2-d prompt "Etsi virta, jolla jännitteiden summa on 6,0 V" gives away part of the method that the rubric scores.
+- k6-e criterion "hylkivät toisiaan pallojen kauimmaisille puolille" is awkward: "toisiaan hylkivät samanmerkkiset varaukset siirtyvät pallojen kauimmaisille puolille".
+- k6 setup figure: the label "vaaka" overlaps the balance's right edge.
 
 ## Checked
-- Structure 10 items, 2 of 4, 1 of 2; maximum 70 p and 120 min fit the course.
-- Choice items test concepts with real misconception distractors; each justification repairs the tempting one.
-- Osa 3 tasks start accessibly, connect chapters and end in evaluation; rubrics are observable, with accepted alternatives.
-- First-person ticks match the prompts; solutions are complete and symbolic first.
+Read the whole Finnish packet's brief, every task, rubric, solution, instruction and figures.py; not the answers.py code section. Captures: the seven task figures at 390 px and contact-1 only. Sections, choice rules and 120 min fit; distractors rest on real misconceptions; applied tasks give unfamiliar, data-based situations; solutions complete.

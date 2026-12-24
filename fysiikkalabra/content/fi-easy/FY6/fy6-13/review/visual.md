@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ea193a43e5baaf71
+CONTENT-HASH: 511566562e50fa23
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-- [Minor] task graphs fig-8…11 (unchanged) — tick-free labels are very small at 390 px — enlarge when next edited.
+- None.
 
 ## Checked
-- batch delta review: listed figure, simulation and 1280 px captures (current), diff text; opened Pohjatiedot box at 360 px (new prior texts).
+- Delta review of the diff.
+- Own 390 px captures from preview/fi-easy (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the changed safety paragraph was located and rendered; its text is one added plain sentence with no layout effect.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

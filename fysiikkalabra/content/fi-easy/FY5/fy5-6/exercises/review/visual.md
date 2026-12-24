@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3af3da68806795ec
-SCOPE: delta added-exercise from e2c412a0f8374d2d base 16be6589b711
+CONTENT-HASH: 2d9fcc47ace00ee0
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy5-6-L1-12 task text — the order-of-magnitude definition sits between the estimate request and the question — move it before "Arvioi ensin päässä".
+- none
 
 ## Checked
-- Delta: fy5-6-L1-12 (task, choices, feedback from the packet JSON, model solution in the open-solution capture at 1280 px, last captures of its level). Other exercises not re-reviewed. Solution renders aligned, units upright, answer boxed, Järkevyys block legible; no clipping.
+- Delta: voima-maa-astronautti (L2-04), easy Finnish, standalone captures at 360 and 1280 px: label F ≈ 650 N without overline, clear of arrows, nothing clipped.
+- Air-resistance sentences and figure descriptions read in the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

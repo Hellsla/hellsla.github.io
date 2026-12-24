@@ -1,0 +1,428 @@
+{
+ "title": "Thermal balance during a change of state",
+ "calc": {
+  "qv_J": "4190*0.250*24.0",
+  "qv": "qv_J/1000",
+  "qjl": "2100*0.040*8.0/1000",
+  "qjs": "334000*0.040/1000",
+  "qj": "qjl+qjs",
+  "qj_J": "qj*1000",
+  "T": "(qv_J-qj_J)/(4190*(0.250+0.040))",
+  "qv2": "4190*0.30*20/1000",
+  "qj2": "334000*0.10/1000",
+  "ms": "qv2/334*1000",
+  "mr": "100-ms"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · chapter 14",
+   "fig": "kalvo/title",
+   "keys": [
+    "Thermal equilibrium and **conservation of energy**",
+    "The **specific latent heat of fusion** of ice",
+    "Does **all** the ice melt?"
+   ],
+   "notes": "Ask: why does an ice cube cool a drink so effectively?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Does all the ice melt?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "$0.10\\,\\text{kg}$ of ice ($0\\,{}^\\circ\\text{C}$) is dropped into an insulated container holding $0.30\\,\\text{kg}$ of water ($20\\,{}^\\circ\\text{C}$). What is the end state?",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b"
+      },
+      {
+       "fig": "kalvo/opt-c",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** some ice is left. We will justify this shortly by calculation."
+    }
+   ],
+   "notes": "Everyone chooses and justifies before the reveal. We return to the values later."
+  },
+  {
+   "type": "pohdi",
+   "id": "jaa-vai-vesi",
+   "title": "Which cools a drink more?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Ice or the same amount of water at $0$ degrees? Why?",
+     "f": false
+    },
+    {
+     "p": "**Ice.** Melting takes $334\\,\\text{kJ}$ of energy per kilogram, and the temperature does not change."
+    },
+    {
+     "p": "The same energy would raise the temperature of a kilogram of water by almost $80\\,\\text{K}$."
+    },
+    {
+     "p": "Water at $0$ degrees takes in heat only as it warms up."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two",
+     "f": false
+    }
+   ],
+   "notes": "Recap from the chapter on changes of state: where does the energy go in melting?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tasapaino",
+   "title": "Thermal equilibrium",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Thermal equilibrium:** the temperatures are equal, and heat is no longer transferred.",
+     "f": false
+    },
+    {
+     "p": "Energy is conserved. **In an insulated container:**"
+    },
+    {
+     "math": "Q_\\text{released} = Q_\\text{absorbed}",
+     "main": true
+    },
+    {
+     "p": "**Specific latent heat of fusion** $s$: the energy needed to melt a substance per unit mass, $Q = sm$. For water $s = 334\\,\\text{kJ/kg}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "vaiheet",
+   "title": "Where does the heat taken in by the ice go?",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**1.** The ice warms to $0\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "**2.** The ice melts. The temperature stays constant.",
+     "f": "melt"
+    },
+    {
+     "p": "**3.** The meltwater warms to the final temperature $T$.",
+     "f": "warm"
+    },
+    {
+     "p": "Stage 3 happens only if **all** the ice melts."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/path",
+     "f": false
+    }
+   ],
+   "notes": "Schematic diagram: the lengths of the bars are not to scale. Ask for each stage: which formula?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Thermal equilibrium and melting",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**An insulated container**, ice initially at $T_\\text{i} \\le 0\\,{}^\\circ\\text{C}$:",
+     "f": false
+    },
+    {
+     "p": "The water cools to $0\\,{}^\\circ\\text{C}$; the ice warms to $0\\,{}^\\circ\\text{C}$ and melts:",
+     "f": false
+    },
+    {
+     "math": "Q_\\text{w} = c_\\text{w} m_\\text{w} \\Delta T_\\text{w}",
+     "f": false
+    },
+    {
+     "math": "Q_\\text{i} = c_\\text{i} m_\\text{i} \\Delta T_\\text{i} + s m_\\text{i}",
+     "f": false
+    },
+    {
+     "p": "If all the ice melts:",
+     "f": "T"
+    },
+    {
+     "math": "T = \\frac{Q_\\text{w} - Q_\\text{i}}{c_\\text{w} (m_\\text{w} + m_\\text{i})}",
+     "main": true,
+     "f": "T"
+    },
+    {
+     "p": "$c_\\text{w} = 4190$ and $c_\\text{i} = 2100\\,\\text{J/(kg}\\cdot\\text{K)}$; w = water, i = ice"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/balance",
+     "f": false
+    }
+   ],
+   "notes": "$\\Delta T_\\text{w}$ is the fall in the temperature of the water to $0$ degrees and $\\Delta T_\\text{i}$ the rise in the temperature of the ice to $0$ degrees. In the picture, $Q_\\text{i,warm} = c_\\text{i} m_\\text{i} \\Delta T_\\text{i}$ is the heat needed to warm the ice. Letters: $m$ mass, $c$ specific heat capacity, $s$ specific latent heat of fusion."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "saanto",
+   "title": "Compare the quantities of heat first",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$Q_\\text{i,warm} = c_\\text{i} m_\\text{i} \\Delta T_\\text{i}$ is the warming of the ice to $0\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "$Q_\\text{w} > Q_\\text{i}$: **all the ice melts**, $T > 0\\,{}^\\circ\\text{C}$."
+    },
+    {
+     "p": "$Q_\\text{i,warm} \\le Q_\\text{w} \\le Q_\\text{i}$: $T = 0\\,{}^\\circ\\text{C}$. Some ice may be left (at the upper limit it only just melts)."
+    },
+    {
+     "p": "$Q_\\text{w} < Q_\\text{i,warm}$: water **freezes**. If some water is left, $T = 0\\,{}^\\circ\\text{C}$; if it all freezes, $T < 0\\,{}^\\circ\\text{C}$."
+    },
+    {
+     "p": "If ice and water are present together in **equilibrium** (at normal pressure), $T = 0\\,{}^\\circ\\text{C}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cases",
+     "f": false
+    }
+   ],
+   "notes": "If all the water freezes, only ice is left at the end, at a temperature below zero."
+  },
+  {
+   "type": "pohdi",
+   "id": "keskiarvo",
+   "title": "Why is the answer $15\\,{}^\\circ\\text{C}$ wrong?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Someone calculates this for the prediction situation:",
+     "f": false
+    },
+    {
+     "math": "T = \\frac{0.30 \\cdot 20\\,{}^\\circ\\text{C}}{0.40} = 15\\,{}^\\circ\\text{C}",
+     "f": false
+    },
+    {
+     "p": "The calculation treats the ice like cold water: **the latent heat was forgotten**."
+    },
+    {
+     "p": "Melting would need more than the water can give out, so $T = 0\\,{}^\\circ\\text{C}$.",
+     "f": "c"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/compare",
+     "f": "c"
+    }
+   ],
+   "notes": "Ask first: what has the calculation assumed about the ice?"
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Does all the ice melt?",
+   "box": "Example",
+   "cols": "c64",
+   "pen": false,
+   "left": [
+    {
+     "p": "A calorimeter contains $0.250\\,\\text{kg}$ of water at $24.0\\,{}^\\circ\\text{C}$. $0.040\\,\\text{kg}$ of ice at $-8.0\\,{}^\\circ\\text{C}$ is dropped into the water. The calorimeter and the surroundings take in no heat.",
+     "f": false
+    },
+    {
+     "p": "**a)** Does all the ice melt?",
+     "f": false
+    },
+    {
+     "p": "**b)** What is the temperature at thermal equilibrium?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cal",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "title": "Solution: does all the ice melt?",
+   "box": "Solution",
+   "cols": "c73",
+   "pen": true,
+   "left": [
+    {
+     "h": "a) Compare the quantities of heat"
+    },
+    {
+     "math": "Q_\\text{w} = c_\\text{w} m_\\text{w} \\Delta T_\\text{w} = 4.19\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.250\\,\\text{kg} \\cdot 24.0\\,\\text{K} \\approx {n:qv:3}\\,\\text{kJ}",
+     "f": "a1"
+    },
+    {
+     "math": "\\begin{aligned} Q_\\text{i} &= c_\\text{i} m_\\text{i} \\Delta T_\\text{i} + s m_\\text{i} \\\\ &= 2.10\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.040\\,\\text{kg} \\cdot 8.0\\,\\text{K} + 334\\,\\tfrac{\\text{kJ}}{\\text{kg}} \\cdot 0.040\\,\\text{kg} \\\\ &\\approx {n:qjl:2}\\,\\text{kJ} + {n:qjs:4}\\,\\text{kJ} = {n:qj:4}\\,\\text{kJ} \\end{aligned}",
+     "f": "a2"
+    },
+    {
+     "p": "$Q_\\text{w} > Q_\\text{i}$: all the ice melts.",
+     "f": "a2"
+    },
+    {
+     "h": "b) Energy is conserved",
+     "f": "b1"
+    },
+    {
+     "math": "c_\\text{w} m_\\text{w} (T_\\text{w} - T) = Q_\\text{i} + c_\\text{w} m_\\text{i} T",
+     "f": "b1"
+    },
+    {
+     "math": "T = \\frac{Q_\\text{w} - Q_\\text{i}}{c_\\text{w} (m_\\text{w} + m_\\text{i})} = \\frac{ {n:qv:4}\\,\\text{kJ} - {n:qj:4}\\,\\text{kJ}}{4.19\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.290\\,\\text{kg}} \\approx {n:T:2}\\,{}^\\circ\\text{C}",
+     "f": "b3"
+    },
+    {
+     "answer": "All the ice melts, and $T \\approx {n:T:2}\\,{}^\\circ\\text{C}$.",
+     "f": "b3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cal2",
+     "f": false
+    }
+   ],
+   "notes": "Substitution: $Q_\\text{i} = 2.10 \\cdot 0.040 \\cdot 8.0\\,\\text{kJ} + 334 \\cdot 0.040\\,\\text{kJ}$. Reasonableness: the result lies between the initial temperatures and clearly below the initial temperature of the water, because part of the heat goes into melting. Two significant figures, according to the mass of the ice."
+  },
+  {
+   "type": "tilanne",
+   "id": "sovellus",
+   "title": "How much ice melts in the prediction situation?",
+   "box": "Application",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The water can give out $Q_\\text{w} \\approx {n:qv2:3}\\,\\text{kJ}$, and melting all the ice would need ${n:qj2:3}\\,\\text{kJ}$.",
+     "f": false
+    },
+    {
+     "p": "All the heat goes into melting:",
+     "f": "end"
+    },
+    {
+     "math": "m_\\text{melt} = \\frac{Q_\\text{w}}{s} \\approx {n:ms:3}\\,\\text{g}",
+     "f": "end"
+    },
+    {
+     "p": "${n:mr:3}\\,\\text{g}$ of ice is left over, and $T = 0\\,{}^\\circ\\text{C}$.",
+     "f": "end"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/melt",
+     "f": false
+    }
+   ],
+   "notes": "The ice is already at $0$ degrees, so no warming is needed. If the ice were colder, $Q_\\text{i,warm}$ would be used first."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Try the simulation",
+   "poster": "kalvo/title",
+   "notes": "Ask for a prediction before adjusting anything."
+  },
+  {
+   "type": "pohdi",
+   "id": "jaatyy",
+   "title": "Can the water in a glass freeze when ice is added to it?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Think of very cold ice and only a little water.",
+     "f": false
+    },
+    {
+     "p": "**Yes.** If the water cooling down is not enough to warm the ice to $0\\,{}^\\circ\\text{C}$, some water freezes."
+    },
+    {
+     "p": "As it freezes, water gives out energy to the ice."
+    },
+    {
+     "p": "If **all** the water freezes, the end state is below $0\\,{}^\\circ\\text{C}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/freeze",
+     "f": false
+    }
+   ],
+   "notes": "Follow-up question: what is the temperature as long as both phases are present? Zero degrees."
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Back to the drink glass",
+   "box": "Summary",
+   "cols": "c64",
+   "left": [
+    {
+     "list": [
+      "In an insulated container, heat released = heat absorbed.",
+      "The ice first warms, then melts; during melting the temperature does not change.",
+      "**Compare the quantities of heat** before you calculate the temperature.",
+      "The final temperature is generally not the mean of the initial temperatures."
+     ]
+    },
+    {
+     "p": "Why can there still be ice in the glass even though the drink was at room temperature?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/drink",
+     "f": false
+    }
+   ],
+   "notes": "Answer: the heat given out by the drink was not enough to melt all the ice. Then the contents of the glass are at zero degrees."
+  }
+ ]
+}

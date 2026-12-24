@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 328f42eda8a13503
+CONTENT-HASH: 15f5f72a95023747
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] aligned Kaava blocks — rows with stacked fractions sit tight against the next row (e.g. the dB block); legible, only subtle spacing — optional: a little more row spacing in the shared aligned-block style.
 
 ## Checked
-- fy7-16 captures open-exercises-L3-1280-3 (six-row power chain in Kaava, aligned, nothing clipped) and open-exercises-L2-1280-9 (four-row dB Kaava, equals signs aligned).
-- Delta: the other changed Kaava blocks use the same markup; layout around them survived.
+- Own 390 px captures of the current preview page: both "kymmenesosan kymmenesosaan" paragraphs, the chain with the proportionality sign, the "Järkevyys" paragraph with the coil radius.
+- Feedback for 0,56 and 4,452 (changed) and 6,75 rendered by entering the values.
+- No KaTeX errors, nothing clipped; figures unchanged, not re-inspected.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

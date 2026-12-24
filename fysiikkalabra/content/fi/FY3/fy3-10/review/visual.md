@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fd97737f09616895
+CONTENT-HASH: dddee7e133db666d
 
 ## Blocking
 
 ## Polish
-- [Minor] sim at 390 px — the label $V = 100\,\%$ under the cylinder sits close to the bottom steel wall at small canvas scale; a few px more room would help. Already so before this delta.
 
 ## Checked
-- Delta: only sim.js drawing code (shading, shadows, sprites, gauge bevel, bar card). Opened fy3-10-sim-1280 and fy3-10-sim-t50-390 (running state).
-- Particles, flashes, gauge needle, bar, 1,0 dashed reference line and all LaTeX labels remain legible and unclipped; the new backdrop and shadows are subtle and add no misleading elements. Speed colours (blue to orange) unchanged; layout under and around the canvas survived. Text and figures unchanged.
+- Delta: top-390, fig-1-390, intro-1280 (new hero picture), example-390-1.
+- The corrected word "yksikköineen" lies below example part 1: judged from the diff. Contact sheets not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

@@ -20,6 +20,7 @@ The magnetic force is perpendicular to both the velocity and the field, and its 
 </svg>
 
 **Model answer:** The ion moves to the right and the magnetic field points into the page. By the right-hand rule, the magnetic force $\overline{F}_\text{m}$ on a positive ion points upwards.
+
 - For the ion to travel straight, the electric force $\overline{F}_\text{s}$ must point downwards and be equal in magnitude to the magnetic force. The force arrows are drawn equally long.
 - The velocity $\overline{v}$ is drawn separately in its own colour, because it is not a force.
 
@@ -54,8 +55,8 @@ After the selector all the ions have the same velocity, so the radius of the pat
 **Formula:** $$\begin{aligned} F_\text{m} &= m a_\text{r} \\ evB &= \dfrac{m_{11} v^2}{r} \\ B &= \dfrac{m_{11} v}{e r} \\ r_{10} &= \dfrac{m_{10} v}{eB} = \dfrac{m_{10}}{m_{11}}\,r \\ \Delta x &= 2r - 2r_{10} = 2(r - r_{10}) \end{aligned}$$
 **Conversions:** $r = 40.0\,\text{cm} = 0.400\,\text{m}$
 **Substitution:** $mv = 1.8281 \cdot 10^{-26}\,\text{kg} \cdot 7.251 \cdot 10^{5}\,\text{m/s} = 1.3256 \cdot 10^{-20}\,\text{kg} \cdot \text{m/s}$, so $B = \dfrac{1.3256 \cdot 10^{-20}\,\text{kg} \cdot \text{m/s}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 0.400\,\text{m}} = 0.2069\,\text{T}$. The radius of the boron-10 ions is $r_{10} = \dfrac{1.6627}{1.8281} \cdot 0.400\,\text{m} = 0.3638\,\text{m}$, so $\Delta x = 2 \cdot (0.400\,\text{m} - 0.3638\,\text{m}) = 0.0724\,\text{m}$
-**Answer:** $B \approx 0.207\,\text{T}$ and $\Delta x \approx 7.2\,\text{cm}$: the boron-10 ions would hit the wall about $7\,\text{cm}$ closer to the point of entry of the ions than the slit. The field has three significant figures like the data; the distance is the difference of two almost equal numbers, so it is left with two.
-**Reasonableness:** The field is of the same order of magnitude as that of an ordinary electromagnet. The masses differ by about $9\,\%$, so the radii also differ by about $9\,\%$, that is, about $3.6\,\text{cm}$, and the diameters by twice that. The difference is much larger than the size of the slit, so the magnet certainly separates the isotopes.
+**Answer:** The field must be $B \approx 0.207\,\text{T}$. The distance is $\Delta x \approx 7.2\,\text{cm}$: the boron-10 ions would hit the wall about $7\,\text{cm}$ closer to the point of entry of the ions than the slit. The field has three significant figures like the data; the distance is the difference of two almost equal numbers, so it is left with two.
+**Reasonableness:** The field is of the same order of magnitude as that of an ordinary electromagnet. The masses differ by about $9\,\%$, so the radii also differ by about $9\,\%$, that is, about $3.6\,\text{cm}$, and the diameters by twice that. The magnet separates the isotopes when the slit is clearly narrower than this difference.
 
 ### e)
 **Find:** whether the analysing magnet can be left out when the kinetic energy of the ions varies by as much as $10\,\%$ after the acceleration
@@ -71,15 +72,15 @@ Its kinetic energy is then $\tfrac{1}{2} m_{10} v^2$, while that of a boron-11 i
 *Conclusion.* The suggestion does not work. The selector selects speed, not mass, and when the energy varies, boron-10 ions also get through it. Only the analysing magnet separates ions travelling at the same speed according to their mass, because the radius of the path is then directly proportional to the mass.
 
 ### Hyväksytään myös
-- The speed in part b can also be calculated through the kinetic energy: first $W = eU = 4.806 \cdot 10^{-15}\,\text{J}$ and then $v = \sqrt{2W : m_{11}}$.
-- The distance in part d can also be calculated by first finding the radius of the boron-10 ions directly from the equation $r_{10} = \dfrac{m_{10} v}{eB}$. The answer $7.2$–$7.3\,\text{cm}$ is accepted.
-- In part e it is also enough to give a justification that calculates the accelerating voltage at which a boron-10 ion would get the right speed: $0.91 \cdot 30.0\,\text{kV} \approx 27.3\,\text{kV}$.
+- The speed in part b can also be calculated through the kinetic energy: first $W = eU = 4.806 \cdot 10^{-15}\,\text{J}$ and then $v = \sqrt{2W : m_{11}}$. Earns the tick *I wrote the starting equation and …*.
+- The distance in part d can also be calculated by first finding the radius of the boron-10 ions directly from the equation $r_{10} = \dfrac{m_{10} v}{eB}$. The answer $7.2$–$7.3\,\text{cm}$ is accepted. Earns the ticks *I wrote the starting equation and …* and *I substituted the values with their …*.
+- In part e it is also enough to give a justification that calculates the accelerating voltage at which a boron-10 ion would get the right speed: $0.91 \cdot 30.0\,\text{kV} \approx 27.3\,\text{kV}$. Earns the tick *I calculated that a boron-10 ion …*.
 
 ### Yleisiä virheitä
 - The magnetic force is drawn in the direction of the velocity or the field, or its direction is deduced with the rule for a negative charge.
 - The electric force is drawn regardless of the plates, and from the upper plate it is concluded that the electric field points towards the positive plate.
 - The velocity is drawn in the force diagram as a force or in the same colour as the forces.
-- The kilovolts of the accelerating voltage are forgotten when converting to volts, so the speed is about $32$ times too small.
+- The kilovolts of the accelerating voltage are not converted to volts, so the speed is about $32$ times too small.
 - In part c the voltage is calculated with the formula $U = Ed$ without taking into account that $E$ must first be solved from the balance of forces.
 - In part d the difference of the radii is given as the distance between the points of impact instead of the difference of the diameters.
 
@@ -93,7 +94,7 @@ Its kinetic energy is then $\tfrac{1}{2} m_{10} v^2$, while that of a boron-11 i
 **Formula:** $f = \dfrac{1}{T}$ and $U = \dfrac{e_0}{\sqrt{2}}$
 **Conversions:** $T = 30\,\text{ms} = 0.030\,\text{s}$
 **Substitution:** $f = \dfrac{1}{0.030\,\text{s}} = 33.3\,\text{Hz}$ and $U = \dfrac{14\,\text{V}}{\sqrt{2}} = 9.90\,\text{V}$
-**Answer:** $f \approx 33\,\text{Hz}$ and $U \approx 9.9\,\text{V}$, two significant figures like the values read from the graph.
+**Answer:** The frequency is $f \approx 33\,\text{Hz}$ and the effective voltage $U \approx 9.9\,\text{V}$, two significant figures like the values read from the graph.
 **Reasonableness:** The frequency is lower than the $50\,\text{Hz}$ of the mains, which suits a wheel that turns only a few revolutions per second. The effective value is about $70\,\%$ of the peak value, as it should be for a sinusoidal voltage.
 
 ### b)
@@ -117,7 +118,8 @@ The frequency in turn is directly proportional to the rotation frequency of the 
 **Formula:** $$\begin{aligned} U &= \dfrac{e_0}{\sqrt{2}} = \dfrac{NBA \cdot 2\pi f}{\sqrt{2}} \\ f &= 14 f_\text{w} = \dfrac{14 v}{\pi D} \\ U &= \kappa v, \quad \kappa = \dfrac{28\,NBA}{\sqrt{2}\,D} \\ \dfrac{U_\text{lamp}}{U} &= \dfrac{\kappa v_\text{min}}{\kappa v} = \dfrac{v_\text{min}}{v} \\ v_\text{min} &= v \cdot \dfrac{U_\text{lamp}}{U} \end{aligned}$$
 **Conversions:** The answer is converted at the end to kilometres per hour: $1\,\text{m/s} = 3.6\,\text{km/h}$.
 **Substitution:** $v_\text{min} = 5.236\,\text{m/s} \cdot \dfrac{6.0\,\text{V}}{9.90\,\text{V}} = 3.17\,\text{m/s} = 3.17 \cdot 3.6\,\text{km/h} = 11.4\,\text{km/h}$
-**Answer:** $v_\text{min} \approx 3.2\,\text{m/s} \approx 11\,\text{km/h}$, two significant figures like the data.
+The calculated limit is $11.4\,\text{km/h}$; $11\,\text{km/h}$ is not enough, so the value is rounded up.
+**Answer:** The speed must be at least about $12\,\text{km/h}$ ($3.2\,\text{m/s}$ before rounding up). Two significant figures like the data.
 **Reasonableness:** The result is slow cycling but brisker than walking, so at walking speed the light stays dim.
 
 The assumption is rough, however: when the light is on, a current flows in the coil and part of the voltage is left in the coil itself, so the light gets less than the no-load voltage. The real lowest speed is therefore somewhat greater.
@@ -138,21 +140,21 @@ The eddy currents heat the metal and brake the rotation in accordance with Lenz'
 ### e)
 **Given:** power of the light $P_\text{lamp} = 3.0\,\text{W}$, efficiency of the dynamo $\eta = 60\,\% = 0.60$, speed $v = 5.236\,\text{m/s}$ (part b) and air resistance and rolling resistance together about $10\,\text{N}$
 **Find:** the extra braking force $F$ of the dynamo and its significance
-**Principle:** The dynamo converts the cyclist's work into electrical energy. The light receives the fraction of the power taken by the dynamo given by the efficiency, so the power taken by the dynamo is $P_\text{lamp} : \eta$.
+**Principle:** The dynamo converts the cyclist's work into electrical energy. The efficiency gives the fraction of the dynamo's input power that reaches the light, so the power taken by the dynamo is $P_\text{lamp} : \eta$.
 
 When the braking force acts on a wheel moving at speed $v$, the power of the work it does is $P = Fv$, as in an eddy-current brake.
 **Formula:** $$\begin{aligned} \eta &= \dfrac{P_\text{lamp}}{P_\text{in}} \\ P_\text{in} &= \dfrac{P_\text{lamp}}{\eta} \\ P_\text{in} &= Fv \\ Fv &= \dfrac{P_\text{lamp}}{\eta} \\ F &= \dfrac{P_\text{lamp}}{\eta v} \end{aligned}$$
 **Conversions:** Not needed: the power is in watts and the speed in metres per second.
-**Substitution:** $P_\text{in} = \dfrac{3.0\,\text{W}}{0.60} = 5.0\,\text{W}$ and $F = \dfrac{5.0\,\text{W}}{5.236\,\text{m/s}} = 0.955\,\text{N}$
+**Substitution:** $P_\text{in} = \dfrac{3.0\,\text{W}}{0.60} = 5.0\,\text{W}$ and $F = \dfrac{5.0\,\text{W}}{5.236\,\text{m/s}} = 0.9549\,\text{N}$
 **Answer:** $F \approx 0.95\,\text{N}$, two significant figures like the power of the light and the efficiency.
 **Reasonableness:** Air resistance and rolling resistance at this speed total about $10\,\text{N}$, so the light adds about a tenth to the resistance.
 
 The difference can be felt, but it is small; for example, a $1\,\%$ uphill gradient adds about $9\,\text{N}$ for a $90\,\text{kg}$ cyclist and bicycle. When riding more slowly the same power requires a larger force, so the light is felt most on an uphill.
 
 ### Hyväksytään myös
-- In part a the period can also be read from a single cycle, for example between two successive peaks: $37.5\,\text{ms} - 7.5\,\text{ms} = 30\,\text{ms}$.
-- The answers to parts b and c can be given in metres per second; in part c, $11$–$12\,\text{km/h}$ is accepted.
-- In part c the peak values can be compared: the light needs a peak value of $6.0\,\text{V} \cdot \sqrt{2} = 8.5\,\text{V}$, and $v_\text{min} = v \cdot 8.5\,\text{V} : 14\,\text{V}$.
+- In part a the period can also be read from a single cycle, for example between two successive peaks: $37.5\,\text{ms} - 7.5\,\text{ms} = 30\,\text{ms}$. Earns the tick *I read the period …*.
+- The answers to parts b and c can be given in metres per second; in part c, $11.4$–$12\,\text{km/h}$ is accepted. Earns the tick *I wrote the unit in the …* in both parts.
+- In part c the peak values can be compared: the light needs a peak value of $6.0\,\text{V} \cdot \sqrt{2} = 8.5\,\text{V}$, and $v_\text{min} = v \cdot 8.5\,\text{V} : 14\,\text{V}$. Earns the tick *I wrote the starting equation and …*.
 
 ### Yleisiä virheitä
 - The period is read as the interval between zero crossings, which is only half a cycle, so the frequency is twice too large.
@@ -169,7 +171,7 @@ The difference can be felt, but it is small; for example, a $1\,\%$ uphill gradi
 **Find:** the power loss $P_\text{h}$ of the line and its share of the power fed into the line
 **Principle:** The current flows to the mine along one conductor and returns along the other, so in the simplified two-wire model the length of the conductors in the circuit is $2 \cdot 25\,\text{km}$. The resistance is obtained from the resistivity, the length and the cross-sectional area.
 
-The transmitted power is the product of the voltage and the current, so the current is the power divided by the voltage. The power converted into heat in the resistance of the line is the product of the resistance and the square of the current.
+The transmitted power is the product of the voltage and the current, so the current is the power divided by the voltage. The power changed into internal energy in the resistance of the line is the product of the resistance and the square of the current.
 **Formula:** $$\begin{aligned} R &= \rho \dfrac{l}{A} \\ P &= UI \\ I &= \dfrac{P}{U} \\ P_\text{h} &= R I^2 = \rho \dfrac{l}{A} \left(\dfrac{P}{U}\right)^2 \end{aligned}$$
 **Conversions:** $l = 2 \cdot 25\,\text{km} = 5.0 \cdot 10^{4}\,\text{m}$, $A = 150\,\text{mm}^2 = 150 \cdot 10^{-6}\,\text{m}^2$, $P = 6.0 \cdot 10^{6}\,\text{W}$ and $U = 20 \cdot 10^{3}\,\text{V}$
 **Substitution:** $$
@@ -179,7 +181,7 @@ R &= 2.82 \cdot 10^{-8}\,\Omega\,\text{m} \\
 &= 9.40\,\Omega
 \end{aligned}
 $$, $I = \dfrac{6.0 \cdot 10^{6}\,\text{W}}{20 \cdot 10^{3}\,\text{V}} = 300\,\text{A}$ and $P_\text{h} = 9.40\,\Omega \cdot (300\,\text{A})^2 = 846\,000\,\text{W}$. The share is $846\,\text{kW} : 6000\,\text{kW} = 0.141 = 14.1\,\%$.
-**Answer:** $P_\text{h} \approx 850\,\text{kW}$, that is, about $14\,\%$ of the power fed into the line, two significant figures like the power and the voltage.
+**Answer:** The power loss is $P_\text{h} \approx 850\,\text{kW}$, that is, about $14\,\%$ of the power fed into the line, two significant figures like the power and the voltage.
 **Reasonableness:** The losses of the whole electricity grid in Finland are only a few per cent in total, so a loss of $14\,\%$ in a single line is far too large. At a low voltage a large current is needed, and the loss grows as the square of the current. Only about $6.0\,\text{MW} - 0.85\,\text{MW}$
 $\approx 5.2\,\text{MW}$ is left for the mine.
 
@@ -190,7 +192,7 @@ $\approx 5.2\,\text{MW}$ is left for the mine.
 **Formula:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ P_\text{h} &= R I^2 = R\left(\dfrac{P}{U}\right)^2 \end{aligned}$$
 **Conversions:** $U = 110\,\text{kV} = 110 \cdot 10^{3}\,\text{V}$
 **Substitution:** $I = \dfrac{6.0 \cdot 10^{6}\,\text{W}}{110 \cdot 10^{3}\,\text{V}} = 54.5\,\text{A}$ and $P_\text{h} = 9.40\,\Omega \cdot (54.5\,\text{A})^2 = 27\,970\,\text{W}$. The share is $28.0\,\text{kW} : 6000\,\text{kW} \approx 0.47\,\%$.
-**Answer:** $P_\text{h} \approx 28\,\text{kW}$, that is, about $0.5\,\%$, two significant figures like the power.
+**Answer:** The power loss is $P_\text{h} \approx 28\,\text{kW}$, that is, about $0.5\,\%$, two significant figures like the power.
 **Reasonableness:** $846\,\text{kW} : 28.0\,\text{kW} \approx 30$, as the square of the ratio of the voltages predicted. The loss is now a fraction of a per cent, which is usual in electricity transmission.
 
 ### c)
@@ -200,7 +202,7 @@ $\approx 5.2\,\text{MW}$ is left for the mine.
 **Formula:** $$\begin{aligned} U &= U_\text{R} + U_\text{mine} \\ U_\text{R} &= RI \\ U_\text{mine} &= U - U_\text{R} = U - RI \end{aligned}$$
 **Conversions:** $U = 20\,\text{kV} = 20\,000\,\text{V}$
 **Substitution:** $RI = 9.40\,\Omega \cdot 300\,\text{A} = 2820\,\text{V}$ and $U_\text{mine} = 20\,000\,\text{V} - 2820\,\text{V} = 17\,180\,\text{V}$. The deviation is $2820\,\text{V} : 20\,000\,\text{V} \approx 14\,\%$.
-**Answer:** $U_\text{mine} \approx 17.2\,\text{kV}$, which is about $14\,\%$ below the rated value. It is not acceptable, because the deviation is more than $10\,\%$. Three significant figures, so that the deviation can be compared with the limit.
+**Answer:** The mine is left with the voltage $U_\text{mine} \approx 17.2\,\text{kV}$, which is about $14\,\%$ below the rated value. It is not acceptable, because the deviation is more than $10\,\%$. Three significant figures, so that the deviation can be compared with the limit.
 **Reasonableness:** The product of the voltage drop and the current, $2820\,\text{V} \cdot 300\,\text{A} = 846\,\text{kW}$, is equal to the power loss of part a, as it should be. In the $110\,\text{kV}$ line the voltage drop would be only $9.40\,\Omega \cdot 54.5\,\text{A} \approx 0.51\,\text{kV}$, that is, less than $0.5\,\%$.
 
 ### d)
@@ -208,13 +210,13 @@ $\approx 5.2\,\text{MW}$ is left for the mine.
 **Principle:** The power loss is $P_\text{h} = RI^2$. At a voltage of $20\,\text{kV}$ the current is always $300\,\text{A}$, so the only way to reduce the loss is to reduce the resistance. The resistance is inversely proportional to the cross-sectional area, and the mass of the conductors is directly proportional to their volume.
 **Model answer:** *Required thickness.* For the loss to be the same as in the $110\,\text{kV}$ line, the resistance must be $846\,\text{kW} : 28.0\,\text{kW} \approx 30$ times smaller. The cross-sectional area must therefore be $30.25 \cdot 150\,\text{mm}^2 \approx 4500\,\text{mm}^2$. The diameter of a solid round conductor would be $2\sqrt{4.5 \cdot 10^{-3}\,\text{m}^2 : \pi} \approx 7.6\,\text{cm}$.
 
-*Amount of aluminium.* The mass of the present conductors is $2700\,\text{kg/m}^3 \cdot 5.0 \cdot 10^{4}\,\text{m}$ $\cdot 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. The mass of the thick conductors would be $30$ times as much, about $610\,\text{t}$. The poles would have to carry all this.
+*Amount of aluminium.* The mass of the present conductors is $m = \rho_\text{Al} l A = 2700\,\text{kg/m}^3$ $\cdot\, 5.0 \cdot 10^{4}\,\text{m}$ $\cdot\, 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. The mass of the thick conductors would be $30$ times as much, about $610\,\text{t}$. The poles would have to carry all this.
 
 *Why it pays to raise the voltage.* Raising the voltage reduces the current in the same ratio, and the loss depends on the square of the current: $5.5$ times the voltage reduces the loss by a factor of about $30$.
 
 A thicker conductor reduces the loss only in the same ratio as the cross-sectional area increases, so to get the same result the cross-sectional area of the conductor has to be made $30$ times as large.
 
-*Conclusion.* The suggestion would work in principle, but the line would be enormously heavy and expensive. That is why long transmission is done at high voltage and the voltage is stepped down with a transformer only near the place of use.
+*Conclusion.* The suggestion would work in principle, but the line would be enormously heavy and expensive. That is why long-distance transmission is done at high voltage and the voltage is stepped down with a transformer only near the place of use.
 
 ### e)
 **Given:** distance between the conductors $r = 1.5\,\text{m}$, current in normal operation $I = 300\,\text{A}$ (part a) and in a short circuit $I_\text{sc} = 8.0\,\text{kA}$, $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$, cross-sectional area of a conductor $A = 150\,\text{mm}^2$ and density of aluminium $\rho_\text{Al} = 2700\,\text{kg/m}^3$
@@ -244,10 +246,11 @@ Conductors hanging between poles then swing apart and may swing back and slap to
 A current this large is possible only near the substation, where the resistance of the line up to the fault is small.
 
 ### Hyväksytään myös
-- Part a can be calculated directly with the formula $P_\text{h} = \dfrac{R P^2}{U^2}$, and part b from the result of part a with the ratio $P_\text{h,110} = P_\text{h,20} \cdot (20 : 110)^2$.
-- In part c the voltage drop can be compared directly with the permitted deviation $0.10 \cdot 20\,\text{kV} = 2.0\,\text{kV}$.
-- In part d an estimate based on the cross-sectional area and the mass having to be about $30$ times as large is enough.
-- The short-circuit force of part e can be calculated from the force in normal operation using the square of the ratio of the currents: $0.012\,\text{N/m} \cdot (8000 : 300)^2$ $\approx 8.5\,\text{N/m}$.
+- Part a can be calculated directly with the formula $P_\text{h} = \dfrac{R P^2}{U^2}$, and part b from the result of part a with the ratio $P_\text{h,110} = P_\text{h,20} \cdot (20 : 110)^2$. Earns the tick *I wrote the starting equation and …* in both parts.
+- In part c the voltage drop can be compared directly with the permitted deviation $0.10 \cdot 20\,\text{kV} = 2.0\,\text{kV}$. Earns the tick *I wrote a conclusion that answers …*.
+- In part d an estimate based on the cross-sectional area and the mass having to be about $30$ times as large is enough. Earns the ticks *I wrote that the resistance would …* and *I wrote that the mass of …*.
+- The short-circuit force of part e can be calculated from the force in normal operation using the square of the ratio of the currents: $\dfrac{F}{l} = 0.012\,\text{N/m} \cdot (8000 : 300)^2$ $\approx 8.5\,\text{N/m}$. Earns the tick *I wrote the starting equation and …*.
+- In part e, another justified point of comparison for the size of the force is also accepted.
 
 ### Yleisiä virheitä
 - The length of the line is taken to be $25\,\text{km}$ although the circuit has two conductors, so the resistance and the losses are half of what they should be.
@@ -270,7 +273,7 @@ For a black body, the product of the wavelength of the peak of the spectrum and 
 **Formula:** $\lambda_\text{max} T = b$, so $T = \dfrac{b}{\lambda_\text{max}}$. In degrees Celsius the numerical value of the temperature is $273$ smaller than in kelvins.
 **Conversions:** $\lambda_\text{max} = 2.0\,\mu\text{m} = 2.0 \cdot 10^{-6}\,\text{m}$
 **Substitution:** $T = \dfrac{2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{2.0 \cdot 10^{-6}\,\text{m}} = 1449\,\text{K}$, so $t = (1449 - 273)\,{}^\circ\text{C} \approx 1176\,{}^\circ\text{C}$
-**Answer:** $T \approx 1450\,\text{K}$, that is, $t \approx 1180\,{}^\circ\text{C}$, three significant figures because the peak is on a grid line; the effect of the reading accuracy is estimated in part d.
+**Answer:** The temperature of the surface of the slab is $T \approx 1450\,\text{K}$, that is, $t \approx 1180\,{}^\circ\text{C}$, three significant figures because the peak is on a grid line; the effect of the reading accuracy is estimated in part d.
 **Reasonableness:** Steel to be hot rolled is typically at a temperature of about $1100$–$1250\,{}^\circ\text{C}$, and it glows orange-red, as the result implies. The temperature is clearly lower than the melting point of steel, about $1500\,{}^\circ\text{C}$, as it should be because the slab is solid.
 
 ### b)
@@ -297,15 +300,15 @@ The end face is perpendicular to the side surface, so the normal of the end face
   <foreignObject x="427" y="240.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{cladding } n_2$</div></foreignObject>
   <foreignObject x="477" y="185.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{core } n_1$</div></foreignObject>
   <foreignObject x="60" y="95.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{air}$</div></foreignObject>
-  <foreignObject x="108" y="187.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\theta$</div></foreignObject>
-  <foreignObject x="270" y="151.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\beta$</div></foreignObject>
-  <foreignObject x="366" y="139.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\alpha_\text{r}$</div></foreignObject>
+  <foreignObject x="103" y="183" width="25" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:32px">$\theta$</div></foreignObject>
+  <foreignObject x="282" y="147" width="25" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\beta$</div></foreignObject>
+  <foreignObject x="358" y="139" width="41" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:32px">$\alpha_\text{r}$</div></foreignObject>
 </svg>
 
 **Formula:** $$\begin{aligned} n_1 \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \dfrac{n_2}{n_1} \\ 1.00 \cdot \sin\theta &= n_1 \sin\beta \\ \beta &= 90^\circ - \alpha_\text{r} \\ \sin\theta &= n_1 \sin(90^\circ - \alpha_\text{r}) \\ \theta &= \arcsin\bigl(n_1 \sin(90^\circ - \alpha_\text{r})\bigr) \end{aligned}$$
 **Conversions:** Not needed: refractive indices have no units, and the angles are in degrees.
 **Substitution:** $\sin\alpha_\text{r} = \dfrac{1.42}{1.44} = 0.9861$, so $\alpha_\text{r} = 80.44^\circ$. Then $\beta = 90^\circ - 80.44^\circ = 9.56^\circ$ and $\sin\theta = 1.44 \cdot \sin 9.56^\circ = 1.44 \cdot 0.1661 = 0.2392$, so $\theta = 13.84^\circ$.
-**Answer:** $\alpha_\text{r} \approx 80.4^\circ$ and $\theta \approx 13.8^\circ$, three significant figures like the refractive indices.
+**Answer:** The critical angle is $\alpha_\text{r} \approx 80.4^\circ$ and the largest angle of incidence $\theta \approx 13.8^\circ$, three significant figures like the refractive indices.
 **Reasonableness:** The refractive indices of the core and the cladding are almost equal, so the critical angle is close to $90^\circ$ and only light that arrives almost parallel to the fibre gets into it.
 
 The pyrometer therefore has to look at the slab along the direction of the fibre, and a lens is needed in front of the fibre to gather the light into a narrow cone. The angle is of the same order of magnitude as in telecommunications fibres.
@@ -326,11 +329,11 @@ However, the emissivity of real steel and of the scale layer on its surface depe
 *Conclusion.* The results do not conflict: the difference is within the reading accuracy and is also explained by the cooling of the surface. The pyrometer cannot be said to read wrongly. For a more accurate comparison the pyrometer should be calibrated with an object at a known temperature.
 
 ### e)
-**Given:** refractive index of the film $n = 1.38$, of the glass $1.50$, of air $1.00$ and wavelength $\lambda = 2.0\,\mu\text{m}$; the light arrives perpendicularly
+**Given:** refractive index of the film $n = 1.38$, of the glass $1.50$, of air $1.00$ and wavelength $\lambda = 2.0\,\mu\text{m}$ from part a; the light arrives perpendicularly
 **Find:** the thickness $d$ of the thinnest anti-reflection film and whether the greenish reflection is a sign of a wrong film
 **Principle:** The waves reflected from the upper and lower surfaces of the film interfere.
 
-When the light arrives perpendicularly, the wave reflected from the lower surface travels an extra distance $2d$ in the film, where the wavelength is $\lambda : n$, so the path difference is $2nd$ measured in wavelengths in air. Both reflections take place against a material with a higher refractive index ($1.00 \to 1.38 \to 1.50$), so each reverses the wave and the reversals cancel each other.
+When the light arrives perpendicularly, the wave reflected from the lower surface travels an extra distance $2d$ in the film, where the wavelength is $\lambda : n$, so the path difference is $2nd$ measured in wavelengths in air. Both reflections take place against a material with a higher refractive index ($1.00 \to 1.38 \to 1.50$), so each reverses the phase of the wave and the reversals cancel each other.
 
 The waves then weaken each other when $2nd = (k + \tfrac{1}{2})\lambda$ and reinforce each other when $2nd = k\lambda$. The thinnest weakening film is obtained with $k = 0$.
 **Formula:** $$\begin{aligned} \Delta s &= 2nd \\ \Delta s &= \tfrac{1}{2}\lambda \\ 2nd &= \tfrac{1}{2}\lambda \\ d &= \dfrac{\lambda}{4n} \end{aligned}$$
@@ -342,9 +345,9 @@ The waves then weaken each other when $2nd = (k + \tfrac{1}{2})\lambda$ and rein
 In the visible range it is twice $500\,\text{nm}$, so greenish light of $500\,\text{nm}$ is reinforced ($2nd = 2\lambda$). Red light of $667\,\text{nm}$ ($2nd = 1.5\lambda$) and violet of $400\,\text{nm}$ ($2nd = 2.5\lambda$) are weakened. That is why the window reflects greenish light, and the installer's suspicion is unfounded.
 
 ### Hyväksytään myös
-- In part a the temperature can be converted to degrees Celsius by subtracting $273$; the answer $1180\,{}^\circ\text{C}$ or $1176\,{}^\circ\text{C}$ is accepted.
-- In part c the angle $\beta$ can first be calculated from the condition $\cos\beta = \sin\alpha_\text{r}$, or directly from the equation $\sin\theta = \sqrt{n_1^2 - n_2^2}$, which follows from the same laws.
-- In part d a justified estimate of the reading accuracy between $\pm 0.05$ and $0.1\,\mu\text{m}$ is accepted.
+- In part a the temperature can be converted to degrees Celsius by subtracting $273$; the answer $1180\,{}^\circ\text{C}$ or $1176\,{}^\circ\text{C}$ is accepted. Earns the tick *I wrote the unit in the …*.
+- In part c the angle $\beta$ can first be calculated from the condition $\cos\beta = \sin\alpha_\text{r}$, or directly from the equation $\sin\theta = \sqrt{n_1^2 - n_2^2}$, which follows from the same laws. Earns the tick *I wrote the starting equation and …*.
+- In part d a justified estimate of the reading accuracy between $\pm 0.05$ and $0.1\,\mu\text{m}$ is accepted. Earns the tick *I wrote a size for the …*.
 
 ### Yleisiä virheitä
 - The temperature is calculated in degrees Celsius from Wien's law, or the wavelength is not converted to metres.
@@ -354,7 +357,7 @@ In the visible range it is twice $500\,\text{nm}$, so greenish light of $500\,\t
 - In part c the refractive indices are swapped in the expression for the critical angle, so the value of the sine comes out greater than $1$.
 - In part d it is stated that the pyrometer reads wrongly without comparing the difference with the uncertainty of the measurement.
 - In part d it is said that a radiation weaker than that of a black body shifts the peak, although the peak shifts only if the emissivity depends on the wavelength.
-- In part e it is assumed that only one reflection reverses the wave, as in a soap film, so the thickness comes out twice as large, $\lambda : (2n) \approx 725\,\text{nm}$.
+- In part e it is assumed that only one reflection reverses the phase of the wave, as in a soap film, so the thickness comes out twice as large, $\lambda : (2n) \approx 725\,\text{nm}$.
 - In part e the refractive index is forgotten, so the thickness comes out as $\lambda : 4 = 500\,\text{nm}$.
 
 ## fy7-s5
@@ -464,7 +467,7 @@ The gradient is read from the line using two points far from each other; one of 
 **Formula:** $$\begin{aligned} a &= \dfrac{\Delta \sin\theta}{\Delta (k\lambda)} = \dfrac{1}{d} \\ d &= \dfrac{1}{a} \\ N &= \dfrac{1\,\text{mm}}{d} \end{aligned}$$
 **Conversions:** $1\,\text{mm} = 10^{6}\,\text{nm}$
 **Substitution:** $d = \dfrac{1}{6.00 \cdot 10^{-4}\,\tfrac{1}{\text{nm}}} = 1667\,\text{nm}$ and $N = \dfrac{10^{6}\,\text{nm}}{1667\,\text{nm}} = 600$
-**Answer:** $d \approx 1.67\,\mu\text{m}$, so the grating has about $600$ lines per millimetre, three significant figures like the point read from the graph.
+**Answer:** The grating constant is $d \approx 1.67\,\mu\text{m}$, so the grating has about $600$ lines per millimetre, three significant figures like the point read from the graph.
 **Reasonableness:** Gratings for teaching use typically have $100$–$600$ lines per millimetre, so the result is a common one. The grating spacing is about three times the wavelength of visible light, so the first-order maxima are at angles of about $15$–$25^\circ$, as measured.
 
 ### c)
@@ -492,7 +495,7 @@ $$ and $$
 \end{aligned}
 $$. The uncertainty of the wavelength is therefore about $\pm 3\,\text{nm}$, that is, $\lambda = (589 \pm 3)\,\text{nm}$. The grating spacing also has a small uncertainty, which only adds to this.
 
-*Evaluating the conclusion.* The helium line $587.56\,\text{nm}$ and the sodium lines $588.99\,\text{nm}$ and $589.59\,\text{nm}$ all lie between $586$ and $592\,\text{nm}$. The difference between helium and sodium, about $1.4\,\text{nm}$, is smaller than the uncertainty. In terms of angles the difference is only $20.64^\circ$ against $20.70^\circ$, that is, about $0.05^\circ$, which is below the reading accuracy of the goniometer.
+*Evaluating the conclusion.* The helium line $587.56\,\text{nm}$ and the sodium lines $588.99\,\text{nm}$ and $589.59\,\text{nm}$ all lie between $586$ and $592\,\text{nm}$. The difference between helium and sodium, about $1.4\,\text{nm}$, is smaller than the uncertainty. The maxima are at the angles $20.64^\circ$ and $20.70^\circ$, so the difference is only about $0.05^\circ$, which is below the reading accuracy of the goniometer.
 
 The measurement therefore does not distinguish sodium from helium, and the group's conclusion is not justified by this measurement. The lamp may contain sodium, but that does not follow from this measurement.
 
@@ -500,7 +503,7 @@ The measurement therefore does not distinguish sodium from helium, and the group
 
 In the second order the maxima of helium and sodium are at $44.84^\circ$ and $44.98^\circ$, so the difference is about $0.14^\circ$, almost three times that in the first order, and the uncertainty in the wavelength is about $\pm 1\,\text{nm}$. The second order would make it easier to tell them apart, but on its own it is barely sufficient: the angular difference is only slightly larger than the reading accuracy of $0.1^\circ$, and $\pm 1\,\text{nm}$ is almost as large as the $1.4\,\text{nm}$ separation of the lines.
 
-A grating with more lines, in which the angles are larger, or a more accurate goniometer is therefore also needed. In addition, the angle can be measured on both sides of the central maximum and half of the angle between them used, which removes the error caused by tilting of the grating.
+A more accurate goniometer or a grating with more lines, in which the angles are larger, is therefore also needed (the second order is visible only when there are fewer than about $850$ lines per millimetre). In addition, the angle can be measured on both sides of the central maximum and half of the angle between them used, which reduces the error caused by tilting of the grating.
 
 ### e)
 **Find:** whether either observation is wrong when in a prism violet and in a grating red is deviated the most
@@ -514,10 +517,11 @@ A longer wavelength requires a larger path difference and therefore a larger ang
 *Conclusion.* The claim is wrong: both observations are correct. The colours are separated by different phenomena, in the grating by interference and in the prism by refraction, so the order of the colours can be the opposite.
 
 ### Hyväksytään myös
-- In part a the horizontal axis can be chosen to show $k\lambda$ in metres or micrometres; the gradient is then in the corresponding unit.
-- The gradient in part b can also be read from two other points of the line far from each other. The answer $590$–$610$ lines per millimetre is accepted.
-- The wavelength in part c can also be read from the graph, once $\sin 20.7^\circ$ has first been calculated for the vertical axis.
-- The uncertainty in part d can also be estimated from the difference of the angles: the difference between the maxima of helium and sodium is only about $0.05^\circ$, which is below the reading accuracy.
+- In part a the horizontal axis can be chosen to show $k\lambda$ in metres or micrometres; the gradient is then in the corresponding unit. Earns the ticks *I chose $k\lambda$ and $\sin\theta$ as …* and *I labelled both axes of the …*.
+- The gradient in part b can also be read from two other points of the line far from each other. The answer $590$–$610$ lines per millimetre is accepted. Earns the tick *I read the slope from a …*.
+- The wavelength in part c can also be read from the graph, once $\sin 20.7^\circ$ has first been calculated for the vertical axis. Earns the tick *I substituted the values with their …*.
+- The uncertainty in part d can also be estimated from the difference of the angles: the difference between the maxima of helium and sodium is only about $0.05^\circ$, which is below the reading accuracy. Earns the tick *I wrote a size for the …*.
+- In part d: looking for the other lines of helium in the spectrum or comparing with the spectra of a sodium and a helium lamp. Earns the tick *I proposed an improvement that separates the maxima …*.
 
 ### Yleisiä virheitä
 - Only the wavelength is chosen for the horizontal axis of the graph, so the second-order points lie on a different line.

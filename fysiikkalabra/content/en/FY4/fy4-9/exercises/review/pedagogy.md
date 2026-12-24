@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 85c8c2ba783c3023
-SCOPE: delta added-exercise from 228beb400ac948b4 base 7c23a78e2fbb
+CONTENT-HASH: c4ab3672cf1cbf1d
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- content/en/FY4/fy4-9/exercises/exercises.json, feedback for value 2.5 — does not say a full rectangle is too large (earlier finding) — add that the sloped ends are triangles.
 
 ## Checked
-- Diff: the 10^3 choice no longer reads momentum as a force (that duplicated the reason option "F = mv") but misreads the time as 0.5 s (620 N); a real misreading, number checks (310/0.5), and the 10^2 and 10^5 choices still give a graded ladder of time errors.
-- Level 2 fit, staged solution and the knee-bending link are unchanged and still consistent (620 N appears in the reasonableness note).
-- Reasons still cover the momentum-as-force, weight-as-stopping-force and time-irrelevant misconceptions.
+- "The ball that stays on the floor" replaces "clay ball" consistently in part c, which keeps it apart from the clay ball of the other task; net force now named as support force plus weight.
+- Delta only; unchanged content rests on the previous PASS. Captures not opened (text-only change).

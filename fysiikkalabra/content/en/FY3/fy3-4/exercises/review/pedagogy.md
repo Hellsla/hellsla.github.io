@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: df3c5326e240cc62
+CONTENT-HASH: d0ba1c7f31edd84a
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- solutions.md fy3-4-L1-09: the closing sentence still argues by distance (9.81·10^6 is closer to 10^7 than to 10^6), not by the factor-3 rule now stated in Principle; write that 9.81 is greater than 3, so the order of magnitude is 10^7 Pa (same result).
+- content/en/FY3/fy3-4/exercises/exercises.json:115 — L1-09 stem does not state the coefficient rule that choosing the order of magnitude needs — add the sentence used in L2-09.
 
 ## Checked
-Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
-- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
-- L1-09 (9.81·10^6 Pa gives 10^7 Pa) agrees with the rule.
-- Hash the same at start and end.
+- Delta: in L2-06 the volumes of the downward- and upward-widening vessels are swapped; the direction is now more plausible.
+- The L2-06 solution (range 0.8–2.4 l, three times as much, differences 0.04 and 0.06 kPa) still holds.
+- Read the diff, the L2-06 task and solution and L1-09; rest of the set and captures not opened.

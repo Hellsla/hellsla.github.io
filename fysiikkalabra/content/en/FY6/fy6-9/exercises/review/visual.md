@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6259bba1f8197104
+CONTENT-HASH: e9898e6c25bbd077
 
 ## Blocking
-- none
+- None.
 
 ## Polish
-- none
+- [Minor] L2-09 solution — after the boxed "4.2 h" the line reads "Is the shortest charging time." — "This is the shortest charging time."
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-9-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
-- Hint text diff of commit 91f30cc2.
-- fy6-9-L2-06 (11.1) was edited during the review (uncommitted): rebuilt in scratchpad, recaptured (/tmp/claude-0/s/210242946003/scratchpad/v-9.png), judged.
-- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
+- Delta review (en): own 390 px captures from preview/en of the full cards L2-06, L2-09 with answers, solutions and option feedback open; page scroll width 390 px, no KaTeX errors. Wrong-number feedback texts were read in the diff only, not triggered.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

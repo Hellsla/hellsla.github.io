@@ -53,7 +53,7 @@ reveals stay closed) until it is opened. Text fields are markdown with `$…$` L
 | `hook` | `text`, optional `question` | the phenomenon, in the lesson's voice, and the question it raises |
 | `text` | `text` | a paragraph wherever one is needed |
 | `choice` | `prompt`, `choices: [{text, correct?, feedback}]`, optional `justify`, `reveal`, `layout`, `solution` | radio buttons; feedback for the chosen option after *Vastaa*. With `reveal: {"after": "<experiment id>", "min": n}` the choice is a **prediction**: it locks on commit and its feedback stays hidden until that experiment has recorded `min` measurements. A prediction the simulation cannot test (which explanation is right, when the sim draws only the model's result) uses `reveal: {"after": "<theory id>"}` instead: its feedback appears once that theory section has been on screen. `reveal.pending` (plain text, no markdown) replaces the waiting message, e.g. where the evidence is ("Feedback opens with the box “After the visit”."). `justify: true` adds an optional written reason. `layout: "models"` presents the options as competing explanations. |
-| `experiment` | `intro`, `initial: {param: value}`, `locked: [param]`, `vary: param`, `measure: [key or {key, label}]`, optional `predict` (below), `units: {param: unit}`, `names: {param: label shown instead of the key}`, `values: {param: {value: words}}` (a select's option named in the *Alkutila* line, e.g. `{"kitka": {"1": "pieni kitka"}}`), `min`, `question` | a guided investigation on the page's simulation: *Aseta alkutila* sets `initial` and locks `locked`, the student changes `vary`, *Kirjaa mittaus* records `vary` and every `measure` key of `simState` into a table, *Nollaa* resets. A linked prediction is revealed at `min` rows (default 2); the optional `question` (a `choice`, `numeric` or `explain`) appears at the same point. |
+| `experiment` | `intro`, `initial: {param: value}`, `locked: [param]`, `vary: param`, `measure: [key or {key, label, decimals?}]`, optional `predict` (below), `units: {param: unit}`, `names: {param: label shown instead of the key}`, `values: {param: {value: words}}` (a select's option named in the *Alkutila* line, e.g. `{"kitka": {"1": "pieni kitka"}}`), `min`, `question` | a guided investigation on the page's simulation: *Aseta alkutila* sets `initial` and locks `locked`, the student changes `vary`, *Kirjaa mittaus* records `vary` and every `measure` key of `simState` into a table, *Nollaa* resets. A linked prediction is revealed at `min` rows (default 2); the optional `question` (a `choice`, `numeric` or `explain`) appears at the same point. |
 | `interpret` | `text`, optional `question` | a supplied representation (markdown table, inline SVG, measurements) and a question on it |
 | `numeric` | `prompt`, `answer`, `unit`, `tolerance` (relative, default 0.02), optional `mistakes: [{value, feedback}]`, `hints`; `solution` (required: the complete steps of NOTES.md §3 "Complete solutions", shown behind *Näytä ratkaisu*) | the same browser-side check as the exercises (decimal comma or point, empty and non-numeric input asked again, two tries before pointing at the solution) plus feedback for listed common mistakes |
 | `explain` | `prompt`, `model`, `criteria: [text]`, optional `pair` | a written explanation; a button shows the model answer and the self-assessment checklist |
@@ -133,6 +133,21 @@ concept, a representation or calculation, and an explanation or transfer; the ex
 course's `exercise_levels` says otherwise. The stages are a frame, not a template: what the student does in them
 depends on the topic (NOTES.md §5). Options are shown in a seeded shuffle, so no text may refer to an option by its
 letter or place (the validator rejects it).
+
+
+### A measurement that is not made yet
+
+*Kirjaa* refuses a reading that waits for the student's action (existing message `exp_no_value`):
+
+- `simState.pending`: a list of the keys that have no measurement yet (`['aika', 'vLoppu']` before the fall ends). Use it when the
+  key holds a number before the run (0) or the sim has no `running`.
+- A key that is `null` in a sim with `running`, until `done`.
+- Any key while `settling` is true, `arrived` is false, or `done` is false in a sim without `running`.
+- `0`, and `null` in a sim without a run (fy7-11: the ray does not leave the prism), are results and are recorded.
+
+`measure: [{key, label, decimals: n}]` fixes the decimals of a column when three significant digits lose the result (fy7-4,
+247,75 g). Without it: three significant digits. A value under 10⁻⁶ is written as 0. `scripts/test_inquiry.py` lists the
+experiments that start without a measurement (`UNMEASURED`) and tests both directions in every lesson.
 
 ## Page behaviour (`templates/inquiry.js`)
 
@@ -218,7 +233,8 @@ keys, mouse, touch, scrolling beside it, locks) at 390 and 1280 px.
 `scripts/test_inquiry.py <id>` runs on every lesson in `check_lesson.py` and CI: stage order and navigation, every
 rendered option with its own correct flag and feedback, right and wrong answers to plain choices, predictions that
 commit without feedback and are revealed by their experiment with the committed option's feedback, every
-experiment on the adapter (its parameters and measured keys exist, initial state, locks, two measurements, reset;
+experiment on the adapter (its parameters and measured keys exist, initial state, locks, two measurements, no row when a
+locked quantity has moved or another experiment's Alkutila is set, the sim's Alusta keeping the locked quantities, reset;
 a sim that measures after a run gets its main button pressed), forms, console errors and the 360 px fit. Without
 an id, `scripts/test_inquiry.py` covers validation messages, classic-layout compatibility, every activity type's
 rendering, prediction-before-feedback sequencing, initial conditions, locked controls, recording, reset,

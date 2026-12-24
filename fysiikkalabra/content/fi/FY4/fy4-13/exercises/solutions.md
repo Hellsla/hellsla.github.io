@@ -199,7 +199,7 @@ a alas
 **Kaava:** Newtonin toinen laki kullekin kappaleelle erikseen, $\Sigma F = ma$, positiivinen suunta liikkeen suuntaan. $T - m_1 g = m_1 a$ ja $m_2 g - T = m_2 a$, joten $T = \dfrac{2 m_1 m_2}{m_1 + m_2}\cdot g$. Pyörälle $\Sigma F = 0$, eli $F_\text{akseli} - 2T = 0$, joten $F_\text{akseli} = 2T$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $$\begin{aligned} &T \\ &= \dfrac{2 \cdot 800\,\text{kg} \cdot 1200\,\text{kg}}{800\,\text{kg} + 1200\,\text{kg}} \\ &\cdot 9{,}81\,\text{m/s}^2 \\ &= 960\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &= 9418\,\text{N} \end{aligned}$$ ja $F_\text{akseli} = 2 \cdot 9418\,\text{N} = 18\,835\,\text{N}$
-**Vastaus:** $19000\,\text{N}$, eli $19\,\text{kN}$, kaksi merkitsevää numeroa, koska massat on annettu sadan kilogramman tarkkuudella.
+**Vastaus:** $18\,800\,\text{N}$ eli $18{,}8\,\text{kN}$, kolme merkitsevää numeroa kuten massassa $800\,\text{kg}$.
 **Järkevyys:** Painot ovat $m_1 g \approx 7850\,\text{N}$ ja $m_2 g \approx 11\,770\,\text{N}$, ja $T = 9418\,\text{N}$ on niiden välissä. Akselin voima $18\,835\,\text{N}$ on pienempi kuin painojen summa $19\,620\,\text{N}$, koska vastapaino kiihtyy alas.
 
 ## fy4-13-L3-02
@@ -317,7 +317,7 @@ a alas
 ## fy4-13-L2-07
 **Annettu:** kärry $m_1 = 2{,}0\,\text{kg}$, punnus $m_2 = 0{,}50\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$; kitka ja ilmanvastus jätetään huomiotta, lanka ja väkipyörä ovat kevyet; oppilaan tulos $2{,}5\,\text{m/s}^2$
 **Kysytty:** oppilaan ratkaisun virhe ja oikea kiihtyvyys $a$ yksikössä $\text{m/s}^2$
-**Periaate:** Kummallekin kappaleelle kirjoitetaan oma liikeyhtälö, ja kiihtyvyys kiihdyttää koko systeemiä: sekä kärryä että punnusta. Oppilaan yhtälöt $T = m_1 a$ ja $m_2 g - T = m_2 a$ ovat oikeat, mutta ratkaisussa on virhe.
+**Periaate:** Kummallekin kappaleelle kirjoitetaan oma liikeyhtälö, ja koko systeemi kiihtyy: sekä kärry että punnus. Oppilaan yhtälöt $T = m_1 a$ ja $m_2 g - T = m_2 a$ ovat oikeat, mutta ratkaisussa on virhe.
 **Voimakuvio:** Kärry suorakulmiona, positiivinen suunta oikealle: $\overline{G}_1$ ja $\overline{N}$ kumoavat toisensa, ja vaakasuunnassa vaikuttaa vain $\overline{T}_1$. Punnus suorakulmiona, positiivinen suunta alas: $\overline{G}_2$ alas ja $\overline{T}_2$ ylös.
 ```voimakuvio
 pinta 0
@@ -339,36 +339,14 @@ a alas
 ## fy4-13-L3-04
 **Annettu:** vaunujen massat $m_1 = 24\,\text{t}$, $m_2 = 18\,\text{t}$ ja $m_3 = 12\,\text{t}$; taulukosta nopeus $v = 0$ hetkellä $t = 0$ ja $v = 10{,}02\,\text{m/s}$ hetkellä $t = 20{,}0\,\text{s}$ (esimerkkiaineisto); kytkimen suurin sallittu voima $20\,\text{kN}$; vastusvoimat jätetään huomiotta
 **Kysytty:** a) junan kiihtyvyys $a$; b) vaunujen 1 ja 2 välisen kytkimen voima $K_{12}$ yksikössä $\text{kN}$; c) kytkimen voima, kun vaunut ovat järjestyksessä $12\,\text{t}$, $18\,\text{t}$, $24\,\text{t}$, ja kestääkö kytkin
-**Periaate:** Vaunut ovat kytketyt, joten ne liikkuvat yhdessä samalla kiihtyvyydellä $a$. Kullekin vaunulle kirjoitetaan oma liikeyhtälö. Kytkin vaunujen 1 ja 2 välillä vetää vaunua 2 eteenpäin ja sen takana olevat vaunut 2 ja 3 vastustavat sitä, joten kytkimen voima kiihdyttää kaikkia sen takana olevia vaunuja. Kolmannen lain mukaan vaunu 2 vetää vaunua 1 taaksepäin yhtä suurella voimalla.
+**Periaate:** Vaunut ovat kytketyt, joten ne liikkuvat yhdessä samalla kiihtyvyydellä $a$. Kullekin vaunulle kirjoitetaan oma liikeyhtälö. Kytkin vaunujen 1 ja 2 välillä vetää vaunua 2 eteenpäin ja sen takana olevat vaunut 2 ja 3 vastustavat sitä, joten kytkimen voima kiihdyttää kaikkia sen takana olevia vaunuja. Kytkin on kevyt, joten se vetää vaunua 1 taaksepäin yhtä suurella voimalla.
 **Kuvaajan lukeminen:** Nopeus kasvaa tasaisesti noin $2{,}5\,\text{m/s}$ jokaisella viiden sekunnin välillä ($2{,}46$; $2{,}57$; $2{,}45$; $2{,}54\,\text{m/s}$), joten $(t, v)$-kuvaaja on lähes suora ja kiihtyvyys on vakio. Kulmakerroin päätepisteistä on $a = \dfrac{10{,}02\,\text{m/s} - 0}{20{,}0\,\text{s} - 0} = 0{,}50\,\text{m/s}^2$.
 **Voimakuvio:** Veturin voima on merkitty $\overline{F}$.
 
 Vaunu 3 suorakulmiona, positiivinen suunta junan liikkeen suuntaan: vaakasuunnassa vain kytkimen voima $\overline{K}_{23}$ eteenpäin. Vaunu 2: $\overline{K}_{12}$ eteenpäin ja $\overline{K}_{23}$ taaksepäin. Vaunu 1: veturin voima eteenpäin ja $\overline{K}_{12}$ taaksepäin. Jokaisessa vaunussa paino ja tukivoima kumoavat toisensa (kuvassa pystynuolet on piirretty lyhennettyinä).
 
-Nuolet $\overline{K}_{12}$ ovat yhtä pitkät vaunuissa 1 ja 2, ja $\overline{K}_{23}$ yhtä pitkät vaunuissa 2 ja 3 (kolmas laki), ja $\overline{K}_{12}$ on pidempi kuin $\overline{K}_{23}$.
-```voimakuvio
-pinta 0
-G_1 30
-N 30
-F 27 oikea
-K_12 15 vasen
-a oikea
-```
-```voimakuvio
-pinta 0
-G_2 22
-N 22
-K_12 15 oikea
-K_23 6 vasen
-a oikea
-```
-```voimakuvio
-pinta 0
-G_3 15
-N 15
-K_23 6 oikea
-a oikea
-```
+Nuolet $\overline{K}_{12}$ ovat yhtä pitkät vaunuissa 1 ja 2, ja $\overline{K}_{23}$ yhtä pitkät vaunuissa 2 ja 3 (kytkimet ovat kevyet), ja $\overline{K}_{12}$ on pidempi kuin $\overline{K}_{23}$.
+<svg data-fig="fy4-13/vaunut"></svg>
 **Kaava:** Newtonin toinen laki kullekin kappaleelle erikseen, $\Sigma F = ma$, positiivinen suunta liikkeen suuntaan. Vaunu 3: $K_{23} = m_3 a$. Vaunu 2: $K_{12} - K_{23} = m_2 a$. Yhteenlaskusta $K_{12} = (m_2 + m_3)\,a$
 **Muunnokset:** $m_2 + m_3 = 18\,\text{t} + 12\,\text{t} = 30\,\text{t} = 30\,000\,\text{kg}$ ja $1\,\text{kN} = 1000\,\text{N}$.
 **Sijoitus:** b) $K_{12} = 30\,000\,\text{kg} \cdot 0{,}50\,\text{m/s}^2 = 15\,000\,\text{N} = 15\,\text{kN}$

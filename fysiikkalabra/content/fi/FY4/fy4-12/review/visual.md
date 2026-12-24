@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: f4803935f76f20b9
+CONTENT-HASH: 9e6dfb202bd58a6b
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim canvas, case 5 at 390 px — the cyclist's velocity arrow (and the white edge) touches the helmet; the car's two arrows sit close above the roof. Unchanged from before, but the new white edge makes it a little busier. Optional: raise the arrows 2–3 px.
-- [Minor] sim canvas at 360 px (koko-360) — the car and cyclist are small; their new details (lamp, spokes, leg) are not visible there, only the silhouette. Harmless, no change needed.
+- [Minor] sim, short velocity arrows (cases 1 and 4 at the start), 390 px: with the length now proportional to speed they are almost only a head (case 1 cyclist about 5 px). Direction still reads. A slightly larger common scale factor would help.
+- [Minor] sim case 5, bus, 390 and 1280 px: the orange $\overline{a}$ arrow lies over the windows; readable thanks to the white edge (unchanged).
+- [Minor] sim case 5, runner, 390 px: the dark legs are faint on the road (unchanged).
 
 ## Checked
-- extra-fy4-12-ennen-t2-kaynnissa-390 and jalkeen-t2-kaynnissa-390 (before and after): positions, labels, ruler and graph unchanged; white-edged arrows and markers read better; graph card on a phone clean.
-- jalkeen-t5-bussi-390: two meeting rings, glow and present-moment halo do not hide the lines or markers.
-- ennen-t3-kiihtyva-1280 and jalkeen-t3-kiihtyva-1280: arrows sharp, colours kept (v blue, a orange), ruler numbers clear on the pale band, lane kerb face, car lamp, spoked wheels, pedalling leg.
-- jalkeen-koko-360: whole simulation with controls, no clipping or overflow, readout and legend intact.
-- Delta covers only sim.js drawing; lesson text, figures and formulas unchanged (not re-reviewed).
+- Own captures of the built page: road strip for cases 1–5 at t = 0, 3, 7, 12 s at 390 (2x) and 1280 px; zooms of the cyclist, car and runner arrows.
+- Cyclist's $\overline{v}$ now clears the helmet; no arrow clipped or over a label.
+- fy4-12-sim-390 (whole card: graph, legend, controls, readout, lead text): layout intact.
+- The full-motion screenshot run crashed (missing sim-t25 file); captures retaken with --no-motion.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

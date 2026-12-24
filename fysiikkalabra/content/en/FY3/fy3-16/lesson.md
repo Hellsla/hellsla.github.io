@@ -1,6 +1,6 @@
 # Applied lesson: heat phenomena in everyday life
 
-> **Why** does the ice pack in a cool bag keep drinks cold for hours in hot weather, but once the ice has melted, the drinks warm up quickly?
+> **What** determines how long the ice pack in a cool bag keeps the drinks cold in hot weather?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a hot beach picnic. An open cool bag with an ice pack and drink bottles sits on a blanket. The sun is shining, and a lake can be seen in the background." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-16-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -35,7 +35,7 @@ Why do the stones cool down at once when water is thrown on them?
 Vaporising $0.20\,\text{kg}$ of water takes $452\,\text{kJ}$, far more than warming it ($67\,\text{kJ}$), and this energy is taken from the stones.
 ```
 
-A car's coolant carries the waste heat of the engine to the radiator. Power is energy per second, so the power transferred depends on the mass of liquid carried per second and on its rise in temperature in the engine. With the same power, a larger mass flow means a smaller rise in temperature. Water has a large specific heat capacity, $4190\,\text{J/(kg}\cdot\text{K)}$, but it freezes in frost and boils easily, so glycol is mixed with it. The mixture withstands frost and heat, but its specific heat capacity is lower, about $3500\,\text{J/(kg}\cdot\text{K)}$.
+A car's coolant carries the waste heat of the engine to the radiator. Power is energy per second, so the power transferred depends on the mass of liquid carried per second and on its rise in temperature in the engine. With the same power, a larger mass flow means a smaller rise in temperature. Water has a large specific heat capacity, $4190\,\text{J/(kg}\cdot\text{K)}$, but it freezes in sub-zero weather and boils easily, so glycol is mixed with it. The mixture withstands frost and heat, but its specific heat capacity is lower, about $3500\,\text{J/(kg}\cdot\text{K)}$.
 
 ## Formula: Energy balance
 When energy is transferred into a system with power $P$ during a time $t$, the energy $Pt$ is shared between the heating of the parts of the system and the changes of state:

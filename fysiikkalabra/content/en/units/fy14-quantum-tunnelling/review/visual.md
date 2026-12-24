@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6d921ab4799b160e
+CONTENT-HASH: bbe5c2f8963f9e32
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: 6d921ab4799b160e
 - none
 
 ## Checked
-- Delta, round 2; capture stamp matches the hash.
-- stage-sovella-390-2 and -1280-2: both values sit in the answer box on two aligned rows; the explanation below starts as a full sentence; no overflow.
-- stage-sovella-390-1 and -1280-1: the opened solution and layout around it intact.
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Explanation task's model answer, opened after typing an answer: the new "1.35 keV of kinetic energy between them" sentence renders cleanly and matches the wording of the theory paragraph.
 
-## Scores (not re-judged)
-illustrations 5 · typography 5 · Finnish (English wording) 5 · accessibility 5
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

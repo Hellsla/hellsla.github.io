@@ -1,0 +1,142 @@
+{
+  "title": "Acceleration and uniformly accelerated motion",
+  "calc": {"ex_mean": "(4.0+4.0+0.50*(-4.0+sqrt(4.0**2+2*0.50*60))/0.50)/2", "br_h": "0.5*9.81*1.8**2", "br_v": "9.81*1.8", "d1": "0.5*9.81*1**2", "d2": "0.5*9.81*2**2", "d3": "0.5*9.81*3**2", "i2": "d2-d1", "i3": "d3-d2"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · Chapter 2", "fig": "kalvo/title",
+     "keys": ["**Acceleration** tells how the velocity changes", "The $(t,v)$ graph and the equations of motion", "**Free fall** and $g$"],
+     "notes": "Ask: why does a stone dropped from a bridge travel a longer distance during each second than during the second before?"},
+
+    {"type": "kokeile", "id": "karry", "box": "Try it", "title": "A cart on a straight road", "poster": "fy4-2/strobe",
+     "notes": "Start from rest with a small acceleration. Ask: how much does the velocity change every second? Compare the distances in each second."},
+
+    {"type": "ennusta", "id": "lakipiste", "title": "A ball is thrown straight up. What is the acceleration at the highest point?", "box": "Predict",
+     "left": [
+       {"p": "At the highest point the ball is at rest for a moment. Air resistance is small.", "f": false},
+       {"options": [{"fig": "kalvo/opt-up"}, {"fig": "kalvo/opt-zero"}, {"fig": "kalvo/opt-down", "right": true}, {"fig": "kalvo/opt-less"}], "f": false},
+       {"p": "**C:** $g$ downwards during the whole flight. The velocity is zero for a moment, but it changes all the time."}
+     ],
+     "notes": "Everyone chooses and gives a reason before the reveal."},
+
+    {"type": "muistiinpano", "id": "kiihtyvyys", "box": "Notes", "title": "Acceleration", "cols": "c46",
+     "left": [
+       {"p": "**Acceleration** tells how much the velocity changes per unit of time.", "f": false},
+       {"math": "\\qa{a_\\text{k}} = \\frac{\\Delta \\qv{v}}{\\Delta t}", "main": true},
+       {"p": "$\\qa{a_\\text{k}}$ is the **average acceleration**, unit $\\text{m/s}^2$. When the acceleration is constant, $\\qa{a} = \\qa{a_\\text{k}}$."},
+       {"p": "A vector quantity $\\qa{\\overline{a}}$. On a line the direction is given by the **sign**."}
+     ],
+     "right": [{"fig": "kalvo/strobe", "f": false}],
+     "notes": "What does $2.0\\,\\text{m/s}^2$ mean? The velocity grows by $2.0\\,\\text{m/s}$ every second."},
+
+    {"type": "tilanne", "id": "etumerkki", "box": "Situation", "title": "Both carts have a negative acceleration", "cols": "c46",
+     "left": [
+       {"p": "$\\qv{\\overline{v}}$ and $\\qa{\\overline{a}}$ in the same direction: the speed **increases**.", "f": "kasvaa"},
+       {"p": "Opposite directions: the speed **decreases**.", "f": "pienenee"},
+       {"p": "$\\qa{a} < 0$ does not always mean slowing down."}
+     ],
+     "right": [{"fig": "kalvo/signs", "f": false}],
+     "notes": "Ask first: which cart's speed increases? Reveal only then."},
+
+    {"type": "tilanne", "id": "tvkuvaaja", "title": "What does the steepness of the $(t,v)$ line tell?", "box": "Graph",
+     "left": [
+       {"fig": "kalvo/tv-graph", "f": false},
+       {"p": "**Uniformly accelerated motion:** the acceleration is constant, the graph is a straight line.", "f": false},
+       {"p": "The **slope** of the line is the acceleration $\\qa{a}$. A horizontal line: $\\qa{a} = 0$.", "f": "a"}
+     ]},
+
+    {"type": "pohdi", "id": "tangentti", "box": "Think about it", "title": "A line passes through two points of a curve. What does its slope tell?", "cols": "c46",
+     "left": [
+       {"p": "It gives the **average velocity** between the points."},
+       {"p": "The **instantaneous velocity** is found from the slope of the **tangent** of the curve.", "f": "tan"},
+       {"p": "Two points far apart are chosen on the tangent.", "f": "tan"}
+     ],
+     "right": [{"fig": "kalvo/secant", "f": false}],
+     "notes": "Ask for an answer before the reveal. The tangent appears in the picture on the reveal."},
+
+    {"type": "muistiinpano", "id": "yhtalot", "box": "Notes", "title": "Equations of uniformly accelerated motion", "cols": "c46",
+     "left": [
+       {"math": "\\qv{v} = \\qv{v_0} + \\qa{a}\\,t", "main": true},
+       {"math": "x = x_0 + \\qv{v_0}\\,t + \\tfrac{1}{2}\\,\\qa{a}\\,t^2", "main": true},
+       {"symbols": [["$\\qv{v_0}$", "initial velocity"], ["$x_0$", "initial position"], ["$\\qa{a}$", "acceleration"], ["$t$", "time"]]},
+       {"p": "The **displacement** is the area between the $(t,v)$ graph and the time axis."},
+       {"p": "The area below the axis ($\\qv{v} < 0$) is counted as negative."}
+     ],
+     "right": [{"fig": "fy4-2/area", "f": false}],
+     "notes": "Ask: where do the rectangle and the triangle come from? The area below the time axis is counted as negative."},
+
+    {"type": "kokeile", "id": "kaanto", "box": "Try it", "title": "Turning back: $v_0 > 0$ and $a < 0$", "poster": "fy4-2/tv-graph",
+     "notes": "Set $v_0 = 6.0\\,\\text{m/s}$ and $a = -2.0\\,\\text{m/s}^2$. Ask before running: what happens at the moment $3.0\\,\\text{s}$? What is the acceleration then?"},
+
+    {"type": "muistiinpano", "id": "pudotus", "box": "Notes", "title": "Free fall", "cols": "c46",
+     "left": [
+       {"p": "When air resistance is small, **all objects fall with the same acceleration** regardless of mass.", "f": false},
+       {"math": "\\qa{g} = 9.81\\,\\text{m/s}^2 \\ \\text{downwards}", "main": true},
+       {"p": "The value is at the Earth's surface. Starting from rest, the distances in successive seconds are in the ratio $1 : 3 : 5$."}
+     ],
+     "right": [{"fig": "kalvo/drop", "f": false}],
+     "notes": "Which hits the ground first, the tennis ball or the steel ball? Ask before the slide."},
+
+    {"type": "tilanne", "id": "heitto", "box": "Situation", "title": "A ball thrown upwards",
+     "left": [{"fig": "kalvo/throw", "f": false}],
+     "right": [
+       {"p": "The ball is thrown **straight up**. The picture shows three moments.", "f": false},
+       {"p": "The velocity changes: up, zero, down."},
+       {"p": "The acceleration stays the same: $\\qa{g}$ **downwards**."},
+       {"p": "The acceleration is not zero, although the velocity is zero for a moment."}
+     ],
+     "cols": "c64"},
+
+    {"type": "tilanne", "id": "sovitus", "title": "The acceleration of free fall from measurements", "box": "Measurement", "cols": "c64",
+     "left": [{"fig": "kalvo/fit", "f": false}],
+     "right": [
+       {"p": "The position of a steel ball from a video, example data.", "f": false},
+       {"p": "Fit $s = A\\,t^2 + B\\,t + C$.", "f": "fit"},
+       {"math": "\\qa{a} = 2A \\approx {n:data-g:3}\\,\\text{m/s}^2"},
+       {"p": "The fit uses all the points at once."}
+     ],
+     "notes": "Ask: why not calculate from one point? The last point would give ${n:data-g-lastpoint:3}\\,\\text{m/s}^2$."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "A cyclist on a downhill", "box": "Worked example 1",
+     "left": [
+       {"p": "A cyclist reaches the top of a hill at $4.0\\,\\text{m/s}$ and stops pedalling. The acceleration is $0.50\\,\\text{m/s}^2$, and the hill is $60\\,\\text{m}$ long.", "f": false},
+       {"p": "**a)** How long does the descent take?", "f": false},
+       {"p": "**b)** What is the velocity at the bottom of the hill?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/bike", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Solution: the cyclist", "box": "Solution 1", "cols": "c64",
+     "left": [
+       {"h": "a) The acceleration is constant"},
+       {"math": "\\Delta x = \\qv{v_0}\\,t + \\tfrac{1}{2}\\,\\qa{a}\\,t^2", "main": true},
+       {"math": "t = \\frac{-\\qv{v_0} + \\sqrt{\\qv{v_0}^2 + 2\\qa{a}\\,\\Delta x}}{\\qa{a}}"},
+       {"math": "\\sqrt{(4.0\\,\\text{m/s})^2 + 2 \\cdot 0.50\\,\\text{m/s}^2 \\cdot 60\\,\\text{m}} \\approx {n:ex-sqrt:3}\\,\\text{m/s}"},
+       {"math": "t = \\frac{-4.0\\,\\text{m/s} + {n:ex-sqrt:3}\\,\\text{m/s}}{0.50\\,\\text{m/s}^2} \\approx {n:ex-t:3}\\,\\text{s}"},
+       {"h": "b) Velocity at the bottom of the hill"},
+       {"math": "\\qv{v} = \\qv{v_0} + \\qa{a}\\,t"},
+       {"math": "\\qv{v} = 4.0\\,\\text{m/s} + 0.50\\,\\text{m/s}^2 \\cdot {n:ex-t:3}\\,\\text{s} \\approx {n:ex-v:3}\\,\\text{m/s}"},
+       {"answer": "$t \\approx {n:ex-t:2}\\,\\text{s}$ and $\\qv{v} \\approx {n:ex-v:2}\\,\\text{m/s}$"}
+     ],
+     "right": [{"fig": "kalvo/bike", "f": false}],
+     "notes": "The other root $t \\approx {n:ex-t-neg:2}\\,\\text{s}$ is rejected. Reasonableness: the average velocity of about ${n:ex_mean:3}\\,\\text{m/s}$ times ${n:ex-t:3}\\,\\text{s}$ is about $60\\,\\text{m}$."},
+
+    {"type": "pohdi", "id": "silta", "title": "From how high did the stone fall?", "box": "Extra example", "cols": "c46",
+     "left": [
+       {"p": "A stone is dropped from rest, and it hits the water after $1.8\\,\\text{s}$. Air resistance is small.", "f": false},
+       {"math": "h = \\tfrac{1}{2}\\,\\qa{g}\\,t^2"},
+       {"math": "h = \\tfrac{1}{2} \\cdot 9.81\\,\\text{m/s}^2 \\cdot (1.8\\,\\text{s})^2 \\approx {n:br_h:2}\\,\\text{m}"},
+       {"p": "What about the velocity just before the water?"},
+       {"math": "\\qv{v} = \\qa{g}\\,t = 9.81\\,\\text{m/s}^2 \\cdot 1.8\\,\\text{s} \\approx {n:br_v:2}\\,\\text{m/s}"}
+     ],
+     "right": [{"fig": "kalvo/bridge", "f": false}],
+     "notes": "Mistake: $h = vt$ with the final velocity gives a result twice too large."},
+
+    {"type": "pohdi", "id": "kertaus", "box": "Think about it", "title": "Why does a stone travel a longer distance every second?", "cols": "c46",
+     "left": [
+       {"p": "When air resistance is small, the velocity grows by about $9.8\\,\\text{m/s}$ every second."},
+       {"p": "That is why the average velocity in each second is greater than in the one before."},
+       {"math": "{n:d1:2}\\,\\text{m}, \\ \\ {n:i2:3}\\,\\text{m}, \\ \\ {n:i3:3}\\,\\text{m}"},
+       {"p": "The distances are in the ratio $1 : 3 : 5$."}
+     ],
+     "right": [{"fig": "kalvo/seconds", "f": false}],
+     "notes": "Return to the question from the start of the lesson. Ask for an explanation in their own words before the reveal."}
+  ]
+}

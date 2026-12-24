@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c1f003c15e8fa0c7
+CONTENT-HASH: 0abb4cfb9b2e24e6
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Every value recomputed with my own formulas (U = E − R_s I, I_k = E/R_s, powers); agrees with the text and lesson-answers.py.
-- New sentence "Jännitelähde ja sisäinen resistanssi voivat olla kummassa järjestyksessä tahansa. Napajännite on sama.": right, they are in series.
-- Model figure (from its SVG coordinates): R_s next to the + terminal, E below with the long plate up, current inside the source from − to +, V-meter across the terminals; agrees with the potential figure.
-- Inquiry: predictions, feedback, numeric answers and explain answers; the setups isolate the varied quantity.
-- Short-circuit statements and conditions.
-- Content hash the same at the start and at the end. (the hash of the regenerated packet).
+- Delta review: read only the diff (three decimals for I and U in experiments 1-3), the experiments, their question and conclusion, and the readings of sim.js.
+- Model 1.60 V and 0.20 ohm: 1.333/1.333, 0.727/1.455, 0.381/1.524, 0.195/1.561 (A/V); series 2.286 V, parallel 1.455 V. Three decimals match the simulation readout, the hint, the solution and the model answer.
+- Internal resistance from the rounded rows: 0.191 V : 0.952 A = 0.2006 ohm, inside the 3 % tolerance.
+- The decimals show in the table only with #2028 (shared change, not in this branch). Without it the table gives three significant figures (1.33 A, 1.52 V), which still give 0.20 ohm.
+- Content hash the same at the start and at the end.

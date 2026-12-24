@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d2d9f1e3426e9c8c
+CONTENT-HASH: 06a973f53b8a2f18
 
 ## Blocking
-- none
+- None.
 
 ## Polish
-- [Minor] fy6-4-L1-02/L1-05/L1-08/L2-04, '1/R' hints — the expression is plain text — write `$1/R$`.
+- None.
 
 ## Checked
-- Delta: only the wrong-answer hints of commit 91f30cc2; the packet's other differences belong to the base pull request and were not judged.
-- Opened fi-easy-fy6-4-1.png (390 px, each changed hint triggered in the built page): rendering, units, decimal comma, clipping, overflow, plain Finnish.
-- Standard page captures not remade (hints are not visible in them).
+- Delta review of the diff.
+- Own 390 px captures from preview/fi-easy (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the changed answer-box sentence of the task card.
+- The added "exact" flag changes no visible text; wrong-number feedback not triggered.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

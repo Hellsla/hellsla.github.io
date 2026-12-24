@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: eb20b821dc5ff1d9
-none
+CONTENT-HASH: f895684a67d41565
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] solutions.md Kaava with "Olkoon $I_\text{v}$ tason $L_0$ intensiteetti.": the sentence sits as a short line above the box and reads fine; the rows then start from "n = (L - L_0)/(3 dB)" with no row that states why 3 dB doubles the intensity. For science: consider whether Periaate says it.
-- [Minor] solutions.md 16-2 Kaava: the row "L - L_1 = 10 dB lg(2I_1/I_1)" could show the result "= 10 dB lg 2" before the last row; fine as is.
+- [Minor] solutions.md fy5-16-L2-10 part a (older text; open-exercises-L2-1280-12) — the range "0–120 dB" breaks after the dash onto two lines — keep the range in one formula: $0\,\text{–}\,120\,\text{dB}$ unbroken.
 
 ## Checked
-- Delta round 1: Kaava steps rewritten as aligned symbolic chains, some with a lead sentence (solutions.md only).
-- Opened fy5-16-open-exercises-1280-1 (16-2 Kaava, Sijoitus, Vastaus), L2-1280-1 (16-11 with the lead sentence over the box) and L3-1280-3 (seven-row Kaava, Sijoitus, start of 16-22) in fi-easy.
-- Kaava boxes: rows aligned at `=`, dB units upright with thin space, subscripts legible, no clipping, spacing even; the lead sentence and the box do not collide.
-- Not opened: 390 px captures, the longest L3-02 Kaava (same component).
+- Delta: open-exercises-L2-1280-12 (answer line and new part c paragraph); clear and readable.
+- open-exercises-L3-1280-6: surrounding layout intact.
+- Teacher-approved task text and figure descriptions judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

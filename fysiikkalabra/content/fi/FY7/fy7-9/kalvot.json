@@ -1,0 +1,134 @@
+{
+  "title": "Sähkö\u00admagneettinen säteily ja spektri",
+  "calc": {"wl_cm": "3.00e8/5.2e9*100", "t_ns": "12/3.00e8*1e9", "star_T": "2.898e-3/850e-9", "star_k": "2.898e-3/850e-9/1000"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · luku 9", "fig": "kalvo/title",
+     "keys": ["Sähkömagneettinen **aalto**: $c = f\\lambda$", "Säteilyn lähteet ja **spektri**", "**Wienin siirtymälaki**"],
+     "notes": "Aloituskysymys: miksi ahjossa kuumeneva rauta hehkuu ensin punaisena ja sitten keltaisena?"},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Lämpötila kaksinkertaistuu. Missä huippu on?", "box": "Ennusta",
+     "left": [
+       {"p": "Huippu = voimakkaimman säteilyn aallonpituus. Katkoviiva: $3000\\,\\text{K}$, musta: $6000\\,\\text{K}$. Ei\u00a0mittakaavassa.", "f": false},
+       {"options": [{"fig": "kalvo/opt-double"}, {"fig": "kalvo/opt-half", "right": true}, {"fig": "kalvo/opt-taller"}, {"fig": "kalvo/opt-quarter"}], "f": false},
+       {"p": "**B:** huipun aallonpituus puolittuu. Kuumemman kappaleen huippu on lyhyemmällä aallonpituudella."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Vertaa seuraavan kalvon simulaatioon."},
+
+    {"type": "kokeile", "id": "kuumenna", "title": "$T = 3000\\,\\text{K}$ ja $6000\\,\\text{K}$: miten väri ja spektrin huippu muuttuvat?", "poster": "fy7-9/curves",
+     "notes": "Säädä liukusäätimellä pintalämpötila $T$. Kokeile $3000\\,\\text{K}$ ja $6000\\,\\text{K}$, alue lyhyet aallonpituudet."},
+
+    {"type": "muistiinpano", "id": "aalto", "title": "Sähkömagneettinen aalto", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "Muuttuva magneettikenttä synnyttää sähkökentän, ja muuttuva sähkökenttä magneettikentän.", "f": false},
+       {"p": "$\\overline{E}$ ja $\\overline{B}$ ovat kohtisuorassa toisiaan ja etenemissuuntaa vastaan."},
+       {"p": "Aalto ei tarvitse väliainetta. Tyhjiössä sen nopeus on"},
+       {"math": "c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}", "main": true}
+     ],
+     "right": [{"fig": "kalvo/wave", "f": false}]},
+
+    {"type": "muistiinpano", "id": "cfl", "title": "Aallonpituus ja taajuus", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "Jaksonajassa aalto etenee yhden aallonpituuden.", "f": false},
+       {"math": "c = f\\lambda", "main": true},
+       {"p": "$c$ on nopeus, $f$ taajuus ($\\text{Hz}$) ja $\\lambda$ aallonpituus."},
+       {"p": "Sama $c$: suurempi taajuus tarkoittaa **lyhyempää** aallonpituutta."}
+     ],
+     "right": [{"fig": "kalvo/waves", "f": false}]},
+
+    {"type": "tilanne", "id": "antenni", "title": "Antenni: kiihtyvä varaus säteilee", "cols": "c64",
+     "left": [{"fig": "fy7-9/antenna", "crop": "10 0 575 310", "f": false}],
+     "right": [
+       {"p": "Vaihtojännite saa antennin elektronit värähtelemään."},
+       {"p": "**Kiihtyvässä liikkeessä** oleva varaus lähettää säteilyä."},
+       {"p": "Aallon taajuus = vaihtovirran taajuus."}
+     ],
+     "notes": "Kysy: säteileekö tasaisella nopeudella suoraan liikkuva varaus? Ei: sen kentät kulkevat mukana."},
+
+    {"type": "teoria", "id": "spektri", "title": "Sähkömagneettinen spektri", "pen": false,
+     "left": [
+       {"fig": "kalvo/spektri", "f": false},
+       {"p": "Lajit eroavat vain **aallonpituudeltaan** ja taajuudeltaan. Rajat eivät ole jyrkkiä. Kuva ei ole mittakaavassa."}
+     ],
+     "notes": "Kysy jokaisesta alueesta yksi lähde tai käyttö: antenni, mikroaaltouuni, lämpökamera, Aurinko, röntgenputki, atomiytimet."},
+
+    {"type": "tilanne", "id": "vaikutukset", "title": "Mitä säteily tekee aineelle?", "cols": "c46",
+     "left": [
+       {"p": "Radioaallot, mikroaallot ja infrapuna **lisäävät aineen sisäenergiaa**."},
+       {"p": "Lyhytaaltoisin UV, röntgen ja gamma ovat **ionisoivaa säteilyä**: ne voivat irrottaa elektroneja atomeista ja vaurioittaa soluja."},
+       {"p": "Myös ionisoimaton UV voi polttaa ihoa."}
+     ],
+     "right": [{"fig": "kalvo/effects", "f": false}]},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Langaton verkko", "box": "Esimerkki 1", "cols": "", "pen": false,
+     "left": [
+       {"p": "Reititin lähettää mikroaaltoja taajuudella $5{,}2\\,\\text{GHz}$. Aaltojen nopeus on $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$.", "f": false},
+       {"p": "**a)** Kuinka suuri on aallonpituus?", "f": false},
+       {"p": "**b)** Kuinka kauan signaali kulkee $12\\,\\text{m}$:n matkan?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/wlan", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: langaton verkko", "box": "Ratkaisu 1", "cols": "", "pen": false,
+     "left": [
+       {"h": "a) Aaltoliikkeen perusyhtälö"},
+       {"math": "c = f\\lambda \\;\\Rightarrow\\; \\lambda = \\frac{c}{f}"},
+       {"math": "\\lambda = \\frac{3{,}00 \\cdot 10^{8}\\,\\text{m/s}}{5{,}2 \\cdot 10^{9}\\,\\tfrac{1}{\\text{s}}} \\approx {n:wl_cm:2}\\,\\text{cm}"},
+       {"h": "b) Tasainen liike"},
+       {"math": "s = ct \\;\\Rightarrow\\; t = \\frac{s}{c}"},
+       {"math": "t = \\frac{12\\,\\text{m}}{3{,}00 \\cdot 10^{8}\\,\\text{m/s}} = {n:t_ns:2}\\,\\text{ns}"},
+       {"answer": "$\\lambda \\approx {n:wl_cm:2}\\,\\text{cm}$ ja $t = {n:t_ns:2}\\,\\text{ns}$"}
+     ],
+     "right": [{"fig": "kalvo/wlan", "f": false}]},
+
+    {"type": "muistiinpano", "id": "musta", "title": "Lämpösäteily ja musta kappale", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "**Jokainen** kappale säteilee, koska sen hiukkaset ovat lämpöliikkeessä.", "f": false},
+       {"p": "**Musta kappale** imee kaiken siihen osuvan säteilyn. Sen spektri riippuu vain **pintalämpötilasta**."},
+       {"p": "Kuumempi musta kappale säteilee jokaisella aallonpituudella enemmän."},
+       {"p": "$T$ kaksinkertaiseksi: teho pinta-alaa kohti $16$-kertainen."}
+     ],
+     "right": [{"fig": "kalvo/curves", "f": false}],
+     "notes": "Aurinko, hiillos ja ihminen (infrapunassa) säteilevät likimain kuin musta kappale. Kokonaisteho: Stefanin–Boltzmannin laki."},
+
+    {"type": "kokeile", "id": "huone", "title": "$T = 300\\,\\text{K}$, pitkät aallonpituudet: säteileekö kivi?", "poster": "fy7-9/curves",
+     "notes": "Valitse Aallonpituusalue: pitkät aallonpituudet ja säädä $T = 300\\,\\text{K}$. Nosta sitten $800\\,\\text{K}$:iin. Lue huippu, näkyvän valon osuus ja hehkun väri."},
+
+    {"type": "muistiinpano", "id": "wien", "title": "Wienin siirtymälaki", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "Mitä kuumempi **musta kappale**, sitä **lyhyemmällä** aallonpituudella spektrin huippu on.", "f": false},
+       {"math": "\\lambda_\\text{max} T = b", "main": true},
+       {"symbols": [["$\\lambda_\\text{max}$", "huippu ($\\text{m}$)"], ["$T$", "lämpötila ($\\text{K}$)"]]},
+       {"math": "b = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}"},
+       {"p": "Lämpötila aina **kelvineinä**!"}
+     ],
+     "right": [{"fig": "kalvo/wien", "f": false}]},
+
+    {"type": "esimerkki", "id": "esim2", "title": "Punertava tähti", "box": "Esimerkki 2", "cols": "", "pen": false,
+     "left": [
+       {"p": "Tähden säteilyn spektrin huippu on aallonpituudella $850\\,\\text{nm}$. Oletetaan, että tähti säteilee kuin musta kappale.", "f": false},
+       {"p": "**a)** Kuinka suuri on tähden pintalämpötila?", "f": false},
+       {"p": "**b)** Millä spektrin alueella huippu on?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/star-sky", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: punertava tähti", "box": "Ratkaisu 2", "cols": "c64", "pen": true,
+     "left": [
+       {"h": "a) Wienin siirtymälaki"},
+       {"math": "\\lambda_\\text{max} T = b \\;\\Rightarrow\\; T = \\frac{b}{\\lambda_\\text{max}}"},
+       {"math": "T = \\frac{2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}}{850 \\cdot 10^{-9}\\,\\text{m}} \\approx {n:star_k:3} \\cdot 10^{3}\\,\\text{K}"},
+       {"h": "b) Verrataan näkyvään valoon"},
+       {"p": "$850\\,\\text{nm} > 750\\,\\text{nm}$: huippu on **infrapuna-alueella**.", "f": "b"},
+       {"answer": "$T \\approx {n:star_k:3} \\cdot 10^{3}\\,\\text{K}$, huippu infrapunassa"}
+     ],
+     "right": [{"fig": "kalvo/star-peak", "f": "b"}],
+     "notes": "Järkevyys: huippu on pidemmällä aallonpituudella kuin Auringolla, joten tähti on Aurinkoa kylmempi."},
+
+    {"type": "pohdi", "id": "kamera", "title": "Miksi lämpökamera näkee ihmisen pilkkopimeässä?", "cols": "c46",
+     "left": [
+       {"p": "Ihon lämpötila on noin $34\\,{}^\\circ\\text{C}$.", "f": false},
+       {"p": "Ihminen **säteilee itse**: huippu on noin $9{,}4\\,\\mu\\text{m}$:n kohdalla infrapunassa.", "f": "a"},
+       {"p": "Kamera mittaa aallonpituuksia noin $8\\text{–}14\\,\\mu\\text{m}$ ja muuttaa säteilyn kuvaksi. Valoa ei tarvita."}
+     ],
+     "right": [{"fig": "kalvo/camera", "f": false}],
+     "notes": "Palaa lopuksi alun kysymykseen: miksi kuumenevan raudan hehkun väri muuttuu?"}
+  ]
+}

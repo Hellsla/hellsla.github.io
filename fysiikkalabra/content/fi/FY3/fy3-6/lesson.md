@@ -42,7 +42,6 @@ Kun kuuma ja kylmä kappale laitetaan yhteen eristettyyn astiaan, lämpöä siir
   <foreignObject x="137" y="107.5" width="160" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$m_\text{m} = 0{,}200\,\text{kg}$</div></foreignObject>
   <foreignObject x="50" y="317.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$T_\text{v} = 20{,}0\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="50" y="351.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$m_\text{v} = 0{,}300\,\text{kg}$</div></foreignObject>
-  <foreignObject x="456" y="221.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$Q$</span></div></foreignObject>
   <foreignObject x="350" y="317.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T = 24{,}5\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="340" y="351.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sama } T \text{ kaikkialla}$</div></foreignObject>
   <foreignObject x="130" y="399.5" width="340" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$Q_\text{luovutettu} = Q_\text{vastaanotettu}$</div></foreignObject>
@@ -68,7 +67,7 @@ Kappaleen lämpökapasiteetti on $C = 300\,\text{J/K}$. Kuinka paljon energiaa t
 Lämpökapasiteetti kertoo energian yhtä kelviniä kohti, joten tarvitaan $300\,\text{J/K} \cdot 4{,}0\,\text{K} = 1200\,\text{J}$.
 ```
 
-Eristetyssä astiassa energia säilyy, kun astian omaa lämpökapasiteettia ei oteta huomioon. Kuuman kappaleen $1$ luovuttama lämpömäärä on yhtä suuri kuin kylmän kappaleen $2$ vastaanottama:
+Astia on eristetty, eikä sen omaa lämpökapasiteettia oteta huomioon. Energian säilymislain mukaan kuuman kappaleen $1$ luovuttama lämpömäärä on yhtä suuri kuin kylmän kappaleen $2$ vastaanottama:
 ```latex
 Q_\text{luovutettu} = Q_\text{vastaanotettu}
 ```
@@ -145,7 +144,7 @@ Kysytään metallin ominaislämpökapasiteettia $c_\text{m}$.
 
 <!-- vaihe -->
 
-**Periaate.** Energia säilyy. Kun kalorimetri ja ilma eivät ota lämpöä, metallin luovuttama lämpömäärä on yhtä suuri kuin veden vastaanottama. Kumpikin vain lämpenee tai jäähtyy eikä olomuoto muutu, joten kummallekin pätee $Q = c m \Delta T$. Lopussa molemmat ovat samassa lämpötilassa $T$.
+**Periaate.** Kalorimetri ja ilma eivät ota lämpöä, joten energian säilymislain mukaan metallin luovuttama lämpömäärä on yhtä suuri kuin veden vastaanottama. Kumpikin vain lämpenee tai jäähtyy eikä olomuoto muutu, joten kummallekin pätee $Q = c m \Delta T$. Lopussa molemmat ovat samassa lämpötilassa $T$.
 
 <!-- vaihe -->
 

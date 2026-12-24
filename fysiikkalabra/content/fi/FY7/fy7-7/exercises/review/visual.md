@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c3d73802b5798866
+CONTENT-HASH: 8d920b6ac39b93ba
 
 ## Blocking
 
 ## Polish
-- [Minor] 7-15 Kaava: the second block starts with a short "ja" line between two cards; optional to merge.
 
 ## Checked
-- Delta: only the Järkevyys line of fy7-7-L2-01 (task 7-10) changed, $1200\,\text{r/min}$ now with its unit. Opened fy7-7-open-exercises-L2-1280-1 and -2: the unit renders upright with a thin space, the Järkevyys block is not clipped, the layout around it is intact.
-- Also looked at L2-1280-6, -7, -8 and -9 (7-15 and 7-17 solutions) to check the surrounding layout: aligned, no clipping.
-- Captures were found under content/fi/FY7/fy7-7/review/shots/. No 360/390 px exercise capture; the 360/390/768 px layout checks in the packet are ok.
+- Delta. The earlier Major (7-19 value 40, 7-22 value 113.7) is fixed: the new feedback says plainly that the peak value was used and that average power uses rms values.
+- contact-7 (level 3, 7-18 to 7-22: layout intact, maths renders, nothing clipped) and open-exercises-L3-1280-5 at full size (7-21 Principle, the changed wording reads well).
+- The other added mistake feedback in the diff was read in the source: clear and in one voice. Feedback appears only after a wrong entry, so no capture shows it.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

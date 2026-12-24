@@ -118,8 +118,8 @@
 **Kaava:** $$\begin{aligned} W &= m g h \\ W &= P t \\ P t &= m g h \\ t &= \dfrac{m g h}{P} \end{aligned}$$
 **Muunnokset:** Massa, korkeus ja teho ovat SI-yksiköissä, joten aika tulee ensin sekunteina. Lopuksi $1\,\text{min} = 60\,\text{s}$.
 **Sijoitus:** $W = 1000\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 50\,\text{m} = 490\,500\,\text{J}$; $t = \dfrac{490\,500\,\text{J}}{180\,\text{W}} = 2725\,\text{s} = \dfrac{2725}{60}\,\text{min} = 45{,}42\,\text{min}$
-**Vastaus:** $45\,\text{min}$, kaksi merkitsevää numeroa kuten korkeudessa $50\,\text{m}$.
-**Järkevyys:** Paneeli tuottaa tunnissa $180\,\text{W} \cdot 3600\,\text{s} = 648\,\text{kJ}$, joka on enemmän kuin tarvittava $490\,\text{kJ}$, joten aika on alle tunnin. Suhde $\tfrac{490{,}5}{648} \approx 0{,}76$ tuntia on noin $45\,\text{min}$, kuten tulos. Se vastaa arkikokemusta aurinkosähköstä.
+**Vastaus:** $46\,\text{min}$. Laskettu $45{,}42\,\text{min}$ on lyhin riittävä aika, joten se pyöristetään ylöspäin.
+**Järkevyys:** Paneeli tuottaa tunnissa $180\,\text{W} \cdot 3600\,\text{s} = 648\,\text{kJ}$, joka on enemmän kuin tarvittava $490\,\text{kJ}$, joten aika on alle tunnin. Suhde $\tfrac{490{,}5}{648} \approx 0{,}76$ tuntia on noin $45{,}4\,\text{min}$, kuten laskussa. Se vastaa arkikokemusta aurinkosähköstä.
 
 ## fy3-2-L1-06
 **Kysytty:** miksi kantava voima ei tee työtä, kun reppua kannetaan vaakasuoraan
@@ -152,7 +152,7 @@ Teho ei myöskään ole sama, koska teho kertoo työn tekemisen nopeuden: nostur
 ## fy3-2-L2-05
 **Annettu:** taulukosta voima $F$ kohdissa $s = 0{,}0\,\text{m}$, $1{,}0\,\text{m}$, $2{,}0\,\text{m}$, $3{,}0\,\text{m}$ ja $4{,}0\,\text{m}$: $18{,}0\,\text{N}$, $17{,}2\,\text{N}$, $15{,}1\,\text{N}$, $11{,}0\,\text{N}$ ja $6{,}0\,\text{N}$; voima on liikkeen suuntainen
 **Kysytty:** voiman tekemä työ $W$ jouleina matkalla $0\ldots 4{,}0\,\text{m}$
-**Periaate:** Voima muuttuu matkalla, joten työ on $(s,F)$-kuvaajan pinta-ala. Kullakin yhden metrin osalla pinta-ala saadaan puolisuunnikkaana, jonka korkeus on voiman keskiarvo osan päissä, ja osat lasketaan yhteen.
+**Periaate:** Voima muuttuu matkalla, joten työ on $(s,F)$-kuvaajan pinta-ala. Kullakin yhden metrin osalla pinta-ala on puolisuunnikkaan ala: osan leveys kertaa osan päissä olevien voimien keskiarvo, ja osat lasketaan yhteen.
 **Kuvaajan lukeminen:** Taulukon pisteet ajatellaan yhdistetyiksi suorilla janoilla $(s,F)$-koordinaatistossa. Osan $0\ldots 1{,}0\,\text{m}$ päissä voima on $18{,}0\,\text{N}$ ja $17{,}2\,\text{N}$, osan $1{,}0\ldots 2{,}0\,\text{m}$ päissä $17{,}2\,\text{N}$ ja $15{,}1\,\text{N}$, osan $2{,}0\ldots 3{,}0\,\text{m}$ päissä $15{,}1\,\text{N}$ ja $11{,}0\,\text{N}$ ja osan $3{,}0\ldots 4{,}0\,\text{m}$ päissä $11{,}0\,\text{N}$ ja $6{,}0\,\text{N}$. Jokaisen osan leveys on $\Delta s = 1{,}0\,\text{m}$.
 **Kaava:** $$\begin{aligned} W_i &= 0{,}5 \cdot (F_\text{alku} + F_\text{loppu})\,\Delta s \\ W &= W_1 + W_2 + W_3 + W_4 \end{aligned}$$
 **Muunnokset:** Voimat ovat newtoneina ja matkat metreinä, joten muunnoksia ei tarvita.
@@ -190,7 +190,7 @@ $$\begin{aligned} G &= 40\,\text{kg} \cdot 9{,}81\,\dfrac{\text{m}}{\text{s}^2} 
 ## fy3-2-L3-04
 **Annettu:** taulukosta $(s, F)$: $(2{,}0\,\text{cm};\ 1{,}9\,\text{N})$, $(4{,}0\,\text{cm};\ 4{,}2\,\text{N})$, $(6{,}0\,\text{cm};\ 5{,}8\,\text{N})$, $(8{,}0\,\text{cm};\ 8{,}1\,\text{N})$, $(10{,}0\,\text{cm};\ 10{,}0\,\text{N})$; venymä $s_\text{max} = 10{,}0\,\text{cm}$; nostettava massa $m = 0{,}20\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** a) voiman ja venymän riippuvuus, b) venyttämiseen tehty työ $W$, c) nostokorkeus $h$ senttimetreinä
-**Periaate:** Voima muuttuu venymän mukana, joten työ on $(s,F)$-kuvaajan pinta-ala. Jos voima on verrannollinen venymään, kuvaaja on origon kautta kulkeva suora ja pinta-ala on kolmio. Energia säilyy häviöittä: jousen venyttämiseen tehty työ voidaan käyttää kappaleen hitaaseen nostamiseen, jolloin nostotyö on $m g h$ ja se on yhtä suuri kuin $W$.
+**Periaate:** Voima muuttuu venymän mukana, joten työ on $(s,F)$-kuvaajan pinta-ala. Jos voima on verrannollinen venymään, kuvaaja on origon kautta kulkeva suora ja pinta-ala on kolmio. Häviöitä ei ole, joten energian säilymislain mukaan jousen venyttämiseen tehty työ voidaan käyttää kappaleen hitaaseen nostamiseen, jolloin nostotyö on $m g h$ ja se on yhtä suuri kuin $W$.
 **Kuvaajan lukeminen:** Voima kasvaa venymän mukana siten, että osamäärä $\tfrac{F}{s}$ on kaikissa pisteissä noin $1{,}0\,\text{N/cm}$: esimerkiksi $\tfrac{1{,}9}{2{,}0} = 0{,}95$ ja $\tfrac{10{,}0}{10{,}0} = 1{,}0$.
 
 Mittauspisteet eivät yleensä ole täsmälleen samalla suoralla mittausepävarmuuden vuoksi, joten niiden lomaan sovitetaan origon kautta kulkeva suora; origo kuuluu suoralle, koska venymä on mitattu vapaasta pituudesta.

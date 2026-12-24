@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a8bd3ba4600feeb0
+CONTENT-HASH: c75e88dbe4b07d14
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md Yleinen virhekäsitys: "Virtaa ei muutu sisäenergiaksi." reads oddly. "Virta itse ei muutu sisäenergiaksi." (similarly inquiry feedback: "Virta itse ei muutu valoksi eikä sisäenergiaksi.")
+None.
 
 ## Checked
-- batch delta review: characteristic-curve paragraph and the jännitehäviö explanation are clearer.
+- Packet text read: lesson, inquiry sequence (predictions before evidence, controlled experiments, option feedback, transfer), checks, exit ticket.
+- Changed figure(s) (micro: electron paths now turn at ions): geometry rendered from figures.py with raw LaTeX labels; label layout not judged. Packet captures predate the last figure fix and were not opened.

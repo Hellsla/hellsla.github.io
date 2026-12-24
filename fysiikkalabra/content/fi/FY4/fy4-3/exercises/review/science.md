@@ -1,14 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: b916fcbcac5a7c18
+CONTENT-HASH: f3ab7f8b87900d9c
+
 ## Blocking
+- None. The L1-07 finding of the FAIL report on 0114b3e13c1db6ce is fixed.
 
 ## Polish
-- solutions.md (all "Ensimmäinen laki: $\Sigma F = \dots$" rows) — the lesson's worked example writes the component $\Sigma F_x$; a direction subscript ($\Sigma F_y$ for the vertical cases, $\Sigma F_x$ for the horizontal ones) would match the lesson and the vector form $\Sigma\overline{F} = \overline{0}$ (carried over).
-- solutions.md L3-05 Kaava — "…ensimmäisen lain mukaan $\Sigma F = F_\text{ka} - F_\text{k} = 0$, joten $F_\text{k} = …$": "joten" follows "Nopeus on vakio, joten" in the same sentence; a full stop before the second would read better.
+- solutions.md:227 (L1-08) — "eli lasta vastaan" is unclear: the rope pulls the child towards the sled — drop the words.
+- solutions.md:239 (L2-05; L1-02 likewise) — the text says a long rectangle, but the drawn body is the ordinary 120 × 70 box — draw it longer or drop the word.
+- solutions.md:61 (L1-04) — the road's force F is drawn from the middle of the front side; in L3-04 the road's force is at the road surface — draw it at the surface.
+- exercises.json (L1-03, first-law reason) — the feedback does not say that the skater starts to move — add it.
+- solutions.md:105 (L2-01, new wording) — "sen painon" can be read as the table's weight — write "ylemmän kirjan painon".
+- The first four items are carried over from the FAIL report.
 
 ## Checked
-- Round-1 Blocking fixed: L3-05 Kaava now names the mean with its own symbols, $F_\text{ka} = \dfrac{F_1 + F_2 + F_3}{3}$, then the first law $\Sigma F = F_\text{ka} - F_\text{k} = 0$, so $\Sigma F$ is again the net force as everywhere else in the set; Sijoitus "Lukemien summa $F_1 + F_2 + F_3$ on $10{,}2\,\text{N}$" matches; $3{,}4 + 3{,}5 + 3{,}3 = 10{,}2$, $10{,}2/3 = 3{,}40\,\text{N}$ → $3{,}4\,\text{N}$ (two figures as the readings); answer unchanged.
-- Signs: the rope pulls forward, friction backward; $F_\text{k}$ is friction as named in Kysytty; Periaate (constant speed → net force zero) applies to $t \ge 4{,}0\,\text{s}$, the three rows used.
-- The rest of the diff (first-law openings in L1-01…L3-04, $G_\text{m} = mg$ in L2-04, paragraph splits) as checked in round 1; no answer, tolerance, task or id changed.
-- Capture opened: fy4-3/review/shots/fy4-3-open-exercises-L3-1280-7.png (L3-05 Kaava renders the new mean and first-law rows; no $\Sigma F/n$ left).
-- Hash b916fcbcac5a7c18 at start and end.
+- Mode: delta. Only the change since the FAIL on 0114b3e13c1db6ce was read; the rest of the set was not re-read. By script, commit 940521c5ca has the FAIL hash, and since then only three places in solutions.md and one option with its feedback in exercises.json changed.
+- L1-07 solution: the force on the floor is now called the force of the table, and the weight of the table is the force of the Earth on the table. Right.
+- L1-07 third option (force of the table on the floor): still wrong, since it is another interaction. Its feedback says so and agrees with the solution. Exactly one option is correct.
+- L2-01 and L3-02, reasonableness: a force equal to the weight now acts on the table. True because everything is at rest, as both tasks say. It agrees with the sums 13.0 N and 0.60 N.
+- Every sentence with "paino" listed by script: no other force on a surface is called a weight.
+- From the earlier reading, not repeated now: all 19 numeric answers recomputed, the numbers and diagram specs compared across the three languages, and the force diagrams viewed in the preview. The change touches no number, tolerance or diagram. That reading was itself a delta: it judged the two new diagrams (L2-05, L3-05) and did not re-read the Finnish solutions.md in full. The full readings that day were of en and fi-easy.
+- Hash the same at the start and the end.

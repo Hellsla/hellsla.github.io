@@ -146,13 +146,14 @@ def ionisation():
     f.circle(356, 86, 5, COLD, WHITE, 1.5)
     f.tex(300, 232, r"\geq 13.6\ \text{eV}", "middle")
     # plasma
-    pts = ((450, 80, 1, 0.4), (520, 95, -1, 0.7), (560, 150, 0.3, -1), (470, 160, 1, -0.6), (520, 215, -0.8, -0.8), (440, 230, 0.6, 1))
+    pts = ((450, 80, 1, 0.4), (520, 95, -1, 0.7), (545, 150, 0.3, -1), (470, 160, 1, -0.6), (520, 215, -0.8, -0.8), (440, 230, 0.6, 1))
     for k, (px, py, dx, dy) in enumerate(pts):
         f.circle(px, py, 9, HOT, WHITE, 2)
         L = math.hypot(dx, dy)
-        ex, ey = px + 28 * (-dy / L), py + 28 * (dx / L)
+        ex, ey = min(577, max(424, px + 28 * (-dy / L))), py + 28 * (dx / L)      # inside the box
         f.circle(ex, ey, 5, COLD, WHITE, 1.5)
-        f.arrow(ex, ey, ex + 26 * dy / L, ey - 26 * dx / L, COLD, 2, 8)
+        a = (0.35, 2.6, 2.2, 3.6, 1.9, -1.5)[k]            # no electron heads for a proton (teacher 2026-12-23)
+        f.arrow(ex + 7 * math.cos(a), ey + 7 * math.sin(a), ex + 25 * math.cos(a), ey + 25 * math.sin(a), COLD, 2, 8)
     return f.svg()
 
 

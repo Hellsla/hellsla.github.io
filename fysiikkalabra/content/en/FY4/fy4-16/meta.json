@@ -10,10 +10,19 @@
   ],
   "prerequisites": [
     "fy4-4",
-    "fy4-8"
+    "fy4-6",
+    "fy4-8",
+    "fy4-14"
   ],
   "glossary": [],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-newtonin-toinen-laki": "In the lift and on the slope you write $\\Sigma\\overline{F} = m\\overline{a}$.",
+    "card:fy4-energiaperiaate": "The sled's final speed follows from the energy principle and friction work.",
+    "math:trigonometria-suorakulmainen": "The slope's height is $L\\sin\\alpha$ and the normal force $mg\\cos\\alpha$.",
+    "card:fy4-kitka": "On the slope, sliding friction $F_\\mu = \\mu N$ acts on the sled.",
+    "card:fy4-rajanopeus": "At terminal velocity, air resistance balances weight."
+  }
 }

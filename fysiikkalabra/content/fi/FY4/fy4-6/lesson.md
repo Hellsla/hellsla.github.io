@@ -22,7 +22,7 @@ Kun kaksi pintaa koskettaa toisiaan, ne vastustavat liukumista toistensa suhteen
 
 Kun laatikkoa vedetään lattialla heikosti, se ei liiku. Silloin siihen vaikuttaa **lepokitka**, joka on yhtä suuri kuin veto ja vastakkaissuuntainen, joten kokonaisvoima on nolla. Lepokitka ei siis ole vakio, vaan se mukautuu tilanteeseen. Sillä on kuitenkin yläraja. Kun veto ylittää sen, laatikko lähtee liukumaan, ja kitka vaihtuu **liukukitkaksi**. Liukukitka on yleensä pienempi kuin lepokitkan suurin arvo, täysin kehittynyt lepokitka eli lähtökitka, ja tavallisilla nopeuksilla se on likimain vakio.
 
-<svg data-fig="kitka" viewBox="0 0 600 360" role="img" aria-label="Kuvaaja mittakaavassa: vaaka-akselilla laatikkoa vetävä vaakasuora voima F newtoneina nollasta 80:een, pystyakselilla lattian kitkavoima newtoneina nollasta 60:een. Laatikkoa painaa lattiaa vasten tukivoima 100 newtonia. Aluksi kitkavoima kasvaa yhtä suureksi kuin veto: suora nousee origosta pisteeseen, jossa veto ja kitka ovat 50 newtonia. Se on lepokitkan suurin arvo eli lähtökitka, myy nolla kertaa N. Siinä laatikko lähtee liikkeelle, ja kitkavoima putoaa katkoviivaa pitkin 35 newtoniin, myy kertaa N, ja pysyy siinä vedon kasvaessa." style="max-width:100%;font-size:24px">
+<svg data-fig="kitka" viewBox="0 0 600 360" role="img" aria-label="Kuvaaja mittakaavassa: vaaka-akselilla laatikkoa vetävä vaakasuora voima F newtoneina nollasta 80:een, pystyakselilla lattian kitkavoima newtoneina nollasta 60:een. Lattian tukivoima laatikkoon on 100 newtonia. Aluksi kitkavoima kasvaa yhtä suureksi kuin veto: suora nousee origosta pisteeseen, jossa veto ja kitka ovat 50 newtonia. Se on lepokitkan suurin arvo eli lähtökitka, myy nolla kertaa N. Siinä laatikko lähtee liikkeelle, ja kitkavoima putoaa katkoviivaa pitkin 35 newtoniin, myy kertaa N, ja pysyy siinä vedon kasvaessa." style="max-width:100%;font-size:24px">
   <line x1="193" y1="300" x2="193" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="294" y1="300" x2="294" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="395" y1="300" x2="395" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -241,7 +241,7 @@ Kysytään kiihtyvyyttä $a$ ja kitkavoimaa $F_\mu$.
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan lukuarvot yksiköineen:
+**Sijoitus.** Sijoitetaan lukuarvot yksikköineen:
 ```latex
 \begin{aligned}
 &F_\mu = \mu mg\cos\alpha \\

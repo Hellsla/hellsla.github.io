@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 828149724ec250da
+CONTENT-HASH: 836cd6806b64b982
 
 ## Blocking
 
 ## Polish
-- solutions.md (L3, induction hob $f_\text{C}$) — "$\sim \dfrac{f^2}{R}$" means "is proportional to" (carried). — Use $\propto$ or the word "verrannollinen".
 
 ## Checked
-- Round-1 finding fixed: L3-01 now ends with "$\text{vahvistimien määrä} = k - 1$". No $N$ clashes with the coil's number of turns.
-- dB chains start from $A = 10\,\text{dB}\cdot\lg(P_0/P)$ and $A = aL$, solve for $L = A/a$ or $P = P_0\cdot 10^{-A/(10\,\text{dB})}$, and invert the logarithm correctly.
-- Splice task: $L = (A - 4\cdot 0{,}50\,\text{dB})/a$ and $t = L/v = nL/c$, with $v = c/n$ now shown.
-- Half-length: $a = A_{1/2}/L_{1/2} = 10\,\text{dB}\cdot\lg 2/L_{1/2}$.
-- L1-05: $\eta Pt = cm\Delta T$ gives $t = cm\Delta T/(\eta P)$; no change of state.
-- L3-02/L3-04: $\Phi_0 = B_0\pi r^2$, $e_0 = 2\pi f\Phi_0$ and $P = e_0^2/(2R)$; equal powers give $f_\text{C} = f\sqrt{R_\text{C}/R_\text{A}}$.
-- Charger task: $\Phi_0 = e_0/(N\cdot 2\pi f)$ comes from $e_0 = N\cdot 2\pi f\Phi_0$; the interpolation is unchanged. L2-09: the ratio holds at fixed $N$ and $f$.
-- Earlier recomputation stands, since no number or answer changed: 150 km, 5,24 min, 10, 1596 W, 42,4 kHz, 2,8 V.
-- Hash identical at start and end.
+- Scope: the delta only (mistake feedback, decibel and L2-09 solutions, proportionality sign).
+- L2-01: 10 · 140 kHz · 0.40 µWb = 0.56 V is the value without 2π; the new feedback names frequency and angular frequency correctly.
+- L2-04: 21.01 − 14.26 = 6.75 Wh is one day; 365 days give 2.46 kWh; the feedback is right.
+- Decibel solution: 20 dB = a tenth of a tenth = 1.0 %; 80 % corresponds to 0.97 dB.
+- Pan solution: P ∝ f²/R holds for a fixed flux amplitude, as stated.
+- L2-09: two equal coaxial coils (20 mm) recomputed: flux ratio 0.669 from 3 mm to 6 mm, so 4.40 V becomes 2.94-2.95 V; the added distances and radius agree with the figure code (6 and 4 lines per side).
+- The simulation itself was not opened (exercise review); its 4.40 V was checked only through the ratio.
+- Hash the same at the start and the end.
+- L2-03: 4.452 min is the time without the 85 % efficiency; the feedback is right.

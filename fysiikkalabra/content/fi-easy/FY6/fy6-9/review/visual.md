@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c046b28753e4e77b
+CONTENT-HASH: 77b14978216f513b
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- [Minor] charger figure (pre-existing): a white box shows behind the battery symbol; remove the fill.
 
 ## Checked
-- batch delta review: listed figure, simulation and 1280 px captures (current), diff text; opened Pohjatiedot box at 360 px (new prior texts).
+batch delta review: fig-N-390 of the listed figures (montage), fig-row-1280, sim-390, the text diff.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

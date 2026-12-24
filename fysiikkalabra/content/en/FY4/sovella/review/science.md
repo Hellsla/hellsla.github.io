@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 2ef567fe6edbae93
+CONTENT-HASH: 3a0aacaec7e65d45
 
 ## Blocking
 
 ## Polish
-- solutions.md (fy4-s3 d, Principle) — "The velocity of an object changes only when a force acts on it (Newton's first law)" — "only when the net force on it is not zero".
-- solutions.md (fy4-s3 c, Reasonableness) — "It is large but typical for a rear-end collision, and … the body can withstand it" has no basis in the task or a source — "it is large; the force is spread over the whole seat back, and the peak force is larger than the average", without the claims of typicality and tolerance.
-- solutions.md (fy4-s2 c, Formula) — the step opens with the combined equation "as in part b"; one clause "$E_{\text{p}0} + W = E_\text{k}$ with $W = -F_\text{res}s$, the same work as in b" would keep the basic-equation order of part b.
+- solutions.md:435 (s3 e) — the calculated value is called a lower limit; that holds only if the friction coefficient and the locked wheels are as given (the next two bullets) — say "for this assumption alone".
+- solutions.md:420 (s3 d, Principle) — "only when a force acts" — more exact: "only when the net force is not zero".
+- solutions.md:404 (s3 b) — kinetic energy "goes into" crumpling — say that it becomes mainly internal energy.
 
 ## Checked
-- Hash 2ef567fe6edbae93 at start and end. Captures: none opened (en judged from the text and the packet).
-- Recomputed in one script: line fits pass through $(0; 2.105)$–$(8; 5.221)$ and $(0; 1.899)$–$(8; 3.856)$, so the read points are on the lines; $\mu_\text{A} = 0.0301$, $\mu_\text{B} = 0.0449$; the accepted slope ranges give $0.028$–$0.032$ and $0.043$–$0.046$, inside the tolerances; $a_0 = 0.449$, $\mu_\text{A0} = 0.0241$, accepted $a_0$ range inside its tolerance.
-- s1: the drag constant $k = 0.00432\,\text{s}^{-2}\text{m}^{-1}$ matches $\tfrac12\rho C_\text{d}A/m$ ($0.5\,\text{m}^2$, $72\,\text{kg}$); air resistance overestimates $\mu_\text{A}$ more (faster run), so the conclusion holds; the angle uncertainty $\pm 0.1^\circ$ gives $0.0017$; the FBD fence agrees with the data.
-- s1 Kaava: $\Sigma F = ma$, $F_\mu = \mu N$, $N = mg\cos\alpha$, then $\mu = (g\sin\alpha - a)/(g\cos\alpha)$; symbolic to the end.
-- s2: $v = 17.16\,\text{m/s} = 61.8\,\text{km/h}$; $F_\text{res} = 29.08\,\text{N}$ (4.8 % of the weight, 57 % of $E_\text{p}$ lost); $13.57\,\text{m/s}$; energy principle written with signed $W = -F_\text{res}s$; the cable force does no work (perpendicular); part d's separation of wheel friction and air resistance is right.
-- s3: $v' = 7.86\,\text{m/s}$ from $W = -\mu mgs$; $v_\text{B} = 13.64\,\text{m/s} = 49.1\,\text{km/h}$; kinetic energy lost $42\,\%$ $= m_\text{A}/(m_\text{A} + m_\text{B})$; $F_\text{avg} = 4455\,\text{N} = 6.7\,mg$; friction impulse at most 11 % of $p_\text{B}$, $v_\text{B} \le 15.2\,\text{m/s}$; directions of the assumptions in e right.
-- Tolerances and rounding: every answer inside its tolerance with the data's figures; "Hyväksytään myös" ranges stay inside.
+- Full reading, not a delta: every task, rubric and solution in this language, on the text of this hash.
+- Own script: all 10 answers lie inside their tolerances. s1 μ 0.030 and 0.045 (own least-squares slopes 0.390 and 0.245 m/s²), a₀ 0.449 m/s², μ 0.024; s2 17.2 m/s, 29.1 N, 13.6 m/s; s3 7.86 m/s, 13.6 m/s (49 km/h), 4455 N = 6.7 times the weight.
+- s1: the two tables fit together: integrating a = 0.449 − 0.00432v² from 2.10 m/s gives 5.19 m/s at 8 s (table 5.23), so the correction of 0.006 is sound. Air resistance overestimates A more than B, so the conclusion stands; repeating does not remove a systematic error.
+- s2 d: the true speed lies between 11.2 and 13.6 m/s when only a part of the resistance grows with mass; the text gives neither value as a safe maximum.
+- s3: friction during the collision at most 2600 N·s (11 %), v_B at most 15.2 m/s; under 40 km/h would need μ below 0.50; energy 158 → 91 kJ (42 %).
+- Rubrics: points 19 + 14 + 16 = 49, criteria sum to each part and ask only what the task gives and asks. Other methods are accepted. Invented and simulated data are marked.
+- Figures drawn from the code and the collision picture opened: skier's G, N, friction, components and a are right; momentum arrows equal, velocity ratio 0.58 to scale. I did not open the built page.
+- Scope: FY4 only. practice.py check OK. Hash the same at the start and the end.

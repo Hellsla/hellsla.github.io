@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1588f8b883d24999
+CONTENT-HASH: 92121f22fbd52a45
 
 ## Blocking
 None.
@@ -8,8 +8,5 @@ None.
 None.
 
 ## Checked
-- Reviewed only the changes since the last passed set.
-- L3-02 task-cells: shows the reversed cell and the internal resistances, both stated in the text; the student still decides the sign of the source voltage, sums the resistances and computes. No result given.
-- Selkeä suomi figure text and description checked from the render source; same drawing as the Finnish capture, which was viewed.
-- ex-graph-car task sentence rewording: clearer.
-- Unchanged tasks and solutions not reread; the earlier PASS stands for them.
+- Delta since the last passed report; unchanged exercises not re-read.
+- Graph-reading sentence now states the tolerance (on the line or within 0,01 V), which a student can follow.

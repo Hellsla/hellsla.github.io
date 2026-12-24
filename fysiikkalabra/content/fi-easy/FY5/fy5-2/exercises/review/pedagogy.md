@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: a013dbc7e633f71e
-none
+CONTENT-HASH: 15f181c2edc81d51
 
 ## Blocking
-(none)
 
 ## Polish
-- solutions.md line 155 (mass-of-ruler task) — the Kaava starts from r_1 and r_2; add a first row `\Sigma M = 0` like the other tasks.
-- solutions.md line 108 (shelf) — the Kaava step is still a long geometry paragraph with only the last tan row displayed; consider moving the prose to Periaate.
+- exercises.json:326 (kuva fy5-2/hylly) — kuva näyttää valmiiksi pystysuoran reunaan ja kolmion d/2, h/2, joten L2-03:n keskeinen päättely on annettu. — Näytä tehtävässä vain kallistettu hylly mitoilla ja siirrä kolmio ratkaisuun.
+- exercises.json:502 — L3-03 on sama kantajatilanne kuin esimerkissä, ja siihen riittää yksi momenttiyhtälö. — Siirrä tasolle 2 tai vaihda tilanne.
+- exercises.json:524 — "Jalat eivät liu'u" sekoittuu henkilön jalkoihin. — "Tuolin jalat eivät liu'u."
+- exercises.json:490 — "Tangon uloimmasta päästä" toistuu kolmessa virkkeessä. — "Kyltin massa on $8{,}00\,\text{kg}$. Tangon uloimmasta päästä lähtee vaijeri seinään saranan yläpuolelle."
+- solutions.md:577 — useimmissa ratkaisuissa voimakuvio on vain sanoina (kuva vain L3-04:ssä). — Lisää kuva ainakin L2-01:een, L2-06:een ja L3-02:een.
 
 ## Checked
-- Kaava steps now open with the basic condition (ΣM = 0, ΣF = 0, M_1 = M_2) and are simplified symbolically, one equation per row, before Sijoitus.
-- Centre-of-mass tasks derive x_pp from M_1 = M_2 stepwise; the result matches the lesson's formula.
-- Lever, wheelbarrow, plank, arm-muscle, bench and ladder tasks follow the lesson's order: moment point, condition, rearranged symbol, then numbers.
-- Sijoitus, answers and tolerances unchanged; substitution uses the last symbolic form.
-- The paragraph splits in Periaate and Mallivastaus keep every paragraph short and readable.
-- Finnish unchanged and correct.
+- Luin koko täyden paketin: tiivistelmäosan, kaikki 21 tehtävää ja ratkaisut.
+- Tasot 8, 8 ja 5 täyttävät vähimmäismäärät.
+- Aineisto- ja virhetehtävät (L2-05–L2-08, L3-05) vaativat tulkintaa tai arviointia.
+- Monivalintojen väärät vaihtoehdot ovat virhekäsityksiä, ja palaute korjaa ne.
+- Ratkaisut perustelevat momenttipisteen ja voimat; pistokoelaskut täsmäävät.
+- Selkokieli on lyhytvirkkeistä, ja termit vastaavat sanastoa.
+- Kuvakaappaukset 390 ja 1280 px ovat luettavia, eikä mitään leikkaudu; kuvissa ei ole lukuvastauksia.

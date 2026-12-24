@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3297d033d041c91f
+CONTENT-HASH: 69bb735f4d768b35
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- sovella/tasks.json:87 (s1 c) — ”pariston sisäisessä resistanssissa” names the model part a asks the student to choose — ”siirtyy lämpönä pariston sisällä”.
-- sovella/tasks.json:304 (s3) — ”Coulombin lain vakio” names the law part d asks for — ”vakio $k = …$”.
-- sovella/tasks.json:259 (s2 d) — ”akustosta tulee nyt kulkemaan” — ”Kuinka suuri virta akustosta kulkee nyt?”.
-- sovella/tasks.json:10 (s1) — the drift-velocity aside (also in solution d) serves no part — remove the sentences.
-- sovella/tasks.json:391 (s3 c) — ”siirtyy ilmaan ja lämpönä ympäristöön” — ”muuttuu ilman sisäenergiaksi, joka siirtyy lämpönä ympäristöön”.
+- s1-b asks what E and R_s say about the battery, but no rubric criterion covers that interpretation.
+- s2-d solution says twice that a small overload need not blow the fuse soon; the fuse paragraph also repeats.
+- s1 stem: the aside separating ryömiminen from ajautumisnopeus is not needed in the task (solution d covers it).
+- s4-c: "kaksi merkitsevää numeroa kuten keston 1,0 ms tarkkuus" is clumsy.
+- s1-b on a phone boxes only E as the answer; R_s stays outside.
 
 ## Checked
-- "Jyrkimmän mahdollisen suoran" (s1 d) and the accepted steepest/shallowest method in solutions replace "ääriviiva"; clear, and consistent with the 0,08 Ω estimate and its rubric tick.
-- Delta only (commit ca2e056400): the s4 substitution line break leaves the values and result unchanged.
+Read the whole Finnish packet: every task, rubric, solution, instruction, answers.py and figures.py; also docs/coverage/FY6.md. Captures: shots contact-1 and contact-3 only. Tasks need independent application in authentic situations with rising demand; no heading or prompt names the model; rubrics fair; solutions teach; mistakes real; workload and variety fit. The one coverage note (thin graph drawing) is met by s1-a.

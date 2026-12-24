@@ -92,7 +92,7 @@
 ## fy3-12-L3-01
 **Annettu:** $m = 0{,}60\,\text{kg}$, $P = 1{,}4\,\text{W}$, $t = 10{,}0\,\text{h}$; taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ (kahvi kuten vesi)
 **Kysytty:** kahvin jäähtyminen $\Delta T$ kelvineinä. Lisäksi selitys: mitkä siirtymistavat tyhjiö ja kiiltävät pinnat estävät, ja minkä kautta lämpö silti karkaa.
-**Periaate:** Kahvi luovuttaa lämpöä vain sen verran kuin pullosta karkaa. Energia siis säilyy: kahvin sisäenergian pieneneminen on yhtä suuri kuin karkaava energia $Pt$. Kahvi vain jäähtyy, eikä sen olomuoto muutu. Siksi käytetään kaavaa $Q = cm\Delta T$.
+**Periaate:** Kahvi luovuttaa lämpöä vain sen verran kuin pullosta karkaa. Energian säilymislain mukaan kahvin sisäenergian pieneneminen on yhtä suuri kuin karkaava energia $Pt$. Kahvi vain jäähtyy, eikä sen olomuoto muutu. Siksi käytetään kaavaa $Q = cm\Delta T$.
 **Kaava:** $$\begin{aligned} Q &= cm\Delta T \\ Q &= Pt \\ cm\Delta T &= Pt \\ \Delta T &= \dfrac{Pt}{cm} \end{aligned}$$
 **Muunnokset:** Aika muutetaan sekunneiksi, koska teho on watteina eli joulea sekunnissa: $t = 10{,}0 \cdot 3600\,\text{s} = 36\,000\,\text{s}$. Massa on jo kilogrammoina.
 **Sijoitus:** $\Delta T = \dfrac{1{,}4\,\text{W} \cdot 36\,000\,\text{s}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}60\,\text{kg}} = \dfrac{50\,400\,\text{J}}{2514\,\tfrac{\text{J}}{\text{K}}} \approx 20{,}05\,\text{K}$
@@ -135,10 +135,10 @@ Se lisää ultraviolettisäteilyä, mutta se ei juuri lämmitä maapalloa. Kasvi
 
 ## fy3-12-L1-08
 **Kysytty:** mikä väite lämmön siirtymisestä seinän läpi on oikein, kun sisällä on $21\,{}^\circ\text{C}$ ja ulkona $-15\,{}^\circ\text{C}$
-**Periaate:** Lämpötilaero siirtää energiaa lämpimästä kappaleesta kylmempään. Kokonaisuutena energiaa siirtyy siis lämpimästä kylmään. Lämpösäteilyä lähtee molemmista, mutta lämpimämmästä lähtee enemmän. Siirtyvä asia on energia, ei kylmyys.
-**Mallivastaus:** Lämpöä siirtyy kokonaisuutena sisältä ulos, koska lämpötilaero siirtää energiaa lämpimästä kylmempään. Kylmyys ei siirry mihinkään. Sisäpinta tuntuu kylmältä, koska lämpöä siirtyy ihosta ja huoneesta seinää kohti. Lämpöä ei siirry yhtä paljon molempiin suuntiin.
+**Periaate:** Lämpötilaero siirtää energiaa lämpimästä kappaleesta kylmempään. Kun molemmat suunnat lasketaan yhteen, energiaa siirtyy siis lämpimästä kylmään. Lämpösäteilyä lähtee molemmista, mutta lämpimämmästä lähtee enemmän. Siirtyvä asia on energia, ei kylmyys.
+**Mallivastaus:** Kun molemmat suunnat lasketaan yhteen, lämpöä siirtyy sisältä ulos, koska lämpötilaero siirtää energiaa lämpimästä kylmempään. Kylmyys ei siirry mihinkään. Sisäpinta tuntuu kylmältä, koska lämpöä siirtyy ihosta ja huoneesta seinää kohti. Lämpöä ei siirry yhtä paljon molempiin suuntiin.
 
-Silloin sisälämpötila pysyisi samana ilman lämmitystäkin, eikä niin käy pakkasella. Lämpö johtuu myös umpinaisen seinän läpi. Eristys vain pienentää tehoa, joka seinän läpi kulkee.
+Jos lämpöä siirtyisi yhtä paljon molempiin suuntiin, sisälämpötila pysyisi samana ilman lämmitystäkin. Pakkasella niin ei käy. Lämpö johtuu myös umpinaisen seinän läpi. Eristys vain pienentää tehoa, joka seinän läpi kulkee.
 
 ## fy3-12-L2-05
 **Annettu:** $m = 0{,}25\,\text{kg}$, $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, alkulämpötila $80{,}0\,{}^\circ\text{C}$; taulukosta ajan $t = 10\,\text{min}$ kohdalla $T_\text{A} = 69{,}0\,{}^\circ\text{C}$ (avoin) ja $T_\text{B} = 73{,}0\,{}^\circ\text{C}$ (kansi)
@@ -184,7 +184,7 @@ Lämpöä johtuu kupin seinän ja kannen läpi ympäröivään ilmaan, ja kuppi 
 **Muunnokset:** Ala muutetaan neliömetreiksi: $1\,\text{km}^2 = 10^{6}\,\text{m}^2$, joten $\Delta A = 3{,}6 \cdot 10^{6}\,\text{km}^2 = 3{,}6 \cdot 10^{6} \cdot 10^{6}\,\text{m}^2 = 3{,}6 \cdot 10^{12}\,\text{m}^2$.
 **Sijoitus:** $\Delta A = 7{,}5 \cdot 10^{6}\,\text{km}^2 - 3{,}9 \cdot 10^{6}\,\text{km}^2 = 3{,}6 \cdot 10^{6}\,\text{km}^2$. $$\begin{aligned} \Delta P &= 90\,\tfrac{\text{W}}{\text{m}^2} \cdot 3{,}6 \cdot 10^{12}\,\text{m}^2 \\ &\cdot (0{,}60 - 0{,}06) \\ &= 1{,}7496 \cdot 10^{14}\,\text{W} \end{aligned}$$. $\Delta P_\text{maa} = \dfrac{1{,}7496 \cdot 10^{14}\,\text{W}}{5{,}1 \cdot 10^{14}\,\text{m}^2} = 0{,}343\,\tfrac{\text{W}}{\text{m}^2}$
 **Vastaus:** $0{,}34\,\tfrac{\text{W}}{\text{m}^2}$, kaksi merkitsevää numeroa, koska säteilyteho $90\,\tfrac{\text{W}}{\text{m}^2}$ ja albedojen erotus $0{,}54$ ovat kahden numeron arvoja. Tulos on noin kolmannes energiaepätasapainosta $1{,}0\,\tfrac{\text{W}}{\text{m}^2}$, koska $0{,}34 / 1{,}0 \approx 0{,}3$.
-**Järkevyys:** Jään alan muutos on $$\begin{aligned} &3{,}6 \cdot 10^{12} / 5{,}1 \cdot 10^{14} \\ &\approx 0{,}7\,\% \end{aligned}$$ maapallon alasta. Tällä alueella imetty teho kasvaa $0{,}54$-kertaisesti verrattuna tehoon $90\,\tfrac{\text{W}}{\text{m}^2}$. Saadaan $0{,}007 \cdot 90 \cdot 0{,}54 \approx 0{,}34\,\tfrac{\text{W}}{\text{m}^2}$, kuten laskettu. Jos albedot olisivat samat, lisäys olisi nolla, kuten pitääkin. Tulos on positiivinen, koska avoin meri imee enemmän.
+**Järkevyys:** Jään alan muutos on $$\begin{aligned} &3{,}6 \cdot 10^{12} / 5{,}1 \cdot 10^{14} \\ &\approx 0{,}7\,\% \end{aligned}$$ maapallon alasta. Tällä alueella imetty teho kasvaa määrällä $0{,}54 \cdot 90\,\tfrac{\text{W}}{\text{m}^2}$. Maapallon koko pinta-alaa kohti lisäys on siis $0{,}007 \cdot 90 \cdot 0{,}54 \approx 0{,}34\,\tfrac{\text{W}}{\text{m}^2}$, kuten laskettu. Jos albedot olisivat samat, lisäys olisi nolla, kuten pitääkin. Tulos on positiivinen, koska avoin meri imee enemmän.
 **Mallivastaus c):** Palautekytkentä on positiivinen, koska se vahvistaa alkuperäistä muutosta. Lämpeneminen sulattaa jäätä. Silloin heijastuminen pienenee ja imetty teho kasvaa. Se lämmittää vielä lisää. Malli on karkea, koska se käyttää koko ajan samaa säteilytehoa $90\,\tfrac{\text{W}}{\text{m}^2}$ ja kiinteitä albedoja.
 
 Todellisuudessa Auringon säteily vaihtelee paljon vuodenajan mukaan. Jään albedo muuttuu sulamislammikoiden takia, ja pilvet muuttavat imeytyvää tehoa. Jään väheneminen ei myöskään voi jatkua loputtomiin, koska jäätä on vain rajallinen määrä.

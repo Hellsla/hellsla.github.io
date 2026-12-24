@@ -1,0 +1,23 @@
+{
+ "Suljettu kaasusylinteri: hiukkaset liikkuvat joka suuntaan, ja systeemin tilaa kuvaavat paine p, tilavuus V ja lämpötila T.": "A sealed gas cylinder: the particles move in all directions, and the state of the system is described by pressure p, volume V and temperature T.",
+ "Pyörän renkaan poikkileikkaus: renkaan sisällä oleva ilma on rajattu katkoviivalla systeemiksi.": "Cross-section of a tyre: the air inside the tyre is marked off with a dashed line as the system.",
+ "ilma": "air",
+ "kumi": "rubber",
+ "vanne": "rim",
+ "Kaksi astiaa samassa lämpötilassa: sama määrä hiukkasia suuressa ja puolet pienemmässä astiassa.": "Two containers at the same temperature: the same number of particles in a large container and in one half the size.",
+ "Pylväät: paine kasvaa kaksitoistakertaiseksi.": "Bars: the pressure becomes twelve times as large.",
+ "ennen": "before",
+ "jälkeen": "after",
+ "Pylväät: paine kaksinkertaistuu.": "Bars: the pressure doubles.",
+ "Pylväät: paine pysyy samana.": "Bars: the pressure stays the same.",
+ "Pylväät: paine kasvaa noin 1,4-kertaiseksi.": "Bars: the pressure becomes about 1.4 times as large.",
+ "Lämpömittari, jossa on rinnakkain kelvin- ja celsiusasteikko mittakaavassa: 0 K, 273,15 K ja 373,15 K vastaavat lämpötiloja −273,15 °C, 0 °C ja 100 °C.": "A thermometer with the Kelvin and Celsius scales side by side to scale: 0 K, 273.15 K and 373.15 K correspond to −273.15 °C, 0 °C and 100 °C.",
+ "Harvan kaasun paine kelvinlämpötilan funktiona vakiotilavuudessa: suora, jonka jatke kulkee origon kautta. Lämpötilan kaksinkertaistuessa paine kaksinkertaistuu.": "The pressure of a dilute gas as a function of the kelvin temperature at constant volume: a straight line whose extension passes through the origin. When the temperature doubles, the pressure doubles.",
+ "Kaksi lämpömittaria: 10 °C ja 20 °C, eli 283 K ja 293 K.": "Two thermometers: 10 °C and 20 °C, that is 283 K and 293 K.",
+ "Lämpömittari, jonka viereen on merkitty 250 K; celsiuslukema on vielä tuntematon.": "A thermometer marked 250 K beside it; the Celsius reading is not yet known.",
+ "Suljettu jäykkä kaasuastia vesihauteessa: painemittari näyttää kaasun paineen ja lämpömittari lämpötilan.": "A sealed rigid gas container in a water bath: a pressure gauge shows the pressure of the gas and a thermometer the temperature.",
+ "vesi": "water",
+ "Kaasun paine lämpötilan funktiona: mittauspisteet 0–100 °C ovat suoralla, ja ekstrapoloitu suora kohtaa nollapaineen noin −270 °C:ssa.": "The pressure of a gas as a function of temperature: the measurement points from 0 to 100 °C are on a straight line, and the extrapolated line reaches zero pressure at about −270 °C.",
+ "Tiiviillä kannella suljettu lasipurkki kuumassa vesihauteessa.": "A glass jar with a tight lid in a hot water bath.",
+ "vesihaude": "water bath"
+}

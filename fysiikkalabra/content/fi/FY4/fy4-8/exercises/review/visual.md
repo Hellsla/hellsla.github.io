@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c395bf7162fdf0e4
-SCOPE: delta added-exercise from bf5ae79a8c20ac83 base 7c23a78e2fbb
+CONTENT-HASH: 0a74be1135176bd6
 
 ## Blocking
 
-
 ## Polish
-- [Minor] fy4-8-L1-10 — ei huomautuksia.
 
 ## Checked
-- Delta: uusi suuruusluokkatehtävä fy4-8-L1-10: tehtävän teksti ja vaihtoehtojen palautteet lähteestä, avoin ratkaisu kuvasta fy4-8-open-exercises-1280-8 (taso 1 loppu) (1280 px): KSM-lohkot, aligned-ketju, Vastaus ja Järkevyys ehjät, yksiköt ja suuruusluokat LaTeXina, ei leikkautumista; ei kuvia.
+- Own 390 px captures of the built fi page: cards 12-18 and 12-19 (changed statement) with solutions open.
+- All 7 new mistake values entered and checked: each shows its own feedback inside the card; no KaTeX errors, page width 390 px.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 240b52bed7416c39
+CONTENT-HASH: 216c4dca7a768154
 
 ## Blocking
+- None.
 
 ## Polish
-- [Minor] fig-8 to fig-11 — the option graphs have very small axis letters at 390 px (pre-existing) — enlarge the labels if next edited.
+- None.
 
 ## Checked
-batch delta review: fy6-13 sim-390, listed figures, fig-row-1280, changed goal and model-answer wording from the diff.
+- Delta review of the diff.
+- Own 390 px captures from preview/en (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the changed safety paragraph was located and rendered; its text is one added plain sentence with no layout effect.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 1c5d9ee7f99c8ebf
+CONTENT-HASH: 12d24ed35227dc48
 
 ## Blocking
 (none)
 
 ## Polish
-(none new; the polish items of the earlier report stand as they were)
+- content/fi/FY3/fy3-4/lesson.md:76 — kaavalaatikko nimeää lausekkeen p = p0 + ρgh ”hydrostaattiseksi paineeksi”, vaikka kirjassa se tarkoittaa osuutta ρgh — otsikoksi ”kokonaispaine”; kappaleen kaksi peräkkäistä ”hydrostaattinen paine” -virkettä voi yhdistää.
+- content/fi/FY3/fy3-4/inquiry.json:353 — ydintarkistus ”Astian muoto” toistaa ennusteen 3 lähes sanasta sanaan — vaihda uuteen tilanteeseen (esim. kalteva tai kapeneva astia).
+- content/fi/FY3/fy3-4/inquiry.json:114 — palaute viittaa ”Teoriatiivistelmään”, mutta vaiheen nimi sivulla on ”Teoria” — ”Teoria-osassa” (myös rivit 119 ja 123).
+- lessons/FY3/fy3-4/sim.js — lukemien alla oleva rivi ”Jokainen syvyysmetri lisää painetta ρg · 1 m” näkyy ennen kokeen 1 kysymystä ja vihjaa vastauksen rakenteen — siirrä ”Laskennan selityksen” taakse.
 
 ## Checked
-- Change is the simulation's drawing code only; the captures (20 m in the densest liquid, 3 m in petrol with "Näytä vain ylipaine", gauge at the surface; 360, 390 and 1280 px) show the same controls, labels and physics as before.
-- The drawing teaches: the liquid darkens with depth, the gauge has arrows on all sides (pressure perpendicular to the surface, not a direction), the depth bar h and the dashed pressure lines are tied to the graph point. Colour never carries meaning alone (values are labelled in kPa, axes and p0 line named).
-- The graph still gives the pressure only as a read value of an emerging line with intercept p0 = 101 kPa; the ylipaine view starts from zero, which supports the p = ρgh + p0 step without disclosing the prediction answers.
-- At 360 px both panels and the text stay legible; nothing overlaps (gauge at 0 m sits on the surface line, its readout is separate).
-- Inquiry, predictions, experiments, exercises and exit ticket are unchanged; the prediction remains refutable by the experiments.
+- Koko oppitunti paketista: lesson.md, inquiry.json, lähtölippu, sim-spec.
+- Kuvakaappaukset: koontiarkit 1–3, simulaatio 390, Tutki 1280, teoria 1280 (2), esimerkki 390, Tarkista 1280 (osa), avaus 1280; muita ei avattu.
+- Avauskysymykseen vastataan; vakiotermi ja kulmakerroin harjoitellaan kuvaajasta.
+- Koe 1 lukitsee tiheyden ja voi kumota ennusteen 1; arvot mallin arvoja.
+- Esimerkki on vaiheistettu; väärät vaihtoehdot saavat oman korjaavan palautteensa.
+- Simulaatiota ei ajettu erikseen Playwrightissa; harjoitustehtävät arvioitu erikseen.

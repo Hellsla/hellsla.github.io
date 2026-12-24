@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 05cc4ef186d9675e
+CONTENT-HASH: 8c31135269289253
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta (work queue 5d): captures current for the hash; contact-1 of the unit; own renders of the changed boxes from the built preview at 390 and 1280 px.
-- The Q feedback: wraps well before "="; no KaTeX error or overflow.
-
-## Scores (not re-judged)
-illustrations 4 · typography 5 · English 4 · accessibility 4
+- Delta review (diff against origin/main, working tree), not a full review.
+- Changed theory sentence ("fewer particles per cubic metre"). The reaction.js and reactors.js edits are not used on this page.
+- English-only build of the working tree, opened at 390 and 1280 px; no KaTeX errors and no horizontal overflow.

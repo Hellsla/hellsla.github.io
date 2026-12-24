@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 46da9858d8204a2b
+CONTENT-HASH: cdf001fe863fad19
+
 ## Blocking
-- none
+
 ## Polish
-- inquiry.json ennuste-1, option figure `fy5-2/opt-moved` — the arrows are drawn at about 1 : 2.5 (N1 : N2), while the feedback gives 49 N : 147 N = 1 : 3. The option is qualitatively right (the near support is longer, the sum equals G) and the figure does not claim to be to scale — redraw at 1 : 3 when regenerated.
+- lesson.md:263 — "196 N + 392 N = 588 N, the weight of the log": the weight is 588.6 N, which rounds to 589 N; the 588 N comes from adding rounded parts — use the unrounded 196.2 N + 392.4 N = 588.6 N.
+
 ## Checked
-- sim.js diff ccb889b..0fe04ab: only gradients, shadows, highlights, wood grain and box tape changed. model(), simState keys, the force scale S = room/(G + F_b), arrow geometry, sliders, the adapter and the tip logic are unchanged.
-- The new shadows and highlights carry no physical meaning that could mislead. (1280 px and koe-2 390 px captures).
-- Sim readouts recomputed: default N1 = 261.6 N, N2 = 130.8 N, moments +392/−294/−98 Nm; koe-2 initial N1 = 235.4 N, N2 = 353.2 N.
-- Recomputed in one script with moments about support 2 (lesson-answers uses support 1): worked example 392.4/196.2 N; koe-1 98.1/98.1, 78.48/117.72, 49.05/147.15 N; koe-2 N1 = 78.5, 47.1, 15.7, 0, −15.7 N, x_cm limit 3.5 m; siirto 1079.1 N (N = 1962 N); seesaw 294.3 N; virhe 78.48/117.72 N; kertaus 40 Nm. Every value matches.
-- Mistake values (1962, 981, 883; 188, 235) are what the named errors produce. 883 is also G + F_d, as its feedback says.
-- Equilibrium conditions, the moment condition about any point, the component rule F sin α · r, N1 r1 = N2 r2 and the x_cm formula each state their conditions (uniform plank, vertical forces, horizontal body).
-- Toppling: the line through the centre of mass against the support area; the 30° slope figure matches tan 30° = 0.577 against b/h = 1.0 and 0.375. Sliding is excluded by friction, as the text says.
-- Exactly one correct option in kertaus, ennuste-1, ennuste-2, virhe and tarkistus-1; every distractor's feedback gives the right physics.
-- The experiments isolate their varied parameter (koe-1: x2, no box; koe-2: x_b, supports and mass locked); the simState keys N1, N2, xpp and kaatuu exist. Negative N1 past the limit is explained in the sim box.
-- Diving-board FBD model answer: bolt pulls down, N largest and equal to the three downward forces, diver's force (not weight) on the board.
+- Read: the whole packet (lines 1–1197: lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js), the captures of figures 1–12, the simulation at 390 px and the first halves of both experiment captures.
+- Recomputed with my own script: log 196.2 N and 392.4 N; bolt 1079.1 N, support 1962 N, wrong answers 981 N and 882.9 N; seesaw 294.3 N, wrong answers 188 N and 235 N; recall task 40 Nm.
+- Experiment 1 from moments about support 2: 98.1/98.1, 78.5/117.7 and 49.05/147.15 N; the sum stays 196.2 N; only x2 is varied.
+- Experiment 2: N1 = 47.1 N at 3.2 m, 0 at 3.5 m with x_cm = 3.0 m, negative at 3.6 m; toppling limit and feedback agree.
+- Error diagram: 78.5 N and 117.7 N are right; the drawn equal arrows satisfy only the force sum, and that is the only error.
+- Toppling figure: tan 30° = 0.577 lies between b/h = 0.375 and 1.0; the plumb lines and the direction of toppling are right.
+- Component figure: F sin α turns the rod, F cos α passes through the hinge; the two lever-arm methods agree.
+- Force diagrams: plank, log, options, simulation: right object, directions, points of application and lengths; F_b is the force of the box on the plank, not the weight of the box.
+- Simulation: sum of moments about support 1 is zero in the capture (+392 − 294 − 98 Nm); limits (rigid plank, supports only push) are stated.
+- Conditions, options, feedback, model answers, summary and exit ticket agree with each other; no rotational dynamics.

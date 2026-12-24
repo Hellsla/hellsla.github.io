@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2977bcbdb1f67183
+CONTENT-HASH: 0bb1f00c2b501591
 
 ## Blocking
 
 ## Polish
-- [Minor] sim readout (en) — carried from the previous round: "G = mg = 2480.0 N" shows one decimal while the bar label reads 2480 N; harmless.
+
 
 ## Checked
-- delta (inquiry.json only: one item removed from each of two criteria lists): stage-tutki-390-3, open-exit-1280, open-tarkista-1280-4 (self-assessment rows). Lists end cleanly after the removal, KaTeX renders, nothing clipped, layout intact. Figures and sim untouched by the diff.
+- Captures at the earlier version of this delta: exp-exp-1-390-1, lab-1280, stage-tutki-390-1 (new experiment sentence, G arrow, ruler, bars unclipped).
+- After the 70 N to 20 N edit: own 390 px Playwright capture of the opened How-to block in preview/en.
+- Delta only; packet text predates this last edit, compared with git diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

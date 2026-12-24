@@ -30,6 +30,10 @@ PALETTE = {"#1f2933", "#6b7480", "#c9c2b2", "#e3dccb", "#ffffff", "#eef5f9", "#2
            "#7048e8"}   # momentum arrows, apart from velocity, force and acceleration (FY4, 2026-10-30)
 
 
+# the bold first word of a chapter's opening question, in the three languages (teacher 2026-12-23: "Mikä määrää, …")
+OPENING = r"\*\*(?:Miksi|Mikä|Miten|Why|What|How)\*\*"
+
+
 class Lint:
     def __init__(self, folder):
         self.folder = folder; self.out = []; self.errors = 0; self.form_errors = 0
@@ -273,10 +277,10 @@ def check_lesson_md(L, folder):
     f = folder / "lesson.md"
     if not f.exists(): L.err("lesson.md", 1, "missing"); return
     text = f.read_text()
-    if not re.search(r"^> \*\*Miksi\*\*", text, re.M):
-        L.warn("lesson.md", 3, "no motivating question (`> **Miksi** ...`) like the gold lesson")
-    if not re.search(r'^> \*\*Miksi\*\*[^\n]*\n\n<svg\b[^>]*data-fig="hero"', text, re.M):   # every chapter opens with one (teacher 2026-10-29)
-        L.err("lesson.md", 3, "no opening illustration right under the Miksi question: draw it with H.hero(...) (scripts/herolib.py) in figures.py and place `<svg data-fig=\"hero\"></svg>` under the question (NOTES 3 \"Opening illustration\")")
+    if not re.search(rf"^> {OPENING}", text, re.M):
+        L.warn("lesson.md", 3, "no motivating question (`> **Miksi** ...` or `> **Mikä** ...`) like the gold lesson")
+    if not re.search(rf'^> {OPENING}[^\n]*\n\n<svg\b[^>]*data-fig="hero"', text, re.M):   # every chapter opens with one (teacher 2026-10-29)
+        L.err("lesson.md", 3, "no opening illustration right under the opening question: draw it with H.hero(...) (scripts/herolib.py) in figures.py and place `<svg data-fig=\"hero\"></svg>` under the question (NOTES 3 \"Opening illustration\")")
     for h in ("Ydinajatus", "Kaava", "Esimerkki", "Yleinen virhekäsitys", "Tiivistelmä"):
         if not re.search(rf"^## {h}", text, re.M): L.warn("lesson.md", 1, f"no '## {h}' section (gold structure)")
     if "$$" not in text and "```latex" not in text and "```kaavat" not in text:
@@ -328,7 +332,12 @@ def exercise_choice_errors(e):
     out += option_errors(e.get("choices"), "choices")
     right = [c for c in e.get("choices") or [] if isinstance(c, dict) and c.get("correct") is True]
     if len(right) == 1 and e.get("answer") != right[0].get("text"): out.append("answer: the correct option's text, word for word")
-    if "reasons" in e: out += option_errors(e["reasons"], "reasons")   # two-stage: the answer, then its reason (teacher 2026-11-05)
+    return out + reason_errors(e)
+
+
+def reason_errors(e):
+    """The second stage of a two-stage task, after a multiple choice or a number: the reason for the answer."""
+    out = option_errors(e["reasons"], "reasons") if "reasons" in e else []   # teacher 2026-11-05
     if "reason_prompt" in e and "reasons" not in e: out.append("reason_prompt: only with reasons")
     return out
 
@@ -434,6 +443,8 @@ def check_exercises(L, folder):
                 if k not in courses.EXERCISE_KINDS: L.err("exercises.json", line, f"{eid}: kind is a list of {', '.join(courses.EXERCISE_KINDS)}")
             if "choices" in e or "statements" in e or "order" in e:
                 for msg in exercise_choice_errors(e): L.err("exercises.json", line, f"{eid}: {msg}")
+            elif "reasons" in e or "reason_prompt" in e:
+                for msg in reason_errors(e): L.err("exercises.json", line, f"{eid}: {msg}")
             if "data" in e:
                 for msg in data_errors(e["data"]): L.err("exercises.json", line, f"{eid}: data: {msg}")
             tol = e.get("tolerance")

@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b42642db112c5ea0
+CONTENT-HASH: aab7c4802fd55814
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] lesson.md, formula section — the grating-equation paragraph is now long (about 127 words); start a new paragraph before "When light arrives perpendicular".
+- none
 
 ## Checked
-batch delta review: figures 3 and 7, sim-390, stage-selita-390-5 (new paragraph).
+- Delta: fy7-13-top-390.png (new opening illustration, legible, phenomenon central) and theory-1280-2.png (changed grating sentence, figures, graph).
+
+## Scores
+illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5

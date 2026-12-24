@@ -7,7 +7,11 @@
       "text": "On a building site the noise level of a hammer drill at the user's ear is $91\\,\\text{dB}$. Using the tool without hearing protectors, in how many hours does the user receive the same energy dose as in the exposure that corresponds to the upper action value, $8\\,\\text{h}$ at a level of $85\\,\\text{dB}$? Answer in hours.",
       "answer": 2.0,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "Every $3\\,\\text{dB}$ increase halves the reference time. How many such steps are there between the levels?"},
+        {"value": 7.473, "feedback": "Every $3\\,\\text{dB}$ increase halves the reference time. How many such steps are there between the levels?"}
+      ]
     },
     {
       "id": "fy5-16-L1-02",
@@ -15,7 +19,10 @@
       "text": "A ventilation unit has two identical fans. When only one is running, the noise level at the door of the machine room is $70\\,\\text{dB}$. What is the level at the same place when both fans are running?",
       "answer": 73,
       "unit": "dB",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 140, "feedback": "Decibels do not add directly. What happens to the intensity with two fans?"}
+      ]
     },
     {
       "id": "fy5-16-L1-03",
@@ -23,7 +30,10 @@
       "text": "The level of a loudspeaker at a garden party is $88\\,\\text{dB}$ at a distance of $4.0\\,\\text{m}$. What is the level at a distance of $8.0\\,\\text{m}$? Treat the loudspeaker as a point source in an open space with no reflections.",
       "answer": 82,
       "unit": "dB",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 44, "feedback": "The decibel value does not halve when the distance doubles. Think about intensity."}
+      ]
     },
     {
       "id": "fy5-16-L1-04",
@@ -31,7 +41,10 @@
       "text": "The noise level of a pneumatic hammer at the user's ear is $106\\,\\text{dB}$. The user wears ear defenders whose attenuation is $23\\,\\text{dB}$. What is the noise level reaching the ear?",
       "answer": 83,
       "unit": "dB",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 129, "feedback": "The earmuffs reduce the sound. Which way does the level change?"}
+      ]
     },
     {
       "id": "fy5-16-L1-05",
@@ -128,7 +141,10 @@
       "text": "A factory hall has two identical machines. Each alone produces a level of $85\\,\\text{dB}$ at the worker's position. In how many hours does a worker in the hall without hearing protectors receive the daily energy dose that corresponds to the upper action value ($8\\,\\text{h}$ at a level of $85\\,\\text{dB}$) when both machines are running? Answer in hours.",
       "answer": 4.0,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 8, "feedback": "Two machines together are louder than one. What is the combined level?"}
+      ]
     },
     {
       "id": "fy5-16-L2-02",
@@ -136,7 +152,10 @@
       "text": "A student listens to music with headphones on bus journeys for a total of $1.5\\,\\text{h}$ a day, and the level at the student's ear is about $94\\,\\text{dB}$. What percentage is the student's daily dose of the dose that corresponds to the upper action value ($8\\,\\text{h}$ at a level of $85\\,\\text{dB}$)?",
       "answer": 150,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 18.75, "feedback": "The dose depends on both time and level. Take the level difference into account."}
+      ]
     },
     {
       "id": "fy5-16-L2-03",
@@ -144,7 +163,11 @@
       "text": "The noise level of a lawn mower is $78\\,\\text{dB}$ at a distance of $2.0\\,\\text{m}$. A neighbour wants the level on their terrace to be at most $60\\,\\text{dB}$. How far from the mower should the terrace be? Treat the mower as a point source in an open space.",
       "answer": 16,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 126.2, "feedback": "Intensity falls with the square of the distance. Check the factor used with the level difference."},
+        {"value": 2.6, "feedback": "Decibels are not proportional to distance. Use the logarithm."}
+      ]
     },
     {
       "id": "fy5-16-L2-04",
@@ -152,7 +175,10 @@
       "text": "Hands are clapped once in an empty classroom. A sound level app on a phone shows that after the clap the level falls from $92\\,\\text{dB}$ to $62\\,\\text{dB}$ in $0.45\\,\\text{s}$. Assume the level falls steadily.\n\nThe reverberation time is the time in which the level falls by $60\\,\\text{dB}$, but it can be deduced even if the level cannot be followed through the whole drop of $60\\,\\text{dB}$.\n\nWhat is the reverberation time of the classroom?",
       "answer": 0.9,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.225, "feedback": "Check what drop in level the reverberation time refers to. Is it larger or smaller than the measured drop?"}
+      ]
     },
     {
       "id": "fy5-16-L2-05",
@@ -253,7 +279,10 @@
       "text": "At a workstation in a machine shop the noise level is $109\\,\\text{dB}$. A student calculates the daily reference time from the upper action value ($8\\,\\text{h}$ at a level of $85\\,\\text{dB}$) like this: “The level exceeds the action value by $24\\,\\text{dB}$, and every additional $3\\,\\text{dB}$ divides the time: $24\\,\\text{dB} : 3\\,\\text{dB} = 8$, so the reference time is $8\\,\\text{h} : 8 = 1.0\\,\\text{h}$.”\n\na) Explain what is wrong in the student's reasoning.\n\nb) Calculate the correct reference time in minutes.\n\nWrite the result of part b) in the answer box.",
       "answer": 1.9,
       "unit": "min",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 60, "feedback": "This is the student's result. What happens to the time at each $3\\,\\text{dB}$ step?"}
+      ]
     },
     {
       "id": "fy5-16-L2-08",
@@ -327,7 +356,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Source material: <a href=\"https://www.ttl.fi/teemat/tyoturvallisuus/altistuminen-tyoympariston-haittatekijoille/fysikaaliset-altisteet-tyopaikalla/melu\" target=\"_blank\" rel=\"noopener\">Työterveyslaitos – Melu</a> (the Finnish Institute of Occupational Health's page on noise, in Finnish)\n\nHow dangerous is loud sound to hearing? Study the source material on noise exposure and its reference values. The table of the source gives three values of the Finnish noise regulation. At the lower action value, five decibels below the upper action value, workers have the right to hearing protectors and hearing tests and must be informed. At the upper action value the employer must draw up a noise-control programme, hearing protectors must be used and the areas marked. The limit value, two decibels above the upper action value, must not be exceeded; it is assessed inside the hearing protector. The source also says that the energy dose of noise at work is always determined for a calculated working day of eight hours.\n\na) Explain why the decibel scale is called logarithmic.\n\nb) Calculate by what factor the intensity of sound changes when the sound level rises by $3\\,\\text{dB}$ or by $10\\,\\text{dB}$.\n\nc) Compare noise exposures of $85\\,\\text{dB}$ and $94\\,\\text{dB}$. In the table of the source $85\\,\\text{dB}$ is the upper action value. What follows from it at a workplace according to the source, and where does $94\\,\\text{dB}$ lie compared with the limit value of the table if the noise lasts the whole working day of eight hours? How long must an exposure to noise of $94\\,\\text{dB}$ last to give the same energy dose as an exposure of eight hours to noise of $85\\,\\text{dB}$?\n\nd) Evaluate the claim: “A change of a few decibels in loudness is not significant for hearing.” Justify with your calculations and the reference values of the source.\n\nWrite the time of part c) in hours in the answer box.",
+      "text": "Source material: <a href=\"https://www.ttl.fi/teemat/tyoturvallisuus/altistuminen-tyoympariston-haittatekijoille/fysikaaliset-altisteet-tyopaikalla/melu\" target=\"_blank\" rel=\"noopener\">Työterveyslaitos – Melu</a> (the Finnish Institute of Occupational Health's page on noise, in Finnish)\n\nHow dangerous is loud sound to hearing? Study the source material on noise exposure and its reference values. The table of the source gives three values of the Finnish noise regulation. At the lower action value, five decibels below the upper action value, workers have the right to hearing protectors and hearing tests and must be informed. When the upper action value is reached or exceeded, hearing protectors must be used; when it is exceeded, the employer must also draw up a noise-control programme and mark the areas. The limit value, two decibels above the upper action value, must not be exceeded; it is assessed inside the hearing protector. The source also says that the energy dose of noise at work is always determined for a calculated working day of eight hours.\n\na) Explain why the decibel scale is called logarithmic.\n\nb) Calculate by what factor the intensity of sound changes when the sound level rises by $3\\,\\text{dB}$ or by $10\\,\\text{dB}$.\n\nc) Compare noise exposures of $85\\,\\text{dB}$ and $94\\,\\text{dB}$. In the table of the source $85\\,\\text{dB}$ is the upper action value. What follows from it at a workplace according to the source, and where does $94\\,\\text{dB}$ lie compared with the limit value of the table if the noise lasts the whole working day of eight hours? How long must an exposure to noise of $94\\,\\text{dB}$ last to give the same energy dose as an exposure of eight hours to noise of $85\\,\\text{dB}$?\n\nd) Evaluate the claim: “A change of a few decibels in loudness is not significant for hearing.” Justify with your calculations and the reference values of the source.\n\nWrite the time of part c) in hours in the answer box.",
       "answer": 1.0,
       "unit": "h",
       "tolerance": 0.03
@@ -340,7 +369,10 @@
       "text": "A warehouse worker spends $4.0\\,\\text{h}$ of the working day at the loading dock, where the noise level is $88\\,\\text{dB}$, and the remaining $4.0\\,\\text{h}$ in the packing room, where the level is $82\\,\\text{dB}$. What percentage is the worker's daily dose of the dose that corresponds to the upper action value ($8\\,\\text{h}$ at a level of $85\\,\\text{dB}$)?",
       "answer": 125,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 100, "feedback": "Decibels cannot be averaged. Calculate the dose of each period separately and combine them."}
+      ]
     },
     {
       "id": "fy5-16-L3-02",
@@ -406,7 +438,10 @@
       "text": "At an outdoor festival one loudspeaker stack produces a level of $112\\,\\text{dB}$ at a distance of $2.0\\,\\text{m}$. Treat the stack as a point source in an open space without reflections: the level falls by $6\\,\\text{dB}$ every time the distance doubles. A listener stands still at a distance of $8.0\\,\\text{m}$.\n\nThe listener has foam earplugs that do not fit tightly: their attenuation is in practice only $8\\,\\text{dB}$ at all levels.\n\na) What is the noise level at the listener's position without earplugs?\n\nb) In how many hours does the listener, standing there with the earplugs, receive the energy dose that corresponds to the upper action value ($8\\,\\text{h}$ at a level of $85\\,\\text{dB}$)?\n\nc) The concert lasts $3.0\\,\\text{h}$. What percentage of the reference dose is the dose, and does the dose stay below the reference dose if the listener moves to a distance of $16\\,\\text{m}$ and keeps the earplugs in there? Justify by calculation.\n\nWrite the result of part b) in the answer box.",
       "answer": 1.6,
       "unit": "h",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.25, "feedback": "Remember to subtract the earplug attenuation from the level before finding the dose."}
+      ]
     }
   ]
 }

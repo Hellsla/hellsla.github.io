@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7c93a5461c9c4696
+CONTENT-HASH: b276032396e3f3db
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- solutions.md inelastic hockey Formula — a capital "The" still follows a semicolon; use a full stop.
-- "changed into other forms" could say "internal energy" (course rule); the text is correct as a step.
+- exercises.json fy4-10-L3-06, mistake 0.018 — the value is the correct energy after the collision, but the feedback opens with 'Check the speed after the collision'; replace the first sentence with: 'This is the kinetic energy after the collision.'
 
 ## Checked
-- Round 3, delta (work queue 8g): Formula's last step now reads "so $\Delta E$ equals $\tfrac12 m_1 v_1^2 - \tfrac12 (m_1+m_2)v'^2$", splitting a long inline line with "equals".
-- The formula itself is unchanged and correct; Substitution still gives $v'=3.19\,\text{m/s}$, $\Delta E=717.2\,\text{J}$.
-- No task, answer or tolerance changed. Captures not opened: text-only change.
+- Delta: the first substitution in solutions.md is only split into aligned lines; the numbers and the result 0.050 kg·m/s are unchanged.
+- exercises.json changed only in presentation (reflow).
+- The second wording change (astronaut, gravity and free fall) is clear and discloses nothing new before an attempt.
+- Read the packet diff and the L3-06 feedback; no captures, so the rendering of the aligned lines was not viewed.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 55fbb6fec30f1ab6
+CONTENT-HASH: 51d12e41de1df952
 
 ## Blocking
 (none)
@@ -7,8 +7,9 @@ CONTENT-HASH: 55fbb6fec30f1ab6
 ## Polish
 (none)
 
-## Vanhan sisällön löydökset
-(none)
-
 ## Checked
-batch delta review: the changed box opened in capture fy8-15-theory-1280-2.png (closed state: question text, inline $u\bar{d}$, $uud$, $ud$, $\tfrac{2}{3}e$ render cleanly, "Vastaus" folded, layout intact next to the figure above). The new answer text (hadroneja, mesoni ja baryoni, $e$:n monikertana) read in source: natural Finnish, maths inline, case ending after maths correct. Opened answer not in a capture.
+- Delta: redrawn hero (webp: curved tracks, collision point, person for scale) against its alt text; redrawn "skaalat" at 360 and 1280 px (p-1): three magnifications, labels and powers of ten unclipped.
+- Pion-decay transfer task opening at 360 px (t-0-360): reaction renders; wording of the rest judged from inquiry.json.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

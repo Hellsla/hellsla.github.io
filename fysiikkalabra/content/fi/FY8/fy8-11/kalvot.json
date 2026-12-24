@@ -1,0 +1,143 @@
+{
+  "title": "Fissio, fuusio ja ydinvoima",
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · luku 11", "fig": "kalvo/title",
+     "keys": ["**Fissio**: raskas ydin jakautuu", "**Fuusio**: kevyet ytimet yhtyvät", "**Ketjureaktio** ja ydinreaktori"],
+     "notes": "Palauta mieleen edellisistä luvuista sidosenergia ja $1\\,\\text{u} \\leftrightarrow 931{,}5\\,\\text{MeV}$."},
+
+    {"type": "pohdi", "id": "alku", "title": "Miksi gramma riittää?", "cols": "c46",
+     "left": [
+       {"p": "Gramma uraani-235:tä vapauttaa fissiossa yhtä paljon energiaa kuin noin $2{,}8$ tonnia kivihiiltä palaessaan.", "f": false},
+       {"p": "**Miksi?** Kirjaa oma arvauksesi.", "f": false}
+     ],
+     "right": [{"fig": "kalvo/coal", "f": false}],
+     "notes": "Älä vastaa vielä. Kysymykseen palataan viimeisellä kalvolla."},
+
+    {"type": "muistiinpano", "id": "fissio-fuusio", "title": "Fissio ja fuusio", "cols": "c46",
+     "left": [
+       {"p": "**Fissio**: raskas ydin jakautuu kahdeksi keskiraskaaksi ytimeksi.", "f": false},
+       {"p": "**Fuusio**: kaksi kevyttä ydintä yhtyy raskaammaksi ytimeksi."},
+       {"p": "Energiaa **vapautuu**, kun tuotteiden nukleonit ovat **tiukemmin sidottuja** kuin lähtöaineiden."},
+       {"p": "$\\tfrac{E_\\text{B}}{A}$ on sidosenergia nukleonia kohti."}
+     ],
+     "right": [{"fig": "kalvo/binding", "crop": "40 0 520 362", "f": false}]},
+
+    {"type": "pohdi", "id": "rauta", "title": "Entä rauta-56?", "cols": "c46",
+     "left": [
+       {"p": "Miksi rauta-56-ytimen halkaiseminen tai kahden rauta-56-ytimen yhdistäminen ei vapauta energiaa?", "f": false},
+       {"p": "Rauta-56 on kuvaajan **huipulla**: tuotteet ovat kuvaajalla alempana, eli niiden nukleonit ovat heikommin sidottuja."},
+       {"p": "Reaktio vaatii energiaa."}
+     ],
+     "right": [{"fig": "kalvo/binding", "crop": "40 0 520 362", "f": false}]},
+
+    {"type": "tilanne", "id": "uraani", "title": "Uraani-235:n fissio",
+     "left": [
+       {"fig": "kalvo/fissio", "crop": "5 25 590 308", "f": false},
+       {"math": "{}^{1}_{0}\\text{n} + {}^{235}_{92}\\text{U} \\rightarrow {}^{141}_{56}\\text{Ba} + {}^{92}_{36}\\text{Kr} + 3\\,{}^{1}_{0}\\text{n}"},
+       {"p": "Kuva on kaavakuva. Massaluku ja varaus säilyvät: $236 = 141 + 92 + 3$ ja $92 = 56 + 36$."}
+     ],
+     "notes": "Hidas neutroni osuu ytimeen. Uraani-236 venyy ja kuroutuu kahtia. Tämä on yksi jakautumistapa sadoista."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "1000 neutronia, joka sukupolvessa keskimäärin $4\\,\\%$ enemmän kuin edellisessä. Montako 30 sukupolven päästä?", "box": "Ennusta",
+     "left": [
+       {"options": [{"fig": "kalvo/pred-small"}, {"fig": "kalvo/pred-linear"}, {"fig": "kalvo/pred-exp", "right": true}, {"fig": "kalvo/pred-explode"}], "f": false},
+       {"p": "**C:** kasvu kertautuu, $N_{30} = 1000 \\cdot 1{,}04^{30} \\approx {n:k104-g30:2}$."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Testataan simulaatiolla."},
+
+    {"type": "kokeile", "id": "reaktorisimu", "title": "Säätösauvat ja ketjureaktio", "poster": "kalvo/ketju",
+     "notes": "Aseta arvonnaksi sarja 1 ja sauvat $20\\,\\%$ ($k = 1{,}04$): aja sukupolvet $0$–$30$ ($N_{30} = {n:koe2-N-30:4}$). Sitten sauvat $0\\,\\%$, $25\\,\\%$ ja $50\\,\\%$, sukupolvi $20$. Sukupolvessa $20$ mallin arvot ovat $39\\,387$ ($0\\,\\%$), $934$ ($25\\,\\%$) ja $7$ ($50\\,\\%$). Luvut ovat mallin arvoja: kuvassa näkyy enintään $160$ neutronia, viivästyneitä neutroneja ei ole, ja todellinen sukupolvi kestää noin kymmenestuhannesosasekunnin."},
+
+    {"type": "muistiinpano", "id": "ketju", "title": "Ketjureaktio", "cols": "c46",
+     "left": [
+       {"p": "**Kasvukerroin** $k$: kuinka monta seuraavan sukupolven neutronia yksi neutroni keskimäärin tuottaa.", "f": false},
+       {"math": "N_g = N_0 k^g", "main": true},
+       {"p": "$N_0$ ja $N_g$: neutronit sukupolvissa $0$ ja $g$ (keskimäärin, kun $k$ pysyy samana)."},
+       {"p": "$k < 1$: ketju sammuu"},
+       {"p": "$k = 1$: **kriittinen**, fissioita tasaisesti"},
+       {"p": "$k > 1$: kasvu on eksponentiaalista"}
+     ],
+     "right": [{"fig": "kalvo/ketju", "crop": "5 5 590 345", "f": false}]},
+
+    {"type": "tilanne", "id": "reaktori", "title": "Ydinreaktori pidetään kriittisenä", "cols": "c46",
+     "left": [
+       {"p": "**Hidastin** (kevytvesireaktorissa vesi): hidas neutroni jakaa uraani-235:n paljon todennäköisemmin kuin nopea.", "f": false},
+       {"p": "**Säätösauvat** (esim. booria) absorboivat neutroneja: syvemmälle työnnettyinä $k$ pienenee."},
+       {"p": "**Jäähdyte** (sama vesi) kuljettaa lämmön pois."}
+     ],
+     "right": [{"fig": "kalvo/reaktori", "crop": "20 20 560 360", "f": false}],
+     "notes": "Viivästyneet neutronit (noin $0{,}65\\,\\%$) hidastavat muutoksia, joten säätö ehtii. Polttoaineessa uraani-235:tä on noin $3$–$5\\,\\%$, ydinaseissa noin $90\\,\\%$: kevytvesireaktori ei voi räjähtää kuin ydinase."},
+
+    {"type": "muistiinpano", "id": "reaktioenergia", "title": "Reaktioenergia", "cols": "c46",
+     "left": [
+       {"p": "Vapautuva energia saadaan massojen erotuksesta:", "f": false},
+       {"math": "Q = (m_\\text{alku} - m_\\text{loppu})\\,c^2", "main": true, "f": false},
+       {"p": "$m_\\text{alku}$: lähtöaineiden massa, $m_\\text{loppu}$: tuotteiden massa, $c$: valon nopeus."},
+       {"p": "Kun $Q > 0$, energiaa vapautuu."},
+       {"math": "1\\,\\text{u} = 931{,}5\\,\\tfrac{\\text{MeV}}{c^2}"},
+       {"p": "Atomimassat käyvät, kun järjestyslukujen summa säilyy (elektronit kumoutuvat)."}
+     ],
+     "right": [{"fig": "kalvo/balance", "f": false}]},
+
+    {"type": "tilanne", "id": "fuusio", "title": "Fuusio: deuterium ja tritium", "cols": "c64",
+     "left": [{"fig": "kalvo/fuusio", "crop": "10 55 555 270", "f": false}],
+     "right": [
+       {"p": "Positiiviset ytimet **hylkivät** toisiaan: polttoaine on kuumennettava plasmaksi, noin $1{,}5 \\cdot 10^{8}\\,\\text{K}$."},
+       {"p": "Nukleonia kohti vapautuu noin $3{,}5\\,\\text{MeV}$, fissiossa noin $0{,}85\\,\\text{MeV}$."},
+       {"p": "Fuusiovoimalaa **ei vielä ole**."}
+     ],
+     "notes": "ITER-koereaktorin tavoite on $500\\,\\text{MW}$ fuusiotehoa $50\\,\\text{MW}$:n lämmitysteholla. Se ei ole sähköteho: ITER ei tuota sähköä verkkoon."},
+
+    {"type": "esimerkki", "id": "esim", "title": "Fissiossa vapautuva energia", "box": "Esimerkki", "cols": "c64",
+     "left": [
+       {"p": "Uraani-235 kaappaa hitaan neutronin ja jakautuu kuvan reaktiossa. Atomimassat:", "f": false},
+       {"p": "U-235 $235{,}0439282\\,\\text{u}$, Ba-141 $140{,}9144033\\,\\text{u}$,", "f": false},
+       {"p": "Kr-92 $91{,}9261731\\,\\text{u}$, n $1{,}0086649\\,\\text{u}$.", "f": false},
+       {"p": "**a)** Kuinka paljon massa pienenee?", "f": false},
+       {"p": "**b)** Kuinka paljon energiaa vapautuu (MeV)?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/reaction", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: fission energia", "box": "Ratkaisu", "cols": "c64",
+     "left": [
+       {"h": "a) Lähtöaineiden ja tuotteiden massat"},
+       {"math": "\\begin{aligned} m_\\text{alku} &= m_\\text{n} + m_\\text{U} = 236{,}0525931\\,\\text{u} \\\\ m_\\text{loppu} &= m_\\text{Ba} + m_\\text{Kr} + 3m_\\text{n} = 235{,}8665711\\,\\text{u} \\\\ \\Delta m &= m_\\text{alku} - m_\\text{loppu} \\approx {n:ex-dm:4}\\,\\text{u} \\end{aligned}"},
+       {"h": "b) Massaeroa vastaava energia"},
+       {"math": "Q = \\Delta m\\,c^2", "main": true},
+       {"math": "\\begin{aligned} Q &= 0{,}1860220 \\cdot 931{,}5\\,\\tfrac{\\text{MeV}}{c^2} \\cdot c^2 \\\\ &\\approx {n:ex-Q:3}\\,\\text{MeV} \\end{aligned}"},
+       {"answer": "$\\Delta m \\approx {n:ex-dm:4}\\,\\text{u}$ ja $Q \\approx {n:ex-Q:3}\\,\\text{MeV}$"},
+       {"p": "Kun fissiotuotteiden myöhemmät hajoamiset lasketaan mukaan, fissiosta vapautuu keskimäärin noin $200\\,\\text{MeV}$."}
+     ],
+     "right": [{"fig": "kalvo/massat", "crop": "20 5 560 300"}],
+     "notes": "Järkevyys: $0{,}19 \\cdot 900\\,\\text{MeV} \\approx 171\\,\\text{MeV}$. Massa pienenee vain noin $0{,}08\\,\\%$. Nukleonien määrä säilyy ($236$)."},
+
+    {"type": "pohdi", "id": "jalkilampo", "title": "Reaktori pysäytetään. Miksi sitä jäähdytetään yhä?", "cols": "c46",
+     "left": [
+       {"p": "Säätösauvat lasketaan sisään, ja ketjureaktio sammuu.", "f": false},
+       {"p": "Fissiotuotteet **hajoavat edelleen** ja tuottavat **jälkilämpöä**.", "f": "g1"},
+       {"p": "Lyhytikäiset hajoavat ensin, joten jälkilämpö pienenee."}
+     ],
+     "right": [{"fig": "kalvo/decay-heat", "f": "g1"}],
+     "notes": "Prosentit ovat osuuksia aiemmasta lämpötehosta. Fukushimassa 2011 hyökyaalto katkaisi jäähdytyksen, ja jälkilämpö sulatti polttoainetta."},
+
+    {"type": "tilanne", "id": "suomi", "title": "Ydinvoima ja käytetty polttoaine Suomessa", "cols": "c46",
+     "left": [
+       {"p": "**Viisi reaktoria**: Loviisassa kaksi, Olkiluodossa kolme.", "f": false},
+       {"p": "Noin $39\\,\\%$ Suomessa tuotetusta sähköstä (2024)."},
+       {"p": "Plutonium-239:n puoliintumisaika on $24\\,100\\,\\text{a}$: polttoaine on eristettävä satojatuhansia vuosia."},
+       {"p": "**Onkalo**: kuparikapselit on tarkoitus sijoittaa noin $430\\,\\text{m}$:n syvyyteen."}
+     ],
+     "right": [{"fig": "fy8-11/onkalo", "crop": "6 6 584 352", "f": false}],
+     "notes": "Valtioneuvosto myönsi käyttöluvan 22.10.2026. Varsinainen loppusijoitus voi alkaa vasta, kun STUK on tarkastanut laitoksen ja todennut sen käyttövalmiiksi."},
+
+    {"type": "pohdi", "id": "loppu", "title": "Takaisin alkuun: miksi gramma riittää?", "cols": "c46",
+     "left": [
+       {"p": "Kerro parille: mistä energia on peräisin?", "f": false},
+       {"p": "Tuotteiden nukleonit ovat tiukemmin sidottuja: massa pienenee, ja erotusta vastaava energia vapautuu."},
+       {"p": "Grammassa uraani-235:tä on $2{,}56 \\cdot 10^{21}$ ydintä. Jos kaikki fissioituvat ja kustakin vapautuu $200\\,\\text{MeV}$, energiaa saadaan noin ${n:miksi-E-GJ:2}\\,\\text{GJ}$."},
+       {"p": "Palamisessa muuttuvat elektronien sidokset (**eV**), ydinreaktiossa energiat ovat **miljoonia eV** yhtä reaktiota kohti."}
+     ],
+     "right": [{"fig": "kalvo/coal", "f": false}],
+     "notes": "Kivihiilen lämpöarvo noin $29\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, joten sama energia saadaan noin $2{,}8$ tonnista hiiltä."}
+  ]
+}

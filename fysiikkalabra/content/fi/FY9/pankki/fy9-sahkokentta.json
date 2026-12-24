@@ -214,7 +214,7 @@
     "**Kuvasta:** Kohdassa $Q = 4{,}0\\,\\text{nC}$ voima on $F = 119\\,\\mu\\text{N}$.",
     "**Periaate:** Kentän voimakkuus on voima varausta kohti: $E = \\dfrac{F}{Q}$.",
     "**Sijoitus:** $E = \\dfrac{119 \\cdot 10^{-6}\\,\\text{N}}{4{,}0 \\cdot 10^{-9}\\,\\text{C}} = 2{,}98 \\cdot 10^{4}\\,\\text{N/C} = 29{,}8\\,\\text{kN/C}$.",
-    "**Järkevyys:** Toinen piste antaa saman: $91\\,\\mu\\text{N}/3{,}0\\,\\text{nC} \\approx 30\\,\\text{kN/C}$. Pisteet ovat origon kautta kulkevalla suoralla, koska kenttä on joka kohdassa sama."
+    "**Järkevyys:** Toinen piste antaa saman: $91\\,\\mu\\text{N}/3{,}0\\,\\text{nC} \\approx 30\\,\\text{kN/C}$. Pisteet ovat origon kautta kulkevalla suoralla, koska pallo on aina samassa kohdassa ja kenttä siinä pysyy samana."
    ]
   },
   {
@@ -304,14 +304,14 @@
     "fy6-12"
    ],
    "nimi": "Elektronin saama energia",
-   "kysymys": "Elektroni kiihtyy levosta $250\\,\\text{V}$:n jännitteen läpi. Laske sähkökentän tekemä työ joulea.",
+   "kysymys": "Elektroni kiihtyy levosta $250\\,\\text{V}$:n jännitteen läpi. Laske sähkökentän tekemä työ jouleina.",
    "answer": 4.005e-17,
    "unit": "J",
    "tolerance": 0.02,
    "mistakes": [
     {
      "value": 250.0,
-     "feedback": "Ilmoitit energian elektronivoltteina. Muuta joulea: $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$, joten $250\\,\\text{eV} = 4{,}0 \\cdot 10^{-17}\\,\\text{J}$."
+     "feedback": "Ilmoitit energian elektronivoltteina. Muuta jouleiksi: $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$, joten $250\\,\\text{eV} = 4{,}0 \\cdot 10^{-17}\\,\\text{J}$."
     },
     {
      "value": 6.408e-22,
@@ -450,7 +450,7 @@
     },
     {
      "text": "Kapasitanssi putoaa neljäsosaan.",
-     "feedback": "Neliö kuuluu Coulombin lakiin eikä kondensaattorin kaavaan. Kapasitanssi on verrannollinen luvun $\\dfrac{1}{d}$, ei luvun $\\dfrac{1}{d^2}$, kanssa."
+     "feedback": "Neliö kuuluu Coulombin lakiin eikä kondensaattorin kaavaan. Kapasitanssi on verrannollinen lukuun $\\dfrac{1}{d}$, ei lukuun $\\dfrac{1}{d^2}$."
     },
     {
      "text": "Kapasitanssi puolittuu.",
@@ -732,7 +732,7 @@
     "fy6-13"
    ],
    "nimi": "Eristeellinen levykondensaattori",
-   "kysymys": "Levykondensaattorin levyt ovat neliöitä, joiden sivu on $20\\,\\text{cm}$. Levyjen väli on $0{,}50\\,\\text{mm}$, ja väliä täyttää eriste, jonka suhteellinen permittiivisyys on $3{,}0$. Kondensaattori kytketään $12\\,\\text{V}$:n jännitelähteeseen. Laske kondensaattorin varaus nanocoulombeina.",
+   "kysymys": "Levykondensaattorin levyt ovat neliöitä, joiden sivu on $20\\,\\text{cm}$. Levyjen väli on $0{,}50\\,\\text{mm}$, ja välin täyttää eriste, jonka suhteellinen permittiivisyys on $3{,}0$. Kondensaattori kytketään $12\\,\\text{V}$:n jännitelähteeseen. Laske kondensaattorin varaus nanocoulombeina.",
    "answer": 25.5,
    "unit": "nC",
    "tolerance": 0.02,
@@ -855,7 +855,7 @@
     "**Kuvasta:** Etäisyydellä $2{,}0\\,\\text{m}$ potentiaali on $V_1 = 600\\,\\text{V}$ ja etäisyydellä $3{,}0\\,\\text{m}$ se on $V_2 = 400\\,\\text{V}$.",
     "**Periaate ja ratkaisu symbolisesti:** Kehon yli vaikuttaa askeljännite $U = V_1 - V_2$. Ohmin lain mukaan virta on $I = \\dfrac{U}{R} = \\dfrac{V_1 - V_2}{R}$.",
     "**Sijoitus:** $U = 600\\,\\text{V} - 400\\,\\text{V} = 200\\,\\text{V}$ ja $I = \\dfrac{200\\,\\text{V}}{4000\\,\\Omega} = 0{,}050\\,\\text{A} = 50\\,\\text{mA}$.",
-    "**Järkevyys:** $50\\,\\text{mA}$ on vaarallisen suuri virta. Siksi pudonnutta johtoa lähestytään pienin askelin tai hypyin jalat yhdessä."
+    "**Järkevyys:** $50\\,\\text{mA}$ on vaarallisen suuri virta. Siksi pudonneen johdon luota poistutaan pienin askelin tai tasajalkaa hyppien, jalat yhdessä."
    ]
   },
   {

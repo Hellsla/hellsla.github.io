@@ -38,6 +38,7 @@
   },
   {
    "id": "fy4-16-L1-05",
+   "figure": "fy4-16/ex-pulkka",
    "level": 1,
    "text": "Pulkka liukuu suoraa rinnettä alas tasaisella nopeudella. Pulkan ja lumen välinen liukukitkakerroin on $0{,}15$, ja ilmanvastus jätetään huomiotta. Kuinka suuri on rinteen kaltevuuskulma?",
    "answer": 8.530766,
@@ -126,7 +127,7 @@
    "text": "Opiskelija, jonka massa on $60{,}0\\,\\text{kg}$, seisoo hississä kylpyhuonevaa'alla. Vaaka mittaa tukivoiman ja näyttää sen kilogrammoina eli jakaa sen luvulla $9{,}81\\,\\text{m/s}^2$. Hetken ajan vaaka näyttää $66{,}5\\,\\text{kg}$. Kuinka suuri on hissin kiihtyvyys tällä hetkellä, ja mihin suuntaan se osoittaa?",
    "answer": 1.06275,
    "unit": "m/s²",
-   "tolerance": 0.02,
+   "tolerance": 0.04,
    "fbd": "equations"
   },
   {
@@ -367,7 +368,11 @@
    "figure": "fy4-16/hissi-kuvaaja",
    "answer": 0.6433,
    "unit": "m/s²",
-   "tolerance": 0.02
+   "tolerance": 0.03,
+   "mistakes": [
+    {"value": 9.167, "feedback": "Jaoit tukivoiman massalla. Ihmiseen vaikuttaa myös paino: laske kokonaisvoima ensin."},
+    {"value": 38.6, "feedback": "Tämä on kokonaisvoima. Kysyttiin kiihtyvyyttä: mikä laki yhdistää ne?"}
+   ]
   }
  ],
  "level3": [
@@ -388,7 +393,12 @@
    "unit": "m/s",
    "tolerance": 0.05,
    "figure": "fy4-16/ex-hissi",
-   "fbd": "equations"
+   "fbd": "equations",
+   "mistakes": [
+    {"value": 1.143, "feedback": "Tämä on kiihtyvyys. Kysyttiin nopeutta: kuinka kauan hissi kiihtyy?"},
+    {"value": 3.43, "feedback": "Aika on kiihdytysvaiheen kesto eli sen loppu- ja alkuhetken erotus, ei hetki kuvaajan aika-akselilla."},
+    {"value": 17.33, "feedback": "Kiihtyvyyden saat kokonaisvoimasta. Muista, että ihmiseen vaikuttaa myös paino."}
+   ]
   },
   {
    "id": "fy4-16-L3-03",
@@ -442,7 +452,7 @@
    ],
    "answer": 2.205,
    "unit": "kN",
-   "tolerance": 0.03,
+   "tolerance": 0.02,
    "fbd": "equations",
    "data": {
     "caption": "Hyppääjän nopeus varjon avautumisen jälkeen",

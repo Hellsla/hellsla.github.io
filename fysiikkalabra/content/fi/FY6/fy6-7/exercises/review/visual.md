@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 36f984784ed31ab1
+CONTENT-HASH: c501f427722897d0
 
 ## Blocking
-(none)
+-
 
 ## Polish
-(none)
+- [Minor] for science: fy6-7-L1-03 Periaate no longer says that 230 V is the effective (tehollinen) value: 'Verkkojännite 230 V on vaihtojännitettä' — check the omission is intended.
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-7-1.png (390 px): all 8 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
-- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
-- Standard page captures not opened or regenerated: the hints do not show in them.
+- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-7.html: L1-03, L1-06, L1-08. Contact sheets not reopened. Full lesson captures were refreshed with screenshot.py --no-build first.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 5 · accessibility 4
+illustrations · typography · Finnish · accessibility: 4 · 5 · 4 · 5

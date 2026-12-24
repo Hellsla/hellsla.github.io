@@ -2,8 +2,8 @@
 
 > **Miksi** laboratorio pystyy erottamaan muinaisen puunpalan hiili-14-atomit tavallisista hiiliatomeista? Atomit käyttäytyvät kemiallisesti samoin, ja hiili-14-atomeja on vain noin yksi biljoonasta.
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: radiohiililaboratorio. Pöydällä on vanha puunpala näytteenä. Näytteen hiili-ioneista syntyy säde. Säde kulkee tyhjiöputkessa suuren sähkömagneetin napojen välistä ja kaartuu. Säde jakautuu kahdeksi säteeksi, jotka osuvat ilmaisimen kahteen eri kohtaan. Näytöllä näkyy kaksi eri korkuista piikkiä." class="fig-hero" style="max-width:100%;font-size:24px">
-  <defs><linearGradient id="fy72h-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef5f9"/><stop offset="1" stop-color="#e3dccb"/></linearGradient><linearGradient id="fy72h-coil172" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8622d"/><stop offset="1" stop-color="#8a5f22"/></linearGradient><linearGradient id="fy72h-coil360" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8622d"/><stop offset="1" stop-color="#8a5f22"/></linearGradient></defs>
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: radiohiililaboratorio. Pöydällä on vanha puunpala näytteenä. Näytteen hiili-ioneista syntyy säde. Säde kulkee tyhjiöputkessa suuren sähkömagneetin navan editse ja kaartuu kentässä. Säde jakautuu kahdeksi säteeksi, jotka osuvat ilmaisimen kahteen eri kohtaan. Näytöllä näkyy kaksi eri korkuista piikkiä." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy72h-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef5f9"/><stop offset="1" stop-color="#e3dccb"/></linearGradient><linearGradient id="fy72h-coil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8622d"/><stop offset="1" stop-color="#8a5f22"/></linearGradient></defs>
   <rect x="0" y="0" width="1200" height="600" fill="#f6f1e6"/>
   <rect x="0" y="0" width="1200" height="470" fill="url(#fy72h-wall)"/>
   <line x1="0" y1="0" x2="0" y2="470" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
@@ -28,39 +28,16 @@
   <circle cx="265" cy="312" r="22" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
   <rect x="330" y="290" width="180" height="44" rx="6" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
   <path d="M265,312 H500" fill="none" stroke="#7048e8" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
-  <rect x="500" y="118" width="300" height="352" rx="10" fill="#8a96a3" stroke="#1f2933" stroke-width="3"/>
-  <rect x="510" y="128" width="280" height="42" rx="6" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
-  <rect x="510" y="426" width="280" height="34" rx="6" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
-  <rect x="520" y="172" width="260" height="90" rx="10" fill="url(#fy72h-coil172)" stroke="#1f2933" stroke-width="3"/>
-  <line x1="538" y1="176" x2="538" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="560" y1="176" x2="560" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="582" y1="176" x2="582" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="604" y1="176" x2="604" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="626" y1="176" x2="626" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="648" y1="176" x2="648" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="670" y1="176" x2="670" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="692" y1="176" x2="692" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="714" y1="176" x2="714" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="736" y1="176" x2="736" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="758" y1="176" x2="758" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <rect x="520" y="360" width="260" height="62" rx="10" fill="url(#fy72h-coil360)" stroke="#1f2933" stroke-width="3"/>
-  <line x1="538" y1="364" x2="538" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="560" y1="364" x2="560" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="582" y1="364" x2="582" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="604" y1="364" x2="604" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="626" y1="364" x2="626" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="648" y1="364" x2="648" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="670" y1="364" x2="670" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="692" y1="364" x2="692" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="714" y1="364" x2="714" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="736" y1="364" x2="736" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="758" y1="364" x2="758" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <rect x="510" y="266" width="280" height="92" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
-  <path d="M500,312 C600,312 700,306 770,282" fill="none" stroke="#ffffff" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M500,312 C600,312 700,306 770,282" fill="none" stroke="#7048e8" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
-  <path d="M800,266 C840,238 872,192 902,134" fill="none" stroke="#eef5f9" stroke-width="44" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M772,281 C835,246 870,192 902,134" fill="none" stroke="#7048e8" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M772,285 C845,262 900,238 942,216" fill="none" stroke="#7048e8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.8"/>
+  <rect x="590" y="410" width="100" height="60" fill="#8a96a3" stroke="#1f2933" stroke-width="3"/>
+  <rect x="456" y="124" width="368" height="300" rx="70" fill="url(#fy72h-coil)" stroke="#1f2933" stroke-width="3"/>
+  <rect x="468" y="136" width="344" height="276" rx="58" fill="none" stroke="#8a5f22" stroke-width="2"/>
+  <rect x="480" y="148" width="320" height="252" rx="46" fill="none" stroke="#8a5f22" stroke-width="2"/>
+  <rect x="500" y="164" width="280" height="220" rx="34" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <path d="M500,312 A482,482 0 0 0 780,222 L904,134" fill="none" stroke="#eef5f9" stroke-width="38" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M500,312 A921,921 0 0 0 780,268 L944,216" fill="none" stroke="#eef5f9" stroke-width="38" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M500,312 A482,482 0 0 0 780,222 L904,134" fill="none" stroke="#7048e8" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M500,312 A921,921 0 0 0 780,268 L944,216" fill="none" stroke="#7048e8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M490,312 H502" fill="none" stroke="#7048e8" stroke-width="14" stroke-linejoin="round" stroke-opacity="0.85"/>
   <rect x="958" y="290" width="24" height="180" rx="4" fill="#8a96a3" stroke="#1f2933" stroke-width="3"/>
   <path d="M870,110 L966,80 L1030,280 L934,310 Z" fill="#8a96a3" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
   <circle cx="904" cy="134" r="40" fill="#ffc078"/>
@@ -76,7 +53,7 @@
 ## Ydinajatus
 
 ### Sähkökenttä kiihdyttää
-Luvussa *Homogeeninen sähkökenttä* opittiin, että sähkökentässä varattuun hiukkaseen vaikuttaa sähköinen voima $\overline{F}_\text{s} = q\overline{E}$. Tässä $q$ on hiukkasen varaus etumerkkeineen eli joko positiivinen tai negatiivinen. Positiivisessa hiukkasessa voima osoittaa kentän $\overline{E}$ suuntaan. Negatiivisessa hiukkasessa voima osoittaa vastakkaiseen suuntaan. Voiman suuruus riippuu vain varauksen suuruudesta $|q|$, ei etumerkistä. Kun hiukkanen kulkee kiihdyttävän jännitteen $U$ yli, kenttä tekee siihen työn $W = |q|U$ (luku *Potentiaalienergia ja potentiaali sähkökentässä*). Työ kasvattaa hiukkasen liike-energiaa. Levosta lähtevälle hiukkaselle pätee siis
+Luvussa *Homogeeninen sähkökenttä* opittiin, että sähkökentässä varattuun hiukkaseen vaikuttaa sähköinen voima $\overline{F}_\text{s} = q\overline{E}$. Tässä $q$ on hiukkasen varaus etumerkkeineen eli joko positiivinen tai negatiivinen. Positiivisessa hiukkasessa voima osoittaa kentän $\overline{E}$ suuntaan. Negatiivisessa hiukkasessa voima osoittaa vastakkaiseen suuntaan. Voiman suuruus riippuu varauksen suuruudesta $|q|$ ja kentän voimakkuudesta, ei varauksen etumerkistä. Kun hiukkanen kulkee kiihdyttävän jännitteen $U$ yli, kenttä tekee siihen työn $W = |q|U$ (luku *Potentiaalienergia ja potentiaali sähkökentässä*). Työ kasvattaa hiukkasen liike-energiaa. Levosta lähtevälle hiukkaselle pätee siis
 ```latex
 \begin{aligned}
 F_\text{s} &= |q|E \\
@@ -107,7 +84,7 @@ Voiman suunnan positiiviselle varaukselle antaa **oikean käden sääntö**. Oje
   <foreignObject x="16" y="9.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}\ \text{paperiin}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy7/aurora-levi.webp" alt="Leveä vihreä revontulivyö tähtitaivaalla Levi-tunturin yllä. Alhaalla on kivinen tunturin rinne ja muutama mänty."><figcaption>Revontulet Levi-tunturin yllä Kittilässä. Auringosta tulee varattuja hiukkasia. Ne kiertävät Maan magneettikentän kenttäviivojen ympäri ja kulkevat niitä pitkin napa-alueille. Ylhäällä ilmakehässä ne törmäävät atomeihin, ja atomit lähettävät valoa.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/aurora-levi.webp" alt="Leveä vihreä revontulivyö tähtitaivaalla Levi-tunturin yllä. Alhaalla on kivinen tunturin rinne ja muutama mänty."><figcaption>Revontulet Levi-tunturin yllä Kittilässä. Auringosta tulee varattuja hiukkasia. Ne kiertävät Maan magneettikentän kenttäviivojen ympäri ja kulkevat niitä pitkin napa-alueille. Ylhäällä ilmakehässä ne törmäävät happiatomeihin ja typpimolekyyleihin, ja atomit ja molekyylit lähettävät valoa.</figcaption></figure>
 
 ### Voima ei muuta vauhtia: rata on ympyrä
 Magneettinen voima on joka hetki kohtisuorassa nopeutta vastaan. Siksi se ei tee työtä. Hiukkasen liike-energia ja vauhti pysyvät samoina. Vain liikkeen suunta muuttuu.
@@ -125,7 +102,7 @@ Esimerkki: protoni lentää vauhdilla $1{,}0 \cdot 10^{6}\,\text{m/s}$ kohtisuor
   <foreignObject x="414" y="321.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{myötäpäivään}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy7/electron-beam-circle.webp" alt="Pimeässä lasipallossa näkyy sinivihreä ympyrä. Se on elektronisuihku. Pallon poikki kulkee mitta-asteikko."><figcaption>Elektronisuihku kulkee ympyrää lasipallossa. Pallossa on vähän heliumkaasua. Käämit tekevät magneettikentän, joka on kohtisuorassa suihkua vastaan. Elektronit törmäävät kaasun atomeihin, ja atomit hehkuvat. Siksi rata näkyy.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/electron-beam-circle.webp" alt="Pimeässä lasipallossa näkyy sinivihreä ympyrä. Se on elektronisuihku. Pallon poikki kulkee mitta-asteikko. Alhaalla on elektronitykki."><figcaption>Elektronisuihku kulkee ympyrää lasipallossa. Pallossa on vähän heliumkaasua. Käämit tekevät magneettikentän, joka on kohtisuorassa suihkua vastaan. Elektronit törmäävät kaasun atomeihin, ja atomit hehkuvat. Siksi rata näkyy.</figcaption></figure>
 
 ```pysahdy
 Varattu hiukkanen kiertää magneettikentässä ympyrää. Voima vaikuttaa koko ajan, mutta hiukkasen vauhti ei muutu. Miksi?
@@ -147,7 +124,7 @@ Oletetaan, että hiukkanen liikkuu kohtisuorassa homogeenista magneettikenttää
 r &= \frac{m v}{|q| B}
 \end{aligned}
 ```
-missä $r$ on ympyräradan säde (m) ja $m$ on hiukkasen massa (kg). Säde on suoraan verrannollinen hiukkasen massaan ja vauhtiin. Säde on kääntäen verrannollinen varaukseen ja kenttään. Raskas tai nopea hiukkanen kaartuu loivasti. Voimakas kenttä taivuttaa radan tiukalle. Kaava pätee, kun vauhti on pieni valon nopeuteen verrattuna.
+missä $r$ on ympyräradan säde (m) ja $m$ on hiukkasen massa (kg). Säde on suoraan verrannollinen hiukkasen massaan ja vauhtiin. Säde on kääntäen verrannollinen varaukseen ja kenttään. Raskas tai nopea hiukkanen kaartuu loivasti. Voimakas kenttä taivuttaa radan tiukalle. Kaava pätee, kun vauhti on pieni valon nopeuteen verrattuna. Kierrosaika on radan pituus jaettuna vauhdilla.
 
 Alla oleva kuvaaja näyttää säteen $r$. Simulaation ilmaisimella osumakohdan etäisyys raosta on halkaisija $d = 2r$.
 
@@ -219,7 +196,7 @@ Massaspektrometri on laite, joka mittaa ionien massoja. Ioni on varattu atomi ta
 ```latex
 m = \frac{|q| B_2 r}{v}
 ```
-Samalla vauhdilla ja varauksella radan säde on suoraan verrannollinen massaan. Raskaammat ionit osuvat siis kauemmas. Näin voidaan erottaa saman alkuaineen isotoopit. Isotoopit ovat saman alkuaineen atomeja, jotka eroavat toisistaan vain massaltaan. Radiohiiliajoituksessa hiili-14-ionit erotetaan hiili-12-ioneista ja lasketaan erikseen. Massaspektrometrillä tunnistetaan myös esimerkiksi dopingaineita ja ympäristömyrkkyjä.
+Samalla vauhdilla ja varauksella radan säde on suoraan verrannollinen massaan. Raskaammat ionit osuvat siis kauemmas. Näin voidaan erottaa saman alkuaineen isotoopit. Isotoopit ovat saman alkuaineen atomeja, joiden ytimissä on eri määrä neutroneja. Siksi niiden massat ovat erilaiset. Radiohiiliajoituksessa hiili-14-ionit erotetaan hiili-12-ioneista ja lasketaan erikseen. Massaspektrometrillä tunnistetaan myös esimerkiksi dopingaineita ja ympäristömyrkkyjä.
 
 <svg data-fig="spectrometer" viewBox="0 0 600 410" role="img" aria-label="Periaatekuva, ei mittakaavassa: massaspektrometri. Vasemmalla on ionilähde. Ionit kulkevat ensin nopeusvalitsimen läpi. Levyjen välillä sähkökenttä osoittaa ylöspäin ja magneettikenttä osoittaa paperista ulos. Suoraan kulkevaan ioniin vaikuttavat yhtä suuret ja vastakkaiset voimat: sähköinen voima ylöspäin ja magneettinen voima alaspäin. Raon jälkeen ionit kaartuvat toisessa magneettikentässä puoliympyrän ja osuvat ilmaisimeen. Raskaampien ionien puoliympyrä on suurempi, joten ne osuvat kauemmas raosta. Osumakohdan etäisyys raosta on radan halkaisija 2r." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-2-spectrometer.webp" x="0" y="0" width="600" height="415" preserveAspectRatio="none"/>
@@ -237,11 +214,67 @@ Samalla vauhdilla ja varauksella radan säde on suoraan verrannollinen massaan. 
 </svg>
 
 ## Hiukkaskiihdytin
-Hiukkaskiihdytin on laite, joka antaa hiukkasille hyvin suuren vauhdin. Siinä tarvitaan molempia kenttiä. Magneettinen voima ei tee työtä, joten vain sähkökenttä voi kasvattaa hiukkasen energiaa. Aina kun hiukkanen kulkee kiihdytysvälin jännitteen $U$ yli, sen liike-energia kasvaa $|q|U$:n verran. Magneetit taas taivuttavat ja kohdistavat hiukkassuihkua.
+Hiukkaskiihdytin on laite, joka antaa hiukkasille hyvin suuren energian. Siinä tarvitaan molempia kenttiä. Magneettinen voima ei tee työtä, joten vain sähkökenttä voi kasvattaa hiukkasen energiaa. Aina kun hiukkanen kulkee kiihdytysvälin jännitteen $U$ yli, sen liike-energia kasvaa $|q|U$:n verran. Magneetit taas taivuttavat ja kohdistavat hiukkassuihkua.
 
 <figure class="unit-photo"><img src="pics/fy7/berkeley-cyclotron.webp" alt="Mustavalkoinen kuva vuodelta 1939. Kaksi miestä seisoo suuren syklotronin vieressä. Keskellä on iso sähkömagneetti."><figcaption>Syklotroni Berkeleyssä vuonna 1939. Suuri sähkömagneetti kääntää hiukkaset kierreradalle, jonka säde kasvaa vauhdin mukana. Kenttä pysyy samana. Sähkökenttä kiihdyttää hiukkasia kahdesti kierroksella.</figcaption></figure>
 
-Rengaskiihdyttimessä sama hiukkanen kulkee saman kiihdytysvälin läpi yhä uudelleen. Kun vauhti kasvaa, magneettikenttää vahvistetaan. Silloin radan säde $r = mv : (|q|B)$ pysyy samana ja hiukkaset pysyvät renkaassa.
+Syklotronissa hiukkanen kiertää magneettikentässä kahden D-elektrodin sisällä. Raon sähkökenttä kiihdyttää hiukkasta kaksi kertaa kierroksen aikana.
+
+<svg data-fig="syklotroni" viewBox="0 0 600 620" role="img" aria-label="Periaatekuva ylhäältä, ei mittakaavassa. Kuvassa on kaksi puoliympyrän muotoista D-elektrodia, ja niiden välissä on rako. Magneettikenttä osoittaa paperista ulos. Positiivinen hiukkanen lähtee raon vasemmasta reunasta läheltä keskustaa. Se kiertää myötäpäivään puoliympyrä kerrallaan: oikeassa D:ssä ylhäältä alas ja vasemmassa alhaalta ylös. Aina kun hiukkanen ylittää raon, sähkökenttä kasvattaa sen vauhtia. Siksi puoliympyrän säde kasvaa. Raon sähkökentän suunta vaihtuu puolen kierroksen välein. Kuvassa kenttä osoittaa oikealle." style="max-width:100%;font-size:24px">
+  <path d="M320,104 A196,196 0 0 1 320,496 Z" fill="#eef0f2" stroke="#6c757d" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M280,104 A196,196 0 0 0 280,496 Z" fill="#eef0f2" stroke="#6c757d" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="140" cy="220" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="140" cy="220" r="3" fill="#6b7480"/>
+  <circle cx="140" cy="340" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="140" cy="340" r="3" fill="#6b7480"/>
+  <circle cx="220" cy="220" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="220" cy="220" r="3" fill="#6b7480"/>
+  <circle cx="220" cy="340" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="220" cy="340" r="3" fill="#6b7480"/>
+  <circle cx="220" cy="420" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="220" cy="420" r="3" fill="#6b7480"/>
+  <circle cx="380" cy="220" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="380" cy="220" r="3" fill="#6b7480"/>
+  <circle cx="380" cy="340" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="380" cy="340" r="3" fill="#6b7480"/>
+  <circle cx="380" cy="420" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="380" cy="420" r="3" fill="#6b7480"/>
+  <circle cx="460" cy="220" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="460" cy="220" r="3" fill="#6b7480"/>
+  <circle cx="460" cy="340" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="460" cy="340" r="3" fill="#6b7480"/>
+  <line x1="282" y1="140" x2="306" y2="140" stroke="#7048e8" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M318,140 L305,146 L305,134 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <line x1="282" y1="460" x2="306" y2="460" stroke="#7048e8" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M318,460 L305,466 L305,454 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M280,267 L320,267 A50.0,50.0 0 0 1 320,367 L280,367 A70.7,70.7 0 0 1 280,225.5 L320,225.5 A86.6,86.6 0 0 1 320,399 L280,399 A100.0,100.0 0 0 1 280,199 L320,199 A111.8,111.8 0 0 1 320,422.5 L280,422.5 A122.5,122.5 0 0 1 280,177.5 L320,177.5" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M323,177.5 L301,186.5 L301,168.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M370,329 L360.5,305 L379.5,305 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M406.5,324.5 L397,300.5 L416,300.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M432,322.5 L422,298.5 L441.5,298.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M209.5,284.5 L219,308.5 L199.5,308.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M180,287 L189.5,311 L170.5,311 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M157.5,288 L167,312 L148,312 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="280" cy="267" r="10" fill="#c92a2a" stroke="#1f2933" stroke-width="2"/>
+  <line x1="275" y1="267" x2="285" y2="267" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="280" y1="262" x2="280" y2="272" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="220" y1="486.5" x2="220" y2="550" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="380" y1="486.5" x2="380" y2="550" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="220" y1="550" x2="274" y2="550" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="326" y1="550" x2="380" y2="550" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="300" cy="550" r="26" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <path d="M285,550 q8,-16 15,0 t15,0" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="215" y="585.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{vaihtojännite}$</div></foreignObject>
+  <foreignObject x="157" y="15.5" width="286" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$\overline{E}\ \text{raossa vaihtaa suuntaa}$</div></foreignObject>
+  <line x1="300" y1="46" x2="300" y2="132" stroke="#7048e8" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="31.5" y="57.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{D-elektrodi}$</div></foreignObject>
+  <circle cx="470" cy="72" r="9" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="470" cy="72" r="3.5" fill="#6b7480"/>
+  <foreignObject x="486" y="57.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\overline{B}\ \text{ulos}$</div></foreignObject>
+  <foreignObject x="229" y="282.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$q > 0$</div></foreignObject>
+</svg>
+
+Rengaskiihdyttimessä sama hiukkanen kulkee saman kiihdytysvälin läpi yhä uudelleen. Kun vauhti kasvaa, magneettikenttää vahvistetaan. Silloin radan säde $r = mv : (|q|B)$ pysyy samana ja hiukkaset pysyvät renkaassa. Syklotronissa sen sijaan kenttä on vakio ja säde kasvaa.
 
 Euroopan hiukkasfysiikan tutkimuskeskus CERN on rakentanut LHC-kiihdyttimen. Sen rengas on $26{,}7\,\text{km}$ pitkä. Renkaassa on $1232$ suprajohtavaa taivutusmagneettia. Ne tuottavat enimmillään noin $8{,}3\,\text{T}$:n kentän. Protonien energia on vuodesta 2022 ollut $6{,}8\,\text{TeV}$. Se on noin $1{,}1 \cdot 10^{-6}\,\text{J}$ yhtä protonia kohti (CERN 2017, *LHC the guide*; CERN 2022).
 
@@ -302,7 +335,7 @@ Atomimassayksiköissä $m = 3{,}324 \cdot 10^{-26}\,\text{kg} : (1{,}661 \cdot 1
 Neonissa on myös isotooppi neon-22. Sen ionit osuisivat $27{,}4\,\text{cm}$:n päähän eli noin $2{,}5\,\text{cm}$ kauemmas, sillä samalla vauhdilla säde kasvaa massan mukana. Vauhti $3{,}00 \cdot 10^{5}\,\text{m/s}$ on noin $0{,}1\,\%$ valon nopeudesta. Siksi kaava $r = mv : (|q|B)$ pätee hyvin.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että magneettikenttä vetää varattua hiukkasta kentän suuntaan tai napaa kohti, kuten magneetti vetää rautanaulaa. Moni ajattelee myös, että kenttä kiihdyttää hiukkasta. Näin ei ole. Magneettinen voima on aina kohtisuorassa sekä nopeutta että kenttää vastaan. Siksi se ei tee työtä eikä muuta hiukkasen vauhtia. Se vain kääntää liikkeen suuntaa. Hiukkasen vauhtia voi kasvattaa vain sähkökenttä. Siksi kiihdyttimissä on sekä sähkökenttiä että magneetteja.
+Moni ajattelee, että magneettikenttä vetää varattua hiukkasta kentän suuntaan tai napaa kohti, kuten magneetti vetää rautanaulaa. Moni ajattelee myös, että kenttä kasvattaa hiukkasen vauhtia. Näin ei ole. Magneettinen voima on aina kohtisuorassa sekä nopeutta että kenttää vastaan. Siksi se ei tee työtä eikä muuta hiukkasen vauhtia. Se vain kääntää liikkeen suuntaa. Hiukkasen vauhtia voi kasvattaa vain sähkökenttä. Siksi kiihdyttimissä on sekä sähkökenttiä että magneetteja.
 
 Toinen virhe on unohtaa varauksen merkki. Oikean käden sääntö antaa voiman suunnan positiiviselle varaukselle. Negatiiviseen varaukseen voima vaikuttaa vastakkaiseen suuntaan. Elektroni lentää samalla vauhdilla samaan kenttään kuin protoni. Se kaartuu vastakkaiseen suuntaan. Sen radan säde on noin $1840$ kertaa pienempi, koska sen massa on niin paljon pienempi.
 
@@ -310,5 +343,5 @@ Toinen virhe on unohtaa varauksen merkki. Oikean käden sääntö antaa voiman s
 - Sähkökenttä kiihdyttää varattua hiukkasta. Voima on $\overline{F}_\text{s} = q\overline{E}$, ja sen suuruus on $F_\text{s} = |q|E$. Tässä $q$ on varaus etumerkkeineen. Kun levosta lähtenyt hiukkanen kulkee kiihdyttävän jännitteen $U$ yli, se saa liike-energian $E_\text{k} = |q|U$.
 - Magneettinen voima $F_\text{m} = |q|vB \sin\alpha$ vaikuttaa vain liikkuvaan varaukseen. Se on kohtisuorassa sekä nopeutta että kenttää vastaan. Positiivisen varauksen voiman suunta saadaan oikean käden säännöllä. Negatiivisella varauksella suunta on vastakkainen.
 - Magneettinen voima ei muuta vauhtia. Hiukkanen, joka liikkuu kohtisuorassa homogeenista kenttää vastaan, kiertää ympyrää. Ympyrän säde on $r = mv : (|q|B)$.
-- Nopeusvalitsimesta pääsee suoraan läpi vain vauhti $v = E : B$. Massaspektrometri erottaa ionit massan mukaan, koska säde on verrannollinen massaan.
+- Nopeusvalitsimesta pääsee suoraan läpi vain vauhti $v = E : B$. Massaspektrometri erottaa samalla vauhdilla liikkuvat, yhtä suuren varauksen ionit massan mukaan, koska säde on verrannollinen massaan.
 - Hiukkaskiihdyttimessä sähkökentät kasvattavat hiukkasten energiaa. Magneetit ohjaavat hiukkasten rataa.

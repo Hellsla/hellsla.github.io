@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "The price of electricity",
+ "variantit": {
+  "kuukausi": {
+   "tilanne": "A device has a power of ${{P}}\\,\\text{kW}$ and is on for ${{t}}\\,\\text{h}$ a day. The price of electricity is ${{c}}\\,\\text{snt/kWh}$ (cents per kilowatt hour).",
+   "kysymys": "How much does the electricity for $30$ days cost? Answer in euros.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{kW}$, $t={{t}}\\,\\text{h}$ a day and the price ${{c}}\\,\\text{snt/kWh}$. Asked: the cost for $30$ days.",
+    "**Principle.** The cost comes from the energy, and energy is power times time.",
+    "**Formula.** $W=Pt$, and the cost is $W$ times the price of a kilowatt hour.",
+    "**Conversion.** Count the hours for the whole time: $30\\cdot {{t}}\\,\\text{h}$. Then $100\\,\\text{snt}=1\\,\\text{€}$.",
+    "**Substitution.** $W={{P}}\\,\\text{kW}\\cdot 30\\cdot {{t}}\\,\\text{h}$, and the cost is $W\\cdot {{c}}\\,\\text{snt/kWh}$.",
+    "**Answer.** The cost is ${{a}}\\,\\text{€}$. The answer is given to three significant figures.",
+    "**Check.** A higher power, a longer use or a higher price gives a larger cost."
+   ]
+  },
+  "vuosikulutus": {
+   "tilanne": "A device uses ${{W}}\\,\\text{kWh}$ of electrical energy in a year. The price of electricity is ${{c}}\\,\\text{snt/kWh}$ (cents per kilowatt hour).",
+   "kysymys": "How much does a year of this electricity cost? Answer in euros.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $W={{W}}\\,\\text{kWh}$ and the price ${{c}}\\,\\text{snt/kWh}$. Asked: the cost of a year.",
+    "**Principle.** Electricity is charged by the energy used.",
+    "**Formula.** The cost is $W$ times the price of a kilowatt hour.",
+    "**Conversion.** $100\\,\\text{snt}=1\\,\\text{€}$.",
+    "**Substitution.** The cost is ${{W}}\\,\\text{kWh}\\cdot {{c}}\\,\\text{snt/kWh}$.",
+    "**Answer.** The cost is ${{a}}\\,\\text{€}$. The answer is given to three significant figures.",
+    "**Check.** The kilowatt hours cancel and money is left."
+   ]
+  }
+ },
+ "virheet": {
+  "kuukausi-vuorokausi": "You calculated only one day. The question asks for $30$ days.",
+  "kuukausi-sentit": "The result is in cents. Convert it to euros: $100\\,\\text{snt}=1\\,\\text{€}$.",
+  "vuosikulutus-sentit": "The result is in cents. Convert it to euros: $100\\,\\text{snt}=1\\,\\text{€}$.",
+  "vuosikulutus-jako": "The energy was divided by the price. Multiply the energy by the price of a kilowatt hour."
+ }
+}

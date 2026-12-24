@@ -17,8 +17,8 @@ def hero():
     the gaps grow 1 : 3 : 5 : 7 and its velocity arrow grows by the same amount each step."""
     f = H.hero("fy42-hero", "Kuvitus: kevyen liikenteen silta joen yllä kesäpäivänä. Sillan keskellä nuori pudottaa kiven kaiteen yli, "
                "ja rannalla ystävä kuvaa putoamista puhelimella. Kivi on piirretty viiteen kohtaan yhtä pitkin aikavälein: "
-               "välit kasvavat alaspäin suhteessa 1 : 3 : 5 : 7, ja kiven vieressä oleva sininen nopeusnuoli pitenee joka "
-               "kerta yhtä paljon. Oikealla oleva mittatikku näyttää viisi korkeutta: sen vuorotellen sävytetyt osat ovat kiven kulkemat matkat, ja ne kasvavat 1 : 3 : 5 : 7. Alimmassa kohdassa kivi osuu veteen ja vesi roiskuu. Mittakaava ei ole tarkka, välien suhteet ovat.")
+               "välit kasvavat alaspäin, ja kiven vieressä oleva sininen nopeusnuoli pitenee joka "
+               "kerta yhtä paljon. Oikealla oleva mittatikku näyttää viisi korkeutta: sen vuorotellen sävytetyt osat ovat kiven kulkemat matkat, ja ne kasvavat alaspäin. Alimmassa kohdassa kivi osuu veteen ja vesi roiskuu. Mittakaava ei ole tarkka.")
     H.sky(f, "fy42h", 380, ICE, GLASS)
     H.sun(f, "fy42h", 1060, 92, 44, rays=False)
     for bx, by, w in ((330, 60, 22), (366, 46, 18), (700, 104, 20)):     # swallows far away
@@ -315,7 +315,7 @@ def _car_pick(fid, label, adir):
     elif adir == "up":
         f.arrow(ox, oy, ox, oy - 70, A_COL, 4, 14); f.tex(ox + 18, oy - 62, r"\overline{a}", "start", A_COL)
     else:
-        f.circle(ox, oy, 5, A_COL, INK, 1.5); f.tex(ox + 16, oy - 8, r"\overline{a} = \\overline{0}", "start", A_COL)
+        f.circle(ox, oy, 5, A_COL, INK, 1.5); f.tex(ox + 16, oy - 8, r"\overline{a} = \overline{0}", "start", A_COL)
     f.line(300, 212, 300, 228, MUTED, 1.5)                              # compass along the road
     f.arrow(296, 220, 176, 220, MUTED, 2.5, 11); f.arrow(304, 220, 424, 220, MUTED, 2.5, 11)
     f.tex(166, 220, r"\text{länsi}", "end", MUTED); f.tex(434, 220, r"\text{itä}", "start", MUTED)

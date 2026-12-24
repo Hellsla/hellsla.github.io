@@ -112,7 +112,7 @@ akselit 0
 **Periaate:** Kaarteessa ainoa vaakasuora voima autoon on tien lepokitka. Newtonin toisen lain mukaan sen on oltava $m\tfrac{v^2}{r}$ kohti keskipistettä. Lepokitka on enintään $\mu_0 N$. Suurimmalla nopeudella kitka on suurimmillaan.
 **Voimakuvio:** Auto piirretään takaa katsottuna suorakulmioksi. Kaarteen keskipiste on oikealla, $x$-akseli osoittaa kohti keskipistettä ja $y$-akseli ylös. Paino $\overline{G}$ alkaa keskipisteestä ja osoittaa alas. Tukivoima $\overline{N}$ alkaa alapinnasta ja osoittaa ylös.
 
-Se on yhtä pitkä kuin paino. Täysin kehittynyt lepokitka eli lähtökitka (lepokitkan suurin arvo) $\overline{F}_\mu$ alkaa alapinnan kulmasta ja osoittaa kohti keskipistettä. Se on kymmenesosa painon pituudesta. Kiihtyvyys piirretään erikseen kohti keskipistettä.
+Se on yhtä pitkä kuin paino. Täysin kehittynyt lepokitka eli lähtökitka (lepokitkan suurin arvo) $\overline{F}_\mu$ alkaa alapinnan kulmasta ja osoittaa kohti keskipistettä. Se on suuruudeltaan kymmenesosa painosta. Kuvassa vaakasuunnalla on oma mittakaava. Kiihtyvyys piirretään erikseen kohti keskipistettä.
 ```voimakuvio
 pinta 0
 G 100
@@ -150,7 +150,7 @@ akselit 0
 **Annettu:** mitoitusnopeus $v = 80\,\text{km/h}$, sivuttainen kitka enintään $0{,}25\,mg$, tie vaakasuora; $g = 9{,}81\,\text{m/s}^2$; ilmanvastus ja vierimisvastus jätetään huomiotta
 **Kysytty:** pienin kaarteen säde $r$ yksikössä $\text{m}$
 **Periaate:** Kaarteessa ainoa vaakasuora voima autoon on tien kitka. Newtonin toisen lain mukaan sen on oltava $m\tfrac{v^2}{r}$ kohti keskipistettä. Mitä pienempi säde, sitä suurempi kitka tarvitaan. Pienin sallittu säde saadaan siis silloin, kun kitka on suurin sallittu.
-**Voimakuvio:** Auto piirretään takaa katsottuna suorakulmioksi. Kaarteen keskipiste on oikealla, $x$-akseli osoittaa kohti keskipistettä ja $y$-akseli ylös. Paino $\overline{G}$ alkaa keskipisteestä ja osoittaa alas. Tukivoima $\overline{N}$ alkaa alapinnasta ja osoittaa ylös. Se on yhtä pitkä kuin paino. Kitka $\overline{F}_\mu$ alkaa alapinnan kulmasta ja osoittaa kohti keskipistettä. Se on neljäsosa painon pituudesta. Kiihtyvyys piirretään erikseen kohti keskipistettä.
+**Voimakuvio:** Auto piirretään takaa katsottuna suorakulmioksi. Kaarteen keskipiste on oikealla, $x$-akseli osoittaa kohti keskipistettä ja $y$-akseli ylös. Paino $\overline{G}$ alkaa keskipisteestä ja osoittaa alas. Tukivoima $\overline{N}$ alkaa alapinnasta ja osoittaa ylös. Se on yhtä pitkä kuin paino. Kitka $\overline{F}_\mu$ alkaa alapinnan kulmasta ja osoittaa kohti keskipistettä. Se on suuruudeltaan neljäsosa painosta. Kuvassa vaakasuunnalla on oma mittakaava. Kiihtyvyys piirretään erikseen kohti keskipistettä.
 ```voimakuvio
 pinta 0
 G 100
@@ -163,12 +163,12 @@ akselit 0
 **Muunnokset:** $v = 80\,\text{km/h} = \dfrac{80\cdot 1000\,\text{m}}{3600\,\text{s}} = 22{,}22\,\text{m/s}$
 **Sijoitus:** $r = \dfrac{(22{,}22\,\text{m/s})^2}{0{,}25\cdot 9{,}81\,\text{m/s}^2} = \dfrac{493{,}8\,\text{m}^2/\text{s}^2}{2{,}4525\,\text{m/s}^2} = 201{,}4\,\text{m}$
 **Vastaus:** $210\,\text{m}$ eli $2{,}1 \cdot 10^{2}\,\text{m}$. Tarkka arvo on $201{,}4\,\text{m}$, ja vastauksessa on kaksi merkitsevää numeroa, kuten nopeudessa $80\,\text{km/h}$ ja kertoimessa $0{,}25$. Kysytty säde on pienin sallittu, joten raja pyöristetään ylöspäin: $200\,\text{m}$ jäisi rajan alle.
-**Järkevyys:** Maantien kaarteiden säteet ovat satoja metrejä, joten tulos on uskottava. Säde kasvaa nopeuden neliön mukana. Nopeudelle $120\,\text{km/h}$ tarvittaisiin $2{,}25$-kertainen säde, noin $450\,\text{m}$. Massa supistui, joten sama säde riittää kaikille autoille.
+**Järkevyys:** Maantien kaarteiden säteet ovat satoja metrejä, joten tulos on uskottava. Säde kasvaa nopeuden neliön mukana. Nopeudelle $120\,\text{km/h}$ tarvittaisiin $2{,}25$-kertainen säde, vähintään $460\,\text{m}$ ($453\,\text{m}$ ylöspäin pyöristettynä). Massa supistui, joten sama säde riittää kaikille autoille.
 
 ## fy5-4-L1-06
 **Kysytty:** mikä selittää, miksi matkustaja painautuu kaarteessa ovea vasten.
 **Periaate:** Tasaisessa ympyräliikkeessä nopeuden suunta muuttuu. Siksi kiihtyvyys ja kokonaisvoima osoittavat kohti kaarteen keskipistettä. Voima tarvitaan, jotta matkustaja kääntyy auton mukana. Ulospäin osoittavaa voimaa ei tarvita, eikä sellaista ole.
-**Mallivastaus:** Matkustajan keho pyrkii jatkamaan suoraan, kun auto kääntyy. Ovi painaa matkustajaa sisäänpäin ja pakottaa hänet kaarteeseen. Tämä voima tuntuu siltä, että matkustaja painuu ulospäin ovea vasten.
+**Mallivastaus:** Matkustajan keho pyrkii jatkamaan suoraan, kun auto kääntyy. Ovi painaa matkustajaa sisäänpäin ja pakottaa hänet kaarteeseen. Matkustajasta tämä voima tuntuu siltä kuin hän painautuisi ulospäin ovea vasten.
 
 Väite keskipakoisvoimasta on väärä, koska mikään kappale ei vedä matkustajaa ulospäin. Väite, ettei sivuttaista voimaa ole, on väärä. Vauhti pysyy samana, mutta nopeuden suunta muuttuu. Kitka istuimen ja matkustajan välillä vastustaa liukumista ulospäin, joten se osoittaa sisäänpäin.
 

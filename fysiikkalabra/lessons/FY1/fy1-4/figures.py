@@ -229,8 +229,8 @@ def _lsq(pts):
 
 def pick_centre():
     k, b = _lsq(FITPTS)
-    return _line_option("fy14-pick-centre", "Vaihtoehto: kuusi hajallaan olevaa mittauspistettä ja suora, joka kulkee pisteiden joukon keskeltä; "
-                        "pisteitä on suoran molemmin puolin.", FITPTS, [[(0.5, k * 0.5 + b), (6.5, k * 6.5 + b)]], yr=(0, 4), yticks=(1, 2, 3, 4))
+    return _line_option("fy14-pick-centre", "Kuusi mittauspistettä (t, s): (1 s; 0,6 m), (2 s; 1,0 m), (3 s; 1,4 m), (4 s; 2,2 m), (5 s; 2,5 m) ja (6 s; 3,4 m), "
+                        "sekä suora pisteestä (0,5 s; 0,2 m) pisteeseen (6,5 s; 3,5 m).", FITPTS, [[(0.5, k * 0.5 + b), (6.5, k * 6.5 + b)]], yr=(0, 4), yticks=(1, 2, 3, 4))
 
 
 def pick_most():
@@ -247,8 +247,37 @@ def pick_polyline():
     return _line_option("fy14-pick-polyline", "Vaihtoehto: kuusi hajallaan olevaa mittauspistettä ja murtoviiva, joka yhdistää peräkkäiset pisteet.",
                         FITPTS, [FITPTS], yr=(0, 4), yticks=(1, 2, 3, 4))
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import COLD, HEAT, INK
 
-FIGURES = {"hero": hero, "candle": candle, "spring-masses": spring_masses, "scatter": scatter, "slope": slope, "kettle": kettle, "scatter-points": scatter_points,
+
+DATA = [(1, 0.75), (2, 1.40), (3, 1.80), (4, 2.30), (5, 2.60), (6, 3.50)]          # fy1-4-L3-05
+STEEP, FLAT = [(1, 0.55), (6, 3.45)], [(1, 0.95), (6, 3.05)]
+mx = sum(t for t, _ in DATA) / 6; my = sum(s for _, s in DATA) / 6
+K = sum((t - mx) * (s - my) for t, s in DATA) / sum((t - mx) ** 2 for t, _ in DATA); B = my - K * mx
+def three_lines():
+    f = _fl.Fig("d1-lines", 520, "Kuvaaja mittakaavassa: kärryn matka s ajan t funktiona. Kuusi mittauspistettä, pisteiden "
+            "keskeltä kulkeva sovitettu suora (kulmakerroin noin 0,51 m/s), jyrkempi suora pisteiden (1,0 s; 0,55 m) "
+            "ja (6,0 s; 3,45 m) kautta (0,58 m/s) ja loivempi suora pisteiden (1,0 s; 0,95 m) ja (6,0 s; 3,05 m) kautta "
+            "(0,42 m/s). Jyrkemmän ja loivemman suoran molemmin puolin on mittauspisteitä.")
+    ax = _fl.Axes(f, (80, 360), (480, 50), x=(0, 7), y=(0, 4), xticks=[1, 2, 3, 4, 5, 6], yticks=[1, 2, 3, 4],
+              xlabel=r"t\ (\text{s})", ylabel=r"s\ (\text{m})")
+    ax.line(STEEP, HEAT, 3, "12 6")
+    ax.line(FLAT, COLD, 3, "3 6")
+    ax.line([(1, K + B), (6, 6 * K + B)], INK, 3)
+    for t, s in DATA: ax.point(t, s, INK, 7)
+    for i, (col, dash, label) in enumerate(((HEAT, "12 6", r"\text{jyrkempi: } 0{,}58\,\text{m/s}"),
+                                             (INK, None, r"\text{keskeltä: noin } 0{,}51\,\text{m/s}"),
+                                             (COLD, "3 6", r"\text{loivempi: } 0{,}42\,\text{m/s}"))):
+        y = 425 + i * 36
+        f.line(80, y, 140, y, col, 3, dash)
+        f.tex(156, y, label, "start", col)
+    return f.svg()
+
+
+FIGURES = {"three-lines": three_lines, "hero": hero, "candle": candle, "spring-masses": spring_masses, "scatter": scatter, "slope": slope, "kettle": kettle, "scatter-points": scatter_points,
            "opt-poly": opt_poly, "opt-fit": opt_fit, "opt-first": opt_first, "opt-second": opt_second,
            "pick-centre": pick_centre, "pick-most": pick_most, "pick-ends": pick_ends, "pick-polyline": pick_polyline}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative

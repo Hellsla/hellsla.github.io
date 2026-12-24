@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b42a9c6df1619be7
+CONTENT-HASH: 4b94ad3070631f0e
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-- batch delta review: "each charge" and the reworded experiment instructions are clear and say what to change.
+- Delta packet read: previous report and diff; koe-1 to koe-3 and predictions compared in the Finnish inquiry.json.
+- Three decimals in the tables for I and U match the values quoted in hints, feedback and the model answer; the slope calculation stays followable.
+- No captures or simulation opened.

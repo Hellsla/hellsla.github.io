@@ -25,20 +25,20 @@
       "type": "choice",
       "title": "Kertaa: impulssi",
       "optional": true,
-      "prompt": "Kolarissa matkustajan nopeus muuttuu samasta arvosta nollaan, oli hänellä turvavyö tai ei. Ilman vyötä hän pysähtyy iskeytyessään kojelautaan, vyön kanssa venyvä vyö pysäyttää hänet. Mitä venyvä vyö muuttaa?",
+      "prompt": "Pallon liikemäärä on $3{,}0\\,\\text{kg}\\cdot\\text{m/s}$. Seinä pysäyttää sen ajassa $0{,}010\\,\\text{s}$. Kuinka suuri keskimääräinen voima palloon kohdistuu?",
       "choices": [
         {
-          "text": "Pysähtymisaika pitenee, joten keskimääräinen voima pienenee.",
+          "text": "$300\\,\\text{N}$",
           "correct": true,
-          "feedback": "Oikein. Luvussa *Liikemäärä ja impulssi* opit, että liikemäärän muutos on impulssi $\\overline{F}\\,\\Delta t$. Muutos on sama kummallakin kerralla, joten pidempi aika tarkoittaa pienempää voimaa. Tässä luvussa sama idea selittää turvavyön ja turvatyynyn."
+          "feedback": "Oikein. Impulssi on yhtä suuri kuin liikemäärän muutos, joten $F = 3{,}0\\,\\text{kg}\\cdot\\text{m/s} : 0{,}010\\,\\text{s}$ $= 300\\,\\text{N}$."
         },
         {
-          "text": "Matkustajan liikemäärän muutos pienenee, joten myös impulssi pienenee.",
-          "feedback": "Matkustaja pysähtyy samasta nopeudesta kummallakin kerralla, joten liikemäärän muutos ja impulssi ovat samat. Vyö muuttaa vain aikaa, jossa muutos tapahtuu, ja siksi voimaa."
+          "text": "$0{,}030\\,\\text{N}$",
+          "feedback": "Kerroit liikemäärän muutoksen ajalla. Impulssi $F\\,\\Delta t$ on liikemäärän muutos, joten voima saadaan jakamalla ajalla: $300\\,\\text{N}$."
         },
         {
-          "text": "Voima kasvaa, koska vyö vaikuttaa matkustajaan pidempään.",
-          "feedback": "Impulssi $F\\,\\Delta t$ on sama kummallakin kerralla. Jos aika $\\Delta t$ kasvaa, voiman $F$ on pienennyttävä, jotta tulo pysyy samana."
+          "text": "$3{,}0\\,\\text{N}$",
+          "feedback": "$3{,}0\\,\\text{kg}\\cdot\\text{m/s}$ on liikemäärän muutos, ei voima. Jaa se ajalla $0{,}010\\,\\text{s}$: voima on $300\\,\\text{N}$."
         }
       ]
     },
@@ -532,7 +532,7 @@
           "feedback": "Laskusi on oikein, mutta tulos on yksikössä $\\text{m/s}$. Kerro luvulla $3{,}6$, niin saat nopeuden yksikössä $\\text{km/h}$."
         }
       ],
-      "solution": "**Annettu:** $v_0 = 80\\,\\text{km/h}$, reaktioaika $t_\\text{r} = 1{,}0\\,\\text{s}$, hidastuvuus märällä tiellä $a = 6{,}0\\,\\text{m/s}^2$, hirven etäisyys $d = 45\\,\\text{m}$\n\n**Kysytty:** auton nopeus $v$ hirven kohdalla yksikössä $\\text{km/h}$\n\n**Periaate:** Reaktioajan auto liikkuu tasaisella nopeudella, joten reaktiomatka on $v_0\\,t_\\text{r}$. Sen jälkeen hidastuvuus on vakio. Pysähtymismatka $22{,}2\\,\\text{m} + 41{,}2\\,\\text{m} \\approx 63\\,\\text{m}$ on yli $45\\,\\text{m}$, joten auto ei pysähdy. Nopeudesta $v$ pysähtyminen vaatisi vielä jarrutusmatkan $\\dfrac{v^2}{2a}$, joten koko jarrutusmatka on hirveen asti jarrutettu matka plus tämä jäljelle jäävä matka.\n\n**Kaava:** $\\dfrac{v_0^2}{2a} = (d - v_0\\,t_\\text{r}) + \\dfrac{v^2}{2a}$, josta $v = \\sqrt{v_0^2 - 2a\\,(d - v_0\\,t_\\text{r})}$\n\n**Muunnokset:** $80\\,\\text{km/h} = \\dfrac{80 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 22{,}22\\,\\text{m/s}$. Vastaus muunnetaan lopuksi takaisin: $1\\,\\text{m/s} = 3{,}6\\,\\text{km/h}$.\n\n**Sijoitus:** $d - v_0\\,t_\\text{r} = 45\\,\\text{m} - 22{,}22\\,\\text{m} = 22{,}78\\,\\text{m}$ ja $$\\begin{aligned} &v^2 = (22{,}22\\,\\text{m/s})^2 \\\\ &- 2 \\cdot 6{,}0\\,\\text{m/s}^2 \\cdot 22{,}78\\,\\text{m} \\\\ &= 220{,}5\\,\\text{m}^2/\\text{s}^2 \\end{aligned}$$, joten $v = \\sqrt{220{,}5}\\,\\text{m/s} \\approx 14{,}85\\,\\text{m/s} \\approx 53{,}5\\,\\text{km/h}$\n\n**Vastaus:** $53\\,\\text{km/h}$, kaksi merkitsevää numeroa kuten reaktioajassa $1{,}0\\,\\text{s}$, hidastuvuudessa $6{,}0\\,\\text{m/s}^2$ ja etäisyydessä $45\\,\\text{m}$.\n\n**Järkevyys:** Nopeus on pienempi kuin $80\\,\\text{km/h}$ mutta yli puolet siitä, koska auto ehtii jarruttaa vain noin $23\\,\\text{m}$, vähän yli puolet tarvitsemastaan $41\\,\\text{m}$:n jarrutusmatkasta. Kuivalla tiellä ($9{,}0\\,\\text{m/s}^2$) auto olisi pysähtynyt $49{,}7\\,\\text{m}$:ssä ja törmännyt silti, mutta paljon hitaammin."
+      "solution": "**Annettu:** $v_0 = 80\\,\\text{km/h}$, reaktioaika $t_\\text{r} = 1{,}0\\,\\text{s}$, hidastuvuus märällä tiellä $a = 6{,}0\\,\\text{m/s}^2$, hirven etäisyys $d = 45\\,\\text{m}$\n\n**Kysytty:** auton nopeus $v$ hirven kohdalla yksikössä $\\text{km/h}$\n\n**Periaate:** Reaktioajan auto liikkuu tasaisella nopeudella, joten reaktiomatka on $v_0\\,t_\\text{r}$. Sen jälkeen hidastuvuus on vakio. Pysähtymismatka $22{,}2\\,\\text{m} + 41{,}2\\,\\text{m} \\approx 63\\,\\text{m}$ on yli $45\\,\\text{m}$, joten auto ei pysähdy. Nopeudesta $v$ pysähtyminen vaatisi vielä jarrutusmatkan $\\dfrac{v^2}{2a}$, joten koko jarrutusmatka on hirveen asti jarrutettu matka plus tämä jäljelle jäävä matka.\n\n**Kaava:** $\\dfrac{v_0^2}{2a} = (d - v_0\\,t_\\text{r}) + \\dfrac{v^2}{2a}$, josta $v = \\sqrt{v_0^2 - 2a\\,(d - v_0\\,t_\\text{r})}$\n\n**Muunnokset:** $80\\,\\text{km/h} = \\dfrac{80 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 22{,}22\\,\\text{m/s}$. Vastaus muunnetaan lopuksi takaisin: $1\\,\\text{m/s} = 3{,}6\\,\\text{km/h}$.\n\n**Sijoitus:** $d - v_0\\,t_\\text{r} = 45\\,\\text{m} - 22{,}22\\,\\text{m} = 22{,}78\\,\\text{m}$ ja $$\\begin{aligned} &v^2 = (22{,}22\\,\\text{m/s})^2 \\\\ &- 2 \\cdot 6{,}0\\,\\text{m/s}^2 \\cdot 22{,}78\\,\\text{m} \\\\ &= 220{,}5\\,\\text{m}^2/\\text{s}^2 \\end{aligned}$$, joten $v = \\sqrt{220{,}5}\\,\\text{m/s} \\approx 14{,}85\\,\\text{m/s} \\approx 53{,}5\\,\\text{km/h}$\n\n**Vastaus:** $53\\,\\text{km/h}$, kaksi merkitsevää numeroa kuten reaktioajassa $1{,}0\\,\\text{s}$, hidastuvuudessa $6{,}0\\,\\text{m/s}^2$ ja etäisyydessä $45\\,\\text{m}$.\n\n**Järkevyys:** Nopeus on pienempi kuin $80\\,\\text{km/h}$ mutta yli puolet siitä, koska auto ehtii jarruttaa vain noin $23\\,\\text{m}$, vähän yli puolet tarvitsemastaan $41\\,\\text{m}$:n jarrutusmatkasta. Kuivalla tiellä ($9{,}0\\,\\text{m/s}^2$) pysähtymismatka olisi $49{,}7\\,\\text{m}$, joten auto olisi törmännyt silti, mutta paljon hitaammin."
     },
     {
       "id": "tehtavat",

@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 72b985ef45f9b8ef
+CONTENT-HASH: b449565b10148ff7
 
 ## Blocking
 
 ## Polish
-- lessons/FY6/fy6-8/answers.py, L2-06 — its data rows (0,40, 0,60 and 0,80 A) are not the task's table rows (0,30, 0,50 and 0,70 A); the task's own table gives 0,396 A, so the answer 0,4 A stands — copy the task's table.
+- lessons/FY6/fy6-8/answers.py, L2-06: the data rows are not the rows of the task table (known from the previous report); the answer 0.4 A stands.
 
 ## Checked
-- Judged: the changes since the previous PASS, in the context of their tasks; the unchanged solutions were not read again line by line.
-- New figure task-cells (L3-02), seen rendered: three cells in series, each with its internal resistance, the middle one reversed (long plate and + on its left), lamp 4,0 Ω in the same loop. It shows only given data; no net voltage or current. Its description says the same.
-- L3-02 recomputed from the figure: (1,5 − 1,5 + 1,5) V : (4,0 + 3 · 0,25) Ω = 0,316 A. Hints: 0,947 A (none reversed) and 0,375 A (no internal resistance) are right.
-- One script recomputed all 18 numeric answers from the task tables (the values read from the graphs taken from answers.py); exercises.json and answers.py agree.
-- Re-checked after the last edit: in the Finnish description of task-cells "on oikealle" became "osoittaa oikealle"; the drawing is unchanged and the cell directions are right. The hash is of this version.
+- Delta, L3-04: distances from the line for the new battery 0, -0.005, 0, -0.005, 0 V and for the aged one 0, 0, 0, +0.01, 0 V. "Enintään 0,01 V" is right; the earlier wording (points on both sides) was not.
+- E 1.58 V and 1.52 V, internal resistance 0.25 and 1.10 ohm, share 35 %: unchanged and right.

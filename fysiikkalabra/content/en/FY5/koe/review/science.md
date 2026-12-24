@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: a4edd12b9bfc5402
+CONTENT-HASH: 32cfcd7a18dfa511
 
 ## Blocking
-None.
 
 ## Polish
-- fy5-k6 a (precision, as in the Finnish original): $t = 0.090\,\text{s}$ has two significant figures, but the answer is $333\,\text{m/s}$ with no word on the rounding. Accept $3.3 \cdot 10^2\,\text{m/s}$ too, or say that three figures are kept for the comparison in part d.
-- fy5-k3 d (causality, C, as in the Finnish original): "staying in a circular orbit requires a greater speed" gives the result, not the cause. One clause would do: as the satellite sinks, gravity does more work on it than the drag takes away.
+- tasks.json:985, 998 — fy5-k6 e: the criterion and the solution speak of a "narrow, round post", but the task never says that the lamp post is round — add "round" to the task text. The points can be earned with "narrow", so it is not blocking.
+- solutions.md, fy5-k4 c — the principle derives the slope for T² against L and applies it to the (l, T²) graph; that this is allowed (L = l + r, constant r) is said only in part d — add half a sentence.
 
 ## Checked
-- Translation against the approved Finnish text: a script compared every string of tasks.json and every line of solutions.md (545 lines in both). The numbers are identical, and so are the option order, `correct` indices, points, tolerances and criteria keys. I also read the statements, options, criteria and solutions side by side: no definition, condition, negation, direction or truth value changed.
-- I recomputed the numbers of k2–k7 and of the numerical items k1 a and d from the task data in my own script. All agree with answers.py and the solutions: k2 $1635$ and $2616\,\text{N}$ (also by moments about A), $0.667\,\text{m}$, $0.602\,\text{s}$; k3 $33.6\,\text{N}$, $7604$ and $7671\,\text{m/s}$; k4 slope $4.016\,\text{s}^2/\text{m}$, intercept $0.088\,\text{s}^2$; k5 $43.9\,\text{dB}$; k6 $336.2\,\text{m/s}$; k7 $150\,\%$ and $9.9\,\%$.
-- Part 1: each of the ten items has exactly one correct option, and the justifications are right about the distractors they discuss.
-- Figures, drawn with the English labels: graph C is $-\sin$; Doppler graph B falls through $f_0$ at $t = 0$; nodes N and antinodes A match the solution text; the numbers have decimal points. My captures did not typeset the labels, so label layout is left to the visual reviewer.
-- Force diagrams: the board has four forces, with the bolt force down and $N$ longest; the camera has gravity only, with $\overline{v}$ and $\overline{a}$ as separate arrows.
-- Model conditions (small swing, point source, no reflections, massless spring, noise-dose rule) are stated as in the Finnish. The points add up, alternative methods are accepted, and the content is within the FY5 scope.
+- Read: the whole packet (lines 1–2295: tasks.json, solutions.md, answers.py, figures.py); looked at all eight figures as rendered from the existing English preview page.
+- Recomputed with my own script: k2 1635 N, 2616 N (also from moments about A), 0.667 m, 6540 N/m, 0.602 s; k3 33.6 N, 85.5 %, 7604 m/s, 94.9 min, 7671 m/s; k4 slope 4.016 s²/m, intercept 0.088 s², g 9.83 m/s², radius 2.2 cm.
+- k5 215.6 m/s, 392 and 588 Hz, 1.75 m, 43.9 dB; k6 333 m/s, fit through the origin 336.2 m/s, 2.9 %, 0.67 %, 12.7 dB, wavelengths 0.11–1.1 m; k7 0.020 W/m², 63, 7.5 min, 2.0 h, 95.0 dB, 150 %, 9.9 %.
+- k7 d with the unrounded 95.04 dB gives 151 %, inside the tolerance.
+- Part 1: exactly one right option in each item; graph C is −sin for x = cos, graph B is the Doppler curve of a passing source.
+- Rubrics: criteria add up to the points of every part (15 p and 20 p per task); 20 + 30 + 20 = 70 p.
+- Force diagrams: the board (bolt down, support up, lengths to scale) and the camera (gravity only; velocity and acceleration drawn beside it) are right.
+- Assumptions are stated: board bending ignored, massless spring, point source, no reflections, continuous halving per 3 dB.
+- Other correct methods are accepted; made-up data are marked as examples; action values and limit value are kept apart.
+- Scope: no angular quantities, no later-course physics.

@@ -383,7 +383,7 @@
               "points": 1
             },
             {
-              "text": "Laskin todellisen liike-energian $5{,}0 \\cdot 10^{-9}\\,\\text{J}$. Vertasin sitä kentän tekemään työhön $3{,}6 \\cdot 10^{-8}\\,\\text{J}$.",
+              "text": "Laskin todellisen liike-energian $5{,}0 \\cdot 10^{-9}\\,\\text{J}$. Se on noin $14\\,\\%$ kentän tekemästä työstä $3{,}6 \\cdot 10^{-8}\\,\\text{J}$.",
               "tag": "math",
               "points": 1
             },
@@ -509,7 +509,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\\begin{aligned} W_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\quad \\cdot (220\\,\\text{V})^2 \\\\ &= 7{,}99\\,\\text{J} \\end{aligned}$$ ja $$\\begin{aligned} \\Delta W &= 14{,}85\\,\\text{J} - 7{,}99\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$. Tai: $\\Delta W = 0{,}462 \\cdot 14{,}85\\,\\text{J} = 6{,}86\\,\\text{J}$."
+              "detail": "$$\\begin{aligned} W_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\quad \\cdot (220\\,\\text{V})^2 \\\\ &= 7{,}99\\,\\text{J} \\end{aligned}$$ ja $$\\begin{aligned} \\Delta W &= 14{,}85\\,\\text{J} - 7{,}99\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$. Tai: $$\\begin{aligned} \\Delta W &= 0{,}462 \\cdot 14{,}85\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$."
             },
             {
               "text": "Vertasin energian osuutta (noin $46\\,\\%$) jännitteen pienenemiseen (noin $27\\,\\%$). Kirjoitin, että energia riippuu jännitteen neliöstä.",

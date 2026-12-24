@@ -21,7 +21,7 @@ Luvussa *Sähkömagneettinen induktio* suljettuun johdinsilmukkaan syntyi indukt
   <foreignObject x="145" y="197.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}_\text{ind}$</div></foreignObject>
   <foreignObject x="172" y="137.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{N}$</div></foreignObject>
   <foreignObject x="124" y="125.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
-  <foreignObject x="82" y="227.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="28" y="211.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   <foreignObject x="65" y="315.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{rengas hylkii}$</div></foreignObject>
   <foreignObject x="344" y="167.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{S}$</div></foreignObject>
   <foreignObject x="400" y="167.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{N}$</div></foreignObject>
@@ -29,7 +29,7 @@ Luvussa *Sähkömagneettinen induktio* suljettuun johdinsilmukkaan syntyi indukt
   <foreignObject x="445" y="197.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}_\text{ind}$</div></foreignObject>
   <foreignObject x="472" y="137.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{S}$</div></foreignObject>
   <foreignObject x="414" y="125.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
-  <foreignObject x="343" y="227.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="403" y="211.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   <foreignObject x="365" y="315.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{rengas vetää}$</div></foreignObject>
 </svg>
 
@@ -48,6 +48,125 @@ Kun lähellä ei ole magneettia, jonka napoihin voisi verrata, virran suunta pä
 
 Tulos sopii voimaan: ylöspäin kulkevaan virtaan kohdistuu paperiin sisään osoittavassa kentässä voima vasemmalle (luku *Voima virtajohtimeen: sähkömoottori ja kaiutin*), siis liikettä vastaan. Jos vuo pienenisi, induktiovirran kenttä osoittaisi samaan suuntaan kuin alkuperäinen kenttä, ja virta kiertäisi toiseen suuntaan.
 
+<svg data-fig="induktio" viewBox="0 0 600 816" role="img" aria-label="Kolme kuvaa allekkain. Kussakin vaakasuorat kiskot, joiden vasemmat päät yhdistää vastus, ja kiskoilla oikealle liukuva tanko; magneettikenttä B osoittaa paperiin sisään. Ensimmäisessä silmukan ala kasvaa, joten vuo paperiin sisään kasvaa. Toisessa induktiovirran kenttä osoittaa silmukan sisällä paperista ulos ja vastustaa vuon kasvua. Kolmannessa virta kiertää silmukassa vastapäivään eli kulkee tangossa ylöspäin, ja tankoon vaikuttaa voima vasemmalle, liikettä vastaan." style="max-width:100%;font-size:24px">
+  <foreignObject x="12" y="3.5" width="224" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$1.\ \text{Vuo sisään kasvaa}$</div></foreignObject>
+  <rect x="90" y="76" width="300" height="130" fill="#e7f0fb"/>
+  <line x1="142" y1="102" x2="158" y2="118" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="118" x2="158" y2="102" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="164" x2="158" y2="180" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="180" x2="158" y2="164" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="102" x2="248" y2="118" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="118" x2="248" y2="102" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="164" x2="248" y2="180" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="180" x2="248" y2="164" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="102" x2="338" y2="118" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="118" x2="338" y2="102" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="164" x2="338" y2="180" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="180" x2="338" y2="164" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="102" x2="498" y2="118" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="118" x2="498" y2="102" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="164" x2="498" y2="180" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="180" x2="498" y2="164" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="102" x2="558" y2="118" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="118" x2="558" y2="102" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="164" x2="558" y2="180" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="180" x2="558" y2="164" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="90" y1="76" x2="580" y2="76" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="90" y1="206" x2="580" y2="206" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="90" y1="76" x2="90" y2="206" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <rect x="77" y="111" width="26" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="48" y="126.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$R$</div></foreignObject>
+  <rect x="383" y="62" width="14" height="158" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="397" y1="141" x2="431" y2="141" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M448,141 L430,149 L430,133 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="452" y="126.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
+  <line x1="16" y1="48" x2="32" y2="64" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="16" y1="64" x2="32" y2="48" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="40" y="41.5" width="112" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\overline{B}\ \text{sisään}$</div></foreignObject>
+  <foreignObject x="190.5" y="126.5" width="99" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\Phi\ \text{kasvaa}$</div></foreignObject>
+  <line x1="12" y1="234" x2="588" y2="234" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="12" y="253.5" width="399" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$2.\ \text{Induktiovirran kenttä vastustaa}$</div></foreignObject>
+  <rect x="90" y="326" width="300" height="130" fill="#f0ecfd"/>
+  <line x1="142" y1="352" x2="158" y2="368" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="368" x2="158" y2="352" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="414" x2="158" y2="430" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="430" x2="158" y2="414" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="352" x2="248" y2="368" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="368" x2="248" y2="352" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="414" x2="248" y2="430" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="430" x2="248" y2="414" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="352" x2="338" y2="368" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="368" x2="338" y2="352" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="414" x2="338" y2="430" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="430" x2="338" y2="414" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="352" x2="498" y2="368" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="368" x2="498" y2="352" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="414" x2="498" y2="430" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="430" x2="498" y2="414" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="352" x2="558" y2="368" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="368" x2="558" y2="352" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="414" x2="558" y2="430" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="430" x2="558" y2="414" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="188" cy="360" r="12" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="188" cy="360" r="4" fill="#7048e8"/>
+  <circle cx="188" cy="422" r="12" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="188" cy="422" r="4" fill="#7048e8"/>
+  <circle cx="278" cy="360" r="12" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="278" cy="360" r="4" fill="#7048e8"/>
+  <circle cx="278" cy="422" r="12" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="278" cy="422" r="4" fill="#7048e8"/>
+  <circle cx="368" cy="360" r="12" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="368" cy="360" r="4" fill="#7048e8"/>
+  <circle cx="368" cy="422" r="12" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="368" cy="422" r="4" fill="#7048e8"/>
+  <line x1="90" y1="326" x2="580" y2="326" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="90" y1="456" x2="580" y2="456" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="90" y1="326" x2="90" y2="456" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <rect x="77" y="361" width="26" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="48" y="376.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$R$</div></foreignObject>
+  <rect x="383" y="312" width="14" height="158" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="397" y1="391" x2="431" y2="391" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M448,391 L430,399 L430,383 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="452" y="376.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
+  <circle cx="24" cy="306" r="12" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="24" cy="306" r="4" fill="#7048e8"/>
+  <foreignObject x="44" y="291.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$\overline{B}_\text{ind}\ \text{ulos}$</div></foreignObject>
+  <line x1="12" y1="484" x2="588" y2="484" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="12" y="503.5" width="449" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$3.\ \text{Virta vastapäivään, voima vasemmalle}$</div></foreignObject>
+  <rect x="90" y="576" width="300" height="130" fill="#e7f0fb"/>
+  <line x1="142" y1="602" x2="158" y2="618" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="618" x2="158" y2="602" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="664" x2="158" y2="680" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="680" x2="158" y2="664" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="602" x2="498" y2="618" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="618" x2="498" y2="602" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="664" x2="498" y2="680" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="680" x2="498" y2="664" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="602" x2="558" y2="618" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="618" x2="558" y2="602" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="664" x2="558" y2="680" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="680" x2="558" y2="664" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="90" y1="576" x2="580" y2="576" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="90" y1="706" x2="580" y2="706" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="90" y1="576" x2="90" y2="706" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <rect x="77" y="611" width="26" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="48" y="626.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$R$</div></foreignObject>
+  <rect x="383" y="562" width="14" height="158" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M226,576 L254,565 L254,587 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M254,706 L226,717 L226,695 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M90,704 L79,676 L101,676 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M390,586 L401,614 L379,614 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="230" y="585.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <line x1="397" y1="622" x2="431" y2="622" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M448,622 L430,630 L430,614 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="452" y="607.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
+  <line x1="383" y1="660" x2="301" y2="660" stroke="#c92a2a" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M282,660 L302,651 L302,669 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="243" y="645.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
+  <foreignObject x="90" y="735.5" width="420" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{Virta: oikea käsi, koukistetut sormet}$</div></foreignObject>
+  <foreignObject x="134" y="775.5" width="332" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{Voima: oikea käsi ojennettuna}$</div></foreignObject>
+</svg>
+
 ### Lenzin laki on energian säilymistä
 Miksi induktiovirta ei voisi auttaa muutosta? Jos lähestyvä magneetti vetäisi rengasta puoleensa, magneetti kiihtyisi kohti rengasta, vuo muuttuisi yhä nopeammin, induktiovirta kasvaisi ja veto voimistuisi. Magneetin liike-energia ja renkaan sähköenergia kasvaisivat ilman, että kukaan tekisi työtä: syntyisi ikiliikkuja, joka tuottaa energiaa tyhjästä. Energian säilyminen estää tämän. Siksi magneettia on liikutettava voimalla, joka tekee työtä renkaan vastustavaa voimaa vastaan, ja juuri tämä työ muuttuu induktiovirran sähköenergiaksi. Virta lämmittää johdinta, joten energia päätyy lopulta johtimen sisäenergiaksi.
 
@@ -61,8 +180,8 @@ Induktiovirta ei tarvitse erillistä johdinsilmukkaa. Kun magneettivuo muuttuu u
   <foreignObject x="70" y="257.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
   <foreignObject x="70" y="93.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
   <foreignObject x="12" y="287.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}_\text{ind}$</div></foreignObject>
-  <foreignObject x="232" y="241.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
-  <foreignObject x="232" y="109.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{j}$</div></foreignObject>
+  <foreignObject x="206" y="225.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <foreignObject x="206" y="125.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{j}$</div></foreignObject>
   <foreignObject x="296" y="197.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
   <foreignObject x="544" y="265.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
   <foreignObject x="436" y="217.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}_\text{ind}$</div></foreignObject>
@@ -79,10 +198,10 @@ Jarruttava voima kasvaa. Mitä suurempi vauhti on, sitä suuremmat pyörrevirrat
 ```
 
 ### Pyörrevirtajarru, induktioliesi ja metallinilmaisin
-**Induktiojarrussa** eli pyörrevirtajarrussa metallilevy tai kisko liikkuu magneettikentässä, ja pyörrevirrat jarruttavat liikettä. Vuoristoradan vaunun alle kiinnitetyt kupari- tai alumiinilevyt kulkevat radan vahvojen magneettien välistä, ja junissa jarrun sähkömagneetit ovat lähellä kiskoa. Jarru ei kulu, koska mikään ei hankaa, ja se jarruttaa sitä voimakkaammin, mitä suurempi vauhti on. Pysähtymisen lähellä jarrutus heikkenee, joten lopullinen pysäytys tarvitsee tavallisen jarrun. Induktioliedessä lasin alla olevan kelan vaihtovirta muuttaa magneettikenttää kymmeniätuhansia kertoja sekunnissa, ja pyörrevirrat lämmittävät kattilan pohjaa. Lasi ei johda sähköä, joten se lämpenee vain kuuman kattilan vaikutuksesta. Metallinilmaisimen kela synnyttää vaihtuvan kentän, ja maassa olevan metallin pyörrevirtojen oma kenttä havaitaan ilmaisimen kelassa.
+**Induktiojarrussa** eli pyörrevirtajarrussa metallilevy tai kisko liikkuu magneettikentässä, ja pyörrevirrat jarruttavat liikettä. Vuoristoradan vaunun alle kiinnitetyt kupari- tai alumiinilevyt kulkevat radan vahvojen magneettien välistä, ja junissa jarrun sähkömagneetit ovat lähellä kiskoa. Jarru ei kulu, koska mikään ei hankaa, ja tavallisilla vauhdeilla se jarruttaa sitä voimakkaammin, mitä suurempi vauhti on. Pysähtymisen lähellä jarrutus heikkenee, joten lopullinen pysäytys tarvitsee tavallisen jarrun. Induktioliedessä lasin alla olevan kelan vaihtovirta muuttaa magneettikenttää kymmeniätuhansia kertoja sekunnissa, ja pyörrevirrat lämmittävät kattilan pohjaa. Lasi ei johda sähköä, joten se lämpenee vain kuuman kattilan vaikutuksesta. Metallinilmaisimen kela synnyttää vaihtuvan kentän, ja maassa olevan metallin pyörrevirtojen oma kenttä havaitaan ilmaisimen kelassa.
 
 ### Kun pyörrevirroista on haittaa
-Pyörrevirrat muuttavat sähköenergiaa aina sisäenergiaksi. Muuntajan ja sähkömoottorin rautasydämessä magneettikenttä vaihtelee jatkuvasti, ja umpinaisessa sydämessä kiertäisivät suuret pyörrevirrat, jotka kuumentaisivat sydäntä ja hukkaisivat energiaa. Siksi sydän kootaan ohuista levyistä, joiden välissä on sähköä johtamaton eristekerros. Pyörrevirrat voivat kiertää vain kunkin kapean levyn sisällä, joten ne jäävät pieniksi. Muuntajasta kerrotaan lisää luvussa *Muuntaja ja sähköenergian siirto*. Sama ajatus näkyy kupariputkessa, johon on sahattu pitkittäinen rako: rako katkaisee putken ympäri kiertävät virrat, ja magneetti putoaa paljon nopeammin. Pienemmät pyörrevirrat kiertävät yhä raon välisessä seinässä, joten jarrutus ei katoa kokonaan.
+Pyörrevirrat muuttavat sähköenergiaa aina sisäenergiaksi. Muuntajan ja sähkömoottorin rautasydämessä magneettikenttä vaihtelee jatkuvasti, ja umpinaisessa sydämessä kiertäisivät suuret pyörrevirrat, jotka kuumentaisivat sydäntä ja hukkaisivat energiaa. Siksi sydän kootaan ohuista levyistä, joiden välissä on sähköä johtamaton eristekerros. Pyörrevirrat voivat kiertää vain kunkin kapean levyn sisällä, joten ne jäävät pieniksi. Muuntajasta kerrotaan lisää luvussa *Muuntaja ja sähköenergian siirto*. Sama ajatus näkyy kupariputkessa, johon on sahattu pitkittäinen rako: rako katkaisee putken ympäri kiertävät virrat, ja magneetti putoaa paljon nopeammin. Pienemmät pyörrevirrat kiertävät yhä raon ympärillä olevassa seinässä, joten jarrutus ei katoa kokonaan.
 
 <svg data-fig="core" viewBox="0 0 600 340" role="img" aria-label="Kaksi periaatekuvaa muuntajan rautasydämen poikkileikkauksesta, ei mittakaavassa. Vaihtuva magneettikenttä osoittaa sydämen pituussuunnassa paperiin päin, mitä kuvaavat vihreät ristit. Vasemmalla umpinainen rautasydän: siinä kiertää yksi suuri pyörrevirtasilmukka koko poikkileikkauksen ympäri. Oikealla sydän on koottu ohuista levyistä, joiden välissä on eristekerros: pyörrevirrat kiertävät vain kunkin kapean levyn sisällä pieninä ja heikkoina silmukoina." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-6-core.webp" x="0" y="0" width="600" height="351.2" preserveAspectRatio="none"/>
@@ -111,7 +230,7 @@ missä $m$ on magneetin massa (kg), $g = 9{,}81\,\text{m/s}^2$, $h$ pudotuskorke
 ```kaavat
 hetkellinen teho :: P = F v
 ```
-missä $P$ on teho (W), $F$ jarruttava voima (N) ja $v$ vauhti (m/s). Sama kaava pätee jokaiseen pyörrevirtajarruun: jarruttava voima kertaa vauhti on teho, jolla liike-energia muuttuu sisäenergiaksi.
+missä $P$ on teho (W), $F$ jarruttava voima (N) ja $v$ vauhti (m/s). Sama kaava pätee jokaiseen pyörrevirtajarruun: jarruttava voima kertaa vauhti on teho, jolla mekaaninen energia muuttuu sisäenergiaksi.
 
 <svg data-fig="energy" viewBox="0 0 600 360" role="img" aria-label="Pylväskuvaaja mittakaavassa: energiat, kun 20 gramman magneetti on pudonnut metrin pituisen putken läpi. Muoviputkessa potentiaalienergian väheneminen 196 millijoulea on kokonaan muuttunut liike-energiaksi, eikä sisäenergiaa synny. Kupariputkessa potentiaalienergia vähenee yhtä paljon, mutta liike-energiaa on vain 0,2 millijoulea, niin vähän ettei pylväs näy, ja lähes kaikki, 196 millijoulea, on muuttunut putken sisäenergiaksi." style="max-width:100%;font-size:24px">
   <line x1="100" y1="227.5" x2="560" y2="227.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -211,7 +330,7 @@ Moni ajattelee, että kupariputki hidastaa magneettia, koska magneetti tarttuu k
 ## Tiivistelmä
 - Lenzin laki: induktiovirran oma magneettikenttä vastustaa sitä muutosta, joka induktiovirran synnyttää. Lähestyvää magneettia rengas hylkii, loittonevaa se vetää.
 - Lenzin laki seuraa energian säilymisestä. Työ, joka tehdään magneettia liikutettaessa, muuttuu induktiovirran sähköenergiaksi ja edelleen johtimen sisäenergiaksi: $Q = mgh - \tfrac{1}{2} m v^2$.
-- Metallikappaleeseen syntyy muuttuvassa magneettikentässä pyörrevirtoja. Ne jarruttavat liikettä sitä voimakkaammin, mitä suurempi vauhti on, ja jarrutuksen teho on $P = F v$.
+- Metallikappaleeseen syntyy muuttuvassa magneettikentässä pyörrevirtoja. Tavallisilla vauhdeilla ne jarruttavat liikettä sitä voimakkaammin, mitä suurempi vauhti on, ja jarrutuksen teho on $P = F v$.
 - Pyörrevirtoja hyödynnetään induktiojarrussa, induktioliedessä ja metallinilmaisimessa. Muuntajan ja moottorin rautasydän kootaan eristetyistä levyistä, jotta pyörrevirrat ja niiden energiahäviö jäävät pieniksi.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: induktioliesi, jonka lasipinnalla on teräskattila. Kattilassa vesi kiehuu ja siitä nousee höyryä. Lasipinnan alla näkyy leikkauskuvana kuparinen kela. Liekkiä tai hehkuvaa levyä ei ole." style="max-width:100%;font-size:24px">

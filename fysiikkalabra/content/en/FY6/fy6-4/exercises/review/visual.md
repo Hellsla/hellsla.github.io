@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1cb86e61c1970f90
+CONTENT-HASH: 794429b20955f5b7
 
 ## Blocking
-- none
+- None.
 
 ## Polish
-- [Minor] fy6-4-L1-02, L1-05, L1-08, L2-04 (reciprocal hint) — "1/R" is plain text (house rule NOTES §1 would rate this Major; may wait: teacher-approved text, readable, meaning unchanged) — write "$\dfrac{1}{R}$" as inline maths: "The parallel formula gives $\tfrac{1}{R}$ first."
+- None.
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-4-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
-- Hint text diff of commit 91f30cc2.
-- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
+- Delta review of the diff.
+- Own 390 px captures from preview/en (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the changed answer-box sentence of the task card.
+- The added "exact" flag changes no visible text; wrong-number feedback not triggered.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

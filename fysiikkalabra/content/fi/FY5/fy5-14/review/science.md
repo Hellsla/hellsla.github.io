@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 01c53ad511310d23
+CONTENT-HASH: be09786ce44c0daa
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:231 — the spectrum item asks for the "soitetun sävelen" fundamental, but the text says the student sang a vowel. — Write "lauletun sävelen".
-- inquiry.json:258 (fft, step 2) — "vähintään kaksi kertaa" states Nyquist as ≥. Strictly it is more than twice (C). — Optionally "yli kaksi kertaa".
-- glossary.json (huojunta, Doppler-ilmiö) — the glossary has f_h, v_s, v_h where the lesson has f_H, v_L, v_H. — Align the symbols (shared file).
+- lesson.md:468 — only the source's speed is limited, but the formula for a listener moving away also needs v_H < v — “nopeudet ovat pienempiä kuin äänen nopeus”.
+- inquiry.json:296 — the reasonableness check speaks of narrowing points, while the task speaks of the area's height — “neljä matalaa kohtaa”.
 
 ## Checked
-- One script recomputed every number beside lesson-answers.py, and all agree. Example: 30,0 m/s, 341,10 / 285,78 / 55,3 Hz, rise 30 vs fall 25 Hz. Error-spotting: 586/659 Hz. Transfer: 2076,8 Hz, mistakes 1929/2012 Hz. Check 2: 342,9 m/s, mistakes 0,343/686. Beats: 4,0 Hz. Exit ticket: 3 / 438,5 Hz. Retrieval: 0,486 m.
-- sim.js ported to Python: the arrival-time solution for A and B, the front spacing and the glow timing are right. At u = 0/34/102 m/s it gives 444,4/571,4 Hz (source moving) and 440/520 Hz (listener moving), λ_A 0,765/0,595 m. These match every feedback and model answer.
-- Experiments: tila and f0 locked, only u varied (step 2, 34 and 102 reachable). simState holds fA, fB, lamA. u ≤ 150 < v. Model box: still air, one line, constant speed, model values.
-- Doppler: derived from front spacing (source) and meeting rate (listener). Conditions stated: no wind, motion along the line, one mover, v_L < v. Constant pitch at constant speed and the gradual drop at the roadside are said the same way in the misconception text, ennuste-1, the example and the reflection.
-- Every choice item has exactly one correct option, and each distractor's feedback is right.
-- Figures: pressure peaks sit at the compressions; the log-band edges are at 20 Hz and 20 kHz; spectrum peaks at 200–1000 Hz with the largest at 400 Hz; 4 beats per second; Doppler λ_B/λ_A ≈ 1,4/0,6.
-- Timbre, harmonic series, octave and FFT resolution (10 Hz) are right; the fundamental is the peak spacing, not always the tallest peak.
-- The speed-of-sound table and its reasoning, frequency unchanged at a boundary, and the infrasound and ultrasound examples are right.
-- Scope is within FY5 sound; the Doppler formulas are marked Lisätiedoksi.
+- Both findings of the previous round are corrected: lesson.md:384 gives the peak spacing f₁ for a string and an open pipe and 2f₁ for a pipe closed at one end; the third misconception no longer mentions the spacing.
+- Own script, arrival times by numerical root search: moving source 444.4 and 571.4 Hz (B 363.6 and 307.7), λ 0.765 and 0.595 m; moving listeners 440 and 520 Hz (B 360 and 280), λ 0.85 m.
+- Train 341.10, 285.78 and 55.3 Hz; violin 437 Hz; moped 586 and 659 Hz; buzzer 2077 Hz, mistakes 1929 and 2012 Hz; microphones 343 m/s; siren 0.49 m; all agree with lesson-answers.py.
+- sim.js (read, not run): arrival equations and spacing are right in both cases, no Doppler formula is used; each experiment locks the case and f₀ and varies only the speed.
+- Doppler picture (measured from the capture): spacing in front to behind about 0.42, expected 0.6/1.4 = 0.43 at 0.4 v; the lower fronts are concentric and even.
+- Spectrum and beat task graphs match their answers: peaks 200–1000 Hz with 400 Hz strongest; tallest at 0, 0.25, 0.50, 0.75 and 1.00 s.
+- Pressure maxima lie at the compressions; the two waves of the beat figure differ by two vibrations over two beat periods.
+- Exactly one correct option in each choice; feedback, hints, model answers and exit ticket agree with the theory.
+- Sound speeds, 17 m–1.7 cm, hearing range, FFT resolution 10 Hz and the sampling condition are right.
+- Hash unchanged at the end.

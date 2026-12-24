@@ -287,7 +287,7 @@ Tarkistus: hyötysuhde $167\,\%$ olisi yli $100\,\%$, ja oikea tulos sopii rivii
 **Annettu:** kuvasta luettu: tuleva nuoli $8$ ruutua paksu, hyötyenergian (liike-energian) nuoli $2$ ruutua paksu, tuleva energia $E_\text{o} = 240\,\text{J}$
 **Kysytty:** moottorin hyötysuhde $\eta$ prosentteina
 **Periaate:** Nuolen paksuus on mittakaavassa verrannollinen energiaan, joten hyötysuhde on hyötynuolen ja tulevan nuolen paksuuksien suhde. Sama suhde saadaan myös energioista.
-**Kuvaajan lukeminen:** Luetaan energiavuokaaviota: tuleva nuoli kattaa $8$ ruutua ja vihreä hyötynuoli $2$ ruutua. Nuolten paksuudet luetaan ruutupaperin viivoista.
+**Kuvaajan lukeminen:** Luetaan energiavirtakuviota: tuleva nuoli kattaa $8$ ruutua ja vihreä hyötynuoli $2$ ruutua. Nuolten paksuudet luetaan ruutupaperin viivoista.
 **Kaava:** $$ \begin{aligned} \eta &= \dfrac{E_\text{a}}{E_\text{o}} \\ &= \dfrac{\text{hyötynuolen paksuus}}{\text{tulevan nuolen paksuus}} \end{aligned} $$
 **Muunnokset:** Ruutuja ei tarvitse muuttaa jouleiksi, koska paksuuksien suhde on lukuarvo. Prosentteina $\eta \cdot 100\,\%$.
 **Sijoitus:** $\eta = \dfrac{2}{8} = 0{,}25 = 25\,\%$

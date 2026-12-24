@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 259b20cab565b718
+CONTENT-HASH: 002441f145688541
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- batch delta review: listed figure, simulation and 1280 px captures (current), diff text; opened Pohjatiedot box at 360 px (new prior texts).
+batch delta review: fig-N-390 of the listed figures (montage), fig-row-1280, the text diff.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

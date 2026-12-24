@@ -1,16 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 3de6b1d57fce91b7
+CONTENT-HASH: 8616043862b95f24
 
 ## Blocking
 
 ## Polish
-- solutions.md:111 — the chain starts from d_max − d_min = 2A; a first row d_max = D + A, d_min = D − A (as in the later L3 task) would be the more basic start — optional.
+- solutions.md fy5-7-L3-05 — the model answer to part c sits inside "Järkevyys" as "Kohta c)", so a student looking for it can miss it — give c its own **Mallivastaus** paragraph before Järkevyys.
+- solutions.md fy5-7-L2-05 and L2-07 — heading "Kuvaajan lukeminen" although the data are read from a table — "**Taulukon lukeminen:**".
+- solutions.md fy5-7-L3-04 Annettu — "levossa lyönti 6 eli kuudennen lyöntivälin loppu" is hard to parse — "Annettu: kuuden lyöntivälin kokonaisaika levossa $t_\text{lepo} = 4{,}96\,\text{s}$ ja rasituksen jälkeen $t_\text{rasitus} = 2{,}77\,\text{s}$".
+- solutions.md fy5-7-L1-06, L1-08, L1-09 — no **Annettu** line (the other solutions have one) — add the given values.
+- exercises.json fy5-7-L2-07 text — straight quotation marks around the student's claim — use ”…”.
 
 ## Checked
-- Delta review. The packet diff flattens the aligned blocks into one line; the source has `\begin{aligned}` rows with the equals signs aligned, one equation per row.
-- Each Kaava step now starts from the basic equation (f = 1/T, T_n = nT, B = 2π/T, d_max = D + A, t_6 = 6T) and is simplified symbolically to the end, ready to substitute.
-- The final symbolic form is exactly what the Sijoitus step uses; the answers, tolerances and numbers are unchanged.
-- The L3 sine task chain (sin = 1/2, argument π/6, t = T/12) can be followed row by row.
-- The split paragraphs (L1-06, L1-08, L2-05 b, L2-07, L3 graph task) keep the content and read better.
-- The Finnish text is unchanged apart from the paragraph splits.
-- A 360 px layout was not re-read; the deterministic layout checks are ok.
+- Read: the whole packet (lines 1-945); captures open-exercises 1280-5/-6/-7, L2-1280-5, L3-1280-5, stage-exercises-390-1. Lesson, inquiry and simulation not opened.
+- Counts 9/7/5 (21); levels fit; no task repeats the worked example (L2-01 reuses its model but reads A and T from a graph).
+- All numeric answers recomputed, L1-01 to L3-05: agree.
+- Choice distractors are real misconceptions with repairing feedback (period/frequency, half period, 2A).
+- Task figures give the needed values without marking the answer; descriptions carry the same data.
+- Graph reading, data tasks (L2-05, L2-06, L3-04, L3-05) and error analysis cover the slot's goals, including the sine model.
+- Solutions are followable; L3-01 explains $\sin 30^\circ$ rather than assuming an inverse sine.
+- Situation first, question last; contexts familiar.
+- 390 px: task card, figure and options readable, nothing clipped.

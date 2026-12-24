@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8714d203727c4572
+CONTENT-HASH: d063b07795a84415
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] fy4-s1 b) figure 3 at 390 px — the labels of the force diagram are small on a phone (about 11 px rendered); the geometry and colours are correct and the description is complete. Optional enlargement.
-- [Minor] fy4-s2/s3 Kaava lines — a few start with the law's name in a sentence-initial position ("Mekaniikan energiaperiaate ...") and then break into long single paragraphs; still readable, no change required.
+- [Minor] model answers (task 1 b, task 3 e; carried, not re-checked): "- " lists show as hyphen lines — use real markdown lists.
+- [Minor] task 1 b skier figure (carried): label G_x sits on the box outline — move it outward.
+- [Minor] for science (carried): task 3 "Yleisiä virheitä" blames c-kohta for a wrong km/h conversion, but c has none — point it to b.
+- [Minor] tasks 1 and 3 (carried): Hyväksytään myös comes before Yleisiä virheitä, task 2 and the exam the reverse — use one order.
 
 ## Checked
-- Kaava text read in solutions.md for all parts: each starts from the basic law (Newton II, energy principle, p_ennen = p_jälkeen, impulse principle), then the derived formula, symbolic simplification to the end ("Massa supistuu"), then Sijoitus into the last symbolic form.
-- FY4-sovella-fig-1-390.png (v,t graph: markers vs fitted lines, units, labels), fig-3 (slope force diagram, dashed components, colours), fig-4 (a,v graph, dashed extrapolation to v = 0), fig-5 (collision before/after, v blue, p purple).
-- FY4-sovella-page-390-12.png (rubric rows with inline maths) and -30 (e-part model answer): nothing clipped, formulas inline and legible.
+- Delta only: the one change since the previous report, task 3 e question ("mäenlaskujen toistaminen"), viewed at 390 and 1280 px on the built preview/ (own Playwright captures, not screenshot.py).
+- The new wording renders and fits; page width equals viewport, no .katex-error or script errors.
+- Figures and the rest of the page were not reopened; they rest on the previous report. "yksiköineen" is accepted, so that note is dropped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

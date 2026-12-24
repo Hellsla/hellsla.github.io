@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 3895b625532cb6b0
+CONTENT-HASH: e4870d9399e9f68c
 
 ## Blocking
+- None.
 
 ## Polish
-- [Minor] tasks.json k7 marking e) — "about 390 A (more precisely 470 A)" and "about 610 W (more precisely 870 W)" read as contradictions — "(about 470 A if the voltage drop is taken into account)".
-- [Minor] solutions.md k7 d) Principle — "are not in the short-circuit circuit" — "are not part of the short circuit".
-- [Minor] balance figure (k6) — the label "balance" starts on the outline of the balance — move it about 8 units right.
-- [Minor] k5 — "standlight burns", "burning time" — "stays lit", "lighting time".
-- [Minor] k2 marking — "At 1.0 V R ≈ 8.9 Ω" — add a comma: "At $1.0\,\text{V}$, $R$ …".
+- [Minor] tasks.json fy6-k7 e criteria — "battery bank" (twice); the task says "battery pack" — use "battery pack".
+- [Minor] solutions.md fy6-k7 d — "the short-circuit circuit" — "the short-circuit path".
+- [Minor] solutions.md fy6-k5 d (390 px) — breaks as "1.6 / -fold" — "makes the burning time about $1.6$ times as long".
+- [Minor] solutions.md fy6-k3 Also accepted (390 px) — stacked inline fractions collide — "$2.945\,\text{V} : 231\,\Omega$" and "$3.015\,\text{V} : 209\,\Omega$".
+- [Minor] koe fy6-k6 figure — "balance" touches the balance outline — move the label a few px right.
 
 ## Checked
-Own Playwright captures of preview/en/FY6-koe.html, all task details open: 360 px whole page in tiles, 1280 px sampled segments, all seven figures at full size, overflow and KaTeX-error probe at 360 and 390 px (clean).
+- Full review. Read line by line: koe tasks.json strings, solutions.md, figure texts (en).
+- Own captures of preview/en/FY6-koe.html, every hint, rubric and solution open: the whole page at 390 px in readable tiles (all 18), and at 1280 px as a scaled-down overview (layout only).
+- 390 and 1280 px: page width = viewport, no KaTeX errors, no raw TeX.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish n/a (English: 4) · accessibility 4

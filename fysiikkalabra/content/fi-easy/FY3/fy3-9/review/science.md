@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ea383fd9655c6d10
+CONTENT-HASH: 3ae58b2d72a5d9dc
 
 ## Blocking
 
 ## Polish
-- inquiry.json exp-2 question, correct feedback — "kaasun γ ei ole vakio kuten metallin α" reads as if a metal's α were exactly constant; it only varies much less. Could say "toisin kuin metallin α, joka muuttuu vähän". (C, not blocking.)
-- lesson.md Ydinajatus, isokoorinen sentence — the condition "kaasun määrä sama, harva kaasu" is stated in the sentence before it (isobaric) and in Kaava. Repeating "samoin" there would tie it to the isochoric case as well.
-- sim.js last line — a duplicated trailing comment ("three significant figures" after `tx`). Code only; students do not see it.
+- content/fi-easy/FY3/fy3-9/inquiry.json:154, 197 — "Tallenna mittaus" "lisää vain pisteen simulaation kuvaajaan": the button also adds a row to the simulation's own table (sim.js `rows.push`, rendered in `.sim-table`) — e.g. "lisää pisteen simulaation kuvaajaan ja rivin simulaation omaan taulukkoon".
 
 ## Checked
-- I recomputed every number in one script: worked example (1,036 → 1,0 l, about 30 %, pV 80,8 kPa·l), the misconception (1,04 l, 3,5 %), the pysähdy boxes (×3, 1,07), kertaus (2020 N, 5,1 MN, 2,0 N), pred-1/2/3, γ = 1/293, ruisku pV column (5040/5050/5430, 168 kPa, about 8 %), virhe (252,5 → 250, 40), siirto (1,0693, mistakes 2,10 and 0,00107), check-c2 (1,0999), check-2 (120, 108, 0,12) and the exit ticket (160). All agree; lesson-answers.py matches.
-- Kaava figure (boyle-graphs) is to scale as its label says: every point and both curves give pV ≈ 2000 kPa·ml within pixel rounding. In the absolute-zero figure, V/T and p/T are constant over 253–373 K and the dashed extension passes through the origin.
-- Conditions are stated where the laws are used: closed amount of gas, isothermal case, total pressure rather than gauge pressure, thin gas, kelvins, and that the extrapolation to 0 K is a model prediction (a real gas condenses first).
-- Causality: in the micro model the halved volume doubles the hit rate per unit area at unchanged speed. pred-2 explains the free-piston mechanism. Every distractor's feedback names the real misconception.
-- Exactly one correct option in every choice item. Every distractor is really wrong, with right feedback (leak lowers pV, while rapid compression warms the air and raises it).
-- Experiments: exp-1 locks the mode and θ and varies V; simState gives p (Pa) and constant = pV (J). exp-2 locks the mode and varies θ; the adapter gives T, Vgas and VperT. All requested values are inside the slider ranges.
-- Simulation: the formulas pV/T = const are implemented correctly in all three modes. Speed ∝ √T. The hit rate ∝ √T/V shows p qualitatively. The axes start at zero and the ranges hold the extremes (250 kPa, 72,2 ml, 144 kPa). The calc box says the values come from the model and are not measurements. The graphics-only change alters no physics (screenshots at 1280 px and of exp-2).
-- Scope is FY3 (gas changes of state, verifying Boyle's law, 1/V column). Units are right (1 kPa·l = 1 J). Significant figures are justified.
-- The explain model answers (johtopäätös, check-3) agree with the theory and keep model values apart from the invented example data.
+- Delta review: I judged the packet's diff in its context (both experiments in inquiry.json, the lesson.md changes, the theory sentences on proportionality to kelvins); I did not reread the whole chapter or recompute the unchanged tasks.
+- Experiment 2: in sim.js the red point is the current state on V = V₀T/T₀, and the dashed line runs from the −50 °C end of the line to the origin, so the new question has one answer, 0 K; lesson.md:157 says the extension is the model's prediction and a real gas condenses first.
+- Own values: V = 38.1, 50.0, 60.2 and 72.2 ml at −50, 20, 80 and 150 °C, V/T = 0.1706 ml/K, 1/293 K ≈ 3.4·10⁻³ 1/K; experiment 1: p = 200, 100 and 50 kPa at 25, 50 and 100 ml, pV = 5 J.
+- Setups still isolate the varied parameter (mode and temperature locked in 1, mode locked in 2, p₀ constant).
+- Button names match lang/fi-easy.json.
+- Figure 3 (390 px capture, figures.py diff): heat Q enters from below at the T₁ container; weight unchanged and V₂ > V₁ in the isobaric part, piston level unchanged and gauge reading higher in the isochoric part; the aria text agrees.
+- lesson.md: "yksiköineen" → "yksikköineen" is spelling only; the substitution it introduces is not affected.
+- Simulation judged from code and captures, not run. Hash the same at the start and the end.

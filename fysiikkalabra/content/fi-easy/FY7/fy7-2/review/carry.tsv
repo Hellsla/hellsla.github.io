@@ -36,3 +36,16 @@ date	reviewer	from	to	base	categories
 2026-12-02	pedagogy	a7ba32c6ba5e8651	02462c047a6c717c	45044e4107ae	photo,teacher-figure
 2026-12-22	science	f89eda891b141187	b5a975b864472d94	d0da0021f130	teacher-figure
 2026-12-22	pedagogy	f89eda891b141187	b5a975b864472d94	d0da0021f130	teacher-figure
+2026-12-22	science	47f57ecb9c39cc40	6dd0b3169e2aee14	0f92547858b7	teacher-text
+2026-12-22	pedagogy	47f57ecb9c39cc40	6dd0b3169e2aee14	0f92547858b7	teacher-text
+2026-12-22	visual	47f57ecb9c39cc40	6dd0b3169e2aee14	0f92547858b7	teacher-text
+2026-12-23	science	f89eda891b141187	fbf3c5f9e18cf4a1	d0da0021f130	teacher-figure,teacher-text
+2026-12-23	pedagogy	f89eda891b141187	fbf3c5f9e18cf4a1	d0da0021f130	teacher-figure,teacher-text
+2026-12-23	visual	b5a975b864472d94	fbf3c5f9e18cf4a1	33ec4929efc0	teacher-text
+2026-12-23	science	c94095de4450cf29	f923c8296a78c885	846feb674fb8	photo,teacher-figure
+2026-12-23	pedagogy	f923c8296a78c885	d36ff2f99297d870	d192194f5676	teacher-text
+2026-12-23	visual	f923c8296a78c885	d36ff2f99297d870	d192194f5676	teacher-text
+2026-12-23	science	52565f8e60a263b2	97f3c343893e5739	f60eb315ebae	objective-form
+2026-12-24	science	82e27ba60cba53dd	582e590b247e1259	c1d2c0a5ea4d	teacher-text
+2026-12-24	pedagogy	82e27ba60cba53dd	582e590b247e1259	c1d2c0a5ea4d	teacher-text
+2026-12-24	visual	82e27ba60cba53dd	582e590b247e1259	c1d2c0a5ea4d	teacher-text

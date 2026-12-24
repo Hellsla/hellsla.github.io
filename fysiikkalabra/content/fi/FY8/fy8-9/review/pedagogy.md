@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9fad561987b74e60
+CONTENT-HASH: ad8810f2feec3ab1
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json siirto, vihje 3 — ”suuruusluokka” on väärä sana rajojen arvioinnille. Nyt: ”Tarkista suuruusluokka: $4 < 6 < 8$, joten …”. Ehdotus: ”Arvioi ensin karkeasti: $4 < 6 < 8$, joten …”.
-- lesson.md:162 — Nyt: ”Kuinka pian aktiivisuus on $100\,\text{MBq}$?” Ehdotus: ”Kuinka pitkän ajan kuluttua aktiivisuus on laskenut arvoon $100\,\text{MBq}$?”
-- lesson.md:65 — $N$:llä ei ole yksikköä, joka erottaisi merkitykset. Nyt: ”Yksikkö kertoo, kummasta on kyse:”. Ehdotus: ”$A$:n ja $\lambda$:n merkityksen näkee yksiköstä:”.
+- inquiry.json:5 — carried over, not re-read: "puoliintuu aina samassa ajassa" on the first screen hints at Ennuste 1. — "selittämään, miten satunnaisesti hajoavista ytimistä muodostuu säännöllinen hajoamislaki."
+- inquiry.json (sovitus) — carried over: a non-optional task needs Graphical Analysis Pro. — "Jos ohjelmaa ei ole, avaa vihje 3."
+- inquiry.json — carried over: the workload fills a whole hour. — Mark "virhe" optional.
 
 ## Checked
-- Recheck of the fix only: `siirto` now has three `mistakes` (10,8 missing ln 2; 36,1 ratio taken as number of half-lives; 10,0 linear decay).
-- Each value is distinct from the others and from 15,5 h; each feedback names the error and repairs it without stating the answer.
-- The rest of the lesson stands as judged in the previous round (path, predictions and experiments, figures, core tasks, captures).
-- 10,8 feedback now states ln 6,00 / ln 2 ≈ 2,58 against ln 6,00 ≈ 1,79: names the error, repairs it, leaves the last multiplication to the student.
-- Hash the same at the start and the end.
+- Delta review: read the packet's header, previous report, diff, capture list and instructions only.
+- "näin säännöllisesti" is now "niin säännöllisesti" in the lead and the reflect prompt; correct Finnish, discloses nothing.
+- The rest rests on the earlier PASS; not re-read. No captures opened.

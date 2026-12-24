@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 97854710f96b1809
+CONTENT-HASH: 9ad91d1e98bb60e6
 
 ## Blocking
 
 ## Polish
-- Block 3 (canteen): the answer largely restates the jälkikaiunta paragraph just above, so it is a recall check, not a reasoning one. Acceptable for a stop-and-think; if wanted, ask what happens to the level at the far end of the room.
-
-## Vanhan sisällön löydökset
-- inquiry.json ennuste-1/ennuste-2 `pending`: "Teoriatiivistelmän" instead of the house stage name "Teoria" (CLAUDE.md Lesson page 5).
+- content/fi-easy/FY5/fy5-16/lesson.md:66 — "Työmelu laissa" on yksi noin 142 sanan kappale, jossa on kolme raja-arvoa velvollisuuksineen; selkeäkieliselle tekstiseinä. — Tee taulukko (80 / 85 / 87 dB(A): mitä silloin pitää tehdä) ja erilliset lyhyet kappaleet huippuarvoista ja vapaa-ajasta.
+- content/fi-easy/FY5/fy5-16/inquiry.json (mittaus, johtopaatos) — puhelimella vain Tutki 1 näkyy; mittausaineisto, jota Tila-akustiikka ja johtopäätös tarvitsevat, on Lisää tutkittavaa -laatikossa. — Merkitse mittaus `"core": true`.
+- content/fi-easy/FY5/fy5-16/inquiry.json (ennuste-1, vaihtoehdon perustelu) — oikean vaihtoehdon "intensiteetti on moninkertainen" ei erota sitä 4 h -vaihtoehdosta, joka myös olettaa suuremman intensiteetin. — "Noin 1 h, koska intensiteetti on noin kahdeksankertainen" tai jätä perustelut pois kaikista.
+- content/fi-easy/FY5/fy5-16/lesson.md:62 — "lyhentää moninkertaisesti aikaa" on vaikea ilmaus. — "Siksi jo muutaman desibelin nousu voi lyhentää vertailuaikaa puoleen tai neljäsosaan."
 
 ## Checked
-Scope: only the three pysahdy blocks (teacher 2026-11-20). Easy-Finnish blocks use shorter sentences; same content.
-- Block 1 (pain, after the hearing-damage paragraph and scale figure): answerable from the paragraph (pain only at about 120 dB, hair cells do not regenerate); does not give away the hook's answer (level and time).
-- Block 2 (115 dB, after the formula and exposure figure): n = 30/3 = 10, 8 h / 1024 = 28,1 s correct; uses the just-taught formula; differs from the 94 dB of the prediction and the 100 dB of the worked example, so nothing later is given away.
-- Block 3 (canteen, after the decay figure): physics correct (reflections fill the room, slow decay, raised voices); consistent with the text; sits in Teoria, after the Tutki stage, so it does not pre-empt the investigation.
-- Rendering at 360 px with answers opened: no overflow (page width 360), 17 px text, summary 40 px high, formulas intact (checked block 2 visually).
-- Hash at start and end equal.
+- Luettu koko paketti (rivit 1–757); kaappauksista contact-1, tutki-390-1, teoria-390-2 ja ennusta-1280-1.
+- Oppimispolku: melu ja kuulo, annos, laki, torjunta, akustiikka, vastamelu, kaiutin ja mikrofoni; slotin tavoitteet.
+- Ennusteet ennen näyttöä; palaute avautuu vasta teorian näyttämisen jälkeen.
+- Aineistot (annostaulukko, kenttä ja luokka) antavat opiskelijalle tulkittavaa; esimerkkiaineisto on merkitty keksityksi.
+- Kuvat kappaleidensa vieressä ja luettavat 390 px:ssä; väri ei ole ainoa merkki.
+- Esimerkki vaiheistettu seitsemään; vaimennustehtävä ei toistu tarkistuksissa sellaisenaan.
+- Virhe-, siirto- ja tarkistuspalautteet korjaavat väärinkäsitykset (desibelien jako, etäisyys, tulpat).
+- Lähtölippu testaa annoksen ja kuulovaurion ydinajatuksen.
+- Harjoitustehtäväsarjaa ei arvioitu.

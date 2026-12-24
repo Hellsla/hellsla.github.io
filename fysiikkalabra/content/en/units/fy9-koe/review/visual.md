@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3cdbb20d29217efb
+CONTENT-HASH: 5451f62a4627b79c
 
-(one line: delta review of s2 d, s3 c, s4 c under B 312; source text only, no renders; the rest not re-judged)
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] s2 d error_sources: decimal point and units correct; nothing to change.
+- [Minor] en sovella/tasks.json, conclusion detail — ”So the resistance … is about $0.5$–$3\,\Omega$, so it is larger …” has a doubled so — ”… $0.5$–$3\,\Omega$, which is larger than …”.
 
 ## Checked
-- Diff of en tasks.json (s2 d, s3 c, s4 c criteria and points); no captures opened, source text only.
-- Math notation: $...$ intact, units as \,\Omega / \,\text{W} etc., \cdot not x; JSON parses.
-- Terms consistent across fi, en, fi-easy (contact resistance, systematic error, reasonableness criterion); merged criteria read as one sentence group, lengths acceptable.
+- Diffi fi-lähdettä vasten (s4 b:n vihje 2, yhtäpitävä, kaksi virkettä); ei KaTeX-virheitä eikä vaakaylivuotoa 390 ja 1280 px.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

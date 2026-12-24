@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c8f88dc542a7a393
+CONTENT-HASH: 4880eba7c2053960
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] exercises.json L1-02, L1-05, L1-09, L2-02, L2-09 feedback — "etäisyys on potenssissa kaksi" — "Coulombin laissa etäisyys korotetaan toiseen potenssiin."
-- [Minor] L2-07 — "Opiskelija" while FY6 9 says "oppilas" — use one word.
+- [Minor] L2-05, L2-07 task text (pre-existing): after the displayed constant $k$ a lone "." starts the next line at 390 px; set $k$ inline or drop that period.
+- [Minor] L2-07: "Opiskelija" where the set otherwise moved to "oppilas"; use one word.
 
 ## Checked
-- Delta (commit ca2e056400): own 360 px captures of preview fi-easy/fy6-10.html, L1-02 feedback for value 0.0002107 and L2-01 feedback for 0.4045; both earlier Majors are fixed; k, r² and r render as maths. Earlier findings on unchanged text stand.
+Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L1-06, L2-10, L2-05, L2-07), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

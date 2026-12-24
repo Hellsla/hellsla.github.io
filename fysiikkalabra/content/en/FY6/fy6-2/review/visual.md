@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7f89ea86e84d9663
+CONTENT-HASH: 30cb012ab6a1fe45
 
 ## Blocking
+- None.
 
 ## Polish
-- [Minor] sim and figures (fig-6 to fig-9) — the task circuit diagrams are small at 390 px (about 160 px wide drawing) — widen if the figures are next edited.
+- [Minor] inquiry.json — "...stops the current in series and because of the small resistance of the ammeter connected in parallel, the current bypasses the lamp" is hard to parse — "... and that, because of the small resistance of the ammeter, connecting it in parallel makes the current bypass the lamp".
 
 ## Checked
-batch delta review: fy6-2 sim-390, fig-1 to fig-9-390, fig-row-1280, the changed sentence in the diff.
+- batch delta review (en): montage of the packet's listed figure captures at 390 px; diff as given in the batch packet.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

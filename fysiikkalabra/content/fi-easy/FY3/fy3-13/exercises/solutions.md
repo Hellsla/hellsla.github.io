@@ -56,7 +56,7 @@
 **Muunnokset:** Molemmat paineet ovat barina. Osamäärässä $p_1/k$ yksikkö bar supistuu, joten pascaleiksi muuntamista ei tarvita. Lämpötilaero $95{,}0\,{}^\circ\text{C} - 15{,}0\,{}^\circ\text{C} = 80{,}0\,{}^\circ\text{C}$ on sama kelvineinä.
 **Sijoitus:** $k = \dfrac{(1{,}360 - 1{,}050)\,\text{bar}}{(95{,}0 - 15{,}0)\,{}^\circ\text{C}} = \dfrac{0{,}310\,\text{bar}}{80{,}0\,{}^\circ\text{C}} = 0{,}003875\,\tfrac{\text{bar}}{{}^\circ\text{C}}$ ja $\theta_0 = 15{,}0\,{}^\circ\text{C} - \dfrac{1{,}050\,\text{bar}}{0{,}003875\,\tfrac{\text{bar}}{{}^\circ\text{C}}} = 15{,}0\,{}^\circ\text{C} - 270{,}97\,{}^\circ\text{C} = -255{,}97\,{}^\circ\text{C}$
 **Vastaus:** $-256\,{}^\circ\text{C}$. Vastauksessa on kolme merkitsevää numeroa, koska paine-ero $0{,}310\,\text{bar}$ ja lämpötilaero $80{,}0\,{}^\circ\text{C}$ tunnetaan kolmella numerolla. Lopuksi vähennys $15{,}0 - 271$ antaa tuloksen kokonaisina asteina.
-**Järkevyys:** Paine kasvaa noin $0{,}310\,\text{bar}$ kahdeksassakymmenessä asteessa. Yksi bar vastaa siis noin $270\,{}^\circ\text{C}$. Toinen tarkistus tehdään kelvineillä. Suhde $$\begin{aligned} p_1/p_2 &= 1{,}050/1{,}360 \\ &= 0{,}772 \end{aligned}$$ on lähellä suhdetta $$\begin{aligned} T_1/T_2 &= 288{,}15/368{,}15 \\ &= 0{,}783 \end{aligned}$$. Tulos on siis lähellä arvoa $-273{,}15\,{}^\circ\text{C}$. Ero johtuu kahden pisteen mittausvirheestä, joka kasvaa pitkässä ekstrapoloinnissa.
+**Järkevyys:** Paine kasvaa noin $0{,}310\,\text{bar}$ kahdeksassakymmenessä asteessa. Yksi bar vastaa siis noin $260\,{}^\circ\text{C}$ ja $1{,}05\,\text{bar}$ noin $270\,{}^\circ\text{C}$. Toinen tarkistus tehdään kelvineillä. Suhde $$\begin{aligned} p_1/p_2 &= 1{,}050/1{,}360 \\ &= 0{,}772 \end{aligned}$$ on lähellä suhdetta $$\begin{aligned} T_1/T_2 &= 288{,}15/368{,}15 \\ &= 0{,}783 \end{aligned}$$. Tulos on siis lähellä arvoa $-273{,}15\,{}^\circ\text{C}$. Ero johtuu kahden pisteen mittausvirheestä, joka kasvaa pitkässä ekstrapoloinnissa.
 
 ## fy3-13-L2-02
 **Annettu:** kaksi ääriviivaa $p = 100\,\text{kPa} + 0{,}380\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot \theta$ (jyrkempi) ja $p = 102\,\text{kPa} + 0{,}350\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot \theta$ (loivempi)
@@ -91,7 +91,7 @@
 ## fy3-13-L3-01
 **Annettu:** päätepisteet $106{,}0 \pm 1{,}0\,\text{kPa}$ lämpötilassa $20{,}0\,{}^\circ\text{C}$ ja $137{,}0 \pm 1{,}0\,\text{kPa}$ lämpötilassa $100{,}0\,{}^\circ\text{C}$. Jyrkin ääriviiva kulkee pisteiden $(20{,}0\,{}^\circ\text{C};\ 105{,}0\,\text{kPa})$ ja $(100{,}0\,{}^\circ\text{C};\ 138{,}0\,\text{kPa})$ kautta. Loivin kulkee pisteiden $(20{,}0\,{}^\circ\text{C};\ 107{,}0\,\text{kPa})$ ja $(100{,}0\,{}^\circ\text{C};\ 136{,}0\,\text{kPa})$ kautta.
 **Kysytty:** epävarmuus $\Delta\theta_0$ celsiusasteina ja syy siihen, miksi tulos on suurempi kuin seitsemän pisteen aineistolla
-**Periaate:** Mitä jyrkemmän tai loivemman suoran sallitaan, sitä laajempi on nollapisteiden väli. Laske kummankin ääriviivan nollapaine suoran kahdesta pisteestä. Epävarmuus on näiden kahden arvon välin puolikas.
+**Periaate:** Mitä jyrkempi tai loivempi suora sallitaan, sitä laajempi on nollapisteiden väli. Laske kummankin ääriviivan nollapisteen lämpötila suoran kahdesta pisteestä. Epävarmuus on näiden kahden arvon välin puolikas.
 **Kaava:** $$\begin{aligned} k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\ 0 &= p_1 + k(\theta_0 - \theta_1) \\ k(\theta_0 - \theta_1) &= -p_1 \\ \theta_0 &= \theta_1 - \dfrac{p_1}{k} \\ \Delta\theta_0 &= \dfrac{\theta_{0,\text{max}} - \theta_{0,\text{min}}}{2} \end{aligned}$$
 **Muunnokset:** Muunnoksia ei tarvita. Paineet ovat kilopascaleina ja lämpötilat celsiusasteina. Lämpötilaero $100{,}0\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 80{,}0\,{}^\circ\text{C}$ on sama kelvineinä.
 **Sijoitus:** Jyrkin: $k = \dfrac{(138{,}0 - 105{,}0)\,\text{kPa}}{80{,}0\,{}^\circ\text{C}} = 0{,}4125\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ ja $\theta_0 = 20{,}0\,{}^\circ\text{C} - \dfrac{105{,}0\,\text{kPa}}{0{,}4125\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -234{,}55\,{}^\circ\text{C}$. Loivin: $k = \dfrac{(136{,}0 - 107{,}0)\,\text{kPa}}{80{,}0\,{}^\circ\text{C}} = 0{,}3625\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ ja $\theta_0 = 20{,}0\,{}^\circ\text{C} - \dfrac{107{,}0\,\text{kPa}}{0{,}3625\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -275{,}17\,{}^\circ\text{C}$. Siis $\Delta\theta_0 = \dfrac{-234{,}55 - (-275{,}17)}{2}\,{}^\circ\text{C} = 20{,}31\,{}^\circ\text{C}$
@@ -122,7 +122,7 @@
 ## fy3-13-L1-06
 **Kysytty:** mitä lämpötila $0\,\text{K}$ eli absoluuttinen nollapiste tarkoittaa.
 **Periaate:** Lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta. Kelvinasteikko alkaa lämpötilasta, jota alempaa ei ole. Siinä hiukkasten energia on pienimmillään.
-**Mallivastaus:** Absoluuttinen nollapiste on alin mahdollinen lämpötila, $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$. Silloin hiukkasten keskimääräinen liike-energia on pienimmillään. Se ei ole veden jäätymispiste ($273{,}15\,\text{K}$). Hiukkaset eivät myöskään pysähdy. Kyse on pienimmästä mahdollisesta energiasta, ja tarkempi selitys kuuluu myöhempään kurssiin. Kaikki kaasut eivät myöskään muutu nesteiksi juuri siinä lämpötilassa. Lämpötila riippuu aineesta.
+**Mallivastaus:** Absoluuttinen nollapiste on alin mahdollinen lämpötila, $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$. Silloin hiukkasten keskimääräinen liike-energia on pienimmillään. Se ei ole veden jäätymispiste ($273{,}15\,\text{K}$). Hiukkaset eivät myöskään pysähdy. Kyse on pienimmästä mahdollisesta energiasta, ja tarkempi selitys kuuluu myöhempään kurssiin. Kaikki kaasut eivät myöskään muutu nesteiksi juuri siinä lämpötilassa. Lämpötila, jossa kaasu muuttuu nesteeksi, riippuu aineesta.
 
 ## fy3-13-L1-07
 **Annettu:** typen kiehumispiste $\theta = -195{,}8\,{}^\circ\text{C}$
@@ -186,7 +186,7 @@ $$\begin{aligned} k &= \dfrac{(120{,}0 - 104{,}0)\,\text{kPa}}{(80 - 20)\,{}^\ci
 **Vastaus:** $-370\,{}^\circ\text{C}$. Vastauksessa on kolme merkitsevää numeroa, kuten paineissa. Tulos on selvästi alle $-273{,}15\,{}^\circ\text{C}$.
 **Mallivastaus (b):** Taulukko tukee epäilyä. Paine kasvaa jokaisella $20\,{}^\circ\text{C}$:n välillä vähemmän: $6{,}6\,\text{kPa}$, $5{,}4\,\text{kPa}$ ja $4{,}0\,\text{kPa}$. Kulmakerroin pienenee siis arvoista $0{,}33$ ja $0{,}27$ arvoon $0{,}20\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$.
 
-Erot ovat paljon suurempia kuin epävarmuus $\pm 0{,}5\,\text{kPa}$. Kyse ei ole hajonnasta vaan siitä, että malli ei päde: pisteet eivät ole suoralla.
+Kasvu pienenee yhteensä $2{,}6\,\text{kPa}$. Kahden paineen erotuksen epävarmuus on enintään $1{,}0\,\text{kPa}$. Kahden kasvun eron epävarmuus on siis enintään $2{,}0\,\text{kPa}$. Ensimmäinen ja viimeinen kasvu eroavat tätäkin enemmän. Kyse ei ole hajonnasta vaan siitä, että malli ei päde: pisteet eivät ole suoralla.
 
 Vuodossa kuumasta pullosta pääsee pois kaasua. Ainemäärä pienenee, ja paine kasvaa vähemmän kuin pullossa, joka ei vuoda.
 
@@ -254,7 +254,7 @@ $$\begin{aligned} \Delta\theta &= \dfrac{1{,}0\,\text{kPa}}{0{,}3660\,\text{kPa}
 **Vastaus:** $-17{,}5\,{}^\circ\text{C}$, ja epävarmuus on noin $2{,}7\,{}^\circ\text{C}$. Tulos on siis $-17{,}5 \pm 2{,}7\,{}^\circ\text{C}$. Rajoittava tieto on paine-ero $94{,}0 - 100{,}4 = -6{,}4\,\text{kPa}$ (kaksi numeroa). Yksinkertaisimmillaan tulos on siis $-17 \pm 3\,{}^\circ\text{C}$. Desimaali annetaan, jotta tulos vastaa vastauskentän arvoa.
 **Mallivastaus (c):** Pakastimen lämpötila on kalibroidun alueen $0\ldots 100\,{}^\circ\text{C}$ ulkopuolella. Suoraa jatketaan siis mitatun alueen yli, ja tulos on ekstrapolointia. Se olettaa, että paine pysyy lineaarisena.
 
-Jatke on kuitenkin vain noin $17{,}5\,{}^\circ\text{C}$ pitkä. Nollapisteen määrityksessä suoraa jatketaan yli $270\,{}^\circ\text{C}$. Kalibrointisuoran kulmakertoimen epävarmuus vaikuttaa tulokseen vain jatkeen pituudelta, joten vaikutus on muutama aste.
+Jatke on kuitenkin vain noin $17{,}5\,{}^\circ\text{C}$ pitkä. Nollapisteen määrityksessä suoraa jatketaan yli $270\,{}^\circ\text{C}$. Kalibrointisuoran kulmakertoimen epävarmuus vaikuttaa tulokseen vain jatkeen pituudelta, joten vaikutus on vain asteen osia.
 
 Lisäksi lämpötila $-17{,}5\,{}^\circ\text{C}$ on kaukana lämpötilasta, jossa ilma alkaisi muuttua nesteeksi. Lineaarinen malli on siksi järkevä.
 **Järkevyys:** Tulos on tyypillinen pakastimen lämpötila. Välipiste tarkistaa suoran: $$\begin{aligned} &100{,}4\,\text{kPa} + 0{,}3660\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot 50\,{}^\circ\text{C} \\ &= 118{,}7\,\text{kPa} \end{aligned}$$, kun mitattu on $118{,}6\,\text{kPa}$. Kelvineinä lämpötila on $T = 273{,}15\,\text{K} - 17{,}49\,\text{K} = 255{,}66\,\text{K}$. Paineiden suhde $94{,}0:100{,}4 = 0{,}936$ on sama kuin lämpötilojen suhde $255{,}66:273{,}15 = 0{,}936$.

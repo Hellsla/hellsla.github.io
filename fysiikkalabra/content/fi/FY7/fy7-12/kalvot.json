@@ -1,0 +1,139 @@
+{
+  "title": "Kokonais­heijastuminen ja valokuitu",
+  "calc": {"v2": "3.00/1.48", "t2": "1.48*18000/3.00e8*1e6"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · luku 12", "fig": "kalvo/title",
+     "keys": ["**Rajakulma** $\\alpha_\\text{r}$", "**Kokonaisheijastuminen**", "**Valokuitu** ja valopulssit"],
+     "notes": "Herätä: Itämeren pohjassa kulkee merikaapeli Helsingistä Rostockiin. Mikä pitää valon läpinäkyvän lasikuidun sisällä?"},
+
+    {"type": "kokeile", "id": "laser", "title": "$n_2 = 1{,}46$: kasvata kulmaa $\\theta$. Milloin valoa vuotaa?", "poster": "fy7-12/fibre",
+     "notes": "Pidä $n_2 = 1{,}46$ (kuorilasi). Kysy ennuste ennen kuin liikutat kulman $\\theta$ säädintä. Raja on $14^\\circ$:n ja $15^\\circ$:n välissä."},
+
+    {"type": "tilanne", "id": "vedesta", "title": "Vedestä ilmaan", "cols": "c46",
+     "left": [
+       {"p": "Lamppu on veden alla. Säde osuu pintaan $30^\\circ$:n tulokulmassa.", "f": false},
+       {"math": "n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2"},
+       {"p": "Säde taittuu **normaalista poispäin**: ${n:fig-water-30:3}^\\circ$."},
+       {"p": "Osa valosta heijastuu takaisin veteen."}
+     ],
+     "right": [{"fig": "kalvo/water30", "f": false}],
+     "notes": "Kysy: mitä taitekulmalle käy, kun tulokulmaa kasvatetaan?"},
+
+    {"type": "muistiinpano", "id": "rajakulma", "title": "Rajakulma ja kokonaisheijastuminen", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "$\\alpha < \\alpha_\\text{r}$: säde taittuu, ja osa heijastuu.", "f": "r1"},
+       {"p": "**Rajakulma** $\\alpha_\\text{r}$: tulokulma, jolla taitekulma on $90^\\circ$.", "f": "r2"},
+       {"p": "$\\alpha > \\alpha_\\text{r}$: **kokonaisheijastuminen**.", "f": "r3"},
+       {"p": "Valo heijastuu takaisin heijastumislain mukaan. Taittunutta sädettä ei ole.", "f": "r3"}
+     ],
+     "right": [{"fig": "kalvo/water3", "f": false}],
+     "notes": "Veden ja ilman rajakulma on $48{,}8^\\circ$. Siksi sukeltaja näkee pinnan vinosti alhaalta peilinä."},
+
+    {"type": "muistiinpano", "id": "kaava", "title": "Rajakulman kaava", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "Taittumislaki rajakulmassa, $\\sin 90^\\circ = 1$:", "f": false},
+       {"math": "n_1 \\sin\\alpha_\\text{r} = n_2 \\sin 90^\\circ"},
+       {"math": "\\sin\\alpha_\\text{r} = \\frac{n_2}{n_1}", "main": true},
+       {"p": "Vain kun $n_1 > n_2$: valo tulee **suuremman** taitekertoimen aineesta."},
+       {"p": "$n_1$: mistä valo tulee. $n_2$: minne se on menossa."}
+     ],
+     "right": [{"fig": "kalvo/critical", "f": false}]},
+
+    {"type": "pohdi", "id": "ilmasta", "title": "Voiko valo kokonaisheijastua ilmasta veteen?", "cols": "c46",
+     "left": [
+       {"p": "Veden ja ilman rajakulma on $48{,}8^\\circ$. Valo tulee **ilmasta veteen** $60^\\circ$:n tulokulmassa.", "f": false},
+       {"p": "**Ei voi.** Säde taittuu normaalia kohti, ${n:virhe-beta:3}^\\circ$.", "f": "v"},
+       {"p": "Taittunut säde on olemassa kaikilla tulokulmilla.", "f": "v"}
+     ],
+     "right": [{"fig": "kalvo/air-water", "f": false}],
+     "notes": "Yleinen virhe: rajakulmaa käytetään väärään suuntaan."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Pysyykö säde ytimessä?", "box": "Esimerkki 1", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Valokuidun ytimen taitekerroin on $1{,}48$ ja kuoren $1{,}46$.", "f": false},
+       {"p": "**a)** Kuinka suuri on rajakulma ytimen ja kuoren rajapinnassa?", "f": false},
+       {"p": "**b)** Säde osuu rajapintaan $83^\\circ$:n tulokulmassa. Pysyykö se ytimessä?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex-q", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: säde ytimessä", "box": "Ratkaisu 1", "cols": "", "pen": true,
+     "left": [
+       {"h": "a) Valo tulee suuremmasta taitekertoimesta pienempään"},
+       {"math": "n_1 \\sin\\alpha_\\text{r} = n_2 \\sin 90^\\circ \\;\\Rightarrow\\; \\sin\\alpha_\\text{r} = \\frac{n_2}{n_1}"},
+       {"math": "\\sin\\alpha_\\text{r} = \\frac{1{,}46}{1{,}48} = {n:ex-sin:4}, \\quad \\alpha_\\text{r} \\approx {n:ex-ar:3}^\\circ", "f": "s1"},
+       {"h": "b) Verrataan tulokulmaa rajakulmaan", "f": "s2"},
+       {"math": "\\alpha = 83^\\circ > \\alpha_\\text{r}", "f": "s2"},
+       {"answer": "$\\alpha_\\text{r} \\approx {n:ex-ar:3}^\\circ$. Säde kokonaisheijastuu ja pysyy ytimessä."}
+     ],
+     "right": [{"fig": "kalvo/ex-s", "f": "s2"}],
+     "notes": "Järkevyys: taitekertoimet ovat lähes samat, joten säde taittuisi vain vähän ja rajakulma on lähellä $90^\\circ$:ta."},
+
+    {"type": "muistiinpano", "id": "valokuitu", "title": "Valokuitu", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "Hiuksen paksuinen lasikuitu: **ydin** ja **kuori**.", "f": false},
+       {"math": "n_\\text{ydin} > n_\\text{kuori}"},
+       {"p": "Loivasti seinään osuva säde **kokonaisheijastuu** joka kerta."},
+       {"p": "Liian jyrkästi tuleva valo tai jyrkkä mutka: valoa **vuotaa** kuoreen."},
+       {"p": "Kuidussa **ei ole peilipintaa**."}
+     ],
+     "right": [{"fig": "kalvo/fibre", "f": false}]},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Ilma vai kuori: milloin valo pysyy ytimessä?", "box": "Ennusta",
+     "left": [
+       {"p": "Valo tulee ytimeen ($n_1 = 1{,}48$) $30^\\circ$:n kulmassa akseliin nähden. Ympärillä on ilmaa ($1{,}00$) tai kuorilasia ($1{,}46$).", "f": false},
+       {"options": [{"fig": "kalvo/opt-clad"}, {"fig": "kalvo/opt-both"}, {"fig": "kalvo/opt-air", "right": true}, {"fig": "kalvo/opt-none"}], "f": false},
+       {"p": "**C:** ilmaa vasten $\\alpha_\\text{r} = {n:sim-ar-1.00:3}^\\circ$, kuorta vasten ${n:sim-ar-1.46:3}^\\circ$. Seinään säde osuu ${n:sim-alpha-30:3}^\\circ$:n kulmassa."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Testataan seuraavaksi simulaatiolla."},
+
+    {"type": "kokeile", "id": "aine", "title": "$\\theta = 30^\\circ$: $n_2 = 1{,}00$, $1{,}33$ ja $1{,}46$. Milloin valoa vuotaa?", "poster": "fy7-12/fibre",
+     "notes": "Aseta $\\theta = 30^\\circ$. Muuta $n_2$: $1{,}00$ (ilma), $1{,}33$ (vesi), $1{,}46$ (kuorilasi). Milloin valoa alkaa vuotaa?"},
+
+    {"type": "teoria", "id": "kulkuaika", "title": "Valopulssin kulkuaika", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Aineessa valo etenee nopeudella $v = c : n$.", "f": false},
+       {"math": "t = \\frac{s}{v} = \\frac{ns}{c}", "main": true},
+       {"symbols": [["$s$", "kuidun pituus"], ["$n$", "taitekerroin"], ["$c$", "$3{,}00 \\cdot 10^8\\,\\text{m/s}$"]]},
+       {"p": "Kaava koskee akselin suuntaista sädettä. Siksakkia kulkeva tulee hieman myöhemmin."}
+     ],
+     "right": [{"fig": "kalvo/pulse", "f": false}],
+     "notes": "Valona käytetään yleensä infrapunavaloa (noin $1550\\,\\text{nm}$), jota kuidun lasi vaimentaa vähiten."},
+
+    {"type": "esimerkki", "id": "esim2", "title": "Kuitu rakennusten välillä", "box": "Esimerkki 2", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Kahden rakennuksen välinen valokuitu on $18{,}0\\,\\text{km}$ pitkä. Ytimen taitekerroin on $1{,}48$.", "f": false},
+       {"p": "**a)** Mikä on valon nopeus kuidussa?", "f": false},
+       {"p": "**b)** Kauanko akselin suuntaisesti kulkeva pulssi on matkalla?", "f": false}
+     ],
+     "right": [{"img": "pics/fy7/optical-fibres.webp", "alt": "Kiepille kierretty valokaapeli, jonka kummastakin päästä loistaa punaista valoa.", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: kuitu rakennusten välillä", "box": "Ratkaisu 2", "cols": "c64", "pen": false,
+     "left": [
+       {"h": "a) Nopeus aineessa"},
+       {"math": "v = \\frac{c}{n} = \\frac{3{,}00 \\cdot 10^8\\,\\text{m/s}}{1{,}48} \\approx {n:v2:3} \\cdot 10^8\\,\\text{m/s}"},
+       {"h": "b) Tasaisella nopeudella $t = s : v$", "f": "s2"},
+       {"math": "t = \\frac{ns}{c} = \\frac{1{,}48 \\cdot 18\\,000\\,\\text{m}}{3{,}00 \\cdot 10^8\\,\\text{m/s}}", "f": "s2"},
+       {"math": "t = {n:t2:3} \\cdot 10^{-6}\\,\\text{s} = {n:t2:3}\\,\\mu\\text{s}", "f": "s3"},
+       {"answer": "$v \\approx {n:v2:3} \\cdot 10^8\\,\\text{m/s}$ ja $t \\approx {n:t2:3}\\,\\mu\\text{s}$"}
+     ],
+     "right": [{"fig": "kalvo/link", "f": false}],
+     "notes": "Järkevyys: valo kulkee lasissa noin $200\\,\\text{km}$ millisekunnissa, joten $18{,}0\\,\\text{km}$:iin kuluu alle $0{,}1$ millisekuntia."},
+
+    {"type": "tilanne", "id": "timantti", "title": "Miksi timantti säihkyy?", "cols": "c46",
+     "left": [
+       {"p": "Sama hionta, sama säde, eri aine.", "f": false},
+       {"p": "**Timantti** ($n = 2{,}42$): pieni rajakulma. Valo kokonaisheijastuu ja palaa ylös."},
+       {"p": "**Lasi** ($n = 1{,}50$): tulokulma $38^\\circ < \\alpha_\\text{r}$. Suurin osa valosta taittuu ulos alapuolelta."}
+     ],
+     "right": [{"fig": "kalvo/diamond", "f": false}]},
+
+    {"type": "pohdi", "id": "kuori", "title": "Miksi kuidussa on kuori?", "cols": "c46",
+     "left": [
+       {"p": "Paljas lasi pitää valon sisällään ilmassa vielä jyrkemmässäkin kulmassa. Miksi ydin silti päällystetään?", "f": false},
+       {"p": "Pintaan tarttuva vesi, rasva tai toinen kuitu muuttaa rajapintaa, ja kosketuskohdasta **vuotaa valoa**."},
+       {"p": "Kuori pitää heijastavan rajapinnan **puhtaana** kuidun sisällä."}
+     ],
+     "right": [{"img": "pics/fy7/tir-wine-glass.webp", "alt": "Vihreä lasersäde kulkee viinilasin jalassa ja pohjassa.", "f": false}],
+     "notes": "Kuvassa säde kokonaisheijastuu lasin pinnasta takaisin lasiin. Palaa alun kysymykseen merikaapelista."}
+  ]
+}

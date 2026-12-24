@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9513edc0c5bdaae2
+CONTENT-HASH: ccbf3ffec03ab969
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-(none)
+- content/fi-easy/FY3/fy3-12/exercises/solutions.md:95 — ehto ja seuraus ovat nyt erillisinä lauseina ilman sidesanaa — aloita jälkimmäinen lause: "Siksi energian säilymislain mukaan ..."
+
 ## Checked
-- Delta: Kaava rows now show the base law (P = UAdeltaT, Q = cm deltaT, E = Pt) before the combined form; paragraph splits keep the text.
-- Solutions still follow the seven steps.
-- Aligned blocks in the file are balanced.
-- Finnish unchanged in the diff apart from sentence splits; short sentences, fits a phone.
+- Delta: flask task: conservation of energy now leads directly to the equality of the coffee's energy decrease and Pt.
+- Condition and law are now in the right order; symbols, numbers and answers unchanged.
+- Judged from the packet diff; captures not opened.

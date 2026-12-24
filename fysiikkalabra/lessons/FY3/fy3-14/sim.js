@@ -39,7 +39,7 @@ new p5((p) => {
     p.createCanvas(600, 400).parent('sim-root');
     // controls right under the canvas with Sekoita first, so canvas + button fit on one phone screen; the long readout follows
     const controls = p.createDiv('').parent('sim-root').class('controls');
-    p.createButton(__('sekoita')).parent(controls).mousePressed(() => { tAnim = 0; running = true; key = inputKey(); });
+    p.createButton(__('sekoita')).parent(controls).elt.addEventListener('click', () => { tAnim = 0; running = true; key = inputKey(); });
     [sMW, lMW] = slider(controls, 0.10, 0.50, 0.30, 0.01);    // veden massa (kg)
     [sTW, lTW] = slider(controls, 0, 80, 20, 0.5);            // veden alkulämpötila (°C)
     [sMI, lMI] = slider(controls, 0.05, 0.50, 0.10, 0.01);    // jään massa (kg)
@@ -146,7 +146,7 @@ new p5((p) => {
       grect(bx - 96, plateY, 192, 7, [[236, 238, 242], [190, 194, 200]], 3);
       for (const dx of offs) cube(bx + dx - side / 2, plateY - side, side);
     } else {
-      if (iceNow > 0.0005 && running && u < 0.97) {             // heat flows from the water up into the ice: arrows, orange
+      if (Qend > 0 && iceNow > 0.0005 && running && u < 0.97) {             // heat flows from the water up into the ice: arrows, orange
         const t = p.millis() / 1000;
         const cb = wTop + side * (1 - FLOAT), run = Math.max(8, Math.min(34, inB - cb - 12));   // the arrows end at the cubes' undersides and stay inside the water
         for (const dx of [-44, 0, 44]) { const ph = (t * 0.9 + (dx + 44) / 132) % 1, ya = cb - 4 + run * (1 - ph); arrow(bx + dx, ya + 14, ya, [232, 89, 12]); }
@@ -160,6 +160,7 @@ new p5((p) => {
     lab(__(`jaata`, {icenow: tx(iceNow * 1000, 0)}), bx, VES.bottom + ts(15), 'c', ts(12));
 
     // energy budget chart: bars to scale, gridlines, axis in kJ
+    CH.y0 = Math.min(318, 400 - ts(5) - 2 * ts(15) - ts(16));   // on a phone the chart ends higher: room for two legend rows
     const Y = (J) => CH.y0 - (CH.y0 - CH.y1) * (J / 1000) / JMAX;
     // the chart lies on a white card; its soft shadow is three pale outlines (no canvas blur: light on a phone)
     const cy0 = Math.max(2, CH.y1 - ts(18) - ts(16) - 8), cy1 = CH.y0 + ts(16) + ts(6);
@@ -188,13 +189,16 @@ new p5((p) => {
     lab(`$${tk(Qj)}$`, xj + CH.bw / 2, Y(Math.max(Qj, Qv)) - 8, 'c', ts(11));
     lab(__('vesi_2'), xv + CH.bw / 2, CH.y0 + ts(16), 'c', ts(12));
     lab(__('jaa_2'), xj + CH.bw / 2, CH.y0 + ts(16), 'c', ts(12));
-    // one legend line: colour → what the bar says
-    const ly = CH.y0 + ts(16) + ts(20);
-    let lx = 250;
-    for (const [txt, col] of [[__('luovuttaa'), [232, 89, 12]], [__('lammitys'), [25, 113, 194]], [__('sulatus'), [120, 185, 235]]]) {
-      p.noStroke(); p.fill(...col); p.rect(lx, ly - ts(9), ts(9), ts(9), 2);
-      lab(txt, lx + ts(12), ly, 'l', ts(10));
-      const b = labels[labels.length - 1]; lx = b.x1 + ts(7);
+    // legend on two rows, colour → what the bar says: the water's bar, then the two parts of the ice's bar
+    let ly = CH.y0 + ts(16) + ts(15);
+    for (const row of [[[__('luovuttaa'), [232, 89, 12]]], [[__('lammitys'), [25, 113, 194]], [__('sulatus'), [120, 185, 235]]]]) {
+      let lx = 306;                                             // under the chart card, clear of the vessel
+      for (const [txt, col] of row) {
+        p.noStroke(); p.fill(...col); p.rect(lx, ly - ts(9), ts(9), ts(9), 2);
+        lab(txt, lx + ts(12), ly, 'l', ts(12));
+        const b = labels[labels.length - 1]; lx = b.x1 + ts(7);
+      }
+      ly += ts(15);
     }
     window.simState.labels = labels;
   };

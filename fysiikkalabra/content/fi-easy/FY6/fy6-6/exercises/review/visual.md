@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e70d8ff5a64b5d5d
+CONTENT-HASH: 8be9501ca4a91a47
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta: own 360 px captures of the built cards L2-03, L2-05, L2-07 with answers and solutions open (rendering, clipping, figures, Selkeä suomi of the changed text). 
+Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L1-05, L3-05), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

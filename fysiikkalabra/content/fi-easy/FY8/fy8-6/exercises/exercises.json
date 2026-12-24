@@ -6,7 +6,10 @@
       "text": "Oranssin LEDin kynnysjännite on $1{,}95\\,\\text{V}$. Alkeisvaraus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Kuinka suuren energian elektroni saa jännitelähteeltä, kun se kulkee tämän jännitteen yli? Anna vastaus jouleina.",
       "answer": 3.12e-19,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.95, "feedback": "Tämä on energia elektronivoltteina. Missä yksikössä vastaus pitää antaa?"}
+      ]
     },
     {
       "id": "fy8-6-L1-02",
@@ -30,7 +33,10 @@
       "text": "Galliumarsenidin energia-aukko on $1{,}42\\,\\text{eV}$. Siitä tehty LED säteilee fotoneja, joiden energia on likimain energia-aukon suuruinen. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Mikä on LEDin valon aallonpituus? Anna vastaus nanometreinä.",
       "answer": 873,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.399e-16, "feedback": "Tulos on aivan liian pieni. Missä yksikössä energian pitää olla, kun käytät $h$:ta ja $c$:tä?"}
+      ]
     },
     {
       "id": "fy8-6-L1-05",
@@ -39,7 +45,10 @@
       "text": "Opiskelija sovitti LEDien kynnysjännitteisiin taajuuden funktiona suoran. Suoran kulmakerroin on $k = 4{,}10 \\cdot 10^{-15}\\,\\text{V}\\,\\text{s}$. Alkeisvaraus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Minkä arvon opiskelija sai Planckin vakiolle? Anna vastaus yksikössä $\\text{J}\\,\\text{s}$.",
       "answer": 6.57e-34,
       "unit": "J s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 25590, "feedback": "Kerrotaanko vai jaetaanko alkeisvarauksella? Tarkista yksiköistä."}
+      ]
     },
     {
       "id": "fy8-6-L1-06",
@@ -121,7 +130,10 @@
       "text": "Valkoisessa LEDissä on sininen LED, jonka fotonien aallonpituus on $450\\,\\text{nm}$. Sitä peittää loisteaine. Loisteaine absorboi sinisen fotonin ja säteilee fluoresenssina keltaisen fotonin, jonka aallonpituus on $560\\,\\text{nm}$.\n\nKäytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\nKuinka paljon energiaa loisteaineeseen jää sisäenergiaksi yhtä fotonia kohti? Anna vastaus elektronivoltteina.",
       "answer": 0.541,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 11.27, "feedback": "Laskit aallonpituuksien erosta energian. Vertaa kahden fotonin energioita."}
+      ]
     },
     {
       "id": "fy8-6-L2-05",
@@ -134,7 +146,7 @@
       ],
       "answer": 1.86,
       "unit": "V",
-      "tolerance": 0.03,
+      "tolerance": 0.02,
       "data": {
         "caption": "Punaisen LEDin virta jännitteen funktiona",
         "columns": [
@@ -229,7 +241,7 @@
       ],
       "answer": 0.0625,
       "unit": "eV",
-      "tolerance": 0.03,
+      "tolerance": 0.05,
       "data": {
         "caption": "Punaisen LEDin spektri",
         "columns": [
@@ -383,7 +395,7 @@
     {
       "id": "fy8-6-L3-01",
       "level": 3,
-      "text": "Ryhmä mittasi neljän LEDin kynnysjännitteet.\n\nPunainen LED: $\\lambda = 625\\,\\text{nm}$, $U_\\text{k} = 1{,}86\\,\\text{V}$. Keltainen: $590\\,\\text{nm}$ ja $1{,}97\\,\\text{V}$. Vihreä: $520\\,\\text{nm}$ ja $2{,}27\\,\\text{V}$. Sininen: $465\\,\\text{nm}$ ja $2{,}55\\,\\text{V}$.\n\nKäytä arvoja $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$.\n\nMääritä Planckin vakio sovittamalla suora pisteisiin $(f, U_\\text{k})$, esimerkiksi Graphical Analysis Pro -ohjelmalla. Anna vastaus yksikössä $\\text{J}\\,\\text{s}$.",
+      "text": "Ryhmä mittasi neljän LEDin kynnysjännitteet.\n\nPunainen LED: $\\lambda = 625\\,\\text{nm}$, $U_\\text{k} = 1{,}86\\,\\text{V}$. Keltainen: $590\\,\\text{nm}$ ja $1{,}97\\,\\text{V}$. Vihreä: $520\\,\\text{nm}$ ja $2{,}27\\,\\text{V}$. Sininen: $465\\,\\text{nm}$ ja $2{,}55\\,\\text{V}$.\n\nKäytä arvoja $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$.\n\nMääritä Planckin vakio sovittamalla suora pisteisiin $(f, U_\\text{k})$, esimerkiksi Graphical Analysis Pro -⁠ohjelmalla. Anna vastaus yksikössä $\\text{J}\\,\\text{s}$.",
       "answer": 6.75e-34,
       "unit": "J s",
       "tolerance": 0.02
@@ -402,12 +414,15 @@
       "text": "Ultravioletti-LEDiä, jonka aallonpituus on $365\\,\\text{nm}$, käytetään fluoresoivien merkintöjen tarkistamiseen. LEDin läpi kulkee virta $20\\,\\text{mA}$, ja se säteilee ultraviolettisäteilyä teholla $15\\,\\text{mW}$.\n\nKäytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$.\n\nKuinka monta prosenttia LEDin läpi kulkevista elektroneista synnyttää fotonin, joka pääsee ulos LEDistä?",
       "answer": 22.1,
       "unit": "%",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 75, "feedback": "Vertasit tehoa virtaan. Laske fotonien ja elektronien määrä sekunnissa."}
+      ]
     },
     {
       "id": "fy8-6-L3-04",
       "level": 3,
-      "text": "Ryhmä mittasi viiden LEDin kynnysjännitteet. Kynnysjännite luettiin virta–jännite-kuvaajan suoran jatkeesta (taulukko, esimerkkiaineisto).\n\nJännitemittarin nollapiste oli pielessä. Kun mittarin navat oikosuljettiin, mittari näytti $+0{,}05\\,\\text{V}$. Siksi kaikki mitatut jännitteet ovat $0{,}05\\,\\text{V}$ liian suuria.\n\nKäytä arvoja $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Käytä myös Planckin vakion hyväksyttyä arvoa $6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$.\n\na) Laske taajuudet $f = \\tfrac{c}{\\lambda}$. Sovita mitattuihin pisteisiin $(f, U_\\text{mitattu})$ suora esimerkiksi Graphical Analysis Pro -ohjelmalla. Kirjaa kulmakerroin ja pystyakselin leikkauskohta.\n\nb) Korjaa jännitteet vähentämällä nollapistevirhe ja sovita suora uudelleen. Mikä suoran tunnusluvuista muuttuu ja mikä ei?\n\nc) Laske Planckin vakio suoran kulmakertoimesta. Laske myös sen poikkeama hyväksytystä arvosta prosentteina.\n\nd) Laske Planckin vakio myös pelkästä punaisen LEDin kynnysjännitteestä kaavalla $h = \\tfrac{eU_\\text{k}\\lambda}{c}$. Laske se ennen korjausta ja korjauksen jälkeen. Perustele tulostesi avulla, miksi Planckin vakio kannattaa määrittää suoran kulmakertoimesta eikä yhdestä LEDistä.\n\nKirjoita laatikkoon kohdan c) tulos: suoran kulmakertoimesta saatu Planckin vakio yksikössä $\\text{J}\\,\\text{s}$.",
+      "text": "Ryhmä mittasi viiden LEDin kynnysjännitteet. Kynnysjännite luettiin virta–jännite-kuvaajan suoran jatkeesta (taulukko, esimerkkiaineisto).\n\nJännitemittarin nollapiste oli pielessä. Kun mittarin navat oikosuljettiin, mittari näytti $+0{,}05\\,\\text{V}$. Siksi kaikki mitatut jännitteet ovat $0{,}05\\,\\text{V}$ liian suuria.\n\nKäytä arvoja $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Käytä myös Planckin vakion hyväksyttyä arvoa $6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$.\n\na) Laske taajuudet $f = \\tfrac{c}{\\lambda}$. Sovita mitattuihin pisteisiin $(f, U_\\text{mitattu})$ suora esimerkiksi Graphical Analysis Pro -⁠ohjelmalla. Kirjaa kulmakerroin ja pystyakselin leikkauskohta.\n\nb) Korjaa jännitteet vähentämällä nollapistevirhe ja sovita suora uudelleen. Mikä suoran tunnusluvuista muuttuu ja mikä ei?\n\nc) Laske Planckin vakio suoran kulmakertoimesta. Laske myös sen poikkeama hyväksytystä arvosta prosentteina.\n\nd) Laske Planckin vakio myös pelkästä punaisen LEDin kynnysjännitteestä kaavalla $h = \\tfrac{eU_\\text{k}\\lambda}{c}$. Laske se ennen korjausta ja korjauksen jälkeen. Perustele tulostesi avulla, miksi Planckin vakio kannattaa määrittää suoran kulmakertoimesta eikä yhdestä LEDistä.\n\nKirjoita laatikkoon kohdan c) tulos: suoran kulmakertoimesta saatu Planckin vakio yksikössä $\\text{J}\\,\\text{s}$.",
       "kind": [
         "data",
         "graph",
@@ -431,12 +446,12 @@
             "1.93"
           ],
           [
-            "oranssi",
+            "keltainen",
             "590",
             "2.08"
           ],
           [
-            "keltainen",
+            "keltavihreä",
             "570",
             "2.15"
           ],

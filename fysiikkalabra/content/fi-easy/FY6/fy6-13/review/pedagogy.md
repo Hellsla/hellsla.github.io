@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fbc9aa795dea3a7a
+CONTENT-HASH: 511566562e50fa23
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-- batch delta review: the proportionality definition and the dielectric feedback are clear.
+- Delta packet read: previous report and diff.
+- The added sentence (a professional discharges the capacitor and verifies by measuring) sits in the paragraph it qualifies and teaches safe conduct; no activity or answer changes.
+- No captures or simulation opened.

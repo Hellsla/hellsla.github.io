@@ -1,12 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 7986afb08bef0a74
+CONTENT-HASH: 1257d8e7e7abeaed
 
 ## Blocking
+(none)
 
 ## Polish
-- exercises/solutions.md:601 (fy8-11-L2-09, Järkevyys) — 160 MeV is "satojen miljoonien elektronivolttien luokkaa", not "miljoonien". Not part of this change.
+- exercises/solutions.md:143 (L2-01) — "kolme merkitsevää numeroa kuten ajassa 365 d" (carried over, not in this diff): a time span the task sets is exact by the guardrail, so it is not the limiting datum — say that three figures are enough. The value 1.51 kg is right.
 
 ## Checked
-- Hash 7986afb08bef0a74 at the start and the end. The delta is one sentence in L2-09.
-- The new condition is right: without free neutrons all 236 nucleons stay bound, the binding energy per nucleon rises from about 7,6 to 8,5 MeV, and 0,9 · 236 = 212 MeV ≈ 210 MeV. With neutrons released the gain is smaller (173 MeV in the lesson's example).
-- No answer, unit or tolerance changed; 200 · 0,8 = 160 MeV.
+- Read every hunk of the Finnish diff, the brief, the guardrails and the figure code in the packet, and in the current files the L3-05 and L3-06 tasks and solutions. Unchanged tasks were not re-read.
+- L3-06 text: "one radionuclide" is now its own sentence; the condition for a single half-life is kept, and the data, question and answer are unchanged.
+- L2-02 formula line: comma only.
+- L3-04 and L3-06: the removed "L3-03" pointers leave the claim standing alone; recomputed 24 100 a · log2(1000) = 240 175 a, about 240 000 a.
+- L3-05 "Given": "another reactor" replaces the pointer to L3-01; the listed data are the task's own, so nothing is lost. A search found no other task-id pointer left in the set.
+- Recomputed with own formulas: L3-01 4.526 kg, L3-02 8.944e37 1/s, L3-04 30.3 a and 249.7 a (own least-squares fit), L3-05 1536 MW, 1029 MW, 543.0 kg and 1.54e6 t, L3-06 49.83 h and 45 kBq at 20 h.
+- answers.py: only two comments changed; both now match the computed values (the previous report's polish item is fixed).
+- answers.py run: every stored numeric answer agrees within its tolerance; numeric answers are the same in the three languages.
+- Figures not re-rendered: no figure is in the diff.
+- Hash the same at start and end.

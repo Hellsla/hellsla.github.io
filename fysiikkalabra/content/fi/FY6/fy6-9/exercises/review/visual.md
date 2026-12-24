@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 803e4970097e675c
+CONTENT-HASH: 578d80c530218454
 
 ## Blocking
-- none
+-
 
 ## Polish
-- [Minor] exercises.json fy6-9-L2-06 (mistake 11,1, unchanged): "resistanssien sisäenergiaksi muuttuvaa osaa" reads as the resistances' internal energy. Write "resistansseissa sisäenergiaksi muuttuvaa osaa".
+- [Minor] solution 9-18 (L2-09) — 'syytä tähän ei anneta, koska se jää tämän luvun fysiikan ulkopuolelle' is roundabout — 'syy jää tämän luvun fysiikan ulkopuolelle'.
+- [Minor] 9-18 Vastaus — after the boxed value the sentence restarts 'On lyhin latausaika' — write 'Lyhin latausaika on $4{,}2\,\text{h}$.'
 
 ## Checked
-- Delta: L2-06 (9-15) with the changed 12,6 feedback triggered and solution open, from my own 390 px element captures of the current preview (exercises/review holds no shots).
-- Rendering, wrapping, units, decimal comma and Finnish of the changed text; no clipping.
+- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-9.html: L2-09. Contact sheets not reopened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations · typography · Finnish · accessibility: 4 · 5 · 4 · 5

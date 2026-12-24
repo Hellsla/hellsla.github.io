@@ -149,6 +149,7 @@
     },
     {
       "id": "fy4-13-L2-04",
+      "figure": "fy4-13/ex-atwood",
       "level": 2,
       "text": "Väkipyörän yli kulkevan kevyen ja venymättömän langan päissä roikkuu kaksi kappaletta. Kevyemmän massa on $0{,}60\\,\\text{kg}$. Kappaleet päästetään liikkeelle, ja raskaampi laskee kiihtyvyydellä $2{,}0\\,\\text{m/s}^2$. Väkipyörä on kevyt ja kitkaton, ja ilmanvastus jätetään huomiotta. Piirrä kummankin kappaleen voimakuvio. Kuinka suuri on raskaamman kappaleen massa?",
       "answer": 0.91,
@@ -255,6 +256,7 @@
     },
     {
       "id": "fy4-13-L2-08",
+      "figure": "fy4-13/ex-kaksi-koetta",
       "level": 2,
       "kind": [
         "concept",
@@ -296,7 +298,7 @@
         },
         {
           "text": "Lanka on venymätön, joten kärryllä ja punnuksella on sama kiihtyvyyden suuruus $a$.",
-          "feedback": "Väite on tosi, mutta se ei selitä vastausta. Sama kiihtyvyys pätee kummassakin kokeessa. Se ei kerro, miten $T$ muuttuu, kun massat vaihdetaan."
+          "feedback": "Väite on tosi, mutta se ei selitä vastausta. Kummassakin kokeessa kappaleilla on keskenään sama kiihtyvyys. Se ei kerro, miten $T$ muuttuu, kun massat vaihdetaan."
         }
       ]
     },
@@ -312,7 +314,13 @@
       "unit": "N",
       "tolerance": 0.04,
       "figure": "fy4-13/karry-vt-points",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 1.95, "feedback": "Tämä on kiihtyvyys. Kysytään jännitysvoimaa. Käytä kärryn liikeyhtälöä."},
+        {"value": 7.848, "feedback": "Laskit kärryn painon. Vaakasuunnassa kärryyn vaikuttaa vain langan voima."},
+        {"value": 3.12, "feedback": "Käytit nopeutta kiihtyvyyden tilalla. Kiihtyvyys on kuvaajan kulmakerroin."},
+        {"value": 2.438, "feedback": "Jaoit kiihtyvyyden massalla. Kirjoita Newtonin toinen laki kärrylle ennen sijoitusta."}
+      ]
     }
   ],
   "level3": [
@@ -320,7 +328,7 @@
       "id": "fy4-13-L3-01",
       "level": 3,
       "text": "Hissin kori, jonka massa on $800\\,\\text{kg}$, roikkuu kevyen ja venymättömän köyden päässä. Köysi kulkee kevyen ja kitkattoman pyörän yli. Köyden toisessa päässä on vastapaino, jonka massa on $1200\\,\\text{kg}$.\n\nVastapaino laskee ja kori nousee. Kitka ja ilmanvastus jätetään huomiotta.\n\nPiirrä korin ja vastapainon voimakuviot. Kuinka suuri voima köydestä kohdistuu pyörän akseliin? Pyörä on kevyt, ja akseli pitää sen paikallaan.",
-      "answer": 19000,
+      "answer": 18835.2,
       "unit": "N",
       "tolerance": 0.02,
       "fbd": "equations"
@@ -436,7 +444,11 @@
       "unit": "kg",
       "tolerance": 0.04,
       "figure": "fy4-13/karry-vt-points",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 1.509, "feedback": "Tarkista, onko tuloksessa mukana myös punnuksen massa. Kysytään vain kärryn massaa. Kirjoita kärrylle ja punnukselle omat liikeyhtälöt."},
+        {"value": 1.809, "feedback": "Tarkista punnuksen yhtälön plus- ja miinusmerkit. Kumpi voima on suurempi, kun punnus kiihtyy alaspäin?"}
+      ]
     }
   ]
 }

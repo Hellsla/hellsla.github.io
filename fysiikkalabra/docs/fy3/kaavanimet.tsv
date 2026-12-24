@@ -1,6 +1,6 @@
 # FY3:n kaavojen nimet (opettaja 2026-11-12: nimi vain kaavalle, joka on MAFY-taulukoissa samoin tunnuksin; ladontaero sallitaan).
 # = on yllä nimetyn kaavan toinen muoto, + on lisätieto. Rivit tunnin tekstin järjestyksessä.
-tunti	rivi	kaava	kaava_en	nimi	name_en	lähde	MAFY-sivu	huomio
+tunti	rivi	kaava	kaava_en	nimi	name_en	lähde	MAFY-sivu	huomio	sivun_huomautus	page_note
 fy3-1	213	G = m g	G = m g	kappaleeseen vaikuttava painovoima Maan pinnalla	gravitational force on a body at the Earth's surface	MAFY	Mekaniikan kaavoja	MAFY vektorina G = mg; opettaja 2026-11-12: vektorimerkintä voidaan jättää pois
 fy3-1	285	G_\text{Maa} = m g_\text{Maa}	G_\text{Earth} = m g_\text{Earth}					
 fy3-1	285	G_\text{Mars} = m g_\text{Mars}	G_\text{Mars} = m g_\text{Mars}					
@@ -130,22 +130,22 @@ fy3-10	464	m = nM	m = nM
 fy3-10	464	= 0{,}2073\,\text{mol} \cdot 4{,}0\,\text{g/mol}	= 0.2073\,\text{mol} \cdot 4.0\,\text{g/mol}					
 fy3-10	464	\approx 0{,}83\,\text{g}	\approx 0.83\,\text{g}					
 fy3-11	118	W = p\,\Delta V	W = p\,\Delta V	kaasun tekemä laajenemistyö / kaasuun tehty puristustyö	work done by a gas in expansion / on a gas in compression	MAFY	Termodynamiikan kaavoja	kirjoitettu MAFY:n muotoon 2026-11-12
-fy3-11	122	\Delta U = Q + W	\Delta U = Q + W	lämpöopin 1. pääsääntö	first law of thermodynamics	MAFY	Termodynamiikan kaavoja	kirjoitettu MAFY:n muotoon 2026-11-12
+fy3-11	122	\Delta U = Q + W	\Delta U = Q + W	lämpöopin 1. pääsääntö	first law of thermodynamics	MAFY	Termodynamiikan kaavoja	kirjoitettu MAFY:n muotoon 2026-11-12	Pääsäännössä $\Delta U = Q + W$ työ $W$ on kaasuun tehty työ, joten vakiopaineessa laajenevalle kaasulle $\Delta U = Q - p\,\Delta V$.	In the first law $\Delta U = Q + W$ the work $W$ is the work done on the gas, so for a gas expanding at constant pressure $\Delta U = Q - p\,\Delta V$.
 fy3-11	128	W = Q_1 - Q_2	W = Q_1 - Q_2					
 fy3-11	131	\eta = \frac{W}{Q_1} = \frac{Q_1 - Q_2}{Q_1}	\eta = \frac{W}{Q_1} = \frac{Q_1 - Q_2}{Q_1}	lämpövoimakoneen hyötysuhde	efficiency of a heat engine	MAFY	Termodynamiikan kaavoja	kirjoitettu MAFY:n muotoon 2026-11-12
 fy3-11	169	\varepsilon = \frac{Q_1}{W} = \frac{Q_1}{Q_1 - Q_2}	\varepsilon = \frac{Q_1}{W} = \frac{Q_1}{Q_1 - Q_2}	lämpöpumpun suorituskyky	coefficient of performance of a heat pump	MAFY	Termodynamiikan kaavoja	kirjoitettu MAFY:n muotoon 2026-11-12
-fy3-11	188	\eta = \frac{P_\text{a}}{P_1}	\eta = \frac{P_\text{a}}{P_1}					
-fy3-11	188	P_2 = P_1 - P_\text{a}	P_2 = P_1 - P_\text{a}					
-fy3-11	203	\eta_1 = \frac{P_\text{s}}{P_1}	\eta_1 = \frac{P_\text{e}}{P_1}					
+fy3-11	188	\eta = \frac{P_\text{a}}{P_\text{o}}	\eta = \frac{P_\text{a}}{P_\text{o}}					
+fy3-11	188	P_\text{h} = P_\text{o} - P_\text{a}	P_\text{h} = P_\text{o} - P_\text{a}					
+fy3-11	203	\eta_\text{s} = \frac{P_\text{s}}{P_\text{o}}	\eta_\text{e} = \frac{P_\text{e}}{P_\text{o}}					
 fy3-11	203	= \frac{190\,\text{MW}}{500\,\text{MW}}	= \frac{190\,\text{MW}}{500\,\text{MW}}					
 fy3-11	203	= 0{,}380	= 0.380					
-fy3-11	203	P_{2,1} = P_1 - P_\text{s}	P_{2,1} = P_1 - P_\text{e}					
+fy3-11	203	P_\text{h} = P_\text{o} - P_\text{s}	P_\text{h} = P_\text{o} - P_\text{e}					
 fy3-11	203	= 500\,\text{MW} - 190\,\text{MW}	= 500\,\text{MW} - 190\,\text{MW}					
 fy3-11	203	= 310\,\text{MW}	= 310\,\text{MW}					
-fy3-11	203	\eta_2 = \frac{P_\text{s} + P_\text{k}}{P_1}	\eta_2 = \frac{P_\text{e} + P_\text{dh}}{P_1}					
+fy3-11	203	\eta_\text{kok} = \frac{P_\text{s} + P_\text{k}}{P_\text{o}}	\eta_\text{tot} = \frac{P_\text{e} + P_\text{dh}}{P_\text{o}}					
 fy3-11	203	= \frac{150\,\text{MW} + 290\,\text{MW}}{500\,\text{MW}}	= \frac{150\,\text{MW} + 290\,\text{MW}}{500\,\text{MW}}					
 fy3-11	203	= 0{,}880	= 0.880					
-fy3-11	203	P_{2,2} = P_1 - (P_\text{s} + P_\text{k})	P_{2,2} = P_1 - (P_\text{e} + P_\text{dh})					
+fy3-11	203	P_\text{h} = P_\text{o} - (P_\text{s} + P_\text{k})	P_\text{h} = P_\text{o} - (P_\text{e} + P_\text{dh})					
 fy3-11	203	= 500\,\text{MW} - 440\,\text{MW}	= 500\,\text{MW} - 440\,\text{MW}					
 fy3-11	203	= 60\,\text{MW}	= 60\,\text{MW}					
 fy3-12	197	P = U A \Delta T	P = U A \Delta T					
@@ -179,8 +179,8 @@ fy3-14	111	Q_\text{j,läm} = c_\text{j} m_\text{j} \Delta T_\text{j}	Q_\text{i,w
 fy3-14	115	Q_\text{j} = Q_\text{j,läm} + s m_\text{j}	Q_\text{i} = Q_\text{i,warm} + s m_\text{i}					
 fy3-14	167	c_\text{v} m_\text{v} (T_\text{v} - T)	c_\text{w} m_\text{w} (T_\text{w} - T)					
 fy3-14	167	= c_\text{j} m_\text{j} \Delta T_\text{j} + s m_\text{j}	= c_\text{i} m_\text{i} \Delta T_\text{i} + s m_\text{i}					
-fy3-14	167	+ c_\text{v} m_\text{j} T	+ c_\text{w} m_\text{i} T					
-fy3-14	175	T = \frac{Q_\text{v} - Q_\text{j}}{c_\text{v} (m_\text{v} + m_\text{j})}	T = \frac{Q_\text{w} - Q_\text{i}}{c_\text{w} (m_\text{w} + m_\text{i})}					
+fy3-14	167	+ c_\text{v} m_\text{j} (T - 0\,{}^\circ\text{C})	+ c_\text{w} m_\text{i} (T - 0\,{}^\circ\text{C})					
+fy3-14	175	T = 0\,{}^\circ\text{C} + \frac{Q_\text{v} - Q_\text{j}}{c_\text{v} (m_\text{v} + m_\text{j})}	T = 0\,{}^\circ\text{C} + \frac{Q_\text{w} - Q_\text{i}}{c_\text{w} (m_\text{w} + m_\text{i})}					
 fy3-14	181	m_\text{s} = \frac{Q_\text{v} - c_\text{j} m_\text{j} \Delta T_\text{j}}{s}	m_\text{melt} = \frac{Q_\text{w} - c_\text{i} m_\text{i} \Delta T_\text{i}}{s}					
 fy3-14	238	Q_\text{v} = c_\text{v} m_\text{v} \Delta T_\text{v}	Q_\text{w} = c_\text{w} m_\text{w} \Delta T_\text{w}					
 fy3-14	238	Q_\text{j} = c_\text{j} m_\text{j} \Delta T_\text{j} + s m_\text{j}	Q_\text{i} = c_\text{i} m_\text{i} \Delta T_\text{i} + s m_\text{i}					
@@ -196,7 +196,7 @@ fy3-14	253	= 17\,540\,\text{J}	= 17\,540\,\text{J}
 fy3-14	253	T = \frac{Q_\text{v} - Q_\text{j}}{c_\text{v} (m_\text{v} + m_\text{j})}	T = \frac{Q_\text{w} - Q_\text{i}}{c_\text{w} (m_\text{w} + m_\text{i})}					
 fy3-14	253	= \frac{25\,140\,\text{J} - 17\,540\,\text{J}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}300\,\text{kg}}	= \frac{25\,140\,\text{J} - 17\,540\,\text{J}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.300\,\text{kg}}					
 fy3-14	253	= \frac{7600\,\text{J}}{1257\,\tfrac{\text{J}}{\text{K}}}	= \frac{7600\,\text{J}}{1257\,\tfrac{\text{J}}{\text{K}}}					
-fy3-14	253	= 6{,}05\,{}^\circ\text{C}	= 6.05\,{}^\circ\text{C}					
+fy3-14	253	= 0\,{}^\circ\text{C} + 6{,}05\,\text{K} = 6{,}05\,{}^\circ\text{C}	= 0\,{}^\circ\text{C} + 6.05\,\text{K} = 6.05\,{}^\circ\text{C}					
 fy3-14	280	T = \frac{c_\text{v} m_\text{v} T_\text{v} + c_\text{v} m_\text{j} T_\text{j}}{c_\text{v} (m_\text{v} + m_\text{j})}	T = \frac{c_\text{w} m_\text{w} T_\text{w} + c_\text{w} m_\text{i} T_\text{i}}{c_\text{w} (m_\text{w} + m_\text{i})}					
 fy3-14	280	= \frac{0{,}30\,\text{kg} \cdot 20\,{}^\circ\text{C}}{0{,}40\,\text{kg}}	= \frac{0.30\,\text{kg} \cdot 20\,{}^\circ\text{C}}{0.40\,\text{kg}}					
 fy3-14	280	= 15\,{}^\circ\text{C}	= 15\,{}^\circ\text{C}					

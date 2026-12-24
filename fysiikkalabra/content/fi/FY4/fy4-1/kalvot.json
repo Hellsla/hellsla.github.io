@@ -1,0 +1,136 @@
+{
+  "id": "fy4-1",
+  "title": "Paikka, nopeus ja tasainen liike kuvaajina",
+  "calc": {"dog_v1": "(12-2)/5", "dog_v3": "(4-12)/4", "dog_s": "(12-2)+(12-4)", "dog_dx": "4-2", "two_t": "12/(3.0-1.0)", "two_x": "3.0*two_t", "two_A2": "12+1.0*2", "two_B2": "3.0*2"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · luku 1", "fig": "kalvo/title",
+     "keys": ["Paikka $x$ ja siirtymä $\\Delta x$", "Nopeus $v$ ja sen etumerkki", "Suora $(t, x)$-kuvaajassa"],
+     "notes": "Paljasta kuvaan ensin paikan muutos, sitten nopeus. Kysy: mitä kärrystä pitäisi mitata, että kuvaajan voi piirtää?"},
+
+    {"type": "ennusta", "id": "ennuste", "title": "B on A:ta nopeampi. Millaiset ovat kuvaajat?", "box": "Ennusta",
+     "left": [
+       {"p": "Molemmat kärryt lähtevät yhtä aikaa kohdasta $x = 0$ ja ajavat tasaisesti positiiviseen suuntaan.", "f": false},
+       {"options": [{"fig": "kalvo/opt-a"}, {"fig": "kalvo/opt-b", "right": true}, {"fig": "kalvo/opt-c"}, {"fig": "kalvo/opt-d"}], "f": false},
+       {"p": "**B:** nopeamman kärryn paikka kasvaa nopeammin, joten sen suora on jyrkempi."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta."},
+
+    {"type": "kokeile", "id": "karryt", "title": "Kaksi kärryä ja niiden kuvaaja", "poster": "kalvo/two-start",
+     "notes": "Tarkista ennuste: tapaus 1. Käynnistä ja pysäytä välillä. Kysy: miten kärryjen nopeusero näkyy kuvaajassa? Nopeuksia ei näytetä lukuina."},
+
+    {"type": "muistiinpano", "id": "paikka", "title": "Paikka ja siirtymä", "cols": "c46",
+     "left": [
+       {"p": "**Paikka** $x$ kertoo, missä kappale on origoon nähden.", "f": false},
+       {"p": "**Siirtymä** on paikan muutos:"},
+       {"math": "\\Delta x = x_2 - x_1", "main": true, "f": "dx"},
+       {"p": "Siirtymä $\\Delta\\overline{x}$ on vektorisuure. Suoralla etumerkki kertoo suunnan.", "f": "dx"},
+       {"p": "**Matka** $s$ on reitin pituus. Se ei voi olla negatiivinen."}
+     ],
+     "right": [{"fig": "kalvo/displacement", "f": false}]},
+
+    {"type": "pohdi", "id": "kauppa", "title": "Kauppaan ja takaisin: miksi siirtymä on nolla?", "cols": "c46",
+     "left": [
+       {"p": "Pyöräilijä ajaa kotoa $2{,}0\\,\\text{km}$ kaupalle ja saman tien takaisin.", "f": false},
+       {"p": "Kuinka pitkän matkan hän kulkee? Miksi siirtymä on silti nolla?", "f": false},
+       {"math": "s = 2{,}0\\,\\text{km} + 2{,}0\\,\\text{km} = 4{,}0\\,\\text{km}"},
+       {"math": "\\Delta x = x_2 - x_1 = 0"},
+       {"p": "Alku- ja loppupaikka ovat **sama paikka**."}
+     ],
+     "right": [{"fig": "kalvo/round-trip", "f": false}],
+     "notes": "Kysy, mitä matkamittari näyttää ja mitä paikkaa kotoa mittaava sovellus näyttää."},
+
+    {"type": "muistiinpano", "id": "nopeus", "title": "Nopeus ja keskinopeus", "cols": "c55",
+     "left": [
+       {"p": "**Nopeus** $\\qv{\\overline{v}}$ kertoo, kuinka nopeasti ja mihin suuntaan paikka muuttuu.", "f": false},
+       {"math": "\\qv{v_\\text{k}} = \\frac{\\Delta x}{\\Delta t} = \\frac{x_2 - x_1}{t_2 - t_1}", "main": true, "f": "vk"},
+       {"symbols": [["$\\qv{v_\\text{k}}$", "keskinopeus ($\\text{m/s}$)"], ["$\\Delta x$", "siirtymä ($\\text{m}$)"], ["$\\Delta t$", "kulunut aika ($\\text{s}$)"], ["$x_1, x_2$", "paikat ($\\text{m}$)"]], "f": "vk"},
+       {"p": "**Tasaisessa liikkeessä** nopeus $v$ pysyy vakiona."},
+       {"p": "Nopeuden itseisarvo $|v|$ on **vauhti**."}
+     ],
+     "right": [{"img": "pics/fy4/highway-light-trails.webp", "alt": "Yökuva moottoritiestä, jolla ajoneuvojen valot piirtävät juovia.", "f": false}]},
+
+    {"type": "tilanne", "id": "etumerkki", "title": "Etumerkki kertoo suunnan", "cols": "c46",
+     "left": [
+       {"p": "Kumman auton vauhti on suurempi?", "f": false},
+       {"p": "Nopeus $-3\\,\\text{m/s}$ on suuruudeltaan suurempi kuin $+2\\,\\text{m/s}$."},
+       {"p": "Miinusmerkki ei tarkoita hidasta, vaan liikettä **negatiiviseen suuntaan**."}
+     ],
+     "right": [{"fig": "kalvo/signs", "f": false}],
+     "notes": "Kysy ensin vauhdit, sitten nopeudet etumerkkeineen."},
+
+    {"type": "muistiinpano", "id": "kuvaaja", "title": "Kulmakerroin on nopeus", "cols": "c46",
+     "left": [
+       {"p": "Tasaisen liikkeen $(t, x)$-kuvaaja on **suora**.", "f": false},
+       {"p": "Suoran **kulmakerroin** on nopeus. Etumerkki kertoo suunnan."},
+       {"math": "x = x_0 + \\qv{v}\\,t", "main": true, "f": "x"},
+       {"p": "$x_0$ on alkupaikka eli leikkauskohta paikka-akselilla.", "f": "x"}
+     ],
+     "right": [{"fig": "kalvo/graph-slope", "f": false}],
+     "notes": "Valitse kulmakertoimen laskemiseen kaksi toisistaan kaukana olevaa pistettä suoralta."},
+
+    {"type": "kokeile", "id": "edestakaisin", "title": "Tapaus 4: mikä on kärryn E siirtymä ja matka?", "poster": "kalvo/cart-e",
+     "notes": "Valitse tapaus 4. Kysy ennuste ennen käynnistämistä: millainen kuvaaja syntyy, kun kärry pysähtyy ja palaa?"},
+
+    {"type": "pohdi", "id": "koira", "title": "Mitä koira teki? Lue kuvaajasta.", "cols": "c46",
+     "left": [
+       {"p": "Koira liikkuu suoraa polkua. Kuvaile liike ja laske nopeudet.", "f": false},
+       {"math": "0\\text{–}5\\,\\text{s:}\\quad \\qv{v} = {n:dog_v1:2}\\,\\text{m/s}"},
+       {"math": "5\\text{–}8\\,\\text{s:}\\quad \\qv{v} = 0"},
+       {"math": "8\\text{–}12\\,\\text{s:}\\quad \\qv{v} = {n:dog_v3:2}\\,\\text{m/s}"},
+       {"p": "Matka on ${n:dog_s:2}\\,\\text{m}$, mutta siirtymä vain $+{n:dog_dx:2}\\,\\text{m}$."}
+     ],
+     "right": [{"fig": "kalvo/dog", "f": false}],
+     "notes": "Luetut lukemat tulkitaan tarkoiksi. Kysy, mistä kuvaajasta näkee, että koira palaa."},
+
+    {"type": "tilanne", "id": "alamaki", "title": "Laskeva suora: ajaako auto alamäkeen?", "cols": "c46",
+     "left": [
+       {"p": "Paikan ja ajan kuvaajan suora laskee oikealle.", "f": false},
+       {"p": "**Kuvaaja ei ole kuva radasta.**", "f": "road"},
+       {"p": "Paikka $x$ pienenee: auto liikkuu negatiiviseen suuntaan, vaikka tie on vaakasuora.", "f": "road"}
+     ],
+     "right": [{"fig": "kalvo/falling", "f": false}],
+     "notes": "Kysy ensin, millainen tie on. Paljasta sitten auto."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Hölkkääjä", "box": "Esimerkki 1", "cols": "c46",
+     "left": [
+       {"p": "Hölkkääjän liike on tasaista. Hetkellä $t = 0$ hän on paikassa $20\\,\\text{m}$ ja hetkellä $t = 40\\,\\text{s}$ paikassa $120\\,\\text{m}$.", "f": false},
+       {"p": "**a)** Mikä on hölkkääjän nopeus?", "f": false},
+       {"p": "**b)** Missä paikassa hän on hetkellä $t = 60\\,\\text{s}$?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/jogger-read", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: hölkkääjä", "box": "Ratkaisu 1", "cols": "c64",
+     "left": [
+       {"p": "Tasainen liike: $(t, x)$-kuvaaja on suora, ja nopeus on sen kulmakerroin.", "f": false},
+       {"h": "a) Nopeus"},
+       {"math": "\\qv{v} = \\frac{x_2 - x_1}{t_2 - t_1}"},
+       {"math": "\\qv{v} = \\frac{120\\,\\text{m} - 20\\,\\text{m}}{40\\,\\text{s} - 0\\,\\text{s}} = {n:inq-example-v:2}\\,\\text{m/s}"},
+       {"h": "b) Paikka hetkellä $60\\,\\text{s}$"},
+       {"math": "x = x_1 + \\qv{v}\\,t \\quad (t_1 = 0)"},
+       {"math": "x = 20\\,\\text{m} + {n:inq-example-v:2}\\,\\text{m/s} \\cdot 60\\,\\text{s} = {n:inq-example-x60:3}\\,\\text{m}", "f": "x60"},
+       {"answer": "$\\qv{v} = {n:inq-example-v:2}\\,\\text{m/s}$ ja $x = {n:inq-example-x60:3}\\,\\text{m}$"}
+     ],
+     "right": [{"fig": "kalvo/jogger-full", "f": false}],
+     "notes": "Kuvaajasta luetut kokonaisluvut tulkitaan tarkoiksi. Järkevyys: $2{,}5\\,\\text{m/s}$ on noin $9\\,\\text{km/h}$."},
+
+    {"type": "pohdi", "id": "edella", "title": "Kumpi on edellä, kumpi nopeampi?", "cols": "c46",
+     "left": [
+       {"p": "Molemmat liikkuvat positiiviseen suuntaan. Tarkastele hetkeä $t = 2{,}0\\,\\text{s}$.", "f": false},
+       {"p": "**Edellä** on A: $x_\\text{A} = {n:two_A2:2}\\,\\text{m}$ ja $x_\\text{B} = {n:two_B2:2}\\,\\text{m}$."},
+       {"p": "**Nopeampi** on B, koska sen suora on jyrkempi."},
+       {"p": "Samassa paikassa ne ovat hetkellä $t = {n:two_t:2}\\,\\text{s}$."}
+     ],
+     "right": [{"fig": "kalvo/two-lines", "f": false}],
+     "notes": "Paikasta ei voi päätellä nopeutta: edellä oleva voi liikkua hitaammin. Negatiiviseen suuntaan liikuttaessa edellä on se, jonka paikka on pienempi."},
+
+    {"type": "pohdi", "id": "kertaus", "title": "Kierros järven ympäri: matka, siirtymä ja keskinopeus?", "cols": "c46",
+     "left": [
+       {"p": "Pyöräilijä ajaa polun kerran ympäri ja palaa lähtöviivalle.", "f": false},
+       {"p": "**Matka** $s$ on polun koko pituus."},
+       {"p": "**Siirtymä** on $\\Delta x = 0$."},
+       {"p": "**Keskinopeus** on siis nolla, mutta keskivauhti ei ole."}
+     ],
+     "right": [{"img": "pics/fy4/fy4-1-hero.webp", "alt": "Pyöräilijä ajaa järveä kiertävää polkua kohti lähtöpaikkaa.", "f": false}],
+     "notes": "Pyydä oppilaita sanomaan omin sanoin, miten siirtymä eroaa matkasta."}
+  ]
+}

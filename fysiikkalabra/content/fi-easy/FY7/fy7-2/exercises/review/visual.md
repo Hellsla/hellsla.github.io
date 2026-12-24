@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 80e0d96fb6147360
+CONTENT-HASH: c57756ce3584ba11
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] solutions.md Oletukset — "Painovoima ohitetaan" is fine; consider explaining "suuruusluokka" rule (kerroin yli 3) once in plain words in the task for S2 readers, e.g. "Pyöristä kymmenpotenssiksi: kerroin yli 3 siirtää seuraavaan".
 
 ## Checked
-- Delta: new order-of-magnitude exercise L2-11 (part 15 task and options, 16-17 solution), captures fy7-2-open-exercises-L2-1280-15/16/17 opened at full size (KaTeX renders, units upright, powers of ten, aligned blocks, nothing clipped, feedback and solution inside the card). Only 1280 px captures exist for exercises.
-- Language: natural Selkeä suomi, glossary terms consistent, S2 phrasing clear.
+- Delta: the fy7-2-L2-01-type choice feedback (answered, 390 px) and the changed solution paragraphs (L1-06, L2 solutions) opened at 390 px; wording clear, maths renders, nothing clipped.
+- Ion-beam sentence in the solutions (ja/siis edit) also read in the capture.
+- Targeted captures of preview/ pages (no full screenshot set, per the coordinator's delta brief).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

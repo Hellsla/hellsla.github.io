@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f32e2283409f1d1b
-SCOPE: delta added-exercise from 1ace0703ffbec0e1 base 86e9f24666d2
+CONTENT-HASH: bd9e91e5589defbd
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- exercises.json fy4-6-L1-10 choice 10^1 feedback — it uses the kinetic coefficient of steel on ice for a static-friction task; say that ice values are far below 0.5 without mixing kinetic and static.
+- content/en/FY4/fy4-6/exercises/solutions.md:165 — an earlier task still writes the maximum static friction as $F_\text{max}$ (defined there), while L1-10 writes $F_{\mu 0}$ — align the notation when that task is next edited.
 
 ## Checked
-- Level 1 fit: F = μ0·m·g with given values; one step, everyday refrigerator context, minimal force wording clear.
-- Distractors check (14 N, 50 from mass times μ, 4.8e3 N from g twice) and name real errors.
-- Rounding of 490 N up to 10^3 is explained by the factor-3 rule; the mental estimate (weight about 1000 N, half) is followable.
-- Does not repeat L1-07 (static friction on a given box) in method or numbers; adds the estimation kind.
+- Delta only; unchanged content rests on the previous PASS.
+- L2-01 new data (20 degrees, 8.0 m/s in 4.0 s): solution reproduces 0.147, steps and free-body values agree, diagram precedes equations.
+- Built page: 0.15 is accepted (step 0.01); the N = mg result 0.138 is not.
+- L2-02 reasonableness wording now names the point read from the line; clear.
+- Level 2 still holds (acceleration, then Newton's second law); the context stays plausible.
+- No captures opened.

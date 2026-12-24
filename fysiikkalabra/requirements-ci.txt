@@ -9,4 +9,7 @@ Pillow
 playwright==1.65.0
 pypdf          # the stapling sheets of the booklets are imposed in the build (scripts/booklet_parts.py, work queue 16b, B 227)
 reportlab      # print_book.py stamps the page numbers
+segno          # print_book.py's QR codes
+zxing-cpp      # test_print_book.py reads the booklets' QR codes back
+pypdfium2      # test_print_book.py draws the booklet pages as pictures
 axe-playwright-python   # scripts/test_axe.py: axe-core for the accessibility check of the coach (work queue 76.5-G)

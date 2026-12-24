@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8f91916bf4fbb77a
+CONTENT-HASH: 099cfae485e31029
 
 ## Blocking
-- none
+- None.
 
 ## Polish
-- [Minor] lesson.md, "Napajännite pienenee" — for science: "E joulea", "R_s I joulea", "U joulea" put a unit after symbols of voltages (V); consider "energian, jonka lukuarvo joulessa on sama kuin E:n voltteina" or "energian E · 1 C".
+- None.
 
 ## Checked
-- Delta (the energy-per-coulomb sentences): the paragraph captured at 390 px from the current preview. It wraps cleanly, LaTeX renders, Finnish is fluent.
+- Delta review of the diff (table precision in the three experiments).
+- Own 390 px captures from preview (details open, hidden parts revealed; page width 390 px, no KaTeX errors): experiment 1 after "Aseta alkutila" and one recorded row: I and U show three decimals with a decimal comma, table fits. Experiments 2 and 3 use the same setting and were not recorded.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

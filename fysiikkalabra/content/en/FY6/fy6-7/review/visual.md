@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0d174c28d9577ea4
+CONTENT-HASH: 67a5514eba61f262
 
 ## Blocking
+- None.
 
 ## Polish
+- None.
 
 ## Checked
-batch delta review: fy6-7 fig-1 to fig-3-390, fig-row-1280; meta prior lines from the diff.
+- batch delta review (en): montage of the packet's listed figure captures at 390 px, fig-row-1280; diff as given in the batch packet.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "contribution": "Valo on poikittaista aaltoa, joten se voidaan polarisoida. Ydinpolulla opiskelija havaitsee simulaatiolla, että polarisaattori puolittaa polarisoimattoman valon asennostaan riippumatta. Hän havaitsee myös, että toisen kalvon läpi tuleva valo riippuu kalvojen välisestä kulmasta ja sammuu, kun kalvot ovat ristissä. Esimerkkimittauksesta hän päättelee, että puhelimen näytön valo on polarisoitunutta. Hän selittää heijastuneen valon polarisaation avulla polaroidut aurinkolasit sekä näytöt ja 3D-lasit. Laskut ovat syventävä osa: Malusin laki $I = I_0 \\cos^2\\theta$, Brewsterin laki $\\tan\\alpha_\\text{B} = n_2 : n_1$, esimerkki, mittausaineiston sovitus ja niiden laskutehtävät. Kolmen polarisaattorin koe on ydinpolulla. Siinä kolmas vino kalvo ristissä olevien välissä päästää taas valoa.",
+  "contribution": "Valo on poikittaista aaltoa, joten se voidaan polarisoida. Ydinpolulla opiskelija havaitsee simulaatiolla, että polarisaattori puolittaa polarisoimattoman valon asennostaan riippumatta. Hän havaitsee myös, että toisen kalvon läpi tuleva valo riippuu kalvojen välisestä kulmasta ja sammuu, kun kalvot ovat ristissä. Esimerkkimittauksesta hän päättelee, että puhelimen näytön valo on polarisoitunutta. Hän selittää, miten polaroidut aurinkolasit vähentävät heijastuneen valon häikäisyä ja miten näytöt ja 3D-lasit hyödyntävät polarisaatiota. Laskut ovat syventävä osa: Malusin laki $I = I_0 \\cos^2\\theta$, Brewsterin laki $\\tan\\alpha_\\text{B} = n_2 : n_1$, esimerkki, mittausaineiston sovitus ja niiden laskutehtävät. Kolmen polarisaattorin koe on ydinpolulla. Siinä kolmas vino kalvo ristissä olevien välissä päästää taas valoa.",
   "learn": [
     "selittämään, mitä polarisaatio on ja miksi se osoittaa, että valo on poikittaista aaltoa.",
     "tutkimaan ja selittämään, miten yksi, kaksi tai kolme polarisaattoria muuttavat niiden läpi tulevaa valoa.",
-    "selittämään heijastuneen valon polarisaation avulla, miksi polaroidut lasit vähentävät häikäisyä ja miten näytöt ja 3D-lasit toimivat."
+    "selittämään, miksi polaroidut lasit vähentävät heijastuneen valon häikäisyä ja miten näytöt ja 3D-lasit hyödyntävät polarisaatiota."
   ],
   "prior": [
     "Valo on sähkömagneettista aaltoa. Sen sähkökenttä värähtelee kohtisuorassa etenemissuuntaa vastaan (luku *Sähkömagneettinen säteily ja mustan kappaleen spektri*)",
@@ -42,14 +42,50 @@
       "optional": true
     },
     {
-      "id": "ennuste-yksi",
+      "id": "ennuste-kierto",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Ennuste 1: yksi kalvo",
-      "prompt": "Lampun valo on polarisoimatonta. Se kulkee yhden polarisaattorikalvon läpi. Kuinka suuri osa valon intensiteetistä pääsee kalvon läpi? Riippuuko osuus siitä, mihin asentoon kalvo on käännetty?",
+      "layout": "figures",
+      "title": "Ennuste 1: kaksi kalvoa",
+      "prompt": "Lampun polarisoimaton valo kulkee kahden polarisaattorikalvon läpi. Toisen kalvon, analysaattorin, läpäisysuunta on aluksi sama kuin ensimmäisen. Analysaattoria kierretään vähitellen $90^\\circ$. Miten analysaattorin läpi tulevan valon intensiteetti muuttuu? Kuvaajissa $I_1$ on intensiteetti ensimmäisen kalvon jälkeen.",
       "justify": true,
       "reveal": {
         "after": "koe-1",
+        "min": 3
+      },
+      "choices": [
+        {
+          "text": "Se pienenee tasaisesti kulman mukana, ja kulmalla $90^\\circ$ valoa ei tule lainkaan.",
+          "figure": "fy7-15/opt-kierto-linear",
+          "feedback": "Mallin arvot kumoavat tämän. Jos intensiteetti pienenisi tasaisesti, kulmalla $30^\\circ$ analysaattorin läpi pääsisi kaksi kolmasosaa ensimmäisen kalvon läpi tulleesta valosta. Se on $33{,}3\\,\\%$ lampun valosta. Malli antaa kuitenkin $37{,}5\\,\\%$. Aluksi intensiteetti pienenee hitaasti ja vasta sitten nopeasti. Kulmalla $60^\\circ$ jäljellä on $12{,}5\\,\\%$."
+        },
+        {
+          "text": "Se pienenee aluksi hitaasti, sitten nopeammin ja lopussa taas hitaammin, ja kulmalla $90^\\circ$ valoa ei tule lainkaan.",
+          "figure": "fy7-15/opt-kierto-cos2",
+          "correct": true,
+          "feedback": "Mallin arvot tukevat tätä. Lampun valosta tulee läpi $50{,}0\\,\\%$ kulmalla $0^\\circ$, $46{,}7\\,\\%$ kulmalla $15^\\circ$, $37{,}5\\,\\%$ kulmalla $30^\\circ$, $12{,}5\\,\\%$ kulmalla $60^\\circ$ ja $0\\,\\%$ kulmalla $90^\\circ$. Ristissä olevien kalvojen läpi ei pääse valoa."
+        },
+        {
+          "text": "Se ei muutu, koska ensimmäisen kalvon läpi päässyt valo pääsee myös toisen läpi.",
+          "figure": "fy7-15/opt-kierto-const",
+          "feedback": "Mallin arvot kumoavat tämän. Kulmalla $60^\\circ$ läpi tulee enää $12{,}5\\,\\%$, ja kulmalla $90^\\circ$ ei mitään. Ensimmäisen kalvon jälkeen valo on polarisoitunutta, joten toisen kalvon asennolla on väliä."
+        },
+        {
+          "text": "Se pienenee heti puoleen, kun kalvoa kierretään, ja pysyy sitten samana.",
+          "figure": "fy7-15/opt-kierto-step",
+          "feedback": "Mallin arvot kumoavat tämän. Intensiteetti muuttuu koko ajan kulman mukana: se on $37{,}5\\,\\%$ kulmalla $30^\\circ$ ja nolla kulmalla $90^\\circ$. Puolittuminen tapahtuu vain ensimmäisessä kalvossa, johon tulee polarisoimatonta valoa."
+        }
+      ]
+    },
+    {
+      "id": "ennuste-yksi",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Ennuste 2: yksi kalvo",
+      "prompt": "Lampun valo on polarisoimatonta. Se kulkee yhden polarisaattorikalvon läpi. Kuinka suuri osa valon intensiteetistä pääsee kalvon läpi? Riippuuko osuus siitä, mihin asentoon kalvo on käännetty?",
+      "justify": true,
+      "reveal": {
+        "after": "koe-kalvo",
         "min": 3
       },
       "choices": [
@@ -69,42 +105,6 @@
         {
           "text": "Ei juuri mitään, koska lampun valossa ei ole yhteen suuntaan värähtelevää valoa.",
           "feedback": "Mallin arvot kumoavat tämän. Ensimmäisen kalvon jälkeen intensiteetti on $I_1 = 50{,}0\\,\\%$. Jokaisella värähtelyllä on osa kalvon läpäisysuunnassa, ja se pääsee läpi. Keskimäärin puolet valosta pääsee siis läpi."
-        }
-      ]
-    },
-    {
-      "id": "ennuste-kierto",
-      "stage": "ennusta",
-      "type": "choice",
-      "layout": "figures",
-      "title": "Ennuste 2: toinen kalvo",
-      "prompt": "Ensimmäisen kalvon jälkeen valon tielle asetetaan toinen kalvo, analysaattori. Sen läpäisysuunta on aluksi sama kuin ensimmäisen. Analysaattoria kierretään vähitellen $90^\\circ$. Miten analysaattorin läpi tulevan valon intensiteetti muuttuu?",
-      "justify": true,
-      "reveal": {
-        "after": "koe-1",
-        "min": 3
-      },
-      "choices": [
-        {
-          "text": "Se pienenee tasaisesti kulman mukana, ja kulmalla $90^\\circ$ valoa ei tule lainkaan.",
-          "figure": "fy7-15/opt-kierto-linear",
-          "feedback": "Mallin arvot kumoavat tämän. Jos intensiteetti pienenisi tasaisesti, kulmalla $30^\\circ$ jäljellä olisi kaksi kolmasosaa eli $33{,}3\\,\\%$ lampun valosta. Malli antaa kuitenkin $37{,}5\\,\\%$. Aluksi intensiteetti pienenee hitaasti ja vasta sitten nopeasti. Kulmalla $60^\\circ$ jäljellä on $12{,}5\\,\\%$."
-        },
-        {
-          "text": "Se pienenee aluksi hitaasti ja sitten nopeammin, ja kulmalla $90^\\circ$ valoa ei tule lainkaan.",
-          "figure": "fy7-15/opt-kierto-cos2",
-          "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Lampun valosta tulee läpi $50{,}0\\,\\%$ kulmalla $0^\\circ$, $46{,}7\\,\\%$ kulmalla $15^\\circ$, $37{,}5\\,\\%$ kulmalla $30^\\circ$, $12{,}5\\,\\%$ kulmalla $60^\\circ$ ja $0\\,\\%$ kulmalla $90^\\circ$. Ristissä olevien kalvojen läpi ei pääse valoa."
-        },
-        {
-          "text": "Se ei muutu, koska ensimmäisen kalvon läpi päässyt valo pääsee myös toisen läpi.",
-          "figure": "fy7-15/opt-kierto-const",
-          "feedback": "Mallin arvot kumoavat tämän. Kulmalla $60^\\circ$ läpi tulee enää $12{,}5\\,\\%$, ja kulmalla $90^\\circ$ ei mitään. Ensimmäisen kalvon jälkeen valo on polarisoitunutta, joten toisen kalvon asennolla on väliä."
-        },
-        {
-          "text": "Se pienenee heti puoleen, kun kalvoa kierretään, ja pysyy sitten samana.",
-          "figure": "fy7-15/opt-kierto-step",
-          "feedback": "Mallin arvot kumoavat tämän. Intensiteetti muuttuu koko ajan kulman mukana: se on $37{,}5\\,\\%$ kulmalla $30^\\circ$ ja nolla kulmalla $90^\\circ$. Puolittuminen tapahtuu vain ensimmäisessä kalvossa, johon tulee polarisoimatonta valoa."
         }
       ]
     },
@@ -131,7 +131,7 @@
         },
         {
           "text": "Yhtä paljon valoa kuin ensimmäisen kalvon jälkeen, koska $45^\\circ$ on kalvojen puolivälissä.",
-          "feedback": "Mallin arvot kumoavat tämän. Läpi tulee $12{,}5\\,\\%$ lampun valosta, vaikka ensimmäisen kalvon jälkeen sitä on $50{,}0\\,\\%$. Molemmat kalvot ovat kulmassa $45^\\circ$ siihen tulevan valon polarisaatioon nähden. Kumpikin päästää siksi läpi vain puolet saamastaan valosta."
+          "feedback": "Mallin arvot kumoavat tämän. Läpi tulee $12{,}5\\,\\%$ lampun valosta, vaikka ensimmäisen kalvon jälkeen sitä on $50{,}0\\,\\%$. Keskimmäinen ja viimeinen kalvo ovat kumpikin kulmassa $45^\\circ$ niihin tulevan valon polarisaatioon nähden. Kumpikin päästää siksi läpi vain puolet saamastaan valosta."
         }
       ]
     },
@@ -149,7 +149,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: analysaattorin kulma",
-      "intro": "Testaa ennusteet 1 ja 2. Polarisaattoreita on kaksi, ja ensimmäisen läpäisysuunta on pystysuora, $\\theta_1 = 0^\\circ$. Muuta vain analysaattorin kulmaa $\\theta_3$. Kirjaa ainakin kulmat $0^\\circ$, $30^\\circ$, $60^\\circ$ ja $90^\\circ$. Halutessasi kirjaa myös kulmat $15^\\circ$, $45^\\circ$ ja $75^\\circ$. Vertaa joka rivillä lukemaa $I_3$ lukemaan $I_1$.",
+      "intro": "Testaa ennuste 1. Polarisaattoreita on kaksi, ja ensimmäisen läpäisysuunta on pystysuora, $\\theta_1 = 0^\\circ$. Muuta vain analysaattorin kulmaa $\\theta_3$. Kirjaa ainakin kulmat $0^\\circ$, $30^\\circ$, $60^\\circ$ ja $90^\\circ$. Halutessasi kirjaa myös kulmat $15^\\circ$, $45^\\circ$ ja $75^\\circ$. Vertaa joka rivillä lukemaa $I_3$ lukemaan $I_1$.",
       "initial": {
         "n": 2,
         "theta1": 0,
@@ -158,7 +158,8 @@
       },
       "locked": [
         "n",
-        "theta1"
+        "theta1",
+        "theta2"
       ],
       "vary": "theta3",
       "names": {
@@ -192,10 +193,54 @@
       "min": 3
     },
     {
+      "id": "koe-kalvo",
+      "stage": "tutki",
+      "type": "experiment",
+      "title": "Koe 2: kalvon asento",
+      "intro": "Testaa ennuste 2. Muuta vain ensimmäisen kalvon kulmaa $\\theta_1$. Kirjaa kulmat $0^\\circ$, $45^\\circ$ ja $90^\\circ$. Seuraa lukemaa $I_1$.",
+      "initial": {
+        "n": 2,
+        "theta1": 0,
+        "theta2": 45,
+        "theta3": 0
+      },
+      "locked": [
+        "n",
+        "theta2",
+        "theta3"
+      ],
+      "vary": "theta1",
+      "names": {
+        "n": "polarisaattoreita",
+        "theta1": "polarisaattorin kulma θ_1",
+        "theta2": "keskimmäisen kulma θ_2",
+        "theta3": "analysaattorin kulma θ_3"
+      },
+      "units": {
+        "n": "",
+        "theta1": "°",
+        "theta2": "°",
+        "theta3": "°"
+      },
+      "values": {
+        "n": {
+          "2": "kaksi",
+          "3": "kolme"
+        }
+      },
+      "measure": [
+        {
+          "key": "i1",
+          "label": "I_1 (%)"
+        }
+      ],
+      "min": 3
+    },
+    {
       "id": "koe-2",
       "stage": "tutki",
       "type": "experiment",
-      "title": "Koe 2: kolmas kalvo väliin",
+      "title": "Koe 3: kolmas kalvo väliin",
       "intro": "Testaa ennuste 3. Polarisaattoreita on kolme. Uloimmat ovat ristissä, $\\theta_1 = 0^\\circ$ ja $\\theta_3 = 90^\\circ$. Muuta vain keskimmäisen kulmaa $\\theta_2$. Kirjaa ainakin kulmat $0^\\circ$, $30^\\circ$, $45^\\circ$, $60^\\circ$ ja $90^\\circ$.",
       "initial": {
         "n": 3,
@@ -275,11 +320,11 @@
         "koe-1"
       ],
       "prompt": "Kirjoita taulukkosi perusteella: kuinka suuri osa lampun valosta pääsee ensimmäisen kalvon läpi? Miten analysaattorin läpi tuleva intensiteetti riippuu kalvojen välisestä kulmasta? Pieneneekö se tasaisesti kulman mukana?",
-      "model": "Ensimmäisen kalvon läpi pääsi aina $I_1 = 50{,}0\\,\\%$ lampun valosta, koska lampun valo on polarisoimatonta. Analysaattorin läpi tuli $50{,}0\\,\\%$ kulmalla $0^\\circ$, $37{,}5\\,\\%$ kulmalla $30^\\circ$, $12{,}5\\,\\%$ kulmalla $60^\\circ$ ja $0\\,\\%$ kulmalla $90^\\circ$. Kun kalvojen läpäisysuunnat olivat samat, kaikki ensimmäisen kalvon läpi tullut valo pääsi myös analysaattorin läpi. Kun kalvot olivat ristissä, valoa ei tullut ollenkaan. Intensiteetti ei pienentynyt tasaisesti. Ensimmäisellä $30^\\circ$:lla se pieneni vain neljänneksen, mutta viimeisellä $30^\\circ$:lla koko loppu. Arvot ovat mallin laskemia.",
+      "model": "Ensimmäisen kalvon läpi pääsi aina $I_1 = 50{,}0\\,\\%$ lampun valosta, koska lampun valo on polarisoimatonta. Analysaattorin läpi tuli $50{,}0\\,\\%$ kulmalla $0^\\circ$, $37{,}5\\,\\%$ kulmalla $30^\\circ$, $12{,}5\\,\\%$ kulmalla $60^\\circ$ ja $0\\,\\%$ kulmalla $90^\\circ$. Kun kalvojen läpäisysuunnat olivat samat, kaikki ensimmäisen kalvon läpi tullut valo pääsi myös analysaattorin läpi. Kun kalvot olivat ristissä, valoa ei tullut ollenkaan. Intensiteetti ei pienentynyt tasaisesti. Väleillä $0^\\circ$–$30^\\circ$ ja $60^\\circ$–$90^\\circ$ se pieneni $12{,}5$ prosenttiyksikköä alkuperäisestä. Välillä $30^\\circ$–$60^\\circ$ se pieneni $25$ prosenttiyksikköä. Arvot ovat mallin laskemia.",
       "criteria": [
         "Kerroin, että ensimmäinen kalvo päästää läpi puolet polarisoimattomasta valosta.",
         "Kerroin, että ristissä olevien kalvojen läpi ei tule valoa.",
-        "Totesin taulukon arvoilla, että intensiteetti pienenee aluksi hitaasti ja sitten nopeammin.",
+        "Totesin taulukon arvoilla, että intensiteetti pienenee aluksi hitaasti, sitten nopeammin ja lopussa taas hitaammin.",
         "Kerroin, että kun kalvojen läpäisysuunnat ovat samat, kaikki ensimmäisen kalvon läpi tullut valo pääsee läpi."
       ],
       "core": true
@@ -373,8 +418,8 @@
       "title": "Palaa ennusteisiisi",
       "prompt": "Vertaa ennusteitasi teoriaan ja kokeen mallin arvoihin. Palaa sitten alun kysymykseen. Miksi polaroidut lasit sammuttavat järven kimalluksen, mutta tavalliset tummat lasit eivät? Miksi kimallus palaa, kun kalastaja kallistaa päätään?",
       "predictions": [
-        "ennuste-yksi",
         "ennuste-kierto",
+        "ennuste-yksi",
         "ennuste-kolme"
       ],
       "optional": true
@@ -504,14 +549,14 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "2. Selitä: polaroidut aurinkolasit",
-      "prompt": "Selitä, miksi polaroidut aurinkolasit vähentävät järven pinnasta heijastuvaa häikäisyä paljon enemmän kuin tavalliset yhtä tummat aurinkolasit. Selitä myös, miksi häikäisy palaa, kun lasien käyttäjä kallistaa päätään $90^\\circ$.",
-      "model": "Kun polarisoimaton auringonvalo heijastuu vedenpinnasta, pinnan suuntainen värähtely heijastuu voimakkaimmin. Häikäisy on siksi osittain polarisoitunutta vaakasuunnassa. Polaroitujen lasien polarisaattorikalvon läpäisysuunta on pystysuora. Kalvo absorboi häikäisyn vaakasuuntaisen värähtelyn, ja häikäisy himmenee paljon. Muu valo on enimmäkseen polarisoimatonta ja himmenee vain noin puoleen. Tavallinen tumma lasi himmentää kaikkea valoa samassa suhteessa. Häikäisy jää silloin yhtä kirkkaaksi muuhun näkymään verrattuna. Kun päätä kallistetaan $90^\\circ$, kalvon läpäisysuunta kääntyy vaakasuoraksi. Silloin häikäisyn vaakasuuntainen värähtely pääsee läpi.",
+      "title": "2. Selitä: onko linssi polaroitu?",
+      "prompt": "Myyjä haluaa tarkistaa, ovatko aurinkolasit polaroidut. Hän katsoo valkoista seinää. Seinää valaisee polarisoimaton valo. Hän katsoo ensin tutkittavan linssin läpi. Sen takana on toinen linssi, joka on varmasti polaroitu. Sitten hän kiertää toista linssiä. Mitä hän näkee, jos tutkittava linssi on polaroitu? Entä jos se on vain tumma? Kuinka suuri osa seinästä tulevan valon intensiteetistä pääsee kahden ihanteellisen polaroidun linssin läpi, kun läpäisysuuntien välinen kulma on $60^\\circ$?",
+      "model": "Jos tutkittava linssi on polaroitu, linssit toimivat polarisaattorina ja analysaattorina. Silloin kirkkaus muuttuu, kun linssiä kierretään. Kun läpäisysuunnat ovat kohtisuorassa, seinä näyttää melkein mustalta. Jos linssi on vain tumma, se himmentää valoa joka asennossa yhtä paljon. Silloin kirkkaus ei muutu kierrettäessä. Kun molemmat linssit ovat polaroituja, tilanne on sama kuin kokeessa 1. Ensimmäinen ihanteellinen polarisaattori päästää läpi puolet polarisoimattomasta valosta. Taulukon mukaan kulmalla $60^\\circ$ analysaattorin läpi tulee $12{,}5\\,\\%$ alkuperäisestä intensiteetistä.",
       "criteria": [
-        "Kerron, että vedenpinnasta heijastunut valo on osittain polarisoitunutta vaakasuunnassa.",
-        "Kerron, että polaroitujen lasien läpäisysuunta on pystysuora, joten ne absorboivat vaakasuuntaisen värähtelyn.",
-        "Erotan polarisaattorin tummasta lasista: tumma lasi himmentää kaikkea valoa samassa suhteessa.",
-        "Selitän, että pään kallistaminen kääntää läpäisysuunnan vaakasuoraksi."
+        "Kerron, että kahden polaroidun linssin läpi näkyvä kirkkaus muuttuu kiertäessä. Kirkkaus on pienin, kun läpäisysuunnat ovat kohtisuorassa.",
+        "Kerron, että pelkästään tumma linssi ei muuta kirkkautta, kun sitä kierretään.",
+        "Kerron, että ensimmäinen polarisaattori päästää läpi puolet polarisoimattomasta valosta.",
+        "Kerron kokeen 1 taulukon tai laskun perusteella, että kulmalla $60^\\circ$ läpi pääsee $12{,}5\\,\\%$."
       ],
       "core": true
     },

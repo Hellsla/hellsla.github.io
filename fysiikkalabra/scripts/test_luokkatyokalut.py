@@ -448,7 +448,11 @@ with sync_playwright() as pw:
     fr = pg.frame_locator("iframe.ajastin-kehys"); fr.locator("#time").wait_for()
     inner = next(f for f in pg.frames if "kehaajastin" in f.url)
     check(not inner.evaluate(held), "timer: a fresh page can be left without a question")
-    pg.keyboard.press("Space"); pg.wait_for_function("() => true"); pg.clock.run_for(2000)
+    pg.keyboard.press("Space")
+    for _ in range(100):   # the page hands the key to its frame in a message: let it arrive before the clock moves
+        if inner.evaluate(held): break
+        pg.wait_for_timeout(50)
+    pg.clock.run_for(2000)
     check(fr.locator("#time").inner_text() == "4:58", f"timer: Space starts before anything in the frame is clicked ({fr.locator('#time').inner_text()})")
     check(inner.evaluate(held), "timer: the browser asks before a running time is thrown away")
     fr.locator('[data-min="1"]').click(); pg.keyboard.press("Space"); pg.clock.run_for(2000)

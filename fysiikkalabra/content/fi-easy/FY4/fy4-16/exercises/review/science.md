@@ -1,26 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 90c89598d4a1e0f7
-Mode: delta (round 2)
+CONTENT-HASH: f0a326d52b21ea2d
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY4/fy4-16/exercises/solutions.md:351 (L3-05 Kaava) — the new clause "tasaisesti muuttuvassa liikkeessä välin keskinopeus on päätenopeuksien keskiarvo" states the condition, but the canopy deceleration is not uniform. Add "likimain" to the sum for $h$.
-- solutions.md:179 (L3-01 Kaava) — still open: "$x = s\cos\alpha$" uses $s$ for each part's own length. Name the length per part.
-- solutions.md (L3-04, L3-05 Järkevyys) — still open: a one-sentence paragraph is left after the breaks.
+- solutions.md:5, 94, 189 (L1-01, L2-01, L3-02) — "Tukivoima alkaa alapinnasta ja osoittaa ylös", but the diagram draws the arrow from below, ending at the bottom surface — write "alkaa alhaalta ja osoittaa ylös alapintaan asti", as in L2-05.
+- solutions.md:383 (L2-09) — "koska tulos on voimien erotus" says only that the result is a difference — add why: 588.6 N − 550 N is a small difference and 550 N is read from a graph.
+- exercises.json:72 (L1-06) — N = m(g − a) without saying that a is the magnitude — add it.
+- exercises.json:361 and 389 (L2-09, L3-02) — the task text does not say that the graph is example data — add it.
+- solutions.md:320 (L3-04) — typo "yksikköttömiä".
 
 ## Checked
-- Hash 90c89598d4a1e0f7 at the start and the end.
-- The round 1 Blocking item is fixed. Every resisting force's work is now signed, and the balance is written as $E_\text{alku} + W = E_\text{loppu}$:
-  - L2-02: $W_\mu = -F_\mu L$;
-  - L3-01: $W_\mu = -F_\mu s$, each part $-\mu mg x$;
-  - L3-03: $W_\text{v} = -F_\text{v} h$;
-  - L3-04: $W_{\mu 1} + W_{\mu 2}$ with $W_\mu = -F_\mu s$;
-  - L3-05: $W_\text{v} = -F_\text{v} h$.
-- The signed form agrees with L1-03 ($W = -F_\mu s$) and with the brief's lesson.
-- The equations after each lead-in are unchanged and right. Results recomputed: $\mu = 23{,}71/172{,}72 = 0{,}1373$, $x = 4{,}50/0{,}120 = 37{,}5\,\text{m}$, $F_\text{v} = 686{,}7 + 1437{,}3 = 2124\,\text{N}$, $L = 3{,}00/0{,}1837 = 16{,}33\,\text{m}$, $v = 7{,}67\,\text{m/s}$.
-- The Newton's-law Kaava lines (L1-01, L1-05, L2-03, L2-08, L3-02, the lift tasks) now open from $\Sigma F = ma$ or $\Sigma F = 0$ with the positive direction stated. The signs are right.
-- L2-03: $\mu mg = m|a|$ uses $F_\mu = \mu N$ with $N = mg$. This is right.
-- Hoist: $T = mg$, $W = Th$, $P = W/t$. This is right.
-- The exercises.json change and the Mallivastaus splits are presentation only, word for word the same.
-- Captures opened: none. I judged from the diff, the file on disk and the packet.
+- Mode: full. All 22 tasks, solutions.md, answers.py and the figure code in the packet were read in this language.
+- All 19 numeric answers recomputed with my own formulas: all agree within 0.1 %. Task and solution numbers and every diagram spec are the same as in fi (script comparison).
+- L1-06, L1-07, L2-08: exactly one correct option; each distractor is wrong and its feedback right.
+- Mistake values 9.167 and 38.6 (L2-09), 1.143, 3.43 and 17.33 (L3-02) match the errors they name.
+- L3-04: 16.33 m rounded down to 16 m (safe side); 7.67 m/s; stop after 20.0 m; limits of the model stated. L3-05: 55.625 m, 2.205 kN, 851 N.
+- L2-09 diagram, preview: G 588.6 from the centre down, N 550 from the contact surface up, drawn 100 : 93.5 (0.934 = 550/588.6); acceleration down, separate and orange. Only the two real forces, no velocity drawn as a force, no third-law pair; it fits the motion, its own text and N − mg = ma.
+- The other solution diagrams seen on one sheet of the preview: forces, directions and relative lengths fit the motion. Formula labels were raw LaTeX offline, so label placement was not judged.
+- Hash the same at the start and the end.

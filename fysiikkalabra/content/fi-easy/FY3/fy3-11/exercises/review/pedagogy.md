@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 309dda9004ec4ead
+CONTENT-HASH: f49d1418442af469
 ## Blocking
 (none)
 ## Polish
 (none)
 ## Checked
-- Delta: Kaava rows start from the basic definitions (W = Fs, eta = W/Q1, Q1 = Q2 + W) and combine them last; aligned one step per row.
-- Single-equation Kaava rows left as they were are fine.
-- The packet diff shows the aligned blocks collapsed to one line; the file on disk has them on separate rows and balanced `$$`.
-- Finnish unchanged in the diff apart from sentence splits; short sentences, fits a phone.
+- Delta: the principle now names the fuel power P_1 before the Kaava rows use it, which makes the solution easier to follow.
+- Symbol matches the Kaava block (eta = P/P_1, P_1 = q_m H).
+- Finnish correct.
+- Hash unchanged; packet hash matches.

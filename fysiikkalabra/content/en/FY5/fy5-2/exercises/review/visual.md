@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 12fd99898cff8cce
-none
+CONTENT-HASH: b2a86a3554661773
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta (Kaava steps as aligned symbolic chains). Opened fy5-2 open-exercises-L2-1280-5 (bench), L3-1280-3 (cable tension), L3-1280-4 (log carriers), L3-1280-6 (ladder, eight-row block with fraction).
-- Equals signs align, one step per row, symbolic order principle, simplification, substitution intact; no clipping or overflow. Figures hylly and kyltti are teacher-approved (carry); the arctan line (mid-sentence display block) not opened separately.
+- Delta: tikkaat-voimat (L3-04), English, standalone captures at 360 and 1280 px: G_lad label outside the ladder with a leader to its arrow, uncrossed; G_pers, N_w, N, f, s and axes clear.
+- L3-04 task a), answer line and figure description read in the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

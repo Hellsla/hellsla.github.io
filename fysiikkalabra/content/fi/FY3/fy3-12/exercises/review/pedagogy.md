@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5c6002d8df8940b4
+CONTENT-HASH: 030a71790f202f10
 
 ## Blocking
 None.
@@ -8,7 +8,6 @@ None.
 None.
 
 ## Checked
-- Each Kaava step now starts from the basic equation(s) or law and reaches the solved symbolic form that Sijoitus uses; no combined formula opens a derivation.
-- The derivation steps are consistent with the quantities named in Sijoitus; answers, units and Sijoitus unchanged.
-- Added paragraph breaks and moved remarks in long model answers help reading and change no content.
-- Aligned blocks are short enough for a phone.
+- Delta: flask task: conservation of energy now leads directly to the equality of the coffee's energy decrease and Pt.
+- Condition and law are now in the right order; symbols, numbers and answers unchanged.
+- Judged from the packet diff; captures not opened.

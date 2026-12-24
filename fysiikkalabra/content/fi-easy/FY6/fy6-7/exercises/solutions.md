@@ -122,7 +122,7 @@
 ## fy6-7-L1-06
 **Kysytty:** mitä suuretta kilowattitunti mittaa.
 **Periaate:** Laitteen teho kertoo, kuinka nopeasti laite käyttää energiaa. Energia saadaan kertomalla teho ajalla, $E = Pt$. Kun teho on kilowatteina ja aika tunteina, tulon yksikkö on kilowatti kertaa tunti eli kilowattitunti. Yksikkö kuuluu siis suureelle, joka on teho kertaa aika.
-**Mallivastaus:** Kilowattitunti mittaa energiaa, koska se on teho kerrottuna käyttöajalla: $1\,\text{kWh} = 1\,\text{kW} \cdot 1\,\text{h}$. Teho ei ole oikea vastaus. Teho kertoo vauhdin, ja sen yksikkö kilowatti ei sisällä aikaa tulona. Virta ei ole oikea vastaus. Sen yksikkö on ampeeri, ja sähkölaskussa laskutetaan energiaa. Hinta ei ole oikea vastaus. Kilowattitunti on fysikaalinen suure. Hinta saadaan vasta, kun energia kerrotaan hinnalla.
+**Mallivastaus:** Kilowattitunti mittaa energiaa, koska se on teho kerrottuna käyttöajalla: $1\,\text{kWh} = 1\,\text{kW} \cdot 1\,\text{h}$. Teho ei ole oikea vastaus. Teho kertoo vauhdin, ja sen yksikkö kilowatti ei sisällä aikaa tulona. Virta ei ole oikea vastaus. Sen yksikkö on ampeeri, ja sähkölaskussa laskutetaan energiaa. Hinta ei ole oikea vastaus. Kilowattitunti on energian yksikkö. Hinta saadaan vasta, kun energia kerrotaan hinnalla.
 
 ## fy6-7-L1-07
 **Annettu:** teho $P = 0{,}90\,\text{kW}$, käyttöaika $15\,\text{min}$ vuorokaudessa, $30$ vuorokautta, hinta $a = 18\,\text{snt/kWh}$

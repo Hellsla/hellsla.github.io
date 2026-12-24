@@ -11,7 +11,7 @@ Kun kappaleeseen siirtyy lämpöä eikä sen olomuoto muutu, sen sisäenergia ka
 
 <figure class="unit-photo"><img src="pics/fy3/steaming-kettle.webp" alt="Vedenkeittimestä kaadetaan kuumaa vettä lasikannuun."><figcaption>Kuumaa vettä kaadetaan keittimestä. Näkyvä huuru on pieniä vesipisaroita.</figcaption></figure>
 
-Tärkeä syy on tämä: veden ominaislämpökapasiteetti on poikkeuksellisen suuri. Vesi lämpenee auringossa hitaasti ja jäähtyy illalla hitaasti. Hiekan $c$ on noin viidesosa veden arvosta. Siksi hiekka kuumenee samalla energialla moninkertaisesti enemmän. Lisäksi aurinko lämmittää hiekasta vain ohuen pintakerroksen. Vedessä lämpeneminen ulottuu syvemmälle. Veden suuri ominaislämpökapasiteetti tasaa rannikon lämpötiloja järvien lähellä. Siksi vesi on myös hyvä lämmönsiirtoaine lämmitysputkissa.
+Tärkeä syy on tämä: veden ominaislämpökapasiteetti on poikkeuksellisen suuri. Vesi lämpenee auringossa hitaasti ja jäähtyy illalla hitaasti. Hiekan $c$ on noin viidesosa veden arvosta. Siksi hiekka kuumenee samalla energialla moninkertaisesti enemmän. Lisäksi aurinko lämmittää hiekasta vain ohuen pintakerroksen. Vedessä lämpeneminen ulottuu syvemmälle. Veden suuren ominaislämpökapasiteetin takia järvet tasaavat rannikon lämpötiloja. Samasta syystä vesi on hyvä lämmönsiirtoaine lämmitysputkissa.
 
 <svg data-fig="water-sand" viewBox="0 0 600 384" role="img" aria-label="Kaavakuva: yhtä suuriin massoihin vettä ja hiekkaa siirtyy sama lämpömäärä Q. Sitä kuvaavat yhtä pitkät nuolet. Veden lämpömittarin lukema nousee vähän. Hiekan lukema nousee noin viisi kertaa enemmän, koska hiekan ominaislämpökapasiteetti 800 J/(kg·K) on noin viidesosa veden arvosta 4190 J/(kg·K). Lämpötilan nousut on piirretty mittakaavassa ja korostettu punaisella. Hiekkaa on astiassa tilavuutena vähemmän, koska se on tiheämpää kuin vesi." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-6-water-sand.webp" x="0" y="1.2" width="600" height="392.5" preserveAspectRatio="none"/>
@@ -42,7 +42,6 @@ Kuuma ja kylmä kappale laitetaan yhteen eristettyyn astiaan. Silloin lämpöä 
   <foreignObject x="137" y="107.5" width="160" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$m_\text{m} = 0{,}200\,\text{kg}$</div></foreignObject>
   <foreignObject x="50" y="317.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$T_\text{v} = 20{,}0\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="50" y="351.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$m_\text{v} = 0{,}300\,\text{kg}$</div></foreignObject>
-  <foreignObject x="456" y="221.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$Q$</span></div></foreignObject>
   <foreignObject x="350" y="317.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T = 24{,}5\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="340" y="351.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sama } T \text{ kaikkialla}$</div></foreignObject>
   <foreignObject x="130" y="399.5" width="340" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$Q_\text{luovutettu} = Q_\text{vastaanotettu}$</div></foreignObject>
@@ -68,7 +67,7 @@ Kappaleen lämpökapasiteetti on $C = 300\,\text{J/K}$. Kuinka paljon energiaa t
 Lämpökapasiteetti kertoo energian yhtä kelviniä kohti. Siksi tarvitaan $300\,\text{J/K} \cdot 4{,}0\,\text{K} = 1200\,\text{J}$.
 ```
 
-Eristetyssä astiassa energia säilyy. Astian omaa lämpökapasiteettia ei oteta huomioon. Kuuman kappaleen $1$ luovuttama lämpömäärä on yhtä suuri kuin kylmän kappaleen $2$ vastaanottama:
+Astia on eristetty. Astian omaa lämpökapasiteettia ei oteta huomioon. Energian säilymislain mukaan kuuman kappaleen $1$ luovuttama lämpömäärä on yhtä suuri kuin kylmän kappaleen $2$ vastaanottama:
 ```latex
 Q_\text{luovutettu} = Q_\text{vastaanotettu}
 ```
@@ -146,7 +145,7 @@ Kysytään metallin ominaislämpökapasiteettia $c_\text{m}$.
 
 <!-- vaihe -->
 
-**Periaate.** Energia säilyy. Kalorimetri ja ilma eivät ota lämpöä. Silloin metallin luovuttama lämpömäärä on yhtä suuri kuin veden vastaanottama. Kumpikin vain lämpenee tai jäähtyy, eikä olomuoto muutu. Siksi kummallekin pätee $Q = c m \Delta T$. Lopussa molemmat ovat samassa lämpötilassa $T$.
+**Periaate.** Kalorimetri ja ilma eivät ota lämpöä. Energian säilymislain mukaan metallin luovuttama lämpömäärä on yhtä suuri kuin veden vastaanottama. Kumpikin vain lämpenee tai jäähtyy, eikä olomuoto muutu. Siksi kummallekin pätee $Q = c m \Delta T$. Lopussa molemmat ovat samassa lämpötilassa $T$.
 
 <!-- vaihe -->
 

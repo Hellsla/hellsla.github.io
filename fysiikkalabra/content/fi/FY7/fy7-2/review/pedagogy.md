@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 55941dbd4c8fd1d8
+CONTENT-HASH: 3e795718a9687d09
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- lessons/FY7/fy7-2/figures.py `_opt_radius` (Ennuste 2, 390 and 1280 px): the bottoms of the labels "rako" and "ilmaisin" are cut off; still readable. Raise the labels a few units or make the viewBox taller.
-- Same figures: the dashed original orbit is not labelled, and in the "radius stays the same" option it is completely hidden under the new one. A small "r" label would help.
-- Same figures: the field symbols are left out around every candidate orbit, so the "homogeneous" field looks patchy. A regular grid drawn under the orbits would be truer.
+- lesson.md:123 — "Kierrosaika on radan pituus …" still follows the r-graph lead-in and separates it from the figure — NYT "… ei halkaisijaa … Kierrosaika on radan pituus jaettuna vauhdilla." -> UUSI move the sentence before "Alla oleva kuvaaja näyttää säteen $r$".
+- inquiry.json:403 — check 2 has the same geometry as the right panel of figure force-dir (B in, v right, force down), so it can be answered from memory — NYT "magneettikenttä osoittaa paperiin sisään" -> UUSI use "paperista ulos" (figure and feedback too, answer "Positiivinen").
+- lesson.md:215 (figure syklotroni; approved drawing) — the path is red, the course's force colour, and B is grey, not its field colour — NYT red spiral, grey ⊙ -> UUSI path blue or neutral, ⊙ green (when the figure is next opened).
+- sim readout (assets/sims/fy7/fy7-2, string "alapuolella") — NYT "aukon alapuolella" -> UUSI "raon alapuolella", the lesson's term.
+- inquiry.json:332 — a display block splits the sentence in the Etsi virhe feedback — NYT "volteissa, $$…$$, ja opiskelija" -> UUSI "volteissa ($2{,}0\,\text{kV} = 2000\,\text{V}$), ja opiskelija".
 
 ## Checked
-- Read the packet's lesson text, then every activity of inquiry.json and the exit ticket: learning path from the carbon-14 hook to r = mv/(|q|B), selector and spectrometer matches the slot; refutable predictions, one variable changed per experiment, staged example, misconception-based distractors.
-- New Ennuste 2 option figures (390 and 1280 px): same slit, field and dashed reference in all four, only the new radius (r/2, r, 2r, 4r, to scale) differs; bending direction correct for a proton, B out of the page. No verdict, and the gaps in the field symbols are identical in all four, so no answer is disclosed. Colour is not the only cue (dashed against solid).
-- Two-by-two at 1280 px, one column at 390 px; workload hardly changes.
-- Not reopened: captures of unchanged theory, example and simulation views.
+- Delta only: the diffs read in context; screenshots not needed (wording and one formula).
+- The misconception now says the field does not increase the speed, only turns it; no suggestion of zero acceleration.
+- Find-error feedback: 4.57 cm times the square root of 2 gives 6.46 cm, so the shown step is now exact.
+- Nothing new is disclosed early.
+- Hash identical at start and end.

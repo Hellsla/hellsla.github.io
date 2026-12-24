@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 87c075867f6db72b
+CONTENT-HASH: f730084f92f76f45
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] Mallivastaus Kaava rows (s1 b): the four-row derivation (Q = PΔt, Q = cmΔT, ...) is aligned at "=" but the first rows sit indented relative to the last; acceptable, could share one left edge.
-- [Minor] fig fy3-s1-graph at 390 px: labels render at about 12 px (figure shown at half scale); readable, but a larger tick/label size would help on phones.
-- [Minor] Wide screens: the Mallivastaus column leaves the right half empty at 1280 px (one-column rule, not a defect).
+- [Minor] 2b model answer — "the water boils only at about 117 °C" reads as a translation — "the water does not boil until about 117 °C".
+- [Minor] 2b model answer — "Food cooks when…" starts on a new line inside a paragraph; 2d answer starts in lower case ("about 3 %") — join or separate the paragraph, capitalise.
+- [Minor] 3d model answer — the closing sentence on the calculated time runs into the third bullet — new paragraph after the list.
+- [Minor] 1a graph — the 40–60 min aid line lies on the curve and is hard to tell apart at 390 px — add a slope triangle or thin the curve there.
+- [Minor] 1 — the graph says 0.43 K/min, the text 0.425, the rubric 0.42 (for science).
 
 ## Checked
-- Captures opened (Finnish folder): top-390, fig-1-390, stage-fy3-s1-390-1/-2/-7, stage-fy3-s2-390-1/-5, stage-fy3-s3-390-1/-6, page-1280-3 and -12.
-- Task statements, data tables, parts a-e, open model answers, formulas (aligned chains, thin-space units, fractions), the graph (axes with units, data markers distinct from the curve, dashed tangent and line labelled) all readable, nothing clipped or overflowing.
-- The graph's labels and prose were judged for the English version from the packet text (same LaTeX labels, same structure); no captures exist for it.
+- Own captures of preview/en/FY3-sovella.html, all details opened, no rebuild: every tile at 390 px and the whole page at 1280 px (reduced montages).
+- Solar graph: axes, units, points, curve and tangent legible; tables, formulas and rubric controls fit.
+- No KaTeX errors, raw dollar signs, script errors or horizontal overflow. Figure enlargement not tested.
 
 ## Scores
-illustrations 4 · typography 5 · English 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish (English prose) 4 · accessibility 4

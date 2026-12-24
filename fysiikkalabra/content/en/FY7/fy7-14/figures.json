@@ -24,5 +24,9 @@
  "Kuva: kolme vaakasuoraa kerrosta ja valonsäde, joka tulee ylhäältä hieman vinosti ja heijastuu kerrosten rajapinnoista. Taitekertoimet on merkitty oikealle. Vaihtoehto: puolen aallonpituuden siirtymän merkkiä ei ole kummassakaan heijastuskohdassa.": "Picture: three horizontal layers and a ray of light that comes from above, slightly tilted, and is reflected from the boundaries between the layers. The refractive indices are marked on the right. Option: there is no marker of a half-wavelength shift at either reflection point.",
  "kalvo": "film",
  "lasi": "glass",
- "vesi": "water"
+ "vesi": "water",
+ "valo": "light",
+ "folio": "foil",
+ "koskettumisviiva": "line of contact",
+ "Sivukuva, korkeus liioiteltu. Kaksi lasilevyä: alempi vaakasuora ja ylempi hieman vino. Vasemmassa reunassa levyt koskettavat toisiaan koskettumisviivalla, ja oikeassa reunassa niiden välissä on folio, jonka paksuus on D, etäisyydellä L koskettumisviivasta. Väliin jää ilmakiila. Valo tulee ylhäältä; yksi osa heijastuu ilmakerroksen yläpinnasta (säde 1) ja toinen alapinnasta (säde 2). Ilmakerroksen paksuus säteiden kohdalla on d.": "Side view, height exaggerated. Two glass plates: the lower one horizontal and the upper one slightly tilted. At the left edge the plates touch each other along the line of contact, and at the right edge there is a foil of thickness D between them, at a distance L from the line of contact. An air wedge is left between them. Light comes from above; one part is reflected from the upper surface of the air layer (ray 1) and another from the lower surface (ray 2). The thickness of the air layer at the rays is d."
 }

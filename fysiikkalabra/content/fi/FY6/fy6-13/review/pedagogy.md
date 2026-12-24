@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f1673f308fe79a2c
+CONTENT-HASH: d04f151bb4ad62f9
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- curriculum.json prior (fy6-13, kuvaajan pinta-ala) — ”Jos tulon toinen tekijä muuttuu” is terse — ”Kun tulon toinen tekijä muuttuu, tulo saadaan kuvaajan alle jäävänä pinta-alana.”
+None.
 
 ## Checked
-- batch delta review: the four Pohjatiedot rows are clear; ”vakiojännitteen” keeps the QU row from suggesting W = QU for a charging capacitor.
+- Delta packet read: previous report and diff.
+- The added sentence (a professional discharges the capacitor and verifies by measuring) sits in the paragraph it qualifies and teaches safe conduct; no activity or answer changes.
+- No captures or simulation opened.

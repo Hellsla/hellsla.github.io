@@ -1,13 +1,13 @@
 # Työ ja energia
 
-> **Miksi** painavan repun kantaminen tasaista käytävää pitkin ei fysiikan mielessä ole työtä, vaikka olkapäät väsyvät?
+> **Miksi** painava reppu väsyttää olkapäät, kun kävelet tasaista käytävää pitkin? Onko kantaminen silloin fysiikan mielessä työtä?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: opiskelija kävelee koulun tasaista käytävää pitkin painava reppu selässään. Lattia on vaakasuora, ja katkoviivanuoli lattian suuntaisesti näyttää kulkusuunnan. Taustalla on kaappirivi ja ikkunoita." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-2-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
 ## Ydinajatus
-Arkikielessä työ tarkoittaa usein ponnistelua. Fysiikassa työllä on täsmällisempi merkitys: voima tekee työtä, kun kappale siirtyy ja voimalla on siirtymän suuntainen komponentti.
+Arkikielessä työ tarkoittaa usein ponnistelua. Fysiikassa työllä on täsmällisempi merkitys: voima tekee työtä, kun kappale siirtyy ja voima vaikuttaa ainakin osittain siirtymän suuntaan.
 
 Kun kannat reppua vaakasuoraan tasaisella vauhdilla, reppua kannatteleva voimasi osoittaa ylöspäin, mutta reppu siirtyy vaakasuunnassa. Voima on kohtisuorassa siirtymään nähden, joten tämän voiman tekemä mekaaninen työ on nolla. Lihaksesi kuluttavat silti energiaa myös repun kannattelemiseen.
 
@@ -29,7 +29,7 @@ Ei tee. Kirja ei siirry, joten voimalla ei ole siirtymää, eikä mekaanista ty�
   <foreignObject x="415" y="291.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W = F\,s$</div></foreignObject>
 </svg>
 
-Työ on tapa siirtää energiaa. Tämän osoitti James Prescott Joule 1840-luvulla antamalla putoavan painon pyörittää siipipyörää vedessä. Paino teki työn, ja vesi lämpeni mitattavan verran, vaikka sitä ei lämmitetty: työ kasvatti veden sisäenergiaa. Kokeissa veden lämpeneminen osoittautui verrannolliseksi painon ja pudotusmatkan tuloon eli voiman ja matkan tuloon. Tämä kokeellinen tulos perustelee työn määritelmän $W = Fs$ (kaava alla). Sama lämpeneminen saadaan aikaan myös lämmittämällä, joten työ ja lämpö ovat kaksi tapaa siirtää energiaa, ja molemmat mitataan samalla yksiköllä, joulella.
+Työ on tapa siirtää energiaa. Tämän osoitti James Prescott Joule 1840-luvulla antamalla putoavan painon pyörittää siipipyörää vedessä. Paino teki työn, ja vesi lämpeni mitattavan verran, vaikka sitä ei lämmitetty: työ kasvatti veden sisäenergiaa. Sisäenergia on aineen hiukkasten energiaa; FY2:n luvussa *Energialajit ja energian säilyminen* sitä kutsuttiin lämpöenergiaksi, ja siihen palataan luvussa *Sisäenergia, lämpömäärä ja energian säilyminen*. Kokeissa veden lämpeneminen osoittautui verrannolliseksi painon ja pudotusmatkan tuloon eli voiman ja matkan tuloon. Tämä kokeellinen tulos perustelee työn määritelmän $W = Fs$ (kaava alla). Sama lämpeneminen saadaan aikaan myös lämmittämällä, joten työ ja lämpö ovat kaksi tapaa siirtää energiaa, ja molemmat mitataan samalla yksiköllä, joulella.
 
 ```pysahdy
 Joulen kokeessa vettä ei lämmitetty, mutta se lämpeni. Mistä lämpeneminen johtui?
@@ -205,7 +205,7 @@ W &= A_\text{kolmio} \\
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan arvot yksiköineen:
+**Sijoitus.** Sijoitetaan arvot yksikköineen:
 ```latex
 \begin{aligned}
 W &= A_\text{kolmio} \\

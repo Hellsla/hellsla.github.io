@@ -30,5 +30,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-ratanopeus": "Ratanopeus on $v = \\tfrac{2\\pi r}{T}$. Nopeuden suunta muuttuu koko ajan.",
+    "card:fy4-newtonin-toinen-laki": "Kokonaisvoima ja kiihtyvyys ovat samaan suuntaan: $\\Sigma\\overline{F} = m\\overline{a}$.",
+    "card:fy4-voimakuvio": "Voimakuviosta näet, mitkä voimat muodostavat kokonaisvoiman.",
+    "card:fy4-paino": "Nyppylässä ja notkossa yksi voimista on paino $G = mg$.",
+    "card:fy4-lepokitka": "Lepokitka on enintään $\\mu_0 N$."
+  }
 }

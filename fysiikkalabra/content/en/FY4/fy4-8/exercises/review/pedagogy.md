@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d38f91a107af15e6
-SCOPE: delta added-exercise from 9cc204efa1efbd97 base 7c23a78e2fbb
+CONTENT-HASH: b056ccb6049c6936
 
 ## Blocking
 (none)
@@ -9,7 +8,6 @@ SCOPE: delta added-exercise from 9cc204efa1efbd97 base 7c23a78e2fbb
 (none)
 
 ## Checked
-- Level 1 fit: mgh = ½mv², the mass cancels; a five-metre platform is a recognisable context and the speed (about 36 km/h) is plausible.
-- Distractors (√h, forgotten root, cm and no root) are real errors and the numbers check (2.2 m/s, 49 m/s, 4.9e3).
-- Solution is staged: principle, assumptions, mental estimate with g about 10, closer calculation, reasonableness.
-- No repeat of L1-01 (stone from a bridge) in the answer type: the order-of-magnitude estimate is new.
+- Judged only the diff since c6e8d1d572; unchanged content rests on the previous PASS. No captures opened (text and number changes only).
+- L3-02 at 6.0 m/s: 33.165 m, rounded down to 33.1 m with a reason; the speed term (1.8 m) now exceeds the 2 % tolerance, so omitting it is no longer accepted.
+- Text, answer and solution agree.

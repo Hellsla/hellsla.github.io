@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b1e6f4325c6b5b7c
+CONTENT-HASH: 471e9b53524445f0
 
 ## Blocking
 
 ## Polish
-- [Minor] fig-7 (gas thermometer) — the "pressure gauge" label floats below the dial with no pointer; acceptable, but a short leader would tie it to the gauge.
+
 
 ## Checked
-- Delta: fy3-13-intro-1280 (new hero picture beside "In this lesson, you will learn to": clean, uncropped, no overflow), fy3-13-fig-1-390 (hero at phone width: ice, room-temperature and boiling baths, gauge, readable), fy3-13-fig-7-390 and fy3-13-fig-row-1280 (new thermometer picture: flask, thermometer with theta, gauge with p, Q arrows, labels in LaTeX, legible at both widths, consistent palette).
-- Inquiry wording change ("In another group's flask the gas was at a higher pressure"; solution "The size of the pressure does not change the situation"): read from the diff; natural English, units in LaTeX, no layout impact.
+- top-390, intro-1280, fig-1-390, fig-4-390, stage-herata-390, stage-sovella-390-1, stage-tutki-390-3.
+- New learning goal and hook read well; hero picture clear.
+- Limit-line exercise is collapsed in the captures: its SVG is identical to the previous one apart from the alt text (compared by script); new alt text read in the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

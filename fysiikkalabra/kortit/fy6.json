@@ -106,7 +106,7 @@
    "luku": "fy6-3",
    "aihe": "fy6-virtapiirit",
    "kasite": "Resistiivisyys",
-   "maaritelma": "Aineelle ominainen suure, joka kertoo sen sähkönjohtavuudesta."
+   "maaritelma": "Aineelle ominainen suure, joka kertoo, kuinka voimakkaasti aine vastustaa sähkövirtaa. Mitä suurempi resistiivisyys, sitä huonommin aine johtaa."
   },
   {
    "id": "fy6-sarjaankytkenta",
@@ -150,7 +150,7 @@
    "luku": "fy6-8",
    "aihe": "fy6-virtapiirit",
    "kasite": "Lähdejännite",
-   "maaritelma": "Virtalähteen napojen välinen jännite ilman kuormaa."
+   "maaritelma": "Jännitelähteen napojen välinen jännite ilman kuormaa."
   },
   {
    "id": "fy6-sahkoteho",

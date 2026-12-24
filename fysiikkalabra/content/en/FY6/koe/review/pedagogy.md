@@ -1,11 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4c65019487a4a77c
+CONTENT-HASH: e4870d9399e9f68c
 
 ## Blocking
 None.
 
 ## Polish
-- content/en/FY6/koe/tasks.json:871 — two chained "and" clauses are heavy — "…the burning time is longer, and the capacitor stays below its greatest permitted voltage; exceeding it, which could happen because the dynamo voltage varies, could damage the capacitor."
+- k7-e criteria say "battery bank" (three places) where the task says "battery pack".
+- k1-j "The circuit cable of a home is protected by a 10 A fuse": "A branch circuit in a home is protected by a 10 A fuse".
+- Finnish-style subscripts I_k, P_k, R_k (k1-f, k7-d/e).
+- k5-a: two criteria score the same result.
+- Intro asks for a reasonableness check that no rubric row awards.
+- k2-d prompt partly gives the method the rubric scores.
+- k6-e: stray "part b)" parenthesis style.
 
 ## Checked
-- Delta only (commit cd07a27652): "circuit" replaces "group" consistently in the question and justification; the LED and capacitor wording is clear and gives nothing away.
+Read in English every task, rubric, solution and instruction, and figures.json. The exam brief is byte-identical to the Finnish one, read there; answers.py code not read; no captures for this language. Terms otherwise consistent, levels and workload fit, solutions complete.

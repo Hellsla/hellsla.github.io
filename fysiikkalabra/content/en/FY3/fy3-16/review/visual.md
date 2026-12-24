@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 15e34c92f568c1ff
+CONTENT-HASH: ada64ee7b714a929
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] option-figure cards at 1280 px — when a card's feedback opens, the neighbouring card in the two-column grid stretches and leaves empty space — shared component, optional.
+None.
 
 ## Checked
-- batch delta review: figs 8-11, stage-tarkista-390-1 opened; new option figures read clearly at 390 px, palette and labels consistent, nothing clipped, new wrong-option text fluent.
+- top-390, top-1280, intro-1280, stage-herata-390: new driving question and hook question.
+- open-tarkista-1280-1..5 (task 4 with -18 degrees, hints and solution); theory-1280-1/2 (coolant wording).
+- Delta review; hash run at start and end, unchanged.
+
+## Scores
+illustrations 5 · typography 5 · Finnish (English prose) 5 · accessibility 5

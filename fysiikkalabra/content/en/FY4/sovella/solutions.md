@@ -80,7 +80,7 @@
   <foreignObject x="280.5" y="298.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{wax B: } 0.245\,\text{m/s}^2$</span></div></foreignObject>
 </svg>
 
-**Model answer:** The points of both runs are almost on a straight line, so the speed grows steadily and the acceleration is almost constant. A separate straight line is fitted to each set of points, passing between the points, and the points are not joined into a broken line.
+**Model answer:** The points of each run lie almost on a straight line, so the speed grows steadily and the acceleration is almost constant. A separate straight line is fitted to each set of points, passing between the points, and the points are not joined into a broken line.
 
 The small scatter of the points on both sides of the line is the random variation of the measurement. The line of wax A is steeper, so the skier accelerates faster with it.
 
@@ -285,9 +285,9 @@ This is a systematic error: it always changes the result in the same direction, 
 In the slower run B air resistance has a smaller effect, so wax A glides better also after the correction.
 
 ### Hyväksytään myös
-- In part c the slope can also be obtained from a straight-line fit by a calculator or spreadsheet ($0.390$ and $0.245\,\text{m/s}^2$) or from two other points of the line far from each other. Slopes of $0.37\text{–}0.41\,\text{m/s}^2$ and $0.23\text{–}0.26\,\text{m/s}^2$ are accepted.
-- In part b the air resistance $\overline{F}_\text{v}$ may be drawn up the slope when it is named, but the problem does not require it.
-- In part e, $a_0 = 0.43\text{–}0.47\,\text{m/s}^2$ is accepted as the point where the curve meets the vertical axis, and the $\mu_\text{A} \approx 0.022\text{–}0.026$ calculated from it.
+- In part c the slope can also be obtained from a straight-line fit by a calculator or spreadsheet ($0.390$ and $0.245\,\text{m/s}^2$) or from two other points of the line far from each other. Slopes of $0.37\text{–}0.41\,\text{m/s}^2$ and $0.23\text{–}0.26\,\text{m/s}^2$ are accepted. This fills the tick *I read the slope …* in part c.
+- In part b the air resistance $\overline{F}_\text{v}$ may be drawn up the slope when it is named, but the problem does not require it. The tick *I drew every force …* in part b can still be earned.
+- In part e, $a_0 = 0.43\text{–}0.47\,\text{m/s}^2$ is accepted as the point where the curve meets the vertical axis, and the $\mu_\text{A} \approx 0.022\text{–}0.026$ calculated from it. This fills the ticks *I extended the curve …* and *Using $a_0$ I …* in part e.
 
 ### Yleisiä virheitä
 - The coefficient of friction is calculated as $\mu = a : g$ as on a horizontal surface, which forgets the inclination of the slope. Then wax A would seem to glide worse, because its acceleration is larger.
@@ -357,8 +357,8 @@ Actually designing the brake requires separate safety margins, a load analysis a
 - In part d it is only stated that "the heavy one goes faster" or "the mass does not matter", without comparing either claim with the resisting forces.
 
 ### Hyväksytään myös
-- In parts b and c the rounded resisting force $F_\text{res} = 29\,\text{N}$ may be used: then $$\begin{aligned} &F_\text{res}\,s = 29\,\text{N} \cdot 180\,\text{m} \\ &= 5220\,\text{J} \end{aligned}$$, and the speed of part c is again $13.6\,\text{m/s} \approx 14\,\text{m/s}$. In part c, $13.6\,\text{m/s}$ and $14\,\text{m/s}$ are accepted.
-- In part d the conclusion may be based on the estimate of part c, $14\,\text{m/s}$, or on the reference value of the frictionless model, $17.2\,\text{m/s}$. Either justified choice earns the point for the conclusion.
+- In parts b and c the rounded resisting force $F_\text{res} = 29\,\text{N}$ may be used: then $$\begin{aligned} &F_\text{res}\,s = 29\,\text{N} \cdot 180\,\text{m} \\ &= 5220\,\text{J} \end{aligned}$$, and the speed of part c is again $13.6\,\text{m/s} \approx 14\,\text{m/s}$. In part c, $13.6\,\text{m/s}$ and $14\,\text{m/s}$ are accepted. This fills the ticks *I substituted the values …* and *I wrote the unit …* in part c.
+- In part d the conclusion may be based on the estimate of part c, $14\,\text{m/s}$, or on the reference value of the frictionless model, $17.2\,\text{m/s}$. Either justified choice earns the point for the conclusion. This fills the tick *I wrote a conclusion …* in part d.
 
 ## fy4-s3
 
@@ -381,7 +381,7 @@ Friction does negative work until the kinetic energy has been used up (the work�
 
 The external force, the friction of the road, is much smaller than the collision forces, and the collision lasts only a fraction of a second, so the impulse of friction during the collision is small. Therefore momentum is almost conserved. The positive direction is chosen to be the direction of motion of car B.
 
-<svg data-fig="fy4-s3-collision" viewBox="0 0 600 420" role="img" aria-label="Two pictures of the situation. At the top before the collision: car B comes from the left towards car A, which is at rest. Above car B there is a blue velocity arrow v B to the right and a purple momentum arrow p B to the right; the speed of car A is zero. At the bottom right after the collision: the cars are stuck together and move together to the right. Above them there is a blue velocity arrow v prime, which is shorter than v B, and a purple momentum arrow p prime, which is as long as p B. The positive direction is to the right. The arrows are to scale." style="max-width:100%;font-size:24px">
+<svg data-fig="fy4-s3-collision" viewBox="0 0 600 420" role="img" aria-label="Two pictures of the situation. At the top before the collision: car B comes from the left towards car A, which is at rest. Above car B there is a blue velocity arrow v B to the right and a purple momentum arrow p B to the right; the speed of car A is zero. At the bottom, right after the collision: the cars are stuck together and move together to the right. Above them there is a blue velocity arrow v prime, which is shorter than v B, and a purple momentum arrow p prime, which is as long as p B. The positive direction is to the right. The arrows are to scale." style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-sovella-fy4-s3-collision.webp" x="0" y="0" width="600" height="425" preserveAspectRatio="none"/>
   <foreignObject x="20" y="11.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{before}$</div></foreignObject>
   <foreignObject x="125" y="148.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{B}$</div></foreignObject>
@@ -439,8 +439,8 @@ The change in the driver's velocity $\Delta v$ is the same whether the seat back
 The conclusion that the limit was exceeded is still strong: the effect of friction during the collision increases the estimate, and the coefficient of friction would have to be clearly smaller than $0.75$ for the speed to be under $40\,\text{km/h}$.
 
 ### Hyväksytään myös
-- Part a can be solved with Newton's second law and the formula for uniformly decelerating motion: $a = \mu g$ and $v'^2 = 2as$.
-- In parts b and c the result of part a may be rounded, for example $7.9\,\text{m/s}$; results of $13.5\text{–}14\,\text{m/s}$ and $4.4\text{–}4.5\,\text{kN}$ are accepted.
+- Part a can be solved with Newton's second law and the formula for uniformly decelerating motion: $a = \mu g$ and $v'^2 = 2as$. This fills the tick *I wrote the starting …* in part a.
+- In parts b and c the result of part a may be rounded, for example $7.9\,\text{m/s}$; results of $13.5\text{–}14\,\text{m/s}$ and $4.4\text{–}4.5\,\text{kN}$ are accepted. The ticks of parts b and c can still be earned in full.
 
 ### Yleisiä virheitä
 - In part b conservation of kinetic energy is used, although the cars stay stuck together and kinetic energy is used in crumpling. Then $v_\text{B}$ comes out too small.

@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6559f6723de456c3
-SCOPE: delta numbers,reflow,typography from 81b5cf5d2daaa058 base 4b05399
+CONTENT-HASH: 83111ab5d5668def
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:76 (L1-05 Kaava) — "$E = hf$, josta:" is followed by $f = \tfrac{c}{\lambda}$, which does not follow from $E = hf$ alone but from the wave equation $c = \lambda f$. Fix: "$E = hf$ ja $c = \lambda f$, joten:" (the same wording as fy8-15).
-- exercises/solutions.md:470 (L3 activity task Kaava) — "$R = \ldots$, josta:" leads into $T = (\tfrac{1}{2})^{d/d_{1/2}}$, which is a separate law and is not derived from $R$. Fix: "…, ja seinän läpäisevä osuus on:" or "ja".
 
 ## Checked
-- Hash 6559f6723de456c3 (`reviews.py hash fy8-12 --exercises --lang fi-easy`) at the start and the end.
-- The packet's diff view joins the rows of each aligned block into one line. I judged the file on disk: every new Kaava block is a separate aligned row per equation, so the joined chains such as "$f = \tfrac{c}{\lambda} E = \ldots$" are an artefact of the packet only.
-- `git diff origin/main`: only solutions.md changed, and every removed line is a `**Kaava:**` line. Givens, Muunnokset, Sijoitus, answers, answers.py and tolerances are unchanged.
-- Every new block starts from the basic law (vaimenemislaki, $E = hf$, $N_\text{netto} = N - N_\text{t}$, $R_\text{kok} = N/t$) and ends with the same solved form as before.
-- I checked each derived form numerically: $d_{1/2} = d\ln 2 / \ln\tfrac{N_0-N_\text{t}}{N-N_\text{t}}$ puts the value back into the law exactly. So do $d = d_{1/2}\ln(1:p)/\ln 2$, $d = d_{1/2}\ln\tfrac{R_0-R_\text{t}}{R_\text{t}}/\ln 2$ (with $(\tfrac12)^{d/d_{1/2}} = R_\text{t}/(R_0-R_\text{t})$) and the two-barrier product of the fractions.
-- The equal-attenuation condition $(\tfrac12)^{d_\text{b}/d_{1/2,\text{b}}} = (\tfrac12)^{d_\text{Pb}/d_{1/2,\text{Pb}}}$ gives the right equality of exponents.
-- The activity chain $A = R/(T\eta)$ keeps the stated assumption of one photon per decay.
+- Delta review: the git diff since the last PASS changes only two tolerances, L3-04 (0.04 → 0.02) and L3-05 (0.03 → 0.02). Unchanged tasks stand on the earlier PASS.
+- L3-04 recomputed with background 40: 12,32, 11,87, 11,88, 11,93 and 11,93 mm, mean 11,99 mm, so 12,0 mm. The accepted range 11,76–12,24 mm also holds the line-fit value 11,90 mm.
+- L3-05 recomputed: 16,40 1/s, transmitted part 0,365, activity 2,997 kBq. The accepted range 2,94–3,06 kBq holds values from sensibly rounded steps.
+- Keys, units and tolerances of both tasks are the same as in the Finnish set.
+- The accepted ranges are computed from key and tolerance; the answer check itself was not run.
+- Hash read once, after the last change of the set.

@@ -28,7 +28,8 @@ solutions, YTL material, YO tasks.
 Relevance (`search`, the reference the interface of 86.2 copies; `scripts/haku_golden.json` holds the cases both run):
 a query word matches a row when its stem equals a stem of the row's title (100), starts the title's stem or word (60),
 equals a stem of the secondary words (30), starts one (15); the prefix is the query's whole stem, so paino does not find paine and pain finds both, or, for one character, is one of the row's symbols (60) or of its formulas' symbols (40),
-never a word through a synonym.
+never a word through a synonym. In a query of several words a lone letter also matches the same letter standing alone in the
+row's title (20): the s of "Newton's second law", the X of "X-ray imaging".
 All words must match. Every query word in the title +40, the title exactly the query +25, the query starting the title +15; a
 type adds a bonus (chapter 60, module 50, concept 15, formula 10, simulation 8, page 5), so a chapter with the word in its
 title is above the concept of that name, which is above a chapter that only mentions it. Synonyms count 0,8 times. With no result at
@@ -404,6 +405,7 @@ def _score(row, terms, syn, fuzzy):
             best = max(best, _word_score(alt, alt, row, 0.8))
         for alt in fuzzy.get(st, ()):
             best = max(best, _word_score(alt, alt, row, 0.5))
+        if not best and len(raw) == 1 and len(terms) > 1 and raw.lower() in words(plain(row.get("n", ""))): best = 20   # a letter of the title among other words: Newton's, X-ray
         if not best: return 0
         total += best
         in_title += st in a or (len(raw) == 1 and (raw in row.get("y", ()) or raw in row.get("z", ())))   # a chapter's formulas count: chapter before formula

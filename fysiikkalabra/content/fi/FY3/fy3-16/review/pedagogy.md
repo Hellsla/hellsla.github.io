@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: c2e1a8fa1d8be2d4
+CONTENT-HASH: c7d73edb57071729
 
 ## Blocking
-- Ei ole.
+None.
 
 ## Polish
-- lesson.md (Esimerkki, last stage) — the "Järkevyys" stage carries a second, unrequested calculation (heat capacity C and 19 K/h) that is not staged and not asked in the problem — move it into the Teoria text or a stage of its own, or drop it.
-- inquiry.json (kayra/taulukko/johtopaatos) — the table and conclusion that refute pred-2 sit under the closed "Lisää tutkittavaa" box; a student can skip the only evidence for pred-2 — keep the table visible, or name the box in pred-2's feedback ("avaa Lisää tutkittavaa").
-- lesson.md (Ydinajatus, jäähdytysneste) — the coolant goal in the slot (cooling liquid) is covered only by a pysähdy and a figure, with no task in the inquiry; the stone's c = 800 J/(kg·K) is given and never used — use it in a task or leave it out.
-- inquiry.json (pred-2) — the given "4,3 h at 24 °C" is a table row, so the prediction can be computed before the evidence; fine as a proportional-reasoning prediction, but the 2,2 h distractor feedback already shows the calculation — shorten it so it does not give the answer away (1/1,5).
-- lesson.md (Esimerkki, Järkevyys) — "tulos on kohtuullisen vähän lyhyempi" is vague; write "13 % lyhyempi, koska juomat sulattavat 13 % jäästä".
+- content/fi/FY3/fy3-16/inquiry.json:50 — pred-1 and pred-2 (line 78) give their verdict at once, and pred-2's distractor feedback states the ratio before the table — add "reveal": {"after": "theory"}.
+- content/fi/FY3/fy3-16/inquiry.json:282 — "koska vesi molemmat vaiheet käy läpi" — "koska vesi käy läpi molemmat vaiheet".
+- content/fi/FY3/fy3-16/lesson.md:10 — long opening paragraphs on a phone — split before the sentence on olomuodon muutos.
 
 ## Checked
-- Delta: laskutehtävän virhepalautteessa "joulut" -> "joulet". Muoto on oikea, ohjaus ja sisältö ennallaan; vastausta ei paljasteta aiempaa enempää.
-- Numerot, symbolit ja rakenne ennallaan.
+- Opening question is predicted first, then tested against the graph and the table.
+- Graph reading (plateau about 3,7 h, E about 333 kJ) is possible from the 390 px capture; tolerance fits a reading of 3,6–3,8 h.
+- Table task refutes the proportional-shortening misconception through the constant product Pt.
+- Theory figures sit with their text and are legible; the two cool-bag graphs are distinguished in the text.
+- Figure options in check 1 are distinct, each with its own feedback.
+- Example staged in seven steps and followable.
+- Exit ticket tests warming plus phase change and why evaporation cools the stones.
+- Sauna, cool bag and coolant combine the module's ideas; core workload fits one lesson.

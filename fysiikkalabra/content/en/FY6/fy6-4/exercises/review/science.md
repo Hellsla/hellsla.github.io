@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e084353ea7c46d58
+CONTENT-HASH: 794429b20955f5b7
 
 ## Blocking
 None.
@@ -8,5 +8,7 @@ None.
 None.
 
 ## Checked
-- L3-03: R_r is now R_p in the data, formula and substitution; no R_r is left in the set.
-- Recomputed: 150 Ω and 100 Ω.
+- Delta review: read only the diff and the tasks and solutions of L3-02 and L3-05.
+- L3-02 exact: 2R : (R/2) = 4 whatever R and U are; 10 A : 2.5 A = 4. The solution says that the ratio is exact, so accepting only 4 is right; 0.25 keeps its feedback.
+- L3-05: a script compared all 42 pairs: 560 and 2700 ohm in parallel is closest, 463.8 ohm. The deviation is -1.32 %, so asking for it without the sign fits the answer 1.32 and the absolute value in the solution.
+- Content hash the same at the start and at the end.

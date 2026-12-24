@@ -95,15 +95,14 @@ def coil_field():
             "Ulkona kenttäviivat kaartuvat oikeasta päästä takaisin vasempaan. Oikea pää on pohjoisnapa N ja vasen "
             "eteläpää S, kuten sauvamagneetissa.")
     x0, x1, yt, yb = 150, 450, 116, 236
-    # outside field lines: from the right end round to the left end, above and below
+    # every off-axis line continues outside as a closed loop; the line nearer the winding turns back sooner (nested, no crossing)
     for s in (-1, 1):
-        for k, (dy, out) in enumerate(((24, 90), (44, 122))):
-            ya = 176 + s * dy
-            yo = 176 + s * out + s * 2
-            f.path(f"M{x1 + 6},{ya} C{x1 + 92},{ya + s * 6} {x1 + 70},{yo} 300,{yo} C{x0 - 70},{yo} {x0 - 92},{ya + s * 6} {x0 - 6},{ya}",
+        for dy, top, a in ((42, 94, 60), (21, 128, 124)):
+            ya, yo = 176 + s * dy, 176 + s * top
+            f.path(f"M{x1 + 24},{ya} C{x1 + 24 + a},{ya} {x1 + 24 + a},{yo} 300,{yo} C{x0 - 24 - a},{yo} {x0 - 24 - a},{ya} {x0 - 24},{ya}",
                    stroke=FIELD, w=2.5)
             head(f, 292, yo, math.pi, FIELD, 14)
-    for y in (146, 176, 206):
+    for y in (134, 155, 176, 197, 218):
         f.line(x0 - 24, y, x1 + 24, y, FIELD, 3)
         head(f, 320, y, 0, FIELD, 14)
     for k in range(9):
@@ -112,7 +111,7 @@ def coil_field():
         cross_in(f, x, yb, 12)
     pole(f, x1 + 58, 176, "N")
     pole(f, x0 - 58, 176, "S")
-    f.tex(372, 162, r"\overline{B}", "start", FIELD, bg=True)
+    f.tex(372, 68, r"\overline{B}", "start", FIELD)
     f.tex(300, 24, r"\text{virta: } \odot \text{ kohti katsojaa, } \otimes \text{ poispäin}", "middle", w=420)
     f.tex(300, 336, r"\text{sisällä lähes homogeeninen kenttä}", "middle", w=400)
     return f.svg()
@@ -365,10 +364,24 @@ def opt_axis_up():
     return _opt_axis("fy73-opt-up", _AXIS + "pysyy keskellä lähes tasaisena ja kasvaa käämin päässä arvoon noin 1,4.", 1.4)
 
 
+# --- task figures (teacher B 725): only the given situation ---
+def task_two_wires():
+    f = Fig("fy73-task-wires", 320, "Kaavakuva: kaksi pitkää yhdensuuntaista suoraa johdinta 10 cm:n etäisyydellä toisistaan. "
+            "Vasemman johtimen virta on 4,0 A ja oikean 6,0 A, ja virrat ovat samansuuntaiset.")
+    for x, t in ((180, r"4{,}0\,\text{A}"), (420, r"6{,}0\,\text{A}")):
+        f.line(x, 30, x, 240, COPPER, 8, cap="round")
+        f.arrow(x + 24, 170, x + 24, 90, CURRENT, 3, 14)
+        f.tex(x + 38, 130, t, "start", CURRENT, w=90)
+    f.arrow(300, 274, 184, 274, INK, 2, 12); f.arrow(300, 274, 416, 274, INK, 2, 12)
+    f.line(180, 254, 180, 290, INK, 1.5); f.line(420, 254, 420, 290, INK, 1.5)
+    f.tex(300, 300, r"10\,\text{cm}", "middle", w=90)
+    return f.svg()
+
+
 FIGURES = {"opt-wire-ccw": opt_wire_ccw, "opt-wire-cw": opt_wire_cw, "opt-wire-out": opt_wire_out, "opt-wire-same": opt_wire_same, "opt-axis-flat": opt_axis_flat, "opt-axis-half": opt_axis_half, "opt-axis-zero": opt_axis_zero, "opt-axis-up": opt_axis_up,
            "hero": hero, "wire-field": wire_field, "coil-field": coil_field, "electromagnet": electromagnet,
            "wire-graph": wire_graph, "coil-dims": coil_dims, "coil-fit": coil_fit,
-           "wire-graph-task": wire_graph_task}
+           "wire-graph-task": wire_graph_task, "task-two-wires": task_two_wires}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "opt-wire-ccw": "safe: one option of Tarkistus 1 (needles tangent counterclockwise), no verdict",

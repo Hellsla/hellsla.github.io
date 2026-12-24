@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 96185b7a20f1f179
+CONTENT-HASH: 216c4dca7a768154
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-- batch delta review: "must not be touched" in text and model answer is the right safety wording.
+- Delta packet read: previous report and diff.
+- The added sentence (a professional discharges the capacitor and verifies by measuring) sits in the paragraph it qualifies and teaches safe conduct; no activity or answer changes.
+- No captures or simulation opened.

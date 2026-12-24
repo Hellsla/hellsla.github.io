@@ -304,17 +304,13 @@
           "feedback": "A litre is a cubic decimetre, and $1\\,\\text{l} = 0.001\\,\\text{m}^3$, so $1.2\\,\\text{l} = 0.0012\\,\\text{m}^3$. The conversion is correct, and the work done by the gas really is $240\\,\\text{J}$; the mistake is elsewhere."
         },
         {
-          "text": "In the sign of the work: in the first law $W$ is the work done on the gas, and the work done on an expanding gas is $W = -240\\,\\text{J}$, so $\\Delta U = Q + W = 360\\,\\text{J}$.",
+          "text": "In the sign of the work: in the first law $W$ is the work done on the gas, and the work done on an expanding gas is negative.",
           "correct": true,
           "feedback": "Correct. The gas does $240\\,\\text{J}$ of work, so part of the heat supplied leaves as work. In the first law $\\Delta U = Q + W$ the work done on the gas is $W = -p\\,\\Delta V = -240\\,\\text{J}$, so $$\\begin{aligned} \\Delta U &= 600\\,\\text{J} + (-240\\,\\text{J}) \\\\ &= 360\\,\\text{J} \\end{aligned}$$."
         },
         {
           "text": "In the sign of the heat: $Q$ is negative, because the gas gives up energy when it expands.",
           "feedback": "The heat is transferred to the gas, so $Q = +600\\,\\text{J}$. The gas gives up energy as work, not as heat; that is why the work done on the gas is negative, $W = -p\\,\\Delta V$, and $\\Delta U = Q - p\\,\\Delta V$."
-        },
-        {
-          "text": "There is no error in the calculation.",
-          "feedback": "In experiment 1 the internal energy always grew less than the heat supplied, because the gas did work. The internal energy of a gas that does work cannot grow more than the heat supplied, $600\\,\\text{J}$: $\\Delta U = Q - p\\,\\Delta V$."
         }
       ],
       "optional": true

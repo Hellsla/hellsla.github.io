@@ -189,7 +189,7 @@ $$\begin{aligned}
 **Periaate:** Gravitaatio on kahden kappaleen välinen vuorovaikutus. Newtonin kolmannen lain mukaan vuorovaikutuksen osapuolet vaikuttavat toisiinsa yhtä suurilla ja vastakkaissuuntaisilla voimilla. Newtonin gravitaatiolain mukaan voiman suuruus on $F = \gamma \tfrac{m_1 m_2}{r^2}$. Siinä on mukana kummankin kappaleen massa.
 **Mallivastaus:** Kuu vetää Maata täsmälleen yhtä suurella voimalla kuin Maa vetää Kuuta. Voimat ovat saman vuorovaikutuksen vastavoimia. Gravitaatiolaissa massat ovat tulossa $m_1 m_2$, ja tulo on sama kummallekin kappaleelle. Siksi myös voima on sama. Massojen ero ei näy voimassa vaan kiihtyvyydessä.
 
-Kuun kiihtyvyys on noin $81$-kertainen Maan kiihtyvyyteen verrattuna. Sama voima vaikuttaa nimittäin kappaleeseen, joka on noin $81$ kertaa kevyempi (Maan massa on $81$ Kuun massaa). Liike ei vaikuta voimaan. Pienikin kappale vetää suurta.
+Kuun kiihtyvyys on noin $81$-kertainen Maan kiihtyvyyteen verrattuna. Sama voima vaikuttaa nimittäin Kuuhun, joka on noin $81$ kertaa Maata kevyempi (Maan massa on $81$ Kuun massaa). Liike ei vaikuta voimaan. Pienikin kappale vetää suurta.
 
 ## fy5-5-L1-07
 **Kysytty:** mikä on gravitaatiovoima, kun toisen kappaleen massa ja kappaleiden etäisyys kaksinkertaistuvat.
@@ -198,7 +198,7 @@ Kuun kiihtyvyys on noin $81$-kertainen Maan kiihtyvyyteen verrattuna. Sama voima
 
 ## fy5-5-L1-08
 **Kysytty:** mikä virhe opiskelijan laskussa on, kun hän käyttää etäisyytenä $r = 400\,\text{km}$ ja saa liian suuren voiman.
-**Periaate:** Newtonin gravitaatiolaissa $r$ on kappaleiden keskipisteiden välinen etäisyys. Pallon muotoinen Maa vetää ulkopuolista kappaletta kuin sen koko massa olisi keskipisteessä. Siksi $r$ mitataan Maan keskipisteestä, ei pinnalta.
+**Periaate:** Newtonin gravitaatiolaissa $r$ on kappaleiden keskipisteiden välinen etäisyys. Pallosymmetrinen (joka suuntaan samanlainen) Maa vetää ulkopuolista kappaletta kuin sen koko massa olisi keskipisteessä. Siksi $r$ mitataan Maan keskipisteestä, ei pinnalta.
 **Mallivastaus:** Opiskelija käyttää korkeutta pinnasta. Etäisyys pitää kuitenkin mitata Maan keskipisteestä satelliittiin. Oikea etäisyys on Maan säde plus korkeus, noin $6378\,\text{km} + 400\,\text{km} \approx 6800\,\text{km}$. Opiskelijan etäisyys on noin $17$ kertaa liian pieni.
 
 Siksi voima on noin $17^2 \approx 290$ kertaa liian suuri. Tämä sopii tehtävän tietoon, että tulos on moninkertainen. Gravitaatiolaki pätee avaruudessa, voimaa ei jaeta kahtia eikä etäisyyttä anneta Maan säteinä. Nämä eivät siis ole virheitä.
@@ -234,7 +234,7 @@ Kohta b:
 ## fy5-5-L2-06
 **Annettu:** $M = 1{,}50\,\text{kg}$ ja $m = 20{,}0\,\text{g}$; mittaukset $(r, F)$: $(4{,}0\,\text{cm};\ 1{,}29\,\text{nN})$, $(5{,}0\,\text{cm};\ 0{,}80\,\text{nN})$, $(6{,}0\,\text{cm};\ 0{,}56\,\text{nN})$, $(8{,}0\,\text{cm};\ 0{,}31\,\text{nN})$
 **Kysytty:** a) $\gamma$ jokaisesta mittauksesta ja niiden keskiarvo; b) vertailu tunnettuun arvoon ja kuvaajan $F$ suhteessa $\tfrac{1}{r^2}$ muoto
-**Periaate:** Pallot ovat pallon muotoisia, joten $F = \gamma \tfrac{M m}{r^2}$, kun $r$ on keskipisteiden etäisyys. Kun $\gamma$ ratkaistaan, jokaisesta mittauksesta saadaan oma arvo. Satunnaista vaihtelua pienennetään ottamalla arvojen keskiarvo.
+**Periaate:** Pallot ovat pallosymmetrisiä eli joka suuntaan samanlaisia, joten $F = \gamma \tfrac{M m}{r^2}$, kun $r$ on keskipisteiden etäisyys. Kun $\gamma$ ratkaistaan, jokaisesta mittauksesta saadaan oma arvo. Satunnaista vaihtelua pienennetään ottamalla arvojen keskiarvo.
 **Kuvaajan lukeminen:** Taulukosta luetaan jokaiselta riviltä etäisyys $r$ ja voima $F$. Sen jälkeen yksiköt muunnetaan SI-yksiköiksi.
 **Kaava:** $$\begin{aligned} F &= \gamma\dfrac{Mm}{r^2} \\ \gamma &= \dfrac{F r^2}{M m} \\ \gamma_\text{ka} &= \dfrac{\gamma_1 + \gamma_2 + \gamma_3 + \gamma_4}{4} \end{aligned}$$
 **Muunnokset:** $m = 20{,}0\,\text{g} = 0{,}0200\,\text{kg}$; $r = 4{,}0\,\text{cm} = 0{,}040\,\text{m}$ ja samoin muut; $F = 1{,}29\,\text{nN} = 1{,}29 \cdot 10^{-9}\,\text{N}$ ja samoin muut. Tulo on $M m = 1{,}50\,\text{kg} \cdot 0{,}0200\,\text{kg} = 0{,}0300\,\text{kg}^2$.

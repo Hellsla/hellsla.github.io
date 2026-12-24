@@ -128,7 +128,7 @@
           "text": "Heat is transferred, as a net amount, from indoors to outdoors, because the temperature difference transfers energy from the warmer to the colder.",
           "figure": "fy3-12/pick-wall-net",
           "correct": true,
-          "feedback": "Correct: energy is transferred, as a net amount, from the warm indoors to the cold outdoors. Thermal radiation also goes from the cold outdoors to the indoors, but more goes from the warmer side."
+          "feedback": "Correct: energy is transferred, as a net amount, from the warm indoors to the cold outdoors."
         },
         {
           "text": "Heat is transferred from indoors to outdoors only if there is a hole in the wall, because no heat is conducted through a solid wall.",
@@ -234,7 +234,7 @@
     {
       "id": "fy3-12-L2-06",
       "level": 2,
-      "text": "A student calculates how large a thermal power is conducted through a window. The window has an area of $1.6\\,\\text{m}^2$ and a U-value of $1.0\\,\\text{W/(m}^2\\cdot\\text{K)}$. It is $21\\,{}^\\circ\\text{C}$ indoors and $-15\\,{}^\\circ\\text{C}$ outdoors. The student's solution is: “The temperature difference is $21\\,{}^\\circ\\text{C} - 15\\,{}^\\circ\\text{C} = 6\\,\\text{K}$, so $P = UA\\Delta T = 1.0 \\cdot 1.6 \\cdot 6\\,\\text{W} = 9.6\\,\\text{W}$.”\n\na) Where is the error in the student's solution, and how would you notice already with rounded numbers that the result is too small?\n\nb) Calculate correctly the thermal power conducted through the window.\n\nEnter the result of part b) in the answer box.",
+      "text": "A student calculates how large a thermal power is conducted through a window. The window has an area of $1.6\\,\\text{m}^2$ and a U-value of $1.0\\,\\text{W/(m}^2\\cdot\\text{K)}$. It is $21\\,{}^\\circ\\text{C}$ indoors and $-15\\,{}^\\circ\\text{C}$ outdoors. The student's solution is: “The temperature difference is $21\\,{}^\\circ\\text{C} - 15\\,{}^\\circ\\text{C} = 6\\,\\text{K}$, so $P = UA\\Delta T$ $= 1.0 \\cdot 1.6 \\cdot 6\\,\\text{W} = 9.6\\,\\text{W}$.”\n\na) Where is the error in the student's solution, and how would you notice already with rounded numbers that the result is too small?\n\nb) Calculate correctly the thermal power conducted through the window.\n\nEnter the result of part b) in the answer box.",
       "kind": [
         "error"
       ],

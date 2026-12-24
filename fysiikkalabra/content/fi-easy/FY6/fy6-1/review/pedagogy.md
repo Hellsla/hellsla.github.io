@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6ae8a2588fba564f
+CONTENT-HASH: 99415e4faacf118e
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json simulaatio howto: "Mittaus kestää $10{,}0\,\text{s}$." repeats the later "Mittaus kestää aina simulaation aikaa $10{,}0\,\text{s}$." Drop one.
+- templates/inquiry.js:466 (shared, not this lesson; read from code, not run) - 'Record' does not refuse a value that is still null, so rows of dashes may count toward min 2 and open the prediction feedback - refuse keys listed in simState.pending.
 
 ## Checked
-- Scope: the changes since the previous passed version (git diff), not a re-read of the unchanged text.
-- Packet captures predate the figure fixes, so changed figures were rendered from the lesson source (labels as plain text, not KaTeX; 600 px).
-- Symbol chart: the voltmeter no longer crowds the junction symbol; all symbols are recognisable and labelled.
+- Full packet read: lesson, inquiry sequence, exit ticket, sim-spec, capture list.
+- Predictions precede evidence; each experiment varies one quantity and can refute its prediction; option feedback repairs the misconception.
+- Changed: insulating-glove question (still asks the insulator idea, answer unchanged); sim.js reports a pending list, no visible change to the activity.
+- No captures opened for this language.

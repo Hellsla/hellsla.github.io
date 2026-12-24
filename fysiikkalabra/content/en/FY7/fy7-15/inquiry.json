@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "contribution": "Light is a transverse wave, so it can be polarised. On the core path the student finds with the simulation that a polariser halves unpolarised light whatever its position and that the light through a second film depends on the angle between the films and vanishes when they are crossed, and from a sample measurement that the light of a phone display is polarised. The student explains polarised sunglasses, displays and 3D glasses with the polarisation of reflected light. The calculations are an extension: Malus's law $I = I_0 \\cos^2\\theta$, Brewster's law $\\tan\\alpha_\\text{B} = n_2 : n_1$, the worked example, the fit of the measured data and their numerical tasks. The experiment with three polarisers is on the core path: a slanted third film between crossed ones lets light through again.",
+  "contribution": "Light is a transverse wave, so it can be polarised. On the core path the student finds with the simulation that a polariser halves unpolarised light whatever its position and that the light through a second film depends on the angle between the films and vanishes when they are crossed, and from a sample measurement that the light of a phone display is polarised. The student explains how polarised sunglasses reduce the glare of reflected light and how displays and 3D glasses make use of polarisation. The calculations are an extension: Malus's law $I = I_0 \\cos^2\\theta$, Brewster's law $\\tan\\alpha_\\text{B} = n_2 : n_1$, the worked example, the fit of the measured data and their numerical tasks. The experiment with three polarisers is on the core path: a slanted third film between crossed ones lets light through again.",
   "learn": [
     "explain what polarisation is and why it shows that light is a transverse wave.",
     "investigate and explain how one, two or three polarisers change the light that passes through.",
-    "use the polarisation of reflected light to explain why polarised glasses reduce glare and how displays and 3D glasses work."
+    "explain why polarised glasses reduce the glare of reflected light and how displays and 3D glasses make use of polarisation."
   ],
   "prior": [
     "Light is an electromagnetic wave whose electric field oscillates perpendicular to the direction of travel (chapter *Electromagnetic radiation and the black-body spectrum*)",
@@ -42,14 +42,50 @@
       "optional": true
     },
     {
-      "id": "ennuste-yksi",
+      "id": "ennuste-kierto",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Prediction 1: one film",
-      "prompt": "The light of a lamp is unpolarised. It passes through one polarising film. What share of the intensity of the light passes through the film, and does it depend on the position the film is turned to?",
+      "layout": "figures",
+      "title": "Prediction 1: two films",
+      "prompt": "The unpolarised light of a lamp passes through two polarising films. The transmission axis of the second film, the analyser, is at first the same as that of the first. The analyser is turned gradually through $90^\\circ$. How does the intensity of the light passing through the analyser change? In the graphs $I_1$ is the intensity after the first film.",
       "justify": true,
       "reveal": {
         "after": "koe-1",
+        "min": 3
+      },
+      "choices": [
+        {
+          "text": "It decreases steadily with the angle, and at $90^\\circ$ no light passes through.",
+          "figure": "fy7-15/opt-kierto-linear",
+          "feedback": "The values of the model refute this: if it decreased steadily, at $30^\\circ$ two thirds would remain, that is $33.3\\,\\%$ of the light of the lamp, but the model gives $37.5\\,\\%$. The intensity first decreases slowly and only then quickly: at $60^\\circ$ $12.5\\,\\%$ remains."
+        },
+        {
+          "text": "It decreases slowly at first, then faster, and finally more slowly again, and at $90^\\circ$ no light passes through.",
+          "figure": "fy7-15/opt-kierto-cos2",
+          "correct": true,
+          "feedback": "The values of the model support this: of the light of the lamp $50.0\\,\\%$ passes through at $0^\\circ$, $46.7\\,\\%$ at $15^\\circ$, $37.5\\,\\%$ at $30^\\circ$, $12.5\\,\\%$ at $60^\\circ$ and $0\\,\\%$ at $90^\\circ$. No light passes through crossed films."
+        },
+        {
+          "text": "It does not change, because the light that passed through the first film also passes through the second.",
+          "figure": "fy7-15/opt-kierto-const",
+          "feedback": "The values of the model refute this: at $60^\\circ$ only $12.5\\,\\%$ passes through, and at $90^\\circ$ nothing. After the first film the light is polarised, so the position of the second film matters."
+        },
+        {
+          "text": "It drops to a half as soon as the film is turned, and then stays the same.",
+          "figure": "fy7-15/opt-kierto-step",
+          "feedback": "The values of the model refute this: the intensity changes continuously with the angle, from $37.5\\,\\%$ at $30^\\circ$ to zero at $90^\\circ$. The halving happens only in the first film, where unpolarised light arrives."
+        }
+      ]
+    },
+    {
+      "id": "ennuste-yksi",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction 2: one film",
+      "prompt": "The light of a lamp is unpolarised. It passes through one polarising film. What share of the intensity of the light passes through the film, and does it depend on the position the film is turned to?",
+      "justify": true,
+      "reveal": {
+        "after": "koe-kalvo",
         "min": 3
       },
       "choices": [
@@ -69,42 +105,6 @@
         {
           "text": "Hardly any, because the light of a lamp has no light that oscillates in one direction.",
           "feedback": "The values of the model refute this: after the first film the intensity is $I_1 = 50.0\\,\\%$. Every oscillation has a component along the transmission axis of the film, and that component passes through, so on average half of the light passes through."
-        }
-      ]
-    },
-    {
-      "id": "ennuste-kierto",
-      "stage": "ennusta",
-      "type": "choice",
-      "layout": "figures",
-      "title": "Prediction 2: the second film",
-      "prompt": "After the first film a second film, an analyser, is placed in the path of the light, with its transmission axis at first the same as that of the first. The analyser is turned gradually through $90^\\circ$. How does the intensity of the light passing through the analyser change?",
-      "justify": true,
-      "reveal": {
-        "after": "koe-1",
-        "min": 3
-      },
-      "choices": [
-        {
-          "text": "It decreases steadily with the angle, and at $90^\\circ$ no light passes through.",
-          "figure": "fy7-15/opt-kierto-linear",
-          "feedback": "The values of the model refute this: if it decreased steadily, at $30^\\circ$ two thirds would remain, that is $33.3\\,\\%$ of the light of the lamp, but the model gives $37.5\\,\\%$. The intensity first decreases slowly and only then quickly: at $60^\\circ$ $12.5\\,\\%$ remains."
-        },
-        {
-          "text": "It decreases slowly at first and then faster, and at $90^\\circ$ no light passes through.",
-          "figure": "fy7-15/opt-kierto-cos2",
-          "correct": true,
-          "feedback": "The values of the model support this: of the light of the lamp $50.0\\,\\%$ passes through at $0^\\circ$, $46.7\\,\\%$ at $15^\\circ$, $37.5\\,\\%$ at $30^\\circ$, $12.5\\,\\%$ at $60^\\circ$ and $0\\,\\%$ at $90^\\circ$. No light passes through crossed films."
-        },
-        {
-          "text": "It does not change, because the light that passed through the first film also passes through the second.",
-          "figure": "fy7-15/opt-kierto-const",
-          "feedback": "The values of the model refute this: at $60^\\circ$ only $12.5\\,\\%$ passes through, and at $90^\\circ$ nothing. After the first film the light is polarised, so the position of the second film matters."
-        },
-        {
-          "text": "It drops to a half as soon as the film is turned, and then stays the same.",
-          "figure": "fy7-15/opt-kierto-step",
-          "feedback": "The values of the model refute this: the intensity changes continuously with the angle, from $37.5\\,\\%$ at $30^\\circ$ to zero at $90^\\circ$. The halving happens only in the first film, where unpolarised light arrives."
         }
       ]
     },
@@ -149,7 +149,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: the angle of the analyser",
-      "intro": "Test predictions 1 and 2. There are two polarisers, and the transmission axis of the first is vertical, $\\theta_1 = 0^\\circ$; change only the angle $\\theta_3$ of the analyser. Record at least the angles $0^\\circ$, $30^\\circ$, $60^\\circ$ and $90^\\circ$, and if you like also $15^\\circ$, $45^\\circ$ and $75^\\circ$. On every row compare the reading $I_3$ with the reading $I_1$.",
+      "intro": "Test prediction 1. There are two polarisers, and the transmission axis of the first is vertical, $\\theta_1 = 0^\\circ$; change only the angle $\\theta_3$ of the analyser. Record at least the angles $0^\\circ$, $30^\\circ$, $60^\\circ$ and $90^\\circ$, and if you like also $15^\\circ$, $45^\\circ$ and $75^\\circ$. On every row compare the reading $I_3$ with the reading $I_1$.",
       "initial": {
         "n": 2,
         "theta1": 0,
@@ -158,7 +158,8 @@
       },
       "locked": [
         "n",
-        "theta1"
+        "theta1",
+        "theta2"
       ],
       "vary": "theta3",
       "names": {
@@ -192,10 +193,54 @@
       "min": 3
     },
     {
+      "id": "koe-kalvo",
+      "stage": "tutki",
+      "type": "experiment",
+      "title": "Experiment 2: the orientation of the film",
+      "intro": "Test prediction 2. Change only the angle $\\theta_1$ of the first film. Record the angles $0^\\circ$, $45^\\circ$ and $90^\\circ$ and watch the reading $I_1$.",
+      "initial": {
+        "n": 2,
+        "theta1": 0,
+        "theta2": 45,
+        "theta3": 0
+      },
+      "locked": [
+        "n",
+        "theta2",
+        "theta3"
+      ],
+      "vary": "theta1",
+      "names": {
+        "n": "polarisers",
+        "theta1": "polariser angle θ_1",
+        "theta2": "middle angle θ_2",
+        "theta3": "analyser angle θ_3"
+      },
+      "units": {
+        "n": "",
+        "theta1": "°",
+        "theta2": "°",
+        "theta3": "°"
+      },
+      "values": {
+        "n": {
+          "2": "two",
+          "3": "three"
+        }
+      },
+      "measure": [
+        {
+          "key": "i1",
+          "label": "I_1 (%)"
+        }
+      ],
+      "min": 3
+    },
+    {
       "id": "koe-2",
       "stage": "tutki",
       "type": "experiment",
-      "title": "Experiment 2: a third film in between",
+      "title": "Experiment 3: a third film in between",
       "intro": "Test prediction 3. There are three polarisers. The outer ones are crossed, $\\theta_1 = 0^\\circ$ and $\\theta_3 = 90^\\circ$; change only the angle $\\theta_2$ of the middle one. Record at least the angles $0^\\circ$, $30^\\circ$, $45^\\circ$, $60^\\circ$ and $90^\\circ$.",
       "initial": {
         "n": 3,
@@ -275,11 +320,11 @@
         "koe-1"
       ],
       "prompt": "Write on the basis of your table: what share of the light of the lamp passes through the first film? How does the intensity passing through the analyser depend on the angle between the films? Does it decrease steadily with the angle?",
-      "model": "The first film always let through $I_1 = 50.0\\,\\%$ of the light of the lamp, because the light of the lamp is unpolarised. Through the analyser passed $50.0\\,\\%$ at $0^\\circ$, $37.5\\,\\%$ at $30^\\circ$, $12.5\\,\\%$ at $60^\\circ$ and $0\\,\\%$ at $90^\\circ$. When the transmission axes of the films were the same, all the light that had come through the first film also passed through the analyser, and when the films were crossed, no light came through at all. The intensity did not decrease steadily: over the first $30^\\circ$ it fell by only a quarter, but over the last $30^\\circ$ all the rest vanished. The values are calculated by the model.",
+      "model": "The first film always let through $I_1 = 50.0\\,\\%$ of the light of the lamp, because the light of the lamp is unpolarised. Through the analyser passed $50.0\\,\\%$ at $0^\\circ$, $37.5\\,\\%$ at $30^\\circ$, $12.5\\,\\%$ at $60^\\circ$ and $0\\,\\%$ at $90^\\circ$. When the transmission axes of the films were the same, all the light that had come through the first film also passed through the analyser, and when the films were crossed, no light came through at all. The intensity did not decrease steadily: between $0^\\circ$ and $30^\\circ$ and between $60^\\circ$ and $90^\\circ$ it fell by $12.5$ percentage points of the original, but between $30^\\circ$ and $60^\\circ$ by $25$ percentage points. The values are calculated by the model.",
       "criteria": [
         "I said that the first film lets through half of the unpolarised light.",
         "I said that no light passes through crossed films.",
-        "I used the values in the table to state that the intensity decreases slowly at first and then faster.",
+        "I used the values in the table to state that the intensity decreases slowly at first, then faster, and finally more slowly again.",
         "I said that all the light that came through the first film also passes through when the films are aligned."
       ],
       "core": true
@@ -349,20 +394,20 @@
         "tolerance": 0.02,
         "hints": [
           "Which part of the reading depends on the angle of the film, and which part is the same at all angles?",
-          "The reading is $E = E_\\text{p} \\cos^2\\theta + E_\\text{b}$, where $E_\\text{b}$ is the share of the background light. Which parameter of the line is $E_\\text{p}$?",
+          "The reading is $E = E_\\text{p} \\cos^2\\theta + E_\\text{b}$, where $E_\\text{b}$ is the contribution of the background light. Which parameter of the line is $E_\\text{p}$?",
           "The gradient is the change in the reading when $\\cos^2\\theta$ increases from zero to one."
         ],
         "mistakes": [
           {
             "value": 374,
-            "feedback": "This is the reading at the angle $0^\\circ$, and it includes the background light of the room. The share of the light of the display is the gradient of the fitted line, so the constant term must be subtracted from the reading."
+            "feedback": "This is the reading at the angle $0^\\circ$, and it includes the background light of the room. The contribution of the light of the display is the gradient of the fitted line, so the constant term must be subtracted from the reading."
           },
           {
             "value": 14.6,
-            "feedback": "This is the constant term of the line, that is, the reading when $\\cos^2\\theta = 0$. It is background light of the room, which does not come from the display. The share of the light of the display is the gradient."
+            "feedback": "This is the constant term of the line, that is, the reading when $\\cos^2\\theta = 0$. It is background light of the room, which does not come from the display. The contribution of the light of the display is the gradient."
           }
         ],
-        "solution": "**Given:** the line $E = A \\cos^2\\theta + B$ fitted by the program in the graph, uncertainty of the gradient $\\Delta A = 2.4\\,\\text{lx}$ and constant term $B = 14.6\\,\\text{lx}$; data points in the graph\n\n**Find:** the illuminance $E_\\text{p}$ that the polarised light of the display gives on its own when the film is aligned with the polarisation of the display, in lux\n\n**Principle:** According to Malus's law the share $\\cos^2\\theta$ of the polarised light of the display passes through the film, so the reading it gives is $E_\\text{p} \\cos^2\\theta$. The background light $E_\\text{b}$ of the room is not polarised light from the display, and it adds the same amount to every reading. The reading is therefore $E = E_\\text{p} \\cos^2\\theta + E_\\text{b}$, which as a function of $\\cos^2\\theta$ is a line with gradient $E_\\text{p}$ and constant term $E_\\text{b}$. The gradient is read from the fitted line, because the line takes all the measurements into account.\n\n**Reading the graph:** The fitted line passes approximately through the points $(0;\\ 15\\,\\text{lx})$ and $(1.0;\\ 375\\,\\text{lx})$, so the gradient is about $$\\begin{aligned} &(375\\,\\text{lx} - 15\\,\\text{lx}) : 1.0 \\\\ &= 360\\,\\text{lx} \\end{aligned}$$. The exact value calculated by the program is $A = 360.7\\,\\text{lx}$.\n\n**Formula:** $E = E_\\text{p} \\cos^2\\theta + E_\\text{b}$ and $E = A \\cos^2\\theta + B$, so $E_\\text{p} = A$\n\n**Conversions:** Not needed: $\\cos^2\\theta$ has no unit, so the unit of the gradient is the same as that of the reading, $\\text{lx}$.\n\n**Substitution:** $E_\\text{p} = A = 360.7\\,\\text{lx}$\n\n**Answer:** $E_\\text{p} \\approx 361\\,\\text{lx}$, three significant figures, because the uncertainty of the gradient, $2.4\\,\\text{lx}$, is of the order of units: $E_\\text{p} = (361 \\pm 2)\\,\\text{lx}$.\n\n**Reasonableness:** The points lie well on a line, so the light obeys Malus's law. The reading at the angle $0^\\circ$ is $374\\,\\text{lx}$, and subtracting the background light of about $15\\,\\text{lx}$ gives about $360\\,\\text{lx}$, as with the gradient. When the film is crossed with the polarisation of the display, the reading $15\\,\\text{lx}$ is almost the same as the constant term, so it is background light."
+        "solution": "**Given:** the line $E = A \\cos^2\\theta + B$ fitted by the program in the graph, uncertainty of the gradient $\\Delta A = 2.4\\,\\text{lx}$ and constant term $B = 14.6\\,\\text{lx}$; data points in the graph\n\n**Find:** the illuminance $E_\\text{p}$ that the polarised light of the display gives on its own when the film is aligned with the polarisation of the display, in lux\n\n**Principle:** According to Malus's law the share $\\cos^2\\theta$ of the polarised light of the display passes through the film, so the reading it gives is $E_\\text{p} \\cos^2\\theta$. The background light $E_\\text{b}$ of the room is not polarised light from the display, and it adds the same amount to every reading. The reading is therefore $E = E_\\text{p} \\cos^2\\theta + E_\\text{b}$, which as a function of $\\cos^2\\theta$ is a line with gradient $E_\\text{p}$ and constant term $E_\\text{b}$. The gradient is read from the fitted line, because the line takes all the measurements into account.\n\n**Reading the graph:** The fitted line passes approximately through the points $(0;\\ 15\\,\\text{lx})$ and $(1.0;\\ 375\\,\\text{lx})$, so the gradient is about $$\\begin{aligned} &(375\\,\\text{lx} - 15\\,\\text{lx}) : 1.0 \\\\ &= 360\\,\\text{lx} \\end{aligned}$$. The exact value calculated by the program is $A = 360.7\\,\\text{lx}$.\n\n**Formula:** $E = E_\\text{p} \\cos^2\\theta + E_\\text{b}$ and $E = A \\cos^2\\theta + B$, so $E_\\text{p} = A$\n\n**Conversions:** Not needed: $\\cos^2\\theta$ has no unit, so the unit of the gradient is the same as that of the reading, $\\text{lx}$.\n\n**Substitution:** $E_\\text{p} = A = 360.7\\,\\text{lx}$\n\n**Answer:** $E_\\text{p} \\approx 361\\,\\text{lx}$, three significant figures, because the uncertainty of the gradient, $2.4\\,\\text{lx}$, is a few lux: $E_\\text{p} = (361 \\pm 2)\\,\\text{lx}$.\n\n**Reasonableness:** The points lie well on a line, so the light obeys Malus's law. The reading at the angle $0^\\circ$ is $374\\,\\text{lx}$, and subtracting the background light of about $15\\,\\text{lx}$ gives about $360\\,\\text{lx}$, as with the gradient. When the film is crossed with the polarisation of the display, the reading $15\\,\\text{lx}$ is almost the same as the constant term, so it is background light."
       },
       "optional": true
     },
@@ -373,8 +418,8 @@
       "title": "Return to your predictions",
       "prompt": "Compare your predictions with the theory and with the values of the model in the experiment. Then return to the opening question: why do polarised glasses put out the sparkle of the lake but ordinary dark glasses do not, and why does the sparkle return when the angler tilts their head?",
       "predictions": [
-        "ennuste-yksi",
         "ennuste-kierto",
+        "ennuste-yksi",
         "ennuste-kolme"
       ],
       "optional": true
@@ -385,7 +430,7 @@
       "type": "explain",
       "core": true,
       "title": "Polarised glasses and the reflection from a lake",
-      "prompt": "A fisher looks at a calm lake through polarised sunglasses, and the glare from the surface fades clearly. When the fisher tilts their head against their shoulder, the glare returns. Explain both observations.",
+      "prompt": "An angler looks at a calm lake through polarised sunglasses, and the glare from the surface fades clearly. When the angler tilts their head against their shoulder, the glare returns. Explain both observations.",
       "model": "Light reflected from a horizontal water surface is partly polarised, and its electric field oscillates mostly in the horizontal direction. The transmission axis of the glasses is vertical, so they absorb the horizontal oscillation and the reflection fades. When the head tilts by $90^\\circ$, the transmission axis turns horizontal, the same as the polarisation direction of the reflected light, and the reflection gets through.",
       "criteria": [
         "I say that light reflected from the surface of water is partially polarised in the horizontal direction.",
@@ -496,7 +541,7 @@
         },
         {
           "text": "Light travels in a vacuum, sound only in a medium.",
-          "feedback": "The difference is true, but it does not explain polarisation: a wave on a rope needs a medium, and it can still be polarised with a slit. That a wave can be polarised tells us that the oscillation is perpendicular to the direction of travel, that is, the wave is transverse."
+          "feedback": "The difference is real, but it does not explain polarisation: a wave on a rope needs a medium, and it can still be polarised with a slit. That a wave can be polarised tells us that the oscillation is perpendicular to the direction of travel, that is, the wave is transverse."
         }
       ]
     },
@@ -504,14 +549,14 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "2. Explain: polarised sunglasses",
-      "prompt": "Explain why polarised sunglasses reduce the glare reflected from the surface of a lake much more than ordinary sunglasses that are just as dark. Also explain why the glare returns when the wearer tilts their head by $90^\\circ$.",
-      "model": "When unpolarised sunlight is reflected from the surface of water, the oscillation parallel to the surface is reflected most strongly, so the glare is partially polarised in the horizontal direction. The transmission axis of the polarising film of polarised glasses is vertical, so the film absorbs the horizontal oscillation of the glare, and the glare is dimmed a great deal. The other light is mostly unpolarised and is dimmed only to about a half. An ordinary dark lens dims all light in the same proportion, so the glare stays just as bright compared with the rest of the view. When the head is tilted by $90^\\circ$, the transmission axis of the film turns horizontal, and the horizontal oscillation of the glare passes through.",
+      "title": "2. Explain: is the lens polarised?",
+      "prompt": "A shop assistant wants to check whether a pair of sunglasses is polarised. They look at a white wall lit by unpolarised light through the lens being tested and, behind it, a lens that is certainly polarised, and then turn one of the lenses. What do they see if the tested lens is polarised, and what if it is only dark? What fraction of the intensity of the light coming from the wall passes through two ideal polarised lenses when the angle between their transmission axes is $60^\\circ$?",
+      "model": "If the tested lens is polarised, the lenses act as a polariser and an analyser: the brightness changes as one is turned, and when the transmission axes are perpendicular, the wall looks almost black. If the lens is only dark, it dims the light equally in every position, so the brightness does not change when it is turned. When both lenses are polarised, the situation is the same as in Experiment 1: the first ideal polariser lets through half of the unpolarised light, and according to the table, at an angle of $60^\\circ$ the light passing through the analyser is $12.5\\,\\%$ of the original intensity.",
       "criteria": [
-        "I say that light reflected from the surface of water is partially polarised in the horizontal direction.",
-        "I say that the transmission axis of polarised glasses is vertical, so they absorb the horizontal oscillation.",
-        "I distinguish a polariser from dark glass: dark glass dims all light in the same proportion.",
-        "I explain that tilting the head turns the transmission axis horizontal."
+        "I say that the brightness seen through two polarised lenses changes as one is turned and is smallest when the transmission axes are perpendicular.",
+        "I say that a lens that is only dark does not change the brightness when it is turned.",
+        "I say that the first polariser lets through half of the unpolarised light.",
+        "I say, from the table of Experiment 1 or by calculation, that at an angle of $60^\\circ$ $12.5\\,\\%$ gets through."
       ],
       "core": true
     },

@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 984d2533e07df3e8
+CONTENT-HASH: 9f53dce5f3381c20
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim at 1280 px, t = 1,00 s — the end of the data points covers the "t" of the axis label "t (s)" in the graph (the same in the before picture) — move the label a little above the axis or to the right of the arrow tip.
-- [Minor] force diagram — the arrows $\overline{N}$ and $\overline{G}$ run through the box at different x positions (also before the change); acceptable as a schematic, optionally shift both to the box's centre line.
+- [Minor] sim graph (sim-t100-390) — the axis title $t\ (\text{s})$ sits on the last data points when $v_x$ is small (code untouched by this change) — put the title below the axis arrow or beyond the last point.
 
 ## Checked
-- docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-4-ennen-jalkeen.png (360, 390, 1280 px; before/after in all states, also while running)
-- review/shots/fy4-4-sim-1280.png, fy4-4-sim-t50-390.png, fy4-4-sim-t100-1280.png
-- The diff only changes the drawing: positions, labels and texts are unchanged; the arrow colours (force red, velocity blue, acceleration orange) are kept; the labels and the readout are legible, nothing is clipped; the graph points are distinct from the model line.
+- Delta: sim arrow placement, kokonaisvoima picture and T label.
+- Fresh captures: contact-1, fig-2-390, sim-t100-390.
+- Own 390 px runs with 3 N and 0,50 kg, pulling right and left: velocity and acceleration arrows keep their length near the track ends, stay inside the panel, labels move to the tail side, no overlaps.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

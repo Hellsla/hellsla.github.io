@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3b01f951d4bbbae1
+CONTENT-HASH: 86239fad3bb86e54
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta: only the fy3-7-L1-10 reasonableness block in solutions.md. Captures current (stamp.txt matches the hash).
-- Opened fy3-7-open-exercises-1280-10 at 1280 px, answers and solution open: the chain now shows c and m separately, cm = 8.4 kJ/K, and the closing sentence reads fluently. Renders as KaTeX, units upright with thin space, no clipping or overflow; the surrounding layout survived. No figure involved.
-- No 390 px open-solution capture exists; 360 px layout is in the packet's deterministic scope.
-- Hash re-run at the end: unchanged.
+- Delta: fy3-7-L3-05 (8-25) Kaava, one aligned row split in two.
+- Captures open-exercises-L3-1280-8, -9, -10: joined row renders at laptop width, solution layout intact.
+- No phone capture of the opened solution exists: rendered this formula alone with the vendored KaTeX at 360 px (scratchpad, not the page); split row aligns in the continuation column, parentheses legible. Page fit per check_layout (360/390 px).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

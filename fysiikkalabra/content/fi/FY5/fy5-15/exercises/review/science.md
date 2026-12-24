@@ -1,23 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: cf1e75f3da25f7c9
-SCOPE: delta added-exercise from 6e8c288a49a9ffda base 16be6589b711
+CONTENT-HASH: 24836bff42bb1239
 
 ## Blocking
 
 ## Polish
-- exercises.json:363 (L2-10, reason "Pallon pinta-ala on $r^2$") — "Kerroin $4\pi \approx 12{,}6$ muuttaa tuloksen yli kymmenesosaan" says the wrong thing. Dividing by 12,6 makes the result less than a tenth (0,080 times). Write "alle kymmenesosaan" or "yli kymmenkertaisesti".
+- `exercises/solutions.md:116` (L3-01, Sijoitus) — $I_K$ is written 1,0 · 10⁻⁴ W/m² beside $I_H$ = 1,90 · 10⁻⁴ W/m² — write 1,00.
+- `exercises/solutions.md:117` (L3-01, Vastaus) — "yhden desimaalin tarkkuudella" could give its reason: the levels are given to 0,1 dB.
+- `exercises/solutions.md:118` (L3-01, Järkevyys) — still writes 42 dB and 80 dB — write 42,0 and 80,0.
 
 ## Checked
-- Hash cf1e75f3da25f7c9 at the start and the end. I judged only L2-10.
-- Physics: $I = P/A$ with $A = 4\pi r^2$, solved symbolically before the numbers. The task states the conditions the lesson attaches to this formula: a point source, even spreading, no reflection and no absorption.
-- Recomputed in one script:
-  - $I = 7{,}96\cdot10^{-7}\,\text{W/m}^2$ (decade $10^{-6}$)
-  - 12 m: 5,5·10⁻⁷ and 8 m: 1,24·10⁻⁶, the same decade
-  - $L = 59{,}0\,\text{dB}$, a reasonable conversation level
-- Distractors recomputed:
-  - $r$ in cm: 8,0·10⁻¹¹ ($10^{-10}$)
-  - $P/r^2 = 10^{-5}$
-  - $P/1\,\text{m}^2 = 10^{-3}$
-  - Each feedback names its error correctly. The "$10^{4}$ times too large area" for centimetres is right.
-- Reasons: exactly one is correct ($P/(4\pi r^2)$, $r$ in metres). The feedback on "teho = intensiteetti" and on the unit choice is right.
-- answers.py asserts match the reference and the extremes.
+- Delta: only the L3-01 Sijoitus line changed (42,0 dB and 80,0 dB); the rest of the set was not reviewed again.
+- Recomputed: shouts 82,79 dB, all sources 84,63 dB, rise 4,63 dB; the line, the answer 4,6 dB and the key agree.
+- The decimals now match the task's data (42,0 dB, 80,0 dB) and the answer's one decimal.
+- Hash the same at the start and the end.

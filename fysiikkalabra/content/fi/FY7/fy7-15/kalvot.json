@@ -1,0 +1,454 @@
+{
+ "title": "Valon polarisaatio",
+ "calc": {
+  "I1": "720/2",
+  "I2": "720/2*(sqrt(3)/2)**2",
+  "aB": "90-30",
+  "n2": "sqrt(3)"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY7 · luku 15",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Sähkökentän** värähtelysuunta",
+    "Polarisaattori ja analysaattori",
+    "Heijastus, häikäisy ja polaroidut lasit"
+   ],
+   "notes": "Kysy: miksi polaroidut lasit poistavat häikäisyn, vaikka yhtä tummat tavalliset lasit vain himmentävät kaiken? Palataan viimeisellä kalvolla."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Toista kalvoa kierretään. Miten intensiteetti muuttuu?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Lampun valo kulkee kahden polarisaattorikalvon läpi. Jälkimmäistä kierretään: kalvojen kulma $\\theta$ kasvaa $0^\\circ \\to 90^\\circ$. $I_1$ on intensiteetti ensimmäisen kalvon jälkeen.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b"
+      },
+      {
+       "fig": "kalvo/opt-c",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** aluksi hitaasti, sitten nopeammin. Kulmalla $90^\\circ$ ihanteellisten kalvojen läpi ei tule valoa."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kuvaajissa I on toisen kalvon jälkeinen intensiteetti."
+  },
+  {
+   "type": "kokeile",
+   "id": "kokeile-kulma",
+   "title": "Kaksi polarisaattoria, $\\theta_1 = 0^\\circ$: kierrä analysaattoria",
+   "poster": "fy7-15/graph",
+   "notes": "Polarisaattoreita: kaksi. Aseta θ1 = 0° ja säädä analysaattoria (θ3) 0°, 30°, 45°, 60°, 90°. Kierrä lopuksi P1:tä: muuttuuko lukema I1?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "polarisaatio",
+   "title": "Valo on poikittaista aaltoa",
+   "pen": true,
+   "cols": "",
+   "left": [
+    {
+     "p": "**Polarisaatiosuunta** on suunta, johon valon **sähkökenttä** värähtelee.",
+     "f": false
+    },
+    {
+     "p": "**Polarisoimaton** valo: värähtelysuunta vaihtelee satunnaisesti. Esimerkiksi Auringon ja hehkulampun valo."
+    },
+    {
+     "p": "**Lineaarisesti polarisoitunut** valo: värähtely koko ajan samassa suunnassa."
+    },
+    {
+     "p": "Ääni on pitkittäistä aaltoa, joten sitä ei voi polarisoida."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/states",
+     "f": false
+    }
+   ],
+   "notes": "Sähkökenttä värähtelee aina kohtisuorassa etenemissuuntaa vastaan. Kuvat on katsottu säteen suunnasta."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "polarisaattori",
+   "title": "Polarisaattori",
+   "pen": true,
+   "left": [
+    {
+     "p": "Polarisaattorilla on **läpäisysuunta**. Läpi tullut valo on polarisoitunutta siihen suuntaan.",
+     "f": false
+    },
+    {
+     "p": "Ihanteellinen polarisaattori päästää **polarisoimattomasta** valosta läpi puolet, missä asennossa tahansa:",
+     "f": "I1"
+    },
+    {
+     "math": "I_1 = \\tfrac{1}{2} I_0",
+     "main": true,
+     "f": "I1"
+    },
+    {
+     "symbols": [
+      [
+       "$I_0$",
+       "tuleva ($\\text{W/m}^2$)"
+      ],
+      [
+       "$I_1$",
+       "läpi tullut ($\\text{W/m}^2$)"
+      ]
+     ],
+     "f": "I1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/polariser",
+     "crop": "8 6 584 330",
+     "f": false
+    }
+   ],
+   "notes": "Perustelu: jokaisen värähtelyn voi jakaa läpäisysuuntaiseen ja sitä vastaan kohtisuoraan komponenttiin; kumpaankin osuu keskimäärin puolet. Todellinen kalvo päästää hieman alle puolet."
+  },
+  {
+   "type": "teoria",
+   "id": "analysaattori",
+   "title": "Kaksi polarisaattoria",
+   "pen": false,
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Toista polarisaattoria polarisoituneen valon tiellä sanotaan **analysaattoriksi**.",
+     "f": false
+    },
+    {
+     "p": "$\\theta = 0^\\circ$: kaikki sille tuleva valo pääsee läpi."
+    },
+    {
+     "p": "$\\theta = 90^\\circ$ (**ristissä**): valoa ei pääse läpi."
+    },
+    {
+     "p": "Jos kirkkaus vaihtelee kalvoa kierrettäessä, valo on polarisoitunutta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sheets",
+     "crop": "6 6 588 306",
+     "f": false
+    }
+   ],
+   "notes": "Kulma θ on valon polarisaatiosuunnan ja analysaattorin läpäisysuunnan välinen kulma. Väitteet koskevat ihanteellisia kalvoja."
+  },
+  {
+   "type": "pohdi",
+   "id": "kolme",
+   "title": "Ristikkäisten kalvojen väliin lisätään kolmas. Mitä tapahtuu?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kalvot $\\text{P}_1$ ja $\\text{P}_3$ ovat ristissä. Niiden väliin työnnetään $\\text{P}_2$ kulmaan $45^\\circ$.",
+     "f": false
+    },
+    {
+     "p": "**Valoa tulee taas läpi.** Miksi?"
+    , "f": "a"},
+    {
+     "p": "$\\text{P}_2$:n jälkeen valo on polarisoitunut $45^\\circ$:n kulmaan."
+    },
+    {
+     "p": "Sillä on komponentti myös $\\text{P}_3$:n läpäisysuunnassa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/three",
+     "crop": "8 60 570 392",
+     "f": false
+    }
+   ],
+   "notes": "Anna ennustaa ennen paljastusta. Testaa sitten: palaa simulaatioon, valitse kolme polarisaattoria, θ1 = 0°, θ2 = 45°, θ3 = 90°. Varjostimelle tulee 12,5 % lampun valosta."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "malus",
+   "title": "Malusin laki (syventävä)",
+   "pen": true,
+   "cols": "",
+   "left": [
+    {
+     "p": "Sähkökentän komponentti $E_0\\cos\\theta$ pääsee läpi.",
+     "f": false
+    },
+    {
+     "p": "Intensiteetti on verrannollinen amplitudin neliöön:"
+    },
+    {
+     "math": "I = I_0 \\cos^2\\theta",
+     "main": true
+    },
+    {"p": "$I_0$: tuleva **polarisoitunut** valo", "f": "s"},
+    {"p": "$I$: läpi tullut valo", "f": "s"},
+    {"p": "$\\theta$: polarisaatio- ja läpäisysuunnan kulma", "f": "s"},
+    {
+     "p": "$30^\\circ \\to 75\\,\\%$, $\\ 45^\\circ \\to 50\\,\\%$, $\\ 60^\\circ \\to 25\\,\\%$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/components",
+     "crop": "30 34 540 320",
+     "f": false
+    }
+   ],
+   "notes": "Polarisoimaton valo puolittuu ensin; Malusin laki koskee vasta sen jälkeisiä polarisaattoreita."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Kaksi kalvoa peräkkäin",
+   "box": "Esimerkki 1",
+   "pen": false,
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Polarisoimattoman valon intensiteetti on $720\\,\\text{W/m}^2$. Valo kulkee kahden ihanteellisen polarisaattorin läpi. Läpäisysuuntien välinen kulma on $30^\\circ$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuri on intensiteetti ensimmäisen polarisaattorin jälkeen?",
+     "f": false
+    },
+    {
+     "p": "**b)** Entä toisen jälkeen?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex1",
+     "crop": "10 40 580 410",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Ratkaisu: kaksi kalvoa",
+   "box": "Ratkaisu 1",
+   "pen": true,
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$I_0 = 720\\,\\text{W/m}^2$, $\\ \\theta = 30^\\circ$. Kysytään $I_1$ ja $I_2$.",
+     "f": false
+    },
+    {
+     "h": "a) Polarisoimaton valo puolittuu"
+    },
+    {
+     "math": "I_1 = \\tfrac{1}{2} I_0 = \\tfrac{1}{2}\\cdot 720\\,\\text{W/m}^2 = {n:I1:3}\\,\\text{W/m}^2"
+    },
+    {
+     "h": "b) Polarisoituneeseen valoon Malusin laki"
+    },
+    {
+     "math": "I_2 = I_1\\cos^2\\theta = \\tfrac{1}{2} I_0 \\cos^2\\theta",
+     "main": true
+    },
+    {
+     "math": "I_2 = {n:I1:3}\\,\\text{W/m}^2\\cdot \\cos^2 30^\\circ = {n:I2:3}\\,\\text{W/m}^2"
+    },
+    {
+     "answer": "$I_1 = {n:I1:3}\\,\\text{W/m}^2$ ja $I_2 = {n:I2:3}\\,\\text{W/m}^2$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex1-solution",
+     "crop": "10 40 580 410",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: I2 on pienempi kuin I1, mutta yli puolet siitä, koska kulma on alle 45°. Yksikkömuunnoksia ei tarvita. Malusin lain tuleva valo on tässä I1."
+  },
+  {
+   "type": "tilanne",
+   "id": "haikaisy",
+   "title": "Häikäisy järven pinnasta",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy7-15/glare",
+     "crop": "10 10 580 330",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lens",
+     "crop": "20 0 480 440"
+    },
+    {
+     "p": "Heijastunut valo on **osittain polarisoitunutta** pinnan suuntaisesti. Lasit absorboivat tämän värähtelyn."
+    }
+   ],
+   "notes": "Piste = värähtely kohtisuorassa paperia vastaan eli vedenpinnan suuntaisesti. Metallipinnasta heijastunut valo ei polarisoidu samalla tavalla."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "brewster",
+   "title": "Brewsterin laki (syventävä)",
+   "pen": true,
+   "cols": "",
+   "left": [
+    {
+     "p": "**Brewsterin kulmassa** heijastunut valo on **täysin** polarisoitunutta, ja $\\alpha_2 = 90^\\circ - \\alpha_\\text{B}$.",
+     "f": false
+    },
+    {
+     "math": "n_1\\sin\\alpha_\\text{B} = n_2\\sin\\alpha_2 = n_2\\cos\\alpha_\\text{B}"
+    },
+    {
+     "math": "\\tan\\alpha_\\text{B} = \\frac{n_2}{n_1}",
+     "main": true,
+     "f": "b"
+    },
+    {"p": "$n_1$: aine, josta valo tulee", "f": "b"},
+    {"p": "$n_2$: aine, johon valo taittuu", "f": "b"},
+    {
+     "p": "Ilmasta veteen $\\alpha_\\text{B} = {n:brew-water:3}^\\circ$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/brewster",
+     "crop": "12 6 576 340",
+     "f": false
+    }
+   ],
+   "notes": "Heijastunut ja taittunut säde ovat kohtisuorassa toisiaan vastaan. Kulmat mitataan normaalista."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "Tuntematon levy",
+   "box": "Esimerkki 2",
+   "pen": false,
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Valo tulee ilmasta läpinäkyvään levyyn, ja heijastunut valo on täysin polarisoitunutta. Taittunut säde kulkee levyssä $30{,}0^\\circ$:n kulmassa normaaliin nähden. Ilman taitekerroin on $1{,}00$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuri on tulokulma?",
+     "f": false
+    },
+    {
+     "p": "**b)** Mikä on levyn taitekerroin?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex2",
+     "crop": "5 40 590 430",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Ratkaisu: tuntematon levy",
+   "box": "Ratkaisu 2",
+   "pen": false,
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$\\alpha_2 = 30{,}0^\\circ$, $\\ n_1 = 1{,}00$. Kysytään $\\alpha_\\text{B}$ ja $n_2$.",
+     "f": false
+    },
+    {
+     "h": "a) Heijastunut ja taittunut säde ovat kohtisuorassa"
+    },
+    {
+     "math": "\\alpha_\\text{B} = 90^\\circ - \\alpha_2 = 90^\\circ - 30{,}0^\\circ = {n:aB:3}^\\circ"
+    },
+    {
+     "h": "b) Brewsterin laista ratkaistaan taitekerroin"
+    },
+    {
+     "math": "\\tan\\alpha_\\text{B} = \\frac{n_2}{n_1} \\;\\Rightarrow\\; n_2 = n_1\\tan\\alpha_\\text{B}",
+     "main": true
+    },
+    {
+     "math": "n_2 = 1{,}00\\cdot\\tan 60{,}0^\\circ \\approx {n:n2:3}"
+    },
+    {
+     "answer": "$\\alpha_\\text{B} = {n:aB:3}^\\circ$ ja $n_2 \\approx {n:n2:3}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex2-solved",
+     "crop": "5 40 590 430"
+    }
+   ],
+   "notes": "Tarkistus taittumislailla: 1,00 · sin 60,0° ≈ 1,73 · sin 30,0°. Yksikkömuunnoksia ei tarvita."
+  },
+  {
+   "type": "pohdi",
+   "id": "lasit",
+   "title": "Kalastaja kallistaa päätään. Mitä häikäisylle tapahtuu?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Polaroitujen lasien läpäisysuunta on pystysuora. Kalastaja kallistaa päätään sivulle $90^\\circ$.",
+     "f": false
+    },
+    {
+     "p": "**Häikäisy palaa.**",
+     "f": "k"
+    },
+    {
+     "p": "Läpäisysuunta on nyt vaakasuora, joten heijastuneen valon vaakasuuntainen värähtely pääsee läpi."
+    },
+    {
+     "p": "Tavallinen tumma lasi himmentää kaikkea valoa samassa suhteessa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/head",
+     "crop": "5 20 510 460",
+     "f": false
+    }
+   ],
+   "notes": "Palaa alun kysymykseen. Katkoviiva = läpäisysuunta."
+  }
+ ]
+}

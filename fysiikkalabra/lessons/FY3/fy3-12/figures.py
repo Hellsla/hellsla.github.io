@@ -192,6 +192,7 @@ def earth_flows():
 
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "balance": "reveals: the 150 W/m² the atmosphere sends down (tase-ennusta)",
     "heat-transfer": "reveals: which mechanism is which",
     "energy-balance": "safe: the Earth's energy flows, no values",
     "wall-temperature": "reveals: the temperature drop is mostly in the insulation",
@@ -225,7 +226,7 @@ def _wall_option(name, desc, kind):
     elif kind == "equal":
         f.arrow(28, 100, 272, 100, HEAT, 4, 18); f.arrow(272, 150, 28, 150, HEAT, 4, 18)
     elif kind == "net":
-        f.arrow(28, 100, 272, 100, HEAT, 7, 24); f.arrow(272, 150, 28, 150, HEAT, 2.5, 12)
+        f.arrow(28, 125, 272, 125, HEAT, 4, 18)
     elif kind == "hole": f.arrow(28, 125, 272, 125, HEAT, 4, 18)
     return f.svg()
 
@@ -233,7 +234,7 @@ def _wall_option(name, desc, kind):
 _WG = "Vaihtoehto: kaavakuva seinän poikkileikkauksesta. Vasemmalla sisällä on 21 °C ja oikealla ulkona -15 °C. "
 def pick_wall_cold(): return _wall_option("wall-cold", _WG + "Sininen nuoli kulkee seinän läpi ulkoa sisälle.", "cold")
 def pick_wall_equal(): return _wall_option("wall-equal", _WG + "Kaksi yhtä paksua oranssia nuolta kulkee seinän läpi, toinen sisältä ulos ja toinen ulkoa sisälle.", "equal")
-def pick_wall_net(): return _wall_option("wall-net", _WG + "Kaksi oranssia nuolta kulkee seinän läpi: paksu sisältä ulos ja ohut ulkoa sisälle.", "net")
+def pick_wall_net(): return _wall_option("wall-net", _WG + "Yksi oranssi nuoli kulkee umpinaisen seinän läpi sisältä ulos.", "net")
 def pick_wall_hole(): return _wall_option("wall-hole", _WG + "Seinässä on aukko. Yksi oranssi nuoli kulkee aukon kautta sisältä ulos; umpinaisessa seinän osassa ei ole nuolia.", "hole")
 
 
@@ -276,7 +277,40 @@ def opt_conv(): return _heat_option("conv", _FG + "Oranssi kaareva nuoli nousee 
 def opt_rad(): return _heat_option("rad", _FG + "Kolme suoraa oranssia nuolta kulkee tulesta suoraan kasvoille ilman välissä olevia merkintöjä.", "rad")
 def opt_radair(): return _heat_option("radair", _FG + "Kolme oranssia nuolta kulkee tulesta ilma-alueeseen ja sieltä kolme harmaata nuolta kasvoille.", "radair")
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import COLD_LIGHT, GLASS, HEAT, HOT, HOT_LIGHT, INK, RULE
 
-FIGURES = {"hero": hero, "scene": scene, "heat-transfer": heat_transfer, "energy-balance": energy_balance, "wall-temperature": wall_temperature, "earth-flows": earth_flows,
+
+def balance():
+    f = _fl.Fig("d3-balance", 740, "Maanpinnan energiatase neliömetriä kohti, nuolten leveys mittakaavassa. Ilman "
+            "ilmakehää: maanpintaan imeytyy Auringosta 240 W/m² ja pinta säteilee 240 W/m². Ilmakehän kanssa: "
+            "maanpintaan tulee Auringosta 240 W/m² ja ilmakehästä alas 150 W/m², ja pinta säteilee ylös 390 W/m². "
+            "Kummassakin tuleva teho on yhtä suuri kuin lähtevä. Kuva näyttää vain maanpinnan omat energiavirrat yksinkertaisessa mallissa.")
+    k = 0.2                                            # units per W/m²
+    def ground(y): f.rect(20, y, 560, 40, "#d9b26a", INK, 2.5); f.tex(300, y + 20, r"\text{maanpinta}", "middle", size=24)
+    f.tex(300, 24, r"\text{ilman ilmakehää}", "middle", size=28)
+    ground(250)
+    f.block_arrow(170, 56, 170, 248, HEAT, 240 * k, 240 * k + 22, 30)
+    f.block_arrow(430, 248, 430, 56, HOT, 240 * k, 240 * k + 22, 30)
+    f.tex(135, 120, r"240", "end"); f.tex(135, 152, r"\text{Aurinko}", "end", size=24)
+    f.tex(475, 120, r"240", "start"); f.tex(475, 152, r"\text{säteily}", "start", size=24)
+    f.line(20, 320, 580, 320, RULE, 2, "8 6")
+    f.tex(300, 350, r"\text{ilmakehän kanssa}", "middle", size=28)
+    f.rect(20, 420, 560, 100, GLASS, COLD_LIGHT, 2.5)
+    ground(660)
+    f.block_arrow(100, 384, 100, 658, HEAT, 240 * k, 240 * k + 22, 30)
+    f.block_arrow(240, 510, 240, 658, HOT_LIGHT, 150 * k, 150 * k + 22, 30)
+    f.block_arrow(450, 658, 450, 510, HOT, 390 * k, 390 * k + 22, 34)
+    f.tex(330, 445, r"\text{ilmakehä}", "middle")
+    f.tex(135, 580, r"240", "start"); f.tex(135, 610, r"\text{Aurinko}", "start", size=24)
+    f.tex(268, 580, r"150", "start"); f.tex(268, 610, r"\text{alas}", "start", size=24)
+    f.tex(505, 580, r"390", "start"); f.tex(505, 610, r"\text{ylös}", "start", size=24)
+    f.tex(300, 726, r"\text{W/m}^2,\ \text{yksinkertaisen mallin esimerkkiarvot}", "middle", size=24)
+    return f.svg()
+
+
+FIGURES = {"balance": balance, "hero": hero, "scene": scene, "heat-transfer": heat_transfer, "energy-balance": energy_balance, "wall-temperature": wall_temperature, "earth-flows": earth_flows,
            "pick-wall-cold": pick_wall_cold, "pick-wall-equal": pick_wall_equal, "pick-wall-net": pick_wall_net, "pick-wall-hole": pick_wall_hole,
            "opt-cond": opt_cond, "opt-conv": opt_conv, "opt-rad": opt_rad, "opt-radair": opt_radair}

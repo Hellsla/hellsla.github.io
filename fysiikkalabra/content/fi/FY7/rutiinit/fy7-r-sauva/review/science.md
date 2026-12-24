@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 44ba5415a5eeb06b
+CONTENT-HASH: 1e666198c56ddc6b
 
 ## Blocking
 None.
 
 ## Polish
-- fi-easy Järkevyys omits "same field and same rod", which fi and en state.
-- Speeds up to 29.8 m/s are still high for a rod on rails; a limit of about 5 m/s is more natural.
+None.
 
 ## Checked
-- Earlier blocking 1 fixed: the claim that the speed suits a rod on rails is gone. The new sentence (larger voltage, larger speed in the same field with the same rod) follows from v = e/(Bl) and is true in every row.
-- All 600 rows recomputed again: agree.
+Delta review of the text edits to `jannite` in fi, en and fi-easy; `nopeus` was not re-reviewed.
+- The statement now gives every condition of e = vBl: the rod perpendicular to the rails, the field perpendicular to the rod and to its motion, l as the rail spacing.
+- Recomputed all 300 `jannite` rows (e = vBl, l in metres, half-up rounding): 0 deviations.
+- Substitution keeps l · 0,01 m together; the units m/s · T · m = V and the proportionality to speed are right for every row.
+- The three languages say the same.

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6e2bb22260bd5517
+CONTENT-HASH: 93fef00823f88b99
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
-
-## Vanhan sisällön löydökset
-- none noticed
+(none)
 
 ## Checked
-- batch delta review: opened fy8-15-stage-selita-390-3 (changed "Pysähdy ja mieti" box: u d-bar, uud, ud and the fractional charges render cleanly, no clipping) and -5, -6, -7 (context); the changed answer text is behind the closed Vastaus button and was read from the diff (fluent Finnish, formulas correct in form). Hash re-run at end unchanged.
+- Delta: redrawn hero and "skaalat" (same drawings as fi, which were captured at 360 and 1280 px; hero webp opened) against the plain-language alt texts: they agree.
+- Pion-decay transfer task opening on the fi-easy page at 1280 px (t-0-1280): short sentences, reaction renders; rest of the text judged from inquiry.json.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

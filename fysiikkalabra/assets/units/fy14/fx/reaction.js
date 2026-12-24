@@ -61,7 +61,7 @@ window.FX.reaction = (el, d, A) => {
       const TEX = { D: '^{2}_{1}\\text{H}', T: '^{3}_{1}\\text{H}', C: '^{5}_{2}\\text{He}', He: '^{4}_{2}\\text{He}', N: '^{1}_{0}\\text{n}' };
       const vD = 60, vT = vD * (mD / mT), vN = 150, vA = vN / ratio;
       const STEPS = [
-        { b: { D: [80, 1], T: [480, 1] }, v: { D: vD, T: -vT }, speeds: `Speeds in this step: deuteron ${ms(sD)} (kinetic energy $10\\ \\text{keV}$), triton ${ms(sT)}.`,
+        { b: { D: [80, 1], T: [480, 1] }, v: { D: vD, T: -vT }, speeds: `Speeds in this step: deuterium nucleus (deuteron) ${ms(sD)} (kinetic energy $10\\ \\text{keV}$), tritium nucleus (triton) ${ms(sT)}.`,
           t: 'A deuterium nucleus (1 proton, 1 neutron) and a tritium nucleus (1 proton, 2 neutrons) move towards each other; the blue arrows are their velocities $\\overline{v}$.' },
         { b: { D: [196, 1], T: [364, 1] }, v: { D: vD / 2, T: -vT / 2 }, F: { D: -44, T: 44 }, barrier: true,
           t: 'Both nuclei are positive, so the electric force $\\overline{F}$ (red) pushes them apart and slows them down: this repulsion is the **Coulomb barrier**.' },

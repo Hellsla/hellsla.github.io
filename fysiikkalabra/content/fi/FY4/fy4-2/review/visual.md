@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a93411d4035748e5
+CONTENT-HASH: b681b52adf62c63b
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim canvas, end of run at 390 px (sim-t100-390) — the long $\overline{v}$ arrow reaches the right edge of the canvas and its label flips to the tail side (logic unchanged, but now the arrow ends flush with the edge) — shorten the velocity arrow scale slightly or leave a 12 px margin.
-- [Minor] sim canvas at 390 px — the axis ticks and tick numbers sit very close under the lighter verge strip; fine, but the soft fade makes the $x$ ruler line start a little low; optional.
-- [Minor] carried from the previous report: fig strobe divider and serif labels (untouched by this diff).
+- [Minor] assets/pics/fy4/fy4-2-hero.webp — the first, shortest velocity arrow lies against the brown railing and is hard to see on a phone — at the next picture edit move it off the post or give it a light edge.
 
 ## Checked
-- Delta: only the drawing of sim.js changed (scenery, cart, arrows, graph cards, now-markers).
-- Opened: sim-390 (t0), sim-t50-390, sim-t100-390, sim-t50-1280, lab-1280 (sim beside the experiments), and docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-2-koko-360.png and fy4-2-pari-390.png (before/after).
-- Positions, labels ($x$, $t$, $v$, $a$ axes and ticks, ruler) and readout texts are in the same places as before; the graph cards, glow and halos do not hide the curve, points or tangent; the velocity arrow is blue and the acceleration arrow orange; the ghost carts and the cart read clearly at 360 and 390 px; the layout (controls, readout) is unchanged.
-- Not reopened: the figures and the rest of the page (outside the diff).
+- Delta: sim.js arrow placement. Fresh captures at this hash.
+- contact-1 (opening, sim initial and 25/50/100 %, figures 1-7).
+- Simulation arrows: swept v0 (-6..6), a (-3..3) and t (0..6, step 1) at 360, 390 and 1280 px (fi) and 390 px (en, fi-easy), 1183 states each: every canvas label inside; arrow ends inside by the code's clamp, confirmed by eye in six extreme states (fi, 390 px).
+- Arrows keep their length; near an edge they slide inwards and stay clearly above the cart.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

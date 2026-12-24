@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d535df7513a07cfe
+CONTENT-HASH: 38bb1e0698ba1287
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] sim canvas, 390 px — the micro-model particles are small and the new shading is subtle at this size; acceptable, optional larger radius.
+None.
 
 ## Checked
-- delta (sim.js drawing only): opened sim-1280 and sim-390. Lit-sphere particles, shaded rod with fixed support, white plot card with soft shadow, line glow and point halo all render cleanly. Nothing clipped or overlapping, labels (KaTeX) legible, the graph's data line and point remain distinct, the dashed reference outlines survive. Readout and controls layout unchanged.
+- sim-390, sim-1280, sim-t100-390, sim-t50-1280: on the phone the bond graph now starts clear of the spacing text; no overlap or clipping at either width.
+- Delta review; hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish (English prose) 5 · accessibility 5

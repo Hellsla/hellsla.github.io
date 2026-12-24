@@ -1,9 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f1673f308fe79a2c
+CONTENT-HASH: d04f151bb4ad62f9
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- batch delta review: the four prerequisite lines. E = U : d is tied to the uniform field, QU to a constant voltage, and the area rule to a varying factor, which is what the ½ in the capacitor's energy needs. The mean power is right. No choice item is touched by the diff shown. Hash the same at the start and the end.
+- Delta review: read only the diff and the paragraph on dielectric strength around it.
+- New sentence: a professional discharges the capacitors and checks by measuring that no voltage is left. Right, and it closes the gap where a student could think of discharging one.
+- It agrees with the sentence before it (dangerous voltage after unplugging). No number, formula or condition changed.
+- Content hash the same at the start and at the end.

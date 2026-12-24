@@ -521,6 +521,11 @@ rv.chapter_titles.cache_clear()
 tex = next(t for t in rv.chapter_titles() if "\\" in t)            # a current title with LaTeX, e.g. "Teho: $P = \\Delta E/\\Delta t$"
 expect("a JSON line's escaped LaTeX title counts as a current chapter reference",
        rv._chapter_refs_renamed('"feedback": "Ks. (luku *Vanha nimi*)."', '"feedback": "Ks. (luku *' + tex.replace("\\", "\\\\") + '*)."'))
+# the opening question may start with Why, What or How (teacher 2026-12-23, B 937), lint_lesson.OPENING
+import lint_lesson
+for _w in ("Miksi", "Mikä", "Miten", "Why", "What", "How"):
+    expect(f"an opening question starting with {_w} is recognised", bool(re.match(rf"> {lint_lesson.OPENING}", f"> **{_w}** x?")))
+expect("another bold first word is not an opening question", not re.match(rf"> {lint_lesson.OPENING}", "> **Huom** x"))
 # a simulation's change that only places or draws (teacher 2026-11-11): the check, and the recorded approval it needs
 _sim = """new p5((p) => {
   const g = 9.81, CH = { x0: 60 }, gx1 = 500;

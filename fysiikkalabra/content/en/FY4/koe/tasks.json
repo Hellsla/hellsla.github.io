@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the whole module: uniform and uniformly accelerated motion, Newton's laws, free-body diagrams and the equation of motion, weight and friction, mechanical energy and the work–energy principle, and momentum, impulse and collisions. Use $g = 9.81\\,\\text{m/s}^2$ for the acceleration of free fall. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
+ "intro": "The exam covers the whole module: uniform and uniformly accelerated motion, Newton's laws, free-body diagrams and the equation of motion, weight and friction, mechanical energy and the work–energy principle, and momentum, impulse and collisions. Use $g = 9.81\\,\\text{m/s}^2$ for the acceleration of free fall. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps. In calculation tasks, also briefly assess whether the result is reasonable.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -32,7 +32,7 @@
   {
    "id": "fy4-k1",
    "title": "Multiple choice",
-   "text": "Choose one option in each part. A correct answer is worth $2$ p; a wrong or missing answer $0$ p.",
+   "text": "Choose one option in each part. A correct answer is worth $2$ points; a wrong or missing answer $0$ points.",
    "parts": [
     {
      "id": "a",
@@ -199,6 +199,7 @@
   {
    "id": "fy4-k2",
    "title": "A tram leaves a stop",
+   "rasti": true,
    "source": "example",
    "source_note": "The measurement results have been made up as an example and are not the results of a real measurement.",
    "text": "A tram leaves a stop on a straight, horizontal track. A passenger measured the speed $v$ of the tram with a phone app every two seconds. The mass of the tram with its passengers is $32\\,\\text{t}$.\n\n| $t\\ (\\text{s})$ | $v\\ (\\text{m/s})$ |\n|---|---|\n| $0$ | $0.0$ |\n| $2$ | $1.8$ |\n| $4$ | $3.9$ |\n| $6$ | $5.7$ |\n| $8$ | $7.6$ |\n| $10$ | $7.7$ |\n| $12$ | $7.6$ |\n| $14$ | $7.6$ |",
@@ -219,8 +220,13 @@
       },
       {
        "key": "graph_fit",
-       "points": 2,
-       "detail": "A rising line through the origin has been fitted to the points $0$–$8\\,\\text{s}$ and a horizontal line to the points $8$–$14\\,\\text{s}$."
+       "points": 1,
+       "detail": "A rising line through the origin is fitted to the points $0$–$8\\,\\text{s}$."
+      },
+      {
+       "text": "I fitted a separate horizontal line to the points $8$–$14\\,\\text{s}$.",
+       "tag": "graph",
+       "points": 1
       }
      ]
     },
@@ -237,8 +243,13 @@
      "criteria": [
       {
        "key": "graph_read",
-       "points": 2,
-       "detail": "The slope is read from the rising line, for example from the points $(0\\,\\text{s};\\ 0\\,\\text{m/s})$ and $(8.0\\,\\text{s};\\ 7.6\\,\\text{m/s})$."
+       "points": 1,
+       "detail": "The points are on the rising line, for example $(0\\,\\text{s};\\ 0\\,\\text{m/s})$ and $(8.0\\,\\text{s};\\ 7.6\\,\\text{m/s})$."
+      },
+      {
+       "text": "I wrote the acceleration as the slope $a = \\dfrac{\\Delta v}{\\Delta t}$ from the values I read.",
+       "tag": "graph",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -263,9 +274,14 @@
      },
      "criteria": [
       {
-       "text": "Recognises that the distance travelled is the area between the $(t, v)$ graph and the time axis.",
+       "text": "I wrote that the distance travelled is the area between the $(t, v)$ graph and the time axis.",
        "tag": "graph",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "I split the area into a triangle ($0$–$8\\,\\text{s}$) and a rectangle ($8$–$14\\,\\text{s}$), used the area of a trapezoid, or counted squares of the graph.",
+       "tag": "graph",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -301,7 +317,7 @@
        "detail": "$32\\,\\text{t} = 32\\,000\\,\\text{kg}$; $\\Sigma F \\approx 30\\,\\text{kN}$."
       },
       {
-       "text": "Justifies that the net force is the difference between the forward driving force and the forces opposing the motion, such as rolling resistance and air resistance.",
+       "text": "I wrote that the net force is the driving force minus the resisting forces, such as rolling resistance and air resistance.",
        "tag": "concept",
        "points": 1
       }
@@ -321,6 +337,7 @@
   {
    "id": "fy4-k3",
    "title": "A crate on a pickup truck",
+   "rasti": true,
    "source": "example",
    "text": "On the open flatbed of a pickup truck there is an untied $40\\,\\text{kg}$ wooden crate. The coefficient of static friction between the crate and the flatbed is $0.40$ and the coefficient of sliding friction $0.30$. The truck moves on a straight, horizontal road. Air resistance on the crate is not taken into account.",
    "parts": [
@@ -336,9 +353,14 @@
        "detail": "Weight, the normal force of the flatbed and static friction; no forward “force of motion”."
       },
       {
-       "key": "fbd_directions",
-       "points": 2,
-       "detail": "Static friction points forwards, in the direction of the acceleration of the truck, because it is exactly this force that accelerates the crate."
+       "text": "I drew static friction forwards, in the direction of the truck's acceleration.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I drew the weight straight down and the normal force from the flatbed straight up.",
+       "tag": "concept",
+       "points": 1
       },
       {
        "key": "fbd_magnitudes",
@@ -391,17 +413,18 @@
      },
      "criteria": [
       {
-       "key": "units_precision",
+       "text": "I converted the speed to $\\text{m/s}$ ($54\\,\\text{km/h} = 15\\,\\text{m/s}$) and gave the deceleration or the braking distances, with units, to the precision of the data.",
+       "tag": "math",
        "points": 1,
        "detail": "$54\\,\\text{km/h} = 15\\,\\text{m/s}$."
       },
       {
        "key": "calculation",
        "points": 1,
-       "detail": "The deceleration of the truck is $5.0\\,\\text{m/s}^2$."
+       "detail": "The deceleration of the truck is $5.0\\,\\text{m/s}^2$. Or the braking distances: the truck about $23\\,\\text{m}$, the crate with static friction at least about $29\\,\\text{m}$."
       },
       {
-       "text": "Compares the deceleration with the greatest value of part b: static friction is not enough to slow the crate down as much as the truck.",
+       "text": "I compared the deceleration with the maximum from part b, or the braking distances, and wrote that static friction cannot slow the crate as much as the truck.",
        "tag": "transfer",
        "points": 1
       },
@@ -424,17 +447,17 @@
      },
      "criteria": [
       {
-       "text": "Names the forces: weight, normal force and sliding friction pointing backwards; there is no force pointing forwards.",
+       "text": "I named the forces: weight, normal force and sliding friction pointing backwards, with no forward force in my list.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Calculates the deceleration $a = \\mu g \\approx 2.9\\,\\text{m/s}^2$.",
+       "text": "I calculated the deceleration $a = \\mu g \\approx 2.9\\,\\text{m/s}^2$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Explains that the crate decelerates less than the truck and, because of its inertia, keeps on moving (Newton's first law), so it moves forwards relative to the flatbed even though no force pushes it forwards.",
+       "text": "I wrote that the crate slows less than the truck and by inertia (Newton's first law) moves forwards relative to the flatbed, though no force pushes it.",
        "tag": "communication",
        "points": 1
       }
@@ -456,6 +479,7 @@
   {
    "id": "fy4-k4",
    "title": "A sliding wooden block",
+   "rasti": true,
    "source": "example",
    "source_note": "The measurement results have been made up as an example.",
    "text": "A student investigated sliding friction between a wooden block and a table. She gave a $0.20\\,\\text{kg}$ block a push to slide on a horizontal table. A light gate measured the speed of the block as $v = (1.50 \\pm 0.03)\\,\\text{m/s}$ at a point from which the block still slid a distance $s = (0.46 \\pm 0.01)\\,\\text{m}$ before stopping. Air resistance is negligible.",
@@ -472,12 +496,17 @@
      },
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
-       "detail": "The negative work of friction uses up the kinetic energy: $\\tfrac{1}{2}mv^2 - \\mu mgs = 0$, so $\\mu = \\tfrac{v^2}{2gs}$. The equation of motion and the equations of uniformly accelerated motion are also accepted."
+       "text": "I wrote the starting equation in which friction uses up the kinetic energy ($\\tfrac{1}{2}mv^2 - \\mu mgs = 0$), or the equivalent equations of motion.",
+       "tag": "math",
+       "points": 1
       },
       {
-       "text": "Justifies that on a horizontal surface the normal force equals the weight, so $F_\\mu = \\mu mg$.",
+       "text": "I solved for the coefficient in symbols before substituting numbers: $\\mu = \\tfrac{v^2}{2gs}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I wrote that on a level surface the normal force equals the weight, so $F_\\mu = \\mu mg$.",
        "tag": "concept",
        "points": 1
       },
@@ -486,7 +515,8 @@
        "points": 1
       },
       {
-       "key": "units_precision",
+       "text": "I gave the friction coefficient without a unit and rounded it to the precision of the data.",
+       "tag": "math",
        "points": 1,
        "detail": "$\\mu \\approx 0.25$, no unit."
       }
@@ -496,7 +526,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Estimate the uncertainty of the coefficient of friction from the uncertainties of the measurements.",
+     "text": "Estimate the uncertainty of the coefficient of friction from the uncertainties of the measurements. Hint: Calculate the coefficient also at the extreme values of the measurements.",
      "answer": [
       {
        "name": "min",
@@ -513,17 +543,22 @@
      ],
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "The greatest speed and the shortest distance give the greatest coefficient, the smallest speed and the greatest distance the smallest."
+       "text": "I wrote that the largest speed and shortest distance give the largest coefficient, or counted the relative uncertainty of the speed twice because the speed is squared.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the smallest speed and longest distance give the smallest coefficient, or added the relative uncertainty of the distance to the sum.",
+       "tag": "experiment",
+       "points": 1
       },
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Extreme values $0.234$ and $0.265$."
+       "detail": "Extreme values $0.234$ and $0.265$. Or the sum of the relative uncertainties, about $6\\,\\%$."
       },
       {
-       "text": "Gives the result in the form $\\mu = 0.25 \\pm 0.02$.",
+       "text": "I gave the result as $\\mu = 0.25 \\pm 0.02$.",
        "tag": "math",
        "points": 1
       }
@@ -533,20 +568,20 @@
      "id": "c",
      "kind": "word",
      "points": 3,
-     "text": "Which measurement affects the result more, the uncertainty of the speed or that of the distance? Suggest how the accuracy of this measurement could be improved.",
+     "text": "Which measurement affects the result more, the uncertainty of the speed or that of the distance? Suggest how the accuracy of this measurement could be improved. Hint: Calculate how much the coefficient changes when you change only one of the measured values.",
      "criteria": [
       {
-       "text": "Compares the relative uncertainties: $2\\,\\%$ for the speed and about $2\\,\\%$ for the distance.",
+       "text": "I compared the relative uncertainties (speed $2\\,\\%$ and distance about $2\\,\\%$), or calculated how much the coefficient changes when only one of the measured values changes (speed about $0.010$, distance about $0.005$).",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "States that the speed is squared in the expression, so its effect doubles to about $4\\,\\%$: the uncertainty of the speed affects the result more.",
+       "text": "I wrote that the effect of the speed is about $4\\,\\%$, or about $0.010$ in the coefficient, (the speed is squared, or the change I calculated is larger), so the speed uncertainty matters more.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Suggests improving the measurement of the speed, for example by measuring the length of the interrupter of the light gate more accurately, by repeating the measurement or by video analysis.",
+       "text": "I suggested a way to measure the speed more precisely, for example measuring the light-gate flag more accurately, repeats or video analysis.",
        "tag": "experiment",
        "points": 1
       }
@@ -556,20 +591,21 @@
      "id": "d",
      "kind": "word",
      "points": 3,
-     "text": "The student places a weight on the block that doubles the mass of the block, and pushes the block to slide at the same speed. Predict how far the block now slides. Justify your answer.",
+     "text": "The student places a weight on the block that doubles the mass of the block, and pushes the block to slide at the same speed. Predict how far the block now slides. Justify your answer and state what you assume about the friction.",
      "criteria": [
       {
-       "text": "Predicts the same sliding distance, about $0.46\\,\\text{m}$.",
+       "text": "I wrote as my prediction the same sliding distance, about $0.46\\,\\text{m}$.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Justifies: both the kinetic energy and the force of friction double, so the mass does not affect the distance.",
+       "text": "I wrote that both the kinetic energy and the friction force double, so the mass does not affect the distance.",
        "tag": "communication",
        "points": 1
       },
       {
-       "key": "assumptions",
+       "text": "I wrote as my assumption that the friction coefficient does not depend on the normal force and the surfaces stay the same, and that otherwise the distance could differ from the prediction.",
+       "tag": "transfer",
        "points": 1,
        "detail": "The coefficient of friction does not depend on the normal force, and the surfaces stay the same."
       }
@@ -592,6 +628,7 @@
   {
    "id": "fy4-k5",
    "title": "Coupling railway wagons",
+   "rasti": true,
    "source": "example",
    "text": "In a rail yard, wagon A of mass $24\\,\\text{t}$ rolls along a horizontal track at $1.5\\,\\text{m/s}$ towards a stationary wagon B of mass $36\\,\\text{t}$. The wagons couple together and move on together. Friction and rolling resistance are ignored.",
    "parts": [
@@ -608,8 +645,13 @@
      "criteria": [
       {
        "key": "equation",
-       "points": 2,
-       "detail": "Momentum is conserved because the external forces cancel: $m_\\text{A}v_\\text{A} = (m_\\text{A} + m_\\text{B})u$."
+       "points": 1,
+       "detail": "$m_\\text{A}v_\\text{A} = (m_\\text{A} + m_\\text{B})u$"
+      },
+      {
+       "text": "I wrote that momentum is conserved because the external forces on the wagons cancel each other.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -649,7 +691,7 @@
        "detail": "$\\Delta E \\approx 16\\,\\text{kJ}$."
       },
       {
-       "text": "The energy is changed into deformation of the coupling and the buffers, internal energy (the wagons and buffers warm up) and sound.",
+       "text": "I wrote that energy changes into deformation of the coupling and buffers, internal energy (they warm up) and sound.",
        "tag": "concept",
        "points": 1
       }
@@ -667,9 +709,14 @@
      },
      "criteria": [
       {
-       "text": "Uses the impulse–momentum principle: the impulse of the force on wagon B is the change in the momentum of wagon B, $21\\,600\\,\\text{N}\\cdot\\text{s}$.",
+       "text": "I used the impulse–momentum principle on wagon B, or used it on wagon A and wrote that the forces on the two wagons are equal in size.",
        "tag": "transfer",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "I calculated the size of the change in momentum of wagon B or wagon A, $21\\,600\\,\\text{N}\\cdot\\text{s}$.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -690,17 +737,17 @@
      "text": "Compare the changes in the speeds of the wagons with each other, and the forces the wagons exerted on each other during coupling with each other. Explain the difference with Newton's laws.",
      "criteria": [
       {
-       "text": "The changes in speed are A: $-0.90\\,\\text{m/s}$ and B: $+0.60\\,\\text{m/s}$.",
+       "text": "I wrote the changes in speed: A $-0.90\\,\\text{m/s}$ and B $+0.60\\,\\text{m/s}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "By Newton's third law the wagons exert forces of equal magnitude and opposite direction on each other for the same length of time, so the impulses are equal and opposite.",
+       "text": "I wrote that by Newton's third law the forces are equal and opposite for an equal time, so the impulses are equal and opposite.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "The same impulse changes the speed of the heavier wagon less (Newton's second law, $\\Delta v = \\tfrac{I}{m}$), so the changes in speed are inversely proportional to the masses.",
+       "text": "I wrote that the same impulse changes the heavier wagon's speed less (Newton's second law, $\\Delta v = \\tfrac{I}{m}$), so the speed changes are inversely proportional to the masses.",
        "tag": "communication",
        "points": 1
       }
@@ -722,6 +769,7 @@
   {
    "id": "fy4-k6",
    "title": "A vertical jump from a force plate",
+   "rasti": true,
    "source": "example",
    "source_note": "The measurement results have been made up as an example of such a force-plate measurement.",
    "text": "A student investigated a vertical jump on a force plate, which measures the vertical force on it. Before the push-off the student was crouching at rest, and the reading of the plate was $687\\,\\text{N}$. At time $t = 0$ she started to push off straight upwards, and at time $t = 0.40\\,\\text{s}$ her feet left the plate. The table shows the reading $F$ of the plate during the push-off. Air resistance is negligible.\n\n| $t\\ (\\text{s})$ | $F\\ (\\text{N})$ |\n|---|---|\n| $0.00$ | $687$ |\n| $0.05$ | $1100$ |\n| $0.10$ | $1400$ |\n| $0.15$ | $1520$ |\n| $0.20$ | $1500$ |\n| $0.25$ | $1380$ |\n| $0.30$ | $1100$ |\n| $0.35$ | $600$ |\n| $0.40$ | $0$ |",
@@ -738,12 +786,12 @@
      },
      "criteria": [
       {
-       "text": "At rest the weight and the normal force of the plate acting on the student cancel (Newton's first law), so $N = G$.",
+       "text": "I wrote that at rest the weight and the plate's normal force cancel (Newton's first law), so $N = G$.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "The reading of the plate is the force of the student on the plate, which by Newton's third law is equal to the normal force.",
+       "text": "I wrote that the plate reading is the force the student exerts on the plate, equal to the normal force by Newton's third law.",
        "tag": "concept",
        "points": 1
       },
@@ -774,7 +822,7 @@
        "detail": "The points have been joined with a smooth curve, because the force changes continuously."
       },
       {
-       "text": "The line of the weight is at $687\\,\\text{N}$ throughout the push-off.",
+       "text": "I drew the horizontal line for the weight at $687\\,\\text{N}$ over the whole push-off.",
        "tag": "graph",
        "points": 1
       }
@@ -788,21 +836,21 @@
      "answer": {
       "value": 2.46,
       "unit": "m/s",
-      "tolerance": 0.06
+      "tolerance": 0.07
      },
      "criteria": [
       {
-       "text": "Uses the impulse–momentum principle: the impulse of the net force $F - G$ is the change in momentum, and the initial speed is zero.",
+       "text": "I used the impulse–momentum principle: the impulse of the net force $F - G$ equals the change in momentum, with zero initial speed.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "text": "Estimates the area between the curve and the time axis, about $447\\,\\text{N}\\cdot\\text{s}$, for example with trapezoids or by counting squares.",
+       "text": "I calculated the area between the curve and the time axis (about $447\\,\\text{N}\\cdot\\text{s}$) or the weight line (about $172\\,\\text{N}\\cdot\\text{s}$), for example with trapezoids or by counting squares.",
        "tag": "graph",
        "points": 1
       },
       {
-       "text": "Subtracts the impulse of the weight $687\\,\\text{N} \\cdot 0.40\\,\\text{s} \\approx 275\\,\\text{N}\\cdot\\text{s}$, or directly calculates the area between the curve and the line of the weight, with the area at the end counted as negative.",
+       "text": "I subtracted the weight's impulse of $275\\,\\text{N}\\cdot\\text{s}$, or took the area between the curve and the weight line with the end region negative.",
        "tag": "math",
        "points": 1
       },
@@ -826,7 +874,7 @@
      "answer": {
       "value": 0.309,
       "unit": "m",
-      "tolerance": 0.1
+      "tolerance": 0.13
      },
      "criteria": [
       {
@@ -857,7 +905,7 @@
      },
      "criteria": [
       {
-       "text": "Uses half of the flight time as the rise time because the motion is symmetric: $h = \\tfrac{1}{2}g\\left(\\tfrac{t}{2}\\right)^2$.",
+       "text": "I used half of the flight time as the rise time because the motion is symmetrical: $h = \\tfrac{1}{2}g\\left(\\tfrac{t}{2}\\right)^2$, or $v = g\\tfrac{t}{2}$ and $h = \\tfrac{v^2}{2g}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -879,7 +927,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "The results $0.31\\,\\text{m}$ and $0.29\\,\\text{m}$ agree within the uncertainties; a justified suggestion, for example a shorter measurement interval or a higher frame rate."
+       "detail": "The results $0.31\\,\\text{m}$ and $0.29\\,\\text{m}$ agree within the uncertainties; a suggestion with its reason written, for example a shorter sampling interval or a higher frame rate."
       }
      ]
     }
@@ -902,6 +950,7 @@
   {
    "id": "fy4-k7",
    "title": "Impact test of a cycling helmet",
+   "rasti": true,
    "source": "example",
    "source_note": "The values of the test have been made up as an example; in real helmet standards the drop height and the acceleration limit correspond to these.",
    "figure": "fy4-koe/fy4-k7-pulse",
@@ -946,7 +995,8 @@
      },
      "criteria": [
       {
-       "key": "graph_read",
+       "text": "I read the stopping time $\\Delta t = 9.0\\,\\text{ms}$ from the graph.",
+       "tag": "graph",
        "points": 1,
        "detail": "$\\Delta t = 9.0\\,\\text{ms}$."
       },
@@ -961,7 +1011,7 @@
        "detail": "$9.0\\,\\text{ms} = 0.0090\\,\\text{s}$; $a \\approx 600\\,\\text{m/s}^2$."
       },
       {
-       "text": "The acceleration is not constant: it is small at the beginning and at the end, so the average is smaller than the peak value $950\\,\\text{m/s}^2$.",
+       "text": "I wrote that the acceleration is not constant but small at the start and end, so the average is below the peak of $950\\,\\text{m/s}^2$.",
        "tag": "graph",
        "points": 1
       }
@@ -979,9 +1029,15 @@
      },
      "criteria": [
       {
-       "key": "fbd_equations",
-       "points": 2,
-       "detail": "The weight acts on the headform downwards and the force of the helmet upwards. With up as the positive direction, $F - G = ma$."
+       "text": "I wrote or drew that the weight acts downwards and the helmet's force upwards on the headform.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I chose the positive direction and wrote, with signs matching the free-body diagram, $F - G = ma$ or the impulse–momentum principle $(F - G)\\,\\Delta t = m\\,\\Delta v$.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$F - G = ma$ with up as positive."
       },
       {
        "key": "calculation",
@@ -1002,21 +1058,21 @@
      "answer": {
       "value": 2280,
       "unit": "m/s^2",
-      "tolerance": 0.05
+      "tolerance": 0.06
      },
      "criteria": [
       {
-       "text": "Chooses a model: when speed $v$ is stopped over a distance $s$, the average acceleration is $\\tfrac{v^2}{2s}$, so it is inversely proportional to the compression.",
+       "text": "I used that the same speed is stopped over a shorter distance: the acceleration is inversely proportional to the compression ($\\tfrac{v^2}{2s}$, $\\tfrac{\\Delta v}{\\Delta t}$ or the compression ratio).",
        "tag": "transfer",
        "points": 1
       },
       {
        "key": "calculation",
        "points": 1,
-       "detail": "The average acceleration of the thinner helmet is about $1500\\,\\text{m/s}^2$."
+       "detail": "The average acceleration of the thinner helmet is about $1500\\,\\text{m/s}^2$. Or the peak value directly, $2.4 \\cdot 950\\,\\text{m/s}^2$."
       },
       {
-       "text": "Uses the ratio of the peak value to the average acceleration of the measured graph, about $1.6$ (for a half sine wave exactly $\\tfrac{\\pi}{2} \\approx 1.57$), or multiplies the peak value by the ratio of the compressions, $2.4$.",
+       "text": "I used the ratio of the peak to the average acceleration, about $1.6$, or multiplied the peak by the compression ratio $2.4$.",
        "tag": "graph",
        "points": 1
       },
@@ -1039,17 +1095,17 @@
      "text": "According to the instructions for use, the helmet must be replaced after every hard impact, even if no damage can be seen. Justify the instruction. Also assess how well the test describes an accident in which a cyclist rides into a wall at $25\\,\\text{km/h}$.",
      "criteria": [
       {
-       "text": "Foam that has been compressed does not recover, so in the next impact the compression is shorter and the acceleration and force are greater, as in part d.",
+       "text": "I wrote that crushed foam does not recover, so in the next impact the compression is shorter and the acceleration and force are larger.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "If the head hit the wall perpendicularly at the whole forward speed of $25\\,\\text{km/h} \\approx 6.9\\,\\text{m/s}$, the kinetic energy would be about $(6.9 : 5.4)^2 \\approx 1.6$ times that of the test. However, the real impact speed of the head is not automatically the same as the forward speed.",
+       "text": "I compared kinetic energies: a head-on impact at $6.9\\,\\text{m/s}$ would give about $1.6$ times the test's, and wrote that the real impact speed may differ.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "The foam can be compressed all the way to the bottom, in which case the acceleration rises sharply: the test is a minimum requirement and does not guarantee protection at higher speeds.",
+       "text": "I wrote that the foam can bottom out, making the acceleration rise steeply, so the test is a minimum requirement and does not guarantee protection at higher speeds.",
        "tag": "transfer",
        "points": 1
       },

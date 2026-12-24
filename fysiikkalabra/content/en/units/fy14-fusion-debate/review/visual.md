@@ -1,6 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d3964a37af5430ed
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 1464df504f0e2025
 
-1. Blocking: none
-2. Checked: built page HTML placement of every box (each follows a complete paragraph or list, none between a sentence and its formula/figure, no raw markup), captures of the stage tiles; fusion-reactions selita-390-2 opened for layout around the box
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+- Delta review (diff against origin/main, working tree), not a full review.
+- Theory text (45 %, 110–620 MW); card H feedback in fx-fd-sort (shown answer); final model answer opened after typing.
+- English-only build of the working tree, opened at 390 and 1280 px; no KaTeX errors and no horizontal overflow.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 65efec1f3c80a1b2
+CONTENT-HASH: 8487731a9ddeb434
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-- batch delta review: the reason for equal voltage over parallel branches is now stated; translated figure descriptions match.
+- Circuit description now places D below R3 and E below R2, consistent with the potential-graph loop.
+- Packet text read (lesson, inquiry, exit ticket) and the change since the last pass; no page captures or simulation opened (not rebuilt here).
