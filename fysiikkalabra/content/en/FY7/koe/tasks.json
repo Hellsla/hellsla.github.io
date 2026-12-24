@@ -100,7 +100,7 @@
       "Copper has a high density, so the air inside the tube resists the fall more than in the plastic tube.",
       "The wall of the tube makes the magnet charged, and the electric repulsion of the charges slows the motion of the magnet.",
       "Copper is ferromagnetic, so the tube pulls the magnet upwards and slows its fall.",
-      "The motion of the magnet induces eddy currents in the copper; their field opposes the motion and they change the mechanical energy of the magnet into internal energy."
+      "The motion of the magnet induces eddy currents in the copper; their field opposes the motion."
      ],
      "correct": 3,
      "tag": "concept"
@@ -111,7 +111,7 @@
      "points": 2,
      "text": "Two linear polarising filters are crossed, that is, their transmission directions are perpendicular to each other, and no light gets through. A third, similar filter is placed between them so that its transmission direction makes an angle of $45^\\circ$ with both. What happens?",
      "options": [
-      "Some of the light gets through, because the light that passed the middle filter is polarised along its direction and has a component along the transmission direction of the last filter.",
+      "Some of the light gets through, because the light after the middle filter has a component along the direction of the last filter.",
       "No light gets through, because the third filter only attenuates the light further and cannot let through what the first two stopped.",
       "Half of the original light gets through, because the middle filter turns the polarisation back to the direction of the first filter.",
       "The light gets through completely without attenuation, because $45^\\circ$ is halfway between the transmission directions of both filters."
@@ -167,7 +167,7 @@
      "points": 2,
      "text": "A vertical soap film is illuminated with white light and viewed in reflected light. The upper edge of the film has thinned so that its thickness is much smaller than the wavelength of light, and the edge looks black. What explains this?",
      "options": [
-      "When light coming from air is reflected, the wave changes phase, but at the back surface of the film it does not, so the waves reflected from the thin part cancel each other.",
+      "The wave reflected at the front surface changes phase but the one reflected at the back surface does not, so in the thin part the waves cancel each other.",
       "A thin film absorbs all the light that hits it, so no light at all is reflected from the film.",
       "The reflection is the same at both surfaces of the film, and the waves reinforce each other only when the film is thick.",
       "The thickness of the film is half the wavelength, so all wavelengths cancel each other and the reflection vanishes."
@@ -617,7 +617,7 @@
        "points": 1
       },
       {
-       "text": "I wrote that with a transformer the voltage can be raised and lowered when the current is alternating.",
+       "text": "I wrote that a transformer can raise an alternating voltage for transmission and lower it for the user.",
        "tag": "concept",
        "points": 1
       }

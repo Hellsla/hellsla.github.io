@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7b66a3faf8539565
+CONTENT-HASH: a665556cdece7b1a
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- [Minor] tasks.json k1 j: "mutta takapinnalla ei" is elliptical; "Takapinnalla heijastuva aalto ei vaihda."
 
 ## Checked
-- Delta: only the intro's allowed-tools sentence (diff of fi-easy tasks.json); exam not reread.
-- 360 px intro capture of the existing preview, with the new sentence substituted in the browser (preview predates the change): natural Finnish, wraps cleanly, no page overflow. No figure changed.
+- Re-stamp: intro restored to the original sentence (diff only).
+- Changed items only (fi-easy): intro, k1 e, f, j options and the k4 d criterion, read from tasks.json.
+- k4 graph from the figure render sheet c-koe-fy7-k4-sin.png: 2,5 V gridlines, labels every 5 V, origin 0, no overlap.
+- preview/FY7-koe shows the reviewed (old) version of a draft page, so no page capture of the new text was judged.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

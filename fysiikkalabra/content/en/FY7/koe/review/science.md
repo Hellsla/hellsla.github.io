@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 43001f8663455eb6
+CONTENT-HASH: cf6bc1958d6c8dde
 
 ## Blocking
 None.
@@ -8,6 +8,9 @@ None.
 None.
 
 ## Checked
-Delta review of the polish edits (git diff origin/main, list items 34-54) with the context they need; unchanged material was not re-reviewed.
-- Recomputed: k6 d option B 0,48 % + 2 · 0,5 % = 1,5 %; k7 c products 2,73-2,78 · 10⁻³ m·K, all below 2,898 · 10⁻³, uncertainty 3,5 %; k3 a 0,30 V; k4 every other zero 25 ms apart = T.
-- k1 e (almost constant speed after a short start), k2 d (force always perpendicular to v and B), k2 c accepted lines through the origin, k3 d negative work on the rod, k4 axis perpendicular to the field, k7 d and e: correct and consistent.
+- Delta review: intro, options k1 e, f and j, the last criterion of k4 d and the k4 graph.
+- k1 e: the field of the eddy currents opposes the motion: right, and it does not contradict the energy account in the solution. k1 f: the light after the middle filter has a component along the last filter: right. k1 j: phase change at the front surface only, and a film much thinner than the wavelength, so the reflected waves cancel: right. Each still has exactly one correct option, at the marked index; the distractors are false.
+- k4 d: raising and lowering an alternating voltage is in the model answer and the task asks about both.
+- k4 graph: the new 2.5 V grid puts the peak on a grid line. Read from it e0 = 17.5 V, T = 25 ms; recomputed f = 40 Hz, U = 12.4 V, B = 0.0516 T, N2 = 2788, I1 = 3.72 A. The solution's "halfway between 15 V and 20 V" still holds.
+- answers.py runs; the other tasks were not re-reviewed.
+- Follow-up delta: the intro again asks for a short reasonableness check in calculation tasks. It agrees with the page's lead and covers the point given for that check in k3 c and k6 a, so the earlier Polish item is closed.
