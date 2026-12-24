@@ -1776,3 +1776,5 @@ date	figure	hash
 2026-12-23	fy4-13/malli-atwood	582676fac2b3f4e6
 2026-12-23	fy4-13/karry-vt-points	e7e01d3131efb5c0
 2026-12-23	fy4-13/vaunut	6926ec85d703aa7b
+# Pysyvä hyväksyntä A2, docs/hyvaksynnat.md (opettaja 2026-11-28): fy7-8/grid, nimiö "20 kV" siirretty (check_layout)
+2026-12-23	fy7-8/grid	a123c0a1cac01938

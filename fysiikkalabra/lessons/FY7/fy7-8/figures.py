@@ -100,7 +100,7 @@ def grid():
         f.rect(x - 4, 282, 8, 46, SAND, INK, 2)
         f.line(x - 18, 286, x + 18, 286, INK, 2.5)
     f.path("M420,300 Q410,300 400,286 Q350,302 300,286 Q262,292 232,300", stroke=INK, w=2.5)
-    f.tex(350, 254, r"20\,\text{kV}", "middle", w=86)
+    f.tex(358, 254, r"20\,\text{kV}", "middle", w=86)
     f.tex(350, 350, r"\text{jakeluverkko}", "middle")
     f.rect(196, 278, 36, 46, ALUMINIUM, INK, 2.5, 3)
     trafo_symbol(f, 214, 300, 10)
