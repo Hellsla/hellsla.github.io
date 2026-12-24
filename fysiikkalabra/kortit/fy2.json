@@ -86,7 +86,7 @@
    "luku": "fy2-1",
    "aihe": "fy2-energia-ymparistossa",
    "kasite": "Säteilyenergia",
-   "maaritelma": "Auringosta Maahan kulkeutuva energiamuoto, joka mahdollistaa suuren osan maapallon energiavirroista."
+   "maaritelma": "Sähkömagneettisen säteilyn kuljettama energia. Auringon säteilyenergia ylläpitää suurta osaa maapallon energiavirroista."
   },
   {
    "id": "fy2-infrapunasateily",
@@ -278,7 +278,7 @@
    "luku": "fy2-1",
    "aihe": "fy2-energian-sailyminen",
    "kasite": "Energian siirtyminen",
-   "maaritelma": "Energia kulkee kohteesta tai systeemistä toiseen muuttamatta säilymisen periaatetta."
+   "maaritelma": "Energia kulkee kohteesta tai systeemistä toiseen. Energian kokonaismäärä säilyy."
   },
   {
    "id": "fy2-energiakaavio",

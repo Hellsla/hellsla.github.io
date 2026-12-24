@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2977bcbdb1f67183
+CONTENT-HASH: 248b885cecfb55d6
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:181: "The Moon is a much smaller celestial body than the Earth … so the astronaut weighs less" gives size as the cause, but a smaller, denser body can have a larger g. "much less massive" would be better. This is level C and still open from round 1.
+1. The chart title in the simulation still reads "Same mass, weight in different places", so it states part of what the removed note gave away before the prediction. The physics is right.
 
 ## Checked
-- Delta scope: the diff only removes two self-assessment criteria in inquiry.json. No number, formula, option, feedback or model answer changed.
-- johtopaatos: I dropped the criterion "distinguished the values calculated by the simulation from measurements". The prompt asks only about G/m, mass against place, and what a force meter measures, so the criteria now ask only what the task asks (guardrail 7). The model answer still calls the simulation's values model values (G = mg) and says a spring calibrated with weights is the experimental check. The physics is unchanged and right.
-- The three remaining johtopaatos criteria match the model answer. G/m = 9.81 m/s² on Earth, mass constant at 10 kg, 1.62 and 24.8 m/s² for the other places: these are the MAFY values I recomputed in round 1.
-- check-3: I dropped the criterion "a force meter measures weight, not mass". The prompt asks for mass, weight, interaction and units. It does not ask about the force meter, so the removal makes the criteria fit the prompt better. This also settles my round-1 polish point about "force meter shows the weight" in check-3 criterion 4.
-- The three remaining check-3 criteria (mass in kg and constant; weight as a force in N, as the strength of the interaction; G = mg with the Moon's g about 1/6 of Earth's) match the model answer. 1.62/9.81 = 0.165 ≈ 1/6, and the model answer's spring extension of one sixth matches the stated proportional spring model.
-- Internal consistency: the remaining criteria say the same thing as the theory and the glossary. Mass is the same everywhere, weight is G = mg in newtons, and force is the measure of interaction. No criterion now asks for anything outside its prompt.
-- Hash 2977bcbdb1f67183 (--lang en) at start and end.
+- Weights recomputed: 1177.2 N and 445.2 N; 98.1, 294 and 248 N; 72.7 N; mistake values 19.4, 118 and 7.41.
+- Free-fall acceleration from the graph 8.8 m/s² (mistakes 0.114 and 44.9); spring extension 4.5 cm; exit ticket 130 N and 780 N.
+- Both graphs are to scale by their coordinates.
+- Experiments: one varies the mass with the body fixed, the other the body with the mass fixed; simState gives the measured keys.
+- Simulation run on the English page: G = 98.1 N at 10 kg on Earth, bars 16.2, 37.1, 98.1 and 248 N; the body menu is in English with unchanged values; no page errors; the readout no longer says that the mass is the same.
+- The regenerated packet differs from the first version in one prerequisite line only (a bracket removed); no physics is affected.
+- Limit: figure captures were not viewed.

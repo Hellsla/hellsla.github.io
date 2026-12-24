@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8133c2d74cbb88d9
+CONTENT-HASH: 1fc63bf34ab66ad1
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] sim canvas, 390 px (`sim-t50-390`, `exp-exp-3-390-1`) — the axis title v (m/s) starts just left of the white graph card and crosses its border. It stays readable. Nudge the title right a few pixels in a later sim edit.
+- [Minor] fy1-6-sim-t25-390, sim-t50-1280 — during playback and after pausing, the time slider knob moves in half-second steps and can sit up to 0.5 s behind its label and the readout (knob at 1,0 s, label 1,3 s) — keep the displayed knob and t on the same value when paused, or let the knob follow t.
+- [Minor] exp-exp-2/3-390 (narrow card, pre-existing) — the graph's v (m/s) title crosses the edge of the graph panel next to the drop tube; legible — move it a few px right.
+- [Minor] hero (top, unchanged art; for pedagogy) — the opening question and the hook now leave the Moon result open, but the hero picture and its alt text still show the hammer and feather falling at equal height — accept, or adjust if the result should stay hidden.
 
 ## Checked
-- Delta: the (t, v)-graph's result line and aria-label, and the decimal sign of the simulation's LaTeX values.
-- `fig-5-390`, `theory-1280-2`: "≈ 9,8 m/s²" sits under the first equals sign, clear of the line, the points and the other labels. It matches 19,6 m/s : 2,0 s, and the description says "noin 9,8 m/s²".
-- `theory-1280-1`: the layout around the graph survived.
-- `sim-t50-390`, `sim-t100-1280`, `exp-exp-3-390-1`: the Finnish decimal comma renders in the sliders and readout; controls and graph are intact.
-- Not opened: exercises, example and other stages, which the diff does not touch. The en and fi-easy pages were not checked.
+- Delta over the previous visual review, limited to fix19.diff: the opening question and the hook text.
+- Own 360 px captures of both places (fi) from the preview built after the change.
+- Language reads naturally; question and hook wrap cleanly; no page errors or horizontal overflow.
+- Not reopened: everything unchanged, including figures and simulation.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

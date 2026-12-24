@@ -3,7 +3,7 @@ Light is drawn in its real colour (spectral(), FY8 convention); ultraviolet, whi
 the label naming it. Photons are wavy arrows labelled hf, electrons small blue dots e⁻ with blue velocity arrows."""
 import math
 from figlib import (Fig, Axes, fi, n, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, COLD, COLD_LIGHT, ALUMINIUM,
-                    METAL_EDGE, IRON, COPPER, HEAT, HEAT_LIGHT, SAND_LIGHT, GOOD)
+                    METAL_EDGE, IRON, COPPER, HEAT, HEAT_LIGHT, SAND_LIGHT, GOOD, HOT, HOT_LIGHT)
 import herolib as H
 
 h, c, e = 6.626e-34, 2.998e8, 1.602e-19
@@ -195,7 +195,100 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "ilmio": ilmio, "energia": energia, "kuvaaja": kuvaaja, "kuvaaja-ab": kuvaaja_ab}
+# ---- the photocell with a retarding voltage and the (U, I) sketch (Teoria, "pysäytysjännite")
+CURRENT = "#7048e8"
+
+
+def tk_add_poly(f, pts, color, w=3, dash=None):
+    d = f' stroke-dasharray="{dash}"' if dash else ""
+    f.add('<polyline points="' + " ".join(f"{n(a)},{n(b)}" for a, b in pts)
+          + f'" fill="none" stroke="{color}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round"{d}/>')
+
+
+def tk_head(f, x, y, ang, color, s=11):
+    a = math.radians(ang); u = (math.cos(a), -math.sin(a)); p = (-u[1], u[0])
+    pts = [(x + u[0] * s, y + u[1] * s), (x - u[0] * s + p[0] * s * .8, y - u[1] * s + p[1] * s * .8),
+           (x - u[0] * s - p[0] * s * .8, y - u[1] * s - p[1] * s * .8)]
+    f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in pts) + " Z", color)
+
+
+def tk_photon(f, x0, y0, x1, y1, color, lam=22.0, amp=8.0):
+    """Aaltoviiva ja nuolenpää: fotoni. Pidempi lam = pienempi energia."""
+    L = math.hypot(x1 - x0, y1 - y0); u = ((x1 - x0) / L, (y1 - y0) / L); p = (-u[1], u[0])
+    end = L - 18
+    cyc = max(1, round(end / lam)); l = end / cyc
+    pts = []
+    for i in range(int(end) + 1):
+        s = min(i, end); o = amp * math.sin(2 * math.pi * s / l)
+        pts.append((x0 + u[0] * s + p[0] * o, y0 + u[1] * s + p[1] * o))
+    tk_add_poly(f, pts + [(x0 + u[0] * end, y0 + u[1] * end)], color, 3)
+    tk_head(f, x1 - u[0] * 10, y1 - u[1] * 10, math.degrees(math.atan2(-u[1], u[0])), color)
+
+
+def tk_particle(f, x, y, sign):
+    col, fill = (COLD, COLD_LIGHT) if sign == "-" else (HOT, HOT_LIGHT)
+    f.circle(x, y, 13, fill, col, 3)
+    f.line(x - 6, y, x + 6, y, INK, 3)
+    if sign == "+": f.line(x, y - 6, x, y + 6, INK, 3)
+
+
+def pysaytys():
+    """Valokenno vastajännitteellä ja (U, I)-kuvaaja kahdella valoteholla: sama −U_s, virta verrannollinen tehoon."""
+    f = Fig("fy81-pysaytys", 800, "Ylhäällä valokenno: valo irrottaa katodista elektroneja, jotka lentävät anodille. Ulkoisessa "
+            "piirissä on virtamittari ja säädettävä jännitelähde, jonka plusnapa on katodin puolella ja miinusnapa anodin "
+            "puolella, joten jännite hidastaa elektroneja. Alhaalla periaatekuvaaja virrasta I jännitteen U funktiona samataajuisella valolla kahdella "
+            "valoteholla. Kirkkaammalla valolla virta on kaksinkertainen, mutta kumpikin käyrä päättyy nollaan samassa "
+            "kohdassa U = −U_s eli pysäytysjännitteellä. Kiihdyttävällä puolella lähteen navat on vaihdettu.")
+    # valokenno
+    f.add(f'<ellipse cx="300" cy="140" rx="190" ry="78" fill="{GLASS}" stroke="{IRON}" stroke-width="3"/>')
+    f.rect(160, 92, 16, 96, ALUMINIUM, INK, 2.5, 4)     # katodi
+    f.rect(424, 92, 16, 96, ALUMINIUM, INK, 2.5, 4)     # anodi
+    tk_photon(f, 284, 22, 180, 128, HEAT, 18, 6)
+    for x, y in ((230, 120), (290, 160)):
+        tk_particle(f, x, y, "-"); f.arrow(x + 16, y, x + 64, y, COLD, 3, 12)
+    f.tex(290, 26, r"\text{valo}", "start", HEAT)
+    f.line(102, 140, 156, 140, MUTED, 1.5); f.line(444, 140, 498, 140, MUTED, 1.5)   # sanat putken ulkopuolelle
+    f.tex(96, 140, r"\text{katodi}", "end")
+    f.tex(504, 140, r"\text{anodi}", "start")
+    f.tex(370, 118, r"e^-", "middle", COLD)
+    # piiri
+    yw = 290
+    tk_add_poly(f, [(168, 188), (168, yw), (196, yw)], INK, 3)
+    f.circle(220, yw, 24, WHITE, INK, 3); f.tex(220, yw, r"\text{A}", "middle")
+    tk_add_poly(f, [(244, yw), (330, yw)], INK, 3)
+    f.line(330, yw - 30, 330, yw + 30, INK, 3); f.line(350, yw - 15, 350, yw + 15, INK, 8)
+    tk_add_poly(f, [(350, yw), (432, yw), (432, 188)], INK, 3)
+    f.arrow(308, yw + 34, 378, yw - 36, CURRENT, 3, 14)
+    f.tex(318, yw - 34, "+", "end"); f.tex(366, yw + 26, "-", "start")
+    f.tex(340, yw + 56, r"\text{säädettävä jännite}\ U", "middle")
+    f.tex(196, yw + 56, r"\text{virta}\ I", "end")
+    f.line(12, 372, 588, 372, RULE, 1.5, "6 6")
+    # kuvaaja
+    X = lambda u: 300 + u * 120          # u = U / U_s
+    Y = lambda i: 720 - i * 140
+    f.arrow(40, 720, 560, 720, INK, 2.5, 13); f.arrow(300, 721, 300, 392, INK, 2.5, 13)
+    f.tex(568, 720, "U", "start"); f.tex(314, 398, "I", "start")
+
+    def I(u, m):
+        t = (u + 1) / 2.0
+        return 0.0 if t <= 0 else m * (1 - (1 - min(t, 1)) ** 2)
+    for m, w in ((2.0, 6), (1.0, 2.5)):              # yksi väri: sama taajuus, eri teho
+        tk_add_poly(f, [(X(-1 + i * 3 / 150), Y(I(-1 + i * 3 / 150, m))) for i in range(151)], HEAT, w)
+    f.circle(X(-1), Y(0), 7, INK, WHITE, 2)
+    f.line(X(-1), 720, X(-1), 732, INK, 2.5)
+    f.tex(X(-1), 752, r"-U_\text{s}", "middle")
+    f.tex(312, 746, "0", "start")
+    f.tex(X(1.9), Y(2) - 24, r"\text{kirkas valo}", "end", INK)
+    f.tex(X(1.9), Y(1) - 24, r"\text{himmeä valo}", "end", INK)
+    f.tex(30, 752, r"\text{hidastava}", "start", MUTED)
+    f.tex(560, 752, r"\text{kiihdyttävä}", "end", MUTED)
+    f.tex(40, 640, r"\text{sama}\ -U_\text{s}", "start")
+    f.line(100, 658, X(-1) - 6, 712, INK, 1.5)
+    f.h = 776
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "ilmio": ilmio, "energia": energia, "kuvaaja": kuvaaja, "kuvaaja-ab": kuvaaja_ab, "pysaytys": pysaytys}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "hero": "decorative",
@@ -203,4 +296,5 @@ REUSE = {
     "energia": "reveals: for sodium hf < W at 650 nm, hf = W at 525 nm, E_k,max = 0,70 eV at 405 nm",
     "kuvaaja": "reveals: E_k,max(f) lines of sodium and zinc start at f0 = W/h and have slope h",
     "kuvaaja-ab": "safe: E_k,max(f) lines of two unnamed metals A and B on a grid, no f0 values or work functions written",
+    "pysaytys": "reveals: brighter light doubles the current but leaves the stopping voltage unchanged",
 }

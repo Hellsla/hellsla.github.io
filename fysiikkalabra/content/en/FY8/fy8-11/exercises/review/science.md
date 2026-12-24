@@ -1,11 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: baadde24c4d03ddb
+CONTENT-HASH: 770538296068b525
 
 ## Blocking
+(none)
 
 ## Polish
+- exercises/solutions.md:143 (L2-01) — "three significant figures, as in the time 365 d": a time span the task sets is exact by the guardrail, so it is not strictly the limiting datum. 1.51 kg is right to three figures; "three figures are enough" would be a better reason.
+- lessons/FY8/fy8-11/answers.py — two stale comments: L3-01 "4,53 kg -> 4,5 kg" (the answer is now 4,53) and L3-02 "8,95e37" (the value is 8,94e37).
 
 ## Checked
-- L2-09 reasonableness: the new condition "if no neutrons were released" is right. With all 236 nucleons bound, 0.9 MeV · 236 = 212 MeV; released neutrons have no binding energy, which lowers the real value. This agrees with the 173 MeV reactions in the course.
-- No number or answer changed; the added figure description belongs to fy8-9 and is right.
+- Read the English diff and previous report, the changed tasks and the L3-06 solution. Course rules, brief, figure code and guardrails were read in the Finnish packet only; unchanged tasks were not re-read.
+- Previous blocking items, all fixed: L2-08 feedback and solution now say separate nucleons; L1-08 rounding refers to 200 MeV; L2-01 is 1.51 kg and L3-01 4.53 kg in both the solution and exercises.json.
+- Searched the set for the old wordings and the old values 1.5 kg and 4.5 kg: none left.
+- Recomputed with own formulas: L2-01 1.5087 kg, L3-01 4.5257 kg, L1-08 3.204e-11 J, L3-02 8.944e37 1/s, L3-03 2.402e5 a, L3-06 49.83 h.
+- Mistake values: 9000 = 1000·0.90·10, 387.4 = 1000·0.90^9, 1.746e-5 kg = time left in days, 241 = ten halvings in thousands of years; each feedback fits.
+- answers.py run: every stored numeric answer agrees within its tolerance; the numeric answers are the same in the three languages.
+- L3-06 new setting (laboratory sample, 5 h half-life) is realistic and agrees with its solution.
+- L2-09 figure description now gives readings at A = 60, 100, 150, 200 and 240 (Finnish generator read; figure not re-rendered).
 - Hash the same at start and end.

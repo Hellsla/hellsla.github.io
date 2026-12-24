@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5bf39d7196130bed
+CONTENT-HASH: 00f06bbfc53c567a
+
+Delta review of the merge of two FY9 change sets (23.12.2026); only their combination is judged, the rest is not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- p-20 (approved wording): giving "slope = h/e" leaves only h = ek to the student. A later version could give the model eU_k ≈ hf and let the student infer the slope.
+None.
 
-Delta 2026-12-23 (S1/F1). Tarkistettu p-26:n vaihtoehdon "Noin 0,9 MeV" palaute (git diff origin/main), muu pankki ennallaan. Virke on ymmärrettävä, "kasvu" viittaa selvästi nukleonia kohti laskettuun kasvuun, ja palaute ohjaa seuraavaan vaiheeseen (kerro nukleonien lukumäärällä) samalla tasolla kuin muut palautteet. Sisältö vastaa fi-easy- ja en-versioita. Polish: en-version "the energy must be multiplied by all of them" on kömpelö (parempi: "the increase must be multiplied by the number of nucleons"). Ei Blocking-löydöksiä.
+## Checked
+- p-11: substitution 2,32 eV agrees with the answer 2,3 eV.
+- p-20: 6,68 agrees with the answer within tolerance; the one-point distractor 6,269 and its feedback match.
+- p-22 (higher-energy peak) and p-27 (a hundred times larger) fit their question, choices and solution; nothing lost or doubled.

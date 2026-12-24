@@ -246,7 +246,7 @@ def kaksi_karrya():
 def ei_kohtaa():
     """For tasks: a faster body ahead; the (t,x) graph for t >= 0 only, no crossing in sight."""
     f = Fig("fy412-ei-kohtaa", 340, "(t,x)-kuvaaja mittakaavassa kahdesta tasaisesta liikkeestä. Auto A lähtee paikasta 0 m nopeudella 3,0 m/s ja pyöräilijä B paikasta 20 m nopeudella 5,0 m/s. "
-            "Pyöräilijän suora on koko ajan auton suoran yläpuolella ja nousee jyrkemmin, joten suorat erkanevat toisistaan.")
+            "Aika-akseli ulottuu 12 sekuntiin. Auton suora päättyy paikkaan 36 m ja pyöräilijän suora paikkaan 80 m.")
     ax = Axes(f, (92, 296), (470, 52), x=(0, 12), y=(0, 90), xticks=[2, 4, 6, 8, 10, 12], yticks=[20, 40, 60, 80],
               xlabel=r"t\ (\text{s})", ylabel=r"x\ (\text{m})")
     ax.line([(0, 0), (12, 36)], A_COL, 3.5)

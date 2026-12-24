@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "nimi": "The power of a solar panel",
+ "variantit": {
+  "teho": {
+   "tilanne": "A solar panel has a voltage of ${{U}}\\,\\text{V}$ and a current of ${{I}}\\,\\text{mA}$ while it feeds a resistor.",
+   "kysymys": "What electrical power does the panel give?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{U}}\\,\\text{V}$ and $I={{I}}\\,\\text{mA}$. Asked: the power $P$.",
+    "**Principle.** Electrical power is voltage times current.",
+    "**Formula.** $P=UI$",
+    "**Conversion.** $1\\,\\text{A}=1000\\,\\text{mA}$.",
+    "**Substitution.** $P={{U}}\\,\\text{V}\\cdot {{I}}\\cdot 10^{-3}\\,\\text{A}$",
+    "**Answer.** $P={{a}}\\,\\text{W}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** A small panel gives about one watt."
+   ],
+   "kuva_alt": "Circuit diagram: an illuminated solar panel connected to a resistor. A voltmeter V is across the panel and an ammeter A is in series."
+  },
+  "kuorma": {
+   "tilanne": "A solar panel has a voltage of ${{U}}\\,\\text{V}$ and a current of ${{I}}\\,\\text{mA}$ while it feeds a resistor.",
+   "kysymys": "What is the resistance of the resistor the panel feeds?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{U}}\\,\\text{V}$ and $I={{I}}\\,\\text{mA}$. Asked: the resistance $R$.",
+    "**Principle.** The resistor has the panel's voltage, and Ohm's law gives the resistance.",
+    "**Formula.** $R=\\dfrac{U}{I}$",
+    "**Conversion.** $1\\,\\text{A}=1000\\,\\text{mA}$.",
+    "**Substitution.** $R=\\dfrac{ {{U}}\\,\\text{V} }{ {{I}}\\cdot 10^{-3}\\,\\text{A} }$",
+    "**Answer.** $R={{a}}\\,\\Omega$. The data give the answer {{sn}} significant figures.",
+    "**Check.** The resistance is some tens of ohms."
+   ],
+   "kuva_alt": "Circuit diagram: an illuminated solar panel connected to a resistor. A voltmeter V is across the panel and an ammeter A is in series."
+  }
+ },
+ "virheet": {
+  "teho-mA": "The current stayed in milliamperes. Convert it to amperes: $1\\,\\text{A}=1000\\,\\text{mA}$.",
+  "teho-jako": "The voltage was divided by the current, which gives a resistance. Power is $P=UI$.",
+  "kuorma-mA": "The current stayed in milliamperes. Convert it to amperes before dividing."
+ }
+}

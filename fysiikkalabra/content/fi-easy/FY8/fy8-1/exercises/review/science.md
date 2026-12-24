@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 5c0181ec32084a3f
+CONTENT-HASH: b8f370a12d500ba2
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:534 (L2-10) — the PhET model's sodium limit 539 nm (2.3 eV) stands beside the theory's 525 nm without a reason for the gap — add that the theory uses the table value 2.36 eV.
 
 ## Checked
-- Delta review; hash the same at the start and the end.
-- The term estojännite is replaced by pysäytysjännite, the lesson's term, in every place; no estojännite is left in the exercises or the lesson.
-- L2-05: the definition stays in the task and agrees with the lesson.
-- L2-05: least-squares slope 4.195 · 10^-15 V/Hz, h = 6.72 · 10^-34 J·s (6.7 ✓), W = 2.34 eV.
-- L3-04: U_s = 0.80 V from the table, W = 3.100 − 0.80 = 2.30 eV, quantum yield 0.0930 % (0.093 ✓); U_s is the same at both powers.
-- L3-05: photons 2.64, 2.00 and 3.40 eV against 2.29 eV; I = 1.810 µA (1.8 ✓), U_s = 1.107 V (1.11 ✓), set by source C.
-- L2-10: 539 nm gives 2.30 eV (2.3 ✓).
-- All 22 numeric answers recomputed with my own formulas beside answers.py and the stored answers: all agree within tolerance.
+- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals.
+- L3 wave-model task: the collecting area 1.0e-20 m² is now "about a tenth" of an atom's cross-section. Sodium radius 0.186 nm gives 1.09e-19 m², ratio 0.09: right.
+- t = 2.36 eV / (1.0e-6 W/m² · 1.0e-20 m²) = 3.78e7 s = 437.6 d; the answer 440 d is unchanged. The solution makes no other claim about the atom's size.
+- The changed lines say the same as the Finnish ones, with the same numbers.

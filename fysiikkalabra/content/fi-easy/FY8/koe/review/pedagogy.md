@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 889c330e0029a65d
+CONTENT-HASH: aba17d7605404f0e
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- tasks.json:306 (fy8-k2 d), :98 (fy8-k1 e) — molemmat kertovat mallin $eU_\text{k} \approx hf$, jota fy8-k2 b pyytää käyttämään. — k2 d: "vaikka yksinkertainen malli ennustaa suoran origon kautta".
+- tasks.json:850 (fy8-k6 c) — "heikennyslain vakio ... (luku Ionisoiva säteily ja elimistö)" paljastaa mallin, joka kohdassa b pitää valita itse, ja ohjaa kokeessa lukuun. — Poista viittaus lukuun.
+- tasks.json (fy8-k1) — maailmankaikkeuden kehitystä (fy8-16) tai aalto-hiukkasdualismia (fy8-4) ei kysytä missään, vaikka kosmologia on keskeinen sisältö. — Vaihda kohta g tai i kosmologiakysymykseen.
+- tasks.json:690 (fy8-k5 b) — itsearvioinnin lause sisältää ehdon "ellei fotoni ionisoi atomia", jota näkyvää valoa koskevan vastauksen ei tarvitse mainita. — "... täsmälleen kahden tason erotus. Ionisoivaa fotonia ei tarvitse mainita."
+- tasks.json (fy8-k5 c) — "Ionisoida tarkoittaa, että elektroni irtoaa atomista" on virheellinen lause. — "Fotoni ionisoi atomin, jos se irrottaa atomista elektronin."
 
 ## Checked
-- k6 c: the printed formula is gone, so part b's model is no longer disclosed; my earlier Blocking is resolved.
-- k6 c still defines $\mu$ as the attenuation-law constant for the net pulse rate and gives the chapter, so the student knows what to determine; rubric and solution agree.
-- k5 b: visible-photon range 1.7–3.3 eV leaves the conclusion (below 10.2 eV) unchanged.
-- k2 d: the energy-gap term is used consistently in rubric and solution.
-- Delta since the last PASS; earlier checks and Polish stand. No new captures.
+- Read the whole packet (2014 lines): all tasks, rubrics, solutions, answers.py, figure source.
+- Levels, choice structure, point sums and workload (120 min) fit; Osa 3 tasks differ in kind.
+- Added plain-language explanations define terms without giving answers away.
+- The new ionisation condition in k5 b and its solution is consistent and discloses nothing.
+- Judged from the packet alone; no page captures opened.

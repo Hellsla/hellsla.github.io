@@ -336,7 +336,7 @@
             {
               "key": "uncertainty",
               "points": 2,
-              "detail": "Jyrkin ja loivin suora, jotka vielä kulkevat kaikkien epävarmuusjanojen kautta, antavat noin $-265\\,{}^\\circ\\text{C}$ ja $-294\\,{}^\\circ\\text{C}$. Siksi $\\theta_0 \\approx (-279 \\pm 15)\\,{}^\\circ\\text{C}$. Epävarmuus on suuri, koska suoraa jatketaan lähes neljä kertaa mittausalueen pituuden verran."
+              "detail": "Jyrkin ja loivin suora, jotka vielä kulkevat kaikkien epävarmuusjanojen kautta, antavat noin $-265\\,{}^\\circ\\text{C}$ ja $-294\\,{}^\\circ\\text{C}$. Siksi $\\theta_0 \\approx (-279 \\pm 15)\\,{}^\\circ\\text{C}$. Epävarmuus on suuri, koska suoraa jatketaan noin neljä kertaa mittausalueen pituuden verran."
             },
             {
               "key": "conclusion",

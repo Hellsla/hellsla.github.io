@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 73b797148c6241fd
+CONTENT-HASH: 12c50a54374f1c9e
 
 ## Blocking
 
 ## Polish
-- lessons/FY8/fy8-16/lesson-answers.py:29 — the `fit-H0` comment says 69,7; the least-squares value is 69,8, as the text says — correct the comment.
-- lesson.md:224 — iron is listed among the elements made "aiempien tähtien sisällä"; much of it forms in the explosion — "aiemmissa tähdissä ja niiden räjähdyksissä".
+- inquiry.json, "kertaus" and `prior` — the previous report's optional item ("vain" and ionising photons) concerns text this diff does not change.
 
 ## Checked
-- Delta review: the supernova sentence and what it touches; earlier checks stand.
-- Supernova sentence: with iron in the core, fusion no longer produces the energy that keeps up the pressure against gravity, so the core collapses. The causality is right.
-- Neutron capture and beta minus decay as the origin of the elements heavier than iron, and about half by the slow process: right.
+- Delta review. Read: the diff (one sentence, the opening question), the previous report, the hook, the reflection prompt, and by search the passages on Hubble's law in lesson.md. The rest of the lesson was not read again.
+- The new question is sound: the lines of distant galaxies are shifted towards red, and "miten siirtymä riippuu galaksin etäisyydestä" has one answer in the lesson: the farther, the larger, with v = H₀d and v = cz for a small z.
+- The theory answers both halves in words and as a formula, and the worked example uses the same relation.
+- The question no longer gives the direction of the dependence before the theory, and the hook does not state it either.
+- "Kaukaisten galaksien" keeps the condition that nearby galaxies can be exceptions; the hook says "lähes jokaisen".
+- The reflection prompt returns to the hook's own question, which did not change; no contradiction.
+- No screenshot opened: no figure is in the diff.
+- Hash the same at the start and the end.

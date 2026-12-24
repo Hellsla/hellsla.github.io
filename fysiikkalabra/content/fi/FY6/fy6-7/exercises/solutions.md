@@ -21,7 +21,7 @@
 ## fy6-7-L1-03
 **Annettu:** nimellisteho $P = 1200\,\text{W}$, jännite $U = 230\,\text{V}$
 **Kysytty:** virta $I$ ampeereina
-**Periaate:** Sähköteho on jännite kertaa virta. Verkkojännite $230\,\text{V}$ on vaihtojännitteen tehollinen arvo, joten lämmittävän laitteen teho lasketaan sillä kuten tasajännitteellä.
+**Periaate:** Sähköteho on jännite kertaa virta. Verkkojännite $230\,\text{V}$ on vaihtojännitettä, ja lämmittävän laitteen teho lasketaan sillä kuten tasajännitteellä.
 **Kaava:** $P = UI$, josta $I = \dfrac{P}{U}$
 **Muunnokset:** Ei tarvita: $1\,\text{W} : 1\,\text{V} = 1\,\text{A}$.
 **Sijoitus:** $I = \dfrac{1200\,\text{W}}{230\,\text{V}} = 5{,}217\,\text{A}$
@@ -122,7 +122,7 @@
 ## fy6-7-L1-06
 **Kysytty:** mitä suuretta kilowattitunti mittaa.
 **Periaate:** Laitteen teho kertoo, kuinka nopeasti se käyttää energiaa, ja energia saadaan kertomalla teho ajalla, $E = Pt$. Kun teho on kilowatteina ja aika tunteina, tulon yksikkö on kilowatti kertaa tunti eli kilowattitunti. Yksikkö kuuluu siis suureelle, joka on teho kertaa aika.
-**Mallivastaus:** Kilowattitunti mittaa energiaa, koska se on teho kerrottuna käyttöajalla: $1\,\text{kWh} = 1\,\text{kW} \cdot 1\,\text{h}$. Teho ei ole oikea vastaus, koska teho kertoo vauhdin ja sen yksikkö on kilowatti ilman aikaa tulona. Virta ei ole oikea vastaus, koska sen yksikkö on ampeeri ja sähkölaskussa laskutetaan energiaa. Hinta ei ole oikea vastaus, koska kilowattitunti on fysikaalinen suure, ja hinta saadaan vasta kertomalla energia hinnalla.
+**Mallivastaus:** Kilowattitunti mittaa energiaa, koska se on teho kerrottuna käyttöajalla: $1\,\text{kWh} = 1\,\text{kW} \cdot 1\,\text{h}$. Teho ei ole oikea vastaus, koska teho kertoo vauhdin ja sen yksikkö on kilowatti ilman aikaa tulona. Virta ei ole oikea vastaus, koska sen yksikkö on ampeeri ja sähkölaskussa laskutetaan energiaa. Hinta ei ole oikea vastaus, koska kilowattitunti on energian yksikkö, ja hinta saadaan vasta kertomalla energia hinnalla.
 
 ## fy6-7-L1-07
 **Annettu:** teho $P = 0{,}90\,\text{kW}$, käyttöaika $15\,\text{min}$ vuorokaudessa, $30$ vuorokautta, hinta $a = 18\,\text{snt/kWh}$

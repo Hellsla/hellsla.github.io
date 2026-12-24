@@ -615,7 +615,7 @@
             "modify": "Valitse itse laite, esimerkiksi LED tai summeri, ja mittaa sen virta eri tilanteissa.",
             "challenge": "Mittaa virta myös summerilla ja vertaa kestoarvioita. Pohdi, miksi todellinen kesto voi poiketa arviosta."
           },
-          "output": "Jännite- ja virtamittaukset yksiköineen ja karkea arvio siitä, kuinka monta tuntia paristo jaksaisi.",
+          "output": "Jännite- ja virtamittaukset yksikköineen ja karkea arvio siitä, kuinka monta tuntia paristo jaksaisi.",
           "output_plus": "Usean laitteen kestoarviot ja pohdinta siitä, miksi arvio ei ole tarkka ennuste.",
           "guides": [
             "ahjo-yleismittari",
@@ -679,10 +679,10 @@
           "levels": {
             "try": "Lähetä anturin lukemat sarjaporttiin ja tallenna ne.",
             "modify": "Tee anturista soitin tai valo, joka reagoi ympäristöön, esimerkiksi summeri, jonka sävel nousee, kun valoa on enemmän.",
-            "challenge": "Kalibroi anturi, kerää mittaussarja ja piirrä kuvaaja yksiköineen."
+            "challenge": "Kalibroi anturi, kerää mittaussarja ja piirrä kuvaaja yksikköineen."
           },
           "output": "Anturin lukemat sarjaplotterissa ja oma laite, joka reagoi anturiin.",
-          "output_plus": "Kalibroitu mittaussarja ja kuvaaja yksiköineen.",
+          "output_plus": "Kalibroitu mittaussarja ja kuvaaja yksikköineen.",
           "guides": [
             "ahjo-sarjaplotteri",
             "fy6-4",
@@ -955,7 +955,7 @@
           "ratkaisujen kokeilu ja kehittäminen",
           "työn dokumentointi ja oman oppimisen arviointi"
         ],
-        "note": "Tekninen näyttävyys tai laitteen onnistuminen ei yksin ratkaise arviota. Myös epäonnistunut kokeilu voi osoittaa erinomaista osaamista, kun suunnittelu, testaus ja päätökset on perusteltu. Arviointi on luonnos, ja painotuksista päättää opettaja.", "criteria": {"caption": "Mitä hyvä osaaminen näyttää", "head": ["Kriteeri", "Taso hyvä", "Näyttö"], "rows": [["Turvallinen työskentely", "Irrotat virran ennen kytkentämuutosta, testaat robotin ensin pyörät ilmassa ja palautat paristot.", "Opettajan havainto, ajokortin kohdat 1–5"], ["Mittatarkka valmistus", "Mittaat työntömitalla, ilmoitat mitan yksiköineen ja vertaat sitä malliin.", "Tuntien 4 ja 6 mittaukset"], ["Sähkö ja mittaaminen", "Kytket mittarin oikein ilman apua ja selität sarjaan- ja rinnankytkennän eron.", "Tunnin 8 mittaukset, suullinen kysymys"], ["Ohjelmointi", "Muutat valmista ohjelmaa ja kerrot, mitä muutos teki.", "Tuntien 9–11 ohjelmat"], ["Kokeilu ja kehittäminen", "Ennustat, testaat, teet yhden perustellun muutoksen ja testaat uudelleen.", "Miniprojektin kehityskierros"], ["Dokumentointi", "Teet joka tunnilta päivätyn merkinnän: tavoite, päätös ja seuraava askel.", "Projektipäiväkirja"]]}
+        "note": "Tekninen näyttävyys tai laitteen onnistuminen ei yksin ratkaise arviota. Myös epäonnistunut kokeilu voi osoittaa erinomaista osaamista, kun suunnittelu, testaus ja päätökset on perusteltu. Arviointi on luonnos, ja painotuksista päättää opettaja.", "criteria": {"caption": "Mitä hyvä osaaminen näyttää", "head": ["Kriteeri", "Taso hyvä", "Näyttö"], "rows": [["Turvallinen työskentely", "Irrotat virran ennen kytkentämuutosta, testaat robotin ensin pyörät ilmassa ja palautat paristot.", "Opettajan havainto, ajokortin kohdat 1–5"], ["Mittatarkka valmistus", "Mittaat työntömitalla, ilmoitat mitan yksikköineen ja vertaat sitä malliin.", "Tuntien 4 ja 6 mittaukset"], ["Sähkö ja mittaaminen", "Kytket mittarin oikein ilman apua ja selität sarjaan- ja rinnankytkennän eron.", "Tunnin 8 mittaukset, suullinen kysymys"], ["Ohjelmointi", "Muutat valmista ohjelmaa ja kerrot, mitä muutos teki.", "Tuntien 9–11 ohjelmat"], ["Kokeilu ja kehittäminen", "Ennustat, testaat, teet yhden perustellun muutoksen ja testaat uudelleen.", "Miniprojektin kehityskierros"], ["Dokumentointi", "Teet joka tunnilta päivätyn merkinnän: tavoite, päätös ja seuraava askel.", "Projektipäiväkirja"]]}
       }
     },
     {
@@ -3605,7 +3605,7 @@
         "Toista mittaus lisämassalla tai toisella lentotavalla.",
         "Laske keskimääräinen teho ja vertaa tuloksia."
       ],
-      "success": "Leijunta-aika on mitattu vähintään kahdella asetuksella täydestä akusta varoitukseen, ja keskimääräinen teho on laskettu yksiköineen.",
+      "success": "Leijunta-aika on mitattu vähintään kahdella asetuksella täydestä akusta varoitukseen, ja keskimääräinen teho on laskettu yksikköineen.",
       "next": "Lentoajan kuvaaja lisämassan funktiona. Vertailu toiseen droneen.",
       "safety": "Lento lopetetaan heti akun varoitukseen. Akkuja ei ladata heti lennon jälkeen eikä ilman valvontaa. Lisäpaino kiinnitetään niin, ettei se voi irrota tai osua potkureihin.",
       "level": 2,
@@ -3745,7 +3745,7 @@
         "paperi ja kynät tai taulukkolaskentaohjelma"
       ],
       "levels": {
-        "try": "Kokoa luokan paristomittaukset yhteen taulukkoon yksiköineen.",
+        "try": "Kokoa luokan paristomittaukset yhteen taulukkoon yksikköineen.",
         "modify": "Tee tuloksista juliste, jossa kuva kertoo tuloksen ilman pitkää tekstiä.",
         "challenge": "Laske keskiarvo ja vaihteluväli ja merkitse ne julisteeseen."
       }

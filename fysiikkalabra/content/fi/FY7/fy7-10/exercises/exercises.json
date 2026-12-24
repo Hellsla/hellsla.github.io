@@ -6,7 +6,10 @@
       "text": "Valo etenee etanolissa nopeudella $2{,}20 \\cdot 10^{8}\\,\\text{m/s}$. Kuinka suuri on etanolin taitekerroin? Valon nopeus tyhjiössä on $3{,}00 \\cdot 10^{8}\\,\\text{m/s}$.",
       "answer": 1.3636,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.7333, "feedback": "Tarkista tuloksen suuruus. Valo etenee aineessa hitaammin kuin tyhjiössä, ja aineen taitekerroin on vähintään 1."}
+      ]
     },
     {
       "id": "fy7-10-L1-02",
@@ -14,7 +17,10 @@
       "text": "Timantin taitekerroin on $2{,}42$. Kuinka suurella nopeudella valo etenee timantissa? Anna vastaus muodossa $\\ldots \\cdot 10^{8}\\,\\text{m/s}$ eli kirjoita vastaukseksi kerroin.",
       "answer": 1.2397,
       "unit": "· 10⁸ m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.26, "feedback": "Kerroit taitekertoimella. Kulkeeko valo aineessa nopeammin vai hitaammin kuin tyhjiössä?"}
+      ]
     },
     {
       "id": "fy7-10-L1-03",
@@ -22,7 +28,11 @@
       "text": "Valonsäde osuu tasopeiliin. Tulevan ja heijastuneen säteen välinen kulma on $76^\\circ$. Kuinka suuri on tulokulma?",
       "answer": 38.0,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 76, "feedback": "Tämä on säteiden välinen kulma. Mistä viivasta tulokulma mitataan, ja miten heijastuskulma liittyy siihen?"},
+        {"value": 52, "feedback": "Käytit kulmaa, joka on mitattu pinnasta. Taittumis- ja heijastuslaissa kulmat mitataan pinnan normaalista."}
+      ]
     },
     {
       "id": "fy7-10-L1-04",
@@ -31,7 +41,11 @@
       "text": "Valonsäde tulee ilmasta ikkunalasiin tulokulmassa $60{,}0^\\circ$. Ilman taitekerroin on $1{,}00$ ja lasin $1{,}52$. Kuinka suuri on taitekulma?",
       "answer": 34.733,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 39.47, "feedback": "Laskit taitekertoimella suoraan kulmista. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."},
+        {"value": 19.2, "feedback": "Käytit kulmaa, joka on mitattu pinnasta. Taittumis- ja heijastuslaissa kulmat mitataan pinnan normaalista."}
+      ]
     },
     {
       "id": "fy7-10-L1-05",
@@ -39,7 +53,11 @@
       "text": "Altaan pohjassa olevasta lampusta lähtevä säde osuu vedenpintaan tulokulmassa $40{,}0^\\circ$ ja jatkaa ilmaan. Veden taitekerroin on $1{,}33$ ja ilman $1{,}00$. Kuinka suuri on taitekulma ilmassa?",
       "answer": 58.7495,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 28.9, "feedback": "Taitekerroin on suhteessa väärin päin. Tarkista, kumpi aine on optisesti tiheämpää ja kääntyykö säde normaaliin päin vai siitä poispäin."},
+        {"value": 53.2, "feedback": "Laskit taitekertoimella suoraan kulmista. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
+      ]
     },
     {
       "id": "fy7-10-L1-06",
@@ -59,7 +77,7 @@
         },
         {
           "text": "Säde jatkaa suoraan samaan suuntaan, koska valon taajuus ei muutu rajapinnassa.",
-          "feedback": "Taajuus todella pysyy samana, mutta suunta muuttuu, koska nopeus ja aallonpituus muuttuvat. Vinosti rajapintaan tuleva valo taittuu aina, kun aineiden taitekertoimet ovat eri suuret."
+          "feedback": "Taajuus todella pysyy samana, mutta suunta muuttuu, koska nopeus ja aallonpituus muuttuvat. Ilmasta lasiin vinosti tuleva valo taittuu aina."
         },
         {
           "text": "Säde taittuu kohti normaalia, koska valo etenee lasissa hitaammin kuin ilmassa.",
@@ -81,7 +99,10 @@
       ],
       "answer": 416.4474,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 962.2, "feedback": "Kerroit taitekertoimella. Taajuus ei muutu rajapinnassa, mutta nopeus pienenee: miten aallonpituuden käy?"}
+      ]
     },
     {
       "id": "fy7-10-L1-08",
@@ -92,7 +113,10 @@
       ],
       "answer": 25.4996,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 28.1, "feedback": "Laskit taitekertoimella suoraan kulmista. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
+      ]
     },
     {
       "id": "fy7-10-L1-09",
@@ -104,7 +128,10 @@
       "tolerance": 0.02,
       "hints": [
         "Arvo löytyy MAFY-taulukon taulukosta *Taitekertoimia*."
-      ]
+      ],
+        "mistakes": [
+          {"value": 39.01, "feedback": "Laskit taitekertoimella suoraan kulmista. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
+        ]
     }
   ],
   "level2": [
@@ -114,7 +141,11 @@
       "text": "Laserin säde osuu ilmasta lasilevyn pintaan niin, että säteen ja pinnan välinen kulma on $25{,}0^\\circ$. Lasin taitekerroin on $1{,}52$ ja ilman $1{,}00$. Kuinka suuri on taitekulma lasissa normaalista mitattuna?",
       "answer": 36.6022,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 16.14, "feedback": "Käytit kulmaa, joka on mitattu pinnasta. Taittumis- ja heijastuslaissa kulmat mitataan pinnan normaalista."},
+        {"value": 53.4, "feedback": "Ilmoitit kulman pinnasta mitattuna. Tehtävä kysyy kulmaa normaaliin nähden."}
+      ]
     },
     {
       "id": "fy7-10-L2-02",
@@ -123,7 +154,10 @@
       "text": "Opiskelija suuntaa laserin säteen ilmasta muovikappaleeseen. Tulokulma on $40{,}0^\\circ$ ja taitekulma $25{,}4^\\circ$. Ilman taitekerroin on $1{,}00$. Kuinka suurella nopeudella valo etenee muovissa? Anna vastaus muodossa $\\ldots \\cdot 10^{8}\\,\\text{m/s}$ eli kirjoita vastaukseksi kerroin.",
       "answer": 2.0019,
       "unit": "· 10⁸ m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.499, "feedback": "Tämä on muovin taitekerroin. Kysytään valon nopeutta muovissa."}
+      ]
     },
     {
       "id": "fy7-10-L2-03",
@@ -131,7 +165,10 @@
       "text": "Valo kulkee kohtisuoraan $2{,}0\\,\\text{cm}$ paksun ikkunalasin läpi. Lasin taitekerroin on $1{,}52$. Kuinka paljon kauemmin valolta kuluu lasin läpi kulkemiseen kuin saman matkan kulkemiseen ilmassa? Ilmassa valon nopeudeksi voi olettaa $3{,}00 \\cdot 10^{8}\\,\\text{m/s}$. Anna vastaus pikosekunteina, $1\\,\\text{ps} = 10^{-12}\\,\\text{s}$.",
       "answer": 34.6667,
       "unit": "ps",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 101.3, "feedback": "Tämä on koko kulkuaika lasissa. Kysytään, kuinka paljon kauemmin kuin ilmassa."}
+      ]
     },
     {
       "id": "fy7-10-L2-04",
@@ -140,7 +177,10 @@
       "figure": "fy7-10/protractor",
       "answer": 1.5321,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.6527, "feedback": "Tarkista tuloksen suuruus. Valo etenee aineessa hitaammin kuin tyhjiössä, ja aineen taitekerroin on vähintään 1."}
+      ]
     },
     {
       "id": "fy7-10-L2-05",
@@ -190,7 +230,10 @@
             "38.5"
           ]
         ]
-      }
+      },
+            "mistakes": [
+              {"value": 0.6673, "feedback": "Tarkista tuloksen suuruus. Valo etenee aineessa hitaammin kuin tyhjiössä, ja aineen taitekerroin on vähintään 1."}
+            ]
     },
     {
       "id": "fy7-10-L2-06",
@@ -201,7 +244,10 @@
       ],
       "answer": 35.1678,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 37.59, "feedback": "Tämä on tehtävässä annettu virheellinen ratkaisu. Mitkä suureet taittumislaissa ovat verrannollisia?"}
+      ]
     },
     {
       "id": "fy7-10-L2-07",
@@ -212,7 +258,10 @@
       ],
       "answer": 0.0379,
       "unit": "",
-      "tolerance": 0.03
+      "tolerance": 0.06,
+      "mistakes": [
+        {"value": 0.07575, "feedback": "Tämä on suurimman ja pienimmän arvon koko erotus. Miten tehtävä pyytää arvioimaan epävarmuuden?"}
+      ]
     },
     {
       "id": "fy7-10-L2-08",
@@ -256,7 +305,7 @@
       "figure": "fy7-10/fit",
       "answer": 22.48145,
       "unit": "°",
-      "tolerance": 0.03
+      "tolerance": 0.04
     }
   ],
   "level3": [
@@ -266,7 +315,10 @@
       "text": "Kaksi tasopeiliä on kohtisuorassa toisiaan vastaan. Valonsäde osuu ensimmäiseen peiliin tulokulmassa $30{,}0^\\circ$, heijastuu ja osuu sitten toiseen peiliin. Kuinka suuri on tulokulma toisessa peilissä? Säde kulkee peilien normaalien tasossa.",
       "answer": 60.0,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 30, "feedback": "Toisen peilin normaali on eri suuntaan kuin ensimmäisen. Piirrä säde ja molemmat normaalit."}
+      ]
     },
     {
       "id": "fy7-10-L3-02",
@@ -274,7 +326,10 @@
       "text": "Uima-altaan pohjassa on lamppu $2{,}0\\,\\text{m}$:n syvyydellä. Lampusta lähtevä säde osuu vedenpintaan kohdassa, joka on vaakasuunnassa $1{,}5\\,\\text{m}$:n päässä lampun kohdalta, ja jatkuu ilmaan. Veden taitekerroin on $1{,}33$ ja ilman $1{,}00$. Kuinka suuren kulman säde muodostaa ilmassa pinnan normaalin kanssa?",
       "answer": 52.9395,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 36.87, "feedback": "Tämä on säteen kulma vedessä. Mitä säteelle tapahtuu pinnassa?"}
+      ]
     },
     {
       "id": "fy7-10-L3-03",
@@ -282,7 +337,10 @@
       "text": "Valo etenee aineessa A nopeudella $2{,}25 \\cdot 10^{8}\\,\\text{m/s}$ ja aineessa B nopeudella $1{,}97 \\cdot 10^{8}\\,\\text{m/s}$. Valonsäde tulee aineesta A aineeseen B tulokulmassa $40{,}0^\\circ$. Kuinka suuri on taitekulma?",
       "answer": 34.2494,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 47.24, "feedback": "Nopeudet ovat taittumislaissa väärin päin. Taittuuko hidastuva säde normaaliin päin vai siitä poispäin?"}
+      ]
     },
     {
       "id": "fy7-10-L3-04",
@@ -332,7 +390,11 @@
       ],
       "answer": 19.4742,
       "unit": "mm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15.64, "feedback": "Säde siirtyy sivusuunnassa myös lasilevyssä."},
+        {"value": 37.13, "feedback": "Säde taittuu rajapinnoissa. Käytä kummassakin kerroksessa sen omaa kulmaa."}
+      ]
     }
   ]
 }

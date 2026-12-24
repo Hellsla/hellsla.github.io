@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c3d73802b5798866
+CONTENT-HASH: 13f7ceb1e3bd9142
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- exercises.json:349 and :420 — "Tämä on huippuarvo tai käyttää sitä sellaisenaan. Kysytty suure lasketaan tehollisarvoista." is hedged and hard to parse — "Käytit huippuarvoa. Keskimääräinen teho lasketaan tehollisarvoista."
 
 ## Checked
-- Diff adds the unit to the Järkevyys sentence of fy7-7-L2-01 ($1200\,\text{r/min}$); the task text says "1200 kierrosta minuutissa", so the unit is correct and the 60-fold remark (r/min read as Hz) is now unambiguous.
-- Answer and calculation chain unchanged.
-- Language checked: fi. Hash c3d73802b5798866 at start and end.
+- Delta: the new mistake values each match a recognisable error (2π, peak/rms swapped, r/min as Hz, inverted ratio, lower-frequency power).
+- Each feedback names or prompts the error without giving the answer.
+- L2-08 feedback (0.5 mV) covers both routes to that value (one turn, or the slow push).
+- Dynamo principle now argues from unchanging flux and a rotating magnet; readable and follows from the lesson.
+- Language checked: fi.

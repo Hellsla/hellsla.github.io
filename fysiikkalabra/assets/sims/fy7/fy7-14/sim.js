@@ -34,8 +34,8 @@ new p5((p) => {
     const S = SIT[t], norm = t === 'saippua' ? R(550 / (4 * S.n), 550, S.n, S.ns) : R(0, 550, S.n, S.ns);
     return spectral((l) => R(d, l, S.n, S.ns) / norm).map((v, i) => Math.round(gam(Math.min(1, Math.max(0, v / WH[i])))));
   }
-  function lamColour(l) {                                    // the colour of monochromatic light, full brightness
-    const c = cmf(l), v = lin(...c).map((x) => Math.max(0, x)), m = Math.max(...v) || 1;
+  function lamColour(l) {                                    // the colour of monochromatic light, full brightness; above 680 nm the fit's normalised tail would turn orange
+    const c = cmf(Math.min(l, 680)), v = lin(...c).map((x) => Math.max(0, x)), m = Math.max(...v) || 1;
     return v.map((x) => Math.round(gam(x / m)));
   }
   function state() {

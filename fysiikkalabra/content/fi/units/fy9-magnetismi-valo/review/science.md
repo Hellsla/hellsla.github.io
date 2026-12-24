@@ -1,12 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: b02fc9a21bf511e4
+CONTENT-HASH: bed14f21a35598a1
+
+Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); kolmas delta 0b27a439 → 10354317; muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-- Ei estäviä. Edellisen kierroksen kohta (s16 d, 2. kriteeri) on korjattu ja vastaa nyt 1. kriteeriä ja mallivastausta.
+- Ei estäviä.
 
 ## Polish
-- `solutions.md` s16 d: testaus vertaa vain ehjään putkeen, mutta 4. kriteeri vaatii myös muoviputken ajan. Lisää muoviputki mallivastaukseen.
-- `inquiry.json` putki-ennuste, 3. vaihtoehto: palaute voisi sanoa, että vastusvoima voi olla painon suuruinen, mutta silloin nopeus on vakio eikä nolla (sovella s16 b).
+- Ei huomautettavaa.
 
 ## Checked
-Delta: putki-ennuste (myös 6591e86b0b: tasan yksi oikea vaihtoehto, 3. vaihtoehto fysikaalisesti väärä ja sen palaute oikein), aineisto kolmella putkella (18,7 mW; 35 mW; 0,15 mJ; 118 mJ), s16 b (0,147/2,2 = 6,6 % ≈ 7 %), s16 d, teacher.md. Raollinen rengas (selitystehtävä) on eri tapaus ja oikein.
+- Generaattori (M5), kuva katsottu: akseli on kelan tasossa ja kohtisuorassa paperiin menevää kenttää vastaan, joten vuo Φ = BA cos ωt muuttuu ja u₀ = NAB · 2πf pätee. ω-nuoli kiertää akselin ympäri. Vaihtoteksti vastaa kuvaa.
+- Poistetut virhearvot: siipi 0,4066 V (4,0 %) ja Sirius 9652 (2,8 %) jäivät ”Lähellä”-rajaan. Vihjeet ja ratkaisu käsittelevät pystykomponentin; Siriuksessa kysytään yksikössä K. Jäljelle jäänyt virhearvo on kummassakin oikea.
+- s3 c: 1,268 ± 4 % = 1,217–1,319, joten väli 1,22–1,31 mahtuu kokonaan rajoihin.
+- s5 b: vihje osoittaa hilaa koskevaan johtopäätökseen, kuten kriteeri ja mallivastaus.
+- s7 a: kehän pituus on nyt l kaikkialla, kuten kaavassa Nl/t; 11 245 · 26 659 m/s = 0,99996c.
+- s16 d: mallivastaus vertaa ehjään putkeen ja muoviputkeen, kuten kriteeri vaatii.
+- Kolmas delta, tiivis tunnistuskaavio: generaattorin akseli on kelan tasossa ja kohtisuorassa paperiin menevää kenttää vastaan, joten vuo Φ = BA cos ωt muuttuu ja u₀ = NAB · 2πf pätee. ω-nuoli on litteä ellipsi akselin ympäri: etupuoli ylittää akselin, kärki on takapuolella, yksi yhtenäinen pyörimissuunta. Voimien suunnat (v × B, kenttä paperiin) ylös ja ympyrän keskipisteeseen, taittuminen, rajakulma ja rakoväli d ovat oikein. Kaikissa kolmessa asettelussa on samat tunnukset, kaavat ja vaihtoteksti (”vieressä” / ”Beside”), ja muu teoriasivu on ennallaan.
+- Neljäs delta: generaattorikuvakkeen ω siirtyi (x 50 → 57) suoraan pyörimisnuolen yläpuolelle kaikissa kolmessa asettelussa. Se kuuluu selvästi nuolelle eikä koske B:hen; akseli, nuoli, kaava ja vaihtoteksti ovat ennallaan.

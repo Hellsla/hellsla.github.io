@@ -116,13 +116,13 @@ The eddy currents convert this energy into internal energy of the brake and the 
 **Conversions:** $F = 60\,\text{kN} = 60 \cdot 1000\,\text{N} = 60\,000\,\text{N}$ and $v = 250\,\text{km/h} = 250 \cdot \dfrac{1000\,\text{m}}{3600\,\text{s}} = 69.44\,\text{m/s}$. Finally $1\,\text{MW} = 10^{6}\,\text{W}$.
 **Substitution:** $P = 60\,000\,\text{N} \cdot 69.44\,\text{m/s} = 4\,166\,667\,\text{W} = 4.1667\,\text{MW}$
 **Answer:** $4.2\,\text{MW}$, two significant figures like the force $60\,\text{kN}$.
-**Reasonableness:** The power is large, the equivalent of hundreds of electric heaters, which suits the brake of a heavy train at high speed. As the speed of the train decreases, the power decreases too, because it is proportional to the speed, and the force of an eddy-current brake becomes smaller as well.
+**Reasonableness:** The power is large, the equivalent of hundreds of electric sauna heaters, which suits the brake of a heavy train at high speed. As the speed of the train decreases, the power decreases too: $P = F v$.
 
 ## fy7-6-L2-05
 **Given:** mass of the magnet $m = 20\,\text{g}$, length of the tube $h = 1.00\,\text{m}$, five falling times of the thick-walled tube in the table, mean of the thin-walled tube $4.0\,\text{s}$, $g = 9.81\,\text{m/s}^2$ (example data)
 **Find:** the power $P$ at which the internal energy of the thick-walled tube increases, in milliwatts, and which tube brakes more strongly
 **Principle:** The best estimate of a series of measurements is the mean. The speed is almost steady, so it is obtained from the distance and the time, and the braking force equals the weight. Potential energy is converted through the eddy currents into internal energy at the power $P = F v$.
-**Formula:** $$\begin{aligned} t_{\text{AVG}} &= \frac{\text{SUM}}{5} \\ v &= \frac{h}{t_{\text{AVG}}} \\ \Sigma F &= 0 \\ F &= m g \\ P &= F v \\ &= m g v \end{aligned}$$
+**Formula:** $$\begin{aligned} t_{\text{avg}} &= \frac{\text{sum}}{5} \\ v &= \frac{h}{t_{\text{avg}}} \\ \Sigma F &= 0 \\ F &= m g \\ P &= F v \\ &= m g v \end{aligned}$$
 **Conversions:** $m = 20\,\text{g} = 20 \cdot 0.001\,\text{kg} = 0.020\,\text{kg}$. Finally $1\,\text{W} = 1000\,\text{mW}$.
 **Substitution:** The sum of the times is $36.6\,\text{s}$, so $t_{\text{avg}} = \dfrac{36.6\,\text{s}}{5} = 7.32\,\text{s}$ and $v = \dfrac{1.00\,\text{m}}{7.32\,\text{s}} = 0.1366\,\text{m/s}$. The power is $$\begin{aligned} P &= 0.020\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\ &\cdot 0.1366\,\text{m/s} \\ &= 0.02680\,\text{W} \\ &= 26.80\,\text{mW} \end{aligned}$$
 **Answer:** $27\,\text{mW}$, two significant figures like the mass $20\,\text{g}$. Part a): $t_{\text{avg}} = 7.32\,\text{s}$ and the average speed $0.14\,\text{m/s}$. Part b): $27\,\text{mW}$.
@@ -149,21 +149,21 @@ The magnet would gain kinetic energy and the ring electrical energy without anyt
 **Given:** number of turns $N = 300$, four measurements $(\Delta t, e)$: $(0.40\,\text{s}, 0.27\,\text{V})$, $(0.25\,\text{s}, 0.41\,\text{V})$, $(0.20\,\text{s}, 0.53\,\text{V})$ and $(0.10\,\text{s}, 1.02\,\text{V})$ (example data)
 **Find:** the change in magnetic flux $\Delta\Phi$ in milliwebers
 **Principle:** By the law of induction the average induced voltage satisfies $e = N \Delta\Phi : \Delta t$, so the product $e \cdot \Delta t = N \Delta\Phi$ is the same in every push, because the number of turns and the change in flux do not change. Because of the random variation of the measurements, the mean of the products gives the best estimate.
-**Formula:** $$\begin{aligned} e &= N \frac{\Delta\Phi}{\Delta t} \\ e \cdot \Delta t &= N \Delta\Phi \\ \Delta\Phi &= \frac{e \cdot \Delta t}{N} \\ &= \frac{(e \cdot \Delta t)_{\text{AVG}}}{N} \end{aligned}$$
+**Formula:** $$\begin{aligned} e &= N \frac{\Delta\Phi}{\Delta t} \\ e \cdot \Delta t &= N \Delta\Phi \\ \Delta\Phi &= \frac{e \cdot \Delta t}{N} \\ &= \frac{(e \cdot \Delta t)_{\text{avg}}}{N} \end{aligned}$$
 **Conversions:** Finally $1\,\text{Wb} = 1000\,\text{mWb}$. The unit $1\,\text{V} \cdot \text{s} = 1\,\text{Wb}$.
 **Substitution:** The products are $0.40\,\text{s} \cdot 0.27\,\text{V} = 0.108\,\text{Wb}$, $0.25\,\text{s} \cdot 0.41\,\text{V} = 0.1025\,\text{Wb}$, $0.20\,\text{s} \cdot 0.53\,\text{V} = 0.106\,\text{Wb}$ and $0.10\,\text{s} \cdot 1.02\,\text{V} = 0.102\,\text{Wb}$. The sum is $0.4185\,\text{Wb}$, so the mean is $0.10463\,\text{Wb}$ and $\Delta\Phi = \dfrac{0.10463\,\text{Wb}}{300} = 3.488 \cdot 10^{-4}\,\text{Wb} = 0.3488\,\text{mWb}$
 **Answer:** $0.35\,\text{mWb}$, two significant figures like the voltages. Part c): the product $e \cdot \Delta t$ is almost the same at all speeds, so $e = \dfrac{N \Delta\Phi}{\Delta t}$, that is, the voltage is inversely proportional to the time.
-**Reasonableness:** The product $e \cdot \Delta t$ is about $0.10\,\text{Wb}$ in every measurement (between $0.102\ldots0.108\,\text{Wb}$), although the time $\Delta t$ changes by a factor of four ($0.40\,\text{s}$ and $0.10\,\text{s}$) and the voltage increases correspondingly by about a factor of four ($0.27\,\text{V}$ and $1.02\,\text{V}$).
+**Reasonableness:** The product $e \cdot \Delta t$ is about $0.10\,\text{Wb}$ in every measurement (between $0.102\ldots0.108\,\text{Wb}$), although the time $\Delta t$ shortens to a quarter (from $0.40\,\text{s}$ to $0.10\,\text{s}$) and the voltage increases correspondingly by about a factor of four ($0.27\,\text{V}$ and $1.02\,\text{V}$).
 
 When the product is constant, $e = \dfrac{\text{constant}}{\Delta t}$, so the voltage is inversely proportional to the time. A faster push thus induces a greater voltage.
 
 ## fy7-6-L3-01
-**Given:** mass of the magnet $m = 20\,\text{g}$, length of the tube $h = 1.00\,\text{m}$, number of drops $n = 50$, speed at the end $v = 0.15\,\text{m/s}$, mass of the tube $m_\text{p} = 0.35\,\text{kg}$, specific heat capacity of copper $c = 385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $g = 9.81\,\text{m/s}^2$
+**Given:** mass of the magnet $m = 20\,\text{g}$, length of the tube $h = 1.00\,\text{m}$, number of drops $n = 50$, speed at the end $v = 0.15\,\text{m/s}$, mass of the tube $m_\text{tube} = 0.35\,\text{kg}$, specific heat capacity of copper $c = 385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $g = 9.81\,\text{m/s}^2$
 **Find:** the rise in temperature $\Delta T$ of the tube in kelvins
 **Principle:** Energy is conserved. In each drop, the part of the decrease in the potential energy of the magnet that does not remain as kinetic energy is converted through the eddy currents into internal energy of the tube.
 
 No heat is transferred to the surroundings, so all this energy raises the temperature of the tube, and the state of the copper does not change.
-**Formula:** $$\begin{aligned} m g h &= \frac{m v^2}{2} + Q_1 \\ Q &= n Q_1 \\ Q &= c m_\text{p} \Delta T \\ \Delta T &= \frac{Q}{c m_\text{p}} \\ &= \frac{n \left(m g h - \frac{m v^2}{2}\right)}{c m_\text{p}} \end{aligned}$$
+**Formula:** $$\begin{aligned} m g h &= \frac{m v^2}{2} + Q_1 \\ Q &= n Q_1 \\ Q &= c m_\text{tube} \Delta T \\ \Delta T &= \frac{Q}{c m_\text{tube}} \\ &= \frac{n \left(m g h - \frac{m v^2}{2}\right)}{c m_\text{tube}} \end{aligned}$$
 **Conversions:** $m = 20\,\text{g} = 20 \cdot 0.001\,\text{kg} = 0.020\,\text{kg}$
 **Substitution:** $$\begin{aligned} &m g h - \tfrac{1}{2} m v^2 \\ &= 0.020\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\ &\cdot 1.00\,\text{m} \\ &- \tfrac{1}{2} \cdot 0.020\,\text{kg} \cdot (0.15\,\text{m/s})^2 \\ &= 0.19620\,\text{J} - 0.000225\,\text{J} \\ &= 0.195975\,\text{J} \end{aligned}$$, so $Q = 50 \cdot 0.195975\,\text{J} = 9.79875\,\text{J}$ and $\Delta T = \dfrac{9.79875\,\text{J}}{385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.35\,\text{kg}} = 0.07272\,\text{K}$
 **Answer:** $0.073\,\text{K}$, two significant figures like the mass of the tube $0.35\,\text{kg}$ and the mass of the magnet $20\,\text{g}$.
@@ -199,7 +199,7 @@ The field exerts a force $F = I l B$ on a current-carrying conductor (chapter *F
 
 At every moment, by Newton's second law, $m a = m g - k v$. At the terminal speed the kinetic energy does not change, so the decrease in potential energy is converted entirely into internal energy through the eddy currents.
 **Reading the graph:** From the drawn $(t, v)$ graph we read: the last three speeds are $0.73\,\text{m/s}$, $0.75\,\text{m/s}$ and $0.74\,\text{m/s}$, and at the moment $0.10\,\text{s}$ the speed is $0.54\,\text{m/s}$.
-**Formula:** $$\begin{aligned} v_\text{t} &= \frac{\text{SUM}}{3} \\ \Sigma F &= 0 \text{ at terminal speed} \\ m g - k v_\text{t} &= 0 \\ k &= \frac{m g}{v_\text{t}} \\ m a &= m g - k v \\ a &= g - \frac{k v}{m} \\ P &= F v_\text{t} = m g v_\text{t} \end{aligned}$$
+**Formula:** $$\begin{aligned} v_\text{t} &= \frac{\text{sum}}{3} \\ \Sigma F &= 0 \text{ at terminal speed} \\ m g - k v_\text{t} &= 0 \\ k &= \frac{m g}{v_\text{t}} \\ m a &= m g - k v \\ a &= g - \frac{k v}{m} \\ P &= F v_\text{t} = m g v_\text{t} \end{aligned}$$
 **Conversions:** $m = 50\,\text{g} = 50 \cdot 0.001\,\text{kg} = 0.050\,\text{kg}$
 **Substitution:** The sum of the speeds is $2.22\,\text{m/s}$, so $v_\text{t} = \dfrac{2.22\,\text{m/s}}{3} = 0.74\,\text{m/s}$. The force is $F = m g = 0.4905\,\text{N}$ and $k = \dfrac{0.4905\,\text{N}}{0.74\,\text{m/s}} = 0.6628\,\tfrac{\text{N}\cdot\text{s}}{\text{m}}$. The acceleration is $$\begin{aligned} a &= 9.81\,\text{m/s}^2 \\ &- \dfrac{0.6628\,\tfrac{\text{N}\cdot\text{s}}{\text{m}} \cdot 0.54\,\text{m/s}}{0.050\,\text{kg}} \\ &= 9.81\,\text{m/s}^2 - 7.158\,\text{m/s}^2 \\ &= 2.652\,\text{m/s}^2 \end{aligned}$$ and the power $P = 0.4905\,\text{N} \cdot 0.74\,\text{m/s} = 0.3630\,\text{W}$
 **Answer:** $2.7\,\text{m/s}^2$, two significant figures like the speeds. In addition $v_\text{t} = 0.74\,\text{m/s}$, $F = 0.49\,\text{N}$, $k \approx 0.66\,\tfrac{\text{N}\cdot\text{s}}{\text{m}}$ and $P = 0.36\,\text{W}$.
@@ -214,7 +214,7 @@ So the results agree. At the start $a = g = 9.81\,\text{m/s}^2$ and at the termi
 
 The thickness of the sheet limits the size of the current loop: in a thin sheet the area of the loop is small, so the change in flux and the induced voltage are small.
 
-When the resistance stays the same, the power grows as the square of the voltage, so a thin sheet reduces the loss a lot.
+The volume of the core and the resistivity of iron stay the same, so the power is proportional to the square of the electric field induced in a sheet. The field is proportional to the thickness of the sheet, so the power is proportional to the square of the thickness. A thin sheet therefore reduces the loss a lot.
 **Formula:** $P = k d^2$, so $k = \dfrac{P}{d^2}$
 **Conversions:** Not needed: $k$ is obtained in the unit $\tfrac{\text{W}}{\text{mm}^2}$.
 **Substitution:** The ratios are $\dfrac{1.21}{1.00^2} = 1.21$, $\dfrac{0.76}{0.80^2} = 1.19$, $\dfrac{0.31}{0.50^2} = 1.24$ and $\dfrac{0.073}{0.25^2} = 1.17$ in the unit $\tfrac{\text{W}}{\text{mm}^2}$. The sum is $4.805\,\tfrac{\text{W}}{\text{mm}^2}$, so $k = 1.201\,\tfrac{\text{W}}{\text{mm}^2}$ and $P = 1.201\,\tfrac{\text{W}}{\text{mm}^2} \cdot (0.35\,\text{mm})^2 = 0.147\,\text{W}$

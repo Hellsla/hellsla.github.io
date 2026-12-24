@@ -21,7 +21,7 @@
 ## fy6-7-L1-03
 **Given:** rated power $P = 1200\,\text{W}$, voltage $U = 230\,\text{V}$
 **Find:** the current $I$ in amperes
-**Principle:** Electric power is voltage times current. The mains voltage $230\,\text{V}$ is the effective value of an alternating voltage, so the power of a heating device is calculated with it as with a direct voltage.
+**Principle:** Electric power is voltage times current. The mains voltage $230\,\text{V}$ is an alternating voltage, and the power of a heating device is calculated with it as with a direct voltage.
 **Formula:** $P = UI$, so $I = \dfrac{P}{U}$
 **Conversions:** Not needed: $1\,\text{W} : 1\,\text{V} = 1\,\text{A}$.
 **Substitution:** $I = \dfrac{1200\,\text{W}}{230\,\text{V}} = 5.217\,\text{A}$
@@ -128,7 +128,7 @@ The electrical energy becomes the internal energy of the resistor, which is tran
 The unit therefore belongs to the quantity that is power times time.
 **Model answer:** The kilowatt-hour measures energy, because it is power multiplied by the time of use: $1\,\text{kWh} = 1\,\text{kW} \cdot 1\,\text{h}$. Power is not the right answer, because power tells the rate and its unit, the kilowatt, does not have time as a factor.
 
-Current is not the right answer, because its unit is the ampere and an electricity bill charges for energy. Price is not the right answer, because the kilowatt-hour is a physical quantity, and a price is obtained only by multiplying the energy by a price.
+Current is not the right answer, because its unit is the ampere and an electricity bill charges for energy. Price is not the right answer, because the kilowatt-hour is a unit of energy, and a price is obtained only by multiplying the energy by a price.
 
 ## fy6-7-L1-07
 **Given:** power $P = 0.90\,\text{kW}$, time of use $15\,\text{min}$ a day, $30$ days, price $a = 18\,\text{c/kWh}$
@@ -193,7 +193,7 @@ c) $9.0\,\text{€}$.
 The slope of the line is the average power. The energy of a year is obtained by multiplying the average power found in the measurement by the number of hours in a year.
 **Reading the graph:** The points $(12\,\text{h}; 0.43\,\text{kWh})$, $(24\,\text{h}; 0.79\,\text{kWh})$, $(36\,\text{h}; 1.24\,\text{kWh})$ and $(48\,\text{h}; 1.64\,\text{kWh})$ lie on both sides of the line by a small random scatter.
 
-The line passes through the origin, because the reading was $0.00\,\text{kWh}$ at the moment $t = 0$. It passes by the point $(48\,\text{h}; 1.64\,\text{kWh})$, so the energy read from the line at $48\,\text{h}$ is $1.64\,\text{kWh}$.
+The line passes through the origin, because the reading was $0.00\,\text{kWh}$ at the moment $t = 0$. It passes through the point $(48\,\text{h}; 1.64\,\text{kWh})$, so the energy read from the line at $48\,\text{h}$ is $1.64\,\text{kWh}$.
 **Formula:** $P_\text{avg} = \dfrac{E}{t}$ and $E_\text{year} = P_\text{avg} t_\text{year}$
 **Conversions:** $t_\text{year} = 365 \cdot 24\,\text{h} = 8760\,\text{h}$
 **Substitution:** $P_\text{avg} = \dfrac{1.64\,\text{kWh}}{48\,\text{h}} = 0.03417\,\text{kW}$ and $E_\text{year} = 0.03417\,\text{kW} \cdot 8760\,\text{h} = 299.3\,\text{kWh}$

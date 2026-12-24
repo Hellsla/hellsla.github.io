@@ -99,11 +99,117 @@ def pendulum_pic():
     return f.svg()
 
 
+def spring_hang_pic():
+    """A spring hanging from a support: unloaded, and with a mass; the extension is marked Δl."""
+    m = module("fy5-9")
+    f = m.Fig("rutiini-jousivakio", 300, "Kuvaaja")
+    f.rect(140, 20, 240, 14, m.IRON, m.INK, 2)
+
+    def spring(x, y0, y1):
+        pts = [(x, y0), (x, y0 + 8)]
+        for i in range(12):
+            pts.append((x + (-12 if i % 2 == 0 else 12), y0 + 8 + (y1 - y0 - 16) * (i + 0.5) / 12))
+        pts += [(x, y1 - 8), (x, y1)]
+        f.path("M" + " L".join(f"{m.n(a)},{m.n(b)}" for a, b in pts), stroke=m.MUTED, w=2.5)
+
+    spring(190, 34, 160)
+    spring(330, 34, 220)
+    f.rect(304, 220, 52, 44, m.SAND_DARK, m.INK, 2.5, 4)
+    f.tex(330, 288, "m", "middle")
+    f.line(176, 160, 420, 160, m.MUTED, 1.5, "6 5")
+    f.line(344, 220, 420, 220, m.MUTED, 1.5, "6 5")
+    f.arrow(400, 190, 400, 163, m.INK, 2, 10)
+    f.arrow(400, 190, 400, 217, m.INK, 2, 10)
+    f.tex(432, 190, r"\Delta l", "middle")
+    return f.svg()
+
+
+def curve_pic():
+    """A horizontal road curve seen from above: a car on the arc, the radius r to the centre."""
+    m = module("fy5-9")
+    f = m.Fig("rutiini-kaarre", 250, "Kuvaaja")
+    cx, cy, r = 300, 235, 170
+    a0, a1 = math.radians(200), math.radians(340)
+    d = f"M{m.n(cx + r * math.cos(a0))},{m.n(cy + r * math.sin(a0))} A{r},{r} 0 0 1 {m.n(cx + r * math.cos(a1))},{m.n(cy + r * math.sin(a1))}"
+    f.path(d, stroke=m.ALUMINIUM, w=56)
+    a = math.radians(270)
+    x, y = cx + r * math.cos(a), cy + r * math.sin(a)
+    f.rect(x - 30, y - 16, 60, 32, m.COLD_LIGHT, m.COLD, 2.5, 8)
+    f.rect(x + 8, y - 12, 12, 24, m.WHITE, m.COLD, 1.5, 3)
+    f.circle(cx, cy, 4, m.INK)
+    b = math.radians(305)
+    f.line(cx, cy, cx + r * math.cos(b), cy + r * math.sin(b), m.INK, 2, "6 5")
+    f.tex(cx + 66, cy - 66, "r", "middle")
+    return f.svg()
+
+
+def interference_pic():
+    """Two sources and a point P, with the distances s1 and s2."""
+    m = module("fy5-9")
+    f = m.Fig("rutiini-interferenssi", 260, "Kuvaaja")
+    s1, s2, P = (130, 210), (270, 210), (450, 50)
+    for x, y in (s1, s2):
+        f.circle(x, y, 14, m.COLD_LIGHT, m.COLD, 2.5)
+    f.line(s1[0], s1[1], *P, m.INK, 2)
+    f.line(s2[0], s2[1], *P, m.INK, 2)
+    f.circle(*P, 5, m.INK)
+    f.tex(130, 246, r"S_1", "middle")
+    f.tex(270, 246, r"S_2", "middle")
+    f.tex(478, 44, "P", "middle")
+    f.tex(258, 108, r"s_1", "middle")
+    f.tex(386, 148, r"s_2", "middle")
+    return f.svg()
+
+
+def quake_pic():
+    """Ground surface: the epicentre (star), a seismometer station, the distance d and the waves."""
+    m = module("fy5-9")
+    f = m.Fig("rutiini-jarjistys", 200, "Kuvaaja")
+    f.rect(30, 60, 370, 112, m.SAND, m.SAND_DARK, 2)
+    x = 110
+    pts = []
+    for i in range(10):
+        r = 26 if i % 2 == 0 else 11
+        a = math.radians(-90 + i * 36)
+        pts.append((x + r * math.cos(a), 60 + r * math.sin(a)))
+    f.path("M" + " L".join(f"{m.n(a)},{m.n(b)}" for a, b in pts) + " Z", fill=m.HEAT, stroke=m.INK, w=2)
+    for r in (46, 70):
+        f.path(f"M{m.n(x - r)},60 A{r},{r} 0 0 0 {m.n(x + r)},60", stroke=m.MUTED, w=2)
+    f.rect(330, 30, 40, 30, m.ALUMINIUM, m.INK, 2, 4)
+    f.line(x, 190, 350, 190, m.INK, 2)
+    f.line(x, 180, x, 200, m.INK, 2)
+    f.line(350, 180, 350, 200, m.INK, 2)
+    f.tex(230, 178, "d", "middle")
+    return f.svg()
+
+
+def lever_pic():
+    """A bar turning round a pivot, a force at its end at the angle alpha to the bar."""
+    m = module("fy5-9")
+    f = m.Fig("rutiini-momentti", 260, "Kuvaaja")
+    px, py, x = 140, 180, 430
+    f.rect(px, py - 9, x - px, 18, m.ALUMINIUM, m.INK, 2, 6)
+    f.circle(px, py, 10, m.IRON, m.INK, 2)
+    a = math.radians(55)
+    tx, ty = x + 110 * math.cos(a), py - 110 * math.sin(a)
+    f.arrow(x, py, tx, ty, m.HOT, 4, 16)
+    f.line(x, py, x + 90, py, m.MUTED, 1.5, "6 5")
+    f.path(f"M{x + 40},{py} A40,40 0 0 0 {m.n(x + 40 * math.cos(a))},{m.n(py - 40 * math.sin(a))}", stroke=m.INK, w=1.5)
+    f.tex(x + 58, py - 22, r"\alpha", "middle")
+    f.tex(tx + 18, ty + 4, r"\overline{F}", "middle")
+    f.line(px, 226, x, 226, m.INK, 2)
+    f.line(px, 216, px, 236, m.INK, 2)
+    f.line(x, 216, x, 236, m.INK, 2)
+    f.tex((px + x) / 2, 208, "d", "middle")
+    return f.svg()
+
+
 # the words in these lesson figures are left out: the pictures are shared by all languages (the generator has one `kuva` per variant)
 NO_WORDS = {"nyppyla-huippu": ["nyppylän huippu"], "nyppyla-notko": ["notkon pohja"], "lankku": ["lankku"],
             "kaiku": ["geeli", "rasva", "lihas", "luu", "pulssi", "kaiut"]}
 # name: (svg, crop box as shares of the drawing (left, top, right, bottom))
-PICS = {"satelliitti": (satellite_pic, (0, 0, 1, 1)), "jousi": (spring_pic, (0, 0, 0.74, 1)), "heiluri": (pendulum_pic, (0, 0, 1, 1)),
+PICS = {"jousivakio": (spring_hang_pic, (0, 0, 1, 1)), "kaarre": (curve_pic, (0, 0, 1, 1)), "interferenssi": (interference_pic, (0, 0, 1, 1)),
+        "jarjistys": (quake_pic, (0, 0, 1, 1)), "momentti": (lever_pic, (0, 0, 1, 1)), "satelliitti": (satellite_pic, (0, 0, 1, 1)), "jousi": (spring_pic, (0, 0, 0.74, 1)), "heiluri": (pendulum_pic, (0, 0, 1, 1)),
         "lankku": (lambda: figure("fy5-2", "lankku"), (0, 0, 1, 1)),
         "nyppyla-huippu": (lambda: figure("fy5-4", "nyppyla"), (0, 0, 0.495, 0.37)),
         "nyppyla-notko": (lambda: figure("fy5-4", "nyppyla"), (0.505, 0, 1, 0.37)),

@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b3948e418133d401
+CONTENT-HASH: df02ac0f68c0463f
 
 ## Blocking
 None.
 
 ## Polish
-- The Taylor sentence now moves from two slits to "let very dim light bend around a needle" without saying why bands form. A half sentence would help, for example "the light passing on the two sides of the needle made bands".
+1. unit.md, aria-label of the figure sunbarrier still says 'the closest a proton with this energy could come'; the text now speaks of two protons sharing 1.35 keV. Replace with 'the closest two protons with this much kinetic energy between them could come'.
 
 ## Checked
-- Delta review (git diff f811d9ee HEAD of this unit only; earlier parts not re-judged).
-- The Taylor change keeps the step the student needs: very dim light, less than one photon at a time, and the bands still appear. It leads on to single electrons, and no task depends on a two-slit version of Taylor.
-- The worked example's new setting (electron diffraction) matches the comparison with atomic spacing. The later remark on electron microscopes still follows from the short wavelength. teacher.md agrees.
-- Capture: 390 px Investigate, part 1. Text and figure are legible.
+Delta review only (diff origin/main..HEAD of this unit since its previous PASS, not the whole unit). Table lead sentence and caveat, choice feedback, turn-back sentence, explanation of d, e+, nu and weak interaction, chapter title 'The energy of the Sun' against local-courses.json. No browser rendering: the Python here lacks the markdown and playwright modules.

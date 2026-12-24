@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5bf39d7196130bed
+CONTENT-HASH: 00f06bbfc53c567a
+
+Delta review of the merge of two reviewed branches (Finnish, English and plain Finnish); the rest is not re-judged.
 
 ## Blocking
-- Ei estäviä.
+None.
 
 ## Polish
-- Ei huomautettavaa.
+None.
 
 ## Checked
-Delta (fi, en, fi-easy): p-20, h = ek = 6,675 · 10⁻³⁴ J s (ero taulukkoarvoon 0,7 %), virhearvo 6,408. Malli eU_k ≈ hf on LEDille oikea, vakiotermi −0,117 V on pieni, ja jakson inquiry käyttää samaa mallia. Vastauksen yksikkö näkyy vastauskentässä.
-
-Delta 2026-12-23 (S1/F1). `git diff origin/main -- content` muuttaa tässä pankissa vain p-26:n vaihtoehdon "Noin 0,9 MeV" palautteen (fi). Vanha palaute käski jakaa energian nukleoneille; uusi käskee kertoa kasvun nukleonien lukumäärällä, mikä on oikein: E = A · Δ(E_B/A) = 240 · (8,5 − 7,6) MeV = 216 MeV ≈ 200 MeV. Luvut 7,6 MeV (A ≈ 240) ja 8,5 MeV (A ≈ 120) vastaavat kuvan tietoja. Palaute sopii yhteen oikean vaihtoehdon, muiden palautteiden, ratkaisun sekä en- ja fi-easy-version kanssa. Oikea vaihtoehto, muut palautteet ja kuva ovat ennallaan. Ei estäviä, ei uusia huomautuksia.
+- 4.136e-15 x 5.6e14 = 2.32 eV; 1.602e-19 x 4.17e-15 = 6.68e-34 J s, under one per cent from the table value.
+- One-point mistake: 1.602e-19 x 1.80/4.6e14 = 6.269e-34 J s.
+- Nucleus model: 1 m against 100 m is a hundred times.
+- Gamma peak: "higher-energy" peak, 1332.5 keV = 2.135e-13 J. Both branches' changes are present in all three languages.

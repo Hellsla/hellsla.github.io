@@ -1,0 +1,272 @@
+{
+ "v": 1,
+ "id": "fy6-r-latausaika",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-16"
+ ],
+ "taito": "latausaika",
+ "siemen": 20262403,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "aika",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "W": {
+     "yksikko": "kWh",
+     "sn": 3
+    },
+    "eta": {
+     "yksikko": "%",
+     "sn": 2
+    },
+    "P": {
+     "yksikko": "kW",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pistorasia",
+     "alue": {
+      "W": [
+       "10.0",
+       "60.0"
+      ],
+      "eta": [
+       "81",
+       "95"
+      ],
+      "P": [
+       "2.30",
+       "2.30"
+      ]
+     }
+    },
+    {
+     "id": "kolme",
+     "alue": {
+      "W": [
+       "10.0",
+       "60.0"
+      ],
+      "eta": [
+       "81",
+       "95"
+      ],
+      "P": [
+       "3.70",
+       "3.70"
+      ]
+     }
+    },
+    {
+     "id": "asema",
+     "alue": {
+      "W": [
+       "10.0",
+       "60.0"
+      ],
+      "eta": [
+       "81",
+       "95"
+      ],
+      "P": [
+       "11.0",
+       "11.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "W/(eta*P)",
+    "yksikko": "h",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "aika-ei-hyotysuhdetta",
+     "kaava": "W/P"
+    },
+    {
+     "id": "aika-kerto",
+     "kaava": "W*eta/(100*P)"
+    }
+   ]
+  },
+  {
+   "id": "energia",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "eta": {
+     "yksikko": "%",
+     "sn": 2
+    },
+    "P": {
+     "yksikko": "kW",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "h",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pistorasia",
+     "alue": {
+      "eta": [
+       "81",
+       "95"
+      ],
+      "P": [
+       "2.30",
+       "2.30"
+      ],
+      "t": [
+       "1.00",
+       "8.00"
+      ]
+     }
+    },
+    {
+     "id": "kolme",
+     "alue": {
+      "eta": [
+       "81",
+       "95"
+      ],
+      "P": [
+       "3.70",
+       "3.70"
+      ],
+      "t": [
+       "1.00",
+       "8.00"
+      ]
+     }
+    },
+    {
+     "id": "asema",
+     "alue": {
+      "eta": [
+       "81",
+       "95"
+      ],
+      "P": [
+       "11.0",
+       "11.0"
+      ],
+      "t": [
+       "1.00",
+       "8.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "eta*P*t",
+    "yksikko": "kWh",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "energia-ei-hyotysuhdetta",
+     "kaava": "P*t"
+    },
+    {
+     "id": "energia-jako",
+     "kaava": "P*t*100/eta"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "aika",
+   "syote": {
+    "W": "30.0",
+    "eta": "85",
+    "P": "2.30"
+   },
+   "vastaus": "15"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "W": "10.0",
+    "eta": "95",
+    "P": "11.0"
+   },
+   "vastaus": "0.96"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "W": "60.0",
+    "eta": "81",
+    "P": "3.70"
+   },
+   "vastaus": "20"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "W": "45.0",
+    "eta": "88",
+    "P": "11.0"
+   },
+   "vastaus": "4.6"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "W": "10.0",
+    "eta": "81",
+    "P": "2.30"
+   },
+   "vastaus": "5.4"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "eta": "85",
+    "P": "2.30",
+    "t": "8.00"
+   },
+   "vastaus": "16"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "eta": "81",
+    "P": "3.70",
+    "t": "4.50"
+   },
+   "vastaus": "13"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "eta": "88",
+    "P": "11.0",
+    "t": "2.00"
+   },
+   "vastaus": "19"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "eta": "81",
+    "P": "2.30",
+    "t": "1.00"
+   },
+   "vastaus": "1.9"
+  }
+ ]
+}

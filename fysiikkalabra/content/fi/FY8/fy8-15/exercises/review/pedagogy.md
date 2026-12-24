@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f2af4954a81ecd46
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 1672c605e0f0a0e0 base 64d4935
+CONTENT-HASH: 2baf4bf5cae816f6
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- L1-05 (6 u quarks) and L2-01 (18 d quarks) are integer counts; exact:true is right, as a near count is a miscounted quark content, not rounding.
-- Task texts, solutions and the taulukko figure unchanged.
+- Delta: "exact": true on whole-number answers (charges, counts), and new common-mistake messages.
+- A charge number or a count cannot sensibly be rounded, so exact matching fits.
+- The mistake values match one real error each (pion mass left out 177,4; one electron rest energy 2,427 pm; one gram only; total instead of per particle).
+- Each message asks a guiding question and names no answer value.

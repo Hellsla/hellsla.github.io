@@ -1,17 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 889c330e0029a65d
+CONTENT-HASH: 7785cd9effeca6dc
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md 2 d — "energia-aukko" appears unexplained (the explanation is only in the later rubric) — add "Energia-aukko on puolijohteen kahden energiavyön väli." (for science: check the rubric's definition "pienin energia, jolla LED alkaa tuottaa valoa" too).
-- [Minor] for science: solutions.md 5 a gives $400\text{–}700\,\text{nm}$, 5 b $1{,}7\text{–}3{,}3\,\text{eV}$ (about $380\text{–}750\,\text{nm}$) — use one range.
+- [Minor] FY8/koe task 2 c graph at 360 px — the two-panel figure is scaled to about 240 px wide and its labels are very small — draw the panels larger on a phone.
+- [Minor] solutions.md 1 b — "Kynnystaajuus 5,6·10^14 on taajuus" lacks the unit — add Hz.
+- [Minor] solutions.md / tasks.json 2 d — "leikkaa pystyakselin alapuolelta" is faulty Finnish — "leikkaa pystyakselin origon alapuolella". In "Hyväksytään myös", "ääriviivat" → "äärisuorat".
+- [Minor] task 4 marking list at 360 px — the mass-defect equation is set much smaller than other maths — split at an operator instead of shrinking.
+- [Minor] for science: solutions.md 5 a and 5 b use different ranges for visible light — use one.
 
 ## Checked
-- Own captures of the Selkeä suomi preview at 390 px (screenshot.py has no --lang for exams): opening and exam structure, all four figures, and 1 a, 2 d, 5 b and 6 c.
-- Clear short sentences, figures legible, nothing clipped; 0 katex-error, no horizontal overflow.
-- Other task and solution cards rest on the Finnish captures (same layout) and earlier delta reviews.
+- Delta from aba17d7605404f0e: one task 4 rubric row, its inline formula now two, split before ">".
+- Own captures of that row in the built page, all details open, at 360, 390 and 1280 px: breaks cleanly before ">" on phones (one line at 1280 px), full-size maths, no overflow; scrollWidth = viewport, no KaTeX errors.
+- The only other diff in the exam folder is review/carry.tsv (review carry records, not shown on the page).
+- Everything else, including the Polish items and scores, rests on the previous full review; not re-inspected except that the small mass-defect equation is still so.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

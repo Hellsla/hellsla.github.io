@@ -328,7 +328,7 @@
      "feedback": "Koko intensiteetti pääsee läpi vain, kun $\\theta = 0^\\circ$ tai $180^\\circ$."
     },
     {
-     "text": "$0{,}5$, koska kulma on puolet suorasta kulmasta.",
+     "text": "$0{,}5$, koska kulma on puolet oikokulmasta $180^\\circ$.",
      "feedback": "Kuvaajan mukaan osuus $0{,}5$ saavutetaan noin kulmalla $45^\\circ$. Kulmalla $90^\\circ$ osuus on pienempi."
     },
     {

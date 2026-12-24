@@ -448,12 +448,12 @@
     {
       "id": "fy2-7-L3-04",
       "level": 3,
-      "text": "Taulukossa on esimerkkiaineisto omakotitalon lämpöhäviöiden keskitehosta lämmityskauden aikana rakenneosittain. Talon lämpö tulee kaukolämpöverkosta, jonka häviö on $9{,}0\\,\\%$ lähtevästä energiasta. Oletetaan, että verkon häviö on $9{,}0\\,\\%$ lähtevästä energiasta myös parannuksen jälkeen. Lämmityskausi on $5000\\,\\text{h}$. Harkitaan kolmea parannusta: A) ulkoseinien eristys pienentää seinien häviötehoa $50\\,\\%$, B) ikkunoiden uusiminen pienentää ikkunoiden häviötehoa $40\\,\\%$ ja C) yläpohjan lisäeristys pienentää yläpohjan häviötehoa $60\\,\\%$.\n\na) Laske kunkin parannuksen talossa säästämä lämpöenergia lämmityskaudessa ja valitse eniten säästävä parannus.\n\nb) Kuinka paljon vähemmän energiaa lämpölaitoksen on syötettävä verkkoon lämmityskaudessa, kun talo toteuttaa tämän parannuksen? Anna vastaus megawattitunteina.\n\nc) Perustele kirjallisesti valintasi ja se, miksi lämpölaitoksen säästö on suurempi kuin talon säästö.",
+      "text": "Taulukossa on esimerkkiaineisto omakotitalon lämpöhäviöiden keskitehosta lämmityskauden aikana rakenneosittain. Talon lämpö tulee pienestä kaukolämpöverkosta, jonka häviö on $20\\,\\%$ lähtevästä energiasta. Oletetaan, että verkon häviö on $20\\,\\%$ lähtevästä energiasta myös parannuksen jälkeen. Lämmityskausi on $5000\\,\\text{h}$. Harkitaan kolmea parannusta: A) ulkoseinien eristys pienentää seinien häviötehoa $50\\,\\%$, B) ikkunoiden uusiminen pienentää ikkunoiden häviötehoa $40\\,\\%$ ja C) yläpohjan lisäeristys pienentää yläpohjan häviötehoa $60\\,\\%$.\n\na) Laske kunkin parannuksen talossa säästämä lämpöenergia lämmityskaudessa ja valitse eniten säästävä parannus.\n\nb) Kuinka paljon vähemmän energiaa lämpölaitoksen on syötettävä verkkoon lämmityskaudessa, kun talo toteuttaa tämän parannuksen? Anna vastaus megawattitunteina.\n\nc) Perustele kirjallisesti valintasi ja se, miksi lämpölaitoksen säästö on suurempi kuin talon säästö.",
       "kind": [
         "data",
         "reasoning"
       ],
-      "answer": 6.6,
+      "answer": 7.5,
       "unit": "MWh",
       "tolerance": 0.02,
       "data": {

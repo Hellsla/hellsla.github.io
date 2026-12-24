@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "Potentiaali sarjapiirissä",
+ "variantit": {
+  "potentiaali": {
+   "tilanne": "Lähteen jännite on ${{U}}\\,\\text{V}$. Vastukset ovat $R_1={{r1}}\\,\\Omega$ ja $R_2={{r2}}\\,\\Omega$. Kohdan $F$ potentiaali on nolla.",
+   "kysymys": "Mikä on kohdan $B$ potentiaali?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $U={{U}}\\,\\text{V}$, $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ ja $V_F=0$. Kysytään: $V_B$.",
+    "**Idea.** Sama virta kulkee molempien vastusten läpi. Vastusten jännitteet ovat yhdessä lähteen jännite.",
+    "**Kaava.** $I=\\dfrac{U}{R_1+R_2}$ ja $V_B=R_2I$.",
+    "**Yksiköt.** Muunnoksia ei tarvita.",
+    "**Sijoita.** $V_B=R_2I=\\dfrac{ {{r2}}\\,\\Omega\\cdot {{U}}\\,\\text{V} }{ {{r1}}\\,\\Omega+{{r2}}\\,\\Omega }$",
+    "**Vastaus.** Vastaus on ${{a}}\\,\\text{V}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Vastaus on suurempi kuin nolla ja pienempi kuin lähteen jännite."
+   ],
+   "kuva_alt": "Piirikaavio. Lähteen plusnapa on kohdassa A. Vastukset R1 ja R2 ovat sarjassa. Kohta B on vastusten välissä. Kohta F on miinusnavan puolella."
+  },
+  "jannite": {
+   "tilanne": "Lähteen jännite on ${{U}}\\,\\text{V}$. Vastukset ovat $R_1={{r1}}\\,\\Omega$ ja $R_2={{r2}}\\,\\Omega$. Kohdan $F$ potentiaali on nolla.",
+   "kysymys": "Kuinka suuri jännite on vastuksessa $R_1$?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $U={{U}}\\,\\text{V}$, $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ ja $V_F=0$. Kysytään: $U_1$.",
+    "**Idea.** Sama virta kulkee molempien vastusten läpi. Vastusten jännitteet ovat yhdessä lähteen jännite.",
+    "**Kaava.** $I=\\dfrac{U}{R_1+R_2}$ ja $U_1=R_1I$.",
+    "**Yksiköt.** Muunnoksia ei tarvita.",
+    "**Sijoita.** $U_1=R_1I=\\dfrac{ {{r1}}\\,\\Omega\\cdot {{U}}\\,\\text{V} }{ {{r1}}\\,\\Omega+{{r2}}\\,\\Omega }$",
+    "**Vastaus.** Vastaus on ${{a}}\\,\\text{V}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Vastaus on suurempi kuin nolla ja pienempi kuin lähteen jännite."
+   ],
+   "kuva_alt": "Piirikaavio. Lähteen plusnapa on kohdassa A. Vastukset R1 ja R2 ovat sarjassa. Kohta B on vastusten välissä. Kohta F on miinusnavan puolella."
+  }
+ },
+ "virheet": {
+  "potentiaali-toinen": "Laskit $R_1$:n jännitteen. $B$:n ja $F$:n välissä on $R_2$.",
+  "jannite-toinen": "Tämä on $R_2$:n jännite. Kysytään $R_1$:tä."
+ }
+}

@@ -13,5 +13,17 @@
  "eV": "eV",
  "natrium": "natrium",
  "sinkki": "sinkki",
- "kulmakerroin": "kulmakerroin"
+ "kulmakerroin": "kulmakerroin",
+ "Kuvaaja mittakaavassa: irtoavien elektronien suurin liike-energia elektronivoltteina valon taajuuden funktiona kahdelle metallille A ja B. Taajuusakseli on nollasta 16 kertaa 10 potenssiin 14 hertsiin, energia-akseli nollasta viiteen elektronivolttiin, ja ruudukko auttaa lukemaan arvoja. Molemmat suorat alkavat vaaka-akselilta omalta rajataajuudeltaan ja nousevat yhdensuuntaisina oikealle. Metallin A suora alkaa vasemmalta ja metallin B suora sen oikealta puolelta. Rajataajuuden alapuolella elektroneja ei irtoa.": "Kuvaaja mittakaavassa. Se näyttää irtoavien elektronien suurimman liike-energian elektronivoltteina valon taajuuden funktiona kahdelle metallille A ja B. Taajuusakseli on nollasta 16 kertaa 10 potenssiin 14 hertsiin. Energia-akseli on nollasta viiteen elektronivolttiin. Ruudukko auttaa lukemaan arvoja. Molemmat suorat alkavat vaaka-akselilta omalta rajataajuudeltaan. Ne nousevat yhdensuuntaisina oikealle. Metallin A suora alkaa vasemmalta ja metallin B suora sen oikealta puolelta. Rajataajuuden alapuolella elektroneja ei irtoa.",
+ "Ylhäällä valokenno: valo irrottaa katodista elektroneja, jotka lentävät anodille. Ulkoisessa piirissä on virtamittari ja säädettävä jännitelähde, jonka plusnapa on katodin puolella ja miinusnapa anodin puolella, joten jännite hidastaa elektroneja. Alhaalla periaatekuvaaja virrasta I jännitteen U funktiona samataajuisella valolla kahdella valoteholla. Kirkkaammalla valolla virta on kaksinkertainen, mutta kumpikin käyrä päättyy nollaan samassa kohdassa U = −U_s eli pysäytysjännitteellä. Kiihdyttävällä puolella lähteen navat on vaihdettu.": "Ylhäällä on valokenno. Valo irrottaa katodista elektroneja, ja ne lentävät anodille. Ulkoisessa piirissä on virtamittari ja säädettävä jännitelähde. Lähteen plusnapa on katodin puolella ja miinusnapa anodin puolella, joten jännite hidastaa elektroneja. Alhaalla on periaatekuvaaja virrasta I jännitteen U funktiona. Valon taajuus on sama, ja valotehoja on kaksi. Kirkkaammalla valolla virta on kaksinkertainen. Silti kumpikin käyrä päättyy nollaan samassa kohdassa U = −U_s eli pysäytysjännitteellä. Kiihdyttävällä puolella lähteen navat on vaihdettu.",
+ "valo": "valo",
+ "katodi": "katodi",
+ "anodi": "anodi",
+ "säädettävä jännite": "säädettävä jännite",
+ "virta": "virta",
+ "kirkas valo": "kirkas valo",
+ "himmeä valo": "himmeä valo",
+ "hidastava": "hidastava",
+ "kiihdyttävä": "kiihdyttävä",
+ "sama": "sama"
 }

@@ -18,5 +18,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy8-absorptiospektri": "Atoms of a gas absorb only certain wavelengths, so the lines reveal the substance.",
+    "card:fy5-dopplerin-ilmio": "The wavelength from a receding source is observed to be longer (Doppler effect).",
+    "card:fy8-ionisaatioenergia": "The ionisation energy of a hydrogen atom in its ground state is $13.6\\,\\text{eV}$.",
+    "card:fy8-fuusio": "In fusion light nuclei join; energy is released up to iron and nickel."
+  }
 }

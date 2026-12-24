@@ -200,7 +200,7 @@ Vain lausekkeen $UQ$ yksikkö on energian yksikkö. Se on myös akun energian ka
 ## fy6-9-L2-09
 **Annettu:** nimellisjännite $U = 36\,\text{V}$, kapasiteetti $Q = 14\,\text{Ah}$, latausteho $P = 120\,\text{W}$; kaksi latausohjetta, jotka opiskelija on valinnut lukemastaan aineistosta ([Tukes – Litiumioniakkujen turvallinen käyttäminen](https://tukes.fi/litiumioniakkujen-turvallinen-kayttaminen))
 **Kysytty:** a) akun energia $W$ wattitunteina ja jouleina; b) lyhin latausaika $t$ tunteina; c) miksi todellinen latausaika on pidempi; d) fysikaalinen syy kahdelle latausohjeelle
-**Periaate:** Akun energia on nimellisjännite kertaa kapasiteetti. Syy on se, että sähkökentän tekemä työ on $W = UQ$, kun varaus $Q$ siirtyy jännitteen $U$ yli. Teho kertoo, kuinka paljon energiaa siirtyy aikayksikössä. Kun teho on vakio, $W = Pt$ (luku *Sähköteho ja vastuksen lämpeneminen*).
+**Periaate:** Akun energia on nimellisjännite kertaa kapasiteetti. Syy on se, että jännite kertoo energian varausyksikköä kohti: $W = UQ$. Teho kertoo, kuinka paljon energiaa siirtyy aikayksikössä. Kun teho on vakio, $W = Pt$ (luku *Sähköteho ja vastuksen lämpeneminen*).
 
 Häviö tarkoittaa energiaa, joka ei varastoidu akkuun. Kun häviöitä ei ole, kaikki laturin antama energia varastoituu akkuun. Siksi laskettu aika on lyhin mahdollinen.
 **Kaava:** $$\begin{aligned} W &= UQ \\ W &= Pt \\ Pt &= UQ \\ t &= \dfrac{UQ}{P} \end{aligned}$$
@@ -224,7 +224,7 @@ Toinen tyypillinen ohje on, että akkua ladataan, kun joku on paikalla, ja palam
 
 Oikosulku tarkoittaa, että virta pääsee kulkemaan hyvin pienen resistanssin läpi. Jos kenno on vaurioitunut, sen sisälle voi syntyä oikosulku. Silloin varastoitunut energia muuttuu nopeasti sisäenergiaksi. Akku kuumenee voimakkaasti ja voi syttyä. Kun ihminen on paikalla, hän huomaa kuumenemisen ajoissa.
 
-Hän voi irrottaa laturin, jos se onnistuu turvallisesti. Palamaton alusta ei syty, vaikka akku kuumenee. Kolmas esimerkki: kylmää akkua ei tyypillisesti ladata. Sen syytä ei tässä väitetä aineiston syyksi, ja se jää tämän luvun fysiikan ulkopuolelle.
+Hän voi irrottaa laturin, jos se onnistuu turvallisesti. Palamaton alusta ei syty, vaikka akku kuumenee. Kolmas esimerkki: kylmää akkua ei tyypillisesti ladata. Syytä tähän ei anneta, koska se jää tämän luvun fysiikan ulkopuolelle.
 **Vastaus:** $4{,}2\,\text{h}$ on lyhin latausaika. Akun energia on $504\,\text{Wh} \approx 0{,}50\,\text{kWh}$ eli $1{,}8\,\text{MJ}$. Tuloksissa on kaksi merkitsevää numeroa kuten jännitteessä $36\,\text{V}$ ja kapasiteetissa $14\,\text{Ah}$.
 **Järkevyys:** Sama aika saadaan toista reittiä. Latausvirta olisi $I = 120\,\text{W} : 36\,\text{V} \approx 3{,}33\,\text{A}$, ja $t = 14\,\text{Ah} : 3{,}33\,\text{A} \approx 4{,}2\,\text{h}$. Energia $504\,\text{Wh}$ riittäisi $1000\,\text{W}$:n vedenkeittimelle noin puoleksi tunniksi, koska $504\,\text{Wh} : 1000\,\text{W} \approx 0{,}50\,\text{h}$. Sähköpyörän akku ladataan tavallisesti muutamassa tunnissa, joten suuruusluokka on oikea.
 

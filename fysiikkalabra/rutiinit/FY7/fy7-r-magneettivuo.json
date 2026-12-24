@@ -1,0 +1,311 @@
+{
+ "v": 1,
+ "id": "fy7-r-magneettivuo",
+ "kurssi": "FY7",
+ "luvut": [
+  "fy7-5"
+ ],
+ "taito": "magneettivuo",
+ "siemen": 20261723,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "vuo",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "B": {
+     "yksikko": "T",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "cm^2",
+     "sn": 3
+    },
+    "al": {
+     "yksikko": "°",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "silmukka",
+     "alue": {
+      "B": [
+       "0.100",
+       "0.999"
+      ],
+      "A": [
+       "50.0",
+       "500"
+      ],
+      "al": [
+       "20.0",
+       "70.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "B * A * cos(al)",
+    "yksikko": "mWb",
+    "sn": [
+     "B",
+     "A",
+     "al"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "vuo-ei-cos",
+     "kaava": "B * A / 10"
+    },
+    {
+     "id": "vuo-sin",
+     "kaava": "B * A / 10 * sin(al)"
+    },
+    {
+     "id": "vuo-cm2",
+     "kaava": "B * A * cos(al) * 1000"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-5-flux.webp",
+   "kymmenpotenssit": true
+  },
+  {
+   "id": "kentta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "mWb",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "cm^2",
+     "sn": 3
+    },
+    "al": {
+     "yksikko": "°",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "silmukka",
+     "alue": {
+      "P": [
+       "1.00",
+       "30.0"
+      ],
+      "A": [
+       "50.0",
+       "500"
+      ],
+      "al": [
+       "20.0",
+       "70.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "P / (A * cos(al))",
+    "yksikko": "T",
+    "sn": [
+     "P",
+     "A",
+     "al"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus > 0.05",
+    "vastaus < 1.50"
+   ],
+   "virheet": [
+    {
+     "id": "kentta-ei-cos",
+     "kaava": "P * 10 / A"
+    },
+    {
+     "id": "kentta-sin",
+     "kaava": "P * 10 / (A * sin(al))"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-5-flux.webp",
+   "kymmenpotenssit": true
+  },
+  {
+   "id": "kulma",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "mWb",
+     "sn": 3
+    },
+    "B": {
+     "yksikko": "T",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "cm^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "silmukka",
+     "alue": {
+      "P": [
+       "1.00",
+       "30.0"
+      ],
+      "B": [
+       "0.200",
+       "0.999"
+      ],
+      "A": [
+       "50.0",
+       "500"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "arccos(P / (B * A))",
+    "yksikko": "°",
+    "sn": [
+     "P",
+     "B",
+     "A"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus > 15",
+    "vastaus < 80"
+   ],
+   "virheet": [
+    {
+     "id": "kulma-sin",
+     "kaava": "arcsin(P * 10 / (B * A))"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-5-flux.webp",
+   "kymmenpotenssit": true
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "vuo",
+   "syote": {
+    "B": "0.742",
+    "A": "53.4",
+    "al": "62.4"
+   },
+   "vastaus": "1.84"
+  },
+  {
+   "variantti": "vuo",
+   "syote": {
+    "B": "0.135",
+    "A": "50.1",
+    "al": "23.2"
+   },
+   "vastaus": "0.622"
+  },
+  {
+   "variantti": "vuo",
+   "syote": {
+    "B": "0.986",
+    "A": "479",
+    "al": "62.6"
+   },
+   "vastaus": "21.7"
+  },
+  {
+   "variantti": "vuo",
+   "syote": {
+    "B": "0.884",
+    "A": "451",
+    "al": "23.9"
+   },
+   "vastaus": "36.4"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "P": "7.23",
+    "A": "438",
+    "al": "24.4"
+   },
+   "vastaus": "0.181"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "P": "1.08",
+    "A": "52.4",
+    "al": "24.2"
+   },
+   "vastaus": "0.226"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "P": "25.6",
+    "A": "493",
+    "al": "69.4"
+   },
+   "vastaus": "1.48"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "P": "6.73",
+    "A": "187",
+    "al": "67.4"
+   },
+   "vastaus": "0.937"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "P": "1.48",
+    "B": "0.284",
+    "A": "84.2"
+   },
+   "vastaus": "51.8"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "P": "1.26",
+    "B": "0.266",
+    "A": "52.9"
+   },
+   "vastaus": "26.4"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "P": "18.8",
+    "B": "0.944",
+    "A": "458"
+   },
+   "vastaus": "64.2"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "P": "4.29",
+    "B": "0.980",
+    "A": "76.8"
+   },
+   "vastaus": "55.3"
+  }
+ ]
+}

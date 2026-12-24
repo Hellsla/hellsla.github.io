@@ -176,7 +176,7 @@
     {
       "id": "fy1-3-L2-05",
       "level": 2,
-      "text": "The time of ten revolutions of a record on a turntable was measured eight times with a hand-held stopwatch, and the results are in the table. Take half of the range as the error estimate of the time of 10 revolutions and round the mean to the precision of the error estimate. Give the time of one revolution in the form $\\bar{T} \\pm \\Delta T$.",
+      "text": "The time of ten revolutions of a record on a turntable was measured eight times with a hand-held stopwatch, and the results are in the table. Take half of the range as the error estimate of the time of 10 revolutions and round the mean to the precision of the error estimate. Give the time of one revolution in the form $\\bar{T} \\pm \\Delta T$. In the answer box, enter only the mean in seconds.",
       "kind": [
         "data",
         "reasoning"
@@ -285,7 +285,8 @@
       ],
       "answer": 14,
       "unit": "swings",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy1-3-L2-08",
@@ -448,7 +449,7 @@
     {
       "id": "fy1-3-L3-06",
       "level": 3,
-      "text": "Source material: <a href=\"https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/\" target=\"_blank\" rel=\"noopener\">CERN – OPERA experiment reports anomaly in flight time of neutrinos from CERN to Gran Sasso</a> (read 16 November 2026)\n\nDid neutrinos travel faster than light? In 2011 the OPERA experiment reported measurements by which neutrinos sent from CERN to Gran Sasso in Italy seemed to travel faster than light. CERN's page has the original press release and, above it, the later updates.\n\nAccording to the press release, the neutrinos seemed to travel the distance of $730\\,\\text{km}$ slightly faster than light. The distance was known to about $20\\,\\text{cm}$ and the travel time to better than $10\\,\\text{ns}$. In 2012 a connector of a fibre optic cable in the timing system was found to be poorly attached, and in new measurements the speed of the neutrinos did not exceed the speed of light.\n\na) What did the researchers measure, and how accurately did they state the distance and the time? Why was the result surprising?\n\nb) Calculate how long light takes to travel $730\\,\\text{km}$ in a vacuum. How large is a deviation of $60\\,\\text{ns}$ relative to the travel time, as a percentage? How far does light travel in $60\\,\\text{ns}$?\n\nc) What was later found in the measuring system, and what did the other experiments measure? Was the error in the original result a random error or a systematic error? Justify.\n\nd) Explain with an example why a single deviating measurement is not enough to overturn a widely tested physical theory.\n\nEnter in the answer box the relative deviation of part b) as a percentage.",
+      "text": "Source material: <a href=\"https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/\" target=\"_blank\" rel=\"noopener\">CERN – OPERA experiment reports anomaly in flight time of neutrinos from CERN to Gran Sasso</a> (read 16 November 2026)\n\nDid neutrinos travel faster than light? In 2011 the OPERA experiment reported measurements by which neutrinos sent from CERN to Gran Sasso in Italy seemed to travel faster than light. CERN's page has the original press release and, above it, the later updates.\n\nAccording to the press release, the neutrinos seemed to travel the distance of $730\\,\\text{km}$ slightly faster than light. The distance was known to about $20\\,\\text{cm}$ and the travel time to better than $10\\,\\text{ns}$. In 2012 a connector of a fibre optic cable in the timing system was found to be poorly attached, and in new measurements the speed of the neutrinos did not exceed the speed of light.\n\na) What did the researchers measure, and how accurately did they state the distance and the time? Why was the result surprising?\n\nb) Calculate how long light takes to travel $730\\,\\text{km}$ in a vacuum. The neutrinos seemed to arrive $60\\,\\text{ns}$ earlier than light. How large is this deviation relative to the travel time, as a percentage? How far does light travel in $60\\,\\text{ns}$?\n\nc) What was later found in the measuring system, and what did the other experiments measure? Was the error in the original result a random error or a systematic error? Justify.\n\nd) Explain with an example why a single deviating measurement is not enough to overturn a widely tested physical theory.\n\nEnter in the answer box the relative deviation of part b) as a percentage.",
       "kind": [
         "data",
         "error",

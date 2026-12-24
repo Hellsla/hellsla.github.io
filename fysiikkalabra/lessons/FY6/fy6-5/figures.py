@@ -128,8 +128,8 @@ def circuit_q():
     wire and a red probe lead, no potentials written."""
     f = new("fy65-circuit-q", 404, "Kytkentäkaavio, ei mittakaavassa: jännitelähde 9,0 V, sen plusnavalta vastus R1 = 10 ohmia ja "
             "sen jälkeen kaksi rinnakkaista vastusta R2 = 30 ohmia ja R3 = 60 ohmia, jotka palaavat lähteen miinusnapaan. "
-            "Johtimiin on merkitty pisteet A–F: A heti plusnavan jälkeen, B ja C vastuksen R1 jälkeen, D ja E vastusten "
-            "R2 ja R3 alapuolella ja F miinusnavan johtimessa. Jännitemittarin musta johto on kiinni miinusnavan johtimessa, "
+            "Johtimiin on merkitty pisteet A–F: A heti plusnavan jälkeen, B ja C vastuksen R1 jälkeen, D vastuksen R3 ja "
+            "E vastuksen R2 alapuolella ja F miinusnavan johtimessa. Jännitemittarin musta johto on kiinni miinusnavan johtimessa, "
             "ja punainen johto on vapaa kosketettavaksi eri kohtiin. Potentiaaleja ei ole merkitty.")
     sim_circuit(f, pots=False)
     my, bx, rx = 366, 330, 430
@@ -248,7 +248,7 @@ def bird(f, x, y, sc=1.0, flip=False):
 
 def hero():
     f = H.hero("fy65-hero", "Kuvitus: suurjännitelinja peltomaiseman yllä kesäpäivänä. Kahden ristikkopylvään välissä riippuu "
-               "johtimet, ja yhdellä johtimella istuu rivissä neljä pikkulintua. Taustalla on metsän reuna ja "
+               "johtimia, ja yhdellä johtimella istuu rivissä neljä pikkulintua. Taustalla on metsän reuna ja "
                "kumpuileva pelto.")
     H.sky(f, "fy65h")
     H.sun(f, "fy65h", 1020, 110, 50)
@@ -273,8 +273,32 @@ def hero():
     return f.svg()
 
 
+# --- task figures (teacher B 725): only the given situation ---
+def task_lamps():
+    f = Fig("fy65-task-lamps", 330, "Kytkentäkaavio: 12 V:n jännitelähde, plusnavasta lähtevässä johdossa 20 ohmin vastus ja sen jälkeen "
+            "haarautumispiste, josta kaksi 60 ohmin lamppua on kytketty rinnan takaisin miinusnapaan. Miinusnavan potentiaali on 0 V.")
+    def line(*p):
+        f.add('<polyline points="' + " ".join(f"{x},{y}" for x, y in p) + f'" fill="none" stroke="{INK}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>')
+    line((110, 157), (110, 60), (480, 60), (480, 270), (110, 270), (110, 173)); line((340, 60), (340, 270))
+    f.line(84, 157, 136, 157, INK, 3); f.line(97, 173, 123, 173, INK, 7)
+    f.rect(190, 48, 72, 24, WHITE, INK, 3)
+    for x in (340, 480):
+        f.circle(x, 165, 22, WHITE, INK, 3)
+        d = 15.5
+        f.line(x - d, 165 - d, x + d, 165 + d, INK, 2.5); f.line(x - d, 165 + d, x + d, 165 - d, INK, 2.5)
+    f.circle(340, 60, 6, INK); f.circle(340, 270, 6, INK); f.circle(110, 270, 6, INK)
+    f.tex(76, 148, r"+", "end", w=20)
+    f.tex(76, 184, r"-", "end", w=20)
+    f.tex(148, 165, r"12\,\text{V}", "start", w=80)
+    f.tex(226, 30, r"20\,\Omega", "middle", w=90)
+    f.tex(310, 165, r"60\,\Omega", "end", w=80)
+    f.tex(512, 165, r"60\,\Omega", "start", w=80)
+    f.tex(110, 300, r"0\,\text{V}", "middle", w=70)
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "junction": junction, "junction-q": lambda: junction(False), "circuit": circuit, "circuit-q": circuit_q,
-           "potential-graph": potential_graph, "ex-graph": ex_graph, "ex-branch": ex_branch, "ex-branch2": ex_branch2}
+           "potential-graph": potential_graph, "ex-graph": ex_graph, "ex-branch": ex_branch, "ex-branch2": ex_branch2, "task-lamps": task_lamps}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "junction": "reveals: how 0,30 A splits into 0,20 A and 0,10 A through 30 and 60 ohm",

@@ -186,7 +186,7 @@
         },
         {
           "text": "$10^{8}\\,\\text{J}$",
-          "feedback": "Correct: a log has a mass of about $1\\,\\text{kg}$, so $m \\approx 4\\,\\text{kg}$ and $E = Hm \\approx 6 \\cdot 10^{7}\\,\\text{J}$, about 60 million joules.",
+          "feedback": "Correct: a log has a mass of about $1\\,\\text{kg}$, so $m \\approx 4\\,\\text{kg}$ and $E = Hm \\approx 6 \\cdot 10^{7}\\,\\text{J}$, about 60 million joules. The nearest power of ten is $10^{8}\\,\\text{J}$.",
           "correct": true
         },
         {

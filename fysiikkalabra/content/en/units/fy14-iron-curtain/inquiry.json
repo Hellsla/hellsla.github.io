@@ -163,7 +163,7 @@
     "choices": [
      {
       "text": "A few very fast electrons could fake the temperature.",
-      "feedback": "Right. The magnetic method measures the total energy of the electrons. A small group of runaway electrons could carry much of that energy while most of the plasma stayed colder, so the method could not show that the bulk was hot.",
+      "feedback": "Right. The magnetic method measures the total energy of the plasma. A small group of runaway electrons could carry much of that energy while most of the plasma stayed colder, so the method could not show that the bulk was hot.",
       "correct": true
      },
      {
@@ -186,7 +186,7 @@
    "stage": "tutki",
    "type": "text",
    "title": "Evidence or circumstance?",
-   "text": "<div class=\"fx\" data-fx=\"match\" id=\"fx-ic-sort\"><script type=\"application/json\">{\"prompt\": \"Sort each statement from the sources. Is it **scientific evidence** about the plasma, or a **political circumstance** around the research? Then press *Check*.\", \"options\": [\"scientific evidence\", \"political circumstance\"], \"items\": [{\"text\": \"The scattered laser light showed electron temperatures of about $1\\,\\text{keV}$.\", \"answer\": \"scientific evidence\", \"feedback\": \"A measurement of the plasma that others can repeat with the same method: evidence.\"}, {\"text\": \"Warsaw Pact armies invaded Czechoslovakia in August 1968.\", \"answer\": \"political circumstance\", \"feedback\": \"This tells us about the world in which the scientists worked, not about the plasma.\"}, {\"text\": \"The team needed clearance and felt watched by the KGB.\", \"answer\": \"political circumstance\", \"feedback\": \"Security rules and surveillance made the work harder, but they say nothing about the temperature.\"}, {\"text\": \"The Thomson results agreed with other methods where they could be compared.\", \"answer\": \"scientific evidence\", \"feedback\": \"Agreement between independent methods is strong evidence.\"}, {\"text\": \"T-3 held its energy for more than $10\\,\\text{ms}$.\", \"answer\": \"scientific evidence\", \"feedback\": \"A measured property of the plasma: evidence (here from the Soviet team's own measurements).\"}, {\"text\": \"Western scientists distrusted results from a rival country.\", \"answer\": \"political circumstance\", \"feedback\": \"Distrust explains why people doubted, but it is not a measurement of the plasma.\"}, {\"text\": \"A Soviet scientist was a co-author of the British paper.\", \"answer\": \"political circumstance\", \"feedback\": \"This shows cooperation across the Iron Curtain. It is about the people, not a measurement of the plasma.\"}], \"done\": \"All right. The temperature was settled by evidence: measurements that others can repeat. The circumstances explain why people doubted and why the visit was difficult and unusual.\"}</script></div>"
+   "text": "<div class=\"fx\" data-fx=\"match\" id=\"fx-ic-sort\"><script type=\"application/json\">{\"prompt\": \"Sort each statement from the sources. Is it **scientific evidence** about the plasma, or a **political circumstance** around the research? Then press *Check*.\", \"options\": [\"scientific evidence\", \"political circumstance\"], \"items\": [{\"text\": \"The scattered laser light showed electron temperatures of about $1\\\\,\\\\text{keV}$.\", \"answer\": \"scientific evidence\", \"feedback\": \"A measurement of the plasma that others can repeat with the same method: evidence.\"}, {\"text\": \"Warsaw Pact armies invaded Czechoslovakia in August 1968.\", \"answer\": \"political circumstance\", \"feedback\": \"This tells us about the world in which the scientists worked, not about the plasma.\"}, {\"text\": \"The team had to be accompanied by a reliable person and felt watched in Moscow.\", \"answer\": \"political circumstance\", \"feedback\": \"Security rules and surveillance made the work harder, but they say nothing about the temperature.\"}, {\"text\": \"The Thomson results agreed with other methods where they could be compared.\", \"answer\": \"scientific evidence\", \"feedback\": \"Agreement between independent methods is strong evidence.\"}, {\"text\": \"T-3 held its energy for more than $10\\\\,\\\\text{ms}$.\", \"answer\": \"scientific evidence\", \"feedback\": \"A measured property of the plasma: evidence (here from the Soviet team's own measurements).\"}, {\"text\": \"Western scientists distrusted results from a rival country.\", \"answer\": \"political circumstance\", \"feedback\": \"Distrust explains why people doubted, but it is not a measurement of the plasma.\"}, {\"text\": \"A Soviet scientist was a co-author of the British paper.\", \"answer\": \"political circumstance\", \"feedback\": \"This shows cooperation across the Iron Curtain. It is about the people, not a measurement of the plasma.\"}], \"done\": \"All right. The temperature was settled by evidence: measurements that others can repeat. The circumstances explain why people doubted and why the visit was difficult and unusual.\"}</script></div>"
   },
   {
    "id": "why-invite",
@@ -272,9 +272,9 @@
    "stage": "sovella",
    "type": "numeric",
    "title": "Ten million degrees?",
-   "prompt": "The Culham team measured an electron temperature of about $1\\ \\text{keV}$. Physicists give plasma temperatures as an energy $k_\\text{B} T$ in electronvolts. Calculate the temperature $T$ in kelvins that corresponds to $k_\\text{B} T = 1.00\\ \\text{keV}$. Give $T$ in millions of kelvins: for example, type $3.5$ for $3.5 \\cdot 10^{6}\\ \\text{K}$.",
+   "prompt": "The Culham team measured an electron temperature of about $1\\ \\text{keV}$. Physicists give plasma temperatures as an energy $k_\\text{B} T$ in electronvolts. Calculate the temperature $T$ in kelvins that corresponds to $k_\\text{B} T = 1.00\\ \\text{keV}$. Give $T$ in millions of kelvins with three significant figures: for example, type $3.52$ for $3.52 \\cdot 10^{6}\\ \\text{K}$.",
    "answer": 11.6,
-   "unit": "$\\cdot 10^{6}\\ \\text{K}$",
+   "unit": "${}\\cdot 10^{6}\\ \\text{K}$",
    "tolerance": 0.02,
    "hints": [
     "First convert $1.00\\ \\text{keV}$ to joules: $1\\ \\text{eV} = 1.602 \\cdot 10^{-19}\\ \\text{J}$ and $1\\ \\text{keV} = 1000\\ \\text{eV}$.",
@@ -291,7 +291,7 @@
      "feedback": "This is the temperature in kelvins. The task asks for millions of kelvins: $11\\ 600\\ 000\\ \\text{K} = 11.6 \\cdot 10^{6}\\ \\text{K}$, so type $11.6$."
     }
    ],
-   "solution": "**Given:** ${k_\\text{B} T = E = 1.00\\ \\text{keV}}$; the Boltzmann constant ${k_\\text{B} = 1.381 \\cdot 10^{-23}\\ \\text{J/K}}$; ${1\\ \\text{eV} = 1.602 \\cdot 10^{-19}\\ \\text{J}}$\n\n**Find:** the temperature $T$ in kelvins\n\n**Principle:** Physicists state a plasma temperature as the energy $k_\\text{B} T$, the typical energy of one particle's random motion. To get kelvins, divide this energy by the Boltzmann constant.\n\n**Formula:** $E = k_\\text{B} T$, so $T = \\dfrac{E}{k_\\text{B}}$\n\n**Unit conversions:** $E = 1.00\\ \\text{keV} = 1000\\ \\text{eV} = 1000 \\cdot 1.602 \\cdot 10^{-19}\\ \\text{J} = 1.602 \\cdot 10^{-16}\\ \\text{J}$\n\n**Substitution:**\n\n$$\\begin{aligned} T &= \\frac{1.602 \\cdot 10^{-16}\\ \\text{J}}{1.381 \\cdot 10^{-23}\\ \\text{J/K}} \\\\ &= 1.160 \\cdot 10^{7}\\ \\text{K} \\end{aligned}$$\n\n**Answer:** $T \\approx 1.16 \\cdot 10^{7}\\ \\text{K}$, that is, $11.6$ million kelvin, or about $12$ million. Three significant figures, as in $1.00\\ \\text{keV}$.\n\n**Reasonableness:** The sources speak of \"about ten million degrees\", which fits. The $273$-degree difference between the kelvin and Celsius scales does not matter at this size. The centre of the Sun is at about $15$ million kelvin, so T-3's electrons were nearly as hot as the Sun's core, although the plasma was far less dense."
+   "solution": "**Given:** ${k_\\text{B} T = E = 1.00\\ \\text{keV}}$; the Boltzmann constant ${k_\\text{B} = 1.381 \\cdot 10^{-23}\\ \\text{J/K}}$; ${1\\ \\text{eV} = 1.602 \\cdot 10^{-19}\\ \\text{J}}$\n\n**Find:** the temperature $T$ in kelvins\n\n**Principle:** Physicists state a plasma temperature as the energy $k_\\text{B} T$, the typical energy of one particle's random motion. To get kelvins, divide this energy by the Boltzmann constant.\n\n**Formula:** $E = k_\\text{B} T$, so $T = \\dfrac{E}{k_\\text{B}}$\n\n**Unit conversions:** $E = 1.00\\ \\text{keV} = 1000\\ \\text{eV} = 1000 \\cdot 1.602 \\cdot 10^{-19}\\ \\text{J} = 1.602 \\cdot 10^{-16}\\ \\text{J}$\n\n**Substitution:**\n\n$$\\begin{aligned} T &= \\frac{1.602 \\cdot 10^{-16}\\ \\text{J}}{1.381 \\cdot 10^{-23}\\ \\text{J/K}} \\\\ &= 1.160 \\cdot 10^{7}\\ \\text{K} \\end{aligned}$$\n\n**Answer:** $T \\approx 1.16 \\cdot 10^{7}\\ \\text{K}$, that is, $11.6$ million kelvin. Three significant figures, as in $1.00\\ \\text{keV}$.\n\n**Reasonableness:** The sources speak of \"about ten million degrees\", which fits. The $273$-degree difference between the kelvin and Celsius scales does not matter at this size. The centre of the Sun is at about $15$ million kelvin, so T-3's electrons were nearly as hot as the Sun's core, although the plasma was far less dense."
   },
   {
    "id": "roleplay-help",
@@ -391,7 +391,7 @@
      "correct": true
     },
     {
-     "text": "The team needed security clearance to travel.",
+     "text": "The team had to be accompanied when it travelled.",
      "feedback": "Security rules are a political circumstance. They made the visit difficult but did not measure anything."
     }
    ]

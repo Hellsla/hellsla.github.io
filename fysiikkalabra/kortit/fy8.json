@@ -175,8 +175,8 @@
    "aihe": "fy8-valosahkoilmio",
    "kasite": "Maksimiliike-energia",
    "maaritelma": "Nopeimman irronneen elektronin energia saadaan energian säilymisestä.",
-   "kaava": "E_{\\text{k,max}} = hf - W_0",
-   "kaava_puhe": "E k max on h f miinus W nolla"
+   "kaava": "E_{\\text{k,max}} = hf - W",
+   "kaava_puhe": "E k max on h f miinus W"
   },
   {
    "id": "fy8-valosahkoilmion-energiayhtalo",
@@ -185,8 +185,8 @@
    "aihe": "fy8-valosahkoilmio",
    "kasite": "Valosähköilmiön energiayhtälö",
    "maaritelma": "Fotonin energia kuluu irrotustyöhön ja elektronin liike-energiaksi.",
-   "kaava": "hf = W_0 + E_{\\text{k,max}}",
-   "kaava_puhe": "h f on W nolla plus E k max"
+   "kaava": "hf = W + E_{\\text{k,max}}",
+   "kaava_puhe": "h f on W plus E k max"
   },
   {
    "id": "fy8-sateilyn-intensiteetti",

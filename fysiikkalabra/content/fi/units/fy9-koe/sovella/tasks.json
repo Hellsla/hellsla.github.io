@@ -194,7 +194,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Konstantaanin resistiivisyys on noin $5\\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$, noin 30 kertaa kuparin. Siksi $0{,}2$–$1{,}2\\,\\text{m}$ pitkän langan resistanssi on muutaman ohmin ja selvästi suurempi kuin kosketusresistanssi ja mittarin erotuskyky; kuparilangalla se olisi vain noin $0{,}02$–$0{,}1\\,\\Omega$."
+       "detail": "Konstantaanin resistiivisyys on noin $5\\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$, noin 30 kertaa kuparin. Siksi $0{,}2$–$1{,}2\\,\\text{m}$ pitkän langan resistanssi on noin $0{,}5$–$3\\,\\Omega$, joten se on suurempi kuin kosketusresistanssi ja selvästi suurempi kuin mittarin erotuskyky; kuparilangalla se olisi vain noin $0{,}02$–$0{,}1\\,\\Omega$."
       },
       {
        "key": "assumptions",

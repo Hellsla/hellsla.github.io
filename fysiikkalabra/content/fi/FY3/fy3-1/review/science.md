@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d0adac9f9c5840c1
+CONTENT-HASH: e6b4f91d6a0485d5
 
 ## Blocking
 
 ## Polish
-- lessons/FY3/fy3-1/lesson-answers.py — still computes only the retrieval numbers (carried over from round 1); add the worked example, siirto, check-2, kalibrointi, pred feedback and exit-ticket numbers so the inquiry has a computed source.
-- lesson.md:206 — the formula name says "Maan pinnalla" while the section also applies G = mg on other bodies; the next sentence covers it (C), as noted before.
 
 ## Checked
-- Delta: inquiry.json conclusion `explain` (after exp-1, exp-2) loses the criterion "Erotin simulaation laskemat arvot mittauksista"; the model answer still says the sim computes G = mg and only illustrates the model, so the model-value rule holds.
-- Each of the three remaining conclusion criteria (G/m constant in one place; mass invariant, weight varies; force meter measures interaction) is stated in the model answer and agrees with the theory and glossary.
-- Delta: check-3 loses "Erotan, että voimamittari mittaa painoa, ei massaa"; the three remaining criteria (mass in kg, invariant; weight a force in N measuring the interaction; G = mg with Moon g about one sixth) are all in the model answer.
-- Recomputed: 1,62/9,81 = 0,165, about 1/6; the model answer's "jousi venyy kuudesosan" follows from the proportional spring (Hooke range), consistent with the lesson's force-extension figure.
-- No criterion now asks for something the prompt or model answer does not give; no physics, number or option changed, and nothing else in the diff touches the sim, figures or exercises.
-- Content hash the same at the start and the end of the review.
+- Full review; the packet was regenerated during the review and the only change was the bracket removed from the prior-knowledge line in inquiry.json, which carries no physics.
+- Recomputed: 98,1 N; 1177 and 445 N; siirto 12/1,62 · 9,81 = 72,7 N (mistakes 19,44, 117,72, 7,41); check-2 8,8 m/s² (0,114, 44,9); exit 7,5 cm, 130 and 780 N.
+- Weight is presented as an interaction force that depends on the place, mass as unchanged; theory, summary, options, feedback and exit ticket agree.
+- G = mg and the proportional stretch carry their conditions; scope is FY3.
+- Figures viewed: G and 2G arrows act on the hung blocks in the ratio 1 : 2 with stretches x and 2x; the (m, G) lines fit the g values (Jupiter, Earth, Mars, Moon).
+- Simulation in a browser: G = mg, stretch and arrow proportional to G. Experiment 1 locks the body, experiment 2 the mass, and the rows record 98,1 N for 10 kg on Earth.
+- test_sims: 31 assertions pass.
+- Hash the same at the start and the end.

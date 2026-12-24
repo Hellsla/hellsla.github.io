@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 746496959811ec08
+CONTENT-HASH: 961434995ff1f9d0
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] exercises.json, tasks with added constants (L2-01, L3-03 …) — the constant follows the question or the answer instruction — move it into the situation paragraph, before the question.
 
 ## Checked
-- Delta (every Kaava re-set as `X &= Y` rows; round 1 Major item 16-22 re-checked). Captures in content/fi/FY3/fy3-16/review/shots, 1280 px, solutions open.
-- L3-1280-4 (16-22): eight rows, long left side on its own row, equals signs in one column, final fraction E_yht / (c_jää ΔT_jää + s) whole, no clipping.
-- L3-1280-3 (16-21), L3-1280-9 (16-24, m=ρV chain), L3-1280-8, L3-1280-2, L2-1280-1 (16-11, `\quad` row now a clean continuation), L2-1280-2 and -3 (16-12): aligned, intact.
-- Hash same at start and end.
+- Delta review (added constants; tolerances have no visual effect); captures current for this hash.
+- Opened: fy3-16-stage-exercises-390-1 to -3 (16-10 at phone width), open-exercises-L3-1280-4 (16-22); montage of 1280-1 to -3, L2-1280-1 to -5 and L3-1280 (16-20 to 16-24).
+- Constants render as LaTeX with units, lines wrap cleanly, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

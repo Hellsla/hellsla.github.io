@@ -70,7 +70,7 @@ Jännite on likimain nolla. Johtimen resistanssi on hyvin pieni, joten potentiaa
 Kuvan piirissä on kaksi silmukkaa, jotka kulkevat lähteen kautta. Toinen kulkee vastuksen $R_2$ kautta ja toinen vastuksen $R_3$ kautta. Kummassakin lähteen $9{,}0\,\text{V}$ jakautuu kahteen osaan. Vastuksen $R_1$ jännite on $3{,}0\,\text{V}$ ja haaran jännite on $6{,}0\,\text{V}$. Molemmat haarat kytkeytyvät samojen kahden pisteen välille, joten rinnakkaisten haarojen yli on sama jännite.
 
 ### Lintu johdolla
-Linnun jalat ovat saman johtimen kahdessa kohdassa. Kohdat ovat vain muutaman senttimetrin päässä toisistaan. Lintu on rinnakkainen haara jalkojen välissä olevalle johtimen pätkälle. Pätkän resistanssi on häviävän pieni. Siksi jalkojen välinen jännite on vain millivoltteja. Ohmin lain mukaan linnun läpi kulkee silloin häviävän pieni virta. Virtalain mukaan lähes koko virta jatkaa johdinta pitkin. Linnun potentiaali maahan nähden on suuri. Vaara syntyisi vasta, jos lintu koskettaisi samalla toista johdinta tai pylvästä, joiden potentiaali on eri. Ihmiselle tilanne ei ole vertailukelpoinen. Suurjännitejohtoa ei saa lähestyä, koska valokaari voi syntyä jo ilman kosketusta.
+Linnun jalat ovat saman johtimen kahdessa kohdassa. Kohdat ovat vain muutaman senttimetrin päässä toisistaan. Lintu on rinnakkainen haara jalkojen välissä olevalle johtimen pätkälle. Pätkän resistanssi on häviävän pieni. Siksi jalkojen välinen jännite on vain millivoltteja. Ohmin lain mukaan linnun läpi kulkee silloin häviävän pieni virta. Virtalain mukaan lähes koko virta jatkaa johdinta pitkin. Linnun potentiaali maahan nähden on suuri. Vaara syntyisi vasta, jos lintu koskettaisi samalla toista johdinta tai pylvästä, joiden potentiaali on eri. Ihmisen tilannetta ei voi verrata lintuun. Suurjännitejohtoa ei saa lähestyä, koska valokaari voi syntyä jo ilman kosketusta. Valokaari tarkoittaa, että sähkö hyppää ilman läpi.
 
 <figure class="unit-photo"><img src="pics/fy6/swallows-power-line.webp" alt="Kaksi pääskyä istuu johdolla. Taivas on sininen."><figcaption>Haarapääskyt johdolla. Kuvan johto on eristetty kaapeli. Linnut istuvat samalla tavalla myös paljailla johdoilla: molemmat jalat ovat saman johtimen kahdessa lähekkäisessä kohdassa.</figcaption></figure>
 
@@ -91,7 +91,7 @@ Kirchhoffin jännitelaki silmukalle:
 ```kaavat
 Kirchhoffin 2. laki :: \sum \Delta V = 0
 ```
-missä $\Delta V$ (V) on potentiaalin muutos silmukan kussakin osassa, kun silmukka kierretään kerran. Lähteessä miinusnavalta plusnavalle $\Delta V = +U$. Vastuksessa virran suuntaan $\Delta V = -RI$ ja virtaa vastaan $\Delta V = +RI$. Johtimessa $\Delta V = 0$. Yhden silmukan piirissä on kaksi vastusta. Laki antaa silloin $U - R_1 I - R_2 I = 0$ eli $U = R_1 I + R_2 I$.
+missä $\Delta V$ (V) on potentiaalin muutos silmukan kussakin osassa, kun silmukka kierretään kerran. Lähteessä miinusnavalta plusnavalle $\Delta V = +U$. Vastuksessa virran suuntaan $\Delta V = -RI$ ja virtaa vastaan $\Delta V = +RI$. Johtimessa $\Delta V = 0$. Jos yhden silmukan piirissä on kaksi vastusta, laki antaa $U - R_1 I - R_2 I = 0$ eli $U = R_1 I + R_2 I$.
 
 ```pysahdy
 Yhden silmukan piirissä vastukset ovat $R_1 = 20\,\Omega$ ja $R_2 = 10\,\Omega$. Kuinka monta kertaa suurempi on vastuksen $R_1$ jännite kuin vastuksen $R_2$ jännite ja miksi?

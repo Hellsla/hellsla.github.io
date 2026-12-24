@@ -1,22 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: a05b68c7484d355a
+CONTENT-HASH: 9ff29f478c633d82
 
 ## Blocking
 
 ## Polish
-- lesson.md:49 — "same direction as the original field" holds inside the loop, as step 2 says — add "inside the loop" (C).
-- lesson.md:81 — braking "the more strongly, the greater the speed" holds below the critical speed, which a fast train's brake can exceed; right for the lesson's cases — optionally add "at ordinary speeds" (C).
-- inquiry.json:302 — 8.8 m/s² is the average over the distance; with $F \propto v$ it is larger at 25 m/s — add "on average" (C).
-- inquiry.json:103 — only magnet drops are kept, not the steel object's (sim.js `finish`) — write "the latest magnet drop".
+- lesson.md:14 — in the ring figure the label $\overline{F}$ stands under the magnet's middle, about 20 units from its arrow; colour still ties them together — no change needed.
 
 ## Checked
-- New subsection, recomputed with vectors: flux into the page grows; induced field out of the page inside the loop; anticlockwise current, upwards in the rod (right side of the loop); force on the rod to the left, against the motion. All stated correctly.
-- Right-hand rule: step 3 matches the coil rule of fy7-3 (fingers with the current, thumb along the field inside); the force agrees with the open-hand rule of fy7-4, and the text names the right chapter for each.
-- Agreement with fy7-5: same rod, rails and field; its figure's positive upper end gives the same upward current in the rod.
-- Ring, tube and core pictures: ×/•, field, velocity and force arrows agree with Lenz's law, the alt texts, the misconception, check-1, virhe and the exit ticket.
-- Sim change: the slit tube draws small wall loops whose width grows with the force; howto says so. Model and simState are unchanged.
-- Sim values, Euler integration against simState on this page's preview: plastic 0.452 s, 4.43 m/s; Al 4.24 s, 195.6 mJ; Cu 6.68 s, 196.0 mJ; slit 0.819 s, 173.9 mJ; steel free fall.
-- Worked example 0.15 m/s, 0.29402 J → 0.29 J, share 0.096 %, 0.0025 K; pysähdy 0.059 W; energy figure to scale.
-- siirto 21 kN (mistakes 25, 9, 42), 8.75 m/s², 630 kJ; tarkistus-2 42.4 → 42 mW (mistakes 4.32, 0.518).
-- Each choice item has exactly one correct option and its feedback is right; koe-1 and koe-2 lock the object and vary the tube.
-- Mechanisms, energy wording and FY7 scope (no self-induction) hold; the air-resistance condition is now stated with the energy formula.
+- Ring figure (rendered): force on the magnet points left when approaching and right when moving away, against $\overline{v}$ both times; ⊗/⊙ and $\overline{B}_\text{ind}$ agree with the right-hand rule and the pole letters.
+- Tube figure (rendered): $\overline{F}_\text{j}$ up and $\overline{G}$ down start on the magnet and are equally long, as at steady speed; velocity is blue and apart from the forces; lower ring anticlockwise from above, field up, upper ring opposite.
+- Labels $\overline{F}_\text{j}$, $\overline{G}$, $\overline{F}$, $\overline{v}$ are on the right arrows; captions and alt texts match; no third-law pair on the magnet.
+- Simulation (run): force arrows start on the magnet, share one scale and are equal at terminal speed; ring directions follow Lenz's law; the slit tube has small loops.
+- Independent numerical integration gives 0.45, 4.24, 6.68 and 0.82 s, end speeds 4.43, 0.24, 0.15 and 1.49 m/s, and Q = 0, 195.6, 196.0 and 173.9 mJ: same as the simulation and every quoted value.
+- Worked example 0.29402 J, 0.1 %, 0.003 K; box 0.059 W; roller coaster 21 kN with mistakes 25, 9 and 42 kN; check 42 mW with mistakes 4.32 and 0.518: all recomputed.
+- Core figure: loops stay inside the laminations, field along the core.
+- Predictions, checks and error-spotting: one correct option each, feedback physics right; experiments vary only the tube.
+- Model limits (F = kv, no air resistance, estimated k for the slit) are stated; scope inside FY7.
+- Hash identical at the start and the end.

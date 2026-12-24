@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 39ed6e1f5e0af79b
+CONTENT-HASH: 82bd0446c59a1c4c
 
 ## Blocking
 
 ## Polish
-- solutions.md:219 (fy3-4-L1-09) — the conclusion still argues that $9.81\cdot10^{6}$ is closer to $10^{7}$ than to $10^{6}$, while the changed Principle gives the limit 3. Both give $10^{7}$ (C) — "the factor 9.81 is over 3, so $10^{7}\,\text{Pa}$".
-- solutions.md:257 (fy3-4-L2-09) — the row substitutes $1.01\cdot10^{5}\,\text{Pa}$ but writes $F = 1013\,\text{N}$; the shown value gives $1010\,\text{N}$ — write $1.013\cdot10^{5}\,\text{Pa}$ or $F \approx 1010\,\text{N}$. The order of magnitude does not change.
+- solutions.md:257 (fy3-4-L2-09) — the row substitutes 1,01·10⁵ Pa but writes F = 1013 N, which needs 101 325 Pa — write 1,013·10⁵ Pa or F ≈ 1010 N. Repeated; not part of this delta.
 
 ## Checked
-- Delta: only the Principle of fy3-4-L1-09 changed (the over-3 rule; earlier Polish item resolved). The rest was not reviewed again.
-- Recomputed: 1000 · 9.81 · 1000 = 9.81·10^6 Pa, 9.81 > 3 → 10^7 Pa = key.
-- Wrong options under the rule: 10 m → 9.8·10^4 → 10^5, 100 m → 10^6, 10 km → 10^8; each matches the solution and exactly one option is correct.
-- "A rough calculation is enough" holds: 9.8 is far from the limit 3.
-- fy3-4-L2-09 uses the same rule: 1013 N → 10^3 N; the extremes 665 N and 1365 N → 10^3 N.
-- answers.py runs. The hash was the same at the start and the end.
+- Delta review: L2-07 and L3-01 task texts, L2-09 feedback of the 10⁵ N option, figure fy3-4/manometer and its easy-Finnish texts.
+- L2-07: the new sentences describe the same set-up (one open arm, one arm to the closed tank); mean 14,5 cm, ρgΔh = 1422 Pa = 1,42 kPa, total 102 kPa.
+- Manometer rendered: gas side lower, Δh from the reference level to the open surface, so p > p₀; agrees with the task and the solution; the description gives no value or formula.
+- L3-01: the condition is now part of the question; 85 · 9,81 / 6000 = 0,139 m², so 0,14 m², rounded up to the safe side for a minimum.
+- L2-09: 101 325 Pa · 1 m² = 1,01·10⁵ N, a hundred times the right 1013 N; the feedback names the error correctly.
+- Hash the same at the start and the end.

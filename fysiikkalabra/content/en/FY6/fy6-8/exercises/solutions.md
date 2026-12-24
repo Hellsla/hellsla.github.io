@@ -59,7 +59,7 @@ The short-circuit current was not measured but is obtained by extending the line
 **Conversions:** Not needed: $1\,\text{V} : 1\,\text{A} = 1\,\Omega$.
 **Substitution:** $R_\text{s} = \dfrac{4.30\,\text{V} - 3.70\,\text{V}}{0.80\,\text{A} - 0.20\,\text{A}} = \dfrac{0.60\,\text{V}}{0.60\,\text{A}} = 1.0\,\Omega$
 **Answer:** $1.0\,\Omega$, two significant figures like the differences $0.60\,\text{V}$ and $0.60\,\text{A}$.
-**Reasonableness:** The source voltage is $E = 4.30\,\text{V} + 1.0\,\Omega \cdot 0.20\,\text{A} = 4.50\,\text{V}$, and the second measurement gives the same: $$\begin{aligned} &3.70\,\text{V} + 1.0\,\Omega \cdot 0.80\,\text{A} \\ &= 4.50\,\text{V} \end{aligned}$$. It may be a flat $4.5\,\text{V}$ battery, whose internal resistance is of the order of an ohm.
+**Reasonableness:** The source voltage is $E = 4.30\,\text{V} + 1.0\,\Omega \cdot 0.20\,\text{A} = 4.50\,\text{V}$, and the second measurement gives the same: $$\begin{aligned} &3.70\,\text{V} + 1.0\,\Omega \cdot 0.80\,\text{A} \\ &= 4.50\,\text{V} \end{aligned}$$. It may be a flat-pack $4.5\,\text{V}$ battery, whose internal resistance is of the order of an ohm.
 
 ## fy6-8-L2-02
 **Given:** source voltage $E = 6.0\,\text{V}$, internal resistance $R_\text{s} = 0.50\,\Omega$, load resistance $R = 5.5\,\Omega$
@@ -204,7 +204,7 @@ Nor is the internal resistance infinite even though the current is zero, because
 Under load the current is $I = E : (R + R_\text{s})$. The power produced by the battery is $P = EI$, the power converted in the internal resistance is $R_\text{s} I^2$ and the power in the load is $RI^2$.
 
 The expression for power comes from the formula for electric power (chapter *Electric power and heating of a resistor*).
-**Reading the graph:** The line of the new battery passes through the points $(0.10\,\text{A};\ 1.56\,\text{V})$ and $(0.50\,\text{A};\ 1.46\,\text{V})$ and that of the aged battery through the points $(0.10\,\text{A};\ 1.41\,\text{V})$ and $(0.50\,\text{A};\ 0.97\,\text{V})$. The points of both lie on both sides of the line.
+**Reading the graph:** The line of the new battery passes through the points $(0.10\,\text{A};\ 1.56\,\text{V})$ and $(0.50\,\text{A};\ 1.46\,\text{V})$ and that of the aged battery through the points $(0.10\,\text{A};\ 1.41\,\text{V})$ and $(0.50\,\text{A};\ 0.97\,\text{V})$. The points of both lie on the line or at most $0.01\,\text{V}$ from it.
 **Formula:** $$\begin{aligned} U_1 &= E - R_\text{s} I_1 \\ U_2 &= E - R_\text{s} I_2 \\ U_1 - U_2 &= R_\text{s}(I_2 - I_1) \\ R_\text{s} &= \dfrac{U_1 - U_2}{I_2 - I_1} \\ E &= U_1 + R_\text{s} I_1 \end{aligned}$$
 
 $$\begin{aligned} E - R_\text{s} I - RI &= 0 \\ I &= \dfrac{E}{R + R_\text{s}} \end{aligned}$$

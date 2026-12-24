@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6d194b6dcadc0e02
+CONTENT-HASH: 3882c23fce3b0096
 
 ## Blocking
-- (none)
+- none
 
 ## Polish
-- (none)
+- none
 
 ## Checked
-- Delta: only a capital letter after the bold Annettu/Given label (Esimerkkiaineisto: / Example data:) in L2-05, L2-07, L3-04.
-- Opened fi captures open-exercises-L2-1280-5 (L2-05), L3-1280-5 (L3-04), plus L2-1280-3/4/6/7/9 and L3-1280-4/6 for the surrounding layout; L2-07's own card was not separately found among the sampled captures, but it uses the identical template; the Annettu line renders correctly, maths, units and layout intact, no clipping or overflow.
+- Delta: L1-09 (11-9) task, hint and solution open: new explanation of breakdown strength, from my own 390 px element captures of the current preview (exercises/review holds no shots).
+- Rendering, wrapping, units, decimal comma and Finnish of the changed text; no clipping.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

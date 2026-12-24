@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: bbbe38eac621ebce
+CONTENT-HASH: 9beb18720bc8c263
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Capitalisation and sentence grammar after the change are correct in every edited task (e.g. fy8-5 mid-text removal reads "Kielen pituus on ...").
-- Diff only removes the prefix "Esimerkkiaineisto: " and capitalises the next word; no numbers, data, criteria or answers changed.
-- The tasks still open with the situation and end with the question; the data is plainly given, so the prefix label was redundant.
+- Delta only (packet diff).
+- potential hints checked against L1-08, L2-02 and L3-01; each points to the path from the zero point without the answer; L3-03 and L3-05 wording is clear.

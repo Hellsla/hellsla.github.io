@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f4b6d790673c1a20
+CONTENT-HASH: 28091f8adfd339f9
 
 ## Blocking
 
 ## Polish
-- exercises.json fy8-9-L2-11, text — the added formula calls the number of all potassium atoms $N$, while $A = \lambda N$ and the solution use $N$ for the K-40 nuclei only — say that $m$ is the mass of the potassium and that the formula gives the number of potassium atoms, or use another symbol such as $N_\text{K}$.
+- exercises.json:431, fy8-9-L2-11 — the given formula calls the number of all potassium atoms $N$, while $A = \lambda N$ needs the K-40 nuclei only — say that the formula gives the number of potassium atoms, or use $N_\text{K}$ (carried).
 
 ## Checked
-- Hash the same at the start and the end.
-- The added formula, the Avogadro constant and its unit are right and match the solution and the lesson's paragraph on N from mass.
-- L2-11 recomputed: 2,52·10^20 K-40 nuclei, λ = 1,757·10^-17 1/s, A = 4,43·10^3 Bq, so 10^4 Bq with the limit 3 used.
-- The range 100–180 g gives 3,2–5,7 kBq, as stated.
-- Using all the potassium atoms gives 3,8·10^7 Bq, the 10^8 distractor, and its feedback names that error; exactly one correct option.
+- Every line of the exercise set in the packet read, also the passages equal to the Finnish set. Hash the same at the start and the end.
+- All 22 numeric answers (L1, L2, L3) recomputed with an own script from the task data; they agree with answers.py and this language's exercises.json.
+- L2-11: 4433 Bq, so 10^4 Bq is the right order of magnitude.
+- Mistake values recomputed by hand and right; the table of L2-07 sums to 80.
+- L1-09: the figure code read; only graph C is right.
+- The simplified sentences keep the conditions of the decay law and the randomness of a single decay.

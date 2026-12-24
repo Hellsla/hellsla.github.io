@@ -243,5 +243,5 @@ Oikea taitekulma on $\alpha_2 \approx 49{,}5^\circ$, kolme merkitsevää numeroa
 **Kaava:** $k = \dfrac{\Delta(\sin\alpha_1)}{\Delta(\sin\alpha_2)} = \dfrac{n_2}{n_1}$, josta $n_2 = k\,n_1$, ja $\sin\alpha_2 = \dfrac{n_1 \sin\alpha_1}{n_2}$
 **Muunnokset:** Ei tarvita: sinit ja taitekertoimet ovat yksikköttömiä.
 **Sijoitus:** $k = \dfrac{0{,}90 - 0{,}30}{0{,}60 - 0{,}20} = \dfrac{0{,}60}{0{,}40} = 1{,}50$, joten $n_2 = 1{,}50 \cdot 1{,}00 = 1{,}50$. Sitten $\sin\alpha_2 = \dfrac{1{,}00 \cdot \sin 35{,}0^\circ}{1{,}50} = \dfrac{0{,}5736}{1{,}50} = 0{,}3824$, joten $\alpha_2 = 22{,}5^\circ$
-**Vastaus:** $n_2 \approx 1{,}50$ ja $\alpha_2 \approx 22{,}5^\circ$, kolme merkitsevää numeroa. Kuvaajan lukutarkkuus on noin $0{,}01$, joten taitekulma on tarkka noin $0{,}2^\circ$:n tarkkuudella.
+**Vastaus:** $n_2 \approx 1{,}50$ ja $\alpha_2 \approx 22{,}5^\circ$, kolme merkitsevää numeroa. Kuvaajan lukutarkkuus on noin $0{,}01$, joten taitekulma on tarkka noin $0{,}5^\circ$:n tarkkuudella.
 **Järkevyys:** Taitekerroin on lähellä taulukon akryylin arvoa $1{,}49$, ja kuvaajasta luettu $1{,}50$ on lukutarkkuuden sisällä. Taitekulma on pienempi kuin tulokulma $35{,}0^\circ$, kuten tiheämpään aineeseen siirryttäessä pitää.

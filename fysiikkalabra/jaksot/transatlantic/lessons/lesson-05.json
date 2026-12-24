@@ -213,8 +213,8 @@
     ],
     [
      "You need",
-     "a board, a sensor, wires, a computer",
-     "a board, a light sensor, a fixed resistor, an LED, a resistor, wires",
+     "a board, a breadboard, a sensor, wires, a computer",
+     "a board, a breadboard, a light sensor, a fixed resistor, an LED, a small resistor, wires",
      "paper or a spreadsheet"
     ]
    ],
@@ -321,7 +321,7 @@
    "items": [
     "With the power off, connect the supply leg of the sensor to the $5\\,\\text{V}$ pin, the output leg to A0 and the ground leg to GND (Figure 2).",
     "Type the program below, choose your board and port in the software and upload it.",
-    "Open the serial monitor. One temperature in ${}^\\circ\\text{C}$ appears every $10\\,\\text{s}$.",
+    "Open the serial monitor, the window of the software that shows what the board prints. One temperature in ${}^\\circ\\text{C}$ appears every $10\\,\\text{s}$.",
     "Write the first three values in your test log. Warm the sensor with a fingertip for $30\\,\\text{s}$ and watch the values rise. Let go and watch them fall."
    ],
    "ordered": true
@@ -334,7 +334,7 @@
   {
    "type": "kappale",
    "id": "a-code-2",
-   "text": "The line with $\\texttt{(v-0.5)}$ removes the $500\\,\\text{mV}$ offset, and the factor $100$ turns $10\\,\\text{mV}$ per ${}^\\circ\\text{C}$ into degrees. The function $\\texttt{delay}$ waits $10\\,000\\,\\text{ms}$. If your board is not a $5\\,\\text{V}$ board, your teacher gives you the right numbers for the second and third line."
+   "text": "The line with $\\texttt{(v-0.5)}$ removes the $500\\,\\text{mV}$ offset, and the factor $100$ turns $10\\,\\text{mV}$ per ${}^\\circ\\text{C}$ into degrees. The function $\\texttt{delay}$ waits $10\\,000\\,\\text{ms}$. If your board is not a $5\\,\\text{V}$ board, your teacher gives you the right numbers for the lines that start with $\\texttt{float v}$ and $\\texttt{float t}$."
   },
   {
    "type": "teksti",
@@ -357,10 +357,10 @@
    "id": "b-steps",
    "title": "Build B, step by step",
    "items": [
-    "With the power off, build the left branch of Figure 3: the light sensor from $5\\,\\text{V}$ to A0 and the fixed resistor from A0 to GND.",
-    "Build the right branch: pin 9 through the resistor to the long leg of the LED, and the short leg to GND.",
+    "With the power off, build the left branch of Figure 3: the light sensor from $5\\,\\text{V}$ to A0 and the fixed resistor (for example $10\\,\\text{k}\\Omega$) from A0 to GND.",
+    "Build the right branch: pin 9 through the small resistor (for example $330\\,\\Omega$) to the long leg of the LED, and the short leg to GND.",
     "Type the program below and upload it. Cover the sensor with your hand and uncover it.",
-    "If the LED does not follow the light, add one line that prints the reading, find the reading in light and in the dark and set the threshold between them."
+    "If the LED does not follow the light, print the reading: add $\\texttt{Serial.begin(9600);}$ inside $\\texttt{setup()}$ and $\\texttt{Serial.println(light);}$ after the line that reads A0, upload again and open the serial monitor (the window of the software that shows what the board prints). Find the reading in light and in the dark and set the threshold between them."
    ],
    "ordered": true
   },
@@ -483,6 +483,19 @@
    "ordered": true
   },
   {
+   "type": "avattava",
+   "id": "c-counts",
+   "summary": "Show the counts for build C",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "With the threshold $400$ the light switches three times: on at $15{:}00$, off at $16{:}00$ and on at $19{:}00$. With $300$ it switches once, on at $20{:}00$. The cloud at $15{:}00$ causes the two extra switches."
+     ]
+    }
+   ]
+  },
+  {
    "type": "taulukko",
    "id": "troubleshoot",
    "title": "Troubleshooting checklist",
@@ -511,7 +524,7 @@
     [
      "The reading jumps about",
      "A loose wire at A0",
-     "Press every wire at A0 into its hole."
+     "Press every wire at A0 into its hole on the board and on the breadboard (the plastic plate with holes that joins the parts)."
     ],
     [
      "The LED never lights",
@@ -589,7 +602,7 @@
    "id": "read-result",
    "title": "What does the result show?",
    "text": [
-    "Write two or three sentences. Start with what worked, then the evidence from your log, then what you would improve. A frame: “My [build] [worked / did not work] because [evidence from the log]. The hardest fault was [fault], and I fixed it by [one change]. Next I would [improvement].”",
+    "Draw the block diagram of your system: input, process, output (as in Figure 1). Then write two or three sentences. Start with what worked, then the evidence from your log, then what you would improve. A frame: “My [build] [worked / did not work] because [evidence from the log]. The hardest fault was [fault], and I fixed it by [one change]. Next I would [improvement].”",
     "Your build may fail at first and that is normal: a fault that you found and fixed is evidence of engineering, so report it. Tell another team about your hardest fault with “I expected … but I got …”; they ask how you checked it."
    ]
   },
@@ -610,7 +623,7 @@
    "id": "challenge",
    "title": "Engineering challenge: pass the test",
    "text": [
-    "Your build is a prototype. Now it must pass a test that a person other than you could repeat. You choose the test from the table, run it five times and record every try. Then you cause one fault on purpose, for example by moving one wire, and let your partner find it with the checklist. The aim is that you can show the system works and can fix it when it does not."
+    "Your build is a prototype. Now it must pass a test that a person other than you could repeat. Find the test of your build in the table. For builds A and B, run it five times and record every try. For build C, give your partner the table and the rule once and compare the decisions row by row. Then your partner causes one fault on purpose: in builds A and B by pulling out one end of one wire with the power off, in build C by changing one number in the sheet. You find the fault. The aim is that you can show the system works and can fix it when it does not."
    ]
   },
   {
@@ -648,8 +661,8 @@
    "title": "How to do it",
    "items": [
     "Write the test and the pass criterion in your test log before you run it.",
-    "Run the test five times and write what you got each time.",
-    "Your partner moves one wire (or changes one number in the sheet) without telling you. Find the fault with the checklist and write what you checked, in order.",
+    "Builds A and B: run the test five times (for B, one cover and one uncover is one run) and write what you got each time. Build C: compare your partner's decisions with yours, row by row.",
+    "Builds A and B: disconnect the power. Your partner pulls out one end of one wire and leaves it free, where it touches no metal, without telling you which one. Your partner never moves a wire to another pin. Then connect the power, find the fault with the checklist and write what you checked, in order. Disconnect the power again before you put the wire back. Build C: your partner changes one number in the sheet without telling you which one. Find it and write what you checked, in order.",
     "Write one sentence with the frame “I changed … because … Now …”."
    ],
    "lead": "The test is short. Take your time with the log.",
@@ -833,7 +846,7 @@
     {
      "type": "teksti",
      "text": [
-      "Answer: (a) $1446\\,\\text{bytes}$ is less than $2000\\,\\text{bytes}$, so it fits. (b) About $2.8\\,\\text{h}$. (c) About $11\\,\\text{h}$. The number of readings is a whole number, so it is rounded down. For a cup that cools in $20\\,\\text{min}$, the $30\\,\\text{s}$ interval gives $41$ readings, which is enough to see a curve, and a longer interval would give too few points. Check: a longer interval multiplies the time by the same factor, $4$, and $2.8\\,\\text{h}\\cdot 4\\approx 11\\,\\text{h}$."
+      "Answer: (a) $1446\\,\\text{bytes}$ is less than $2000\\,\\text{bytes}$, so it fits. (b) About $2.8\\,\\text{h}$. (c) About $11\\,\\text{h}$. The number of readings is a whole number, so it is rounded down. For a cup that cools in $20\\,\\text{min}$, the $30\\,\\text{s}$ interval gives $41$ readings and the $2\\,\\text{min}$ interval only $11$, so the $30\\,\\text{s}$ interval shows the shape of the curve better, and it still fits in the memory. Check: a longer interval multiplies the time by the same factor, $4$, and $2.8\\,\\text{h}\\cdot 4\\approx 11\\,\\text{h}$."
      ]
     }
    ]
@@ -1004,6 +1017,7 @@
     "build-c",
     "c-data",
     "c-steps",
+    "c-counts",
     "troubleshoot",
     "testlog",
     "log-row",

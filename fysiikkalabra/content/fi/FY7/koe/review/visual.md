@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9b47b5576d88981b
+CONTENT-HASH: 207a4a659690be07
 
 ## Blocking
 
 ## Polish
-- [Minor] fy7-k2 graph — the white boxes of "(80; 1,4)" and "(240; 4,3)" hide stretches of the fit line, and each sits beside a neighbouring point (120 V, 200 V) — move them clear of the line, e.g. below right of 80 V and above left of 240 V.
-- [Minor] k7 c) Kysytty — "onko se satunnaista vai systemaattista" does not agree with "poikkeama" — "onko se satunnainen vai systemaattinen".
-- [Minor] k7 c) Sijoitus (390 px) — the two inline \tfrac fractions with units are very small — use \dfrac.
+- [Minor] fy7-k7 c) substitution (page-390-58) — the inline \tfrac fractions with units are still very small — use \dfrac.
+- [Minor] solutions.md fy7-k5 a) Järkevyys — "Hilavakio on muutaman aallonpituuden kokoinen, ja vastaa" has a wrong comma (shared subject) — "kokoinen ja vastaa".
 
 ## Checked
-- Captures current for this hash. Opened contact sheets 1–5 and 10; page-390-13 (k2 a) and page-390-55 (k7 c) at full size; figures 1–4, the k2 graph also enlarged.
-- Changes since the last PASS: "kuoren" (k1 i), "magneettivuon tiheys", "hilavakio", the Δ(r²) sentence in k2 a, the summed uncertainty in k7 c. All render as LaTeX, nothing clipped, terms consistent in this exam.
-- Unchanged text beyond these was only triaged on the contact sheets; its earlier PASS is relied on.
+- Delta: terms kuori, magneettivuon tiheys, hilavakio; Δ(r²) sentence; k7 c uncertainty sum; moved graph labels.
+- fig-2-390: both point labels now clear of the fit line and points (earlier Polish fixed).
+- page-390-13, -53, -58; contact-2 and contact-5: layout intact, no clipping seen.
+- 1280 px not re-inspected; unchanged layout relies on the last PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

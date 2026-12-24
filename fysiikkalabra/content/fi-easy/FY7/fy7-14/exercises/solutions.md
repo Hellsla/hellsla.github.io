@@ -70,7 +70,7 @@
 **Kaava:** $$\begin{aligned} \Delta s &= 2nd \\ \frac{\Delta s}{\lambda} &= \frac{2nd}{\lambda} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita. Paksuus ja aallonpituus ovat kumpikin nanometreinä.
 **Sijoitus:** $\Delta s = 2 \cdot 1{,}33 \cdot 300\,\text{nm} = 798\,\text{nm}$, joten $\dfrac{\Delta s}{\lambda} = \dfrac{798\,\text{nm}}{532\,\text{nm}} = 1{,}5$
-**Vastaus:** $1{,}5$ aallonpituutta, kaksi merkitsevää numeroa kuten paksuus $300\,\text{nm}$.
+**Vastaus:** $1{,}50$ aallonpituutta, kolme merkitsevää numeroa kuten paksuus $300\,\text{nm}$.
 **Järkevyys:** Matkaero on suurempi kuin kalvon kaksinkertainen paksuus $600\,\text{nm}$, koska aallonpituus kalvossa on lyhyempi. Tulos $1{,}5 = 1 + \tfrac{1}{2}$ on muotoa $k + \tfrac{1}{2}$ arvolla $k = 1$. Siksi saippuakalvo heijastaa tässä kohdassa vihreää laservaloa voimakkaasti.
 
 ## fy7-14-L1-09

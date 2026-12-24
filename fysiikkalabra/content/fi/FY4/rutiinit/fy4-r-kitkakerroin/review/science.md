@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6ab075dfc54043c0
+CONTENT-HASH: 99db6bd37dcb5bb0
 
 ## Blocking
 
@@ -11,9 +11,7 @@ None.
 
 ## Checked
 
-- Delta, earlier Blocking 1 fixed: feedback `kk-massa` now says that the normal force is as large as the weight, in fi, en and fi-easy. "Pinnalla / surface" also fits the block on a table.
-- Every hand-computed test (4) recomputed from my own formulas: all match.
-- All 300 rows recomputed: answer, sn and every error value agree. No error value lies near the answer (closest 56 %), and with the page's 2 % rule each error value gets its own feedback in every row.
-- μ is 0.10–0.80 in every row, which is possible for a box, a wooden block and a chest.
-- The conditions are stated: horizontal pull, horizontal surface, constant velocity. So F_μ = F and N = mg are justified.
-- Terms: liukukitka and liukukitkakerroin, en sliding friction. The coefficient has no unit. No picture.
+- Delta review: one hand test replaced; formulas, ranges and texts unchanged.
+- 60.0 N / (18.0 kg · 9.81 m/s²) = 0.3398 → 0.340: right. All 4 tests agree with my own formulas.
+- All 300 rows of the regenerated table recomputed (answer and both error values): 0 mismatches.
+- The two error values of a row now differ by at least 2.5 %, so `kk-massa` and `kk-nurin` are told apart. No error value within 56 % of its answer; μ is 0.10–0.80.

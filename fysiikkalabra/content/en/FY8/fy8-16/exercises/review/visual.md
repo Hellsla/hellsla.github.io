@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 82b8bc39f3d5254e
+CONTENT-HASH: 53696e7d95e65d76
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions, graph-reading task — the stacked unit fractions in running text raise the line height (untouched text, as before).
 
 ## Checked
-- Delta: the solution's "65–71 km/s/Mpc" (LaTeX, en dash, unit intact) and the figure description added in figures.json.
-- Opened fig-11-390 (the graph the solution reads), open-exercises-L2-1280-1 and L3-1280-1: solution blocks, aligned rows and fractions inside their cards, nothing clipped.
-- Hash re-run at end: unchanged.
+- Delta: new wavelength and solution of task 16-1, three-figure answer of 16-20, reworded Principle of 16-21, mistake feedback.
+- Opened 16-1 and 16-20 at 360 px with solutions (side by side), 16-21 at 1280 px, and 16-11 at 360 px with a wrong value entered (preview page).
+- New numbers agree between task, solution and answer; calculation rows aligned; feedback wraps inside the card; no clipping, KaTeX errors or horizontal overflow at 360 and 1280 px.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

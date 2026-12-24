@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2977bcbdb1f67183
+CONTENT-HASH: 952044414f4ce9e3
 
 ## Blocking
 
 ## Polish
-- [Minor] sim readout (en) — carried from the previous round: "G = mg = 2480.0 N" shows one decimal while the bar label reads 2480 N; harmless.
+- [Minor] content/en/FY3/fy3-1/lesson.md:99 (carried, unchanged) — "The factor is the same number" has no clear referent in a long paragraph — start a new paragraph: "The value of $g$ is the same number as ...".
 
 ## Checked
-- delta (inquiry.json only: one item removed from each of two criteria lists): stage-tutki-390-3, open-exit-1280, open-tarkista-1280-4 (self-assessment rows). Lists end cleanly after the removal, KaTeX renders, nothing clipped, layout intact. Figures and sim untouched by the diff.
+- Delta, own captures of the built preview: #virhe at 360, 390 and 1280 px, before and after answering with the correct choice.
+- Feedback's two-row aligned display renders, aligned at = and ≈, inside its card; no clipping, no horizontal overflow, no raw TeX.
+- Changed picture fy3-1-scene: scene figure at 390 px; both panels intact and legible, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

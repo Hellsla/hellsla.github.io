@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 0508d90b39a449f8
+CONTENT-HASH: c501f427722897d0
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- Solution Oletukset: the thermostat cycles in a real sauna; "täydellä teholla" now states the assumption, which is enough.
+- content/fi/FY6/fy6-7/exercises/solutions.md:125 — "Hinta saadaan vasta kertomalla energia hinnalla" selittää hintaa hinnalla (ennestään) — "Maksettava summa saadaan vasta kertomalla energia yksikköhinnalla."
 
 ## Checked
-- Question now says "täydellä teholla": the assumption is explicit and matches the solution.
-- 10^4 feedback "yli kolme kertaluokkaa" is right (7200 s vs 2 s: ratio 3600 = 3,6 orders); "120 min" fixes the unit slip.
-- Solution's last comparison fixed: 5,76e7 J : 3,9e5 J = 148, "noin 150 kertaa" correct; empty closing sentence repaired.
-- Wrong choices (s, 120 min read as 120 s, kilo twice) each name a real error with its result computed; range 1,5-2,5 h stays at 10^8 J.
-- Finnish: case after number+unit fine.
+- Muutettu lause "kilowattitunti on energian yksikkö" on fysikaalisesti oikein, hyvää suomea ja sopii L1-06:n vaihtoehtopalautteeseen ("energian yksikkö, ei rahan").
+- Delta only: unchanged exercises not re-read.

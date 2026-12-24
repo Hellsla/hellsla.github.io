@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9731f3837d290bba
+CONTENT-HASH: eb9b3a1358908d31
+Delta review of the merge (23.12.2026): only the combination of the two branches was judged; the rest is not re-judged.
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] Sovella solution s1, "Sijoitus" — mixed precision (7,19 / 43,14 · 10^-6 N) before rounding to 36 µN — keep one number of figures in intermediate rows.
-- [Minor] fy9-sahkokentta-s1-fbd — body drawn as a square while the situation sketch shows a sphere — draw a small circle.
-- [Minor] "Mikä vaihe oli sinusta vaikein?" chips — "Kuvaaja" offered for tasks with no graph — for science/pedagogy: template matter, not this unit.
+- [Minor] sovella/solutions.md s3 "Also accepted", part c — for science: with noin $354\,\text{pF}\cdot\text{mm}$ one gets 8.85, so the accepted 8.8 looks inconsistent beside the answer 8.9 (the unrounded fit 353.7 gives 8.84) — write "noin $353{,}7\,\text{pF}\cdot\text{mm}$" there.
 
 ## Checked
-- Round 2 full review, brief: contact sheets 1–4 opened (#1–#48): opening, key concepts at 390 px (the changed "potentiaali" phrase fits, no clipping), Pohdinta, Ennusta, Tutki graph, Teoria, figures (kartta, kipina, levyt, etuvastus), Esimerkit, Sovella solutions, Tehtävät, Testaa ja arvioi, teacher page.
-- No overflow, clipped formulas or layout regressions seen; layout unchanged since round 1.
+- 360 px captures: teoriatiivistelma (plates figure, W for energy) and s3 (C vs 1/d graph enlarged: circled points (0.40; 164) and (0.90; 341), k and 22 pF labels clear; numbers match text, description and marking).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

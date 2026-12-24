@@ -23,12 +23,12 @@ r, m = sim(40, 0.15, 0.30)
 a["inq-exp2-vir"] = m - T                                          # experiment 2, n = 40: mean − T = 2,6995 s − 2,40 s = 0,2995 s (about 0,30 s)
 a["inq-exp3-suhde"] = half(sim(40, 0.30, 0.0)[0]) / half(sim(40, 0.05, 0.0)[0])    # half-range at δ_sat 0,30 s over that at 0,05 s: 0,525 / 0,085 = 6,2
 coins = [27.9, 28.1, 28.0, 27.8, 28.2]
-a["inq-siirto"] = (mean(coins) - 0.8) / 5                          # one coin: (28,0 g − 0,8 g) / 5 = 5,44 g
+a["inq-siirto"] = (mean(coins) - 1.8) / 5                          # one coin: (28,0 g − 1,8 g) / 5 = 5,24 g
 a["inq-siirto-ilman-korjausta"] = mean(coins) / 5                  # mistake: zero error forgotten = 5,6 g
-a["inq-siirto-ei-jakoa"] = mean(coins) - 0.8                       # mistake: five coins, not one = 27,2 g
-a["inq-siirto-korjaus-per-kolikko"] = mean(coins) / 5 - 0.8        # mistake: zero error subtracted from one coin = 4,8 g
-t5 = [2.36, 2.41, 2.38, 2.46, 2.39]
-a["inq-check2"] = half(t5) / mean(t5) * 100                        # relative error = 0,05 s / 2,40 s = 2,08 % (key: the exact value; shown answer 2 %)
+a["inq-siirto-ei-jakoa"] = mean(coins) - 1.8                       # mistake: five coins, not one = 26,2 g
+a["inq-siirto-korjaus-per-kolikko"] = mean(coins) / 5 - 1.8        # mistake: zero error subtracted from one coin = 3,8 g
+t5 = [4.72, 4.82, 4.76, 4.92, 4.78]
+a["inq-check2"] = half(t5) / mean(t5) * 100                        # relative error = 0,10 s / 4,80 s = 2,08 % (key: the exact value; shown answer 2,1 %)
 ex = [3.12, 3.25, 3.07, 3.31, 3.19, 3.15]
 a["inq-example-mean"] = mean(ex)                                   # worked example: mean = 19,09 s / 6 = 3,18 s
 a["inq-example-half"] = half(ex)                                   # half-range = (3,31 s − 3,07 s) / 2 = 0,12 s

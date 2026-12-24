@@ -18,5 +18,15 @@
  "kaasu laajenee": "kaasu laajenee",
  "Kuvaaja mittakaavassa: sylinterissä olevan kaasun paine p tilavuuden V funktiona. Paine pysyy vakiona, kun kaasu laajenee: kuvaaja on vaakasuora jana pisteestä (1,0 l; 250 kPa) pisteeseen (4,0 l; 250 kPa), ja nuoli osoittaa laajenemisen suuntaa. Ruudukon väli on 1,0 l ja 50 kPa.": "Kuvaaja mittakaavassa. Sylinterissä olevan kaasun paine p on tilavuuden V funktiona. Paine pysyy vakiona, kun kaasu laajenee. Kuvaaja on vaakasuora jana pisteestä (1,0 l; 250 kPa) pisteeseen (4,0 l; 250 kPa). Nuoli osoittaa laajenemisen suuntaa. Ruudukon väli on 1,0 l ja 50 kPa.",
  "kylmä ulkoilma": "kylmä ulkoilma",
- "lämmin sisätila": "lämmin sisätila"
+ "lämmin sisätila": "lämmin sisätila",
+ "(V, p)-kaaviokuva lämpövoimakoneen kierrosta: (1) kaasua lämmitetään, ja se laajenee suuremmassa paineessa, (2) kaasu jäähdytetään samassa tilavuudessa pienempään paineeseen, (3) kaasua jäähdytetään, ja se puristetaan takaisin pienemmässä paineessa ja (4) kaasu lämmitetään samassa tilavuudessa takaisin suurempaan paineeseen. Kierron rajaama suorakulmion ala on kaasun nettotyö: laajenemisessa tehty työ on suurempi kuin paluuseen kuluva työ.": "(V, p)-kaaviokuva lämpövoimakoneen kierrosta: (1) kaasua lämmitetään, ja se laajenee suuremmassa paineessa, (2) kaasu jäähdytetään samassa tilavuudessa pienempään paineeseen, (3) kaasua jäähdytetään, ja se puristetaan takaisin pienemmässä paineessa ja (4) kaasu lämmitetään samassa tilavuudessa takaisin suurempaan paineeseen. Kierron sisään jäävän suorakulmion ala on kaasun nettotyö. Laajenemisessa tehty työ on suurempi kuin paluuseen kuluva työ.",
+ "1. laajeneminen": "1. laajeneminen",
+ "lämmitys": "lämmitys",
+ "3. puristus": "3. puristus",
+ "jäähdytys": "jäähdytys",
+ "nettotyö": "nettotyö",
+ "ala = laajenemisen työ": "ala = laajenemisen työ",
+ "ala = laajenemisen työ ": "ala = laajenemisen työ ",
+ " paluun työ": " paluun työ",
+ "paluun työ": "paluun työ"
 }

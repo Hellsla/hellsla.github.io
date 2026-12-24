@@ -105,6 +105,7 @@
       var best = wordScore(raw, st, row, 1);
       if (len(raw) > 1 && Object.prototype.hasOwnProperty.call(syn, st)) syn[st].forEach(function (alt) { best = Math.max(best, wordScore(alt, alt, row, 0.8)); });
       if (Object.prototype.hasOwnProperty.call(fuzzy, st)) fuzzy[st].forEach(function (alt) { best = Math.max(best, wordScore(alt, alt, row, 0.5)); });
+      if (!best && len(raw) === 1 && terms.length > 1 && words(plain(row.n || "")).indexOf(raw.toLowerCase()) !== -1) best = 20;   // a letter of the title among other words: Newton's, X-ray
       if (!best) return 0;
       total += best;
       if (a.indexOf(st) !== -1 || (len(raw) === 1 && ((row.y || []).indexOf(raw) !== -1 || (row.z || []).indexOf(raw) !== -1))) inTitle++;

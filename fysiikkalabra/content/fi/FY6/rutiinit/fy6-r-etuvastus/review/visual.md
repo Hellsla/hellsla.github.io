@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 11d61f0b1f5e82b4
+CONTENT-HASH: da22c973cf4d3314
 
 ## Blocking
 None.
@@ -9,6 +9,5 @@ None.
 - [Minor] resistanssi tilanne — the series resistor is only in the picture; write "LED ja etuvastus kytketään sarjaan …".
 
 ## Checked
-- Current 360 px captures fi, en, fi-easy (resistanssi in all three), solution open.
-- Earlier, at this same hash: own renders of every variant, three languages, 360 and 1280 px (360 viewed).
-- Both variants; picture rutiini-etuvastus.png: symbols, polarity and current arrows consistent; no overflow.
+- Delta review (error-value formulas, two range limits, hand tests, generated rows); only the fi 360 px capture was looked at (card after one wrong check, solution open). Numbers, units, fraction and circuit picture correct; nothing clipped.
+- Other languages unchanged, not re-checked.

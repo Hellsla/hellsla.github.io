@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ddcdf20a0e7b4612
+CONTENT-HASH: ad4d2c0641b050a1
 
 ## Blocking
 
 ## Polish
-- inquiry.json check (explain, hissi), model — the condition now stands in the model answer, but the prompt still says "riippumatta nostonopeudesta" with no condition; the start and stop phases are a fair level simplification (C). Optionally "kun hissi nousee tasaisella nopeudella" in the prompt too, so the prompt and the model answer match.
+- sim-spec.md (last line; not shown to students) — 'työ muuttuu lämmöksi' breaks the guardrail wording; write that the work raises the water's internal energy.
 
 ## Checked
-- Delta only: the hissi explain model answer now says "Kun hissi nousee tasaisella nopeudella, sen nostovoima on kuorman painon suuruinen". This adds the condition (type B) that F = G needs, and it agrees with the theory's nostotyö (laatikko nostetaan tasaisella nopeudella), figure 5 and the pysähdy task at line 364.
-- W = Fs = Gh, P = W/t and "kaksi kertaa nopeampi → kaksinkertainen teho" all hold when the hissi rises at constant speed (same W in half the time); units J and 1 W = 1 J/s are right.
-- No numbers, symbols or other activities changed; my earlier PASS holds for the rest (hash 89ccb788eb9de7bf → ddcdf20a0e7b4612, start and end hashes equal).
+- Full review. Recomputed: 600 and 1200 J, 120 and 30 W; siirto 240 W (mistake 9,6); check-2 180 J (240, 120); spring ratio 1 : 3; weight 98 N; exit 20 J.
+- W = Fs, P = W/t = Fv and W = mgh carry their conditions; scope is FY3.
+- Figures viewed: F = G on the box lifted at constant speed, motion arrows are not drawn as forces, spring graph 40 N at 0,20 m gives 4,0 J. Joule's experiment: the work raises the internal energy, value 4,16 J/(g·K); the table is labelled as invented.
+- Simulation in a browser: W = Fs, P = W/t; at 60 N, 10 m and 5 s it gives 600 J and 120 W. Experiment 1 locks F and t, experiment 2 F and s.
+- The 'Vedä' button works with Enter and Space, and the speed changes only the pace.
+- test_sims: 23 assertions pass.
+- Hash the same at the start and the end.

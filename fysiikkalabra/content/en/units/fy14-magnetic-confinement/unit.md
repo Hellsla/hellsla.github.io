@@ -144,7 +144,7 @@ The radius $r$ is called the **gyroradius**. A stronger field gives a smaller ci
 
 Usually the velocity has a part along the field, $v_{\parallel} = v\cos\theta$, and a part across it, $v_{\perp} = v\sin\theta$. The angle $\theta$ is the **pitch angle**. The field does not affect $v_{\parallel}$, so the particle circles *around* a field line and slides *along* it: its path is a **helix**. The particle is tied to its field line, but it can run freely along it.
 
-In a **magnetic mirror** the field is stronger at both ends. As a particle moves into the stronger field, more of its motion turns into circling and $v_{\parallel}$ shrinks. If $v_{\parallel}$ reaches zero, the particle turns back. (In the figure below, the velocity is drawn turned into the plane of the page, so that both of its parts can be seen.) The condition for this is below: $B_0$ is the field in the middle and $B_{\max}$ the field at the ends.
+In a **magnetic mirror** the field is stronger at both ends. As a particle moves into the stronger field, more of its motion turns into circling and $v_{\parallel}$ shrinks. If $v_{\parallel}$ reaches zero, the particle turns back. (In the figure below, the velocity is drawn turned into the plane of the page, so that both of its parts can be seen.) The condition for this is below: $\theta$ is the pitch angle in the middle, where the field is $B_0$, and $B_{\max}$ is the field at the ends.
 
 ```latex
 \sin^2\theta \geq \frac{B_0}{B_{\max}}
@@ -239,7 +239,7 @@ T &= \frac{2 \pi \cdot 3.344 \cdot 10^{-27}\ \text{kg}}{1.602 \cdot 10^{-19}\ \t
 
 ## Common misconception
 
-"The magnetic field pushes the particles towards the centre of the machine." It does not. The force on each particle points to the centre of its own small circle, not to the centre of the plasma. A magnetic field cannot stop motion *along* the field lines at all, and it holds particles *across* the field lines only because they circle around them. That is why the shape of the field lines matters so much: closed (a torus), twisted, and without ends.
+"The magnetic field pushes the particles towards the centre of the machine." For a single particle it does not. The force on each particle points to the centre of its own small circle, not to the centre of the plasma. (A large current in the plasma can give the plasma as a whole a net inward force: this is the *pinch*, met later in the course.) A magnetic field cannot stop motion *along* the field lines at all, and it holds particles *across* the field lines only because they circle around them. That is why the shape of the field lines matters so much: closed (a torus), twisted, and without ends.
 
 A second mistake is to think that the magnetic force speeds the particles up or heats them. It does no work, because it is always perpendicular to the velocity. A plasma is heated in other ways, for example by its own current, by beams of fast atoms or by radio waves.
 

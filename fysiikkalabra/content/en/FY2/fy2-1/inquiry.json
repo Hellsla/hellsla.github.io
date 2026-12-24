@@ -249,7 +249,7 @@
         "choices": [
           {
             "text": "The mechanical energy decreases and the thermal energy increases, and the total energy stays the same.",
-            "feedback": "Correct. The mechanical energy decreases from about $981\\,\\text{J}$ to about $143\\,\\text{J}$, and the thermal energy increases from zero to about $838\\,\\text{J}$. The total energy stays $981\\,\\text{J}$.",
+            "feedback": "Correct. The mechanical energy decreases and the thermal energy increases. For example, at $16\\,\\text{s}$ the mechanical energy is only about $143\\,\\text{J}$ and the thermal energy about $838\\,\\text{J}$. The total energy stays $981\\,\\text{J}$.",
             "correct": true
           },
           {

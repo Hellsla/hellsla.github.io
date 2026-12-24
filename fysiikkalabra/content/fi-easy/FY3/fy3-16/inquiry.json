@@ -244,17 +244,13 @@
           "feedback": "Painotettu keskiarvo antaa saman tuloksen kelvineinä ja celsiusasteina. Asteikot eroavat nimittäin vain vakiolla. Virhe on muualla: laskussa ei ole jään sulamista."
         },
         {
-          "text": "Laskussa ei huomioitu jään sulamista. Vesi voi luovuttaa vain $4190 \\cdot 0{,}60 \\cdot 25\\,\\text{J} \\approx 63\\,\\text{kJ}$. Kaiken jään sulattaminen vaatisi $$\\begin{aligned} &334\\,\\text{kJ/kg} \\cdot 0{,}80\\,\\text{kg} \\\\ &\\approx 267\\,\\text{kJ} \\end{aligned}$$. Jää sulaa vain osittain, ja lämpötila on $0\\,{}^\\circ\\text{C}$.",
-          "feedback": "Oikein. Vesi jäähtyy $0\\,{}^\\circ\\text{C}$:seen ja sulattaa jäätä $63\\,\\text{kJ} / 334\\,\\text{kJ/kg} \\approx 0{,}19\\,\\text{kg}$. Jäätä jää noin $0{,}61\\,\\text{kg}$, ja seoksen lämpötila on $0\\,{}^\\circ\\text{C}$.",
+          "text": "Laskussa ei huomioitu jään sulamista.",
+          "feedback": "Oikein. Vesi jäähtyy $0\\,{}^\\circ\\text{C}$:seen ja sulattaa jäätä $63\\,\\text{kJ} / 334\\,\\text{kJ/kg} \\approx 0{,}19\\,\\text{kg}$. Jäätä jää noin $0{,}61\\,\\text{kg}$, ja seoksen lämpötila on $0\\,{}^\\circ\\text{C}$. Tässä vesi voi luovuttaa vain $4190 \\cdot 0{,}60 \\cdot 25\\,\\text{J} \\approx 63\\,\\text{kJ}$, mutta kaiken jään sulattaminen vaatisi $$\\begin{aligned} &334\\,\\text{kJ/kg} \\cdot 0{,}80\\,\\text{kg} \\\\ &\\approx 267\\,\\text{kJ} \\end{aligned}$$.",
           "correct": true
         },
         {
           "text": "Jään massa pitäisi kertoa sulamislämmöllä, mutta vedelle ei tarvitse tehdä mitään.",
           "feedback": "Vedelle on laskettava luovutettu energia $cm\\Delta T$. Sillä energialla jään sulamista verrataan. Molemmat energiat tarvitaan siis."
-        },
-        {
-          "text": "Laskussa ei ole virhettä, koska seoksen lämpötila on aina lähtölämpötilojen välissä.",
-          "feedback": "Tulos on kyllä lähtölämpötilojen välissä. Painotettu keskiarvo kuitenkin olettaa, että kaikki aine on nesteenä. Jään sulaminen vaatii energiaa, jota 25-asteinen vesi ei tässä riitä antamaan."
         }
       ],
       "optional": true
@@ -289,7 +285,8 @@
     {
       "id": "tehtavat",
       "stage": "sovella",
-      "type": "exercises"
+      "type": "exercises",
+      "text": "Käytä näitä arvoja, jos tehtävä ei anna muita: veden $c_\\text{v} = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$, jään ominaissulamislämpö $s = 334\\,\\text{kJ/kg}$ ja veden ominaishöyrystymislämpö $r = 2260\\,\\text{kJ/kg}$."
     },
     {
       "id": "check-1",

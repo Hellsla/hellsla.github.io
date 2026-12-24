@@ -53,7 +53,7 @@ reveals stay closed) until it is opened. Text fields are markdown with `$…$` L
 | `hook` | `text`, optional `question` | the phenomenon, in the lesson's voice, and the question it raises |
 | `text` | `text` | a paragraph wherever one is needed |
 | `choice` | `prompt`, `choices: [{text, correct?, feedback}]`, optional `justify`, `reveal`, `layout`, `solution` | radio buttons; feedback for the chosen option after *Vastaa*. With `reveal: {"after": "<experiment id>", "min": n}` the choice is a **prediction**: it locks on commit and its feedback stays hidden until that experiment has recorded `min` measurements. A prediction the simulation cannot test (which explanation is right, when the sim draws only the model's result) uses `reveal: {"after": "<theory id>"}` instead: its feedback appears once that theory section has been on screen. `reveal.pending` (plain text, no markdown) replaces the waiting message, e.g. where the evidence is ("Feedback opens with the box “After the visit”."). `justify: true` adds an optional written reason. `layout: "models"` presents the options as competing explanations. |
-| `experiment` | `intro`, `initial: {param: value}`, `locked: [param]`, `vary: param`, `measure: [key or {key, label}]`, optional `predict` (below), `units: {param: unit}`, `names: {param: label shown instead of the key}`, `values: {param: {value: words}}` (a select's option named in the *Alkutila* line, e.g. `{"kitka": {"1": "pieni kitka"}}`), `min`, `question` | a guided investigation on the page's simulation: *Aseta alkutila* sets `initial` and locks `locked`, the student changes `vary`, *Kirjaa mittaus* records `vary` and every `measure` key of `simState` into a table, *Nollaa* resets. A linked prediction is revealed at `min` rows (default 2); the optional `question` (a `choice`, `numeric` or `explain`) appears at the same point. |
+| `experiment` | `intro`, `initial: {param: value}`, `locked: [param]`, `vary: param`, `measure: [key or {key, label, decimals?}]`, optional `predict` (below), `units: {param: unit}`, `names: {param: label shown instead of the key}`, `values: {param: {value: words}}` (a select's option named in the *Alkutila* line, e.g. `{"kitka": {"1": "pieni kitka"}}`), `min`, `question` | a guided investigation on the page's simulation: *Aseta alkutila* sets `initial` and locks `locked`, the student changes `vary`, *Kirjaa mittaus* records `vary` and every `measure` key of `simState` into a table, *Nollaa* resets. A linked prediction is revealed at `min` rows (default 2); the optional `question` (a `choice`, `numeric` or `explain`) appears at the same point. |
 | `interpret` | `text`, optional `question` | a supplied representation (markdown table, inline SVG, measurements) and a question on it |
 | `numeric` | `prompt`, `answer`, `unit`, `tolerance` (relative, default 0.02), optional `mistakes: [{value, feedback}]`, `hints`; `solution` (required: the complete steps of NOTES.md §3 "Complete solutions", shown behind *Näytä ratkaisu*) | the same browser-side check as the exercises (decimal comma or point, empty and non-numeric input asked again, two tries before pointing at the solution) plus feedback for listed common mistakes |
 | `explain` | `prompt`, `model`, `criteria: [text]`, optional `pair` | a written explanation; a button shows the model answer and the self-assessment checklist |
@@ -134,6 +134,21 @@ course's `exercise_levels` says otherwise. The stages are a frame, not a templat
 depends on the topic (NOTES.md §5). Options are shown in a seeded shuffle, so no text may refer to an option by its
 letter or place (the validator rejects it).
 
+
+### A measurement that is not made yet
+
+*Kirjaa* refuses a reading that waits for the student's action (existing message `exp_no_value`):
+
+- `simState.pending`: a list of the keys that have no measurement yet (`['aika', 'vLoppu']` before the fall ends). Use it when the
+  key holds a number before the run (0) or the sim has no `running`.
+- A key that is `null` in a sim with `running`, until `done`.
+- Any key while `settling` is true, `arrived` is false, or `done` is false in a sim without `running`.
+- `0`, and `null` in a sim without a run (fy7-11: the ray does not leave the prism), are results and are recorded.
+
+`measure: [{key, label, decimals: n}]` fixes the decimals of a column when three significant digits lose the result (fy7-4,
+247,75 g). Without it: three significant digits. A value under 10⁻⁶ is written as 0. `scripts/test_inquiry.py` lists the
+experiments that start without a measurement (`UNMEASURED`) and tests both directions in every lesson.
+
 ## Page behaviour (`templates/inquiry.js`)
 
 Everything runs in the browser; nothing is sent anywhere. A student's choices and written answers are kept in
@@ -168,6 +183,38 @@ and marks its label "(vakio)"), `reset()`, `pause()`, `resume()`. A sim that pas
 adapter does not declare shows its setup and a note instead of the buttons; a sim without an adapter still
 offers free exploration.
 
+### Dragging in the picture (`flSimDrag`, work queue 58.1)
+
+A sim whose picture has something the reader moves registers its handles once in `setup()`, after the canvas exists:
+
+```js
+if (window.flSimDrag) window.flSimDrag(cv, {
+  handles: () => [{ id: 'kompassi', x: cx, y: cy, r: 24 }],          // sketch coordinates (600 wide), read after every frame
+  params: { r: slR.elt, phi: slP.elt }, wrap: { phi: true },           // slider mode: the sliders stay the truth
+  toParams: (x, y) => ({ r: …, phi: … }),                              // pointer position -> slider values (clamped and snapped by the helper)
+  keys: { ArrowUp: { r: 1 }, ArrowDown: { r: -1 }, ArrowLeft: { phi: 1 }, ArrowRight: { phi: -1 } },   // steps of the slider per key (Shift: five)
+});
+```
+
+`sim-embed.js` puts a focusable element (`.sim-handle`, `role="slider"`) over the canvas at each handle, at least 40 px
+across, and keeps it there as the picture changes. The pointer (mouse, touch, pen) and the arrow keys act on that element:
+only the handle takes the touch, so the page scrolls from everywhere else on the canvas; a focused handle shows the focus
+ring; a screen reader reads its name (`label`, a text the sim has already, or the labels of its sliders) and its value
+(`value`, or the sliders' values).
+
+- **Slider mode** (`params`, `toParams`, `keys`): every move is written to the inputs and announced with `input` and
+  `change`, so experiments, the adapter, the tests and the readout see it as a slider move. An input an experiment has
+  locked is never written (a drag used to bypass the lock: BUG 1 of the 2026-12-05 audit), and a handle whose inputs
+  are all locked is `aria-disabled`.
+- **Callback mode** (`onDrag(x, y, handle, phase, event)` with phase `start`, `move`, `end`; `onKey(dx, dy, handle,
+  event)`): for a handle with no slider behind it (the tip of a force arrow, a probe, a body moved by hand). The sim
+  keeps the state itself and shows it in `window.simState`; a value that cannot be repeated is not recorded by an experiment.
+- A handle may carry its own `params`, `toParams`, `keys`, `wrap`, `onDrag`, `onKey`, `label`, `value` and `disabled`;
+  the ones of the spec are the defaults. A handle that is left out of `handles()` is hidden.
+
+The pilot is fy7-1 (the compass); the sims named in work queue 58 follow. `test_sims.py` checks every handle (size, name,
+keys, mouse, touch, scrolling beside it, locks) at 390 and 1280 px.
+
 ## Migrating a lesson
 
 1. Read `meta.json` goals and prerequisites and the curriculum slot; write `contribution`, `learn` (2–3 goals, NOTES.md §8) and `prior`.
@@ -186,7 +233,8 @@ offers free exploration.
 `scripts/test_inquiry.py <id>` runs on every lesson in `check_lesson.py` and CI: stage order and navigation, every
 rendered option with its own correct flag and feedback, right and wrong answers to plain choices, predictions that
 commit without feedback and are revealed by their experiment with the committed option's feedback, every
-experiment on the adapter (its parameters and measured keys exist, initial state, locks, two measurements, reset;
+experiment on the adapter (its parameters and measured keys exist, initial state, locks, two measurements, no row when a
+locked quantity has moved or another experiment's Alkutila is set, the sim's Alusta keeping the locked quantities, reset;
 a sim that measures after a run gets its main button pressed), forms, console errors and the 360 px fit. Without
 an id, `scripts/test_inquiry.py` covers validation messages, classic-layout compatibility, every activity type's
 rendering, prediction-before-feedback sequencing, initial conditions, locked controls, recording, reset,

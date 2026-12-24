@@ -18,5 +18,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy7-sahkomagneettinen-aalto": "Light is a transverse wave: its electric field oscillates perpendicular to the travel direction.",
+    "math:vektorit": "A vector can be split into two perpendicular components.",
+    "math:trigonometria-suorakulmainen": "In a right triangle $\\cos\\theta$ is the adjacent side divided by the hypotenuse.",
+    "card:fy7-snellin-laki": "Snell's law $n_1\\sin\\alpha_1 = n_2\\sin\\alpha_2$; angles are measured from the normal."
+  }
 }

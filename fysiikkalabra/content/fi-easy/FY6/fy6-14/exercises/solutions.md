@@ -41,7 +41,7 @@
 ## fy6-14-L1-05
 **Annettu:** vihreän LEDin ominaiskäyrä, virta $I = 10\,\text{mA}$
 **Kysytty:** LEDin teho $P_\text{D}$ milliwatteina
-**Periaate:** Ominaiskäyrä kertoo, mikä jännite LEDin yli on kullakin virralla. Teho on jännite kertaa virta. Siksi tarvitaan se jännite, joka vastaa virtaa $10\,\text{mA}$ vastaava jännite.
+**Periaate:** Ominaiskäyrä kertoo, mikä jännite LEDin yli on kullakin virralla. Teho on jännite kertaa virta. Siksi tarvitaan se jännite, joka vastaa virtaa $10\,\text{mA}$.
 **Kuvaajan lukeminen:** Mennään pystyakselin kohdasta $10\,\text{mA}$ vaakasuoraan käyrälle. Käyrä leikkaa $10\,\text{mA}$:n ruudukkoviivan pystysuoralla ruudukkoviivalla, joka on $2{,}0\,\text{V}$:n kohdasta yhden $0{,}2\,\text{V}$:n ruudun oikealla, joten $U_\text{D} = 2{,}2\,\text{V}$.
 **Kaava:** $P_\text{D} = U_\text{D} I$
 **Muunnokset:** $I = 10\,\text{mA} = 0{,}010\,\text{A}$
@@ -126,7 +126,7 @@
 
 ## fy6-14-L1-07
 **Kysytty:** miksi LEDin kanssa sarjaan tarvitaan etuvastus
-**Periaate:** LEDin jännite pysyy päästösuunnassa lähes samana, vaikka virta muuttuu paljon: ominaiskäyrä nousee jyrkästi. Jos LED kytketään suoraan pariston napoihin, ylimääräiselle jännitteelle ei ole paikkaa muualla. Silloin virta kasvaa niin suureksi, että LED palaa loppuun. Sarjaan kytketty vastus ottaa Kirchhoffin jännitelain mukaan osan jännitteestä ($U = U_R + U_\text{D}$). Ohmin lain mukaan sen jännite määrää virran: $I = U_R : R$.
+**Periaate:** LEDin jännite pysyy päästösuunnassa lähes samana, vaikka virta muuttuu paljon: ominaiskäyrä nousee jyrkästi. Jos LED kytketään suoraan pariston napoihin, ylimääräiselle jännitteelle ei ole paikkaa muualla. Silloin virta kasvaa niin suureksi, että LED rikkoutuu. Sarjaan kytketty vastus ottaa Kirchhoffin jännitelain mukaan osan jännitteestä ($U = U_R + U_\text{D}$). Ohmin lain mukaan sen jännite määrää virran: $I = U_R : R$.
 **Mallivastaus:** Etuvastus tarvitaan, koska LEDin virta kasvaa jyrkästi, kun LEDin jännite kasvaa vähänkin. Vastus ottaa pariston ylimääräisen jännitteen itselleen ja pitää virran sopivana. Muut vaihtoehdot ovat vääriä: vastus ei lisää virtaa, ei muuta jännitteen lajia eikä estä virtaa väärään suuntaan.
 
 ## fy6-14-L1-08

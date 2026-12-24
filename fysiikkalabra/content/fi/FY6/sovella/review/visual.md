@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 2d8bc437a6bc72e9
+CONTENT-HASH: 69bb735f4d768b35
 
 ## Blocking
+- None.
 
 ## Polish
-- [Minor] fig 3 and fig 4 at 390 px: the grey labels are about 10 px; enlarge or darken them.
-- [Minor] fig 2: the broken vertical axis (starts at 3,6 V) is explained in prose only; add a short note or an axis-break mark.
-- [Minor] fy6-s1 task text: the situation paragraph is over the 120-word guideline; split it, question last.
+- [Minor] solutions.md fy6-s2 b — "akun jännite jakautuu", though the task says akusto — "akuston jännite jakautuu".
+- [Minor] tasks.json fy6-s3 c — "ja sen, että se on noin $14\,\%$" is unclear — "Laskin todellisen liike-energian $5{,}0 \cdot 10^{-9}\,\text{J}$ ja totesin, että se on noin $14\,\%$ kentän tekemästä työstä $3{,}6 \cdot 10^{-8}\,\text{J}$."
+- [Minor] solutions.md fy6-s1 b Vastaus (390 px) — only the first value is boxed and the text goes on "Ja $R_\text{s} \approx 1{,}2\,\Omega$" — start the answer with words, e.g. "Lähdejännite on …", so the chain is not split.
+- [Minor] tasks.json fy6-s4 b — full stop missing before "Tai: osuus" — add it.
+- [Minor] solutions.md fy6-s4 d — "kondensaattorin varattu energia" — "kondensaattoriin varastoitunut energia".
 
 ## Checked
-- Round 3 delta: only fy6-s4 solution changed (ΔE = 14,85 J − 7,99 J = 6,86 J is now a two-row aligned block).
-- Rebuilt and rendered the page at 360 px with every box open (own Chrome capture, sol-fi): the Sijoitus block shows "ΔE = 14,85 J − 7,99 J" and "= 6,86 J." with the equals signs aligned, inside its card, left edge 51 px and right edge 309 px of 360. Page scrollWidth 360, no clipping.
-- Opened stage-fy6-s4-390-8 and -9 (task rubric rows with the s4 numbers) and the 360 px solution capture; KaTeX renders without red source.
-- Figures and the rest unchanged since my previous PASS.
+- Full review. Read line by line: sovella tasks.json strings, solutions.md, figure texts (fi).
+- Own captures of preview/FY6-sovella.html, every hint, rubric and solution open: the whole page at 390 px in readable tiles (all 15), and at 1280 px as a scaled-down overview (layout only).
+- 390 and 1280 px: page width = viewport, no KaTeX errors, no raw TeX.
+- The review/shots/ PNGs were not opened; my own captures replace them.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

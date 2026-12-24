@@ -212,7 +212,7 @@
           ]
         }
       ],
-      "note": "Values from NASA mission pages (see Sources). Apollo 13 was one of the seven Apollo missions and did not land; Lesson 10 is about it."
+      "note": "Values from NASA mission pages (see Sources). Apollo 13 was one of the seven Apollo missions and did not land; Lesson 10 is about it. The timeline stops in 2022: in April 2026 Artemis II carried four people around the Moon, without landing."
     },
     {
       "type": "teksti",
@@ -725,6 +725,10 @@
         {
           "title": "NASA: Artemis I",
           "url": "https://www.nasa.gov/mission/artemis-i/"
+        },
+        {
+          "title": "NASA: Artemis II (opened on 23 December 2026)",
+          "url": "https://www.nasa.gov/mission/artemis-ii/"
         },
         {
           "title": "ESA: Earth Observation Programmes",

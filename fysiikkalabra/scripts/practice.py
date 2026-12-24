@@ -512,7 +512,8 @@ _FOLLOW = re.compile(r"\b[a-z]-koh(?:ta|da(?:n|sta|ssa))\b|\b[a-z]\)-kohd|\bpart
 # Parts that start from an earlier part's result without saying so in the text or the "Annettu" line (found by reading every unit, work queue 26a PR 2):
 # listed here instead of `"check": false` in tasks.json, because a change of tasks.json changes the unit's content hash and takes the page off the site.
 LONG_CHECK_SKIP = {("fy9-aallot-s6", "c"), ("fy9-kaasut-s1", "c"), ("fy9-kaasut-s2", "c"), ("fy9-kaasut-s9", "c"), ("fy9-sailymislait-s2", "c"),
-                   ("fy9-sailymislait-s6", "c"), ("fy9-sailymislait-s6", "d"), ("fy9-voimat-s8", "c"), ("fy9-voimat-s8", "d"), ("fy9-ympyraliike-s6", "b")}
+                   ("fy9-sailymislait-s6", "c"), ("fy9-sailymislait-s6", "d"), ("fy9-sailymislait-s7", "d"), ("fy9-sailymislait-s8", "b"),
+                   ("fy9-voimat-s8", "c"), ("fy9-voimat-s8", "d"), ("fy9-ympyraliike-s6", "b")}
 
 
 def follows_earlier(p, body):

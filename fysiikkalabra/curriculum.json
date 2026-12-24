@@ -1884,6 +1884,16 @@
           "Taidot: kytkentäkaavioiden laatiminen"
         ],
         "prerequisites": [],
+        "prior": [
+          {
+            "to": "card:fy2-energian-sailymislaki",
+            "use": "Energia ei häviä eikä synny, vaan muuttuu muodosta toiseen."
+          },
+          {
+            "to": "card:fy1-kymmenpotenssi",
+            "use": "Alkeisvaraus ja elektronien määrä kirjoitetaan kymmenpotensseina."
+          }
+        ],
         "sim": true,
         "glossary": [
           "sähkövirta",
@@ -1906,6 +1916,20 @@
         "prerequisites": [
           "fy6-1"
         ],
+        "prior": [
+          {
+            "to": "card:fy6-sahkovirta",
+            "use": "Sähkövirta on varauksen virtausta johtimen läpi, ja sen yksikkö on ampeeri."
+          },
+          {
+            "to": "card:fy6-jannite",
+            "use": "Jännite on kahden pisteen välinen suure, ja sen yksikkö on voltti."
+          },
+          {
+            "to": "card:fy1-mittalaitteen-tarkkuus",
+            "use": "Resoluutio on pienin askel, jonka mittalaite voi näyttää."
+          }
+        ],
         "sim": true,
         "glossary": [
           "jännitemittari",
@@ -1925,6 +1949,28 @@
         "prerequisites": [
           "fy6-2"
         ],
+        "prior": [
+          {
+            "to": "fy6-2",
+            "use": "Virtamittari kytketään sarjaan ja jännitemittari rinnan komponentin kanssa."
+          },
+          {
+            "to": "card:fy6-sahkovirta",
+            "use": "Ulkoisessa piirissä virta kulkee plusnavasta miinusnapaan, elektronit päinvastoin."
+          },
+          {
+            "to": "card:fy1-suoraan-verrannollisuus",
+            "use": "Suoraan verrannollisten suureiden kuvaaja on origon kautta kulkeva suora."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Suoran kulmakerroin on pystymuutos jaettuna vaakamuutoksella."
+          },
+          {
+            "to": "card:fy1-kerrannaisyksikko",
+            "use": "Pinta-alan yksikköä muunnettaessa myös etuliitteen kerroin korotetaan toiseen."
+          }
+        ],
         "sim": true,
         "glossary": [
           "resistanssi",
@@ -1943,6 +1989,20 @@
         "prerequisites": [
           "fy6-3"
         ],
+        "prior": [
+          {
+            "to": "card:fy6-ohmin-laki",
+            "use": "Vastuksen jännite, virta ja resistanssi: $U = RI$."
+          },
+          {
+            "to": "fy6-2",
+            "use": "Virtamittari kytketään sarjaan ja jännitemittari rinnan komponentin kanssa."
+          },
+          {
+            "to": "card:fy6-sahkovirta",
+            "use": "Virran sovittu suunta on ulkoisessa piirissä plusnavasta miinusnapaan."
+          }
+        ],
         "sim": true,
         "glossary": [
           "sarjaankytkentä",
@@ -1960,6 +2020,24 @@
         ],
         "prerequisites": [
           "fy6-4"
+        ],
+        "prior": [
+          {
+            "to": "card:fy6-sarjaankytkenta",
+            "use": "Sarjaankytkennän osien läpi kulkee sama virta."
+          },
+          {
+            "to": "card:fy6-rinnankytkenta",
+            "use": "Rinnankytkennän haarojen yli on sama jännite."
+          },
+          {
+            "to": "card:fy6-ohmin-laki",
+            "use": "Vastuksen jännite on $U = RI$."
+          },
+          {
+            "to": "card:fy6-jannite",
+            "use": "Jännite on energian muutos varausyksikköä kohti."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -1981,6 +2059,28 @@
           "fy6-3",
           "fy6-4"
         ],
+        "prior": [
+          {
+            "to": "card:fy2-teho",
+            "use": "Teho kertoo, kuinka paljon energiaa muuttuu sekunnissa."
+          },
+          {
+            "to": "card:fy6-jannite",
+            "use": "Jännite kertoo, kuinka monta joulea yksi coulombi varausta luovuttaa."
+          },
+          {
+            "to": "card:fy6-ohmin-laki",
+            "use": "Vastuksen jännite on $U = RI$."
+          },
+          {
+            "to": "card:fy6-sarjaankytkenta",
+            "use": "Sarjassa vastuksissa on sama virta."
+          },
+          {
+            "to": "card:fy6-rinnankytkenta",
+            "use": "Rinnan kytkettyjen vastusten yli on sama jännite."
+          }
+        ],
         "sim": true,
         "glossary": [
           "sähköteho",
@@ -1999,6 +2099,16 @@
         "prerequisites": [
           "fy6-6"
         ],
+        "prior": [
+          {
+            "to": "card:fy6-sahkoteho",
+            "use": "Sähköteho on $P = UI$."
+          },
+          {
+            "to": "card:fy2-kilowattitunti",
+            "use": "Kilowattitunti on energian yksikkö, kuten joulekin."
+          }
+        ],
         "sim": false,
         "glossary": [
           "sähköteho",
@@ -2016,6 +2126,24 @@
         "prerequisites": [
           "fy6-5",
           "fy6-6"
+        ],
+        "prior": [
+          {
+            "to": "card:fy6-kirchhoffin-jannitelaki",
+            "use": "Silmukan potentiaalin muutosten summa on nolla."
+          },
+          {
+            "to": "card:fy6-ohmin-laki",
+            "use": "Vastuksen jännite on $U = RI$."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Suoran kulmakerroin on pystymuutos jaettuna vaakamuutoksella."
+          },
+          {
+            "to": "card:fy6-sahkoteho",
+            "use": "Sähköteho on $P = UI$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2036,6 +2164,24 @@
         "prerequisites": [
           "fy6-8"
         ],
+        "prior": [
+          {
+            "to": "card:fy6-lahdejannite",
+            "use": "Kun paristosta otetaan virtaa, napajännite on $U = E - R_\\text{s} I$."
+          },
+          {
+            "to": "card:fy6-kirchhoffin-jannitelaki",
+            "use": "Silmukan potentiaalin muutosten summa on nolla."
+          },
+          {
+            "to": "card:fy6-sahkoteho",
+            "use": "Sähköteho on $P = UI$, ja energia on teho kertaa aika."
+          },
+          {
+            "to": "card:fy6-sahkovirta",
+            "use": "Varaus on virta kertaa aika: $Q = It$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "akku",
@@ -2054,6 +2200,24 @@
         ],
         "prerequisites": [
           "fy6-1"
+        ],
+        "prior": [
+          {
+            "to": "card:fy6-sahkovirta",
+            "use": "Sähkövirta on varauksen liikettä, $I = Q : t$."
+          },
+          {
+            "to": "card:fy4-voima-ja-vastavoima",
+            "use": "Vuorovaikutuksessa kumpaankin kappaleeseen kohdistuu voima."
+          },
+          {
+            "to": "math:vektorit",
+            "use": "Usean voiman summa lasketaan vektoreina, suunnat huomioon ottaen."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Pienet varaukset kirjoitetaan potensseina: $1\\,\\text{nC} = 10^{-9}\\,\\text{C}$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2074,6 +2238,28 @@
         "prerequisites": [
           "fy6-10"
         ],
+        "prior": [
+          {
+            "to": "card:fy6-coulombin-laki",
+            "use": "Varaukset vaikuttavat toisiinsa voimalla, joka heikkenee etäisyyden kasvaessa."
+          },
+          {
+            "to": "card:fy6-jannite",
+            "use": "Jännite on energia varausyksikköä kohti: $1\\,\\text{V} = 1\\,\\text{J/C}$."
+          },
+          {
+            "to": "card:fy4-newtonin-toinen-laki",
+            "use": "Voimasta saadaan kiihtyvyys: $\\Sigma\\overline{F} = m\\overline{a}$."
+          },
+          {
+            "to": "card:fy4-newtonin-ensimmainen-laki",
+            "use": "Kun hiukkanen pysyy levossa, siihen kohdistuvat voimat kumoavat toisensa."
+          },
+          {
+            "to": "card:fy3-mekaaninen-tyo",
+            "use": "Vakiovoiman tekemä työ on $W = Fs$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "sähkökenttä",
@@ -2092,6 +2278,28 @@
         "prerequisites": [
           "fy6-11",
           "fy6-5"
+        ],
+        "prior": [
+          {
+            "to": "card:fy6-sahkokentta",
+            "use": "Homogeenisessa kentässä voima $F = qE$ on sama kaikkialla, ja $E = U : d$."
+          },
+          {
+            "to": "fy6-5",
+            "use": "Potentiaali on kohdan jännite nollakohtaan nähden, ja jännite on potentiaaliero."
+          },
+          {
+            "to": "card:fy4-painon-potentiaalienergia",
+            "use": "Kun kappale putoaa, painon potentiaalienergia $mgh$ pienenee."
+          },
+          {
+            "to": "card:fy4-mekaanisen-energian-sailyminen",
+            "use": "Jos vain kentän voima tekee työtä, $E_\\text{p} + \\tfrac{1}{2}mv^2$ säilyy."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Nopeus ratkaistaan neliöjuurella yhtälöstä, jossa on $v^2$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2112,6 +2320,24 @@
         ],
         "prerequisites": [
           "fy6-12"
+        ],
+        "prior": [
+          {
+            "to": "card:fy6-sahkokentta",
+            "use": "Levyjen välisen homogeenisen kentän voimakkuus on $E = \\tfrac{U}{d}$."
+          },
+          {
+            "to": "card:fy6-potentiaaliero",
+            "use": "Kun varaus $Q$ siirtyy vakiojännitteen $U$ yli, sen energia muuttuu määrällä $QU$."
+          },
+          {
+            "to": "card:fy2-teho",
+            "use": "Keskimääräinen teho on energia jaettuna ajalla."
+          },
+          {
+            "to": "card:fy4-kuvaajan-pinta-ala",
+            "use": "Jos tulon toinen tekijä muuttuu, tulo saadaan kuvaajan alle jäävänä pinta-alana."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2134,6 +2360,24 @@
           "fy6-3",
           "fy6-5",
           "fy6-6"
+        ],
+        "prior": [
+          {
+            "to": "card:fy6-ohmin-laki",
+            "use": "Ohmin lakia noudattavalle vastukselle $U = RI$, ja ominaiskäyrä on suora."
+          },
+          {
+            "to": "card:fy6-kirchhoffin-jannitelaki",
+            "use": "Sarjassa virta on sama, ja lähteen jännite jakautuu komponenteille."
+          },
+          {
+            "to": "card:fy6-sahkoteho",
+            "use": "Komponentin teho on $P = UI$."
+          },
+          {
+            "to": "card:fy4-hyotysuhde",
+            "use": "Hyötysuhde on hyötyteho jaettuna ottoteholla."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2158,6 +2402,28 @@
           "fy6-4",
           "fy6-13"
         ],
+        "prior": [
+          {
+            "to": "card:fy6-joulen-laki",
+            "use": "Johtimessa kehittyy lämpöteho $P = RI^2$."
+          },
+          {
+            "to": "card:fy6-sahkoteho",
+            "use": "Laitteen virta saadaan tehosta: $P = UI$."
+          },
+          {
+            "to": "card:fy6-rinnankytkenta",
+            "use": "Rinnan kytkettyjen haarojen virrat lasketaan yhteen."
+          },
+          {
+            "to": "card:fy6-ohmin-laki",
+            "use": "Virta saadaan jännitteestä ja resistanssista: $I = U : R$."
+          },
+          {
+            "to": "card:fy6-kondensaattori",
+            "use": "Eriste kestää sähkökenttää vain läpilyöntilujuuteensa asti."
+          }
+        ],
         "sim": false,
         "glossary": [
           "sulake",
@@ -2180,6 +2446,28 @@
           "fy6-7",
           "fy6-9",
           "fy6-15"
+        ],
+        "prior": [
+          {
+            "to": "card:fy6-nimellisjannite",
+            "use": "Akun energia on nimellisjännite kertaa kapasiteetti: $W = UQ$."
+          },
+          {
+            "to": "card:fy6-sahkoenergia",
+            "use": "Vakioteholla $E = Pt$, ja laitteen virta verkossa on $I = P : U$."
+          },
+          {
+            "to": "card:fy6-sulake",
+            "use": "Sulake suojaa johtoa ylikuumenemiselta."
+          },
+          {
+            "to": "card:fy6-vikavirtasuoja",
+            "use": "Vikavirtasuoja suojaa ihmistä vuotovirralta."
+          },
+          {
+            "to": "card:fy2-hyotysuhde",
+            "use": "Hyötysuhde on hyötyenergia jaettuna otetulla energialla."
+          }
         ],
         "sim": false,
         "glossary": []
@@ -2261,6 +2549,16 @@
           "Täsmennys: Maan magneettikenttä ja kompassi"
         ],
         "prerequisites": [],
+        "prior": [
+          {
+            "to": "math:vektorit",
+            "use": "Vektorit lasketaan yhteen suuntineen, kohtisuorat vektorit Pythagoraan lauseella."
+          },
+          {
+            "to": "math:trigonometria-suorakulmainen",
+            "use": "$\\cos\\alpha$ = viereinen : hypotenuusa, $\\tan\\alpha$ = vastainen : viereinen kateetti."
+          }
+        ],
         "sim": true,
         "glossary": [
           "magneetti",
@@ -2280,6 +2578,28 @@
         ],
         "prerequisites": [
           "fy7-1"
+        ],
+        "prior": [
+          {
+            "to": "card:fy7-magneettivuon-tiheys",
+            "use": "Magneettikentän voimakkuus on vuontiheys $B$, yksikkö tesla (T)."
+          },
+          {
+            "to": "fy6-11",
+            "use": "Sähkökentässä varaukseen $q$ vaikuttaa voima, jonka suuruus on $F = |q|E$."
+          },
+          {
+            "to": "fy6-12",
+            "use": "Kun levosta lähtevä hiukkanen kiihtyy jännitteellä $U$, se saa energian $|q|U$."
+          },
+          {
+            "to": "card:fy4-liike-energia",
+            "use": "Liike-energia on $E_\\text{k} = \\tfrac12 mv^2$; siitä voi ratkaista nopeuden $v$."
+          },
+          {
+            "to": "card:fy5-normaalikiihtyvyys",
+            "use": "Tasaisessa ympyräliikkeessä kokonaisvoima $\\tfrac{mv^2}{r}$ osoittaa keskipisteeseen."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2301,6 +2621,20 @@
         "prerequisites": [
           "fy7-1"
         ],
+        "prior": [
+          {
+            "to": "card:fy7-magneettikentta",
+            "use": "Kentän suunta on kompassin N-pään suunta; magneetin ulkopuolella viivat kulkevat N→S."
+          },
+          {
+            "to": "card:fy6-sahkovirta",
+            "use": "Virran $I$ sovittu suunta on ulkoisessa piirissä plusnavasta miinusnapaan."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Suoran kulmakerroin on $\\Delta y / \\Delta x$, ja sen yksikkö tulee akseleista."
+          }
+        ],
         "sim": true,
         "glossary": [
           "virtajohdin",
@@ -2319,6 +2653,28 @@
         "prerequisites": [
           "fy7-3",
           "fy7-2"
+        ],
+        "prior": [
+          {
+            "to": "card:fy7-virtajohtimen-magneettikentta",
+            "use": "Suoran johtimen kenttä on $B = \\tfrac{\\mu_0 I}{2\\pi r}$, ja viivat kiertävät johdinta."
+          },
+          {
+            "to": "card:fy7-magneettinen-voima",
+            "use": "Liikkuvaan varaukseen vaikuttava voima on kohtisuorassa $v$:tä ja $B$:tä vastaan."
+          },
+          {
+            "to": "card:fy6-sahkovirta",
+            "use": "Metallijohtimessa virta on elektronien liikettä; virran sovittu suunta on päinvastainen."
+          },
+          {
+            "to": "card:fy5-momentti",
+            "use": "Voiman momentti $M = Fr$ kääntää kappaletta; $r$ on momenttivarsi akselin suhteen."
+          },
+          {
+            "to": "card:fy4-newtonin-kolmas-laki",
+            "use": "Kappaleet vaikuttavat toisiinsa yhtä suurilla, vastakkaisilla voimilla."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2340,6 +2696,24 @@
           "fy7-3",
           "fy7-2"
         ],
+        "prior": [
+          {
+            "to": "card:fy7-magneettivuon-tiheys",
+            "use": "Vuontiheys $B$ (yksikkö T) kuvaa magneettikentän voimakkuutta ja suuntaa."
+          },
+          {
+            "to": "card:fy7-magneettinen-voima",
+            "use": "Kenttää vastaan kohtisuoraan liikkuvaan varaukseen vaikuttaa voima $F = |q|vB$."
+          },
+          {
+            "to": "fy6-11",
+            "use": "Homogeenisessa sähkökentässä jännite on $U = Ed$, kun $d$ on kentän suuntainen matka."
+          },
+          {
+            "to": "card:fy4-tangentin-kulmakerroin",
+            "use": "Suureen muutosnopeus hetkellä $t$ on kuvaajan tangentin kulmakerroin."
+          }
+        ],
         "sim": true,
         "glossary": [
           "induktio",
@@ -2356,6 +2730,28 @@
         ],
         "prerequisites": [
           "fy7-5"
+        ],
+        "prior": [
+          {
+            "to": "card:fy7-faradayn-induktiolaki",
+            "use": "Jännite $e = -N\\tfrac{\\Delta\\Phi}{\\Delta t}$ saa suljetussa piirissä aikaan virran."
+          },
+          {
+            "to": "card:fy7-kaami",
+            "use": "Virrallinen käämi on magneetti; sen N-napa saadaan oikean käden säännöllä."
+          },
+          {
+            "to": "card:fy2-energian-sailymislaki",
+            "use": "Energia ei synny eikä häviä; se muuntuu muodosta toiseen tai siirtyy."
+          },
+          {
+            "to": "card:fy4-painon-potentiaalienergia",
+            "use": "Jos paino putoaa ilman vastusvoimia, potentiaalienergia $mgh$ muuntuu liike-energiaksi."
+          },
+          {
+            "to": "card:fy2-teho",
+            "use": "Teho on energia aikaa kohti, $P = \\tfrac{E}{t}$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2374,6 +2770,24 @@
         ],
         "prerequisites": [
           "fy7-6"
+        ],
+        "prior": [
+          {
+            "to": "fy7-5",
+            "use": "Jännite syntyy, kun vuo muuttuu tai johdin leikkaa kenttää kohtisuoraan ($e=vBl$)."
+          },
+          {
+            "to": "card:fy7-lenzin-laki",
+            "use": "Indusoitunut virta vastustaa muutosta, joka sen aiheuttaa."
+          },
+          {
+            "to": "card:fy5-taajuus",
+            "use": "Taajuus on jaksonajan käänteisluku, $f = \\tfrac1T$."
+          },
+          {
+            "to": "card:fy6-sahkoteho",
+            "use": "Sähköteho on $P = UI$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2395,6 +2809,24 @@
         "prerequisites": [
           "fy7-7"
         ],
+        "prior": [
+          {
+            "to": "card:fy7-faradayn-induktiolaki",
+            "use": "Käämiin indusoituu jännite $e = -N\\tfrac{\\Delta\\Phi}{\\Delta t}$, kun vuo sen läpi muuttuu."
+          },
+          {
+            "to": "card:fy7-tehollisarvo",
+            "use": "Vaihtovirran $U$ ja $I$ ovat yleensä tehollisarvoja, kuten verkon $230\\,\\text{V}$."
+          },
+          {
+            "to": "card:fy7-lenzin-laki",
+            "use": "Muuttuva magneettikenttä synnyttää metalliin pyörrevirtoja, jotka lämmittävät sitä."
+          },
+          {
+            "to": "card:fy6-sahkoteho",
+            "use": "Sähköteho on $P = UI$; vastuksessa sisäenergiaksi muuttuva teho on $P = RI^2$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "muuntaja",
@@ -2414,6 +2846,28 @@
         ],
         "prerequisites": [
           "fy7-7"
+        ],
+        "prior": [
+          {
+            "to": "card:fy5-aaltoliikkeen-perusyhtalo",
+            "use": "Aallon nopeus, taajuus ja aallonpituus: $v = f\\lambda$."
+          },
+          {
+            "to": "card:fy7-faradayn-induktiolaki",
+            "use": "Muuttuva magneettivuo indusoi johdinsilmukkaan jännitteen."
+          },
+          {
+            "to": "card:fy3-lamposateily",
+            "use": "Kaikki kappaleet lähettävät lämpösäteilyä, kuumat enemmän kuin viileät."
+          },
+          {
+            "to": "card:fy3-kelvinasteikko",
+            "use": "Absoluuttinen lämpötila: $T$ kelvineinä = celsiuslämpötila + 273,15."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Potenssin laskusääntö: $(kx)^n = k^n x^n$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2435,6 +2889,24 @@
         "prerequisites": [
           "fy7-9"
         ],
+        "prior": [
+          {
+            "to": "card:fy7-valon-nopeus",
+            "use": "Valo on sähkömagneettista aaltoa; tyhjiössä $c = 3{,}00\\cdot10^8\\,\\text{m/s}$."
+          },
+          {
+            "to": "card:fy5-heijastuminen",
+            "use": "Heijastuskulma on tulokulman suuruinen; kulmat mitataan pinnan normaalista."
+          },
+          {
+            "to": "card:fy5-aaltoliikkeen-perusyhtalo",
+            "use": "Aallon nopeudelle pätee $v = f\\lambda$."
+          },
+          {
+            "to": "math:trigonometria-suorakulmainen",
+            "use": "Suorakulmaisessa kolmiossa $\\sin\\alpha$ on vastainen kateetti jaettuna hypotenuusalla."
+          }
+        ],
         "sim": true,
         "glossary": [
           "heijastuslaki",
@@ -2453,6 +2925,20 @@
         "prerequisites": [
           "fy7-10"
         ],
+        "prior": [
+          {
+            "to": "card:fy7-snellin-laki",
+            "use": "Snellin laki $n_1\\sin\\alpha_1 = n_2\\sin\\alpha_2$; kulmat mitataan normaalista."
+          },
+          {
+            "to": "card:fy7-taitekerroin",
+            "use": "Aineen taitekerroin on $n = \\tfrac cv$: mitä suurempi $n$, sitä hitaampi valo."
+          },
+          {
+            "to": "card:fy7-sahkomagneettinen-aalto",
+            "use": "Näkyvän valon aallonpituus on noin $400\\text{–}700\\,\\text{nm}$, ja $c = f\\lambda$."
+          }
+        ],
         "sim": false,
         "glossary": [
           "dispersio",
@@ -2468,6 +2954,16 @@
         ],
         "prerequisites": [
           "fy7-10"
+        ],
+        "prior": [
+          {
+            "to": "card:fy7-snellin-laki",
+            "use": "Snellin laki $n_1\\sin\\alpha_1 = n_2\\sin\\alpha_2$; kulmat mitataan normaalista."
+          },
+          {
+            "to": "card:fy7-taitekerroin",
+            "use": "Valon nopeus aineessa on $v = \\tfrac cn$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2486,6 +2982,24 @@
         ],
         "prerequisites": [
           "fy7-10"
+        ],
+        "prior": [
+          {
+            "to": "card:fy5-vahvistava-interferenssi",
+            "use": "Samanvaiheisten lähteiden aallot vahvistuvat, kun matkaero on $k\\lambda$ ($k=0,1,\\ldots$)."
+          },
+          {
+            "to": "card:fy5-diffraktio",
+            "use": "Kapeasta raosta aalto leviää myös sivuille: tätä on diffraktio."
+          },
+          {
+            "to": "card:fy7-sahkomagneettinen-aalto",
+            "use": "Valo on aaltoliikettä; näkyvät aallonpituudet ovat noin $400\\text{–}700\\,\\text{nm}$."
+          },
+          {
+            "to": "math:trigonometria-suorakulmainen",
+            "use": "$\\sin\\alpha$ = vastainen : hypotenuusa, $\\tan\\alpha$ = vastainen : viereinen kateetti."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2506,6 +3020,20 @@
         "prerequisites": [
           "fy7-13"
         ],
+        "prior": [
+          {
+            "to": "card:fy5-vahvistava-interferenssi",
+            "use": "Samanvaiheiset aallot: matkaero $k\\lambda$ vahvistaa, $(k+\\tfrac12)\\lambda$ heikentää."
+          },
+          {
+            "to": "card:fy5-heijastuminen",
+            "use": "Köyden kiinteästä päästä pulssi palaa ylösalaisin, vapaasta päästä oikein päin."
+          },
+          {
+            "to": "card:fy7-taitekerroin",
+            "use": "Aineessa valon nopeus on $v = \\tfrac cn$, mutta taajuus ei muutu."
+          }
+        ],
         "sim": true,
         "glossary": [
           "interferenssi",
@@ -2521,6 +3049,24 @@
         ],
         "prerequisites": [
           "fy7-10"
+        ],
+        "prior": [
+          {
+            "to": "card:fy7-sahkomagneettinen-aalto",
+            "use": "Valo on poikittaista aaltoa: sähkökenttä värähtelee kohtisuoraan etenemissuuntaa vastaan."
+          },
+          {
+            "to": "math:vektorit",
+            "use": "Vektorin voi jakaa kahteen toisiaan vastaan kohtisuoraan komponenttiin."
+          },
+          {
+            "to": "math:trigonometria-suorakulmainen",
+            "use": "Suorakulmaisessa kolmiossa $\\cos\\theta$ on viereinen kateetti jaettuna hypotenuusalla."
+          },
+          {
+            "to": "card:fy7-snellin-laki",
+            "use": "Snellin laki $n_1\\sin\\alpha_1 = n_2\\sin\\alpha_2$; kulmat mitataan normaalista."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2541,6 +3087,28 @@
         "prerequisites": [
           "fy7-6",
           "fy7-12"
+        ],
+        "prior": [
+          {
+            "to": "card:fy7-faradayn-induktiolaki",
+            "use": "Muuttuva vuo indusoi käämiin jännitteen $e = -N\\tfrac{\\Delta\\Phi}{\\Delta t}$."
+          },
+          {
+            "to": "card:fy7-lenzin-laki",
+            "use": "Muuttuva kenttä synnyttää metalliin pyörrevirtoja, jotka lämmittävät sitä."
+          },
+          {
+            "to": "card:fy7-kokonaisheijastus",
+            "use": "Kokonaisheijastus pitää valon kuidussa; valon nopeus kuidussa on $\\tfrac cn$."
+          },
+          {
+            "to": "card:fy5-intensiteettitaso",
+            "use": "Desibeliasteikko on logaritminen: $+10\\,\\text{dB}$ tarkoittaa 10-kertaista intensiteettiä."
+          },
+          {
+            "to": "card:fy6-joulen-laki",
+            "use": "Vastuksessa sisäenergiaksi muuttuva teho on $P = RI^2$."
+          }
         ],
         "sim": false,
         "glossary": []
@@ -2617,6 +3185,24 @@
           "Täsmennys: valosähköinen ilmiö esimerkkinä ilmiöstä, jonka selittäminen edellyttää kvantittumista; fotonin energia E = hf"
         ],
         "prerequisites": [],
+        "prior": [
+          {
+            "to": "card:fy5-aaltoliikkeen-perusyhtalo",
+            "use": "Valolle $c = f\\lambda$: lyhyempi aallonpituus tarkoittaa suurempaa taajuutta."
+          },
+          {
+            "to": "card:fy4-liike-energia",
+            "use": "Liike-energia on $E_\\text{k} = \\tfrac12 mv^2$."
+          },
+          {
+            "to": "card:fy2-energian-sailymislaki",
+            "use": "Energia säilyy: saatu energia = kulunut energia + jäljelle jäävä energia."
+          },
+          {
+            "to": "card:fy6-potentiaaliero",
+            "use": "Kun varaus $q$ kulkee jännitteen $U$ yli, sähköinen työ on suuruudeltaan $|q|U$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "fotoni",
@@ -2638,6 +3224,24 @@
         "prerequisites": [
           "fy8-1"
         ],
+        "prior": [
+          {
+            "to": "card:fy8-fotonin-energia",
+            "use": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$."
+          },
+          {
+            "to": "card:fy8-elektronivoltti",
+            "use": "Elektronivoltti on energian yksikkö: $1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$."
+          },
+          {
+            "to": "card:fy7-hila",
+            "use": "Hila hajottaa valon aallonpituuksiin, jolloin spektri näkyy."
+          },
+          {
+            "to": "fy7-9",
+            "use": "Kuuma kiinteä kappale säteilee jatkuvaa spektriä, jossa on kaikkia aallonpituuksia."
+          }
+        ],
         "sim": true,
         "glossary": [
           "emissiospektri",
@@ -2657,6 +3261,20 @@
         "prerequisites": [
           "fy8-2"
         ],
+        "prior": [
+          {
+            "to": "card:fy8-fotonin-energia",
+            "use": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$."
+          },
+          {
+            "to": "card:fy8-elektronivoltti",
+            "use": "Elektronivoltti on energian yksikkö: $1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$."
+          },
+          {
+            "to": "card:fy8-viivaspektri",
+            "use": "Viivaspektri syntyy, koska atomilla on vain tietyt energiatasot."
+          }
+        ],
         "sim": true,
         "glossary": [
           "perustila",
@@ -2675,6 +3293,20 @@
         "prerequisites": [
           "fy8-3"
         ],
+        "prior": [
+          {
+            "to": "card:fy5-vahvistava-interferenssi",
+            "use": "Samanvaiheiset lähteet: matkaero $k\\lambda$ vahvistaa, $(k+\\tfrac12)\\lambda$ heikentää."
+          },
+          {
+            "to": "card:fy8-fotonin-energia",
+            "use": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$."
+          },
+          {
+            "to": "card:fy4-liikemaaran-sailyminen",
+            "use": "Kokonaisliikemäärä säilyy törmäyksessä ilman ulkoisia voimia; $\\overline p=m\\overline v$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "aalto-hiukkasdualismi",
@@ -2691,6 +3323,24 @@
         ],
         "prerequisites": [
           "fy8-4"
+        ],
+        "prior": [
+          {
+            "to": "card:fy8-kaksoisrakokoe",
+            "use": "Yksitellen lähetetyt elektronitkin muodostavat interferenssikuvion."
+          },
+          {
+            "to": "card:fy5-seisova-aalto",
+            "use": "Päistään kiinnitettyyn kieleen syntyy vain tietynlaisia seisovia aaltoja."
+          },
+          {
+            "to": "card:fy8-vetyatomin-energia",
+            "use": "Vetyatomin energiatasot ovat $E_n = -13{,}6\\,\\text{eV}/n^2$."
+          },
+          {
+            "to": "card:fy8-emissio",
+            "use": "Siirtymässä syntyvän fotonin energia on kahden energiatason erotus."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2710,6 +3360,28 @@
         "prerequisites": [
           "fy8-5"
         ],
+        "prior": [
+          {
+            "to": "card:fy8-fotonin-energia",
+            "use": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$."
+          },
+          {
+            "to": "card:fy8-energiataso",
+            "use": "Kun elektroni siirtyy alemmalle tasolle, energiaero voi lähteä fotonina."
+          },
+          {
+            "to": "card:fy6-diodi",
+            "use": "Diodi päästää virtaa vain päästösuuntaan, ei estosuuntaan."
+          },
+          {
+            "to": "card:fy6-potentiaaliero",
+            "use": "Jännitteen $U$ kiihdyttämä elektroni saa sähkökentältä energian $eU$."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Suoran kulmakerroin $k$ kertoo, paljonko $y$ muuttuu, kun $x$ kasvaa yhdellä."
+          }
+        ],
         "sim": true,
         "glossary": [
           "valodiodi",
@@ -2726,6 +3398,28 @@
         ],
         "prerequisites": [
           "fy8-6"
+        ],
+        "prior": [
+          {
+            "to": "card:fy8-emissio",
+            "use": "Atomi lähettää tai absorboi fotonin, jonka energia on kahden tason erotus."
+          },
+          {
+            "to": "card:fy8-fotonin-energia",
+            "use": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$."
+          },
+          {
+            "to": "card:fy2-teho",
+            "use": "Teho on energia aikaa kohti, $P = \\tfrac{E}{t}$."
+          },
+          {
+            "to": "card:fy8-puolijohde",
+            "use": "Puolijohteen energia-aukko määrää LEDin fotonin energian ja värin."
+          },
+          {
+            "to": "card:fy8-seisova-aalto",
+            "use": "Pieneen tilaan suljetun elektronin energia voi saada vain tietyt arvot."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2744,6 +3438,20 @@
         ],
         "prerequisites": [
           "fy8-7"
+        ],
+        "prior": [
+          {
+            "to": "card:fy8-fotonin-energia",
+            "use": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$."
+          },
+          {
+            "to": "card:fy8-elektronivoltti",
+            "use": "Elektronivoltti on energian yksikkö: $1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$."
+          },
+          {
+            "to": "card:fy8-energiataso",
+            "use": "Viritetty järjestelmä palaa alemmalle tasolle ja voi lähettää fotonin."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2765,6 +3473,20 @@
         "prerequisites": [
           "fy8-8"
         ],
+        "prior": [
+          {
+            "to": "card:fy8-radioaktiivisuus",
+            "use": "Radioaktiivinen ydin hajoaa satunnaisesti ja lähettää säteilyä."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Kertominen potenssilla $(\\tfrac12)^n$ puolittaa luvun $n$ kertaa."
+          },
+          {
+            "to": "math:logaritmi",
+            "use": "Luonnollinen logaritmi tuo eksponentin alas: $\\ln a^b = b\\ln a$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "hajoamislaki",
@@ -2782,6 +3504,16 @@
         ],
         "prerequisites": [
           "fy8-9"
+        ],
+        "prior": [
+          {
+            "to": "card:fy8-massaluku",
+            "use": "Ydinreaktiossa nukleonien määrä $A$ ja varausten summa säilyvät."
+          },
+          {
+            "to": "card:fy8-elektronivoltti",
+            "use": "$1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$ ja $1\\,\\text{MeV} = 10^6\\,\\text{eV}$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2801,6 +3533,28 @@
         "prerequisites": [
           "fy8-10"
         ],
+        "prior": [
+          {
+            "to": "card:fy8-sidosenergia",
+            "use": "Kun sidosenergia nukleonia kohti kasvaa reaktiossa, energiaa vapautuu."
+          },
+          {
+            "to": "card:fy8-atomimassayksikko",
+            "use": "Atomimassayksikköä vastaava energia on $931{,}5\\,\\text{MeV}$."
+          },
+          {
+            "to": "card:fy8-massaluku",
+            "use": "Ydinreaktiossa massalukujen summa ja varauslukujen summa säilyvät."
+          },
+          {
+            "to": "card:fy8-puoliintumisaika",
+            "use": "Puoliintumisajassa aktiivisuus pienenee puoleen."
+          },
+          {
+            "to": "card:fy7-generaattori",
+            "use": "Generaattori muuntaa pyörimisen liike-energiaa sähköenergiaksi induktiolla."
+          }
+        ],
         "sim": true,
         "glossary": [
           "fissio",
@@ -2818,6 +3572,28 @@
         ],
         "prerequisites": [
           "fy8-11"
+        ],
+        "prior": [
+          {
+            "to": "card:fy8-fotonin-energia",
+            "use": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$."
+          },
+          {
+            "to": "card:fy8-elektronivoltti",
+            "use": "Elektronivoltti on energian yksikkö: $1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$."
+          },
+          {
+            "to": "card:fy8-radioaktiivisuus",
+            "use": "Radioaktiiviset ytimet lähettävät $\\alpha$- tai $\\beta$-hiukkasia tai $\\gamma$-fotoneja."
+          },
+          {
+            "to": "card:fy8-puoliintumisaika",
+            "use": "Puoliintumisajassa puolet jäljellä olevista hajoaa: $N = N_0(\\tfrac12)^{t/T_{1/2}}$."
+          },
+          {
+            "to": "math:logaritmi",
+            "use": "Luonnollinen logaritmi tuo eksponentin alas: $\\ln a^b = b\\ln a$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2838,6 +3614,20 @@
         "prerequisites": [
           "fy8-12"
         ],
+        "prior": [
+          {
+            "to": "card:fy8-ionisoiva-sateily",
+            "use": "Ionisoiva säteily voi vaurioittaa soluja; säteilylajit läpäisevät ainetta eri tavoin."
+          },
+          {
+            "to": "card:fy8-puoliintumispaksuus",
+            "use": "Gammasäteilyn vaimenemista aineessa kuvataan puoliintumispaksuudella."
+          },
+          {
+            "to": "card:fy8-aktiivisuus",
+            "use": "Aktiivisuus kertoo hajoamiset sekunnissa: $1\\,\\text{Bq} = 1$ hajoaminen sekunnissa."
+          }
+        ],
         "sim": true,
         "glossary": [
           "absorboitunut annos",
@@ -2857,6 +3647,28 @@
         "prerequisites": [
           "fy8-13"
         ],
+        "prior": [
+          {
+            "to": "card:fy8-puoliintumispaksuus",
+            "use": "Gammasäteily vaimenee puoleen jokaisessa puoliintumispaksuudessa."
+          },
+          {
+            "to": "card:fy8-puoliintumisaika",
+            "use": "Aktiivisuus noudattaa lakia $A = A_0(\\tfrac12)^{t/T_{1/2}}$."
+          },
+          {
+            "to": "card:fy8-sievert",
+            "use": "Efektiivisen annoksen yksikkö: $\\text{Sv}$. Säteilyltä suojaavat aika, etäisyys ja suoja."
+          },
+          {
+            "to": "card:fy8-beeta-hajoaminen-2",
+            "use": "$\\beta^+$-hajoamisessa ytimestä lähtee positroni."
+          },
+          {
+            "to": "card:fy6-potentiaaliero",
+            "use": "Jännitteellä $U$ kiihdytetty elektroni saa liike-energian $eU$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "röntgensäteily",
@@ -2873,6 +3685,16 @@
         ],
         "prerequisites": [
           "fy8-14"
+        ],
+        "prior": [
+          {
+            "to": "card:fy8-beeta-hajoaminen",
+            "use": "$\\beta^-$-hajoamisessa neutroni muuttuu protoniksi, elektroniksi ja antineutriinoksi."
+          },
+          {
+            "to": "card:fy8-reaktioenergia",
+            "use": "$Q = (m_\\text{alku} - m_\\text{loppu})c^2$; massan yksikkö voi olla $\\text{MeV}/c^2$."
+          }
         ],
         "sim": false,
         "glossary": [
@@ -2892,6 +3714,24 @@
         ],
         "prerequisites": [
           "fy8-15"
+        ],
+        "prior": [
+          {
+            "to": "card:fy8-absorptiospektri",
+            "use": "Kaasun atomit absorboivat vain tietyt aallonpituudet, joten viivat paljastavat aineen."
+          },
+          {
+            "to": "card:fy5-dopplerin-ilmio",
+            "use": "Loittonevan lähteen aallonpituus havaitaan pidempänä (Dopplerin ilmiö)."
+          },
+          {
+            "to": "card:fy8-ionisaatioenergia",
+            "use": "Perustilassa olevan vetyatomin ionisointienergia on $13{,}6\\,\\text{eV}$."
+          },
+          {
+            "to": "card:fy8-fuusio",
+            "use": "Fuusiossa kevyet ytimet yhtyvät; energiaa vapautuu rautaan ja nikkeliin asti."
+          }
         ],
         "sim": true,
         "glossary": [

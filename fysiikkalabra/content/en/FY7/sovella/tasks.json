@@ -3,6 +3,7 @@
   "tasks": [
     {
       "id": "fy7-s1",
+      "rasti": true,
       "title": "Ion implanter",
       "source": "example",
       "source_note": "The dimensions and voltages of the device are made up but of the same order of magnitude as in a small ion implanter. Masses of the boron atoms: AME2020 atomic mass evaluation (Wang et al., 2021); share of boron-10 in natural boron: IUPAC (2013).",
@@ -16,17 +17,17 @@
           "text": "The voltage between the plates of the selector is adjusted so that the boron-11 ions pass through the selector in a straight line. Which forces act on an ion travelling straight through the selector, in which directions do they point and how do their magnitudes compare? Which plate is positive? Justify your answer. You may illustrate your answer with a force diagram.",
           "criteria": [
             {
-              "text": "Names the forces acting on the ion: the magnetic force $\\overline{F}_\\text{m}$ and the electric force $\\overline{F}_\\text{s}$. The weight is left out because it is negligibly small.",
+              "text": "I named the magnetic force $\\overline{F}_\\text{m}$ and the electric force $\\overline{F}_\\text{s}$ as the forces on the ion and left out the weight as negligibly small.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Justifies the directions and magnitudes: the magnetic force is perpendicular to the velocity and the field and on a positive ion points upwards, the electric force points downwards, and the forces are equal in magnitude because the ion travels straight at constant velocity.",
+              "text": "I wrote that the magnetic force is perpendicular to velocity and field and points up, the electric force points down, and they are equal because the ion travels straight at constant velocity.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Concludes that the electric field points in the direction of the electric force on the positive ion, that is, downwards, so the upper plate is positive.",
+              "text": "I wrote that the electric field points the same way as the force on the positive ion, downwards, so the upper plate is positive.",
               "tag": "concept",
               "points": 1
             }
@@ -44,7 +45,7 @@
           },
           "criteria": [
             {
-              "text": "Justifies with the energy principle: the work $W = eU$ done on the ion by the electric field becomes the kinetic energy of the ion.",
+              "text": "I wrote that the work $W = eU$ done on the ion by the electric field becomes the kinetic energy of the ion.",
               "tag": "transfer",
               "points": 1
             },
@@ -109,7 +110,7 @@
           ],
           "criteria": [
             {
-              "text": "Uses the magnetic force as the centripetal force of the circular motion: $evB = \\dfrac{mv^2}{r}$, so at the same speed the radius of the path is directly proportional to the mass.",
+              "text": "I wrote the magnetic force as the centripetal force, $evB = \\dfrac{mv^2}{r}$, and noted that at the same speed the radius of the path is proportional to the mass.",
               "tag": "transfer",
               "points": 1
             },
@@ -137,14 +138,15 @@
           "text": "In reality the kinetic energy of the ions after the acceleration varies by as much as $10\\,\\%$ because the conditions in the ion source and the accelerating voltage vary. An engineer suggests: “The analysing magnet is unnecessary. All the ions are accelerated by the same voltage, so the boron-10 ions are faster and do not get through the selector.” Evaluate the suggestion.",
           "criteria": [
             {
-              "text": "States that the selector lets straight through every ion whose speed is $E : B_\\text{s}$, regardless of its mass and charge: it selects speed, not mass.",
+              "text": "I wrote that the selector lets straight through every ion whose speed is $E : B_\\text{s}$, whatever its mass and charge.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Calculates that a boron-10 ion passes through the selector if its kinetic energy is $m_{10} : m_{11} \\approx 0.91$ of the full value, that is, about $9\\,\\%$ smaller, which is possible when the energy varies by as much as $10\\,\\%$.",
+              "text": "I calculated that a boron-10 ion gets through if its kinetic energy is $m_{10} : m_{11} \\approx 0.91$ of the full value, and compared the difference with the $10\\,\\%$ variation.",
               "tag": "math",
-              "points": 1
+              "points": 1,
+              "detail": "An energy about $9\\,\\%$ smaller is possible when the energy varies by as much as $10\\,\\%$."
             },
             {
               "key": "conclusion",
@@ -163,6 +165,7 @@
     },
     {
       "id": "fy7-s2",
+      "rasti": true,
       "title": "Hub dynamo",
       "source": "example",
       "source_note": "The data of the dynamo and the graph of the voltage are made up but typical: a bicycle dynamo light is usually $6\\,\\text{V}$ and $3\\,\\text{W}$, and a hub dynamo often has $28$ magnetic poles.",
@@ -190,7 +193,8 @@
           ],
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "I read the period (from one or several periods) and the peak value of the voltage from the graph.",
+              "tag": "graph",
               "points": 1,
               "detail": "Three cycles last $90\\,\\text{ms}$, so $T = 30\\,\\text{ms}$; the peak value $e_0 = 14\\,\\text{V}$ is read at the peak."
             },
@@ -218,7 +222,7 @@
           },
           "criteria": [
             {
-              "text": "Justifies that the wheel turns $14$ times more slowly than the voltage oscillates, and that in one revolution the wheel advances the length of its circumference $\\pi D$.",
+              "text": "I wrote that the wheel turns $14$ times more slowly than the voltage oscillates and advances its circumference $\\pi D$ in one turn.",
               "tag": "transfer",
               "points": 1
             },
@@ -246,7 +250,7 @@
           },
           "criteria": [
             {
-              "text": "Justifies that the peak value of the voltage is directly proportional to the rotation frequency and therefore to the speed, because the faster the cyclist rides, the faster the magnets pass the coil and the faster the flux changes.",
+              "text": "I wrote that the peak voltage is proportional to the speed, because the faster the ride, the faster the magnets pass the coil and the faster the flux changes.",
               "tag": "concept",
               "points": 1
             },
@@ -269,19 +273,21 @@
           "text": "The cyclist claims: “When the light is on, pedalling is harder, even though nothing in the dynamo rubs against anything else. When the light is off, the dynamo does not brake the wheel at all.” Evaluate both parts of the claim.",
           "criteria": [
             {
-              "text": "Explains that the first part of the claim is true: when the light is on, an induced current flows in the coil, and its magnetic field opposes the change that produces it, that is, it brakes the rotating magnet ring.",
+              "text": "I wrote that the first part of the claim is true, because the magnetic field of the induced current brakes the rotating magnet ring.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "The field of the induced current opposes the change that produces the current."
             },
             {
-              "text": "Justifies with conservation of energy: the energy radiated by the light comes from the cyclist's work, so some force brakes the rotation even though nothing rubs.",
+              "text": "I wrote that the light energy comes from the cyclist's work, so some force brakes even though nothing rubs.",
               "tag": "communication",
               "points": 1
             },
             {
-              "text": "Explains that the second part of the claim is not exactly true: when the light is off, no current flows in the coil, but the changing magnetic field produces eddy currents in the metal parts of the dynamo, such as the iron core and the hub, so a little braking remains.",
+              "text": "I wrote that the second part is not exactly true: with the light off no current flows in the coil, but eddy currents in the metal parts still brake a little.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "Eddy currents arise for example in the iron core and the hub."
             }
           ]
         },
@@ -297,7 +303,7 @@
           },
           "criteria": [
             {
-              "text": "Connects power and force: the power of the braking force $P = Fv$ is the power taken by the dynamo, which is the power of the light divided by the efficiency.",
+              "text": "I wrote that the power of the braking force, $P = Fv$, equals the power of the light divided by the efficiency.",
               "tag": "transfer",
               "points": 1
             },
@@ -329,6 +335,7 @@
     },
     {
       "id": "fy7-s3",
+      "rasti": true,
       "title": "Electricity supply for a mine",
       "source": "example",
       "source_note": "The mine, the line and the powers are made up. The resistivity and density of aluminium are table values.",
@@ -355,7 +362,7 @@
           ],
           "criteria": [
             {
-              "text": "Calculates the resistance of the conductors from the length of the whole circuit, $2 \\cdot 25\\,\\text{km}$: $R = \\rho\\dfrac{l}{A} \\approx 9.4\\,\\Omega$.",
+              "text": "I calculated the resistance of the conductors, $R = \\rho\\dfrac{l}{A} \\approx 9.4\\,\\Omega$, using the whole circuit length $2 \\cdot 25\\,\\text{km}$.",
               "tag": "transfer",
               "points": 1
             },
@@ -383,7 +390,7 @@
           },
           "criteria": [
             {
-              "text": "Justifies that the same power at $5.5$ times the voltage means a current $5.5$ times smaller, so the loss decreases by a factor of $5.5^2 \\approx 30$.",
+              "text": "I wrote that at the same power a voltage $5.5$ times larger means a current $5.5$ times smaller, so the loss falls about $5.5^2 \\approx 30$ times.",
               "tag": "concept",
               "points": 1
             },
@@ -411,7 +418,7 @@
           },
           "criteria": [
             {
-              "text": "Justifies that part of the transmission voltage is left across the resistance of the conductors: the voltage drop is $RI$, and what is left at the mine is the difference between the transmission voltage and the voltage drop.",
+              "text": "I wrote that the voltage drop is $RI$ and that the mine gets the difference between the transmission voltage and the drop.",
               "tag": "transfer",
               "points": 1
             },
@@ -434,24 +441,25 @@
           "text": "A municipal councillor suggests: “Let us build the cheaper $20\\,\\text{kV}$ line without a transformer and make the conductors thicker, so that the losses are as small as with the $110\\,\\text{kV}$ line.” Evaluate the suggestion.",
           "criteria": [
             {
-              "text": "Calculates that the resistance must be about $30$ times smaller, so the cross-sectional area must be about $4500\\,\\text{mm}^2$, which corresponds to a solid conductor about $7.6\\,\\text{cm}$ thick.",
+              "text": "I wrote that the resistance would have to be about $30$ times smaller, so the cross-sectional area would have to be about $30$ times larger.",
               "tag": "math",
-              "points": 1
+              "points": 1,
+              "detail": "This corresponds to a solid conductor about $7.6\\,\\text{cm}$ thick."
             },
             {
-              "text": "Estimates the amount of aluminium: the mass of the conductors would grow from about $20\\,\\text{t}$ to about $610\\,\\text{t}$.",
+              "text": "I wrote that the mass of the conductors would also grow about $30$-fold.",
               "tag": "transfer",
               "points": 1
             },
             {
-              "text": "Explains why raising the voltage is more effective: the loss depends on the square of the current and the current decreases in the same ratio as the voltage increases, but a thicker conductor reduces the loss only in the same ratio as the cross-sectional area increases.",
+              "text": "I wrote that the current falls in the same ratio as the voltage rises and the loss depends on current squared, while a thicker conductor reduces the loss only in proportion to its area.",
               "tag": "concept",
               "points": 1
             },
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "The suggestion would work in principle, but the line would be enormously heavy and expensive. That is why long transmission is done at high voltage."
+              "detail": "The suggestion would work in principle, but the line would be enormously heavy and expensive. That is why long-distance transmission is done at high voltage."
             }
           ]
         },
@@ -476,7 +484,7 @@
           ],
           "criteria": [
             {
-              "text": "Justifies that currents of equal magnitude flow in the conductors in opposite directions, because the current returns to the substation along the other conductor, and that currents in opposite directions repel each other.",
+              "text": "I wrote that equal currents flow in opposite directions, because the current returns along the other conductor, so the conductors repel each other.",
               "tag": "concept",
               "points": 1
             },
@@ -507,6 +515,7 @@
     },
     {
       "id": "fy7-s4",
+      "rasti": true,
       "title": "Pyrometer in a rolling mill",
       "source": "model",
       "source_note": "The spectrum has been calculated from the black-body radiation model. The data of the steel, the fibre and the thermocouple are made-up examples.",
@@ -525,7 +534,8 @@
           },
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "I read the wavelength of the peak of the spectrum from the graph.",
+              "tag": "graph",
               "points": 1,
               "detail": "The peak is on a grid line: $\\lambda_\\text{max} = 2.0\\,\\mu\\text{m}$."
             },
@@ -548,17 +558,17 @@
           "text": "The roller operator wonders: “According to the graph the slab radiates almost everything as infrared. Why does it then glow orange-red?” Explain.",
           "criteria": [
             {
-              "text": "Explains that the spectrum is continuous: a small part of the radiation is in the range of visible light, even though the peak is in the infrared.",
+              "text": "I wrote that the spectrum is continuous and a small part of the radiation is visible light, although the peak is in the infrared.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Explains that in the visible range the intensity increases with increasing wavelength, so there is much more red and orange light than blue.",
+              "text": "I wrote that in the visible range the intensity rises with wavelength, so there is much more red and orange than blue.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "States that the hot slab radiates with such a high power that even a small visible fraction is enough for the eye; an object at room temperature does not glow, because there is practically no visible light in its spectrum.",
+              "text": "I wrote that the large radiated power of the billet makes even a small visible share enough for the eye.",
               "tag": "communication",
               "points": 1
             }
@@ -585,7 +595,7 @@
           ],
           "criteria": [
             {
-              "text": "Sees the geometry of the two interfaces: at the end face the light is refracted to an angle $\\beta$, and since the end face is perpendicular to the side surface of the core, the angle of incidence on the side surface is $90^\\circ - \\beta$.",
+              "text": "I wrote that the light refracts to $\\beta$ at the end face and meets the side at $90^\\circ - \\beta$, because the surfaces are perpendicular.",
               "tag": "transfer",
               "points": 1
             },
@@ -618,9 +628,10 @@
               "detail": "The peak is flat, so its position can be read to an accuracy of about $\\pm 0.05\\,\\mu\\text{m}$; in temperature this corresponds to about $\\pm 36\\,\\text{K}$."
             },
             {
-              "key": "error_sources",
+              "text": "I named a reason why the pyrometer and thermocouple readings can differ and wrote which way it acts.",
+              "tag": "experiment",
               "points": 1,
-              "detail": "The surface cools faster than the interior of the slab, which the thermocouple measures, through radiation and the effect of the rolls and the air, so the surface may really be cooler."
+              "detail": "Through radiation and the effect of the rolls and the air, the surface cools faster than the interior of the slab, which the thermocouple measures, so the surface may really be cooler."
             },
             {
               "key": "assumptions",
@@ -646,7 +657,7 @@
           },
           "criteria": [
             {
-              "text": "Justifies that both reflections, from air to film and from film to glass, take place against a material with a higher refractive index, so the phase shifts cancel each other and the reflected waves weaken each other when $2nd = (k + \\tfrac{1}{2})\\lambda$; for the thinnest film $k = 0$.",
+              "text": "I wrote that the two phase shifts cancel, as both reflections are off a higher index, and used $2nd = (k + \\tfrac{1}{2})\\lambda$ with $k = 0$.",
               "tag": "concept",
               "points": 1
             },
@@ -656,9 +667,10 @@
               "detail": "$d = \\dfrac{\\lambda}{4n} \\approx 362\\,\\text{nm} \\approx 0.36\\,\\mu\\text{m}$"
             },
             {
-              "text": "Explains the green reflection: the path difference $2nd = 1000\\,\\text{nm}$ is twice $500\\,\\text{nm}$, so green light is reinforced in the reflection ($2nd = k\\lambda$, $k = 2$). The film is therefore not wrong but designed for the infrared.",
+              "text": "I wrote that $2nd = 1000\\,\\text{nm} = 2 \\cdot 500\\,\\text{nm}$, so green is reinforced; the film is not wrong but designed for the infrared.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "$2nd = k\\lambda$, $k = 2$"
             }
           ]
         }
@@ -674,6 +686,7 @@
     },
     {
       "id": "fy7-s5",
+      "rasti": true,
       "title": "Spectrum of a hydrogen lamp",
       "source": "simulated",
       "source_note": "Wavelengths: NIST Atomic Spectra Database (2024), wavelengths in air. The angles have been calculated from the model of the interference of light for an invented grating and rounded to the reading accuracy of the goniometer, $0.1^\\circ$, so they contain variation consistent with that accuracy.",
@@ -686,7 +699,7 @@
           "text": "From the measurements, form a graph such that, according to the model, the same straight line through the origin fits all six points.",
           "criteria": [
             {
-              "text": "Justifies the quantities of the graph from the condition for maxima $d\\sin\\theta = k\\lambda$: when $k\\lambda$ is on the horizontal axis and $\\sin\\theta$ on the vertical axis, the points of both orders are on the same straight line, whose gradient is $\\tfrac{1}{d}$.",
+              "text": "I chose $k\\lambda$ and $\\sin\\theta$ as the axes and wrote that by the condition $d\\sin\\theta = k\\lambda$ the line goes through the origin and its slope is $\\tfrac{1}{d}$ (with the axes the other way round, $d$).",
               "tag": "transfer",
               "points": 1
             },
@@ -722,7 +735,7 @@
           },
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "I read the slope from a point far from the origin on the line through the origin (or from two points far apart) and marked the points I used.", "tag": "graph",
               "points": 1,
               "detail": "The gradient $\\approx 6.00 \\cdot 10^{-4}\\,\\tfrac{1}{\\text{nm}}$ has been read from a point of the line far from the origin, for example $(1300\\,\\text{nm};\\ 0.780)$."
             },
@@ -783,7 +796,7 @@
               "detail": "The result fits sodium but also helium, because the difference between them, about $1.4\\,\\text{nm}$, is smaller than the uncertainty: the conclusion is not justified by this measurement."
             },
             {
-              "text": "Proposes a justified improvement: in the second order $\\sin\\theta = \\dfrac{k\\lambda}{d}$ changes twice as much with the wavelength and the difference in angle grows to about $0.14^\\circ$, but this is only slightly larger than the reading accuracy, so a more accurate goniometer or a grating with more lines is also needed.",
+              "text": "I proposed an improvement that separates the maxima (the second order together with a more precise goniometer or a finer grating, a goniometer with a precision of $0.01^\\circ$, or a clearly finer grating), and wrote down the angle difference.",
               "tag": "experiment",
               "points": 1
             }
@@ -796,12 +809,12 @@
           "text": "A student remarks: “In a glass prism violet light is deviated from its direction the most, but in a grating red light. One of the observations must be wrong.” Evaluate the claim.",
           "criteria": [
             {
-              "text": "Explains that in a grating a maximum forms in the direction where the path difference of the waves coming from adjacent slits is a multiple of the wavelength; a longer wavelength requires a larger angle, so red is deviated the most.",
+              "text": "I wrote that in a grating a maximum forms when the path difference is a multiple of the wavelength, so longer-wavelength red deviates most.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Explains that in a prism light is refracted and the refractive index of glass is greater for violet light than for red, so violet is refracted the most.",
+              "text": "I wrote that in a prism light is refracted and glass has a larger refractive index for violet than for red, so violet is refracted most.",
               "tag": "concept",
               "points": 1
             },

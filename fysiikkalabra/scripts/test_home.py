@@ -142,10 +142,10 @@ for lang in i18n.languages():
     expect(f"{lang}: the heading and one line under it, then the tiles",
            bool(intro) and intro.group(1) == T("site.home_h1") and intro.group(2) == T("site.home_sub") and home.find('class="catalogue"') > intro.end())
     hdr = re.search(r'<header class="top">.*?</header>', home, re.S).group(0); ftr = re.search(r'<footer class="bottom">.*?</footer>', home, re.S).group(0)
-    expect(f"{lang}: the header links Näin opiskelet and Lukuvinkit in that order, no Moduulit on the front page (teacher 2026-11-04)",
-           'nav-modules' not in hdr and re.findall(r'<nav [^>]*><a class="nav-study" href="nain-opiskelet.html">([^<]*)</a><a class="nav-reading" href="lukuvinkit.html">', hdr) == [_h.escape(T("site.study"))], hdr[-400:])
-    expect(f"{lang}: the footer is Ruukkilabra and Tietosuoja only, no Lukuvinkit or Sivustosta (teacher 2026-11-04)",
-           'href="tietoa.html"' not in ftr and 'href="lukuvinkit.html"' not in ftr and 'href="tietosuoja.html"' in ftr and "LOPS" not in ftr, ftr)
+    expect(f"{lang}: the header links Näin opiskelet and then Materiaalit, no Moduulit on the front page (teacher 2026-11-04; menu plan 2026-12-23)",
+           'nav-modules' not in hdr and re.findall(r'<nav [^>]*><a class="nav-study" href="nain-opiskelet.html">([^<]*)</a><details class="nav-more"><summary>([^<]*)</summary>', hdr) == [(_h.escape(T("site.study")), _h.escape(T("site.materials")))], hdr[-400:])
+    expect(f"{lang}: the footer is Ruukkilabra, Sivustosta and Tietosuoja (Opettajalle before Sivustosta where the grading file is, and no Työkalut link: one link to that page, teacher 2026-12-23), no Lukuvinkit (teacher 2026-11-04; Sivustosta moved here by the menu plan 2026-12-23)",
+           re.search(r'<a href="tietoa\.html">' + re.escape(_h.escape(T("site.about"))) + r'</a><a href="tietosuoja\.html">', ftr) and ftr.count('href="tyokalut.html"') <= 1 and 'href="lukuvinkit.html"' not in ftr and "LOPS" not in ftr, ftr)
     expect(f"{lang}: the footer ends with © 2026 Lauri Hellsten and the rights notice (teacher 2026-11-04, 2026-11-10)",
            ftr.endswith(f'<span class="copyright">© 2026 Lauri Hellsten</span><span class="rights">{_h.escape(T("site.rights"))}</span></footer>'), ftr)
     priv = (out / "tietosuoja.html").read_text() if (out / "tietosuoja.html").is_file() else ""
@@ -162,8 +162,9 @@ for lang in i18n.languages():
            and f'src="{"" if out == SITE else "../"}brand/kiviruukin-lukio-oikea-valkoinen.svg"' in about)
     leaks = sorted(str(f.relative_to(out)) for f in out.glob("*.html") if ('href="' + "../" * len(out.relative_to(ROOT.parent).parts) + 'index.html"') in f.read_text())
     expect(f"{lang}: no page links out of the site to the teacher's portfolio (teacher 2026-11-04)", not leaks, leaks[:5])
-    expect(f"{lang}: the front page header links Vihkot and Sivustosta after Lukuvinkit (teacher 2026-11-07)",
-           f'<a class="nav-reading" href="lukuvinkit.html">{_h.escape(T("site.reading_tips"))}</a><a class="nav-media" href="podcastit.html">{_h.escape(T("site.media_nav"))}</a><a class="nav-booklets" href="vihkot.html">{_h.escape(T("site.booklets"))}</a><a class="nav-about" href="tietoa.html">{_h.escape(T("site.about"))}</a>' in hdr, hdr[-400:])
+    expect(f"{lang}: the header's Materiaalit holds Kirjavinkit, Kuuntele ja katso, Vihkot, Kaavat and Käsitetakomo; no Haku row, Opettajalle or Sivustosta in the header (menu plan 2026-12-23)",
+           f'<ul class="nav-list"><li><a class="nav-reading" href="lukuvinkit.html">{_h.escape(T("site.reading_tips"))}</a></li><li><a class="nav-media" href="podcastit.html">{_h.escape(T("site.media_nav"))}</a></li><li><a class="nav-booklets" href="vihkot.html">{_h.escape(T("site.booklets"))}</a></li><li><a href="kaavat.html">{_h.escape(T("haku.formulas"))}</a></li><li><a href="kasitteet.html">{_h.escape(T("haku.cards"))}</a></li></ul>' in hdr
+           and 'tietoa.html' not in hdr and 'tyokalut.html' not in hdr and hdr.count('haku.html') == 1 and 'class="nav-search"' in hdr, hdr[-400:])
     src = next((f for f in (ROOT / "content" / lang / "tietoa.md", ROOT / "content" / "fi" / "tietoa.md") if f.is_file()), None)
     heads = re.findall(r"^#+ (.+)$", src.read_text(), re.M) if src else []
     expect(f"{lang}: Sivustosta shows the teacher's text (content/{lang}/tietoa.md) with all its headings and bold parts",
@@ -358,7 +359,7 @@ for lang in i18n.languages():
     expect(f"{lang} kaavat.html: every formula row has a name and a formula", kp.count('class="kaava-rivi"') == kp.count("<dt>") and "$$" in kp)
     for pg_ in ("kasitteet.html", "nain-opiskelet.html"):
         if (out / pg_).is_file(): expect(f"{lang} {pg_}: links the formula index", 'href="kaavat.html"' in (out / pg_).read_text())
-    expect(f"{lang}: no header or menu link to kaavat.html", 'href="kaavat.html"' not in re.search(r'<header class="top">.*?</header>', kp, re.S).group(0))
+    expect(f"{lang}: the header links kaavat.html in Materiaalit, in the links' list and in the menu (teacher 2026-12-23; not in the menu before, K9)", re.search(r'<header class="top">.*?</header>', kp, re.S).group(0).count('href="kaavat.html"') == 2)
     # Simulaatiogalleria (work queue 17f PR 2): every tile opens a built chapter page at its Tutki stage, where the simulation is
     sp = (out / "simulaatiot.html").read_text() if (out / "simulaatiot.html").is_file() else ""
     expect(f"{lang}: simulaatiot.html exists", bool(sp))
@@ -376,7 +377,7 @@ for lang in i18n.languages():
     out = SITE if lang == i18n.SOURCE else SITE / lang
     has = bool(concept_cards.modules(concept_cards.data_lang(lang)))
     home = (out / "index.html").read_text()
-    expect(f"{lang}: kasitteet.html exists exactly when the language has cards, and the front page's only card link is the shortcut (teacher 2026-11-03, compact front page; the search's shortcuts B 409)", 'kasitteet.html' not in re.sub(r'<ul class="shortcuts">.*?</ul>', '', home, flags=re.S) and (out / "kasitteet.html").is_file() == has)
+    expect(f"{lang}: kasitteet.html exists exactly when the language has cards, and the front page's only card links are the menu's (teacher 2026-11-03, compact front page; in Materiaalit since 2026-12-23)", 'kasitteet.html' not in re.sub(r'<header class="top">.*?</header>', '', home, flags=re.S) and (out / "kasitteet.html").is_file() == has)
     for code in curriculum:
         f = out / f"{code}.html"
         if not f.is_file(): continue

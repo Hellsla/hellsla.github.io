@@ -114,7 +114,7 @@
       "level": 2,
       "core": true,
       "text": "Turvetta polttavan lauhdevoimalaitoksen polttoaineteho on $300\\,\\text{MW}$. Kattilan hyötysuhde on 0,880, höyrykierron (turbiini ja lauhdutin) 0,420 ja generaattorin 0,980. Kuinka suuri on laitoksen sähköteho? Anna vastaus megawatteina.",
-      "answer": 109,
+      "answer": 108.6624,
       "unit": "MW",
       "tolerance": 0.02
     },
@@ -170,7 +170,7 @@
           ],
           [
             "2022",
-            "2500",
+            "2550",
             "800",
             "1410"
           ],
@@ -291,7 +291,7 @@
         {
           "text": "$10^{3}\\,\\text{t}$",
           "correct": true,
-          "feedback": "Oikein: polttoaineteho on $P_\\text{o} = \\tfrac{P_\\text{s}}{\\eta} = 500\\,\\text{MW}$, kun $P_\\text{s} = 200\\,\\text{MW}$ ja $\\eta = 0{,}400$. Vuorokaudessa energiaa kuluu $E = P_\\text{o}t \\approx 4{,}3 \\cdot 10^{13}\\,\\text{J}$, kun $t = 86\\,400\\,\\text{s}$. Hiiltä kuluu $m = \\tfrac{E}{H}$ eli noin $1{,}7 \\cdot 10^{6}\\,\\text{kg} \\approx 1700\\,\\text{t}$. Luku on lähempänä lukua $10^{3}\\,\\text{t}$ kuin lukua $10^{4}\\,\\text{t}$, sekä lineaarisesti että kymmenpotenssien suhteen."
+          "feedback": "Oikein: polttoaineteho on $P_\\text{o} = \\tfrac{P_\\text{s}}{\\eta} = 500\\,\\text{MW}$, kun $P_\\text{s} = 200\\,\\text{MW}$ ja $\\eta = 0{,}400$. Vuorokaudessa energiaa kuluu $E = P_\\text{o}t \\approx 4{,}3 \\cdot 10^{13}\\,\\text{J}$, kun $t = 86\\,400\\,\\text{s}$. Hiiltä kuluu $m = \\tfrac{E}{H}$ eli noin $1{,}7 \\cdot 10^{6}\\,\\text{kg} \\approx 1700\\,\\text{t}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\\,\\text{t}$."
         },
         {
           "text": "$10^{4}\\,\\text{t}$",
@@ -319,7 +319,7 @@
         },
         {
           "text": "Tulos $1{,}7 \\cdot 10^{6}\\,\\text{kg}$ on suuruusluokaltaan $10^{7}\\,\\text{kg}$, koska luku pyöristetään aina ylöspäin.",
-          "feedback": "Pyöristetään lähimpään kymmenpotenssiin, ei ylöspäin. Luku $1{,}7$ on lähempänä lukua $1$ kuin lukua $10$, joten suuruusluokka on $10^{6}\\,\\text{kg} = 10^{3}\\,\\text{t}$."
+          "feedback": "Seuraava suurempi kymmenpotenssi valitaan vain, kun kerroin on yli $3$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{6}\\,\\text{kg} = 10^{3}\\,\\text{t}$."
         }
       ]
     }
@@ -352,7 +352,7 @@
     {
       "id": "fy3-15-L3-04",
       "level": 3,
-      "text": "Kaupunki tarvitsee sähköä $100\\,\\text{MW}$ ja kaukolämpöä $200\\,\\text{MW}$.\n\nVaihtoehto A: Sähkö tuotetaan lauhdevoimalaitoksessa, jonka hyötysuhde on 0,400. Lämpö tuotetaan lämpökattilassa, jonka hyötysuhde on 0,900.\n\nVaihtoehto B: Sähkö ja lämpö tuotetaan yhteistuotantolaitoksessa. Sen sähköhyötysuhde on 0,320. Sen kaukolämpöteho on 0,560-kertainen polttoaineteho. Laitoksen lämpö ei riitä koko kaukolämpötarpeeseen. Puuttuva osa tuotetaan samanlaisessa lämpökattilassa kuin vaihtoehdossa A.\n\nKaikki luvut ovat esimerkkiaineistoa.\n\na) Laske vaihtoehdon A yhteenlaskettu polttoaineteho.\n\nb) Laske vaihtoehdon B yhteenlaskettu polttoaineteho.\n\nc) Kuinka paljon pienempi polttoaineteho on vaihtoehdossa B kuin vaihtoehdossa A? Perustele, mistä säästö syntyy.\n\nKirjoita c)-kohdassa polttoainetehojen erotus vastauslaatikkoon megawatteina.",
+      "text": "Kaupunki tarvitsee sähköä $100\\,\\text{MW}$ ja kaukolämpöä $200\\,\\text{MW}$.\n\nVaihtoehto A: Sähkö tuotetaan lauhdevoimalaitoksessa, jonka hyötysuhde on 0,400. Lämpö tuotetaan lämpökattilassa, jonka hyötysuhde on 0,900.\n\nVaihtoehto B: Sähkö ja lämpö tuotetaan yhteistuotantolaitoksessa. Sen sähköhyötysuhde on 0,320. Sen kaukolämpöteho on 0,560 kertaa sen polttoaineteho. Laitoksen lämpö ei riitä koko kaukolämpötarpeeseen. Puuttuva osa tuotetaan samanlaisessa lämpökattilassa kuin vaihtoehdossa A.\n\nKaikki luvut ovat esimerkkiaineistoa.\n\na) Laske vaihtoehdon A yhteenlaskettu polttoaineteho.\n\nb) Laske vaihtoehdon B yhteenlaskettu polttoaineteho.\n\nc) Kuinka paljon pienempi polttoaineteho on vaihtoehdossa B kuin vaihtoehdossa A? Perustele, mistä säästö syntyy.\n\nKirjoita c)-kohdassa polttoainetehojen erotus vastauslaatikkoon megawatteina.",
       "kind": [
         "model",
         "reasoning"

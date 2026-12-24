@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 89f895171b86e189
+CONTENT-HASH: 002441f145688541
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-batch delta review: pysähdy boxes and diff only, numbers recomputed in one script; 0,060 kW·5,0 h = 0,30 kWh; 10,8 MJ : 3,6 MJ/kWh = 3,0 kWh; P = 115 W, E = 0,23 kWh (two figures from 2,0 h / 0,50 A).
+- Recomputed: kettle and television 0,20 kWh each, 150 kWh and 27 €, kettle current 8,7 A.
+- Changed figure: the dashed line in the kettle's bar is at 0,10 kW, so the television's area starts at t = 0 and is 0,20 kWh; seen rendered.
+- 1 kWh = 3,6 MJ; power and energy are kept apart.
+- Savings table and price tasks compared with lesson-answers.py.
+- Content hash the same at the start and at the end.

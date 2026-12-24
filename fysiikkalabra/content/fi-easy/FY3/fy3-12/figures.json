@@ -31,5 +31,11 @@
  "kasvot": "kasvot",
  "Vaihtoehto: kaavakuva, jossa vasemmalla on tuli ja oikealla kasvot (ympyrä); välissä on huoneen ilma. Oranssi kaareva nuoli nousee tulesta ylös ja kaartuu alas kasvoille.": "Vaihtoehto: kaavakuva. Vasemmalla on tuli ja oikealla kasvot (ympyrä). Välissä on huoneen ilma. Oranssi kaareva nuoli nousee tulesta ylös. Se kaartuu alas kasvoille.",
  "Vaihtoehto: kaavakuva, jossa vasemmalla on tuli ja oikealla kasvot (ympyrä); välissä on huoneen ilma. Kolme suoraa oranssia nuolta kulkee tulesta suoraan kasvoille ilman välissä olevia merkintöjä.": "Vaihtoehto: kaavakuva. Vasemmalla on tuli ja oikealla kasvot (ympyrä). Välissä on huoneen ilma. Kolme suoraa oranssia nuolta kulkee tulesta suoraan kasvoille. Välissä ei ole merkintöjä.",
- "Vaihtoehto: kaavakuva, jossa vasemmalla on tuli ja oikealla kasvot (ympyrä); välissä on huoneen ilma. Kolme oranssia nuolta kulkee tulesta ilma-alueeseen ja sieltä kolme harmaata nuolta kasvoille.": "Vaihtoehto: kaavakuva. Vasemmalla on tuli ja oikealla kasvot (ympyrä). Välissä on huoneen ilma. Kolme oranssia nuolta kulkee tulesta ilma-alueeseen. Sieltä kolme harmaata nuolta kulkee kasvoille."
+ "Vaihtoehto: kaavakuva, jossa vasemmalla on tuli ja oikealla kasvot (ympyrä); välissä on huoneen ilma. Kolme oranssia nuolta kulkee tulesta ilma-alueeseen ja sieltä kolme harmaata nuolta kasvoille.": "Vaihtoehto: kaavakuva. Vasemmalla on tuli ja oikealla kasvot (ympyrä). Välissä on huoneen ilma. Kolme oranssia nuolta kulkee tulesta ilma-alueeseen. Sieltä kolme harmaata nuolta kulkee kasvoille.",
+ "Maanpinnan energiatase neliömetriä kohti, nuolten leveys mittakaavassa. Ilman ilmakehää: maanpintaan imeytyy Auringosta 240 W/m² ja pinta säteilee 240 W/m². Ilmakehän kanssa: maanpintaan tulee Auringosta 240 W/m² ja ilmakehästä alas 150 W/m², ja pinta säteilee ylös 390 W/m². Kummassakin tuleva teho on yhtä suuri kuin lähtevä. Kuva näyttää vain maanpinnan omat energiavirrat yksinkertaisessa mallissa.": "Maanpinnan energiatase neliömetriä kohti. Nuolten leveys on mittakaavassa. Ilman ilmakehää maanpintaan imeytyy Auringosta 240 W/m², ja pinta säteilee 240 W/m². Ilmakehän kanssa maanpintaan tulee Auringosta 240 W/m² ja ilmakehästä alas 150 W/m². Pinta säteilee ylös 390 W/m². Kummassakin tuleva teho on yhtä suuri kuin lähtevä. Kuva näyttää vain maanpinnan omat energiavirrat yksinkertaisessa mallissa.",
+ "ilman ilmakehää": "ilman ilmakehää",
+ "ilmakehän kanssa": "ilmakehän kanssa",
+ "alas": "alas",
+ "ylös": "ylös",
+ "yksinkertaisen mallin esimerkkiarvot": "yksinkertaisen mallin esimerkkiarvot"
 }

@@ -82,6 +82,55 @@ The possible end states are:
 3. If $Q_\text{w} < Q_\text{i,warm}$, the water cooling to zero degrees is not enough on its own to warm all the ice to the melting point. Then part of the water freezes and gives out energy as it solidifies.
 4. If even the energy released when all the water freezes is not enough to warm the ice to the melting point, the end state is ice only, at a temperature below $0\,{}^\circ\text{C}$.
 
+The figure shows the same comparison on an axis: first find between which limits $Q_\text{w}$ falls.
+
+<svg data-fig="states" viewBox="0 0 600 820" role="img" aria-label="Schematic, not to scale: on the vertical axis the heat Q_w that the water gives off as it cools to 0 °C, increasing upwards. Three limits divide the axis into four end states. Above the limit Q_i: all the ice melts and the container holds water above 0 °C. Between the limits Q_i,warm and Q_i: 0 °C, ice and water, less ice than at the start. Between the limits Q_i,warm − s·m_w and Q_i,warm: 0 °C, ice and water, more ice than at the start because some of the water freezes. Below the lowest limit: only ice below 0 °C (possible only when there is a lot of cold ice compared with the water). If the ice is at 0 °C at the start, the two lowest regions do not exist." style="max-width:100%;font-size:24px">
+  <line x1="200" y1="730" x2="200" y2="45" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M200,30 L207,46 L193,46 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="149" y="22" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$Q_\text{w}$</div></foreignObject>
+  <line x1="186" y1="200" x2="580" y2="200" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+  <foreignObject x="143" y="185.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{i}$</div></foreignObject>
+  <line x1="186" y1="380" x2="580" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+  <foreignObject x="81" y="365.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{i,warm}$</div></foreignObject>
+  <line x1="186" y1="560" x2="580" y2="560" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+  <foreignObject x="31" y="545.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{i,warm} - s m_\text{w}$</div></foreignObject>
+  <rect x="260" y="88" width="100" height="62" fill="#a9d1f0"/>
+  <path d="M260,60 V150 H360 V60" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="61.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{only water}$</div></foreignObject>
+  <foreignObject x="380" y="95.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T > 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="129.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{all the ice melts}$</div></foreignObject>
+  <rect x="260" y="273" width="100" height="55" fill="#a9d1f0"/>
+  <rect x="272" y="270" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="316" y="270" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <path d="M260,238 V328 H360 V238" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="239.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ice and water}$</div></foreignObject>
+  <foreignObject x="380" y="273.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T = 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="307.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{some ice melts}$</div></foreignObject>
+  <rect x="260" y="463" width="100" height="45" fill="#a9d1f0"/>
+  <rect x="277" y="480" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="313" y="480" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="262" y="454" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="295" y="454" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="328" y="454" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <path d="M260,418 V508 H360 V418" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="419.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ice and water}$</div></foreignObject>
+  <foreignObject x="380" y="453.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T = 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="487.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{some water freezes}$</div></foreignObject>
+  <rect x="262" y="662" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="295" y="662" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="328" y="662" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="277" y="634" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="313" y="634" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="295" y="606" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <path d="M260,600 V690 H360 V600" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="601.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{only ice}$</div></foreignObject>
+  <foreignObject x="380" y="635.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T < 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="669.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{all water freezes}$</div></foreignObject>
+  <foreignObject x="138" y="729.5" width="324" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{start: water } {>}\,0\,{}^\circ\text{C},\ \text{ice } {\le}\,0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="102.5" y="759.5" width="395" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{the lowest regions are possible only}$</div></foreignObject>
+  <foreignObject x="84" y="787.5" width="432" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{with cold ice (the lowest: a lot of it too)}$</div></foreignObject>
+</svg>
+
 So before calculating the temperature, you must work out which phases are present in the end state.
 
 ```pysahdy
@@ -95,12 +144,12 @@ If $Q_\text{w} \ge Q_\text{i}$, all the ice melts. The heat given out by the wat
 \begin{aligned}
 &c_\text{w} m_\text{w} (T_\text{w} - T) \\
 &\quad = c_\text{i} m_\text{i} \Delta T_\text{i} + s m_\text{i} \\
-&\qquad + c_\text{w} m_\text{i} T
+&\qquad + c_\text{w} m_\text{i} (T - 0\,{}^\circ\text{C})
 \end{aligned}
 ```
-where the left-hand side is the quantity of heat given out by the water, and on the right are the warming of the ice, the melting of the ice and the warming of the meltwater. Solved:
+where the left-hand side is the quantity of heat given out by the water, and on the right are the warming of the ice, the melting of the ice and the warming of the meltwater from $0\,{}^\circ\text{C}$ to the temperature $T$. **In this chapter $T$, $T_\text{w}$ and $T_\text{i}$ are Celsius temperatures.** A kelvin temperature must not be substituted, because the meltwater starts from zero degrees Celsius, not from zero kelvin. Solved:
 ```latex
-T = \frac{Q_\text{w} - Q_\text{i}}{c_\text{w} (m_\text{w} + m_\text{i})}
+T = 0\,{}^\circ\text{C} + \frac{Q_\text{w} - Q_\text{i}}{c_\text{w} (m_\text{w} + m_\text{i})}
 ```
 In the borderline case $Q_\text{w} = Q_\text{i}$ the formula gives $T = 0\,{}^\circ\text{C}$: all the ice has only just melted, but the meltwater does not warm up.
 
@@ -110,7 +159,7 @@ m_\text{melt} = \frac{Q_\text{w} - c_\text{i} m_\text{i} \Delta T_\text{i}}{s}
 ```
 The mass of ice that is left is $m_\text{i} - m_\text{melt}$. The graph shows how the final temperature depends on the initial temperature of the water when there is $0.30\,\text{kg}$ of water and $0.10\,\text{kg}$ of ice at 0 °C: until the heat given out by the water is enough to melt the ice, the temperature stays at $0\,{}^\circ\text{C}$, and after that it rises. The black dot is the glass of the first figure, where the water is at 20 °C.
 
-<svg viewBox="0 0 600 394" role="img" aria-label="Graph of the formula: final temperature T of 0.30 kg of water and 0.10 kg of ice at 0 °C as a function of the initial temperature of the water Tv. When Tv is below 26.6 °C, some ice is left over and T is 0 °C; at the limit all the ice only just melts and T is still 0 °C. After that all the ice melts and T rises in a straight line, to 40 °C when the water starts at 80 °C. The axes are drawn to scale." style="max-width:100%;font-size:24px">
+<svg viewBox="0 0 600 394" role="img" aria-label="Graph of the formula: final temperature T of 0.30 kg of water and 0.10 kg of ice at 0 °C as a function of the initial temperature of the water Tw. When Tw is below 26.6 °C, some ice is left over and T is 0 °C; at the limit all the ice only just melts and T is still 0 °C. After that all the ice melts and T rises in a straight line, to 40 °C when the water starts at 80 °C. The axes are drawn to scale." style="max-width:100%;font-size:24px">
   <rect x="100" y="70" width="152.8" height="240" fill="#d0e6fb" fill-opacity="0.55"/>
   <line x1="100" y1="250.0" x2="560" y2="250.0" stroke="#e3dccb" stroke-width="1.5"/>
   <line x1="100" y1="190.0" x2="560" y2="190.0" stroke="#e3dccb" stroke-width="1.5"/>
@@ -196,7 +245,7 @@ A calorimeter contains $0.250\,\text{kg}$ of water at a temperature of $24.0\,{}
 &T = \frac{Q_\text{w} - Q_\text{i}}{c_\text{w} (m_\text{w} + m_\text{i})} \\
 &= \frac{25\,140\,\text{J} - 17\,540\,\text{J}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.300\,\text{kg}} \\
 &= \frac{7600\,\text{J}}{1257\,\tfrac{\text{J}}{\text{K}}} \\
-&= 6.05\,{}^\circ\text{C}
+&= 0\,{}^\circ\text{C} + 6.05\,\text{K} = 6.05\,{}^\circ\text{C}
 \end{aligned}
 ```
 
@@ -221,7 +270,7 @@ In reality, melting all the ice would need $33.4\,\text{kJ}$, but the water can 
 
 ## Summary
 - In an insulated container, the quantity of heat given out by the water is equal to the quantity of heat taken in by the ice. The ice first warms to $0\,{}^\circ\text{C}$ and then melts; during melting the temperature does not change.
-- First compare the quantities of heat $Q_\text{w} = c_\text{w} m_\text{w} \Delta T_\text{w}$ and $Q_\text{i} = c_\text{i} m_\text{i} \Delta T_\text{i} + s m_\text{i}$. If $Q_\text{w} \ge Q_\text{i}$, all the ice melts and $T = \tfrac{Q_\text{w} - Q_\text{i}}{c_\text{w}(m_\text{w} + m_\text{i})}$; in the borderline case $Q_\text{w} = Q_\text{i}$ the temperature is exactly $0\,{}^\circ\text{C}$.
-- If $Q_\text{w} < Q_\text{i}$, some ice is left and the temperature is $0\,{}^\circ\text{C}$. The mass of melted ice is $m_\text{melt} = \tfrac{Q_\text{w} - c_\text{i} m_\text{i} \Delta T_\text{i}}{s}$. Exception: if the ice is so cold that all the water freezes, the temperature is below $0\,{}^\circ\text{C}$.
+- First compare the quantities of heat $Q_\text{w} = c_\text{w} m_\text{w} \Delta T_\text{w}$ and $Q_\text{i} = c_\text{i} m_\text{i} \Delta T_\text{i} + s m_\text{i}$. If $Q_\text{w} \ge Q_\text{i}$, all the ice melts and $T = 0\,{}^\circ\text{C} + \tfrac{Q_\text{w} - Q_\text{i}}{c_\text{w}(m_\text{w} + m_\text{i})}$; in the borderline case $Q_\text{w} = Q_\text{i}$ the temperature is exactly $0\,{}^\circ\text{C}$.
+- If $Q_\text{w} < Q_\text{i}$, some ice is left and the temperature is $0\,{}^\circ\text{C}$. If also $Q_\text{w} \ge c_\text{i} m_\text{i} \Delta T_\text{i}$, the mass of melted ice is $m_\text{melt} = \tfrac{Q_\text{w} - c_\text{i} m_\text{i} \Delta T_\text{i}}{s}$; otherwise some of the water freezes. Exception: if the ice is so cold that all the water freezes, the temperature is below $0\,{}^\circ\text{C}$.
 - The specific latent heat of fusion of water is $334\,\text{kJ/kg}$: melting one kilogram of ice needs the same energy as warming a kilogram of water by almost $80\,\text{K}$.
 - The final temperature is not the mean of the initial temperatures, and when ice and water are together in the same container in equilibrium at normal pressure, the temperature is $0\,{}^\circ\text{C}$.

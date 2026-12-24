@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: dca457f510cc5a3a
+CONTENT-HASH: 6ea1543f28f0644e
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-- [Minor] fig fy6-k6-graph (Osa 3 task 6b solution graph) — the red labels "3,0 cm" and "4,0 cm" sit close to their points, and "(400; 2,24)" is near the guide line; legible at 390 px but cramped — move each label about 8 px further from its marker.
-- [Minor] fig fy6-k3-circuits — the "220 Ω" label of the left branch of kytkentä 1 stands tight against the wire; widen the gap by a few pixels.
-- [Minor] tasks.json, k7 d — the task text is long (over 120 words in two paragraphs, with four defined terms). It reads clearly in Selkeä suomi and each term is explained at first use. If shortened later, keep the situation first and the question last.
-- [Minor] Captures are of the Finnish page. The fi-easy tasks are cut into more and shorter sentences, so some tasks are slightly taller than the screenshots show. The layout checks cover this, and nothing suggests a clipping risk.
+- [Minor] solutions.md fy6-k7 b Järkevyys — "Ilta käyttää noin kolme neljäsosaa akuston energiasta" — "Illan aikana kuluu noin kolme neljäsosaa akuston energiasta".
+- [Minor] solutions.md fy6-k7 d — "Sisäenergiaksi muuttuu satoja kilowatteja" — "Sisäenergiaksi muuttuva teho on satoja kilowatteja"; same in the next sentence.
+- [Minor] solutions.md fy6-k6 a — "neljäsosagramman painavan kappaleen paino" — "neljäsosagramman massaisen kappaleen paino".
+- [Minor] solutions.md fy6-k3 Hyväksytään myös (390 px) — stacked inline fractions collide — "$2{,}945\,\text{V} : 231\,\Omega$" and "$3{,}015\,\text{V} : 209\,\Omega$".
+- [Minor] koe fy6-k6 figure — "vaaka" touches the balance outline — move the label a few px right.
 
 ## Checked
-- Contact sheets 1 and 3 of the Finnish captures (phone page, Osa 1, Osa 3 tasks, solutions and rubrics, open).
-- fig-1 (switch circuit), fig-2 (battery graph), fig-3 (charging graphs A–D), fig-4 (lamp and resistor graph), fig-5 (LED circuits), fig-6 (balance set-up), fig-7 (F against r^-2 graph), all at 390 px.
-- stage-osa-3-390-1: table, figure and task text at 390 px.
-- The fi-easy packet: task and solution texts, figure alt texts (more sentences, same facts as the Finnish ones; figure labels are the same language-neutral LaTeX, so no label-length risk).
+- Full review. Read line by line: koe tasks.json strings, solutions.md, figure texts (fi-easy).
+- Own captures of preview/fi-easy/FY6-koe.html, every hint, rubric and solution open: the whole page at 390 px in readable tiles (all 18), and at 1280 px as a scaled-down overview (layout only).
+- 390 and 1280 px: page width = viewport, no KaTeX errors, no raw TeX.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
-- Delta (B 536) from 90022d3c133db139; earlier checks stand. Short inline text only: wording consistent with rubric and solutions, no layout effect.

@@ -1,22 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 6fa6daae410a1023
+CONTENT-HASH: 0db112225106a440
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json `ennuste-sisalla`, `simulaatio` — "magneettivuo" is used before Teoria introduces it, and only the correct option names it — add to the sim lead: "Magneettivuo $\Phi$ kertoo, kuinka paljon magneettikenttää kulkee käämin läpi."
-- inquiry.json `tarkistus-2.title` — the page shows "3. Laskutehtävä: Laske: liikkuva tanko" — "2. Liikkuva tanko".
-- inquiry.json `tarkistus-2` hint 1 — "Mikä tangon elektroneihin kohdistuu" lacks its noun — "Mikä voima kohdistuu tangon elektroneihin, kun tanko liikkuu kentässä, ja mihin elektronit siirtyvät?"
-- exit-ticket.json q2 — "kasvaa, kääntyy tasaisesti kaartuen huippuunsa" is clumsy — "Käämin läpi kulkeva magneettivuo kasvaa, kaartuu loivasti huippuunsa hetkellä $t_1$ ja alkaa sitten pienentyä."
-- lesson.md:61 — the paragraph after the induktiolaki formula holds symbols, average and instantaneous value, units and sign (about 130 words) — split at "Jos vuo muuttuu tasaisella nopeudella" and "Miinusmerkki kertoo".
+- content/fi/FY7/fy7-5/inquiry.json:104 — two consecutive sentences begin "Kun liikutat käämiä itse", and the second does not say that key steps move at the slider's speed; write "Kun liikutat käämiä itse, jännite lasketaan sen todellisesta vauhdista. Raahattaessa vauhti on enintään $0{,}5\\,\\text{m/s}$, ja nuolinäppäimillä käämi liikkuu valitulla vauhdilla $v$."
+- content/fi/FY7/fy7-5/inquiry.json:67 — "yhtä paljon kenttää tulee käämin alueelle kuin sieltä lähtee" suggests a flowing field; write "Kentän sisällä käämin läpi kulkeva vuo $BA$ pysyy samana, koska kenttä ja pinta-ala eivät muutu."
+- content/fi/FY7/fy7-5/exit-ticket.json:7 — clumsy; write "Käämin läpi kulkeva magneettivuo kasvaa, kaartuu tasaisesti huippuunsa hetkellä $t_1$ ja alkaa sitten pienentyä."
+- content/fi/FY7/fy7-5/inquiry.json:321 — "Mikä tangon elektroneihin kohdistuu" lacks the noun; write "Mikä voima kohdistuu tangon elektroneihin, kun tanko liikkuu kentässä, ja mihin elektronit siirtyvät?"
 
 ## Checked
-- Path: Faraday's observation, flux, induction law, graph slope, moving rod; fits the slot; no self-induction.
-- Both predictions can be refuted by Koe 1; wrong options carry real misconceptions and their feedback repairs them.
-- Experiments lock the other variables; the e·Δt product leads to the law; conclusion criteria observable.
-- Simulation with the new drawing is clear at 390 and 1280 px; labels and values only, explanations behind the named boxes.
-- Worked example staged in seven steps with the unit conversion explicit.
-- Figures sit beside their paragraphs and are legible; the flux graph comes after the predictions.
-- Checks and exit ticket test the core idea; transfer task has hints and real mistake feedback.
-- Workload fits one lesson.
+- Changed since the round 1 PASS: coil-motion smoothing in sim.js and its test expectation; judged from code, preview not run.
+- e now uses the speed of the same step as the drawn Φ, so e is its slope; this supports the flux-rate idea.
+- Stopping or wholly inside/outside the field gives e = 0 without a lag that would contradict the graph.
+- Easing (0,05 s) is short enough to feel direct; a key step gives a brief pulse at no more than the chosen v.
+- Guided experiments still force constant speed; hand runs cannot be recorded, so variable control is unchanged.
+- The model text remains true of the new code.
+- Lesson text, inquiry and exit ticket judgements carry over from round 1.

@@ -320,8 +320,8 @@
     {
       "id": "fy3-2-L3-03",
       "level": 3,
-      "text": "Mökin aurinkopaneeli antaa auringonpaisteessa $180\\,\\text{W}$:n tehon. Kuinka monta minuuttia auringon pitää paistaa paneeliin, jotta energia riittää nostamaan $1000\\,\\text{kg}$ vettä $50\\,\\text{m}$:n korkeuteen? Oleta, että kaikki energia menee veden nostamiseen.",
-      "answer": 45,
+      "text": "Mökin aurinkopaneeli antaa auringonpaisteessa $180\\,\\text{W}$:n tehon. Kuinka monta minuuttia auringon pitää vähintään paistaa paneeliin, jotta energia riittää nostamaan $1000\\,\\text{kg}$ vettä $50\\,\\text{m}$:n korkeuteen? Oleta, että kaikki energia menee veden nostamiseen.",
+      "answer": 46,
       "unit": "min",
       "tolerance": 0.02
     },

@@ -68,7 +68,7 @@
         },
         {
           "text": "Price, because the electricity company bills electricity in periods of one hour at a time.",
-          "feedback": "The kilowatt-hour is a physical quantity, not money. The price is calculated by multiplying the energy used by a price, which is for example $15\\,\\text{c/kWh}$."
+          "feedback": "The kilowatt-hour is a unit of energy, not of money. The price is calculated by multiplying the energy used by a price, which is for example $15\\,\\text{c/kWh}$."
         }
       ]
     },
@@ -90,7 +90,10 @@
       ],
       "answer": 25.0,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 40, "feedback": "Check the student's formula with units: does energy times power give a time?"}
+      ]
     },
     {
       "id": "fy6-7-L1-09",
@@ -147,7 +150,10 @@
       "figure": "fy6-7/washer",
       "answer": 0.8,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.35, "feedback": "You used the time readings on the axis as the durations of the stages. How long does each stage last?"}
+      ]
     },
     {
       "id": "fy6-7-L2-02",
@@ -171,7 +177,10 @@
       "text": "A $60\\,\\text{W}$ filament lamp on a desk is replaced with an equally bright LED lamp whose power is $8.0\\,\\text{W}$. The lamp burns $4.0\\,\\text{h}$ a day. How much electrical energy does the replacement save in a year ($365$ days)? Answer in kilowatt-hours.",
       "answer": 75.92,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 87.6, "feedback": "The saving is the difference between the energies of the two lamps. You worked out only one."}
+      ]
     },
     {
       "id": "fy6-7-L2-05",
@@ -323,7 +332,11 @@
       "figure": "fy6-7/dryer",
       "answer": 0.45,
       "unit": "€",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 2.5, "feedback": "This is the energy in kilowatt-hours. The question asks for the cost."},
+        {"value": 0.612, "feedback": "You used the time readings on the axis as the durations of the stages. How long does each stage last?"}
+      ]
     },
     {
       "id": "fy6-7-L2-09",
@@ -424,7 +437,11 @@
       "text": "The total of a monthly electricity bill is $64.20\\,\\text{€}$. It includes the basic charges of energy and transmission, $8.50\\,\\text{€}$ in total. Energy and transmission cost $15.0\\,\\text{c/kWh}$ together. How much electrical energy was used at home during the month?",
       "answer": 371.333333,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 428, "feedback": "Not all of the bill pays for energy used. What in the total does not depend on consumption?"},
+        {"value": 484.7, "feedback": "Not all of the bill pays for energy used. What in the total does not depend on consumption?"}
+      ]
     },
     {
       "id": "fy6-7-L3-03",
@@ -432,12 +449,15 @@
       "text": "The resistance of the heating resistor of a water heater is $26.5\\,\\Omega$, and it is connected to a voltage of $230\\,\\text{V}$. The heater warms water at night for $2.50\\,\\text{h}$. Assume that the resistance of the resistor stays constant. How much electrical energy does the heater use during the night? Answer in kilowatt-hours.",
       "answer": 4.990566,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.996, "feedback": "This is the power in kilowatts. The question asks for the energy over the night."}
+      ]
     },
     {
       "id": "fy6-7-L3-04",
       "level": 3,
-      "text": "The electricity consumption of a home and the price of electricity were measured over one day in four-hour periods (example data). The price $a$ is the total price of energy and transmission, and it is the same for the whole period.\n\nThe resistor of a water heater, whose power is $2.0\\,\\text{kW}$, was on for $3.0\\,\\text{h}$ in the period from $16$ to $20$ o'clock, and its energy is included in the consumption of that period.\n\na) Calculate the total cost of the day's electrical energy and the average price in cents per kilowatt-hour.\n\nb) The heating of the heater is moved to the period from $00$ to $04$ o'clock, and the other consumption stays the same. Calculate how much money the move saves per day.\n\nc) Justify why the saving arises even though no less energy is used, and name one reason why the move does not necessarily succeed every day.\n\nThe answer field takes the result of part b) in euros.",
+      "text": "The electricity consumption of a home and the price of electricity were measured over one day in four-hour periods (example data). The price $a$ is the total price of energy and transmission, and it is constant within each period.\n\nThe resistor of a water heater, whose power is $2.0\\,\\text{kW}$, was on for $3.0\\,\\text{h}$ in the period from $16$ to $20$ o'clock, and its energy is included in the consumption of that period.\n\na) Calculate the total cost of the day's electrical energy and the average price in cents per kilowatt-hour.\n\nb) The heating of the heater is moved to the period from $00$ to $04$ o'clock, and the other consumption stays the same. Calculate how much money the move saves per day.\n\nc) Justify why the saving arises even though no less energy is used, and name one reason why the move does not necessarily succeed every day.\n\nThe answer field takes the result of part b) in euros.",
       "kind": [
         "data",
         "model",

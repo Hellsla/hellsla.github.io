@@ -1,25 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 197cb827194b98f6
+CONTENT-HASH: 4a2d1e2b71a82d1e
 
 ## Blocking
 None.
 
 ## Polish
-Translation only:
-- fy3-k6 a (rubric, second criterion): "kasvattaa … vuorovaikutusenergiaa, koska molekyylejä irtoaa" turns the Finnish "irrottamalla" (by detaching) into a reason. The solution's wording is better: "Energia irrottaa … ja kasvattaa …".
-- figures.json, fy3-k1-work (aria-label): "pienenee tasaisesti nollaan, kun matka on 5,0 m" can be read as the fall happening at 5,0 m. Clearer: "ja on nolla, kun matka on 5,0 m".
-
-Same in the approved Finnish exam, so a fix belongs in every language:
-- fy3-k5 d: the answer goes from 51,8 m to 51 m without saying why. A short reason would help: "Raja pyöristetään alaspäin, jotta vesi ei ala kiehua."
-- fy3-k4 a: the answer "noin 920 kJ" is said to have three significant figures (922 kJ has).
-- fy3-k7 b: direct electric heating uses exactly three times the electricity (20,3 and 6,78 MWh), not "lähes kolme kertaa".
-- fy3-k6 e: the conclusion ("Koska virhelähteet …") has run into the last list item.
+None.
 
 ## Checked
-- Compared tasks.json with the Finnish exam field by field: structure, points, answers, tolerances, `correct` indices, criteria keys and tags are identical; only texts differ. Rubric sums match the part points (120 offered, maximum 70).
-- Compared solutions.md line by line: all numbers, units and formulas are identical, and both model graphs are the same apart from the aria-label. The four figure descriptions carry the right numbers.
-- Added explanations (hydrostaattinen paine, absoluuttinen nollapiste, nesteytyä, systemaattinen virhe, merkityksetön kitka, absorboi, U-arvo) are correct at FY3 level and reveal no answer. Each multiple-choice item still has exactly one correct option.
-- Recomputed the calculated answers of fy3-k2–k7 with my own formulas: k2 −272,9 and −282,4 °C; k3 130,4 kPa, 0,0535 mol, 5,12 cm, 26,7 J, 66,3 J; k4 922 kJ, 47,7 %, 45,6–50,1 %, 252 kJ; k5 15,1 cm, 325 kPa, 51,8 m; k6 277 W, 7,61 min, 316 kJ/kg; k7 2420 W, 20,3 and 6,78 MWh, 748 kWh, 112 €, 80 a, 284 and 296 kg. All agree with answers.py. The Osa 1 values were checked by reading.
-- Scope stays within FY3; invented data is marked as invented.
-- practice.py check: OK. Hash the same at the start and the end. The built page was not viewed.
-- Delta 88.4b (fy3-k5 d, B 535), hash 49e48307b5382196 to 197cb827194b98f6: the diff has only the three approved edits (Sijoitus 51,8 m, Vastaus 51 m, rubric units_precision), with the same values as in Finnish and English. Recomputed: h_max = 481 000/(947·9,81) = 51,78 m; pressure 176 kPa at 51 m and 167 kPa at 52 m (limit 169 kPa), so rounding down is right. The answer 51,8 m with 2 % tolerance accepts 50,8–52,8 m. Järkevyys agrees (35 m + 16,8 m = 51,8 m). No mention of 52 m remains. practice.py check: OK. The other findings above are from the previous full review and were not redone.
+- All seven tasks, solutions and rubrics read; every numeric answer of tasks 2–7 recomputed in one script from the task data, and all agree.
+- Task 5 c: 650 kPa − 947 · 9.81 · 35.0 Pa = 324.8 kPa, so 325 kPa. Text, answer, solution and rubric agree; the pressure stays above 169 kPa. Part d: 51.8 m, rounded down to 51 m because it is an upper limit.
+- Task 1: exactly one correct option in each item; each distractor is wrong for the reason given.
+- Task 2: −273 °C from the read points and −273.4 °C from least squares; the 2.0 mm shift gives −282 °C.
+- Task 3: 130.4 kPa, 0.0535 mol, 5.12 cm, 26.7 J and 66 J. The given 93 J fits a diatomic gas.
+- Task 4: 922 kJ, 47.7 % (45.6–50.1 %) and about 250 kJ.
+- Task 6: 277 W, 7.6 min and 316 kJ/kg; the directions of the error sources are right.
+- Task 7: 2420 W, 20.3 and 6.78 MWh, 748 kWh, 112 €, 284 and 296 kg.
+- Rubric points add up and ask only what the tasks ask; other correct methods are accepted; example data are marked as invented; no FY4 physics is needed.
+- practice.py check passes. The hash was the same at the start and the end.

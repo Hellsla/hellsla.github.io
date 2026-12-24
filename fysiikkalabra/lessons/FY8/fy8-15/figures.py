@@ -93,7 +93,7 @@ def hero():
     f.path("M" + " L".join(star) + " Z", HEAT_LIGHT, HEAT, 2)
     f.circle(cx, cy, 7, WHITE, INK, 2)
     # a person for scale, right of the detector
-    H.person(f, 960, 560, shirt=COLD, sc=1.0)
+    H.person(f, 860, 560, shirt=COLD, sc=0.17)            # to scale with a detector about 15 m high
     return f.svg()
 
 
@@ -101,7 +101,7 @@ def hero():
 def skaalat():
     """Atom -> nucleus -> proton -> quarks, each magnified from the last."""
     f = Fig("fy815-skaalat", 330, "Kaavakuva, ei mittakaavassa: kolme suurennosta vasemmalta oikealle. Vasemmalla atomi, "
-            "noin 10 potenssiin miinus 10 metriä: vaaleansininen elektronipilvi, jossa on kolme sinistä elektronia, ja "
+            "noin 10 potenssiin miinus 10 metriä: vaaleansininen elektronipilvi, jossa on viisi sinistä elektronia, ja "
             "keskellä pieni ydin. Keskellä ydin suurennettuna, noin 10 potenssiin miinus 14 metriä: punaisia protoneja ja "
             "harmaita neutroneja tiiviisti yhdessä. Oikealla yksi protoni suurennettuna, noin 10 potenssiin miinus 15 "
             "metriä: sen sisällä kolme kvarkkia u, u ja d, joiden välillä on gluonien jousimaiset viivat. Kvarkit ja "
@@ -109,7 +109,7 @@ def skaalat():
     y = 135
     # atom
     f.circle(100, y, 80, COLD_LIGHT, COLD, 2)
-    for a in (0.6, 2.6, 4.3):
+    for a in (0.6, 1.86, 3.11, 4.37, 5.63):
         f.circle(100 + 56 * math.cos(a), y + 56 * math.sin(a), 7, COLD, INK, 1.5)
     f.circle(100, y, 5, HOT, INK, 1.5)
     # magnifier lines to the nucleus
