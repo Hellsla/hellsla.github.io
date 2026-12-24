@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 42dd3bd36c31e3aa
+CONTENT-HASH: 66a51e89c6748de0
 
 ## Blocking
 None.
@@ -8,7 +8,6 @@ None.
 None.
 
 ## Checked
-Delta review of commit 17749dc609, not a full review: only the changed places and the paragraph, question or figure around them were judged.
+Delta review up to commit 50cdb26834 (bd544d080d and the fixes after it), not a full review: only the changed places and the text, question or figure around them were judged. The fixes were read in the source files, not in a built page.
 
-- Only the shared timeline.json changed. This unit's timeline shows the era modern-physics, so of the two cards only bethe-1938 appears. It shows the year 1938 and is still last; the text "to Bethe's theory of the Sun in 1938" agrees.
-- Nothing in the unit depends on the exact date or on aluminium.
+- Only the shared timeline.json changed. This unit's timeline shows the era modern-physics; the changed card (zeta-retraction-1958) is in nuclear-age, so the student does not see it here. The unit's own text does not mention ZETA.

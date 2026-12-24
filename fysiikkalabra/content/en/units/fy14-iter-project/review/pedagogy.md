@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 938f3bf1ad6198af
+CONTENT-HASH: 19aa332695307b31
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta review of commit 17749dc609, not a full review. The only change is in the shared timeline.json (Bethe card date removed; PLT card says "metal limiter"). A text search of the unit finds no reference to either card, the removed day or aluminium; nothing the student does there changes.
+Delta review up to commit 50cdb26834 (from bd544d080d, which had its own delta review), not a full review. The only change for this unit is the shared card title "ZETA's neutrons did not come from a hot plasma". It reads correctly, is in the rebuilt page, and the old title is gone.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 55f1ebaed1aac609
+CONTENT-HASH: fc3de2080656bdd3
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta review of commit 17749dc609, not a full review. The only change is in the shared timeline.json (Bethe card date removed; PLT card says "metal limiter"). Both cards were found in the built page (Bethe shows the year 1938); no text, task or figure script of the unit refers to the removed day or to aluminium (text search).
+Delta review up to commit 50cdb26834 (from bd544d080d, which had its own delta review), not a full review. Read the new card title and the matching item "ZETA's neutrons did not come from a hot plasma (1958)": accurate, and its pattern and feedback still fit. No "were not fusion" left in the content, data or built page.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 55f1ebaed1aac609
+CONTENT-HASH: fc3de2080656bdd3
 
 ## Blocking
 - none
@@ -8,9 +8,10 @@ CONTENT-HASH: 55f1ebaed1aac609
 - none
 
 ## Checked
-- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
-- Cards bethe-1938 (date now shown as 1938 only) and plt-1975 ("metal limiter") opened at both widths in the main timeline; complete and legible.
-- A search of the unit sources found no remaining use of the removed exact date or of aluminium. Year-strip order within 1938 was not checked.
+- Delta review up to 50cdb26834 (bd544d080d and the fixes after it), not a full review. Rebuilt English preview served locally.
+- New card title "ZETA's neutrons did not come from a hot plasma" opened at 360 and 1280 px: wraps cleanly; the earlier Polish item (loose title) is fixed.
+- The longer sorting-task item at 360 px: complete, no clipping (not answered).
+- No KaTeX or page errors, no horizontal overflow; old title not found in the page.
 
 ## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4
