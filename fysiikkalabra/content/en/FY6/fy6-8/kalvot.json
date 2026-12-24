@@ -82,7 +82,7 @@
    "id": "koe1",
    "title": "Experiment 1: change only the load resistance $R$",
    "poster": "fy6-8/model",
-   "notes": "New battery, one battery, switch closed. $R$ = $1.0$, $2.0$, $4.0$ and $8.0\\,\\Omega$; mark the points. The model's $U$: ${n:koe1-R1-U:4}$, ${n:koe1-R2-U:4}$, ${n:koe1-R4-U:4}$ and ${n:koe1-R8-U:4}\\,\\text{V}$."
+   "notes": "New battery, one battery, switch closed. $R = 1.0$, $2.0$, $4.0$ and $8.0\\,\\Omega$; mark the points. The model's $U$: ${n:koe1-R1-U:4}$, ${n:koe1-R2-U:4}$, ${n:koe1-R4-U:4}$ and ${n:koe1-R8-U:4}\\,\\text{V}$."
   },
   {
    "type": "muistiinpano",
