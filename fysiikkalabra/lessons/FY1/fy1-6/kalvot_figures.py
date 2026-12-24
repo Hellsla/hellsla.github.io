@@ -49,7 +49,7 @@ def title():
     label = re.search(r'aria-label="[^"]*"', art).group(0)
     body = art[art.index(">") + 1:art.rindex("</svg>")]
     return (f'<svg data-style="house" viewBox="0 0 1200 1134" role="img" {label}><rect width="1200" height="600" fill="#0f1626"/>'
-            f'<rect y="600" width="1200" height="534" fill="#b7bec6"/><svg y="267" width="1200" height="600" viewBox="0 0 1200 600" overflow="visible">{body}</svg></svg>')
+            f'<rect y="600" width="1200" height="534" fill="#b7bec6"/><svg y="267" width="1200" height="600" viewBox="0 0 1200 600" overflow="visible">{body}</svg><rect y="863" width="1200" height="8" fill="#b7bec6"/></svg>')   # covers the seam at the art's bottom edge
 
 
 def free_fall():
