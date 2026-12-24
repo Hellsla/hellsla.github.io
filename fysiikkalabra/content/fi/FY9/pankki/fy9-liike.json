@@ -679,7 +679,7 @@
       "kysymys": "Kuvaajassa on potkulaudan nopeus ajan funktiona. Laske potkulaudan kulkema matka ajalla $0$–$5{,}0\\,\\text{s}$.",
       "answer": 22.5,
       "unit": "m",
-      "tolerance": 0.02,
+      "tolerance": 0.025,
       "mistakes": [
         {
           "value": 35,
@@ -786,7 +786,7 @@
       "kysymys": "Kuvassa on videosta mitattu teräskuulan putoamismatka $s$ aikavälein $0{,}05\\,\\text{s}$. Laske kuulan keskinopeus aikavälillä $0{,}15\\,\\text{s}$–$0{,}35\\,\\text{s}$.",
       "answer": 2.59,
       "unit": "m/s",
-      "tolerance": 0.02,
+      "tolerance": 0.04,
       "mistakes": [
         {
           "value": 0.518,

@@ -294,8 +294,8 @@
    "stage": "sovella",
    "type": "numeric",
    "title": "Pyöräilijä alamäessä",
-   "prompt": "Pyöräilijä lähtee mäen päältä nopeudella $3{,}0\\,\\text{m/s}$ ja laskee polkematta $22\\,\\text{m}$ alemmas. Pyöräilijän ja pyörän massa on yhteensä $85\\,\\text{kg}$. Ilmanvastus ja vierimisvastus tekevät laskun aikana yhteensä työn $-11\\,\\text{kJ}$. Kuinka suuri on nopeus mäen alla?",
-   "answer": 13.48,
+   "prompt": "Pyöräilijä lähtee mäen päältä nopeudella $5{,}0\\,\\text{m/s}$ ja laskee polkematta $22\\,\\text{m}$ alemmas. Pyöräilijän ja pyörän massa on yhteensä $85\\,\\text{kg}$. Ilmanvastus ja vierimisvastus tekevät laskun aikana yhteensä työn $-11\\,\\text{kJ}$. Kuinka suuri on nopeus mäen alla?",
+   "answer": 14.06,
    "unit": "m/s",
    "tolerance": 0.02,
    "hints": [
@@ -305,19 +305,23 @@
    ],
    "mistakes": [
     {
-     "value": 20.99,
+     "value": 21.37,
      "feedback": "Jätit vastusvoimien työn pois. Se on negatiivinen ja pienentää mekaanista energiaa: $W_\\text{muut} = -11\\,000\\,\\text{J}$."
     },
     {
-     "value": 26.45,
+     "value": 26.75,
      "feedback": "Lisäsit vastusvoimien työn. Vastusvoimat osoittavat liikettä vastaan, joten niiden työ on negatiivinen ja pienentää nopeutta."
     },
     {
-     "value": 181.8,
+     "value": 197.8,
      "feedback": "Tämä on $v_2^2$ yksikössä $\\text{m}^2\\text{/s}^2$. Ota vielä neliöjuuri."
+    },
+    {
+     "value": 13.15,
+     "feedback": "Unohdit alkunopeuden. Pyöräilijällä on jo mäen päällä liike-energiaa $\\tfrac12 mv_1^2$, ja se kuuluu energiaperiaatteeseen."
     }
    ],
-   "solution": "**Annettu:** $v_1 = 3{,}0\\,\\text{m/s}$, korkeusero $h = 22\\,\\text{m}$, $m = 85\\,\\text{kg}$, vastusvoimien työ $W_\\text{muut} = -11\\,\\text{kJ}$, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** nopeus $v_2$ mäen alla\n\n**Periaate:** Paino tekee työtä, joka otetaan huomioon potentiaalienergian muutoksena. Tukivoima on kohtisuorassa liikettä vastaan eikä tee työtä. Ilmanvastus ja vierimisvastus ovat muita voimia, joiden työ tunnetaan, joten käytetään energiaperiaatetta (luku *Mekaanisen energian säilyminen ja energiaperiaate*). Nollataso valitaan mäen alle.\n\n**Kaava:** $$\n\\begin{aligned}\n&\\tfrac12 mv_1^2 + mgh + W_\\text{muut} \\\\\n&= \\tfrac12 mv_2^2\n\\end{aligned}\n$$, joten $v_2 = \\sqrt{v_1^2 + 2gh + \\dfrac{2W_\\text{muut}}{m}}$\n\n**Muunnokset:** $-11\\,\\text{kJ} = -11 \\cdot 1000\\,\\text{J} = -11\\,000\\,\\text{J}$\n\n**Sijoitus:** $$\n\\begin{aligned}\nv_2^2 &= \\left(3{,}0\\,\\tfrac{\\text{m}}{\\text{s}}\\right)^2 \\\\\n&+ 2 \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 22\\,\\text{m} \\\\\n&+ \\dfrac{2 \\cdot (-11\\,000\\,\\text{J})}{85\\,\\text{kg}} \\\\\n&= 9{,}0\\,\\tfrac{\\text{m}^2}{\\text{s}^2} + 431{,}6\\,\\tfrac{\\text{m}^2}{\\text{s}^2} \\\\\n&- 258{,}8\\,\\tfrac{\\text{m}^2}{\\text{s}^2} \\\\\n&= 181{,}8\\,\\tfrac{\\text{m}^2}{\\text{s}^2}\n\\end{aligned}\n$$, joten $v_2 = \\sqrt{181{,}8}\\,\\text{m/s} = 13{,}48\\,\\text{m/s}$\n\n**Vastaus:** $v_2 \\approx 13\\,\\text{m/s}$ eli noin $49\\,\\text{km/h}$, kaksi merkitsevää numeroa kuten korkeus $22\\,\\text{m}$ ja työ $11\\,\\text{kJ}$.\n\n**Järkevyys:** Ilman vastusvoimia nopeus olisi $\\sqrt{440{,}6}\\,\\text{m/s} \\approx 21\\,\\text{m/s}$. Vastusvoimat vievät tässä yli puolet laskussa vapautuvasta potentiaalienergiasta $mgh \\approx 18{,}3\\,\\text{kJ}$, mikä sopii suurella nopeudella, kun ilmanvastus kasvaa nopeasti."
+   "solution": "**Annettu:** $v_1 = 5{,}0\\,\\text{m/s}$, korkeusero $h = 22\\,\\text{m}$, $m = 85\\,\\text{kg}$, vastusvoimien työ $W_\\text{muut} = -11\\,\\text{kJ}$, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** nopeus $v_2$ mäen alla\n\n**Periaate:** Paino tekee työtä, joka otetaan huomioon potentiaalienergian muutoksena. Tukivoima on kohtisuorassa liikettä vastaan eikä tee työtä. Ilmanvastus ja vierimisvastus ovat muita voimia, joiden työ tunnetaan, joten käytetään energiaperiaatetta (luku *Mekaanisen energian säilyminen ja energiaperiaate*). Nollataso valitaan mäen alle.\n\n**Kaava:** $$\n\\begin{aligned}\n&\\tfrac12 mv_1^2 + mgh + W_\\text{muut} \\\\\n&= \\tfrac12 mv_2^2\n\\end{aligned}\n$$, joten $v_2 = \\sqrt{v_1^2 + 2gh + \\dfrac{2W_\\text{muut}}{m}}$\n\n**Muunnokset:** $-11\\,\\text{kJ} = -11 \\cdot 1000\\,\\text{J} = -11\\,000\\,\\text{J}$\n\n**Sijoitus:** $$\n\\begin{aligned}\nv_2^2 &= \\left(5{,}0\\,\\tfrac{\\text{m}}{\\text{s}}\\right)^2 \\\\\n&+ 2 \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 22\\,\\text{m} \\\\\n&+ \\dfrac{2 \\cdot (-11\\,000\\,\\text{J})}{85\\,\\text{kg}} \\\\\n&= 25{,}0\\,\\tfrac{\\text{m}^2}{\\text{s}^2} + 431{,}6\\,\\tfrac{\\text{m}^2}{\\text{s}^2} \\\\\n&- 258{,}8\\,\\tfrac{\\text{m}^2}{\\text{s}^2} \\\\\n&= 197{,}8\\,\\tfrac{\\text{m}^2}{\\text{s}^2}\n\\end{aligned}\n$$, joten $v_2 = \\sqrt{197{,}8}\\,\\text{m/s} = 14{,}06\\,\\text{m/s}$\n\n**Vastaus:** $v_2 \\approx 14\\,\\text{m/s}$ eli noin $51\\,\\text{km/h}$, kaksi merkitsevää numeroa kuten korkeus $22\\,\\text{m}$ ja työ $11\\,\\text{kJ}$.\n\n**Järkevyys:** Ilman vastusvoimia nopeus olisi $\\sqrt{456{,}6}\\,\\text{m/s} \\approx 21\\,\\text{m/s}$. Vastusvoimat vievät tässä yli puolet laskussa vapautuvasta potentiaalienergiasta $mgh \\approx 18{,}3\\,\\text{kJ}$, mikä sopii suurella nopeudella, kun ilmanvastus kasvaa nopeasti."
   },
   {
    "id": "pienvesivoimala",

@@ -435,7 +435,7 @@ def index_html(decks):
         return f'<li><a class="kl-name" href="{href(first)}"><span class="kl-n">{label}</span><span>{html.escape(titles[first])}</span></a>{links}</li>'
 
     def head(code):
-        local = json.loads((ROOT / "local-courses.json").read_text(encoding="utf-8"))       # FY9 is a local course, not in curriculum.json
+        local = json.loads((ROOT / "local-courses.json").read_text(encoding="utf-8")) if (ROOT / "local-courses.json").is_file() else {}       # FY9 is a local course, not in curriculum.json; the copy of test_courses.py has no local courses
         title = (courses.curriculum().get(code) or local.get(code) or {}).get("title", "")
         return f"{code} · {html.escape(title)}" if title else code
 

@@ -22,7 +22,7 @@ def capacitance_distance():
     k, b = _fit(X, C)
     f = Fig("fy9sk-s3-cd", 440, "Kuvaaja: kondensaattorin kapasitanssi C pikofaradeina levyjen etäisyyden d funktiona millimetreinä. "
             "Seitsemän mustaa pistettä etäisyyksillä 1,0–6,0 mm, kapasitanssit 375 pF:stä 82 pF:iin. Pisteiden kautta kulkee "
-            "katkoviivakäyrä, joka laskee jyrkästi pienillä etäisyyksillä ja loivenee suurilla, mutta ei lähesty nollaa: "
+            "katkoviivakäyrä, joka laskee jyrkästi pienillä etäisyyksillä ja loivenee suurilla; "
             "kaksinkertainen etäisyys ei puolita kapasitanssia, joten pisteisiin ei sovi suora eikä pelkkä kääntäen verrannollisuus.",
             size=30)
     ax = Axes(f, (110, 380), (450, 76), x=(0, 6.5), y=(0, 400), xticks=[1, 2, 3, 4, 5, 6], yticks=[50 * i for i in range(1, 9)],

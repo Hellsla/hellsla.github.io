@@ -16,7 +16,7 @@
    "left": [{"p": "**Lämpötila** kuvaa hiukkasten lämpöliikettä.", "f": false},
      {"p": "**Sisäenergia** on hiukkasten liike- ja vuorovaikutusenergiaa."},
      {"p": "**Lämpö** on energiaa, joka siirtyy lämpötilaeron vuoksi."},
-     {"math": "T = \\theta + 273{,}15"},
+     {"math": "T = \\theta + 273{,}15\\,\\text{K}"},
      {"math": "\\Delta U = Q + W", "main": true}],
    "right": [{"fig": "kalvo/hiukkaset", "f": false}]},
 

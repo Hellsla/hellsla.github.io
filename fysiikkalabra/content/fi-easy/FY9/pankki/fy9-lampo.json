@@ -29,8 +29,8 @@
       ],
       "ratkaisu": [
         "**Annettu ja kysytty:** $\\theta = 25\\,{}^\\circ\\text{C}$. Kysytään $T$.",
-        "**Periaate:** Kelvinasteikon nolla on kylmin mahdollinen lämpötila. Siksi $T = \\theta + 273{,}15$.",
-        "**Sijoitus:** $T = 25 + 273{,}15 = 298{,}15\\,\\text{K} \\approx 298\\,\\text{K}$.",
+        "**Periaate:** Kelvinasteikon nolla on kylmin mahdollinen lämpötila. Siksi $T = \\theta + 273{,}15\\,\\text{K}$.",
+        "**Sijoitus:** $T = (25 + 273{,}15)\\,\\text{K} = 298{,}15\\,\\text{K} \\approx 298\\,\\text{K}$.",
         "**Järkevyys:** Kelvinluku on noin $273$ suurempi kuin celsiusluku."
       ]
     },
@@ -57,13 +57,13 @@
         },
         {
           "value": 196.1,
-          "feedback": "Vähensit väärin päin. Aloita yhtälöstä $T = \\theta + 273{,}15$ ja ratkaise $\\theta$."
+          "feedback": "Vähensit väärin päin. Aloita yhtälöstä $T = \\theta + 273{,}15\\,\\text{K}$ ja ratkaise $\\theta$."
         }
       ],
       "ratkaisu": [
         "**Annettu ja kysytty:** $T = 77\\,\\text{K}$. Kysytään $\\theta$.",
-        "**Periaate:** $T = \\theta + 273{,}15$. Ratkaistaan $\\theta = T - 273{,}15$.",
-        "**Sijoitus:** $\\theta = 77 - 273{,}15 = -196{,}15\\,{}^\\circ\\text{C} \\approx -196\\,{}^\\circ\\text{C}$.",
+        "**Periaate:** $T = \\theta + 273{,}15\\,\\text{K}$. Ratkaistaan $\\theta = T - 273{,}15\\,\\text{K}$.",
+        "**Sijoitus:** $\\theta = (77 - 273{,}15)\\,{}^\\circ\\text{C} = -196{,}15\\,{}^\\circ\\text{C} \\approx -196\\,{}^\\circ\\text{C}$.",
         "**Järkevyys:** Typpi on kaasua huoneenlämmössä. Nestetypen täytyy siis olla hyvin kylmää."
       ]
     },
@@ -702,7 +702,7 @@
       "kysymys": "Jäätä on $0{,}25\\,\\text{kg}$ lämpötilassa $0\\,{}^\\circ\\text{C}$. Se sulatetaan ja syntynyt vesi lämmitetään lämpötilaan $20\\,{}^\\circ\\text{C}$. Laske tarvittava kokonaislämpö kilojouleina. $s = 333\\,\\text{kJ/kg}$, $c = 4182\\,\\text{J/(kg}\\cdot\\text{K)}$.",
       "answer": 104.16,
       "unit": "kJ",
-      "tolerance": 0.02,
+      "tolerance": 0.045,
       "mistakes": [
         {
           "value": 83.25,

@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 00f06bbfc53c567a
+CONTENT-HASH: 7ea1aeb8384eccee
 
-Delta review of the merge of two FY9 change sets (23.12.2026); only their combination is judged, the rest is not re-judged.
+Delta review, round 3: changes of claude/fy9-vastausrajat against #2039 (8255b78357), bank fy9-moderni (all three languages): x to d in the exponent of one solution. Other content was not re-assessed.
 
 ## Blocking
 None.
@@ -10,6 +10,4 @@ None.
 None.
 
 ## Checked
-- p-11: substitution 2,32 eV agrees with the answer 2,3 eV.
-- p-20: 6,68 agrees with the answer within tolerance; the one-point distractor 6,269 and its feedback match.
-- p-22 (higher-energy peak) and p-27 (a hundred times larger) fit their question, choices and solution; nothing lost or doubled.
+- The exponent d/d_{1/2} now uses the same symbol for thickness as the d_{1/2} line and the substitution; no loose x remains in that solution.

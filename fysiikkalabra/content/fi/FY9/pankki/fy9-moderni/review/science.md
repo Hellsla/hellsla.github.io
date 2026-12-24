@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 00f06bbfc53c567a
+CONTENT-HASH: 7ea1aeb8384eccee
 
-Delta review of the merge of two reviewed branches (Finnish, English and plain Finnish); the rest is not re-judged.
+Delta review 2026-12-24 against #2039 (8255b78357): the thickness symbol in the exponent of the concrete wall task (fi, en, fi-easy); the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,7 +10,5 @@ None.
 None.
 
 ## Checked
-- 4.136e-15 x 5.6e14 = 2.32 eV; 1.602e-19 x 4.17e-15 = 6.68e-34 J s, under one per cent from the table value.
-- One-point mistake: 1.602e-19 x 1.80/4.6e14 = 6.269e-34 J s.
-- Nucleus model: 1 m against 100 m is a hundred times.
-- Gamma peak: "higher-energy" peak, 1332.5 keV = 2.135e-13 J. Both branches' changes are present in all three languages.
+- Shield task: the exponent is now d/d₁⸝₂ with d the wall thickness, as in the unit and beside d₁⸝₂. 80 µSv/h · (1/2)^(15/5.0) = 10 µSv/h. d is not defined in words, but the next sentence computes d/d₁⸝₂ = 15 cm / 5.0 cm, so it cannot be misread. No x is left in the task.
+- Same change in all three languages.

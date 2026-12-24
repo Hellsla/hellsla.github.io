@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 9322591a2091677c
+CONTENT-HASH: 2c171197c85ccbd3
 
-Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
+Delta review of both changes after the merge.
 
 ## Blocking
 None.
@@ -10,4 +10,5 @@ None.
 None.
 
 ## Checked
-- Changed bank lines in fi, en, fi-easy; for p-5 the new figure capture (shots/p5-new.png, fi, 390 px) and the en label translation in the figure source.
+- Merged diff from main read in source (fi, en, fi-easy): p-5 sign of a mistake value, new braking solution wording and LaTeX, review link; own tolerance changes in place.
+- No new captures: main's changes judged from source and main's visual report (PASS, no open Blocking).

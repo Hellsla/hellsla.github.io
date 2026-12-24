@@ -187,7 +187,7 @@
       "kysymys": "Kuvaajassa on laatikon painovoiman potentiaalienergia korkeuden funktiona, kun nollataso on lattia. Kuvaaja kulkee pisteen $(1{,}0\\,\\text{m};\\ 20\\,\\text{J})$ kautta. Laske laatikon massa.",
       "answer": 2.04,
       "unit": "kg",
-      "tolerance": 0.02,
+      "tolerance": 0.03,
       "mistakes": [
         {
           "value": 20,

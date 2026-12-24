@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 9322591a2091677c
+CONTENT-HASH: 2c171197c85ccbd3
 
-Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
+Delta review of both changes after the merge.
 
 ## Blocking
 None.
@@ -10,4 +10,4 @@ None.
 None.
 
 ## Checked
-p-8 mistake value -0.5 matches its feedback; p-25 solution uses taught formulas, 5.0 s, 50 m and 100 m correct; p-26 review link fy4-2 teaches the needed formula. fi, en, fi-easy.
+- Merged bank (fi, en, fi-easy): main p-8, p-25, p-26 changes and the branch tolerances (p-20 0,025, p-23 0,04) are both in place and independent. Main report has no open Blocking.

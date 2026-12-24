@@ -742,7 +742,7 @@
     "**Kuvasta:** Painopiste on suorakulmion keskellä. Suorakulmaisen kolmion sivut ovat $\\dfrac{d}{2} = 0{,}200\\,\\text{m}$ ja $\\dfrac{h}{2} = 0{,}900\\,\\text{m}$. Kulma $\\alpha$ on sivun $\\dfrac{d}{2}$ vastainen.",
     "**Periaate ja ratkaisu symbolisesti:** Kaatumisen rajalla painon suora kulkee reunan $P$ kautta. Silloin $\\tan\\alpha = \\dfrac{d/2}{h/2} = \\dfrac{d}{h}$ ja $\\alpha = \\arctan\\dfrac{d}{h}$.",
     "**Sijoitus:** $\\alpha = \\arctan\\dfrac{0{,}400\\,\\text{m}}{1{,}80\\,\\text{m}} = 12{,}5^\\circ$.",
-    "**Järkevyys:** Hylly on kapea ja korkea. Se kaatuu jo pienellä kallistuksella. Kulma on pieni, noin $13^\\circ$."
+    "**Järkevyys:** Hylly on kapea ja korkea. Se kaatuu jo pienellä kallistuksella. Kulma on pieni, noin $12{,}5^\\circ$."
    ]
   },
   {

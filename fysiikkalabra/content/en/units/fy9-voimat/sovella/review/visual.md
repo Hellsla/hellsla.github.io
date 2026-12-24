@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 20aed6ed6c1ceb97
+CONTENT-HASH: 5cc82f8ccca92ccf
 
-Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
+Delta review of both changes after the merge.
 
 ## Blocking
 None.
@@ -10,4 +10,5 @@ None.
 None.
 
 ## Checked
-- Changed Sovella lines of both delta commits, including the follow-up one: wording, LaTeX and parity with fi, en, fi-easy (source diff; drawings unchanged).
+- Merged source: main's glare-ice paragraph (Sovella solutions) and this branch's limiting-angle changes (20°, key, tolerance) are both in place and consistent.
+- No new captures after the merge: main's change judged from source and main's visual report (PASS, no open Blocking); own change was checked earlier on 360 px captures.
