@@ -307,22 +307,51 @@ def modes(b, url, lid):
         ids = pg.evaluate("[...document.querySelectorAll('.slide.k-kokeile')].map(s => s.id)")
         raw = pg.evaluate(RAWNOTES, ".slide aside.notes")
         check(f"{where}: the formulas of the notes are typeset", not raw, raw)
-        noted = pg.evaluate("[...document.querySelectorAll('.slide')].findIndex(s => s.querySelector('aside.notes .katex, aside.notes') && /[$]|\\\\/.test(s.querySelector('aside.notes').textContent))")
-        if w > 760 and noted >= 0:
-            pg.evaluate(f"kalvot.show({noted})"); pg.keyboard.press("n"); pg.wait_for_timeout(200)
-            raw = pg.evaluate(RAWNOTES, ".kv-notes")
-            check(f"{where}: the formulas in the notes panel are typeset", not raw, raw)
-            pg.keyboard.press("n")
+        if w > 760: presenter(pg, where)
         if w < 760:
             for k, sid in zip(sims, ids):
                 pg.evaluate(f"kalvot.show({k})")
                 whole_sim(pg, sid, f"{where} slide {k + 1}")
         pg.goto(url + "?tila=lue"); pg.wait_for_function("window.kalvot"); pg.wait_for_timeout(500)
+        seen = pg.evaluate("[...document.querySelectorAll('.notes, .kv-notes, .kv-hint')].filter(e => e.getClientRects().length).length")
+        check(f"{where}, reading: no note on the screen", not seen, seen)
         flat = pg.evaluate(FLAT)
         check(f"{where}, reading: the drawn options keep their size", not flat, flat[:3])
         for k, sid in zip(sims, ids):
             whole_sim(pg, sid, f"{where}, reading, slide {k + 1}")
         pg.close()
+
+
+NOTE_ON_SCREEN = "() => [...document.querySelectorAll('.notes, .kv-notes')].filter(e => e.getClientRects().length).length"
+
+
+def presenter(pg, where):
+    """N opens the notes in a window of their own that follows the deck; the deck's screen never shows one."""
+    a, b = pg.evaluate("(() => { const S = [...document.querySelectorAll('.slide')]; const n = S.map((s, i) => s.querySelector('aside.notes .katex') ? i : -1).filter(i => i >= 0 && i < S.length - 1); return [n[0], n[1]]; })()")
+    if a is None: return
+    pg.evaluate(f"kalvot.show({a})")
+    try:
+        with pg.context.expect_page(timeout=5000) as info: pg.keyboard.press("n")
+    except Exception:
+        check(f"{where}: N opens the notes window", False); return
+    win = info.value
+    win.wait_for_selector("#kv-m *")
+    note = "i => document.querySelectorAll('.slide')[i].querySelector('aside.notes').textContent"
+    title = "i => document.querySelectorAll('.slide')[i].querySelector('h1,h2').textContent"
+    check(f"{where}: the window shows the slide's note", win.inner_text("#kv-m").strip() and win.evaluate("document.getElementById('kv-m').textContent") == pg.evaluate(note, a))
+    check(f"{where}: the window's formulas are typeset", win.locator("#kv-m .katex").count() and not win.evaluate(RAWNOTES, "#kv-m") and win.evaluate("!!document.styleSheets.length && [...document.styleSheets].some(s => /katex/.test(s.href || ''))"))
+    check(f"{where}: the window names the next slide", pg.evaluate(title, a + 1)[:12] in win.evaluate("document.getElementById('kv-next').textContent"))
+    check(f"{where}: no note on the deck's screen", not pg.evaluate(NOTE_ON_SCREEN))
+    if b is not None:
+        pg.evaluate(f"kalvot.show({b})")
+        check(f"{where}: the window follows the deck", win.evaluate("document.getElementById('kv-m').textContent") == pg.evaluate(note, b))
+    before = pg.evaluate("location.hash")
+    win.keyboard.press("ArrowRight"); pg.wait_for_timeout(200)
+    check(f"{where}: an arrow in the notes window moves the deck", pg.evaluate("location.hash") != before, before)
+    pg.keyboard.press("n"); pg.wait_for_timeout(300)
+    check(f"{where}: N closes the window", win.is_closed())
+    pg.evaluate("window.open = () => null"); pg.keyboard.press("n"); pg.wait_for_timeout(200)
+    check(f"{where}: a blocked window gets a short line and no note", pg.locator(".kv-hint").is_visible() and not pg.evaluate(NOTE_ON_SCREEN))
 
 
 def keys(pg, lid, k):

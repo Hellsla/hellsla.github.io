@@ -7,6 +7,8 @@
    not the slide, and the keyboard reaches it (tabindex, a name from the slide's heading).
    Notes (work queue 87.5): a deck with data-kalvot="notes" on <html> and an <aside class="notes"> in its slides gets a Notes button and the key N: the note of the
    slide under the slide (a panel; presenting mode); in reading mode the note is shown in the slide as its explanation. A deck without the attribute is as before.
+   data-kalvot="notes window" (the lesson slides, work queue 105): the class never sees a note. N opens the presenter's own window (the note, the slide's and the
+   next slide's title; it follows the deck and its keys move the deck); no panel and no explanation in reading mode. A blocked window gets one short line.
    Two languages: a deck that has <l-t lang> (or .L[lang]) pairs gets a language button. The page opens in its own
    language (<html lang>) unless the address says ?lang=fi or ?lang=en; kalvot.css hides the other language.
    Addresses (work queue 87.4): #agentti is a slide by its id, #agentti/3 the slide with three steps shown, #7 and #7.3 (the old number form) still work; the address is
@@ -23,8 +25,8 @@
   var two = !!document.querySelector('l-t,.L[lang]');
   var q = /[?&]lang=(fi|en)(&|$)/.exec(location.search); if (two && q) lang = q[1];
   q = !!q;
-  var TT = { en: { prev: 'Previous', next: 'Next', fs: 'Full screen', slide: 'Slide', of: 'of', role: 'slide', other: 'Suomeksi', read: 'Read', present: 'Present', toc: 'Contents', notes: 'Notes', expl: 'Explanation' },
-             fi: { prev: 'Edellinen', next: 'Seuraava', fs: 'Koko näyttö', slide: 'Dia', of: '/', role: 'dia', other: 'In English', read: 'Lue', present: 'Esitä', toc: 'Sisällys', notes: 'Muistiinpanot', expl: 'Selitys' } };
+  var TT = { en: { prev: 'Previous', next: 'Next', fs: 'Full screen', slide: 'Slide', of: 'of', role: 'slide', other: 'Suomeksi', read: 'Read', present: 'Present', toc: 'Contents', notes: 'Notes', expl: 'Explanation', blocked: 'The browser blocked the window. Allow pop-ups and press N.' },
+             fi: { prev: 'Edellinen', next: 'Seuraava', fs: 'Koko näyttö', slide: 'Dia', of: '/', role: 'dia', other: 'In English', read: 'Lue', present: 'Esitä', toc: 'Sisällys', notes: 'Muistiinpanot', expl: 'Selitys', blocked: 'Selain esti ikkunan. Salli ponnahdusikkunat ja paina N.' } };
   var T = TT[lang];
 
   // the steps of a slide, in order; elements with the same data-f form one step
@@ -54,27 +56,74 @@
   var useNotes = /(^|\s)notes(\s|$)/.test(root.getAttribute('data-kalvot') || '') && !!stage.querySelector('.slide aside.notes');
   var bNotes = btn('', 'N', 'kv-nbtn'), panel = document.createElement('div'), notesOn = false;
   panel.className = 'kv-notes'; panel.hidden = true; panel.setAttribute('role', 'region'); panel.tabIndex = 0;
-  if (useNotes) root.classList.add('kv-notes-on');
+  var winNotes = useNotes && /(^|\s)window(\s|$)/.test(root.getAttribute('data-kalvot')), win = null, hint = null, hintT = 0;
+  if (useNotes && !winNotes) root.classList.add('kv-notes-on');
   [bPrev, num, bNext, prog, ttl].forEach(function (e) { bar.appendChild(e); });
   if (useNotes) bar.appendChild(bNotes);
   if (two) bar.appendChild(bLang);
   bar.appendChild(bMode);
   if (wrap.requestFullscreen) bar.appendChild(bFs);
-  if (useNotes) wrap.appendChild(panel);
+  if (useNotes && !winNotes) wrap.appendChild(panel);
   wrap.appendChild(bar);
   // the note of the slide on show goes into the panel (a copy: the language pairs inside it follow <html lang>)
   function fillNotes() {
     if (!useNotes) return;
+    if (winNotes) { fillWindow(); return; }
     var a = S[i] && S[i].querySelector('aside.notes'); panel.textContent = '';
     if (a) [].forEach.call(a.childNodes, function (c) { panel.appendChild(c.cloneNode(true)); });
     panel.setAttribute('aria-label', T.notes + ' ' + (i + 1));
   }
   function setNotes(on) {
     if (!useNotes) return;
+    if (winNotes) { if (on && !reading) openWindow(); else closeWindow(); return; }
     notesOn = on && !reading; panel.hidden = !notesOn; root.classList.toggle('kv-np', notesOn);
     bNotes.setAttribute('aria-pressed', notesOn ? 'true' : 'false'); fillNotes(); fitSoon();
   }
   bNotes.onclick = function () { setNotes(!notesOn); };
+
+  // the presenter's window: its own document, written here, so that nothing of a note is ever on the deck's screen
+  function pressed(on) { notesOn = on; bNotes.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+  function say(t) {
+    if (!hint) { hint = document.createElement('p'); hint.className = 'kv-hint'; hint.setAttribute('role', 'status'); wrap.appendChild(hint); }
+    hint.textContent = t; hint.hidden = !t; clearTimeout(hintT); if (t) hintT = setTimeout(function () { hint.hidden = true; }, 8000);
+  }
+  function openWindow() {
+    var w = null; try { w = window.open('', 'kalvot-notes', 'popup,width=760,height=520'); } catch (e) {}
+    if (!w) { pressed(false); say(T.blocked); return; }
+    say(''); win = w;
+    var d = w.document, css = new URL('../vendor/katex/katex.min.css', location.href).href;
+    d.open();
+    d.write('<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="' + css + '">' +
+      '<style>body{margin:0;padding:20px 26px;background:#fffdf8;color:#14171e;font:22px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}' +
+      'header{font-size:16px;color:#474c5b}h1{font-size:24px;line-height:1.25;margin:2px 0 16px}footer{margin-top:24px;padding-top:12px;border-top:1px solid #d9d0bb;font-size:18px;color:#474c5b}</style>' +
+      '<header id="kv-n"></header><h1 id="kv-t"></h1><main id="kv-m"></main><footer id="kv-next"></footer>');
+    d.close();
+    // the window has the keyboard after it opens: the presenter's keys move the deck from there too
+    d.addEventListener('keydown', function (e) {
+      if (e.altKey || e.ctrlKey || e.metaKey || !/^(Arrow(Left|Right|Up|Down)|Page(Up|Down)| |Home|End|n|N)$/.test(e.key)) return;
+      e.preventDefault(); document.dispatchEvent(new KeyboardEvent('keydown', { key: e.key, shiftKey: e.shiftKey, bubbles: true, cancelable: true }));
+    });
+    w.addEventListener('pagehide', function () { if (win === w) { win = null; pressed(false); } });
+    pressed(true); fillWindow();
+  }
+  function closeWindow() { var w = win; win = null; pressed(false); if (w && !w.closed) w.close(); }
+  function fillWindow() {
+    if (!win || win.closed || i < 0) return;
+    var d = win.document, s = S[i];
+    function put(id, from, before) {
+      var e = d.getElementById(id); if (!e) return;
+      e.textContent = before || '';
+      if (from) [].forEach.call(from.childNodes, function (c) { e.appendChild(d.importNode(c, true)); });
+    }
+    d.documentElement.lang = lang; d.title = T.notes;
+    d.getElementById('kv-n').textContent = T.notes + ' · ' + (i + 1) + ' / ' + n;
+    put('kv-t', s.querySelector('h1,h2'));
+    put('kv-m', s.querySelector('aside.notes'));
+    var nx = S[i + 1] && S[i + 1].querySelector('h1,h2');
+    put('kv-next', nx, nx ? T.next + ': ' : '');
+    d.getElementById('kv-next').hidden = !nx;
+  }
+  window.addEventListener('pagehide', function () { if (winNotes) closeWindow(); });
 
   // the address: ?lang (when the page was opened with one) and ?tila=lue are kept, the slide is its id (or its number when it has none), a step after a slash
   function slideKey(j) { return S[j].id || String(j + 1); }
@@ -207,7 +256,7 @@
   function setReading(on, to, top) {
     if (on === reading) return;
     var at = on ? i : topSlide();
-    reading = on; root.classList.toggle('kv-read', on); toc.hidden = !on; if (on && notesOn) setNotes(false);
+    reading = on; root.classList.toggle('kv-read', on); toc.hidden = !on; if (on && notesOn) setNotes(false); if (on && hint) say('');
     if (on) {
       root.classList.remove('js');
       S.forEach(function (s) { s.setAttribute('aria-hidden', 'false'); if ('inert' in s) s.inert = false; s.classList.remove('cur', 'back'); });
