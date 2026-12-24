@@ -75,6 +75,9 @@ The wavelength shortens as the frequency grows, so the lowest acceptable frequen
 **Given:** greatest imaging depth $d = 20\,\text{cm}$, speed of sound $v = 1540\,\text{m/s}$
 **Find:** the highest rate $n$ at which pulses are sent, in kilohertz
 **Principle:** A new pulse is not sent until the echo from the deepest point has returned. First calculate how long the echo takes to travel to a depth of $20\,\text{cm}$ and back; the number of pulses that fit into one second is at most one second divided by this time.
+
+<svg data-fig="fy5-17/pulssit"></svg>
+
 **Formula:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= 2d \\ t &= \dfrac{s}{v} = \dfrac{2d}{v} \\ n &= \dfrac{1}{t} = \dfrac{v}{2d} \end{aligned}$$
 **Conversions:** $d = 20\,\text{cm} = 0.20\,\text{m}$; finally $1\,\text{kHz} = 1000\,\text{s}^{-1}$.
 **Substitution:** $t = \dfrac{2 \cdot 0.20\,\text{m}}{1540\,\text{m/s}} = 2.597 \cdot 10^{-4}\,\text{s}$ and $n = \dfrac{1}{2.597 \cdot 10^{-4}\,\text{s}} = 3850\,\text{s}^{-1} = 3.85\,\text{kHz}$

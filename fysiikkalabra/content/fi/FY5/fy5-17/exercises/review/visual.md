@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8bc3ae7ea91a1860
+CONTENT-HASH: ce116d3edd01ae65
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] figure fy5-17/a-scan (17-18, 360 px) — the transmit pulse at t = 0 merges with the y-axis — draw it in the data colour or start the axis slightly left of zero.
+- [Minor] figure fy5-17/pulssit, for science: the timeline is described as to scale, but the "kaiku 1" bar is drawn visibly before 260 µs (about 248 µs) to keep it apart from pulse 2 — say so in the description or move the bar against the pulse.
 
 ## Checked
-- 360 px captures of the built page (preview, solutions open): card 17-21 whole; "= 1,96 cm" now aligned in the Sijoitus chain.
-- Card 17-18 whole: task, A-scan, full solution; no clipping.
+- Delta: new solution figure, own element captures at 360 px (2x) and 1280 px: probe sketch and timeline readable, pulses and echoes distinct by label and height, nothing clipped.
+- The figure inside the open solution at 1280 px: layout intact.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

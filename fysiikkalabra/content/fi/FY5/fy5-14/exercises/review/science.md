@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: c597eb253bfaabf0
+CONTENT-HASH: 6917da5071ec5213
 
 ## Blocking
 
 ## Polish
-- solutions.md:242 (L2-09) — the difference is given as 1,44 cm, but three-figure data support about 1,4 cm after the subtraction; the reason given concerns only the wavelengths — add why the third figure is shown. The check accepts 1,4 either way.
-- solutions.md (L3-02) — a string tightened from 436 Hz past 440 Hz to 446 Hz would also give 6 Hz; uniqueness rests on "hieman" — add one sentence saying so.
-- exercises.json (L1-11) — 0,17 m "eli kymmeniä senttimetrejä" — "eli noin 17 cm".
-- exercises.json (L2-05) — the key is 30,4, the solution's answer "noin 30 m/s" — use one precision.
+- solutions.md:118 (L3-02) — the figure comes without a sentence of its own, and its 2 Hz rise is explained only in Järkevyys — add before it: "Kuvassa taajuus nousee kummassakin vaihtoehdossa 2 Hz."
+- solutions.md:114 (L3-02) — a string tightened from 436 Hz past 440 Hz to 446 Hz would also give 6 Hz; that the tightening is small rules it out — say so in one sentence.
 
 ## Checked
-- Delta: only the two changed lines of L2-09 were judged, in the context of the solution; the rest of the set was not reviewed again.
-- Recomputed: 343/432 − 343/440 = 0,01444 m = 1,44 cm; the changed lines are right.
-- The changed lines now agree with the Sijoitus and Vastaus lines (1,44 cm); 1,9 % is unchanged and right (440/432 = 1,0185).
+- Full review: the whole packet was read, not only the changed figure.
+- All 18 numeric answers recomputed from the task data in one script with own formulas; every one is within its tolerance.
+- New figure huojunta-ratkaisu (L3-02), rendered from figures.py: 436 → 438 Hz leaves a difference of 2 Hz (beats slow down), 444 → 446 Hz gives 6 Hz (beats speed up); positions on the axis and both brackets are right.
+- The figure agrees with the solution: 440 + 4 = 444 Hz before, 446 Hz after, a rise of 2 Hz.
+- Beats: f_H = |f₁ − f₂| throughout; the direction is decided from a second observation where the task needs it.
+- Doppler: the moving-source formula has the right sign for approaching and receding (L1-04 353 Hz, L2-04 23 m/s, L2-05 30,4 m/s).
+- L3-04: v = 1540 · 2470 / (8,0 · 10⁶ + 2470) = 0,475 m/s, as keyed.
+- L2-09: 343/432 − 343/440 = 1,44 cm.
+- Choice items: one right option each, the feedback's physics is right.
 - Hash the same at the start and the end.
