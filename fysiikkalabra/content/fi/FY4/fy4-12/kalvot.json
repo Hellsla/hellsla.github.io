@@ -110,7 +110,7 @@
      "right": [{"fig": "kalvo/solution", "f": false}],
      "notes": "Järkevyys: $16\\,\\text{m} + 6{,}0\\,\\text{m/s} \\cdot {n:inq-example-t:2}\\,\\text{s} = {n:inq-example-xB:2}\\,\\text{m}$. Toinen juuri ${n:inq-example-t-neg:2}\\,\\text{s}$ on ennen lähtöä. Auton nopeus ${n:inq-example-vA:2}\\,\\text{m/s}$ on suurempi kuin pyöräilijän."},
 
-    {"type": "kokeile", "id": "testaa-ohitus", "title": "Testaa tapaus 3: auto lähtee levosta", "poster": "kalvo/scene",
+    {"type": "kokeile", "id": "testaa-ohitus", "start": {"Tapaus": 3}, "title": "Testaa tapaus 3: auto lähtee levosta", "poster": "kalvo/scene",
      "notes": "Valitse tapaus 3 (sama kuin esimerkki). Kysy ennen käynnistystä: milloin etumatka on suurimmillaan? Hetkellä ${n:inq-example-eroaika:2}\\,\\text{s}$."},
 
     {"type": "pohdi", "id": "kahdesti", "title": "Voivatko kappaleet kohdata kahdesti?",

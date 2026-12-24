@@ -19,7 +19,7 @@
 
     {"type": "teoria", "id": "kuvaaja", "title": "$(t, v)$-kuvaaja", "cols": "c46", "left": [{"p": "Levosta vapaasti putoavan kappaleen $(t, v)$-kuvaaja on **origon kautta kulkeva suora**.", "f": false}, {"p": "Suoran **kulmakerroin** $\\dfrac{\\Delta v}{\\Delta t}$ on $g$."}, {"p": "$g$ saadaan lukemalla suoralta kaksi kaukana toisistaan olevaa pistettä."}, {"p": "$\\dfrac{19{,}6\\,\\text{m/s}}{2{,}0\\,\\text{s}} \\approx 9{,}8\\,\\text{m/s}^2$"}], "right": [{"fig": "kalvo/vt", "f": false}]},
 
-    {"type": "kokeile", "id": "simulaatio", "title": "Pudota kaksi kappaletta", "poster": "kalvo/same-fall", "notes": "Aseta massat 1,0 kg ja 5,0 kg. Vertaa ensin tyhjiössä, sitten ilmassa. Kysy ennen pudotusta: kumpi ehtii ensin?"},
+    {"type": "kokeile", "id": "simulaatio", "start": {"Massa mB": 5}, "title": "Pudota kaksi kappaletta", "poster": "kalvo/same-fall", "notes": "Aseta massat 1,0 kg ja 5,0 kg. Vertaa ensin tyhjiössä, sitten ilmassa. Kysy ennen pudotusta: kumpi ehtii ensin?"},
 
     {"type": "pohdi", "id": "pysahdy-ei-levosta", "title": "Entä kun kappale ei lähde levosta?", "left": [{"p": "Alaspäin liikkuvan kappaleen nopeus on $5{,}0\\,\\text{m/s}$. Mikä on nopeus $2{,}0\\,\\text{s}$ myöhemmin, kun ilmanvastusta ei ole?", "f": false}, {"p": "$\\Delta v = g\\,\\Delta t \\approx 19{,}6\\,\\text{m/s}$"}, {"p": "Nopeus on noin $25\\,\\text{m/s}$. Kappaleen **ei tarvitse** lähteä levosta."}], "right": [{"fig": "kalvo/vt5"}], "cols": "c46"},
 

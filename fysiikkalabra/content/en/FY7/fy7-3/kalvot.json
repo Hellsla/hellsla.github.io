@@ -127,7 +127,7 @@
      "right": [{"fig": "kalvo/coil-v", "f": false}],
      "notes": "Reasonableness: $1\\,\\text{A}$ and $1000$ turns per metre give about $1.3\\,\\text{mT}$. Here the current is $2.5$ times and the density four times as large."},
 
-    {"type": "kokeile", "id": "venytys", "title": "$I = 2.0\\,\\text{A}$, $N = 200$: length $20 \\to 40\\,\\text{cm}$. What happens to the field?", "poster": "fy7-3/coil-dims",
+    {"type": "kokeile", "id": "venytys", "start": {"Current I": 2}, "title": "$I = 2.0\\,\\text{A}$, $N = 200$: length $20 \\to 40\\,\\text{cm}$. What happens to the field?", "poster": "fy7-3/coil-dims",
      "notes": "Set the current to $2.0\\,\\text{A}$ and $200$ turns. Ask for a prediction, then change the length $20\\,\\text{cm}$ → $40\\,\\text{cm}$. Finally move the sensor to the end of the coil."},
 
     {"type": "tilanne", "id": "sahkomagneetti", "title": "Crane electromagnet: why does the scrap come off when the current is switched off?", "cols": "c64",

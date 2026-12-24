@@ -328,7 +328,7 @@
   },
   {
    "type": "kokeile",
-   "id": "simulaatio",
+   "id": "simulaatio", "start": {"Voima F": 30},
    "title": "Kokeile simulaatiota",
    "poster": "kalvo/title",
    "notes": "Kysy myös: mitä tapahtuu, jos sekä voima että matka kaksinkertaistuvat? Aloita esim. arvoista $30\\,\\text{N}$ ja $10\\,\\text{m}$."

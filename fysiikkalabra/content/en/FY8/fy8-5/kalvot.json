@@ -23,7 +23,7 @@
      ],
      "notes": "Everyone chooses and gives a reason before the reveal. Then compare with the histogram of the simulation."},
 
-    {"type": "kokeile", "id": "raja", "title": "Do 90 % of the measurements always hit inside the 90 % boundary?", "poster": "fy8-5/cloud",
+    {"type": "kokeile", "id": "raja", "start": {"Measurements": 10}, "title": "Do 90 % of the measurements always hit inside the 90 % boundary?", "poster": "fy8-5/cloud",
      "notes": "Ask for a prediction on the title question before you open this slide. Set the state to 1s and the boundary to 90 %. Then N = 10, New measurement series a few times, and the same with N = 1000."},
 
     {"type": "muistiinpano", "id": "orbitaali", "title": "Orbital and probability", "cols": "c64",
@@ -38,7 +38,7 @@
      "right": [{"fig": "kalvo/boundary", "f": false}],
      "notes": "The estimate becomes more accurate as N grows. The figure is a see-through projection: some of the grey dots are in front of or behind the boundary."},
 
-    {"type": "kokeile", "id": "etaisyys", "title": "How far away is the electron detected?", "poster": "fy8-5/cloud",
+    {"type": "kokeile", "id": "etaisyys", "start": {"Measurements": 5000}, "title": "How far away is the electron detected?", "poster": "fy8-5/cloud",
      "notes": "Set N = 5000 and the boundary to 90 %. Compare the states 1s, 2s and 2p: the most common distance and the greatest distance R of the boundary."},
 
     {"type": "pohdi", "id": "kuori", "title": "The cloud is densest at the nucleus. Why is the most common distance not zero?",

@@ -91,7 +91,7 @@
   },
   {
    "type": "kokeile",
-   "id": "testaa",
+   "id": "testaa", "start": {"Situation": "tarra"},
    "box": "Try it",
    "title": "Test your predictions",
    "poster": "kalvo/poster",

@@ -63,7 +63,7 @@
      "right": [{"fig": "fy4-2/area", "f": false}],
      "notes": "Ask: where do the rectangle and the triangle come from? The area below the time axis is counted as negative."},
 
-    {"type": "kokeile", "id": "kaanto", "box": "Try it", "title": "Turning back: $v_0 > 0$ and $a < 0$", "poster": "fy4-2/tv-graph",
+    {"type": "kokeile", "id": "kaanto", "start": {"Initial velocity v0": 6, "Acceleration a": -2}, "box": "Try it", "title": "Turning back: $v_0 > 0$ and $a < 0$", "poster": "fy4-2/tv-graph",
      "notes": "Set $v_0 = 6.0\\,\\text{m/s}$ and $a = -2.0\\,\\text{m/s}^2$. Ask before running: what happens at the moment $3.0\\,\\text{s}$? What is the acceleration then?"},
 
     {"type": "muistiinpano", "id": "pudotus", "box": "Notes", "title": "Free fall", "cols": "c46",

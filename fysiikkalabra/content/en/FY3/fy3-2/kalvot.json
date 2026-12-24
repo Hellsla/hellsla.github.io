@@ -328,7 +328,7 @@
   },
   {
    "type": "kokeile",
-   "id": "simulaatio",
+   "id": "simulaatio", "start": {"Force F": 30},
    "title": "Try the simulation",
    "poster": "kalvo/title",
    "notes": "Also ask: what happens if both the force and the distance double? Start for example with the values $30\\,\\text{N}$ and $10\\,\\text{m}$."

@@ -23,7 +23,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Vertaa sitten simulaation histogrammiin."},
 
-    {"type": "kokeile", "id": "raja", "title": "Osuuko aina 90 % mittauksista 90 %:n rajan sisään?", "poster": "fy8-5/cloud",
+    {"type": "kokeile", "id": "raja", "start": {"Mittauksia": 10}, "title": "Osuuko aina 90 % mittauksista 90 %:n rajan sisään?", "poster": "fy8-5/cloud",
      "notes": "Kysy otsikon ennuste ennen kuin avaat tämän kalvon. Aseta tila 1s ja raja 90 %. Sitten N = 10, muutama Uusi mittaussarja, ja sama arvolla N = 1000."},
 
     {"type": "muistiinpano", "id": "orbitaali", "title": "Orbitaali ja todennäköisyys", "cols": "c64",
@@ -38,7 +38,7 @@
      "right": [{"fig": "kalvo/boundary", "f": false}],
      "notes": "Arvio tarkentuu, kun N kasvaa. Kuva on läpivalaisu: osa harmaista pisteistä on rajan edessä tai takana."},
 
-    {"type": "kokeile", "id": "etaisyys", "title": "Kuinka kaukana elektroni havaitaan?", "poster": "fy8-5/cloud",
+    {"type": "kokeile", "id": "etaisyys", "start": {"Mittauksia": 5000}, "title": "Kuinka kaukana elektroni havaitaan?", "poster": "fy8-5/cloud",
      "notes": "Aseta N = 5000 ja raja 90 %. Vertaa tiloja 1s, 2s ja 2p: yleisin etäisyys ja rajan suurin etäisyys R."},
 
     {"type": "pohdi", "id": "kuori", "title": "Pilvi on tihein ytimen kohdalla. Miksi yleisin etäisyys ei ole nolla?",

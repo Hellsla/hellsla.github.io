@@ -16,7 +16,7 @@
   },
   {
    "type": "kokeile",
-   "id": "simu",
+   "id": "simu", "start": {"Edessä": 25},
    "title": "Pysähtyykö auto ajoissa?",
    "poster": "kalvo/start",
    "notes": "Valitse ensin Edessä: este 25 m. Käynnistä. Kysy: missä kohdassa jarrutus alkaa? Mitä (t, v)-kuvaajan pinta-ala kertoo?"

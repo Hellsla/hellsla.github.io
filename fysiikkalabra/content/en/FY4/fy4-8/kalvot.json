@@ -219,7 +219,7 @@
   },
   {
    "type": "kokeile",
-   "id": "testaa-vastus",
+   "id": "testaa-vastus", "start": {"Resistive force Fres": 200},
    "box": "Try it",
    "title": "Test: resistive force 200 N",
    "poster": "kalvo/start",

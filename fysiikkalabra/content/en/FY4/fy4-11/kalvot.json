@@ -16,7 +16,7 @@
   },
   {
    "type": "kokeile",
-   "id": "simu",
+   "id": "simu", "start": {"Ahead": 25},
    "box": "Try it",
    "title": "Will the car stop in time?",
    "poster": "kalvo/start",

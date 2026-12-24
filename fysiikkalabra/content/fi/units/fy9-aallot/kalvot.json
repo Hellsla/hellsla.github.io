@@ -35,7 +35,7 @@
      {"math": "f_n = n\\,\\frac{v}{4L}, \\quad n = 1, 3, 5, \\ldots", "main": true}],
    "right": [{"fig": "kalvo/seisova", "f": false}]},
 
-    {"type": "kokeile", "id": "simulaatio", "title": "Missä ovat solmut ja kuvut?", "sim": "fy5-13", "poster": "kalvo/hero", "notes": "Aseta ensin $f = 100\\,\\text{Hz}$ ($f_1$). Kysy, millä taajuudella seuraava seisova aalto syntyy ($200\\,\\text{Hz}$). Vaihda sitten tilanne putkeen."},
+    {"type": "kokeile", "id": "simulaatio", "start": {"Taajuus f": 100}, "title": "Missä ovat solmut ja kuvut?", "sim": "fy5-13", "poster": "kalvo/hero", "notes": "Aseta ensin $f = 100\\,\\text{Hz}$ ($f_1$). Kysy, millä taajuudella seuraava seisova aalto syntyy ($200\\,\\text{Hz}$). Vaihda sitten tilanne putkeen."},
 
   {"type": "teoria", "id": "aani", "title": "Ääni: voimakkuus ja Doppler", "cols": "c46",
    "left": [{"p": "Ääni on **pitkittäinen paineaalto**.", "f": false},

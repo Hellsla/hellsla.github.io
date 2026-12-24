@@ -260,6 +260,36 @@ OVERLAP = r"""() => {
 }"""
 
 
+# 106.2: a kokeile slide's "start" is the state its title and notes speak of. A control is named by the words of its label
+# (never by its place), so a changed simulation fails here instead of setting the wrong control
+CONTROL_VALUES = r"""() => { const out = {};
+  for (const e of document.querySelectorAll('#sim-root input, #sim-root select')) {
+    let l = null; for (let n = e.parentElement; n && n.id !== 'sim-root'; n = n.parentElement) if (n.tagName === 'LABEL') l = n;
+    if (!l) continue;
+    const h = l.cloneNode(true); h.querySelectorAll('.katex-mathml,select,option,small,button').forEach(x => x.remove());
+    const name = h.textContent.replace(/\u200b/g, '').split('=')[0].replace(/\s+/g, ' ').trim().replace(/ -?\d+([,.]\d+)? ?%?$/, '');
+    (out[name] = out[name] || []).push(e.type === 'checkbox' ? +e.checked : e.value); }
+  return out; }"""
+
+
+def started(pg, where, start):
+    """The frame stands in the slide's start state, and the simulation's own reset button brings it back to it."""
+    fr = pg.frame_locator(".slide.cur iframe")
+    def wrong():
+        got = fr.locator("body").evaluate(CONTROL_VALUES)
+        return {k: (v, got.get(k)) for k, v in start.items()
+                if len(got.get(k, [])) != 1 or not (str(got[k][0]) == str(v) or isinstance(v, (int, float)) and re.fullmatch(r"-?[\d.]+", str(got[k][0])) and float(got[k][0]) == v)}
+    # "Siirry kohteeseen" empties itself once the view has moved
+    if start.get("Siirry kohteeseen") or start.get("Go to object"): return
+    bad = wrong()
+    check(f"{where}: the simulation starts where the slide says", not bad, bad)
+    reset = fr.locator("#sim-root .controls button").filter(has_text=re.compile(r"^(Alusta|Reset)$"))
+    if reset.count() and not bad:
+        reset.first.click(); pg.wait_for_timeout(300)
+        bad = wrong()
+        check(f"{where}: after the reset button it is there again", not bad, bad)
+
+
 def sim_ready(pg):
     """The frame has drawn its picture (and simu.js has had time to fit the controls)."""
     try: pg.frame_locator(".slide.cur iframe").locator("#sim-root :is(canvas, svg)").first.wait_for(timeout=20000)
@@ -477,12 +507,15 @@ def browser(paths, shots, template=True):
                 pg.add_style_tag(content=".bar{display:none!important}.wrap{padding:0!important;gap:0!important}")
                 pg.evaluate("window.dispatchEvent(new Event('resize'))")
                 sim_slides = []
+                slides = json.loads(p.read_text(encoding="utf-8"))["slides"]
                 for k in range(pg.evaluate("kalvot.count")):
                     pg.evaluate(f"kalvot.show({k}, true)"); pg.wait_for_timeout(120)
                     if pg.evaluate("!!document.querySelector('.slide.cur iframe')"):
                         sim_slides.append(k)
                         ready = sim_ready(pg)
                         check(f"{lid} slide {k + 1}: the simulation loads", ready)
+                        start = slides[k].get("start")
+                        if ready and start: started(pg, f"{lid} slide {k + 1}", start)
                     else:
                         m = pg.evaluate(MEASURE)
                         check(f"{lid} slide {k + 1}: nothing outside or clipped", not m["out"], m["out"])
