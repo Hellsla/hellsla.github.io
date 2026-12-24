@@ -15,7 +15,10 @@
       "text": "Luuston isotooppikuvausta varten potilaalle annetaan teknetium-$99\\text{m}$-merkkiainetta, jonka aktiivisuus on $600\\,\\text{MBq}$. Teknetium-$99\\text{m}$:n puoliintumisaika on $6{,}01\\,\\text{h}$. Kuinka suuri merkkiaineen aktiivisuus on $24{,}0\\,\\text{h}$:n kuluttua, jos aineesta ei poistuisi mitään elimistöstä? Anna vastaus megabecquereleinä.",
       "answer": 38,
       "unit": "MBq",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 150.2, "feedback": "Aktiivisuus ei pienene tasaisesti. Mitä sille tapahtuu yhden puoliintumisajan aikana?"}
+      ]
     },
     {
       "id": "fy8-14-L1-03",
@@ -156,7 +159,11 @@
       "text": "PET-potilaasta lähtevän säteilyn annosnopeus on heti merkkiaineen ruiskutuksen jälkeen $1{,}0\\,\\text{m}$:n etäisyydellä $30\\,\\mu\\text{Sv/h}$. Hoitaja auttaa potilasta $5{,}0\\,\\text{min}$ ajan $0{,}50\\,\\text{m}$:n etäisyydellä. Kuinka suuren annoksen hoitaja saa? Oletetaan, että potilasta voi pitää pistemäisenä lähteenä ja että annosnopeus pysyy tämän ajan vakiona. Anna vastaus mikrosieverteinä.",
       "answer": 10,
       "unit": "µSv",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "Hoitaja on lähempänä kuin metrin päässä. Tarkista, miten annosnopeus riippuu etäisyydestä."},
+        {"value": 2.5, "feedback": "Annosnopeus on annettu metrin päähän. Kuinka kaukana hoitaja on?"}
+      ]
     },
     {
       "id": "fy8-14-L2-05",
@@ -247,7 +254,10 @@
       ],
       "answer": 26,
       "unit": "mm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.727, "feedback": "Tarkista, minkä energisille fotoneille puoliintumispaksuus on annettu."}
+      ]
     },
     {
       "id": "fy8-14-L2-08",

@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9e34f2433aad407c
+CONTENT-HASH: 055a88a263d3fa51
 
 ## Blocking
+(none)
 
 ## Polish
-- solutions.md:168 (fy1-1-L2-06, Vastaus) — the reason given for $10^{21}$ is still that 9.46 is "closer to 10 than to 1", while the changed Principle uses the limit 3. Same result here, but as a general rule closeness fails for factors 3…5.5 (C) — write "the factor 9.46 is over 3".
-- solutions.md:235 (fy1-1-L1-11, Arvio päässä) — $7\cdot10^{-5}$ is rounded to $10^{-4}$ with no reason given there; the reason (7 > 3) comes only in the next step — add it here.
+- solutions.md:238 (fy1-1-L1-11, Järkevyys; older text) — "hius on lähes silmin nähtävän ohut" says a hair is almost visible, though it is visible — write "hius on juuri ja juuri silmin nähtävän paksu", as the English version now does.
 
 ## Checked
-- Delta: only the Principle of fy1-1-L2-06 changed ("nearest power of ten" → "a power of ten", limits about 3 kept). The rest was not reviewed again.
-- Recomputed with the factor-3 rule: human 1.7 → 10^0, Earth 1.27 → 10^7, Sun 1.39 → 10^9, Milky Way 9.46 → 10^21 m; difference 21 = key and answers.py.
-- The new Principle agrees with the task, the Substitution row and the reasonableness check (9.46e20/1.7 = 5.6e20 → 10^21).
-- fy1-1-L1-11 uses the same rule: N = 7·10^5, 7 > 3 → 10^6 = key.
-- answers.py runs. The hash was the same at the start and the end.
+- Delta review: L2-03, L2-06 and L1-10; both previous Blocking items are fixed.
+- L2-03: 4,0·10^7 m : 2 m = 2,0·10^7; with 1,7 m 2,35·10^7, so 2,4·10^7. A shorter person means more people: the check is a real one and its direction is right.
+- L2-06: the rule (limit about 3) and the reason 9,46 > 3 agree; exponents 0, 7, 9, 21, difference 21; ratio 5,6·10^20.
+- L1-10: 695 700 : 6 378 = 109,08, answer 109; radii 6,957·10^5 km and 6,378·10^3 km are of the orders 10^6 and 10^4 km, ratio 10^2.
+- The order-of-magnitude lines of the other solutions follow the same limit.
+- Hash the same at the start and the end.

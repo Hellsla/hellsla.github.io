@@ -72,17 +72,18 @@ def model():
     outline(f, bx, by, bw, bh)
     f.tex(bx + bw / 2, 32, r"\text{paristo}", "middle", w=110)
     xi, top, bot, xt = 106, 88, 284, 222
-    wire(f, (xt, top), (xi, top), (xi, 134))
-    cell(f, xi, 141)
-    wire(f, (xi, 148), (xi, 196))
-    resistor(f, xi, 226, True)
-    wire(f, (xi, 256), (xi, bot), (xt, bot))
-    f.tex(xi - 32, 128, "+", "middle", w=24)
-    f.tex(xi - 32, 156, "-", "middle", w=24)
-    f.tex(xi + 34, 141, "E", "start", w=30)
-    f.tex(xi + 22, 226, r"R_\text{s}", "start", w=44)
-    head(f, xi, 178, "u")
-    f.tex(xi + 14, 178, "I", "start", CUR, w=24)
+    # the order of the potential graph from the minus to the plus terminal: first the source, then the internal resistance
+    wire(f, (xt, top), (xi, top), (xi, 116))
+    resistor(f, xi, 146, True)
+    wire(f, (xi, 176), (xi, 224))
+    cell(f, xi, 231)
+    wire(f, (xi, 238), (xi, bot), (xt, bot))
+    f.tex(xi - 32, 218, "+", "middle", w=24)
+    f.tex(xi - 32, 246, "-", "middle", w=24)
+    f.tex(xi + 34, 231, "E", "start", w=30)
+    f.tex(xi + 22, 146, r"R_\text{s}", "start", w=44)
+    head(f, xi, 200, "u")
+    f.tex(xi + 14, 200, "I", "start", CUR, w=24)
     # the external circuit: the load on the right, the voltmeter across the terminals
     xr, xv = 530, 352
     wire(f, (xt, top), (xr, top), (xr, bot), (xt, bot))
@@ -302,11 +303,11 @@ OPT_SHAPES = {
     "flat": ("tasaisesti vaakasuoralla suoralla, napajännite ei muutu virran kasvaessa",
              lambda i: 1.5),
     "line-down": ("tasaisesti laskevalla suoralla, napajännite pienenee saman verran jokaista virran lisäampeeria kohti",
-                  lambda i: 1.5 - 0.3 * i),
+                  lambda i: 1.6 - 0.2 * i),
     "rise": ("nousevalla suoralla, napajännite kasvaa virran kasvaessa",
              lambda i: 1.0 + 0.2 * i),
     "cliff": ("käyrällä, joka laskee ensin hitaasti ja sitten yhä jyrkemmin, ja pisteet päättyvät äkkiä suurimman virran kohdalla",
-              lambda i: 1.5 - 0.1 * i - 0.06 * i ** 4),
+              lambda i: 1.6 - 0.1 * i - 0.06 * i ** 4),
 }
 
 
@@ -331,10 +332,36 @@ def opt_rise(): return _opt_graph("rise")
 def opt_cliff(): return _opt_graph("cliff")
 
 
+# --- task figures (teacher B 725): only the given situation ---
+def task_cells():
+    f = Fig("fy68-task-cells", 320, "Kytkentäkaavio: kolme paristoa sarjassa ja lamppu yhdessä silmukassa. Jokaisen pariston lähdejännite on "
+            "1,5 V ja sisäinen resistanssi 0,25 ohmia. Vasemmanpuoleisen ja oikeanpuoleisen pariston plusnapa osoittaa oikealle, "
+            "keskimmäisen vasemmalle. Lampun resistanssi on 4,0 ohmia.")
+    wire(f, (78, 90), (30, 90), (30, 250), (570, 250), (570, 90), (522, 90))
+    for x0, right in ((78, True), (236, False), (394, True)):
+        outline(f, x0 - 8, 52, 144, 76)
+        cx, rx = (x0 + 40, x0 + 96) if right else (x0 + 88, x0 + 32)
+        a, b = sorted([cx - 7, cx + 7])
+        ra, rb = rx - 24, rx + 24
+        if right: wire(f, (x0 - 8, 90), (a, 90)); wire(f, (b, 90), (ra, 90)); wire(f, (rb, 90), (x0 + 136, 90))
+        else:     wire(f, (x0 - 8, 90), (ra, 90)); wire(f, (rb, 90), (a, 90)); wire(f, (b, 90), (x0 + 136, 90))
+        long_x, short_x = (b, a) if right else (a, b)
+        f.line(long_x, 68, long_x, 112, INK, 3); f.line(short_x, 79, short_x, 101, INK, 7)
+        resistor(f, rx, 90, length=48, width=22)
+        f.tex(long_x + (14 if right else -14), 68, r"+", "middle", w=20)
+    for x0 in (214, 372): wire(f, (x0, 90), (x0 + 14, 90))
+    f.tex(300, 24, r"\text{jokainen: }1{,}5\,\text{V},\ 0{,}25\,\Omega", "middle", w=380)
+    f.circle(300, 250, 22, WHITE, INK, 3)
+    d = 15.5
+    f.line(300 - d, 250 - d, 300 + d, 250 + d, INK, 2.5); f.line(300 - d, 250 + d, 300 + d, 250 - d, INK, 2.5)
+    f.tex(300, 296, r"4{,}0\,\Omega", "middle", w=90)
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "model": model, "potential": potential, "ui-graph": ui_graph, "connections": connections,
            "ex-graph": ex_graph, "check-graph": check_graph,
            "ex-graph-car": ex_graph_car, "opt-flat": opt_flat, "opt-line-down": opt_line_down, "opt-rise": opt_rise,
-           "opt-cliff": opt_cliff}
+           "opt-cliff": opt_cliff, "task-cells": task_cells}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "model": "safe: the model of a battery (E and R_s inside a dashed outline) with a load R and a voltmeter across the terminals",

@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 5b99d8f82d884a08
+CONTENT-HASH: 0f324d6b33ef064f
 
 ## Blocking
 None.
 
 ## Polish
-1. solutions.md fy4-s1 c) Sijoitus — the intermediate values $g\sin\alpha$ and $g\cos\alpha$ are computed before the chain, which is fine, but name them in Kaava ("merkitään ...") so the first row of the substitution starts with the asked quantity.
-2. solutions.md fy4-s3 e) — "Laskettu arvo on siis alaraja" follows a long bullet; give it its own sentence so a student sees the direction of the effect (v_B at least 13,6 m/s).
-3. tasks.json fy4-s2 d — the question "Minkä ohjaajan arvion mukaan jarru kannattaa mitoittaa?" has the answer "the larger speed"; the rubric accepts both justified choices, which is good, but add to the model answer one line that the choice must be justified with the speed it gives.
+- content/fi-easy/FY4/sovella/tasks.json (fy4-s2 c–d) — "each instructor's model" is unclear: the first instructor claimed the frictionless speed in the intro but the constant-force estimate in c — name the two models in d and ask what speed the design should rest on, and why.
+- content/fi-easy/FY4/sovella/solutions.md (fy4-s1 e) — run A's table has constant acceleration while the extra data make it fall from about 0.43 to 0.35 m/s² over the same speeds — say that c's value is the average over that range.
+- content/fi-easy/FY4/sovella/tasks.json (fy4-s1 e, last tick) — one tick scores both the value of the coefficient and the nature of the error — split it if points allow.
+- content/fi-easy/FY4/sovella/tasks.json (intro) — the reasonableness request has a tick only in fy4-s3 — add one elsewhere or say it is unscored.
 
 ## Checked
-- Full review of the three tasks and solutions (course reports were stale); no captures opened (fi-easy is judged from text).
-- Kaava step in every part (queue 8g): starts from the basic equations (ΣF = ma, F_μ = μN, E_p, E_k, energy principle, p = mv, I = Δp), simplifies symbolically (mass cancels, μ = (g sinα - a)/(g cosα), v = √(2gh), v' = √(2μgs)) and only then substitutes; nothing changed in numbers.
-- Recomputed: μ_A = 0,030, μ_B = 0,045; a_0 gives μ = 0,024; v = 17,2 m/s; F_vast = 29 N; 13,6 m/s; v' = 7,86 m/s; v_B = 13,6 m/s ≈ 49 km/h; F_ka = 4,5 kN = 6,7 times weight; 11 % friction impulse. All agree with the solutions.
-- Situation first and question last in every part; authentic contexts (ski wax, zip line, rear-end collision); parts rise from graph and calculation to evaluating reliability and models.
-- Only FY4 knowledge; friction called liukukitka; energy goes to internal energy (sisäenergia), never "lämmöksi".
-- Rubrics use shared criteria with task-specific details; the common-mistake lists name real misconceptions.
-- Easy Finnish: short sentences, hard words (komponentti, systemaattinen virhe) explained at first use.
-- Source notes mark data as simulated or made-up.
-- Hash the same at start and end.
+- Delta review: only the change since hash 9b89414aa97646f2 was read (commit e1f0236d30): fy4-s1 e, "laskujen toistaminen" -> "mäenlaskujen toistaminen" in tasks.json, with the nearby s1 text as context. The new wording removes a possible reading "repeating the calculations"; the demand, ticks and points are unchanged, and the Easy Finnish still matches the standard version. solutions.md (e) still says "laskujen toistaminen", which reads correctly there. The files at c136763753 give the old hash: nothing else hashed differs.
+- Not re-read now; the items below and the Polish list are from the earlier full reading (hash 9b89414aa97646f2), which covered all three tasks, parts, rubric, every solution, answers.py and figure code.
+- Unfamiliar, authentic situations with data or a report to interpret; several connected parts of rising demand; no heading or prompt names the law to use.
+- Force diagram drawn alone in s1 b, before the equations in the solution; rubric points are relevant and observable; common mistakes are real; three tasks fit a 2 op module and differ (wax data and drag, zip-line models, collision report).
+- Solution figures viewed at 390 px; page does not overflow.
+- docs/coverage/FY4.md is not in this checkout, so coverage gaps were not judged; the set does not reach buoyancy or connected bodies.
+- Easy Finnish keeps the physics, points and demand of the standard version.

@@ -31,5 +31,12 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-aaltoliikkeen-perusyhtalo": "Aallon nopeus, taajuus ja aallonpituus liittyvät toisiinsa: $v = f\\lambda$.",
+    "card:fy5-poikittainen-aaltoliike": "Aalto voi olla poikittainen tai pitkittäinen.",
+    "card:fy5-heijastuminen": "Kahden aineen rajalta osa aallosta heijastuu takaisin.",
+    "card:fy5-diffraktio": "Mitä pidempi aallonpituus on esteeseen verrattuna, sitä enemmän aalto taipuu.",
+    "card:fy5-kuuloalue": "Ihminen kuulee taajuudet noin $20\\,\\text{Hz}$:stä $20\\,\\text{kHz}$:iin."
+  }
 }

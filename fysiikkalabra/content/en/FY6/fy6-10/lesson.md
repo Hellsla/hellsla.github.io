@@ -1,6 +1,6 @@
 # Electric charge and Coulomb's law
 
-> **Why** does a balloon rubbed on a wool sweater stick to a wall, although the wall has no electric charge?
+> **Why** does a balloon rubbed on a wool sweater stick to a wall, although the wall is not charged?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a pale wall in a room, with a blue balloon staying stuck to the wall without tape, its string hanging down. On the left a plastic comb lies on a table, and small bits of paper rise from the table towards it." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-10-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -46,21 +46,21 @@ An object can be charged in three ways.
 
 - **Rubbing.** Two different materials are rubbed against each other, and electrons move from the material that holds them more weakly to the other material. The objects become equally charged with opposite signs.
 - **Contact.** A charged object touches a conductor, and some of the charge moves to the conductor. Two identical metal spheres share their common charge equally in contact: if the charges are first $+12\,\text{nC}$ and $0\,\text{nC}$, the charge of each is $+6\,\text{nC}$ after the contact.
-- **Induction.** A charged object is brought near a conductor without touching it. The free electrons of the conductor move, so a charge of opposite sign appears on the near side of the conductor and a charge of the same sign on the far side. The total charge of the conductor does not change. However, if the conductor is connected to the ground for a moment with a wire, some electrons move to the ground or from the ground to the conductor, and the conductor is left charged.
+- **Induction.** A charged object is brought near a conductor without touching it. The free electrons of the conductor move, so a charge of opposite sign appears on the near side of the conductor and a charge of the same sign on the far side. The total charge of the conductor does not change. However, if the conductor is connected to the ground for a moment with a wire, some electrons move to the ground or from the ground to the conductor. When the wire is removed first and the charged object is taken away only after that, the conductor is left charged.
 
 ### Why a charged object attracts a neutral object
 Induction explains why a charged object also attracts a neutral object. The charge of opposite sign on a metal sphere is nearer to the charged rod than the charge of the same sign. The electric force weakens as the distance grows, so the attraction is greater than the repulsion, and the sphere is drawn towards the rod.
 
-In an insulator the electrons cannot move from one object to another, but the charges in each molecule shift slightly: the molecule becomes **polarised**. Next to a negatively charged balloon, the positive ends of the molecules in the wall turn towards the balloon. The wall stays neutral, but the positive ends nearby attract the balloon more than the negative ends farther away repel it. That is why the balloon stays on the wall and the comb lifts bits of paper.
+In an insulator the electrons cannot move freely from one place to another, but the charges in each molecule shift slightly: the molecule becomes **polarised**. Next to a negatively charged balloon, the positive ends of the molecules in the wall turn towards the balloon. The wall stays neutral, but the positive ends nearby attract the balloon more than the negative ends farther away repel it. That is why the balloon stays on the wall and the comb lifts bits of paper.
 
 <svg data-fig="influenssi" viewBox="0 0 600 360" role="img" aria-label="Schematic figure, not to scale, two panels. On the left a conductor: a negatively charged plastic rod is on the left of a metal sphere at the end of an insulating rod. The free electrons of the sphere have moved farther from the rod, so the surface of the sphere facing the rod has three positive charges and the opposite surface three negative charges; the sphere as a whole is neutral. A red force arrow points from the sphere towards the rod. On the right an insulator: a negatively charged balloon next to a wall. The charges in the molecules of the wall have shifted slightly so that the positive end of each molecule is towards the balloon. A red force arrow points from the balloon towards the wall." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-10-influenssi.webp" x="1.2" y="1.2" width="597" height="368.2" preserveAspectRatio="none"/>
   <foreignObject x="90" y="11.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{conductor}$</div></foreignObject>
   <foreignObject x="390" y="11.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{insulator}$</div></foreignObject>
   <foreignObject x="12" y="179.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{plastic rod}$</div></foreignObject>
-  <foreignObject x="109" y="61.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="113" y="97.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   <foreignObject x="141.5" y="311.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{metal sphere}$</div></foreignObject>
-  <foreignObject x="333" y="67.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="429" y="123.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   <foreignObject x="346.5" y="275.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{balloon}$</div></foreignObject>
   <foreignObject x="499" y="311.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{wall}$</div></foreignObject>
 </svg>
@@ -75,9 +75,9 @@ A **point charge** is a charged object whose size is small compared with the dis
 
 <svg data-fig="kentta" viewBox="0 0 600 340" role="img" aria-label="Schematic figure, not to scale, two panels. On the left a positive point charge with eight radial field lines around it, arrows pointing away from the charge. On the right a negative point charge whose field line arrows point towards the charge. On the right of each there is a small positive test charge, and a red force arrow points in the direction of the field line: away from the positive charge and towards the negative charge. The field lines are green and the force arrow red. The lines are close together near the charge and spread out farther away." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-10-kentta.webp" x="-1.3" y="-1.3" width="603" height="353" preserveAspectRatio="none"/>
-  <foreignObject x="219.5" y="81.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="239.5" y="113.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   <foreignObject x="103.5" y="281.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+Q$</div></foreignObject>
-  <foreignObject x="519.5" y="81.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="475.5" y="113.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   <foreignObject x="403.5" y="281.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-Q$</div></foreignObject>
   <foreignObject x="12" y="11.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{field line}$</div></foreignObject>
 </svg>
@@ -170,6 +170,63 @@ When several other charges act on a charge, the force of each charge is calculat
 \overline{F} = \overline{F}_1 + \overline{F}_2
 ```
 where $\overline{F}$ is the net force ($\text{N}$) and $\overline{F}_1$ and $\overline{F}_2$ are the forces that two other charges exert on it ($\text{N}$). When all the charges are on the same line, forces in the same direction are added and forces in opposite directions are subtracted from each other.
+
+In the figure the forces acting on the middle charge are in opposite directions in the upper situation and in the same direction in the lower one.
+
+<svg data-fig="kolme-varausta" viewBox="0 0 600 470" role="img" aria-label="Two situations, the force arrows to scale. In both, three charges are on a line, equally far from each other: on the left +2q, in the middle the charge +q that is examined, and on the right a third charge. The force arrows start from the middle charge. In the upper situation the third charge is +q: the force F1 of the left charge points to the right and the force F2 of the right charge points to the left. F1 is twice as long as F2. In the lower situation the third charge is −q: both forces point to the right. Below each situation the same charge is drawn again with the resultant force F on it, which points to the right: in the upper one it is as long as F2, in the lower one it is the sum of the lengths of the forces." style="max-width:100%;font-size:24px">
+  <foreignObject x="12" y="-0.5" width="332" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Forces in opposite directions}$</div></foreignObject>
+  <line x1="30" y1="94" x2="570" y2="94" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="70" cy="94" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="60" y1="94" x2="80" y2="94" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="70" y1="84" x2="70" y2="104" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <circle cx="250" cy="94" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="240" y1="94" x2="260" y2="94" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="250" y1="84" x2="250" y2="104" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <circle cx="430" cy="94" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="420" y1="94" x2="440" y2="94" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="430" y1="84" x2="430" y2="104" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="47.5" y="35.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+2q$</div></foreignObject>
+  <foreignObject x="233.5" y="35.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+q$</div></foreignObject>
+  <foreignObject x="413.5" y="35.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+q$</div></foreignObject>
+  <line x1="274" y1="94" x2="367" y2="94" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M384,94 L366,102 L366,86 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="226" y1="94" x2="188" y2="94" stroke="#6c757d" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M171,94 L189,86 L189,102 Z" fill="#6c757d" stroke-linejoin="round"/>
+  <foreignObject x="349.5" y="109.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\overline{F}_1$</div></foreignObject>
+  <foreignObject x="160.5" y="109.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6c757d">$\overline{F}_2$</div></foreignObject>
+  <circle cx="250" cy="180" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="240" y1="180" x2="260" y2="180" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="250" y1="170" x2="250" y2="190" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="274" y1="180" x2="308" y2="180" stroke="#2b8a3e" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M329,180 L307,190 L307,170 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="343" y="165.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{F}$</div></foreignObject>
+  <line x1="12" y1="228" x2="588" y2="228" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="12" y="243.5" width="308" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Forces in the same direction}$</div></foreignObject>
+  <line x1="30" y1="338" x2="570" y2="338" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="70" cy="338" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="60" y1="338" x2="80" y2="338" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="70" y1="328" x2="70" y2="348" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <circle cx="250" cy="338" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="240" y1="338" x2="260" y2="338" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="250" y1="328" x2="250" y2="348" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <circle cx="430" cy="338" r="24" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <line x1="420" y1="338" x2="440" y2="338" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="47.5" y="279.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+2q$</div></foreignObject>
+  <foreignObject x="233.5" y="279.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+q$</div></foreignObject>
+  <foreignObject x="413.5" y="279.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-q$</div></foreignObject>
+  <line x1="272" y1="329" x2="367" y2="329" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M382,329 L366,336 L366,322 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="272" y1="347" x2="312" y2="347" stroke="#6c757d" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M327,347 L311,354 L311,340 Z" fill="#6c757d" stroke-linejoin="round"/>
+  <foreignObject x="351.5" y="287.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\overline{F}_1$</div></foreignObject>
+  <foreignObject x="296.5" y="361.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6c757d">$\overline{F}_2$</div></foreignObject>
+  <circle cx="250" cy="424" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="240" y1="424" x2="260" y2="424" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="250" y1="414" x2="250" y2="434" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="274" y1="424" x2="418" y2="424" stroke="#2b8a3e" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M439,424 L417,434 L417,414 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="453" y="409.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{F}$</div></foreignObject>
+</svg>
 
 ```pysahdy
 Three charges lie on one line. Two equal charges of the same sign, each at the same distance, act on the middle charge. What is the net force?

@@ -140,7 +140,7 @@ P_\alpha &= \frac{3.5\ \text{MeV}}{17.6\ \text{MeV}} \cdot 500\ \text{MW} \\
 
 "$Q = 10$ means that ITER gives ten times more electricity than it uses." $Q$ compares two powers *in the plasma*: the fusion power and the heating that reaches the plasma. ITER produces no electricity at all, and the whole plant draws far more from the grid than the $50\ \text{MW}$ that reaches the plasma.
 
-A second mistake is "the plasma is $150$ million degrees, so the machine must be extremely hot everywhere". The plasma is hundreds of thousands of times less dense than air, and the magnetic field holds it away from the walls. A few metres away, the magnets are at about $4\ \text{K}$.
+A second mistake is "the plasma is $150$ million degrees, so the machine must be extremely hot everywhere". The plasma has hundreds of thousands of times fewer particles per cubic metre than air, and the magnetic field holds it away from the walls. A few metres away, the magnets are at about $4\ \text{K}$.
 
 ## Summary
 

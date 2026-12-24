@@ -82,7 +82,7 @@ $$. Salaman energia on suuri, mutta se vapautuu hetkessä; samaan energiaan tarv
 **Muunnokset:** Ei tarvita: kaikki energiat on annettu kilojouleina.
 **Sijoitus:** $E_\text{lämpö} = (6{,}0\,\text{kJ} - 1{,}5\,\text{kJ}) + 1{,}5\,\text{kJ} = 4{,}5\,\text{kJ} + 1{,}5\,\text{kJ} = 6{,}0\,\text{kJ}$
 **Vastaus:** $6{,}0\,\text{kJ}$, kaksi merkitsevää numeroa kuten annetussa sähköenergiassa.
-**Järkevyys:** Koko sähköenergia päätyy lopulta lämpöenergiaksi, kuten ketjun lopussa aina, kun mitään ei varastoida. Valo ei säily mihinkään vaan lämmittää pintoja.
+**Järkevyys:** Koko sähköenergia päätyy lopulta lämpöenergiaksi, kuten ketjun lopussa aina, kun mitään ei varastoida. Valo ei jää valoksi, vaan se lämmittää pintoja.
 
 ## fy2-2-L2-04
 **Annettu:** TNT-tonni $E_\text{TNT} = 4{,}2\,\text{GJ}$ ja suklaalevy ($200\,\text{g}$) $E_\text{suklaa} = 4{,}4\,\text{MJ}$
@@ -164,7 +164,7 @@ $$ litraa, joten kymmenisen miljoonaa litraa on oikea suuruusluokka. Litrat jä�
 **Mallivastaus:** Oikea vastaus on $1000\,\text{kJ}$. Arvo $1000\,\text{J}$ on vain $1\,\text{kJ}$, arvo $1\,000\,000\,\text{kJ}$ on $1\,\text{GJ}$ ja arvo $1000\,\text{GJ}$ on miljoona kertaa liian suuri.
 **Järkevyys:** Megajoule on suurempi yksikkö kuin kilojoule, joten sama energia on kilojouleina suurempi luku. Tarkistus: $$
 \begin{aligned}
-&1000\,\text{kJ} \cdot 1000 \\
+&1000 \cdot 1000\,\text{J} \\
 &= 1\,000\,000\,\text{J}
 \end{aligned}
 $$.

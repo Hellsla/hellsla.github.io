@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7cbc01dd977a99b2
+CONTENT-HASH: a223395c3b028495
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Scope of this round: the diff only (solutions.md:244, L3-04 c, $5{,}8\,\%$ changed to $5{,}7\,\%$) and the figure approvals.
-- L3-04 c recomputed with my own film formula ($r_1 = -0{,}190$, $r_2 = +0{,}050$, all reflections in the film included): the maximum at $529{,}2\,\text{nm}$, $d = 450\,\text{nm}$ is $5{,}67\,\%$, so $5{,}7\,\%$ is right. The old $5{,}8\,\%$ is the two-beam estimate $(0{,}190 + 0{,}050)^2 = 5{,}77\,\%$.
-- The same model gives $2{,}01\,\%$ for $d \to 0$, equal to bare water, so $2{,}0\,\%$ in the same sentence is right and both numbers now come from one model.
-- The text around it still agrees: the ratio $5{,}67 : 2{,}01 = 2{,}8$ is "lähes kolminkertaisesti", and the amplitudes $0{,}19$ and $0{,}05$ are right.
-- The value $5{,}8\,\%$ is not left anywhere in exercises.json, solutions.md or answers.py.
-- L3-04 b is untouched and right: $2nd' = 2\lambda$ gives $360\,\text{nm}$; answers.py runs and gives the same.
-- Figures pick-both, pick-low, pick-up, pick-none (code read, not the captures): for air–film–air only the upper reflection inverts, so exactly one option (pick-up) is correct; the descriptions give no verdict.
-- The earlier Polish item (L3-05, the unnamed $n$ of air) is settled: the principle states $n = 1{,}00$ (solutions.md:252).
-- The hash was the same at the start and the end.
+- Scope: the delta only (L3-02 task, answer and solution; tolerances and ranges of L2-05 and L3-05; the ilmakiila figure; answers.py).
+- L3-02 recomputed: 0.957^8 = 70.36 %; losses added 65.6 %; coated 0.987^8 = 90.06 %; difference 19.7 percentage points, ratio 1.28. The product model and its assumptions (no absorption, reflected light lost) are stated in the task.
+- 4.3 % per surface agrees with n = 1.52 (4.26 %) and with the lesson's brief.
+- L2-05: tolerance 0.045 accepts 1.256-1.374, L3-05: 11.86-12.98 µm; the "good answer" ranges lie inside, and so do the rounded 1.3 and 12.
+- Figure ilmakiila drawn and looked at: rays 1 and 2 leave the upper and lower surface of the air layer, D and L as in the task; no inversion and no value given away.
+- answers.py runs; every key agrees with exercises.json.
+- Hash the same at the start and the end.

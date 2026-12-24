@@ -5,13 +5,14 @@
                                                        DIR gets the shared files a deck needs when it does not have them
   python scripts/oppituntikalvot.py fy5-3 --write DIR  one chapter
 
-Source: content/<lang>/<COURSE>/<id>/kalvot.json (the only hand-written file; structure in
+Source: content/<lang>/<COURSE>/<id>/kalvot.json, for a FY9 unit content/<lang>/units/<id>/kalvot.json (the only hand-written file; the English
+figure words are kalvot_figures.json beside it; structure in
 docs/briefs/oppituntikalvot-2026-12-23.md). Figures: "fy5-3/tangent" is the chapter's own figure (lessons/<COURSE>/<id>/
 figures.py, the same as on the page); "kalvo/x" is a figure of lessons/<COURSE>/<id>/kalvot_figures.py. A number that the
 page computes is written {n:<key>:<significant figures>} and comes from lesson-answers.py, answers.py or the source's own
 "calc" (name: expression), never typed. The engine is assets/shared/esitykset/kalvot.js (the presentations' own);
 the decks are not in the presentations' catalogue, have no link on the site and carry noindex."""
-import ast, html, importlib.util, json, math, os, pathlib, re, shutil, subprocess, sys
+import ast, contextlib, html, importlib.util, json, math, os, pathlib, re, shutil, subprocess, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = pathlib.Path(os.environ.get("FYSIIKKALABRA_ROOT") or HERE.parent)   # the same root as courses.py: a temporary root has its own lessons
@@ -21,13 +22,31 @@ import courses, figlib, i18n
 SRC = "kalvot.json"
 ASSETS = ROOT / "assets/shared/oppituntikalvot"
 OUT_DIR = "kalvot"
-# the boxes: (class, name, pen). Each has its own colour, border and icon, so they differ without colour too.
+# the boxes: (class, name by language, pen). Each has its own colour, border and icon, so they differ without colour too.
 # The third value is the pencil's default (teacher 2026-12-23: not on every slide, one worked example's solution only):
 # a slide's own "pen": true|false decides. "teoria" is a note that is not copied.
-KINDS = {"title": ("", "", False), "kokeile": ("kokeile", "Kokeile", False), "ennusta": ("ennusta", "Ennusta", False), "pohdi": ("ennusta", "Pohdi", False),
-         "muistiinpano": ("muisti", "Muistiinpano", True), "teoria": ("muisti", "Teoria", False), "tilanne": ("tilanne", "Tilanne", False), "esimerkki": ("esim", "Esimerkki", False),
-         "ratkaisu": ("ratk", "Ratkaisu", False)}
-PEN_NAME = "Kirjoita vihkoon"
+def _k(cls, fi, en, pen=False): return (cls, {"fi": fi, "en": en}, pen)
+KINDS = {"title": _k("", "", ""), "kokeile": _k("kokeile", "Kokeile", "Try it"), "ennusta": _k("ennusta", "Ennusta", "Predict"), "pohdi": _k("ennusta", "Pohdi", "Think"),
+         "muistiinpano": _k("muisti", "Muistiinpano", "Notes", True), "teoria": _k("muisti", "Teoria", "Theory"), "tilanne": _k("tilanne", "Tilanne", "Situation"),
+         "esimerkki": _k("esim", "Esimerkki", "Example"), "ratkaisu": _k("ratk", "Ratkaisu", "Solution")}
+# the template's own words (teacher 2026-12-23, B 810: the slides in English too); a deck's "box" and texts are its own
+WORDS = {"fi": {"pen": "Kirjoita vihkoon", "answer": "Vastaus", "sim": "Simulaatio", "sim_lower": "simulaatio", "decks": "oppituntikalvot", "index": "Oppituntikalvot",
+                "noscript": "Simulaatiot ja kaavat vaativat JavaScriptin."},
+         "en": {"pen": "Write it down", "answer": "Answer", "sim": "Simulation", "sim_lower": "simulation", "decks": "lesson slides", "index": "Lesson slides",
+                "noscript": "The simulations and formulas need JavaScript."}}
+LANGS = tuple(WORDS)
+NOW = {"lang": "fi"}                     # the language of the deck being written
+
+
+def W(key): return WORDS[NOW["lang"]][key]
+
+
+def suffix(lang): return "" if lang == i18n.SOURCE else f"-{lang}"
+
+
+def is_unit(folder): return folder.parent.name == "units"
+
+
 ICONS = {
     # the pen: a tilted fountain pen with its nib, drawn here (no emoji)
     "pen": '<g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g>',
@@ -49,6 +68,15 @@ def module_of(path):
     spec = importlib.util.spec_from_file_location(path.stem.replace("-", "_") + "_" + path.parent.name.replace("-", "_"), path)
     mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
     return mod
+
+
+@contextlib.contextmanager
+def frozen():
+    """A unit's figures.py sets Finnish when it is imported; while a deck is drawn its language stays."""
+    real = figlib.set_language
+    figlib.set_language = lambda *a, **k: None
+    try: yield
+    finally: figlib.set_language = real
 
 
 def computed(folder, calc):
@@ -96,15 +124,17 @@ class Figures:
     """The chapter's own figures (figures.py) and the deck's (kalvot_figures.py), by "<id>/<name>" or "kalvo/<name>"."""
     def __init__(self, folder, lang):
         self.T = i18n.T(lang)
-        self.text = (folder / "lesson.md").read_text(encoding="utf-8") if (folder / "lesson.md").is_file() else ""
+        md_file = folder / ("unit.md" if is_unit(folder) else "lesson.md")
+        self.text = md_file.read_text(encoding="utf-8") if md_file.is_file() else ""
         code = courses.code_dir(folder)
-        self.sets = {folder.name: module_of(code / "figures.py").FIGURES if (code / "figures.py").is_file() else {},
-                     "kalvo": module_of(code / "kalvot_figures.py").FIGURES if (code / "kalvot_figures.py").is_file() else {}}
+        with frozen():
+            self.sets = {folder.name: module_of(code / "figures.py").FIGURES if (code / "figures.py").is_file() else {},
+                         "kalvo": module_of(code / "kalvot_figures.py").FIGURES if (code / "kalvot_figures.py").is_file() else {}}
 
     def __call__(self, ref, steps=None):
         own, name = ref.split("/", 1)
         if own not in self.sets or name not in self.sets[own]: raise ValueError(f"no figure {ref!r}")
-        svg = self.sets[own][name]()
+        with frozen(): svg = self.sets[own][name]()
         # a figure may stand on several slides: its ids are its own each time, or the copy on a hidden slide takes the
         # clip paths and arrow heads away from the one in sight
         self.n = getattr(self, "n", 0) + 1
@@ -174,7 +204,7 @@ def block(b, figs, in_list=False):
     if "p" in b: return f"<p{at}>{md(b['p'])}</p>"
     if "h" in b: return f'<p{add("h")}>{md(b["h"])}</p>'
     if "math" in b: return f'<div{add("math key" if b.get("main") else "math")}>$${html.escape(b["math"], quote=False)}$$</div>'
-    if "answer" in b: return f'<div{add("ans")}><span class="ans-l">Vastaus</span> <span class="ul2">{md(b["answer"])}</span></div>'
+    if "answer" in b: return f'<div{add("ans")}><span class="ans-l">{W("answer")}</span> <span class="ul2">{md(b["answer"])}</span></div>'
     if "symbols" in b: return f'<dl{add("sym long" if any(len(v) > 26 for _, v in b["symbols"]) else "sym")}>' + "".join(f"<div><dt>{md(k)}</dt><dd>{md(v.replace(" (", chr(160) + "("))}</dd></div>" for k, v in b["symbols"]) + "</dl>"
     if "list" in b: return f"<ul>" + "".join(f"<li{f_attr({'f': b.get('f', True)})}>{md(x)}</li>" for x in b["list"]) + "</ul>"
     if "fig" in b: return f'<figure{add("fig")}>{cropped(figs(b["fig"]), b)}</figure>'
@@ -209,24 +239,27 @@ def stack(blocks, figs):
 def slide(n, s, figs, deck):
     kind = s["type"]
     if kind not in KINDS: raise ValueError(f"slide {n}: unknown type {kind!r}")
-    cls, name, pen = KINDS[kind]
+    cls, names, pen = KINDS[kind]
+    name = names[NOW["lang"]]
     sid = s.get("id") or f"k{n}"
     pen = s.get("pen", pen)
     name = s.get("box", name)
     if kind in ("esimerkki", "ratkaisu") and sum(x["type"] == "esimerkki" for x in deck["slides"]) == 1:
         name = re.sub(r"\s*\d+$", "", name)
     notes = f'<aside class="notes"><p>{md(s["notes"])}</p></aside>' if s.get("notes") else ""
-    pen_svg = f'<span class="pen">{icon("pen", PEN_NAME)}</span>' if pen else ""
+    pen_svg = f'<span class="pen">{icon("pen", W("pen"))}</span>' if pen else ""
     if kind == "title":
         keys = "".join(f"<li>{md(k)}</li>" for k in s["keys"])
         return (f'<section class="slide dark k-title" id="{sid}"><div class="title-grid"><div><p class="eyebrow">{md(s["eyebrow"])}</p>'
-                f'<h1>{md(deck["title"])}</h1><ul class="keys">{keys}</ul><p class="penline">{icon("pen", PEN_NAME)}<span>= {PEN_NAME.lower()}</span></p></div>'
+                f'<h1>{md(deck["title"])}</h1><ul class="keys">{keys}</ul><p class="penline">{icon("pen", W("pen"))}<span>= {W("pen").lower()}</span></p></div>'
                 f'<figure class="fig">{sized(cropped(figs(s["fig"]), s))}</figure></div>{notes}</section>')
     if kind == "kokeile":
-        head = (f'<header class="kh"><span class="badge">{icon("kokeile")}{html.escape(name)}</span>' + (f"<h2>{md(s['title'])}</h2>" if s.get("title") else f'<h2 class="vh">Simulaatio</h2>') + "</header>")
-        src = f'{deck["id"]}-sim.html'
+        head = (f'<header class="kh"><span class="badge">{icon("kokeile")}{html.escape(name)}</span>' + (f"<h2>{md(s['title'])}</h2>" if s.get("title") else f'<h2 class="vh">{W("sim")}</h2>') + "</header>")
+        src = sim_name(deck, s, NOW["lang"])
+        # "start": the state the title and the notes speak of, by the controls' labels; simu.js sets it (106.2)
+        start = f' data-start="{html.escape(json.dumps(s["start"], ensure_ascii=False))}"' if s.get("start") else ""
         return (f'<section class="slide k-kokeile{"" if s.get("title") else " bare"}" id="{sid}">{head}<div class="simbox">'
-                f'<figure class="poster-fig">{figs(s["poster"])}</figure><iframe data-src="{src}" title="{html.escape(s.get("title") or "Simulaatio")}"></iframe></div>{notes}</section>')
+                f'<figure class="poster-fig">{figs(s["poster"])}</figure><iframe data-src="{src}"{start} title="{html.escape(s.get("title") or W("sim"))}"></iframe></div>{notes}</section>')
     left = stack(s.get("left", []), figs)
     right = stack(s.get("right", []), figs)
     cols = f'<div class="cols {s.get("cols", "")}"><div class="stack">{left}</div>' + (f'<div class="stack side">{right}</div>' if right else "") + "</div>"
@@ -238,15 +271,32 @@ def slide(n, s, figs, deck):
 
 KATEX_CONFIG = r"""<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
 renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
-trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+trust:function(c){return c.command==='\\htmlClass';}});
 document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>"""
 
 
+def sim_name(deck, s, lang):
+    """The simulation page of a kokeile slide; a slide's "sim": "fy4-3" names the chapter it comes from (a FY9 unit has
+    none of its own)."""
+    other = f'-{s["sim"]}' if s.get("sim") else ""
+    return f'{deck["id"]}{suffix(lang)}-sim{other}.html'
+
+
+def sim_folder(folder, s, lang):
+    if not s.get("sim"):
+        if is_unit(folder): raise ValueError(f'{folder.name}: a unit\'s kokeile slide names the chapter of its simulation ("sim": "fy4-3")')
+        return folder
+    found = sorted((ROOT / "content" / lang).glob(f'*/{s["sim"]}/meta.json'))
+    if not found: raise ValueError(f'{folder.name}: no chapter {s["sim"]!r} in {lang}')
+    return found[0].parent
+
+
 def deck_html(deck, figs, lang):
+    NOW["lang"] = lang
     slides = "\n".join(slide(n, s, figs, deck) for n, s in enumerate(deck["slides"], 1))
-    title = f'{deck["title"]} (oppituntikalvot)'
+    title = plain(f'{deck["title"]} ({W("decks")})')
     return f"""<!doctype html>
-<html lang="{lang}" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="{lang}" data-kalvot="notes window"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
 <title>Ruukkilabra | {html.escape(title)}</title>
 <link rel="icon" href="../brand/ruukkilabra-32.png">
@@ -258,7 +308,7 @@ def deck_html(deck, figs, lang):
 <div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
 {slides}
 </main></div></div>
-<noscript><p>Simulaatiot ja kaavat vaativat JavaScriptin.</p></noscript>
+<noscript><p>{W("noscript")}</p></noscript>
 <script src="../vendor/katex/katex.min.js"></script>
 <script src="../vendor/katex/contrib/auto-render.min.js"></script>
 {KATEX_CONFIG}
@@ -279,7 +329,7 @@ def sim_page(deck, folder, meta, lang):
     css = f'<link rel="stylesheet" href="../{pub}/sim.css">' if kind != "lesson" and (src / "sim.css").is_file() else ""
     return f"""<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Ruukkilabra | {html.escape(deck["title"])}: simulaatio</title>
+<title>Ruukkilabra | {html.escape(plain(deck["title"]))}: {WORDS[lang]["sim_lower"]}</title>
 <link rel="stylesheet" href="../vendor/katex/katex.min.css"><link rel="stylesheet" href="../site.css">{css}<link rel="stylesheet" href="simu.css">
 </head><body class="simpage">
 <script id="fl-strings" type="application/json">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>
@@ -292,6 +342,7 @@ def sim_page(deck, folder, meta, lang):
 
 
 def sources(lesson=None, lang=i18n.SOURCE):
+    """Every deck's source of a language: the chapters' (content/<lang>/<COURSE>/<id>/) and the FY9 units' (content/<lang>/units/<id>/)."""
     base = ROOT / "content" / lang
     found = sorted(base.glob(f"*/*/{SRC}"))
     return [p for p in found if lesson in (None, p.parent.name)]
@@ -307,31 +358,93 @@ def load(path, lang):
     return folder, deck
 
 
-def render(path, lang=i18n.SOURCE):
-    """{file name: text} of one deck."""
-    folder, deck = load(path, lang)
-    meta = courses.meta_of(folder)
-    figlib.set_language(json.loads((folder / "figures.json").read_text()) if (folder / "figures.json").is_file() else {}, i18n.T(lang)("format.decimal"))
-    figs = Figures(folder, lang)
-    out = {f"{folder.name}.html": deck_html(deck, figs, lang)}
-    if any(s["type"] == "kokeile" for s in deck["slides"]): out[f"{folder.name}-sim.html"] = sim_page(deck, folder, meta, lang)
+def words_of(folder):
+    """The figure words of another language: the page's figures.json, and the slides' own kalvot_figures.json over it."""
+    out = {}
+    for name in ("figures.json", "kalvot_figures.json"):
+        if (folder / name).is_file(): out.update(json.loads((folder / name).read_text(encoding="utf-8")))
     return out
 
 
-def index_html(decks, lang):
-    """The teacher's own list of the decks, by course and chapter. No page links it (work queue 87.20, B 748)."""
+def render(path, lang=i18n.SOURCE, missing=None):
+    """{file name: text} of one deck. missing: a list that gets the figure words without a translation."""
+    folder, deck = load(path, lang)
+    figlib.set_language(words_of(folder), i18n.T(lang)("format.decimal"))
+    try:
+        figs = Figures(folder, lang)
+        out = {f"{folder.name}{suffix(lang)}.html": deck_html(deck, figs, lang)}
+        if missing is not None: missing.extend(figlib.MISSING)
+        for s in deck["slides"]:
+            if s["type"] != "kokeile": continue
+            src = sim_folder(folder, s, lang)
+            out[sim_name(deck, s, lang)] = sim_page(deck, src, courses.meta_of(src), lang)
+    finally:
+        figlib.set_language({}, ",")
+    return out
+
+
+def plain(text):
+    """A title without maths markup, for a place that typesets none (the list, a browser tab): "$G = mg$" -> "G = mg"."""
+    def maths(m):
+        t = re.sub(r"\\(?:text|mathrm|mathbf)\{([^{}]*)\}|\\overline\{([^{}]*)\}", lambda x: x[1] or x[2], m[1])
+        for old, new in (("{,}", ","), ("\\,", " "), ("\\cdot", "·"), ("\\Delta", "Δ"), ("\\lambda", "λ"), ("\\mu", "μ"), ("\\Sigma", "Σ"), ("\\%", "%"), ("^2", "²"), ("^3", "³")):
+            t = t.replace(old, new)
+        return re.sub(r"\\([A-Za-z]+)", r"\1", t).replace("{", "").replace("}", "").replace("_", "")
+    return re.sub(r"\$([^$]*)\$", maths, text)
+
+
+INDEX_STYLE = """
+.kl-bar{height:.55rem;background:linear-gradient(90deg,#1a4b2e 0 58%,#44af4d 58% 72%,#b5d92d 72% 83%,#ffc914 83% 92%,#d76a10 92%)}
+body{margin:0}
+main{max-width:76rem;margin:0 auto;padding:1rem clamp(.75rem,3vw,2rem) 3rem}
+h1{margin:.4rem 0 .2rem}
+.kl-nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.35rem;padding:.5rem 0}
+.kl-nav a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 .7rem;border:1px solid var(--line);border-radius:.5rem;background:var(--surface);text-decoration:none;font-weight:700}
+section{scroll-margin-top:7.5rem}
+h2{margin:1.6rem 0 .6rem;font-size:1.35rem}
+.kl-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr));gap:.5rem;max-width:none}
+.kl-list li{display:flex;align-items:stretch;gap:.5rem;margin:0;padding:.15rem .6rem;border:1px solid var(--line);border-radius:.6rem;background:var(--surface);line-height:1.3}
+.kl-list a{display:flex;align-items:center;min-height:44px;text-decoration:none}
+.kl-list a:hover,.kl-list a:focus-visible{text-decoration:underline}
+.kl-name{flex:1;gap:.6rem;min-width:0;padding:.3rem 0;overflow-wrap:break-word;hyphens:manual}
+.kl-n{flex:none;min-width:2rem;font-weight:800;color:var(--hot-text,var(--accent));font-variant-numeric:tabular-nums}
+.kl-lang{flex:none;justify-content:center;min-width:44px;font-size:.85rem}
+"""
+
+
+def index_html(decks):
+    """The teacher's own list of the decks, by course and chapter, each in the languages it has: a sticky row of courses
+    and the chapters as compact rows, several columns on a wide screen. No page links it (work queue 87.20, B 748).
+    decks: [(folder, deck, lang)]."""
     by = {}
-    for folder, deck in decks:
-        code = courses.course_of(folder.name)
-        by.setdefault(code, []).append((int(folder.name.rsplit("-", 1)[1]), deck["title"], folder.name))
-    body = "".join(f"<h2>{code}</h2><ul>" + "".join(f'<li><a href="{lid}.html">{n}. {html.escape(t)}</a></li>' for n, t, lid in sorted(by[code])) + "</ul>"
-                   for code in sorted(by, key=lambda c: int(c[2:])))
+    for folder, deck, lang in decks:
+        if is_unit(folder):
+            u = json.loads((folder / "unit.json").read_text(encoding="utf-8"))
+            code, key, label = u["course"], (u["chapter"], u.get("order", 0)), f'{u["chapter"]}.{u.get("order", 1)}'
+        else:
+            code = courses.course_of(folder.name); n = int(folder.name.rsplit("-", 1)[1]); key, label = (n, 0), str(n)
+        by.setdefault(code, {}).setdefault((key, label, folder.name), {})[lang] = plain(deck["title"])
+    order = sorted(by, key=lambda c: int(c[2:]))
+    names = {"fi": "Suomi", "en": "English"}
+
+    def item(label, lid, titles):
+        first = next(l for l in names if l in titles)
+        href = lambda l: f"{lid}{suffix(l)}.html"
+        links = "".join(f'<a class="kl-lang" href="{href(l)}" lang="{l}">{names[l]}</a>' for l in names if l in titles) if len(titles) > 1 else ""
+        return f'<li><a class="kl-name" href="{href(first)}"><span class="kl-n">{label}</span><span>{html.escape(titles[first])}</span></a>{links}</li>'
+
+    def head(code):
+        title = courses.curriculum().get(code, {}).get("title", "")
+        return f"{code} · {html.escape(title)}" if title else code
+
+    nav = "".join(f'<a href="#{c}">{c}</a>' for c in order)
+    body = "".join(f'<section id="{c}"><h2>{head(c)}</h2><ul class="kl-list">' + "".join(item(label, lid, t) for (_, label, lid), t in sorted(by[c].items())) + "</ul></section>" for c in order)
     return f"""<!doctype html>
-<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>Ruukkilabra | Oppituntikalvot</title>
 <link rel="icon" href="../brand/ruukkilabra-32.png"><link rel="stylesheet" href="../site.css">
-<style>main{{max-width:38rem;margin:0 auto;padding:1.5rem 1rem}}li a{{display:inline-block;padding:.55rem 0}}</style>
-</head><body><main><h1>Oppituntikalvot</h1>{body}</main></body></html>
+<style>{INDEX_STYLE}</style>
+</head><body><div class="kl-bar" aria-hidden="true"></div><main><h1>Oppituntikalvot</h1><nav class="kl-nav" aria-label="Kurssit">{nav}</nav>{body}</main></body></html>
 """
 
 
@@ -339,27 +452,33 @@ def pics_of(text):
     return sorted(set(re.findall(r'(?:src|href)="\.\./((?:pics|shared/pics)/[^"]+)"', text)))
 
 
-def write(out, lesson=None, lang=i18n.SOURCE):
-    """Write the decks into out/kalvot/ and copy the files they need when out does not have them (a build already does)."""
+def write(out, lesson=None, lang=None):
+    """Write the decks into out/kalvot/ and copy the files they need when out does not have them (a build already does).
+    lang: one language; None: every language that has a source."""
     out = pathlib.Path(out); dest = out / OUT_DIR
-    paths = sources(lesson, lang)
-    if not paths: return []
+    todo = [(p, l) for l in ([lang] if lang else LANGS) for p in sources(lesson, l)]
+    if not todo: return []
+    if not ASSETS.is_dir():                                        # a test's copy of the tree without the slides' own files
+        print(f"WARNING no lesson slides: {ASSETS} is missing", file=sys.stderr); return []
     dest.mkdir(parents=True, exist_ok=True)
     for f in ("oppitunti.css", "simu.css", "simu.js", "nimiot.js"): shutil.copy(ASSETS / f, dest / f)
     made, decks = [], []
-    for p in paths:
-        folder, deck = load(p, lang)
-        decks.append((folder, deck))
-        for name, text in render(p, lang).items():
+    for p, l in todo:
+        folder, deck = load(p, l)
+        decks.append((folder, deck, l))
+        for name, text in render(p, l).items():
             (dest / name).write_text(text, encoding="utf-8"); made.append(f"{OUT_DIR}/{name}")
             for ref in pics_of(text):
                 (out / ref).parent.mkdir(parents=True, exist_ok=True); shutil.copy(courses.pic_source(ref), out / ref)
-        kind, src, pub = courses.sim_dir(folder, courses.meta_of(folder)) or (None, None, None)
-        if kind == "lesson":
-            if not (out / f"{folder.name}-sim.js").is_file(): shutil.copy(courses.lesson_file(folder, "sim.js"), out / f"{folder.name}-sim.js")
-        elif src and not (out / pub / "sim.js").is_file(): shutil.copytree(src, out / pub, dirs_exist_ok=True)
+        for s in deck["slides"]:
+            if s["type"] != "kokeile": continue
+            src_lesson = sim_folder(folder, s, l)
+            kind, src, pub = courses.sim_dir(src_lesson, courses.meta_of(src_lesson)) or (None, None, None)
+            if kind == "lesson":
+                if not (out / f"{src_lesson.name}-sim.js").is_file(): shutil.copy(courses.lesson_file(src_lesson, "sim.js"), out / f"{src_lesson.name}-sim.js")
+            elif src and not (out / pub / "sim.js").is_file(): shutil.copytree(src, out / pub, dirs_exist_ok=True)
     if not lesson:
-        (dest / "index.html").write_text(index_html(decks, lang), encoding="utf-8"); made.append(f"{OUT_DIR}/index.html")
+        (dest / "index.html").write_text(index_html(decks), encoding="utf-8"); made.append(f"{OUT_DIR}/index.html")
     for src, rel in ((ROOT / "templates/vendor", "vendor"), (ROOT / "assets/shared/brand", "brand")):
         if not (out / rel).is_dir(): shutil.copytree(src, out / rel, ignore=shutil.ignore_patterns("supertonic3-v1", "ort", "digabi"))
     for src, rel in ((ROOT / "templates/site.css", "site.css"), (ROOT / "templates/sim-embed.js", "sim-embed.js"),
@@ -376,9 +495,10 @@ def main():
     if out:
         for name in write(out, lesson): print("wrote", name)
         return
-    for p in sources(lesson):
-        files = render(p)
-        print(p.relative_to(ROOT).as_posix(), "->", ", ".join(files))
+    for lang in LANGS:
+        for p in sources(lesson, lang):
+            files = render(p, lang)
+            print(p.relative_to(ROOT).as_posix(), "->", ", ".join(files))
 
 
 if __name__ == "__main__":

@@ -111,6 +111,7 @@ def set_answer_unit(t): t["varianttia"][1]["vastaus"]["yksikko"] = "m"
 def set_test_wrong(t): t["testit"][4]["vastaus"] = "0.0250"          # 25.0 cm^2 is 0.00250 m^2, not 0.0250
 def set_error_collides(t): t["varianttia"][1]["virheet"][2]["kaava"] = "A / 10000"   # the right value, called a mistake
 def set_error_twice(t): t["varianttia"][0]["virheet"][2]["kaava"] = "v"             # two feedback texts on one value
+def set_errors_near(t): t["varianttia"][0]["virheet"][2]["kaava"] = "v * 3.6 * 1.015"     # within 2 % of "kerrottu": the page would accept either for both
 def set_few_tests(t): t["testit"] = t["testit"][:3] + t["testit"][4:]
 def set_unknown_variable(t): t["varianttia"][0]["vastaus"]["kaava"] = "w"
 def set_unknown_unit(t): t["varianttia"][0]["muuttujat"]["v"]["yksikko"] = "km/xyz"
@@ -121,6 +122,7 @@ for name, fn in (("wrong dimension (answer in m, formula in m^2)", set_answer_un
                  ("a hand-calculated test that disagrees with the generator", set_test_wrong),
                  ("a wrong value that equals the right answer", set_error_collides),
                  ("two wrong values on one number", set_error_twice),
+                 ("two wrong values within 2 % of each other", set_errors_near),
                  ("fewer than four hand-calculated tests for a variant", set_few_tests),
                  ("a formula with an unknown name", set_unknown_variable),
                  ("an unknown unit", set_unknown_unit),

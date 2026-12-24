@@ -168,7 +168,7 @@ At the time $2.0\,\text{h}$ it gives $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Asked:** the decay constant $\lambda$ in the unit $10^{-6}\,\tfrac{1}{\text{s}}$
 
-**Principle:** At the half-life $e^{-\lambda T_{1/2}} = \tfrac{1}{2}$, because half of the nuclei have decayed. The decay constant is wanted in seconds, so the half-life is first converted to seconds.
+**Principle:** At the half-life $e^{-\lambda T_{1/2}} = \tfrac{1}{2}$, because half of the nuclei have decayed. The decay constant is wanted in the unit $\tfrac{1}{\text{s}}$, so the half-life is first converted to seconds.
 
 **Formula:** $$\begin{aligned} N &= N_0 e^{-\lambda t} \\ \tfrac{N_0}{2} &= N_0 e^{-\lambda T_{1/2}} \\ \lambda T_{1/2} &= \ln 2 \\ \lambda &= \dfrac{\ln 2}{T_{1/2}} \end{aligned}$$
 
@@ -375,7 +375,7 @@ That is why after an accident iodine is a big problem for the first weeks, caesi
 
 **Asked:** a) the half-life of the longer-lived nuclide in days, b) its initial activity and the share of the shorter-lived nuclide at the start, c) the check of $6.0\,\text{h}$
 
-**Principle:** Each nuclide follows its own decay law, and the total activity is their sum. The activity of the shorter-lived one has dropped almost to zero in the last measurements: at $96\,\text{h}$ there have passed $\tfrac{96}{6.0} = 16$ half-lives, and $\left(\tfrac{1}{2}\right)^{16} \approx 1.5 \cdot 10^{-5}$. So the late points describe only the longer-lived nuclide.
+**Principle:** Each nuclide follows its own decay law, and the total activity is their sum. The activity of the shorter-lived one has dropped almost to zero in the last measurements: by $96\,\text{h}$, $\tfrac{96}{6.0} = 16$ half-lives have passed, and $\left(\tfrac{1}{2}\right)^{16} \approx 1.5 \cdot 10^{-5}$. So the late points describe only the longer-lived nuclide.
 
 **Formula:** $$\begin{aligned} A_2(t_1) &= A_2(0) \left(\tfrac{1}{2}\right)^{t_1/T_2} \\ A_2(t_2) &= A_2(0) \left(\tfrac{1}{2}\right)^{t_2/T_2} \\ \dfrac{A_2(t_2)}{A_2(t_1)} &= \left(\tfrac{1}{2}\right)^{(t_2 - t_1)/T_2} \\ \ln \dfrac{A_2(t_1)}{A_2(t_2)} &= \dfrac{t_2 - t_1}{T_2} \ln 2 \\ T_2 &= \dfrac{(t_2 - t_1) \ln 2}{\ln \left(A_2(t_1) / A_2(t_2)\right)} \end{aligned}$$
 
@@ -405,7 +405,7 @@ $$. The initial activity $800\,\text{MBq}$ has halved twice ($12\,\text{h} = 2 \
 
 **Answer:** about $2.7\,\text{d}$.
 
-**Reasonableness:** The result $2.68\,\text{d} = 64.4\,\text{h}$ is much longer than $6.0\,\text{h}$, as the task requires. With a third pair of points the result stays almost the same: $A(120\,\text{h}) = 55.9\,\text{MBq}$ and $A(168\,\text{h}) = 32.8\,\text{MBq}$ give $T_2 = \tfrac{48\,\text{h} \cdot 0.69315}{\ln 1.704} = 62.4\,\text{h} \approx 2.6\,\text{d}$, which is close to the result, considering the random variation of the measurement points.
+**Reasonableness:** The result $2.68\,\text{d} = 64.4\,\text{h}$ is much longer than $6.0\,\text{h}$, as the task requires. With a second pair of points the result stays almost the same: $A(120\,\text{h}) = 55.9\,\text{MBq}$ and $A(168\,\text{h}) = 32.8\,\text{MBq}$ give $T_2 = \tfrac{48\,\text{h} \cdot 0.69315}{\ln 1.704} = 62.4\,\text{h} \approx 2.6\,\text{d}$, which is close to the result, considering the random variation of the measurement points.
 
 ## fy8-9-L3-05
 **Given:** iodine-131 activity of the body in the table ($400\,\text{MBq} \to 65.5\,\text{MBq}$ in eight days), physical half-life $T_\text{phys} = 8.02\,\text{d}$, $\lambda_\text{eff} = \lambda_\text{phys} + \lambda_\text{bio}$
@@ -439,7 +439,7 @@ $$. On the basis of part c), biological removal decreases the iodine-131 activit
 
 **Asked:** the half-life $T_{1/2}$ in seconds.
 
-**Principle:** Only the sample's pulses follow the decay law, so the background $B$ is subtracted first. The net count is proportional to the activity and follows $y_\text{net} = y_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$.
+**Principle:** Only the sample's pulses follow the decay law, so the background $B$ is subtracted first. The net count is proportional to the activity and follows $y_\text{net} = (y_0 - B) \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$.
 
 **Reading the graph:** The counts were read from the points at $t = 0$ and $t = 200\,\text{s}$: about $380$ and $58$. Points do not lie exactly on the curve because of random variation, so the readings are only approximate and the answer is accepted within $2\,\%$, which still separates it from the $73.7\,\text{s}$ obtained without the background subtraction.
 

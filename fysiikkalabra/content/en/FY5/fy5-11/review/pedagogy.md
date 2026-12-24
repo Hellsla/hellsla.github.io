@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 5eaaa7b1d9de5db9
+CONTENT-HASH: debc1809c9ff068f
 
 ## Blocking
-(none)
 
 ## Polish
-- The round 1 Polish items still stand and none was made worse: unused sliders and the wall caption stay visible in the slit and rope situations; ennuste-1 option 3 is a weak distractor; exit ticket question 2 repeats prediction 1; tarkistus-3 (the only Huygens check) is optional.
+- lesson.md:56 — the diffraction paragraph is about 150 words, against the limit of about 120 — start a new paragraph at "The width of the slit is denoted by $b$."
+- lesson.md:93 — the Huygens proof of $\beta = \alpha$ is one dense block, and point $D$ is not introduced — split before "The reflected front", and write "The reflected front $CD$, where $D$ is the point at which it touches the wavelet from $A$, …".
+- inquiry.json:133 — in the rope situations the three sliders (wavelength, angle, slit width) stay visible and do nothing; only the closed How to use box says so — show only the controls the situation uses, or add to the visible lead "a slider works only in the situation that uses it".
 
 ## Checked
-- Delta only: two wording changes. The rest is as passed in round 1.
-- koe-3 intro: "strong far from the slit" states what the dashed θ lines mean. Near the slit the wave is spread over the whole opening, so the angle only makes sense at a distance. This makes the measurement clearer. The intro gives away no result, and the experiment can still refute prediction 3 (θ against slit width).
-- Ripple-tank caption: "weaker and fades towards the sides" states the model picture's limit more honestly and does not contradict the picture or the text. It also fits the "within θ the wave is strong" idea of koe-3. The alt text is unchanged and still gives the same data without the answer.
-- The two sentences agree with each other and do not disclose an answer before the student commits.
-- The wording is clear English with no wrong terms.
+- Read the whole packet (lesson, inquiry, exit ticket, sim spec). Captures: contact sheets 1 and 3 and the Investigate view at 1280 px. I drove the slit simulation at $b$ = 8, 2 and 1 cm.
+- Learning path: rests on fy5-10; wavefront, ray, end reflection, Huygens and diffraction come in order, and the harbour question is answered.
+- Three predictions are committed before evidence, and the tables can refute the wrong options; the model text states the simplifications.
+- The slit pictures show the spreading change visibly ($8.7^\circ$, $37^\circ$, $90^\circ$).
+- Feedback repairs the named misconceptions: surface versus normal, inversion at the end, transmitted amount versus spreading.
+- Worked example staged in seven steps; the corner-reflector transfer task is a new situation and has a full solution.
+- Figures sit beside their text and are legible at 390 px.
+- Exercise set judged in exercises/review/pedagogy.md.

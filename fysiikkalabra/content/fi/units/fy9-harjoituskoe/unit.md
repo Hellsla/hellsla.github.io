@@ -307,25 +307,25 @@ Harjoituskoe noudattaa fysiikan ylioppilaskokeen yleistä rakennetta. Aikaa on k
 
 | Osa | Mihin vastaat | Pisteet |
 |---|---|---|
-| Osa I | pakollinen, $10$ lyhyttä kohtaa | $20$ p |
-| Osa II | $4$ tehtävää kahdeksasta | $4 \cdot 15$ p |
-| Osa III | $2$ aineistotehtävää kolmesta | $2 \cdot 20$ p |
+| Osa I | pakollinen, $10$ lyhyttä kohtaa | $20\,\text{p}$ |
+| Osa II | $4$ tehtävää kahdeksasta | $4 \cdot 15\,\text{p}$ |
+| Osa III | $2$ aineistotehtävää kolmesta | $2 \cdot 20\,\text{p}$ |
 
 Oikeassa kokeessa Osassa II on seitsemän tehtävää, joista valitaan neljä. Tässä harjoituskokeessa tehtäviä on kahdeksan, jotta valinnanvaraa on enemmän.
 
-Kokeen enimmäispistemäärä on $120$ p. Jos vastaat Osassa II tai III useampaan tehtävään kuin ohje sanoo, oikeassa kokeessa arvioitavaksi lasketaan ne vastaukset, joiden pistesumma on pienin. Harjoitusta arvioidessasi toimi samoin: laske mukaan vain niin monta vastausta kuin ohje sallii, ne joiden pistesumma on pienin. Sivu ei laske pisteitä puolestasi.
+Kokeen enimmäispistemäärä on $120\,\text{p}$. Jos vastaat Osassa II tai III useampaan tehtävään kuin ohje sanoo, oikeassa kokeessa arvioitavaksi lasketaan ne vastaukset, joiden pistesumma on pienin. Harjoitusta arvioidessasi toimi samoin: laske mukaan vain niin monta vastausta kuin ohje sallii, ne joiden pistesumma on pienin. Jos käytät koetilaa, sivu laskee pisteet yhteen, kun olet merkinnyt pisteytysohjeen kohdat. Muuten laske pisteet itse.
 
 ### Osan I pisteet
-Osan I kymmenen kohtaa ovat kukin $2$ p, yhteensä $20$ p:
+Osan I kymmenen kohtaa ovat kukin $2\,\text{p}$, yhteensä $20\,\text{p}$:
 
-- kohdat 1–4, monivalinnat: $4 \cdot 2$ p $= 8$ p;
-- kohdat 5–7, väite ja perustelu: $3 \cdot 2$ p $= 6$ p;
-- kohdat 8–10, lyhyet laskut: $3 \cdot 2$ p $= 6$ p.
+- kohdat 1–4, monivalinnat: $4 \cdot 2\,\text{p} = 8\,\text{p}$;
+- kohdat 5–7, väite ja perustelu: $3 \cdot 2\,\text{p} = 6\,\text{p}$;
+- kohdat 8–10, lyhyet laskut: $3 \cdot 2\,\text{p} = 6\,\text{p}$.
 
 Jako kymmeneen kahden pisteen kohtaan on tämän harjoituskokeen ratkaisu. Varsinaisen ylioppilaskokeen Osassa I kohtien määrä, pisteytys ja kysymysmuodot voivat olla toisenlaiset.
 
 ### Osat II ja III
-Osan II ja III tehtävät ovat sivun lopussa kohdassa Tehtävät, ja niiden otsikossa lukee, kumpaan osaan tehtävä kuuluu. Osan II tehtävät ovat $15$ p ja Osan III aineistotehtävät $20$ p. Kunkin tehtävän kohtien pisteet on merkitty kohtaan. Kirjoita jokaiseen laskuun täydellinen ratkaisu: annetut ja kysytyt suureet, periaate, kaava ratkaistuna, sijoitus yksikköineen, vastaus oikealla tarkkuudella ja järkevyystarkastelu.
+Osan II ja III tehtävät ovat sivun lopussa kohdassa Tehtävät, ja niiden otsikossa lukee, kumpaan osaan tehtävä kuuluu. Osan II tehtävät ovat $15\,\text{p}$ ja Osan III aineistotehtävät $20\,\text{p}$. Kunkin tehtävän kohtien pisteet on merkitty kohtaan. Kirjoita jokaiseen laskuun täydellinen ratkaisu: annetut ja kysytyt suureet, periaate, kaava ratkaistuna, sijoitus yksikköineen, vastaus oikealla tarkkuudella ja järkevyystarkastelu.
 
 ### Apuvälineet
 Käytä samoja apuvälineitä kuin oikeassa kokeessa: tietokoneen laskinohjelmaa, taulukkolaskentaa, kuvaajaohjelmaa ja kaavaeditoria sekä kokeen taulukoita ja kaavoja. Erillistä laskinta tai taulukkokirjaa fysiikan kokeessa ei saa käyttää. Muistiinpanot, oppikirja, internet ja tämän sivun mallivastaukset ovat kiinni koko kokeen ajan. Oikean kokeen sallitut ohjelmat ja aineistot kerrotaan ylioppilastutkintolautakunnan määräyksissä, joten tarkista ne ennen koetta.
@@ -385,13 +385,13 @@ Kirjaa kokeen aikana, kuinka kauan kukin tehtävä kesti. Itsearvioinnissa näet
 Arvioi koe vasta, kun kuusi tuntia on kulunut tai olet vastannut kaikkiin valitsemiisi tehtäviin.
 
 ### Osa I
-Sivu tarkistaa Osan I kohdat. Anna itsellesi monivalinnasta ja väitteestä $2$ p, jos ensimmäinen valintasi oli oikein, muuten $0$ p. Oikeassa kokeessa vastausta ei voi muuttaa palautteen nähtyään, joten älä vaihda valintaasi. Lyhyestä laskusta saat $2$ p, jos tulos on oikein ja ratkaisussasi on kaava, sijoitus yksikköineen ja vastaus yksikköineen, ja $1$ p, jos menetelmä on oikein mutta tulos väärin tai yksikkö puuttuu.
+Sivu tarkistaa Osan I kohdat. Anna itsellesi monivalinnasta ja väitteestä $2\,\text{p}$, jos ensimmäinen valintasi oli oikein, muuten $0\,\text{p}$. Oikeassa kokeessa vastausta ei voi muuttaa palautteen nähtyään, joten älä vaihda valintaasi. Lyhyestä laskusta saat $2\,\text{p}$, jos tulos on oikein ja ratkaisussasi on kaava, sijoitus yksikköineen ja vastaus yksikköineen, ja $1\,\text{p}$, jos menetelmä on oikein mutta tulos väärin tai yksikkö puuttuu.
 
 ### Osat II ja III
 1. Avaa tehtävän mallivastaus ja pisteytysohje vasta, kun olet merkinnyt tehtävän tehdyksi.
 2. Käy pisteytysohje läpi kohta kohdalta. Anna kriteerin pisteet vain, jos vastauksessasi on se, mitä kriteeri vaatii. Hyvä aikomus tai oikea luku ilman perustelua ei riitä.
 3. Lue kohta *Yleisiä virheitä*: jos teit jonkin niistä, tarkista, ettei se tuonut pisteitä. Kohta *Hyväksytään myös* kertoo, mitkä muut ratkaisut ovat oikein.
-4. Laske kunkin tehtävän pisteet ja koko kokeen pisteet yhteen, enintään $120$ p.
+4. Laske kunkin tehtävän pisteet ja koko kokeen pisteet yhteen, enintään $120\,\text{p}$.
 
 ### Mitä seuraavaksi
 Jokaisessa tehtävässä on luettelo luvuista, joiden taitoja se käyttää. Jos sait tehtävästä alle puolet pisteistä, kertaa nämä luvut ja tee niistä vielä yksi tehtävä. Vertaa myös ajankäyttöäsi suunnitelmaan: jos jokin osa vei paljon enemmän aikaa, harjoittele sen tehtävätyyppiä ennen oikeaa koetta.

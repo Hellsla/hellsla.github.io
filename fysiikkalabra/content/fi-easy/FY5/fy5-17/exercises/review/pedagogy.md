@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fb1a29be4e3f4801
-none
+CONTENT-HASH: 68c373928d6d4228
 
 ## Blocking
-(none)
 
 ## Polish
-- solutions.md:45 — Kaava is only "v = √(gh)" with a remark; fine for a one-step task, keep it.
-- The "Kohta a)" and "Kohta b)" paragraphs of the earthquake task are now split into shorter paragraphs; good. The a) paragraph is still long because it holds a dated example from the data page; a later edit could shorten it.
+- content/fi-easy/FY5/fy5-17/exercises/exercises.json:150 — "20 ms kuluttua" — "$20\,\text{ms}$:n kuluttua".
+- content/fi-easy/FY5/fy5-17/exercises/solutions.md:59 — sulkuhuomautus on sekava — "(Nopeudet on annettu kahden numeron tarkkuudella, joten tarkkuus riittää arvoon $170\,\text{km}$. Tässä näytetään välitulos $168\,\text{km}$.)"
 
 ## Checked
-- The diff in the packet shows the aligned rows without their line breaks; on disk each Kaava is an aligned block (25 blocks), so only the diff view is garbled.
-- The echo-depth rows start from v = s/t, s = 2d, then solve d = vt/2. This shows why the distance is doubled instead of quoting "2d = vt".
-- The seismic chain derives Δt = d(1/v_S − 1/v_P) and then d = v_P v_S Δt/(v_P − v_S); the same derivation is reused in the three-station task, followed by the circle subtraction x = (d_A² − d_B² + 120²)/240. Algebra correct.
-- The bat case: s = vt = d + (d − v_lep t), so d = (v + v_lep)t/2, correct. The fat–muscle layer and shallow-water rows (λ2/λ1 = v2/v1 = √(h2/h1)) are correct, and the symbolic form is reached before Sijoitus.
-- Sijoitus, answers and tolerances unchanged; the exercises.json change is only reflow.
+- Full packet read; levels follow the rubric.
+- Situations precede questions; the data needed are given.
+- Solutions can be followed step by step.
+- New solution figure fy5-17/pulssit (L2-03): legible at 360 px, has a description, agrees with the 260 µs interval.
+- The figure appears only in the solution.

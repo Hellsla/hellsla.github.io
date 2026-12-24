@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a8a78cd65866b1c8
+CONTENT-HASH: a4025e0b9fd2c5de
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta (Kaava steps as aligned multi-row blocks). Captures in content/fi/FY3/fy3-5/review/shots; exercise captures at 1280 px only.
-- fy3-5-open-exercises-L2-1280-3 (two-row Kaava ΔU = Q + W / Q = ΔU − W aligned, Muunnokset, Sijoitus, boxed Vastaus).
-- No clipping; surrounding layout intact.
+- Delta: the rewritten L1-05 (6-5) task and solution, 1280 px, solutions open.
+- fy3-5-open-exercises-1280-3 (task text), -4 (solution: $Q=\Delta U - W$, aligned Sijoitus, Vastaus, Järkevyys), -5 (following tasks intact).
+- Signs and units set consistently, no clipping.
+- Hash same at start and end.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

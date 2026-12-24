@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 298637ea9d4e8509
+CONTENT-HASH: fe7720504eeacf6a
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md L3 Kaava — the lead 'Ensimmäinen laki, voimien summa on nolla' still opens several Kaava; optional to vary.
+- [Minor] 4-10 (L2-01) — Sijoitus ends in $13\,\text{N}$ while Vastaus now says $13{,}0\,\text{N}$ with three significant figures — write $13{,}0\,\text{N}$ in Sijoitus too.
+- [Minor] 4-23 Vastaus a) — "siitä alkaen … alkaen" repeats — "… eli hetkestä $t = 4{,}0\,\text{s}$ lähtien".
+- [Minor] 4-22 figure at 360 px — the two-panel labels are small — enlarge them if the figure is next edited.
 
 ## Checked
-- Opened (content/fi-easy/FY4/fy4-3/review/shots/): fy4-3-open-exercises-L3-1280-7.png, fy4-3-open-exercises-L3-1280-8.png (rope/cart task: new Kaava with mean F_ka = (F1+F2+F3)/3, first-law SigmaF row, Sijoitus with the sum; aligned rows, no clipping), fy4-3-open-exercises-L3-1280-3.png, fy4-3-open-exercises-L3-1280-4.png.
-- L3-05 mean symbols fixed: F_ka named by its formula, F_k = F_ka chain reads cleanly.
-- Round 2 delta: round-1 fixes verified in the diff and captures; no layout regression. Hash re-run at the end: unchanged.
+- Own captures from preview/fi-easy (screenshot.py not run).
+- 4-10 (390) and 4-22 (360) solutions; 4-4, 4-14, 4-23 solution parts at 390; diagrams of 4-14, 4-22, 4-23 at 360 px, 2x.
+- 360 and 390: no .katex-error or overflow. 1280 px not captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

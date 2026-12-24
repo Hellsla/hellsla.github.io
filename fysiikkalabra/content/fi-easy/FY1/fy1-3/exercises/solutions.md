@@ -94,7 +94,7 @@
 
 **Kysytty:** systemaattisen virheen $\Delta t_\text{sys}$ (lukema − oikea aika) suhteellinen osuus oikeasta ajasta $\varepsilon_\text{sys}$ prosentteina, etumerkkeineen
 
-**Periaate:** Viiveet ovat joka mittauksessa samat, joten ne ovat systemaattisia. Myöhään käynnistyvä kello jää jälkeen, ja lukema on liian lyhyt. Myöhään pysäytettävä kello näyttää liikaa. Viiveet vaikuttavat siis vastakkaisiin suuntiin. Oikea aika saadaan vähentämällä virhe lukemasta. Suhteellinen osuus verrataan oikeaan aikaan.
+**Periaate:** Viiveet ovat joka mittauksessa samat, joten ne ovat systemaattisia. Myöhään käynnistyvä kello jää jälkeen, ja lukema on liian lyhyt. Myöhään pysäytettävä kello näyttää liikaa. Viiveet vaikuttavat siis vastakkaisiin suuntiin. Oikea aika saadaan vähentämällä virhe lukemasta. Suhteellinen osuus lasketaan jakamalla virhe oikealla ajalla.
 
 **Kaava:** $$\begin{aligned} t_\text{lukema} &= t_\text{oikea} - \tau_1 + \tau_2 \\ \Delta t_\text{sys} &= t_\text{lukema} - t_\text{oikea} = \tau_2 - \tau_1 \\ t_\text{oikea} &= t_\text{lukema} - \Delta t_\text{sys} \\ \varepsilon_\text{sys} &= \dfrac{\Delta t_\text{sys}}{t_\text{oikea}} \cdot 100\,\% \end{aligned}$$
 
@@ -215,7 +215,7 @@ Tulos ilmoitettaisiin tällä epävarmuudella, $t = 2{,}5\,\text{s} \pm 0{,}3\,\
 **Vastaus:** $0{,}04\,\text{g/cm}^3$, kaksi desimaalia kuten tuloksissa. Oppilaan virhe on arvioida sopusointua prosenttierolla. Välit $2{,}69$–$2{,}79\,\text{g/cm}^3$ ja $2{,}55$–$2{,}65\,\text{g/cm}^3$ eivät mene päällekkäin, vaan niiden väliin jää $0{,}04\,\text{g/cm}^3$. Koska annetut epävarmuusvälit eivät mene päällekkäin, mittaustulokset eivät ole sopusoinnussa näiden epävarmuusarvioiden perusteella. Epävarmuusarviot eivät kuitenkaan ole varmoja rajoja.
 
 Pelkkä välien erillisyys ei ratkaise, onko ero tilastollisesti merkitsevä. Eron syytä kannattaa etsiä esimerkiksi systemaattisesta virheestä. Ero ei silti todista kummankaan tuloksen vääräksi.
-**Järkevyys:** Epävarmuudet ovat noin $2\,\%$ tuloksista, joten $5\,\%$ ero on yli kaksinkertainen niihin verrattuna. Jos B olisi $2{,}66\,\text{g/cm}^3$, välit osuisivat päällekkäin, vaikka tulokset eroavat vielä $0{,}08\,\text{g/cm}^3$.
+**Järkevyys:** Epävarmuudet ovat noin $2\,\%$ tuloksista, joten $5\,\%$ ero on yli kaksinkertainen niihin verrattuna. Jos B olisi $2{,}66\,\text{g/cm}^3$, välit osuisivat päällekkäin, vaikka tulokset eroaisivat vielä $0{,}08\,\text{g/cm}^3$.
 
 ## fy1-3-L2-08
 **Annettu:** kevyt kuula: $14{,}3\,\text{s}$, $14{,}1\,\text{s}$, $14{,}4\,\text{s}$, $14{,}2\,\text{s}$, $14{,}5\,\text{s}$. Raskas kuula: $14{,}4\,\text{s}$, $14{,}2\,\text{s}$, $14{,}5\,\text{s}$, $14{,}3\,\text{s}$, $14{,}4\,\text{s}$. Käsin otetun ajan epävarmuus on $\Delta t = 0{,}2\,\text{s}$ jokaiselle tulokselle.
@@ -234,7 +234,7 @@ Epävarmuus $0{,}2\,\text{s}$ sallii vain kymmenesosasekunnin tarkkuuden, esimer
 **Kaava:** $$\begin{aligned} \bar{x} &= \dfrac{x_1 + x_2 + x_3 + x_4 + x_5}{5} \\ \text{poikkeama} &= \dfrac{\bar{x} - \rho_\text{taulukko}}{\rho_\text{taulukko}}\cdot100\,\% \end{aligned}$$
 **Muunnokset:** Kaikki tiheydet ovat yksikössä $\text{g/cm}^3$, joten muunnoksia ei tarvita. Poikkeama on luku ilman yksikköä, ja se kerrotaan sadalla prosenteiksi.
 **Sijoitus:** $$\begin{aligned} \bar{x} &= \dfrac{\begin{matrix} 1{,}004 + 1{,}012 + 1{,}008 \\ {} + 1{,}014 + 1{,}012 \end{matrix}}{5}\,\dfrac{\text{g}}{\text{cm}^3} \\ &= 1{,}010\,\dfrac{\text{g}}{\text{cm}^3} \end{aligned}$$ ja $$\begin{aligned} &\text{poikkeama} \\ &= \dfrac{1{,}010 - 0{,}998206}{0{,}998206} \\ &\cdot100\,\% \\ &= 1{,}18\,\% \end{aligned}$$
-**Vastaus:** $1{,}2\,\%$ (tarkemmin $1{,}18\,\%$). Vastauksessa on kaksi merkitsevää numeroa, koska erotuksella $$\begin{aligned} &1{,}010\,\text{g/cm}^3 \\ &- 0{,}998\,\text{g/cm}^3 \\ &= 0{,}012\,\text{g/cm}^3 \end{aligned}$$ on kaksi merkitsevää numeroa. Taulukon arvo on MAFY-taulukosta (veden tiheys eri lämpötiloissa). Vastaus hyväksytään, kun se on enintään noin $\pm 4\,\%$ oikeasta arvosta.
+**Vastaus:** $1{,}2\,\%$ (tarkemmin $1{,}18\,\%$). Vastauksessa on kaksi merkitsevää numeroa, koska erotuksella $$\begin{aligned} &1{,}010\,\text{g/cm}^3 \\ &- 0{,}998\,\text{g/cm}^3 \\ &= 0{,}012\,\text{g/cm}^3 \end{aligned}$$ on kaksi merkitsevää numeroa. Taulukon arvo on MAFY-taulukosta (veden tiheys eri lämpötiloissa). Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 
 Lisäksi: virhearvio on $$\begin{aligned} \Delta x &= \tfrac{1{,}014 - 1{,}004}{2}\,\text{g/cm}^3 \\ &= 0{,}005\,\text{g/cm}^3 \end{aligned}$$. Väli $\bar{x} \pm \Delta x$ on $1{,}005\ldots1{,}015\,\text{g/cm}^3$, eikä taulukon arvo ole siinä. Mittauksissa on siis todennäköisesti systemaattinen virhe.
 **Järkevyys:** Kaikki mittaukset ovat taulukon arvoa suurempia, ja poikkeama on yli prosentin. Veden tiheys on kuitenkin noin $1\,\text{g/cm}^3$, joten keskiarvo on oikean kokoinen ja poikkeama pieni.
@@ -294,7 +294,7 @@ Poikkeava tulos voi kuitenkin olla merkki uudesta fysiikasta, joten sitä ei hyl
 
 **Vastaus:** Suhteellinen poikkeama on $\dfrac{\Delta t}{t} \approx 0{,}0025\,\%$ eli $2{,}5\cdot10^{-5}$ (laskettu arvo $0{,}00246\,\%$), kaksi merkitsevää numeroa, koska poikkeama $60\,\text{ns}$ on annettu kahden numeron tarkkuudella.
 
-**Järkevyys:** Valo kulkee kilometrin noin $3{,}3\,\mu\text{s}$:ssa, joten $730\,\text{km}$:iin kuluu noin $730 \cdot 3{,}3\,\mu\text{s} \approx 2{,}4\,\text{ms}$. Poikkeama $60\,\text{ns}$ on noin $40\,000$ kertaa pienempi kuin kulkuaika, mikä vastaa suhdetta $2{,}5\cdot10^{-5}$. Siksi tulosta pidettiin uskottavana vasta, kun ajoituksen tarkkuus oli varmistettu.
+**Järkevyys:** Valo kulkee kilometrin noin $3{,}3\,\mu\text{s}$:ssa, joten $730\,\text{km}$:iin kuluu noin $730 \cdot 3{,}3\,\mu\text{s} \approx 2{,}4\,\text{ms}$. Poikkeama $60\,\text{ns}$ on noin $40\,000$ kertaa pienempi kuin kulkuaika, mikä vastaa suhdetta $2{,}5\cdot10^{-5}$. Siksi ajoituksen tarkkuus piti varmistaa, ennen kuin tulokseen voitiin luottaa.
 
 ## fy1-3-L1-10
 **Kysytty:** ammeessa olevan veden massa $m$ suuruusluokkana. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi. Esimerkiksi $10^{2}\,\text{kg}$ on sata kiloa.

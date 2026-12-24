@@ -414,23 +414,27 @@ def hero():
 
 
 def scene():
-    f = H.scene("fy711-scene", "Kuvitus: puutarhassa nurmikkoa kastellaan letkulla. Vesisuihkun pisaroissa näkyy "
-                "pieni sateenkaari, kun aurinko paistaa kastelijan selän takaa.")
+    f = H.scene("fy711-scene", "Kuvitus: puutarhassa nurmikkoa kastellaan letkulla. "
+                "Kastelija seisoo selin katsojaan, ja aurinko paistaa hänen selkänsä takaa. Hänen edessään vesisuihkun pisaroissa näkyy pieni sateenkaari.")
     f.rect(0, 0, 600, 360, H.grad(f, "fy711s-sky", ICE, GLASS))
     f.rect(0, 250, 600, 110, GOOD_LIGHT)
-    # the water jet from the hose and its spray of drops
-    f.path("M168,232 C250,150 360,130 470,190", stroke=WATER_LIGHT, w=5, extra='stroke-linecap="round"')
+    # the spray of drops in front of the gardener
     for k in range(90):
         x = 300 + 260 * H.rnd(k, 3); y = 150 + 150 * H.rnd(k + 300, 3)
         f.circle(x, y, 2 + 1.5 * H.rnd(k + 600, 3), WATER_LIGHT)
     bow_arcs(f, 430, 300, 118, 7, SPECTRUM, 0.8)
     f.rect(0, 296, 600, 64, H.grad(f, "fy711s-lawn2", GOOD_LIGHT, GOOD))
-    # the person with the hose, the Sun behind them (to the left, outside the picture)
-    H.person(f, 120, 330, shirt=COLD, sc=0.62)
-    f.path("M145,248 C155,240 162,236 168,232", stroke=GOOD, w=6, extra='stroke-linecap="round"')
-    f.path("M100,330 C80,345 50,345 24,338", stroke=GOOD, w=6, extra='stroke-linecap="round"')
+    # the gardener seen from behind on the bow's axis, the Sun behind them and the viewer (hair covers the whole head);
+    # the hose and the water jet going away into the picture
+    f.path("M409,292 C390,340 250,352 24,338", stroke=GOOD, w=6, extra='stroke-linecap="round"')
+    f.path("M455,290 C460,278 463,268 464,252", stroke=WATER_LIGHT, w=4, extra='stroke-linecap="round"')   # short, going away
+    for k in range(26):                                                          # its fine spray
+        r, a = 6 + 17 * H.rnd(k, 7), math.radians(-150 + 125 * H.rnd(k + 40, 7))
+        f.circle(464 + 0.9 * r * math.cos(a), 254 + r * math.sin(a), 1.8 - H.rnd(k, 7), WATER_LIGHT)
+    H.person(f, 430, 352, shirt=COLD, sc=0.5)
+    f.circle(430, 352 - 298 * 0.5, 31 * 0.5, INK)
+    f.path("M450,286 L457,272", stroke=GOOD, w=8, extra='stroke-linecap="round"')
     return f.svg()
-
 
 FIGURES = {"hero": hero, "prism": prism, "drop": drop, "observer": observer, "n-graph": n_graph,
            "prism-angles": prism_angles, "theta-graph": theta_graph, "scene": scene, "flint-points": flint_points}

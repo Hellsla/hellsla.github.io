@@ -21,7 +21,7 @@
 ## fy3-14-L1-03
 **Annettu:** kuvaajasta veden luovuttama lämpö sen jäähtyessä $0\,{}^\circ\text{C}$:seen $Q_\text{v} = 25\,\text{kJ}$, jään lämmittämiseen $0\,{}^\circ\text{C}$:seen tarvittava lämpö $c_\text{j} m_\text{j} \Delta T_\text{j} = 5\,\text{kJ}$ ja kaiken jään sulattamiseen tarvittava lämpö $s m_\text{j} = 60\,\text{kJ}$; taulukosta $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** sulaneen jään massa $m_\text{s}$ grammoina
-**Periaate:** Energia säilyy eristetyssä astiassa. Veden luovuttama lämpö lämmittää ensin jään $0\,{}^\circ\text{C}$:seen. Loput lämmöstä sulattaa jäätä. Koska $5\,\text{kJ} \le 25\,\text{kJ} < 5\,\text{kJ} + 60\,\text{kJ}$, vesi riittää lämmittämään jään. Se ei kuitenkaan riitä sulattamaan jäätä kokonaan. Jäätä jää jäljelle, ja lopputilan lämpötila on $0\,{}^\circ\text{C}$.
+**Periaate:** Astia on eristetty. Energian säilymislain mukaan sen sisällön kokonaisenergia ei siis muutu. Veden luovuttama lämpö lämmittää ensin jään $0\,{}^\circ\text{C}$:seen. Loput lämmöstä sulattaa jäätä. Koska $5\,\text{kJ} \le 25\,\text{kJ} < 5\,\text{kJ} + 60\,\text{kJ}$, vesi riittää lämmittämään jään. Se ei kuitenkaan riitä sulattamaan jäätä kokonaan. Jäätä jää jäljelle, ja lopputilan lämpötila on $0\,{}^\circ\text{C}$.
 **Kuvaajan lukeminen:** Ruudukon väli on $5\,\text{kJ}$. Ylin pylväs päättyy numeroiden $20$ ja $30$ puolivälin viivalle eli kohtaan $25\,\text{kJ}$. Keskimmäinen pylväs päättyy ensimmäiselle viivalle eli kohtaan $5\,\text{kJ}$. Alin pylväs päättyy numeron $60$ kohdalle.
 **Kaava:** $$\begin{aligned} Q_\text{v} &= c_\text{j} m_\text{j} \Delta T_\text{j} + s m_\text{s} \\
 s m_\text{s} &= Q_\text{v} - c_\text{j} m_\text{j} \Delta T_\text{j} \\
@@ -57,7 +57,7 @@ m &= \dfrac{Q}{s}
 ## fy3-14-L2-01
 **Annettu:** vesi $m_\text{v} = 0{,}35\,\text{kg}$, $T_\text{v} = 30\,{}^\circ\text{C}$; jää $m_\text{j} = 0{,}060\,\text{kg}$, $T_\text{j} = 0\,{}^\circ\text{C}$; taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** lopputilan lämpötila $T$ celsiusasteina
-**Periaate:** Eristetyssä kalorimetrissä energia säilyy. Veden luovuttama lämpö on yhtä suuri kuin jään vastaanottama. Jää on jo $0\,{}^\circ\text{C}$:ssa, joten se ei lämpene ennen sulamista. Tehtävän mukaan kaikki jää sulaa. Se on silti tarkistettava vertaamalla lämpömääriä.
+**Periaate:** Kalorimetri on eristetty. Energian säilymislain mukaan sen sisällön kokonaisenergia ei siis muutu. Veden luovuttama lämpö on yhtä suuri kuin jään vastaanottama. Jää on jo $0\,{}^\circ\text{C}$:ssa, joten se ei lämpene ennen sulamista. Tehtävän mukaan kaikki jää sulaa. Se on silti tarkistettava vertaamalla lämpömääriä.
 **Kaava:** $$\begin{aligned} Q_\text{v} &= c_\text{v} m_\text{v} \Delta T_\text{v} \\
 Q_\text{v} &= s m_\text{j} + c_\text{v} (m_\text{v} + m_\text{j}) T \\
 Q_\text{v} - s m_\text{j} &= c_\text{v} (m_\text{v} + m_\text{j}) T \\
@@ -102,15 +102,16 @@ $$\begin{aligned} t &= \dfrac{8400\,\text{J} + 133\,600\,\text{J}}{800\,\tfrac{\
 ## fy3-14-L2-04
 **Annettu:** vesi $m_\text{v} = 0{,}200\,\text{kg}$, $T_\text{v} = 30{,}0\,{}^\circ\text{C}$; jää $m_\text{j} = 0{,}0500\,\text{kg}$, $T_\text{j} = 0\,{}^\circ\text{C}$; lopputila $T = 8{,}1\,{}^\circ\text{C}$; taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
 **Kysytty:** jään ominaissulamislämpö $s$ yksikössä $\tfrac{\text{kJ}}{\text{kg}}$
-**Periaate:** Kalorimetri on eristetty. Sen oma lämpökapasiteetti jätetään huomiotta. Energia säilyy: veden luovuttama lämpö on yhtä suuri kuin jään sulamiseen ja sulamisveden lämpenemiseen kuluva lämpö. Jää on jo $0\,{}^\circ\text{C}$:ssa, joten se ei lämpene ennen sulamista.
+**Periaate:** Kalorimetri on eristetty. Sen oma lämpökapasiteetti jätetään huomiotta. Energian säilymislain mukaan veden luovuttama lämpö on yhtä suuri kuin jään sulamiseen ja sulamisveden lämpenemiseen kuluva lämpö. Jää on jo $0\,{}^\circ\text{C}$:ssa, joten se ei lämpene ennen sulamista.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 c_\text{v} m_\text{v} (T_\text{v} - T) &= s m_\text{j} \\
 &\quad + c_\text{v} m_\text{j} T \\
-s m_\text{j} &= c_\text{v} m_\text{v} (T_\text{v} - T) \\
+s m_\text{j} &= c_\text{v} m_\text{v} \\
+&\quad \cdot (T_\text{v} - T) \\
 &\quad - c_\text{v} m_\text{j} T \\
-K &= m_\text{v} (T_\text{v} - T) - m_\text{j} T \\
-s m_\text{j} &= c_\text{v} K \\
-s &= \dfrac{c_\text{v} K}{m_\text{j}}
+s &= \dfrac{c_\text{v}}{m_\text{j}} \\
+&\quad \cdot \bigl[\,m_\text{v} (T_\text{v} - T) \\
+&\qquad - m_\text{j} T\,\bigr]
 \end{aligned}$$
 **Muunnokset:** Lämpötilaerot ovat samat kelvineinä: $T_\text{v} - T = 30{,}0 - 8{,}1 = 21{,}9\,\text{K}$ ja $T - 0 = 8{,}1\,\text{K}$. Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** Hakasulkeiden lauseke on $$\begin{aligned} &0{,}200\,\text{kg} \cdot 21{,}9\,\text{K} - 0{,}0500\,\text{kg} \cdot 8{,}1\,\text{K} \\ &= 4{,}380\,\text{kg}\cdot\text{K} - 0{,}405\,\text{kg}\cdot\text{K} \\ &= 3{,}975\,\text{kg}\cdot\text{K} \end{aligned}$$. Siis
@@ -123,7 +124,7 @@ $$\begin{aligned} s &= \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cd
 ## fy3-14-L3-01
 **Annettu:** vesi $m_\text{v} = 0{,}600\,\text{kg}$, $T_\text{v} = 35{,}0\,{}^\circ\text{C}$; jää $T_\text{j} = -20\,{}^\circ\text{C}$; lopputila $0\,{}^\circ\text{C}$ ja kaikki jää juuri sulanut; taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $c_\text{j} = 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** jään massa $m_\text{j}$ grammoina
-**Periaate:** Energia säilyy eristetyssä astiassa. Tehtävä on rajatapaus. Lopputila on tasan $0\,{}^\circ\text{C}$ ja jää on juuri sulanut. Sulamisvettä ei siis lämmitetä. Veden luovuttama lämpö kuluu kokonaan jään lämmittämiseen $0\,{}^\circ\text{C}$:seen ja sulattamiseen.
+**Periaate:** Astia on eristetty. Energian säilymislain mukaan sen sisällön kokonaisenergia ei siis muutu. Tehtävä on rajatapaus. Lopputila on tasan $0\,{}^\circ\text{C}$ ja jää on juuri sulanut. Sulamisvettä ei siis lämmitetä. Veden luovuttama lämpö kuluu kokonaan jään lämmittämiseen $0\,{}^\circ\text{C}$:seen ja sulattamiseen.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 c_\text{v} m_\text{v} \Delta T_\text{v} &= c_\text{j} m_\text{j} \Delta T_\text{j} + s m_\text{j} \\
 &= m_\text{j} (c_\text{j} \Delta T_\text{j} + s) \\
@@ -137,7 +138,7 @@ m_\text{j} &= \dfrac{c_\text{v} m_\text{v} \Delta T_\text{v}}{c_\text{j} \Delta 
 ## fy3-14-L3-02
 **Annettu:** vesi $m_\text{v} = 0{,}200\,\text{kg}$, $T_\text{v} = 15{,}0\,{}^\circ\text{C}$; jää $m_\text{j} = 0{,}300\,\text{kg}$, $T_\text{j} = -10{,}0\,{}^\circ\text{C}$; taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $c_\text{j} = 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** jäljelle jäävän jään massa $m_\text{j} - m_\text{s}$ grammoina
-**Periaate:** Energia säilyy eristetyssä astiassa. Ensin on selvitettävä lopputila vertaamalla. Jää lämpenee ensin $0\,{}^\circ\text{C}$:seen ja sulaa vasta sitten. Niin kauan kuin jäätä ja vettä on yhtä aikaa, lämpötila on $0\,{}^\circ\text{C}$. Vertaa veden luovuttamaa lämpöä jään lämmitykseen ja sulatukseen tarvittaviin lämpömääriin.
+**Periaate:** Astia on eristetty. Energian säilymislain mukaan sen sisällön kokonaisenergia ei siis muutu. Ensin on selvitettävä lopputila vertaamalla. Jää lämpenee ensin $0\,{}^\circ\text{C}$:seen ja sulaa vasta sitten. Niin kauan kuin jäätä ja vettä on yhtä aikaa, lämpötila on $0\,{}^\circ\text{C}$. Vertaa veden luovuttamaa lämpöä jään lämmitykseen ja sulatukseen tarvittaviin lämpömääriin.
 **Kaava:** $$\begin{aligned} Q_\text{v} &= c_\text{v} m_\text{v} \Delta T_\text{v} \\
 Q_\text{v} &= c_\text{j} m_\text{j} \Delta T_\text{j} + s m_\text{s} \\
 m_\text{s} &= \dfrac{Q_\text{v} - c_\text{j} m_\text{j} \Delta T_\text{j}}{s}
@@ -150,15 +151,20 @@ m_\text{s} &= \dfrac{Q_\text{v} - c_\text{j} m_\text{j} \Delta T_\text{j}}{s}
 ## fy3-14-L3-03
 **Annettu:** vesi $m_\text{v} = 0{,}100\,\text{kg}$, $T_\text{v} = 10{,}0\,{}^\circ\text{C}$; jää $m_\text{j} = 0{,}500\,\text{kg}$, $T_\text{j} = -40{,}0\,{}^\circ\text{C}$; taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $c_\text{j} = 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** lopputilan lämpötila $T$ celsiusasteina
-**Periaate:** Energia säilyy eristetyssä astiassa. Vesi voi luovuttaa enintään sen lämmön, joka vapautuu, kun se jäähtyy $0\,{}^\circ\text{C}$:seen ja jäätyy. Jään lämmittämiseen $0\,{}^\circ\text{C}$:seen tarvitaan lämpöä. Jos veden lämpö on tätä vähemmän, kaikki vesi jäätyy. Silloin koko sisältö on jäätä, jonka lämpötila on alle $0\,{}^\circ\text{C}$.
+**Periaate:** Astia on eristetty. Energian säilymislain mukaan sen sisällön kokonaisenergia ei siis muutu. Vesi voi luovuttaa enintään sen lämmön, joka vapautuu, kun se jäähtyy $0\,{}^\circ\text{C}$:seen ja jäätyy. Jään lämmittämiseen $0\,{}^\circ\text{C}$:seen tarvitaan lämpöä. Jos veden lämpö on tätä vähemmän, kaikki vesi jäätyy. Silloin koko sisältö on jäätä, jonka lämpötila on alle $0\,{}^\circ\text{C}$.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 Q_\text{luovutettu} &= c_\text{v} m_\text{v} \Delta T_\text{v} \\
 &\quad + s m_\text{v} + c_\text{j} m_\text{v} (0 - T) \\
-Q_\text{vastaanotettu} &= c_\text{j} m_\text{j} (T - T_\text{j}) \\
-N &= c_\text{v} m_\text{v} \Delta T_\text{v} \\
-&\quad + s m_\text{v} + c_\text{j} m_\text{j} T_\text{j} \\
-N &= c_\text{j} (m_\text{j} + m_\text{v}) T \\
-T &= \dfrac{N}{c_\text{j} (m_\text{j} + m_\text{v})}
+Q_\text{vastaanotettu} &= c_\text{j} m_\text{j} (T - T_\text{j})
+\end{aligned}$$
+
+Siirretään $T$:n termit oikealle ja muut vasemmalle:
+
+$$\begin{aligned} &c_\text{v} m_\text{v} \Delta T_\text{v} + s m_\text{v} - c_\text{j} m_\text{v} T \\
+&\quad = c_\text{j} m_\text{j} T - c_\text{j} m_\text{j} T_\text{j} \\
+&c_\text{v} m_\text{v} \Delta T_\text{v} + s m_\text{v} + c_\text{j} m_\text{j} T_\text{j} \\
+&\quad = c_\text{j} (m_\text{j} + m_\text{v})\,T \\
+T &= \dfrac{c_\text{v} m_\text{v} \Delta T_\text{v} + s m_\text{v} + c_\text{j} m_\text{j} T_\text{j}}{c_\text{j} (m_\text{j} + m_\text{v})}
 \end{aligned}$$. Vesi luovuttaa jäähtyessään $0\,{}^\circ\text{C}$:seen lämpömäärän $c_\text{v} m_\text{v} \Delta T_\text{v}$, jäätyessään $s m_\text{v}$ ja syntyneen jään jäähtyessä lämpötilaan $T$ lämpömäärän $c_\text{j} m_\text{v} (0 - T)$. Alkuperäinen jää ottaa lämmetessään lämpötilasta $T_\text{j}$ lämpötilaan $T$ lämpömäärän $c_\text{j} m_\text{j} (T - T_\text{j})$
 **Muunnokset:** Lämpötilaerot ovat samat kelvineinä: veden lasku on $10\,\text{K}$ ja jään nousu on $0 - (-40) = 40\,\text{K}$. Sulamislämpö on $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$.
 **Sijoitus:** Vesi luovuttaa enintään $$\begin{aligned} &4190 \cdot 0{,}100 \cdot 10{,}0\,\text{J} \\ &+ 334\,000 \cdot 0{,}100\,\text{J} \\ &= 37\,590\,\text{J} \end{aligned}$$. Jään lämmittäminen $0\,{}^\circ\text{C}$:seen vaatii kuitenkin $$\begin{aligned} &2100 \cdot 0{,}500 \cdot 40{,}0\,\text{J} \\ &= 42\,000\,\text{J} \end{aligned}$$. Siksi kaikki vesi jäätyy.
@@ -189,7 +195,7 @@ Lämpötila ei ole alkulämpötilojen keskiarvo, koska osa lämmöstä on kulunu
 
 ## fy3-14-L1-08
 **Kysytty:** mikä vertailu tehdään ensimmäisenä, kun selvitetään, sulaako kaikki jää
-**Periaate:** Eristetyssä astiassa energia säilyy. Veden jäähtyessään luovuttama lämpö kuluu jään lämmittämiseen ja sulattamiseen. Ratkaisevaa on siis, riittääkö veden luovuttama lämpö kaiken jään lämmittämiseen ja sulattamiseen. Jos riittää, jää sulaa kokonaan. Muuten jäätä jää jäljelle.
+**Periaate:** Astia on eristetty. Energian säilymislain mukaan sen sisällön kokonaisenergia ei siis muutu. Veden jäähtyessään luovuttama lämpö kuluu jään lämmittämiseen ja sulattamiseen. Ratkaisevaa on siis, riittääkö veden luovuttama lämpö kaiken jään lämmittämiseen ja sulattamiseen. Jos riittää, jää sulaa kokonaan. Muuten jäätä jää jäljelle.
 **Mallivastaus:** Ensin verrataan lämpömääriä. Veden luovuttamaa lämpöä, kun se jäähtyy nollaan asteeseen, verrataan siihen lämpöön, jonka jään lämmittäminen sulamislämpötilaan ja sulattaminen vaativat. Pelkkä massojen vertailu ei riitä, koska sulaminen riippuu energiasta. Ei ratkaise, kumpaa ainetta on enemmän. Lämpötilojen vertailu ei riitä, koska se ei kerro lämmön määrää. Ominaislämpökapasiteettien vertailu ei riitä, koska se kertoo lämpenemisestä eikä sulamisesta.
 
 ## fy3-14-L2-05
@@ -233,7 +239,7 @@ Jää, joka olisi ollut kylmempää kuin $0\,{}^\circ\text{C}$, vaatisi lisälä
 ## fy3-14-L2-08
 **Annettu:** vesi $m_\text{v} = 0{,}25\,\text{kg}$, $T_\text{v} = 18\,{}^\circ\text{C}$; jää $m_\text{j} = 0{,}080\,\text{kg}$, $T_\text{j} = 0\,{}^\circ\text{C}$; $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** mitkä väitteistä jään ja veden lopputilanteesta ovat tosia ja mitkä epätosia
-**Periaate:** Eristetyssä astiassa energia säilyy eli sitä ei katoa eikä synny. Verrataan ensin kahta lämpömäärää. Lämpömäärä $Q_\text{v}$ on se, jonka vesi voi luovuttaa jäähtyessään $0\,{}^\circ\text{C}$:seen. Lämpömäärä $Q_\text{j}$ on se, jonka jää tarvitsee sulaakseen kokonaan. Jos $Q_\text{v} < Q_\text{j}$, jäätä jää jäljelle ja lämpötila on $0\,{}^\circ\text{C}$.
+**Periaate:** Astia on eristetty. Energian säilymislain mukaan sen sisällön kokonaisenergia ei siis muutu. Verrataan ensin kahta lämpömäärää. Lämpömäärä $Q_\text{v}$ on se, jonka vesi voi luovuttaa jäähtyessään $0\,{}^\circ\text{C}$:seen. Lämpömäärä $Q_\text{j}$ on se, jonka jää tarvitsee sulaakseen kokonaan. Jos $Q_\text{v} < Q_\text{j}$, jäätä jää jäljelle ja lämpötila on $0\,{}^\circ\text{C}$.
 **Mallivastaus:** Veden luovuttama lämpö:
 
 $Q_\text{v} = c_\text{v} m_\text{v} \Delta T_\text{v}$
@@ -257,17 +263,18 @@ Astiassa on jäätä ja vettä yhtä aikaa, joten lämpötila on $0\,{}^\circ\te
 ## fy3-14-L3-04
 **Annettu:** vesi $m_\text{v} = 0{,}200\,\text{kg}$, $T_\text{v} = 30{,}0\,{}^\circ\text{C}$; jää $m_\text{j} = 0{,}0500\,\text{kg}$; mittaus 1: $T_\text{j} = 0{,}0\,{}^\circ\text{C}$, $T = 8{,}2\,{}^\circ\text{C}$; mittaus 2: $T_\text{j} = -18{,}0\,{}^\circ\text{C}$, $T = 6{,}2\,{}^\circ\text{C}$; taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $c_\text{j} = 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** a) $s$ kummastakin mittauksesta jään lämpötilaa $0\,{}^\circ\text{C}$ olettaen, b) eron syy, c) mittauksen 2 korjattu $s$ yksikössä $\tfrac{\text{kJ}}{\text{kg}}$
-**Periaate:** Eristetyssä kalorimetrissä energia säilyy. Vesi luovuttaa lämmön, joka lämmittää jään $0\,{}^\circ\text{C}$:seen, sulattaa sen ja lämmittää sulamisveden lopputilan lämpötilaan $T$. Jos jään lämpeneminen unohdetaan, kaikki veden luovuttama lämpö katsotaan sulattamiseen kuluneeksi.
+**Periaate:** Kalorimetri on eristetty. Energian säilymislain mukaan sen sisällön kokonaisenergia ei siis muutu. Vesi luovuttaa lämmön, joka lämmittää jään $0\,{}^\circ\text{C}$:seen, sulattaa sen ja lämmittää sulamisveden lopputilan lämpötilaan $T$. Jos jään lämpeneminen unohdetaan, kaikki veden luovuttama lämpö katsotaan sulattamiseen kuluneeksi.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 c_\text{v} m_\text{v} (T_\text{v} - T) &= c_\text{j} m_\text{j} \Delta T_\text{j} \\
 &\quad + s m_\text{j} + c_\text{v} m_\text{j} T \\
-s m_\text{j} &= c_\text{v} m_\text{v} (T_\text{v} - T) \\
-&\quad - c_\text{v} m_\text{j} T - c_\text{j} m_\text{j} \Delta T_\text{j} \\
-K &= m_\text{v} (T_\text{v} - T) - m_\text{j} T \\
-N &= c_\text{v} K \\
+s m_\text{j} &= c_\text{v} m_\text{v} \\
+&\quad \cdot (T_\text{v} - T) \\
+&\quad - c_\text{v} m_\text{j} T \\
 &\quad - c_\text{j} m_\text{j} \Delta T_\text{j} \\
-s m_\text{j} &= N \\
-s &= \dfrac{N}{m_\text{j}}
+s &= \dfrac{c_\text{v}}{m_\text{j}} \\
+&\quad \cdot \bigl[\,m_\text{v} (T_\text{v} - T) \\
+&\qquad - m_\text{j} T\,\bigr] \\
+&\quad - \dfrac{c_\text{j} m_\text{j} \Delta T_\text{j}}{m_\text{j}}
 \end{aligned}$$. Kohdassa a) on $\Delta T_\text{j} = 0$.
 **Muunnokset:** Lämpötilan muutokset ovat samat celsiusasteina ja kelvineinä: $T_\text{v} - T_1 = 21{,}8\,\text{K}$ ja $T_\text{v} - T_2 = 23{,}8\,\text{K}$. Mittauksen 2 jäälle $\Delta T_\text{j} = 0\,{}^\circ\text{C} - (-18{,}0\,{}^\circ\text{C}) = 18{,}0\,\text{K}$. Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** a) Mittaus 1: 
@@ -289,21 +296,23 @@ $$\begin{aligned} s_2' &= \dfrac{4190 \cdot 4{,}45\,\text{J} - 1890\,\text{J}}{0
 
 **Vastaus:** a) Alkuperäiset tulokset ovat mittaukselle 1 noin $331\,\tfrac{\text{kJ}}{\text{kg}}$ ja mittaukselle 2 noin $373\,\tfrac{\text{kJ}}{\text{kg}}$. Jälkimmäinen poikkeaa taulukkoarvosta noin $12\,\%$ ylöspäin. b) Pakastimesta otetun jään lämmittäminen $0\,{}^\circ\text{C}$:seen vei osan veden luovuttamasta lämmöstä. Lasku katsoi sen kuitenkin sulamisen lämmöksi, joten $s$ tuli liian suureksi. c) Korjattu sulamislämpö on $335\,\tfrac{\text{kJ}}{\text{kg}}$. Vastauksessa on kolme merkitsevää numeroa, kuten massoissa ja lämpötiloissa.
 
-Se poikkeaa taulukkoarvosta alle $1\,\%$.
+Korjattu tulos poikkeaa taulukkoarvosta alle $1\,\%$.
 **Järkevyys:** Korjaus on suuruusluokaltaan oikea. Jään lämmittäminen vaatii $1890\,\text{J}$ ja sulattaminen $$\begin{aligned} &0{,}0500 \cdot 334\,000\,\text{J} \\ &= 16\,700\,\text{J} \end{aligned}$$. Lämmitys on siis noin $11\,\%$ sulatuksen lämmöstä, ja virhe $373 - 335 = 38\,\tfrac{\text{kJ}}{\text{kg}}$ on suunnilleen sen verran. Korjattu tulos on lähellä mittauksen 1 tulosta ($331\,\tfrac{\text{kJ}}{\text{kg}}$). Molemmat ovat lähellä taulukkoarvoa, kuten pitääkin, kun sama aine mitataan kahdesti.
 
 ## fy3-14-L3-05
 **Annettu:** vesi $m_\text{v} = 0{,}300\,\text{kg}$, jää $m_\text{j} = 0{,}100\,\text{kg}$, jään lämpötila $T_\text{j}$ tuntematon; taulukon rivit $(T_\text{v};\ T)$; taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $c_\text{j} = 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** a) rivit, joilla jäätä jää jäljelle, b) jään alkulämpötila $T_\text{j}$, c) pienin veden alkulämpötila $T_\text{v,min}$, jolla kaikki jää sulaa, celsiusasteina
-**Periaate:** Niin kauan kuin astiassa on jäätä ja vettä yhtä aikaa, lopputilan lämpötila on $0\,{}^\circ\text{C}$. Siksi rivit, joilla $T = 0{,}0\,{}^\circ\text{C}$, ovat rivejä, joilla jäätä jäi. Kun lopputilan lämpötila on yli $0\,{}^\circ\text{C}$, kaikki jää on sulanut. Silloin energia säilyy: veden luovuttama lämpö kuluu jään lämmittämiseen, sulattamiseen ja sulamisveden lämmittämiseen.
+**Periaate:** Niin kauan kuin astiassa on jäätä ja vettä yhtä aikaa, lopputilan lämpötila on $0\,{}^\circ\text{C}$. Siksi rivit, joilla $T = 0{,}0\,{}^\circ\text{C}$, ovat rivejä, joilla jäätä jäi. Kun lopputilan lämpötila on yli $0\,{}^\circ\text{C}$, kaikki jää on sulanut. Energian säilymislain mukaan veden luovuttama lämpö kuluu jään lämmittämiseen, sulattamiseen ja sulamisveden lämmittämiseen.
 
 Rajalla $T_\text{v,min}$ veden luovuttama lämpö $c_\text{v} m_\text{v} (T_\text{v,min} - 0\,{}^\circ\text{C})$ on juuri yhtä suuri kuin jään tarvitsema $Q_\text{j} = c_\text{j} m_\text{j} \Delta T_\text{j} + s m_\text{j}$. Taulukon riveillä $T_\text{v} = 10\,{}^\circ\text{C}$ ja $T_\text{v} = 20\,{}^\circ\text{C}$ lopputilan lämpötila on $0{,}0\,{}^\circ\text{C}$, joten niillä jäätä jäi. Riveillä $30$, $40$ ja $60\,{}^\circ\text{C}$ lämpötila on yli $0\,{}^\circ\text{C}$, joten niillä kaikki jää suli.
 
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 c_\text{v} m_\text{v} \Delta T_\text{v} &= Q_\text{j} \\
-&\quad + c_\text{v} (m_\text{v} + m_\text{j}) (T - 0\,{}^\circ\text{C}) \\
+&\quad + c_\text{v} (m_\text{v} + m_\text{j}) \\
+&\qquad \cdot (T - 0\,{}^\circ\text{C}) \\
 Q_\text{j} &= c_\text{v} m_\text{v} \Delta T_\text{v} \\
-&\quad - c_\text{v} (m_\text{v} + m_\text{j}) (T - 0\,{}^\circ\text{C}) \\
+&\quad - c_\text{v} (m_\text{v} + m_\text{j}) \\
+&\qquad \cdot (T - 0\,{}^\circ\text{C}) \\
 Q_\text{j} &= c_\text{j} m_\text{j} \Delta T_\text{j} \\
 &\quad + s m_\text{j} \\
 \Delta T_\text{j} &= \dfrac{Q_\text{j} - s m_\text{j}}{c_\text{j} m_\text{j}} \\
@@ -336,7 +345,7 @@ Vastauksessa on kaksi merkitsevää numeroa, koska mitattu $T = 8{,}1\,{}^\circ\
 ## fy3-14-L2-09
 **Annettu:** kuvasta luettuna veden luovuttama lämpö $Q_\text{vesi} = 25\,\text{kJ}$, jään lämmittämiseen tarvittava lämpö $Q_\text{lämm} = 5\,\text{kJ}$ ja kaiken jään sulattamiseen tarvittava lämpö $Q_\text{kaikki} = 60\,\text{kJ}$
 **Kysytty:** lisälämpö $Q_\text{lisä}$ kilojouleina, joka astiaan pitäisi vielä tuoda, jotta kaikki jää sulaisi
-**Periaate:** Eristetyssä astiassa energia säilyy. Veden luovuttama lämpö kuluu ensin jään lämmittämiseen ja loput sulattamiseen. Sulatukseen käytettävissä oleva lämpö on $Q_\text{vesi} - Q_\text{lämm}$, ja kaiken jään sulattamiseen tarvitaan $Q_\text{kaikki}$. Puuttuva osa on lisälämpö, joka pitäisi tuoda astiaan ulkoa: vesi ei voi luovuttaa sitä, koska se on jo $0\,{}^\circ\text{C}$:ssa ja alkaisi jäätyä.
+**Periaate:** Astia on eristetty. Energian säilymislain mukaan sen sisällön kokonaisenergia ei siis muutu. Veden luovuttama lämpö kuluu ensin jään lämmittämiseen ja loput sulattamiseen. Sulatukseen käytettävissä oleva lämpö on $Q_\text{vesi} - Q_\text{lämm}$, ja kaiken jään sulattamiseen tarvitaan $Q_\text{kaikki}$. Puuttuva osa on lisälämpö, joka pitäisi tuoda astiaan ulkoa: vesi ei voi luovuttaa sitä, koska se on jo $0\,{}^\circ\text{C}$:ssa ja alkaisi jäätyä.
 **Kuvaajan lukeminen:** Pylväät päättyvät ruudukon viivoille. Ylin kohtaan $25\,\text{kJ}$ (vesi). Keskimmäinen päättyy kohtaan $5\,\text{kJ}$ (jään lämmittäminen). Alin päättyy kohtaan $60\,\text{kJ}$ (kaiken jään sulattaminen). Sulatukseen jää $25 - 5 = 20\,\text{kJ}$. Se on vähemmän kuin $60\,\text{kJ}$. Siksi kaikki jää ei sula.
 **Kaava:** $$\begin{aligned} Q_\text{vesi} &= Q_\text{lämm} + Q_\text{sul} \\
 Q_\text{sul} &= Q_\text{vesi} - Q_\text{lämm} \\

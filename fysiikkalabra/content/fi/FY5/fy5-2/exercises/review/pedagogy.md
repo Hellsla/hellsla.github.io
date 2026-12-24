@@ -1,15 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: cad095f844334ca5
-none
+CONTENT-HASH: 3b047ba552b99abf
 
 ## Blocking
-(none)
 
 ## Polish
-1. solutions.md:151 (mitan tehtävä) — the Kaava now starts at $m g\, r_1 = M g\, r_2$ and drops the line $\Sigma M = 0$, so the step from the basic condition to the equation is only in Periaate. Optional: put "ΣM = 0" back as the first row, as the other Kaava steps do. The g cancels between the equation and the next row without being said; the Muunnokset row says it, which is enough.
+- exercises.json:144 (kuva fy5-2/hylly) — kuva piirtää valmiiksi pystysuoran painopisteestä reunaan ja kolmion d/2, h/2, joten L2-03:n keskeinen päättely jää tekemättä. — Näytä tehtävässä vain kallistettu hylly mitoilla ja siirrä kolmiokuva ratkaisuun.
+- exercises.json:323 — L3-03 on sama kantajatilanne kuin esimerkissä, ja siihen riittää yksi momenttiyhtälö. — Siirrä tasolle 2 tai vaihda tilanne.
+- exercises.json:343 — "Jalat eivät liu'u" sekoittuu henkilön jalkoihin. — "Tuolin jalat eivät liu'u, ja tuoli voi kaatua vain etujalkojensa varaan."
+- exercises.json:309 — "Liikkeen kyltti" voi lukeutua sanaksi liike (motion). — "Kaupan kyltti roikkuu vaakasuoran, tasa-aineisen tangon päässä."
+- solutions.md:1 — useimmissa ratkaisuissa voimakuvio kuvataan vain sanoin ennen yhtälöitä (kuva on vain L3-04:ssä). — Lisää voimakuvio ainakin L2-01:een, L2-06:een ja L3-02:een.
 
 ## Checked
-- The diff changes one Kaava in the measuring-stick task: the row $\Sigma M = 0$ and the row $m g r_1 - M g r_2 = 0$ were replaced by one equality of the two moments. The form matches the $M_1 = M_2$ derivations in the other tasks.
-- r_1 and r_2 are defined first, then the moment balance, then M is solved symbolically to the end before Sijoitus.
-- Sijoitus, the answers (108,5 g … 110,2 g) and the Muunnokset are unchanged. The Muunnokset row still explains why g cancels.
-- No new terms, symbols or numbers, so tasks, levels and the other solutions are untouched by this diff. My earlier PASS stands.
+- Luin koko täyden paketin: tiivistelmäosan, kaikki 21 tehtävää ja ratkaisut.
+- Tasot 8, 8 ja 5 täyttävät vähimmäismäärät.
+- Aineisto- ja virhetehtävät (L2-05, L2-06, L2-07, L2-08, L3-05) vaativat aineiston tulkintaa tai arviointia.
+- Monivalintojen väärät vaihtoehdot perustuvat virhekäsityksiin, ja palaute korjaa ne.
+- Ratkaisut perustelevat momenttipisteen ja voimat; pistokoelaskut täsmäävät.
+- Kuvista saa tarvittavat arvot, eikä niissä ole lukuvastauksia.
+- Kuvat ja pitkät laskut ovat luettavia (tehtäväkuvakaappaukset 390 ja 1280 px); paketin 360 px -asettelutarkistus on läpäisty.

@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 67c743be0344cb80
+CONTENT-HASH: 2e1cfbcbc578c7b7
 
 ## Blocking
+- none
 
 ## Polish
-- content/en/FY7/fy7-14/exercises/exercises.json:336 — "The result has same order of magnitude" lacks the article (carried over from the previous report); write "The result has the same order of magnitude".
+- none
 
 ## Checked
-- Delta only: solutions.md L3-04 c) reflectance changed from 5.8 % to 5.7 %.
-- 5.7 % agrees with the exact thin-film maximum (5.67 %) for indices 1.00, 1.47 and 1.33; the minimum 2.0 % matches.
-- "Almost three times as strongly" still holds (5.7 : 2.0 is about 2.8).
-- The fi and fi-easy solutions give the same 5,7 %.
-- Figures and drawings: teacher approval only, no content change to judge.
-- Language checked: en. Hash 67c743be0344cb80 at start and end.
+- L3-02 (now uncoated, 4,3 %): 0.957^8 = 70.36 %, matches answers.py and the solution; adding the losses (65.6 %) falls outside tolerance.
+- L3-02 solution is followable: transmission per surface, product, then comparison with coated surfaces (90 %, about 20 points).
+- Level 3 still justified; the set still practises coatings elsewhere.
+- Hash unchanged at start and end.
+- en tolerances 0.045 agree with the solution ranges 1.27–1.36 and 12.0–12.9 µm; wording fixes read well.
+- Language checked: en.

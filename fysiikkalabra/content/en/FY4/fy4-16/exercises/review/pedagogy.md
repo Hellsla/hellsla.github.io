@@ -1,11 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 9b8a703eee5722e7
+CONTENT-HASH: de47d631c6a11645
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/en/FY4/fy4-16/exercises/exercises.json:155 (L2-04) — "and the lift takes 15.0 s" reads as the elevator — "and raising it takes 15.0 s".
+- content/en/FY4/fy4-16/exercises/exercises.json:155 (L2-04) — power is not taught in this lesson — add "Power is work divided by time."
+- content/en/FY4/fy4-16/exercises/exercises.json:448 (L3-05 b) — "has its average value over the whole distance" — "is constant over the whole distance, equal to its average".
+- content/en/FY4/fy4-16/exercises/solutions.md:224 (L1-06) — mg − N = ma appears without a free-body diagram — add a small one.
 
 ## Checked
-Delta round 1. The diff only removes the prefix "Example data: " from the task texts and capitalises the first letter. Numbers, symbols, figures, answers and feedback are unchanged. Each sentence still reads naturally and states its situation. The tasks still give the data the student needs, and no answer is disclosed. The change removes a label that interrupted the problem statement, so it helps the exercise levels and keeps the workload unchanged. Nothing outside the changed text is touched.
+- Full review: all exercise texts and feedback read; of the solutions, the principle, graph-reading, answer, sense-check and model-answer lines, not every formula or substitution line.
+- Script: force-diagram blocks and decimal numbers of each solution match Finnish.
+- L2-09 has its diagram before the equation.
+- Levels, distractors and feedback hold in translation.
+- No captures exist for this language; phone rendering not viewed.

@@ -1,8 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7af70989343bbd2e
+CONTENT-HASH: f3426ec47e0c51de
+
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+none
 
 ## Polish
-- sovella/tasks.json s16 intro still tells the student to think of the copper as nested conducting rings. With a slit that model alone suggests "no current, free fall". The model answer and the fixed second criterion explain the path along the slit edges; a later edit could add that in a solid tube the rings are connected.
+none
+
+## Checked
+Rajakulmakuva renderöity (suomenkielinen lähde, 360 px; sama koordinaattimuutos kaikissa kielissä): merkintä α₁ > α_r on oman kaarensa vieressä tiheämmässä aineessa eikä peitä säteitä; α_r erillään. Muuntajan vihjeen uusi lause on selvä.

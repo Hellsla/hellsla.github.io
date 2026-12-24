@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c2415909c3c70bbf
+CONTENT-HASH: 6e0c8f3f214d53f0
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:137 — the chain jumps from m/s · µs to cm; an intermediate $0{,}040\,\text{m}$ would show the conversion — optional.
+- inquiry.json:109 — "osuu rajapintaan suoraan" is less exact than perpendicular incidence, which the reflected shares assume — "kohtisuoraan".
 
 ## Checked
-- Scope: only the three new `pysahdy` blocks (teacher's scope note 2026-11-20).
-- Block 1 recomputed: $1540\,\text{m/s}\cdot 26\,\mu\text{s} = 0{,}0400\,\text{m} \approx 4{,}0\,\text{cm}$, depth $2{,}0\,\text{cm}$; two figures from the 26 µs datum; the round trip is stated in the block itself and in Ydinajatus.
-- Block 1 pre-empts no later item (Ennusta 65 µs, Tutki 40 µs, eye check 31,0 µs use other data).
-- Block 2: speed fixed by the tissue, so doubling $f$ halves $\lambda$ by $v = f\lambda$; consistent with the table above (0,31 → 0,15 mm).
-- Block 3: surface waves slower than P and S waves, arrive last, amplitude still largest; agrees with the chapter text and glossary.
-- Same numbers and claims as the standard Finnish blocks.
-- Hash c2415909c3c70bbf at start and end.
-
-## Vanhan sisällön löydökset
-- none
+- Full review: lesson, inquiry and exit ticket read; parts identical to the English packet were read there.
+- Recomputed in a script: layer B–C 3,08 cm (mistakes 6,16; 6,93), P-wave speed 8,4 km/s, tsunami 2,80 h (mistakes 88,7 h; 168 min; 10096 s), eye 2,40 cm (mistake 4,81); all agree.
+- The simplified text keeps the factor 2 of the echo, the long-wave condition of v = √(gh) and that S waves do not travel in the liquid outer core.
+- The shadow-zone limit 103° and the question at 145° agree.
+- Figures 5–7 viewed in fi-easy and 2–10 in English: values match the text.
+- One correct option in each choice; feedback physics right.
+- Hash the same at the start and the end.

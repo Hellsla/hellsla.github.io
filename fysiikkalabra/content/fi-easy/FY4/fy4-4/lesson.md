@@ -21,7 +21,7 @@ Kuvan vasemmalla puolella laatikko on levossa lattialla. Paino $\overline{G}$ ja
   <foreignObject x="396" y="5.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{vedetään}$</div></foreignObject>
   <foreignObject x="423.5" y="326" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <foreignObject x="440.5" y="209" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
-  <foreignObject x="530.5" y="253.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{T}$</div></foreignObject>
+  <foreignObject x="517.5" y="253.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{T}$</div></foreignObject>
   <foreignObject x="333.5" y="301.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{\mu}$</div></foreignObject>
   <foreignObject x="437.5" y="33.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
   <foreignObject x="513.5" y="345.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$\Sigma\overline{F}$</div></foreignObject>
@@ -96,9 +96,9 @@ Simulaation mallin arvot kärrylle näyttävät kaksi sääntöä. Kun kokonaisv
 Tästä saadaan vastaus alun kysymykseen. Moottori pyörittää vetäviä pyöriä, ja tie työntää renkaita eteenpäin. Tämä voima on yhtä suuri lastatussa ja tyhjässä autossa. Lastatun auton massa on paljon suurempi, joten sen kiihtyvyys jää pieneksi. Lastin paino ei vedä autoa taaksepäin, koska tien tukivoima kumoaa sen. Raskas lasti kyllä kasvattaa renkaiden vierimisvastusta, mutta pääsyy hitaaseen lähtöön on suuri massa.
 
 ```pysahdy
-Sama voima työntää tyhjää ja täyttä kauppakärryä. Kumpi lähtee liikkeelle nopeammin ja miksi?
+Sama kokonaisvoima vaikuttaa tyhjään ja täyteen kauppakärryyn. Kumpi kiihtyy enemmän ja miksi?
 ---
-Tyhjä kärry, koska sen massa on pienempi. Suuri massa vastustaa enemmän nopeuden muuttumista.
+Tyhjä kärry, koska sen massa on pienempi. Suuri massa vastustaa enemmän nopeuden muuttumista. Kaksinkertainen massa puolittaa kiihtyvyyden.
 ```
 
 ## Kaava: Newtonin toinen laki

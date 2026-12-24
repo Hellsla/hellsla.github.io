@@ -86,7 +86,7 @@ At the critical angle the angle of refraction is $90^\circ$, and $\sin 90^\circ 
 &\sin\alpha_\text{r} = \frac{n_2}{n_1}
 \end{aligned}
 ```
-where $\alpha_\text{r}$ is the critical angle measured from the normal to the boundary, $n_1$ is the refractive index of the substance the light comes from and $n_2$ is the refractive index of the substance the light is going into. A critical angle exists only when $n_1 > n_2$: otherwise $n_2 : n_1 \ge 1$. When the angle of incidence is larger than the critical angle, the light is totally internally reflected. The larger the difference between the refractive indices, the smaller the critical angle, as the graph shows.
+where $\alpha_\text{r}$ is the critical angle measured from the normal to the boundary, $n_1$ is the refractive index of the substance the light comes from and $n_2$ is the refractive index of the substance the light is going into. A critical angle exists only when $n_1 > n_2$: otherwise $n_2 : n_1 \ge 1$. When the angle of incidence is larger than the critical angle, the light is totally internally reflected. The smaller the ratio $n_2 : n_1$, the smaller the critical angle, as the graph shows.
 
 <svg data-fig="graph" viewBox="0 0 600 340" role="img" aria-label="Graph, to scale: the critical angle in degrees as a function of the refractive index n1 of a substance, when the other substance is air with refractive index 1.00. The curve falls from 90 degrees when n1 is 1.00, first steeply and then more gently. Marked points: water, n1 = 1.33, critical angle 48.8 degrees; glass, n1 = 1.50, 41.8 degrees; diamond, n1 = 2.42, 24.4 degrees." style="max-width:100%;font-size:24px">
   <line x1="149" y1="290" x2="149" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

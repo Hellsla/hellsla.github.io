@@ -19,5 +19,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy7-magneettivuon-tiheys": "The flux density $B$ (unit T) describes the strength and direction of a magnetic field.",
+    "card:fy7-magneettinen-voima": "A charge moving perpendicular to a magnetic field is acted on by $F = |q|vB$.",
+    "fy6-11": "In a uniform electric field the voltage is $U = Ed$, where $d$ is measured along the field.",
+    "card:fy4-tangentin-kulmakerroin": "The rate of change of a quantity at time $t$ is the slope of the tangent to its graph."
+  }
 }

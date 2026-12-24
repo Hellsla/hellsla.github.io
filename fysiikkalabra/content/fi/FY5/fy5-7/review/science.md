@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: d5dfa77c807d160e
+CONTENT-HASH: c4712c6533c4a5d3
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json koe-3 solution, Järkevyys — "kaksi täyttä huippua ja vähän päälle": with T = 2,20 s the 0–5 s window holds three peaks (0,55, 2,75, 4,95 s) but 2,27 oscillations — write "kaksi täyttä värähdystä ja vähän päälle".
-- lesson.md figure `ympyra` — while animating, the labels $A$, $x$, $2\pi t/T$ and the dashed height line are hidden in every keyframe, though the text and aria-label rely on them; for the visual reviewer.
+- `inquiry.json:375` — a footbridge deck at 0.50 Hz "kun sillalla juostaan tahdissa": running steps come at about 2.5–3 Hz, so the cause does not match the frequency. The calculation is right — drop the running, or use a slow swaying of the bridge.
+- The hook's detector takes 20 readings per second, while the simulated data have 10 points per second — use one rate if the hook is meant to describe the simulation's data.
 
 ## Checked
-- Definitions (periodic vs oscillatory motion, equilibrium, signed displacement, A vs 2A, T as same place and direction, f = 1/T, Hz) agree across theory, summary, glossary, checks and exit ticket.
-- Conditions stated: undamped, sinusoidal (spring; pendulum at small swings), t = 0 at the upward crossing, radians; GA Pro mapping B = 2π/T, D, C correct.
-- One script recomputed every number with my own formulas: Esimerkki 2,0 cm (degrees 0,18 cm), siirto 3,804 cm and mistakes 0,0877 / −3,80 / 8,0, Etsi virhe 1,1 Hz, tarkistus 2 0,556 Hz (1,11; 0,185; 0,81 m pendulum), tarkistus 3 0,800 s, 1,25 Hz, 0,378–0,482 m, kertaus and exit 2,0 Hz; all match lesson-answers.py.
-- Sim data regenerated independently: koe 1 d = 1,85 / 0,13 / 3,70 cm; koe 2 N = 6, 3, f = 1,25, 0,625 Hz; koe 3 best A = 8,5 cm, T = 2,20 s, d = 0,127 cm, with d = 0,89 / 0,84 cm at 2,15 / 2,25 s, so the answer is unambiguous.
-- Experiments isolate their parameter (koe 1 locks T = 1,60 s, koe 2 locks A = 6,0 cm); slider grids reach every named value; simState gives d, N, f, A.
-- sim.js implements the calc box exactly (model, mean |residual|, N = ⌊5/T⌋, f = 1/T); one scale for weight and graph on wide screens; values called model values.
-- Each prediction and choice item has exactly one correct option; distractor feedback is right; option figures match captions.
-- Figures to scale: kuvaaja (4 cm, 0,8 s, arrows placed right), sovitus (points ±3,1 cm, 3T = 3,6 s), osat and ympyra keyframes sinusoidal and consistent.
-- Vaihe (C = π/2 at release from an extreme) and C ≈ 0 in tarkistus 3 are right.
-- Scope inside FY5 central content; no ω; harmonic force deferred explicitly.
+- Read: the whole packet (lesson.md, inquiry.json, answers script, exit ticket, sim-spec, sim.js, guardrails).
+- Looked at: 12 figure captures and the simulation at 390 px. The exercise set was not judged.
+- Data sets rebuilt from the generator in sim.js: d = 0.126, 3.705 and 1.849 cm for A = 6, 12 and 3 cm, as the feedback says (0.13; 3.70; 1.85).
+- Best fit by a search over every A in 0.5 cm and T in 0.05 s steps: 6.0 cm and 1.60 s; 4.5 cm and 0.80 s; 8.5 cm and 2.20 s. Each is the only best one.
+- By hand: example 2.0 cm; siirto 4.0 cm · sin 1.257 = 3.80 cm; tarkistus-2 0.556 Hz.
+- Accepted bands: koe-3 2.134–2.266 s, siirto 3.724–3.876 cm, tarkistus-2 0.549–0.571 Hz. No listed mistake is inside; the sign error −3.8 is rejected.
+- Figures: amplitude from the equilibrium level, period between like points, circle and sine curve at the same phase (figure 8), 3T = 3.6 s (figure 9).
+- The data are called simulated throughout.

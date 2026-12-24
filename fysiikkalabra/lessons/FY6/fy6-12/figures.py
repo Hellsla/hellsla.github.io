@@ -46,7 +46,7 @@ def kentta():
     # left: a ball above the ground
     f.rect(24, 262, 250, 14, SAND_LIGHT, INK, 2)
     f.circle(110, 92, 16, ALUMINIUM, INK, 2.5)
-    f.arrow(110, 110, 110, 172, FORCE, 4, 16)
+    f.arrow(110, 108, 110, 172, FORCE, 4, 16)
     f.tex(124, 148, r"m\overline{g}", "start", FORCE)
     bracket(f, 214, 92, 262)
     f.tex(226, 177, "h", "start", w=24)
@@ -59,7 +59,7 @@ def kentta():
         f.arrow(x, 84, x, 252, FIELD, 2.5, 14)
     f.tex(384, 196, r"\overline{E}", "start", FIELD)
     charge(f, 440, 90)
-    f.arrow(440, 106, 440, 172, FORCE, 4, 16)
+    f.arrow(440, 103, 440, 172, FORCE, 4, 16)
     f.tex(452, 148, r"q\overline{E}", "start", FORCE)
     bracket(f, 562, 68, 268)
     f.tex(574, 168, "d", "start", w=22)
@@ -82,9 +82,9 @@ def tasapotentiaali():
         f.tex(x0 - 14, y, fi(v) + r"\,\text{V}", "end", POT, w=86)
     f.tex(x0 - 14, top, r"200\,\text{V}", "end", POT, w=86)
     f.tex(x0 - 14, bot, r"0\,\text{V}", "end", POT, w=86)
-    for x in (230, 350, 430):
+    for x in (220, 320, 420):
         f.arrow(x, top + 12, x, bot - 14, FIELD, 2.5, 14)
-    f.tex(242, top + (bot - top) * 3 / 8, r"\overline{E}", "start", FIELD)
+    f.tex(232, top + (bot - top) * 3 / 8, r"\overline{E}", "start", FIELD)
     bracket(f, 500, bot - (bot - top) / 4, bot)
     f.tex(512, bot - (bot - top) / 8, r"1{,}0\,\text{cm}", "start", w=78)
     bracket(f, 500, top, top + (bot - top) / 4)

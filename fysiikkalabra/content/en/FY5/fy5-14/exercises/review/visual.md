@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c20352cb9b8b18de
-SCOPE: delta added-exercise from 5479add3843adb41 base 16be6589b711
+CONTENT-HASH: e88234f6b7317ae2
+
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy5-14-L1-11 — the 20 kHz comparison in Reasonableness could state the number: "about $1.7\,\text{cm}$".
+- [Minor] figure fy5-14/huojunta-ratkaisu — "slows down" and "speeds up: observed" have no subject — write "beats slow down" and "beats speed up: observed".
 
 ## Checked
-- Opened fy5-14 open-exercises-1280-10 and -11 (new task, wrong-choice feedback, full solution). Aligned chain, conversion row, answer and reasonableness blocks fine.
+- Delta: new solution figure, own element captures at 360 px (2x) and 1280 px, English page: translated labels fit, axis and spans readable, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · English 5 · accessibility 4

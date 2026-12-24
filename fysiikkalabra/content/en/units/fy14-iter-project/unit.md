@@ -101,7 +101,7 @@ The **technical** challenges come from building parts that have never existed. I
 
 The **organisational** challenges come from sharing. A coil made in one country must fit a part made in another, so thousands of interfaces must be managed. Decisions need the agreement of seven Members with their own budgets and politics. The United States left the project in 1998 and came back in 2003, and the United Kingdom left after Brexit.
 
-As of November 2026, assembly is moving faster: in July 2026 the sixth of nine vacuum vessel modules was lowered into the pit, about six months ahead of the new schedule.
+As of December 2026, assembly is moving faster: in July 2026 the sixth of nine vacuum vessel modules was lowered into the pit, about six months ahead of the new schedule, and the seventh followed in November 2026.
 
 ## Common misconception
 

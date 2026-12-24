@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6729417f118698d9
+CONTENT-HASH: 992ddd0a5a1fdb29
 
 ## Blocking
 
 ## Polish
-- [Minor] sim at 390 px — the colour legend is folded into a box "Assumptions of the model and explanation" next to the other assumption/explanation boxes, so the key to the colours is hidden (shared component behaviour, not this diff); shorten the note so it shows as in Finnish.
+- [Minor] meta.json `prior`, flux density row — "(unit T)" sets the unit symbol in plain text beside LaTeX $B$ — write $\text{T}$ at the next edit.
+- [Minor] inquiry.json model (unchanged since last pass) — two sentences in a row begin "When you move the coil yourself" — merge: "When you move the coil yourself, the voltage is calculated from your speed, which is at most $0.5\,\text{m/s}$."
 
 ## Checked
-batch delta review: fig-1…5,7-390, sim-390 (and fi sim-t25 for the even field tint), own 390 px render of the exit-ticket answer; no clipping or broken maths.
+- intro-1280, stage-tutki-390-3 (conclusion prompt "product" wraps cleanly).
+- Own 390 px renders from preview/: top screen, Prior knowledge box opened (four rows, formulas render, no overflow).
+- Delta only; figures, simulation and exercises not reopened.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

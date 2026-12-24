@@ -1,22 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 2ad7083dd45f5c91
-Mode: delta (Formula steps rewritten as aligned derivations from the basic equations)
-Round 1
+CONTENT-HASH: eff179880a88aacb
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- exercises.json (L1-08) — the hint speaks of "the measured time", but here the time is asked for — "what distance does the sound travel before the echo is heard?" (carried over).
 
 ## Checked
-- All 12 Formula diffs: each chain starts from $s = vt$ (with $s = 2d$, $2L$ or $3L$ as the geometry says), $v = f\lambda$ or the law of reflection, and is solved in symbols to the old end formula that the Substitution uses. Every row was checked.
-- L1-05, L1-08 and L2-03: echo distances halve the path, $d = vt/2$, and $D = v(t_1+t_2)/2$ is right.
-- L2-05: the offset $t_0$ cancels in $t_4 - t_1$, giving $v = 2(d_4-d_1)/(t_4-t_1)$.
-- L2-01 and L3-02: the wavefront geometry $s = d\sin\alpha$ with $s = v\Delta t$ is consistent both ways.
-- L2-07: $\varphi = \alpha + \beta$ with $\beta = \alpha$ gives $\alpha = \varphi/2$.
-- L2-10: at a constant speed, $v = f\lambda = 2f\lambda'$, so $\lambda' = \lambda/2$ and $b/\lambda' = 2b/\lambda$. The constant-speed condition is still stated.
-- L3-04: $d = vt/2$ per row, then the slope angle from $\tan\theta = \Delta d/\Delta x$.
-- The non-formula hunks are only paragraph splits (script: identical text).
-- Substitutions, answers and tolerances are unchanged. Spot-recomputed: 3.0 cm, 240 m, 48 ms, 0.75 s, 5.0 m/s, 188.65 m, 381 Hz, 32°, 22.0°, 4.5 s, 32 cm/s and 3.0.
-- Hash is the same at the start and the end. The SCOPE line in the packet belongs to the earlier report, so no SCOPE line is given here.
+- Every numeric answer recomputed from the task text in one script with own formulas; all agree with the file.
+- Side by side with answers.py: all 18 numbers agree; mistake values recomputed as well.
+- L2-05: the constant delay cancels in the difference, 120 m / 0.350 s = 343 m/s; about 0.040 s fits the middle rows.
+- L2-08 order D, A, C, B follows from λ : b = 0.25, 0.50, 1.3, 2.5.
+- L3-04 depths and slopes: steepest 35.1° between 40 and 60 m; the reason why the model underestimates the depth on a slope is right.
+- L3-05: b/λ = 1.8, 200 and 1200; the comparison with the mountain's width is limited to diffraction at its edges.
+- Figures: wavefronts on gridlines 1 and 5, gap between lines 1 and 7, 64° between the rays; the answers are not shown.
+- One correct option in L1-06 and L1-07, and every wrong option's feedback is right.
+- Hash the same at the start and the end.

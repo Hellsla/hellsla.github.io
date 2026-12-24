@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d4a3843f23181385
+CONTENT-HASH: 0471c4206702f700
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- exercises.json fy3-8-L2-11, choice $10^{-1}$ m: with the stated rule, the likeliest way to pick it is $0.48 = 4.8\cdot10^{-1}$ with the rule ignored, but the feedback only names reading $\Delta T$ as 4 K. Add: "Jos sait $0{,}48\,\text{m}$, kerroin $4{,}8$ on yli $3$, joten suuruusluokka on $10^{0}\,\text{m}$."
-- solutions.md fy3-8-L2-11, head estimate: the step $4\cdot10^{1} \approx 10^{2}$ does not say why. Add: "Koska $4 > 3$, $4\cdot10^{1}$ pyöristyy arvoon $10^{2}$."
+None.
+
 ## Checked
-- Delta only: task's order-of-magnitude rule (threshold 3) and the solution's head-estimate paragraph.
-- The rule is stated before the student answers and does not disclose the answer.
-- Head estimate $10^{-5+3+2} = 10^{0}$ m agrees with 0.48 m and the key.
-- All distractors stay consistent under the new rule (0.012, 0.048, 4.8 m).
-- Range check 0.36–0.60 m gives the same order of magnitude.
-- No captures listed; none opened.
+- Delta: only the NASA source link (sea-level to sea-leve). The odd spelling is right: requested today, sea-leve answers 200 and sea-level 404.
+- Task text, data, answer and unit unchanged in the diff.
+- Read the packet (diff, brief, previous report) only; no captures or other tasks re-read.

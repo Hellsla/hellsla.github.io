@@ -404,11 +404,11 @@ $$, that is, above the reference level $300\,\tfrac{\text{Bq}}{\text{m}^3}$, so 
 **Reasonableness:** Check: $4.0\,\text{mSv} \cdot \dfrac{58.75}{94} \cdot 0.80 = 4.0\,\text{mSv} \cdot 0.625 \cdot 0.80 = 2.0\,\text{mSv}$. The concentration must decrease by about $78\,\%$ (from $270$ to $58.75$), which is a large change but one that radon remediation can achieve.
 
 ## fy8-13-L3-05
-**Given:** dose rate at a distance of $1.0\,\text{m}$ behind a concrete wall from the table (at thicknesses $0$, $4.0$, $8.0$ and $12.0\,\text{cm}$: $240$, $121$, $60.5$ and $29.8\,\mu\text{Sv/h}$), distance of the workstation $r_2 = 2.0\,\text{m}$, thickness of the wall $d = 10\,\text{cm}$, dose limit $H = 25\,\mu\text{Sv}$
+**Given:** dose rate at a distance of $1.0\,\text{m}$ behind a concrete wall from the table (at thicknesses $0$, $4.0$, $8.0$ and $12.0\,\text{cm}$: $240$, $121$, $60.5$ and $29.8\,\mu\text{Sv/h}$), distance of the workstation $r_2 = 2.0\,\text{m}$, thickness of the wall $d = 10\,\text{cm}$, dose constraint $H = 25\,\mu\text{Sv}$
 
 **Asked:** a) the half-value thickness of concrete $d_{1/2}$, b) the dose rate at the workstation, c) the longest working time $t$ in hours, d) one assumption that may make the working time too long
 
-**Principle:** Concrete halves the dose rate at every half-value thickness, and distance reduces it according to the inverse-square law. The two effects are independent, so their factors are multiplied. The dose rate at the workstation is constant, so the permitted time is the dose limit divided by the dose rate.
+**Principle:** Concrete halves the dose rate at every half-value thickness, and distance reduces it according to the inverse-square law. The two effects are independent, so their factors are multiplied. The dose rate at the workstation is constant, so the permitted time is the dose constraint divided by the dose rate.
 
 **Reading the table:** In the table $$
 240 \to 121 \to 60.5 \to 29.8\,\mu\text{Sv/h}
@@ -434,7 +434,7 @@ $$
 \end{aligned}
 $$; c) $t = \dfrac{25\,\mu\text{Sv}}{10.61\,\mu\text{Sv/h}} = 2.357\,\text{h}$
 
-**Answer:** $2.3\,\text{h}$. The exact result $2.357\,\text{h}$ is rounded down because the dose limit $25\,\mu\text{Sv}$ is a maximum: rounding up would give $2.4\,\text{h}$ and a dose of $25.5\,\mu\text{Sv}$, which would exceed the limit. The dose rate in part b) is about $11\,\mu\text{Sv/h}$.
+**Answer:** $2.3\,\text{h}$. The exact result $2.357\,\text{h}$ is rounded down because the dose constraint $25\,\mu\text{Sv}$ is a maximum: rounding up would give $2.4\,\text{h}$ and a dose of $25.5\,\mu\text{Sv}$, which would exceed the limit. The dose rate in part b) is about $11\,\mu\text{Sv/h}$.
 
 **Model answer on part d):** The formula assumes that the photons hitting the concrete are either absorbed or pass through with the same proportion. In reality some of the gamma radiation scatters in the wall and the surroundings, and the scattered radiation can raise the dose rate at the workstation above the calculated value.
 
@@ -532,11 +532,11 @@ $$
 **Reasonableness:** At the thickness $10\,\text{cm}$ the dose rate is $20\,\mu\text{Sv/h}$ and at $15\,\text{cm}$ it is $10\,\mu\text{Sv/h}$. The thickness $12\,\text{cm}$ lies between them, closer to $10\,\text{cm}$, so straight interpolation would give about $16\,\mu\text{Sv/h}$. The curve is convex and runs below the straight line, so the value is slightly smaller, and the result $15\,\mu\text{Sv/h}$ is reasonable.
 
 ## fy8-13-L3-06
-**Given:** graph: dose rate behind a concrete wall as a function of thickness, thickness of the wall $d = 20\,\text{cm}$, dose limit $H = 20\,\mu\text{Sv}$, length of the shift $8\,\text{h}$
+**Given:** graph: dose rate behind a concrete wall as a function of thickness, thickness of the wall $d = 20\,\text{cm}$, dose constraint $H = 20\,\mu\text{Sv}$, length of the shift $8\,\text{h}$
 
 **Asked:** a) the dose rate $\dot{H}$ at the workstation, b) the longest working time $t$ in hours, c) the smallest thickness $d$ of the wall for a shift of $8\,\text{h}$, d) one assumption of the model and its effect on the thickness of the wall
 
-**Principle:** The dose rate is assumed constant, so the dose accumulates evenly: $H = \dot{H} t$. The permitted time is the dose limit divided by the dose rate. The smallest thickness of the wall follows from the requirement that the dose rate may not exceed $\dot{H}_\text{max} = H/t$.
+**Principle:** The dose rate is assumed constant, so the dose accumulates evenly: $H = \dot{H} t$. The permitted time is the dose constraint divided by the dose rate. The smallest thickness of the wall follows from the requirement that the dose rate may not exceed $\dot{H}_\text{max} = H/t$.
 
 **Reading the graph:** At $d = 20\,\text{cm}$ the curve is on the grid line $5\,\mu\text{Sv/h}$, so $\dot{H} = 5.0\,\mu\text{Sv/h}$. In part c) the permitted dose rate is $20\,\mu\text{Sv} : 8.0\,\text{h} = 2.5\,\mu\text{Sv/h}$. The curve reaches $2.5\,\mu\text{Sv/h}$ at the right edge of the graph, at $d = 25\,\text{cm}$.
 
@@ -561,11 +561,11 @@ $$
 \end{aligned}
 $$
 
-**Answer:** b) $4.0\,\text{h}$, two significant figures like the dose limit $20\,\mu\text{Sv}$ and the dose rate read from the graph, $5.0\,\mu\text{Sv/h}$. In part c) the wall must be at least $25\,\text{cm}$ thick.
+**Answer:** b) $4.0\,\text{h}$, two significant figures like the dose constraint $20\,\mu\text{Sv}$ and the dose rate read from the graph, $5.0\,\mu\text{Sv/h}$. In part c) the wall must be at least $25\,\text{cm}$ thick.
 
 **Model answer on part d):** The model assumes that the dose rate is constant and that only the radiation coming directly through the wall is counted. In reality gamma radiation scatters in the wall and from the surfaces of the room, and the scattered radiation increases the dose rate at the workstation.
 
-The reading accuracy of the graph is also limited. The wall should therefore be made thicker than the $25\,\text{cm}$ of part c), so that there is a margin to the dose limit.
+The reading accuracy of the graph is also limited. The wall should therefore be made thicker than the $25\,\text{cm}$ of part c), so that there is a margin to the dose constraint.
 
 **Reasonableness:** The thickness $20\,\text{cm}$ is four half-value thicknesses ($4 \cdot 5.0\,\text{cm}$), so the dose rate is $80 : 2^4 = 5.0\,\mu\text{Sv/h}$. The time $4.0\,\text{h}$ times the dose rate $5.0\,\mu\text{Sv/h}$ gives $20\,\mu\text{Sv}$. At $25\,\text{cm}$, five half-value thicknesses, the dose rate is $80 : 2^5 = 2.5\,\mu\text{Sv/h}$, and $8.0\,\text{h}$ gives $20\,\mu\text{Sv}$.
 

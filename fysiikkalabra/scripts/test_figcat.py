@@ -129,6 +129,11 @@ expect("a unit's Sovella figure id resolves", _fc.exists("fy9-liike-sovella/" + 
 expect("a unit's and an investigation's own figure ids resolve (figimage, FY14 and FY10)", _fc.exists("fy14-plasma/hero") and _fc.exists("fy10-heiluri/hero") and not _fc.exists("fy14-plasma/nope"), "exists()")
 import reviews as _rv                                   # figcat knowing an investigation's or a unit's figure must not change the hash a teacher approval row names (reviews.figure_hash draws these as figures.py does)
 expect("a figure of an investigation approved before figcat knew its owner is still approved", _rv.approved("fy10-hiuksen-paksuus/model"), "approved()")
+# an earlier commit's figures.py (reviews.Commit.read) may use __file__, as the working tree's does: an exercise set held back for review draws from it
+_code = 'import pathlib\nFIGURES = {"f": lambda: "<svg>" + pathlib.Path(__file__).name + "</svg>"}\n'
+try: _svg = _fc.render("fy9-liike-sovella/f", read=lambda rel: _code, raw=True)
+except NameError as e: _svg = repr(e)
+expect("figures.py read from a commit sees __file__", "figures.py</svg>" in _svg, _svg)
 shutil.rmtree(T, ignore_errors=True)
 print("all figure catalog tests passed" if not failures else f"{len(failures)} FAILED: {', '.join(failures)}")
 sys.exit(1 if failures else 0)

@@ -1,28 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 06f9a2c2f9c5f7dc
-SCOPE: delta added-exercise from 7165b6789e1e247e base 7c23a78e2fbb
+CONTENT-HASH: faa67adc4eee7c81
 
 ## Blocking
 
 ## Polish
-- solutions.md:282 — the head-estimate row "$2{,}6\cdot10^{-38} : 2{,}5\cdot10^{-21}$" can be read either way (a : b · c). The value $9{,}4\cdot10^{-8}$ is right. Brackets or a \frac would remove the ambiguity. This is optional.
+- exercises.json L1-02, hint for 0,0002107: "Vakio $k$ sisältää metrin" — the metre is in the unit of the constant; the fi-easy wording ("Vakion $k$ yksikössä on metri, joten etäisyys sijoitetaan metreinä") is more exact.
 
 ## Checked
-- Delta only: fy6-10-L2-11 (task, choices, reasons, solution, answers.py lines).
-- Previous A fixed: the $10^{-11}$ feedback now names an exponent slip ($-9$ instead of $-11$), with no pm/nm label.
-  - $r$ 100 times too large gives $F$ $10^{4}$ times too small: $8{,}21\cdot10^{-12}\,\text{N}$, decade −11.
-  - The ratio $10^{4}$ is checked.
-- The previous polish is done: the task gives $r$ in one form only.
-- Law: Coulomb $F = k\,\lvert q_1q_2\rvert : r^2$, the brief's form. MAFY $k = 8{,}988\cdot10^{9}$, $e = 1{,}602\cdot10^{-19}\,\text{C}$. The point-charge picture is a fair simplification (C).
-- Recomputed: $F = 8{,}21\cdot10^{-8}\,\text{N}$, which is $10^{-7}$. R1: the mantissa 8,2. R2: $r = 0{,}50\ldots0{,}60\cdot10^{-10}\,\text{m}$ gives $9{,}23$ and $6{,}41\cdot10^{-8}\,\text{N}$, both $10^{-7}$. answers.py's asserts pass.
-- Other wrong choices:
-  - $5{,}3\cdot10^{-10}\,\text{m}$ gives $8{,}2\cdot10^{-10}$ (−9), and the factor $10^{2}$ is right.
-  - The value read as cm, $5{,}3\cdot10^{-13}\,\text{m}$, gives $8{,}2\cdot10^{-4}$ (−3).
-- Reasons:
-  - Without the square: $4{,}35\cdot10^{-18}\,\text{N}$.
-  - With 1 C each: $3{,}2\cdot10^{30}\,\text{N}$.
-  - Gravity is negligible.
-  - Exactly one reason is correct.
-- The gravity numbers are removed from the feedback and the solution, and what remains is right.
-- Järkevyys: $a = F : m_\text{e} = 9{,}0\cdot10^{22}\,\text{m/s}^2$, which is right.
-- Hash read at the start and at the end: the same.
+- Delta only: the mistake hints added since the passed version, and commit ca2e056400 ($k$ set as a symbol in L1-02).
+- All 17 mistake values and their 13 answers recomputed from the task texts with k = 8,988 · 10⁹ N·m²/C²; all match.
+- Each hint names the error that gives its value: r instead of r² (L1-02, L1-05, L1-09, L2-02, L2-07, L2-09), centimetres left in (L1-02), square root missing (L2-01), inverted ratio (L2-02), charge sharing (L2-03), mass used as weight (L2-04), one force only (L3-01), wrong charge as origin (L3-03), wrong region (L3-04), half the distance (L3-05).
+- No mistake value is inside its answer's tolerance.
+- Hash the same at the start and at the end.

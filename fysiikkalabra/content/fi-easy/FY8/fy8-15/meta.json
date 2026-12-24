@@ -40,5 +40,9 @@
       "term": "perusvuorovaikutus",
       "explain": "Yksi neljästä tavasta, joilla hiukkaset vaikuttavat toisiinsa: vahva, sähkömagneettinen, heikko ja gravitaatio."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy8-beeta-hajoaminen": "$\\beta^-$-hajoamisessa neutroni muuttuu protoniksi, elektroniksi ja antineutriinoksi.",
+    "card:fy8-reaktioenergia": "$Q = (m_\\text{alku} - m_\\text{loppu})c^2$. Massan yksikkö voi olla $\\text{MeV}/c^2$."
+  }
 }

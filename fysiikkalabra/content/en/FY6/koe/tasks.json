@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the whole module: DC circuits and measurements, Ohm's law, connections of resistors and Kirchhoff's laws, electric power and electric energy, source voltage and batteries, Coulomb's law, the uniform electric field and potential, the capacitor, the diode and the LED, and electrical safety. Use, when needed, $g = 9.81\\,\\text{m/s}^2$, the elementary charge $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$ and the constant of Coulomb's law $k = 8.99 \\cdot 10^{9}\\,\\text{N} \\cdot \\text{m}^2/\\text{C}^2$. The internal resistance of voltage sources is negligible unless the task says otherwise. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
+ "intro": "The exam covers the whole module: DC circuits and measurements, Ohm's law, connections of resistors and Kirchhoff's laws, electric power and electric energy, source voltage and batteries, Coulomb's law, the uniform electric field and potential, the capacitor, the diode and the LED, and electrical safety. Use, when needed, $g = 9.81\\,\\text{m/s}^2$, the elementary charge $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$ and the constant of Coulomb's law $k = 8.99 \\cdot 10^{9}\\,\\text{N} \\cdot \\text{m}^2/\\text{C}^2$. The internal resistance of voltage sources is negligible unless the task says otherwise. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps. In calculation tasks, also assess briefly whether the result is reasonable.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -52,7 +52,7 @@
      "id": "b",
      "kind": "choice",
      "points": 2,
-     "text": "A student wants to measure the current of a lamp but by mistake connects the ammeter across the terminals of the lamp, that is in parallel with the lamp. What happens?",
+     "text": "A student wants to measure the current of a lamp but by mistake connects the ammeter across the terminals of the lamp, that is in parallel with the lamp. What happens? Here the internal resistance of the battery is taken into account.",
      "options": [
       "The lamp goes out, and a large current flows through the ammeter.",
       "The ammeter shows the current of the lamp correctly, but the reading is inaccurate.",
@@ -167,7 +167,7 @@
      "id": "j",
      "kind": "choice",
      "points": 2,
-     "text": "The group cable of a home is protected by a $10\\,\\text{A}$ fuse, and the mains voltage is $230\\,\\text{V}$. The appliances of the group are in parallel, and their powers are the powers they take from the mains. In which case do the appliances switched on at the same time overload the group, that is, is their total current greater than the rated current of the fuse?",
+     "text": "The circuit cable of a home is protected by a $10\\,\\text{A}$ fuse, and the mains voltage is $230\\,\\text{V}$. The appliances on the circuit are in parallel, and their powers are the powers they take from the mains. In which case do the appliances switched on at the same time overload the circuit, that is, is their total current greater than the rated current of the fuse?",
      "options": [
       "three $700\\,\\text{W}$ heaters",
       "a vacuum cleaner $1600\\,\\text{W}$ and a television $150\\,\\text{W}$",
@@ -201,6 +201,7 @@
   {
    "id": "fy6-k2",
    "title": "A resistor and an incandescent lamp",
+   "rasti": true,
    "source": "example",
    "source_note": "The measurement results have been made up as an example; they are not the results of a real measurement.",
    "text": "A student measured the characteristic curves of a resistor and a small incandescent lamp. The student connected the component in turn to an adjustable voltage source and measured the voltage $U$ of the component with a voltmeter and the current with an ammeter. The table shows the current of the resistor $I_R$ and the current of the lamp $I_\\text{L}$ at the same voltages.\n\n| $U\\ (\\text{V})$ | $I_R\\ (\\text{mA})$ | $I_\\text{L}\\ (\\text{mA})$ |\n|---|---|---|\n| $0$ | $0$ | $0$ |\n| $0.50$ | $28$ | $76$ |\n| $1.0$ | $55$ | $112$ |\n| $2.0$ | $112$ | $165$ |\n| $3.0$ | $166$ | $204$ |\n| $4.0$ | $223$ | $241$ |\n| $5.0$ | $277$ | $270$ |\n| $6.0$ | $334$ | $300$ |",
@@ -221,9 +222,15 @@
        "detail": "The points of the resistor and the lamp are distinguishable, for example with different markers or colours."
       },
       {
-       "key": "graph_fit",
-       "points": 2,
-       "detail": "A line through the origin has been fitted to the points of the resistor, and a smooth curve that starts at the origin and curves upwards to the points of the lamp."
+       "text": "I fitted a straight line through the origin to the points of the resistor.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I fitted a smooth upward-curving curve from the origin to the lamp points and did not join either component's points into a broken line.",
+       "tag": "graph",
+       "points": 1,
+       "detail": "A smooth curve, not a broken line."
       }
      ]
     },
@@ -239,9 +246,15 @@
      },
      "criteria": [
       {
-       "key": "graph_read",
-       "points": 2,
+       "text": "I read two points far apart on the line of the resistor, fitted a line with a calculator or calculated the $U : I$ values of the measured points.",
+       "tag": "graph",
+       "points": 1,
        "detail": "The slope is read from the line, for example from the points $(0;\\ 0)$ and $(300\\,\\text{mA};\\ 5.4\\,\\text{V})$."
+      },
+      {
+       "text": "I calculated the resistance as the ratio $\\Delta U : \\Delta I$, as the slope of the fitted line or as the mean of the $U : I$ values.",
+       "tag": "graph",
+       "points": 1
       },
       {
        "key": "units_precision",
@@ -271,7 +284,7 @@
      ],
      "criteria": [
       {
-       "text": "Calculates the resistance as the ratio of the voltage to the current, $R = U : I$, not from the steepness of the curve.",
+       "text": "I calculated the resistance of the lamp as the ratio $R = U : I$, not from the steepness of the curve.",
        "tag": "math",
        "points": 1
       },
@@ -281,9 +294,14 @@
        "detail": "At $1.0\\,\\text{V}$ $R \\approx 8.9\\,\\Omega$ and at $6.0\\,\\text{V}$ $R \\approx 20\\,\\Omega$."
       },
       {
-       "text": "Explains that a larger current heats the filament, and the resistance of a metal increases as the temperature rises, because the stronger thermal motion of the atoms makes it harder for the electrons to move.",
+       "text": "I wrote that a larger current heats the filament.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "I wrote that the resistance of a metal increases with temperature, because the stronger thermal motion of the atoms makes it harder for the electrons to move.",
+       "tag": "concept",
+       "points": 1
       }
      ]
     },
@@ -291,13 +309,13 @@
      "id": "d",
      "kind": "calc",
      "points": 4,
-     "text": "The lamp and the resistor are connected in series, and the series connection is connected to a $6.0\\,\\text{V}$ voltage source. Using the graphs, determine the current in the circuit and the voltage of the lamp.",
+     "text": "The lamp and the resistor are connected in series, and the series connection is connected to a $6.0\\,\\text{V}$ voltage source. Using the graphs, determine the current in the circuit and the voltage of the lamp. Find the current at which the sum of the voltages is $6.0\\,\\text{V}$.",
      "answer": [
       {
        "name": "I",
        "value": 0.189,
        "unit": "A",
-       "tolerance": 0.05
+       "tolerance": 0.06
       },
       {
        "name": "U",
@@ -308,12 +326,17 @@
      ],
      "criteria": [
       {
-       "text": "Justifies that in a series connection the same current flows through both and the voltages add up according to Kirchhoff's voltage law: $U_R + U_\\text{L} = 6.0\\,\\text{V}$.",
+       "text": "I wrote that in the series connection the same current flows through the lamp and the resistor.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Finds from the graphs the current at which the sum of the voltages is $6.0\\,\\text{V}$, for example by trying different currents or by drawing the sum curve.",
+       "text": "I wrote $U_R + U_\\text{L} = 6.0\\,\\text{V}$ according to Kirchhoff's voltage law.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I found from the graphs the current at which the voltages add up to $6.0\\,\\text{V}$ and showed how I found it.",
        "tag": "graph",
        "points": 1
       },
@@ -339,6 +362,7 @@
   {
    "id": "fy6-k3",
    "title": "An LED indicator light",
+   "rasti": true,
    "source": "example",
    "text": "A student builds an indicator light into a device. The voltage source is a USB connection whose voltage is $5.0\\,\\text{V}$. According to the manufacturer the voltage of a red LED is $2.0\\,\\text{V}$ when its current is $10\\text{–}20\\,\\text{mA}$. The current of the LED is to be $15\\,\\text{mA}$, and the LED and a series resistor are connected in series.",
    "parts": [
@@ -363,9 +387,15 @@
      ],
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
+       "text": "I wrote Kirchhoff's voltage law $U = U_R + U_\\text{D}$.",
+       "tag": "math",
+       "points": 1,
        "detail": "Kirchhoff's voltage law $U = U_R + U_\\text{D}$ and Ohm's law $U_R = RI$, so $R = \\tfrac{U - U_\\text{D}}{I}$."
+      },
+      {
+       "text": "I used Ohm's law $U_R = RI$ and solved for the series resistance, $R = \\tfrac{U - U_\\text{D}}{I}$, before substituting any numbers.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -405,7 +435,7 @@
        "detail": "$I = \\tfrac{U_R}{R} \\approx 13.5\\,\\text{mA}$."
       },
       {
-       "text": "Calculates the error limit of the meter: $\\Delta U \\approx 0.035\\,\\text{V}$, that is about $1.2\\,\\%$.",
+       "text": "I calculated the error limit of the meter: $\\Delta U \\approx 0.035\\,\\text{V}$, about $1.2\\,\\%$.",
        "tag": "experiment",
        "points": 1
       },
@@ -443,9 +473,14 @@
      ],
      "criteria": [
       {
-       "text": "In connection 1 the currents of the branches add up according to Kirchhoff's current law, $I = 2 \\cdot 13.6\\,\\text{mA} \\approx 27\\,\\text{mA}$. In connection 2 the same current $\\tfrac{5.0\\,\\text{V} - 4.0\\,\\text{V}}{68\\,\\Omega} \\approx 14.7\\,\\text{mA}$ flows through all the components.",
+       "text": "I calculated the total current of connection 1 as the sum of the branch currents, about $27\\,\\text{mA}$.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "I calculated the current of connection 2, about $14.7\\,\\text{mA}$, which flows through all the components.",
+       "tag": "concept",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -453,7 +488,7 @@
        "detail": "The power of the source $P = UI$: about $136\\,\\text{mW}$ and $74\\,\\text{mW}$."
       },
       {
-       "text": "The share of the LEDs in the power is about $40\\,\\%$ in connection 1 and about $80\\,\\%$ in connection 2.",
+       "text": "I calculated the share of the LEDs in the power: about $40\\,\\%$ in connection 1 and about $80\\,\\%$ in connection 2.",
        "tag": "math",
        "points": 1
       }
@@ -463,20 +498,20 @@
      "id": "d",
      "kind": "word",
      "points": 3,
-     "text": "The voltage of an LED varies from one individual to another: the voltage of each LED can be $1.9\\text{–}2.1\\,\\text{V}$. Estimate how much this can change the current of the LEDs in each connection. Which connection do you recommend? Justify your answer.",
+     "text": "The voltage varies from one LED to another: the voltage of each LED can be $1.9\\text{–}2.1\\,\\text{V}$. Estimate how much this can change the current of the LEDs in each connection. Which connection do you recommend? Justify your answer.",
      "criteria": [
       {
-       "text": "In connection 2 the voltage of the resistor is $0.8\\text{–}1.2\\,\\text{V}$, so the current is about $12\\text{–}18\\,\\text{mA}$.",
+       "text": "I calculated the range of the current in connection 2, about $12\\text{–}18\\,\\text{mA}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "In connection 1 the voltage of the resistor is $2.9\\text{–}3.1\\,\\text{V}$, so the current is about $13.2\\text{–}14.1\\,\\text{mA}$.",
+       "text": "I calculated the range of the current in connection 1, about $13.2\\text{–}14.1\\,\\text{mA}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "A justified recommendation: connection 2 saves energy, but in connection 1 the current and the brightness vary less, because a larger part of the voltage is left for the resistor. Either is accepted when the choice is justified.",
+       "text": "I gave a recommendation and wrote a reason for it that concerns energy use or the variation of current and brightness.",
        "tag": "communication",
        "points": 1
       }
@@ -499,6 +534,7 @@
   {
    "id": "fy6-k4",
    "title": "An ion engine",
+   "rasti": true,
    "source": "example",
    "source_note": "The values are of the same order of magnitude as in the ion engines of space probes; the situation has been simplified.",
    "text": "In the ion engine of a space probe xenon atoms are made into positive ions $\\text{Xe}^+$ whose charge is $+e$. The ions are accelerated between two metal meshes, that is grids, and they fly into space as a fast jet. The voltage between the grids is $1.10\\,\\text{kV}$, and the distance between the grids is $0.80\\,\\text{mm}$. The ions arrive at the first grid almost at rest, and after the second grid no electric force acts on them. The mass of a xenon ion is $2.18 \\cdot 10^{-25}\\,\\text{kg}$, and the electric current of the ion jet is $1.76\\,\\text{A}$. Assume that the electric field between the grids is uniform.",
@@ -524,7 +560,7 @@
      ],
      "criteria": [
       {
-       "text": "Justifies that a positive ion accelerates in the direction of the field and the field points from positive to negative, so the first grid is positive.",
+       "text": "I wrote that a positive ion accelerates along the field and the field points from positive to negative, so the first grid is positive.",
        "tag": "concept",
        "points": 1
       },
@@ -557,9 +593,15 @@
      },
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
+       "text": "I wrote an equation from which the speed is obtained: $eU = \\tfrac{1}{2}mv^2$, or $a = \\tfrac{eE}{m}$ and $v^2 = 2ad$.",
+       "tag": "math",
+       "points": 1,
        "detail": "The electric force does work $eU$ on the ion, which changes into kinetic energy: $eU = \\tfrac{1}{2}mv^2$."
+      },
+      {
+       "text": "I solved for the speed in symbols before substituting any numbers.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "units_precision",
@@ -567,7 +609,7 @@
        "detail": "$1.10\\,\\text{kV} = 1100\\,\\text{V}$; $v \\approx 4.0 \\cdot 10^{4}\\,\\text{m/s}$."
       },
       {
-       "text": "Explains that at a larger distance the field and the force decrease in the same proportion as the distance increases, so the work $Fd = eU$ does not change.",
+       "text": "I wrote that at a larger distance the field and force decrease in the same proportion as the distance increases, so the work $Fd = eU$ does not change.",
        "tag": "concept",
        "points": 1
       }
@@ -594,7 +636,7 @@
      ],
      "criteria": [
       {
-       "text": "Justifies that the current is the charge passing per second, so $N = \\tfrac{I}{e}$ ions leave per second.",
+       "text": "I used the fact that current is the charge passing per second and wrote the number of ions per second as $N = \\tfrac{I}{e}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -604,7 +646,7 @@
        "detail": "$N \\approx 1.1 \\cdot 10^{19}$ ions per second."
       },
       {
-       "text": "Calculates the mass in a day, $N \\cdot m \\cdot 86\\,400\\,\\text{s}$.",
+       "text": "I calculated the mass in a day as $N \\cdot m \\cdot 86\\,400\\,\\text{s}$.",
        "tag": "math",
        "points": 1
       },
@@ -637,7 +679,7 @@
        "detail": "$P \\approx 1.9\\,\\text{kW}$."
       },
       {
-       "text": "Calculates the kinetic energy of the ions per second, $N \\cdot \\tfrac{1}{2}mv^2 \\approx 1.9\\,\\text{kJ}$, and states that it is the same, because each ion gains the energy $eU$.",
+       "text": "I calculated the kinetic energy the ions gain in one second, about $1.9\\,\\text{kJ}$, and wrote that $1.9\\,\\text{kJ/s}$ equals the electric power, because each ion gains $eU$.",
        "tag": "communication",
        "points": 1
       }
@@ -660,6 +702,7 @@
   {
    "id": "fy6-k5",
    "title": "A bicycle standlight",
+   "rasti": true,
    "source": "example",
    "source_note": "The values of the capacitor and the light have been made up as an example; they are typical of standlights.",
    "text": "The rear light of a bicycle has a standlight that still burns when the bicycle has stopped at traffic lights. While riding, the voltage of the hub dynamo is rectified with diodes, and it charges a capacitor of capacitance $0.47\\,\\text{F}$ to a voltage of $4.5\\,\\text{V}$. According to the manufacturer the greatest permitted voltage of the capacitor is $5.5\\,\\text{V}$. When the bicycle stops, the red LED gets its energy from the capacitor. The standlight has control electronics that keep the power the light takes from the capacitor constant at $15\\,\\text{mW}$ until the voltage of the capacitor has dropped to $2.0\\,\\text{V}$. After that the light goes out.",
@@ -691,7 +734,8 @@
       },
       {
        "key": "calculation",
-       "points": 1
+       "points": 1,
+       "detail": "$Q \\approx 2.1\\,\\text{C}$ and $W \\approx 4.8\\,\\text{J}$."
       },
       {
        "key": "units_precision",
@@ -721,12 +765,17 @@
      ],
      "criteria": [
       {
-       "text": "Takes into account that the light uses only the energy between the voltages $4.5\\,\\text{V}$ and $2.0\\,\\text{V}$, because the energy $\\tfrac{1}{2}CU_2^2$ is left in the capacitor when the light goes out.",
+       "text": "I wrote that the light goes out at $2.0\\,\\text{V}$, so the energy $\\tfrac{1}{2}CU_2^2$ stays in the capacitor.",
        "tag": "transfer",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Calculates the available energy, about $3.8\\,\\text{J}$, and the time $t = \\tfrac{W}{P}$.",
+       "text": "I subtracted the two energies and did not calculate the energy from the voltage difference $4.5\\,\\text{V} - 2.0\\,\\text{V}$.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "text": "I calculated the time $t = \\tfrac{W}{P}$ from the available energy, about $3.8\\,\\text{J}$.",
        "tag": "math",
        "points": 1
       },
@@ -768,9 +817,14 @@
        "detail": "At the beginning $I \\approx 3.3\\,\\text{mA}$ and at the end $I \\approx 7.5\\,\\text{mA}$."
       },
       {
-       "text": "Explains that a larger current takes more charge from the capacitor per second and the voltage $U = \\tfrac{Q}{C}$ decreases with the charge, so the voltage drops at the end more than twice as fast as at the beginning.",
+       "text": "I wrote that a larger current takes more charge per second and that the voltage $U = \\tfrac{Q}{C}$ decreases with the charge.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "I compared the currents at the end and at the start with numbers and linked the comparison to the fact that the voltage falls faster at the end.",
+       "tag": "concept",
+       "points": 1
       }
      ]
     },
@@ -795,19 +849,26 @@
      ],
      "criteria": [
       {
-       "key": "calculation",
-       "points": 2,
-       "detail": "Option 1: about $6.2\\,\\text{J}$ available, burning time about $410\\,\\text{s}$; option 2: about $8.1\\,\\text{J}$, burning time about $540\\,\\text{s}$."
+       "text": "I calculated the burning time of option 1, about $410\\,\\text{s}$.",
+       "tag": "math",
+       "points": 1,
+       "detail": "About $6.2\\,\\text{J}$ available."
       },
       {
-       "text": "Justifies the results: the energy is proportional to the capacitance and to the square of the voltage, and both options use the energy down to $2.0\\,\\text{V}$.",
+       "text": "I calculated the burning time of option 2, about $540\\,\\text{s}$.",
+       "tag": "math",
+       "points": 1,
+       "detail": "About $8.1\\,\\text{J}$ available."
+      },
+      {
+       "text": "I wrote that the energy is proportional to the capacitance and the square of the voltage, and that both options use it down to $2.0\\,\\text{V}$.",
        "tag": "math",
        "points": 1
       },
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Option 2 is better: the burning time is longer, and the capacitor is not charged to its greatest permitted voltage, exceeding which as the voltage of the dynamo varies could damage the capacitor."
+       "detail": "Option 2 is better: the burning time is longer, and the capacitor is not charged to its greatest permitted voltage, and exceeding that voltage, which could happen because the dynamo voltage varies, could damage the capacitor."
       }
      ]
     }
@@ -827,6 +888,7 @@
   {
    "id": "fy6-k6",
    "title": "Coulomb's law with a balance",
+   "rasti": true,
    "source": "example",
    "source_note": "The measurement results have been made up as an example of such a measurement; they are not the results of a real measurement.",
    "figure": "fy6-koe/fy6-k6-setup",
@@ -844,9 +906,14 @@
      },
      "criteria": [
       {
-       "text": "Explains that charges of the same sign repel each other, so a downward electric force acts on the lower sphere, and the balance supports this force in addition to the weight.",
+       "text": "I wrote that charges of the same sign repel each other, so a downward electric force acts on the lower sphere.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "I wrote that the balance supports this electric force in addition to the weight.",
+       "tag": "concept",
+       "points": 1
       },
       {
        "key": "units_precision",
@@ -862,7 +929,7 @@
      "text": "Use a suitable graph to investigate how the electric force depends on the distance between the spheres.",
      "criteria": [
       {
-       "text": "Chooses variables for which the dependence is a line: the force $F$ as a function of the quantity $\\tfrac{1}{r^2}$. Any other justified choice that straightens the dependence is also accepted.",
+       "text": "I chose variables that make the dependence a straight line, for example the force $F$ as a function of $\\tfrac{1}{r^2}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -877,7 +944,7 @@
       {
        "key": "graph_fit",
        "points": 1,
-       "detail": "A line through the origin fits the points $r \\ge 5\\,\\text{cm}$; the two points of the shortest distances remain below the line. The student's own justified fit is accepted."
+       "detail": "A line through the origin fits the points with $r \\ge 5\\,\\text{cm}$; the two points of the shortest distances lie below the line. The student's own fit is also accepted when the reason for it is written."
       },
       {
        "key": "conclusion",
@@ -898,7 +965,8 @@
      },
      "criteria": [
       {
-       "key": "graph_read",
+       "text": "I read the slope from a point far from the origin on a line through the origin (or from two points), or I fitted the line with the method of least squares.",
+       "tag": "graph",
        "points": 1,
        "detail": "The slope $\\approx 5.6 \\cdot 10^{-6}\\,\\text{N} \\cdot \\text{m}^2$, for example from the point $(400\\,\\text{m}^{-2};\\ 2.24\\,\\text{mN})$ of the line."
       },
@@ -909,7 +977,8 @@
       },
       {
        "key": "calculation",
-       "points": 1
+       "points": 1,
+       "detail": "$q \\approx 2.5 \\cdot 10^{-8}\\,\\text{C}$."
       },
       {
        "key": "units_precision",
@@ -925,7 +994,7 @@
      "text": "Estimate how much the uncertainty $\\pm 1\\,\\text{mm}$ of the distance measurement and the resolution of the balance affect the force at the shortest and the longest distance. Which measurements are the most reliable?",
      "criteria": [
       {
-       "text": "Justifies that $F \\propto \\tfrac{1}{r^2}$, so the relative uncertainty of the distance doubles in the force.",
+       "text": "I wrote that $F \\propto \\tfrac{1}{r^2}$, so the relative uncertainty of the distance doubles in the force.",
        "tag": "math",
        "points": 1
       },
@@ -935,14 +1004,14 @@
        "detail": "The effect of the distance on the force is about $7\\,\\%$ at $3.0\\,\\text{cm}$ and about $2\\,\\%$ at $12\\,\\text{cm}$."
       },
       {
-       "text": "The resolution of the balance, $0.001\\,\\text{g}$, is less than $0.2\\,\\%$ of the reading at $3.0\\,\\text{cm}$ but about $2\\,\\%$ at $12\\,\\text{cm}$.",
+       "text": "I calculated the share of the balance resolution in the reading at the shortest and longest distance (less than $0.2\\,\\%$ and about $2\\,\\%$).",
        "tag": "experiment",
        "points": 1
       },
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "The distances of about $5\\text{–}12\\,\\text{cm}$ are the most reliable, with a total uncertainty of about $4\\,\\%$; at the shortest distances the uncertainty of the distance increases the relative uncertainty. A justified limit of $6\\text{–}10\\,\\text{cm}$ is also accepted."
+       "detail": "Distances of about $5\\text{–}12\\,\\text{cm}$ are the most reliable, with a total uncertainty of about $4\\,\\%$; at the shortest distances the uncertainty of the distance increases the relative uncertainty. The range $6\\text{–}10\\,\\text{cm}$ is also accepted when the reason for it is written."
       }
      ]
     },
@@ -953,14 +1022,19 @@
      "text": "Compare the force measured at the shortest distance with the prediction of the line of part b). Calculate the difference as a percentage and estimate whether it can be due to measurement uncertainty. If the difference is significant, explain it physically. Evaluate on what condition Coulomb's law can be used for the spheres of this experiment.",
      "criteria": [
       {
-       "text": "Calculates the difference, about $12\\,\\%$ or the value given by the student's own fit, and states that it is greater than the effect of the uncertainty of the distance, about $7\\,\\%$.",
+       "text": "I calculated the difference from the line (about $12\\,\\%$ or my own fit's value) and wrote that it exceeds the effect of the distance uncertainty, about $7\\,\\%$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Explains that the spheres are conductors: charges of the same sign repel each other to the far sides of the spheres, so the distance between the charges is greater than $r$ and the force is smaller.",
+       "text": "I wrote that the spheres are conductors, so the like charges push each other to the far sides of the spheres.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "I wrote that the distance between the charges is therefore greater than $r$ and the force smaller.",
+       "tag": "concept",
+       "points": 1
       },
       {
        "key": "assumptions",
@@ -986,6 +1060,7 @@
   {
    "id": "fy6-k7",
    "title": "A home battery",
+   "rasti": true,
    "source": "example",
    "source_note": "The values of the cells are typical of lithium iron phosphate cells; the consumption of the house and the resistance of the cable have been made up as an example.",
    "text": "A detached house has solar panels and a home battery in which the electric energy produced during the day is stored for the evening. The battery pack has $16$ lithium iron phosphate cells in series. The nominal voltage of each cell is $3.20\\,\\text{V}$, its capacity $200\\,\\text{Ah}$ and its internal resistance $0.50\\,\\text{m}\\Omega$. The battery pack is connected to an inverter with a cable whose conductors and joints have a total resistance of $4.0\\,\\text{m}\\Omega$, and the cable is protected by a $125\\,\\text{A}$ fuse. The inverter changes the DC voltage of the battery pack into the $230\\,\\text{V}$ mains voltage of the home, and its efficiency is $95\\,\\%$.",
@@ -1011,7 +1086,7 @@
      ],
      "criteria": [
       {
-       "text": "Justifies that the voltages of cells connected in series add up, but the capacity of the battery pack is the capacity of one cell, $200\\,\\text{Ah}$.",
+       "text": "I calculated the voltage of the battery pack as the sum of the cell voltages and used the capacity of one cell, $200\\,\\text{Ah}$.",
        "tag": "concept",
        "points": 1
       },
@@ -1039,17 +1114,17 @@
      },
      "criteria": [
       {
-       "text": "Calculates the energy used by the house, $1.2\\,\\text{kW} \\cdot 6.0\\,\\text{h} = 7.2\\,\\text{kWh}$.",
+       "text": "I calculated the energy used by the house, $1.2\\,\\text{kW} \\cdot 6.0\\,\\text{h} = 7.2\\,\\text{kWh}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Takes the efficiency of the inverter into account: $\\tfrac{7.2\\,\\text{kWh}}{0.95} \\approx 7.6\\,\\text{kWh}$ is needed from the battery pack.",
+       "text": "I took the efficiency of the inverter into account and calculated that about $7.6\\,\\text{kWh}$ is needed from the battery pack.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "text": "Calculates the available energy, $0.90 \\cdot 10.24\\,\\text{kWh} \\approx 9.2\\,\\text{kWh}$.",
+       "text": "I calculated the available energy, $0.90 \\cdot 10.24\\,\\text{kWh} \\approx 9.2\\,\\text{kWh}$.",
        "tag": "math",
        "points": 1
       },
@@ -1086,7 +1161,7 @@
        "detail": "$I = \\tfrac{P}{U}$ and the heating power $P_\\text{h} = RI^2$."
       },
       {
-       "text": "Calculates the internal resistance of the battery pack, $16 \\cdot 0.50\\,\\text{m}\\Omega = 8.0\\,\\text{m}\\Omega$, which is in series with the cable.",
+       "text": "I calculated the internal resistance of the battery pack, $8.0\\,\\text{m}\\Omega$, and put it in series with the resistance of the cable.",
        "tag": "concept",
        "points": 1
       },
@@ -1110,7 +1185,7 @@
      "answer": {
       "value": 6400,
       "unit": "A",
-      "tolerance": 0.05
+      "tolerance": 0.07
      },
      "criteria": [
       {
@@ -1121,15 +1196,15 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$I_\\text{k} \\approx 6\\,\\text{kA}$."
+       "detail": "$I_\\text{k} \\approx 6.4\\,\\text{kA}$ (about $6\\,\\text{kA}$ is also accepted as an estimate)."
       },
       {
-       "text": "The short-circuit current heats the spanner and the terminals in an instant: there is a danger of an arc, burns, splashes of molten metal and fire. That is why the fuse is right next to the terminal of the battery pack and insulated tools are used near the battery pack.",
+       "text": "I wrote that the short-circuit current heats the spanner and terminals and risks an arc or fire.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Justifies that the protective voltage limit does not mean it is safe to touch the bare terminals of the battery pack: the risk of electric shock depends among other things on the contact conditions and the current path, and in a battery pack with a large amount of energy a short circuit is especially dangerous. Bare conducting parts are handled only with appropriate protection and skill, following the manufacturer's instructions and electrical safety procedures.",
+       "text": "I wrote that the protective voltage limit does not make touching bare terminals safe, because the shock risk also depends on contact conditions and the current path.",
        "tag": "transfer",
        "points": 1
       }
@@ -1139,7 +1214,7 @@
      "id": "e",
      "kind": "calc",
      "points": 5,
-     "text": "The same $16$ cells can also be connected as a $12.8\\,\\text{V}$ battery pack with four parallel groups, each group having four cells in series. As in part c), estimate using the nominal voltage the current of this battery pack and the powers that change into internal energy in the cable and in the internal resistance of the battery pack when the inverter takes a power of $5.0\\,\\text{kW}$ along the same cable. Evaluate from the results which connection is better and what limits raising the voltage of the battery pack even higher.",
+     "text": "The same $16$ cells can also be connected as a $12.8\\,\\text{V}$ battery pack with four parallel groups, each group having four cells in series. As in part c), estimate using the nominal voltage the current of this battery pack and the powers that change into internal energy in the cable and in the internal resistance of the battery pack when the inverter takes a power of $5.0\\,\\text{kW}$ along the same cable. Evaluate from the results which connection is better and what limits raising the voltage of the battery pack even higher. Compare the current with the rated current of the cable's fuse.",
      "answer": [
       {
        "name": "I",
@@ -1162,17 +1237,17 @@
      ],
      "criteria": [
       {
-       "text": "Calculates the current $\\tfrac{5.0\\,\\text{kW}}{12.8\\,\\text{V}} \\approx 390\\,\\text{A}$, four times as large, and states that it exceeds the rated current of the fuse, $125\\,\\text{A}$.",
+       "text": "I calculated the current in the $12.8\\,\\text{V}$ battery bank, about $390\\,\\text{A}$ (more precisely $470\\,\\text{A}$), and wrote that it exceeds the rated current $125\\,\\text{A}$ of the fuse.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "The heating power of the cable, $RI^2$, becomes $16$ times as large, about $610\\,\\text{W}$.",
+       "text": "I calculated the heating power of the cable, about $610\\,\\text{W}$ (more precisely $870\\,\\text{W}$), and compared it with the result of part c.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "The internal resistance of the battery pack is $\\tfrac{4 \\cdot 0.50\\,\\text{m}\\Omega}{4} = 0.50\\,\\text{m}\\Omega$, so the heating power of the battery pack stays the same, about $76\\,\\text{W}$.",
+       "text": "I calculated the internal resistance $0.50\\,\\text{m}\\Omega$ of the battery bank and its heating power, about $76\\,\\text{W}$ (more precisely $110\\,\\text{W}$).",
        "tag": "transfer",
        "points": 1
       },
@@ -1182,7 +1257,7 @@
        "detail": "The $51.2\\,\\text{V}$ battery pack is better: a smaller current, smaller losses and a thinner cable at the same power."
       },
       {
-       "text": "When the voltage rises above the protective limit of DC voltage, $120\\,\\text{V}$, the danger of electric shock increases, so better insulation and protection against contact are needed.",
+       "text": "I wrote that above the $120\\,\\text{V}$ DC protective limit the danger of electric shock increases and better insulation and contact protection are needed.",
        "tag": "concept",
        "points": 1
       }

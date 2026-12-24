@@ -328,10 +328,6 @@
    ],
    "mistakes": [
     {
-     "value": 0.4066,
-     "feedback": "Käytit koko kentän suuruutta $52\\,\\mu\\text{T}$. Vaakakomponentti synnyttää siiven elektroneihin pystysuoran voiman, joka ei siirrä niitä siiven suuntaan. Vain pystykomponentti $50\\,\\mu\\text{T}$ vaikuttaa."
-    },
-    {
      "value": 0.1095,
      "feedback": "Käytit vaakakomponenttia $14\\,\\mu\\text{T}$. Vaakasuoraan liikkuvassa vaakasuorassa siivessä jännitteen synnyttää pystykomponentti."
     }
@@ -356,10 +352,6 @@
     {
      "value": 9.925,
      "feedback": "Käytit kerrointa $10^{-6}$, joka kuuluu mikrometreille. $1\\,\\text{nm} = 10^{-9}\\,\\text{m}$, joten $292\\,\\text{nm} = 2{,}92 \\cdot 10^{-7}\\,\\text{m}$."
-    },
-    {
-     "value": 9652,
-     "feedback": "Tämä on lämpötila celsiusasteina. Wienin siirtymälaki antaa absoluuttisen lämpötilan kelvineinä, ja kysytään sitä."
     }
    ],
    "solution": "**Annettu:** spektrin huipun aallonpituus $\\lambda_\\text{max} = 292\\,\\text{nm}$, Wienin vakio $b = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$; tähti säteilee likimain kuin musta kappale\n\n**Kysytty:** pintalämpötila $T$ yksikössä $\\text{K}$\n\n**Periaate:** Mustan kappaleen spektrin huippu on sitä lyhyemmällä aallonpituudella, mitä kuumempi kappale on, ja huipun aallonpituus on kääntäen verrannollinen absoluuttiseen lämpötilaan (luku *Sähkömagneettinen säteily ja mustan kappaleen spektri*). Tähden pinta säteilee likimain kuin musta kappale.\n\n**Kaava:** $\\lambda_\\text{max} T = b$, joten $T = \\dfrac{b}{\\lambda_\\text{max}}$\n\n**Muunnokset:** $292\\,\\text{nm} = 292 \\cdot 10^{-9}\\,\\text{m} = 2{,}92 \\cdot 10^{-7}\\,\\text{m}$\n\n**Sijoitus:** $T = \\dfrac{2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}}{2{,}92 \\cdot 10^{-7}\\,\\text{m}} = 9925\\,\\text{K}$\n\n**Vastaus:** $T \\approx 9{,}92 \\cdot 10^3\\,\\text{K}$, kolme merkitsevää numeroa kuten aallonpituus $292\\,\\text{nm}$.\n\n**Järkevyys:** Auringon pintalämpötila on noin $5800\\,\\text{K}$, ja sen huippu on noin $500\\,\\text{nm}$:n kohdalla. Sirius on lähes kaksi kertaa kuumempi, joten huippu on lähes puolet lyhyemmällä aallonpituudella, ultraviolettialueella. Siksi Sirius näyttää sinivalkoiselta."

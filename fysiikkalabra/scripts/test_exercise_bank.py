@@ -1,8 +1,9 @@
 """The exercise bank's schema (teacher 2026-11-04, README "Exercise schema"): multiple choice, data tables, kinds,
 counts as minimums, and data tables in translations. python scripts/test_exercise_bank.py; exit 1 on a failure."""
-import pathlib, sys
+import pathlib, subprocess, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import check_i18n, courses, exercise_bank, lint_lesson
+ROOT = courses.ROOT
 
 fails = []
 def ok(cond, msg):
@@ -19,6 +20,18 @@ ok(lint_lesson.exercise_choice_errors({**good, "choices": [{"text": "A", "correc
 ok(lint_lesson.exercise_choice_errors({**good, "choices": [dict(c, figure="fy1-5/x") for c in good["choices"]]}) == [], "an option may be a figure")
 ok(lint_lesson.exercise_choice_errors({**good, "reasons": good["choices"]}) == [], "a valid two-stage task passes")
 ok(lint_lesson.exercise_choice_errors({**good, "reasons": good["choices"][:2]}), "a two-stage task needs 3–5 reasons")
+# a two-stage number: the reason question is on the built page too, not only after a multiple choice
+two = {"id": "x-L1-09", "reason_prompt": "Mikä laki?", "reasons": good["choices"]}
+ok(lint_lesson.reason_errors(two) == [] and lint_lesson.reason_errors({**two, "reasons": good["choices"][:2]}), "a number's reasons are checked like a choice's")
+r = subprocess.run([sys.executable, str(ROOT / "scripts/build.py"), "fy4-3"], capture_output=True, text=True, cwd=ROOT)
+ok(r.returncode == 0, "build.py fy4-3: " + (r.stdout + r.stderr)[-300:])
+page = (ROOT / "preview/fy4-3.html").read_text() if r.returncode == 0 else ""
+for eid in ("fy4-3-L1-01", "fy4-3-L1-03"):
+    ok(f"{eid}-why" in page, f"{eid}: a numeric task with reasons shows the reason question")
+card = page[page.find('id="fy4-3-L1-01"'):]
+ok(card.find('class="check"') < card.find("fy4-3-L1-01-why"), "the reason question comes after the answer field")
+ok("fy4-3-L1-02-why" not in page, "a number without reasons has no second stage")
+
 tf = {"id": "x-L1-07", "answer": "1 tosi, 2 epätosi, 3 tosi", "unit": "", "statements": [{"text": "a", "true": True, "feedback": "f"}, {"text": "b", "true": False, "feedback": "f"}, {"text": "c", "true": True, "feedback": "f"}]}
 ok(lint_lesson.exercise_choice_errors(tf) == [], "valid statements pass")
 ok(lint_lesson.exercise_choice_errors({**tf, "statements": [dict(c, true=True) for c in tf["statements"]]}), "statements need one true and one false")

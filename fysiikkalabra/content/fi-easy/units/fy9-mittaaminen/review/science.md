@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 62e6c44a37705d9a
+CONTENT-HASH: ac3a10f6267e089e
 
-Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
+Delta review of the accepted answer of s1 c, the rounding in s7 c and the steepest/gentlest line of the recognition chart; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,6 +10,7 @@ None.
 None.
 
 ## Checked
-- s1 a: recomputed mean 13.71 s, largest deviation 0.19 s = 1.39 %, 0.10 m/s; part b 0.123 m/s. The uncertainty shows in the tenths and the hundredths are kept because 0.12 m/s is given in hundredths: consistent with part b.
-- s5 a: five shortcomings asked, five criteria of one point each, five in the solution.
-- s10 c: the row t = 2 s ends the reaction time and starts the braking line (15.0 m/s); rows 0, 1 and 8 s are off it. Solution, rubric and part a (slope from rows 2 and 6 s, -2.99 m/s²) agree.
+- s1 c: differences watch by watch 13.80−13.52 = 0.28 s, 14.12−13.90 = 0.22 s, 13.96−13.71 = 0.25 s, as written. The answer is accepted only with the stated assumption (same timekeeper, same watch) and says "suggest", so it does not contradict the model answer or the criteria.
+- s7 c: 1.22/30.0 = 4.07 % ≈ 4.1 %; Δx = 0.61 cm; agrees with the solution.
+- Chart: with error bars ±4.5 the line k1 touches the bars at x = 14, 34 and 42 and k2 at x = 14 and 42; both pass through all five bars, so they are the extreme lines. The description says error bars.
+- The plain Finnish text has the same changed numbers as the other two languages (answers and tolerances compared by script).

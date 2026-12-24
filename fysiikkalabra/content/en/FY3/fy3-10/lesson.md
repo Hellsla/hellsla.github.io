@@ -168,7 +168,7 @@ m &= nM \\
 ```
 The balloon contains $0.21\,\text{mol}$ of helium, and its mass is $0.83\,\text{g}$.
 
-The amount of substance is limited by the volume $5.0\,\textsf{l}$, and the mass by the molar mass $4.0\,\text{g/mol}$ as well, each with two digits, so the results are given with two significant figures.
+The precision of the amount of substance is limited by the volume $5.0\,\textsf{l}$, and the mass by the molar mass $4.0\,\text{g/mol}$ as well, each with two digits, so the results are given with two significant figures.
 
 The pressure $101\,\text{kPa}$ and the temperature $293\,\text{K}$ have three digits and do not limit the result.
 

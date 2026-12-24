@@ -150,7 +150,7 @@ for n, l in J.items():
     check(f"{n}: a command with the shard flag has a matrix of shards 0/k … k-1/k, each once", not flagged or (sh is not None and len(sh) >= 2 and sh == [f"{i}/{len(sh)}" for i in range(len(sh))]), f"{flagged} {sh}")
     check(f"{n}: a matrix of shards has a command that takes the shard", sh is None or bool(flagged), str(sh))
     check(f"{n}: every check that is divided takes the shard and no other check of the job does by accident", not flagged or all(c.startswith("python scripts/") for c in flagged))
-SPLIT = {"checks-8": "python scripts/rutiini.py check", "checks-9": "python scripts/test_rutiini.py", "checks-11": "python scripts/test_inquiry.py", "checks-12": "python scripts/test_tarkka.py", "figrow": "python scripts/test_fig_row.py"}
+SPLIT = {"checks-8": "python scripts/rutiini.py check", "checks-9": "python scripts/test_rutiini.py", "checks-11": "python scripts/test_inquiry.py", "checks-12": "python scripts/test_tarkka.py", "checks-17": "python scripts/test_oppituntikalvot.py", "figrow": "python scripts/test_fig_row.py"}
 for n, c in SPLIT.items():
     check(f"{n}: {c} runs with the shard flag in a matrix of at least two shards (it is one check divided, not dropped)", c + SHARD_FLAG in "\n".join(commands(J[n])) and len(matrix_shards(J[n]) or []) >= 2, str(matrix_shards(J[n])))
 # the scripts accept --shard i/n (their own tests: test_ci_parallel.py for the units, the scripts' own parse)

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 51cbc644090175ea
+CONTENT-HASH: d2c430483d44e739
 
 ## Blocking
 
@@ -7,8 +7,8 @@ None.
 
 ## Polish
 
-None.
+- teacher.md, losses bullet: "ja pieneltä osin ääneksi" reads as belonging to the resistance item. NEW: "sekä pieneltä osin ääneksi".
 
 ## Checked (delta, 2026-12-23)
 
-Newest edits (nozzle wording, separate paragraph, five values of the varied quantity) read with the whole box.
+Teacher note's energy-loss list is physically right.

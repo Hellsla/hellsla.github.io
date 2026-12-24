@@ -2,7 +2,7 @@
 
 > **Why** did fusion machines grow so large in the 1970s and 1980s?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a vast, brightly lit experimental hall with a travelling crane under the roof. In the middle stands a huge ring-shaped machine as tall as a three-storey house: a grey vacuum vessel inside large D-shaped blue coils, surrounded by pipes. To its right, a big box on legs points a tube into the ring. Five small people in different coloured shirts stand on the floor in front of it and look tiny next to the machine." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a vast, brightly lit experimental hall with a travelling crane under the roof. In the middle stands a huge ring-shaped machine as tall as a three-storey house: a grey ring-shaped vacuum vessel with large blue coils around its tube, a central column in the hole of the ring and two pipes on the left. To its right, a big box on legs points a tube into the ring. Five small people in different coloured shirts stand on the floor in front of it and look tiny next to the machine." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy14/fy14-big-machines-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

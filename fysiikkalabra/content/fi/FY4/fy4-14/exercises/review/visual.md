@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 310dab2b8cd66f1a
+CONTENT-HASH: d5b7456c5c45a07d
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md Kaava lines — "..., joten ..., joten ..." chains repeat "joten"; optional smoother "ja".
+- [Minor] solutions.md 10-21 Sijoitus, 390 px: the $F_\text{v}$ chain still breaks inside the parentheses. Give $a = -17{,}5\,\text{m/s}^2$ first and keep the bracket on one row.
 
 ## Checked
-- fy4-14-open-exercises-L2-1280-6.png (9-14 foam ball): table, Annettu/Kysytty layout intact, nothing clipped; the changed Kaava lines read in the diff (basic equations, then derived formula), numbers unchanged.
+- Own 390 px captures with solutions open: tasks 10-8 and 10-21, and the 10-8 diagram at 2x.
+- $\overline{F}_\text{v}$ starts at the top face, longer than $\overline{G}$, matching the new wording; $\overline{a}$ and $\overline{v}$ apart from the forces in their colours.
+- No .katex-error, no horizontal overflow. 1280 px not captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

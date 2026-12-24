@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: d0adac9f9c5840c1
+CONTENT-HASH: 94f829d48c3c04a2
 
 ## Blocking
+None.
 
 ## Polish
-- lessons/FY3/fy3-1/lesson-answers.py — still computes only the retrieval numbers (carried over from round 1); add the worked example, siirto, check-2, kalibrointi, pred feedback and exit-ticket numbers so the inquiry has a computed source.
-- lesson.md:206 — the formula name says "Maan pinnalla" while the section also applies G = mg on other bodies; the next sentence covers it (C), as noted before.
+- lesson.md:97 — the formula's label says "Maan pinnalla", but the lesson uses the formula for the Moon, Mars and Jupiter too — "taivaankappaleen pinnalla".
 
 ## Checked
-- Delta: inquiry.json conclusion `explain` (after exp-1, exp-2) loses the criterion "Erotin simulaation laskemat arvot mittauksista"; the model answer still says the sim computes G = mg and only illustrates the model, so the model-value rule holds.
-- Each of the three remaining conclusion criteria (G/m constant in one place; mass invariant, weight varies; force meter measures interaction) is stated in the model answer and agrees with the theory and glossary.
-- Delta: check-3 loses "Erotan, että voimamittari mittaa painoa, ei massaa"; the three remaining criteria (mass in kg, invariant; weight a force in N measuring the interaction; G = mg with Moon g about one sixth) are all in the model answer.
-- Recomputed: 1,62/9,81 = 0,165, about 1/6; the model answer's "jousi venyy kuudesosan" follows from the proportional spring (Hooke range), consistent with the lesson's force-extension figure.
-- No criterion now asks for something the prompt or model answer does not give; no physics, number or option changed, and nothing else in the diff touches the sim, figures or exercises.
-- Content hash the same at the start and the end of the review.
+- Delta review: read the packet, the changed `howto` and exp-1 `intro` with their neighbours, the formula section and most of sim.js. The rest of the lesson was not reread, and its unchanged exercises and checks were not recomputed.
+- The lesson was edited during this review: the packet's version said 70 N in `howto`, which was wrong; the version judged here says 20 N. That number is the only difference between the two (git diff), so the review was redone for it alone.
+- "Below 20 N not to scale" is right: only the 3 px floor (sim.js:112) breaks the proportion, at 3 · 750 N/110 = 20.5 N. Drawn lengths in the browser: 16.2 N → 3.00 px (floor), 22.3 N → 3.26 px, 37.1 N → 5.44 px, 98.1 N → 14.39 px, 744 N → 109.12 px; from 22.3 N up all 0.1467 px/N.
+- Simulation run on the built Finnish page (its sim.js is identical to the lesson's; the languages share it) at 12 settings, 1–30 kg on all four bodies: G = mg right at all of them.
+- "The bar height does not change": true; bars stay 14.4, 32.9, 87.0 and 220 px at every mass, because the scale is m · 24.8 m/s².
+- "Read the weight above the bar": each bar has its value above it (98.1 N at 10 kg on Earth in the capture).
+- exp-1 still locks the body, varies the mass and records G; 10, 20 and 30 kg lie on the slider.
+- Force meter figure's new alt text (G on the left, 2G on the right, twice as long) agrees with the figure. The other lesson.md change ("yksikköineen") is wording only.
+- Hash the same before and after writing this final version.

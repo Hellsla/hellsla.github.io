@@ -32,7 +32,7 @@ Mitä satelliitille tapahtuisi, jos Maan gravitaatio yhtäkkiä loppuisi?
 Mikään voima ei enää taivuttaisi rataa. Satelliitti lentäisi suoraan eteenpäin radan tangentin suuntaan samalla vauhdilla. Se ei putoaisi Maahan eikä kiertäisi enää ympyrää.
 ```
 
-Jos nopeus on pienempi, gravitaatio kääntää rataa jyrkemmin kuin ympyrä vaatisi. Satelliitti laskeutuu alemmas ja palaa sitten lähtökorkeudelle. Jos nopeus on paljon liian pieni, se osuu Maahan. Jos nopeus on hieman suurempi, rata kaartuu loivemmin. Satelliitti nousee kauemmas ennen paluutaan. Näissä tapauksissa rata ei ole ympyrä vaan soikea, eikä tasaisen ympyräliikkeen malli kuvaa sitä.
+Jos nopeus on pienempi, gravitaatio kääntää rataa jyrkemmin kuin ympyrä vaatisi. Satelliitti laskeutuu alemmas ja palaa sitten lähtökorkeudelle. Jos nopeus on paljon liian pieni, satelliitti ei palaa vaan osuu Maahan. Jos nopeus on hieman suurempi, rata kaartuu loivemmin. Satelliitti nousee kauemmas ennen paluutaan. Näissä tapauksissa rata ei ole ympyrä vaan soikea, eikä tasaisen ympyräliikkeen malli kuvaa sitä.
 
 <svg data-fig="cannon" viewBox="0 0 600 380" role="img" aria-label="Kaavakuva, ei mittakaavassa: kappale lähtee vaakasuoraan samasta pisteestä Maan yläpuolelta kolmella nopeudella. Radat on laskettu gravitaatiolaista. Liian pienellä nopeudella rata kaartuu jyrkemmin kuin ympyrä ja osuu Maahan. Ympyräradan nopeudella kappale kiertää ympyrää, jonka etäisyys pysyy samana kuin lähtöpisteessä. Suuremmalla nopeudella rata kaartuu loivemmin. Kappale loittonee kauemmas ja palaa lähtöpisteeseen. Tämä rata on ellipsi. Ellipsin piste, joka on lähimpänä Maata, on lähtöpiste." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-6-cannon.webp" x="0" y="0" width="600" height="386.2" preserveAspectRatio="none"/>
@@ -122,7 +122,17 @@ Satelliitti kulkee yhden kierroksen aikana ympyrän kehän $2\pi r$. Kiertoaika 
 ```latex
 T = \frac{2\pi r}{v}
 ```
-Tässä $T$ on kiertoaika ($\text{s}$). Kaukana kiertävän satelliitin rata on pidempi ja sen vauhti pienempi. Siksi kiertoaika kasvaa nopeasti, kun etäisyys kasvaa. ISS kiertää Maan noin puolessatoista tunnissa. Kuu kiertää Maan noin $27\,\text{d}$:ssä. Samasta yhtälöstä voi ratkaista myös keskuskappaleen massan $M$, kun mitataan radan säde ja kiertoaika. Näin on saatu esimerkiksi Maan, Auringon ja Marsin massat.
+Tässä $T$ on kiertoaika ($\text{s}$). Kaukana kiertävän satelliitin rata on pidempi ja sen vauhti pienempi. Siksi kiertoaika kasvaa nopeasti, kun etäisyys kasvaa. ISS kiertää Maan noin puolessatoista tunnissa. Kuu kiertää Maan noin $27\,\text{d}$:ssä. Kun satelliitin radan säde ja kiertoaika mitataan, voidaan laskea myös keskuskappaleen massa $M$ (katso seuraava kohta). Näin on saatu esimerkiksi Maan, Auringon ja Marsin massat.
+
+### Kiertoaika ja radan säde
+Usein kiertoaika tunnetaan, mutta nopeutta ei. Silloin nopeus poistetaan yhtälöistä. Sijoita $v = \tfrac{2\pi r}{T}$ yhtälöön $v^2 = \tfrac{\gamma M}{r}$.
+```latex
+\begin{aligned}
+\frac{4\pi^2 r^2}{T^2} &= \frac{\gamma M}{r} \\
+r^3 &= \frac{\gamma M T^2}{4\pi^2}
+\end{aligned}
+```
+Tässä $r$ on radan säde ($\text{m}$), $T$ kiertoaika ($\text{s}$), $M$ keskuskappaleen massa ($\text{kg}$) ja $\gamma$ gravitaatiovakio. Säde saadaan kuutiojuurella. Samasta yhtälöstä voi ratkaista myös keskuskappaleen massan: $M = \tfrac{4\pi^2 r^3}{\gamma T^2}$. Kiertoaika siis määrää radan säteen. Kun $T = 23\,\text{h}\;56\,\text{min} = 86\,160\,\text{s}$, saadaan $r \approx 4{,}22 \cdot 10^{7}\,\text{m}$. Rata on silloin noin $35\,800\,\text{km}$ maanpinnan yläpuolella.
 
 ```pysahdy
 Satelliitti kiertää ympyrärataa vauhdilla $3{,}0\,\text{km/s}$. Yksi kierros kestää $4{,}0\,\text{h}$. Kuinka pitkä rata on?
@@ -204,6 +214,25 @@ Kysytään ratanopeutta $v$ ja kiertoaikaa $T$.
 <!-- vaihe -->
 
 **Periaate.** Ilmanvastus jätetään huomiotta. Silloin asemaan vaikuttaa vain Maan gravitaatiovoima. Se on siis kokonaisvoima. Ympyräradalla se antaa normaalikiihtyvyyden kohti Maan keskipistettä: $\gamma \tfrac{Mm}{r^2} = \tfrac{mv^2}{r}$. Radan säde mitataan Maan keskipisteestä, joten $r = R + h$.
+
+<svg data-fig="iss-voimat" viewBox="0 0 600 360" role="img" aria-label="Voimakuvio: satelliittiin vaikuttaa vain gravitaatiovoima kohti Maan keskipistettä; nopeus on tangentin suuntainen ja kiihtyvyys kohti keskipistettä." style="max-width:100%;font-size:24px">
+  <rect x="240" y="58" width="100" height="44" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="290" y1="80" x2="290" y2="233" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M290,250 L282,232 L298,232 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="299.5" y="227.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <line x1="355" y1="80" x2="463" y2="80" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M452,86.5 L465,80 L452,73.5" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="470.5" y="61.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="215" y1="80" x2="215" y2="178" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M208.5,167 L215,180 L221.5,167" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="188.5" y="189.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}_\text{n}$</div></foreignObject>
+  <foreignObject x="267.5" y="22.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ISS}$</div></foreignObject>
+  <circle cx="290" cy="308" r="6" fill="#6b7480"/>
+  <foreignObject x="198.5" y="321.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{Maan keskipiste}$</div></foreignObject>
+  <line x1="470" y1="150" x2="470" y2="230" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M463.5,217 L470,230 L476.5,217" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round"/>
+  <foreignObject x="350.5" y="237.5" width="199" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$+\ \text{(säteen suunta)}$</div></foreignObject>
+</svg>
 
 <!-- vaihe -->
 

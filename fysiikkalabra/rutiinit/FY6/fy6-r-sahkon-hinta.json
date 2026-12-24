@@ -1,0 +1,183 @@
+{
+ "v": 1,
+ "id": "fy6-r-sahkon-hinta",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-7"
+ ],
+ "taito": "sahkoenergian-hinta",
+ "siemen": 20262401,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kuukausi",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "kW",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "h",
+     "sn": 3
+    },
+    "c": {
+     "yksikko": "snt/kWh",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laite",
+     "alue": {
+      "P": [
+       "0.200",
+       "2.00"
+      ],
+      "t": [
+       "1.00",
+       "8.00"
+      ],
+      "c": [
+       "5.00",
+       "25.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "P*t*30*c",
+    "yksikko": "€",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kuukausi-vuorokausi",
+     "kaava": "P*t*c/100"
+    },
+    {
+     "id": "kuukausi-sentit",
+     "kaava": "P*t*30*c"
+    }
+   ]
+  },
+  {
+   "id": "vuosikulutus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "W": {
+     "yksikko": "kWh",
+     "sn": 3
+    },
+    "c": {
+     "yksikko": "snt/kWh",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "koti",
+     "alue": {
+      "W": [
+       "101",
+       "999"
+      ],
+      "c": [
+       "5.00",
+       "25.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "W*c",
+    "yksikko": "€",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "vuosikulutus-sentit",
+     "kaava": "W*c"
+    },
+    {
+     "id": "vuosikulutus-jako",
+     "kaava": "W/c"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kuukausi",
+   "syote": {
+    "P": "1.20",
+    "t": "3.00",
+    "c": "12.5"
+   },
+   "vastaus": "13.5"
+  },
+  {
+   "variantti": "kuukausi",
+   "syote": {
+    "P": "0.200",
+    "t": "1.00",
+    "c": "5.00"
+   },
+   "vastaus": "0.300"
+  },
+  {
+   "variantti": "kuukausi",
+   "syote": {
+    "P": "2.00",
+    "t": "8.00",
+    "c": "25.0"
+   },
+   "vastaus": "120"
+  },
+  {
+   "variantti": "kuukausi",
+   "syote": {
+    "P": "0.750",
+    "t": "4.50",
+    "c": "9.80"
+   },
+   "vastaus": "9.92"
+  },
+  {
+   "variantti": "vuosikulutus",
+   "syote": {
+    "W": "101",
+    "c": "5.00"
+   },
+   "vastaus": "5.05"
+  },
+  {
+   "variantti": "vuosikulutus",
+   "syote": {
+    "W": "999",
+    "c": "25.0"
+   },
+   "vastaus": "250"
+  },
+  {
+   "variantti": "vuosikulutus",
+   "syote": {
+    "W": "387",
+    "c": "6.71"
+   },
+   "vastaus": "26.0"
+  },
+  {
+   "variantti": "vuosikulutus",
+   "syote": {
+    "W": "573",
+    "c": "16.5"
+   },
+   "vastaus": "94.5"
+  }
+ ]
+}

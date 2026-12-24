@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: be5c1757398a1984
+CONTENT-HASH: 8d722e46f034e94e
 
 ## Blocking
-None.
 
 ## Polish
-- fy5-s1 b `answer.value` 2580 kg is slightly above the limit (it gives 600,4 kNm). The text answers 2,5 t (at most 2579 kg). Use 2579 so the metadata matches the safe-side answer. The tolerance is not shown to students, because FY5 is not in LONG_CHECK_UNITS.
-- fy5-s1 c: the tip load with +1,9 t is 3054–3058 kg. "≈ 3,0 t" is rounded down, which is right for a limit. Saying "pyöristetty alas" as in b would make the two parts consistent.
-- fy5-s3 c: a 0,02 s uncertainty in T is about 0,026 s² in T² near 0,65 s, which is close to the intercept 0,028 s². The conclusion still holds because it rests on the observed scatter (at most 0,0047 s²). Saying so would stop a careful student from objecting.
+- solutions.md, fy5-s3 c — 0.02 s in T is 0.02–0.03 s² in T², about the size of the intercept 0.028 s². The conclusion rests rightly on the observed scatter; one clause could say that the scatter turned out smaller than the estimate, and that a constant lateness in timing would also shift the line.
 
 ## Checked
-- I recomputed every number in my own script. s1: r = 21,0 m; m_max = 2579,05 kg, and 2,6 t gives 608,2 kNm, so the rounding-down fix is correct and consistent across the rubric, the Vastaus and Hyväksytään myös. Also 412 / 608 kNm, Δm_v = 1916 kg, v = 1,466 m/s, a_n = 0,102 m/s², θ = 0,598°, offset 0,157 m. s2: v, 1/r and v² for all five moons (γM per moon 1,266–1,272·10¹⁷); fit through the origin 1,271·10¹⁷ → M = 1,90·10²⁷ kg; synchronous r = 1,602·10⁸ m, altitude 88 700 km; 318 Earth masses, 9,5·10⁻⁴ of the Sun's mass. s3: T² values, LSQ slope 1,982 and intercept 0,0278, the drawn line passes (0,100; 0,226) and (0,350; 0,722); k = 19,9; static k = 20,02 (0,6 %); m_add = 14 g; origin-forced k = 18,89; v_max = 0,433 m/s (massless 0,446), T = 0,725 s; static stretch 12 cm > A. s4: the signal function's high and low peaks at 1/5/… and 3/7/… ms, T = 4,0 ms; L = 0,686 m; f′ = 244,75 Hz, Δf = 5,25 Hz, semitone 14,9 Hz; 94,0 dB, n = 3,01, t = 1,0 h; P = 0,127 W.
-- Models and conditions: moments about the horizontal axis A with the vertical-axis misconception addressed; FBD (only G and S, a_n separate, S = G/cos θ in the 20° drawing, which is labelled as exaggerated); the m ≪ M and point-mass assumptions; the effective spring mass m/3 stated as the task's model; open–open pipe λ = 2L; point source in a free field stated; 3 dB exchange rate; action values 80/85 dB.
-- Scope: within FY5 (no ω, no rotational dynamics). Units and significant figures are justified. Each part's criteria add up to its points. Every criterion asks only what its task gives.
-- Hash be5c1757398a1984 is the same at the start and the end.
+- Tasks, rubrics, solutions, answers.py and figures.py read in full; since the last passed version only the s3 d tolerance changed (0.03 → 0.02).
+- s3 d: the window is now 0.424–0.442 m/s. The right model stays inside for k 19.5–20.2 N/m (0.429–0.437 m/s) and 0.43 is accepted; the massless-spring value 0.446 m/s (0.45) is rejected, as the solution says.
+- Every number recomputed from the task data with my own script; all agree with tasks.json, solutions.md and answers.py.
+- s1: 21 m; 2579 kg, rounded down to 2.5 t (2.6 t gives 608 kNm); at most 1.92 t added, then 3058 kg, so 3.0 t; 0.598° (0.602° with the load's own radius).
+- s2: γM 1.266–1.272 · 10¹⁷ m³/s² for the five moons; 1.90 · 10²⁷ kg; 160 200 km, 160 100 km from Io's ratio.
+- s3 a–c: slope 1.982 s²/kg, intercept 0.0278 s², k 19.9 N/m, static 20.0 N/m, added mass 14 g, largest residual 0.0047 s², 18.9 N/m through the origin; data marked as simulated.
+- s4: 250 Hz, 0.686 m, 5.2 Hz, 94 dB, 1.0 h, dose 3 times the reference, 0.13 W.
+- Points add up in every part (18, 15, 14, 17); criteria match what is asked; other correct methods are accepted.
+- Force diagram s1 d judged from its code: only weight and tension, resultant towards the axis, acceleration drawn apart, exaggerated angle stated. Figures not rendered again.
+- Scope is FY5; hash the same at the start and the end.

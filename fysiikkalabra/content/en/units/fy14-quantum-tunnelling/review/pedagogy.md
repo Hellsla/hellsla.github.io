@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b3948e418133d401
+CONTENT-HASH: e16394144eabd27d
 
 ## Blocking
 None.
 
 ## Polish
-- The Taylor sentence now moves from two slits to "let very dim light bend around a needle" without saying why bands form. A half sentence would help, for example "the light passing on the two sides of the needle made bands".
+- (carried over) unit.md, aria-label of figure sunbarrier still says "the closest a proton with this energy could come"; say two protons with this much kinetic energy between them.
 
 ## Checked
-- Delta review (git diff f811d9ee HEAD of this unit only; earlier parts not re-judged).
-- The Taylor change keeps the step the student needs: very dim light, less than one photon at a time, and the bands still appear. It leads on to single electrons, and no task depends on a two-slit version of Taylor.
-- The worked example's new setting (electron diffraction) matches the comparison with atomic spacing. The later remark on electron microscopes still follows from the short wavelength. teacher.md agrees.
-- Capture: 390 px Investigate, part 1. Text and figure are legible.
+Delta review of commits up to 3e5e98dda5, not a full review (diff d4370623b0..3e5e98dda5). Read the check-explain prompt, starters, model and criteria: the changed starter "two protons with …" now matches the model; the old starter item is closed.

@@ -118,9 +118,9 @@ def exists(fid):
 
 
 @functools.lru_cache(maxsize=None)
-def module_from(text):
+def module_from(text, path):
     """figures.py as some commit had it (the exercises a page keeps while a newer version waits for review)."""
-    mod = type(sys)("figures_at_commit"); exec(compile(text, "figures.py", "exec"), mod.__dict__)
+    mod = type(sys)("figures_at_commit"); mod.__file__ = path; exec(compile(text, "figures.py", "exec"), mod.__dict__)
     return mod
 
 
@@ -132,7 +132,7 @@ def render(fid, lang=i18n.SOURCE, read=None, raw=False):
     oid, name = split_id(fid)
     o = oid and owner(oid)
     code = read(code_rel(fid)) if (read and o) else None
-    mod = module_from(code) if code else module(str(o[0])) if o and (o[0] / "figures.py").is_file() else None
+    mod = module_from(code, str(o[0] / "figures.py")) if code else module(str(o[0])) if o and (o[0] / "figures.py").is_file() else None
     if mod is None or name not in mod.FIGURES: raise KeyError(f"no figure {fid!r} (python scripts/figcat.py find … lists them)")
     if lang != i18n.SOURCE:
         tr = text_folder(oid, lang) / "figures.json"

@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ad8ce9f8b98855f1
-SCOPE: delta added-exercise from 4ddc19b2fcb1d05d base 16be6589b711
+CONTENT-HASH: 6917da5071ec5213
 
 ## Blocking
-(none)
 
 ## Polish
-1. fy5-14-L1-11 choice `10^-2` feedback: "etuliite kilo on tulkittu kymmenentuhatta kertaa" is wrong in wording. Corrected: "kilo on tulkittu kymmenentuhanneksi eikä tuhanneksi, joten $f = 2{,}0\cdot10^{4}\,\text{Hz}$."
-2. The task uses v = fλ from fy5-10 and not Doppler; fine as a prerequisite, but a one-line reminder of λ = v/f in the Periaate is already there, so keep it.
-3. solutions.md: the blank line before "Kerroin 1,7" starts with a stray space; remove it.
+- content/fi/FY5/fy5-14/exercises/exercises.json:88 — "Mitä kuulija kuulee sireenin äänenkorkeudelle" on epäidiomaattinen — "Millaisena kuulija kuulee sireenin äänenkorkeuden ambulanssin lähestyessä?" (sovita vaihtoehdot sen mukaan).
+- content/fi/FY5/fy5-14/exercises/solutions.md:139 — sama rakenne — "millaisena kuulija kuulee sireenin äänenkorkeuden auton lähestyessä".
 
 ## Checked
-- λ = 0,172 m is right; the other values (T taken as λ, 20 kHz, 2 Hz) follow from named slips.
-- A recognisable context (a beep) and a plausible magnitude check against 20 kHz.
-- The 10^-3 distractor (period as wavelength) targets a real confusion.
-- Level 1 estimate is one step; fits.
-- Text only.
+- Full packet read; levels follow the rubric.
+- Situations precede questions; the data needed are given.
+- Solutions can be followed step by step.
+- New solution figure fy5-14/huojunta-ratkaisu (L3-02): legible at 360 px, has a description, agrees with the answer 444 Hz; colour is backed by text.
+- The figure appears only in the solution.

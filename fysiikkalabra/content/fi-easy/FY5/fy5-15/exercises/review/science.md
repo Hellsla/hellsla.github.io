@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c8f0184bb231b4f0
+CONTENT-HASH: 14d2290d1a983b07
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+- `exercises/solutions.md:116` (L3-01, Sijoitus) — $I_K$ is written 1,0 · 10⁻⁴ W/m² beside $I_H$ = 1,90 · 10⁻⁴ W/m² — write 1,00.
+- `exercises/solutions.md:117` (L3-01, Vastaus) — "yhden desimaalin tarkkuudella" could give its reason: the levels are given to 0,1 dB.
+- `exercises/solutions.md:118` (L3-01, Järkevyys) — still writes 42 dB and 80 dB — write 42,0 and 80,0.
 
 ## Checked
-- Scope: only the changed definition of the order of magnitude in fy5-15-L2-10 was reviewed (a power of ten; a factor over 3 takes the next larger one). The rest of the set was not reviewed again; older Polish items are carried over.
-- L2-10: I = 10^-3/(4π·10²) = 7.96·10^-7 W/m², factor 8.0 > 3 → 10^-6 W/m², as keyed. Wrong options: 8·10^-11 → 10^-10, 10^-5 and 10^-3 exact. Extremes 5.5·10^-7…1.2·10^-6 stay 10^-6.
-- The task's choices, feedback and its solution were read against the rule: no contradiction in any value or in the keyed answer.
+- Delta: only the L3-01 Sijoitus line changed (42,0 dB and 80,0 dB); the rest of the set was not reviewed again.
+- Recomputed: shouts 82,79 dB, all sources 84,63 dB, rise 4,63 dB; the line and the answer 4,6 dB agree.
+- The decimals now match the task's data and the answer's one decimal.
+- Hash the same at the start and the end.

@@ -309,7 +309,7 @@
     "Write one sentence in your Mission Log: what did the book show you about limits?"
    ],
    "ordered": true,
-   "lead": "You have $6\\,\\text{min}$, so choose two of the questions. Use your role from the list of your group. Take the next role, so that nobody has the same role twice in a row."
+   "lead": "You have $6\\,\\text{min}$, so choose two of the questions. Take a reading role from the list on the Book Club page. If you had a role in Lesson 4, take the next one, so that nobody has the same role twice in a row."
   },
   {
    "type": "taulukko",
@@ -951,7 +951,7 @@
    "type": "linkit",
    "id": "sources",
    "title": "Sources",
-   "lead": "Course pages on this site, and the NASA value of Exercise 5. The other numbers in this lesson are example data that the exercises give; they come from no source. The standard value $g=9.81\\,\\text{m/s}^2$ is MAFY's. Check the details of any real part in its data sheet.",
+   "lead": "Course pages on this site, and the NASA value of Exercise 5. The other numbers in this lesson are example data that the exercises give; they come from no source. The standard value $g=9.81\\,\\text{m/s}^2$ is from the MAFY tables (the national table book for physics). Check the details of any real part in its data sheet.",
    "links": [
     {
      "title": "Mission Projects (this site)",

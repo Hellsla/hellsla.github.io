@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 98d0abefe74ca1fe
+CONTENT-HASH: f0d30d3443ac980c
 
 ## Blocking
 (none)
@@ -8,8 +8,9 @@ CONTENT-HASH: 98d0abefe74ca1fe
 (none)
 
 ## Checked
-- fy8-9-open-exercises-L2-1280-14.png and -15.png (task fy8-9-L2-11, long estimate and closer calculation, answer, reasonableness): the three-row product wraps at meaningful boundaries, no clipping, KaTeX clean.
-- Delta: only the one added exercise judged; hash re-run at the end: unchanged. The exercise has no figure of its own.
+- Delta (figure `aktiivisuus`, used by exercise 9-19: curve readings added to its description; teacher-approved text not re-judged).
+- Own captures of preview/en/fy8-9.html: exercise 9-19 with answer and solution open at 390 and 1280 px; the English description read from the DOM.
+- Graph legible, unchanged; no KaTeX errors or page overflow. Other exercises not recaptured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

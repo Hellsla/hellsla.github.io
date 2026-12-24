@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8fab564545592aba
+CONTENT-HASH: e633897a8f436ae7
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- exercises.json fy4-8-L1-10, text — "viiden metrin" and "noin 5,0 m" repeat the same datum; drop the second sentence.
-- Near repeat of L1-01 (stone dropped 12 m, speed); the new angle is the order-of-magnitude estimate, which is enough, but a different context than a drop would vary the set more.
+- content/fi-easy/FY4/fy4-8/exercises/exercises.json (fy4-8-L1-10) — the question is not last (earlier item) — move the order-of-magnitude rule before 'Arvioi ensin päässä'.
 
 ## Checked
-Delta review: only the changed order-of-magnitude sentence in the listed task text was reviewed (diff against origin/main). The wording is understandable in selkosuomi.
-L1-10: 9,9 m/s gives 10^1 m/s; distractors consistent. Followable; no disclosure.
+- Judged only the diff since c6e8d1d572; unchanged content rests on the previous PASS. No captures opened (text and number changes only).
+- L3-02 at 6.0 m/s: 33.165 m, rounded down to 33.1 m with a reason; the speed term (1.8 m) now exceeds the 2 % tolerance, so omitting it is no longer accepted.
+- Text, answer and solution agree.

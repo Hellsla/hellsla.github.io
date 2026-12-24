@@ -31,7 +31,10 @@
       "text": "An alpha particle of charge $3.204 \\cdot 10^{-19}\\,\\text{C}$ is accelerated from rest by a voltage of $1.5\\,\\text{kV}$. How much kinetic energy does it gain? Give the answer in the form $\\ldots \\cdot 10^{-16}\\,\\text{J}$.",
       "answer": 4.8,
       "unit": "10⁻¹⁶ J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.403, "feedback": "You used the elementary charge. Check how large the charge of an alpha particle is."}
+      ]
     },
     {
       "id": "fy7-2-L1-05",
@@ -39,7 +42,11 @@
       "text": "A proton flies at a speed of $5.0 \\cdot 10^{6}\\,\\text{m/s}$ in a magnetic field whose magnetic flux density is $0.40\\,\\text{T}$. The angle between the velocity and the field is $30^\\circ$. The charge of a proton is $1.602 \\cdot 10^{-19}\\,\\text{C}$. How great is the magnetic force on the proton? Give the answer in the form $\\ldots \\cdot 10^{-13}\\,\\text{N}$.",
       "answer": 1.6,
       "unit": "10⁻¹³ N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.204, "feedback": "You left out the angle. The force depends on the angle between the velocity and the field."},
+        {"value": 2.775, "feedback": "You used the cosine. Think about the angle at which the force is largest and at which it is zero, and pick the function to match."}
+      ]
     },
     {
       "id": "fy7-2-L1-06",
@@ -59,7 +66,7 @@
         },
         {
           "text": "The kinetic energy decreases, because the magnetic force points opposite to the velocity and brakes the proton.",
-          "feedback": "A braking force would be in the direction of the velocity, but the magnetic force is always perpendicular to the velocity. So it cannot slow the particle down; it bends the path into a circle."
+          "feedback": "A braking force would be opposite to the velocity, but the magnetic force is always perpendicular to the velocity. So it cannot slow the particle down; it bends the path into a circle."
         },
         {
           "text": "The kinetic energy stays the same, because the magnetic force is perpendicular to the velocity and does no work.",
@@ -86,7 +93,10 @@
       "text": "An electron of mass $9.109 \\cdot 10^{-31}\\,\\text{kg}$ and charge $1.602 \\cdot 10^{-19}\\,\\text{C}$ flies at a speed of $5.0 \\cdot 10^{6}\\,\\text{m/s}$ perpendicular to a uniform magnetic field. The magnetic flux density is $0.020\\,\\text{T}$. How long does it take the electron to go once round the full circle? Give the answer in nanoseconds.",
       "answer": 1.8,
       "unit": "ns",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2843, "feedback": "A factor of $2\\pi$ is missing. What distance does the electron travel in one revolution?"}
+      ]
     },
     {
       "id": "fy7-2-L1-09",
@@ -109,7 +119,10 @@
       "text": "A proton of mass $1.673 \\cdot 10^{-27}\\,\\text{kg}$ and charge $1.602 \\cdot 10^{-19}\\,\\text{C}$ is accelerated from rest by a voltage of $500\\,\\text{V}$. After that it flies perpendicular to a magnetic field whose magnetic flux density is $0.050\\,\\text{T}$. How large is the radius of the circular path of the proton? Give the answer in centimetres.",
       "answer": 6.5,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.57, "feedback": "Check the speed: the kinetic energy gained in the acceleration contains the factor $\\tfrac{1}{2}$."}
+      ]
     },
     {
       "id": "fy7-2-L2-02",
@@ -125,7 +138,11 @@
       "text": "The plates of a velocity selector are $2.0\\,\\text{cm}$ apart, and the voltage between them is $600\\,\\text{V}$. Between the plates there is also a magnetic field perpendicular to the electric field, with magnetic flux density $0.15\\,\\text{T}$. At what speed do ions pass straight through the selector? Give the answer in kilometres per second.",
       "answer": 200,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "You used the voltage in place of the electric field strength. How do you get the field between the plates from the voltage?"},
+        {"value": 2, "feedback": "Check the unit of the distance between the plates."}
+      ]
     },
     {
       "id": "fy7-2-L2-04",
@@ -133,7 +150,10 @@
       "text": "The magnetic flux density of the Earth's magnetic field in Finland is about $50\\,\\mu\\text{T}$. The mass of a proton is $1.673 \\cdot 10^{-27}\\,\\text{kg}$ and its charge $1.602 \\cdot 10^{-19}\\,\\text{C}$. At what speed would a proton have to move perpendicular to the Earth's field for the magnetic force on it to be equal to its weight? Give the answer in millimetres per second.",
       "answer": 2.0,
       "unit": "mm/s",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.2089, "feedback": "You did not use the acceleration due to gravity. Mass is not a force: how is weight calculated?"}
+      ]
     },
     {
       "id": "fy7-2-L2-05",
@@ -224,7 +244,7 @@
       "choices": [
         {
           "text": "The magnetic force accelerates the particle all the time, so the speed grows by itself and the period gets shorter.",
-          "feedback": "The magnetic force is perpendicular to the velocity, so it does no work and does not accelerate the particle. The speed stays constant in the field, and the period does not get shorter, because the path grows with the speed."
+          "feedback": "The magnetic force is perpendicular to the velocity, so it does no work and does not change the speed of the particle; it only turns the direction of the velocity. The speed stays constant in the field, and the period does not get shorter, because the path grows with the speed."
         },
         {
           "text": "The radius decreases as the speed increases, because a greater force bends the path more tightly and the circumference gets shorter.",
@@ -232,7 +252,7 @@
         },
         {
           "text": "The radius grows faster than the speed, so the circumference gets longer by more and a revolution takes more time.",
-          "feedback": "The radius is directly proportional to the speed, $r \\propto v$, not steeper. Double the speed gives exactly double the radius and circumference, so the longer path exactly cancels the greater speed."
+          "feedback": "The radius is directly proportional to the speed, $r \\propto v$, and does not grow any faster than that. Double the speed gives exactly double the radius and circumference, so the longer path exactly cancels the greater speed."
         },
         {
           "text": "The radius grows in the same proportion as the speed, so the circumference gets longer by the same factor and the period stays the same.",
@@ -399,7 +419,11 @@
       "text": "In the mass spectrometer of a radiocarbon laboratory, carbon-12 and carbon-14 ions with the same charge are accelerated from rest by the same voltage and directed into the same magnetic field. The ions travel along a semicircle and strike the detector next to the slit.\n\nThe radius of the path of the carbon-12 ions is $25.0\\,\\text{cm}$. Use the masses $12.0\\,\\text{u}$ and $14.0\\,\\text{u}$.\n\nHow far apart on the detector are the points of impact of the carbon-12 and carbon-14 ions? Give the answer in centimetres.",
       "answer": 4.0,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.003, "feedback": "This is the difference of the radii. The ions travel a semicircle: how far from the slit do they hit?"},
+        {"value": 8.333, "feedback": "You assumed the ions have the same speed. They are accelerated through the same voltage: what is then the same for them?"}
+      ]
     },
     {
       "id": "fy7-2-L3-02",
@@ -407,7 +431,10 @@
       "text": "In a cyclotron, protons go round on an ever larger path in a magnetic field, because they are accelerated between two D-shaped electrodes on every half revolution. The accelerating voltage must change direction in step with the revolution of the protons.\n\nThe mass of a proton is $1.673 \\cdot 10^{-27}\\,\\text{kg}$ and its charge $1.602 \\cdot 10^{-19}\\,\\text{C}$.\n\nShow that the period of revolution of a proton does not depend on its speed, and calculate the frequency of revolution of the protons when the magnetic flux density is $1.50\\,\\text{T}$. Give the answer in megahertz.",
       "answer": 22.9,
       "unit": "MHz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 143.6, "feedback": "Check the factor $2\\pi$. The rotation frequency and the angular frequency are different quantities."}
+      ]
     },
     {
       "id": "fy7-2-L3-03",
@@ -468,7 +495,10 @@
       ],
       "answer": 1.05,
       "unit": "µs",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 2.094, "feedback": "Check the number of revolutions. How many times does the proton cross the gap in one revolution?"}
+      ]
     }
   ]
 }

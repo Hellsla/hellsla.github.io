@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 11e8b3c1e37e8ad7
+CONTENT-HASH: 265cacc52f973511
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- solutions.md fy3-4-L1-09: the closing sentence still argues by distance (9.81·10^6 is closer to 10^7 than to 10^6), not by the factor-3 rule now stated in Principle; write that 9.81 is greater than 3, so the order of magnitude is 10^7 Pa (same result).
+- content/fi/FY3/fy3-4/exercises/exercises.json:115 — L1-09:n kysymys ei kerro kerroinsääntöä, jota suuruusluvun valinta tarvitsee — lisää sama lause kuin L2-09:ssä.
 
 ## Checked
-Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
-- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
-- L1-09 (9.81·10^6 Pa gives 10^7 Pa) agrees with the rule.
-- Hash the same at start and end.
+- Delta: L2-06:n taulukossa alas ja ylös levenevän astian tilavuudet vaihdettu; suunta on nyt uskottavampi.
+- L2-06:n ratkaisu (väli 0,8–2,4 l, kolminkertainen määrä, erot 0,04 ja 0,06 kPa) pitää edelleen paikkansa.
+- Luettu diffi, L2-06:n tehtävä ja ratkaisu sekä L1-09; muuta tehtäväsarjaa ja kuvakaappauksia ei avattu.

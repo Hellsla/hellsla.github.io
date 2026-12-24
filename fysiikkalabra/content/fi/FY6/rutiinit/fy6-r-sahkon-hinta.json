@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "Sähkön hinta",
+ "variantit": {
+  "kuukausi": {
+   "tilanne": "Laitteen teho on ${{P}}\\,\\text{kW}$, ja se on päällä ${{t}}\\,\\text{h}$ vuorokaudessa. Sähkön hinta on ${{c}}\\,\\text{snt/kWh}$.",
+   "kysymys": "Kuinka paljon sähkö maksaa $30$ vuorokaudelta? Vastaa euroina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{kW}$, $t={{t}}\\,\\text{h}$ vuorokaudessa ja hinta ${{c}}\\,\\text{snt/kWh}$. Kysytty: $30$ vuorokauden hinta.",
+    "**Periaate.** Hinta saadaan energiasta, ja energia on teho kertaa aika.",
+    "**Kaava.** $W=Pt$, ja hinta on $W$ kertaa kilowattitunnin hinta.",
+    "**Muunnos.** Tunnit lasketaan koko ajalle: $30\\cdot {{t}}\\,\\text{h}$. Lopuksi $100\\,\\text{snt}=1\\,\\text{€}$.",
+    "**Sijoitus.** $W={{P}}\\,\\text{kW}\\cdot 30\\cdot {{t}}\\,\\text{h}$, ja hinta on $W\\cdot {{c}}\\,\\text{snt/kWh}$.",
+    "**Vastaus.** Hinta on ${{a}}\\,\\text{€}$. Vastaus annetaan kolmella merkitsevällä numerolla.",
+    "**Järkevyys.** Suurempi teho, pidempi käyttö tai kalliimpi sähkö kasvattaa hintaa."
+   ]
+  },
+  "vuosikulutus": {
+   "tilanne": "Laite kuluttaa vuodessa sähköenergiaa ${{W}}\\,\\text{kWh}$. Sähkön hinta on ${{c}}\\,\\text{snt/kWh}$.",
+   "kysymys": "Kuinka paljon vuoden sähkö maksaa? Vastaa euroina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $W={{W}}\\,\\text{kWh}$ ja hinta ${{c}}\\,\\text{snt/kWh}$. Kysytty: vuoden hinta.",
+    "**Periaate.** Sähkö laskutetaan kulutetun energian mukaan.",
+    "**Kaava.** Hinta on $W$ kertaa kilowattitunnin hinta.",
+    "**Muunnos.** $100\\,\\text{snt}=1\\,\\text{€}$.",
+    "**Sijoitus.** Hinta on ${{W}}\\,\\text{kWh}\\cdot {{c}}\\,\\text{snt/kWh}$.",
+    "**Vastaus.** Hinta on ${{a}}\\,\\text{€}$. Vastaus annetaan kolmella merkitsevällä numerolla.",
+    "**Järkevyys.** Kilowattitunnit supistuvat, ja jäljelle jää raha."
+   ]
+  }
+ },
+ "virheet": {
+  "kuukausi-vuorokausi": "Laskit vain yhden vuorokauden. Kysytään $30$ vuorokautta.",
+  "kuukausi-sentit": "Tulos on sentteinä. Muunna euroiksi: $100\\,\\text{snt}=1\\,\\text{€}$.",
+  "vuosikulutus-sentit": "Tulos on sentteinä. Muunna euroiksi: $100\\,\\text{snt}=1\\,\\text{€}$.",
+  "vuosikulutus-jako": "Energia on jaettu hinnalla. Kerro energia kilowattitunnin hinnalla."
+ }
+}

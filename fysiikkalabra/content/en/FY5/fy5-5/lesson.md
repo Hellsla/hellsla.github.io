@@ -59,7 +59,7 @@ The distance from the Earth's centre, that is the radius of the Earth, about $63
 
 The distance is squared in the formula. When the distance doubles, the force falls to a quarter, and when the distance triples, to a ninth. When one mass doubles, the force doubles too. The gravitational force decreases quickly as the distance grows, but it never becomes exactly zero. The graph shows the force when the mass of each body is $10\,\text{t}$.
 
-<svg data-fig="kuvaaja" viewBox="0 0 600 360" role="img" aria-label="Graph, to scale: on the horizontal axis the distance r between the centres of the bodies in metres from zero to ten, on the vertical axis the gravitational force F in micronewtons from zero to 1800, when the mass of each body is 10 tonnes. The points of the falling curve are r = 2 m, F = 1670 µN; r = 4 m, F = 417 µN; r = 6 m, F = 185 µN; r = 8 m, F = 104 µN and r = 10 m, F = 66.7 µN. Dashed lines show that when the distance doubles from two to four metres, the force falls to a quarter." style="max-width:100%;font-size:24px">
+<svg data-fig="kuvaaja" viewBox="0 0 600 360" role="img" aria-label="Graph, to scale: on the horizontal axis the distance r between the centres of the bodies in metres from zero to ten, on the vertical axis the gravitational force F in micronewtons from zero to 1800, when the mass of each body is 10 tonnes. The points of the falling curve are r = 2 m, F = 1670 µN; r = 4 m, F = 417 µN; r = 6 m, F = 185 µN; r = 8 m, F about 100 µN and r = 10 m, F = 66.7 µN. Dashed lines show that when the distance doubles from two to four metres, the force falls to a quarter." style="max-width:100%;font-size:24px">
   <line x1="173" y1="306" x2="173" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="249.5" y1="306" x2="249.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="326.5" y1="306" x2="326.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -110,7 +110,7 @@ The distance is squared in the formula. When the distance doubles, the force fal
 ```pysahdy
 According to the graph the force is $417\,\mu\text{N}$ when the distance is $4\,\text{m}$. What is it when the distance is $8\,\text{m}$?
 ---
-The distance doubles, so the force falls to a quarter: $417\,\mu\text{N} : 4 \approx 104\,\mu\text{N}$. The graph shows the same value.
+The distance doubles, so the force falls to a quarter: $417\,\mu\text{N} : 4 \approx 104\,\mu\text{N}$. From the graph you can read about $100\,\mu\text{N}$.
 ```
 
 ## Weight and the gravitational field {Painovoima ja gravitaatiokenttä}
@@ -136,7 +136,7 @@ where $M$ is the mass of the body that creates the field (kg) and $r$ is the dis
 </svg>
 
 ### The field on different celestial bodies
-The field strengths in the table have been calculated from the formula $g = \gamma \tfrac{M}{R^2}$ using the masses and equatorial radii from NASA's Planetary Fact Sheet. The value $9.80\,\text{m/s}^2$ for the Earth is calculated without the effect of the Earth's rotation; the measured value is slightly different, and the tasks of this book use the value $9.81\,\text{m/s}^2$. The mass of a body is the same everywhere, but its weight depends on the field of which celestial body it is in.
+The field strengths in the table have been calculated from the formula $g = \gamma \tfrac{M}{R^2}$ using the masses and equatorial radii from NASA's Planetary Fact Sheet. The calculation uses more precise masses than the table, so the last digit may differ from your own calculation. The value $9.80\,\text{m/s}^2$ for the Earth is calculated without the effect of the Earth's rotation; the measured value is slightly different, and the tasks of this book use the value $9.81\,\text{m/s}^2$. The mass of a body is the same everywhere, but its weight depends on the field of which celestial body it is in.
 
 | Body | mass $M$ (kg) | radius $R$ (km) | $g$ ($\text{m/s}^2$) |
 |---|---|---|---|
@@ -164,7 +164,7 @@ The acceleration due to gravity measured on the Earth's surface varies between $
 ## Gravitation in the universe {Gravitaatio maailmankaikkeudessa}
 Gravitation is the weakest of the fundamental interactions, but on large scales it is decisive. Electric forces are much stronger, but positive and negative charges cancel each other's effects, so large bodies are nearly electrically neutral. Gravitation, on the other hand, is always attractive: every mass adds to the pull, and nothing cancels it. In addition, the effect of gravitation reaches far, because $\tfrac{1}{r^2}$ becomes smaller but never becomes zero.
 
-<svg data-fig="rakenteet" viewBox="0 0 600 330" role="img" aria-label="Diagram in three stages from left to right, not to scale. First an almost uniform cloud of gas and dust with a slightly denser place. Then the denser places have grown, and arrows show the surrounding matter flowing towards them. Finally a star has formed in the densest place, with a flat disc and small planets orbiting it. Arrows between the stages show the passing of time." style="max-width:100%;font-size:24px">
+<svg data-fig="rakenteet" viewBox="0 0 600 330" role="img" aria-label="Diagram in three stages from left to right, not to scale. First an almost uniform cloud of gas with a slightly denser place. Then the denser places have grown, and arrows show the surrounding matter flowing towards them. Finally a star has formed in the densest place, with a flat disc and small planets orbiting it. Arrows between the stages show the passing of time." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-5-rakenteet.webp" x="0" y="1.2" width="600" height="340" preserveAspectRatio="none"/>
   <foreignObject x="46" y="275.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{gas cloud}$</div></foreignObject>
   <foreignObject x="215" y="275.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{condensations}$</div></foreignObject>
@@ -215,7 +215,7 @@ F = \gamma \frac{M m}{r^2}
 
 <!-- vaihe -->
 
-**Reasonableness.** With rounded numbers $7 \cdot 10^{-11} \cdot \tfrac{6 \cdot 10^{24} \cdot 7 \cdot 10^{22}}{(4 \cdot 10^{8})^2}\,\text{N} \approx 1.8 \cdot 10^{20}\,\text{N}$, so the order of magnitude is right. The force is enormous, but the acceleration of the Moon is still only $a = \tfrac{F}{m} \approx 2.7 \cdot 10^{-3}\,\text{m/s}^2$, because the mass of the Moon is large.
+**Reasonableness.** With rounded numbers $7 \cdot 10^{-11} \cdot \tfrac{6 \cdot 10^{24} \cdot 7 \cdot 10^{22}}{(4 \cdot 10^{8})^2}\,\text{N} \approx 1.8 \cdot 10^{20}\,\text{N}$, so the order of magnitude is right. The force is enormous, but the acceleration of the Moon is still only $a = \tfrac{F}{m} = \gamma \tfrac{M}{r^2} \approx 2.7 \cdot 10^{-3}\,\text{m/s}^2$, because the Moon is far from the Earth. The Moon's own mass cancels out.
 
 ## Common misconception
 "The Earth pulls the Moon harder than the Moon pulls the Earth, because the Earth is much bigger." Gravitation is an interaction, so by Newton's third law the forces are always equal and opposite. The difference in mass shows in the accelerations: the same force accelerates the lighter body more. Another common belief is that gravitation ends above the atmosphere. In fact it only weakens as the distance grows: for example, at a height of $300\,\text{km}$ the field strength is still about $8.9\,\text{m/s}^2$.

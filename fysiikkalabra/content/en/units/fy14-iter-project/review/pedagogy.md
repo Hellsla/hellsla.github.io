@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 11cc0c56f088af0f
+CONTENT-HASH: f294d313db7ed169
 
 ## Blocking
 None.
@@ -8,7 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta since f811d9ee: two card texts in the shared timeline.json (NIF ignition, WEST).
-- The unit's small timeline shows only its eight listed ITER events (ids in inquiry.json); the NIF and WEST cards are not shown, so no reading, task or feedback here changes.
-- Delta 42feddc1..HEAD: site distance now about 60 km north-east of Marseille; the Geiger card change is outside this unit's eight events. The added unit.json source note is teacher view only. No task changes.
-- Delta cd2200dd: '60 km' set as a math quantity in the site text; no change to wording or tasks.
+Delta review of commit 7cf42db1bc, not a full review. Read the new sentence on the seventh module ("As of December 2026"), the model answer of the big question, the source row and the timeline card. Dates are consistent, July statements stay dated, and no task or check in the unit depends on the module count (text search).

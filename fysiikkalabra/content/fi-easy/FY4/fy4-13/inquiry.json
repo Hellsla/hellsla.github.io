@@ -4,7 +4,7 @@
   "learn": [
     "laskemaan kytkettyjen kappaleiden kiihtyvyyden ja langan jännitysvoiman kummankin kappaleen liikeyhtälöstä.",
     "piirtämään kummallekin kappaleelle oman voimakuvion.",
-    "selittämään, miksi kiihtyvän riippuvan kappaleen jännitysvoima ei ole sen paino."
+    "vertaamaan langan jännitysvoimaa riippuvan kappaleen painoon ja perustelemaan vertailun liikeyhtälöllä."
   ],
   "prior": [
     "Newtonin toinen laki $\\Sigma\\overline{F} = m\\overline{a}$ (luku *Newtonin toinen laki*)",
@@ -111,8 +111,8 @@
       "type": "sim",
       "text": "Simulaatiossa pöydällä oleva kärry ja riippuva punnus on sidottu langalla, tai kaksi kappaletta roikkuu väkipyörän yli. Kummallekin kappaleelle on oma voimakuvio.",
       "howto": "Valitse *Tilanne* ja massat $m_1$ ja $m_2$. *Käynnistä* päästää kappaleet liikkeelle, ja ne kulkevat $0{,}60\\,\\text{m}$. *Alusta* palauttaa kappaleet alkuun. *Nopeus* hidastaa tai nopeuttaa liikettä, mutta lukemat eivät muutu. Voimakuviot ja lukemat näkyvät heti, myös ennen käynnistystä. Jos kahden riippuvan kappaleen massat ovat yhtä suuret, ne eivät lähde liikkeelle.",
-      "model": "Arvot ovat simulaation laskemia mallin arvoja. Lanka on kevyt ja venymätön. Väkipyörä on kevyt ja kitkaton. Pöydän kitka ja ilmanvastus jätetään huomiotta. Siksi kappaleiden kiihtyvyydet ovat yhtä suuret, ja lanka vetää kumpaakin kappaletta yhtä suurella voimalla $T$. Nopeuden sininen nuoli ja kiihtyvyyden oranssi nuoli ovat tilannekuvassa, koska ne eivät ole voimia. Voimakuvioiden nuolet ovat samassa mittakaavassa.",
-      "calc": "Kärry ja punnus: kärryn yhtälö $T = m_1 a$ ja punnuksen yhtälö $m_2 g - T = m_2 a$ antavat $a = \\dfrac{m_2}{m_1 + m_2}\\,g$ ja $T = m_1 a$. Kaksi riippuvaa kappaletta, $m_2 > m_1$: yhtälöt $T - m_1 g = m_1 a$ ja $m_2 g - T = m_2 a$ antavat $a = \\dfrac{m_2 - m_1}{m_1 + m_2}\\,g$ ja $T = \\dfrac{2 m_1 m_2}{m_1 + m_2}\\,g$. Lukemissa $\\Sigma F_1$ ja $\\Sigma F_2$ ovat kappaleiden kokonaisvoimat liikkeen suuntaan. Lisäksi $g = 9{,}81\\,\\text{m/s}^2$."
+      "model": "Arvot ovat simulaation laskemia mallin arvoja. Lanka on kevyt ja venymätön. Väkipyörä on kevyt ja kitkaton. Pöydän kitka ja ilmanvastus jätetään huomiotta. Siksi kappaleiden kiihtyvyydet ovat yhtä suuret, ja lanka vetää kumpaakin kappaletta yhtä suurella voimalla $T$. Nopeuden sininen nuoli ja kiihtyvyyden oranssi nuoli ovat tilannekuvassa, koska ne eivät ole voimia. Voimakuvioiden nuolet ovat keskenään samassa mittakaavassa, mutta mittakaava vaihtuu, kun massat vaihtuvat.",
+      "calc": "Kärry ja punnus: kärryn yhtälö $T = m_1 a$ ja punnuksen yhtälö $m_2 g - T = m_2 a$ antavat $a = \\dfrac{m_2}{m_1 + m_2}\\,g$ ja $T = m_1 a$. Kaksi riippuvaa kappaletta, $m_2 > m_1$: yhtälöt $T - m_1 g = m_1 a$ ja $m_2 g - T = m_2 a$ antavat $a = \\dfrac{m_2 - m_1}{m_1 + m_2}\\,g$ ja $T = \\dfrac{2 m_1 m_2}{m_1 + m_2}\\,g$. Laskuissa $g = 9{,}81\\,\\text{m/s}^2$."
     },
     {
       "id": "exp-1",
@@ -120,7 +120,7 @@
       "type": "experiment",
       "title": "Koe 1: kärryn massa muuttuu",
       "fbd": "equations",
-      "intro": "Testaa ennuste. Alkutila valitsee kärryn ja riippuvan punnuksen. Punnuksen massa on $0{,}50\\,\\text{kg}$ ja paino $4{,}9\\,\\text{N}$. Muuta vain kärryn massaa $m_1$. Kirjaa mittaus massoilla $0{,}50\\,\\text{kg}$, $1{,}0\\,\\text{kg}$ ja $1{,}5\\,\\text{kg}$. Katso joka kerta, miten nuolten $\\overline{T}_1$ ja $\\overline{G}_2$ pituudet muuttuvat.",
+      "intro": "Testaa ennuste. Alkutila valitsee kärryn ja riippuvan punnuksen. Punnuksen massa on $0{,}50\\,\\text{kg}$ ja paino $4{,}9\\,\\text{N}$. Muuta vain kärryn massaa $m_1$. Kirjaa mittaus massoilla $0{,}50\\,\\text{kg}$, $1{,}0\\,\\text{kg}$ ja $1{,}5\\,\\text{kg}$. Vertaa joka kerta punnuksen voimakuviossa nuolta $\\overline{T}_2$ nuoleen $\\overline{G}_2$: kuinka suuri osa painosta jännitysvoima on? Kuvion mittakaava vaihtuu, kun massa vaihtuu. Vertaa siis vain saman kuvion nuolia ja lue voimien suuruudet taulukosta.",
       "initial": {
         "tapa": "karry",
         "m2": "0.5",
@@ -260,7 +260,7 @@
             "feedback": "Tämä on kappaleen paino $G_1$. Kokonaisvoima on jännitysvoiman ja painon erotus $T - G_1$."
           }
         ],
-        "solution": "**Annettu:** taulukosta, kun $m_1 = 0{,}30\\,\\text{kg}$: paino $G_1 = 2{,}94\\,\\text{N}$ ja jännitysvoima $T = 3{,}68\\,\\text{N}$\n\n**Kysytty:** kevyemmän kappaleen kokonaisvoima $\\Sigma F$ yksikössä $\\text{N}$\n\n**Periaate:** Kevyempi kappale kiihtyy ylös. Newtonin toisen lain mukaan sen kokonaisvoima osoittaa silloin ylös. Kappaleella on oma voimakuvio ja oma liikeyhtälö.\n\n**Voimakuvio:** Piirrä kappale suorakulmioksi, positiivinen suunta ylös. Jännitysvoima $\\overline{T}_1$ osoittaa ylös ja paino $\\overline{G}_1$ alas. Nuoli $\\overline{T}_1$ on pidempi.\n```voimakuvio\nG_1 2,943\nT_1 3,68 ylös\na ylös\n```\n\n**Kaava:** $\\Sigma F = T - G_1$\n\n**Muunnokset:** Kaikki voimat ovat newtoneina. Muunnoksia ei tarvita.\n\n**Sijoitus:** $\\Sigma F = 3{,}68\\,\\text{N} - 2{,}94\\,\\text{N} = 0{,}74\\,\\text{N}$\n\n**Vastaus:** $0{,}74\\,\\text{N}$ ylös. Taulukon lukemissa on kolme merkitsevää numeroa, mutta erotuksessa on vain kaksi. Lukemat on annettu sadasosan tarkkuudella.\n\n**Järkevyys:** Liikeyhtälöstä saadaan $m_1 a = 0{,}30\\,\\text{kg} \\cdot 2{,}45\\,\\text{m/s}^2 \\approx 0{,}74\\,\\text{N}$. Tulos on sama. Nousevan kappaleen jännitysvoima on suurempi kuin sen paino, kuten pitääkin."
+        "solution": "**Annettu:** taulukosta, kun $m_1 = 0{,}30\\,\\text{kg}$: paino $G_1 = 2{,}94\\,\\text{N}$ ja jännitysvoima $T = 3{,}68\\,\\text{N}$\n\n**Kysytty:** kevyemmän kappaleen kokonaisvoima $\\Sigma F$ yksikössä $\\text{N}$\n\n**Periaate:** Kevyempi kappale kiihtyy ylös. Newtonin toisen lain mukaan sen kokonaisvoima osoittaa silloin ylös. Kappaleella on oma voimakuvio ja oma liikeyhtälö.\n\n**Voimakuvio:** Piirrä kappale suorakulmioksi, positiivinen suunta ylös. Jännitysvoima $\\overline{T}_1$ osoittaa ylös ja paino $\\overline{G}_1$ alas. Nuoli $\\overline{T}_1$ on pidempi.\n```voimakuvio\nG_1 2,943\nT_1 3,68 ylös\na ylös\n```\n\n**Kaava:** $\\Sigma F = T - G_1$\n\n**Muunnokset:** Kaikki voimat ovat newtoneina. Muunnoksia ei tarvita.\n\n**Sijoitus:** $\\Sigma F = 3{,}68\\,\\text{N} - 2{,}94\\,\\text{N} = 0{,}74\\,\\text{N}$\n\n**Vastaus:** $0{,}74\\,\\text{N}$ ylös. Vastauksessa on kaksi merkitsevää numeroa, koska tulos on lukemien erotus.\n\n**Järkevyys:** Liikeyhtälöstä saadaan $m_1 a = 0{,}30\\,\\text{kg} \\cdot 2{,}45\\,\\text{m/s}^2 \\approx 0{,}74\\,\\text{N}$. Tulos on sama. Nousevan kappaleen jännitysvoima on suurempi kuin sen paino, kuten pitääkin."
       }
     },
     {
@@ -362,7 +362,7 @@
         },
         {
           "text": "Kuvioon pitäisi piirtää myös kärryn nopeus voimana, koska kärry liikkuu.",
-          "feedback": "Nopeus ei ole voima, eikä sitä piirretä voimakuvioon. Sen voi piirtää kappaleen viereen omalla värillään. Virhe on nuolessa $\\overline{G}_2$. Kärryllä ei ole mitään, mikä aiheuttaisi tämän voiman."
+          "feedback": "Nopeus ei ole voima, eikä sitä piirretä voimakuvioon. Sen voi piirtää kappaleen viereen omalla värillään. Virhe on nuolessa $\\overline{G}_2$. Mikään ei kohdista kärryyn tällaista voimaa."
         },
         {
           "text": "Kuviosta puuttuu kitkavoima, koska kitka vastustaa kärryn liikettä.",

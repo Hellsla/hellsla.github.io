@@ -1,0 +1,152 @@
+{
+  "title": "Vesi- ja tuulivoima energian muuntajina",
+  "calc": {"P2": "0.88*1000*18*9.81*5.5/1e6", "E2": "0.88*1000*18*9.81*5.5/1e6*24", "AE": "pi*60**2/1e4", "Pw": "0.5*1.25*pi*60**2*9**3/1e6", "P1": "0.45*0.5*1.25*pi*60**2*9**3/1e6"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · luku 15", "fig": "kalvo/title",
+     "keys": ["**Vesivoima:** potentiaalienergiasta sähköksi", "**Tuulivoima:** liike-energiasta sähköksi", "**Teho** ja **hyötysuhde** $\\eta$"],
+     "notes": "Kysy: mitä kuvan voimalat tekevät energialle? Tuottavatko ne sitä tyhjästä?"},
+
+    {"type": "pohdi", "id": "vuoksi", "title": "Sama vesi, kolminkertainen teho. Miksi?", "cols": "c46",
+     "left": [
+       {"p": "Vuoksen vesi virtaa ensin **Tainionkosken** ja sitten **Imatran** voimalaitoksen läpi. Virtaama on siis lähes sama.", "f": false},
+       {"p": "Putouskorkeudet: $24\\,\\text{m} : 7{,}8\\,\\text{m} \\approx {n:vuoksi-h-ratio:2}$.", "f": "h"},
+       {"p": "Sama virtaama ja lähes sama $\\eta$: teho on verrannollinen korkeuteen $h$. Tehot: $192 : 62 \\approx {n:vuoksi-P-ratio:2}$."}
+     ],
+     "right": [{"fig": "kalvo/vuoksi", "f": false}],
+     "notes": "Jokainen arvaa selityksen parille ennen paljastusta. Kysy: miksi virtaama ei voi olla selitys?"},
+
+    {"type": "tilanne", "id": "ketju", "title": "Vesivoimala muuntaa energiaa", "cols": "c46",
+     "left": [
+       {"p": "Yläveden $E_\\text{p} = mgh$: **potentiaalienergiaa**"},
+       {"p": "→ putkessa **liike-energiaa**"},
+       {"p": "→ turbiini ja generaattori pyörivät"},
+       {"p": "→ **sähköä**"},
+       {"p": "**Putouskorkeus** $h$ on ylä- ja alaveden pintojen korkeusero."}
+     ],
+     "right": [{"fig": "kalvo/vesivoimala", "crop": "0 30 600 325", "f": false}],
+     "notes": "Teoriakalvo. Kysy joka vaiheessa: mikä energian muoto nyt?"},
+
+    {"type": "muistiinpano", "id": "hyotysuhde", "title": "Hyötysuhde", "cols": "c46",
+     "left": [
+       {"p": "**Hyötysuhde** on antotehon ja ottotehon suhde:", "f": false},
+       {"math": "\\eta = \\frac{W_\\text{a}}{W_\\text{o}} = \\frac{P_\\text{a}}{P_\\text{o}}", "main": true},
+       {"p": "$\\eta \\le 100\\,\\%$. Suurella vesivoimalalla noin $90\\,\\%$."},
+       {"p": "Loput: sisäenergiaksi, joka siirtyy lämpönä ympäristöön, ja alaveden liike-energiaksi."}
+     ],
+     "right": [{"fig": "kalvo/flow", "f": false}],
+     "notes": "Kysy ensin: minne $10\\,\\text{MW}$ menee, jos energia ei katoa?"},
+
+    {"type": "muistiinpano", "id": "vesiteho", "title": "Vesivoimalan teho", "cols": "c46",
+     "left": [
+       {"p": "Ajassa $t$: $m = \\rho V = \\rho Q t$, joten $P_\\text{o} = \\dfrac{mgh}{t} = \\rho Q g h$.", "f": false},
+       {"math": "P = \\eta \\rho Q g h", "main": true},
+       {"symbols": [["$Q$", "virtaama"], ["$h$", "putouskorkeus"], ["$\\rho$", "veden tiheys"], ["$\\eta$", "hyötysuhde"]]},
+       {"p": "**Malli:** veden liike-energia on ylä- ja alavedessä pieni."}
+     ],
+     "right": [{"fig": "kalvo/head", "f": false}],
+     "notes": "Kysy: mitkä kaksi asiaa kasvattavat tehoa? Virtaama ja putouskorkeus."},
+
+    {"type": "pohdi", "id": "esim2", "title": "Pienvesivoimalan teho ja energia", "box": "Lisäesimerkki", "cols": "c64",
+     "left": [
+       {"p": "$h = 5{,}5\\,\\text{m}$, $Q = 18\\,\\text{m}^3/\\text{s}$, $\\eta = 0{,}88$. Oletetaan, että virtaama ja teho pysyvät vakioina. Laske sähköteho ja vuorokaudessa ($24\\,\\text{h}$) saatava energia.", "f": false},
+       {"math": "P = \\eta\\rho Q g h"},
+       {"math": "P = 0{,}88 \\cdot 1000\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot 18\\,\\tfrac{\\text{m}^3}{\\text{s}} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 5{,}5\\,\\text{m}", "f": "s"},
+       {"math": "P \\approx {n:P2:4}\\,\\text{MW} \\approx {n:P2:2}\\,\\text{MW}", "f": "s"},
+       {"math": "E = Pt = {n:P2:4}\\,\\text{MW} \\cdot 24\\,\\text{h} \\approx {n:E2:2}\\,\\text{MWh}"}
+     ],
+     "right": [{"fig": "kalvo/small", "f": false}],
+     "notes": "Laskekaa itse ennen paljastusta. Huomauta: teho (MW) ja energia (MWh) ovat eri suureita."},
+
+    {"type": "tilanne", "id": "tuuli", "title": "Tuulessa on liike-energiaa", "cols": "c46",
+     "left": [
+       {"p": "Tuulivoimalan energian lähde on liikkuvan ilman **liike-energia**.", "f": false},
+       {"p": "Ilma on kevyttä: kuutiometrin massa on noin $1{,}25\\,\\text{kg}$. Siksi roottorin on oltava **suuri**."},
+       {"p": "Roottori ei voi pysäyttää ilmaa: ilman on päästävä pois takaa."},
+       {"p": "Ihanteellinenkin roottori saa enintään noin $59\\,\\%$ häiriöttömän tuulen tehosta pyyhkäisyalan läpi."}
+     ],
+     "right": [{"img": "pics/fy4/middelgrunden-wind-farm.webp", "alt": "Valkoisia tuulivoimaloita merellä aallonmurtajan takana.", "f": false}],
+     "notes": "Teoriakalvo. Kysy: miksi ilmaa ei voi pysäyttää kokonaan?"},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Tuulen nopeus kaksinkertaistuu. Mitä käy teholle?", "cols": "c46",
+     "left": [
+       {"p": "Sama voimala, hyötysuhde pysyy samana ja teho jää alle nimellistehon.", "f": false},
+       {"list": ["**A:** kaksinkertaistuu", "**B:** nelinkertaistuu", "**C:** kahdeksankertaistuu"], "f": false},
+       {"p": "**C:** ilmaa virtaa sekunnissa $2$ kertaa enemmän, ja jokaisella kilogrammalla on $4$ kertaa enemmän liike-energiaa: $2 \\cdot 4 = 2^3 = 8$."}
+     ],
+     "right": [{"fig": "kalvo/double", "f": false}],
+     "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta."},
+
+    {"type": "tilanne", "id": "lierio", "title": "Kuinka paljon ilmaa kulkee roottorin läpi?", "cols": "c46",
+     "left": [
+       {"p": "**Häiriötön tuuli** kuljettaisi ajassa $t$ pyyhkäisyalan $A$ läpi lieriön, jonka pituus on $\\qv{v} t$:", "f": false},
+       {"math": "m = \\rho A \\qv{v} t", "f": "m"},
+       {"math": "E_\\text{k} = \\tfrac12 m \\qv{v}^2 = \\tfrac12 \\rho A \\qv{v}^3 t"},
+       {"math": "P_\\text{tuuli} = \\tfrac12 \\rho A \\qv{v}^3", "main": true},
+       {"p": "Vertailuteho: roottori hidastaa ilmaa, joten todellinen massavirta on pienempi."}
+     ],
+     "right": [{"fig": "kalvo/ilmalierio", "crop": "10 55 590 300", "f": false}],
+     "notes": "Teoriakalvo. Kysy ennen paljastusta: mikä on lieriön tilavuus?"},
+
+    {"type": "muistiinpano", "id": "tuuliteho", "title": "Tuulivoimalan teho", "cols": "c46",
+     "left": [
+       {"math": "P = \\tfrac12 \\eta \\rho A \\qv{v}^3", "main": true, "f": false},
+       {"symbols": [["$\\eta$", "hyötysuhde $P : P_\\text{tuuli}$"], ["$\\rho$", "ilman tiheys"], ["$A$", "pyyhkäisyala $\\pi r^2$"], ["$\\qv{v}$", "häiriöttömän tuulen nopeus"]]},
+       {"p": "Kun $\\eta$ pysyy samana, teho on verrannollinen $A$:han ja $\\qv{v}^3$:een."},
+       {"p": "**Malli** sopii likimain, kun voimala on käynnissä ja teho on selvästi alle **nimellistehon**."}
+     ],
+     "right": [{"fig": "kalvo/rotor", "f": false}],
+     "notes": "Korosta: $v$ on häiriöttömän tuulen nopeus, ei roottorin kohdalla."},
+
+    {"type": "tilanne", "id": "tehokayra", "title": "Todellinen voimala: tehokäyrä", "cols": "c46",
+     "left": [
+       {"p": "Alle noin $3\\text{–}4\\,\\text{m/s}$: ei sähköä."},
+       {"p": "$5 \\to 10\\,\\text{m/s}$: teho ${n:v82-ratio-5-10:2}$-kertainen (hyötysuhde paranee vähän)."},
+       {"p": "Noin $13\\,\\text{m/s}$ alkaen **nimellisteho** $1650\\,\\text{kW}$: lapoja käännetään."},
+       {"p": "Myrskyssä voimala pysäytetään: teho $0$."},
+       {"p": "Malli: $\\eta = 0{,}45$, $\\rho = 1{,}25\\,\\text{kg/m}^3$. Vertailu on likimääräinen."}
+     ],
+     "right": [{"fig": "kalvo/curve", "f": false}],
+     "notes": "Teoriakalvo. Vestas V82, roottorin halkaisija $82\\,\\text{m}$. Kysy: missä malli lakkaa pätemästä?"},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Suuren tuulivoimalan teho", "box": "Esimerkki 1", "cols": "c46",
+     "left": [
+       {"p": "Tuulivoimalan roottorin halkaisija on $120\\,\\text{m}$. Tuulen nopeus on $9{,}0\\,\\text{m/s}$ ja ilman tiheys $1{,}25\\,\\text{kg/m}^3$.", "f": false},
+       {"p": "Voimala muuttaa sähköksi $45\\,\\%$ häiriöttömän tuulen tehosta pyyhkäisyalan läpi.", "f": false},
+       {"p": "Kuinka suuri on voimalan sähköteho?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/example", "f": false}],
+     "notes": "Anna 4 min itse: tunnetut, periaate, kaava, sijoitus."},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: tuulivoimalan teho", "box": "Ratkaisu 1", "cols": "c64",
+     "left": [
+       {"p": "$r = 60\\,\\text{m}$, $\\eta = 0{,}45$. Malli: nimellistehoa ei ole saavutettu.", "f": false},
+       {"math": "P = \\tfrac12 \\eta\\rho A \\qv{v}^3, \\quad A = \\pi r^2", "main": true},
+       {"math": "A = \\pi \\cdot (60\\,\\text{m})^2 \\approx {n:AE:4} \\cdot 10^4\\,\\text{m}^2"},
+       {"math": "P = 0{,}5 \\cdot 0{,}45 \\cdot 1{,}25\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot {n:AE:4} \\cdot 10^4\\,\\text{m}^2 \\cdot (9{,}0\\,\\tfrac{\\text{m}}{\\text{s}})^3", "f": "s"},
+       {"math": "P \\approx {n:P1:3}\\,\\text{MW}", "f": "s"},
+       {"answer": "$P \\approx {n:P1:2}\\,\\text{MW}$"}
+     ],
+     "right": [{"fig": "kalvo/example", "f": false}],
+     "notes": "Järkevyys: häiriöttömän tuulen teho on ${n:Pw:2}\\,\\text{MW}$, ja sähköksi saadaan alle puolet. Kaksi merkitsevää numeroa, koska $v$ ja $\\eta$ on annettu kahdella."},
+
+    {"type": "pohdi", "id": "energia", "title": "Tuottaako voimala energiaa?", "cols": "c46",
+     "left": [
+       {"p": "Sanotaan, että voimala ”tuottaa” sähköä. Mistä energia tulee?", "f": false},
+       {"p": "Voimala **muuntaa** energiaa: vesivoimala veden $E_\\text{p}$:tä, tuulivoimala tuulen $E_\\text{k}$:ta."},
+       {"p": "**Teho** on eri asia kuin **energia**: $E = Pt$."},
+       {"math": "2{,}0\\,\\text{MW} \\cdot 5{,}0\\,\\text{h} = 10\\,\\text{MWh}"}
+     ],
+     "right": [{"img": "pics/fy4/fy4-15-hero.webp", "alt": "Jokilaakson vesivoimalaitos, tuulivoimaloita ja sähkölinja.", "f": false}],
+     "notes": "Kysy: missä kuvassa energia on ennen voimalaa ja minne se menee?"},
+
+    {"type": "pohdi", "id": "kertaus", "title": "Kertaus: mitä tehdään kaksinkertaiseksi?", "cols": "c46",
+     "left": [
+       {"p": "Kuinka moninkertaiseksi teho kasvaa, kun muut suureet ja $\\eta$ pysyvät samoina?", "f": false},
+       {"p": "Vesivoimala, $h \\to 2h$: teho **kaksinkertainen** ($P \\propto h$)."},
+       {"p": "Tuulivoimala, $\\qv{v} \\to 2\\qv{v}$: teho **kahdeksankertainen** ($P \\propto \\qv{v}^3$), alle nimellistehon."},
+       {"p": "Tuulivoimala, $d \\to 2d$: teho **nelinkertainen** ($P \\propto A \\propto d^2$), alle nimellistehon."}
+     ],
+     "right": [{"fig": "kalvo/summary", "f": false}],
+     "notes": "Lopuksi: kerro parille, miksi $v$ on kolmannessa potenssissa."}
+  ]
+}

@@ -182,10 +182,10 @@ Väite nollasta kokonaisvoimasta pätisi vain tasaisessa nousussa. Väite, jonka
 **Kysytty:** kokonaisvoima $\Sigma F$ yksikössä $\text{N}$
 **Periaate:** Newtonin toisen lain mukaan kiihtyvyys syntyy kokonaisvoimasta: $\Sigma F = ma$. Kiekon kiihtyvyys ja massa tunnetaan, joten kokonaisvoima saadaan, kun massa on ensin kilogrammoina.
 **Kaava:** $\Sigma F = ma$
-**Muunnokset:** $170\,\text{g} = 170 : 1000\,\text{kg} = 0{,}17\,\text{kg}$
-**Sijoitus:** $\Sigma F = 0{,}17\,\text{kg}\cdot 400\,\text{m/s}^2 = 68\,\text{N}$
-**Vastaus:** $68\,\text{N}$ liikkeen suuntaan, kaksi merkitsevää numeroa kuten massassa $170\,\text{g}$.
-**Järkevyys:** Kiekon paino on $0{,}17\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \approx 1{,}7\,\text{N}$, joten isku on noin $40$ kertaa painon suuruinen, kun kiihtyvyys on noin $40$ kertaa putoamiskiihtyvyys: $400 : 9{,}81 \approx 41$. Pieni kiekko tarvitsee suuren voiman, koska kiihtyvyys on suuri.
+**Muunnokset:** $170\,\text{g} = 170 : 1000\,\text{kg} = 0{,}170\,\text{kg}$
+**Sijoitus:** $\Sigma F = 0{,}170\,\text{kg}\cdot 400\,\text{m/s}^2 = 68{,}0\,\text{N}$
+**Vastaus:** $68{,}0\,\text{N}$ liikkeen suuntaan, kolme merkitsevää numeroa kuten lähtötiedoissa.
+**Järkevyys:** Kiekon paino on $0{,}170\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \approx 1{,}67\,\text{N}$, joten isku on noin $40$ kertaa painon suuruinen, kun kiihtyvyys on noin $40$ kertaa putoamiskiihtyvyys: $400 : 9{,}81 \approx 41$. Pieni kiekko tarvitsee suuren voiman, koska kiihtyvyys on suuri.
 
 ## fy4-4-L1-08
 **Annettu:** $\Sigma F = 0{,}60\,\text{kN}$, $a = 1{,}5\,\text{m/s}^2$
@@ -270,17 +270,17 @@ v ylös
 **Periaate:** Newtonin toisen lain mukaan $\Sigma F = ma$, joten kiihtyvyys on kokonaisvoima jaettuna massalla. Ensin valitaan positiivinen suunta ja kirjoitetaan kokonaisvoima etumerkkeineen: työntövoima liikkeen suuntaan ja kitkavoima sitä vastaan. Vaakasuoralla lattialla paino ja tukivoima kumoavat toisensa, joten paino ei vastusta liikettä; kiihtyvyyttä pienentää massa. Laskun voi tarkistaa rivi riviltä: kokonaisvoiman lauseke, sen arvo, paino ja kiihtyvyys.
 **Mallivastaus:** Rivi 1: $\Sigma F = F - F_\mu$ on oikein, koska kitka osoittaa työntövoimaa vastaan.
 
-Rivi 2: $45\,\text{N} - 9{,}0\,\text{N} = 36\,\text{N}$ on oikein.
+Rivi 2 on väärin: kitka on lisätty, vaikka rivin 1 mukaan se vähennetään. Oikein on $\Sigma F = 45\,\text{N} - 9{,}0\,\text{N} = 36\,\text{N}$.
 
 Rivi 3: $G = 18\,\text{kg} \cdot 9{,}81\,\text{m/s}^2$, eli $G = 176{,}58\,\text{N} \approx 177\,\text{N}$, on oikein laskettu, vaikka painoa ei tarvita.
 
-Rivi 4 on väärin, koska siinä kokonaisvoima on jaettu painolla eikä massalla. Oikein:
+Rivi 4: kokonaisvoima jaetaan massalla oikein, mutta siihen on sijoitettu rivin 2 väärä summa. Oikein:
 
 $a = \dfrac{\Sigma F}{m}$
 
 $a = \dfrac{36\,\text{N}}{18\,\text{kg}}$, eli $a = 2{,}0\,\text{m/s}^2$
 
-Kiihtyvyys on $2{,}0\,\text{m/s}^2$ työntövoiman suuntaan, kaksi merkitsevää numeroa kuten voimissa ja massassa. Tarkistus yksiköillä: $\text{N} : \text{kg} = \text{kg}\cdot\text{m/s}^2 : \text{kg}$, eli $\text{m/s}^2$, mutta rivin 4 jakolasku $\text{N} : \text{N}$ ei anna kiihtyvyyden yksikköä lainkaan. Oikea vastaus on rivi 4.
+Kiihtyvyys on $2{,}0\,\text{m/s}^2$ työntövoiman suuntaan, kaksi merkitsevää numeroa kuten voimissa ja massassa. Tarkistus yksiköillä: $\text{N} : \text{kg} = \text{kg}\cdot\text{m/s}^2 : \text{kg}$, eli $\text{m/s}^2$. Oikea vastaus on rivi 2.
 
 ## fy4-4-L1-09
 **Annettu:** massa $m = 15\,000\,\text{kg}$, kiihtyvyys $a = 0{,}50\,\text{m/s}^2$ ylöspäin; taulukosta (MAFY-taulukko, Aurinkokunta, Kuu) putoamiskiihtyvyys $g = 1{,}622\,\text{m/s}^2$

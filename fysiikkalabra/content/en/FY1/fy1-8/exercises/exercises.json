@@ -90,7 +90,7 @@
           "correct": true
         },
         {
-          "text": "What is a pendulum like?",
+          "text": "What is a pendulum like and what parts is it made of?",
           "feedback": "The question is too vague: it names no quantities to measure, and it cannot be answered by measuring while changing one variable."
         },
         {
@@ -98,7 +98,7 @@
           "feedback": "Nice is not a measurable quantity, and the answer depends on opinion. A good research question is answered with measurement results."
         },
         {
-          "text": "Why does a pendulum swing at all?",
+          "text": "Why does a pendulum swing back and forth at all?",
           "feedback": "The question is too broad for a simple experiment, and it cannot be answered with one series of measurements. A good research question names the quantity that is changed and the quantity that is measured."
         }
       ]
@@ -175,7 +175,7 @@
     {
       "id": "fy1-8-L1-10",
       "level": 1,
-      "text": "The speed of sound in air ($20\\,{}^\\circ\\text{C}$) is measured with hand timing whose uncertainty is $0.2\\,\\text{s}$. The relative uncertainty of the measured time may be at most $5\\,\\%$. Look up the speed of sound in air in the MAFY table (mafytaulukot.fi). What is the shortest distance over which the sound must be measured to travel? Give the answer in $\\text{km}$.",
+      "text": "The speed of sound in air ($20\\,{}^\\circ\\text{C}$) is measured with hand timing whose uncertainty is $0.2\\,\\text{s}$. The relative uncertainty of the measured time may be at most $5\\,\\%$. Look up the speed of sound in air in the MAFY table (mafytaulukot.fi). What is the shortest distance the sound must travel in the measurement? Give the answer in $\\text{km}$.",
       "lookup": "MAFY",
       "answer": 1.3736,
       "unit": "km",
@@ -206,7 +206,7 @@
     {
       "id": "fy1-8-L2-03",
       "level": 2,
-      "text": "In a lab record the position of a car is $90\\,\\text{cm}$ when $2.0\\,\\text{s}$ has passed, and $342\\,\\text{cm}$ when $8.0\\,\\text{s}$ has passed. Assume the motion is uniform. What is the speed of the car? Answer in m/s.",
+      "text": "In a lab record the position of a car is $110\\,\\text{cm}$ when $2.0\\,\\text{s}$ has passed, and $362\\,\\text{cm}$ when $8.0\\,\\text{s}$ has passed. Assume the motion is uniform. What is the speed of the car? Answer in m/s.",
       "answer": 0.42,
       "unit": "m/s",
       "tolerance": 0.02
@@ -363,9 +363,10 @@
       "id": "fy1-8-L3-03",
       "level": 3,
       "text": "A time of $60\\,\\text{min}$ has been set aside for an investigation. Assembling and testing the equipment takes $12\\,\\text{min}$, and the measurement is made at six different distances. Each measurement repeat takes $2.0\\,\\text{min}$, including returning to the start and recording. How many repeats can be done for each distance, when the number of repeats is the same at every distance?",
-      "answer": 4.0,
+      "answer": 4,
       "unit": "repeats",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy1-8-L3-04",
@@ -403,7 +404,7 @@
     {
       "id": "fy1-8-L3-05",
       "level": 3,
-      "text": "A student plans an investigation for the question “Does the cooling rate of water depend on the material of the container?” He pours the same number of decilitres of $80\\,{}^\\circ\\text{C}$ water into three containers of the same size (glass, metal, plastic) and reads the temperature every minute. The independent (manipulated) variable is the material of the container and the dependent variable is the fall in temperature.\n\nThe temperatures of the glass container in a preliminary experiment are in the table. Estimate the initial cooling rate from the change during the first three minutes of the table. The uncertainty of the fall in temperature is estimated at $\\Delta T_\\text{fall} = 1.0\\,\\text{K}$, and the relative uncertainty of the fall is wanted to be at most $5.0\\,\\%$. Assume that the initial cooling rate is about the same in all the containers as in the glass container and that it stays constant.\n\nHow long must the measurement period be planned to be at least? Also name three variables to be controlled, with reasons, and tell how the cooling curves of the three containers are compared.",
+      "text": "A student plans an investigation for the question “Does the cooling rate of water depend on the material of the container?” He pours the same number of decilitres of $80\\,{}^\\circ\\text{C}$ water into three containers of the same size (glass, metal, plastic) and reads the temperature every minute. The independent (manipulated) variable is the material of the container and the dependent variable is the fall in temperature.\n\nThe temperatures of the glass container in a preliminary experiment are in the table. Estimate the initial cooling rate from the change during the first three minutes of the table. The uncertainty of the fall in temperature is estimated at $\\Delta T_\\text{fall} = 1.0\\,\\text{K}$, and the relative uncertainty of the fall should be at most $5.0\\,\\%$. Assume that the initial cooling rate is about the same in all the containers as in the glass container and that it stays constant.\n\nHow long must the measurement period be planned to be at least? Also name three variables to be controlled, with reasons, and tell how the cooling curves of the three containers are compared.",
       "kind": [
         "data",
         "model",

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 38c3c6b32491f083
+CONTENT-HASH: 3c43974d50bf3a61
 
 ## Blocking
 None.
@@ -8,6 +8,6 @@ None.
 None.
 
 ## Checked (delta, 2026-12-23)
-- Help link after the p-T sentence: fy3-13 teaches extrapolating the line to zero pressure, so the link still fits.
-- Clamp for the floating flask, its equipment line, and pV/T compared between the two syringe series only: correct, since the flask holds another amount of gas.
-- Page read: isothermal and isochoric models, sign of the dead-volume and gauge-pressure intercepts, kPa ml = mJ, and the extrapolation below 0 K are correct.
+- New safety item: right and feasible. An air-filled flask is pushed up by the water, so something must hold it; a clamp keeps the hand out of the hot bath.
+- Agrees with the equipment line (stand and clamp), the planning text (clamp at the neck) and both pictures, which show the clamp.
+- The extension puts a syringe, not the glass vessel, in a warm bath, so it does not conflict.

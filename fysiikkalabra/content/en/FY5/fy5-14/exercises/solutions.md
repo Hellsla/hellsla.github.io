@@ -6,7 +6,7 @@
 **Conversions:** None needed: the distance is in metres and the time in seconds.
 **Substitution:** $v = \dfrac{2 \cdot 86.0\,\text{m}}{0.505\,\text{s}} = \dfrac{172.0\,\text{m}}{0.505\,\text{s}} = 340.59\,\text{m/s}$
 **Answer:** $341\,\text{m/s}$, three significant figures like the distance and the time.
-**Reasonableness:** The result is close to the table value $340\,\text{m/s}$ for air at about $15\,{}^\circ\text{C}$. If the distance had not been multiplied by two, the speed would have come out as about $170\,\text{m/s}$, which is clearly too small. With timing started by hand, the reaction time can still change the result by several per cent.
+**Reasonableness:** The result is close to the table value $340\,\text{m/s}$ for air at about $15\,{}^\circ\text{C}$. If the distance had not been multiplied by two, the speed would have come out as about $170\,\text{m/s}$, which is clearly too small. With hand timing, an uncertainty of about $0.2\,\text{s}$ would be about $40\,\%$ of the time $0.505\,\text{s}$ ($0.2 : 0.505 \approx 0.40$), so such a short time is measured with an app.
 
 ## fy5-14-L1-02
 **Given:** frequency of the ultrasound $f = 45.0\,\text{kHz}$, speed of sound in air $v = 340\,\text{m/s}$
@@ -29,14 +29,14 @@
 **Reasonableness:** The members of the series are $147\,\text{Hz}$, $294\,\text{Hz}$, $441\,\text{Hz}$ and $588\,\text{Hz}$, so the fourth member is two octaves above the fundamental: two doublings give four times the frequency.
 
 ## fy5-14-L1-04
-**Given:** frequency of the note $f_0 = 415\,\text{Hz}$, speed of the car $v_\text{L} = 15.0\,\text{m/s}$ away from the listener, speed of sound $v = 340\,\text{m/s}$
+**Given:** frequency of the horn $f_0 = 415\,\text{Hz}$, speed of the train $v_\text{L} = 60.0\,\text{m/s}$ away from the listener, speed of sound $v = 340\,\text{m/s}$
 **Find:** the frequency heard $f$
 **Principle:** The sound source moves and the listener is at rest, so we use the Doppler formula for a moving source. The source moves away, so the wavefronts spread out behind it and the frequency heard is lower than $f_0$: the denominator gets a plus sign.
 **Formula:** $$\begin{aligned} f &= \dfrac{v}{\lambda} \\ \lambda &= (v + v_\text{L})T_0 \\ T_0 &= \dfrac{1}{f_0} \\ f &= f_0 \cdot \dfrac{v}{v + v_\text{L}} \end{aligned}$$
 **Conversions:** None needed: the speeds are in $\text{m/s}$ and the frequency in hertz.
-**Substitution:** $f = 415\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{340\,\text{m/s} + 15.0\,\text{m/s}} = 415\,\text{Hz} \cdot \dfrac{340}{355} = 397.46\,\text{Hz}$
-**Answer:** $397\,\text{Hz}$, three significant figures like the given data.
-**Reasonableness:** The frequency drops because the source moves away. The speed of the car is about $4.4\,\%$ of the speed of sound, and the frequency drops by about $\tfrac{415 - 397}{415} \approx 4.3\,\%$, so the change is of the same order as the ratio of the speeds.
+**Substitution:** $f = 415\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{340\,\text{m/s} + 60.0\,\text{m/s}} = 415\,\text{Hz} \cdot \dfrac{340}{400} = 352.75\,\text{Hz}$
+**Answer:** $353\,\text{Hz}$, three significant figures like the given data.
+**Reasonableness:** The frequency drops because the source moves away. The speed of the train is about $18\,\%$ of the speed of sound, and the frequency drops by about $\tfrac{415 - 353}{415} \approx 15\,\%$, so the change is of the same order as the ratio of the speeds.
 
 ## fy5-14-L1-05
 **Find:** the class of each sound: infrasound, audible sound or ultrasound
@@ -85,14 +85,14 @@ Statement 5 is true. At the moment of passing, the frequency drops. Behind a car
 **Reasonableness:** Sound travels $\tfrac{1480}{340} \approx 4.4$ times as fast in water as in air, and at the same frequency the wavelength grows in the same ratio: $0.850\,\text{m} \cdot 4.35 \approx 3.7\,\text{m}$.
 
 ## fy5-14-L2-03
-**Given:** frequency of the siren $f_0 = 650\,\text{Hz}$, speed of the driver $v_\text{H} = 90.0\,\text{km/h}$ towards the siren, speed of sound $v = 340\,\text{m/s}$
+**Given:** frequency of the siren $f_0 = 650\,\text{Hz}$, speed of the driver $v_\text{H} = 180\,\text{km/h}$ towards the siren, speed of sound $v = 340\,\text{m/s}$
 **Find:** the frequency heard by the driver $f$
 **Principle:** The source is at rest and the listener moves, so the wavelength does not change, but the driver meets the wavefronts more often, because they approach at speed $v + v_\text{H}$. We use the Doppler formula for a moving listener with the plus sign for approaching.
 **Formula:** $$\begin{aligned} v_\text{rel} &= v + v_\text{H} \\ \lambda &= v T_0 = \dfrac{v}{f_0} \\ f &= \dfrac{v_\text{rel}}{\lambda} \\ f &= f_0 \cdot \dfrac{v + v_\text{H}}{v} \end{aligned}$$
-**Conversions:** $v_\text{H} = 90.0\,\tfrac{\text{km}}{\text{h}} = 90.0 \cdot \tfrac{1000\,\text{m}}{3600\,\text{s}} = 25.0\,\tfrac{\text{m}}{\text{s}}$
-**Substitution:** $f = 650\,\text{Hz} \cdot \dfrac{340\,\text{m/s} + 25.0\,\text{m/s}}{340\,\text{m/s}} = 650\,\text{Hz} \cdot \dfrac{365}{340} = 697.79\,\text{Hz}$
-**Answer:** $698\,\text{Hz}$, three significant figures like the given data.
-**Reasonableness:** The frequency rises because the driver approaches. The rise is $f_0 \cdot \tfrac{v_\text{H}}{v} = 650\,\text{Hz} \cdot \tfrac{25.0}{340} \approx 48\,\text{Hz}$, which is about $7\,\%$, like the ratio of the speeds $\tfrac{25}{340}$.
+**Conversions:** $v_\text{H} = 180\,\tfrac{\text{km}}{\text{h}} = 180 \cdot \tfrac{1000\,\text{m}}{3600\,\text{s}} = 50.0\,\tfrac{\text{m}}{\text{s}}$
+**Substitution:** $f = 650\,\text{Hz} \cdot \dfrac{340\,\text{m/s} + 50.0\,\text{m/s}}{340\,\text{m/s}} = 650\,\text{Hz} \cdot \dfrac{390}{340} = 745.59\,\text{Hz}$
+**Answer:** $746\,\text{Hz}$, three significant figures like the given data.
+**Reasonableness:** The frequency rises because the driver approaches. The rise is $f_0 \cdot \tfrac{v_\text{H}}{v} = 650\,\text{Hz} \cdot \tfrac{50.0}{340} \approx 96\,\text{Hz}$, which is about $15\,\%$, like the ratio of the speeds $\tfrac{50}{340}$.
 
 ## fy5-14-L2-04
 **Given:** frequency of the engine at rest $f_0 = 425\,\text{Hz}$, frequency heard as the car moves away $f = 398\,\text{Hz}$, speed of sound $v = 340\,\text{m/s}$
@@ -120,6 +120,9 @@ Statement 5 is true. At the moment of passing, the frequency drops. Behind a car
 **Principle:** The beat frequency is the absolute value of the frequency difference, so from the beats alone the frequency of the string could be either $440\,\text{Hz} - 4\,\text{Hz}$ or $440\,\text{Hz} + 4\,\text{Hz}$. Tightening increases the speed of the wave in the string and therefore raises the frequency of the string.
 
 Because the beats sped up, that is, the difference grew, the rising frequency moved away from the reference note: the string was already higher than the reference note. If the string had been $436\,\text{Hz}$, tightening would have taken it towards $440\,\text{Hz}$ and the beats would have slowed down.
+
+<svg data-fig="fy5-14/huojunta-ratkaisu"></svg>
+
 **Formula:** $f_\text{H} = |f - f_0|$, and when $f > f_0$, $f = f_0 + f_\text{H}$
 **Conversions:** None needed: all the frequencies are in hertz.
 **Substitution:** $f = 440\,\text{Hz} + 4\,\text{Hz} = 444\,\text{Hz}$
@@ -144,7 +147,7 @@ The missing overtones give the clarinet its dark timbre.
 
 ## fy5-14-L1-07
 **Find:** what pitch of the siren the listener hears as the car approaches
-**Principle:** In front of an approaching source the wavefronts are bunched up, because the source moves after its own wavefronts. The wavelength is then shorter and the frequency heard $f = \tfrac{v}{\lambda}$ is greater than the frequency of the source. The frequency heard depends on the speed of the source, not on the distance.
+**Principle:** In front of an approaching source the wavefronts are bunched up, because the source follows its own wavefronts. The wavelength is then shorter and the frequency heard $f = \tfrac{v}{\lambda}$ is greater than the frequency of the source. The frequency heard depends on the speed of the source, not on the distance.
 **Model answer:** The listener hears the sound of the siren at a constant frequency and higher than the siren's own frequency throughout the approach, because the speed of the car is constant and the wavefronts are bunched up in front of it.
 
 As the distance decreases, only the loudness of the sound grows. At the moment of passing, the frequency heard drops suddenly to below the siren's own frequency. The motion of the source does not slow down the sound: the speed of sound in air is the same.
@@ -167,7 +170,7 @@ As the distance decreases, only the loudness of the sound grows. At the moment o
 **Formula:** $$\begin{aligned} f_\text{mean} &= \dfrac{v}{\lambda} \\ \lambda &= (v - v_\text{L})T_0 \\ T_0 &= \dfrac{1}{f_0} \\ f_\text{mean} &= f_0 \cdot \dfrac{v}{v - v_\text{L}} \\ v - v_\text{L} &= \dfrac{f_0 v}{f_\text{mean}} \\ v_\text{L} &= v\left(1 - \dfrac{f_0}{f_\text{mean}}\right) \end{aligned}$$
 **Conversions:** None needed: the frequencies are in hertz, and the unit cancels in their ratio.
 **Substitution:** $v_\text{L} = 340\,\text{m/s} \cdot \left(1 - \dfrac{392\,\text{Hz}}{430.5\,\text{Hz}}\right) = 340\,\text{m/s} \cdot 0.08943 = 30.41\,\text{m/s}$
-**Answer:** $30.4\,\text{m/s}$, three significant figures like the frequencies.
+**Answer:** about $30\,\text{m/s}$, two significant figures because the difference between the frequencies is small.
 **Reasonableness:** $30.4\,\text{m/s}$ is about $109\,\text{km/h}$, which is roughly a highway speed. Calculating back: $\dfrac{392\,\text{Hz}}{1 - 30.41/340} = 430.5\,\text{Hz}$ is the measured mean. The individual measurements give speeds of $29.3$–$31.5\,\text{m/s}$, so the spread is about $1\,\text{m/s}$.
 
 ## fy5-14-L2-06
@@ -182,17 +185,17 @@ As the distance decreases, only the loudness of the sound grows. At the moment o
 **Reasonableness:** The multiples $2 \cdot 262\,\text{Hz} = 524\,\text{Hz}$ and $5 \cdot 262\,\text{Hz} = 1310\,\text{Hz}$ match the peaks in the table. The small differences come from the FFT reading the frequencies to about one hertz. The frequency $262\,\text{Hz}$ is middle C, which suits both instruments.
 
 ## fy5-14-L2-07
-**Given:** speed of the car $v_\text{L} = 30.0\,\text{m/s}$, frequency of the horn $f_0 = 500\,\text{Hz}$, speed of sound $v = 340\,\text{m/s}$, the student's result $544\,\text{Hz}$
+**Given:** speed of the train $v_\text{L} = 60.0\,\text{m/s}$, frequency of the horn $f_0 = 500\,\text{Hz}$, speed of sound $v = 340\,\text{m/s}$, the student's result $588\,\text{Hz}$
 **Find:** the student's error and the correct frequency heard $f$
-**Principle:** The student used a formula that applies to a moving listener. Here the listener is at rest and the sound source, the car, is moving, so the formula for a moving source applies.
+**Principle:** The student used a formula that applies to a moving listener. Here the listener is at rest and the sound source, the train, is moving, so the formula for a moving source applies.
 
-The motion of the source shortens the wavelength in front of the source ($\lambda = (v - v_\text{L}) T_0$), whereas the motion of a listener does not change the wavelength. The car approaches, so the sign is chosen so that $f > f_0$.
+The motion of the source shortens the wavelength in front of the source ($\lambda = (v - v_\text{L}) T_0$), whereas the motion of a listener does not change the wavelength. The train approaches, so the sign is chosen so that $f > f_0$.
 **Formula:** $$\begin{aligned} f &= \dfrac{v}{\lambda} \\ \lambda &= (v - v_\text{L})T_0 \\ T_0 &= \dfrac{1}{f_0} \\ f &= f_0 \cdot \dfrac{v}{v - v_\text{L}} \end{aligned}$$
 **Conversions:** None needed: the speeds are already in m/s.
 **Substitution:**
-$\begin{aligned} f &= 500\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{(340 - 30.0)\,\text{m/s}} \\ &= 500\,\text{Hz} \cdot \dfrac{340}{310.0} \\ &= 548.4\,\text{Hz} \end{aligned}$
-**Answer:** $548\,\text{Hz}$, three significant figures like the given data. The student's value $544\,\text{Hz}$ is about $4\,\text{Hz}$ too small.
-**Reasonableness:** The frequency rises because the car approaches: $548\,\text{Hz} > 500\,\text{Hz}$. The estimate for a small speed, $f_0 \cdot \tfrac{v_\text{L}}{v} = 500\,\text{Hz} \cdot \tfrac{30.0}{340} \approx 44\,\text{Hz}$, is close to the actual rise of $48\,\text{Hz}$, and the actual rise is slightly greater, because the denominator contains $v - v_\text{L}$.
+$\begin{aligned} f &= 500\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{(340 - 60.0)\,\text{m/s}} \\ &= 500\,\text{Hz} \cdot \dfrac{340}{280.0} \\ &= 607.1\,\text{Hz} \end{aligned}$
+**Answer:** $607\,\text{Hz}$, three significant figures like the given data. The student's value $588\,\text{Hz}$ is about $19\,\text{Hz}$ too small.
+**Reasonableness:** The frequency rises because the train approaches: $607\,\text{Hz} > 500\,\text{Hz}$. The estimate for a small speed, $f_0 \cdot \tfrac{v_\text{L}}{v} = 500\,\text{Hz} \cdot \tfrac{60.0}{340} \approx 88\,\text{Hz}$, is of the same order of magnitude as the actual rise of $107\,\text{Hz}$, and the actual rise is greater, because the denominator contains $v - v_\text{L}$.
 
 ## fy5-14-L3-04
 **Given:** frequency of the probe $f_0 = 4.00\,\text{MHz} = 4.00 \cdot 10^6\,\text{Hz}$, speed of sound in tissue $v = 1540\,\text{m/s}$, frequency changes $\Delta f$ in the table, blood flows straight towards the probe
@@ -256,12 +259,12 @@ Check: if $f_x$ had been $527\,\text{Hz}$, the wax would have brought it closer 
 
 ## fy5-14-L2-09
 **Given:** the frequencies $f_1 = 432\,\text{Hz}$ and $f_2 = 440\,\text{Hz}$, speed of sound in air $v = 343\,\text{m/s}$. The facts and claims for parts b)–d) are taken from the source material (Yle, published 25 January 2020, read 15 November 2026).
-**Find:** a) the wavelengths $\lambda_1$ and $\lambda_2$ in metres, b) a comparison of the frequencies and the wavelengths and the physical significance of the difference, c) the claims the article reports, d) an assessment of the grounds of the claims and a reliable study
+**Find:** a) the wavelengths $\lambda_1$ and $\lambda_2$ in metres and their difference $\Delta\lambda$ in centimetres, b) a comparison of the frequencies and the wavelengths and the physical significance of the difference, c) the claims the article reports, d) an assessment of the grounds of the claims and a reliable study
 **Principle:** Sound is a wave travelling in air, so the wave equation $v = f\lambda$ holds for it. The speed of sound depends on the medium and not on the frequency. Both sounds therefore travel at the same speed, and the higher frequency has the shorter wavelength.
-**Formula:** $v = f\lambda$, so $\lambda = \dfrac{v}{f}$
-**Conversions:** None needed: $1\,\text{Hz} = 1\,\tfrac{1}{\text{s}}$, so the unit of the speed divided by the frequency is the metre.
-**Substitution:** $\lambda_1 = \dfrac{343\,\text{m/s}}{432\,\text{Hz}} = 0.79398\,\text{m}$ and $\lambda_2 = \dfrac{343\,\text{m/s}}{440\,\text{Hz}} = 0.77955\,\text{m}$
-**Answer:** $0.794\,\text{m}$ at the frequency $432\,\text{Hz}$ and $0.780\,\text{m}$ at the frequency $440\,\text{Hz}$, three significant figures like the data.
+**Formula:** $v = f\lambda$, so $\lambda = \dfrac{v}{f}$ and $\Delta\lambda = \lambda_1 - \lambda_2$
+**Conversions:** At the end the difference is converted to centimetres ($1\,\text{m} = 100\,\text{cm}$). No other conversions are needed: $1\,\text{Hz} = 1\,\tfrac{1}{\text{s}}$, so the unit of the speed divided by the frequency is the metre.
+**Substitution:** $\lambda_1 = \dfrac{343\,\text{m/s}}{432\,\text{Hz}} = 0.79398\,\text{m}$ and $\lambda_2 = \dfrac{343\,\text{m/s}}{440\,\text{Hz}} = 0.77955\,\text{m}$, so $\Delta\lambda = 0.79398\,\text{m} - 0.77955\,\text{m} = 0.01443\,\text{m} = 1.44\,\text{cm}$
+**Answer:** The difference of the wavelengths is $1.44\,\text{cm}$. The wavelengths are $0.794\,\text{m}$ at the frequency $432\,\text{Hz}$ and $0.780\,\text{m}$ at the frequency $440\,\text{Hz}$, three significant figures like the data.
 **Reasonableness:** Computed backwards, $$
 \begin{aligned}
 &0.794\,\text{m} \cdot 432\,\text{Hz} \\
@@ -276,9 +279,9 @@ $$. The lower sound has the longer wave, as the wave equation requires, and a wa
 $$, so $432\,\text{Hz}$ is about $1.8\,\%$ lower than $440\,\text{Hz}$. The wavelengths differ by $$
 \begin{aligned}
 \Delta\lambda &= 0.79398\,\text{m} - 0.77955\,\text{m} \\
-&\approx 0.014\,\text{m}
+&\approx 0.0144\,\text{m}
 \end{aligned}
-$$, that is $1.4\,\text{cm}$: the wave of the lower sound is about $1.9\,\%$ longer. The changes go in opposite directions, because the product $f\lambda = v$ stays the same.
+$$, that is $1.44\,\text{cm}$: the wave of the lower sound is about $1.9\,\%$ longer. The changes go in opposite directions, because the product $f\lambda = v$ stays the same.
 
 The difference can be heard: according to the article a trained ear notices a difference of even $2\,\text{Hz}$, and sounding together the two tones would beat at the frequency $f_\text{H} = |f_1 - f_2| = 8\,\text{Hz}$. In music the difference is still small.
 

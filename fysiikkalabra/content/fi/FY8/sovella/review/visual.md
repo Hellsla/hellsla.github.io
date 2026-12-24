@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: cc94f8cb8852a727
+CONTENT-HASH: 888c466401bf04cb
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Sovella fy8-s3 'Yleisiä virheitä' (r = 5,0 and 6,0 cm, d ≈ 2,3 cm): for science: the rounded table values (5,0; 3,61) and (6,0; 4,10) give a zero crossing near d ≈ 2,4 cm, so check that 2,3 cm follows from the unrounded data.
+- [Minor] fy8-s3-gm description (figures.py) — says "Mittanauha näyttää etäisyyden r …", but no tape measure is drawn, only dimension lines — "Mittaviivat näyttävät …".
+- [Minor] fy8-s3-gm at 360 px — the labels r, d, r + d and "ei mittakaavassa" are small (about 10–11 px) but legible — a larger label size if the figure is next revised.
 
 ## Checked
-- Round 2 (full packet, only two text edits since round 1): relied on round-1 captures for figures, top, theory, sim and exercises; hash re-run at the end, unchanged.
-- Read the edited rows in context in the source: fy8-s3 'Yleisiä virheitä' bullet (b, neighbouring points): numbers, units and decimal comma read correctly, the bracket is one clear sentence.
-- Layout of the surrounding list/solutions rows unaffected: plain list items, KaTeX numbers with thin-space units, decimal comma, no new figure or table.
+- packet-visual.md read in full.
+- Own captures of preview/FY8-sovella.html (?ratkaisut=1, details open): fy8-s3-gm with task fy8-s3 b at 360 and 1280 px; fy8-s1-levels, fy8-s3-inv and fy8-s3-lin at 360 px. The rest of the page was not re-inspected visually (unchanged since the last PASS).
+- Figure: in place under its task, geometry and labels agree with the task text, nothing clipped; no katex-error, horizontal overflow or page errors at either width.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -97,24 +97,24 @@ komponentit G
 **Reasonableness:** At $30^\circ$ the sine is exactly $0.5$, so the component along the slope is half of the weight $118\,\text{N}$. The component is always smaller than the weight itself.
 
 ## fy4-6-L2-01
-**Given:** $\alpha = 12^\circ$, the sled starts from rest, $v = 3.0\,\text{m/s}$ in the time $t = 4.0\,\text{s}$, the acceleration is constant, air drag is ignored; $g = 9.81\,\text{m/s}^2$
+**Given:** $\alpha = 20^\circ$, the sled starts from rest, $v = 8.0\,\text{m/s}$ in the time $t = 4.0\,\text{s}$, the acceleration is constant, air drag is ignored; $g = 9.81\,\text{m/s}^2$
 **Find:** the coefficient of sliding friction $\mu$ (no unit)
 **Principle:** The acceleration is obtained from the change of velocity, and Newton's second law along the slope gives the friction. The sled slides, so sliding friction $F_\mu = \mu N$ acts on it. In the perpendicular direction the sled does not accelerate.
 **Free-body diagram:** The sled as a rectangle along the slope, $x$ down the slope and $y$ perpendicular to the surface, outward. The weight $\overline{G}$ straight down and its components dashed, the normal force $\overline{N}$ perpendicular to the surface, outward, and the sliding friction $\overline{F}_\mu$ up the slope. The acceleration $\overline{a}$ is drawn separately as an orange arrow down the slope.
 ```voimakuvio
-pinta -12
+pinta -20
 G 196,2
-N 191,9
-F_mu 25,79 ylös
+N 184,4
+F_mu 27,10 ylös
 a alas
-akselit -12
+akselit -20
 komponentit G
 ```
 **Formula:** Acceleration $a = \dfrac{\Delta v}{\Delta t} = \dfrac{v - 0}{t}$. $\Sigma\overline{F} = m\overline{a}$. $y$: $N - mg\cos\alpha = 0$, so $N = mg\cos\alpha$. $x$: $mg\sin\alpha - F_\mu = ma$, and $F_\mu = \mu N = \mu mg\cos\alpha$. So $mg\sin\alpha - \mu mg\cos\alpha = ma$, the mass cancels, and $\mu = \dfrac{g\sin\alpha - a}{g\cos\alpha}$
 **Conversions:** All quantities are in SI units, so no conversions are needed, and the mass cancels.
-**Substitution:** $a = \dfrac{3.0\,\text{m/s}}{4.0\,\text{s}} = 0.75\,\text{m/s}^2$ and $\mu = \dfrac{9.81\,\text{m/s}^2\cdot\sin 12^\circ - 0.75\,\text{m/s}^2}{9.81\,\text{m/s}^2\cdot\cos 12^\circ} = \dfrac{2.040 - 0.75}{9.596} = 0.134$
-**Answer:** $0.13$, two significant figures like the velocity $3.0\,\text{m/s}$ and the time $4.0\,\text{s}$.
-**Reasonableness:** Without friction the acceleration would be $g\sin 12^\circ \approx 2.0\,\text{m/s}^2$, so friction reduces it, as it should. The coefficient $0.13$ is smaller than $\tan 12^\circ = 0.21$, at which the sled would slide at a constant velocity, and it fits between a plastic sled and snow ($0.05$–$0.3$).
+**Substitution:** $a = \dfrac{8.0\,\text{m/s}}{4.0\,\text{s}} = 2.0\,\text{m/s}^2$ and $\mu = \dfrac{9.81\,\text{m/s}^2\cdot\sin 20^\circ - 2.0\,\text{m/s}^2}{9.81\,\text{m/s}^2\cdot\cos 20^\circ} = \dfrac{3.355 - 2.0}{9.218} = 0.147$
+**Answer:** $0.15$, two significant figures like the velocity $8.0\,\text{m/s}$ and the time $4.0\,\text{s}$.
+**Reasonableness:** Without friction the acceleration would be $g\sin 20^\circ \approx 3.4\,\text{m/s}^2$, so friction reduces it, as it should. The coefficient $0.15$ is smaller than $\tan 20^\circ = 0.36$, at which the sled would slide at a constant velocity, and it fits between a plastic sled and snow ($0.05$–$0.3$).
 
 ## fy4-6-L2-02
 **Given:** $m = 40\,\text{kg}$, the horizontal tension of the rope $T = 150\,\text{N}$, $\mu = 0.30$; $g = 9.81\,\text{m/s}^2$
@@ -248,7 +248,7 @@ The claim that there is no friction at all is wrong, because it is exactly the f
 The claim that the friction is the difference between the maximum value and the push is wrong, because at rest the friction and the push are equal.
 
 ## fy4-6-L1-07
-**Given:** $m = 50\,\text{kg}$, $\mu_0 = 0.45$, the box is at rest on a horizontal floor; $g = 9.81\,\text{m/s}^2$
+**Given:** $m = 50.0\,\text{kg}$, $\mu_0 = 0.450$, the box is at rest on a horizontal floor; $g = 9.81\,\text{m/s}^2$
 **Find:** the smallest horizontal force $F$ in $\text{N}$ with which the box starts to move
 **Principle:** The box starts to move when the push exceeds the maximum static friction $\mu_0 N$. In the limiting case the push is equal to this maximum value. In the vertical direction the box does not accelerate, so $N = mg$.
 **Free-body diagram:** The box as a rectangle, $x$ in the direction of the push and $y$ up. The pushing force $\overline{F}$ forward, the static friction $\overline{F}_\mu$ backward and, in the limiting case, equally long, the weight $\overline{G}$ down and the normal force $\overline{N}$ up, equally long.
@@ -263,9 +263,9 @@ akselit 0
 ```
 **Formula:** $\Sigma\overline{F} = m\overline{a}$, and in the limiting case $\overline{a} = \overline{0}$. $y$: $N - mg = 0$, so $N = mg$. $x$: $F - F_{\mu 0} = 0$, and maximum static friction is $\mu_0 N$, so $F = \mu_0 N = \mu_0 mg$
 **Conversions:** The mass is in kilograms, so no conversions are needed.
-**Substitution:** $F = 0.45\cdot 50\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 220.7\,\text{N}$
-**Answer:** at least $2.3\cdot 10^2\,\text{N}$ or $230\,\text{N}$, two significant figures like the coefficient of friction $0.45$ and the mass $50\,\text{kg}$. The calculated limit $220.7\,\text{N}$ is rounded up, because an "at least" value is rounded to the safe side: $220\,\text{N}$ would not yet be enough. With a force below the limit the box stays in place.
-**Reasonableness:** The weight of the box is $490\,\text{N}$, and the required force is $0.45$ times that, as the coefficient of friction requires. After the box has started to move, the sliding friction is usually smaller than $\mu_0 N$, so a smaller force is enough to keep it moving.
+**Substitution:** $F = 0.450\cdot 50.0\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 220.7\,\text{N}$
+**Answer:** at least $221\,\text{N}$, three significant figures like the coefficient of friction $0.450$ and the mass $50.0\,\text{kg}$. The calculated limit $220.7\,\text{N}$ is rounded up, because an "at least" value is rounded to the safe side: $220\,\text{N}$ would not yet be enough. With a force below the limit the box stays in place.
+**Reasonableness:** The weight of the box is $490\,\text{N}$, and the required force is $0.450$ times that, as the coefficient of friction requires. After the box has started to move, the sliding friction is usually smaller than $\mu_0 N$, so a smaller force is enough to keep it moving.
 
 ## fy4-6-L1-08
 **Find:** the ratio of the magnitude of the normal force $N$ to the magnitude of the weight $G$ for a body at rest on an inclined plane
@@ -300,7 +300,7 @@ At a constant velocity the sum of the forces is zero, so the pull is equal to th
 **Reading the graph:** The pull increases linearly up to the moment $t = 2.5\,\text{s}$, where the peak of the graph is $3.3\,\text{N}$. After the peak the pull drops and stays almost constant, about $2.2\,\text{N}$, while the block moves at a constant velocity. The sum of the constant-pull readings is $2.2\,\text{N} + 2.1\,\text{N} + 2.2\,\text{N} = 6.5\,\text{N}$, so their mean is $6.5\,\text{N} : 3 = 2.17\,\text{N}$.
 **Formula:** $\Sigma\overline{F} = m\overline{a}$, $y$: $N - mg = 0$, so $N = mg$. At the peak the pull equals the maximum static friction $\mu_0 N$, so $\mu_0 = \dfrac{F_{\text{peak}}}{N}$. At constant velocity $a = 0$ and the pull equals sliding friction $\mu N$, so $\mu = \dfrac{F_{\text{steady}}}{N}$
 **Conversions:** The mass is in kilograms and the forces in newtons, so no conversions are needed.
-**Substitution:** $N = 0.75\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 7.36\,\text{N}$, $\mu_0 = \dfrac{3.3\,\text{N}}{7.36\,\text{N}} = 0.449$ and $\mu = \dfrac{2.17\,\text{N}}{7.36\,\text{N}} = 0.295$
+**Substitution:** $N = 0.75\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 7.36\,\text{N}$, $\mu_0 = \dfrac{3.3\,\text{N}}{7.36\,\text{N}} = 0.449$ and $\mu = \dfrac{2.167\,\text{N}}{7.36\,\text{N}} \approx 0.294$
 **Answer:** the coefficient of sliding friction is $\mu = 0.29$ and the coefficient of static friction $\mu_0 = 0.45$, two significant figures like the mass $0.75\,\text{kg}$ and the force readings.
 **Reasonableness:** The coefficient of sliding friction is smaller than the coefficient of static friction, $0.29 < 0.45$, as is usual. This is why the pull drops after the block has started to move: keeping it moving takes a smaller force than getting it moving. The coefficients are of the usual order of magnitude for wood on a table.
 
@@ -447,7 +447,7 @@ akselit 0
 
 ## fy4-6-L1-10
 **Asked:** the order of magnitude of the horizontal force $F$ needed to get the refrigerator moving.
-**Principle:** The refrigerator starts to move when the pulling force exceeds the largest static friction $F_{\max} = \mu_0 N$. On a horizontal floor the normal force equals the weight, $N = mg$.
+**Principle:** The refrigerator starts to move when the pulling force exceeds the largest static friction $F_{\mu 0} = \mu_0 N$. On a horizontal floor the normal force equals the weight, $N = mg$.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
 **Assumptions.** Mass $m \approx 100\,\text{kg}$ (given). Coefficient of static friction $\mu_0 \approx 0.5$ (given; a reasonable range is $0.4\ldots0.6$). Gravitational acceleration $g = 9.81\,\text{m/s}^2$. The floor is horizontal and the refrigerator is pushed horizontally.
@@ -481,5 +481,5 @@ akselit 0
 **Conversions:** $N = mg = 0.80\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 7.85\,\text{N}$. The axes of the graph are in newtons, so no other conversion is needed.
 **Substitution:** $a = \dfrac{1.68\,\text{N}}{0.80\,\text{kg}} = 2.10\,\text{m/s}^2$
 **Answer:** $2.1\,\text{m/s}^2$ against the motion, two significant figures, because the line is drawn by hand and the points have been measured to two figures.
-**Reasonableness:** The measurement points $(5\,\text{N};\,1.1\,\text{N})$ and $(10\,\text{N};\,2.1\,\text{N})$ lie on either side, and $1.68\,\text{N}$ is between their friction forces. The deceleration is smaller than $g$, because the friction force is much smaller than the weight.
+**Reasonableness:** The measurement points $(5\,\text{N};\,1.1\,\text{N})$ and $(10\,\text{N};\,2.1\,\text{N})$ lie on either side of the point read from the line: $1.68\,\text{N}$ is between their friction forces. The deceleration is smaller than $g$, because the friction force is much smaller than the weight.
 

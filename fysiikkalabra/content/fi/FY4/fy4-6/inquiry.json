@@ -108,7 +108,7 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "Laatikko on lankulla, jonka kaltevuutta voit muuttaa. Vasemmalla on tilannekuva ja kuvaaja kitkavoimasta, oikealla laatikon voimakuvio mittakaavassa.",
+      "text": "Laatikko on lankulla, jonka kaltevuutta voit muuttaa. Näet tilannekuvan, kitkavoiman kuvaajan ja laatikon voimakuvion mittakaavassa.",
       "howto": "Säädä lankun kulmaa $\\alpha$ liukusäätimellä. Valitse *Massa* ja *Pinnat*. Voimakuvio ja lukemat päivittyvät heti. Jos laatikko liukuu, paina *Käynnistä*, niin näet liukumisen, ja *Alusta*, niin laatikko palaa alkuun. Kuvaaja merkitsee kitkavoiman jokaisella kokeilemallasi kulmalla. Ruutu *Näytä painon komponentit* näyttää komponentit katkoviivoin. *Nopeus* hidastaa tai nopeuttaa liikettä muuttamatta lukemia.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja. Laatikko on aluksi levossa. Se pysyy paikallaan, jos tarvittava lepokitka on enintään $\\mu_0 N$; muuten se liukuu, ja siihen vaikuttaa liukukitka $\\mu N$. Kitkakertoimet ovat mallin arvoja: puu puulla $\\mu_0 = 0{,}50$ ja $\\mu = 0{,}30$, muovi puulla $\\mu_0 = 0{,}30$ ja $\\mu = 0{,}20$, kumi puulla $\\mu_0 = 0{,}80$ ja $\\mu = 0{,}60$. Ilmanvastus jätetään huomiotta. Nopeuden sininen nuoli on tilannekuvassa, ei voimakuviossa, koska nopeus ei ole voima.",
       "calc": "Painon komponentit ovat $G_x = mg\\sin\\alpha$ rinnettä alas ja $G_y = mg\\cos\\alpha$ pintaa kohti, ja $g = 9{,}81\\,\\text{m/s}^2$. Pintaa vastaan kohtisuorassa suunnassa laatikko ei kiihdy, joten $N = mg\\cos\\alpha$. Jos $G_x \\le \\mu_0 N$, laatikko pysyy paikallaan, lepokitka on $F_\\mu = G_x$ ja $a = 0$. Muuten $F_\\mu = \\mu N$ ja rinteen suunnassa $G_x - F_\\mu = ma$, joten $a = g(\\sin\\alpha - \\mu\\cos\\alpha)$."
@@ -118,7 +118,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: lankun kallistaminen",
-      "intro": "Testaa ensimmäinen ennuste. Alkutila valitsee puu puulla -pinnat ja massan $2{,}0\\,\\text{kg}$. Muuta vain kulmaa $\\alpha$. Kirjaa mittaus ainakin kulmilla $0^\\circ$, $10^\\circ$ ja $20^\\circ$. Kasvata sitten kulmaa asteen kerrallaan, kunnes laatikko lähtee liukumaan, ja kirjaa myös viimeinen kulma, jolla se pysyy paikallaan, ja ensimmäinen, jolla se liukuu.",
+      "intro": "Testaa ensimmäinen ennuste. Alkutila valitsee puu puulla -pinnat ja massan $2{,}0\\,\\text{kg}$. Muuta vain kulmaa $\\alpha$. Kirjaa mittaus ainakin kulmilla $0^\\circ$, $10^\\circ$ ja $20^\\circ$. Kasvata sitten kulmaa asteen kerrallaan. Laatikko liukuu, kun kuvaajan piste muuttuu renkaaksi ja kitkavoima pienenee; painamalla *Käynnistä* näet liukumisen. Kirjaa myös viimeinen kulma, jolla laatikko pysyy paikallaan, ja ensimmäinen, jolla se liukuu.",
       "initial": {
         "pinta": "puu",
         "m": "2",
@@ -268,7 +268,7 @@
         "hints": [
           "Palikka liikkuu tasaisesti, joten vaa'an voima on yhtä suuri kuin liukukitka. Mikä on tukivoima vaakasuoralla pöydällä?",
           "$N = mg$ ja $\\mu = \\dfrac{F_\\mu}{N} = \\dfrac{F}{mg}$ jokaiselle riville.",
-          "Esimerkiksi ensimmäiseltä riviltä $\\mu = \\dfrac{1{,}7\\,\\text{N}}{0{,}50\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2} \\approx 0{,}35$. Laske kaikki neljä ja niiden keskiarvo."
+          "Esimerkiksi ensimmäiseltä riviltä $\\mu = \\dfrac{1{,}7\\,\\text{N}}{0{,}50\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2}$. Laske samoin kaikki neljä riviä ja niiden keskiarvo."
         ],
         "mistakes": [
           {
@@ -429,8 +429,8 @@
       "type": "numeric",
       "title": "2. Laskeminen",
       "fbd": "equations",
-      "prompt": "Kirjaa tönäistään kallistetulla pöydän kannella, ja kirja liukuu alas tasaisella nopeudella, kun kannen kaltevuuskulma on $17^\\circ$. Kuinka suuri on kirjan ja kannen välinen liukukitkakerroin?",
-      "answer": 0.3057,
+      "prompt": "Kirjaa tönäistään kallistetulla pöydän kannella, ja kirja liukuu alas tasaisella nopeudella, kun kannen kaltevuuskulma on $22^\\circ$. Kuinka suuri on kirjan ja kannen välinen liukukitkakerroin?",
+      "answer": 0.404,
       "unit": "",
       "tolerance": 0.02,
       "hints": [
@@ -440,15 +440,15 @@
       ],
       "mistakes": [
         {
-          "value": 0.2924,
-          "feedback": "Laskit $\\sin 17^\\circ$. Kitkakerroin on kitkavoiman ja tukivoiman suhde: $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$."
+          "value": 0.3746,
+          "feedback": "Laskit $\\sin 22^\\circ$. Kitkakerroin on kitkavoiman ja tukivoiman suhde: $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$."
         },
         {
-          "value": 0.9563,
-          "feedback": "Laskit $\\cos 17^\\circ$. Kitkan on kumottava rinteen suuntainen komponentti $mg\\sin\\alpha$, ja tukivoima on $mg\\cos\\alpha$, joten $\\mu = \\tan\\alpha$."
+          "value": 0.9272,
+          "feedback": "Laskit $\\cos 22^\\circ$. Kitkan on kumottava rinteen suuntainen komponentti $mg\\sin\\alpha$, ja tukivoima on $mg\\cos\\alpha$, joten $\\mu = \\tan\\alpha$."
         }
       ],
-      "solution": "**Annettu:** kannen kaltevuuskulma $\\alpha = 17^\\circ$, kirja liukuu alas tasaisella nopeudella\n\n**Kysytty:** liukukitkakerroin $\\mu$ (ei yksikköä)\n\n**Periaate:** Tasaisessa liikkeessä kiihtyvyys on nolla, joten Newtonin toisen lain mukaan voimien summa on nolla kummassakin suunnassa. Kirja liukuu, joten siihen vaikuttaa liukukitka $F_\\mu = \\mu N$.\n\n**Voimakuvio:** Kirja suorakulmiona kannen suuntaisesti, $x$ kantta pitkin alas ja $y$ kohtisuoraan kannesta ulos. Paino $\\overline{G}$ suoraan alas ja sen komponentit $mg\\sin\\alpha$ ja $mg\\cos\\alpha$ katkoviivoin, tukivoima $\\overline{N}$ kohtisuoraan kannesta ulos ja liukukitka $\\overline{F}_\\mu$ kantta pitkin ylös, koska kirja liukuu alas.\n```voimakuvio\npinta -17\nG 9,81\nN 9,381\nF_mu 2,868 ylös\na 0\nakselit -17\nkomponentit G\n```\n\n**Kaava:** $y$: $N - mg\\cos\\alpha = 0$ ja $x$: $mg\\sin\\alpha - \\mu N = 0$, joten $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$\n\n**Muunnokset:** Kulma on asteina; muita muunnoksia ei tarvita, ja massa supistuu.\n\n**Sijoitus:** $\\mu = \\tan 17^\\circ = 0{,}3057$\n\n**Vastaus:** $0{,}31$, kaksi merkitsevää numeroa kuten kulmassa $17^\\circ$.\n\n**Järkevyys:** Kerroin on positiivinen ja pienempi kuin $1$, kuten kirjan ja puun välillä on tyypillistä. Pienempi kulma tarkoittaisi pienempää kitkakerrointa: jäällä kirja liukuisi tasaisella nopeudella jo hyvin loivassa kulmassa."
+      "solution": "**Annettu:** kannen kaltevuuskulma $\\alpha = 22^\\circ$, kirja liukuu alas tasaisella nopeudella\n\n**Kysytty:** liukukitkakerroin $\\mu$ (ei yksikköä)\n\n**Periaate:** Tasaisessa liikkeessä kiihtyvyys on nolla, joten Newtonin toisen lain mukaan voimien summa on nolla kummassakin suunnassa. Kirja liukuu, joten siihen vaikuttaa liukukitka $F_\\mu = \\mu N$.\n\n**Voimakuvio:** Kirja suorakulmiona kannen suuntaisesti, $x$ kantta pitkin alas ja $y$ kohtisuoraan kannesta ulos. Paino $\\overline{G}$ suoraan alas ja sen komponentit $mg\\sin\\alpha$ ja $mg\\cos\\alpha$ katkoviivoin, tukivoima $\\overline{N}$ kohtisuoraan kannesta ulos ja liukukitka $\\overline{F}_\\mu$ kantta pitkin ylös, koska kirja liukuu alas.\n```voimakuvio\npinta -22\nG 9,81\nN 9,096\nF_mu 3,675 ylös\na 0\nakselit -22\nkomponentit G\n```\n\n**Kaava:** $y$: $N - mg\\cos\\alpha = 0$ ja $x$: $mg\\sin\\alpha - \\mu N = 0$, joten $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$\n\n**Muunnokset:** Kulma on asteina; muita muunnoksia ei tarvita, ja massa supistuu.\n\n**Sijoitus:** $\\mu = \\tan 22^\\circ = 0{,}4040$\n\n**Vastaus:** $0{,}40$, kaksi merkitsevää numeroa kuten kulmassa $22^\\circ$.\n\n**Järkevyys:** Kerroin on positiivinen ja pienempi kuin $1$, kuten kirjan ja puun välillä on tyypillistä. Pienempi kulma tarkoittaisi pienempää kitkakerrointa: jäällä kirja liukuisi tasaisella nopeudella jo hyvin loivassa kulmassa."
     },
     {
       "id": "check-3",
@@ -485,7 +485,7 @@
           "detail": "$y$: $N - mg\\cos 20^\\circ = 0$ ja $x$ rinnettä ylös: $$\\begin{aligned} &T - mg\\sin 20^\\circ - \\mu N \\\\ &= 0 \\end{aligned}$$, joten $T \\approx 113\\,\\text{N}$."
         }
       ],
-      "model": "Laatikkoon vaikuttavat Maa, rinne ja köysi. Paino $\\overline{G}$ osoittaa keskipisteestä suoraan alas. Rinne vaikuttaa alapinnasta kahdella voimalla: tukivoima $\\overline{N}$ osoittaa kohtisuoraan pinnasta ulos ja liukukitka $\\overline{F}_\\mu$ rinnettä alas, koska laatikko liukuu ylös. Köyden jännitysvoima $\\overline{T}$ osoittaa rinnettä ylös. Laatikko liikkuu tasaisesti, joten kokonaisvoima on nolla. Kun $x$ osoittaa rinnettä ylös ja $y$ pinnasta ulos: $y$: $N - mg\\cos 20^\\circ = 0$, joten $N = 20\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2\\cdot\\cos 20^\\circ \\approx 184\\,\\text{N}$ ja $F_\\mu = \\mu N \\approx 46\\,\\text{N}$. $x$: $$\\begin{aligned} &T - mg\\sin 20^\\circ - \\mu N \\\\ &= 0 \\end{aligned}$$, joten $$\\begin{aligned} &T = mg\\sin 20^\\circ \\\\ &+ \\mu mg\\cos 20^\\circ \\\\ &\\approx 67\\,\\text{N} + 46\\,\\text{N} \\\\ &\\approx 113\\,\\text{N} \\end{aligned}$$. Köyden on voitettava sekä painon rinteen suuntainen komponentti että kitka."
+      "model": "Laatikkoon vaikuttavat Maa, rinne ja köysi. Paino $\\overline{G}$ osoittaa keskipisteestä suoraan alas. Rinne vaikuttaa alapinnasta kahdella voimalla: tukivoima $\\overline{N}$ osoittaa kohtisuoraan pinnasta ulos ja liukukitka $\\overline{F}_\\mu$ rinnettä alas, koska laatikko liukuu ylös. Köyden jännitysvoima $\\overline{T}$ osoittaa rinnettä ylös. Laatikko liikkuu tasaisesti, joten kokonaisvoima on nolla. Kun $x$ osoittaa rinnettä ylös ja $y$ pinnasta ulos: $y$: $N - mg\\cos 20^\\circ = 0$, joten $N = 20\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2\\cdot\\cos 20^\\circ$ $\\approx 184\\,\\text{N}$ ja $F_\\mu = \\mu N \\approx 46\\,\\text{N}$. $x$: $$\\begin{aligned} &T - mg\\sin 20^\\circ - \\mu N \\\\ &= 0 \\end{aligned}$$, joten $$\\begin{aligned} &T = mg\\sin 20^\\circ \\\\ &+ \\mu mg\\cos 20^\\circ \\\\ &\\approx 67\\,\\text{N} + 46\\,\\text{N} \\\\ &\\approx 113\\,\\text{N} \\end{aligned}$$. Köyden on voitettava sekä painon rinteen suuntainen komponentti että kitka."
     },
     {
       "id": "lahtolippu",

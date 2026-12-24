@@ -1,0 +1,388 @@
+{
+ "title": "Newton's second law",
+ "calc": {
+  "cart_a1": "3.0/0.50",
+  "cart_a2": "3.0/1.0",
+  "car_v": "54/3.6",
+  "car_a": "54/3.6/3.0",
+  "car_F": "1100*54/3.6/3.0/1000"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY4 · Chapter 4",
+   "fig": "kalvo/title",
+   "keys": [
+    "**The net force** $\\Sigma\\overline{F}$ changes the velocity",
+    "**Mass** $m$ resists the change",
+    "**Acceleration** $\\qa{\\overline{a}}$ is in the direction of the net force"
+   ],
+   "notes": "Ask first: which truck gets going faster when the net force is the same? Do not give the answer yet. Reveal the net force and the masses."
+  },
+  {
+   "type": "kokeile",
+   "id": "karry", "start": {"Pulling force F": 0},
+   "box": "Try it",
+   "title": "A cart on a track: what changes the velocity?",
+   "poster": "kalvo/cart",
+   "notes": "First run with zero force: the cart at rest and in motion. Then add a force. What does the slope of the (t, v) graph tell?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-massa",
+   "title": "The mass doubles, the net force is the same",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "The dashed line is the cart before the extra mass. Which blue line describes the heavier cart?",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-double"
+      },
+      {
+       "fig": "kalvo/opt-same"
+      },
+      {
+       "fig": "kalvo/opt-half",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-const"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** the acceleration is halved, so the line is half as steep."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason to a partner. We check with the simulation next."
+  },
+  {
+   "type": "kokeile",
+   "id": "testaa",
+   "box": "Try it",
+   "title": "Test the prediction: same force, different mass",
+   "poster": "kalvo/cart",
+   "notes": "Run with the same $F$, first with the mass 1.0 kg and then with 0.50 kg. After each run, write $a_x$ on the board, because the graph is cleared when the mass changes. Compare the slopes."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kokonaisvoima",
+   "box": "Notes",
+   "title": "The net force",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The **net force** $\\Sigma\\overline{F}$ is the **vector sum** of the forces acting on an object.",
+     "f": false
+    },
+    {
+     "p": "If $\\Sigma\\overline{F} = \\overline{0}$, the velocity does not change."
+    },
+    {
+     "p": "If $\\Sigma\\overline{F} \\neq \\overline{0}$, the object speeds up, slows down or turns."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pulled",
+     "f": false
+    }
+   ],
+   "notes": "Ask about the picture: which forces cancel each other? What is left over?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "laki",
+   "box": "Notes",
+   "title": "Newton's second law",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Newton's second law, or the **fundamental law of dynamics**:",
+     "f": false
+    },
+    {
+     "math": "\\Sigma\\qf{\\overline{F}} = m\\qa{\\overline{a}}",
+     "main": true
+    },
+    {
+     "p": "$\\Sigma\\overline{F}$ = net force ($\\text{N}$)",
+     "f": "s"
+    },
+    {
+     "p": "$m$ = mass ($\\text{kg}$)",
+     "f": "s"
+    },
+    {
+     "p": "$\\overline{a}$ = acceleration ($\\text{m/s}^2$)",
+     "f": "s"
+    },
+    {
+     "math": "1\\,\\text{N} = 1\\,\\text{kg}\\cdot\\text{m/s}^2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/graph",
+     "crop": "20 25 560 455",
+     "f": false
+    }
+   ],
+   "notes": "From the graph: directly proportional to the force. A less steep line = a greater mass."
+  },
+  {
+   "type": "tilanne",
+   "id": "massa",
+   "box": "Situation",
+   "title": "The same net force $3.0\\,\\text{N}$, different mass",
+   "left": [
+    {
+     "fig": "kalvo/carts",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/carts-fbd",
+     "crop": "20 20 560 540"
+    },
+    {
+     "p": "Double the mass: **half the acceleration**."
+    }
+   ],
+   "notes": "Theory slide (not copied down). $a = \\Sigma F / m$: $3.0 / 0.50 = {n:cart_a1:2}$ and $3.0 / 1.0 = {n:cart_a2:2}$ (m/s²). The vertical forces cancel each other."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "suunta",
+   "box": "Notes",
+   "title": "The net force in the direction of the acceleration",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The **net force** $\\Sigma\\overline{F}$ always points in the direction of the **acceleration** $\\qa{\\overline{a}}$.",
+     "f": false
+    },
+    {
+     "p": "The direction of the **velocity** $\\qv{\\overline{v}}$ can be different."
+    },
+    {
+     "p": "In slowing-down motion $\\Sigma\\overline{F}$ is **against** the velocity."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lift-rule",
+     "f": false
+    }
+   ],
+   "notes": "Ask about each: which arrow is longer, T or G? Where does the net force point?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-lasku",
+   "title": "A descending crate slows down. Which diagram?",
+   "box": "Predict",
+   "left": [
+    {
+     "options": [
+      {
+       "fig": "kalvo/low-eq"
+      },
+      {
+       "fig": "kalvo/low-down"
+      },
+      {
+       "fig": "kalvo/low-up",
+       "right": true
+      },
+      {
+       "fig": "kalvo/low-extra"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** the acceleration is upwards, so $T > G$. No force of its own is needed in the direction of motion."
+    }
+   ],
+   "notes": "Show with your hand: A, B, C or D. Ask those who chose D which body would cause the force F."
+  },
+  {
+   "type": "tilanne",
+   "id": "tasapaino",
+   "box": "Situation",
+   "title": "When is the net force zero?",
+   "left": [
+    {
+     "fig": "kalvo/lift-still",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "At rest and when **rising at constant velocity** $\\qf{T} = \\qf{G}$."
+    },
+    {
+     "p": "No net force is needed to keep a constant velocity."
+    }
+   ],
+   "notes": "Theory slide. The velocity can be large although the net force is zero."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "A concrete slab rises",
+   "box": "Worked example",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A construction crane lifts a concrete slab of mass $480\\,\\text{kg}$. The tension in the rope is $5.20\\,\\text{kN}$. Air resistance is ignored.",
+     "f": false
+    },
+    {
+     "p": "**a)** Draw the free-body diagram of the slab.",
+     "f": false
+    },
+    {
+     "p": "**b)** How large is the acceleration, and in which direction does it point?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/element",
+     "f": false
+    }
+   ],
+   "notes": "Give 5 min for independent work. First the forces, then the positive direction, only then the equation."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Solution: the concrete slab",
+   "box": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Forces: the weight and the tension of the rope",
+     "f": "a"
+    },
+    {
+     "p": "The positive direction is up.",
+     "f": "a"
+    },
+    {
+     "h": "b) Newton's second law"
+    },
+    {
+     "math": "\\qf{T} - mg = m\\qa{a} \\;\\Rightarrow\\; \\qa{a} = \\frac{\\qf{T} - mg}{m}",
+     "main": true
+    },
+    {
+     "math": "\\qa{a} = \\frac{5200\\,\\text{N} - 480\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2}{480\\,\\text{kg}}"
+    },
+    {
+     "answer": "$\\qa{a} \\approx {n:ex-a:3}\\,\\text{m/s}^2$ upwards",
+     "f": "suunta"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/element-fbd",
+     "f": "a"
+    }
+   ],
+   "notes": "Reasonableness: the weight is about $4.71\\,\\text{kN}$ and the tension about $10\\,\\%$ greater, so $a \\approx 0.1 g$. Forgetting the weight would give ${n:ex-a-wrong:3}\\,\\text{m/s}^2$."
+  },
+  {
+   "type": "tilanne",
+   "id": "jarrutus",
+   "title": "A car brakes",
+   "box": "Extra example",
+   "left": [
+    {
+     "p": "A $1100\\,\\text{kg}$ car stops from a speed of $54\\,\\text{km/h}$ uniformly in $3.0\\,\\text{s}$. How large is the net force? Air resistance is ignored.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/brake",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/brake-fbd"
+    },
+    {
+     "math": "\\qa{a} = \\frac{{n:car_v:2}\\,\\text{m/s}}{3.0\\,\\text{s}} = {n:car_a:2}\\,\\text{m/s}^2"
+    },
+    {
+     "math": "\\Sigma \\qf{F} = m\\qa{a} \\approx {n:car_F:2}\\,\\text{kN backwards}"
+    }
+   ],
+   "notes": "An extra example without a pen. Direction: backwards, against the velocity. The net force is the friction force of the road."
+  },
+  {
+   "type": "pohdi",
+   "id": "kuorma",
+   "box": "Think about it",
+   "title": "Why does a loaded truck accelerate more slowly?",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy4/fy4-4-hero.webp",
+     "alt": "A loaded and an empty timber truck set off from the traffic lights, the empty one is ahead.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The engine is the same. If the net force is the same, justify with the law $\\Sigma\\overline{F} = m\\overline{a}$.",
+     "f": false
+    },
+    {
+     "p": "Same net force, **greater mass**:"
+    },
+    {
+     "math": "\\qa{a} = \\frac{\\Sigma \\qf{F}}{m} \\text{ is smaller}"
+    }
+   ],
+   "notes": "Assumption: the net force is the same. Ask what happens if the mass is 2.5 times as large."
+  },
+  {
+   "type": "pohdi",
+   "id": "pallo",
+   "box": "Think about it",
+   "title": "A ball rises. Where does the net force point?",
+   "left": [
+    {
+     "fig": "kalvo/ball",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Air resistance is ignored.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/ball-fbd",
+     "f": "v"
+    },
+    {
+     "p": "**Downwards.** Only the weight acts, so the ball slows down.",
+     "f": "v"
+    }
+   ],
+   "notes": "Air resistance is ignored. Review: the force is in the direction of the acceleration, not of the velocity."
+  }
+ ]
+}

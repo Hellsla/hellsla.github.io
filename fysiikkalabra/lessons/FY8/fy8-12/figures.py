@@ -150,27 +150,29 @@ def gm():
             "elektroneja, joten langan lähelle syntyy elektronivyöry. Vyöry näkyy virtapulssina, jonka laskuri laskee.")
     f.rect(120, 110, 350, 120, METAL_EDGE, INK, 3, 10)
     f.rect(132, 122, 326, 96, GLASS, None, 0, 6)
-    f.line(120, 120, 120, 220, INK, 5)                       # the thin window, drawn thick to be seen
+    f.rect(117, 137, 16, 31, GLASS, None, 0, 0)
+    f.line(123, 137, 123, 168, INK, 1.5)                     # the thin window: the wall is cut away, a foil is left
     f.line(140, 170, 520, 170, GAMMA, 2.5)                   # the wire (anode)
-    f.tex(120, 86, r"\text{ikkuna}", "middle")
+    f.tex(114, 192, r"\text{ikkuna}", "end")
     f.tex(300, 86, r"\text{metalliseinä}\ (-)", "middle")
-    f.tex(480, 196, r"\text{lanka}\ (+)", "start", GAMMA, bg=True)
-    # the beta particle, the first ion pair and the avalanche at the wire
-    f.arrow(20, 140, 196, 152, BETA, 3, 14)
-    f.tex(40, 116, r"\beta", "middle", BETA, size=28)
-    f.circle(208, 154, 5, ION, WHITE, 1.5); f.circle(220, 160, 4, BETA, WHITE, 1)
-    for k, (dx, dy) in enumerate(((0, 0), (14, -6), (14, 6), (28, -10), (28, 0), (28, 10), (42, -6), (42, 6), (54, -3), (54, 3))):
-        f.circle(236 + dx, 170 + dy * 1.4, 3.5, BETA, WHITE, 1)
-    f.path("M232,170 L292,150 L292,190 Z", HEAT_LIGHT, extra='fill-opacity="0.5"')
-    f.tex(260, 206, r"\text{vyöry}", "middle", INK, bg=True)
+    f.tex(472, 196, r"\text{lanka}\ (+)", "start", GAMMA)
+    # the beta particle comes in through the thin window; the first ion pair; the avalanche grows towards the wire
+    f.arrow(21, 151, 186, 141, BETA, 3, 14)
+    f.tex(40, 134, r"\beta", "middle", BETA, size=28)
+    f.circle(199, 140, 5, ION, WHITE, 1.5)
+    f.tex(214, 136, r"\text{ioni}", "start", ION)
+    f.path("M220,142 L199,168 L243,168 Z", HEAT_LIGHT, extra='fill-opacity="0.5"')
+    for x, y in ((220, 147), (216, 153), (224, 153), (212, 159), (220, 159), (228, 159), (207, 165), (216, 165), (225, 165), (234, 165)):
+        f.circle(x, y, 3.5, BETA, WHITE, 1)
+    f.tex(222, 196, r"\text{vyöry}", "middle", INK, bg=True)
     f.tex(400, 140, r"\text{kaasu}", "middle", MUTED)
     # circuit: the wire to the counter, the wall to the voltage source
     f.line(520, 170, 540, 170, INK, 2.5)
     f.rect(500, 124, 80, 46, WHITE, INK, 2.5, 6)
     f.rect(510, 132, 60, 30, COLD_LIGHT, INK, 1.5, 3)
     f.tex(540, 98, r"\text{laskuri}", "middle")
-    f.line(300, 230, 300, 290, INK, 2.5); f.line(300, 290, 540, 290, INK, 2.5); f.line(540, 290, 540, 170, INK, 2.5)
-    f.line(410, 276, 410, 304, INK, 3); f.line(420, 282, 420, 298, INK, 3)
+    f.line(300, 230, 300, 290, INK, 2.5); f.line(300, 290, 410, 290, INK, 2.5); f.line(420, 290, 582, 290, INK, 2.5); f.line(582, 290, 582, 147, INK, 2.5); f.line(582, 147, 573, 147, INK, 2.5)
+    f.line(410, 282, 410, 298, INK, 3); f.line(420, 276, 420, 304, INK, 3)
     f.tex(300, 316, r"U \approx 500\,\text{V}", "start")
     return f.svg()
 
@@ -216,8 +218,7 @@ def hero():
     a Geiger-Müller tube on a stand and its counter; radiation from the source, part of it stopped by the plates."""
     f = H.hero("fy812-hero", "Kuvitus: koulun fysiikan laboratorion pöytä. Vasemmalla lyijytiilistä kasattu suoja, jonka "
                "kyljessä on pieni säteilylähde. Lähteestä lähtee oikealle violetteja ja sinisiä hiukkasia ja oransseja "
-               "aaltoviivoja. Niiden tiellä on telineessä kolme levyä: paperi, alumiini ja lyijy; violetit hiukkaset "
-               "pysähtyvät paperiin, siniset alumiiniin, ja oranssit aallot jatkavat. Oikealla telineeseen kiinnitetty "
+               "aaltoviivoja. Niiden tiellä on telineessä kolme levyä: paperi, alumiini ja lyijy. Oikealla telineeseen kiinnitetty "
                "Geigerin ja Müllerin putki, jonka johto menee laskuriin, ja laskurin näytössä on pulsseja kuvaavia piikkejä.")
     H.tiles(f, 470, 75, RULE_LIGHT, PAPER)
     f.rect(0, 470, 1200, 130, H.grad(f, "fy812h-floor", RULE_LIGHT, RULE, y1=470, y2=600))   # the floor under the table
@@ -237,14 +238,14 @@ def hero():
     f.rect(490, 250, 10, 206, WHITE, INK, 3)
     f.rect(560, 250, 22, 206, ALUMINIUM, INK, 3)
     f.rect(620, 250, 34, 206, IRON, INK, 3)
-    # radiation from the source
-    for k, (y, kind) in enumerate(((346, "a"), (366, "b"), (386, "g"), (326, "g"))):
+    # radiation from the source, drawn only up to the first plate: what gets through is the student's prediction
+    for y, kind in ((346, "a"), (366, "b"), (386, "g"), (326, "g")):
         if kind == "a":
-            f.line(420, y, 484, y, ALPHA, 4, cap="round"); f.circle(486, y, 8, ALPHA, WHITE, 2)
+            f.line(420, y, 462, y, ALPHA, 4, cap="round"); f.circle(464, y, 8, ALPHA, WHITE, 2)
         elif kind == "b":
-            f.line(420, y, 552, y, BETA, 3, cap="round"); f.circle(554, y, 6, BETA, WHITE, 2)
+            f.line(420, y, 462, y, BETA, 3, cap="round"); f.circle(464, y, 6, BETA, WHITE, 2)
         else:
-            photon(f, 420, y, 620, y, GAMMA, 3.5, 6, 1); photon(f, 654, y, 760, y, GAMMA, 3, 6, 16)
+            photon(f, 420, y, 474, y, GAMMA, 3.5, 6, 14)
     # the GM tube on a stand
     f.rect(900, 456, 140, 14, METAL_EDGE, INK, 3, 3)
     f.rect(960, 190, 14, 266, ALUMINIUM, INK, 3)
@@ -261,8 +262,87 @@ def hero():
     return f.svg()
 
 
+# ---- the three interactions of a photon in matter (Teoria, "Fotonin kolme vuorovaikutusta aineessa")
+def tk_add_poly(f, pts, color, w=3, dash=None):
+    d = f' stroke-dasharray="{dash}"' if dash else ""
+    f.add('<polyline points="' + " ".join(f"{n(a)},{n(b)}" for a, b in pts)
+          + f'" fill="none" stroke="{color}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round"{d}/>')
+
+
+def tk_head(f, x, y, ang, color, s=11):
+    a = math.radians(ang); u = (math.cos(a), -math.sin(a)); p = (-u[1], u[0])
+    pts = [(x + u[0] * s, y + u[1] * s), (x - u[0] * s + p[0] * s * .8, y - u[1] * s + p[1] * s * .8),
+           (x - u[0] * s - p[0] * s * .8, y - u[1] * s - p[1] * s * .8)]
+    f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in pts) + " Z", color)
+
+
+def tk_photon(f, x0, y0, x1, y1, color, lam=22.0, amp=8.0):
+    """Aaltoviiva ja nuolenpää: fotoni. Pidempi lam = pienempi energia."""
+    L = math.hypot(x1 - x0, y1 - y0); u = ((x1 - x0) / L, (y1 - y0) / L); p = (-u[1], u[0])
+    end = L - 18
+    cyc = max(1, round(end / lam)); l = end / cyc
+    pts = []
+    for i in range(int(end) + 1):
+        s = min(i, end); o = amp * math.sin(2 * math.pi * s / l)
+        pts.append((x0 + u[0] * s + p[0] * o, y0 + u[1] * s + p[1] * o))
+    tk_add_poly(f, pts + [(x0 + u[0] * end, y0 + u[1] * end)], color, 3)
+    tk_head(f, x1 - u[0] * 10, y1 - u[1] * 10, math.degrees(math.atan2(-u[1], u[0])), color)
+
+
+def tk_particle(f, x, y, sign):
+    col, fill = (COLD, COLD_LIGHT) if sign == "-" else (HOT, HOT_LIGHT)
+    f.circle(x, y, 13, fill, col, 3)
+    f.line(x - 6, y, x + 6, y, INK, 3)
+    if sign == "+": f.line(x, y - 6, x, y + 6, INK, 3)
+
+
+def tk_nucleus(f, x, y):
+    for dx, dy, c in ((-9, -6, HOT_LIGHT), (8, -8, ALUMINIUM), (0, 2, HOT_LIGHT), (-8, 9, ALUMINIUM), (10, 7, HOT_LIGHT)):
+        f.circle(x + dx, y + dy, 9, c, IRON, 2)
+
+
+def vuorovaikutukset():
+    f = Fig("fy812-vuorovaikutukset", 700, "Kolme tapaa, joilla fotoni vuorovaikuttaa aineen kanssa, allekkain; periaatekuvat. "
+            "Valosähköisessä absorptiossa fotoni tulee atomin elektroniin, häviää kokonaan, ja elektroni lähtee. Comptonin "
+            "sironnassa fotoni tulee elektroniin, elektroni lähtee yhteen suuntaan ja pienempienerginen, pidempiaaltoinen "
+            "fotoni toiseen. Parinmuodostuksessa fotoni tulee ytimen lähelle ja muuttuu elektroniksi ja positroniksi; "
+            "fotonin energian on oltava vähintään 1,022 MeV.")
+
+    def title(y, t): f.tex(12, y, t, "start")
+
+    title(20, r"\text{Valosähköinen absorptio}")
+    f.circle(300, 122, 58, "#f0f1f3", IRON, 2); tk_nucleus(f, 300, 122)
+    tk_photon(f, 24, 84, 328, 84, HEAT)
+    tk_particle(f, 344, 84, "-"); f.arrow(358, 72, 460, 30 + 8, COLD, 4, 15)
+    f.tex(24, 56, r"\text{fotoni}", "start", HEAT)
+    f.tex(470, 50, r"e^-", "start", COLD)
+    f.tex(400, 158, r"\text{fotoni häviää}", "start", MUTED)
+    f.line(12, 208, 588, 208, RULE, 1.5, "6 6")
+
+    title(236, r"\text{Comptonin sironta}")
+    tk_photon(f, 24, 340, 282, 340, HEAT)
+    tk_particle(f, 300, 340, "-")
+    f.arrow(312, 350, 430, 408, COLD, 4, 15)
+    tk_photon(f, 310, 328, 480, 260, HEAT, 38)
+    f.tex(24, 310, r"\text{fotoni}", "start", HEAT)
+    f.tex(438, 420, r"e^-", "start", COLD)
+    f.tex(590, 236, r"\text{pienempienerginen fotoni}", "end", HEAT)
+    f.line(12, 448, 588, 448, RULE, 1.5, "6 6")
+
+    title(476, r"\text{Parinmuodostus}")
+    tk_nucleus(f, 300, 590)
+    tk_photon(f, 24, 568, 286, 568, HEAT)
+    f.arrow(296, 566, 440, 512, COLD, 4, 15); tk_particle(f, 458, 505, "-")
+    f.arrow(318, 576, 440, 634, HOT, 4, 15); tk_particle(f, 458, 643, "+")
+    f.tex(24, 536, r"\text{fotoni}", "start", HEAT)
+    f.tex(480, 505, r"e^-", "start", COLD); f.tex(480, 643, r"e^+", "start", HOT)
+    f.tex(300, 626, r"\text{ydin}", "middle", IRON)
+    f.tex(24, 676, r"E \geq 2 m_\text{e} c^2 = 1{,}022\,\text{MeV}", "start")
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "energia": energia, "jaljet": jaljet, "lapaisy": lapaisy, "gm": gm, "vaimeneminen": vaimeneminen,
-           "tuntematon": tuntematon}
+           "tuntematon": tuntematon, "vuorovaikutukset": vuorovaikutukset}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "hero": "decorative",
@@ -272,4 +352,5 @@ REUSE = {
     "gm": "reveals: how the GM tube works: window, gas, wire +, wall -, avalanche, counter",
     "vaimeneminen": "reveals: I/I0 = 1/2, 1/4, 1/8 at 5,5, 11 and 16,5 mm of lead; aluminium 0,6 at 25 mm",
     "tuntematon": "safe: net count rate behind an unknown material from 800 pulses/min, 0–48 mm on a 2 mm grid; d½ to be read off",
+    "vuorovaikutukset": "reveals: what goes in and comes out in the photoelectric effect, Compton scattering and pair production; 1,022 MeV",
 }

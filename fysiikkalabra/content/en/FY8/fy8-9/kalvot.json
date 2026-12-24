@@ -1,0 +1,413 @@
+{
+ "title": "The decay law and half-life",
+ "calc": {
+  "f18_A": "450*0.5**(240/110)",
+  "f18_halves": "240/110",
+  "f18_N12": "450e6/(ln2/(110*60))/1e12"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY8 · Chapter 9",
+   "fig": "kalvo/title",
+   "keys": [
+    "Decay is **random**",
+    "**Half-life** $T_{1/2}$",
+    "**Activity** $A = \\lambda N$"
+   ],
+   "notes": "Ask: what in the picture shows that a nucleus has already decayed? An orange one is undecayed, a grey ring has decayed."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "How many nuclei are left?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A sample contains $1600$ identical radioactive nuclei. Their half-life is $20\\,\\text{s}$: in that time half of the nuclei decay.",
+     "f": false
+    },
+    {
+     "p": "About how many undecayed nuclei are there after $40\\,\\text{s}$?",
+     "f": false
+    },
+    {
+     "p": "**A)** none",
+     "f": false
+    },
+    {
+     "p": "**B)** about $400$",
+     "f": false
+    },
+    {
+     "p": "**C)** it cannot be predicted",
+     "f": false
+    },
+    {
+     "answer": "**B:** during the second half-life half of the **remaining** nuclei decay."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/predict",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason. Do not reveal yet: return to this after the simulation."
+  },
+  {
+   "type": "kokeile",
+   "id": "sim", "start": {"Nuclei at the start": 1600},
+   "title": "Which nuclei decay?",
+   "poster": "kalvo/title",
+   "notes": "Set nuclei at the start $1600$, half-life $20\\,\\text{s}$, series 1. Look at $N$ at $20$, $40$ and $60\\,\\text{s}$. Then return to the prediction."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "A small and a large sample",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The same isotope is in two samples. What **fraction** of the nuclei is undecayed after one half-life?",
+     "f": false
+    },
+    {
+     "p": "The experiment is repeated many times. What can you predict?",
+     "f": false
+    },
+    {
+     "answer": "**On average** a half in both, but in the **small sample** the fraction varies more from one experiment to another."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/small-large",
+     "f": false
+    }
+   ],
+   "notes": "Test in the simulation: $20$ nuclei, $T_{1/2} = 20\\,\\text{s}$, $t = 20\\,\\text{s}$, change the series 1–5. The same with $1600$ nuclei."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "puoliintumisaika",
+   "title": "Half-life",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The moment when a single nucleus decays **cannot be predicted**.",
+     "f": false
+    },
+    {
+     "p": "The **half-life** $T_{1/2}$ is the time in which half of the undecayed nuclei of a sample decay."
+    },
+    {
+     "p": "It is a property of the isotope. It does not depend on the size of the sample."
+    },
+    {
+     "p": "The halving applies to a large group of nuclei: in a small group chance shows."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ydin",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "hajoamislaki",
+   "title": "The decay law",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "N = N_0 \\left(\\frac{1}{2}\\right)^{t/T_{1/2}}",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "$N$ is the number of undecayed nuclei at the time $t$, $N_0$ the number at the time $t = 0$ and $T_{1/2}$ the half-life."
+    },
+    {
+     "p": "The time $t$ and the half-life must be in the **same unit**."
+    },
+    {
+     "p": "The law describes a **large** group of nuclei."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/graph-plain",
+     "f": false
+    }
+   ],
+   "notes": "The exponent $t/T_{1/2}$ is the number of half-lives that have passed. It need not be an integer."
+  },
+  {
+   "type": "pohdi",
+   "id": "muisti",
+   "title": "Is an old nucleus due?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A sample initially contains $8000$ nuclei. One nucleus has survived undecayed for **two half-lives**.",
+     "f": false
+    },
+    {
+     "p": "What is the probability that it decays during the next half-life?",
+     "f": false
+    },
+    {
+     "p": "Of the remaining $2000$ or so nuclei about a half decay, that is, about $1000$."
+    },
+    {
+     "answer": "The probability is $0.50$, the same as for a newly formed nucleus. **A nucleus does not grow old.**"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/memory",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "aktiivisuus",
+   "title": "Activity and the decay constant",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The **activity** $A$ is the number of decays per unit of time: $1\\,\\text{Bq} = 1\\,\\tfrac{1}{\\text{s}}$.",
+     "f": false
+    },
+    {
+     "math": "A = \\lambda N",
+     "main": true
+    },
+    {
+     "math": "\\lambda = \\frac{\\ln 2}{T_{1/2}}"
+    },
+    {
+     "p": "$\\lambda$ is the **decay constant**, with the unit $\\tfrac{1}{\\text{s}}$."
+    },
+    {
+     "math": "N = N_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}} = N_0\\,e^{-\\lambda t}"
+    },
+    {
+     "p": "The activity decreases according to the same law: $A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/geiger",
+     "f": false
+    },
+    {
+     "p": "The meter counts **pulses**, not activity.",
+     "f": false
+    }
+   ],
+   "notes": "Note: here $A$ and $N$ are not the mass number and the neutron number, and $\\lambda$ is not the wavelength. The meter does not measure the activity directly: it counts pulses, and background radiation is included."
+  },
+  {
+   "type": "tilanne",
+   "id": "isotoopit",
+   "title": "From minutes to billions of years",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Isotope imaging in hospitals uses **technetium-99m** and PET scans use **fluorine-18**.",
+     "f": false
+    },
+    {
+     "p": "The unit $\\text{d}$ is a day and $\\text{a}$ a year.",
+     "f": false
+    },
+    {
+     "p": "The half-life of substance B is twice that of substance A. Which has the larger **decay constant**?"
+    },
+    {
+     "answer": "**Substance A**, twice as large, because $\\lambda = \\tfrac{\\ln 2}{T_{1/2}}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/halflives",
+     "f": false
+    },
+    {
+     "p": "Not to scale: the arrow shows only the order.",
+     "f": false
+    }
+   ],
+   "notes": "The picture is not to scale: the arrow shows only the order from the shortest to the longest."
+  },
+  {
+   "type": "tilanne",
+   "id": "sovitus",
+   "title": "Half-life from measurements",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The pulse count of barium-137m in periods of $10\\,\\text{s}$ (**simulated** example data).",
+     "f": false
+    },
+    {
+     "p": "The function $y = A\\,e^{-Ct} + B$ is fitted to the points. What are $C$ and $B$?"
+    },
+    {
+     "p": "$C$ is the decay constant $\\lambda$ and $B$ the number of pulses of the background radiation."
+    },
+    {
+     "math": "T_{1/2} = \\frac{\\ln 2}{C} = \\frac{0.6931}{0.004564\\,\\tfrac{1}{\\text{s}}} \\approx {n:ba-T-fit:3}\\,\\text{s}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sovitus",
+     "f": false
+    }
+   ],
+   "notes": "The literature value is $2.552\\,\\text{min} = 153\\,\\text{s}$. The $A$ of the fit is the number of pulses at the time $t = 0$ without the background, not the activity."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "A preparation for a PET scan",
+   "box": "Example",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A fluorine-18 preparation made for a PET scan has an activity of $450\\,\\text{MBq}$. The half-life of fluorine-18 is $110\\,\\text{min}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is the activity $4.00\\,\\text{h}$ later?",
+     "f": false
+    },
+    {
+     "p": "**b)** How many fluorine-18 nuclei did the preparation contain at first?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/dose",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: a preparation for a PET scan",
+   "box": "Solution",
+   "left": [
+    {
+     "p": "$A_0 = 450\\,\\text{MBq}$, $T_{1/2} = 110\\,\\text{min}$",
+     "f": false
+    },
+    {
+     "p": "$t = 4.00\\,\\text{h} = 240\\,\\text{min}$",
+     "f": false
+    },
+    {
+     "h": "a) The decay law for activity"
+    },
+    {
+     "math": "A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}"
+    },
+    {
+     "math": "A = 450\\,\\text{MBq} \\cdot \\left(\\tfrac{1}{2}\\right)^{240/110} \\approx {n:f18_A:3}\\,\\text{MBq}",
+     "f": "p"
+    },
+    {
+     "h": "b) $A_0 = \\lambda N_0$ and $\\lambda = \\tfrac{\\ln 2}{T_{1/2}}$"
+    },
+    {
+     "math": "N_0 = \\frac{A_0}{\\lambda} = \\frac{A_0\\,T_{1/2}}{\\ln 2}"
+    },
+    {
+     "math": "N_0 = \\frac{450 \\cdot 10^{6}\\,\\tfrac{1}{\\text{s}} \\cdot 110 \\cdot 60\\,\\text{s}}{\\ln 2} \\approx {n:f18_N12:3} \\cdot 10^{12}"
+    },
+    {
+     "answer": "a) ${n:f18_A:3}\\,\\text{MBq}$ b) ${n:f18_N12:3} \\cdot 10^{12}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/decay-f18",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: $240\\,\\text{min}$ is a little over two half-lives, so the activity should be a little under $450\\,\\text{MBq} : 4$."
+  },
+  {
+   "type": "pohdi",
+   "id": "kaksi-naytetta",
+   "title": "Which sample is more active?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Samples P and Q contain **the same number** of radioactive nuclei.",
+     "f": false
+    },
+    {
+     "p": "Which has the greater activity now? And after a year? Justify with the equation $A = \\lambda N$.",
+     "f": false
+    },
+    {
+     "p": "**Now P:** shorter half-life, larger $\\lambda$."
+    },
+    {
+     "p": "**After a year Q:** practically all the **technetium-99m** nuclei have decayed."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-samples",
+     "f": false
+    }
+   ],
+   "notes": "In a year about $1460$ half-lives pass for technetium-99m. More than $97\\,\\%$ of the caesium is left. The same question is in the inquiry: if the inquiry is done after the lesson, use this slide to go through it."
+  },
+  {
+   "type": "pohdi",
+   "id": "lopuksi",
+   "title": "How can chance keep to a timetable?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The activity of a technetium-99m preparation halves in about six hours, every day and in every hospital.",
+     "f": false
+    },
+    {
+     "p": "Yet the moment of decay of not a single nucleus is known. How is this possible?",
+     "f": false
+    },
+    {
+     "p": "Every nucleus has the **same probability of decaying** per unit of time."
+    },
+    {
+     "p": "When there are **very many** nuclei, almost the same fraction decays in a given time."
+    },
+    {
+     "p": "What if there were only ten nuclei?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/hook",
+     "f": false
+    }
+   ],
+   "notes": "With ten nuclei chance would show: the fraction left could differ clearly from a half."
+  }
+ ]
+}

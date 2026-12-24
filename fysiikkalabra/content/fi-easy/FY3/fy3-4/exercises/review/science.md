@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 39ed6e1f5e0af79b
+CONTENT-HASH: 0f99745bcdc6246d
 
 ## Blocking
 
 ## Polish
-- solutions.md:219 (fy3-4-L1-09) — the conclusion still argues that $9.81\cdot10^{6}$ is closer to $10^{7}$ than to $10^{6}$, while the changed Principle gives the limit 3. Both give $10^{7}$ (C) — "the factor 9.81 is over 3, so $10^{7}\,\text{Pa}$".
-- solutions.md:257 (fy3-4-L2-09) — the row substitutes $1.01\cdot10^{5}\,\text{Pa}$ but writes $F = 1013\,\text{N}$; the shown value gives $1010\,\text{N}$ — write $1.013\cdot10^{5}\,\text{Pa}$ or $F \approx 1010\,\text{N}$. The order of magnitude does not change.
+- solutions.md:257 (fy3-4-L2-09) — the row substitutes 1,01·10⁵ Pa but writes F = 1013 N, which needs 101 325 Pa — write 1,013·10⁵ Pa or F ≈ 1010 N. Repeated; not part of this delta.
 
 ## Checked
-- Delta: only the Principle of fy3-4-L1-09 changed (the over-3 rule; earlier Polish item resolved). The rest was not reviewed again.
-- Recomputed: 1000 · 9.81 · 1000 = 9.81·10^6 Pa, 9.81 > 3 → 10^7 Pa = key.
-- Wrong options under the rule: 10 m → 9.8·10^4 → 10^5, 100 m → 10^6, 10 km → 10^8; each matches the solution and exactly one option is correct.
-- "A rough calculation is enough" holds: 9.8 is far from the limit 3.
-- fy3-4-L2-09 uses the same rule: 1013 N → 10^3 N; the extremes 665 N and 1365 N → 10^3 N.
-- answers.py runs. The hash was the same at the start and the end.
+- Delta review: L2-06 table (volumes of the two widening vessels swapped) and the changed texts in figures.json.
+- L2-06: at the same water height and with bases of similar size, "alas levenevä" holds less than the straight vessel (0,8 l < 1,5 l) and "ylös levenevä" more (2,4 l > 1,5 l); the new order is right, the old one was not.
+- L2-06 solution still agrees: range 0,8…2,4 l, ratio 2,4 : 0,8 = 3, gauge pressures 2,9, 3,0, 3,0, 2,9 kPa in table order.
+- L2-06 recomputed: ρgh = 1000 · 9,81 · 0,300 = 2943 Pa = 2,94 kPa; differences 0,04 and 0,06 kPa, inside ±0,1 kPa.
+- figures.json: the water-column text now gives Δp = G/A = ρgh as the pressure caused by the water, consistent with p = p₀ + ρgh in the brief; no exercise shows this figure.
+- The texts of the two task figures (two-liquids, manometer) are unchanged by the edit.
+- Hash the same at the start and the end.

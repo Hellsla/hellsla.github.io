@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f36b7d3e42b7a5ea
+CONTENT-HASH: d4229dfd1e757b62
 
 ## Blocking
-None.
 
 ## Polish
-- lesson.md (figure alkuaineet) — both labels now say "stars", which blurs the fusion/neutron-capture contrast. -> "in giant stars, supernovae and" (check the width).
+- inquiry.json:95 — older than this change: the prompt of Prediction 2 says "the faster the farther away they are", which answers Prediction 1 if the closed box of further predictions is opened first. — "Almost all galaxies recede from us. Which explanation fits the observation?"
 
 ## Checked
-- Red giants (slow neutron capture) are added consistently to the text, summary, figure label and figure description; the learning path stays clear.
-- Supernova paragraph: "pressure against gravity" explains the collapse better than before.
-- Exit-ticket criterion naming supernovae or neutron star collisions for gold remains correct.
-- Inquiry feedback: 365.25 days now matches the result $3.156\cdot10^7$ s.
-- The packet was a full-mode packet; I judged the git diff only, as instructed. The widened label fits inside the 600-unit viewBox by its coordinates; not checked in a capture.
+- Delta review: previous report, diff, hook, lead, Prediction 1 with its options and the Prediction 2 prompt.
+- The new lead no longer gives the direction of the dependence; the earlier polish on the lead is resolved. English correct.
+- Rest of the lesson rests on the earlier PASS; not re-read. No English captures opened.

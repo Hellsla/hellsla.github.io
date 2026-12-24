@@ -129,7 +129,7 @@ Lauseke $M d\sin\alpha$ antaisi suuremman voiman pidemmällä avaimella, vaikka 
 **Kaava:** $$\begin{aligned} M &= Fr \\ r &= d\sin\alpha \\ M &= Fd\sin\alpha \\ F &= \dfrac{M}{d\sin\alpha} \end{aligned}$$
 **Muunnokset:** Momentti on newtonmetreinä ja etäisyys metreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $F = \dfrac{50\,\text{Nm}}{0{,}25\,\text{m}\cdot\sin 60^\circ} = \dfrac{50\,\text{Nm}}{0{,}2165\,\text{m}} = 230{,}9\,\text{N}$
-**Vastaus:** $231\,\text{N} \approx 2{,}3 \cdot 10^{2}\,\text{N}$, kaksi merkitsevää numeroa kuten momentissa $50\,\text{Nm}$ ja pituudessa $0{,}25\,\text{m}$.
+**Vastaus:** vähintään $2{,}4 \cdot 10^{2}\,\text{N}$, kaksi merkitsevää numeroa kuten momentissa $50\,\text{Nm}$ ja pituudessa $0{,}25\,\text{m}$. Raja $231\,\text{N}$ pyöristetään ylöspäin, koska pienempi voima ei käännä venttiiliä.
 **Järkevyys:** Kohtisuoraan vetäen riittäisi $50\,\text{Nm} : 0{,}25\,\text{m} = 200\,\text{N}$. Vino veto vaatii enemmän, koska varsi on vain $\sin 60^\circ \approx 0{,}87$ kertaa vivun pituus: $200\,\text{N} : 0{,}87 \approx 230\,\text{N}$, sama kuin $231\,\text{N}$ pyöristysten tarkkuudella.
 
 ## fy5-1-L2-05
@@ -163,16 +163,16 @@ Lauseke $M d\sin\alpha$ antaisi suuremman voiman pidemmällä avaimella, vaikka 
 **Järkevyys:** Oikea varsi on lyhyempi kuin mitattu, joten oikea momentti on pienempi kuin oppilaan tulos: $21{,}6\,\text{Nm} < 24{,}3\,\text{Nm}$. Tarkistus: $90\,\text{N}\cdot 0{,}240\,\text{m}$ on noin $90\cdot 0{,}24 \approx 22$, ja virheen suuruus on $90\,\text{N}\cdot 0{,}030\,\text{m} = 2{,}7\,\text{Nm}$, sama kuin erotus $24{,}3\,\text{Nm} - 21{,}6\,\text{Nm}$.
 
 ## fy5-1-L3-01
-**Annettu:** jalan voima $F = 500\,\text{N}$ suoraan alaspäin, polkimen etäisyys akselista $d = 0{,}175\,\text{m}$, kampi $45^\circ$ vaakatason alapuolella
+**Annettu:** jalan voima $F = 500\,\text{N}$ suoraan alaspäin, polkimen etäisyys akselista $d = 0{,}175\,\text{m}$, kampi $30^\circ$ vaakatason alapuolella
 **Kysytty:** voiman momentti $M$ kammen akselin suhteen yksikössä $\text{Nm}$ sekä asennot, joissa momentti on suurin ja nolla
 **Periaate:** Kampi kiertyy akselinsa ympäri, joten jalan voiman vääntövaikutuksen kertoo sen momentti $M = Fr$. Voima on pystysuora, joten sen vaikutussuora on polkimen kautta kulkeva pystysuora, ja varsi on polkimen vaakasuora etäisyys akselista.
 
-Se on suurin, kun kampi on vaakasuorassa ($r = d$), ja nolla, kun kampi on pystysuorassa, koska silloin vaikutussuora kulkee akselin kautta. Asennossa $45^\circ$ vaakasuora etäisyys on kulman viereinen kateetti.
-**Kaava:** $$\begin{aligned} M &= Fr \\ r &= d\cos 45^\circ \\ M &= Fd\cos 45^\circ \end{aligned}$$
+Se on suurin, kun kampi on vaakasuorassa ($r = d$), ja nolla, kun kampi on pystysuorassa, koska silloin vaikutussuora kulkee akselin kautta. Asennossa $30^\circ$ vaakasuora etäisyys on kulman viereinen kateetti.
+**Kaava:** $$\begin{aligned} M &= Fr \\ r &= d\cos 30^\circ \\ M &= Fd\cos 30^\circ \end{aligned}$$
 **Muunnokset:** Voima on newtoneina ja etäisyys metreinä, joten muunnoksia ei tarvita.
-**Sijoitus:** $M = 500\,\text{N}\cdot 0{,}175\,\text{m}\cdot\cos 45^\circ = 87{,}5\,\text{Nm}\cdot 0{,}7071 = 61{,}87\,\text{Nm}$
-**Vastaus:** $61{,}9\,\text{Nm}$, kolme merkitsevää numeroa kuten etäisyydessä $0{,}175\,\text{m}$. Momentti on suurin, $87{,}5\,\text{Nm}$, kun kampi on vaakasuorassa eteenpäin, ja nolla, kun kampi osoittaa suoraan alas tai ylös.
-**Järkevyys:** Tulos on vaakasuoran kammen momentin $87{,}5\,\text{Nm}$ ja nollan välissä, kuten pitää. Kaavalla $r = d\sin\alpha$ saadaan sama: voiman ja kammen jatkeen välinen kulma on $45^\circ$, ja $\sin 45^\circ = \cos 45^\circ$. Siksi pyöräilijä painaa poljinta voimakkaimmin kammen ollessa edessä vaakasuorassa eli ajosuuntaan osoittaessaan.
+**Sijoitus:** $M = 500\,\text{N}\cdot 0{,}175\,\text{m}\cdot\cos 30^\circ = 87{,}5\,\text{Nm}\cdot 0{,}8660 = 75{,}78\,\text{Nm}$
+**Vastaus:** $75{,}8\,\text{Nm}$, kolme merkitsevää numeroa kuten etäisyydessä $0{,}175\,\text{m}$. Momentti on suurin, $87{,}5\,\text{Nm}$, kun kampi on vaakasuorassa eteenpäin, ja nolla, kun kampi osoittaa suoraan alas tai ylös.
+**Järkevyys:** Tulos on vaakasuoran kammen momentin $87{,}5\,\text{Nm}$ ja nollan välissä, kuten pitää. Kaavalla $r = d\sin\alpha$ saadaan sama: voiman ja kammen jatkeen välinen kulma on $60^\circ$, ja $\sin 60^\circ = \cos 30^\circ$. Siksi sama pystysuora voima antaa suurimman momentin, kun kampi on edessä vaakasuorassa eli osoittaa ajosuuntaan.
 
 ## fy5-1-L3-02
 **Annettu:** aikuisen voima $F_1 = 50\,\text{N}$ ja varsi $r_1 = 0{,}40\,\text{m}$, lapsen voima $F_2 = 20\,\text{N}$; molemmat työntävät kohtisuoraan porttia vastaan

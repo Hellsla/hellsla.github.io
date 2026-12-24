@@ -188,7 +188,7 @@ Pohdi lisäksi, miksi pieni virhe kiihtyvyydessä voi kasvaa suureksi virheeksi 
 Matkan epävarmuuden voit arvioida esimerkiksi näillä tavoilla:
 
 - **Toistot.** Laske matka usealta samanpituiselta hissimatkalta. Ilmoita tulos keskiarvona ja arvioi epävarmuus esimerkiksi vaihteluvälin puolikkaana: $\Delta s = \dfrac{s_\text{max} - s_\text{min}}{2}$.
-- **Loppunopeus.** Jos virhe on vakio, se näkyy loppunopeutena $v_\text{loppu}$, vaikka hissi on pysähtynyt. Kun laskennan kesto alusta hissin pysähtymishetkeen on $t_\text{loppu}$ ja $v_\text{loppu}$ on nopeus samalla hetkellä, virhe on $\delta a = \dfrac{v_\text{loppu}}{t_\text{loppu}}$, ja matkaan sen aiheuttama virhe on $\tfrac{1}{2} \cdot \delta a \cdot t_\text{loppu}^2 = \tfrac{1}{2} \cdot |v_\text{loppu}| \cdot t_\text{loppu}$. Sitä voi käyttää arviona matkan epävarmuudelle.
+- **Loppunopeus.** Jos virhe on vakio, se näkyy loppunopeutena $v_\text{loppu}$, vaikka hissi on pysähtynyt. Kun laskennan kesto alusta hissin pysähtymishetkeen on $t_\text{loppu}$ ja $v_\text{loppu}$ on nopeus samalla hetkellä, virhe on $\delta a = \dfrac{v_\text{loppu}}{t_\text{loppu}}$, ja matkaan sen aiheuttaman virheen suuruus on $\tfrac{1}{2} \cdot |\delta a| \cdot t_\text{loppu}^2 = \tfrac{1}{2} \cdot |v_\text{loppu}| \cdot t_\text{loppu}$. Sitä voi käyttää arviona matkan epävarmuudelle.
 
 Pyöristä $\Delta s$ yhteen merkitsevään numeroon ja $s$ samaan desimaaliin.
 :::

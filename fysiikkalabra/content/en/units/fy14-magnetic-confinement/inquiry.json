@@ -169,7 +169,7 @@
    "stage": "tutki",
    "type": "experiment",
    "title": "Experiment 2: the magnetic mirror",
-   "intro": "Test prediction 2. The view shows the field from the side; make sure *Magnetic mirror* is ticked. A proton starts in the middle at $2.0 \\cdot 10^{6}\\ \\text{m/s}$. Change only the pitch angle $\\theta$, for example $10^\\circ$, $20^\\circ$, $40^\\circ$, $60^\\circ$ and $80^\\circ$. Watch each orbit for a few seconds, then record whether the proton stays trapped.",
+   "intro": "Test prediction 2. The view shows the field from the side; make sure *Magnetic mirror* is ticked. A proton starts in the middle at $2.0 \\cdot 10^{6}\\ \\text{m/s}$. Change only the pitch angle $\\theta$, for example $10^\\circ$, $20^\\circ$, $40^\\circ$, $60^\\circ$ and $80^\\circ$. Avoid exactly $30^\\circ$: it is the limit case. Watch each orbit for a few seconds, then record whether the proton stays trapped.",
    "initial": {
     "view": "along",
     "particle": "p",

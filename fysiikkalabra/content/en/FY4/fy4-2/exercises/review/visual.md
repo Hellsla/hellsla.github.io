@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3ff7bca0bf35a747
+CONTENT-HASH: a227f493c04dec92
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- [Minor] 2-22 Substitution a) — stacked fraction rows are tight — add \\[6pt] when next edited.
 
 ## Checked
-- Round 2 delta: opened fy4-2-open-exercises-1280-8.png (L1-10 choices, answer, whole solution). Reasonableness line now ends "needs extra margin"; my earlier polish item is fixed. The reworded 10^2 m feedback ($35\,\text{m/s}\cdot25\,\text{s}\approx875\,\text{m}$, units in LaTeX) is in the source diff; no figure involved.
+- Delta: "instant of turning" (2-23) and 2.53 / 1.59 (2-9). Fresh captures at this hash.
+- open-exercises-1280 parts 7-9 (2-9 solution: root and quotient render correctly).
+- open-exercises-L3-1280 parts 1-9, reduced to half size (2-19 to 2-23): new wording in place, cards and formulas intact.
+- The figures.json change was not traced to a particular figure.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -55,7 +55,44 @@
 ## Ydinajatus
 
 ### Neste työntää kappaletta ylöspäin
-Kun kappale on nesteessä tai kaasussa, neste tai kaasu painaa kappaletta joka puolelta. Syvemmällä paine on suurempi (luku *Paine ja hydrostaattinen paine*). Siksi kappaleen alapintaan kohdistuva voima eli alapintaan osuva voima on suurempi kuin yläpintaan kohdistuva voima. Sivuille kohdistuvat voimat ovat yhtä suuret ja vastakkaiset, joten ne kumoavat toisensa eli ne eivät yhdessä vaikuta mitään. Jäljelle jää ylöspäin osoittava voima. Sitä sanotaan nimellä **noste** $\overline{F}_\text{noste}$. Noste on yksi kappaleeseen vaikuttavista voimista, kuten paino $\overline{G}$. Nosteen aiheuttaa kappaletta ympäröivä neste tai kaasu. Kun neste on levossa, noste osoittaa suoraan ylös.
+Kun kappale on nesteessä tai kaasussa, neste tai kaasu painaa kappaletta joka puolelta. Syvemmällä paine on suurempi (luku *Paine ja hydrostaattinen paine*). Siksi kappaleen alapintaan kohdistuva voima eli alapintaan osuva voima on suurempi kuin yläpintaan kohdistuva voima. Sivuille kohdistuvat voimat ovat yhtä suuret ja vastakkaiset, joten ne kumoavat toisensa eli ne eivät yhdessä vaikuta mitään. Jäljelle jää ylöspäin osoittava voima. Sitä sanotaan nimellä **noste** $\overline{F}_\text{noste}$. Noste on yksi kappaleeseen vaikuttavista voimista, kuten paino $\overline{G}$. Nosteen aiheuttaa kappaletta ympäröivä neste tai kaasu. Kun neste on levossa, noste osoittaa suoraan ylös. Kuva näyttää voimat, jotka hydrostaattinen paine aiheuttaa upotettuun kuutioon.
+
+<svg data-fig="noste" viewBox="0 0 600 420" role="img" aria-label="Vesiastiassa on kuutio, joka on kokonaan veden alla. Punaiset nuolet ovat voimia, joilla vesi painaa kuutiota. Mitä syvemmällä, sitä pidempi nuoli. Yläpintaa painaa lyhyt voima alas. Alapintaa painaa pidempi voima ylös. Kummallakin sivulla on kaksi nuolta kohti kuutiota. Alempi nuoli on pidempi. Vastakkaiset nuolet ovat yhtä pitkät. Yläpinnalle ja alapinnalle on piirretty kolme nuolta. Oikealla on noste ylöspäin. Sen pituus on alapinnan nuolen ja yläpinnan nuolen pituuksien erotus." style="max-width:100%;font-size:24px">
+  <rect x="14" y="30" width="382" height="376" fill="#eef5f9"/>
+  <rect x="14" y="56" width="382" height="350" fill="#a9d1f0"/>
+  <line x1="14" y1="56" x2="396" y2="56" stroke="#2f74b5" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M14,30 V406 H396 V30" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="130" y="150" width="150" height="150" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="155" y1="116" x2="155" y2="135" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M155,150 L148,134 L162,134 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="155" y1="388" x2="155" y2="315" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M155,300 L162,316 L148,316 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="205" y1="116" x2="205" y2="135" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M205,150 L198,134 L212,134 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="205" y1="388" x2="205" y2="315" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M205,300 L212,316 L198,316 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="255" y1="116" x2="255" y2="135" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M255,150 L248,134 L262,134 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="255" y1="388" x2="255" y2="315" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M255,300 L262,316 L248,316 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="83.5" y1="185" x2="115" y2="185" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M130,185 L114,192 L114,178 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="326.5" y1="185" x2="295" y2="185" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M280,185 L296,178 L296,192 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="55" y1="265" x2="115" y2="265" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M130,265 L114,272 L114,258 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="355" y1="265" x2="295" y2="265" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M280,265 L296,258 L296,272 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="284" y="109.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{ylä}$</div></foreignObject>
+  <foreignObject x="284" y="325.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{ala}$</div></foreignObject>
+  <foreignObject x="24" y="63.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{veden pinta}$</div></foreignObject>
+  <foreignObject x="438" y="135.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{yhteensä:}$</div></foreignObject>
+  <line x1="498" y1="278" x2="498" y2="241" stroke="#c92a2a" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M498,224 L506,242 L490,242 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="450.5" y="183.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <foreignObject x="431.5" y="297.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{sivuvoimat}$</div></foreignObject>
+  <foreignObject x="431.5" y="327.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{kumoutuvat}$</div></foreignObject>
+</svg>
 
 ### Arkhimedeen laki
 **Arkhimedeen lain** mukaan noste on yhtä suuri kuin kappaleen syrjäyttämän nesteen tai kaasun paino. Kappale syrjäyttää nestettä, kun se työntää nesteen pois paikaltaan ja vie sen paikan. Syrjäytetty neste on siis se neste, jonka paikan kappaleen nesteessä oleva osa vie. Perustelu: kuvittele, että kappaleen tilalla olisi samankokoinen nestemöhkäle. Möhkäle pysyisi paikallaan, koska ympäröivä neste kannattelee sen painon. Ympäröivä neste työntää kappaletta samalla voimalla, vaikka kappale olisi tehty mistä aineesta tahansa. Noste ei siis riipu kappaleen aineesta eikä painosta. Se riippuu siitä, kuinka suuren tilavuuden kappale syrjäyttää.
@@ -63,7 +100,7 @@ Kun kappale on nesteessä tai kaasussa, neste tai kaasu painaa kappaletta joka p
 ### Uppoaa, kelluu tai nousee
 Nesteessä olevaan kappaleeseen vaikuttavat painon ja nosteen lisäksi joskus lanka tai pohja. Kappaleen liike riippuu siitä, kumpi voimista on suurempi. Jos noste on painoa pienempi, kappale uppoaa. Jos noste on painoa suurempi, kokonaan veden alla oleva kappale nousee kohti pintaa. Pinnalle tultuaan kappale työntyy osittain veden yläpuolelle. Silloin syrjäytetty tilavuus pienenee ja noste pienenee. Kun noste on yhtä suuri kuin paino, kappale **kelluu** eli pysyy levossa osittain veden alla.
 
-<svg data-fig="ydin" viewBox="0 0 600 450" role="img" aria-label="Kolme tilannetta vedessä, voimat mittakaavassa. Ylhäällä vesiastia ja kappale, alhaalla kappaleen voimakuvio, jossa kappale on suorakulmio. Vasemmalla alumiinikappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä alas ja noste F_noste alapinnasta ylös, noin 37 prosenttia painosta, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain veden alla levossa: paino alas ja noste ylös yhtä pitkinä, kiihtyvyys on nolla. Oikealla vapautettu puukappale on kokonaan veden alla pohjan lähellä: heti vapautuksen jälkeen noste ylös on painoa pidempi (puun tiheys 600 kg/m³), ja oranssi kiihtyvyysnuoli osoittaa ylös." style="max-width:100%;font-size:30px">
+<svg data-fig="ydin" viewBox="0 0 600 450" role="img" aria-label="Kolme tilannetta vedessä, voimat mittakaavassa. Ylhäällä vesiastia ja kappale, alhaalla kappaleen voimakuvio, jossa kappale on suorakulmio. Vasemmalla puukappaletta pienempi alumiinikappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä alas ja noste F_noste alapinnasta ylös, noin 37 prosenttia painosta, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain veden alla levossa: paino alas ja noste ylös yhtä pitkinä, kiihtyvyys on nolla. Oikealla vapautettu puukappale on kokonaan veden alla pohjan lähellä: heti vapautuksen jälkeen noste ylös on painoa pidempi (puun tiheys 600 kg/m³), ja oranssi kiihtyvyysnuoli osoittaa ylös." style="max-width:100%;font-size:30px">
   <defs><linearGradient id="fy417-t0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy417-t200" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy417-t400" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
   <line x1="14" y1="190" x2="586" y2="190" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <line x1="200" y1="36" x2="200" y2="440" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 6"/>
@@ -73,8 +110,8 @@ Nesteessä olevaan kappaleeseen vaikuttavat painon ja nosteen lisäksi joskus la
   <rect x="11" y="78" width="127.5" height="89" fill="url(#fy417-t0)" stroke="none" stroke-width="0"/>
   <line x1="11" y1="78" x2="139" y2="78" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
   <path d="M10,44 V168 H140 V44" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
-  <rect x="50" y="96" width="50" height="50" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
-  <line x1="55" y1="102" x2="95" y2="102" stroke="#ffffff" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="57" y="96" width="36" height="36" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="62" y1="102" x2="88" y2="102" stroke="#ffffff" stroke-width="2" stroke-linecap="butt"/>
   <line x1="148" y1="90" x2="148" y2="138" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M141.5,127 L148,140 L154.5,127" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
   <foreignObject x="156" y="97" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#1971c2">$\overline{v}$</div></foreignObject>
@@ -190,7 +227,7 @@ Veden alla on siis se osuus kappaleen tilavuudesta, jonka kappaleen ja nesteen t
 </svg>
 
 ### Upoksissa oleva kappale
-Kun kappale on kokonaan nesteen sisällä, $V_\text{syrj} = V$ ja noste on $\rho_\text{neste} V g$. Nosteen suuruus ei riipu syvyydestä, koska syrjäytetty tilavuus ei muutu. Oletetaan, että kappale on levossa langan varassa. Silloin lanka ja noste vaikuttavat ylöspäin ja paino alaspäin: $T + F_\text{noste} = G$. Jousivaaka näyttää siis painoa pienempää lukemaa. Oletetaan sitten, että kappale vapautetaan. Heti vapautuksen jälkeen nesteen vastus eli neste, joka jarruttaa liikettä, on vielä nolla. Silloin liikeyhtälö on $F_\text{noste} - G = ma$, kun positiivinen suunta on ylös. Kappale, joka on tiheämpi kuin neste, uppoaa. Kappale, joka on kevyempi kuin neste, nousee.
+Kun kappale on kokonaan nesteen sisällä, $V_\text{syrj} = V$ ja noste on $\rho_\text{neste} V g$. Nosteen suuruus ei riipu syvyydestä, koska syrjäytetty tilavuus ei muutu. Oletetaan, että kappale on levossa langan varassa. Silloin lanka ja noste vaikuttavat ylöspäin ja paino alaspäin: $T + F_\text{noste} = G$. Jousivaaka näyttää siis painoa pienempää lukemaa. Oletetaan sitten, että kappale vapautetaan. Heti vapautuksen jälkeen nesteen vastus eli neste, joka jarruttaa liikettä, on vielä nolla. Silloin liikeyhtälö on $F_\text{noste} - G = ma$, kun positiivinen suunta on ylös. Kappale, joka on tiheämpi kuin neste, uppoaa. Kappale, jonka tiheys on pienempi kuin nesteen, nousee. Yhtälö ei ota huomioon ympäröivän nesteen liikettä. Todellisuudessa kiihtyvyys on pienempi, koska myös nestettä on saatava liikkeelle.
 
 ### Noste ilmassa
 Ilma on kaasu, joten ilma aiheuttaa nosteen $\rho_\text{ilma} V g$ jokaiseen kappaleeseen. Ihmisen tilavuus on $0{,}070\,\text{m}^3$. Ihmiseen kohdistuva noste on vain noin $0{,}9\,\text{N}$, ja hänen painonsa on noin $690\,\text{N}$. Siksi ihminen ei huomaa nostetta. Heliumpallossa noste on suurempi kuin pallon ja heliumin paino yhteensä, joten pallo nousee. Jos pallo painuu kattoa vasten, katto työntää palloa alaspäin tukivoimalla $\overline{N}$. Silloin pallo on tasapainossa eli levossa, ja $F_\text{noste} = G + N$.

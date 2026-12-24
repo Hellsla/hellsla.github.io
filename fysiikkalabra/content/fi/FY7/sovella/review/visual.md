@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: f74428be12fa4613
+CONTENT-HASH: 9e34d6b623a129c3
 
 ## Blocking
-- none
+None. The voltage axis reads $e$ (V), the fibre angle labels sit by their arcs and are larger, and the changed text shows no KaTeX errors or page overflow.
 
 ## Polish
-- [Minor] solutions.md, "Alumiinin määrä" (v-1280-0, v-390-0, v-360-0) — the second formula now begins with `\cdot`, which KaTeX sets as an ordinary symbol: at 1280 it reads "m ·150", with a gap before the dot and none after, and on a phone the second line starts with a tight "·150" — end the first formula instead: `$2700\,\text{kg/m}^3 \cdot 5{,}0 \cdot 10^{4}\,\text{m} \cdot {}$ $150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$` (the same in en and fi-easy).
+None.
 
 ## Checked
-- Delta: the diff of fi solutions.md (three formulas split, nothing else).
-- d5/fi-360-0, fi-390-0 (boron mass ratio) and fi-360-2, fi-390-2 (short-circuit force): both wrap before ≈, readable, nothing clipped, spacing sound.
-- Own renders of the aluminium mass paragraph at 360, 390 and 1280 px (scratchpad v-*-0.png): wraps at the split, nothing clipped, units and exponents intact.
-- Figures and the rest of the page are unchanged and were not reopened.
+- Delta against origin/main: diff of tasks.json, solutions.md, figures.json (fi) and figures.py.
+- fy7-s2-signal, fy7-s4-spectrum, fy7-s4-fibre rendered in fi at 390 and 1280 px and opened (en and fi-easy fibre: labels and SVG code; the painted base checked in the fi capture).
+- preview/FY7-sovella.html at 360 px, all details open: width and KaTeX errors. s1 d, s2 c, s5 d paragraphs opened (fi).
+- Values not recomputed (science role).
+- Recheck: fy7-s4-spectrum (fi) at 390 and 1280 px after "näkyvä" moved to ax.Y(1.08); it is clear of the curve and the axis title.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

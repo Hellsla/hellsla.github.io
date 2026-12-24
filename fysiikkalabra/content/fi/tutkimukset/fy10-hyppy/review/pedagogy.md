@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 86954175885e3144
+CONTENT-HASH: 7184fb9036e92ada
 
 ## Blocking
 
@@ -11,4 +11,4 @@ None.
 
 ## Checked (delta, 2026-12-23)
 
-Picture viewed: first minus now sits inside its area, clear of the curve. Line 106 wording (last crossing of the weight line) is correct.
+Equipment (marker on the hip) agrees with the teacher preparation note; misconception bullet now reads as a misconception.

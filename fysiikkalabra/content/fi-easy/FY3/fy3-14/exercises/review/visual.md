@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fac43d3c5888a291
-Mode: delta
+CONTENT-HASH: 9446195e2a02ac55
 
 ## Blocking
-None.
+
 
 ## Polish
-None.
+- [Minor] solutions.md, 9-23 Kaava — "Raja on $T_\text{v,min}$" still has no final period — add one.
 
 ## Checked
-- Delta: Kaava blocks of L2-04, L3-03 and L3-04 no longer use hand-stacked array numerators; rows are `X &= Y`, with helper K or N, then `s = \dfrac{c_v K}{m_j}`.
-- Opened at 1280 px, solutions open: fy3-14-open-exercises-L2-1280-4 (L2-04), L3-1280-4 (L3-03), L3-1280-6 (L3-04), plus L3-1280-5/8 and L2-1280-6 for layout around.
-- Judged: rows aligned at `=`, one equation per row, subscripts legible, single-line fractions, nothing clipped, Muunnokset/Sijoitus below intact.
-- No 360/390 px open-solution captures exist for exercises.
+- Delta (principle lines): open-exercises-L2-1280-1, L3-1280-2 (9-20 principle; lesson-folder shots); renders, nothing clipped.
+- Other rewritten sentences judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

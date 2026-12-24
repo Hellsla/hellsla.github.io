@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 89d7d344021e07ad
-SCOPE: delta numbers from 2bb19658ebccad91 base 3076572
+CONTENT-HASH: cf15fdf07b2a7245
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] Kaava rows `\text{muutos}`/`\text{osuus}` in plain \text — fine in type, label is a word in an equation; acceptable.
+- none
 
 ## Checked
-- Delta (numbers, solutions.md only): diff read in full; captures opened: open-exercises-L3-1280-1, -8, contact-7 (6- and 4-row Kaava blocks).
-- Rows align at `=`, fractions legible, nothing clipped, long blocks not shrunk, surrounding card layout intact.
-- Not opened: 390 px solution captures (none for open solutions).
+Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L1-07, L2-08, L3-01, L1-05), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

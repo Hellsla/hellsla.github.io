@@ -737,26 +737,26 @@
    "type": "numeric",
    "fold": "Kertaustesti FY7",
    "title": "19. Valon taittuminen",
-   "prompt": "Valonsäde tulee ilmasta veden pintaan $40{,}0^\\circ$:n tulokulmassa pinnan normaaliin nähden. Veden taitekerroin on $1{,}33$ ja ilman $1{,}00$. Kuinka suuri on taitekulma?",
-   "answer": 28.9,
+   "prompt": "Valonsäde tulee ilmasta veden pintaan $48{,}0^\\circ$:n tulokulmassa pinnan normaaliin nähden. Veden taitekerroin on $1{,}33$ ja ilman $1{,}00$. Kuinka suuri on taitekulma?",
+   "answer": 34.0,
    "unit": "°",
    "tolerance": 0.02,
    "hints": [
     "Mihin suuntaan valo taittuu, kun se hidastuu?",
     "Taittumislaki: $n_1 \\sin\\alpha = n_2 \\sin\\beta$.",
-    "$\\sin\\beta = \\dfrac{\\sin 40{,}0^\\circ}{1{,}33}$, ja kulma saadaan laskimen käänteisfunktiolla."
+    "$\\sin\\beta = \\dfrac{\\sin 48{,}0^\\circ}{1{,}33}$, ja kulma saadaan laskimen käänteisfunktiolla."
    ],
    "mistakes": [
     {
-     "value": 58.75,
+     "value": 81.26,
      "feedback": "Kerroit taitekertoimella, jolloin kulma kasvoi. Veteen tultaessa valo taittuu normaalia kohti: $\\sin\\beta = \\tfrac{n_1 \\sin\\alpha}{n_2}$. Kertaa luvussa [*Valon heijastuminen ja taittuminen*](fy7-10.html)."
     },
     {
-     "value": 30.08,
+     "value": 36.09,
      "feedback": "Jaoit kulman taitekertoimella. Taittumislaki koskee kulmien sinejä, ei kulmia. Kertaa luvussa [*Valon heijastuminen ja taittuminen*](fy7-10.html)."
     }
    ],
-   "solution": "**Annettu:** tulokulma $\\alpha = 40{,}0^\\circ$, ilman taitekerroin $n_1 = 1{,}00$, veden $n_2 = 1{,}33$\n\n**Kysytty:** taitekulma $\\beta$ asteina normaaliin nähden\n\n**Periaate:** Valo hidastuu siirtyessään ilmasta veteen, joten se taittuu rajapinnassa normaalia kohti. Tulo- ja taitekulman yhteyden antaa taittumislaki.\n\n**Kaava:** $n_1 \\sin\\alpha = n_2 \\sin\\beta$, josta $\\sin\\beta = \\dfrac{n_1 \\sin\\alpha}{n_2}$\n\n**Muunnokset:** Ei tarvita: kulmat ovat asteina, ja taitekertoimilla ei ole yksikköä.\n\n**Sijoitus:** $\\sin\\beta = \\dfrac{1{,}00 \\cdot \\sin 40{,}0^\\circ}{1{,}33} = \\dfrac{0{,}64279}{1{,}33} = 0{,}48330$, joten $\\beta = 28{,}901^\\circ$\n\n**Vastaus:** $\\beta \\approx 28{,}9^\\circ$, kolme merkitsevää numeroa kuten tulokulmassa ja taitekertoimessa.\n\n**Järkevyys:** Taitekulma on pienempi kuin tulokulma, koska valo taittuu optisesti tiheämmässä aineessa normaalia kohti."
+   "solution": "**Annettu:** tulokulma $\\alpha = 48{,}0^\\circ$, ilman taitekerroin $n_1 = 1{,}00$, veden $n_2 = 1{,}33$\n\n**Kysytty:** taitekulma $\\beta$ asteina normaaliin nähden\n\n**Periaate:** Valo hidastuu siirtyessään ilmasta veteen, joten se taittuu rajapinnassa normaalia kohti. Tulo- ja taitekulman yhteyden antaa taittumislaki.\n\n**Kaava:** $n_1 \\sin\\alpha = n_2 \\sin\\beta$, josta $\\sin\\beta = \\dfrac{n_1 \\sin\\alpha}{n_2}$\n\n**Muunnokset:** Ei tarvita: kulmat ovat asteina, ja taitekertoimilla ei ole yksikköä.\n\n**Sijoitus:** $\\sin\\beta = \\dfrac{1{,}00 \\cdot \\sin 48{,}0^\\circ}{1{,}33} = \\dfrac{0{,}74314}{1{,}33} = 0{,}55876$, joten $\\beta = 33{,}970^\\circ$\n\n**Vastaus:** $\\beta \\approx 34{,}0^\\circ$, kolme merkitsevää numeroa kuten tulokulmassa ja taitekertoimessa.\n\n**Järkevyys:** Taitekulma on pienempi kuin tulokulma, koska valo taittuu optisesti tiheämmässä aineessa normaalia kohti."
   },
   {
    "id": "testi-20",

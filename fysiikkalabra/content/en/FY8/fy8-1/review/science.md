@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 845aa99665244ae6
+CONTENT-HASH: fd4551fe7767093e
 
 ## Blocking
 
 ## Polish
-- lesson.md:186 — "fewer and fewer electrons reach the anode" is tied to connecting the voltage, but the number falls as the voltage is increased — write "As the voltage is increased, fewer and fewer electrons reach the anode".
-- lesson.md:195 — the numbers shown, 0.6 eV and 3.6 eV, give exactly six times; the text says "more than five times as large" (true, less exact) — write "six times as large".
+- lesson.md:5 — the hero picture, by its description, still shows the red lamp's result (leaves apart), which the hook asks — for the pedagogy and visual reviewers.
+- Earlier polish items (retarding voltage, "more than five times", the summary's condition) concern text this diff does not change and were not judged again.
 
 ## Checked
-- Delta review: only the new subsection on the stopping voltage changed; judged with the photoelectric equation, the graph and the misconception text around it.
-- Definition: the smallest retarding voltage at which the current stops completely; matches the exercises (L3-04 solution).
-- Mechanism: the retarding field does work of magnitude eU_s on an electron and just stops the fastest ones, so eU_s = E_k,max = hf − W follows from energy conservation.
-- 0.78 eV ↔ 0.78 V: right, since the charge is one elementary charge.
-- Graph (f, U_s): U_s = (h/e)f − W/e, so the slope is h/e = 4.136 · 10^-15 V·s and the zero is at f0 = W/h. Agrees with the slope h of the E_k,max(f) figure.
-- Brighter light, same colour: more photons, larger current, same U_s; consistent with "intensity does not appear in the equation".
-- The contact potential between the plates is left out: a fair simplification at this level (C).
-- Scope: within "energian kvantittuminen aineen ja säteilyn vuorovaikutuksessa".
-- Hash the same at the start and the end.
+- Delta review. Read: the diff, the previous report, Prediction 2, and by search (long lines only in part) the passages on zinc and red light in lesson.md and inquiry.json. The rest of the lesson was not read again.
+- The previous blocking item is fixed: inquiry.json:19 now says "Then the plate is charged negative again" before the red lamp, so both lamps start from separated leaves and "faster" compares like with like.
+- Photon energies recomputed: 4.88 eV at 254 nm, 1.91 eV at 650 nm; zinc's threshold (4.34 eV) 286 nm. So the leaves do not drop under the red lamp.
+- The new opening question is true as worded: release depends on the photon energy against the work function, which the zinc passage (lesson.md:255) states.
+- The new hook question names no cause, so it no longer repeats the correct option of Prediction 2; the previous polish item is resolved.
+- The changed sentences say the same physics as the Finnish ones, and the reflection prompt repeats the opening question.
+- No screenshot opened, simulation not run: neither is in the diff.
+- Hash the same at the start and just before writing.

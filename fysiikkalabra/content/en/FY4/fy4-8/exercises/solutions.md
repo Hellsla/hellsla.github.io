@@ -103,16 +103,16 @@ The resistive force points against the motion all the way, so its work is $-F_\t
 **Reasonableness:** The resistive forces took $3.3\,\text{kJ}$, about a third of the potential energy $9.4\,\text{kJ}$. At a speed of about $13\,\text{m/s}$ the air resistance on a cyclist is a few tens of newtons, so the average $22\,\text{N}$ for the whole hill is believable.
 
 ## fy4-8-L3-02
-**Given:** $m = 500\,\text{kg}$, height of the first top $h_1 = 35.0\,\text{m}$, speed there $v_1 = 2.0\,\text{m/s}$, track distance $s = 120\,\text{m}$, resistive force $F_\text{res} = 150\,\text{N}$, $g = 9.81\,\text{m/s}^2$
+**Given:** $m = 500\,\text{kg}$, height of the first top $h_1 = 35.0\,\text{m}$, speed there $v_1 = 6.0\,\text{m/s}$, track distance $s = 120\,\text{m}$, resistive force $F_\text{res} = 150\,\text{N}$, $g = 9.81\,\text{m/s}^2$
 **Find:** the greatest height $h_2$ of the next hill in $\text{m}$
 **Principle:** The weight, the normal force of the track and the resistive force act on the car. The normal force does no work, and the resistive force does the work $-F_\text{res} s$, so we use the work–energy principle.
 
 The car reaches the highest possible hill when its speed at the top is just zero. The zero level is chosen at the ground.
 **Formula:** Work–energy principle: $E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$. The zero level is at the ground: $E_{\text{p}0} = mgh_1$, $E_{\text{k}0} = \tfrac{1}{2} mv_1^2$, $E_\text{p} = mgh_2$ and at the top $E_\text{k} = 0$. The resistive force opposes the motion, so $W = -F_\text{res} s$. Hence $$\begin{aligned} &mgh_1 + \tfrac{1}{2} mv_1^2 - F_\text{res} s \\ &= mgh_2 \end{aligned}$$, so $h_2 = h_1 + \dfrac{v_1^2}{2 \cdot g} - \dfrac{F_\text{res} s}{mg}$
 **Conversions:** The quantities are in SI units, so no conversions are needed.
-**Substitution:** $\dfrac{v_1^2}{2g} = \dfrac{(2.0\,\text{m/s})^2}{2 \cdot 9.81\,\text{m/s}^2} = 0.204\,\text{m}$ and $\dfrac{F_\text{res} s}{mg} = \dfrac{150\,\text{N} \cdot 120\,\text{m}}{500\,\text{kg} \cdot 9.81\,\text{m/s}^2} = 3.670\,\text{m}$, so $h_2 = (35.0 + 0.204 - 3.670)\,\text{m} = 31.53\,\text{m}$
-**Answer:** at most $31.5\,\text{m}$, three significant figures like the height $35.0\,\text{m}$.
-**Reasonableness:** The resistive force takes $150\,\text{N} \cdot 120\,\text{m} = 18\,\text{kJ}$, which corresponds to a height of about $3.7\,\text{m}$ for a $500\,\text{kg}$ car, and the small initial speed adds only $0.2\,\text{m}$. So the hill is a little lower than the previous one, as in roller coasters.
+**Substitution:** $\dfrac{v_1^2}{2g} = \dfrac{(6.0\,\text{m/s})^2}{2 \cdot 9.81\,\text{m/s}^2} = 1.835\,\text{m}$ and $\dfrac{F_\text{res} s}{mg} = \dfrac{150\,\text{N} \cdot 120\,\text{m}}{500\,\text{kg} \cdot 9.81\,\text{m/s}^2} = 3.670\,\text{m}$, so $h_2 = (35.0 + 1.835 - 3.670)\,\text{m} = 33.165\,\text{m}$
+**Answer:** at most $33.1\,\text{m}$. The result is given with three significant figures like the height $35.0\,\text{m}$, and an upper limit is rounded down so that the car certainly reaches the top.
+**Reasonableness:** The resistive force takes $150\,\text{N} \cdot 120\,\text{m} = 18\,\text{kJ}$, which corresponds to a height of about $3.7\,\text{m}$ for a $500\,\text{kg}$ car, and the speed at the first top adds $1.8\,\text{m}$. So the hill is a little lower than the previous one, as in roller coasters.
 
 In reality the hill is made even lower so that the car goes over the top at speed.
 
@@ -165,10 +165,10 @@ The frictional force acts along the whole length of the plank, so the correct wo
 **Principle:** The weight and the tension of the string act on the bob. The tension is perpendicular to the motion and does no work, so the mechanical energy is conserved.
 
 The zero level is the lowest point: at the top the bob has only potential energy, at the bottom only kinetic energy. The mass cancels, so the mass of the bob is not needed.
-**Reading the graph:** The squares are $v^2 = 1.00;\ 1.90;\ 2.99;\ 3.84;\ 4.97;\ 5.81\,\text{m}^2/\text{s}^2$. The points $(h, v^2)$ lie close to a straight line. The line passes through the origin, so its slope is obtained from one point read from the line: the line passes between the points through the point $(0.30\,\text{m};\ 5.86\,\text{m}^2/\text{s}^2)$, so the slope is $k = 5.86\,\text{m}^2/\text{s}^2 : 0.30\,\text{m} = 19.5\,\text{m/s}^2$.
+**Reading the graph:** The squares are $v^2 = 1.00;\ 1.90;\ 2.99;\ 3.84;\ 4.97;\ 5.81\,\text{m}^2/\text{s}^2$. The points $(h, v^2)$ lie close to a straight line. The line passes through the origin, so its slope is obtained from one point read from the line: the line passes between the points through the point $(0.30\,\text{m};\ 5.86\,\text{m}^2/\text{s}^2)$, so the slope is $k = 5.86\,\text{m}^2/\text{s}^2 : 0.30\,\text{m} = 19.53\,\text{m/s}^2$.
 **Formula:** Conservation of energy: $E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k}$. At the top $E_{\text{p}0} = mgh$ and $E_{\text{k}0} = 0$, at the bottom $E_\text{p} = 0$ and $E_\text{k} = \tfrac{1}{2} mv^2$, so $mgh = \tfrac{1}{2} mv^2$. The mass cancels: $v^2 = 2g \cdot h$. The slope of the line is $k = 2g$, so $g = \dfrac{k}{2}$.
 **Conversions:** The quantities are in SI units, so no conversions are needed.
-**Substitution:** $g = \dfrac{19.5\,\text{m/s}^2}{2} = 9.77\,\text{m/s}^2$
+**Substitution:** $g = \dfrac{19.53\,\text{m/s}^2}{2} = 9.77\,\text{m/s}^2$
 **Answer:** $g \approx 9.8\,\text{m/s}^2$, two significant figures like the heights $h$ (for example $0.10\,\text{m}$). The more precise value read from the graph is $9.77\,\text{m/s}^2$.
 **Reasonableness:** The result differs from the known value $9.81\,\text{m/s}^2$ by less than one percent, which is within the measurement error.
 
@@ -224,7 +224,7 @@ During the flight only the weight acts, so the mechanical energy is conserved, a
 **Formula:** At the highest point the ball is momentarily at rest, so $E_\text{k} = 0$ and $E_n = E_\text{p} = mgh_n$ (zero level at the floor). The share is $r_n = \dfrac{E_{n+1}}{E_n} = \dfrac{mgh_{n+1}}{mgh_n}$, so $r_n = \dfrac{h_{n+1}}{h_n}$. The decrease of the mechanical energy in the first bounce is $\Delta E = E_0 - E_1$ that is $mgh_0 - mgh_1$, that is $\Delta E = mg\left(h_0 - h_1\right)$.
 **Conversions:** The quantities are in SI units. The share is changed to percent by multiplying by one hundred.
 **Substitution:** a) The energies are $E_0 = 0.057 \cdot 9.81 \cdot 1.20\,\text{J} = 0.671\,\text{J}$, $E_1 = 0.431\,\text{J}$, $E_2 = 0.274\,\text{J}$, $E_3 = 0.179\,\text{J}$ and $E_4 = 0.112\,\text{J}$. The shares are $r_0 = 0.77 : 1.20 = 0.642$, $r_1 = 0.636$, $r_2 = 0.653$ and $r_3 = 0.625$. b) The sum of the shares is $2.556$, so the mean is $2.556 : 4 = 0.639 = 63.9\,\%$. c) $$\begin{aligned} &\Delta E \\ &= 0.057\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\ &\cdot (1.20 - 0.77)\,\text{m} \\ &= 0.240\,\text{J} \end{aligned}$$.
-**Answer:** b) In a bounce the ball keeps on average about $64\,\%$ of its mechanical energy, two significant figures like the heights. c) In the first bounce about $0.24\,\text{J}$ of mechanical energy turns into internal energy. Justification: the mechanical energy of the ball is not conserved in the bounces, because it decreases every time (the heights decrease: $1.20 \to 0.77 \to 0.49 \to 0.32 \to 0.20\,\text{m}$), but the total energy is conserved: in a bounce the interaction between the ball and the floor turns part of the mechanical energy into internal energy (warming) of the ball and the floor, and into sound.
+**Answer:** b) In a bounce the ball keeps on average about $64\,\%$ of its mechanical energy, two significant figures like the heights. c) In the first bounce about $0.24\,\text{J}$ of mechanical energy turns into internal energy. Justification: the mechanical energy of the ball is not conserved in the bounces, because it decreases every time (the heights decrease: $1.20 \to 0.77 \to 0.49$ $\to 0.32 \to 0.20\,\text{m}$), but the total energy is conserved: in a bounce the interaction between the ball and the floor turns part of the mechanical energy into internal energy (warming) of the ball and the floor, and into sound.
 **Reasonableness:** The shares $0.625$–$0.653$ are almost the same, so the ball loses about the same share in every bounce, which is believable for a tennis ball. After four bounces $0.20 : 1.20 \approx 17\,\%$ of the initial energy is left, and $0.639^4 \approx 0.167$ gives the same.
 
 ## fy4-8-L1-09
@@ -359,7 +359,7 @@ The injuries depend on the force and on how it is spread over the body and in ti
 A pedestrian is not protected by the structures of a car: according to the source, the probability of a pedestrian dying grows steeply when the collision speed is over $60\,\text{km/h}$.
 
 So the kinetic energy tells how much energy must be taken away, but not how it is taken away.
-**Reasonableness:** A quarter of a metre is of the same order as the give of a seat belt and the crumpling of the front of a car together, so the result is believable.
+**Reasonableness:** A quarter of a metre is of the same order as the give of a seat belt, so the result is believable.
 
 The force is $3000\,\text{kg} : 80\,\text{kg} = 37.5$ times the person's own weight, so the deceleration is $a = F : m_\text{p} = 368\,\text{m/s}^2$, about $37.5\,g$. The equations of motion give the same distance: $v^2 : (2a) = 0.262\,\text{m}$.
 

@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 6fa6daae410a1023
+CONTENT-HASH: 0db112225106a440
 
 ## Blocking
 
 ## Polish
-- content/fi/FY7/fy7-5/lesson.md:166 (rod figure, pics/fy7/fy7-5-rod.webp) — the aria-label calls the crosses evenly spaced, but the picture has unequal columns and none around the rod, although the field is uniform there too; the text and forces are right. — Space the crosses evenly across the whole region when the picture is next redrawn.
-- content/fi/FY7/fy7-5/inquiry.json:197 — the criterion says e·Δt is the same at every speed. At the optional 0.15 m/s the readout is −30.0 mV and a rounded 0.67 s, so the student gets −20.1 mV·s. — Add "to rounding accuracy" in the page's language.
+- assets/sims/fy7/fy7-5/sim.js:37, 48 — in "liikuta itse" the frame in which the coil crosses a field edge takes e from the side it ends on, so that one point differs from the slope of Φ (drag test: e = 0 while Φ rose 1,97 → 2,00 mWb; −41,8 mV where the mean slope gives −30 mV). It lasts one frame and never shows a voltage at constant flux. — Record e = −N(Φ_new − Φ_old) : dt, or leave it.
+- inquiry.json:104, `model` — "jännite lasketaan vauhdistasi": the coil follows the pointer with a short delay, and e comes from the coil's speed. — "jännite lasketaan käämin todellisesta vauhdista".
+- inquiry.json:103, `howto` — in "liikuta itse" the slider "Käämin vauhti" sets only the arrow-key speed. — Say so.
+- inquiry.json:94, ennuste-vauhti, third option — "jännite kasvaa arvosta −20,0 mV arvoon −40,0 mV": the signed value falls. — "jännitteen suuruus kasvaa".
+- inquiry.json:197, johtopaatos, criterion 3 — at 0,15 m/s the recorded values give −30,0 · 0,67 = −20,1 mV·s. — "likimain sama".
 
 ## Checked
-- Recomputed the pause boxes, worked example, retrieval, error-spotting, transfer, rod check, exit ticket and every listed mistake value with my own formulas: all agree with the text.
-- Ran the simulation on this language's preview page at 1280 px: v = 0.05, 0.10, 0.15, 0.20 m/s (N = 10) and N = 1, 5, 20 give e = −NBlv, Δt = l/v and 0 inside.
-- sim.js: overlap, flux, sign and phase times implement the stated model; the field tint is now one even colour. Assumptions (sharp edge, no current, no braking) are stated.
-- koe-1 isolates v and koe-2 isolates N; both record keys the simulation gives after a run.
-- Flux graph to scale: breakpoints 0.5/1.5/2.5/3.5 s, 2.0 mWb, ∓20 mV; e is minus N times the slope.
-- Rod figure: B into the page, v right, magnetic force on the electron down, electric force up, E down, lower end negative.
-- Flux figure: 5, 3 and 0 lines through the loop. Faraday figure: opposite deflections in and out, zero at rest.
-- Every choice task has exactly one correct option; each distractor is wrong and its feedback is right.
-- Conditions stated where used: Φ = BA, e = vBl, average versus instantaneous voltage. The exit ticket now uses the tangent slope. No self-induction; scope fits FY7.
+- Round 1 blocker resolved: mouse drag to x = 0,05 m, then held (B = 0,20 T, N = 10): Φ settles at 1,00 mWb and e falls to 0 together with it; no voltage over a flat Φ(t).
+- Frame by frame in the browser (four drags: in, inside, out, back), e equals −NΔΦ/Δt within 0,1 mV except in the edge-crossing frames.
+- ∫e dt against −NΔΦ in those drags: −10,4/−10,0; −9,7/−10,0; 19,3/20,0; −18,4/−20,0 mV·s; the rest is the edge frames.
+- Signs right in both directions and at both edges; e = 0 after release and wholly inside; speed limit 0,5 m/s holds.
+- Test expectation 40,0 mV is right: N B l v = 10 · 0,20 · 0,10 · 0,20 V; 38,6 mV was the old filter's lag. The tolerance (0,02) is unchanged, so the assertion is not loosened.
+- Constant-speed run and its results do not use the changed code; koe-1 and koe-2 still isolate v and N, and a locked control forces that run.
+- All lesson, inquiry and exit-ticket numbers recomputed with own formulas: they match.
+- Lesson text, options, model answers and conditions of Φ = BA and e = vBl: no error found; scope within FY7.

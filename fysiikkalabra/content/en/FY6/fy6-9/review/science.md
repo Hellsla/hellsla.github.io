@@ -1,21 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: bf932acb319f5fe7
+CONTENT-HASH: 3e95454442502a12
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:200 — the `kaavat` name "work done by an electric field" is attached to the battery's stored energy, $W = UQ$. It is the catalogue's name for the formula, so it can stay, but "energy converted by a voltage" would fit the battery better.
-- sim.js readout — in free play with $U_\text{ch} < E$ and $t > 0$, the readout shows a negative "From the charger $W_\text{ch}$" and $\eta = 0\,\%$. That is physically consistent (energy flows into the charger), but nothing explains it. One clause in the howto would: "a negative energy means the energy flows from the cell into the charger".
-- inquiry.json ennuste-2, the correct option's feedback — "and the charge level falls" cannot be seen in koe-2, because $t$ is locked at 0. It is true in the model (from 80 % at 3.6 V the level falls to 27 % in 4 h). Add "as time goes on", or leave it as is.
+- lesson.md:89 (Charge alone does not tell the energy): "$3.85\,\text{V} \cdot 5.0\,\text{Ah} \approx 19.3\,\text{Wh}$" gives three figures from a factor written with two. Fix: write "$5.00\,\text{Ah}$" (the marking is 5000 mAh).
+- assets/sims/fy6/fy6-9/sim.js:61: at $t = 0$ and while the cell discharges the readout says "Efficiency 0 %", although no charging energy has passed and the ratio is undefined. Fix: show a dash when W_ch is not positive. This is a shared simulation, so it is not tied to this figure change.
+- lesson.md, figure lataus: the white background of the moved label still cuts a small gap in the E curve near t = 0.5 h, and the label "charging current I" touches the lower curve at its first letter. Fix: move the E label about 10 units down and the I label about 10 units right.
 
 ## Checked
-- I recomputed every number in one script, integrating $dq/dt = (U_\text{ch} - 3.40 - 0.40q)/(R + R_\text{s})$ numerically, independently of the closed form. Koe-1 gives 2.2 / 1.47 / 0.99 / 0.66 A, $E$ 3.40 / 3.76 / 4.01 / 4.17 V and 0 / 45 / 76 / 96 %. Koe-2 gives −0.88 / −0.08 / 0.32 / 1.12 A. Koe-3 gives $t_\text{full}$ 2.01 / 1.37 / 0.87 h and $\eta$ 86 / 83 / 76 %, with 7.6 Wh stored each time. Hook: 10 % rises to 52 % in 0.5 h.
-- Full charge: 9.0 Wh in and 7.6 Wh stored; the losses split 1.12 Wh in $R$ and 0.28 Wh in $R_\text{s}$, so $\eta$ = 84 %. I measured the energy-flow image's band widths in pixels: they are proportional to the energies.
-- Figures: on the potential graph's vertical axis, 4.5, 3.62 and 3.40 V each sit within 1 px of their true heights. The capacity graph is to scale (0.50 A × 4 h). The current directions in the discharge/charge diagram are right.
-- Worked example: 2.0 A and 3.90 V. The solution is written symbolically first, the significant figures are justified, and the check from the charger side is a real check. Leaving out $E$ would give 16.8 A.
-- Find the error: 4.0 A against the student's 35 A; leaving out $R_\text{s}$ gives +14 %. Check 2: 6.0 A, mistakes 48 and 7.2 A. Transfer task: 1.68, mistakes 2.5, 2.40 and 1.75. All review options are right.
-- Battery energies: 19.25 Wh, 12 : 3.7 = 3.24, 37 against 45.6 Wh, 14 Wh, 222 Wh per cell. Exit ticket: 9000 C.
-- Every choice item has exactly one correct option, and each distractor's feedback is right and based on the model (constant $R_\text{s}$, a neutral battery).
-- sim.js implements the stated model: charging stops when full and the protection stops discharge when empty. simState gives every measured key, and each experiment locks every parameter except the varied one.
-- Limits are stated: linear $E(q)$, no diode, model values, and real CC/CV charging control described in the theory, the model box and the conclusion.
-- Scope fits FY6's batteries and charging circuit, and no exponential function is taught. Guardrails hold: internal energy transferred as heat, the efficiency wording, and a neutral battery. The hash is the same at start and end.
+- Read: the whole packet to its end (lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, guardrails) and the working-tree diff (the label of E in the figure lataus moved 40 units right).
+- Recomputed in one script with a numeric integration of the circuit, not the closed form: experiment 1 gives 2.2, 1.475, 0.989, 0.663 A and 3.40 to 4.17 V; charging time 1.62 h.
+- Experiment 2: -0.88, -0.08, 0.32, 1.12 A. Experiment 3: 2.01, 1.37, 0.87 h and 86, 83, 76 %.
+- Energy balance of the full charge: 9.0 = 7.6 + 1.12 + 0.28 Wh, efficiency 84 %; the drawn arrow widths have the same ratios.
+- Worked example 2.0 A and 3.90 V from both sides; without E 16.8 A.
+- Numeric tasks: error item 4.0 A (35 A wrong, 14 % without R_s), transfer 1.68 (mistakes 2.5, 2.4, 1.75), check 6.0 A (48, 7.2), exit ticket 9000 C.
+- Figure lataus: end points, axes and the U_ch - E arrow match the model; the moved label still names the E curve.
+- Potential graph drops 0.88, 0.22, 3.40 V; the current directions, polarities and symbols in both circuit figures are right.
+- One correct option in every choice item; feedback, model answers and criteria agree with the theory; each experiment varies one parameter and locks the rest.
+- Constant-voltage model, missing diode and the real constant-current phase are stated where they are used; scope FY6 kept.

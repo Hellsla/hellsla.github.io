@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 828149724ec250da
+CONTENT-HASH: 437cb0d05e63277c
 
 ## Blocking
 
 ## Polish
-- none
 
 ## Checked
-- fy7-16-open-exercises-L3-1280-2 (16-20 opening; the changed Kaava block of 16-... in L3 not fully visible, source read: four aligned rows).
-- No 360/390 px exercise capture in the packet (only stage-exercises-390, solutions collapsed); the 360/390/768 px layout checks are in the packet and ok. Judged at 1280 px.
+- Re-stamp: charger-points at 390 px after the title and receiver-label move; titles and labels clearly apart, nothing clipped.
+- Delta only: charger-points figure (fi) rendered in the task card at 390 px: enlarged labels readable, colon spacing fixed, nothing clipped. Moved receiver-coil label judged from c2-syklotroni-laturi.png: clear of the figure, leader line reads.
+- Task and solution text unchanged, not reread.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

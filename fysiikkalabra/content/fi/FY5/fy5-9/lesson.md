@@ -33,7 +33,7 @@ Kappaleella on tasapainoasemaan tullessaan jo nopeus, eikä nopeus katoa, vaikka
 ```
 
 ### Paikka ajan funktiona
-Kun harmonisen värähtelijän paikka piirretään ajan funktiona, saadaan siniaallon muotoinen käyrä. Luvun *Värähtelyn suureet: jaksonaika, taajuus ja amplitudi* käsitteet näkyvät siinä suoraan. Amplitudi $A$ on suurin poikkeama tasapainoasemasta. Jaksonaika $T$ on aika, jossa kappale tekee yhden kokonaisen edestakaisen värähdyksen ja palaa samaan kohtaan samaan suuntaan liikkuen, esimerkiksi kahden peräkkäisen huipun väli. Taajuus $f = \tfrac{1}{T}$ kertoo värähdysten määrän sekunnissa.
+Kun harmonisen värähtelijän paikka piirretään ajan funktiona, saadaan siniaallon muotoinen käyrä. Luvun *Värähtelyn suureet: jaksonaika, taajuus ja amplitudi* käsitteet näkyvät siinä suoraan. Amplitudi $A$ on suurin poikkeama tasapainoasemasta. Jaksonaika $T$ on aika, jossa kappale tekee yhden kokonaisen edestakaisen värähdyksen ja palaa samaan kohtaan samaan suuntaan liikkuen, esimerkiksi kahden peräkkäisen huipun väli. Taajuus $f = \tfrac{1}{T}$ kertoo värähdysten määrän sekunnissa. Kuvan käyrä alkaa ääriasennosta, koska kappale päästetään irti sivuun vedettynä hetkellä $t = 0$. Luvun *Värähtelyn suureet: jaksonaika, taajuus ja amplitudi* yhtälö $x = A\sin\left(\tfrac{2\pi t}{T}\right)$ kuvaa samaa liikettä, kun ajanotto aloitetaan tasapainoaseman ohituksesta: käyrä on sama, mutta neljännesjakson verran siirtynyt.
 
 <svg data-fig="xt" viewBox="0 0 600 350" role="img" aria-label="Kaavakuva: harmonisen värähtelyn paikka x ajan t funktiona on siniaallon muotoinen käyrä. Käyrä alkaa ääriasennosta x = A, käy ääriasennossa x = −A ja palaa ääriasentoon A. Amplitudi A on merkitty tasapainoasemasta x = 0 käyrän huippuun, ja jaksonaika T kahden peräkkäisen huipun väliin. Kuvaajassa on kaksi ja puoli jaksoa." style="max-width:100%;font-size:24px">
   <line x1="80" y1="310" x2="80" y2="191" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
@@ -71,7 +71,7 @@ Kun kappale värähtelee jousen varassa ja ainoa liikkeen suuntainen voima on jo
 ```kaavat
 harmonisen värähtelijän jaksonaika :: T = 2\pi\sqrt{\frac{m}{k}}
 ```
-missä $T$ on jaksonaika ($\text{s}$), $m$ värähtelevän kappaleen massa ($\text{kg}$) ja $k$ jousen jousivakio ($\text{N/m}$). Suurempi massa kiihtyy samasta voimasta hitaammin, joten jaksonaika kasvaa massan kasvaessa. Jäykempi jousi antaa suuremman voiman, joten jaksonaika lyhenee. Neliöjuuri tarkoittaa, että massa on nelinkertaistettava, jotta jaksonaika kaksinkertaistuu. Kaava pätee myös pystysuoraan riippuvaan jouseen: paino siirtää vain tasapainoasemaa, mutta poikkeama siitä noudattaa samaa lakia.
+missä $T$ on jaksonaika ($\text{s}$), $m$ värähtelevän kappaleen massa ($\text{kg}$) ja $k$ jousen jousivakio ($\text{N/m}$). Suurempi massa kiihtyy samasta voimasta hitaammin, joten jaksonaika kasvaa massan kasvaessa. Jäykempi jousi antaa suuremman voiman, joten jaksonaika lyhenee. Neliöjuuri tarkoittaa, että massa on nelinkertaistettava, jotta jaksonaika kaksinkertaistuu. Kaava pätee myös pystysuoraan riippuvaan jouseen. Tasapainossa jousi on venynyt matkan $x_0$, jolla jousivoima kumoaa painon: $kx_0 = mg$. Kun kappale on tästä matkan $x$ alempana, jousi vetää ylös voimalla $k(x_0 + x)$ ja paino alas voimalla $mg$, joten kokonaisvoima on $kx$ ylöspäin. Paino siirtää siis vain tasapainoasemaa, ja poikkeama siitä noudattaa samaa lakia.
 
 ```pysahdy
 Jousen jousivakio on $150\,\text{N/m}$ ja siihen kiinnitetyn kappaleen massa $0{,}90\,\text{kg}$. Mikä on värähtelyn jaksonaika?
@@ -79,7 +79,7 @@ Jousen jousivakio on $150\,\text{N/m}$ ja siihen kiinnitetyn kappaleen massa $0{
 Jaksonaika on $T = 2\pi\sqrt{\tfrac{m}{k}}$, joten $T = 2\pi\sqrt{\tfrac{0{,}90\,\text{kg}}{150\,\text{N/m}}} \approx 0{,}49\,\text{s}$.
 ```
 
-Kaavan voi perustella ympyräliikkeen avulla. Kun kappale kiertää tasaisesti ympyrää, jonka säde on $A$, sen varjo halkaisijan suuntaisella seinällä liikkuu edestakaisin. Varjon kiihtyvyys on normaalikiihtyvyyden $a_\text{n} = \tfrac{4\pi^2 A}{T^2}$ komponentti, ja se on $-\tfrac{4\pi^2}{T^2}x$ eli verrannollinen poikkeamaan. Jousen varassa Newtonin toisesta laista saadaan $a = -\tfrac{k}{m}x$. Kun kertoimet merkitään yhtä suuriksi, $\tfrac{4\pi^2}{T^2} = \tfrac{k}{m}$, ja tästä ratkeaa jaksonaika.
+Kaavan voi perustella ympyräliikkeen avulla. Kun kappale kiertää tasaisesti ympyrää, jonka säde on $A$, kierrosajalla $T$, sen ratanopeus on $v = \tfrac{2\pi A}{T}$ ja normaalikiihtyvyys $a_\text{n} = \tfrac{v^2}{A} = \tfrac{4\pi^2 A}{T^2}$ kohti keskipistettä (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*). Kappaleen varjo halkaisijan suuntaisella seinällä liikkuu edestakaisin kuten värähtelijä. Kun varjon poikkeama keskikohdasta on $x$, seinän suuntainen osa kiihtyvyydestä on osuus $\tfrac{x}{A}$ koko normaalikiihtyvyydestä ja osoittaa kohti keskikohtaa. Varjon kiihtyvyys on siis $a = -\tfrac{4\pi^2}{T^2}x$ eli verrannollinen poikkeamaan. Jousen varassa Newtonin toisesta laista saadaan $a = -\tfrac{k}{m}x$. Kun kertoimet merkitään yhtä suuriksi, $\tfrac{4\pi^2}{T^2} = \tfrac{k}{m}$, ja tästä ratkeaa jaksonaika.
 
 ### Matemaattinen heiluri
 Matemaattisessa heilurissa pistemäinen kappale riippuu kevyen langan varassa ja heilahtelee ilman ilmanvastusta. Ääriasennossa nopeus on nolla, ja langan jännitysvoima $\overline{S}$ kumoaa painon langan suuntaisen komponentin. Jännitysvoimasta käytetään tässä tunnusta $S$, koska $T$ on jaksonaika. Liikettä ohjaa painon radan suuntainen komponentti $G_\text{t} = mg\sin\alpha$, joka osoittaa kohti tasapainoasemaa.
@@ -109,7 +109,7 @@ Matemaattisessa heilurissa pistemäinen kappale riippuu kevyen langan varassa ja
   <foreignObject x="408.5" y="377.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$G_\text{t} = G \sin\alpha$</div></foreignObject>
 </svg>
 
-Pienillä kulmilla $\sin\alpha$ on likimain kulma radiaaneina, ja kaarenpituus tasapainoasemasta on $s = l\alpha$. Palauttava voima on silloin $\tfrac{mg}{l}s$ eli verrannollinen poikkeamaan, ja heiluri on harmoninen värähtelijä, jonka "jousivakiona" on $\tfrac{mg}{l}$. Kun se sijoitetaan jousen kaavaan, massa supistuu pois. Pienillä heilahduksilla matemaattisen heilurin jaksonaika on
+Pienillä kulmilla $\sin\alpha$ on likimain kulma radiaaneina (esimerkiksi $10^\circ = 0{,}1745\,\text{rad}$ ja $\sin 10^\circ = 0{,}1736$), ja kaarenpituus tasapainoasemasta on $s = l\alpha$. Palauttava voima on silloin $\tfrac{mg}{l}s$ eli verrannollinen poikkeamaan, ja heiluri on harmoninen värähtelijä, jonka "jousivakiona" on $\tfrac{mg}{l}$. Kun se sijoitetaan jousen kaavaan, massa supistuu pois. Pienillä heilahduksilla matemaattisen heilurin jaksonaika on
 ```kaavat
 matemaattisen heilurin jaksonaika :: T = 2\pi\sqrt{\frac{l}{g}}
 ```
@@ -236,7 +236,7 @@ Toinen virhe on luulla, että suurempi heilahdus kestää kauemmin. Harmonisella
 ## Vaimeneminen
 Todellisissa värähtelijöissä ilmanvastus ja kitka muuttavat osan mekaanisesta energiasta sisäenergiaksi. Silloin energia $E = \tfrac{1}{2}kA^2$ pienenee, ja amplitudi pienenee jakso jaksolta. Tätä sanotaan **vaimenemiseksi**. Kun vaimeneminen on pientä, jaksonaika pysyy lähes samana kuin ilman vaimenemista. Heilurin jaksonaika riippuu kuitenkin hieman amplitudista, joten tarkassa heilurikellossa amplitudin on pysyttävä vakiona. Siksi kellon paino tai jousi syöttää energiaa vaimenemisen tilalle, ja heilahdukset pidetään pieninä. Silloin amplitudi pysyy lähes samana, eikä kello edistä eikä jätätä. Auton iskunvaimentimet taas on tehty vaimentamaan värähtely nopeasti, jotta auto ei jää keinumaan jokaisen kuopan jälkeen.
 
-<svg data-fig="vaimeneva" viewBox="0 0 600 320" role="img" aria-label="Kaavakuva: vaimenevan värähtelyn paikka x ajan t funktiona. Käyrä heilahtelee tasapainoaseman molemmin puolin, ja sen huiput pienenevät tasaisesti. Katkoviivat huippujen kautta näyttävät, miten amplitudi pienenee. Peräkkäisten huippujen väli eli jaksonaika pysyy lähes samana." style="max-width:100%;font-size:24px">
+<svg data-fig="vaimeneva" viewBox="0 0 600 320" role="img" aria-label="Kaavakuva: vaimenevan värähtelyn paikka x ajan t funktiona. Käyrä heilahtelee tasapainoaseman molemmin puolin, ja sen huiput pienenevät jakso jaksolta, aluksi nopeammin ja sitten hitaammin. Katkoviivat huippujen kautta näyttävät, miten amplitudi pienenee. Peräkkäisten huippujen väli eli jaksonaika pysyy lähes samana." style="max-width:100%;font-size:24px">
   <line x1="80" y1="290" x2="80" y2="181" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <line x1="79" y1="181" x2="484" y2="181" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M496,181 L483,187 L483,175 Z" fill="#1f2933" stroke-linejoin="round"/>

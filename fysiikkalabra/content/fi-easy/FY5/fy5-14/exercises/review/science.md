@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 089bb944e1a97cda
+CONTENT-HASH: ead44b3d5141e891
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json:202 (L1-11) — the feedback calls 0,17 m "muutama kymmenen senttimetriä", but it is under two tens — "noin 17 cm".
+- solutions.md (L2-09) — the difference 1,44 cm keeps three figures although the subtraction of three-figure wavelengths supports about 1,4 cm; the reason given concerns the wavelengths — say why the third figure is shown.
 
 ## Checked
-- Delta only: exercises.json captions (provenance badge removed, data unchanged), L2-07 text, new L2-09; solutions.md Kaava steps; answers.py L2-09.
-- Kaava rows: the source files hold `aligned` blocks (the diff shows them flattened). Every row is correct: each Doppler derivation starts from f = v/λ, λ = (v ± v_L)T_0 or v_rel = v + v_H, and L3-04 from f_1, then f. They give the same final formula as before, so no answer changes.
-- L1-04 reasonableness: (415 − 397)/415 = 4,34 % → 4,3 %, a correct fix. L2-02 "3,70 or 3,7" is right for the box.
-- L2-07: the student's formula is now f = f_0(v + v_H)/v, the chapter's moving-listener formula with v_H. It is unambiguous: the student put the car's 30,0 m/s in the listener's slot (500·370/340 = 544,1 → 544 Hz, as the task says). The solution says what the error is (a moving-listener formula used for a moving source) and finds 500·340/310 = 548,4 Hz with v_L. This matches the chapter's notation.
-- L2-09 recomputed: λ = v/f gives 343/432 = 0,79398 m → 0,794 m (the box, tolerance 2 %) and 343/440 = 0,77955 m → 0,780 m. Δλ = 1,44 cm. Δf/440 = 1,82 % and λ ratio 1,85 %. The beat frequency is 8 Hz. 8/25 = 0,32 of a semitone; a log check gives 31,8 cents out of 101 cents, so "noin kolmannes" holds. Light/sound frequency ratio about 1,3·10^12 ("noin 10^12-kertainen") is right. answers.py lines agree.
-- L2-09 physics: sound speed does not depend on frequency; the frequency stays and λ shifts with temperature; the hertz is a man-made unit, so 432 is no property of nature; sound is a mechanical wave and light an electromagnetic one. All correct and within FY5's sound and wave contents. The design in d) (random groups, blinding, a measure chosen beforehand, enough subjects, peer review, replication) is sound.
-- L2-09 source: I fetched the Yle article (25.1.2020). Every claim the solution gives it is in the article: a trained ear tells apart a 2 Hz change; 415 Hz is almost exactly a semitone lower; 390–460 Hz is the usual historical range; the calming and healing claims; Prince's linked site, the colour spectrum and the chakras; 103+107+109+113 and 864/86 400; the Nazi theory; "no scientific grounds". No measured data is invented.
-- Hash 089bb944e1a97cda (`--lang fi-easy`) at the start and at the end.
+- Full review: exercises.json, solutions.md, answers.py and figure code read; parts identical to the English packet were read there.
+- All 18 numeric answers recomputed in a script with my own formulas: every one within its tolerance.
+- L2-08, whose solution differs from the Finnish one in form: beat period 0,25 s, 4 Hz, wax lowers the frequency and the beats speed up, so 519 Hz; right.
+- Doppler: moving source and moving listener kept apart, signs right, still air stated.
+- L3-04: two shifts, 0,475 m/s; L3-05: v = 2Lf₁ = 255 m/s.
+- The spectrum and beat figures were viewed in the English captures and judged from their code here: values match the tasks.
+- Choice tasks: one correct option, distractor feedback right.
+- Answers, tolerances, mistake values and option order equal the Finnish set in a script comparison.
+- Hash the same at the start and the end.

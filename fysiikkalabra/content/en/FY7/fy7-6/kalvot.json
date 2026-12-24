@@ -1,0 +1,151 @@
+{
+  "id": "fy7-6",
+  "title": "Lenz's law and eddy currents",
+  "calc": {"coil_e": "400*0.60e-3/0.030"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 6", "fig": "kalvo/title",
+     "keys": ["**Lenz's law**: the induced current opposes the change", "**Eddy currents** in a piece of metal", "Energy and power $P = Fv$"],
+     "notes": "Reveal the velocity. Ask: what happens in the ring as the magnet approaches? Do not give the answer yet."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Which gets through the copper tube first?", "box": "Predict",
+     "left": [
+       {"p": "A magnet and a **non-magnetised steel object** of the same size and weight are dropped at the same time.", "f": false},
+       {"p": "**A** the magnet first", "f": false},
+       {"p": "**B** both at the same time", "f": false},
+       {"p": "**C** the steel object first", "f": false},
+       {"p": "**D** the magnet sticks to the copper and does not fall", "f": false},
+       {"p": "**Correct: C.** Only the moving magnet changes the flux through the tube, so only it is braked."}
+     ],
+     "right": [{"fig": "kalvo/two-bodies", "f": false}],
+     "notes": "Everyone chooses and gives a reason before the reveal. Copper is not a ferromagnetic material."},
+
+    {"type": "kokeile", "id": "pudotus", "title": "A magnet and a steel object in a copper tube", "poster": "kalvo/two-bodies",
+     "notes": "First drop the magnet, then choose Object: non-magnetised steel object. Look at the energy bars."},
+
+    {"type": "muistiinpano", "id": "lenz", "title": "Lenz's law", "pen": true, "cols": "c46",
+     "left": [
+       {"p": "The direction of the **induced current** is such that its own magnetic field **opposes the change** that induces the current.", "f": false},
+       {"p": "N pole approaches: the flux through the ring **increases**.", "f": "i"},
+       {"p": "The side of the ring facing the magnet is an **N pole**.", "f": "i"},
+       {"p": "The ring **repels** the magnet.", "f": "F"}
+     ],
+     "right": [{"fig": "kalvo/ring-near", "f": false}]},
+
+    {"type": "tilanne", "id": "loittonee", "title": "The magnet is pulled away",
+     "left": [{"fig": "kalvo/ring-away", "f": false}],
+     "right": [
+       {"p": "Which way does the current circulate now?", "f": false},
+       {"p": "The flux **decreases**, so the current circulates the other way.", "f": "i"},
+       {"p": "The side facing the magnet is an **S pole**.", "f": "i"},
+       {"p": "The ring **attracts** the magnet back.", "f": "F"}
+     ],
+     "notes": "Lenz's law opposes the change in the field, not the field: here $\\overline{B}_\\text{ind}$ is in the same direction as the field of the magnet."},
+
+    {"type": "pohdi", "id": "energia-pohdi", "title": "Why couldn't the current help the change?",
+     "left": [
+       {"p": "Suppose the ring **pulled** an approaching magnet towards itself. What would follow?", "f": false},
+       {"p": "The magnet would accelerate, the flux would change faster and the pull would grow."},
+       {"p": "Energy would come from nothing: a **perpetual motion machine**."},
+       {"p": "So work is done in moving the magnet; it turns into electrical energy and finally into **internal energy** of the conductor."}
+     ],
+     "right": [{"fig": "kalvo/what-if", "f": false}]},
+
+    {"type": "muistiinpano", "id": "kolme-vaihetta", "title": "The direction of the current in three steps", "pen": true, "cols": "c46",
+     "left": [
+       {"p": "**1. Flux:** the flux into the page **increases**, because the area of the loop grows.", "f": false},
+       {"p": "**2. Field:** $\\overline{B}_\\text{ind}$ opposes the growth: **out of the page**.", "f": "k"},
+       {"p": "**3. Current:** right-hand rule: **anticlockwise**, upwards in the rod.", "f": "s"},
+       {"p": "The force on the rod points left, against the motion.", "f": "s"}
+     ],
+     "right": [{"fig": "kalvo/rod", "f": false}],
+     "notes": "If the flux decreased, the field of the induced current would point in the same direction as the original field."},
+
+    {"type": "muistiinpano", "id": "pyorrevirta", "title": "Eddy currents", "pen": true,
+     "left": [
+       {"p": "A changing flux produces closed current loops, **eddy currents**, in solid metal.", "f": false},
+       {"p": "**Below** the magnet the flux increases: the eddy current **repels** the magnet.", "f": "b"},
+       {"p": "**Above** it the flux decreases: the eddy current **attracts** it.", "f": "a"},
+       {"p": "Both brake. When $F_\\text{j} = G$, the speed is **constant**.", "f": "F"},
+       {"p": "The greater the speed, the greater the braking force.", "f": "F"}
+     ],
+     "right": [{"fig": "kalvo/tube", "f": false}]},
+
+    {"type": "kokeile", "id": "putket", "title": "Plastic, aluminium, copper and slit tube", "poster": "kalvo/two-bodies",
+     "notes": "Ask for a prediction before the slit tube: the slit cuts the currents circulating around the tube, but smaller eddy currents remain. Aluminium conducts worse than copper."},
+
+    {"type": "muistiinpano", "id": "energia", "title": "Where does the energy go?", "pen": true,
+     "left": [
+       {"p": "Potential energy turns into kinetic energy and internal energy of the tube (air resistance ignored):", "f": false},
+       {"math": "mgh = \\tfrac{1}{2} m v^2 + Q", "f": "q"},
+       {"math": "Q = mgh - \\tfrac{1}{2} m v^2", "main": true, "f": "q"},
+       {"p": "At constant speed $F = mg$, and the braking power is", "f": "p"},
+       {"math": "P = F v", "main": true, "f": "p"},
+       {"p": "$Q$ increase in internal energy ($\\text{J}$)", "f": "p"},
+       {"p": "$F$ force ($\\text{N}$), $v$ speed ($\\text{m/s}$)", "f": "p"}
+     ],
+     "right": [{"fig": "fy7-6/energy", "f": false}],
+     "notes": "Data for the graph: mass of the magnet $20\\,\\text{g}$, length of the tube $1.00\\,\\text{m}$."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "A magnet in a copper tube", "box": "Example 1", "pen": false, "cols": "c64",
+     "left": [
+       {"p": "A $25\\,\\text{g}$ magnet falls through a $1.20\\,\\text{m}$ copper tube in $8.0\\,\\text{s}$, at a steady speed almost all the way.", "f": false},
+       {"p": "**a)** What is the speed of the magnet?", "f": false},
+       {"p": "**b)** By how much does the internal energy of the tube increase?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/drop", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Solution: a magnet in a copper tube", "box": "Solution 1", "pen": true, "cols": "c64",
+     "left": [
+       {"p": "$m = 0.025\\,\\text{kg}$. Air resistance is negligible.", "f": false},
+       {"h": "a) Constant speed"},
+       {"math": "v = \\frac{h}{t} = \\frac{1.20\\,\\text{m}}{8.0\\,\\text{s}} = {n:ex-v:2}\\,\\text{m/s}"},
+       {"h": "b) Energy is conserved"},
+       {"math": "mgh = \\tfrac{1}{2} m v^2 + Q \\;\\Rightarrow\\; Q = m\\left(gh - \\tfrac{1}{2} v^2\\right)", "main": true},
+       {"math": "\\begin{aligned} Q &= 0.025\\,\\text{kg} \\cdot \\left(9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 1.20\\,\\text{m} - \\tfrac{1}{2} (0.15\\,\\tfrac{\\text{m}}{\\text{s}})^2\\right) \\\\ &\\approx {n:ex-Q:2}\\,\\text{J} \\end{aligned}"},
+       {"answer": "$v = {n:ex-v:2}\\,\\text{m/s}$ and $Q \\approx {n:ex-Q:2}\\,\\text{J}$"}
+     ],
+     "right": [{"fig": "kalvo/drop", "f": false}],
+     "notes": "Reasonableness: only about $0.1\\,\\%$ remains as kinetic energy, so almost all of it heats the tube. Two significant figures, as in the mass and time."},
+
+    {"type": "esimerkki", "id": "esim2", "title": "A magnet is pushed into a coil", "box": "Example 2", "pen": false, "cols": "c64",
+     "left": [
+       {"p": "A coil closed by a resistor has $400$ turns. The N pole of a magnet is pushed in, and the flux through one turn grows steadily by $0.60\\,\\text{mWb}$ in $0.030\\,\\text{s}$.", "f": false},
+       {"p": "**a)** How large is the induced voltage?", "f": false},
+       {"p": "**b)** Which pole appears at the end of the coil facing the magnet? Does the coil repel or attract the magnet?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/coil", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Solution: magnet and coil", "box": "Solution 2", "pen": false, "cols": "c64",
+     "left": [
+       {"p": "$\\Delta\\Phi = 0.60\\,\\text{mWb} = 0.00060\\,\\text{Wb}$", "f": false},
+       {"h": "a) Law of induction, magnitude without the minus sign"},
+       {"math": "e = N \\frac{\\Delta\\Phi}{\\Delta t}", "main": true},
+       {"math": "e = 400 \\cdot \\frac{0.00060\\,\\text{Wb}}{0.030\\,\\text{s}} = {n:coil_e:2}\\,\\text{V}"},
+       {"h": "b) Lenz's law", "f": "p"},
+       {"p": "The flux increases, so the field of the induced current opposes the increase: an **N pole** appears at that end, and the coil **repels** the magnet.", "f": "p"},
+       {"answer": "$e = {n:coil_e:2}\\,\\text{V}$; N pole, the coil repels"}
+     ],
+     "right": [{"fig": "kalvo/coil-ans", "f": false}],
+     "notes": "Reasonableness: $0.020\\,\\text{V}$ is induced in one turn, and the voltages of the $400$ turns add up."},
+
+    {"type": "tilanne", "id": "sovellukset", "title": "Eddy currents put to use",
+     "left": [
+       {"img": "pics/fy7/eddy-current-brake.webp", "alt": "Eddy-current brake of a train: a metal disc on an axle and a brake unit beside it.", "f": false},
+       {"p": "**Eddy-current brake:** no brake pads to wear out. At low speed the braking weakens.", "f": false}
+     ],
+     "right": [
+       {"img": "pics/fy7/induction-hob.webp", "alt": "An induction hob and a steel pan.", "f": false},
+       {"p": "**Induction hob:** eddy currents heat the base of the pan. Glass does not conduct electricity.", "f": false}
+     ],
+     "notes": "Also the metal detector: the field of the eddy currents in metal is detected in the coil of the detector."},
+
+    {"type": "pohdi", "id": "sydan", "title": "Why is a transformer core made of thin plates?",
+     "left": [
+       {"p": "In the iron core of a transformer the magnetic field varies continuously.", "f": false},
+       {"p": "In a solid core **large eddy currents** would circulate and heat it.", "f": "a"},
+       {"p": "In insulated laminations the currents stay **small**, so less energy is wasted.", "f": "b"}
+     ],
+     "right": [{"fig": "kalvo/core", "crop": "34 2 548 336", "f": false}],
+     "notes": "The current direction in the figure is at a moment when the field into the page is increasing."}
+  ]
+}

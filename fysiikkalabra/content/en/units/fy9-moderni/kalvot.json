@@ -1,0 +1,368 @@
+{
+ "title": "Quantum phenomena, the nucleus and radiation",
+ "calc": {
+  "A15": "500*0.5**(15/6.0)",
+  "lam5": "0.693147/(6.0*3600)*100000",
+  "N13": "500*6.0*3600/0.693147/10000000"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY9 · revision",
+   "fig": "fy9-moderni/hero",
+   "keys": [
+    "Energy is quantised",
+    "Half-life and the decay law",
+    "Radiation dose and protection"
+   ],
+   "notes": "Revision lesson: prediction, summary, recognising the method, common mistakes, one worked example and discussion."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "What releases electrons from a zinc plate?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Red light does not release a single electron from a zinc plate. What helps?",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "text": "More red light"
+      },
+      {
+       "text": "Longer exposure"
+      },
+      {
+       "text": "Dim UV light",
+       "right": true
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C.** One photon gives its energy to one electron, and the photon energy $hf$ is set by the frequency. For this UV, $hf > W$ (zinc: $W \\approx 4.3\\,\\text{eV}$, so $\\lambda < 290\\,\\text{nm}$)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/zinc",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "fotonit",
+   "title": "Photon and atom",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "E = hf = \\frac{hc}{\\lambda}",
+     "main": true,
+     "f": false
+    },
+    {
+     "math": "hf = W + E_\\text{k,max}"
+    },
+    {
+     "math": "hf = E_\\text{u} - E_\\text{l}"
+    },
+    {
+     "p": "$1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$"
+    }, {"p": "$hc \\approx 1240\\,\\text{eV}\\,\\text{nm}$"}
+   ],
+   "right": [
+    {
+     "fig": "kalvo/levels",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ydin",
+   "title": "Decay and nuclear energy",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "N = N_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}",
+     "main": true,
+     "f": false
+    },
+    {
+     "math": "A = \\lambda N, \\quad \\lambda = \\frac{\\ln 2}{T_{1/2}}"
+    },
+    {
+     "math": "E = \\Delta m\\,c^2"
+    },
+    {
+     "p": "In a decay equation the mass number and the charge number are conserved."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/decay",
+     "f": false
+    }
+   ]
+  },
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Chance and half-life", "sim": "fy8-9", "poster": "fy9-moderni/hero", "notes": "The dashed line predicts 100 nuclei at 40 s. Guess whether exactly 100 will be left. Compare a small and a large number of nuclei and repeat the draw."},
+  {
+   "type": "teoria",
+   "id": "sateily",
+   "title": "Radiation and dose",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "D = \\frac{E}{m}, \\quad H = w_\\text{R} D",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "$w_\\text{R}$: alpha $20$, beta and gamma $1$."
+    },
+    {
+     "math": "I = I_0 e^{-\\mu x}"
+    }, {"p": "The attenuation law applies to gamma rays and X-rays."},
+    {
+     "p": "Protection against radiation uses **time**, **distance** and **shielding**."
+    }, {"symbols": [["$\\dot{H}$", "dose rate $(\\text{Sv/h})$"]]}
+   ],
+   "right": [
+    {
+     "fig": "kalvo/distance-theory",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "tunnista",
+   "title": "How do I recognise what I need?",
+   "left": [
+    {
+     "fig": "kalvo/tunnista",
+     "f": false
+    }
+   ],
+   "notes": "Ask first: what does one particle do? Only then count how many there are."
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-taso",
+   "title": "Mistake 1: is the photon's energy $1.51\\,\\text{eV}$?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "“A hydrogen atom moves from level $3$ to level $2$, so the photon energy is $1.51\\,\\text{eV}$.” What is wrong?",
+     "f": false
+    },
+    {
+     "p": "The photon energy is the **difference** of the levels:"
+    },
+    {
+     "math": "hf = E_3 - E_2 = 1.89\\,\\text{eV}",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/levels",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-puoli",
+   "title": "Mistake 2: how many nuclei are left?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A sample has $16$ nuclei. How many are left on average after two half-lives?",
+     "f": false
+    },
+    {
+     "p": "**Four.** First $16 \\to 8$, then $8 \\to 4$."
+    },
+    {
+     "p": "Each half-life halves **what is left**. The decay law describes a large number of nuclei."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/nuclei",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-etaisyys",
+   "title": "Mistake 3: double the distance",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The distance to a point source is doubled. What happens to the dose rate?",
+     "f": false
+    },
+    {
+     "p": "It falls to **a quarter**, because the radiation spreads over a sphere with four times the surface area."
+    },
+    {
+     "math": "\\dot{H}_2 = \\dot{H}_1 \\left(\\frac{r_1}{r_2}\\right)^2",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/distance",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "A tracer in a hospital",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The activity of a technetium-99m sample is initially $500\\,\\text{MBq}$, and its half-life is $6.0\\,\\text{h}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is the activity after $15\\,\\text{h}$?",
+     "f": false
+    },
+    {
+     "p": "**b)** How many technetium-99m nuclei does the sample contain initially?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tc",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "pen": true,
+   "title": "Solution: a tracer in a hospital",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Each half-life halves the activity"
+    },
+    {
+     "math": "A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}} = 500\\,\\text{MBq} \\cdot \\left(\\tfrac{1}{2}\\right)^{15\\,\\text{h}/6.0\\,\\text{h}}"
+    },
+    {
+     "math": "A \\approx {n:A15:2}\\,\\text{MBq}"
+    },
+    {
+     "h": "b) Activity and number of nuclei: $A = \\lambda N$"
+    },
+    {
+     "math": "\\lambda = \\frac{\\ln 2}{T_{1/2}} = \\frac{\\ln 2}{21\\,600\\,\\text{s}} \\approx {n:lam5:3} \\cdot 10^{-5}\\,\\tfrac{1}{\\text{s}}"
+    },
+    {
+     "math": "N = \\frac{A_0}{\\lambda} = \\frac{5.00 \\cdot 10^{8}\\,\\text{Bq}}{{n:lam5:3} \\cdot 10^{-5}\\,\\tfrac{1}{\\text{s}}} \\approx {n:N13:2} \\cdot 10^{13}"
+    },
+    {
+     "answer": "$A \\approx {n:A15:2}\\,\\text{MBq}$ and $N \\approx {n:N13:2} \\cdot 10^{13}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tc-solved",
+     "f": false
+    }
+   ],
+   "notes": "Check: 15 h is 2.5 half-lives, so the activity is between 1/4 (125 MBq) and 1/8 (62.5 MBq)."
+  },
+  {
+   "type": "pohdi",
+   "id": "kasvivalo",
+   "title": "Why does a grow light not damage DNA?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Grow lights have a power of kilowatts, a dental X-ray much less. Which can ionise, and why?",
+     "f": false
+    },
+    {
+     "p": "**The X-ray.** More power only brings more of the same photons, and no red photon can release an electron from a molecule.",
+     "f": "x"
+    },
+    {
+     "p": "One X-ray photon carries more than $30\\,000$ times the energy.",
+     "f": "x"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/scale",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "sidos",
+   "title": "Why do both fission and fusion release energy?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A power plant splits uranium, the Sun joins hydrogen. How can both release energy?",
+     "f": false
+    },
+    {
+     "p": "In both, the **binding energy per nucleon** of the products is larger.",
+     "f": "x"
+    },
+    {
+     "p": "The mass of the products is then smaller: $E = \\Delta m\\,c^2$.",
+     "f": "x"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/binding",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "kooste",
+   "title": "Summary",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "**Photon:** the frequency sets the energy, $E = hf$.",
+      "**Transition:** the photon energy is the difference of the levels.",
+      "**A half-life** halves what is left.",
+      "**Nuclear reaction:** $E = \\Delta m\\,c^2$.",
+      "**Dose:** $D = \\frac{E}{m}$, $H = w_\\text{R}D$."
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/decay",
+     "f": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d0976b1c11125357
+CONTENT-HASH: 0101d242d28ab587
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json fy1-6-L1-09 — "Kuinka monen sekunnin kuluttua" does not say from when — add "pudotuksen alkamisesta".
+- none
 
 ## Checked
-- Delta: fi-easy-fy1-6-L1-10-390.png and -1280.png: the new order-of-magnitude rule reads correctly, $3$ in LaTeX, clean wrapping, no clipping.
+- Delta: built page at 390 px, tasks 6-6 (four option figures) and 6-18 with solutions open. New wording is clear, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

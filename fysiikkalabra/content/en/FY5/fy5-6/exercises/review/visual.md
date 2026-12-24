@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 98a3c515ae84860f
-SCOPE: delta added-exercise from 45fdfdfb9c1b9d20 base 16be6589b711
+CONTENT-HASH: 18cc95f4d7bc04bb
+
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy5-6-L1-12 — the second chain uses $g$ for the field strength then $F = mg$; fine, but the estimate line "7·6·7 : 16" is dense; consider a short aligned chain.
+- none
 
 ## Checked
-- Opened fy5-6 open-exercises-1280-12 and -13 (6-12 task, feedback, full solution). Chains aligned, first row starts with the quantity, all numbers with LaTeX units, no overflow.
+- Delta: voima-maa-astronautti (L2-04), English, standalone captures at 360 and 1280 px: label F ≈ 650 N without overline; translated labels (astronaut, radial direction, centre of the Earth) clear and unclipped.
+- Air-resistance sentence and figure descriptions read in the diff.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

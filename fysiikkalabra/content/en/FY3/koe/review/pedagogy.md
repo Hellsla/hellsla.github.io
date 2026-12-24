@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 55b5a0bfd2d16188
+CONTENT-HASH: 169f3276347faca7
 
 ## Blocking
-None.
+None. The previous item (fy3-k6 e) is fixed: the impossible temperature-symmetry suggestion is gone from the conclusion criterion and the model answer, replaced by better insulation of the container. A thicker or better-insulated polystyrene container, like a lid or drying the ice, is a workable improvement that reduces the heat leak from the room.
 
 ## Polish
-- fy3-k3 text: "a lightly moving piston" reads oddly; "a freely moving, light piston" or "a frictionless piston" is clearer (friction is negligible is stated anyway).
-- fy3-k5a: "when water at $115$ degrees starts to flow" would read better as "$115\,{}^\circ\text{C}$ water".
-- fy3-k1 (a): "A measuring device" could be "An instrument" (minor).
-- Answer names "pumppu" and "oljy" (k7e) stay Finnish; they are internal keys identical to the Finnish original, so harmless. The solution headings "Yleisiä virheitä" and "Hyväksytään myös" are also kept on purpose because practice.py requires them.
+- tasks.json and solutions.md fy3-k7 e: "even in the worst case" overclaims. At a 35 % plant the pump emits about 324 kg, more than the oil boiler's 296 kg; say "with these figures".
+- tasks.json fy3-k5 c: rho g h and p1 - rho g h both round to 325 kPa, so the answer box accepts a student who stops at the hydrostatic pressure; h = 30,0 m would avoid it.
+- tasks.json fy3-k6 d: tolerance 0.09 accepts the data-book 333 kJ/kg printed in part e; 0.05 would not.
+- solutions.md fy3-k6 e: the conclusion and improvements sit inside the third error-source bullet; give them their own paragraph.
+- tasks.json fy3-k3: "the total mass of the piston and the mass" and "a lightly moving piston": use "a weight" and "a light, freely moving piston".
 
 ## Checked
-- The English tasks.json has the same structure as the Finnish original: 7 tasks, choose 2 of 4 in part 2 and 1 of 2 in part 3, 70 p, the same points, tags, links and skills. Every numeric token matches the original except the decimal comma, which is now a point. A regex flag on k7e was a false alarm.
-- Choice answer indices and the distractors with their misconceptions are unchanged. The k1 options keep the same order as the Finnish.
-- I recomputed the key answers: weight 4.05 N, p = 130.4 kPa, n = 0.0535 mol, ΔU = 66 J, uncertainty of efficiency 45.6–50.1 %, absolute zero −282 °C for the shifted ruler, 284 and 296 kg CO2, saving 748 kWh and 112 €, payback about 80 years. All are consistent with the stated answers.
-- The four figure descriptions in figures.json are translated faithfully, give the data and do not reveal the answers. Solutions mirror the Finnish (508 lines each).
-- No Finnish leakage in the exam text. The wording of the criteria is observable and the same as the original.
-- Delta check (task 88.4b, fy3-k5 d): the diff against the base branch shows only three changes: Substitution 51.8 m, Answer 'at most about 51 m', rubric units_precision 'h ≈ 51.8 m, at most about 51 m', all with LaTeX units. h = 481000/(947·9.81) = 51.78 m; at 52 m the pressure is 167 kPa < 169 kPa, so rounding down is right. The Reasonableness line (35 m + about 17 m, 156 kPa gives 16.8 m) is still compatible. No other mention contradicts it. practice.py check FY3/koe is OK.
+- Read in full in this language: every text field of tasks.json (through a flattened dump: intro, sections, ten choice items, k2-k7 with rubrics) and all of solutions.md (with SVG drawing code reduced to the descriptions and labels).
+- git diff against HEAD for tasks.json and solutions.md: only the k6 e improvement wording changed.
+- Osa 1 distractors are real errors; Osa 2 and Osa 3 rise in demand, give the needed data and end in interpretation or evaluation; workload fits 120 minutes.
+- Not read: answers.py and figures.py source (packet shows answers.py output only). No captures or rendered page opened.

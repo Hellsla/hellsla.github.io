@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 828149724ec250da
+CONTENT-HASH: 437cb0d05e63277c
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md (L3, induction hob $f_\text{C}$) — "$\sim \dfrac{f^2}{R}$" means "is proportional to" (carried). — Use $\propto$ or the word "verrannollinen".
+None.
 
 ## Checked
-- Round-1 finding fixed: L3-01 now ends with "$\text{vahvistimien määrä} = k - 1$". No $N$ clashes with the coil's number of turns.
-- dB chains start from $A = 10\,\text{dB}\cdot\lg(P_0/P)$ and $A = aL$, solve for $L = A/a$ or $P = P_0\cdot 10^{-A/(10\,\text{dB})}$, and invert the logarithm correctly.
-- Splice task: $L = (A - 4\cdot 0{,}50\,\text{dB})/a$ and $t = L/v = nL/c$, with $v = c/n$ now shown.
-- Half-length: $a = A_{1/2}/L_{1/2} = 10\,\text{dB}\cdot\lg 2/L_{1/2}$.
-- L1-05: $\eta Pt = cm\Delta T$ gives $t = cm\Delta T/(\eta P)$; no change of state.
-- L3-02/L3-04: $\Phi_0 = B_0\pi r^2$, $e_0 = 2\pi f\Phi_0$ and $P = e_0^2/(2R)$; equal powers give $f_\text{C} = f\sqrt{R_\text{C}/R_\text{A}}$.
-- Charger task: $\Phi_0 = e_0/(N\cdot 2\pi f)$ comes from $e_0 = N\cdot 2\pi f\Phi_0$; the interpolation is unchanged. L2-09: the ratio holds at fixed $N$ and $f$.
-- Earlier recomputation stands, since no number or answer changed: 150 km, 5,24 min, 10, 1596 W, 42,4 kHz, 2,8 V.
-- Hash identical at start and end.
+- As the orchestrator limited it, this round judged the change (labels of the charger-points figure) and the text diff since the last carried version. The packet was a full one; the unchanged tasks rest on the previous PASS.
+- Figure: only label size and position changed. The panels still say z = 3 mm and z = 6 mm, transmitter coil in the pad and receiver coil in the phone; the leader lines end at the right coils. Field lines, line counts (6 and 4 on each side) and current symbols are unchanged.
+- L2-09: 4.2 V * 4/6 = 2.8 V; the simulation values are now given with their setting (equal coils of radius 20 mm).
+- L3-05: power is proportional to f squared over R at a fixed flux amplitude, now written with the right sign. Decibel solution: 20 dB leaves a tenth of a tenth, 1.0 %.
+- L2-04 feedback: 6.75 Wh is the difference for one day, 2.46 kWh for a year.
+- Follow-up delta: the receiver coil label of the charger-points figure moved clear of its leader line. The line still ends at the receiver coil; nothing else in the figure changed.
+- Second follow-up delta (read from the figure code): the two panel titles of the charger-points figure moved up and the receiver coil label slightly down. Each title stays over its own panel with the same distance, 3 mm and 6 mm; coils, field lines and leader lines are unchanged.

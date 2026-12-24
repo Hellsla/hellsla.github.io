@@ -18,9 +18,9 @@ BOX, BOX_EDGE = SAND_LIGHT, "#a97a35"
 
 
 def hero():
-    """The chapter's opening illustration: a sled pulled by a rope slanting up leaves a shallower track than an identical sled standing still."""
-    f = H.hero("fy45-hero", "Kuvitus: talvinen piha. Vasemmalla pulkka seisoo paikallaan ja on painunut syvälle lumeen. Oikealla lapsi vetää "
-               "samanlaista pulkkaa narusta vinosti ylöspäin, ja sen jättämä jälki lumessa on matalampi.")
+    """The chapter's opening illustration: a sled pulled by a rope slanting up beside an identical sled standing still."""
+    f = H.hero("fy45-hero", "Kuvitus: talvinen piha. Vasemmalla pulkka seisoo paikallaan lumessa. Oikealla "
+               "lapsi vetää samanlaista pulkkaa narusta vinosti ylöspäin.")
     H.sky(f, "fy45h", 330, ICE, GLASS)
     H.sun(f, "fy45h", 1040, 90, 40, rays=False)
     H.hills(f, "fy45h", 230, [WHITE, GLASS], amp=36, seed=4)

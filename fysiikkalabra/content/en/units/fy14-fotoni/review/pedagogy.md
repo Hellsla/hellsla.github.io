@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: aaca09d118128686
+CONTENT-HASH: 3678aed3d15c3270
 
 ## Blocking
 None.
 
 ## Polish
-- The sentence starter "Classical physics predicted ..., but we saw ..." does not fit the electron-beam station, which the text now rightly calls classical. Add a second starter, for example "Classical physics explains ... because ...".
-- The earlier Polish items on the station table and lesson map were not re-checked in this delta.
+- (carried over) the sentence starter "Classical physics predicted …, but we saw …" does not fit the electron-beam station.
 
 ## Checked
-- Delta review (git diff f811d9ee HEAD of this unit only; earlier parts not re-judged).
-- The key idea, the group task, its model answer and teacher.md now agree: most stations go beyond classical physics, and the electron beam shows classical motion that gives e/m. A student can tell the two apart.
-- The first criterion ("the classical expectation or the new idea") still fits any chosen pair of stations.
-- The spare-data model value h = 6.57e-34 J s still gives (6.6 +/- 0.2)e-34 J s.
-- Capture: 390 px Theory, part 1 (layout of the section before the key idea). The new wording was judged from the source.
+Delta review of commits up to 3e5e98dda5, not a full review (diff d4370623b0..3e5e98dda5). Read the station table and saw it at 360 px: the video link sits in the double-slit row, is marked (in Finnish) and keeps its length; the page does not scroll sideways. The YouTube video itself was not opened.

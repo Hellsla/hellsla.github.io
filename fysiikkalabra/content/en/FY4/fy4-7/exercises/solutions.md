@@ -5,7 +5,7 @@
 **Formula:** $E_\text{k} = \tfrac{1}{2}\,mv^2$. The formula is already solved for the quantity asked.
 **Conversions:** The mass and the speed are in SI units, so the result comes in joules. Finally $1\,\text{kJ} = 1000\,\text{J}$.
 **Substitution:** $E_\text{k} = \tfrac{1}{2} \cdot 1200\,\text{kg} \cdot (20.0\,\text{m/s})^2 = 600\,\text{kg} \cdot 400\,\text{m}^2/\text{s}^2 = 240\,000\,\text{J} = 240\,\text{kJ}$
-**Answer:** $240\,\text{kJ}$, two significant figures like the mass $1200\,\text{kg}$.
+**Answer:** $240\,\text{kJ}$, three significant figures like the speed $20.0\,\text{m/s}$.
 **Reasonableness:** With rounded numbers $\tfrac{1}{2} \cdot 1000\,\text{kg} \cdot 400\,\text{m}^2/\text{s}^2 = 200\,\text{kJ}$, so the order of magnitude is right. The speed $20\,\text{m/s} = 72\,\text{km/h}$ is a normal speed on a country road, and the kinetic energy of a car is then hundreds of kilojoules.
 
 ## fy4-7-L1-02
@@ -93,10 +93,10 @@
 **Find:** the speed $v_1$ of the passenger car in $\text{km/h}$ when the kinetic energies are equal
 **Principle:** Kinetic energy is proportional to the mass and the square of the speed. The lighter car has to drive faster, but because the speed is squared, ten times the mass is made up for by only $\sqrt{10}$ times the speed.
 **Formula:** $\tfrac{1}{2}\,m_1 v_1^2 = \tfrac{1}{2}\,m_2 v_2^2$, so $v_1^2 = \dfrac{m_2}{m_1}\,v_2^2$ and $v_1 = v_2\sqrt{\dfrac{m_2}{m_1}}$
-**Conversions:** The formula has only the ratio of the masses and the speed is multiplied by it, so the tonnes need not be converted to kilograms nor the speed to $\text{m/s}$: the units are preserved.
+**Conversions:** The formula has only the ratio of the masses and the speed is multiplied by its square root, so the tonnes need not be converted to kilograms nor the speed to $\text{m/s}$: the units are preserved.
 **Substitution:** $v_1 = 40.0\,\text{km/h} \cdot \sqrt{\dfrac{12.0\,\text{t}}{1.20\,\text{t}}} = 40.0\,\text{km/h} \cdot \sqrt{10.0} \approx 126.5\,\text{km/h}$
 **Answer:** $126\,\text{km/h}$, three significant figures like the initial data.
-**Reasonableness:** Check in joules: $40.0\,\text{km/h} = 11.11\,\text{m/s}$ and $126.5\,\text{km/h} = 35.14\,\text{m/s}$, so $\tfrac{1}{2} \cdot 12\,000\,\text{kg} \cdot (11.11\,\text{m/s})^2 \approx 741\,\text{kJ}$ and $\tfrac{1}{2} \cdot 1200\,\text{kg} \cdot (35.14\,\text{m/s})^2 \approx 741\,\text{kJ}$. A lorry at city speed thus carries as much kinetic energy as a passenger car well over the motorway speed.
+**Reasonableness:** Check in joules: $40.0\,\text{km/h} = 11.11\,\text{m/s}$ and $126.5\,\text{km/h} = 35.14\,\text{m/s}$, so $\tfrac{1}{2} \cdot 12\,000\,\text{kg} \cdot (11.11\,\text{m/s})^2 \approx 741\,\text{kJ}$ and $\tfrac{1}{2} \cdot 1200\,\text{kg} \cdot (35.14\,\text{m/s})^2 \approx 741\,\text{kJ}$. A lorry at city speed thus carries as much kinetic energy as a passenger car slightly over the motorway speed.
 
 ## fy4-7-L3-02
 **Given:** mass $m = 0.500\,\text{kg}$, length of the string $L = 1.20\,\text{m}$, angle of the string to the vertical $\alpha = 40^\circ$, $g = 9.81\,\text{m/s}^2$; the zero level is the lowest point of the bob
@@ -250,11 +250,11 @@ Part c):
 Part d): the zero level is $1.00\,\text{m}$ above the floor, so the heights are $h' = h - 1.00\,\text{m}$:
 ```latex
 \begin{aligned}
-E_0' &= 0.569\,\text{N} \cdot 0.50\,\text{m} \\
-&= 0.285\,\text{J} \\
-E_4' &= 0.569\,\text{N} \cdot (-0.58\,\text{m}) \\
+E_0' &= 0.56898\,\text{N} \cdot 0.50\,\text{m} \\
+&= 0.284\,\text{J} \\
+E_4' &= 0.56898\,\text{N} \cdot (-0.58\,\text{m}) \\
 &= -0.330\,\text{J} \\
-E_4' - E_0' &= -0.615\,\text{J}
+E_4' - E_0' &= -0.614\,\text{J}
 \end{aligned}
 ```
 The change is the same as with the floor as the zero level, because $m g\,(h_4' - h_0') = m g\,(h_4 - h_0)$: the height of the zero level cancels out of the difference. The value of the mechanical energy depends on the zero level, but its change does not.
@@ -360,7 +360,7 @@ In the expression $G g h$ the weight has been written in place of the mass, so $
 **Given:** the figures of the table for the summer season 2025: the mean speed, the share that exceeded the limit and the share that exceeded it by more than $10\,\text{km/h}$ for three types of road.
 
 The mass of the car is $m = 1500\,\text{kg}$, the speeds are $v_1 = 80\,\text{km/h}$ and $v_2 = 92\,\text{km/h}$, the reaction time is $t_\text{r} = 1.0\,\text{s}$ and the deceleration $8.0\,\text{m/s}^2$, so the acceleration in braking is $a = -8.0\,\text{m/s}^2$.
-Facts taken from the source: the figures of the table are from the report <a href="https://www.fintraffic.fi/sites/default/files/2026-05/Ajonopeudet_maanteilla_2025.pdf" rel="noopener">Fintraffic: Ajonopeudet maanteillä 2025</a> (in Finnish, read 16 November 2026). According to the report, the figure of each type of road is the mean over its measuring stations, speeding means exceeding the speed limit of the road, and stretches of road with variable speed limits are left out. The raw data of the measuring stations is opened on Fintraffic's page <a href="https://www.fintraffic.fi/fi/fintraffic/digitraffic-ja-avoin-data" rel="noopener">Digitraffic ja avoin data</a>.
+Facts taken from the source: the figures of the table are from the report <a href="https://www.fintraffic.fi/sites/default/files/2026-05/Ajonopeudet_maanteilla_2025.pdf" rel="noopener">Fintraffic: Ajonopeudet maanteillä 2025</a> (in Finnish, read 16 November 2026). According to the report, the figure of each type of road is the mean over its measuring stations, speeding means exceeding the speed limit of the road, and stretches of road with variable speed limits are left out. The raw data of the measuring stations has been made openly available on Fintraffic's page <a href="https://www.fintraffic.fi/fi/fintraffic/digitraffic-ja-avoin-data" rel="noopener">Digitraffic ja avoin data</a>.
 **Find:** a) the distribution of driving speeds on the $80\,\text{km/h}$ roads and a comparison with the $100\,\text{km/h}$ roads, b) the kinetic energies $E_\text{k,1}$ and $E_\text{k,2}$ and their difference in per cent, c) the difference $\Delta s$ between the stopping distances in metres, d) conclusions about road safety and the factors the data says nothing about
 **Principle:** Kinetic energy depends on the mass and on the square of the speed. The stopping distance is the sum of two motions. During the reaction time the car moves uniformly, because the driver is not yet braking.
 
@@ -375,7 +375,7 @@ $$\begin{aligned} v_2 &= 92 \cdot 1000\,\text{m} : 3600\,\text{s} \\ &= 25.55\ld
 
 $62.0\,\% - 13.8\,\% = 48.2\,\%$ exceed the limit by at most $10\,\text{km/h}$, and $13.8\,\%$, about one vehicle in seven, exceed it by more than $10\,\text{km/h}$. So the largest group, almost half of the vehicles, drives at most $10\,\text{km/h}$ over the limit.
 
-More than half of the vehicles exceed the limit, and that is why the mean speed $82.3\,\text{km/h}$ is above the limit.
+More than half of the vehicles exceed the limit, and the mean speed $82.3\,\text{km/h}$ is also above the limit.
 On the $100\,\text{km/h}$ roads the corresponding shares are $100\,\% - 39.8\,\% = 60.2\,\%$, $39.8\,\% - 8.1\,\% = 31.7\,\%$ and $8.1\,\%$. The mean speed $96.3\,\text{km/h}$ is below the limit, so the distribution lies lower relative to the limit. The table gives only the mean and two shares, so the exact shape of the distribution between these boundaries cannot be read from it.
 Part b):
 $$\begin{aligned} E_\text{k,1} &= \tfrac{1}{2} \cdot 1500\,\text{kg} \cdot (22.22\ldots\,\text{m/s})^2 \\ &\approx 370\,370\,\text{J} \\ &\approx 0.37\,\text{MJ} \end{aligned}$$

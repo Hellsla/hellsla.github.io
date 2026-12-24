@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 73950f664ba92b5a
+CONTENT-HASH: 3a8bde0bd1e49ba8
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] task 12-17 at 768 px — figures in the 2x2 grid still sit at different heights because the option texts differ in length; align figures to the card bottom.
-- [Minor] incident angle drawn about 45 deg, task says 50 deg from the normal; say schematic in the description.
+- [Minor] lessons/FY7/fy7-12/figures.py `kuitu` (12-24) — the label $R+a$ lies across the inner core and cladding lines, which strike through the "+". Move it to the upper left of line OP's midpoint (anchor end).
+- [Minor] solutions.md 12-23, "Viiveluvut" — at 390 px the stacked fractions of lines B and C nearly touch. Put A, B and C on their own lines.
+- [Minor] solutions.md 12-23, Vastaus — the prose starts in lower case ("kuidun B …"). Write "Kuidun B …".
 
 ## Checked
-delta round 2: own rebuild (build.py fy7-12) and captures of task 12-17 at 360 and 768 px (element and 2x figure crops). Reflected ray is symmetric to the incident ray, base drawing equal in all four, ilma/vesi LaTeX, no overflow, solution open fits the card.
+- Delta only: 12-10, 12-21, 12-23 and 12-24 (changed numbers, texts, solutions and the bent-fibre figure), every box open, at 390 and 1280 px, own captures of the current preview build.
+- Wrong-answer state of 12-23 (input 17.4): "Lähellä" message reads well.
+- Maths renders, no KaTeX errors, no horizontal overflow in these tasks.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

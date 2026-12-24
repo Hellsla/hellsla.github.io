@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 2ef567fe6edbae93
+CONTENT-HASH: 3a0aacaec7e65d45
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md fy4-s3 d), Principle and Model answer — "$F_\text{avg} = m\,\Delta v : \Delta t$" writes a formula with a colon; the house rule keeps the fraction in a formula (part c already uses $\dfrac{m\,\Delta v}{\Delta t}$) and the colon only for a division written as an operation.
-- [Minor] solutions.md fy4-s2 and fy4-s3 — the same principle is named "work–energy principle" in the Principle, "The energy principle of mechanics" in the Formula of s2 b and "The energy principle" in s3 a; one name throughout would be steadier.
-- [Minor] solutions.md fy4-s2 b) Formula — four statements (the principle, the three energy terms, the zero level, the solved force) in one paragraph of about 80 words; correct and within the limit, only dense. fy4-s3 e) first bullet is long (about 85 words) for a list item.
+- [Minor] model answers (task 1 b, task 3 e): "- " lists show as hyphen lines — use real markdown lists.
+- [Minor] task 1 b skier figure: label G_x sits on the box outline — move it outward.
+- [Minor] for science: task 3 "Common mistakes" blames part c for a wrong km/h conversion, but part c has none — point it to part b.
+- [Minor] "Also accepted" and "Common mistakes" come in a different order from the exam — use one order.
 
 ## Checked
-- English captures do not exist (the packet lists none); judged the en text and the packet, and opened the language-neutral figures from the Finnish captures: FY4-sovella-fig-1-390 (wax graph), fig-2-390 (situation and free-body diagram), fig-3-390 (force diagram of part c), fig-4-390 (a-v graph, dashed extension), fig-5-390 (collision before/after; the code in figures.py gives p' and p_B the same length, as the description says).
-- Opened FY4-sovella-page-1280-8 (rubric layout) and FY4-sovella-page-1280-19 (s3 a, the new Kaava as rendered: law, definitions, symbolic result, then Sijoitus); the en Formula lines follow the same order and read basic principle, derived formula, symbolic result, substitution.
-- Figure labels are LaTeX, force red / velocity blue / acceleration orange / momentum purple as the convention; descriptions give the non-seeing reader the same information; no clipped or overflowing formula seen. Hash rechecked at end.
+- Full reading of the whole page (not a delta), own Playwright captures of preview/ (not screenshot.py): 390 px top to bottom, every box open, multiple choice committed where present.
+- All five figures also enlarged: (t, v) graph, skier diagram, slope diagram, (v, a) graph, collision before/after.
+- 1280 px: whole page at reduced scale, for layout only (not proofread there). No .katex-error, page width equals viewport, no script errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

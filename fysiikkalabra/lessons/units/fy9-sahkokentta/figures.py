@@ -217,7 +217,7 @@ def _sk_kond_mitat(f):
 def _sk_kond_energia(f):
     iline(f, "M10,24 H34 M10,40 H34", G, 3.5); iline(f, "M22,8 V24 M22,40 V56", G, 1.5)
     it(f, 4, 32, r"C", "middle", 12, 10); it(f, 40, 32, r"U", "middle", 12, 10)
-    iarr(f, 49, 32, 63, 32, O, 3, 7); it(f, 54, 19, r"E", "middle", 12, 10)
+    iarr(f, 49, 32, 63, 32, O, 3, 7); it(f, 54, 19, r"W", "middle", 12, 12)
 
 
 def _sk_led(f):
@@ -242,7 +242,7 @@ def kartta(cols=1):
         (r"\text{varaus kiihtyy jännitteessä}", r"\to\ \text{työ ja energia}", r"QU = \tfrac12 mv^2", 150, _sk_kiihtyy),
         (r"\text{kondensaattorin varaus}", r"\to\ \text{kapasitanssi}", r"Q = CU", 100, _sk_kond_varaus),
         (r"\text{levykondensaattorin mitat}", r"\to\ \text{kapasitanssi}", r"C = \varepsilon_0\varepsilon_\text{r}A/d", 190, _sk_kond_mitat),
-        (r"\text{kondensaattorin energia}", r"\to\ \text{varastoitu energia}", r"E = \tfrac12 CU^2", 120, _sk_kond_energia),
+        (r"\text{kondensaattorin energia}", r"\to\ \text{varastoitu energia}", r"W = \tfrac12 CU^2", 120, _sk_kond_energia),
         (r"\text{LED tarvitsee etuvastuksen}", r"\to\ \text{silmukka}", r"\Sigma\Delta V = 0", 130, _sk_led),
     ]
     return K.rivit("fy9sk-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{piirrä tilanne ensin, sitten tunnusmerkki}", rows, cols, qsize=16, mid=True)
@@ -255,7 +255,7 @@ ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Piirrä
                'Varaus kiihtyy jännitteessä: kentän työ varauksen ja jännitteen tulo on yhtä suuri kuin liike-energia. Kuvassa positiivinen varaus lähtee positiivisen levyn luota kohti negatiivista levyä nopeudella v, levyjen välillä on jännite U. '
                'Kondensaattorin varaus: varaus on kapasitanssi kertaa jännite. Kuvassa on kondensaattori, jonka levyillä on varaukset plus Q ja miinus Q ja jonka jännite on U. '
                'Levykondensaattorin mitat: kapasitanssi on tyhjiön permittiivisyys kertaa suhteellinen permittiivisyys kertaa pinta-ala jaettuna levyjen välimatkalla. Kuvassa on levykondensaattori, jonka levyjen pinta-ala on A, väli d ja välissä aine, jonka suhteellinen permittiivisyys on epsilon r. '
-               'Kondensaattorin energia: puolet kapasitanssin ja jännitteen neliön tulosta. Kuvassa kondensaattorista, kapasitanssi C ja jännite U, vapautuu energiaa E. '
+               'Kondensaattorin energia: puolet kapasitanssin ja jännitteen neliön tulosta. Kuvassa kondensaattorista, kapasitanssi C ja jännite U, vapautuu energiaa W. '
                'LED tarvitsee etuvastuksen: silmukkaan sovelletaan Kirchhoffin 2. lakia, jännitteiden summa on nolla. Kuvassa on paristo, etuvastus R ja LED sarjassa, virta I, ja LEDistä lähtee valoa.')
 
 
@@ -338,10 +338,10 @@ def levyt():
     # the proton (left) and the electron (right)
     p, q = (x0 + 92, yt + 150), (x0 + 348, yt + 130)
     _ball(f, *p, +1, 15)
-    f.arrow(p[0], p[1] + 17, p[0], p[1] + 92, FORCE, 4, 16)
+    f.arrow(p[0], p[1] + 15, p[0], p[1] + 92, FORCE, 4, 16)
     f.tex(p[0] + 18, p[1] + 40, r"\overline{F} = e\overline{E}", "start", FORCE, bg=True)
     _ball(f, *q, -1, 15)
-    f.arrow(q[0], q[1] - 17, q[0], q[1] - 92, FORCE, 4, 16)
+    f.arrow(q[0], q[1] - 15, q[0], q[1] - 92, FORCE, 4, 16)
     f.tex(q[0] + 18, q[1] - 28, r"\overline{F} = -e\overline{E}", "start", FORCE, bg=True)
     f.tex(p[0], yb + 56, r"\text{protoni}", "middle", INK)
     f.tex(q[0], yb + 56, r"\text{elektroni}", "middle", INK)

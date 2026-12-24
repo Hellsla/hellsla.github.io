@@ -11,7 +11,7 @@ When two objects act on each other, they interact. For example, the Earth pulls 
 
 You can measure a force with a force meter. It contains a spring that stretches more the greater the force acting on it.
 
-<svg data-fig="forcemeter" viewBox="0 0 600 410" role="img" aria-label="Force meter, schematic figure, not to scale. Two identical springs hang from a stand: an object of mass m hangs from the left-hand spring and two identical objects from the right-hand one. Double the weight stretches the spring double the distance. The weight G of each object is an arrow pointing down." style="max-width:100%;font-size:24px">
+<svg data-fig="forcemeter" viewBox="0 0 600 410" role="img" aria-label="Force meter, schematic figure, not to scale. Two identical springs hang from a stand: an object of mass m hangs from the left-hand spring and two identical objects from the right-hand one. Double the weight stretches the spring double the distance. The arrow pointing down is, on the left, the weight G of the object and, on the right, the combined weight 2G of the two objects, twice as long." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-1-forcemeter.webp" x="-1.3" y="0" width="603" height="417.1" preserveAspectRatio="none"/>
   <foreignObject x="160" y="176.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$m$</div></foreignObject>
   <foreignObject x="184" y="219.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$G$</div></foreignObject>
@@ -96,7 +96,7 @@ Two identical objects stretch the spring of a force meter twice as much as one, 
 ```kaavat
 gravitational force on a body at the Earth's surface :: G = m g
 ```
-where $G$ is the weight (N), $m$ the mass (kg) and $g$ the acceleration of free fall (m/s²), $9.81\,\text{m/s}^2$ on the surface of the Earth. When mass is in kilograms and $g$ in m/s², the weight comes out in newtons, because $1\,\text{N} = 1\,\text{kg}\cdot\text{m/s}^2$ (this is justified in FY4). So the weight of a one-kilogram mass on Earth is $9.81\,\text{N}$. Elsewhere $g$ is different. The values in the table apply to the surface of the celestial body (for Jupiter, the level of the cloud tops):
+where $G$ is the weight (N), $m$ the mass (kg) and $g$ the acceleration of free fall (m/s²), $9.81\,\text{m/s}^2$ on the surface of the Earth. When mass is in kilograms and $g$ in m/s², the weight comes out in newtons, because $1\,\text{N} = 1\,\text{kg}\cdot\text{m/s}^2$ (this is justified in FY4). So the weight of a one-kilogram mass on Earth is $9.81\,\text{N}$. The factor is the same number as the acceleration of free fall in the chapter *Acceleration of free fall* (FY1), and this is no coincidence: only the weight acts on a freely falling object, and it is precisely the weight that gives it the acceleration $g$. The connection is justified in the FY4 chapter *Newton's second law*. Here it is taken as a measured result. Elsewhere $g$ is different. The values in the table apply to the surface of the celestial body (for Jupiter, the level of the cloud tops):
 
 | Celestial body | $g$ at the surface (m/s²) |
 | --- | --- |

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2d5a24e98edb9592
+CONTENT-HASH: 11b62245ad7b5a84
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- timeline.json, card iter-two-thirds-2026: the text now tells of the seventh module, but the card's own sources are from July 2026 or general. Add https://www.iter.org/node/20506 to its sources.
 
 ## Checked
-- Delta review of commit 902f2b15 (WEST record, ITER figures). Changed: the card `west-1337-2025` in timeline.json.
-- "At the time a new record for a tokamak" is right: CEA's 2025 release says "the previous record for plasma duration achieved with a tokamak", and the stellarator LHD had run longer (Wikipedia, 54 minutes). The December 2026 plasma (2,322 s, CEA) does not contradict it.
-- 1337 / 60 = 22.3 min: right.
-- No event was added, so the event counts, dates and task answers are unchanged. The new record has no card of its own; the unit does not claim to be complete.
-- Delta 42feddc1..HEAD (C2). Only the text of the card `geiger-marsden-1909` changed; it is right and agrees with fy14-atom-models. No event, date or count changed, so all task answers hold.
+Delta review of commit 7cf42db1bc, not a full review: only the changed places and the text, question or table around them were judged.
+
+- Card iter-two-thirds-2026: the seventh module in late November 2026 agrees with iter-project and iter-media. Its title and date (July 2026) still describe the main event, the sixth module.
+- Nothing in unit.md, inquiry.json or teacher.md gives a number of modules; the ITER dates (2034, 2039) are unchanged.
+- The fact itself (seventh module, November 2026) rests on the teacher's reading of iter.org/node/20506; I could not open the page.

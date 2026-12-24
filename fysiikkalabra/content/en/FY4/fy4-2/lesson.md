@@ -2,7 +2,7 @@
 
 > **Why** does a stone dropped from a bridge travel a longer distance during each second than during the second before?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a footbridge for pedestrians and cyclists over a river on a summer day. In the middle of the bridge a young person drops a stone over the railing, and a friend on the bank films the fall with a phone. The stone is drawn at five positions at equal time intervals: the gaps grow downwards in the ratio 1 : 3 : 5 : 7, and the blue velocity arrow beside the stone grows by the same amount each time. The measuring rod on the right shows five heights: its alternately shaded parts are the distances travelled by the stone, and they grow in the ratio 1 : 3 : 5 : 7. At the lowest position the stone hits the water and the water splashes. The scale is not exact, but the ratios of the gaps are." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a footbridge for pedestrians and cyclists over a river on a summer day. In the middle of the bridge a young person drops a stone over the railing, and a friend on the bank films the fall with a phone. The stone is drawn at five positions at equal time intervals: the gaps grow downwards, and the blue velocity arrow beside the stone grows by the same amount each time. The measuring rod on the right shows five heights: its alternately shaded parts are the distances travelled by the stone, and they grow downwards. At the lowest position the stone hits the water and the water splashes. The scale is not exact." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-2-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -95,7 +95,7 @@ It gives the average velocity between the two points, not the instantaneous velo
 ```
 
 ### Free fall
-When air resistance is small, all objects fall with the same acceleration regardless of mass. This **acceleration of free fall** is $g = 9.81\,\text{m/s}^2$ at the Earth's surface, directed downwards. The velocity of a dropped stone therefore grows by about $9.8\,\text{m/s}$ every second. That is why the stone travels a longer distance in each second than in the one before: the distances that an object starting from rest covers in successive intervals of equal length are in the ratio $1 : 3 : 5 : 7$.
+When air resistance is small, all objects fall with the same acceleration regardless of mass. This **acceleration of free fall** is $g = 9.81\,\text{m/s}^2$ at the Earth's surface, directed downwards. The velocity of a dropped stone therefore grows by about $9.8\,\text{m/s}$ every second. That is why the stone travels a longer distance in each second than in the one before: the distances that an object starting from rest covers in successive equal time intervals are in the ratio $1 : 3 : 5 : 7$.
 
 ```pysahdy
 You drop a tennis ball and a steel ball from the same height, and air resistance is small. Which one hits the ground first?
@@ -117,7 +117,7 @@ where $v$ is the velocity at time $t$ ($\text{m/s}$), $v_0$ the initial velocity
 ### The displacement is the area between the $(t,v)$ graph and the time axis
 In uniform motion the displacement $v\,t$ is the area of the rectangle under the $(t,v)$ graph. The same holds when the velocity changes: the displacement is the area between the graph and the time axis, where the part below the time axis ($v < 0$) is counted as negative. In uniformly accelerated motion the region divides into a rectangle whose area is $v_0\,t$ and a triangle whose height is the growth of velocity $a\,t$ and whose width is $t$. The area of the triangle is $\tfrac{1}{2} \cdot a\,t \cdot t = \tfrac{1}{2}\,a\,t^2$.
 
-<svg data-fig="area" viewBox="0 0 600 340" role="img" aria-label="Schematic picture of a (t,v) graph, with no numerical values. The velocity grows in a straight line from the initial velocity v0 at time 0 to the velocity v at time t. The region under the line is divided into two parts: a blue rectangle whose height is v0 and width t, and on top of it an orange triangle whose height is the growth of velocity at and width t. The area of the rectangle is v0 times t and the area of the triangle is half of a t times t; together they are the displacement Δx." style="max-width:100%;font-size:24px">
+<svg data-fig="area" viewBox="0 0 600 340" role="img" aria-label="Schematic picture of a (t,v) graph, with no numerical values. The velocity grows in a straight line from the initial velocity v0 at time 0 to the velocity v at time t. The region under the line is divided into two parts: a blue rectangle whose height is v0 and width t, and on top of it an orange triangle whose height is the growth of velocity a·t and width t. The area of the rectangle is v0 times t and the area of the triangle is half of a·t times t; together they are the displacement Δx." style="max-width:100%;font-size:24px">
   <line x1="79" y1="300" x2="444" y2="300" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M456,300 L443,306 L443,294 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="80" y1="301" x2="80" y2="50" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
@@ -149,7 +149,7 @@ position in uniformly accelerated linear motion :: x = x_0 + v_0\,t + \tfrac{1}{
 where $x$ is the position at time $t$ ($\text{m}$) and $x_0$ the initial position ($\text{m}$); the other symbols are the same as above. When the time is asked for, this becomes a quadratic equation, and of its solutions you choose the one that fits the situation.
 
 ### Determining the acceleration of free fall from measurements
-The position of a falling object is measured at many moments, for example from a video or with light gates. A quadratic polynomial $s = A\,t^2 + B\,t + C$ is fitted to the measured points with a calculator or a spreadsheet. In real series of measurements the points do not usually lie exactly on one curve because of measurement uncertainty, so the fit uses all the points at once. When the polynomial is compared with the equation of position, the coefficients of $t^2$ are the same, $A = \tfrac{1}{2}\,a$:
+The position of a falling object is measured at many moments, for example from a video or with light gates. A quadratic polynomial $x = A\,t^2 + B\,t + C$ is fitted to the measured points with a calculator or a spreadsheet. In real series of measurements the points do not usually lie exactly on one curve because of measurement uncertainty, so the fit uses all the points at once. When the polynomial is compared with the equation of position, the coefficients of $t^2$ are the same, $A = \tfrac{1}{2}\,a$:
 ```latex
 a = 2A
 ```
@@ -170,7 +170,14 @@ A cyclist reaches the top of a hill at $4.0\,\text{m/s}$ and stops pedalling. On
 
 <!-- vaihe -->
 
-**Formula solved.** Write the equation in the form $\tfrac{1}{2}\,a\,t^2 + v_0\,t - \Delta x = 0$ and solve it with the quadratic formula. The positive solution is
+**Formula solved.** Write the equation in the form $\tfrac{1}{2}\,a\,t^2 + v_0\,t - \Delta x = 0$. This is a quadratic equation $A\,t^2 + B\,t + C = 0$ with the coefficients $A = \tfrac{1}{2}a$, $B = v_0$ and $C = -\Delta x$. The quadratic formula $t = \dfrac{-B \pm \sqrt{B^2 - 4AC}}{2A}$ gives
+```latex
+\begin{aligned}
+t &= \frac{-v_0 \pm \sqrt{v_0^2 - 4\cdot\tfrac{1}{2}a\cdot(-\Delta x)}}{2\cdot\tfrac{1}{2}a} \\
+&= \frac{-v_0 \pm \sqrt{v_0^2 + 2a\,\Delta x}}{a}
+\end{aligned}
+```
+The minus sign would give a negative time, so we choose the plus sign:
 ```latex
 t = \frac{-v_0 + \sqrt{v_0^2 + 2a\,\Delta x}}{a}
 ```
@@ -209,7 +216,84 @@ t = \frac{-v_0 + \sqrt{v_0^2 + 2a\,\Delta x}}{a}
 **Reasonableness.** The velocity grows steadily, so the average velocity is the mean of the initial and final velocities, $$\begin{aligned} &(4.0\,\text{m/s} + 8.72\,\text{m/s}) : 2 \\ &\approx 6.36\,\text{m/s} \end{aligned}$$, and $6.36\,\text{m/s} \cdot 9.44\,\text{s} \approx 60\,\text{m}$, the length of the hill. The final velocity $8.7\,\text{m/s} \approx 31\,\text{km/h}$ is a usual cycling speed on a downhill.
 
 ## Common misconception
-Many people think that the acceleration is zero whenever the velocity is zero. A ball thrown up is at rest for a moment at the highest point, but its velocity changes all the time: just before the highest point it moves up and just after it moves down. When air resistance is small, the acceleration is $g = 9.81\,\text{m/s}^2$ downwards during the whole flight. Another mistake is to take a negative acceleration to always mean slowing down: the speed decreases only when the acceleration and the velocity point in opposite directions. A third mistake is to think that a heavy object falls faster than a light one. When air resistance is small, both fall with the same acceleration.
+Many people think that the acceleration is zero whenever the velocity is zero. A ball thrown up is at rest for a moment at the highest point, but its velocity changes all the time: just before the highest point it moves up and just after it moves down. When air resistance is small, the acceleration is $g = 9.81\,\text{m/s}^2$ downwards during the whole flight, at the highest point too. In the graphs, up is the positive direction.
+
+<svg data-fig="heitto" viewBox="0 0 600 714" role="img" aria-label="A ball thrown upwards at three instants, and its graphs. At the top the ball is shown rising, at the highest point and falling. The velocity arrow points up while the ball rises, the velocity is zero at the highest point, and while the ball falls the arrow points down and is as long as when rising. The acceleration arrow points down in all three and is equally long. In the middle, a (t, v) graph: a falling straight line from 10 m/s to −10 m/s that crosses the time axis at the instant of the highest point, 1.02 s. At the bottom, a (t, a) graph: a horizontal line at −9.81 m/s² during the whole flight, also at the highest point. In the graphs, up is the positive direction." style="max-width:100%;font-size:24px">
+  <line x1="30" y1="248" x2="570" y2="248" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="110" cy="132" r="14" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="76" y1="158.5" x2="76" y2="117.5" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M76,105.5 L82,118.5 L70,118.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="37.5" y="117.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="144" y1="106" x2="144" y2="150" stroke="#e8590c" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M144,162 L138,149 L150,149 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="149.5" y="117.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="68.5" y="257.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{rising}$</div></foreignObject>
+  <circle cx="300" cy="79" r="14" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="158" y="64.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$\overline{v} = \overline{0}$</div></foreignObject>
+  <line x1="334" y1="53" x2="334" y2="97" stroke="#e8590c" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M334,109 L328,96 L340,96 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="339.5" y="64.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="221" y="257.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{highest point}$</div></foreignObject>
+  <circle cx="490" cy="132" r="14" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="456" y1="105.5" x2="456" y2="146.5" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M456,158.5 L450,145.5 L462,145.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="417.5" y="117.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="524" y1="106" x2="524" y2="150" stroke="#e8590c" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M524,162 L518,149 L530,149 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="529.5" y="117.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="442.5" y="257.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{falling}$</div></foreignObject>
+  <line x1="188" y1="456" x2="188" y2="366" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="279.5" y1="456" x2="279.5" y2="366" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="371.5" y1="456" x2="371.5" y2="366" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="463.5" y1="456" x2="463.5" y2="366" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="366" x2="500" y2="366" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="456" x2="96" y2="411" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="95" y1="411" x2="514" y2="411" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,411 L513,417 L513,405 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="412" x2="96" y2="352" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M96,340 L102,353 L90,353 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="188" y1="411" x2="188" y2="418" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="279.5" y1="411" x2="279.5" y2="418" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="371.5" y1="411" x2="371.5" y2="418" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="463.5" y1="411" x2="463.5" y2="418" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="89" y1="456" x2="96" y2="456" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="441.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-10$</div></foreignObject>
+  <line x1="89" y1="411" x2="96" y2="411" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="64" y="396.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <line x1="89" y1="366" x2="96" y2="366" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="51" y="351.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$10$</div></foreignObject>
+  <foreignObject x="532" y="396.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{s})$</div></foreignObject>
+  <foreignObject x="86" y="309.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$v\ (\text{m/s})$</div></foreignObject>
+  <polyline points="96,366 470.5,456" fill="none" stroke="#1971c2" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="173" cy="384.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="283" cy="411" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="393.5" cy="437.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <line x1="96" y1="658" x2="500" y2="658" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="95" y1="568" x2="514" y2="568" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,568 L513,574 L513,562 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="688" x2="96" y2="552" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M96,540 L102,553 L90,553 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="89" y1="658" x2="96" y2="658" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="64" y="553.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="39" y="643.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-10$</div></foreignObject>
+  <foreignObject x="110" y="501.5" width="99" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$a\ (\text{m/s}^2)$</div></foreignObject>
+  <foreignObject x="532" y="553.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{s})$</div></foreignObject>
+  <line x1="188" y1="568" x2="188" y2="575" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="165.5" y="533.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.5$</div></foreignObject>
+  <line x1="279.5" y1="568" x2="279.5" y2="575" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="257" y="533.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1.0$</div></foreignObject>
+  <line x1="371.5" y1="568" x2="371.5" y2="575" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="349" y="533.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1.5$</div></foreignObject>
+  <line x1="463.5" y1="568" x2="463.5" y2="575" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="441" y="533.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2.0$</div></foreignObject>
+  <line x1="96" y1="656.5" x2="470.5" y2="656.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <circle cx="173" cy="656.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="283" cy="656.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="393.5" cy="656.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="200.5" y="672" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$a = -9.81\,\text{m/s}^2$</div></foreignObject>
+</svg>
+
+Another mistake is to take a negative acceleration to always mean slowing down: the speed decreases only when the acceleration and the velocity point in opposite directions. A third mistake is to think that a heavy object falls faster than a light one. When air resistance is small, both fall with the same acceleration.
 
 ## Summary
 - The average acceleration $a_\text{k} = \tfrac{\Delta v}{\Delta t}$ tells you the change in velocity per unit of time, with the unit $\text{m/s}^2$. When the acceleration is constant, $a = a_\text{k}$. Acceleration is a vector quantity, and on a straight line its sign tells the direction.

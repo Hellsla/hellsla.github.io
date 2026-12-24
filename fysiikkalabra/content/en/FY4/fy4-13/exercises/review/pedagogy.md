@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 9a55099de436c29c
+CONTENT-HASH: 025693d7727420e1
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-1. exercises/solutions.md:203 (pulley, force on the axle) — "For the wheel $\Sigma F = 0$, so, $F_\text{axle} - 2T = 0$" has a stray comma after "so"; write "so $F_\text{axle} - 2T = 0$, that is $F_\text{axle} = 2T$".
-2. exercises/solutions.md (about fifteen Formula rows) — the identical lead "Newton's second law for each body separately, $\Sigma F = ma$, with the positive direction along the motion." is correct, but in the tasks where the positive direction is up (the crates on ropes) or where one body is at rest, say which direction is positive for that task instead of the generic phrase.
-3. exercises/solutions.md (the first Formula rows, e.g. "$\Sigma F = ma$. $T = ma$") — a sentence ends in a formula and the next starts with one; join with "so" ("…, $\Sigma F = ma$, and with only the tension acting $T = ma$").
+- content/en/FY4/fy4-13/exercises/solutions.md (fy4-13-L3-04, Principle) — "cars 2 and 3 behind it resist it" is muddled — "The force of coupling 1–2 has to accelerate all the cars behind it, 2 and 3."
+- content/en/FY4/fy4-13/exercises/solutions.md (fy4-13-L3-01, Free-body diagram) — "F_axle up" on the wheel, although F_axle is defined as the rope's force on the axle — "the axle holds the wheel with a force up, equal in size to F_axle".
+- content/en/FY4/fy4-13/exercises/exercises.json (fy4-13-L1-08) — two questions in the stem and an implausible "force of kinetic energy" — keep one question; use "a force in the direction of motion".
+- content/en/FY4/fy4-13/exercises/exercises.json (fy4-13-L2-09, L3-06) — same data points, so one solution gives the other its acceleration — give L3-06 its own data.
+- content/en/FY4/fy4-13/exercises/exercises.json (fy4-13-L2-08) — "trolley", "weight", "objects" where the rest says "cart", "hanging mass", "bodies" — use the latter.
 
 ## Checked
-- Delta: the Kaava rewrite only; numbers, answers, ids, tasks and tolerances unchanged.
-- Every Formula now starts from Newton's second law ($\Sigma F = ma$, or $\Sigma F = 0$ at rest), then the equation of each body, then adding or eliminating to the last symbolic form; the Substitution rows were not touched and still use that form.
-- The measured-data tasks derive $s = \tfrac12 at^2$ before $a = 2s/t^2$, and the slope task derives $a = \frac{g}{M}\Delta m$ before reading $g = kM$.
-- Paragraph splits (Principle, free-body-diagram description, Model answers) give one idea per paragraph; the added sentences ($T < m_2 g$ for an accelerating hanging mass, the equal arrows in the coupling diagram) are correct physics and add no new data.
-- exercises.json: the removal of the example-data marker from captions is the teacher's approved change (2026-11-15/16); no remaining marker found in the file.
-- Captures: none opened (derivation/presentation rewrite judged from the diff).
+- Read all 23 tasks and solutions; counts 8/9/6 meet the minimums.
+- Common acceleration, tension, diagram per body, table and Atwood cases, data and error tasks covered.
+- Solutions put the diagram before equations and can be followed.
+- Rendered the cars, graph and two-experiment figures at 390 px: legible, no answer given away.
+- Draw task with model figure (L2-01).
+- Not viewed: rendered task and solution pages of this translation.

@@ -55,7 +55,7 @@
       "choices": [
         {
           "text": "Jaksonaika kasvaa, koska kappaleen on kuljettava pidempi matka.",
-          "feedback": "Mallin arvot kumoavat tämän. Jaksonaika on $0{,}993\\,\\text{s}$ sekä $5\\,\\text{cm}$:n että $10\\,\\text{cm}$:n amplitudilla. Matka kyllä kaksinkertaistuu. Myös suurin nopeus kaksinkertaistuu: se kasvaa arvosta $0{,}316\\,\\text{m/s}$ arvoon $0{,}632\\,\\text{m/s}$. Kauempana jousi vetää kaksinkertaisella voimalla."
+          "feedback": "Mallin arvot kumoavat tämän. Jaksonaika on $0{,}993\\,\\text{s}$ sekä $5\\,\\text{cm}$:n että $10\\,\\text{cm}$:n amplitudilla. Matka kyllä kaksinkertaistuu. Myös suurin nopeus kaksinkertaistuu: se kasvaa arvosta $0{,}316\\,\\text{m/s}$ arvoon $0{,}632\\,\\text{m/s}$. Syy on, että kauempana jousi vetää kaksinkertaisella voimalla."
         },
         {
           "text": "Jaksonaika lyhenee, koska jousen voima on suurempi.",

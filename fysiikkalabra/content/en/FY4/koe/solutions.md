@@ -156,7 +156,8 @@ In diagram B an invented force $\overline{F}$ has been drawn in the direction of
 - The mass is substituted in tonnes.
 
 ### Hyväksytään myös
-- The distance by counting squares of the graph, when the result is about $75$–$77\,\text{m}$.
+- The distance by counting squares of the graph, when the result is about $75$–$77\,\text{m}$. This fills the tick *I split the area …* in part c.
+- In part c, the distance from the equations of motion in two stages: uniformly accelerated motion from $0$ to $8\,\text{s}$ and uniform motion from $8$ to $14\,\text{s}$, when the result is about $75$–$77\,\text{m}$. This meets all the boxes of part c.
 
 ## fy4-k3
 
@@ -181,7 +182,7 @@ The static friction points forwards because without it the crate would stay in p
 **Given:** $\mu_0 = 0.40$, $m = 40\,\text{kg}$, $g = 9.81\,\text{m/s}^2$
 **Find:** the greatest acceleration $a_\text{max}$ at which the crate does not slide
 **Principle:** From the free-body diagram of part a: the positive directions are the direction of travel of the truck and up. In the vertical direction $N - G = 0$, so $N = mg$. In the horizontal direction the only force is static friction, so $F_{\mu 0} = ma$. The static friction can be at most $\mu_0 N$, so the crate stays in place only when $ma \le \mu_0 mg$.
-**Formula:** $\Sigma F = ma$ and $F_{\mu 0} \le \mu_0 N = \mu_0 mg$, so $ma \le \mu_0 mg \quad\Rightarrow\quad a \le \mu_0 g \quad\Rightarrow\quad a_\text{max} = \mu_0 g$
+**Formula:** $\Sigma F = ma$ and $F_{\mu 0} \le \mu_0 N = \mu_0 mg$, so $ma \le \mu_0 mg$ $\quad\Rightarrow\quad a \le \mu_0 g$ $\quad\Rightarrow\quad a_\text{max} = \mu_0 g$
 **Conversions:** Not needed.
 **Substitution:** $a_\text{max} = 0.40 \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \approx 3.9\,\tfrac{\text{m}}{\text{s}^2}$
 **Answer:** The acceleration of the truck can be at most about $3.9\,\text{m/s}^2$. Two significant figures, as in the coefficient of friction. The mass cancels, so the limit is the same for a heavy and a light crate.
@@ -201,10 +202,10 @@ The static friction points forwards because without it the crate would stay in p
 **Given:** $\mu = 0.30$, deceleration of the truck $5.0\,\text{m/s}^2$ (part c)
 **Find:** the forces on the crate, the deceleration of the crate relative to the road and the motion of the crate relative to the flatbed
 **Principle:** The weight, the normal force and sliding friction act on the crate. The crate slides forwards relative to the flatbed, so the sliding friction points backwards. In the vertical direction $N = mg$, and in the horizontal direction by Newton's second law $\mu mg = ma$.
-**Formula:** $\Sigma F = ma$ and $F_\mu = \mu N = \mu mg$, so $\mu mg = ma \quad\Rightarrow\quad a = \mu g$
+**Formula:** $\Sigma F = ma$ and $F_\mu = \mu N = \mu mg$, so $\mu mg = ma$ $\quad\Rightarrow\quad a = \mu g$
 **Conversions:** Not needed.
 **Substitution:** $a = 0.30 \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \approx 2.9\,\tfrac{\text{m}}{\text{s}^2}$
-**Answer:** The weight downwards, the normal force upwards and the sliding friction backwards act on the crate; there is no force pointing forwards. The crate decelerates relative to the road at about $2.9\,\text{m/s}^2$, less than the truck. By Newton's first law the crate would carry on moving unchanged without forces, and friction slows it down only partly. The truck slows down from under the crate faster, so relative to the flatbed the crate moves forwards, although nothing pushes it.
+**Answer:** The weight downwards, the normal force upwards and the sliding friction backwards act on the crate; there is no force pointing forwards. The crate decelerates relative to the road at about $2.9\,\text{m/s}^2$, less than the truck. By Newton's first law the crate would carry on moving unchanged without forces, and friction slows it down only partly. The truck slows down faster than the crate, so relative to the flatbed the crate moves forwards, although nothing pushes it.
 **Reasonableness:** Sliding friction is smaller than maximum static friction, so the deceleration of a sliding crate is smaller than the $3.9\,\text{m/s}^2$ of part b, as it should be.
 
 ### Yleisiä virheitä
@@ -215,7 +216,7 @@ The static friction points forwards because without it the crate would stay in p
 - In part d the crate is said to move forwards because the braking “pushes” it.
 
 ### Hyväksytään myös
-- In part c a comparison using the braking distances, when the reasoning is correct.
+- In part c a comparison using the braking distances, when the reasoning is correct. This fills the tick *I compared the deceleration …* in part c.
 
 ## fy4-k4
 
@@ -223,7 +224,7 @@ The static friction points forwards because without it the crate would stay in p
 **Given:** $v = 1.50\,\text{m/s}$, $s = 0.46\,\text{m}$, $m = 0.20\,\text{kg}$, $g = 9.81\,\text{m/s}^2$
 **Find:** coefficient of sliding friction $\mu$
 **Principle:** The work–energy principle: the table is horizontal, so the potential energy does not change, and while sliding the only force doing work is sliding friction. Its work is negative and uses up all the kinetic energy. On a horizontal surface the normal force equals the weight, $N = mg$, so the friction is $F_\mu = \mu mg$.
-**Formula:** The work principle $E_{\text{k}0} + W = E_\text{k}$, where $W = -F_\mu s = -\mu mg\,s$, $E_{\text{k}0} = \tfrac{1}{2}mv^2$ and $E_\text{k} = 0$, so $\tfrac{1}{2}mv^2 - \mu mg\,s = 0 \quad\Rightarrow\quad \mu = \dfrac{v^2}{2gs}$
+**Formula:** The work principle $E_{\text{k}0} + W = E_\text{k}$, where $W = -F_\mu s = -\mu mg\,s$, $E_{\text{k}0} = \tfrac{1}{2}mv^2$ and $E_\text{k} = 0$, so $\tfrac{1}{2}mv^2 - \mu mg\,s = 0$ $\quad\Rightarrow\quad \mu = \dfrac{v^2}{2gs}$
 **Conversions:** Not needed.
 **Substitution:** $\mu = \dfrac{\left(1.50\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 0.46\,\text{m}} = \dfrac{2.25\,\tfrac{\text{m}^2}{\text{s}^2}}{9.03\,\tfrac{\text{m}^2}{\text{s}^2}} \approx 0.249$
 **Answer:** The coefficient of sliding friction is $\mu \approx 0.25$. The coefficient has no unit. The mass cancels, so it is not needed.
@@ -258,8 +259,9 @@ It is therefore worth improving the measurement of the speed: measure the length
 - In part d the distance is predicted to halve because the “heavy block is subject to more friction”.
 
 ### Hyväksytään myös
-- In part a a solution from the equation of motion $-\mu mg = ma$ and the equation $v^2 = 2as$.
-- In part b the uncertainty as a sum of relative uncertainties, $2 \cdot 2\,\% + 2.2\,\% \approx 6\,\%$.
+- In part a a solution from the equation of motion $-\mu mg = ma$ and the equation $0 = v^2 + 2as$. This fills the tick *I wrote the starting …* in part a.
+- In part b the uncertainty as a sum of relative uncertainties, $2 \cdot 2\,\% + 2.2\,\% \approx 6\,\%$. This fills all the ticks of part b.
+- In part c, a comparison by changing one measured value at a time: the speed changes the coefficient by about $0.010$ ($4\,\%$), the distance by about $0.005$ ($2\,\%$). This meets the first two boxes of part c.
 
 ## fy4-k5
 
@@ -267,7 +269,7 @@ It is therefore worth improving the measurement of the speed: measure the length
 **Given:** $m_\text{A} = 24\,\text{t}$, $v_\text{A} = 1.5\,\text{m/s}$, $m_\text{B} = 36\,\text{t}$, $v_\text{B} = 0$
 **Find:** common speed $u$
 **Principle:** We consider the system of the two wagons. The weight and the normal force cancel, and friction is not taken into account, so no horizontal external forces act on the system: momentum is conserved. The positive direction is the direction of travel of wagon A.
-**Formula:** $p_\text{before} = p_\text{after}$, where $p = mv$ and $v_\text{B} = 0$, so $m_\text{A}v_\text{A} = (m_\text{A} + m_\text{B})\,u \quad\Rightarrow\quad u = \dfrac{m_\text{A}v_\text{A}}{m_\text{A} + m_\text{B}}$
+**Formula:** $p_\text{before} = p_\text{after}$, where $p = mv$ and $v_\text{B} = 0$, so $m_\text{A}v_\text{A} = (m_\text{A} + m_\text{B})\,u$ $\quad\Rightarrow\quad u = \dfrac{m_\text{A}v_\text{A}}{m_\text{A} + m_\text{B}}$
 **Conversions:** The masses can be substituted in tonnes because the unit cancels: $24\,\text{t} = 24\,000\,\text{kg}$ and $36\,\text{t} = 36\,000\,\text{kg}$.
 **Substitution:** $u = \dfrac{24\,000\,\text{kg} \cdot 1.5\,\tfrac{\text{m}}{\text{s}}}{60\,000\,\text{kg}} = 0.60\,\tfrac{\text{m}}{\text{s}}$
 **Answer:** The wagons move on together at $0.60\,\text{m/s}$ in the original direction of travel of wagon A.
@@ -287,7 +289,7 @@ It is therefore worth improving the measurement of the speed: measure the length
 **Given:** $m_\text{B} = 36\,\text{t}$, $u = 0.60\,\text{m/s}$, $\Delta t = 0.80\,\text{s}$
 **Find:** average force $F$ on wagon B
 **Principle:** The impulse–momentum principle for wagon B: the impulse of the force acting on it during coupling is equal to the change in its momentum. Wagon B was initially at rest.
-**Formula:** $I = \Delta p$, $I = F\,\Delta t$ and $p = mv$, so $F\,\Delta t = m_\text{B}u - 0 \quad\Rightarrow\quad F = \dfrac{m_\text{B}u}{\Delta t}$
+**Formula:** $I = \Delta p$, $I = F\,\Delta t$ and $p = mv$, so $F\,\Delta t = m_\text{B}u - 0$ $\quad\Rightarrow\quad F = \dfrac{m_\text{B}u}{\Delta t}$
 **Conversions:** $36\,\text{t} = 36\,000\,\text{kg}$
 **Substitution:** $\Delta p = 36\,000\,\text{kg} \cdot 0.60\,\tfrac{\text{m}}{\text{s}} = 21\,600\,\text{N}\cdot\text{s}$ and $F = \dfrac{21\,600\,\text{N}\cdot\text{s}}{0.80\,\text{s}} = 27\,000\,\text{N}$
 **Answer:** On average a force of about $27\,\text{kN}$ acted on wagon B in the direction of travel of wagon A.
@@ -304,12 +306,12 @@ The same impulse changes the speed of the heavier wagon less, because $\Delta v 
 
 ### Yleisiä virheitä
 - Kinetic energy is assumed to be conserved, which gives a wrong value for the common speed.
-- The force on wagon B is calculated as the change in the original momentum of wagon A out of the total momentum.
+- When the force on wagon B is calculated, the whole original momentum of wagon A is taken as the change in momentum.
 - From the difference in the changes in speed it is concluded that the heavier wagon exerted a greater force.
 - Tonnes are not converted to kilograms in the calculation of energy.
 
 ### Hyväksytään myös
-- In part c, calculating the force on wagon A: $$\begin{aligned} &24\,000\,\text{kg} \cdot 0.90\,\tfrac{\text{m}}{\text{s}} : 0.80\,\text{s} \\ &= 27\,\text{kN} \end{aligned}$$, when it is stated that the forces are equal.
+- In part c, calculating the force on wagon A: $$\begin{aligned} &24\,000\,\text{kg} \cdot 0.90\,\tfrac{\text{m}}{\text{s}} : 0.80\,\text{s} \\ &= 27\,\text{kN} \end{aligned}$$, when it is stated that the forces are equal. This fills all the ticks of part c.
 
 ## fy4-k6
 
@@ -317,7 +319,7 @@ The same impulse changes the speed of the heavier wagon less, because $\Delta v 
 **Given:** reading of the plate at rest $687\,\text{N}$, $g = 9.81\,\text{m/s}^2$
 **Find:** mass $m$ of the student and the justification
 **Principle:** At rest the weight $\overline{G}$ downwards and the normal force of the plate $\overline{N}$ upwards act on the student. The acceleration is zero, so by Newton's first law the forces cancel: $N = G$. The plate measures the force with which the student presses on the plate. It is the reaction to the normal force, so by Newton's third law it is equal in magnitude to the normal force. The reading of the plate at rest is therefore equal to the weight.
-**Formula:** $\Sigma \overline{F} = \overline{0}$, so $N = G$, and $G = mg \quad\Rightarrow\quad m = \dfrac{G}{g}$
+**Formula:** $\Sigma \overline{F} = \overline{0}$, so $N = G$, and $G = mg$ $\quad\Rightarrow\quad m = \dfrac{G}{g}$
 **Conversions:** Not needed.
 **Substitution:** $m = \dfrac{687\,\text{N}}{9.81\,\tfrac{\text{m}}{\text{s}^2}} \approx 70.0\,\text{kg}$
 **Answer:** The mass of the student is about $70.0\,\text{kg}$.
@@ -386,7 +388,7 @@ Where the curve is above the line of the weight, the net force points up and the
 **Find:** speed $v$ at the moment of leaving the plate
 **Principle:** The normal force of the plate upwards and the weight downwards act on the student, and the normal force is equal to the reading $F$ of the plate. By the impulse–momentum principle the impulse of the net force $F - G$ is the change in momentum, and the initial speed is zero. The impulse of the force of the plate is the area between the curve and the time axis, and the impulse of the weight is $G \cdot 0.40\,\text{s}$.
 **Reading the graph:** The area under the curve is estimated with trapezoids of width $0.05\,\text{s}$: the averages of the heights are $894$, $1250$, $1460$, $1510$, $1440$, $1240$, $850$ and $300\,\text{N}$, and their sum is $8944\,\text{N}$.
-**Formula:** $I = \Sigma F\,\Delta t = \Delta p$ and $\Sigma F = F - G$, so $A - G\,\Delta t = mv - 0 \quad\Rightarrow\quad v = \dfrac{A - G\,\Delta t}{m}$, where $A$ is the area under the curve
+**Formula:** $I = \Sigma F\,\Delta t = \Delta p$ and $\Sigma F = F - G$, so $A - G\,\Delta t = mv - 0$ $\quad\Rightarrow\quad v = \dfrac{A - G\,\Delta t}{m}$, where $A$ is the area under the curve
 **Conversions:** Not needed.
 **Substitution:** $A = 8944\,\text{N} \cdot 0.05\,\text{s} \approx 447\,\text{N}\cdot\text{s}$ and $G\,\Delta t = 687\,\text{N} \cdot 0.40\,\text{s} \approx 275\,\text{N}\cdot\text{s}$, so $I = 447\,\text{N}\cdot\text{s} - 275\,\text{N}\cdot\text{s} = 172\,\text{N}\cdot\text{s}$ and $v = \dfrac{172\,\text{N}\cdot\text{s}}{70.0\,\text{kg}} \approx 2.46\,\tfrac{\text{m}}{\text{s}}$
 **Answer:** The speed of the student at the moment of leaving the plate is about $2.5\,\text{m/s}$ upwards. Two significant figures are enough, because the area is an estimate and the impulse is the difference of two almost equal numbers.
@@ -396,7 +398,7 @@ Where the curve is above the line of the weight, the net force points up and the
 **Given:** $v = 2.46\,\text{m/s}$ (part c), $g = 9.81\,\text{m/s}^2$
 **Find:** rise height $h$ of the centre of mass from the point of leaving the plate
 **Principle:** In the air only the weight acts on the student, so mechanical energy is conserved. At the highest point the speed is zero, and the kinetic energy has changed into potential energy.
-**Formula:** $E_\text{k} = \tfrac{1}{2}mv^2$, $E_\text{p} = mgh$ and $E_\text{k} = E_\text{p}$, so $\tfrac{1}{2}mv^2 = mgh \quad\Rightarrow\quad h = \dfrac{v^2}{2g}$
+**Formula:** $E_\text{k} = \tfrac{1}{2}mv^2$, $E_\text{p} = mgh$ and $E_\text{k} = E_\text{p}$, so $\tfrac{1}{2}mv^2 = mgh$ $\quad\Rightarrow\quad h = \dfrac{v^2}{2g}$
 **Conversions:** Not needed.
 **Substitution:** $h = \dfrac{\left(2.46\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2}} \approx 0.31\,\text{m}$
 **Answer:** The centre of mass rises about $0.31\,\text{m}$ from the point of leaving the plate.
@@ -421,9 +423,9 @@ The accuracy of the video is limited by the frame rate: a higher frame rate woul
 - The graph is drawn as a broken line or the line of the weight is forgotten.
 
 ### Hyväksytään myös
-- In part c the area by counting squares, or as the difference between the area above the line of the weight and the negative area at the end, when the speed is about $2.3$–$2.6\,\text{m/s}$.
-- In part d the height calculated from the student's own speed from part c (for example $2.3$–$2.6\,\text{m/s}$ gives $0.27$–$0.34\,\text{m}$).
-- In part e the rise height via half of the flight time and the equation $v = g\tfrac{t}{2}$.
+- In part c the area by counting squares, or as the difference between the area above the line of the weight and the negative area at the end, when the speed is about $2.3$–$2.6\,\text{m/s}$. This fills the ticks *I calculated the area …* and *I subtracted the weight's …* in part c.
+- In part d the height calculated from the student's own speed from part c (for example $2.3$–$2.6\,\text{m/s}$ gives $0.27$–$0.34\,\text{m}$). This fills all the ticks of part d.
+- In part e the rise height via half of the flight time and the equation $v = g\tfrac{t}{2}$. This fills the tick *I used half of …* in part e.
 
 ## fy4-k7
 
@@ -431,7 +433,7 @@ The accuracy of the video is limited by the frame rate: a higher frame rate woul
 **Given:** $h = 1.50\,\text{m}$, $g = 9.81\,\text{m/s}^2$, initial speed zero
 **Find:** speed $v$ just before the impact
 **Principle:** Air resistance is negligible, so in the drop mechanical energy is conserved: potential energy is changed into kinetic energy.
-**Formula:** $E_\text{p} = mgh$, $E_\text{k} = \tfrac{1}{2}mv^2$ and $E_\text{k} = E_\text{p}$, so $mgh = \tfrac{1}{2}mv^2 \quad\Rightarrow\quad v = \sqrt{2gh}$
+**Formula:** $E_\text{p} = mgh$, $E_\text{k} = \tfrac{1}{2}mv^2$ and $E_\text{k} = E_\text{p}$, so $mgh = \tfrac{1}{2}mv^2$ $\quad\Rightarrow\quad v = \sqrt{2gh}$
 **Conversions:** Not needed.
 **Substitution:** $v = \sqrt{2 \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 1.50\,\text{m}} \approx 5.42\,\tfrac{\text{m}}{\text{s}}$
 **Answer:** The speed of the headform just before the impact is about $5.4\,\text{m/s}$, that is, about $20\,\text{km/h}$.
@@ -445,14 +447,14 @@ The accuracy of the video is limited by the frame rate: a higher frame rate woul
 **Formula:** $a = \dfrac{\Delta v}{\Delta t}$
 **Conversions:** $9.0\,\text{ms} = 0.0090\,\text{s}$
 **Substitution:** $a = \dfrac{5.42\,\tfrac{\text{m}}{\text{s}}}{0.0090\,\text{s}} \approx 600\,\tfrac{\text{m}}{\text{s}^2}$
-**Answer:** The stopping takes $9.0\,\text{ms}$, and the average acceleration is about $600\,\text{m/s}^2$, that is, about $61$ times $g$. The peak value $950\,\text{m/s}^2$ is greater because the acceleration is not constant: at the start of the impact the foam has only begun to compress, and at the end the speed is already small, so the acceleration is small at these moments. The average must therefore be smaller than the peak value.
+**Answer:** The stopping takes $9.0\,\text{ms}$, and the average acceleration is about $600\,\text{m/s}^2$, that is, about $61$ times $g$. The peak value $950\,\text{m/s}^2$ is greater because the acceleration is not constant: as the graph shows, the force of the foam, and so the acceleration, is small at the start and the end of the impact. The average must therefore be smaller than the peak value.
 **Reasonableness:** The area under the graph is the change in speed. The area under the arc is about $0.64$ times the area of the rectangle around it: $0.64 \cdot 950\,\tfrac{\text{m}}{\text{s}^2} \cdot 0.0090\,\text{s} \approx 5.5\,\text{m/s}$, almost the same as the speed of part a.
 
 ### c)
-**Given:** $m = 5.0\,\text{kg}$, $a = 600\,\text{m/s}^2$ upwards (part b), $g = 9.81\,\text{m/s}^2$
+**Given:** $m = 5.0\,\text{kg}$, $a \approx 603\,\text{m/s}^2$ upwards (the unrounded value from part b), $g = 9.81\,\text{m/s}^2$
 **Find:** average force $F$ of the helmet on the headform
 **Principle:** The headform is chosen as the body. The weight $\overline{G}$ downwards and the force of the helmet $\overline{F}$ upwards act on it. The headform slows down while moving downwards, so the acceleration points up. We choose up as the positive direction, and Newton's second law gives $F - G = ma$.
-**Formula:** $\Sigma F = ma$, $\Sigma F = F - G$ and $G = mg$, so $F - mg = ma \quad\Rightarrow\quad F = m\,(a + g)$
+**Formula:** $\Sigma F = ma$, $\Sigma F = F - G$ and $G = mg$, so $F - mg = ma$ $\quad\Rightarrow\quad F = m\,(a + g)$
 **Conversions:** Not needed.
 **Substitution:** $F = 5.0\,\text{kg} \cdot \left(603\,\tfrac{\text{m}}{\text{s}^2} + 9.81\,\tfrac{\text{m}}{\text{s}^2}\right) \approx 3060\,\text{N}$
 **Answer:** The helmet exerts on the headform an average force of about $3.1\,\text{kN}$ upwards.
@@ -462,7 +464,7 @@ The accuracy of the video is limited by the frame rate: a higher frame rate woul
 **Given:** compression $s_1 = 2.4\,\text{cm}$ and peak value $950\,\text{m/s}^2$ (measurement), new compression $s_2 = 1.0\,\text{cm}$, $v = 5.42\,\text{m/s}$, limit $2450\,\text{m/s}^2$
 **Find:** greatest acceleration of the thinner helmet and whether the helmet passes the impact test
 **Principle:** Speed $v$ is stopped over the compression distance $s$. When the acceleration is replaced by its average, the motion is uniformly decelerated and $v^2 = 2as$, so the average acceleration is inversely proportional to the compression. Because the shape of the graph stays the same, the peak value is also the same number of times the average as in the measurement.
-**Formula:** The work principle $E_{\text{k}0} + W = E_\text{k}$, where $W = -Fs$, $E_{\text{k}0} = \tfrac{1}{2}mv^2$, $E_\text{k} = 0$ and $F = ma$, so $\tfrac{1}{2}mv^2 = mas \quad\Rightarrow\quad a = \dfrac{v^2}{2s}$, and $a_\text{peak,2} = a_2 \cdot \dfrac{a_\text{peak,1}}{a_1}$
+**Formula:** The work principle $E_{\text{k}0} + W = E_\text{k}$, where $W = -Fs$, $E_{\text{k}0} = \tfrac{1}{2}mv^2$, $E_\text{k} = 0$ and $F = ma$, so $\tfrac{1}{2}mv^2 = mas$ $\quad\Rightarrow\quad a = \dfrac{v^2}{2s}$, and $a_\text{peak,2} = a_2 \cdot \dfrac{a_\text{peak,1}}{a_1}$
 **Conversions:** $2.4\,\text{cm} = 0.024\,\text{m}$ and $1.0\,\text{cm} = 0.010\,\text{m}$
 **Substitution:** The measured helmet: $a_1 = \dfrac{\left(5.42\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 0.024\,\text{m}} \approx 613\,\tfrac{\text{m}}{\text{s}^2}$, so the peak value is $\tfrac{950}{613} \approx 1.55$ times the average. This average calculated from the distance differs slightly from the $603\,\text{m/s}^2$ of part b calculated from the time, because the compression has been rounded to $2.4\,\text{cm}$; the difference does not change the conclusion. The thinner helmet: $a_2 = \dfrac{\left(5.42\,\tfrac{\text{m}}{\text{s}}\right)^2}{2 \cdot 0.010\,\text{m}} \approx 1470\,\tfrac{\text{m}}{\text{s}^2}$ and $a_\text{peak,2} \approx 1.55 \cdot 1470\,\tfrac{\text{m}}{\text{s}^2} \approx 2280\,\tfrac{\text{m}}{\text{s}^2}$.
 **Answer:** The greatest acceleration of the thinner helmet would be about $2300\,\text{m/s}^2$, that is, about $230$ times $g$. It stays below the limit $2450\,\text{m/s}^2$, so the helmet would pass this impact test, but only with a margin of about $7\,\%$.
@@ -489,5 +491,5 @@ The test is therefore a minimum requirement: a helmet reduces injuries in ordina
 - Milliseconds or centimetres are not converted to base units.
 
 ### Hyväksytään myös
-- In part c a solution with the impulse–momentum principle, when the impulse of the weight is taken into account.
-- In part d scaling directly with the ratio of the compressions, the average calculated with the equation $a = \tfrac{\Delta v}{\Delta t}$, or the ratio of the peak of the half sine wave to the average, $\tfrac{\pi}{2} \approx 1.57$, when the peak value comes out as $2200$–$2400\,\text{m/s}^2$.
+- In part c a solution with the impulse–momentum principle, when the impulse of the weight is taken into account. This fills all the ticks of part c.
+- In part d scaling directly with the ratio of the compressions, the average calculated with the equation $a = \tfrac{\Delta v}{\Delta t}$, or the ratio of the peak of the half sine wave to the average, $\tfrac{\pi}{2} \approx 1.57$, when the peak value comes out as $2200$–$2400\,\text{m/s}^2$. This fills all the ticks of part d.

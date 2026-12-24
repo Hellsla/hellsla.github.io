@@ -1,6 +1,6 @@
 [
   {
-    "q": "The uncertainty of the time is $0.2\\,\\text{s}$. How long a time must be measured at least for the relative uncertainty to be at most $2.0\\,\\%$?",
+    "q": "The uncertainty of the time is $0.2\\,\\text{s}$. What is the shortest time that must be measured for the relative uncertainty to be at most $2.0\\,\\%$?",
     "a": "$t \\ge \\dfrac{\\Delta t}{\\varepsilon_\\text{max}} = \\dfrac{0.2\\,\\text{s}}{0.020} = 10\\,\\text{s}$."
   },
   {

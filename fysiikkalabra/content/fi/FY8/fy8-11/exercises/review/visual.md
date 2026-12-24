@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c3c134567554661f
-SCOPE: delta numbers,reflow from cfaa581d1da02d25 base 4b05399
+CONTENT-HASH: 1257d8e7e7abeaed
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 11-11 task text (L2-1280-3, not part of the diff) — the reaction display wraps with "+ U → …" under the neutron and the next sentence starts with a stray ". Atomimassat ovat: uraani-235 235,0439282 u, …" — put the period inside/after the display so the sentence does not open with it, and write "uraani-235: $235{,}0439282\,\text{u}$" with a colon.
-- [Minor] No 390/360 px capture of an opened exercise solution (only 1280 px exist); phone width rests on `check_layout.py` 360/390 passing.
+(none)
 
 ## Checked
-- Delta: solutions.md Kaava steps of 11-1, 11-2, 11-4, 11-5, 11-6, 11-8, 11-9 and others re-set as "Q = Dm c^2, josta" plus an aligned block.
-- Opened contact sheets #49-#60 and #61-#72, full-size L2-1280-3 and L2-1280-4 (11-10, 11-11 solution). Principle first, then one equation per row, equals aligned, upright units, decimal comma, display fractions; blocks inside the solution cards, nothing clipped. Short Kaava lines (11-2) stay inline, which suits them.
+- Delta: own Playwright captures of the built preview at 360 px (packet listed none), scratchpad vis-small/.
+- Viewed crops with solutions open: 11-23 task, graph, Reasonableness; the changed formula line with "E = Q"; the worked solution with the Onkalo sentence (L3-04: part c, graph reading, answer ending); L3-05 Given.
+- Changed wording renders well; internal id "L3-03" is gone from both solutions; previous repetition in 11-23 is fixed. No .katex-error, scrollWidth 360.
+- answers.py change is a code comment only. Not opened: 1280 px, contact sheets, unchanged cards.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

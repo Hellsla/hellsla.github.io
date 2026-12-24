@@ -18,5 +18,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy8-fotonin-energia": "The energy of a photon is $E = hf = \\tfrac{hc}{\\lambda}$.",
+    "card:fy8-energiataso": "When an electron drops to a lower level, the energy difference can leave as a photon.",
+    "card:fy6-diodi": "A diode lets current through in the forward direction only, not in reverse.",
+    "card:fy6-potentiaaliero": "An electron accelerated by a voltage $U$ gets energy $eU$ from the electric field.",
+    "card:fy1-kulmakerroin": "The slope $k$ of a line tells how much $y$ changes when $x$ increases by one."
+  }
 }

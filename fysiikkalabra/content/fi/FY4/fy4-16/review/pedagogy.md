@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d50324318465ce01
+CONTENT-HASH: d02f844e398e4009
 
 ## Blocking
-- Ei ole.
+(none)
 
 ## Polish
-- inquiry.json (pred-2, kelkka-taulukko) — the sled table is the evidence for the lesson's own Miksi question and for pred-2, but it sits in the closed "Lisää tutkittavaa" box under the lift graph; a student who skips the box has no evidence to test pred-2 or the conclusion's second half — fix: keep as is only if the box opens by default, or name the table in the lift task's neighbourhood (e.g. open the box when pred-2 is revealed).
-- inquiry.json (pysahdy "Hissi tasaisella nopeudella", pred-1, hissi-data, check-1, Yleinen virhekäsitys) — the same constant-velocity lift question is asked four to five times; trim one (e.g. the check-1 could use a decelerating lift) to keep the workload at an hour.
-- inquiry.json `siirto` hint 1 — "Ilmanvastuksen voimaa ei anneta, joten kumpi työkalu sopii?" nearly names the tool; ask only which energies change and let the student choose the tool.
-- lesson.md "Kelkkamäki" pysahdy answer "Loivassa" — correct, but compare with the theory: say "kitka tekee työn $-\mu mg x$, ja vaakamatka $x_1$ on loivassa suurempi" so the answer already uses the horizontal-distance idea the next section formalises.
-- lesson.md Ydinajatus — the first paragraph is dense (about 130 words); split after "Kuviosta nähdään, mitkä voimat vaikuttavat ja mihin suuntiin."
+- content/fi/FY4/fy4-16/inquiry.json:286 (siirto, Voimakuvio) — "keskiarvona 45 kJ / 40 m" uses the energy before it has been calculated — write "Ilmanvastus on painoa suurempi" there and keep the average in Järkevyys.
+- content/fi/FY4/fy4-16/inquiry.json:156 — the aligned sum chain breaks mid-sum and reads as "10,4 + 49,6 = 16,5" — one sum per row.
+- content/fi/FY4/fy4-16/inquiry.json:251 — display maths is followed by ", kun paino on 177 N" — write "$T \approx 150\,\text{N}$, kun laukun paino on $177\,\text{N}$."
 
 ## Checked
-- Delta: siirtotehtävän kolmannessa vihjeessä "jouleet" -> "joulet". Muoto on oikea, ohjaus ja sisältö ennallaan; vastausta ei paljasteta aiempaa enempää.
-- Numerot, symbolit ja rakenne ennallaan.
+- Delta review (with the inquiry.json diff read from git, which the packet did not print).
+- Siirto at 40 m: prompt, answer, all four mistake values, solution and diagram agree; hints hold no numbers.
+- Siirto still needs the force diagram and a choice of tool; level and workload unchanged.
+- Hook no longer says that the steep-side sledge slides farther, so less is disclosed; the question is still clear and the experiments show it.

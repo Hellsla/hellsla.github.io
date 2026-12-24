@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: aaca09d118128686
+CONTENT-HASH: 3678aed3d15c3270
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] unit.md Key idea — the ratio $e/m$ is now stated twice ("gives the ratio e/m" and "a fixed ratio e/m") — drop "and gives the ratio $e/m$" from the first sentence.
+- none
 
 ## Checked
-- Delta review of `f811d9ee..HEAD`; captures current for the hash (stamp.txt).
-- Own renders at 390 and 1280 px (both viewed): the spreadsheet model answer ($6.57$), Key idea, the group prompt and its model, the teacher's criterion. No overflow or KaTeX error.
-- No figure or table changed; the tables noted in the earlier round were not re-reviewed.
+- Delta review of commits up to 3e5e98dda5, not a full review. Built English preview served locally, changed places captured at 360 and 1280 px; no KaTeX error, horizontal overflow or raw markup.
+- Station table at both widths: the new video link in the double-slit row is visible, wraps cleanly and keeps "(in Finnish), about 7 min".
 
-## Scores
-illustrations 5 · typography 5 · Finnish (English wording) 4 · accessibility 5
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

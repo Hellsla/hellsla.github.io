@@ -116,17 +116,17 @@ Liikemäärä säilyy, kun ulkoisten voimien summa on nolla tai niiden impulssi 
   <foreignObject x="82" y="531.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta E_\text{k} = 0$</div></foreignObject>
   <path d="M4,559.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,564)">
-  <rect x="54" y="6" width="6" height="52" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
-  <circle cx="45" cy="33" r="6" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
-  <path d="M4,18 L36,18" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
-  <path d="M31.2,15.4 L36,18 L31.2,20.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="13" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}$</div></foreignObject>
-  <path d="M36,50 L4,50" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
-  <path d="M8.8,52.6 L4,50 L8.8,47.4" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="13" y="52.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}'$</div></foreignObject>
-  <path d="M39,33 L24,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M28.8,35.6 L24,33 L28.8,30.4" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="25" y="35.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
+  <rect x="41" y="6" width="6" height="52" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="33.5" cy="33" r="6" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M3,18 L27,18" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M22.2,15.4 L27,18 L22.2,20.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="8" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}$</div></foreignObject>
+  <path d="M27,50 L3,50" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M7.8,52.6 L3,50 L7.8,47.4" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="8" y="52.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}'$</div></foreignObject>
+  <path d="M61,33 L41,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M45.8,35.6 L41,33 L45.8,30.4" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="49" y="15.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
   </g>
   <foreignObject x="78" y="572" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{voima vaikuttaa tietyn ajan}$</div></foreignObject>
   <foreignObject x="78" y="597" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{impulssi}$</div></foreignObject>
@@ -247,17 +247,17 @@ Liikemäärä säilyy, kun ulkoisten voimien summa on nolla tai niiden impulssi 
   <foreignObject x="440" y="257.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta E_\text{k} = 0$</div></foreignObject>
   <path d="M362,285.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,290)">
-  <rect x="54" y="6" width="6" height="52" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
-  <circle cx="45" cy="33" r="6" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
-  <path d="M4,18 L36,18" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
-  <path d="M31.2,15.4 L36,18 L31.2,20.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="13" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}$</div></foreignObject>
-  <path d="M36,50 L4,50" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
-  <path d="M8.8,52.6 L4,50 L8.8,47.4" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="13" y="52.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}'$</div></foreignObject>
-  <path d="M39,33 L24,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M28.8,35.6 L24,33 L28.8,30.4" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="25" y="35.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
+  <rect x="41" y="6" width="6" height="52" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="33.5" cy="33" r="6" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M3,18 L27,18" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M22.2,15.4 L27,18 L22.2,20.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="8" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}$</div></foreignObject>
+  <path d="M27,50 L3,50" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M7.8,52.6 L3,50 L7.8,47.4" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="8" y="52.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}'$</div></foreignObject>
+  <path d="M61,33 L41,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M45.8,35.6 L41,33 L45.8,30.4" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="49" y="15.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
   </g>
   <foreignObject x="78" y="298" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{voima vaikuttaa tietyn ajan}$</div></foreignObject>
   <foreignObject x="78" y="323" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{impulssi}$</div></foreignObject>
@@ -378,17 +378,17 @@ Liikemäärä säilyy, kun ulkoisten voimien summa on nolla tai niiden impulssi 
   <foreignObject x="798" y="173.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta E_\text{k} = 0$</div></foreignObject>
   <path d="M720,201.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,206)">
-  <rect x="54" y="6" width="6" height="52" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
-  <circle cx="45" cy="33" r="6" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
-  <path d="M4,18 L36,18" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
-  <path d="M31.2,15.4 L36,18 L31.2,20.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="13" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}$</div></foreignObject>
-  <path d="M36,50 L4,50" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
-  <path d="M8.8,52.6 L4,50 L8.8,47.4" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="13" y="52.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}'$</div></foreignObject>
-  <path d="M39,33 L24,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M28.8,35.6 L24,33 L28.8,30.4" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="25" y="35.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
+  <rect x="41" y="6" width="6" height="52" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="33.5" cy="33" r="6" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M3,18 L27,18" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M22.2,15.4 L27,18 L22.2,20.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="8" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}$</div></foreignObject>
+  <path d="M27,50 L3,50" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M7.8,52.6 L3,50 L7.8,47.4" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="8" y="52.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}'$</div></foreignObject>
+  <path d="M61,33 L41,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M45.8,35.6 L41,33 L45.8,30.4" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="49" y="15.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
   </g>
   <foreignObject x="78" y="214" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{voima vaikuttaa tietyn ajan}$</div></foreignObject>
   <foreignObject x="78" y="239" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{impulssi}$</div></foreignObject>

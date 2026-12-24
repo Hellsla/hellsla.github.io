@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7c93a5461c9c4696
+CONTENT-HASH: b276032396e3f3db
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] solutions.md, inelastic energy-loss task Formula: "$v' = ...$; The decrease ..." still has a capital after the semicolon; use a full stop or lower case.
-- [Minor] Round 1 polish (pendulum "equals", 110-word elastic-collision paragraph) unchanged; optional.
+- [Minor] exercises/solutions.md, first task (15-13 set, fy4-10-L1-01) Sijoitus — the fixed row breaks split the bracket on wide screens too (seen in source, 1280 px not captured) — accept, or let the build wrap it only on a phone.
 
 ## Checked
-- Round 3 delta (solutions.md, one Formula line: "so $\Delta E$ equals ..."). Opened content/en/FY4/fy4-10/review/shots/fy4-10-open-exercises-L2-1280-3.png (the task's Substitution, Answer, Reasonableness, wrapped $\Delta E$ rows, and the start of the next task).
-- The "equals" split reads well, no clipping, layout intact. Hash unchanged at end.
+- Own 390 px captures of the built preview page, details opened: first task's Sijoitus (four aligned rows, bracket breaks before +, = in one column, inside its box).
+- "Find the error" task (L2-07) student solution: wraps before the final =, fraction and unit intact.
+- No KaTeX errors, page width 390 px. Delta only.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

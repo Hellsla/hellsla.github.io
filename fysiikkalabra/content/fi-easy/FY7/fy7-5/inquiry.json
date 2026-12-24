@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Käämiin syntyy jännite vain, kun sen läpi kulkeva magneettivuo muuttuu. Luvussa on kolme asiaa. Magneettivuo on $\\Phi = BA$. Induktiolaki on $e_\\text{ka} = -N \\cdot \\Delta\\Phi : \\Delta t$, ja jännite on vuon kuvaajan kulmakerroin. Liikkuvan tangon jännite $e = vBl$ johdetaan tangon elektroneihin kohdistuvasta magneettisesta voimasta. Simulaatiossa käämi kulkee kenttäalueen läpi, ja kuvaajat $\\Phi(t)$ ja $e(t)$ piirtyvät.",
+  "contribution": "Käämiin syntyy jännite vain, kun sen läpi kulkeva magneettivuo muuttuu. Luvussa on kolme asiaa. Magneettivuo on $\\Phi = BA$. Induktiolaki on $e_\\text{ka} = -N \\cdot \\Delta\\Phi : \\Delta t$. Siinä $\\Delta\\Phi : \\Delta t$ on vuon kuvaajan kulmakerroin. Liikkuvan tangon jännite $e = vBl$ johdetaan tangon elektroneihin kohdistuvasta magneettisesta voimasta. Simulaatiossa käämi kulkee kenttäalueen läpi, ja kuvaajat $\\Phi(t)$ ja $e(t)$ piirtyvät.",
   "learn": [
     "laskemaan magneettivuon ja käämiin syntyvän induktiojännitteen induktiolain avulla.",
     "päättelemään induktiojännitteen magneettivuon kuvaajan kulmakertoimesta.",
@@ -99,9 +99,9 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "Neliön muotoinen käämi kulkee tasaisella vauhdilla magneettikentän alueen läpi. Käynnistä liike ja seuraa, miten magneettivuo ja induktiojännite muuttuvat ajan kuluessa.",
-      "howto": "Valitse käämin vauhti $v$, magneettivuon tiheys $B$ ja kierrosten lukumäärä $N$. Paina sitten *Käynnistä*. Käämi lähtee kentän vasemmalta puolelta ja kulkee alueen läpi. Vihreät ristit kuvaavat magneettikenttää, joka osoittaa paperiin päin. Sininen nuoli kuvaa käämin nopeutta. Kuvaajat piirtyvät liikkeen aikana. Ylempi kuvaaja on yhden kierroksen läpi kulkeva magneettivuo $\\Phi$. Alempi kuvaaja on käämin induktiojännite $e$. Kun käämi on kulkenut kentän läpi, lukemat-riville tulevat sisääntulon jännite, sen kesto ja jännite kentän sisällä. *Nopeus*-valikko muuttaa vain animaation tahtia, ei käämin vauhtia. Jos muutat säätimiä kesken liikkeen, käämi palaa alkuun.",
-      "model": "Käämi on neliö, jonka sivu on $l = 0{,}10\\,\\text{m}$. Kenttä on homogeeninen $0{,}20\\,\\text{m}$:n levyisellä alueella. Alueen ulkopuolella kenttä on nolla. Kentän reuna on terävä. Käämin pystysuorat sivut ovat koko ajan kentän alueen korkeudella. Käämi liikkuu tasaisella vauhdilla, eikä mikään jarruta sitä. Jännitemittari ei ota virtaa, joten käämissä ei kulje virtaa. Lukemat ovat mallin laskemia arvoja, eivät mittauksia.",
+      "text": "Neliön muotoinen käämi kulkee magneettikentän alueen läpi. Käynnistä tasainen liike tai liikuta käämiä itse. Seuraa, miten magneettivuo ja induktiojännite muuttuvat.",
+      "howto": "Valitse käämin vauhti $v$, magneettivuon tiheys $B$ ja kierrosten lukumäärä $N$. Paina sitten *Käynnistä*. Käämi lähtee kentän vasemmalta puolelta ja kulkee alueen läpi. Vihreät ristit kuvaavat magneettikenttää, joka osoittaa paperiin päin. Sininen nuoli kuvaa käämin nopeutta. Kuvaajat piirtyvät liikkeen aikana. Ylempi kuvaaja on yhden kierroksen läpi kulkeva magneettivuo $\\Phi$. Alempi kuvaaja on käämin induktiojännite $e$. Kun käämi on kulkenut kentän läpi, lukemat-riville tulevat sisääntulon jännite, sen kesto ja jännite kentän sisällä. *Nopeus*-valikko muuttaa vain animaation tahtia, ei käämin vauhtia. Jos muutat säätimiä kesken liikkeen, käämi palaa alkuun. Kun valitset *liikuta itse*, vedä käämiä tai siirrä sitä nuolinäppäimillä.",
+      "model": "Käämi on neliö, jonka sivu on $l = 0{,}10\\,\\text{m}$. Kenttä on homogeeninen $0{,}20\\,\\text{m}$:n levyisellä alueella. Alueen ulkopuolella kenttä on nolla. Kentän reuna on terävä. Käämin pystysuorat sivut ovat koko ajan kentän alueen korkeudella. Kun käämi liikkuu samalla vauhdilla, mikään ei jarruta sitä. Jännitemittari ei ota virtaa, joten käämissä ei kulje virtaa. Lukemat ovat mallin laskemia arvoja, eivät mittauksia. Kun liikutat käämiä itse, jännite lasketaan sinun vauhdistasi. Kun liikutat käämiä itse, sen vauhti on enintään $0{,}5\\,\\text{m/s}$.",
       "calc": "Käämin etusivu on matkan $x$ kentän sisällä. Silloin yhden kierroksen läpi kulkeva vuo on $\\Phi = B \\cdot l \\cdot x$, kunnes koko käämi on kentässä. Sisääntulon aikana $x$ kasvaa tasaisesti, joten induktiojännite on\n\n$$e = -N\\frac{\\Delta\\Phi}{\\Delta t} = -NBlv$$\n\nKentän sisällä vuo on vakio $\\Phi = Bl^2$, joten $e = 0$. Ulostulon aikana vuo pienenee yhtä nopeasti kuin se kasvoi, joten $e = +NBlv$. Sisääntulo kestää ajan $\\Delta t = l : v$. Miinusmerkin merkitys selviää luvussa *Lenzin laki ja pyörrevirrat*."
     },
     {
@@ -298,7 +298,7 @@
           "feedback": "Käämin läpi kulkee suuri vuo, mutta se ei muutu, joten jännitettä ei synny. Induktiojännite riippuu vuon muutosnopeudesta $\\Delta\\Phi : \\Delta t$, ei vuon suuruudesta."
         },
         {
-          "text": "Käämi liikkuu suoraviivaisesti kääntymättä kokonaan homogeenisen kentän sisällä.",
+          "text": "Käämi on kokonaan homogeenisen kentän sisällä ja liikkuu suoraviivaisesti, eikä se käänny.",
           "feedback": "Käämi on kokonaan homogeenisessa kentässä. Silloin sen läpi kulkeva vuo $\\Phi = BA$ pysyy samana, vaikka käämi liikkuu. Vuo ei muutu, joten jännite on nolla. Näin kävi myös simulaatiossa kentän sisällä."
         },
         {
@@ -339,7 +339,7 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "3. Selitä: jännite liikkuvassa tangossa",
-      "prompt": "Metallitanko liikkuu kohtisuoraan magneettikenttää vastaan. Selitä, miksi tangon päiden välille syntyy jännite. Selitä myös, miksi jännite ei kasva rajatta vaan asettuu arvoon $e = vBl$.",
+      "prompt": "Metallitanko liikkuu kohtisuoraan magneettikenttää vastaan. Selitä, miksi tangon päiden välille syntyy jännite. Selitä myös, miksi jännite ei kasva rajatta vaan asettuu arvoon $e = vBl$. Mitä tapahtuu, jos tanko on paikallaan?",
       "model": "Tangon mukana liikkuvat myös sen johtavuuselektronit. Magneettikenttä kohdistaa liikkuvaan varaukseen voiman $F_\\text{m} = |q|vB$. Voima on kohtisuorassa nopeutta ja kenttää vastaan eli tangon suuntainen. Elektronit siirtyvät tangon toiseen päähän, joka tulee negatiiviseksi. Toiseen päähän jää positiivinen varaus. Varausten väliin syntyy tangon sisälle sähkökenttä $E$. Se kohdistaa elektroneihin vastakkaissuuntaisen voiman $F_\\text{s} = |q|E$. Elektroneja siirtyy, kunnes voimat ovat yhtä suuret: $|q|E = |q|vB$ eli $E = vB$. Homogeenisessa kentässä jännite on $El$, joten $e = vBl$. Suuremmalla nopeudella magneettinen voima on suurempi. Silloin tasapainoon tarvitaan suurempi sähkökenttä, ja jännite on suurempi. Paikallaan olevaan tankoon jännitettä ei synny, koska magneettinen voima on nolla.",
       "criteria": [
         "Kerron, että magneettikenttä kohdistaa tangon mukana liikkuviin elektroneihin voiman $|q|vB$ tangon suuntaan.",

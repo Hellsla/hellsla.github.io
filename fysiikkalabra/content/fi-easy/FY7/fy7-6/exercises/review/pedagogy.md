@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 75065823e5630611
+CONTENT-HASH: b8be1fed5a5c6e95
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- solutions.md (fy7-6-L3-05, Periaate) — "Kenttä on verrannollinen" can be read as the magnetic field, which is given as constant — write "Sähkökenttä on verrannollinen levyn paksuuteen."
 
 ## Checked
-- Delta (Kaava-vaihe): perusyhtälö tai peruslaki ensin, sitten johdettu kaava, symbolinen sieventäminen ja vasta sitten sijoitus; järjestys on looginen ja seurattavissa.
-- Kaavarivit ovat samat kuin suomenkielisessä, jo hyväksytyssä versiossa; muuttuneet rivit eivät muuta lukuja, yksiköitä tai vastauksia.
-- Sijoitus käyttää viimeistä symbolista muotoa; Periaate-vaihe ja Kaava-vaihe täsmäävät.
-- Selkeä suomi: ei uusia vaikeita sanoja; Mallivastausten kappalejako parantaa luettavuutta.
-- Hash sama alussa ja lopussa.
+- Mistake values (all added entries) match the error each feedback names; feedback points to the repair without stating the answer.
+- L2-04 and L2-05 reasonableness rewrites are correct and followable.
+- L1-06 model answer now names the options by content, matching the shuffled choices.
+- L3-05's E-field reasoning only backs the given quadratic relation; the calculation does not depend on it.
+- Language checked: fi (selkokieli).

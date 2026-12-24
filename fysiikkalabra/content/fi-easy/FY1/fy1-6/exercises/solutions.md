@@ -123,7 +123,7 @@
 ## fy1-6-L1-06
 **Kysytty:** osuuko vasara vai höyhen ensin Kuun pintaan vai osuvatko ne yhtä aikaa.
 **Periaate:** Kuussa ei ole ilmakehää, joten ilmanvastusta ei ole. Kappaleet ovat vapaassa pudotuksessa. Silloin levosta lähteneen kappaleen nopeus on $v = g\,t$. Putoamiskiihtyvyys $g$ on sama kaikille kappaleille. Massalla ei ole väliä.
-**Mallivastaus:** Vasara ja höyhen osuvat maahan yhtä aikaa. Molempien nopeus kasvaa joka sekunti saman verran ($1{,}62\,\text{m/s}$ Kuussa). Niillä on siis koko matkan sama nopeus. Maassa höyhen putoaa hitaammin vain siksi, että ilma hidastaa eniten kevyttä ja leveää kappaletta.
+**Mallivastaus:** Vasara ja höyhen osuvat maahan yhtä aikaa. Molempien nopeus kasvaa joka sekunti saman verran ($1{,}62\,\text{m/s}$ Kuussa). Niiden nopeudet ovat siis joka hetki yhtä suuret. Maassa höyhen putoaa hitaammin vain siksi, että ilma hidastaa eniten kevyttä ja leveää kappaletta.
 
 ## fy1-6-L1-07
 **Kysytty:** mitä $(t, v)$-suoran kulmakerroin $9{,}8\,\text{m/s}^2$ kertoo.
@@ -166,7 +166,7 @@
 ## fy1-6-L2-07
 **Annettu:** kappaleen pituus $L = 5{,}0\,\text{cm}$; portti 1: $\Delta t_\text{valo,1} = 25{,}0\,\text{ms}$ ja valokatkoksen puolivälin hetki $t_1 = 0{,}320\,\text{s}$; portti 2: $\Delta t_\text{valo,2} = 11{,}1\,\text{ms}$ ja valokatkoksen puolivälin hetki $t_2 = 0{,}575\,\text{s}$
 **Kysytty:** putoamiskiihtyvyys $g$ yksikössä $\text{m/s}^2$
-**Periaate:** Kappaleen nopeus portissa on kappaleen pituus jaettuna ajalla, jonka valo on ollut katkennut: $v = \dfrac{L}{\Delta t_\text{valo}}$.
+**Periaate:** Kappaleen nopeus portissa on kappaleen pituus jaettuna ajalla, jonka valo on ollut katki: $v = \dfrac{L}{\Delta t_\text{valo}}$.
 
 Tämä on keskinopeus katkoksen aikana. Tasaisesti kiihtyvässä liikkeessä se on yhtä suuri kuin nopeus katkoksen puolivälissä. Siksi kello merkitsee hetken, jolloin katkos on puolivälissä.
 

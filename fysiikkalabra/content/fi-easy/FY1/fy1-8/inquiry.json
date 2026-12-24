@@ -141,12 +141,12 @@
       "prompt": "Ryhmä C tutkii, miten paristojen määrä vaikuttaa leluauton nopeuteen. Ensin ryhmä ajaa uudella autolla, jossa on kaksi paristoa. Auto ajaa lattialla. Sitten ryhmä ajaa vanhalla autolla, jossa on neljä paristoa. Tämä auto ajaa matolla. Nopeus on toisella kerralla pienempi. Mikä on suunnitelman olennaisin puute?",
       "choices": [
         {
-          "text": "Useampi asia muuttuu yhtä aikaa: paristot, auto ja alusta. Nopeuden muutoksen syytä ei voi päätellä.",
+          "text": "Paristot, auto ja alusta muuttuvat yhtä aikaa. Siksi syytä ei voi päätellä.",
           "correct": true,
           "feedback": "Oikein. Reilussa kokeessa muutetaan vain paristojen määrää. Auto ja alusta pidetään samoina. Nyt hidastumisen syy voi olla matto, vanha auto tai paristot, eikä mittaus erottele niitä."
         },
         {
-          "text": "Paristojen määrä pitäisi mitata eikä valita itse.",
+          "text": "Paristojen määrää ei saisi valita itse, vaan se pitäisi aina mitata kokeessa.",
           "feedback": "Tutkija valitsee paristojen määrän itse, koska juuri sen vaikutusta tutkitaan. Mitataan auton nopeus. Pahin puute on silti se, että muutkin asiat muuttuvat."
         },
         {
@@ -192,9 +192,9 @@
       "prompt": "Oppilas suunnittelee kokeen, jossa auton nopeus on $0{,}60\\,\\text{m/s}$ ja ajan epävarmuus $0{,}2\\,\\text{s}$. Suhteellisen epävarmuuden raja on $5\\,\\%$. Hän laskee lyhimmän matkan:\n\n$$\\begin{aligned} s_\\text{min} &= \\frac{v\\,\\Delta t}{\\varepsilon_\\text{max}} \\\\ &= \\frac{0{,}60\\,\\text{m/s} \\cdot 0{,}2\\,\\text{s}}{5} \\\\ &= 0{,}024\\,\\text{m} \\end{aligned}$$\n\nMissä on virhe?",
       "choices": [
         {
-          "text": "Prosenttia ei muutettu desimaaliluvuksi: $5\\,\\% = 0{,}050$, joten oikea matka on $$\\begin{aligned} &0{,}60\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot 0{,}2\\,\\text{s} : 0{,}050 \\\\ &= 2{,}4\\,\\text{m} \\end{aligned}$$.",
+          "text": "Prosenttia ei muutettu desimaaliluvuksi: $5\\,\\% = 0{,}050$.",
           "correct": true,
-          "feedback": "Oikein. Suhteellinen epävarmuus $\\varepsilon$ on osamäärä, joten $5\\,\\%$ pitää sijoittaa lukuna $0{,}050$. Virheen olisi voinut huomata järkevyystarkistuksella. Käsikellolla ei voi mitata parin senttimetrin matkaa, kun aikaa on alle sekunti."
+          "feedback": "Oikein. Oikea matka on $s = 2{,}4\\,\\text{m}$. Laskuna $$\\begin{aligned} &0{,}60\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot 0{,}2\\,\\text{s} : 0{,}050 \\\\ &= 2{,}4\\,\\text{m} \\end{aligned}$$. Suhteellinen epävarmuus $\\varepsilon$ on osamäärä, joten $5\\,\\%$ pitää sijoittaa lukuna $0{,}050$. Virheen olisi voinut huomata järkevyystarkistuksella. Käsikellolla ei voi mitata parin senttimetrin matkaa, kun aikaa on alle sekunti."
         },
         {
           "text": "Kaava on väärä: matka pitäisi laskea jakamalla epävarmuus nopeudella.",
@@ -240,7 +240,7 @@
       "core": true,
       "title": "Suunnittele oma tutkimus",
       "prompt": "Valitse jokin ilmiö, jota voit tutkia koulussa tai kotona. Ilmiön suureiden pitää olla mitattavissa. Esimerkkejä ovat kävelyn tai pallon vierimisen nopeus, veden jäähtyminen kupissa tai kumilenkin venyminen. Kirjoita suunnitelma. Siinä on nämä osat: tutkimuskysymys, hypoteesi, muutettava, mitattava ja vakioitavat muuttujat, mittausalue ja toistot sekä se, miten teet pöytäkirjan.",
-      "model": "Tutkimuskysymys: miten pallon vierimiseen kuluva aika riippuu matkasta tasaisella lattialla? Pallo päästetään aina samasta kohdasta lyhyen lähtörampin yli. Aika alkaa, kun pallo ohittaa lattialle merkityn alkuviivan. Silloin vauhti on jo tasaantunut. Hypoteesi: pallon nopeus lattialla pysyy likimain vakiona. Siksi kulkuaika on suoraan verrannollinen matkaan, $s = vt$. Jos nopeus $s : t$ pienenee selvästi, kun matka kasvaa, hypoteesi on väärä. Muutettava muuttuja on matka alkuviivasta (esimerkiksi $1{,}6$–$3{,}2\\,\\text{m}$ viidellä tasavälisellä arvolla). Mitattava muuttuja on aika käsikellolla. Vakioidaan pallo, rampin korkeus ja lähtökohta, alusta sekä lähtötapa (pallo päästetään irti ilman työntöä). Esikokeessa pallon nopeus on noin $0{,}4\\,\\text{m/s}$. Oikea pallo hidastuu vierimisen aikana hieman vierimisvastuksen takia. Koe testaa siis myös sen, onko nopeus riittävän vakio. Ajanoton epävarmuus on noin $0{,}2\\,\\text{s}$. Lyhimmällä matkalla aikaa pitää siis olla vähintään $4\\,\\text{s}$, jotta suhteellinen epävarmuus on enintään $5\\,\\%$. Matka $1{,}6\\,\\text{m}$ antaa ajan $4\\,\\text{s}$. Teen jokaisesta matkasta kolme toistoa. Kirjaan pöytäkirjaan jokaisen lukeman yksiköineen sekä havainnot, kuten ”pallo osui seinään”. Esikoe kertoo, onko matka riittävä.",
+      "model": "Tutkimuskysymys: miten pallon vierimiseen kuluva aika riippuu matkasta tasaisella lattialla? Pallo päästetään aina samasta kohdasta lyhyen lähtörampin yli. Aika alkaa, kun pallo ohittaa lattialle merkityn alkuviivan. Silloin vauhti on jo tasaantunut. Hypoteesi: pallon nopeus lattialla pysyy likimain vakiona. Siksi kulkuaika on suoraan verrannollinen matkaan, $s = vt$. Jos nopeus $s : t$ pienenee selvästi, kun matka kasvaa, hypoteesi on väärä. Muutettava muuttuja on matka alkuviivasta (esimerkiksi $1{,}6$–$3{,}2\\,\\text{m}$ viidellä tasavälisellä arvolla). Mitattava muuttuja on aika käsikellolla. Vakioidaan pallo, rampin korkeus ja lähtökohta, alusta sekä lähtötapa (pallo päästetään irti ilman työntöä). Esikokeessa pallon nopeus on noin $0{,}4\\,\\text{m/s}$. Oikea pallo hidastuu vierimisen aikana hieman vierimisvastuksen takia. Koe testaa siis myös sen, onko nopeus riittävän vakio. Ajanoton epävarmuus on noin $0{,}2\\,\\text{s}$. Lyhimmällä matkalla aikaa pitää siis olla vähintään $4\\,\\text{s}$, jotta suhteellinen epävarmuus on enintään $5\\,\\%$. Matka $1{,}6\\,\\text{m}$ antaa ajan $4\\,\\text{s}$. Teen jokaisesta matkasta kolme toistoa. Kirjaan pöytäkirjaan jokaisen lukeman yksikköineen sekä havainnot, kuten ”pallo osui seinään”. Esikoe kertoo, onko matka riittävä.",
       "criteria": [
         "Kysymys on mitattavissa, ja hypoteesista seuraa ennuste, joka voi osoittautua vääräksi.",
         "Nimesin muutettavan, mitattavan ja vähintään kaksi vakioitavaa muuttujaa.",
@@ -272,12 +272,12 @@
           "feedback": "Tämä on arvio, ei hypoteesi. Mikään mittaus ei kerro, mitä ”hyvä” tarkoittaa. Hypoteesista pitää seurata mitattava ennuste."
         },
         {
-          "text": "Jos auton akselit öljytään, auto kulkee saman matkan lyhyemmässä ajassa kuin ennen öljyämistä.",
+          "text": "Jos akselit öljytään, auto kulkee saman matkan lyhyemmässä ajassa.",
           "correct": true,
           "feedback": "Oikein. Hypoteesi ennustaa mitattavan eron (aika lyhenee). Mittaus voi osoittaa sen vääräksi. Reilussa kokeessa auto, paristot, matka ja alusta pidetään samoina."
         },
         {
-          "text": "Tutkitaan, mitä auton akseleille tapahtuu öljyn kanssa.",
+          "text": "Tutkitaan, mitä auton akseleille tapahtuu, kun niihin lisätään öljyä.",
           "feedback": "Tämä on aihe, ei hypoteesi. Siinä ei ole ennustetta, jonka mittaus voisi kumota."
         },
         {
@@ -351,7 +351,7 @@
         "Muotoilen johtopäätöksen niin, että siinä on tulos epävarmuuksineen ja vastaus tutkimuskysymykseen.",
         "Mainitsen, mitä vielä pitäisi tutkia tai mikä jäi epävarmaksi."
       ],
-      "model": "Yksi koe ei voi todistaa hypoteesia oikeaksi. Se voi antaa hypoteesille tukea, jos tulos osuu ennusteeseen epävarmuuden rajoissa. Se voi myös kumota hypoteesin. Johtopäätöksessä pitää olla tulos epävarmuuksineen, esimerkiksi $v = 0{,}42\\,\\text{m/s} \\pm 0{,}02\\,\\text{m/s}$. Tulos pitää myös vertailla ennusteeseen: tulos sopii ennusteeseen, joten mittaus tukee hypoteesia. Lisäksi on kerrottava, millä ehdoilla tulos on saatu, esimerkiksi tietyllä autolla ja alustalla. On kerrottava myös, mitä jäi tutkimatta, kuten pidemmät matkat. Näin toinen voi arvioida, kuinka paljon johtopäätökseen voi luottaa."
+      "model": "Yksi koe ei voi todistaa hypoteesia oikeaksi. Se voi antaa hypoteesille tukea, jos tulos osuu ennusteeseen epävarmuuden rajoissa. Se voi myös kumota hypoteesin. Johtopäätöksessä pitää olla tulos epävarmuuksineen, esimerkiksi $v = 0{,}42\\,\\text{m/s} \\pm 0{,}02\\,\\text{m/s}$. Tulosta pitää myös verrata ennusteeseen: tulos sopii ennusteeseen, joten mittaus tukee hypoteesia. Lisäksi on kerrottava, millä ehdoilla tulos on saatu, esimerkiksi tietyllä autolla ja alustalla. On kerrottava myös, mitä jäi tutkimatta, kuten pidemmät matkat. Näin toinen voi arvioida, kuinka paljon johtopäätökseen voi luottaa."
     },
     {
       "id": "lahtolippu",

@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Kuormitettu paristo",
+ "variantit": {
+  "virta": {
+   "tilanne": {
+    "aa": "AA-pariston lähdejännite (jännite ilman virtaa) on ${{E}}\\,\\text{V}$. Sisäinen resistanssi (pariston oma vastus) on ${{rs}}\\,\\Omega$. Paristoon kytketään vastus ${{R}}\\,\\Omega$.",
+    "yhdeksan": "Yhdeksän voltin pariston lähdejännite (jännite ilman virtaa) on ${{E}}\\,\\text{V}$. Sisäinen resistanssi (pariston oma vastus) on ${{rs}}\\,\\Omega$. Paristoon kytketään vastus ${{R}}\\,\\Omega$."
+   },
+   "kysymys": "Kuinka suuri virta kulkee? Vastaa ampeereina.",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $E={{E}}\\,\\text{V}$, $R_\\text{s}={{rs}}\\,\\Omega$ ja $R={{R}}\\,\\Omega$. Kysytään: virta $I$.",
+    "**Idea.** Sisäinen resistanssi on sarjassa vastuksen kanssa.",
+    "**Kaava.** $E-R_\\text{s}I-RI=0$, joten $I=\\dfrac{E}{R+R_\\text{s}}$.",
+    "**Yksiköt.** Muunnoksia ei tarvita.",
+    "**Sijoita.** $I=\\dfrac{ {{E}}\\,\\text{V} }{ {{R}}\\,\\Omega+{{rs}}\\,\\Omega }$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Virta on pienempi kuin $E:R$, koska myös pariston oma vastus vastustaa."
+   ],
+   "kuva_alt": "Piirikaavio. Katkoviivan sisällä on paristo: lähdejännite E ja sisäinen resistanssi Rs. Paristoon on kytketty vastus R."
+  },
+  "napajannite": {
+   "tilanne": {
+    "aa": "AA-pariston lähdejännite (jännite ilman virtaa) on ${{E}}\\,\\text{V}$. Sisäinen resistanssi (pariston oma vastus) on ${{rs}}\\,\\Omega$. Paristoon kytketään vastus ${{R}}\\,\\Omega$.",
+    "yhdeksan": "Yhdeksän voltin pariston lähdejännite (jännite ilman virtaa) on ${{E}}\\,\\text{V}$. Sisäinen resistanssi (pariston oma vastus) on ${{rs}}\\,\\Omega$. Paristoon kytketään vastus ${{R}}\\,\\Omega$."
+   },
+   "kysymys": "Mikä on pariston napajännite (jännite pariston navoissa)?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $E={{E}}\\,\\text{V}$, $R_\\text{s}={{rs}}\\,\\Omega$ ja $R={{R}}\\,\\Omega$. Kysytään: napajännite $U$.",
+    "**Idea.** Pariston oma vastus vie osan jännitteestä.",
+    "**Kaava.** $I=\\dfrac{E}{R+R_\\text{s}}$ ja $U=RI$.",
+    "**Yksiköt.** Muunnoksia ei tarvita.",
+    "**Sijoita.** $U=\\dfrac{ {{R}}\\,\\Omega\\cdot {{E}}\\,\\text{V} }{ {{R}}\\,\\Omega+{{rs}}\\,\\Omega }$",
+    "**Vastaus.** $U={{a}}\\,\\text{V}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Napajännite on pienempi kuin lähdejännite."
+   ],
+   "kuva_alt": "Piirikaavio. Katkoviivan sisällä on paristo: lähdejännite E ja sisäinen resistanssi Rs. Paristoon on kytketty vastus R."
+  }
+ },
+ "virheet": {
+  "virta-ei-sisainen": "Muista pariston sisäinen resistanssi.",
+  "virta-vain-sisainen": "Tämä on oikosulkuvirta. Muista vastus $R$.",
+  "napajannite-lahde": "Tämä on lähdejännite. Pariston oma vastus vie osan.",
+  "napajannite-havio": "Tämä on pariston sisällä häviävä jännite."
+ }
+}

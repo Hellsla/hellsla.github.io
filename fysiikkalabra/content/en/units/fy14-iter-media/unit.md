@@ -14,7 +14,7 @@ Facts about a project under construction change. The table compares ITER's own o
 | --- | --- | --- |
 | first plasma | 2025 (2016 baseline) | research operation 2034 (2024 baseline) |
 | $\text{D–T}$ operation | 2035 | 2039 |
-| construction | "halfway" to first plasma (December 2017) | 6 of 9 vessel modules in the pit (July 2026) |
+| construction | "halfway" to first plasma (December 2017) | 7 of 9 vessel modules in the pit (November 2026) |
 | cost | about €20 billion (2017 estimate) | about €5 billion more for repairs and changes (2024) |
 | wall facing the plasma | beryllium | tungsten (decided 2023, part of the 2024 baseline) |
 | Members | seven; the UK through Euratom | seven; the UK has left, Switzerland is back through Europe (2026) |

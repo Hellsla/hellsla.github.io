@@ -14,7 +14,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Sairaalan isotooppiosastolla potilaalle annetaan merkkiainetta, jossa on radioaktiivista teknetium-$99\\text{m}$:ää. Aamulla valmisteen aktiivisuus on $740\\,\\text{MBq}$, kuuden tunnin kuluttua noin $370\\,\\text{MBq}$ ja seuraavien kuuden tunnin kuluttua noin $185\\,\\text{MBq}$. Sama aikataulu toistuu joka päivä, jokaisessa sairaalassa. Silti yksittäisen teknetiumytimen hajoamishetki on täysin sattumanvarainen: kukaan ei voi sanoa, hajoaako se seuraavalla sekunnilla vai vasta huomenna.",
+      "text": "Sairaalan isotooppiosastolla potilaalle annetaan merkkiainetta, jossa on radioaktiivista teknetium-$99\\text{m}$:ää. Aamulla valmisteen aktiivisuus on $740\\,\\text{MBq}$ ja kuuden tunnin kuluttua noin $370\\,\\text{MBq}$. Sama aikataulu toistuu joka päivä, jokaisessa sairaalassa. Silti yksittäisen teknetiumytimen hajoamishetki on täysin sattumanvarainen: kukaan ei voi sanoa, hajoaako se seuraavalla sekunnilla vai vasta huomenna.",
       "question": "Miten sattumanvaraisesti hajoavien ytimien joukko voi noudattaa näin täsmällistä aikataulua?"
     },
     {
@@ -291,7 +291,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: miksi teknetiumvalmisteen aktiivisuus puolittuu joka kerta kuudessa tunnissa, vaikka yksittäisen ytimen hajoamishetkeä ei voi tietää? Mitä tapahtuisi, jos valmisteessa olisi vain kymmenen ydintä?",
+      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: miksi teknetiumvalmisteen aktiivisuus pienenee niin säännöllisesti, vaikka yksittäisen ytimen hajoamishetkeä ei voi tietää? Mitä tapahtuisi, jos valmisteessa olisi vain kymmenen ydintä?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -348,7 +348,7 @@
         "tolerance": 0.01,
         "hints": [
           "Kirjoita tai liitä aika ja pulssimäärä taulukkoon. Avaa kuvaajan vasemman alakulman kuvakkeesta kuvaajatyökalut ja valitse **Käyrän sovitus**.",
-          "Valitse eksponenttisovitus, jonka yhtälö on $A \\cdot \\exp(-C \\cdot x) + B$. Sen kerroin $C$ on hajoamisvakio $\\lambda$, ja $T_{1/2} = \\tfrac{\\ln 2}{C}$.",
+          "Valitse eksponenttisovitus, jonka yhtälö on $A \\cdot \\exp(-C \\cdot x) + B$. Sen kerroin $C$ on hajoamisvakio $\\lambda$, ja $T_{1/2} = \\tfrac{\\ln 2}{C}$. Tarkista, että sovitteessa on vakiotermi $+B$: ilman sitä taustasäteilyn pulssit tulkitaan hitaaksi hajoamiseksi ja puoliintumisajasta tulee liian pitkä.",
           "Sovitus antaa $C \\approx 0{,}0101\\,\\tfrac{1}{\\text{s}}$. Jaa luku $\\ln 2 \\approx 0{,}693$ tällä."
         ],
         "mistakes": [
@@ -359,17 +359,9 @@
           {
             "value": 0.0101,
             "feedback": "Tämä on sovituksen kerroin $C$ eli hajoamisvakio yksikössä $\\tfrac{1}{\\text{s}}$. Puoliintumisaika saadaan siitä: $T_{1/2} = \\tfrac{\\ln 2}{C}$."
-          },
-          {
-            "value": 71.8,
-            "feedback": "Sovitit funktion ilman vakiotermiä $B$. Silloin sovitus yrittää selittää taustasäteilyn pulssit hitaana hajoamisena, ja puoliintumisajasta tulee liian pitkä. Valitse sovite, jossa on $+B$."
-          },
-          {
-            "value": 69.5,
-            "feedback": "Tämä on protaktinium-$234\\text{m}$:n kirjallisuusarvo. Tehtävässä puoliintumisaika määritetään aineistosta sovittamalla; satunnaisuuden vuoksi tulos poikkeaa siitä hieman. Tee sovitus ja laske $T_{1/2} = \\tfrac{\\ln 2}{C}$."
           }
         ],
-        "solution": "**Annettu:** protaktinium-$234\\text{m}$-näytteen pulssimäärät $10\\,\\text{s}$:n jaksoissa $20\\,\\text{s}$:n välein hetkestä $t = 0$ hetkeen $t = 400\\,\\text{s}$ (taulukosta $21$ pistettä), malli $y = A\\,e^{-Ct} + B$\n\n**Kysytty:** puoliintumisaika $T_{1/2}$ sekunteina\n\n**Periaate:** Pulssimäärä on verrannollinen näytteen aktiivisuuteen, joka pienenee hajoamislain mukaan eksponentiaalisesti, ja siihen lisätään taustasäteilyn vakiomäärä. Siksi malliin kuuluu vakiotermi $B$. Pienimmän neliösumman sovitus valitsee kertoimet $A$, $B$ ja $C$, joilla pisteiden pystysuorien poikkeamien neliöiden summa on pienin; kerroin $C$ on hajoamisvakio $\\lambda$.\n\n**Kuvaajan lukeminen:** Pisteet laskevat aluksi jyrkästi ja tasaantuvat lopussa noin $5$–$15$ pulssiin, joka on lähellä taustaa. Sovituksen tulosruudusta luetaan $A = 376{,}6$, $C = 0{,}01013\\,\\tfrac{1}{\\text{s}}$ ja $B = 5{,}54$ pulssia $10\\,\\text{s}$:ssa; pisteet ovat käyrän molemmin puolin, joten malli sopii aineistoon.\n\n**Kaava:** $e^{-C T_{1/2}} = \\tfrac{1}{2}$, josta $C T_{1/2} = \\ln 2$ ja $T_{1/2} = \\dfrac{\\ln 2}{C}$\n\n**Muunnokset:** Ei tarvita: aika on sekunteina, joten $C$ saadaan yksikössä $\\tfrac{1}{\\text{s}}$ ja puoliintumisaika sekunteina.\n\n**Sijoitus:** $T_{1/2} = \\dfrac{0{,}69315}{0{,}01013\\,\\tfrac{1}{\\text{s}}} = 68{,}45\\,\\text{s}$\n\n**Vastaus:** $68{,}4\\,\\text{s}$, kolme merkitsevää numeroa; se riittää, koska hajoamisen satunnaisuuden vuoksi sovituksen tulos voi poiketa todellisesta arvosta prosentin tai kaksi.\n\n**Järkevyys:** Taustan jälkeen pulssimäärä on alussa noin $380 - 5 = 375$, ja sen puolikas $188$ osuu, kun tausta vähennetään myös taulukon luvuista, hetkien $60\\,\\text{s}$ ($211 - 5 = 206$) ja $80\\,\\text{s}$ ($165 - 5 = 160$) väliin, eli noin $68\\,\\text{s}$:n kohdalle. Kirjallisuusarvo on $1{,}159\\,\\text{min} = 69{,}5\\,\\text{s}$, ja ero on noin $1{,}6\\,\\%$."
+        "solution": "**Annettu:** protaktinium-$234\\text{m}$-näytteen pulssimäärät $10\\,\\text{s}$:n jaksoissa $20\\,\\text{s}$:n välein hetkestä $t = 0$ hetkeen $t = 400\\,\\text{s}$ (taulukosta $21$ pistettä), malli $y = A\\,e^{-Ct} + B$\n\n**Kysytty:** puoliintumisaika $T_{1/2}$ sekunteina\n\n**Periaate:** Pulssimäärä on verrannollinen näytteen aktiivisuuteen, joka pienenee hajoamislain mukaan eksponentiaalisesti, ja siihen lisätään taustasäteilyn vakiomäärä. Siksi malliin kuuluu vakiotermi $B$. Pienimmän neliösumman sovitus valitsee kertoimet $A$, $B$ ja $C$, joilla pisteiden pystysuorien poikkeamien neliöiden summa on pienin; kerroin $C$ on hajoamisvakio $\\lambda$.\n\n**Kuvaajan lukeminen:** Pisteet laskevat aluksi jyrkästi ja tasaantuvat lopussa noin $5$–$15$ pulssiin, joka on lähellä taustaa. Sovituksen tulosruudusta luetaan $A = 376{,}6$, $C = 0{,}01013\\,\\tfrac{1}{\\text{s}}$ ja $B = 5{,}54$ pulssia $10\\,\\text{s}$:ssa; pisteet ovat käyrän molemmin puolin, joten malli sopii aineistoon.\n\n**Kaava:** $e^{-C T_{1/2}} = \\tfrac{1}{2}$, josta $C T_{1/2} = \\ln 2$ ja $T_{1/2} = \\dfrac{\\ln 2}{C}$\n\n**Muunnokset:** Ei tarvita: aika on sekunteina, joten $C$ saadaan yksikössä $\\tfrac{1}{\\text{s}}$ ja puoliintumisaika sekunteina.\n\n**Sijoitus:** $T_{1/2} = \\dfrac{0{,}69315}{0{,}01013\\,\\tfrac{1}{\\text{s}}} = 68{,}43\\,\\text{s}$\n\n**Vastaus:** $68{,}4\\,\\text{s}$, kolme merkitsevää numeroa; se riittää, koska hajoamisen satunnaisuuden vuoksi sovituksen tulos voi poiketa todellisesta arvosta prosentin tai kaksi.\n\n**Järkevyys:** Taustan jälkeen pulssimäärä on alussa noin $380 - 5 = 375$, ja sen puolikas $188$ osuu, kun tausta vähennetään myös taulukon luvuista, hetkien $60\\,\\text{s}$ $(211 - 5 = 206)$ ja $80\\,\\text{s}$ $(165 - 5 = 160)$ väliin, eli noin $68\\,\\text{s}$:n kohdalle. Kirjallisuusarvo on $1{,}159\\,\\text{min} = 69{,}5\\,\\text{s}$, ja ero on noin $1{,}6\\,\\%$."
       }
     },
     {

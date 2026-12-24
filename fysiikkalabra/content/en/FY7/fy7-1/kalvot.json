@@ -1,0 +1,142 @@
+{
+  "title": "Magnets, the magnetic dipole and the magnetic field",
+  "calc": {"tan30": "1/sqrt(3)", "bm30": "14/sqrt(3)", "b30": "sqrt(14**2+(14/sqrt(3))**2)"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 1", "fig": "kalvo/title",
+     "keys": ["The poles of a magnet: **magnetic dipole**", "**Magnetic field** and field lines", "Magnetic flux density $\\overline{B}$"],
+     "notes": "Start with a question: why does a compass needle in the forest point roughly north but swing away when a magnet is brought next to it?"},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Where does the north end of the needle point?", "box": "Predict",
+     "left": [
+       {"p": "The north pole $\\text{N}$ of the magnet points east. The compass is north of the magnet, level with its middle. There is no Earth's field. In the figure $\\text{P}$ is north.", "f": false},
+       {"options": [{"fig": "kalvo/opt-south"}, {"fig": "kalvo/opt-west", "right": true}, {"fig": "kalvo/opt-north"}, {"fig": "kalvo/opt-east"}], "f": false},
+       {"p": "**B:** west, towards the south pole. Here the field line runs from the north pole to the south pole."}
+     ],
+     "notes": "Everyone chooses and justifies before the reveal. Check with the simulation on the next slide."},
+
+    {"type": "kokeile", "id": "kierros", "start": {"Direction φ": 90, "Earth's field": 0}, "title": "Earth's field off, $\\varphi = 90^\\circ$: take the compass round", "poster": "fy7-1/bar-field",
+     "notes": "Choose Earth's field: off and Direction φ = 90°. Then drag the compass round the magnet. Show the compass grid."},
+
+    {"type": "muistiinpano", "id": "navat", "title": "The poles of a magnet", "cols": "c37", "pen": true,
+     "left": [
+       {"p": "The effect of a magnet is strongest at its ends, the **poles**.", "f": false},
+       {"p": "The end that turns north is the **north pole** $\\text{N}$, the other the **south pole**\u00a0$\\text{S}$."},
+       {"p": "Like poles **repel**, unlike poles **attract** each other."},
+       {"p": "Poles always occur in pairs: a magnet is a **magnetic dipole**."}
+     ],
+     "right": [{"fig": "fy7-1/cut-magnet", "crop": "30 8 480 286"}],
+     "notes": "Ask before the fourth point: what do you get if you cut a magnet in two? Compare with electric charges: they can be separated, poles cannot."},
+
+    {"type": "teoria", "id": "alkeisalueet", "title": "Ferromagnetism and magnetic domains", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Iron, nickel and cobalt are **ferromagnetic**.", "f": false},
+       {"p": "In them the atomic dipoles form **magnetic domains**."},
+       {"p": "A magnet's field aligns the domains: the iron becomes **magnetised**."},
+       {"p": "Aluminium, copper and wood do not stick to a magnet."}
+     ],
+     "right": [{"fig": "fy7-1/domains", "crop": "0 8 596 316", "f": false}],
+     "notes": "Soft iron loses almost all its magnetisation; hard steel and neodymium alloy are made into permanent magnets. In iron, ferromagnetism disappears at about $770\\,{}^\\circ\\text{C}$."},
+
+    {"type": "muistiinpano", "id": "kentta", "title": "Magnetic field and field lines", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "The **direction of the field** is the way the north end of a compass needle points.", "f": false},
+       {"p": "Outside a magnet the lines run $\\text{N} \\to \\text{S}$, inside $\\text{S} \\to \\text{N}$."},
+       {"p": "The lines are **closed loops**, and they never cross."},
+       {"p": "Dense lines: **strong** field."}
+     ],
+     "right": [{"fig": "kalvo/field", "crop": "8 8 584 364", "f": false}]},
+
+    {"type": "tilanne", "id": "viila", "title": "Why does iron move to a magnet?",
+     "left": [{"img": "pics/fy7/horseshoe-magnet-filings.webp", "alt": "Iron filings clinging to and around the poles of a horseshoe magnet.", "f": false}],
+     "right": [{"fig": "kalvo/nail"}, {"p": "The end of the nail nearest the magnet becomes $\\text{S}$, so the magnet **attracts** the nail."}],
+     "notes": "Ask first about the picture: why are most filings at the poles? Each grain becomes magnetised and lines up with the field."},
+
+    {"type": "teoria", "id": "maa", "title": "The Earth's magnetic field", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "The field resembles that of a bar magnet.", "f": false},
+       {"p": "Near the geographic North Pole the model has a **south pole** $\\text{S}$."},
+       {"p": "In geomagnetism the same place is called the **magnetic north pole**."},
+       {"p": "In Finland the field dips steeply into the ground: the **inclination** is about $73^\\circ\\text{–}79^\\circ$."}
+     ],
+     "right": [{"fig": "kalvo/earth", "crop": "40 0 520 376", "f": false}],
+     "notes": "The field arises from motions of molten iron in the Earth's outer core and the electric currents associated with them."},
+
+    {"type": "muistiinpano", "id": "vuontiheys", "title": "Magnetic flux density", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "A field is described by the vector quantity **magnetic flux density** $\\overline{B}$.", "f": false},
+       {"p": "Its direction is that of the field; $B$ tells how strong the field is."},
+       {"p": "The unit is the **tesla** $\\text{T}$."},
+       {"math": "1\\,\\text{mT} = 10^{-3}\\,\\text{T}", "f": "u"},
+       {"math": "1\\,\\mu\\text{T} = 10^{-6}\\,\\text{T}", "f": "u"}
+     ],
+     "right": [{"fig": "kalvo/tesla"}],
+     "notes": "The bar scale is logarithmic: equal differences in length mean equal factors. The magnet values are orders of magnitude at the surface of the magnet."},
+
+    {"type": "muistiinpano", "id": "summa", "title": "Fields add as vectors", "cols": "c46", "pen": true,
+     "left": [
+       {"math": "\\overline{B} = \\overline{B}_1 + \\overline{B}_2", "main": true, "f": false},
+       {"p": "The needle turns to point along the **total field**."},
+       {"p": "When the fields are perpendicular:", "f": "k"},
+       {"math": "B = \\sqrt{B_1^2 + B_2^2}", "main": true, "f": "k"},
+       {"math": "\\tan\\theta = \\frac{B_2}{B_1}", "main": true, "f": "k"}
+     ],
+     "right": [{"fig": "kalvo/vsum", "f": false}],
+     "notes": "Common mistake: perpendicular fields are not added as plain numbers. $14\\,\\mu\\text{T}$ and $18\\,\\mu\\text{T}$ give about $23\\,\\mu\\text{T}$, not $32\\,\\mu\\text{T}$."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "A magnet's field with a compass", "box": "Example 1", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "The horizontal component of the Earth's field is $14\\,\\mu\\text{T}$. A magnet is brought east of the compass, south pole $\\text{S}$ towards the compass. The needle turns $30^\\circ$ towards the east. In the figure $\\text{P}$ is north.", "f": false},
+       {"p": "**a)** How large is the magnet's field at the compass?", "f": false},
+       {"p": "**b)** How large is the total horizontal field?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/setup1", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Solution: the magnet's field", "box": "Solution 1", "cols": "c64", "pen": true,
+     "left": [
+       {"p": "$B_\\text{h} = 14\\,\\mu\\text{T}$, $\\theta = 30^\\circ$, $\\overline{B}_\\text{m} \\perp \\overline{B}_\\text{h}$", "f": false},
+       {"h": "a) The needle points along the total field"},
+       {"math": "\\tan\\theta = \\frac{B_\\text{m}}{B_\\text{h}} \\;\\Rightarrow\\; B_\\text{m} = B_\\text{h}\\tan\\theta"},
+       {"math": "B_\\text{m} = 14\\,\\mu\\text{T} \\cdot \\tan 30^\\circ = {n:bm30:3}\\,\\mu\\text{T}"},
+       {"h": "b) Perpendicular fields"},
+       {"math": "B = \\sqrt{B_\\text{h}^2 + B_\\text{m}^2}"},
+       {"math": "B = \\sqrt{(14\\,\\mu\\text{T})^2 + ({n:bm30:3}\\,\\mu\\text{T})^2} = {n:b30:3}\\,\\mu\\text{T}"},
+       {"answer": "$B_\\text{m} \\approx {n:bm30:2}\\,\\mu\\text{T}$, $B \\approx {n:b30:2}\\,\\mu\\text{T}$"}
+     ],
+     "right": [{"fig": "kalvo/tri1", "f": false}],
+     "notes": "Reasonableness: the angle is less than $45^\\circ$, so $B_\\text{m}$ is smaller than $B_\\text{h}$."},
+
+    {"type": "esimerkki", "id": "esim2", "title": "Components of the Earth's field", "box": "Example 2", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "In southern Finland the magnetic flux density of the Earth's field is about $52\\,\\mu\\text{T}$ and the inclination $74^\\circ$.", "f": false},
+       {"p": "**a)** How large is the horizontal component, which turns a compass needle?", "f": false},
+       {"p": "**b)** How large is the vertical component?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/incl", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Solution: the components", "box": "Solution 2", "cols": "c64", "pen": false,
+     "left": [
+       {"p": "$B = 52\\,\\mu\\text{T}$, $I = 74^\\circ$", "f": false},
+       {"h": "a) Horizontal component: side adjacent to the angle"},
+       {"math": "B_\\text{h} = B\\cos I = 52\\,\\mu\\text{T} \\cdot \\cos 74^\\circ"},
+       {"math": "B_\\text{h} = {n:kaava-Bh:3}\\,\\mu\\text{T}"},
+       {"h": "b) Vertical component: the opposite side"},
+       {"math": "B_\\text{v} = B\\sin I = 52\\,\\mu\\text{T} \\cdot \\sin 74^\\circ"},
+       {"math": "B_\\text{v} = {n:kaava-Bv:3}\\,\\mu\\text{T}"},
+       {"answer": "$B_\\text{h} \\approx {n:kaava-Bh:2}\\,\\mu\\text{T}$, $B_\\text{v} \\approx {n:kaava-Bv:2}\\,\\mu\\text{T}$"}
+     ],
+     "right": [{"fig": "kalvo/incl-sol", "f": false}],
+     "notes": "Reasonableness: the field points steeply down, so the vertical component is almost the whole field."},
+
+    {"type": "kokeile", "id": "etaisyys", "title": "$r = 10 \\to 20\\,\\text{cm}$. What happens to the field?", "poster": "fy7-1/vector-sum",
+     "notes": "Ask for a prediction first: half, a quarter or less? Keep Direction φ = 0° and change Distance r: $10\\,\\text{cm}$ → $20\\,\\text{cm}$. Read $B_\\text{m}$: $30.0 \\to 2.9\\,\\mu\\text{T}$."},
+
+    {"type": "pohdi", "id": "poikkeama", "title": "Why does the needle not point exactly north?",
+     "left": [
+       {"p": "In Lapland a compass needle points about $15^\\circ$ east of geographic north.", "f": false},
+       {"p": "The magnetic pole **is not** at the geographic pole, and it wanders slowly."},
+       {"p": "**Local disturbances** also affect the direction."}
+     ],
+     "right": [{"fig": "kalvo/declination", "f": false}],
+     "notes": "In southern Finland the deviation is about $10^\\circ$. Ask: what sources of disturbance might you carry on a hike?"}
+  ]
+}

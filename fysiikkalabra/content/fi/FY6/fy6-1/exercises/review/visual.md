@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6506e0800c86d566
-SCOPE: delta added-exercise from 4a6a45e6ddeaa9ce base 7c23a78e2fbb
+CONTENT-HASH: 43f64c0bd1372b4e
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy6-1-L1-10 Järkevyys — "siksi virtaa ei mitata elektroneina vaan ampeereina, jossa yksi $\text{A}$ on jo…" is clumsy ("jossa" has no clear referent) — "siksi virtaa ei mitata elektronien lukumääränä vaan ampeereina: yksi ampeeri on jo noin $6{,}2\cdot10^{18}$ elektronia sekunnissa."
+- [Minor] fy6-1 mistake feedback (value 1.8, task answered in C) — '...kun virta on ampeereina tai teho watteina?' brings in power, which the task does not have — `Missä yksikössä ajan pitää olla, kun virta on ampeereina?`
 
 ## Checked
-- fy6-1-open-exercises-1280-7 and -8 (new task 1-10: text, choices, feedback, answer, full solution), fy6-1-stage-exercises-390-2 (closed level boxes, set still reads as one).
-- No separate 360 px capture exists; the 664 px open captures show no clipping, layout 360 check is green.
+- Delta. fy6-1/task-switch (fy6-1-L1-07): open switch, symbols and three labels clear, nothing clipped at either width; fits the reworded first sentence.
+- Own captures of the built preview (fi), the task card at 390 and 1280 px; aria-label read, no KaTeX errors in the figure.
+- fy6-1-L1-10 feedback for 10^16 triggered and fy6-1-L3-05 solution (5,2065 · 10^4 s, 14,46 h rows) opened, 390 px: rows wrap without clipping. Other changed hints and wording read in the diff.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

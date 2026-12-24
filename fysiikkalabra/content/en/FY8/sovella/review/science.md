@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 216bb159e1ef640d
+CONTENT-HASH: 55f971a8c0634600
 
 ## Blocking
+None.
 
 ## Polish
-- s3 b: the `graph_read` detail ("from the fitted line") and Hyväksytään myös (two distant data points, $1.27\,\text{cm}$) should say the same. Add the data-point route to the criterion.
-- Carried from earlier rounds: s2 c "hundreds of millions of kilograms" (the actual figure is $1.8 \cdot 10^{8}\,\text{kg}$); s3 d's $36\,\text{cm}$ is extrapolated.
+- figures.py gm_distance alt text: says "A tape measure", but the figure draws dimension lines, no tape measure.
+- s3 c (carried): "Find" still names the more uncertain point and leaves out the other cause of uncertainty, unlike the task.
+- s3 b tick 4 detail (carried): describes only the fitted line, although the tick also accepts the ratio of two distant points.
 
 ## Checked
-- The hash was 216bb159e1ef640d at the start and at the end. Full review (round 2). The only content change since round 1 is the s3 Common mistakes line.
-- **The round-1 finding is fixed.** "the points $r = 5.0\,\text{cm}$ and $6.0\,\text{cm}$ give $d \approx 2.3\,\text{cm}$" is right. From the task data, $1/\sqrt{R} = 3.609$ and $4.101 \cdot 10^{-2}\,\sqrt{\text{min}}$ give $d = 2.34\,\text{cm}$, against the fitted $1.31\,\text{cm}$. It is the same pair as fi.
-- A script compared the numbers of tasks.json and solutions.md, task by task, with the Finnish version. They are identical. I recomputed the Finnish numbers from the task data with my own formulas in one script: s1 a–d, s2 a–e, s3 a–d (least squares and the solution's line), s4 a–d and s5 a–d. All of them agree with answers.py.
-- The physics is the same as in round 1:
-  - Transitions and lifetimes, and intensity as the number of photons.
-  - $Q$ from atomic masses, $P = AQ$, $A = \lambda N$, and the dose chain.
-  - $\sqrt{N}$ statistics, $d \to u$ by the weak interaction, and the moderator feedback at Oklo.
-  - Energy becomes internal energy.
-- Units, rounding reasons and the accepted methods are as in the Finnish set. The rubric totals 84 points (practice.py check OK).
+- Did not read the en packet from end to end: read the whole fi packet, then every en line that differs from it (411 lines), and the English words and alt text of the new figure in figures.json. The remaining lines are identical to fi lines.
+- The English says the same physics as the Finnish; numbers, conditions and criteria agree.
+- Own script from the task data, mine / task: s1 a 295.9/296 nm, b 1193/1190, d 1107/1107 nm; s2 a 5.594/5.59 MeV, b 3.52/3.5 kg and 83.3/83 %, d 1791/1790 W and 98.5/98 W, e 0.566/0.57 mSv; s3 b 1.31/1.3 cm, d 36.3/36 cm; s4 b 7.163/7.16, c 136.1/136 s; s5 a 3.67/3.7 %, c 3.49/3.5 a. Also s3 d dose rate 0.23 µSv/h, d = 1.27 cm from the 2 and 20 cm points, s4 d 271 s.
+- Points equal the criteria sums in every part (84 in all); practice.py check: OK.
+- Figure fy8-s3-gm: r runs from the source to the window, d from the window to the effective detection point, r + d from the source to that point, as in R = K/(r + d)² and the solution (axis crossed at r = -d). The rays reach the window, the point is inside the tube, no value of d is given, and the figure says it is not to scale. It shows nothing that the text of part b does not already say.
+- Rendered the new figure from figures.py without KaTeX: geometry judged, label layout not. The other figures were judged from their code, not rendered in this round.
+- The hash was the same at the start and the end.

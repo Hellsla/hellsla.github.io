@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4e1a211f752c40d9
+CONTENT-HASH: 9734886213b41e12
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md, bus/runner and overtaking Kaava — paragraphs of about 90 words with a quadratic-formula derivation inline; on a phone these read as dense text between display rows — consider a paragraph break before 'Ratkaisukaavasta'.
+- [Minor] fy4-12/ohitus at 360 px: the figure is about 274 px wide inside the solution card, so labels are about 11 px; readable. If redrawn some day, slightly larger label type would help (figure approved as drawn; no change asked).
 
 ## Checked
-- Opened fy4-12-open-exercises-L3-1280-3 (bus/runner solution: Kaava, aligned display rows, Sijoitus with the 'Juurrettava' block, Vastaus, Järkevyys; no clipping, equals signs aligned).
-- Read all 24 changed lines: x = x₀ + vt basic equation first, then equal-position condition, then symbolic solution; the Sijoitus line of the graph task now also shows the check calculation in order.
-- Delta only (Kaava lines of solutions.md rewritten as basic equation, derived formula, symbolic simplification; numbers, answers and ids untouched). Hash rechecked at the end, unchanged.
+- Only the change was reviewed, not the whole exercise set: the new figure fy4-12/ohitus in task fy4-12-L3-04 and the changed sentence "A on edellä koko taulukon ajan". The fi-easy exercises.json wording approved by the teacher was not inspected.
+- Own Playwright captures from preview/ (built after the edit; the packet's screenshot set was stale and not regenerated): figure element at 360 px and 1280 px, the opened L3-04 solution at 360 px, the changed sentence at 360 px.
+- Labels translated, nothing clipped or overlapping; 10, 12, 5,0, 27, 147, 120 and 267 m match the solution; lengths are to scale; no KaTeX errors or horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

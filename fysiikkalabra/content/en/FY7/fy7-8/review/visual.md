@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 70f5cccb6d998c46
+CONTENT-HASH: 277c8c172a6fb87f
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] sim-390 (earlier, not this diff) — "Assumptions of the model and explanation" repeats the two boxes below it — keep one set.
+- none
 
 ## Checked
-- batch delta review: fy7-8 sim-390, fig-1..5, fig-row-1280; the sim.js change (simState only) alters nothing drawn.
+- Delta: fy7-8 contact-3.png and theory-1280-2.png: the reworded transmission-loss paragraph sits beside its grid figure, photo and next figure intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5

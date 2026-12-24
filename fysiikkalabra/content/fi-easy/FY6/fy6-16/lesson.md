@@ -33,7 +33,7 @@ Kaavasta $P = 3UI$ saadaan $I = \tfrac{P}{3U}$, joten $I = \tfrac{6900\,\text{W}
 ```
 
 ### Kodin sähköjärjestelmä
-Sähköverkosta tuleva kaapeli kulkee mittarin kautta **sähkökeskukseen**. Keskuksessa ovat ensin **pääsulakkeet**. Jokaisessa vaihejohtimessa on yksi pääsulake, esimerkiksi $3 \cdot 25\,\text{A}$. Pääsulakkeiden jälkeen virta jakautuu **ryhmiin**. Jokaisella ryhmällä on oma johto ja oma sulake tai johdonsuojakatkaisija, esimerkiksi $10\,\text{A}$ tai $16\,\text{A}$. Sulake suojaa johtoa. Se katkaisee virran, ennen kuin virta lämmittää johtoa vaarallisesti (luku *Sähköturvallisuus kotona ja työssä*). Siksi sulakkeen koko valitaan johdon poikkipinta-alan mukaan. Sulakkeen tilalle ei saa vaihtaa suurempaa.
+Sähköverkosta tuleva kaapeli kulkee mittarin kautta **sähkökeskukseen**. Keskuksessa ovat ensin **pääsulakkeet**, esimerkiksi $3 \cdot 25\,\text{A}$. Jokaisessa vaihejohtimessa on yksi pääsulake. Pääsulakkeiden jälkeen virta jakautuu **ryhmiin**. Jokaisella ryhmällä on oma johto ja oma sulake tai johdonsuojakatkaisija, esimerkiksi $10\,\text{A}$ tai $16\,\text{A}$. Sulake suojaa johtoa. Se katkaisee virran, ennen kuin virta lämmittää johtoa vaarallisesti (luku *Sähköturvallisuus kotona ja työssä*). Siksi sulakkeen koko valitaan johdon poikkipinta-alan mukaan. Sulakkeen tilalle ei saa vaihtaa suurempaa.
 
 <svg data-fig="koti" viewBox="0 0 600 380" role="img" aria-label="Kaavakuva, ei mittakaavassa: kodin sähköjärjestelmä. Vasemmalla ylhäältä tulee sähköverkosta kolmen vaihejohtimen kaapeli sähkökeskukseen. Keskuksessa ovat ensin pääsulakkeet, kolme kappaletta, 25 ampeeria kukin, ja niiden alla kiskot, joista lähtee kolme ryhmää. Ylin ryhmä on kolmivaiheinen, sen johdonsuojakatkaisija on 16 ampeeria ja se syöttää sähkökiuasta. Keskimmäinen ryhmä on yksivaiheinen, 16 ampeeria, ja se syöttää keittiön pistorasioita, joihin on kytketty vedenkeitin. Alin ryhmä on latausaseman oma kolmivaiheinen ryhmä: siinä on 16 ampeerin johdonsuojakatkaisija ja vikavirtasuoja, jonka laukaisuvirta on 30 milliampeeria. Kolmivaiheiset johdot on piirretty kolmena viivana, yksivaiheinen yhtenä." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-16-koti.webp" x="0" y="0" width="600" height="388.8" preserveAspectRatio="none"/>
@@ -103,6 +103,43 @@ Pääsulake ei pala heti pienestä ylikuormasta. Jos ylikuorma on riittävän su
 Johto on vastus, ja sen läpi kulkee sama virta kuin laitteen läpi. Virta kulkee laitteelle vaihejohdinta pitkin ja palaa nollajohdinta pitkin. Kuparia on siis kaksi kertaa johdon pituus. Joulen lain mukaan johtoon tuleva teho on $RI^2$ (luku *Sähköteho ja vastuksen lämpeneminen*). Kun virta kaksinkertaistuu, lämpenemisteho nelinkertaistuu. Kelalla olevan $25\,\text{m}$:n jatkojohdon johtimet ovat $1{,}5\,\text{mm}^2$, ja sen resistanssi on noin $0{,}57\,\Omega$. Virralla $10\,\text{A}$ johtoon tulee noin $57\,\text{W}$. Kelalta siirtyy huonosti lämpöä ympäristöön, joten kela kuumenee. Kuumeneminen vanhentaa eristettä. Silloin eristeen läpilyöntilujuus voi heiketä, ja eriste voi pettää. Läpilyöntilujuus tarkoittaa suurinta sähkökenttää, jonka eriste kestää.
 
 Löystynyt tai hapettunut liitos on vielä vaarallisempi. Vanhan pistorasian kosketusresistanssi voi olla esimerkiksi $0{,}10\,\Omega$. Virralla $10\,\text{A}$ liitokseen tulee silloin teho $10\,\text{W}$. Teho keskittyy herneen kokoiseen kohtaan, ja lataus kestää tunteja. Siksi säännölliseen lataamiseen suositellaan latausasemaa. Jatkojohtoa ei käytetä.
+
+Kuvassa näkyy, mihin lämpenemisteho kummassakin tapauksessa kohdistuu eli osuu.
+
+<svg data-fig="liitos" viewBox="0 0 600 590" role="img" aria-label="Kaksi periaatekuvaa, jotka eivät ole mittakaavassa. Kummassakin virta on 10 ampeeria. Ylemmässä kuvassa on kelalle kierretty 25 metrin jatkojohto. Sen johtimien resistanssi on 0,57 ohmia. Johtoon tuleva teho, 57 wattia, jakautuu koko johdon pituudelle. Alemmassa kuvassa on pistorasian löystynyt liitos. Sen kosketusresistanssi on 0,10 ohmia. Teho on vain 10 wattia, mutta se keskittyy kosketuskohtaan, joka on herneen kokoinen." style="max-width:100%;font-size:24px">
+  <foreignObject x="12" y="5.5" width="283" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Kelalla oleva jatkojohto}$</div></foreignObject>
+  <circle cx="150" cy="164" r="112" fill="#e9ecef" stroke="#6c757d" stroke-width="4"/>
+  <circle cx="150" cy="164" r="100" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="89" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="78" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="67" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="56" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="44" fill="#c4ccd4" stroke="#6c757d" stroke-width="4"/>
+  <circle cx="150" cy="164" r="9" fill="#1f2933"/>
+  <path d="M250,164 C268,234 210,292 110,298" fill="none" stroke="#e8590c" stroke-width="7" stroke-linejoin="round"/>
+  <rect x="70" y="286" width="40" height="24" rx="5" fill="#1f2933"/>
+  <foreignObject x="292" y="61.5" width="174" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$25\,\text{m},\ R = 0{,}57\,\Omega$</div></foreignObject>
+  <foreignObject x="292" y="103.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$I = 10\,\text{A}$</div></foreignObject>
+  <foreignObject x="292" y="151.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P = R I^2$</div></foreignObject>
+  <foreignObject x="292" y="190" width="102" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#c92a2a">$P \approx 57\,\text{W}$</div></foreignObject>
+  <foreignObject x="292" y="237.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\text{koko 25 m:n matkalle}$</div></foreignObject>
+  <line x1="12" y1="320" x2="588" y2="320" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="12" y="333.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Löystynyt liitos}$</div></foreignObject>
+  <rect x="52" y="420" width="196" height="130" rx="10" fill="#e9ecef" stroke="#6c757d" stroke-width="4"/>
+  <rect x="72" y="500" width="156" height="34" rx="3" fill="#c4ccd4" stroke="#6c757d" stroke-width="3"/>
+  <rect x="130" y="380" width="40" height="72" rx="3" fill="#c4ccd4" stroke="#6c757d" stroke-width="3"/>
+  <line x1="130" y1="392" x2="170" y2="402" stroke="#6c757d" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="130" y1="412" x2="170" y2="422" stroke="#6c757d" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="130" y1="432" x2="170" y2="442" stroke="#6c757d" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M20,478 L112,478 C140,478 140,492 150,494 C162,492 162,478 190,478 L228,478" fill="none" stroke="#b8622d" stroke-width="16" stroke-linejoin="round"/>
+  <circle cx="150" cy="500" r="22" fill="#ffc078"/>
+  <circle cx="150" cy="500" r="11" fill="#c92a2a"/>
+  <foreignObject x="292" y="375.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{k} = 0{,}10\,\Omega$</div></foreignObject>
+  <foreignObject x="292" y="417.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$I = 10\,\text{A}$</div></foreignObject>
+  <foreignObject x="292" y="465.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P = R_\text{k} I^2$</div></foreignObject>
+  <foreignObject x="292" y="504" width="102" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#c92a2a">$P = 10\,\text{W}$</div></foreignObject>
+  <foreignObject x="292" y="547.5" width="258" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\text{herneen kokoinen kohta}$</div></foreignObject>
+</svg>
 
 ### Lukuarvojen lähteet
 Luvun lukuarvot ovat tyypillisiä esimerkkiarvoja. Ne eivät ole tietyn auton tai talon mittauksia. Verkkojännite $230\,\text{V}$ ja vakiovirrat $10\,\text{A}$, $16\,\text{A}$ ja $25\,\text{A}$ ovat Suomen sähköverkon ja kotien asennusten tavallisia arvoja. Akun koko $64\,\text{kWh}$ ja kulutus $18\,\text{kWh}$ sadalla kilometrillä ovat pienen ja keskikokoisen sähköauton suuruusluokkaa. Hyötysuhde $80\text{–}95\,\%$ on arvio. Vaatimus latauspisteen omasta ryhmästä ja vikavirtasuojasta on sähköasennusstandardista SFS 6000-7-722. Tukes ohjeistaa sähköauton latauksesta kotona. Kuparin resistiivisyys on luvun *Resistanssi ja Ohmin laki* taulukosta.
@@ -176,7 +213,7 @@ missä $t$ on latausaika ($\text{h}$) ja $P$ verkosta otettu teho ($\text{kW}$).
   <circle cx="340" cy="89" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="265" y="52.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{varaus}\ 90\,\%$</span></div></foreignObject>
   <circle cx="424" cy="279" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="349" y="234.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{varaus}\ 99\,\%$</span></div></foreignObject>
+  <foreignObject x="434" y="242.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{varaus}\ 99\,\%$</span></div></foreignObject>
 </svg>
 
 ```pysahdy
@@ -185,7 +222,7 @@ Akkuun pitää varastoida $20\,\text{kWh}$. Hyötysuhde on $0{,}90$ ja latausteh
 $t = \tfrac{W_\text{akku}}{\eta P}$. Sijoitus: $\tfrac{20\,\text{kWh}}{0{,}90 \cdot 5{,}0\,\text{kW}} \approx 4{,}4\,\text{h}$.
 ```
 
-Luvussa oletetaan, että latauslaitteen virta ja jännite ovat samanvaiheiset eli muuttuvat samaan tahtiin. Tällöin tehokerroin on likimain yksi. Silloin yksivaiheisen laitteen teho on $P = UI$. Mallissa oletetaan myös, että kolmivaihejärjestelmä on tasaisesti kuormitettu. Se tarkoittaa, että laite ottaa jokaisesta vaihejohtimesta saman virran. Silloin kokonaisteho on
+Tässä luvussa latauslaitteen teho lasketaan samoin kuin tasajännitteellä. Silloin yksivaiheisen laitteen teho on $P = UI$. Mallissa oletetaan, että kolmivaihejärjestelmä on tasaisesti kuormitettu. Se tarkoittaa, että laite ottaa jokaisesta vaihejohtimesta saman virran. Silloin kokonaisteho on
 ```latex
 P = 3UI
 ```

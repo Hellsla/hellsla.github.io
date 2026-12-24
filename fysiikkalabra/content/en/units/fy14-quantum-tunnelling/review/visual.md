@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6d921ab4799b160e
+CONTENT-HASH: e16394144eabd27d
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: 6d921ab4799b160e
 - none
 
 ## Checked
-- Delta, round 2; capture stamp matches the hash.
-- stage-sovella-390-2 and -1280-2: both values sit in the answer box on two aligned rows; the explanation below starts as a full sentence; no overflow.
-- stage-sovella-390-1 and -1280-1: the opened solution and layout around it intact.
+- Delta review of commits up to 3e5e98dda5, not a full review. Built English preview served locally, changed places captured at 360 and 1280 px; no KaTeX error, horizontal overflow or raw markup.
+- Explanation task: the sentence starter "two protons with … would …" and the opened model answer and criteria (360 px read).
 
-## Scores (not re-judged)
-illustrations 5 · typography 5 · Finnish (English wording) 5 · accessibility 5
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

@@ -2,8 +2,8 @@
 
 > **Why** can a laboratory tell the carbon-14 atoms of an ancient piece of wood from ordinary carbon atoms, although they behave the same chemically and there is only about one in a trillion of them?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a radiocarbon laboratory. An old piece of wood lies on a bench as the sample. The beam formed from its carbon ions passes through a vacuum tube between the poles of a large electromagnet, curves and splits into two beams that strike two different places on the detector. The screen shows two peaks of different heights." class="fig-hero" style="max-width:100%;font-size:24px">
-  <defs><linearGradient id="fy72h-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef5f9"/><stop offset="1" stop-color="#e3dccb"/></linearGradient><linearGradient id="fy72h-coil172" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8622d"/><stop offset="1" stop-color="#8a5f22"/></linearGradient><linearGradient id="fy72h-coil360" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8622d"/><stop offset="1" stop-color="#8a5f22"/></linearGradient></defs>
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a radiocarbon laboratory. An old piece of wood lies on a bench as the sample. The beam formed from its carbon ions passes through a vacuum tube past the pole of a large electromagnet, curves in its field and splits into two beams that strike two different places on the detector. The screen shows two peaks of different heights." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy72h-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef5f9"/><stop offset="1" stop-color="#e3dccb"/></linearGradient><linearGradient id="fy72h-coil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8622d"/><stop offset="1" stop-color="#8a5f22"/></linearGradient></defs>
   <rect x="0" y="0" width="1200" height="600" fill="#f6f1e6"/>
   <rect x="0" y="0" width="1200" height="470" fill="url(#fy72h-wall)"/>
   <line x1="0" y1="0" x2="0" y2="470" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
@@ -28,39 +28,16 @@
   <circle cx="265" cy="312" r="22" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
   <rect x="330" y="290" width="180" height="44" rx="6" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
   <path d="M265,312 H500" fill="none" stroke="#7048e8" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
-  <rect x="500" y="118" width="300" height="352" rx="10" fill="#8a96a3" stroke="#1f2933" stroke-width="3"/>
-  <rect x="510" y="128" width="280" height="42" rx="6" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
-  <rect x="510" y="426" width="280" height="34" rx="6" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
-  <rect x="520" y="172" width="260" height="90" rx="10" fill="url(#fy72h-coil172)" stroke="#1f2933" stroke-width="3"/>
-  <line x1="538" y1="176" x2="538" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="560" y1="176" x2="560" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="582" y1="176" x2="582" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="604" y1="176" x2="604" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="626" y1="176" x2="626" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="648" y1="176" x2="648" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="670" y1="176" x2="670" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="692" y1="176" x2="692" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="714" y1="176" x2="714" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="736" y1="176" x2="736" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="758" y1="176" x2="758" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <rect x="520" y="360" width="260" height="62" rx="10" fill="url(#fy72h-coil360)" stroke="#1f2933" stroke-width="3"/>
-  <line x1="538" y1="364" x2="538" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="560" y1="364" x2="560" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="582" y1="364" x2="582" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="604" y1="364" x2="604" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="626" y1="364" x2="626" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="648" y1="364" x2="648" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="670" y1="364" x2="670" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="692" y1="364" x2="692" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="714" y1="364" x2="714" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="736" y1="364" x2="736" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="758" y1="364" x2="758" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <rect x="510" y="266" width="280" height="92" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
-  <path d="M500,312 C600,312 700,306 770,282" fill="none" stroke="#ffffff" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M500,312 C600,312 700,306 770,282" fill="none" stroke="#7048e8" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
-  <path d="M800,266 C840,238 872,192 902,134" fill="none" stroke="#eef5f9" stroke-width="44" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M772,281 C835,246 870,192 902,134" fill="none" stroke="#7048e8" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M772,285 C845,262 900,238 942,216" fill="none" stroke="#7048e8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.8"/>
+  <rect x="590" y="410" width="100" height="60" fill="#8a96a3" stroke="#1f2933" stroke-width="3"/>
+  <rect x="456" y="124" width="368" height="300" rx="70" fill="url(#fy72h-coil)" stroke="#1f2933" stroke-width="3"/>
+  <rect x="468" y="136" width="344" height="276" rx="58" fill="none" stroke="#8a5f22" stroke-width="2"/>
+  <rect x="480" y="148" width="320" height="252" rx="46" fill="none" stroke="#8a5f22" stroke-width="2"/>
+  <rect x="500" y="164" width="280" height="220" rx="34" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <path d="M500,312 A482,482 0 0 0 780,222 L904,134" fill="none" stroke="#eef5f9" stroke-width="38" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M500,312 A921,921 0 0 0 780,268 L944,216" fill="none" stroke="#eef5f9" stroke-width="38" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M500,312 A482,482 0 0 0 780,222 L904,134" fill="none" stroke="#7048e8" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M500,312 A921,921 0 0 0 780,268 L944,216" fill="none" stroke="#7048e8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M490,312 H502" fill="none" stroke="#7048e8" stroke-width="14" stroke-linejoin="round" stroke-opacity="0.85"/>
   <rect x="958" y="290" width="24" height="180" rx="4" fill="#8a96a3" stroke="#1f2933" stroke-width="3"/>
   <path d="M870,110 L966,80 L1030,280 L934,310 Z" fill="#8a96a3" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
   <circle cx="904" cy="134" r="40" fill="#ffc078"/>
@@ -76,7 +53,7 @@
 ## Key idea
 
 ### An electric field accelerates
-In the chapter *Uniform electric field* we saw that a charged particle in an electric field is acted on by an electric force $\overline{F}_\text{s} = q\overline{E}$, where $q$ is the charge of the particle with its sign. On a positive particle the force points in the direction of the field $\overline{E}$, on a negative particle in the opposite direction. The magnitude of the force depends only on the magnitude of the charge $|q|$, not on its sign. When the particle travels across an accelerating voltage $U$, the field does work $W = |q|U$ on it (chapter *Potential energy and potential in an electric field*), and the work increases the kinetic energy of the particle. For a particle starting from rest we therefore have
+In the chapter *Uniform electric field* we saw that a charged particle in an electric field is acted on by an electric force $\overline{F}_\text{s} = q\overline{E}$, where $q$ is the charge of the particle with its sign. On a positive particle the force points in the direction of the field $\overline{E}$, on a negative particle in the opposite direction. The magnitude of the force depends on the magnitude of the charge $|q|$ and on the strength of the field, not on the sign of the charge. When the particle travels across an accelerating voltage $U$, the field does work $W = |q|U$ on it (chapter *Potential energy and potential in an electric field*), and the work increases the kinetic energy of the particle. For a particle starting from rest we therefore have
 ```latex
 \begin{aligned}
 F_\text{s} &= |q|E \\
@@ -94,7 +71,7 @@ The kinetic energy is $|q|U$, so it doubles. Since $\tfrac{1}{2}mv^2$ doubles, t
 ### A magnetic field turns a moving charge
 A magnetic field $\overline{B}$ (chapter *Magnets, the magnetic dipole and the magnetic field*) has no effect on a charge at rest. A moving charged particle is acted on by a **magnetic force**, which is perpendicular to both the velocity $\overline{v}$ of the particle and the field $\overline{B}$. The direction of the force on a positive charge is given by the **right-hand rule**: hold out your right hand so that the thumb points in the direction of the velocity and the other fingers in the direction of the field; the palm then pushes in the direction of the force. On a negative charge the force acts in the opposite direction. When the particle moves along the field, the force is zero.
 
-<svg data-fig="force-dir" viewBox="0 0 600 340" role="img" aria-label="Formula diagram: two panels in which the magnetic field points into the page, shown by green crosses. On the left a positive particle moves to the right and the magnetic force points upwards. On the right a negative particle also moves to the right and the force points downwards. The force is perpendicular to both the velocity and the field." style="max-width:100%;font-size:24px">
+<svg data-fig="force-dir" viewBox="0 0 600 340" role="img" aria-label="Schematic diagram: two panels in which the magnetic field points into the page, shown by green crosses. On the left a positive particle moves to the right and the magnetic force points upwards. On the right a negative particle also moves to the right and the force points downwards. The force is perpendicular to both the velocity and the field." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-2-force-dir.webp" x="0" y="1.2" width="600" height="350" preserveAspectRatio="none"/>
   <foreignObject x="198" y="181.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
   <foreignObject x="73" y="79.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{m}$</div></foreignObject>
@@ -105,14 +82,14 @@ A magnetic field $\overline{B}$ (chapter *Magnets, the magnetic dipole and the m
   <foreignObject x="16" y="9.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}\ \text{into the page}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy7/aurora-levi.webp" alt="A wide band of green aurora in a starry sky above Levi fell, with a rocky fell slope and a few pine trees below."><figcaption>Northern lights above Levi in Kittilä, Finland. Charged particles from the Sun circle around the field lines of Earth's magnetic field and travel along them to the polar regions. In the upper atmosphere they collide with oxygen and nitrogen atoms, which emit light.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/aurora-levi.webp" alt="A wide band of green aurora in a starry sky above Levi fell, with a rocky fell slope and a few pine trees below."><figcaption>Northern lights above Levi in Kittilä, Finland. Charged particles from the Sun circle around the field lines of Earth's magnetic field and travel along them to the polar regions. In the upper atmosphere they collide with oxygen atoms and nitrogen molecules, which emit light.</figcaption></figure>
 
 ### The force does not change the speed: the path is a circle
 Because the magnetic force is perpendicular to the velocity at every moment, it does no work. The kinetic energy and the speed of the particle stay the same; only the direction of the motion changes. When the particle moves perpendicular to a uniform field, the force is of constant magnitude and always points towards the same point. The particle is then in uniform circular motion, and the magnetic force acts as its centripetal force (chapter *Centripetal acceleration and the equation of motion in a circle*).
 
 For example, a proton flying at a speed of $1.0 \cdot 10^{6}\,\text{m/s}$ perpendicular to a field of $0.20\,\text{T}$ is acted on by a force of $3.2 \cdot 10^{-14}\,\text{N}$, and it goes round a circle of radius about $5.2\,\text{cm}$. The weight of the proton, $1.6 \cdot 10^{-26}\,\text{N}$, is about $10^{12}$ times smaller, so gravity is neglected in the motion of particles.
 
-<svg data-fig="circle-path" viewBox="0 0 600 360" role="img" aria-label="Formula diagram: a positive particle moves clockwise round a circular path in a magnetic field that points out of the page (green dotted circles). At four points of the path the blue velocity arrow is along the tangent of the path and the red magnetic force arrow points towards the centre of the circle. The arrows are equally long at every point, because the speed does not change. A radius r is drawn from the centre to the path." style="max-width:100%;font-size:24px">
+<svg data-fig="circle-path" viewBox="0 0 600 360" role="img" aria-label="Schematic diagram: a positive particle moves clockwise round a circular path in a magnetic field that points out of the page (green circled dots). At four points of the path the blue velocity arrow is along the tangent of the path and the red magnetic force arrow points towards the centre of the circle. The arrows are equally long at every point, because the speed does not change. A radius r is drawn from the centre to the path." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-2-circle-path.webp" x="0" y="0" width="600" height="367.5" preserveAspectRatio="none"/>
   <foreignObject x="238" y="187.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$r$</div></foreignObject>
   <foreignObject x="370" y="41.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
@@ -143,7 +120,7 @@ When the particle moves perpendicular to a uniform magnetic field, the magnetic 
 r &= \frac{m v}{|q| B}
 \end{aligned}
 ```
-where $r$ is the radius of the circular path (m) and $m$ the mass of the particle (kg). The radius is directly proportional to the mass and the speed of the particle and inversely proportional to the charge and the field. A heavy or fast particle curves gently, and a strong field bends the path tightly. The formula holds when the speed is small compared with the speed of light. The graph below shows the radius $r$; at the detector of the simulation the distance of the point of impact from the slit is the diameter $d = 2r$.
+where $r$ is the radius of the circular path (m) and $m$ the mass of the particle (kg). The radius is directly proportional to the mass and the speed of the particle and inversely proportional to the charge and the field. A heavy or fast particle curves gently, and a strong field bends the path tightly. The formula holds when the speed is small compared with the speed of light. The time of one revolution is the length of the orbit divided by the speed. The graph below shows the radius $r$; at the detector of the simulation the distance of the point of impact from the slit is the diameter $d = 2r$.
 
 <svg data-fig="r-graph" viewBox="0 0 600 340" role="img" aria-label="Graph drawn to scale: the radius r of the circular path in centimetres as a function of the speed v of the particle, when the magnetic field is 0.20 tesla. The line for the proton rises from the origin to 10.4 cm at a speed of 2.0 million metres per second, and the line for the deuteron twice as steeply to 20.9 cm. The radius is directly proportional to the speed and to the mass. The graph shows the radius r, not the diameter 2r." style="max-width:100%;font-size:24px">
   <line x1="178" y1="286" x2="178" y2="52" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -211,7 +188,7 @@ In a mass spectrometer the ions coming from the velocity selector, whose speed i
 ```latex
 m = \frac{|q| B_2 r}{v}
 ```
-At the same speed and charge the radius of the path is directly proportional to the mass, so heavier ions land farther away. This separates the isotopes of an element, which differ only in mass: in radiocarbon dating carbon-14 ions are separated from carbon-12 ions and counted separately. A mass spectrometer is also used to identify, for example, doping substances and environmental toxins.
+At the same speed and charge the radius of the path is directly proportional to the mass, so heavier ions land farther away. This separates the isotopes of an element. Isotopes are atoms of the same element whose nuclei contain different numbers of neutrons. That is why their masses are different. In radiocarbon dating carbon-14 ions are separated from carbon-12 ions and counted separately. A mass spectrometer is also used to identify, for example, doping substances and environmental toxins.
 
 <svg data-fig="spectrometer" viewBox="0 0 600 410" role="img" aria-label="Schematic diagram, not to scale: a mass spectrometer. On the left is the ion source. The ions first pass through the velocity selector: between the plates the electric field points upwards and the magnetic field out of the page, and an ion travelling straight is acted on by equal and opposite forces, the electric force upwards and the magnetic force downwards. After the slit the ions curve through a semicircle in the second magnetic field and strike the detector. The semicircle of heavier ions is larger, so they land farther from the slit. The distance of the point of impact from the slit is the diameter 2r of the path." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-2-spectrometer.webp" x="0" y="0" width="600" height="415" preserveAspectRatio="none"/>
@@ -229,9 +206,65 @@ At the same speed and charge the radius of the path is directly proportional to 
 </svg>
 
 ## Particle accelerator {Hiukkaskiihdytin}
-A particle accelerator needs both fields. Because the magnetic force does no work, only an electric field can increase the energy of a particle: each time the particle travels across the voltage $U$ of an accelerating gap, its kinetic energy increases by $|q|U$. The magnets, in turn, bend and focus the particle beam. In a ring accelerator the same particle passes through the same accelerating gap again and again. As the speed increases, the magnetic field is strengthened so that the radius of the path, $r = mv : (|q|B)$, stays the same and the particles stay in the ring.
+A particle accelerator needs both fields. Because the magnetic force does no work, only an electric field can increase the energy of a particle: each time the particle travels across the voltage $U$ of an accelerating gap, its kinetic energy increases by $|q|U$. The magnets, in turn, bend and focus the particle beam. In a ring accelerator the same particle passes through the same accelerating gap again and again. As the speed increases, the magnetic field is strengthened so that the radius of the path, $r = mv : (|q|B)$, stays the same and the particles stay in the ring. In a cyclotron, by contrast, the field is constant and the radius grows.
 
 <figure class="unit-photo"><img src="pics/fy7/berkeley-cyclotron.webp" alt="A black-and-white photograph from 1939: two men stand beside the large electromagnet and vacuum chamber of a cyclotron in a hall."><figcaption>The 60-inch cyclotron at Berkeley in 1939. The huge electromagnet bends the particles onto a spiral path whose radius grows with their speed; the field stays the same, and an electric field accelerates them twice on every turn.</figcaption></figure>
+
+In a cyclotron a particle circles inside two D-shaped electrodes in a magnetic field, and the electric field in the gap accelerates it twice in each revolution.
+
+<svg data-fig="syklotroni" viewBox="0 0 600 620" role="img" aria-label="Schematic picture from above, not to scale. Two semicircular D-shaped electrodes with a gap between them. The magnetic field points out of the page. A positive particle starts from the left edge of the gap near the centre and circles clockwise one semicircle at a time: in the right D from top to bottom, in the left one from bottom to top. At every crossing of the gap the electric field increases its speed, so the radius of the semicircle grows. The direction of the electric field in the gap changes every half revolution; in the picture the field points to the right." style="max-width:100%;font-size:24px">
+  <path d="M320,104 A196,196 0 0 1 320,496 Z" fill="#eef0f2" stroke="#6c757d" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M280,104 A196,196 0 0 0 280,496 Z" fill="#eef0f2" stroke="#6c757d" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="140" cy="220" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="140" cy="220" r="3" fill="#2b8a3e"/>
+  <circle cx="140" cy="340" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="140" cy="340" r="3" fill="#2b8a3e"/>
+  <circle cx="220" cy="220" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="220" cy="220" r="3" fill="#2b8a3e"/>
+  <circle cx="220" cy="340" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="220" cy="340" r="3" fill="#2b8a3e"/>
+  <circle cx="220" cy="420" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="220" cy="420" r="3" fill="#2b8a3e"/>
+  <circle cx="380" cy="220" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="380" cy="220" r="3" fill="#2b8a3e"/>
+  <circle cx="380" cy="340" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="380" cy="340" r="3" fill="#2b8a3e"/>
+  <circle cx="380" cy="420" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="380" cy="420" r="3" fill="#2b8a3e"/>
+  <circle cx="460" cy="220" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="460" cy="220" r="3" fill="#2b8a3e"/>
+  <circle cx="460" cy="340" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="460" cy="340" r="3" fill="#2b8a3e"/>
+  <line x1="282" y1="140" x2="306" y2="140" stroke="#7048e8" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M318,140 L305,146 L305,134 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <line x1="282" y1="460" x2="306" y2="460" stroke="#7048e8" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M318,460 L305,466 L305,454 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M280,267 L320,267 A50.0,50.0 0 0 1 320,367 L280,367 A70.7,70.7 0 0 1 280,225.5 L320,225.5 A86.6,86.6 0 0 1 320,399 L280,399 A100.0,100.0 0 0 1 280,199 L320,199 A111.8,111.8 0 0 1 320,422.5 L280,422.5 A122.5,122.5 0 0 1 280,177.5 L320,177.5" fill="none" stroke="#1971c2" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M323,177.5 L301,186.5 L301,168.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <path d="M370,329 L360.5,305 L379.5,305 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <path d="M406.5,324.5 L397,300.5 L416,300.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <path d="M432,322.5 L422,298.5 L441.5,298.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <path d="M209.5,284.5 L219,308.5 L199.5,308.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <path d="M180,287 L189.5,311 L170.5,311 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <path d="M157.5,288 L167,312 L148,312 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="280" cy="267" r="10" fill="#c92a2a" stroke="#1f2933" stroke-width="2"/>
+  <line x1="275" y1="267" x2="285" y2="267" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="280" y1="262" x2="280" y2="272" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="220" y1="486.5" x2="220" y2="550" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="380" y1="486.5" x2="380" y2="550" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="220" y1="550" x2="274" y2="550" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="326" y1="550" x2="380" y2="550" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="300" cy="550" r="26" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <path d="M285,550 q8,-16 15,0 t15,0" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="183.5" y="585.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{alternating voltage}$</div></foreignObject>
+  <foreignObject x="132" y="15.5" width="336" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$\overline{E}\ \text{in the gap changes direction}$</div></foreignObject>
+  <line x1="300" y1="46" x2="300" y2="132" stroke="#7048e8" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="37.5" y="57.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{D electrode}$</div></foreignObject>
+  <circle cx="470" cy="72" r="9" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="470" cy="72" r="3.5" fill="#2b8a3e"/>
+  <foreignObject x="486" y="57.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}\ \text{out}$</div></foreignObject>
+  <foreignObject x="287.5" y="296.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$q > 0$</div></foreignObject>
+</svg>
 
 The ring of the LHC accelerator at CERN, the European Organization for Nuclear Research, is $26.7\,\text{km}$ long. Its $1232$ superconducting bending magnets produce a field of up to about $8.3\,\text{T}$, and since 2022 the energy of the protons has been $6.8\,\text{TeV}$, or about $1.1 \cdot 10^{-6}\,\text{J}$ per proton (CERN 2017, *LHC the guide*; CERN 2022). The protons travel at almost the speed of light, so the formula $r = mv : (|q|B)$ no longer holds for them as it stands, but the principle is the same: the greater the energy, the stronger the field or the larger the ring that is needed.
 
@@ -292,7 +325,7 @@ In atomic mass units $m = 3.324 \cdot 10^{-26}\,\text{kg} : (1.661 \cdot 10^{-27
 Neon also has the isotope neon-22: its ions would land $27.4\,\text{cm}$ from the slit, or about $2.5\,\text{cm}$ farther, because at the same speed the radius grows with the mass. The speed $3.00 \cdot 10^{5}\,\text{m/s}$ is about $0.1\,\%$ of the speed of light, so the formula $r = mv : (|q|B)$ holds well.
 
 ## Common misconception
-Many people think that a magnetic field pulls a charged particle in the direction of the field or towards a pole, as a magnet pulls an iron nail, and that the field accelerates the particle. The magnetic force, however, is always perpendicular to both the velocity and the field. That is why it does no work and does not change the speed of the particle: it only turns the direction of the motion. The speed of a particle can be increased only by an electric field, and that is why accelerators contain both electric fields and magnets.
+Many people think that a magnetic field pulls a charged particle in the direction of the field or towards a pole, as a magnet pulls an iron nail, and that the field increases the speed of the particle. The magnetic force, however, is always perpendicular to both the velocity and the field. That is why it does no work and does not change the speed of the particle: it only turns the direction of the motion. The speed of a particle can be increased only by an electric field, and that is why accelerators contain both electric fields and magnets.
 
 Another mistake is to forget the sign of the charge. The right-hand rule gives the direction of the force on a positive charge, and on a negative charge the force acts in the opposite direction. An electron that flies at the same speed into the same field as a proton therefore curves in the opposite direction, and its path is about $1840$ times smaller, because its mass is so much smaller.
 
@@ -300,5 +333,5 @@ Another mistake is to forget the sign of the charge. The right-hand rule gives t
 - An electric field accelerates a charged particle: the force is $\overline{F}_\text{s} = q\overline{E}$ and its magnitude $F_\text{s} = |q|E$, where $q$ is the charge with its sign. A particle starting from rest gains kinetic energy $E_\text{k} = |q|U$ on travelling across an accelerating voltage $U$.
 - The magnetic force $F_\text{m} = |q|vB \sin\alpha$ acts only on a moving charge. It is perpendicular to both the velocity and the field; its direction on a positive charge is given by the right-hand rule, and on a negative charge it is the opposite.
 - The magnetic force does not change the speed. A particle moving perpendicular to a uniform field goes round a circle of radius $r = mv : (|q|B)$.
-- Only the speed $v = E : B$ passes straight through a velocity selector. A mass spectrometer separates ions moving at the same speed by their mass, because the radius is proportional to the mass.
+- Only the speed $v = E : B$ passes straight through a velocity selector. A mass spectrometer separates ions moving at the same speed and carrying equal charges by their mass, because the radius is proportional to the mass.
 - In a particle accelerator electric fields increase the energy of the particles and magnets steer their path.

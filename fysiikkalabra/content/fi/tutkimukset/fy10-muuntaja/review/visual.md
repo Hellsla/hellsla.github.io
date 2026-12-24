@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d5c108bae7d8587b
+CONTENT-HASH: e117d96e96b3f982
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] "true RMS -mittari" breaks after "RMS -" at 390 and 1280 px: use a non-breaking hyphen (U+2011).
 
 ## Checked (delta, 2026-12-23)
-- Diff: six chapter targets (headings match each why), ideal-power sentence, U1/U2 in Osa B, question 4 addition, teacher note; consistent with table and teacher page.
-- contact-1, contact-2 (teacher box); page-390-2, -3, -4, -8, -9, -10, -11, -12 at full size. No overflow or clipping.
+- Fresh captures, RMS paragraph: page-390-6, page-1280-4; Osa B: page-390-9, page-1280-6 and 7; hint box: page-390-15, page-1280-10. Math renders, no clipping.

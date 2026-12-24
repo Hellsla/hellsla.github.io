@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 93fa946dab0ef2ed
+CONTENT-HASH: deec96c7270e9314
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] Prediction 2 option thumbnails — tick numbers and axis labels are small in two columns at 1280 px; acceptable as option sketches.
+- [Minor] lesson.md, "Measuring volume" — the new paragraph "When a given value has uncertainty, calculate the result twice…" stands apart from the uncertainty discussion — move it after the measuring-cylinder paragraph.
 
 ## Checked
-- fig-2 (opt-same) at 390: label now "Al, Fe", language-neutral; the round 1 finding is fixed.
-- stage-ennusta-390-2: all four option figures sit inside clickable rows; no clipping or overflow; they match their option texts.
-- open-ennusta-1280-2: two-column option grid, feedback opens in the card, layout intact.
+- batch delta review: figures at 390 px, fig-row-1280, theory-1280 (all parts), error-analysis feedback opened at 390 px.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

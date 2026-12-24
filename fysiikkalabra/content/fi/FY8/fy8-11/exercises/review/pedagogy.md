@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c3c134567554661f
-SCOPE: delta md-paragraphs,numbers,reflow,typography from d47b4a3baee11581 base 64d4935
+CONTENT-HASH: 1257d8e7e7abeaed
 
 ## Blocking
-(none)
 
 ## Polish
-- fy8-11-L3-04: the Kaava step opens with the linearised ln A = ln A0 − λt (the Periaate names A = A0 e^(−λt)); put the decay law first. L3-05 is a list of formulas, not simplified to one chain; acceptable.
+- exercises/exercises.json:447 — "Näytteessä on yhtä radionuklidia" reads incompletely — "Näytteessä on vain yhtä radionuklidia."
 
 ## Checked
-- Read every Kaava step of the set from solutions.md: basic law first, derived formula after, symbolic simplification to the end; the Sijoitus rows use the last symbolic form.
-- Q = Δm c² precedes the mass sums (L1-01, L1-04, L2-03); E = Pt and E = NQ precede combined results (L2-01, L3-01).
-- Numbers, answers and tolerances unchanged; the rows are short aligned chains, fine on a phone.
-- Principle explained before the formula; the diagram order and levels (1, 2, 3) are as passed earlier.
+- Delta review: read the whole fi packet (header, brief, previous report, diff, figure section).
+- Earlier polish: comma after E = Q and removal of internal task ids are in the diff.
+- L3-02 comment 8.94e37 agrees with the answer line in solutions.md.
+- Activity task: the added single-radionuclide sentence discloses neither half-life nor time; the figure description still gives the readings needed.
+- No captures viewed; lesson, inquiry and simulation not opened.

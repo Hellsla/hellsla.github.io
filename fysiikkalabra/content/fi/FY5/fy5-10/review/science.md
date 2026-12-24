@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 33623055da4607ed
+CONTENT-HASH: 63b9dd9de59138e7
 
 ## Blocking
 
+(none)
+
 ## Polish
-- lesson.md:48 — the alt text of figure `birth` says "Rintaman takana naru on levossa", but the sim box and sim-spec say "rintaman edellä väliaine on levossa". Read from the source, "takana" means the part the wave has already passed. — Write "Rintaman edellä naru on vielä levossa".
-- inquiry.json:334 (virhe) — the student's "Koska taajuus on 2,0 Hz" comes from nowhere in the prompt. The feedback of one distractor says it is 1/0,50 s. — Either give the frequency in the prompt or have the student write "taajuus on $\tfrac{1}{0{,}50} = 2{,}0\,\text{Hz}$". Optional; the item works as it is.
+- lesson.md (figure `scene`, after Tiivistelmä) — the stadium wave stands alone after the summary, with no sentence that says what it shows. It is only an analogy: no medium pulls the next spectator along, unlike the rope in the text — fix: one sentence beside "ei kuljeta ainetta", or drop the figure.
 
 ## Checked
-- One isolated script recomputed every number of the lesson and inquiry: kertaus 2,0 Hz; ennuste-2 λ 2,0→1,0 m; example v = s/t = 2,4 m/s, λ = s/(ft) = 0,80 m; siirto 4,0 s, mistakes 25 and 9; tarkistus-2 2,7 m/s, mistakes 1,35, 0,833 and 5,4; tarkistus-1 1,5→0,75 m; exit ticket λ/3. All agree with lesson-answers.py.
-- sim.js implements the stated model, y = A sin(2πf(t − x/v)) behind the front and 0 ahead of it. The pulse lasts T/2 (length λ/2). v depends only on tension (2,0 or 1,0 m/s). The λ marker sits on crests (x = vt − λ(¼+k)) or on compressions (largest −ds/dx).
-- The spring's coils are drawn at the ruler's scale. The largest strain is 0,79 at 2,5 Hz and low tension, so no coils cross. Compressions are shaded where −ds/dx > 0, which is the correct sign.
-- I ran the preview in Playwright with koe-1 settings. Transverse: dyMax 5,0, dxMax 0, xFront 7,6 m. Longitudinal: dyMax 0, dxMax 5,0. Low tension gives v 1,0 and λ 1,0, and the restart resets the maxima. koe-2 and koe-3 lock the right parameters, and simState provides lambda, v and f.
-- Sampling: the frame-sampled peak stays at least 4,97 cm even at the fast speed, so the 5,0 cm in the feedback holds.
-- Figures: in `birth` the front is at λ/4 per T/4 and the source moves up first. In `graphs` λ = 1,0 m, T = 0,50 s, A = 4 cm, matching the pixel coordinates. `valokuva` has crests at 0,5, 2,0 and 3,5 m. The four option figures match their options.
-- Physics statements are properly qualified: energy but not matter in the ideal model (Stokes drift and thermal motion mentioned), v independent of frequency and small amplitude in an ideal string, dispersion and tsunami given as exceptions, f conserved across a boundary.
-- Exactly one correct option in each choice item, and every distractor's feedback names the actual error.
-- The koe-1/2/3 conclusion model answer, the criteria and the exit ticket agree with the theory and the summary. Model values are labelled as model values.
-- Scope matches the slot's täsmennys (transverse and longitudinal waves, v = fλ, no light). Reflection is only pointed to the next chapter.
+- Read: the whole packet (lines 1–1350: lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, guardrails).
+- Recomputed: worked example 2,4 m/s and 0,80 m; siirto 4,0 s (mistakes 25 and 9); check 2: 2,7 m/s (mistakes 1,35; 0,833; 5,4); junction 1,5 → 0,75 m; retrieval 2,0 Hz.
+- Speed set by the medium: stated for the ideal rope and small amplitudes, with dispersive surface waves and the tsunami as the limits; the worked example says that the tension does not change.
+- "Energy, not matter" is limited to the ideal model, and the slow drift on water is mentioned; summary, exit ticket and conclusion agree.
+- Mechanism of the pulse (each part of the tense rope pulls the next) is the real cause, not a label.
+- Birth figure: the handle's position, the front and the crests at T/4, T/2, 3T/4 and T agree with y = A sin 2πf(t − x/v).
+- The (x, y) and (t, y) graphs: λ = 1,0 m, T = 0,50 s, A = 4 cm as described; the check's graph has crests at 0,5, 2,0 and 3,5 m.
+- Simulation run in the preview: at 2,0 Hz λ = 1,00 m and v = 2,0 m/s; the longitudinal wave's marked compressions are at vt − kλ; P moves 5,0 cm across or along and 0 the other way.
+- Experiments 1–3 each vary one parameter and lock the others; the measured keys are in simState; the prediction feedback matches.
+- Every choice has exactly one right option; the sound question asks for the motion caused by the sound, so thermal motion does not spoil it.

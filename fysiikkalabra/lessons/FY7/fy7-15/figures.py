@@ -91,7 +91,8 @@ def star(f, x, y, L):
     """Unpolarised light in oblique view: oscillations in many directions across the beam."""
     for a in (0, 45, 90, 135):
         dx, dy = math.sin(math.radians(a)) * SQ * 1.6, -math.cos(math.radians(a))
-        dbl(f, x, y, dx, dy, L, w=2, head=7)
+        # dbl() normalises the direction, so the arrow is foreshortened here, as much as the polariser's ellipse is
+        dbl(f, x, y, dx, dy, L * math.hypot(math.sin(math.radians(a)) * SQ, math.cos(math.radians(a))), w=2, head=7)
 
 
 def lamp(f, x, y):
@@ -447,9 +448,74 @@ def opt_kierto_step():
     return _opt_kierto("fy715-opt-step", _KIERTO + "käyrä putoaa heti arvosta 1 arvoon 0,5 ja pysyy siinä vaakasuorana.", [(0, 1), (2, 0.5), (90, 0.5)])
 
 
+# --- teoriakuvat (docs/audits/2026-12-23-teoriakuvat/FY7) ---
+PROJ = MUTED             # the projection of the field onto the next axis
+
+
+def polarisaattorit(ratkaisu=False):
+    """Kalvot 0°, vino, 90° (0° = pystysuora). Teoriaversiossa ei kulmaa eikä osuuksia (ne ovat tehtävien fy7-15-L3-01 ja -04
+    vastauksia); ratkaisuversiossa 45°: E1, E1·cos45, E1·cos²45 eli intensiteetit 1/2, 1/4, 1/8."""
+    A = 56.0
+    mid = 45 if ratkaisu else 30
+    alku = ("Valo katsottuna etenemissuuntaan, ihanteelliset kalvot; polarisoituneen valon sähkökentän vektorit mittakaavassa. "
+            "Polarisoimattoman valon intensiteetti on I0, ja sen sähkökenttä värähtelee kaikkiin kohtisuoriin suuntiin. "
+            "Ensimmäisen kalvon (0 astetta, pystysuora) jälkeen kenttä värähtelee pystysuoraan ja intensiteetti on puolet I0:sta. ")
+    loppu = ("Toisen kalvon (45 astetta) jälkeen kenttä on vinossa ja lyhyempi, intensiteetti neljännes. Kolmannen kalvon "
+             "(90 astetta, vaakasuora) jälkeen kenttä on vaakasuora ja vielä lyhyempi, intensiteetti kahdeksasosa."
+             if ratkaisu else
+             "Toisen, vinon kalvon jälkeen kenttä on kalvon suuntainen ja lyhyempi. Kolmannen kalvon (vaakasuora) jälkeen kenttä "
+             "on vaakasuora ja vielä lyhyempi, mutta valoa pääsee yhä läpi.")
+    f = Fig("fy715-polarisaattorit-r" if ratkaisu else "fy715-polarisaattorit", 720, alku + loppu + " Ilman keskimmäistä kalvoa mitään ei pääsisi läpi.")
+
+    def dbl(cx, cy, ang, L, color=INK, w=4):
+        a = math.radians(ang); dx, dy = math.sin(a) * L, -math.cos(a) * L   # kulma pystysuorasta
+        f.arrow(cx, cy, cx + dx, cy + dy, color, w, 13); f.arrow(cx, cy, cx - dx, cy - dy, color, w, 13)
+
+    def disc(cx, cy, ang):
+        f.circle(cx, cy, 58, COLD_LIGHT, IRON, 3)
+        a = math.radians(ang); u = (math.sin(a), -math.cos(a)); p = (-u[1], u[0])
+        for k in range(-3, 4):
+            o = k * 15; h = math.sqrt(58 ** 2 - o ** 2) - 4
+            f.line(cx + p[0] * o - u[0] * h, cy + p[1] * o - u[1] * h, cx + p[0] * o + u[0] * h, cy + p[1] * o + u[1] * h, MUTED, 2)
+        dbl(cx, cy, ang, 46, INK, 4)
+
+    def field(cx, cy): f.circle(cx, cy, 68, WHITE, RULE, 2)
+
+    f.tex(150, 18, r"\text{kalvo}", "middle", MUTED); f.tex(430, 18, r"\text{valo kalvon jälkeen}", "middle", MUTED)
+    field(430, 108)
+    for ang in (0, 45, 90, 135): dbl(430, 108, ang, A, INK, 3)
+    f.tex(150, 90, r"\text{polarisoimaton}", "middle"); f.tex(150, 126, r"\text{valo}", "middle")
+    f.tex(550, 108, r"I_0", "middle")
+    ys = [270, 440, 610]
+    angs = [0, mid, 90]
+    amps = [A, A * math.cos(math.radians(mid)), A * math.cos(math.radians(mid)) * math.sin(math.radians(mid))]
+    labs = ([r"\tfrac{1}{2} I_0", r"\tfrac{1}{4} I_0", r"\tfrac{1}{8} I_0"] if ratkaisu else
+            [r"\tfrac{1}{2} I_0", r"I_2", r"I_3"])
+    for i, (y, ang, amp, lab) in enumerate(zip(ys, angs, amps, labs)):
+        f.arrow(430, y - 100, 430, y - 72, MUTED, 4, 16)
+        disc(150, y, ang); f.tex(36, y, r"\text{vino}" if i == 1 and not ratkaisu else rf"{ang}^\circ", "middle")
+        f.arrow(232, y, 340, y, MUTED, 4, 16)
+        field(430, y)
+        if i:                                                   # edellinen kenttä katkoviivana ja sen projektio
+            prev, pang = amps[i - 1], angs[i - 1]
+            pa, a = math.radians(pang), math.radians(ang)
+            tip = (430 + math.sin(pa) * prev, y - math.cos(pa) * prev)
+            new = (430 + math.sin(a) * amp, y - math.cos(a) * amp)
+            f.line(430, y, tip[0], tip[1], MUTED, 2.5, "6 4")
+            f.line(tip[0], tip[1], new[0], new[1], PROJ, 2, "3 4")
+        dbl(430, y, ang, amp, EF, 5)
+        f.tex(550, y, lab, "middle")
+    f.tex(300, 700, r"\text{katkoviiva: kentän suunta ennen kalvoa}", "middle", MUTED)
+    if not ratkaisu:
+        f.tex(300, 736, r"I_3 < I_2 < \tfrac{1}{2} I_0", "middle")
+        f.h = 756
+    return f.svg()
+
+
 FIGURES = {"opt-kierto-linear": opt_kierto_linear, "opt-kierto-cos2": opt_kierto_cos2, "opt-kierto-const": opt_kierto_const, "opt-kierto-step": opt_kierto_step, "hero": hero, "polariser": polariser, "sheets": sheets, "glare": glare, "components": components,
            "graph": malus_graph, "brewster": brewster, "scene": scene, "fit": fit,
-           "graph-task": malus_task}
+           "graph-task": malus_task,
+           "polarisaattorit": polarisaattorit, "polarisaattorit-ratkaisu": lambda: polarisaattorit(True)}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "opt-kierto-linear": "safe: one option of Ennuste 2 (a straight line down to 0 at 90°), no verdict",
@@ -464,4 +530,6 @@ REUSE = {
     "brewster": "reveals: at the Brewster angle (water 53,1°) the reflected light is fully polarised and the reflected and refracted rays are perpendicular",
     "fit": "safe: example data E (lx) against cos² θ for a phone screen through a polariser, with a fitted line, no slope written",
     "graph-task": "safe: the curve I/I0 against θ with a fine grid, no point or value marked (REUSE of graph for a reading task)",
+    "polarisaattorit": "reveals: a tilted film between two crossed polarisers lets some light through",
+    "polarisaattorit-ratkaisu": "reveals: with a 45° film between crossed polarisers I = I0/8 (task fy7-15-L3-04), solution only",
 }

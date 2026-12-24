@@ -1,13 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: da0dda810fb304f5
+CONTENT-HASH: 94e08e8326105500
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:53: the new example reuses the numbers of prediction 2 and the misconception box (6.0 m, 2.0 m/s, 14 m at 4.0 s); other values would give a fresh case. "is at time 4.0 s at the position" reads better as "is at the position ... at time 4.0 s".
-- lesson.md:59: "the average speed", "the velocity" and "the speed is its absolute value" followed by "the average speed is |Δs| : Δt" is dense; merge the last two statements into one sentence and start a new paragraph at "The line crosses".
-- lesson.md:149: break the Unit conversions paragraph before "The time is already in days", and drop the repeated "time in days" from the sentence before it.
+- lesson.md:39 and 76: the "Linear model" paragraph and the one under the average speed formula run to about 150 words. Start new paragraphs at "Direction is part of the model" and "The line crosses".
+- lesson.md:165: the Unit conversions stage is one dense paragraph. Break it before "The time is already in days".
+- inquiry.json:50 and 111: the prediction says "cart", the simulation text says "trolley" and the picture shows a car. Use one word for the object.
 
 ## Checked
-- batch delta review: the cart example is correct and follows the predictions in page order (no early disclosure); the MAFY note resolves the speed/velocity naming, consistent with the Linear model section; the unit-conversion reason is clear; graph, motion, hero and simulation captures legible at 390 and 1280 px, colour always with labels.
+- Path from hook to Voyager example and reflection answers the opening question; content stays within linear model and s = s0 + vt.
+- Predictions precede evidence; experiments 1 and 2 can refute the offset, curve, 20 m and 12 m options; only the moment is varied.
+- Prediction 1's four graph options are legible at 390 px and differ by one recognisable error each, with matching feedback.
+- Simulation at 390 and 1280 px: readable, unclipped, readouts understandable; it sits beside the experiment at 1280 px.
+- Hero, motion diagram, directions and graph figures are legible and beside their text.
+- Worked example: seven stages, symbolic form first; day count, unit conversion and 144.9 AU check out.
+- Find-the-error, transfer and check tasks have specific misconception feedback; numbers are correct.
+- Exit ticket tests unit handling and position against distance.
+- Workload about one lesson.
+- Exercise set and Finnish not judged (reviewed apart; English version).

@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ed13143d368b650b
+CONTENT-HASH: 001b1f777f5bea43
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy4-3-sim-390 — the "Force diagram" caption sits very close under the graph's tick labels on the white cards; a few px more space would help. This is not new.
+(none)
 
 ## Checked
-- Delta (sim.js drawing only): fy4-3-sim-390, fy4-3-sim-1280, fy4-3-sim-t50-390, and the audit picture fy4-3-ennen-jalkeen.png (before/after at 360, 390 and 1280 px, six surfaces).
-- Positions, labels, arrows and readout are unchanged. The room, rink, crate, hand, white cards and arrows read clearly.
-- Force red (N, G, F_mu) and velocity blue keep the project colours. The labels are LaTeX and nothing is clipped.
-- I did not open fy4-3-pari-390.png or fy4-3-en-390.png. Text was not in the delta.
+- Own captures from preview/en (screenshot.py not run).
+- Experiment 1 intro at 390 ("Speed: slow" matches the control); skaters' figure and force diagrams at 390; passenger aircraft figure (worked example) at 360 and 390.
+- Page text: the chapter title *Acceleration and uniformly accelerated motion* and "three significant figures like the given forces" render; 390 px: no .katex-error or overflow.
+- Hidden lesson.md/meta.json/prior changes only partly viewed (figures above); sim drawing and 1280 px not re-captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

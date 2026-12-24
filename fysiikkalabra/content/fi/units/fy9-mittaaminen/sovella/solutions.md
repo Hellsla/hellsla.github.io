@@ -56,6 +56,7 @@ Kolme ajanottajaa toimii samalla tavalla, joten viiveiden keskimääräinen osa 
 \end{aligned}
 $$.
 - b-kohdassa ajan epävarmuudeksi käsiajanoton tyypillinen $0{,}2\,\text{s}$, kun valinta perustellaan. Myös $\Delta v \approx 0{,}1\,\text{m/s}$ ja $v = (7{,}3 \pm 0{,}1)\,\text{m/s}$ hyväksytään.
+- c-kohdassa kellokohtainen vertailu, jos vastauksessa oletetaan, että sama ajanottaja mittasi molemmat juoksijat: Liisan aika on jokaisella kellolla lyhyempi (erot $0{,}28\,\text{s}$, $0{,}22\,\text{s}$ ja $0{,}25\,\text{s}$), joten mittaukset viittaavat siihen, että Liisa oli nopeampi.
 - d-kohdassa maininta, että lähtöpistoolin ääneen reagoiva ajanottaja $100\,\text{m}$:n päässä käynnistäisi kellon vielä myöhemmin, koska ääni kulkee matkan noin $0{,}3\,\text{s}$:ssa.
 - d-kohdassa perusteltu arvio virheen suunnasta, esimerkiksi että mitattu aika on todennäköisesti todellista lyhyempi, kun vastauksessa todetaan, että päätelmä perustuu oletukseen viiveiden suuruudesta.
 

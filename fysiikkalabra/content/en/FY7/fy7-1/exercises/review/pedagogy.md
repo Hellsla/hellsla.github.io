@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f08a4401ce1280bb
+CONTENT-HASH: a2344101bdba7278
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- solutions.md:63 (fy7-1-L2-02) — the new values give a horizontal component of about 22 µT, the lesson says about 14 µT for southern Finland — add a sentence that a phone magnetometer is only indicative.
 
 ## Checked
-- Delta: the rewritten Kaava rows (basic law, derived formula, symbolic simplification, then substitution) read in the same order as the Finnish; symbols, signs and steps are consistent with the Substitution rows.
-- English uses the course terms; no Finnish remnants in the formulas.
-- Language checked: en. Hash f08a4401ce1280bb at start and end.
+- Delta: L2-02 and L2-06 data, answers, mistake values and solutions recomputed; consistent.
+- Omitting one component stays outside the L2-02 tolerance.
+- Language checked: en. Hash unchanged at start and end.

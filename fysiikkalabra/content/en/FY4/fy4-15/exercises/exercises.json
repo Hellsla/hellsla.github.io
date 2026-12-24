@@ -230,7 +230,7 @@
       "id": "fy4-15-L2-07",
       "level": 2,
       "core": true,
-      "text": "A student calculated the electric power of a wind turbine and got a strangely small result. Here is the student's solution.\n\n“The diameter of the rotor is $60\\,\\text{m}$, the wind speed $7.0\\,\\text{m/s}$, the density of air $1.25\\,\\text{kg/m}^3$ and the efficiency $0.40$. The area is $A = \\pi r^2 = 2827\\,\\text{m}^2$ and the power $P = \\tfrac{1}{2}\\eta\\rho A v = 0.5 \\cdot 0.40 \\cdot 1.25 \\cdot 2827 \\cdot 7.0 = 4948\\,\\text{W} \\approx 4.9\\,\\text{kW}$.”\n\nExplain what the error in the student's formula is, and calculate the correct electric power of the turbine. The answer field takes the correct power in kilowatts.",
+      "text": "A student calculated the electric power of a wind turbine and got a strangely small result. Here is the student's solution.\n\n“The diameter of the rotor is $60\\,\\text{m}$, the wind speed $7.0\\,\\text{m/s}$, the density of air $1.25\\,\\text{kg/m}^3$ and the efficiency $0.40$. The area is $A = \\pi r^2 = 2827\\,\\text{m}^2$ and the power $P = \\tfrac{1}{2}\\eta\\rho A v$ $= 0.5 \\cdot 0.40 \\cdot 1.25 \\cdot 2827 \\cdot 7.0$ $= 4948\\,\\text{W}$ $\\approx 4.9\\,\\text{kW}$.”\n\nExplain what the error in the student's formula is, and calculate the correct electric power of the turbine. The answer field takes the correct power in kilowatts.",
       "kind": [
         "error"
       ],
@@ -274,18 +274,29 @@
       "level": 2,
       "text": "The graph shows the manufacturer's power curve of a wind turbine as points. The wind blows steadily at $7\\,\\text{m/s}$ for five days, that is $120\\,\\text{h}$. Read the electric power of the turbine at this speed from the graph. How much electrical energy does the turbine produce in this time, in megawatt-hours?",
       "figure": "fy4-15/tehokayra-pisteet",
-      "answer": 61.32,
+      "answer": 61,
       "unit": "MWh",
-      "tolerance": 0.02
+      "tolerance": 0.05,
+      "mistakes": [
+        {"value": 61320, "feedback": "Check the unit: the energy was asked in megawatt hours."},
+        {"value": 2.555, "feedback": "Check the unit of time. A megawatt hour is a megawatt times an hour."},
+        {"value": 511, "feedback": "This is the power read from the graph. The question asks for energy: how are power and time related to energy?"}
+      ]
     },
     {
       "id": "fy4-15-L2-10",
       "level": 2,
       "text": "The graph shows the manufacturer's power curve of a wind turbine as points. The wind speed rises from $9\\,\\text{m/s}$ to $12\\,\\text{m/s}$. Read the electric power at both speeds from the graph and calculate how many times larger the power becomes. Compare the result with the value that power proportional to the cube of the speed would give, and explain the difference.",
       "figure": "fy4-15/tehokayra-pisteet",
-      "answer": 1.6096,
+      "answer": 1.6,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.05,
+      "mistakes": [
+        {"value": 2.37, "feedback": "This is the ratio given by the cubic model. First the question asks for the ratio of the powers read from the graph."},
+        {"value": 1.333, "feedback": "This is the ratio of the wind speeds. Read the powers from the graph and compare them."},
+        {"value": 0.6213, "feedback": "The question asks how many times larger the power becomes. Compare the powers themselves, not their difference. When the power increases, the ratio must be greater than 1."},
+        {"value": 620, "feedback": "You calculated the difference. The question asks how many times larger the power becomes."}
+      ]
     },
     {
       "id": "fy4-15-L2-11",

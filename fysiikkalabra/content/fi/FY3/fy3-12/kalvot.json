@@ -1,0 +1,451 @@
+{
+ "title": "Lämmön siirtyminen, energiatasapaino ja ilmaston­muutos",
+ "calc": {
+  "dT": "21-(-15)",
+  "Gs": "0.17*120",
+  "Gi": "1.0*20.0",
+  "P": "(0.17*120+1.0*20.0)*36",
+  "PkW": "(0.17*120+1.0*20.0)*36/1000",
+  "E": "(0.17*120+1.0*20.0)*36/1000*24",
+  "Uratio": "1.0/0.17",
+  "dT2": "21-(-25)",
+  "frost": "46/36"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · luku 12",
+   "fig": "kalvo/title",
+   "keys": [
+    "Johtuminen, konvektio ja **säteily**",
+    "Lämpöteho $P = UA\\Delta T$",
+    "Energiatasapaino ja **kasvihuoneilmiö**"
+   ],
+   "notes": "Alkukysymys: Maa säteilee avaruuteen yhtä paljon energiaa kuin imee Auringosta. Miksi sen keskilämpötila on silti noin $+15\\,{}^\\circ\\text{C}$ eikä pakkasella? Palataan tähän tunnin lopussa."
+  },
+  {
+   "type": "ennusta",
+   "id": "yo",
+   "title": "Kumpana talviyönä pakkanen kiristyy nopeammin?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Yöt ovat muuten samanlaiset ja tyynet.",
+     "f": false
+    },
+    {
+     "p": "**A** Kirkkaana: avaruuden kylmyys valuu maahan.",
+     "f": false
+    },
+    {
+     "p": "**B** Kirkkaana: maanpinnan lähettämästä säteilystä palaa vähemmän takaisin.",
+     "f": false
+    },
+    {
+     "p": "**C** Pilvisenä: pilvet varjostavat maata.",
+     "f": false
+    },
+    {
+     "p": "**D** Yhtä nopeasti kumpanakin.",
+     "f": false
+    },
+    {
+     "p": "**B.** Pilvet imevät maanpinnan lämpösäteilyä ja säteilevät osan takaisin alas."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/night",
+     "f": false
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta. Kylmyys ei ole mitään, mikä siirtyisi. Sama ajatus palaa kasvihuoneilmiössä."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "lampo",
+   "title": "Lämpö siirtyy kolmella tavalla",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Lämpö** on energiaa, joka siirtyy lämpötilaeron vuoksi nettomääräisesti lämpimämmästä kylmempään.",
+     "f": false
+    },
+    {
+     "p": "**Johtuminen:** aineen läpi hiukkasesta toiseen."
+    },
+    {
+     "p": "**Konvektio:** virtaava neste tai kaasu kuljettaa energiaa."
+    },
+    {
+     "p": "**Lämpösäteily:** sähkömagneettista säteilyä, ei tarvitse väliainetta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/modes",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "johtuminen",
+   "title": "Miksi metalli johtaa lämpöä hyvin?",
+   "box": "Ajattele",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Nopeammin värähtelevät hiukkaset tönivät hitaampia naapureitaan.",
+     "f": false
+    },
+    {
+     "p": "Metalleissa energiaa kuljettavat lisäksi ja pääosin **vapaat elektronit**.",
+     "f": "g1"
+    },
+    {
+     "p": "Ilma ja villa johtavat lämpöä huonosti."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/conduction",
+     "f": false
+    }
+   ],
+   "notes": "Kysy ensin: miksi puukauha ja metallikauha tuntuvat kuumassa kattilassa erilaisilta?"
+  },
+  {
+   "type": "tilanne",
+   "id": "konvektio",
+   "title": "Patteri ja Aurinko",
+   "box": "Sovellus",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Lämmin ilma on laajentunut ja kevyempää kuin ympäröivä ilma: se **nousee** patterin yläpuolella.",
+     "f": false
+    },
+    {
+     "p": "Auringon energia tulee tyhjän avaruuden läpi **säteilynä**."
+    },
+    {
+     "p": "Kaikki kappaleet säteilevät, myös kylmempi lämpimämpää kohti. Lämpimämpi säteilee kuitenkin enemmän."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/conv-rad",
+     "f": false
+    }
+   ],
+   "notes": "Kysy: miksi Auringon energia ei voi tulla Maahan johtumalla tai konvektiolla?"
+  },
+  {
+   "type": "pohdi",
+   "id": "villa",
+   "title": "Tuottaako villapaita lämpöä?",
+   "box": "Pohdi",
+   "left": [
+    {
+     "p": "Perustele parillesi, mitä villapaita tekee pakkasessa.",
+     "f": false
+    },
+    {
+     "p": "**Ei tuota.** Se vain hidastaa lämmön johtumista ja konvektiota kehosta."
+    },
+    {
+     "p": "Samoin seinän eriste hidastaa lämmön karkaamista talosta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sweater",
+     "f": false
+    }
+   ],
+   "notes": "Jatkokysymys: mitä villapaidan sisällä oleva ilma tekee?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "teho",
+   "title": "Lämpöteho rakenteen läpi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**U-arvo** kertoo, kuinka monta wattia siirtyy $1\\,\\text{m}^2$:n läpi, kun lämpötilaero on $1\\,\\text{K}$. Pieni U eristää hyvin.",
+     "f": false
+    },
+    {
+     "math": "P = U A \\Delta T",
+     "main": true
+    },
+    {
+     "p": "$P$ lämpöteho (W), $U$ U-arvo $\\left(\\tfrac{\\text{W}}{\\text{m}^2\\text{K}}\\right)$, $A$ pinta-ala ($\\text{m}^2$), $\\Delta T$ lämpötilaero (K)"
+    },
+    {
+     "p": "Pätee, kun lämpötilat rakenteen eri puolilla pysyvät vakioina."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wall",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "uarvo",
+   "title": "Seinä vai ikkuna: kumpi eristää paremmin?",
+   "box": "Pohdi",
+   "left": [
+    {
+     "p": "Nykyaikaisen seinän U-arvo on noin $0{,}17\\,\\text{W/(m}^2\\cdot\\text{K)}$ ja hyvänkin ikkunan noin $1{,}0\\,\\text{W/(m}^2\\cdot\\text{K)}$.",
+     "f": false
+    },
+    {
+     "p": "Kuinka moninkertainen teho neliömetrin ikkunasta karkaa?",
+     "f": false
+    },
+    {
+     "p": "**Seinä** eristää paremmin: sen U-arvo on pienempi.",
+     "f": "v"
+    },
+    {
+     "math": "\\frac{P_\\text{ikkuna}}{P_\\text{seinä}} = \\frac{U_\\text{ikkuna}}{U_\\text{seinä}} = \\frac{1{,}0}{0{,}17} \\approx {n:Uratio:2}",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/compare",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "pen": false,
+   "title": "Talon lämpöhäviö",
+   "box": "Esimerkki",
+   "left": [
+    {
+     "p": "Seinät: $120\\,\\text{m}^2$, $U = 0{,}17\\,\\text{W/(m}^2\\cdot\\text{K)}$. Ikkunat: $20{,}0\\,\\text{m}^2$, $U = 1{,}0\\,\\text{W/(m}^2\\cdot\\text{K)}$. Sisällä $21\\,{}^\\circ\\text{C}$, ulkona $-15\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuri lämpöteho johtuu seinien ja ikkunoiden läpi?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka paljon energiaa se siirtää vuorokaudessa?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/house",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "pen": true,
+   "title": "Ratkaisu: talon lämpöhäviö",
+   "box": "Ratkaisu",
+   "left": [
+    {
+     "p": "Seinät (s) ja ikkunat (i) johtavat rinnakkain: tehot lasketaan yhteen.",
+     "f": false
+    },
+    {
+     "h": "a) Lämpöteho"
+    },
+    {
+     "math": "\\Delta T = 21\\,{}^\\circ\\text{C} - (-15\\,{}^\\circ\\text{C}) = {n:dT:2}\\,\\text{K}"
+    },
+    {
+     "math": "P = (U_\\text{s}A_\\text{s} + U_\\text{i}A_\\text{i})\\,\\Delta T",
+     "main": true
+    },
+    {
+     "math": "\\begin{aligned} P &= (0{,}17 \\cdot 120 + 1{,}0 \\cdot 20{,}0)\\,\\tfrac{\\text{W}}{\\text{K}} \\cdot {n:dT:2}\\,\\text{K} \\\\ &= {n:P:4}\\,\\text{W} \\approx {n:PkW:2}\\,\\text{kW} \\end{aligned}"
+    },
+    {
+     "h": "b) Teho pysyy vakiona: energia vuorokaudessa"
+    },
+    {
+     "math": "E = Pt = {n:PkW:4}\\,\\text{kW} \\cdot 24\\,\\text{h} \\approx {n:E:2}\\,\\text{kWh}"
+    },
+    {
+     "answer": "$P \\approx {n:PkW:2}\\,\\text{kW}$ ja $E \\approx {n:E:2}\\,\\text{kWh}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/house",
+     "f": false
+    }
+   ],
+   "notes": "Kaksi merkitsevää numeroa (U-arvot ja $\\Delta T$). Järkevyys: ikkunoiden ala on vain kuudesosa seinien alasta, mutta niiden läpi menee yhtä paljon lämpöä ($20{,}0$ ja $20{,}4\\,\\text{W/K}$)."
+  },
+  {
+   "type": "ennusta",
+   "id": "pakkanen",
+   "title": "Pakkanen kiristyy. Mitä lämpöteholle käy?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Sisällä on yhä $21\\,{}^\\circ\\text{C}$, ja ulkolämpötila laskee $-15\\,{}^\\circ\\text{C}$:sta $-25\\,{}^\\circ\\text{C}$:een. Teho tulee noin …",
+     "f": false
+    },
+    {
+     "p": "**A** $0{,}8$-kertaiseksi",
+     "f": false
+    },
+    {
+     "p": "**B** $1{,}3$-kertaiseksi",
+     "f": false
+    },
+    {
+     "p": "**C** $1{,}7$-kertaiseksi",
+     "f": false
+    },
+    {
+     "p": "**D** $2{,}0$-kertaiseksi",
+     "f": false
+    },
+    {
+     "p": "**B.** $P$ on verrannollinen lämpötilaeroon $\\Delta T$, ei ulkolämpötilaan:",
+     "f": "v"
+    },
+    {
+     "math": "\\frac{P_2}{P_1} = \\frac{\\Delta T_2}{\\Delta T_1} = \\frac{{n:dT2:2}\\,\\text{K}}{{n:dT:2}\\,\\text{K}} \\approx {n:frost:2}",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/frost",
+     "f": false
+    }
+   ],
+   "notes": "Sama talo, sama $U$ ja $A$. Houkutteleva väärä vastaus C tulee suhteesta $25/15$.",
+   "cols": "c64"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tasapaino",
+   "title": "Energiatasapaino",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Kappaleen lämpötila pysyy vakiona, kun siihen tulee yhtä suuri teho kuin siitä lähtee.**",
+     "f": false
+    },
+    {
+     "p": "Maa: noin $30\\,\\%$ Auringon säteilystä heijastuu takaisin. Loppu imeytyy, ja Maa säteilee saman tehon pois."
+    },
+    {
+     "p": "Ilman kasvihuoneilmiötä tasapaino olisi noin $-18\\,{}^\\circ\\text{C}$:ssa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/balance",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "kasvihuone",
+   "title": "Kasvihuoneilmiö",
+   "box": "Ajattele",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Vesihöyry, $\\text{CO}_2$ ja metaani päästävät auringonvalon **pääosin** läpi.",
+     "f": false
+    },
+    {
+     "p": "Ne imevät maanpinnan **lämpösäteilyä** ja säteilevät osan takaisin alas."
+    },
+    {
+     "p": "Maanpinta saa enemmän energiaa kuin pelkästä Auringosta, ja tasapaino on noin $+15\\,{}^\\circ\\text{C}$:ssa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/greenhouse",
+     "f": false
+    }
+   ],
+   "notes": "Palaa alkukysymykseen. Noin viidesosa auringonvalosta imeytyy ilmakehään. Ilmakehä ei itse tuota energiaa."
+  },
+  {
+   "type": "pohdi",
+   "id": "muutos",
+   "title": "Hiilidioksidia lisätään. Mitä tasapainolle tapahtuu?",
+   "box": "Pohdi",
+   "left": [
+    {
+     "p": "Pitoisuus on noussut pääosin fossiilisten polttoaineiden käytön vuoksi.",
+     "f": false
+    },
+    {
+     "p": "Avaruuteen pääsee hetkellisesti **vähemmän** energiaa kuin Auringosta tulee: ero on nykyään noin $1\\,\\text{W/m}^2$."
+    },
+    {
+     "p": "Maa lämpenee, kunnes uusi tasapaino asettuu **korkeampaan lämpötilaan**: ilmastonmuutos."
+    },
+    {
+     "p": "Suurin osa ylimäärästä varastoituu meriin, mikä hidastaa lämpenemistä."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/co2",
+     "f": false
+    }
+   ],
+   "notes": "Keskustelu: miksi eristäminen, lämpöpumput ja päästöttömät voimalaitokset ovat myös eettisiä valintoja?"
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Mitä opimme?",
+   "box": "Kooste",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Lämpö siirtyy **johtumalla, konvektiolla ja säteilynä**."
+    },
+    {
+     "p": "Rakenteen läpi $P = UA\\Delta T$."
+    },
+    {
+     "p": "Tasapainossa tuleva teho = lähtevä teho."
+    },
+    {
+     "p": "Kasvihuoneilmiö on luonnollinen. Ongelma on sen **voimistuminen**."
+    },
+    {
+     "p": "Se ei ole sama asia kuin otsonikato."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/scene",
+     "f": false
+    }
+   ],
+   "notes": "Exit-kysymys suullisesti: missä kolmessa kohdassa talosta karkaavaa energiaa voisi pienentää?"
+  }
+ ]
+}

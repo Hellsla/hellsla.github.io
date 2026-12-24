@@ -1,0 +1,139 @@
+{
+  "title": "Thin-film interference",
+  "calc": {"lam_n": "550/1.33", "opd200": "2*1.33*200", "coat2_d": "580/(4*1.38)", "coat2_opd": "2*1.38*580/(4*1.38)", "coat2_lam": "580/1.38"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 14", "fig": "kalvo/title",
+     "keys": ["Two reflections, **path difference** $2nd$", "Half-wavelength **shift**", "**Constructive** or **destructive**?"],
+     "notes": "Start by asking: where have you seen colours although the substance itself is colourless?"},
+
+    {"type": "pohdi", "id": "miksi", "title": "Why does colourless soapy water look colourful?", "cols": "c46",
+     "left": [
+       {"p": "Think of an explanation in pairs. Where could the colours come from?", "f": false},
+       {"p": "Light is reflected from the **two surfaces** of the film, and the reflected waves **interfere**."}
+     ],
+     "right": [{"img": "pics/fy7/soap-bubble-colours.webp", "alt": "A soap film with winding orange, blue and violet bands of colour.", "f": false}],
+     "notes": "Do not correct the explanations yet. Return to them on the slide that explains the colours."},
+
+    {"type": "muistiinpano", "id": "heijastukset", "title": "Thin film: two reflections", "pen": true, "cols": "c46",
+     "left": [
+       {"p": "A **thin film** is a transparent layer whose thickness is of the same order as the wavelength of light, about $100$–$1000\\,\\text{nm}$.", "f": false},
+       {"p": "Ray 1 is reflected from the **upper surface**, ray 2 from the **lower surface**."},
+       {"p": "Waves 1 and 2 travel in the same direction and **interfere**."}
+     ],
+     "right": [{"fig": "kalvo/film", "f": false}],
+     "notes": "Light arrives at normal incidence. The rays are drawn slanted only so that they can be told apart."},
+
+    {"type": "teoria", "id": "matkaero", "title": "Optical path difference", "pen": false, "cols": "c46",
+     "left": [
+       {"p": "Wave 2 travels through the film and back: extra distance $2d$.", "f": false},
+       {"p": "In the film light travels at speed $c : n$, but the frequency does not change. So the wavelength is $\\lambda : n$."},
+       {"p": "For example $550\\,\\text{nm} : 1.33 = {n:lam_n:4}\\,\\text{nm}$."},
+       {"math": "\\Delta s = 2nd", "main": true},
+       {"p": "This is compared with the wavelength $\\lambda$ **in air**."}
+     ],
+     "right": [{"fig": "kalvo/wavelength", "f": false}]},
+
+    {"type": "ennusta", "id": "ennuste", "title": "The film is much thinner than the wavelength. What does it look like?", "box": "Predict",
+     "left": [
+       {"p": "A soap film is in air. You look at the light reflected from it.", "f": false},
+       {"options": [{"fig": "kalvo/opt-white"}, {"fig": "kalvo/opt-rainbow"}, {"fig": "kalvo/opt-black", "right": true}, {"fig": "kalvo/opt-red"}], "f": false},
+       {"p": "**C:** almost black. The path difference is almost zero, yet the waves cancel. Why?"}
+     ],
+     "notes": "Everyone chooses before the reveal. Many reason: path difference zero, so bright."},
+
+    {"type": "muistiinpano", "id": "siirtyma", "title": "Reflection can invert the wave", "pen": true, "cols": "c46",
+     "left": [
+       {"p": "When the material behind has a **higher refractive index**, the reflected wave is **inverted**: a crest returns as a trough.", "f": false},
+       {"p": "This corresponds to a **half-wavelength shift**."},
+       {"p": "When the material behind has a lower refractive index, the wave is **not inverted**."},
+       {"p": "In a soap film the upper reflection $1.00 \\to 1.33$ inverts the wave, the lower one $1.33 \\to 1.00$ does not."}
+     ],
+     "right": [{"fig": "kalvo/shift", "f": false}],
+     "notes": "Compare with a pulse on a rope: a fixed end inverts it, a free end does not."},
+
+    {"type": "tilanne", "id": "musta", "title": "A thin film is black, a thicker one can shine", "cols": "c46",
+     "left": [
+       {"p": "**Very thin film:** only wave 1 is inverted, so the waves are in opposite phase.", "f": false},
+       {"p": "That is why a black spot appears at the top of a soap bubble just before it bursts."},
+       {"p": "**When $2nd = \\tfrac{1}{2}\\lambda$:** the path difference makes up for the inversion, and the waves strengthen each other."}
+     ],
+     "right": [{"fig": "kalvo/phase", "f": false}],
+     "notes": "Gravity drains the soapy water downwards, so the bubble thins from the top."},
+
+    {"type": "muistiinpano", "id": "ehdot", "title": "Constructive or destructive?", "pen": true, "cols": "",
+     "left": [
+       {"p": "**One shift** (soap film in air):", "f": false},
+       {"math": "\\text{constructive: } 2nd = (k + \\tfrac{1}{2})\\lambda", "main": true, "f": "v"},
+       {"math": "\\text{destructive: } 2nd = k\\lambda", "main": true, "f": "v"},
+       {"p": "$k = 0, 1, 2, \\ldots$", "f": "v"},
+       {"p": "**Two shifts** (or none): the conditions **swap places**."},
+       {"symbols": [["$n$", "refractive index"], ["$d$", "thickness"], ["$\\lambda$", "in air"]]}
+     ],
+     "right": [{"fig": "kalvo/two-films", "f": false}],
+     "notes": "First count the shifts, only then choose the condition."},
+
+    {"type": "pohdi", "id": "varit", "title": "Why does a $200\\,\\text{nm}$ film look magenta?", "cols": "c46",
+     "left": [
+       {"p": "Soap film, $n = 1.33$. White light arrives at normal incidence.", "f": false},
+       {"math": "2nd = 2 \\cdot 1.33 \\cdot 200\\,\\text{nm} = {n:opd200:3}\\,\\text{nm}", "f": "200"},
+       {"p": "One shift, $k = 1$: green light, $\\lambda = 532\\,\\text{nm}$, is **cancelled**."},
+       {"p": "Red and violet are reflected: the film looks **magenta**."}
+     ],
+     "right": [{"fig": "kalvo/bands", "f": false}],
+     "notes": "Each band of colour is a place where the film has the same thickness. The brightness in the figure is enhanced."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Wall of a soap bubble", "box": "Example 1", "pen": false, "cols": "c46",
+     "left": [
+       {"p": "The wall of a soap bubble is $380\\,\\text{nm}$ thick at one point, and $n = 1.33$. White light arrives at normal incidence on the film.", "f": false},
+       {"p": "**a)** What is the optical path difference?", "f": false},
+       {"p": "**b)** Which wavelengths of visible light $400$–$700\\,\\text{nm}$ are reflected most strongly?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/film380", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Solution: wall of a soap bubble", "box": "Solution 1", "pen": true, "cols": "c64",
+     "left": [
+       {"h": "a) Wave 2 travels through the film and back"},
+       {"math": "\\Delta s = 2nd = 2 \\cdot 1.33 \\cdot 380\\,\\text{nm} = {n:ex-opd:4}\\,\\text{nm}"},
+       {"h": "b) One shift, so the constructive condition"},
+       {"math": "2nd = (k + \\tfrac{1}{2})\\lambda \\;\\Rightarrow\\; \\lambda = \\frac{2nd}{k + \\frac{1}{2}}", "main": true},
+       {"math": "k = 1: \\ \\lambda = \\frac{{n:ex-opd:4}\\,\\text{nm}}{1.5} = {n:ex-con-1:3}\\,\\text{nm}"},
+       {"math": "k = 2: \\ \\lambda = \\frac{{n:ex-opd:4}\\,\\text{nm}}{2.5} = {n:ex-con-2:3}\\,\\text{nm}"},
+       {"answer": "Red $674\\,\\text{nm}$ and violet $404\\,\\text{nm}$."}
+     ],
+     "right": [{"fig": "kalvo/spectrum"}],
+     "notes": "$k = 0$ gives infrared and $k = 3$ ultraviolet. Between $674\\,\\text{nm}$ and $404\\,\\text{nm}$, $505\\,\\text{nm}$ is cancelled ($2nd = 2\\lambda$)."},
+
+    {"type": "kokeile", "id": "sim", "start": {"Film thickness d": 0}, "title": "$\\lambda = 550\\,\\text{nm}$: $d = 0$, $103$ and $207\\,\\text{nm}$. When is the light cancelled?", "poster": "fy7-14/bands",
+     "notes": "Controls: Situation, thickness $d$ and wavelength $\\lambda$. Set $d = 0$, then $103\\,\\text{nm}$ and $207\\,\\text{nm}$, with $\\lambda = 550\\,\\text{nm}$. Finally switch the situation to the coating. The colour box shows the reflection of white light: at $207\\,\\text{nm}$ it is violet, not black."},
+
+    {"type": "teoria", "id": "pinnoite", "title": "Anti-reflection coating", "pen": false, "cols": "c46",
+     "left": [
+       {"p": "A thin film on glass. **Both** reflections invert the wave.", "f": false},
+       {"p": "So the destructive condition is $2nd = (k + \\tfrac{1}{2})\\lambda$. Thinnest, $k = 0$:"},
+       {"math": "d = \\frac{\\lambda}{4n}", "main": true},
+       {"p": "Light does not disappear: the less is reflected, the more passes through the glass."},
+       {"p": "More violet and red than green is reflected: the lens shines **purple**."}
+     ],
+     "right": [{"fig": "kalvo/coating", "f": false}]},
+
+    {"type": "esimerkki", "id": "esim2", "title": "Coating of an objective", "box": "Example 2", "pen": false, "cols": "c46",
+     "left": [
+       {"p": "An objective lens ($n = 1.52$) gets a $\\text{MgF}_2$ coating ($n = 1.38$). It should reflect as little yellow light, $\\lambda = 580\\,\\text{nm}$, as possible.", "f": false},
+       {"p": "**a)** How thick is the thinnest such coating?", "f": false},
+       {"p": "**b)** What is then the optical path difference in wavelengths?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/lens", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Solution: coating of an objective", "box": "Solution 2", "pen": false, "cols": "c64",
+     "left": [
+       {"h": "a) Two shifts, destructive condition and $k = 0$"},
+       {"math": "2nd = \\tfrac{1}{2}\\lambda \\;\\Rightarrow\\; d = \\frac{\\lambda}{4n}", "main": true},
+       {"math": "d = \\frac{580\\,\\text{nm}}{4 \\cdot 1.38} = {n:coat2_d:3}\\,\\text{nm}"},
+       {"h": "b) Compare the path difference with the wavelength"},
+       {"math": "\\frac{2nd}{\\lambda} = \\frac{{n:coat2_opd:3}\\,\\text{nm}}{580\\,\\text{nm}} = 0.50"},
+       {"answer": "$d \\approx {n:coat2_d:3}\\,\\text{nm}$. The path difference is half a wavelength."}
+     ],
+     "right": [{"fig": "kalvo/coating580"}],
+     "notes": "Reasonableness: the coating is about a quarter of the wavelength in the coating, $580\\,\\text{nm} : 1.38 \\approx {n:coat2_lam:3}\\,\\text{nm}$."}
+  ]
+}

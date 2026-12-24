@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d0adac9f9c5840c1
+CONTENT-HASH: 94f829d48c3c04a2
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, 390 px: the horizon and surface details are very pale on Jupiter and Kuu, as in the previous report. They are decoration only, so no action is needed.
+- [Minor] sim canvas, fy3-1-sim-390 — at small weights the red arrow is barely visible beside "G" — outline it, keeping the length honest.
 
 ## Checked
-- Delta: only inquiry.json changed. One self-assessment criterion was removed from the "tulokset" task ("Erotin simulaation laskemat arvot mittauksista.") and one from the optional "Erota massa ja paino" task ("Erotan, että voimamittari mittaa painoa, ei massaa."). I read the remaining lists in the source. They are grammatical, parallel in voice, and have correct commas and closing brackets. The remaining text has no plain quantities, and $G = mg$, $G/m$ and $g$ are in LaTeX.
-- Contact sheet 1 (captures #1–#12): top-390, sim, figures 1–4, worked example, Pohdinta, Ennusta and Tutki. The layout survived, with nothing clipped or overflowing, and the Tutki task card and its self-assessment area show no sign of the change.
-- I did not open the criteria lists of the task cards at full size. The change is wording only, and the checks (layout at 360–1280 px, a11y and inquiry tests) are green.
+- Delta: sim-390, exp-exp-1-390-1 (new intro), stage-tutki-390-1, example-390-1.
+- Captures are stamped d62c7e1a3bf15876. The content changed during this review (b32de680df: howto limit 70 N to 20 N, the only fi change); that line is in the collapsed Käyttöohje, shown in no capture, and was judged from the diff. preview/fy3-1.html still says 70 N, so no recapture (no build). Contact sheets not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

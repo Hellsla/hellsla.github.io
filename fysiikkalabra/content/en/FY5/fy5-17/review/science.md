@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: ae9471de1dc6d58e
+CONTENT-HASH: 9f9d02aacdad69a5
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:137 — the chain jumps from m/s · µs to cm; an intermediate $0.040\,\text{m}$ would show the conversion — optional.
-- lesson.md:206 — "a higher frequency means a shorter wavelength" gives the direction; "$\lambda = v/f$ is inversely proportional to $f$" would justify the halving exactly — optional.
+None.
 
 ## Checked
-- Scope: only the three new `pysahdy` blocks (teacher's scope note 2026-11-20).
-- Block 1 recomputed: $1540\,\text{m/s}\cdot 26\,\mu\text{s} = 0.0400\,\text{m} \approx 4.0\,\text{cm}$, depth $2.0\,\text{cm}$; two figures from the 26 µs datum; answerable from the Core idea paragraph (round trip, 1540 m/s).
-- Block 1 pre-empts no later item (Predict 65 µs, Investigate 40 µs, eye check 31.0 µs use other data).
-- Block 2: $v$ fixed by the tissue, so doubling $f$ halves $\lambda$; consistent with the table above (0.31 → 0.15 mm, recomputed 0.308 → 0.154 mm).
-- Block 3: surface waves slower than P and S, arrive last, largest amplitude; agrees with the Earthquake waves paragraph and the glossary.
-- Same numbers and claims as the Finnish blocks; decimal points correct for English.
-- Hash ae9471de1dc6d58e at start and end.
-
-## Vanhan sisällön löydökset
-- none
+- Full review: lesson, inquiry, exit ticket and the exercise material in the packet read.
+- Recomputed in a script: layer B–C 3.08 cm (mistakes 6.16, 6.93), P-wave speed 105 km / 12.5 s = 8.4 km/s, tsunami 2.80 h (mistakes 88.7 h, 168 min, 10096 s), eye 2.40 cm (mistake 4.81); all agree.
+- Echo depth d = vt/2, λ = v/f and the distance from the S–P time difference are used under their conditions.
+- Tsunami v = √(gh) is used with the long-wave condition; 198 m/s at 4000 m and 99 m/s at 1000 m.
+- Seismic waves: S waves do not travel in the liquid outer core; the shadow-zone limit 103° and the question at 145° agree.
+- Figures 2–10 viewed as captures: travel-time graph 17.5 and 30 s at 105 km, wavelengths 200, 100 and 20 km, echo times and shadow zone match the text.
+- One correct option in each choice; feedback physics right.
+- Hash the same at the start and the end.

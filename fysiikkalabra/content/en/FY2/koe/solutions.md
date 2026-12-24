@@ -284,7 +284,7 @@ which is over $10$ times the uncertainty $40\,\text{kWh}$, and the ranges are fa
 **Reasonableness:** This is the same amount as the annual electricity consumption of about $12\,000$ detached houses, which is of the order of a large data centre.
 
 ### b)
-**Find:** where the electrical energy used by the servers ends up
+**Find:** where the electrical energy used by the servers ends up and why it is not possible to recover all of it
 **Principle:** Energy is conserved. A device that neither stores energy nor does work on its surroundings finally gives out the energy it takes in as heat.
 **Model answer:** The servers do not store energy and do not move anything significantly; processing information does not bind energy. So almost all of the electrical energy becomes heat in the circuits, and the heat has to be removed by cooling. Energy does not disappear but is transferred through the servers to the surroundings as heat. Part of the heat escapes into the air and the buildings, so not all of it can be recovered.
 
@@ -412,7 +412,7 @@ $$
 ### d)
 **Find:** which is more efficient in terms of energy and what a comparison of efficiencies alone overlooks
 **Principle:** The comparison must look at the whole chain from the energy source to the motion, and at the environmental effects of producing the energy.
-**Model answer:** At the level of the device the electric motor is clearly more efficient: its efficiency of $80\,\%$ is more than three times the $25\,\%$ of the muscles, so for the same distance about a third of the energy is used as electricity compared with food energy. The comparison does not, however, take into account how food and electricity are produced. Growing, processing and transporting food need energy, and the efficiency and emissions of electricity production depend on the way of production: wind electricity is almost emission-free, fossil electricity is not. In addition, the cyclist eats anyway, so the result of the comparison depends on whether his food is counted as the energy consumption of moving. In terms of energy the electric bicycle is efficient, but the best choice depends on the whole chain and the goal.
+**Model answer:** At the level of the device the electric motor is clearly more efficient: its efficiency of $80\,\%$ is more than three times the $25\,\%$ of the muscles, so the same distance needs about a third as much electrical energy as food energy. The comparison does not, however, take into account how food and electricity are produced. Growing, processing and transporting food need energy, and the efficiency and emissions of electricity production depend on the way of production: wind electricity is almost emission-free, fossil electricity is not. In addition, the cyclist eats anyway, so the result of the comparison depends on whether his food is counted as the energy consumption of moving. In terms of energy the electric bicycle is efficient, but the best choice depends on the whole chain and the goal.
 
 ### Yleisiä virheitä
 - In part b efficiency is used as a multiplier when it should be a divisor.

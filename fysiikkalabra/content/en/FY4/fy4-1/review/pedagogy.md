@@ -1,21 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: a2046d1eed3fb05f
+CONTENT-HASH: 8f45ecad6fd2440f
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- pred-1: the last option ("equally steep, but B reaches higher") contradicts itself, so a student can discard it without any physics. Make it a real misconception, e.g. "the lines end at the same height, because both carts run the same time".
-- check-3, criterion 4 ("distance and displacement in kilometres") assesses nothing the question asks. Replace it with one on the sign: a falling line means a negative velocity.
-- The hero shows a lake loop, but the hook and the retrieval item use a ride to the shop and back. Both give distance 4 km and displacement 0, so the link is easy to follow. Say "around the lake" in the hook, or caption the hero, so the picture matches the text.
-- Workload: three experiments, two interpret tasks, a Find-the-error item, a transfer task and three checks come to well over an hour for a bridge lesson. Consider making `data` or `edestakainen` optional, since the lesson text and the exit ticket cover the back-and-forth case.
-- exp-1 and exp-2 show a table, but the student must work out the velocity of cart A from the table. Say once in the prompt that "x_B" is the second cart, so cart C or D is not confused with it.
+- content/en/FY4/fy4-1/lesson.md:5 — the hero shows a ride round a lake, while the hook (inquiry.json:15) rides straight to a shop and back and the chapter treats motion on a line — draw an out-and-back ride on a straight road.
+- content/en/FY4/fy4-1/inquiry.json:396 — the opening question (what the cyclist's graph looks like) is only answered in check-3's model answer — add "Sketch the cyclist's (t, x) graph" to the reflection prompt.
+- content/en/FY4/fy4-1/inquiry.json:152 — the calculation note states Δx = 0 for case 4 before the average-velocity question asks about it — end the note at "s is the length of the route and Δx the change in position."
+- content/en/FY4/fy4-1/lesson.md:87 — the stop-and-think asks why the displacement is zero just below text and a figure that say why — ask about a new case, e.g. one full lap of a track.
+- content/en/FY4/fy4-1/inquiry.json:535 — "I use the concepts correctly" cannot be self-assessed — "I distinguish position, displacement (change in position) and velocity (change per time)."
 
 ## Checked
-- Learning path: the goals (uniform motion, graphs from data, vector notation) are all met. The robot data task has a fitted line and a slope read from far-apart points. Case 4 separates displacement from distance, so the lesson bridges FY1 without re-teaching it.
-- Predictions: three, each with four options whose feedback repairs a named misconception only after the student commits. Each experiment can refute its prediction: the table and graph show the carts' positions, and the student calculates the velocities from them. The option figures in pred-1 show graphs without disclosing the answer.
-- Variable control: case locked, only t varied. Model values are called model values, and the model box states the simplifications.
-- Retrieval (pr-nopeus): its distractors are the real errors (leg only, the app's 0, km per min).
-- Staged worked example: seven steps. The Reasonableness step checks the result independently. The opening graph, the fitted-line figure and the sim capture at 390 and 1280 px are legible. The sim keeps its text behind the closed boxes and sits beside the experiment on a wide screen.
-- Exit ticket and checks: concept, calculation and explain, with observable criteria and a model answer. Finnish glossary terms are used consistently. Phone use is fine in the captures I opened (hero, fig-2, lab at 1280).
-- Opened: the packet, fig-1, fig-2 and the lab-1280 captures. The hash matched at the start and at the end.
+- Full reading (not a delta): lesson.md, inquiry.json, exit-ticket.json, meta.json; contact sheets 1–5.
+- Path from position to displacement, velocity and graph is stepwise and matches the slot goals.
+- Three predictions have their own option feedback; each experiment fixes the case, varies t and can refute its prediction.
+- Measurement data with a fitted line: the student reads a second point and computes the slope; distractor values diagnose real errors.
+- Worked example is staged; transfer task has progressive hints; checks and exit ticket test concept, calculation and explanation.
+- Figures sit by their text and are legible at 390 and 1280 px.
+- Exercise set not judged (separate review).

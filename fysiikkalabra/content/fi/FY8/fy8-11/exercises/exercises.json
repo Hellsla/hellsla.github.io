@@ -22,7 +22,11 @@
    "text": "Ketjureaktion sukupolvessa $0$ on $1000$ neutronia, ja kasvukerroin on $k = 0{,}90$. Kuinka monta neutronia ketjussa on keskimäärin sukupolvessa $10$?",
    "answer": 349,
    "unit": "",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 9000, "feedback": "Kasvukerroin vaikuttaa jokaisessa sukupolvessa erikseen. Mitä tapahtuu neutronien määrälle yhdessä sukupolvessa?"},
+     {"value": 387.4, "feedback": "Laske, montako kertaa kerroin vaikuttaa sukupolvesta 0 sukupolveen 10."}
+   ]
   },
   {
    "id": "fy8-11-L1-04",
@@ -118,7 +122,10 @@
    "text": "Olkiluoto 3:n reaktorin lämpöteho on $4300\\,\\text{MW}$. Kuinka paljon reaktorin polttoaineen massa pienenee vuodessa ($365\\,\\text{d}$) sen vuoksi, että reaktori vapauttaa energiaa? Oleta, että reaktori toimii koko vuoden täydellä teholla. Anna vastaus kilogrammoina.",
    "answer": 1.51,
    "unit": "kg",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 1.746e-5, "feedback": "Teho on joulea sekunnissa. Missä yksikössä ajan pitää olla?"}
+   ]
   },
   {
    "id": "fy8-11-L2-02",
@@ -298,7 +305,7 @@
    "reasons": [
     {
      "text": "Kun ydin jakautuu osiin, sen sidosenergia vapautuu syntyvien ytimien liike-energiaksi.",
-     "feedback": "Sidosenergia ei ole ytimeen varastoitunutta energiaa. Se vapautui, kun ydin muodostui, ja sama energia tarvitaan, kun ydin hajotetaan osiin."
+     "feedback": "Sidosenergia ei ole ytimeen varastoitunutta energiaa. Se vapautui, kun ydin muodostui, ja sama energia tarvitaan, kun ydin hajotetaan erillisiksi nukleoneiksi."
     },
     {
      "text": "Ytimen jakautuminen vaatii aina energiaa, koska vahva vuorovaikutus sitoo nukleonit yhteen.",
@@ -334,14 +341,14 @@
    "id": "fy8-11-L3-01",
    "level": 3,
    "text": "Olkiluoto 3:n reaktorin lämpöteho on $4300\\,\\text{MW}$. Kussakin uraani-235:n fissiossa vapautuu keskimäärin $200\\,\\text{MeV}$. Uraani-235:n atomimassa on $235{,}0439282\\,\\text{u}$, ja $1\\,\\text{u} = 1{,}66054 \\cdot 10^{-27}\\,\\text{kg}$. Oleta, että kaikki lämpöteho syntyy uraani-235:n fissioista. Kuinka monta kilogrammaa uraani-235:tä fissioituu reaktorissa vuorokaudessa?",
-   "answer": 4.5,
+   "answer": 4.53,
    "unit": "kg",
    "tolerance": 0.02
   },
   {
    "id": "fy8-11-L3-02",
    "level": 3,
-   "text": "Auringon säteilyteho on $3{,}83 \\cdot 10^{26}\\,\\text{W}$. Energia syntyy Auringon ytimessä fuusiossa, jonka kokonaisreaktiossa neljästä vetyytimestä syntyy yksi helium-4-ydin.\n\nKokonaisreaktiossa vapautuva energia saadaan neljän vetyatomin ja yhden heliumatomin massojen erotuksesta. Vetyatomin massa on $1{,}0078250\\,\\text{u}$ ja helium-4-atomin $4{,}0026033\\,\\text{u}$.\n\nKuinka monta heliumydintä Auringossa syntyy sekunnissa? Oleta, että kaikki vapautuva energia päätyy säteilytehoksi. Anna vastaus yksikössä $10^{37}\\,\\tfrac{1}{\\text{s}}$.",
+   "text": "Auringon säteilyteho on $3{,}83 \\cdot 10^{26}\\,\\text{W}$. Energia syntyy Auringon ytimessä fuusiossa, jonka kokonaisreaktiossa neljästä vety-ytimestä syntyy yksi helium-4-ydin.\n\nKokonaisreaktiossa vapautuva energia saadaan neljän vetyatomin ja yhden heliumatomin massojen erotuksesta. Vetyatomin massa on $1{,}0078250\\,\\text{u}$ ja helium-4-atomin $4{,}0026033\\,\\text{u}$.\n\nKuinka monta heliumydintä Auringossa syntyy sekunnissa? Oleta, että kaikki vapautuva energia päätyy säteilytehoksi. Anna vastaus yksikössä $10^{37}\\,\\tfrac{1}{\\text{s}}$.",
    "answer": 8.94,
    "unit": "10³⁷ 1/s",
    "tolerance": 0.02
@@ -352,12 +359,15 @@
    "text": "Käytetyssä ydinpolttoaineessa on plutonium-239:ää, jonka puoliintumisaika on $24\\,100\\,\\text{a}$. Kuinka kauan kestää, että sen aktiivisuus pienenee tuhannesosaan alkuperäisestä? Anna vastaus yksikössä $10^{5}\\,\\text{a}$.",
    "answer": 2.4,
    "unit": "10⁵ a",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 241, "feedback": "Tarkista kaksi asiaa. Montako puolittumista tarvitaan, että jäljellä on tuhannesosa? Onko vastauksesi yksikössä $10^{5}\\,\\text{a}$?"}
+   ]
   },
   {
    "id": "fy8-11-L3-04",
    "level": 3,
-   "text": "Reaktorista poistetun käytetyn ydinpolttoaineen aktiivisuus mitattiin jäähdytysaltaassa viiden vuosikymmenen ajan (taulukko, esimerkkiaineisto, aktiivisuus tonnia polttoainetta kohti). Aika $t$ lasketaan noin $10$ vuotta poiston jälkeen, kun lyhytikäiset fissiotuotteet ovat jo hajonneet. Tällöin aktiivisuuden määräävät pääasiassa cesium-137 ja strontium-90.\n\na) Piirrä aktiivisuuden luonnollinen logaritmi $\\ln A$ ajan funktiona, sovita pisteisiin suora ja määritä sen avulla aktiivisuuden puoliintumisaika.\n\nb) Kuinka monta vuotta kuluu, kunnes fissiotuotteiden aktiivisuus on laskenut arvoon $100\\,\\tfrac{\\text{TBq}}{\\text{t}}$ (esimerkkiarvo), jos aktiivisuus noudattaa koko ajan samaa hajoamislakia?\n\nc) Perustele, miksi todellinen aktiivisuus ei noudata tätä lakia vielä satojen vuosien kuluttua ja miksi Onkaloon loppusijoitettu polttoaine on eristettävä tuhansia vuosia. Käytä esimerkkinä plutonium-239:ää, jonka puoliintumisaika on $24\\,100\\,\\text{a}$.\n\nVastauslaatikkoon tulee kohdan b) tulos vuosina.",
+   "text": "Reaktorista poistetun käytetyn ydinpolttoaineen aktiivisuus mitattiin jäähdytysaltaassa viiden vuosikymmenen ajan (taulukko, esimerkkiaineisto, aktiivisuus tonnia polttoainetta kohti). Aika $t$ lasketaan noin $10$ vuotta poiston jälkeen, kun lyhytikäiset fissiotuotteet ovat jo hajonneet. Tällöin aktiivisuuden määräävät pääasiassa cesium-137 ja strontium-90.\n\na) Piirrä aktiivisuuden luonnollinen logaritmi $\\ln A$ ajan funktiona, sovita pisteisiin suora ja määritä sen avulla aktiivisuuden puoliintumisaika.\n\nb) Kuinka monta vuotta kuluu, kunnes fissiotuotteiden aktiivisuus on laskenut arvoon $100\\,\\tfrac{\\text{TBq}}{\\text{t}}$ (esimerkkiarvo), jos aktiivisuus noudattaa koko ajan samaa hajoamislakia?\n\nc) Perustele, miksi todellinen aktiivisuus ei noudata tätä lakia enää satojen vuosien kuluttua ja miksi Onkaloon loppusijoitettu polttoaine on eristettävä tuhansia vuosia. Käytä esimerkkinä plutonium-239:ää, jonka puoliintumisaika on $24\\,100\\,\\text{a}$.\n\nVastauslaatikkoon tulee kohdan b) tulos vuosina.",
    "kind": [
     "data",
     "graph",
@@ -421,7 +431,7 @@
     "reasoning"
    ],
    "figure": "fy8-9/aktiivisuus",
-   "text": "Käytetty ydinpolttoaine jäähdytetään välivarastossa ennen loppusijoitusta Onkaloon. Kuvassa on välivaraston yhden fissiotuotteen näytteen aktiivisuus ajan funktiona. Arvot ovat esimerkkiarvoja. Oletetaan, että näytteen aktiivisuus noudattaa hajoamislakia myös kuvan ulkopuolella ja että näyte voidaan käsitellä turvallisesti, kun sen aktiivisuus on laskenut arvoon $0{,}1\\,\\%$ alkuarvosta.\n\na) Lue kuvaajasta nuklidin puoliintumisaika.\n\nb) Kuinka kauan kuluu siihen, että aktiivisuus on laskenut arvoon $0{,}1\\,\\%$ alkuarvostaan?\n\nVastauslaatikkoon tulee kohdan b) aika tunteina.",
+   "text": "Ydinvoimalan laboratoriossa mitataan lyhytikäisen näytteen aktiivisuutta. Näytteessä on yhtä radionuklidia. Kuvassa on näytteen aktiivisuus ajan funktiona. Arvot ovat esimerkkiarvoja. Oletetaan, että näytteen aktiivisuus noudattaa hajoamislakia myös kuvan ulkopuolella ja että näyte voidaan käsitellä turvallisesti, kun sen aktiivisuus on laskenut arvoon $0{,}1\\,\\%$ alkuarvosta.\n\na) Lue kuvaajasta nuklidin puoliintumisaika.\n\nb) Kuinka kauan kuluu siihen, että aktiivisuus on laskenut arvoon $0{,}1\\,\\%$ alkuarvostaan?\n\nVastauslaatikkoon tulee kohdan b) aika tunteina.",
    "answer": 50,
    "unit": "h",
    "tolerance": 0.05

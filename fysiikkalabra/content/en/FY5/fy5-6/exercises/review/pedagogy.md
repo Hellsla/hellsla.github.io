@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 98a3c515ae84860f
-SCOPE: delta added-exercise from 45fdfdfb9c1b9d20 base 16be6589b711
+CONTENT-HASH: 18cc95f4d7bc04bb
 
 ## Blocking
-(none)
 
 ## Polish
-- solutions.md (fy5-6-L1-12) — the intermediate g is the field strength at the Moon; the symbol could be named g_E or "g at the Moon's distance" in the Find line so it is not mistaken for 9.81.
-- The estimate chain "7·6·7 : 16" is hard to read; write it as an aligned row.
+- exercises.json:98 — L1-09 needs two steps (speed, then period), which is level 2 work under level 1. — Move it to level 2 or ask for the orbital speed.
+- exercises.json:336 — The mistake value 59.29 is not the ratio of the radii (59.66); it matches only through the tolerance. — Use 59.66.
+- exercises.json:340 — L2-09 is built on Kepler's third law, which the slot says is not central content. — Keep it labelled as an extension task only.
+- packet, "Exercise brief" (scripts/review_packet.py) — the brief is empty in the English packet, probably because the headings it looks for are Finnish. — Fix the extractor.
 
 ## Checked
-- Level 1 (one formula, rough values) fits, though with three data values it is at the upper end of L1.
-- Distractor feedbacks verified: 1.98·10^18, 1.98·10^22, 7.2·10^23 N; the 10^24 one repairs the "weight of the Moon" misconception.
-- Solution in symbols first, conversion explicit, reasonableness through F = mv^2/r (v = 1020 m/s gives 1.99·10^20 N).
-- No repeat of another exercise.
+- Read the whole full packet: all 26 tasks and solutions.
+- Counts 12, 9 and 5 meet the minimums; no task repeats the ISS example.
+- Data tasks (L2-05, L2-06, L3-04, L2-09) require reading and judging material; L2-07 and L2-06 are error analysis.
+- Multiple-choice distractors come from named errors and their feedback repairs them.
+- Solutions state the principle, show a free-body diagram before the equation and check reasonableness; spot-checked arithmetic agrees.
+- The radat figure gives the values L1-10 and L2-08 need, and its description does not give the answers.
+- Captures (contact sheets 6 and 8, exercises at 390 px) show nothing clipped; at 360 px with solutions open the page is not wider than the screen.

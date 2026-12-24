@@ -1,0 +1,454 @@
+{
+ "title": "Source voltage and internal resistance",
+ "calc": {
+  "osa": "6.0/0.50",
+  "drop": "1.58-1.45"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · chapter 8",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Source voltage** $E$",
+    "**Internal resistance** and **terminal voltage**",
+    "**Short circuit** and connecting batteries"
+   ],
+   "notes": "Reveal one at a time: current, voltage of the internal resistance, terminal voltage. Ask where part of the source voltage stays."
+  },
+  {
+   "type": "tilanne",
+   "id": "miksi",
+   "title": "Why do the headlights dim?",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy6/fy6-8-hero.webp",
+     "alt": "A red car is being started on a dark winter morning, the headlight is shining.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "On a frosty morning the car's headlights are already on.",
+     "f": false
+    },
+    {
+     "p": "When the engine is started, they **dim** for a few seconds."
+    },
+    {
+     "p": "The battery is the same all the time."
+    }
+   ],
+   "notes": "Collect the explanations and write them on the board. Return to them on the last slide."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "How does the terminal voltage change as current grows?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "A larger and larger current is drawn from a new AA battery. The voltage between the terminals is measured.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-flat"
+      },
+      {
+       "fig": "kalvo/opt-line-down",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-rise"
+      },
+      {
+       "fig": "kalvo/opt-cliff"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** the terminal voltage decreases steadily. Part of the source voltage stays inside the battery."
+    }
+   ],
+   "notes": "Everyone chooses and justifies before the reveal. Check with an experiment on the next slide."
+  },
+  {
+   "type": "kokeile",
+   "id": "koe1",
+   "title": "Experiment 1: change only the load resistance $R$",
+   "poster": "fy6-8/model",
+   "notes": "New battery, one battery, switch closed. $R = 1.0$, $2.0$, $4.0$ and $8.0\\,\\Omega$; mark the points. The model's $U$: ${n:koe1-R1-U:4}$, ${n:koe1-R2-U:4}$, ${n:koe1-R4-U:4}$ and ${n:koe1-R8-U:4}\\,\\text{V}$."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "malli",
+   "title": "Model of a battery",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A battery is an **ideal source** and a **resistor** in series.",
+     "f": false
+    },
+    {
+     "p": "**Source voltage** $E$ (electromotive force, emf): the energy the battery gives per unit of charge."
+    },
+    {
+     "p": "**Internal resistance** $R_\\text{s}$: the resistance of the inner parts of the battery."
+    },
+    {
+     "p": "**Terminal voltage** $U$: the voltage between the terminals of the battery."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/circuit",
+     "f": false
+    }
+   ],
+   "notes": "Example: $1.5\\,\\text{V}$ means an energy of $1.5\\,\\text{J}$ for every coulomb."
+  },
+  {
+   "type": "tilanne",
+   "id": "potentiaali",
+   "title": "Potential around the loop",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-8/potential",
+     "f": false,
+     "crop": "30 0 550 366"
+    }
+   ],
+   "right": [
+    {
+     "p": "In the source the potential **rises** by $E$.",
+     "f": false
+    },
+    {
+     "p": "In the internal resistance it **drops** by $R_\\text{s} I$."
+    },
+    {
+     "p": "$U$ remains for the external circuit."
+    },
+    {
+     "p": "That is why a battery warms up when the current is large."
+    }
+   ],
+   "notes": "Energy: part of the energy given by the source changes into internal energy of the battery itself."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaavat",
+   "title": "Terminal voltage and current",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "U = E - R_\\text{s} I",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "Load $R$: $E - R_\\text{s} I - R I = 0$"
+    },
+    {
+     "math": "I = \\frac{E}{R + R_\\text{s}}",
+     "f": "v"
+    },
+    {
+     "p": "In a short circuit $R = 0$:",
+     "f": "k"
+    },
+    {
+     "math": "I_\\text{k} = \\frac{E}{R_\\text{s}}",
+     "f": "k"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/circuit",
+     "f": false
+    }
+   ],
+   "notes": "The model assumes that $E$ and $R_\\text{s}$ stay constant. Without a current $U = E$."
+  },
+  {
+   "type": "pohdi",
+   "id": "oikosulku",
+   "title": "Why is a short circuit dangerous?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Source $6.0\\,\\text{V}$, $R_\\text{s} = 0.50\\,\\Omega$. The terminals are connected by a conductor whose resistance is almost zero. How large is the current?",
+     "f": false
+    },
+    {
+     "answer": "$I_\\text{k} = \\dfrac{E}{R_\\text{s}} = \\dfrac{6.0\\,\\text{V}}{0.50\\,\\Omega} = {n:osa:2}\\,\\text{A}$",
+     "f": "a"
+    },
+    {
+     "p": "The whole power changes into internal energy of the battery and the conductor. The battery may leak or heat up dangerously.",
+     "f": "b"
+    },
+    {
+     "p": "The terminals of a battery must never be connected directly with a conductor.",
+     "f": "b"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/short",
+     "f": false
+    }
+   ],
+   "notes": "Add: loose batteries are not carried in a pocket with keys or coins."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kuvaaja",
+   "title": "The $(I, U)$ graph of a battery",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A descending straight line:",
+     "f": false
+    },
+    {
+     "p": "Vertical axis intercept: $U = E$"
+    },
+    {
+     "p": "Horizontal axis intercept: $I_\\text{k}$"
+    },
+    {
+     "p": "The slope is $-R_\\text{s}$:"
+    },
+    {
+     "math": "R_\\text{s} = -\\frac{\\Delta U}{\\Delta I}",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-8/ui-graph",
+     "f": false,
+     "crop": "25 0 575 340"
+    }
+   ],
+   "notes": "For the battery in the figure $R_\\text{s} = 0.60\\,\\text{V} : 2.0\\,\\text{A} = 0.30\\,\\Omega$. The short-circuit current is not measured: it is calculated or read from the extended line."
+  },
+  {
+   "type": "pohdi",
+   "id": "mittari",
+   "title": "Does a voltmeter tell if a battery is usable?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Just a voltmeter is connected to the terminals of a used battery.",
+     "f": false
+    },
+    {
+     "answer": "**It does not.**",
+     "f": "a"
+    },
+    {
+     "p": "Without a current $U = E$, and $E$ can be almost the same as for a new one.",
+     "f": "a"
+    },
+    {
+     "p": "The internal resistance has grown. It shows only **under load**.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/open",
+     "f": false
+    }
+   ],
+   "notes": "A new AA battery gives about $1.6\\,\\text{V}$ this way."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Internal resistance of an AA battery",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Just a voltmeter shows $1.58\\,\\text{V}$ at the terminals of a new AA battery. When a resistor of $4.0\\,\\Omega$ is also connected, the meter shows $1.45\\,\\text{V}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** How large is the internal resistance of the battery?",
+     "f": false
+    },
+    {
+     "p": "**b)** How large would the short-circuit current be?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/circuit",
+     "f": false
+    }
+   ],
+   "notes": "The same example is on the chapter page. Ask first: which of the numbers is $E$ and which $U$?"
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$E = 1.58\\,\\text{V}$, $U = 1.45\\,\\text{V}$, $R = 4.0\\,\\Omega$",
+     "f": false
+    },
+    {
+     "h": "a) Current from Ohm's law, then the terminal voltage equation"
+    },
+    {
+     "math": "I = \\frac{U}{R} = \\frac{1.45\\,\\text{V}}{4.0\\,\\Omega} = {n:ex-I:4}\\,\\text{A}"
+    },
+    {
+     "math": "R_\\text{s} = \\frac{E - U}{I} = \\frac{1.58\\,\\text{V} - 1.45\\,\\text{V}}{{n:ex-I:4}\\,\\text{A}} = {n:ex-Rs:4}\\,\\Omega"
+    },
+    {
+     "h": "b) In a short circuit only $R_\\text{s}$ limits the current"
+    },
+    {
+     "math": "I_\\text{k} = \\frac{E}{R_\\text{s}} = \\frac{1.58\\,\\text{V}}{{n:ex-Rs:4}\\,\\Omega} = {n:ex-Ik:4}\\,\\text{A}"
+    },
+    {
+     "answer": "$R_\\text{s} \\approx {n:ex-Rs:2}\\,\\Omega$ and $I_\\text{k} \\approx {n:ex-Ik:2}\\,\\text{A}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/circuit",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: ${n:ex-Rs:4}\\,\\Omega \\cdot {n:ex-I:4}\\,\\text{A} = {n:drop:2}\\,\\text{V}$, and $1.58\\,\\text{V} - {n:drop:2}\\,\\text{V} = 1.45\\,\\text{V}$. Two significant figures: voltage difference $0.13\\,\\text{V}$."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "What does a second battery in parallel do?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A second identical battery is connected in parallel. How does the voltage of the resistor change?",
+     "f": false
+    },
+    {
+     "p": "**A** It doubles.",
+     "f": false
+    },
+    {
+     "p": "**B** It stays exactly the same.",
+     "f": false
+    },
+    {
+     "p": "**C** It increases slightly.",
+     "f": false
+    },
+    {
+     "p": "**D** It decreases.",
+     "f": false
+    },
+    {
+     "answer": "**C.** The internal resistance halves, $E$ does not change.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/parallel",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses before the reveal. Check with the simulation."
+  },
+  {
+   "type": "kokeile",
+   "id": "koe2", "start": {"Load resistor R": 1},
+   "title": "Experiment 2: one, in series and in parallel",
+   "poster": "fy6-8/connections",
+   "notes": "New battery, switch closed, $R = 1.0\\,\\Omega$; change only the connection. The model's $U$: one battery ${n:koe2-yksi-U:4}$, two in series ${n:koe2-sarja-U:4}$, two in parallel ${n:koe2-rinnan-U:4}\\,\\text{V}$."
+  },
+  {
+   "type": "tilanne",
+   "id": "kytkennat",
+   "title": "Batteries in series and in parallel",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**In series:** the source voltages and internal resistances are added.",
+     "f": false
+    },
+    {
+     "math": "E = E_1 + E_2, \\quad R_\\text{s} = R_{\\text{s}1} + R_{\\text{s}2}",
+     "f": false
+    },
+    {
+     "p": "**In parallel**, $n$ identical: $E$ as for one.",
+     "f": "r"
+    },
+    {
+     "math": "R_\\text{s} = \\frac{R_{\\text{s}1}}{n}",
+     "f": "r"
+    },
+    {
+     "p": "Only identical and equally full batteries are connected in parallel."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-8/connections",
+     "f": false,
+     "crop": "55 0 535 355"
+    }
+   ],
+   "notes": "The source voltage of a battery the wrong way round is subtracted, but its internal resistance is added to the others."
+  },
+  {
+   "type": "pohdi",
+   "id": "ajovalot",
+   "title": "Explain now: why do the headlights dim?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The starter motor draws a current of hundreds of amperes from the battery.",
+     "f": false
+    },
+    {
+     "math": "U = E - R_\\text{s} I",
+     "main": true,
+     "f": "a"
+    },
+    {
+     "p": "$R_\\text{s} I$ is volts, so the terminal voltage drops.",
+     "f": "a"
+    },
+    {
+     "p": "The headlights are connected to the same terminals: their power decreases and they dim.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/car",
+     "f": false
+    }
+   ],
+   "notes": "Return to the explanations from the start. In frost the internal resistance of the battery grows, so the effect is stronger."
+  }
+ ]
+}

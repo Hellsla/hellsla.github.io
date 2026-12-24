@@ -1,0 +1,458 @@
+{
+ "title": "Semiconductors, the diode, the LED and the solar cell",
+ "calc": {
+  "ok-R": "(3.3-1.8)/0.010",
+  "wrong-I": "(3.3-1.8)/330*1000",
+  "ex-R": "(9.0-2.2)/0.010",
+  "ex-P": "(9.0-2.2)*0.010",
+  "eta": "0.92/(1000*0.0060)*100"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · chapter 14",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Diode** and **LED**",
+    "The **series resistor** of an LED",
+    "**Solar cell**"
+   ],
+   "notes": "First ask about the picture: two identical LEDs, why is only one lit?"
+  },
+  {
+   "type": "tilanne",
+   "id": "miksi",
+   "title": "Why does an LED light up only one way round?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/lamps",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "A light bulb lights up **either way round**.",
+     "f": false
+    },
+    {
+     "p": "An LED lights up **only the right way round**, and its current must be limited."
+    },
+    {
+     "p": "What does an LED do differently from a bulb?"
+    }
+   ],
+   "notes": "Collect ideas on the board. The wire of a bulb conducts in both directions, and its resistance grows as the wire heats up. The current of an LED must be limited: without a limit, the LED would overheat and break."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "The LED is turned round. How is 5.0 V shared?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "A red LED and a $330\\,\\Omega$ resistor in series. The right way round $U_\\text{D} = 1.9\\,\\text{V}$ and $U_R = 3.1\\,\\text{V}$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-c"
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** no current flows, so $U_R = RI = 0$ and the whole voltage of the source is across the LED."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason. Check with the simulation on slide 5."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "diodi",
+   "title": "A diode lets current through one way only",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The **triangle** points in the direction in which the current can flow. The side of the triangle is the **anode**, the side of the bar the **cathode**.",
+     "f": false
+    },
+    {
+     "p": "**Forward direction:** the anode on the positive terminal side, current flows."
+    },
+    {
+     "p": "**Reverse direction:** practically no current flows, and the whole voltage of the source is across the diode (below the breakdown voltage)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-14/suunnat",
+     "crop": "0 0 600 352",
+     "f": false
+    }
+   ],
+   "notes": "An LED, a light-emitting diode, is a diode that emits light when current flows in the forward direction."
+  },
+  {
+   "type": "kokeile",
+   "id": "led",
+   "title": "Turn the LED and change the source voltage",
+   "poster": "fy6-14/etuvastus",
+   "notes": "LED circuit, red LED, $330\\,\\Omega$, $5.0\\,\\text{V}$. First switch to the reverse direction: $I = 0$ and the voltage of the LED is $-5.0\\,\\text{V}$ (the minus shows the reverse direction). Return to the forward direction and set $U$ to $3.0$ and $6.0\\,\\text{V}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "kynnys",
+   "title": "Silicon diode at 0.30 V. Does a significant current flow?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/curves",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The diode is in the forward direction. Look at the curve of the silicon diode.",
+     "f": false
+    },
+    {
+     "p": "**No.** The voltage is below the **threshold voltage**, about $0.6$–$0.7\\,\\text{V}$.",
+     "f": "a"
+    },
+    {
+     "p": "Above the threshold a small increase in voltage increases the current a lot. A diode **does not obey Ohm's law**."
+    }
+   ],
+   "notes": "The colour of an LED shows in the threshold voltage. At a few milliamperes the voltage of an LED is: red about $1.8$–$2.0\\,\\text{V}$, green about $2.2\\,\\text{V}$, blue about $2.9$–$3.3\\,\\text{V}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "kaksinkertainen",
+   "title": "Source 3.0 V → 6.0 V. What happens to the LED voltage and current?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A red LED and $330\\,\\Omega$ in series. Guess first: do both double?",
+     "f": false
+    },
+    {
+     "p": "The voltage of the LED rises only $1.85 → 1.91\\,\\text{V}$.",
+     "f": "a"
+    },
+    {
+     "p": "The current rises $3.5 → 12.4\\,\\text{mA}$, to more than three times as much.",
+     "f": "a"
+    },
+    {
+     "p": "Almost the whole increase appears across the **resistor**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/points",
+     "f": false
+    }
+   ],
+   "notes": "Compare with a resistor, for which both would double. The values are from the model of this chapter."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "etuvastus",
+   "title": "Sizing the series resistor",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The same current flows through all: $U = U_R + U_\\text{D}$ and $U_R = RI$.",
+     "f": false
+    },
+    {
+     "math": "R = \\frac{U - U_\\text{D}}{I}",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "symbols": [
+      [
+       "$R$",
+       "series resistor ($\\Omega$)"
+      ],
+      [
+       "$U$",
+       "source ($\\text{V}$)"
+      ],
+      [
+       "$U_\\text{D}$",
+       "LED ($\\text{V}$)"
+      ],
+      [
+       "$I$",
+       "current ($\\text{A}$)"
+      ]
+     ],
+     "f": "k"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-14/etuvastus",
+     "crop": "0 0 600 330",
+     "f": false
+    }
+   ],
+   "notes": "For the voltage of the LED the manufacturer's value is used, because it changes only a little with the current. The resistor is chosen so that it withstands the power $P_R = U_R I$."
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe",
+   "title": "Aino calculates R = U : I. What goes wrong?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Source $3.3\\,\\text{V}$, LED voltage $1.8\\,\\text{V}$, desired current $10\\,\\text{mA}$. Aino gets $R = 330\\,\\Omega$.",
+     "f": false
+    },
+    {
+     "p": "Across the resistor there is only $U - U_\\text{D} = 1.5\\,\\text{V}$.",
+     "f": "a"
+    },
+    {
+     "p": "The correct resistor is $R = {n:ok-R:3}\\,\\Omega$.",
+     "f": "a"
+    },
+    {
+     "p": "With too large a resistor the current is only ${n:wrong-I:2}\\,\\text{mA}$, and the LED shines dimly."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/split",
+     "f": false
+    }
+   ],
+   "notes": "Another common mistake: a diode is thought to be a resistor with a constant resistance."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "The series resistor of a green LED",
+   "box": "Example",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A green LED is connected to a $9.0\\,\\text{V}$ battery through a series resistor. The voltage of the LED is $2.2\\,\\text{V}$, and the desired current is $10\\,\\text{mA}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** What series resistor is needed?",
+     "f": false
+    },
+    {
+     "p": "**b)** How large is the power that becomes internal energy in the resistor?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex-q",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: series resistor of a green LED",
+   "box": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$I = 10\\,\\text{mA} = 0.010\\,\\text{A}$",
+     "f": false
+    },
+    {
+     "h": "a) Same current in series, $U = U_R + U_\\text{D}$"
+    },
+    {
+     "math": "R = \\frac{U - U_\\text{D}}{I} = \\frac{9.0\\,\\text{V} - 2.2\\,\\text{V}}{0.010\\,\\text{A}} = {n:ex-R:2}\\,\\Omega",
+     "main": true,
+     "f": "a"
+    },
+    {
+     "h": "b) Power is voltage times current"
+    },
+    {
+     "math": "P_R = (U - U_\\text{D})\\,I = 6.8\\,\\text{V} \\cdot 0.010\\,\\text{A} = {n:ex-P:2}\\,\\text{W}"
+    },
+    {
+     "answer": "$R = {n:ex-R:2}\\,\\Omega$ and $P_R = {n:ex-P:2}\\,\\text{W}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex-s",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: the power of the LED is $2.2\\,\\text{V} \\cdot 0.010\\,\\text{A} = 0.022\\,\\text{W}$, and $0.022 + 0.068 = 0.090\\,\\text{W}$ is the same as the power of the battery $9.0\\,\\text{V} \\cdot 0.010\\,\\text{A}$."
+  },
+  {
+   "type": "tilanne",
+   "id": "paneeli",
+   "title": "A solar panel is a direct-voltage source",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy6/solar-panels-jyvaskyla.webp",
+     "alt": "Two rows of dark blue solar panels on a roof.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Light brings energy, and the cell separates charges: a voltage appears between the terminals.",
+     "f": false
+    },
+    {
+     "p": "One silicon cell gives only about $0.5$–$0.6\\,\\text{V}$, so a panel has **many cells in series**."
+    },
+    {
+     "p": "A cell **does not store energy**: in the dark it gives no current."
+    }
+   ],
+   "notes": "Ask: why does a solar lamp have a battery? An inverter converts the direct voltage of the panel into the alternating voltage of the grid."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kenno",
+   "title": "Current, power and efficiency of a solar cell",
+   "cols": "",
+   "left": [
+    {
+     "p": "The **short-circuit current** $I_\\text{sc}$ is directly proportional to the irradiance $G$. The **open-circuit voltage** $U_\\text{oc}$ changes only a little.",
+     "f": false
+    },
+    {
+     "math": "P = U I",
+     "main": true,
+     "f": "p"
+    },
+    {
+     "p": "The power is greatest at the **maximum power point**, the knee of the curve.",
+     "f": "p"
+    },
+    {
+     "math": "\\eta = \\frac{P}{G A}",
+     "f": "e"
+    },
+    {
+     "symbols": [
+      [
+       "$P$",
+       "maximum power ($\\text{W}$)"
+      ],
+      [
+       "$G$",
+       "irradiance ($\\text{W/m}^2$)"
+      ],
+      [
+       "$A$",
+       "area ($\\text{m}^2$)"
+      ]
+     ],
+     "f": "e"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/kenno",
+     "f": false
+    }
+   ],
+   "notes": "Ask about the picture: the light dims to half. What happens to $I_\\text{sc}$ and $U_\\text{oc}$? The short-circuit current halves ($200 → 100\\,\\text{mA}$), the open-circuit voltage decreases only a little ($6.0 → 5.7\\,\\text{V}$)."
+  },
+  {
+   "type": "ennusta",
+   "id": "kuorma",
+   "title": "At which load resistance is the panel's power greatest?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "The light stays the same. Resistor: **A** small, **B** medium, **C** large. The power is $P = UI$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/load-a"
+      },
+      {
+       "fig": "kalvo/load-b",
+       "right": true
+      },
+      {
+       "fig": "kalvo/load-c"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** the area of the orange rectangle is the power. With a medium resistor the voltage and the current are both fairly large.",
+     "f": "a"
+    }
+   ],
+   "notes": "In a short circuit and at open circuit the power is zero."
+  },
+  {
+   "type": "kokeile",
+   "id": "teho", "start": {"Circuit": "kenno"},
+   "title": "Choose the solar cell: find the greatest power",
+   "poster": "fy6-14/teho",
+   "notes": "Choose the solar cell, $G = 1000\\,\\text{W/m}^2$. Adjust the load: the greatest power is about $0.92\\,\\text{W}$ when $R ≈ 27\\,\\Omega$. Then halve the light."
+  },
+  {
+   "type": "pohdi",
+   "id": "kilpi",
+   "title": "Why doesn't the panel give 6 V · 200 mA = 1.2 W?",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/plate",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The side is marked $6\\,\\text{V}$ and $200\\,\\text{mA}$. Light: $G = 1000\\,\\text{W/m}^2$.",
+     "f": false
+    },
+    {
+     "p": "$6\\,\\text{V}$ is the open-circuit voltage $U_\\text{oc}$ and $200\\,\\text{mA}$ the short-circuit current $I_\\text{sc}$. They **do not occur at the same time**: in a short circuit $U = 0$, at open circuit $I = 0$.",
+     "f": "a"
+    },
+    {
+     "p": "The greatest power is about $0.92\\,\\text{W}$.",
+     "f": "a"
+    },
+    {
+     "p": "Area $60\\,\\text{cm}^2$: $\\eta = \\dfrac{0.92\\,\\text{W}}{6.0\\,\\text{W}} ≈ {n:eta:2}\\,\\%$",
+     "f": "e"
+    }
+   ],
+   "notes": "Wrap-up: the direction of a diode, the series resistor $R = (U - U_\\text{D}) : I$, the power of a cell $P = UI$. The efficiency of ordinary silicon cells is about $15$–$22\\,\\%$."
+  }
+ ]
+}
