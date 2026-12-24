@@ -355,7 +355,7 @@
    "cols": "c64",
    "left": [
     {
-     "p": "A party balloon is filled with helium until its volume is $5.0\\,\\textsf{L}$. The pressure is $101\\,\\text{kPa}$ and the temperature $20\\,{}^\\circ\\text{C}$.",
+     "p": "A party balloon is filled with helium until its volume is $5.0\\,\\text{L}$. The pressure is $101\\,\\text{kPa}$ and the temperature $20\\,{}^\\circ\\text{C}$.",
      "f": false
     },
     {

@@ -59,14 +59,15 @@ MEASURE = r"""() => {
 # the litre alone is L on the slides (teacher, B 1003): a small l in a text command of a formula (not a subscript), after
 # a number, or in a unit ("l/min", "kJ/l", "kPa·l"). A plain italic l in a formula is a length and stays; ml and dl stay.
 LITRE_TEX = re.compile(r"(?<![_{])(?<!_\{)\\(?:text[a-z]*|math(?:rm|sf|bf|tt))\{(?:[^{}]*[^A-Za-zÅÄÖåäö{}])?l(?:[^A-Za-zÅÄÖåäö{}][^{}]*)?\}")
+LITRE_SANS = re.compile(r"\\textsf\{[^{}]*L[^{}]*\}")     # L is in the same upright serif as the other units (\text)
 LITRE_PLAIN = re.compile(r"(?<![_^])\d(?:\{,\}|\\,|\s)+l(?![\w'’-])|(?<![\w\\])l/(?:min|s|h|kg|100)|(?<=[A-Za-zµ])[/·⋅]l(?!\w)")
 
 
 def small_litres(page):
-    """The places of a deck's page (texts, formulas and figure labels) where a litre is written with a small l."""
+    """The places of a deck's page (texts, formulas and figure labels) where a litre is written with a small l or in sans."""
     t = html.unescape(re.sub(r"<(script|style)\b.*?</\1>", " ", page, flags=re.S))
     seen = re.sub(r"<[^>]+>", "|", t) + " " + " ".join(re.findall(r'(?:alt|aria-label|title)="([^"]*)"', t))
-    return sorted({" ".join(seen[max(0, m.start() - 20):m.end() + 5].split()) for rx in (LITRE_TEX, LITRE_PLAIN) for m in rx.finditer(seen)})[:4]
+    return sorted({" ".join(seen[max(0, m.start() - 20):m.end() + 5].split()) for rx in (LITRE_TEX, LITRE_SANS, LITRE_PLAIN) for m in rx.finditer(seen)})[:4]
 
 
 def static(p):
@@ -84,7 +85,7 @@ def static(p):
     check(f"{folder.name}: every photograph has its creator and licence on the slide", all("<figcaption>" in f for f in photos), photos[:1])
     check(f"{folder.name}: no unfilled number and no raw maths delimiter left open", "{n:" not in page)
     pencils(folder.name, deck)
-    check(f"{folder.name}: a litre alone is L", not small_litres(page), small_litres(page))
+    check(f"{folder.name}: a litre alone is L, set like the other units", not small_litres(page), small_litres(page))
     nums = ok.computed(folder, deck.get("calc"))
     for key in ("ex-v", "ex-T", "sim-v-r1", "sim-v-r2"):
         if key in nums: check(f"{folder.name}: {key} is computed", nums[key] > 0)
@@ -165,7 +166,7 @@ def english():
         seen = " ".join(re.findall(r'(?:alt|aria-label|title)="([^"]*)"', seen)) + " " + re.sub(r"<[^>]+>", " ", seen)
         left = sorted({m.group(1) for m in FINNISH.finditer(seen)})
         check(f"{key} en: no Finnish on the slides", not left, left)
-        check(f"{key} en: a litre alone is L", not small_litres(page), small_litres(page))
+        check(f"{key} en: a litre alone is L, set like the other units", not small_litres(page), small_litres(page))
         check(f"{key} en: says it is English", '<html lang="en"' in page)
 
 
