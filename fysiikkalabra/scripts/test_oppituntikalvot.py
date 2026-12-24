@@ -158,10 +158,18 @@ def published():
     """Every language of the decks is published (B 879, B 914, B 928); each page is noindex and not in the sitemap."""
     import deploy_site
     build = (ok.ROOT / "scripts/build.py").read_text(encoding="utf-8")
-    check("build: the lesson slides are written in every language", re.findall(r"oppituntikalvot\.write\(([^)]*)\)", build) == ["SITE"])
+    check("build: the slides are written by one call, narrowed only by the lesson id of a one-lesson build",
+          re.findall(r"oppituntikalvot\.write\(([^)]*)\)", build) == ["SITE, only"])
+    line = re.findall(r"^build_all = arg == .*; only = .*$", build, re.M)     # build.py's own rule, run for each way to call it
+    def only_of(arg):
+        env = {"arg": arg}; exec(line[0], env); return env["only"]
+    check("build: a whole build (plain or --all) narrows the slides to no lesson",
+          len(line) == 1 and len(re.findall(r"^\s*only\s*=|; only =", build, re.M)) == 1 and only_of(None) is None and only_of("--all") is None, line)
     with tempfile.TemporaryDirectory() as tmp:
-        made = ok.write(tmp)
+        made = ok.write(tmp, None)                                    # what a whole build calls
         out = pathlib.Path(tmp)
+        finnish = ok.sources(lang="fi")
+        check("every Finnish deck is written", finnish and all(f"{ok.OUT_DIR}/{p.parent.name}.html" in made for p in finnish), len(finnish))
         english = [p for p in ok.sources(lang="en")]
         check("every English deck is written", all(f"{ok.OUT_DIR}/{p.parent.name}-en.html" in made for p in english), len(english))
         open_ = [f.name for f in (out / ok.OUT_DIR).glob("*.html") if '<meta name="robots" content="noindex">' not in f.read_text(encoding="utf-8")]
