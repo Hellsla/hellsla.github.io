@@ -128,6 +128,11 @@ body, _ = practice.render("FY1", "fi", md, md, "x", embedded=True)
 expect("an embedded task set has no page header, only task cards", "practice-head" not in body and body.count('class="activity task-card practice-task"') == len(practice.load("FY1")["tasks"]), body[:300])
 expect("skills name the chapters, never ids", '>Graafinen esitys ja suoran sovittaminen</a>' in practice.skills_html(task) and ">fy1-4<" not in practice.skills_html(task), practice.skills_html(task))
 
+link = f'<a href="{practice.TECHNIQUE}">Vastaustekniikka ylioppilaskokeessa</a>'     # work queue 88.10
+page, _ = practice.render("FY1", "fi", md, md, "x")
+expect("every Sovella rubric links to the answering technique", page.count(link) == page.count('class="rubric"') > 0, page[:300])
+expect("an embedded unit task set has no technique link", practice.TECHNIQUE not in body)
+
 # a unit's task set: key units/<id>, ids <id>-s<n>, found by unit_sets and checked like a course's
 U = T / "content/fi/units/fy9-test/sovella"; U.mkdir(parents=True); (T / "lessons/units/fy9-test/sovella").mkdir(parents=True)
 U.joinpath("tasks.json").write_text(ORIG[TASKS].replace("fy1-s", "fy9-test-s")); U.joinpath("solutions.md").write_text(ORIG[SOL].replace("fy1-s", "fy9-test-s"))

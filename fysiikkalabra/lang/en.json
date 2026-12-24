@@ -2867,6 +2867,7 @@
     "rasti_own_lead": "Tick the items that are in your report.",
     "paper_done": "I have done my solution",
     "rubric_note": "The points are your own estimate, not a checked grade. The marking is Ruukkilabra's own, written according to the features of a good matriculation examination answer, and it is not official marking by the Matriculation Examination Board (YTL).",
+    "technique": "Answering technique in the matriculation exam",
     "criterion_points": "Points for: {{text}}",
     "mistakes": "Common mistakes",
     "also": "Also accepted",
@@ -3661,7 +3662,8 @@
   "simulaatiot": {
     "title": "Simulations",
     "lead": "The chapters that have a simulation, by module. A link opens the chapter's Investigate stage, where the simulation is.",
-    "link": "Simulations: the chapters that have a simulation"
+    "link": "Simulations: the chapters that have a simulation",
+    "kuva_alt": "Simulation: {{title}}"
   },
   "booklets": {
     "lead": "Printable A5 booklets: the theory and worked examples of each course in parts, so that the printer can fold and staple them. Tasks, simulations and model solutions are online: every chapter starts with a QR code to its page.",

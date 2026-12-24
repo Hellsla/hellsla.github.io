@@ -2867,6 +2867,7 @@
     "rasti_own_lead": "Rastita ne kohdat, jotka raportissasi ovat.",
     "paper_done": "Olen tehnyt ratkaisun",
     "rubric_note": "Pisteet ovat oma arviosi, eivät tarkistettu arvosana. Pisteytys on Ruukkilabran oma, ylioppilaskokeen hyvän vastauksen piirteiden mukaan laadittu, eikä se ole YTL:n virallinen.",
+    "technique": "Vastaustekniikka ylioppilaskokeessa",
     "criterion_points": "Pisteet kohdasta: {{text}}",
     "mistakes": "Yleisiä virheitä",
     "also": "Hyväksytään myös",
@@ -3661,7 +3662,8 @@
   "simulaatiot": {
     "title": "Simulaatiot",
     "lead": "Luvut, joissa on simulaatio, opintojaksoittain. Linkki avaa luvun Tutki-vaiheen, jossa simulaatio on.",
-    "link": "Simulaatiot: luvut, joissa on simulaatio"
+    "link": "Simulaatiot: luvut, joissa on simulaatio",
+    "kuva_alt": "Simulaatio: {{title}}"
   },
   "booklets": {
     "lead": "Tulostettavat A5-vihkot: kunkin opintojakson teoria ja esimerkit osiin jaettuina, jotta tulostin voi taittaa ja nitoa ne. Tehtävät, simulaatiot ja malliratkaisut ovat verkossa: jokaisen luvun alussa on QR-koodi lukuun.",

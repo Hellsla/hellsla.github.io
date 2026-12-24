@@ -394,6 +394,8 @@ jobs:
         run: python scripts/valmentaja.py check && python scripts/pankki.py check && python scripts/koetila.py check && python scripts/test_valmentaja.py && python scripts/test_pankki.py
       - name: the YO task index (yo/*.json, schema, links, points, chapters, no network; work queue 47.1)
         run: python scripts/yo_index.py check && python scripts/test_yo_index.py
+      - name: the simulations' preview pictures (every simulation has a small 3:2 picture taken from its current code; work queue 86.6)
+        run: python scripts/sim_esikatselu.py check && python scripts/test_sim_esikatselu.py
       - name: experimental investigations (metadata, prerequisites, F/E levels, working-mode blocks, help links, figures; teacher 2026-10-30)
         run: python scripts/investigations.py check
       - name: TVT-ohjeet (fields, links to and from investigations, figures; teacher 2026-10-31)
@@ -536,7 +538,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: generated-palautus, path: fysiikkalabra/generated-palautus, if-no-files-found: error, retention-days: 14 }
       - name: the FY9 exam mode's pages (the minikoe pages and the practice exam, closed, started and ended; work queue 11b PR 6; ci_scope.py leaves them out of the page plan)
-        run: python scripts/check_layout.py fy9-minikoe-m30-osa1-1 fy9-minikoe-m30-aihe-1 fy9-minikoe-m60-osa2-1 fy9-minikoe-m60-aineisto-1 fy9-harjoituskoe --width 360 --site && python scripts/check_layout.py fy9-minikoe-m30-osa1-1 fy9-minikoe-m30-aihe-1 fy9-minikoe-m60-osa2-1 fy9-minikoe-m60-aineisto-1 fy9-harjoituskoe --width 1280 --site
+        run: python scripts/check_layout.py fy9-minikoe-m30-osa1-1 fy9-minikoe-m30-aihe-1 fy9-minikoe-m60-osa2-1 fy9-minikoe-m60-aineisto-1 fy9-harjoituskoe --width 360 --site && python scripts/check_layout.py fy9-minikoe-m30-osa1-1 fy9-minikoe-m30-aihe-1 fy9-minikoe-m60-osa2-1 fy9-minikoe-m60-aineisto-1 fy9-harjoituskoe --width 1280 --site && python scripts/check_layout.py fy9-polku-pinta-ala --width 360 --site && python scripts/check_layout.py fy9-polku-pinta-ala --width 1280 --site
       - name: offline use (service worker, visited pages, KaTeX, simulation and answer check without a network; newest page wins; old caches removed; emergency switch; work queue 17a PR 1)
         run: python scripts/test_offline.py
       - name: read aloud on every lesson page (browser voice, formulas as words, the sentence and word highlighted; teacher 2026-11-03)
@@ -612,7 +614,7 @@ jobs:
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
       - name: submission and grading trial (part 2 of 3), FY3-1 (Lataa ratkaisut, Apps Script import and grading view against a mock; teacher 2026-11-05)
-        run: python scripts/palautus_tasks.py && python scripts/test_valmentaja_coach.py && python scripts/test_axe.py && python scripts/test_kirjasto.py && python scripts/test_valmentaja_steps.py && python scripts/test_long_check.py && python scripts/test_part_figure.py && python scripts/test_valmentaja_polku.py && python scripts/test_koetila.py && python scripts/test_rutiini_selain.py
+        run: python scripts/palautus_tasks.py && python scripts/test_valmentaja_coach.py && python scripts/test_axe.py && python scripts/test_kirjasto.py && python scripts/test_valmentaja_steps.py && python scripts/test_long_check.py && python scripts/test_part_figure.py && python scripts/test_valmentaja_polku.py && python scripts/test_koetila.py && python scripts/polku.py check && python scripts/test_polku.py site && python scripts/test_rutiini_selain.py
 
   checks-7:   # the submission and grading trial, part 3 of 3 (the twenty-one commands of the former checks-5 step, palautus_tasks.py first in each; work queue 83.2)
     needs: [mode, plan, build-preview]
