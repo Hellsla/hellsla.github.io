@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: b9c6ad00576cb44c
+CONTENT-HASH: fef03702a714bcbf
 
 ## Blocking
 
 ## Polish
 
 ## Checked
+- Re-stamp: charger-points at 390 px after the title and receiver-label move; titles and labels clearly apart, nothing clipped.
 - Delta only: charger-points figure (en) rendered in the task card at 390 px: enlarged labels readable, colon spacing fixed, nothing clipped. Moved receiver-coil label judged from c2-syklotroni-laturi.png: clear of the figure, leader line reads.
 - Task and solution text unchanged, not reread.
 
