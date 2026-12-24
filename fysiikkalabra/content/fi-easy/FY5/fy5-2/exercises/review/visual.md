@@ -1,15 +1,15 @@
-VERDICT: FAIL
+VERDICT: PASS
 CONTENT-HASH: 15f181c2edc81d51
 
 ## Blocking
-- [Major] figure fy5-2/tikkaat-voimat (L3-04), lessons/FY5/fy5-2/figures.py, `ladder_fbd` — at 360 px the ladder's left edge line runs through the subscript of the label G_t — the force name is hard to read — move the label up into the free space: in the `G_t` call use `lab=(-48, -64)` and replace `f.line(235.0, 247.5, 257.5, 247.5, MUTED, 1)` with `f.line(232, 213, 258, 243, MUTED, 1)`; recapture at 360 px in all three languages.
+- none
 
 ## Polish
 - none
 
 ## Checked
-- Delta: the ladder force diagram (easy Finnish) captured at 360 px from a fresh preview with solutions open; other labels, s dimension and axes clear; no KaTeX errors.
-- L3-04 task a), answer line and aria text read in the source.
+- Delta: tikkaat-voimat (L3-04), easy Finnish, standalone captures at 360 and 1280 px: G_t label outside the ladder with a leader to its arrow, subscript uncrossed; other labels, s dimension and axes clear.
+- L3-04 task a), answer line and figure description read in the diff.
 
 ## Scores
-illustrations 3 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
