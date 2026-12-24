@@ -285,7 +285,7 @@
      "feedback": "You divided the wrong way round: coal gives *less* per kilogram, so you need *more* coal."
     }
    ],
-   "solution": "**Given:** $q_\\text{DT} = 3.37 \\cdot 10^{14}\\ \\text{J/kg}$, $q_\\text{coal} = 3.25 \\cdot 10^{7}\\ \\text{J/kg}$, $m_\\text{DT} = 1\\ \\text{kg}$\n\n**Find:** the mass of coal $m_\\text{coal}$ that releases the same energy\n\n**Principle:** Both fuels must release the same energy $E$; the energy is the mass times the energy per kilogram.\n\n**Formula:**\n\n$$m_\\text{coal} = \\frac{q_\\text{DT} \\cdot m_\\text{DT}}{q_\\text{coal}}$$\n\n**Unit conversions:** None: both energies are in $\\text{J/kg}$.\n\n**Substitution:**\n\n$$\\begin{aligned} m_\\text{coal} &= \\frac{3.37 \\cdot 10^{14}\\ \\text{J/kg} \\cdot 1\\ \\text{kg}}{3.25 \\cdot 10^{7}\\ \\text{J/kg}} \\\\ &= 1.04 \\cdot 10^{7}\\ \\text{kg} \\end{aligned}$$\n\n**Answer:** about $10^{7}\\ \\text{kg}$, ten thousand tonnes of coal, three significant figures as in the data.\n\n**Reasonableness:** A D–T reaction releases $17.6\\ \\text{MeV}$, while burning releases a few $\\text{eV}$ per atom: the ratio per reaction is millions, and so is the ratio per kilogram. Ten thousand tonnes of coal fill more than a hundred railway wagons."
+   "solution": "**Given:** $q_\\text{DT} = 3.37 \\cdot 10^{14}\\ \\text{J/kg}$, $q_\\text{coal} = 3.25 \\cdot 10^{7}\\ \\text{J/kg}$, $m_\\text{DT} = 1\\ \\text{kg}$\n\n**Find:** the mass of coal $m_\\text{coal}$ that releases the same energy\n\n**Principle:** Both fuels must release the same energy $E$; the energy is the mass times the energy per kilogram.\n\n**Formula:**\n\n$$m_\\text{coal} = \\frac{q_\\text{DT} \\cdot m_\\text{DT}}{q_\\text{coal}}$$\n\n**Unit conversions:** None: both energies are in $\\text{J/kg}$.\n\n**Substitution:**\n\n$$\\begin{aligned} m_\\text{coal} &= \\frac{3.37 \\cdot 10^{14}\\ \\text{J/kg} \\cdot 1\\ \\text{kg}}{3.25 \\cdot 10^{7}\\ \\text{J/kg}} \\\\ &= 1.04 \\cdot 10^{7}\\ \\text{kg} \\end{aligned}$$\n\n**Answer:** about $1.04 \\cdot 10^{7}\\ \\text{kg}$, roughly ten thousand tonnes of coal; three significant figures as in the data.\n\n**Reasonableness:** A D–T reaction releases $17.6\\ \\text{MeV}$, while burning releases a few $\\text{eV}$ per atom: the ratio per reaction is millions, and so is the ratio per kilogram. Ten thousand tonnes of coal fill more than a hundred railway wagons."
   },
   {
    "id": "pp-order",
@@ -321,7 +321,7 @@
    "prompt": "Why does the neutron get about $80\\ \\%$ of the energy of D–T fusion?",
    "choices": [
     {
-     "text": "Both products have the same momentum, and it is lighter.",
+     "text": "Both products have momenta of equal size, and the neutron is lighter.",
      "correct": true,
      "feedback": "Right: $E_\\text{k} = p^2/(2m)$ with the same $p$, so the lighter particle gets more: $14.1\\ \\text{MeV}$ against $3.5\\ \\text{MeV}$."
     },

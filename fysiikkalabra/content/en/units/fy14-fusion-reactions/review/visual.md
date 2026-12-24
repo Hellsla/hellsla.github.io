@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 806deebb68917c7b
+CONTENT-HASH: 9f13828f6cdd5142
 
 ## Blocking
 - none
@@ -8,8 +8,9 @@ CONTENT-HASH: 806deebb68917c7b
 - none
 
 ## Checked
-- Delta review of `git diff origin/main HEAD` for this unit, not a full review. Fresh preview built from the current tree (English only, into the session scratchpad), served locally; changed places shown with details and feedback opened, at 390 and 1280 px. No KaTeX error, raw LaTeX, horizontal overflow or clipping. 
-- Viewed: the 1934 letter bullet (the fixed deuterium-nucleus formula renders), positron sentence, speeds line of the reaction component, its surroundings.
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Figure `barrier` at both widths: the new arrow ties "strong force" to the green well; "tunnelling" and "fast nucleus" sit above the dashed and solid lines, legible, clear of the curve.
+- Coal solution answer line, and the momentum option with its feedback.
 
 ## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4

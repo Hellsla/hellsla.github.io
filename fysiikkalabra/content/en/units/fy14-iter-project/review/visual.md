@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b1c6c1560a62a2d3
+CONTENT-HASH: 938f3bf1ad6198af
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta review (diff against origin/main, working tree), not a full review.
-- Only the shared timeline data changed. The page's timeline shows eight selected ITER event ids, none of them an edited event (WEST, ASDEX Upgrade), so no visible change; the page builds and loads with no KaTeX errors or horizontal overflow.
-- English-only build of the working tree, opened at 390 and 1280 px; no KaTeX errors and no horizontal overflow.
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Its timeline lists eight ITER events, neither bethe-1938 nor plt-1975, so nothing visible changes; the page loads and builds without errors.
+
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4
