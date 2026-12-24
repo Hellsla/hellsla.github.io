@@ -112,6 +112,11 @@ def static(names):
         check(f"static:{n}:no-network-load", not EXTERNAL.search(src), "something is loaded from the network")
         imgs = re.findall(r"<img\b[^>]*>", src)
         check(f"static:{n}:img-alt", all(re.search(r"\balt=", i) for i in imgs), "an <img> without alt")
+        if "@keyframes wm-fly" in src:            # the map's animation (work queue 87.19): moves only on screen and when the reader allows motion, once
+            guard = re.search(r"@media screen and \(prefers-reduced-motion:no-preference\)\{@supports.*?\n\}\}", src, re.S)
+            rest = src.replace(guard.group(0), "") if guard else src
+            check(f"static:{n}:map-motion", bool(guard) and not re.search(r"animation(-name)?:\s*wm-", rest) and "infinite" not in guard.group(0),
+                  "the map's animation outside the reduced-motion guard, or repeating")
         fi, en = len(re.findall(r'<l-t lang="fi"', src)), len(re.findall(r'<l-t lang="en"', src))
         check(f"static:{n}:l-t-pairs", fi == en, f"{fi} Finnish and {en} English <l-t>")
         if fi:
