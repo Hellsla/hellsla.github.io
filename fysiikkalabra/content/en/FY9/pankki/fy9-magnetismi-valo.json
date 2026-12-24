@@ -636,7 +636,7 @@
    "kysymys": "The figure shows the spectrum of the radiation from a glowing body. Read from the figure the wavelength at which the radiation is strongest and calculate the surface temperature of the body using Wien's displacement law. Use the constant $b = 2.898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$.",
    "answer": 2415.0,
    "unit": "K",
-   "tolerance": 0.03,
+   "tolerance": 0.05,
    "mistakes": [
     {
      "value": 2141.85,

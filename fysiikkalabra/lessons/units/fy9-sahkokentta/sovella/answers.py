@@ -142,6 +142,8 @@ R_d1, R_d2 = UD8 / 5e-3, UD8 / 20e-3                    # ohm: U_D / I at 5 mA a
 out.update({f"{S}-s8-a": round(I8 * 1000, 3), f"{S}-s8-a-UR": round(UR8, 2),
             f"{S}-s8-b-P": round(P_R8 * 1000, 2), f"{S}-s8-b-share": round(100 * share8, 2),
             f"{S}-s8-b-PLED": round(UD8 * I8 * 1000, 2), f"{S}-s8-b-Ptot": round(Us8 * I8 * 1000, 2),
-            f"{S}-s8-c": round(R_min8, 2), f"{S}-s8-d-R5": round(R_d1, 1), f"{S}-s8-d-R20": round(R_d2, 1)})
+            f"{S}-s8-c-limit": round(R_min8, 2),
+            # the field takes the limit and its value rounded up (130 ohm), not a smaller resistor: the key is their midpoint
+            f"{S}-s8-c": round((R_min8 + 130) / 2, 1), f"{S}-s8-d-R5": round(R_d1, 1), f"{S}-s8-d-R20": round(R_d2, 1)})
 
 print(json.dumps(out))

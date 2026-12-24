@@ -639,7 +639,7 @@
      "answer": {
       "value": 153,
       "unit": "s",
-      "tolerance": 0.04
+      "tolerance": 0.02
      },
      "criteria": [
       {
@@ -660,7 +660,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$T_{1/2} \\approx 153\\,\\text{s}$; tulokset $147$–$159\\,\\text{s}$ hyväksytään."
+       "detail": "$T_{1/2} \\approx 153\\,\\text{s}$; tulokset $150$–$156\\,\\text{s}$ hyväksytään."
       },
       {
        "key": "reasonableness",
@@ -1240,7 +1240,7 @@
      "answer": {
       "value": 23.6,
       "unit": "cm",
-      "tolerance": 0.03
+      "tolerance": 0.02
      },
      "criteria": [
       {

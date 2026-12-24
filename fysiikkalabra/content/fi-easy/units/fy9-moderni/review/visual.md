@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 11c9fce956c660cf
+CONTENT-HASH: f7b78295d4155fb1
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5 ja commitoimaton d/d_{1/2}-korjaus); muuta sisältöä ei arvioitu uudelleen.
+Delta review (24.12.2026, claude/fy9-vastausrajat against 8255b78357 (#2039)): s5 a accepted range 150–156 s, tolerances of s5 a and s8 d, and the symbol paragraph now naming $d$ in Hubble's law; the rest not re-judged.
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] unit.md, kaavojen jälkeinen selityskappale — $d$ on nyt väliaineen paksuus, ja sama kappale jatkuu $v = H_0 d$, jossa $d$ on etäisyys, jota ei nimetä — NYT "Galaksien etääntymisnopeus on $v = H_0 d$" UUSI "Galaksien etääntymisnopeus on $v = H_0 d$, missä $d$ on tässä galaksin etäisyys".
+- [Minor] (carried over, open) sovella/tasks.json line 106 (s1 c rubric) — “$A m$” reads as one quantity — write $A_m \cdot m$.
 
 ## Checked
-- Tunnistuskaavio, kaikki kolme asettelua (kartta 390 px; kartta-2 ja kartta-3 1280 px): paksuus d piirroksessa ja kaavassa, ei leikkautumista eikä päällekkäisyyttä.
-- Renderöity 390 px: symbolikappale (vaimennuskerroin, d), annosnopeuden kaava d/d_{1/2}, betoniseinätehtävän vihjeet ja ratkaisut (e^(-mu d)); puoliintumiskäyrän merkintä n = d/d_{1/2} sopii yhteen. Ei KaTeX-virheitä eikä vaakaylivuotoa 390 ja 1280 px; aria-labelit tarkistettu diffistä.
+- Source diff (moderni2.diff).
+- moderni-hubble-fi-easy-360: the new clause wraps cleanly, $d$ named; this resolves the #2039 Polish on the unnamed $d$.
+- moderni-s5-fi-easy-360 pieces 5–11: new range in the solution and rubric wraps cleanly, decimal mark and dash right.
+- s8 d is a tolerance only (nothing displayed); 1280 px captures not opened.
+- Recognition chart not re-opened (unchanged here; passed in #2039).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

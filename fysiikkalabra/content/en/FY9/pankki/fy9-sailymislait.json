@@ -187,7 +187,7 @@
       "kysymys": "The graph shows the gravitational potential energy of a box as a function of height, with the floor as the zero level. The graph passes through the point $(1.0\\,\\text{m};\\ 20\\,\\text{J})$. Calculate the mass of the box.",
       "answer": 2.04,
       "unit": "kg",
-      "tolerance": 0.02,
+      "tolerance": 0.03,
       "mistakes": [
         {
           "value": 20,

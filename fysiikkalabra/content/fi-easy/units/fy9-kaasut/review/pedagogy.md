@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 93f9548f504255ff
+CONTENT-HASH: dc1937e8a8ec35db
 
-Delta review of the recalculation fixes and figure corrections of 23.12.2026 (change since claude/loppuluku-fy9-2-korjaukset), fi-easy fy9-kaasut; the rest not re-judged.
+Delta review of the changes on claude/fy9-vastausrajat against origin/main (d92d32ba7), fi-easy fy9-kaasut: answer tolerance of Sovella s11 b (0.03 to 0.02); the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,8 +10,4 @@ None.
 None.
 
 ## Checked
-- s3 b figure description: the pressure-difference force pushes from below, tip on the pane; a reader without the figure gets the same data.
-- pumppu: "0,40 times the original" is clear (capture, fi).
-- manta: -448800 J triggers the unit-conversion feedback, which names the mistake (run in the fi preview).
-- s6: "about four times" wording (text diff).
-- fi-easy text read in the word diff; numbers' correctness is the science role's.
+- s11 b: question, hints, rubric and answer field still fit; 43,8 t and the two-figure 43 t and 44 t are accepted. Diff and task read; no captures needed (no text changed).

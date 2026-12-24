@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 344fa4e3d32a0faf
+CONTENT-HASH: db55be7fdad9ec46
 
-Delta review 2026-12-24 (changes origin/main 291637f6db → efa7904ce5); other content was not re-assessed.
+Delta review, round 3: changes of claude/fy9-vastausrajat against #2039 (8255b78357), en fy9-sailymislait: inquiry task 'pyoraily' (initial speed 3,0 to 5,0 m/s) together with #2039. Other content was not re-assessed.
 
 ## Blocking
-none
+None.
 
 ## Polish
-- (carried over) s7 d asks what happens to the speed while the box takes a number; a prompt ending that asks for the new speed would say what to type (the m/s unit and hint 3 make it inferable).
-- (carried over) s8 b starts from the impulse of part a and has a field although such follow-on parts normally have none; it marks against the true value, so it never accepts a wrong answer.
+- (carried over, not re-checked) s7 d asks what happens to the speed while the box takes a number; a prompt ending that asks for the new speed would say what to type.
+- (carried over, not re-checked) s8 b has a field although it starts from part a's result; it marks against the true value.
 
 ## Checked
-- figures.json: the Finnish key changed to "jaettuna ottoteholla"; the English value ("divided by the input power") is still right.
+- The cyclist diff is the same as the one passed in round 1; unit.md does not mention the cyclist or its numbers, so it fits #2039. Prompt, answer 14,06 m/s, the four mistake values, feedback and solution agree. No new captures.

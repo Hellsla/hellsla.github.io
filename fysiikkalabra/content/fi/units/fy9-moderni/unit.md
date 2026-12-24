@@ -643,7 +643,7 @@ ekvivalenttiannos :: H = w_\text{R} D
 heikennyslaki :: I = I_0 e^{-\mu d}
 ```
 
-missä $D$ on absorboitunut annos ($\text{Gy}$), $E$ absorboitunut energia, $m$ kudoksen massa, $H$ ekvivalenttiannos ($\text{Sv}$), $w_\text{R}$ säteilyn painotuskerroin (alfa $20$, beeta ja gamma $1$), $I_0$ väliaineen pintaan tulevan ja $I$ läpi tulleen säteilyn intensiteetti, $\mu$ vaimennuskerroin (heikennyskerroin, $1/\text{m}$) ja $d$ väliaineen paksuus. Puoliintumispaksuus on $d_{1/2} = \tfrac{\ln 2}{\mu}$. Se koskee fotonisäteilyä, koska alfa- ja beetasäteilyllä on kantama. Galaksien etääntymisnopeus on $v = H_0 d$, ja pienellä punasiirtymällä $v = cz$.
+missä $D$ on absorboitunut annos ($\text{Gy}$), $E$ absorboitunut energia, $m$ kudoksen massa, $H$ ekvivalenttiannos ($\text{Sv}$), $w_\text{R}$ säteilyn painotuskerroin (alfa $20$, beeta ja gamma $1$), $I_0$ väliaineen pintaan tulevan ja $I$ läpi tulleen säteilyn intensiteetti, $\mu$ vaimennuskerroin (heikennyskerroin, $1/\text{m}$) ja $d$ väliaineen paksuus. Puoliintumispaksuus on $d_{1/2} = \tfrac{\ln 2}{\mu}$. Se koskee fotonisäteilyä, koska alfa- ja beetasäteilyllä on kantama. Galaksien etääntymisnopeus on $v = H_0 d$, missä $d$ on galaksin etäisyys, ja pienellä punasiirtymällä $v = cz$.
 
 **Annosnopeus** $\dot{H}$ ($\text{Sv/h}$) on ekvivalenttiannos aikayksikköä kohti, ja $t$ on aika, jonka kuluessa annos kertyy vakioannosnopeudella. Suojan takana annosnopeus pienenee kuten $\dot{H} = \dot{H}_0 \left(\tfrac12\right)^{d/d_{1/2}}$. Kaava $H = \dot{H} t$ on lisätietoa: sitä ei ole MAFY-taulukoissa, ja kokeessa se annetaan tehtävässä, jos sitä tarvitaan.
 

@@ -371,7 +371,7 @@ Mittaus toistetaan uudella näytteellä, ja tuloksia verrataan, jolloin nähdä�
 
 ### Hyväksytään myös
 - a-kohdassa kahden päätepisteen lasku taustan vähentämisen jälkeen: $T_{1/2} = \dfrac{t \ln 2}{\ln (N_0 : N)} \approx 151\,\text{s}$.
-- a-kohdassa jokin muu kaukana toisistaan oleva pistepari taustan vähentämisen jälkeen, kunhan tulos on välillä $147$–$159\,\text{s}$.
+- a-kohdassa jokin muu kaukana toisistaan oleva pistepari taustan vähentämisen jälkeen, kunhan tulos on välillä $150$–$156\,\text{s}$.
 
 ## fy9-moderni-s6
 

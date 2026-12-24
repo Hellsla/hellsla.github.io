@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 6f6d61c106a7deaf
+CONTENT-HASH: 4b6f2b30d16694dc
 
-Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
+Delta review of both changes after the merge.
 
 ## Blocking
 None.
@@ -10,5 +10,4 @@ None.
 None.
 
 ## Checked
-s4 b model answer on glare ice agrees with s4 a, d and the rubric.
-The follow-up wording changes (commit b092206e) re-reviewed.
+- Merged unit: main s4 b glare-ice answer and the branch s1 c (19,65, round up to 20°, hint) and s7 c changes are both in place and do not conflict. Main report has no open Blocking.

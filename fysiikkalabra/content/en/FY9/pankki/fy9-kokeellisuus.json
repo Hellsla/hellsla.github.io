@@ -1009,7 +1009,7 @@
    "kysymys": "The figure shows the velocity of a kick scooter as a function of time. Calculate the distance travelled by the scooter over the whole time interval in the figure.",
    "answer": 22.5,
    "unit": "m",
-   "tolerance": 0.02,
+   "tolerance": 0.025,
    "mistakes": [
     {
      "value": 35,

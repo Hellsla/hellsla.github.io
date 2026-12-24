@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 9d6053c518ed9be8
+CONTENT-HASH: 1d0786386b67f3ca
 
-Delta review of the recalculation fixes and figure corrections of 23.12.2026 (change since claude/loppuluku-fy9-2-korjaukset), fi-easy fy9-voimat; the rest not re-judged.
+Delta review of the changes on claude/fy9-vastausrajat against origin/main (d92d32ba7), fi-easy fy9-voimat: Sovella s1 c (limit angle rounded up to 20 degrees) and s7 c tolerance; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,5 +10,6 @@ None.
 None.
 
 ## Checked
-- Force diagrams: the pushed force is now named with its side; one diagram captured (lentopallo, fi): recognisable, and it stands before the equation in the solution.
-- fi-easy text read in the word diff; numbers' correctness is the science role's.
+- s1 c: the question asks for the smallest angle, the hint now prompts the rounding direction, rubric and model answer give 19,3 degrees rounded up to 20 degrees; the field accepts 19,3 and 20, not 19. Wording in all three languages is clear (diff).
+- s7 c: tolerance 0.02 accepts 48 and 48,4 m/s and rejects the graph's last point 47,3 m/s named in the common mistakes.
+- Captures: part of s1 at 360 px (fi, rubric); the others not opened.

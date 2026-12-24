@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: a5a3ad3554cdc58c
+CONTENT-HASH: f94be84d038f2fd3
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5 ja commitoimaton d/d_{1/2}-korjaus); muuta sisältöä ei arvioitu uudelleen.
+Delta review (24.12.2026, claude/fy9-vastausrajat against 8255b78357 (#2039)): s5 a accepted range 150–156 s, tolerances of s5 a and s8 d, and the symbol paragraph now naming $d$ in Hubble's law; the rest not re-judged.
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] sovella/tasks.json:106 (s1 c, pisteytys) — "$A m$" näyttää yhdeltä suureelta ja poikkeaa ratkaisun merkinnästä — $A_m \cdot m$ ja $H = A_m \cdot m \cdot k_\text{annos}$.
-- [Minor] unit.md, kaavojen jälkeinen selityskappale — $d$ on nyt väliaineen paksuus, ja sama kappale jatkuu $v = H_0 d$, jossa $d$ on etäisyys, jota ei nimetä — NYT "Galaksien etääntymisnopeus on $v = H_0 d$" UUSI "Galaksien etääntymisnopeus on $v = H_0 d$, missä $d$ on tässä galaksin etäisyys".
-- [Minor] kalvot.json (opettajan kalvo säteilystä ja annoksesta) — yhä $I = I_0 e^{-\mu x}$, vaikka oppitunti käyttää nyt tunnusta $d$ — NYT $e^{-\mu x}$ UUSI $e^{-\mu d}$.
+- [Minor] (carried over, open) units/fy9-moderni/kalvot.json, radiation and dose slide — still $I = I_0 e^{-\mu x}$ while the lesson writes $d$ — use $e^{-\mu d}$.
+- [Minor] (carried over, open) sovella/tasks.json line 106 (s1 c rubric) — “$A m$” reads as one quantity — write $A_m \cdot m$.
 
 ## Checked
-- Tunnistuskaavio, kaikki kolme asettelua (kartta 390 px; kartta-2 ja kartta-3 1280 px): paksuus d piirroksessa ja kaavassa, ei leikkautumista eikä päällekkäisyyttä.
-- Renderöity 390 px: symbolikappale (vaimennuskerroin, d), annosnopeuden kaava d/d_{1/2}, betoniseinätehtävän vihjeet ja ratkaisut (e^(-mu d)); puoliintumiskäyrän merkintä n = d/d_{1/2} sopii yhteen. Ei KaTeX-virheitä eikä vaakaylivuotoa 390 ja 1280 px; aria-labelit tarkistettu diffistä.
+- Source diff (moderni2.diff).
+- moderni-hubble-fi-360: the new clause wraps cleanly, $d$ named; this resolves the #2039 Polish on the unnamed $d$.
+- moderni-s5-fi-360 pieces 5–11: new range in the solution and rubric wraps cleanly, decimal mark and dash right.
+- s8 d is a tolerance only (nothing displayed); 1280 px captures not opened.
+- Recognition chart not re-opened (unchanged here; passed in #2039).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
