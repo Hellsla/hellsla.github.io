@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1d40837417ef888d
+CONTENT-HASH: 83f57cae0ee3ceb9
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: 1d40837417ef888d
 - none
 
 ## Checked
-- Delta review of `git diff origin/main HEAD` for this unit, not a full review. Fresh preview built from the current tree (English only, into the session scratchpad), served locally; changed places shown with details and feedback opened, at 390 and 1280 px. No KaTeX error, raw LaTeX, horizontal overflow or clipping. 
-- Viewed: reasonableness line, Le coin français, the reactor comparison line 'LHD (Japan, closed 2025)'.
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Stellarator paragraph with the new 2025 record sentence at both widths; it agrees with the key-ideas line.
 
 ## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4

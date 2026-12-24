@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 149b06e5f10ef5a0
+CONTENT-HASH: 1d4410a27a78bf1f
 
 ## Blocking
 - none
@@ -8,9 +8,9 @@ CONTENT-HASH: 149b06e5f10ef5a0
 - none
 
 ## Checked
-- Delta review of commits 740b42750 and fea84ee30 only, not a full review. English build of the worktree (session scratchpad), served locally, viewed at 360 and 1280 px. No KaTeX error or horizontal overflow.
-- Sorting task fx-pl-sort: the new prompt "Is the matter described a plasma or not?" and the options "a plasma" / "not a plasma" fit the selects at both widths; all seven items answered with "not a plasma" and checked, feedback wraps inside its cards.
-- Check-explain model answer, opened: "some 250 000 times fewer ions than air has molecules" reads well and renders cleanly with its self-assessment list. teacher.md is not shown to students; not judged visually.
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Figure `ionisation` at both widths: all ions and electrons with their arrows now lie inside the plasma panel; nothing clipped or overlapping.
+- Common-misconception paragraph ("Both conclusions are wrong") at both widths.
 
 ## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4

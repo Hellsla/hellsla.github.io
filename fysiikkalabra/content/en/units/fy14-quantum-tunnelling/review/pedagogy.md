@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: df02ac0f68c0463f
+CONTENT-HASH: bbe5c2f8963f9e32
 
 ## Blocking
 None.
 
 ## Polish
-1. unit.md, aria-label of the figure sunbarrier still says 'the closest a proton with this energy could come'; the text now speaks of two protons sharing 1.35 keV. Replace with 'the closest two protons with this much kinetic energy between them could come'.
+- (carried over) unit.md, aria-label of figure sunbarrier still says "the closest a proton with this energy could come"; say two protons with this much kinetic energy between them.
+- check-explain sentence starter "In classical physics, a proton with …" does not match the model, which now speaks of two protons; write "two protons with …".
 
 ## Checked
-Delta review only (diff origin/main..HEAD of this unit since its previous PASS, not the whole unit). Table lead sentence and caveat, choice feedback, turn-back sentence, explanation of d, e+, nu and weak interaction, chapter title 'The energy of the Sun' against local-courses.json. No browser rendering: the Python here lacks the markdown and playwright modules.
+Delta review of commit 17749dc609, not a full review. Read the check-explain prompt, model and criteria: the model now states 1.35 keV as the energy of the pair, consistent with the figure.

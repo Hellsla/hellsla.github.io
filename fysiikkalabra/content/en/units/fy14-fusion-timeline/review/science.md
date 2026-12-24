@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: af3eaf714965d19b
+CONTENT-HASH: 55f1ebaed1aac609
 
 ## Blocking
 None.
@@ -8,6 +8,8 @@ None.
 None.
 
 ## Checked
-- Delta review only (diff origin/main..4d202cbb, and the text around it); the rest of the unit was not judged again.
-- Shared data only. H-mode card: facility now `asdex`, which exists in facilities.json (1980-1990, H-mode 1982) and matches the card's text.
-- WEST card: "which the CEA called a world record" attributes the claim; 1337 s = 22.3 min. No contradiction with the EAST cards.
+Delta review of commit 17749dc609, not a full review: only the changed places and the paragraph, question or figure around them were judged.
+
+- Only the shared timeline.json changed. bethe-1938: without a date the card shows the year 1938 (timeline.js line 87), which fits a text about work done after the conference. It stays the last event of its era, and the number of events is unchanged.
+- plt-1975: "metal limiter" fits the metal impurities in the same sentence and, as far as I know, PLT's tungsten limiter; aluminium was wrong.
+- Nothing in unit.md, inquiry.json or teacher.md depends on 17 March 1938 or on aluminium.
