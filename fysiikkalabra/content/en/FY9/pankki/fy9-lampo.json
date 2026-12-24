@@ -30,7 +30,7 @@
       "ratkaisu": [
         "**Given and asked:** $\\theta = 25\\,{}^\\circ\\text{C}$; find $T$.",
         "**Principle:** The zero of the kelvin scale is absolute zero, so $T = \\theta + 273.15\\,\\text{K}$.",
-        "**Substitution:** $T = 25 + 273.15 = 298.15\\,\\text{K} \\approx 298\\,\\text{K}$.",
+        "**Substitution:** $T = (25 + 273.15)\\,\\text{K} = 298.15\\,\\text{K} \\approx 298\\,\\text{K}$.",
         "**Reasonableness:** The kelvin value is about $273$ greater than the Celsius value."
       ]
     },
@@ -63,7 +63,7 @@
       "ratkaisu": [
         "**Given and asked:** $T = 77\\,\\text{K}$; find $\\theta$.",
         "**Principle:** $T = \\theta + 273.15\\,\\text{K}$, so $\\theta = T - 273.15\\,\\text{K}$.",
-        "**Substitution:** $\\theta = 77 - 273.15 = -196.15\\,{}^\\circ\\text{C} \\approx -196\\,{}^\\circ\\text{C}$.",
+        "**Substitution:** $\\theta = (77 - 273.15)\\,{}^\\circ\\text{C} = -196.15\\,{}^\\circ\\text{C} \\approx -196\\,{}^\\circ\\text{C}$.",
         "**Reasonableness:** Nitrogen is a gas at room temperature, so its liquid must be very cold."
       ]
     },

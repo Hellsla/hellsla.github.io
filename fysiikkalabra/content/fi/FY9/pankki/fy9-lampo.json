@@ -30,7 +30,7 @@
       "ratkaisu": [
         "**Annettu ja kysytty:** $\\theta = 25\\,{}^\\circ\\text{C}$; kysytään $T$.",
         "**Periaate:** Kelvinasteikon nollakohta on absoluuttinen nollapiste, joten $T = \\theta + 273{,}15\\,\\text{K}$.",
-        "**Sijoitus:** $T = 25 + 273{,}15 = 298{,}15\\,\\text{K} \\approx 298\\,\\text{K}$.",
+        "**Sijoitus:** $T = (25 + 273{,}15)\\,\\text{K} = 298{,}15\\,\\text{K} \\approx 298\\,\\text{K}$.",
         "**Järkevyys:** Kelvinluku on noin $273$ suurempi kuin celsiusluku."
       ]
     },
@@ -63,7 +63,7 @@
       "ratkaisu": [
         "**Annettu ja kysytty:** $T = 77\\,\\text{K}$; kysytään $\\theta$.",
         "**Periaate:** $T = \\theta + 273{,}15\\,\\text{K}$, joten $\\theta = T - 273{,}15\\,\\text{K}$.",
-        "**Sijoitus:** $\\theta = 77 - 273{,}15 = -196{,}15\\,{}^\\circ\\text{C} \\approx -196\\,{}^\\circ\\text{C}$.",
+        "**Sijoitus:** $\\theta = (77 - 273{,}15)\\,{}^\\circ\\text{C} = -196{,}15\\,{}^\\circ\\text{C} \\approx -196\\,{}^\\circ\\text{C}$.",
         "**Järkevyys:** Typpi on kaasua huoneenlämmössä, joten sen nesteen täytyy olla hyvin kylmää."
       ]
     },
