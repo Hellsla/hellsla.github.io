@@ -3197,3 +3197,28 @@ date	lang	id	file	before	after	source
 2026-12-23	fi	fy6-16	content/fi/FY6/fy6-16/lesson.md	d8107253df48f2f6	645d620dc40b3a28	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	en	fy6-16	content/en/FY6/fy6-16/lesson.md	317b233295aad5de	5be19cbf883ac45d	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy6-16	content/fi-easy/FY6/fy6-16/lesson.md	1aebc02cd0e42999	b37105aa179eb8e6	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-24	fi	fy2-1	prior:fy2-1.json	e3b0c44298fc1c14	3f8da2e0b08036b2	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi	fy2-2	prior:fy2-2.json	e3b0c44298fc1c14	1df336747e015cb9	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi	fy2-3	prior:fy2-3.json	e3b0c44298fc1c14	8f53a18961c39a68	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi	fy2-4	prior:fy2-4.json	e3b0c44298fc1c14	d1485e38483abd52	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi	fy2-5	prior:fy2-5.json	e3b0c44298fc1c14	f4e014102f197df0	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi	fy2-6	prior:fy2-6.json	e3b0c44298fc1c14	a8b356d1c240a3a1	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi	fy2-7	prior:fy2-7.json	e3b0c44298fc1c14	4c52214ea8cee0fb	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi	fy2-8	prior:fy2-8.json	e3b0c44298fc1c14	e8257dae2538e1db	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	en	fy2-1	content/en/FY2/fy2-1/meta.json	1ac4eaa0a95769f3	05c822389dfafc98	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	en	fy2-2	content/en/FY2/fy2-2/meta.json	0e4f31577d1abd9f	749e810f3611b34d	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	en	fy2-3	content/en/FY2/fy2-3/meta.json	9eabdaf0592b4992	dc3eef50c4f10175	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	en	fy2-4	content/en/FY2/fy2-4/meta.json	ceaa8126b92a024e	3dac757f08bbe907	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	en	fy2-5	content/en/FY2/fy2-5/meta.json	96ef48bafa758634	f09612d75b1c43e1	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	en	fy2-6	content/en/FY2/fy2-6/meta.json	067321fbb9304e37	b0384216a00fb06f	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	en	fy2-7	content/en/FY2/fy2-7/meta.json	c24ee8392d91910c	e37880434cc70884	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	en	fy2-8	content/en/FY2/fy2-8/meta.json	4362d3d4a2ec32fa	69719fd57d8532bb	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi-easy	fy2-1	content/fi-easy/FY2/fy2-1/meta.json	dfd92bc7f685439b	779c95b6703e2ae3	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi-easy	fy2-2	content/fi-easy/FY2/fy2-2/meta.json	f24c1b4fe03759ef	24fbd8cca0642973	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi-easy	fy2-3	content/fi-easy/FY2/fy2-3/meta.json	6f8bddf3f1caf80f	d5024e5bf8a51c5d	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi-easy	fy2-4	content/fi-easy/FY2/fy2-4/meta.json	2aab6c1ddfc0f411	ed194a0467c04540	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi-easy	fy2-5	content/fi-easy/FY2/fy2-5/meta.json	c5efc1b05d4d40e8	73d9df117b28cad0	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi-easy	fy2-6	content/fi-easy/FY2/fy2-6/meta.json	680a6cd04d10fcb4	699c7cba0a163a01	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi-easy	fy2-7	content/fi-easy/FY2/fy2-7/meta.json	5d87b84927f8a496	c9976ab7372860ce	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi-easy	fy2-8	content/fi-easy/FY2/fy2-8/meta.json	193c745a57e8ff12	8690a8b5555cf957	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-24	fi-easy	fy2-2	content/fi-easy/FY2/fy2-2/meta.json	9ed011377af33ba1	24fbd8cca0642973	Yhdistelmärivi: pohjasta b02cdfc muutokset on jo hyväksytty tämän taulukon aiemmilla riveillä (B 847, B 888, B 897), lisäksi Pohjatiedot-rivit B 590 (#1785 2206b64f)
