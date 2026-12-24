@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: bb79016734cd0018
+CONTENT-HASH: acb9f087169ed2c0
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta (L1-09 Principle): dropping "so energy is conserved" loses no step; constant temperature, all heat to the change of state and the role of r are still explained.
-- The remaining sentence "The heat is taken from the hob." reads correctly and matches the question.
+- Delta: ice, sauna-stone, insulated-container and heater tasks each give the condition, then conservation of energy, then the energy equation.
+- Condition and law are now in the right order; symbols, numbers and answers unchanged.
+- Judged from the packet diff; captures not opened.

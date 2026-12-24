@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bee70eca4a4c93a5
+CONTENT-HASH: f1a7492763847102
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] exercises/solutions.md (15-15 Reasonableness, 15-22) — written divisions use a slash ($36/6$, $0.34/1.0$) — use a colon when next edited.
 
 ## Checked
-- open-exercises-L2-1280-7, -8, -10 (15-15) and L3-1280-6, -7, -8 (albedo, 15-23).
-- Reworded sentences and formulas render; layout intact.
+- Delta: the reworded opening in 1 solution Principle paragraph(s).
+- Own element captures from the current preview page: each changed paragraph at 390 px, and its surrounding block at 1280 px.
+- Natural wording, terms and maths render correctly; no clipping.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

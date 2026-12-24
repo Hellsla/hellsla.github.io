@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 356d639fdb5aeebf
+CONTENT-HASH: b8d3f924cc24eb90
 
 ## Blocking
 None.
@@ -8,7 +8,8 @@ None.
 None.
 
 ## Checked
-- L1-09 Principle: the removed clause was a non sequitur (the hob as the source is not a reason for conservation); the remaining reason for Q = rm is complete and right.
-- L1-09 recomputed: 2260 kJ/kg · 0.30 kg = 678 kJ, given as 680 kJ; the ratio to warming from 0 to 100 °C is 5.4 ("more than five times").
-- No other line of L1-09 refers to the removed clause; the other tasks that state conservation use it in their energy balance.
-- The hash was the same at the start and the end.
+- Delta review: principles of L2-04, L3-01, L3-02 and L2-09, read with their tasks and whole solutions; other tasks not re-read.
+- Each condition (no heat from the surroundings, all energy from the stones, insulated container, all the power into the body) is given in its task and now justifies the balance, not conservation itself.
+- Recomputed: L2-04 91,1 g (91); L3-01 25,95 K (26); L3-02 8,06 °C (8,1); L2-09 900 J/(kg·K).
+- L3-02: the check that all the ice melts (251 400 J > 167 000 J) is unchanged and right.
+- Hash the same at the start and the end.

@@ -79,7 +79,7 @@ $$
 ## fy3-6-L2-01
 **Given:** hot water $m_1 = 160\,\text{g}$, $T_1 = 95\,{}^\circ\text{C}$; cold water $m_2 = 40\,\text{g}$, $T_2 = 8.0\,{}^\circ\text{C}$; both are water, no heat losses
 **Find:** the equilibrium temperature $T$
-**Principle:** Energy is conserved: when no heat is transferred to the mug or the air, the heat given out by the hot water is equal to the heat received by the cold water. At the end both have the same temperature $T$.
+**Principle:** No heat is transferred to the mug or the air, so by conservation of energy the heat given out by the hot water is equal to the heat received by the cold water. At the end both have the same temperature $T$.
 **Formula:** $$\begin{aligned} Q_\text{out} &= Q_\text{in} \\
 Q &= c m \Delta T \\
 c m_1 (T_1 - T) &= c m_2 (T - T_2) \\
@@ -98,7 +98,7 @@ $$
 ## fy3-6-L2-02
 **Given:** power $P = 100\,\text{W}$, mass of the object $m = 0.50\,\text{kg}$, temperature as a function of time in the graph; all the energy of the heater is transferred to the object
 **Find:** the specific heat capacity of the metal $c$
-**Principle:** Energy is conserved: when all the energy of the heater is transferred to the object, the energy $Pt$ supplied by the heater in the time $t$ is equal to the heat needed to heat the object, $cm\Delta T$. The graph gives the time and the change in temperature.
+**Principle:** All the energy of the heater is transferred to the object, so by conservation of energy the energy $Pt$ supplied by the heater in the time $t$ is equal to the heat needed to heat the object, $cm\Delta T$. The graph gives the time and the change in temperature.
 **Reading the graph:** The line starts at the grid intersection $(0\,\text{s};\ 20\,{}^\circ\text{C})$ and ends at the intersection $(180\,\text{s};\ 60\,{}^\circ\text{C})$. So the heating time is $t = 180\,\text{s} - 0\,\text{s} = 180\,\text{s}$ and the change in temperature is $\Delta T = 60\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 40\,\text{K}$.
 **Formula:** $$\begin{aligned} E &= P t \\
 Q &= c m \Delta T \\

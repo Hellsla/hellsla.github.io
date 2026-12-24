@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8df7bd4bab2b9d73
+CONTENT-HASH: 260d639e895a70df
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] solutions.md:90, 140, 197 (unchanged text) — hand-stacked array numerators look like two lines; NOTES §1 says never to hand-split — split with aligned rows.
 
 ## Checked
-- Captures: L3-1280-5..9 and contact sheets (c-bars and heating-line figures).
-- Delta: 'small differences come from measurement uncertainty' (solutions.md:313) renders cleanly.
-- The capture stamp is older than the hash: the later change (commit 957d929b2b) relabels a subscript in a lesson calorimeter figure that this set does not use.
-- Hash re-run at start and end; unchanged.
+- Delta: the reworded opening in 2 solution Principle paragraph(s).
+- Own element captures from the current preview page: each changed paragraph at 390 px, and its surrounding block at 1280 px.
+- Natural wording, terms and maths render correctly; no clipping.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish (English prose) 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

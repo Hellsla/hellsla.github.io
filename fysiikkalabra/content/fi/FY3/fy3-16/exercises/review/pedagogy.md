@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 356d639fdb5aeebf
+CONTENT-HASH: b8d3f924cc24eb90
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Delta (L1-09 Periaate): dropping "joten energia säilyy" loses no step; constant temperature, all heat to the change of state and the role of r are still explained.
-- The remaining sentence "Lämpö otetaan keittolevyltä." reads correctly and matches the task's question.
+- Delta: ice, sauna-stone, insulated-container and heater tasks each give the condition, then conservation of energy, then the energy equation.
+- Condition and law are now in the right order; symbols, numbers and answers unchanged.
+- Judged from the packet diff; captures not opened.

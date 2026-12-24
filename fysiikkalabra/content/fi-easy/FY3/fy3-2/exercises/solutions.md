@@ -190,7 +190,7 @@ $$\begin{aligned} G &= 40\,\text{kg} \cdot 9{,}81\,\dfrac{\text{m}}{\text{s}^2} 
 ## fy3-2-L3-04
 **Annettu:** taulukosta $(s, F)$: $(2{,}0\,\text{cm};\ 1{,}9\,\text{N})$, $(4{,}0\,\text{cm};\ 4{,}2\,\text{N})$, $(6{,}0\,\text{cm};\ 5{,}8\,\text{N})$, $(8{,}0\,\text{cm};\ 8{,}1\,\text{N})$, $(10{,}0\,\text{cm};\ 10{,}0\,\text{N})$; venymä $s_\text{max} = 10{,}0\,\text{cm}$; nostettava massa $m = 0{,}20\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** a) voiman ja venymän riippuvuus, b) venyttämiseen tehty työ $W$, c) nostokorkeus $h$ senttimetreinä
-**Periaate:** Voima muuttuu venymän mukana, joten työ on $(s,F)$-kuvaajan pinta-ala. Jos voima on verrannollinen venymään, kuvaaja on suora, joka kulkee origon kautta. Silloin pinta-ala on kolmio. Energia säilyy ilman häviöitä. Jousen venyttämiseen tehdyllä työllä voi nostaa kappaleen hitaasti. Silloin nostotyö $m g h$ on yhtä suuri kuin $W$.
+**Periaate:** Voima muuttuu venymän mukana, joten työ on $(s,F)$-kuvaajan pinta-ala. Jos voima on verrannollinen venymään, kuvaaja on suora, joka kulkee origon kautta. Silloin pinta-ala on kolmio. Häviöitä ei ole. Energian säilymislain mukaan jousen venyttämiseen tehdyllä työllä voi siis nostaa kappaleen hitaasti. Silloin nostotyö $m g h$ on yhtä suuri kuin $W$.
 **Kuvaajan lukeminen:** Voima kasvaa venymän mukana niin, että osamäärä $\tfrac{F}{s}$ on kaikissa pisteissä noin $1{,}0\,\text{N/cm}$. Esimerkiksi $\tfrac{1{,}9}{2{,}0} = 0{,}95$ ja $\tfrac{10{,}0}{10{,}0} = 1{,}0$.
 
 Mittauspisteet eivät yleensä ole täsmälleen samalla suoralla, koska mittauksessa on epävarmuutta. Siksi pisteiden lomaan sovitetaan suora, joka kulkee origon kautta. Origo kuuluu suoralle, koska venymä on mitattu vapaasta pituudesta.

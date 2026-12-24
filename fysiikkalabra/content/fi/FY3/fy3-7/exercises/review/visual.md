@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bd582425545ab3f3
+CONTENT-HASH: 47c7ee1a6ffdacb6
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: open-exercises-L3-1280-7 (8-24 solidification text), L2-1280-8 to -10 (8-19 graph reading wording); also L3-4 to -6, L2-11 to -13 (from the lesson review/shots folder).
-- Content changed mid-review (b32de680df, Periaate wording): recaptured for this hash, opened open-exercises-L3-1280-8, -9 and L2-1280-1.
-- Formulas and wording render cleanly. Contact sheets not opened.
+- Delta: fy3-7-L3-05 (8-25) Kaava, one aligned row split in two.
+- Captures open-exercises-L3-1280-8, -9, -10: joined row renders at laptop width, solution layout intact.
+- No phone capture of the opened solution exists: rendered this formula alone with the vendored KaTeX at 360 px (scratchpad, not the page); split row aligns in the continuation column, parentheses legible. Page fit per check_layout (360/390 px).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -204,7 +204,7 @@ $$\begin{aligned} G &= 40\,\text{kg} \cdot 9.81\,\dfrac{\text{m}}{\text{s}^2} = 
 **Find:** a) how the force depends on the extension, b) the work $W$ done in stretching, c) the lifting height $h$ in centimetres
 **Principle:** The force changes with the extension, so the work is the area under the $(s,F)$ graph. If the force is proportional to the extension, the graph is a straight line through the origin and the area is a triangle.
 
-Energy is conserved without losses: the work done in stretching the spring can be used to lift an object slowly, so the lifting work $m g h$ is equal to $W$.
+There are no losses, so by conservation of energy the work done in stretching the spring can be used to lift an object slowly, so the lifting work $m g h$ is equal to $W$.
 **Reading the graph:** The force grows with the extension so that the quotient $\tfrac{F}{s}$ is about $1.0\,\text{N/cm}$ at all points: for example $\tfrac{1.9}{2.0} = 0.95$ and $\tfrac{10.0}{10.0} = 1.0$.
 
 Because of measurement uncertainty the measured points are usually not exactly on one line, so a line through the origin is fitted among them; the origin belongs on the line, because the extension is measured from the free length.
