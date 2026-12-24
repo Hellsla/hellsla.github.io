@@ -82,7 +82,7 @@
    "id": "koe1",
    "title": "Koe 1: muuta vain kuormitusvastusta $R$",
    "poster": "fy6-8/model",
-   "notes": "Uusi paristo, yksi paristo, kytkin kiinni. $R$ = $1{,}0$, $2{,}0$, $4{,}0$ ja $8{,}0\\,\\Omega$; merkitse pisteet. Mallin $U$: ${n:koe1-R1-U:4}$, ${n:koe1-R2-U:4}$, ${n:koe1-R4-U:4}$ ja ${n:koe1-R8-U:4}\\,\\text{V}$."
+   "notes": "Uusi paristo, yksi paristo, kytkin kiinni. $R = 1{,}0$, $2{,}0$, $4{,}0$ ja $8{,}0\\,\\Omega$; merkitse pisteet. Mallin $U$: ${n:koe1-R1-U:4}$, ${n:koe1-R2-U:4}$, ${n:koe1-R4-U:4}$ ja ${n:koe1-R8-U:4}\\,\\text{V}$."
   },
   {
    "type": "muistiinpano",

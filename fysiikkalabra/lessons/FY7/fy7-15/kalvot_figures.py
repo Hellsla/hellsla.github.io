@@ -4,6 +4,7 @@ import math
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, RULE, GLASS, WATER_LIGHT, WATER, COLD_LIGHT, n
 
 _spec = importlib.util.spec_from_file_location("fy715_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -213,6 +214,19 @@ def head():
     return f.svg()
 
 
-FIGURES = {"title": title, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d, "states": states, "three": three,
+def components():
+    """The page's figure with the name of the transmission axis above the end of its line: beside it, it reaches the edge."""
+    spec = importlib.util.spec_from_file_location("fy715_page_figures", pathlib.Path(__file__).with_name("figures.py"))
+    page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+    svg = page.components()
+    name = figlib.TEXTS.get("läpäisysuunta", "läpäisysuunta")
+    m = next(m for m in re.finditer(r'<foreignObject x="([\d.]+)" y="([\d.]+)" width="([\d.]+)"(?:(?!</foreignObject>).)*</foreignObject>', svg, re.S)
+             if "{%s}" % name in m[0])
+    x, y, w = float(m[1]), float(m[2]), float(m[3])
+    moved = m[0].replace(f' x="{m[1]}"', f' x="{x - w / 2 - 8:g}"', 1).replace(f' y="{m[2]}"', f' y="{y - 34:g}"', 1).replace("justify-content:flex-start", "justify-content:center")
+    return svg[:m.start()] + moved + svg[m.end():]
+
+
+FIGURES = {"components": components, "title": title, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d, "states": states, "three": three,
            "lens": lens, "ex1": ex1, "ex1-solution": ex1_solution, "sheets": sheets, "polariser": polariser,
            "brewster": brewster, "ex2": ex2, "ex2-solved": ex2_solved, "head": head}

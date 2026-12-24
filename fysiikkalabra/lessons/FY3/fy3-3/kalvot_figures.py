@@ -142,7 +142,7 @@ def rule():
     f.tex(x0 - 20, y0 + 30, "0", "end", INK, 36)
     f.tex(x0 + 24, 42, "p", "start", INK, 44)
     f.tex(556, y0 + 70, r"T\,(\text{K})", "middle", INK, 36, 110)
-    return crop(f.svg(), 30, 15, 585, 485)
+    return crop(f.svg(), 5, 15, 610, 485)
 
 
 def thermo():
