@@ -55,8 +55,8 @@ After the selector all the ions have the same velocity, so the radius of the pat
 **Formula:** $$\begin{aligned} F_\text{m} &= m a_\text{r} \\ evB &= \dfrac{m_{11} v^2}{r} \\ B &= \dfrac{m_{11} v}{e r} \\ r_{10} &= \dfrac{m_{10} v}{eB} = \dfrac{m_{10}}{m_{11}}\,r \\ \Delta x &= 2r - 2r_{10} = 2(r - r_{10}) \end{aligned}$$
 **Conversions:** $r = 40.0\,\text{cm} = 0.400\,\text{m}$
 **Substitution:** $mv = 1.8281 \cdot 10^{-26}\,\text{kg} \cdot 7.251 \cdot 10^{5}\,\text{m/s} = 1.3256 \cdot 10^{-20}\,\text{kg} \cdot \text{m/s}$, so $B = \dfrac{1.3256 \cdot 10^{-20}\,\text{kg} \cdot \text{m/s}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 0.400\,\text{m}} = 0.2069\,\text{T}$. The radius of the boron-10 ions is $r_{10} = \dfrac{1.6627}{1.8281} \cdot 0.400\,\text{m} = 0.3638\,\text{m}$, so $\Delta x = 2 \cdot (0.400\,\text{m} - 0.3638\,\text{m}) = 0.0724\,\text{m}$
-**Answer:** The field must be $B \approx 0.207\,\text{T}$ and $\Delta x \approx 7.2\,\text{cm}$: the boron-10 ions would hit the wall about $7\,\text{cm}$ closer to the point of entry of the ions than the slit. The field has three significant figures like the data; the distance is the difference of two almost equal numbers, so it is left with two.
-**Reasonableness:** The field is of the same order of magnitude as that of an ordinary electromagnet. The masses differ by about $9\,\%$, so the radii also differ by about $9\,\%$, that is, about $3.6\,\text{cm}$, and the diameters by twice that. The difference is much larger than the size of the slit, so the magnet certainly separates the isotopes.
+**Answer:** The field must be $B \approx 0.207\,\text{T}$. The distance is $\Delta x \approx 7.2\,\text{cm}$: the boron-10 ions would hit the wall about $7\,\text{cm}$ closer to the point of entry of the ions than the slit. The field has three significant figures like the data; the distance is the difference of two almost equal numbers, so it is left with two.
+**Reasonableness:** The field is of the same order of magnitude as that of an ordinary electromagnet. The masses differ by about $9\,\%$, so the radii also differ by about $9\,\%$, that is, about $3.6\,\text{cm}$, and the diameters by twice that. The magnet separates the isotopes when the slit is clearly narrower than this difference.
 
 ### e)
 **Find:** whether the analysing magnet can be left out when the kinetic energy of the ions varies by as much as $10\,\%$ after the acceleration
@@ -118,8 +118,8 @@ The frequency in turn is directly proportional to the rotation frequency of the 
 **Formula:** $$\begin{aligned} U &= \dfrac{e_0}{\sqrt{2}} = \dfrac{NBA \cdot 2\pi f}{\sqrt{2}} \\ f &= 14 f_\text{w} = \dfrac{14 v}{\pi D} \\ U &= \kappa v, \quad \kappa = \dfrac{28\,NBA}{\sqrt{2}\,D} \\ \dfrac{U_\text{lamp}}{U} &= \dfrac{\kappa v_\text{min}}{\kappa v} = \dfrac{v_\text{min}}{v} \\ v_\text{min} &= v \cdot \dfrac{U_\text{lamp}}{U} \end{aligned}$$
 **Conversions:** The answer is converted at the end to kilometres per hour: $1\,\text{m/s} = 3.6\,\text{km/h}$.
 **Substitution:** $v_\text{min} = 5.236\,\text{m/s} \cdot \dfrac{6.0\,\text{V}}{9.90\,\text{V}} = 3.17\,\text{m/s} = 3.17 \cdot 3.6\,\text{km/h} = 11.4\,\text{km/h}$
-The exact limit is $11.4\,\text{km/h}$; $11\,\text{km/h}$ is not enough, so the value is rounded up.
-**Answer:** $v_\text{min} \approx 3.2\,\text{m/s} \approx 12\,\text{km/h}$, two significant figures like the data.
+The calculated limit is $11.4\,\text{km/h}$; $11\,\text{km/h}$ is not enough, so the value is rounded up.
+**Answer:** The speed must be at least about $12\,\text{km/h}$ ($3.2\,\text{m/s}$ before rounding up). Two significant figures like the data.
 **Reasonableness:** The result is slow cycling but brisker than walking, so at walking speed the light stays dim.
 
 The assumption is rough, however: when the light is on, a current flows in the coil and part of the voltage is left in the coil itself, so the light gets less than the no-load voltage. The real lowest speed is therefore somewhat greater.
@@ -210,7 +210,7 @@ $\approx 5.2\,\text{MW}$ is left for the mine.
 **Principle:** The power loss is $P_\text{h} = RI^2$. At a voltage of $20\,\text{kV}$ the current is always $300\,\text{A}$, so the only way to reduce the loss is to reduce the resistance. The resistance is inversely proportional to the cross-sectional area, and the mass of the conductors is directly proportional to their volume.
 **Model answer:** *Required thickness.* For the loss to be the same as in the $110\,\text{kV}$ line, the resistance must be $846\,\text{kW} : 28.0\,\text{kW} \approx 30$ times smaller. The cross-sectional area must therefore be $30.25 \cdot 150\,\text{mm}^2 \approx 4500\,\text{mm}^2$. The diameter of a solid round conductor would be $2\sqrt{4.5 \cdot 10^{-3}\,\text{m}^2 : \pi} \approx 7.6\,\text{cm}$.
 
-*Amount of aluminium.* The mass of the present conductors is $m = \rho l A = 2700\,\text{kg/m}^3$ $\cdot\, 5.0 \cdot 10^{4}\,\text{m}$ $\cdot\, 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. The mass of the thick conductors would be $30$ times as much, about $610\,\text{t}$. The poles would have to carry all this.
+*Amount of aluminium.* The mass of the present conductors is $m = \rho_\text{Al} l A = 2700\,\text{kg/m}^3$ $\cdot\, 5.0 \cdot 10^{4}\,\text{m}$ $\cdot\, 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. The mass of the thick conductors would be $30$ times as much, about $610\,\text{t}$. The poles would have to carry all this.
 
 *Why it pays to raise the voltage.* Raising the voltage reduces the current in the same ratio, and the loss depends on the square of the current: $5.5$ times the voltage reduces the loss by a factor of about $30$.
 
@@ -250,6 +250,7 @@ A current this large is possible only near the substation, where the resistance 
 - In part c the voltage drop can be compared directly with the permitted deviation $0.10 \cdot 20\,\text{kV} = 2.0\,\text{kV}$. Earns the tick *I wrote a conclusion that answers …*.
 - In part d an estimate based on the cross-sectional area and the mass having to be about $30$ times as large is enough. Earns the ticks *I wrote that the resistance would …* and *I wrote that the mass of …*.
 - The short-circuit force of part e can be calculated from the force in normal operation using the square of the ratio of the currents: $\dfrac{F}{l} = 0.012\,\text{N/m} \cdot (8000 : 300)^2$ $\approx 8.5\,\text{N/m}$. Earns the tick *I wrote the starting equation and …*.
+- In part e, another justified point of comparison for the size of the force is also accepted.
 
 ### Yleisiä virheitä
 - The length of the line is taken to be $25\,\text{km}$ although the circuit has two conductors, so the resistance and the losses are half of what they should be.
@@ -272,7 +273,7 @@ For a black body, the product of the wavelength of the peak of the spectrum and 
 **Formula:** $\lambda_\text{max} T = b$, so $T = \dfrac{b}{\lambda_\text{max}}$. In degrees Celsius the numerical value of the temperature is $273$ smaller than in kelvins.
 **Conversions:** $\lambda_\text{max} = 2.0\,\mu\text{m} = 2.0 \cdot 10^{-6}\,\text{m}$
 **Substitution:** $T = \dfrac{2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{2.0 \cdot 10^{-6}\,\text{m}} = 1449\,\text{K}$, so $t = (1449 - 273)\,{}^\circ\text{C} \approx 1176\,{}^\circ\text{C}$
-**Answer:** The temperature of the slab is $T \approx 1450\,\text{K}$, that is, $t \approx 1180\,{}^\circ\text{C}$, three significant figures because the peak is on a grid line; the effect of the reading accuracy is estimated in part d.
+**Answer:** The temperature of the surface of the slab is $T \approx 1450\,\text{K}$, that is, $t \approx 1180\,{}^\circ\text{C}$, three significant figures because the peak is on a grid line; the effect of the reading accuracy is estimated in part d.
 **Reasonableness:** Steel to be hot rolled is typically at a temperature of about $1100$–$1250\,{}^\circ\text{C}$, and it glows orange-red, as the result implies. The temperature is clearly lower than the melting point of steel, about $1500\,{}^\circ\text{C}$, as it should be because the slab is solid.
 
 ### b)
@@ -299,9 +300,9 @@ The end face is perpendicular to the side surface, so the normal of the end face
   <foreignObject x="427" y="240.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{cladding } n_2$</div></foreignObject>
   <foreignObject x="477" y="185.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{core } n_1$</div></foreignObject>
   <foreignObject x="60" y="95.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{air}$</div></foreignObject>
-  <foreignObject x="108" y="187.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\theta$</div></foreignObject>
-  <foreignObject x="270" y="151.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\beta$</div></foreignObject>
-  <foreignObject x="366" y="139.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\alpha_\text{r}$</div></foreignObject>
+  <foreignObject x="103" y="183" width="25" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:32px">$\theta$</div></foreignObject>
+  <foreignObject x="282" y="147" width="25" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\beta$</div></foreignObject>
+  <foreignObject x="358" y="139" width="41" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:32px">$\alpha_\text{r}$</div></foreignObject>
 </svg>
 
 **Formula:** $$\begin{aligned} n_1 \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \dfrac{n_2}{n_1} \\ 1.00 \cdot \sin\theta &= n_1 \sin\beta \\ \beta &= 90^\circ - \alpha_\text{r} \\ \sin\theta &= n_1 \sin(90^\circ - \alpha_\text{r}) \\ \theta &= \arcsin\bigl(n_1 \sin(90^\circ - \alpha_\text{r})\bigr) \end{aligned}$$
@@ -332,7 +333,7 @@ However, the emissivity of real steel and of the scale layer on its surface depe
 **Find:** the thickness $d$ of the thinnest anti-reflection film and whether the greenish reflection is a sign of a wrong film
 **Principle:** The waves reflected from the upper and lower surfaces of the film interfere.
 
-When the light arrives perpendicularly, the wave reflected from the lower surface travels an extra distance $2d$ in the film, where the wavelength is $\lambda : n$, so the path difference is $2nd$ measured in wavelengths in air. Both reflections take place against a material with a higher refractive index ($1.00 \to 1.38 \to 1.50$), so each reverses the wave and the reversals cancel each other.
+When the light arrives perpendicularly, the wave reflected from the lower surface travels an extra distance $2d$ in the film, where the wavelength is $\lambda : n$, so the path difference is $2nd$ measured in wavelengths in air. Both reflections take place against a material with a higher refractive index ($1.00 \to 1.38 \to 1.50$), so each reverses the phase of the wave and the reversals cancel each other.
 
 The waves then weaken each other when $2nd = (k + \tfrac{1}{2})\lambda$ and reinforce each other when $2nd = k\lambda$. The thinnest weakening film is obtained with $k = 0$.
 **Formula:** $$\begin{aligned} \Delta s &= 2nd \\ \Delta s &= \tfrac{1}{2}\lambda \\ 2nd &= \tfrac{1}{2}\lambda \\ d &= \dfrac{\lambda}{4n} \end{aligned}$$
@@ -356,7 +357,7 @@ In the visible range it is twice $500\,\text{nm}$, so greenish light of $500\,\t
 - In part c the refractive indices are swapped in the expression for the critical angle, so the value of the sine comes out greater than $1$.
 - In part d it is stated that the pyrometer reads wrongly without comparing the difference with the uncertainty of the measurement.
 - In part d it is said that a radiation weaker than that of a black body shifts the peak, although the peak shifts only if the emissivity depends on the wavelength.
-- In part e it is assumed that only one reflection reverses the wave, as in a soap film, so the thickness comes out twice as large, $\lambda : (2n) \approx 725\,\text{nm}$.
+- In part e it is assumed that only one reflection reverses the phase of the wave, as in a soap film, so the thickness comes out twice as large, $\lambda : (2n) \approx 725\,\text{nm}$.
 - In part e the refractive index is forgotten, so the thickness comes out as $\lambda : 4 = 500\,\text{nm}$.
 
 ## fy7-s5
@@ -494,7 +495,7 @@ $$ and $$
 \end{aligned}
 $$. The uncertainty of the wavelength is therefore about $\pm 3\,\text{nm}$, that is, $\lambda = (589 \pm 3)\,\text{nm}$. The grating spacing also has a small uncertainty, which only adds to this.
 
-*Evaluating the conclusion.* The helium line $587.56\,\text{nm}$ and the sodium lines $588.99\,\text{nm}$ and $589.59\,\text{nm}$ all lie between $586$ and $592\,\text{nm}$. The difference between helium and sodium, about $1.4\,\text{nm}$, is smaller than the uncertainty. In terms of angles the difference is only $20.64^\circ$ against $20.70^\circ$, that is, about $0.05^\circ$, which is below the reading accuracy of the goniometer.
+*Evaluating the conclusion.* The helium line $587.56\,\text{nm}$ and the sodium lines $588.99\,\text{nm}$ and $589.59\,\text{nm}$ all lie between $586$ and $592\,\text{nm}$. The difference between helium and sodium, about $1.4\,\text{nm}$, is smaller than the uncertainty. The maxima are at the angles $20.64^\circ$ and $20.70^\circ$, so the difference is only about $0.05^\circ$, which is below the reading accuracy of the goniometer.
 
 The measurement therefore does not distinguish sodium from helium, and the group's conclusion is not justified by this measurement. The lamp may contain sodium, but that does not follow from this measurement.
 
@@ -502,7 +503,7 @@ The measurement therefore does not distinguish sodium from helium, and the group
 
 In the second order the maxima of helium and sodium are at $44.84^\circ$ and $44.98^\circ$, so the difference is about $0.14^\circ$, almost three times that in the first order, and the uncertainty in the wavelength is about $\pm 1\,\text{nm}$. The second order would make it easier to tell them apart, but on its own it is barely sufficient: the angular difference is only slightly larger than the reading accuracy of $0.1^\circ$, and $\pm 1\,\text{nm}$ is almost as large as the $1.4\,\text{nm}$ separation of the lines.
 
-A grating with more lines, in which the angles are larger, or a more accurate goniometer is therefore also needed. In addition, the angle can be measured on both sides of the central maximum and half of the angle between them used, which removes the error caused by tilting of the grating.
+A more accurate goniometer or a grating with more lines, in which the angles are larger, is therefore also needed (the second order is visible only when there are fewer than about $850$ lines per millimetre). In addition, the angle can be measured on both sides of the central maximum and half of the angle between them used, which reduces the error caused by tilting of the grating.
 
 ### e)
 **Find:** whether either observation is wrong when in a prism violet and in a grating red is deviated the most

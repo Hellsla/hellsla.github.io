@@ -60,7 +60,7 @@
         },
         {
           "text": "Noin puolet, koska etäisyys kasvaa ja kenttä heikkenee vähitellen.",
-          "feedback": "Mallin arvot kumoavat tämän: puolet jännitteestä oli jäljellä jo noin $9\\,\\text{mm}$:n kohdalla, ja $20\\,\\text{mm}$:ssä jäljellä oli vain $19{,}7\\,\\%$. Kenttä heikkenee jyrkästi, kun etäisyys tulee käämin säteen suuruiseksi."
+          "feedback": "Mallin arvot kumoavat tämän: puolet jännitteestä oli jäljellä jo noin $9\\,\\text{mm}$:n kohdalla, ja $20\\,\\text{mm}$:ssä jäljellä oli vain $19{,}7\\,\\%$. Vuo vastaanottimen läpi pienenee jyrkästi jo käämin sädettä pienemmillä etäisyyksillä."
         },
         {
           "text": "Noin viidesosa, koska yhä harvempi kenttäviiva yltää vastaanottimeen.",
@@ -106,6 +106,7 @@
     },
     {
       "id": "ennuste-kattila",
+      "optional": true,
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 3: miksi kattila kuumenee",
@@ -138,6 +139,7 @@
     },
     {
       "id": "ennuste-kuitu",
+      "optional": true,
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 4: valo 100 kilometrin kuidussa",
@@ -172,7 +174,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Langattoman laturin lähetinkäämi ja puhelimen vastaanotinkäämi sivulta leikattuina. Muuta käämien etäisyyttä ja lähetinkäämin kokoa ja seuraa vastaanotinkäämin jännitettä.",
-      "howto": "Säädä käämien välistä etäisyyttä $z$ ja lähetinkäämin sädettä $R_1$. Vastaanotinkäämin säde on aina $20\\,\\text{mm}$. Vihreät viivat ovat lähetinkäämin magneettikentän kenttäviivoja hetkellä, jolloin virta on suurimmillaan. Viivat on piirretty niin, että jokaisen kahden viivan väliin jää yhtä suuri vuo, joten vastaanottimen läpi kulkevien viivojen määrä kertoo vuon suuruuden. Ne viivat, jotka kulkevat vastaanottimen läpi, on piirretty tummemmin. Oikealla kuvaaja näyttää jännitteen huippuarvon $e_0$ etäisyyden funktiona valitulla lähetinkäämillä, ja piste on nykyinen etäisyys. Lukemissa näet vuon huippuarvon $\\Phi_0$ vastaanotinkäämin yhden kierroksen läpi, jännitteen huippuarvon $e_0$ ja sen, kuinka monta prosenttia $e_0$ on saman käämin arvosta $3\\,\\text{mm}$:n etäisyydellä.",
+      "howto": "Säädä käämien välistä etäisyyttä $z$ ja lähetinkäämin sädettä $R_1$. Vastaanotinkäämin säde on aina $20\\,\\text{mm}$. Vihreät viivat ovat lähetinkäämin magneettikentän kenttäviivoja hetkellä, jolloin virta on suurimmillaan. Viivat on piirretty niin, että jokaisen kahden viivan väliin jää yhtä suuri vuo, joten vastaanottimen läpi kulkevien viivojen määrä kertoo vuon suuruuden likimain. Jos yhtään viivaa ei kulje läpi, vuo on pieni mutta ei nolla. Ne viivat, jotka kulkevat vastaanottimen läpi, on piirretty tummemmin. Oikealla kuvaaja näyttää jännitteen huippuarvon $e_0$ etäisyyden funktiona valitulla lähetinkäämillä, ja piste on nykyinen etäisyys. Lukemissa näet vuon huippuarvon $\\Phi_0$ vastaanotinkäämin yhden kierroksen läpi, jännitteen huippuarvon $e_0$ ja sen, kuinka monta prosenttia $e_0$ on saman käämin arvosta $3\\,\\text{mm}$:n etäisyydellä.",
       "model": "Kummassakin käämissä on $10$ kierrosta, ja kierrokset ajatellaan ohuiksi ympyröiksi käämin säteellä. Käämit ovat samalla akselilla, eli vastaanotin on suoraan lähettimen yläpuolella. Lähetinkäämissä kulkee sinimuotoinen vaihtovirta, jonka huippuarvo on $1{,}0\\,\\text{A}$ ja taajuus $140\\,\\text{kHz}$, ja virta pysyy samana kaikilla etäisyyksillä. Vastaanotinkäämiä ei ole kytketty kuormaan, joten siinä ei kulje virtaa, eikä se muuta lähettimen kenttää. Käämien välissä on ilmaa: ferriittilevyjä ja puhelimen metalliosia ei ole mallissa. Kuva on mittakaavassa. Lukemat ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Malli laskee lähetinkäämin magneettikentän ja laskee yhteen sen vuon vastaanotinkäämin yhden kierroksen ympäröimän pinnan läpi. Tulos on vuon huippuarvo $\\Phi_0$, joka riippuu käämien säteistä ja etäisyydestä $z$. Koska virta vaihtelee sinimuotoisesti, myös vuo vaihtelee sinimuotoisesti samalla taajuudella. Vastaanotinkäämin jännitteen huippuarvo on siksi sama kuin generaattorissa:\n\n$$e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$$\n\nmissä $N_2 = 10$ on vastaanotinkäämin kierrosten lukumäärä ja $f = 140\\,\\text{kHz}$. Prosenttiluku on $e_0$ jaettuna saman lähetinkäämin jännitteellä etäisyydellä $3\\,\\text{mm}$."
     },
@@ -230,7 +232,7 @@
             "feedback": "Jaoit väärin päin. Jäljellä oleva osuus on pienempi kuin $100\\,\\%$: jaa $20\\,\\text{mm}$:n jännite $3\\,\\text{mm}$:n jännitteellä."
           }
         ],
-        "solution": "**Annettu:** simulaation lukemat lähetinkäämin säteellä $R_1 = 20\\,\\text{mm}$: $e_0 = 4{,}404\\,\\text{V}$ etäisyydellä $3\\,\\text{mm}$ ja $e_0 = 0{,}8692\\,\\text{V}$ etäisyydellä $20\\,\\text{mm}$\n\n**Kysytty:** jäljellä oleva osuus jännitteestä prosentteina\n\n**Periaate:** Lähetinkäämin virta pysyy samana, joten jännitteiden suhde kertoo, kuinka paljon vuo vastaanottimen läpi on pienentynyt. Jännite on verrannollinen vuohon, koska $e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$ ja $N_2$ ja $f$ pysyvät samoina.\n\n**Kaava:** osuus $= \\dfrac{e_0(20\\,\\text{mm})}{e_0(3\\,\\text{mm})} \\cdot 100\\,\\%$\n\n**Muunnokset:** Ei tarvita: kumpikin jännite on voltteina, ja yksikkö supistuu.\n\n**Sijoitus:** osuus $= \\dfrac{0{,}8692\\,\\text{V}}{4{,}404\\,\\text{V}} \\cdot 100\\,\\% = 19{,}74\\,\\%$\n\n**Vastaus:** noin $19{,}7\\,\\%$ eli noin viidesosa, kolmella merkitsevällä numerolla kuten lukemat.\n\n**Järkevyys:** Kuvassa vastaanottimen läpi kulkee $3\\,\\text{mm}$:n päässä kuusi kenttäviivaa ja $20\\,\\text{mm}$:n päässä vain yksi (keskilinjan kummallakin puolella), mikä sopii noin viidesosaan."
+        "solution": "**Annettu:** simulaation lukemat lähetinkäämin säteellä $R_1 = 20\\,\\text{mm}$: $e_0 = 4{,}404\\,\\text{V}$ etäisyydellä $3\\,\\text{mm}$ ja $e_0 = 0{,}8692\\,\\text{V}$ etäisyydellä $20\\,\\text{mm}$\n\n**Kysytty:** jäljellä oleva osuus jännitteestä prosentteina\n\n**Periaate:** Lähetinkäämin virta pysyy samana, joten jännitteiden suhde kertoo, kuinka paljon vuo vastaanottimen läpi on pienentynyt. Jännite on verrannollinen vuohon, koska $e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$ ja $N_2$ ja $f$ pysyvät samoina.\n\n**Kaava:** osuus $= \\dfrac{e_0(20\\,\\text{mm})}{e_0(3\\,\\text{mm})} \\cdot 100\\,\\%$\n\n**Muunnokset:** Ei tarvita: kumpikin jännite on voltteina, ja yksikkö supistuu.\n\n**Sijoitus:** osuus $= \\dfrac{0{,}8692\\,\\text{V}}{4{,}404\\,\\text{V}} \\cdot 100\\,\\% = 19{,}74\\,\\%$\n\n**Vastaus:** noin $19{,}7\\,\\%$ eli noin viidesosa, kolmella merkitsevällä numerolla kuten lukemat.\n\n**Järkevyys:** Kuvassa keskilinjan kummallakin puolella vastaanottimen läpi kulkee $3\\,\\text{mm}$:n päässä kuusi kenttäviivaa ja $20\\,\\text{mm}$:n päässä vain yksi, mikä sopii noin viidesosaan."
       }
     },
     {
@@ -269,6 +271,7 @@
     },
     {
       "id": "johtopaatos",
+      "core": true,
       "stage": "tutki",
       "type": "explain",
       "title": "Johtopäätös: mikä rajoittaa langatonta latausta",
@@ -318,7 +321,7 @@
             "feedback": "Jaoit erotuksen alustan energialla. Kun kysytään, kuinka paljon enemmän kuin johtolaturi, vertailukohta on johtolaturin energia $14{,}26\\,\\text{Wh}$."
           }
         ],
-        "solution": "**Annettu:** taulukosta johtolaturin energia $E_1 = 14{,}26\\,\\text{Wh}$ ja latausalustan energia $E_2 = 21{,}01\\,\\text{Wh}$, kun puhelin oli kohdallaan\n\n**Kysytty:** kuinka monta prosenttia enemmän energiaa alusta otti kuin johtolaturi\n\n**Periaate:** Akkuun varastoitui kummassakin latauksessa sama energia, joten ylimääräinen energia muuttui laturin ja puhelimen käämien ja elektroniikan sisäenergiaksi. Lisäys verrataan johtolaturin energiaan, koska kysytään, kuinka paljon enemmän kuin johtolaturi.\n\n**Kaava:** lisäys $= \\dfrac{E_2 - E_1}{E_1} \\cdot 100\\,\\%$\n\n**Muunnokset:** Ei tarvita: energiat ovat samassa yksikössä, ja yksikkö supistuu.\n\n**Sijoitus:** lisäys $$\\begin{aligned} &= \\dfrac{21{,}01\\,\\text{Wh} - 14{,}26\\,\\text{Wh}}{14{,}26\\,\\text{Wh}} \\cdot 100\\,\\% \\\\ &= \\dfrac{6{,}75\\,\\text{Wh}}{14{,}26\\,\\text{Wh}} \\cdot 100\\,\\% \\\\ &= 47{,}34\\,\\% \\end{aligned}$$\n\n**Vastaus:** noin $47{,}3\\,\\%$ enemmän, kolmella merkitsevällä numerolla kuten erotus $6{,}75\\,\\text{Wh}$.\n\n**Järkevyys:** $21\\,\\text{Wh}$ on noin puolitoista kertaa $14\\,\\text{Wh}$, joten lisäyksen on oltava lähes $50\\,\\%$. Kun käämit olivat sivussa, lataus vei $25{,}62\\,\\text{Wh}$ eli lähes $80\\,\\%$ enemmän, mikä sopii siihen, että vastaanottimen läpi kulki silloin vähemmän vuota."
+        "solution": "**Annettu:** taulukosta johtolaturin energia $E_1 = 14{,}26\\,\\text{Wh}$ ja latausalustan energia $E_2 = 21{,}01\\,\\text{Wh}$, kun puhelin oli kohdallaan\n\n**Kysytty:** kuinka monta prosenttia enemmän energiaa alusta otti kuin johtolaturi\n\n**Periaate:** Akkuun varastoitui kummassakin latauksessa sama energia, joten ylimääräinen energia muuttui laturin ja puhelimen käämien ja elektroniikan sisäenergiaksi. Lisäystä verrataan johtolaturin energiaan, koska kysytään, kuinka paljon enemmän kuin johtolaturi.\n\n**Kaava:** lisäys $= \\dfrac{E_2 - E_1}{E_1} \\cdot 100\\,\\%$\n\n**Muunnokset:** Ei tarvita: energiat ovat samassa yksikössä, ja yksikkö supistuu.\n\n**Sijoitus:** lisäys $$\\begin{aligned} &= \\dfrac{21{,}01\\,\\text{Wh} - 14{,}26\\,\\text{Wh}}{14{,}26\\,\\text{Wh}} \\cdot 100\\,\\% \\\\ &= \\dfrac{6{,}75\\,\\text{Wh}}{14{,}26\\,\\text{Wh}} \\cdot 100\\,\\% \\\\ &= 47{,}34\\,\\% \\end{aligned}$$\n\n**Vastaus:** noin $47{,}3\\,\\%$ enemmän, kolmella merkitsevällä numerolla kuten erotus $6{,}75\\,\\text{Wh}$.\n\n**Järkevyys:** $21\\,\\text{Wh}$ on noin puolitoista kertaa $14\\,\\text{Wh}$, joten lisäyksen on oltava lähes $50\\,\\%$. Kun käämit olivat sivussa, lataus vei $25{,}62\\,\\text{Wh}$ eli lähes $80\\,\\%$ enemmän, mikä sopii siihen, että vastaanottimen läpi kulki silloin vähemmän vuota."
       }
     },
     {

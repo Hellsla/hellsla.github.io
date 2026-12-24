@@ -4,7 +4,7 @@
  "variantit": {
   "jannite": {
    "tilanne": {
-    "kisko": "A rod ${{l}}\\,\\text{cm}$ long moves on rails at ${{v}}\\,\\text{m/s}$ perpendicular to a magnetic field of ${{B}}\\,\\text{T}$."
+    "kisko": "The rails are ${{l}}\\,\\text{cm}$ apart. A rod perpendicular to them slides along the rails at ${{v}}\\,\\text{m/s}$ in a magnetic field of ${{B}}\\,\\text{T}$. The field is perpendicular to the rod and to its motion."
    },
    "kysymys": "How large is the voltage induced between the ends of the rod?",
    "ratkaisu": [
@@ -12,9 +12,9 @@
     "**Principle.** A voltage is induced between the ends of a rod moving in a field, because the magnetic force moves the charges in the rod.",
     "**Formula.** $e=vBl$",
     "**Conversions.** The length is in centimetres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
-    "**Substitution.** $e={{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot{{l}}\\cdot0.01\\,\\text{m}$",
+    "**Substitution.** $e={{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot{ {{l}}\\cdot0.01\\,\\text{m} }$",
     "**Answer.** $e={{a}}\\,\\text{V}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** The voltage is small, but it grows in direct proportion to the speed."
+    "**Reasonableness.** The units agree: $\\text{m/s}\\cdot\\text{T}\\cdot\\text{m}=\\text{V}$. Doubling the speed doubles the voltage."
    ],
    "kuva_alt": "A conducting rod moves to the right on two rails in a magnetic field pointing into the picture. A voltmeter is connected between the rails, and the segment l on the right marks their separation. On an electron in the rod the magnetic force points downwards and the electric force upwards. In the rod the electric field points from top to bottom; the upper end is positive and the lower end negative."
   },

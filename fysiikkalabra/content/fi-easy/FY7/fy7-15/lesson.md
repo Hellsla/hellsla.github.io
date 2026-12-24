@@ -160,7 +160,7 @@ Kun läpäisysuunnat ovat kohtisuorassa toisiaan vastaan, polarisaattorit ovat r
   <foreignObject x="414" y="265.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\theta = 90^\circ$</div></foreignObject>
 </svg>
 
-Kuvassa keskimmäinen kalvo on vinossa. Jokaisen kalvon jälkeen sähkökenttä värähtelee kalvon läpäisysuunnassa.
+Seuraavassa kuvassa on kolme kalvoa. Keskimmäinen kalvo on vinossa. Jokaisen kalvon jälkeen sähkökenttä värähtelee kalvon läpäisysuunnassa.
 
 <svg data-fig="polarisaattorit" viewBox="0 0 600 756" role="img" aria-label="Valo katsottuna etenemissuuntaan. Kalvot ovat ihanteellisia. Polarisoituneen valon sähkökentän vektorit on piirretty mittakaavassa. Polarisoimattoman valon intensiteetti on I0. Sen sähkökenttä värähtelee kaikkiin kohtisuoriin suuntiin. Ensimmäisen kalvon (0 astetta, pystysuora) jälkeen kenttä värähtelee pystysuoraan ja intensiteetti on puolet I0:sta. Toinen kalvo on vinossa. Sen jälkeen kenttä on kalvon suuntainen ja lyhyempi. Kolmannen kalvon (vaakasuora) jälkeen kenttä on vaakasuora ja vielä lyhyempi, mutta valoa pääsee yhä läpi. Ilman keskimmäistä kalvoa mitään ei pääsisi läpi." style="max-width:100%;font-size:24px">
   <foreignObject x="115" y="3.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{kalvo}$</div></foreignObject>
@@ -203,10 +203,10 @@ Kuvassa keskimmäinen kalvo on vinossa. Jokaisen kalvon jälkeen sähkökenttä 
   <line x1="232" y1="270" x2="325" y2="270" stroke="#6b7480" stroke-width="4" stroke-linecap="butt"/>
   <path d="M340,270 L324,277 L324,263 Z" fill="#6b7480" stroke-linejoin="round"/>
   <circle cx="430" cy="270" r="68" fill="#ffffff" stroke="#c9c2b2" stroke-width="2"/>
-  <line x1="430" y1="270" x2="430" y2="226" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
-  <path d="M430,214 L436,227 L424,227 Z" fill="#1971c2" stroke-linejoin="round"/>
-  <line x1="430" y1="270" x2="430" y2="314" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
-  <path d="M430,326 L424,313 L436,313 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="430" y1="270" x2="430" y2="226" stroke="#8a5f22" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M430,214 L436,227 L424,227 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="430" y1="270" x2="430" y2="314" stroke="#8a5f22" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M430,326 L424,313 L436,313 Z" fill="#8a5f22" stroke-linejoin="round"/>
   <foreignObject x="527.5" y="255.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\tfrac{1}{2} I_0$</div></foreignObject>
   <line x1="430" y1="340" x2="430" y2="353" stroke="#6b7480" stroke-width="4" stroke-linecap="butt"/>
   <path d="M430,368 L423,352 L437,352 Z" fill="#6b7480" stroke-linejoin="round"/>
@@ -227,11 +227,11 @@ Kuvassa keskimmäinen kalvo on vinossa. Jokaisen kalvon jälkeen sähkökenttä 
   <path d="M340,440 L324,447 L324,433 Z" fill="#6b7480" stroke-linejoin="round"/>
   <circle cx="430" cy="440" r="68" fill="#ffffff" stroke="#c9c2b2" stroke-width="2"/>
   <line x1="430" y1="440" x2="430" y2="384" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="6 4"/>
-  <line x1="430" y1="384" x2="454" y2="398" stroke="#7048e8" stroke-width="2" stroke-linecap="butt" stroke-dasharray="3 4"/>
-  <line x1="430" y1="440" x2="448" y2="408.5" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
-  <path d="M454,398 L453,412 L442.5,406.5 Z" fill="#1971c2" stroke-linejoin="round"/>
-  <line x1="430" y1="440" x2="412" y2="471.5" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
-  <path d="M406,482 L407,468 L417.5,473.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="430" y1="384" x2="454" y2="398" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="3 4"/>
+  <line x1="430" y1="440" x2="448" y2="408.5" stroke="#8a5f22" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M454,398 L453,412 L442.5,406.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="430" y1="440" x2="412" y2="471.5" stroke="#8a5f22" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M406,482 L407,468 L417.5,473.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
   <foreignObject x="533.5" y="425.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$I_2$</div></foreignObject>
   <line x1="430" y1="510" x2="430" y2="523" stroke="#6b7480" stroke-width="4" stroke-linecap="butt"/>
   <path d="M430,538 L423,522 L437,522 Z" fill="#6b7480" stroke-linejoin="round"/>
@@ -252,11 +252,11 @@ Kuvassa keskimmäinen kalvo on vinossa. Jokaisen kalvon jälkeen sähkökenttä 
   <path d="M340,610 L324,617 L324,603 Z" fill="#6b7480" stroke-linejoin="round"/>
   <circle cx="430" cy="610" r="68" fill="#ffffff" stroke="#c9c2b2" stroke-width="2"/>
   <line x1="430" y1="610" x2="454" y2="568" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="6 4"/>
-  <line x1="454" y1="568" x2="454" y2="610" stroke="#7048e8" stroke-width="2" stroke-linecap="butt" stroke-dasharray="3 4"/>
-  <line x1="430" y1="610" x2="442" y2="610" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
-  <path d="M454,610 L441,616 L441,604 Z" fill="#1971c2" stroke-linejoin="round"/>
-  <line x1="430" y1="610" x2="418" y2="610" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
-  <path d="M406,610 L419,604 L419,616 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="454" y1="568" x2="454" y2="610" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="3 4"/>
+  <line x1="430" y1="610" x2="442" y2="610" stroke="#8a5f22" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M454,610 L441,616 L441,604 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="430" y1="610" x2="418" y2="610" stroke="#8a5f22" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M406,610 L419,604 L419,616 Z" fill="#8a5f22" stroke-linejoin="round"/>
   <foreignObject x="533.5" y="595.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$I_3$</div></foreignObject>
   <foreignObject x="84" y="685.5" width="432" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{katkoviiva: kentän suunta ennen kalvoa}$</div></foreignObject>
   <foreignObject x="240" y="721.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$I_3 < I_2 < \tfrac{1}{2} I_0$</div></foreignObject>
@@ -322,7 +322,7 @@ missä $I_0$ on analysaattoriin tulevan polarisoituneen valon intensiteetti ($\t
 
 Laki koskee ihanteellista polarisaattoria ja polarisoitunutta valoa. Polarisoimaton valo puolittuu ensimmäisessä polarisaattorissa. Malusin laki koskee vasta sen jälkeisiä polarisaattoreita. Kun $\theta = 0^\circ$, kaikki valo pääsee läpi. Kun $\theta = 90^\circ$, mitään ei pääse läpi.
 
-Kuvaajasta näkyy, että intensiteetti pienenee aluksi hitaasti ja vasta sitten nopeammin. Kulmalla $30^\circ$ läpi pääsee vielä $75\,\%$, kulmalla $45^\circ$ pääsee $50\,\%$ ja kulmalla $60^\circ$ pääsee $25\,\%$.
+Kuvaajasta näkyy, että intensiteetti pienenee aluksi hitaasti, sitten nopeammin ja lopussa taas hitaammin. Kulmalla $30^\circ$ läpi pääsee vielä $75\,\%$, kulmalla $45^\circ$ pääsee $50\,\%$ ja kulmalla $60^\circ$ pääsee $25\,\%$.
 
 <svg data-fig="graph" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja mittakaavassa. Se näyttää, kuinka suuri osuus I per I0 polarisoituneen valon intensiteetistä pääsee polarisaattorin läpi. Osuus on piirretty kulman theeta funktiona nollasta 180 asteeseen. Käyrä cos toiseen theeta alkaa arvosta 1 ja laskee ensin loivasti. Se on 45 asteessa 0,50 ja 90 asteessa nolla. Sitten se nousee symmetrisesti takaisin arvoon 1 kulmassa 180 astetta. Merkityt pisteet: 30 astetta 0,75; 45 astetta 0,50; 60 astetta 0,25." style="max-width:100%;font-size:24px">
   <line x1="160.5" y1="290" x2="160.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

@@ -449,7 +449,7 @@ def opt_kierto_step():
 
 
 # --- teoriakuvat (docs/audits/2026-12-23-teoriakuvat/FY7) ---
-PROJ = "#7048e8"         # the projection of the field onto the next axis
+PROJ = MUTED             # the projection of the field onto the next axis
 
 
 def polarisaattorit(ratkaisu=False):
@@ -503,7 +503,7 @@ def polarisaattorit(ratkaisu=False):
             new = (430 + math.sin(a) * amp, y - math.cos(a) * amp)
             f.line(430, y, tip[0], tip[1], MUTED, 2.5, "6 4")
             f.line(tip[0], tip[1], new[0], new[1], PROJ, 2, "3 4")
-        dbl(430, y, ang, amp, COLD, 5)
+        dbl(430, y, ang, amp, EF, 5)
         f.tex(550, y, lab, "middle")
     f.tex(300, 700, r"\text{katkoviiva: kentän suunta ennen kalvoa}", "middle", MUTED)
     if not ratkaisu:
