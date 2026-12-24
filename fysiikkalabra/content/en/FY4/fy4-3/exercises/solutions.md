@@ -112,7 +112,7 @@ a 0
 **Conversions:** The forces are in newtons, so no conversions are needed.
 **Substitution:** $F = 8.0\,\text{N} + 5.0\,\text{N} = 13\,\text{N}$
 **Answer:** $13.0\,\text{N}$ downwards. The sum is to the nearest tenth of a newton like the weights $8.0\,\text{N}$ and $5.0\,\text{N}$, so it has three significant figures.
-**Reasonableness:** The table supports both books, so it must support their combined weight. The upper book does not touch the table, however: its weight is transmitted to the table through the lower book as a chain of force pairs.
+**Reasonableness:** The table supports both books, so it must support their combined weight. The upper book does not touch the table, however: a force equal to its weight reaches the table through the lower book as a chain of force pairs.
 
 ## fy4-3-L2-02
 **Given:** force of the swimmer on the water $F_{\text{SW}} = 65\,\text{N}$ backwards, weight of the swimmer $720\,\text{N}$ and an equally large buoyancy of the water, the swimmer swims straight in the horizontal direction at constant velocity
@@ -204,7 +204,7 @@ a 0
 **Conversions:** The forces are in newtons, so no conversions are needed.
 **Substitution:** $N = 2\cdot 0.30\,\text{N} = 0.60\,\text{N}$
 **Answer:** $0.60\,\text{N}$, two significant figures like the weight $0.30\,\text{N}$.
-**Reasonableness:** The table carries the weight of both magnets, just as if the upper magnet were resting on the lower one. A floating magnet is not weightless: its weight is transmitted to the table through a magnetic pair of forces.
+**Reasonableness:** The table carries the weight of both magnets, just as if the upper magnet were resting on the lower one. A floating magnet is not weightless: a force equal to its weight acts on the table through a magnetic pair of forces.
 
 ## fy4-3-L3-03
 **Given:** weight of the apple $G_\text{a} = 1.5\,\text{N}$, weight of the lower scale $G_\text{s} = 0.40\,\text{N}$, everything is at rest
@@ -241,7 +241,7 @@ A forward-pushing force is not needed and there is none: the force of the hit en
 
 The weight of the book is not the reaction force, because it acts on the same object as the normal force; they are equally large because the book is at rest (first law).
 
-The pull of the Earth on the book is the weight of the book and belongs to the interaction between the Earth and the book. The weight of the table on the floor belongs to the interaction between the table and the floor.
+The pull of the Earth on the book is the weight of the book and belongs to the interaction between the Earth and the book. The force of the table on the floor belongs to the interaction between the table and the floor. The weight of the table is the force of the Earth on the table.
 
 ## fy4-3-L1-08
 **Given:** force of the child on the rope $F = 38\,\text{N}$, the sled moves at constant velocity, the weight of the rope is ignored

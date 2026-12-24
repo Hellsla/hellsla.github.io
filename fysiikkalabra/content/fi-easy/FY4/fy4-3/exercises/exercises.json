@@ -90,8 +90,8 @@
           "feedback": "Maan vetovoima kirjaan on kirjan paino. Se kuuluu Maan ja kirjan väliseen vuorovaikutukseen. Tukivoiman aiheuttaja on pöytä, joten sen vastavoima kuuluu pöydän ja kirjan vuorovaikutukseen."
         },
         {
-          "text": "Pöydän paino lattiaan, koska pöytä tukee kirjaa ja lattia pöytää",
-          "feedback": "Pöydän paino vaikuttaa pöytään, ja lattia tukee pöytää. Tämä on kuitenkin toinen vuorovaikutus. Tukivoiman vastavoima on voima, jonka tukivoiman aiheuttaja saa kirjalta."
+          "text": "Pöydän voima lattiaan, koska pöytä tukee kirjaa ja lattia pöytää",
+          "feedback": "Pöytä painaa lattiaa, ja lattia tukee pöytää. Tämä on kuitenkin toinen vuorovaikutus. Tukivoiman vastavoima on voima, jonka tukivoiman aiheuttaja saa kirjalta."
         },
         {
           "text": "Kirjan voima pöytään, koska tukivoima on kirjan ja pöydän välinen vuorovaikutus",

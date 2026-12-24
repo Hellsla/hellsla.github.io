@@ -102,7 +102,7 @@ a 0
 **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $F = 8{,}0\,\text{N} + 5{,}0\,\text{N} = 13\,\text{N}$
 **Vastaus:** $13{,}0\,\text{N}$ alaspäin. Summa on kymmenesosanewtonin tarkkuudella kuten painot $8{,}0\,\text{N}$ ja $5{,}0\,\text{N}$, joten siinä on kolme merkitsevää numeroa.
-**Järkevyys:** Pöytä kannattelee molempia kirjoja, joten sen on tuettava niiden yhteistä painoa. Ylempi kirja ei kuitenkaan koske pöytää. Sen paino välittyy pöytään alemman kirjan kautta voimaparien ketjuna.
+**Järkevyys:** Pöytä kannattelee molempia kirjoja, joten sen on tuettava niiden yhteistä painoa. Ylempi kirja ei kuitenkaan koske pöytää. Pöytään kohdistuu sen painon suuruinen voima alemman kirjan kautta voimaparien ketjuna.
 
 ## fy4-3-L2-02
 **Annettu:** uimarin voima veteen $F_{\text{UV}} = 65\,\text{N}$ taaksepäin, uimarin paino $720\,\text{N}$ ja veden noste yhtä suuri, uimari ui suoraan vaakasuunnassa tasaisella nopeudella
@@ -190,7 +190,7 @@ a 0
 **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $N = 2\cdot 0{,}30\,\text{N} = 0{,}60\,\text{N}$
 **Vastaus:** $0{,}60\,\text{N}$, kaksi merkitsevää numeroa kuten painossa $0{,}30\,\text{N}$.
-**Järkevyys:** Pöytä kantaa molempien magneettien painon, aivan kuin ylempi magneetti lepäisi alemman päällä. Leijuva magneetti ei ole painoton. Sen paino siirtyy pöytään magneettisen voimaparin kautta.
+**Järkevyys:** Pöytä kantaa molempien magneettien painon, aivan kuin ylempi magneetti lepäisi alemman päällä. Leijuva magneetti ei ole painoton. Pöytään kohdistuu sen painon suuruinen voima magneettisen voimaparin kautta.
 
 ## fy4-3-L3-03
 **Annettu:** omenan paino $G_\text{o} = 1{,}5\,\text{N}$, alemman vaa'an paino $G_\text{v} = 0{,}40\,\text{N}$, kaikki on paikallaan
@@ -219,7 +219,7 @@ a 0
 ## fy4-3-L1-07
 **Kysytty:** mikä voima on pöydän kirjaan kohdistaman tukivoiman vastavoima.
 **Periaate:** Newtonin kolmannen lain mukaan vuorovaikutuksessa kumpikin osapuoli vaikuttaa toiseen. Voimat ovat yhtä suuret ja vastakkaissuuntaiset. Vastavoima vaikuttaa siis eri kappaleeseen kuin alkuperäinen voima, ja se on samaa lajia.
-**Mallivastaus:** Tukivoima on pöydän voima kirjaan. Sen vastavoima on siis kirjan voima pöytään: kirja painaa pöytää alaspäin. Kirjan paino ei ole vastavoima, koska se vaikuttaa samaan kappaleeseen kuin tukivoima. Ne ovat yhtä suuret, koska kirja on levossa (ensimmäinen laki). Maan vetovoima kirjaan on kirjan paino, ja se kuuluu Maan ja kirjan vuorovaikutukseen. Pöydän paino lattiaan kuuluu pöydän ja lattian vuorovaikutukseen.
+**Mallivastaus:** Tukivoima on pöydän voima kirjaan. Sen vastavoima on siis kirjan voima pöytään: kirja painaa pöytää alaspäin. Kirjan paino ei ole vastavoima, koska se vaikuttaa samaan kappaleeseen kuin tukivoima. Ne ovat yhtä suuret, koska kirja on levossa (ensimmäinen laki). Maan vetovoima kirjaan on kirjan paino, ja se kuuluu Maan ja kirjan vuorovaikutukseen. Pöydän voima lattiaan kuuluu pöydän ja lattian vuorovaikutukseen. Pöydän paino on Maan voima pöytään.
 
 ## fy4-3-L1-08
 **Annettu:** lapsen voima köyteen $F = 38\,\text{N}$, kelkka liikkuu tasaisella nopeudella, köyden paino jätetään huomiotta
