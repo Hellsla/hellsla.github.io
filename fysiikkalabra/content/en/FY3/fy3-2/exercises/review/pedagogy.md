@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 706515f660c9d608
+CONTENT-HASH: b12bb1cb5e435c43
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: trapezium wording in the graph-area solution is clearer and correct (width times mean of end forces).
+- Delta: the added clause states the no-losses condition first and then applies conservation of energy to equate spring work and lifting work mgh.
+- Condition and law are now in the right order; symbols, numbers and answers unchanged.
+- Judged from the packet diff; captures not opened.

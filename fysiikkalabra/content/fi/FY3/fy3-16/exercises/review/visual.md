@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 356d639fdb5aeebf
+CONTENT-HASH: b8d3f924cc24eb90
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: open-exercises-1280-7 and -8 (task 16-9 solution): the Principle without the removed clause reads cleanly and the layout is intact.
+- Delta: the reworded opening in 4 solution Principle paragraph(s).
+- Own element captures from the current preview page: each changed paragraph at 390 px, and its surrounding block at 1280 px.
+- Natural wording, terms and maths render correctly; no clipping.
 - Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

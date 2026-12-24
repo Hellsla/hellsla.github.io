@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 893a04ac9158b6b2
+CONTENT-HASH: 3b047ba552b99abf
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] fy5-2 stage-exercises-390 (task 2-13 table) — the table caption wraps about one word per line in the narrow table — shared table component: let the caption use the card width.
-- [Minor] bench and chair solutions, "Formula" step: the hand-made row break stays on the laptop too, and in the chair chain (`gathered`) the "=" alignment is lost and "+ m x" stands centred alone — keep `aligned` with an aligned continuation row, or wrap on phones only in the shared layout. May wait: correct and readable.
+- none
 
 ## Checked
-- Delta (c8e480ef46), own captures of the current preview page, solutions open: the bench and chair formula chains and the neighbouring formula blocks at 360, 390, 1280 px (montages viewed).
-- Measured: no sideways scroll in these blocks, no page overflow or KaTeX errors.
+- Delta: tikkaat-voimat (L3-04), Finnish, standalone captures at 360 and 1280 px: G_t label now outside the ladder with a leader to its arrow, subscript uncrossed; other labels, s dimension and axes clear.
+- Contact sheet 7 of fresh screenshots (opened level 3 solutions, 1280 px): figure after Periaate, task a) wording and answer line render cleanly.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

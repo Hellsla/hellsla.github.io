@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: f8c242a147aeb278
+CONTENT-HASH: 1257d8e7e7abeaed
 
 ## Blocking
 (none)
 
 ## Polish
-- exercises/solutions.md:143 (L2-01) — "kolme merkitsevää numeroa kuten ajassa 365 d": a time span the task sets is exact by the guardrail, so it is not strictly the limiting datum. 1.51 kg is right to three figures; "three figures are enough" would be a better reason.
-- lessons/FY8/fy8-11/answers.py — two stale comments: L3-01 "4,53 kg -> 4,5 kg" (the answer is now 4,53) and L3-02 "8,95e37" (the value is 8,94e37).
+- exercises/solutions.md:143 (L2-01) — "kolme merkitsevää numeroa kuten ajassa 365 d" (carried over, not in this diff): a time span the task sets is exact by the guardrail, so it is not the limiting datum — say that three figures are enough. The value 1.51 kg is right.
 
 ## Checked
-- Read the whole delta packet (diff, exercise brief, guardrails), answers.py from line 22 (L2-03) on, and the changed tasks and L3-06 solution in the current files; unchanged tasks were not re-read, they were read for the previous report.
-- Previous blocking items, all fixed: L2-08 feedback and solution now say separate nucleons; L1-08 rounding refers to 200 MeV; L2-01 is 1.51 kg and L3-01 4.53 kg in both the solution and exercises.json.
-- Searched the set for the old wordings and the old values 1.5 kg and 4.5 kg: none left.
-- Recomputed with own formulas: L2-01 1.5087 kg, L3-01 4.5257 kg, L1-08 3.204e-11 J, L3-02 8.944e37 1/s, L3-03 2.402e5 a, L3-06 49.83 h.
-- Mistake values: 9000 = 1000·0.90·10, 387.4 = 1000·0.90^9, 1.746e-5 kg = time left in days, 241 = ten halvings in thousands of years; each feedback fits.
-- answers.py run: every stored numeric answer agrees within its tolerance; the numeric answers are the same in the three languages.
-- L3-06 new setting (laboratory sample, 5 h half-life) is realistic and agrees with its solution.
-- L2-09 figure description now gives readings at A = 60, 100, 150, 200 and 240 (Finnish generator read; figure not re-rendered).
+- Read every hunk of the Finnish diff, the brief, the guardrails and the figure code in the packet, and in the current files the L3-05 and L3-06 tasks and solutions. Unchanged tasks were not re-read.
+- L3-06 text: "one radionuclide" is now its own sentence; the condition for a single half-life is kept, and the data, question and answer are unchanged.
+- L2-02 formula line: comma only.
+- L3-04 and L3-06: the removed "L3-03" pointers leave the claim standing alone; recomputed 24 100 a · log2(1000) = 240 175 a, about 240 000 a.
+- L3-05 "Given": "another reactor" replaces the pointer to L3-01; the listed data are the task's own, so nothing is lost. A search found no other task-id pointer left in the set.
+- Recomputed with own formulas: L3-01 4.526 kg, L3-02 8.944e37 1/s, L3-04 30.3 a and 249.7 a (own least-squares fit), L3-05 1536 MW, 1029 MW, 543.0 kg and 1.54e6 t, L3-06 49.83 h and 45 kBq at 20 h.
+- answers.py: only two comments changed; both now match the computed values (the previous report's polish item is fixed).
+- answers.py run: every stored numeric answer agrees within its tolerance; numeric answers are the same in the three languages.
+- Figures not re-rendered: no figure is in the diff.
 - Hash the same at start and end.

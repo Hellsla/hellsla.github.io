@@ -4,7 +4,7 @@
     "a": "$\\Phi = BA = 0{,}50\\,\\text{T} \\cdot (0{,}20\\,\\text{m})^2 = 0{,}020\\,\\text{Wb} = 20\\,\\text{mWb}$."
   },
   {
-    "q": "Käämin läpi kulkeva magneettivuo kasvaa, kääntyy tasaisesti kaartuen huippuunsa hetkellä $t_1$ ja alkaa sitten pienentyä. Kuinka suuri induktiojännite käämissä on hetkellä $t_1$?",
+    "q": "Käämin läpi kulkeva magneettivuo kasvaa, saavuttaa pyöreän huipun hetkellä $t_1$ ja alkaa sitten pienentyä. Kuinka suuri induktiojännite käämissä on hetkellä $t_1$?",
     "a": "Nolla. Huipun kohdalla vuon kuvaajan $(t, \\Phi)$ tangentin kulmakerroin on nolla, joten vuon muutosnopeus sillä hetkellä ja siksi myös jännite ovat nolla. Suuri vuo ei tarkoita suurta jännitettä."
   }
 ]

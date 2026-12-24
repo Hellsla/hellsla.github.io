@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d92dad30b529c5ec
+CONTENT-HASH: e00d58fd02f332d8
 
 ## Blocking
 None.
@@ -8,6 +8,6 @@ None.
 None.
 
 ## Checked
-- Delta review only (diff origin/main..4d202cbb, and the text around it); the rest of the unit was not judged again.
-- NIF cell: the target gave 3.15 MJ for 2.05 MJ of laser light, so the new wording is right.
-- Tritium from fission reactors today, bred from lithium in a power plant: right, and the same in the table and the sorting feedback.
+Delta review of commit 17749dc609, not a full review: only the changed places and the paragraph, question or figure around them were judged.
+
+- "Tritium comes mainly from fission reactors today": right, and more exact than before. It does not contradict breeding from lithium in a power plant in the same cell.

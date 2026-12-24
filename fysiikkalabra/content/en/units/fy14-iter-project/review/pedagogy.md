@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b1c6c1560a62a2d3
+CONTENT-HASH: 938f3bf1ad6198af
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta review (git diff origin/main HEAD of this unit and the shared fy14 assets it uses); judged from the source and diff, no page captures.
-- Only change is in the shared timeline.json (H-mode and WEST cards). The unit's small timeline lists eight ITER event ids and shows neither, so nothing on the page changes.
+Delta review of commit 17749dc609, not a full review. The only change is in the shared timeline.json (Bethe card date removed; PLT card says "metal limiter"). A text search of the unit finds no reference to either card, the removed day or aluminium; nothing the student does there changes.

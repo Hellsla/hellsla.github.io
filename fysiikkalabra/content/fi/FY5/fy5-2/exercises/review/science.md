@@ -1,22 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 893a04ac9158b6b2
+CONTENT-HASH: 3b047ba552b99abf
 
 ## Blocking
 None.
 
 ## Polish
-- `solutions.md:218` (L3-04) — friction is `f` here, but the course's symbol for it is F_μ — use one symbol.
-- `answers.py:49` — the comment rounds 4.575 m to 4.6 m, but the solution rightly rounds this upper limit down to 4.5 m — correct the comment.
-- `exercises.json` (L3-05) — the 4 % band 50.9–55.1° just accepts 55°, the plain midpoint of the table interval, although the task asks for interpolation (52.97°) — 3 % would reject it.
+- exercises/solutions.md (L3-04) — friction is f in the text and the figure, the course's symbol is F_μ — use one symbol.
+- answers.py (L3-04) — the comment rounds 4,575 m to 4,6 m, the solution rightly rounds the upper limit down to 4,5 m — correct the comment.
+- exercises.json (L3-05) — the 4 % band just accepts 55°, the plain midpoint of the interval, although interpolation (52,97°) is asked — 3 % would reject it.
 
 ## Checked
-- Read: the whole exercise packet (exercises.json, solutions.md, answers.py, brief, guardrails). lesson.md, inquiry.json and the simulation were not opened; three figure captures I opened by number (10–12) may belong to the lesson and were not used.
-- Looked at: the task figures (crowbar, plank, shelf, paint can, sign) and most solution pages of all three levels.
-- All 19 numeric answers recalculated by script with my own formulas; all agree.
-- Accepted bands: no listed mistake is inside any of them.
-- L2-05: least-squares slope −202.4 N/m gives 61.9 kg. L2-07: 108.5, 111.3, 109.6 and 111.4 g, mean 110.2 g.
-- L2-08: the wrong row is row 2 (the can's arm is 3.0 m, not 1.0 m); the right values are 180 N and 20 N.
-- L3-01, L3-03 and L3-05: the tipping condition is a support force falling to zero; stated and used correctly.
-- L3-04: smooth wall, friction limit μ₀N and moments about the foot; the second check about the top balances.
-- Figures: forces in the crowbar figure and the distances in the plank and paint-can figures match the texts; the shelf's centre of mass is above edge P.
-- Scope: moment equilibrium and centre of mass only.
+- The earlier Blocking item (L3-04 a) is fixed: the task now has the person above the midpoint, at the distance s from the foot, as the model diagram draws it; the text alternative puts the ladder's weight at the middle and the person's weight above it.
+- All numeric answers recomputed in one script with my own formulas: all agree with the keys, answers.py and the solutions.
+- Ladder diagram (code and a render without typeset labels): five forces; N up, f towards the wall, N_s away from the wall, both weights down at different points; no wall friction, as the task says.
+- Its arrows balance at s = 3,5 m: f = N_s, below the limit 341 N; N equals the sum of the weights.
+- L3-04 equations match the diagram's axes and names; s = 4,575 m; the band takes 4,5 and 4,6.
+- L2-05: least-squares slope −202,4 N/m gives 61,9 kg. L2-07 mean 110,2 g.
+- L2-08: row 2 is the only wrong one; right values 180 N and 20 N.
+- L1-06: a force couple, sum of forces zero, moments in the same direction: exactly one correct option.
+- Task figures (crowbar, plank, shelf, can, sign): the distances and angles in the code and text alternatives match the tasks; no answer given away.
+- Hash the same at the start and the end.

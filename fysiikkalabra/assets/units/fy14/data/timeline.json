@@ -693,7 +693,7 @@
     {
       "id": "bethe-1938",
       "year": 1938,
-      "date": "1938-03-17",
+      "date": null,
       "era": "modern-physics",
       "theme": "science",
       "title": "Bethe explains the Sun's energy",
@@ -1538,7 +1538,7 @@
       "era": "tokamak-race",
       "theme": "device",
       "title": "PLT begins operation",
-      "text": "The Princeton Large Torus was declared operational. To heat its plasma beyond what the current alone could do, the team added neutral beam injection: beams of fast neutral atoms shot into the plasma. Early tests heated poorly because metal impurities radiated the energy away, so the team replaced the aluminium limiter with graphite.",
+      "text": "The Princeton Large Torus was declared operational. To heat its plasma beyond what the current alone could do, the team added neutral beam injection: beams of fast neutral atoms shot into the plasma. Early tests heated poorly because metal impurities radiated the energy away, so the team replaced the metal limiter with graphite.",
       "people": [
         "Edwin Kintner"
       ],

@@ -1,0 +1,466 @@
+{
+ "title": "Kirchhoffin lait ja potentiaali virtapiirissä",
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · luku 5",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Virtalaki**: haarautumispiste",
+    "**Potentiaali** $V$",
+    "**Jännitelaki**: silmukka"
+   ],
+   "notes": "Paljasta virrat yksi kerrallaan. Kysy, mitä pääjohtimen virralle tapahtuu haarautumispisteessä."
+  },
+  {
+   "type": "tilanne",
+   "id": "miksi",
+   "title": "Miksi lintu voi istua suurjännitejohdolla?",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy6/fy6-5-hero.webp",
+     "alt": "Pikkulintuja istuu rivissä suurjännitelinjan johtimella.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Johto on paljasta metallia, ja siinä kulkee satojen ampeerien virta.",
+     "f": false
+    },
+    {
+     "p": "Silti linnut lentävät pois vahingoittumatta."
+    },
+    {
+     "p": "Mikä ratkaisee, kulkeeko kappaleen kautta virtaa?"
+    }
+   ],
+   "notes": "Kerää selitykset. Niihin palataan lintukalvolla."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "Miten virta jakautuu haaroihin?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**A** Kumpaankin $0{,}30\\,\\text{A}$.",
+     "f": false
+    },
+    {
+     "p": "**B** Kumpaankin $0{,}15\\,\\text{A}$.",
+     "f": false
+    },
+    {
+     "p": "**C** Summa $0{,}30\\,\\text{A}$, $30\\,\\Omega$:n haaraan enemmän.",
+     "f": false
+    },
+    {
+     "p": "**D** Summa $0{,}30\\,\\text{A}$, $60\\,\\Omega$:n haaraan enemmän.",
+     "f": false
+    },
+    {
+     "answer": "**C.** ${n:pred1-I2:2}\\,\\text{A}$ ja ${n:pred1-I3:2}\\,\\text{A}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-5/junction-q",
+     "f": false,
+     "crop": "0 0 600 330"
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Oikea on C: varausta ei synny, ja samalla jännitteellä puolet pienempi resistanssi saa kaksinkertaisen virran."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "Miten jännitemittarin lukema muuttuu?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Punaisella johdolla kosketaan kohtia $A$–$F$.",
+     "f": false
+    },
+    {
+     "p": "**A** Pienenee tasaisesti johdinta pitkin.",
+     "f": false
+    },
+    {
+     "p": "**B** Muuttuu vain vastusten kohdalla.",
+     "f": false
+    },
+    {
+     "p": "**C** Joka kohdassa $9{,}0\\,\\text{V}$.",
+     "f": false
+    },
+    {
+     "p": "**D** Nolla muualla kuin plusnavassa.",
+     "f": false
+    },
+    {
+     "answer": "**B.** Saman johtimen kohdissa lukema on sama."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-5/circuit-q",
+     "f": false,
+     "crop": "0 30 580 374"
+    }
+   ],
+   "notes": "Musta johto on miinusnavan johtimessa. Oikea on B: johtimen resistanssi on niin pieni, että potentiaali ei siinä muutu. Mallin lukemat ovat potentiaalikalvon kuvassa; mittauskohtaa voi siirtää kokeilukalvon simulaatiossa."
+  },
+  {
+   "type": "kokeile",
+   "id": "koe1",
+   "title": "Koe 1: muuta vain vastusta $R_3$",
+   "poster": "fy6-5/circuit",
+   "notes": "$U = 9{,}0\\,\\text{V}$, $R_1 = 10\\,\\Omega$ ja $R_2 = 30\\,\\Omega$ pysyvät. Kirjatkaa $I_1$, $I_2$ ja $I_3$, kun $R_3$ on $30$, $60$ ja $120\\,\\Omega$. Mallin $I_1$: ${n:koe1-R3-30-I1:2}$, ${n:koe1-R3-60-I1:2}$ ja ${n:koe1-R3-120-I1:2}\\,\\text{A}$; $I_2$: ${n:koe1-R3-30-I2:2}$, ${n:koe1-R3-60-I2:2}$ ja ${n:koe1-R3-120-I2:2}\\,\\text{A}$; $I_3$: ${n:koe1-R3-30-I3:2}$, ${n:koe1-R3-60-I3:2}$ ja ${n:koe1-R3-120-I3:2}\\,\\text{A}$. Joka kerta $I_2 + I_3 = I_1$."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "virtalaki",
+   "title": "Kirchhoffin virtalaki",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Haarautumispiste**: kohta, jossa johdin jakautuu haaroiksi.",
+     "f": false
+    },
+    {
+     "p": "Tulevien virtojen summa on yhtä suuri kuin lähtevien."
+    },
+    {
+     "math": "\\sum I_\\text{tulevat} = \\sum I_\\text{lähtevät}",
+     "main": true
+    },
+    {
+     "p": "Kaksi haaraa: $I_1 = I_2 + I_3$"
+    },
+    {
+     "p": "Perustelu: varausta ei synny eikä häviä."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-5/junction",
+     "f": false,
+     "crop": "0 0 600 330"
+    }
+   ],
+   "notes": "Lisää suullisesti: varausta ei kerry johtimiin, kun virrat pysyvät vakioina."
+  },
+  {
+   "type": "pohdi",
+   "id": "puolet",
+   "title": "Voiko kummassakin haarassa olla 0,50 A?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Haarautumispisteeseen tulee virta $0{,}80\\,\\text{A}$, ja se jakautuu kahteen haaraan.",
+     "f": false
+    },
+    {
+     "answer": "**Ei voi.**"
+    },
+    {
+     "p": "Lähtevät virrat ovat yhteensä $0{,}80\\,\\text{A}$, mutta $0{,}50\\,\\text{A} + 0{,}50\\,\\text{A} = 1{,}00\\,\\text{A}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/junction-080",
+     "f": false
+    }
+   ],
+   "notes": "Pyydä perustelu virtalain avulla."
+  },
+  {
+   "type": "pohdi",
+   "id": "kuluuko",
+   "title": "Mitä toinen virtamittari näyttää?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Lamppu ja vastus on kytketty sarjaan paristoon.",
+     "f": false
+    },
+    {
+     "answer": "**$0{,}40\\,\\text{A}$**"
+    },
+    {
+     "p": "Lamppu ja vastus eivät kuluta virtaa. Niissä pienenee **potentiaali**, ei virta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/meters",
+     "f": false
+    }
+   ],
+   "notes": "Yleinen virhekäsitys: virta olisi lampun jälkeen pienempi. Varauksia ei katoa."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "potentiaali",
+   "title": "Potentiaali ja jännite",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Potentiaali** $V$: kohdan jännite valittuun nollakohtaan nähden.",
+     "f": false
+    },
+    {
+     "p": "Jännite on potentiaalien erotus:"
+    },
+    {
+     "math": "U_{AB} = V_A - V_B",
+     "main": true
+    },
+    {
+     "p": "Johtimen resistanssi on häviävän pieni, joten potentiaali on siinä kaikkialla (likimain) sama."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-5/circuit",
+     "f": false,
+     "crop": "0 0 600 368"
+    }
+   ],
+   "notes": "Nollakohdaksi valitaan usein jännitelähteen miinusnapa tai maadoitus."
+  },
+  {
+   "type": "tilanne",
+   "id": "nollakohta",
+   "title": "Nollakohta siirtyy pisteeseen B",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Potentiaalia voi verrata korkeuteen.",
+     "f": false
+    },
+    {
+     "p": "Nollakohta $F$: potentiaalit kuten edellä.",
+     "f": "f"
+    },
+    {
+     "p": "Nollakohta $B$: kaikki pienenevät $6{,}0\\,\\text{V}$.",
+     "f": "b"
+    },
+    {
+     "p": "**Jännitteet eivät muutu**: $U_{AB} = {n:koe3-UAB:2}\\,\\text{V}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/zero",
+     "f": false
+    }
+   ],
+   "notes": "Kysy ennen paljastusta: mikä on $A$:n potentiaali, kun nollakohta on $B$? Simulaatiossa nollakohdan voi vaihtaa."
+  },
+  {
+   "type": "pohdi",
+   "id": "kuvaaja",
+   "title": "Mitä nousu, lasku ja vaakasuora osa kertovat?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Silmukka kierretään: $F$, lähde, $A$, $R_1$, $B$, $R_2$, $E$, $F$.",
+     "f": false
+    },
+    {
+     "p": "**Nousu:** lähde."
+    },
+    {
+     "p": "**Lasku:** vastus, jännite $RI$."
+    },
+    {
+     "p": "**Vaakasuora:** johdin."
+    },
+    {
+     "p": "Lopussa ollaan samassa potentiaalissa kuin alussa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-5/potential-graph",
+     "f": false,
+     "crop": "30 0 580 345"
+    }
+   ],
+   "notes": "Anna parien tulkita kuvaaja ennen paljastuksia."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "jannitelaki",
+   "title": "Kirchhoffin jännitelaki",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Silmukka**: suljettu reitti, joka palaa lähtökohtaansa.",
+     "f": false
+    },
+    {
+     "math": "\\sum \\Delta V = 0",
+     "main": true
+    },
+    {
+     "p": "Lähteessä (miinusnavalta plusnavalle): $\\Delta V = +U$"
+    },
+    {
+     "p": "Vastuksessa virran suuntaan: $\\Delta V = -RI$"
+    },
+    {
+     "p": "Virtaa vastaan: $\\Delta V = +RI$"
+    },
+    {
+     "p": "Johtimessa: $\\Delta V = 0$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-5/potential-graph",
+     "f": false,
+     "crop": "30 0 580 345"
+    }
+   ],
+   "notes": "Yhden silmukan piirissä, jossa on kaksi vastusta: $U = R_1 I + R_2 I$. Mallipiirissä $9{,}0\\,\\text{V} = 3{,}0\\,\\text{V} + 6{,}0\\,\\text{V}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "kaksi",
+   "title": "Kumman vastuksen jännite on suurempi?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Yhden silmukan piirissä $R_1 = 20\\,\\Omega$ ja $R_2 = 10\\,\\Omega$.",
+     "f": false
+    },
+    {
+     "p": "Vertaa vastusten jännitteitä: kuinka moninkertainen suurempi jännite on pienempään verrattuna?",
+     "f": false
+    },
+    {
+     "answer": "**$R_1$:n jännite**, se on kaksinkertainen."
+    },
+    {
+     "p": "Sama virta $I$, joten $U = RI$ on verrannollinen resistanssiin."
+    },
+    {
+     "math": "U = R_1 I + R_2 I"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-series",
+     "f": false
+    }
+   ],
+   "notes": "Sovelletaan jännitelakia: jännitteet muodostavat yhdessä lähteen jännitteen."
+  },
+  {
+   "type": "tilanne",
+   "id": "lintu",
+   "title": "Lintu johdolla",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Lintu on **rinnakkainen haara** jalkojen välisen johtimen pätkän kanssa.",
+     "f": false
+    },
+    {
+     "p": "Pätkän resistanssi on häviävän pieni, joten jännite on vain millivoltteja."
+    },
+    {
+     "p": "Linnun kautta kulkee häviävän pieni virta."
+    },
+    {
+     "p": "Vaara syntyisi, jos lintu koskettaisi samalla toista johdinta tai pylvästä."
+    },
+    {
+     "p": "Ihminen: suurjännitejohtoa ei saa lähestyä, koska valokaari voi syntyä jo ilman kosketusta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bird",
+     "f": false
+    }
+   ],
+   "notes": "Luvun arvoilla ($4{,}0\\,\\text{cm}$, $400\\,\\text{A}$, $0{,}12\\,\\Omega$ kilometriä kohti) jännite on ${n:siirto:2}\\,\\text{mV}$."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Haarautuva piiri",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Lähde $12\\,\\text{V}$, $R_1 = 20\\,\\Omega$ ja pisteestä $B$ rinnan $R_2 = 60\\,\\Omega$ ja $R_3 = 30\\,\\Omega$. Miinusnapa on nollakohta.",
+     "f": false
+    },
+    {
+     "p": "**a)** Mikä on pisteen $B$ potentiaali?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka suuri virta kulkee vastuksen $R_3$ kautta?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/example",
+     "f": false
+    }
+   ],
+   "notes": "Sama esimerkki on luvun sivulla. Anna oppilaiden merkitä virrat kuvaan ensin."
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk",
+   "title": "Ratkaisu: haarautuva piiri",
+   "left": [
+    {
+     "h": "a) Virta $I_1$ ja potentiaali $V_B$"
+    },
+    {
+     "math": "\\frac{1}{R_{23}} = \\frac{1}{R_2} + \\frac{1}{R_3} \\;\\Rightarrow\\; R_{23} = {n:ex-R23:2}\\,\\Omega"
+    },
+    {
+     "math": "I_1 = \\frac{U}{R_1 + R_{23}} = \\frac{12\\,\\text{V}}{{n:ex-Rkok:2}\\,\\Omega} = {n:ex-I1:2}\\,\\text{A}"
+    },
+    {
+     "math": "V_B = U - R_1 I_1 = {n:ex-VB:2}\\,\\text{V}",
+     "main": true,
+     "f": "vb"
+    },
+    {
+     "h": "b) Vastuksen $R_3$ jännite on $V_B$"
+    },
+    {
+     "math": "I_3 = \\frac{V_B}{R_3} = \\frac{{n:ex-VB:2}\\,\\text{V}}{30\\,\\Omega} = {n:ex-I3:2}\\,\\text{A}",
+     "main": true
+    },
+    {
+     "answer": "$V_B = {n:ex-VB:2}\\,\\text{V}$ ja $I_3 = {n:ex-I3:2}\\,\\text{A}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/example-solved",
+     "f": false
+    }
+   ],
+   "notes": "Sijoitus: $V_B = 12\\,\\text{V} - 20\\,\\Omega \\cdot {n:ex-I1:2}\\,\\text{A}$. Järkevyys: $I_2 = {n:ex-I2:2}\\,\\text{A}$ ja $I_2 + I_3 = {n:ex-check:2}\\,\\text{A} = I_1$. Silmukassa $12\\,\\text{V} - 6{,}0\\,\\text{V} - 6{,}0\\,\\text{V} = 0$.",
+   "cols": "c64"
+  }
+ ]
+}

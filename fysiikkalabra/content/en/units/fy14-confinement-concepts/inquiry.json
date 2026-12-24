@@ -338,7 +338,7 @@
    "prompt": "Which of these statements about fusion is an established, measured result (as of November 2026)?",
    "choices": [
     {
-     "text": "A compact HTS tokamak will reach a gain of about 11 by 2027.",
+     "text": "A compact HTS tokamak will make its first plasma in 2027 and later reach a gain of about 11.",
      "feedback": "This is a company's plan and prediction. Nothing of it has been measured yet."
     },
     {
@@ -351,8 +351,8 @@
      "feedback": "Right. NIF first did this on 5 December 2022 ($3.15\\ \\text{MJ}$ from $2.05\\ \\text{MJ}$) and has repeated it several times. It is measured and published."
     },
     {
-     "text": "A prototype fusion power plant will supply the UK grid by 2040.",
-     "feedback": "This is the goal of the public STEP programme: a plan, not a result."
+     "text": "A spherical tokamak has already supplied net electricity to a grid.",
+     "feedback": "No fusion device has produced net electricity."
     }
    ]
   },

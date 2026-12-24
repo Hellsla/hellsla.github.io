@@ -1,0 +1,468 @@
+{
+ "title": "Applied lesson: heat phenomena in everyday life",
+ "calc": {
+  "QskJ": "334*1.2",
+  "QjkJ": "4190*0.75*18/1000",
+  "P": "1.6*0.90*24",
+  "tks": "(334000*1.2-4190*0.75*18)/(1.6*0.90*24)/1000",
+  "th": "(334000*1.2-4190*0.75*18)/(1.6*0.90*24)/3600",
+  "ice_h": "334000*1.2/(1.6*0.90*24)/3600",
+  "rate": "1.6*0.90*24/((1.2+0.75)*4190)*3600",
+  "Qw": "4190*1.5*20/1000",
+  "mm": "4190*1.5*20/334000",
+  "Qlam": "4190*0.50*80/1000"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · chapter 16",
+   "fig": "kalvo/title",
+   "keys": [
+    "Energy bookkeeping: **source** and **destination**",
+    "Heating or **change of state**?",
+    "Sauna, cool bag, cooling"
+   ],
+   "notes": "Opening question: why does an ice pack keep drinks cold for hours, but once the ice has melted, they warm up quickly?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "How does the temperature inside the bag develop?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "A cool bag contains an ice pack and drinks, all initially at $0\\,{}^\\circ\\text{C}$. It is $28\\,{}^\\circ\\text{C}$ outside, and the walls insulate well but not perfectly.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b"
+      },
+      {
+       "fig": "kalvo/opt-c",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C.** As long as there is ice, the energy coming through the wall melts ice. The temperature starts to rise only when the ice has run out."
+    }
+   ],
+   "notes": "Everyone chooses and justifies to a partner before the reveal."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kirjanpito",
+   "title": "Energy bookkeeping",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Energy is conserved:** every joule needs a **source** and a **destination**.",
+     "f": false
+    },
+    {
+     "p": "**Source:** a power, which means energy per second, or an object that gives out heat."
+    },
+    {
+     "p": "**Destination:** the energy either raises the temperature or changes the state of matter."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ledger",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "sulaminen",
+   "title": "Melting ice or heating water?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Melting $1\\,\\text{kg}$ of ice at $0$ degrees takes as much energy as heating $1\\,\\text{kg}$ of water by how many kelvins?",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "text": "$8\\,\\text{K}$"
+      },
+      {
+       "text": "$40\\,\\text{K}$"
+      },
+      {
+       "text": "$80\\,\\text{K}$",
+       "right": true
+      },
+      {
+       "text": "$330\\,\\text{K}$"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C.** That is why it is worth putting ice in the bag and not just cold water.",
+     "f": "v"
+    },
+    {
+     "math": "\\Delta T = \\frac{s\\,m}{c\\,m} = \\frac{334\\,000\\,\\text{J/kg}}{4190\\,\\text{J/(kg}\\cdot\\text{K)}} \\approx 80\\,\\text{K}",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bars",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Energy balance",
+   "left": [
+    {
+     "math": "Pt = Q_1 + Q_2 + \\dots",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "Heating: $Q = cm\\Delta T$"
+    },
+    {
+     "p": "Melting: $Q = sm$"
+    },
+    {
+     "p": "Vaporisation: $Q = rm$"
+    },
+    {
+     "p": "In an insulated container:"
+    },
+    {
+     "math": "Q_\\text{released} = Q_\\text{absorbed}"
+    },
+    {
+     "p": "For water $s = 334\\,\\text{kJ/kg}$, $r = 2260\\,\\text{kJ/kg}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/curve",
+     "f": false
+    }
+   ],
+   "notes": "Each stage is calculated separately. The graph is a schematic, not to scale. The $c$ of ice and of water are different: the ice-warming section is about twice as steep as the water one."
+  },
+  {
+   "type": "pohdi",
+   "id": "loyly",
+   "title": "Why does sauna steam feel so hot on the skin?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "$0.50\\,\\text{kg}$ of water: heating from $20\\,{}^\\circ\\text{C}$ to $100\\,{}^\\circ\\text{C}$ takes ${n:Qlam:3}\\,\\text{kJ}$ and vaporising it $1130\\,\\text{kJ}$.",
+     "f": false
+    },
+    {
+     "p": "As it vaporises, the water takes a lot of energy from the **stones**: they cool down at once.",
+     "f": "v"
+    },
+    {
+     "p": "When the steam **condenses on your skin**, the same energy is released.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sauna",
+     "f": false
+    }
+   ],
+   "notes": "Ask first as well: why does the stove have to heat the stones again?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "saanto",
+   "title": "Is there enough energy?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**During a change of state the temperature does not change.**",
+     "f": false
+    },
+    {
+     "p": "When ice is at its melting point, compare the energy available with what melting needs."
+    },
+    {
+     "p": "If the energy is not enough, the change stays unfinished and the temperature is the melting point."
+    },
+    {
+     "p": "If the energy is just enough, the temperature is exactly the melting point."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/enough",
+     "f": false
+    }
+   ],
+   "notes": "The chart applies when the ice is already at its melting point. Colder ice must first be warmed to it."
+  },
+  {
+   "type": "ennusta",
+   "id": "sekoitus",
+   "title": "What is the temperature of the mixture?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "In an insulated container, $1.0\\,\\text{kg}$ of ice at $0\\,{}^\\circ\\text{C}$ is mixed with $1.5\\,\\text{kg}$ of water at $20\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "text": "about $12\\,{}^\\circ\\text{C}$"
+      },
+      {
+       "text": "about $10\\,{}^\\circ\\text{C}$"
+      },
+      {
+       "text": "$0\\,{}^\\circ\\text{C}$",
+       "right": true
+      },
+      {
+       "text": "below $0\\,{}^\\circ\\text{C}$"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C.** The water can give out only ${n:Qw:3}\\,\\text{kJ}$, so not all the ice melts.",
+     "f": "v"
+    },
+    {
+     "math": "m = \\frac{Q}{s} = \\frac{{n:Qw:3}\\,\\text{kJ}}{334\\,\\text{kJ/kg}} \\approx {n:mm:2}\\,\\text{kg}",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mix",
+     "f": false
+    }
+   ],
+   "notes": "The tempting wrong answer A is a weighted mean in which the melting of the ice has been forgotten."
+  },
+  {
+   "type": "tilanne",
+   "id": "laukku",
+   "title": "How long does the ice last?",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The power conducted through the wall is $P = UA\\Delta T$.",
+     "f": false
+    },
+    {
+     "p": "As long as there is ice, the inside stays at $0\\,{}^\\circ\\text{C}$: when the outside temperature does not change, $\\Delta T$ and $P$ are constant."
+    },
+    {
+     "p": "If the bag contains only ice at $0\\,{}^\\circ\\text{C}$, $UA\\Delta T\\,t = sm$, so"
+    },
+    {
+     "math": "t = \\frac{s\\,m}{UA\\Delta T}",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bag",
+     "f": false
+    }
+   ],
+   "notes": "Ask: what happens to $t$ if it is warmer outside or the insulation is better?"
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "pen": false,
+   "title": "Ice on a trip",
+   "box": "Example",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A cool bag contains $1.2\\,\\text{kg}$ of ice at $0\\,{}^\\circ\\text{C}$ and $0.75\\,\\text{kg}$ of drink at $18\\,{}^\\circ\\text{C}$. The $c$ of the drink is the value for water.",
+     "f": false
+    },
+    {
+     "p": "The area of the walls is $0.90\\,\\text{m}^2$, the U-value $1.6\\,\\text{W/(m}^2\\text{K)}$, and it is $24\\,{}^\\circ\\text{C}$ outside.",
+     "f": false
+    },
+    {
+     "p": "Assume that the drinks cool to $0\\,{}^\\circ\\text{C}$ at once.",
+     "f": false
+    },
+    {
+     "p": "**How long does the ice last?**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bag-data",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "pen": true,
+   "title": "Solution: ice on a trip",
+   "box": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Two sources melt the ice: the drinks and the heat coming through the walls.",
+     "f": false
+    },
+    {
+     "math": "cm_\\text{j}\\Delta T_\\text{j} + UA\\Delta T_\\text{u}\\,t = sm_\\text{ice}"
+    },
+    {
+     "math": "t = \\frac{sm_\\text{ice} - cm_\\text{j}\\Delta T_\\text{j}}{UA\\Delta T_\\text{u}}",
+     "main": true
+    },
+    {
+     "math": "cm_\\text{j}\\Delta T_\\text{j} = 4190 \\cdot 0.75 \\cdot 18\\,\\text{J} \\approx {n:QjkJ:3}\\,\\text{kJ}"
+    },
+    {
+     "math": "UA\\Delta T_\\text{u} = 1.6 \\cdot 0.90 \\cdot 24\\,\\text{W} = {n:P:4}\\,\\text{W}"
+    },
+    {
+     "math": "t = \\frac{{n:QskJ:4}\\,\\text{kJ} - {n:QjkJ:3}\\,\\text{kJ}}{{n:P:4}\\,\\text{W}} \\approx {n:tks:3} \\cdot 10^3\\,\\text{s}"
+    },
+    {
+     "answer": "The ice lasts about ${n:th:2}\\,\\text{h}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/split",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: without the drinks the ice would last about ${n:ice_h:2}\\,\\text{h}$. The initial values have two significant figures."
+  },
+  {
+   "type": "pohdi",
+   "id": "loppu",
+   "title": "The ice has melted. What happens to the temperature?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The bag of the example: $1.95\\,\\text{kg}$ of water and drink altogether. How does the curve continue?",
+     "f": false
+    },
+    {
+     "p": "The power now raises the temperature of the water. At first, while the power is still about ${n:P:3}\\,\\text{W}$:",
+     "f": "v"
+    },
+    {
+     "math": "\\frac{\\Delta T}{\\Delta t} = \\frac{P}{cm} \\approx {n:rate:2}\\,\\text{K/h}",
+     "f": "v"
+    },
+    {
+     "p": "The rise **slows down**, because the temperature difference and therefore $P = UA\\Delta T$ become smaller.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/after",
+     "f": false
+    }
+   ],
+   "notes": "Justify to a partner before the reveal. The curve is calculated with the model; the $c$ of the drinks is the value for water."
+  },
+  {
+   "type": "ennusta",
+   "id": "jaahdytys",
+   "title": "Glycol mixture instead of water: mass flow?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Same power $P$ and same $\\Delta T$. Water $c = 4.19\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$, mixture $c = 3.50\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+     "f": false
+    },
+    {
+     "p": "**A** smaller **B** the same **C** larger",
+     "f": false
+    },
+    {
+     "p": "**C.** When $c$ is smaller, more liquid must be circulated per second.",
+     "f": "v"
+    },
+    {
+     "math": "P = c\\,\\frac{m}{t}\\,\\Delta T \\;\\Rightarrow\\; \\frac{m}{t} = \\frac{P}{c\\,\\Delta T}",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cooling",
+     "f": false
+    }
+   ],
+   "notes": "Why use the mixture then? Water alone freezes in frost and boils easily."
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "How to solve an everyday heat phenomenon",
+   "box": "Summary",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**1.** Define the system: where does the energy come from and where does it go?"
+    },
+    {
+     "p": "**2.** Write the source: $Pt$ or $cm\\Delta T$ of the substance that gives out heat."
+    },
+    {
+     "p": "**3.** Go through the stages in order of temperature."
+    },
+    {
+     "p": "**4.** Check whether the energy is enough for the change of state."
+    },
+    {
+     "p": "**5.** Check the units and the order of magnitude."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/everyday",
+     "f": false
+    }
+   ],
+   "notes": "Finally: why does ice not \"produce cold\"? Energy moves on net from warmer to colder, and the ice takes it in."
+  }
+ ]
+}

@@ -79,7 +79,7 @@ $$
 ## fy3-6-L2-01
 **Annettu:** kuuma vesi $m_1 = 160\,\text{g}$, $T_1 = 95\,{}^\circ\text{C}$; kylmä vesi $m_2 = 40\,\text{g}$, $T_2 = 8{,}0\,{}^\circ\text{C}$; molemmat vettä, ei lämpöhäviöitä
 **Kysytty:** tasapainolämpötila $T$
-**Periaate:** Energia säilyy. Lämpöä ei siirry mukiin eikä ilmaan. Silloin kuuman veden luovuttama lämpömäärä on yhtä suuri kuin kylmän veden vastaanottama. Lopussa molemmilla on sama lämpötila $T$.
+**Periaate:** Lämpöä ei siirry mukiin eikä ilmaan. Energian säilymislain mukaan kuuman veden luovuttama lämpömäärä on yhtä suuri kuin kylmän veden vastaanottama. Lopussa molemmilla on sama lämpötila $T$.
 **Kaava:** $$\begin{aligned} Q_\text{luov} &= Q_\text{vast} \\
 Q &= c m \Delta T \\
 c m_1 (T_1 - T) &= c m_2 (T - T_2) \\
@@ -98,7 +98,7 @@ $$
 ## fy3-6-L2-02
 **Annettu:** teho $P = 100\,\text{W}$, kappaleen massa $m = 0{,}50\,\text{kg}$, lämpötila ajan funktiona kuvaajassa; kaikki lämmittimen energia siirtyy kappaleeseen
 **Kysytty:** metallin ominaislämpökapasiteetti $c$
-**Periaate:** Energia säilyy. Kaikki lämmittimen energia siirtyy kappaleeseen. Silloin lämmittimen ajassa $t$ antama energia $Pt$ on yhtä suuri kuin kappaleen lämmittämiseen tarvittava lämpömäärä $cm\Delta T$. Kuvaajasta saadaan aika ja lämpötilan muutos.
+**Periaate:** Kaikki lämmittimen energia siirtyy kappaleeseen. Energian säilymislain mukaan lämmittimen ajassa $t$ antama energia $Pt$ on yhtä suuri kuin kappaleen lämmittämiseen tarvittava lämpömäärä $cm\Delta T$. Kuvaajasta saadaan aika ja lämpötilan muutos.
 **Kuvaajan lukeminen:** Suora alkaa ruudukon risteyksestä $(0\,\text{s};\ 20\,{}^\circ\text{C})$. Se päättyy risteykseen $(180\,\text{s};\ 60\,{}^\circ\text{C})$. Lämmitysaika on siis $t = 180\,\text{s} - 0\,\text{s} = 180\,\text{s}$. Lämpötilan muutos on $\Delta T = 60\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 40\,\text{K}$.
 **Kaava:** $$\begin{aligned} E &= P t \\
 Q &= c m \Delta T \\

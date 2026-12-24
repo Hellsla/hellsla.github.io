@@ -1,0 +1,23 @@
+{
+ "Laserosoitin tekee varjostimeen pienen kirkkaan pisteen, taskulamppu laajan himmeän läiskän.": "A laser pointer makes a small bright dot on a screen, a torch a large dim patch.",
+ "Kaavakuva, ei mittakaavassa: 1000 fotonin valopulssi tulee aineeseen, jossa on paljon virittyneitä atomeja.": "Schematic figure, not to scale: a light pulse of 1000 photons enters a medium with many excited atoms.",
+ "fotonia": "photons",
+ "virittyneitä atomeja": "excited atoms",
+ "ei mittakaavassa": "not to scale",
+ "Kaksi energiatasoa E1 ja E2. Pumppausvalon fotoni nostaa atomin tasolta E1 tasolle E2.": "Two energy levels E1 and E2. A photon of the pumping light lifts an atom from level E1 to level E2.",
+ "viritys": "excitation",
+ "stimuloitu emissio": "stimulated emission",
+ "Laserosoitin lähettää kapean valosäteen.": "A laser pointer emits a narrow beam of light.",
+ "teho": "power",
+ "Kuvaaja mittakaavassa: tehon 1,0 mW laserin fotonien määrä sekunnissa aallonpituuden funktiona, origon kautta kulkeva suora, jolla pisteet 405 nm ja 650 nm.": "Graph to scale: the number of photons per second from a 1.0 mW laser as a function of wavelength, a straight line through the origin with the points 405 nm and 650 nm.",
+ "Laserin lasertasot E2 ja E1, joiden energiaero on 2,10 eV, ja laser, jonka teho on 3,0 mW.": "The laser levels E2 and E1 with an energy difference of 2.10 eV, and a laser with a power of 3.0 mW.",
+ "Kaksi kadmiumselenidikvanttipistettä, halkaisijat 2,0 nm ja 6,0 nm, keskenään mittakaavassa.": "Two cadmium selenide quantum dots, diameters 2.0 nm and 6.0 nm, to scale with each other.",
+ "syaani": "cyan",
+ "punainen": "red",
+ "Kvanttipistenäytön periaate, ei mittakaavassa: sininen taustavalo osuu kvanttipisteisiin, jotka lähettävät vihreää tai punaista valoa.": "Principle of a quantum dot display, not to scale: a blue backlight hits quantum dots, which emit green or red light.",
+ "sininen taustavalo": "blue backlight",
+ "vihreä": "green",
+ "pisteet": "dots",
+ "Kaavakuva: laservalon aallot ovat samanpituisia, samansuuntaisia ja samassa tahdissa; taskulampun aallot ovat eripituisia ja kulkevat eri suuntiin.": "Schematic figure: the waves of laser light have the same wavelength, the same direction and the same phase; the waves of a torch have different wavelengths and travel in different directions.",
+ "taskulamppu": "torch"
+}

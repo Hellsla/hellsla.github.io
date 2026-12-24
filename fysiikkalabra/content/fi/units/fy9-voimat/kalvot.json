@@ -1,0 +1,92 @@
+{
+ "title": "Voimat",
+ "calc": {"G": "12*9.81", "Fk": "0.25*12*9.81", "a": "(45-0.25*12*9.81)/12", "s": "0.5*(45-0.25*12*9.81)/12*9"},
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "fy9-voimat/hero", "keys": ["Ensin **voimakuvio**", "Sitten **liikeyhtälö** $\\Sigma\\overline{F} = m\\overline{a}$", "Kitka, rinne ja kytketyt kappaleet"],
+   "notes": "Koko tunnin kaava: voimakuvio, akselit, liikeyhtälö."},
+
+  {"type": "ennusta", "id": "ennuste", "title": "Mikä on painon $\\overline{G}$ vastavoima?", "cols": "c46",
+   "left": [{"p": "Kirja lepää pöydällä.", "f": false},
+     {"options": [{"text": "Tukivoima kirjaan"}, {"text": "Kirjan vetovoima Maahan", "right": true}, {"text": "Ei mikään"}], "f": false},
+     {"p": "**B.** Vastavoima vaikuttaa **toiseen kappaleeseen** (Maahan). Tukivoima ja paino vaikuttavat kumpikin kirjaan."}],
+   "right": [{"fig": "kalvo/book", "f": false}],
+   "notes": "Jokainen valitsee ennen paljastusta. Yleisin vastaus on A."},
+
+  {"type": "muistiinpano", "id": "lait", "title": "Newtonin kolme lakia", "cols": "c46",
+   "left": [{"p": "**1.** $\\Sigma\\overline{F} = \\overline{0} \\Leftrightarrow \\overline{v}$ on vakio (tai kappale on levossa).", "f": false},
+     {"p": "**2.** Kokonaisvoima antaa kiihtyvyyden:"},
+     {"math": "\\Sigma\\overline{F} = m\\overline{a}", "main": true},
+     {"p": "**3.** Voima ja vastavoima:"},
+     {"math": "\\overline{F}_\\text{AB} = -\\overline{F}_\\text{BA}"}],
+   "right": [{"fig": "kalvo/car-trailer", "f": false}]},
+
+  {"type": "teoria", "id": "voimat", "title": "Paino, tukivoima ja kitka", "cols": "c46",
+   "left": [{"math": "G = mg, \\quad g = 9{,}81\\,\\text{m/s}^2", "f": false},
+     {"p": "Liukukitka, kun pinnat liukuvat:"},
+     {"math": "F_{\\mu} = \\mu N"},
+     {"p": "Lepokitka on vain niin suuri kuin tarvitaan, enintään lähtökitka:"},
+     {"math": "F_{\\mu_0} = \\mu_0 N"},
+     {"symbols": [["$N$", "tukivoima ($\\text{N}$)"], ["$\\mu$", "liukukitkakerroin"], ["$\\mu_0$", "lepokitkakerroin"]]}],
+   "right": [{"fig": "kalvo/friction-box", "f": false}]},
+
+  {"type": "teoria", "id": "rinne", "title": "Kalteva taso: komponentit", "cols": "c46",
+   "left": [{"p": "Paino jaetaan komponentteihin:", "f": false},
+     {"math": "G_x = mg\\sin\\alpha, \\quad G_y = mg\\cos\\alpha"},
+     {"p": "Kun muita kohtisuoria voimia ei ole, $N = mg\\cos\\alpha$."},
+     {"p": "Komponentit **korvaavat** painon laskussa. Ne eivät ole uusia voimia."}],
+   "right": [{"fig": "fy9-voimat/kalteva", "f": false}]},
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Kalteva taso: milloin laatikko lähtee liukumaan?", "sim": "fy4-6", "poster": "fy9-voimat/hero", "notes": "Ennustus ensin: mitä tapahtuu, kun kulmaa kasvatetaan? Vaihda pintaa ja massaa ja näytä painon komponentit."},
+
+  {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
+   "left": [{"fig": "kalvo/tunnista", "f": false}],
+   "notes": "Kysy: miltä riviltä aloittaisit, jos tehtävässä sanotaan, että kelkka lähtee liikkeelle?"},
+
+  {"type": "pohdi", "id": "virhe-liike", "title": "Virhe 1: ”liikkeen suuntainen voima”", "cols": "c46",
+   "left": [{"p": "Kiekko on irronnut mailasta ja liukuu jäällä. Työntääkö jokin voima sitä eteenpäin? Kitka ja ilmanvastus jätetään huomiotta.", "f": false},
+     {"p": "**Ei.** Jokaisella voimalla on aiheuttaja, jokin toinen kappale.", "f": "v"},
+     {"p": "Nopeus säilyy, koska $\\Sigma\\overline{F} = \\overline{0}$."}],
+   "right": [{"fig": "kalvo/puck", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-vastavoima", "title": "Virhe 2: voima ja vastavoima eivät kumoa toisiaan", "cols": "c46",
+   "left": [{"p": "Auto vetää kärryä, ja kärry vetää autoa yhtä suurella voimalla. Miksi kärry liikkuu kuitenkin?", "f": false},
+     {"p": "Voimat vaikuttavat **eri kappaleisiin**.", "f": "v"},
+     {"p": "Kärryn liikkeen ratkaisevat vain kärryyn vaikuttavat voimat."}],
+   "right": [{"fig": "kalvo/car-trailer", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-tuki", "title": "Virhe 3: onko $N$ aina $mg$?", "cols": "c46",
+   "left": [{"p": "Matkustaja seisoo hississä, joka lähtee ylöspäin. Miten lattian tukivoima ja matkustajan paino vertautuvat?", "f": false},
+     {"p": "**$N > mg$**, koska kokonaisvoiman pitää osoittaa ylöspäin.", "f": "v"},
+     {"math": "N - mg = ma \\;\\Rightarrow\\; N = m(g + a)"},
+     {"p": "Myös rinteessä ja vinossa vedossa $N \\neq mg$."}],
+   "right": [{"fig": "kalvo/lift", "f": false}]},
+
+  {"type": "esimerkki", "id": "esim", "title": "Laatikkoa vedetään lattialla", "cols": "c64",
+   "left": [{"p": "Laatikon massa on $12\\,\\text{kg}$. Sitä vedetään vaakasuoralla lattialla vaakasuoralla voimalla $45\\,\\text{N}$. Liukukitkakerroin on $0{,}25$.", "f": false},
+     {"p": "**a)** Kuinka suuri on laatikon kiihtyvyys?", "f": false},
+     {"p": "**b)** Kuinka pitkän matkan se kulkee levosta lähdettyään $3{,}0\\,\\text{s}$:ssa?", "f": false}],
+   "right": [{"fig": "kalvo/friction-box", "crop": "30 70 560 370", "f": false}]},
+
+  {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Ratkaisu: laatikkoa vedetään", "cols": "c64",
+   "left": [{"h": "a) Liikeyhtälö kummallekin akselille"},
+     {"math": "N - mg = 0, \\quad F - F_{\\mu} = ma, \\quad F_{\\mu} = \\mu N"},
+     {"math": "a = \\frac{F - \\mu mg}{m}", "main": true},
+     {"math": "a = \\frac{45\\,\\text{N} - {n:Fk:3}\\,\\text{N}}{12\\,\\text{kg}} \\approx {n:a:2}\\,\\text{m/s}^2"},
+     {"h": "b) Tasaisesti kiihtyvä liike levosta"},
+     {"math": "s = \\tfrac{1}{2}at^2 = \\tfrac{1}{2} \\cdot {n:a:4}\\,\\text{m/s}^2 \\cdot (3{,}0\\,\\text{s})^2 \\approx {n:s:2}\\,\\text{m}"},
+     {"answer": "$a \\approx {n:a:2}\\,\\text{m/s}^2$ ja $s \\approx {n:s:2}\\,\\text{m}$"}],
+   "right": [{"fig": "kalvo/friction-box", "crop": "30 70 560 370", "f": false}],
+   "notes": "Kitkavoima on μmg = 0,25 · 117,7 N ≈ 29 N, joten vetovoimasta jää noin 16 N kiihdyttämään."},
+
+  {"type": "pohdi", "id": "rajanopeus", "title": "Miksi putoaja ei kiihdy loputtomasti?", "cols": "c46",
+   "left": [{"p": "Laskuvarjohyppääjä putoaa. Ilmanvastus kasvaa nopeuden kasvaessa. Mitä kiihtyvyydelle tapahtuu?", "f": false},
+     {"p": "Kiihtyvyys pienenee, koska kokonaisvoima pienenee:", "f": "v"},
+     {"math": "\\Sigma F = mg - F_\\text{v}", "f": "v"},
+     {"p": "Kun $F_\\text{v} = mg$, kiihtyvyys on nolla ja nopeus on **rajanopeus**.", "f": "t"}],
+   "right": [{"fig": "kalvo/net-zero", "f": false}]},
+
+  {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
+   "left": [{"list": ["Valitse kappale ja piirrä jokainen voima.", "Kirjoita $\\Sigma F_x = ma_x$ ja $\\Sigma F_y = ma_y$.", "Kitka: liukuva $\\mu N$, levossa enintään $\\mu_0 N$.", "Kytketyt: oma kuvio ja yhtälö kullekin; $T$ ei yleensä ole $mg$."]}],
+   "right": [{"fig": "kalvo/friction-box", "f": false}]}
+ ]
+}

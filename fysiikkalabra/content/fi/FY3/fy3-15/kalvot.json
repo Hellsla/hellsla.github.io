@@ -1,0 +1,516 @@
+{
+ "title": "Energian­tuotanto ja voimalaitosten hyöty­suhde",
+ "calc": {
+  "p1": "0.910*600",
+  "p2": "0.910*0.440*600",
+  "p3": "0.910*0.440*0.950*600",
+  "eta": "0.910*0.440*0.950",
+  "ph": "600-0.910*0.440*0.950*600",
+  "d1": "0.02*0.440*0.950*600",
+  "d2": "0.910*0.02*0.950*600",
+  "d3": "0.910*0.440*0.02*600"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · luku 15",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Energiaketju** voimalaitoksessa",
+    "Hyötysuhde $\\eta$ ja hukkalämpö",
+    "Sähkön ja lämmön **yhteistuotanto**"
+   ],
+   "notes": "Alkukysymys: miksi polttoaineen energiaa tarvitaan noin $2{,}5$ kertaa niin paljon kuin saadaan sähköä?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-vaihe",
+   "title": "Missä vaiheessa energiaa menee eniten?",
+   "box": "Ennusta",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Polttoaineteho on $500\\,\\text{MW}$, mutta sähköä saadaan $200\\,\\text{MW}$.",
+     "f": false
+    },
+    {
+     "p": "**A** kattilassa (savukaasut)",
+     "f": false
+    },
+    {
+     "p": "**B** turbiinissa ja lauhduttimessa",
+     "f": false
+    },
+    {
+     "p": "**C** generaattorissa ja muuntajassa",
+     "f": false
+    },
+    {
+     "p": "**D** yhtä paljon joka vaiheessa",
+     "f": false
+    },
+    {
+     "p": "Merkitse arvauksesi. Vastaus näkyy kohta virtauskaaviosta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chain-q",
+     "f": false
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee parille. Älä paljasta vielä: vastaus on kalvolla 4."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "maaritelma",
+   "title": "Energiaketju",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Voimalaitos **ei tuota energiaa** vaan **muuttaa** sitä."
+    },
+    {
+     "p": "**Energiaketju** on vaiheiden jono, jossa energia muuttuu sähköksi."
+    },
+    {
+     "p": "Energia säilyy, mutta joka vaiheessa osa siirtyy **lämpönä ympäristöön** (hukkalämpö)."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy3/iru-turbine-generator.webp",
+     "alt": "Voimalaitoksen konesalissa turbiini ja sininen generaattori, vieressä työntekijä.",
+     "f": false
+    },
+    {
+     "p": "Turbiini ja generaattori, Iru (Viro).",
+     "f": false
+    }
+   ],
+   "notes": "Kysy: mitä energiaa ketjun alussa voi olla? (polttoaine, ydinenergia, vesi, tuuli, säteily)"
+  },
+  {
+   "type": "tilanne",
+   "id": "sankey",
+   "title": "Lauhdevoimalaitoksen virtauskaavio",
+   "box": "Tutki",
+   "cols": "c73",
+   "left": [
+    {
+     "fig": "kalvo/sankey",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Kaistan leveys on mittakaavassa teho.",
+     "f": false
+    },
+    {
+     "p": "Eniten menee **turbiinissa ja lauhduttimessa** (vastaus B).",
+     "f": "h"
+    },
+    {
+     "p": "Sähköä saadaan $40\\,\\%$ polttoaineen tehosta.",
+     "f": "h"
+    }
+   ],
+   "notes": "Suurin häviö on höyrykierron hukkalämpöä. Lämpövoimakone ei voi välttää sitä kokonaan: osa lämmöstä on luovutettava kylmempään."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "hyotysuhde",
+   "title": "Hyötysuhde",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Hyötysuhde** kertoo, kuinka suuri osa tulevasta energiasta saadaan hyödyksi.",
+     "f": false
+    },
+    {
+     "math": "\\eta = \\frac{W_\\text{a}}{W_\\text{o}} = \\frac{P_\\text{a}}{P_\\text{o}}",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$P_\\text{o}$",
+       "ottoteho (sisään)"
+      ],
+      [
+       "$P_\\text{a}$",
+       "antoteho (hyödyksi)"
+      ],
+      [
+       "$W_\\text{o}$, $W_\\text{a}$",
+       "ottotyö, antotyö"
+      ]
+     ]
+    },
+    {
+     "p": "Tasaisesti toimivan laitoksen **hukkalämmön teho**:"
+    },
+    {
+     "math": "P_\\text{h} = P_\\text{o} - P_\\text{a}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/eta-box",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ketju",
+   "title": "Peräkkäiset vaiheet: hyötysuhteet kerrotaan",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Vaiheen ulostuloteho on seuraavan vaiheen ottoteho:",
+     "f": false
+    },
+    {
+     "math": "P_1 = \\eta_1 P_\\text{o}, \\quad P_2 = \\eta_2 P_1, \\quad P_3 = \\eta_3 P_2"
+    },
+    {
+     "math": "\\eta = \\frac{P_3}{P_\\text{o}} = \\eta_1\\,\\eta_2\\,\\eta_3",
+     "main": true
+    },
+    {
+     "p": "**Kerrotaan**, ei lasketa yhteen eikä keskiarvoa."
+    },
+    {
+     "p": "Kun jokainen hyötysuhde on alle $1$, ketjun hyötysuhde on pienempi kuin heikoimman vaiheen."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chain-formula",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "vesi",
+   "title": "Miksi vesivoimalan hyötysuhde on niin paljon suurempi?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Vesivoimalan hyötysuhde on noin $90\\,\\%$, lauhdevoimalaitoksen noin $40\\,\\%$.",
+     "f": false
+    },
+    {
+     "p": "Mikä selittää eron?",
+     "f": false
+    },
+    {
+     "p": "Vesivoimala **ei ole lämpövoimakone**: turbiini ottaa veden liike-energian suoraan.",
+     "f": "g1"
+    },
+    {
+     "p": "Lämpövoimakoneen on luovutettava lämpöä kylmempään ympäristöön.",
+     "f": "g2"
+    },
+    {
+     "p": "Lukuja ei voi verrata suoraan: vesivoimalan nimittäjä on **virtaavan veden teho**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/hydro",
+     "f": false
+    }
+   ],
+   "notes": "Lisää: tuulivoimalan $40$–$45\\,\\%$ ja aurinkopaneelin noin $20\\,\\%$. Nimittäjä on veden, tuulen tai säteilyn teho, ei ostettu polttoaine."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim",
+   "title": "Lauhdevoimalaitoksen sähköteho",
+   "box": "Esimerkki",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Polttoaineteho on $600\\,\\text{MW}$. Kattilan hyötysuhde on $0{,}910$, höyrykierron $0{,}440$ ja generaattorin ja muuntajan $0{,}950$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Mikä on sähköteho?",
+     "f": false
+    },
+    {
+     "p": "**b)** Mikä on koko laitoksen hyötysuhde?",
+     "f": false
+    },
+    {
+     "p": "**c)** Kuinka suuri teho siirtyy hukkalämpönä ympäristöön?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chain-ex",
+     "f": false
+    }
+   ],
+   "notes": "Anna hetki aikaa: arvio päässä ennen laskua."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Ratkaisu: sähköteho, hyötysuhde, hukka",
+   "box": "Ratkaisu",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Vaiheet ovat peräkkäin"
+    },
+    {
+     "math": "P_3 = \\eta_1\\,\\eta_2\\,\\eta_3\\,P_\\text{o}",
+     "main": true
+    },
+    {
+     "math": "P_3 = 0{,}910 \\cdot 0{,}440 \\cdot 0{,}950 \\cdot 600\\,\\text{MW} \\approx {n:p3:3}\\,\\text{MW}"
+    },
+    {
+     "h": "b) Koko ketju"
+    },
+    {
+     "math": "\\eta = \\eta_1\\,\\eta_2\\,\\eta_3 \\approx {n:eta:3}"
+    },
+    {
+     "h": "c) Loppu on hukkalämpöä"
+    },
+    {
+     "math": "P_\\text{h} = P_\\text{o} - P_3 = 600\\,\\text{MW} - {n:p3:3}\\,\\text{MW} \\approx {n:ph:3}\\,\\text{MW}"
+    },
+    {
+     "answer": "${P_3 \\approx {n:p3:3}\\,\\text{MW}}$, ${\\eta \\approx {n:eta:3}}$, ${P_\\text{h} \\approx {n:ph:3}\\,\\text{MW}}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bars",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: $\\eta$ on pienempi kuin heikoin vaihe $0{,}440$, ja se sopii noin $40\\,\\%$:iin. Sähkö ja hukka ovat yhteensä $600\\,\\text{MW}$. Pylväät: $P_1 = {n:p1:3}\\,\\text{MW}$, $P_2 \\approx {n:p2:3}\\,\\text{MW}$."
+  },
+  {
+   "type": "ennusta",
+   "id": "parannus",
+   "title": "Mitä vaihetta kannattaa parantaa?",
+   "box": "Ennusta",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Yhden vaiheen hyötysuhdetta saadaan paremmaksi $0{,}02$. Mikä valinta lisää sähköä eniten?",
+     "f": false
+    },
+    {
+     "p": "**A** kattila",
+     "f": false
+    },
+    {
+     "p": "**B** höyrykierto",
+     "f": false
+    },
+    {
+     "p": "**C** generaattori ja muuntaja",
+     "f": false
+    },
+    {
+     "p": "**D** sama lisäys kaikissa",
+     "f": false
+    },
+    {
+     "p": "**B:** höyrykierto, noin $+{n:d2:2}\\,\\text{MW}$."
+    },
+    {
+     "p": "Kattila noin $+{n:d1:2}\\,\\text{MW}$, generaattori noin $+{n:d3:2}\\,\\text{MW}$."
+    },
+    {
+     "p": "Pienimmässä kertoimessa sama $0{,}02$ on suhteessa suurin lisäys."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chain-up",
+     "f": false
+    }
+   ],
+   "notes": "Huomaa: lämpövoimakoneen rajoitus koskee höyrykiertoa, joten sitä ei voi parantaa rajattomasti."
+  },
+  {
+   "type": "tilanne",
+   "id": "lauhdutin",
+   "title": "Mihin lauhduttimen lämpö menee?",
+   "box": "Tutki",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/condenser",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Jäähdytysvesi lämpenee, kun höyry tiivistyy.",
+     "f": false
+    },
+    {
+     "math": "P_\\text{L} = c\\,q_m\\,\\Delta T"
+    },
+    {
+     "p": "$c$ = veden ominaislämpökapasiteetti"
+    },
+    {
+     "p": "$q_m$ = vesivirta ($\\text{kg/s}$)"
+    },
+    {
+     "p": "$\\Delta T$ = veden lämpötilan nousu"
+    },
+    {
+     "p": "$P_\\text{L}$ on hukkalämmön suurin osa, ei koko hukkalämpö."
+    }
+   ],
+   "notes": "Kaava tulee lämpömäärästä $Q = cm\\,\\Delta T$ jakamalla ajalla $t$."
+  },
+  {
+   "type": "ennusta",
+   "id": "chp-ennuste",
+   "title": "Yhteistuotanto: mitä sähköteholle käy?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Lauhduttimen lämpö johdetaan kaukolämpöverkkoon. Polttoaineteho pysyy samana.",
+     "f": false
+    },
+    {
+     "p": "**A** Sähköteho pysyy samana.",
+     "f": false
+    },
+    {
+     "p": "**B** Se pienenee yhtä paljon kuin lämpöä saadaan.",
+     "f": false
+    },
+    {
+     "p": "**C** Se pienenee, mutta paljon vähemmän.",
+     "f": false
+    },
+    {
+     "p": "**D** Se kasvaa.",
+     "f": false
+    },
+    {
+     "p": "Valitse ensin. Vastaus näkyy seuraavan kalvon kuvaajasta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chp",
+     "f": false
+    }
+   ],
+   "notes": "Kysy perustelu: mistä kaukolämmön energia on peräisin?"
+  },
+  {
+   "type": "tilanne",
+   "id": "yhteistuotanto",
+   "title": "Sähkön ja lämmön yhteistuotanto",
+   "box": "Sovellus",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/chp-graph",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Esimerkkilaitos, $P_\\text{o} = 400\\,\\text{MW}$.",
+     "f": false
+    },
+    {
+     "p": "Kerroksen korkeus on teho. Kerrokset ovat yhteensä aina $400\\,\\text{MW}$.",
+     "f": false
+    },
+    {
+     "p": "**C:** sähkö $160 \\to 120\\,\\text{MW}$, mutta lämpöä saadaan $232\\,\\text{MW}$."
+    },
+    {
+     "math": "\\eta_\\text{kok} = \\frac{P_\\text{s} + P_\\text{k}}{P_\\text{o}}"
+    },
+    {
+     "p": "Kokonaishyötysuhde on jopa noin $85 \\ldots 90\\,\\%$."
+    }
+   ],
+   "notes": "Höyry lauhdutetaan korkeammassa lämpötilassa, jotta kaukolämpövesi lämpenee riittävästi. Siksi turbiinista saadaan vähemmän sähköä. Täydellä kaukolämmöllä $(120 + 232)/400 = 88\\,\\%$."
+  },
+  {
+   "type": "pohdi",
+   "id": "arvo",
+   "title": "Onko kaukolämpö yhtä arvokasta kuin sähkö?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Laitoksen kokonaishyötysuhde on $85\\,\\%$. Onko sen tuotto yhtä arvokas kuin $85\\,\\%$ sähkönä? Entä kesällä?",
+     "f": false
+    },
+    {
+     "p": "**Ei ole.** Sähköä voi käyttää mihin tahansa ja siirtää satoja kilometrejä."
+    },
+    {
+     "p": "Kaukolämpöä käytetään lähinnä lämmitykseen, ja verkko ulottuu vain kaupunkiin."
+    },
+    {
+     "p": "Kesällä lämmön tarve on yleensä pienempi kuin talvella."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/room",
+     "f": false
+    }
+   ],
+   "notes": "Kaukolämpöä voidaan käyttää myös jäähdytyksen tuottamiseen ja teollisuuden lämpöprosesseihin."
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Kooste: minne polttoaineen energia menee?",
+   "box": "Kooste",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Energia **säilyy**: hukkalämpö ei katoa.",
+     "f": false
+    },
+    {
+     "math": "\\eta = \\frac{P_\\text{a}}{P_\\text{o}}, \\qquad \\eta = \\eta_1\\,\\eta_2\\,\\eta_3"
+    },
+    {
+     "p": "Suurin häviö: **lauhduttimen lämpö**."
+    },
+    {
+     "p": "Yhteistuotanto hyödyntää siitä osan kaukolämpönä."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sankey-end",
+     "f": false
+    }
+   ],
+   "notes": "Loppukysymys: miksi polttoaineen energiaa tarvitaan noin $2{,}5$ kertaa sähköenergian verran, ja miten loppu voitaisiin hyödyntää?"
+  }
+ ]
+}

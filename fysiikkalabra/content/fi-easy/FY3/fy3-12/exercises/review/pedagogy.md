@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2a51025bc13f4e17
+CONTENT-HASH: ccbf3ffec03ab969
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi-easy/FY3/fy3-12/exercises/exercises.json:128 — "Kun molemmat suunnat lasketaan yhteen" voi kuulostaa siltä, että siirtymät summataan — "Kun molemmat suunnat otetaan huomioon, kaiken kaikkiaan lämpöä siirtyy sisältä ulos, ..." (sama myös riveillä 113 ja 125).
+- content/fi-easy/FY3/fy3-12/exercises/solutions.md:95 — ehto ja seuraus ovat nyt erillisinä lauseina ilman sidesanaa — aloita jälkimmäinen lause: "Siksi energian säilymislain mukaan ..."
 
 ## Checked
-- Delta: L1-08 vastaus, oikea vaihtoehto ja palautteet sanovat saman asian.
-- Palaute korjaa edelleen "yhtä paljon kumpaankin suuntaan" -käsityksen.
-- Vastausta ei paljasteta ennen valintaa.
-- Kuvakaappauksia ei avattu.
+- Delta: flask task: conservation of energy now leads directly to the equality of the coffee's energy decrease and Pt.
+- Condition and law are now in the right order; symbols, numbers and answers unchanged.
+- Judged from the packet diff; captures not opened.

@@ -94,7 +94,7 @@ If the percentages had been given only as whole numbers, the difference $30 - 29
 ## fy3-12-L3-01
 **Given:** $m = 0.60\,\text{kg}$, $P = 1.4\,\text{W}$, $t = 10.0\,\text{h}$; from the table $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ (coffee like water)
 **Find:** the cooling of the coffee $\Delta T$ in kelvins, and an explanation of which ways of heat transfer the vacuum and the shiny surfaces prevent and through which route heat still escapes
-**Principle:** The coffee loses only as much heat as escapes from the flask, so energy is conserved: the decrease in the internal energy of the coffee is equal to the escaping energy $Pt$. The coffee only cools and its phase does not change, so use $Q = cm\Delta T$.
+**Principle:** The coffee loses only as much heat as escapes from the flask, so by conservation of energy the decrease in the internal energy of the coffee is equal to the escaping energy $Pt$. The coffee only cools and its phase does not change, so use $Q = cm\Delta T$.
 **Formula:** $$\begin{aligned} Q &= cm\Delta T \\ Q &= Pt \\ cm\Delta T &= Pt \\ \Delta T &= \dfrac{Pt}{cm} \end{aligned}$$
 **Conversions:** The time is converted to seconds, because the power is in watts, that is, joules per second: $t = 10.0 \cdot 3600\,\text{s} = 36\,000\,\text{s}$. The mass is already in kilograms.
 **Substitution:** $\Delta T = \dfrac{1.4\,\text{W} \cdot 36\,000\,\text{s}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.60\,\text{kg}} = \dfrac{50\,400\,\text{J}}{2514\,\tfrac{\text{J}}{\text{K}}} \approx 20.05\,\text{K}$

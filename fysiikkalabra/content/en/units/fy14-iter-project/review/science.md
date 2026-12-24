@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b1c6c1560a62a2d3
+CONTENT-HASH: 938f3bf1ad6198af
 
 ## Blocking
 None.
@@ -8,5 +8,7 @@ None.
 None.
 
 ## Checked
-- Delta review only (diff origin/main..4d202cbb, and the text around it); the rest of the unit was not judged again.
-- Only the shared timeline.json changed. The changed cards (h-mode-1982, west-1337-2025) are not among the eight ids this unit's timeline shows, so nothing the student sees here has changed. The unit's own files have no diff.
+Delta review of commit 17749dc609, not a full review: only the changed places and the paragraph, question or figure around them were judged.
+
+- Only the shared timeline.json changed. The timeline here is limited to eight ids; neither bethe-1938 nor plt-1975 is among them, so nothing the student sees has changed.
+- Nothing in the unit depends on the exact date or on aluminium.

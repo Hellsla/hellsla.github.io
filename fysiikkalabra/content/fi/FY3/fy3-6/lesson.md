@@ -67,7 +67,7 @@ Kappaleen lämpökapasiteetti on $C = 300\,\text{J/K}$. Kuinka paljon energiaa t
 Lämpökapasiteetti kertoo energian yhtä kelviniä kohti, joten tarvitaan $300\,\text{J/K} \cdot 4{,}0\,\text{K} = 1200\,\text{J}$.
 ```
 
-Eristetyssä astiassa energia säilyy, kun astian omaa lämpökapasiteettia ei oteta huomioon. Kuuman kappaleen $1$ luovuttama lämpömäärä on yhtä suuri kuin kylmän kappaleen $2$ vastaanottama:
+Astia on eristetty, eikä sen omaa lämpökapasiteettia oteta huomioon. Energian säilymislain mukaan kuuman kappaleen $1$ luovuttama lämpömäärä on yhtä suuri kuin kylmän kappaleen $2$ vastaanottama:
 ```latex
 Q_\text{luovutettu} = Q_\text{vastaanotettu}
 ```
@@ -144,7 +144,7 @@ Kysytään metallin ominaislämpökapasiteettia $c_\text{m}$.
 
 <!-- vaihe -->
 
-**Periaate.** Energia säilyy. Kun kalorimetri ja ilma eivät ota lämpöä, metallin luovuttama lämpömäärä on yhtä suuri kuin veden vastaanottama. Kumpikin vain lämpenee tai jäähtyy eikä olomuoto muutu, joten kummallekin pätee $Q = c m \Delta T$. Lopussa molemmat ovat samassa lämpötilassa $T$.
+**Periaate.** Kalorimetri ja ilma eivät ota lämpöä, joten energian säilymislain mukaan metallin luovuttama lämpömäärä on yhtä suuri kuin veden vastaanottama. Kumpikin vain lämpenee tai jäähtyy eikä olomuoto muutu, joten kummallekin pätee $Q = c m \Delta T$. Lopussa molemmat ovat samassa lämpötilassa $T$.
 
 <!-- vaihe -->
 

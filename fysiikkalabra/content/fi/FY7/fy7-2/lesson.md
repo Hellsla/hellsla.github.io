@@ -53,7 +53,7 @@
 ## Ydinajatus
 
 ### Sähkökenttä kiihdyttää
-Luvussa *Homogeeninen sähkökenttä* todettiin, että sähkökentässä varattuun hiukkaseen vaikuttaa sähköinen voima $\overline{F}_\text{s} = q\overline{E}$, missä $q$ on hiukkasen varaus etumerkkeineen. Positiiviseen hiukkaseen voima osoittaa kentän $\overline{E}$ suuntaan, negatiiviseen vastakkaiseen suuntaan. Voiman suuruus riippuu vain varauksen suuruudesta $|q|$, ei sen etumerkistä. Kun hiukkanen kulkee kiihdyttävän jännitteen $U$ yli, kenttä tekee siihen työn $W = |q|U$ (luku *Potentiaalienergia ja potentiaali sähkökentässä*), ja työ kasvattaa hiukkasen liike-energiaa. Levosta lähtevälle hiukkaselle pätee siis
+Luvussa *Homogeeninen sähkökenttä* todettiin, että sähkökentässä varattuun hiukkaseen vaikuttaa sähköinen voima $\overline{F}_\text{s} = q\overline{E}$, missä $q$ on hiukkasen varaus etumerkkeineen. Positiiviseen hiukkaseen voima osoittaa kentän $\overline{E}$ suuntaan, negatiiviseen vastakkaiseen suuntaan. Voiman suuruus riippuu varauksen suuruudesta $|q|$ ja kentän voimakkuudesta, ei varauksen etumerkistä. Kun hiukkanen kulkee kiihdyttävän jännitteen $U$ yli, kenttä tekee siihen työn $W = |q|U$ (luku *Potentiaalienergia ja potentiaali sähkökentässä*), ja työ kasvattaa hiukkasen liike-energiaa. Levosta lähtevälle hiukkaselle pätee siis
 ```latex
 \begin{aligned}
 F_\text{s} &= |q|E \\
@@ -120,7 +120,7 @@ Kun hiukkanen liikkuu kohtisuorassa homogeenista magneettikenttää vastaan, mag
 r &= \frac{m v}{|q| B}
 \end{aligned}
 ```
-missä $r$ on ympyräradan säde (m) ja $m$ hiukkasen massa (kg). Säde on suoraan verrannollinen hiukkasen massaan ja vauhtiin ja kääntäen verrannollinen varauksen suuruuteen ja kenttään. Raskas tai nopea hiukkanen kaartuu loivasti, voimakas kenttä taivuttaa radan tiukalle. Kaava pätee, kun vauhti on pieni valon nopeuteen verrattuna. Alla oleva kuvaaja näyttää säteen $r$; simulaation ilmaisimella osumakohdan etäisyys raosta on halkaisija $d = 2r$. Kierrosaika on radan pituus jaettuna vauhdilla.
+missä $r$ on ympyräradan säde (m) ja $m$ hiukkasen massa (kg). Säde on suoraan verrannollinen hiukkasen massaan ja vauhtiin ja kääntäen verrannollinen varauksen suuruuteen ja kenttään. Raskas tai nopea hiukkanen kaartuu loivasti, voimakas kenttä taivuttaa radan tiukalle. Kaava pätee, kun vauhti on pieni valon nopeuteen verrattuna. Kierrosaika on radan pituus jaettuna vauhdilla. Alla oleva kuvaaja näyttää säteen $r$; simulaation ilmaisimella osumakohdan etäisyys raosta on halkaisija $d = 2r$.
 
 <svg data-fig="r-graph" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja mittakaavassa: ympyräradan säde r senttimetreinä hiukkasen vauhdin v funktiona, kun magneettikenttä on 0,20 teslaa. Protonin suora nousee origosta arvoon 10,4 cm vauhdilla 2,0 miljoonaa metriä sekunnissa, deuteronin suora kaksi kertaa jyrkemmin arvoon 20,9 cm. Säde on suoraan verrannollinen vauhtiin ja massaan. Kuvaaja näyttää säteen r, ei halkaisijaa 2r." style="max-width:100%;font-size:24px">
   <line x1="178" y1="286" x2="178" y2="52" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -188,7 +188,7 @@ Massaspektrometrissä nopeusvalitsimesta tulevat ionit, joiden vauhti on siis ti
 ```latex
 m = \frac{|q| B_2 r}{v}
 ```
-Samalla vauhdilla ja varauksella radan säde on suoraan verrannollinen massaan, joten raskaammat ionit osuvat kauemmas. Näin erotetaan saman alkuaineen isotoopit, jotka eroavat toisistaan vain massaltaan: radiohiiliajoituksessa hiili-14-ionit erotetaan ja lasketaan erikseen hiili-12-ioneista. Massaspektrometrillä tunnistetaan myös esimerkiksi dopingaineita ja ympäristömyrkkyjä.
+Samalla vauhdilla ja varauksella radan säde on suoraan verrannollinen massaan, joten raskaammat ionit osuvat kauemmas. Näin erotetaan saman alkuaineen isotoopit. Isotoopit ovat saman alkuaineen atomeja, joiden ytimissä on eri määrä neutroneja. Siksi niiden massat ovat erilaiset. Radiohiiliajoituksessa hiili-14-ionit erotetaan ja lasketaan erikseen hiili-12-ioneista. Massaspektrometrillä tunnistetaan myös esimerkiksi dopingaineita ja ympäristömyrkkyjä.
 
 <svg data-fig="spectrometer" viewBox="0 0 600 410" role="img" aria-label="Periaatekuva, ei mittakaavassa: massaspektrometri. Vasemmalla ionilähde. Ionit kulkevat ensin nopeusvalitsimen läpi: levyjen välillä sähkökenttä osoittaa ylöspäin ja magneettikenttä paperista ulos, ja suoraan kulkevaan ioniin vaikuttavat yhtä suuret vastakkaiset voimat, sähköinen ylös ja magneettinen alas. Raon jälkeen ionit kaartuvat toisessa magneettikentässä puoliympyrän ja osuvat ilmaisimeen. Raskaampien ionien puoliympyrä on suurempi, joten ne osuvat kauemmas raosta. Osumakohdan etäisyys raosta on radan halkaisija 2r." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-2-spectrometer.webp" x="0" y="0" width="600" height="415" preserveAspectRatio="none"/>
@@ -206,7 +206,7 @@ Samalla vauhdilla ja varauksella radan säde on suoraan verrannollinen massaan, 
 </svg>
 
 ## Hiukkaskiihdytin
-Hiukkaskiihdyttimessä tarvitaan molempia kenttiä. Koska magneettinen voima ei tee työtä, vain sähkökenttä voi kasvattaa hiukkasen energiaa: aina kun hiukkanen kulkee kiihdytysvälin jännitteen $U$ yli, sen liike-energia kasvaa $|q|U$:n verran. Magneetit puolestaan taivuttavat ja kohdistavat hiukkassuihkua. Rengaskiihdyttimessä sama hiukkanen kulkee saman kiihdytysvälin läpi yhä uudelleen. Kun vauhti kasvaa, magneettikenttää vahvistetaan, jotta radan säde $r = mv : (|q|B)$ pysyy samana ja hiukkaset pysyvät renkaassa.
+Hiukkaskiihdyttimessä tarvitaan molempia kenttiä. Koska magneettinen voima ei tee työtä, vain sähkökenttä voi kasvattaa hiukkasen energiaa: aina kun hiukkanen kulkee kiihdytysvälin jännitteen $U$ yli, sen liike-energia kasvaa $|q|U$:n verran. Magneetit puolestaan taivuttavat ja kohdistavat hiukkassuihkua. Rengaskiihdyttimessä sama hiukkanen kulkee saman kiihdytysvälin läpi yhä uudelleen. Kun vauhti kasvaa, magneettikenttää vahvistetaan, jotta radan säde $r = mv : (|q|B)$ pysyy samana ja hiukkaset pysyvät renkaassa. Syklotronissa sen sijaan kenttä on vakio ja säde kasvaa.
 
 <figure class="unit-photo"><img src="pics/fy7/berkeley-cyclotron.webp" alt="Mustavalkoinen valokuva vuodelta 1939: kaksi miestä seisoo suuren syklotronin sähkömagneetin ja tyhjiökammion vieressä hallissa."><figcaption>Berkeleyn 60 tuuman syklotroni vuonna 1939. Valtava sähkömagneetti taivuttaa hiukkaset kierreradalle, jonka säde kasvaa vauhdin mukana; kenttä pysyy samana, ja sähkökenttä kiihdyttää niitä kahdesti kierroksella.</figcaption></figure>
 
@@ -329,5 +329,5 @@ Toinen virhe on unohtaa varauksen merkki. Oikean käden sääntö antaa voiman s
 - Sähkökenttä kiihdyttää varattua hiukkasta: voima on $\overline{F}_\text{s} = q\overline{E}$ ja sen suuruus $F_\text{s} = |q|E$, missä $q$ on varaus etumerkkeineen. Levosta lähtenyt hiukkanen saa kiihdyttävän jännitteen $U$ yli kulkiessaan liike-energian $E_\text{k} = |q|U$.
 - Magneettinen voima $F_\text{m} = |q|vB \sin\alpha$ vaikuttaa vain liikkuvaan varaukseen. Se on kohtisuorassa sekä nopeutta että kenttää vastaan; suunta positiiviselle varaukselle oikean käden säännöllä, negatiiviselle vastakkainen.
 - Magneettinen voima ei muuta vauhtia. Kohtisuorassa homogeenista kenttää vastaan liikkuva hiukkanen kiertää ympyrää, jonka säde on $r = mv : (|q|B)$.
-- Nopeusvalitsimesta pääsee suoraan läpi vain vauhti $v = E : B$. Massaspektrometri erottaa samalla vauhdilla liikkuvat ionit massan mukaan, koska säde on verrannollinen massaan.
+- Nopeusvalitsimesta pääsee suoraan läpi vain vauhti $v = E : B$. Massaspektrometri erottaa samalla vauhdilla liikkuvat, yhtä suuren varauksen ionit massan mukaan, koska säde on verrannollinen massaan.
 - Hiukkaskiihdyttimessä sähkökentät kasvattavat hiukkasten energiaa ja magneetit ohjaavat niiden rataa.

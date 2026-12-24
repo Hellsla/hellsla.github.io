@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 283493f4b88328b0
+CONTENT-HASH: cd6c1a5e3b105178
 
 ## Blocking
 (none)
@@ -8,5 +8,7 @@ CONTENT-HASH: 283493f4b88328b0
 (none)
 
 ## Checked
-- Delta: the explain criterion now says 'about eightfold' and quotes the table's 8.9, which is observable and fair to the data.
-- Wording changes ('identical' turbines, 'solve for') make prompts and hints clearer without disclosing more.
+- Delta: the hint's product is split between two math spans; the factors are unchanged.
+- The learning objective now says the power depends strongly on the wind speed; it no longer states the third-power law in advance.
+- The feedback for the 'eight times' option still repairs the error (speed is squared) and now ties it to one cubic metre of air, without revealing the third power.
+- Read the packet diff, the first question's feedback and the latest lesson.md wording changes in git; no captures, so the line breaks were not viewed.

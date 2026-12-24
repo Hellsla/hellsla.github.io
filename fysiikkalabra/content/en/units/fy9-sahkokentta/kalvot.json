@@ -1,0 +1,97 @@
+{
+ "title": "Electric field and the capacitor",
+ "calc": {"Q": "150*0.000001*300*1000", "W": "0.5*150*0.000001*300*300", "P": "0.5*150*0.000001*300*300/0.0015/1000"},
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · review", "fig": "fy9-sahkokentta/hero", "keys": ["Charge, force and field", "Potential and the capacitor", "Components and safety"],
+   "notes": "Review lesson: prediction, summary, recognising the law, common mistakes, one worked example and discussion."},
+
+  {"type": "ennusta", "id": "ennuste", "title": "What is the electric field at point P?", "cols": "c46",
+   "left": [{"p": "Two equal positive charges. P is exactly halfway between them.", "f": false},
+     {"options": [{"text": "Zero", "right": true}, {"text": "Points to the right"}, {"text": "Points to the left"}], "f": false},
+     {"p": "**Zero:** the fields of the two charges are equally strong and point in opposite directions."}],
+   "right": [{"fig": "kalvo/kaksi", "f": false}],
+   "notes": "Everyone chooses and justifies before the reveal. Fields are added as vectors."},
+
+  {"type": "muistiinpano", "id": "kentta", "title": "Charge, force and field", "cols": "c46",
+   "left": [{"math": "F_E = k\\,\\frac{Q_1 Q_2}{r^2}", "main": true},
+     {"math": "\\overline{F}_E = Q\\overline{E}", "main": true, "f": "k"},
+     {"symbols": [["$Q$", "charge ($\\text{C}$)"], ["$Q_1$, $Q_2$", "charge magnitudes ($\\text{C}$)"], ["$r$", "distance ($\\text{m}$)"], ["$E$", "field strength ($\\text{V/m} = \\text{N/C}$)"]], "f": "k"},
+     {"p": "On a **positive** charge the force points along the field, on a **negative** charge against it."}],
+   "right": [{"fig": "kalvo/voima", "f": false}]},
+
+  {"type": "muistiinpano", "id": "potentiaali", "title": "Potential and energy", "cols": "c46",
+   "left": [{"math": "W = QU", "main": true},
+     {"math": "U = Ed", "f": "u"},
+     {"p": "$U = Ed$ holds only in a uniform field, for example between parallel plates.", "f": "u"},
+     {"h": "A particle starting from rest"},
+     {"math": "\\tfrac{1}{2}mv^2 = |Q|\\,U", "main": true}],
+   "right": [{"fig": "kalvo/levyt", "f": false}]},
+
+  {"type": "teoria", "id": "kondensaattori", "title": "The capacitor", "cols": "c46",
+   "left": [{"math": "Q = CU, \\quad W = \\tfrac{1}{2}CU^2", "main": true, "f": false},
+     {"math": "C = \\varepsilon_0 \\varepsilon_\\text{r}\\frac{A}{d}"},
+     {"p": "**Connected** to the source: the voltage stays the same."},
+     {"p": "**Disconnected:** the charge stays the same."},
+     {"p": "Breakdown when $E$ exceeds the dielectric strength: $U_\\text{max} = E_\\text{max} d$."}],
+   "right": [{"fig": "kalvo/konde", "f": false}]},
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Plates apart: what happens to the voltage?", "sim": "fy6-13", "poster": "fy9-sahkokentta/hero", "notes": "Compare the source connected and disconnected. First ask whether the charge or the voltage stays constant, then change the distance."},
+
+  {"type": "teoria", "id": "komponentit", "title": "Components and safety", "cols": "c46",
+   "left": [{"p": "An **LED** conducts in the forward direction, and its voltage $U_\\text{D}$ stays almost the same.", "f": false},
+     {"math": "R = \\frac{U - U_\\text{D}}{I}", "main": true},
+     {"p": "A **fuse** protects the wiring, a **residual current device** the person."},
+     {"p": "The danger comes from a current through the body, driven by the voltage between two points: $I = \\tfrac{U}{R}$."}],
+   "right": [{"fig": "fy9-sahkokentta/etuvastus", "f": false}]},
+
+  {"type": "teoria", "id": "tunnista", "title": "How do I recognise what I need?",
+   "left": [{"fig": "kalvo/tunnista", "f": false}],
+   "notes": "Ask the class first: which word or picture in the task tells you the law?"},
+
+  {"type": "pohdi", "id": "virhe-suunta", "title": "Mistake 1: is the force always along the field?", "cols": "c46",
+   "left": [{"p": "The field points to the right. Which way is the force on a negative charge?", "f": false},
+     {"p": "**To the left.** $\\overline{F} = Q\\overline{E}$, and $Q$ is negative.", "f": "x"},
+     {"p": "Field lines show the direction of the force only for a positive charge."}],
+   "right": [{"fig": "kalvo/voima-q", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-nelio", "title": "Mistake 2: three times the distance", "cols": "c46",
+   "left": [{"p": "The distance between the charges is tripled. How large is the force?", "f": false},
+     {"p": "**One ninth** of the original, because $F \\propto \\tfrac{1}{r^2}$.", "f": "x"},
+     {"p": "In the graph, $2r$ gives a quarter of the force."}],
+   "right": [{"fig": "kalvo/nelio", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-energia", "title": "Mistake 3: a capacitor's energy is not $QU$", "cols": "c46",
+   "left": [{"p": "The source moves the charge $Q$ at the voltage $U$. Why does the capacitor store only half?", "f": false},
+     {"math": "W = \\tfrac{1}{2}QU", "main": true, "f": "x"},
+     {"p": "The voltage rises from zero to $U$ while charging, so the energy is the area of a **triangle**."},
+     {"p": "The other half becomes internal energy of the wires."}],
+   "right": [{"fig": "kalvo/pinta", "f": false}]},
+
+  {"type": "esimerkki", "id": "esim", "title": "A camera flash", "cols": "c46",
+   "left": [{"p": "The capacitor of a flash unit has a capacitance of $150\\,\\mu\\text{F}$, and it is charged to $300\\,\\text{V}$. During the flash the capacitor discharges in $1.5$ milliseconds.", "f": false},
+     {"p": "**a)** How much charge and energy does the capacitor hold?", "f": false},
+     {"p": "**b)** What is the average power of the discharge?", "f": false}],
+   "right": [{"fig": "kalvo/salama", "f": false}]},
+
+  {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Solution: a camera flash", "cols": "c64",
+   "left": [{"h": "a) Capacitor law and energy"},
+     {"math": "Q = CU = 150 \\cdot 10^{-6}\\,\\text{F} \\cdot 300\\,\\text{V} = {n:Q:2}\\,\\text{mC}"},
+     {"math": "W = \\tfrac{1}{2}CU^2 = \\tfrac{1}{2} \\cdot 150 \\cdot 10^{-6}\\,\\text{F} \\cdot (300\\,\\text{V})^2 \\approx {n:W:2}\\,\\text{J}"},
+     {"h": "b) Power is energy divided by time"},
+     {"math": "P = \\frac{W}{t} = \\frac{{n:W:3}\\,\\text{J}}{1.5 \\cdot 10^{-3}\\,\\text{s}} = {n:P:2}\\,\\text{kW}", "main": true},
+     {"answer": "$Q = {n:Q:2}\\,\\text{mC}$, $W \\approx {n:W:2}\\,\\text{J}$ and $P \\approx {n:P:2}\\,\\text{kW}$"}],
+   "right": [{"fig": "kalvo/salama", "f": false}],
+   "notes": "Sense check: the energy is small, but the short time makes the power large."},
+
+  {"type": "pohdi", "id": "kipina", "title": "Why does a spark of thousands of volts only sting?", "cols": "c46",
+   "left": [{"p": "A spark from a door handle is about $3\\,\\text{mm}$ long. The dielectric strength of air is about $3\\,\\text{MV/m}$. What can you conclude?", "f": false},
+     {"p": "The **voltage** is about $U = Ed \\approx 9\\,\\text{kV}$, if the field in the gap is taken as uniform."},
+     {"p": "The **charge** is small, because the body is a small capacitor ($C$ about $100\\,\\text{pF}$): $Q \\approx 0.9\\,\\mu\\text{C}$, $W \\approx 4\\,\\text{mJ}$."},
+     {"p": "A dangerous current would carry far more charge through the body."}],
+   "right": [{"fig": "kalvo/kipina", "f": false}]},
+
+  {"type": "teoria", "id": "kooste", "title": "Summary", "cols": "c46",
+   "left": [{"list": ["**Force:** $F = QE$, direction from the sign of the charge.", "**Energy:** $W = QU$, from rest $\\tfrac{1}{2}mv^2 = |Q|U$.", "**Capacitor:** connected, $U$ stays the same; disconnected, $Q$ does.", "Between the plates the field is uniform.", "$U = Ed$ only in a uniform field."]}],
+   "right": [{"fig": "kalvo/konde", "f": false}]}
+ ]
+}

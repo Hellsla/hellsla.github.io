@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "Ilmanvastus otetaan mukaan voimakuvioon ja liikeyhtälöön laadullisena, nopeutta vastustavana voimana: simulaation hypyistä nähdään, että putoavan kappaleen nopeus asettuu rajanopeuteen, kun $F_\\text{v} = G$, että raskaammalla on suurempi rajanopeus ja että varjon auetessa kokonaisvoima osoittaa ylös, vaikka liike on alas.",
   "learn": [
-    "selittämään, miksi putoavan kappaleen nopeus asettuu rajanopeuteen ja miten massa ja muoto vaikuttavat siihen.",
+    "selittämään voimien avulla, miten putoavan kappaleen nopeus muuttuu ja miten massa ja muoto vaikuttavat siihen.",
     "piirtämään voimakuvion putoavalle ja nousevalle kappaleelle, kun ilmanvastusta ei jätetä huomiotta.",
     "laskemaan kiihtyvyyden tai ilmanvastuksen liikeyhtälöstä, myös kun kokonaisvoima osoittaa liikettä vastaan."
   ],
@@ -15,8 +15,8 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Laskuvarjohyppääjä astuu ulos lentokoneesta noin neljän kilometrin korkeudessa. Ensimmäisten sekuntien aikana hänen nopeutensa kasvaa nopeasti, mutta noin kymmenen sekunnin kuluttua rannetietokoneen lukema lähes lakkaa kasvamasta ja asettuu noin $200\\,\\text{km/h}$:iin, vaikka hyppääjä putoaa vielä kymmeniä sekunteja. Kun varjo aukeaa, nopeus pienenee muutamassa sekunnissa alle $20\\,\\text{km/h}$:iin.",
-      "question": "Miksi nopeus lakkaa kasvamasta, vaikka paino vetää hyppääjää alas koko ajan, ja mitä voimille tapahtuu, kun varjo aukeaa?"
+      "text": "Laskuvarjohyppääjä astuu ulos lentokoneesta noin neljän kilometrin korkeudessa. Hän putoaa lähes minuutin, ennen kuin varjo aukeaa.",
+      "question": "Miten hyppääjän nopeus muuttuu putoamisen aikana, ja mitkä voimat sen määräävät?"
     },
     {
       "id": "kertaus",
@@ -25,20 +25,20 @@
       "title": "Kertaa: kokonaisvoima ja hidastuminen",
       "fbd": "identify",
       "optional": true,
-      "prompt": "Varjo on juuri auennut. Hyppääjä liikkuu yhä alaspäin, mutta hänen nopeutensa pienenee. Mihin suuntaan hyppääjään vaikuttava kokonaisvoima osoittaa?",
+      "prompt": "Hissi liikkuu alaspäin, ja sen nopeus pienenee, kun se lähestyy kerrosta. Mihin suuntaan hissiin vaikuttava kokonaisvoima osoittaa?",
       "choices": [
         {
           "text": "Ylöspäin, koska nopeus alaspäin pienenee.",
           "correct": true,
-          "feedback": "Oikein. Luvussa *Newtonin toinen laki* opit, että kokonaisvoima ja kiihtyvyys osoittavat samaan suuntaan. Hyppääjä hidastuu, joten kiihtyvyys osoittaa liikettä vastaan eli ylöspäin. Tässä luvussa selviää, mikä voima on silloin painoa suurempi."
+          "feedback": "Oikein. Luvussa *Newtonin toinen laki* opit, että kokonaisvoima ja kiihtyvyys osoittavat samaan suuntaan. Hissi hidastuu, joten kiihtyvyys osoittaa liikettä vastaan eli ylöspäin. Tässä luvussa sama päättely tehdään laskuvarjohyppääjälle."
         },
         {
-          "text": "Alaspäin, liikkeen suuntaan, koska hyppääjä liikkuu yhä alaspäin.",
+          "text": "Alaspäin, liikkeen suuntaan, koska hissi liikkuu yhä alaspäin.",
           "feedback": "Liike ei aiheuta voimaa, eikä kokonaisvoima osoita aina liikkeen suuntaan. Jos kokonaisvoima osoittaisi alaspäin, nopeus alaspäin kasvaisi. Nopeus pienenee, joten kokonaisvoima osoittaa ylöspäin, liikettä vastaan."
         },
         {
-          "text": "Kokonaisvoima on nolla, koska hyppääjä liikkuu yhä.",
-          "feedback": "Jos kokonaisvoima olisi nolla, hyppääjän nopeus ei muuttuisi. Nopeus pienenee, joten kokonaisvoima ei ole nolla vaan osoittaa ylöspäin."
+          "text": "Kokonaisvoima on nolla, koska hissi liikkuu yhä.",
+          "feedback": "Jos kokonaisvoima olisi nolla, hissin nopeus ei muuttuisi. Nopeus pienenee, joten kokonaisvoima ei ole nolla vaan osoittaa ylöspäin."
         }
       ]
     },

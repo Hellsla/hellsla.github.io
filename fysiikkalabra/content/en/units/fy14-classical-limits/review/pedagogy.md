@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f18511ddc758753c
+CONTENT-HASH: 42dd3bd36c31e3aa
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta review only (diff origin/main..HEAD of this unit since its previous PASS, not the whole unit). Ratio 10 000 : 6000 = 1.67 and 483 nm : 1.67 = 289 nm recomputed; consistent within the solution. No browser rendering: the Python here lacks the markdown and playwright modules.
+Delta review of commit 17749dc609, not a full review. The only change is in the shared timeline.json (Bethe card date removed; PLT card says "metal limiter"). The built page shows the Bethe card with the year only; the unit's ordering task and text do not depend on the exact day (text search). The PLT card is not on this page.

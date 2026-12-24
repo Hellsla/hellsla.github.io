@@ -308,7 +308,7 @@
       "hints": [
         "Mikä energia muuttuu sähköksi? Mitä virtaama $12\\,\\text{m}^3\\text{/s}$ kertoo?",
         "Käytä vesivoimalan tehon kaavaa $P = \\eta\\rho Q g h$.",
-        "$P = 0{,}85 \\cdot 1000 \\cdot 12 \\cdot 9{,}81 \\cdot 8{,}0\\,\\text{W}$; muunna lopuksi kilowateiksi."
+        "$P = 0{,}85 \\cdot 1000 \\cdot 12 \\cdot{}$ $9{,}81 \\cdot 8{,}0\\,\\text{W}$; muunna lopuksi kilowateiksi."
       ],
       "mistakes": [
         {

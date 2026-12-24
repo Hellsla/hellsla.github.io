@@ -1,0 +1,516 @@
+{
+ "title": "Energy production and the efficiency of power plants",
+ "calc": {
+  "p1": "0.910*600",
+  "p2": "0.910*0.440*600",
+  "p3": "0.910*0.440*0.950*600",
+  "eta": "0.910*0.440*0.950",
+  "ph": "600-0.910*0.440*0.950*600",
+  "d1": "0.02*0.440*0.950*600",
+  "d2": "0.910*0.02*0.950*600",
+  "d3": "0.910*0.440*0.02*600"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · chapter 15",
+   "fig": "kalvo/title",
+   "keys": [
+    "The **energy chain** in a power plant",
+    "Efficiency $\\eta$ and waste heat",
+    "**Combined** heat and power production"
+   ],
+   "notes": "Opening question: why is about $2.5$ times as much fuel energy needed as the electricity obtained?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-vaihe",
+   "title": "At which step is the most energy lost?",
+   "box": "Predict",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The fuel power is $500\\,\\text{MW}$, but the electricity obtained is $200\\,\\text{MW}$.",
+     "f": false
+    },
+    {
+     "p": "**A** in the boiler (flue gases)",
+     "f": false
+    },
+    {
+     "p": "**B** in the turbine and condenser",
+     "f": false
+    },
+    {
+     "p": "**C** in the generator and transformer",
+     "f": false
+    },
+    {
+     "p": "**D** the same amount at every step",
+     "f": false
+    },
+    {
+     "p": "Note down your guess. The answer will soon show in the flow diagram."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chain-q",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses and justifies to a partner. Do not reveal yet: the answer is on slide 4."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "maaritelma",
+   "title": "Energy chain",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A power plant **does not produce energy** but **converts** it."
+    },
+    {
+     "p": "An **energy chain** is a series of steps in which energy turns into electricity."
+    },
+    {
+     "p": "Energy is conserved, but in every step part of it is transferred **as heat to the surroundings** (waste heat)."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy3/iru-turbine-generator.webp",
+     "alt": "A turbine and a blue generator in the machine hall of a power plant, with a worker beside them.",
+     "f": false
+    },
+    {
+     "p": "Turbine and generator, Iru (Estonia).",
+     "f": false
+    }
+   ],
+   "notes": "Ask: what energy can there be at the start of the chain? (fuel, nuclear energy, water, wind, radiation)"
+  },
+  {
+   "type": "tilanne",
+   "id": "sankey",
+   "title": "Flow diagram of a condensing power plant",
+   "box": "Investigate",
+   "cols": "c73",
+   "left": [
+    {
+     "fig": "kalvo/sankey",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The width of each band shows the power to scale.",
+     "f": false
+    },
+    {
+     "p": "Most is lost in the **turbine and condenser** (answer B).",
+     "f": "h"
+    },
+    {
+     "p": "The electricity obtained is $40\\,\\%$ of the fuel power.",
+     "f": "h"
+    }
+   ],
+   "notes": "The biggest loss is the waste heat of the steam cycle. A heat engine cannot avoid it completely: part of the heat must be released to a colder environment."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "hyotysuhde",
+   "title": "Efficiency",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Efficiency** tells what fraction of the incoming energy is put to use.",
+     "f": false
+    },
+    {
+     "math": "\\eta = \\frac{W_\\text{a}}{W_\\text{o}} = \\frac{P_\\text{a}}{P_\\text{o}}",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$P_\\text{o}$",
+       "input power (in)"
+      ],
+      [
+       "$P_\\text{a}$",
+       "output power (useful)"
+      ],
+      [
+       "$W_\\text{o}$, $W_\\text{a}$",
+       "input work, output work"
+      ]
+     ]
+    },
+    {
+     "p": "**Power of waste heat** in a steadily running plant:"
+    },
+    {
+     "math": "P_\\text{h} = P_\\text{o} - P_\\text{a}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/eta-box",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ketju",
+   "title": "Steps in series: the efficiencies are multiplied",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The output power of a step is the input power of the next:",
+     "f": false
+    },
+    {
+     "math": "P_1 = \\eta_1 P_\\text{o}, \\quad P_2 = \\eta_2 P_1, \\quad P_3 = \\eta_3 P_2"
+    },
+    {
+     "math": "\\eta = \\frac{P_3}{P_\\text{o}} = \\eta_1\\,\\eta_2\\,\\eta_3",
+     "main": true
+    },
+    {
+     "p": "**Multiply**, do not add or take the mean."
+    },
+    {
+     "p": "When each efficiency is less than $1$, the efficiency of the chain is less than that of the weakest step."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chain-formula",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "vesi",
+   "title": "Why is the efficiency of a hydropower plant so much higher?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The efficiency of a hydropower plant is about $90\\,\\%$, of a condensing power plant about $40\\,\\%$.",
+     "f": false
+    },
+    {
+     "p": "What explains the difference?",
+     "f": false
+    },
+    {
+     "p": "A hydropower plant **is not a heat engine**: the turbine takes the kinetic energy of the water directly.",
+     "f": "g1"
+    },
+    {
+     "p": "A heat engine must release heat to a colder environment.",
+     "f": "g2"
+    },
+    {
+     "p": "The figures cannot be compared directly: for hydropower the denominator is the **power of the flowing water**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/hydro",
+     "f": false
+    }
+   ],
+   "notes": "More: a wind turbine has $40$–$45\\,\\%$ and a solar panel about $20\\,\\%$. The denominator is the power of water, wind or radiation, not bought fuel."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim",
+   "title": "Electric power of a condensing power plant",
+   "box": "Example",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The fuel power is $600\\,\\text{MW}$. The efficiency of the boiler is $0.910$, of the steam cycle $0.440$ and of the generator and transformer $0.950$.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is the electric power?",
+     "f": false
+    },
+    {
+     "p": "**b)** What is the efficiency of the whole plant?",
+     "f": false
+    },
+    {
+     "p": "**c)** How much power is transferred to the surroundings as waste heat?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chain-ex",
+     "f": false
+    }
+   ],
+   "notes": "Give a moment: a mental estimate before calculating."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: electric power, efficiency, waste",
+   "box": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) The steps are in series"
+    },
+    {
+     "math": "P_3 = \\eta_1\\,\\eta_2\\,\\eta_3\\,P_\\text{o}",
+     "main": true
+    },
+    {
+     "math": "P_3 = 0.910 \\cdot 0.440 \\cdot 0.950 \\cdot 600\\,\\text{MW} \\approx {n:p3:3}\\,\\text{MW}"
+    },
+    {
+     "h": "b) The whole chain"
+    },
+    {
+     "math": "\\eta = \\eta_1\\,\\eta_2\\,\\eta_3 \\approx {n:eta:3}"
+    },
+    {
+     "h": "c) The rest is waste heat"
+    },
+    {
+     "math": "P_\\text{h} = P_\\text{o} - P_3 = 600\\,\\text{MW} - {n:p3:3}\\,\\text{MW} \\approx {n:ph:3}\\,\\text{MW}"
+    },
+    {
+     "answer": "${P_3 \\approx {n:p3:3}\\,\\text{MW}}$, ${\\eta \\approx {n:eta:3}}$, ${P_\\text{h} \\approx {n:ph:3}\\,\\text{MW}}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bars",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: $\\eta$ is smaller than that of the weakest step, $0.440$, and it fits about $40\\,\\%$. The electricity and the waste add up to $600\\,\\text{MW}$. Bars: $P_1 = {n:p1:3}\\,\\text{MW}$, $P_2 \\approx {n:p2:3}\\,\\text{MW}$."
+  },
+  {
+   "type": "ennusta",
+   "id": "parannus",
+   "title": "Which step is worth improving?",
+   "box": "Predict",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The efficiency of one step is improved by $0.02$. Which choice increases the electricity the most?",
+     "f": false
+    },
+    {
+     "p": "**A** boiler",
+     "f": false
+    },
+    {
+     "p": "**B** steam cycle",
+     "f": false
+    },
+    {
+     "p": "**C** generator and transformer",
+     "f": false
+    },
+    {
+     "p": "**D** the same increase for all",
+     "f": false
+    },
+    {
+     "p": "**B:** steam cycle, about $+{n:d2:2}\\,\\text{MW}$."
+    },
+    {
+     "p": "Boiler about $+{n:d1:2}\\,\\text{MW}$, generator about $+{n:d3:2}\\,\\text{MW}$."
+    },
+    {
+     "p": "For the smallest factor, the same $0.02$ is the largest relative increase."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chain-up",
+     "f": false
+    }
+   ],
+   "notes": "Note: the heat engine limit applies to the steam cycle, so it cannot be improved without limit."
+  },
+  {
+   "type": "tilanne",
+   "id": "lauhdutin",
+   "title": "Where does the heat of the condenser go?",
+   "box": "Investigate",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/condenser",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The cooling water warms up as the steam condenses.",
+     "f": false
+    },
+    {
+     "math": "P_\\text{L} = c\\,q_m\\,\\Delta T"
+    },
+    {
+     "p": "$c$ = specific heat capacity of water"
+    },
+    {
+     "p": "$q_m$ = water flow ($\\text{kg/s}$)"
+    },
+    {
+     "p": "$\\Delta T$ = rise in the temperature of the water"
+    },
+    {
+     "p": "$P_\\text{L}$ is most of the waste heat, not all of it."
+    }
+   ],
+   "notes": "The formula comes from the quantity of heat $Q = cm\\,\\Delta T$ by dividing by the time $t$."
+  },
+  {
+   "type": "ennusta",
+   "id": "chp-ennuste",
+   "title": "Combined production: what happens to the electric power?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The heat of the condenser is led into the district heating network. The fuel power stays the same.",
+     "f": false
+    },
+    {
+     "p": "**A** The electric power stays the same.",
+     "f": false
+    },
+    {
+     "p": "**B** It decreases by as much as the heat obtained.",
+     "f": false
+    },
+    {
+     "p": "**C** It decreases, but much less.",
+     "f": false
+    },
+    {
+     "p": "**D** It increases.",
+     "f": false
+    },
+    {
+     "p": "Choose first. The answer shows in the graph on the next slide."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chp",
+     "f": false
+    }
+   ],
+   "notes": "Ask for a justification: where does the energy of district heating come from?"
+  },
+  {
+   "type": "tilanne",
+   "id": "yhteistuotanto",
+   "title": "Combined heat and power production",
+   "box": "Application",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/chp-graph",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Example plant, $P_\\text{o} = 400\\,\\text{MW}$.",
+     "f": false
+    },
+    {
+     "p": "The height of a layer is power. The layers always add up to $400\\,\\text{MW}$.",
+     "f": false
+    },
+    {
+     "p": "**C:** electricity $160 \\to 120\\,\\text{MW}$, but $232\\,\\text{MW}$ of heat is obtained."
+    },
+    {
+     "math": "\\eta_\\text{tot} = \\frac{P_\\text{s} + P_\\text{k}}{P_\\text{o}}"
+    },
+    {
+     "p": "The overall efficiency is as much as about $85 \\ldots 90\\,\\%$."
+    }
+   ],
+   "notes": "The steam is condensed at a higher temperature so that the district heating water warms up enough. That is why less electricity is obtained from the turbine. With full district heating $(120 + 232)/400 = 88\\,\\%$."
+  },
+  {
+   "type": "pohdi",
+   "id": "arvo",
+   "title": "Is district heat as valuable as electricity?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A plant has an overall efficiency of $85\\,\\%$. Is its output as valuable as $85\\,\\%$ in electricity? What about in summer?",
+     "f": false
+    },
+    {
+     "p": "**No.** Electricity can be used for anything and transmitted hundreds of kilometres."
+    },
+    {
+     "p": "District heating is mainly used for heating, and the network reaches only a town."
+    },
+    {
+     "p": "In summer the need for heat is usually smaller than in winter."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/room",
+     "f": false
+    }
+   ],
+   "notes": "District heating can also be used to produce cooling and in industrial heat processes."
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Summary: where does the energy of the fuel go?",
+   "box": "Summary",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Energy is **conserved**: waste heat does not disappear.",
+     "f": false
+    },
+    {
+     "math": "\\eta = \\frac{P_\\text{a}}{P_\\text{o}}, \\qquad \\eta = \\eta_1\\,\\eta_2\\,\\eta_3"
+    },
+    {
+     "p": "The biggest loss: **the heat of the condenser**."
+    },
+    {
+     "p": "Combined production puts part of it to use as district heating."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sankey-end",
+     "f": false
+    }
+   ],
+   "notes": "Closing question: why is about $2.5$ times as much fuel energy needed as electrical energy, and how could the rest be put to use?"
+  }
+ ]
+}

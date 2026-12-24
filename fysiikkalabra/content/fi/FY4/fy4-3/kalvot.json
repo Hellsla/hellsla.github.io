@@ -1,0 +1,125 @@
+{
+  "title": "Vuorovaikutus ja voima: Newtonin I ja III laki",
+  "calc": {"puu_s": "3.0**2/(2*2.0)+1e-9"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · luku 3", "fig": "kalvo/title",
+     "keys": ["Voima on **vuorovaikutus**", "I laki: liike jatkuu ilman voimaa", "III laki: **voima ja vastavoima**"],
+     "notes": "Kysy: miksi curlingkivi liukuu kymmeniä metrejä, vaikka kukaan ei enää työnnä sitä? Kerää arvaukset."},
+
+    {"type": "ennusta", "id": "ennuste-kivi", "title": "Curlingkivi liukuu jäällä oikealle irrotuksen jälkeen. Mikä voimakuvio?", "box": "Ennusta",
+     "left": [
+       {"p": "Ilmanvastus on hyvin pieni ja jätetään huomiotta.", "f": false},
+       {"options": [{"fig": "kalvo/opt-a"}, {"fig": "kalvo/opt-b"}, {"fig": "kalvo/opt-c", "right": true}, {"fig": "kalvo/opt-d"}], "f": false},
+       {"p": "**C:** paino, tukivoima ja pieni kitka taaksepäin. Mikään ei työnnä kiveä eteenpäin."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta. Kysy B:n valinneilta: mikä kappale työntäisi kiveä?"},
+
+    {"type": "kokeile", "id": "laatikko", "title": "Käsi päästää irti. Mitä laatikolle tapahtuu?", "poster": "kalvo/box",
+     "notes": "Kysy ennuste joka pinnalle. Lähtönopeudella $3{,}0\\,\\text{m/s}$ liukumatkat: matto ${n:sim-s-matto:2}\\,\\text{m}$, puulattia ${n:puu_s:2}\\,\\text{m}$, jää ${n:sim-s-jaa:2}\\,\\text{m}$. Kitkaton pinta: vauhti ei muutu."},
+
+    {"type": "muistiinpano", "id": "voima", "title": "Voima on vuorovaikutus", "cols": "c46",
+     "left": [
+       {"p": "Kahden kappaleen välillä on **vuorovaikutus**. Sen voimakkuutta kuvaa **voima** $\\qf{\\overline{F}}$.", "f": false},
+       {"p": "Voima on vektori: **suuruus** ja **suunta**. Yksikkö on newton ($\\text{N}$)."},
+       {"p": "Jokaisella voimalla on **aiheuttaja**, toinen kappale."},
+       {"p": "Kosketusvoimat vaativat kosketuksen. **Paino** $\\qf{\\overline{G}}$ ja magneettien voimat vaikuttavat myös etäältä."}
+     ],
+     "right": [{"fig": "kalvo/interactions", "f": false}],
+     "notes": "Kysy jokaisesta kuvasta: mikä kappale vaikuttaa mihin?"},
+
+    {"type": "tilanne", "id": "curling", "title": "Curlingkivi irrotuksen jälkeen",
+     "left": [{"fig": "kalvo/curling-scene", "crop": "14 100 276 185", "f": false}],
+     "right": [{"fig": "kalvo/curling-fbd", "crop": "316 50 250 240"}, {"p": "Kitka hidastaa kiveä **hyvin vähitellen**."}],
+     "notes": "Paino ja jään tukivoima kumoavat toisensa. Kitkan nuoli on piirretty selvyyden vuoksi todellista pidemmäksi."},
+
+    {"type": "muistiinpano", "id": "laki1", "title": "Newtonin I laki eli jatkavuuden laki", "cols": "c64",
+     "left": [
+       {"p": "Jos kappaleeseen vaikuttavien voimien summa on nolla, kappale **pysyy levossa** tai liikkuu **suoraviivaisesti tasaisella nopeudella**.", "f": false},
+       {"math": "\\Sigma\\qf{\\overline{F}} = \\overline{0} \\ \\Leftrightarrow\\ \\qv{\\overline{v}} = \\text{vakio}", "main": true},
+       {"p": "Voimaa tarvitaan liikkeen **muuttamiseen**, ei sen ylläpitämiseen."},
+       {"p": "**Inertia** eli hitaus: kappaleen taipumus säilyttää liiketilansa."}
+     ],
+     "right": [{"fig": "kalvo/auto-fbd", "crop": "325 72 245 208", "f": false}, {"p": "Auto ajaa tasaisella nopeudella. Vierimisvastus jätetään huomiotta.", "f": false}],
+     "notes": "Kysy: mitä tapahtuu, jos ilmanvastus on suurempi kuin eteenpäin vievä voima?"},
+
+    {"type": "pohdi", "id": "pyora", "title": "Poljet, lakkaat ja pysähdyt. Kuluiko liikkeen voima loppuun?",
+     "left": [{"fig": "kalvo/bike", "f": false}, {"p": "**Ei.** Tie ja ilma jarruttavat. Ilman niitä vauhti säilyisi."}],
+     "right": [{"fig": "kalvo/bike-fbd", "crop": "95 20 365 385"}],
+     "notes": "Kysy ensin: mitkä kappaleet vaikuttavat pyörään, kun et polje? Kuviossa $\\overline{F}_\\text{r}$ on vierimisvastus."},
+
+    {"type": "ennusta", "id": "ennuste-karryt", "title": "Kevyt kärry A törmää raskaaseen kärryyn B. Mitkä voimat?", "box": "Ennusta",
+     "left": [
+       {"p": "Kuvissa ovat vain kärryjen toisiinsa kohdistamat voimat.", "f": false},
+       {"options": [{"fig": "kalvo/cart-a"}, {"fig": "kalvo/cart-b"}, {"fig": "kalvo/cart-eq", "right": true}, {"fig": "kalvo/cart-0"}], "f": false},
+       {"p": "**C:** voimat ovat yhtä suuret ja vastakkaissuuntaiset. Massa ei muuta sitä."}
+     ],
+     "notes": "Perustelu ennen paljastusta. Moni valitsee raskaamman kärryn voiman suuremmaksi."},
+
+    {"type": "muistiinpano", "id": "laki3", "title": "Newtonin III laki: voima ja vastavoima", "cols": "c46",
+     "left": [
+       {"p": "Kun A vaikuttaa B:hen, B vaikuttaa A:han **yhtä suurella**, **vastakkaissuuntaisella** voimalla.", "f": false},
+       {"math": "\\qf{\\overline{F}_{AB}} = -\\qf{\\overline{F}_{BA}}", "main": true},
+       {"p": "**Samaa lajia**, syntyvät **samaan aikaan**."},
+       {"p": "Vaikuttavat **eri kappaleisiin**, joten ne **eivät kumoa** toisiaan."}
+     ],
+     "right": [{"fig": "kalvo/magnets", "f": false}, {"p": "Vain parin voimat: paino ja tukivoima puuttuvat.", "f": false}],
+     "notes": "Kirjainjärjestys: $\\overline{F}_{AB}$ on voima, jolla A vaikuttaa B:hen. Kuvassa magneetit hylkivät toisiaan."},
+
+    {"type": "tilanne", "id": "luistelijat", "title": "Aikuinen A ja lapsi B työntävät toisiaan",
+     "left": [{"fig": "kalvo/skaters", "f": false}, {"p": "Työntövoimat ovat **yhtä suuret**. Lapsi lähtee liikkeelle suuremmalla nopeudella."}, {"p": "Kitka jätetään huomiotta.", "f": false}],
+     "right": [{"fig": "kalvo/skaters-fbd"}],
+     "notes": "Teoria: sama vuorovaikutus, kaksi voimakuviota. Kysy: kumman paino on suurempi, ja näkyykö se kuviossa? Miksi lapsi saa suuremman nopeuden, vaikka voima on sama? (seuraava luku)"},
+
+    {"type": "tilanne", "id": "systeemi", "title": "Kaksi tapaa rajata systeemi", "cols": "c46",
+     "left": [
+       {"p": "**Systeemi A:** B:n työntö on **ulkoinen** voima, ja se piirretään.", "f": false},
+       {"p": "**Systeemi A ja B:** parin voimat ovat **sisäisiä**, $\\qf{\\overline{F}_{AB}} + \\qf{\\overline{F}_{BA}} = \\overline{0}$, eikä niitä piirretä."},
+       {"p": "Voimakuvioon tulevat vain **ulkopuoliset** voimat."},
+       {"p": "Kitka jätetään huomiotta.", "f": false}
+     ],
+     "right": [{"fig": "kalvo/systems", "f": false}],
+     "notes": "Teoriakalvo. Kysy: miksi sisäisiä voimia ei piirretä, vaikka ne ovat olemassa?"},
+
+    {"type": "pohdi", "id": "ruukku", "title": "Ovatko ruukun paino ja tukivoima voima ja vastavoima?",
+     "left": [
+       {"fig": "kalvo/pot", "f": false},
+       {"p": "**Eivät:** molemmat vaikuttavat ruukkuun. Ne ovat yhtä suuret **I lain** takia."},
+       {"p": "Tukivoiman vastavoima on ruukun voima pöytään, painon vastavoima ruukun vetovoima Maahan."}
+     ],
+     "right": [{"fig": "kalvo/pot-fbd", "crop": "150 4 230 396"}],
+     "notes": "Testi parille: nimeä kummankin voiman aiheuttaja ja kohde. Vastavoimassa ne vaihtavat paikkaa."},
+
+    {"type": "tilanne", "id": "raketti", "title": "Raketti ei tarvitse maata, jota vasten työntää",
+     "left": [{"img": "pics/fy4/falcon9-crew9-launch.webp", "alt": "Valkoinen raketti nousee pystysuoraan liekin ja savuvanan varassa.", "f": false}],
+     "right": [{"fig": "kalvo/rocket-pair", "f": false}, {"p": "Raketti työntää kaasuja alas, **kaasut rakettia ylös** yhtä suurella voimalla."}, {"p": "Kuvioissa vain parin voimat: paino puuttuu.", "f": false}],
+     "notes": "Kysy: toimiiko raketti avaruudessa? Kuvioissa R on raketti ja K kaasut."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Matkustajakone", "box": "Esimerkki", "cols": "c64",
+     "left": [
+       {"p": "Kone lentää vaakasuoraan suoraan eteenpäin tasaisella nopeudella $850\\,\\text{km/h}$. Kumpikin kahdesta suihkumoottorista työntää ilmaa ja palokaasuja taaksepäin $48\\,\\text{kN}$:n voimalla.", "f": false},
+       {"p": "Kuinka suuri on koneeseen kohdistuva ilmanvastus?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/kone-scene", "crop": "30 10 252 330", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: matkustajakone", "box": "Ratkaisu", "cols": "c64",
+     "left": [
+       {"p": "**III laki:** kaasut työntävät kutakin moottoria eteenpäin: $\\qf{F_1} = 48\\,\\text{kN}$."},
+       {"p": "**I laki:** nopeus on vakio, joten $\\Sigma\\qf{\\overline{F}} = \\overline{0}$."},
+       {"math": "\\Sigma F_x = 2\\qf{F_1} - \\qf{F_\\text{v}} = 0 \\;\\Rightarrow\\; \\qf{F_\\text{v}} = 2\\qf{F_1}", "main": true},
+       {"math": "\\qf{F_\\text{v}} = 2 \\cdot 48\\,\\text{kN} = {n:ex-Fv-kN:2}\\,\\text{kN}"},
+       {"answer": "Ilmanvastus on ${n:ex-Fv-kN:2}\\,\\text{kN}$, ja se osoittaa taaksepäin."}
+     ],
+     "right": [{"fig": "kalvo/kone-fbd", "crop": "268 74 294 200", "f": false}],
+     "notes": "Nopeuden arvoa ei tarvita: riittää, että se ei muutu. Pystysuunnassa nostovoima ja paino kumoavat toisensa."},
+
+    {"type": "pohdi", "id": "astronautti", "title": "Astronautti työntää työkalupakin irti. Mitä sitten?",
+     "left": [
+       {"p": "Kaukana taivaankappaleista, alussa levossa.", "f": false},
+       {"p": "**Työnnön aikana:** astronautti ja pakki työntävät toisiaan yhtä suurilla voimilla (III laki)."},
+       {"p": "**Työnnön jälkeen:** kumpikin jatkaa suoraan tasaisella nopeudella (I laki)."},
+       {"p": "Kevyempi pakki liikkuu **nopeammin**.", "f": "v"}
+     ],
+     "right": [{"fig": "kalvo/astro", "f": false}],
+     "notes": "Kertaus: anna parin selittää molemmilla laeilla ennen paljastusta. Ehto: kaukana taivaankappaleista, alussa levossa (Maan kiertoradalla paino on merkittävä)."}
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "fy8-15",
+  "title": "The Standard Model: elementary particles",
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · Chapter 15", "fig": "kalvo/title",
+     "keys": ["**Quarks** and **leptons**", "Four **fundamental interactions**", "Which reactions are possible?"],
+     "notes": "The picture shows the end of a particle detector: two protons have collided in the middle. Ask what matter is made of when it is split into parts as small as we know how to."},
+
+    {"type": "pohdi", "id": "arvoitus", "title": "Why does the neutron decay but not the proton?", "cols": "c46",
+     "left": [
+       {"p": "A **free neutron**, removed from the nucleus, turns into a proton, an electron and an antineutrino after about $15\\,\\text{min}$ on average.", "f": false},
+       {"p": "The decay of the **proton** has never been observed.", "f": false},
+       {"p": "Both are made of three quarks. What makes the difference?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/np", "f": false}],
+     "notes": "Collect guesses on the board. No answer is given yet: we return to it on slide 12."},
+
+    {"type": "muistiinpano", "id": "perushiukkaset", "title": "Fundamental particles and the Standard Model", "cols": "c46",
+     "left": [
+       {"p": "**Fundamental particles**, or elementary particles: particles that are not known to be made of smaller parts, for example the electron and the quarks."},
+       {"p": "Experiments show that they are smaller than about $10^{-18}\\,\\text{m}$."},
+       {"p": "The **Standard Model** is the theory that tells which fundamental particles exist and how they interact."},
+       {"p": "The proton and the neutron are **not** elementary particles: each has three quarks."}
+     ],
+     "right": [{"fig": "kalvo/scales", "f": false}],
+     "notes": "Atom, nucleus, proton: each is an enlargement of the one before."},
+
+    {"type": "ennusta", "id": "varaukset", "title": "What are the charges of the quarks?", "cols": "c64",
+     "left": [
+       {"p": "Proton $uud$: charge $+e$. Neutron $udd$: charge $0$. Which option fits **both**?", "f": false},
+       {"list": ["**A:** $u$: $+e$ and $d$: $0$", "**B:** $u$: $+e$ and $d$: $-e$", "**C:** $u$: $+\\tfrac{2}{3}e$ and $d$: $-\\tfrac{1}{3}e$", "**D:** $u$ and $d$: $+\\tfrac{1}{3}e$"], "f": false},
+       {"p": "**C.** Proton: $\\left(\\tfrac{2}{3} + \\tfrac{2}{3} - \\tfrac{1}{3}\\right)e = +e$"},
+       {"p": "Neutron: $\\left(\\tfrac{2}{3} - \\tfrac{1}{3} - \\tfrac{1}{3}\\right)e = 0$"}
+     ],
+     "right": [{"fig": "kalvo/charges", "f": false}],
+     "notes": "Everyone chooses and gives a reason before the answer is revealed. Options B, C and D give the proton $+e$ (A gives $+2e$), but only C also gives the neutron $0$."},
+
+    {"type": "tilanne", "id": "taulukko", "title": "Quarks and leptons", "cols": "c46",
+     "left": [
+       {"p": "Fundamental particles of matter: six **quarks** and six **leptons**."},
+       {"p": "Three **generations**: I, II and III. The particles of the second and third generations are heavier."},
+       {"p": "Ordinary matter: $u$, $d$ and $e^-$."},
+       {"p": "Leptons are not made of quarks, and the strong interaction does not act on them."}
+     ],
+     "right": [{"fig": "fy8-15/taulukko", "crop": "0 0 600 378", "f": false}],
+     "notes": "The mass of the muon is about $207$ times the mass of the electron. The heavy quarks and charged leptons decay quickly into lighter ones, so they are produced only in high-energy collisions."},
+
+    {"type": "tilanne", "id": "hadronit", "title": "Hadrons are made of quarks", "cols": "c46",
+     "left": [
+       {"p": "**Baryon:** three quarks, for example the proton $uud$ and the neutron $udd$."},
+       {"p": "**Meson:** a quark and an antiquark, for example the pion $\\pi^+ = u\\bar{d}$."},
+       {"p": "The charge of a hadron is the sum of the charges of its quarks."},
+       {"p": "A **free quark** has never been observed: the energy spent on pulling one out creates new hadrons."}
+     ],
+     "right": [{"fig": "kalvo/hadrons", "f": false}]},
+
+    {"type": "tilanne", "id": "antihiukkaset", "title": "Antiparticles and annihilation", "cols": "c46",
+     "left": [
+       {"p": "**Antiparticle:** same mass, opposite charge (e.g. a positron $e^+$)."},
+       {"p": "When an electron and a positron are **nearly at rest** and annihilate, two photons are produced that leave in opposite directions, each with ${n:annih-keV:3}\\,\\text{keV}$."},
+       {"p": "**Pair production:** close to a nucleus a photon can turn into a pair $e^-$ and $e^+$ only if $hf \\ge {n:pair-MeV:4}\\,\\text{MeV}$."}
+     ],
+     "right": [{"fig": "kalvo/annihilation", "f": false}],
+     "notes": "The mass and energy of an antiparticle are positive. The baryon and lepton numbers are also opposite. Application: PET imaging."},
+
+    {"type": "tilanne", "id": "vuorovaikutukset", "title": "The four fundamental interactions", "cols": "c64",
+     "left": [
+       {"p": "**Strong:** gluon $g$ (quarks)", "f": "a"},
+       {"p": "**Electromagnetic:** photon $\\gamma$ (charged particles)", "f": "b"},
+       {"p": "**Weak:** $W^+$, $W^-$ and $Z^0$ (quarks and leptons)", "f": "c"},
+       {"p": "**Gravitational:** graviton, hypothetical (everything). Not part of the Standard Model.", "f": "d"},
+       {"p": "An interaction is carried when particles emit and absorb **mediator particles**."}
+     ],
+     "right": [{"fig": "fy8-15/valittaja", "crop": "0 5 540 320", "f": false}, {"p": "When two electrons repel each other, they exchange photons.", "f": false}],
+     "notes": "Range: electromagnetic and gravitational unlimited, strong about $10^{-15}\\,\\text{m}$, weak about $10^{-18}\\,\\text{m}$. Ask: the electric repulsion between two protons is about $10^{36}$ times greater than gravity, so why does gravity still rule the planets? Answer: large bodies are almost neutral, but masses add up."},
+
+    {"type": "muistiinpano", "id": "sailymislait", "title": "Conservation laws in particle reactions", "cols": "c46",
+     "left": [
+       {"p": "**Charge** $q$ (in units of $e$) is conserved in all known phenomena."},
+       {"p": "In ordinary particle reactions the **baryon number** $B$ and the **lepton number** $L$ are also conserved."},
+       {"math": "B = \\frac{n_\\text{q} - n_{\\bar{\\text{q}}}}{3}", "main": true},
+       {"p": "$n_\\text{q}$, $n_{\\bar{\\text{q}}}$: number of quarks and antiquarks."},
+       {"p": "$L$: lepton $+1$, antilepton $-1$, others $0$."}
+     ],
+     "right": [{"fig": "kalvo/qbl", "f": false}],
+     "notes": "$B$ and the total lepton number are rules that hold extremely well in experiments, not absolute laws of nature like the conservation of charge."},
+
+    {"type": "pohdi", "id": "reaktiot", "title": "Which reaction is possible?", "cols": "c46",
+     "left": [
+       {"p": "Work out $q$, $B$ and $L$ on each side.", "f": false},
+       {"math": "\\text{1)}\\ \\ n \\to p + e^-", "f": false},
+       {"math": "\\text{2)}\\ \\ p + p \\to p + p + \\pi^0", "f": false},
+       {"math": "\\text{3)}\\ \\ p + p \\to p + p + n", "f": false},
+       {"p": "**1)** No: $L$ changes $0 \\to 1$."},
+       {"p": "**2)** Yes, if the energy of the collision is enough: $q$, $B$ and $L$ are conserved. The reaction has been observed."},
+       {"p": "**3)** No: $B$ changes $2 \\to 3$."}
+     ],
+     "right": [{"fig": "kalvo/qbl", "f": false}],
+     "notes": "Pair work. Note: the conservation laws are necessary conditions, not sufficient on their own. The condition $Q > 0$ on the next slide applies to the decay of a single particle, not to a collision."},
+
+    {"type": "muistiinpano", "id": "hajoaminen", "title": "When can a particle decay?", "cols": "c46",
+     "left": [
+       {"p": "On its own only into **lighter** particles:"},
+       {"math": "Q = (m_\\text{initial} - m_\\text{final})\\,c^2 > 0", "main": true, "f": "q"},
+       {"symbols": [["$Q$", "energy released"], ["$m_\\text{initial}$", "mass of the decaying particle"], ["$m_\\text{final}$", "sum of the masses produced"]], "f": "q"},
+       {"p": "In addition, $q$, $B$ and $L$ are conserved. The conditions are **necessary**, not always sufficient."}
+     ],
+     "right": [{"fig": "kalvo/mass-bars", "f": false}],
+     "notes": "When the masses are in the unit $\\text{MeV}/c^2$, $c^2$ cancels and $Q$ comes out directly in megaelectronvolts."},
+
+    {"type": "pohdi", "id": "protoni", "title": "Why does the proton not decay?", "cols": "c46",
+     "left": [
+       {"p": "Return to the opening question: use the baryon number and the masses.", "f": false},
+       {"p": "The **neutron** is heavier than the proton: it can decay into a proton.", "f": "n"},
+       {"p": "In the ordinary low-energy reactions of the Standard Model $B$ is conserved, and the **proton is the lightest baryon**.", "f": "p"},
+       {"p": "The decay of a free proton has not been observed. Some theories that extend the Standard Model could allow it."}
+     ],
+     "right": [{"fig": "kalvo/proton-mass", "f": false}],
+     "notes": "Experiments: for the decay $p \\to e^+ + \\pi^0$ the lower limit for the lifetime is over $10^{34}$ years."},
+
+    {"type": "esimerkki", "id": "esim", "title": "Decay of a free neutron", "cols": "c64",
+     "left": [
+       {"p": "A free neutron decays: $n \\to p + e^- + \\bar{\\nu}_e$.", "f": false},
+       {"p": "$m_n = 939.565\\,\\tfrac{\\text{MeV}}{c^2}$, $m_p = 938.272\\,\\tfrac{\\text{MeV}}{c^2}$", "f": false},
+       {"p": "$m_e = 0.511\\,\\tfrac{\\text{MeV}}{c^2}$", "f": false},
+       {"p": "The mass of the antineutrino is less than $1\\,\\tfrac{\\text{eV}}{c^2}$, so it is neglected.", "f": false},
+       {"p": "**a)** Show that $q$, $B$ and $L$ are conserved.", "f": false},
+       {"p": "**b)** How much energy is released?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/decay", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Solution: decay of the neutron", "cols": "c64",
+     "left": [
+       {"h": "a) Sums before and after"},
+       {"math": "q:\\ \\ 0 = (+1) + (-1) + 0"},
+       {"math": "B:\\ \\ 1 = 1 + 0 + 0"},
+       {"math": "L:\\ \\ 0 = 0 + 1 + (-1)"},
+       {"h": "b) The mass difference is released as energy"},
+       {"math": "Q = (m_n - m_p - m_e)\\,c^2", "main": true},
+       {"math": "Q = (939.565 - 938.272 - 0.511)\\,\\text{MeV}", "f": "q2"},
+       {"math": "Q = {n:esim-Q:3}\\,\\text{MeV}", "f": "q2"},
+       {"answer": "All three are conserved, and $Q = {n:esim-Q:3}\\,\\text{MeV}$. The energy goes into the kinetic energy of the particles produced."}
+     ],
+     "right": [{"fig": "kalvo/decay", "f": false}],
+     "notes": "Reasonableness: the neutron is ${n:esim-diff:4}\\,\\text{MeV}/c^2$ heavier than the proton, and the mass of the electron has already been subtracted. Without the antineutrino $L$ would be $1$ at the end."},
+
+    {"type": "tilanne", "id": "beeta", "title": "Beta decay at the quark level", "cols": "c46",
+     "left": [
+       {"p": "One $d$ quark of the neutron turns into a $u$ quark: $udd \\to uud$."},
+       {"math": "d \\to u + W^-"},
+       {"math": "W^- \\to e^- + \\bar{\\nu}_e"},
+       {"p": "The change is caused by the **weak interaction**."}
+     ],
+     "right": [{"fig": "fy8-15/beeta", "crop": "10 15 550 325", "f": false}],
+     "notes": "$W^-$ is very heavy, about $80\\,\\text{GeV}/c^2$, and cannot travel a measurable distance. Beta plus: the $u$ of a proton in the nucleus turns into a $d$ through $W^+$, and a positron and a neutrino are produced. A free proton cannot change like this, because the neutron is heavier; in a nucleus the energy comes from the mass difference of the nuclei. $W^-$ is only a very short-lived intermediate stage, not a final product: the mass condition applies to the initial and final states."},
+
+    {"type": "pohdi", "id": "massa", "title": "Where does the mass of the proton come from?", "cols": "c46",
+     "left": [
+       {"p": "Is the mass of the proton the sum of the masses of its three quarks?", "f": false},
+       {"p": "**No.** The masses of the quarks are only about ${n:quark-share:1}\\,\\%$ of the mass of the proton.", "f": "bar"},
+       {"p": "The rest is the energy of the strong interaction that binds the quarks: $m = \\tfrac{E}{c^2}$."},
+       {"p": "The quarks get their own mass from interaction with the **Higgs field**. The Higgs boson was discovered at CERN in 2012."}
+     ],
+     "right": [{"fig": "kalvo/proton-share", "f": false}],
+     "notes": "The Higgs field also gives mass to the charged leptons and the $W$ and $Z$ bosons; the photon and the gluon are massless. The LHC is a ring $27\\,\\text{km}$ long, and Finland has been a member of CERN since 1991."}
+  ]
+}

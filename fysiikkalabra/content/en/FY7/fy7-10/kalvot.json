@@ -1,0 +1,140 @@
+{
+  "title": "Reflection and refraction of light",
+  "calc": {"f_g": "3.00e8/532e-9/1e14", "l_ak": "532/1.49", "v_ak": "3.00e8/1.49/1e8"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 10", "fig": "kalvo/title",
+     "keys": ["**Law of reflection** $\\beta = \\alpha_1$", "**Refractive index** $n = c : v$", "**Law of refraction** $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$"],
+     "notes": "Ask: where does the light go when it hits the surface of the water? Do not answer yet: the next slide is the prediction."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "A laser hits water from air. How does the ray continue?", "box": "Predict",
+     "left": [
+       {"p": "The angle of incidence, measured from the normal, is $40^\\circ$.", "f": false},
+       {"options": [{"fig": "kalvo/opt-straight"}, {"fig": "kalvo/opt-away"}, {"fig": "kalvo/opt-toward", "right": true}, {"fig": "kalvo/opt-reflect"}], "f": false},
+       {"p": "**C:** the ray refracts towards the normal, because light travels more slowly in water. Some light is also reflected."}
+     ],
+     "notes": "Everyone chooses and justifies before the reveal. Then compare with the simulation."},
+
+    {"type": "kokeile", "id": "kokeile-sade", "title": "Laser on a protractor disc: $\\alpha_1 = 40^\\circ$, air → water", "poster": "fy7-10/interface",
+     "notes": "Air above, water below, angle of incidence $40^\\circ$: read $\\beta$ and $\\alpha_2$. Change Material below to diamond and compare."},
+
+    {"type": "muistiinpano", "id": "rajapinta", "title": "Ray, boundary and normal", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "A **ray** shows the direction in which light travels.", "f": false},
+       {"p": "At a boundary **usually** part of the light is **reflected** and part continues into the other material and is **refracted**."},
+       {"p": "The **normal** is perpendicular to the boundary at the point where the ray hits it."},
+       {"p": "Angles are always measured from the **normal**: angle of incidence $\\alpha_1$, angle of reflection $\\beta$, angle of refraction $\\alpha_2$."}
+     ],
+     "right": [{"fig": "kalvo/interface", "f": false}]},
+
+    {"type": "teoria", "id": "heijastus", "title": "Law of reflection", "cols": "c46", "pen": false,
+     "left": [
+       {"math": "\\beta = \\alpha_1", "main": true, "f": false},
+       {"p": "The incident ray, the reflected ray and the normal lie in the same plane."},
+       {"p": "A **smooth surface** reflects parallel rays as parallel rays, so an image can be seen in it."},
+       {"p": "On a **rough surface** the normal points in a different direction at every point, so light is reflected in all directions."}
+     ],
+     "right": [{"fig": "kalvo/surfaces", "f": false}],
+     "notes": "Ask: why can paper be seen from any direction, while a mirror shows an image?"},
+
+    {"type": "muistiinpano", "id": "taitekerroin", "title": "Light slows down in a material", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "In a vacuum $c = 3.00 \\cdot 10^{8}\\,\\text{m/s}$; in a material light travels more slowly.", "f": false},
+       {"math": "n = \\frac{c}{v}", "main": true},
+       {"p": "The **refractive index** $n$ tells how many times more slowly. It has no unit."},
+       {"p": "Greater $n$: the material is **optically denser**."},
+       {"p": "The frequency $f$ does not change. Since $v = f\\lambda$, the wavelength also gets shorter."}
+     ],
+     "right": [{"fig": "kalvo/speeds", "f": false}]},
+
+    {"type": "teoria", "id": "miksi", "title": "Why is light refracted?", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "The wavefronts are perpendicular to the ray.", "f": false},
+       {"p": "One end of the front reaches the water first and **slows down** while the other still travels in air."},
+       {"p": "So the front **turns**. In water the fronts are closer together: $\\lambda_2 < \\lambda_1$."},
+       {"p": "Light arriving perpendicular to the boundary does not change direction."}
+     ],
+     "right": [{"fig": "kalvo/wavefronts", "f": false}]},
+
+    {"type": "muistiinpano", "id": "snell", "title": "Law of refraction, or Snell's law", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "From a material with refractive index $n_1$ into a material with refractive index $n_2$:", "f": false},
+       {"math": "n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2", "main": true},
+       {"p": "The ratio of the sines is the same as the ratio of the speeds:"},
+       {"math": "\\frac{\\sin\\alpha_1}{\\sin\\alpha_2} = \\frac{v_1}{v_2} = \\frac{n_2}{n_1}"},
+       {"p": "The law concerns the **sines** of the angles, not the angles."}
+     ],
+     "right": [{"fig": "kalvo/snell", "f": false}]},
+
+    {"type": "muistiinpano", "id": "suunta", "title": "Which way does the ray bend?", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "Into an **optically denser** material (air → water): **towards the normal**.", "f": false},
+       {"p": "Into an **optically less dense** material (water → air): **away from the normal**."},
+       {"p": "The path of light is **reversible**: a ray coming from the water can travel the same path back."}
+     ],
+     "right": [{"fig": "kalvo/directions", "f": false}]},
+
+    {"type": "kokeile", "id": "kaksinkertainen", "title": "$\\alpha_1 = 30^\\circ \\to 60^\\circ$. Does the angle of refraction double?", "poster": "fy7-10/interface",
+     "notes": "Predict first. Air → water: $30^\\circ$ gives ${n:koe1-a2-30:3}^\\circ$, $60^\\circ$ gives ${n:koe1-a2-60:3}^\\circ$, not double."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "A laser into a tank of water", "box": "Example 1", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "A laser beam arrives from air at the water surface in a tank at an angle of incidence of $55.0^\\circ$. The refractive index of air is $1.00$ and of water $1.33$.", "f": false},
+       {"p": "**a)** What is the angle of refraction in the water?", "f": false},
+       {"p": "**b)** At what speed does light travel in the water?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex1", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Solution: a laser into a tank of water", "box": "Solution 1", "cols": "", "pen": true,
+     "left": [
+       {"h": "a) Law of refraction at the boundary"},
+       {"math": "n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2 \\;\\Rightarrow\\; \\sin\\alpha_2 = \\frac{n_1 \\sin\\alpha_1}{n_2}"},
+       {"math": "\\sin\\alpha_2 = \\frac{1.00 \\cdot \\sin 55.0^\\circ}{1.33} = {n:ex-sin2:4}"},
+       {"math": "\\alpha_2 \\approx {n:ex-a2:3}^\\circ"},
+       {"h": "b) Definition of the refractive index"},
+       {"math": "n_2 = \\frac{c}{v} \\;\\Rightarrow\\; v = \\frac{c}{n_2} = \\frac{3.00 \\cdot 10^{8}\\,\\text{m/s}}{1.33}"},
+       {"answer": "$\\alpha_2 \\approx {n:ex-a2:3}^\\circ$, $v \\approx {n:ex-v:3} \\cdot 10^{8}\\,\\text{m/s}$"}
+     ],
+     "right": [{"fig": "kalvo/ex1", "f": false}],
+     "notes": "Reasonableness: the angle of refraction is smaller than the angle of incidence, because water is optically denser, and $v < c$."},
+
+    {"type": "esimerkki", "id": "esim2", "title": "A green laser into acrylic", "box": "Example 2", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "The light of a green laser has a wavelength of $532\\,\\text{nm}$ in air. It passes from air into a block of acrylic with refractive index $1.49$. The refractive index of air is $1.00$.", "f": false},
+       {"p": "**a)** What is the frequency of the light?", "f": false},
+       {"p": "**b)** What is the wavelength in the acrylic?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex2", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Solution: a green laser into acrylic", "box": "Solution 2", "cols": "", "pen": false,
+     "left": [
+       {"h": "a) Wave equation in air, $v_1 \\approx c$"},
+       {"math": "c = f\\lambda_1 \\;\\Rightarrow\\; f = \\frac{c}{\\lambda_1}"},
+       {"math": "f = \\frac{3.00 \\cdot 10^{8}\\,\\text{m/s}}{532 \\cdot 10^{-9}\\,\\text{m}} \\approx {n:f_g:3} \\cdot 10^{14}\\,\\text{Hz}"},
+       {"h": "b) Frequency is unchanged, speed is $v_2 = c : n_2$"},
+       {"math": "\\lambda_2 = \\frac{v_2}{f} = \\frac{c}{n_2 f} = \\frac{\\lambda_1}{n_2}"},
+       {"math": "\\lambda_2 = \\frac{532\\,\\text{nm}}{1.49} \\approx {n:l_ak:3}\\,\\text{nm}"},
+       {"answer": "$f \\approx {n:f_g:3} \\cdot 10^{14}\\,\\text{Hz}$, $\\lambda_2 \\approx {n:l_ak:3}\\,\\text{nm}$"}
+     ],
+     "right": [{"fig": "kalvo/ex2", "f": false}],
+     "notes": "Reasonableness: the wavelength is shorter in acrylic than in air, because the speed decreases and the frequency stays the same."},
+
+    {"type": "tilanne", "id": "syvyys", "title": "A coin at the bottom of a pool", "cols": "c64",
+     "left": [{"fig": "kalvo/depth", "f": false}],
+     "right": [
+       {"p": "The rays are refracted **away from the normal** at the water surface."},
+       {"p": "The brain interprets the light as having come along a straight line."},
+       {"p": "The coin seems to be **closer to the surface** than it is."}
+     ],
+     "notes": "Ask: why should you be careful when judging the depth of a pool?"},
+
+    {"type": "pohdi", "id": "pilli", "title": "Why does a straw seem to break?", "cols": "c64",
+     "left": [{"img": "pics/fy7/fy7-10-hero.webp", "alt": "Illustration: a glass of water with a straw whose part in the water seems to be shifted sideways.", "f": false}],
+     "right": [
+       {"p": "Use refraction to explain to your partner why the straw seems to break right at the water surface.", "f": false},
+       {"p": "Looking obliquely from above through the surface, light from the straw under water is **refracted** at the surface away from the normal."},
+       {"p": "So the part in the water seems to be raised."},
+       {"p": "Seen obliquely, it also appears **shifted sideways**."}
+     ],
+     "notes": "Seen from the side, the light is refracted on its way through the wall of the glass into the air."}
+  ]
+}

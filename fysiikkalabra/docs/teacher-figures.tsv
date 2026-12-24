@@ -1778,3 +1778,22 @@ date	figure	hash
 2026-12-23	fy4-13/vaunut	6926ec85d703aa7b
 # Pysyvä hyväksyntä A2, docs/hyvaksynnat.md (opettaja 2026-11-28): fy7-8/grid, nimiö "20 kV" siirretty (check_layout)
 2026-12-23	fy7-8/grid	a123c0a1cac01938
+2026-12-24	fy8-1/pysaytys	7aced2cb30652df8
+2026-12-24	fy8-2/greenhouse	00c83fef3d171904
+2026-12-24	fy8-12/vuorovaikutukset	c7dad2d86d44d710
+2026-12-24	fy9-harjoituskoe-sovella/fy9-harjoituskoe-s8-fbd	5159b45c88f0c982
+2026-12-24	fy9-sahkokentta-sovella/fy9-sahkokentta-s3-cd	ec0891b0d6ca1e84
+2026-12-24	fy14-fusion-reactions/barrier	7eacccf33b55a048
+2026-12-24	fy14-plasma/ionisation	ac7fe743cc9088de
+2026-12-24	fy14-confinement-concepts/icf	b0b3a4bff9d52ab9
+2026-12-24	fy14-confinement-concepts/pinch	35c274a1681fc6c8
+# Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md: fy7-12 (kuvat katsottu arkeista)
+2026-12-24	fy7-12/kuitu	42cd911353c4b60c
+# Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md: fy7-15 (kuvat katsottu arkeista)
+2026-12-24	fy7-15/polarisaattorit	db9192c976d8bd3d
+2026-12-24	fy7-15/polarisaattorit-ratkaisu	470cc0bfdf9a084c
+# Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md: fy7-sovella (kuvat katsottu arkeista); nimiön "näkyvä" paikka B 991:n mukaan
+2026-12-24	fy7-sovella/fy7-s2-signal	a69d1ee8736f56dc
+2026-12-24	fy7-sovella/fy7-s4-spectrum	a8f1549c4ce0fa90
+2026-12-24	fy7-sovella/fy7-s4-fibre	c600337198daaeaf
+2026-12-24	fy7-sovella/fy7-s4-spectrum	610ccc1546a91388
