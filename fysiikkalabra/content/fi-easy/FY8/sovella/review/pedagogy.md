@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 912b7ad8b9c5772a
+CONTENT-HASH: 33cae3bb736eb064
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi-easy/FY8/sovella/solutions.md, fy8-s3 c, Kysytty — still says "epävarmempi piste ja parannukset", but the question now asks for a second source of uncertainty and its effect; write "toinen epävarmuuden syy, sen vaikutus ja parannukset".
-- fy8-s1 a: the units tick detail requires conversion to joules, although the accepted hc = 1240 eV nm method needs none.
-- fy8-s3 a: with the accepted Rr^2-against-r graph, the graph details (1/r^2 axis, line through the origin) do not fit; the accepted-method sentence could say so.
+- content/fi-easy/FY8/sovella/solutions.md, fy8-s3 c, Kysytty — still "epävarmempi piste ja parannukset", but the question asks for a second source of uncertainty and its effect; write "toinen epävarmuuden syy, sen vaikutus ja parannukset".
+- fy8-s1 a: the units tick requires conversion to joules, although the accepted hc = 1240 eV nm method needs none.
+- fy8-s3 a: with the accepted Rr^2-against-r graph, the graph details (1/r^2 axis, line through the origin) do not fit.
 - fy8-s3 b, tick 4: the detail describes only the reading from the fitted line, not the accepted count-rate ratio.
 - fy8-s3 b and s4 c: some tick details are in third person ("Piirtää suoran", "Lukee tai laskee", "Ratkaisee ajan"); use the noun phrasing of the Finnish set.
+- solutions.md, fy8-s4 d: "C-kohdan" and "D-kohdassa" (s4 c) begin with a capital; write "c-kohdan", "d-kohdassa" as elsewhere or reword.
 
 ## Checked
-- Delta since commit 217cd7d84b: only the fy8-s3 c question text (row 885), same content as the approved Finnish, in short sentences.
-- The question now asks for what the three ticks score; the earlier E9 finding is resolved.
-- The model answer covers each new request; the question discloses no answer; demand, points and workload stay suitable.
-- Earlier findings on unchanged text stand.
+- Read the fi packet in full; of the fi-easy packet, every line that differs from fi (the diff's fi-easy side), not the lines identical to fi. Figure words: all labels and the oxygen-level, two graph and GM descriptions.
+- Delta: figure fy8-s3-gm restored in fy8-s3 b. Viewed its capture at 360 px: labels and r, d, r + d are legible and do not collide.
+- It defines d without giving its value and adds nothing beyond b's own text; the plain-language description gives the same content without the answer.
+- Demand and workload as in fi. Not viewed: 1280 px.
