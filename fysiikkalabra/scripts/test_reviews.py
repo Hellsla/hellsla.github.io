@@ -1161,6 +1161,22 @@ finally:
     rv.git, rv.status = _git, _status
 expect("history window: published_exercises and _item_base search HISTORY_LIMIT commits", _seen == [str(rv.HISTORY_LIMIT)] * 2, str(_seen))
 
+# work queue 103.1: a FAIL report never gives a carry, and its packet never says the reviewer passed this version
+t = project(); init_git(t)
+for n in ("science", "pedagogy", "visual"): report(t, n)
+git(t, "add", "."); git(t, "commit", "-qm", "all passed")
+report(t, "science", "FAIL"); git(t, "add", "."); git(t, "commit", "-qm", "science fails")
+ts = t / "tests/sims" / f"{LESSON}.json"; tests = json.loads(ts.read_text()); ts.write_text(json.dumps(tests + [{"expr": "1", "expected": 1, "tol": 0.001}], ensure_ascii=False, indent=2))
+code, out = run(t, "reviews.py", "scope", LESSON)
+expect("after a FAIL a change nobody need see is still a science delta, the others none", "science: delta (your last report is FAIL" in out and "pedagogy: none" in out and "visual: none" in out, out)
+code, out = run(t, "reviews.py", "carry", LESSON)
+rows = (t / "content/fi/FY3" / LESSON / "review/carry.tsv").read_text()
+expect("carry writes no row for the FAILed reviewer, only for the others", "\tscience\t" not in rows and "\tpedagogy\t" in rows and "\tvisual\t" in rows and "science: carried" not in out, out + rows)
+expect("... and the lesson stays a draft", ": draft" in state(t), state(t))
+code, out = run(t, "review_packet.py", LESSON, "--role", "science")
+pk = (t / "content/fi/FY3" / LESSON / "review/packet-science.md").read_text()
+expect("the packet says the last report is FAIL and claims no PASS", "Your last report on this lesson is FAIL" in pk and "You passed this lesson" not in pk and "your PASS carries over" not in pk and "No review needed" not in pk, out + pk[:600])
+
 expect("real project untouched", snapshot() == REAL)
 
 # git cat-file --batch reads what `git show` gave (work queue 83.13): text, binary, a missing path and a path after a missing one

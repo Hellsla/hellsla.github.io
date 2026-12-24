@@ -2239,9 +2239,12 @@ def _history(folder):
 
 
 def scope(folder, part="lesson"):
-    """For each reviewer of `part`: {'mode': none|delta|full, 'base': commit|None, 'why': ..., 'diff': ..., 'categories': [...]}."""
+    """For each reviewer of `part`: {'mode': none|delta|full, 'base': commit|None, 'why': ..., 'diff': ..., 'categories': [...]}.
+    A reviewer whose last report is FAIL is never `none` (work queue 103.1): its earlier PASS only measures the delta, so
+    no carry is written from it and no packet says the reviewer passed the current version; the entry holds 'failed': True."""
     log = _history(folder)
     out, cache, now = {}, {}, content_hash(folder, part)
+    failed = set()                                     # measured from an earlier PASS although the last report is FAIL
     for name in REVIEWS:
         rep = report(folder, name, part)
         if name == "science" and part == "exercises" and not (rep and rep[1] == now) and (fi := _translation_from(folder)) and translation_differs(folder) is None:
@@ -2254,7 +2257,7 @@ def scope(folder, part="lesson"):
             # round after a delta FAIL stays a delta (its packet still carries the FAIL report as the previous report);
             # without an earlier PASS it is full as before (teacher 2026-11-12, the exercise bank's added tasks)
             last = _last_pass(folder, name, part)
-            if last: rep = ("PASS", last)
+            if last: rep = ("PASS", last); failed.add(name)
         if rep is None or rep[0] != "PASS":
             bl = baseline_hashes("lesson", courses.lang_of(folder), folder.name, part) if name == VISUAL else set()
             if not bl: out[name] = full("no earlier PASS"); continue
@@ -2307,6 +2310,10 @@ def scope(folder, part="lesson"):
         strict = sorted(c for c in cats if RULES[c][i] == mode)
         why = "; ".join(WHY[c] for c in strict) if strict else f"{n} changed line(s)"
         out[name] = {"mode": mode, "base": base, "from": frm, "why": why, "diff": diff, "categories": sorted(cats)}
+    for name in failed:                                # 103.1: whatever the change since the earlier PASS is, a FAIL is judged again
+        v = out[name]; v["failed"] = True
+        if v["mode"] == "none": v["mode"] = "delta"
+        v["why"] = f"your last report is FAIL; since the version you passed: {v['why']}"
     return out
 
 

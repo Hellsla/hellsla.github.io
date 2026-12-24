@@ -288,7 +288,7 @@ def added_delta(folder, role, sc):
             "its level, the progression within that level, no repeat of another exercise or of the worked example, the mix of kinds" if role == "pedagogy" else
             "each added exercise and its solution in their captures (mathematical typography, Finnish, the figure it shows, layout at 360 px), and that the set still reads as one")
     added = ", ".join(f"`{i}`" for i in ax["added"]); removed = ", ".join(f"`{i}`" for i in ax["removed"])
-    out = (f"\n## Delta review: whole exercises added (teacher 2026-11-12)\nYou passed this exercise set earlier (report below). Since then only whole exercises were "
+    out = (f"\n## Delta review: whole exercises added (teacher 2026-11-12)\n{passed_intro(sc, 'exercise set')} Since then only whole exercises were "
            f"added{' or replaced' if ax['removed'] else ''}: {added}" + (f"; removed (replaced): {removed}" if ax["removed"] else "") + ". "
            "Every other exercise, its solution, its answer and the figures it shows are exactly as you passed them (`scripts/reviews.py added_exercises` checked this), so do not re-review them. "
            f"Judge {what}. If that cannot be done reliably this way, write `ESCALATE: full review needed` as line 3 of your report (verdict FAIL) and stop.\n"
@@ -302,6 +302,14 @@ def added_delta(folder, role, sc):
             f"\n### Your previous report\n```\n{prev.strip()}\n```\n")
     if role == "science": out += block(courses.lesson_file(folder, "answers.py"), f"{at('answers.py')} (now; the lines of the added exercises are new)")
     return out, " ".join(json.dumps(B[i][1], ensure_ascii=False) + "\n" + (SB.get(i) or "") for i in ax["added"])
+
+
+def passed_intro(sc, what):
+    """The first sentence of a delta review. After a FAIL it never says the reviewer passed the current version (work queue 103.1)."""
+    if sc.get("failed"):
+        return (f"Your last report on this {what} is FAIL (below): judge again its Blocking findings, not only the diff. "
+                f"The diff is measured from the earlier version you passed.")
+    return f"You passed this {what} earlier (report below)."
 
 
 def scope_line(sc):
@@ -335,7 +343,7 @@ def exercise_packet(folder, role, fix=False):
                 out += ad[0] + figures_used(folder, role, text=ad[1]) + shots(folder, role, "exercises") + exercise_rules(role, lid, folder) + scope_line(sc)
             elif mode == "delta":
                 prev = (review_dir(folder, "exercises") / f"{role}.md").read_text()
-                out += (f"\n## Delta review\nYou passed this exercise set earlier (report below). Since then only the diff below changed ({sc['why']}). "
+                out += (f"\n## Delta review\n{passed_intro(sc, 'exercise set')} Since then only the diff below changed ({sc['why']}). "
                         f"Judge the diff in its context (the current files are on disk if you need more). If the change cannot be judged reliably this way, "
                         f"write `ESCALATE: full review needed` as line 3 of your report (verdict FAIL) and stop.\n\n### Your previous report\n```\n{prev.strip()}\n```\n"
                         f"### Changes since the version you passed\n```diff\n{sc['diff'].strip()}\n```\n" + NO_SCOPE)
@@ -393,7 +401,7 @@ def packet(folder, role, fix=False, audit=False):
             if (folder / "inquiry.json").exists(): out += "\n" + sections("NOTES.md", "5. Inquiry sequence (teacher's brief 2026-10-25)") + "\n"
             if mode == "delta":
                 prev = (folder / "review" / f"{role}.md").read_text()
-                out += (f"\n## Delta review\nYou passed this lesson earlier (report below). Since then only the diff below changed ({sc['why']}). "
+                out += (f"\n## Delta review\n{passed_intro(sc, 'lesson')} Since then only the diff below changed ({sc['why']}). "
                         f"Judge the diff in its context; the rest of the lesson is as you approved it (the current files are on disk if you need more context). If the change cannot be judged reliably this way, "
                         f"write `ESCALATE: full review needed` as line 3 of your report (verdict FAIL) and stop.\n\n### Your previous report\n```\n{prev.strip()}\n```\n"
                         f"### Changes since the version you passed\n```diff\n{sc['diff'].strip()}\n```\n" + NO_SCOPE)
@@ -560,7 +568,7 @@ def visual_packet(folder, part="lesson"):
         elif mode == "delta":
             prev = (review_dir(folder, part) / "visual.md").read_text()
             files = sorted({l[6:] for l in sc["diff"].splitlines() if l.startswith("+++ b/")} | {l[4:].split(":")[0] for l in sc["diff"].splitlines() if l.startswith("--- ") and ":" in l})
-            out += (f"\n## Delta review\nYou passed this {'exercise set' if part == 'exercises' else 'lesson'} earlier (report below). Since then only the diff below changed "
+            out += (f"\n## Delta review\n{passed_intro(sc, 'exercise set' if part == 'exercises' else 'lesson')} Since then only the diff below changed "
                     f"({sc['why']}; categories: {', '.join(sc['categories'])}). Judge the changed text, figures and formulas in their captures, plus enough of the "
                     f"surrounding page to see the layout survived. If that cannot be done reliably, write `ESCALATE: full review needed` as line 3 (verdict FAIL) and stop.\n"
                     f"\nChanged files: {', '.join(f'`{x}`' for x in files) or '(see the diff)'}\n\n### Your previous report\n```\n{prev.strip()}\n```\n"
