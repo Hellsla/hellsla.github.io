@@ -200,4 +200,8 @@
 /* a phone: the simulation's frame is as tall as what is in it (simu.js sets --sim-h), so the card scrolls, not the frame */
 @media screen and (max-width:759px){.slide .simbox{min-height:max(70vh,var(--sim-h,0px))}}
 /* the one line shown when the browser blocks the presenter's window (kalvot.js): never a note on this screen */
+.bar a.kv-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 .9em;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:600 13px var(--sans);text-decoration:none;white-space:nowrap}
+.bar a.kv-link:hover{text-decoration:underline}
+.kv-read .bar>a.kv-link:not(.kv-mode){display:inline-flex}
+@media (max-width:759px){.bar a.kv-link{flex:1 1 40%}}      /* phone: the two links share a row of their own */
 .kv-hint{position:fixed;left:50%;bottom:5rem;transform:translateX(-50%);margin:0;max-width:90vw;padding:.6em 1em;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:.6em;font:16px/1.4 var(--sans);z-index:5}

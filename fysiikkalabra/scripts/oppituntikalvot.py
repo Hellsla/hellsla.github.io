@@ -293,8 +293,9 @@ def deck_html(deck, figs, lang):
     NOW["lang"] = lang
     slides = "\n".join(slide(n, s, figs, deck) for n, s in enumerate(deck["slides"], 1))
     title = plain(f'{deck["title"]} ({W("decks")})')
+    lesson = f'../{"" if lang == i18n.SOURCE else lang + "/"}{deck["id"]}.html'     # the chapter's (or the FY9 unit's) own page
     return f"""<!doctype html>
-<html lang="{lang}" data-kalvot="notes window"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="{lang}" data-kalvot="notes window" data-kv-index="index.html" data-kv-lesson="{lesson}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
 <title>Ruukkilabra | {html.escape(title)}</title>
 <link rel="icon" href="../brand/ruukkilabra-32.png">
@@ -432,7 +433,8 @@ def index_html(decks):
         return f'<li><a class="kl-name" href="{href(first)}"><span class="kl-n">{label}</span><span>{html.escape(titles[first])}</span></a>{links}</li>'
 
     def head(code):
-        title = courses.curriculum().get(code, {}).get("title", "")
+        local = json.loads((ROOT / "local-courses.json").read_text(encoding="utf-8"))       # FY9 is a local course, not in curriculum.json
+        title = (courses.curriculum().get(code) or local.get(code) or {}).get("title", "")
         return f"{code} · {html.escape(title)}" if title else code
 
     nav = "".join(f'<a href="#{c}">{c}</a>' for c in order)
