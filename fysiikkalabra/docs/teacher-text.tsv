@@ -3019,3 +3019,41 @@ date	lang	id	file	before	after	source
 2026-12-23	en	fy4-12	content/en/FY4/fy4-12/exercises/solutions.md	cc2caf949ffc1b31	a10b6f9cacda1c24	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 981, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy4-12	content/fi-easy/FY4/fy4-12/exercises/exercises.json	65cf0555e7bf8f21	b6a4b912ad3c8060	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 981, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy4-12	content/fi-easy/FY4/fy4-12/exercises/solutions.md	c9d2e78c2b2c963a	01f7d1c4518d7e87	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 981, docs/hyvaksynnat.md
+2026-12-24	fi	fy7-2	content/fi/FY7/fy7-2/inquiry.json	b940f83e6c90a3c4	6d9bdc491394a5a5	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi	fy7-2	content/fi/FY7/fy7-2/lesson.md	fe43f9d7d9a572f4	b6c376e6e21171a3	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	en	fy7-2	content/en/FY7/fy7-2/inquiry.json	99b960048e17f303	6d69f08cac0f87af	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	en	fy7-2	content/en/FY7/fy7-2/lesson.md	34a1e49f4987416c	2c2d0b8537ccfcac	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi-easy	fy7-2	content/fi-easy/FY7/fy7-2/inquiry.json	e240378cf72489a9	65f112702ef4ed7f	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi-easy	fy7-2	content/fi-easy/FY7/fy7-2/lesson.md	3dfefb46f197be5a	00153fa349394deb	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi	fy7-5	content/fi/FY7/fy7-5/exit-ticket.json	e07339c79920e7f4	a6194f3e62caba60	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi	fy7-5	content/fi/FY7/fy7-5/inquiry.json	95b16f0fbab23e14	0cc910009f8ca33f	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi	fy7-5	content/fi/FY7/fy7-5/lesson.md	ddc90719810a36de	7cc251563bd0f915	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	en	fy7-5	content/en/FY7/fy7-5/exit-ticket.json	9d367aa3ad0e02c0	b5f476cddd500bb4	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	en	fy7-5	content/en/FY7/fy7-5/inquiry.json	ea40327787c1d143	a46fe9bfe80617cd	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi-easy	fy7-5	content/fi-easy/FY7/fy7-5/exit-ticket.json	88d0ccb3ab1f1c40	a8961d26be2fd1c0	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi-easy	fy7-5	content/fi-easy/FY7/fy7-5/inquiry.json	cbff03930aab98f7	bfd2bb56f227ac13	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi-easy	fy7-5	content/fi-easy/FY7/fy7-5/lesson.md	455e647bd6f47306	42277b400c386a01	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi	fy7-12	content/fi/FY7/fy7-12/exercises/solutions.md	fdbe53a4d8ecd5d8	5669899812630f4f	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	en	fy7-12	content/en/FY7/fy7-12/exercises/solutions.md	4e9900eb1d185826	cfd220356654d6d1	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi-easy	fy7-12	content/fi-easy/FY7/fy7-12/exercises/exercises.json	4143963b88dc30d3	bf9c29d961c841b9	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi-easy	fy7-12	content/fi-easy/FY7/fy7-12/exercises/solutions.md	6756fb4b8c0eff8b	964788db74315607	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi	fy7-15	content/fi/FY7/fy7-15/inquiry.json	bf9c6c103cab4f3f	0cf9f66316d9cd01	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi	fy7-15	content/fi/FY7/fy7-15/lesson.md	d55aef4196d5098b	f25dd3064ebd3c98	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	en	fy7-15	content/en/FY7/fy7-15/inquiry.json	3bba17ab293f198f	c313db0cec633342	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	en	fy7-15	content/en/FY7/fy7-15/lesson.md	28325931467d04d1	5285365f89d468f5	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi-easy	fy7-15	content/fi-easy/FY7/fy7-15/inquiry.json	4708321db8b5a0d7	71d32335ae279677	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi-easy	fy7-15	content/fi-easy/FY7/fy7-15/lesson.md	e0752be8ce1351d6	9f90c9b9f43f0a1e	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi	fy7-16	content/fi/FY7/fy7-16/exit-ticket.json	2fa4f20aef724eee	b899c7cc65517259	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi	fy7-16	content/fi/FY7/fy7-16/inquiry.json	58872304c73be5ac	af0ead901a3241c2	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi	fy7-16	content/fi/FY7/fy7-16/lesson.md	4db8600501d58561	2b5068a2ca1d57ae	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi	fy7-16	content/fi/FY7/fy7-16/exercises/exercises.json	2d3fee0ccaf12c40	677bece3f8aa66f9	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi	fy7-16	content/fi/FY7/fy7-16/exercises/solutions.md	a8afe313cfde4e33	b57d7efcda36b266	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	en	fy7-16	content/en/FY7/fy7-16/inquiry.json	cd08aa2ad05ab4df	4a846a01e9e699ff	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	en	fy7-16	content/en/FY7/fy7-16/lesson.md	b17325ae2811ed68	60bacd948bf88a37	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	en	fy7-16	content/en/FY7/fy7-16/exercises/exercises.json	275ab3f3c0b0e798	79f93d7b7166d53c	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	en	fy7-16	content/en/FY7/fy7-16/exercises/solutions.md	f5e694ec09477429	167a05914c64d774	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/exit-ticket.json	2fa4f20aef724eee	b899c7cc65517259	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/inquiry.json	0f15690d6492daea	31c9de7654d2d065	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/lesson.md	61bc4b3603432f16	c32fffd9e5db1f65	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/exercises/exercises.json	ac0fdff122ee38b8	331ca49941af4d81	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/exercises/solutions.md	275cd3c3c4d498b0	972a25e5d0a8984b	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md

@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: aa45646d019fccf8
+CONTENT-HASH: 4248b6fb0248c9d5
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] figure fy7-16/charger-points (lessons/FY7/fy7-16/figures.py) — "phone :  z = 3 mm" has a relation space before the colon — `r"\text{phone: }z = 3\,\text{mm}"` (source: `r"\text{puhelin: }z = 3\,\text{mm}"`).
-- [Minor] same figure, task 16-17 — lines are countable (6 and 4) when enlarged, but at 390 px they lie about 3 px apart and the innermost runs beside the conductor dot — a larger crop around the coils would make counting easier.
+- [Minor] solutions.md, "Reading the graph" (flux-lines task) — "On each side of the centre line of the coil there are 6 on the left (3 mm) and 4 on the right" mixes two meanings of side (sides of the centre line, left and right panel) — "there are 6 in the left-hand picture (3 mm) and 4 in the right-hand picture (6 mm)".
 
 ## Checked
-- Own captures (scratch copy): 16-17 card at 390 px with solution open; charger-points figure at 390 px (3x) with an enlarged crop of both coils; the card's zoom button exists.
-- New "both sides" sentence and simulation comparison read well; chains aligned.
-- All 20 mistake values entered: no KaTeX errors or overflow; samples viewed, strings read from the diff.
+- Own 390 px captures of the current preview page: both "a tenth of a tenth" paragraphs, the chain with the proportionality sign, the "Reading the graph" and "Reasonableness" paragraphs.
+- Feedback for 0.56 and 6.75 (changed) and 4.452 rendered by entering the values.
+- No KaTeX errors, nothing clipped; figures unchanged, not re-inspected.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish n/a (English: 5) · accessibility 4
+illustrations 4 · typography 4 · Finnish n/a (English: 4) · accessibility 4

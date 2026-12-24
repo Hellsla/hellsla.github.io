@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 06096ad8ec65b23d
+CONTENT-HASH: 99864ece67c5d46f
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- solutions.md:196 (fy7-12-L3-05) — kuvan pisteitä T ja P ei mainita tekstissä — lisää: "Kuvassa mutkan alkukohta on T ja säteen osumakohta P."
+- content/fi-easy/FY7/fy7-12/exercises/solutions.md (fy7-12-L3-05) — kuvan pisteitä T ja P ei mainita tekstissä (carried over) — lisää: "Kuvassa mutkan alkukohta on T ja säteen osumakohta P."
 
 ## Checked
-- Delta: 75° and 1,420 recomputed with mistake values; solutions follow.
-- Acceptance angle: shown 17,3° with the rounding-down reason; check range excludes 17,4°.
-- Bent-fibre figure sits after the principle, in the solution only, legible at 360 px.
-- Language checked: fi-easy. Hash unchanged at start and end.
+- Delta only; diff judged in context, previous findings still hold.
+- Hash unchanged at start and end.
+- "Pyöristä suurin arvo alaspäin" prepares the rounding without disclosing the value.
+- Radius wording for R is clear.
+- Language checked: fi-easy.
