@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7e9e8921cca3ec6c
+CONTENT-HASH: 1296acb8471b3e11
 
-Delta review of the recalculation fixes and figure corrections of 23.12.2026 (change since claude/loppuluku-fy9-2-korjaukset), fi fy9-mittaaminen; the rest not re-judged.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+Ei ole.
 
 ## Polish
-None.
+- kalvot.json rivi 95: "**Kulmakerroin** suoralta, yksiköineen." jäi korjaamatta; -> "yksikköineen". UUSI
 
 ## Checked
-- s1 c: the added accepted answer (watch-by-watch comparison) is valid only with its stated same-timekeeper assumption; it widens acceptance without disclosing anything before the attempt.
-- s7 c: relative uncertainty 1,22/30,0 and the line-figure description naming the error bars read consistently (text diff).
-- fi text read in the word diff; numbers' correctness is the science role's.
+- "yksiköineen" -> "yksikköineen" on oikea komitatiivin muoto (vahva aste) inquiry.json:ssa (tavoite ja tehtäväteksti) sekä sovella/tasks.json- ja solutions.md-tiedostoissa; tehtävät ja pisteytys eivät muutu muuten.

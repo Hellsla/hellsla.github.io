@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f3ac2295ce657308
+CONTENT-HASH: a5a3ad3554cdc58c
 
-Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5 + suojan kaavan eksponentti d/d₁⸝₂); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-- Ei estäviä.
-
-## Polish
 - Ei huomautettavaa.
 
+## Polish
+- `unit.md` rivi 646: samassa kappaleessa $d$ on nyt väliaineen paksuus ja lauseessa $v = H_0 d$ galaksin etäisyys. Lisää viimeiseen lauseeseen ”missä $d$ on galaksin etäisyys”.
+- Kalvot (`kalvot.json` rivi 130, `lessons/units/fy9-moderni/kalvot_figures.py` rivi 34) käyttävät yhä muotoa $I = I_0 e^{-\mu x}$. Vaihda sinnekin $d$.
+
 ## Checked
-- Syaani viiva: 13,6 eV · (1/4 − 1/16) = 2,55 eV antaa nelinumeroisilla vakioilla 486,3 nm. Uusi sanamuoto on oikea: arvo on energiaerosta laskettu, ei laboratoriossa mitattu.
-- Vaimeneminen: 4 / 10 cm = 0,40 1/cm (virhearvo) ja ln 8 / 15 cm = 0,139 1/cm. Murtolukumuoto ei muuttanut arvoja; koko ln 8 on osoittajassa.
-- Seinä 18 cm: 80 · 0,5^3,6 = 6,6 µSv/h on arvojen 10 ja 5,0 µSv/h välissä.
+- Heikennyslaki I = I₀e^(−μd): kaavalohko, muuttujaluettelo, tunnistuskaavion kolme kokoa (kaava, mitta ja aria-label) pitävät yhtä; μ:n yksikkö 1/m ja d₁⸝₂ = ln 2/μ oikein.
+- vaimennuskerroin ja heikennyskerroin ovat sama suure; tehtävät käyttävät nimeä vaimennuskerroin ja tunnusta d.
+- Haettu kaikki jäljelle jääneet x-tunnukset yksiköstä: ei yhtään paksuutena tekstissä tai tehtävissä.
+- Katselmoinnin aikana korjattu suojan kaava (rivi 648): annosnopeus on alkuarvo kertaa (1/2)^(d/d₁⸝₂). Se on sama kuin e^(−μd), koska μ = ln 2/d₁⸝₂, ja d on määritelty edellisessä kappaleessa. Muutos on oikein ja poistaa määrittelemättömän x:n.
