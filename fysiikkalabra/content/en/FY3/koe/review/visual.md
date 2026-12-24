@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 169f3276347faca7
+CONTENT-HASH: b79b6df05ac7f9dc
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] 1b at 390 px (also "7–8 min", "290–330") — ranges break at the dash; "–5.0 m" starts a line and reads as minus — keep each range in one formula or write "from … to …".
-- [Minor] 2a graph — label θ0 ≈ −273 °C, the answer beside it "about −270 °C"; 2d says "about 9 °C", its rubric "about 10 °C" — use one value each (for science).
-- [Minor] koe/solutions.md:427 (6 e) — the overall conclusion sits inside the third bullet — new paragraph after the list.
-- [Minor] task 5a — "water at 115 degrees" — write 115 °C in LaTeX; 7a "How great is the heat power" — "How large".
-- [Minor] Part instructions start in lower case ("answer every item…") — capitalise (template).
+- [Minor] 3 a — the line ends in a lone "(" before "40.0 cm²" — write "square metres: 40.0 cm² = …".
+- [Minor] 7 a — "P" alone on the first row, comma close to the box edge — break before the second term.
+- [Minor] 4 a — full stop inside the formula box, "1 p" alone below it — end the sentence before the chain.
 
 ## Checked
-- Own captures of preview/en/FY3-koe.html, all details opened: every tile at 390 px and the whole page at 1280 px (reduced montages).
-- All figures; no KaTeX errors, raw dollar signs, script errors or horizontal overflow.
-- Content changed during the review (6 e bullet and rubric line): preview still showed the old sentences, so I substituted the two new ones into the page in memory and checked them at 390 px. Hash rechecked afterwards.
+Delta review of the tick-box change (rasti) only; the rest of the page was not re-judged.
+- Own 390 px captures of every rubric in preview/en/FY3-koe.html (6 tasks, all parts).
+- No KaTeX errors, no rubric formula clipped or scrolling at 360 and 390 px; box text, grey model details and points are legible and clearly separated.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish (English prose) 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

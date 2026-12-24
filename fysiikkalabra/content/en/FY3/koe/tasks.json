@@ -528,7 +528,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$20.06\\,\\text{kJ} + 399.6\\,\\text{kJ} + 502.8\\,\\text{kJ}$."
+       "detail": "$$\\begin{aligned} &20.06\\,\\text{kJ} + 399.6\\,\\text{kJ} \\\\ &+ 502.8\\,\\text{kJ} \\end{aligned}$$."
       },
       {
        "key": "units_precision",

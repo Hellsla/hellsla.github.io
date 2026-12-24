@@ -76,7 +76,7 @@
           },
           "criteria": [
             {
-              "text": "Laskin keräimeen tulevan säteilytehon $800\\,\\text{W/m}^2 \\cdot 0{,}50\\,\\text{m}^2 = 400\\,\\text{W}$ ja jaoin hyödyllisen tehon sillä.",
+              "text": "Laskin keräimeen tulevan säteilytehon $$\\begin{aligned} &800\\,\\text{W/m}^2 \\cdot 0{,}50\\,\\text{m}^2 \\\\ &= 400\\,\\text{W} \\end{aligned}$$ ja jaoin hyödyllisen tehon sillä.",
               "tag": "math",
               "points": 1
             },
@@ -231,7 +231,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$0{,}80 \\cdot 300\\,\\text{W} \\cdot 1200\\,\\text{s} = 288\\,\\text{kJ}$"
+              "detail": "$$\\begin{aligned} &0{,}80 \\cdot 300\\,\\text{W} \\cdot 1200\\,\\text{s} \\\\ &= 288\\,\\text{kJ} \\end{aligned}$$"
             },
             {
               "key": "units_precision",
