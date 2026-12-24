@@ -236,13 +236,10 @@ def fuse():
 
 
 def curve():
-    """The page's charging curve with the label of 99 % moved off the line."""
+    """The page's charging curve (its label of 99 % is already clear of the line)."""
     spec = importlib.util.spec_from_file_location("fy616_page_figures", pathlib.Path(__file__).with_name("figures.py"))
     page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
-    svg = page.curve()
-    m = re.search(r'<foreignObject x="([\d.]+)" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*99\\,)', svg)
-    assert m
-    return svg[:m.start()] + f'<foreignObject x="{float(m[1]) + 66:g}" y="{float(m[2]) - 36:g}"' + svg[m.end():]
+    return page.curve()
 
 
 FIGURES = {"title": title, "home": home, "flow": flow, "three": three, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c,

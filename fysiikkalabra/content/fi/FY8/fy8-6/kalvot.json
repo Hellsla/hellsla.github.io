@@ -114,7 +114,7 @@
      ],
      "right": [{"fig": "fy8-6/spektrit", "f": false}, {"p": "Kuva on suuntaa-antava: huiput on skaalattu eri tavoin.", "f": false}]},
 
-    {"type": "pohdi", "id": "lopuksi", "title": "Miksi sininen LED tarvitsee suuremman jännitteen kuin punainen?",
+    {"type": "pohdi", "id": "lopuksi", "title": "Miksi eriväriset LEDit syttyvät eri jännitteillä?",
      "left": [
        {"p": "Selitä parille. Käytä sanoja **elektroni**, **energia-aukko** ja **fotoni**.", "f": false},
        {"p": "Sinisen LEDin energia-aukko on suurempi, joten sen fotonin energia $\\tfrac{hc}{\\lambda}$ on suurempi ja aallonpituus lyhyempi."},

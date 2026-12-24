@@ -114,7 +114,7 @@
      ],
      "right": [{"fig": "kalvo/spectra", "f": false}, {"p": "The figure is indicative: the peaks are scaled differently.", "f": false}]},
 
-    {"type": "pohdi", "id": "lopuksi", "title": "Why does a blue LED need a higher voltage than a red one?",
+    {"type": "pohdi", "id": "lopuksi", "title": "Why do LEDs of different colours light up at different voltages?",
      "left": [
        {"p": "Explain to your partner. Use the words **electron**, **energy gap** and **photon**.", "f": false},
        {"p": "The energy gap of a blue LED is larger, so the energy $\\tfrac{hc}{\\lambda}$ of its photon is greater and the wavelength shorter."},

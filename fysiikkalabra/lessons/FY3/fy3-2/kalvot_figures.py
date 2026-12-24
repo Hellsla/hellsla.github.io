@@ -279,5 +279,13 @@ def _padded(draw, left, top, right, bottom):
     return wider
 
 
+def _longer(name, left, right):
+    """Room for "motion" at the edge, only where the word for "liike" is longer (checked when the figure is drawn)."""
+    draw = FIGURES[name]
+    return lambda: _padded(draw, left, 0, right, 0)() if figlib.TEXTS.get("liike", "liike") != "liike" else draw()
+
+
 for _name, _pad in (("component", (0, 0, 50, 0)),):
     FIGURES[_name] = _padded(FIGURES[_name], *_pad)
+for _name, _pad in (("carry-lift", (0, 45)), ("lift", (40, 0))):
+    FIGURES[_name] = _longer(_name, *_pad)

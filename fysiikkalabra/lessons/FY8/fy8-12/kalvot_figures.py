@@ -39,7 +39,7 @@ def decay():
 
 def tube():
     """The page's GM tube with the voltage label on one line."""
-    return label(PAGE.gm(), "500", width=240)
+    return label(label(PAGE.gm(), "500", width=240), translate(r"\text{lanka}"), x=325)
 
 
 def step(f, key, draw):
