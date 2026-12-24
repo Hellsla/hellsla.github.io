@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 75bca501a4df2c0c
+CONTENT-HASH: 319b8003295f6f38
 
 ## Blocking
 None.
 
 ## Polish
-- Carried from the previous report, outside this delta (C): k4 e) "A difference is real only if …"; k1 j) radiation balance terms.
+- k6 d) criterion 2 (timing) and criterion 6 (wind is not steady) lie close to each other. Both were in the old rubric and both are in the model answer, so nothing new is asked.
+- Carried from the earlier report, outside this delta (C): k4 e) "Ero on todellinen vain, jos ..."; k1 j) radiation balance terms.
 
 ## Checked
-- Newest delta (B 897): the git diff since the previous report shows one changed line, the "Find" line of fy2-k5 b in solutions.md. It now also names why not all of the energy can be recovered. That matches both questions of the task, criterion 3 (1 p) and the last sentence of the model answer. No number changed; the other tasks were not re-reviewed. Hash 75bca501a4df2c0c at the start and at the end.
-- Earlier delta (hash 05189ac7de058b96): the previous commit's files give efa7263c0bbe6b8a, the hash of the previous PASS; the only difference since is the question added to fy2-k5 b in tasks.json.
-- k5 b): the added question asks for what criterion 3 (1 p) scores, that part of the heat escapes to the surroundings, and the model answer's last sentence answers it. The points still add up (2 + 1 + 1 = 4).
-- k5 b) agrees with the task's 70 % recovery and with part c). Recomputed k5 a) and c): 175.2 GWh, 122.6 GWh, 8176 ≈ 8200 houses (8400 from 180 GWh).
-- The three languages ask the same. Hash 05189ac7de058b96 at the start and at the end.
-- Earlier delta (hash efa7263c0bbe6b8a): The files at git HEAD give 31dc88066c50e38c, the hash of the previous PASS; the only difference since is one sentence in solutions.md.
-- k3 d): not changed in English; "over recent decades" already says the same as the corrected Finnish "viime vuosikymmeninä", in the solution and in the rubric.
-- k7 d): for the same distance the useful energy is the same, so input energy goes as 1/efficiency: 0,80/0,25 = 3,2 ("more than three times") and 0,25/0,80 = 0,31 ("about a third"). The new sentence compares electrical energy with food energy in the right direction and agrees with parts b) and c), the task and rubric criterion 1.
-- The changed sentence says the same as the Finnish one.
-- Read: model answers k3 d) and k7 d) with their tasks and rubrics, and k7 a)–c). The other tasks and numbers were not recomputed; they are unchanged since the last pass.
-- Hash efa7263c0bbe6b8a at the start and at the end of that review.
+- Delta review of the rasti criteria: only the self-assessment criteria changed in tasks.json. Tasks, answers and solutions were not re-reviewed in full.
+- Recomputed from the task data with own formulas: k2 38.4 and 42.7 kWh, loss 4.3 kWh; k3 heating value ratio 2.51; k4 5325 kWh, difference 20 kWh against at most 40 kWh; k5 175.2 GWh, 122.6 GWh (126 GWh from the rounded value); k6 13 700 and 11 600 MW, export 3500 MW, hydropower x 2.23; k7 400 Wh, 0.80/0.25 = 3.2. Every number in the ticks agrees.
+- Split two-point criteria (k2 a, k3 a, k3 d, k4 b, k5 a, k5 b, k6 c, k6 d, k7 b, k7 d): the two halves together hold the physics of the old criterion, and each half is in the model answer.
+- k3 d): origin of the carbon, permanent increase from fossil carbon, regrowth with an undiminished forest store and the time span are all still scored. The short-term claim (pellets more than oil) follows from part c).
+- k4 d), k5 d), k7 a): the shortened ticks keep the mechanism; what moved to the detail line is not needed for the point. k5 d) detail: either reason is sufficient and right.
+- No tick asks for anything the task does not ask.
+- The points of every part are unchanged and add up.
+- Equivalence with fi: a script compared every criterion (order, key, tag, points, all numbers in text and detail) and found no difference; the changed texts were also read against fi and claim the same physics. The en solutions.md was not reread; it is outside this delta.
