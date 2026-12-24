@@ -159,7 +159,7 @@
    "title": "Investigate the evidence: ZETA's neutrons",
    "source": "example",
    "source_note": "Energies calculated for this course for deuterons of $20\\ \\text{keV}$ that hit deuterons at rest. They show the kind of difference that a moving group of ions makes, not Basil Rose's raw data. The story of the measurement: Wikipedia, *ZETA (fusion reactor)*, checked 1 November 2026.",
-   "text": "Early in 1958 Basil Rose at Harwell measured the neutrons from ZETA's pulses. He compared the energy of the neutrons that left the tube **in the direction of the current** with the energy of those that left it **in the opposite direction**. Then the current was reversed and he measured again. Look back at your Prediction 2 before you read the table. Its energies are calculated for this course and show the pattern; they are not Rose's own numbers.\n\n| Current in the tube | Energy, original current's direction (MeV) | Energy, opposite direction (MeV) |\n| --- | --- | --- |\n| one way | 2.6 | 2.3 |\n| reversed | 2.3 | 2.6 |",
+   "text": "Early in 1958 Basil Rose at Harwell measured the neutrons from ZETA's pulses. He compared the energy of the neutrons that left the tube **in the direction of the current** with the energy of those that left it **in the opposite direction**. Then the current was reversed and he measured again. Look back at your Prediction 2 before you read the table. Its energies are calculated for this course and show the pattern; they are not Rose's own numbers.\n\n| Current in the tube | Energy, <span class=\"nobr\">original</span> <span class=\"nobr\">current's</span> <span class=\"nobr\">direction</span> (MeV) | Energy, <span class=\"nobr\">opposite</span> <span class=\"nobr\">direction</span> (MeV) |\n| --- | --- | --- |\n| one way | 2.6 | 2.3 |\n| <span class=\"nobr\">reversed</span> | 2.3 | 2.6 |",
    "question": {
     "type": "choice",
     "prompt": "What does this pattern show about ZETA's neutrons?",
@@ -297,7 +297,7 @@
    "choices": [
     {
      "text": "Neutrons alone do not show a hot, fusing plasma.",
-     "feedback": "Right. Neutrons can also come from a few fast ions, and a few reactions are far from a power plant. Rose's later measurement showed that ZETA's neutrons were not from a hot plasma, and even real fusion reactions would not have been \"fusion power\": ZETA used much more energy than it released.",
+     "feedback": "Right. Neutrons can also come from a few fast ions, and a few reactions are far from a power plant. Rose's later measurement showed that ZETA's neutrons were not from a hot plasma, and even fusion in a hot plasma would not have been \"fusion power\": ZETA used much more energy than it released.",
      "correct": true
     },
     {
