@@ -89,6 +89,9 @@ main button.kc-term-btn,main .kc-term-btn{display:inline!important;border:0!impo
 /* the photo credits list at the end of a chapter is left out: every photo's caption names its author and licence */
 /* a table prints flat: no scroll-cue shadows at its edges (they printed as grey bands), nothing hidden by scrolling */
 table{background:#fff!important;overflow:visible!important}
+/* the box label is not letter-spaced in print: with the spacing its text came out of the PDF broken apart ("PYSÄ HDY JA MIET I")
+   on the CI machine, so it could neither be searched nor checked (test_print_book.py) */
+.stop-think-label{letter-spacing:0!important}
 /* a box never splits over two pages (a box taller than a page still breaks, there is no other way) */
 blockquote,.katex-display,.notice,table,.eq-chain,.example-task,.intro-aside,.kc,details.opt,.worked .step,.fig,
 figure,.book-qr,.stop-think{break-inside:avoid}
