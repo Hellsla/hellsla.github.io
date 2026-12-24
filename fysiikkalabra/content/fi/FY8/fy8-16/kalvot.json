@@ -135,7 +135,7 @@
 
     {"type": "pohdi", "id": "lopuksi", "title": "Lopuksi: mitä punasiirtymä kertoo?",
      "left": [
-       {"p": "Miksi kaukaisten galaksien spektriviivat ovat siirtyneet punaiseen päin, ja sitä enemmän, mitä kauempana galaksi on?", "f": false},
+       {"p": "Miksi kaukaisten galaksien spektriviivat ovat siirtyneet punaiseen päin, ja miten siirtymä riippuu galaksin etäisyydestä?", "f": false},
        {"p": "Avaruus laajenee valon matkan aikana ja venyttää valon aallonpituutta."},
        {"p": "Mitä kauempana galaksi on, sitä kauemmin valo matkaa ja sitä enemmän se venyy."},
        {"p": "Menneisyydessä galaksit olivat lähempänä toisiaan."}

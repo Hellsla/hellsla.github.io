@@ -38,19 +38,8 @@ def decay():
 
 
 def tube():
-    """The page's GM tube with the voltage and wire labels clear of the lines, and the source the right way round:
-    the short (-) plate on the wall's side, the long (+) plate on the wire's side."""
-    svg = PAGE.gm()
-    def swap(svg, pattern, new):
-        out, k = re.subn(pattern, new, svg)
-        assert k == 1, pattern
-        return out
-    svg = swap(svg, r'<line x1="410" y1="276" x2="410" y2="304"', '<line x1="410" y1="282" x2="410" y2="298"')
-    svg = swap(svg, r'<line x1="420" y1="282" x2="420" y2="298"', '<line x1="420" y1="276" x2="420" y2="304"')
-    svg = swap(svg, r'<line x1="300" y1="290" x2="540" y2="290"([^>]*)/>',
-               r'<line x1="300" y1="290" x2="410" y2="290"\1/><line x1="420" y1="290" x2="540" y2="290"\1/>')
-    svg = label(svg, "500", x=150, y=272, width=140)
-    return label(svg, translate(r"\text{lanka}"), x=334, y=180)
+    """The page's GM tube with the voltage label on one line."""
+    return label(PAGE.gm(), "500", width=240)
 
 
 def step(f, key, draw):

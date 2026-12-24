@@ -200,10 +200,7 @@ def _page():
 
 def title():
     """The chapter's high jumper, cut to the jumper, bar and mat."""
-    # without the dashed flight path: it runs below the jumper and does not match the jump
-    svg, count = re.subn(r'<path [^>]*stroke-dasharray="10 9"[^>]*/>', "", _page().hero())
-    assert count == 1
-    return crop(svg, 370, 20, 570, 590)
+    return crop(_page().hero(), 420, 10, 750, 590)
 
 
 def bounce():

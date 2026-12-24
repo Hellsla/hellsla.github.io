@@ -229,7 +229,7 @@ def system():
     """The page's system figure without the two arrows by p: they stood in the gas, not on the piston they push."""
     spec = importlib.util.spec_from_file_location("fy33_page_figures", pathlib.Path(__file__).with_name("figures.py"))
     page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
-    svg, n = re.subn(r'<line x1="(262|302)" y1="176"[^>]*/>\s*<path d="M\1,158[^>]*/>', "", page.system())
+    svg, n = re.subn(r'<line x1="(262|302)" y1="169"[^>]*/>\s*<path d="M\1,151[^>]*/>', "", page.system())
     assert n == 2
     return svg
 

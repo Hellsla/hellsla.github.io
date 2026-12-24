@@ -135,7 +135,7 @@
 
     {"type": "pohdi", "id": "lopuksi", "title": "To finish: what does redshift tell us?",
      "left": [
-       {"p": "Why have the spectral lines of distant galaxies shifted towards red, and the more so the farther away the galaxy is?", "f": false},
+       {"p": "Why have the spectral lines of distant galaxies shifted towards red, and how does the shift depend on the distance of the galaxy?", "f": false},
        {"p": "Space expands while the light travels and stretches the wavelength of the light."},
        {"p": "The farther away the galaxy is, the longer the light travels and the more it is stretched."},
        {"p": "In the past the galaxies were closer to each other."}

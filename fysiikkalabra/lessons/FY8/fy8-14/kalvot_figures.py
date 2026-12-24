@@ -30,12 +30,8 @@ def ellipse(f, cx, cy, rx, ry, fill, stroke=INK, w=2.5, extra=""):
 
 
 def rontgen():
-    """The page's X-ray figure with the label "luiden varjo" pointing into the two shadows, not between them."""
-    svg = PAGE.rontgen()
-    old = re.search(r'<line x1="400" y1="336" x2="400" y2="330"[^>]*/>', svg)
-    assert old
-    new = "".join(f'<line x1="{a}" y1="340" x2="{b}" y2="329" stroke="{INK}" stroke-width="2"/>' for a, b in ((350, 328), (450, 474)))
-    return svg[:old.start()] + new + svg[old.end():]
+    """The page's X-ray figure (its label already points into the two shadows)."""
+    return PAGE.rontgen()
 
 
 def _ring(f, c, R, lit):
