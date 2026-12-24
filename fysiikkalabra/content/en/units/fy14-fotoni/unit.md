@@ -24,7 +24,7 @@ You do not do every station: your teacher agrees the stations with Fotoni, and i
 | --- | --- | --- | --- |
 | Photoelectric effect | Prediction 1 and the section on the photoelectric effect | Station: photoelectric effect | The fit and the worked example |
 | Charge-to-mass ratio | Prediction 2 and the section on the electron beam | Station: charge-to-mass ratio | The $e/m$ task (optional) |
-| Double slit | Prediction 3, the section on the double slit and Fotoni's double-slit video, about $7\ \text{min}$ | Station: double slit and single photons | The task on the spacing of the bands |
+| Double slit | Prediction 3, the section on the double slit and [Fotoni's double-slit video](https://www.youtube.com/watch?v=7gG_O71ViCo) (in Finnish), about $7\ \text{min}$ | Station: double slit and single photons | The task on the spacing of the bands |
 | Hot filament | Prediction 4 and the section on the hot filament | Station: hot filament | *What the stations show* |
 | Spectra | The section on the hot filament and spectra | Station: spectra | *What the stations show* |
 | Oil drops | The section on Millikan's oil drops | Station: oil drops | *What the stations show* |

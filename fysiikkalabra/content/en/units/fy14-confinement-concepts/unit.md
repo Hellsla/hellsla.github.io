@@ -102,8 +102,8 @@ In 1991 the small START machine at Culham, England, showed that this shape can h
 Many private companies now work on fusion. Some examples, with what they **claim**:
 
 - **Commonwealth Fusion Systems** (USA) is building SPARC, a compact HTS tokamak, and plans its first plasma around 2027, hoping for a gain above one.
-- **Helion** (USA) compresses rings of plasma in short pulses. In 2023 it agreed to sell electricity to Microsoft from 2028.
-- **General Fusion** (Canada) wants to compress plasma inside a liquid-metal wall driven by pistons; in 2025 it cut a quarter of its staff because of a funding gap.
+- **Helion** (USA) compresses rings of plasma in short pulses. In 2023 it agreed to sell electricity to Microsoft from 2028; in 2026 it was reported that full power would not come before 2029 or 2030.
+- **General Fusion** (Canada) wants to compress plasma inside a liquid-metal wall driven by pistons; in 2025 it cut a quarter of its staff because of a funding gap; its shares are now traded on the Nasdaq stock exchange.
 
 These dates are the companies' own targets, and many earlier targets in fusion have slipped. As of November 2026, no fusion device, public or private, has produced net electricity.
 
