@@ -1,5 +1,5 @@
 {
- "intro": "Koe kattaa koko moduulin: momentti ja tasapaino, tasainen ympyräliike, gravitaatio ja satelliitit, värähtelyt, aaltoliike sekä ääni ja melu.\n\nKäytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$, gravitaatiovakiona arvoa $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$ ja kuulokynnyksenä arvoa $I_0 = 1{,}0 \\cdot 10^{-12}\\,\\text{W/m}^2$. Kuulokynnys on hiljaisin ääni, jonka ihminen kuulee.\n\nSamasta virheestä menetät pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket loput vaiheet oikein, saat pisteet niistä vaiheista.",
+ "intro": "Koe kattaa koko moduulin: momentti ja tasapaino, tasainen ympyräliike, gravitaatio ja satelliitit, värähtelyt, aaltoliike sekä ääni ja melu.\n\nKäytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$, gravitaatiovakiona arvoa $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$ ja kuulokynnyksenä arvoa $I_0 = 1{,}0 \\cdot 10^{-12}\\,\\text{W/m}^2$. Kuulokynnys on hiljaisin ääni, jonka ihminen kuulee.\n\nSamasta virheestä menetät pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket loput vaiheet oikein, saat pisteet niistä vaiheista.\n\nArvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -52,7 +52,7 @@
      "id": "b",
      "kind": "choice",
      "points": 2,
-     "text": "Tasapaksu lankku lepää vaakasuorana kahden pukin päällä. Pukki on tukijalka. Pukit ovat lankun päiden alla. Maalari seisoo lankun päällä lähempänä vasenta pukkia kuin oikeaa. Mikä väite pitää paikkansa?",
+     "text": "Tasapaksu lankku lepää vaakasuorana kahden pukin päällä. Pukki on tukiteline. Pukit ovat lankun päiden alla. Maalari seisoo lankun päällä lähempänä vasenta pukkia kuin oikeaa. Mikä väite pitää paikkansa?",
      "options": [
       "Vasemman pukin tukivoima on suurempi kuin oikean.",
       "Oikean pukin tukivoima on suurempi, koska maalari on kauempana siitä.",
@@ -198,6 +198,7 @@
   {
    "id": "fy5-k2",
    "title": "Hyppylauta",
+   "rasti": true,
    "source": "example",
    "source_note": "Laudan ja hyppääjän arvot on keksitty esimerkiksi.",
    "figure": "fy5-koe/fy5-k2-board",
@@ -225,7 +226,7 @@
        "detail": "Tukivoima osoittaa ylös. Laudan paino ja hyppääjän voima osoittavat alas."
       },
       {
-       "text": "Perustelee, että pultin voima osoittaa alas. Tuen B suhteen laudan paino ja hyppääjän voima kiertävät lautaa samaan suuntaan eli kärki alaspäin. Siksi pultin voiman on kierrettävä vastakkaiseen suuntaan.",
+       "text": "Kirjoitin, että tuen B suhteen laudan paino ja hyppääjän voima kiertävät kärkeä alaspäin. Siksi pultin voima osoittaa alas.",
        "tag": "concept",
        "points": 1
       }
@@ -252,9 +253,15 @@
      ],
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
-       "detail": "Momenttiehto tuen B suhteen: $F_\\text{A} \\cdot 1{,}2\\,\\text{m} = G \\cdot 0{,}8\\,\\text{m}$ $+ F_\\text{h} \\cdot 2{,}8\\,\\text{m}$. Laudan paino vaikuttaa laudan keskeltä."
+       "text": "Kirjoitin momenttiehdon tuen B tai takapään A suhteen. Mukana ovat kaikki voimat, jotka aiheuttavat momenttia.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$F_\\text{A} \\cdot 1{,}2\\,\\text{m} = G \\cdot 0{,}8\\,\\text{m}$ $+ F_\\text{h} \\cdot 2{,}8\\,\\text{m}$. Laudan paino vaikuttaa laudan keskeltä. Tai A:n suhteen: $N \\cdot 1{,}2\\,\\text{m} = G \\cdot 2{,}0\\,\\text{m}$ $+ F_\\text{h} \\cdot 4{,}0\\,\\text{m}$."
+      },
+      {
+       "text": "Ratkaisin momenttiehdosta tuntemattoman voiman (pultin voiman tai tukivoiman) kirjaimilla ennen lukujen sijoittamista.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "fbd_equations",
@@ -263,7 +270,8 @@
       },
       {
        "key": "calculation",
-       "points": 1
+       "points": 1,
+       "detail": "$F_\\text{A} \\approx 1635\\,\\text{N}$ ja $N \\approx 2616\\,\\text{N}$."
       },
       {
        "key": "units_precision",
@@ -276,7 +284,7 @@
      "id": "c",
      "kind": "calc",
      "points": 3,
-     "text": "Hyppääjä kävelee laudan kärjestä takapäätä kohti. Miten pultin voima muuttuu? Kuinka kaukana takapäästä A hyppääjän on seistävä, jotta pultin voima on nolla?",
+     "text": "Hyppääjä kävelee laudan kärjestä takapäätä kohti. Miten pultin voima muuttuu? Perustele. Kuinka kaukana takapäästä A hyppääjän on seistävä, jotta pultin voima on nolla?",
      "answer": {
       "value": 0.667,
       "unit": "m",
@@ -284,7 +292,7 @@
      },
      "criteria": [
       {
-       "text": "Toteaa, että pultin voima pienenee, koska hyppääjän voiman varsi tuen B suhteen lyhenee. Varsi on voiman etäisyys kiertopisteestä, mitattuna kohtisuoraan voiman suuntaa vastaan. Vielä tuen kohdallakin laudan paino vaatii pultin voiman.",
+       "text": "Kirjoitin, että pultin voima pienenee, koska hyppääjän voiman varsi tuen B suhteen lyhenee.",
        "tag": "concept",
        "points": 1
       },
@@ -327,7 +335,8 @@
       },
       {
        "key": "calculation",
-       "points": 1
+       "points": 1,
+       "detail": "$k \\approx 6540\\,\\text{N/m}$ ja $T \\approx 0{,}60\\,\\text{s}$."
       },
       {
        "key": "units_precision",
@@ -352,6 +361,7 @@
   {
    "id": "fy5-k3",
    "title": "Kuutiosatelliitti",
+   "rasti": true,
    "source": "example",
    "source_note": "Satelliitti ja sen rata on keksitty esimerkiksi. Opiskelijoiden rakentamia kuutiosatelliitteja on laukaistu tällaisille radoille.",
    "text": "Opiskelijoiden rakentama kuutiosatelliitti kiertää Maata lähes ympyrän muotoisella radalla. Rata on $520\\,\\text{km}$:n korkeudella maanpinnasta. Satelliitin massa on $4{,}0\\,\\text{kg}$. Maan massa on $5{,}97 \\cdot 10^{24}\\,\\text{kg}$ ja Maan säde on $6371\\,\\text{km}$.",
@@ -382,7 +392,7 @@
        "detail": "Gravitaatiolaki $F = \\gamma\\tfrac{Mm}{r^2}$."
       },
       {
-       "text": "Ottaa etäisyydeksi radan säteen Maan keskipisteestä, $r = R + h = 6891\\,\\text{km}$. Etäisyys ei ole korkeus maanpinnasta.",
+       "text": "Käytin etäisyytenä radan sädettä Maan keskipisteestä, $r = R + h = 6891\\,\\text{km}$. En käyttänyt korkeutta maanpinnasta.",
        "tag": "transfer",
        "points": 1
       },
@@ -419,9 +429,15 @@
      ],
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
+       "text": "Kirjoitin, että gravitaatiovoima antaa satelliitille normaalikiihtyvyyden: $\\gamma\\tfrac{Mm}{r^2} = m\\tfrac{v^2}{r}$.",
+       "tag": "math",
+       "points": 1,
        "detail": "Gravitaatiovoima on satelliitin ainoa voima, ja se antaa normaalikiihtyvyyden: $\\gamma\\tfrac{Mm}{r^2} = m\\tfrac{v^2}{r}$, josta $v = \\sqrt{\\tfrac{\\gamma M}{r}}$."
+      },
+      {
+       "text": "Ratkaisin ratanopeuden kirjaimilla ennen lukujen sijoittamista ($v = \\sqrt{\\tfrac{\\gamma M}{r}}$ tai $v = \\sqrt{a_\\text{n} r}$).",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -447,17 +463,17 @@
        "detail": "Ainoa voima on Maan gravitaatiovoima. Keskipakoisvoimaa ja tukivoimaa ei ole."
       },
       {
-       "text": "Gravitaatiovoima ja kiihtyvyys osoittavat kohti Maan keskipistettä. Nopeus osoittaa radan tangentin suuntaan. Jokainen on oma nuolensa.",
+       "text": "Piirsin gravitaatiovoiman ja kiihtyvyyden kohti Maan keskipistettä. Piirsin nopeuden radan tangentin suuntaan. Jokainen on oma nuolensa.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Kamera ja satelliitti saavat gravitaatiosta saman kiihtyvyyden kohti Maata. Ne ovat vapaassa pudotuksessa.",
+       "text": "Kirjoitin, että kamera ja satelliitti saavat gravitaatiosta saman kiihtyvyyden kohti Maata. Ne ovat vapaassa pudotuksessa.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Selittää, että siksi satelliitti ei kohdista kameraan tukivoimaa, ja kamera pysyy paikallaan satelliitin suhteen. Painottomuus ei tarkoita, että gravitaatio olisi kadonnut.",
+       "text": "Kirjoitin, että vapaassa pudotuksessa satelliitti ei tue kameraa. Siksi kamera pysyy sen suhteen paikallaan. Painottomuus ei tarkoita, että gravitaatio olisi kadonnut.",
        "tag": "communication",
        "points": 1
       }
@@ -485,7 +501,8 @@
        "detail": "Alemmalla radalla ratanopeus on suurempi, vaikka ilmanvastus jarruttaa. Syy on se, että $v = \\sqrt{\\tfrac{\\gamma M}{r}}$ kasvaa, kun säde pienenee."
       },
       {
-       "key": "assumptions",
+       "text": "Kirjoitin, että ympyräratamalli pätee, kun ilmanvastus muuttaa rataa kierroksen aikana vain vähän. Alempana malli ei enää päde.",
+       "tag": "transfer",
        "points": 1,
        "detail": "Malli pätee, kun ilmanvastus muuttaa rataa yhden kierroksen aikana vain vähän. Alempana ilma on tiheämpää, jarrutus kasvaa ja rata madaltuu nopeasti. Silloin liike ei ole enää tasaista ympyräliikettä."
       }
@@ -508,6 +525,7 @@
   {
    "id": "fy5-k4",
    "title": "Heilurimittaus",
+   "rasti": true,
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi. Ne eivät ole oikean mittauksen tuloksia.",
    "text": "Opiskelija tutki, miten heilurin jaksonaika riippuu langan pituudesta. Hän ripusti metallipallon kevyeen lankaan. Hän mittasi langan pituuden $l$ kiinnityskohdasta pallon yläpintaan.\n\nJokaisella pituudella hän poikkeutti heiluria noin $5^\\circ$ sivulle. Hän mittasi sekuntikellolla ajan $t_{10}$, jossa heiluri teki kymmenen kokonaista jaksoa. Käsin mitatun ajan epävarmuus on noin $0{,}2\\,\\text{s}$. Epävarmuus on arvio siitä, kuinka paljon mittaustulos voi poiketa oikeasta arvosta.\n\n| $l\\ (\\text{m})$ | $t_{10}\\ (\\text{s})$ |\n|---|---|\n| $0{,}300$ | $11{,}40$ |\n| $0{,}500$ | $14{,}43$ |\n| $0{,}700$ | $17{,}05$ |\n| $0{,}900$ | $19{,}22$ |\n| $1{,}100$ | $21{,}27$ |\n| $1{,}300$ | $23{,}02$ |",
@@ -533,7 +551,7 @@
      ],
      "criteria": [
       {
-       "text": "$T = \\tfrac{t_{10}}{10} \\approx 1{,}14\\,\\text{s}$.",
+       "text": "Laskin jaksonajan $T = \\tfrac{t_{10}}{10} \\approx 1{,}14\\,\\text{s}$.",
        "tag": "math",
        "points": 1
       },
@@ -543,7 +561,7 @@
        "detail": "Ajanoton epävarmuus jakautuu kymmenelle jaksolle: $\\Delta T = 0{,}2\\,\\text{s} : 10 = 0{,}02\\,\\text{s}$."
       },
       {
-       "text": "Perustelee, että reaktioaika aiheuttaa saman epävarmuuden kellon käynnistykseen ja pysäytykseen riippumatta siitä, mitataanko yksi vai kymmenen jaksoa. Siksi jaksonajan epävarmuus pienenee kymmenesosaan.",
+       "text": "Kirjoitin, että reaktioajan epävarmuus on sama, mitataanko yksi vai kymmenen jaksoa. Siksi jaksonajan epävarmuus pienenee kymmenesosaan.",
        "tag": "experiment",
        "points": 1
       }
@@ -556,7 +574,7 @@
      "text": "Laske jokaisen mittauksen $T^2$ ja piirrä $(l, T^2)$-kuvaaja. Sovita pisteisiin suora.",
      "criteria": [
       {
-       "text": "Laskee jaksonajat ja niiden neliöt. Esimerkiksi $T^2 \\approx 1{,}30\\,\\text{s}^2$ lyhimmällä heilurilla ja $5{,}30\\,\\text{s}^2$ pisimmällä.",
+       "text": "Laskin jokaisesta mittauksesta jaksonajan ja sen neliön $T^2$.",
        "tag": "math",
        "points": 1
       },
@@ -570,8 +588,14 @@
       },
       {
        "key": "graph_fit",
-       "points": 2,
-       "detail": "Suora kulkee pisteiden joukon keskeltä. Pisteitä ei ole yhdistetty murtoviivaksi."
+       "points": 1,
+       "detail": "Pisteitä ei ole yhdistetty murtoviivaksi."
+      },
+      {
+       "text": "Piirsin suoran niin, että se kulkee pisteiden joukon keskeltä.",
+       "tag": "graph",
+       "points": 1,
+       "detail": "Suora kulkee pisteiden joukon keskeltä."
       }
      ]
     },
@@ -598,7 +622,8 @@
       },
       {
        "key": "calculation",
-       "points": 1
+       "points": 1,
+       "detail": "Kulmakerroin noin $4{,}017\\,\\text{s}^2/\\text{m}$ ja $g \\approx 9{,}83\\,\\text{m/s}^2$."
       },
       {
        "key": "units_precision",
@@ -614,17 +639,17 @@
      "text": "Heilurin pituus on kiinnityskohdan ja pallon keskipisteen välinen etäisyys. Selitä, miksi kuvaajan suora ei kulje origon kautta. Arvioi kuvaajan avulla pallon säde. Vaikuttaako tämä c-kohdan tulokseen?",
      "criteria": [
       {
-       "text": "Heilurin pituus on $L = l + r$, missä $r$ on pallon säde. Siksi $T^2 = \\tfrac{4\\pi^2}{g}\\,(l + r)$. Suora on siirtynyt ylöspäin.",
+       "text": "Kirjoitin, että heilurin pituus on $L = l + r$. Siksi $T^2 = \\tfrac{4\\pi^2}{g}\\,(l + r)$, ja suora on siirtynyt ylöspäin.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Arvioi säteeksi $1$–$3\\,\\text{cm}$, noin $2\\,\\text{cm}$. Suora leikkaa $T^2$-akselin noin kohdassa $0{,}09\\,\\text{s}^2$, ja $0{,}09\\,\\text{s}^2 : 4{,}0\\,\\tfrac{\\text{s}^2}{\\text{m}} \\approx 0{,}02\\,\\text{m}$.",
+       "text": "Luin kuvaajasta, missä suora leikkaa $T^2$-akselin. Laskin pallon säteeksi $1$–$3\\,\\text{cm}$.",
        "tag": "graph",
        "points": 1
       },
       {
-       "text": "Toteaa, että pituuden vakiosuuruinen virhe siirtää suoraa mutta ei muuta sen kulmakerrointa. Siksi kulmakertoimesta määritetty $g$ ei muutu.",
+       "text": "Kirjoitin, että pituuden vakiosuuruinen virhe siirtää suoraa. Se ei muuta kulmakerrointa, joten $g$ ei muutu.",
        "tag": "experiment",
        "points": 1
       }
@@ -647,6 +672,7 @@
   {
    "id": "fy5-k5",
    "title": "Kantele",
+   "rasti": true,
    "source": "example",
    "source_note": "Kielen pituus ja taajuus on keksitty esimerkiksi. Ne ovat kanteleelle tavallisia.",
    "text": "Kanteleen kielet on kiinnitetty molemmista päistään. Erään kielen värähtelevä osa on $0{,}550\\,\\text{m}$ pitkä. Kieli soi perustaajuudella $196\\,\\text{Hz}$. Perustaajuus on kielen matalin taajuus. Äänen nopeus ilmassa on $343\\,\\text{m/s}$.",
@@ -658,22 +684,22 @@
      "text": "Piirrä, miten kieli värähtelee perustaajuudella ja seuraavalla ominaistaajuudella. Ominaistaajuus on taajuus, jolla kieli voi värähdellä. Merkitse kuvioihin solmut ja kuvut. Selitä aaltojen heijastumisen avulla, miksi kieli värähtelee vain tietyillä taajuuksilla.",
      "criteria": [
       {
-       "text": "Perustaajuudella kielellä on solmut päissä ja yksi kupu keskellä. Seuraavalla ominaistaajuudella kupuja on kaksi, ja solmu on myös keskellä.",
+       "text": "Piirsin tai kirjoitin, että perustaajuudella solmut ovat päissä ja kupu keskellä. Seuraavalla taajuudella kupuja on kaksi ja solmu on myös keskellä.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Solmut ja kuvut on merkitty ja nimetty kummassakin kuviossa.",
+       "text": "Nimesin solmut ja kuvut kumpaankin kuvioon. Tai kerroin niiden paikat kummallekin taajuudelle.",
        "tag": "communication",
        "points": 1
       },
       {
-       "text": "Kielessä etenevä aalto heijastuu kiinnitetyistä päistä. Vastakkaisiin suuntiin etenevät aallot muodostavat seisovan aallon.",
+       "text": "Kirjoitin, että aalto heijastuu kiinnitetyistä päistä. Vastakkaisiin suuntiin etenevät aallot muodostavat seisovan aallon.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Seisova aalto syntyy vain, kun kielen päissä on solmut eli kielen pituus on puolen aallonpituuden monikerta, $L = n \\cdot \\tfrac{\\lambda}{2}$. Vain näitä aallonpituuksia vastaavat taajuudet säilyvät.",
+       "text": "Kirjoitin, että päissä pitää olla solmut eli $L = n \\cdot \\tfrac{\\lambda}{2}$. Vain näitä aallonpituuksia vastaavat taajuudet säilyvät.",
        "tag": "communication",
        "points": 1
       }
@@ -716,7 +742,7 @@
        "detail": "$v \\approx 216\\,\\text{m/s}$."
       },
       {
-       "text": "Ominaistaajuudet ovat perustaajuuden monikertoja $f_n = n f_1$: $392\\,\\text{Hz}$ ja $588\\,\\text{Hz}$.",
+       "text": "Laskin ominaistaajuudet perustaajuuden monikertoina $f_n = n f_1$. Sain $392\\,\\text{Hz}$ ja $588\\,\\text{Hz}$.",
        "tag": "math",
        "points": 1
       },
@@ -743,12 +769,12 @@
        "detail": "$\\lambda = \\tfrac{v}{f} \\approx 1{,}75\\,\\text{m}$."
       },
       {
-       "text": "Ääni saa taajuutensa kielestä, joten taajuus on ilmassa sama kuin kielessä.",
+       "text": "Kirjoitin, että ääni saa taajuutensa kielestä. Siksi taajuus on ilmassa sama kuin kielessä.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Aallonpituus on eri, koska aallon nopeus riippuu väliaineesta eli aineesta, jossa aalto etenee. Ilmassa nopeus on $343\\,\\text{m/s}$ ja kielessä noin $216\\,\\text{m/s}$.",
+       "text": "Kirjoitin, että aallonpituus on eri, koska aallon nopeus riippuu väliaineesta.",
        "tag": "communication",
        "points": 1
       }
@@ -766,12 +792,13 @@
      },
      "criteria": [
       {
-       "text": "Intensiteetti on kääntäen verrannollinen etäisyyden neliöön. Kun etäisyys kasvaa, intensiteetti pienenee: $\\tfrac{I_2}{I_1} = \\left(\\tfrac{1{,}0}{8{,}0}\\right)^2 = \\tfrac{1}{64}$.",
+       "text": "Käytin intensiteettien suhdetta $\\tfrac{1}{64}$. Tai käytin sääntöä: taso laskee $6\\,\\text{dB}$, kun etäisyys kaksinkertaistuu.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "key": "equation",
+       "text": "Kirjoitin tason muutoksen lausekkeen ennen lopputuloksen laskemista ($10\\,\\text{dB} \\cdot \\lg\\tfrac{I_2}{I_1}$ tai kolme $6\\,\\text{dB}$:n askelta).",
+       "tag": "math",
        "points": 1,
        "detail": "$L_2 - L_1 = 10\\,\\text{dB} \\cdot \\lg\\tfrac{I_2}{I_1}$."
       },
@@ -804,6 +831,7 @@
   {
    "id": "fy5-k6",
    "title": "Kaiku koulun seinästä",
+   "rasti": true,
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi tällaisesta kaikumittauksesta. Ne eivät ole oikean mittauksen tuloksia.",
    "text": "Fysiikan ryhmä mittasi äänen nopeutta koulun pihalla. Opiskelija seisoi etäisyydellä $d$ koulun leveästä ja tasaisesta seinästä ja löi kaksi puukapulaa yhteen. Hänen vieressään oleva puhelin tallensi äänen. Tallenteen kuvaajasta luettiin aika $t$ kapuloiden äänen ja seinästä palanneen kaiun välillä. Etäisyys mitattiin mittanauhalla. Ilman lämpötila oli $8{,}0\\,{}^\\circ\\text{C}$, eikä tuullut.\n\nÄänen nopeus ilmassa on $331\\,\\text{m/s}$, kun lämpötila on $0\\,{}^\\circ\\text{C}$. Nopeus kasvaa noin $0{,}6\\,\\text{m/s}$ jokaista lämpöastetta kohti.\n\n| $d\\ (\\text{m})$ | $t\\ (\\text{s})$ |\n|---|---|\n| $15{,}0$ | $0{,}090$ |\n| $25{,}0$ | $0{,}148$ |\n| $35{,}0$ | $0{,}209$ |\n| $45{,}0$ | $0{,}267$ |\n| $55{,}0$ | $0{,}328$ |\n| $65{,}0$ | $0{,}386$ |",
@@ -820,7 +848,7 @@
      },
      "criteria": [
       {
-       "text": "Ääni kulkee seinään ja takaisin eli matkan $2d$.",
+       "text": "Käytin äänen matkana $2d$, koska ääni kulkee seinään ja takaisin.",
        "tag": "concept",
        "points": 1
       },
@@ -832,7 +860,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$v \\approx 333\\,\\text{m/s}$."
+       "detail": "$v \\approx 330\\,\\text{m/s}$ tai $333\\,\\text{m/s}$."
       }
      ]
     },
@@ -843,7 +871,7 @@
      "text": "Piirrä mittaustuloksista kuvaaja, jonka kulmakerroin on äänen nopeus. Sovita pisteisiin sopiva malli.",
      "criteria": [
       {
-       "text": "Valitsee akselit niin, että kulmakerroin on nopeus: vaaka-akselilla on aika $t$ ja pystyakselilla äänen kulkema matka $2d$.",
+       "text": "Valitsin kuvaajan suureiksi ajan $t$ ja matkan ($2d$ tai $d$). Kirjoitin, miten nopeus saadaan kulmakertoimesta.",
        "tag": "transfer",
        "points": 1
       },
@@ -857,7 +885,12 @@
       },
       {
        "key": "graph_fit",
-       "points": 2,
+       "points": 1
+      },
+      {
+       "text": "Piirsin suoran, joka kulkee origon kautta.",
+       "tag": "graph",
+       "points": 1,
        "detail": "Suora kulkee origon kautta, koska nollamatkan kulkemiseen kuluu nolla aikaa."
       }
      ]
@@ -884,7 +917,7 @@
        "detail": "$v \\approx 336\\,\\text{m/s}$."
       },
       {
-       "text": "Laskee nopeuden lämpötilassa $8{,}0\\,{}^\\circ\\text{C}$: $$\\begin{aligned} &331\\,\\text{m/s} + 8{,}0 \\cdot 0{,}6\\,\\text{m/s} \\\\ &\\approx 336\\,\\text{m/s} \\end{aligned}$$.",
+       "text": "Laskin äänen nopeuden lämpötilassa $8{,}0\\,{}^\\circ\\text{C}$. Sain noin $336\\,\\text{m/s}$.",
        "tag": "math",
        "points": 1
       },
@@ -922,17 +955,24 @@
      ],
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "Suhteelliset epävarmuudet lasketaan yhteen. Lyhimmällä etäisyydellä ne ovat yhteensä noin $3\\,\\%$ ja pisimmällä noin $0{,}7\\,\\%$. Suurin osuus on ajan epävarmuudella."
+       "text": "Laskin nopeuden suhteellisen epävarmuuden lyhimmällä etäisyydellä. Laskin yhteen etäisyyden ja ajan suhteelliset epävarmuudet.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "Noin $3\\,\\%$. Suurin osuus on ajan epävarmuudella."
       },
       {
-       "text": "Intensiteetti on kääntäen verrannollinen matkan neliöön: $10\\,\\text{dB} \\cdot \\lg\\left(\\tfrac{130\\,\\text{m}}{30\\,\\text{m}}\\right)^2 \\approx 13\\,\\text{dB}$.",
+       "text": "Laskin samalla tavalla nopeuden suhteellisen epävarmuuden pisimmällä etäisyydellä.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "Noin $0{,}7\\,\\%$."
+      },
+      {
+       "text": "Laskin kaiun tason muutoksen, noin $13\\,\\text{dB}$ (lausekkeesta $10\\,\\text{dB} \\cdot \\lg\\left(\\tfrac{130}{30}\\right)^2$ tai $6\\,\\text{dB}$:n säännöllä).",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Päättelee, että pitkä etäisyys pienentää suhteellista epävarmuutta. Heikkenevä kaiku kuitenkin erottuu huonommin taustamelusta, joten etäisyyttä ei voi kasvattaa rajattomasti.",
+       "text": "Kirjoitin, että pitkä etäisyys pienentää suhteellista epävarmuutta. Heikko kaiku kuitenkin erottuu huonommin taustamelusta, joten etäisyyttä ei voi kasvattaa rajattomasti.",
        "tag": "experiment",
        "points": 1
       }
@@ -945,17 +985,23 @@
      "text": "Toinen ryhmä yritti mittausta $0{,}30\\,\\text{m}$ leveän lyhtypylvään edessä. Tallenteesta ei erottunut kaikua. Kapuloiden äänessä on taajuuksia noin $300$–$3000\\,\\text{Hz}$. Selitä aaltoliikkeen avulla, miksi pylväs ei antanut kaikua. Arvioi lopuksi, kuinka luotettava ensimmäisen ryhmän tulos on ja mikä parantaisi sitä.",
      "criteria": [
       {
-       "text": "Laskee aallonpituudet $\\lambda = \\tfrac{v}{f}$: ne ovat noin $0{,}11$–$1{,}1\\,\\text{m}$. Pylväs on kapeampi kuin matalimpien äänten aallonpituus. Korkeimmillakin äänillä pylväs on vain noin kolmen aallonpituuden levyinen.",
+       "text": "Laskin aallonpituudet, noin $0{,}11$–$1{,}1\\,\\text{m}$. Vertasin niitä pylvään leveyteen $0{,}30\\,\\text{m}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Selittää molemmat tilanteet. Pitkillä aallonpituuksilla ääni taipuu pylvään ympäri (diffraktio). Lyhyillä aallonpituuksilla kapea, pyöreä pylväs heijastaa takaisin vain pienen osan äänestä ja hajottaa sen sivuille. Leveä seinä on monta aallonpituutta leveä, ja se heijastaa äänen takaisin heijastuslain mukaisesti.",
+       "text": "Kirjoitin, että pitkät aallot taipuvat pylvään ympäri (diffraktio). Tai osoitin, että lyhyiden aaltojen hajoaminen riittää selitykseksi.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       },
       {
-       "key": "error_sources",
+       "text": "Kirjoitin, että lyhyillä aallonpituuksilla kapea, pyöreä pylväs hajottaa äänen sivuille. Monta aallonpituutta leveä seinä heijastaa äänen takaisin.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Vertasin tulosta lämpötilan mukaiseen arvoon ja epävarmuuteen. Kirjoitin, onko tulos luotettava. Kirjoitin yhden parannuksen.",
+       "tag": "experiment",
        "points": 1,
        "detail": "Tulos poikkeaa lämpötilan mukaisesta arvosta alle prosentin. Se on epävarmuuden rajoissa. Parannuksia ovat esimerkiksi toistot, pidemmät etäisyydet hiljaisessa paikassa, tuulen ja lämpötilan tarkistus tai kahden mikrofonin menetelmä."
       }
@@ -981,6 +1027,7 @@
   {
    "id": "fy5-k7",
    "title": "Järjestyksenvalvoja konsertissa",
+   "rasti": true,
    "source": "example",
    "source_note": "Tilanne ja mittaustulokset on keksitty esimerkiksi.\n\nToiminta-arvot ovat työmelua koskevasta valtioneuvoston asetuksesta (85/2006). Alempi toiminta-arvo on $80\\,\\text{dB(A)}$ ja ylempi $85\\,\\text{dB(A)}$. Altistuksen raja-arvo $87\\,\\text{dB(A)}$ koskee korvalle tulevaa melua, kun kuulonsuojainten vaimennus on otettu huomioon.\n\nToiminta-arvot eivät ole turvallisia altistusrajoja. Ne ovat tasoja, joilla työnantajan velvoitteet alkavat.\n\nTulppien vaimennuksen $10\\,\\text{dB}$:n vähennys on tehtävän oletus. Käytössä mitattu vaimennus on yleensä pienempi kuin valmistajan ilmoittama arvo.",
    "text": "Kesäfestivaalin järjestyksenvalvoja työskentelee lavan edessä $10\\,\\text{m}$:n päässä kaiutintornista. Hänen kohdallaan mitattu keskimääräinen melutaso on $103\\,\\text{dB}$. Hänen vuoronsa lavan edessä kestää $4{,}0\\,\\text{h}$. Muun työpäivän hän on hiljaisessa paikassa. Sen melua ei tarvitse ottaa huomioon.\n\nMelutasot on mitattu melumittarilla A-painotettuina äänenpainetasoina. Tehtävässä oletetaan, että ääni etenee vapaasti ja että A-painotus ei juuri muuta lukemaa. Siksi tasoja käsitellään äänen intensiteettitasoina.\n\nTyömelun ylempi toiminta-arvo on $85\\,\\text{dB}$. Vertailuaika on tässä tehtävässä laskennallinen aika, jossa korvaan kertyy sama energia-annos kuin kahdeksassa tunnissa tasolla $85\\,\\text{dB}$. Vertailuaika puolittuu jokaista $3\\,\\text{dB}$:n nousua kohti. Puolittuminen pätee jatkuvasti myös askelten osille. Samaa sääntöä käytetään kuulonsuojainten alla korvalle tulevaan tasoon.\n\nPäivän melualtistuksen annos on $100\\,\\%$, kun altistus vastaa tasoa $85\\,\\text{dB}$ kahdeksan tunnin ajan. Tätä vertailuannosta pienempikään annos ei takaa, että kuulo on turvassa.\n\nJärjestyksenvalvojalla on vaahtomuovitulpat. Niiden vaimennus on valmistajan mukaan $22\\,\\text{dB}$. Oletetaan, että tulppien todellinen vaimennus käytössä on $10\\,\\text{dB}$ pienempi, koska tulppia ei usein aseteta korvakäytävään kunnolla.",
@@ -1016,7 +1063,7 @@
        "detail": "$I \\approx 2{,}0 \\cdot 10^{-2}\\,\\text{W/m}^2$."
       },
       {
-       "text": "Tasoero $18\\,\\text{dB}$ vastaa intensiteettien suhdetta $10^{1{,}8} \\approx 63$.",
+       "text": "Laskin, että tasoero $18\\,\\text{dB}$ vastaa intensiteettien suhdetta $10^{1{,}8} \\approx 63$.",
        "tag": "math",
        "points": 1
       }
@@ -1043,7 +1090,7 @@
      ],
      "criteria": [
       {
-       "text": "Laskee $3\\,\\text{dB}$:n askelten määrän: $103\\,\\text{dB}$ on kuusi askelta toiminta-arvon yläpuolella, joten vertailuaika puolittuu kuusi kertaa.",
+       "text": "Määritin vertailuajan puolittamalla sen kuusi kertaa (kuusi $3\\,\\text{dB}$:n askelta) tai kaavalla $8\\,\\text{h} \\cdot 2^{(85\\,\\text{dB} - L)/(3\\,\\text{dB})}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -1053,7 +1100,7 @@
        "detail": "$$\\begin{aligned} t &= 8\\,\\text{h} : 2^6 \\\\ &= 0{,}125\\,\\text{h} \\\\ &= 7{,}5\\,\\text{min} \\end{aligned}$$."
       },
       {
-       "text": "Todellinen vaimennus $12\\,\\text{dB}$ antaa korvalle tason $91\\,\\text{dB}$. Sillä tasolla vertailuaika on $2{,}0\\,\\text{h}$.",
+       "text": "Laskin tulppien todellisella vaimennuksella, että korvalle tulee $91\\,\\text{dB}$. Laskin sitä vastaavan vertailuajan $2{,}0\\,\\text{h}$.",
        "tag": "math",
        "points": 1
       },
@@ -1076,7 +1123,7 @@
      },
      "criteria": [
       {
-       "text": "Intensiteetti on kääntäen verrannollinen etäisyyden neliöön. Taso pienenee $10\\,\\text{dB} \\cdot \\lg\\left(\\tfrac{25\\,\\text{m}}{10\\,\\text{m}}\\right)^2 \\approx 8\\,\\text{dB}$.",
+       "text": "Käytin tietoa, että intensiteetti on kääntäen verrannollinen etäisyyden neliöön. Laskin, että taso pienenee $10\\,\\text{dB} \\cdot \\lg\\left(\\tfrac{25\\,\\text{m}}{10\\,\\text{m}}\\right)^2 \\approx 8\\,\\text{dB}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -1086,7 +1133,7 @@
        "detail": "$L \\approx 95\\,\\text{dB}$."
       },
       {
-       "text": "Tulppien kanssa korvalle tulee $83\\,\\text{dB}$. Sillä tasolla vertailuaika on noin $13\\,\\text{h}$. Tai: neljän tunnin vertailutaso on $88\\,\\text{dB}$.",
+       "text": "Laskin, että tulppien kanssa korvalle tulee $83\\,\\text{dB}$. Laskin myös joko vertailuajan (noin $13\\,\\text{h}$) tai neljän tunnin vertailutason ($88\\,\\text{dB}$).",
        "tag": "math",
        "points": 1
       },
@@ -1109,7 +1156,7 @@
      },
      "criteria": [
       {
-       "text": "Laskee annoksen: kunkin jakson altistusaika jaetaan sen tason vertailuajalla, ja osuudet lasketaan yhteen.",
+       "text": "Laskin annoksen summana. Jaoin jokaisen jakson altistusajan sen tason vertailuajalla ja laskin osuudet yhteen.",
        "tag": "transfer",
        "points": 1
       },
@@ -1119,7 +1166,7 @@
        "detail": "Tasolla $95\\,\\text{dB}$ vertailuaika on noin $48\\,\\text{min}$, joten yksi tunti ilman tulppia antaa noin $126\\,\\%$."
       },
       {
-       "text": "Kolme tuntia tulppien kanssa antaa $3{,}0\\,\\text{h} : 12{,}7\\,\\text{h} \\approx 24\\,\\%$.",
+       "text": "Laskin, että kolme tuntia tulppien kanssa antaa noin $24\\,\\%$ vertailuannoksesta.",
        "tag": "math",
        "points": 1
       },
@@ -1134,7 +1181,7 @@
      "id": "e",
      "kind": "calc",
      "points": 5,
-     "text": "Järjestäjä harkitsee, että lavan eteen $10\\,\\text{m}$:n päähän hankitaan tulppien sijaan kupusuojaimet eli korvat peittävät kuulokkeet. Niiden todellinen vaimennus on $25\\,\\text{dB}$, ja niiden läpi voi kuunnella radiopuhelinta. Laske kupusuojainten antama annos neljän tunnin vuorosta. Suosittele järjestäjälle ratkaisua laskujesi perusteella. Arvioi, mitkä mallin oletukset rajoittavat arvion luotettavuutta.",
+     "text": "Järjestäjä harkitsee, että lavan eteen $10\\,\\text{m}$:n päähän hankitaan tulppien sijaan kupusuojaimet eli korvat kokonaan peittävät kuulonsuojaimet. Niiden todellinen vaimennus on $25\\,\\text{dB}$, ja niiden läpi voi kuunnella radiopuhelinta. Laske kupusuojainten antama annos neljän tunnin vuorosta. Suosittele järjestäjälle ratkaisua b–e-kohtien laskujen perusteella. Ota huomioon myös tauot ilman suojaimia. Nimeä kaksi mallin oletusta, jotka rajoittavat arvion luotettavuutta. Kerro, miten ne vaikuttavat tulokseen.",
      "answer": {
       "value": 9.9,
       "unit": "%",
@@ -1148,13 +1195,24 @@
       },
       {
        "key": "conclusion",
-       "points": 2,
-       "detail": "Suositus perustuu laskuihin. Suojaimet, joita ei tarvitse ottaa pois, antavat pienimmän annoksen, koska d-kohdan mukaan lyhytkin tauko ilman suojaimia moninkertaistaa annoksen. Suurempi etäisyys pienentää annosta lisää."
+       "points": 1,
+       "detail": "Suositus perustuu laskuihin. Suojaimet, joita ei tarvitse ottaa pois, antavat pienimmän annoksen. Suurempi etäisyys pienentää annosta lisää."
       },
       {
-       "key": "assumptions",
-       "points": 2,
-       "detail": "Ainakin kaksi rajoitusta perusteltuna. Kaiutintorni ei ole pistemäinen lähde, joten taso pienenee etäisyyden kasvaessa hitaammin kuin mallissa. Yleisö ja heijastukset lisäävät melua. Taso vaihtelee kappaleiden mukaan. Suojainten todellinen vaimennus ja ihmisten kuulon herkkyys vaihtelevat."
+       "text": "Otin suosituksessa huomioon, että lyhytkin tauko ilman suojaimia moninkertaistaa annoksen.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin yhden mallin rajoituksen. Sanoin myös, miten se vaikuttaa tulokseen.",
+       "tag": "transfer",
+       "points": 1,
+       "detail": "Esimerkiksi: kaiutintorni ei ole pistemäinen lähde, joten taso pienenee etäisyyden kasvaessa hitaammin kuin mallissa. Yleisö ja heijastukset lisäävät melua. Taso vaihtelee kappaleiden mukaan. Suojainten todellinen vaimennus ja ihmisten kuulon herkkyys vaihtelevat."
+      },
+      {
+       "text": "Kirjoitin toisen, erilaisen rajoituksen. Sanoin myös, miten se vaikuttaa tulokseen.",
+       "tag": "transfer",
+       "points": 1
       }
      ]
     }

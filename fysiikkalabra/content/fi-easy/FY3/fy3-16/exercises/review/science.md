@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 10a5f8ef73e1b001
+CONTENT-HASH: e3094134cc5bed6f
 
 ## Blocking
 None.
@@ -8,9 +8,11 @@ None.
 None.
 
 ## Checked
-- Delta: constants added to the texts and two tolerances tightened.
-- Recomputed: 452 kJ, 250.5 kJ, 648.8 kJ, 91.1 g, 25.95 K, 8.06 °C and 592 kW. All are inside the tolerances.
-- L2-01: 1.617 kg rounds up to 1.7 kg; 5 % accepts 1.615–1.785, so the unrounded value passes and 1.6 does not.
-- L3-03: 1.511 kg rounds up to 1.6 kg; 6 % accepts 1.504–1.696, so the unrounded value passes and 1.5 does not.
-- The added s, r and c are the values the solutions use, and no task asks for them.
+- L1-09 Principle: the removed clause was a non sequitur (the hob as the source is not a reason for conservation); the remaining reason for Q = rm is complete and right.
+- L1-09 recomputed: 2260 kJ/kg · 0.30 kg = 678 kJ, given as 680 kJ; the ratio to warming from 0 to 100 °C is 5.4 ("more than five times").
+- No other line of L1-09 refers to the removed clause; the other tasks that state conservation use it in their energy balance.
+- L2-09 Reasonableness: right direction; with losses the block gets less than Pt, so the true c is below the calculated 900 J/(kg·K).
+- L3-05 recomputed: 592.2 kW; tolerance 2 % of 590 accepts 578.2-601.8, so the rounded and unrounded values pass. The exercises.json change is this tolerance only.
+- answers.py: only the comment on that tolerance changed.
+- The changed figures.json strings belong to other figures of fy3-6 and fy3-7, not to heating-line or melting-curve.
 - The hash was the same at the start and the end.

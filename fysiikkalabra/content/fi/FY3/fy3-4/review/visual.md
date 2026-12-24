@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a267cac58728f0a9
+CONTENT-HASH: 12d24ed35227dc48
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md formula paragraph — after the new convention sentence, "Termi $\rho g h$ on hydrostaattinen paine eli ylipaine" repeats it, and the formula box above still names $p = p_0 + \rho g h$ "Hydrostaattinen paine" — merge to "Termi $\rho g h$ on myös ylipaine $\Delta p = p - p_0$, joka …"; consider the box title "Kokonaispaine nesteessä".
+- [Minor] inquiry.json, new feedback for 49 — "$49\,\text{kPa} / 5\,\text{m}$" uses a slash in text — write "$49\,\text{kPa} : 5\,\text{m}$" (likewise the neighbouring feedback).
 
 ## Checked
-- batch delta review: figures and sim-390 (contact grid), theory-1280, stage-sovella, open-ennusta-1280-1, fig-row-1280; diff read in source. Answered choice feedback in the changed tasks is not shown in the captures: judged from source.
+- Delta: sim-390, sim-1280, fig-2-390, fig-3-390, theory-1280-1, exp-exp-2-390-1.
+- New wrong-answer feedback is not shown in captures: judged from the diff. Contact sheets and theory parts 2–3 not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

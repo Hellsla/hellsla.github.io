@@ -1,5 +1,5 @@
 {
- "intro": "Koe kattaa koko moduulin: voiman vuorovaikutuksen mittana ja työn, termodynaamisen systeemin ja lämpötilan, paineen ja hydrostaattisen paineen, sisäenergian ja lämpömäärän, aineen lämpenemisen ja olomuodon muutokset, lämpölaajenemisen, kaasujen tilanmuutokset ja ideaalikaasun tilanyhtälön, lämpövoimakoneet ja energiantuotannon sekä lämmön siirtymisen ja ilmastonmuutoksen. Tehtävissä annetaan tarvittavat vakiot ja ainearvot. Pisteytyksessä sama virhe vähentää pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket myöhemmät vaiheet oikein, saat niistä pisteet.",
+ "intro": "Koe kattaa koko moduulin: voiman vuorovaikutuksen mittana ja työn, termodynaamisen systeemin ja lämpötilan, paineen ja hydrostaattisen paineen, sisäenergian ja lämpömäärän, aineen lämpenemisen ja olomuodon muutokset, lämpölaajenemisen, kaasujen tilanmuutokset ja ideaalikaasun tilanyhtälön, lämpövoimakoneet ja energiantuotannon sekä lämmön siirtymisen ja ilmastonmuutoksen. Tehtävissä annetaan tarvittavat vakiot ja ainearvot. Pisteytyksessä sama virhe vähentää pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket myöhemmät vaiheet oikein, saat niistä pisteet. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -81,7 +81,7 @@
      "id": "d",
      "kind": "choice",
      "points": 2,
-     "text": "Kuinka syvällä järven pinnan alla veden aiheuttama hydrostaattinen paine (nesteen painon aiheuttama paine) on yhtä suuri kuin normaali ilmanpaine $101\\,\\text{kPa}$?",
+     "text": "Kuinka syvällä järven pinnan alla veden aiheuttama hydrostaattinen paine (nesteen painon aiheuttama paine) on yhtä suuri kuin normaali ilmanpaine $101\\,\\text{kPa}$? ($\\rho = 1000\\,\\text{kg/m}^3$, $g = 9{,}81\\,\\text{m/s}^2$)",
      "options": [
       "noin $1\\,\\text{m}$:n syvyydessä",
       "noin $10\\,\\text{m}$:n syvyydessä",
@@ -853,7 +853,7 @@
      "answer": {
       "value": 316,
       "unit": "kJ/kg",
-      "tolerance": 0.06
+      "tolerance": 0.09
      },
      "criteria": [
       {
@@ -897,7 +897,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Virhelähteet pienentävät tulosta samaan suuntaan, mikä sopii havaittuun eroon. Mittaus on hyvä määritys muutaman prosentin tarkkuudella. Sitä parantaisi esimerkiksi astian kansi, alkulämpötila yhtä paljon huoneen lämpötilan ala- ja yläpuolella tai jään kuivaaminen."
+       "detail": "Virhelähteet pienentävät tulosta samaan suuntaan, mikä sopii havaittuun eroon. Mittaus on hyvä määritys muutaman prosentin tarkkuudella. Sitä parantaisi esimerkiksi astian kansi, astian parempi eristäminen tai jään kuivaaminen."
       }
      ]
     }

@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: be9af7674a8290ed
+CONTENT-HASH: a2344101bdba7278
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json:186 (L2-02, mistake 78) — the task has three components of one field, not several fields (carried over) — "The fields are perpendicular: how do you add perpendicular vectors?" → "The components are perpendicular: how do you add perpendicular vectors?"
 
 ## Checked
-- Scope: delta (the packet said full because a figure description's Finnish key changed; the drawing and its English words are unchanged). Three solution lines changed.
-- L2-04: "weakens to much less than a half or even a quarter" is right: the ratio is 9.82, so the field falls to about 0.10. The old wording ("by much more than a half") was wrong or unclear.
-- L1-07: "the needle seeking a pole of the same name" now names the right misconception.
-- L2-06: "components from the magnetometer": meaning right, values unchanged; 48.5, 50.6 and 70.7 µT recomputed.
-- Every number, answer, unit, tolerance, correct option and true/false key was compared with the Finnish set by script: no difference.
-- Recomputed all 17 numeric answers from the task data with my own script; all agree (e.g. L2-04 9.82, L2-06 70.7 µT, L3-03 2.03, L3-04 61.6°, L3-05 k = 59.1·10³ µT·cm³ and r₀ = 16.2 cm).
-- Hash be9af7674a8290ed at the start and the end.
+- L2-02 recomputed from the task text: √(12² + 18² + 48²) = √2772 = 52.65 µT → 53 µT; it agrees with answers.py, the key and the solution. Close to Finland's 52 µT, so the data are realistic.
+- L2-02 mistakes: 78 = 12 + 18 + 48; 21.6 = √(12² + 18²), the third component left out. Leaving out B_y gives 49.5 µT, now outside the ±2 % tolerance.
+- L2-06: desk √(31² + 28² + 62²) = √5589 = 74.76 µT → 75 µT, about 25 µT above 50 µT; window 48.5 and sofa 50.6 µT unchanged. All three desk components differ from the other places, as the answer says.
+- No old value (49.7, 70.7, 2473, 5001) is left in the set.
+- The other mistake values recomputed: 51.19 = 53 sin 75°; 62 = 14 + 48; 12.82 = 53 cos 76°; 29.25° = atan(14/25); 231.2 = 52/cos 77°; 25.02° = atan(14/30); 36.87° = atan(15/20); 39 = 14 + 25. Each feedback names the right error.
+- Figure description (two magnets): the field lines no longer "start" from the magnets, so it does not give away which poles face; right.
+- Answers, tolerances, mistake values and the numbers of the solutions are the same in fi, en and fi-easy (compared by script).
+- Delta review of the diff and the solutions it touches. Hash a2344101bdba7278 at the start and the end.

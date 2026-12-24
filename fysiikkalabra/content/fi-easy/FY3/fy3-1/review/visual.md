@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4841f7bc96174f9c
+CONTENT-HASH: 861e966bb618aa24
 
 ## Blocking
 
 ## Polish
-- [Minor] content/fi-easy/FY3/fy3-1/lesson.md:99 (ennallaan aiemmasta) — "Kerroin on sama luku kuin …": kappaleessa ei ole nimetty kerrointa — "Kaavan $G = mg$ kerroin $g$ on sama luku kuin …".
 
 ## Checked
-- Delta, own captures of the built preview: #virhe at 360, 390 and 1280 px, before and after answering with the correct choice.
-- Feedback's two-row aligned display renders, aligned at = and ≈, inside its card; no clipping, no horizontal overflow, no raw TeX.
-- Changed picture fy3-1-scene: scene figure at 390 px; both panels intact and legible, nothing clipped.
+- Delta: sim-390, exp-exp-1-390-1, exp-exp-2-390-1, example-390-1.
+- New Käyttöohje text read from the diff; its limit changed 70 to 20 N during this review.
+- Captures and preview predate that edit (not rebuilt); collapsed text, layout unaffected.
+- Contact sheets were not opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

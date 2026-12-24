@@ -91,7 +91,7 @@ $$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}02362 = 7080\,\text{km/s}$ 
 **Muunnokset:** Aallonpituus pysyy nanometreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $\lambda = 486{,}1\,\text{nm} \cdot (1 + 0{,}02362) = 497{,}58\,\text{nm}$
 **Vastaus:** $\lambda \approx 497{,}6\,\text{nm}$, neljä merkitsevää numeroa kuten laboratorioarvo, koska siirtymä $z$ tunnetaan kolmen numeron tarkkuudella ja se muuttaa vain viimeisiä numeroita.
-**Järkevyys:** Siirtymä $11{,}5\,\text{nm}$ on pienempi kuin punaisen viivan $15{,}5\,\text{nm}$, koska lyhyempi aallonpituus venyy samassa suhteessa vähemmän nanometrejä. Laskettu laboratorioarvo $13{,}6\,\text{eV}\left(\tfrac{1}{4} - \tfrac{1}{16}\right)$ antaa $486{,}3\,\text{nm}$, joten tasot ja syaanin viiva sopivat yhteen.
+**Järkevyys:** Siirtymä $11{,}5\,\text{nm}$ on pienempi kuin punaisen viivan $15{,}5\,\text{nm}$, koska lyhyempi aallonpituus venyy samassa suhteessa vähemmän nanometrejä. Energiaerosta $13{,}6\,\text{eV}\left(\tfrac{1}{4} - \tfrac{1}{16}\right)$ laskettu aallonpituus on $486{,}3\,\text{nm}$, joten tasot ja syaanin viiva sopivat yhteen.
 
 ### d)
 **Kysytty:** miksi vedyn viivat näkyvät galaksin spektrissä tummina
@@ -534,7 +534,7 @@ $$
 ### b)
 **Annettu:** $\dot{H}_0 = 80\,\mu\text{Sv/h}$, $\mu = 0{,}1386\,\dfrac{1}{\text{cm}}$ ja $d = 18\,\text{cm}$
 **Kysytty:** annosnopeus $\dot{H}$ seinän takana
-**Periaate:** Malli $\dot{H} = \dot{H}_0\,e^{-\mu d}$ pätee koko kuvaajan alueella (luku *Säteilyannos ja säteilyturvallisuus Suomessa*). Paksuus $18\,\text{cm}$ on kuvaajan alueella, joten malli voidaan käyttää suoraan.
+**Periaate:** Malli $\dot{H} = \dot{H}_0\,e^{-\mu d}$ pätee koko kuvaajan alueella (luku *Säteilyannos ja säteilyturvallisuus Suomessa*). Paksuus $18\,\text{cm}$ on kuvaajan alueella, joten mallia voidaan käyttää suoraan.
 **Kaava:** $\dot{H} = \dot{H}_0\,e^{-\mu d}$
 **Muunnokset:** Ei tarvita. Eksponentti $\mu d$ on yksikötön.
 **Sijoitus:** $$
@@ -546,7 +546,7 @@ $$
 \end{aligned}
 $$
 **Vastaus:** $\dot{H} \approx 6{,}6\,\mu\text{Sv/h}$, kaksi merkitsevää numeroa kuten annosnopeus $80\,\mu\text{Sv/h}$ ja paksuus $18\,\text{cm}$.
-**Järkevyys:** Seinä on $18\,\text{cm} : 5{,}0\,\text{cm} = 3{,}6$ puoliintumispaksuutta, joten annosnopeus on $80 \cdot 0{,}5^{3{,}6} \approx 6{,}6\,\mu\text{Sv/h}$. Se on kuvaajalla kohdissa $15\,\text{cm}$ ($10\,\mu\text{Sv/h}$) ja $20\,\text{cm}$ ($5{,}0\,\mu\text{Sv/h}$) välissä, kuten pitääkin.
+**Järkevyys:** Seinä on $18\,\text{cm} : 5{,}0\,\text{cm} = 3{,}6$ puoliintumispaksuutta, joten annosnopeus on $80 \cdot 0{,}5^{3{,}6} \approx 6{,}6\,\mu\text{Sv/h}$. Se on kuvaajalla kohtien $15\,\text{cm}$ ($10\,\mu\text{Sv/h}$) ja $20\,\text{cm}$ ($5{,}0\,\mu\text{Sv/h}$) välissä, kuten pitääkin.
 
 ### c)
 **Annettu:** $\dot{H} = 6{,}6\,\mu\text{Sv/h}$ b-kohdasta, oleskelu $1{,}5\,\text{h}$ työpäivässä ja $220$ työpäivää, enimmäisannos $1{,}0\,\text{mSv}$ vuodessa
@@ -592,7 +592,7 @@ $$
 **Oletukset:** Malli jättää sironnan huomiotta: seinästä ja ympäristöstä sironnut säteily tuo lisäannosta, joten todellinen annosnopeus on laskettua suurempi. Samoin tulos on liian pieni, jos lähde vaihdetaan vahvempaan tai oleskeluaika pitenee. Siksi todellinen seinä kannattaa tehdä tulosta paksummaksi, esimerkiksi $25\,\text{cm}$ tai enemmän.
 
 ### Yleisiä virheitä
-- a-kohdassa suhteesta otetaan logaritmin sijaan pelkkä osamäärä: $\mu = 4 / 10\,\text{cm} = 0{,}40\,\text{1/cm}$. Toinen virhe on kääntää suhde, jolloin $\mu$ tulee negatiiviseksi.
+- a-kohdassa suhteesta otetaan logaritmin sijaan pelkkä osamäärä: $\mu = \dfrac{4}{10\,\text{cm}} = 0{,}40\,\text{1/cm}$. Toinen virhe on kääntää suhde, jolloin $\mu$ tulee negatiiviseksi.
 - b-kohdassa annosnopeudeksi lasketaan lineaarisesti $80\,\mu\text{Sv/h} - 18 \cdot 3{,}0\,\mu\text{Sv/h}$ tai $e$:n eksponentin etumerkki unohdetaan.
 - c-kohdassa annosnopeus kerrotaan vain yhden työpäivän ajalla $1{,}5\,\text{h}$, tai $\mu\text{Sv}$ ja $\text{mSv}$ sekoitetaan ($6{,}6 \cdot 330 = 2178\,\text{mSv}$).
 - d-kohdassa vuosiannosraja $1{,}0\,\text{mSv}$ käytetään annosnopeutena $1{,}0\,\mu\text{Sv/h}$, jolloin paksuudeksi tulee $31{,}6\,\text{cm}$, eli kuvaajan ulkopuolinen väärä arvo.
@@ -600,7 +600,7 @@ $$
 ### Hyväksytään myös
 - a-kohdassa kaksi muuta kaukana toisistaan olevaa kuvaajan pistettä, esimerkiksi $(0\,\text{cm};\ 80\,\mu\text{Sv/h})$ ja $(15\,\text{cm};\ 10\,\mu\text{Sv/h})$, antavat saman tuloksen $$
 \begin{aligned}
-\mu &= \ln 8 / 15\,\text{cm} \\
+\mu &= \dfrac{\ln 8}{15\,\text{cm}} \\
 &= 0{,}139\,\text{1/cm}
 \end{aligned}
 $$.

@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 01e7d7a603c9a3bb
+CONTENT-HASH: ce3948d5dd093ac9
 
 ## Blocking
 (none)
 
 ## Polish
-- content/fi/FY4/fy4-7/lesson.md:78 — '9,81 m/s' is not tied to g just before t = v/g — add 'eli putoamiskiihtyvyyden g verran'.
+- content/fi/FY4/fy4-7/lesson.md:78 — '9,81 m/s' ei kytkeydy g:hen ennen t = v/g (earlier item) — add 'eli putoamiskiihtyvyyden g verran'.
+- content/fi/FY4/fy4-7/inquiry.json (pr-nousu) — the worked h = v²/2g still hints at prediction 1 (older than this diff) — consider giving only the number and time there.
 
 ## Checked
-- Delta packet with an empty diff: the content hash equals the one in the previous PASS report, so that judgement stands.
-- Spot-checked the Kaava paragraph carrying the earlier polish item (lesson.md:78): t = v/g follows from the stated speed loss per second.
+- Judged only the diff since c6e8d1d572; unchanged content rests on the previous PASS. No captures opened (text and number changes only).
+- Sovella now uses 60 km/h: 14.2 m (14 m, about the fifth storey), mistake values 183.5 and 28.32 recomputed; hints and solution consistent, answer not shown before acting.
+- The pr-nousu feedback no longer states the square dependence in words before prediction 1, and it leads on to the cart task.

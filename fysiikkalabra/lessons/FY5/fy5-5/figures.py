@@ -93,7 +93,7 @@ def kuvaaja(points=True):
     f = Fig("fy55-graph", 360, "Kuvaaja mittakaavassa: vaaka-akselilla kappaleiden keskipisteiden etäisyys r metreinä nollasta "
             "kymmeneen, pystyakselilla gravitaatiovoima F mikronewtoneina nollasta 1800:aan, kun kummankin kappaleen massa on "
             "10 tonnia. Laskevan käyrän pisteet ovat r = 2 m, F = 1670 µN; r = 4 m, F = 417 µN; r = 6 m, F = 185 µN; "
-            "r = 8 m, F = 104 µN ja r = 10 m, F = 66,7 µN. Katkoviivat näyttävät, että kun etäisyys kaksinkertaistuu kahdesta "
+            "r = 8 m, F noin 100 µN ja r = 10 m, F = 66,7 µN. Katkoviivat näyttävät, että kun etäisyys kaksinkertaistuu kahdesta "
             "neljään metriin, voima pienenee neljäsosaan.")
     F = lambda r: GAMMA * 1e4 * 1e4 / r ** 2 * 1e6
     ax = Axes(f, (96, 306), (480, 72), x=(0, 10), y=(0, 1800), xticks=[2, 4, 6, 8, 10], yticks=[600, 1200, 1800],
@@ -167,8 +167,8 @@ def planeetat():
 
 
 def rakenteet():
-    f = Fig("fy55-rak", 330, "Kaavakuva kolmessa vaiheessa vasemmalta oikealle, ei mittakaavassa. Ensin lähes tasainen kaasu- ja "
-            "pölypilvi, jossa on hieman tiheämpi kohta. Sitten tiheämmät kohdat ovat kasvaneet, ja nuolet näyttävät ympäröivän "
+    f = Fig("fy55-rak", 330, "Kaavakuva kolmessa vaiheessa vasemmalta oikealle, ei mittakaavassa. Ensin lähes tasainen "
+            "kaasupilvi, jossa on hieman tiheämpi kohta. Sitten tiheämmät kohdat ovat kasvaneet, ja nuolet näyttävät ympäröivän "
             "aineen virtaavan niitä kohti. Lopuksi tiheimpään kohtaan on syntynyt tähti, jonka ympärillä kiertää litteä kiekko ja "
             "pieniä planeettoja. Vaiheiden välillä on aikaa kuvaavat nuolet.")
     for k, cx in enumerate((100, 300, 500)):
@@ -183,7 +183,7 @@ def rakenteet():
         f.circle(c[0] + rr * math.cos(a), c[1] + rr * math.sin(a), 3, MUTED)
     for c in ((262, 118), (330, 182)):
         for a in (0.4, 2.2, 4.0, 5.6):
-            f.arrow(c[0] + 62 * math.cos(a), c[1] + 62 * math.sin(a), c[0] + 40 * math.cos(a), c[1] + 40 * math.sin(a), FORCE, 2.5, 10)
+            f.arrow(c[0] + 62 * math.cos(a), c[1] + 62 * math.sin(a), c[0] + 40 * math.cos(a), c[1] + 40 * math.sin(a), INK, 2.5, 10)
     f.add(f'<ellipse cx="500" cy="150" rx="86" ry="22" fill="{HEAT_LIGHT}" fill-opacity="0.45" stroke="{HEAT}" stroke-width="1.5"/>')
     f.defs_add(f'<radialGradient id="fy55-star" cx="0.45" cy="0.45" r="0.6"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="{HEAT}"/></radialGradient>')
     f.circle(500, 150, 26, "url(#fy55-star)")
@@ -211,8 +211,8 @@ def _pick_pair(fid, label, ln):
     f.arrow(309, 130, 239, 130, FORCE, 4.5, 16)
     f.tex(274, 156, r"\overline{F}_1", "middle", FORCE)
     if ln:
-        f.arrow(147, 90, 147 + ln, 90, FORCE, 4.5, 16)
-        f.tex(147 + ln / 2, 62, r"\overline{F}_2", "middle", FORCE)
+        f.arrow(139, 90, 139 + ln, 90, FORCE, 4.5, 16)
+        f.tex(139 + ln / 2, 62, r"\overline{F}_2", "middle", FORCE)
     return f.svg()
 
 

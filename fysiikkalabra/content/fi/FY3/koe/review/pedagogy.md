@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 7ceb0da34ff1d769
+CONTENT-HASH: 20f525ee79c1e5f1
 
 ## Blocking
-None.
+None. The previous item (fy3-k6 e) is fixed: the impossible temperature-symmetry suggestion is gone from the conclusion criterion and the model answer, replaced by better insulation of the container. A thicker or better-insulated polystyrene container, like a lid or drying the ice, is a workable improvement that reduces the heat leak from the room.
 
 ## Polish
-- content/fi/FY3/koe/solutions.md:497 — "pahimmassakin tapauksessa" overclaims: at a plant efficiency of 35 % the pump would emit about 324 kg, more than the oil boiler's 296 kg — write "näillä luvuilla" (same wording in content/fi/FY3/koe/tasks.json:1095).
-- content/fi/FY3/koe/solutions.md:457 — $Q_\text{iv}$ and $Q_1$ are used without being named — add to Kysytty/Annettu "ilmanvaihdon ja käyttöveden lämpö $Q_\text{iv}$, taloon annettu lämpö $Q_1$".
+- tasks.json and solutions.md fy3-k7 e: "pahimmassakin tapauksessa" overclaims. At a 35 % plant the pump emits about 324 kg, more than the oil boiler's 296 kg; say "with these figures".
+- tasks.json fy3-k5 c: rho g h and p1 - rho g h both round to 325 kPa, so the answer box accepts a student who stops at the hydrostatic pressure; h = 30,0 m would avoid it.
+- tasks.json fy3-k6 d: tolerance 0.09 accepts the data-book 333 kJ/kg printed in part e; 0.05 would not.
+- solutions.md fy3-k6 e: the conclusion and improvements sit inside the third error-source bullet; give them their own paragraph.
+- solutions.md fy3-k7 b: Q_P and Q_iv are not named in words; name them once.
 
 ## Checked
-- Osa 1: ten items across the chapters; distractors are real errors, each Perustelu explains the right option and the tempting wrong ones.
-- Osa 2: graph with extrapolation and systematic error, piston model, energy and efficiency with uncertainty, pipe expansion and pressure; parts rise in demand.
-- Osa 3: one experimental, data-driven task and one societal judgment with numbers; both end in evaluation and name no formula in the demanding parts.
-- Rubric points sum per part and reward reasoning, units, precision and interpretation; no irrelevant points.
-- Common mistakes are realistic; accepted alternatives are fair.
-- Solutions can be followed step by step, with principle before equations and a sense check.
-- Workload (ten items, two of four, one of two) fits 120 minutes.
-- Judged from the packet alone; captures not opened.
+- Read in full in this language: every text field of tasks.json (through a flattened dump: intro, sections, ten choice items, k2-k7 with rubrics) and all of solutions.md (including the SVG markup).
+- git diff against HEAD for tasks.json and solutions.md: only the k6 e improvement wording changed.
+- Osa 1 distractors are real errors; Osa 2 and Osa 3 rise in demand, give the needed data and end in interpretation or evaluation; workload fits 120 minutes.
+- Not read: answers.py and figures.py source (packet shows answers.py output only). No captures or rendered page opened.

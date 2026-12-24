@@ -5,12 +5,11 @@ CONTENT-HASH: 04130725f75d8bcb
 (none)
 
 ## Polish
-- [Minor] 5-20 task card — the rule for the order of magnitude is stated only in the solution, while the fi-easy card states it before answering — consider adding the same two sentences to the card when next edited.
+(none)
 
 ## Checked
-- Delta: own 390 px element capture of task 5-20 from the built preview: task and reasoning cards, solution open with the new sentences under Periaate (factor 1,5, 10^5 N agrees).
-- Solution text and formulas render, no KaTeX errors, nothing past the card; page width 390 px.
-- Only this changed card was opened; 1280 px and the rest of the set were not re-captured.
+- Delta with no changed lines since the passed hash.
+- Fresh captures: fy4-4-open-exercises-L2-1280-1 and L3-1280-9: layout intact, maths renders, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

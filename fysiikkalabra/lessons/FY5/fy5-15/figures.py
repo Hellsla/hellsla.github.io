@@ -14,7 +14,7 @@ def kartio():
             "kartion, joka leikkaa kolme neliötä etäisyyksillä r, 2r ja 3r. Lähin neliö on yksi ruutu, jonka pinta-ala on A. "
             "Etäisyydellä 2r sama kartio peittää neljä samankokoista ruutua eli pinta-alan 4A, ja etäisyydellä 3r yhdeksän "
             "ruutua eli 9A. Sama teho jakautuu yhä suuremmalle alalle, joten intensiteetti on I, I/4 ja I/9; ruutujen väri "
-            "vaalenee samassa suhteessa.")
+            "vaalenee, kun intensiteetti pienenee.")
     sx, sy, D, s0, k = 52, 182, 150, 21, 0.42          # source, depth per r, half side at r, oblique factor
 
     def pt(X, Y, Z): return (sx + X + Z * k, sy - Y - Z * k)
@@ -102,10 +102,11 @@ def kuvaaja_tehtava():
     """Task variant of kuvaaja: a point source at the level 80,0 dB at 2 m (I = 1,0e-4 W/m²), points at 2, 4 and 8 m.
     The power and the intensities are not written (answers.py fy5-15-L1-09 and L2-09)."""
     P = 4 * math.pi * 4 * 1.0e-4
-    f = Fig("fy515-kuvaaja-t", 420, "Kuvaaja mittakaavassa: kaiuttimen äänen intensiteettitaso L desibeleinä etäisyyden r funktiona nollasta kymmeneen metriin, kun kaiutin on pistemäinen lähde ja ääni leviää tasaisesti joka suuntaan. Käyrä laskee ensin jyrkästi ja sitten loivasti. Merkityt pisteet etäisyyksillä 2, 4 ja 8 metriä ovat 80,0, 74,0 ja 68,0 dB.")
+    f = Fig("fy515-kuvaaja-t", 420, "Kuvaaja mittakaavassa: kaiuttimen äänen intensiteettitaso L desibeleinä etäisyyden r funktiona nollasta kymmeneen metriin, kun kaiutin on pistemäinen lähde ja ääni leviää tasaisesti joka suuntaan. Käyrä laskee ensin jyrkästi ja sitten loivasti. Merkityt pisteet etäisyyksillä 2, 4 ja 8 metriä ovat 80,0, 74,0 ja 68,0 dB. Pystyakseli alkaa arvosta 50 dB.")
     ax = Axes(f, (110, 376), (500, 70), x=(0, 10), y=(50, 100), xticks=list(range(1, 11)), yticks=list(range(50, 101, 10)),
               xlabel=r"r\ (\text{m})", ylabel=r"L\ (\text{dB})", xfmt=lambda v: fi(v) if v % 2 == 0 else "",
               yfmt=lambda v: fi(v))
+    f.tex(ax.x0 - 12, ax.y0, "50", "end"); f.tex(ax.x0, ax.y0 + 24, "0", "middle")          # the level axis starts at 50 dB
     ax.curve(lambda r: L_of(P / (4 * math.pi * r * r)), 1, 10, HEAT, 3)
     for r in (2, 4, 8):
         Lr = L_of(P / (4 * math.pi * r * r))

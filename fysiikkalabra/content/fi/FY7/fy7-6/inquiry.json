@@ -149,7 +149,7 @@
         },
         {
           "key": "lampo",
-          "label": "Q (mJ)"
+          "label": "Q (mJ)", "decimals": 1
         }
       ],
       "min": 3
@@ -195,7 +195,7 @@
         },
         {
           "key": "lampo",
-          "label": "Q (mJ)"
+          "label": "Q (mJ)", "decimals": 1
         }
       ],
       "min": 2
@@ -361,7 +361,7 @@
       "type": "explain",
       "title": "3. Selitä: miksi induktiovirta vastustaa?",
       "prompt": "Kuvittele maailma, jossa induktiovirta kulkisi Lenzin lain vastaisesti eli auttaisi muutosta. Selitä energian säilymisen avulla, mitä tapahtuisi, kun magneetti pudotetaan kupariputkeen, ja miksi Lenzin lain täytyy pitää paikkansa.",
-      "model": "Jos induktiovirta auttaisi muutosta, putoavan magneetin alapuolinen pyörrevirta vetäisi magneettia alaspäin ja yläpuolinen työntäisi sitä. Magneetti kiihtyisi nopeammin kuin vapaasti pudotessa, jolloin vuo muuttuisi yhä nopeammin, pyörrevirrat kasvaisivat ja magneettia kiihdyttävä voima kasvaisi. Magneetin liike-energia ja putken sisäenergia kasvaisivat yhtä aikaa enemmän kuin potentiaalienergiaa vähenee: energiaa syntyisi tyhjästä, ja putkesta saisi ikiliikkujan. Energian säilyminen estää tämän. Siksi induktiovirran on vastustettava muutosta: pyörrevirrat jarruttavat magneettia, ja potentiaalienergiasta osa muuttuu putken sisäenergiaksi, mutta energian kokonaismäärä pysyy samana.",
+      "model": "Jos induktiovirta auttaisi muutosta, putoavan magneetin alapuolinen pyörrevirta vetäisi magneettia alaspäin ja yläpuolinen työntäisi sitä. Magneetti kiihtyisi nopeammin kuin vapaasti pudotessa, jolloin vuo muuttuisi yhä nopeammin, pyörrevirrat kasvaisivat ja magneettia kiihdyttävä voima kasvaisi. Magneetin liike-energia ja putken sisäenergia kasvaisivat yhtä aikaa enemmän kuin potentiaalienergia vähenee: energiaa syntyisi tyhjästä, ja putkesta saisi ikiliikkujan. Energian säilyminen estää tämän. Siksi induktiovirran on vastustettava muutosta: pyörrevirrat jarruttavat magneettia, ja potentiaalienergiasta osa muuttuu putken sisäenergiaksi, mutta energian kokonaismäärä pysyy samana.",
       "criteria": [
         "Kerron, että muutosta auttava virta kiihdyttäisi magneettia ja että kiihtyminen kasvattaisi virtaa edelleen.",
         "Selitän, että silloin liike-energia ja sisäenergia kasvaisivat enemmän kuin potentiaalienergia vähenee eli energiaa syntyisi tyhjästä.",

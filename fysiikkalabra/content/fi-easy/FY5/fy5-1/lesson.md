@@ -34,9 +34,9 @@ Ovi aukeaa helposti, kun työnnät kahvasta, joka on kaukana saranoista. Jos ty�
   <line x1="150" y1="242" x2="150" y2="167" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M150,150 L158,168 L142,168 Z" fill="#c92a2a" stroke-linejoin="round"/>
   <foreignObject x="167" y="141.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_2$</div></foreignObject>
-  <line x1="582" y1="250" x2="507" y2="250" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M490,250 L508,242 L508,258 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="513.5" y="207.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_3$</div></foreignObject>
+  <line x1="576" y1="250" x2="501" y2="250" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M484,250 L502,242 L502,258 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="507.5" y="207.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_3$</div></foreignObject>
   <foreignObject x="183.5" y="15.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{ylhäältä katsottuna}$</div></foreignObject>
 </svg>
 

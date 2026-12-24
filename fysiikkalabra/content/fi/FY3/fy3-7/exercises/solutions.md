@@ -55,7 +55,7 @@ $$
 ## fy3-7-L2-01
 **Annettu:** $P = 2{,}0\,\text{kW}$, kiehuvasta vedestä höyrystyvä massa $m = 0{,}50\,\text{kg}$, kaikki levyn energia siirtyy veteen; taulukosta $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** aika $t$ minuutteina
-**Periaate:** Vesi kiehuu jo, joten sen lämpötila ei nouse ja kaikki levyn energia $Pt$ kuluu höyrystämiseen, $Q = rm$. Energia säilyy, kun häviöitä ei ole, joten $Pt = rm$.
+**Periaate:** Vesi kiehuu jo, joten sen lämpötila ei nouse ja kaikki levyn energia $Pt$ kuluu höyrystämiseen, $Q = rm$. Häviöitä ei ole, joten $Pt = rm$.
 **Kaava:** $$\begin{aligned} E &= Pt \\
 Q &= rm \\
 E &= Q \\
@@ -137,7 +137,7 @@ Arvio: höyrystämiseen tarvitaan pienelläkin massalla paljon, koska $r$ on suu
 ## fy3-7-L3-01
 **Annettu:** mehu (veden $c$) $m_1 = 0{,}35\,\text{kg}$, $T_1 = 25\,{}^\circ\text{C}$; jää $m_2 = 60\,\text{g}$, $T_0 = 0\,{}^\circ\text{C}$; ei lämpöhäviöitä; taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** loppulämpötila $T$, kun kaikki jää on sulanut
-**Periaate:** Energia säilyy, kun lämpöä ei siirry lasiin eikä ilmaan: mehun luovuttama lämpömäärä on yhtä suuri kuin jään sulamiseen ja sulamisveden lämmittämiseen kuluva. Jää sulaa kokonaan, jos mehu riittää: se luovuttaisi jäähtyessään $0\,{}^\circ\text{C}$:seen $36\,662{,}5\,\text{J}$, mutta sulaminen vaatii vain $20\,040\,\text{J}$.
+**Periaate:** Lämpöä ei siirry lasiin eikä ilmaan, joten mehun luovuttama lämpömäärä on yhtä suuri kuin jään sulamiseen ja sulamisveden lämmittämiseen kuluva. Jää sulaa kokonaan, jos mehu riittää: se luovuttaisi jäähtyessään $0\,{}^\circ\text{C}$:seen $36\,662{,}5\,\text{J}$, mutta sulaminen vaatii vain $20\,040\,\text{J}$.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 Q_\text{luovutettu} &= cm_1(T_1 - T) \\
 Q_\text{vastaanotettu} &= sm_2 + cm_2(T - T_0) \\
@@ -305,7 +305,7 @@ $$\begin{aligned}
 
 Jähmettyminen alkaa noin $3{,}2\,\text{min}$:ssa: tasanteelle päästään nesteen jäähtymislinjaa pitkin, noin $0{,}8\,\text{K} : 3{,}27\,\tfrac{\text{K}}{\text{min}} = 0{,}24\,\text{min}$ rivin $3\,\text{min}$ jälkeen.
 
-Jähmettyminen päättyy noin $30{,}9\,\text{min}$:ssa: kiinteän aineen rivit $32\,\text{min}$ ja $34\,\text{min}$ antavat jäähtymisnopeuden $$\begin{aligned} &(65{,}0\,\text{K} - 57{,}4\,\text{K}) : 2\,\text{min} \\ &= 3{,}8\,\tfrac{\text{K}}{\text{min}} \end{aligned}$$, joten tasanteen lämpötilasta $69{,}2\,{}^\circ\text{C}$ rivin $32\,\text{min}$ lämpötilaan $65{,}0\,{}^\circ\text{C}$ kuluu aikaa $4{,}2\,\text{K} : 3{,}8\,\tfrac{\text{K}}{\text{min}} = 1{,}1\,\text{min}$.
+Jähmettyminen päättyy noin $30{,}9\,\text{min}$:ssa: kiinteän aineen rivit $32\,\text{min}$ ja $34\,\text{min}$ antavat jäähtymisnopeuden $$\begin{aligned} &(65{,}0\,{}^\circ\text{C} - 57{,}4\,{}^\circ\text{C}) : 2\,\text{min} \\ &= 3{,}8\,\tfrac{\text{K}}{\text{min}} \end{aligned}$$, joten tasanteen lämpötilasta $69{,}2\,{}^\circ\text{C}$ rivin $32\,\text{min}$ lämpötilaan $65{,}0\,{}^\circ\text{C}$ kuluu aikaa $4{,}2\,\text{K} : 3{,}8\,\tfrac{\text{K}}{\text{min}} = 1{,}1\,\text{min}$.
 
 Jähmettymisen kesto on noin $$\begin{aligned} &30{,}9\,\text{min} - 3{,}2\,\text{min} \\ &= 27{,}7\,\text{min} \end{aligned}$$.
 **Kaava:** $$\begin{aligned} Q_\text{neste} &= cm\Delta T \\
@@ -342,7 +342,7 @@ s &= \dfrac{19\,910\,\text{J}}{0{,}100\,\text{kg}} \\
 ## fy3-7-L3-05
 **Annettu:** maito $M = 0{,}300\,\text{kg}$, $T_0 = 20{,}0\,{}^\circ\text{C}$, loppulämpötila $T = 65{,}0\,{}^\circ\text{C}$; höyry $100\,{}^\circ\text{C}$:ssa; ei lämpöhäviöitä; taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** a) tiivistyvän höyryn massa $m_\text{h}$ grammoina; b) vertailu: tarvittava $100\,{}^\circ\text{C}$:n veden massa
-**Periaate:** Energia säilyy, kun häviöitä ei ole: maidon vastaanottama energia on yhtä suuri kuin höyryn luovuttama. Höyry luovuttaa energiaa kahdessa vaiheessa: tiivistyessään $100\,{}^\circ\text{C}$:n vedeksi ($Q = rm_\text{h}$) ja sitten tiivistynyt vesi jäähtyessään $100\,{}^\circ\text{C}$:sta loppulämpötilaan ($Q = cm_\text{h}\Delta T$).
+**Periaate:** Häviöitä ei ole, joten maidon vastaanottama energia on yhtä suuri kuin höyryn luovuttama. Höyry luovuttaa energiaa kahdessa vaiheessa: tiivistyessään $100\,{}^\circ\text{C}$:n vedeksi ($Q = rm_\text{h}$) ja sitten tiivistynyt vesi jäähtyessään $100\,{}^\circ\text{C}$:sta loppulämpötilaan ($Q = cm_\text{h}\Delta T$).
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 Q_\text{vastaanotettu} &= cM(T - T_0) \\
 Q_\text{luovutettu} &= rm_\text{h} \\
@@ -407,7 +407,7 @@ $$m_\text{v} = \dfrac{0{,}300 \cdot 45{,}0}{35{,}0}\,\text{kg} = 0{,}386\,\text{
 **Annettu:** jään massa $m = 0{,}60\,\text{kg}$; jään alkulämpötila $-16\,{}^\circ\text{C}$; $(Q,T)$-kuvaaja
 **Kysytty:** jään ominaislämpökapasiteetti $c$
 **Periaate:** Kun jää lämpenee sulamatta, siirtyvä lämpömäärä on $Q = cm\Delta T$, joten $c = \dfrac{Q}{m\Delta T}$. Kuvaajan alkuosassa jää lämpenee, ja vaakasuora osa on sulamista.
-**Kuvaajan lukeminen:** Alkuosa päättyy ruudukon risteykseen $(20\,\text{kJ};\ 0\,{}^\circ\text{C})$, josta luetaan $Q = 20\,\text{kJ}$ (alkupiste on origossa, $0\,\text{kJ}$). Alkulämpötila $-16\,{}^\circ\text{C}$ on annettu tehtävässä, joten $\Delta T = 0\,{}^\circ\text{C} - (-16\,{}^\circ\text{C}) = 16\,\text{K}$.
+**Kuvaajan lukeminen:** Alkuosa päättyy ruudukon risteykseen $(20\,\text{kJ};\ 0\,{}^\circ\text{C})$, josta luetaan $Q = 20\,\text{kJ}$ (alkupiste on pystyakselilla kohdassa $0\,\text{kJ}$). Alkulämpötila $-16\,{}^\circ\text{C}$ on annettu tehtävässä, joten $\Delta T = 0\,{}^\circ\text{C} - (-16\,{}^\circ\text{C}) = 16\,\text{K}$.
 **Kaava:** $$\begin{aligned} Q &= cm\Delta T \\
 c &= \dfrac{Q}{m\Delta T}
 \end{aligned}

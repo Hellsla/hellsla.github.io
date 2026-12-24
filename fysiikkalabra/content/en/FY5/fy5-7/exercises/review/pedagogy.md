@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 68edac6dc7074eed
-none
+CONTENT-HASH: 5315337c95e116f9
 
 ## Blocking
-(none)
 
 ## Polish
-- solutions.md:183 (the common-period task) — "t = kT_1 (smallest integer k)" follows k/m = T_2/T_1, but the last symbolic line does not say that k and m are the smallest integers in that ratio; add "the smallest integers k and m" to that line.
-- solutions.md:195 (the pulse) — the chain ends with the pulse rise p; the Substitution first computes f_rest and f_exercise. Add the final form p = (T_rest/T_exercise − 1)·100 % if the numbers are to be substituted into one last expression.
+- solutions.md:170 — L3-02 asserts that the height in circular motion varies sinusoidally without saying why, so a stuck student cannot rebuild the model — add "The angle grows uniformly, $\varphi = 2\pi f t$, and the height of the button above the axis is $r \sin\varphi$."
+- solutions.md:198 — L3-04 asks for both pulses in part a), but the answer paragraph gives only the percentage and part c) — begin it with "a) $72.6$ and $130$ beats per minute; b) …".
+- solutions.md:18 — L1-02 answers $5.10\,\text{ms}$ while the task's stored answer shows $5.1\,\text{ms}$ — show the same three figures in both.
 
 ## Checked
-- The diff in the packet shows the new Kaava steps flattened to one line; the file has them as aligned rows, one equation per row.
-- Period tasks now show the definition and the rearrangement (f = 1/T, T = 1/f; t = nT, t = n/f) as separate rows, so the student sees where the formula comes from.
-- Reading n periods from a record (t_6 − t_1 = 5T, t_avg = 10T, t_5 − t_1 = 2T, t_6 = 6T) starts from the relation between the interval and the number of periods, and only then solves T: the "five periods, not six" trap is visible in the chain.
-- The sine task (x = A/2) goes from x = A sin(2πt/T) to sin = 1/2, the angle π/6 and t = T/12, and the right-triangle reason for 30° is in the Principle.
-- The shadow of the button starts from x = A sin(2πft) with A = r; the offset task builds d_max = D + A and d_min = D − A before D and A, then d(t).
-- The graph-reading tasks keep their Reading the graph blocks; the graph value is read, then calculated, and the options A to D feedback names the specific misreading (half period, 2A as amplitude).
-- Paragraph splits keep each idea in its own paragraph, nothing removed.
-- Substitution, answers and tolerances unchanged; the example-data marker is taken out of the captions with the teacher's approval.
-- The content hash at the start and end is the same as the packet's.
+- Read the whole exercise packet: all 21 tasks and solutions. Captures: exercise stage parts 1–2 at 390 px and the graph-choice solution at 1280 px.
+- The packet's exercise brief is empty, so "no task repeats the worked example" and the lesson's notation could not be checked.
+- Counts 9 + 7 + 5; the levels rise from $f = 1/T$ through graph reading, fitting and data to phase and model prediction.
+- Kinds: concept choice, error analysis, graph reading and graph choice, data and experimental uncertainty, modelling.
+- Distractors and common mistakes match real errors (period and frequency, half period, $2A$, degree mode).
+- Graphs carry the needed values and are legible on a phone; no figure gives the answer away.
+- Solutions read step by step with a check.

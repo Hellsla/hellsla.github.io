@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7893f2cef22234f0
+CONTENT-HASH: c0d83c8ddf398608
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY7/fy7-15/exercises/solutions.md:240 and 261 — the good-answer ranges "260–280 W/m²" and "43–46°" reach just past the tolerances (268.4 ± 4 % ends at 279.1; 44.2 ± 3 % ends at 45.5); unchanged from the previous round.
 
 ## Checked
-- Delta, the principle of L1-06: "Veden pinnasta heijastunut valo on osittain polarisoitunutta pinnan suuntaan" is right; the Fresnel reflectances of water (1.33) and glass (1.50), recomputed at 10–85°, are larger for the oscillation parallel to the surface at every angle, and the other component is zero at Brewster's angle (53.1° and 56.3°). It no longer calls water an insulator.
-- The conclusion still follows: a horizontal water surface gives mostly horizontal polarisation, and the vertical transmission axis absorbs it. The principle, the model answer and the keyed option agree.
-- The other uses of "eriste" (lines 34, 246, 266) concern acrylic and glass and are right.
-- No number, answer, unit or tolerance is in the diff, so the answers were not recomputed.
+- Delta judged from `git diff 35ed246166`: only the figure polarisaattorit-ratkaisu was added to the solution of L3-04, between Vastaus and Järkevyys.
+- Recomputed: after 0° I₀/2, after 45° I₀/2 · cos² 45° = I₀/4, after 90° I₀/4 · cos² 45° = I₀/8 = 120 W/m² = 12.5 %; the figure's labels ½, ¼ and ⅛ I₀ agree with the solution.
+- Field arrows to scale: 56, 39.6 and 28 units, that is 1 : 0.707 : 0.5, so their squares give the intensities. Each dashed line is the field before the film and the dotted line its projection onto the new axis.
+- Figure rendered on the fi-easy page: transmission axes vertical, 45° and horizontal, the field after each film along its axis; this supports the model answer of part c.
+- The figure shows the answer, but it stands only in the solution, not in the task.
+- The previous round's polish is settled in the files: "260–280 W/m²" fits 268.4 ± 4.5 % (256.3–280.5) and "43–45°" fits 44.2 ± 3 % (42.9–45.5).
+- No answer, unit or tolerance is in this delta. Hash identical at the start and the end.

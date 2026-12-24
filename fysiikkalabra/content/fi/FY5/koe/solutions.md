@@ -44,7 +44,7 @@ Kun suureet ovat SI-yksiköissä ja $r = 1{,}0\,\text{m}$, voima on $F = 6{,}674
 
 Siis $F \approx 2{,}4 \cdot 10^{-7}\,\text{N}$.
 
-Luku $2{,}4$ on lähempänä lukua $1$ kuin lukua $10$, joten suuruusluokka on $10^{-7}\,\text{N}$, niin pieni, ettei sitä huomaa.
+Kerroin $2{,}4$ on alle $3$, joten suuruusluokka on $10^{-7}\,\text{N}$, niin pieni, ettei sitä huomaa.
 
 Vaihtoehto $10^{-11}\,\text{N}$ syntyy, jos etäisyys sijoitetaan senttimetreinä ($2{,}4 \cdot 10^{-11}\,\text{N}$), ja $10^{-1}\,\text{N}$, jos massat sijoitetaan grammoina ($0{,}24\,\text{N}$).
 
@@ -181,7 +181,7 @@ Pultin voima on nolla vasta, kun hyppääjä on tuen takana etäisyydellä $x$ n
 ### d)
 **Annettu:** kärjen painuma $x = 9{,}0\,\text{cm}$, $m = 60\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$, laudan massa merkityksetön
 **Kysytty:** jousivakio $k$ ja jaksonaika $T$
-**Periaate:** Kun hyppääjä seisoo levossa kärjessä, kärki on tasapainoasemassa: laudan jousivoima kumoaa hyppääjän painon, $kx = mg$. Kun kärki poikkeaa tasapainoasemasta, jousivoima on harmoninen voima, ja hyppääjä ja kärki värähtelevät kuin kappale jousen päässä.
+**Periaate:** Kun hyppääjä seisoo levossa kärjessä, kärki on tasapainoasemassa: laudan jousivoima kumoaa hyppääjän painon, $kx = mg$. Kun kärki poikkeaa tasapainoasemasta, jousivoiman ja painon summa on harmoninen voima: sen suuruus on verrannollinen poikkeamaan tasapainoasemasta, ja hyppääjä ja kärki värähtelevät kuin kappale jousen päässä.
 **Kaava:** $$\begin{aligned} kx &= mg \\ k &= \dfrac{mg}{x} \\ T &= 2\pi\sqrt{\dfrac{m}{k}} \end{aligned}$$
 **Muunnokset:** $9{,}0\,\text{cm} = 0{,}090\,\text{m}$
 **Sijoitus:** $k = \dfrac{60\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2}}{0{,}090\,\text{m}} \approx 6540\,\tfrac{\text{N}}{\text{m}}$ ja $T = 2\pi\sqrt{\dfrac{60\,\text{kg}}{6540\,\text{N/m}}} \approx 0{,}60\,\text{s}$
@@ -196,8 +196,8 @@ Pultin voima on nolla vasta, kun hyppääjä on tuen takana etäisyydellä $x$ n
 - Kohdassa d painumaa ei muunneta metreiksi.
 
 ### Hyväksytään myös
-- Kohdassa b ensin momenttiehto takapään A suhteen tukivoimalle ja sitten pultin voima voimien tasapainosta.
-- Voimakuviossa hyppääjän voima nimettynä hyppääjän painon suuruiseksi voimaksi, kun nuoli lähtee laudan kärjestä.
+- Kohdassa b ensin momenttiehto takapään A suhteen tukivoimalle ja sitten pultin voima voimien tasapainosta. Täyttää rastit *Kirjoitin momenttiehdon tuen B…* (b), *Ratkaisin momenttiehdosta tuntemattoman voiman…* (b), *Valitsin akselit ja positiivisen…* (b), *Sijoitin lukuarvot yksiköineen ja laskin…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
+- Voimakuviossa hyppääjän voima nimettynä hyppääjän painon suuruiseksi voimaksi, kun nuoli lähtee laudan kärjestä. Täyttää rastit *Piirsin jokaisen kappaleeseen kohdistuvan…* (a) ja *Aloitin jokaisen voimanuolen kappaleesta…* (a).
 
 ## fy5-k3
 
@@ -270,8 +270,8 @@ Alempana ilma on tiheämpää, jarrutus kasvaa ja rata madaltuu yhä nopeammin; 
 - Kohdassa d ilmanvastuksen oletetaan pienentävän ratanopeutta.
 
 ### Hyväksytään myös
-- Kohdassa a osuus suoraan etäisyyksien suhteen neliönä $\left(\tfrac{R}{R + h}\right)^2$, ja osuudeksi $85\,\%$ tai $86\,\%$.
-- Kohdassa b nopeus normaalikiihtyvyydestä $a_\text{n} = \tfrac{F}{m}$ ja yhtälöstä $a_\text{n} = \tfrac{v^2}{r}$.
+- Kohdassa a osuus suoraan etäisyyksien suhteen neliönä $\left(\tfrac{R}{R + h}\right)^2$, ja osuudeksi $85\,\%$ tai $86\,\%$. Täyttää rastit *Kirjoitin lähtöyhtälön ja ratkaisin…* (a) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (a).
+- Kohdassa b nopeus normaalikiihtyvyydestä $a_\text{n} = \tfrac{F}{m}$ ja yhtälöstä $a_\text{n} = \tfrac{v^2}{r}$. Täyttää rastit *Kirjoitin, että gravitaatiovoima antaa…* (b), *Ratkaisin ratanopeuden symbolein ennen…* (b) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (b).
 
 ## fy5-k4
 
@@ -372,7 +372,7 @@ Vaaka-akselilla on langan pituus $l\ (\text{m})$ ja pystyakselilla $T^2\ (\text{
 **Kuvaajan lukeminen:** Suoralta luetaan pisteet $(0{,}10\,\text{m};\ 0{,}49\,\text{s}^2)$ ja $(1{,}30\,\text{m};\ 5{,}31\,\text{s}^2)$.
 **Kaava:** $k = \dfrac{\Delta (T^2)}{\Delta l}$ ja $g = \dfrac{4\pi^2}{k}$
 **Muunnokset:** Ei tarvita.
-**Sijoitus:** $k = \dfrac{5{,}31\,\text{s}^2 - 0{,}49\,\text{s}^2}{1{,}30\,\text{m} - 0{,}10\,\text{m}} \approx 4{,}02\,\tfrac{\text{s}^2}{\text{m}}$ ja $g = \dfrac{4\pi^2}{4{,}02\,\text{s}^2/\text{m}} \approx 9{,}83\,\tfrac{\text{m}}{\text{s}^2}$
+**Sijoitus:** $k = \dfrac{5{,}31\,\text{s}^2 - 0{,}49\,\text{s}^2}{1{,}30\,\text{m} - 0{,}10\,\text{m}} \approx 4{,}017\,\tfrac{\text{s}^2}{\text{m}}$ ja $g = \dfrac{4\pi^2}{4{,}017\,\text{s}^2/\text{m}} \approx 9{,}83\,\tfrac{\text{m}}{\text{s}^2}$
 **Vastaus:** Putoamiskiihtyvyys on mittauksen mukaan noin $9{,}8\,\text{m/s}^2$.
 **Järkevyys:** Tulos poikkeaa taulukkoarvosta $9{,}81\,\text{m/s}^2$ vain noin $0{,}2\,\%$. Pienimmän neliösumman suora antaa saman kulmakertoimen $4{,}02\,\tfrac{\text{s}^2}{\text{m}}$.
 
@@ -399,8 +399,8 @@ Kulmakertoimesta määrittäminen poistaa siis tämän systemaattisen virheen, k
 - Kohdassa d leikkauskohdan oletetaan muuttavan $g$:n arvoa.
 
 ### Hyväksytään myös
-- Kohdassa c kulmakerroin ja $g$ silmämääräisesti sovitetusta suorasta, kun tulos on $9{,}5$–$10{,}2\,\text{m/s}^2$.
-- Kohdassa d säteen arvio $1$–$3\,\text{cm}$.
+- Kohdassa c kulmakerroin ja $g$ silmämääräisesti sovitetusta suorasta, kun tulos on $9{,}5$–$10{,}2\,\text{m/s}^2$. Täyttää rastit *Luin kulmakertoimen tai muun…* (c) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (c).
+- Kohdassa d säteen arvio $1$–$3\,\text{cm}$. Täyttää rastin *Luin kuvaajasta, missä suora…* (d).
 
 ## fy5-k5
 
@@ -468,8 +468,8 @@ Koska aallon nopeus kielessä on vakio, vain näitä aallonpituuksia vastaavat t
 - Kohdassa d tason oletetaan pienenevän suoraan verrannollisesti etäisyyteen, esimerkiksi $62\,\text{dB} : 8 \approx 8\,\text{dB}$.
 
 ### Hyväksytään myös
-- Kohdassa d taso säännöllä $6\,\text{dB}$ jokaista etäisyyden kaksinkertaistumista kohti.
-- Kohdassa a kuvaus sanoin, kun solmujen ja kupujen paikat on kerrottu.
+- Kohdassa d taso säännöllä $6\,\text{dB}$ jokaista etäisyyden kaksinkertaistumista kohti. Täyttää rastit *Käytin intensiteettien suhdetta $\tfrac{1}{64}$ tai sääntöä…* (d), *Kirjoitin tason muutoksen lausekkeen…* (d) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (d).
+- Kohdassa a kuvaus sanoin, kun solmujen ja kupujen paikat on kerrottu. Täyttää rastit *Piirsin tai kirjoitin, että perustaajuudella…* (a) ja *Nimesin solmut ja kuvut…* (a).
 
 ## fy5-k6
 
@@ -480,7 +480,7 @@ Koska aallon nopeus kielessä on vakio, vain näitä aallonpituuksia vastaavat t
 **Kaava:** $v = \dfrac{2d}{t}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $v = \dfrac{2 \cdot 15{,}0\,\text{m}}{0{,}090\,\text{s}} \approx 333\,\tfrac{\text{m}}{\text{s}}$
-**Vastaus:** Ääni kulkee ajassa $t$ seinään ja takaisin eli matkan $2d$. Ensimmäisen mittauksen mukaan äänen nopeus on noin $333\,\text{m/s}$.
+**Vastaus:** Ääni kulkee ajassa $t$ seinään ja takaisin eli matkan $2d$. Ensimmäisen mittauksen mukaan äänen nopeus on noin $330\,\text{m/s}$ (laskimen arvo $333\,\text{m/s}$).
 **Järkevyys:** Äänen nopeus ilmassa on noin $330$–$345\,\text{m/s}$, joten tulos on uskottava. Ilman kerrointa $2$ nopeudeksi saataisiin noin $167\,\text{m/s}$, mikä on selvästi liian pieni.
 
 ### b)
@@ -607,10 +607,10 @@ Tulosta parantaisivat esimerkiksi toistot jokaisella etäisyydellä, pidemmät e
 - Kohdassa e kaiun puuttuminen selitetään sanalla ”pieni” ilman perustelua.
 
 ### Hyväksytään myös
-- Kuvaaja $(t, d)$, jonka kulmakerroin on $\tfrac{v}{2}$, tai $(2d, t)$, jonka kulmakerroin on $\tfrac{1}{v}$, kun nopeus lasketaan siitä oikein.
-- Kohdassa c silmämääräisesti sovitetusta suorasta $330$–$342\,\text{m/s}$.
-- Kohdassa d tasojen ero säännöllä $6\,\text{dB}$ jokaista matkan kaksinkertaistumista kohti, kun tulos on noin $13\,\text{dB}$.
-- Kohdassa e pelkkä lyhyiden aallonpituuksien perustelu: kapea, pyöreä pylväs heijastaa takaisin vain pienen osan äänestä ja hajottaa sen sivuille.
+- Kuvaaja $(t, d)$, jonka kulmakerroin on $\tfrac{v}{2}$, tai $(2d, t)$, jonka kulmakerroin on $\tfrac{1}{v}$, kun nopeus lasketaan siitä oikein. Täyttää rastit *Valitsin kuvaajan suureiksi ajan…* (b) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (c).
+- Kohdassa c silmämääräisesti sovitetusta suorasta $330$–$342\,\text{m/s}$. Täyttää rastit *Luin kulmakertoimen tai muun…* (c) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (c).
+- Kohdassa d tasojen ero säännöllä $6\,\text{dB}$ jokaista matkan kaksinkertaistumista kohti, kun tulos on noin $13\,\text{dB}$. Täyttää rastin *Laskin kaiun tason muutoksen…* (d).
+- Kohdassa e pelkkä lyhyiden aallonpituuksien perustelu: kapea, pyöreä pylväs heijastaa takaisin vain pienen osan äänestä ja hajottaa sen sivuille. Täyttää rastit *Kirjoitin, että pitkät aallot…* (e) ja *Kirjoitin, että lyhyillä aallonpituuksilla…* (e).
 
 ## fy5-k7
 
@@ -690,6 +690,6 @@ Lisäksi suojainten todellinen vaimennus ja ihmisten kuulon herkkyys vaihtelevat
 - Desibeleistä vähennetään vaimennus kahteen kertaan tai vertailuaikaa kaksinkertaistetaan väärään suuntaan.
 
 ### Hyväksytään myös
-- Vertailuaika laskettuna kaavalla $t_\text{v} = 8\,\text{h} \cdot 2^{(85\,\text{dB} - L)/(3\,\text{dB})}$.
-- Kohdassa c perustelu vertaamalla korvalle tulevaa tasoa neljän tunnin vertailutasoon $88\,\text{dB}$.
-- Kohdassa e muu perusteltu suositus, kun se nojaa laskettuihin annoksiin ja nimeää vähintään kaksi mallin rajoitusta.
+- Vertailuaika laskettuna kaavalla $t_\text{v} = 8\,\text{h} \cdot 2^{(85\,\text{dB} - L)/(3\,\text{dB})}$. Täyttää rastit *Määritin vertailuajan puolittamalla sen kuusi…* (b) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (b).
+- Kohdassa c perustelu vertaamalla korvalle tulevaa tasoa neljän tunnin vertailutasoon $88\,\text{dB}$. Täyttää rastit *Laskin, että tulppien kanssa…* (c) ja *Kirjoitin johtopäätöksen, joka vastaa…* (c).
+- Kohdassa e muu perusteltu suositus, kun se nojaa laskettuihin annoksiin ja nimeää vähintään kaksi mallin rajoitusta. Täyttää rastit *Kirjoitin johtopäätöksen, joka vastaa…* (e), *Kirjoitin yhden mallin rajoituksen…* (e) ja *Kirjoitin toisen, erilaisen rajoituksen…* (e).

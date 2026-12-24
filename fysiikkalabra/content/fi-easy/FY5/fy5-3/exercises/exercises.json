@@ -7,7 +7,11 @@
    "text": "Leikkikentän karusellin reunalla seisoo lapsi. Hän kiertää ympyrärataa, jonka säde on $2{,}5\\,\\text{m}$. Karuselli tekee yhden kierroksen ajassa $6{,}0\\,\\text{s}$. Kuinka suuri on lapsen ratanopeus?",
    "answer": 2.6,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 0.4167, "feedback": "Yksi kierros on koko ympyrän kehä. Tarkista, onko laskussa koko kehän pituus."},
+    {"value": 1.309, "feedback": "Yksi kierros on koko ympyrän kehä. Tarkista, onko laskussa koko kehän pituus."}
+   ]
   },
   {
    "id": "fy5-3-L1-02",
@@ -15,7 +19,10 @@
    "text": "Pöytätuulettimen siiven kärki on etäisyydellä $0{,}20\\,\\text{m}$ akselista. Siivet pyörivät pyörimistaajuudella $15\\,\\tfrac{1}{\\text{s}}$. Kuinka suuri on siiven kärjen ratanopeus?",
    "answer": 19,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 3, "feedback": "Yksi kierros on koko ympyrän kehä. Tarkista, onko laskussa koko kehän pituus."}
+   ]
   },
   {
    "id": "fy5-3-L1-03",
@@ -23,7 +30,10 @@
    "text": "Vanhan tuulimyllyn siivet tekevät tasaisessa tuulessa yhden kierroksen ajassa $4{,}0\\,\\text{s}$. Mikä on siipien pyörimistaajuus?",
    "answer": 0.25,
    "unit": "1/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 4, "feedback": "Annettu aika on yhden kierroksen aika. Kysytään, kuinka monta kierrosta tehdään sekunnissa."}
+   ]
   },
   {
    "id": "fy5-3-L1-04",
@@ -31,7 +41,10 @@
    "text": "Jääkiekkoilija pyörittää kiekkoa naruun sidottuna jäällä. Kiekon ympyräradan säde on $1{,}5\\,\\text{m}$ ja ratanopeus $3{,}0\\,\\text{m/s}$. Sitten naru katkeaa. Kuinka kaukana radan keskipisteestä kiekko on ajan $2{,}0\\,\\text{s}$ kuluttua katkeamisesta? Jää on kitkaton, ja kiekko ei osu mihinkään.",
    "answer": 6.2,
    "unit": "m",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 7.5, "feedback": "Kun naru katkeaa, kiekko liikkuu tangentin suuntaan. Piirrä säde ja kiekon reitti samaan kuvaan."}
+   ]
   },
   {
    "id": "fy5-3-L1-05",
@@ -39,7 +52,10 @@
    "text": "Kansainvälinen avaruusasema kiertää Maata lähes ympyrärataa. Radan säde on $6{,}78 \\cdot 10^{6}\\,\\text{m}$. Yksi kierros kestää $5{,}55 \\cdot 10^{3}\\,\\text{s}$. Kuinka suuri on avaruusaseman ratanopeus? Anna vastaus yksikössä m/s.",
    "answer": 7680,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 3838, "feedback": "Yksi kierros on koko ympyrän kehä. Tarkista, onko laskussa koko kehän pituus."}
+   ]
   },
   {
    "id": "fy5-3-L1-06",
@@ -90,7 +106,10 @@
    "text": "Seinäkellon minuuttiviisarin kärki on etäisyydellä $12\\,\\text{cm}$ viisarin akselista. Viisari tekee yhden kierroksen tunnissa. Kuinka suuri on viisarin kärjen ratanopeus? Anna vastaus yksikössä mm/s.",
    "answer": 0.21,
    "unit": "mm/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 0.03333, "feedback": "Yksi kierros on koko ympyrän kehä. Tarkista, onko laskussa koko kehän pituus."}
+   ]
   },
   {
    "id": "fy5-3-L1-09",
@@ -130,7 +149,11 @@
    "answer": 2.262,
    "unit": "m/s",
    "tolerance": 0.02,
-   "figure": "fy5-3/karuselli"
+   "figure": "fy5-3/karuselli",
+   "mistakes": [
+    {"value": 0.754, "feedback": "Tarkista, kumman pisteen etäisyyden luit kuvasta."},
+    {"value": 2.513, "feedback": "Piste ei ole karusellin reunalla. Lue pisteen oma etäisyys keskipisteestä."}
+   ]
   },
   {
    "id": "fy5-3-L1-11",
@@ -147,7 +170,7 @@
   {
    "id": "fy5-3-L1-12",
    "level": 1,
-   "text": "Maan päiväntasaajan säde on $6378\\,\\text{km}$ (MAFY). Maa pyörähtää akselinsa ympäri noin $24\\,\\text{h}$:ssa. Arvioi ensin päässä, kuinka nopeasti päiväntasaajalla seisova ihminen kulkee Maan pyörimisen vuoksi. Valitse sopiva suuruusluokka. Suuruusluokka on lähin kymmenpotenssi.",
+   "text": "Maan päiväntasaajan säde on $6378\\,\\text{km}$ (MAFY). Maa pyörähtää akselinsa ympäri noin $24\\,\\text{h}$:ssa. Arvioi ensin päässä, kuinka nopeasti päiväntasaajalla seisova ihminen kulkee Maan pyörimisen vuoksi. Valitse sopiva suuruusluokka. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
    "kind": [
     "model",
     "reasoning"
@@ -158,11 +181,11 @@
    "choices": [
     {
      "text": "$10^{2}\\,\\text{m/s}$",
-     "feedback": "Virhe: nopeudeksi on laskettu säde jaettuna ajalla, eli $2\\pi$ on unohtunut. Silloin $v \\approx 74\\,\\text{m/s}$. Yhdellä kierroksella kuljettu matka on kehä $2\\pi r$, ei säde."
+     "feedback": "Jos sait noin $460\\,\\text{m/s}$, lasku on oikein. Suuruusluokka on kuitenkin $10^{3}\\,\\text{m/s}$. Kerroin $4{,}6$ on yli $3$, joten pyöristetään ylöspäin seuraavaan kymmenen potenssiin. Jos sait noin $74\\,\\text{m/s}$, jaoit säteen ajalla ja $2\\pi$ unohtui. Yhdellä kierroksella kuljettu matka on kehä $2\\pi r$."
     },
     {
      "text": "$10^{3}\\,\\text{m/s}$",
-     "feedback": "Oikein: kehä on noin $2\\pi \\cdot 6{,}4\\cdot10^{6}\\,\\text{m} \\approx 4\\cdot10^{7}\\,\\text{m}$. Aika on noin $9\\cdot10^{4}\\,\\text{s}$. Nopeus on siis noin $4{,}6\\cdot10^{2}\\,\\text{m/s}$, eli satoja metrejä sekunnissa ja lähempänä tuhatta.",
+     "feedback": "Oikein: kehä on noin $2\\pi \\cdot 6{,}4\\cdot10^{6}\\,\\text{m} \\approx 4\\cdot10^{7}\\,\\text{m}$. Aika on noin $9\\cdot10^{4}\\,\\text{s}$. Nopeus on siis noin $4{,}4\\cdot10^{2}\\,\\text{m/s}$. Kerroin $4{,}4$ on yli $3$, joten suuruusluokka on $10^{3}\\,\\text{m/s}$.",
      "correct": true
     },
     {
@@ -184,7 +207,10 @@
    "text": "Levysoittimella soitetaan singlelevyä, joka pyörii $45$ kierrosta minuutissa. Levyn reuna on etäisyydellä $8{,}5\\,\\text{cm}$ levyn keskipisteestä. Kuinka suuri on levyn reunan ratanopeus?",
    "answer": 0.4,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 0.06375, "feedback": "Yksi kierros on koko ympyrän kehä. Tarkista, onko laskussa koko kehän pituus."}
+   ]
   },
   {
    "id": "fy5-3-L2-02",
@@ -192,7 +218,10 @@
    "text": "Maailmanpyörän halkaisija on $40\\,\\text{m}$. Pyörän reunalla oleva gondoli kulkee ympyrärataa tasaisella vauhdilla $0{,}35\\,\\text{m/s}$. Kuinka kauan yksi kierros kestää? Anna vastaus minuutteina.",
    "answer": 6.0,
    "unit": "min",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 11.97, "feedback": "Tarkista, annettiinko säde vai halkaisija."}
+   ]
   },
   {
    "id": "fy5-3-L2-03",
@@ -208,7 +237,11 @@
    "text": "Tuulivoimalan lavan kärki on etäisyydellä $52\\,\\text{m}$ akselista. Se liikkuu ratanopeudella $65\\,\\text{m/s}$. Kuinka suuri on ratanopeus samassa lavassa kohdassa, joka on etäisyydellä $20\\,\\text{m}$ akselista?",
    "answer": 25,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 169, "feedback": "Lähempänä akselia oleva kohta kulkee samassa ajassa lyhyemmän matkan. Voiko se liikkua nopeammin kuin kärki?"},
+    {"value": 65, "feedback": "Lavan eri kohdilla on sama kierrosaika mutta eri säde. Mitä se tarkoittaa nopeudelle?"}
+   ]
   },
   {
    "id": "fy5-3-L2-05",
@@ -298,7 +331,10 @@
    ],
    "answer": 16,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 32, "feedback": "Tämä on oppilaan tulos. Tarkista, mikä luku kaavaan laitettiin säteen paikalle."}
+   ]
   },
   {
    "id": "fy5-3-L2-08",
@@ -307,7 +343,10 @@
    "answer": 2.513,
    "unit": "m/s",
    "tolerance": 0.02,
-   "figure": "fy5-3/karuselli"
+   "figure": "fy5-3/karuselli",
+   "mistakes": [
+    {"value": 3.77, "feedback": "Tämä on yhden pisteen nopeus. Kysytään kahden nopeuden eroa."}
+   ]
   }
  ],
  "level3": [
@@ -317,7 +356,10 @@
    "text": "Kaksi juoksijaa juoksee rinnakkain radan kaarteessa, joka on puoliympyrä.\n\nSisemmän juoksijan rata on ympyränkaari, jonka säde on $36{,}5\\,\\text{m}$. Hänen vauhtinsa on $7{,}0\\,\\text{m/s}$. Ulomman juoksijan kaaren säde on $40{,}2\\,\\text{m}$. Kaaret ovat samankeskiset.\n\nKuinka suuri vauhti ulommalla juoksijalla on oltava, jotta juoksijat pysyvät rinnakkain koko kaarteen ajan?",
    "answer": 7.7,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 6.356, "feedback": "Ulompi juoksija kulkee samassa ajassa pidemmän matkan. Kumman vauhdin pitää olla suurempi?"}
+   ]
   },
   {
    "id": "fy5-3-L3-02",
@@ -325,7 +367,11 @@
    "text": "Auto ajaa liikenneympyrässä tasaisella vauhdilla $36\\,\\text{km/h}$. Auto kiertää neljänneksen ympyrästä. Kuinka suuri on auton nopeuden muutoksen suuruus $|\\Delta\\overline{v}|$ sinä aikana? Anna vastaus yksikössä m/s.",
    "answer": 14,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 0, "feedback": "Vauhti ei muutu, mutta nopeus on vektori. Mitä sen suunnalle tapahtuu?"},
+    {"value": 20, "feedback": "Nopeuden muutos on vektorien erotus, ei suuruuksien summa. Piirrä vektorit."}
+   ]
   },
   {
    "id": "fy5-3-L3-03",
@@ -333,7 +379,11 @@
    "text": "Polkupyörän eturattaan säde on $10{,}0\\,\\text{cm}$ ja takarattaan säde $4{,}0\\,\\text{cm}$. Ketju liikkuu kummankin rattaan kehällä samalla ratanopeudella. Takaratas ja takapyörä pyörivät yhdessä. Takapyörän säde on $0{,}34\\,\\text{m}$.\n\nPyöräilijä polkee niin, että eturatas pyörii pyörimistaajuudella $1{,}0\\,\\tfrac{1}{\\text{s}}$.\n\nKuinka suuri on pyörän vauhti, kun rengas ei luista maata vasten? Anna vastaus yksikössä km/h.",
    "answer": 19,
    "unit": "km/h",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 3.076, "feedback": "Ketju liikuttaa molempia rattaita samalla ratanopeudella. Kumpi ratas pyörii useammin?"},
+    {"value": 7.691, "feedback": "Takapyörä ei pyöri samalla taajuudella kuin eturatas. Ota huomioon rattaiden säteet."}
+   ]
   },
   {
    "id": "fy5-3-L3-04",

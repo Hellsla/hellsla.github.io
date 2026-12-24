@@ -282,7 +282,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. The core of the Earth",
-      "prompt": "Seismograph stations that are at an angular distance of more than about $103^\\circ$ from an earthquake detect the P waves of the earthquake but not directly arriving S waves. What explains this?",
+      "prompt": "Seismograph stations that are at an angular distance of more than about $145^\\circ$ from an earthquake detect the P waves of the earthquake but not directly arriving S waves. What explains this?",
       "choices": [
         {
           "text": "The outer core of the Earth is liquid, and a transverse S wave does not travel in a liquid.",
@@ -323,7 +323,7 @@
           "feedback": "This is the whole distance the pulse travels. The pulse travels through the eye twice, so the length of the eye is half of this."
         }
       ],
-      "solution": "**Given:** time difference of the echoes $\\Delta t = 31.0\\,\\mu\\text{s}$, speed of sound in the eye $v = 1550\\,\\text{m/s}$\n\n**Find:** the length of the eye $d$ in centimetres\n\n**Principle:** In the time difference of the echoes the pulse travels from the cornea to the retina and back, so it covers the length of the eye twice. The speed is assumed to be the same all the way.\n\n**Formula:** $2d = v \\Delta t$, so $d = \\dfrac{v \\Delta t}{2}$\n\n**Conversions:** $31.0\\,\\mu\\text{s} = 31.0 \\cdot 10^{-6}\\,\\text{s}$; finally $1\\,\\text{m} = 100\\,\\text{cm}$.\n\n**Substitution:** $d = \\dfrac{1550\\,\\text{m/s} \\cdot 31.0 \\cdot 10^{-6}\\,\\text{s}}{2} = 0.024\\,025\\,\\text{m} = 2.40\\,\\text{cm}$\n\n**Answer:** $2.40\\,\\text{cm}$, three significant figures like the time difference $31.0\\,\\mu\\text{s}$.\n\n**Reasonableness:** The eyeball of an adult is about $2.4\\,\\text{cm}$ in diameter, so the result is plausible. Had the return trip been forgotten, the eye would have been almost $5\\,\\text{cm}$ long, which is clearly too much."
+      "solution": "**Given:** time difference of the echoes $\\Delta t = 31.0\\,\\mu\\text{s}$, speed of sound in the eye $v = 1550\\,\\text{m/s}$\n\n**Find:** the length of the eye $d$ in centimetres\n\n**Principle:** The time difference of the echoes is the time in which the pulse travels from the cornea to the retina and back, so it covers the length of the eye twice. The speed is assumed to be the same all the way.\n\n**Formula:** $2d = v \\Delta t$, so $d = \\dfrac{v \\Delta t}{2}$\n\n**Conversions:** $31.0\\,\\mu\\text{s} = 31.0 \\cdot 10^{-6}\\,\\text{s}$; finally $1\\,\\text{m} = 100\\,\\text{cm}$.\n\n**Substitution:** $d = \\dfrac{1550\\,\\text{m/s} \\cdot 31.0 \\cdot 10^{-6}\\,\\text{s}}{2} = 0.024\\,025\\,\\text{m} = 2.40\\,\\text{cm}$\n\n**Answer:** $2.40\\,\\text{cm}$, three significant figures like the time difference $31.0\\,\\mu\\text{s}$.\n\n**Reasonableness:** The eyeball of an adult is about $2.4\\,\\text{cm}$ in diameter, so the result is plausible. Had the return trip been forgotten, the eye would have been almost $5\\,\\text{cm}$ long, which is clearly too much."
     },
     {
       "id": "tarkistus-3",

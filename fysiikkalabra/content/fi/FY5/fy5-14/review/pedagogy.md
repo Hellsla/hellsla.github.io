@@ -1,23 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 01c53ad511310d23
+CONTENT-HASH: be09786ce44c0daa
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- lesson.md (sointi-kuvan aria-label) — "äänirauralla" — kirjoita "ääniraudalla".
-- inquiry.json `spektri` figure (fy5-14/spektri-tehtava) — y-akselin otsikko "korkeus" sekoittuu äänenkorkeuteen, jonka koko tehtävä erottaa piikin korkeudesta — nimeä "voimakkuus" tai "amplitudi" (capture fig-2); the description/answer gap is otherwise fine.
-- inquiry.json `tarkistus-2` / lesson.md "Äänen nopeuden määrittäminen" — LOPS-kokeellisuus "äänen nopeuden määrittäminen" on vain luettu ja yksi laskutehtävä; pienikin valinnainen mittausasetelma (kaiku tai kaksi mikrofonia, esimerkkiaineisto) toisi sen tekemiseksi.
-- exit-ticket.json — kumpikaan kysymys ei testaa tunnin ydintä (Doppler: kumpi liikkuu, miksi taajuus muuttuu); vaihda toinen kysymys Dopplerin laadulliseen kysymykseen (esim. kuljettaja vs. sivustakatsoja).
-- lesson.md "Dopplerin ilmiö, kun kuulija liikkuu" — lause "Dopplerin ilmiöllä mitataan nopeuksia: ultraäänilaite…" on irrallinen kappaleen lopussa; siirrä omaksi kappaleeksi tai poista.
+1. content/fi/FY5/fy5-14/lesson.md:384 — the closed-pipe spacing is stated without its reason — "Toisesta päästä suljetussa putkessa soivat vain perustaajuuden parittomat monikerrat, joten väli on kaksi kertaa perustaajuus."
+2. content/fi/FY5/fy5-14/inquiry.json:212 (johtopaatos) — the prompt says before koe-2 is run that the two cases differ, part of prediction 2 — "Vertaa liikkuvan lähteen ja liikkuvan kuulijan taajuuksia samalla nopeudella. Ovatko ne samat? Perustele."
+3. lessons/FY5/fy5-14/figures.py:254 (spektri-tehtava) — the y-axis label "korkeus" reads as pitch in the task that asks for pitch — label it "voimakkuus" (alt text too; approved-figure rules apply).
 
 ## Checked
-- Polku: pohdinta (ambulanssi) -> kertaus (valinn.) -> kaksi ennustetta -> sim -> kaksi koetta -> johtopäätös; ennuste 1 tarkentaa linjalla seisovan kuulijan, joten alun liukuva muutos ei ristiriidassa; alun kysymys vastataan teoriassa ja Palaa ennusteisiisi -kohdassa.
-- Ennusteiden palaute käyttää mallin arvoja vasta sitoutumisen jälkeen; väärien vaihtoehtojen palaute korjaa väärinkäsityksen (etäisyys vs. nopeus, kumpi liikkuu), ei vain toista vastausta.
-- Kokeet voivat kumota ennusteen: nopeudet 0/34/102 pakollisia, vakiot lukittu, fA:n pysyminen vakiona nähtävissä; aallonpituus mitataan.
-- Sim 1280 px: kuva, taajuusjana ja lukemat selkeät, teksti suljettujen laatikoiden takana; ei ylimääräistä tekstiä.
-- Huojunta- ja FFT-kuvaajat tarvitaan vastaamiseen, ovat luettavia 390 px:ssä; kuvaus ei paljasta vastausta.
-- Esimerkki porrastettu (7 vaihetta), symbolit ennen lukuja, yksikkömuunnos erikseen, järkevyystarkistus; ei toista harjoituksia.
-- Virheenetsintä ja siirtotehtävä (summeri ympyrässä) vaativat uuden soveltamisen; mistake-arvot (1929, 2012, 2000) ovat todellisia virheitä.
-- Selitystehtävien kriteerit havaittavia ja vastaavat kysymystä.
-- Suomi: termit glossaarin mukaiset, ei estäviä kielivirheitä. Työmäärä tiukka mutta ydinpolku on kohtuullinen, koska useat osat ovat valinnaisia.
+- Delta: the FFT paragraph now gives peak spacing = fundamental for a string or open pipe and twice it for a pipe closed at one end; correct and followable from the standing-wave prerequisite.
+- Removing "and the spacing of the peaks" from the third misconception avoids contradicting the closed-pipe case; the point (lowest, not strongest, peak) remains.
+- Theory example, FFT task feedback and self-assessment use string-like harmonic spectra; no contradiction with the new sentences.
+- No answer disclosed earlier than before; figures, inquiry sequence and workload unchanged.

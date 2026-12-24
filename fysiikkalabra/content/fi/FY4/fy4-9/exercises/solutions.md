@@ -106,7 +106,7 @@
 **Kaava:** $I = \Delta p$, $I = F\,\Delta t$ ja $p = mv$, joten $F\,\Delta t = mv_0 - 0$, joten $v_0 = \dfrac{F\,\Delta t}{m}$
 **Muunnokset:** $F = 10\,\text{kN} = 10\,000\,\text{N}$; vastaus muunnetaan lopuksi yksikköön $\text{km/h}$ kertomalla luvulla $3{,}6$, koska $1\,\text{m/s} = 3{,}6\,\text{km/h}$.
 **Sijoitus:** $v_0 = \dfrac{10\,000\,\text{N} \cdot 0{,}12\,\text{s}}{75\,\text{kg}} = \dfrac{1200\,\text{N}\cdot\text{s}}{75\,\text{kg}} = 16\,\text{m/s} = 16 \cdot 3{,}6\,\text{km/h} = 57{,}6\,\text{km/h}$
-**Vastaus:** $58\,\text{km/h}$, kaksi merkitsevää numeroa kuten massassa $75\,\text{kg}$ ja ajassa $0{,}12\,\text{s}$.
+**Vastaus:** enintään $57\,\text{km/h}$. Laskettu raja $57{,}6\,\text{km/h}$ pyöristetään alaspäin, jotta voima ei ylitä arvoa $10\,\text{kN}$.
 **Järkevyys:** Nopeus vastaa tavallista maantien tai kaupungin pääkadun nopeutta, ja turvavöiden testeissä käytetään samaa suuruusluokkaa olevia nopeuksia. Vyön voima $10\,\text{kN}$ on noin $14$ kertaa matkustajan paino $75\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \approx 740\,\text{N}$, mikä kertoo, miksi suurempi törmäysnopeus olisi vaarallinen.
 
 ## fy4-9-L3-03

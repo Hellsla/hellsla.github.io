@@ -97,24 +97,24 @@ komponentit G
 **Järkevyys:** Kulmalla $30^\circ$ sini on tasan $0{,}5$, joten rinteen suuntainen komponentti on puolet painosta $118\,\text{N}$. Komponentti on aina pienempi kuin paino itse.
 
 ## fy4-6-L2-01
-**Annettu:** $\alpha = 12^\circ$, pulkka lähtee levossa, $v = 3{,}0\,\text{m/s}$ ajassa $t = 4{,}0\,\text{s}$, kiihtyvyys vakio, ilmanvastus jätetään huomiotta; $g = 9{,}81\,\text{m/s}^2$
+**Annettu:** $\alpha = 20^\circ$, pulkka lähtee levossa, $v = 8{,}0\,\text{m/s}$ ajassa $t = 4{,}0\,\text{s}$, kiihtyvyys vakio, ilmanvastus jätetään huomiotta; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** liukukitkakerroin $\mu$ (ei yksikköä)
 **Periaate:** Kiihtyvyys saadaan nopeuden muutoksesta, ja Newtonin toinen laki rinteen suuntaan antaa kitkan. Pulkka liukuu, joten siihen vaikuttaa liukukitka $F_\mu = \mu N$. Kohtisuorassa suunnassa pulkka ei kiihdy.
 **Voimakuvio:** Pulkka suorakulmiona rinteen suuntaisesti, $x$ rinnettä alas ja $y$ kohtisuoraan pinnasta ulos. Paino $\overline{G}$ suoraan alas ja sen komponentit katkoviivoin, tukivoima $\overline{N}$ kohtisuoraan pinnasta ulos ja liukukitka $\overline{F}_\mu$ rinnettä ylös. Kiihtyvyys $\overline{a}$ piirretään erikseen oranssina nuolena rinnettä alas.
 ```voimakuvio
-pinta -12
+pinta -20
 G 196,2
-N 191,9
-F_mu 25,79 ylös
+N 184,4
+F_mu 27,10 ylös
 a alas
-akselit -12
+akselit -20
 komponentit G
 ```
 **Kaava:** Kiihtyvyys $a = \dfrac{\Delta v}{\Delta t} = \dfrac{v - 0}{t}$. $\Sigma\overline{F} = m\overline{a}$. $y$: $N - mg\cos\alpha = 0$, joten $N = mg\cos\alpha$. $x$: $mg\sin\alpha - F_\mu = ma$, ja $F_\mu = \mu N = \mu mg\cos\alpha$. Siis $mg\sin\alpha - \mu mg\cos\alpha = ma$, massa supistuu ja $\mu = \dfrac{g\sin\alpha - a}{g\cos\alpha}$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita, ja massa supistuu.
-**Sijoitus:** $a = \dfrac{3{,}0\,\text{m/s}}{4{,}0\,\text{s}} = 0{,}75\,\text{m/s}^2$ ja $\mu = \dfrac{9{,}81\,\text{m/s}^2\cdot\sin 12^\circ - 0{,}75\,\text{m/s}^2}{9{,}81\,\text{m/s}^2\cdot\cos 12^\circ} = \dfrac{2{,}040 - 0{,}75}{9{,}596} = 0{,}134$
-**Vastaus:** $0{,}13$, kaksi merkitsevää numeroa kuten nopeudessa $3{,}0\,\text{m/s}$ ja ajassa $4{,}0\,\text{s}$.
-**Järkevyys:** Ilman kitkaa kiihtyvyys olisi $g\sin 12^\circ \approx 2{,}0\,\text{m/s}^2$, joten kitka pienentää sitä kuten pitääkin. Kerroin $0{,}13$ on pienempi kuin $\tan 12^\circ = 0{,}21$, jolla pulkka liukuisi tasaisella nopeudella, ja se sopii muovipulkan ja lumen välille ($0{,}05$–$0{,}3$).
+**Sijoitus:** $a = \dfrac{8{,}0\,\text{m/s}}{4{,}0\,\text{s}} = 2{,}0\,\text{m/s}^2$ ja $\mu = \dfrac{9{,}81\,\text{m/s}^2\cdot\sin 20^\circ - 2{,}0\,\text{m/s}^2}{9{,}81\,\text{m/s}^2\cdot\cos 20^\circ} = \dfrac{3{,}355 - 2{,}0}{9{,}218} = 0{,}147$
+**Vastaus:** $0{,}15$, kaksi merkitsevää numeroa kuten nopeudessa $8{,}0\,\text{m/s}$ ja ajassa $4{,}0\,\text{s}$.
+**Järkevyys:** Ilman kitkaa kiihtyvyys olisi $g\sin 20^\circ \approx 3{,}4\,\text{m/s}^2$, joten kitka pienentää sitä kuten pitääkin. Kerroin $0{,}15$ on pienempi kuin $\tan 20^\circ = 0{,}36$, jolla pulkka liukuisi tasaisella nopeudella, ja se sopii muovipulkan ja lumen välille ($0{,}05$–$0{,}3$).
 
 ## fy4-6-L2-02
 **Annettu:** $m = 40\,\text{kg}$, narun vaakasuora jännitysvoima $T = 150\,\text{N}$, $\mu = 0{,}30$; $g = 9{,}81\,\text{m/s}^2$

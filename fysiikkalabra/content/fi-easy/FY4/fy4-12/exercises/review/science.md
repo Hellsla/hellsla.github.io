@@ -1,13 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 9ddd9b8c92d95201
+CONTENT-HASH: f9d7d6bb92661ac0
 
 ## Blocking
 
 ## Polish
-- (carried over, not re-examined) L3-04: the margin 33 m is computed from the unrounded 267 m, while the answer now says 270 m; one word could say so (optional).
+- solutions.md:174 (L2-07) — "B lähtee samasta paikasta hitaampana, joten A on edellä" is not alone the reason that A is still ahead at 10 s — add "B ei ole vielä hetkellä 10 s saavuttanut A:ta (A 120 m, B 100 m)".
+- exercises.json:65 (L1-06) — "Kohtaamisen näkee vain (t,x)-kuvaajasta" is stricter than the solution, which also allows comparing the position functions — "Leikkauspiste on kohtaaminen vain (t,x)-kuvaajassa".
+- solutions.md:29 (L1-03) — "Kiihtyvässä liikkeessä keskinopeus on puolet loppunopeudesta" holds for uniform acceleration from rest, as here (C) — add "levosta tasaisesti".
+- solutions.md:231 (L3-05) — "Lopuksi auton nopeus verrataan" — "auton nopeutta verrataan".
 
 ## Checked
-- L3-05: t is now counted from t = 0 at the stop line everywhere (statement, part b, answer), so the bicycle's passing and the car's passing cannot be mixed up. The car starts at 1.5 s, as in the solution.
-- Recomputed: t = 8.74 s, x = 52.5 m, car 14.5 m/s = 52 km/h (with 5.975 m/s: 8.72 s, 52.1 m, 14.4 m/s). The answer 52 m and 8.7 s stand.
-- L3-04: t = 6.0 s, 147 m + 120 m = 267 m, margin 33 m; closing speed at the end 29 + 20 = 49 m/s, 33 : 49 = 0.67 s. The new sentence says rightly that the gap between the car and the oncoming car shrinks at 49 m/s.
-- Only the delta was judged; the rest stands on the previous PASS. Hash the same at the start and the end.
+- Scope of this check: only the changes since my FAIL (hash 9ddd9b8c92d95201) were read, one sentence in exercises.json (L1-06) and one in solutions.md (L2-07); git shows no other change to the set.
+- L1-06, the first blocking item: fixed. "Paikat voivat silti olla eri" agrees with the correct option and the model answer; the option is still wrong and its feedback right.
+- L2-07, the second blocking item: fixed. "A on edellä koko taulukon ajan" limits the claim to 0–10 s.
+- Recomputed 12,0·t − ½·2,0·t² for L2-07: 0, 20, 32, 36, 32, 20 m at 0, 2, 4, 6, 8, 10 s; B catches up only at 12 s, outside the table. The answer 36 m at 6,0 s holds.
+- Not repeated now, from the FAIL report: all 18 numeric answers recomputed; numbers compared with the English set; all task texts, options and feedback read, but part of the solution lines only by comparing numbers.
+- The figures were then judged from descriptions and code, not looked at as pictures; not looked at now either.
+- The two last Polish items are repeated from the FAIL report, not read again.
+- Hash the same at the start and the end.

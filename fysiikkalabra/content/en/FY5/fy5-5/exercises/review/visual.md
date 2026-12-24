@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 111e9a91246aeeb8
-SCOPE: delta added-exercise from 8a6cb054cb3121bc base 16be6589b711
+CONTENT-HASH: 6867cbc5f8f46aaa
+
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy5-5-L2-10 — the head estimate shows $\tfrac{5\cdot10^{12}}{3\cdot10^{12}}$ as a tiny inline fraction; use a display fraction or a slash like 5/3.
+- [Minor] exercises.json feedback — "Check in the formula which power the distance has" is unidiomatic — "Check which power of the distance appears in the formula."
+- [Minor] L1-05 feedback — "ships" where the task says "spacecraft" — use "spacecraft".
 
 ## Checked
-- Opened fy5-5 open-exercises-L2-1280-13 and -14 (5-? task with wrong choice and reason feedback, full solution, reasonableness). Aligned chains, units upright, answer set apart, no clipping. The set still reads as one.
+- Delta: new mistake feedback read in exercises.json (shown only after a wrong answer, so not in captures; no maths in it).
+- fy5-5-fig-8…11-390 (new option figures pick-equal, -large, -small, -none): legible, force arrows red, LaTeX labels translated, lengths match the options.
+- fy5-5-open-exercises-1280-3…5 (level 1 layout, choice feedback, solutions).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English) 4 · accessibility 5

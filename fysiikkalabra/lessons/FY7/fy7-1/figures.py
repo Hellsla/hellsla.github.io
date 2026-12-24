@@ -120,7 +120,7 @@ def two_magnets():
     """Task figure: two unmarked bar magnets end to end with like poles facing; their field lines bend away from each
     other and leave an empty point midway. No letters, no arrows: the student decides which poles face."""
     f = Fig("fy71-two", 300, "Periaatekuva: kaksi merkitsemätöntä harmaata sauvamagneettia samalla suoralla päät vastakkain, "
-            "välissä rako. Vihreät kenttäviivat lähtevät kummankin magneetin raon puoleisesta päästä, kaartuvat poispäin "
+            "välissä rako. Kummankin magneetin raon puoleiseen päähän liittyy vihreitä kenttäviivoja, jotka kaartuvat poispäin "
             "toisistaan ylös ja alas eivätkä kulje magneetista toiseen. Raon keskelle jää kohta, jonka kautta ei kulje "
             "yhtään viivaa. Viivoissa ei ole suuntanuolia.")
     cy, hh = 150, 18

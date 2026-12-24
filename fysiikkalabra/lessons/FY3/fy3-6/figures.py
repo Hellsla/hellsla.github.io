@@ -115,8 +115,6 @@ def calorimeter():
         else:
             mx, my = cx - 40, 246
             f.rect(mx - 22, my, 44, 46, COPPER, INK, 2.5, 5)
-            f.block_arrow(mx + 28, my + 23, mx + 84, my + 23, "url(#fy36-heat)", 14, 30, 24)
-            f.tex(mx + 56, my - 10, "Q", "middle", bg=True)
             f.tex(cx, 332, r"T = 24{,}5\,{}^\circ\text{C}", "middle", w=200)
             f.tex(cx, 366, r"\text{sama } T \text{ kaikkialla}", "middle", w=220)
     f.line(12, 394, 588, 394, RULE_LIGHT, 1.5)

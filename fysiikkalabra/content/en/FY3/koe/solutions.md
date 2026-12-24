@@ -424,7 +424,7 @@ $s = \dfrac{126\,300\,\text{J}}{0.400\,\text{kg}} \approx 316\,000\,\tfrac{\text
 
 - During melting the mixture at $0\,{}^\circ\text{C}$ also received heat from the room air at $21\,{}^\circ\text{C}$. Melting therefore took more energy than $P\,\Delta t$, so melting ended earlier and the result is too small.
 - In the warming phase part of the energy of the heating element warmed the container and the heating element, and water above $21\,{}^\circ\text{C}$ gave heat to the room. The water therefore warmed more slowly than the power of the heating element would imply, and the power obtained from the slope is smaller than the true power.
-- If the crushed ice contained meltwater, there was less ice than was weighed, and the result is too small. Because the sources of error act in the same direction, they fit the observed difference. The measurement is a good determination to within a few per cent. The result would be improved by, for example, a lid on the container, drying the ice before weighing and a measurement in which the temperature varies by the same amount below and above room temperature.
+- If the crushed ice contained meltwater, there was less ice than was weighed, and the result is too small. Because the sources of error act in the same direction, they fit the observed difference. The measurement is a good determination to within a few per cent. The result would be improved by, for example, a lid on the container, better insulation of the container and drying the ice before weighing.
 
 ### Yleisiä virheitä
 - In part c only the mass of the ice or only the mass of the original water is used, although the whole $0.500\,\text{kg}$ of water warms in the warming phase.

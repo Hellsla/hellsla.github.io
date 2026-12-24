@@ -15,8 +15,8 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Biljardipöydällä punainen pallo on levossa. Pelaaja lyö valkoisen lyöntipallon suoraan sitä kohti. Pallot kopsahtavat, ja hetkessä tilanne on muuttunut. Lyöntipallo on pysähtynyt melkein siihen, missä punainen pallo oli. Punainen pallo kiitää eteenpäin lähes samalla nopeudella kuin lyöntipallo äsken. Jos punainen pallo olisi raskas keilapallo, lyöntipallo kimpoaisi takaisin.",
-      "question": "Mikä ratkaisee, miten liike jakautuu törmäävien kappaleiden kesken? Miksi lyöntipallo pysähtyy juuri silloin, kun se osuu samanlaiseen palloon?"
+      "text": "Biljardipöydällä punainen pallo on levossa. Pelaaja lyö valkoisen lyöntipallon suoraan sitä kohti. Pallot kopsahtavat, ja hetkessä molempien liike on muuttunut. Jos punaisen pallon tilalla olisi raskas keilapallo, lopputulos olisi aivan toinen.",
+      "question": "Mikä määrää, miten pallojen nopeudet muuttuvat törmäyksessä? Miksi pallojen massoilla on väliä?"
     },
     {
       "id": "kertaus",

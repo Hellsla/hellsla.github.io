@@ -357,7 +357,7 @@ from fbd import FORCE, VELOCITY, NET
 # of the sum of the forces (the last has none, the sum written as zero).
 def _opt_iss(fid, label, kind):
     f = Fig(fid, 350, label, width=400, size=26)
-    cx, cy, R, r = 200, 175, 128, 50
+    cx, cy, R, r = 200, 187, 128, 50             # low enough that the vector line of the outward label stays inside
     f.circle(cx, cy, R, "none", RULE, 3)
     f.circle(cx, cy, r, COLD_LIGHT, COLD, 2.5)
     ex, ey = cx + R * math.cos(math.radians(155)), cy - R * math.sin(math.radians(155))

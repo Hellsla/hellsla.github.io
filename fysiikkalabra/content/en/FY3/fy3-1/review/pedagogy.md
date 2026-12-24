@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 248b885cecfb55d6
+CONTENT-HASH: 0bb1f00c2b501591
 
 ## Blocking
-None.
 
 ## Polish
-- content/en/FY3/fy3-1/inquiry.json (exp-1 intro, "Also watch how the extension of the spring changes") — on the 0–2500 N scale 10–30 kg moves the spring and weight arrow only a few pixels — "Record the weight for at least two masses, for example 10 kg, 50 kg and 100 kg."
+- content/en/FY3/fy3-1/inquiry.json:124 — still open: visible Experiment 1 names prediction 1, which is folded as optional — make `pred-1` non-optional or drop the reference.
+- content/en/FY3/fy3-1/inquiry.json (`johtopaatos`) — still open: the conclusion is not marked core — add `"core": true`.
 
 ## Checked
-- Path: force, force meter, G = mg; the opening question is answered; slot goals only.
-- Both predictions precede the simulation and are refutable by experiments 1 and 2.
-- Prior-knowledge line (the one change since the last packet) reads well.
-- Sim at 390 and 1280 px: controls and readout clear, no overflow, no page errors; the removed mass note no longer pre-answers.
-- Figures legible at 390 px; worked example staged; exit ticket tests proportionality and mass/weight.
-- Captures taken by me from preview/en (review/shots not generated).
+- Read: the delta packet (diff and previous report), not the whole chapter.
+- Diff: the howto limit 70 N to 20 N; the earlier finding is resolved.
+- sim.js arrow lines (grep): length proportional to G with a 3 px floor at a 110 px / 750 N scale, so the floor is about 20 N; the new limit is right.
+- The two carried findings were re-checked against the `pred-1`, `exp-1` and `johtopaatos` flags and the intro line.
+- Captures not opened; simulation not run; exercise set not judged.

@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 9ff29f478c633d82
+CONTENT-HASH: 0b1911272a9f68ed
 
 ## Blocking
 
 ## Polish
-- lesson.md:14 — in the ring figure the label $\overline{F}$ stands under the magnet's middle, about 20 units from its arrow; colour still ties them together — no change needed.
+- inquiry.json:151 and 197 — the table (three significant digits) shows Q = 196 mJ for copper and aluminium, but the model answer quotes $196.0$ and $173.9$ and compares with $196.2\,\text{mJ}$ — add `"decimals": 1` to `lampo` in both experiments, as in fy7-4.
+- lesson.md:232 — "the power at which kinetic energy is converted into internal energy" follows the steady fall, where potential energy is converted — "the power at which mechanical energy is converted into internal energy" (C).
 
 ## Checked
-- Ring figure (rendered): force on the magnet points left when approaching and right when moving away, against $\overline{v}$ both times; ⊗/⊙ and $\overline{B}_\text{ind}$ agree with the right-hand rule and the pole letters.
-- Tube figure (rendered): $\overline{F}_\text{j}$ up and $\overline{G}$ down start on the magnet and are equally long, as at steady speed; velocity is blue and apart from the forces; lower ring anticlockwise from above, field up, upper ring opposite.
-- Labels $\overline{F}_\text{j}$, $\overline{G}$, $\overline{F}$, $\overline{v}$ are on the right arrows; captions and alt texts match; no third-law pair on the magnet.
-- Simulation (run): force arrows start on the magnet, share one scale and are equal at terminal speed; ring directions follow Lenz's law; the slit tube has small loops.
-- Independent numerical integration gives 0.45, 4.24, 6.68 and 0.82 s, end speeds 4.43, 0.24, 0.15 and 1.49 m/s, and Q = 0, 195.6, 196.0 and 173.9 mJ: same as the simulation and every quoted value.
-- Worked example 0.29402 J, 0.1 %, 0.003 K; box 0.059 W; roller coaster 21 kN with mistakes 25, 9 and 42 kN; check 42 mW with mistakes 4.32 and 0.518: all recomputed.
-- Core figure: loops stay inside the laminations, field along the core.
-- Predictions, checks and error-spotting: one correct option each, feedback physics right; experiments vary only the tube.
-- Model limits (F = kv, no air resistance, estimated k for the slit) are stated; scope inside FY7.
+- Text, summary, inquiry and exit ticket read against the Finnish: same claims, directions, conditions and numbers.
+- Alt texts and labels give the directions of the Finnish figures (rendered): ring current in at the top on approach, lower tube ring anticlockwise from above, rod current upwards, force left.
+- Own integration of ma = mg − kv: 0.45, 4.24, 6.68, 0.82 s; 4.43, 0.24, 0.15, 1.49 m/s; Q 0, 195.6, 196.0, 173.9 mJ (plastic, aluminium, copper, slit); simState, feedback and model answer agree.
+- Worked example 0.29402 J, 0.1 %, 0.003 K; pause task 0.059 W; roller coaster 21 kN (mistakes 25, 9, 42), 8.8 m/s²; check 2 42.4 mW (4.32, 0.518).
+- Simulation run in the browser: `pending` names the three measured keys until the fall ends and is then empty; finished values right for four tubes and the steel piece; a changed tube makes them pending again. Physics unchanged.
+- This branch's recording button does not read `pending` yet (templates/inquiry.js): the shared change 0a268700e6 must be merged; until then a row of zeros can be recorded, as before.
+- One correct option each, feedback right; hints and mistakes as in Finnish.
 - Hash identical at the start and the end.

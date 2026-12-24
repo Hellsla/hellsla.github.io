@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a4cfd247e1bb416c
+CONTENT-HASH: 551414415ce340e8
 
 ## Blocking
-- none
 
 ## Polish
-- Simulaation 390 px:n kuvassa tekstit "vastaanotinkäämi" ja "puhelin" ovat kenttäviivojen päällä, ja kun z = 3 mm, vastaanottimen kuparipisteet osuvat lähettimen johdinmerkkien päälle. Geometria on entinen, uusi piirtotapa ei pahenna asiaa.
-- Kuvaajan käyrä alkaa kohdasta z = 3 mm, mutta akselin merkinnät ovat 0, 10, 20 ...; merkintä kohtaan 3 mm auttaisi.
+- content/fi-easy/FY7/fy7-16/inquiry.json (simulaatio, howto): kokeessa 1 lukemia on nyt kaksi. NYT: "Lukemissa näet kolme asiaa." -> UUSI: "Lukemissa näet seuraavat asiat (kokeessa 1 lasket prosenttiosuuden itse)."
+- content/fi-easy/FY7/fy7-16/lesson.md:56: NYT: "Pohjaan ei kuitenkaan synny yhtä tavallisen käämin kierrosta. Muuttuva magneettikenttä synnyttää pohjaan monta pyörrevirtojen reittiä." -> UUSI: "Pohja ei kuitenkaan ole tavallinen käämi, jossa on selvät kierrokset. Pyörrevirrat voivat kulkea pohjassa monta reittiä."
+- content/fi-easy/FY7/fy7-16/lesson.md:24: NYT: "...piirretty tummemmin. Siksi laturin ja puhelimen väli on vain muutamia millimetrejä." -> UUSI: siirrä "Siksi"-lause edellisen kappaleen loppuun.
+- content/fi-easy/FY7/fy7-16/lesson.md:80: NYT: "nopeasti samalla kelan virralla" -> UUSI: "nopeasti, vaikka kelan virta on sama".
+- content/fi-easy/FY7/fy7-16/inquiry.json (ennuste-kuitu): neljä ennustetta on paljon yhteen tuntiin. NYT: pakollinen -> UUSI: "optional": true.
 
 ## Checked
-- Luin koko fi-easy-paketin, myös jokaisen inquiry.jsonin otsikon, vaihtoehdon, palautteen, vihjeen ja virhearvon, lähtölipun ja simulaation tekstit. Selkokielinen teksti on lyhyempiä virkkeitä ja selittää uudet sanat (pyörrevirta, tasasuuntaa, huippuarvo, absorboituu). Sisältö vastaa suomenkielistä, eikä mikään teksti paljasta vastausta ennen sitoutumista.
-- Polku vastaa paikkaa: induktio, pyörrevirrat ja kokonaisheijastuminen yhdistetään kolmessa laitteessa. Neljä ennustetta: 1 ja 2 ratkeavat mallin arvoilla, 3 ja 4 odottavat teoriaa. Väärien vaihtoehtojen palaute korjaa virhekäsityksen.
-- Kokeissa vain yksi suure vaihtuu ja toinen on lukittu. Koe 1 kumoaa vaihtoehdot "lähes kaikki", "puolet" ja "ei mitään", koe 2 kumoaa vaihtoehdon "samankokoinen on paras" etäisyydellä 20 mm. Johtopäätöksen kriteerit ovat havaittavia.
-- Esimerkki on porrastettu seitsemään vaiheeseen. Siirtotehtävässä on kolme vihjettä ja todellisia virhearvoja.
-- Simulaation muutos (vain piirtokoodi): avasin kaikki jälkeen-kuvat ja fi-easy-sivun 390 px:n simulaatiokuvan. Viivojen hehku säilyttää värin ja viivan paksuuden, joten väri ei ole ainoa tieto. Kuvaajan piste ja käyrä erottuvat paremmin. Tekstit ja paikat ovat ennallaan ja luettavissa.
-- Tiiviste sama alussa ja lopussa.
+- Full read (earlier round) + delta f60eb315eb..HEAD: column "osuus (%)" removed from koe-1, one sentence removed from its solution, sim.js hides the share readout while R1 is locked.
+- Earlier blocking finding is fixed: in Playwright at 390 px koe-1 shows no share in the readout or table, also at z = 20 mm; koe-2 shows it again; no page errors.
+- Solution still follows step by step; value 19,74 % unchanged (computed in the earlier round).
+- The free simulation, before an experiment's start state is set, still shows the share; accepted, not blocking.

@@ -11,7 +11,7 @@ When two objects act on each other, they interact. For example, the Earth pulls 
 
 You can measure a force with a force meter. It contains a spring that stretches more the greater the force acting on it.
 
-<svg data-fig="forcemeter" viewBox="0 0 600 410" role="img" aria-label="Force meter, schematic figure, not to scale. Two identical springs hang from a stand: an object of mass m hangs from the left-hand spring and two identical objects from the right-hand one. Double the weight stretches the spring double the distance. The weight G of each object is an arrow pointing down." style="max-width:100%;font-size:24px">
+<svg data-fig="forcemeter" viewBox="0 0 600 410" role="img" aria-label="Force meter, schematic figure, not to scale. Two identical springs hang from a stand: an object of mass m hangs from the left-hand spring and two identical objects from the right-hand one. Double the weight stretches the spring double the distance. The arrow pointing down is, on the left, the weight G of the object and, on the right, the combined weight 2G of the two objects, twice as long." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-1-forcemeter.webp" x="-1.3" y="0" width="603" height="417.1" preserveAspectRatio="none"/>
   <foreignObject x="160" y="176.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$m$</div></foreignObject>
   <foreignObject x="184" y="219.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$G$</div></foreignObject>

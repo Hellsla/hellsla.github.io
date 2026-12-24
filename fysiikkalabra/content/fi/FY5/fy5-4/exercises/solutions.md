@@ -110,7 +110,7 @@ akselit 0
 **Annettu:** kaarteen säde $r = 60\,\text{m}$, lepokitkakerroin $\mu_0 = 0{,}10$, tie vaakasuora; $g = 9{,}81\,\text{m/s}^2$; ilmanvastus ja vierimisvastus jätetään huomiotta
 **Kysytty:** suurin nopeus $v$ yksikössä $\text{km/h}$
 **Periaate:** Kaarteessa ainoa vaakasuora voima autoon on tien lepokitka, ja Newtonin toisen lain mukaan sen on oltava $m\tfrac{v^2}{r}$ kohti keskipistettä. Lepokitka voi olla enintään $\mu_0 N$. Suurimmalla nopeudella kitka on suurimmillaan.
-**Voimakuvio:** Auto takaa katsottuna suorakulmiona, kaarteen keskipiste oikealla, $x$ kohti keskipistettä ja $y$ ylös. Paino $\overline{G}$ keskipisteestä alas, tukivoima $\overline{N}$ alapinnasta ylös yhtä pitkänä ja täysin kehittynyt lepokitka eli lähtökitka $\overline{F}_\mu$ alapinnan kulmasta kohti keskipistettä, kymmenesosa painon pituudesta. Kiihtyvyys erikseen kohti keskipistettä.
+**Voimakuvio:** Auto takaa katsottuna suorakulmiona, kaarteen keskipiste oikealla, $x$ kohti keskipistettä ja $y$ ylös. Paino $\overline{G}$ keskipisteestä alas, tukivoima $\overline{N}$ alapinnasta ylös yhtä pitkänä ja täysin kehittynyt lepokitka eli lähtökitka $\overline{F}_\mu$ alapinnan kulmasta kohti keskipistettä, suuruudeltaan kymmenesosa painosta (kuvassa vaakasuunnalla on oma mittakaava). Kiihtyvyys erikseen kohti keskipistettä.
 ```voimakuvio
 pinta 0
 G 100
@@ -148,7 +148,7 @@ akselit 0
 **Annettu:** mitoitusnopeus $v = 80\,\text{km/h}$, sivuttainen kitka enintään $0{,}25\,mg$, tie vaakasuora; $g = 9{,}81\,\text{m/s}^2$; ilmanvastus ja vierimisvastus jätetään huomiotta
 **Kysytty:** pienin kaarteen säde $r$ yksikössä $\text{m}$
 **Periaate:** Kaarteessa ainoa vaakasuora voima autoon on tien kitka, ja Newtonin toisen lain mukaan sen on oltava $m\tfrac{v^2}{r}$ kohti keskipistettä. Mitä pienempi säde, sitä suurempi kitka tarvitaan, joten pienin sallittu säde saadaan, kun kitka on suurin sallittu.
-**Voimakuvio:** Auto takaa katsottuna suorakulmiona, kaarteen keskipiste oikealla, $x$ kohti keskipistettä ja $y$ ylös. Paino $\overline{G}$ keskipisteestä alas, tukivoima $\overline{N}$ alapinnasta ylös yhtä pitkänä ja kitka $\overline{F}_\mu$ alapinnan kulmasta kohti keskipistettä, neljäsosa painon pituudesta. Kiihtyvyys erikseen kohti keskipistettä.
+**Voimakuvio:** Auto takaa katsottuna suorakulmiona, kaarteen keskipiste oikealla, $x$ kohti keskipistettä ja $y$ ylös. Paino $\overline{G}$ keskipisteestä alas, tukivoima $\overline{N}$ alapinnasta ylös yhtä pitkänä ja kitka $\overline{F}_\mu$ alapinnan kulmasta kohti keskipistettä, suuruudeltaan neljäsosa painosta (kuvassa vaakasuunnalla on oma mittakaava). Kiihtyvyys erikseen kohti keskipistettä.
 ```voimakuvio
 pinta 0
 G 100
@@ -161,7 +161,7 @@ akselit 0
 **Muunnokset:** $v = 80\,\text{km/h} = \dfrac{80\cdot 1000\,\text{m}}{3600\,\text{s}} = 22{,}22\,\text{m/s}$
 **Sijoitus:** $r = \dfrac{(22{,}22\,\text{m/s})^2}{0{,}25\cdot 9{,}81\,\text{m/s}^2} = \dfrac{493{,}8\,\text{m}^2/\text{s}^2}{2{,}4525\,\text{m/s}^2} = 201{,}4\,\text{m}$
 **Vastaus:** $210\,\text{m}$ eli $2{,}1 \cdot 10^{2}\,\text{m}$. Tarkka arvo on $201{,}4\,\text{m}$, ja kaksi merkitsevää numeroa on kuten nopeudessa $80\,\text{km/h}$ ja kertoimessa $0{,}25$. Kyse on pienimmästä sallitusta säteestä, joten raja pyöristetään ylöspäin: $200\,\text{m}$ jäisi rajan alle.
-**Järkevyys:** Maantien kaarteiden säteet ovat satoja metrejä, joten tulos on uskottava. Säde kasvaa nopeuden neliön mukana: nopeudelle $120\,\text{km/h}$ tarvittaisiin $2{,}25$-kertainen säde, noin $450\,\text{m}$. Massa supistui, joten sama säde riittää kaikille autoille.
+**Järkevyys:** Maantien kaarteiden säteet ovat satoja metrejä, joten tulos on uskottava. Säde kasvaa nopeuden neliön mukana: nopeudelle $120\,\text{km/h}$ tarvittaisiin $2{,}25$-kertainen säde, vähintään $460\,\text{m}$ ($453\,\text{m}$ ylöspäin pyöristettynä). Massa supistui, joten sama säde riittää kaikille autoille.
 
 ## fy5-4-L1-06
 **Kysytty:** mikä selittää matkustajan painautumisen ovea vasten kaarteessa.

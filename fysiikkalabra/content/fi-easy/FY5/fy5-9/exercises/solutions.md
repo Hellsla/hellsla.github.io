@@ -105,13 +105,13 @@ $$, joten $v = \sqrt{400\,\tfrac{1}{\text{s}^2} \cdot 0{,}00750\,\text{m}^2} = \
 **Järkevyys:** Tasapainoasemassa nopeus olisi $A\sqrt{\tfrac{k}{m}} = 0{,}100\,\text{m} \cdot 20\,\tfrac{1}{\text{s}} = 2{,}0\,\text{m/s}$. Puolessa amplitudissa jousessa on vasta neljäsosa energiasta, koska $\left(\tfrac{1}{2}\right)^2 = \tfrac{1}{4}$. Liike-energiaa on siis kolme neljäsosaa, ja nopeus on $\sqrt{0{,}75} \approx 0{,}87$-kertainen eli $1{,}7\,\text{m/s}$. Nopeus ei siis ole puolet suurimmasta.
 
 ## fy5-9-L3-02
-**Annettu:** matkustajan massa $m_\text{p} = 80\,\text{kg}$, auton massa $1200\,\text{kg}$, painuma $\Delta x = 3{,}0\,\text{cm}$, $g = 9{,}81\,\text{m/s}^2$; malli: yksi kappale yhden jousen varassa, ei vaimennusta
+**Annettu:** matkustajien yhteismassa $m_\text{p} = 240\,\text{kg}$, auton massa $800\,\text{kg}$, painuma $\Delta x = 9{,}5\,\text{cm}$, $g = 9{,}81\,\text{m/s}^2$; malli: yksi kappale yhden jousen varassa, ei vaimennusta
 **Kysytty:** korin värähtelyn jaksonaika $T$ yksikössä $\text{s}$
-**Periaate:** Tehtävässä on kaksi ideaa. Ensin lasketaan jousivakio. Kun matkustaja on istunut ja auto on taas levossa, jousen lisävoima on yhtä suuri kuin matkustajan paino. Siksi $k\Delta x = m_\text{p}g$. Sitten lasketaan jaksonaika. Pystysuorassa värähtelyssä paino siirtää vain tasapainoasemaa, joten jaksonaika on $2\pi\sqrt{\tfrac{m}{k}}$. Tässä $m$ on koko värähtelevä massa eli auto ja matkustaja.
+**Periaate:** Tehtävässä on kaksi ideaa. Ensin lasketaan jousivakio. Kun matkustajat ovat istuneet ja auto on taas levossa, jousen lisävoima on yhtä suuri kuin matkustajien paino. Siksi $k\Delta x = m_\text{p}g$. Sitten lasketaan jaksonaika. Pystysuorassa värähtelyssä paino siirtää vain tasapainoasemaa, joten jaksonaika on $2\pi\sqrt{\tfrac{m}{k}}$. Tässä $m$ on koko värähtelevä massa eli auto ja matkustajat.
 **Kaava:** $$\begin{aligned} m_\text{p}g &= k\,\Delta x \\ k &= \dfrac{m_\text{p}g}{\Delta x} \\ T &= 2\pi\sqrt{\dfrac{m}{k}} \\ &= 2\pi\sqrt{\dfrac{m\,\Delta x}{m_\text{p}g}} \end{aligned}$$
-**Muunnokset:** $\Delta x = 3{,}0\,\text{cm} = 3{,}0 \cdot 0{,}01\,\text{m} = 0{,}030\,\text{m}$; värähtelevä massa $m = 1200\,\text{kg} + 80\,\text{kg} = 1280\,\text{kg}$
-**Sijoitus:** $k = \dfrac{80\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{0{,}030\,\text{m}} = 26\,160\,\text{N/m}$ ja $T = 2\pi\sqrt{\dfrac{1280\,\text{kg}}{26\,160\,\text{N/m}}} = 2\pi\sqrt{0{,}04893\,\text{s}^2} = 2\pi \cdot 0{,}2212\,\text{s} = 1{,}390\,\text{s}$
-**Vastaus:** $1{,}4\,\text{s}$, kaksi merkitsevää numeroa kuten painumassa $3{,}0\,\text{cm}$.
+**Muunnokset:** $\Delta x = 9{,}5\,\text{cm} = 9{,}5 \cdot 0{,}01\,\text{m} = 0{,}095\,\text{m}$; värähtelevä massa $m = 800\,\text{kg} + 240\,\text{kg} = 1040\,\text{kg}$
+**Sijoitus:** $k = \dfrac{240\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{0{,}095\,\text{m}} = 24\,783\,\text{N/m}$ ja $T = 2\pi\sqrt{\dfrac{1040\,\text{kg}}{24\,783\,\text{N/m}}} = 2\pi\sqrt{0{,}04196\,\text{s}^2} = 2\pi \cdot 0{,}2049\,\text{s} = 1{,}287\,\text{s}$
+**Vastaus:** $1{,}3\,\text{s}$, kaksi merkitsevää numeroa kuten painumassa $9{,}5\,\text{cm}$.
 **Järkevyys:** Autot keinuvat jousituksellaan noin sekunnin jaksoissa, joten tulos on oikeaa suuruusluokkaa. Todellisuudessa iskunvaimentimet vaimentavat värähtelyn yhteen tai kahteen heilahdukseen. Lisäksi jokaisella pyörällä on oma jousensa. Malli kertoo siis vain suuruusluokan.
 
 ## fy5-9-L3-03

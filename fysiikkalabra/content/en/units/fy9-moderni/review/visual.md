@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b6b44b5872b62245
+CONTENT-HASH: 947c36a9e08d865e
+
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta 7ab19d66..f4a2cd24. Kieli en; vertailtu muuttuneet rivit fi-lähteeseen.
-- Tekstit: taustasäteilyvertailu $50$–$300$, cesiumtehtävän järkevyystarkistus (2400:n puolikas 1200), aallonpituusväli $365$–$505$ nm.
-- Muutokset katselmoitu lähdetekstistä (sivua ei rakennettu eikä niistä otettu kuvakaappauksia); merkinnät, desimaalierotin, oikeinkirjoitus ja JSON kunnossa.
-- Kolmas delta 0b27a439..10354317 (tiivis asettelu, korvaa aiemman kaaviotarkastuksen): kartta (350 px), kartta-2 (702 px) ja kartta-3 (1000 px) renderöity tällä kielellä KaTeXilla ja avattu, koko sivua ei rakennettu; main-haaran tuoma asettelu: nimiöt luettavia, ei päällekkäisyyksiä tai leikkautumista (jakson muut tekstit ennestään katselmoidut). Nimiöiden bbox-tarkistus (päällekkäisyys, ylitys) tyhjä; `units.py figures --check` ajan tasalla; kolmen asettelun aria-label on sama ja vastaa kuvaa.
+- Diffi fi-lähdettä vasten (s2 c, s8:n murtolausekkeet); molemmat renderöity 390 px, yhtäpitävät.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ca293c0ddb70ef17
+CONTENT-HASH: 706515f660c9d608
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Captures: L1-1280-1..6, L3-1280-2..7, including the pulling-steps and force graph.
-- Delta: L3-03 (task 2-21) 'at least how many minutes', 46 min and the round-up explanation render cleanly.
-- Hash re-run at start and end; unchanged.
+- fy3-2-open-exercises-L2-1280-4/5/6 (lesson review/shots, stamp matches the exercise hash): the reworded Principle of 2-14 and its substitution render cleanly.
+- Delta review; hash run at start and end, unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish (English prose) 5 · accessibility 5

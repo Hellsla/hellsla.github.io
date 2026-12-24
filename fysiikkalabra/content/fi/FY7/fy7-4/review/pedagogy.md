@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 998e5bf630127881
+CONTENT-HASH: 64ff5926fdb11e08
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md, parallel wires — "Voiman suunta saadaan" follows the sentence about the force on wire 1, but the two steps give the force on wire 2 — write "Johtimeen 2 kohdistuvan voiman suunta saadaan".
-- lesson.md, Voiman suunta — two sentences in a row open with "Se on" (same rule / different rule) — "Sen sijaan se on eri sääntö kuin ...".
+- lesson.md:114 — (carried) "Voiman suunta saadaan kahdessa vaiheessa." follows the force on wire 1 but gives that on wire 2 — "Johtimeen 2 kohdistuvan voiman suunta saadaan kahdessa vaiheessa."
+- lesson.md:31 — (carried) two sentences in a row open with "Se on" — "Sen sijaan se on eri sääntö kuin luvussa ..."
 
 ## Checked
-batch delta review: added rule contrast and two-step force direction on parallel wires, loudspeaker model answer, recap feedback wording; consistent with figure 6 and clear; recoloured figures read well with labels.
+- Delta: mass readings now show two decimals in both experiment tables, matching the model text (245,30 g) and the readout.
+- Redrawn motor, loudspeaker and swing pictures are teacher-approved; not re-judged.
+- Hash identical at start and end. Exercises not judged.

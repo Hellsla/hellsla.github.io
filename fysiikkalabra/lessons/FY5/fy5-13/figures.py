@@ -83,7 +83,7 @@ def superposition():
         f.travel(-lam, SWING, clip=win)                                # the reflected wave (violet) moves left
         poly(f, run(lambda s: -amp * math.sin(wt - k * s), x0, x1 + lam, -lam), REF, 3, "2 5"); f.end()
         d = "M" + " L".join(f"{n(x0 + (x1 - x0) * i / 200)},{n(yc - 2 * amp * math.sin(k * (x1 - (x0 + (x1 - x0) * i / 200))))}" for i in range(201))
-        swing(f, d, yc, math.cos(wt), lambda t: math.cos(ph(t)), WAVE, 3.5, f"fa-fy513-sup-{yc}")   # the sum swings in place
+        swing(f, d, yc, max(math.cos(wt), 0.01), lambda t: math.cos(ph(t)), WAVE, 3.5, f"fa-fy513-sup-{yc}")   # the sum swings in place
         for m in range(5): f.circle(x1 - m * lam / 2, yc, 5.5, INK, WHITE, 1.5)
         f.motion([(0, 0, 0, 0, 0), (1, 0, 0, 0, 0)], SWING)             # the row's time label is wrong while it plays
         f.tex(16, yc, lab, "start"); f.end()

@@ -1,5 +1,5 @@
 {
-  "intro": "Three problems bring together the phenomena of energy, changes of state and gases from the module. In each one, you decide which phenomena and models apply to the situation. Use these values: the specific heat capacity of water $4190\\,\\text{J/(kg}\\cdot\\text{K)}$, the specific latent heat of vaporisation of water $2260\\,\\text{kJ/kg}$, the density of water $1000\\,\\text{kg/m}^3$ and $g = 9.81\\,\\text{m/s}^2$.",
+  "intro": "Three problems bring together the phenomena of energy, changes of state and gases from the module. In each one, you decide which phenomena and models apply to the situation. Use these values: the specific heat capacity of water $4190\\,\\text{J/(kg}\\cdot\\text{K)}$, the specific latent heat of vaporisation of water $2260\\,\\text{kJ/kg}$, the density of water $1000\\,\\text{kg/m}^3$ and $g = 9.81\\,\\text{m/s}^2$. In calculation tasks, also briefly assess whether the result is reasonable.",
   "tasks": [
     {
       "id": "fy3-s1",
@@ -37,7 +37,7 @@
           "answer": {
             "value": 240,
             "unit": "W",
-            "tolerance": 0.08
+            "tolerance": 0.09
           },
           "criteria": [
             {
@@ -239,7 +239,7 @@
           "id": "d",
           "kind": "calc",
           "points": 5,
-          "text": "After cooking, someone opens the lid straight away, even though the pressure has not yet dropped. Explain what happens in the cooker. What fraction of the water vaporises?",
+          "text": "After cooking, someone opens the lid straight away, even though the pressure has not yet dropped. Explain what happens in the cooker. What fraction of the water vaporises? Also mention one danger or one assumption in your calculation.",
           "answer": {
             "value": 0.031,
             "unit": "",

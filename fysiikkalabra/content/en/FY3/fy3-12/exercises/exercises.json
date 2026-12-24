@@ -128,7 +128,7 @@
           "text": "Heat is transferred, as a net amount, from indoors to outdoors, because the temperature difference transfers energy from the warmer to the colder.",
           "figure": "fy3-12/pick-wall-net",
           "correct": true,
-          "feedback": "Correct: energy is transferred, as a net amount, from the warm indoors to the cold outdoors. Thermal radiation also goes from the cold outdoors to the indoors, but more goes from the warmer side."
+          "feedback": "Correct: energy is transferred, as a net amount, from the warm indoors to the cold outdoors."
         },
         {
           "text": "Heat is transferred from indoors to outdoors only if there is a hole in the wall, because no heat is conducted through a solid wall.",

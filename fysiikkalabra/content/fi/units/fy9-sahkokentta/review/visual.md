@@ -1,15 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 69fae435e295c216
-Delta review of the merge (23.12.2026): only the combination of the two branches was judged; the rest is not re-judged.
+CONTENT-HASH: 4eb541ca75b48ce3
+
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] sovella/solutions.md s3 "Also accepted", part c — for science: with noin $354\,\text{pF}\cdot\text{mm}$ one gets 8.85, so the accepted 8.8 looks inconsistent beside the answer 8.9 (the unrounded fit 353.7 gives 8.84) — write "noin $353{,}7\,\text{pF}\cdot\text{mm}$" there.
+- [Minor] teacher.md — "Teoriatiivistelmä", "Sovella" and "Tarkista osaamisesi" do not match the page headings "Teoria", "Esimerkit", "Tehtävät" and "Testaa ja arvioi" — use the page's names.
+- [Minor] solutions at 390 px (s1 filter force, s6 b) — the line breaks between a mantissa and its power of ten ("$\cdot 7{,}5$ / $\cdot 10^{5}$", "$\cdot 2{,}180$ / $\cdot 10^{-25}$") — shared `mathlayout.py`, not for this unit alone.
+- [Minor] "Testaa ja arvioi" at 390 px — the five self-rating swatches have no visible labels (shared `templates/site.css` `.sa-short`) — handle as a shared item.
 
 ## Checked
-- 360 px captures: teoriatiivistelma (plates figure, W for energy) and s3 (C vs 1/d graph enlarged: circled points (0.40; 164) and (0.90; 341), k and 22 pF labels clear; numbers match text, description and marking).
+- full review; auki: kuvat-390-1, kuvat-1280-1…3 (all figures); teoria-390-01…05, 07; tehtavat-390-01, 04, 07, 10, 13, 14, 17, 21, 25, 28.
+- contact-1, 4, 6; stage-tarkista-390-1; enlarged crop of s3-lin.
+- Not opened: other tehtavat and teoria composites, contact-2, 3, 5, the middle-width `kartta-2` layout.
+- Delta 0bdb018c: s3 b -kuvaaja (pisteet 0,40 ja 0,90, apuviivat, 22 pF, k-lappu), levykuva sekä muuttuneet ratkaisu- ja pisteytysrivit; haku vanhoista arvoista.
+- preview/-sivut olivat vanhentuneet, joten HEADin SVG:t ja muuttuneet tekstirivit upotettiin sivupohjaan ja renderöitiin 390 ja 1280 px:llä; lopullista rivitystä (mathlayout, check_layout) ei tarkistettu.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

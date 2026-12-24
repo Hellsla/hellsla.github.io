@@ -206,10 +206,6 @@
         {
           "key": "e0",
           "label": "e_0 (V)"
-        },
-        {
-          "key": "osuus",
-          "label": "osuus (%)"
         }
       ],
       "min": 4,
@@ -234,7 +230,7 @@
             "feedback": "Jaoit väärin päin. Jäljellä oleva osuus on pienempi kuin $100\\,\\%$: jaa $20\\,\\text{mm}$:n jännite $3\\,\\text{mm}$:n jännitteellä."
           }
         ],
-        "solution": "**Annettu:** simulaation lukemat lähetinkäämin säteellä $R_1 = 20\\,\\text{mm}$: $e_0 = 4{,}404\\,\\text{V}$ etäisyydellä $3\\,\\text{mm}$ ja $e_0 = 0{,}8692\\,\\text{V}$ etäisyydellä $20\\,\\text{mm}$\n\n**Kysytty:** jäljellä oleva osuus jännitteestä prosentteina\n\n**Periaate:** Lähetinkäämin virta pysyy samana, joten jännitteiden suhde kertoo, kuinka paljon vuo vastaanottimen läpi on pienentynyt. Jännite on verrannollinen vuohon, koska $e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$ ja $N_2$ ja $f$ pysyvät samoina.\n\n**Kaava:** osuus $= \\dfrac{e_0(20\\,\\text{mm})}{e_0(3\\,\\text{mm})} \\cdot 100\\,\\%$\n\n**Muunnokset:** Ei tarvita: kumpikin jännite on voltteina, ja yksikkö supistuu.\n\n**Sijoitus:** osuus $= \\dfrac{0{,}8692\\,\\text{V}}{4{,}404\\,\\text{V}} \\cdot 100\\,\\% = 19{,}74\\,\\%$\n\n**Vastaus:** noin $19{,}7\\,\\%$ eli noin viidesosa, kolmella merkitsevällä numerolla kuten lukemat.\n\n**Järkevyys:** Lukema osuus näyttää etäisyydellä $20\\,\\text{mm}$ saman arvon $19{,}7\\,\\%$. Kuvassa vastaanottimen läpi kulkee $3\\,\\text{mm}$:n päässä kuusi kenttäviivaa ja $20\\,\\text{mm}$:n päässä vain yksi, mikä sopii noin viidesosaan."
+        "solution": "**Annettu:** simulaation lukemat lähetinkäämin säteellä $R_1 = 20\\,\\text{mm}$: $e_0 = 4{,}404\\,\\text{V}$ etäisyydellä $3\\,\\text{mm}$ ja $e_0 = 0{,}8692\\,\\text{V}$ etäisyydellä $20\\,\\text{mm}$\n\n**Kysytty:** jäljellä oleva osuus jännitteestä prosentteina\n\n**Periaate:** Lähetinkäämin virta pysyy samana, joten jännitteiden suhde kertoo, kuinka paljon vuo vastaanottimen läpi on pienentynyt. Jännite on verrannollinen vuohon, koska $e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$ ja $N_2$ ja $f$ pysyvät samoina.\n\n**Kaava:** osuus $= \\dfrac{e_0(20\\,\\text{mm})}{e_0(3\\,\\text{mm})} \\cdot 100\\,\\%$\n\n**Muunnokset:** Ei tarvita: kumpikin jännite on voltteina, ja yksikkö supistuu.\n\n**Sijoitus:** osuus $= \\dfrac{0{,}8692\\,\\text{V}}{4{,}404\\,\\text{V}} \\cdot 100\\,\\% = 19{,}74\\,\\%$\n\n**Vastaus:** noin $19{,}7\\,\\%$ eli noin viidesosa, kolmella merkitsevällä numerolla kuten lukemat.\n\n**Järkevyys:** Kuvassa vastaanottimen läpi kulkee $3\\,\\text{mm}$:n päässä kuusi kenttäviivaa ja $20\\,\\text{mm}$:n päässä vain yksi (keskilinjan kummallakin puolella), mikä sopii noin viidesosaan."
       }
     },
     {

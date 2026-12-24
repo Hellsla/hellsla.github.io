@@ -290,7 +290,7 @@
       "text": "The rays that form the red edge of a rainbow enter the droplet at an angle of incidence of $59.5^\\circ$ when the refractive index of water is $1.3315$. The rays of the violet edge enter at an angle of incidence of $58.8^\\circ$ when the refractive index is $1.3431$.\n\nEach is reflected once from the back surface of the droplet.\n\nHow wide is the rainbow in degrees, that is, what is the difference between the angles of the red and violet edges as seen from the antisolar point? Calculate the intermediate steps to the nearest thousandth of a degree.",
       "answer": 1.6647,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.03
     },
     {
       "id": "fy7-11-L3-04",

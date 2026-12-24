@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 82bd0446c59a1c4c
+CONTENT-HASH: 0f99745bcdc6246d
 
 ## Blocking
 (none)
@@ -8,8 +8,6 @@ CONTENT-HASH: 82bd0446c59a1c4c
 (none)
 
 ## Checked
-- Delta: U-putken tehtävänanto jaettu selviksi virkkeiksi, haarat nimetty johdonmukaisesti.
-- Palautteen "vaikka"/"väärällä pinta-alalla" on selkeä.
-- L3-01: kysymys on nyt viimeisenä omana virkkeenään.
-- Manometrikuvan kuvaus sopii tehtävänantoon eikä paljasta vastausta.
-- Kuvakaappauksia ei avattu.
+- Delta: L2-06:n taulukossa alas ja ylös levenevän astian tilavuudet vaihdettu; suunta on nyt uskottavampi.
+- L2-06:n ratkaisu (väli 0,8–2,4 l, kolminkertainen määrä, erot 0,04 ja 0,06 kPa) pitää edelleen paikkansa.
+- Luettu diffi ja L2-06:n tehtävä ja ratkaisu; muuta tehtäväsarjaa ja kuvakaappauksia ei avattu.

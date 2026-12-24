@@ -1,15 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: e1b46c2fca213721
+CONTENT-HASH: d7231ca5554df4ae
 
 ## Blocking
 
 ## Polish
-- lesson.md raon mallikuvan kuvateksti — "heikkenee sivuille päin" on selkokielellä hieman abstrakti — "Oikeasti aalto on raon takana heikompi, ja se on sitä heikompi, mitä enemmän se kääntyy sivuille." (valinnainen).
-- inquiry.json koe-3 intro — "voimakas kaukana raosta" on oikein, mutta opiskelija voi lukea sen "raon lähellä ei ole aaltoa" — harkitse lisäystä "(katkoviivat alkavat raosta)".
-- Edellisen kierroksen huomiot (tyven alue, piilotettavat liukusäätimet, Huygens-kuvan koko, tunnin työmäärä) ovat voimassa Polishina, mutta eivät estä.
+- content/fi-easy/FY5/fy5-11/lesson.md:93 — Huygensin todistuksessa pistettä D ei määritellä, AD:tä ei nimetä alkeisaallon säteeksi eikä suoria kulmia perustella; selkeäkielinen lukija voi pudota. — Lisää: "D on kohta, jossa suora C:stä koskettaa A:n alkeisaaltoa. AD on siis alkeisaallon säde. Kulmat B ja D ovat suoria, koska rintama on kohtisuorassa sädettä vastaan."
+- content/fi-easy/FY5/fy5-11/inquiry.json (ennuste-1, koe-1) — vaihtoehtoa "riippuu aallonpituudesta" ei voi testata, koska koe-1 lukitsee λ:n; palaute väittää "millä tahansa aallonpituudella". — Vapauta lam kokeessa tai pyydä kokeilemaan toista aallonpituutta vapaasti ennen kirjausta.
+- content/fi-easy/FY5/fy5-11/inquiry.json (koe-3, johtopaatos) — puhelimella vain koe 1 näkyy; raon koe, joka vastaa Miksi-kysymykseen, ja johtopäätös ovat Lisää tutkittavaa -laatikossa. — Merkitse koe-3 `"core": true`.
+- assets/sims/fy5/fy5-11 — köysitilanteessa näkyvät myös aallonpituuden, tulokulman ja raon säätimet, joilla ei ole vaikutusta; puhelimella turhaa ja hämmentävää. — Piilota säätimet, joita tilanne ei käytä.
+- content/fi-easy/FY5/fy5-11/lesson.md:66 — Teoria ei sano suoraan vastausta satamakysymykseen. — Lisää Diffraktio-kohdan loppuun: "Siksi aallot leviävät aallonmurtajan aukosta sataman nurkkiin, kun aukko ei ole paljon aallonpituutta leveämpi."
 
 ## Checked
-- Kuvatekstin muutos on fysikaalisesti oikea ja kuvaa mallikuvan yksinkertaistuksen avoimesti: opiskelija ei saa virheellistä käsitystä tasaisesta voimakkuudesta.
-- Koe-3:n muutos tarkentaa, että kulma kuvaa kaukokenttää; koe voi yhä kumota ennusteen 3 (θ vs b), eikä vastausta paljasteta.
-- Ei uusia lukuja tai symboleja; lukutaso ja termit (diffraktio, aallonpituus) ennallaan, suomi kieliopillisesti oikein.
-- Muu oppitunti ennallaan edellisen hyväksytyn kierroksen mukaan.
+- Luettu koko paketti (rivit 1–1549); kaappauksista contact-1, lab-1280, koe-2- ja koe-3-390, tutki-390-2, teoria-390-3.
+- Oppimispolku: säde ja rintama, köyden pää, Huygens, diffraktio, heijastuslaki; slotin tavoitteet.
+- Kolme ennustetta ennen näyttöä; kokeet voivat kumota pääväärinkäsitykset.
+- Kuvat kappaleidensa vieressä, luettavat 390 px:ssä, väri ei ole ainoa merkki.
+- Esimerkki vaiheistettu seitsemään, yksi askel vaihetta kohti.
+- Siirto- ja tarkistustehtävien palautteet korjaavat väärinkäsitykset; lähtölippu testaa ydinasiat.
+- Sanasto: heijastuminen, heijastuslaki, diffraktio, Huygensin periaate yhtenäisesti.
+- Harjoitustehtävät on arvioitu erillisessä raportissa (exercises/review/pedagogy.md).

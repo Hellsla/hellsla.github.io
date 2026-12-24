@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5f11ecce77283b9c
+CONTENT-HASH: de6b4d14ecd8333d
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- [Minor] lesson.md Ydinajatus paragraph 1 and figure "piston-work" — the text calls the distance $s$ ($pAs$), the figure $\Delta s$ — use $\Delta s$ in both.
 
 ## Checked
-- batch delta review: sim-390, fig-1…6-390, theory-1280, stage-sovella-390 (changed example), stage-tarkista-390; the changed "Etsi virhe" choice/feedback is collapsed in the captures and was judged from the diff.
+- Delta: theory-1280-1 (new sentence and cycle figure), fig-2-390, fig-3-390, sim-390, sim-t50-390.
+- Contact sheets not opened.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

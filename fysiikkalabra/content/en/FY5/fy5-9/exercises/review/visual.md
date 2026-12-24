@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b8ddb2da9bed5014
-none
+CONTENT-HASH: 5773751303654bd1
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy5-9 L3-1280-6 (9-18, spring-constant regression) — the Formula block is nine rows tall, mostly one short equation per row, so it is the longest block in the set — acceptable as a derivation (each row is a step); optional: nothing needed.
+- [Minor] exercises.json, car task feedback — "The whole body and the passenger" can read as a person's body — "The whole car body and the passenger oscillate."
 
 ## Checked
-- Delta (Kaava steps as aligned symbolic chains; no figure changed). Opened fy5-9 open-exercises-L3-1280-2 (9-20 end, 9-21 start), L3-1280-6 (nine-row regression block), L3-1280-9 (pendulum, seven-row block end and substitution).
-- Equals signs align, one step per row, symbolic order then substitution intact; no clipping or overflow. The shorter two- to four-row blocks and the ⇒ row of 9-25 not opened individually.
+- Delta: added wrong-answer feedback only. Opened fy5-9-open-exercises-1280-1.png (9-2): layout, maths and answer field intact, nothing clipped.
+- Wrong-answer feedback is hidden in the captures; judged from the packet diff (plain text in the shared feedback box).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · language 4 · accessibility 4

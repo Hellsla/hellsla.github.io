@@ -1,9 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2ce674bc17dc11c6
+CONTENT-HASH: f7ab16112b07b6e2
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- batch delta review: open-ennusta-1280-1..2, open-tarkista-1280-1..3, open-exit-1280, stage-sovella-390. The Find-the-error card (optional Example 2) is collapsed in every capture; its change was judged from the packet diff, not seen rendered.
+- stage-tutki-390-1..3: Experiment 1 (walls) and Experiment 2 (piston speed) swapped, numbering and cards consistent.
+- open-tarkista-1280-1..3: layout intact. The optional calculation task (30 to 35 J) is collapsed there: judged from the diff only, numbers and signs set as before.
+- Delta review; hash run at start and end, unchanged.
+
+## Scores
+illustrations 5 · typography 5 · Finnish (English prose) 5 · accessibility 5

@@ -215,7 +215,7 @@ x &= x_1 + v\,t
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan lukuarvot yksiköineen:
+**Sijoitus.** Sijoitetaan lukuarvot yksikköineen:
 ```latex
 \begin{aligned}
 v &= \frac{x_2 - x_1}{t_2 - t_1} \\

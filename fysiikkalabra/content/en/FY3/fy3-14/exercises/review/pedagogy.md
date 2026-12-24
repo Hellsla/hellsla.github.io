@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 67e8fec71615bead
+CONTENT-HASH: 1e0b2b827b03854e
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Delta: "temperature of the water falls" wording, m_melt symbol and the formula-lines sentence are consistent.
-- energy-bars figure description now translated; it gives three heats and leaves what melts to the student.
+- Delta: every changed principle line names insulation and conservation of energy, and the following sentences still give the heat balance or the comparison a student needs.
+- Task data, levels and answers unchanged; captures not opened (wording only).

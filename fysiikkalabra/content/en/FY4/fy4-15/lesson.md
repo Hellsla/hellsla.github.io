@@ -27,9 +27,9 @@ Hydro and wind power plants do not produce energy out of nothing. They convert t
 A power plant is described by its power: how much energy it converts in one second. When one cubic metre of water, that is $1000\,\text{kg}$, falls the $24\,\text{m}$ head of Imatra, it releases potential energy $mgh \approx 235\,\text{kJ}$. If hundreds of cubic metres flow through the turbines every second, the power is hundreds of megawatts. So power grows for two reasons: when more water falls each second, and when it falls from higher up. The water of the Vuoksi flows first through the Tainionkoski power plant and then through the Imatra power plant, so the flow rate is the same at both. The head at Imatra is about three times as large, and so is its power.
 
 ```pysahdy
-Two power plants get the same flow of water, but one has twice the drop height. Which one has the greater power, and by how much?
+Two power plants get the same flow of water, but one has twice the head. Which one has the greater power, and by how much?
 ---
-The plant with twice the drop height has twice the power, because the potential energy $mgh$ of every cubic metre falling each second is twice as large.
+The plant with twice the head has twice the power, because the potential energy $mgh$ of every cubic metre falling each second is twice as large.
 ```
 
 ### Efficiency
@@ -42,7 +42,7 @@ where $\eta$ (eta) is the efficiency, given as a decimal number or as a percenta
 ```pysahdy
 A power plant takes in a power of $100\,\text{MW}$ from the water and delivers an electric power of $90\,\text{MW}$. Where does the other $10\,\text{MW}$ go?
 ---
-No energy disappears. Most of it becomes internal energy, which is transferred to the surroundings as heat, as the water rubs against the pipe and the machines warm up, and some stays as the kinetic energy of the water leaving into the lower pool.
+No energy disappears. Most of it becomes internal energy, which is transferred to the surroundings as heat, as the water rubs against the pipe and the machines warm up, and some stays as the kinetic energy of the water leaving into the tailwater.
 ```
 
 ### The kinetic energy of the wind
@@ -216,7 +216,7 @@ P &= \tfrac{1}{2}\eta\rho A v^3 \\
 
 <!-- vaihe -->
 
-**Reasonableness.** The turbine of the power curve, with a rotor diameter of $82\,\text{m}$, gives a power of $1017\,\text{kW}$ at a wind speed of $9\,\text{m/s}$. The area of this rotor is $(120 : 82)^2 \approx 2.14$ times as large, so the power should be about $2.14 \cdot 1.02\,\text{MW} \approx 2.2\,\text{MW}$. The result $2.3\,\text{MW}$ is of the same order of magnitude. The reference power of the undisturbed wind is $5.2\,\text{MW}$, and less than half of it becomes electricity, as it should.
+**Reasonableness.** The turbine of the power curve, with a rotor diameter of $82\,\text{m}$, gives a power of $1017\,\text{kW}$ at a wind speed of $9\,\text{m/s}$. The area of the larger rotor is $(120 : 82)^2 \approx 2.14$ times as large, so the power should be about $2.14 \cdot 1.02\,\text{MW} \approx 2.2\,\text{MW}$. The result $2.3\,\text{MW}$ is of the same order of magnitude. The reference power of the undisturbed wind is $5.2\,\text{MW}$, and less than half of it becomes electricity, as it should.
 
 ## Common misconception
 People often think that a power plant produces energy. A power plant converts energy: the electricity of a hydropower plant comes from the potential energy of water and the electricity of a wind turbine from the kinetic energy of the wind, and some of the energy always turns into something other than electricity. A second mistake is to assume that double the wind gives double the power. The power grows with the third power of the speed, until the turbine reaches its rated power. A third mistake is to mix up power and energy: power is given in watts, and energy is obtained by multiplying power by time. A power plant with a power of $3\,\text{MW}$ produces $3\,\text{MWh}$ of energy in an hour.

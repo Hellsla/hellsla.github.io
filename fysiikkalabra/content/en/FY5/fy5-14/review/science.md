@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: b65b3de4d420a42f
+CONTENT-HASH: 372398d3398bb343
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:384 — "In the spectrum of an instrument the peaks are at the frequencies of the harmonic series" holds for strings and open tubes only; a closed pipe has mainly odd harmonics, so its peaks are spaced $2f_1$ apart. — Add "a string or open-tube instrument", or "usually".
-- lesson.md:468 — The conditions name only the source's speed; a listener moving away also needs $v_\text{H} < v$. — Write "the speeds are less than the speed of sound".
-- inquiry.json `simulaatio.model` — "slowed down by about 400" is true only at *normal* (*slow* gives 800, *fast* 200). Taste only.
+- lesson.md:468 — only the source's speed is limited, but the formula for a listener moving away also needs v_H < v — “the speeds are less than the speed of sound”.
+- inquiry.json:296 — the reasonableness check speaks of narrowing points, while the task speaks of the area's height — “four low points”.
 
 ## Checked
-- One script recomputed every number of the inquiry and the lesson with my own formulas; all match lesson-answers.py. Covered: experiments, predictions, worked example (341.10, 285.78, 55.32 Hz), find the error (659 Hz), transfer (2076.8 Hz; all its mistake values lie outside the tolerance), check 2 (342.9 m/s), retrieval, λ range, exit ticket.
-- sim.js: I derived the arrival-time geometry myself. The Doppler formula is never used, and the wavelength is $|v \mp v_\text{L}|T_0$. In Playwright, `simState` at u = 0, 34, 102 and 150 m/s equals the formulas in both situations. The measured keys are present, and the restart comes before the source and a listener meet.
-- Experiments: situation and f₀ are locked, only u varies, and the required speeds are reachable.
-- Every choice item has exactly one correct option, and every distractor's feedback gives the right mechanism (wavelength versus meeting rate, speed relative to the air).
-- Figures: compressions lie at the pressure peaks; the positions on the log scale are right; the spectrum bars sit at 220·n Hz; the beat figure has 12 and 14 cycles, so two beats; the beat task's loud moments are 0.25 s apart; the spectrum task's strongest peak is 400 Hz; the Doppler picture is correct.
-- The conditions (air at rest, motion along the line, speeds below v) are stated in the theory, the sim boxes and the worked example. The roadside versus on-line distinction is consistent everywhere.
-- Scope fits the slot, with the Doppler formulas as optional further information. Solutions are symbolic first, with justified rounding. The FFT resolution and the sampling statement are correct.
+- Both findings of the previous round are corrected: lesson.md:384 gives the peak spacing f₁ for a string and an open pipe and 2f₁ for a pipe closed at one end; the third misconception no longer mentions the spacing.
+- Own script, arrival times by numerical root search: moving source 444.4 and 571.4 Hz (B 363.6 and 307.7), λ 0.765 and 0.595 m; moving listeners 440 and 520 Hz (B 360 and 280), λ 0.85 m.
+- Train 341.10, 285.78 and 55.3 Hz; violin 437 Hz; moped 586 and 659 Hz; buzzer 2077 Hz, mistakes 1929 and 2012 Hz; microphones 343 m/s; siren 0.49 m; all agree with lesson-answers.py.
+- sim.js (read, not run): arrival equations and spacing are right in both cases, no Doppler formula is used; each experiment locks the case and f₀ and varies only the speed.
+- Doppler picture (measured from the capture): spacing in front to behind about 0.42, expected 0.6/1.4 = 0.43 at 0.4 v; the lower fronts are concentric and even.
+- Spectrum and beat task graphs match their answers: peaks 200–1000 Hz with 400 Hz strongest; tallest at 0, 0.25, 0.50, 0.75 and 1.00 s.
+- Pressure maxima lie at the compressions; the two waves of the beat figure differ by two vibrations over two beat periods.
+- Exactly one correct option in each choice; feedback, hints, model answers and exit ticket agree with the theory.
+- Sound speeds, 17 m–1.7 cm, hearing range, FFT resolution 10 Hz and the sampling condition are right.
+- Hash unchanged at the end.

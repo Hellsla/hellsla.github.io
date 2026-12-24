@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 788a2d122cd28c1d
+CONTENT-HASH: bde6056cbfba8069
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- content/fi/FY4/fy4-13/exercises/solutions.md (fy4-13-L3-04, Periaate) — "sen takana olevat vaunut 2 ja 3 vastustavat sitä, joten …" is muddled (carried over) — "Kytkimen 1–2 voiman on kiihdytettävä kaikki sen takana olevat vaunut, 2 ja 3."
 
 ## Checked
-- Delta: new mistake feedback on the two graph tasks (fy4-13-L2-09, L3-06).
-- Values match recognisable errors (acceleration as tension, cart weight, final speed for acceleration, a divided by m; total mass, sign error) and none overlaps the accepted answer.
-- Feedback names the error and points to the next step without giving the answer.
+- Delta only: the two changed sentences of L3-04.
+- The light coupling is stated in the task, so "Kytkin on kevyt, joten …" gives a reason the student can use.
+- "(kytkimet ovat kevyet)" agrees with the Periaate sentence and the arrow description.
+- Unchanged tasks rest on the previous PASS; captures and other solutions not reopened.

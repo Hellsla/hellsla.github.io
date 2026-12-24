@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 37b4ae15cd1920e4
+CONTENT-HASH: b9f50898b9826303
 
 ## Blocking
-None.
+
 
 ## Polish
-- [Minor] solutions.md, L3-05 (9-23) Kaava — the sentence after the equations, "Raja on $T_\text{v,min}$", has no final period — add one.
+- [Minor] solutions.md, 9-23 Kaava — "Raja on $T_\text{v,min}$" still has no final period — add one.
 
 ## Checked
-- open-exercises L3-1280-1..10 (from the lesson folder's shots): 9-23 Kaava re-split rows rejoin, $\cdot$ and brackets correct, aligned at the equals signs, nothing clipped.
-- No capture shows this solution at phone width; that rests on the diff, which only shortens rows.
+- Delta (principle lines): open-exercises-L2-1280-2, L3-1280-4 (9-21 principle; lesson-folder shots); renders, nothing clipped.
+- Other rewritten principles judged from the diff.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

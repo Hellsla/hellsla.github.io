@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 41d36c46590baf53
+CONTENT-HASH: 2e1cfbcbc578c7b7
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] content/en/FY7/fy7-14/exercises/solutions.md:47 (14-5 Formula) — Finnish decimal comma in English: `\frac{1{,}00}{n_\text{c}}` renders "1,00" — change to `\frac{1.00}{n_\text{c}}` (line unchanged in this delta).
+- [Minor] solutions.md fy7-14-L3-02 Reasonableness — on a phone the line breaks right after "(" before "90.06 : 70.36" — "... by about 20 percentage points. Since $90.06 : 70.36 \approx 1.28$, that is a good quarter. The coatings would also reduce ghost images."
 
 ## Checked
-- Delta: fy7-14 open-exercises captures at 1280 px (montage 14-1 to 14-8): the 1.50 wavelengths answer and the Level 1 solutions.
-- Feedback strings shown only after a wrong answer were read in the packet diff, not in captures.
+- Own 390 px captures (scratch copy), solutions open: 14-5, 14-12, 14-13, 14-14, 14-20, 14-21, 14-22, 14-23.
+- New air-wedge figure (14-23) at 2x: labels clear (about 13 px), rays 1 and 2 distinct, "height exaggerated" in the description source.
+- Former decimal comma in 14-5 is fixed. Maths renders, nothing clipped.
+- All 21 mistake values entered: no KaTeX errors or overflow. The changed multiple-choice feedback was judged from the diff.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish n/a (English: 5) · accessibility 5
+illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5

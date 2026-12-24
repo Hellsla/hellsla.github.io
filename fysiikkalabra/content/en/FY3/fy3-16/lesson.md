@@ -1,6 +1,6 @@
 # Applied lesson: heat phenomena in everyday life
 
-> **Why** does the ice pack in a cool bag keep drinks cold for hours in hot weather, but once the ice has melted, the drinks warm up quickly?
+> **What** determines how long the ice pack in a cool bag keeps the drinks cold in hot weather?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a hot beach picnic. An open cool bag with an ice pack and drink bottles sits on a blanket. The sun is shining, and a lake can be seen in the background." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-16-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>

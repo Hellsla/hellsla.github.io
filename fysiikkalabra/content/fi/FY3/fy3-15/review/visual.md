@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ece94f09a84b82fd
+CONTENT-HASH: 3a513dd3674b95b5
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- batch delta review: fig-1…5-390, stage-sovella-390, stage-tarkista-390; the changed "Etsi virhe" choice/feedback is collapsed in the captures and was judged from the diff.
+- Delta: top-390, top-1280, intro-1280 (new learning goal reads well and wraps cleanly).
+- The changed solution of the optional task is collapsed in the captures: judged from source.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

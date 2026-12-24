@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1158a87cfa9aa918
+CONTENT-HASH: aa45646d019fccf8
 
 ## Blocking
+- none
 
 ## Polish
-- solutions.md ~217 — the Formula writes $\Phi_\text{min}$ and the Substitution $\Phi_{\min}$; use one form.
+- content/en/FY7/fy7-16/exercises/solutions.md:251 — "there are $6$ and on the right ($6\,\text{mm}$) $4$ on each side" reads as if only the right one were per side — "On each side of the centre line of the coil there are $6$ on the left ($3\,\text{mm}$) and $4$ on the right ($6\,\text{mm}$)."
+- fy7-16-charger-points (L2-09) — at 360 px the innermost counted line at 3 mm runs behind the receiver wire and the lines sit close, so counting 6 needs zoom — in a later redraw enlarge the panels or keep the innermost counted line clear of the wire.
 
 ## Checked
-- Delta only: the changed Formula steps run basic law, derived formula, simplification, then substitution.
-- Symbols stay consistent between Formula and Substitution (A, a, L, P_0, P, e_0, Φ_0, N, f, f').
-- No Finnish subscripts or words in the formulas; the subscripts (max, min, in, battery, number of amplifiers) are English.
-- The dB derivation (lg P_0/P = A/10 dB, then 10^(-A/10 dB)) is correct and complete.
-- Language checked: en. Hash 1158a87cfa9aa918 at start and end.
+- New mistake values equal the fi ones; feedback names each error without giving the answer.
+- Reasonableness: 4.40 V to 2.95 V is one third.
+- New exact flag on the amplifier count (10) is right.
+- Charger figure viewed: 6 (3 mm) and 4 (6 mm) lines per side can be counted; the answer 2,8 V follows and is not disclosed.
+- Hash unchanged at start and end.
+- Language checked: en.

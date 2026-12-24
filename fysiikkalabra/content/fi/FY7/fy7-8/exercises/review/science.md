@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 392b6ac246cda6d4
+CONTENT-HASH: 622ecbb9da6428a6
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md (L3-04, Kaava): the row $R = 0{,}040\,\tfrac{\Omega}{\text{km}} \cdot s$ is still missing, though Sijoitus a) uses it (carried).
+- solutions.md:239 (L2-09, reasonableness) — with the line of L3-04 (0.040 Ω per kilometre of line) 4.0 Ω is a line of 100 km, not hundreds — "Muutaman ohmin resistanssi sopii satojen kilometrien voimajohdolle." → "Muutaman ohmin resistanssi sopii noin sadan kilometrin voimajohdolle."
 
 ## Checked
-- Scope: the diff only, judged with the task texts it belongs to.
-- All 18 common-mistake values recomputed from the task texts with my own formulas: each is the result of the error its feedback names, and none lies within 5 % of the right answer.
-- L2-01: $3\,025\,000\,\text{kW}$ is $U^2 : R$ with the transmission voltage, as the feedback says. L2-10: $39{,}67\,\text{MW}$ comes from $I = P : U$ without $\sqrt{3}$, $4{,}408\,\text{MW}$ from one conductor.
-- L1-07: the loss is proportional to $1 : U^2$ at constant power, so the feedback on $420$ and $3360\,\text{kW}$ is right.
-- L3-04: $2{,}172$ (A) and $0{,}657$ (B) million € are the two loss values; their difference is $1{,}515$.
-- L2-04: tolerance $5\,\%$ suits values read off a curve ($20\,\text{W}$, $5{,}0\,\text{A}$, $0{,}80\,\Omega$).
-- L2-09: "Siirtojohdon malli" is right for a $200\,\text{MW}$ line; "pienoismalli" was not. Data and answer unchanged.
-- answers.py runs. Hash the same at the start and the end.
+- L2-09 recomputed: P_h = 0.020 · 200 MW = 4.0 MW, I = 1000 A, R = 4.0 Ω; it agrees with answers.py, the key and the solution. At 100 kV the share is 8.0 %, as the check says.
+- Figure loss-graph-curve drawn and looked at: the curve is 4.0 Ω · P/U², so it passes (200 kV; 2.0 %) and (100 kV; 8.0 %), both grid points; the description says the same and neither gives R.
+- L3-05: P₀ = 0.6 kW, a = 1.3/6400 = 2.03 · 10⁻⁴ kW⁻¹, P_out = 54.35 kW. The reason for the row is right: a loss read to ±0.1 kW has the smallest relative error where the loss is largest.
+- L3-05: rows 20, 40 and 60 kW give 49.0, 56.6 and 55.5 kW. Tolerance 0.1 accepts 48.9–59.8 kW, so every defensible row passes, and 60 kW read straight from the table does not.
+- Answers, tolerances, mistake values and the numbers of the solutions are the same in fi, en and fi-easy (compared by script).
+- Delta review of the diff and the solutions it touches. Hash 622ecbb9da6428a6 at the start and the end.

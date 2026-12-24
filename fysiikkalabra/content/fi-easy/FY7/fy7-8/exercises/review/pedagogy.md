@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 55d97cddb2481897
+CONTENT-HASH: b03f2097b3df50df
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta: mistake values recomputed (inverted turns or current ratio, voltage drop vs power, three-phase formula, U²/R with line voltage, one conductor, one option's cost); messages fit.
-- Messages give a diagnostic question rather than the answer.
-- Language checked: fi-easy.
+- Delta: loss graph rendered; it passes (200 kV; 2,0 %) and 100 kV gives 8 %, matching the solution and description.
+- R = 4,0 Ω follows step by step; no value given away in the figure.
+- Transformer task: the added row instruction matches the solution (54 kW).
+- Language checked: fi-easy. Hash unchanged at start and end.

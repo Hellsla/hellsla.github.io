@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 88c2d3d8f024f5e2
+CONTENT-HASH: f3ac2295ce657308
+
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- [Minor] sovella/tasks.json:106 (s1 c, pisteytys) — "$A m$" näyttää yhdeltä suureelta ja poikkeaa ratkaisun merkinnästä — $A_m \cdot m$ ja $H = A_m \cdot m \cdot k_\text{annos}$.
 
 ## Checked
-- Delta 7ab19d66..f4a2cd24. Kieli fi; vertailtu muuttuneet rivit fi-lähteeseen.
-- Tekstit: taustasäteilyvertailu $50$–$300$, cesiumtehtävän järkevyystarkistus (2400:n puolikas 1200), aallonpituusväli $365$–$505$ nm.
-- Muutokset katselmoitu lähdetekstistä (sivua ei rakennettu eikä niistä otettu kuvakaappauksia); merkinnät, desimaalierotin, oikeinkirjoitus ja JSON kunnossa.
-- Kolmas delta 0b27a439..10354317 (tiivis asettelu, korvaa aiemman kaaviotarkastuksen): kartta (350 px), kartta-2 (702 px) ja kartta-3 (1000 px) renderöity tällä kielellä KaTeXilla ja avattu, koko sivua ei rakennettu; main-haaran tuoma asettelu: nimiöt luettavia, ei päällekkäisyyksiä tai leikkautumista (jakson muut tekstit ennestään katselmoidut). Nimiöiden bbox-tarkistus (päällekkäisyys, ylitys) tyhjä; `units.py figures --check` ajan tasalla; kolmen asettelun aria-label on sama ja vastaa kuvaa.
+- Full review. Koosteet: kuvat-390-1, kuvat-1280-1/2 (kaikki kuvat ja kaaviot), teoria-390-01/03/04, tehtavat-390-01/04; contact-1–4.
+- Koosteiden loput sivut olivat tyhjiä, joten avasin s2–s9 ratkaisut itse 390 px:llä valmiista preview-sivusta (scratchpad): s3, s5, s6 ensimmäiset neljä palstaa, s7 ja s8 keskiosa, s9 alku, s2/s3/s7 tehtävänannot. Ylivuotoa ei havaittu.
+- En avannut: s2- ja s4-ratkaisujen kaappauksia (teksti luettu paketista/lähteestä osin), contact-5/6, yksittäisiä 1280 px:n stage-kaappauksia, fi-easy- ja en-versioita.
+- Kaikkia tehtävien vihjeitä ja pisteytysrivejä en lukenut sana sanalta.
+- Delta 2026-12-23: Diffin viisi kohtaa (s2 c, s8 b, s8 virheet ja hyväksyttävät); s2 c ja s8:n murtolauseke renderöity 390 px; ei KaTeX-virheitä eikä vaakaylivuotoa.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

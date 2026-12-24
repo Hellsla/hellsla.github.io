@@ -6,7 +6,10 @@
       "text": "Jousen varassa värähtelevän punnuksen jaksonaika on $0{,}40\\,\\text{s}$. Mikä on värähtelyn taajuus?",
       "answer": 2.5,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.4, "feedback": "Tämä on jaksonaika. Taajuus kertoo, montako värähdystä tapahtuu sekunnissa."}
+      ]
     },
     {
       "id": "fy5-7-L1-02",
@@ -24,7 +27,10 @@
       "figure": "fy5-7/l1-kuvaaja",
       "answer": 2.5,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "Amplitudi mitataan tasapainoasemasta, ei alimmasta kohdasta ylimpään."}
+      ]
     },
     {
       "id": "fy5-7-L1-04",
@@ -32,7 +38,10 @@
       "text": "Heilurikellon heiluri tekee $20$ täyttä heilahdusta $36\\,\\text{s}$:ssa. Mikä on heilurin jaksonaika?",
       "answer": 1.8,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.5556, "feedback": "Jakolasku on väärin päin. Jaksonaika on yhden heilahduksen aika."}
+      ]
     },
     {
       "id": "fy5-7-L1-05",
@@ -40,7 +49,11 @@
       "text": "Punnus värähtelee jousen varassa, ja värähtelyn amplitudi on $4{,}0\\,\\text{cm}$. Kuinka pitkän matkan punnus kulkee yhden jaksonajan aikana?",
       "answer": 16,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "Seuraa punnuksen reittiä yhden jakson ajan. Montako kertaa se kulkee amplitudin verran?"},
+        {"value": 8, "feedback": "Seuraa punnuksen reittiä yhden jakson ajan. Montako kertaa se kulkee amplitudin verran?"}
+      ]
     },
     {
       "id": "fy5-7-L1-06",
@@ -81,7 +94,10 @@
       ],
       "answer": 25,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 64, "feedback": "Taajuus kertoo värähdysten määrän sekunnissa. Tarkista laskutoimitus yksiköiden avulla."}
+      ]
     },
     {
       "id": "fy5-7-L1-08",
@@ -169,7 +185,10 @@
       "text": "Graphical Analysis Pron sinisovitus $y = A \\sin(Bt + C) + D$ antoi värähtelevän punnuksen mittaukselle kertoimen $B = 12{,}6\\,\\tfrac{1}{\\text{s}}$. Mikä on värähtelyn taajuus?",
       "answer": 2.01,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12.6, "feedback": "Sovituksen kerroin $B$ ei ole taajuus. Vertaa sinifunktion lausekkeeseen, jossa taajuus näkyy."}
+      ]
     },
     {
       "id": "fy5-7-L2-03",
@@ -177,7 +196,10 @@
       "text": "Ompelukoneen neula liikkuu ylös ja alas $900$ kertaa minuutissa. Mikä on neulan liikkeen jaksonaika? Anna vastaus millisekunteina.",
       "answer": 66.7,
       "unit": "ms",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15, "feedback": "Tämä on taajuus. Kysytään yhden liikkeen kestoa."}
+      ]
     },
     {
       "id": "fy5-7-L2-04",
@@ -185,7 +207,10 @@
       "text": "Liiketunnistin mittaa etäisyyden jousen varassa värähtelevään punnukseen. Pienin mitattu etäisyys on $32{,}0\\,\\text{cm}$ ja suurin $47{,}0\\,\\text{cm}$. Mikä on värähtelyn amplitudi?",
       "answer": 7.5,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15, "feedback": "Tämä on ääriasentojen väli. Mistä amplitudi mitataan?"}
+      ]
     },
     {
       "id": "fy5-7-L2-05",
@@ -235,7 +260,7 @@
     {
       "id": "fy5-7-L2-06",
       "level": 2,
-      "text": "Oppilas mittasi heilurin jaksonajan. Hän otti käsin ajan $10$ täydelle heilahdukselle viisi kertaa (esimerkkiaineisto).\n\na) Laske heilurin jaksonaika mittausten keskiarvosta.\n\nb) Arvioi jaksonajan hajontaa: se on puolet mittaustulosten vaihteluvälistä. Perustele, miksi $10$ heilahduksen ajanotto antaa tarkemman jaksonajan kuin yhden heilahduksen ajanotto.\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
+      "text": "Oppilas mittasi heilurin jaksonajan. Hän otti käsin ajan $10$ täydelle heilahdukselle viisi kertaa (esimerkkiaineisto).\n\na) Laske heilurin jaksonaika mittausten keskiarvosta.\n\nb) Arvioi jaksonajan hajontaa: ota puolet mittaustulosten vaihteluvälistä ja jaa se kymmenellä. Perustele, miksi $10$ heilahduksen ajanotto antaa tarkemman jaksonajan kuin yhden heilahduksen ajanotto.\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
       "kind": [
         "data",
         "experiment"
@@ -312,7 +337,10 @@
             "ylös"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 2.7, "feedback": "Tämä on oppilaan tulos. Montako kertaa punnus ohittaa tasapainoaseman yhden jakson aikana?"}
+      ]
     }
   ],
   "level3": [
@@ -322,7 +350,10 @@
       "text": "Punnus värähtelee sinimuotoisesti jaksonajalla $1{,}2\\,\\text{s}$. Ajanotto alkaa, kun punnus ohittaa tasapainoaseman ylöspäin. Kuinka kauan kestää, ennen kuin punnus on ensimmäisen kerran puolen amplitudin korkeudella tasapainoaseman yläpuolella?",
       "answer": 0.1,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.15, "feedback": "Liike ei ole tasaista. Siksi puoleen amplitudiin ei kulu puolta neljännesjakson ajasta. Käytä sinimallia."}
+      ]
     },
     {
       "id": "fy5-7-L3-02",
@@ -330,7 +361,10 @@
       "text": "Pystysuorassa tasossa pyörivään kiekkoon on kiinnitetty nappi $15\\,\\text{cm}$:n päähän akselista. Kiekko pyörii tasaisesti $45$ kierrosta minuutissa.\n\nKiekkoa valaistaan sivulta kaukaa tulevalla vaakasuoralla, yhdensuuntaisella valolla. Napin varjo liikkuu siksi viereisellä seinällä ylös ja alas.\n\nKuinka kaukana varjo on liikkeensä keskikohdasta $0{,}20\\,\\text{s}$ sen jälkeen, kun se ohitti keskikohdan ylöspäin?",
       "answer": 12,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2467, "feedback": "Tarkista laskimen kulmayksikkö. Vaihekulma on radiaaneina."}
+      ]
     },
     {
       "id": "fy5-7-L3-03",

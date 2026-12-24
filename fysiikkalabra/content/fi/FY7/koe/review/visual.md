@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 207a4a659690be07
+CONTENT-HASH: 3e087ddfac7f308a
 
 ## Blocking
+None. The four earlier findings are fixed: k1 c sentence, k5 d Periaate, k6 d wording, and the k7 graph label no longer covers the fitted line or guides (390 and 1280).
 
 ## Polish
-- [Minor] fy7-k7 c) substitution (page-390-58) — the inline \tfrac fractions with units are still very small — use \dfrac.
-- [Minor] solutions.md fy7-k5 a) Järkevyys — "Hilavakio on muutaman aallonpituuden kokoinen, ja vastaa" has a wrong comma (shared subject) — "kokoinen ja vastaa".
+- [Minor] solutions.md k4 a. NYT: "Käyrän ylin kohta on viiden voltin ruudukon kohdalla $15$ V ja $20$ V välissä, keskellä" -> UUSI: "Käyrän huippu on ruudukon $15\,\text{V}$:n ja $20\,\text{V}$:n viivojen puolivälissä".
+- [Minor] solutions.md k5 b. NYT: "parhaana arviona ja luotettavin kertaluku" -> UUSI: "sen paras arvio ja luotettavin kertaluku".
+- [Minor] solutions.md k7 e. NYT: "malliin, joka on mitattu vain välillä" -> UUSI: "malliin, jota on testattu vain välillä".
+- [Minor] solutions.md k2 c. NYT: "mikä sopii säteen lukemaan $\pm 1$ mm" -> UUSI: "mikä sopii säteen lukuepävarmuuteen $\pm 1\,\text{mm}$".
+- [Minor] solutions.md k7 c Sijoitus: `\tfrac` terms are tiny at 390 px -> `\dfrac`.
 
 ## Checked
-- Delta: terms kuori, magneettivuon tiheys, hilavakio; Δ(r²) sentence; k7 c uncertainty sum; moved graph labels.
-- fig-2-390: both point labels now clear of the fit line and points (earlier Polish fixed).
-- page-390-13, -53, -58; contact-2 and contact-5: layout intact, no clipping seen.
-- 1280 px not re-inspected; unchanged layout relies on the last PASS.
+- Full read (earlier round): packet tasks.json and solutions.md, whole page at 390 px with every Mallivastaus open, 4 figures at 390 and 1280.
+- Delta f60eb315eb..HEAD: k1 c, k1 e, k2 b Järkevyys, k3 task text, k5 d, k6 d, k7 a graph label; diff read and each captured at 390 and 1280 (preview/FY7-koe.html). No KaTeX errors or page overflow.
+- Values not recomputed (science role).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

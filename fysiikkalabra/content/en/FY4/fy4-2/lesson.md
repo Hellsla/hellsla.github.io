@@ -2,7 +2,7 @@
 
 > **Why** does a stone dropped from a bridge travel a longer distance during each second than during the second before?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a footbridge for pedestrians and cyclists over a river on a summer day. In the middle of the bridge a young person drops a stone over the railing, and a friend on the bank films the fall with a phone. The stone is drawn at five positions at equal time intervals: the gaps grow downwards in the ratio 1 : 3 : 5 : 7, and the blue velocity arrow beside the stone grows by the same amount each time. The measuring rod on the right shows five heights: its alternately shaded parts are the distances travelled by the stone, and they grow in the ratio 1 : 3 : 5 : 7. At the lowest position the stone hits the water and the water splashes. The scale is not exact, but the ratios of the gaps are." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a footbridge for pedestrians and cyclists over a river on a summer day. In the middle of the bridge a young person drops a stone over the railing, and a friend on the bank films the fall with a phone. The stone is drawn at five positions at equal time intervals: the gaps grow downwards, and the blue velocity arrow beside the stone grows by the same amount each time. The measuring rod on the right shows five heights: its alternately shaded parts are the distances travelled by the stone, and they grow downwards. At the lowest position the stone hits the water and the water splashes. The scale is not exact." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-2-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -95,7 +95,7 @@ It gives the average velocity between the two points, not the instantaneous velo
 ```
 
 ### Free fall
-When air resistance is small, all objects fall with the same acceleration regardless of mass. This **acceleration of free fall** is $g = 9.81\,\text{m/s}^2$ at the Earth's surface, directed downwards. The velocity of a dropped stone therefore grows by about $9.8\,\text{m/s}$ every second. That is why the stone travels a longer distance in each second than in the one before: the distances that an object starting from rest covers in successive intervals of equal length are in the ratio $1 : 3 : 5 : 7$.
+When air resistance is small, all objects fall with the same acceleration regardless of mass. This **acceleration of free fall** is $g = 9.81\,\text{m/s}^2$ at the Earth's surface, directed downwards. The velocity of a dropped stone therefore grows by about $9.8\,\text{m/s}$ every second. That is why the stone travels a longer distance in each second than in the one before: the distances that an object starting from rest covers in successive equal time intervals are in the ratio $1 : 3 : 5 : 7$.
 
 ```pysahdy
 You drop a tennis ball and a steel ball from the same height, and air resistance is small. Which one hits the ground first?
@@ -117,7 +117,7 @@ where $v$ is the velocity at time $t$ ($\text{m/s}$), $v_0$ the initial velocity
 ### The displacement is the area between the $(t,v)$ graph and the time axis
 In uniform motion the displacement $v\,t$ is the area of the rectangle under the $(t,v)$ graph. The same holds when the velocity changes: the displacement is the area between the graph and the time axis, where the part below the time axis ($v < 0$) is counted as negative. In uniformly accelerated motion the region divides into a rectangle whose area is $v_0\,t$ and a triangle whose height is the growth of velocity $a\,t$ and whose width is $t$. The area of the triangle is $\tfrac{1}{2} \cdot a\,t \cdot t = \tfrac{1}{2}\,a\,t^2$.
 
-<svg data-fig="area" viewBox="0 0 600 340" role="img" aria-label="Schematic picture of a (t,v) graph, with no numerical values. The velocity grows in a straight line from the initial velocity v0 at time 0 to the velocity v at time t. The region under the line is divided into two parts: a blue rectangle whose height is v0 and width t, and on top of it an orange triangle whose height is the growth of velocity at and width t. The area of the rectangle is v0 times t and the area of the triangle is half of a t times t; together they are the displacement Δx." style="max-width:100%;font-size:24px">
+<svg data-fig="area" viewBox="0 0 600 340" role="img" aria-label="Schematic picture of a (t,v) graph, with no numerical values. The velocity grows in a straight line from the initial velocity v0 at time 0 to the velocity v at time t. The region under the line is divided into two parts: a blue rectangle whose height is v0 and width t, and on top of it an orange triangle whose height is the growth of velocity a·t and width t. The area of the rectangle is v0 times t and the area of the triangle is half of a·t times t; together they are the displacement Δx." style="max-width:100%;font-size:24px">
   <line x1="79" y1="300" x2="444" y2="300" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M456,300 L443,306 L443,294 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="80" y1="301" x2="80" y2="50" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>

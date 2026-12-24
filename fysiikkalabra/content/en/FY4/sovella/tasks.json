@@ -1,5 +1,5 @@
 {
-  "intro": "Three problems bring together the motion, forces, energy and momentum of the module. In each one, you decide which laws and models fit the situation and justify your choice. Use $g = 9.81\\,\\text{m/s}^2$ for the acceleration of free fall.",
+  "intro": "Three problems bring together the motion, forces, energy and momentum of the module. In each one, you decide which laws and models fit the situation and justify your choice. Use $g = 9.81\\,\\text{m/s}^2$ for the acceleration of free fall. In calculation tasks, also briefly assess whether the result is reasonable.",
   "tasks": [
     {
       "id": "fy4-s1",
@@ -131,7 +131,7 @@
           "id": "e",
           "kind": "graph",
           "points": 5,
-          "text": "Draw the $(v, a)$ graph of the additional measurement. Determine from the graph the acceleration the skier would have without air resistance, and use it to estimate how much air resistance changed the coefficient of friction $\\mu_\\text{A}$ of part c.",
+          "text": "Draw the $(v, a)$ graph of the additional measurement. Determine from the graph the acceleration the skier would have without air resistance, and use it to estimate how much air resistance changed the coefficient of friction $\\mu_\\text{A}$ of part c. Would repeating the runs remove this error?",
           "answer": [
             {
               "name": "a0",

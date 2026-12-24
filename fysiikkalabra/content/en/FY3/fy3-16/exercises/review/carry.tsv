@@ -24,3 +24,6 @@ date	reviewer	from	to	base	categories
 2026-12-23	visual	7b8e6ac98a58453f	6120a2865cb58c9b	85e04aa26d0b	teacher-text
 2026-12-23	visual	7b8e6ac98a58453f	5d41ca4c9c25e1cd	85e04aa26d0b	answers,teacher-text
 2026-12-23	science	b9f480672db9f251	5d41ca4c9c25e1cd	-	translation-of-passed
+2026-12-23	science	ee6eede508ba0b1f	16a745923b2429cc	-	translation-of-passed
+2026-12-23	pedagogy	b22bf5aa6a9fe392	16a745923b2429cc	67d39f9bb7fd	figure-words-added,teacher-figure
+2026-12-23	visual	b22bf5aa6a9fe392	16a745923b2429cc	67d39f9bb7fd	figure-words-added,teacher-figure

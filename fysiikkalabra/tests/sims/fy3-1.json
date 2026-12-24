@@ -47,11 +47,11 @@
     "note": "25 kg on Mars (g = 3,71) -> G = 92,75 N"
   },
   {
-    "setup": "document.querySelector('#sim-root select').value='Jupiter'; document.querySelector('#sim-root input[type=range]').value=100;",
+    "setup": "document.querySelector('#sim-root select').value='Jupiter'; document.querySelector('#sim-root input[type=range]').value=30;",
     "expr": "window.simState.G",
-    "expected": 2480,
+    "expected": 744,
     "tol": 1e-06,
-    "note": "100 kg on Jupiter (g = 24,8) -> G = 2480 N"
+    "note": "30 kg on Jupiter (g = 24,8) -> G = 744 N"
   },
   {
     "setup": "document.querySelector('#sim-root select').value='Maa'; document.querySelector('#sim-root input[type=range]').value=10;",
@@ -79,13 +79,13 @@
     "note": "the mass slider label carries the unit kg"
   },
   {
-    "expr": "(async () => { const s=document.querySelector('#sim-root select'), r=document.querySelector('#sim-root input[type=range]'); const w=()=>new Promise(f=>setTimeout(f,200)); s.value='Maa'; r.value=10; await w(); const a=window.simState.stretch; r.value=100; await w(); const b=window.simState.stretch; return b>a*1.5 ? 1 : 0 })()",
+    "expr": "(async () => { const s=document.querySelector('#sim-root select'), r=document.querySelector('#sim-root input[type=range]'); const w=()=>new Promise(f=>setTimeout(f,200)); s.value='Maa'; r.value=10; await w(); const a=window.simState.stretch; r.value=30; await w(); const b=window.simState.stretch; return b>a*1.5 ? 1 : 0 })()",
     "expected": 1,
     "tol": 0,
     "note": "spring stretch grows with the mass slider (spring stretches in proportion to the weight G = m g)"
   },
   {
-    "expr": "(async () => { const s=document.querySelector('#sim-root select'), r=document.querySelector('#sim-root input[type=range]'); const w=()=>new Promise(f=>setTimeout(f,200)); s.value='Kuu'; r.value=5; await w(); const a=window.simState.stretch/window.simState.G; s.value='Jupiter'; r.value=80; await w(); const b=window.simState.stretch/window.simState.G; return Math.abs(a-b)<0.01*a ? 1 : 0 })()",
+    "expr": "(async () => { const s=document.querySelector('#sim-root select'), r=document.querySelector('#sim-root input[type=range]'); const w=()=>new Promise(f=>setTimeout(f,200)); s.value='Kuu'; r.value=5; await w(); const a=window.simState.stretch/window.simState.G; s.value='Jupiter'; r.value=28; await w(); const b=window.simState.stretch/window.simState.G; return Math.abs(a-b)<0.01*a ? 1 : 0 })()",
     "expected": 1,
     "tol": 0,
     "note": "spring stretch is proportional to G across bodies and masses (stretch/G constant)"
@@ -97,19 +97,19 @@
     "note": "spring stretch grows Kuu < Mars < Maa < Jupiter for the same mass"
   },
   {
-    "expr": "(() => { const r=document.querySelector('#sim-root input[type=range]'); return r.min==='1' && r.max==='100' ? 1 : 0 })()",
+    "expr": "(() => { const r=document.querySelector('#sim-root input[type=range]'); return r.min==='1' && r.max==='30' ? 1 : 0 })()",
     "expected": 1,
     "tol": 0,
-    "note": "mass slider spans 1-100 kg"
+    "note": "mass slider spans 1-30 kg"
   },
   {
-    "expr": "(async () => { const s=document.querySelector('#sim-root select'), r=document.querySelector('#sim-root input[type=range]'); const w=()=>new Promise(f=>setTimeout(f,200)); s.value='Maa'; r.value=10; await w(); const a=window.simState.bars.slice(), G1=window.simState.G, st1=window.simState.stretch; r.value=100; await w(); const b=window.simState.bars.slice(), G2=window.simState.G, st2=window.simState.stretch; r.value=10; await w(); return b.every((x,i)=>Math.abs(x/a[i]-1)<0.01) && Math.abs(G2/G1-10)<0.01 && Math.abs(st2/st1-10)<0.01 ? 1 : 0 })()",
+    "expr": "(async () => { const s=document.querySelector('#sim-root select'), r=document.querySelector('#sim-root input[type=range]'); const w=()=>new Promise(f=>setTimeout(f,200)); s.value='Maa'; r.value=10; await w(); const a=window.simState.bars.slice(), G1=window.simState.G, st1=window.simState.stretch; r.value=30; await w(); const b=window.simState.bars.slice(), G2=window.simState.G, st2=window.simState.stretch; r.value=10; await w(); return b.every((x,i)=>Math.abs(x/a[i]-1)<0.01) && Math.abs(G2/G1-3)<0.01 && Math.abs(st2/st1-3)<0.01 ? 1 : 0 })()",
     "expected": 1,
     "tol": 0,
-    "note": "ten times the mass gives ten times the weight and the spring stretch (fixed scale), while the bar chart keeps its proportions because its scale follows the mass"
+    "note": "three times the mass gives three times the weight and the spring stretch (fixed scale), while the bar chart keeps its proportions because its scale follows the mass"
   },
   {
-    "expr": "(async () => { const s=document.querySelector('#sim-root select'), r=document.querySelector('#sim-root input[type=range]'); const w=()=>new Promise(f=>setTimeout(f,200)); s.value='Jupiter'; r.value=100; await w(); const b=window.simState.bars[3]; const st=window.simState.stretch; s.value='Maa'; r.value=10; await w(); return b>0 && b<=220.01 && st<=190.01 ? 1 : 0 })()",
+    "expr": "(async () => { const s=document.querySelector('#sim-root select'), r=document.querySelector('#sim-root input[type=range]'); const w=()=>new Promise(f=>setTimeout(f,200)); s.value='Jupiter'; r.value=30; await w(); const b=window.simState.bars[3]; const st=window.simState.stretch; s.value='Maa'; r.value=10; await w(); return b>0 && b<=220.01 && st<=190.01 ? 1 : 0 })()",
     "expected": 1,
     "tol": 0,
     "note": "full scale (100 kg on Jupiter) fits the chart: bar at most 220 px, stretch at most 190 px"
@@ -121,10 +121,10 @@
     "note": "weight arrow is proportional to G: arrow(10 kg, Maa) / arrow(10 kg, Kuu) = 9,81 / 1,62 = 6,06 within 5 %"
   },
   {
-    "expr": "(async () => { const s=document.querySelector('#sim-root select'), r=document.querySelector('#sim-root input[type=range]'); const w=()=>new Promise(f=>setTimeout(f,200)); s.value='Maa'; r.value=100; await w(); const e=window.simState.arrow; s.value='Kuu'; await w(); const k=window.simState.arrow; s.value='Jupiter'; await w(); const j=window.simState.arrow; const G=window.simState.G; s.value='Maa'; r.value=10; await w(); return k>3 && Math.abs(e/k-9.81/1.62)<0.05*(9.81/1.62) && Math.abs(j/G-e/981)<0.01*(e/981) && j<=120 ? 1 : 0 })()",
+    "expr": "(async () => { const s=document.querySelector('#sim-root select'), r=document.querySelector('#sim-root input[type=range]'); const w=()=>new Promise(f=>setTimeout(f,200)); s.value='Maa'; r.value=30; await w(); const e=window.simState.arrow; s.value='Kuu'; await w(); const k=window.simState.arrow; s.value='Jupiter'; await w(); const j=window.simState.arrow; const G=window.simState.G; s.value='Maa'; r.value=10; await w(); return k>3 && Math.abs(e/k-9.81/1.62)<0.05*(9.81/1.62) && Math.abs(j/G-e/294.3)<0.01*(e/294.3) && j<=120 ? 1 : 0 })()",
     "expected": 1,
     "tol": 0,
-    "note": "arrow is proportional to G above the 3 px floor (100 kg: Maa/Kuu = 6,06, arrow/G constant) and the longest arrow (100 kg on Jupiter) is at most 120 px so it fits the canvas"
+    "note": "arrow is proportional to G above the 3 px floor (30 kg: Maa/Kuu = 6,06, arrow/G constant) and the longest arrow (30 kg on Jupiter) is at most 120 px so it fits the canvas"
   },
   {
     "setup": "const s=document.querySelector('#sim-root select'), r=document.querySelector('#sim-root input[type=range]'); s.value='Maa'; r.value=10; s.dispatchEvent(new Event('change')); r.dispatchEvent(new Event('input'));",
@@ -141,25 +141,25 @@
     "note": "the Jupiter bar is always full height (220 px) whatever the mass"
   },
   {
-    "setup": "const r=document.querySelector('#sim-root input[type=range]'); r.value=40; r.dispatchEvent(new Event('input'));",
+    "setup": "const r=document.querySelector('#sim-root input[type=range]'); r.value=20; r.dispatchEvent(new Event('input'));",
     "expr": "new Promise(f => setTimeout(() => f(window.simState.bars[0] / window.simState.bars[2] - 1.62 / 9.81), 250))",
     "expected": 0,
     "tol": 1e-06,
     "note": "bar heights keep the ratio of the g values: Kuu / Maa = 1,62 / 9,81"
   },
   {
-    "setup": "const r=document.querySelector('#sim-root input[type=range]'); r.value=77; r.dispatchEvent(new Event('input'));",
+    "setup": "const r=document.querySelector('#sim-root input[type=range]'); r.value=27; r.dispatchEvent(new Event('input'));",
     "expr": "new Promise(f => setTimeout(() => f(Math.abs(window.simState.bars[2] - 220 * 9.81 / 24.8) < 0.01 ? 1 : 0), 250))",
     "expected": 1,
     "tol": 0,
-    "note": "the Maa bar is 9,81/24,8 of full height, independent of the mass (checked at 77 kg)"
+    "note": "the Maa bar is 9,81/24,8 of full height, independent of the mass (checked at 27 kg)"
   },
   {
-    "setup": "const s=document.querySelector('#sim-root select'), r=document.querySelector('#sim-root input[type=range]'); s.value='Jupiter'; r.value=100; s.dispatchEvent(new Event('change')); r.dispatchEvent(new Event('input'));",
+    "setup": "const s=document.querySelector('#sim-root select'), r=document.querySelector('#sim-root input[type=range]'); s.value='Jupiter'; r.value=30; s.dispatchEvent(new Event('change')); r.dispatchEvent(new Event('input'));",
     "expr": "new Promise(f => setTimeout(() => f(window.simState.arrow), 250))",
-    "expected": 110,
+    "expected": 109.12,
     "tol": 1e-06,
-    "note": "spec: the arrow is 110 px at full scale (100 kg on Jupiter, 2480 N)"
+    "note": "spec: the arrow is 110 px at 750 N; 744 N at 30 kg on Jupiter gives 109,12 px"
   },
   {
     "setup": "const r=document.querySelector('#sim-root input[type=range]'); r.value=2; r.dispatchEvent(new Event('input'));",
@@ -176,15 +176,15 @@
     "note": "Mars: body name, g and G in the readout (20 kg · 3,71 = 74,2 N)"
   },
   {
-    "setup": "const r=document.querySelector('#sim-root input[type=range]'); r.value=40; r.dispatchEvent(new Event('input'));",
+    "setup": "const r=document.querySelector('#sim-root input[type=range]'); r.value=20; r.dispatchEvent(new Event('input'));",
     "expr": "new Promise(f => setTimeout(() => f(window.simState.chartFull), 250))",
-    "expected": 992,
+    "expected": 496,
     "tol": 1e-06,
-    "note": "bar chart full scale follows the mass: 40 kg · 24,8 m/s²"
+    "note": "bar chart full scale follows the mass: 20 kg · 24,8 m/s²"
   },
   {
-    "setup": "const r=document.querySelector('#sim-root input[type=range]'); r.value=40; r.dispatchEvent(new Event('input'));",
-    "expr": "new Promise(f => setTimeout(() => f(simText('#sim-root .readout').includes('$0\\\\text{–}992\\\\,\\\\text{N}$') ? 1 : 0), 250))",
+    "setup": "const r=document.querySelector('#sim-root input[type=range]'); r.value=20; r.dispatchEvent(new Event('input'));",
+    "expr": "new Promise(f => setTimeout(() => f(simText('#sim-root .readout').includes('$0\\\\text{–}496\\\\,\\\\text{N}$') ? 1 : 0), 250))",
     "expected": 1,
     "tol": 0,
     "note": "the readout states the bar chart scale as DOM text"

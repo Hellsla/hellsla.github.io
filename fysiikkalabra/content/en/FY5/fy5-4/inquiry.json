@@ -189,14 +189,14 @@
       "question": {
         "type": "numeric",
         "fbd": "equations",
-        "prompt": "According to the table, the grip is enough at a speed of $15\\,\\text{m/s}$ but not at $20\\,\\text{m/s}$. Calculate the greatest tangential speed at which the car can still stay on this path on dry asphalt.",
-        "answer": 19.81,
+        "prompt": "On wet asphalt the coefficient of static friction is $0.50$. Calculate the greatest tangential speed at which the car can still stay on this path.",
+        "answer": 15.6,
         "unit": "m/s",
         "tolerance": 0.02,
         "hints": [
           "At the limit speed the friction needed is exactly equal to the maximum static friction. Which forces act on the car in the horizontal and the vertical direction?",
           "In the vertical direction $N = mg$. In the horizontal direction $\\mu_0 mg = m\\dfrac{v^2}{r}$.",
-          "The mass cancels: $v = \\sqrt{\\mu_0 g r}$, where $\\mu_0 = 0.80$ and $r = 50\\,\\text{m}$."
+          "The mass cancels: $v = \\sqrt{\\mu_0 g r}$, where $\\mu_0 = 0.50$ and $r = 50\\,\\text{m}$."
         ],
         "mistakes": [
           {
@@ -204,11 +204,11 @@
             "feedback": "You forgot the coefficient of static friction. The maximum static friction is $\\mu_0 mg$, not $mg$, so $v = \\sqrt{\\mu_0 g r}$."
           },
           {
-            "value": 392.4,
+            "value": 245.25,
             "feedback": "This is $v^2$. Take the square root as well: $v = \\sqrt{\\mu_0 g r}$."
           }
         ],
-        "solution": "**Given:** radius $r = 50\\,\\text{m}$, mass $m = 1500\\,\\text{kg}$, coefficient of static friction of dry asphalt $\\mu_0 = 0.80$ (model value); $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the greatest tangential speed $v$ in $\\text{m/s}$\n\n**Principle:** The car is in uniform circular motion, so by Newton's second law the net force is $m\\tfrac{v^2}{r}$ towards the centre. The only horizontal force is the static friction of the road, which can be at most $\\mu_0 N$. At the limit speed the friction is at its maximum.\n\n**Force diagram:** The car seen from behind as a rectangle, the centre of the bend on the right, $x$ towards the centre and $y$ up. The weight $\\overline{G}$ from the centre downwards, the support force $\\overline{N}$ from the bottom face upwards and equally long, and the maximum static friction $\\overline{F}_\\mu$ from the corner of the bottom face towards the centre. The acceleration separately towards the centre.\n```voimakuvio\npinta 0\nG 14715\nN 14715\nF_mu 11772 oikea\na oikea\nakselit 0\n```\n\n**Formula:** $y$: $N - mg = 0$ and $x$: $\\mu_0 N = m\\dfrac{v^2}{r}$, so $\\mu_0 mg = m\\dfrac{v^2}{r}$ and $v = \\sqrt{\\mu_0 g r}$\n\n**Conversions:** The quantities are in SI units, so no conversions are needed, and the mass cancels.\n\n**Substitution:** $v = \\sqrt{0.80\\cdot 9.81\\,\\text{m/s}^2\\cdot 50\\,\\text{m}} = \\sqrt{392.4\\,\\text{m}^2/\\text{s}^2} = 19.81\\,\\text{m/s}$\n\n**Answer:** $19.8\\,\\text{m/s}$ or about $71\\,\\text{km/h}$. The third figure is included because the limit is just below $20\\,\\text{m/s}$: the speed $20\\,\\text{m/s}$ in the table exceeds it.\n\n**Reasonableness:** The result agrees with the table: at a speed of $15\\,\\text{m/s}$ the grip is enough and at $20\\,\\text{m/s}$ it is not. Check: at a speed of $19.8\\,\\text{m/s}$ the friction needed is $1500\\,\\text{kg}\\cdot\\tfrac{(19.8\\,\\text{m/s})^2}{50\\,\\text{m}} \\approx 11.8\\,\\text{kN}$, the same as the maximum static friction."
+        "solution": "**Given:** radius $r = 50\\,\\text{m}$, mass $m = 1500\\,\\text{kg}$, coefficient of static friction of wet asphalt $\\mu_0 = 0.50$ (model value); $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the greatest tangential speed $v$ in $\\text{m/s}$\n\n**Principle:** The car is in uniform circular motion, so by Newton's second law the net force is $m\\tfrac{v^2}{r}$ towards the centre. The only horizontal force is the static friction of the road, which can be at most $\\mu_0 N$. At the limit speed the friction is at its maximum.\n\n**Force diagram:** The car seen from behind as a rectangle, the centre of the bend on the right, $x$ towards the centre and $y$ up. The weight $\\overline{G}$ from the centre downwards, the support force $\\overline{N}$ from the bottom face upwards and equally long, and the maximum static friction $\\overline{F}_\\mu$ from the corner of the bottom face towards the centre. The acceleration separately towards the centre.\n```voimakuvio\npinta 0\nG 14715\nN 14715\nF_mu 7357.5 oikea\na oikea\nakselit 0\n```\n\n**Formula:** $y$: $N - mg = 0$ and $x$: $\\mu_0 N = m\\dfrac{v^2}{r}$, so $\\mu_0 mg = m\\dfrac{v^2}{r}$ and $v = \\sqrt{\\mu_0 g r}$\n\n**Conversions:** The quantities are in SI units, so no conversions are needed, and the mass cancels.\n\n**Substitution:** $v = \\sqrt{0.50\\cdot 9.81\\,\\text{m/s}^2\\cdot 50\\,\\text{m}} = \\sqrt{245.25\\,\\text{m}^2/\\text{s}^2} = 15.66\\,\\text{m/s}$\n\n**Answer:** $15.6\\,\\text{m/s}$ or about $56\\,\\text{km/h}$. The greatest speed is an upper limit, so it is rounded down: $15.7\\,\\text{m/s}$ would already be too much.\n\n**Reasonableness:** A wet road gives less grip than a dry one, so the limit speed must be lower than on dry asphalt, where $15\\,\\text{m/s}$ still works but $20\\,\\text{m/s}$ does not. Check: at a speed of $15.6\\,\\text{m/s}$ the friction needed is $1500\\,\\text{kg}\\cdot\\tfrac{(15.6\\,\\text{m/s})^2}{50\\,\\text{m}} \\approx 7.3\\,\\text{kN}$, a little less than the maximum static friction $7.36\\,\\text{kN}$."
       }
     },
     {
