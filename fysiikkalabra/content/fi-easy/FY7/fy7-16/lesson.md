@@ -50,6 +50,13 @@ Eräässä vuonna 2020 tehdyssä laitevertailussa (Ravenscraft, OneZero, 2020) p
 
 Jos laturin ja puhelimen välissä on kolikko tai avain, siihen syntyy pyörrevirtoja ja se kuumenee. Siksi laturi tunnistaa vieraan metalliesineen ja keskeyttää latauksen.
 
+### Langattoman laturin jännite
+Vastaanotinkäämin yhden kierroksen läpi kulkeva vuo vaihtelee sinimuotoisesti. Vuon huippuarvo on $\Phi_0$ ja taajuus $f$. Silloin käämiin syntyy vaihtojännite, jonka huippuarvo saadaan samoin kuin generaattorissa (luku *Generaattori ja vaihtovirta*). Huippuarvo on jännitteen suurin arvo.
+```latex
+e_0 = N \cdot 2\pi f \cdot \Phi_0
+```
+missä $e_0$ on jännitteen huippuarvo ($\text{V}$), $N$ vastaanotinkäämin kierrosten lukumäärä, $f$ taajuus ($\text{Hz}$) ja $\Phi_0$ vuon huippuarvo yhden kierroksen läpi ($\text{Wb}$). Suuri taajuus tekee vuon muutoksesta nopean, joten jo pieni vuo riittää. Kun etäisyys kasvaa, $\Phi_0$ pienenee jyrkästi. Sen mukana myös $e_0$ pienenee.
+
 ### Induktioliesi: kattilan pohja toisiopuolena
 Induktiolieden lasilevyn alla on litteä kuparikela. Kelassa kulkee vaihtovirta, jonka taajuus on kymmeniä kilohertsejä. Kelan vaihtuva magneettikenttä kulkee lasin läpi kattilan pohjaan. Pohjan läpi kulkeva vuo muuttuu jatkuvasti, joten pohjaan indusoituu pyörrevirtoja. Lenzin lain mukaan ne kiertävät niin, että niiden oma kenttä vastustaa vuon muutosta.
 
@@ -162,13 +169,6 @@ Kuidun vaimennuskerroin on $0{,}18\,\text{dB/km}$ ja kuidun pituus on $50\,\text
 ---
 Vaimennus on $A = aL = 0{,}18\,\text{dB/km}\cdot 50\,\text{km} = 9{,}0\,\text{dB}$. Vaimennuksen määritelmästä $\lg (P_0 : P) = A : 10\,\text{dB} = 0{,}90$, joten $P_0 : P = 10^{0{,}90} \approx 7{,}9$. Tehosuhde on siis $P/P_0 \approx 0{,}13$ eli noin $13\,\%$.
 ```
-
-### Langattoman laturin jännite
-Vastaanotinkäämin yhden kierroksen läpi kulkeva vuo vaihtelee sinimuotoisesti. Vuon huippuarvo on $\Phi_0$ ja taajuus $f$. Silloin käämiin syntyy vaihtojännite, jonka huippuarvo saadaan samoin kuin generaattorissa (luku *Generaattori ja vaihtovirta*). Huippuarvo on jännitteen suurin arvo.
-```latex
-e_0 = N \cdot 2\pi f \cdot \Phi_0
-```
-missä $e_0$ on jännitteen huippuarvo ($\text{V}$), $N$ vastaanotinkäämin kierrosten lukumäärä, $f$ taajuus ($\text{Hz}$) ja $\Phi_0$ vuon huippuarvo yhden kierroksen läpi ($\text{Wb}$). Suuri taajuus tekee vuon muutoksesta nopean, joten jo pieni vuo riittää. Kun etäisyys kasvaa, $\Phi_0$ pienenee jyrkästi. Sen mukana myös $e_0$ pienenee.
 
 ## Esimerkki
 Kuituyhteyden pituus on $80\,\text{km}$, ja kuidun vaimennuskerroin on $0{,}20\,\text{dB/km}$. Lähetin syöttää kuituun valoa teholla $2{,}0\,\text{mW}$. Liitosten vaimennusta ei oteta huomioon. Kuinka suuri teho saapuu vastaanottimeen?

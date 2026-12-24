@@ -40,6 +40,13 @@ Vastaanottimen läpi kulkee yhä harvempi kenttäviiva, joten vuo pienenee. Pien
 ### Hukka langattomassa latauksessa
 Vastaanottimeen saadaan riittävä jännite, vaikka vain osa vuosta osuu siihen, mutta silloin lähetinkäämissä on kuljettava suurempi virta. Virta muuttaa käämien resistanssissa sähköenergiaa sisäenergiaksi teholla $P = RI^2$, joten laturi ja puhelin lämpenevät. Eräässä vuonna 2020 tehdyssä laitevertailussa (Ravenscraft, OneZero, 2020) puhelimen lataaminen tyhjästä täyteen otti pistorasiasta johdolla $14{,}26\,\text{Wh}$ ja kohdalleen asetetulla latausalustalla keskimäärin $21{,}01\,\text{Wh}$ eli noin $47\,\%$ enemmän energiaa. Kun käämit olivat vähän sivussa toisistaan, lataus vei $25{,}62\,\text{Wh}$. Ero riippuu kuitenkin laturista, puhelimesta, lataustavasta ja käämien kohdistuksesta, joten luvut eivät päde kaikkiin langattomiin latureihin. Jos laturin ja puhelimen välissä on kolikko tai avain, siihen syntyy pyörrevirtoja ja se kuumenee. Siksi laturi tunnistaa vieraan metalliesineen ja keskeyttää latauksen.
 
+### Langattoman laturin jännite
+Kun vastaanotinkäämin yhden kierroksen läpi kulkeva vuo vaihtelee sinimuotoisesti huippuarvon $\Phi_0$ ja taajuuden $f$ mukaan, käämiin syntyy vaihtojännite, jonka huippuarvo saadaan samoin kuin generaattorissa (luku *Generaattori ja vaihtovirta*):
+```latex
+e_0 = N \cdot 2\pi f \cdot \Phi_0
+```
+missä $e_0$ on jännitteen huippuarvo ($\text{V}$), $N$ vastaanotinkäämin kierrosten lukumäärä, $f$ taajuus ($\text{Hz}$) ja $\Phi_0$ vuon huippuarvo yhden kierroksen läpi ($\text{Wb}$). Suuri taajuus tekee vuon muutoksesta nopean, joten jo pieni vuo riittää. Etäisyyden kasvaessa $\Phi_0$ ja sen mukana $e_0$ pienenevät jyrkästi.
+
 ### Induktioliesi: kattilan pohja toisiopuolena
 Induktiolieden lasilevyn alla on litteä kuparikela, jossa kulkee vaihtovirta kymmenien kilohertsien taajuudella. Kelan vaihtuva magneettikenttä kulkee lasin läpi kattilan pohjaan. Pohjan läpi kulkeva vuo muuttuu jatkuvasti, joten pohjaan indusoituu pyörrevirtoja. Ne kiertävät Lenzin lain mukaan niin, että niiden oma kenttä vastustaa vuon muutosta. Pohjan resistanssissa pyörrevirtojen sähköenergia muuttuu pohjan sisäenergiaksi, ja kuuma pohja lämmittää ruoan. Induktiolieden toiminta muistuttaa siis muuntajaa, jossa kattilan metallipohja toimii toisiopuolena. Pohjaan ei kuitenkaan muodostu yhtä tavallisen käämin kierrosta, vaan muuttuva magneettikenttä synnyttää siihen monia pyörrevirtojen reittejä. Lasi ei johda sähköä, joten siihen ei synny virtoja. Lasi lämpenee vain kuuman kattilan vaikutuksesta.
 
@@ -134,13 +141,6 @@ Kuidun vaimennuskerroin on $0{,}18\,\text{dB/km}$ ja kuidun pituus on $50\,\text
 ---
 Vaimennus on $A = aL = 0{,}18\,\text{dB/km}\cdot 50\,\text{km} = 9{,}0\,\text{dB}$. Vaimennuksen määritelmästä $\lg (P_0 : P) = A : 10\,\text{dB} = 0{,}90$, joten $P_0 : P = 10^{0{,}90} \approx 7{,}9$. Tehosuhde on siis $P/P_0 \approx 0{,}13$, joten tehosta on jäljellä noin $13\,\%$.
 ```
-
-### Langattoman laturin jännite
-Kun vastaanotinkäämin yhden kierroksen läpi kulkeva vuo vaihtelee sinimuotoisesti huippuarvon $\Phi_0$ ja taajuuden $f$ mukaan, käämiin syntyy vaihtojännite, jonka huippuarvo saadaan samoin kuin generaattorissa (luku *Generaattori ja vaihtovirta*):
-```latex
-e_0 = N \cdot 2\pi f \cdot \Phi_0
-```
-missä $e_0$ on jännitteen huippuarvo ($\text{V}$), $N$ vastaanotinkäämin kierrosten lukumäärä, $f$ taajuus ($\text{Hz}$) ja $\Phi_0$ vuon huippuarvo yhden kierroksen läpi ($\text{Wb}$). Suuri taajuus tekee vuon muutoksesta nopean, joten jo pieni vuo riittää. Etäisyyden kasvaessa $\Phi_0$ ja sen mukana $e_0$ pienenevät jyrkästi.
 
 ## Esimerkki
 Kuituyhteyden pituus on $80\,\text{km}$, ja kuidun vaimennuskerroin on $0{,}20\,\text{dB/km}$. Lähetin syöttää kuituun valoa teholla $2{,}0\,\text{mW}$. Kuinka suuri teho saapuu vastaanottimeen? Liitosten vaimennusta ei oteta huomioon.

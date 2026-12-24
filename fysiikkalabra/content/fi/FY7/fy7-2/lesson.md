@@ -215,38 +215,38 @@ Syklotronissa hiukkanen kiertää kahden D-elektrodin sisällä magneettikentäs
 <svg data-fig="syklotroni" viewBox="0 0 600 620" role="img" aria-label="Periaatekuva ylhäältä, ei mittakaavassa. Kaksi puoliympyrän muotoista D-elektrodia, joiden välissä on rako. Magneettikenttä osoittaa paperista ulos. Positiivinen hiukkanen lähtee raon vasemmasta reunasta läheltä keskustaa ja kiertää myötäpäivään puoliympyrä kerrallaan: oikeassa D:ssä ylhäältä alas, vasemmassa alhaalta ylös. Jokaisella raon ylityksellä sähkökenttä kasvattaa sen vauhtia, joten puoliympyrän säde kasvaa. Raon sähkökentän suunta vaihtuu puolen kierroksen välein; kuvassa kenttä osoittaa oikealle." style="max-width:100%;font-size:24px">
   <path d="M320,104 A196,196 0 0 1 320,496 Z" fill="#eef0f2" stroke="#6c757d" stroke-width="3" stroke-linejoin="round"/>
   <path d="M280,104 A196,196 0 0 0 280,496 Z" fill="#eef0f2" stroke="#6c757d" stroke-width="3" stroke-linejoin="round"/>
-  <circle cx="140" cy="220" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <circle cx="140" cy="220" r="3" fill="#6b7480"/>
-  <circle cx="140" cy="340" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <circle cx="140" cy="340" r="3" fill="#6b7480"/>
-  <circle cx="220" cy="220" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <circle cx="220" cy="220" r="3" fill="#6b7480"/>
-  <circle cx="220" cy="340" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <circle cx="220" cy="340" r="3" fill="#6b7480"/>
-  <circle cx="220" cy="420" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <circle cx="220" cy="420" r="3" fill="#6b7480"/>
-  <circle cx="380" cy="220" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <circle cx="380" cy="220" r="3" fill="#6b7480"/>
-  <circle cx="380" cy="340" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <circle cx="380" cy="340" r="3" fill="#6b7480"/>
-  <circle cx="380" cy="420" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <circle cx="380" cy="420" r="3" fill="#6b7480"/>
-  <circle cx="460" cy="220" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <circle cx="460" cy="220" r="3" fill="#6b7480"/>
-  <circle cx="460" cy="340" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <circle cx="460" cy="340" r="3" fill="#6b7480"/>
+  <circle cx="140" cy="220" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="140" cy="220" r="3" fill="#2b8a3e"/>
+  <circle cx="140" cy="340" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="140" cy="340" r="3" fill="#2b8a3e"/>
+  <circle cx="220" cy="220" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="220" cy="220" r="3" fill="#2b8a3e"/>
+  <circle cx="220" cy="340" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="220" cy="340" r="3" fill="#2b8a3e"/>
+  <circle cx="220" cy="420" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="220" cy="420" r="3" fill="#2b8a3e"/>
+  <circle cx="380" cy="220" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="380" cy="220" r="3" fill="#2b8a3e"/>
+  <circle cx="380" cy="340" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="380" cy="340" r="3" fill="#2b8a3e"/>
+  <circle cx="380" cy="420" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="380" cy="420" r="3" fill="#2b8a3e"/>
+  <circle cx="460" cy="220" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="460" cy="220" r="3" fill="#2b8a3e"/>
+  <circle cx="460" cy="340" r="8" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="460" cy="340" r="3" fill="#2b8a3e"/>
   <line x1="282" y1="140" x2="306" y2="140" stroke="#7048e8" stroke-width="3.5" stroke-linecap="butt"/>
   <path d="M318,140 L305,146 L305,134 Z" fill="#7048e8" stroke-linejoin="round"/>
   <line x1="282" y1="460" x2="306" y2="460" stroke="#7048e8" stroke-width="3.5" stroke-linecap="butt"/>
   <path d="M318,460 L305,466 L305,454 Z" fill="#7048e8" stroke-linejoin="round"/>
-  <path d="M280,267 L320,267 A50.0,50.0 0 0 1 320,367 L280,367 A70.7,70.7 0 0 1 280,225.5 L320,225.5 A86.6,86.6 0 0 1 320,399 L280,399 A100.0,100.0 0 0 1 280,199 L320,199 A111.8,111.8 0 0 1 320,422.5 L280,422.5 A122.5,122.5 0 0 1 280,177.5 L320,177.5" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
-  <path d="M323,177.5 L301,186.5 L301,168.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <path d="M370,329 L360.5,305 L379.5,305 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <path d="M406.5,324.5 L397,300.5 L416,300.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <path d="M432,322.5 L422,298.5 L441.5,298.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <path d="M209.5,284.5 L219,308.5 L199.5,308.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <path d="M180,287 L189.5,311 L170.5,311 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <path d="M157.5,288 L167,312 L148,312 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M280,267 L320,267 A50.0,50.0 0 0 1 320,367 L280,367 A70.7,70.7 0 0 1 280,225.5 L320,225.5 A86.6,86.6 0 0 1 320,399 L280,399 A100.0,100.0 0 0 1 280,199 L320,199 A111.8,111.8 0 0 1 320,422.5 L280,422.5 A122.5,122.5 0 0 1 280,177.5 L320,177.5" fill="none" stroke="#1971c2" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M323,177.5 L301,186.5 L301,168.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <path d="M370,329 L360.5,305 L379.5,305 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <path d="M406.5,324.5 L397,300.5 L416,300.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <path d="M432,322.5 L422,298.5 L441.5,298.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <path d="M209.5,284.5 L219,308.5 L199.5,308.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <path d="M180,287 L189.5,311 L170.5,311 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <path d="M157.5,288 L167,312 L148,312 Z" fill="#1971c2" stroke-linejoin="round"/>
   <circle cx="280" cy="267" r="10" fill="#c92a2a" stroke="#1f2933" stroke-width="2"/>
   <line x1="275" y1="267" x2="285" y2="267" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
   <line x1="280" y1="262" x2="280" y2="272" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
@@ -260,9 +260,9 @@ Syklotronissa hiukkanen kiertää kahden D-elektrodin sisällä magneettikentäs
   <foreignObject x="157" y="15.5" width="286" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$\overline{E}\ \text{raossa vaihtaa suuntaa}$</div></foreignObject>
   <line x1="300" y1="46" x2="300" y2="132" stroke="#7048e8" stroke-width="1.5" stroke-linecap="butt"/>
   <foreignObject x="31.5" y="57.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{D-elektrodi}$</div></foreignObject>
-  <circle cx="470" cy="72" r="9" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <circle cx="470" cy="72" r="3.5" fill="#6b7480"/>
-  <foreignObject x="486" y="57.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\overline{B}\ \text{ulos}$</div></foreignObject>
+  <circle cx="470" cy="72" r="9" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
+  <circle cx="470" cy="72" r="3.5" fill="#2b8a3e"/>
+  <foreignObject x="486" y="57.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}\ \text{ulos}$</div></foreignObject>
   <foreignObject x="229" y="282.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$q > 0$</div></foreignObject>
 </svg>
 

@@ -48,9 +48,11 @@ E0 = 17.5; T4 = 25.0
 def sine():
     f = Fig("fy7-k4-sin", 450, "Kuvaaja: generaattorin käämin jännite $e$ voltteina ajan $t$ funktiona millisekunteina. "
             "Jännite on sinimuotoinen. Se alkaa nollasta, saavuttaa 17,5 V hetkellä 6,25 ms, on nolla hetkellä 12,5 ms, saavuttaa −17,5 V hetkellä 18,75 ms ja on taas nolla hetkellä 25 ms. Sama jatkuu 50 ms:iin.")
-    ax = Axes(f, (100, 400), (470, 40), x=(0, 55), y=(-20, 20), xticks=[5 * i for i in range(1, 12)], yticks=[-20, -15, -10, -5, 5, 10, 15, 20], xfmt=lambda v: fi(v) if v % 10 == 0 else "",
+    ax = Axes(f, (100, 400), (470, 40), x=(0, 55), y=(-20, 20), xticks=[5 * i for i in range(1, 12)], yticks=[-20 + 2.5 * i for i in range(17) if i != 8], xfmt=lambda v: fi(v) if v % 10 == 0 else "",
+              yfmt=lambda v: fi(v) if v % 5 == 0 else "",
               xlabel=r"t\ (\text{ms})", ylabel=r"e\ (\text{V})", x_at=0, origin_label=False, ticks_below=True)
     ax.curve(lambda t: E0 * math.sin(2 * math.pi * t / T4), 0, 50, INK, 3)
+    f.tex(ax.X(0) - 12, ax.Y(0), "0", "end")
     return f.svg()
 
 

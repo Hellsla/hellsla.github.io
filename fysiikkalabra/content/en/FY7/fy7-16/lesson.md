@@ -42,6 +42,13 @@ A sufficient voltage is obtained in the receiver even if only part of the flux r
 
 In one device comparison made in 2020 (Ravenscraft, OneZero, 2020), charging a phone from empty to full took $14.26\,\text{Wh}$ from the wall socket with a cable and on average $21.01\,\text{Wh}$ with a charging pad with the phone in place, that is about $47\,\%$ more energy. When the coils were slightly offset from each other, charging took $25.62\,\text{Wh}$. The difference depends on the charger, the phone, the charging method and the alignment of the coils, however, so the figures do not apply to all wireless chargers. If there is a coin or a key between the charger and the phone, eddy currents are produced in it and it gets hot. This is why the charger detects a foreign metal object and stops charging.
 
+### Voltage of a wireless charger
+When the flux through one turn of the receiver coil varies sinusoidally with the peak value $\Phi_0$ and the frequency $f$, an alternating voltage is produced in the coil, and its peak value is found in the same way as in a generator (chapter *The generator and alternating current*):
+```latex
+e_0 = N \cdot 2\pi f \cdot \Phi_0
+```
+where $e_0$ is the peak value of the voltage ($\text{V}$), $N$ the number of turns of the receiver coil, $f$ the frequency ($\text{Hz}$) and $\Phi_0$ the peak value of the flux through one turn ($\text{Wb}$). A high frequency makes the change of flux fast, so even a small flux is enough. As the distance grows, $\Phi_0$ and with it $e_0$ fall steeply.
+
 ### Induction hob: the base of the pan as the secondary
 Under the glass top of an induction hob there is a flat copper coil in which an alternating current flows at a frequency of tens of kilohertz. The changing magnetic field of the coil passes through the glass into the base of the pan. The flux through the base changes all the time, so eddy currents are induced in the base. According to Lenz's law they circulate so that their own field opposes the change of flux. In the resistance of the base the electrical energy of the eddy currents changes into internal energy of the base, and the hot base heats the food.
 
@@ -138,13 +145,6 @@ The attenuation coefficient of a fibre is $0.18\,\text{dB/km}$ and the fibre is 
 ---
 The attenuation is $A = aL = 0.18\,\text{dB/km}\cdot 50\,\text{km} = 9.0\,\text{dB}$. From the definition of attenuation, $\lg (P_0 : P) = A : 10\,\text{dB} = 0.90$, so $P_0 : P = 10^{0.90} \approx 7.9$. The power ratio is therefore $P/P_0 \approx 0.13$, so about $13\,\%$ of the power is left.
 ```
-
-### Voltage of a wireless charger
-When the flux through one turn of the receiver coil varies sinusoidally with the peak value $\Phi_0$ and the frequency $f$, an alternating voltage is produced in the coil, and its peak value is found in the same way as in a generator (chapter *The generator and alternating current*):
-```latex
-e_0 = N \cdot 2\pi f \cdot \Phi_0
-```
-where $e_0$ is the peak value of the voltage ($\text{V}$), $N$ the number of turns of the receiver coil, $f$ the frequency ($\text{Hz}$) and $\Phi_0$ the peak value of the flux through one turn ($\text{Wb}$). A high frequency makes the change of flux fast, so even a small flux is enough. As the distance grows, $\Phi_0$ and with it $e_0$ fall steeply.
 
 ## Worked example
 A fibre link is $80\,\text{km}$ long, and the attenuation coefficient of the fibre is $0.20\,\text{dB/km}$. The transmitter feeds light of power $2.0\,\text{mW}$ into the fibre. How large is the power that reaches the receiver? Ignore the attenuation of the splices.

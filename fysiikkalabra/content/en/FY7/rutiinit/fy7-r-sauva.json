@@ -20,7 +20,7 @@
   },
   "nopeus": {
    "tilanne": {
-    "kisko": "The voltage ${{e}}\\,\\text{V}$ is measured between the ends of a rod ${{l}}\\,\\text{cm}$ long sliding on rails. The magnetic flux density is ${{B}}\\,\\text{T}$, and the field is perpendicular to the rod and its motion."
+    "kisko": "A rod perpendicular to the rails slides along them. The rails are ${{l}}\\,\\text{cm}$ apart, and a voltage of ${{e}}\\,\\text{V}$ is measured between them. The magnetic flux density is ${{B}}\\,\\text{T}$, and the field is perpendicular to the rod and its motion."
    },
    "kysymys": "At what speed does the rod move?",
    "ratkaisu": [
