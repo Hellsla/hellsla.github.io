@@ -1778,3 +1778,7 @@ date	figure	hash
 2026-12-23	fy4-13/vaunut	6926ec85d703aa7b
 # Pysyvä hyväksyntä A2, docs/hyvaksynnat.md (opettaja 2026-11-28): fy7-8/grid, nimiö "20 kV" siirretty (check_layout)
 2026-12-23	fy7-8/grid	a123c0a1cac01938
+2026-12-24	fy14-fusion-reactions/barrier	7eacccf33b55a048
+2026-12-24	fy14-plasma/ionisation	ac7fe743cc9088de
+2026-12-24	fy14-confinement-concepts/icf	b0b3a4bff9d52ab9
+2026-12-24	fy14-confinement-concepts/pinch	35c274a1681fc6c8
