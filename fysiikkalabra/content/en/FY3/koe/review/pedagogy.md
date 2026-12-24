@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f2166b39aec228e3
+CONTENT-HASH: 9684ac59620437fa
 
 ## Blocking
 None.
 
 ## Polish
-- fy3-k2 c: the shared assumptions tick asks how and why the assumption affects the result, but the question asks only what is assumed; a student answering exactly the question may leave it unticked.
-- fy3-k4 d, third tick (and similar two-act ticks): the 250 kJ value and the consequence share one all-or-nothing point.
+- fy3-k2 c (carried over): assumptions tick asks more than the question.
+- fy3-k4 d (carried over): one tick holds two acts.
 
 ## Checked
-- Delta review of the tick change only (criteria turned into "rasti" self-assessment ticks, 1 point each).
-- Every tick in k2–k7 (k1 is multiple choice, no ticks), including the shared lang texts shown for key criteria: each can be decided from the student's own answer; none is missing or impossible.
-- Compared with fi tick by tick: same acts, points and values.
-- By script against origin/main: apart from criteria and "rasti", tasks.json is unchanged; each part's ticks sum to its points.
-- Not re-reviewed: task texts, solutions, figures, coverage. No captures or rendered page opened.
+- Delta review: only the sentences added to "Hyväksytään myös".
+- All seven sentences (fy3-k2, k5, k6, k7): each quoted tick opening exists in the named part, matches only one tick there, and the accepted alternative satisfies it.
+- No captures or other content re-reviewed.

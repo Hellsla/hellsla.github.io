@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3c44c6119ae13430
+CONTENT-HASH: eb46c0424e14ce89
 
 ## Blocking
 None.
 
 ## Polish
-- fy3-s1 b (carried over): start slopes 0,8–0,9 K/min are accepted but powers only 220–250 W (0,9 gives 251 W).
-- The shared units-and-rounding tick beside a numeric answer (e.g. fy3-s2 a, 117 °C) does not say whether a wrong value with a correct unit counts.
+- fy3-s2, first added sentence: the alternative r also enters part c, but only the d tick is named.
+- fy3-s1 b (carried over): slopes 0.8-0.9 K/min accepted, powers only 220-250 W.
+- Units tick (carried over): unclear whether a wrong value with a correct unit counts.
 
 ## Checked
-- Delta review of the tick change only (criteria turned into "rasti" self-assessment ticks, 1 point each).
-- Every tick in s1–s3, including the shared lang texts shown for key criteria: each can be decided from the student's own answer; none is missing or impossible.
-- Compared fi, en and fi-easy tick by tick: same acts, points and values.
-- By script against origin/main: apart from criteria and "rasti", tasks.json is unchanged; each part's ticks sum to its points.
-- Not re-reviewed: task texts, solutions, figures, coverage. No captures or rendered page opened.
+- Delta review: only the sentences added to "Hyväksytään myös".
+- Both sentences (fy3-s2): each quoted tick opening exists in the named part and matches only one tick there, so the student can find and use it.
+- No captures or other content re-reviewed.

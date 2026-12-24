@@ -136,8 +136,8 @@ Putken poikkipinta-ala $A$ on vakio, joten tilavuus $V = AL$ on verrannollinen p
 - Kohdassa d ajatellaan, että kulmakerroinkin muuttuu, tai virhettä pidetään satunnaisena.
 
 ### Hyväksytään myös
-- Nollapisteen lukeminen suoraan jatketun suoran ja vaaka-akselin leikkauskohdasta, kun suora on piirretty huolellisesti.
-- Kohdan b ja d tulos $\theta_0 = \theta_1 - \tfrac{L_1}{k}$ mistä tahansa suoran pisteestä $(\theta_1, L_1)$.
+- Nollapisteen lukeminen suoraan jatketun suoran ja vaaka-akselin leikkauskohdasta, kun suora on piirretty huolellisesti. Täyttää b-kohdan rastit *Luin suoralta kulmakertoimen …* ja *Käytin ehtoa, että absoluuttisessa nollapisteessä …*.
+- Kohdan b ja d tulos $\theta_0 = \theta_1 - \tfrac{L_1}{k}$ mistä tahansa suoran pisteestä $(\theta_1, L_1)$. Täyttää b-kohdan rastin *Käytin ehtoa, että absoluuttisessa nollapisteessä …*.
 
 ## fy3-k3
 
@@ -305,7 +305,7 @@ $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
 - Veden tiheytenä käytetään arvoa $1000\,\text{kg/m}^3$; tulos muuttuu vain noin $5\,\%$, mutta annettu tieto jää käyttämättä.
 
 ### Hyväksytään myös
-- Kohdassa b myös paisuntasaumojen tai -palkeiden kuvaus, kun selitys perustuu lämpölaajenemiseen.
+- Kohdassa b myös paisuntasaumojen tai -palkeiden kuvaus, kun selitys perustuu lämpölaajenemiseen. Täyttää b-kohdan rastin *Kirjoitin, että mutka joustaa …*.
 
 ## fy3-k6
 
@@ -433,8 +433,8 @@ $s = \dfrac{126\,300\,\text{J}}{0{,}400\,\text{kg}} \approx 316\,000\,\tfrac{\te
 - Kohdassa e virhelähteet luetellaan kertomatta, kumpaan suuntaan ne vaikuttavat.
 
 ### Hyväksytään myös
-- Kohdassa b nouseva suora pisteiden $8$–$13\,\text{min}$ tai $9$–$13\,\text{min}$ kautta.
-- Kohdissa b ja d sulamisaika $7$–$8\,\text{min}$; tulos on silloin noin $290$–$330\,\tfrac{\text{kJ}}{\text{kg}}$.
+- Kohdassa b nouseva suora pisteiden $8$–$13\,\text{min}$ tai $9$–$13\,\text{min}$ kautta. Täyttää b-kohdan rastin *Sovitin pelkän veden lämpenemisen pisteisiin …*.
+- Kohdissa b ja d sulamisaika $7$–$8\,\text{min}$; tulos on silloin noin $290$–$330\,\tfrac{\text{kJ}}{\text{kg}}$. Täyttää b-kohdan rastin *Luin suorien leikkauskohdasta …*.
 
 ## fy3-k7
 
@@ -504,5 +504,5 @@ $m_\text{öljy} = 4000\,\text{MJ} \cdot 74{,}1\,\tfrac{\text{g}}{\text{MJ}} \app
 - Kohdassa e lauhdevoimalaitoksen hyötysuhde unohdetaan, jolloin lämpöpumpun päästöt näyttävät liian pieniltä.
 
 ### Hyväksytään myös
-- Kohdassa a lämpötilaero kelvineinä tai celsiusasteina, kun se on oikein laskettu ($20\,\text{K}$).
-- Kohdassa d takaisinmaksuaika $70$–$90$ vuotta pyöristysten mukaan.
+- Kohdassa a lämpötilaero kelvineinä tai celsiusasteina, kun se on oikein laskettu ($20\,\text{K}$). Täyttää a-kohdan rastin *Sijoitin lukuarvot yksikköineen …*.
+- Kohdassa d takaisinmaksuaika $70$–$90$ vuotta pyöristysten mukaan. Täyttää d-kohdan rastin *Laskin takaisinmaksuajaksi …*.

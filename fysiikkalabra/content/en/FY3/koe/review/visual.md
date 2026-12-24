@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b79b6df05ac7f9dc
+CONTENT-HASH: 9684ac59620437fa
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] 3 a — the line ends in a lone "(" before "40.0 cm²" — write "square metres: 40.0 cm² = …".
-- [Minor] 7 a — "P" alone on the first row, comma close to the box edge — break before the second term.
-- [Minor] 4 a — full stop inside the formula box, "1 p" alone below it — end the sentence before the chain.
+- [Minor] third "Also accepted" list (melting time) — the ranges "7–8 min" and "290–330 kJ/kg" break at the dash at 390 px, "-330" starting a line — keep each range together in the shared math layout.
+- [Minor] last list, part a — the italic "I" is stranded at a line end ("tick I / substituted") — a no-break space after "I".
 
 ## Checked
-Delta review of the tick-box change (rasti) only; the rest of the page was not re-judged.
-- Own 390 px captures of every rubric in preview/en/FY3-koe.html (6 tasks, all parts).
-- No KaTeX errors, no rubric formula clipped or scrolling at 360 and 390 px; box text, grey model details and points are legible and clearly separated.
+Delta review: only the sentences appended to the "Also accepted" bullets; nothing else re-judged.
+- Own 390 px captures of 4 lists in preview/en/FY3-koe.html: en-koe-0…3.png (sheet-en.png).
+- Italics, formulas and wrapping render; no KaTeX errors, raw markup or horizontal overflow.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
