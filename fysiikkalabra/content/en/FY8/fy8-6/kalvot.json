@@ -117,7 +117,7 @@
     {"type": "pohdi", "id": "lopuksi", "title": "Why do LEDs of different colours light up at different voltages?",
      "left": [
        {"p": "Explain to your partner. Use the words **electron**, **energy gap** and **photon**.", "f": false},
-       {"p": "The energy gap of a blue LED is larger, so the energy $\\tfrac{hc}{\\lambda}$ of its photon is greater and the wavelength shorter."},
+       {"p": "The energy gap determines the photon energy ${hf = \\tfrac{hc}{\\lambda}}$ and so the colour of the light. For example, the energy gap of a blue LED is larger than that of a red one, so its photon has more energy and a shorter wavelength."},
        {"p": "That is why the electron must receive more energy: $eU_\\text{k} \\approx hf$."}
      ],
      "right": [{"img": "pics/fy8/rgb-led.webp", "alt": "An RGB LED with a red, a green and a blue chip inside its dome.", "f": false}],

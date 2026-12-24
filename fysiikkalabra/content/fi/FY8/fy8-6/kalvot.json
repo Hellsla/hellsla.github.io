@@ -117,7 +117,7 @@
     {"type": "pohdi", "id": "lopuksi", "title": "Miksi eriväriset LEDit syttyvät eri jännitteillä?",
      "left": [
        {"p": "Selitä parille. Käytä sanoja **elektroni**, **energia-aukko** ja **fotoni**.", "f": false},
-       {"p": "Sinisen LEDin energia-aukko on suurempi, joten sen fotonin energia $\\tfrac{hc}{\\lambda}$ on suurempi ja aallonpituus lyhyempi."},
+       {"p": "Energia-aukko määrää fotonin energian ${hf = \\tfrac{hc}{\\lambda}}$ ja siten valon värin. Esimerkiksi sinisen LEDin energia-aukko on suurempi kuin punaisen, joten sen fotonin energia on suurempi ja aallonpituus lyhyempi."},
        {"p": "Siksi elektronin on saatava enemmän energiaa: $eU_\\text{k} \\approx hf$."}
      ],
      "right": [{"img": "pics/fy8/rgb-led.webp", "alt": "RGB-LED, jonka kuvussa on punainen, vihreä ja sininen siru.", "f": false}],
