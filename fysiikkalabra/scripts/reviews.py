@@ -1425,7 +1425,7 @@ def approve_figures(lid, images_only=False):
     work queue 24: the hash covers the picture's bytes), so the other figures of the lesson stay as they were."""
     rows = teacher_figures()
     m = re.fullmatch(r"([a-z]+\d+)-(koe|sovella)", lid)               # a course's exam or Sovella set: lessons/<COURSE>/<koe|sovella>/figures.py (not in the figure catalog; ids fy4-koe/fy4-k1-fbd)
-    if m:
+    if m and not _item_figures(lid):                                  # the unit fy9-koe has the form of a course exam's id: a unit's own figures.py goes first
         f = ROOT / "lessons" / m.group(1).upper() / m.group(2) / "figures.py"
         if not f.is_file(): sys.exit(f"{lid}: no {f.relative_to(ROOT)}")
         mod = figcat.module(str(f.parent))
