@@ -3675,7 +3675,7 @@
     "review_meta": "{{pages}} sivua · A4 · {{size}}",
     "review_download": "Lataa FY9-teoriatiivistelmä (PDF)",
     "print_h": "How to print",
-    "print_2": "Print the A5 pages as a booklet, or two pages to a sheet, then fold and staple by hand. The figures are in colour: velocity, acceleration and force are told apart by colour."
+    "print_2": "Print as a booklet (A4 landscape, both sides, flip on the short edge), then fold and staple."
   },
   "korjaukset": {
     "title": "List of corrections",
