@@ -178,7 +178,7 @@ def _mo_heikeneminen(f):
     f.rect(22, 6, 20, 40, Q, G, 1.5, 2)
     iarr(f, 1, 26, 20, 26, O, 6, 9); iarr(f, 44, 26, 62, 26, O, 2)
     it(f, 10, 9, r"I_0", "middle", 12, 16); it(f, 54, 12, r"I", "middle", 12, 8)
-    iline(f, "M22,53 H42 M22,49 v8 M42,49 v8", G, 1.2); it(f, 52, 54, r"x", "middle", 12, 9)
+    iline(f, "M22,53 H42 M22,49 v8 M42,49 v8", G, 1.2); it(f, 52, 54, r"d", "middle", 12, 9)
 
 
 def kartta(cols=1):
@@ -196,7 +196,7 @@ def kartta(cols=1):
         (r"\text{ydinreaktion massaero}", r"\to\ \text{vapautuva energia}", r"E = \Delta m c^2", 120, _mo_massaero),
         (r"\text{säteilyn laji otetaan huomioon}", r"\to\ \text{ekvivalenttiannos}", r"H = w_\text{R} D", 110, _mo_annos),
         (r"\text{etäisyys lähteestä muuttuu}", r"\to\ \text{pistemäinen lähde}", r"\dot{H} \propto 1/r^2", 120, _mo_pistemainen),
-        (r"\text{säteily läpäisee aineen}", r"\to\ \text{heikeneminen}", r"I = I_0 e^{-\mu x}", 140, _mo_heikeneminen),
+        (r"\text{säteily läpäisee aineen}", r"\to\ \text{heikeneminen}", r"I = I_0 e^{-\mu d}", 140, _mo_heikeneminen),
     ]
     return K.rivit("fy9mo-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{mikä suure annetaan? sitten tunnusmerkki}", rows, cols, mid=True)
 
@@ -210,7 +210,7 @@ ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso e
                'Ydinreaktion massaero: vapautuva energia on massaero kertaa valonnopeuden neliö. Kuvassa massa m yksi muuttuu kahdeksi kevyemmäksi hiukkaseksi, massaero on delta m, ja energiaa E vapautuu. '
                'Säteilyn laji otetaan huomioon: ekvivalenttiannos on säteilyn painokerroin kertaa absorboitunut annos. Kuvassa on kolme erilaista säteilyä, alfa, beeta ja gamma. '
                'Etäisyys lähteestä muuttuu: pistemäisen lähteen annosnopeus on kääntäen verrannollinen etäisyyden neliöön. Kuvassa pistemäinen lähde lähettää säteilyä kaikkiin suuntiin ja etäisyydet r ja kaksi r on merkitty. '
-               'Säteily läpäisee aineen: heikennyslaki, intensiteetti on alkuintensiteetti kertaa e potenssiin miinus heikennyskerroin kertaa paksuus. Kuvassa leveä säteilykeila I nolla heikkenee ainekerroksen, paksuus x, läpi kapeammaksi keilaksi I.')
+               'Säteily läpäisee aineen: heikennyslaki, intensiteetti on alkuintensiteetti kertaa e potenssiin miinus vaimennuskerroin kertaa paksuus. Kuvassa leveä säteilykeila I nolla heikkenee ainekerroksen, paksuus d, läpi kapeammaksi keilaksi I.')
 
 
 def fotonit():

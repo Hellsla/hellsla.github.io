@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 24d65db32f8996ee
+CONTENT-HASH: 8d7693807a55cdd9
+
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei huomautettavaa.
 
 ## Polish
-None.
+- Ei huomautettavaa.
 
-## Checked (delta 2026-11-16)
-- Diff read in context: step 3 split, program strings in code style (`y = mx + b`, `m: 1.671 g/cm3`), the screenshot now named "alla oleva tulosruutu"; m = slope, b = intercept, 1.671 g/cm3 → $k = 1{,}671\,\text{g/cm}^3$ unchanged and correct. Step 6 reworded to "Keksityssä esimerkkiaineistossa … k = 4,05 s²/m, joten g ≈ 9,75 m/s²" (4π²/4,05 = 9,748); unit check unchanged. No meaning changed.
+## Checked
+- Yksi sana (yksikköineen). Kappaleen sääntö, kulmakertoimen yksikkö on pystyakselin yksikkö jaettuna vaaka-akselin yksiköllä, on oikein.

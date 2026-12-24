@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5451f62a4627b79c
+CONTENT-HASH: 553d021587d0ef4b
 
-Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
+Delta review 2026-12-24 (changes origin/main 291637f6db → efa7904ce5); other content not re-judged.
 
 ## Blocking
-- Ei estäviä.
+- None.
 
 ## Polish
-- Ei huomautettavaa.
+- None.
 
 ## Checked
-- Hyötysuhteen vihje: Q = cmΔT ja c = 4190 J/(kg·K) ovat nyt eri virkkeissä. 4190 · 0,500 · 80,0 J / (0,054 · 3,6 · 10⁶ J) = 86,2 %, kuten vastaus.
-- Muuttuneet kohdat vastaavat suomenkielistä lähdettä: samat luvut, tunnukset ja väitteet.
+- Shares recomputed: the pie counts 4, 9, 24, 25, 27, 22, 24, 25 (160 in all) round to 3, 6, 15, 16, 17, 14, 15, 16 %, which add up to 102 %. The new sentence and its reason are right and agree with the figure and its aria-label.
+- `figures.json`: only the Finnish keys changed, the English texts are the same.

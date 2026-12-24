@@ -374,7 +374,7 @@ In the exam, follow the energy first: where it comes from, where it goes and whe
 ### Temperature and internal energy
 
 ```latex
-T = \theta + 273.15
+T = \theta + 273.15\,\text{K}
 ```
 
 where $T$ is the temperature in kelvins ($\text{K}$) and $\theta$ in degrees Celsius (${}^\circ\text{C}$). A temperature difference is the same in kelvins and in degrees Celsius, but ratios of temperatures are calculated in kelvins. Internal energy is changed by heat and work:
