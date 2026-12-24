@@ -336,10 +336,52 @@ def opt_lead_const():
     return _lead("fy412-opt-lead-const", "Etumatka pysyy vakiona: vaakasuora viiva kohdassa 16 m koko ajan 0–8 s.", lambda t: 16)
 
 
-FIGURES = {"hero": hero, "tilanne": tilanne, "kohtaus": kohtaus, "kaava": kaava, "vt": vt, "esimerkki": esimerkki, "kaksi-karrya": kaksi_karrya, "ei-kohtaa": ei_kohtaa,
+def ohitus():
+    """fy4-12-L3-04: kuorma-auton suhteen 10 + 12 + 5,0 = 27 m; tiellä d = 147 + 120 = 267 m."""
+    a, v0, t_gap, Lk, Lh, vv = 1.5, 20.0, 10.0, 12.0, 5.0, 20.0
+    s_rel = t_gap + Lk + Lh
+    t = math.sqrt(2 * s_rel / a); sh = v0 * t + a * t * t / 2; sv = vv * t
+    assert (round(t, 6), round(sh, 6), round(sv, 6), round(sh + sv)) == (6, 147, 120, 267)
+    f = Fig("fy412-ohitus", 524, "Kaksi mittakaavapiirrosta ohituksesta. Ylemmässä autoja katsotaan kuorma-auton suhteen, jolloin "
+            "kuorma-auto pysyy paikallaan. Alussa henkilöauton etupää on 10 m kuorma-auton takapään takana; lopussa henkilöauton "
+            "takapää on kuorma-auton etupään kohdalla. Henkilöauton etupää on siirtynyt kuorma-auton suhteen 10 m + 12 m + 5,0 m "
+            "eli 27 m. Alempi piirros näyttää tien: henkilöauto ajaa 147 m oikealle ja vastaantuleva auto 120 m vasemmalle, ja ne "
+            "ovat ohituksen päättyessä juuri kohtaamassa, joten alkuetäisyys d on vähintään 267 m.")
+    X = lambda x: 40 + (x + 15) * 16.0            # kuorma-auton suhteen: takapää x = 0
+    def truck(y): f.rect(X(0), y - 34, X(Lk) - X(0), 34, SAND, INK, 2.5, 3)
+    def car(front, y, fill=COLD): f.rect(X(front - Lh), y - 22, Lh * 16.0, 22, fill, INK, 2.5, 7)
+    f.tex(14, 20, r"\text{kuorma-auton suhteen}", "start", MUTED)
+    f.tex(14, 52, r"\text{alku}", "start"); f.tex(14, 146, r"\text{loppu}", "start")
+    for y in (108, 202): f.line(30, y, 590, y, INK, 2.5); truck(y)
+    car(-t_gap, 108); car(-t_gap + s_rel, 202)
+    f.line(X(-t_gap), 86, X(-t_gap), 252, MUTED, 1.5, "6 5")
+    f.line(X(-t_gap + s_rel), 180, X(-t_gap + s_rel), 252, MUTED, 1.5, "6 5")
+    for x in (0, Lk): f.line(X(x), 202, X(x), 252, MUTED, 1.5, "6 5")
+    def dim(x1, x2, y, lab, col=INK):
+        f.line(x1, y, x2, y, col, 2)
+        for x in (x1, x2): f.line(x, y - 8, x, y + 8, col, 2)
+        f.tex((x1 + x2) / 2, y + 22, lab, "middle", col)
+    dim(X(-10), X(0), 238, r"10\,\text{m}"); dim(X(0), X(12), 238, r"12\,\text{m}"); dim(X(12), X(17), 238, r"5{,}0\,\text{m}")
+    dim(X(-10), X(17), 290, r"27\,\text{m}", COLD)
+    f.line(14, 336, 586, 336, RULE, 1.5, "6 6")
+    f.tex(14, 354, r"\text{tiellä}", "start", MUTED)
+    M = lambda s: 50 + s * 500 / 267.0
+    y = 428
+    f.line(30, y, 580, y, INK, 2.5)
+    f.arrow(M(0), y - 20, M(147), y - 20, COLD, 4, 16)
+    f.arrow(M(267), y - 20, M(147), y - 20, INK, 4, 16)
+    for s in (0, 147, 267): f.line(M(s), y - 32, M(s), y + 10, INK, 2.5)
+    f.tex((M(0) + M(147)) / 2, y - 41, r"\text{henkilöauto}\ 147\,\text{m}", "middle", COLD)
+    f.tex((M(147) + M(267)) / 2 + 10, y - 41, r"\text{vastaantuleva}\ 120\,\text{m}", "middle")
+    dim(M(0), M(267), 468, r"d_\text{min} = 267\,\text{m}")
+    return f.svg()
+
+
+FIGURES = {"ohitus": ohitus, "hero": hero, "tilanne": tilanne, "kohtaus": kohtaus, "kaava": kaava, "vt": vt, "esimerkki": esimerkki, "kaksi-karrya": kaksi_karrya, "ei-kohtaa": ei_kohtaa,
            "pick-oikea": pick_oikea, "pick-kohtaus": pick_kohtaus, "pick-alku": pick_alku, "pick-kaari": pick_kaari,
            "opt-lead-down": opt_lead_down, "opt-lead-peak": opt_lead_peak, "opt-lead-start": opt_lead_start, "opt-lead-const": opt_lead_const}
-REUSE = {"hero": "decorative", "tilanne": "safe", "kohtaus": "reveals: the meeting time and place of the uniform head-on example",
+REUSE = {
+    "ohitus": 'reveals: the distances of the solution of task fy4-12-L3-04 (27 m relative to the lorry, d = 267 m)',"hero": "decorative", "tilanne": "safe", "kohtaus": "reveals: the meeting time and place of the uniform head-on example",
          "kaava": "reveals: the passing time of the d = 0 example", "vt": "reveals: the passing time of the d = 0 example",
          "esimerkki": "reveals: the worked example's answer", "kaksi-karrya": "safe: two crossing lines without the crossing marked", "ei-kohtaa": "safe: two diverging lines, no crossing for t >= 0",
          "pick-oikea": "reveals: the right option of task fy4-12-L2-08 (car braking from 20 m/s at 2,0 m/s², moped at 12 m/s)",

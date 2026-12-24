@@ -218,7 +218,82 @@ t = \frac{-v_0 + \sqrt{v_0^2 + 2a\,\Delta x}}{a}
 **Järkevyys.** Nopeus kasvaa tasaisesti, joten keskinopeus on alku- ja loppunopeuden keskiarvo $$\begin{aligned} &(4{,}0\,\text{m/s} + 8{,}72\,\text{m/s}) : 2 \\ &\approx 6{,}36\,\text{m/s} \end{aligned}$$. Lasketaan matka: $6{,}36\,\text{m/s} \cdot 9{,}44\,\text{s} \approx 60\,\text{m}$. Se on mäen pituus. Loppunopeus $8{,}7\,\text{m/s} \approx 31\,\text{km/h}$ on alamäessä tavallinen pyöräilyvauhti.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että kiihtyvyys on nolla aina, kun nopeus on nolla. Ylös heitetty pallo on lakipisteessä hetken paikallaan. Sen nopeus muuttuu silti koko ajan. Juuri ennen lakipistettä pallo liikkuu ylöspäin, ja heti sen jälkeen alaspäin. Kun ilmanvastus on pieni, kiihtyvyys on koko lennon ajan $g = 9{,}81\,\text{m/s}^2$ alaspäin.
+Moni ajattelee, että kiihtyvyys on nolla aina, kun nopeus on nolla. Ylös heitetty pallo on lakipisteessä hetken paikallaan. Sen nopeus muuttuu silti koko ajan. Juuri ennen lakipistettä pallo liikkuu ylöspäin, ja heti sen jälkeen alaspäin. Kun ilmanvastus on pieni, kiihtyvyys on koko lennon ajan $g = 9{,}81\,\text{m/s}^2$ alaspäin, myös lakipisteessä. Kuvaajissa suunta ylös on positiivinen.
+
+<svg data-fig="heitto" viewBox="0 0 600 714" role="img" aria-label="Ylös heitetty pallo kolmella hetkellä ja sen kuvaajat. Ylhäällä pallo nousee, on lakipisteessä ja putoaa. Kun pallo nousee, nopeusnuoli osoittaa ylös. Lakipisteessä nopeus on nolla. Kun pallo putoaa, nuoli osoittaa alas. Se on yhtä pitkä kuin noustessa. Kiihtyvyysnuoli osoittaa kaikissa kolmessa alas ja on yhtä pitkä. Keskellä on (t, v)-kuvaaja. Siinä suora laskee arvosta 10 m/s arvoon −10 m/s. Se leikkaa aika-akselin lakipisteen hetkellä 1,02 s. Alhaalla on (t, a)-kuvaaja. Siinä suora on vaakasuora kohdassa −9,81 m/s² koko lennon ajan, myös lakipisteessä. Kuvaajissa suunta ylös on positiivinen." style="max-width:100%;font-size:24px">
+  <line x1="30" y1="248" x2="570" y2="248" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="110" cy="132" r="14" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="76" y1="158.5" x2="76" y2="117.5" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M76,105.5 L82,118.5 L70,118.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="37.5" y="117.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="144" y1="106" x2="144" y2="150" stroke="#e8590c" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M144,162 L138,149 L150,149 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="149.5" y="117.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="75" y="257.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{nousu}$</div></foreignObject>
+  <circle cx="300" cy="79" r="14" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="158" y="64.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$\overline{v} = \overline{0}$</div></foreignObject>
+  <line x1="334" y1="53" x2="334" y2="97" stroke="#e8590c" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M334,109 L328,96 L340,96 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="339.5" y="64.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="240" y="257.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{lakipiste}$</div></foreignObject>
+  <circle cx="490" cy="132" r="14" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="456" y1="105.5" x2="456" y2="146.5" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M456,158.5 L450,145.5 L462,145.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="417.5" y="117.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="524" y1="106" x2="524" y2="150" stroke="#e8590c" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M524,162 L518,149 L530,149 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="529.5" y="117.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="455" y="257.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{lasku}$</div></foreignObject>
+  <line x1="188" y1="456" x2="188" y2="366" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="279.5" y1="456" x2="279.5" y2="366" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="371.5" y1="456" x2="371.5" y2="366" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="463.5" y1="456" x2="463.5" y2="366" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="366" x2="500" y2="366" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="456" x2="96" y2="411" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="95" y1="411" x2="514" y2="411" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,411 L513,417 L513,405 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="412" x2="96" y2="352" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M96,340 L102,353 L90,353 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="188" y1="411" x2="188" y2="418" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="279.5" y1="411" x2="279.5" y2="418" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="371.5" y1="411" x2="371.5" y2="418" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="463.5" y1="411" x2="463.5" y2="418" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="89" y1="456" x2="96" y2="456" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="441.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-10$</div></foreignObject>
+  <line x1="89" y1="411" x2="96" y2="411" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="64" y="396.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <line x1="89" y1="366" x2="96" y2="366" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="51" y="351.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$10$</div></foreignObject>
+  <foreignObject x="532" y="396.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{s})$</div></foreignObject>
+  <foreignObject x="86" y="309.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$v\ (\text{m/s})$</div></foreignObject>
+  <polyline points="96,366 470.5,456" fill="none" stroke="#1971c2" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="173" cy="384.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="283" cy="411" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="393.5" cy="437.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <line x1="96" y1="658" x2="500" y2="658" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="95" y1="568" x2="514" y2="568" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,568 L513,574 L513,562 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="688" x2="96" y2="552" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M96,540 L102,553 L90,553 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="89" y1="658" x2="96" y2="658" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="64" y="553.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="39" y="643.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$-10$</div></foreignObject>
+  <foreignObject x="110" y="501.5" width="99" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$a\ (\text{m/s}^2)$</div></foreignObject>
+  <foreignObject x="532" y="553.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{s})$</div></foreignObject>
+  <line x1="188" y1="568" x2="188" y2="575" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="165.5" y="533.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0{,}5$</div></foreignObject>
+  <line x1="279.5" y1="568" x2="279.5" y2="575" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="257" y="533.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1{,}0$</div></foreignObject>
+  <line x1="371.5" y1="568" x2="371.5" y2="575" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="349" y="533.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1{,}5$</div></foreignObject>
+  <line x1="463.5" y1="568" x2="463.5" y2="575" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="441" y="533.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2{,}0$</div></foreignObject>
+  <line x1="96" y1="656.5" x2="470.5" y2="656.5" stroke="#e8590c" stroke-width="3.5" stroke-linecap="butt"/>
+  <circle cx="173" cy="656.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="283" cy="656.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="393.5" cy="656.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="200.5" y="672" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$a = -9{,}81\,\text{m/s}^2$</div></foreignObject>
+</svg>
 
 Toinen virhe on ajatella, että negatiivinen kiihtyvyys on aina hidastumista. Vauhti pienenee vain, kun kiihtyvyys ja nopeus ovat vastakkaissuuntaiset. Kolmas virhe on ajatella, että raskas kappale putoaa nopeammin kuin kevyt. Kun ilmanvastus on pieni, molemmat putoavat samalla kiihtyvyydellä.
 
