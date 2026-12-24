@@ -9,3 +9,5 @@ Hyväksynnät: B 383, B 389, B 398, B 435 kohta 6; katselmointien korjaukset val
 - `scripts/test_tsc_timeline.py` ajetaan käsin; sen lisääminen CI:hin on jaettu muutos.
 
 Katselmoinnit: `review-science.md`, `review-pedagogy.md`, `review-visual.md`. Kuvat: `shots/` (390 ja 1280 px).
+
+Tulos: tiede, pedagogiikka ja visuaalinen PASS toisella kierroksella (ensimmäinen kierros FAIL, korjaukset yllä). Tiedoksi jäänyt Polish: taulukon "Earth orbit" ei kata Webbiä.
