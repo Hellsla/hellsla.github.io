@@ -59,7 +59,7 @@
   },
   {
    "type": "kokeile",
-   "id": "sim",
+   "id": "sim", "start": {"Nuclei at the start": 1600},
    "title": "Which nuclei decay?",
    "poster": "kalvo/title",
    "notes": "Set nuclei at the start $1600$, half-life $20\\,\\text{s}$, series 1. Look at $N$ at $20$, $40$ and $60\\,\\text{s}$. Then return to the prediction."

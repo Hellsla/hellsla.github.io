@@ -124,7 +124,7 @@
   },
   {
    "type": "kokeile",
-   "id": "lamppu",
+   "id": "lamppu", "start": {"Component": "lamppu"},
    "title": "Test: filament lamp",
    "poster": "fy6-3/lamp-curve",
    "notes": "Choose Component: filament lamp. Mark points at the voltages 1.5 V and 3.0 V. The current grows from 0.182 A to 0.250 A and U : I from about 8 ohms to 12 ohms."
@@ -243,7 +243,7 @@
   },
   {
    "type": "kokeile",
-   "id": "lanka",
+   "id": "lanka", "start": {"Component": "lanka"},
    "title": "Try it: length and thickness of the wire",
    "poster": "fy6-3/wire",
    "notes": "Component: constantan wire, U = 1.5 V. Length 1.00 → 2.00 m (A = 0.20 mm²): R 2.50 → 5.00 ohms. Then A 0.20 → 0.40 mm²: R is halved."

@@ -180,10 +180,10 @@
   },
   {
    "type": "kokeile",
-   "id": "koe2",
+   "id": "koe2", "start": {"Mittarin kytkentä": "lamppu", "Valitsin": "V20"},
    "title": "Jännitemittari rinnalle ja sarjaan",
    "poster": "kalvo/across",
-   "notes": "Simulaatio alkaa virta-alueelta: vaihda valitsin ensin alueelle 20 V. Kolme paristoa, mallin arvot (30 Ω:n vastus sarjassa lampun kanssa). Lampun rinnalla {n:sim-UL:3} V: lamppu palaa, lukema on lampun jännite. Sarjassa {n:sim-V-series:3} V: lamppu ei pala, lukema on suunnilleen pariston jännite."
+   "notes": "Valitsin on valmiiksi alueella 20 V. Kolme paristoa, mallin arvot (30 Ω:n vastus sarjassa lampun kanssa). Lampun rinnalla {n:sim-UL:3} V: lamppu palaa, lukema on lampun jännite. Sarjassa {n:sim-V-series:3} V: lamppu ei pala, lukema on suunnilleen pariston jännite."
   },
   {
    "type": "muistiinpano",

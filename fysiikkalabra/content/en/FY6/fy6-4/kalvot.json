@@ -118,7 +118,7 @@
   },
   {
    "type": "kokeile",
-   "id": "sim-rinnan",
+   "id": "sim-rinnan", "start": {"Connection": "rinnan", "Resistor R2": 100},
    "title": "In parallel: does I₁ change when R₂ changes?",
    "poster": "kalvo/par-q",
    "notes": "Choose the connection in parallel and $R_2 = 100\\,\\Omega$. Then try $200\\,\\Omega$ and $50\\,\\Omega$. Follow $I_1$, $I$ and $R$. The next slide collects the model's values."

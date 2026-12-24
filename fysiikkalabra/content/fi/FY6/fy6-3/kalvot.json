@@ -42,7 +42,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Testataan seuraavalla kalvolla."},
 
-    {"type": "kokeile", "id": "lamppu", "title": "Testaa: hehkulamppu", "poster": "fy6-3/lamp-curve",
+    {"type": "kokeile", "id": "lamppu", "start": {"Komponentti": "lamppu"}, "title": "Testaa: hehkulamppu", "poster": "fy6-3/lamp-curve",
      "notes": "Valitse Komponentti: hehkulamppu. Merkitse pisteet jännitteillä 1,5 V ja 3,0 V. Virta kasvaa 0,182 A:sta 0,250 A:iin ja U : I noin 8 ohmista 12 ohmiin."},
 
     {"type": "muistiinpano", "id": "ohmi", "title": "Ohmin laki ja ominaiskäyrä", "cols": "c46",
@@ -83,7 +83,7 @@
      ],
      "notes": "Arvot huoneenlämmössä (20 °C). Konstantaanin resistiivisyys muuttuu lämpötilan mukana hyvin vähän, joten siitä tehdään tarkkoja vastuksia."},
 
-    {"type": "kokeile", "id": "lanka", "title": "Kokeile: langan pituus ja paksuus", "poster": "fy6-3/wire",
+    {"type": "kokeile", "id": "lanka", "start": {"Komponentti": "lanka"}, "title": "Kokeile: langan pituus ja paksuus", "poster": "fy6-3/wire",
      "notes": "Komponentti: konstantaanilanka, U = 1,5 V. Pituus 1,00 → 2,00 m (A = 0,20 mm²): R 2,50 → 5,00 ohmia. Sitten A 0,20 → 0,40 mm²: R puolittuu."},
 
     {"type": "esimerkki", "id": "esim", "title": "Vastus konstantaanilangasta", "cols": "c64",

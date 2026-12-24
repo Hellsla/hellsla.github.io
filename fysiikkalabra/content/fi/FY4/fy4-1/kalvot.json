@@ -68,7 +68,7 @@
      "right": [{"fig": "kalvo/graph-slope", "f": false}],
      "notes": "Valitse kulmakertoimen laskemiseen kaksi toisistaan kaukana olevaa pistettä suoralta."},
 
-    {"type": "kokeile", "id": "edestakaisin", "title": "Tapaus 4: mikä on kärryn E siirtymä ja matka?", "poster": "kalvo/cart-e",
+    {"type": "kokeile", "id": "edestakaisin", "start": {"Tapaus": 4}, "title": "Tapaus 4: mikä on kärryn E siirtymä ja matka?", "poster": "kalvo/cart-e",
      "notes": "Valitse tapaus 4. Kysy ennuste ennen käynnistämistä: millainen kuvaaja syntyy, kun kärry pysähtyy ja palaa?"},
 
     {"type": "pohdi", "id": "koira", "title": "Mitä koira teki? Lue kuvaajasta.", "cols": "c46",

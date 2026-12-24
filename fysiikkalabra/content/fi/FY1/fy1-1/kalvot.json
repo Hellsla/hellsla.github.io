@@ -14,7 +14,7 @@
 
     {"type": "pohdi", "id": "pysahdy", "title": "Mikä on suuruusluokka?", "left": [{"p": "Kappaleen pituus on $4{,}2\\cdot10^{5}\\,\\text{m}$. Mikä on sen suuruusluokka?", "f": false}, {"p": "Kerroin $4{,}2$ on yli noin $3$, joten suuruusluokka on seuraava kymmenpotenssi:", "f": "g1"}, {"math": "10^{6}\\,\\text{m}", "main": true, "f": "g1"}], "notes": "Kysy ensin vastaus jokaiselta, paljasta sitten.", "right": [{"fig": "kalvo/bigaxis", "f": false}], "cols": "c46"},
 
-    {"type": "kokeile", "id": "zoomaus", "title": "Zoomaa protonista maailmankaikkeuteen", "poster": "fy1-1/hero", "notes": "Siirry atomiin ja ytimeen, sitten Aurinkokuntaan ja Linnunrataan. Kysy joka kerta ennen zoomausta: montako kymmenpotenssia eroa?"},
+    {"type": "kokeile", "id": "zoomaus", "start": {"Siirry kohteeseen": "proton"}, "title": "Zoomaa protonista maailmankaikkeuteen", "poster": "fy1-1/hero", "notes": "Siirry atomiin ja ytimeen, sitten Aurinkokuntaan ja Linnunrataan. Kysy joka kerta ennen zoomausta: montako kymmenpotenssia eroa?"},
 
     {"type": "teoria", "id": "aine", "title": "Aine koostuu sisäkkäisistä rakenteista", "cols": "c46", "left": [{"p": "**Atomit** voivat liittyä **molekyyleiksi**.", "f": false}, {"p": "Atomissa on **ydin** ja sen ympärillä **elektroneja**."}, {"p": "Ytimessä on **protoneja** ja yleensä **neutroneja**."}, {"p": "Protoni ja neutroni koostuvat kolmesta **kvarkista**."}, {"p": "Kvarkit ja elektroni ovat **alkeishiukkasia**: niillä ei tiettävästi ole pienempiä osia. Koko on alle noin $10^{-18}\\,\\text{m}$."}], "right": [{"fig": "kalvo/matter", "f": false}], "notes": "Vesimolekyylissä on yksi happiatomi ja kaksi vetyatomia. Alkeishiukkasilla ei tiettävästi ole pienempiä osia."},
 

@@ -14,7 +14,7 @@
      ],
      "notes": "Everyone chooses and gives a reason to a partner before the reveal. Ask those who chose B: which body would push the stone?"},
 
-    {"type": "kokeile", "id": "laatikko", "box": "Try it", "title": "The hand lets go. What happens to the box?", "poster": "kalvo/box",
+    {"type": "kokeile", "id": "laatikko", "start": {"Initial speed v0": 3}, "box": "Try it", "title": "The hand lets go. What happens to the box?", "poster": "kalvo/box",
      "notes": "Ask for a prediction for each surface. With the initial velocity $3.0\\,\\text{m/s}$ the sliding distances are: carpet ${n:sim-s-matto:2}\\,\\text{m}$, wooden floor ${n:puu_s:2}\\,\\text{m}$, ice ${n:sim-s-jaa:2}\\,\\text{m}$. Frictionless surface: the speed does not change."},
 
     {"type": "muistiinpano", "id": "voima", "box": "Notes", "title": "Force is an interaction", "cols": "c46",

@@ -42,7 +42,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee. Testataan seuraavaksi simulaatiolla."},
 
-    {"type": "kokeile", "id": "sim", "title": "Mikä este pysäyttää minkin säteilyn?", "poster": "fy8-12/lapaisy",
+    {"type": "kokeile", "id": "sim", "start": {"Este": "alumiini", "Levyjä n": 5}, "title": "Mikä este pysäyttää minkin säteilyn?", "poster": "fy8-12/lapaisy",
      "notes": "Aseta Este: alumiini, Levyjä 5. Vaihda vain lähdettä ja paina Mittaa. Sitten Este: paperi, Levyjä 1. Tausta: valitse Ei lähdettä. Pudotusvalikon teksti voi katketa (pohjan tunnettu asia). Lukemat ovat mallin arvoja, eivät mittauksia. Alfalähteen $9$ pulssia alumiinin takana on taustan satunnaisvaihtelua (tausta keskimäärin $4$)."},
 
     {"type": "muistiinpano", "id": "lapaisy", "title": "Ionisaatio ja läpäisykyky", "cols": "c46",

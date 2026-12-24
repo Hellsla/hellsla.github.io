@@ -418,7 +418,7 @@
   },
   {
    "type": "kokeile",
-   "id": "teho",
+   "id": "teho", "start": {"Circuit": "kenno"},
    "title": "Choose the solar cell: find the greatest power",
    "poster": "fy6-14/teho",
    "notes": "Choose the solar cell, $G = 1000\\,\\text{W/m}^2$. Adjust the load: the greatest power is about $0.92\\,\\text{W}$ when $R ≈ 27\\,\\Omega$. Then halve the light."

@@ -14,7 +14,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Tarkista seuraavan kalvon simulaatiossa."},
 
-    {"type": "kokeile", "id": "kierros", "title": "Maan kenttä pois, $\\varphi = 90^\\circ$: kierrä kompassia", "poster": "fy7-1/bar-field",
+    {"type": "kokeile", "id": "kierros", "start": {"Suunta φ": 90, "Maan kenttä": 0}, "title": "Maan kenttä pois, $\\varphi = 90^\\circ$: kierrä kompassia", "poster": "fy7-1/bar-field",
      "notes": "Valitse Maan kenttä: pois ja Suunta φ = 90°. Vedä sitten kompassia magneetin ympäri. Näytä kompassiruudukko."},
 
     {"type": "muistiinpano", "id": "navat", "title": "Magneetin navat", "cols": "c37", "pen": true,

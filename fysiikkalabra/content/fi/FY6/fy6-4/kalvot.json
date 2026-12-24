@@ -118,7 +118,7 @@
   },
   {
    "type": "kokeile",
-   "id": "sim-rinnan",
+   "id": "sim-rinnan", "start": {"Kytkentä": "rinnan", "Vastus R2": 100},
    "title": "Kytke rinnan: muuttuuko I₁, kun R₂ muuttuu?",
    "poster": "kalvo/par-q",
    "notes": "Valitse kytkentä rinnan ja $R_2 = 100\\,\\Omega$. Kokeile sitten $200\\,\\Omega$ ja $50\\,\\Omega$. Seuraa $I_1$, $I$ ja $R$. Seuraava kalvo kokoaa mallin arvot."

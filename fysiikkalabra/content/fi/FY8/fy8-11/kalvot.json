@@ -45,7 +45,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Testataan simulaatiolla."},
 
-    {"type": "kokeile", "id": "reaktorisimu", "title": "Säätösauvat ja ketjureaktio", "poster": "kalvo/ketju",
+    {"type": "kokeile", "id": "reaktorisimu", "start": {"Säätösauvat sisällä s": 20}, "title": "Säätösauvat ja ketjureaktio", "poster": "kalvo/ketju",
      "notes": "Aseta arvonnaksi sarja 1 ja sauvat $20\\,\\%$ ($k = 1{,}04$): aja sukupolvet $0$–$30$ ($N_{30} = {n:koe2-N-30:4}$). Sitten sauvat $0\\,\\%$, $25\\,\\%$ ja $50\\,\\%$, sukupolvi $20$. Sukupolvessa $20$ mallin arvot ovat $39\\,387$ ($0\\,\\%$), $934$ ($25\\,\\%$) ja $7$ ($50\\,\\%$). Luvut ovat mallin arvoja: kuvassa näkyy enintään $160$ neutronia, viivästyneitä neutroneja ei ole, ja todellinen sukupolvi kestää noin kymmenestuhannesosasekunnin."},
 
     {"type": "muistiinpano", "id": "ketju", "title": "Ketjureaktio", "cols": "c46",

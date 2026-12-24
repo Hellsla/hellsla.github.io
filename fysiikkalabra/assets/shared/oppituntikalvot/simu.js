@@ -108,3 +108,51 @@
   new ResizeObserver(tall).observe(root);
   addEventListener('resize', tall);
 })();
+/* The slide's start state (kalvot.json "start", on the frame as data-start): {"label of the control": value}. The controls are
+   set the way a user sets them, once the simulation has built them; its reset button brings the same state back. A control
+   is named by the words of its label, never by its place, so the lesson's sim.js needs no change. */
+(function () {
+  'use strict';
+  var frame = window.frameElement, root = document.getElementById('sim-root'), given = frame && frame.getAttribute('data-start');
+  if (!given || !root) return;
+  var start = JSON.parse(given), names = Object.keys(start), tries = 0;
+  function words(el) {
+    var label = null, n;
+    for (n = el.parentElement; n && n !== root; n = n.parentElement) if (n.tagName === 'LABEL') label = n;
+    if (!label) return '';
+    var copy = label.cloneNode(true);
+    [].forEach.call(copy.querySelectorAll('.katex-mathml,select,option,small,button'), function (x) { x.parentNode.removeChild(x); });
+    return copy.textContent.replace(/\u200b/g, '').split('=')[0].replace(/\s+/g, ' ').trim().replace(/ -?\d+([,.]\d+)? ?%?$/, '');
+  }
+  function control(name) {
+    return [].filter.call(root.querySelectorAll('input,select'), function (el) { return words(el) === name; })[0];
+  }
+  function value(el) { return el.type === 'checkbox' ? String(el.checked) : el.value; }
+  function values() { return names.map(function (name) { var el = control(name); return el ? value(el) : null; }); }
+  function set() {
+    names.forEach(function (name) {                  /* in the given order: a select may change the sliders' ranges */
+      var el = control(name);
+      if (!el) return;
+      if (el.type === 'checkbox') el.checked = !!start[name]; else el.value = start[name];
+      el.dispatchEvent(new Event('input', { bubbles: true }));
+      el.dispatchEvent(new Event('change', { bubbles: true }));
+    });
+    /* a graph that draws every value leaves the default's point on the way here */
+    [].forEach.call(root.querySelectorAll('button'), function (b) { if (/^(Tyhjennä kuvaaja|Clear (the )?graph)$/.test(b.textContent.trim())) b.click(); });
+  }
+  (function ready() {
+    if (names.every(control)) { set(); return; }
+    if (tries++ < 200) setTimeout(ready, 50);
+  })();
+  /* A reset that put a set control back to the simulation's default: the slide's state again. One that only rewinds the
+     motion changes none of them, and what the teacher has chosen stays. */
+  var before = null;
+  function isReset(t) { var b = t && t.closest && t.closest('button'); return b && /^(Alusta|Reset)$/.test(b.textContent.trim()); }
+  root.addEventListener('click', function (e) { if (isReset(e.target)) before = values(); }, true);
+  root.addEventListener('click', function (e) {
+    if (!isReset(e.target) || !before) return;
+    var was = before;
+    before = null;
+    if (values().some(function (v, i) { return v !== was[i]; })) set();
+  });
+})();

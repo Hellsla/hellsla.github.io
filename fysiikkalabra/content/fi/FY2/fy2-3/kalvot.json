@@ -148,7 +148,7 @@
   },
   {
    "type": "kokeile",
-   "id": "mittarit",
+   "id": "mittarit", "start": {"Käyttöaika tB": 900},
    "title": "Kaksi laitetta, kaksi mittaria",
    "poster": "fy2-3/graph",
    "notes": "Vertaa: lamppu 10 W 900 min ja hiustenkuivain 1800 W 5 min. Kysy ennen näyttämistä, kumpi muuntaa enemmän energiaa."

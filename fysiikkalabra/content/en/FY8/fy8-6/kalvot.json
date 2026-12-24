@@ -24,10 +24,10 @@
      ],
      "notes": "Everyone chooses, gives a reason and writes down their prediction. Move to the experiments with Shift + right arrow; return to this after the experiments."},
 
-    {"type": "kokeile", "id": "koe1", "title": "The same voltage, six LEDs. Which ones light up?", "poster": "kalvo/six",
+    {"type": "kokeile", "id": "koe1", "start": {"Voltage U": 2.2}, "title": "The same voltage, six LEDs. Which ones light up?", "poster": "kalvo/six",
      "notes": "Set the voltage to $2.20\\,\\text{V}$ and change only the LED. Currents of the model: red ${n:koe1-R:3}\\,\\text{mA}$, orange ${n:koe1-O:3}\\,\\text{mA}$, yellow ${n:koe1-Y:3}\\,\\text{mA}$, green ${n:koe1-G:2}\\,\\text{mA}$, blue and violet practically zero."},
 
-    {"type": "kokeile", "id": "koe2", "title": "At what voltage does the current start to grow steeply?", "poster": "kalvo/circuit",
+    {"type": "kokeile", "id": "koe2", "start": {"Voltage U": 1.5}, "title": "At what voltage does the current start to grow steeply?", "poster": "kalvo/circuit",
      "notes": "Choose the red LED, clear the graph and set $1.50$; $1.70$; $1.80$; $1.90$; $2.00 \\ldots 2.40\\,\\text{V}$. The readouts are calculated by the model. Answer: the current grows steeply from about $1.9\\,\\text{V}$; the extension of the straight part gives a threshold voltage of $1.88\\,\\text{V}$."},
 
     {"type": "muistiinpano", "id": "led", "title": "LED, or light-emitting diode", "cols": "c46",
