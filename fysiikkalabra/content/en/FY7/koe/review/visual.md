@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 43001f8663455eb6
+CONTENT-HASH: cf6bc1958d6c8dde
 
 ## Blocking
-None. The polish changes render correctly: no KaTeX errors and no page overflow at 360 px; the `\dfrac` terms in k7 c are readable.
 
 ## Polish
-None.
 
 ## Checked
-- Delta against origin/main: diff of tasks.json and solutions.md (en); no figure changed.
-- preview/en/FY7-koe.html at 360 px, all details open: width and KaTeX errors.
-- Opened captures (fi): k7 c Sijoitus and k6 d model answer.
-- Values not recomputed (science role).
+- Re-stamp: intro restored to the original sentence (diff only).
+- Changed items only (en): intro, k1 e, f, j options and the k4 d criterion, read from tasks.json.
+- k4 graph from the figure render sheet c-koe-fy7-k4-sin.png: 2,5 V gridlines, labels every 5 V, origin 0, no overlap.
+- preview/FY7-koe shows the reviewed (old) version of a draft page, so no page capture of the new text was judged.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

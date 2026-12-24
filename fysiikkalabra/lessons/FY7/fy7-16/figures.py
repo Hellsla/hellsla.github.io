@@ -205,7 +205,7 @@ def charger_points():
     f.tex(450, 318, r"\text{laturi}", "middle", w=110, size=30)
     f.tex(8, 356, r"\text{lähetinkäämi}", "start", size=30)
     f.line(42, 342, 66, 270, MUTED, 1.5)
-    f.tex(306, 72, r"\text{vastaanotinkäämi}", "start", size=30)
+    f.tex(316, 62, r"\text{vastaanotinkäämi}", "start", size=30)
     f.line(330, 88, 366, 231, MUTED, 1.5)
     return f.svg()
 

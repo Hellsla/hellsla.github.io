@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 4248b6fb0248c9d5
+CONTENT-HASH: b9c6ad00576cb44c
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta only; diff judged in context, previous findings still hold.
-- Hash unchanged at start and end.
-- Feedback and solution wording follow the fi fixes; the per-side line count is now unambiguous.
-- No answer disclosed.
-- Language checked: en.
+Charger-points figure: larger labels, captured at 390 px in this language; no overlaps or clipping, leader lines point at the coils, the figure still gives no answer. Judged only the changes against origin/claude/yhteisjuna-9 (coordinator's brief), with their context; unchanged material was not re-reviewed.
+Second delta: the receiver-coil label move (figures.py, comparison sheet) is legible and clear of the leader line.

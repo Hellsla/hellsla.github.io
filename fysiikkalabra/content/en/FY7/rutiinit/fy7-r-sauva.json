@@ -37,6 +37,6 @@
  },
  "virheet": {
   "jannite-cm": "Convert the length of the rod to metres before substituting.",
-  "nopeus-cm": "Convert the length of the rod to metres before substituting."
+  "nopeus-cm": "Convert the distance between the rails to metres before substituting."
  }
 }

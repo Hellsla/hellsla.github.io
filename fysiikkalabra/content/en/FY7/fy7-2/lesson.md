@@ -263,7 +263,7 @@ In a cyclotron a particle circles inside two D-shaped electrodes in a magnetic f
   <circle cx="470" cy="72" r="9" fill="#ffffff" stroke="#2b8a3e" stroke-width="2"/>
   <circle cx="470" cy="72" r="3.5" fill="#2b8a3e"/>
   <foreignObject x="486" y="57.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}\ \text{out}$</div></foreignObject>
-  <foreignObject x="229" y="282.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$q > 0$</div></foreignObject>
+  <foreignObject x="287.5" y="296.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$q > 0$</div></foreignObject>
 </svg>
 
 The ring of the LHC accelerator at CERN, the European Organization for Nuclear Research, is $26.7\,\text{km}$ long. Its $1232$ superconducting bending magnets produce a field of up to about $8.3\,\text{T}$, and since 2022 the energy of the protons has been $6.8\,\text{TeV}$, or about $1.1 \cdot 10^{-6}\,\text{J}$ per proton (CERN 2017, *LHC the guide*; CERN 2022). The protons travel at almost the speed of light, so the formula $r = mv : (|q|B)$ no longer holds for them as it stands, but the principle is the same: the greater the energy, the stronger the field or the larger the ring that is needed.

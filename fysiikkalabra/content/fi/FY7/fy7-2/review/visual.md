@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3e795718a9687d09
+CONTENT-HASH: 5d86a7dc3181094d
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: inquiry choice feedback (speed stays; direction turns) at 390 px: wording fluent, value renders, fits.
-- Working-tree delta: "Yleinen virhekäsitys" sentence (now "increases the speed") and the inquiry feedback with sqrt 2: opened at 390 px, maths renders, nothing clipped.
-- preview/ predated the latter edit: rendered from a scratchpad copy of the built page with the two new strings substituted. Targeted captures only.
+- Delta only. Simulation after launch, fi, 390 and 1280 px: "lähtövauhdilla" readout and detector line render, wrap cleanly.
+- Recoloured cyclotron figure (390 px / before-after sheet): velocity path blue, B marks green, labels legible. New label position judged from c2-syklotroni-laturi.png: clear.
+- Own captures of preview/; other parts not reread.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

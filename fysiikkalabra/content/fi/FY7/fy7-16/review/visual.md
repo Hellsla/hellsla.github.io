@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ed69ab731eb533e7
+CONTENT-HASH: 8fca09a1db39b033
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json, koe-1 solution, Järkevyys (carried): NYT "vain yksi (keskilinjan kummallakin puolella)" -> UUSI "Kuvassa keskilinjan kummallakin puolella vastaanottimen läpi kulkee $3\,\text{mm}$:n päässä kuusi kenttäviivaa ja $20\,\text{mm}$:n päässä vain yksi".
 
 ## Checked
-- fi-16-sim-locked-390 (after Aseta alkutila, koe-1): share line gone, so the answer is not shown; flux, voltage and locked slider intact.
-- fi-16-sol: trimmed solution renders, no KaTeX errors.
+- Delta only: Ydinajatus subsection at 390 px (fi): heading follows the wireless-charging losses text, formula and symbol list render, order reads well.
+- Words unchanged per diff; rest of the chapter not reread.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 15f5f72a95023747
+CONTENT-HASH: 7922f7e1b15143f3
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- content/fi-easy/FY7/fy7-16/exercises/exercises.json:349 — "Liitokset vaimentavat myös." on epäselvä (carried over) — "Myös liitokset vaimentavat valoa. Paljonko vaimennusta jää itse kuidulle?"
+None.
 
 ## Checked
-- Delta only; diff judged in context, previous findings still hold.
-- Hash unchanged at start and end.
-- New feedback and solution wording is plain and correct; no answer disclosed.
-- Language checked: fi-easy.
+Charger-points figure: larger labels, captured at 390 px in this language; no overlaps or clipping, leader lines point at the coils, the figure still gives no answer. Judged only the changes against origin/claude/yhteisjuna-9 (coordinator's brief), with their context; unchanged material was not re-reviewed.
+Second delta: the receiver-coil label move (figures.py, comparison sheet) is legible and clear of the leader line.
