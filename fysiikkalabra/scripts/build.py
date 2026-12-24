@@ -28,7 +28,7 @@ stay in their lesson folders and keep their <id>-sim.js URLs.
 """
 import needs, fnmatch, hashlib, json, os, sys, re, shutil, pathlib, atexit, html as _h, markdown
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from reviews import status as review_status, published_exercises, WorkTree
-import esitykset, oppituntikalvot, virhe_saannot, rutiini_sivu, koetila, haku, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
+import esitykset, oppituntikalvot, virhe_saannot, rutiini_sivu, koetila, polku, haku, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
 from i18n import t as T
 
 ROOT = pathlib.Path(os.environ.get("FYSIIKKALABRA_ROOT") or pathlib.Path(__file__).resolve().parents[1])   # tests build a copy
@@ -1401,6 +1401,7 @@ def build_language(lang):
     built = {}   # course -> [meta, ...]
     cards = {}   # lesson id -> (opening illustration, Miksi question): the module page's chapter cards
     states = {}  # lesson id -> review state of every lesson seen, also the ones left out
+    path_pages = {}   # lesson id -> the chapter page before rebase(): the theme paths cut their cards out of it (scripts/polku.py)
     for folder in courses.lessons(lang=lang):
         meta = json.loads((folder / "meta.json").read_text())
         if only and meta["id"] != only: continue
@@ -1519,11 +1520,30 @@ def build_language(lang):
                 .replace("{{description}}", esc(description_of(meta, lesson_md))).replace("{{url}}", URL + name)
                 .replace("{{languages}}", languages_nav(name)))
         (out / name).write_text(rebase(html))
+        if meta["id"] in polku.lesson_ids(): path_pages[meta["id"]] = html
         built.setdefault(meta["course"], []).append(meta)
         cards[meta["id"]] = chapter_card(html)
         print("built", meta["id"], f"({meta['state']})")
 
     fbdspec.SYMBOLS = {}                                                           # the pages after the lessons: specs as written
+    # Theme paths (scripts/polku.py, work queue 88.6): cards of the chapter pages above and a transfer question; published when
+    # the path's own three reviews pass, linked from its course's page. A one-lesson preview builds none (its chapters are not built).
+    path_built = {}   # course -> [(page, texts)]
+    for p in polku.paths():
+        if only: break
+        state = polku.status(p["id"])["state"]
+        if state != "reviewed" and not build_all: continue
+        md = lambda t: nbsp_units(render_md(mathlayout.display_chains(t)))
+        body = polku.page_body(p, lang, T, md, lambda t: inquiry.inline(md, t), path_pages)
+        if not body: continue
+        t, pname, code = polku.texts(p["id"], lang), polku.page_name(p), p["course"]
+        html = (texts(tpl).replace("{{title}}", esc(t["title"])).replace("{{course}}", code).replace("{{notice}}", "" if state == "reviewed" else notice("draft"))
+                .replace("{{strings}}", strings_block(None)).replace("{{back_to_course}}", esc(T("site.back_to_course", course=code)))
+                .replace("{{toc}}", "").replace("{{main}}", body).replace("{{scripts}}", '<script src="inquiry.js"></script>')
+                .replace("{{description}}", esc(t["description"])).replace("{{url}}", URL + pname).replace("{{languages}}", languages_nav(pname)))
+        (out / pname).write_text(rebase(html))
+        path_built.setdefault(code, []).append((pname, t))
+        print("built", pname, f"({state})")
     # Sovella itsenäisesti: one page per course with module-end tasks (scripts/practice.py, teacher 2026-10-28), published
     # like a lesson only when both its reviews pass; a preview builds it with `build.py <COURSE>-sovella` or --all.
     practice_built = {}
@@ -1742,7 +1762,7 @@ def build_language(lang):
             body = local_courses.page_body(code, c, T, chapters, {f"{i}.html" for i in built_ids}, [(i, d) for i, d in inv_built.items() if code in d["courses"]],
                                            guides.course_section(T, published, lang) if code == "FY10" else "", cu, coach_parts(code, c, lang, unit_pub, T, rutiini_sivu.page_name(code) if code in rutiini_built else ""))
         prog = local_progress(code, c, lang)                 # Näytä edistyminen before the course's first section (FY9)
-        if "<!--fy9-progress-->" in body: body = body.replace("<!--fy9-progress-->", prog)   # FY9 (68.1): after the topics
+        if "<!--fy9-progress-->" in body: body = body.replace("<!--fy9-progress-->", polku.row_html(path_built.get(code)) + prog)   # FY9 (68.1): after the topics
         elif prog and "<h2" in body: body = body.replace("<h2", prog + "<h2", 1)
         for ph in c.get("photos", []):                  # the course's photos (local_courses.py), shared by every language like a lesson's
             (SITE / ph["src"]).parent.mkdir(parents=True, exist_ok=True); shutil.copy(ROOT / "assets" / ph["src"], SITE / ph["src"]); assets.append(ph["src"])

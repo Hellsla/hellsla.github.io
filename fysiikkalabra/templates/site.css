@@ -3299,3 +3299,12 @@ body.has-daybar{padding-bottom:4.5rem}
 .csi-theme h2::before{content:"";flex:none;width:22px;height:4px;border-radius:2px;background:var(--csi-teal)}
 .csi-theme .notice{border-color:var(--csi-teal);background:var(--accent-soft)}
 .bank-page .task-card>h2.bank-h{margin:0 0 .5rem;font:700 var(--fs-h3)/var(--lh-head) var(--sans)}   /* the bank cards are h2 under the page's h1 (76.5-G); they look as the h3 did */
+/* Theme paths (work queue 88.6, scripts/polku.py): the path's cards and the course page's box. */
+.polku .polku-cards{list-style:none;margin:0;padding:0}
+.polku .polku-h{margin:0 0 .2rem}
+.polku .polku-src{margin:0 0 .6rem}
+.polku-box{margin:1.2rem 0;padding:var(--card-pad);background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius)}
+.polku-box h2{margin:0 0 .3rem}
+.polku-box ul{list-style:none;margin:0;padding:0}
+.polku-box li>a{display:inline-flex;align-items:center;min-height:40px;font-weight:600}
+.polku-box p{margin:0}

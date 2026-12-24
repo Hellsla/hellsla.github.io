@@ -3,6 +3,7 @@
   python scripts/reviews.py hash <id> [--exercises] [--lang en]   the content hash (reviewers put it in their report)
   python scripts/reviews.py rutiini-hash|rutiini-status <COURSE> [<template>]   the fingerprint and the gate of the routine templates (46.3)
   python scripts/reviews.py pankki-hash|pankki-status [<unit id>...]   the fingerprint and the gate of the FY9 task banks (69.1, scripts/pankki.py)
+  python scripts/reviews.py polku-hash|polku-status [<path id>...]      the fingerprint and the gate of the theme paths (88.6, scripts/polku.py)
   python scripts/reviews.py status [<id>]              reviewed | legacy | draft of the lesson and its exercises; without an id every lesson of
                                                        every language (translations as `en/<id>`), or of --lang <lang> only (103.2)
   python scripts/reviews.py legacy <id>                write review/legacy.md: prototype content the teacher keeps visible
@@ -2606,6 +2607,10 @@ if __name__ == "__main__":
         import pankki as _pk
         for i in a[1:] or _pk.units_with_bank():
             print(_pk.content_hash(i) if a[0] == "pankki-hash" else f"{i}: {_pk.status(i)['state']} ({', '.join(f'{n}={v}' for n, v in _pk.status(i)['reports'].items())})")
+    elif a[0] in ("polku-hash", "polku-status"):        # the fingerprint and the gate of a theme path (work queue 88.6, scripts/polku.py)
+        import polku as _po
+        for i in a[1:] or [p["id"] for p in _po.paths()]:
+            print(_po.content_hash(i) if a[0] == "polku-hash" else f"{i}: {_po.status(i)['state']} ({', '.join(f'{n}={v}' for n, v in _po.status(i)['reports'].items())})")
     elif a[0] == "impact": impact(a[1] if len(a) > 1 else "origin/main")
     elif a[0] == "baseline": baseline_init() if a[1:2] == ["init"] else baseline_report()
     elif a[0] == "verify":
@@ -2622,6 +2627,8 @@ if __name__ == "__main__":
         for e in _rs.report_problems(): print("ERROR", e); bad += 1   # the routine templates' reports (46.3)
         import pankki as _pk
         for e in _pk.report_problems(): print("ERROR", e); bad += 1   # the FY9 task banks' reports (69.1)
+        import polku as _po
+        for e in _po.report_problems(): print("ERROR", e); bad += 1   # the theme paths' reports (88.6)
         for e in verify_baseline() + verify_teacher_text(): print("ERROR", e); bad += 1
         sys.exit(1 if bad else 0)
     else: sys.exit(__doc__)

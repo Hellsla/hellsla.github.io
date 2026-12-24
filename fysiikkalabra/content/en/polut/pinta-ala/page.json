@@ -1,0 +1,40 @@
+{
+  "title": "What does the area tell you?",
+  "eyebrow": "FY9 · Theme path",
+  "description": "Four graph tasks from four topics: what does the area tell you?",
+  "lead": "In four tasks you get the answer from the area between a graph and the horizontal axis. The topic changes each time. Before you calculate, read the quantity and the unit on both axes. Think about what the product of the units is and which quantity is measured in it. The tasks come from modules FY3, FY4 and FY6. If a topic is new to you, open the task's chapter first. At the end you use the same idea in a new situation.",
+  "heads": [
+    "Force and distance",
+    "Velocity and time",
+    "Power and time",
+    "Current and time"
+  ],
+  "row_heading": "Theme paths",
+  "row_text": "Four tasks, one idea: what does the area under a graph mean?",
+  "question_heading": "Transfer question: a water tank",
+  "question_intro": "Water is pumped into a tank, and after that water flows out. The graph shows the volume flow rate $q_V$ as a function of time $t$. A positive $q_V$ means that the amount of water in the tank increases. A negative $q_V$ means that it decreases.",
+  "questions": [
+    "a) Which quantity does the area between the graph and the $t$-axis describe? Justify your answer with the units on the axes.",
+    "b) How much does the amount of water in the tank change during $15\\,\\text{min}$? What does the part below the $t$-axis mean?",
+    "c) A student counts both areas as positive and gets $1.0 \\cdot 10^{2}\\,\\text{l}$. What does this number tell you, and why is it not the change in the amount of water?",
+    "d) Now think of another graph that shows the position $x$ (m) of a car as a function of time $t$ (s). Does the area mean anything here? Explain when an area has a meaning, using the four tasks."
+  ],
+  "model": [
+    "a) The area describes the change in the amount of water in the tank. The product of the units on the axes is $\\tfrac{\\text{l}}{\\text{min}} \\cdot \\text{min} = \\text{l}$.",
+    "b)",
+    "$\\Delta V_1 = q_{V1}\\Delta t_1 = 12\\,\\tfrac{\\text{l}}{\\text{min}} \\cdot 5.0\\,\\text{min} = 60\\,\\text{l}$",
+    "$\\Delta V_2 = q_{V2}\\Delta t_2 = -4.0\\,\\tfrac{\\text{l}}{\\text{min}} \\cdot 10\\,\\text{min} = -40\\,\\text{l}$",
+    "$\\Delta V = \\Delta V_1 + \\Delta V_2 = 60\\,\\text{l} - 40\\,\\text{l} = 20\\,\\text{l}$",
+    "At the end there is $20\\,\\text{l}$ more water than at the start. The part below the axis ($-40\\,\\text{l}$) is water that leaves the tank.",
+    "c) The number tells how much water moved into and out of the tank altogether. It is not the change, because the direction is lost: the water that flowed out is added as if it had come in. Distance and displacement differ in the same way.",
+    "d) Not here. The unit of the area would be $\\text{m}\\cdot\\text{s}$, and position does not tell how much another quantity changes per second. From this graph you read the slope, which is the velocity.",
+    "An area has a meaning when the quantity on the vertical axis tells how much another quantity changes or builds up per unit on the horizontal axis. Velocity tells how much the position changes in a second, power how much energy is transferred in a second, current how much charge passes in a second, and a force in the direction of motion how much work it does per metre ($\\text{N} = \\text{J/m}$). Then the area tells how much that other quantity changes or builds up altogether. The part below the horizontal axis counts as negative."
+  ],
+  "criteria": [
+    "a: the area is the change in the amount of water in the tank, justified by the product of the units, $\\tfrac{\\text{l}}{\\text{min}} \\cdot \\text{min} = \\text{l}$.",
+    "b: the change is $+20\\,\\text{l}$, and the part below the axis is water leaving the tank.",
+    "c: $1.0 \\cdot 10^{2}\\,\\text{l}$ is the total water moved in and out; in the change, the water that left is subtracted.",
+    "d: the area under the position graph is given no meaning, and the reason rests on how the quantities are related, not on the unit alone.",
+    "d: an area has a meaning when the quantity on the vertical axis tells how much another quantity changes per unit on the horizontal axis; at least one of the four tasks is used as an example."
+  ]
+}
