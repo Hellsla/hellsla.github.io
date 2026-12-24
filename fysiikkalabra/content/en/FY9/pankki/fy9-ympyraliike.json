@@ -742,7 +742,7 @@
     "**Reading the figure:** The centre of mass is in the middle of the rectangle. The sides of the right triangle are $\\dfrac{d}{2} = 0.200\\,\\text{m}$ and $\\dfrac{h}{2} = 0.900\\,\\text{m}$, and the angle $\\alpha$ is opposite the side $\\dfrac{d}{2}$.",
     "**Principle and solving symbolically:** At the limit of tipping the line of action of the weight passes through the edge $P$. Then $\\tan\\alpha = \\dfrac{d/2}{h/2} = \\dfrac{d}{h}$, so $\\alpha = \\arctan\\dfrac{d}{h}$.",
     "**Substitution:** $\\alpha = \\arctan\\dfrac{0.400\\,\\text{m}}{1.80\\,\\text{m}} = 12.5^\\circ$.",
-    "**Reasonableness:** The shelf is narrow and tall, so it can only be tilted a little. The angle is small, $\\alpha \\approx 13^\\circ$."
+    "**Reasonableness:** The shelf is narrow and tall, so it can only be tilted a little. The angle is small, $\\alpha \\approx 12.5^\\circ$."
    ]
   },
   {

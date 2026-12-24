@@ -30,7 +30,7 @@ The angle $\alpha$ of the thread from the vertical comes from the geometry, beca
 ### b)
 **Given:** from part a $F_\text{s} = 0.493\,\text{mN}$; $r = 8.0\,\text{cm}$; $k = 8.988 \cdot 10^{9}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{C}^2}$, $e = 1.602 \cdot 10^{-19}\,\text{C}$
 **Find:** the charge $q$ of each ball and the number $n$ of electrons moved
-**Principle:** The balls are small compared with the distance, so they can be treated as point charges, and Coulomb's law gives the force. The charges are equal, so the product of the charges is $q^2$. Charge consists of elementary charges, so the positive balls lack $n = \tfrac{q}{e}$ electrons (chapter *Electric charge and Coulomb's law*).
+**Principle:** The balls are treated as point charges, so Coulomb's law gives the force. The charges are equal, so the product of the charges is $q^2$. Charge consists of elementary charges, so the positive balls lack $n = \tfrac{q}{e}$ electrons (chapter *Electric charge and Coulomb's law*).
 **Formula:** $F_\text{s} = k\dfrac{q^2}{r^2}$, so $q = r\sqrt{\dfrac{F_\text{s}}{k}}$ and $n = \dfrac{q}{e}$
 **Conversions:** $r = 8.0\,\text{cm} = 8.0 \cdot 0.01\,\text{m} = 0.080\,\text{m}$ and $F_\text{s} = 0.493\,\text{mN} = 0.493 \cdot 0.001\,\text{N} = 4.93 \cdot 10^{-4}\,\text{N}$. Finally $1\,\text{nC} = 10^{-9}\,\text{C}$.
 **Substitution:** $$
@@ -74,7 +74,7 @@ $$ and $n = \dfrac{1.874 \cdot 10^{-8}\,\text{C}}{1.602 \cdot 10^{-19}\,\text{C}
 
 ### Hyväksytään myös
 - In part a the small-angle approximation $\tan\alpha \approx \sin\alpha = 0.100$, which gives $F_\text{s} \approx 0.491\,\text{mN}$.
-- In part d the exact solution without the small-angle approximation, $r \approx 6.35\,\text{cm}$.
+- In part d the exact solution without the small-angle approximation, $r \approx 6.35\,\text{cm}$, that is, $6.4\,\text{cm}$.
 
 ## fy9-sahkokentta-s2
 
@@ -156,7 +156,7 @@ The energy of this capacitor is small, but the shock of larger capacitors can be
 **Find:** the graph of the capacitance as a function of the distance between the plates and a justification of whether the capacitance is inversely proportional to the distance
 **Graph:** On the horizontal axis the distance between the plates $d\ (\text{mm})$ and on the vertical axis the capacitance $C\ (\text{pF})$. The points are not joined into a broken line.
 
-<svg data-fig="fy9-sahkokentta-s3-cd" viewBox="0 0 600 440" role="img" aria-label="Graph: the capacitance C of a capacitor in picofarads as a function of the plate separation d in millimetres. Seven black points at distances 1.0–6.0 mm, capacitances from 375 pF to 82 pF. A dashed curve passes through the points; it falls steeply at small distances and levels off at large ones, but does not approach zero: twice the distance does not halve the capacitance, so neither a straight line nor plain inverse proportionality fits the points." style="max-width:100%;font-size:30px">
+<svg data-fig="fy9-sahkokentta-s3-cd" viewBox="0 0 600 440" role="img" aria-label="Graph: the capacitance C of a capacitor in picofarads as a function of the plate separation d in millimetres. Seven black points at distances 1.0–6.0 mm, capacitances from 375 pF to 82 pF. A dashed curve passes through the points; it falls steeply at small distances and levels off at large ones; twice the distance does not halve the capacitance, so neither a straight line nor plain inverse proportionality fits the points." style="max-width:100%;font-size:30px">
   <line x1="162.5" y1="380" x2="162.5" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="214.5" y1="380" x2="214.5" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="267" y1="380" x2="267" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -210,9 +210,9 @@ The energy of this capacitor is small, but the shock of larger capacitors can be
   <foreignObject x="267" y="164.5" width="133" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#6b7480">$\text{not a line}$</div></foreignObject>
 </svg>
 
-**Model answer:** The points lie on a downward-curving curve that levels off as the distance increases. If the capacitance were inversely proportional to the distance, twice the distance would halve it.
+**Model answer:** The points lie on a falling curve that levels off as the distance increases. If the capacitance were inversely proportional to the distance, twice the distance would halve it.
 
-In the data, however, $1.0\,\text{mm} \to 2.0\,\text{mm}$ gives $375\,\text{pF} \to 199\,\text{pF}$, a ratio of $0.53$, and $3.0\,\text{mm} \to 6.0\,\text{mm}$ gives $140\,\text{pF} \to 82\,\text{pF}$, a ratio of $0.59$. The ratio is always over one half and grows as the distance increases. The curve therefore approaches not zero but a value of about $20\,\text{pF}$.
+In the data, however, $1.0\,\text{mm} \to 2.0\,\text{mm}$ gives $375\,\text{pF} \to 199\,\text{pF}$, a ratio of $0.53$, and $3.0\,\text{mm} \to 6.0\,\text{mm}$ gives $140\,\text{pF} \to 82\,\text{pF}$, a ratio of $0.59$. The ratio is always over one half and grows as the distance increases. The product $C \cdot d$ grows from $375\,\text{pF}\cdot\text{mm}$ to $492\,\text{pF}\cdot\text{mm}$, so it is not constant.
 
 Plain inverse proportionality does not fit the data. The capacitance seems to include a constant part that does not depend on the distance between the plates.
 
@@ -306,7 +306,7 @@ On the horizontal axis $\tfrac{1}{d}\ (\tfrac{1}{\text{mm}})$ and on the vertica
 **Formula:** $k = \dfrac{\Delta C}{\Delta(1/d)}$ and $k = \varepsilon_0 A$, so $\varepsilon_0 = \dfrac{k}{A}$
 **Conversions:** $A = 0.200\,\text{m} \cdot 0.200\,\text{m} = 0.0400\,\text{m}^2$. The unit of the slope is $\text{pF} \cdot \text{mm} = 10^{-12}\,\text{F} \cdot 10^{-3}\,\text{m} = 10^{-15}\,\text{F}\cdot\text{m}$.
 **Substitution:** $k = \dfrac{341\,\text{pF} - 164\,\text{pF}}{0.90\,\tfrac{1}{\text{mm}} - 0.40\,\tfrac{1}{\text{mm}}} = \dfrac{177\,\text{pF}}{0.50\,\tfrac{1}{\text{mm}}} = 354.0\,\text{pF}\cdot\text{mm} = 3.540 \cdot 10^{-13}\,\text{F}\cdot\text{m}$ and $\varepsilon_0 = \dfrac{3.540 \cdot 10^{-13}\,\text{F}\cdot\text{m}}{0.0400\,\text{m}^2} = 8.85 \cdot 10^{-12}\,\text{F/m}$
-**Answer:** $k \approx 354\,\text{pF}\cdot\text{mm}$ and $\varepsilon_0 \approx (8.9 \pm 0.3) \cdot 10^{-12}\,\text{F/m}$. The calculator gives the intermediate result $8.85 \cdot 10^{-12}\,\text{F/m}$, but the result is given to two significant figures, because the thickness of the spacers alone is uncertain by a few per cent. The result agrees with the table value $8.854 \cdot 10^{-12}\,\text{F/m}$.
+**Answer:** $k \approx 354\,\text{pF}\cdot\text{mm}$ and $\varepsilon_0 \approx 8.9 \cdot 10^{-12}\,\text{F/m}$. The calculator gives the intermediate result $8.85 \cdot 10^{-12}\,\text{F/m}$, but the result is given to two significant figures, because the thickness of the spacers alone is uncertain by a few per cent. The result agrees with the table value $8.854 \cdot 10^{-12}\,\text{F/m}$.
 **Reasonableness:** The unit is correct: $\tfrac{\text{F}\cdot\text{m}}{\text{m}^2} = \tfrac{\text{F}}{\text{m}}$. The intermediate result differs from the table value by only about $0.05\,\%$, which is much less than the uncertainty of the measurement. Such good agreement is partly chance.
 
 ### d)
@@ -367,11 +367,11 @@ The bird is indeed at almost the same potential as the conductor, about $12\,\te
 The conclusion of the claim is right, but the justification is wrong: the bird would be safe even if its feet conducted electricity well. The bird is in danger if it touches another conductor or an earthed part of the pole with its wing at the same time.
 
 ### b)
-**Find:** why the angler can get a shock without touching the conductor, and the longest air gap across which breakdown is certain
+**Find:** why the angler can get a shock without touching the conductor, and the air gap that breakdown can cross in the uniform field model, and whether the result is a safe distance
 **Principle:** Air is an insulator only when the electric field is smaller than the dielectric strength of air. In a uniform field an air gap $d$ withstands the voltage $E_\text{max} d$ (chapters *The capacitor and its energy* and *Electrical safety at home and at work*).
 **Model answer:** Carbon fibre conducts electricity. When the angler stands on the ground, the tip of the rod is almost at earth potential, so the whole voltage between the conductor and earth, about $12\,\text{kV}$, is across the air gap between the tip and the conductor.
 
-The nominal voltage of the line, $20\,\text{kV}$, is between two phase conductors, and one conductor is at a voltage of $\tfrac{20\,\text{kV}}{\sqrt{3}} \approx 12\,\text{kV}$ relative to earth. With the uniform field model the longest gap across which breakdown is certain is $d = \tfrac{U}{E_\text{max}} = \tfrac{12 \cdot 10^{3}\,\text{V}}{3 \cdot 10^{6}\,\text{V/m}} \approx 4\,\text{mm}$.
+The nominal voltage of the line, $20\,\text{kV}$, is between two phase conductors, and one conductor is at a voltage of $\tfrac{20\,\text{kV}}{\sqrt{3}} \approx 12\,\text{kV}$ relative to earth. With the uniform field model and the effective value of the voltage, the length of the gap is $d = \tfrac{U}{E_\text{max}} = \tfrac{12 \cdot 10^{3}\,\text{V}}{3 \cdot 10^{6}\,\text{V/m}} \approx 4\,\text{mm}$.
 
 The estimate is a lower limit for the safety distance, not a safe distance: near a thin conductor and the tip of the rod the field is much stronger than $\tfrac{U}{d}$, and humid air, dirt and the fishing line weaken the insulation, so an arc can strike across a clearly longer gap too.
 
@@ -380,7 +380,7 @@ After the breakdown the air conducts, and the current flows through the arc, the
 That is why you do not fish or fly a kite under power lines, and you do not approach the conductors with any object.
 
 ### c)
-**Find:** why you must not go close to a conductor that has fallen to the ground, how to leave the area, and why a cow is in greater danger than a person
+**Find:** why you must not go close to a conductor that has fallen to the ground, how to leave the area, and why a cow is in greater danger than a person, and where to report the damage
 **Principle:** A current conducted into the ground spreads into the soil, and the potential of the ground decreases as the distance from the point of contact increases. The voltage between two points is the difference of their potentials (chapter *Electrical safety at home and at work*).
 **Model answer:** When the conductor touches the ground, the current flows through the soil. The potential of the ground is highest at the point of contact, almost the voltage of the conductor, and decreases further away. There is therefore a voltage between two points, and it is largest near the point of contact, where the potential changes most steeply.
 
@@ -394,8 +394,11 @@ The distance between the front and hind legs of a cow is over a metre, so the vo
 - The safety of the bird is explained by the bird not being earthed, without mentioning that there is no voltage between its feet.
 - A high potential as such is interpreted as dangerous, although the danger comes only from a potential difference.
 - In part b the voltage of the air gap is taken as the $20\,\text{kV}$ between the phase conductors, although between the tip of the rod and the conductor there is the about $12\,\text{kV}$ between the conductor and earth.
-- The $4\,\text{mm}$ of part b is presented as a safe distance, although it is only the gap across which breakdown is certain in the uniform field model.
+- The $4\,\text{mm}$ of part b is presented as a safe distance, although it is only the estimate of the uniform field model, and an arc can strike across a longer gap too.
 - In part c the advice is to run away with long steps, which increases the step voltage.
+
+### Hyväksytään myös
+- In part b the peak value of the voltage $\sqrt{2} \cdot 12\,\text{kV} \approx 17\,\text{kV}$, which gives $d \approx 6\,\text{mm}$.
 
 ## fy9-sahkokentta-s5
 
@@ -421,13 +424,13 @@ $$
 **Principle:** A conclusion is reliable only if the power has been measured correctly, the power of the light is known and the uncertainty of the result has been estimated (chapters *Semiconductors, the diode, the LED and the solar cell* and *Your own experimental investigation: planning, carrying out and reporting*).
 **Model answer:** The most important mistake of the report is systematic.
 
-With no load the current is zero and in a short circuit the voltage is zero, so the power of the panel is zero in both. The product $U_\text{oc}I_\text{sc} = 1.28\,\text{W}$ is larger than any power the panel really gives. The student's own table shows $0.99\,\text{W}$ as the largest power, so the efficiency is about $16\,\%$ and not $21\,\%$.
+With no load the current is zero and in a short circuit the voltage is zero, so the power of the panel is zero in both. The product $U_\text{oc}I_\text{sc} = 1.28\,\text{W}$ is larger than any power the panel really gives. The student's own table shows $0.99\,\text{W}$ as the largest power, so with the light intensity assumed in the report the efficiency is about $16\,\%$ and not $21\,\%$.
 
 The second shortcoming is that the light intensity was not measured. The value $1000\,\text{W/m}^2$ is only an assumption, and the real value depends on the height of the sun, the angle of the panel relative to the rays of the sun and thin clouds; in May in Finland it can be clearly smaller. The report also lacks information on the orientation and the temperature of the panel.
 
 Thirdly, the report has no uncertainty: $21.35\,\%$ gives four figures, although the area is given to two figures and the light intensity is an estimate.
 
-The conclusion that the panel is better than the manufacturer states is wrong: the correctly calculated efficiency, about $16\,\%$, agrees with the manufacturer's value $15\,\%$ within the precision of the measurements.
+The conclusion is not sufficiently justified: with the light intensity assumed in the report, the correctly calculated efficiency is about $16\,\%$, close to the manufacturer's value $15\,\%$. Because the light intensity was not measured, the measurement does not show that the panel is better than stated.
 
 ### c)
 **Find:** an improved experiment that gives the efficiency reliably
@@ -494,7 +497,7 @@ $$
 
 ### c)
 **Given:** from part b $F = 0.08754\,\text{N}$ and $\tfrac{\Delta m}{\Delta t} = 2.177 \cdot 10^{-6}\,\text{kg/s}$; the mass of the satellite $M = 650\,\text{kg}$; the time $30$ days
-**Find:** the change $\Delta v$ in the speed of the satellite and the xenon used, $m_\text{Xe}$
+**Find:** the change of speed $\Delta v$ that the thrust alone would give the satellite, and the xenon used, $m_\text{Xe}$
 **Principle:** The thrust is constant, so by Newton's second law the acceleration of the satellite is constant, and the change in speed is the acceleration times the time. The thrust is assumed to be along the orbit, and only the change in speed it causes is considered. The mass of the satellite stays almost constant if little xenon is used; this is checked at the end (chapters *Newton's second law* and *Momentum and impulse*).
 **Formula:** $a = \dfrac{F}{M}$, $\Delta v = a\,\Delta t$ and $m_\text{Xe} = \dfrac{\Delta m}{\Delta t} \cdot \Delta t$
 **Conversions:** $$
@@ -517,7 +520,7 @@ m_\text{Xe} &= 2.177 \cdot 10^{-6}\,\text{kg/s} \\
 \end{aligned}
 $$
 **Answer:** $\Delta v \approx 349\,\text{m/s}$ and $m_\text{Xe} \approx 5.64\,\text{kg}$, three significant figures, as in the thrust.
-**Reasonableness:** Less than $1\,\%$ of the mass of the satellite is used as xenon, so the constant-mass assumption is good. By the impulse principle a chemical engine with an exhaust speed of about $3\,\text{km/s}$ would need about $\tfrac{650\,\text{kg} \cdot 349\,\text{m/s}}{3000\,\text{m/s}} \approx 76\,\text{kg}$ of fuel for the same change in speed, over ten times as much.
+**Reasonableness:** Less than $1\,\%$ of the mass of the satellite is used as xenon, so the constant-mass assumption is good. By the impulse principle a chemical engine with an exhaust speed of about $3\,\text{km/s}$ would need about $\tfrac{650\,\text{kg} \cdot 349\,\text{m/s}}{3000\,\text{m/s}} \approx 76\,\text{kg}$ of fuel for the same change in speed, over ten times as much. In reality the orbit rises gradually, and the orbital speed of the satellite decreases because of gravity.
 
 ### d)
 **Find:** whether the solar panels are enough, why the thrust is small despite the large power, and why an ion thruster is used anyway
@@ -645,7 +648,7 @@ $$
 **Reasonableness:** The voltage between the plates is still $0\,\text{V} - (-250\,\text{V}) = 250\,\text{V}$. What matters physically is the potential difference, not the value of the potential.
 
 ### Yleisiä virheitä
-- In part a the field is calculated by dividing $250\,\text{V}$ by $5.0$ without converting the unit, which gives $50\,\text{V/cm}$, and the unit is not changed to $\text{V/m}$.
+- In part a the field is calculated by dividing $250\,\text{V}$ by $5.0$ without converting the unit, and the answer is written as $50\,\text{V/m}$. The correct value is $50\,\text{V/cm} = 5.0\,\text{kV/m}$.
 - In part b the charge $e$ is used instead of $2e$, which gives half the correct acceleration, or gravity is included although it is negligible.
 - In part c a single potential value, such as $200\,\text{V}$, is substituted instead of the potential difference $\Delta V$.
 - In part d it is thought that moving the zero level changes the field or the speed, or the sign of the potential is forgotten.
@@ -715,7 +718,7 @@ $$
 
 ### d)
 **Given:** the characteristic curve of the LED; the currents $5\,\text{mA}$ and $20\,\text{mA}$
-**Find:** the resistance $R_\text{D} = U_\text{D}/I$ of the LED at both currents and a conclusion about Ohm's law
+**Find:** the resistance $R_\text{D} = U_\text{D}/I$ of the LED at both currents and a conclusion about Ohm's law, and why the LED needs a series resistor
 **Principle:** Resistance is the ratio of voltage to current, $R = U/I$ (chapter *Resistance and Ohm's law*). Ohm's law holds, that is the resistance is constant, only if the voltage and the current are directly proportional, that is the $(U, I)$ graph is a straight line through the origin.
 **Reading the graph:** The voltage is read from the curve at both currents: at $5\,\text{mA}$ and at $20\,\text{mA}$, $U_\text{D} \approx 2.2\,\text{V}$.
 **Formula:** $R_\text{D} = \dfrac{U_\text{D}}{I}$

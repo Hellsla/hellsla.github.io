@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7e9e8921cca3ec6c
+CONTENT-HASH: 1296acb8471b3e11
 
-Delta review (23.12.2026) of the added accepted answer in s1 c, the s7 c detail, the slope-uncertainty icon of the recognition chart (error bars, two lines) and its description; the rest not re-judged.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- [Minor] kalvot.json (opettajan koostekalvo) — NYT "**Kulmakerroin** suoralta, yksiköineen." UUSI "**Kulmakerroin** suoralta, yksikköineen."
 
 ## Checked
-- 360 px captures, theory card and summary (recognition chart at reading size: error bars and both extreme lines clear, k1/k2 labels free), tasks s1 and s7 with model answers opened.
+- Yksikköineen-kohdat renderöity 390 px (tavoite, kysymys, vihjeet, ratkaisut, pisteytys); ”yksikköineen” on oikea muoto. Ei KaTeX-virheitä eikä vaakaylivuotoa 390 ja 1280 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

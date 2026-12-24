@@ -1009,7 +1009,7 @@
    "kysymys": "Kuvassa on potkulaudan nopeus ajan funktiona. Laske laudan kulkema matka kuvan koko aikavälillä.",
    "answer": 22.5,
    "unit": "m",
-   "tolerance": 0.02,
+   "tolerance": 0.025,
    "mistakes": [
     {
      "value": 35,

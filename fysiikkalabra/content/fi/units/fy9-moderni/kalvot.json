@@ -127,7 +127,7 @@
      "p": "$w_\\text{R}$: alfa $20$, beeta ja gamma $1$."
     },
     {
-     "math": "I = I_0 e^{-\\mu x}"
+     "math": "I = I_0 e^{-\\mu d}"
     }, {"p": "Vaimenemislaki koskee gamma- ja röntgensäteilyä."},
     {
      "p": "Säteilyltä suojaudutaan **ajalla**, **etäisyydellä** ja **suojalla**."

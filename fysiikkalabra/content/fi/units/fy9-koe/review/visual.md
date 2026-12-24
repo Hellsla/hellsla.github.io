@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: b379df92e5b62ea3
+CONTENT-HASH: 58d275ec42dfad11
 
-Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 
@@ -12,11 +12,8 @@ Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältö
 - [Minor] kuva steps (teoria-390-04) — harmaat selitteet ovat puhelimella pieniä (noin 11 px) — suurempi koko tai muste-väri.
 
 ## Checked
-- full review; kuvat-390-1, kuvat-1280-1 (kaikki viisi kuvaa ja kaaviota)
-- teoria-390-01–07, 10, 12, 14, 17, 20, 22, 24, 26, 29, 31
-- tehtavat-390-01, 02, 04, 05, 08, 11, 12; contact-1, 6, 9
-- Ei avattu: muut teoria- ja tehtavat-koosteet, muut contact-arkit, 1280 px:n kaappaukset täysikokoisina.
-- Delta 2026-12-23: s4 b:n vihje 2 diffistä ja renderöitynä 390 px: ”ja” ei enää jää pois; muuta ei muuttunut.
+- Kuva steps 390 ja 1280 px: levennetyt selitteet ”suureet yksikköineen” ja ”luvut yksikköineen” mahtuvat kortteihin, oikea reuna linjassa muiden kanssa.
+- Ympyräkaavion osuudet 3+6+15+16+17+14+15+16 = 102, sama kuin uusi lause; yksikköineen-kohdat renderöity 390 px (teksti, pisteytysohje); ei KaTeX-virheitä eikä vaakaylivuotoa 390 ja 1280 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

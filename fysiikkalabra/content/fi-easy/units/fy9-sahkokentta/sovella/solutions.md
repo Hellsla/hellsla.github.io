@@ -30,7 +30,7 @@ Langan kulma $\alpha$ pystysuorasta saadaan geometriasta. Pallo on nimittäin pu
 ### b)
 **Annettu:** a-kohdasta $F_\text{s} = 0{,}493\,\text{mN}$; $r = 8{,}0\,\text{cm}$; $k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{C}^2}$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$
 **Kysytty:** kummankin pallon varaus $q$ ja siirtyneiden elektronien määrä $n$
-**Periaate:** Pallot ovat pieniä verrattuna etäisyyteen. Siksi niitä voi käsitellä pistevarauksina, ja Coulombin laki antaa voiman. Varaukset ovat yhtä suuret, joten varausten tulo on $q^2$. Varaus koostuu alkeisvarauksista. Siksi positiivisilta palloilta puuttuu $n = \tfrac{q}{e}$ elektronia (luku *Sähkövaraus ja Coulombin laki*).
+**Periaate:** Palloja käsitellään pistevarauksina. Siksi Coulombin laki antaa voiman. Varaukset ovat yhtä suuret, joten varausten tulo on $q^2$. Varaus koostuu alkeisvarauksista. Siksi positiivisilta palloilta puuttuu $n = \tfrac{q}{e}$ elektronia (luku *Sähkövaraus ja Coulombin laki*).
 **Kaava:** $F_\text{s} = k\dfrac{q^2}{r^2}$, joten $q = r\sqrt{\dfrac{F_\text{s}}{k}}$ ja $n = \dfrac{q}{e}$
 **Muunnokset:** $r = 8{,}0\,\text{cm} = 8{,}0 \cdot 0{,}01\,\text{m} = 0{,}080\,\text{m}$ ja $F_\text{s} = 0{,}493\,\text{mN} = 0{,}493 \cdot 0{,}001\,\text{N} = 4{,}93 \cdot 10^{-4}\,\text{N}$. Lopuksi $1\,\text{nC} = 10^{-9}\,\text{C}$.
 **Sijoitus:** $$
@@ -74,7 +74,7 @@ $$ ja $n = \dfrac{1{,}874 \cdot 10^{-8}\,\text{C}}{1{,}602 \cdot 10^{-19}\,\text
 
 ### Hyväksytään myös
 - a-kohdassa pienen kulman likiarvo $\tan\alpha \approx \sin\alpha = 0{,}100$, jolloin $F_\text{s} \approx 0{,}491\,\text{mN}$.
-- d-kohdassa tarkka ratkaisu ilman pienen kulman likiarvoa, $r \approx 6{,}35\,\text{cm}$.
+- d-kohdassa tarkka ratkaisu ilman pienen kulman likiarvoa, $r \approx 6{,}35\,\text{cm}$ eli $6{,}4\,\text{cm}$.
 
 ## fy9-sahkokentta-s2
 
@@ -156,7 +156,7 @@ Tämän kondensaattorin energia on pieni. Suurempien kondensaattorien isku voi k
 **Kysytty:** kapasitanssin kuvaaja levyjen etäisyyden funktiona ja perustelu sille, onko kapasitanssi kääntäen verrannollinen etäisyyteen
 **Kuvaaja:** Vaaka-akselilla on levyjen etäisyys $d\ (\text{mm})$, ja pystyakselilla on kapasitanssi $C\ (\text{pF})$. Pisteitä ei yhdistetä murtoviivaksi.
 
-<svg data-fig="fy9-sahkokentta-s3-cd" viewBox="0 0 600 440" role="img" aria-label="Kuvaaja: kondensaattorin kapasitanssi C pikofaradeina levyjen etäisyyden d funktiona millimetreinä. Kuvaajassa on seitsemän mustaa pistettä etäisyyksillä 1,0–6,0 mm. Kapasitanssit ovat 375 pF:stä 82 pF:iin. Pisteiden kautta kulkee katkoviivakäyrä. Se laskee jyrkästi pienillä etäisyyksillä ja loivenee suurilla etäisyyksillä. Se ei kuitenkaan lähesty nollaa. Kaksinkertainen etäisyys ei puolita kapasitanssia. Siksi pisteisiin ei sovi suora eikä pelkkä kääntäen verrannollisuus." style="max-width:100%;font-size:30px">
+<svg data-fig="fy9-sahkokentta-s3-cd" viewBox="0 0 600 440" role="img" aria-label="Kuvaaja: kondensaattorin kapasitanssi C pikofaradeina levyjen etäisyyden d funktiona millimetreinä. Kuvaajassa on seitsemän mustaa pistettä etäisyyksillä 1,0–6,0 mm. Kapasitanssit ovat 375 pF:stä 82 pF:iin. Pisteiden kautta kulkee katkoviivakäyrä. Se laskee jyrkästi pienillä etäisyyksillä ja loivenee suurilla etäisyyksillä. Kaksinkertainen etäisyys ei puolita kapasitanssia. Siksi pisteisiin ei sovi suora eikä pelkkä kääntäen verrannollisuus." style="max-width:100%;font-size:30px">
   <line x1="162.5" y1="380" x2="162.5" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="214.5" y1="380" x2="214.5" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="267" y1="380" x2="267" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -210,9 +210,9 @@ Tämän kondensaattorin energia on pieni. Suurempien kondensaattorien isku voi k
   <foreignObject x="267" y="164.5" width="117" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#6b7480">$\text{ei suora}$</div></foreignObject>
 </svg>
 
-**Mallivastaus:** Pisteet ovat käyrällä, joka kaartuu alaspäin ja loivenee, kun etäisyys kasvaa. Jos kapasitanssi olisi kääntäen verrannollinen etäisyyteen, kaksinkertainen etäisyys puolittaisi sen.
+**Mallivastaus:** Pisteet ovat laskevalla käyrällä, joka loivenee, kun etäisyys kasvaa. Jos kapasitanssi olisi kääntäen verrannollinen etäisyyteen, kaksinkertainen etäisyys puolittaisi sen.
 
-Aineistossa kuitenkin $1{,}0\,\text{mm} \to 2{,}0\,\text{mm}$ antaa $375\,\text{pF} \to 199\,\text{pF}$. Suhde on $0{,}53$. Lisäksi $3{,}0\,\text{mm} \to 6{,}0\,\text{mm}$ antaa $140\,\text{pF} \to 82\,\text{pF}$. Suhde on $0{,}59$. Suhde on aina yli puolen, ja se kasvaa, kun etäisyys kasvaa. Käyrä ei siis lähesty nollaa vaan noin $20\,\text{pF}$:n arvoa.
+Aineistossa kuitenkin $1{,}0\,\text{mm} \to 2{,}0\,\text{mm}$ antaa $375\,\text{pF} \to 199\,\text{pF}$. Suhde on $0{,}53$. Lisäksi $3{,}0\,\text{mm} \to 6{,}0\,\text{mm}$ antaa $140\,\text{pF} \to 82\,\text{pF}$. Suhde on $0{,}59$. Suhde on aina yli puolen, ja se kasvaa, kun etäisyys kasvaa. Tulo $C \cdot d$ kasvaa arvosta $375\,\text{pF}\cdot\text{mm}$ arvoon $492\,\text{pF}\cdot\text{mm}$. Se ei siis ole vakio.
 
 Pelkkä kääntäen verrannollisuus ei sovi aineistoon. Kapasitanssissa näyttää olevan vakio-osa, joka ei riipu levyjen etäisyydestä.
 
@@ -306,7 +306,7 @@ Vaaka-akselilla on $\tfrac{1}{d}\ (\tfrac{1}{\text{mm}})$, ja pystyakselilla on 
 **Kaava:** $k = \dfrac{\Delta C}{\Delta(1/d)}$ ja $k = \varepsilon_0 A$, joten $\varepsilon_0 = \dfrac{k}{A}$
 **Muunnokset:** $A = 0{,}200\,\text{m} \cdot 0{,}200\,\text{m} = 0{,}0400\,\text{m}^2$. Kulmakertoimen yksikkö on $\text{pF} \cdot \text{mm} = 10^{-12}\,\text{F} \cdot 10^{-3}\,\text{m} = 10^{-15}\,\text{F}\cdot\text{m}$.
 **Sijoitus:** $k = \dfrac{341\,\text{pF} - 164\,\text{pF}}{0{,}90\,\tfrac{1}{\text{mm}} - 0{,}40\,\tfrac{1}{\text{mm}}} = \dfrac{177\,\text{pF}}{0{,}50\,\tfrac{1}{\text{mm}}} = 354{,}0\,\text{pF}\cdot\text{mm} = 3{,}540 \cdot 10^{-13}\,\text{F}\cdot\text{m}$ ja $\varepsilon_0 = \dfrac{3{,}540 \cdot 10^{-13}\,\text{F}\cdot\text{m}}{0{,}0400\,\text{m}^2} = 8{,}85 \cdot 10^{-12}\,\text{F/m}$
-**Vastaus:** $k \approx 354\,\text{pF}\cdot\text{mm}$ ja $\varepsilon_0 \approx (8{,}9 \pm 0{,}3) \cdot 10^{-12}\,\text{F/m}$. Laskin antaa välitulokseksi $8{,}85 \cdot 10^{-12}\,\text{F/m}$. Tulos ilmoitetaan kuitenkin kahdella merkitsevällä numerolla, koska jo välikappaleiden paksuus on epävarma muutamia prosentteja. Tulos sopii yhteen taulukkoarvon $8{,}854 \cdot 10^{-12}\,\text{F/m}$ kanssa.
+**Vastaus:** $k \approx 354\,\text{pF}\cdot\text{mm}$ ja $\varepsilon_0 \approx 8{,}9 \cdot 10^{-12}\,\text{F/m}$. Laskin antaa välitulokseksi $8{,}85 \cdot 10^{-12}\,\text{F/m}$. Tulos ilmoitetaan kuitenkin kahdella merkitsevällä numerolla, koska jo välikappaleiden paksuus on epävarma muutamia prosentteja. Tulos sopii yhteen taulukkoarvon $8{,}854 \cdot 10^{-12}\,\text{F/m}$ kanssa.
 **Järkevyys:** Yksikkö on oikea: $\tfrac{\text{F}\cdot\text{m}}{\text{m}^2} = \tfrac{\text{F}}{\text{m}}$. Välitulos poikkeaa taulukkoarvosta vain noin $0{,}05\,\%$. Se on paljon vähemmän kuin mittauksen epävarmuus. Näin hyvä yhtäpitävyys on osittain sattumaa.
 
 ### d)
@@ -367,11 +367,11 @@ Lintu on kyllä lähes samassa potentiaalissa kuin johdin, noin $12\,\text{kV}$ 
 Väitteen johtopäätös on oikea, mutta perustelu on väärä. Lintu olisi turvassa, vaikka sen jalat johtaisivat sähköä hyvin. Lintu joutuu vaaraan, jos se koskettaa siivellään samaan aikaan toista johdinta tai pylvään maadoitettua osaa.
 
 ### b)
-**Kysytty:** miksi kalastaja voi saada iskun koskematta johtimeen, ja pisin ilmaväli, jonka yli sähkö lyö varmasti läpi
+**Kysytty:** miksi kalastaja voi saada iskun koskematta johtimeen, ja ilmaväli, jonka yli sähkö voi lyödä läpi tasaisen kentän mallissa, ja onko tulos turvallinen etäisyys
 **Periaate:** Ilma on eriste vain silloin, kun sähkökenttä on pienempi kuin ilman läpilyöntilujuus. Tasaisessa kentässä ilmaväli $d$ kestää jännitteen $E_\text{max} d$ (luvut *Kondensaattori ja sen energia* ja *Sähköturvallisuus kotona ja työssä*).
 **Mallivastaus:** Hiilikuitu johtaa sähköä. Kun kalastaja seisoo maassa, vavan kärki on lähes maan potentiaalissa. Siksi kärjen ja johtimen välisen ilmavälin yli on koko johtimen ja maan välinen jännite, noin $12\,\text{kV}$.
 
-Linjan nimellisjännite eli ilmoitettu normaalijännite $20\,\text{kV}$ on kahden vaihejohtimen välinen jännite. Yksi johdin on maahan nähden $\tfrac{20\,\text{kV}}{\sqrt{3}} \approx 12\,\text{kV}$:n jännitteessä. Tasaisen kentän mallilla pisin väli, jonka yli sähkö lyö varmasti läpi, on $d = \tfrac{U}{E_\text{max}} = \tfrac{12 \cdot 10^{3}\,\text{V}}{3 \cdot 10^{6}\,\text{V/m}} \approx 4\,\text{mm}$.
+Linjan nimellisjännite eli ilmoitettu normaalijännite $20\,\text{kV}$ on kahden vaihejohtimen välinen jännite. Yksi johdin on maahan nähden $\tfrac{20\,\text{kV}}{\sqrt{3}} \approx 12\,\text{kV}$:n jännitteessä. Tasaisen kentän mallilla ja jännitteen tehollisarvolla välin pituus on $d = \tfrac{U}{E_\text{max}} = \tfrac{12 \cdot 10^{3}\,\text{V}}{3 \cdot 10^{6}\,\text{V/m}} \approx 4\,\text{mm}$.
 
 Arvio on turvaetäisyyden alaraja. Se ei ole turvallinen etäisyys. Ohuen johtimen ja vavan kärjen lähellä kenttä on paljon voimakkaampi kuin $\tfrac{U}{d}$. Lisäksi kostea ilma, lika ja siima heikentävät eristystä. Siksi valokaari voi syttyä myös selvästi pidemmän välin yli.
 
@@ -380,7 +380,7 @@ Läpilyönnin jälkeen ilma johtaa. Virta kulkee valokaaren, vavan ja kalastajan
 Siksi johtojen alla ei kalasteta eikä lennätetä leijaa. Johtimia ei lähestytä millään esineellä.
 
 ### c)
-**Kysytty:** miksi maahan pudonneen johtimen lähelle ei saa mennä, miten alueelta poistutaan, ja miksi lehmä on suuremmassa vaarassa kuin ihminen
+**Kysytty:** miksi maahan pudonneen johtimen lähelle ei saa mennä, miten alueelta poistutaan, ja miksi lehmä on suuremmassa vaarassa kuin ihminen, ja mihin vahingosta ilmoitetaan
 **Periaate:** Kun virta johtuu maahan, se leviää maaperään. Maan potentiaali pienenee, kun etäisyys kosketuskohdasta kasvaa. Kahden kohdan välinen jännite on niiden potentiaalien erotus (luku *Sähköturvallisuus kotona ja työssä*).
 **Mallivastaus:** Kun johdin koskettaa maata, virta kulkee maaperän kautta. Maan potentiaali on suurin kosketuskohdassa. Siellä se on lähes johtimen jännite. Kauempana potentiaali on pienempi. Kahden kohdan välillä on siis jännite. Jännite on suurin lähellä kosketuskohtaa, koska siellä potentiaali muuttuu jyrkimmin.
 
@@ -394,8 +394,11 @@ Lehmän etujalkojen ja takajalkojen väli on yli metrin. Siksi niiden välillä 
 - Linnun turvallisuus selitetään sillä, että lintu ei ole maadoitettu. Vastauksessa ei mainita, että jalkojen välillä ei ole jännitettä.
 - Suuri potentiaali tulkitaan sinänsä vaaralliseksi, vaikka vaara syntyy vasta potentiaalierosta.
 - b-kohdassa ilmavälin jännitteeksi otetaan vaihejohtimien välinen $20\,\text{kV}$. Vavan kärjen ja johtimen välillä on kuitenkin johtimen ja maan välinen jännite, noin $12\,\text{kV}$.
-- b-kohdan $4\,\text{mm}$ esitetään turvallisena etäisyytenä, vaikka se on vain väli, jonka yli sähkö lyö varmasti läpi tasaisen kentän mallissa.
+- b-kohdan $4\,\text{mm}$ esitetään turvallisena etäisyytenä, vaikka se on vain tasaisen kentän mallin arvio. Valokaari voi syttyä myös pidemmän välin yli.
 - c-kohdassa neuvotaan juoksemaan pois pitkin askelin. Se kasvattaa askeljännitettä.
+
+### Hyväksytään myös
+- b-kohdassa jännitteen huippuarvo $\sqrt{2} \cdot 12\,\text{kV} \approx 17\,\text{kV}$. Silloin $d \approx 6\,\text{mm}$.
 
 ## fy9-sahkokentta-s5
 
@@ -421,13 +424,13 @@ $$
 **Periaate:** Johtopäätös on luotettava vain, jos teho on mitattu oikein, valon teho tunnetaan ja tuloksen epävarmuus on arvioitu (luvut *Puolijohteet, diodi, LED ja aurinkokenno* ja *Oma kokeellinen tutkimus: suunnittelu, toteutus ja raportointi*).
 **Mallivastaus:** Raportin tärkein virhe on systemaattinen.
 
-Tyhjäkäynnissä virta on nolla, ja oikosulussa jännite on nolla. Siksi paneelin teho on kummassakin tilanteessa nolla. Tulo $U_\text{t}I_\text{k} = 1{,}28\,\text{W}$ on suurempi kuin mikään teho, jonka paneeli todella antaa. Opiskelijan oma taulukko näyttää, että suurin teho on $0{,}99\,\text{W}$. Siksi hyötysuhde on noin $16\,\%$ eikä $21\,\%$.
+Tyhjäkäynnissä virta on nolla, ja oikosulussa jännite on nolla. Siksi paneelin teho on kummassakin tilanteessa nolla. Tulo $U_\text{t}I_\text{k} = 1{,}28\,\text{W}$ on suurempi kuin mikään teho, jonka paneeli todella antaa. Opiskelijan oma taulukko näyttää, että suurin teho on $0{,}99\,\text{W}$. Siksi hyötysuhde on noin $16\,\%$ eikä $21\,\%$, kun käytetään raportin olettamaa valon voimakkuutta.
 
 Toinen puute on se, että valon voimakkuutta ei mitattu. Arvo $1000\,\text{W/m}^2$ on vain oletus. Todellinen arvo riippuu auringon korkeudesta, paneelin kulmasta auringon säteisiin nähden ja ohuista pilvistä. Toukokuussa Suomessa se voi olla selvästi pienempi. Raportista puuttuu myös tieto siitä, mihin suuntaan paneeli osoitti ja mikä sen lämpötila oli.
 
 Kolmanneksi raportissa ei ole epävarmuutta. $21{,}35\,\%$ ilmoittaa neljä numeroa, vaikka pinta-ala on annettu kahdella numerolla ja valon voimakkuus on arvio.
 
-Johtopäätös, että paneeli on parempi kuin valmistaja ilmoittaa, on väärä. Oikein laskettu hyötysuhde on noin $16\,\%$. Se sopii valmistajan arvoon $15\,\%$ mittausten tarkkuudella.
+Johtopäätökselle ei ole riittäviä perusteita. Kun käytetään raportin olettamaa valon voimakkuutta, oikein laskettu hyötysuhde on noin $16\,\%$. Se on lähellä valmistajan arvoa $15\,\%$. Valon voimakkuutta ei mitattu. Siksi mittaus ei osoita, että paneeli on parempi kuin valmistaja ilmoittaa.
 
 ### c)
 **Kysytty:** parannettu koe, jolla hyötysuhde saadaan luotettavasti
@@ -451,7 +454,7 @@ Epävarmuus arvioidaan valon voimakkuuden, pinta-alan ja tehon epävarmuuksista 
 ### a)
 **Annettu:** kiihdytysjännite $U = 1{,}10\,\text{kV}$, verkkojen etäisyys $d = 1{,}0\,\text{mm}$, ionin massa $m = 2{,}180 \cdot 10^{-25}\,\text{kg}$ ja varaus $+e = 1{,}602 \cdot 10^{-19}\,\text{C}$, alkunopeus lähes nolla
 **Kysytty:** ionien nopeus $v$ ja verkkojen välisen kentän voimakkuus $E$
-**Periaate:** Verkkojen välissä ioniin vaikuttaa vain sähköinen voima. Ionien paino on mitätön, eikä avaruudessa ole ilmanvastusta. Sähköinen voima on konservatiivinen. Siksi ionin potentiaalienergian väheneminen $eU$ muuttuu liike-energiaksi. Verkot ovat lähellä toisiaan, joten niiden välinen kenttä on homogeeninen (luvut *Potentiaalienergia ja potentiaali sähkökentässä* ja *Homogeeninen sähkökenttä*).
+**Periaate:** Verkkojen välissä ioniin vaikuttaa vain sähköinen voima. Ionien paino on mitätön, eikä avaruudessa ole ilmanvastusta. Sähköisen voiman tekemä työ ei riipu reitistä. Siksi ionin potentiaalienergian väheneminen $eU$ muuttuu liike-energiaksi. Verkot ovat lähellä toisiaan, joten niiden välinen kenttä on homogeeninen (luvut *Potentiaalienergia ja potentiaali sähkökentässä* ja *Homogeeninen sähkökenttä*).
 **Kaava:** $\tfrac12 mv^2 = eU$, joten $v = \sqrt{\dfrac{2eU}{m}}$, ja $E = \dfrac{U}{d}$
 **Muunnokset:** $U = 1{,}10\,\text{kV} = 1{,}10 \cdot 1000\,\text{V} = 1100\,\text{V}$ ja $d = 1{,}0\,\text{mm} = 1{,}0 \cdot 0{,}001\,\text{m} = 0{,}0010\,\text{m}$. Lisäksi $1\,\text{C} \cdot 1\,\text{V} = 1\,\text{J}$, ja lopuksi $1\,\text{km/s} = 1000\,\text{m/s}$.
 **Sijoitus:** $$
@@ -494,7 +497,7 @@ $$
 
 ### c)
 **Annettu:** b-kohdasta $F = 0{,}08754\,\text{N}$ ja $\tfrac{\Delta m}{\Delta t} = 2{,}177 \cdot 10^{-6}\,\text{kg/s}$; satelliitin massa $M = 650\,\text{kg}$; aika $30$ vuorokautta
-**Kysytty:** satelliitin nopeuden muutos $\Delta v$ ja kulunut ksenon $m_\text{Xe}$
+**Kysytty:** nopeuden muutos $\Delta v$, jonka työntövoima yksin antaisi satelliitille, ja kulunut ksenon $m_\text{Xe}$
 **Periaate:** Työntövoima on vakio. Siksi Newtonin toisen lain mukaan satelliitin kiihtyvyys on vakio. Nopeuden muutos on kiihtyvyys kertaa aika. Oletetaan, että työntövoima on radan suuntainen. Tarkastellaan vain sitä nopeuden muutosta, jonka työntövoima aiheuttaa. Satelliitin massa pysyy lähes vakiona, jos ksenonia kuluu vähän. Tämä tarkistetaan lopuksi (luvut *Newtonin toinen laki* ja *Liikemäärä ja impulssi*).
 **Kaava:** $a = \dfrac{F}{M}$, $\Delta v = a\,\Delta t$ ja $m_\text{Xe} = \dfrac{\Delta m}{\Delta t} \cdot \Delta t$
 **Muunnokset:** $$
@@ -517,7 +520,7 @@ m_\text{Xe} &= 2{,}177 \cdot 10^{-6}\,\text{kg/s} \\
 \end{aligned}
 $$
 **Vastaus:** $\Delta v \approx 349\,\text{m/s}$ ja $m_\text{Xe} \approx 5{,}64\,\text{kg}$. Vastauksessa on kolme merkitsevää numeroa kuten työntövoimassa.
-**Järkevyys:** Ksenonia kuluu alle $1\,\%$ satelliitin massasta. Siksi oletus vakiomassasta on hyvä. Kemiallisen moottorin pakokaasujen nopeus on noin $3\,\text{km/s}$. Impulssiperiaatteen mukaan se tarvitsisi saman nopeuden muutokseen noin $\tfrac{650\,\text{kg} \cdot 349\,\text{m/s}}{3000\,\text{m/s}} \approx 76\,\text{kg}$ polttoainetta. Se on yli kymmenen kertaa enemmän.
+**Järkevyys:** Ksenonia kuluu alle $1\,\%$ satelliitin massasta. Siksi oletus vakiomassasta on hyvä. Kemiallisen moottorin pakokaasujen nopeus on noin $3\,\text{km/s}$. Impulssiperiaatteen mukaan se tarvitsisi saman nopeuden muutokseen noin $\tfrac{650\,\text{kg} \cdot 349\,\text{m/s}}{3000\,\text{m/s}} \approx 76\,\text{kg}$ polttoainetta. Se on yli kymmenen kertaa enemmän. Todellisuudessa rata nousee vähitellen. Silloin satelliitin ratanopeus pienenee gravitaation takia.
 
 ### d)
 **Kysytty:** riittävätkö aurinkopaneelit, miksi työntövoima on pieni, vaikka teho on suuri, ja miksi ionimoottoria silti käytetään
@@ -580,7 +583,7 @@ $$
 ### b)
 **Annettu:** $E = 5{,}0\,\text{kV/m}$ a-kohdasta. Alfahiukkasen varaus on $q = +2e = 2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C}$ ja massa $m = 6{,}645 \cdot 10^{-27}\,\text{kg}$. Vain sähköinen voima vaikuttaa.
 **Kysytty:** kiihtyvyys $a$ ja sen suunta
-**Periaate:** Homogeenisessa kentässä varaukseen vaikuttaa voima $F = qE$ (luku *Homogeeninen sähkökenttä*). Positiivisen varauksen voima on kentän suuntaan. Newtonin toinen laki $F = ma$ antaa kiihtyvyyden (luku *Newtonin toinen laki*).
+**Periaate:** Homogeenisessa kentässä varaukseen vaikuttaa voima $F = qE$ (luku *Homogeeninen sähkökenttä*). Positiiviseen varaukseen kohdistuva voima on kentän suuntainen. Newtonin toinen laki $F = ma$ antaa kiihtyvyyden (luku *Newtonin toinen laki*).
 **Kaava:** $qE = ma$, joten $a = \dfrac{qE}{m} = \dfrac{2eE}{m}$
 **Muunnokset:** $E = 5{,}0\,\text{kV/m} = 5{,}0 \cdot 10^{3}\,\text{V/m} = 5{,}0 \cdot 10^{3}\,\text{N/C}$.
 **Sijoitus:** $$
@@ -645,7 +648,7 @@ $$
 **Järkevyys:** Levyjen välinen jännite on edelleen $0\,\text{V} - (-250\,\text{V}) = 250\,\text{V}$. Tärkeää on potentiaaliero, ei potentiaalin arvo.
 
 ### Yleisiä virheitä
-- a-kohdassa kenttä lasketaan ilman yksikkömuunnosta. Tulokseksi tulee $50\,\text{V/cm}$, ja yksikköä ei muuteta muotoon $\text{V/m}$.
+- a-kohdassa kenttä lasketaan ilman yksikkömuunnosta. Vastaukseksi kirjoitetaan $50\,\text{V/m}$. Oikea on $50\,\text{V/cm} = 5{,}0\,\text{kV/m}$.
 - b-kohdassa käytetään varauksena $e$ eikä $2e$. Silloin kiihtyvyys on puolet oikeasta. Toinen virhe on ottaa painovoima mukaan, vaikka se on mitätön.
 - c-kohdassa potentiaalieron $\Delta V$ sijaan sijoitetaan yksi potentiaalin arvo, esimerkiksi $200\,\text{V}$.
 - d-kohdassa luullaan, että nollatason siirto muuttaa kenttää tai nopeutta. Toinen virhe on unohtaa potentiaalin etumerkki.
@@ -715,7 +718,7 @@ $$
 
 ### d)
 **Annettu:** LEDin ominaiskäyrä ja virrat $5\,\text{mA}$ ja $20\,\text{mA}$
-**Kysytty:** LEDin resistanssi $R_\text{D} = U_\text{D}/I$ kummallakin virralla ja johtopäätös Ohmin laista
+**Kysytty:** LEDin resistanssi $R_\text{D} = U_\text{D}/I$ kummallakin virralla ja johtopäätös Ohmin laista, ja miksi LED tarvitsee etuvastuksen
 **Periaate:** Resistanssi on jännitteen ja virran suhde, $R = U/I$ (luku *Resistanssi ja Ohmin laki*). Resistanssi on vakio vain, jos jännite ja virta ovat suoraan verrannolliset. Silloin $(U, I)$-kuvaaja on suora, joka kulkee origon kautta.
 **Kuvaajan lukeminen:** Käyrältä luetaan jännite kummallakin virralla: $5\,\text{mA}$ ja $20\,\text{mA}$ kohdalla $U_\text{D} \approx 2{,}2\,\text{V}$.
 **Kaava:** $R_\text{D} = \dfrac{U_\text{D}}{I}$

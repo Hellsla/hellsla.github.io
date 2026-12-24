@@ -340,6 +340,22 @@ FLAT = r"""() => [...document.querySelectorAll('.slide .opts:not(.text)')].map(o
   return ok ? null : [o.closest('.slide').id, li.map(e => Math.round(e.getBoundingClientRect().height))]; }).filter(Boolean)"""
 
 
+# reading mode on a laptop (work queue 107): every drawn figure is at least 150 px wide with no label under 14 px, and every
+# label shown in its figure lies inside the figure's box (none cut at the edge, none outside it)
+BIG = r"""() => [...document.querySelectorAll('section.slide')].flatMap((s, i) => [...s.querySelectorAll('.kbox .fig > svg.sfig')].flatMap(f => {
+  const R = f.getBoundingClientRect(), v = f.viewBox.baseVal, m = f.getScreenCTM(), bad = []; if (!m || !v) return [];
+  const drawn = v.width * Math.hypot(m.a, m.b); if (drawn < 150) bad.push(`slide ${i + 1}: a figure ${Math.round(drawn)} px wide`);
+  f.querySelectorAll('.fig-tex, text').forEach(e => { if (!e.textContent.trim() || getComputedStyle(e).visibility === 'hidden') return;
+    const n = (e.closest('foreignObject') || e).getScreenCTM(), px = n && parseFloat(getComputedStyle(e).fontSize) * Math.hypot(n.a, n.b);
+    if (px && px < 14) bad.push(`slide ${i + 1}: a label of ${px.toFixed(1)} px`);
+    const h = e.querySelector('.katex-html'); let l = h ? [...h.querySelectorAll('.base')].map(q => q.getBoundingClientRect()) : [e.getBoundingClientRect()];
+    l = l.filter(q => q.width > 1 && q.height > 1); if (!l.length) return;
+    const L = Math.min(...l.map(q => q.left)), T = Math.min(...l.map(q => q.top)), Q = Math.max(...l.map(q => q.right)), B = Math.max(...l.map(q => q.bottom)), p = (B - T) * .18;
+    if (Math.max(R.left - L, Q - R.right, R.top - (T + p), (B - p) - R.bottom) > 2) bad.push(`slide ${i + 1}: label cut: ${e.textContent.trim().slice(0, 30)}`);
+  });
+  return bad; }))"""
+
+
 def whole_sim(pg, frame, where):
     """The simulation of one kokeile slide is there and whole: loaded, every control inside the frame, nothing to
     scroll inside the frame, and the picture under it (the poster) no larger than its box."""
@@ -379,6 +395,11 @@ def modes(b, url, lid):
         check(f"{where}, reading: no note on the screen", not seen, seen)
         flat = pg.evaluate(FLAT)
         check(f"{where}, reading: the drawn options keep their size", not flat, flat[:3])
+        if w > 760:
+            pg.set_viewport_size({"width": 1280, "height": 800}); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(500)
+            bad = pg.evaluate(BIG)
+            check(f"{lid} at 1280 px, reading: the figures are large and no label is cut", not bad, bad[:4])
+            pg.set_viewport_size({"width": w, "height": h})
         for k, sid in zip(sims, ids):
             whole_sim(pg, sid, f"{where}, reading, slide {k + 1}")
         pg.close()

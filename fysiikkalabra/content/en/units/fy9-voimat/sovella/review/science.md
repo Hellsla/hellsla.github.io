@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 20aed6ed6c1ceb97
+CONTENT-HASH: 5cc82f8ccca92ccf
 
-Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
+Delta review of both changes after the merge; the rest not re-judged.
 
 ## Blocking
-None.
+- None.
 
 ## Polish
-None.
+- None.
 
 ## Checked
-- s4 b: the greatest friction force on ice gives at most 0.1 · 9.81 = 1 m/s² (about 0.5 m/s² with half the weight on the driving wheels), so the car speeds up slowly. This agrees with part d; the force acts on the tyres from the road, forwards.
+Both changes are present and do not touch each other. Mine: s1 c key 19.65 accepts 19.15–20.15° (limit 19.29° and 20° in, 19° out); s7 c 48.35 m/s accepts 47.38–49.32 (47.3 out). From main: the paragraph on glare ice now says that the car speeds up slowly because the greatest possible friction is small, and that the wheels spin if driven too hard; this is correct and fits the friction model of s1. Main's reports have no open blocking item.

@@ -371,7 +371,7 @@ The measurement is repeated with a new sample and the results compared, so that 
 
 ### Hyväksytään myös
 - in part a the two-endpoint calculation after subtracting the background: $T_{1/2} = \dfrac{t \ln 2}{\ln (N_0 : N)} \approx 151\,\text{s}$.
-- In part a, some other pair of points far apart after subtracting the background, as long as the result is between $147$ and $159\,\text{s}$.
+- In part a, some other pair of points far apart after subtracting the background, as long as the result is between $150$ and $156\,\text{s}$.
 
 ## fy9-moderni-s6
 

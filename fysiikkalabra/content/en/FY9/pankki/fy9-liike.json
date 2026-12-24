@@ -679,7 +679,7 @@
       "kysymys": "The graph shows the speed of a kick scooter as a function of time. Calculate the distance the scooter travels during $0$–$5.0\\,\\text{s}$.",
       "answer": 22.5,
       "unit": "m",
-      "tolerance": 0.02,
+      "tolerance": 0.025,
       "mistakes": [
         {
           "value": 35,
@@ -786,7 +786,7 @@
       "kysymys": "The figure shows the fall distance $s$ of a steel ball measured from a video at intervals of $0.05\\,\\text{s}$. Calculate the average speed of the ball between $0.15\\,\\text{s}$ and $0.35\\,\\text{s}$.",
       "answer": 2.59,
       "unit": "m/s",
-      "tolerance": 0.02,
+      "tolerance": 0.04,
       "mistakes": [
         {
           "value": 0.518,

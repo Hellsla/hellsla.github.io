@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 32f7d7b34e6892d1
+CONTENT-HASH: 85fe58ce8b2b59ab
 
-Delta review of tarkistus-1 (heat is supplied to the ice) and the Investigate line of teacher.md; the rest not re-judged.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+
 ## Blocking
-None.
+- Ei huomautettavaa.
+
 ## Polish
-- s9 (earlier, still open), `sovella/solutions.md`: the solution uses 70 % = 0.70, 40 m³ and 20 °C while the task gives 70.0 %, 40.0 m³ and 20.0 °C. Write 0.700 and 40.0 m³, so that the reason for three figures shows.
+- s9 (aiempi, yhä auki), `sovella/solutions.md`: ratkaisussa 70 % = 0,70, 40 m³ ja 20 °C, tehtävässä 70,0 %, 40,0 m³ ja 20,0 °C. Kirjoita 0,700 ja 40,0 m³, jotta kolmen numeron peruste näkyy.
+- `kalvot.json` rivi 19: kaava on yhä ilman yksikköä K.
+
 ## Checked
-tarkistus-1: with heat supplied, Q = sm > 0, so the internal energy grows at constant temperature and the mean kinetic energy of the particles does not change. Exactly one option is correct, and the feedback about incoming energy now fits the prompt. The old "insulated container" contradicted it (Q = 0 would mean no melting).
-teacher.md: the horizontal axis of the heating curve is the transferred energy Q (kJ), so "energy" is right.
-The text says the same as the other two languages.
+- T = θ + 273,15 K: yksikkö sopii muuttujaluetteloon (T kelvineinä, θ celsiusasteina) ja samaan kaavaan yksikössä fy9-kaasut sekä tiedostoon `docs/fy9/kaavanimet.tsv`. Lause lämpötilaeroista ja suhteista pitää yhä paikkansa.

@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 44ee9770f34aec0a
+CONTENT-HASH: c082c50a4c9ad65a
 
-Delta review of the pump text, the mistake value of the piston task, s3 b, and the suction-pad and piston figures; the rest not re-judged.
+Delta review of the tolerance of s11 b (3 % to 2 %) (Finnish); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- s11 b, answer step (earlier text, not changed here): "enintään 43,8 t … kaksi tai kolme merkitsevää numeroa". Two figures by ordinary rounding give 44 t, slightly over the limit (freeboard 0.396 m); a largest allowed load would be rounded down to 43 t. The field accepts 43, 43.8 and 44.
 
 ## Checked
-- Pump: 0.12/0.30 = 0.40; p2 = 252.5 kPa, gauge 151.5 kPa.
-- Piston task: 1200 J − 150 000 · 3.0 = −448 800, exactly what pascals with litres give. Typed on the preview page, it opens the intended feedback.
-- s3 b: 280 K / 70 K = 4.0, so "about four times" is right in the solution and the criterion.
-- s6 a figure: F_p = 792.7 N upwards with its tip on the lower face, under the pad; G = 706 N from the centre downwards; F_p longer than G, a upwards. This agrees with the explanation (outside air pushes from below) and with Δp = 11.2 kPa. Description matches.
-- Chart picture of pressure: the arrow now reaches the piston; direction right.
-- The Finnish text has the same changed numbers as the other two languages (answers and tolerances compared by script).
+- s11 b recomputed: 1000 kg/m³ · 48 m² · 1.10 m − 9.0 t = 43.8 t. Accepted range 42.92–44.68 t.
+- Typed into the page's own check function (flJudge): 43, 43.8, 44 accepted; 44.86 t (sea-water density used by mistake: 1020 · 52.8 − 9000 kg) is now "close", not accepted; 42.8 and 45 "close".
+- The Finnish text is the source; all numbers of its solutions and tasks were compared with the other two languages by script.

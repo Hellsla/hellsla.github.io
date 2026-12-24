@@ -1,17 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 4eb541ca75b48ce3
+CONTENT-HASH: 9fb5511562730f67
 
-Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the changed texts, rubric lines and hints of the Sovella tasks s1, s3, s4, s5, s6, s7 and s8, the answer key of s8 c and the description of the s3 graph (Finnish); round 2: the "Kysytty"/"Find" lines of s4 b, s4 c and s8 d; the rest not re-judged.
 
 ## Blocking
-- Ei estäviä.
+None.
 
 ## Polish
-- Ei huomautettavaa.
+None.
 
 ## Checked
-- s3 c laskettu uudelleen: (341 − 164) pF / 0,50 1/mm = 354,0 pF·mm ja ε₀ = 8,85 · 10⁻¹² F/m ≈ 8,9 · 10⁻¹² F/m; ero taulukkoarvoon on 0,05 %. Oma pienimmän neliösumman suora (353,7 pF·mm, 22,2 pF) antaa lukupisteissä 163,7 ja 340,6 pF, joten pisteet ovat suoralla eivätkä mittauspisteissä. Arvo 8,8 hyväksytään pisteytyksessä ja ohjelman sovitteelle.
-- s3 d: 164 − 354,0 · 0,40 = 22,4 pF ≈ 22 pF. Tarkistusvastaukset 8,85 ja 22,4 vastaavat ratkaisua. Vanhoja lukupisteitä (0,20; 93), (1,00; 376) ei ole jäänyt tekstiin.
-- s3 b, kuva: ympyrät, apuviivat ja vaihtoteksti näyttävät samat uudet pisteet, 22 pF:n piste on akselilla (piirretty nykyisestä SVG:stä ilman kaavojen ladontaa).
-- Levykuvan uusi pohja katsottu: kenttä alas, protonin voima kentän suuntaan, elektronin sitä vastaan, voimanuolet yhtä pitkät.
-- Aiemmin tarkistettu: s4 b: uusi sanamuoto kysyy samaa kuin ratkaisu: d = U/E_max = 12 kV / 3 MV/m ≈ 4 mm. Opettajan sivulla E ja F ovat edelleen eri nuolia ja elektronin voima kenttää vastaan.
+- s1: point-charge model now stated as given. Own values: 0.493 mN, 18.74 nC, 1.17 · 10¹¹ electrons per ball; exact d = 6.354 cm, so 6.4 cm is right beside the approximation 6.3 cm.
+- s3 a: C · d = 375, 390, 398, 420, 436, 465, 492 pF·mm, growing throughout; ratios 0.531, 0.548, 0.586. Hint, rubric, solution and graph description agree; no limit value is claimed.
+- s3 c: 354.0 pF·mm / 0.0400 m² = 8.85 · 10⁻¹² F/m, rounded 8.9; own least-squares line 353.7 pF·mm gives 8.84, so 8.8 is rightly accepted. Field: 8.8, 8.85, 8.9 and 8.9e-12 F/m accepted, 9.3 not. No ±0.3 left.
+- s4 b: 20 kV/√3 = 11.5 kV ≈ 12 kV, d = 4.0 mm; peak 17.0 kV gives 5.7 ≈ 6 mm. "Certain" is gone; model and effective value are named. s4 a: 1.5 mV.
+- s5 b: 0.989 W, 16.5 %; report 21.35 %. The light intensity was assumed, so "not sufficiently justified" is the right conclusion.
+- s6 c: 349.1 m/s, 5.64 kg, 0.87 % of the mass, 76 kg for the chemical engine. A slow spiral outwards does lower the orbital speed.
+- s7 a common error: 250/5.0 = 50 V/cm = 5.0 kV/m.
+- s8 c: 3.8 V / 0.030 A = 126.7 Ω. Field (key 128.3 ± 2.8 %): 125 (curve read as 2.25 V), 126.7, 127 and 130 accepted; 122 and 124 "close", 200 wrong. s8 d: the series-resistor question matches the rubric.
+- The Finnish text is the source; all numbers of its solutions and tasks were compared with the other two languages by script.
+- Round 2: only these three lines changed since round 1. They now name the safe-distance question (s4 b), where to report the damage (s4 c; resolves the round 1 polish item) and why the LED needs a series resistor (s8 d). Each is asked, answered in the model answer and scored in the rubric. Same in all three languages.

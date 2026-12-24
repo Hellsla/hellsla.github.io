@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b379df92e5b62ea3
+CONTENT-HASH: 58d275ec42dfad11
 
-Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-- Ei estäviä.
+- Ei huomautettavaa.
 
 ## Polish
 - Ei huomautettavaa.
 
 ## Checked
-- Hyötysuhteen vihje: Q = cmΔT ja c = 4190 J/(kg·K) ovat nyt eri virkkeissä. 4190 · 0,500 · 80,0 J / (0,054 · 3,6 · 10⁶ J) = 86,2 %, kuten vastaus.
+- Osuudet laskettu uudelleen: piirakan kappalemäärät 4, 9, 24, 25, 27, 22, 24, 25 (yhteensä 160) antavat 2,5; 5,6; 15,0; 15,6; 16,9; 13,75; 15,0; 15,6 %, pyöristettyinä 3, 6, 15, 16, 17, 14, 15, 16 % eli 102 %. Uusi virke ja sen syy ovat oikein, ja luvut ovat samat kuvassa ja aria-labelissa.
+- Vaihekaavion teksti ja aria-label sanovat saman; seitsemän vaiheen sisältö ei muuttunut.
+- yksikköineen-korjaukset taulukoissa ja tehtävissä: fysiikka, pisteytys ja luvut ennallaan (64 · 1,111 ≈ 71).

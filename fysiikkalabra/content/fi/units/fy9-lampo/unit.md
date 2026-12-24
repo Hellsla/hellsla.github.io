@@ -371,7 +371,7 @@ Kokeessa seuraa ensin energiaa: mistä se lähtee, mihin se menee ja muuttuuko o
 ### Lämpötila ja sisäenergia
 
 ```latex
-T = \theta + 273{,}15
+T = \theta + 273{,}15\,\text{K}
 ```
 
 missä $T$ on lämpötila kelvineinä ($\text{K}$) ja $\theta$ celsiusasteina (${}^\circ\text{C}$). Lämpötilaero on sama kelvineinä ja celsiusasteina, mutta lämpötilojen suhteet lasketaan kelvineinä. Sisäenergiaa muuttavat lämpö ja työ:

@@ -636,7 +636,7 @@
    "kysymys": "Kuvassa on hehkuvan kappaleen säteilyn spektri. Lue kuvasta aallonpituus, jolla säteily on voimakkainta, ja laske kappaleen pintalämpötila Wienin siirtymälain avulla. Käytä vakiota $b = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$.",
    "answer": 2415.0,
    "unit": "K",
-   "tolerance": 0.03,
+   "tolerance": 0.05,
    "mistakes": [
     {
      "value": 2141.85,
