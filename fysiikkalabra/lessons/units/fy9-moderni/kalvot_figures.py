@@ -31,7 +31,7 @@ def tunnista():
         ("puoliintumisaika, aktiivisuus", r"$A = A_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}$"),
         ("ydinreaktion massat annettu", r"$E = \Delta m\,c^2$"),
         ("annos kudoksessa", r"$D = \frac{E}{m},\ \ H = w_\text{R}D$"),
-        ("gammasäteilyn suojan paksuus", r"$I = I_0 e^{-\mu x}$"),
+        ("gammasäteilyn suojan paksuus", r"$I = I_0 e^{-\mu d}$"),
         ("etäisyys pistelähteestä", r"$\dot{H}_2 = \dot{H}_1 \left(\frac{r_1}{r_2}\right)^2$")], lw=560)
 
 
