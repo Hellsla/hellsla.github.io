@@ -2867,6 +2867,7 @@
     "rasti_own_lead": "Rastita ne kohdat, jotka raportissasi ovat.",
     "paper_done": "Olen tehnyt ratkaisun",
     "rubric_note": "Pisteet ovat oma arviosi, eivät tarkistettu arvosana. Pisteytys on Ruukkilabran oma, ylioppilaskokeen hyvän vastauksen piirteiden mukaan laadittu, eikä se ole YTL:n virallinen.",
+    "technique": "Vastaustekniikka ylioppilaskokeessa",
     "criterion_points": "Pisteet kohdasta: {{text}}",
     "mistakes": "Yleisiä virheitä",
     "also": "Hyväksytään myös",
