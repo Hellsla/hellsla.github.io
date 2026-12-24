@@ -1,6 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d5e62f5155f5e995
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: eda51fa8adf92f21
 
-1. Blocking: none
-2. Checked: 2018 baseline and the 17.6 MeV mass defect: both answerable, one idea each, answers teach reasons. Polish: the mass-defect box repeats a basic idea; confirm no identical check in inquiry.json. Reading level, length, question-last order and position (not inside a derivation or list) judged from the diff only.
+## Blocking
+None.
+
+## Polish
+- check-2, first option: "the 2016 baseline, with 2025, had not yet been replaced" is terse; write "with first plasma in 2025".
+- (carried over, not re-checked) the Stop and think box on the mass defect repeats a basic idea.
+
+## Checked
+Delta review of commits up to 3e5e98dda5, not a full review (diff d4370623b0..3e5e98dda5). Read check-2 with all options and feedback: each option still has its own feedback and only the newest baseline is right.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f2fe2fd817d53af2
+CONTENT-HASH: 3678aed3d15c3270
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-- Delta review only (diff origin/main..4d202cbb, and the text around it); the rest of the unit was not judged again.
-- Spare data fitted again: slope 4.10·10^-15 V·s, h = 6.57·10^-34 J·s, extreme lines give 0.210·10^-34, difference -0.9 %. Rounded up as unit.md:412 says: 0.3, so (6.6 ± 0.3)·10^-34 is right and holds the accepted value.
-- LED band systematic, jumping zero reading random: right, and now the same as the model discussion.
-- teacher.md: the worksheet does print a research question for each station.
+Delta review of commits up to 3e5e98dda5 (B 992 and B 993), not a full review: only the changed places and the paragraph, question or figure around them were judged.
+
+- The new link opens the right video by YouTube's own metadata: "Kvanttifysiikan perusteita: Kaksoisrakokoe yhdellä fotonilla | F2k", channel Fysiikkaa Helsingin yliopistolla. It is in Finnish by its title, and it matches the station (double slit, single photons).
+- The link is shown correctly in the table of the built page. The length could not be opened here; "about 7 min" agrees with 7:25 in teacher.md.

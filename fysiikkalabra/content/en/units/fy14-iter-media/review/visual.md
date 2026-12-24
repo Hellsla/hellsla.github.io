@@ -1,6 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d5e62f5155f5e995
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: eda51fa8adf92f21
 
-1. Blocking: none
-2. Checked: built page HTML placement of every box (each follows a complete paragraph or list, none between a sentence and its formula/figure, no raw markup), captures of the stage tiles; fusion-reactions selita-390-2 opened for layout around the box
+## Blocking
+- none
+
+## Polish
+- none
+
+## Checked
+- Delta review of commits up to 3e5e98dda5, not a full review. Built English preview served locally, changed places captured at 360 and 1280 px; no KaTeX error, horizontal overflow or raw markup.
+- Concept task "Checking a date" with all feedback opened (360 px read).
+
+## Scores (delta; unchanged content not re-judged)
+illustrations not re-judged · typography 5 · English 4 · accessibility 4
