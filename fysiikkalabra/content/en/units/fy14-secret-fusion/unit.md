@@ -65,13 +65,68 @@ In 1951 **Lyman Spitzer**, a Princeton astronomer, read about Richter's claim an
 
 The largest fusion machine of the 1950s was **ZETA**, a ring-shaped pinch at Harwell in England. It started in August 1957, and within weeks it produced about a million neutrons in each pulse of deuterium plasma. Neutrons are made when two deuterium nuclei fuse, so many people hoped that ZETA had reached fusion. At a press conference on 24 January 1958, John Cockcroft, the director of Harwell, said he was "90 percent certain" that the neutrons came from fusion. Newspapers called it a breakthrough.
 
-Neutrons can also come from a few ions that are accelerated by electric fields in an unstable plasma. Such fast ions all move in roughly the same direction, so the neutrons they make also fly out mostly in one direction. In a really hot plasma, ions move in all directions at random, and the fusion neutrons fly out **equally in every direction**. In early 1958 Basil Rose at Harwell measured the directions. The neutrons flew mostly one way, and the direction reversed when the current was reversed. The neutrons were not from a hot plasma. On 16 May 1958 Cockcroft published a correction.
+Neutrons can also come from a few ions that are accelerated by electric fields in an unstable plasma. Such fast ions all move in roughly the same direction, so the neutrons that leave in this direction have more energy than those that leave the opposite way. In a really hot plasma, ions move in all directions at random, and the fusion neutrons have **the same average energy in every direction**. In early 1958 Basil Rose at Harwell measured the neutrons. They were faster one way than the other, and the difference reversed when the current was reversed. The neutrons were not from a hot plasma. On 16 May 1958 Cockcroft published a correction.
 
-<svg data-fig="neutrons" viewBox="0 0 600 380" role="img" aria-label="Diagram comparing two possible sources of neutrons. Left, a hot plasma: a round orange cloud with twelve dark arrows of equal length pointing out in all directions, labelled fusion in a hot plasma. Right, fast ions: a round cloud with a few long arrows pointing to the right and only short arrows in other directions, labelled a few accelerated ions." style="max-width:100%;font-size:24px">
-  <image href="pics/fy14/fy14-secret-fusion-neutrons.webp" x="1.2" y="-2.5" width="600" height="388.8" preserveAspectRatio="none"/>
-  <foreignObject x="2" y="284.5" width="296" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{fusion in a hot plasma}$</div></foreignObject>
-  <foreignObject x="302" y="284.5" width="296" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{a few accelerated ions}$</div></foreignObject>
-  <foreignObject x="10" y="334.5" width="580" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{Arrows show where neutrons fly.}$</div></foreignObject>
+<svg data-fig="neutrons" viewBox="0 0 600 460" role="img" aria-label="Diagram comparing the speeds of neutrons from two sources. Left, fusion in a hot plasma, where ions move at random: a round orange cloud with twelve dark arrows of equal length pointing out in all directions. Right, a few accelerated ions, pushed to the right: the same cloud with a white arrow inside it pointing right, and twelve dark arrows pointing out in all directions, longest to the right and shortest to the left. A longer arrow means a faster neutron; the differences are drawn ten times larger." style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="sf-n-hot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc078"/><stop offset="1" stop-color="#e8590c"/></linearGradient><linearGradient id="sf-n-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc078"/><stop offset="1" stop-color="#e8590c"/></linearGradient></defs>
+  <circle cx="150" cy="150" r="46" fill="url(#sf-n-hot)" stroke="#1f2933" stroke-width="1.5"/>
+  <line x1="201" y1="150" x2="245" y2="150" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M257,150 L244,156 L244,144 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="194" y1="175.5" x2="232.5" y2="197.5" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M242.5,203.5 L228.5,202 L234.5,192 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="175.5" y1="194" x2="197.5" y2="232.5" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M203.5,242.5 L192,234.5 L202,228.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="150" y1="201" x2="150" y2="245" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M150,257 L144,244 L156,244 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="124.5" y1="194" x2="102.5" y2="232.5" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M96.5,242.5 L98,228.5 L108,234.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="106" y1="175.5" x2="67.5" y2="197.5" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M57.5,203.5 L65.5,192 L71.5,202 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="99" y1="150" x2="55" y2="150" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M43,150 L56,144 L56,156 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="106" y1="124.5" x2="67.5" y2="102.5" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M57.5,96.5 L71.5,98 L65.5,108 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="124.5" y1="106" x2="102.5" y2="67.5" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M96.5,57.5 L108,65.5 L98,71.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="150" y1="99" x2="150" y2="55" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M150,43 L156,56 L144,56 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="175.5" y1="106" x2="197.5" y2="67.5" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M203.5,57.5 L202,71.5 L192,65.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="194" y1="124.5" x2="232.5" y2="102.5" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M242.5,96.5 L234.5,108 L228.5,98 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <circle cx="450" cy="150" r="46" fill="url(#sf-n-beam)" stroke="#1f2933" stroke-width="1.5"/>
+  <line x1="501" y1="150" x2="563" y2="150" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M575,150 L562,156 L562,144 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="494" y1="175.5" x2="545.5" y2="205.5" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M556,211.5 L542,210 L548,199.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="475.5" y1="194" x2="502" y2="240" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M508,250.5 L496.5,242 L506.5,236 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="450" y1="201" x2="450" y2="245" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M450,257 L444,244 L456,244 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="424.5" y1="194" x2="407" y2="224.5" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M401,235 L402.5,220.5 L412.5,226.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="406" y1="175.5" x2="381" y2="189.5" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M371,195.5 L379,184 L385,194.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="399" y1="150" x2="373" y2="150" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M361,150 L374,144 L374,156 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="406" y1="124.5" x2="381" y2="110.5" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M371,104.5 L385,105.5 L379,116 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="424.5" y1="106" x2="407" y2="75.5" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M401,65 L412.5,73.5 L402.5,79.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="450" y1="99" x2="450" y2="55" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M450,43 L456,56 L444,56 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="475.5" y1="106" x2="502" y2="60" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M508,49.5 L506.5,64 L496.5,58 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="494" y1="124.5" x2="545.5" y2="94.5" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M556,88.5 L548,100.5 L542,90 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="424" y1="150" x2="457" y2="150" stroke="#ffffff" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M476,150 L456,159 L456,141 Z" fill="#ffffff" stroke-linejoin="round"/>
+  <foreignObject x="2" y="280.5" width="296" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{fusion in a hot plasma}$</div></foreignObject>
+  <foreignObject x="2" y="315.5" width="296" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{ions move at random}$</div></foreignObject>
+  <foreignObject x="302" y="280.5" width="296" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{a few accelerated ions}$</div></foreignObject>
+  <foreignObject x="302" y="315.5" width="296" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{pushed to the right}$</div></foreignObject>
+  <foreignObject x="10" y="370.5" width="580" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{Longer arrow: faster neutron.}$</div></foreignObject>
+  <foreignObject x="10" y="407.5" width="580" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{Differences drawn ten times larger.}$</div></foreignObject>
 </svg>
 
 ## Geneva 1958: the doors open {Geneva}
@@ -87,13 +142,13 @@ After 1945, governments treated controlled fusion as secret for several reasons 
 - **Advantage and prestige.** A country with fusion power would have cheap energy and be admired. False claims such as Huemul made governments fear that they were behind.
 - **Spies.** After Klaus Fuchs admitted to spying, Britain and the United States trusted openness even less.
 
-Secrecy had a cost. Teams in different countries repeated the same experiments, and few outside scientists could check a result. When results were finally shown, as with ZETA in January 1958, the pressure to announce success was strong, and a claim could reach the newspapers before it had been tested. In science, a result counts only when the evidence can be checked: Balseiro's inspection ended Huemul, and Rose's direction measurement ended the ZETA claim. In September 1958 the three nuclear powers declassified their work, because the plasma problems had turned out to be much harder than anyone had hoped, and openness now helped everyone more than secrecy.
+Secrecy had a cost. Teams in different countries repeated the same experiments, and few outside scientists could check a result. When results were finally shown, as with ZETA in January 1958, the pressure to announce success was strong, and a claim could reach the newspapers before it had been tested. In science, a result counts only when the evidence can be checked: Balseiro's inspection ended Huemul, and Rose's neutron measurement ended the ZETA claim. In September 1958 the three nuclear powers declassified their work, because the plasma problems had turned out to be much harder than anyone had hoped, and openness now helped everyone more than secrecy.
 
 ## Common misconception
 
 "The research was secret because a fusion reactor could explode like a hydrogen bomb." This is not why. A controlled fusion device holds only a tiny amount of fuel, and when anything goes wrong the plasma cools and the reactions stop. The secrecy was about weapons knowledge, neutrons for bomb fuel, and national advantage.
 
-A second mistake is to think that **neutrons prove fusion in a hot plasma**. A few fast ions can also make neutrons. The proof needs a test that tells the two causes apart, such as the directions of the neutrons or a direct measurement of the plasma temperature.
+A second mistake is to think that **neutrons prove fusion in a hot plasma**. A few fast ions can also make neutrons. The proof needs a test that tells the two causes apart, such as the energies of the neutrons in opposite directions or a direct measurement of the plasma temperature.
 
 ## The people of the secret years {People}
 
@@ -121,5 +176,5 @@ Andrei Sakharov was a Soviet physicist who helped to design the Soviet hydrogen 
 - After the atomic bomb, nuclear physics became secret. Around 1950–1951 Britain, the Soviet Union and the United States all started secret, government-funded programmes on controlled fusion.
 - The reasons were the link with the hydrogen bomb, neutrons that can make bomb fuel, and the hope of an advantage; Richter's false Huemul claim of 1951 added pressure.
 - Three designs competed: pinches (Z-pinch, theta pinch; kink and sausage instabilities), Spitzer's stellarator (1951) and the Soviet tokamak (Tamm and Sakharov, 1950; T-1 in 1958).
-- ZETA's neutrons of 1957–1958 did not come from a hot plasma: they flew mostly in one direction, and the claim was corrected on 16 May 1958.
+- ZETA's neutrons of 1957–1958 did not come from a hot plasma: they had more energy in one direction than in the opposite one, and the claim was corrected on 16 May 1958.
 - In September 1958 at Geneva, the three countries declassified fusion research. Everyone faced the same unstable plasmas, and fusion became an open, international science.

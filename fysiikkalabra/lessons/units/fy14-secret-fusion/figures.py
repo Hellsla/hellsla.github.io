@@ -147,27 +147,30 @@ def pinch():
 
 
 def neutrons():
-    """Neutron directions: from a hot plasma (random ion motion) equal in all directions; from a few ions accelerated
-    by an electric field mostly in one direction, and reversed when the current reverses."""
-    f = Fig("fy14sf-neutrons", 380, "Diagram comparing two possible sources of neutrons. Left, a hot plasma: a round orange "
-            "cloud with twelve dark arrows of equal length pointing out in all directions, labelled fusion in a hot plasma. "
-            "Right, fast ions: a round cloud with a few long arrows pointing to the right and only short arrows in other "
-            "directions, labelled a few accelerated ions.", width=600)
-    f.rect(0, 0, 600, 380, WHITE)
+    """Neutron speeds: from a hot plasma (random ion motion) the same average speed in all directions; from ions pushed to
+    the right, faster to the right and slower to the left. Deuterons of 20 keV on deuterons at rest: 2.6 MeV forwards,
+    2.3 MeV backwards, so the speed differs by 3.2 % from the mean each way; drawn ten times larger (32 %), and the figure
+    says so. The number of neutrons is almost the same in every direction (52/48), so both clouds have twelve arrows."""
+    f = Fig("fy14sf-neutrons", 460, "Diagram comparing the speeds of neutrons from two sources. Left, fusion in a hot plasma, "
+            "where ions move at random: a round orange cloud with twelve dark arrows of equal length pointing out in all "
+            "directions. Right, a few accelerated ions, pushed to the right: the same cloud with a white arrow inside it "
+            "pointing right, and twelve dark arrows pointing out in all directions, longest to the right and shortest to the "
+            "left. A longer arrow means a faster neutron; the differences are drawn ten times larger.", width=600)
     for cx, kind in ((150, "hot"), (450, "beam")):
-        cy = 170
-        f.circle(cx, cy, 50, H.grad(f, f"sf-n-{kind}", HEAT_LIGHT, HEAT))
+        cy = 150
+        f.circle(cx, cy, 46, H.grad(f, f"sf-n-{kind}", HEAT_LIGHT, HEAT), INK, 1.5)
         for k in range(12):
             a = 2 * math.pi * k / 12
-            if kind == "hot":
-                L = 80
-            else:
-                L = 52 + 80 * max(0.0, math.cos(a)) ** 3
-            x0, y0 = cx + 54 * math.cos(a), cy + 54 * math.sin(a)
-            f.arrow(x0, y0, x0 + (L - 30) * math.cos(a) + 1e-6, y0 + (L - 30) * math.sin(a), INK, 3, 12)
-    f.tex(150, 300, r"\text{fusion in a hot plasma}", "middle", size=26, w=296)
-    f.tex(450, 300, r"\text{a few accelerated ions}", "middle", size=26, w=296)
-    f.tex(300, 350, r"\text{Arrows show where neutrons fly.}", "middle", size=26, w=580)
+            L = 56 if kind == "hot" else 56 * (1 + 0.32 * math.cos(a))
+            x0, y0 = cx + 51 * math.cos(a), cy + 51 * math.sin(a)
+            f.arrow(x0, y0, x0 + L * math.cos(a) + 1e-6, y0 + L * math.sin(a), INK, 3.5, 13)
+    f.arrow(424, 150, 476, 150, WHITE, 6, 20)
+    f.tex(150, 296, r"\text{fusion in a hot plasma}", "middle", size=26, w=296)
+    f.tex(150, 330, r"\text{ions move at random}", "middle", size=24, w=296, color=MUTED)
+    f.tex(450, 296, r"\text{a few accelerated ions}", "middle", size=26, w=296)
+    f.tex(450, 330, r"\text{pushed to the right}", "middle", size=24, w=296, color=MUTED)
+    f.tex(300, 386, r"\text{Longer arrow: faster neutron.}", "middle", size=26, w=580)
+    f.tex(300, 422, r"\text{Differences drawn ten times larger.}", "middle", size=24, w=580, color=MUTED)
     return f.svg()
 
 
