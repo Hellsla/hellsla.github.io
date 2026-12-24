@@ -1,0 +1,38 @@
+[
+ {
+  "nimi": "induktio",
+  "luku": "Lenzin laki ja pyörrevirrat",
+  "id": "fy7-6",
+  "paikka": "Teoriaan, kohdan ”Induktiovirran suunta kolmessa vaiheessa” vaiheiden jälkeen."
+ },
+ {
+  "nimi": "polarisaattorit",
+  "luku": "Valon polarisaatio",
+  "id": "fy7-15",
+  "paikka": "Teoriaan, kohdan ”Kaksi polarisaattoria” loppuun."
+ },
+ {
+  "nimi": "polarisaattorit-ratkaisu",
+  "luku": "Valon polarisaatio",
+  "id": "fy7-15",
+  "paikka": "Kolmen polarisaattorin tehtävän (haastava) ratkaisuun."
+ },
+ {
+  "nimi": "kuitu",
+  "luku": "Kokonaisheijastuminen ja valokuitu",
+  "id": "fy7-12",
+  "paikka": "Mutkakuitutehtävän (haastava) ratkaisuun."
+ },
+ {
+  "nimi": "syklotroni",
+  "luku": "Varatun hiukkasen liike sähkö- ja magneettikentässä",
+  "id": "fy7-2",
+  "paikka": "Teoriaan, kohtaan ”Hiukkaskiihdytin”."
+ },
+ {
+  "nimi": "ilmakiila",
+  "luku": "Ohuen kalvon interferenssi",
+  "id": "fy7-14",
+  "paikka": "Ilmakiilatehtävään (haastava), tehtävänannon yhteyteen."
+ }
+]
