@@ -1,9 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f9570827045ed464
+CONTENT-HASH: f3ba3745f530d38d
+Round: 2
+
 ## Blocking
 - None.
+
 ## Polish
 - None.
+
 ## Checked
-- Round 2: diff of template and fi/en/fi-easy texts, captures where needed. The cyclist context is now a moped rider with 10 to 12,5 m/s, which is realistic.
-- Skill per card, feedback without answer or blame, solution steps and chapter fit as before.
+- Diff in fi, en, fi-easy: a roof microphone replaces the driver, so the round 1 plausibility point is resolved.
+- `dp-havaitsija` situation, question, principle, reasonableness line and `-h` error feedback read consistently with the observer now being the microphone.
+- fi reasonableness line now names the microphone, not the observer.

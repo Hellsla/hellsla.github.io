@@ -6,7 +6,7 @@
    "tilanne": {
     "posti": "Postivaa'an lukema on tyhjänä ${{z}}\\,\\text{g}$ eli vaa'alla on nollavirhe. Kun kirje on vaa'alla, lukema on ${{x}}\\,\\text{g}$. Todellinen arvo on lukema miinus nollalukema: $m=x-z$.",
     "kemia": "Pienen digitaalivaa'an lukema on tyhjänä ${{z}}\\,\\text{g}$ eli vaa'alla on nollavirhe. Kun näyte on vaa'alla, lukema on ${{x}}\\,\\text{g}$. Todellinen arvo on lukema miinus nollalukema: $m=x-z$.",
-    "keittio": "Keittiövaa'an lukema on tyhjänä ${{z}}\\,\\text{g}$ eli vaa'alla on nollavirhe. Kun jauhopussi on vaa'alla, lukema on ${{x}}\\,\\text{g}$. Todellinen arvo on lukema miinus nollalukema: $m=x-z$."
+    "keittio": "Keittiövaa'an lukema on tyhjänä ${{z}}\\,\\text{g}$ eli vaa'alla on nollavirhe. Kun suklaalevy on vaa'alla, lukema on ${{x}}\\,\\text{g}$. Todellinen arvo on lukema miinus nollalukema: $m=x-z$."
    },
    "kysymys": "Laske todellinen massa yksikössä $\\text{g}$.",
    "ratkaisu": [

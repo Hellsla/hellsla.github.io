@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 7a48b51d9b674726
+CONTENT-HASH: 7349aaca425313a3
 
-Round: 2
+Round: 1
 
 ## Blocking
 None.
@@ -10,8 +10,9 @@ None.
 None.
 
 ## Checked
-- Diff since round 1 read in the template JSON and in fi, en and fi-easy; the mathematics is identical in the three languages.
-- All 12 hand-computed tests and all 900 rows of the regenerated table (answers and both error values) recomputed with my own formulas: 0 differences.
-- Round-1 blocking items fixed: the balloons are now two small polystyrene balls, and the distance is stated between the centres in every variant and language. With r from 10.0 cm (`pallot`) and 2.50 cm (`muovi`), 0 of 900 rows need overlapping balls for their charge.
-- New tests 14.9 mN (r = 11.0 cm) and 3.99 mN (r = 2.60 cm) are correct.
-- New check line: the largest possible force in the ranges is 0.90 N, so "less than the weight of a hundred-gram object (about 1 N)" holds on every row.
+- Diff read in the template JSON and in fi, en and fi-easy ("hollow metal spheres" in all three).
+- All 15 hand-computed tests recomputed in SI units: all agree.
+- All 900 table rows recomputed: answers and missing-square values agree; every prefix-error value is 10^6 times the answer, as its formula gives.
+- Missing-square error in `co-metri` (r at most 0.950 m) differs from the answer by at least 4.9 %.
+- Breakdown at 3 MV/m, smallest possible sphere radius per context: `pallot` 1.3 cm, `laatat` 2.4 cm, `muovi` and `hiukset` 0.8 cm, `vaunut` 5.5 cm, `ilmassa` 4.2 cm. In every row the two radii together are at most 60 % of the centre distance, so the spheres fit.
+- Largest force in the table is 34.5 mN, so the check line "less than about 1 N" holds.

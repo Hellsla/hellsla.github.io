@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7a48b51d9b674726
+CONTENT-HASH: 7349aaca425313a3
+Round: 1
+
 ## Blocking
 - None.
+
 ## Polish
-- Substitution lists values after "kun" without putting them into the fraction; sibling templates show a substituted expression.
+- `co-mikro` values such as 0,0200 µC would more naturally be given in nC.
+
 ## Checked
-- Round 2: diff of template and fi/en/fi-easy texts, captures where needed. Changes: centre distance, unit notation, symbolic substitution, new reasonableness comparison (all sampled maxima are under 1 N), styrofoam balls.
-- Skill per card, feedback without answer or blame, solution steps and chapter fit as before.
+- Diff and new ranges: surface fields stay below about 3 MV/m for plausible sphere radii (about 1,4 cm small balls, 4,2 cm hanging hollow spheres).
+- Forces are all mN scale, so the under-1 N reasonableness line holds; hollow-sphere wording agrees in fi, en, fi-easy.

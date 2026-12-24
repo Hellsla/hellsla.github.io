@@ -1,6 +1,6 @@
 {
  "v": 1,
- "nimi": "Mean of repeated measurements",
+ "nimi": "Mean of measurement results",
  "variantit": {
   "aika": {
    "tilanne": {
@@ -21,14 +21,14 @@
   },
   "pituus": {
    "tilanne": {
-    "kirja": "You measure the length of a book four times: ${{x1}}\\,\\text{cm}$, ${{x2}}\\,\\text{cm}$, ${{x3}}\\,\\text{cm}$ and ${{x4}}\\,\\text{cm}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
-    "kyna": "You measure the length of a pencil four times: ${{x1}}\\,\\text{cm}$, ${{x2}}\\,\\text{cm}$, ${{x3}}\\,\\text{cm}$ and ${{x4}}\\,\\text{cm}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
-    "poyta": "You measure the length of a table with a tape measure four times: ${{x1}}\\,\\text{cm}$, ${{x2}}\\,\\text{cm}$, ${{x3}}\\,\\text{cm}$ and ${{x4}}\\,\\text{cm}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
+    "kirja": "You measure the lengths of four books: ${{x1}}\\,\\text{cm}$, ${{x2}}\\,\\text{cm}$, ${{x3}}\\,\\text{cm}$ and ${{x4}}\\,\\text{cm}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
+    "kyna": "You measure the lengths of four pencils: ${{x1}}\\,\\text{cm}$, ${{x2}}\\,\\text{cm}$, ${{x3}}\\,\\text{cm}$ and ${{x4}}\\,\\text{cm}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
+    "poyta": "You measure the lengths of four tables with a tape measure: ${{x1}}\\,\\text{cm}$, ${{x2}}\\,\\text{cm}$, ${{x3}}\\,\\text{cm}$ and ${{x4}}\\,\\text{cm}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
    },
    "kysymys": "Calculate the mean in $\\text{cm}$.",
    "ratkaisu": [
     "**Given and asked.** Given: $x_1={{x1}}\\,\\text{cm}$, $x_2={{x2}}\\,\\text{cm}$, $x_3={{x3}}\\,\\text{cm}$, $x_4={{x4}}\\,\\text{cm}$. Asked: the mean $\\bar{x}$ of the four results in $\\text{cm}$.",
-    "**Principle.** The best estimate of repeated measurements is their mean: add the results and divide the sum by the number of measurements.",
+    "**Principle.** The mean describes the typical value of the results: add the results and divide the sum by the number of measurements.",
     "**Formula.** $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{n}$, where $n=4$",
     "**Conversions.** None needed: all results are in the same unit $\\text{cm}$.",
     "**Substitution.** $\\bar{x}=\\dfrac{ {{x1}}\\,\\text{cm}+{{x2}}\\,\\text{cm}+{{x3}}\\,\\text{cm}+{{x4}}\\,\\text{cm} }{4}$",
@@ -38,14 +38,14 @@
   },
   "massa": {
    "tilanne": {
-    "peruna": "You weigh the same potato four times on a kitchen scale, and the readings are ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ and ${{x4}}\\,\\text{g}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
-    "omena": "You weigh the same apple four times on a kitchen scale, and the readings are ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ and ${{x4}}\\,\\text{g}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
-    "muna": "You weigh the same egg four times on a precision balance, and the readings are ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ and ${{x4}}\\,\\text{g}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
+    "peruna": "You weigh four potatoes one at a time on a kitchen scale, and the readings are ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ and ${{x4}}\\,\\text{g}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
+    "omena": "You weigh four apples one at a time on a kitchen scale, and the readings are ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ and ${{x4}}\\,\\text{g}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
+    "muna": "You weigh four eggs one at a time on a precision balance, and the readings are ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ and ${{x4}}\\,\\text{g}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
    },
    "kysymys": "Calculate the mean in $\\text{g}$.",
    "ratkaisu": [
     "**Given and asked.** Given: $x_1={{x1}}\\,\\text{g}$, $x_2={{x2}}\\,\\text{g}$, $x_3={{x3}}\\,\\text{g}$, $x_4={{x4}}\\,\\text{g}$. Asked: the mean $\\bar{x}$ of the four results in $\\text{g}$.",
-    "**Principle.** The best estimate of repeated measurements is their mean: add the results and divide the sum by the number of measurements.",
+    "**Principle.** The mean describes the typical value of the results: add the results and divide the sum by the number of measurements.",
     "**Formula.** $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{n}$, where $n=4$",
     "**Conversions.** None needed: all results are in the same unit $\\text{g}$.",
     "**Substitution.** $\\bar{x}=\\dfrac{ {{x1}}\\,\\text{g}+{{x2}}\\,\\text{g}+{{x3}}\\,\\text{g}+{{x4}}\\,\\text{g} }{4}$",
@@ -56,6 +56,7 @@
  },
  "virheet": {
   "keskiarvo-summa": "The result is the sum of the measurements. For the mean you must still divide the sum by the number of measurements $n$.",
-  "keskiarvo-jaettu-3": "The divisor is wrong. Divide the sum by the number of all measurements, which is one more than the divisor you used."
+  "keskiarvo-jaettu-3": "The divisor is wrong. Divide the sum by the number of all measurements, which is one more than the divisor you used.",
+  "keskiarvo-yksi": "This is only the first result. Add all four results and divide the sum by four."
  }
 }

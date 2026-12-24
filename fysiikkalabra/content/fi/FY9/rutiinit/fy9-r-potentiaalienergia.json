@@ -50,7 +50,7 @@
     "**Muunnokset.** Massa on grammoina ja korkeus senttimetreinä: $1\\,\\text{g}=0{,}001\\,\\text{kg}$ ja $1\\,\\text{cm}=0{,}01\\,\\text{m}$, joten $m={{m}}\\cdot0{,}001\\,\\text{kg}$ ja $h={{h}}\\cdot0{,}01\\,\\text{m}$.",
     "**Sijoitus.** $\\begin{aligned}E_\\text{p}&={{m}}\\cdot0{,}001\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\\\&\\cdot{{h}}\\cdot0{,}01\\,\\text{m}\\end{aligned}$",
     "**Vastaus.** $E_\\text{p}={{a}}\\,\\text{J}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: kun massa on noin ${{m}}\\,\\text{g}$ ja korkeus noin ${{h}}\\,\\text{cm}$, painovoiman tekemä työ putoamisessa on ${{a}}\\,\\text{J}$. Pienen esineen energia on joulen kokoluokkaa."
+    "**Järkevyys.** Tarkistus: kun massa on noin ${{m}}\\,\\text{g}$ ja korkeus noin ${{h}}\\,\\text{cm}$, painovoiman tekemä työ putoamisessa on ${{a}}\\,\\text{J}$. Näillä korkeuksilla pienen esineen potentiaalienergia on alle $20\\,\\text{J}$."
    ]
   }
  },

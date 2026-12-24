@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c7e07df0ebcf197e
+CONTENT-HASH: 57f7e9c2a6c255f6
+Round: 1
 
 ## Blocking
-- (none)
+None.
 
 ## Polish
-- [Minor] Pre-existing: a full stop or ", joten" drops to its own line after a display formula in the solution; earlier polish points stay optional.
+None.
 
 ## Checked
-- Delta: "joulina" corrected to "jouleina" in fi and fi-easy (git diff against origin/main); en unchanged.
-- Card rendered at 360 px, fi and fi-easy, from a scratch harness of rutiini_sivu (templates are unpublished while this review is stale): the step "työ lasketaan jouleina" and the feedback "työ saadaan jouleina" seen. Correct Finnish, KaTeX renders, no horizontal overflow.
-- en was not rendered (no change).
+- Captures fi, en, fi-easy for fy9-r-tyo (360 px phone, 2x, solution open, first random task); made with the page's own player and styles, without the site top bar. No clipping, horizontal overflow or broken formulas seen.
+- Only a distance range changed. 475 J, 23.3 J and 6,59 J are right; centimetre conversion reads clearly.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 5 · accessibility 5
