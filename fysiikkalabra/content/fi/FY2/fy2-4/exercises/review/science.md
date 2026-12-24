@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 2a5f31b6da40a5aa
+CONTENT-HASH: c1febdb11e42f670
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json:167, 497 (L2-03, L3-05 hints) — "lämmöksi", while the tasks say "lämpöenergiaksi" (C; the FY3–FY9 ban does not cover FY2) — "lämpöenergiaksi".
 
 ## Checked
-- Delta: answer and options of fy2-4-L2-07 (motors A and B).
-- Recomputed: efficiencies 0,75 (A) and 0,80 (B); loss shares 25 % and 20 %. The correct option's reason (smaller share of losses) is right and follows from E_o = E_a + E_h.
-- "A, because its useful power is many times B's": the premise is true (1500 W and 400 W), the conclusion false; the feedback says why.
-- "Equal, both lose 0,5 kW": false, the losses are 0,5 kW and 100 W. "Cannot be compared": false, a ratio has no size.
-- Exactly one option is correct; `answer` is identical to the correct option, and its feedback still gives both ratios.
-- Hash 2a5f31b6da40a5aa at the start and at the end.
+- Delta judged: the mistake hints of 18 tasks and one word in solutions.md (energiavirtakuvio).
+- Every wrong value recomputed from the task data with the mistake its hint describes; all agree.
+- Inverted efficiencies 117,6 % and 333,3 %: "cannot be over 100 %" is right for these devices.
+- L2-02: 0,05 · 9,0 W : 0,30 = 1,5 W is the swap the hint names.
+- L2-09 and L3-03 from the figure (8, 2 and 6 squares): 33,3 % and 75 %; 90 - 25 = 65 and 25 : 90 = 27,8 %; the saving is 72,2 %.
+- L3-01: half of pump B's 200 kJ is 100 kJ, half of pump A's 300 kJ is 150 kJ.
+- L3-04: 192 MJ : 17 kWh = 11,29 mixes the units; L3-05: 9,855 kWh is the whole year's electricity.
+- No wrong value is inside its answer's tolerance, and no two of one task overlap.
+- Hash the same at the start and at the end. The built page was not opened.

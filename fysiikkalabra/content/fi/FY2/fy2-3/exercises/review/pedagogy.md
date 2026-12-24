@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0fbda99ec5a99dc2
+CONTENT-HASH: 5625f814887098ed
 
 ## Blocking
 - none
@@ -8,5 +8,5 @@ CONTENT-HASH: 0fbda99ec5a99dc2
 - none
 
 ## Checked
-- L1-09: hv is used consistently in task and solution and is explained as metric horsepower; the student still looks up the conversion, answer unchanged.
-- L2-09: the added factor-3 rounding rule is clear, does not disclose the answer and agrees with the solution (about 10^2 W).
+- Kaikki väärät arvot laskettu uudelleen (myös L3-04: vajetunnit 2,8 GWh, netto 2 GWh; L3-05).
+- Vihjeet nimeävät virheen tai kysyvät tarkistuskysymyksen eivätkä anna vastausta.

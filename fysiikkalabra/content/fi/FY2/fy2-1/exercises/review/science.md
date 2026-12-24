@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 74639dfd6d5fafa3
+CONTENT-HASH: 7b7a4a1f254499b9
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json, fy2-1-L1-11, feedback of the correct option — "60 million" is right, but the step from 6·10^7 J to the option 10^8 J is now said only in solutions.md — "noin 60 miljoonaa joulea, ja kerroin 6 on yli 3, joten suuruusluokka on 10^8 J" (C).
+- exercises.json:219, 361, 373 (L2-01, L3-01, L3-02 hints) — "lämmöksi", while the tasks and solutions say "lämpöenergiaksi" (C; the FY3–FY9 ban does not cover FY2) — "lämpöenergiaksi".
 
 ## Checked
-- Delta judged: the L1-11 feedback only.
-- Recomputed: 4 · 1,0 kg · 16,2 MJ/kg = 64,8 MJ = 6,5·10^7 J, so "about 60 million joules" is right; the old "a hundred million" was not.
-- The key 10^8 J still holds: the factor 6,5 is above 3, as the solution says. Exactly one correct option; the solution gives the same 6·10^7 J.
-- Hash 74639dfd6d5fafa3 at the start and at the end.
+- Delta judged: the mistake hints of nine tasks and the L1-11 feedback.
+- Every wrong value recomputed from the task data with the mistake its hint describes; all agree (251; 100, 500; 690; 5150; 1,8; 691 000; 28,57; 1200, 600; 1,6384).
+- Figure values used: A 700/0 J, B 300/300 J, C 0/500 J; thermal energy 100 J by B and 200 J by C.
+- L3-01: 1200 J is B without friction, 600 J subtracts the friction of the whole slope; the hints say so.
+- L1-11: 6,5·10^7 J is nearest to 10^8 J; one correct option.
+- No wrong value is inside its answer's tolerance, and no two of one task overlap.
+- Hash the same at the start and at the end. The built page was not opened.
