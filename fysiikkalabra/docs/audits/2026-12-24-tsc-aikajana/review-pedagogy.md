@@ -19,3 +19,12 @@ Reviewed: `git diff origin/main -- assets jaksot` (working tree, with an uncommi
 - The captures still show the older row label "Years on the timeline"; the working tree says "Years" and the note no longer says the timeline stops in 2022 (already with the teacher).
 
 FAIL
+
+## Round 2
+Checked `git diff HEAD~1 -- assets jaksot` and the new captures.
+1. Resolved: the bar shows only the year and the count, so the table's three eras are the only set.
+2. Resolved: the guess is checked with the years in the list.
+
+The third era's "2021 to 2026" and new "Who or what travelled" text agree with the timeline and the note.
+
+PASS

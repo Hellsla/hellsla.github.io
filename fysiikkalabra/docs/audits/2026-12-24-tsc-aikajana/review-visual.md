@@ -17,3 +17,12 @@ Already with the teacher, not repeated: the eras note "The timeline stops in 202
 - Not covered: keyboard and screen reader behaviour was read in the source only; no content hash (no packet for this unit page).
 
 FAIL
+
+## Round 2 (diff HEAD~1)
+- Major fixed: Philae has its own lander drawing without a parachute, and its alt text matches.
+- Fixed: the Webb credit space; the guess sentence now points to the years in the list.
+- Bar without the era name lays out cleanly; the two table texts read well.
+- Still with the teacher: the Moon in the capsule drawing. No new findings.
+- Checked: Philae and Webb cards and the bar at 390 and 1280 px; shots eras (390, 1280), intro-390, start-1280. No horizontal overflow.
+
+PASS

@@ -30,3 +30,15 @@ Not counted, already with the teacher: the eras note "The timeline stops in 2022
 - Read from code and the saved screenshots; the page was not run in a browser.
 
 FAIL
+
+## Round 2 (delta, commit 3b1308ebc)
+
+Judged only the changes since round 1, from the diff; the page was not run.
+
+- Finding 1, closed: the guess is now checked "with the years in the list". The list gives the answer: 2020s, 7 of 25 events (2010s: 4). Polish only: the text does not say that the timeline is a selection of events.
+- Finding 2, closed: the era names are gone from the bar, `model.js` and `sim.js`. The table's three eras are now the only set on the page.
+- Finding 3, closed: "A robot helicopter, an uncrewed spacecraft and, in 2026, four people on Artemis II" and "2021 to 2026" agree with the Artemis II card (1 to 10 April 2026, four people on board).
+- Philae: the new drawing shows a lander on grey ground with no parachute, which is right for a comet with no atmosphere to slow a lander. The alt text matches. Huygens and Mars Pathfinder keep the drawing with a parachute, which both used.
+- Still open as polish: "Where: Earth orbit" does not cover the Webb telescope.
+
+PASS
