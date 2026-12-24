@@ -1,6 +1,6 @@
 # FY9:n vastausruudut: 15 tehtävää (NYT → UUSI)
 
-Opettajan hyväksyttäväksi. Mitään ei ole vielä hyväksytty. Haara `claude/fy9-vastausrajat` jatkaa jo yhdistetystä yhteisjunasta #1946. Kaikki muutokset ovat kolmella kielellä (suomi, englanti, helppo suomi).
+Opettaja hyväksyi 23.12.2026: rivi B 884 (`docs/hyvaksynnat.md`). Viety sivuille PR:ssä #2016. Haara `claude/fy9-vastausrajat` jatkaa jo yhdistetystä yhteisjunasta #1946. Kaikki muutokset ovat kolmella kielellä (suomi, englanti, helppo suomi).
 
 "Hyväksyy ±" on poikkeama, jolla ruutu hyväksyy vastauksen. Se on vähintään 2 % ja vähintään puolet näytetyn vastauksen viimeisen numeron yksiköstä.
 

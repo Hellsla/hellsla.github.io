@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: e2cca324c1d7d9d7
+CONTENT-HASH: 9843235ae7066c73
 
-Delta review of the 23.12.2026 bank text and figure changes (fi, en, fi-easy); the rest not re-judged.
+Delta review of the changes on claude/fy9-vastausrajat against origin/main (d92d32ba7), bank fy9-ympyraliike (all three languages): the rounding in p-21's reasonableness sentence (13 to 12,5 degrees). The rest not re-judged.
 
 ## Blocking
 None.
@@ -10,5 +10,4 @@ None.
 None.
 
 ## Checked
-- p-11: the task figure now marks only r = 4 m, so the r = 8 m value and the doubling rule are not handed to the student; the graph and its description give the same data.
-- Solution sentence "agrees with the curve at r = 8 m" is honest in all three languages.
+- p-21: the sentence now agrees with the substitution line and the answer field in fi, en and fi-easy.

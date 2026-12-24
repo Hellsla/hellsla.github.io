@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: cec7480ebf9a0139
+CONTENT-HASH: 6549548e5f9e04f3
 
-Delta review (23.12.2026) of the pushed air-resistance force in lentopallo and the car diagram of s4 (force named with its side); the rest not re-judged.
+Delta review (24.12.2026, d92d32ba7 against origin/main): s1 c (limit angle rounded up to 20°: hint, answer, rubric, answer text) and two tolerances; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,7 +10,9 @@ None.
 None.
 
 ## Checked
-- 360 px captures, theory card, s4 with model answer and diagram, lentopallo: F_v tip on the body, nothing overlaps.
+- Source diff (voimat.diff).
+- voimat s1 at 360 px (all pieces); voimat s7 at 360 px, pieces 5–12. Changed lines wrap cleanly, nothing clipped.
+- 1280 px captures not opened.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

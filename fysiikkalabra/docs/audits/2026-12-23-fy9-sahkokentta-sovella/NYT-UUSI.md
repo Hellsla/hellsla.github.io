@@ -1,6 +1,6 @@
 # FY9 Sähkökenttä, Sovella itsenäisesti: korjaukset (NYT → UUSI)
 
-Opettajan hyväksyttäväksi. Mitään ei ole viety sivuille. Sarjan kahdeksalla tehtävällä ei ollut aiemmin fysiikan eikä pedagogiikan katselmointia, ja viat löytyivät nyt tehdyssä.
+Opettaja hyväksyi 23.12.2026: rivi B 891, ja tehtävän 3 c vastaus rivillä B 895 (`docs/hyvaksynnat.md`). Viety sivuille PR:ssä #2016. Sarjan kahdeksalla tehtävällä ei ollut aiemmin fysiikan eikä pedagogiikan katselmointia, ja viat löytyivät nyt tehdyssä.
 Kaikki luvut ja vastausavaimet laskettiin uudelleen: ne ovat oikein eivätkä muutu. Pisteiden määrä ei muutu.
 Taulukoissa on suomenkielinen teksti. Englanti ja selkosuomi ovat samansisältöisinä tiedostossa [KAANNOKSET.md](KAANNOKSET.md).
 Vain muuttuva kohta lauseesta on näkyvissä.
@@ -75,8 +75,8 @@ Pallot eivät ole pieniä 8 cm:n etäisyyteen verrattuna, epävarmuutta ±0,3 ei
 | Kohta 1 b, ratkaisu | Pallot ovat pieniä verrattuna etäisyyteen, joten niitä voi käsitellä pistevarauksina, ja Coulombin laki antaa voiman. | Palloja käsitellään pistevarauksina, joten Coulombin laki antaa voiman. |
 | Kohta 1 b, kysymys | Kuinka monta elektronia on siirtynyt | Kuinka monta elektronia kummastakin pallosta on siirtynyt |
 | Kohta 3 a, ratkaisu | alaspäin kaartuvalle käyrälle | laskevalle käyrälle |
-| Kohta 3 c, kriteeri | (8,8 ± 0,3) · 10⁻¹² F/m | 8,8 · 10⁻¹² F/m |
-| Kohta 3 c, ratkaisu | (8,8 ± 0,3) · 10⁻¹² F/m | 8,8 · 10⁻¹² F/m |
+| Kohta 3 c, kriteeri | (8,8 ± 0,3) · 10⁻¹² F/m | 8,9 · 10⁻¹² F/m, myös 8,8 hyväksytään (B 895) |
+| Kohta 3 c, ratkaisu | (8,8 ± 0,3) · 10⁻¹² F/m | 8,9 · 10⁻¹² F/m, myös 8,8 hyväksytään (B 895) |
 | Kohta 3 c, kriteeri (vertailu) | – | Tulosta on verrattu taulukkoarvoon. |
 | Kohta 7 a, yleinen virhe | jolloin tulokseksi tulee 50 V/cm ja yksikkö unohtuu muuttaa muotoon V/m. | ja vastaukseksi kirjoitetaan 50 V/m. Oikea on 50 V/cm = 5,0 kV/m. |
 | Kohta 1 d, hyväksytään myös | r ≈ 6,35 cm. | r ≈ 6,35 cm eli 6,4 cm. |

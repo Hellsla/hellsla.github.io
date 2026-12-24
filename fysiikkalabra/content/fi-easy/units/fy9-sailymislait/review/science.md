@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: aed020b49e2e365d
+CONTENT-HASH: 36975d99026ae72c
 
-Delta review of the wording of the collision data task, the bumper figure without the answer, the chart picture of a bounce and the tolerances of s7 and s8; the rest not re-judged.
+Delta review of the cyclist task of inquiry.json (initial speed 3.0 to 5.0 m/s, answer, mistake values, solution); the Sovella tasks did not change (plain Finnish); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- s8 b starts from the impulse of part a, and s7 d from the friction force of part b, but neither says so, and both now show an answer field. A correct method from a wrong a or b is then marked wrong, against the rule that a continuation has no field. Proposal: add ("fy9-sailymislait-s8", "b") and ("fy9-sailymislait-s7", "d") to scripts/practice.py LONG_CHECK_SKIP (outside this unit's hash).
+None.
 
 ## Checked
-- Recomputed: s7 2.039 m, −15 J, 2.5 N, 5.0 and 6.325 m/s, d 5.0 m/s; s8 5.4 N s, 12.558 m/s, 33.91 J, 8.038 m, −6.49 J, 0.998 N.
-- Tolerance 3 % typed on the page: 2.0, 2.04, 5.0, 5.4, 12.6 and 13 accepted; 4.1, 6.0 and 20 (s7 a), 5.5 (s7 d, friction not scaled with the mass), 10.8 and 5400 (s8 a) rejected; 12 (s8 b) is "close".
-- Data task: 0.03456 J and 0.02016 J, 41.7 %; the energies are not nearly equal, so the new wording is right.
-- Bumper figure: both areas 2/π · 80 N · 0.0393 s = 2/π · 20 N · 0.157 s = 2.0 N s; peaks and durations agree with the correct option; neither figure nor description gives the equality away.
-- Bounce picture: the ball touches the wall, the wall's force points away from the wall with its tip on the ball, v towards and v′ away from the wall.
-- The plain Finnish text has the same changed numbers as the other two languages (answers and tolerances compared by script).
+- Recomputed: v² = 25.0 + 431.6 − 258.8 = 197.8 m²/s², v = 14.06 m/s ≈ 14 m/s = 50.6 ≈ 51 km/h. Without resistance √456.6 = 21.37 m/s; mgh = 18.3 kJ, of which 11 kJ is more than half.
+- Mistake values: resistance left out 21.37, its work added 26.75, root not taken 197.8, initial speed left out √172.8 = 13.15 m/s. Each feedback names the error that gives its number.
+- Field (2 %, shown 14 gives ±0.5): 14, 14.06, 14.1 and 51 km/h accepted; 13 and 13.15 are wrong and open the new initial-speed feedback (range 12.89–13.41, no overlap with the accepted 13.56–14.56); 15 wrong.
+- No 3.0 m/s, 13.48 or 181.8 is left in the task; hints fit unchanged.
+- The earlier polish item is settled: s7 d and s8 b are in LONG_CHECK_SKIP.
+- Every changed plain Finnish sentence was read against the Finnish: same claims, conditions and numbers (numbers of solutions and tasks also compared by script).

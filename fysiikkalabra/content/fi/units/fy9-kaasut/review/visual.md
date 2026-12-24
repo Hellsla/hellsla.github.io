@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 5cc0f2c874c46565
+CONTENT-HASH: c082c50a4c9ad65a
 
-Delta review (23.12.2026) of the s5 b model answer, warm air: the last relation is now two inline formulas, breaking before ≈; the rest not re-judged.
+Delta review (24.12.2026, d92d32ba7 against origin/main): one Sovella answer tolerance (0.03 to 0.02); no displayed text, formula or figure changed; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,7 +10,7 @@ None.
 None.
 
 ## Checked
-- s5b-fi-360, -390, -1280: formula fully visible at full size, nothing clipped; breaks before ≈ at 360/390 px, one line at 1280 px.
+- Source diff only (kaasut.diff); no capture opened, nothing visible changes.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
