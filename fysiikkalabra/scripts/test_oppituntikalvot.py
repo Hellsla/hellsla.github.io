@@ -91,7 +91,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--shots"); ap.add_argument("--jobs", type=int, default=(os.cpu_count() or 2) * 3 // 2, help="decks tested at a time")
     ap.add_argument("--deck", help="one deck only, without the checks of the template (what a parallel run starts)")
+    ap.add_argument("--shard", default="0/1", help="i/n: every n-th deck of the sorted list from the i-th (CI's jobs: each deck in exactly one); the checks of all decks together and of the template run in shard 0")
     a = ap.parse_args()
+    si, sn = (int(x) for x in a.shard.split("/"))
+    if not 0 <= si < sn: ap.error(f"--shard {a.shard}: not i/n with 0 <= i < n")
     paths = ok.sources()
     if a.deck:
         paths = [p for p in paths if p.parent.name == a.deck]
@@ -100,6 +103,16 @@ def main():
         browser(paths, a.shots, template=False)
         return report()
     check("there is at least one deck", paths)
+    mine = sorted(paths)[si::sn]
+    if sn > 1: print(f"shard {a.shard}: {len(mine)} of {len(paths)} decks: {' '.join(p.parent.name for p in mine)}")
+    if si == 0: together()
+    parallel(mine, a.shots, max(1, a.jobs))
+    if si == 0: browser([], a.shots)     # the kinds of slide that no deck may happen to have
+    report()
+
+
+def together():
+    """What is checked of all decks together, without a browser."""
     english()
     linked = [f.relative_to(ROOT).as_posix() for d in ("templates", "content", "assets/shared/esitykset") for f in (ROOT / d).rglob("*")
               if f.suffix in (".html", ".js", ".md") and f.is_file() and "vendor" not in f.parts and re.search(r"""["'(/]kalvot/[a-z]+\d*-\d+""", f.read_text(errors="ignore"))]
@@ -109,9 +122,6 @@ def main():
     check("no script (the search index and the front pages among them) writes an address of a deck", not others, others)
     unlisted()
     published()
-    parallel(paths, a.shots, max(1, a.jobs))
-    browser([], a.shots)                 # the kinds of slide that no deck may happen to have
-    report()
 
 
 def report():
