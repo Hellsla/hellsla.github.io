@@ -76,6 +76,8 @@ if (ROOT / "assets/units").is_dir():                          # the local course
     shutil.copytree(ROOT / "assets/units", SITE / "units", dirs_exist_ok=True)
 if (ROOT / "assets/audio").is_dir():                          # recorded read-aloud (scripts/readaloud_audio.py): the manifests audio/fi/<page>.json, read by readaloud.js; the mp3 files are in Hellsla/ruukkilabra-audio and join the published site in the deploy
     shutil.copytree(ROOT / "assets/audio", SITE / "audio", dirs_exist_ok=True)
+if (ROOT / "assets/shared/sim-esikatselu").is_dir():          # the simulations' preview pictures (scripts/sim_esikatselu.py, work queue 86.6); the gallery (86.7) shows them
+    shutil.copytree(ROOT / "assets/shared/sim-esikatselu", SITE / "sim-esikatselu", dirs_exist_ok=True, ignore=shutil.ignore_patterns("manifest.json"))
 if module_icons.DIR.is_dir():                                 # one icon per module (scripts/module_icons.py), front page and module pages
     shutil.copytree(module_icons.DIR, SITE / module_icons.PUBLISHED, dirs_exist_ok=True)
 tpl = (TPL / "lesson.html").read_text()
@@ -610,15 +612,7 @@ def fi(x):
 def esc(s): return _h.escape(str(s), quote=True)
 
 
-def plain_tex(s):
-    """A title with LaTeX ("Teho: $P = \\Delta E/\\Delta t$") as plain text for the browser tab and link previews,
-    which cannot render maths: "Teho: P = ΔE/Δt"."""
-    def one(m):
-        f = re.sub(r"\\frac\{([^{}]*)\}\{([^{}]*)\}", r"\1/\2", m.group(1))
-        for tex, uni in (("\\Delta", "Δ"), ("\\rho", "ρ"), ("\\mu", "µ"), ("\\cdot", "·")): f = f.replace(tex + " ", uni).replace(tex, uni)
-        f = re.sub(r"\\[,;:!]", "", f)   # a thin space between factors is no comma in the tab: "v = g\\,t" -> "v = gt"
-        return f.replace("\\", "")
-    return re.sub(r"\$([^$]+)\$", one, s)
+plain_tex = courses.plain_tex   # titles with LaTeX as plain text (tab, link previews)
 
 
 def texts(html):
@@ -1880,7 +1874,7 @@ def build_language(lang):
     global SIM_PAGE
     SIM_PAGE = simulaatiogalleria.PAGE if sim_mods else None
     if sim_mods:
-        (out / simulaatiogalleria.PAGE).write_text(page(T("simulaatiot.title"), simulaatiogalleria.body(T, sim_mods), f'<a href="index.html">{T("site.name")}</a> › {esc(T("simulaatiot.title"))}',
+        (out / simulaatiogalleria.PAGE).write_text(page(T("simulaatiot.title"), simulaatiogalleria.body(T, sim_mods, UP), f'<a href="index.html">{T("site.name")}</a> › {esc(T("simulaatiot.title"))}',
                                                         simulaatiogalleria.PAGE, T("simulaatiot.lead"), main_class="reading kaava-page sim-page"))
     # Käsitetakomo (teacher 2026-11-03, scripts/concept_cards.py): every module's cards, topics and the student's own deck
     if concept_cards.modules(concept_cards.data_lang(lang)):

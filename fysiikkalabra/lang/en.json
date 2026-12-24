@@ -3661,7 +3661,8 @@
   "simulaatiot": {
     "title": "Simulations",
     "lead": "The chapters that have a simulation, by module. A link opens the chapter's Investigate stage, where the simulation is.",
-    "link": "Simulations: the chapters that have a simulation"
+    "link": "Simulations: the chapters that have a simulation",
+    "kuva_alt": "Simulation: {{title}}"
   },
   "booklets": {
     "lead": "Printable A5 booklets: the theory and worked examples of each course in parts, so that the printer can fold and staple them. Tasks, simulations and model solutions are online: every chapter starts with a QR code to its page.",

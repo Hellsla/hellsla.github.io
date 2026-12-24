@@ -2962,10 +2962,19 @@ details .fig-row.side>.fig svg{max-width:min(100%,32rem)}
 .kc-more,.study-more{font-family:var(--sans);font-size:var(--fs-small);margin:.6rem 0 0}
 .study-sec>.study-more{max-width:var(--measure)}   /* a line of links is a paragraph too: never wider than the reading column (nain-opiskelet, check_layout line length, 2026-11-28) */
 
-/* Simulaatiogalleria (work queue 17f PR 2): simulaatiot.html, chapter tiles without a picture, so no picture column */
-.sim-page ol.lessons li.ch-card.live>.ch-box{grid-template-columns:minmax(0,1fr);grid-template-areas:"num" "title";grid-template-rows:auto 1fr;padding:.75rem 1rem .9rem;overflow:visible}
+/* Simulaatiogalleria (work queue 17f PR 2; pictures 86.7): simulaatiot.html, chapter tiles with the simulation's 3:2 preview above the text */
+.sim-page ol.lessons li.ch-card.live>.ch-box{grid-template-columns:minmax(0,1fr);grid-template-areas:"img" "num" "title";grid-template-rows:auto auto 1fr;padding:0 0 .9rem;overflow:hidden}
 .sim-page ol.lessons li.ch-card.live>.ch-box>*{margin-inline:0}
+.sim-page ol.lessons li.ch-card.live>.ch-box>*:not(.ch-img){margin-inline:1rem}
 .sim-page ol.lessons li.ch-card.live .l-num{margin-top:0}
+.sim-page ol.lessons.ch-cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr));gap:.8rem}
+.sim-page .ch-card .ch-img{aspect-ratio:3/2;border-radius:0;border-bottom:1px solid var(--line-2);margin-bottom:.6rem}
+.sim-page .ch-card .ch-img img{display:block;width:100%;height:100%}
+@media (max-width:599px){   /* a phone: a small picture beside the title, several simulations on one screen (teacher B 569) */
+  .sim-page ol.lessons li.ch-card.live>.ch-box{grid-template-columns:7.5rem minmax(0,1fr);grid-template-areas:"img num" "img title";grid-template-rows:auto 1fr;column-gap:.75rem;padding:.6rem .75rem .6rem .6rem;align-content:center}
+  .sim-page ol.lessons li.ch-card.live>.ch-box>*:not(.ch-img){margin-inline:0}
+  .sim-page .ch-card .ch-img{align-self:center;border:1px solid var(--line-2);border-radius:8px;margin:0}
+}
 /* Lähtötasotesti on fy9-koe.html (work queue 33.2, scripts/lahtotaso.py, templates/valmentaja.js part g): one test, a closed box per module (FY1-FY8) with its three
    tasks; the task boxes inside keep the look of the other closed boxes. */
 .lt{margin:1.2rem 0 0;scroll-margin-top:4.5rem}

@@ -48,7 +48,7 @@ docs/teacher-figures.tsv, docs/teacher-text.tsv) change no page: their unit test
   site/index.html, site/<COURSE>.html                          nothing (the course pages are not in the browser
                                                                steps; test_home.py checks them on every run)
   content/<lang>/lukuvinkit.json, site/<lang>/lukuvinkit.html  nothing (the reading list; test_home.py checks it)
-  assets/shared/vihkokuvitus/** (the booklet cover pictures, work queue 65), booklets/**, site/vihkot/**, site/<lang>/vihkot.html          nothing (Vihkot, the printable books; test_home.py checks it)
+  assets/shared/sim-esikatselu/** (the simulations' preview pictures, work queue 86.6; sim_esikatselu.py check), assets/shared/vihkokuvitus/** (the booklet cover pictures, work queue 65), booklets/**, site/vihkot/**, site/<lang>/vihkot.html          nothing (Vihkot, the printable books; test_home.py checks it)
   site/<lang>/korjaukset.html                                  nothing (the booklets' correction list, scripts/korjaukset.py, 45a; test_home.py checks it)
   content/<lang>/tietoa.md, site/<lang>/tietoa.html          nothing (Sivustosta, the about page; test_home.py checks it)
   content/<lang>/tietosuoja.md, site/<lang>/tietosuoja.html  nothing (Tietosuoja, the privacy page; test_home.py checks it)
@@ -108,7 +108,7 @@ SMOKE = ("fy1-1", "fy2-1", "fy3-5", "fy3-10", "fy4-14", "fy5-8", "fy5-14", "fy6-
 SMOKE_LIGHT = ("fy1-1", "fy3-5", "FY3-sovella")   # the sample of a local shared change (work queue 83.1): one page of each kind, never none
 DOCS_ONLY = re.compile(r"fysiikkalabra/docs/(?!(?:painos|lops2019|figures|clipped-formulas|assessment|coverage)/)[^/\n]+(?:/[^/\n]+)*\.(?:md|png|jpe?g|gif|webp|svg|html)")   # no page is built from these (CLAUDE.md rule 4, B 330)
 NOTHING = re.compile(rf"(?:docs/(?!visual-baseline\.tsv$).+|assets/shared/esitykset/.+|assets/shared/oppituntikalvot/.+|scripts/esitykset_tila/.+\.json|(?!content/)[^/]+\.md|(?!content/).+/README\.md|tests/models/.+|(?:news|newsletter|tips)/.+"
-                     rf"|site/(?:sims|pics|kortit|vihkot)/.+|kortit/.+|kertaus/.+|yo/.+|rutiinit/.+|scripts/vastaus_nykykaytos\.tsv|tyokalut/luokkanaytto\.html|tyokalut/kehaajastin\.html|tyokalut/(?:luokka|ahjo)/.+|content/{LANG}/FY9/pankki/.+|site/(?:{LANG}/)?valmentaja/.+|booklets/.+|haku-synonyymit\.tsv|scripts/haku_golden\.json|site/(?:{LANG}/)?haku/.+|assets/shared/vihkokuvitus/.+|content/{LANG}/(?:courses|lukuvinkit)\.json|content/{LANG}/(?:tietoa|tietosuoja)\.md|site/(?:{LANG}/)?(?:index|luvut|FY\d+(?:-valmentaja|-rutiinit)?|lukuvinkit|vihkot|korjaukset|nain-opiskelet|tietoa|tietosuoja|kasitteet|kaavat|simulaatiot|yo-sekoitin)\.html|site/(?:{LANG}/)?fy9-minikoe-[a-z0-9-]+\.html)")
+                     rf"|site/(?:sims|pics|kortit|vihkot)/.+|kortit/.+|kertaus/.+|yo/.+|rutiinit/.+|scripts/vastaus_nykykaytos\.tsv|tyokalut/luokkanaytto\.html|tyokalut/kehaajastin\.html|tyokalut/(?:luokka|ahjo)/.+|content/{LANG}/FY9/pankki/.+|site/(?:{LANG}/)?valmentaja/.+|booklets/.+|haku-synonyymit\.tsv|scripts/haku_golden\.json|site/(?:{LANG}/)?haku/.+|assets/shared/vihkokuvitus/.+|assets/shared/sim-esikatselu/.+|site/sim-esikatselu/.+|content/{LANG}/(?:courses|lukuvinkit)\.json|content/{LANG}/(?:tietoa|tietosuoja)\.md|site/(?:{LANG}/)?(?:index|luvut|FY\d+(?:-valmentaja|-rutiinit)?|lukuvinkit|vihkot|korjaukset|nain-opiskelet|tietoa|tietosuoja|kasitteet|kaavat|simulaatiot|yo-sekoitin)\.html|site/(?:{LANG}/)?fy9-minikoe-[a-z0-9-]+\.html)")
 
 
 def git(*a):
