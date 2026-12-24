@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 899f7beeabe660eb
+CONTENT-HASH: 1cb5823e0eff00d3
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] figure kitka-tosi (17-21), 390 px: to scale, $\overline{F}_\mu$ on the slope is barely more than its arrowhead; it still reads with its label.
+- [Minor] L2-09 vs L2-01 (tasks 17-17, 17-9), force diagrams: the same scale's normal force is drawn upwards from the surface in one and arriving from below in the other (`työntö`) — draw both the same way.
+- [Minor] L2-09 force diagram: to scale, $\overline{N}$ is only about 7 % shorter than $\overline{G}$, hard to see on a phone; the text beside it states it, so no change is needed to the scale.
 
 ## Checked
-- Own 390 px captures with solutions open: tasks 17-9 and 17-21; kitka-tosi at 2x.
-- 17-9: answer $1{,}1\,\text{m/s}^2$ and its precision reason read naturally and render.
-- kitka-tosi: forces, friction direction, $\overline{a}$ arrows and labels clear; matches the Voimakuvio text.
-- No .katex-error, no horizontal overflow. Tolerance-only changes have no visible effect. 1280 px not captured.
+- Delta: own captures of task 17-17 (L2-09) from preview/, answer and solution open, at 360 and 390 px, plus a 3x close-up of its diagram (made from the fi-easy page, same spec) and its SVG arrow coordinates.
+- Arrow ratio 0,93 matches 550 N / 588,6 N; labels legible, colours right, nothing clipped; no .katex-error, no horizontal overflow; description matches.
+- Other tasks, contact sheets and 1280 px not looked at.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5
