@@ -1,0 +1,112 @@
+diff --git a/fysiikkalabra/assets/pics/fy14/fy14-confinement-concepts-icf.webp b/fysiikkalabra/assets/pics/fy14/fy14-confinement-concepts-icf.webp
+index 42d16781d5..6e4690cce3 100644
+Binary files a/fysiikkalabra/assets/pics/fy14/fy14-confinement-concepts-icf.webp and b/fysiikkalabra/assets/pics/fy14/fy14-confinement-concepts-icf.webp differ
+diff --git a/fysiikkalabra/content/en/units/fy14-confinement-concepts/unit.md b/fysiikkalabra/content/en/units/fy14-confinement-concepts/unit.md
+index 0c46e8c286..bfed830a81 100644
+--- a/fysiikkalabra/content/en/units/fy14-confinement-concepts/unit.md
++++ b/fysiikkalabra/content/en/units/fy14-confinement-concepts/unit.md
+@@ -14,7 +14,7 @@ The earliest fusion machines of the 1950s were **pinches**. In a **Z-pinch** a l
+   <image href="pics/fy14/fy14-confinement-concepts-pinch.webp" x="0" y="1.2" width="600" height="406.2" preserveAspectRatio="none"/>
+   <foreignObject x="14" y="7.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Z-pinch}$</div></foreignObject>
+   <foreignObject x="290" y="99.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$I$</span></div></foreignObject>
+-  <foreignObject x="548" y="43.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
++  <foreignObject x="472" y="43.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+   <foreignObject x="423" y="25.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+   <foreignObject x="14" y="207.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{theta-pinch}$</div></foreignObject>
+   <foreignObject x="244" y="213.5" width="186" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$I\ \text{around the tube}$</div></foreignObject>
+diff --git a/fysiikkalabra/content/en/units/fy14-fusion-reactions/unit.md b/fysiikkalabra/content/en/units/fy14-fusion-reactions/unit.md
+index 5ee409d572..e5c31c8b44 100644
+--- a/fysiikkalabra/content/en/units/fy14-fusion-reactions/unit.md
++++ b/fysiikkalabra/content/en/units/fy14-fusion-reactions/unit.md
+@@ -106,7 +106,9 @@ Two nuclei are both positive, so they repel each other. To fuse, they must come
+   <rect x="72" y="359.5" width="54" height="22" fill="#b2f2bb"/>
+   <line x1="130" y1="112" x2="126" y2="382" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+   <line x1="74" y1="382" x2="126" y2="382" stroke="#2b8a3e" stroke-width="3" stroke-linecap="butt"/>
+-  <foreignObject x="142" y="319.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{strong force}$</span></div></foreignObject>
++  <line x1="154" y1="338" x2="111" y2="361.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
++  <path d="M102,366 L109.5,356.5 L114,365 Z" fill="#2b8a3e" stroke-linejoin="round"/>
++  <foreignObject x="158" y="319.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{strong force}$</span></div></foreignObject>
+   <polyline points="130,112 133,123 135.5,133.5 138.5,143 141.5,151.5 144,159.5 147,167 150,173.5 152.5,180 155.5,186 158.5,191.5 161,197 164,201.5 167,206.5 169.5,210.5 172.5,215 175.5,218.5 178,222.5 181,226 184,229.5 186.5,232.5 189.5,235.5 192.5,238.5 195,241 198,244 201,246.5 203.5,248.5 206.5,251 209.5,253 212,255.5 215,257.5 218,259.5 220.5,261 223.5,263 226.5,265 229,266.5 232,268 235,269.5 237.5,271.5 240.5,272.5 243.5,274 246,275.5 249,277 252,278 254.5,279.5 257.5,280.5 260.5,282 263,283 266,284 269,285 271.5,286 274.5,287 277.5,288 280,289 283,290 286,291 288.5,292 291.5,293 294.5,293.5 297,294.5 300,295.5 303,296 305.5,297 308.5,297.5 311.5,298.5 314,299 317,300 320,300.5 322.5,301 325.5,302 328.5,302.5 331,303 334,303.5 337,304 339.5,305 342.5,305.5 345.5,306 348,306.5 351,307 354,307.5 356.5,308 359.5,308.5 362.5,309 365,309.5 368,310 371,310.5 373.5,311 376.5,311.5 379.5,312 382,312.5 385,313 388,313 390.5,313.5 393.5,314 396.5,314.5 399,315 402,315 405,315.5 407.5,316 410.5,316.5 413.5,316.5 416,317 419,317.5 422,317.5 424.5,318 427.5,318.5 430.5,318.5 433,319 436,319.5 439,319.5 441.5,320 444.5,320.5 447.5,320.5 450,321 453,321 456,321.5 458.5,321.5 461.5,322 464.5,322.5 467,322.5 470,323" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+   <foreignObject x="138" y="92.5" width="107" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$0.48\ \text{MeV}$</span></div></foreignObject>
+   <foreignObject x="250" y="174" width="76" height="62" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$U = \dfrac{ke^2}{r}$</span></div></foreignObject>
+@@ -115,8 +117,8 @@ Two nuclei are both positive, so they repel each other. To fuse, they must come
+   <line x1="358" y1="308.5" x2="134" y2="308.5" stroke="#1971c2" stroke-width="3" stroke-linecap="butt" stroke-dasharray="8 7"/>
+   <line x1="150" y1="308.5" x2="139" y2="308.5" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+   <path d="M126,308.5 L140,302 L140,314.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+-  <foreignObject x="162" y="270" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{tunnelling}$</span></div></foreignObject>
+-  <foreignObject x="325" y="320" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{fast nucleus}$</span></div></foreignObject>
++  <foreignObject x="138" y="274" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{tunnelling}$</span></div></foreignObject>
++  <foreignObject x="325" y="272" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{fast nucleus}$</span></div></foreignObject>
+ </svg>
+ 
+ The temperature of the Sun's core is about $15.7$ million kelvin. There, the average kinetic energy of a nucleus is only $\frac{3}{2}kT \approx 2\ \text{keV}$, more than $200$ times too little. By classical physics, practically no nucleus would ever get over the barrier, and the Sun could not shine.
+diff --git a/fysiikkalabra/content/en/units/fy14-plasma/unit.md b/fysiikkalabra/content/en/units/fy14-plasma/unit.md
+index 305c767b30..12430b79c9 100644
+--- a/fysiikkalabra/content/en/units/fy14-plasma/unit.md
++++ b/fysiikkalabra/content/en/units/fy14-plasma/unit.md
+@@ -53,10 +53,10 @@ When a gas is heated, its particles move faster and collide harder. At high enou
+   <circle cx="504" cy="72" r="5" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+   <line x1="498" y1="75.5" x2="488.5" y2="81.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+   <path d="M482.5,85 L487.5,77.5 L491,84 Z" fill="#1971c2" stroke-linejoin="round"/>
+-  <circle cx="560" cy="150" r="9" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+-  <circle cx="577" cy="158" r="5" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+-  <line x1="573" y1="163.5" x2="566.5" y2="172.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+-  <path d="M562.5,178.5 L564,169.5 L570,174 Z" fill="#1971c2" stroke-linejoin="round"/>
++  <circle cx="545" cy="150" r="9" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
++  <circle cx="572" cy="158" r="5" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
++  <line x1="567.5" y1="163.5" x2="561" y2="172.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
++  <path d="M557,178.5 L559,169.5 L564.5,174 Z" fill="#1971c2" stroke-linejoin="round"/>
+   <circle cx="470" cy="160" r="9" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+   <circle cx="484.5" cy="184" r="5" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+   <line x1="478" y1="181" x2="468.5" y2="176" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+diff --git a/fysiikkalabra/lessons/units/fy14-confinement-concepts/figures.py b/fysiikkalabra/lessons/units/fy14-confinement-concepts/figures.py
+index eb209ad0b1..d663a7c1d9 100644
+--- a/fysiikkalabra/lessons/units/fy14-confinement-concepts/figures.py
++++ b/fysiikkalabra/lessons/units/fy14-confinement-concepts/figures.py
+@@ -99,7 +99,7 @@ def pinches():
+     for x in (135, 275, 415):
+         f.arrow(x, y0 - 82, x, y0 - 32, F_COL, 4, 14)
+         f.arrow(x, y0 + 82, x, y0 + 32, F_COL, 4, 14)
+-    f.tex(548, y0 - 52, r"\overline{B}", "start", color=B_COL)
++    f.tex(472, y0 - 52, r"\overline{B}", "start", color=B_COL)
+     f.tex(423, y0 - 70, r"\overline{F}", "start", color=F_COL, bg=True)
+     f.tex(14, 222, r"\text{theta-pinch}", "start")
+     y1 = 310
+diff --git a/fysiikkalabra/lessons/units/fy14-fusion-reactions/figures.py b/fysiikkalabra/lessons/units/fy14-fusion-reactions/figures.py
+index ffb1867831..cf2493b5a3 100644
+--- a/fysiikkalabra/lessons/units/fy14-fusion-reactions/figures.py
++++ b/fysiikkalabra/lessons/units/fy14-fusion-reactions/figures.py
+@@ -108,7 +108,8 @@ def barrier():
+     f.rect(ax.X(0) + 2, ax.Y(0) - 0.5, ax.X(r0 - 0.2) - ax.X(0) - 2, 22, GOOD_LIGHT, None)
+     f.line(ax.X(r0), ax.Y(KE2 / r0), ax.X(r0 - 0.2), ax.Y(0) + 22, GOOD, 3)
+     f.line(ax.X(0.2), ax.Y(0) + 22, ax.X(r0 - 0.2), ax.Y(0) + 22, GOOD, 3)
+-    f.tex(ax.X(r0) + 12, ax.Y(0) - 26, r"\text{strong force}", "start", color=GOOD, size=24, bg=True)
++    f.arrow(ax.X(r0) + 24, ax.Y(0) - 22, ax.X(1.6), ax.Y(0) + 6, GOOD, 2.5, 11)
++    f.tex(ax.X(r0) + 28, ax.Y(0) - 26, r"\text{strong force}", "start", color=GOOD, size=24, bg=True)
+     ax.curve(lambda r: KE2 / r, r0, 20, HOT, 3.5)
+     f.tex(ax.X(r0) + 8, ax.Y(KE2 / r0) - 4, rf"{KE2 / r0:.2f}\ \text{{MeV}}", "start", color=HOT, bg=True)
+     f.tex(ax.X(9), ax.Y(0.30), r"U = \dfrac{ke^2}{r}", "start", color=HOT, bg=True)
+@@ -117,8 +118,8 @@ def barrier():
+     ax.point(rt, E, COLD)
+     f.line(ax.X(rt), ax.Y(E), ax.X(r0) + 4, ax.Y(E), COLD, 3, "8 7")
+     f.arrow(ax.X(r0 + 1.0), ax.Y(E), ax.X(r0) - 4, ax.Y(E), COLD, 3, 14)
+-    f.tex(ax.X(r0 + 1.6), ax.Y(E) - 24, r"\text{tunnelling}", "start", color=COLD, size=24, bg=True)
+-    f.tex(ax.X(20), ax.Y(E) + 26, r"\text{fast nucleus}", "end", color=COLD, size=24, bg=True)
++    f.tex(ax.X(r0 + 0.4), ax.Y(E) - 20, r"\text{tunnelling}", "start", color=COLD, size=24, bg=True)
++    f.tex(ax.X(20), ax.Y(E) - 22, r"\text{fast nucleus}", "end", color=COLD, size=24, bg=True)
+     return f.svg()
+ 
+ 
+diff --git a/fysiikkalabra/lessons/units/fy14-plasma/figures.py b/fysiikkalabra/lessons/units/fy14-plasma/figures.py
+index 40b6a43c23..67a0413c5d 100644
+--- a/fysiikkalabra/lessons/units/fy14-plasma/figures.py
++++ b/fysiikkalabra/lessons/units/fy14-plasma/figures.py
+@@ -146,7 +146,7 @@ def ionisation():
+     f.circle(356, 86, 5, COLD, WHITE, 1.5)
+     f.tex(300, 232, r"\geq 13.6\ \text{eV}", "middle")
+     # plasma
+-    pts = ((450, 80, 1, 0.4), (520, 95, -1, 0.7), (560, 150, 0.3, -1), (470, 160, 1, -0.6), (520, 215, -0.8, -0.8), (440, 230, 0.6, 1))
++    pts = ((450, 80, 1, 0.4), (520, 95, -1, 0.7), (545, 150, 0.3, -1), (470, 160, 1, -0.6), (520, 215, -0.8, -0.8), (440, 230, 0.6, 1))
+     for k, (px, py, dx, dy) in enumerate(pts):
+         f.circle(px, py, 9, HOT, WHITE, 2)
+         L = math.hypot(dx, dy)
