@@ -1,13 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 78cbc085624c921e
+CONTENT-HASH: bf7f7fd86b756f72
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- fy1-s1 d, tick 1: the interval is 0.4-2.0 s only, though part b also accepts points from 0.6 s (as before).
+- fy1-s1 b: the solution accepts a slope from a software fit, but the graph_read tick asks for two points read from the line (shared text, not changed here).
 
 ## Checked
-- This is a delta review, not a new full review. It rests on the full audit in audit-science.md (version ba50dc23ba762251, FAIL (fy1-s2)) and judges only the lines changed since then, read with their tasks, rubrics and solutions. No page was built and no captures were viewed.
-- fy1-s2, accepted answers, bullet 1: now "the difference is not clearly larger than the uncertainty". Recomputed: means 2.37 s and 2.40 s, difference 0.03 s; standard errors 0.031 s and 0.025 s, for the difference 0.040 s. The sentence holds against each of these and agrees with part b.
-- Everything else, stands as in the full audit.
+- Delta review of the rubric only, against main: every other field of tasks.json is unchanged (compared by script), and solutions.md and the shared criteria texts are the same as on main. No page or capture was viewed.
+- Points: every tick is 1 point, each part has the same points as before, total 41 (12 + 15 + 14).
+- Recomputed from the task tables: fit 0.800 m/s (t from 0.4 s) and 0.799 m/s (t from 0.6 s), constant term -0.16 m, 7.8 m at 10 s; means 2.37 s and 2.40 s, half ranges 0.08 s and 0.07 s, difference 0.03 s. The ticks agree.
+- s1: each tick is asked by its part and shown in the model answer.
+- s2 a: four weaknesses, each with a reason and a fix, as the task asks. b and c agree with the solution, also when the standard error is used.
+- s3: the seven 2-point criteria are each split into two acts; the only content dropped is the word "correctly" for the calculated result.
+- Translation: every tick was read against the Finnish one; act, numbers, units, tags and keys agree.

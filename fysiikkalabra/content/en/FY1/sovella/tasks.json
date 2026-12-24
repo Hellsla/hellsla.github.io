@@ -86,7 +86,7 @@
           "text": "The student's partner extends the fitted line and concludes that after $10\\,\\text{s}$ the ball is about $7.8\\,\\text{m}$ from the starting point. Evaluate this conclusion. Also evaluate the constant term of the fitted line: what does it tell about the motion of the ball?",
           "criteria": [
             {
-              "text": "I wrote that the model has been tested only between $0.4$ and $2.0\\,\\text{s}$, so extending the line to $10\\,\\text{s}$ is uncertain.",
+              "text": "I wrote that the model has been tested only over the interval $0.4\\text{–}2.0\\,\\text{s}$, so extending the line to $10\\,\\text{s}$ is uncertain.",
               "tag": "transfer",
               "points": 1
             },
