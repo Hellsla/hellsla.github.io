@@ -1,0 +1,29 @@
+[
+ {
+  "setup": "document.querySelector('#sim-root .tl-chip').click()",
+  "expr": "simState.total",
+  "expected": 25,
+  "tol": 0,
+  "note": "the timeline has 25 events, all shown at the start"
+ },
+ {
+  "setup": "document.querySelector('#sim-root .tl-chip').click()",
+  "expr": "simState.shown",
+  "expected": 25,
+  "tol": 0
+ },
+ {
+  "setup": "document.querySelector('#sim-root .tl-chip').click(); document.querySelector('#sim-root .tl-th-moon').click()",
+  "expr": "simState.shown",
+  "expected": 6,
+  "tol": 0,
+  "note": "the theme The Moon shows Apollo 8, 11, 13, 17 and Artemis I and II"
+ },
+ {
+  "setup": "document.querySelector('#sim-root .tl-chip').click(); document.querySelector('#stl-b0').click()",
+  "expr": "simState.count",
+  "expected": 1,
+  "tol": 0,
+  "note": "a pressed row opens its picture and text"
+ }
+]
