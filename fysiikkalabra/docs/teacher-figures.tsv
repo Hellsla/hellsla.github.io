@@ -1783,7 +1783,8 @@ date	figure	hash
 # Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md: fy7-15 (kuvat katsottu arkeista)
 2026-12-24	fy7-15/polarisaattorit	db9192c976d8bd3d
 2026-12-24	fy7-15/polarisaattorit-ratkaisu	470cc0bfdf9a084c
-# Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md: fy7-sovella (kuvat katsottu arkeista)
+# Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md: fy7-sovella (kuvat katsottu arkeista); nimiön "näkyvä" paikka B 991:n mukaan
 2026-12-24	fy7-sovella/fy7-s2-signal	a69d1ee8736f56dc
 2026-12-24	fy7-sovella/fy7-s4-spectrum	a8f1549c4ce0fa90
 2026-12-24	fy7-sovella/fy7-s4-fibre	c600337198daaeaf
+2026-12-24	fy7-sovella/fy7-s4-spectrum	610ccc1546a91388
