@@ -85,14 +85,16 @@ def exercise_brief(folder):
     figure bodies left out; then the levels the course asks for."""
     f = folder / "lesson.md"
     text = f.read_text() if f.exists() else ""
+    local = i18n.strings(courses.lang_of(folder)).get("sections", {})      # a translation's headings (lang "sections"; 103.5)
+    wanted = [local.get(s, s) for s in BRIEF_SECTIONS]
     parts = [m.group(0).strip() for m in re.finditer(r"^## (.+?)$.*?(?=^## |\Z)", text, re.S | re.M)
-             if m.group(1).split(":")[0].strip() in BRIEF_SECTIONS]
+             if m.group(1).split(":")[0].strip() in wanted]
     body = SVG.sub(lambda m: "<!-- figure omitted -->", "\n\n".join(parts))
     body = re.sub(r"<foreignObject.*?</foreignObject>|<(?:div|figure|figcaption)[^>]*>|</(?:div|figure|figcaption)>", "", body, flags=re.S)
     levels = courses.course(courses.course_of(folder.name))["exercise_levels"]
     plan = bank_plan(folder.name)
     return (plan + f"\n## Exercise brief: the lesson as far as the exercises need it\nFrom `{f.relative_to(ROOT)}` "
-            f"({', '.join(BRIEF_SECTIONS)}; figures left out). Use its symbols and notation; an exercise needs nothing the lesson does not teach "
+            f"({', '.join(wanted)}; figures left out). Use its symbols and notation; an exercise needs nothing the lesson does not teach "
             f"(Level 3 may combine it with the prerequisites or an unfamiliar context). Do not open the lesson file, inquiry.json or the simulation.\n\n"
             f"Levels in this course, at least: {', '.join(f'{k} {v}' for k, v in levels.items())}, {courses.course(courses.course_of(folder.name))['exercise_total']} in all "
             f"(CLAUDE.md \"Exercise levels\" and the exercise bank; ids `{folder.name}-L<level>-NN`; schema with `choices`, `data` and `kind` in README \"Exercise schema\").\n\n"
@@ -687,14 +689,32 @@ def batch(ids, role, lang=courses.SOURCE_LANG):
     print(f"{f.relative_to(ROOT)}: {len(ids) - len(skipped)} lessons, {len(out.encode())} bytes ≈ {len(out.encode()) // 4} tokens" + (f"; not in it: {'; '.join(skipped)}" if skipped else ""))
 
 
+def arguments(argv):
+    """(id or None, {option: value or True}) in any order (work queue 103.9), or None for anything the usage text does not name."""
+    positional, opts, k = [], {}, 0
+    while k < len(argv):
+        x = argv[k]
+        if x in ("--exercises", "--fix", "--audit"): opts[x] = True
+        elif x in ("--role", "--lang", "--batch") and k + 1 < len(argv) and not argv[k + 1].startswith("--"): opts[x] = argv[k + 1]; k += 1
+        elif x.startswith("-"): return None
+        else: positional.append(x)
+        k += 1
+    if opts.get("--role") not in ("science", "pedagogy", "visual", "developer"): return None
+    if "--batch" in opts:
+        return (None, opts) if not positional and set(opts) <= {"--batch", "--role", "--lang"} and opts["--role"] != "developer" else None
+    return (positional[0], opts) if len(positional) == 1 else None
+
+
 if __name__ == "__main__":
-    a = sys.argv[1:]
-    if len(a) in (4, 6) and a[0] == "--batch" and a[2] == "--role" and a[3] in ("science", "pedagogy", "visual"):
-        batch(a[1].split(","), a[3], *(a[5:6] if a[4:5] == ["--lang"] else [])); sys.exit(0)
-    if len(a) < 3 or a[1] != "--role" or a[2] not in ("science", "pedagogy", "visual", "developer"): sys.exit(__doc__)
-    lang = a[a.index("--lang") + 1] if "--lang" in a else courses.SOURCE_LANG   # a translation is a lesson of its own (README "Languages")
-    if a[2] == "visual":
-        if not any(f.name == a[0] for f in courses.lessons(lang=lang)): item_packet(a[0], lang); sys.exit(0)
-        visual_packet(courses.find_lesson(a[0], lang), "exercises" if "--exercises" in a else "lesson"); sys.exit(0)
-    if "--audit" in a and "--exercises" not in a: packet(courses.find_lesson(a[0], lang), a[2], audit=True); sys.exit(0)
-    (exercise_packet if "--exercises" in a else packet)(courses.find_lesson(a[0], lang), a[2], fix="--fix" in a)
+    parsed = arguments(sys.argv[1:])
+    if parsed is None: sys.exit(__doc__)
+    lid, o = parsed
+    role = o["--role"]
+    if "--batch" in o:
+        batch(o["--batch"].split(","), role, *([o["--lang"]] if "--lang" in o else [])); sys.exit(0)
+    lang = o.get("--lang", courses.SOURCE_LANG)   # a translation is a lesson of its own (README "Languages")
+    if role == "visual":
+        if not any(f.name == lid for f in courses.lessons(lang=lang)): item_packet(lid, lang); sys.exit(0)
+        visual_packet(courses.find_lesson(lid, lang), "exercises" if "--exercises" in o else "lesson"); sys.exit(0)
+    if "--audit" in o and "--exercises" not in o: packet(courses.find_lesson(lid, lang), role, audit=True); sys.exit(0)
+    (exercise_packet if "--exercises" in o else packet)(courses.find_lesson(lid, lang), role, fix="--fix" in o)

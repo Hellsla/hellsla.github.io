@@ -237,6 +237,23 @@ code, out = run(t, "review_packet.py", LESSON, "--role", "science", "--exercises
 expect("exercise packet: the brief (formula sections, worked example) and the exercise files, not the lesson or the simulation",
        code == 0 and "Exercise brief" in xs and "## Esimerkki" in xs and "## Kaava" in xs and "### answers.py" in xs and "### lesson.md" not in xs and "### sim.js" not in xs
        and "### inquiry.json" not in xs and "exercises/review/science.md" in xs and "--exercises" in xs and "<svg" not in xs, out)
+# work queue 103.9: the order of the arguments does not matter
+xp = t / "content/fi/FY3" / LESSON / "exercises/review/packet-science.md"
+code, out = run(t, "review_packet.py", "--exercises", LESSON, "--role", "science")
+expect("--exercises first: the same exercise packet, not the usage text", code == 0 and "packet-science.md" in out and xp.read_text() == xs, out[:600])
+code, out = run(t, "review_packet.py", "--role", "science", "--exercises", LESSON)
+expect("... and with the id last", code == 0 and xp.read_text() == xs, out[:600])
+for bad in (["--role", "science"], [LESSON], [LESSON, "--role", "nobody"], [LESSON, "--role", "science", "--exercise"], [LESSON, "fy3-4", "--role", "science"]):
+    code, out = run(t, "review_packet.py", *bad)
+    expect(f"wrong arguments {bad}: the usage text and a failing exit", code != 0 and "Role-specific packet" in out, out[:300])
+# work queue 103.5: the brief of a translation carries its own lesson's sections
+shutil.copytree(SRC / "content/en/FY3" / LESSON, t / "content/en/FY3" / LESSON, ignore=shutil.ignore_patterns("review"))
+git(t, "add", "."); git(t, "commit", "-qm", "english")
+for lang, heads in (("en", ("## Formula", "## Worked example", "## Common misconception", "## Summary")),):
+    code, out = run(t, "review_packet.py", LESSON, "--role", "science", "--exercises", "--lang", lang)
+    xe = (t / "content" / lang / "FY3" / LESSON / "exercises/review/packet-science.md").read_text()
+    brief = xe.partition("## Exercise brief")[2]
+    expect(f"{lang} exercise packet: the brief has the lesson's {len(heads)} sections", code == 0 and all(h in brief for h in heads), out + brief[:600])
 code, out = run(t, "review_packet.py", LESSON, "--role", "developer", "--exercises"); xd = (t / "content/fi/FY3" / LESSON / "exercises/review/packet-developer.md").read_text()
 # 0.95: the exercise bank (20+ tasks with complete solutions per chapter, 2026-11) makes the exercise files most of a lesson folder, and a
 # lesson whose figures sit on picture files (work queue 24) has no inline SVG in lesson.md, so the folder is about a quarter smaller (0.63 -> 0.85)
