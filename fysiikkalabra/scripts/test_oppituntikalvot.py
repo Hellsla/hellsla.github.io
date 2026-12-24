@@ -9,7 +9,7 @@ address outside the folder; no page of the site's sources and not the presentati
 Browser: at 1920x1080 (full screen: no bar, no padding) no console error, nothing outside its slide or scrolled, running
 text at least 36 px and figure labels at least as large as the running text; the simulation's frame is loaded only on its slide, and Page Down
 from inside it moves the deck; at 390 px no sideways scroll of the page; printed, every step is shown."""
-import argparse, concurrent.futures, functools, http.server, json, os, pathlib, re, shutil, socketserver, subprocess, sys, tempfile, threading
+import argparse, concurrent.futures, functools, http.server, inspect, json, os, pathlib, re, shutil, socketserver, subprocess, sys, tempfile, threading
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -158,7 +158,8 @@ def published():
     """Every language of the decks is published (B 879, B 914, B 928); each page is noindex and not in the sitemap."""
     import deploy_site
     build = (ok.ROOT / "scripts/build.py").read_text(encoding="utf-8")
-    check("build: the lesson slides are written in every language", re.findall(r"oppituntikalvot\.write\(([^)]*)\)", build) == ["SITE"])
+    check("build: the lesson slides are written in every language", re.findall(r"oppituntikalvot\.write\(([^)]*)\)", build) == ["SITE, only"])   # only: the one lesson of a single-lesson build, None in a full build; no language is chosen
+    check("write: the second argument is a lesson, not a language", list(inspect.signature(ok.write).parameters) == ["out", "lesson", "lang"])
     with tempfile.TemporaryDirectory() as tmp:
         made = ok.write(tmp)
         out = pathlib.Path(tmp)
