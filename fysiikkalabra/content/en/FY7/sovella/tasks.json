@@ -263,7 +263,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$v_\\text{min} \\approx 3.2\\,\\text{m/s} \\approx 12\\,\\text{km/h}$"
+              "detail": "At least about $12\\,\\text{km/h}$ ($3.2\\,\\text{m/s}$ before rounding up)"
             }
           ]
         },

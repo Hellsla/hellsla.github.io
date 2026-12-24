@@ -133,7 +133,7 @@ def steel_spectrum():
               xlabel=r"\lambda\ (\mu\text{m})", ylabel=r"\text{suhteellinen intensiteetti}", xfmt=lambda v: str(int(v)) if v == int(v) else "",
               yfmt=lambda v: f"{v:.1f}".replace(".", "{,}"))
     ax.area([(0.38, 0), (0.38, 1.1), (0.75, 1.1), (0.75, 0)], "#be4bdb", 0.18)
-    f.tex(ax.X(0.1), ax.Y(1.04), r"\text{näkyvä}", "start", INK, size=28)
+    f.tex(ax.X(0.86), ax.Y(1.04), r"\text{näkyvä}", "start", INK)
     ax.curve(lambda l: planck(l, T) / peak if l > 0.2 else 0, 0.25, 6, INK, 3, steps=400)
     return f.svg()
 
@@ -164,7 +164,7 @@ def fibre_angles():
     f.path(f"M{n(x0 - 60)},{yc} A60,60 0 0 1 {n(x0 - 60 * math.cos(th))},{n(yc + 60 * math.sin(th))}", stroke=INK, w=1.5)
     f.tex(x0 - 72, yc + 22, r"\theta", "end", size=32)
     f.path(f"M{n(x0 + 60)},{yc} A60,60 0 0 0 {n(x0 + 60 * math.cos(be))},{n(yc - 60 * math.sin(be))}", stroke=INK, w=1.5)
-    f.tex(x0 + 70, yc - 16, r"\beta", "start", size=32)
+    f.tex(x0 + 82, yc - 14, r"\beta", "start", size=32)
     f.path(f"M{n(hx)},{yt + 46} A46,46 0 0 1 {n(hx - 46 * math.sin(math.pi / 2 - be))},{n(yt + 46 * math.cos(math.pi / 2 - be))}", stroke=INK, w=1.5)
     f.tex(hx - 24, yt + 68, r"\alpha_\text{r}", "end", size=32)
     return f.svg()
