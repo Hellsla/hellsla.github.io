@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3b43b96a5b61d54f
+CONTENT-HASH: 1fdc5783415d5536
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: four-digit intermediate values in the path-difference task now let a student reproduce lambda and both frequency estimates; the answer is unchanged.
-- The ratio check 0,5994/0,1994 = 3,0 and the closing estimate comparison stay consistent.
+- Full packet read; levels follow the rubric.
+- Situations precede questions; the data needed are given.
+- Solutions can be followed step by step.
+- New solution figure fy5-12/matkaero-ratkaisu (L3-01): legible at 360 px, has a description, agrees with the solution.
+- The figure appears only in the solution, so it discloses nothing before the student answers.

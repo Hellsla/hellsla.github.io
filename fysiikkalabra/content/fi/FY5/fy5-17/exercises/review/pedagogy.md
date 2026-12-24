@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7ef53ef3953e61af
+CONTENT-HASH: ce116d3edd01ae65
 
 ## Blocking
 
 ## Polish
-- solutions.md (fy5-17-L3-02, Järkevyys) — the check reasons only about the depth of the interface, while the question now asks the muscle thickness; add one sentence on the thickness itself, e.g. "Lihaskerros on siis ohuempi kuin rasvakerros, koska lihakselle jää ajasta vain $24{,}8\,\mu\text{s}$."
-- solutions.md (fy5-17-L3-02, Vastaus) — the bracketed remark on figures is hard to read; write "$1{,}96\,\text{cm}$ eli noin $2{,}0\,\text{cm}$."
+- content/fi/FY5/fy5-17/exercises/exercises.json:150 — "20 ms kuluttua" — "$20\,\text{ms}$:n kuluttua".
+- content/fi/FY5/fy5-17/exercises/solutions.md:59 — sulkuhuomautus on sekava — "(nopeuksien tarkkuus riittäisi vain kahteen merkitsevään numeroon, $170\,\text{km}$; tässä annetaan välitulos $168\,\text{km}$)".
 
 ## Checked
-- Delta judged: L3-02 question, answer, tolerance, solution and answers.py.
-- The new question is last, unambiguous, and needs the same two-layer reasoning, so level 3 holds.
-- A student who rounds to two figures ($2{,}0\,\text{cm}$) is inside the tolerance $0{,}021$.
-- The solution shows the fat time, the remaining time, the thickness and the unit conversion.
+- Full packet read; levels follow the rubric.
+- Situations precede questions; the data needed are given.
+- Solutions can be followed step by step.
+- New solution figure fy5-17/pulssit (L2-03): legible at 360 px, has a description, agrees with the 260 µs interval.
+- The figure appears only in the solution.

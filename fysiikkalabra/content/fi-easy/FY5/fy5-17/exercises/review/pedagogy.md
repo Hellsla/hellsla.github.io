@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0cf97d29a0209434
+CONTENT-HASH: 68c373928d6d4228
 
 ## Blocking
 
 ## Polish
+- content/fi-easy/FY5/fy5-17/exercises/exercises.json:150 — "20 ms kuluttua" — "$20\,\text{ms}$:n kuluttua".
+- content/fi-easy/FY5/fy5-17/exercises/solutions.md:59 — sulkuhuomautus on sekava — "(Nopeudet on annettu kahden numeron tarkkuudella, joten tarkkuus riittää arvoon $170\,\text{km}$. Tässä näytetään välitulos $168\,\text{km}$.)"
 
 ## Checked
-- Delta only: L2-09 and L3-02 texts, answers, tolerances, solutions and answers.py.
-- L2-09 asks for the depth gap between boundaries A and C; the figure and its description give both echo times and no depth.
-- The mistake value matches the forgotten round trip.
-- L3-02 asks for the muscle layer's thickness, still a two-layer level 3 task; $2{,}0\,\text{cm}$ stays within the tolerance.
-- Solutions can be followed step by step; the Finnish is clear.
+- Full packet read; levels follow the rubric.
+- Situations precede questions; the data needed are given.
+- Solutions can be followed step by step.
+- New solution figure fy5-17/pulssit (L2-03): legible at 360 px, has a description, agrees with the 260 µs interval.
+- The figure appears only in the solution.

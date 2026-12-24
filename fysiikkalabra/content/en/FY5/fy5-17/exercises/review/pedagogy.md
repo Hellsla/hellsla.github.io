@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0fd7ffa6c7842dfc
+CONTENT-HASH: 32003d8a09cb6bfe
 
 ## Blocking
 
 ## Polish
+- content/en/FY5/fy5-17/exercises/exercises.json:182 — feedback says "interfaces" where the task says "boundaries" — "How many wavelengths apart must the boundaries be to be distinguished?"
 
 ## Checked
-- Delta only: L2-09 and L3-02 texts, answers, tolerances, solutions and answers.py.
-- L2-09 now asks for the depth gap between boundaries A and C, not the depth of C that the investigation states; the earlier finding is resolved.
-- The figure gives both echo times and its description gives the same; the mistake value matches the forgotten round trip.
-- L3-02 asks for the muscle layer's thickness, still a two-layer level 3 task; a student rounding to $2.0\,\text{cm}$ stays within the tolerance.
-- Both solutions can be followed step by step.
+- Full packet read; levels follow the rubric.
+- Situations precede questions; the data needed are given.
+- Solutions can be followed step by step.
+- New solution figure fy5-17/pulssit (L2-03): legible at 360 px, has a description, agrees with the 260 µs interval.
+- The figure appears only in the solution.
