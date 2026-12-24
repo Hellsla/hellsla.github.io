@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: a1ce8f2e99d92909
+CONTENT-HASH: 55f971a8c0634600
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] solutions.md, "Also accepted" with the cobalt-60 remark — the part c item follows parts d and e — move it into part order.
+- [Minor] fy8-s3-gm description (figures.json) — "A tape measure shows …", but only dimension lines are drawn — "Dimension lines show …".
+- [Minor] fy8-s3-gm at 360 px — labels r, d, r + d and "not to scale" are small (about 10–11 px) but legible.
+- [Minor] solutions.md, fy8-s2 e, Reasonableness — "the dose limit of the population" — "the dose limit for members of the public".
 
 ## Checked
-- Delta from my previous report (07c56171), at 360 and 1280 px of the English page, every box open: the opening with the new reasonableness sentence; task 1 model answer with the renamed subscripts g and r; the background rate R_b and its table.
-- The cobalt-60 accepted remark, the uranium sentence, the rewritten part c question on uncertainty and the "also 7.16" tick detail (360 px).
-- Subscripts render consistently, no clipping, scrollWidth equals viewport. Unchanged tasks and figures not reread.
+- Every text line of packet-visual.md that differs from fi after decimal-mark normalisation; formulas of 14 or more characters were shown as a placeholder and compared mechanically with fi (same, except one fewer $r$ in en). All figure words.
+- Own captures of preview/en/FY8-sovella.html: fy8-s3-gm with task b at 360 px; the three other figures at 360 px. The 1280 px capture was made and measured (no overflow or errors) but not opened; the figure layout was viewed at 1280 px in fi.
+- No katex-error, horizontal overflow or page errors.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · English 4 · accessibility 4
