@@ -254,9 +254,9 @@ $$. Matalamman äänen aalto on pidempi, kuten perusyhtälö vaatii. Vajaan metr
 $$. Taajuus $432\,\text{Hz}$ on siis noin $1{,}8\,\%$ matalampi kuin $440\,\text{Hz}$. Aallonpituuksien ero on $$
 \begin{aligned}
 \Delta\lambda &= 0{,}79398\,\text{m} - 0{,}77955\,\text{m} \\
-&\approx 0{,}014\,\text{m}
+&\approx 0{,}0144\,\text{m}
 \end{aligned}
-$$ eli $1{,}4\,\text{cm}$. Matalamman äänen aalto on noin $1{,}9\,\%$ pidempi. Muutokset ovat vastakkaisiin suuntiin, koska tulo $f\lambda = v$ pysyy samana.
+$$ eli $1{,}44\,\text{cm}$. Matalamman äänen aalto on noin $1{,}9\,\%$ pidempi. Muutokset ovat vastakkaisiin suuntiin, koska tulo $f\lambda = v$ pysyy samana.
 
 Eron kuulee. Artikkelin mukaan harjaantunut korva erottaa jo $2\,\text{Hz}$:n eron. Jos äänet soivat yhtä aikaa, ne huojuvat taajuudella $f_\text{H} = |f_1 - f_2| = 8\,\text{Hz}$. Musiikissa ero on silti pieni. Artikkelin mukaan $415\,\text{Hz}$ on lähes tasan puolisävelaskeleen verran alle $440\,\text{Hz}$:n. Siksi $8\,\text{Hz}$ on noin kolmannes puolisävelaskeleesta.
 

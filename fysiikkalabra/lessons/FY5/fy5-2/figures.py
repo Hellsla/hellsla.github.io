@@ -3,8 +3,8 @@ Force diagrams are drawn with fbd.py: the body a plain rectangle, every force fr
 one scale per figure (docs/force-diagrams.md). Numbers come from lesson-answers.py (g = 9,81 m/s²)."""
 import math
 from figlib import (Fig, INK, MUTED, WHITE, RULE, RULE_LIGHT, HOT, HOT_LIGHT, GOOD, GOOD_LIGHT, SAND, SAND_LIGHT, SAND_DARK, GRAIN,
-                    WATER, WATER_LIGHT, GLASS, ICE, IRON, ALUMINIUM, METAL_EDGE, COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, n)
-from fbd import FBD, ground
+                    WATER, WATER_LIGHT, GLASS, ICE, IRON, ALUMINIUM, METAL_EDGE, COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, n, translate)
+from fbd import FBD, ground, open_head
 import herolib as H
 
 g = 9.81
@@ -584,10 +584,55 @@ def ex_purkki():
     return f.svg()
 
 
+def ladder_fbd():
+    """Task L3-04 a: the force diagram of the ladder, the person at s = 3,5 m (a value chosen for the drawing; the label says s).
+    Forces to scale; the friction is below its limit (268 N < 341 N)."""
+    g, a = 9.81, math.radians(65)
+    Gt, Gh, sh, Lm = 12 * g, 75 * g, 3.5, 5.0
+    N = Gt + Gh
+    Ns = math.cos(a) * (Gt * Lm / 2 + Gh * sh) / (Lm * math.sin(a))
+    assert Ns <= 0.40 * N
+    bx, by, L = 190, 390, 340
+    tx, ty = bx + L * math.cos(a), by - L * math.sin(a)
+    cx, cy = (bx + tx) / 2, (by + ty) / 2
+    T = 30
+    px, py = T / 2 * math.sin(a), T / 2 * math.cos(a)
+    f = Fig("fy52-tikkaat", 450, "Voimakuvio: tikkaat vinona suorakulmiona. Alapäässä lattian tukivoima ylös ja kitka seinää "
+            "kohti, yläpäässä seinän tukivoima seinästä poispäin, keskellä tikkaiden paino ja henkilön paino alas.")
+    corner = (bx + px, by + py)
+    ground(f, 120, tx + px + 2, corner[1] + 2.5)
+    wx = tx + px + 2
+    f.line(wx, 50, wx, corner[1] + 2.5, INK, 3)
+    for y in range(60, int(corner[1]) - 10, 16): f.line(wx, y, wx + 12, y - 10, MUTED, 1.5)
+    d = FBD(f, 0.2, body=(cx, cy, L, T, 65), a_dir=(0, 0))
+    sx, sy = bx + L * sh / Lm * math.cos(a), by - L * sh / Lm * math.sin(a)
+    wide = translate(r"\text{h\relax}") != r"\text{h\relax}"      # longer subscripts (lad, pers): the person's weight labelled under its tip
+    d.force("G_t", (0, -Gt), (cx, cy), kind="gravity", tex=r"\overline{G}_\text{t}", lab=(-40, -12))
+    d.force("G_h", (0, -Gh), (sx, sy), kind="applied", tex=r"\overline{G}_\text{h\relax}", lab=(4, 20) if wide else (28, -12))
+    d.force("N", (0, N), (bx, by), kind="normal", surface=0, lab=(-19, 97))
+    d.force("f", (Ns, 0), corner, kind="friction", surface=0, tex=r"\overline{f}", lab=(16, -16))
+    d.force("N_s", (-Ns, 0), (tx, ty), kind="normal", surface=90, outward=(-1, 0), tex=r"\overline{N}_\text{s}", lab=(-22, -4))
+    d.draw()
+    f.line(235.0, 247.5, 257.5, 247.5, MUTED, 1)
+    ox, oy = -95 * math.sin(a), -95 * math.cos(a)      # the dimension line of s, beside the ladder
+    for x0, y0 in ((bx, by), (sx, sy)): f.line(x0 + ox * 0.2, y0 + oy * 0.2, x0 + ox * 1.06, y0 + oy * 1.06, MUTED, 1)
+    f.line(bx + ox, by + oy, sx + ox, sy + oy, MUTED, 1.5)
+    for x0, y0, k in ((bx + ox, by + oy, 1), (sx + ox, sy + oy, -1)):
+        for w in (-1, 1):
+            f.line(x0, y0, x0 + k * (10 * math.cos(a) + w * 4 * math.sin(a)), y0 + k * (-10 * math.sin(a) + w * 4 * math.cos(a)), MUTED, 1.5)
+    f.tex((bx + sx) / 2 + ox - 20, (by + sy) / 2 + oy, r"s", "middle", MUTED)
+    for dx, dy, lab, lx, ly in ((60, 0, "x", 16, 0), (0, -60, "y", 0, -16)):
+        f.line(480, 390, 480 + dx, 390 + dy, MUTED, 2)
+        open_head(f, 480 + dx, 390 + dy, dx / 60, dy / 60, MUTED, 2)
+        f.tex(480 + dx + lx, 390 + dy + ly, lab, "middle", MUTED)
+    return f.svg()
+
+
 FIGURES = {"opt-equal": opt_support_equal, "opt-moved": opt_support_moved, "opt-far": opt_support_far, "opt-both": opt_support_both,
            "hero": hero, "pari": couple, "kaatuu": tipping, "lankku": kaava_plank, "komponentit": components, "hirsi": log_fbd,
            "virhe": error_plank, "lauta": board_scene, "lauta-voimat": board_fbd, "keinu-voimat": seesaw_fbd,
-           "hylly": shelf, "kyltti": sign, "ex-sorkkarauta": ex_sorkkarauta, "ex-lankku": ex_lankku, "ex-purkki": ex_purkki}
+           "hylly": shelf, "kyltti": sign, "ex-sorkkarauta": ex_sorkkarauta, "ex-lankku": ex_lankku, "ex-purkki": ex_purkki,
+           "tikkaat-voimat": ladder_fbd}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "ex-sorkkarauta": "safe: situation picture of task fy5-2-L1-01 (distances and the hand's 80 N); no force on the nail or at the pivot",
@@ -605,6 +650,7 @@ REUSE = {
     "lauta": "safe: situation picture of a diving board, data only",
     "lauta-voimat": "reveals: the model force diagram of the diving board",
     "keinu-voimat": "reveals: the model force diagram of the seesaw (the solution of its check)",
+    "tikkaat-voimat": "reveals: the force diagram of the ladder (the solution of part a)",
     "komponentit": "reveals: only the component across the rod gives a moment about the hinge",
     "hylly": "safe: geometry of the tilted shelf at the limit, symbols d, h and alpha only",
     "kyltti": "safe: situation picture of the sign, rod and wire with the angle and length, no forces",
