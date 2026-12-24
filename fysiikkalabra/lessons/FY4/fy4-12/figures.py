@@ -364,15 +364,15 @@ def ohitus():
     dim(X(-10), X(0), 238, r"10\,\text{m}"); dim(X(0), X(12), 238, r"12\,\text{m}"); dim(X(12), X(17), 238, r"5{,}0\,\text{m}")
     dim(X(-10), X(17), 290, r"27\,\text{m}", COLD)
     f.line(14, 336, 586, 336, RULE, 1.5, "6 6")
-    f.tex(14, 360, r"\text{tiellä}", "start", MUTED)
+    f.tex(14, 354, r"\text{tiellä}", "start", MUTED)
     M = lambda s: 50 + s * 500 / 267.0
     y = 428
     f.line(30, y, 580, y, INK, 2.5)
     f.arrow(M(0), y - 20, M(147), y - 20, COLD, 4, 16)
     f.arrow(M(267), y - 20, M(147), y - 20, INK, 4, 16)
     for s in (0, 147, 267): f.line(M(s), y - 32, M(s), y + 10, INK, 2.5)
-    f.tex((M(0) + M(147)) / 2, y - 46, r"\text{henkilöauto}\ 147\,\text{m}", "middle", COLD)
-    f.tex((M(147) + M(267)) / 2 + 10, y - 46, r"\text{vastaantuleva}\ 120\,\text{m}", "middle")
+    f.tex((M(0) + M(147)) / 2, y - 41, r"\text{henkilöauto}\ 147\,\text{m}", "middle", COLD)
+    f.tex((M(147) + M(267)) / 2 + 10, y - 41, r"\text{vastaantuleva}\ 120\,\text{m}", "middle")
     dim(M(0), M(267), 468, r"d_\text{min} = 267\,\text{m}")
     return f.svg()
 
