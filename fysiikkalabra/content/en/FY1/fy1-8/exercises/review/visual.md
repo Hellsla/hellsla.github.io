@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a70bb1bee141d110
+CONTENT-HASH: b189d2c1de2f8d16
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta (solutions.md L2-07 Given): opened fy1-8-open-exercises-L2-1280-6; the merged $(t;\,s) = (\ldots)$ reads as one formula, the = in maths font with normal spacing, wraps after a semicolon inside the point list, nothing clipped.
+- Delta: cards 8-3, 8-7, 8-10, 8-22 rendered open at 390 px: changed wording and options wrap cleanly, KaTeX clean, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

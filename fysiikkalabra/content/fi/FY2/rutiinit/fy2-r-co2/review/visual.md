@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7d99415db72e9397
+CONTENT-HASH: 3e49624bcd4c9161
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] 360 px, en, Substitution box — the line breaks after "·", leaving "2.51 kWh" on its own row — keep the product together on the "=" row or break before "·" (renderer).
+- none
 
 ## Checked
-- /tmp/claude-0/s/715967074895/scratchpad/vis/fy2-r-co2-360.png and fy2-r-co2-1280.png (fi | en | fi-easy, solutions open).
-- New layout: short formulas stay in the sentence, punctuation stays with its formula, no clipping or overflow seen.
-- Inline ⇒ chains fit one line and read clearly.
-- Figure and its labels legible at both widths.
+- Delta re-review (fi-easy wording only); /tmp/claude-0/s/817344892650/scratchpad/cap-fy2-r-co2-360.png and cap-fy2-r-co2-1280.png, solutions open.
+- git diff: fi and en templates unchanged since the previous PASS.
+- Changed fi-easy text: situation parenthesis (energy variant, 360) and Periaate (energy variant 360, mass variant 1280): natural, correct, wraps cleanly.
+- Only kivihiili variants captured; the other three situations read in the diff.

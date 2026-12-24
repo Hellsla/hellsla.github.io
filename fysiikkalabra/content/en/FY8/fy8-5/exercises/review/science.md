@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7e979be5267ff1a4
+CONTENT-HASH: 38345b0bf2e8caa2
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: `"exact": true` added to five answers (L1-01, L1-08, L2-02, L3-01, L3-02); no text, number, unit, solution or answers.py line changed.
-- Every one of the five is a whole-number count, so an exact check is right physics, not a rounding choice: shell $n = 5$ holds $2n^2 = 50$ electrons; 4f has 7 orbitals, $2 \cdot 7 = 14$; argon's outermost shell $18 - 2 - 8 = 8$; half-full 3p gives $2+2+6+2+3 = 15$.
-- L3-01 recomputed: $E = hc/\lambda = 12{,}74\,\text{eV}$, $E_n = -0{,}856\,\text{eV}$, $n = 3{,}99 \to 4$, $n^2 = 16$ orbitals. The count is an integer and the near-integer $n$ is resolved before it, so exact matching does not punish a rounding step.
-- Units (electrons, orbitals) fit counts; no other exercise was touched.
-- Hash 7e979be5267ff1a4 at the start and at the end.
+- Delta review: `exact` added to L2-08 and one sentence changed in the solution of L1-07; earlier checks stand.
+- L2-08: the subshells 1s, 2s and 2p hold 2 + 2 + 6 = 10 electrons. A count, so `exact` is right. The task states that there are three 2p orbitals and two electrons in each.
+- L1-07: the solution now rejects measurement noise, which is the wrong option the task really offers; the reason (every dot is an equally valid result) is right and agrees with that option's feedback. The old sentence answered an option that is not in the task.
+- The Finnish solution says the same.
+- Numbers, tolerances and `exact` marks of the whole set compared with the Finnish by script: the same; only the words for the counting units differ.

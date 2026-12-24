@@ -1,0 +1,341 @@
+{
+ "title": "Resistance and Ohm's law",
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · chapter 3",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Resistance** $R = U : I$",
+    "**Ohm's law** and characteristic curve",
+    "**Resistivity** $\\rho$"
+   ],
+   "notes": "Ask: why does the wire of a toaster glow but the extension cord does not? We return to the answer during the lesson."
+  },
+  {
+   "type": "pohdi",
+   "id": "miksi",
+   "title": "Why does the toaster wire glow but not the extension cord?",
+   "left": [
+    {
+     "p": "The same current flows in the extension cord and in the heating wire of the toaster.",
+     "f": false
+    },
+    {
+     "p": "Which property of the wire makes it heat up more, even though the current is the same?",
+     "f": false
+    },
+    {
+     "p": "**Resistance.** The resistance of the wire is greater, so more electrical energy is changed into internal energy in it. Resistance depends on the material, length, thickness and temperature."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-wires",
+     "f": false
+    }
+   ],
+   "notes": "Collect guesses before the reveal: material, thickness, length. Same current, greater resistance: the voltage U = RI of the wire is greater, so more electrical energy is changed into internal energy in it."
+  },
+  {
+   "type": "kokeile",
+   "id": "mittaa",
+   "title": "Adjust the voltage. What does the current do?",
+   "poster": "fy6-3/measure-circuit",
+   "notes": "Component: resistor. Read U and I at three voltages and calculate U : I together."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "resistanssi",
+   "title": "Resistance",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Resistance** tells how strongly a component opposes electric current.",
+     "f": false
+    },
+    {
+     "math": "R = \\frac{U}{I}",
+     "main": true
+    },
+    {
+     "p": "The unit is the ohm: $1\\,\\Omega = 1\\,\\text{V/A}$."
+    },
+    {
+     "p": "The ammeter is connected **in series**, the voltmeter **in parallel**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/measure",
+     "f": false
+    }
+   ],
+   "notes": "Resistor: a component made to have a certain resistance. Its circuit symbol is a rectangle."
+  },
+  {
+   "type": "tilanne",
+   "id": "synty",
+   "title": "Where does resistance come from?",
+   "left": [
+    {
+     "fig": "fy6-3/micro",
+     "f": false
+    },
+    {
+     "p": "The electrons keep colliding with the vibrating ions. In a hot wire there are more collisions, so the resistance is greater."
+    }
+   ],
+   "notes": "In the collisions electrical energy is changed into internal energy of the conductor, so the conductor warms up."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "The lamp's voltage is doubled. The current?",
+   "left": [
+    {
+     "p": "The voltage of a filament lamp is raised from $1.5\\,\\text{V}$ to $3.0\\,\\text{V}$. Which of the graphs describes the lamp?",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-double"
+      },
+      {
+       "fig": "kalvo/opt-more"
+      },
+      {
+       "fig": "kalvo/opt-less",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-same"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** the current grows to less than double, because the wire heats up and the resistance increases."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason before the reveal. We test it on the next slide."
+  },
+  {
+   "type": "kokeile",
+   "id": "lamppu", "start": {"Component": "lamppu"},
+   "title": "Test: filament lamp",
+   "poster": "fy6-3/lamp-curve",
+   "notes": "Choose Component: filament lamp. Mark points at the voltages 1.5 V and 3.0 V. The current grows from 0.182 A to 0.250 A and U : I from about 8 ohms to 12 ohms."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ohmi",
+   "title": "Ohm's law and characteristic curve",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The current through a metal conductor is **directly proportional** to the voltage when the temperature stays the same.",
+     "f": false
+    },
+    {
+     "math": "U = R I",
+     "main": true
+    },
+    {
+     "p": "**Characteristic curve:** the voltage of a component as a function of current."
+    },
+    {
+     "p": "Resistor: a straight line through the origin. Filament lamp: a curved line."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-3/curves",
+     "crop": "30 -10 540 360",
+     "f": false
+    }
+   ],
+   "notes": "At every point R = U : I, that is the slope of the straight line drawn from the origin to the point. Misconception: that the resistance of an ohmic resistor increases when the voltage increases. It stays constant when the temperature stays the same."
+  },
+  {
+   "type": "pohdi",
+   "id": "kuluu",
+   "title": "Is current used up in a resistor?",
+   "left": [
+    {
+     "p": "Which ammeter shows the larger reading, $\\text{A}_1$ or $\\text{A}_2$?",
+     "f": false
+    },
+    {
+     "p": "**They are equal.** No charge disappears on the way. In a resistor electrical energy is changed into internal energy, not current."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/series",
+     "f": false
+    }
+   ],
+   "notes": "Vote before the reveal: larger before the resistor, after it, or equal."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "resistiivisyys",
+   "title": "Resistance of a conductor",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The resistance of a uniform conductor:",
+     "f": false
+    },
+    {
+     "math": "R = \\rho\\,\\frac{l}{A}",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "$l$ length ($\\text{m}$)",
+     "f": "s"
+    },
+    {
+     "p": "$A$ cross-sectional area ($\\text{m}^2$)",
+     "f": "s"
+    },
+    {
+     "p": "$\\rho$ resistivity ($\\Omega\\cdot\\text{m}$)",
+     "f": "s"
+    },
+    {
+     "math": "1\\,\\text{mm}^2 = 10^{-6}\\,\\text{m}^2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wire",
+     "crop": "30 20 540 320",
+     "f": false
+    }
+   ],
+   "notes": "A wire twice as long: twice R. Twice the cross-sectional area: half. Ask for a prediction before you point to the figure."
+  },
+  {
+   "type": "tilanne",
+   "id": "aineet",
+   "title": "Why is it the wire that gets hot?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/rho",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Compared with copper, the resistivity of nichrome is **more than 60 times** as large."
+    },
+    {
+     "p": "The wire is also thin, so its resistance is large."
+    }
+   ],
+   "notes": "Values at room temperature (20 °C). The resistivity of constantan changes very little with temperature, so it is used to make precise resistors."
+  },
+  {
+   "type": "kokeile",
+   "id": "lanka", "start": {"Component": "lanka"},
+   "title": "Try it: length and thickness of the wire",
+   "poster": "fy6-3/wire",
+   "notes": "Component: constantan wire, U = 1.5 V. Length 1.00 → 2.00 m (A = 0.20 mm²): R 2.50 → 5.00 ohms. Then A 0.20 → 0.40 mm²: R is halved."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "A resistor from constantan wire",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A resistor with a resistance of $12\\,\\Omega$ is made from constantan wire with a cross-sectional area of $0.20\\,\\text{mm}^2$. The resistivity of constantan is $5.0 \\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** How long a wire is needed?",
+     "f": false
+    },
+    {
+     "p": "**b)** How large a current flows through the resistor at a voltage of $6.0\\,\\text{V}$?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wire-l",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: constantan resistor",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$R = 12\\,\\Omega$, $\\ A = 0.20 \\cdot 10^{-6}\\,\\text{m}^2$, $\\ \\rho = 5.0 \\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$",
+     "f": false
+    },
+    {
+     "h": "a) Uniform wire of one material"
+    },
+    {
+     "math": "R = \\rho\\frac{l}{A} \\;\\Rightarrow\\; l = \\frac{RA}{\\rho}"
+    },
+    {
+     "math": "l = \\frac{12\\,\\Omega \\cdot 0.20 \\cdot 10^{-6}\\,\\text{m}^2}{5.0 \\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}} = {n:ex-l:2}\\,\\text{m}"
+    },
+    {
+     "h": "b) Definition of resistance"
+    },
+    {
+     "math": "I = \\frac{U}{R} = \\frac{6.0\\,\\text{V}}{12\\,\\Omega} = {n:ex-check-I:2}\\,\\text{A}"
+    },
+    {
+     "answer": "$l = {n:ex-l:2}\\,\\text{m}$ and $I = {n:ex-check-I:2}\\,\\text{A}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/res-circuit",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: one metre of this wire is 2.5 ohms, so 12 ohms needs just under five metres."
+  },
+  {
+   "type": "pohdi",
+   "id": "lopuksi",
+   "title": "Finally: a shorter and thicker wire",
+   "left": [
+    {
+     "p": "The length of a copper wire is halved and its cross-sectional area doubled. How does the resistance change?",
+     "f": false
+    },
+    {
+     "math": "R = \\rho\\,\\frac{l}{A}",
+     "f": false
+    },
+    {
+     "p": "**To a quarter:** a wire half as long halves the resistance, and twice the cross-sectional area halves it again."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lengths",
+     "f": false
+    }
+   ],
+   "notes": "Reflection task: everyone writes a justification before the reveal."
+  }
+ ]
+}

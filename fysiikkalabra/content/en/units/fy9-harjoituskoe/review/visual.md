@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a366ee56ba19ade4
-Delta review of the changed text and figure under B 312; the rest not re-judged.
+CONTENT-HASH: 2555e3d880f8bfe1
+
+Delta-katselmointi 2026-12-23 (s8 a:n voimakuvio, d93cbbe5 → 102a33da); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 
 ## Polish
-- [Minor] none.
+- [Minor] inquiry.json, Osa I:n johdanto ja kohtien otsikot — pisteet pelkkänä tekstinä ($2$ p, (2 p)), kun unit.md:ssä on nyt $2\,\text{p}$ — yhtenäistä, missä otsikko sallii LaTeXin.
 
 ## Checked
-- shots/fy9-harjoituskoe-stage-sovella-390-2.png and -1280-2.png: plan figure, bullets, Structure area (contact-1 for the rest).
-- Bar is proportional (25+60+140+110+25 = 360 min); dividers and brackets correct; labels legible at 390 px, nothing clipped; bullets match the figure.
-- Plan figure aria-label (unit.md and figures.json) now reads 25/60/140/35 min, matching the figure; grep finds no '15 min' or '160 min' left. Captures predate this aria-only fix, valid for the visual judgement.
-- Rakenne sentence on seven vs eight Part II problems: natural English; minutes carry LaTeX units.
-- Diff of unit.md, figures.json, teacher.md read.
+- Delta 0bdb018c: s9- ja s10-kuvaajat käännettyine lappuineen ja muuttuneet ratkaisu- ja tehtävärivit; vastaavuus fi-lähteeseen; haku vanhoista arvoista.
+- preview/-sivut olivat vanhentuneet, joten HEADin SVG:t ja muuttuneet tekstirivit upotettiin sivupohjaan ja renderöitiin 390 ja 1280 px:llä; lopullista rivitystä (mathlayout, check_layout) ei tarkistettu.
+- Delta 102a33da: uusi kuva fy9-harjoituskoe-s8-fbd, v-en-360.png ja v-en-1280.png (erilliset kuvarenderöinnit): voimien suunnat, kiinnityskohdat, pituussuhteet, värit, nimet, mahtuminen; tekstivastine, s8:n tehtävä, pisteytys ja a-kohdan mallivastaus yhtäpitävät. Kuvaa ei katsottu koko ratkaisusivun osana (rivitys, väljyys).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

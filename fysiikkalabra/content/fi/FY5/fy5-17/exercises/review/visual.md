@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4be01a53ba113b0e
+CONTENT-HASH: ce116d3edd01ae65
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] solutions.md 17-23 Kaava — the block is a twelve-row chain (time difference, distance, circle equations, x, y); it reads in order and is not clipped, but the P/S derivation could be a separate step. Optional.
+- [Minor] figure fy5-17/pulssit, for science: the timeline is described as to scale, but the "kaiku 1" bar is drawn visibly before 260 µs (about 248 µs) to keep it apart from pulse 2 — say so in the description or move the bar against the pulse.
 
 ## Checked
-- Delta round 1: 18 Kaava steps of solutions.md rewritten as aligned blocks (v = s/t, s = 2d, then the asked quantity).
-- Opened open-exercises-L3-1280-4 (17-22, wave-speed ratio with root), L3-1280-5 and -6 (17-23, the longest block with fractions, squares and a root, then Sijoitus a/b): all render cleanly in KaTeX, equals signs aligned, no clipping, Sijoitus/Vastaus unchanged. Layout checks clean per packet.
-- Read every changed Kaava block in the diff: notation consistent ($s$, $d$, $t_\text{P}$, $t_\text{S}$, $v_\text{P}$, $v_\text{S}$), no number or unit touched.
+- Delta: new solution figure, own element captures at 360 px (2x) and 1280 px: probe sketch and timeline readable, pulses and echoes distinct by label and height, nothing clipped.
+- The figure inside the open solution at 1280 px: layout intact.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

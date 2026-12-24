@@ -39,7 +39,7 @@ All matter consists of atoms that contain positively charged protons and negativ
 A substance in which charges are able to move is a **conductor**. In metals some of the electrons are not bound to a single atom but move freely between the metal ions. These are called free electrons. This is why copper, aluminium and other metals conduct electricity well. A substance in which charges are not able to move is an **insulator**: plastic, rubber, glass and dry wood. An electric wire has a copper conductor surrounded by a plastic insulating sheath. The insulator prevents the current from flowing where it should not flow.
 
 ```pysahdy
-An electrician wears rubber gloves. Why does rubber protect against an electric current?
+An electrician wears intact insulating gloves made for live working. Why does their rubber protect against an electric current?
 ---
 Rubber is an insulator: its charges are not able to move, so a current cannot pass through the glove.
 ```
@@ -85,8 +85,8 @@ An electric circuit is drawn as a **circuit diagram**, where every component has
   <foreignObject x="416" y="125.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{closed switch}$</div></foreignObject>
   <foreignObject x="416" y="203.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{wire}$</div></foreignObject>
   <foreignObject x="416" y="281.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{junction}$</div></foreignObject>
-  <foreignObject x="347" y="329.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{V}$</div></foreignObject>
-  <foreignObject x="416" y="329.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{voltmeter}$</div></foreignObject>
+  <foreignObject x="347" y="341.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{V}$</div></foreignObject>
+  <foreignObject x="416" y="341.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{voltmeter}$</div></foreignObject>
 </svg>
 
 A diagram shows which components are connected to each other, not what the devices look like or how long the wires are. The same electric circuit can therefore be drawn as many correct-looking diagrams. What matters is that in the diagram the current passes through the same components in the same order as in the real circuit. The direction of current is marked next to a wire with an arrow from the positive terminal to the negative terminal.
@@ -215,7 +215,7 @@ Q &= I t \\
 **Reasonableness.** Every second a quarter of a coulomb passes through the lamp, and in $720\,\text{s}$ a quarter of the number $720$ is $180$. In electrons the charge is $$180\,\text{C} : (1.602 \cdot 10^{-19}\,\text{C}) \approx 1.1 \cdot 10^{21}$$ electrons, an enormous number, but there are many more of them in the wire.
 
 ## Common misconception
-Many think that a lamp uses up electric current, so that after the lamp less current would flow in the wire than before the lamp. This is not so: the same charge that enters the lamp leaves it and returns to the battery, so the current is equal on both sides of the lamp. The lamp changes the electrical energy carried by the charge into light and internal energy of the filament. Another misconception is that the electrons leave the battery and travel all the way to the lamp before the lamp lights. But the wire is already full of free electrons, and they start to move everywhere in the circuit at the same time.
+Many think that a lamp uses up electric current, so that after the lamp less current would flow in the wire than before the lamp. This is not so: the same charge that enters the lamp leaves it and returns to the battery, so the current is equal on both sides of the lamp. The lamp changes the electrical energy carried by the charge into light and internal energy of the filament. Another misconception is that the electrons leave the battery and travel all the way to the lamp before the lamp lights. But the wire is already full of free electrons, and they start to move everywhere in the circuit almost simultaneously.
 
 ## Summary
 - Electric current is the motion of charge. In a metal conductor the free electrons move; in an insulator the charges are not able to move.

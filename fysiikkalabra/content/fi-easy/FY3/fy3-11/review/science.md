@@ -1,21 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: c1813096f85915f1
+CONTENT-HASH: 25b9db7de7140e9e
 
 ## Blocking
 
 ## Polish
-- lessons/FY3/fy3-11/lesson-answers.py — computes only check-c2. The other inquiry numbers (pred-1 300 J, exp-1 400 J, exp-2 650/550/100 J, suunnittele 800 MW, siirto 22,5 MW, check-2 450 J) are not computed there, though CLAUDE.md says this file computes the inquiry's numbers — add them (all of them are correct, see Checked).
-- lesson.md "Kaava" — $W$ stands for three things: work done by the gas ($p\,\Delta V$), work done on the gas in $\Delta U = Q + W$, and the engine's net work $Q_1 - Q_2$. The text says this each time ("Huomaa …"), so it is not an error, but a subscript such as $W_\text{k}$ (the glossary uses Wₖ) would make it clearer.
-- lesson.md "Lämpövoimakone toistaa liikettään": "Simulaatio näyttää vain, miksi lämpöä $Q_2$ ei voi välttää" — the sim shows this for one piston cycle, not in general. The sentence before it ("Kokemus osoittaa …") carries the general law, so this is class C. A softer "näyttää esimerkin" would be more exact.
+- lesson.md (Lämpövoimakone toistaa liikettään) — "Kiertoprosessien teoriaa ei tällä kurssilla käsitellä", while B 321 places the cycle process in this chapter — reword.
+- inquiry.json (pred-1, 200 J feedback) — "Mäntä tekee työtä vain silloin, kun se liikkuu": the work asked is the gas's — "Kaasu tekee työtä vain silloin, kun mäntä liikkuu".
+- lesson.md (Ydinajatus) — distance is s in the text, Δs in the figure — one symbol.
+- sim.js:133 — `pending` has no reader in this tree's templates/inquiry.js (it is on another branch): *Kirjaa mittaus* pressed before heating still stores 500 J → 0,00 l, 0 J. Merge the reader; the intro already says to wait.
 
 ## Checked
-- All numbers recomputed in one script with my own model ($U = \tfrac32 pV$, 1 kPa·l = 1 J). These agree: the quick check 1,0 kJ; the worked example 38,0 %, 88,0 %, 310 MW and 60 MW; kertaus 250 J; pred-1 300 J and every distractor (200, 500, 300 000 J); exp-1 ΔV = 2,00 l, W = 400 J, ΔU = 600 J, and the 600 J mistake (p·V_final) with its feedback; Etsi virhe 360 J; the planning task 2000, 1250 and 800 MW, the pump's 60 MW, and the 941 and 667 mistakes; siirto 22,5 and 2,57; check-2 450 J; exit ticket 100 J and 18/42 kW; check-c2 2,0 kWh, ε = 3.
-- Simulation: `phaseAt` matches the lesson's model. A: Q₂ = Q, W = 0. B: isochoric cooling $\tfrac32V_2(p_1-p_2)$, isobaric return $\tfrac52p_2\Delta V$, isochoric reheating $\tfrac32V_1(p_1-p_2)$, so Q₁ − Q₂ = (p₁ − p₂)ΔV, and Q = 500 J gives 650/550/100 J, η ≈ 15 %. η appears only after a finished cycle. The model box states its limits (frictionless and massless piston, no air above it, no heat lost elsewhere).
-- Experiments: exp-1 varies Qin with the return mode locked, and simState gives dV and dU. exp-2 locks Qin and p₂, varies only the return mode, and simState gives Q1, Q2, W and eta.
-- pred-2: exactly one correct option (Bea). Each distractor's feedback uses the right model values. The exp-2 area question is correct (net work 100 J) and so is the hatched-area explanation.
-- Energy-flow figures: 60 = 24 + 36 (η = 40 %) and 60 = 20 + 40 (ε = 3), consistent with the arrow widths in the captures.
-- Guardrails: heat pump has a lämpökerroin, not a hyötysuhde; CHP keeps electrical and total efficiency apart (electrical efficiency falls) with the right mechanism (higher condensing temperature); a resistance heater is ≈100 %; no "lämmöksi".
-- Scope: the cycle is treated qualitatively (B 321), the Carnot idea qualitatively, no cycle calculations; $\tfrac32nR\Delta T$ appears only in the closed calc box.
-- ε formula name "lämpöpumpun suorituskyky" is the MAFY name (docs/fy3/kaavanimet.tsv).
-- Plant values plausible: condensing plant 40 %, nuclear 35 %, car 30 %, CHP 85–90 %.
-- Hash same at start and end.
+- Read: whole lesson.md, inquiry.json, exit ticket, sim-spec in easy Finnish; lesson-answers.py from the Finnish packet. Hash the same at the start and the end.
+- Recomputed independently: ΔV 1.0/1.5/2.0 l, W 200/300/400 J, ΔU 300/450/600 J; cycle A W = 0, Q₂ = 500 J; cycle B 650/550/100 J, η 15.4 %.
+- Also: review item 250 J; error task 240 and 360 J; worked example 38.0 %, 310 MW, 88.0 %, 60 MW; city 2000/1250/800 MW with the balance closing (60 + 120 MW); 22.5 MW; 450 J; exit ticket 100 J, 18 and 42 kW; every listed mistake value.
+- sim.js read whole. This language's preview page driven in a browser (phases ended with the debug finish): simState gives the values above, η only after a finished cycle, drawn areas equal W, ΔU of a cycle is 0, no page errors.
+- Pending-state change: `pending` lists Q₁, Q₂, W, η until the cycle is done and ΔV, ΔU only before and during heating; correct.
+- Experiment 1 recorded through its table. Experiment 2 checked from simState only, not through its table (box closed).
+- First law sign, second law, electrical and total efficiency, coefficient of performance: consistent throughout.
+- Each choice has one right option; distractors and feedback are sound.
+- Figures 1–6 viewed at 390 px. Arrow widths measured in the pictures: engine 58 = 37 + 21.5, pump 58 = 40 + 19 (stated 60 = 36 + 24, 60 = 40 + 20): agree within edge accuracy.

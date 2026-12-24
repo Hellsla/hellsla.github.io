@@ -123,7 +123,7 @@
 **Periaate:** Nopeus osoittaa aina samaan suuntaan kuin kappale liikkuu. Ympyräradalla liikkeen suunta on joka hetki radan tangentin suunta. Se on kohtisuorassa sädettä vastaan. Kappale kiertää rataa, joten tangentin suunta kääntyy koko ajan. Siksi nopeus muuttuu, vaikka vauhti pysyy samana.
 **Mallivastaus:** Nopeus on radan tangentin suuntainen, koska kappale liikkuu joka hetki radan suuntaan. Nopeus ei osoita kohti keskipistettä. Kappale pysyy samalla etäisyydellä keskipisteestä, joten se ei liiku sitä kohti.
 
-Nopeus ei osoita myöskään poispäin keskipisteestä, koska mikään voima ei työnnä kappaletta ulospäin. Kun naru katkeaa, kappale jatkaa tangentin suuntaan. Nopeuden suunta ei pysy samana. Se kääntyy yhden kierroksen aikana kokonaisen kierroksen, vaikka vauhti on vakio.
+Nopeus ei osoita myöskään poispäin keskipisteestä, koska kappaleen etäisyys keskipisteestä ei kasva. Kun naru katkeaa, kappale jatkaa tangentin suuntaan. Nopeuden suunta ei pysy samana. Se kääntyy yhden kierroksen aikana kokonaisen kierroksen, vaikka vauhti on vakio.
 
 ## fy5-3-L1-07
 **Annettu:** pyörimistaajuus $f = 3000\,\tfrac{1}{\text{min}}$
@@ -196,7 +196,7 @@ v_{\text{matala}} &= \frac{2\pi \cdot 6{,}92 \cdot 10^{6}\,\text{m}}{5730\,\text
 v_{\text{paikannus}} &= \frac{2\pi \cdot 26{,}56 \cdot 10^{6}\,\text{m}}{43\,074\,\text{s}} \\
 &= 3874\,\text{m/s} \\
 v_{\text{geo}} &= \frac{2\pi \cdot 42{,}16 \cdot 10^{6}\,\text{m}}{86\,160\,\text{s}} \\
-&= 3075\,\text{m/s}
+&= 3074{,}5\,\text{m/s}
 \end{aligned}
 ```
 **Vastaus:** a) Ratanopeudet ovat $7{,}59\,\text{km/s}$, $3{,}87\,\text{km/s}$ ja geostationaariselle satelliitille $3{,}07\,\text{km/s}$. Vastauksissa on kolme merkitsevää numeroa, kuten taulukon arvoissa. b) Kauempana oleva satelliitti on hitaampi. Radan säde kasvaa taulukossa ylhäältä alas, mutta ratanopeus pienenee. Vastauslaatikkoon tulee $3{,}07\,\text{km/s}$.
@@ -277,7 +277,7 @@ t &= \frac{5378\,\text{m}}{1{,}2\,\text{m/s}} \\
 **Vastaus:** a) Pyörimistaajuus on uran alussa noin $460\,\tfrac{1}{\text{min}}$ ja lopussa noin $200\,\tfrac{1}{\text{min}}$. b) Uran kierroksia on noin $2{,}1 \cdot 10^{4}$, uran pituus on noin $5{,}4\,\text{km}$ ja soittoaika on noin $75\,\text{min}$.
 
 Vastauksessa on kaksi merkitsevää numeroa, kuten kierrosten välissä $1{,}6\,\mu\text{m}$. c) Laser kulkee uraa vakioratanopeudella, ja ulompana ura kiertää suuremman ympyrän. Koska $v = 2\pi r f$, samalla ratanopeudella pyörimistaajuuden täytyy pienentyä säteen kasvaessa. Vastauslaatikkoon tulee soittoaika $75\,\text{min}$.
-**Järkevyys:** Soittoaika $75\,\text{min}$ sopii tavalliselle CD-levylle. Sen soittoaika on noin $74$–$80\,\text{min}$. Pyörimistaajuus pienenee suhteessa $\dfrac{r_1}{r_2} = \dfrac{25}{58}$, ja $458 \cdot \dfrac{25}{58} = 197$. Se on sama kuin laskettu loppu. Kierroksia on $20\,625$ ja soittoaika on $74{,}7\,\text{min}$. Keskimääräinen pyörimistaajuus on siis $\dfrac{20\,625}{74{,}7\,\text{min}} = 276\,\tfrac{1}{\text{min}}$. Se on alun $458\,\tfrac{1}{\text{min}}$ ja lopun $198\,\tfrac{1}{\text{min}}$ välissä.
+**Järkevyys:** Soittoaika $75\,\text{min}$ sopii tavalliselle CD-levylle. Sen soittoaika on noin $74$–$80\,\text{min}$. Pyörimistaajuus pienenee suhteessa $\dfrac{r_1}{r_2} = \dfrac{25}{58}$, ja $458 \cdot \dfrac{25}{58} \approx 197$. Se on pyöristystä lukuun ottamatta sama kuin laskettu lopun arvo $198\,\tfrac{1}{\text{min}}$. Kierroksia on $20\,625$ ja soittoaika on $74{,}7\,\text{min}$. Keskimääräinen pyörimistaajuus on siis $\dfrac{20\,625}{74{,}7\,\text{min}} = 276\,\tfrac{1}{\text{min}}$. Se on alun $458\,\tfrac{1}{\text{min}}$ ja lopun $198\,\tfrac{1}{\text{min}}$ välissä.
 
 ## fy5-3-L1-10
 **Annettu:** kierrosaika $T = 5{,}0\,\text{s}$; pisteen $B$ etäisyys keskipisteestä luetaan kuvasta
@@ -295,8 +295,8 @@ Vastauksessa on kaksi merkitsevää numeroa, kuten kierrosten välissä $1{,}6\,
 **Kysytty:** Maan ratanopeus $v$ yksikössä $\text{km/s}$
 **Periaate:** Rata oletetaan ympyräksi, jonka säde on $r$. Maa kulkee sitä pitkin tasaisesti. Ratanopeus on siis ympyrän kehä jaettuna kierrosajalla.
 **Kaava:** $v = \dfrac{2\pi r}{T}$
-**Muunnokset:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3{,}15\cdot 10^{7}\,\text{s}$. Etäisyys voidaan jättää kilometreiksi, koska vastaus halutaan yksikössä $\text{km/s}$.
-**Sijoitus:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3{,}15\cdot 10^{7}\,\text{s}} = 29{,}89\,\text{km/s}$
+**Muunnokset:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3{,}1536\cdot 10^{7}\,\text{s}$. Etäisyys voidaan jättää kilometreiksi, koska vastaus halutaan yksikössä $\text{km/s}$.
+**Sijoitus:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3{,}1536\cdot 10^{7}\,\text{s}} = 29{,}89\,\text{km/s}$
 **Vastaus:** $29{,}9\,\text{km/s}$, kolme merkitsevää numeroa kuten lähtötiedoissa. Eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Maa kulkee vuodessa noin $940\cdot 10^{6}\,\text{km}$. Se on $30\,\text{km}$ joka sekunti, noin sata kertaa lentokoneen nopeus, ja juuri tämän suuruiseksi Maan ratanopeus tunnetaan.
 
@@ -328,4 +328,4 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0{,}3333\,\tfrac{1}{\text{s}} \\ &\quad \
 
 **Vastaus:** $10^{3}\,\text{m/s}$.
 
-**Järkevyys:** Eri oletuksilla ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) tulos on $462\ldots465\,\text{m/s}$ eli aina sama suuruusluokka. Nopeus on noin $1670\,\text{km/h}$, lentokonetta suurempi, mutta emme tunne sitä, koska nopeus on tasainen ja kaikki ympärillämme liikkuu mukana.
+**Järkevyys:** Eri oletuksilla ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) tulos on $462\ldots465\,\text{m/s}$ eli aina sama suuruusluokka. Nopeus on noin $1670\,\text{km/h}$, lentokonetta suurempi, mutta emme tunne sitä, koska vauhti on tasainen, nopeuden suunta kääntyy hyvin hitaasti ja kaikki ympärillämme liikkuu mukana.

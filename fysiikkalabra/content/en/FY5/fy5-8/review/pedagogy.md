@@ -1,20 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 8a4c3750100c2142
+CONTENT-HASH: 866a1a0b317216b3
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json pred-2 and exp-1: the prediction gives 2.5 N at 5 cm and the sim computes only F = -kx, so the experiment mostly confirms the formula. Ask at another pair (5 cm to 15 cm) or add a "which spring is stiffer?" step. (Carried from round 1, unchanged.)
-- Sim panel (fy5-8-sim-390.png): the box "Assumptions of the model and explanation" still sits above "Assumptions of the model" and "How the calculation works". Check that each text appears only once behind its named box. (Carried.)
-- inquiry.json pred-3 repeats the hook's question about doubling. Ask 3 cm to 9 cm instead to test transfer. (Carried.)
-- lesson.md "Elastic potential energy": add "see the figure" to tie the four-triangles claim to pinta-ala. (Carried.)
-- exp-3 (optional): hint 3 gives away the reading of k. (Carried.)
+- content/en/FY5/fy5-8/lesson.md:222 — the theory never answers the opening Why (faster ball); the link from energy to speed appears only in the transfer solution. — Add one sentence: four times the energy gives the ball twice the speed.
+- content/en/FY5/fy5-8/lesson.md (the "where F is the force of the spring" paragraph under Formula: Harmonic force) — about 170 words covering symbols, sign, stiffness and validity. — Split after the sign and before the validity limit.
+- content/en/FY5/fy5-8/inquiry.json:185 — experiment 2 reads E_p directly from the program, so it mostly confirms the formula. — Ask the student to compute the triangle's area from x and F_v first and compare.
+- content/en/FY5/fy5-8/inquiry.json:328 — "place a ruler on the picture" does not work on a phone. — Say "judge the line by eye or draw it on paper".
+- content/en/FY5/fy5-8 (simulation panel) — a phone shows both "Assumptions of the model and explanation" and "Assumptions of the model". — Keep one.
 
 ## Checked
-- Hash and scope: the only change since round 1 is graphics drawn by sim.js (shading, gradients, backdrop, and the hand's finger lines drawn again). No en text changed, so the learning path, predictions, theory, worked example, Tarkista and exit ticket judged in round 1 still stand.
-- Sim at 390 and 1280 px (captures): the trolley, spring, wall, hand with fingers, x-axis scale, x = 0 dashed line, F_v(x) graph with red point, readout, slider and spring selector are legible. The shading and backdrop add no clutter, and the graph grid and axis labels stay clear.
-- Colour carries no meaning alone: the force quantities are named in the readout text, and the axes are labelled F_v (N) and x (m).
-- Phone: the controls and readout fit in the 390 px column with nothing clipped. At 1280 px the sim sits beside the experiment text.
-- The hand is recognisable as a hand (fingers visible), which helps the F versus F_v (hand) distinction.
-- Experiments can still refute their predictions, since the physics is unchanged.
+- Read the whole packet (lesson.md, inquiry.json, exit ticket, sim spec; exercises not in scope); viewed contact sheets 1–3.
+- Path from restoring force to F = -kx, third-law pair, gradient and triangle area is followable; slot goals met, period left to the next chapter.
+- Three predictions committed before the evidence; the model's readings can refute each wrong option.
+- Option and mistake feedback names the misconception; values checked.
+- Force diagrams: worked example has the diagram before the equation; error task has one error with feedback; the draw task is the student's alone.
+- Worked example staged in seven steps; example data labelled.
+- Figures beside their paragraphs and legible at 390 px; simulation readout clear.
+- Workload fits one lesson.

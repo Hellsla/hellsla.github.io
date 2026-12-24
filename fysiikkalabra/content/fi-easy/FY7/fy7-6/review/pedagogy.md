@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 558dfe0b3b57598e
+CONTENT-HASH: 55a2dd24754ed519
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:48 — the new three-step direction section has no figure of the rails, rod, field and current (the reader must picture the loop from the earlier chapter); add a small one beside the three steps.
-- inquiry.json:49 — "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the ordering before the student commits — move it to the feedback.
-- inquiry.json:269 — "vai loittooko magneetti" is a wrong verb form — "vai loittoneeko magneetti".
-- lesson.md:16 — "Eri nimiset navat" — "Erinimiset navat".
+- lessons/FY7/fy7-6/figures.py:303,320 — induction figure step 2 draws B_ind in violet, the current colour; elsewhere B is green — use the field colour.
+- lesson.md:365 — description says "Lasipinnan alla näkyy leikkauskuvana kuparinen kela", but the picture shows only a violet loop at the pan base — "Kattilan pohjassa näkyy violetti silmukka. Se kuvaa pyörrevirtaa."
+- inquiry.json:49 — (carried) "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the order before commitment — move it to the feedback.
+- inquiry.json:49 — (carried) "ferromagneettinen aine" is unexplained at the prediction — "Magneetti ei vedä puoleensa kumpaakaan metallia."
+- lesson.md:247 — "Loput muuttuu pyörrevirtojen kautta" — "Loppuosa muuttuu pyörrevirtojen kautta".
 
 ## Checked
-- Path: prior induction chapter, hook, two predictions with refuting model values, simulation, two controlled experiments, conclusion, theory, staged example, transfer, checks, exit ticket; the opening question is answered.
-- Changes since the last review read against the Finnish: the three steps are in short, clear instructions; "poikkileikkaus", air-resistance note and slit-loop howto sentences are faithful.
-- Slit-tube simulation run in the fi-easy preview; it behaves as the howto says.
-- Lesson text, inquiry and exit ticket of this language then read in full: same content and order as the Finnish, understandable.
-- Exercises not judged (separate review).
+- Path, predictions before evidence, one-variable experiments, conclusion, staged example, transfer task, checks and exit ticket fit the slot; the opening question is answered.
+- Figures (ring, induction steps, tube, energy, core) legible at 390 px; simulation usable at 390 and 1280 px, no page errors.
+- Own captures from a fresh preview build; theory photo and the other simulation tubes not viewed.
+- Hash identical at start and end. Exercises not judged.

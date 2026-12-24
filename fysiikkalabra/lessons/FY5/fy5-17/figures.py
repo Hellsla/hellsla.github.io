@@ -58,9 +58,9 @@ def kaiku():
 
 
 def taajuus():
-    f = Fig("fy517-taajuus", 372, "Kaavakuva: kaksi ultraäänianturia vierekkäin lähettää pulssin samaan kudokseen. Vasemmalla "
+    f = Fig("fy517-taajuus", 404, "Kaavakuva: kaksi ultraäänianturia vierekkäin lähettää pulssin samaan kudokseen. Vasemmalla "
             "taajuus on 3 MHz ja aallonpituus noin 0,5 mm, oikealla taajuus 12 MHz ja aallonpituus noin 0,13 mm. Aaltorintamien "
-            "välit on suurennettu, mutta niiden suhde neljä yhteen on oikea. Vasemman aallon rintamat haalistuvat hitaasti ja "
+            "välit on suurennettu noin 30-kertaisiksi, mutta niiden suhde neljä yhteen on oikea. Vasemman aallon rintamat haalistuvat hitaasti ja "
             "ulottuvat noin 17 cm:n syvyyteen, oikean aallon rintamat haalistuvat jo noin 4 cm:n syvyydellä. Syvyysasteikko "
             "vasemmalla on senttimetreinä.")
     top, per_cm = 76, 16.0                     # tissue starts at y = 76, 16 units per centimetre
@@ -90,6 +90,7 @@ def taajuus():
         f.line(cx - 96, yr, cx + 96, yr, MUTED, 1.5, "6 5")
     f.tex(230, 356, r"\lambda \approx 0{,}5\,\text{mm}", "middle", w=170)
     f.tex(450, 356, r"\lambda \approx 0{,}13\,\text{mm}", "middle", w=180)
+    f.tex(300, 388, r"\text{aaltorintamien välit suurennettu noin 30-kertaisiksi}", "middle", MUTED, w=530)
     return f.svg()
 
 
@@ -130,7 +131,7 @@ def maapallo():
         ray(-deg, "9 6", HEAT)
     # an S ray that meets the outer core and stops there
     a = math.radians(-24)
-    x2, y2 = cx + rc * math.sin(math.radians(-150)), cy - rc * math.cos(math.radians(-150))
+    x2, y2 = cx + rc * math.sin(a), cy - rc * math.cos(a)     # the near face of the core
     f.line(ex, ey, x2, y2, HEAT, 2.5, "9 6")
     f.line(x2 - 8, y2 - 8, x2 + 8, y2 + 8, HEAT, 3)
     f.line(x2 - 8, y2 + 8, x2 + 8, y2 - 8, HEAT, 3)
@@ -208,7 +209,7 @@ def a_scan():
     ax = Axes(f, (96, 286), (470, 60), x=(0, 110), y=(0, 1.0), xticks=list(range(5, 111, 5)), yticks=[0.25, 0.5, 0.75, 1.0],
               xlabel=r"t\ (\mu\text{s})", ylabel=r"\text{kaiun voimakkuus}", xfmt=lambda v: fi(v) if v % 20 == 0 else "",
               yfmt=lambda v: "", origin_label=True)
-    peaks = [(1.0, 1.0, 0.9), (20, 0.40, 0.9), (50, 0.26, 0.9), (90, 0.82, 0.9)]
+    peaks = [(0.0, 1.0, 0.9), (20, 0.40, 0.9), (50, 0.26, 0.9), (90, 0.82, 0.9)]
     amp = lambda t: min(0.98, sum(h * math.exp(-((t - t0) / s) ** 2) for t0, h, s in peaks))
     ax.line([(k * 0.1, amp(k * 0.1)) for k in range(0, 1101)], INK, 3)
     for t0, h, _ in peaks[1:]:
@@ -431,10 +432,114 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "kaiku": kaiku, "taajuus": taajuus, "maapallo": maapallo, "kulkuaika": kulkuaika, "tsunami": tsunami,
+from figlib import GRAIN, HOT
+g = 9.81
+
+
+def tsunami_ranta():
+    """Jaksonaika säilyy: λ = vT, v = √(gh). λ mittakaavassa, syvyydet ja aallonkorkeus eivät."""
+    hs = [4000, 1000, 40]
+    vs = [math.sqrt(g * h) for h in hs]
+    T = 200e3 / vs[0]
+    lams = [v * T / 1000 for v in vs]
+    assert [round(l) for l in lams] == [200, 100, 20] and round(T / 60) == 17
+    f = Fig("fy517-tsunami-ranta", 420, "Poikkileikkaus: tsunami tulee syvältä mereltä rantaan. Merenpohja nousee portaittain: syvyys on "
+            "4000 m, sitten 1000 m ja lopuksi 40 m. Kullakin osuudella on piirretty yksi aallonpituus samassa vaakamittakaavassa: "
+            "200 km, 100 km ja 20 km. Aalto etenee kohti rantaa, ja sen nopeus pienenee 198 metristä sekunnissa 99 ja 20 metriin sekunnissa, aallonpituus lyhenee "
+            "samassa suhteessa ja aallonkorkeus kasvaa. Jaksonaika on kaikilla osuuksilla sama, noin 17 minuuttia. Syvyydet ja "
+            "aallonkorkeudet eivät ole mittakaavassa.")
+    k = 440 / sum(lams)                     # kuvayksikköä / km
+    x0, sea = 30, 150
+    depth = [190, 95, 34]
+    amp = [10, 14, 30]                      # A ∝ h^(-1/4): 1 : 1,4 : 3,0
+    xs = [x0]
+    for l in lams: xs.append(xs[-1] + l * k)
+    pts = []
+    for i, l in enumerate(lams):
+        w = l * k
+        for j in range(61):
+            u = j / 60
+            A = amp[i] + ((amp[i + 1] - amp[i]) * max(0, (u - 0.8) / 0.2) if i < 2 else 0)
+            pts.append((xs[i] + u * w, sea - A * math.sin(2 * math.pi * u)))
+    bed = [(x0, sea + depth[0])]
+    for i in range(3):
+        bed += [(xs[i] + (14 if i else 0), sea + depth[i]), (xs[i + 1] - (14 if i < 2 else 0), sea + depth[i])]
+    bed += [(590, sea + depth[2])]
+    water = pts + [(590, sea)] + bed[::-1]
+    f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in water) + " Z", WATER_LIGHT, None)
+    f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in bed + [(590, 370), (x0, 370)]) + " Z", SAND, GRAIN, 2.5)
+    f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in pts + [(590, sea)]), "none", WATER, 3.5)
+    f.line(x0, sea, 590, sea, MUTED, 1.5, "6 5")
+    for i in (0, 1):
+        for x in (xs[i], xs[i + 1]): f.line(x, 62, x, sea, MUTED, 1.5, "4 5")
+        f.line(xs[i], 84, xs[i + 1], 84, INK, 2)
+        for x in (xs[i], xs[i + 1]): f.line(x, 76, x, 92, INK, 2)
+        f.tex((xs[i] + xs[i + 1]) / 2, 62, [r"\lambda = 200\,\text{km}", r"\lambda = 100\,\text{km}"][i], "middle")
+    f.line(xs[2], 84, xs[3], 84, INK, 2)
+    for x in (xs[2], xs[3]): f.line(x, 76, x, 92, INK, 2)
+    f.line(xs[3], 92, xs[3], sea, MUTED, 1.5, "4 5")
+    f.tex(590, 40, r"\lambda = 20\,\text{km}", "end"); f.line(530, 56, (xs[2] + xs[3]) / 2, 80, INK, 1.5)
+    f.tex(x0, 20, r"\text{jaksonaika sama:}\ T \approx 17\,\text{min}", "start", MUTED)
+    def depthline(x, i):
+        f.arrow(x, sea + depth[i] / 2, x, sea, INK, 2, 10); f.arrow(x, sea + depth[i] / 2, x, sea + depth[i], INK, 2, 10)
+    depthline(56, 0); depthline(xs[1] + 4, 1); depthline(500, 2)
+    f.tex(66, 300, r"h = 4000\,\text{m}", "start")
+    f.tex(xs[1] + 8, 228, r"h = 1000\,\text{m}", "start")
+    f.tex(535, 214, r"h = 40\,\text{m}", "middle")
+    f.tex((xs[0] + xs[1]) / 2 + 20, 224, r"v = 198\,\text{m/s}", "middle", COLD)
+    f.tex(xs[1] + 8, 198, r"v = 99\,\text{m/s}", "start", COLD)
+    f.tex(532, 122, r"v = 20\,\text{m/s}", "middle", COLD)
+    f.tex(150, 118, r"\text{aallon nopeus}\ v", "middle", COLD); f.arrow(250, 118, 320, 118, COLD, 3, 13)
+    f.tex(300, 400, r"\text{syvyys ja korkeus eivät ole mittakaavassa}", "middle", MUTED)
+    return f.svg()
+
+
+def pulssit():
+    """fy5-17-L2-03: d = 20 cm, v = 1540 m/s → t = 2d/v = 260 µs."""
+    d, v = 0.20, 1540.0
+    t = 2 * d / v * 1e6
+    assert round(t) == 260
+    f = Fig("fy517-pulssit", 440, "Ylhäällä ultraäänianturi iholla ja syvin kuvattava kohta 20 cm:n syvyydessä; pulssi kulkee "
+            "20 cm alas ja kaiku 20 cm takaisin, yhteensä 40 cm. Alhaalla aikajana mittakaavassa: ensimmäinen pulssi lähtee "
+            "hetkellä 0, sen kaiku syvimmästä kohdasta palaa 260 µs:n kuluttua, ja vasta silloin saa lähteä seuraava pulssi. "
+            "Seuraava kaiku palaa hetkellä 520 µs. Kaiku 1 saapuu juuri ennen kuin pulssi 2 lähtee.")
+    f.rect(30, 30, 540, 150, "#f2d8c9", None)
+    f.line(30, 30, 570, 30, INK, 3)
+    f.rect(120, 8, 70, 22, IRON, INK, 2.5, 4)
+    f.tex(206, 14, r"\text{anturi}", "start")
+    f.line(40, 160, 420, 160, INK, 3)
+    f.tex(430, 160, r"\text{syvin kohta}", "start")
+    f.arrow(140, 34, 140, 156, COLD, 4, 16); f.arrow(172, 156, 172, 34, HOT, 4, 16)
+    f.tex(128, 96, r"\text{pulssi}", "end", COLD); f.tex(186, 96, r"\text{kaiku}", "start", HOT)
+    f.line(330, 30, 330, 160, INK, 2)
+    for y in (30, 160): f.line(322, y, 338, y, INK, 2)
+    f.tex(344, 96, r"d = 20\,\text{cm}", "start")
+    X = lambda us: 70 + us * 0.84
+    ax_y = 330
+    f.arrow(40, ax_y, 586, ax_y, INK, 2.5, 13)
+    f.tex(590, ax_y - 22, r"t\ (\mu\text{s})", "end")
+    for us, lab in ((0, "0"), (t, "260"), (2 * t, "520")):
+        f.line(X(us), ax_y - 6, X(us), ax_y + 8, INK, 2); f.tex(X(us), ax_y + 28, lab, "middle")
+    for us in (0, t):
+        f.rect(X(us) - 5, ax_y - 82, 10, 82, COLD, INK, 1.5)
+    for us in (t, 2 * t):
+        f.rect(X(us) - (14 if us < 2 * t else 4), ax_y - 40, 8, 40, HOT, INK, 1.5)
+    f.tex(X(0) - 6, ax_y - 102, r"\text{pulssi 1}", "start", COLD)
+    f.tex(X(t), ax_y - 102, r"\text{pulssi 2}", "middle", COLD)
+    f.tex(X(t) - 22, ax_y - 30, r"\text{kaiku 1}", "end", HOT)
+    f.tex(X(2 * t) - 14, ax_y - 62, r"\text{kaiku 2}", "end", HOT)
+    f.line(X(0), 384, X(t), 384, INK, 2)
+    for us in (0, t): f.line(X(us), 376, X(us), 392, INK, 2)
+    f.tex((X(0) + X(t)) / 2, 414, r"t = \tfrac{2d}{v} \approx 260\,\mu\text{s}", "middle")
+    return f.svg()
+
+
+FIGURES = {"pulssit": pulssit, "tsunami-ranta": tsunami_ranta, "hero": hero, "kaiku": kaiku, "taajuus": taajuus, "maapallo": maapallo, "kulkuaika": kulkuaika, "tsunami": tsunami,
            "a-scan": a_scan, "seismogrammit": seismogrammit, "seismogrammi-ex": seismogrammi_ex}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "pulssit": 'reveals: the answer of task fy5-17-L2-03 (260 µs between pulses)',
+    "tsunami-ranta": 'reveals: the speeds and wavelengths of a tsunami in three depths, the period stays (a theory figure)',
     "kaiku": "reveals: the echo travels to the boundary and back, depth d from the skin",
     "taajuus": "reveals: a higher frequency has a shorter wavelength and reaches less deep",
     "maapallo": "reveals: S waves stop at the liquid outer core, S shadow zone from about 103°",

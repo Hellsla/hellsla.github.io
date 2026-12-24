@@ -1,21 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 6729417f118698d9
+CONTENT-HASH: 992ddd0a5a1fdb29
 
 ## Blocking
 
 ## Polish
-- content/en/FY7/fy7-5/lesson.md:170 (rod figure, pics/fy7/fy7-5-rod.webp) — the aria-label calls the crosses evenly spaced, but the picture has unequal columns and none around the rod, although the field is uniform there too; the text and forces are right. — Space the crosses evenly across the whole region when the picture is next redrawn.
-- content/en/FY7/fy7-5/inquiry.json:197 — the criterion says e·Δt is the same at every speed. At the optional 0.15 m/s the readout is −30.0 mV and a rounded 0.67 s, so the student gets −20.1 mV·s. — Add "to rounding accuracy" in the page's language.
-- content/en/FY7/fy7-5/inquiry.json:192 — "the result $e \cdot \Delta t$": the quantity is a product, as the intro and model answer call it. — Write "the product".
 
 ## Checked
-- Recomputed the pause boxes, worked example, retrieval, error-spotting, transfer, rod check, exit ticket and every listed mistake value with my own formulas: all agree with the text.
-- Ran the simulation on this language's preview page at 1280 px: v = 0.05, 0.10, 0.15, 0.20 m/s (N = 10) and N = 1, 5, 20 give e = −NBlv, Δt = l/v and 0 inside.
-- sim.js: overlap, flux, sign and phase times implement the stated model; the field tint is now one even colour. Assumptions (sharp edge, no current, no braking) are stated.
-- koe-1 isolates v and koe-2 isolates N; both record keys the simulation gives after a run.
-- Flux graph to scale: breakpoints 0.5/1.5/2.5/3.5 s, 2.0 mWb, ∓20 mV; e is minus N times the slope.
-- Rod figure: B into the page, v right, magnetic force on the electron down, electric force up, E down, lower end negative.
-- Flux figure: 5, 3 and 0 lines through the loop. Faraday figure: opposite deflections in and out, zero at rest.
-- Every choice task has exactly one correct option; each distractor is wrong and its feedback is right.
-- Conditions stated where used: Φ = BA, e = vBl, average versus instantaneous voltage. The exit ticket now uses the tangent slope. No self-induction; scope fits FY7.
-- Compared with the Finnish text: same numbers, answers, tolerances, correct options and figure geometry; no physics meaning changed in the translation.
+- "Product $e \cdot \Delta t$" is the right term; the model answer uses it too.
+- Model values recomputed: $-20.0\,\text{mV} \cdot 1.00\,\text{s} = -40.0\,\text{mV} \cdot 0.50\,\text{s} = -20\,\text{mWb} = -10 \cdot 2.0\,\text{mWb}$.
+- The teacher-approved prior cards read for physics: no error found.
+- Hash identical at the start and the end.

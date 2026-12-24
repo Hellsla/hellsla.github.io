@@ -112,8 +112,8 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "Valitse mittajohtojen paikka ja valitsimen asento. Seuraa näytön lukemaa ja lamppua.",
-      "howto": "*Mittarin kytkentä* valitsee, mihin mittajohdot kosketetaan: sarjaan jompaankumpaan yläjohdon aukkoon tai lampun, vastuksen tai pariston rinnalle. *Valitsin* valitsee suureen ja mittausalueen kuten oikean yleismittarin kiertokytkin; virta-alueella $10\\,\\text{A}$ punainen johto siirtyy omaan liittimeensä. *Paristoja* muuttaa paristojen määrää. Näyttö näyttää lukeman alueen resoluutiolla tai OL, kun arvo on yli alueen. Violetit nuolet näyttävät virran suunnan pariston plusnavasta miinusnapaan, kun piirissä kulkee virtaa.",
+      "text": "Kytke mittari ja valitse valitsimen asento. Seuraa näytön lukemaa ja lamppua.",
+      "howto": "Raahaa punainen ja musta mittapää piiriin, tai valitse paikka kohdasta *Mittarin kytkentä*: sarjaan jompaankumpaan yläjohdon aukkoon tai lampun, vastuksen tai pariston rinnalle. *Valitsin* valitsee suureen ja mittausalueen kuten oikean yleismittarin kiertokytkin; virta-alueella $10\\,\\text{A}$ punainen johto siirtyy omaan liittimeensä. *Paristoja* muuttaa paristojen määrää. Näyttö näyttää lukeman alueen resoluutiolla tai OL, kun arvo on yli alueen. Violetit nuolet näyttävät virran suunnan pariston plusnavasta miinusnapaan, kun piirissä kulkee virtaa. Jos mittapäät ovat väärin päin, lukema on negatiivinen.",
       "model": "Paristot ovat ihanteellisia: kunkin jännite on $1{,}5\\,\\text{V}$ virrasta riippumatta. Lampun resistanssi on mallissa vakio $15\\,\\Omega$, vaikka oikean hehkulampun resistanssi kasvaa sen lämmetessä, ja vastuksen resistanssi on $30\\,\\Omega$. Mittarin oma resistanssi on jännitealueilla $10\\,\\text{M}\\Omega$, alueella $200\\,\\text{mA}$ $1{,}0\\,\\Omega$ ja alueella $10\\,\\text{A}$ $0{,}010\\,\\Omega$. Kun mittarin läpi kulkee suurempi virta kuin alue näyttää, sulake palaa ja mittari irtoaa piiristä; mallissa uusi sulake on paikallaan heti, kun kytkentää tai valitsinta muutetaan. Lukemat ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Malli ratkaisee piirin virran ja jännitteet resistanssien avulla luvun *Resistanssi ja Ohmin laki* tapaan, ja mittari on piirissä yhtenä komponenttina oman resistanssinsa kanssa. Siksi alueella $200\\,\\text{mA}$ virta on $97{,}8\\,\\text{mA}$ eikä $100\\,\\text{mA}$: mittarin oma resistanssi pienentää virtaa hieman, kun taas alueella $10\\,\\text{A}$ ero ei näy. Näytön lukema pyöristetään alueen resoluutioon: $0{,}001\\,\\text{V}$, $0{,}01\\,\\text{V}$, $0{,}1\\,\\text{mA}$ tai $0{,}01\\,\\text{A}$. Lamppu palaa mallissa, kun sen teho on vähintään $4\\,\\text{mW}$."
     },
@@ -144,7 +144,8 @@
           "sarja2": "sarjaan lampun ja vastuksen väliin",
           "lamppu": "lampun rinnalle",
           "vastus": "vastuksen rinnalle",
-          "paristo": "pariston rinnalle"
+          "paristo": "pariston rinnalle",
+          "ei": "ei kytketty"
         },
         "alue": {
           "V2": "jännite, alue $2\\,\\text{V}$",
@@ -211,7 +212,8 @@
           "sarja2": "sarjaan lampun ja vastuksen väliin",
           "lamppu": "lampun rinnalle",
           "vastus": "vastuksen rinnalle",
-          "paristo": "pariston rinnalle"
+          "paristo": "pariston rinnalle",
+          "ei": "ei kytketty"
         },
         "alue": {
           "V2": "jännite, alue $2\\,\\text{V}$",
@@ -278,7 +280,8 @@
           "sarja2": "sarjaan lampun ja vastuksen väliin",
           "lamppu": "lampun rinnalle",
           "vastus": "vastuksen rinnalle",
-          "paristo": "pariston rinnalle"
+          "paristo": "pariston rinnalle",
+          "ei": "ei kytketty"
         },
         "alue": {
           "V2": "jännite, alue $2\\,\\text{V}$",
@@ -332,7 +335,7 @@
       "criteria": [
         "Kerroin, että virtamittarin lukema oli molemmissa sarjapaikoissa sama, ja selitin sen sillä, ettei varausta katoa.",
         "Kerroin jännitemittarin lukemat rinnalla ($1{,}50\\,\\text{V}$, lamppu palaa) ja sarjassa ($4{,}50\\,\\text{V}$, lamppu sammuu).",
-        "Selitin, että jännitemittarin suuri resistanssi pysäyttää virran sarjassa ja virtamittarin pieni resistanssi ohittaa lampun rinnalla.",
+        "Selitin, että jännitemittarin suuri resistanssi pysäyttää virran sarjassa ja rinnalle kytketyn virtamittarin pienen resistanssin takia virta ohittaa lampun.",
         "Totesin, että lukemat ovat mallin arvoja."
       ]
     },

@@ -340,7 +340,7 @@ Pienimmillä etäisyyksillä taas välikappaleiden paksuus ja levyjen taipuminen
 
 ### Hyväksytään myös
 - b-kohdassa kuvaaja, jossa $C$ on suureen $\tfrac{1}{d}$ funktiona yksikössä $\tfrac{1}{\text{m}}$. Kulmakertoimen yksikkö on silloin $\text{pF}\cdot\text{m}$.
-- c-kohdassa laskimen tai taulukkolaskentaohjelman antama sovitus, noin $354\,\text{pF}\cdot\text{mm}$, ja $\varepsilon_0 \approx 8{,}8 \cdot 10^{-12}\,\text{F/m}$.
+- c-kohdassa laskimen tai taulukkolaskentaohjelman antama sovitus, noin $353{,}7\,\text{pF}\cdot\text{mm}$, ja $\varepsilon_0 \approx 8{,}8 \cdot 10^{-12}\,\text{F/m}$.
 
 ## fy9-sahkokentta-s4
 

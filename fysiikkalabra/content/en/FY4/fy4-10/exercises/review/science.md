@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7c93a5461c9c4696
+CONTENT-HASH: b276032396e3f3db
+
 ## Blocking
 
 ## Polish
-- content/en/FY4/fy4-10/exercises/solutions.md:71 (L2-02 hockey) — "; The decrease of kinetic energy" still starts with a capital after a semicolon, and English says "decrease in" — e.g. ". The decrease in kinetic energy, which changes into other forms, is".
 
 ## Checked
-- Captures opened: none (one inline formula split with "equals"; judged from the diff in context).
-- "so $\Delta E$ equals $\tfrac12 m_1 v_1^2 - \tfrac12 (m_1 + m_2)\,v'^2$" is the same equation as before; no claim changed.
-- $v' = 85 \cdot 6.0/160 = 3.1875\,\text{m/s}$; $\tfrac12 \cdot 85 \cdot 36 = 1530\,\text{J}$, $\tfrac12 \cdot 160 \cdot 3.1875^2 = 812.8\,\text{J}$, $\Delta E = 717.2\,\text{J}$ unchanged and right.
-- No answer, unit or tolerance changed.
-- Hash identical at start and end.
+- Read: this packet, the word diff since the last pass and the lines around each change; the rest of the set was not reviewed again.
+- Total momentum solution (first task): only split over lines; 0.40·0.50 + 0.25·(−0.60) = 0.050 kg·m/s, signs, brackets and units intact.
+- Error-analysis task (carts stick together): the student's formula is split before the last equals sign only; the shown wrong value 0.56/0.80 = 0.70 m/s is unchanged, correct value 0.40/0.80 = 0.50 m/s.
+- Astronaut solution, changed wording (not a line break): gravity keeps astronaut and station in the same free fall, so the velocity relative to the station is constant; right, and agrees with phase 1. Recomputed 0.10 m/s, 120 s.
+- Hash b276032396e3f3db at start and end.

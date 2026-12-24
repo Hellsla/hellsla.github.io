@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3d28316f761b3f87
-SCOPE: delta added-exercise from 3c539493529e1ad9 base 7c23a78e2fbb
+CONTENT-HASH: 260d639e895a70df
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Only `fy3-6-L1-10` was added. It uses $Q = cm\Delta T$, and the solution states the no-change-of-state condition (guardrail). The given $c = 4.182\,\text{kJ/(kg}\cdot\text{K)}$ is the MAFY value.
-- Recomputed: $Q = 4182 \cdot 150 \cdot 28\,\text{J} = 1.756\cdot10^{7}\,\text{J}$, which gives $10^{7}\,\text{J}$. The extremes come to $1.20\cdot10^{7}\,\text{J}$ and $2.41\cdot10^{7}\,\text{J}$, both $10^{7}$.
-- Distractors: $1.5\,\text{kg}$ gives $1.76\cdot10^{5}\,\text{J}$, $15\,\text{kg}$ gives $1.76\cdot10^{6}\,\text{J}$ and $\Delta T = 311\,\text{K}$ gives $1.95\cdot10^{8}\,\text{J}$. Each matches its stated error and decade, and exactly one option is correct.
-- Reasonableness: $17.6\,\text{MJ} = 4.88\,\text{kWh}$, which a $3\,\text{kW}$ heater delivers in $1.6\,\text{h}$. This is correct.
-- answers.py: the asserts match the solution's reference and extremes.
-- The hash was the same at the start and the end.
+- Delta review: the changed Principle of fy3-6-L2-01 and L2-02, read with their tasks and solutions, and the exercises.json diff since the last report (L3-03 word order, L3-04 tolerance 0.04 to 0.02). The rest was not re-read.
+- L2-01: no heat to the mug or the air is the task's assumption, and conservation of energy then gives heat out = heat in. Recomputed 77.6 °C, answer 78 °C.
+- L2-02: all the heater's energy goes to the object, as the task says, so Pt = cmΔT. Recomputed 900 J/(kg·K).
+- L3-04 c: 200 W − 4190 · 0.50 · 6.8 / 120 W = 81.3 W; the 2 % tolerance accepts 81 and 81.3.
+- L3-03: the new word order changes no physics; "in which summer solar heat is stored" still describes the store.
+- All 22 stored numeric answers agree with the answers.py output within tolerance.
+- Hash the same at the start and the end.

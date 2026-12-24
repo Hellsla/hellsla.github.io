@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 186e0da2b094809b
-Mode: full (translation review against the reviewed Finnish set)
-Round 2
+CONTENT-HASH: 5e4b3ec546c161ed
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- New task fy7-16-L2-08 (an order-of-magnitude choice, about 12 ms) compared with content/fi: id, level, kind, answer, unit, tolerance, correct flag and every number in text, choices, feedback and solution identical (decimal comma kept).
-- Answer recomputed independently: an order-of-magnitude choice, about 12 ms; equals the json and the solution; exactly one correct choice or the correct order, as in fi.
-- Every wrong option's feedback states a real misconception and its physics is right, as in fi.
-- All other exercises: structure and all numbers equal to fi by script (reordered sentences only); no English decimal commas in en.
-- Same physics as fi; clearer, shorter sentences per NOTES.md section 12; no physics changed.
-- check_i18n.py: nothing for fy7-16; build.py fy7-16 succeeds.
+- As the orchestrator limited it, this round judged the change (labels of the charger-points figure) and the text diff since the last carried version. The packet was a full one; the unchanged tasks rest on the previous PASS.
+- Figure: only label size and position changed. The panels still say z = 3 mm and z = 6 mm, transmitter coil in the pad and receiver coil in the phone; the leader lines end at the right coils. Field lines, line counts (6 and 4 on each side) and current symbols are unchanged.
+- L2-09: 4.2 V * 4/6 = 2.8 V; the simulation values are now given with their setting (equal coils of radius 20 mm).
+- L3-05: power is proportional to f squared over R at a fixed flux amplitude, now written with the right sign. Decibel solution: 20 dB leaves a tenth of a tenth, 1.0 %.
+- L2-04 feedback: 6.75 Wh is the difference for one day, 2.46 kWh for a year.
+- Follow-up delta: the receiver coil label of the charger-points figure moved clear of its leader line. The line still ends at the receiver coil; nothing else in the figure changed.
+- Second follow-up delta (read from the figure code): the two panel titles of the charger-points figure moved up and the receiver coil label slightly down. Each title stays over its own panel with the same distance, 3 mm and 6 mm; coils, field lines and leader lines are unchanged.

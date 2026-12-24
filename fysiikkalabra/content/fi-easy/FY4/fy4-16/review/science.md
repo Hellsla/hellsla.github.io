@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 62568892e1fd3b17
+CONTENT-HASH: 4d0c5fee09ccbc63
 
 ## Blocking
-None.
 
 ## Polish
-- lesson.md:265–271 (Esimerkki, Kaava ratkaistuna) — the chain opens with the already combined equation $mgL\sin\alpha - \mu mg\cos\alpha\cdot L = \tfrac12 mv_2^2$. The house rule is to start from the basic principle — write $E_{\text{p}1} + E_{\text{k}1} + W = E_{\text{p}2} + E_{\text{k}2}$ first, with $W = -\mu mg\cos\alpha\cdot L$, then the combined form.
-- inquiry.json kelkka-taulukko, correct option's feedback — the aligned rows break the chain as "$16{,}5$ / $+ 43{,}5$ / $= 34{,}0 + 26{,}0$". The maths is right, but the layout hides that each row's sum is $60{,}0$. List the three sums one per row.
-- exit-ticket.json item 1 — "Se on $W = Fs$" is loose, because the force's component along the motion is the one multiplied by the distance. Write it as $W = F_s s$, or say "työ on liikkeen suuntainen komponentti kertaa matka".
-- inquiry.json siirto solution, voimakuvio — the diagram draws $F_\text{v} = 1008{,}9\,\text{N}$ and an upward $a$ as if both were constant. The text already says "keskiarvona". Adding "keskimääräinen" to the arrow's description as well would keep a constant-force picture from forming.
-- lesson.md:100 hero — it says it is to scale. Measured from the summit, the two flags' horizontal distances differ by about 4 %. That is acceptable for an illustration, but "likimain mittakaavassa" would be exact.
+- inquiry.json, hissi-data solution, Answer (carried over) — "koska tulos on erotus" gives only part of the reason: 650/60.0 = 10.8 m/s² is known to one decimal, so 10.8 − 9.81 = 1.0 m/s².
 
 ## Checked
-- Delta: inquiry.json item siirto, third hint, only "jouleet" → "joulet"; no number, symbol or formula changed.
-- Recomputed: mgh = 45 910,8 J and ½m(v₁² − v₂²) = 14 625 J, sum 60 535,8 J = 60,5 kJ = answer; the hint's method and last step (joules to kilojoules) are right.
-- The force diagrams are untouched by the diff.
-- Hash 62568892e1fd3b17 at the start and the end.
+- Mode: delta (siirto, 60 m changed to 40 m). Read: the whole siirto activity, meta.json and exit-ticket.json; the rest of the lesson was not re-read.
+- Recomputed: mgh = 30.607 kJ, ½m(v₁² − v₂²) = 14.625 kJ, sum 45.232 kJ, about 45 kJ. Two figures fit 40 m and 5.0 m/s.
+- Mistake values 30.6072, 14.625, 15.9822 and 45232.2 match the errors their feedback names.
+- Prompt, feedback, solution, diagram spec and lesson-answers.py all use 40 m; no old siirto value found in inquiry.json or lesson.md.
+- Mean air resistance 1130.8 N = 1.48 mg; acceleration 4.69 m/s² up = 375/(2 · 40). Realistic for an opening canopy.
+- siirto diagram in the preview: G down, air resistance up and longer (1130.8 : 765.2), acceleration up, velocity down drawn apart from the forces: right.
+- meta.json prior and exit-ticket.json: the physics is right.
+- Hash the same at the start and the end.

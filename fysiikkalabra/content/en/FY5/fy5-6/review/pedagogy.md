@@ -1,24 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: bfd2b75276935490
+CONTENT-HASH: b9e6ab57a4062da1
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json ennuste-1 options (opt-path-small vs opt-path-ellipse, shots #8 and #10) — at 274 px the "smaller circle" and "ellipse" drawings look almost alike (both a dark loop inside the dashed circle), so the figure does not help tell the options apart — make the small circle clearly concentric and the ellipse touching the start point at its top, with a visible lower point.
-- lesson.md "Key idea" orbit figure (shot #11) — at 390 px the labels "only force F towards Earth's centre, F = m a_n" are small and dense, and the figure states the net-force conclusion that the paragraph is about to build — fewer words in the figure, let the paragraph carry the argument.
-- inquiry.json koe-1 hint 3 — gives the formula and r = 6771 km, i.e. the exact answer route, as soon as the third hint opens; fine as a last hint, but say "after you have tried halving the interval" so the search is not skipped.
-- inquiry.json ennuste-3 — revealed only after reading the theory, not after an experiment; it is a conceptual prediction, so acceptable, but the pending text could say what to look for in the Weightlessness section.
-- lesson.md Weightlessness — "a weight of about 605 N, that is, the gravitational force" will be heard by students who define weight as the support force; the next paragraph handles it, but one sentence naming the two meanings would help.
+- inquiry.json:234 — Experiment 2's intro states the launch speed $7.67\,\text{km/s}$, which answers experiment 1's question just above it for a student who reads ahead. — Say "the circular-orbit speed you found in experiment 1 (set for you)".
+- inquiry.json:490 — The "Draw and explain" diagram (satellite at the highest point, F, v, a_n) already appears in lesson.md:12 and lesson.md:216, so it can be copied from memory. — Ask for another point of the orbit, for example the rightmost.
+- Tarkista stage, "How this has been asked in the matriculation exam" (site-generated, not a lesson file) — the task descriptions are in Finnish on the English page. — Translate them in the shared source.
 
 ## Checked
-- Path: prerequisites (centripetal acceleration, gravitation law) to v = sqrt(gamma M/r), T, weightlessness, model limits; slot goals covered, no Kepler or potential energy.
-- Opening question is not answered before the student commits; feedback gated.
-- Prediction 1 and 2 can be refuted by experiments 1 and 2 (hmin about 155 km at 7.60 km/s; identical T for 1 kg to 420 000 kg); variable control and locked parameters are right.
-- Experiment 1 asks the student to find 7.67 km/s by bisection: the result emerges from the integration, not from the formula; the formula is a later check.
-- Wrong-option feedback names the misconception (no gravity, centrifugal force, mass dependence) and repairs it with model values.
-- Worked example is staged (given, principle, formula, conversions, substitution, answer, reasonableness); the "r = R + h" error is addressed in the misconception, Etsi virhe and hints.
-- Transfer (Hubble altitude) and Phobos mass go beyond the example with three hints and real mistake feedback; one hour's workload with optional items.
-- Tarkista: concept check with misconception distractors; FBD draw task with observable criteria.
-- Exit ticket tests free fall and model limits, the two core ideas.
-- 390 px sim capture: controls, graph and readout legible; the sim moves sensibly (7.00 km/s hits the Earth).
+- Read the whole full packet: lesson, inquiry, exit ticket, sim spec; the opening question is answered and the slot's goals are covered without Kepler's laws or field potential energy.
+- Predictions precede evidence; experiment 1 varies only v and can refute prediction 1; experiment 2 varies only m and can refute prediction 2; prediction 3 is revealed after the weightlessness theory.
+- Real-orbit data with source, a conclusion after both experiments, transfer task with three hints and mistake feedback.
+- Worked example is staged in seven steps with the free-body diagram before the equation.
+- Tarkista distractors are misconception-based; explain criteria are observable.
+- Figures and sim viewed in captures (contact sheets 1–3, sim at 390 and 1280 px, experiment 1, theory 1280, Tarkista): legible, placed beside their text, line styles besides colour.
+- Exit ticket tests weightlessness and the model's validity.
+- Workload fits one lesson with the optional items skipped.

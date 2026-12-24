@@ -75,7 +75,7 @@
 **Periaate:** Jousen potentiaalienergia riippuu venymästä lepopituuteen verrattuna, ei venymän muutoksesta. Kasvu on loppu- ja alkutilan energioiden erotus. Kuvaajassa se on kahden kolmion pinta-alojen erotus.
 **Kaava:** $$\begin{aligned} \Delta E_\text{p} &= E_\text{p2} - E_\text{p1} \\ E_\text{p} &= \tfrac{1}{2}kx^2 \\ \Delta E_\text{p} &= \tfrac{1}{2}kx_2^2 - \tfrac{1}{2}kx_1^2 \\ &= \tfrac{1}{2}k\left(x_2^2 - x_1^2\right) \end{aligned}$$
 **Muunnokset:** $x_1 = 3{,}0\,\text{cm} = 0{,}030\,\text{m}$ ja $x_2 = 9{,}0\,\text{cm} = 0{,}090\,\text{m}$
-**Sijoitus:** $\Delta E_\text{p} = \tfrac{1}{2}\cdot 150\,\tfrac{\text{N}}{\text{m}}\cdot\left((0{,}090\,\text{m})^2 - (0{,}030\,\text{m})^2\right) = 75\,\tfrac{\text{N}}{\text{m}}\cdot 0{,}0072\,\text{m}^2 = 0{,}54\,\text{J}$
+**Sijoitus:** $$\begin{aligned} \Delta E_\text{p} &= \tfrac{1}{2}\cdot 150\,\tfrac{\text{N}}{\text{m}} \\ &\quad \cdot\left((0{,}090\,\text{m})^2 - (0{,}030\,\text{m})^2\right) \\ &= 75\,\tfrac{\text{N}}{\text{m}}\cdot 0{,}0072\,\text{m}^2 \\ &= 0{,}54\,\text{J} \end{aligned}$$
 **Vastaus:** $0{,}54\,\text{J}$, kaksi merkitsevää numeroa kuten venymissä.
 **Järkevyys:** Alussa energia on $0{,}0675\,\text{J}$ ja lopussa $0{,}6075\,\text{J}$, yhdeksänkertainen, koska venymä kolminkertaistui. Jos olisi laskettu $\tfrac{1}{2}k(\Delta x)^2$, tulos olisi vain $0{,}27\,\text{J}$, mikä on liian vähän: viimeiset senttimetrit venytetään jo suurella voimalla.
 

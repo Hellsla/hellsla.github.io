@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d4b7a6f268c8b8dd
+CONTENT-HASH: 7bed1b360783bf42
 
 ## Blocking
-- (none)
+None.
 
 ## Polish
-- (none)
+None.
 
 ## Checked
-- Delta: the one changed word ("… joulet muutetaan kilojouleiksi").
-- Own render of the changed sentence at 360 px (preview/ build, state opened): feedback after entering 92,5 in the graph task; correct Finnish plural, renders cleanly, no horizontal overflow.
-- Capture opened: review/shots/fy3-16-stage-tutki-390-1.png (the task and its field).
+- top-390, top-1280, intro-1280, stage-herata-390: new driving question and hook question.
+- open-tarkista-1280-1..5: task 4 with -18 degrees, hints and solution.
+- Delta review; hash run at start and end, unchanged.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

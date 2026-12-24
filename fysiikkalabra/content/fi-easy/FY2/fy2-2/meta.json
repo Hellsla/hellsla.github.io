@@ -34,7 +34,7 @@
     },
     {
       "term": "etuliite",
-      "explain": "Yksikön eteen lisätty osa, joka kertoo luvun koon. Esimerkiksi kilo tarkoittaa tuhatta: kilojoule on tuhat joulea."
+      "explain": "Yksikön eteen lisätty osa, joka kertoo, millä luvulla yksikkö kerrotaan. Esimerkiksi kilo tarkoittaa tuhatta: kilojoule on tuhat joulea."
     }
   ],
   "sim": true,

@@ -961,7 +961,15 @@
       }
     });
   }
-  const fitAll = root => { fit(root); fitDisplay(root); };
+  // A formula box that still scrolls sideways is reachable with the keyboard (76.5-G; Chromium does this by itself,
+  // Safari does not). Only a box that overflows gets a tab stop, and loses it when it no longer does.
+  function keys(root) {
+    [...(root || document).querySelectorAll('.katex-display,.eq-chain,.katex.kx-wide,[data-kbscroll]')].forEach(b => {
+      if (b.offsetParent && b.scrollWidth > b.clientWidth + 1 && /auto|scroll/.test(getComputedStyle(b).overflowX)) { b.tabIndex = 0; b.dataset.kbscroll = ''; }
+      else if ('kbscroll' in b.dataset) { b.removeAttribute('tabindex'); delete b.dataset.kbscroll; }
+    });
+  }
+  const fitAll = root => { fit(root); fitDisplay(root); keys(root); };
   let t; const later = () => { clearTimeout(t); t = setTimeout(() => fitAll(), 150); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => fitAll()); else fitAll();
   window.addEventListener('load', () => fitAll()); window.addEventListener('resize', later);

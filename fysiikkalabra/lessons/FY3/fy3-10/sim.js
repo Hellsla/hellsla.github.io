@@ -101,8 +101,8 @@ new p5((p) => {
     const pPredicted = (N / 100) * (T / 300) / Vrel, vrms = Math.sqrt(parts.reduce((a, q) => a + q.vx * q.vx + q.vy * q.vy, 0) / N);
     const sp = parts.map((q) => Math.hypot(q.vx, q.vy)).sort((a, b) => a - b), vmed = (sp[(N - 1) >> 1] + sp[N >> 1]) / 2;
     const hitRate = tAvg > 0 ? (hbins.reduce((a, b) => a + b, 0) + hcur) / tAvg : 0;   // wall hits per second = flashes
-    window.simState = { N, T, Vrel, pMeasured, pPredicted, ratio: pMeasured / pPredicted, tAvg, settling: tAvg < SETTLE, vrms, vmed, hitRate, speed };
-    return window.simState;
+    window.simState = { N, T, Vrel, pMeasured: tAvg < SETTLE ? null : pMeasured, pPredicted, ratio: pMeasured / pPredicted, tAvg, settling: tAvg < SETTLE, vrms, vmed, hitRate, speed };
+    return { ...window.simState, pMeasured };                    // the gauge and the readout take the number while it settles
   };
 
   p.setup = () => {
@@ -127,7 +127,11 @@ new p5((p) => {
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { N: { input: sN.elt, unit: '' }, T: { input: sT.elt, unit: 'K' }, V: { input: sV.elt, unit: '%' } },
       reset: () => { sN.value(100); sT.value(300); sV.value(100); clearAvg(); },
-      get: () => Object.assign({}, window.simState, { V: Number(sV.value()) }),   // V in % as on the slider; simState unchanged
+      get: () => {                                                // V in % as on the slider; no pMeasured key while it settles,
+        const o = Object.assign({}, window.simState, { V: Number(sV.value()) });   // so that a table row is refused, not "null"
+        if (o.pMeasured === null) delete o.pMeasured;
+        return o;
+      },
       step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
     });
   };

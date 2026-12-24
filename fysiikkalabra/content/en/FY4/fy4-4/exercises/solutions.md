@@ -172,7 +172,7 @@ a vasen
 **Conversions:** The quantities are in SI units, so no conversions are needed.
 **Substitution:** $\Delta t = \dfrac{30\,\text{kg}\cdot(4.0\,\text{m/s} - 0)}{18\,\text{N}} = \dfrac{120\,\text{kg}\cdot\text{m/s}}{18\,\text{N}} = 6.67\,\text{s}$
 **Answer:** $6.7\,\text{s}$, two significant figures like the data $4.0\,\text{m/s}$, $18\,\text{N}$ and $30\,\text{kg}$.
-**Reasonableness:** The deceleration is $18\,\text{N} : 30\,\text{kg} = 0.60\,\text{m/s}^2$, so the speed decreases by $0.6\,\text{m/s}$ every second, and $4.0\,\text{m/s}$ takes about seven seconds. The sled keeps moving forward the whole time even though the net force points backward: it just slows down.
+**Reasonableness:** The deceleration is $18\,\text{N} : 30\,\text{kg} = 0.60\,\text{m/s}^2$, so the speed decreases by $0.6\,\text{m/s}$ every second, and losing $4.0\,\text{m/s}$ takes about seven seconds. The sled keeps moving forward the whole time even though the net force points backward: it just slows down.
 
 ## fy4-4-L1-06
 **Find:** in which direction the net force $\Sigma\overline{F}$ acting on the elevator points when the elevator rises and slows down
@@ -188,10 +188,10 @@ The statement that the force of the rope is always greater than the weight holds
 **Find:** the net force $\Sigma F$ in $\text{N}$
 **Principle:** By Newton's second law the acceleration is produced by the net force: $\Sigma F = ma$. The acceleration and the mass of the puck are known, so the net force is obtained once the mass is first in kilograms.
 **Formula:** $\Sigma F = ma$
-**Conversions:** $170\,\text{g} = 170 : 1000\,\text{kg} = 0.17\,\text{kg}$
-**Substitution:** $\Sigma F = 0.17\,\text{kg}\cdot 400\,\text{m/s}^2 = 68\,\text{N}$
-**Answer:** $68\,\text{N}$ in the direction of motion, two significant figures like the mass $170\,\text{g}$.
-**Reasonableness:** The weight of the puck is $0.17\,\text{kg}\cdot 9.81\,\text{m/s}^2 \approx 1.7\,\text{N}$, so the hit is about $40$ times the weight, since the acceleration is about $40$ times the free-fall acceleration: $400 : 9.81 \approx 41$. A small puck needs a large force because the acceleration is large.
+**Conversions:** $170\,\text{g} = 170 : 1000\,\text{kg} = 0.170\,\text{kg}$
+**Substitution:** $\Sigma F = 0.170\,\text{kg}\cdot 400\,\text{m/s}^2 = 68.0\,\text{N}$
+**Answer:** $68.0\,\text{N}$ in the direction of motion, three significant figures like the data.
+**Reasonableness:** The weight of the puck is $0.170\,\text{kg}\cdot 9.81\,\text{m/s}^2 \approx 1.67\,\text{N}$, so the hit is about $40$ times the weight, since the acceleration is about $40$ times the free-fall acceleration: $400 : 9.81 \approx 41$. A small puck needs a large force because the acceleration is large.
 
 ## fy4-4-L1-08
 **Given:** $\Sigma F = 0.60\,\text{kN}$, $a = 1.5\,\text{m/s}^2$
@@ -286,17 +286,17 @@ v ylös
 On a horizontal floor the weight and the normal force cancel each other, so the weight does not oppose the motion; the acceleration is reduced by the mass. The calculation can be checked line by line: the expression for the net force, its value, the weight and the acceleration.
 **Model answer:** Line 1: $\Sigma F = F - F_\mu$ is correct, because friction points against the pushing force.
 
-Line 2: $45\,\text{N} - 9.0\,\text{N} = 36\,\text{N}$ is correct.
+Line 2 is wrong: the friction has been added, although by line 1 it is subtracted. The correct calculation is $\Sigma F = 45\,\text{N} - 9.0\,\text{N} = 36\,\text{N}$.
 
 Line 3: $G = 18\,\text{kg} \cdot 9.81\,\text{m/s}^2$, that is $G = 176.58\,\text{N} \approx 177\,\text{N}$, is calculated correctly, although the weight is not needed.
 
-Line 4 is wrong, because the net force is divided by the weight instead of the mass. The correct calculation:
+Line 4: the net force is rightly divided by the mass, but the wrong sum of line 2 has been substituted. The correct calculation:
 
 $a = \dfrac{\Sigma F}{m}$
 
 $a = \dfrac{36\,\text{N}}{18\,\text{kg}}$, that is $a = 2.0\,\text{m/s}^2$
 
-The acceleration is $2.0\,\text{m/s}^2$ in the direction of the pushing force, two significant figures like the forces and the mass. Check with units: $\text{N} : \text{kg} = \text{kg}\cdot\text{m/s}^2 : \text{kg}$, that is $\text{m/s}^2$, but the division $\text{N} : \text{N}$ on line 4 does not give the unit of acceleration at all. The correct answer is line 4.
+The acceleration is $2.0\,\text{m/s}^2$ in the direction of the pushing force, two significant figures like the forces and the mass. Check with units: $\text{N} : \text{kg} = \text{kg}\cdot\text{m/s}^2 : \text{kg}$, that is $\text{m/s}^2$. The correct answer is line 2.
 
 ## fy4-4-L1-09
 **Given:** mass $m = 15\,000\,\text{kg}$, acceleration $a = 0.50\,\text{m/s}^2$ upward; from the table (MAFY table, Solar System, Moon) free-fall acceleration $g = 1.622\,\text{m/s}^2$

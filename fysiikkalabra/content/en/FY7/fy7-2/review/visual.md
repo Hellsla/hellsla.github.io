@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7bafaa8c8cf3e716
+CONTENT-HASH: 6642750a3adec364
 
 ## Blocking
 
 ## Polish
-- [Minor] fig-2…5 (opt-radius) — the dashed grey semicircle (original path) is explained only in the aria-label; say it in the prompt or label it.
-- [Minor] fig-2…5 — the field marks have irregular holes (kept clear of all four orbits), so the uniform field looks patchy; a regular grid drawn behind the arcs would read better.
-- [Minor] fig-2…5 — "slit"/"detector" sit at the bottom edge of the figure (the Finnish labels are shaved there); the shared fix should give a 12 px margin.
 
 ## Checked
-batch delta review: fig-2…5-390 (bottom edges zoomed), open-ennusta-1280-1; radii r/2, r, 2r, 4r read correctly and labels are whole.
+- Delta only. Simulation after launch, en, 390 and 1280 px: "at launch speed" readout and detector line render, wrap cleanly (1280 px fully; 390 px canvas and controls viewed).
+- Recoloured cyclotron figure (390 px / before-after sheet): velocity path blue, B marks green, labels legible. New label position judged from c2-syklotroni-laturi.png: clear.
+- Own captures of preview/; other parts not reread.
 
 ## Scores
-illustrations 4 · typography 4 · language 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

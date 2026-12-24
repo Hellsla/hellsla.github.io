@@ -34,7 +34,7 @@ a 0
 **Annettu:** luistelijan voima laitaan $F_{\text{LK}} = 90\,\text{N}$ laitaa kohti
 **Kysytty:** laidan voima luistelijaan $F_{\text{KL}}$ yksikössä $\text{N}$
 **Periaate:** Newtonin kolmas laki: luistelija ja laita vuorovaikuttavat, joten laita vaikuttaa luistelijaan yhtä suurella mutta vastakkaisella voimalla. Laki pätee riippumatta siitä, liikkuuko kumpikaan.
-**Voimakuvio:** Valitaan kappaleeksi luistelija. Hän piirretään suorakulmiona. Positiivinen suunta on laidasta poispäin. Luistelijaan vaikuttavat paino alas, jään tukivoima ylös ja laidan voima $\overline{F}_{\text{KL}}$ luistelijasta poispäin. Laidan voiman nuoli päättyy luistelijan kylkeen. Luistelijan oma voima laitaan $\overline{F}_{\text{LK}}$ vaikuttaa laitaan. Siksi se ei kuulu hänen kuvioonsa. Se on kysytyn voiman vastavoima.
+**Voimakuvio:** Valitaan kappaleeksi luistelija. Hän piirretään suorakulmiona. Positiivinen suunta on laidasta poispäin. Luistelijaan vaikuttavat paino alas, jään tukivoima ylös ja laidan voima $\overline{F}_{\text{KL}}$ laidasta poispäin. Laidan voiman nuoli päättyy luistelijan kylkeen. Luistelijan oma voima laitaan $\overline{F}_{\text{LK}}$ vaikuttaa laitaan. Siksi se ei kuulu hänen kuvioonsa. Se on kysytyn voiman vastavoima.
 ```voimakuvio
 pinta 0
 G 590
@@ -45,7 +45,7 @@ a oikea
 **Kaava:** $\overline{F}_{\text{KL}} = -\overline{F}_{\text{LK}}$, joten suuruuksina $F_{\text{KL}} = F_{\text{LK}}$
 **Muunnokset:** Voima on newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $F_{\text{KL}} = F_{\text{LK}} = 90\,\text{N}$
-**Vastaus:** $90\,\text{N}$ luistelijasta poispäin laidasta, kaksi merkitsevää numeroa kuten voimassa $90\,\text{N}$.
+**Vastaus:** $90\,\text{N}$ laidasta poispäin, kaksi merkitsevää numeroa kuten voimassa $90\,\text{N}$.
 **Järkevyys:** Luistelija lähtee liukumaan poispäin laidasta. Siis häneen on vaikuttanut voima laidasta poispäin. Sen aiheuttaja on laita. Laita ei liiku, koska se on kiinni jäässä ja kaukalon rakenteissa. Ne vaikuttavat laitaan omilla voimillaan.
 
 ## fy4-3-L1-04
@@ -66,7 +66,7 @@ a 0
 **Kaava:** Ensimmäinen laki, voimien summa on nolla: $\Sigma F = F - F_\text{i} - F_\text{r} = 0$, joten $F_\text{r} = F - F_\text{i}$
 **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $F_\text{r} = 620\,\text{N} - 380\,\text{N} = 240\,\text{N}$
-**Vastaus:** $240\,\text{N}$, kymmenen newtonin tarkkuudella kuten annetut voimat, joten kaksi merkitsevää numeroa.
+**Vastaus:** $240\,\text{N}$, kolme merkitsevää numeroa kuten voimissa $620\,\text{N}$ ja $380\,\text{N}$.
 **Järkevyys:** Vastusten summa $380\,\text{N} + 240\,\text{N} = 620\,\text{N}$ on yhtä suuri kuin eteenpäin vievä voima, joten nopeus ei muutu. Vierimisvastus on pienempi kuin ilmanvastus. Se sopii maantienopeuksiin, joilla ilmanvastus on autolle suurin vastus.
 
 ## fy4-3-L1-05
@@ -101,8 +101,8 @@ a 0
 **Kaava:** Ensimmäinen laki, voimien summa on nolla: $\Sigma F = N - G_1 - F_2 = 0$ ja $F_2 = G_2$, joten $F = N = G_1 + G_2$
 **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $F = 8{,}0\,\text{N} + 5{,}0\,\text{N} = 13\,\text{N}$
-**Vastaus:** $13\,\text{N}$ alaspäin. Summa on kymmenesosanewtonin tarkkuudella kuten painot $8{,}0\,\text{N}$ ja $5{,}0\,\text{N}$, joten siinä on kaksi merkitsevää numeroa.
-**Järkevyys:** Pöytä kannattelee molempia kirjoja, joten sen on tuettava niiden yhteistä painoa. Ylempi kirja ei kuitenkaan koske pöytää. Sen paino välittyy pöytään alemman kirjan kautta voimaparien ketjuna.
+**Vastaus:** $13{,}0\,\text{N}$ alaspäin. Summa on kymmenesosanewtonin tarkkuudella kuten painot $8{,}0\,\text{N}$ ja $5{,}0\,\text{N}$, joten siinä on kolme merkitsevää numeroa.
+**Järkevyys:** Pöytä kannattelee molempia kirjoja, joten sen on tuettava niiden yhteistä painoa. Ylempi kirja ei kuitenkaan koske pöytää. Pöytään kohdistuu sen painon suuruinen voima alemman kirjan kautta voimaparien ketjuna.
 
 ## fy4-3-L2-02
 **Annettu:** uimarin voima veteen $F_{\text{UV}} = 65\,\text{N}$ taaksepäin, uimarin paino $720\,\text{N}$ ja veden noste yhtä suuri, uimari ui suoraan vaakasuunnassa tasaisella nopeudella
@@ -190,7 +190,7 @@ a 0
 **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $N = 2\cdot 0{,}30\,\text{N} = 0{,}60\,\text{N}$
 **Vastaus:** $0{,}60\,\text{N}$, kaksi merkitsevää numeroa kuten painossa $0{,}30\,\text{N}$.
-**Järkevyys:** Pöytä kantaa molempien magneettien painon, aivan kuin ylempi magneetti lepäisi alemman päällä. Leijuva magneetti ei ole painoton. Sen paino siirtyy pöytään magneettisen voimaparin kautta.
+**Järkevyys:** Pöytä kantaa molempien magneettien painon, aivan kuin ylempi magneetti lepäisi alemman päällä. Leijuva magneetti ei ole painoton. Pöytään kohdistuu sen painon suuruinen voima magneettisen voimaparin kautta.
 
 ## fy4-3-L3-03
 **Annettu:** omenan paino $G_\text{o} = 1{,}5\,\text{N}$, alemman vaa'an paino $G_\text{v} = 0{,}40\,\text{N}$, kaikki on paikallaan
@@ -219,7 +219,7 @@ a 0
 ## fy4-3-L1-07
 **Kysytty:** mikä voima on pöydän kirjaan kohdistaman tukivoiman vastavoima.
 **Periaate:** Newtonin kolmannen lain mukaan vuorovaikutuksessa kumpikin osapuoli vaikuttaa toiseen. Voimat ovat yhtä suuret ja vastakkaissuuntaiset. Vastavoima vaikuttaa siis eri kappaleeseen kuin alkuperäinen voima, ja se on samaa lajia.
-**Mallivastaus:** Tukivoima on pöydän voima kirjaan. Sen vastavoima on siis kirjan voima pöytään: kirja painaa pöytää alaspäin. Kirjan paino ei ole vastavoima, koska se vaikuttaa samaan kappaleeseen kuin tukivoima. Ne ovat yhtä suuret, koska kirja on levossa (ensimmäinen laki). Maan vetovoima kirjaan on kirjan paino, ja se kuuluu Maan ja kirjan vuorovaikutukseen. Pöydän paino lattiaan kuuluu pöydän ja lattian vuorovaikutukseen.
+**Mallivastaus:** Tukivoima on pöydän voima kirjaan. Sen vastavoima on siis kirjan voima pöytään: kirja painaa pöytää alaspäin. Kirjan paino ei ole vastavoima, koska se vaikuttaa samaan kappaleeseen kuin tukivoima. Ne ovat yhtä suuret, koska kirja on levossa (ensimmäinen laki). Maan vetovoima kirjaan on kirjan paino, ja se kuuluu Maan ja kirjan vuorovaikutukseen. Pöydän voima lattiaan kuuluu pöydän ja lattian vuorovaikutukseen. Pöydän paino on Maan voima pöytään.
 
 ## fy4-3-L1-08
 **Annettu:** lapsen voima köyteen $F = 38\,\text{N}$, kelkka liikkuu tasaisella nopeudella, köyden paino jätetään huomiotta
@@ -236,6 +236,12 @@ a 0
 **Kysytty:** seinän voima köyteen $F_\text{S}$ yksikössä $\text{N}$ hetkellä, jolloin $F_\text{A}$ on suurin
 **Periaate:** Köysi on levossa. Siksi ensimmäisen lain mukaan siihen vaikuttavien voimien summa on nolla: seinän voima köyteen on yhtä suuri kuin oppilaan voima köyteen. Kolmannen lain mukaan köysi vetää anturia A ja seinää yhtä suurilla voimilla kuin ne köyttä. Siksi antureiden lukemat ovat yhtä suuret joka hetki.
 **Kuvaajan lukeminen:** Taulukosta luetaan rivi, jolla $F_\text{A}$ on suurin: $t = 1{,}0\,\text{s}$, $F_\text{A} = 4{,}8\,\text{N}$. Samalla rivillä $F_\text{B} = 4{,}8\,\text{N}$. Muilla riveillä lukemat eroavat enintään $0{,}1\,\text{N}$. Tämä on mittauksen satunnaista vaihtelua, ei fysikaalinen ero.
+**Voimakuvio:** Piirrä köysi pitkäksi suorakulmioksi. Positiivinen suunta on seinää kohti. Oppilaan voima $\overline{F}_\text{A}$ alkaa köyden vasemmasta päästä ja osoittaa vasemmalle. Seinän voima $\overline{F}_\text{S}$ alkaa oikeasta päästä ja osoittaa oikealle. Nuolet ovat yhtä pitkät.
+```voimakuvio
+F_A 4,8 vasen
+F_S 4,8 oikea
+a 0
+```
 **Kaava:** Ensimmäinen laki, voimien summa on nolla: $\Sigma F = F_\text{S} - F_\text{A} = 0$, joten $F_\text{S} = F_\text{A}$
 **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $F_\text{S} = F_\text{A} = 4{,}8\,\text{N}$
@@ -265,26 +271,13 @@ Voimat ovat silti yhtä suuret, vaikka seinä ei liiku, ja ne syntyvät yhtä ai
 **Annettu:** kärryn vierimisvastus $F_\text{r} = 410\,\text{N}$, ilmanvastus kärryyn $F_\text{k} = 40\,\text{N}$, ilmanvastus hevoseen $F_\text{h} = 30\,\text{N}$, nopeus on vakio ja suoraan eteenpäin, esimerkkiaineisto
 **Kysytty:** a) köyden voima kärryyn $T$; b) tien voima hevosen kavioihin $F_\text{t}$ yksikössä $\text{N}$; c) miksi voimat eivät kumoa toisiaan
 **Periaate:** Sekä kärry että hevonen liikkuvat tasaisella nopeudella, joten kummankin kokonaisvoima on nolla (ensimmäinen laki). Kärrystä saadaan köyden voima. Kolmannen lain mukaan kärry vetää hevosta taaksepäin yhtä suurella voimalla $T$ kuin köysi kärryä eteenpäin. Tätä voimaa käytetään hevosen tasapainossa. Tien voima kavioihin on ulkoinen voima, joka vie parin eteenpäin.
-**Voimakuvio:** Piirrä kärrylle: köyden voima $\overline{T}$ eteenpäin, vierimisvastus ja ilmanvastus taaksepäin. Piirrä hevoselle: tien voima $\overline{F}_\text{t}$ eteenpäin, köyden voima $\overline{T}$ ja ilmanvastus taaksepäin. Hevosen ja kärryn voimat ovat eri kuvioissa.
-```voimakuvio
-pinta 0
-T 450 oikea
-F_r 410 vasen
-F_k 40 vasen
-a 0
-```
-```voimakuvio
-pinta 0
-F_t 480 oikea kitka
-T 450 vasen
-F_h 30 vasen
-a 0
-```
+**Voimakuvio:** Piirrä kärrylle: köyden voima $\overline{T}$ eteenpäin, vierimisvastus ja ilmanvastus taaksepäin. Piirrä hevoselle: tien voima $\overline{F}_\text{t}$ eteenpäin, köyden voima $\overline{T}$ ja ilmanvastus taaksepäin. Hevosen ja kärryn voimat ovat eri kuvioissa. Pystysuunnassa paino ja tien tukivoima kumoavat toisensa (pystynuolet on piirretty lyhyinä).
+<svg data-fig="fy4-3/karry-hevonen"></svg>
 **Kaava:** Molemmilla voimien summa on nolla: $\Sigma F = 0$. Kärry: $T - F_\text{r} - F_\text{k} = 0$, joten $T = F_\text{r} + F_\text{k}$. Hevonen: $F_\text{t} - T - F_\text{h} = 0$, joten $F_\text{t} = T + F_\text{h}$.
 **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $T = 410\,\text{N} + 40\,\text{N} = 450\,\text{N}$ ja
 $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
-**Vastaus:** a) $450\,\text{N}$ ja b) $480\,\text{N}$ eteenpäin, kaksi merkitsevää numeroa kuten annetuissa voimissa. c) Hevosen voima kärryyn ja kärryn voima hevoseen ovat yhtä suuret ja vastakkaissuuntaiset. Ne vaikuttavat kuitenkin eri kappaleisiin, joten ne eivät kumoa toisiaan. Kärryn liikkeen ratkaisevat vain kärryyn vaikuttavat voimat. Hevosen liikkeen ratkaisevat vain hevoseen vaikuttavat voimat. Hevonen pääsee liikkeelle, koska tie työntää sen kavioita eteenpäin voimalla, joka on suurempi kuin kärryn voima hevoseen.
+**Vastaus:** a) $450\,\text{N}$ ja b) $480\,\text{N}$ eteenpäin. Voimat on annettu newtonin tarkkuudella, joten summassa on kolme merkitsevää numeroa. c) Hevosen voima kärryyn ja kärryn voima hevoseen ovat yhtä suuret ja vastakkaissuuntaiset. Ne vaikuttavat kuitenkin eri kappaleisiin, joten ne eivät kumoa toisiaan. Kärryn liikkeen ratkaisevat vain kärryyn vaikuttavat voimat. Hevosen liikkeen ratkaisevat vain hevoseen vaikuttavat voimat. Hevonen pääsee liikkeelle, koska tie työntää sen kavioita eteenpäin voimalla, joka on suurempi kuin kärryn voima hevoseen.
 **Järkevyys:** Tien voima $480\,\text{N}$ on yhtä suuri kuin kaikkien vastusten summa $$\begin{aligned} &410\,\text{N} + 40\,\text{N} + 30\,\text{N} \\ &= 480\,\text{N} \end{aligned}$$. Siksi koko järjestelmä liikkuu tasaisella nopeudella. Kitka tien ja kavioiden välillä osoittaa eteenpäin, koska se vastustaa kavion liukumista taaksepäin.
 
 ## fy4-3-L3-05
@@ -292,11 +285,20 @@ $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
 **Kysytty:** a) milloin kokonaisvoima on nolla; b) kitkavoima $F_\text{k}$ yksikössä $\text{N}$; c) miksi alussa $F > F_\text{k}$
 **Periaate:** Kun kärryn nopeus on vakio, ensimmäisen lain mukaan kokonaisvoima on nolla. Silloin köyden voima ja kitka ovat yhtä suuret. Jos nopeus muuttuu, kokonaisvoima ei ole nolla. Kolmannen lain mukaan kärry vetää köyttä yhtä suurella voimalla kuin köysi kärryä. Oppilasta ei vedä kärry vaan köysi.
 **Kuvaajan lukeminen:** Nopeus kasvaa hetkestä $t = 0$ alkaen arvosta $0$ arvoon $0{,}69\,\text{m/s}$. Hetkestä $t = 4{,}0\,\text{s}$ alkaen se pysyy lähes samana, noin $0{,}70\,\text{m/s}$. Kokonaisvoima on nolla hetkestä $t = 4{,}0\,\text{s}$ alkaen. Näiden kolmen hetken anturilukemat ovat $3{,}4\,\text{N}$, $3{,}5\,\text{N}$ ja $3{,}3\,\text{N}$.
+**Voimakuvio:** Piirrä kärry suorakulmioksi. Positiivinen suunta on liikkeen suunta. Kuvio esittää tilannetta, jossa nopeus on vakio. Köyden voima $\overline{F}_\text{ka}$ osoittaa eteenpäin ja kitka $\overline{F}_\text{k}$ taaksepäin. Ne ovat yhtä pitkät. Paino $\overline{G}$ keskipisteestä alas ja pöydän tukivoima $\overline{N}$ alapinnasta ylös kumoavat toisensa. Kärryn massaa ei ole annettu. Siksi painon ja tukivoiman nuolten pituus on valittu.
+```voimakuvio
+pinta 0
+G 8
+N 8
+F_ka 3,4 oikea
+F_k 3,4 vasen kitka
+a 0
+```
 **Kaava:** Köyden voima on lukemien keskiarvo $F_\text{ka} = \dfrac{F_1 + F_2 + F_3}{3}$. Nopeus on vakio, joten ensimmäisen lain mukaan $\Sigma F = F_\text{ka} - F_\text{k} = 0$, joten $F_\text{k} = F_\text{ka} = \dfrac{F_1 + F_2 + F_3}{3}$
 **Muunnokset:** Voimat ovat newtoneina ja nopeus yksikössä $\text{m/s}$, joten muunnoksia ei tarvita.
 **Sijoitus:** Lukemien summa $F_1 + F_2 + F_3$ on $10{,}2\,\text{N}$. Siis
 $F_\text{k} = \dfrac{10{,}2\,\text{N}}{3} = 3{,}40\,\text{N}$.
-**Vastaus:** b) $3{,}4\,\text{N}$, kaksi merkitsevää numeroa kuten anturin lukemissa. a) Kokonaisvoima on nolla siitä alkaen, kun nopeus on vakio, eli neljännestä sekunnista alkaen. c) Alussa nopeus kasvaa, joten kokonaisvoima ei ole nolla: köysi vetää kärryä eteenpäin enemmän kuin kitka vastustaa. Alussa köysi vetää kärryä $5{,}1\,\text{N}$:n voimalla. Kolmannen lain mukaan kärry vetää köyttä samalla $5{,}1\,\text{N}$:n voimalla taaksepäin, vaikka kärry kiihtyy. Köysi puolestaan vetää oppilaan kättä taaksepäin, ja käsi vetää köyttä yhtä suurella voimalla eteenpäin.
+**Vastaus:** b) $3{,}4\,\text{N}$, kaksi merkitsevää numeroa kuten anturin lukemissa. a) Kokonaisvoima on nolla siitä alkaen, kun nopeus on vakio, eli hetkestä $t = 4{,}0\,\text{s}$ alkaen. c) Alussa nopeus kasvaa, joten kokonaisvoima ei ole nolla: köysi vetää kärryä eteenpäin enemmän kuin kitka vastustaa. Alussa köysi vetää kärryä $5{,}1\,\text{N}$:n voimalla. Kolmannen lain mukaan kärry vetää köyttä samalla $5{,}1\,\text{N}$:n voimalla taaksepäin, vaikka kärry kiihtyy. Köysi puolestaan vetää oppilaan kättä taaksepäin, ja käsi vetää köyttä yhtä suurella voimalla eteenpäin.
 **Järkevyys:** Voima pienenee $5{,}1\,\text{N}$:sta kohti $3{,}4\,\text{N}$:a, kun kiihtyminen loppuu. Kitka $3{,}4\,\text{N}$ on pienempi kuin alun voima, joten kärry on kiihtynyt. Se on yhtä suuri kuin tasaisen nopeuden voima, joten nopeus ei enää muutu.
 
 ## fy4-3-L2-08
@@ -317,7 +319,7 @@ Henkilöauton liikkeen muutoksen ratkaisevat vain henkilöautoon vaikuttavat voi
 **Muunnokset:** Lukemat ovat jo newtoneina. Muunnoksia ei tarvita.
 **Sijoitus:** $F_{AB} = |{+4{,}0\,\text{N}}| = 4{,}0\,\text{N}$
 **Vastaus:** $4{,}0\,\text{N}$ oikealle. Vastauksessa on kaksi merkitsevää numeroa, kuten kuvaajasta luetuissa arvoissa.
-**Järkevyys:** Molemmat anturit näyttävät saman suuruuden, vaikka kärryjen massat ovat erilaiset. Kolmas laki ei riipu massoista. Suunnat ovat vastakkaiset (A negatiivinen, B positiivinen), kuten kolmannen lain voimaparissa kuuluu olla.
+**Järkevyys:** Molemmat anturit näyttävät saman suuruuden, kuten kolmas laki vaatii. Tulos ei riipu kärryjen massoista. Suunnat ovat vastakkaiset (A negatiivinen, B positiivinen), kuten kolmannen lain voimaparissa kuuluu olla.
 
 ## fy4-3-L2-09
 **Annettu:** kuvaajasta molempien anturien lukema on nolla hetkeen $t_1 = 0{,}05\,\text{s}$ asti. Lukema palaa nollaan hetkellä $t_2 = 0{,}15\,\text{s}$.

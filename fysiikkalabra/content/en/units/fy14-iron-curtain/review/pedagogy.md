@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8dec908a1f4c66c3
+CONTENT-HASH: bd1cf459146ed4d1
 
 ## Blocking
 None.
 
 ## Polish
-- '(if it does not also move along the laser beam)' interrupts the simple Doppler picture just before the Stop and think box; it could be its own short sentence after the pair of cases.
+- (carried over) Check question 3 repeats three statements of the sorting task, which students can see. It still works as retrieval practice.
 
 ## Checked
-- Delta review: diff f811d9ee..HEAD only. One added condition in the Thomson scattering paragraph. The main idea (towards: shorter, away: longer) still reads through, and the following question and answer are unaffected.
-- Delta review: "your notes" is now "your notebook" in the reflection line of one Tarkista prompt (inquiry.json only since the last report). Natural in context, task and workload unchanged; no captures needed.
+Delta review of commit bd544d080d, not a full review. The only change to the unit is one phrase in teacher.md ("Rose's neutron measurement"); it reads correctly with the new account of ZETA. Text search of the unit found no claim about neutron numbers per direction.

@@ -82,7 +82,7 @@ $$. Salaman energia on suuri, mutta se vapautuu hetkessä. Samaan energiaan tarv
 **Muunnokset:** Ei tarvita. Kaikki energiat on annettu kilojouleina.
 **Sijoitus:** $E_\text{lämpö} = (6{,}0\,\text{kJ} - 1{,}5\,\text{kJ}) + 1{,}5\,\text{kJ} = 4{,}5\,\text{kJ} + 1{,}5\,\text{kJ} = 6{,}0\,\text{kJ}$
 **Vastaus:** $6{,}0\,\text{kJ}$. Vastauksessa on kaksi merkitsevää numeroa, kuten annetussa sähköenergiassa.
-**Järkevyys:** Koko sähköenergia päätyy lopulta lämpöenergiaksi. Ketjun lopussa niin käy aina, kun mitään ei varastoida. Valo ei säily mihinkään. Se lämmittää pintoja.
+**Järkevyys:** Koko sähköenergia päätyy lopulta lämpöenergiaksi. Ketjun lopussa niin käy aina, kun mitään ei varastoida. Valo ei jää valoksi. Se lämmittää pintoja.
 
 ## fy2-2-L2-04
 **Annettu:** TNT-tonni $E_\text{TNT} = 4{,}2\,\text{GJ}$ ja suklaalevy ($200\,\text{g}$) $E_\text{suklaa} = 4{,}4\,\text{MJ}$
@@ -164,7 +164,7 @@ $$ litraa. Kymmenisen miljoonaa litraa on siis oikea suuruusluokka. Litrat jää
 **Mallivastaus:** Oikea vastaus on $1000\,\text{kJ}$. Arvo $1000\,\text{J}$ on vain $1\,\text{kJ}$. Arvo $1\,000\,000\,\text{kJ}$ on $1\,\text{GJ}$. Arvo $1000\,\text{GJ}$ on miljoona kertaa liian suuri.
 **Järkevyys:** Megajoule on suurempi yksikkö kuin kilojoule. Sama energia on siis kilojouleina suurempi luku. Tarkistus: $$
 \begin{aligned}
-&1000\,\text{kJ} \cdot 1000 \\
+&1000 \cdot 1000\,\text{J} \\
 &= 1\,000\,000\,\text{J}
 \end{aligned}
 $$.
@@ -226,7 +226,7 @@ $$. Järjestys pienimmästä suurimpaan: omakotitalo, maatila, vesivoimala, kauk
 &3\,200\,000\,\text{GJ} : 70\,\text{GJ} \\
 &\approx 46\,000
 \end{aligned}
-$$ taloa). Energioita ei vertailla lukuarvoista. Yksiköt on muunnettava.
+$$ taloa). Lukuarvoja ei voi verrata, ennen kuin yksiköt on muunnettu.
 
 ## fy2-2-L3-05
 **Annettu:** ruoan energiat $1{,}4\,\text{MJ}$, $3200\,\text{kJ}$, $650\,\text{kJ}$, $0{,}0042\,\text{GJ}$ ja $900\,\text{kJ}$; kulutus $E_\text{perus} = 10{,}2\,\text{MJ}$ päivässä; kävely $s = 5{,}0\,\text{km}$ päivässä, $250\,\text{kJ/km}$; rasvan energia $37\,\text{MJ/kg}$; aika $30$ vuorokautta

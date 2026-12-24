@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: c2cc084a249cf82d
+CONTENT-HASH: 194b25002329ebe5
 
 ## Blocking
 
 ## Polish
-- lesson.md:137 — the chain goes from m/s · µs straight to cm; one intermediate value ($0{,}040\,\text{m}$) would show the conversion — optional.
-- lesson.md:206 — "taajuuden kasvaessa aallonpituus pienenee" explains the direction; "$\lambda = v/f$ on kääntäen verrannollinen taajuuteen" would justify the halving exactly — optional.
 
 ## Checked
-- Scope: only the three new `pysahdy` blocks (teacher's scope note 2026-11-20); old content not judged.
-- Block 1 recomputed: $vt = 1540\,\text{m/s}\cdot 26\,\mu\text{s} = 0{,}0400\,\text{m} \approx 4{,}0\,\text{cm}$, $d = vt/2 = 2{,}0\,\text{cm}$; two significant figures follow the 26 µs datum; answerable from the Ydinajatus paragraph (round trip, "kaksi kertaa rajapinnan syvyyden", 1540 m/s).
-- Block 1 gives nothing away: the Ennusta item (65 µs), Tutki (B–C 40 µs) and the eye check (31,0 µs) use other data and come before or test beyond it.
-- Block 2: $\lambda = v/f$ with $v$ fixed by the medium, so doubling $f$ halves $\lambda$; matches the table just above ($5\,\text{MHz}$ 0,31 mm → $10\,\text{MHz}$ 0,15 mm, recomputed 0,308 → 0,154 mm).
-- Block 3: surface waves slower than P and S, so they arrive last although their amplitude is largest; agrees word for word with the Maanjäristysaallot paragraph and the glossary; true physics (Rayleigh/Love slower than S).
-- Placement: each block follows the paragraph that answers it; layout 360–1280 px passed in the deterministic checks.
-- Hash c2cc084a249cf82d at start and end.
-
-## Vanhan sisällön löydökset
-- none
+- Full review: the whole packet was read, not only the changed figure.
+- New figure tsunami-ranta, recomputed: √(gh) = 198, 99 and 19,8 m/s at 4000, 1000 and 40 m; T = 200 km / 198 m/s ≈ 1010 s ≈ 17 min; λ = 200, 100 and 20 km.
+- The same figure rendered from figures.py: the three wavelengths are drawn to one horizontal scale (275 : 137,5 : 27,5), the wave grows towards the shore, and the figure says that depth and height are not to scale.
+- Its intro is right: T is kept and λ = vT, so λ shortens in the same ratio as v. The wavelength is much longer than the depth on every section, so v = √(gh) holds.
+- S–P method: 210 km from the time difference, onsets at 35 s and 60 s; the travel-time figure gives 17,5 s and 30 s at 105 km.
+- Transfer: 2000 km at 198 m/s takes 2,80 h.
+- Echo depths d = vt/2: eye 2,40 cm, the A-scan layer 3,08 cm.
+- The wavelength table and the reflected shares (0,17 %, 1,08 %, 42,8 %, 99,9 %) are right.
+- Earth's interior: S-waves stop at the liquid outer core and direct ones are missing beyond about 103°, the same in text, figure and feedback.
+- Hash the same at the start and the end.

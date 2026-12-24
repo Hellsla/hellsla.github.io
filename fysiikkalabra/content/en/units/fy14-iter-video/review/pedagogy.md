@@ -1,6 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bbd7244a0d911e1e
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 8cabdac7309570b8
 
-1. Blocking: none
-2. Checked: One box after the comparison paragraph: answerable from the temperature/density sentences, one idea, question last, answer teaches the reason. Placed before the sponsor note, not inside the table. Polish: none. Not checked against inquiry.json in depth.
+## Blocking
+None.
+
+## Polish
+- The feedback says ITER had said since October 2020 that 2025 could not be reached; the theory text never says so. One sentence in the dates paragraph would give the student the background.
+
+## Checked
+Delta review of commits up to 3e5e98dda5, not a full review (diff d4370623b0..3e5e98dda5). Read the claims table, the paragraph after it, the summary and both changed questions with all options and feedback. The correct answers are unchanged; "not a lie, but already known to be unreachable" is understandable and agrees with check-3.

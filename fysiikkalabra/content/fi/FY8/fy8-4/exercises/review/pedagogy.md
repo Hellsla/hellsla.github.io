@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9851390cd39b6f30
+CONTENT-HASH: 5ad8d9e1ab18ff71
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- content/fi/FY8/fy8-4/exercises/solutions.md (fy8-4-L3-05 figure) — the three momentum values under the triangle are small at 390 px. — Set them in a larger size.
 
 ## Checked
-- The reasonableness note now separates one photon (unnoticed) from the push of very many photons (measurable); it matches the lesson's radiation-pressure subsection and corrects the earlier overstatement.
-- Judged the text changes since the last verdict; earlier checks stand. No new captures.
+- Full set read with solutions: levels rise from single formulas to data fitting, error spotting and vector momentum; none repeats the example.
+- Choice feedback names the misconception without giving the answer away in the wrong options.
+- Task figures (lamp spectrum, energy levels) are needed and readable at 390 px; momentum triangle shows the sum the solution describes.
+- Solutions give principle, conversions, substitution and a check for each task.

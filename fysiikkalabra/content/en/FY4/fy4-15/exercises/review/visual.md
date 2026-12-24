@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1187d639bb600898
+CONTENT-HASH: 1850b7fef6d55780
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- [Minor] exercises.json, task 13-18 wrong-unit feedback — "megawatt hours" but the task says "megawatt-hours" — use the hyphen.
 
 ## Checked
-- Round 2 delta: opened fy4-15-open-exercises-L2-1280-13.png (L2-11 choices, reasons, start of solution). The changed feedback now carries $125\,\text{N}$ with its unit (earlier polish item fixed) and the efficiency range 0.4...0.5 reads cleanly in the source diff. No figure involved.
+- Delta: own 390 px captures from the built preview of the changed task cards, solutions open (scratchpad vc/cards/15-en-*.png).
+- Tasks 13-10, 13-18, 13-19 and 13-25: new values and wording (solve for), answer chips agree, graphs and table legible.
+- 1280 px not re-captured for this delta.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

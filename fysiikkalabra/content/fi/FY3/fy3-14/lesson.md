@@ -50,7 +50,7 @@ Q_\text{j} = Q_\text{j,läm} + s m_\text{j}
 ```
 missä $c_\text{v}$ on veden ja $c_\text{j}$ jään ominaislämpökapasiteetti (J/(kg·K)), $\Delta T_\text{v} = T_\text{v} - 0\,{}^\circ\text{C}$ veden lämpötilan lasku sulamispisteeseen (K), $\Delta T_\text{j} = 0\,{}^\circ\text{C} - T_\text{j}$ jään lämpötilan nousu sulamispisteeseen (K) ja $s$ jään ominaissulamislämpö (J/kg).
 
-<svg data-fig="energy-balance" viewBox="0 0 600 392" role="img" aria-label="Energiataseen palkit mittakaavassa, kilojouleina: 0,30 kg vettä lämpötilassa 20 °C luovuttaa jäähtyessään 0 °C:seen 25.1 kJ. 0,10 kg jäätä lämpötilassa −10 °C tarvitsee lämpenemiseen 0 °C:seen 2.1 kJ ja sulamiseen 33.4 kJ eli yhteensä 35.5 kJ. Veden lämpö ei riitä: palkin vaalea osa kuvaa jäätä, joka ei ehdi sulaa." style="max-width:100%;font-size:24px">
+<svg data-fig="energy-balance" viewBox="0 0 600 392" role="img" aria-label="Energiataseen palkit mittakaavassa, kilojouleina: 0,30 kg vettä lämpötilassa 20 °C luovuttaa jäähtyessään 0 °C:seen 25,1 kJ. 0,10 kg jäätä lämpötilassa −10 °C tarvitsee lämpenemiseen 0 °C:seen 2,1 kJ ja sulamiseen 33,4 kJ eli yhteensä 35,5 kJ. Veden lämpö ei riitä: palkin vaalea osa kuvaa jäätä, joka ei ehdi sulaa." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-14-energy-balance.webp" x="0" y="0" width="600" height="397.5" preserveAspectRatio="none"/>
   <foreignObject x="36" y="317.5" width="56" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
   <foreignObject x="36" y="257.5" width="56" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$10$</div></foreignObject>
@@ -61,7 +61,7 @@ missä $c_\text{v}$ on veden ja $c_\text{j}$ jään ominaislämpökapasiteetti (
   <foreignObject x="290" y="5.5" width="306" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{vesi } 0{,}30\,\text{kg},\ 20\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="290" y="41.5" width="306" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{jää } 0{,}10\,\text{kg},\ {-10}\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="472" y="135.5" width="128" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{jäätä jää}$</div></foreignObject>
-  <foreignObject x="356" y="155.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$s\,m_\text{j}$</div></foreignObject>
+  <foreignObject x="260" y="235.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$s\,m_\text{j}$</div></foreignObject>
   <foreignObject x="472" y="295" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{lämmitys}$</div></foreignObject>
   <foreignObject x="130" y="145.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$25{,}1\,\text{kJ}$</div></foreignObject>
   <foreignObject x="330" y="83.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$35{,}5\,\text{kJ}$</div></foreignObject>
@@ -82,6 +82,55 @@ Mahdollisia lopputilanteita ovat:
 3. Jos $Q_\text{v} < Q_\text{j,läm}$, veden jäähtyminen nollaan asteeseen ei yksin riitä lämmittämään kaikkea jäätä sulamispisteeseen. Tällöin osa vedestä jäätyy ja luovuttaa jähmettymisessä energiaa.
 4. Jos edes kaiken veden jäätymisessä vapautuva energia ei riitä lämmittämään jäätä sulamispisteeseen, lopputilassa on pelkkää jäätä, jonka lämpötila on alle $0\,{}^\circ\text{C}$.
 
+Kuvassa sama vertailu näkyy akselilla: etsi ensin, minkä rajojen väliin $Q_\text{v}$ jää.
+
+<svg data-fig="states" viewBox="0 0 600 820" role="img" aria-label="Kaavakuva, ei mittakaavassa: pystyakselilla lämpö Q_v, jonka vesi luovuttaa jäähtyessään 0 °C:seen ja joka kasvaa ylöspäin. Kolme rajaa jakaa akselin neljään lopputilaan. Rajan Q_j yläpuolella: kaikki jää sulaa ja astiassa on vettä yli 0 °C:ssa. Rajojen Q_j,läm ja Q_j välissä: 0 °C, jäätä ja vettä, jäätä vähemmän kuin alussa. Rajojen Q_j,läm − s·m_v ja Q_j,läm välissä: 0 °C, jäätä ja vettä, jäätä enemmän kuin alussa, koska osa vedestä jäätyy. Alimman rajan alapuolella: pelkkää jäätä alle 0 °C:ssa (mahdollista vain, kun kylmää jäätä on paljon veteen verrattuna). Jos jää on alussa 0 °C:ssa, kahta alinta aluetta ei ole." style="max-width:100%;font-size:24px">
+  <line x1="200" y1="730" x2="200" y2="45" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M200,30 L207,46 L193,46 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="149" y="22" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$Q_\text{v}$</div></foreignObject>
+  <line x1="186" y1="200" x2="580" y2="200" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+  <foreignObject x="143" y="185.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{j}$</div></foreignObject>
+  <line x1="186" y1="380" x2="580" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+  <foreignObject x="93" y="365.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{j,läm}$</div></foreignObject>
+  <line x1="186" y1="560" x2="580" y2="560" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+  <foreignObject x="43" y="545.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{j,läm} - s m_\text{v}$</div></foreignObject>
+  <rect x="260" y="88" width="100" height="62" fill="#a9d1f0"/>
+  <path d="M260,60 V150 H360 V60" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="61.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{vain vettä}$</div></foreignObject>
+  <foreignObject x="380" y="95.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T > 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="129.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{kaikki jää sulaa}$</div></foreignObject>
+  <rect x="260" y="273" width="100" height="55" fill="#a9d1f0"/>
+  <rect x="272" y="270" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="316" y="270" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <path d="M260,238 V328 H360 V238" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="239.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{jäätä ja vettä}$</div></foreignObject>
+  <foreignObject x="380" y="273.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T = 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="307.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{jäätä sulaa}$</div></foreignObject>
+  <rect x="260" y="463" width="100" height="45" fill="#a9d1f0"/>
+  <rect x="277" y="480" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="313" y="480" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="262" y="454" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="295" y="454" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="328" y="454" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <path d="M260,418 V508 H360 V418" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="419.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{jäätä ja vettä}$</div></foreignObject>
+  <foreignObject x="380" y="453.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T = 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="487.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{vettä jäätyy}$</div></foreignObject>
+  <rect x="262" y="662" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="295" y="662" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="328" y="662" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="277" y="634" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="313" y="634" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="295" y="606" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <path d="M260,600 V690 H360 V600" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="601.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{vain jäätä}$</div></foreignObject>
+  <foreignObject x="380" y="635.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T < 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="669.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{kaikki vesi jäätyy}$</div></foreignObject>
+  <foreignObject x="150.5" y="729.5" width="299" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{alku: vesi } {>}\,0\,{}^\circ\text{C},\ \text{jää } {\le}\,0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="90" y="759.5" width="420" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{alimmat alueet ovat mahdollisia vain,}$</div></foreignObject>
+  <foreignObject x="102.5" y="787.5" width="395" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kun jää on kylmää (alin: myös paljon)}$</div></foreignObject>
+</svg>
+
 Ennen lämpötilan laskemista on siis ratkaistava, mitä olomuotoja lopputilassa on.
 
 ```pysahdy
@@ -95,12 +144,12 @@ Jos $Q_\text{v} \ge Q_\text{j}$, kaikki jää sulaa. Silloin veden luovuttama l�
 \begin{aligned}
 &c_\text{v} m_\text{v} (T_\text{v} - T) \\
 &\quad = c_\text{j} m_\text{j} \Delta T_\text{j} + s m_\text{j} \\
-&\qquad + c_\text{v} m_\text{j} T
+&\qquad + c_\text{v} m_\text{j} (T - 0\,{}^\circ\text{C})
 \end{aligned}
 ```
-missä vasen puoli on veden luovuttama lämpömäärä ja oikealla ovat jään lämpeneminen, jään sulaminen ja sulamisveden lämpeneminen. Ratkaistuna
+missä vasen puoli on veden luovuttama lämpömäärä ja oikealla ovat jään lämpeneminen, jään sulaminen ja sulamisveden lämpeneminen $0\,{}^\circ\text{C}$:sta lämpötilaan $T$. **Tässä luvussa $T$, $T_\text{v}$ ja $T_\text{j}$ ovat celsiuslämpötiloja.** Kelvinlämpötilaa ei saa sijoittaa, koska sulamisvesi lähtee nollasta celsiusasteesta, ei nollasta kelvinistä. Ratkaistuna
 ```latex
-T = \frac{Q_\text{v} - Q_\text{j}}{c_\text{v} (m_\text{v} + m_\text{j})}
+T = 0\,{}^\circ\text{C} + \frac{Q_\text{v} - Q_\text{j}}{c_\text{v} (m_\text{v} + m_\text{j})}
 ```
 Rajatapauksessa $Q_\text{v} = Q_\text{j}$ kaava antaa $T = 0\,{}^\circ\text{C}$: kaikki jää on juuri sulanut, mutta sulamisvesi ei lämpene.
 
@@ -165,7 +214,7 @@ Kysytään, sulaako kaikki jää, ja lopputilan lämpötilaa $T$.
 
 <!-- vaihe -->
 
-**Periaate.** Energia säilyy, koska kalorimetri ei ota lämpöä eikä lämpöä karkaa ympäristöön: veden luovuttama lämpömäärä on yhtä suuri kuin jään vastaanottama. Jää lämpenee ensin $0\,{}^\circ\text{C}$:seen, sulaa sitten vakiolämpötilassa ja sulamisvesi lämpenee lopuksi lopputilan lämpötilaan. Siksi on ensin tarkistettava, riittääkö veden luovuttama lämpö kaiken jään lämmittämiseen ja sulattamiseen. Jos riittää, jää sulaa kokonaan, eikä lopputilan lämpötila ole alle $0\,{}^\circ\text{C}$.
+**Periaate.** Kalorimetri ei ota lämpöä vastaan eikä lämpöä siirry ympäristöön, joten energian säilymislain mukaan veden luovuttama lämpömäärä on yhtä suuri kuin jään vastaanottama lämpömäärä. Jää lämpenee ensin $0\,{}^\circ\text{C}$:seen, sulaa sitten vakiolämpötilassa ja sulamisvesi lämpenee lopuksi lopputilan lämpötilaan. Siksi on ensin tarkistettava, riittääkö veden luovuttama lämpö kaiken jään lämmittämiseen ja sulattamiseen. Jos riittää, jää sulaa kokonaan, eikä lopputilan lämpötila ole alle $0\,{}^\circ\text{C}$.
 
 <!-- vaihe -->
 
@@ -198,7 +247,7 @@ Kysytään, sulaako kaikki jää, ja lopputilan lämpötilaa $T$.
 &T = \frac{Q_\text{v} - Q_\text{j}}{c_\text{v} (m_\text{v} + m_\text{j})} \\
 &= \frac{25\,140\,\text{J} - 17\,540\,\text{J}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}300\,\text{kg}} \\
 &= \frac{7600\,\text{J}}{1257\,\tfrac{\text{J}}{\text{K}}} \\
-&= 6{,}05\,{}^\circ\text{C}
+&= 0\,{}^\circ\text{C} + 6{,}05\,\text{K} = 6{,}05\,{}^\circ\text{C}
 \end{aligned}
 ```
 
@@ -223,7 +272,7 @@ Todellisuudessa kaiken jään sulattaminen vaatisi $33{,}4\,\text{kJ}$, mutta ve
 
 ## Tiivistelmä
 - Eristetyssä astiassa veden luovuttama lämpömäärä on yhtä suuri kuin jään vastaanottama. Jää lämpenee ensin $0\,{}^\circ\text{C}$:seen ja sulaa sitten; sulamisen aikana lämpötila ei muutu.
-- Vertaa ensin lämpömääriä $Q_\text{v} = c_\text{v} m_\text{v} \Delta T_\text{v}$ ja $Q_\text{j} = c_\text{j} m_\text{j} \Delta T_\text{j} + s m_\text{j}$. Jos $Q_\text{v} \ge Q_\text{j}$, kaikki jää sulaa ja $T = \tfrac{Q_\text{v} - Q_\text{j}}{c_\text{v}(m_\text{v} + m_\text{j})}$; rajatapauksessa $Q_\text{v} = Q_\text{j}$ lämpötila on tasan $0\,{}^\circ\text{C}$.
-- Jos $Q_\text{v} < Q_\text{j}$, jäätä jää jäljelle ja lämpötila on $0\,{}^\circ\text{C}$. Sulaneen jään massa on $m_\text{s} = \tfrac{Q_\text{v} - c_\text{j} m_\text{j} \Delta T_\text{j}}{s}$. Poikkeus: jos jää on niin kylmää, että kaikki vesi jäätyy, lämpötila on alle $0\,{}^\circ\text{C}$.
+- Vertaa ensin lämpömääriä $Q_\text{v} = c_\text{v} m_\text{v} \Delta T_\text{v}$ ja $Q_\text{j} = c_\text{j} m_\text{j} \Delta T_\text{j} + s m_\text{j}$. Jos $Q_\text{v} \ge Q_\text{j}$, kaikki jää sulaa ja $T = 0\,{}^\circ\text{C} + \tfrac{Q_\text{v} - Q_\text{j}}{c_\text{v}(m_\text{v} + m_\text{j})}$; rajatapauksessa $Q_\text{v} = Q_\text{j}$ lämpötila on tasan $0\,{}^\circ\text{C}$.
+- Jos $Q_\text{v} < Q_\text{j}$, jäätä jää jäljelle ja lämpötila on $0\,{}^\circ\text{C}$. Jos lisäksi $Q_\text{v} \ge c_\text{j} m_\text{j} \Delta T_\text{j}$, sulaneen jään massa on $m_\text{s} = \tfrac{Q_\text{v} - c_\text{j} m_\text{j} \Delta T_\text{j}}{s}$; muuten osa vedestä jäätyy. Poikkeus: jos jää on niin kylmää, että kaikki vesi jäätyy, lämpötila on alle $0\,{}^\circ\text{C}$.
 - Veden ominaissulamislämpö on $334\,\text{kJ/kg}$: yhden kilogramman jään sulattaminen vaatii saman energian kuin kilogramman veden lämmittäminen lähes $80\,\text{K}$.
 - Lopputilan lämpötila ei ole alkulämpötilojen keskiarvo, ja kun jää ja vesi ovat samassa astiassa tasapainossa normaalipaineessa, lämpötila on $0\,{}^\circ\text{C}$.

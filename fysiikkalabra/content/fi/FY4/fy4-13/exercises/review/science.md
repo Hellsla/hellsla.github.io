@@ -1,19 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 703dc8fddc98e45f
+CONTENT-HASH: bde6056cbfba8069
+
 ## Blocking
 
 ## Polish
-- solutions.md:68 (hanging body at rest, $29{,}43\,\text{N}$) — "Newtonin toinen laki levossa olevalle kappaleelle: $\Sigma F = 0$" is right only through $a = 0$. Fix: "Kappale on levossa, joten $a = 0$ ja Newtonin toisen lain mukaan $\Sigma F = 0$" (or name Newton I, as the chapters on Newton's laws do).
-- solutions.md Kaava rows (about 15 tasks) — the same lead "Newtonin toinen laki kullekin kappaleelle erikseen, $\Sigma F = ma$, positiivinen suunta liikkeen suuntaan." is repeated verbatim, also in tasks that write one body's equation only (L2-09: $T = m_1 a$). Fix: in one-body tasks write "Kärrylle $\Sigma F = ma$, ja vaakasuunnassa ainoa voima on $T$".
-- solutions.md L3 (train) Voimakuvio — "Veturin voima on merkitty $\overline{F}$." now stands alone as a paragraph before the description it belongs to. Fix: keep it with the next sentence.
+- solutions.md:187 (L3-01) — (carried) F is defined as the rope's force on the axle (down), but the wheel's diagram and equation use the axle's force on the wheel (up). 2T is right — say that the two are equal and opposite by the third law.
+- solutions.md:203 (L3-01) — the axle force is below the total weight "because the counterweight accelerates down", yet the cabin accelerates up — say that the heavier body accelerates down.
+- exercises.json:90, 337, 346 (L1-08, L3-02, L3-03) — (carried) air resistance is not said to be neglected, as in most tasks — add it.
+- exercises.json:50 (L1-06) — (carried) the pulley is light but not said to be frictionless, while the feedback uses one T for both bodies — add it. T < G₂ holds anyway.
+- figure malli-ketju (L2-01) — the crane's rope hangs from a hatched, fixed ceiling although the crates accelerate up — draw a crane hook instead.
 
 ## Checked
-- Captures: none opened (judged from text; the diff is text-only).
-- Every Kaava now names Newton's second law $\Sigma F = ma$ (or $\Sigma F = 0$ at rest) with a positive direction per body before the per-body equations, as the brief's lesson does; the per-body equations, their sum and the solved forms are unchanged and right.
-- Atwood forms: $a = (m_2 - m_1)g/(m_1 + m_2)$, $T = 2 m_1 m_2 g/(m_1 + m_2)$, pulley $F_\text{akseli} = 2T$ ($18\,835\,\text{N}$) recomputed.
-- $T_\text{max}$ task: $m_2 = m_1 T_\text{max}/(g m_1 - T_\text{max}) = 0{,}4405\,\text{kg}$ recomputed.
-- Lift with two bodies: $T_1 = (m_1 + m_2)(g + a) = 880{,}8\,\text{N}$ right.
-- L3 cart experiment: added $s = \tfrac12 a t^2 \Rightarrow a = 2s/t^2$ is correct for a start from rest.
-- Train: $K_{12} = (m_2 + m_3)a = 15\,\text{kN}$ right.
-- exercises.json: only the "esimerkkiaineisto" marker removed from captions (teacher 2026-11-15/16); paragraph splits change no wording or number; no answer, tolerance or id changed.
-- Hash 703dc8fddc98e45f at the start and at the end.
+- Mode: full. All 23 tasks, solutions, answers.py and figure code read in full.
+- Every numeric answer recomputed from the task text with own equations (each pair solved as a linear system): all agree within tolerance.
+- L2-05: slope 9.77 m/s². L2-06: 3.41 and 3.49 N. L2-07: 1.96 m/s². L2-08: T = 3.14 N in both. L3-01: 18.8 kN. L3-02: 0.4405 kg, rounded to the safe side.
+- L3-04: 0.50 m/s²; 15, 6.0, 27 kN; reordered 21 kN. L3-05: 0.920, 0.930, 0.877, 0.907 kg, mean 0.909 kg; 1.67 m/s. L3-06: 1.21 kg.
+- L3-04 now explains the equal coupling forces by the light coupling, not by the third law: right; the previous Blocking item is fixed.
+- Mistake values of L2-09 and L3-06 match their feedback and lie outside the tolerance.
+- Each choice has one right option (L2-08 also one right reason); the feedback is right.
+- Figures viewed as rendered in the preview: crate and wagon arrows agree with 881, 491, 330, 294 N and 27, 15, 6 kN; the graph points and masses match the tasks; none gives its answer away.
+- Not opened: the packet's captures, and the small diagrams drawn from the solutions' data (I judged the data).
+- Hash the same at the start and the end.

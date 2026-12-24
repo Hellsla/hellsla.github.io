@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ac131b526c6a1993
+CONTENT-HASH: f8f176aed2b32983
 
 ## Blocking
 None.
 
 ## Polish
-- 'Drawn turned into the plane of the page' may be read as 'into the page', which this chapter uses for the field symbol. Suggested: 'the velocity is drawn rotated so that it lies flat in the plane of the page'.
+- (carried over) inquiry.json, exp-mirror intro: "Avoid exactly 30 degrees: it is the limit case" is opaque for a CLIL reader and names the boundary before the trials.
 
 ## Checked
-- Delta review: diff f811d9ee..HEAD only. Redrawn mirror figure at 390 and 1280 px: both turning points are labelled with arrows, velocity and its two components and the angle are separate and legible, and it follows its paragraph. New sentence on the drawing, the figure description, the simulation's model text and the corrected distractor ('the same size'), which now matches the student's claim in the prompt.
+Delta review of commit 17749dc609, not a full review. Read the pitch-angle and mirror paragraphs: "The condition for turning back" has a clear referent and matches the inequality.

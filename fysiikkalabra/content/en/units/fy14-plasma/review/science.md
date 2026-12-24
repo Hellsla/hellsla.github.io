@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8a40c16d69a40b5e
+CONTENT-HASH: 1d4410a27a78bf1f
 
 ## Blocking
 None.
 
 ## Polish
-- unit.md, *Common misconception*: the paragraph calls "more power than the Sun's core" wrong but then gives only power per cubic metre, where ITER is about 2000 times higher. One clause with the total power (500 MW against $3.8 \cdot 10^{26}$ W) would close the argument. Not changed by this delta.
-- Outside the delta: `check-explain` still concludes "little energy per cubic metre" from a pressure four times that of air (audit B15, open).
+1. (carried over) unit.md line 15 and figures.py, ionisation: the aria-label says that red protons and blue electrons "move separately in all directions", but only the electrons have arrows. Say "blue electrons, with arrows, move separately from the red protons".
+2. (carried over) inquiry.json line 271: "a neon sign is cooler still" holds for the gas, not for its electrons. Say "the gas in a neon sign is cooler still".
 
 ## Checked
-- Delta since f811d9ee: feedback of `pred-aurora` and `check-3`, one sentence in unit.md.
-- Reflected sunlight keeps the Sun's continuous spectrum (its absorption lines are a fair omission), whereas the aurora has emission lines (557.7 nm and red, oxygen). The wrong "day side" reason is gone; this agrees with unit.md, the other feedback and teacher.md.
-- `check-3`: "they do not make it happen" is right, and the unsupported claim about observing sites is gone. The correct option is unchanged and still the only one.
-- "It shines so brightly because it is enormous": right with about 280 W per cubic metre. ITER: 500 MW / 830 m^3 = 0.60 MW per cubic metre.
-- Merge delta (3f43e997) against the version passed above (f0c5453b8e943236): only "your notes" became "your notebook" in the reflection line of one inquiry.json prompt; no physics, number, option or answer changes.
+Delta review of commit 17749dc609, not a full review: only the changed places and the paragraph, question or figure around them were judged.
+
+- Ionisation figure viewed on the built page: six protons and six electrons in the plasma box, so it is still neutral after the move; every electron is apart from the protons, and only electrons have velocity arrows. At least 13.6 eV is right for hydrogen.
+- Misconception: "both conclusions" is right, since the premise (hotter than the Sun's core) is true and the two conclusions are false. Recomputed: 500 MW : 830 m3 = 0.60 MW/m3. The 280 W/m3 and 3.8e26 W agree with what I know.

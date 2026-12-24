@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c8f0184bb231b4f0
+CONTENT-HASH: 14d2290d1a983b07
 
 ## Blocking
 - none
@@ -8,8 +8,7 @@ CONTENT-HASH: c8f0184bb231b4f0
 - none
 
 ## Checked
-- Delta: only the order-of-magnitude definition sentence(s) in the task text of fy5-15-L2-10 (teacher-approved wording B 588).
-- Looked at: fi-easy-fy5-15-L2-10-390.png. Finnish correct, numbers in LaTeX, wrapping clean, no clipping.
+- Delta: 42,0 dB and 80,0 dB in the substitution; the changed solution captured at 360 px from a fresh preview: chains aligned and broken cleanly, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

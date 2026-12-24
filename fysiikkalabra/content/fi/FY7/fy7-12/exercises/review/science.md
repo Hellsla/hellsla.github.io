@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 58f7a87d9ecb4c08
-SCOPE: delta added-exercise from 8f2ecbbabde652e0 base 80871a5bf658
+CONTENT-HASH: 3e2cc67af739ed6e
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:75 (L2-07): the Kaava ends in $v = c\sin\alpha_\text{r} : n_2$, but the Sijoitus goes through $n$ (carried).
-- solutions.md:183 (L3, acceptance angle): $n_0 = 1{,}00$ is dropped silently (carried).
+- exercises.json (L3-04) — 17.4 is now refused ("close" message), but the task never says that a maximum is rounded down — "Anna vastauskenttään kohdan a) tulos." → "Anna vastauskenttään kohdan a) tulos. Pyöristä suurin arvo alaspäin."
+- solutions.md (L2-03) — the formula step ends in v = c sin α_r : n₂, but the substitution goes through n (carried over).
+- solutions.md (L3-05, answer) — 16.1 mm has three figures, though n₁ − n₂ = 0.09 limits the accuracy (carried over).
 
 ## Checked
-- Added fy7-12-L2-10: $v = c : n$ and $t = nL : c$, as the lesson teaches. The task states the axial-ray assumption that the lesson's formula needs (no zigzag).
-- Recomputed: $t = 4{,}90\cdot10^{-4}\,\text{s}$, giving $10^{-3}\,\text{s}$ (both conventions). R2: $n = 1{,}45\ldots1{,}50$ gives $4{,}83\ldots5{,}00\cdot10^{-4}\,\text{s}$, the same decade. R1: the mantissa 4,9 is outside 2,5…3,5.
-- Distractors: L in m gives $4{,}9\cdot10^{-7}$, so $10^{-6}$. $L/(nc)$ gives $2{,}3\cdot10^{-4}$, so $10^{-4}$. $3{,}00\cdot10^{5}$ with metres gives $0{,}49\,\text{s}$, so $10^{0}$. The feedback is right, and exactly one option is correct.
-- Reasons: $L/c = 3{,}3\cdot10^{-4}\,\text{s}$ (a factor of 1,47 short) is right. $nc = 4{,}4\cdot10^{8}\,\text{m/s} > c$ is right. Exactly one correct reason.
-- The vacuum comparison ($3{,}3\cdot10^{-4}\,\text{s}$, ratio $n$) is a real check.
-- answers.py asserts run and pass. The hash was the same at the start and the end.
+- L2-01 recomputed: 1.47 sin 75.0° = 1.4199 → 1.42; mistake 0.3805 = 1.47 cos 75.0°. The core's own 1.47 and the inverted 1.52 are outside the tolerance.
+- L3-02: (1.480 · 1000 m : c)(1.480/1.420 − 1) = 208.45 ns → 2.1 · 10² ns; the path is 4.2 % longer; mistake 5142 ns is the whole zigzag time. The shortcut L(n₁ − n₂)/c = 200 ns is outside the tolerance.
+- L3-04: θ_max = 17.367° (A 14.03°, C 9.82°). Rounding a maximum down to 17.3° follows the guardrails, and the stated reason is right. The key 17.04 with 2 % accepts 16.70–17.38°: 17.3 and 17.37 pass, 17.4 does not.
+- L3-05: R_min = 0.50 · 2.89/0.09 = 16.06 mm; mistake 32.11 mm uses the diameter as a.
+- New figure kuitu drawn and looked at: OT = R − a perpendicular to the ray, OP = R + a, α between the ray and PO, reflected ray by the law of reflection and inside the core. It agrees with sin α = (R − a) : (R + a), says that it is not to scale, and stands only in the solution.
+- Answers, tolerances, mistake values and the numbers of the solutions are the same in fi, en and fi-easy (compared by script).
+- Delta review of the diff and the solutions it touches. Hash 3e2cc67af739ed6e at the start and the end.

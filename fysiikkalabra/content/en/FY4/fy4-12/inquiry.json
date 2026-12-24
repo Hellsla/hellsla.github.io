@@ -143,7 +143,7 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "Car A and cyclist B move on the same road. Their positions are shown on one axis and in the same $(t, x)$ graph.",
+      "text": "Bodies A and B move on the same road: a car and a cyclist in cases 1–4, a bus and a runner in case 5. Their positions are shown on one axis and in the same $(t, x)$ graph.",
       "howto": "Press *Start* or drag the *Time $t$* slider and choose a *Case*. The blue arrow shows the velocity $\\overline{v}$ and the orange arrow the acceleration $\\overline{a}$, and the length of the arrow tells the magnitude. The line in the graph is drawn for the moments you have visited, and a black ring appears at the meeting when you have visited the moment of the meeting. In case 5 body $\\text{A}$ is a bus and body $\\text{B}$ a runner.",
       "model": "The values are model values calculated by the simulation, not measurements. The bodies move along a straight road with a constant acceleration ($a = 0$ in uniform motion), they are treated as points, and they pass through each other. Friction and air resistance are not taken into account, and the acceleration takes its value immediately at the start.",
       "calc": "The position of each body is calculated with the formula $x = x_0 + v_0 t + \\tfrac12 a t^2$ and the velocity with $v = v_0 + a t$. The bodies meet at the moment when $x_\\text{A} = x_\\text{B}$. The reading $x_\\text{B} - x_\\text{A}$ tells how much larger the position coordinate of B is, and it is zero at the moment of meeting. When the bodies move in the positive direction, it is the lead of B."

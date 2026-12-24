@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 294665e68da07a2d
+CONTENT-HASH: 7023010eed4f1ca8
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+none
 
 ## Polish
-None.
+none
 
 ## Checked
-- This round changes no lesson, inquiry or exercise file of this unit.
+Energiaerosta laskettu aallonpituus ja murtolausekkeet oikein ja selkeitä; fi-lähteen kaksi muuta kielikorjausta eivät koske tätä versiota (vanhaa muotoa ei löytynyt).

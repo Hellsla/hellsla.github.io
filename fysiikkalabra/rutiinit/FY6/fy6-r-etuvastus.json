@@ -115,6 +115,9 @@
     ],
     "tarkistus": "tavallinen"
    },
+   "rajoitteet": [
+    "vastaus <= 25"
+   ],
    "virheet": [
     {
      "id": "virta-ei-vahennysta",
@@ -191,11 +194,11 @@
   {
    "variantti": "virta",
    "syote": {
-    "U": "12.0",
-    "ud": "1.80",
-    "R": "221"
+    "U": "9.00",
+    "ud": "3.30",
+    "R": "228"
    },
-   "vastaus": "46.2"
+   "vastaus": "25.0"
   },
   {
    "variantti": "virta",

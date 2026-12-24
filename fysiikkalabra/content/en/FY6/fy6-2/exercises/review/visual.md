@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7bf074f5d538ca25
-SCOPE: delta wording from 017653cf72f2fca8 base 0e8231e
+CONTENT-HASH: 6e20aae391a1b628
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-- [Minor] voltmeter-load task 2-22, Kaava block — the stacked-fraction rows sit close together vertically (last rows nearly touch) — shared aligned-block spacing, not per lesson; legible as is.
+- None.
 
 ## Checked
-- Opened en fy6-2-open-exercises-L3-1280-5, -6 (2-22 Formula block, ten rows aligned, Conversions, Substitution).
-- Both changed Kaava blocks lost the "Sigma U = 0" and "(Sigma U/Sigma I)" annotations; remaining rows keep one "=" column, every row starts with its quantity, no clipping at 1280 px.
-- The lamp-in-series task (2-12, core card) has no open-solution capture; its four-row block uses the same component and was judged from source.
+- Delta review (en): own 390 px captures from preview/en of the full cards L2-10 with answers, solutions and option feedback open; page scroll width 390 px, no KaTeX errors. Wrong-number feedback texts were read in the diff only, not triggered.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

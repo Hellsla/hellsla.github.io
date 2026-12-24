@@ -34,7 +34,7 @@
 **Principle:** The siren acts as a point source: when the sound is neither reflected nor absorbed, the whole power passes through a spherical surface of radius $25\,\text{m}$ around the siren and is spread evenly over it.
 **Formula:** $$\begin{aligned} I &= \dfrac{P}{A} \\ A &= 4\pi r^2 \\ I &= \dfrac{P}{4\pi r^2} \end{aligned}$$
 **Conversions:** Not needed: the power is in watts and the distance in metres.
-**Substitution:** $I = \dfrac{2.0\,\text{W}}{4\pi \cdot (25\,\text{m})^2} = \dfrac{2.0\,\text{W}}{7854\,\text{m}^2} = 2.55 \cdot 10^{-4}\,\text{W/m}^2 = 0.000255\,\text{W/m}^2$
+**Substitution:** $I = \dfrac{2.0\,\text{W}}{4\pi \cdot (25\,\text{m})^2} = \dfrac{2.0\,\text{W}}{7854\,\text{m}^2} = 2.546 \cdot 10^{-4}\,\text{W/m}^2 = 0.0002546\,\text{W/m}^2$
 **Answer:** $0.00025\,\text{W/m}^2$, two significant figures like the power $2.0\,\text{W}$ and the distance $25\,\text{m}$.
 **Reasonableness:** The area of the sphere is about $8000\,\text{m}^2$, and $$\begin{aligned} &2\,\text{W} : 8000\,\text{m}^2 \\ &= 0.00025\,\text{W/m}^2 \end{aligned}$$. As a level this is about $84\,\text{dB}$, which is believable for a siren at $25\,\text{m}$.
 
@@ -108,14 +108,14 @@ $\dfrac{I_2}{I_1} = 10^{4}$
 So the intensity on the street is about $10\,000$ times as great. The ratio $2$ results when the decibel readings are compared like ordinary numbers, the ratio $40$ when the difference is read directly as the ratio, and the ratio $10^{40}$ when the difference is not divided by $10\,\text{dB}$.
 
 ## fy5-15-L3-01
-**Given:** spectators $N = 12\,000$, level of one shout at the centre of the rink $L_1 = 42\,\text{dB}$, level of the public address system alone $L_K = 80\,\text{dB}$; the shouts are equally strong and all sources are independent
-**Find:** the combined level $L$ of all the sounds in decibels
+**Given:** spectators $N = 12\,000$, level of one shout at the centre of the rink $L_1 = 42.0\,\text{dB}$, level of the public address system alone $L_K = 80.0\,\text{dB}$; the shouts are equally strong and all sources are independent
+**Find:** the rise $\Delta L$ of the sound intensity level in decibels, from the level $L_K$ to the combined level $L$ of all the sounds
 **Principle:** The intensities of independent sources add up, the decibels do not. First the combined level of the shouts is calculated: when each shout produces the same intensity $I_1$, the intensity of the shouts is $N I_1$. Then the intensities of the shouts and of the public address system are added.
-**Formula:** $$\begin{aligned} L_H &= 10\,\text{dB} \cdot \lg \dfrac{N I_1}{I_0} \\ &= L_1 + 10\,\text{dB} \cdot \lg N \\ I_H &= I_0 \cdot 10^{\,L_H/(10\,\text{dB})} \\ I_K &= I_0 \cdot 10^{\,L_K/(10\,\text{dB})} \\ L &= 10\,\text{dB} \cdot \lg \dfrac{I_H + I_K}{I_0} \end{aligned}$$
+**Formula:** $$\begin{aligned} L_H &= 10\,\text{dB} \cdot \lg \dfrac{N I_1}{I_0} \\ &= L_1 + 10\,\text{dB} \cdot \lg N \\ I_H &= I_0 \cdot 10^{\,L_H/(10\,\text{dB})} \\ I_K &= I_0 \cdot 10^{\,L_K/(10\,\text{dB})} \\ L &= 10\,\text{dB} \cdot \lg \dfrac{I_H + I_K}{I_0} \\ \Delta L &= L - L_K \end{aligned}$$
 **Conversions:** Not needed: the levels are in decibels, $N$ is a plain number and the intensities are in $\text{W/m}^2$.
-**Substitution:** $L_H = 42\,\text{dB} + 10\,\text{dB} \cdot \lg 12\,000 = 42\,\text{dB} + 40.79\,\text{dB} = 82.79\,\text{dB}$, so $I_H = 10^{-12}\,\text{W/m}^2 \cdot 10^{8.279} = 1.90 \cdot 10^{-4}\,\text{W/m}^2$ and $I_K = 10^{-12}\,\text{W/m}^2 \cdot 10^{8} = 1.0 \cdot 10^{-4}\,\text{W/m}^2$, so $L = 10\,\text{dB} \cdot \lg \dfrac{2.90 \cdot 10^{-4}\,\text{W/m}^2}{1.0 \cdot 10^{-12}\,\text{W/m}^2} = 84.63\,\text{dB}$
-**Answer:** $85\,\text{dB}$, in whole decibels, because the levels are given in whole decibels.
-**Reasonableness:** $10\,000$ sources would add exactly $40\,\text{dB}$ to the level, so the shouts alone are about $83\,\text{dB}$. The public address system is quieter than the shouts, so it raises the combined level by less than $3\,\text{dB}$, and $2\,\text{dB}$ fits. The sum of the decibels $12\,000 \cdot 42\,\text{dB} + 80\,\text{dB}$ would be absurd. In a real hall reflections raise the level still more.
+**Substitution:** $L_H = 42.0\,\text{dB} + 10\,\text{dB} \cdot \lg 12\,000 = 42.0\,\text{dB} + 40.79\,\text{dB} = 82.79\,\text{dB}$, so $I_H = 10^{-12}\,\text{W/m}^2 \cdot 10^{8.279} = 1.90 \cdot 10^{-4}\,\text{W/m}^2$ and $I_K = 10^{-12}\,\text{W/m}^2 \cdot 10^{8} = 1.0 \cdot 10^{-4}\,\text{W/m}^2$, so $L = 10\,\text{dB} \cdot \lg \dfrac{2.90 \cdot 10^{-4}\,\text{W/m}^2}{1.0 \cdot 10^{-12}\,\text{W/m}^2} = 84.63\,\text{dB}$ and $\Delta L = 84.63\,\text{dB} - 80.0\,\text{dB} = 4.63\,\text{dB}$
+**Answer:** $4.6\,\text{dB}$, to one decimal place.
+**Reasonableness:** $10\,000$ sources would add exactly $40\,\text{dB}$ to the level, so the shouts alone are about $83\,\text{dB}$. The public address system is quieter than the shouts, so it raises the combined level above that of the shouts by less than $3\,\text{dB}$, and about $2\,\text{dB}$ fits: the rise from $80\,\text{dB}$ is then about $5\,\text{dB}$. The sum of the decibels $12\,000 \cdot 42\,\text{dB} + 80\,\text{dB}$ would be absurd. In a real hall reflections raise the level still more.
 
 ## fy5-15-L3-02
 **Given:** level $L_1 = 30\,\text{dB}$ at distance $r_1 = 0.50\,\text{m}$, level of the threshold of hearing $L_2 = 0\,\text{dB}$; a point source, even spreading, no reflections, absorption or background sounds
@@ -242,7 +242,7 @@ k &= 10^{\,4.0\,\text{dB}/(10\,\text{dB})} \\
 &= 2.51
 \end{aligned}
 ```
-**Answer:** $2.5$, two significant figures like the mean error $4.0\,\text{dB}$. The phone exceeds the level by $4.0\,\text{dB}$ on average, that is, it estimates the intensity to be about $2.5$ times too great.
+**Answer:** $2.5$, two significant figures like the mean error $4.0\,\text{dB}$. The phone reads $4.0\,\text{dB}$ too high on average, that is, it estimates the intensity to be about $2.5$ times too great.
 
 Result of part c): at $90.0\,\text{dB}$ the error would be expected to be $+4\,\text{dB}$, but the phone shows $1.4\,\text{dB}$ too little, so the reading does not follow the others; the microphone probably saturates (overloads) at a loud sound.
 **Reasonableness:** Three decibels would correspond to double the intensity and five decibels to an intensity $10^{0.5} = 3.2$ times as great, so $4.0\,\text{dB}$ gives a number between $2$ and $3.2$, and $2.5$ is one. A systematic error is corrected by subtracting about $4\,\text{dB}$ from the readings, but the correction is valid only in the measured range $50\,\text{dB}$–$80\,\text{dB}$.
@@ -261,12 +261,12 @@ r &= \sqrt{\dfrac{0.3945\,\text{W}}{4\pi \cdot 3.162 \cdot 10^{-7}\,\text{W/m}^2
 &= 315\,\text{m} \approx 3.2 \cdot 10^{2}\,\text{m}
 \end{aligned}
 ```
-**Answer:** The result of part b) is $3.2 \cdot 10^{2}\,\text{m}$, two significant figures, because the limit $55\,\text{dB}$ is given in whole decibels and $\pm 0.5\,\text{dB}$ changes the distance between $297\,\text{m}$ and $334\,\text{m}$. The result $315\,\text{m}$ is rounded up, to the safe side, because $55\,\text{dB}$ is a limit value. The sound power of part a) is about $0.39\,\text{W}$.
+**Answer:** The result of part b) is $3.2 \cdot 10^{2}\,\text{m}$, two significant figures, because the limit $55\,\text{dB}$ is given in whole decibels and $\pm 0.5\,\text{dB}$ lets the distance vary between $297\,\text{m}$ and $334\,\text{m}$. The result $315\,\text{m}$ is rounded up, to the safe side, because $55\,\text{dB}$ is a limit value. The sound power of part a) is about $0.39\,\text{W}$.
 **Reasonableness:** The level drops by $6.0\,\text{dB}$ with every doubling of the distance. From the level $72.6\,\text{dB}$ at $40\,\text{m}$ to the level $55\,\text{dB}$ is about $17.6\,\text{dB}$, that is, about $2.9$ doublings, so the distance is about $40\,\text{m} \cdot 2^{2.9} \approx 300\,\text{m}$, which fits the result $3.2 \cdot 10^{2}\,\text{m}$.
 
 **Justification (part c):** A single reading contains measurement error: the power estimates vary between $0.366\,\text{W}$ and $0.428\,\text{W}$, so the mean evens out the error.
 
-Over a long distance, the attenuation of sound by air, attenuation by the ground and vegetation, wind and temperature layers, and reflections from buildings can differ from the model, because the model does not include them; the real level may be lower or higher than the model predicts (attenuation by air and ground usually lowers it, reflections raise it), so the result $3.2 \cdot 10^{2}\,\text{m}$ is an estimate.
+Over a long distance, the real level can differ from the model because of the attenuation of sound by air, attenuation by the ground and vegetation, wind and temperature layers, and reflections from buildings, as the model does not include them; the real level may be lower or higher than the model predicts (attenuation by air and ground usually lowers it, reflections raise it), so the result $3.2 \cdot 10^{2}\,\text{m}$ is an estimate.
 
 ## fy5-15-L3-05
 **Given:** power of the guitar amplifier $P_1 = 0.20\,\text{W}$, level of the drum kit $L_2 = 90\,\text{dB}$ at distance $r_2 = 2.0\,\text{m}$, distance of the listener $r = 8.0\,\text{m}$, target level $L_\text{limit} = 70\,\text{dB}$ and $I_0 = 1.0 \cdot 10^{-12}\,\text{W/m}^2$; the sources are in the same place, independent and point sources
@@ -360,4 +360,4 @@ The factor $7.96$ is greater than $3$, so the value is closer to $10^{-6}$ than 
 
 $$\begin{aligned} L &= 10\,\text{dB} \cdot \lg\dfrac{I}{I_0} \\ &= 10\,\text{dB} \cdot \lg\dfrac{7.96\cdot10^{-7}\,\text{W/m}^2}{1.0\cdot10^{-12}\,\text{W/m}^2} \\ &\approx 59\,\text{dB} \end{aligned}$$
 
-This is about that of ordinary speech and fits a speaker of about a milliwatt.
+This is about that of ordinary speech and fits a loudspeaker of about a milliwatt.

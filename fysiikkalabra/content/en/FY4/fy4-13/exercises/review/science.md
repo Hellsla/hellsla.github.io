@@ -1,20 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 9a55099de436c29c
+CONTENT-HASH: 025693d7727420e1
 
 ## Blocking
 
 ## Polish
-- solutions.md:203 (L3-01) — "For the wheel $\Sigma F = 0$, so, $F_\text{axle} - 2T = 0$" has a stray comma — "so $F_\text{axle} - 2T = 0$"; the wheel is light (or at rest), say which makes $\Sigma F = 0$ hold.
-- solutions.md:68 (L1-04) — "Newton's second law for a body at rest: $\Sigma F = 0$" — the lesson series names equilibrium Newton's first law; "Newton's first law (the body is at rest): $\Sigma F = 0$" or "second law with $a = 0$".
-- solutions.md:473 (L2-09) — "for each body separately" stands before only the cart's equation $T = m_1 a$ — "Newton's second law for the cart".
+- solutions.md:191 (L3-01) — F is defined as the rope's force on the axle (down), but the wheel's diagram and equation use the axle's force on the wheel (up). 2T is right — say that the two are equal and opposite by the third law.
+- solutions.md:207 (L3-01) — the axle force is below the total weight "because the counterweight accelerates down", yet the cabin accelerates up — say that the heavier body accelerates down.
+- exercises.json:90, 337, 346 (L1-08, L3-02, L3-03) — air resistance is not said to be neglected, as in most tasks — add it.
+- exercises.json:50 (L1-06) — the pulley is light but not said to be frictionless, while the feedback uses one T for both bodies — add it. T < G₂ holds anyway.
+- figure malli-ketju (L2-01) — the crane's rope hangs from a hatched, fixed ceiling although the crates accelerate up — draw a crane hook instead.
 
 ## Checked
-- Hash 9a55099de436c29c at start and end; solutions.md and exercises.json captions changed; no number, answer, tolerance, task or id changed.
-- Captures: none opened; judged from the text and the packet's diff.
-- exercises.json: only "(example data)" removed from four table captions (git c063afe973); data unchanged, the solutions still say the data are example data in their Given lines.
-- Every Kaava step now names $\Sigma F = ma$ (per body, positive direction along the motion) before the per-body equations; the equations, eliminations and final forms are unchanged and right (Atwood $a = (m_2 - m_1)g/(m_1 + m_2)$, $T = 2m_1m_2g/(m_1 + m_2)$; table–pulley $a = m_2g/(m_1 + m_2)$, $T = m_1m_2g/(m_1 + m_2)$).
-- L2-01 crane crates: $T_1 = (m_1 + m_2)(g + a) = 880.8\,\text{N}$ follows from the two equations.
-- L3-04 train: $K_{12} = (m_2 + m_3)a = 15\,\text{kN}$ from cars 2 and 3.
-- L3-05 cart timing: $s = \tfrac12 at^2$ added before $a = 2s/t^2$; $m_1 = m_2(g/a - 1)$ right.
-- Paragraph splits (L1-06, L1-08, L2-01, L3-04, L3-05 and the swap explanation) move no claim; $T < m_2 g$ for an accelerating hanging mass kept.
-- Force-diagram fences unchanged.
+- Mode: full. All 23 tasks and solutions read in full; every formula and number compared by script with the Finnish version: only the subscript F_axle differs.
+- Every numeric answer recomputed from the task text with own equations (each pair solved as a linear system): all agree within tolerance.
+- L2-05: slope 9.77 m/s². L2-06: 3.41 and 3.49 N. L2-07: 1.96 m/s². L2-08: T = 3.14 N in both. L3-01: 18.8 kN. L3-02: 0.4405 kg, rounded to the safe side.
+- L3-04: 0.50 m/s²; 15, 6.0, 27 kN; reordered 21 kN. L3-05: 0.920, 0.930, 0.877, 0.907 kg, mean 0.909 kg; 1.67 m/s. L3-06: 1.21 kg.
+- L3-04 now explains the equal coupling forces by the light coupling, not by the third law: right.
+- Mistake values of L2-09 and L3-06 match their feedback and lie outside the tolerance.
+- Each choice has one right option (L2-08 also one right reason); the feedback is right.
+- Figures viewed as rendered in the preview: crate and wagon arrows agree with 881, 491, 330, 294 N and 27, 15, 6 kN; the graph points and masses match the tasks; none gives its answer away.
+- Not opened: the packet's captures, and the small diagrams drawn from the solutions' data (I judged the data).
+- Hash the same at the start and the end.

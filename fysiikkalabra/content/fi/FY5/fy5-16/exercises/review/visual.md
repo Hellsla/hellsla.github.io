@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 306fd4f134ec4fd4
+CONTENT-HASH: 66e73c3b621adec0
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] solutions.md Kaava of the I_v tasks — the lead sentence "Olkoon $I_\text{v}$ tason $L_0$ intensiteetti." is repeated in seven solutions; fine as is, optionally say "vertailutason" once in Periaate instead.
+(none)
 
 ## Checked
-- Delta round 1: Kaava steps of solutions.md rewritten as aligned blocks (intensity ratio, $I t$ constant, then $t_\text{v}$ and the dose).
-- Opened open-exercises-L3-1280-1 (16-20): lead sentence plus ten-row-class aligned block renders cleanly, equals signs aligned, no clipping; Sijoitus, split chain boxes intact. Layout checks clean per packet.
-- Read every changed Kaava block in the diff: notation consistent ($n$, $I_\text{v}$, $t_\text{v}$, dB), no number or unit touched.
+- Delta: open-exercises-L2-1280-12 (fy5-16-L2-10 answer line and new part c paragraph); renders cleanly, natural Finnish, nothing clipped.
+- open-exercises-L3-1280-6, -9: surrounding layout intact.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

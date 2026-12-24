@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1158a87cfa9aa918
+CONTENT-HASH: fef03702a714bcbf
 
 ## Blocking
 
 ## Polish
-(none)
 
 ## Checked
-- 1280 px captures, every solution open: fy7-16-open-exercises-L2-1280-4 (Formula block start, Substitution), fy7-16-open-exercises-L3-1280-5 (fibre task Substitution blocks). Sampled; not every changed block opened. Formula blocks render as aligned display (equals signs aligned, no clipping, fractions legible, layout of the neighbouring steps intact).
-- No 390 px solution captures in the packet; relied on check_layout results.
+- Re-stamp: charger-points at 390 px after the title and receiver-label move; titles and labels clearly apart, nothing clipped.
+- Delta only: charger-points figure (en) rendered in the task card at 390 px: enlarged labels readable, colon spacing fixed, nothing clipped. Moved receiver-coil label judged from c2-syklotroni-laturi.png: clear of the figure, leader line reads.
+- Task and solution text unchanged, not reread.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

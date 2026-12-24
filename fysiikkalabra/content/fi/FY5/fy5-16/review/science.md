@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: b23cd29c00b2e05e
+CONTENT-HASH: 98c4bf2c8e51f46e
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Round 1 Blocking 1 fixed: lesson.md:208-211 now uses 115 dB. Recomputed: n = (115 dB - 85 dB) : 3 dB = 10, t_v = 8 h : 2^10 = 28,1 s ≈ 28 s. Correct, and consistent with t_v = t_0/2^n just above it.
-- 115 dB, 28 s and n = 10 appear in no exercise, solution, inquiry item or exit ticket (grep), so the block no longer gives away fy5-16-L2-07 (109 dB) or any other task.
-- Round 1 Blocking 2 fixed: lesson.md:341-344 (ruokala block). The question no longer says nobody speaks louder. The answer names the mechanism first: reflected sound fills the room and dies away slowly, so the same speech gives a higher level everywhere and the syllables run together. Raised voices come only after that, as an added effect. This is answerable from lesson.md:258 (reverberant field) and the Jälkikaiunta paragraph just before the block. No contradiction now.
-- Block 1 (pain at about 120 dB, hair cells strained at lower levels and not regenerating) is unchanged and still agrees with lesson.md:89, the glossary and the exit ticket.
-- Worked example stage 1: only split into two paragraphs (the question last), numbers unchanged.
-- All three language versions have the same three blocks with the same numbers.
-- Deterministic checks, including layout at 360 px, pass (packet).
-- Hash recomputed at the start and the end: unchanged.
-
-## Vanhan sisällön löydökset
-- lesson.md:282 (Jälkikaiunta): this gives raised voices as the only reason a reverberant room feels noisy. The new block now also names the reverberant level, but the paragraph could name it too (not blocking).
+- Read: the lesson packet (lesson, inquiry, exit ticket, lesson-answers, figure code; course section and guardrails identical to fy5-15's by diff); captures opened: figs 4, 5 and 8.
+- Exposure rule: 85 dB for 8 h, time halved for each +3 dB because intensity doubles. Recomputed 88, 91, 94, 97, 100, 103, 106 dB → 4, 2, 1, 0.5, 0.25, 0.125, 0.0625 h.
+- Numeric tasks: 7.5 min, 4.0 h, 2.0 h; every listed mistake (15, 3.75; 0.25, 1.0, 16; 0.0625, 4.0) is outside the ±2 % window.
+- Finnish decree 85/2006 values: 80, 85 and 87 dB(A) and the C-weighted peaks are used for the right purposes (judged from my own knowledge of the decree, source not opened).
+- Worked example: 9 dB attenuation follows from the data.
+- Room acoustics: absorption lowers the reverberant sound, not the direct sound; the example classroom levels 82, 78, 76, 75 dB fit direct plus reverberant sound.
+- Active noise cancelling is explained by superposition in opposite phase, with its limits.
+- Loudspeaker and microphone: the energy conversions and their direction are right and stay inside the course.
+- Choices: one right option each, distractor feedback right; theory, summary and exit ticket agree.

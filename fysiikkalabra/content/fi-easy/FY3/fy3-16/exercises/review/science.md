@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: e099a0ff33b8b15c
+CONTENT-HASH: e3094134cc5bed6f
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:176–179 (fy3-16-L3-03): the Kaava now ends at $m = E_\text{yht}/(c_\text{jää}\Delta T_\text{jää} + s)$, but the Sijoitus never names $E_\text{yht}$. Adding a row "$E_\text{yht} = 486\,000\,\text{J} + 50\,280\,\text{J} = 536\,280\,\text{J}$" before "Pienin massa" would make the Sijoitus substitute into the last symbolic form literally.
-- solutions.md:167–169 (L3-03): $E_\text{yht}$ is the same quantity as $Q_\text{luovutettu}$, written out once more. Writing "$Q_\text{luovutettu} = E_\text{yht} = UA\Delta T\,t + c\,m_\text{j}\Delta T_\text{j}$" on one row would remove the duplicate.
+None.
 
 ## Checked
-- solutions.md:163–171 (L3-03): I read the block on disk as an aligned block. There is no `array` numerator any more. The rows go from $Q_\text{vastaanotettu} = Q_\text{luovutettu}$ to $Q_\text{vastaanotettu} = m(c_\text{jää}\Delta T_\text{jää} + s)$, $P = UA\Delta T$, $E = Pt$, $Q_\text{luovutettu} = E + c\,m_\text{j}\Delta T_\text{j}$ and $E_\text{yht}$, ending with $m = E_\text{yht}/(c_\text{jää}\Delta T_\text{jää} + s)$. Every row is algebraically right, and the wall energy is now on the received side together with the drinks' heat, which settles my earlier polish point.
-- The physics is unchanged: the ice warms from $-10\,{}^\circ\text{C}$ to $0\,{}^\circ\text{C}$ and then melts. The inside stays at $0\,{}^\circ\text{C}$, so the wall power is constant, as the task assumes.
-- Recomputed: $(1{,}5 \cdot 0{,}50 \cdot 30 \cdot 21\,600 + 4190 \cdot 0{,}50 \cdot 24)/(2100 \cdot 10 + 334\,000) = 1{,}511\,\text{kg}$. This minimum is rounded up to $1{,}6\,\text{kg}$, which is the safe side.
-- No other file and no answer, unit or tolerance changed. My previous checks still hold.
+- L1-09 Principle: the removed clause was a non sequitur (the hob as the source is not a reason for conservation); the remaining reason for Q = rm is complete and right.
+- L1-09 recomputed: 2260 kJ/kg · 0.30 kg = 678 kJ, given as 680 kJ; the ratio to warming from 0 to 100 °C is 5.4 ("more than five times").
+- No other line of L1-09 refers to the removed clause; the other tasks that state conservation use it in their energy balance.
+- L2-09 Reasonableness: right direction; with losses the block gets less than Pt, so the true c is below the calculated 900 J/(kg·K).
+- L3-05 recomputed: 592.2 kW; tolerance 2 % of 590 accepts 578.2-601.8, so the rounded and unrounded values pass. The exercises.json change is this tolerance only.
+- answers.py: only the comment on that tolerance changed.
+- The changed figures.json strings belong to other figures of fy3-6 and fy3-7, not to heating-line or melting-curve.
 - The hash was the same at the start and the end.

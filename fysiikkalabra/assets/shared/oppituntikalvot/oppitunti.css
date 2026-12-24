@@ -3,7 +3,9 @@
    own, so the kinds are told apart without colour; the pencil always and only means "write this down". */
 :root{--paper:#fffefa;--grid:rgba(36,90,122,.11);--tint:#e6f0e6;--fold:rgba(31,41,51,.18);--muisti:var(--accent);--esim:var(--hot);--ratk:#135e5a;--tilanne:#4b5563;--ennusta:#7a5200;--kokeile:#245a7a;
  --q-v:#1971c2;--q-f:#c92a2a;--q-a:#c2440a}
-@media (prefers-color-scheme:dark){:root{--paper:#20262b;--grid:rgba(143,199,234,.09);--tint:#26382c;--fold:rgba(255,255,255,.18);--ratk:#6fd0c8;--tilanne:#b4bccb;--ennusta:#f0c56a;--kokeile:#8fc7ea;--q-v:#7cbcff;--q-f:#ff8a80;--q-a:#ffab70}}
+/* the slides are always light (teacher 2026-12-23, B 825: no white box round a picture): the pictures' ink needs the
+   sheet's own light paper under it, also on a computer set to dark */
+@media (prefers-color-scheme:dark){:root{--bg:#f7f3ec;--surface:#fffdf8;--soft:#f4efe3;--front:#efeadd;--warm:#fbf1df;--ink:#14171e;--ink2:#474c5b;--line:#d9d0bb;--accent:#1a4d2e;--on-accent:#f7f3ec;--hot:#b8530a;--hot-text:#a34a08;--hot-soft:#fde9d2;--sh:rgba(26,77,46,.22);--paper:#fff;--mark:#ffd0ea;--tint:#e3effa;--lx:#fffdf8;--call:initial;--on-call:initial;color-scheme:light;--paper:#fffefa;--grid:rgba(36,90,122,.11);--tint:#e6f0e6;--fold:rgba(31,41,51,.18);--ratk:#135e5a;--tilanne:#4b5563;--ennusta:#7a5200;--kokeile:#245a7a;--q-v:#1971c2;--q-f:#c92a2a;--q-a:#c2440a}}
 @media print{:root{--paper:#fffefa;--grid:rgba(36,90,122,.11);--tint:#e6f0e6;--fold:rgba(31,41,51,.18);--ratk:#135e5a;--tilanne:#4b5563;--ennusta:#7a5200;--kokeile:#245a7a;--q-v:#1971c2;--q-f:#c92a2a;--q-a:#c2440a}}
 .katex .qv{color:var(--q-v)}.katex .qa{color:var(--q-a)}.katex .qf{color:var(--q-f)}
 
@@ -46,11 +48,11 @@
 .sym div{display:flex;gap:.45em;align-items:baseline}.sym dt{font-weight:700}.sym dd{margin:0}
 .ans{font-weight:700}.k-ratk .ans{background:var(--tint);border-radius:.3em;padding:.3em .7em .5em;align-self:flex-start;margin:0}
 .ans-l{font:800 .82em/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin-right:.5em}
-.ul2 .katex{border-bottom:.14em double var(--c);padding-bottom:.08em}
+.ul2 .katex{border-bottom:.14em double var(--c);padding-bottom:.08em}.ul2 .katex:has(.mfrac){display:inline-block;max-width:100%}
 /* pictures sit on light paper whatever the theme: their labels are dark ink */
 .slide figure{margin:0}
 .kbox .fig{flex:1 1 0;min-height:0;display:flex;align-items:center;justify-content:center}
-.kbox .fig>.sfig,.k-title .sfig{width:100%;height:100%;max-height:100%;background:#fffdf8;border-radius:.5em}
+.kbox .fig>.sfig,.k-title .sfig{width:100%;height:100%;max-height:100%;background:transparent;border-radius:.5em}
 .sfig text{font-family:var(--sans)}
 .sfig .fig-tex{color:#1f2933}
 .sfig g.f{transform:none}
@@ -58,7 +60,7 @@
 
 /* ---------- the four options of a prediction ---------- */
 .opts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:.6em;flex:1;min-height:0}
-.slide .opts li{position:relative;margin:0;padding:0;border:.12em solid var(--line);border-radius:.6em;background:#fffdf8;display:flex;align-items:center;justify-content:center}
+.slide .opts li{position:relative;margin:0;padding:0;border:.12em solid var(--line);border-radius:.6em;background:transparent;display:flex;align-items:center;justify-content:center}
 .slide ol.opts>li::before{display:none}
 .opts .sfig{width:100%;height:auto;max-height:100%}
 .opt-k{position:absolute;left:.4em;top:.2em;font:800 1.15em/1 var(--sans);color:#1f2933}
@@ -83,11 +85,11 @@
 .kh h2{font-size:1.2em}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .bare .kh{position:absolute;z-index:2;left:.6em;top:.5em;margin:0}
-.simbox{flex:1;min-height:0;position:relative;border:.16em solid var(--kokeile);border-radius:.6em;overflow:hidden;background:#fff}
+.simbox{flex:1;min-height:0;position:relative;border:.16em solid var(--kokeile);border-radius:.6em;overflow:hidden;background:var(--paper)}
 .simbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:auto!important;background:transparent}
 .poster-fig{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:1em}
 .poster-fig .sfig{width:auto;height:100%;max-width:100%}
-.simbox iframe[src]{background:#fff}
+.simbox iframe[src]{background:var(--paper)}
 
 /* ---------- reading mode, phone and paper ---------- */
 .kv-read .slide .kbox .fig>.sfig,.kv-read .sfig{height:auto}
@@ -108,6 +110,7 @@
  .js .slide,.slide{font-size:2.05cqw}
  .simbox iframe{display:none}
  .poster-fig::after{content:"Simulaatio: kokeile näytöllä";position:absolute;bottom:.5em;font:600 .7em var(--sans);color:#474c5b}
+ html[lang=en] .poster-fig::after{content:"Simulation: try it on screen"}
  .slide:has(.opts) ol.opts>li[data-right]{box-shadow:0 0 0 .22em var(--ennusta)}
 }
 
@@ -128,7 +131,6 @@
 .k-ratk .cols>.stack:not(.side){gap:.45em}
 .k-muisti .cols.c46>.stack:not(.side){gap:1em;padding-top:.3em}
 .kbox .fig>.sfig{background:transparent}
-@media (prefers-color-scheme:dark){.kbox .fig>.sfig{background:#fffdf8}}
 @media print{.kbox .fig>.sfig{background:transparent}}
 .bare .kh .badge{background:var(--paper);padding:.45em .6em;border-radius:.4em}
 .bare .kh{left:1em;top:.8em}
@@ -179,9 +181,23 @@
 @media (max-width:759px){.slide .kbox.grow .cols>.stack:not(.side){font-size:1em}.kbox .fig.photo>img{flex:none}}
 /* as many columns as there are cards, when there are fewer than the usual four */
 @media (min-width:760px){
- .slide .opts:has(>li:nth-child(3):last-child){grid-template-columns:repeat(3,1fr)}
+ .slide .opts:not(.text):has(>li:nth-child(3):last-child){grid-template-columns:repeat(3,1fr)}
  /* wider cards must not grow taller than their row */
  .slide .opts:not(.text){grid-auto-rows:minmax(0,1fr)}
  .slide .opts:not(.text)>li{min-height:0;min-width:0}
  .slide .opts:not(.text):has(>li:nth-child(2):last-child){grid-template-columns:repeat(2,1fr)}
 }
+/* the white patch under a label that sits on gridlines takes the colour of what is under the picture */
+.sfig .fig-tex span[style*="background"]{background:var(--paper)!important}
+.k-title .sfig .fig-tex span[style*="background"]{background:var(--front)!important}
+/* reading mode: a slide is as tall as what is on it, so nothing may take its height from the slide: the drawn options keep
+   their own proportion (flex:0 would leave them no height) and the poster under a simulation stays inside its box */
+@media screen{
+ .kv-read .slide .opts,.kv-read .slide.has-opts .kbox>.stack.one>.opts{flex:none;max-height:none}
+ .kv-read .slide .opts .sfig{height:auto;max-height:none}
+ .kv-read .slide .poster-fig .sfig{height:100%}
+}
+/* a phone: the simulation's frame is as tall as what is in it (simu.js sets --sim-h), so the card scrolls, not the frame */
+@media screen and (max-width:759px){.slide .simbox{min-height:max(70vh,var(--sim-h,0px))}}
+/* the one line shown when the browser blocks the presenter's window (kalvot.js): never a note on this screen */
+.kv-hint{position:fixed;left:50%;bottom:5rem;transform:translateX(-50%);margin:0;max-width:90vw;padding:.6em 1em;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:.6em;font:16px/1.4 var(--sans);z-index:5}

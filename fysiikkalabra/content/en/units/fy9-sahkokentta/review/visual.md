@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8a17033c9ef5c376
+CONTENT-HASH: e422b7f23ed8d623
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Captures kuvat4/en-fy9-sahkokentta-s8-c (360 px; solution crops rechecked after recapture): wrapping, formulas, units, decimal mark, language, no overflow.
-- Changed scoring details read from the source diff.
+- Delta 0bdb018c: s3 b -kuvaaja, levykuva ja muuttuneet ratkaisu- ja pisteytysrivit; vastaavuus fi-lähteeseen; haku vanhoista arvoista.
+- preview/-sivut olivat vanhentuneet, joten HEADin SVG:t ja muuttuneet tekstirivit upotettiin sivupohjaan ja renderöitiin 390 ja 1280 px:llä; lopullista rivitystä (mathlayout, check_layout) ei tarkistettu.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -122,7 +122,7 @@ def kitka():
     """Ydinajatus: friction on a box on a level floor as the horizontal pull F grows (N = 100 N, mu0 = 0,50, mu = 0,35)."""
     N, mu0, mu = 100.0, 0.50, 0.35
     f = Fig("fy46-kitka", 360, "Kuvaaja mittakaavassa: vaaka-akselilla laatikkoa vetävä vaakasuora voima F newtoneina nollasta 80:een, "
-            "pystyakselilla lattian kitkavoima newtoneina nollasta 60:een. Laatikkoa painaa lattiaa vasten tukivoima 100 newtonia. "
+            "pystyakselilla lattian kitkavoima newtoneina nollasta 60:een. Lattian tukivoima laatikkoon on 100 newtonia. "
             "Aluksi kitkavoima kasvaa yhtä suureksi kuin veto: suora nousee origosta pisteeseen, jossa veto ja kitka ovat 50 newtonia. "
             "Se on lepokitkan suurin arvo eli lähtökitka, myy nolla kertaa N. Siinä laatikko lähtee liikkeelle, ja kitkavoima putoaa katkoviivaa pitkin "
             "35 newtoniin, myy kertaa N, ja pysyy siinä vedon kasvaessa.")
@@ -373,12 +373,95 @@ def opt_n_into():
                   "lankun pintaa kohti, pinnan sisään.", (_T[1], _T[0]))
 
 
-FIGURES = {"hero": hero, "kitka": kitka, "kuorma": kuorma, "kalteva-ydin": lambda: kalteva(40.0, "kalteva-ydin"), "kalteva": kalteva, "esimerkki": esimerkki,
+def ex_laatikot():
+    """Exercise L2-08: the four boxes as given (masses, coefficients, B's 30 N push, D's 30 degree slope); no friction,
+    weight or normal force drawn. The boxes are one size, so the picture does not rank anything."""
+    f = Fig("fy46-ex-laatikot", 440, "Neljä laatikkoa. Laatikko A, massa 20 kilogrammaa ja liukukitkakerroin 0,30, liukuu vaakasuoralla "
+            "lattialla. Laatikko B, massa 40 kilogrammaa ja lepokitkakerroin 0,50, on levossa vaakasuoralla lattialla, ja sitä "
+            "työnnetään vaakasuoraan 30 newtonin voimalla. Laatikko C, massa 10 kilogrammaa ja liukukitkakerroin 0,45, liukuu "
+            "vaakasuoralla lattialla. Laatikko D, massa 25 kilogrammaa ja lepokitkakerroin 0,70, on levossa rinteellä, jonka "
+            "kaltevuuskulma on 30 astetta.")
+    f.line(300, 10, 300, 430, RULE, 1.5, "6 6"); f.line(10, 215, 590, 215, RULE, 1.5, "6 6")
+
+    def floor_box(ox, oy, letter, mass, mu):
+        ground(f, ox + 20, ox + 280, oy + 140)
+        f.rect(ox + 110, oy + 82, 96, 58, BOX, BOX_EDGE, 2.5, 3)
+        f.line(ox + 158, oy + 82, ox + 158, oy + 92, BOX_EDGE, 2)
+        f.tex(ox + 24, oy + 30, r"\text{%s}" % letter, "start")
+        f.tex(ox + 158, oy + 115, mass, "middle")
+        f.tex(ox + 150, oy + 180, mu, "middle")
+
+    def speed(x, y):
+        f.line(x, y, x + 58, y, COLD, 2.5)
+        f.path(f"M{n(x + 48)},{n(y - 7)} L{n(x + 60)},{n(y)} L{n(x + 48)},{n(y + 7)}", "none", COLD, 2.5)
+        f.tex(x + 30, y - 20, r"\overline{v}", "middle", COLD)
+
+    floor_box(0, 0, "A", r"20\,\text{kg}", r"\mu = 0{,}30"); speed(128, 56)
+    floor_box(300, 0, "B", r"40\,\text{kg}", r"\mu_0 = 0{,}50")
+    f.arrow(336, 111, 409, 111, FORCE, 4, 16); f.tex(362, 84, r"30\,\text{N}", "middle", FORCE)
+    f.tex(510, 30, r"\text{levossa}", "middle", MUTED)
+    floor_box(0, 215, "C", r"10\,\text{kg}", r"\mu = 0{,}45"); speed(128, 271)
+    # D: the box at rest on the 30 degree slope
+    x0, y0 = 330, 370
+    L = 225
+    x1, y1 = x0 + L * _dir(30)[0], y0 - L * _dir(30)[1]
+    f.path(f"M{n(x0)},{n(y0)} L{n(x1)},{n(y1)} L{n(x1)},{n(y0)} Z", RULE_LIGHT, INK, 2.5)
+    ground(f, 315, 560, y0)
+    box_on_slope(f, x0, y0, 140, 72, 46, 30.0)
+    angle_arc(f, x0, y0, 58, 0, 30, r"30^\circ", lab_r=88)
+    f.tex(324, 245, r"\text{D}", "start")
+    f.tex(318, 288, r"25\,\text{kg}", "start")
+    f.tex(590, 232, r"\text{levossa}", "end", MUTED)
+    f.tex(450, 405, r"\mu_0 = 0{,}70", "middle")
+    return f.svg()
+
+
+def rinne():
+    """Liukuva kappale 20°:n rinteessä, liukukitkakerroin 0,15."""
+    deg, mu, G = 20.0, 0.15, 150.0
+    c, s = math.cos(math.radians(deg)), math.sin(math.radians(deg))
+    N, Fm = G * c, mu * G * c
+    a_up, a_down = g * (s + mu * c), g * (s - mu * c)
+    assert a_down > 0
+    f = Fig("fy46-rinne", 390, "Sama kappale 20 asteen rinteessä kahdessa tilanteessa, voimat mittakaavassa (liukukitkakerroin 0,15). "
+            "Vasemmalla kappale liukuu ylös: kitka osoittaa alas rinnettä. Oikealla se liukuu alas: kitka osoittaa ylös rinnettä. "
+            "Paino ja tukivoima ovat kummassakin samat, ja kitka on yhtä suuri. Sininen nopeusnuoli näyttää liikkeen suunnan ja "
+            "oranssi kiihtyvyysnuoli osoittaa kummassakin alas rinnettä; ylös liu'ussa se on noin 2,4-kertainen.")
+    t = (c, s); nr = (-s, c)          # y ylös
+    f.line(300, 34, 300, 376, RULE, 1.5, "6 6")
+    for i, (ox, name, up) in enumerate(((0, "liukuu ylös", True), (300, "liukuu alas", False))):
+        f.tex(ox + 150, 22, r"\text{" + name + "}", "middle")
+        x0, y0 = ox + 20, 290
+        ground(f, x0, ox + 284, y0, deg)
+        run = 140; bx, by = x0 + run * c, y0 - run * s          # pohjan keskikohta
+        w, h = 90, 56
+        cx, cy = bx + nr[0] * h / 2, by - nr[1] * h / 2
+        d = FBD(f, 1.0, body=(cx, cy, w, h, deg), m=G / g, a_dir=(-c, -s))
+        d.force("G", (0, -G), (cx, cy), kind="gravity", lab=(20, 4))
+        d.force("N", (N * nr[0], N * nr[1]), (bx + t[0] * 18, by - t[1] * 18), kind="normal", surface=deg, lab=(-16, -10))
+        sgn = -1 if up else 1
+        corner = (bx + sgn * t[0] * w / 2, by - sgn * t[1] * w / 2)
+        d.force("F_mu", (sgn * Fm * c, sgn * Fm * s), corner, kind="friction", surface=deg, lab=(-6, 28) if up else (8, -24))
+        d.draw()
+        # nopeus ja kiihtyvyys kappaleen yläpuolella
+        vdir = 1 if up else -1
+        vx, vy = ox + 186, 62
+        L = 70
+        d.motion(r"\overline{v}", (vdir * c, vdir * s), (vx - vdir * c * L / 2, vy + vdir * s * L / 2), L, lab=None if up else (-10, 3))   # clear of the N label
+        La = (a_up if up else a_down) * 18.0
+        ax_, ay_ = ox + 256, 116
+        d.motion(r"\overline{a}", (-c, -s), (ax_ + c * La / 2, ay_ - s * La / 2), La, lab=(2, 24))
+    return f.svg()
+
+
+FIGURES = {"rinne": rinne, "hero": hero, "kitka": kitka, "kuorma": kuorma, "kalteva-ydin": lambda: kalteva(40.0, "kalteva-ydin"), "kalteva": kalteva, "esimerkki": esimerkki,
            "virhe": virhe, "valitse-a": valitse_a, "valitse-b": valitse_b, "valitse-c": valitse_c, "valitse-d": valitse_d,
            "malli-veto": malli_veto, "mittaus": mittaus,
-           "opt-n-perp": opt_n_perp, "opt-n-up": opt_n_up, "opt-n-along": opt_n_along, "opt-n-into": opt_n_into}
+           "opt-n-perp": opt_n_perp, "opt-n-up": opt_n_up, "opt-n-along": opt_n_along, "opt-n-into": opt_n_into, "ex-laatikot": ex_laatikot}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "rinne": 'reveals: the direction of kinetic friction on a slope when sliding up and down (a theory figure)',
+    "ex-laatikot": "safe: the four boxes of task fy4-6-L2-08 with the given data; no friction, weight or normal force",
     "hero": "decorative",
     "kitka": "reveals: static friction growing with the pull up to mu0 N, then kinetic friction mu N (a theory graph)",
     "kuorma": "reveals: static friction pointing forward on a box on an accelerating truck bed (a theory figure)",

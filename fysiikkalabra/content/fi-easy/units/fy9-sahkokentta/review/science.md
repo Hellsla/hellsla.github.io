@@ -1,13 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0f8ac6a42ed4291d
+CONTENT-HASH: 219131d45f16920c
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-- None.
+- Ei estäviä.
 
 ## Polish
-- None.
+- Ei huomautettavaa.
 
 ## Checked
-The only change under this unit is Sovella s8 c. Recomputed: (6.0 − 2.2) V / 0.030 A = 126.7 Ω, rounded up to 130 Ω; the band 124.7–131.9 Ω accepts a reading of 2.25 V (125 Ω) and rejects 122 Ω and 200 Ω (LED voltage forgotten). The solution agrees.
+- s3 c laskettu uudelleen: (341 − 164) pF / 0,50 1/mm = 354,0 pF·mm ja ε₀ = 8,85 · 10⁻¹² F/m ≈ 8,9 · 10⁻¹² F/m; ero taulukkoarvoon on 0,05 %. Oma pienimmän neliösumman suora (353,7 pF·mm, 22,2 pF) antaa lukupisteissä 163,7 ja 340,6 pF, joten pisteet ovat suoralla eivätkä mittauspisteissä. Arvo 8,8 hyväksytään pisteytyksessä ja ohjelman sovitteelle.
+- s3 d: 164 − 354,0 · 0,40 = 22,4 pF ≈ 22 pF. Tarkistusvastaukset 8,85 ja 22,4 vastaavat ratkaisua. Vanhoja lukupisteitä (0,20; 93), (1,00; 376) ei ole jäänyt tekstiin.
+- s3 b, kuva: ympyrät, apuviivat ja vaihtoteksti näyttävät samat uudet pisteet, 22 pF:n piste on akselilla (piirretty nykyisestä SVG:stä ilman kaavojen ladontaa).
+- Levykuvan uusi pohja katsottu: kenttä alas, protonin voima kentän suuntaan, elektronin sitä vastaan, voimanuolet yhtä pitkät.
+- Kielet: muuttuneissa tehtävissä kaikki luvut (ratkaisut ja tasks.json) vertailtu koneellisesti suomeen, ei eroja; muuttuneet väitteet ja kuvien vaihtotekstit vastaavat lähdettä.
+- Aiemmin tarkistettu: s4 b: uusi sanamuoto kysyy samaa kuin ratkaisu: d = U/E_max = 12 kV / 3 MV/m ≈ 4 mm. Opettajan sivulla E ja F ovat edelleen eri nuolia ja elektronin voima kenttää vastaan.

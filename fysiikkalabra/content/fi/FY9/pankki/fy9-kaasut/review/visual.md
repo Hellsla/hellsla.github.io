@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5bdfbfa92b57b31f
+CONTENT-HASH: 8dbdb63d954c22f5
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
-
+Delta review of bank syringe question (fi, en, fi-easy: gauge pressure named) and en 'gauge pressure' wording in feedback and solution; the rest not re-judged.
 ## Blocking
 None.
-
 ## Polish
-None.
-
+- [Minor] en/FY9/pankki/fy9-kaasut.json line 176 — text now says 'gauge pressure' but the symbol stays $p_\text{over}$ — use $p_\text{gauge}$ if the en unit does the same, else leave.
+- [Minor] fi p-9 (earlier, still open), lines 310 and 314 — 'Laskit kuin paine pienenisi lämmetessä' is terse; 'Laskit ikään kuin paine pienenisi kaasun lämmetessä'.
 ## Checked
-- No captures exist for the task bank; judged from the source diff: only an invisible answer tolerance changes.
+- p19-fi/en/easy-360 (question and opened solution): wraps cleanly, units in LaTeX, parity. en feedback wording read in the diff.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

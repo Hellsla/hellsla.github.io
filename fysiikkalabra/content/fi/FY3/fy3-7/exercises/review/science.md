@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7d416a5888fda94e
+CONTENT-HASH: 47c7ee1a6ffdacb6
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Diff (solutions.md, fy3-7-L1-10 Järkevyys): $c$ is now given with its unit, $c = 4{,}19\,\text{kJ/(kg}\cdot\text{K)}$, and $m = 2{,}0\,\text{kg}$ is given separately. This fixes the old $4{,}19\,\text{kJ/K}\cdot2{,}0$ unit slip.
-- Recomputed: $cm = 8{,}38\,\text{kJ/K} \approx 8{,}4\,\text{kJ/K}$ and $\Delta T = Q/(cm) = 666\,\text{kJ}/8{,}38\,\text{kJ/K} = 79{,}5\,\text{K} \approx 80\,\text{K}$.
-- The new closing sentence says melting takes as much energy as warming the same water by about $80\,\text{K}$. It agrees with the lesson's Yleinen virhekäsitys (0 → 80 °C) and with the numbers above.
-- The mass range sentence did not change ($5{,}0\cdot10^{5}\ldots1{,}0\cdot10^{6}\,\text{J}$, the same decade).
-- The hash was the same at the start and the end.
+- Delta review: read the diff and the whole L3-05 task and solution, not the rest of the set again.
+- The broken row still reads cM(T − T_0) = m_h (r + c(100 °C − T)): the bracket opens in the first row and closes in the second, the plus sign is kept, no symbol is lost.
+- It follows from the row above by factoring out m_h, and dividing by the bracket gives the last row.
+- Recomputed: 56 565 J / 2 406 650 J/kg = 23.5 g; water 0.386 kg, 16 times the steam; 94 % from condensation.
+- Hash the same at the start and the end.

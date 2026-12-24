@@ -139,7 +139,11 @@ for ln, idx in SRCIDX.items():
     check(f"{ln} every concept, formula and simulation names chapters that have a row", all(f"{u}.html" in hrefs for r in idx["r"] for u in r.get("u", ())), "")
     check(f"{ln} every row has a title, a href and a type", all(r.get("n") and r.get("h") and r.get("t") in haku.TYPE_BONUS for r in idx["r"]), "")
     check(f"{ln} every chapter row has Teoria and Tehtävät", all({"selita", "exercises"} <= set(r["v"]) for r in idx["r"] if r["t"] == "l"), "")
-    check(f"{ln} rows are searchable: every row finds itself by its title", all(r["n"] in [x["n"] for _, x in haku.search(idx, haku.plain(r["n"]), 60)] for r in idx["r"][::23] if haku.stems(r["n"], ln)), "")
+    check(f"{ln} rows are searchable: every row finds itself by its title", all(r["n"] in [x["n"] for _, x in haku.search(idx, haku.plain(r["n"]), 60)] for r in idx["r"] if haku.stems(r["n"], ln)), "")
+_en = SRCIDX["en"]
+_miss = [q for r in _en["r"] if haku.stems(r["n"], "en") for t in [haku.plain(r["n"])] for q in (t, t.lower(), t.replace("'", "\u2019"))
+         if r["n"] not in [x["n"] for _, x in haku.search(_en, q, 60)]]
+check("every English title finds itself, also in lower case and with a curly apostrophe (Newton's, X-ray)", not _miss, _miss[:8])
 
 for q in ("ρ", "λ", "μ", "Φ", "η", "ω", "ε", "Δ", "E", "B", "p", "Q", "F"):
     wrong = [r["n"] for _, r in haku.search(SRCIDX["fi"], q, 40) if q not in r.get("y", []) + r.get("z", [])]

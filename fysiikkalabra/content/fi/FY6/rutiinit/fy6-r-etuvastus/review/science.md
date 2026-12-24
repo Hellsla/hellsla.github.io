@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 11d61f0b1f5e82b4
+CONTENT-HASH: da22c973cf4d3314
 
 ## Blocking
-- None.
+
+None.
 
 ## Polish
-- With a source of 10.0 V or more the difference can have only two significant figures (`resistanssi#0281`: 10.0 V − 2.00 V = 8.0 V), yet three are given. The template fy6-r-sisainen-resistanssi uses the difference rule. The 2 % tolerance accepts both, so no correct answer is rejected; a constraint or two decimals for U would remove the inconsistency.
-- `virta`: up to 42.4 mA (#0298), above the usual 20–30 mA of an indicator LED. A larger lower limit for R at 12 V would avoid it.
+
+- Unchanged: with a source of 10.0 V or more the difference can have only two significant figures, yet three are given. The 2 % tolerance accepts both.
 
 ## Checked
-- All generated rows and every hand test recomputed from the task data with own formulas in one script: 0 mismatches. (300 + 300 rows).
-- LED voltages 1.80–3.30 V, currents 5–25 mA and resistances 72.9–999 Ω realistic; the source voltage always exceeds the LED voltage.
-- Series circuit: voltage shared, same current; treating the LED voltage as given is a suitable model.
-- Error models (no subtraction, addition) give the listed values; feedback right.
-- Picture: conventional current leaves the long (positive) line, passes R and the LED in its forward direction, light arrows outwards: right.
+
+- Delta review: new constraint `virta` ≤ 25 mA and one hand test replaced; texts unchanged.
+- The constraint is sensible: an indicator LED takes about 20 mA, and `resistanssi` uses the same 5–25 mA. It removes the earlier Polish item (42.4 mA). Currents are now 1.89–25.0 mA.
+- (9.00 V − 3.30 V) / 228 Ω = 25.0 mA: right, and on the limit. All 11 tests agree with my own formulas.
+- All 600 rows of the regenerated table recomputed (answer and error values): 0 mismatches. No error value within 10 % of its answer.

@@ -88,10 +88,10 @@ def piston_work():
     f.rect(x0 - 6, top - 6, 458, 6, ALUMINIUM, INK, 2.5)
     f.rect(x0 - 6, bot, 458, 6, ALUMINIUM, INK, 2.5)
     f.rect(p2 - 7, top + 1, 14, bot - top - 2, IRON, INK, 2.5)
-    f.arrow(p2 + 9, 130, 536, 130, HOT, 5, 22)                                       # a force is red (teacher 2026-11-11)
-    f.tex(478, 100, r"F = pA", "middle", HOT)
+    f.arrow(300, 142, p2 - 7, 142, HOT, 5, 22)                                       # a force is red (teacher 2026-11-11)
+    f.tex(350, 171, r"F = pA", "middle", HOT, bg=True)
     f.tex(180, 130, r"\text{kaasu},\ p", "middle")
-    f.tex(335, 130, r"\Delta V", "middle", bg=True)
+    f.tex(335, 100, r"\Delta V", "middle", bg=True)
     # A: the piston's area, as the height of the cylinder
     f.arrow(76, 130, 76, top + 1, INK, 2, 12); f.arrow(76, 130, 76, bot - 1, INK, 2, 12)
     f.tex(66, 130, r"A", "end", bg=True)
@@ -149,8 +149,35 @@ def pv_isobar():
     f.arrow(ax.X(2.5) - 14, ax.Y(250) - 22, ax.X(2.5) + 14, ax.Y(250) - 22, INK, 4.5, 20)
     return f.svg()
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import COLD, HEAT, HOT, INK
 
-FIGURES = {"hero": hero, "piston-work": piston_work, "heat-engine": heat_engine, "heat-pump": heat_pump, "pv-work": pv_work, "pv-isobaari": pv_isobar}
+
+def cycle():
+    f = _fl.Fig("d3-cycle", 440, "(V, p)-kaaviokuva lämpövoimakoneen kierrosta: (1) kaasua lämmitetään, ja se laajenee suuremmassa paineessa, "
+            "(2) kaasu jäähdytetään samassa tilavuudessa pienempään paineeseen, (3) kaasua jäähdytetään, ja se puristetaan takaisin "
+            "pienemmässä paineessa ja (4) kaasu lämmitetään samassa tilavuudessa takaisin suurempaan paineeseen. "
+            "Kierron rajaama suorakulmion ala on kaasun nettotyö: laajenemisessa tehty työ on suurempi kuin "
+            "paluuseen kuluva työ.")
+    ax = _fl.Axes(f, (80, 360), (500, 60), x=(0, 10), y=(0, 6), xticks=[], yticks=[], xlabel=r"V", ylabel=r"p", origin_label=True)
+    a, b, lo, hi = 3, 8, 1.6, 4.6
+    ax.area([(a, lo), (b, lo), (b, hi), (a, hi)], HEAT, 0.3)
+    ax.line([(a, hi), (b, hi), (b, lo), (a, lo), (a, hi)], INK, 4)
+    m = (a + b) / 2
+    for x1, y1, x2, y2 in ((m - .3, hi, m + .3, hi), (b, 3.4, b, 2.8), (m + .3, lo, m - .3, lo), (a, 2.8, a, 3.4)):
+        f.arrow(ax.X(x1), ax.Y(y1), ax.X(x2), ax.Y(y2), INK, 4, 22)
+    f.tex(ax.X(m), ax.Y(hi) - 52, r"\text{1. laajeneminen}", "middle"); f.tex(ax.X(m), ax.Y(hi) - 22, r"\text{lämmitys}", "middle", HOT, size=24)
+    f.tex(ax.X(b) + 10, ax.Y(3.3), r"\text{2.}", "start"); f.tex(ax.X(b) + 10, ax.Y(2.55) + 6, r"\text{jäähdytys}", "start", COLD, size=24)
+    f.tex(ax.X(m), ax.Y(lo) + 24, r"\text{3. puristus}", "middle"); f.tex(ax.X(m), ax.Y(lo) + 54, r"\text{jäähdytys}", "middle", COLD, size=24)
+    f.tex(ax.X(a) - 10, ax.Y(3.3), r"\text{4.}", "end"); f.tex(ax.X(a) - 10, ax.Y(2.55) + 6, r"\text{lämmitys}", "end", HOT, size=24)
+    f.tex(ax.X(m), ax.Y(3.1), r"\text{nettotyö}", "middle", size=28)
+    f.tex(300, 420, r"\text{ala = laajenemisen työ} - \text{paluun työ}", "middle")
+    return f.svg()
+
+
+FIGURES = {"cycle": cycle, "hero": hero, "piston-work": piston_work, "heat-engine": heat_engine, "heat-pump": heat_pump, "pv-work": pv_work, "pv-isobaari": pv_isobar}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "piston-work": "reveals: the derivation W = pΔV",

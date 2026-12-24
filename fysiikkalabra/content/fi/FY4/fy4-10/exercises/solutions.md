@@ -4,7 +4,7 @@
 **Periaate:** Systeemin kokonaisliikemäärä on vaunujen liikemäärien vektorisumma. Yhdessä ulottuvuudessa se on etumerkillisten liikemäärien summa: vasemmalle liikkuvan vaunun nopeus ja liikemäärä ovat negatiivisia.
 **Kaava:** $p = mv$, ja systeemin kokonaisliikemäärä on osien liikemäärien summa, joten $p_\text{kok} = m_1 v_1 + m_2 v_2$
 **Muunnokset:** Massat ovat kilogrammoina ja nopeudet yksikössä $\text{m/s}$, joten muunnoksia ei tarvita.
-**Sijoitus:** $p_\text{kok} = (0{,}40 \cdot 0{,}50 + 0{,}25 \cdot (-0{,}60))\,\text{kg}\cdot\text{m/s} = (0{,}20 - 0{,}15)\,\text{kg}\cdot\text{m/s} = 0{,}050\,\text{kg}\cdot\text{m/s}$
+**Sijoitus:** $$\begin{aligned} p_\text{kok} &= (0{,}40 \cdot 0{,}50 \\ &\quad + 0{,}25 \cdot (-0{,}60))\,\text{kg}\cdot\text{m/s} \\ &= (0{,}20 - 0{,}15)\,\text{kg}\cdot\text{m/s} \\ &= 0{,}050\,\text{kg}\cdot\text{m/s} \end{aligned}$$
 **Vastaus:** $0{,}050\,\text{kg}\cdot\text{m/s}$ eli oikealle, kaksi merkitsevää numeroa kuten massoissa ja nopeuksissa.
 **Järkevyys:** Kokonaisliikemäärä on positiivinen, koska oikealle liikkuvan vaunun liikemäärä $0{,}20\,\text{kg}\cdot\text{m/s}$ on suurempi kuin vasemmalle liikkuvan $0{,}15\,\text{kg}\cdot\text{m/s}$. Se on pienempi kuin kummankaan vaunun liikemäärä, koska liikemäärät ovat vastakkaissuuntaiset ja osittain kumoavat toisensa.
 
@@ -152,7 +152,7 @@ Väite, että molemmat pienenevät, ei päde, koska tarttuminen ei poista liikem
 ## fy4-10-L2-05
 **Annettu:** $m_\text{A} = 0{,}50\,\text{kg}$, $m_\text{B} = 0{,}30\,\text{kg}$, $v_\text{A} = 0{,}60\,\text{m/s}$, $v_\text{B} = 0$ kaikissa kokeissa; jälkeen: koe 1 $v_\text{A}' = 0{,}16\,\text{m/s}$, $v_\text{B}' = 0{,}74\,\text{m/s}$, koe 2 $0{,}37\,\text{m/s}$ ja $0{,}37\,\text{m/s}$, koe 3 $0{,}25\,\text{m/s}$ ja $0{,}58\,\text{m/s}$
 **Kysytty:** a) liikemäärän säilyminen, b) kokeiden 1 ja 2 luokittelu, c) kokeessa 3 jäljellä oleva liike-energian osuus prosentteina
-**Periaate:** Valitaan positiiviseksi suunnaksi vaunun A alkuperäinen liikesuunta. Paino ja tukivoima kumoavat toisensa ja kitka jätetään huomiotta, joten kokonaisliikemäärä säilyy. Törmäys on kimmoisa, jos myös liike-energia säilyy, täysin kimmoton, jos kappaleet jäävät kiinni toisiinsa, ja muuten osittain kimmoisa.
+**Periaate:** Valitaan positiiviseksi suunnaksi vaunun A alkuperäinen liikesuunta. Paino ja tukivoima kumoavat toisensa ja kitka jätetään huomiotta, joten kokonaisliikemäärä säilyy. Törmäys on kimmoisa, jos myös liike-energia säilyy, täysin kimmoton, jos kappaleet jäävät kiinni toisiinsa, ja muuten kimmoton mutta ei täysin kimmoton.
 **Kuvaajan lukeminen:** Taulukon rivi kertoo yhden kokeen nopeudet ennen ja jälkeen. Kaikissa kokeissa vaunu A tulee nopeudella $0{,}60\,\text{m/s}$ ja B on levossa, joten kokeet eroavat vain törmäyksen jälkeisistä nopeuksista.
 **Kaava:** $p = mv$, joten kokonaisliikemäärä on $p = m_\text{A} v_\text{A} + m_\text{B} v_\text{B}$, ja liikemäärä säilyy, jos $p_\text{ennen} = p_\text{jälkeen}$; $E_\text{k} = \tfrac12 mv^2$, joten $E_\text{k} = \tfrac12 m_\text{A} v_\text{A}^2 + \tfrac12 m_\text{B} v_\text{B}^2$, ja jäljellä oleva osuus $\dfrac{E_\text{k}'}{E_\text{k}} \cdot 100\,\%$
 **Muunnokset:** Massat ovat kilogrammoina ja nopeudet yksikössä $\text{m/s}$, joten muunnoksia ei tarvita.
@@ -164,7 +164,7 @@ c) Koe 3 jälkeen: $$\begin{aligned} &(\tfrac12 \cdot 0{,}50 \cdot 0{,}25^2 \\ &
 **Vastaus:** $73\,\%$, kaksi merkitsevää numeroa kuten nopeuksissa ja massoissa.
 **Järkevyys:** Liikemäärä säilyy kaikissa kokeissa mittaustarkkuuden rajoissa: poikkeamat ovat enintään $0{,}004\,\text{kg}\cdot\text{m/s}$ eli alle $2\,\%$. Koe 1 on kimmoisa, koska liike-energiasta jää lähes kaikki. Koe 2 on täysin kimmoton, koska vaunut jäävät kiinni toisiinsa ja liike-energiaa jää vain $61\,\%$, mikä on lähellä arvoa $\tfrac{m_\text{A}}{m_\text{A} + m_\text{B}} = \tfrac{0{,}50}{0{,}80} = 62{,}5\,\%$.
 
-Koe 3 on osittain kimmoisa, koska vaunut erkanevat toisistaan mutta liike-energiaa jää vain $73\,\%$, eli tulos on kokeiden 1 ja 2 välissä.
+Koe 3 on kimmoton mutta ei täysin kimmoton, koska vaunut erkanevat toisistaan mutta liike-energiaa jää vain $73\,\%$, eli tulos on kokeiden 1 ja 2 välissä.
 
 ## fy4-10-L2-06
 **Annettu:** $m_\text{A} = 0{,}40\,\text{kg}$, $m_\text{B} = 0{,}60\,\text{kg}$; taulukosta: A: $0{,}00\,\text{m}$ hetkellä $0{,}0\,\text{s}$ ja $0{,}51\,\text{m}$ hetkellä $1{,}0\,\text{s}$, jälkeen $1{,}10\,\text{m}$ hetkellä $3{,}0\,\text{s}$ ja $1{,}21\,\text{m}$ hetkellä $4{,}0\,\text{s}$; B: $1{,}00\,\text{m}$ koko ajan ennen törmäystä, jälkeen $1{,}27\,\text{m}$ hetkellä $3{,}0\,\text{s}$ ja $1{,}54\,\text{m}$ hetkellä $4{,}0\,\text{s}$

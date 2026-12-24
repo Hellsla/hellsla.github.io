@@ -1,6 +1,6 @@
 # Sähkövaraus ja Coulombin laki
 
-> **Miksi** villapaitaan hierottu ilmapallo jää kiinni seinään, vaikka seinässä ei ole sähkövarausta?
+> **Miksi** villapaitaan hierottu ilmapallo jää kiinni seinään, vaikka seinä ei ole varautunut?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: huoneen vaalea seinä, jossa sininen ilmapallo pysyy kiinni seinässä ilman teippiä, ja sen naru roikkuu alas. Vasemmalla pöydällä on muovikampa, jota kohti pienet paperisilpun palat nousevat pöydältä." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-10-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -46,21 +46,21 @@ Kappale voidaan varata kolmella tavalla.
 
 - **Hankaus.** Kaksi eri ainetta hangataan toisiaan vasten. Elektroneja siirtyy aineesta, joka pitää niistä heikommin kiinni, toiseen aineeseen. Kappaleet varautuvat yhtä suuresti ja vastakkaismerkkisesti.
 - **Kosketus.** Varattu kappale koskettaa johdetta, ja osa varauksesta siirtyy johteeseen. Johde on aine, jossa varaukset pääsevät liikkumaan. Kaksi samanlaista metallipalloa jakaa kosketuksessa yhteisen varauksensa tasan. Jos varaukset ovat ensin $+12\,\text{nC}$ ja $0\,\text{nC}$, kummankin varaus on kosketuksen jälkeen $+6\,\text{nC}$.
-- **Influenssi.** Varattu kappale tuodaan johteen lähelle koskematta siihen. Johteen vapaat elektronit siirtyvät. Siksi johteen lähipuolelle syntyy vastakkaismerkkinen varaus ja kaukaiselle puolelle samanmerkkinen varaus. Johteen kokonaisvaraus ei muutu. Jos johde yhdistetään hetkeksi maahan johtimella, osa elektroneista siirtyy maahan tai maasta johteeseen. Silloin johde jää varatuksi.
+- **Influenssi.** Varattu kappale tuodaan johteen lähelle koskematta siihen. Johteen vapaat elektronit siirtyvät. Siksi johteen lähipuolelle syntyy vastakkaismerkkinen varaus ja kaukaiselle puolelle samanmerkkinen varaus. Johteen kokonaisvaraus ei muutu. Jos johde yhdistetään hetkeksi maahan johtimella, osa elektroneista siirtyy maahan tai maasta johteeseen. Johdin irrotetaan ensin, ja varattu kappale viedään pois vasta sen jälkeen. Silloin johde jää varatuksi.
 
 ### Miksi varattu kappale vetää neutraalia kappaletta
 Influenssi selittää, miksi varattu kappale vetää puoleensa myös neutraalia kappaletta. Metallipallon vastakkaismerkkinen varaus on lähempänä varattua sauvaa kuin samanmerkkinen varaus. Sähköinen voima heikkenee etäisyyden kasvaessa. Siksi vetovoima on suurempi kuin hylkimisvoima, ja pallo vetäytyy sauvaa kohti.
 
-Eriste on aine, jossa varaukset eivät pääse liikkumaan vapaasti. Eristeessä elektronit eivät pääse liikkumaan kappaleesta toiseen. Jokaisen molekyylin varaukset kuitenkin siirtyvät hieman. Silloin molekyyli **polarisoituu**. Negatiivisesti varatun ilmapallon vieressä seinän molekyylien positiiviset päät kääntyvät palloa kohti. Seinä pysyy neutraalina. Lähellä olevat positiiviset päät vetävät palloa kuitenkin enemmän kuin kauempana olevat negatiiviset päät hylkivät sitä. Siksi ilmapallo pysyy seinässä ja kampa nostaa paperisilppua.
+Eriste on aine, jossa varaukset eivät pääse liikkumaan vapaasti. Eristeessä elektronit eivät pääse liikkumaan vapaasti paikasta toiseen. Jokaisen molekyylin varaukset kuitenkin siirtyvät hieman. Silloin molekyyli **polarisoituu**. Negatiivisesti varatun ilmapallon vieressä seinän molekyylien positiiviset päät kääntyvät palloa kohti. Seinä pysyy neutraalina. Lähellä olevat positiiviset päät vetävät palloa kuitenkin enemmän kuin kauempana olevat negatiiviset päät hylkivät sitä. Siksi ilmapallo pysyy seinässä ja kampa nostaa paperisilppua.
 
 <svg data-fig="influenssi" viewBox="0 0 600 360" role="img" aria-label="Kaavakuva, ei mittakaavassa, kaksi paneelia. Vasemmalla johde: negatiivisesti varattu muovisauva on eristetangon päässä olevan metallipallon vasemmalla puolella. Pallon vapaat elektronit ovat siirtyneet kauemmas sauvasta. Siksi pallon sauvan puoleisella pinnalla on kolme positiivista ja vastakkaisella pinnalla kolme negatiivista varausta. Pallo on kokonaisuutena neutraali. Punainen voimanuoli osoittaa pallosta sauvaa kohti. Oikealla eriste: negatiivisesti varattu ilmapallo seinän vieressä. Seinän molekyylien varaukset ovat siirtyneet hieman niin, että jokaisen molekyylin positiivinen pää on palloa kohti. Punainen voimanuoli osoittaa ilmapallosta seinää kohti." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-10-influenssi.webp" x="1.2" y="1.2" width="597" height="368.2" preserveAspectRatio="none"/>
   <foreignObject x="115" y="11.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{johde}$</div></foreignObject>
   <foreignObject x="408.5" y="11.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{eriste}$</div></foreignObject>
   <foreignObject x="12" y="179.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{muovisauva}$</div></foreignObject>
-  <foreignObject x="109" y="61.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="113" y="97.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   <foreignObject x="135" y="311.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{metallipallo}$</div></foreignObject>
-  <foreignObject x="333" y="67.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="429" y="123.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   <foreignObject x="334" y="275.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{ilmapallo}$</div></foreignObject>
   <foreignObject x="493" y="311.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{seinä}$</div></foreignObject>
 </svg>
@@ -75,9 +75,9 @@ Varattu kappale vaikuttaa toiseen varattuun kappaleeseen koskematta siihen. Täm
 
 <svg data-fig="kentta" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva, ei mittakaavassa, kaksi paneelia. Vasemmalla positiivinen pistevaraus, jonka ympärillä on kahdeksan säteittäistä kenttäviivaa, nuolet varauksesta poispäin. Oikealla negatiivinen pistevaraus, jonka kenttäviivojen nuolet osoittavat varausta kohti. Kummankin oikealla puolella on pieni positiivinen testivaraus, ja punainen voimanuoli osoittaa kenttäviivan suuntaan: positiivisesta varauksesta poispäin ja negatiivista varausta kohti. Kenttäviivat ovat vihreitä, voimanuoli punainen. Viivat ovat lähellä varausta tiheässä ja harvenevat kauempana." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-10-kentta.webp" x="-1.3" y="-1.3" width="603" height="353" preserveAspectRatio="none"/>
-  <foreignObject x="219.5" y="81.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="239.5" y="113.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   <foreignObject x="103.5" y="281.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+Q$</div></foreignObject>
-  <foreignObject x="519.5" y="81.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <foreignObject x="475.5" y="113.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
   <foreignObject x="403.5" y="281.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-Q$</div></foreignObject>
   <foreignObject x="12" y="11.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{kenttäviiva}$</div></foreignObject>
 </svg>
@@ -170,6 +170,63 @@ Kun varaukseen vaikuttaa useampi muu varaus, jokaisen varauksen voima lasketaan 
 \overline{F} = \overline{F}_1 + \overline{F}_2
 ```
 Tässä $\overline{F}$ on kokonaisvoima ($\text{N}$). Voimat $\overline{F}_1$ ja $\overline{F}_2$ ovat kahden muun varauksen siihen kohdistamat voimat ($\text{N}$). Kun kaikki varaukset ovat samalla suoralla, samansuuntaiset voimat lasketaan yhteen. Vastakkaissuuntaiset voimat vähennetään toisistaan.
+
+Kuvassa keskimmäiseen varaukseen vaikuttavat voimat ovat ylemmässä tilanteessa vastakkaissuuntaiset. Alemmassa tilanteessa voimat ovat samansuuntaiset.
+
+<svg data-fig="kolme-varausta" viewBox="0 0 600 470" role="img" aria-label="Kuvassa on kaksi tilannetta, ja voimanuolet ovat mittakaavassa. Kummassakin tilanteessa kolme varausta on samalla suoralla yhtä etäällä toisistaan. Vasemmalla on varaus +2q, keskellä tarkasteltava varaus +q ja oikealla kolmas varaus. Voimanuolet alkavat keskimmäisestä varauksesta. Ylemmässä tilanteessa kolmas varaus on +q. Vasemman varauksen voima F1 osoittaa oikealle ja oikean varauksen voima F2 vasemmalle. F1 on kaksi kertaa niin pitkä kuin F2. Alemmassa tilanteessa kolmas varaus on −q, ja molemmat voimat osoittavat oikealle. Kummankin tilanteen alle sama varaus on piirretty uudelleen. Siihen on piirretty summavoima F, joka osoittaa oikealle. Ylemmässä tilanteessa summavoima on yhtä pitkä kuin F2. Alemmassa sen pituus on voimien pituuksien summa." style="max-width:100%;font-size:24px">
+  <foreignObject x="12" y="-0.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Vastakkaiset voimat}$</div></foreignObject>
+  <line x1="30" y1="94" x2="570" y2="94" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="70" cy="94" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="60" y1="94" x2="80" y2="94" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="70" y1="84" x2="70" y2="104" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <circle cx="250" cy="94" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="240" y1="94" x2="260" y2="94" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="250" y1="84" x2="250" y2="104" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <circle cx="430" cy="94" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="420" y1="94" x2="440" y2="94" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="430" y1="84" x2="430" y2="104" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="47.5" y="35.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+2q$</div></foreignObject>
+  <foreignObject x="233.5" y="35.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+q$</div></foreignObject>
+  <foreignObject x="413.5" y="35.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+q$</div></foreignObject>
+  <line x1="274" y1="94" x2="367" y2="94" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M384,94 L366,102 L366,86 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="226" y1="94" x2="188" y2="94" stroke="#6c757d" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M171,94 L189,86 L189,102 Z" fill="#6c757d" stroke-linejoin="round"/>
+  <foreignObject x="349.5" y="109.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\overline{F}_1$</div></foreignObject>
+  <foreignObject x="160.5" y="109.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6c757d">$\overline{F}_2$</div></foreignObject>
+  <circle cx="250" cy="180" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="240" y1="180" x2="260" y2="180" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="250" y1="170" x2="250" y2="190" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="274" y1="180" x2="308" y2="180" stroke="#2b8a3e" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M329,180 L307,190 L307,170 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="343" y="165.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{F}$</div></foreignObject>
+  <line x1="12" y1="228" x2="588" y2="228" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="12" y="243.5" width="270" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Samansuuntaiset voimat}$</div></foreignObject>
+  <line x1="30" y1="338" x2="570" y2="338" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="70" cy="338" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="60" y1="338" x2="80" y2="338" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="70" y1="328" x2="70" y2="348" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <circle cx="250" cy="338" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="240" y1="338" x2="260" y2="338" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="250" y1="328" x2="250" y2="348" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <circle cx="430" cy="338" r="24" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <line x1="420" y1="338" x2="440" y2="338" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="47.5" y="279.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+2q$</div></foreignObject>
+  <foreignObject x="233.5" y="279.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+q$</div></foreignObject>
+  <foreignObject x="413.5" y="279.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-q$</div></foreignObject>
+  <line x1="272" y1="329" x2="367" y2="329" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M382,329 L366,336 L366,322 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="272" y1="347" x2="312" y2="347" stroke="#6c757d" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M327,347 L311,354 L311,340 Z" fill="#6c757d" stroke-linejoin="round"/>
+  <foreignObject x="351.5" y="287.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\overline{F}_1$</div></foreignObject>
+  <foreignObject x="296.5" y="361.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6c757d">$\overline{F}_2$</div></foreignObject>
+  <circle cx="250" cy="424" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="240" y1="424" x2="260" y2="424" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="250" y1="414" x2="250" y2="434" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="274" y1="424" x2="418" y2="424" stroke="#2b8a3e" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M439,424 L417,434 L417,414 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="453" y="409.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{F}$</div></foreignObject>
+</svg>
 
 ```pysahdy
 Kolme varausta on samalla suoralla. Keskimmäiseen varaukseen vaikuttavat kaksi yhtä suurta samanmerkkistä varausta, kumpikin yhtä kaukana. Mikä on kokonaisvoima?

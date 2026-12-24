@@ -36,7 +36,7 @@ E = [374, 354, 283, 197, 102, 40, 15]
 X = [c2(d) for d in TH]
 mx, my = sum(X) / len(X), sum(E) / len(E)
 slope = sum((x - mx) * (y - my) for x, y in zip(X, E)) / sum((x - mx) ** 2 for x in X)
-a["fit-slope"] = slope                              # ≈ 359 lx
+a["fit-slope"] = slope                              # ≈ 361 lx
 a["fit-intercept"] = my - slope * mx                # ≈ 15 lx (the room's background light)
 a["fit-no-bg"] = E[0]                               # mistake: the reading at cos² θ = 1 alone, 374 lx
 # virhe: unpolarised 200 W/m², two polarisers at 60°

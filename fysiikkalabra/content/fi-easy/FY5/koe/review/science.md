@@ -1,14 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 1042381a8856746d
+CONTENT-HASH: 28736f5134816233
 
 ## Blocking
 None.
 
 ## Polish
-- fy5-k1 d, solution: "Luku 2,4 on lähempänä lukua 1 kuin lukua 10. Siksi suuruusluokka on 10^-7 N" is true and gives the right answer, but it uses another criterion than the task now states. For a factor of 4 the two would disagree (4 is nearer to 1 than to 10, yet over 3). Suggested: "Kerroin 2,4 ei ole yli 3. Siksi suuruusluokka on 10^-7 N."
+- `tasks.json: fy5-k6 e` — the solution and a criterion speak of a round post ("kapea, pyöreä pylväs"), but the task gives only its width, 0,30 m — add "pyöreä" to the task.
+- `tasks.json: fy5-k4 b` — the criteria graph_fit and "Piirsin suoran niin, että se kulkee pisteiden joukon keskeltä" reward nearly the same thing — optional.
+- `solutions.md: fy5-k4 c` — the principle uses L in T² = (4π²/g)L and then the slope of the (l, T²) graph; that L − l is constant is justified only in d — one clause.
 
 ## Checked
-- Delta review: only the changed definition of order of magnitude in fy5-k1 d was reviewed, with that part's options and solution. Against origin/main it is the only change in the exam. Everything else rests on the earlier PASS (hash 6205727bd15bf943) and was not re-judged.
-- The new rule (a power of ten; if the factor in front is over 3, take the next larger one) is correct: the logarithmic limit is √10 ≈ 3,16, so 3 is a suitable rounding.
-- The marked answer still follows: F = 6,674·10^-11 · 60 · 60 / 1,0² N = 2,40·10^-7 N. The factor 2,4 is not over 3, so the order of magnitude is 10^-7 N (option index 1).
-- The distractors stay wrong and match their explanations under the new rule: distance in centimetres 2,4·10^-11 N → 10^-11 N; masses in grams 0,24 N → 10^-1 N; the weight 60 · 9,81 N ≈ 590 N = 5,9·10^2 N → 10^3 N.
+- Read: the whole packet, lines 1–2303 (guidelines, tasks.json, solutions.md, answers.py, figures.py); all eight rendered figures viewed.
+- Every number recomputed with my own formulas: k2 1635 N, 2616 N, 0.667 m, 6540 N/m, 0.602 s; k3 33.6 N, 85.5 %, 7604 m/s, 94.9 min, 7671 m/s; k4 slope 4.016, g 9.83 m/s², radius 2.2 cm; k5 215.6 m/s, 1.75 m, 43.9 dB; k6 336 m/s, 2.9 %, 0.67 %, 12.7 dB; k7 0.020 W/m², 63, 7.5 min, 2.0 h, 95.0 dB, 150 %, 9.9 %.
+- Multiple choice a–j: exactly one right option each, distractors wrong; order-of-magnitude rule in d stated and applied.
+- Board force diagram: bolt force down, support up at B, weight at the centre, diver's push at the tip; lengths to scale, sums zero.
+- Camera diagram: gravity only; velocity and acceleration drawn apart from the force; free fall explained without a centrifugal force.
+- Rubric points equal each part's points; the alternative methods listed are valid.
+- Data marked invented; timing uncertainty divided by ten correctly; line through the origin justified for the echo, not for the pendulum.
+- Noise: action values are not called safe limits; the 87 dB(A) limit is applied at the ear; the dose sum is right.
+- Scope: no angular quantities, no later-course physics; units and figures suitable.
+- Hash rechecked after reading: unchanged.

@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the whole module: physics as a science and the scales of the universe, quantities and units, measuring and the reliability of results, graphs and the linear model, uniform motion, free-fall acceleration, density and experimental investigation. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
+ "intro": "The exam covers the whole module: physics as a science and the scales of the universe, quantities and units, measuring and the reliability of results, graphs and the linear model, uniform motion, free-fall acceleration, density and experimental investigation. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps. In calculation tasks, also briefly assess whether the result is reasonable.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -322,7 +322,7 @@
      "id": "a",
      "kind": "graph",
      "points": 4,
-     "text": "Draw Elina's and Aaro's $(t, s)$ graphs in the same coordinate system for the first $12$ minutes.",
+     "text": "Draw Elina's and Aaro's $(t, s)$ graphs in the same coordinate system for the first $12$ minutes. Mark the intersection point of the graphs and say what it means.",
      "criteria": [
       {
        "key": "graph_axes",
@@ -461,7 +461,7 @@
      "id": "b",
      "kind": "calc",
      "points": 6,
-     "text": "Give the duration $T$ of one swing with its uncertainty.",
+     "text": "Give the duration $T$ of one swing with its uncertainty. Use the results that you consider reliable on the basis of part a.",
      "answer": [
       {
        "name": "T",
@@ -526,7 +526,7 @@
      "id": "d",
      "kind": "word",
      "points": 3,
-     "text": "One student noticed that they had stopped the clock slightly late every time. What kind of error is this? Is it revealed when the measurement is repeated?",
+     "text": "One student noticed that they had stopped the clock slightly late every time. What kind of error is this? Is it revealed when the measurement is repeated? How could the error be noticed?",
      "criteria": [
       {
        "text": "The error is systematic because it shifts all the results in the same direction.",
@@ -598,7 +598,7 @@
      "id": "b",
      "kind": "word",
      "points": 3,
-     "text": "What metal are the screws most probably made of? Justify your answer.",
+     "text": "What metal are the screws most probably made of? Which metal in the table can you rule out with certainty? Justify your answer.",
      "criteria": [
       {
        "text": "Concludes that the screws are most probably steel.",
@@ -611,7 +611,7 @@
        "points": 1
       },
       {
-       "text": "States that aluminium is clearly ruled out because its density is about a third.",
+       "text": "States that aluminium is clearly ruled out because its density is about a third. Copper is also accepted if it is justified by the measurement uncertainty.",
        "tag": "math",
        "points": 1
       }
@@ -645,7 +645,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "The density is probably between $7.1$ and $8.3\\,\\text{g/cm}^3$."
+       "detail": "The density is probably between $7.1$ and $8.3\\,\\text{g/cm}^3$. An upper limit of $8.4\\,\\text{g/cm}^3$ is also accepted."
       },
       {
        "key": "conclusion",
@@ -658,7 +658,7 @@
      "id": "d",
      "kind": "word",
      "points": 3,
-     "text": "How could the measurement be improved?",
+     "text": "Give three ways to improve the measurement and justify them.",
      "criteria": [
       {
        "text": "Use more screws, so the change in volume is greater and its relative uncertainty smaller.",
@@ -671,7 +671,7 @@
        "points": 1
       },
       {
-       "text": "Make sure that no air bubbles stay on the screws and that they are weighed dry.",
+       "text": "Make sure that no air bubbles stay on the screws and that they are weighed dry. Another justified way is also accepted.",
        "tag": "experiment",
        "points": 1
       }
@@ -844,25 +844,25 @@
      "id": "a",
      "kind": "word",
      "points": 4,
-     "text": "Design how the thickness of one sheet can be determined with a ruler. Say what is measured and why.",
+     "text": "When a stack is measured, air can be left between the sheets, and the zero mark of the ruler can be in the wrong place. How does each of these affect the measured thickness, what kind of error is it, and how is it noticed or avoided?",
      "criteria": [
       {
-       "text": "Measures the thickness of a stack of sheets, not a single sheet, because the reading precision of the ruler is about $1\\,\\text{mm}$ and a sheet is much thinner.",
+       "text": "Air left between the sheets makes the measured thickness larger: the error is systematic.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Divides the thickness of the stack by the number of sheets, so the relative uncertainty becomes smaller.",
+       "text": "The effect of the air is reduced by pressing the stack in the same way every time.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Presses the stack flat in the same way every time so that the air between the sheets does not change the result.",
+       "text": "A wrong zero shifts all the results by the same amount: the error is systematic.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Measures several numbers of sheets and determines the thickness from the slope of a graph, so an outlier shows.",
+       "text": "The zero error is noticed when the line does not pass through the origin, or avoided by taking the thickness as the difference of two scale readings. Another justified way, for example checking the zero against another ruler, is also accepted.",
        "tag": "experiment",
        "points": 1
       }
@@ -927,7 +927,7 @@
       {
        "key": "uncertainty",
        "points": 2,
-       "detail": "The given reading uncertainty $1\\,\\text{mm}$ divided by $500$ sheets is $2\\,\\mu\\text{m}$: $d = (102 \\pm 2)\\,\\mu\\text{m}$."
+       "detail": "The given reading uncertainty $1\\,\\text{mm}$ divided by $500$ sheets is $2\\,\\mu\\text{m}$: $d_1 = (102 \\pm 2)\\,\\mu\\text{m}$."
       }
      ]
     },
@@ -943,7 +943,7 @@
      },
      "criteria": [
       {
-       "text": "The volume of a sheet of one square metre is $V = 1\\,\\text{m}^2 \\cdot d$.",
+       "text": "The volume of a sheet of one square metre is $V = 1\\,\\text{m}^2 \\cdot d_1$.",
        "tag": "transfer",
        "points": 1
       },

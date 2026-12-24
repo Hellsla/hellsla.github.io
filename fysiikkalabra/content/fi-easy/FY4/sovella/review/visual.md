@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 5b99d8f82d884a08
+CONTENT-HASH: 0f324d6b33ef064f
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md fy4-s1 c) Sijoitus — two separate calculations (g sin alpha, g cos alpha) and the two mu values sit in one paragraph; the page lays them out as rows, but a break before the mu rows would read better.
-- [Minor] solutions.md fy4-s1 d) — a chain is hand-written as an aligned block inside the sentence (0,02 m/s^2 : 9,786 m/s^2 approx 0,002); the house rule prefers one inline chain, the layout breaks it itself.
+- [Minor] model answers (task 1 b, task 3 e; carried, not re-checked): "- " lists show as hyphen lines — use real markdown lists.
+- [Minor] task 1 b skier figure (carried): label G_x sits on the box outline — move it outward.
+- [Minor] for science (carried): task 3 "Yleisiä virheitä" blames c-kohta for a wrong km/h conversion, but c has none — point it to b.
+- [Minor] "Pisteytä oma vastauksesi · enintään … p" (carried): wraps before "p" at 390 px — non-breaking space.
+- [Minor] task 3 e at 390 px: "c-kohdan" breaks after "c-" — use a non-breaking hyphen.
 
 ## Checked
-- Opened content/fi/FY4/sovella/review/shots/FY4-sovella-fig-1-390.png (fi capture of the shared graph: axes with units, A solid and B dashed with distinct markers, labels LaTeX, legible at 390 px). fi-easy has no captures of its own; the rest is judged from text and the packet.
-- Read all Kaava/Sijoitus pairs of fy4-s1..s3 (solutions.md lines 184-500): each Kaava now starts from the basic law (Newton II and F_mu = mu N, energy conservation or energy principle, momentum conservation, impulse principle), simplifies symbolically to the end (mass cancels), then Sijoitus substitutes into the last form; numbers, answers and ids unchanged.
-- Notation: decimal comma, \cdot, upright units, \overline{G} vectors, no plain-text quantities found.
+- Delta only: the one change since the previous report, task 3 e question ("mäenlaskujen toistaminen"), viewed at 390 and 1280 px on the built preview/ (own Playwright captures, not screenshot.py).
+- The new wording renders and fits; page width equals viewport, no .katex-error or script errors.
+- Figures and the rest of the page were not reopened; they rest on the previous report. "yksiköineen" is accepted, so that note is dropped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

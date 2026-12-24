@@ -30,7 +30,7 @@
 
 
 ## fy1-2-L1-04
-**Given:** a picture in which an aluminium rod is next to a ruler and the ends of the rod are at the scale of the ruler
+**Given:** a picture in which an aluminium rod is next to a ruler and the ends of the rod lie against the scale of the ruler
 **Find:** the length $l$ of the rod in millimetres
 **Principle:** The rod does not start at the zero mark of the ruler, so the length is not the reading at the right end but the difference between the readings at the two ends. A quantity does not change when the unit is changed, so in place of the centimetre we write its value in millimetres.
 **Reading the figure:** The left end is at $x_1 = 2.0\,\text{cm}$ (two long marks from zero). The right end is at $x_2 = 13.6\,\text{cm}$ (thirteen long marks and six millimetre marks after that). Both ends fall on a millimetre mark, so the readings are taken to the nearest millimetre.
@@ -130,8 +130,8 @@ A squared time in the denominator gives the unit $\text{km/h}^2$, which is a uni
 **Find:** the fastest vehicle and its speed $v$ in the unit $\text{m/s}$
 **Principle:** Numerical values can be compared only when they are given in the same unit. So all speeds are converted to $\text{m/s}$, and the largest is chosen. The largest numerical value in the table, $66.0$, tells nothing, because it is in a different unit from the others.
 **Formula:** $$\begin{aligned} 1\,\text{knot} &= 1.852\,\text{km/h} \\ 1\,\text{km/h} &= \dfrac{1000\,\text{m}}{3600\,\text{s}} \\ v &= n\cdot 1.852\,\text{km/h} \\ &= n\cdot 1.852\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} \end{aligned}$$ Here $n$ is the number of knots.
-**Conversions:** Fast ferry $$\begin{aligned} &38.0\cdot1.852\,\text{km/h} \\ &= 70.38\,\text{km/h} \end{aligned}$$, fishing boat $$\begin{aligned} &12.0\cdot1.852\,\text{km/h} \\ &= 22.22\,\text{km/h} \end{aligned}$$. The cyclist is already in $\text{m/s}$.
-**Substitution:** fast ferry $70.38\,\text{km/h} = 70.38\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 19.55\,\text{m/s}$; train $66.0\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 18.33\,\text{m/s}$; fishing boat $22.22\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 6.17\,\text{m/s}$; cyclist $9.0\,\text{m/s}$. The order of speed is fast ferry, train, cyclist, fishing boat.
+**Conversions:** Fast ferry $$\begin{aligned} &38.0\cdot1.852\,\text{km/h} \\ &= 70.376\,\text{km/h} \end{aligned}$$, fishing boat $$\begin{aligned} &12.0\cdot1.852\,\text{km/h} \\ &= 22.22\,\text{km/h} \end{aligned}$$. The cyclist is already in $\text{m/s}$.
+**Substitution:** fast ferry $70.376\,\text{km/h} = 70.376\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 19.549\,\text{m/s}$; train $66.0\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 18.33\,\text{m/s}$; fishing boat $22.22\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 6.17\,\text{m/s}$; cyclist $9.0\,\text{m/s}$. The order of speed is fast ferry, train, cyclist, fishing boat.
 **Answer:** the fastest is the fast ferry, $19.5\,\text{m/s}$, three significant figures like the initial value $38.0$ knots; the conversion factor $1.852$ is exact.
 **Reasonableness:** The fast ferry travels $70\,\text{km}$ in an hour and the train $66\,\text{km}$, so the ferry is slightly faster. The cyclist's $9.0\,\text{m/s}$ is about $32\,\text{km/h}$, which is less than either.
 
@@ -167,7 +167,7 @@ A squared time in the denominator gives the unit $\text{km/h}^2$, which is a uni
 
 **Model answer b):** A light-year is $63\,250\,\text{AU}$, so $142\,\text{AU}$ is $\dfrac{142}{63\,250} = 0.00225$, that is $0.225\,\%$ of a light-year, about one part in $445$. The claim is false. The number $142$ seems large because the AU is a small unit compared with the light-year: the comparison must be made in the same unit, not by comparing numerical values alone.
 
-**Self-assessment:** In my answer I
+**Self-assessment b):** In my answer I
 
 - compare the distances in the same unit ($\text{AU}$)
 - get a share of about $0.225\,\%$
@@ -186,7 +186,7 @@ A squared time in the denominator gives the unit $\text{km/h}^2$, which is a uni
 
 **Model answer b):** If the screen is scrolled one screen width per second, $674.4$ screen widths take $674.4\,\text{s} = 11.2\,\text{min}$. The claim "less than a minute" is false: it takes more than ten times as long. So a picture to scale does not suit seeing the distances at a glance: when the Moon is one pixel, the size of the Solar System exceeds the screen hundreds of times, and the distances must be gone through in parts or shown at a smaller scale.
 
-**Self-assessment:** In my answer I
+**Self-assessment b):** In my answer I
 
 - calculate the scrolling time from the result $674.4$ and get about $11\,\text{min}$
 - state that the claim of less than a minute is false
@@ -227,7 +227,7 @@ Units do not give the coefficient: for small swings $T = 2\pi\sqrt{\dfrac{L}{g}}
 **Conversions:** In place of the kilowatt-hour we write $1000\,\text{W}\cdot3600\,\text{s}$, that is $1\,\text{kWh} = 3.6\,\text{MJ}$. $E_\text{A} = 0.65\cdot1000\,\text{W}\cdot3600\,\text{s} = 2.34\cdot10^{6}\,\text{J}$, $E_\text{B} = 2.20\cdot10^{6}\,\text{J}$ and $P_\text{B} = 0.100\cdot1000\,\text{W} = 100\,\text{W}$. Seconds are converted to hours, $1\,\text{h} = 3600\,\text{s}$.
 **Substitution:** $t_\text{A} = \dfrac{2.34\cdot10^{6}\,\text{J}}{85.0\,\text{W}} = 2.753\cdot10^{4}\,\text{s} = 7.647\,\text{h}$ and $t_\text{B} = \dfrac{2.20\cdot10^{6}\,\text{J}}{100\,\text{W}} = 2.20\cdot10^{4}\,\text{s} = 6.111\,\text{h}$. The difference is $7.647\,\text{h} - 6.111\,\text{h} = 1.54\,\text{h} \approx 1.5\,\text{h}$
 **Answer:** power bank A runs longer, about $1.5\,\text{h}$, two significant figures like the energy $0.65\,\text{kWh}$. The energy of power bank B is only $0.61\,\text{kWh}$, and its power is greater. So the claim is not correct.
-**Reasonableness:** The energy of power bank A, $650\,\text{Wh}$, divided by an estimate of $90\,\text{W}$ for the power $85\,\text{W}$ gives about $7\,\text{h}$. The energy of power bank B is $2.2:3.6 = 0.61\,\text{kWh}$, and $610\,\text{Wh} : 100\,\text{W}$ is about $6\,\text{h}$.
+**Reasonableness:** The energy of power bank A, $650\,\text{Wh}$, divided by the power $90\,\text{W}$ (the power $85\,\text{W}$ rounded) gives about $7\,\text{h}$. The energy of power bank B is $2.2:3.6 = 0.61\,\text{kWh}$, and $610\,\text{Wh} : 100\,\text{W}$ is about $6\,\text{h}$.
 
 ## fy1-2-L1-10
 **Given:** from the table (MAFY table, Aurinkokunta) the mean distance of the Moon from the Earth $s = 384\,400\,\text{km}$; the speed of light $c = 2.998\cdot10^{8}\,\text{m/s}$

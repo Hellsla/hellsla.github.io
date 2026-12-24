@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0e7961781cc75498
+CONTENT-HASH: 55b7c15a652a370d
+
 ## Blocking
 
 ## Polish
-- solutions.md (bus not reached, $s_\text{min} = 4{,}0\,\text{m}$) Kaava — "Sijoitetaan tämä välimatkaan ja sievennetään" jumps straight to $s_\text{min} = -x_{0\text{R}} - \dfrac{v^2}{2a}$. Fix: show the one middle row $\tfrac12 a (v/a)^2 - x_{0\text{R}} - v^2/a$ so the student can follow the simplification.
-- solutions.md (graph task, $t = 5{,}0\,\text{s}$) Kaava — ends without a full stop after "leikkauspisteen vaakakoordinaattina"; several other Kaava rows lack it as well.
+- (carried over) L3-04: the margin 33 m is computed from the unrounded 267 m, while the answer says 270 m; one word could say so (optional).
+- fy4-12/ohitus: the car body is in the blue that figures.py reserves for velocity arrows, and the 147 m displacement arrow is the same blue. The labels make the meaning clear, so this is optional.
 
 ## Checked
-- Captures: none opened (judged from text; the diff is text-only).
-- Every rewritten Kaava now starts from $x = x_0 + v\,t$ or $x = x_0 + v_0 t + \tfrac12 a t^2$ (the brief's MAFY forms), writes each body's position, sets $x_\text{A} = x_\text{B}$ and solves symbolically; each solved form is right and is the one substituted.
-- Sign handling: where $v_\text{B}$ is negative the substitution now reads $v_\text{A} - (-v)$, consistent with the general form ($t = 4{,}0$, $5{,}0$, $3{,}75$, $9{,}0$, $7{,}0\,\text{s}$ unchanged).
-- Trains and scooter: $v_2$, $v$ named as speeds with $x = D - v\,t$; correct.
-- Bus: first meeting the smaller root $(v - \sqrt{v^2 + 2 a x_{0\text{R}}})/a = 2{,}0\,\text{s}$; no-meeting case: $s_\text{min} = -x_{0\text{R}} - v^2/(2a) = 20 - 16 = 4{,}0\,\text{m}$, recomputed.
-- Gap of $10\,\text{m}$: $(v_\text{A} - v_\text{B})t = x_{0\text{B}} - s$ gives $3{,}75\,\text{s}$; right.
-- Largest gap: $t = v_\text{A}/a_\text{B} = 6{,}0\,\text{s}$, $\tfrac12 a_\text{B} t^2 = \tfrac12 v_\text{A} t$, so $36\,\text{m}$; right.
-- Overtaking and delayed-start car: $x_\text{h} - x_\text{k} = \tfrac12 a t^2$; $\tau$ substitution right.
-- exercises.json: only the "esimerkkiaineisto" marker removed from captions (teacher 2026-11-15/16); no value, answer, tolerance or id changed.
-- Hash 0e7961781cc75498 at the start and at the end.
+- Mode: small delta review against the version passed before (ab69c82a12f3f6af), from the git diff since the commit that wrote that report. The rest of the exercise set was not re-read or re-judged; its earlier PASS stands. exercises.json is unchanged in that diff.
+- Read: the diff of solutions.md and figures.py, and tasks L2-07 and L3-04 in full (task text and solution).
+- L2-07, changed sentence "Taulukon ajan A on edellä": recomputed the lead 12t − t² as 20, 32, 36, 32 and 20 m at 2, 4, 6, 8 and 10 s. A is ahead at every tabulated time after the common start, and the old "koko ajan" would have been false after 12 s. The maximum 36 m at 6.0 s holds.
+- L3-04, new figure ohitus, recomputed from the task text: 10 + 12 + 5.0 = 27 m, t = 6.0 s, car 147 m, oncoming car 120 m, d = 267 m, final speed 29 m/s. The figure's numbers agree with the solution.
+- Figure geometry, from the code and one capture of the rendered figure on the existing preview page: in the lorry's frame the lorry stays put, the car's front starts 10 m behind the lorry's rear, and the car's rear ends level with the lorry's front. The 27 m spans front to front. The road part has its own scale; its arrows meet at 147 m of 267 m, front to front as the task defines d. The arrows are labelled as distances. The text description says the same.
+- figures.py also changes the text description of ei-kohtaa: its end points 36 m and 80 m at 12 s are right. That figure is not used in the exercise set.
+- Hash the same at the start and the end.

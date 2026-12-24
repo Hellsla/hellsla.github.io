@@ -1,0 +1,400 @@
+{
+ "title": "Power",
+ "calc": {
+  "tv_E": "0.080*120",
+  "tv_eur": "0.080*120*0.20",
+  "c_t": "8.0/60*30",
+  "c_E": "0.900*8.0/60*30",
+  "c_eur": "0.900*8.0/60*30*0.20",
+  "c_MJ": "0.900*8.0/60*30*3.6"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY2 · chapter 3",
+   "fig": "kalvo/kitchen",
+   "keys": [
+    "**Power** tells how fast energy is transformed",
+    "$P = \\dfrac{\\Delta E}{\\Delta t}$, and at constant power $E = P\\,t$",
+    "The **kilowatt-hour** is a unit of energy"
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "lasku",
+   "title": "Why can you not tell an electricity bill from power alone?",
+   "left": [
+    {
+     "p": "A kettle heats water in a couple of minutes. A hall lamp is on for hours.",
+     "f": false
+    },
+    {
+     "p": "Which affects the electricity bill more? What would you need to know?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pair",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "teho",
+   "title": "Power",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Power** tells how fast energy is transformed or transferred.",
+     "f": false
+    },
+    {
+     "math": "P = \\frac{\\Delta E}{\\Delta t}",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$P$",
+       "power ($\\text{W}$)"
+      ],
+      [
+       "$\\Delta E$",
+       "energy transformed or transferred ($\\text{J}$)"
+      ],
+      [
+       "$\\Delta t$",
+       "time ($\\text{s}$)"
+      ]
+     ]
+    },
+    {
+     "p": "The unit is the **watt**: $1\\,\\text{W} = 1\\,\\text{J/s}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bars",
+     "f": false
+    }
+   ],
+   "notes": "If the transformation is not steady, the formula gives the average power.",
+   "pen": true
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "How long must the lamp be on?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "A hair dryer has a power of $1800\\,\\text{W}$ and is used for $5.0\\,\\text{min}$. A hall lamp has a power of $10\\,\\text{W}$. How long must the lamp be on to transform the same energy?",
+     "f": false
+    },
+    {
+     "p": "**A:** $5\\,\\text{min}$",
+     "f": false
+    },
+    {
+     "p": "**B:** $1\\,\\text{h}$",
+     "f": false
+    },
+    {
+     "p": "**C:** $15\\,\\text{h}$",
+     "f": false
+    },
+    {
+     "p": "**D:** $150\\,\\text{h}$",
+     "f": false
+    },
+    {
+     "p": "**C is right:** the power of the lamp is $180$ times smaller, so it needs $180$ times as long: $15\\,\\text{h}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/devices",
+     "f": false
+    }
+   ],
+   "cols": "c64"
+  },
+  {
+   "type": "teoria",
+   "id": "kuvaaja",
+   "title": "Energy as a function of time",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "At constant power the energy–time graph is a **straight line from the origin**.",
+     "f": false
+    },
+    {
+     "p": "The **slope of the line is the power**: the greater the power, the more steeply the energy grows."
+    },
+    {
+     "math": "P = \\frac{40\\,000\\,\\text{J}}{20\\,\\text{s}} = 2000\\,\\text{W}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-3/graph",
+     "f": false
+    }
+   ],
+   "notes": "On the kettle's line the energy grows by $40\\,\\text{kJ}$ in $20\\,\\text{s}$."
+  },
+  {
+   "type": "kokeile",
+   "id": "mittarit", "start": {"Usage time tB": 900},
+   "title": "Two appliances, two meters",
+   "poster": "fy2-3/graph",
+   "notes": "Compare: a lamp, 10 W for 900 min, and a hair dryer, 1800 W for 5 min. Before showing, ask which transforms more energy."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaavat",
+   "title": "Energy and time from power",
+   "left": [
+    {
+     "p": "When the power is constant:",
+     "f": false
+    },
+    {
+     "math": "E = P\\,t",
+     "main": true
+    },
+    {
+     "math": "t = \\frac{E}{P}",
+     "main": true
+    },
+    {
+     "p": "$1\\,\\text{kW} = 1000\\,\\text{W}$ and $1\\,\\text{MW} = 10^{6}\\,\\text{W}$."
+    },
+    {
+     "p": "The electrical power of Olkiluoto 3 is about $1600\\,\\text{MW}$, about as much as $800\\,000$ kettles."
+    },
+    {
+     "p": "**Power does not tell** how much energy is used in total."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/kettle",
+     "f": false
+    }
+   ],
+   "cols": "c64",
+   "pen": true
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kwh",
+   "title": "The kilowatt-hour",
+   "left": [
+    {
+     "p": "$1\\,\\text{kWh}$ is the energy that a $1\\,\\text{kW}$ appliance transforms in an hour.",
+     "f": false
+    },
+    {
+     "math": "1\\,\\text{kWh} = 1000\\,\\text{W} \\cdot 3600\\,\\text{s} = 3.6\\,\\text{MJ}",
+     "main": true
+    },
+    {
+     "p": "$\\text{kW} \\cdot \\text{h} = \\text{kWh}$: the kilowatt-hour is a unit of **energy**, not of power."
+    },
+    {
+     "p": "Electricity bill: energy ($\\text{kWh}$) · unit price."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/kwh",
+     "f": false
+    }
+   ],
+   "cols": "c64",
+   "pen": true
+  },
+  {
+   "type": "tilanne",
+   "id": "tehot",
+   "title": "Typical powers",
+   "left": [
+    {
+     "fig": "kalvo/powers",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "On standby an appliance draws from less than a watt to a few watts."
+    },
+    {
+     "p": "There are $8760\\,\\text{h}$ in a year."
+    }
+   ],
+   "notes": "The true power is on the rating plate. The power of a fridge is its power while the compressor runs.",
+   "cols": "c64"
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "The electricity cost of a television",
+   "box": "Example 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A television has a power of $80\\,\\text{W}$, and it is on for $4.0\\,\\text{h}$ a day for $30$ days.",
+     "f": false
+    },
+    {
+     "p": "Electricity costs $20\\,\\text{c/kWh}$.",
+     "f": false
+    },
+    {
+     "p": "What does watching television cost per month?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tv",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Solution: television",
+   "box": "Solution 1",
+   "left": [
+    {
+     "p": "$P = 80\\,\\text{W} = 0.080\\,\\text{kW}$, $\\ t = 4.0\\,\\text{h} \\cdot 30 = 120\\,\\text{h}$",
+     "f": false
+    },
+    {
+     "p": "**Principle:** at constant power, energy is power times time."
+    },
+    {
+     "math": "E = P\\,t = 0.080\\,\\text{kW} \\cdot 120\\,\\text{h} = {n:tv_E:2}\\,\\text{kWh}"
+    },
+    {
+     "math": "\\text{cost} = E \\cdot \\text{unit price}",
+     "main": true
+    },
+    {
+     "math": "\\text{cost} = {n:tv_E:2}\\,\\text{kWh} \\cdot 0.20\\,\\text{€/kWh} \\approx {n:tv_eur:2}\\,\\text{€}"
+    },
+    {
+     "answer": "About ${n:tv_eur:2}\\,\\text{€}$ a month"
+    }
+   ],
+   "notes": "Check: $1\\,\\text{kWh}$ runs the television for about $12\\,\\text{h}$, so $120\\,\\text{h}$ is about $10\\,\\text{kWh}$.",
+   "right": [
+    {
+     "fig": "kalvo/tv",
+     "f": false
+    }
+   ],
+   "cols": "c64",
+   "pen": true
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "Coffee maker",
+   "box": "Example 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A coffee maker has a power of $900\\,\\text{W}$, and it is used for $8.0\\,\\text{min}$ a day for $30$ days. Electricity costs $20\\,\\text{c/kWh}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** How much energy does the coffee maker transform in a month?",
+     "f": false
+    },
+    {
+     "p": "**b)** What does using it cost per month?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/coffee",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Solution: coffee maker",
+   "box": "Solution 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$P = 0.900\\,\\text{kW}$, $\\ t = 8.0\\,\\text{min} \\cdot 30 = 240\\,\\text{min} = {n:c_t:2}\\,\\text{h}$",
+     "f": false
+    },
+    {
+     "h": "a) At constant power, energy is power times time"
+    },
+    {
+     "math": "E = P\\,t = 0.900\\,\\text{kW} \\cdot {n:c_t:2}\\,\\text{h} = {n:c_E:2}\\,\\text{kWh}",
+     "main": true,
+     "f": "a"
+    },
+    {
+     "h": "b) The cost is energy times unit price"
+    },
+    {
+     "math": "\\text{cost} = {n:c_E:2}\\,\\text{kWh} \\cdot 0.20\\,\\text{€/kWh} = {n:c_eur:2}\\,\\text{€}"
+    },
+    {
+     "answer": "a) ${n:c_E:2}\\,\\text{kWh}$, b) about ${n:c_eur:2}\\,\\text{€}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/coffee-end",
+     "f": false
+    }
+   ],
+   "notes": "Check: $900\\,\\text{W}$ for about four hours is a little under $4\\,\\text{kWh}$.",
+   "pen": false
+  },
+  {
+   "type": "teoria",
+   "id": "virhe",
+   "title": "High power does not always mean high consumption",
+   "left": [
+    {
+     "p": "A hair dryer ($1800\\,\\text{W}$) runs for $5\\,\\text{min}$: $0.15\\,\\text{kWh}$.",
+     "f": false
+    },
+    {
+     "p": "A $10\\,\\text{W}$ lamp is on for a day: $0.24\\,\\text{kWh}$."
+    },
+    {
+     "p": "Power tells the rate, **energy = power · time**."
+    },
+    {
+     "p": "“The power is $2\\,\\text{kWh}$” is a mistake: power is given in watts, and the kilowatt-hour is a unit of energy."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/compare"
+    }
+   ],
+   "cols": "c64"
+  }
+ ]
+}

@@ -93,7 +93,7 @@ Kuvaaja esittää mallin muotoa, ei mittaustuloksia: samassa kohdassa lämpötil
 Ennen mittaamista päätä ja kirjaa ylös, millä suureella vertailet materiaaleja, mitä pidät vakiona ja miten varmistat, että lämpökamera mittaa kaikkien kappaleiden lämpötilaa yhtä luotettavasti.
 
 ::: tuki O
-**Ohjattu.** Käytä samankokoisia sauvoja tai liuskoja, esimerkiksi noin $15\,\text{cm}$ – $20\,\text{cm}$ pitkiä, ja päällystä niiden vedenpinnan yläpuoliset osat samanlaisella mattapintaisella teipillä. Työnnä kappaleet eristävän kannen reikien läpi niin, että ne ovat yhtä syvällä kuumassa vedessä eivätkä kosketa toisiaan. Kiinnitä lämpökamera jalustaan niin, että kaikki kappaleet näkyvät samassa kuvassa. Tutki ainakin kolmea materiaalia, esimerkiksi kuparia, terästä ja puuta, ja lue lämpötilat yhdestä mittauskohdasta kannen yläpuolelta, esimerkiksi $x = 3\,\text{cm}$. Jos aikaa jää, voit lisätä materiaaleja tai toisen mittauskohdan. Mittaa veden lämpötila lämpömittarilla mittauksen alussa ja lopussa.
+**Ohjattu.** Käytä samankokoisia sauvoja tai liuskoja, esimerkiksi noin $15\,\text{cm}$ – $20\,\text{cm}$ pitkiä, ja päällystä niiden vedenpinnan yläpuoliset osat samanlaisella mattapintaisella teipillä. Jätä kuitenkin yhteen metallisauvaan lyhyt kohta ilman teippiä mittauskohdan ulkopuolelle: sen avulla testaat ennusteesi 2. Työnnä kappaleet eristävän kannen reikien läpi niin, että ne ovat yhtä syvällä kuumassa vedessä eivätkä kosketa toisiaan. Kiinnitä lämpökamera jalustaan niin, että kaikki kappaleet näkyvät samassa kuvassa. Tutki ainakin kolmea materiaalia, esimerkiksi kuparia, terästä ja puuta, ja lue lämpötilat yhdestä mittauskohdasta kannen yläpuolelta, esimerkiksi $x = 3\,\text{cm}$. Jos aikaa jää, voit lisätä materiaaleja tai toisen mittauskohdan. Mittaa veden lämpötila lämpömittarilla mittauksen alussa ja lopussa.
 :::
 
 ::: tuki OO
@@ -117,7 +117,7 @@ Mieti ainakin näitä:
 Kirjaa alkuperäiset mittaustulokset taulukkoon heti mittauksen aikana tai tallenna lämpökamerakuvat ja lue lämpötilat niistä jälkikäteen. Merkitse jokaiseen kuvaan, kuinka kauan lämmitys oli kestänyt.
 
 ::: tuki O
-Ota lämpökamerakuva heti, kun kappaleet on laskettu veteen, ja sen jälkeen minuutin välein noin kymmenen minuutin ajan. Voit käyttää esimerkiksi tällaista taulukkoa. Jos tutkit lisää materiaaleja, lisää niille omat sarakkeet.
+Ota ensimmäinen lämpökamerakuva juuri ennen kuin lasket kappaleet veteen: siitä saat kunkin kappaleen alkulämpötilan $T_0$, joka kirjataan riville $t = 0$. Käynnistä ajanotto, kun lasket kappaleet veteen, ja ota sen jälkeen kuva minuutin välein noin kymmenen minuutin ajan. Voit käyttää esimerkiksi tällaista taulukkoa. Jos tutkit lisää materiaaleja, lisää niille omat sarakkeet.
 
 | $t\ (\text{min})$ | $T_\text{kupari}\ ({}^\circ\text{C})$ | $T_\text{teräs}\ ({}^\circ\text{C})$ | $T_\text{puu}\ ({}^\circ\text{C})$ |
 |---|---|---|---|
@@ -126,7 +126,7 @@ Ota lämpökamerakuva heti, kun kappaleet on laskettu veteen, ja sen jälkeen mi
 | $2$ | | | |
 | … | | | |
 
-Kun mittaus on valmis ja kappaleet ovat jäähtyneet huoneen lämpötilaan, toista mittaus niin, että kappaleiden järjestys astiassa on vaihdettu. Näin näet, johtuivatko erot materiaalista vai kappaleen paikasta astiassa tai kuvassa.
+Kun mittaus on valmis ja kappaleet ovat jäähtyneet huoneen lämpötilaan, lämmitä vesi samaan alkulämpötilaan kuin ensimmäisellä kerralla ja toista mittaus niin, että kappaleiden järjestys astiassa on vaihdettu. Näin näet, johtuivatko erot materiaalista vai kappaleen paikasta astiassa tai kuvassa.
 :::
 
 **Testaa ennusteesi 2.** Jätä ennen mittausta yhteen metallisauvaan lyhyt kohta ilman teippiä, mittauskohtien ulkopuolelle. Kun sauva on lämmennyt, ota kuva, jossa näkyvät sekä paljas kohta että sen vieressä oleva teipattu kohta, ja vertaa niiden lukemia. Älä koske sauvaan.

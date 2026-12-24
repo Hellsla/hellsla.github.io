@@ -82,8 +82,8 @@ def hankaus():
         wpts = [(x0 + 190, 116), (x0 + 226, 116), (x0 + 262, 116), (x0 + 190, 152), (x0 + 226, 152), (x0 + 262, 152),
                 (x0 + 208, 188), (x0 + 244, 188)]
         if after:
-            charges(f, bpts[:11], "+-+-+--+---")
-            charges(f, wpts[:5], "+-+++")
+            charges(f, bpts[:11], "+-+-+-+----")
+            charges(f, [wpts[i] for i in (0, 1, 2, 4, 6)], "+-+++")          # the plus charges stay where they were
             f.arrow(x0 + 240, 300, x0 + 96, 300, COLD, 3.5, 16)
             f.tex(x0 + 150, 330, r"\text{elektroneja}", "middle", COLD)
             f.tex(bx, 258, r"Q = -3e", "middle")
@@ -121,8 +121,8 @@ def influenssi():
     sphere(f, "fy610-metalli", sx, 151, 54)
     for (x, y) in ((sx - 42, 122), (sx - 48, 151), (sx - 42, 180)): plus(f, x, y, 8)
     for (x, y) in ((sx + 42, 122), (sx + 48, 151), (sx + 42, 180)): minus(f, x, y, 8)
-    f.arrow(sx + 14, 76, sx - 60, 76, FORCE, 3.5, 16)
-    f.tex(sx - 72, 76, r"\overline{F}", "end", FORCE)
+    f.arrow(sx, 136, sx - 90, 136, FORCE, 3.5, 16)      # from the sphere, between its charges (teacher B 815)
+    f.tex(sx - 68, 112, r"\overline{F}", "end", FORCE)
     f.tex(sx, 326, r"\text{metallipallo}", "middle", MUTED)
     # the insulator: a charged balloon beside a wall whose molecules are polarised
     f.rect(470, 56, 116, 248, H.grad(f, "fy610-seina", SAND_LIGHT, PAPER, horizontal=True), RULE, 2)
@@ -135,8 +135,8 @@ def influenssi():
             f.line(mx + 4, my, mx + 12, my, COLD, 2.5)
     balloon(f, "fy610-ilma-inf", 394, 176, 50, 62)
     for (x, y) in ((378, 150), (410, 150), (372, 180), (404, 182), (390, 210)): minus(f, x, y, 8)
-    f.arrow(376, 82, 446, 82, FORCE, 3.5, 16)
-    f.tex(366, 82, r"\overline{F}", "end", FORCE)
+    f.arrow(394, 165, 464, 165, FORCE, 3.5, 16)        # from the balloon, between its charges
+    f.tex(462, 138, r"\overline{F}", "end", FORCE)
     f.tex(394, 290, r"\text{ilmapallo}", "middle", MUTED)
     f.tex(528, 326, r"\text{seinä}", "middle", MUTED)
     return f.svg()
@@ -163,7 +163,7 @@ def kentta():
             a = k * math.pi / 4
             r0, r1 = 30, 112
             f.line(cx + r0 * math.cos(a), cy + r0 * math.sin(a), cx + r1 * math.cos(a), cy + r1 * math.sin(a), GOOD, 2)
-            rm = 66
+            rm = 42 if sign < 0 and k == 0 else 66      # the head by the test charge stays clear of the force arrow
             head_on(f, cx + rm * math.cos(a), cy + rm * math.sin(a), a if sign > 0 else a + math.pi, col=GOOD)
         sphere(f, f"fy610-q-{'p' if sign > 0 else 'n'}", cx, cy, 22, HOT_LIGHT if sign > 0 else COLD)
         f.line(cx - 10, cy, cx + 10, cy, INK if sign > 0 else WHITE, 3)
@@ -172,13 +172,13 @@ def kentta():
         tx = cx + 104
         plus(f, tx, cy, 8)
         if sign > 0:
-            f.arrow(tx + 10, cy - 24, tx + 52, cy - 24, FORCE, 3.5, 14)
+            f.arrow(tx + 7, cy, tx + 49, cy, FORCE, 3.5, 14)        # from the test charge
         else:
-            f.arrow(tx + 30, cy - 24, tx - 12, cy - 24, FORCE, 3.5, 14)
-        f.tex(tx + 12, cy - 54, r"\overline{F}", "middle", FORCE)
+            f.arrow(tx - 7, cy, tx - 49, cy, FORCE, 3.5, 14)
+        f.tex(tx + 32 if sign > 0 else tx - 32, cy - 22, r"\overline{F}", "middle", FORCE)
         f.tex(cx, 296, r"+Q" if sign > 0 else r"-Q", "middle")
     f.tex(12, 26, r"\text{kenttäviiva}", "start", MUTED)
-    f.line(84, 40, 104, 70, MUTED, 1.5); f.circle(104, 70, 3.5, MUTED)
+    f.line(84, 40, 120, 62, MUTED, 1.5); f.circle(120, 62, 3.5, MUTED)
     return f.svg()
 
 
@@ -201,10 +201,10 @@ def coulomb():
         f.line(x2 - 10, y, x2 + 10, y, WHITE if unlike else INK, 3)
         if not unlike: f.line(x2, y - 10, x2, y + 10, INK, 3)
         if unlike:
-            f.arrow(x1 + 26, y, x1 + 26 + L, y, FORCE, 4, 18); f.arrow(x2 - 26, y, x2 - 26 - L, y, FORCE, 4, 18)
+            f.arrow(x1 + 24, y, x1 + 26 + L, y, FORCE, 4, 18); f.arrow(x2 - 24, y, x2 - 26 - L, y, FORCE, 4, 18)
             f.tex(x1 + 54, y - 38, r"\overline{F}_{21}", "middle", FORCE); f.tex(x2 - 54, y - 38, r"\overline{F}_{12}", "middle", FORCE)
         else:
-            f.arrow(x1 - 26, y, x1 - 26 - L, y, FORCE, 4, 18); f.arrow(x2 + 26, y, x2 + 26 + L, y, FORCE, 4, 18)
+            f.arrow(x1 - 24, y, x1 - 26 - L, y, FORCE, 4, 18); f.arrow(x2 + 24, y, x2 + 26 + L, y, FORCE, 4, 18)
             f.tex(x1 - 62, y - 38, r"\overline{F}_{21}", "middle", FORCE); f.tex(x2 + 62, y - 38, r"\overline{F}_{12}", "middle", FORCE)
         f.tex(x1, y + 44, r"q_1", "middle"); f.tex(x2, y + 44, r"q_2", "middle")
     # the distance between the centres
@@ -326,18 +326,18 @@ def _opt_dist(fid, factor, text):
     for sgn in (-1, 1):                          # the reference row: ghost balls 3,0 cm apart, arrows of length L
         x = c + sgn * ref
         _ball(f, x, y0, True)
-        f.arrow(x + sgn * (ra + 4), y0, x + sgn * (ra + 4 + ARROW_L), y0, MUTED, 3, 12)
+        f.arrow(x + sgn * ra, y0, x + sgn * (ra + ARROW_L), y0, MUTED, 3, 12)
     f.line(c - ref, y0 + 30, c + ref, y0 + 30, MUTED, 1.5, "5 4")
     f.tex(c, y0 + 52, r"3{,}0\,\text{cm}", "middle", MUTED)
-    f.tex(c - ref - ra - ARROW_L - 28, y0, r"\overline{F}_0", "end", MUTED)
+    f.tex(c - ref - ra - ARROW_L - 24, y0, r"\overline{F}_0", "end", MUTED)
     for sgn in (-1, 1):                          # the new row: balls 6,0 cm apart, arrows pointing apart
         x = c + sgn * new_d
         _ball(f, x, y1)
-        f.arrow(x + sgn * (ra + 4), y1, x + sgn * (ra + 4 + ARROW_L * factor), y1, FORCE, 3.5, 12)
+        f.arrow(x + sgn * ra, y1, x + sgn * (ra + ARROW_L * factor), y1, FORCE, 3.5, 12)
     f.line(c - new_d, y1 + 34, c + new_d, y1 + 34, INK, 2)
     f.line(c - new_d, y1 + 26, c - new_d, y1 + 42, INK, 2); f.line(c + new_d, y1 + 26, c + new_d, y1 + 42, INK, 2)
     f.tex(c, y1 + 62, r"6{,}0\,\text{cm}", "middle")
-    f.tex(c - new_d - ra - ARROW_L * factor - 12, y1, r"\overline{F}", "end", FORCE)
+    f.tex(c - new_d - ra - ARROW_L * factor - 8, y1, r"\overline{F}", "end", FORCE)
     return f.svg()
 
 
@@ -372,11 +372,61 @@ def pick_wool_equal_positive(): return _pick_wool("pick-wool-equal-positive", "+
 def pick_wool_less_positive(): return _pick_wool("pick-wool-less-positive", "+", 3)
 
 
+# --- theory: forces of two charges on a third one on the same line ---------------------------------------------
+def big_charge(f, x, y, sign, r=24):
+    f.circle(x, y, r, "#f2a69c" if sign == "+" else "#d0e6fb", HOT if sign == "+" else COLD, 3)
+    f.line(x - 10, y, x + 10, y, INK, 4)
+    if sign == "+": f.line(x, y - 10, x, y + 10, INK, 4)
+
+
+def kolme_varausta():
+    """Varaukset +2q, +q ja ±q, välit yhtä suuret: F1 : F2 = 2 : 1 (Coulombin laki). Voimanuolet alkavat varauksen reunasta."""
+    F1, F2, r = 110.0, 55.0, 24.0
+    f = Fig("fy610-kolme-varausta", 470, "Kaksi tilannetta, voimanuolet mittakaavassa. Kummassakin kolme varausta on suoralla yhtä "
+            "etäällä toisistaan: vasemmalla +2q, keskellä tarkasteltava varaus +q ja oikealla kolmas varaus. Voimanuolet "
+            "alkavat keskimmäisestä varauksesta. Ylemmässä kolmas varaus on +q: vasemman varauksen voima F1 osoittaa "
+            "oikealle ja oikean voima F2 vasemmalle. F1 on kaksi kertaa niin pitkä kuin F2. Alemmassa kolmas varaus on −q: "
+            "molemmat voimat osoittavat oikealle. Kummankin tilanteen alla sama varaus on piirretty uudelleen ja siihen "
+            "summavoima F, joka osoittaa oikealle: ylemmässä se on yhtä pitkä kuin F2, alemmassa voimien pituuksien summa.")
+    xl, xm, xr = 70, 250, 430
+
+    def panel(y, sign, title):
+        f.tex(12, y + 14, title, "start")
+        cy = y + 94
+        f.line(30, cy, 570, cy, RULE, 2)
+        big_charge(f, xl, cy, "+"); big_charge(f, xm, cy, "+"); big_charge(f, xr, cy, sign)
+        f.tex(xl, cy - 44, r"+2q", "middle"); f.tex(xm, cy - 44, r"+q", "middle")
+        f.tex(xr, cy - 44, r"+q" if sign == "+" else r"-q", "middle")
+        if sign == "+":
+            f.arrow(xm + r, cy, xm + r + F1, cy, INK, 5, 18)
+            f.arrow(xm - r, cy, xm - r - F2, cy, IRON, 5, 18)
+            f.tex(xm + r + F1 - 12, cy + 30, r"\overline{F}_1", "middle")
+            f.tex(xm - r - F2 + 12, cy + 30, r"\overline{F}_2", "middle", IRON)
+            total = F1 - F2
+        else:
+            dy = 9.0
+            x0 = xm + math.sqrt(r * r - dy * dy)
+            f.arrow(x0, cy - dy, x0 + F1, cy - dy, INK, 5, 16)
+            f.arrow(x0, cy + dy, x0 + F2, cy + dy, IRON, 5, 16)
+            f.tex(x0 + F1 - 8, cy - 36, r"\overline{F}_1", "middle")
+            f.tex(x0 + F2 - 8, cy + 38, r"\overline{F}_2", "middle", IRON)
+            total = F1 + F2
+        sy = cy + 86
+        big_charge(f, xm, sy, "+")
+        f.arrow(xm + r, sy, xm + r + total, sy, GOOD, 7, 22)
+        f.tex(xm + r + total + 14, sy, r"\overline{F}", "start", GOOD)
+
+    panel(0, "+", r"\text{Vastakkaiset voimat}")
+    f.line(12, 228, 588, 228, RULE, 1.5, "6 6")
+    panel(244, "-", r"\text{Samansuuntaiset voimat}")
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "hankaus": hankaus, "influenssi": influenssi, "kentta": kentta, "coulomb": coulomb,
            "kuvaaja": kuvaaja, "check-graph": check_graph, "ex-pari": ex_pari,
            "opt-half": opt_half, "opt-quarter": opt_quarter, "opt-same": opt_same, "opt-slight": opt_slight,
            "pick-wool-neutral": pick_wool_neutral, "pick-wool-negative": pick_wool_negative,
-           "pick-wool-equal-positive": pick_wool_equal_positive, "pick-wool-less-positive": pick_wool_less_positive}
+           "pick-wool-equal-positive": pick_wool_equal_positive, "pick-wool-less-positive": pick_wool_less_positive, "kolme-varausta": kolme_varausta}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "hero": "decorative",
@@ -395,4 +445,5 @@ REUSE = {
     "pick-wool-negative": "safe: one option of task fy6-10-L1-06 (rod and wool both with six minus signs), no verdict",
     "pick-wool-equal-positive": "reveals: the right option of task fy6-10-L1-06 (rod six minus signs, wool six plus signs)",
     "pick-wool-less-positive": "safe: one option of task fy6-10-L1-06 (rod six minus signs, wool three plus signs), no verdict",
+    "kolme-varausta": "reveals: opposite forces on the middle charge subtract (F1 : F2 = 2 : 1) and forces of the same direction add",
 }

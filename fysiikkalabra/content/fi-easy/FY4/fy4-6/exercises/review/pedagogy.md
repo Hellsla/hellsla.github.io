@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d70f57b5511fd964
+CONTENT-HASH: 1d79c35a8d56bc2e
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json fy4-6-L1-10, correct feedback — "Se on satoja newtoneita" next to the answer 10^3 can confuse; add "490 N on lähempänä lukua 1000 kuin lukua 100 (raja noin 300 N)".
-- Choice 10^1 feedback is a far-fetched slip (ice); a nearer one is sin/cos or using the weight with mu in kg; optional.
+- content/fi-easy/FY4/fy4-6/exercises/solutions.md:165 — an earlier task still writes the maximum static friction as $F_\text{max}$ (defined there), while L1-10 writes $F_{\mu 0}$ — align the notation when that task is next edited.
 
 ## Checked
-Delta review: only the changed order-of-magnitude sentence in the listed task text was reviewed (diff against origin/main). The wording is understandable in selkosuomi.
-L1-10: 4,9·10^2 N (factor over 3) gives 10^3 N; the rule now justifies the key, which "lähin" did not clearly do. No disclosure.
+- Delta only; unchanged content rests on the previous PASS.
+- L2-01 new data (20 degrees, 8.0 m/s in 4.0 s): solution reproduces 0.147, steps and free-body values agree, diagram precedes equations.
+- Built page: 0.15 is accepted (step 0.01); the N = mg result 0.138 is not.
+- Level 2 still holds (acceleration, then Newton's second law); the context stays plausible.
+- No captures opened.

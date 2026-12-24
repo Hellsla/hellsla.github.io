@@ -33,8 +33,8 @@ def system():
     f.tex(180, 190, "T", "start")
     # pressure: the gas pushes up on the piston
     for x in (262, 302):
-        f.arrow(x, 176, x, 158, INK, 2.5, 11)
-    f.tex(244, 169, "p", "end")
+        f.arrow(x, 169, x, 151, INK, 2.5, 11)
+    f.tex(244, 173, "p", "end")
     # volume bracket
     f.line(104, 150, 142, 150, MUTED, 1.5, "5 4")
     f.line(104, 290, 142, 290, MUTED, 1.5, "5 4")

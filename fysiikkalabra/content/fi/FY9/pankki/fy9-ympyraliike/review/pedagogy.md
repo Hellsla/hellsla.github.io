@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: aab0ba930f1bcf13
+CONTENT-HASH: e2cca324c1d7d9d7
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta review of the 23.12.2026 bank text and figure changes (fi, en, fi-easy); the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,4 +10,5 @@ None.
 None.
 
 ## Checked
-- p-21 (three languages): tolerance back to 0,02 and the reasonableness line now says 12,5°, consistent with the shown answer; question unchanged.
+- p-11: the task figure now marks only r = 4 m, so the r = 8 m value and the doubling rule are not handed to the student; the graph and its description give the same data.
+- Solution sentence "agrees with the curve at r = 8 m" is honest in all three languages.

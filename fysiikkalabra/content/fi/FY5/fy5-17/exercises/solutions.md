@@ -73,10 +73,13 @@
 **Annettu:** suurin kuvaussyvyys $d = 20\,\text{cm}$, äänen nopeus $v = 1540\,\text{m/s}$
 **Kysytty:** pulssien suurin lähetystaajuus $n$ kilohertseinä
 **Periaate:** Uutta pulssia ei lähetetä, ennen kuin syvimmän kohdan kaiku on palannut. Ensin lasketaan, kuinka kauan kaiku kulkee $20\,\text{cm}$:n syvyyteen ja takaisin; yhden sekunnin aikana mahtuu enintään sekunti jaettuna tällä ajalla pulssia.
+
+<svg data-fig="fy5-17/pulssit"></svg>
+
 **Kaava:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= 2d \\ t &= \dfrac{s}{v} = \dfrac{2d}{v} \\ n &= \dfrac{1}{t} = \dfrac{v}{2d} \end{aligned}$$
 **Muunnokset:** $d = 20\,\text{cm} = 0{,}20\,\text{m}$; lopuksi $1\,\text{kHz} = 1000\,\text{s}^{-1}$.
 **Sijoitus:** $t = \dfrac{2 \cdot 0{,}20\,\text{m}}{1540\,\text{m/s}} = 2{,}597 \cdot 10^{-4}\,\text{s}$ ja $n = \dfrac{1}{2{,}597 \cdot 10^{-4}\,\text{s}} = 3850\,\text{s}^{-1} = 3{,}85\,\text{kHz}$
-**Vastaus:** $3{,}9\,\text{kHz}$ eli noin $3900$ pulssia sekunnissa, kaksi merkitsevää numeroa kuten syvyydessä $20\,\text{cm}$.
+**Vastaus:** $3{,}8\,\text{kHz}$ eli noin $3800$ pulssia sekunnissa, pyöristetty alaspäin, koska kyseessä on yläraja (tarkempi arvo $3{,}85\,\text{kHz}$).
 **Järkevyys:** Kaiku kulkee $40\,\text{cm}$:n edestakaisen matkan noin neljänneksessä millisekuntia, joten sekuntiin mahtuu muutama tuhat pulssia. Jos kuvattaisiin vain $5\,\text{cm}$:n syvyyteen, pulsseja mahtuisi nelinkertainen määrä.
 
 ## fy5-17-L2-04
@@ -122,13 +125,13 @@ Suhde on $\tfrac{d_\text{B}}{d_\text{A}} = \tfrac{24{,}0\,\text{s}}{8{,}0\,\text
 
 ## fy5-17-L3-02
 **Annettu:** rasvan paksuus $d_\text{ras} = 4{,}0\,\text{cm}$, $v_\text{ras} = 1450\,\text{m/s}$, lihaksen $v_\text{lih} = 1580\,\text{m/s}$, kaiun kulkuaika $t = 80{,}0\,\mu\text{s}$ lihaskerroksen alapinnalta
-**Kysytty:** rajapinnan todellinen syvyys $d$ ihon pinnasta senttimetreinä
+**Kysytty:** lihaskerroksen paksuus $d_\text{lih}$ senttimetreinä
 **Periaate:** Pulssi kulkee ensin rasvan läpi edestakaisin ja käyttää siihen osan kulkuajasta. Loppuaika kuluu lihaksessa edestakaisin. Kummassakin kerroksessa nopeus on vakio, joten kerroksen paksuus on nopeus kertaa kerroksessa kulunut aika jaettuna kahdella.
-**Kaava:** $$\begin{aligned} v &= \dfrac{s}{t} \\ t_\text{ras} &= \dfrac{2 d_\text{ras}}{v_\text{ras}} \\ d_\text{lih} &= \dfrac{v_\text{lih}\,(t - t_\text{ras})}{2} \\ d &= d_\text{ras} + d_\text{lih} \\ &= d_\text{ras} + \dfrac{v_\text{lih}}{2}\left(t - \dfrac{2 d_\text{ras}}{v_\text{ras}}\right) \end{aligned}$$
+**Kaava:** $$\begin{aligned} v &= \dfrac{s}{t} \\ t_\text{ras} &= \dfrac{2 d_\text{ras}}{v_\text{ras}} \\ d_\text{lih} &= \dfrac{v_\text{lih}\,(t - t_\text{ras})}{2} \\ &= \dfrac{v_\text{lih}}{2}\left(t - \dfrac{2 d_\text{ras}}{v_\text{ras}}\right) \end{aligned}$$
 **Muunnokset:** $d_\text{ras} = 4{,}0\,\text{cm} = 0{,}040\,\text{m}$, $t = 80{,}0 \cdot 10^{-6}\,\text{s}$; lopuksi $1\,\text{m} = 100\,\text{cm}$.
-**Sijoitus:** $t_\text{ras} = \dfrac{2 \cdot 0{,}040\,\text{m}}{1450\,\text{m/s}} = 55{,}17 \cdot 10^{-6}\,\text{s}$, $d_\text{lih} = \dfrac{1580\,\text{m/s} \cdot 24{,}83 \cdot 10^{-6}\,\text{s}}{2} = 0{,}019\,62\,\text{m}$ ja $d = 0{,}040\,\text{m} + 0{,}019\,62\,\text{m} = 0{,}059\,62\,\text{m} = 5{,}96\,\text{cm}$
-**Vastaus:** $5{,}96\,\text{cm}$ (rasvan paksuus $4{,}0\,\text{cm}$ rajoittaisi kahteen merkitsevään numeroon, $6{,}0\,\text{cm}$; kolme numeroa näytetään, jotta ero yhden nopeuden tulokseen erottuu).
-**Järkevyys:** Laite, joka olettaa nopeudeksi $1540\,\text{m/s}$, näyttäisi syvyydeksi $$\begin{aligned} &1540\,\text{m/s} \cdot 80{,}0\,\mu\text{s} : 2 \\ &= 6{,}16\,\text{cm} \end{aligned}$$, eli $2\,\text{mm}$ liikaa. Jos koko matka olisi lihasta, tulos olisi $$\begin{aligned} &1580\,\text{m/s} \cdot 80{,}0\,\mu\text{s} : 2 \\ &= 6{,}32\,\text{cm} \end{aligned}$$. Todellinen syvyys on näiden alapuolella, koska rasvassa ääni etenee hitaammin. Ero on silti vain muutaman prosentin, joten yksi oletusnopeus riittää useimpiin mittauksiin.
+**Sijoitus:** $t_\text{ras} = \dfrac{2 \cdot 0{,}040\,\text{m}}{1450\,\text{m/s}} = 55{,}17 \cdot 10^{-6}\,\text{s}$, $d_\text{lih} = \dfrac{1580\,\text{m/s} \cdot 24{,}83 \cdot 10^{-6}\,\text{s}}{2} = 0{,}019\,62\,\text{m} = 1{,}96\,\text{cm}$
+**Vastaus:** $1{,}96\,\text{cm}$ (rasvan paksuus $4{,}0\,\text{cm}$ rajoittaisi kahteen merkitsevään numeroon, $2{,}0\,\text{cm}$; kolme numeroa näytetään, jotta ero yhden nopeuden tulokseen erottuu).
+**Järkevyys:** Rajapinta on siis syvyydellä $d = d_\text{ras} + d_\text{lih} = 4{,}0\,\text{cm} + 1{,}96\,\text{cm} = 5{,}96\,\text{cm}$. Laite, joka olettaa nopeudeksi $1540\,\text{m/s}$, näyttäisi syvyydeksi $$\begin{aligned} &1540\,\text{m/s} \cdot 80{,}0\,\mu\text{s} : 2 \\ &= 6{,}16\,\text{cm} \end{aligned}$$, eli $2\,\text{mm}$ liikaa. Jos koko matka olisi lihasta, tulos olisi $$\begin{aligned} &1580\,\text{m/s} \cdot 80{,}0\,\mu\text{s} : 2 \\ &= 6{,}32\,\text{cm} \end{aligned}$$. Todellinen syvyys on näiden alapuolella, koska rasvassa ääni etenee hitaammin. Ero on silti vain muutaman prosentin, joten yksi oletusnopeus riittää useimpiin mittauksiin.
 
 ## fy5-17-L3-03
 **Annettu:** syvyydet $h_1 = 4000\,\text{m}$ ja $h_2 = 10\,\text{m}$, aallonpituus $\lambda_1 = 200\,\text{km}$; jaksonaika $T$ sama
@@ -223,15 +226,15 @@ $$. Tarkistus: P-aallon kulkuaika on $134{,}4\,\text{km} : 6{,}0\,\text{km/s} = 
 **Järkevyys:** Kaiun kulkema matka on $$1402{,}4\,\text{m/s} \cdot 0{,}020\,\text{s} = 28\,\text{m}$$, josta puolet on $14\,\text{m}$. Kudoksen arvolla $1540\,\text{m/s}$ tulos olisi $15{,}4\,\text{m}$, noin $10\,\%$ liikaa, joten väliaineen arvon käyttö on tärkeää.
 
 ## fy5-17-L2-09
-**Annettu:** kuvasta kaiun C hetki, äänen nopeus kudoksessa $v = 1540\,\text{m/s}$
-**Kysytty:** luun pinnan syvyys $d$ ihon pinnasta senttimetreinä
-**Periaate:** Pulssi kulkee ihon pinnalla olevasta anturista rajapintaan ja takaisin, joten kaiun aikana kuljettu matka on kaksinkertainen syvyyteen nähden.
-**Kuvaajan lukeminen:** Kaiku C on korkea piikki aika-akselilla kohdassa $t = 90\,\mu\text{s}$; se luetaan piikin kohdalta apuviivoja vasten.
-**Kaava:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= vt \\ s &= 2d \\ d &= \dfrac{s}{2} \\ &= \dfrac{vt}{2} \end{aligned}$$
-**Muunnokset:** $90\,\mu\text{s} = 90 \cdot 10^{-6}\,\text{s}$; lopuksi $1\,\text{m} = 100\,\text{cm}$.
-**Sijoitus:** $d = \dfrac{1540\,\text{m/s} \cdot 90 \cdot 10^{-6}\,\text{s}}{2} = 0{,}0693\,\text{m} = 6{,}93\,\text{cm}$
-**Vastaus:** $6{,}93\,\text{cm}$, kolme merkitsevää numeroa kuten nopeudessa $1540\,\text{m/s}$.
-**Järkevyys:** Kaiun kulkema matka on $$\begin{aligned} &1540\,\text{m/s} \cdot 90 \cdot 10^{-6}\,\text{s} \\ &= 13{,}9\,\text{cm} \end{aligned}$$, josta puolet on $6{,}9\,\text{cm}$. Reisiluun pinta noin seitsemän senttimetrin syvyydessä on järkevä, ja se on syvemmällä kuin kaikuja A ja B vastaavat rajapinnat.
+**Annettu:** kuvasta kaikujen A ja C hetket, äänen nopeus kudoksessa $v = 1540\,\text{m/s}$
+**Kysytty:** rajapintojen A ja C välimatka $d$ syvyyssuunnassa senttimetreinä
+**Periaate:** Pulssi kulkee anturista rajapintaan ja takaisin. Kaikujen C ja A aikaerossa ääni kulkee siksi rajapintojen välin kahteen kertaan.
+**Kuvaajan lukeminen:** Kaiku A on aika-akselilla kohdassa $t_\text{A} = 20\,\mu\text{s}$ ja kaiku C kohdassa $t_\text{C} = 90\,\mu\text{s}$; hetket luetaan piikkien kohdalta apuviivoja vasten.
+**Kaava:** $$\begin{aligned} v &= \dfrac{s}{\Delta t} \\ s &= v\Delta t \\ s &= 2d \\ d &= \dfrac{s}{2} \\ &= \dfrac{v\Delta t}{2} \end{aligned}$$
+**Muunnokset:** $\Delta t = 90\,\mu\text{s} - 20\,\mu\text{s} = 70\,\mu\text{s} = 70 \cdot 10^{-6}\,\text{s}$; lopuksi $1\,\text{m} = 100\,\text{cm}$.
+**Sijoitus:** $d = \dfrac{1540\,\text{m/s} \cdot 70 \cdot 10^{-6}\,\text{s}}{2} = 0{,}0539\,\text{m} = 5{,}39\,\text{cm}$
+**Vastaus:** $5{,}4\,\text{cm}$, kaksi merkitsevää numeroa, koska kaikujen hetket luetaan kuvaajasta noin $1\,\mu\text{s}$:n tarkkuudella.
+**Järkevyys:** Kuvasta saadut syvyydet ovat rajapinnalle A noin $1{,}5\,\text{cm}$ ja rajapinnalle C noin $6{,}9\,\text{cm}$, ja niiden erotus on noin $5{,}4\,\text{cm}$. Se on reiden kudoksille järkevä väli.
 
 ## fy5-17-L2-10
 **Annettu:** aineistosta valitun järistyksen aika, paikka, syvyys ja magnitudi (kohta a); $v_\text{P} = 6{,}0\,\text{km/s}$, $v_\text{S} = 3{,}5\,\text{km/s}$ ja matka $d = 100\,\text{km}$ (kohta c)

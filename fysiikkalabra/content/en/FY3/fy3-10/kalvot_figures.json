@@ -1,0 +1,19 @@
+{
+ "Heliumpallo nousee ylös, samankokoinen ilmapallo lepää lattialla.": "A helium balloon rises, and an air balloon of the same size rests on the floor.",
+ "Kaksi yhtä suurta palloa, toisessa heliumia ja toisessa ilmaa. Tilavuus, paine ja lämpötila ovat samat.": "Two balloons of equal size, one with helium and the other with air. The volume, pressure and temperature are the same.",
+ " ja ": " and ",
+ "Heliumpallossa on 0,21 mol kaasua ja massa 0,83 g, ilmapallossa 0,21 mol ja massa 6,0 g.": "The helium balloon has 0.21 mol of gas and a mass of 0.83 g, the air balloon 0.21 mol and a mass of 6.0 g.",
+ "Kolme yhtä suurta astiaa, kussakin 1,00 mol kaasua. Massa on heliumilla 4,00 g, ilmalla 29,0 g ja hiilidioksidilla 44,0 g.": "Three containers of equal size, each with 1.00 mol of gas. The mass is 4.00 g for helium, 29.0 g for air and 44.0 g for carbon dioxide.",
+ "kussakin ": "each ",
+ "Neljä sylinteriä: lähtötilassa paine p. Paine on 2p, kun hiukkasia on kaksinkertainen määrä, kun kelvinlämpötila on kaksinkertainen tai kun tilavuus puolittuu.": "Four cylinders: initially the pressure is p. The pressure is 2p when there are twice as many particles, when the kelvin temperature is doubled or when the volume is halved.",
+ "5,00 litran lasipallo vaa'alla. Pallossa on kaasua 101 kilopascalin paineessa ja 20 asteen lämpötilassa.": "A 5.00 litre glass flask on scales. The flask holds gas at a pressure of 101 kilopascals and a temperature of 20 degrees.",
+ "Sama 5,00 litran lasipallo: paine 101 000 pascalia, tilavuus 0,00500 kuutiometriä, lämpötila 293,15 kelviniä.": "The same 5.00 litre glass flask: pressure 101,000 pascals, volume 0.00500 cubic metres, temperature 293.15 kelvins.",
+ "Hiukkasia suljetussa astiassa, suurennettuina. Hiukkaset liikkuvat ja törmäävät seinämiin.": "Particles in a closed container, enlarged. The particles move and collide with the walls.",
+ "törmäykset": "collisions",
+ "paine": "pressure",
+ "Männällä suljettu kaasusylinteri: hiukkasmäärä N, kelvinlämpötila T, tilavuus V ja paine p.": "A gas cylinder closed by a piston: number of particles N, kelvin temperature T, volume V and pressure p.",
+ "paine ": "pressure ",
+ "Sama kaasumäärä ennen ja jälkeen: kelvinlämpötila ja tilavuus kaksinkertaistuvat. Painetta kysytään.": "The same amount of gas before and after: the kelvin temperature and the volume are doubled. The pressure is asked.",
+ "Heliumilla täytetty juhlapallo: tilavuus 5,0 litraa, paine 101 kilopascalia ja lämpötila 20 celsiusastetta.": "A party balloon filled with helium: volume 5.0 litres, pressure 101 kilopascals and temperature 20 degrees Celsius.",
+ "Lämpömittari, jossa on rinnakkain celsius- ja kelvinasteikko: 0 astetta on 273,15 kelviniä ja 20 astetta 293,15 kelviniä.": "A thermometer with the Celsius and Kelvin scales side by side: 0 degrees is 273.15 kelvins and 20 degrees 293.15 kelvins."
+}

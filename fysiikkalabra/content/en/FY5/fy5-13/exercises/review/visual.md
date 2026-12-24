@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 227a47f287a871f2
-none
+CONTENT-HASH: c844f653bf8cb44b
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Formula block of the standing-wave rope task (L2): the row L = n·λ/2 sits tight against the next row; legible. Shared component spacing.
+
 
 ## Checked
-- Delta (solutions.md only). Opened open-exercises-L2-5 and L3-4: Formula blocks aligned, no clipping/overflow, Substitution and Answer blocks unchanged, units thin-spaced.
-- Did not open every capture: layout and a11y checks cover the rest.
+- Delta: read all changed wrong-answer feedback strings in the diff (the only change); wording clear, no plain symbols or units.
+- Opened all open-exercises-1280 captures of level 1 (parts 1 to 8, as one montage): cards, aligned steps, boxed answers intact, nothing clipped.
+- Not opened: L2/L3 captures. The new feedback shows only after a matching wrong value, so no capture shows it; judged from source.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

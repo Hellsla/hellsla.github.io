@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "The buoyant force is included in the free-body diagram and the equation of motion: the simulation shows that the buoyant force is the weight of the displaced liquid and depends on the displaced volume, not on the substance of the body, that for a floating body $F_\\text{buoyancy} = G$ and the volume under water is given by the ratio of the densities, and that completely under water the buoyant force does not depend on the depth.",
+  "contribution": "The buoyant force is included in the free-body diagram and the equation of motion: the simulation shows that the buoyant force is the weight of the displaced liquid and depends on the displaced volume, not on the substance of the body, that for a floating body $F_\\text{buoyancy} = G$ and the fraction of the volume under water is given by the ratio of the densities, and that completely under water the buoyant force does not depend on the depth.",
   "learn": [
     "explain why a body sinks, rises or floats by comparing the buoyant force and the weight.",
     "draw the free-body diagram of a body in a liquid when the buoyant force is one of the forces.",
@@ -96,7 +96,7 @@
         },
         {
           "text": "The whole cube, because the cube is made of wood, which absorbs water.",
-          "feedback": "In the model the cube does not soak full of water. If the whole cube were under water, the buoyant force would be $9.81\\,\\text{N}$, which is greater than the weight $4.41\\,\\text{N}$, and the cube would rise to the surface. It settles to float only when the buoyant force has decreased to the magnitude of the weight."
+          "feedback": "In the model the cube does not absorb water. If the whole cube were under water, the buoyant force would be $9.81\\,\\text{N}$, which is greater than the weight $4.41\\,\\text{N}$, and the cube would rise to the surface. It settles to float only when the buoyant force has decreased to the magnitude of the weight."
         }
       ]
     },
@@ -290,7 +290,7 @@
         "prompt": "Compare the buoyant force and the weight of the cubes that have settled to float, and the fraction under water, with the density. What do you notice?",
         "choices": [
           {
-            "text": "For a floating cube the buoyant force equals the weight, and the volume under water is given by the ratio of the densities.",
+            "text": "For a floating cube the buoyant force equals the weight, and the fraction of the volume under water is given by the ratio of the densities.",
             "correct": true,
             "feedback": "Correct. For pine the buoyant force and the weight are both $4.41\\,\\text{N}$ and the fraction is $45.0\\,\\%$, since $\\dfrac{450}{1000} = 0.45$. For ice the fraction is $91.7\\,\\%$. Aluminium does not float: its buoyant force $9.81\\,\\text{N}$ remains below the weight $26.5\\,\\text{N}$, and it lies completely under water on the bottom."
           },
@@ -526,8 +526,8 @@
       "title": "Apply to a new situation",
       "fbd": "equations",
       "optional": true,
-      "prompt": "An inflatable rubber boat has a mass of $12.0\\,\\text{kg}$ and a whole volume of $0.300\\,\\text{m}^3$. The boat is in fresh water, and it can float at most so that the whole boat is under water. How large can the mass of the additional load be when the boat stays floating at rest? Answer in kilograms.",
-      "answer": 288.0,
+      "prompt": "An inflatable rubber boat has a mass of $18.0\\,\\text{kg}$ and a whole volume of $0.300\\,\\text{m}^3$. The boat is in fresh water, and it can float at most so that the whole boat is under water. How large can the mass of the additional load be when the boat stays floating at rest? Answer in kilograms.",
+      "answer": 282.0,
       "unit": "kg",
       "tolerance": 0.02,
       "hints": [
@@ -538,14 +538,14 @@
       "mistakes": [
         {
           "value": 300,
-          "feedback": "This is the whole mass of the displaced water. It includes the mass of the boat itself, $12.0\\,\\text{kg}$, so less is left for the load: $m_\\text{load} = \\rho V - m_\\text{boat}$."
+          "feedback": "This is the whole mass of the displaced water. It includes the mass of the boat itself, $18.0\\,\\text{kg}$, so less is left for the load: $m_\\text{load} = \\rho V - m_\\text{boat}$."
         },
         {
-          "value": 12,
+          "value": 18,
           "feedback": "This is the mass of the boat itself. The question is about the additional load that the boat can carry in addition to its own mass: the buoyant force corresponds to the whole, $\\rho V$."
         }
       ],
-      "solution": "**Given:** boat $m_\\text{boat} = 12.0\\,\\text{kg}$, volume $V = 0.300\\,\\text{m}^3$, from the table the density of water $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the greatest mass of the additional load $m_\\text{load}$ in $\\text{kg}$\n\n**Principle:** We choose the boat with its load as the body. The Earth (weight) and the water (buoyant force) act on it. When the boat floats at rest, the net force is zero, so the buoyant force equals the weight. The buoyant force is greatest when the boat is completely under water, because it cannot displace more water than its whole volume.\n\n**Free-body diagram:** The boat with its load as a rectangle, positive direction up. The weight $\\overline{G}$ from the centre down and the buoyant force $\\overline{F}_\\text{buoyancy}$ from the bottom surface up, equally long.\n```voimakuvio\nG 2943\nF_noste 2943 ylös työntö @ala\na 0\n```\n\n**Formula:** $F_\\text{buoyancy} - G = 0$ and $G = (m_\\text{boat} + m_\\text{load})g$. The greatest buoyant force is $F_\\text{buoyancy} = \\rho V g$, so $\\rho V g = (m_\\text{boat} + m_\\text{load})g$ and $m_\\text{load} = \\rho V - m_\\text{boat}$\n\n**Conversions:** All the quantities are in SI units, so no conversions are needed. The acceleration of free fall $g$ cancels.\n\n**Substitution:** $\\rho V = 1000\\,\\text{kg/m}^3 \\cdot 0.300\\,\\text{m}^3 = 300\\,\\text{kg}$ and $m_\\text{load} = 300\\,\\text{kg} - 12.0\\,\\text{kg} = 288\\,\\text{kg}$\n\n**Answer:** $288\\,\\text{kg}$, three significant figures like the mass of the boat $12.0\\,\\text{kg}$ and the volume $0.300\\,\\text{m}^3$.\n\n**Reasonableness:** A third of a cubic metre of water weighs about $300\\,\\text{kg}$, so the boat can carry a load of almost that much. The mass of the boat itself, $12.0\\,\\text{kg}$, is small compared with it, so the result is only a little below $300\\,\\text{kg}$."
+      "solution": "**Given:** boat $m_\\text{boat} = 18.0\\,\\text{kg}$, volume $V = 0.300\\,\\text{m}^3$, from the table the density of water $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the greatest mass of the additional load $m_\\text{load}$ in $\\text{kg}$\n\n**Principle:** We choose the boat with its load as the body. The Earth (weight) and the water (buoyant force) act on it. When the boat floats at rest, the net force is zero, so the buoyant force equals the weight. The buoyant force is greatest when the boat is completely under water, because it cannot displace more water than its whole volume.\n\n**Free-body diagram:** The boat with its load as a rectangle, positive direction up. The weight $\\overline{G}$ from the centre down and the buoyant force $\\overline{F}_\\text{buoyancy}$ from the bottom surface up, equally long.\n```voimakuvio\nG 2943\nF_noste 2943 ylös työntö @ala\na 0\n```\n\n**Formula:** $F_\\text{buoyancy} - G = 0$ and $G = (m_\\text{boat} + m_\\text{load})g$. The greatest buoyant force is $F_\\text{buoyancy} = \\rho V g$, so $\\rho V g = (m_\\text{boat} + m_\\text{load})g$ and $m_\\text{load} = \\rho V - m_\\text{boat}$\n\n**Conversions:** All the quantities are in SI units, so no conversions are needed. The acceleration of free fall $g$ cancels.\n\n**Substitution:** $\\rho V = 1000\\,\\text{kg/m}^3 \\cdot 0.300\\,\\text{m}^3 = 300\\,\\text{kg}$ and $m_\\text{load} = 300\\,\\text{kg} - 18.0\\,\\text{kg} = 282\\,\\text{kg}$\n\n**Answer:** $282\\,\\text{kg}$, three significant figures like the mass of the boat $18.0\\,\\text{kg}$ and the volume $0.300\\,\\text{m}^3$.\n\n**Reasonableness:** $0.300\\,\\text{m}^3$ of water has a mass of $300\\,\\text{kg}$, so the boat can carry a load of almost that much. The mass of the boat itself, $18.0\\,\\text{kg}$, is small compared with it, so the result is only a little below $300\\,\\text{kg}$."
     },
     {
       "id": "tehtavat",
@@ -591,9 +591,9 @@
       "type": "numeric",
       "title": "2. Calculation",
       "fbd": "equations",
-      "prompt": "The mass of a wooden cube is $0.320\\,\\text{kg}$ and its volume $0.500\\,\\text{dm}^3$. The cube floats at rest in water. How large a volume of the cube is under water? Answer in cubic decimetres.",
-      "answer": 0.32,
-      "unit": "dm³",
+      "prompt": "The mass of a wooden cube is $0.320\\,\\text{kg}$ and its volume $0.500\\,\\text{dm}^3$. The cube floats at rest in water. How large a volume of the cube is under water? Answer in cubic centimetres.",
+      "answer": 320.0,
+      "unit": "cm³",
       "tolerance": 0.02,
       "hints": [
         "The cube is at rest. What is the net force then, and how do the buoyant force and the weight compare?",
@@ -602,15 +602,19 @@
       ],
       "mistakes": [
         {
-          "value": 0.5,
+          "value": 500,
           "feedback": "This is the whole volume of the cube. The cube floats, so only a part of it is under water: the displaced volume is smaller than the volume of the cube."
         },
         {
-          "value": 0.18,
+          "value": 180,
           "feedback": "This is the part above the surface of the water, $V - V_\\text{disp}$. The question is about the part under water."
+        },
+        {
+          "value": 0.32,
+          "feedback": "The value $0.320$ is the volume in cubic decimetres. Convert it into cubic centimetres: $1\\,\\text{dm}^3 = 1000\\,\\text{cm}^3$."
         }
       ],
-      "solution": "**Given:** $m = 0.320\\,\\text{kg}$, $V = 0.500\\,\\text{dm}^3$, from the table the density of water $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the displaced volume $V_\\text{disp}$ in $\\text{dm}^3$\n\n**Principle:** We choose the cube as the body. The Earth (weight) and the water (buoyant force) act on it. The cube floats at rest, so the net force is zero and the buoyant force equals the weight. By Archimedes' principle the buoyant force is the weight of the displaced water.\n\n**Free-body diagram:** The cube as a rectangle, positive direction up. The weight $\\overline{G}$ from the centre down and the buoyant force $\\overline{F}_\\text{buoyancy}$ from the bottom surface up, equally long.\n```voimakuvio\nG 3,139\nF_noste 3,139 ylös työntö @ala\na 0\n```\n\n**Formula:** $F_\\text{buoyancy} - G = 0$, $\\rho V_\\text{disp} g = mg$ and $V_\\text{disp} = \\dfrac{m}{\\rho}$\n\n**Conversions:** $V_\\text{disp}$ is calculated in cubic metres and finally converted into cubic decimetres: $1\\,\\text{m}^3 = 1000\\,\\text{dm}^3$.\n\n**Substitution:** $V_\\text{disp} = \\dfrac{0.320\\,\\text{kg}}{1000\\,\\text{kg/m}^3} = 3.20 \\cdot 10^{-4}\\,\\text{m}^3 = 3.20 \\cdot 10^{-4} \\cdot 1000\\,\\text{dm}^3 = 0.320\\,\\text{dm}^3$\n\n**Answer:** $0.320\\,\\text{dm}^3$, three significant figures like the mass $0.320\\,\\text{kg}$.\n\n**Reasonableness:** The density of the cube is $\\dfrac{0.320\\,\\text{kg}}{0.500\\,\\text{dm}^3} = 0.640\\,\\text{kg/dm}^3$, so $64.0\\,\\%$ of the cube is under water, and $64.0\\,\\%$ of $0.500\\,\\text{dm}^3$ is $0.320\\,\\text{dm}^3$. The result is smaller than the whole volume, as it should be for a floating body."
+      "solution": "**Given:** $m = 0.320\\,\\text{kg}$, $V = 0.500\\,\\text{dm}^3$, from the table the density of water $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the displaced volume $V_\\text{disp}$ in $\\text{cm}^3$\n\n**Principle:** We choose the cube as the body. The Earth (weight) and the water (buoyant force) act on it. The cube floats at rest, so the net force is zero and the buoyant force equals the weight. By Archimedes' principle the buoyant force is the weight of the displaced water.\n\n**Free-body diagram:** The cube as a rectangle, positive direction up. The weight $\\overline{G}$ from the centre down and the buoyant force $\\overline{F}_\\text{buoyancy}$ from the bottom surface up, equally long.\n```voimakuvio\nG 3,139\nF_noste 3,139 ylös työntö @ala\na 0\n```\n\n**Formula:** $F_\\text{buoyancy} - G = 0$, $\\rho V_\\text{disp} g = mg$ and $V_\\text{disp} = \\dfrac{m}{\\rho}$\n\n**Conversions:** $V_\\text{disp}$ is calculated in cubic metres and finally converted into cubic centimetres: $1\\,\\text{m}^3 = 10^{6}\\,\\text{cm}^3$.\n\n**Substitution:** $V_\\text{disp} = \\dfrac{0.320\\,\\text{kg}}{1000\\,\\text{kg/m}^3} = 3.20 \\cdot 10^{-4}\\,\\text{m}^3 = 3.20 \\cdot 10^{-4} \\cdot 10^{6}\\,\\text{cm}^3 = 320\\,\\text{cm}^3$\n\n**Answer:** $320\\,\\text{cm}^3$, three significant figures like the mass $0.320\\,\\text{kg}$.\n\n**Reasonableness:** The density of the cube is $\\dfrac{0.320\\,\\text{kg}}{0.500\\,\\text{dm}^3} = 0.640\\,\\text{kg/dm}^3$, so $64.0\\,\\%$ of the cube is under water, and $64.0\\,\\%$ of $0.500\\,\\text{dm}^3$ is $0.320\\,\\text{dm}^3 = 320\\,\\text{cm}^3$. The result is smaller than the whole volume, as it should be for a floating body."
     },
     {
       "id": "check-3",

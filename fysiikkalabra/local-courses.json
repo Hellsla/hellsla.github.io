@@ -68,13 +68,13 @@
     "description": "Englanninkielinen monitieteinen opintojakso, jossa yhdistyvät fysiikka, englanti ja ranska (CLIL). Kurssi etenee modernin fysiikan synnystä ytimen energiaan, tähtien fuusioon, plasmaan, kylmän sodan fuusiokilpailuun ja kansainväliseen ITER-hankkeeseen. Koko kurssi vastaa yhteen kysymykseen: jos fuusio on ymmärretty lähes sata vuotta, miksi fuusiosähkön tuottaminen on yhä niin vaikeaa?",
     "goals": [
       "selittämään, miksi klassinen fysiikka ei riittänyt ja miten kvanttifysiikka syntyi",
-      "laskemaan ydinreaktioiden energioita massavajeen ja sidosenergian avulla",
+      "selittämään, miten ydinreaktiossa vapautuva energia liittyy massavajeeseen, ja laskemaan, miten energia jakautuu reaktiotuotteille",
       "selittämään, miksi fuusio vaatii äärimmäisiä lämpötiloja ja miten plasmaa hallitaan magneettikentillä",
       "arvioimaan, miten politiikka, yhteistyö ja tekniikka ovat ohjanneet fuusiotutkimusta",
       "erottamaan todennetut tutkimustulokset ennusteista ja kaupallisista lupauksista",
       "keskustelemaan ja kirjoittamaan tieteestä englanniksi ja selviytymään arkitilanteista ranskaksi"
     ],
-    "overview": "Opintojaksossa on noin 16 opetuskertaa: 8 fysiikan, 5 ranskan ja 3 projektikertaa. Fotoni-laboratoriovierailu on näiden kertojen lisäksi. ★ merkitsee valinnaista lisämateriaalia, jota ei tarvita opintojakson suorittamiseen.",
+    "overview": "Opintojaksossa on noin 16 opetuskertaa: 8 fysiikan, 5 ranskan ja 3 projektikertaa. Opettaja kertoo, mitkä osat fysiikan sivuista tehdään tunnilla, ja antaa projektin ohjeet. Fotoni-laboratoriovierailu on näiden kertojen lisäksi. ★ merkitsee valinnaista lisämateriaalia, jota ei tarvita opintojakson suorittamiseen.",
     "road": {
       "title": "Your Road to Fusion",
       "question": "If scientists have understood nuclear fusion for almost a century, why is producing electricity from fusion still so difficult?",
@@ -477,7 +477,7 @@
     "description": "Opintojaksolla kerrataan moduulien FY1–FY8 keskeiset ilmiöt, lait ja taidot ja harjoitellaan ylioppilaskokeen tehtävätyyppejä. Jokainen kertaustunti alkaa lähtötasotestillä ja päättyy alkuperäisiin, ylioppilaskokeen tyylisiin tehtäviin, joissa on mallivastaus ja pisteytysohje itsearviointia varten. Jokainen tehtävä kertoo, minkä luvun taitoja se käyttää, joten heikon kohdan voi kerrata suoraan alkuperäisestä luvusta.",
     "goals": [
       "tunnistamaan tehtävän ilmiöt ja valitsemaan niihin sopivan fysikaalisen mallin",
-      "kirjoittamaan täydellisen ratkaisun perusteluineen, yksiköineen ja järkevyystarkasteluineen",
+      "kirjoittamaan täydellisen ratkaisun perusteluineen, yksikköineen ja järkevyystarkasteluineen",
       "laatimaan ja tulkitsemaan kuvaajia mittausaineistosta",
       "suunnittelemaan kokeen ja arvioimaan mittausten luotettavuutta",
       "yhdistämään eri moduulien ideoita uudessa tilanteessa",

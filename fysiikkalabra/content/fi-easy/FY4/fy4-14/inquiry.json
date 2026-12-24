@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "Ilmanvastus otetaan mukaan voimakuvioon ja liikeyhtälöön laadullisena voimana, joka vastustaa nopeutta. Simulaation hypyistä nähdään kolme asiaa. Putoavan kappaleen nopeus asettuu rajanopeuteen, kun $F_\\text{v} = G$. Raskaammalla kappaleella on suurempi rajanopeus. Kun varjo aukeaa, kokonaisvoima osoittaa ylös, vaikka liike on alas.",
   "learn": [
-    "selittämään, miksi putoavan kappaleen nopeus asettuu rajanopeuteen ja miten massa ja muoto vaikuttavat siihen.",
+    "selittämään voimien avulla, miten putoavan kappaleen nopeus muuttuu ja miten massa ja muoto vaikuttavat siihen.",
     "piirtämään voimakuvion putoavalle ja nousevalle kappaleelle, kun ilmanvastusta ei jätetä huomiotta.",
     "laskemaan kiihtyvyyden tai ilmanvastuksen liikeyhtälöstä, myös silloin kun kokonaisvoima osoittaa liikettä vastaan."
   ],
@@ -15,8 +15,8 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Laskuvarjohyppääjä astuu ulos lentokoneesta noin neljän kilometrin korkeudessa. Ensimmäisten sekuntien aikana hänen nopeutensa kasvaa nopeasti. Noin kymmenen sekunnin kuluttua rannetietokoneen lukema melkein lakkaa kasvamasta. Se asettuu noin $200\\,\\text{km/h}$:iin, vaikka hyppääjä putoaa vielä kymmeniä sekunteja. Kun varjo aukeaa, nopeus pienenee muutamassa sekunnissa alle $20\\,\\text{km/h}$:iin.",
-      "question": "Miksi nopeus lakkaa kasvamasta, vaikka paino vetää hyppääjää alas koko ajan? Mitä voimille tapahtuu, kun varjo aukeaa?"
+      "text": "Laskuvarjohyppääjä astuu ulos lentokoneesta noin neljän kilometrin korkeudessa. Hän putoaa lähes minuutin, ennen kuin varjo aukeaa.",
+      "question": "Miten hyppääjän nopeus muuttuu putoamisen aikana, ja mitkä voimat sen määräävät?"
     },
     {
       "id": "kertaus",
@@ -25,20 +25,20 @@
       "title": "Kertaa: kokonaisvoima ja hidastuminen",
       "fbd": "identify",
       "optional": true,
-      "prompt": "Varjo on juuri auennut. Hyppääjä liikkuu yhä alaspäin, mutta hänen nopeutensa pienenee. Mihin suuntaan hyppääjään vaikuttava kokonaisvoima osoittaa?",
+      "prompt": "Hissi liikkuu alaspäin, ja sen nopeus pienenee, kun se lähestyy kerrosta. Mihin suuntaan hissiin vaikuttava kokonaisvoima osoittaa?",
       "choices": [
         {
           "text": "Ylöspäin, koska nopeus alaspäin pienenee.",
           "correct": true,
-          "feedback": "Oikein. Luvussa *Newtonin toinen laki* opit, että kokonaisvoima ja kiihtyvyys osoittavat samaan suuntaan. Hyppääjä hidastuu. Siksi kiihtyvyys osoittaa liikettä vastaan eli ylöspäin. Tässä luvussa opit, mikä voima on silloin painoa suurempi."
+          "feedback": "Oikein. Luvussa *Newtonin toinen laki* opit, että kokonaisvoima ja kiihtyvyys osoittavat samaan suuntaan. Hissi hidastuu. Siksi kiihtyvyys osoittaa liikettä vastaan eli ylöspäin. Tässä luvussa sama päättely tehdään laskuvarjohyppääjälle."
         },
         {
-          "text": "Alaspäin, liikkeen suuntaan, koska hyppääjä liikkuu yhä alaspäin.",
+          "text": "Alaspäin, liikkeen suuntaan, koska hissi liikkuu yhä alaspäin.",
           "feedback": "Liike ei aiheuta voimaa. Kokonaisvoima ei aina osoita liikkeen suuntaan. Jos kokonaisvoima osoittaisi alaspäin, nopeus alaspäin kasvaisi. Nopeus pienenee, joten kokonaisvoima osoittaa ylöspäin, liikettä vastaan."
         },
         {
-          "text": "Kokonaisvoima on nolla, koska hyppääjä liikkuu yhä.",
-          "feedback": "Jos kokonaisvoima olisi nolla, hyppääjän nopeus ei muuttuisi. Nopeus pienenee. Siksi kokonaisvoima ei ole nolla. Se osoittaa ylöspäin."
+          "text": "Kokonaisvoima on nolla, koska hissi liikkuu yhä.",
+          "feedback": "Jos kokonaisvoima olisi nolla, hissin nopeus ei muuttuisi. Nopeus pienenee. Siksi kokonaisvoima ei ole nolla. Se osoittaa ylöspäin."
         }
       ]
     },
@@ -425,7 +425,7 @@
       "hints": [
         "Mikä on kokonaisvoima, kun nopeus on vakio? Mitkä voimat vaikuttavat rinteen suunnassa?",
         "Valitse positiiviseksi suunnaksi alamäen suunta. Rinteen suunnassa painon komponentti $mg\\sin\\alpha$ vaikuttaa alamäkeen. Kitka ja ilmanvastus vaikuttavat ylämäkeen: $mg\\sin\\alpha - F_\\mu - F_\\text{v} = 0$.",
-        "$mg\\sin\\alpha = 75{,}0\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2\\cdot\\sin 30{,}0^\\circ \\approx 368\\,\\text{N}$. Vähennä siitä kitkavoima."
+        "$$\\begin{aligned} &mg\\sin\\alpha \\\\ &= 75{,}0\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2\\cdot\\sin 30{,}0^\\circ \\\\ &\\approx 368\\,\\text{N} \\end{aligned}$$. Vähennä siitä kitkavoima."
       ],
       "mistakes": [
         {
@@ -445,7 +445,7 @@
           "feedback": "Tämä on lautailijan paino. Kun kappale putoaa pystysuoraan rajanopeudella, $F_\\text{v} = G$. Rinteessä ilmanvastus kumoaa vain osan painon rinteen suuntaisesta komponentista, koska myös kitka vastustaa liikettä."
         }
       ],
-      "solution": "**Annettu:** $m = 75{,}0\\,\\text{kg}$, rinteen kaltevuuskulma $\\alpha = 30{,}0^\\circ$, kitkavoima $F_\\mu = 64{,}0\\,\\text{N}$, nopeus on vakio; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** ilmanvastus $F_\\text{v}$ yksikössä $\\text{N}$\n\n**Periaate:** Nopeus on vakio, joten Newtonin toisen lain mukaan kokonaisvoima on nolla. Se on nolla sekä rinteen suunnassa että kohtisuorassa rinnettä vastaan. Rinteen suunnassa painon komponentti vie alamäkeen. Kitka ja ilmanvastus vastustavat liikettä. Rajanopeus on se nopeus, jolla nämä kumoavat toisensa.\n\n**Voimakuvio:** Lautailija on suorakulmio rinteen suuntaisesti, ja positiivinen $x$-suunta on alamäkeen. Paino $\\overline{G}$ lähtee keskipisteestä pystysuoraan alas. Lumen tukivoima $\\overline{N}$ lähtee alapinnasta kohtisuoraan rinnettä vastaan. Kitkavoima $\\overline{F}_\\mu$ lähtee alapinnan reunasta ylämäkeen. Ilmanvastus $\\overline{F}_\\text{v}$ osoittaa myös ylämäkeen. Painon komponentit piirretään katkoviivoin.\n```voimakuvio\npinta -30\nG 735,75\nN 637,2\nF_mu 64,0 ylös\nF_v 303,875 150\na 0\nakselit -30\nkomponentit G\n```\n\n**Kaava:** $mg\\sin\\alpha - F_\\mu - F_\\text{v} = 0$, joten $F_\\text{v} = mg\\sin\\alpha - F_\\mu$\n\n**Muunnokset:** Suureet ovat SI-yksiköissä, ja kulma on asteina laskimen asteasetuksella. Muunnoksia ei siis tarvita.\n\n**Sijoitus:** $F_\\text{v} = 75{,}0\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2\\cdot\\sin 30{,}0^\\circ - 64{,}0\\,\\text{N} = 367{,}875\\,\\text{N} - 64{,}0\\,\\text{N} = 303{,}875\\,\\text{N}$\n\n**Vastaus:** $304\\,\\text{N}$ ylämäkeen. Vastauksessa on kolme merkitsevää numeroa, koska massa $75{,}0\\,\\text{kg}$, kulma $30{,}0^\\circ$ ja kitkavoima $64{,}0\\,\\text{N}$ on annettu kolmella numerolla.\n\n**Järkevyys:** Koska $\\sin 30^\\circ = 0{,}5$, painon rinteen suuntainen komponentti on puolet painosta $736\\,\\text{N}$ eli noin $370\\,\\text{N}$. Ilmanvastus kumoaa siitä sen osan, jota kitka ei kumoa. Siksi ilmanvastus jää paljon painoa pienemmäksi. Jos kitkaa ei olisi, ilmanvastus olisi rajanopeudella $368\\,\\text{N}$."
+      "solution": "**Annettu:** $m = 75{,}0\\,\\text{kg}$, rinteen kaltevuuskulma $\\alpha = 30{,}0^\\circ$, kitkavoima $F_\\mu = 64{,}0\\,\\text{N}$, nopeus on vakio; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** ilmanvastus $F_\\text{v}$ yksikössä $\\text{N}$\n\n**Periaate:** Nopeus on vakio, joten Newtonin toisen lain mukaan kokonaisvoima on nolla. Se on nolla sekä rinteen suunnassa että kohtisuorassa rinnettä vastaan. Rinteen suunnassa painon komponentti vie alamäkeen. Kitka ja ilmanvastus vastustavat liikettä. Rajanopeus on se nopeus, jolla nämä kumoavat toisensa.\n\n**Voimakuvio:** Lautailija on suorakulmio rinteen suuntaisesti, ja positiivinen $x$-suunta on alamäkeen. Paino $\\overline{G}$ lähtee keskipisteestä pystysuoraan alas. Lumen tukivoima $\\overline{N}$ lähtee alapinnasta kohtisuoraan rinnettä vastaan. Kitkavoima $\\overline{F}_\\mu$ lähtee alapinnan reunasta ylämäkeen. Ilmanvastus $\\overline{F}_\\text{v}$ osoittaa myös ylämäkeen. Painon komponentit piirretään katkoviivoin.\n```voimakuvio\npinta -30\nG 735,75\nN 637,2\nF_mu 64,0 ylös\nF_v 303,875 150\na 0\nakselit -30\nkomponentit G\n```\n\n**Kaava:** $mg\\sin\\alpha - F_\\mu - F_\\text{v} = 0$, joten $F_\\text{v} = mg\\sin\\alpha - F_\\mu$\n\n**Muunnokset:** Suureet ovat SI-yksiköissä, ja kulma on asteina laskimen asteasetuksella. Muunnoksia ei siis tarvita.\n\n**Sijoitus:** $$\\begin{aligned} &F_\\text{v} \\\\ &= 75{,}0\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2\\cdot\\sin 30{,}0^\\circ \\\\ &- 64{,}0\\,\\text{N} \\\\ &= 367{,}875\\,\\text{N} - 64{,}0\\,\\text{N} \\\\ &= 303{,}875\\,\\text{N} \\end{aligned}$$\n\n**Vastaus:** $304\\,\\text{N}$ ylämäkeen. Vastauksessa on kolme merkitsevää numeroa, koska massa $75{,}0\\,\\text{kg}$, kulma $30{,}0^\\circ$ ja kitkavoima $64{,}0\\,\\text{N}$ on annettu kolmella numerolla.\n\n**Järkevyys:** Koska $\\sin 30^\\circ = 0{,}5$, painon rinteen suuntainen komponentti on puolet painosta $736\\,\\text{N}$ eli noin $370\\,\\text{N}$. Ilmanvastus kumoaa siitä sen osan, jota kitka ei kumoa. Siksi ilmanvastus jää paljon painoa pienemmäksi. Jos kitkaa ei olisi, ilmanvastus olisi rajanopeudella $368\\,\\text{N}$."
     },
     {
       "id": "tehtavat",
@@ -510,7 +510,7 @@
           "feedback": "Massa ei ole voima. Ilmanvastus on yhtä suuri kuin paino $mg$. Kerro siis massa putoamiskiihtyvyydellä."
         }
       ],
-      "solution": "**Annettu:** $m = 64{,}0\\,\\text{kg}$, nopeus on vakio $5{,}5\\,\\text{m/s}$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** ilmanvastus $F_\\text{v}$ yksikössä $\\text{N}$\n\n**Periaate:** Nopeus on vakio, joten kiihtyvyys on nolla. Newtonin toisen lain mukaan kokonaisvoima on silloin nolla. Hyppääjä putoaa uudella, pienellä rajanopeudella, jolla ilmanvastus kumoaa painon.\n\n**Voimakuvio:** Hyppääjä varjoineen on suorakulmio, ja positiivinen suunta on alas. Paino $\\overline{G}$ lähtee keskipisteestä alas. Ilmanvastus $\\overline{F}_\\text{v}$ lähtee yläpinnasta ylös. Nuolet ovat yhtä pitkät. Nopeus alas merkitään erikseen, eikä sitä piirretä voimaksi.\n```voimakuvio\nG 627,84\nF_v 627,84 ylös @ylä\na 0\nv alas\n```\n\n**Kaava:** $mg - F_\\text{v} = 0$, joten $F_\\text{v} = mg$\n\n**Muunnokset:** Massa on kilogrammoina. Nopeutta ei tarvita, joten sitä ei muunneta.\n\n**Sijoitus:** $F_\\text{v} = 64{,}0\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2 = 627{,}84\\,\\text{N}$\n\n**Vastaus:** $628\\,\\text{N}$ ylöspäin. Vastauksessa on kolme merkitsevää numeroa, koska massa $64{,}0\\,\\text{kg}$ on annettu kolmella numerolla.\n\n**Järkevyys:** Ilmanvastus on yhtä suuri kuin putoamisessa rajanopeudella ennen varjon avaamista, noin $630\\,\\text{N}$. Nopeus on kuitenkin kymmenesosa siitä. Varjon suuri pinta-ala tuottaa saman voiman paljon pienemmällä nopeudella. Kilogramman paino on noin $10\\,\\text{N}$, joten $64\\,\\text{kg}$ vastaa noin $640\\,\\text{N}$:a."
+      "solution": "**Annettu:** $m = 64{,}0\\,\\text{kg}$, nopeus on vakio $5{,}5\\,\\text{m/s}$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** ilmanvastus $F_\\text{v}$ yksikössä $\\text{N}$\n\n**Periaate:** Nopeus on vakio, joten kiihtyvyys on nolla. Newtonin toisen lain mukaan kokonaisvoima on silloin nolla. Hyppääjä putoaa uudella, pienellä rajanopeudella, jolla ilmanvastus kumoaa painon.\n\n**Voimakuvio:** Hyppääjä varjoineen on suorakulmio, ja positiivinen suunta on alas. Paino $\\overline{G}$ lähtee keskipisteestä alas. Ilmanvastus $\\overline{F}_\\text{v}$ lähtee yläpinnasta ylös. Nuolet ovat yhtä pitkät. Nopeus alas merkitään erikseen, eikä sitä piirretä voimaksi.\n```voimakuvio\nG 627,84\nF_v 627,84 ylös @ylä\na 0\nv alas\n```\n\n**Kaava:** $mg - F_\\text{v} = 0$, joten $F_\\text{v} = mg$\n\n**Muunnokset:** Massa on kilogrammoina. Nopeutta ei tarvita, joten sitä ei muunneta.\n\n**Sijoitus:** $F_\\text{v} = 64{,}0\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2 = 627{,}84\\,\\text{N}$\n\n**Vastaus:** $628\\,\\text{N}$ ylöspäin. Vastauksessa on kolme merkitsevää numeroa, koska massa $64{,}0\\,\\text{kg}$ on annettu kolmella numerolla.\n\n**Järkevyys:** Ilmanvastus on yhtä suuri kuin putoamisessa rajanopeudella ennen varjon avaamista, noin $630\\,\\text{N}$. Nopeus on kuitenkin vain noin yhdeksäsosa siitä. Varjon suuri pinta-ala tuottaa saman voiman paljon pienemmällä nopeudella. Kilogramman paino on noin $10\\,\\text{N}$, joten $64\\,\\text{kg}$ vastaa noin $640\\,\\text{N}$:a."
     },
     {
       "id": "check-3",

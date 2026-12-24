@@ -1,20 +1,25 @@
 VERDICT: PASS
-CONTENT-HASH: 34221b9358bcd6e0
+CONTENT-HASH: 4038c3c08e9ad9ed
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] solutions.md fy1-k1 i) — the display `$$\begin{aligned}…$$` sits mid-sentence ("so the speed of both is … ."), so the full stop lands on its own line in the built page. Same layout as the Finnish, so it is not an English-only problem. Fix: end the sentence before the display, or move the full stop into the display.
-- [Minor] solutions.md — the source headings `### Yleisiä virheitä` are Finnish. The built English page shows "Common mistakes" (7 matches), so readers never see the Finnish. This is only a source-hygiene note.
-- [Minor] figures (k2, k3, k6, k7) — the English labels are LaTeX (`\text{ball}`, `\text{filter}`, `\text{Elina}`, `\text{Aaro}`) and no longer than the Finnish ones. Nothing clips. The curve-fit line in the k6 graph is dashed and has no legend entry, as in the Finnish version. No change needed.
+- [Minor] tasks.json k7 a criterion 4 — "the line" is unnamed in part a — "when the line of the (N, d) graph does not pass through the origin".
+- [Minor] k7 Common mistakes — the list has nothing on the new part a (air, zero mark); its first item belongs to the replaced design question — add one item on these errors.
+- [Minor] k7 b data table at 360 px — 16 px wider than its list item, reaches the card edge; readable, no page scroll — make it vertical.
+- [Minor] carried, unchanged: k1 d stacked fractions wrap tightly at 360 px (list them one per line); k6 d last substitution line sits left of the aligned rows (start it as "v ≈").
+
+## Known open items (rated Major in the audit; deferred by the coordinator)
+- Self-assessment criteria mix first and third person (k7 a's new criteria are impersonal statements too): queued; may wait because each criterion's scoring content stays clear.
 
 ## Checked
-- Finnish captures only (the tool captures this page in Finnish, so these are the layout reference): contact-1.png, fig-1 to fig-5 at 390 px (k1 walk graph, k2, k3, k6, k7).
-- The English text of the figures, read from the SVG source in en/solutions.md. Labels, axis titles and `aria-label`s are in English. Decimal points are used throughout the maths ($0.5$, $4.5 \cdot 10^{-8}$). The only unit labels are `\text{min}`, `\text{cm}`, `\text{km}`, `\text{mm}` and `\text{s}`.
-- The built page preview/en/FY1-koe.html. `lang="en"`. No decimal comma, no plain-text quantity with a unit, and no leftover Finnish words in the visible text. The headings map to English.
-- tasks.json and solutions.md read in full: `\cdot` for multiplication, a colon for written division, `\Delta`, `\pm` and `\mu\text{m}` all set correctly. No `\times` or ÷.
-- Not opened: English-specific screenshots, which do not exist. Layout was judged from the Finnish captures plus a passing check_layout.py at 360 and 768 px.
-- The hash was run at the start and again at the end: 34221b9358bcd6e0.
+- Delta over the full audit (review/audit-visual.md), limited to fix20.diff (fy1-k7 part a replaced).
+- Whole fy1-k7 card with solution and marking open, en, at 360 and 1280 px, own captures from the preview.
+- New task, model answer and four criteria read; language is natural.
+- No KaTeX errors or page errors; page scroll width equals viewport; graph, equations and controls unclipped (b table noted above).
+- Further delta (fix21.diff, 224bbdd230): rebuilt; 360 px model answer a and criteria 1 and 4 re-read; air error kind now stated; wraps cleanly, no KaTeX errors or new overflow; 1280 px re-measured, not re-viewed.
+- Not reopened: everything outside fy1-k7.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

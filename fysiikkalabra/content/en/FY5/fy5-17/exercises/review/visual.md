@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 946bafc94ec96ae9
-none
+CONTENT-HASH: 32003d8a09cb6bfe
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] The 12-row Formula block of the earthquake-location task (L3) is long but broken at meaningful steps; rows stay tight. Shared component spacing.
+- [Minor] figure fy5-17/pulssit, for science: the timeline is described as to scale, but the "echo 1" bar is drawn visibly before 260 µs (about 248 µs) to keep it apart from pulse 2 — say so in the description or move the bar against the pulse.
 
 ## Checked
-- Delta (solutions.md only). Opened open-exercises-L3-5 and L3-6 (stamp matches hash): the long Formula block aligned at =, fractions, squares and the square root unclipped, Conversions and Substitution blocks intact, no overflow.
-- Did not open every capture: layout and a11y checks cover the rest.
+- Delta: new solution figure, own element captures at 360 px (2x) and 1280 px, English page: translated labels fit, timeline readable, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · English 5 · accessibility 4

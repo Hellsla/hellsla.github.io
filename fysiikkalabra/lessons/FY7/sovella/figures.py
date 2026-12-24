@@ -100,12 +100,12 @@ def selector_forces():
 
 def dynamo_signal():
     """fy7-s2 task figure: the open-circuit voltage of the hub dynamo, peak 14 V, period 30 ms, 0–90 ms."""
-    f = Fig("fy7-s2-signal", 380, "Kuvaaja: napadynamon jännite u ajan t funktiona aikavälillä 0–90 ms, kun valo on pois päältä. "
+    f = Fig("fy7-s2-signal", 380, "Kuvaaja: napadynamon jännite e ajan t funktiona aikavälillä 0–90 ms, kun valo on pois päältä. "
             "Jännite vaihtelee sinimuotoisesti. Se alkaa nollasta ja nousee huippuarvoon 14 V kohdassa 7,5 ms, laskee arvoon "
             "miinus 14 V kohdassa 22,5 ms ja palaa nollaan kohdassa 30 ms. Sama vaihtelu toistuu kolme kertaa. Ruudukon "
             "pystysuorat viivat ovat 5 ms:n ja vaakasuorat 2 V:n välein.")
     ax = Axes(f, (70, 334), (470, 64), x=(0, 90), y=(-16, 16), xticks=list(range(0, 91, 5)), yticks=list(range(-16, 17, 2)),
-              xlabel=r"t\ (\text{ms})", ylabel=r"u\ (\text{V})", xfmt=lambda v: str(v) if v % 10 == 0 else "",
+              xlabel=r"t\ (\text{ms})", ylabel=r"e\ (\text{V})", xfmt=lambda v: str(v) if v % 10 == 0 else "",
               yfmt=lambda v: (str(v) if v >= 0 else "-" + str(-v)) if v % 4 == 0 else "", origin_label=False)
     f.tex(ax.X(0), 358, "0", "middle")
     f.line(ax.X(0), ax.Y(0), ax.X(90), ax.Y(0), MUTED, 1.5, "6 5")
@@ -133,7 +133,7 @@ def steel_spectrum():
               xlabel=r"\lambda\ (\mu\text{m})", ylabel=r"\text{suhteellinen intensiteetti}", xfmt=lambda v: str(int(v)) if v == int(v) else "",
               yfmt=lambda v: f"{v:.1f}".replace(".", "{,}"))
     ax.area([(0.38, 0), (0.38, 1.1), (0.75, 1.1), (0.75, 0)], "#be4bdb", 0.18)
-    f.tex(ax.X(0.565), ax.Y(1.04), r"\text{näkyvä}", "start", MUTED, size=20)
+    f.tex(ax.X(0.86), ax.Y(1.06), r"\text{näkyvä}", "start", INK)
     ax.curve(lambda l: planck(l, T) / peak if l > 0.2 else 0, 0.25, 6, INK, 3, steps=400)
     return f.svg()
 
@@ -162,11 +162,11 @@ def fibre_angles():
     f.arrow(hx, yt, hx + 70 * math.cos(be), yt + 70 * math.sin(be), INK, 3, 13)
     f.line(hx, yt - 30, hx, yt + 90, MUTED, 1.5, "6 5")                # normal of the core–cladding boundary
     f.path(f"M{n(x0 - 60)},{yc} A60,60 0 0 1 {n(x0 - 60 * math.cos(th))},{n(yc + 60 * math.sin(th))}", stroke=INK, w=1.5)
-    f.tex(x0 - 72, yc + 22, r"\theta", "end")
+    f.tex(x0 - 72, yc + 22, r"\theta", "end", size=32)
     f.path(f"M{n(x0 + 60)},{yc} A60,60 0 0 0 {n(x0 + 60 * math.cos(be))},{n(yc - 60 * math.sin(be))}", stroke=INK, w=1.5)
-    f.tex(x0 + 70, yc - 14, r"\beta", "start")
+    f.tex(x0 + 82, yc - 14, r"\beta", "start", size=32)
     f.path(f"M{n(hx)},{yt + 46} A46,46 0 0 1 {n(hx - 46 * math.sin(math.pi / 2 - be))},{n(yt + 46 * math.cos(math.pi / 2 - be))}", stroke=INK, w=1.5)
-    f.tex(hx - 24, yt + 64, r"\alpha_\text{r}", "end")
+    f.tex(hx - 24, yt + 68, r"\alpha_\text{r}", "end", size=32)
     return f.svg()
 
 

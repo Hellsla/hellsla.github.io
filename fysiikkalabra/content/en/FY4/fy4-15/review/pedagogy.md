@@ -1,20 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0c9d8336c40ac1f1
+CONTENT-HASH: cd6c1a5e3b105178
 
 ## Blocking
 (none)
 
 ## Polish
-- None of substance; 'tailwater' appears without a gloss at first use in the Efficiency Pysähdy; consider 'the water below the plant'.
-- Pysähdy "Ilmassa on paljon energiaa" and pred-1 feedback are fine; the pred-1 wrong-option feedback quotes the 144 and 1285 kW values that the later interpret task asks the student to read; acceptable because it is gated on commitment and revealed after Teoria.
+(none)
 
 ## Checked
-- Round-1 blocker fixed: Hyötysuhde Pysähdy answer and exit ticket now say internal energy transferred to the surroundings as heat; no "lämmöksi" left in the lesson text.
-- Path: Pohdinta (Imatra vs Tainionkoski, wind gust), retrieval, two predictions refutable by the Vuoksi table and the V82 power curve, conclusion explain, theory, staged 7-step example, error-spotting, transfer, checks, exit ticket; one lesson's workload.
-- Slot goals (potential and kinetic energy to electricity, power, efficiency) met; no extra topics. The Betz limit, rated power and cut-out are stated with their conditions.
-- Predictions can be refuted: data gives 8.9x, not 2x or 4x; hydro choice refuted by P:h about 8 MW/m at both plants.
-- Distractors are misconception-based; each feedback repairs the misconception and names the evidence; speakers not used.
-- Interpret tasks carry source lines; figure descriptions give the data without the answer.
-- Explain criteria observable and match the prompts; model answers use data values.
-- Phone captures and 1280 px layout: no clipping reported by checks; figures follow their paragraphs.
-- Hash unchanged at the end.
+- Delta: the hint's product is split between two math spans; the factors are unchanged.
+- The learning objective now says the power depends strongly on the wind speed; it no longer states the third-power law in advance.
+- The feedback for the 'eight times' option still repairs the error (speed is squared) and now ties it to one cubic metre of air, without revealing the third power.
+- Read the packet diff, the first question's feedback and the latest lesson.md wording changes in git; no captures, so the line breaks were not viewed.

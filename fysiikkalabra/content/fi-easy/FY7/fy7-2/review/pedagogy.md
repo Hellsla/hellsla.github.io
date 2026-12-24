@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f89eda891b141187
+CONTENT-HASH: 3c0c9e72722747e8
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- lessons/FY7/fy7-2/figures.py `_opt_radius` (Ennuste 2, 390 and 1280 px): the bottoms of the labels "rako" and "ilmaisin" are cut off; still readable. Raise the labels a few units or make the viewBox taller.
-- Same figures: the dashed original orbit is not labelled, and in the "radius stays the same" option it is completely hidden under the new one. A small "r" label would help.
-- Same figures: the field symbols are left out around every candidate orbit, so the "homogeneous" field looks patchy. A regular grid drawn under the orbits would be truer.
+None.
 
 ## Checked
-- Built on the Finnish full review; checked what selkosuomi changes: Ennuste 2 prompt, choices, feedback and figure descriptions keep the same physics in shorter sentences, and "kaksi/neljä kertaa alkuperäinen" matches the drawings.
-- 390 px Predict capture: four option figures legible apart from the Polish; no verdict before commitment.
-- Not reopened: captures of unchanged theory, example and simulation views.
+Cyclotron figure (diff and before/after sheet, fi): blue path now matches the velocity colour, green B the field colour; legible, discloses nothing. Simulation readout strings (diff): F_m is labelled as computed at launch speed, so it is not read as the force at the current speed; Finnish fi/fi-easy lukemat and the slit term (raon) read correctly. Simulation not rerun. Judged only the changes against origin/claude/yhteisjuna-9 (coordinator's brief), with their context; unchanged material was not re-reviewed.
+Second delta: lesson.md regenerated; only the q > 0 label moved, legible and clear of the path (comparison sheet).

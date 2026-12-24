@@ -63,14 +63,14 @@ Väite "reaktiomatka pysyy samana" on väärä, koska matka riippuu ajasta. Väi
 Kun $m\,\Delta v$ on vakio, pidempi aika tarkoittaa pienempää keskimääräistä voimaa $F_\text{ka} = \dfrac{m\,\Delta v}{\Delta t}$. Vyö ei hidasta matkustajaa ennen törmäystä. Se ei myöskään ota osaa hänen liikemäärästään. Matkustaja liikkuu auton mukana, kunnes auto pysähtyy.
 
 ## fy4-11-L1-08
-**Annettu:** kitkakerroin $\mu = 0{,}75$, vaakasuora tie, täysi pito; $g = 9{,}81\,\text{m/s}^2$
+**Annettu:** lepokitkakerroin $\mu_0 = 0{,}75$, vaakasuora tie, täysi pito; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** auton hidastuvuus $a$ yksikössä $\text{m/s}^2$
-**Periaate:** Vaakasuoralla tiellä auto ei kiihdy pystysuunnassa, joten tukivoima on yhtä suuri kuin paino, $N = mg$. Täydessä jarrutuksessa kitka $F_\mu = \mu N$ on ainoa vaakasuora voima. Newtonin toisen lain mukaan $\mu mg = ma$. Massa supistuu pois.
-**Kaava:** Newtonin toinen laki on $\Sigma F = ma$. Kitka on $F_\mu = \mu N$ ja tukivoima on $N = mg$, joten $\mu m g = m a$ ja $a = \mu g$
+**Periaate:** Vaakasuoralla tiellä auto ei kiihdy pystysuunnassa, joten tukivoima on yhtä suuri kuin paino, $N = mg$. Täydessä jarrutuksessa kitka $F_{\mu 0} = \mu_0 N$ on ainoa vaakasuora voima. Newtonin toisen lain mukaan $\mu_0 mg = ma$. Massa supistuu pois.
+**Kaava:** Newtonin toinen laki on $\Sigma F = ma$. Kitka on $F_{\mu 0} = \mu_0 N$ ja tukivoima on $N = mg$, joten $\mu_0 m g = m a$ ja $a = \mu_0 g$
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $a = 0{,}75 \cdot 9{,}81\,\text{m/s}^2 = 7{,}358\,\text{m/s}^2$
-**Vastaus:** $7{,}4\,\text{m/s}^2$. Vastauksessa on kaksi merkitsevää numeroa, kuten kitkakertoimessa $0{,}75$.
-**Järkevyys:** Kitkakerroin on pienempi kuin kuivalla asfaltilla ($0{,}92$). Siksi hidastuvuus on pienempi kuin kuivan asfaltin $9{,}0\,\text{m/s}^2$. Se on kuitenkin noin $2{,}5$-kertainen lumeen verrattuna ($\mu = 0{,}30$ antaa noin $2{,}9\,\text{m/s}^2$). Sama suhde on kitkakertoimilla: $0{,}75 : 0{,}30 = 2{,}5$.
+**Vastaus:** $7{,}4\,\text{m/s}^2$. Vastauksessa on kaksi merkitsevää numeroa, kuten lepokitkakertoimessa $0{,}75$.
+**Järkevyys:** Lepokitkakerroin on pienempi kuin kuivalla asfaltilla ($0{,}92$). Siksi hidastuvuus on pienempi kuin kuivan asfaltin $9{,}0\,\text{m/s}^2$. Se on kuitenkin noin $2{,}5$-kertainen lumeen verrattuna ($\mu_0 = 0{,}30$ antaa noin $2{,}9\,\text{m/s}^2$). Sama suhde on kitkakertoimilla: $0{,}75 : 0{,}30 = 2{,}5$.
 
 ## fy4-11-L2-01
 **Annettu:** $v_0 = 90\,\text{km/h}$, reaktioaika $t_\text{r} = 1{,}5\,\text{s}$, hidastuvuus $a = 7{,}5\,\text{m/s}^2$
@@ -83,13 +83,13 @@ Kun $m\,\Delta v$ on vakio, pidempi aika tarkoittaa pienempää keskimääräist
 **Järkevyys:** Reaktiomatka ja jarrutusmatka ovat samaa suuruusluokkaa, noin $40\,\text{m}$ kumpikin. Pysähtymismatka on lähes $80\,\text{m}$, kuten maantienopeudella voi odottaa. Pitkä reaktioaika lisää matkaa yhtä paljon kuin koko jarrutus.
 
 ## fy4-11-L2-02
-**Annettu:** $v_0 = 100\,\text{km/h}$, kitkakerroin $\mu = 0{,}30$, vaakasuora tie; $g = 9{,}81\,\text{m/s}^2$
+**Annettu:** $v_0 = 100\,\text{km/h}$, lepokitkakerroin $\mu_0 = 0{,}30$, vaakasuora tie; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** jarrutusmatka $s_\text{j}$ yksikössä $\text{m}$
-**Periaate:** Vaakasuoralla tiellä kitka on ainoa vaakasuora voima. Tukivoima on yhtä suuri kuin paino. Täysi pito antaa siksi hidastuvuuden $a = \mu g$. Hidastuvuus on vakio, joten jarrutusmatka on $(t,v)$-kuvaajan kolmion ala.
-**Kaava:** Newtonin toinen laki on $\Sigma F = ma$. Kitka on $F_\mu = \mu N$ ja tukivoima on $N = mg$, joten $\mu m g = m a$ ja $a = \mu g$. Lisäksi Jarrutusmatka on kolmion ala $s_\text{j} = \tfrac{1}{2}\,v_0\,t_\text{j}$ ja jarrutusaika on $t_\text{j} = \dfrac{v_0}{a}$, joten $s_\text{j} = \dfrac{v_0^2}{2a} = \dfrac{v_0^2}{2\mu g}$
+**Periaate:** Vaakasuoralla tiellä kitka on ainoa vaakasuora voima. Tukivoima on yhtä suuri kuin paino. Täysi pito antaa siksi hidastuvuuden $a = \mu_0 g$. Hidastuvuus on vakio, joten jarrutusmatka on $(t,v)$-kuvaajan kolmion ala.
+**Kaava:** Newtonin toinen laki on $\Sigma F = ma$. Kitka on $F_{\mu 0} = \mu_0 N$ ja tukivoima on $N = mg$, joten $\mu_0 m g = m a$ ja $a = \mu_0 g$. Lisäksi jarrutusmatka on kolmion ala $s_\text{j} = \tfrac{1}{2}\,v_0\,t_\text{j}$ ja jarrutusaika on $t_\text{j} = \dfrac{v_0}{a}$, joten $s_\text{j} = \dfrac{v_0^2}{2a} = \dfrac{v_0^2}{2\mu_0 g}$
 **Muunnokset:** $100\,\text{km/h} = \dfrac{100 \cdot 1000\,\text{m}}{3600\,\text{s}} \approx 27{,}78\,\text{m/s}$
 **Sijoitus:** $s_\text{j} = \dfrac{(27{,}78\,\text{m/s})^2}{2 \cdot 0{,}30 \cdot 9{,}81\,\text{m/s}^2} = \dfrac{771{,}6\,\text{m}^2/\text{s}^2}{5{,}886\,\text{m/s}^2} = 131{,}1\,\text{m}$
-**Vastaus:** $130\,\text{m}$ (eli $1{,}3 \cdot 10^2\,\text{m}$). Vastauksessa on kaksi merkitsevää numeroa, kuten kitkakertoimessa $0{,}30$.
+**Vastaus:** $130\,\text{m}$ (eli $1{,}3 \cdot 10^2\,\text{m}$). Vastauksessa on kaksi merkitsevää numeroa, kuten lepokitkakertoimessa $0{,}30$.
 **Järkevyys:** Kuivalla asfaltilla ($9{,}0\,\text{m/s}^2$) jarrutusmatka olisi noin $43\,\text{m}$. Lumella hidastuvuus on noin kolmasosa, joten jarrutusmatka on noin kolminkertainen, noin $130\,\text{m}$. Se on pidempi kuin jalkapallokenttä.
 
 ## fy4-11-L2-03
@@ -203,7 +203,7 @@ Järkevyys: esimerkiksi $75\,\text{kg}$:n nukelle kokeessa A $\Delta v = 25 : 3{
 **Annettu:** molempien nopeus $v_0 = 80\,\text{km/h}$, edellä ajavan hidastuvuus $a_1 = 9{,}0\,\text{m/s}^2$, takana ajavan hidastuvuus $a_2 = 6{,}0\,\text{m/s}^2$ ja reaktioaika $t_\text{r} = 1{,}0\,\text{s}$
 **Kysytty:** pienin välimatka $d$ yksikössä $\text{m}$
 **Periaate:** Edellä ajava auto alkaa jarruttaa heti ja pysähtyy jarrutusmatkansa päähän. Takana ajava kulkee ensin reaktiomatkan. Sen jälkeen hän kulkee pidemmän jarrutusmatkan, koska hänen autonsa hidastuvuus on pienempi. Edellä ajava liikkuu koko ajan hitaammin kuin takana ajava. Välimatka pienenee siksi, kunnes takana ajava pysähtyy. Törmäystä ei tapahdu, jos välimatka on vähintään yhtä suuri kuin autojen kulkemien matkojen erotus.
-**Kaava:** Autot eivät törmää, jos $d$ ja edellä ajavan pysähtymiskohta yltävät takana ajavan pysähtymiskohtaan; rajatapauksessa $d + s_1 = s_2$. Kummallekin autolle $s_\text{j} = \tfrac{1}{2}\,v_0\,t_\text{j}$ ja $t_\text{j} = \dfrac{v_0}{a}$, joten edellä ajava jarruttaa matkan $s_1 = \dfrac{v_0^2}{2a_1}$ ja takana ajava kulkee matkan $s_2 = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$. Siis $d + \dfrac{v_0^2}{2a_1} = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$, joten $d = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2} - \dfrac{v_0^2}{2a_1}$
+**Kaava:** Autot eivät törmää, jos välimatka $d$ ja edellä ajavan jarrutusmatka $s_1$ ovat yhteensä vähintään yhtä pitkät kuin takana ajavan pysähtymismatka $s_2$; rajatapauksessa $d + s_1 = s_2$. Kummallekin autolle $s_\text{j} = \tfrac{1}{2}\,v_0\,t_\text{j}$ ja $t_\text{j} = \dfrac{v_0}{a}$, joten edellä ajava jarruttaa matkan $s_1 = \dfrac{v_0^2}{2a_1}$ ja takana ajava kulkee matkan $s_2 = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$. Siis $d + \dfrac{v_0^2}{2a_1} = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$, joten $d = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2} - \dfrac{v_0^2}{2a_1}$
 **Muunnokset:** $80\,\text{km/h} = \dfrac{80 \cdot 1000\,\text{m}}{3600\,\text{s}} \approx 22{,}22\,\text{m/s}$
 **Sijoitus:** $$\begin{aligned} &d = 22{,}22\,\text{m/s} \cdot 1{,}0\,\text{s} \\ &+ \dfrac{(22{,}22\,\text{m/s})^2}{2 \cdot 6{,}0\,\text{m/s}^2} \\ &- \dfrac{(22{,}22\,\text{m/s})^2}{2 \cdot 9{,}0\,\text{m/s}^2} \\ &= 22{,}22\,\text{m} + 41{,}15\,\text{m} \\ &- 27{,}43\,\text{m} \\ &= 35{,}94\,\text{m} \end{aligned}$$
 **Vastaus:** $36\,\text{m}$. Vastauksessa on kaksi merkitsevää numeroa, kuten reaktioajassa $1{,}0\,\text{s}$ ja hidastuvuuksissa.
@@ -238,7 +238,7 @@ s_\text{p} &= 22{,}22\,\text{m/s} \cdot 1{,}2\,\text{s} \\
 \end{aligned}
 ```
 **Vastaus:** a) $t_\text{r} \approx 1{,}2\,\text{s}$ ja $a \approx 5{,}1\,\text{m/s}^2$. b) $66\,\text{km/h}$. Vastauksessa on kaksi merkitsevää numeroa, kuten reaktioajassa $1{,}2\,\text{s}$ ja hidastuvuudessa. c) Pysähtymismatka nopeudella $80\,\text{km/h}$ on noin $75\,\text{m}$. Se on selvästi enemmän kuin näkyvyysmatka $55\,\text{m}$. Rajoitus $80\,\text{km/h}$ ei sovi märälle tielle tällä osuudella, koska auto ei ehtisi pysähtyä ennen estettä. Se ehtisi hidastua vain nopeuteen noin $51\,\text{km/h}$ ennen kuin se osuu esteeseen. Esimerkiksi nopeudella $60\,\text{km/h}$ pysähtymismatka on noin $47\,\text{m}$. Aineiston mukaan väliaikainen rajoitus $60\,\text{km/h}$ siis riittäisi. Päätelmä koskee märkää tietä ja esimerkkiaineiston reaktioaikaa.
-**Järkevyys:** Hidastuvuus $5{,}1\,\text{m/s}^2$ vastaa kitkakerrointa $\mu = \dfrac{5{,}1}{9{,}81} = 0{,}52$. Se on uskottava märälle asfaltille ja pienempi kuin kuivan asfaltin $0{,}92$. Reaktioaika $1{,}2\,\text{s}$ on tavallinen. Tarkistus: nopeudella $66\,\text{km/h} = 18{,}3\,\text{m/s}$ saadaan $18{,}3\,\text{m/s} \cdot 1{,}2\,\text{s} + \dfrac{(18{,}3\,\text{m/s})^2}{2 \cdot 5{,}1\,\text{m/s}^2} = 22{,}0\,\text{m} + 32{,}8\,\text{m} = 54{,}8\,\text{m} \approx 55\,\text{m}$. Nopeudella $80\,\text{km/h}$ nopeus esteen kohdalla olisi $\sqrt{(22{,}22\,\text{m/s})^2 - 2 \cdot 5{,}1\,\text{m/s}^2 \cdot (55 - 26{,}7)\,\text{m}} = 14{,}3\,\text{m/s} \approx 51\,\text{km/h}$.
+**Järkevyys:** Hidastuvuus $5{,}1\,\text{m/s}^2$ vastaa kitkakerrointa $\mu_0 = \dfrac{5{,}1}{9{,}81} = 0{,}52$. Se on uskottava märälle asfaltille ja pienempi kuin kuivan asfaltin $0{,}92$. Reaktioaika $1{,}2\,\text{s}$ on tavallinen. Tarkistus: nopeudella $66\,\text{km/h} = 18{,}3\,\text{m/s}$ saadaan $18{,}3\,\text{m/s} \cdot 1{,}2\,\text{s} + \dfrac{(18{,}3\,\text{m/s})^2}{2 \cdot 5{,}1\,\text{m/s}^2} = 22{,}0\,\text{m} + 32{,}8\,\text{m} = 54{,}8\,\text{m} \approx 55\,\text{m}$. Nopeudella $80\,\text{km/h}$ nopeus esteen kohdalla olisi $\sqrt{(22{,}22\,\text{m/s})^2 - 2 \cdot 5{,}1\,\text{m/s}^2 \cdot (55 - 26{,}7)\,\text{m}} = 14{,}3\,\text{m/s} \approx 51\,\text{km/h}$.
 
 ## fy4-11-L3-05
 **Annettu:** $m = 80{,}0\,\text{kg}$, $v_0 = 15{,}0\,\text{m/s}$ ($54\,\text{km/h}$), nopeudet $15{,}0$; $13{,}4$; $10{,}1$; $5{,}6$; $2{,}2$; $0{,}7$ ja $0{,}0\,\text{m/s}$ ajanhetkillä $0$; $20$; $40$; $60$; $80$; $100$ ja $120\,\text{ms}$
@@ -271,7 +271,7 @@ F_\text{max} &= \frac{80{,}0\,\text{kg} \cdot 4{,}5\,\text{m/s}}{0{,}020\,\text{
 ```
 d) Liikemäärän muutos on $m\,\Delta v = 80{,}0\,\text{kg} \cdot 15{,}0\,\text{m/s} = 1200\,\text{kg}\cdot\text{m/s}$. Se on sama riippumatta siitä, suojaako nukkea vyö ja turvatyyny. Jos nukke pysähtyisi ajassa $0{,}010\,\text{s}$, keskimääräinen voima olisi $F_\text{ka} = \dfrac{1200\,\text{kg}\cdot\text{m/s}}{0{,}010\,\text{s}} = 120\,000\,\text{N}$ eli $120\,\text{kN}$.
 **Vastaus:** c) Suurin voima on $18\,\text{kN}$. Vastauksessa on kaksi merkitsevää numeroa, kuten nopeuden muutoksessa $4{,}5\,\text{m/s}$. Massassa $80{,}0\,\text{kg}$ numeroita on enemmän, joten se ei rajoita tarkkuutta. Lisäksi a) pysähtymismatka on $0{,}79\,\text{m}$ ja b) keskimääräinen voima on $10\,\text{kN}$. d) Vyö ja turvatyyny pidentävät pysähtymisajan noin arvoon $0{,}12\,\text{s}$. Jäykkään pintaan osuessa aika olisi noin $0{,}010\,\text{s}$ ja keskimääräinen voima $120\,\text{kN}$, eli $12$-kertainen. Liikemäärän muutos ja impulssi ovat samat, joten pidempi aika tarkoittaa pienempää voimaa, $F_\text{ka} = \tfrac{m\,\Delta v}{\Delta t}$. Vyö pitää nuken auton mukana ja antaa sen hidastua yhdessä auton kanssa. Turvatyyny jakaa voiman suurelle alalle. Ne toimivat yhdessä, eivät toistensa sijasta. Voima vaihtelee törmäyksen aikana, joten suurin voima $18\,\text{kN}$ on suurempi kuin keskimääräinen.
-**Järkevyys:** Nuken paino on $$\begin{aligned} &80{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &= 785\,\text{N} \end{aligned}$$. Suurin voima on noin $23$-kertainen ja keskimääräinen voima noin $13$-kertainen painoon verrattuna. Suurin voima on $1{,}8$-kertainen keskimääräiseen nähden. Matkan voi tarkistaa keskinopeudella: koko ajan keskinopeus on noin $0{,}79\,\text{m} : 0{,}120\,\text{s} = 6{,}6\,\text{m/s}$. Se on alle puolet alkunopeudesta $15{,}0\,\text{m/s}$, koska nopeus on pienentynyt keskivaiheilla nopeammin kuin tasaisessa hidastumisessa.
+**Järkevyys:** Nuken paino on $$\begin{aligned} &80{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &= 785\,\text{N} \end{aligned}$$. Suurin voima on noin $23$-kertainen ja keskimääräinen voima noin $13$-kertainen painoon verrattuna. Suurin voima on $1{,}8$-kertainen keskimääräiseen nähden. Matkan voi tarkistaa keskinopeudella: koko ajan keskinopeus on noin $0{,}79\,\text{m} : 0{,}120\,\text{s} = 6{,}6\,\text{m/s}$. Se on alle puolet alkunopeudesta $15{,}0\,\text{m/s}$, koska nopeus on pienentynyt suurimmaksi osaksi jo pysähtymisen alkupuoliskolla.
 
 ## fy4-11-L1-09
 **Annettu:** $v_0 = 80\,\text{km/h}$, lopussa $v = 0$. Liukukitkakerroin kumin ja asfaltin välillä on MAFY-taulukosta (taulukko *Kitkakertoimia*, kumi–asfaltti, liukukitka). Taulukossa on väli $0{,}5$–$0{,}8$. Käytetään suurinta arvoa $\mu = 0{,}8$. Lisäksi $g = 9{,}81\,\text{m/s}^2$
@@ -281,7 +281,7 @@ d) Liikemäärän muutos on $m\,\Delta v = 80{,}0\,\text{kg} \cdot 15{,}0\,\text
 **Muunnokset:** $v_0 = 80\,\text{km/h} = \dfrac{80}{3{,}6}\,\text{m/s} = 22{,}22\,\text{m/s}$
 **Sijoitus:** $s = \dfrac{(22{,}22\,\text{m/s})^2}{2 \cdot 0{,}8 \cdot 9{,}81\,\text{m/s}^2} = 31{,}5\,\text{m}$. Hidastuvuus on $a = \mu g = 0{,}8 \cdot 9{,}81\,\text{m/s}^2 = 7{,}85\,\text{m/s}^2$.
 **Vastaus:** $s \approx 31\,\text{m}$. Vastaus on kahdella merkitsevällä numerolla, kuten nopeus $80\,\text{km/h}$. Kitkakerroin $0{,}8$ on MAFY-taulukon välin $0{,}5$–$0{,}8$ yläpää (taulukko *Kitkakertoimia*). Siksi jarrutusmatka $31\,\text{m}$ on välin lyhyempi ääripää. Välin alapäällä $\mu = 0{,}5$ jarrutusmatka olisi $50\,\text{m}$, eli pidempi. Matka vaihtelee siis taulukon välin mukaan selvästi enemmän kuin laskennan pyöristys.
-**Järkevyys:** Jarrutusmatka $31\,\text{m}$ on samaa suuruusluokkaa kuin kuivan tien tyypillinen jarrutusmatka nopeudesta $80\,\text{km/h}$. Hidastuvuus $7{,}85\,\text{m/s}^2$ on pienempi kuin ABS-jarrutuksessa kuivalla asfaltilla ($\mu \approx 0{,}9$). Näin pitää olla, kun pyörät ovat lukossa ja liukuvat.
+**Järkevyys:** Jarrutusmatka $31\,\text{m}$ on samaa suuruusluokkaa kuin kuivan tien tyypillinen jarrutusmatka nopeudesta $80\,\text{km/h}$. Hidastuvuus $7{,}85\,\text{m/s}^2$ on pienempi kuin ABS-jarrutuksessa kuivalla asfaltilla ($\mu_0 \approx 0{,}9$). Näin pitää olla, kun pyörät ovat lukossa ja liukuvat.
 
 ## fy4-11-L2-09
 **Annettu:** kuvaajasta nopeus ajan funktiona: $v_0 = 20\,\text{m/s}$ hetkeen $t_\text{r} = 1{,}0\,\text{s}$ asti. Sitten auto hidastaa tasaisesti nollaan hetkellä $3{,}5\,\text{s}$
@@ -318,7 +318,7 @@ Kohdassa d hidastuvuus selitetään Newtonin toisella lailla. Vaakasuoralla tiel
 Kuvaajan pisteet $(40;\ 7)$, $(60;\ 15)$, $(80;\ 27)$ ja $(100;\ 43)$ eivät ole samalla suoralla. Niiden kautta kulkee käyrä, joka kaartuu ylöspäin. Käyrä on paraabeli, ja se alkaa origosta. Mitä suurempi nopeus on, sitä jyrkemmin jarrutusmatka kasvaa.
 **Kaava:** Jarrutusaika saadaan hidastuvuuden määritelmästä $a = \dfrac{v_0}{t_\text{j}}$, joten $t_\text{j} = \dfrac{v_0}{a}$. Jarrutusmatka on kolmion pinta-ala $s_\text{j} = \tfrac{1}{2}\,v_0\,t_\text{j}$, joten $s_\text{j} = \dfrac{v_0^2}{2a}$. Reaktiomatka on $s_\text{r} = v_0\,t_\text{r}$. Pysähtymismatka on $s_\text{p} = s_\text{r} + s_\text{j}$. Jos auto ei ehdi pysähtyä, jarrutukseen jää matka $s = d - s_\text{r}$. Nopeudesta $v$ pysähtyminen vaatisi vielä matkan $\dfrac{v^2}{2a}$, joten $\dfrac{v_0^2}{2a} = s + \dfrac{v^2}{2a}$ eli $v^2 = v_0^2 - 2as$.
 
-Kohdassa d Newtonin toisesta laista $\Sigma F = ma$ saadaan $\mu mg = ma$, joten $\mu = \dfrac{a}{g}$. Törmäysnopeus on $v = \sqrt{v_0^2 - 2a\,(d - v_0\,t_\text{r})}$
+Kohdassa d Newtonin toisesta laista $\Sigma F = ma$ saadaan $\mu_0 mg = ma$, joten $\mu_0 = \dfrac{a}{g}$. Törmäysnopeus on $v = \sqrt{v_0^2 - 2a\,(d - v_0\,t_\text{r})}$
 **Muunnokset:** $40\,\text{km/h} = \dfrac{40 \cdot 1000\,\text{m}}{3600\,\text{s}} \approx 11{,}11\,\text{m/s}$. Samoin $60\,\text{km/h} \approx 16{,}67\,\text{m/s}$, $80\,\text{km/h} \approx 22{,}22\,\text{m/s}$ ja $100\,\text{km/h} \approx 27{,}78\,\text{m/s}$. Laskuissa käytetään pyöristämättömiä arvoja. Lopuksi $1\,\text{m/s} = 3{,}6\,\text{km/h}$.
 **Sijoitus:** b) Nopeudella $40\,\text{km/h}$ jarrutusmatka on
 ```latex
@@ -355,14 +355,14 @@ s_\text{j} &= \frac{(22{,}22\,\text{m/s})^2}{2 \cdot 1{,}5\,\text{m/s}^2} \\
 &= 164{,}6\,\text{m}
 \end{aligned}
 ```
-ja pysähtymismatka $s_\text{p} = 22{,}22\,\text{m} + 164{,}6\,\text{m} = 186{,}8\,\text{m}$. Kitkakerroin kertoo, kuinka hyvin renkaat pitävät tiellä. Kuivalla tiellä se on $\mu = \dfrac{9\,\text{m/s}^2}{9{,}81\,\text{m/s}^2} = 0{,}92$ ja jäisellä tiellä $\mu = \dfrac{1{,}5\,\text{m/s}^2}{9{,}81\,\text{m/s}^2} = 0{,}15$.
+ja pysähtymismatka $s_\text{p} = 22{,}22\,\text{m} + 164{,}6\,\text{m} = 186{,}8\,\text{m}$. Kitkakerroin kertoo, kuinka hyvin renkaat pitävät tiellä. Kuivalla tiellä se on $\mu_0 = \dfrac{9\,\text{m/s}^2}{9{,}81\,\text{m/s}^2} = 0{,}92$ ja jäisellä tiellä $\mu_0 = \dfrac{1{,}5\,\text{m/s}^2}{9{,}81\,\text{m/s}^2} = 0{,}15$.
 **Vastaus:** c) Törmäysnopeus on noin $69\,\text{km/h}$, kun auton nopeus on aluksi $100\,\text{km/h}$. Vastauksessa on kaksi merkitsevää numeroa. Laskuri ilmoittaa matkat metrin tarkkuudella eli kahdella numerolla, ja etäisyydessä $50\,\text{m}$ on kaksi numeroa. Reaktioaika $1\,\text{s}$ ja hidastuvuus $9\,\text{m/s}^2$ ovat mallin sovittuja arvoja, joten tulos on suuntaa antava. Nopeudella $80\,\text{km/h}$ mallin auto pysähtyy noin $0{,}3\,\text{m}$ ennen estettä. Laskuri näyttää pyöristyksen vuoksi $50\,\text{m}$. Vara on paljon pienempi kuin mallin epävarmuus, koska todellinen reaktioaika ja hidastuvuus vaihtelevat. Käytännössä pysähtymiseen ei siis voi luottaa.
 
 Lisäksi: a) Taulukko ja kuvaajan muoto ovat kohdassa Kuvaajan lukeminen.
 
 b) Lasketut jarrutusmatkat ovat pyöristettyinä samat kuin laskurin arvot. Jarrutusmatka on verrannollinen nopeuden neliöön, ei nopeuteen.
 
-d) Pysähtymismatka on kuivalla tiellä noin $50\,\text{m}$ ja jäisellä tiellä noin $187\,\text{m}$, kuten laskurissakin. Reaktiomatka on sama. Jarrutusmatka on kuusinkertainen, koska hidastuvuus on kuudesosa ($9 : 1{,}5 = 6$). Pystysuunnassa paino ja tukivoima kumoavat toisensa. Ainoa vaakasuora voima on renkaiden ja tien välinen kitka, joten $\mu mg = ma$ ja $a = \mu g$.
+d) Pysähtymismatka on kuivalla tiellä noin $50\,\text{m}$ ja jäisellä tiellä noin $187\,\text{m}$, kuten laskurissakin. Reaktiomatka on sama. Jarrutusmatka on kuusinkertainen, koska hidastuvuus on kuudesosa ($9 : 1{,}5 = 6$). Pystysuunnassa paino ja tukivoima kumoavat toisensa. Ainoa vaakasuora voima on renkaiden ja tien välinen kitka, joten $\mu_0 mg = ma$ ja $a = \mu_0 g$.
 
 Massa supistuu pois. Jäällä kitkakerroin on noin $0{,}15$ ja kuivalla tiellä noin $0{,}92$. Jäällä kitka ja hidastuvuus ovat siksi paljon pienemmät.
 

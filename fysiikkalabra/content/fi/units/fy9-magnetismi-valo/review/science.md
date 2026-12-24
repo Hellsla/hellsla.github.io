@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b02fc9a21bf511e4
+CONTENT-HASH: 720f6a03ad4f3e79
+
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-- Ei estäviä. Edellisen kierroksen kohta (s16 d, 2. kriteeri) on korjattu ja vastaa nyt 1. kriteeriä ja mallivastausta.
+- Ei estäviä.
 
 ## Polish
-- `solutions.md` s16 d: testaus vertaa vain ehjään putkeen, mutta 4. kriteeri vaatii myös muoviputken ajan. Lisää muoviputki mallivastaukseen.
-- `inquiry.json` putki-ennuste, 3. vaihtoehto: palaute voisi sanoa, että vastusvoima voi olla painon suuruinen, mutta silloin nopeus on vakio eikä nolla (sovella s16 b).
+- Ei huomautettavaa.
 
 ## Checked
-Delta: putki-ennuste (myös 6591e86b0b: tasan yksi oikea vaihtoehto, 3. vaihtoehto fysikaalisesti väärä ja sen palaute oikein), aineisto kolmella putkella (18,7 mW; 35 mW; 0,15 mJ; 118 mJ), s16 b (0,147/2,2 = 6,6 % ≈ 7 %), s16 d, teacher.md. Raollinen rengas (selitystehtävä) on eri tapaus ja oikein.
+- Rajakulmakuva katsottu: merkintä α₁ > α_r on nyt tiheämmässä aineessa toisen säteen tulokulman kaaren alla, eli se kuuluu oikeaan kulmaan. Ennen se oli aineen n₂ puolella. Säteet, kulmat ja kokonaisheijastuminen ennallaan ja oikein.
+- Muuntajan vihje: jännitteiden suhde on kierroslukujen suhde, U₂/U₁ = N₂/N₁; sanamuoto ja kaava sopivat yhteen.

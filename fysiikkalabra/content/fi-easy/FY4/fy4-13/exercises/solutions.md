@@ -199,7 +199,7 @@ a alas
 **Kaava:** Kirjoita Newtonin toinen laki $\Sigma F = ma$ jokaiselle kappaleelle erikseen. Positiivinen suunta on liikkeen suunta. $T - m_1 g = m_1 a$ ja $m_2 g - T = m_2 a$, joten $T = \dfrac{2 m_1 m_2}{m_1 + m_2}\cdot g$. Pyörä ei kiihdy, joten $\Sigma F = 0$, eli $F_\text{akseli} - 2T = 0$, joten $F_\text{akseli} = 2T$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä. Muunnoksia ei tarvita.
 **Sijoitus:** $$\begin{aligned} &T \\ &= \dfrac{2 \cdot 800\,\text{kg} \cdot 1200\,\text{kg}}{800\,\text{kg} + 1200\,\text{kg}} \\ &\cdot 9{,}81\,\text{m/s}^2 \\ &= 960\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &= 9418\,\text{N} \end{aligned}$$ ja $F_\text{akseli} = 2 \cdot 9418\,\text{N} = 18\,835\,\text{N}$
-**Vastaus:** $19000\,\text{N}$ eli $19\,\text{kN}$. Vastauksessa on kaksi merkitsevää numeroa, koska massat on annettu sadan kilogramman tarkkuudella.
+**Vastaus:** $18\,800\,\text{N}$ eli $18{,}8\,\text{kN}$. Vastauksessa on kolme merkitsevää numeroa kuten massassa $800\,\text{kg}$.
 **Järkevyys:** Painot ovat $m_1 g \approx 7850\,\text{N}$ ja $m_2 g \approx 11\,770\,\text{N}$. Jännitysvoima $T = 9418\,\text{N}$ on niiden välissä. Akselin voima $18\,835\,\text{N}$ on pienempi kuin painojen summa $19\,620\,\text{N}$, koska vastapaino kiihtyy alas.
 
 ## fy4-13-L3-02
@@ -249,9 +249,9 @@ a alas
 ## fy4-13-L1-06
 **Kysytty:** miten langan jännitysvoima $T$ ja punnuksen paino $G_2$ vertautuvat toisiinsa, kun punnus laskee ja kiihtyy.
 **Periaate:** Newtonin toisen lain mukaan kokonaisvoima osoittaa kiihtyvyyden suuntaan. Punnus kiihtyy alas, joten sen kokonaisvoima osoittaa alas. Punnukseen vaikuttavat vain paino alas ja langan jännitysvoima ylös.
-**Mallivastaus:** Punnukselle pätee $G_2 - T = m_2 a$. Punnus kiihtyy alas, joten $a > 0$ ja $G_2 - T > 0$. Jännitysvoima on siis pienempi kuin punnuksen paino. Lanka ei kannattele koko painoa, koska punnus kiihtyy alas eikä ole levossa. Lanka ei voi vetää myöskään painoa kovemmin. Silloin kokonaisvoima osoittaisi ylös, eikä punnus laskisi.
+**Mallivastaus:** Punnukselle pätee $G_2 - T = m_2 a$. Punnus kiihtyy alas, joten $a > 0$ ja $G_2 - T > 0$. Jännitysvoima on siis pienempi kuin punnuksen paino. Lanka ei kannattele koko painoa, koska punnus kiihtyy alas eikä ole levossa. Lanka ei voi vetää myöskään painoa kovemmin. Jos se vetäisi kovemmin, kokonaisvoima osoittaisi ylös eikä punnus laskisi.
 
-Lanka vetää kärryä ja punnusta samalla voimalla $T$. Se ei jaa voimaansa puoliksi. Voimien erotus on aina $m_2 a$.
+Lanka vetää kärryä ja punnusta samalla voimalla $T$. Se ei jaa voimaansa puoliksi. Punnuksen painon ja voiman $T$ erotus on aina $m_2 a$.
 
 ## fy4-13-L1-07
 **Annettu:** $m_1 = 0{,}30\,\text{kg}$ ja $m_2 = 0{,}70\,\text{kg}$ langan päissä ja $g = 9{,}81\,\text{m/s}^2$. Lanka on kevyt ja venymätön. Väkipyörä on kevyt ja kitkaton. Ilmanvastus jätetään huomiotta.
@@ -337,34 +337,12 @@ a alas
 ## fy4-13-L3-04
 **Annettu:** vaunujen massat $m_1 = 24\,\text{t}$, $m_2 = 18\,\text{t}$ ja $m_3 = 12\,\text{t}$. Taulukosta: nopeus on $v = 0$ hetkellä $t = 0$ ja $v = 10{,}02\,\text{m/s}$ hetkellä $t = 20{,}0\,\text{s}$ (esimerkkiaineisto). Kytkimen suurin sallittu voima on $20\,\text{kN}$. Vastusvoimat jätetään huomiotta.
 **Kysytty:** a) junan kiihtyvyys $a$; b) vaunujen 1 ja 2 välisen kytkimen voima $K_{12}$ yksikössä $\text{kN}$; c) kytkimen voima, kun vaunut ovat järjestyksessä $12\,\text{t}$, $18\,\text{t}$, $24\,\text{t}$, ja kestääkö kytkin
-**Periaate:** Vaunut on kytketty toisiinsa, joten ne liikkuvat yhdessä samalla kiihtyvyydellä $a$. Kirjoita kullekin vaunulle oma liikeyhtälö. Vaunujen 1 ja 2 välinen kytkin vetää vaunua 2 eteenpäin. Sen takana olevat vaunut 2 ja 3 vastustavat tätä. Siksi kytkimen voima kiihdyttää kaikkia vaunuja, jotka ovat sen takana. Kolmannen lain mukaan vaunu 2 vetää vaunua 1 taaksepäin yhtä suurella voimalla.
+**Periaate:** Vaunut on kytketty toisiinsa, joten ne liikkuvat yhdessä samalla kiihtyvyydellä $a$. Kirjoita kullekin vaunulle oma liikeyhtälö. Vaunujen 1 ja 2 välinen kytkin vetää vaunua 2 eteenpäin. Sen takana olevat vaunut 2 ja 3 vastustavat tätä. Siksi kytkimen voima kiihdyttää kaikkia vaunuja, jotka ovat sen takana. Kytkin on kevyt. Siksi se vetää vaunua 1 taaksepäin yhtä suurella voimalla.
 **Kuvaajan lukeminen:** Nopeus kasvaa tasaisesti noin $2{,}5\,\text{m/s}$ jokaisella viiden sekunnin välillä ($2{,}46$; $2{,}57$; $2{,}45$; $2{,}54\,\text{m/s}$). Siksi $(t, v)$-kuvaaja on lähes suora ja kiihtyvyys on vakio. Kulmakerroin päätepisteistä on $a = \dfrac{10{,}02\,\text{m/s} - 0}{20{,}0\,\text{s} - 0} = 0{,}50\,\text{m/s}^2$.
 **Voimakuvio:** Veturin voima on merkitty $\overline{F}$. Piirrä vaunu 3 suorakulmioksi. Positiivinen suunta on junan liikkeen suuntaan. Vaakasuunnassa vaikuttaa vain kytkimen voima $\overline{K}_{23}$ eteenpäin. Vaunu 2: $\overline{K}_{12}$ eteenpäin ja $\overline{K}_{23}$ taaksepäin. Vaunu 1: veturin voima eteenpäin ja $\overline{K}_{12}$ taaksepäin.
 
-Jokaisessa vaunussa paino ja tukivoima kumoavat toisensa (kuvassa pystynuolet on piirretty lyhyinä). Nuolet $\overline{K}_{12}$ ovat yhtä pitkät vaunuissa 1 ja 2. Nuolet $\overline{K}_{23}$ ovat yhtä pitkät vaunuissa 2 ja 3 (kolmas laki). Nuoli $\overline{K}_{12}$ on pidempi kuin $\overline{K}_{23}$.
-```voimakuvio
-pinta 0
-G_1 30
-N 30
-F 27 oikea
-K_12 15 vasen
-a oikea
-```
-```voimakuvio
-pinta 0
-G_2 22
-N 22
-K_12 15 oikea
-K_23 6 vasen
-a oikea
-```
-```voimakuvio
-pinta 0
-G_3 15
-N 15
-K_23 6 oikea
-a oikea
-```
+Jokaisessa vaunussa paino ja tukivoima kumoavat toisensa (kuvassa pystynuolet on piirretty lyhyinä). Nuolet $\overline{K}_{12}$ ovat yhtä pitkät vaunuissa 1 ja 2. Nuolet $\overline{K}_{23}$ ovat yhtä pitkät vaunuissa 2 ja 3 (kytkimet ovat kevyet). Nuoli $\overline{K}_{12}$ on pidempi kuin $\overline{K}_{23}$.
+<svg data-fig="fy4-13/vaunut"></svg>
 **Kaava:** Kirjoita Newtonin toinen laki $\Sigma F = ma$ jokaiselle kappaleelle erikseen. Positiivinen suunta on liikkeen suunta. Vaunu 3: $K_{23} = m_3 a$. Vaunu 2: $K_{12} - K_{23} = m_2 a$. Yhteenlaskusta saadaan $K_{12} = (m_2 + m_3)\,a$
 **Muunnokset:** $m_2 + m_3 = 18\,\text{t} + 12\,\text{t} = 30\,\text{t} = 30\,000\,\text{kg}$ ja $1\,\text{kN} = 1000\,\text{N}$.
 **Sijoitus:** b) $K_{12} = 30\,000\,\text{kg} \cdot 0{,}50\,\text{m/s}^2 = 15\,000\,\text{N} = 15\,\text{kN}$
@@ -465,4 +443,4 @@ a alas
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä. Muunnoksia ei tarvita.
 **Sijoitus:** a) $m_1 = 0{,}30\,\text{kg} \cdot \left(\dfrac{9{,}81\,\text{m/s}^2}{1{,}95\,\text{m/s}^2} - 1\right) = 0{,}30\,\text{kg} \cdot 4{,}031 = 1{,}21\,\text{kg}$. b) $T = m_1 a = 1{,}21\,\text{kg} \cdot 1{,}95\,\text{m/s}^2 = 2{,}36\,\text{N}$ ja $m_2 g = 0{,}30\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 2{,}94\,\text{N}$
 **Vastaus:** a) $m_1 \approx 1{,}2\,\text{kg}$. Vastauksessa on kaksi merkitsevää numeroa, koska punnuksen massa $0{,}30\,\text{kg}$ ja luettu kiihtyvyys ovat kahden numeron tarkkuudella. b) Jännitysvoima $2{,}4\,\text{N}$ on pienempi kuin punnuksen paino $2{,}9\,\text{N}$. Punnus kiihtyy alas, joten sen kokonaisvoima $m_2 g - T = m_2 a$ osoittaa alas. Siksi $T < m_2 g$. Jännitysvoima olisi painon suuruinen vain, jos kiihtyvyys olisi nolla.
-**Järkevyys:** Kärryn massa on noin nelinkertainen punnukseen verrattuna. Tarkistus: $a = \dfrac{m_2 g}{m_1 + m_2} = \dfrac{2{,}943\,\text{N}}{1{,}509\,\text{kg}} = 1{,}95\,\text{m/s}^2$. Tulos täsmää kuvaajasta luettuun arvoon.
+**Järkevyys:** Kärryn massa on noin nelinkertainen punnukseen verrattuna. Kiihtyvyys on noin viidesosa putoamiskiihtyvyydestä. Tarkistus: $a = \dfrac{m_2 g}{m_1 + m_2} = \dfrac{2{,}943\,\text{N}}{1{,}509\,\text{kg}} = 1{,}95\,\text{m/s}^2$. Tulos täsmää kuvaajasta luettuun arvoon.

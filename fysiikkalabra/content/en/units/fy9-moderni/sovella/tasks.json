@@ -1157,6 +1157,7 @@
         {
           "id": "b",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "What is the dose rate in the corridor behind the wall?",
           "hints": [
@@ -1228,6 +1229,7 @@
         {
           "id": "d",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "How thick must the wall be at least so that the annual dose does not exceed the maximum dose? Also name one assumption of the model that may make the result too small, and its effect.",
           "hints": [
@@ -1358,6 +1360,7 @@
         {
           "id": "c",
           "kind": "calc",
+          "check": false,
           "points": 5,
           "text": "Estimate how long ago the distances between the galaxies were zero, assuming that the distances have grown at the same rate all the time. Give the answer in years.",
           "hints": [

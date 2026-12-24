@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 321bf51bf0ac4d06
+CONTENT-HASH: d907c6336ba5d01f
 
 ## Blocking
+
 (none)
 
 ## Polish
-(none)
+
+- content/fi-easy/FY7/fy7-1/lesson.md:86 — "Aine voidaan kuumentaa hyvin kuumaksi, rauta noin ..." on elliptinen ja puhuu mistä tahansa aineesta. — "Jos ferromagneettinen aine kuumennetaan riittävän kuumaksi (rauta noin $770\,{}^\circ\text{C}$:n lämpötilaan), alkeisalueiden järjestys menee sekaisin, ja ferromagnetismi katoaa."
 
 ## Checked
-- Built on the Finnish full review; checked what selkosuomi changes: Prediction 2 prompt, choices, feedback and the four figure descriptions keep the same physics in shorter sentences, and the direction words match each drawing.
-- 390 px Predict capture: the option figures are legible, "pohjoinen" labelled, no verdict or field line before commitment.
-- sim.js drag now respects locked sliders (shared code).
-- Not reopened: captures of unchanged theory, example and simulation views.
+
+- Delta: one reworded sentence on heating iron; it no longer reads as an instruction to the student, and the physics and number are unchanged.
+- It follows the permanent-magnet paragraph and uses "alkeisalue" and "ferromagnetismi" consistently with the glossary.
+- Approved figure and meta changes are teacher-approved; no other text in the diff.
+- Hash identical at start and end. Exercises not judged.

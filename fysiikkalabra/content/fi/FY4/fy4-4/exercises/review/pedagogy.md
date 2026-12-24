@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d5b69a8b3b378ff9
+CONTENT-HASH: 04130725f75d8bcb
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises/exercises.json:310 (fy4-4-L2-10) — the order-of-magnitude rule is only in the solution, so the student meets it after answering (carried from the previous report). — Add before the question: "Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi."
 
 ## Checked
-Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
-- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
-- L2-10: 1.5·10^5 N has factor 1.5 < 3, so 10^5 N.
-- Hash the same at start and end.
+- Delta review (packet mode: delta): the diff is empty and the hash equals the previously passed one.
+- No captures opened; no content changed, so the previous judgement stands.

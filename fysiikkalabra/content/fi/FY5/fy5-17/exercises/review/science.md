@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 4be01a53ba113b0e
+CONTENT-HASH: ce116d3edd01ae65
 
 ## Blocking
 
 ## Polish
-- exercises.json L2-10 (from the previous round, still open): the answer is stored as 11.905 but the solution gives 12 s. The tolerance accepts both. Store 11.9, or say in the solution that 12 is accepted.
-- solutions.md L2-10 Kaava: the rewrite dropped the lead "Kohta c):", so the formula block no longer says which part it serves. Put the label back before the chain.
+- solutions.md:77 (L2-03) — the figure comes without a sentence of its own — add before it: "Kuvassa pulssi 2 lähtee, kun pulssin 1 kaiku syvimmästä kohdasta on palannut."
+- solutions.md:179 (L2-06) — 5914 : 4 = 1478,5, but 1478,6 is printed (from unrounded values) — print 1478,5 or say that unrounded values were used. The answer 1480 m/s is unaffected.
 
 ## Checked
-- The diff rewrites only the Kaava steps, splits L2-10 a) and b) into paragraphs and makes small reflows in exercises.json. The files on disk are proper `aligned` blocks; the packet's diff dropped `&` and `\\`. Sijoitus, answers and tolerances are unchanged.
-- Echoes (L1-01, L1-03, L1-04, L1-09, L2-09, L2-06): v = s/t with s = 2d gives d = vt/2, as the lesson's Kaava says. In L2-06 the layer thickness is v(t₃ − t₂)/2, which is right.
-- Pulse rate (L2-03): t = 2d/v, so n = v/(2d). Right.
-- L3-01, the moving bat: s = d + (d − v_lep t) = vt, so d = (v + v_lep)t/2. Right.
-- L3-02, two layers: t_ras = 2d_ras/v_ras, and the rest of the time is spent in the muscle. Right.
-- Seismic waves (L2-01, L2-04, L3-04, L2-10): t_P = d/v_P and t_S = d/v_S, so Δt = d(v_P − v_S)/(v_P v_S) and d = v_P v_S Δt/(v_P − v_S). This is the lesson's derivation. In L3-04, x²+y² = d_A² gives d_B² = d_A² − 240x + 14 400 and the x formula. Right.
-- Tsunami (L3-03, L3-05): λ = vT with the same T and v = √(gh), so λ₂ = λ₁√(h₂/h₁). The travel time is the sum of the sections' times. Right, within the shallow-water condition the Periaate states.
-- L2-02 and L2-07: λ = 0,150 mm and f = v/λ in L2-02; v_i = 2L_i/t_i and the mean in L2-07. Right.
-- Recomputed in one script: 7,007 cm; 0,2053 mm; 23,68 m; 2,57 m; 168 km; 10,27 MHz; 3,85 kHz; 117,6 km and 19,6 s; 7,06 m; 5,96 cm; 10,0 km; 3,873 cm; 1481 m/s; (72,9; 41,8) with 49,9 km to C and 132,4 km for the other point; 57,1 min; 14,02 m; 6,93 cm; 11,905 s. All agree with the solutions.
-- Hash 4be01a53ba113b0e at the start and at the end.
+- Full review: the whole packet was read, not only the changed figure.
+- All 19 numeric answers recomputed from the task data in one script with own formulas; every one is within its tolerance.
+- New figure pulssit (L2-03), rendered from figures.py: t = 2 · 0,20 m / 1540 m/s = 259,7 µs ≈ 260 µs, second echo at 520 µs; the time axis is even and echo 1 arrives just before pulse 2 leaves.
+- The figure agrees with the solution: n = v/(2d) = 3850 per second, rounded down to 3,8 kHz because it is an upper limit.
+- Echo tasks use d = vt/2 with the two-way path (L2-05 3,87 cm, L2-09 5,39 cm, L3-02 1,96 cm).
+- S–P tasks: L2-01 168 km, L2-04 20 s, L2-10 11,9 s from d(1/v_S − 1/v_P).
+- Tsunami tasks: L1-05 22 m/s, L3-03 10 km with the period kept, L3-05 57 min.
+- L3-04: the epicentre lies 42 km from the line between the stations.
+- Choice items: one right option each, the feedback's physics is right.
+- Hash the same at the start and the end.

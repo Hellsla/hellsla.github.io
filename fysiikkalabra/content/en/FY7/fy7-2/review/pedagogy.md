@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 7bafaa8c8cf3e716
+CONTENT-HASH: 6642750a3adec364
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- Same figures: the dashed original orbit is not labelled, and in the "radius stays the same" option it is completely hidden under the new one. A small "r" label would help.
-- Same figures: the field symbols are left out around every candidate orbit, so the "homogeneous" field looks patchy. A regular grid drawn under the orbits would be truer.
+None.
 
 ## Checked
-- Built on the Finnish full review; checked what English changes: Ennuste 2 prompt, choices, feedback and figure descriptions match the Finnish in content, numbers with decimal points.
-- 390 px Predict capture: "slit", "detector" and "B out" legible and uncut; no verdict before commitment.
-- Not reopened: captures of unchanged theory, example and simulation views.
+Cyclotron figure (diff and before/after sheet, fi): blue path now matches the velocity colour, green B the field colour; legible, discloses nothing. Simulation readout strings (diff): F_m is labelled as computed at launch speed, so it is not read as the force at the current speed; Finnish fi/fi-easy lukemat and the slit term (raon) read correctly. Simulation not rerun. Judged only the changes against origin/claude/yhteisjuna-9 (coordinator's brief), with their context; unchanged material was not re-reviewed.
+Second delta: lesson.md regenerated; only the q > 0 label moved, legible and clear of the path (comparison sheet).

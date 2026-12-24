@@ -84,7 +84,7 @@ $$
 **Find:** the change in internal energy $\Delta U$ in joules with its sign
 **Principle:** Energy is conserved, so the heat supplied to the air is divided into a change in internal energy and the work done by the air: the first law $\Delta U = Q + W$, where $W$ is the work done on the air.
 
-The piston moves lightly, so the pressure stays constant. The air expands and does the work $p\,\Delta V$, so the work done on it is $W = -p\,\Delta V$.
+The piston moves freely, so the pressure stays constant. The air expands and does the work $p\,\Delta V$, so the work done on it is $W = -p\,\Delta V$.
 **Formula:** $$\begin{aligned} \Delta U &= Q + W \\
 W &= -p\,\Delta V \\
 \Delta U &= Q - p\,\Delta V
@@ -220,7 +220,7 @@ $$
 ## fy3-11-L2-05
 **Given:** heat of combustion of the fuel $H = 43\,\text{MJ/kg}$. Power and consumption: $20.0\,\text{kW}$ and $7.9\,\text{kg/h}$; $40.0\,\text{kW}$ and $11.6\,\text{kg/h}$; $60.0\,\text{kW}$ and $16.0\,\text{kg/h}$; $80.0\,\text{kW}$ and $22.5\,\text{kg/h}$
 **Find:** the greatest efficiency $\eta$ of the engine as a percentage
-**Principle:** The engine is a heat engine, and its efficiency is the share of the power released in the burning of the fuel that becomes mechanical power. The fuel power is the consumption times the heat of combustion. The efficiency is calculated separately for each load, and the greatest is chosen.
+**Principle:** The engine is a heat engine, and its efficiency is the share of the power released in the burning of the fuel that becomes mechanical power. The fuel power $P_1$ is the consumption times the heat of combustion. The efficiency is calculated separately for each load, and the greatest is chosen.
 **Formula:** $$\begin{aligned} \eta &= \dfrac{P}{P_1} \\
 P_1 &= q_m H \\
 \eta &= \dfrac{P}{q_m H}
@@ -365,7 +365,7 @@ This fits air: for a diatomic gas at constant pressure the share of the work is 
 To bring the piston back to the start, the air has to be cooled and compressed, and in the cooling heat is transferred to the colder surroundings.
 
 The work share $29\,\%$ of one expansion is therefore not the efficiency of a cycle: that is $\eta = W/Q_1$, where the work is $W = Q_1 - Q_2$.
-**Reasonableness:** The change in internal energy is positive and smaller than the heat, $0 < 740\,\text{J} < 1040\,\text{J}$, as it should be when a gas expands and receives heat. Energy balance: $740\,\text{J} + 300\,\text{J} = 1040\,\text{J}$. The speed of the piston, $3.0\,\text{cm/s}$, is slow, so the motion of a lightly moving piston is calm.
+**Reasonableness:** The change in internal energy is positive and smaller than the heat, $0 < 740\,\text{J} < 1040\,\text{J}$, as it should be when a gas expands and receives heat. Energy balance: $740\,\text{J} + 300\,\text{J} = 1040\,\text{J}$. The speed of the piston, $3.0\,\text{cm/s}$, is slow, so the motion of the light piston is calm.
 
 ## fy3-11-L2-08
 **Find:** which engine has the greater efficiency $\eta$ and why.

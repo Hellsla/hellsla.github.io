@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 328f42eda8a13503
+CONTENT-HASH: 5e4b3ec546c161ed
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] aligned Kaava blocks — rows with stacked fractions sit tight against the next row (e.g. the dB block); legible, only subtle spacing — optional: a little more row spacing in the shared aligned-block style.
 
 ## Checked
-- fy7-16 captures open-exercises-L3-1280-3 (six-row power chain in Kaava, aligned, nothing clipped) and open-exercises-L2-1280-9 (four-row dB Kaava, equals signs aligned).
-- Delta: the other changed Kaava blocks use the same markup; layout around them survived.
+- Re-stamp: charger-points at 390 px after the title and receiver-label move; titles and labels clearly apart, nothing clipped.
+- Delta only: charger-points figure (fi-easy) rendered in the task card at 390 px: enlarged labels readable, colon spacing fixed, nothing clipped. Moved receiver-coil label judged from c2-syklotroni-laturi.png: clear of the figure, leader line reads.
+- Task and solution text unchanged, not reread.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

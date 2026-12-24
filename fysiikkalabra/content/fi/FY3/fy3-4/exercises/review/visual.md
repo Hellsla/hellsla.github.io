@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 11e8b3c1e37e8ad7
+CONTENT-HASH: 265cacc52f973511
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] solutions.md fy3-4-L1-09, Mallivastaus — perustelee yhä "lähempänä arvoa 10^7 kuin arvoa 10^6", ei Periaate-kohdan säännöllä — kirjoita "kerroin $9{,}81$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{Pa}$".
 
 ## Checked
-- Delta: the changed sentence(s) in the worked solution fy3-4-L1-09. Finnish changed sentences read naturally.
-- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
-- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
+- Delta (swapped volumes in the 5-16 table): open-exercises-L2-1280-5 (table and solution), -6, -7.
+- Table, decimal commas and solution volumes render consistently; nothing clipped. Contact sheets not opened.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

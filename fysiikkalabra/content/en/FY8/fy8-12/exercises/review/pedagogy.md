@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 43c972323ddebaa0
+CONTENT-HASH: 50961eac67454da8
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- The diff only changes decimal commas to points in two solutions (2.5, 0.17678, 141.42, 3.9120 and so on); numbers, steps, answers and tolerances are unchanged.
-- Both solutions still show conversions, substitution, answer and reasonableness check in order, and each can be followed.
-- Rounding explanations (two significant figures; round up to the safe side) are intact.
+- Delta: tolerances of L3-04 (12.0 mm) and L3-05 (3.0 kBq) tightened to 0.02 (relative).
+- L3-04: the five half-value thicknesses from the table (12.32, 11.87, 11.89, 11.93, 11.93 mm) average 12.0 mm; ±0.24 mm is enough for a correct calculation and still rejects other table materials.
+- L3-05: unrounded work gives 3.00 kBq, and rounding the transmission to 0.36 or 0.37 stays inside ±0.06 kBq.
+- L3-05 without the background subtraction gives about 3.08 kBq, which is now not accepted; this tests the intended step.
+- The added strings in figures.json are teacher-approved figure translations, not re-judged.
 - Hash identical at start and end.

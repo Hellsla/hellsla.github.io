@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8714d203727c4572
+CONTENT-HASH: d063b07795a84415
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- solutions.md fy4-s2 c, Sijoitus — the Kaava ends in $v = \sqrt{\dfrac{2\,(mgh - F_\text{vast}\,s)}{m}}$, but the substitution first computes $E_\text{k} = 8745\,\text{J}$ and then $v = \sqrt{2E_\text{k}/m}$; substitute into the last symbolic form: $v = \sqrt{\dfrac{2\,(13\,979\,\text{J} - 5234\,\text{J})}{95\,\text{kg}}}$.
-- solutions.md fy4-s1 c, Kaava — the line "$a$ = suoran kulmakerroin" lives in Periaate and Kuvaajan lukeminen; say once in Kaava that $a$ is the slope read in the previous row, so the chain from graph to $\mu = \dfrac{g\sin\alpha - a}{g\cos\alpha}$ is unbroken.
-- solutions.md fy4-s3 e — the second and third assumptions ("kitkakerroin $0{,}75$", "pyörät lukossa") each state a direction but only the first is quantified; one number for the second ($\mu = 0{,}6$ gives $v_\text{B} \approx 12\,\text{m/s}$) would show the margin to the $40\,\text{km/h}$ limit.
+- content/fi/FY4/sovella/tasks.json (fy4-s2 c–d) — "each instructor's model" is unclear: the first instructor claimed the frictionless speed in the intro but the constant-force estimate in c — name the two models in d and ask what speed the design should rest on, and why.
+- content/fi/FY4/sovella/solutions.md (fy4-s1 e) — run A's table has constant acceleration while the extra data make it fall from about 0.43 to 0.35 m/s² over the same speeds — say that c's value is the average over that range.
+- content/fi/FY4/sovella/tasks.json (fy4-s1 e, last tick) — one tick scores both the value of the coefficient and the nature of the error — split it if points allow.
+- content/fi/FY4/sovella/tasks.json (intro) — the reasonableness request has a tick only in fy4-s3 — add one elsewhere or say it is unscored.
+
 ## Checked
-- Round 1, full (the packet gives no delta). The edited part is the Kaava step of every model solution: all start from the basic law ($\Sigma F = ma$, $F_\mu = \mu N$, $E_\text{p0} + E_\text{k0} + W = E_\text{p} + E_\text{k}$, $E_{\text{k}0} + W = E_\text{k}$, $p_\text{ennen} = p_\text{jälkeen}$, $I = \Delta p$), then solve the asked quantity in symbols (mass cancelled where it does), then substitute.
-- Numbers recomputed from the solutions: $\mu_\text{A} = 0{,}030$, $\mu_\text{B} = 0{,}045$, $\mu_\text{A,korj.} = 0{,}024$; $17{,}2\,\text{m/s}$, $29\,\text{N}$, $13{,}6\,\text{m/s}$; $7{,}86\,\text{m/s}$, $13{,}6\,\text{m/s}$, $4{,}5\,\text{kN}$, $6{,}7\,\text{mg}$: all consistent with answers.py and the rubric's tolerances.
-- Three tasks follow the module goals (graph and measurement, conservation laws, safety); authentic contexts, no formula named in the task texts, sources marked simulated or invented.
-- Progression within tasks: read data, draw force diagram, model, judge reliability; the two-model comparison in s2 d and the assumptions in s3 e train transfer.
-- Model answers are complete and followable, with Hyväksytään myös and Yleisiä virheitä per task; the force-diagram solution in s1 b explains choices (components not forces, why no forward force).
-- Finnish in the solutions correct; glossary terms kept ("liukukitka", "mekaniikan energiaperiaate", "impulssiperiaate").
-- Captures opened: content/fi/FY4/sovella/review/shots/FY4-sovella-page-390-8.png (s1 d and e, figure and formula blocks fit at 390 px) and -10.png (common mistakes and the self-assessment rows, nothing clipped). Fi only; no en or fi-easy judged here.
+- Delta review: only the change since hash 1ecc895f71e7e765 was read (commit e1f0236d30): fy4-s1 e, "laskujen toistaminen" -> "mäenlaskujen toistaminen" in tasks.json, with the nearby s1 text as context. The new wording removes a possible reading "repeating the calculations"; the demand, ticks and points are unchanged. solutions.md (e) still says "laskujen toistaminen", which reads correctly there. The files at c136763753 give the old hash: nothing else hashed differs.
+- Not re-read now; the items below and the Polish list are from the earlier full reading (hash 1ecc895f71e7e765), which covered all three tasks, parts, rubric, every solution, answers.py and figure code.
+- Unfamiliar, authentic situations with data or a report to interpret; several connected parts of rising demand; no heading or prompt names the law to use.
+- Force diagram drawn alone in s1 b, before the equations in the solution; rubric points are relevant and observable; common mistakes are real; three tasks fit a 2 op module and differ (wax data and drag, zip-line models, collision report).
+- Solution figures viewed at 390 px; page does not overflow.
+- docs/coverage/FY4.md is not in this checkout, so coverage gaps were not judged; the set does not reach buoyancy or connected bodies.

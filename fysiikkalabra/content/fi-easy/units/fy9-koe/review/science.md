@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f20fc9f44f718473
+CONTENT-HASH: 29f7de5546b25c5f
 
-Delta review of s2 d, s3 c, s4 c under B 312; the rest not re-judged.
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei estäviä.
 
 ## Polish
-None.
+- Ei huomautettavaa.
 
 ## Checked
-- s2 d: graph_read merged into error_sources (2 p) + conclusion (1 p) = 3; matches model answer (intercept about 0.4 ohm, series contact resistance, systematic, slope unchanged).
-- s3 c: new reasonableness criterion (1 p) matches the solution's check (31 425 J / 600 s is about 52 W, tens of watts; P = 1.45 W, 1.5 W). Criteria 1+1+1+1 = 4.
-- s4 c: uncertainty folded into error_sources (2 p) + suggestions (1 p) = 3; 0.001/0.054 = 1.9 %, about 2 %, matches the solution.
-- Part sums equal task points and every task totals 15 (computed from the JSON).
-- Translations are consistent with fi in all three languages.
+- Tämän version sisältö ei muuttunut (tiiviste sama). Hyötysuhteen vihjeessä Q = cmΔT ja c olivat jo eri virkkeissä, joten se vastaa korjattua lähdettä; η = 86,2 % laskettu uudelleen.

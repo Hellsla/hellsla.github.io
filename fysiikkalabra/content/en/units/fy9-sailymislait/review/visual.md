@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 53e2cd4fe7c05357
+CONTENT-HASH: dae08394d0e8aea7
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta review (23.12.2026) of tolerances (s7 a, s7 d, s8 a, s8 b now show answer fields), the impulse icon, the buffer graph (fy4-9/pysaytys-ilman) and the "difference of the energies" wording; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,6 +10,7 @@ None.
 None.
 
 ## Checked
-- Captures kuvat4/en-fy9-sailymislait-s5-a (360 px; solution crops rechecked after recapture): wrapping, formulas, units, decimal mark, language, no overflow.
-- Changed scoring details read from the source diff.
-- kuvat3/en-pyoraily~1–3: cyclist task, hints and solution; new mistake feedback from source.
+- 360 px captures, theory card (icon), s7 and s8 with the new fields, puskurit graph (hard/soft labels clear), aineisto wording.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

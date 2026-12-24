@@ -26,3 +26,14 @@ date	reviewer	from	to	base	categories
 2026-11-18	science	9939aab4e79fce7e	2aca3fef8a216bbd	807b015f793c	md-paragraphs
 2026-11-18	pedagogy	9939aab4e79fce7e	2aca3fef8a216bbd	807b015f793c	md-paragraphs
 2026-12-22	visual	c7c89a79e98c5ad2	3779f99667bcf559	42feddc133a9	answers,teacher-text
+2026-12-23	science	3779f99667bcf559	1c0aed5a079083dd	1269aefee426	teacher-text
+2026-12-23	pedagogy	3779f99667bcf559	1c0aed5a079083dd	1269aefee426	teacher-text
+2026-12-23	science	3779f99667bcf559	6289dfaaa92840a5	02fa611097f8	teacher-text
+2026-12-23	pedagogy	3779f99667bcf559	6289dfaaa92840a5	02fa611097f8	teacher-text
+2026-12-23	visual	1c0aed5a079083dd	6289dfaaa92840a5	25292cc648fc	teacher-text
+2026-12-23	visual	1c0aed5a079083dd	03f9fbe5d2834594	25292cc648fc	teacher-text
+2026-12-23	science	03f9fbe5d2834594	e3a576b8ad3939ab	a20c181b36df	teacher-text
+2026-12-23	pedagogy	03f9fbe5d2834594	e3a576b8ad3939ab	a20c181b36df	teacher-text
+2026-12-23	science	03f9fbe5d2834594	37179fcc0da257d9	a20c181b36df	figure-words-added,teacher-figure,teacher-text
+2026-12-23	pedagogy	03f9fbe5d2834594	37179fcc0da257d9	a20c181b36df	figure-words-added,teacher-figure,teacher-text
+2026-12-23	visual	e3a576b8ad3939ab	37179fcc0da257d9	c95d0a9a7069	figure-words-added,teacher-figure

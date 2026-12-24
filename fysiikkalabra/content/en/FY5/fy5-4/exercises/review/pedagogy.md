@@ -1,17 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 05a351bf9e86775d
-SCOPE: delta answers,numbers from 0531a6d54a3e8f40 base 48ff417
+CONTENT-HASH: c7b7c22d56a71a1f
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- L3-01 (greatest allowed speed): 27 km/h, tolerance 0.03 gives 26.2–27.8 km/h; the exact 27.62 is accepted and the unsafe 28 is rejected, so the safe-side rule is enforced.
-- L3-03 (smallest allowed radius): 210 m, tolerance 0.045 gives 200.6–219.5 m; the exact 201.4 is accepted and the unsafe 200 is rejected.
-- Both solutions keep the exact value, then state the rounding direction and why the opposite rounding would break the limit: a real teaching of "round toward the safe side".
-- The Answer lines still name the two significant figures; no contradiction with 27 / 210.
-- answers.py floor/ceil match the stated answers and comments.
-- Task texts, levels, data and the other solutions are untouched; my earlier PASS stands.
+- Delta only: "support force" replaces "normal force" in four hints and no "normal force" remains in the exercise files or lesson; L3-03 Reasonableness (at least 460 m, 453 m rounded up) is consistent with the safe-side rounding above and clear.

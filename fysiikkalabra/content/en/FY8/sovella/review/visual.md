@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 216bb159e1ef640d
+CONTENT-HASH: 55f971a8c0634600
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Sovella fy8-s3 'Yleisiä virheitä' (r = 5,0 and 6,0 cm, d ≈ 2,3 cm): for science: the rounded table values (5,0; 3,61) and (6,0; 4,10) give a zero crossing near d ≈ 2,4 cm, so check that 2,3 cm follows from the unrounded data. (English: same values, decimal point correct).
+- [Minor] fy8-s3-gm description (figures.json) — "A tape measure shows …", but only dimension lines are drawn — "Dimension lines show …".
+- [Minor] fy8-s3-gm at 360 px — labels r, d, r + d and "not to scale" are small (about 10–11 px) but legible.
+- [Minor] solutions.md, fy8-s2 e, Reasonableness — "the dose limit of the population" — "the dose limit for members of the public".
 
 ## Checked
-- Round 2 (full packet, only two text edits since round 1): relied on round-1 captures for figures, top, theory, sim and exercises; hash re-run at the end, unchanged.
-- Read the edited rows in context in the source: fy8-s3 common-errors bullet (b): numbers and units correct, bracket reads clearly.
-- Layout of the surrounding list/solutions rows unaffected: plain list items, KaTeX numbers with thin-space units, decimal comma, no new figure or table.
+- Every text line of packet-visual.md that differs from fi after decimal-mark normalisation; formulas of 14 or more characters were shown as a placeholder and compared mechanically with fi (same, except one fewer $r$ in en). All figure words.
+- Own captures of preview/en/FY8-sovella.html: fy8-s3-gm with task b at 360 px; the three other figures at 360 px. The 1280 px capture was made and measured (no overflow or errors) but not opened; the figure layout was viewed at 1280 px in fi.
+- No katex-error, horizontal overflow or page errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · English 4 · accessibility 4

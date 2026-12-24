@@ -1,20 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 62426f57a6cb906a
+CONTENT-HASH: c32ff3a84fb9ce8b
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:262 (Järkevyys) — on wet asphalt with μ0 ≈ 0,50 the example needs 0,51, so the grip would just fail; "pito on rajoilla" is fair, but "pito ei aivan riitä" would match the numbers exactly — optional.
-- inquiry.json pred-2 correct option — "ajautuu radan ulkoreunan yli" holds clearly above the limit; just above it (e.g. 20 m/s, r = 50 m) the sim's slide circle (51 m) stays on the asphalt. The model box and sim-spec say so; a student who tries 20 m/s in the sim could add "selvästi rajan yläpuolella" to the option — optional.
+- inquiry.json:395 (siirto, Järkevyys) — (15,3 m/s)²/12,0 m is 19,5 m/s², not 19,6; the unrounded 15,34 m/s gives 19,6 = 2g — substitute 15,34 m/s.
+- inquiry.json (exp-1 question) — the page's general ±2 % rule accepts 15,7 m/s, although the solution says it is already too much. Not Blocking: the method and √(μ₀gr) = 15,66 m/s are right, only the rounding direction differs, and the solution that opens corrects it. 16 gets "Lähellä", never "oikein".
+- inquiry.json (pred-2, right option's feedback) — after the grip fails the model's friction is perpendicular to the car's velocity, so it no longer points exactly at the track's centre — "Kitka kääntää autoa yhä sisäänpäin mutta ei riitä kääntämään sitä radan tahtiin".
 
 ## Checked
-- Recomputed in one script: worked example (15 m/s, 6000 N, μ0 = 0,5097, rounded up to 0,51 correctly as an "at least" value, a_n = 5,0 m/s², G = 11,8 kN); graph points (2,0 / 8,0 / 4,0 m/s²) and the curves' pixel scale (to scale as claimed).
-- Koe 1 table (0,5–18 m/s², 750–27 000 N, Fmax 11 772 N, grip fails between 15 and 20 m/s), numeric 19,81 m/s and both mistake values (22,15; 392,4); slide radii 79,6 m and 114,7 m.
-- Koe 2: ratio 0,920 for every mass; setup locks r, v and surface, varies m; simState has Ftarve, Fmax, pito.
-- Siirto 15,34 m/s (mistakes 18,79, 10,85); check-2 148 N (150 N within tolerance; mistakes 47,1 and 294 N); check-3 T = 0,765 N, N = 1,67 N; exit ticket factor 9.
-- sim.js: a_n = v²/r, N = mg, grip test m v²/r ≤ μ0 mg; sliding keeps speed v and turns at μ0 g/v towards the turn's centre (sign checked, CCW); velocity and acceleration arrows' screen directions correct; friction arrow length and bar scale with G. Limits (friction kept at μ0 mg while sliding, not to scale) stated in the model box.
-- Force-diagram figures: kaarre, esimerkki (F_μ ≈ 0,51 G drawn), nyppylä (N ≈ 0,6 G and 1,4 G), Etsi virhe (F_kp up, N < G), four Valitse options (exactly one right, each wrong one has one error), check-1 options; only real interaction forces, a_n drawn apart in orange.
-- Every prediction has exactly one correct option; all distractor feedback correct and names the mechanism (no outward force; Δv direction; mass cancels).
-- Centrifugal force handled correctly (inertial frame, pseudo-force only in a rotating frame); keskeisvoima as a sum of real forces, consistent with glossary.
-- Friction terms per P8 (lepokitka, täysin kehittynyt lepokitka eli lähtökitka); g = 9,81 m/s².
-- Scope: no angular quantities; within FY5 "tasainen ympyräliike ja normaalikiihtyvyys".
+- Full review of the packet. The hash changed once during it (3e238f90 → c32ff3a8): the packets differ only by the removed mistake entry 16, which the page never showed.
+- The earlier Blocking is resolved: the limit 15,66 m/s is rounded down to 15,6 m/s (56 km/h). Friction needed is 7301 N at 15,6 and 7395 N at 15,7, against 7357,5 N available.
+- Answer check run in the browser with 15,6 and 2 %: 15,6, 15,66, 15,7 and 15,9 right; 16 and 15,2 close; 22,15 wrong.
+- Recomputed: 15,34 (18,79; 10,85) m/s, 148,0 N (47,12; 294,3), 0,765 N and 1,67 N, 6000 N, μ₀ ≥ 0,510, mass experiment ratio 0,920.
+- Simulation run: dry 15 m/s holds; 20 m/s slides but stays on the asphalt (52 m); 25 and 30 m/s leave it; wet 15 holds, 16 slides. Forces match mv²/r and μ₀mg.
+- Each experiment locks everything but its varied quantity; the slide's simplification is stated.
+- Theory, summary, feedback and exit ticket agree: a_n perpendicular to v, keskeisvoima a sum of real forces, keskipakoisvoima only in the rotating frame.
+- Force diagrams viewed: N < G on the crest, N > G in the dip, friction towards the centre; each wrong option has one error. Puck model judged from its code.
+- One correct option in each choice.
+- Hash the same at the end.

@@ -241,7 +241,7 @@
    "virheet": [
     {
      "id": "mp-m-ei-muunnosta",
-     "kaava": "dp * A / g"
+     "kaava": "dp * 1000 * A / g"
     },
     {
      "id": "mp-m-ei-g",

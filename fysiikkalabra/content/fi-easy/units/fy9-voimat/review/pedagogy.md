@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 1cdd0c8fdbbdfead
+CONTENT-HASH: 9d6053c518ed9be8
 
-Delta review of both changes after the merge.
+Delta review of the recalculation fixes and figure corrections of 23.12.2026 (change since claude/loppuluku-fy9-2-korjaukset), fi-easy fy9-voimat; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,4 +10,5 @@ None.
 None.
 
 ## Checked
-- Merged unit: main s4 b glare-ice answer and the branch s1 c (19,65, round up to 20°, hint) and s7 c changes are both in place and do not conflict. Main report has no open Blocking.
+- Force diagrams: the pushed force is now named with its side; one diagram captured (lentopallo, fi): recognisable, and it stands before the equation in the solution.
+- fi-easy text read in the word diff; numbers' correctness is the science role's.

@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c395bf7162fdf0e4
-SCOPE: delta added-exercise from bf5ae79a8c20ac83 base 7c23a78e2fbb
+CONTENT-HASH: 37f7b83c673600f4
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- L1-10: free fall from a 5 m tower by energy conservation suits level 1; differs from L1-09 (roller coaster, 20 m) in setting and in asking for an estimate.
-- Answer 10^1 m/s (9,9 m/s) correct; feedback numbers check (2,2 m/s; 49 m/s; 4,9·10^3).
-- Distractors are real slips (missing 2g, missing square root, cm instead of m); feedback repairs them.
-- Solution staged; 10 m/s = 36 km/h sanity check is sound.
-- Finnish correct.
+- Judged only the diff since c6e8d1d572; unchanged content rests on the previous PASS. No captures opened (text and number changes only).
+- L3-02 at 6.0 m/s: 33.165 m, rounded down to 33.1 m with a reason; the speed term (1.8 m) now exceeds the 2 % tolerance, so omitting it is no longer accepted.
+- Text, answer and solution agree.

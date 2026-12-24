@@ -647,7 +647,7 @@
         "fy3-4"
       ],
       "nimi": "Ruiskun paine",
-      "kysymys": "Ruiskun männän halkaisija on $1{,}8\\,\\text{cm}$. Mäntää painetaan voimalla $40\\,\\text{N}$. Laske nesteen paine kilopascaleina.",
+      "kysymys": "Ruiskun männän halkaisija on $1{,}8\\,\\text{cm}$. Mäntää painetaan voimalla $40\\,\\text{N}$. Laske, kuinka suuren paineen mäntä aiheuttaa nesteeseen (ylipaine) kilopascaleina.",
       "answer": 157.0,
       "unit": "kPa",
       "tolerance": 0.02,

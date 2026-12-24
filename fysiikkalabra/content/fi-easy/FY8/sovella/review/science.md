@@ -1,14 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 6da4ab8119e65683
+CONTENT-HASH: 33cae3bb736eb064
 
 ## Blocking
+None.
 
 ## Polish
-- s2 d Periaate: "Hyötysuhde kertoo, kuinka suuri osa lämmöstä muuttuu sähköksi". The fi task text says "lämpönä siirtyvästä energiasta". Write "kuinka suuri osa lämpönä siirtyvästä energiasta muuttuu sähköksi" so the versions agree (carried from round 1).
-- s3 b: `graph_read` (fitted line) and Hyväksytään myös (two distant data points) should say the same.
+- figures.json, fy8-s3-gm alt text: says "Mittanauha", but the figure draws dimension lines, no tape measure.
+- solutions.md s1 "Hyväksytään myös": "Sitten ne verrataan annettuihin aallonpituuksiin" → "Sitten niitä verrataan …".
+- s2 d Periaate and task text (carried): "kuinka suuri osa lämmöstä muuttuu sähköksi" → "kuinka suuri osa lämpönä siirtyvästä energiasta …".
+- s3 c Kysytty (carried): names the more uncertain point and leaves out the other cause of uncertainty, unlike the task.
+- s3 b tick 4 detail (carried): omits the ratio of two distant points, which the tick accepts.
 
 ## Checked
-- The hash was 6da4ab8119e65683 at the start and at the end. Full review (round 2). The only content change since round 1 is the s3 Yleisiä virheitä line.
-- **The round-1 finding is fixed.** "pisteistä $r = 5{,}0\,\text{cm}$ ja $6{,}0\,\text{cm}$ tulee $d \approx 2{,}3\,\text{cm}$" is right. From the task data, $1/\sqrt{R} = 3{,}609$ and $4{,}101 \cdot 10^{-2}\,\sqrt{\text{min}}$ give $d = 2{,}34\,\text{cm}$, against the fitted $1{,}31\,\text{cm}$. It is the same pair as fi.
-- A script compared the numbers of tasks.json and solutions.md, task by task, with the Finnish version. The only difference is the extra "4" in "helium-4-ytimessä" (s4 b), so no number differs. I recomputed the Finnish numbers from the task data with my own formulas (s1–s5), and all of them agree with answers.py.
-- The added explanations, conditions and rounding reasons are as in round 1: correct and in agreement with fi. There is no "lämmöksi". The rubric totals 84 points (practice.py check OK).
+- Scope of reading: I read every line of tasks.json and solutions.md that differs from the Finnish set and compared it with the Finnish line. The Finnish side was read with its formulas masked; the numbers were compared by script. The identical lines I did not reread: they were read by the fi science reviewer (PASS, content/fi/FY8/sovella/review/science.md, hash 888c466401bf04cb) and matched to this set by diff. My own diff found no differing line missing from my list.
+- Meaning: the differing lines say the same physics as the Finnish ones, in shorter sentences. The added explanations (ionisaatio, hyötysuhde, painotuskertoimet, annosnopeus, fissio and others) are right for the level.
+- Numbers: the same as in Finnish in every differing passage; some only sit in a neighbouring paragraph, and "helium-4" is written once more.
+- Own script from the task data, mine / task: s1 a 295.9/296 nm, b 1193/1190, d 1107/1110 nm; s2 a 5.594/5.59 MeV, b 3.52/3.5 kg and 83.3/83 %, d 1791/1790 W and 98.5/98 W, e 0.566/0.57 mSv; s3 b 1.31/1.3 cm, d 36.3/36 cm and 0.23/0.2 µSv/h; s4 b 7.16/7.2, c 135 s after 1 s, d 270 s; s5 a 3.67/3.7 %, c 3.49/3.5 a.
+- Points equal the criteria in every part (84 in all); practice.py check: OK.
+- Figure fy8-s3-gm in s3 b, judged from its code, not rendered by me: r runs from the source to the window, d from the window to the detection point inside the tube, r + d over both, as in R = K/(r + d)². No value of d is given, and it says it is not to scale. The easy alt text matches the Finnish.
+- The hash was the same at the start and the end.

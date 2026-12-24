@@ -101,8 +101,8 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Laserin säde kulkee hilan läpi varjostimelle. Muuta hilan viivatiheyttä, valon aallonpituutta ja varjostimen etäisyyttä ja seuraa, mihin valopisteet osuvat.",
-      "howto": "Säädä hilan viivatiheyttä $N$ eli viivojen määrää millimetrillä, laserin aallonpituutta $\\lambda$ ja varjostimen etäisyyttä $L$ hilasta. Kuva on ylhäältä: laser on vasemmalla, hila sen edessä ja varjostin oikealla. Varjostimen asteikko näyttää etäisyyden $x$ keskimaksimista senttimetreinä. Kaari näyttää ensimmäisen kertaluvun kulman $\\theta_1$ säteen suunnasta. Himmeä säde, joka ei osu varjostimeen, on maksimi, joka menee varjostimen reunan ohi. Lukemista näet hilavakion $d$, kahden ensimmäisen kertaluvun kulmat ja etäisyydet sekä maksimien määrän.",
-      "model": "Laserin säde tulee kohtisuoraan hilaan, ja varjostin on kohtisuorassa säteeseen nähden. Valo on yhtä aallonpituutta. Kuva on mittakaavassa: varjostin on $1{,}80\\,\\text{m}$ leveä. Malli laskee vain maksimien suunnat. Korkeampien kertalukujen pisteiden himmeneminen on vain havainnollistus, ei laskettu arvo, eikä mallissa näy rakojen leveyden vaikutusta. Lukemat ovat mallin laskemia arvoja, eivät mittauksia.",
+      "howto": "Säädä hilan viivatiheyttä $N$ eli viivojen määrää millimetrillä, laserin aallonpituutta $\\lambda$ ja varjostimen etäisyyttä $L$ hilasta. Kuva on ylhäältä: laser on vasemmalla, hila sen edessä ja varjostin oikealla. Varjostimen asteikko näyttää etäisyyden $x$ keskimaksimista senttimetreinä. Kaari näyttää ensimmäisen kertaluvun kulman $\\theta_1$ säteen suunnasta. Himmeä säde, joka ei osu varjostimeen, on maksimi, joka menee varjostimen reunan ohi. Lukemista näet hilavakion $d$, kahden ensimmäisen kertaluvun kulmat ja etäisyydet sekä maksimien määrän. *Raot* valitsee hilan, kaksi rakoa tai yhden raon. Kuvaaja näyttää valon intensiteetin varjostimella.",
+      "model": "Laserin säde tulee kohtisuoraan hilaan, ja varjostin on kohtisuorassa säteeseen nähden. Valo on yhtä aallonpituutta. Kuva on mittakaavassa: varjostin on $1{,}80\\,\\text{m}$ leveä. Hilatilassa malli laskee vain maksimien suunnat. Korkeampien kertalukujen pisteiden himmeneminen on vain havainnollistus, ei laskettu arvo, eikä hilatilassa näy rakojen leveyden vaikutusta. Kahden raon ja yhden raon tiloissa kuvaaja näyttää mallin laskeman intensiteetin kaukana raoista. Intensiteetti on ilmoitettu suhteessa kuvion suurimpaan arvoon, joten kuvaaja ei näytä, että kapeampi rako himmentää kuviota. Rakoja ei ole piirretty mittakaavassa. Lukemat ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Hilavakio lasketaan viivatiheydestä:\n\n$$d = \\frac{1\\,\\text{mm}}{N}$$\n\nKertaluvun $k$ maksimi on suunnassa, jolle $d\\sin\\theta = k\\lambda$. Maksimi syntyy vain, kun $k\\lambda < d$, joten maksimeja on $2k_\\text{max} + 1$, missä $k_\\text{max}$ on suurin tämän ehdon täyttävä kokonaisluku. Varjostimella maksimin etäisyys keskimaksimista on $x = L\\tan\\theta$."
     },
     {
@@ -112,16 +112,19 @@
       "title": "Koe 1: hilan viivatiheys",
       "intro": "Testaa ennuste 1. Aallonpituus on $650\\,\\text{nm}$ ja varjostimen etäisyys $1{,}00\\,\\text{m}$; muuta vain viivatiheyttä $N$. Kirjaa ainakin arvot $300$, $600$ ja $1000$. Seuraa kulmaa $\\theta_1$ ja etäisyyttä $x_1$.",
       "initial": {
+        "raot": "hila",
         "N": 300,
         "lambda": 650,
-        "L": 1.0
+        "L": 1
       },
       "locked": [
+        "raot",
         "lambda",
         "L"
       ],
       "vary": "N",
       "names": {
+        "raot": "raot",
         "N": "viivatiheys N",
         "lambda": "aallonpituus λ",
         "L": "varjostimen etäisyys L"
@@ -169,16 +172,19 @@
       "title": "Koe 2: aallonpituus",
       "intro": "Testaa ennuste 2. Hilassa on $600$ viivaa millimetrillä, ja varjostimen etäisyys on $1{,}00\\,\\text{m}$; muuta vain aallonpituutta $\\lambda$. Kirjaa ainakin sininen $450\\,\\text{nm}$, vihreä $532\\,\\text{nm}$ ja punainen $650\\,\\text{nm}$.",
       "initial": {
+        "raot": "hila",
         "N": 600,
         "lambda": 450,
-        "L": 1.0
+        "L": 1
       },
       "locked": [
+        "raot",
         "N",
         "L"
       ],
       "vary": "lambda",
       "names": {
+        "raot": "raot",
         "N": "viivatiheys N",
         "lambda": "aallonpituus λ",
         "L": "varjostimen etäisyys L"
@@ -230,16 +236,19 @@
       "title": "Lisäkoe: varjostimen etäisyys",
       "intro": "Hilassa on $300$ viivaa millimetrillä, ja aallonpituus on $650\\,\\text{nm}$; muuta vain varjostimen etäisyyttä $L$. Kirjaa ainakin arvot $0{,}50\\,\\text{m}$, $1{,}00\\,\\text{m}$ ja $2{,}00\\,\\text{m}$. Muuttuuko kulma $\\theta_1$, ja miten etäisyys $x_1$ muuttuu?",
       "initial": {
+        "raot": "hila",
         "N": 300,
         "lambda": 650,
         "L": 0.5
       },
       "locked": [
+        "raot",
         "N",
         "lambda"
       ],
       "vary": "L",
       "names": {
+        "raot": "raot",
         "N": "viivatiheys N",
         "lambda": "aallonpituus λ",
         "L": "varjostimen etäisyys L"

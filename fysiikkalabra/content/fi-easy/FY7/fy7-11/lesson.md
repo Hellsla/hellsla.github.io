@@ -22,7 +22,7 @@ Taulukon aallonpituudet ovat tyhjiössä. Kun valo menee rajapinnan läpi, sen t
 
 Veden taitekertoimet lämpötilassa $20\,{}^\circ\text{C}$: M. Daimon ja A. Masumura, *Applied Optics* 46, 2007. Kruunulasin N-BK7 taitekertoimet: SCHOTT AG, optisten lasien luettelo, 2017.
 
-<figure class="unit-photo"><img src="pics/fy7/prism-dispersion.webp" alt="Seinällä on valojuova, jossa on sateenkaaren värit."><figcaption>Valkoinen valo on kulkenut prisman läpi. Prisma taittaa sinistä valoa enemmän kuin punaista. Siksi värit erottuvat toisistaan.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/prism-dispersion.webp" alt="Seinällä on valojuova, jossa on sateenkaaren värit."><figcaption>Valkoinen valo on kulkenut prisman läpi. Prisma taittaa violettia ja sinistä valoa enemmän kuin punaista. Siksi värit erottuvat toisistaan spektriksi.</figcaption></figure>
 
 ```pysahdy
 Valkoinen valo tulee ilmasta kruunulasiin. Kumpi väri hidastuu lasissa enemmän, punainen vai violetti? Miksi?
@@ -320,6 +320,6 @@ Kolmas virhe on ajatella, että sateenkaari on esine, joka on tietyssä paikassa
 - Sateenkaaressa valo taittuu pisaraan, heijastuu sen takapinnasta ja taittuu ulos. Punainen näkyy noin $42^\circ$:n kulmassa ja violetti noin $40{,}6^\circ$:n kulmassa vastapisteestä, joten punainen on ulkoreunalla.
 - Sateenkaari näkyy, kun aurinko on selän takana ja alle $42^\circ$:n korkeudella. Sivukaaressa valo heijastuu kahdesti, ja värit ovat päinvastaisessa järjestyksessä.
 
-<svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: puutarhassa kastellaan nurmikkoa letkulla. Vesisuihkun pisaroissa näkyy pieni sateenkaari, kun aurinko paistaa kastelijan selän takaa." style="max-width:100%;font-size:24px">
+<svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: puutarhassa kastellaan nurmikkoa letkulla. Kastelija seisoo selin katsojaan. Aurinko paistaa hänen selkänsä takaa. Hänen edessään vesisuihkun pisaroissa näkyy pieni sateenkaari." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-11-scene.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>
 </svg>

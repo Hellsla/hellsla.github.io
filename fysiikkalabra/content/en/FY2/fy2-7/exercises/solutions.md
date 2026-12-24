@@ -286,11 +286,11 @@ The loss is not the disappearance of energy: electrical energy is converted into
 About $4\,\%$ of the sent energy is lost in the electricity grid, and that is why a high voltage, which reduces the current, reduces the loss.
 
 ## fy2-7-L3-04
-**Given:** from the table, the loss powers: external walls $2.4\,\text{kW}$, roof (top-floor ceiling) $1.5\,\text{kW}$, windows $1.8\,\text{kW}$; reductions $50\,\%$, $60\,\%$ and $40\,\%$; loss of the district heating network $9.0\,\%$ of the sent energy; time $t = 5000\,\text{h}$
+**Given:** from the table, the loss powers: external walls $2.4\,\text{kW}$, roof (top-floor ceiling) $1.5\,\text{kW}$, windows $1.8\,\text{kW}$; reductions $50\,\%$, $60\,\%$ and $40\,\%$; loss of the district heating network $20\,\%$ of the sent energy; time $t = 5000\,\text{h}$
 **Find:** the energy that the best improvement saves at the heating plant in megawatt-hours; the justification of the choice
 **Principle:** An improvement reduces the loss power by a certain share, and energy is obtained from power and time. The saving of the house is heat that has arrived. The loss of the network is calculated from the sent energy, so the saving of the heating plant is the saving of the house divided by the efficiency.
 **Formula:** $\Delta P = r\, P_\text{loss}$, $\Delta E_\text{house} = \Delta P\, t$ and $\eta = \dfrac{E_\text{arrived}}{E_\text{sent}}$, so $\Delta E_\text{plant} = \dfrac{\Delta E_\text{house}}{\eta} = \dfrac{r\, P_\text{loss}\, t}{\eta}$
-**Conversions:** $\eta = 100\,\% - 9.0\,\% = 91.0\,\% = 0.910$ and $r$ is the reduction as a decimal number, for example $50\,\% = 0.50$. A kilowatt times an hour is directly a kilowatt-hour, and $1000\,\text{kWh} = 1\,\text{MWh}$.
+**Conversions:** $\eta = 100\,\% - 20\,\% = 80\,\% = 0.80$ and $r$ is the reduction as a decimal number, for example $50\,\% = 0.50$. A kilowatt times an hour is directly a kilowatt-hour, and $1000\,\text{kWh} = 1\,\text{MWh}$.
 **Substitution:** A: $\Delta P = 0.50 \cdot 2.4\,\text{kW} = 1.2\,\text{kW}$ and $\Delta E_\text{house} = 1.2\,\text{kW} \cdot 5000\,\text{h} = 6000\,\text{kWh}$. B: $$
 \begin{aligned}
 &0.40 \cdot 1.8\,\text{kW} \cdot 5000\,\text{h} \\
@@ -301,21 +301,21 @@ $$. C: $$
 &0.60 \cdot 1.5\,\text{kW} \cdot 5000\,\text{h} \\
 &= 4500\,\text{kWh}
 \end{aligned}
-$$. A saves the most, and $\Delta E_\text{plant} = \dfrac{0.50 \cdot 2.4\,\text{kW} \cdot 5000\,\text{h}}{0.910} = \dfrac{6.0\,\text{MWh}}{0.910} = 6.593\,\text{MWh}$
-**Answer:** $6.6\,\text{MWh}$, two significant figures as in the loss power $2.4\,\text{kW}$.
+$$. A saves the most, and $\Delta E_\text{plant} = \dfrac{0.50 \cdot 2.4\,\text{kW} \cdot 5000\,\text{h}}{0.80} = \dfrac{6.0\,\text{MWh}}{0.80} = 7.5\,\text{MWh}$
+**Answer:** $7.5\,\text{MWh}$, two significant figures as in the loss power $2.4\,\text{kW}$.
 
 Choice: insulating the external walls, because the loss power of the walls is the greatest and its reduction of $50\,\%$ is large, so the saving of $6000\,\text{kWh}$ beats improvements B ($3600\,\text{kWh}$) and C ($4500\,\text{kWh}$).
 
-The extra saving of the plant is a result of this model: it follows from the assumption that the loss of the network is always $9.0\,\%$ of the sent energy. The loss of a real pipe depends mainly on its temperature and hardly at all on the demand of one house, so in practice the extra saving may be smaller. In the model the saving of the plant is greater than the saving of the house, because the heat that the house needs passes through the network: when the house needs $6.0\,\text{MWh}$ less, the plant also saves the part that would be lost on the way.
+The extra saving of the plant is a result of this model: it follows from the assumption that the loss of the network is always $20\,\%$ of the sent energy. The loss of a real pipe depends mainly on its temperature and hardly at all on the demand of one house, so in practice the extra saving may be smaller. In the model the saving of the plant is greater than the saving of the house, because the heat that the house needs passes through the network: when the house needs $6.0\,\text{MWh}$ less, the plant also saves the part that would be lost on the way.
 
 The improvement should be aimed at the greatest loss, and in reality the price and the effect on living also influence the decision.
 
 **Reasonableness:** The part of the saving that is the loss of the network is $$
 \begin{aligned}
-&6.593\,\text{MWh} - 6.0\,\text{MWh} \\
-&= 0.593\,\text{MWh}
+&7.5\,\text{MWh} - 6.0\,\text{MWh} \\
+&= 1.5\,\text{MWh}
 \end{aligned}
-$$, and $0.593\,\text{MWh} : 6.593\,\text{MWh} = 0.090 = 9.0\,\%$, as the loss of the network. The total loss power of the house, $8.0\,\text{kW}$, is more than $1.2\,\text{kW}$, so the saving is a sensible part of it.
+$$, and $1.5\,\text{MWh} : 7.5\,\text{MWh} = 0.20 = 20\,\%$, as the loss of the network. The total loss power of the house, $8.0\,\text{kW}$, is more than $1.2\,\text{kW}$, so the saving is a sensible part of it.
 
 ## fy2-7-L3-05
 **Given:** from the table, the durations of the periods $7$, $5$, $7$ and $5\,\text{h}$, the fed-in powers $18$, $42$, $50$ and $66\,\text{MW}$, and the loss shares $1.5\,\%$, $3.5\,\%$, $4.2\,\%$ and $5.5\,\%$

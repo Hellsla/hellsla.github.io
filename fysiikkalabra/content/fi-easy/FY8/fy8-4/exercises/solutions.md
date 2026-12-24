@@ -125,7 +125,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 \end{aligned}
 $$, joten $hf = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 3{,}6118 \cdot 10^{-19}\,\text{J}$ ja $P = 2{,}40 \cdot 10^4\,\tfrac{1}{\text{s}} \cdot 3{,}6118 \cdot 10^{-19}\,\text{J} = 8{,}668 \cdot 10^{-15}\,\text{W}$
 **Vastaus:** $8{,}67 \cdot 10^{-15}\,\text{W}$, kolme merkitsevää numeroa kuten fotonimäärässä $2{,}40 \cdot 10^4$ ja aallonpituudessa $550\,\text{nm}$.
-**Järkevyys:** Teho on äärimmäisen pieni, yli satatuhatta kertaa pienempi kuin yksi miljardisosa wattia. Tällainen valo on silmälle näkymättömän heikkoa. Tarkistus toisin päin: $\tfrac{8{,}668 \cdot 10^{-15}\,\text{W}}{3{,}6118 \cdot 10^{-19}\,\text{J}} = 2{,}40 \cdot 10^4\,\tfrac{1}{\text{s}}$.
+**Järkevyys:** Teho on vain noin $10^{-14}\,\text{W}$. Valo on siis hyvin heikkoa. Tarkistus toisin päin: $\tfrac{8{,}668 \cdot 10^{-15}\,\text{W}}{3{,}6118 \cdot 10^{-19}\,\text{J}} = 2{,}40 \cdot 10^4\,\tfrac{1}{\text{s}}$.
 
 ## fy8-4-L3-01
 **Annettu:** aallonpituus $\lambda = 589\,\text{nm}$, atomin massa $m = 3{,}82 \cdot 10^{-26}\,\text{kg}$, alkunopeus $v_0 = 3{,}00 \cdot 10^2\,\text{m/s}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$
@@ -242,7 +242,7 @@ $$. Keskikaistan osuus pysyy noin puolessa kaikista osumista ($44\,\%$, $49{,}6\
 Suoran kulmakerroin on siis $k \approx 2{,}43\,\text{pm}$ (sovituksesta tarkemmin $2{,}426\,\text{pm}$). Kulmakerroin kertoo aallonpituuden muutoksen, kun $1 - \cos\theta = 1$, eli kulmalla $\theta = 90\,{}^\circ$. Se on sama vakio kaikilla kulmilla.
 **Kaava:** $\Delta\lambda = k \cdot (1 - \cos\theta)$, missä $k$ on suoran kulmakerroin
 **Muunnokset:** Ei tarvita. Kaikki aallonpituudet ovat pikometreinä. Luvulla $1 - \cos\theta$ ei ole yksikköä.
-**Sijoitus:** Kulmalla $\theta = 180\,{}^\circ$ on $\cos 180\,{}^\circ = -1$. Siis $1 - \cos\theta = 2$ ja $\Delta\lambda = 2{,}426\,\text{pm} \cdot 2 = 4{,}852\,\text{pm}$. Kulmakerroin $2{,}426\,\text{pm}$ on sovitus suoraan, joka kulkee origon kautta, kaikkiin viiteen pisteeseen. Luku $2$ on hieman suurimman mitatun pisteen ($1{,}866$) ulkopuolella. Tulos on siis suoran jatke. Jatke on perusteltu, koska pisteet ovat suoralla ja suora kulkee fysiikan takia origon kautta.
+**Sijoitus:** Kulmalla $\theta = 180\,{}^\circ$ on $\cos 180\,{}^\circ = -1$. Siis $1 - \cos\theta = 2$ ja $\Delta\lambda = 2{,}426\,\text{pm} \cdot 2 = 4{,}852\,\text{pm}$. Kulmakerroin $2{,}426\,\text{pm}$ saadaan, kun kaikkiin viiteen pisteeseen sovitetaan suora, joka kulkee origon kautta. Luku $2$ on hieman suurimman mitatun pisteen ($1{,}866$) ulkopuolella. Tulos on siis suoran jatke. Jatke on perusteltu, koska pisteet ovat suoralla ja suora kulkee fysiikan takia origon kautta.
 **Vastaus:** $4{,}85\,\text{pm}$. Aallonpituuden muutokset tunnetaan noin $0{,}01\,\text{pm}$:n tarkkuudella, joten kolme merkitsevää numeroa on perusteltu.
 **Järkevyys:** Kuvaajan suurin piste $\theta = 150\,{}^\circ$ antaa $4{,}55\,\text{pm}$. Takaisinsironta on vielä suurempi kulma, joten arvon pitää olla vähän suurempi: $4{,}85\,\text{pm}$. Aallonpituus kasvaa vain noin $\tfrac{4{,}85}{71{,}10} \approx 6{,}8\,\%$. Sironneen fotonin aallonpituus on siis noin $75{,}95\,\text{pm}$.
 
@@ -353,6 +353,7 @@ E_\text{k} &= 2{,}794 \cdot 10^{-15}\,\text{J} \\
 &= 854\,\text{eV}
 \end{aligned}
 $$.
+<svg data-fig="fy8-4/liikemaarat"></svg>
 **Vastaus:** $1{,}57 \cdot 10^{-23}\,\text{kg}\cdot\text{m/s}$, kolme merkitsevää numeroa. Aallonpituuden muutos $$
 \begin{aligned}
 \Delta\lambda &= 0{,}07476\,\text{nm} - 0{,}07110\,\text{nm} \\
@@ -360,13 +361,13 @@ $$.
 &= 3{,}66\,\text{pm}
 \end{aligned}
 $$ tunnetaan kolmella numerolla. Liike-energian kaksi arvoa, $850\,\text{eV}$ ja $854\,\text{eV}$, poikkeavat toisistaan vain noin $0{,}5\,\%$. Ne sopivat siis yhteen: liikemäärän säilyminen ja energian säilyminen antavat saman tuloksen. Pieni ero johtuu siitä, että aallonpituuden muutos $3{,}66\,\text{pm}$ tunnetaan vain kolmen numeron tarkkuudella.
-**Järkevyys:** Kolmion sivun $p_\text{e}$ pitää olla suurempi kuin fotonien liikemäärien erotus ja pienempi kuin niiden summa: $0{,}456 \cdot 10^{-23} < 1{,}575 \cdot 10^{-23} < 1{,}818 \cdot 10^{-23}$ (yksikkö $\text{kg}\cdot\text{m/s}$). Kulma $120\,{}^\circ$ on lähellä takaisinsirontaa. Tulos on siksi lähempänä summaa, kuten pitääkin. Elektroni sai noin $850\,\text{eV}$. Se on noin $5\,\%$ tulevan fotonin energiasta $17{,}4\,\text{keV}$ ($E = \dfrac{hc}{\lambda} = 2{,}794 \cdot 10^{-15}\,\text{J}$). Aallonpituus kasvoi myös noin $5\,\%$, joten luvut ovat samaa suuruusluokkaa.
+**Järkevyys:** Kolmion sivun $p_\text{e}$ pitää olla suurempi kuin fotonien liikemäärien erotus ja pienempi kuin niiden summa: $0{,}046 \cdot 10^{-23} < 1{,}575 \cdot 10^{-23} < 1{,}818 \cdot 10^{-23}$ (yksikkö $\text{kg}\cdot\text{m/s}$). Kulma $120\,{}^\circ$ on lähellä takaisinsirontaa. Tulos on siksi lähempänä summaa, kuten pitääkin. Elektroni sai noin $850\,\text{eV}$. Se on noin $5\,\%$ tulevan fotonin energiasta $17{,}4\,\text{keV}$ ($E = \dfrac{hc}{\lambda} = 2{,}794 \cdot 10^{-15}\,\text{J}$). Aallonpituus kasvoi myös noin $5\,\%$, joten luvut ovat samaa suuruusluokkaa.
 
 ## fy8-4-L1-09
 **Annettu:** kuvasta luettu vihreän viivan aallonpituus $\lambda = 546\,\text{nm}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$
 **Kysytty:** vihreän viivan fotonin liikemäärä $p$ yksikössä $10^{-27}\,\text{kg}\cdot\text{m/s}$
 **Periaate:** Fotonilla ei ole massaa, mutta sillä on liikemäärä. Liikemäärä riippuu vain aallonpituudesta. Viivan kaikilla fotoneilla on sama aallonpituus. Siksi yhden fotonin liikemäärä saadaan viivan aallonpituudesta.
-**Kuvaajan lukeminen:** Aallonpituusasteikon pienet jakoviivat ovat $10\,\text{nm}$ välein ja luvut $50\,\text{nm}$ välein. Vihreä viiva on luvun $550\,\text{nm}$ vasemmalla puolella, noin $4\,\text{nm}$ sen alapuolella, eli $\lambda = 546\,\text{nm}$. Muut viivat ovat violetti noin $405\,\text{nm}$, sininen noin $436\,\text{nm}$ ja keltaiset noin $577\,\text{nm}$ ja $579\,\text{nm}$. Voit olla lukemassa muutaman nanometrin pielessä. Silloin liikemäärä on silti oikein alle $1\,\%$:n tarkkuudella.
+**Kuvaajan lukeminen:** Aallonpituusasteikon pienet jakoviivat ovat $10\,\text{nm}$ välein ja luvut $50\,\text{nm}$ välein. Vihreä viiva on luvun $550\,\text{nm}$ vasemmalla puolella, noin $4\,\text{nm}$ sen alapuolella, eli $\lambda = 546\,\text{nm}$. Muut viivat ovat violetti noin $405\,\text{nm}$, sininen noin $436\,\text{nm}$ ja keltaiset noin $577\,\text{nm}$ ja $579\,\text{nm}$. Lukemasi arvo voi olla muutaman nanometrin pielessä. Silloin liikemäärä on silti oikein alle $1\,\%$:n tarkkuudella.
 **Kaava:** $p = \dfrac{h}{\lambda}$
 **Muunnokset:** $546\,\text{nm} = 546 \cdot 10^{-9}\,\text{m}$. Yksikkö: $\tfrac{\text{J}\,\text{s}}{\text{m}} = \text{kg}\cdot\text{m/s}$.
 **Sijoitus:** $$

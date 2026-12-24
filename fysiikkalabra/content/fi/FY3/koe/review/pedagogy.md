@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 75ce231c53960aec
+CONTENT-HASH: 20f525ee79c1e5f1
 
 ## Blocking
-None.
+None. The previous item (fy3-k6 e) is fixed: the impossible temperature-symmetry suggestion is gone from the conclusion criterion and the model answer, replaced by better insulation of the container. A thicker or better-insulated polystyrene container, like a lid or drying the ice, is a workable improvement that reduces the heat leak from the room.
 
 ## Polish
-- k7 b Kaava: $Q_\text{iv}$ and $Q_1$ are used without being named in Annettu/Kysytty (ilmanvaihto ja käyttövesi; taloon annettu lämpö). One short naming would help a student learning from the solution.
-- k7 e Kaava: $Q_1$ is again unnamed there; the three lines (pumppu, öljykattila, päästö) are clear but "päästökerroin" in the last row could be a symbol with its unit.
-- k2 b: Sijoitus ends at $-273\,{}^\circ\text{C}$ and Vastaus says "noin $-270$"; the rounding reason is given, but a one-clause bridge ("pyöristetään kahteen merkitsevään") would remove the jump.
-- k6 c Kaava: $k$ is introduced as the slope after $P = cm\,\Delta T/\Delta t$; fine, but naming $k$ before its use in the Kuvaajan lukeminen step would read more smoothly.
+- tasks.json and solutions.md fy3-k7 e: "pahimmassakin tapauksessa" overclaims. At a 35 % plant the pump emits about 324 kg, more than the oil boiler's 296 kg; say "with these figures".
+- tasks.json fy3-k5 c: rho g h and p1 - rho g h both round to 325 kPa, so the answer box accepts a student who stops at the hydrostatic pressure; h = 30,0 m would avoid it.
+- tasks.json fy3-k6 d: tolerance 0.09 accepts the data-book 333 kJ/kg printed in part e; 0.05 would not.
+- solutions.md fy3-k6 e: the conclusion and improvements sit inside the third error-source bullet; give them their own paragraph.
+- solutions.md fy3-k7 b: Q_P and Q_iv are not named in words; name them once.
 
 ## Checked
-- Earlier review: the Kaava step of every model answer in fy3-k2 to fy3-k7 starts from the basic law and derives the working form before any number; single-formula steps (k3 d, k5 a) are basic laws; no answer disclosed; practice.py check OK.
-- Delta (task 88.4b, fy3-k5 d): solutions.md Sijoitus "≈ 51,8 m" with LaTeX unit intact; Vastaus "enintään noin 51 m"; tasks.json units_precision "h ≈ 51,8 m, enintään noin 51 m." Diff against the base branch and HEAD shows only these three lines in fi.
-- 481 000/(947·9,81) = 51,78 m; rounding an "at most" limit down is correct (52 m gives 167 kPa < 169 kPa). No other mention of 52 m in the exam. Järkevyys (35 m + about 17 m = 52 m, 156 kPa) is still compatible as an estimate.
-- practice.py check FY3/koe: OK in fi, en and fi-easy.
+- Read in full in this language: every text field of tasks.json (through a flattened dump: intro, sections, ten choice items, k2-k7 with rubrics) and all of solutions.md (including the SVG markup).
+- git diff against HEAD for tasks.json and solutions.md: only the k6 e improvement wording changed.
+- Osa 1 distractors are real errors; Osa 2 and Osa 3 rise in demand, give the needed data and end in interpretation or evaluation; workload fits 120 minutes.
+- Not read: answers.py and figures.py source (packet shows answers.py output only). No captures or rendered page opened.

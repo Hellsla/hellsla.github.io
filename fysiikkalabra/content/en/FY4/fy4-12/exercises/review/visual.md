@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 06ba6f297e70e37e
+CONTENT-HASH: 679a8f7d2314b841
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md, "no meeting" bus and runner task (Kaava) — about 110 words in one paragraph (setup, root condition, smallest-distance derivation, result); a break before "If there is no meeting" would give one idea per paragraph.
-- [Minor] solutions.md, truck-overtaking task (Kaava) — the new relative-motion sentences and the old chain of distances run together in one paragraph; a break before "The distance of the car" would help.
-- [Minor] solutions.md, several Kaava lines — the standing opener "In uniform motion $x = x_0 + v\,t$ ..." repeats in nearly every task; consistent and correct, only slightly mechanical.
+- [Minor] fy4-12/ohitus at 360 px: the figure is about 274 px wide inside the solution card, so labels are about 11 px; readable. If redrawn some day, slightly larger label type would help (figure approved as drawn; no change asked).
 
 ## Checked
-- Opened (en, 1280 px, solutions open) fy4-12-open-exercises-L2-1280-8 (student-error task 3-14, quadratic Kaava with two display rows) and fy4-12-open-exercises-L2-1280-10 (greatest-distance task, derived Kaava and Reading the graph); read every changed Kaava and Substitution line in the diff.
-- Order is basic equations, derived formula, symbolic result, then substitution into the last symbolic form ($s_\text{min}$, $t$ via $\dfrac{v_\text{A}}{a_\text{B}}$); the subtraction signs are now written $-(-3.0\,\text{m/s})$ consistently; no clipped rows, no red KaTeX, display chains stack at the equals signs. Hash rechecked at end.
+- Only the change was reviewed, not the whole exercise set: the new figure fy4-12/ohitus in task fy4-12-L3-04 and the changed sentence "A is ahead during the whole time of the table".
+- Own Playwright captures from preview/ (built after the edit; the packet's screenshot set was stale and not regenerated): figure element at 360 px and 1280 px, the opened L3-04 solution at 1280 px (at 360 px only the figure element), the changed sentence at 360 px.
+- Labels translated, nothing clipped or overlapping; 10, 12, 5.0, 27, 147, 120 and 267 m match the solution; lengths are to scale; no KaTeX errors or horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

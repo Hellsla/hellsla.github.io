@@ -22,7 +22,11 @@
       "text": "An exerciser stretches a hand spring whose spring constant is $180\\,\\text{N/m}$ so that the spring extends $0.15\\,\\text{m}$. How much elastic potential energy is stored in the spring?",
       "answer": 2.025,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.05, "feedback": "Compare your calculation with the energy formula: are all the factors there?"},
+        {"value": 13.5, "feedback": "Check in the formula which power the extension has. A square seems to be missing."}
+      ]
     },
     {
       "id": "fy5-8-L1-04",
@@ -39,7 +43,10 @@
       "text": "The spring constant of the spring of a fisherman's spring balance is $40\\,\\text{N/m}$. How much does the spring stretch when a force of $6.0\\,\\text{N}$ stretches it? Give the answer in metres.",
       "answer": 0.15,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.667, "feedback": "The ratio is the wrong way round. Check with the units that the result comes out in metres."}
+      ]
     },
     {
       "id": "fy5-8-L1-06",
@@ -113,7 +120,10 @@
       "figure": "fy5-8/ex-kaksi",
       "answer": 25.0,
       "unit": "N/m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 60, "feedback": "Check which spring's line you read."}
+      ]
     }
   ],
   "level2": [
@@ -124,7 +134,10 @@
       "text": "A spring is stretched $8.0\\,\\text{cm}$, and the force meter then reads $6.0\\,\\text{N}$. How much elastic potential energy is stored in the spring?",
       "answer": 0.24,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.48, "feedback": "The force grows from zero while stretching. Sketch the force against the extension: which area gives the energy?"}
+      ]
     },
     {
       "id": "fy5-8-L2-02",
@@ -132,7 +145,11 @@
       "text": "The spring of a toy gun is compressed $6.0\\,\\text{cm}$, which stores $0.90\\,\\text{J}$ of elastic potential energy in it. What is the spring constant of the spring?",
       "answer": 500.0,
       "unit": "N/m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 250, "feedback": "Compare your calculation with the energy formula: are all the factors there?"},
+        {"value": 30, "feedback": "Check in the formula which power the extension has. A square seems to be missing."}
+      ]
     },
     {
       "id": "fy5-8-L2-03",
@@ -140,7 +157,11 @@
       "text": "A spring whose spring constant is $150\\,\\text{N/m}$ is stretched $3.0\\,\\text{cm}$. The extension is increased to $9.0\\,\\text{cm}$. By how much does the elastic potential energy of the spring increase?",
       "answer": 0.54,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.27, "feedback": "Calculate the energy separately at each extension. The square of the difference is not the difference of the squares."},
+        {"value": 0.6075, "feedback": "This is the energy at the end. The question asks how much the energy increases."}
+      ]
     },
     {
       "id": "fy5-8-L2-04",
@@ -149,7 +170,12 @@
       "figure": "fy5-8/ex-kaksi",
       "answer": 0.192,
       "unit": "J",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.08, "feedback": "Check which spring's line you read."},
+        {"value": 0.384, "feedback": "Compare your calculation with the energy formula: are all the factors there?"},
+        {"value": 2.4, "feedback": "Check in the formula which power the extension has. A square seems to be missing."}
+      ]
     },
     {
       "id": "fy5-8-L2-05",
@@ -204,7 +230,10 @@
       ],
       "answer": 24.525,
       "unit": "N/m",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 9.81, "feedback": "This is the student's result. Which length is the extension of the spring?"}
+      ]
     },
     {
       "id": "fy5-8-L2-07",
@@ -216,7 +245,10 @@
       ],
       "answer": 0.6,
       "unit": "J",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.9, "feedback": "This is the energy of one spring. The question asks for the difference between the springs."}
+      ]
     },
     {
       "id": "fy5-8-L2-08",
@@ -286,7 +318,11 @@
       "text": "A car rests on four identical springs. When passengers with a total mass of $300\\,\\text{kg}$ get in, the springs are compressed a further $3.0\\,\\text{cm}$. The elasticity of the tyres is ignored. Assume that the extra load is shared equally by the four springs. What is the spring constant of one spring? Give the answer in $\\text{kN/m}$.",
       "answer": 24.525,
       "unit": "kN/m",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 98.1, "feedback": "The load is shared by several springs. How large a part falls on one?"},
+        {"value": 2.5, "feedback": "The spring constant needs a force. The mass of the load is not a force."}
+      ]
     },
     {
       "id": "fy5-8-L3-02",
@@ -294,7 +330,10 @@
       "text": "A jumping toy has a vertical spring whose spring constant is $200\\,\\text{N/m}$. The toy is pressed against a table so that the spring is compressed $3.0\\,\\text{cm}$, and a suction cup holds it in place.\n\nWhen the suction cup lets go, the spring launches the $50\\,\\text{g}$ toy straight up. Assume that all of the elastic potential energy changes into the gravitational potential energy of the toy; air resistance and the mass of the spring are neglected.\n\nHow high does the toy rise from its starting point?",
       "answer": 0.18349,
       "unit": "m",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.367, "feedback": "Compare your calculation with the energy formula: are all the factors there?"}
+      ]
     },
     {
       "id": "fy5-8-L3-03",
@@ -303,12 +342,17 @@
       "fbd": "equations",
       "answer": 3.2,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.8, "feedback": "The cart moves to the right. Think about which way each spring acts on it."},
+        {"value": 2, "feedback": "Two springs are attached to the cart. Include both."},
+        {"value": 1.2, "feedback": "Two springs are attached to the cart. Include both."}
+      ]
     },
     {
       "id": "fy5-8-L3-04",
       "level": 3,
-      "text": "The stretching of a rubber band was investigated by hanging forces of different sizes on it and measuring the extension of the band. The table shows example data; the force $F_\\text{v}$ is the force stretching the band, and the point $(0;\\ 0)$ of the graph belongs to the measurement.\n\na) Calculate the quotient $\\dfrac{F_\\text{v}}{x}$ for every measurement point other than the origin and use it to justify whether the rubber band can be described by the harmonic force $F_\\text{v} = kx$ and a single spring constant.\n\nb) Estimate the work done by the force stretching the band over the extension $12\\,\\text{cm}$ by calculating the area between the $(x, F_\\text{v})$ graph and the $x$ axis. Divide the area into trapezoids between the measurement points: the area of a trapezoid is the width of the interval times the mean of the forces at the ends of the interval.\n\nc) Compare the result with the energy you would get from the formula $E_\\text{p} = \\tfrac{1}{2}kx^2$ when $k$ is calculated from the first measurement point.\n\nGive the result of part b) in the answer box.",
+      "text": "The stretching of a rubber band was investigated by hanging different weights on it and measuring the extension of the band. The table shows example data; the force $F_\\text{v}$ is the force stretching the band, and the point $(0;\\ 0)$ of the graph belongs to the measurement.\n\na) Calculate the quotient $\\dfrac{F_\\text{v}}{x}$ for every measurement point other than the origin and use it to justify whether the rubber band can be described by the harmonic force $F_\\text{v} = kx$ and a single spring constant.\n\nb) Estimate the work done by the force stretching the band over the extension $12\\,\\text{cm}$ by calculating the area between the $(x, F_\\text{v})$ graph and the $x$ axis. Divide the area into trapezoids between the measurement points: the area of a trapezoid is the width of the interval times the mean of the forces at the ends of the interval.\n\nc) Compare the result with the energy you would get from the formula $E_\\text{p} = \\tfrac{1}{2}kx^2$ when $k$ is calculated from the first measurement point.\n\nGive the result of part b) in the answer box.",
       "kind": [
         "data",
         "graph",
@@ -347,7 +391,7 @@
     {
       "id": "fy5-8-L3-05",
       "level": 3,
-      "text": "The pull force of the string of a crossbow was measured with a force meter when the string was pulled from its rest position to different distances. The table shows example data. The spring of the crossbow is assumed to follow the harmonic force $F_\\text{v} = kx$ over the whole measured range.\n\nAfter that an arrow of mass $25\\,\\text{g}$ was shot horizontally from the crossbow with the string pulled back $50\\,\\text{cm}$. A speed meter showed the launch speed of the arrow to be $47.0\\,\\text{m/s}$.\n\na) Determine the spring constant from a line fitted to the measurement points and use it to calculate the energy stored in the crossbow in the pulled position.\n\nb) Calculate the kinetic energy of the arrow at launch.\n\nc) What percentage of the stored energy changed into the kinetic energy of the arrow? Where did the rest of the energy probably go?\n\nGive the percentage of part c) in the answer box.",
+      "text": "The pull force of the string of a crossbow was measured with a force meter when the string was pulled from its rest position to different distances. The table shows example data. The bow of the crossbow is assumed to follow the harmonic force $F_\\text{v} = kx$ over the whole measured range.\n\nAfter that an arrow of mass $25\\,\\text{g}$ was shot horizontally from the crossbow with the string pulled back $50\\,\\text{cm}$. A speed meter showed the launch speed of the arrow to be $47.0\\,\\text{m/s}$.\n\na) Determine the spring constant from a line fitted to the measurement points and use it to calculate the energy stored in the crossbow in the pulled position.\n\nb) Calculate the kinetic energy of the arrow at launch.\n\nc) What percentage of the stored energy changed into the kinetic energy of the arrow? Where did the rest of the energy probably go?\n\nGive the percentage of part c) in the answer box.",
       "kind": [
         "data",
         "model",

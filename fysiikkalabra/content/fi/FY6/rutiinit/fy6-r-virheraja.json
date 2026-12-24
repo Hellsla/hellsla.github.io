@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "Yleismittarin virheraja",
+ "variantit": {
+  "jannite": {
+   "tilanne": "Yleismittarilla mitataan jännite alueella $2\\,\\text{V}$. Lukema on ${{U}}\\,\\text{V}$, ja alueen resoluutio (näytön pienin askel) on ${{r}}\\,\\text{V}$. Valmistaja ilmoittaa virherajaksi $\\pm({{p}}\\,\\%+2\\ \\text{numeroa})$.",
+   "kysymys": "Mikä on lukeman virheraja?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: lukema ${{U}}\\,\\text{V}$, resoluutio ${{r}}\\,\\text{V}$ ja virheraja $\\pm({{p}}\\,\\%+2\\ \\text{numeroa})$. Kysytty: virheraja.",
+    "**Periaate.** Virheraja on prosenttiosuus lukemasta ja lisäksi muutama näytön pienin askel.",
+    "**Kaava.** $\\Delta x=p\\cdot x+2\\cdot r$, missä $x$ on lukema.",
+    "**Muunnos.** Prosentti kirjoitetaan desimaalilukuna.",
+    "**Sijoitus.** $\\Delta x={{p}}\\,\\%\\cdot {{U}}\\,\\text{V}+2\\cdot {{r}}\\,\\text{V}$",
+    "**Vastaus.** $\\Delta x={{a}}\\,\\text{V}$. Virheraja pyöristetään yhteen merkitsevään numeroon kuten virhearvio.",
+    "**Järkevyys.** Virheraja on paljon pienempi kuin lukema."
+   ]
+  },
+  "virta": {
+   "tilanne": "Yleismittarilla mitataan virta alueella $200\\,\\text{mA}$. Lukema on ${{I}}\\,\\text{mA}$, ja alueen resoluutio (näytön pienin askel) on ${{r}}\\,\\text{mA}$. Valmistaja ilmoittaa virherajaksi $\\pm({{p}}\\,\\%+2\\ \\text{numeroa})$.",
+   "kysymys": "Mikä on lukeman virheraja?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: lukema ${{I}}\\,\\text{mA}$, resoluutio ${{r}}\\,\\text{mA}$ ja virheraja $\\pm({{p}}\\,\\%+2\\ \\text{numeroa})$. Kysytty: virheraja.",
+    "**Periaate.** Virheraja on prosenttiosuus lukemasta ja lisäksi muutama näytön pienin askel.",
+    "**Kaava.** $\\Delta x=p\\cdot x+2\\cdot r$, missä $x$ on lukema.",
+    "**Muunnos.** Prosentti kirjoitetaan desimaalilukuna.",
+    "**Sijoitus.** $\\Delta x={{p}}\\,\\%\\cdot {{I}}\\,\\text{mA}+2\\cdot {{r}}\\,\\text{mA}$",
+    "**Vastaus.** $\\Delta x={{a}}\\,\\text{mA}$. Virheraja pyöristetään yhteen merkitsevään numeroon kuten virhearvio.",
+    "**Järkevyys.** Virheraja on paljon pienempi kuin lukema."
+   ]
+  }
+ },
+ "virheet": {
+  "jannite-prosentti": "Numeroiden osa puuttuu: lisää myös näytön askeleet.",
+  "jannite-numerot": "Prosenttiosa puuttuu: laske myös osuus lukemasta.",
+  "virta-prosentti": "Numeroiden osa puuttuu: lisää myös näytön askeleet.",
+  "virta-numerot": "Prosenttiosa puuttuu: laske myös osuus lukemasta."
+ }
+}

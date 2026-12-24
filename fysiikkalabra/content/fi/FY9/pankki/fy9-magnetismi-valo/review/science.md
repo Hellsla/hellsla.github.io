@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a3f96549b04dbae0
+CONTENT-HASH: 0e83100a6ea345ab
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-- None.
+- Ei estäviä.
 
 ## Polish
-- None.
+- Ei huomautettavaa.
 
 ## Checked
-p-18: 2.898e-3/1.2e-6 = 2415 K; the band 2294–2536 K accepts the peak read as 1.15 µm (2520) and 1.25 µm (2318); 1.1 µm (2635), 1.3 µm (2229) and the Celsius value 2142 stay out.
+- p-9: 90° on puolet oikokulmasta 180°, joten väärän vaihtoehdon perustelu on nyt laskuna oikea. Vaihtoehto on yhä väärä (cos² 90° = 0), palaute (0,5 kulmalla 45°) ja oikea vaihtoehto ennallaan. Sama fi, en ja fi-easy.

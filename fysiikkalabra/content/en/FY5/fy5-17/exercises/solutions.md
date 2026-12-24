@@ -6,7 +6,7 @@
 **Conversions:** $91.0\,\mu\text{s} = 91.0 \cdot 10^{-6}\,\text{s}$; finally $1\,\text{m} = 100\,\text{cm}$.
 **Substitution:** $d = \dfrac{1540\,\text{m/s} \cdot 91.0 \cdot 10^{-6}\,\text{s}}{2} = 0.070\,07\,\text{m} = 7.007\,\text{cm}$
 **Answer:** $7.01\,\text{cm}$, three significant figures like the travel time $91.0\,\mu\text{s}$.
-**Reasonableness:** In round numbers sound travels in tissue about $1.5\,\text{mm}$ in a microsecond, so in $90\,\mu\text{s}$ about $14\,\text{cm}$ there and back and $7\,\text{cm}$ in one direction. A fetus a few centimetres under the abdominal wall is plausibly at this depth.
+**Reasonableness:** In round numbers sound travels in tissue about $1.5\,\text{mm}$ in a microsecond, so in $90\,\mu\text{s}$ about $14\,\text{cm}$ there and back and $7\,\text{cm}$ in one direction. A fetus lying beneath an abdominal wall a few centimetres thick is plausibly at this depth.
 
 ## fy5-17-L1-02
 **Given:** frequency $f = 7.50\,\text{MHz}$, speed of sound in tissue $v = 1540\,\text{m/s}$
@@ -69,16 +69,19 @@ The wavelength shortens as the frequency grows, so the lowest acceptable frequen
 **Conversions:** $\lambda = 0.150\,\text{mm} = 0.150 \cdot 10^{-3}\,\text{m}$; finally $1\,\text{MHz} = 10^{6}\,\text{Hz}$.
 **Substitution:** $f = \dfrac{1540\,\text{m/s}}{0.150 \cdot 10^{-3}\,\text{m}} = 1.027 \cdot 10^{7}\,\text{Hz} = 10.27\,\text{MHz}$
 **Answer:** $10.3\,\text{MHz}$, three significant figures like the distance $0.300\,\text{mm}$.
-**Reasonableness:** According to the table of this chapter the wavelength at $10\,\text{MHz}$ is $0.15\,\text{mm}$, and it is used to image precisely the thyroid gland, which is only a few centimetres deep. A higher frequency would distinguish the structures even better, but it would be attenuated more quickly.
+**Reasonableness:** According to the table of this chapter the wavelength at $10\,\text{MHz}$ is $0.15\,\text{mm}$, and this is exactly the frequency used to image the thyroid gland, which is only a few centimetres deep. A higher frequency would distinguish the structures even better, but it would be attenuated more quickly.
 
 ## fy5-17-L2-03
 **Given:** greatest imaging depth $d = 20\,\text{cm}$, speed of sound $v = 1540\,\text{m/s}$
 **Find:** the highest rate $n$ at which pulses are sent, in kilohertz
 **Principle:** A new pulse is not sent until the echo from the deepest point has returned. First calculate how long the echo takes to travel to a depth of $20\,\text{cm}$ and back; the number of pulses that fit into one second is at most one second divided by this time.
+
+<svg data-fig="fy5-17/pulssit"></svg>
+
 **Formula:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= 2d \\ t &= \dfrac{s}{v} = \dfrac{2d}{v} \\ n &= \dfrac{1}{t} = \dfrac{v}{2d} \end{aligned}$$
 **Conversions:** $d = 20\,\text{cm} = 0.20\,\text{m}$; finally $1\,\text{kHz} = 1000\,\text{s}^{-1}$.
 **Substitution:** $t = \dfrac{2 \cdot 0.20\,\text{m}}{1540\,\text{m/s}} = 2.597 \cdot 10^{-4}\,\text{s}$ and $n = \dfrac{1}{2.597 \cdot 10^{-4}\,\text{s}} = 3850\,\text{s}^{-1} = 3.85\,\text{kHz}$
-**Answer:** $3.9\,\text{kHz}$, that is, about $3900$ pulses per second, two significant figures like the depth $20\,\text{cm}$.
+**Answer:** $3.8\,\text{kHz}$, that is, about $3800$ pulses per second, rounded down because this is an upper limit (more precisely $3.85\,\text{kHz}$).
 **Reasonableness:** The echo covers the round trip of $40\,\text{cm}$ in about a quarter of a millisecond, so a few thousand pulses fit in a second. If only a depth of $5\,\text{cm}$ were imaged, four times as many pulses would fit.
 
 ## fy5-17-L2-04
@@ -130,13 +133,13 @@ That the P wave arrives first is true, but it does not tell the ratio of the dis
 
 ## fy5-17-L3-02
 **Given:** thickness of the fat $d_\text{fat} = 4.0\,\text{cm}$, $v_\text{fat} = 1450\,\text{m/s}$, for muscle $v_\text{mus} = 1580\,\text{m/s}$, travel time of the echo $t = 80.0\,\mu\text{s}$ from the lower surface of the muscle layer
-**Find:** the true depth $d$ of the boundary from the surface of the skin, in centimetres
+**Find:** the thickness $d_\text{mus}$ of the muscle layer in centimetres
 **Principle:** The pulse first travels through the fat there and back and uses part of the travel time for it. The rest of the time is spent in the muscle there and back. In each layer the speed is constant, so the thickness of a layer is the speed times the time spent in the layer divided by two.
-**Formula:** $$\begin{aligned} v &= \dfrac{s}{t} \\ t_\text{fat} &= \dfrac{2 d_\text{fat}}{v_\text{fat}} \\ d_\text{mus} &= \dfrac{v_\text{mus}\,(t - t_\text{fat})}{2} \\ d &= d_\text{fat} + d_\text{mus} \\ &= d_\text{fat} + \dfrac{v_\text{mus}}{2}\left(t - \dfrac{2 d_\text{fat}}{v_\text{fat}}\right) \end{aligned}$$
+**Formula:** $$\begin{aligned} v &= \dfrac{s}{t} \\ t_\text{fat} &= \dfrac{2 d_\text{fat}}{v_\text{fat}} \\ d_\text{mus} &= \dfrac{v_\text{mus}\,(t - t_\text{fat})}{2} \\ &= \dfrac{v_\text{mus}}{2}\left(t - \dfrac{2 d_\text{fat}}{v_\text{fat}}\right) \end{aligned}$$
 **Conversions:** $d_\text{fat} = 4.0\,\text{cm} = 0.040\,\text{m}$, $t = 80.0 \cdot 10^{-6}\,\text{s}$; finally $1\,\text{m} = 100\,\text{cm}$.
-**Substitution:** $t_\text{fat} = \dfrac{2 \cdot 0.040\,\text{m}}{1450\,\text{m/s}} = 55.17 \cdot 10^{-6}\,\text{s}$, $d_\text{mus} = \dfrac{1580\,\text{m/s} \cdot 24.83 \cdot 10^{-6}\,\text{s}}{2} = 0.019\,62\,\text{m}$ and $d = 0.040\,\text{m} + 0.019\,62\,\text{m} = 0.059\,62\,\text{m} = 5.96\,\text{cm}$
-**Answer:** $5.96\,\text{cm}$ (the thickness of the fat $4.0\,\text{cm}$ would limit the answer to two significant figures, $6.0\,\text{cm}$; three figures are shown so that the difference from the result with a single speed can be seen).
-**Reasonableness:** A machine that assumes the speed $1540\,\text{m/s}$ would show the depth $$\begin{aligned} &1540\,\text{m/s} \cdot 80.0\,\mu\text{s} : 2 \\ &= 6.16\,\text{cm} \end{aligned}$$, which is $2\,\text{mm}$ too much. If the whole distance were muscle, the result would be $$\begin{aligned} &1580\,\text{m/s} \cdot 80.0\,\mu\text{s} : 2 \\ &= 6.32\,\text{cm} \end{aligned}$$. The true depth is less than both of these, because sound travels more slowly in fat.
+**Substitution:** $t_\text{fat} = \dfrac{2 \cdot 0.040\,\text{m}}{1450\,\text{m/s}} = 55.17 \cdot 10^{-6}\,\text{s}$, $d_\text{mus} = \dfrac{1580\,\text{m/s} \cdot 24.83 \cdot 10^{-6}\,\text{s}}{2} = 0.019\,62\,\text{m} = 1.96\,\text{cm}$
+**Answer:** $1.96\,\text{cm}$ (the thickness of the fat $4.0\,\text{cm}$ would limit the answer to two significant figures, $2.0\,\text{cm}$; three figures are shown so that the difference from the result with a single speed can be seen).
+**Reasonableness:** The boundary is then at the depth $d = d_\text{fat} + d_\text{mus} = 4.0\,\text{cm} + 1.96\,\text{cm} = 5.96\,\text{cm}$. A machine that assumes the speed $1540\,\text{m/s}$ would show the depth $$\begin{aligned} &1540\,\text{m/s} \cdot 80.0\,\mu\text{s} : 2 \\ &= 6.16\,\text{cm} \end{aligned}$$, which is $2\,\text{mm}$ too much. If the whole distance were muscle, the result would be $$\begin{aligned} &1580\,\text{m/s} \cdot 80.0\,\mu\text{s} : 2 \\ &= 6.32\,\text{cm} \end{aligned}$$. The true depth is less than both of these, because sound travels more slowly in fat.
 
 The difference is still only a few per cent, so a single assumed speed is enough for most measurements.
 
@@ -252,15 +255,15 @@ The formula applies in the last section, because the wavelength is over $10\,\te
 **Reasonableness:** The echo travels $$1402.4\,\text{m/s} \cdot 0.020\,\text{s} = 28\,\text{m}$$, half of which is $14\,\text{m}$. With the tissue value $1540\,\text{m/s}$ the result would be $15.4\,\text{m}$, about $10\,\%$ too much, so using the value for the right medium matters.
 
 ## fy5-17-L2-09
-**Given:** from the figure the time of echo C, the speed of sound in tissue $v = 1540\,\text{m/s}$
-**Asked:** the depth $d$ of the bone surface below the skin, in centimetres
-**Principle:** The pulse travels from the probe on the skin to the boundary and back, so the distance travelled in the echo time is twice the depth.
-**Reading the graph:** Echo C is the tall peak at $t = 90\,\mu\text{s}$ on the time axis; it is read at the peak against the grid lines.
-**Formula:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= vt \\ s &= 2d \\ d &= \dfrac{s}{2} \\ &= \dfrac{vt}{2} \end{aligned}$$
-**Conversions:** $90\,\mu\text{s} = 90 \cdot 10^{-6}\,\text{s}$; finally $1\,\text{m} = 100\,\text{cm}$.
-**Substitution:** $d = \dfrac{1540\,\text{m/s} \cdot 90 \cdot 10^{-6}\,\text{s}}{2} = 0.0693\,\text{m} = 6.93\,\text{cm}$
-**Answer:** $6.93\,\text{cm}$, three significant figures as in the speed $1540\,\text{m/s}$.
-**Reasonableness:** The echo travels $$\begin{aligned} &1540\,\text{m/s} \cdot 90 \cdot 10^{-6}\,\text{s} \\ &= 13.9\,\text{cm} \end{aligned}$$, half of which is $6.9\,\text{cm}$. A femur lying about seven centimetres below the skin is sensible, deeper than the boundaries of echoes A and B.
+**Given:** from the figure the times of echoes A and C, the speed of sound in tissue $v = 1540\,\text{m/s}$
+**Asked:** the distance $d$ in depth between boundaries A and C, in centimetres
+**Principle:** The pulse travels from the probe to a boundary and back. In the time between echoes C and A the sound therefore travels the gap between the boundaries twice.
+**Reading the graph:** Echo A is at $t_\text{A} = 20\,\mu\text{s}$ on the time axis and echo C at $t_\text{C} = 90\,\mu\text{s}$; the times are read at the peaks against the grid lines.
+**Formula:** $$\begin{aligned} v &= \dfrac{s}{\Delta t} \\ s &= v\Delta t \\ s &= 2d \\ d &= \dfrac{s}{2} \\ &= \dfrac{v\Delta t}{2} \end{aligned}$$
+**Conversions:** $\Delta t = 90\,\mu\text{s} - 20\,\mu\text{s} = 70\,\mu\text{s} = 70 \cdot 10^{-6}\,\text{s}$; finally $1\,\text{m} = 100\,\text{cm}$.
+**Substitution:** $d = \dfrac{1540\,\text{m/s} \cdot 70 \cdot 10^{-6}\,\text{s}}{2} = 0.0539\,\text{m} = 5.39\,\text{cm}$
+**Answer:** $5.4\,\text{cm}$, two significant figures, because the times of the echoes are read from the graph to about $1\,\mu\text{s}$.
+**Reasonableness:** The depths from the figure are about $1.5\,\text{cm}$ for boundary A and about $6.9\,\text{cm}$ for boundary C, and their difference is about $5.4\,\text{cm}$. That is a sensible gap for the tissues of a thigh.
 
 ## fy5-17-L2-10
 **Given:** the time, place, depth and magnitude of the earthquake chosen from the source material (part a); $v_\text{P} = 6.0\,\text{km/s}$, $v_\text{S} = 3.5\,\text{km/s}$ and the distance $d = 100\,\text{km}$ (part c)

@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3b01f951d4bbbae1
+CONTENT-HASH: 86239fad3bb86e54
+
 ## Blocking
 (none)
+
 ## Polish
 (none)
+
 ## Checked
-- Delta: only the Reasonableness paragraph of the cool-bag solution changed; the rest is as passed.
-- The data are now stated separately (c = 4.19 kJ/(kg·K), m = 2.0 kg, cm = 8.4 kJ/K), so a student can follow the unit step.
-- The closing sentence now ties the 80 K comparison to melting the ice directly, which is a clearer sanity check.
-- Numbers hold: 2.0 kg of ice takes about 670 kJ, and 670 kJ / 8.4 kJ/K is about 80 K.
+- Delta review: only the solutions.md diff and previous report in the packet; the rest of the set was not reread.
+- One row of the aligned steam-and-milk calculation is broken into two; the parentheses stay balanced and the continuation is indented like the row above, so the step remains easy to follow.
+- No number, word, answer or level changed; rendered captures not opened.

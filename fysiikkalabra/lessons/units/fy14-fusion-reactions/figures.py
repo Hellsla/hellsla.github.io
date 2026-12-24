@@ -108,7 +108,8 @@ def barrier():
     f.rect(ax.X(0) + 2, ax.Y(0) - 0.5, ax.X(r0 - 0.2) - ax.X(0) - 2, 22, GOOD_LIGHT, None)
     f.line(ax.X(r0), ax.Y(KE2 / r0), ax.X(r0 - 0.2), ax.Y(0) + 22, GOOD, 3)
     f.line(ax.X(0.2), ax.Y(0) + 22, ax.X(r0 - 0.2), ax.Y(0) + 22, GOOD, 3)
-    f.tex(ax.X(r0) + 12, ax.Y(0) - 26, r"\text{strong force}", "start", color=GOOD, size=24, bg=True)
+    f.arrow(ax.X(r0) + 24, ax.Y(0) - 22, ax.X(1.6), ax.Y(0) + 6, GOOD, 2.5, 11)
+    f.tex(ax.X(r0) + 28, ax.Y(0) - 26, r"\text{strong force}", "start", color=GOOD, size=24, bg=True)
     ax.curve(lambda r: KE2 / r, r0, 20, HOT, 3.5)
     f.tex(ax.X(r0) + 8, ax.Y(KE2 / r0) - 4, rf"{KE2 / r0:.2f}\ \text{{MeV}}", "start", color=HOT, bg=True)
     f.tex(ax.X(9), ax.Y(0.30), r"U = \dfrac{ke^2}{r}", "start", color=HOT, bg=True)
@@ -117,8 +118,8 @@ def barrier():
     ax.point(rt, E, COLD)
     f.line(ax.X(rt), ax.Y(E), ax.X(r0) + 4, ax.Y(E), COLD, 3, "8 7")
     f.arrow(ax.X(r0 + 1.0), ax.Y(E), ax.X(r0) - 4, ax.Y(E), COLD, 3, 14)
-    f.tex(ax.X(r0 + 1.6), ax.Y(E) - 24, r"\text{tunnelling}", "start", color=COLD, size=24, bg=True)
-    f.tex(ax.X(20), ax.Y(E) + 26, r"\text{fast nucleus}", "end", color=COLD, size=24, bg=True)
+    f.tex(ax.X(r0) + 3, ax.Y(E) - 19, r"\text{tunnelling}", "start", color=COLD, size=24)
+    f.tex(ax.X(20), ax.Y(E) - 22, r"\text{fast nucleus}", "end", color=COLD, size=24, bg=True)
     return f.svg()
 
 

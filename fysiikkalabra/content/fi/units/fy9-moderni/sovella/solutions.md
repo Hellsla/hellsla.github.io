@@ -26,7 +26,7 @@ $$ ja lopuksi $1\,\text{pm} = 10^{-12}\,\text{m}$
 **Vastaus:** $$
 A \approx 1050\,\tfrac{\text{Bq}}{\text{kg}} = 1{,}05 \cdot 10^{3}\,\tfrac{\text{Bq}}{\text{kg}}
 $$, kolme merkitsevää numeroa kuten puoliintumisaika.
-**Järkevyys:** Aikaa on kulunut vähän yli yksi puoliintumisaika, joten pitoisuuden on oltava vähän alle puolet alkuperäisestä $1200\,\tfrac{\text{Bq}}{\text{kg}}$:sta. Tulos on sitä.
+**Järkevyys:** Aikaa on kulunut vähän yli yksi puoliintumisaika, joten pitoisuuden on oltava vähän alle puolet alkuperäisestä eli vähän alle $1200\,\tfrac{\text{Bq}}{\text{kg}}$. Tulos sopii tähän.
 
 ### c)
 **Annettu:** pitoisuus $1047{,}6\,\tfrac{\text{Bq}}{\text{kg}}$ (b-kohta), syöty massa $m = 5{,}0\,\text{kg}$, annoskerroin $1{,}3 \cdot 10^{-8}\,\tfrac{\text{Sv}}{\text{Bq}}$, keskimääräinen vuosiannos $H_\text{v} = 5{,}9\,\text{mSv}$
@@ -91,7 +91,7 @@ $$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}02362 = 7080\,\text{km/s}$ 
 **Muunnokset:** Aallonpituus pysyy nanometreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $\lambda = 486{,}1\,\text{nm} \cdot (1 + 0{,}02362) = 497{,}58\,\text{nm}$
 **Vastaus:** $\lambda \approx 497{,}6\,\text{nm}$, neljä merkitsevää numeroa kuten laboratorioarvo, koska siirtymä $z$ tunnetaan kolmen numeron tarkkuudella ja se muuttaa vain viimeisiä numeroita.
-**Järkevyys:** Siirtymä $11{,}5\,\text{nm}$ on pienempi kuin punaisen viivan $15{,}5\,\text{nm}$, koska lyhyempi aallonpituus venyy samassa suhteessa vähemmän nanometrejä. Laskettu laboratorioarvo $13{,}6\,\text{eV}\left(\tfrac{1}{4} - \tfrac{1}{16}\right)$ antaa $486{,}3\,\text{nm}$, joten tasot ja syaanin viiva sopivat yhteen.
+**Järkevyys:** Siirtymä $11{,}5\,\text{nm}$ on pienempi kuin punaisen viivan $15{,}5\,\text{nm}$, koska lyhyempi aallonpituus venyy samassa suhteessa vähemmän nanometrejä. Energiaerosta $13{,}6\,\text{eV}\left(\tfrac{1}{4} - \tfrac{1}{16}\right)$ laskettu aallonpituus on $486{,}3\,\text{nm}$, joten tasot ja syaanin viiva sopivat yhteen.
 
 ### d)
 **Kysytty:** miksi vedyn viivat näkyvät galaksin spektrissä tummina
@@ -277,7 +277,7 @@ $$
 **Muunnokset:** $e \cdot 1\,\text{V} = 1\,\text{eV}$, joten $W = 2{,}24\,\text{eV}$ suoraan. Aallonpituus $590\,\text{nm} = 590 \cdot 10^{-9}\,\text{m}$, ja energia muunnetaan elektronivolteiksi jakamalla luvulla $1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}$.
 **Sijoitus:** $W = -e \cdot (-2{,}24\,\text{V}) = 2{,}24\,\text{eV}$ ja $f_0 = -\dfrac{-2{,}24\,\text{V}}{4{,}125 \cdot 10^{-15}\,\text{V}\,\text{s}} = 5{,}43 \cdot 10^{14}\,\text{Hz}$. Aallonpituudella $590\,\text{nm}$: $f = \dfrac{2{,}998 \cdot 10^{8}\,\text{m/s}}{590 \cdot 10^{-9}\,\text{m}} = 5{,}08 \cdot 10^{14}\,\text{Hz}$ ja $E = \dfrac{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 5{,}08 \cdot 10^{14}\,\tfrac{1}{\text{s}}}{1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}} = 2{,}10\,\text{eV}$
 **Vastaus:** Kaliumin irrotustyö on $W \approx 2{,}24\,\text{eV}$ ja rajataajuus $f_0 \approx 5{,}43 \cdot 10^{14}\,\text{Hz}$, kolme merkitsevää numeroa kuvaajan lukutarkkuuden mukaan. Aallonpituuden $590\,\text{nm}$ valon taajuus $5{,}08 \cdot 10^{14}\,\text{Hz}$ on rajataajuutta pienempi, eli yhden fotonin energia $2{,}10\,\text{eV}$ ei riitä irrottamaan elektronia. Kymmenkertainen valomäärä tarkoittaa kymmenkertaista määrää samanlaisia fotoneja. Yksi fotoni luovuttaa energiansa yhdelle elektronille, joten elektroneja ei irtoa edelleenkään, eikä valovirtaa synny.
-**Järkevyys:** Rajataajuutta vastaa aallonpituus $\tfrac{c}{f_0} \approx 552\,\text{nm}$, vihreää valoa, joten keltainen $590\,\text{nm}$:n valo on rajan väärällä puolella ja kaikki mitatut violetit ja siniset aallonpituudet oikealla puolella, kuten taulukossa. Alkalimetallien irrotustyöt ovat noin $2\,\text{eV}$, joten tulos on uskottava.
+**Järkevyys:** Rajataajuutta vastaa aallonpituus $\tfrac{c}{f_0} \approx 552\,\text{nm}$, vihreää valoa, joten keltainen $590\,\text{nm}$:n valo on rajan väärällä puolella ja kaikki lyhyemmät mitatut aallonpituudet ($365$–$505\,\text{nm}$) oikealla puolella, kuten taulukossa. Alkalimetallien irrotustyöt ovat noin $2\,\text{eV}$, joten tulos on uskottava.
 
 ### Yleisiä virheitä
 - a-kohdassa vaaka-akselille piirretään aallonpituus, jolloin pisteet eivät ole suoralla, tai pisteet yhdistetään murtoviivaksi.
@@ -534,7 +534,7 @@ $$
 ### b)
 **Annettu:** $\dot{H}_0 = 80\,\mu\text{Sv/h}$, $\mu = 0{,}1386\,\dfrac{1}{\text{cm}}$ ja $d = 18\,\text{cm}$
 **Kysytty:** annosnopeus $\dot{H}$ seinän takana
-**Periaate:** Malli $\dot{H} = \dot{H}_0\,e^{-\mu d}$ pätee koko kuvaajan alueella (luku *Säteilyannos ja säteilyturvallisuus Suomessa*). Paksuus $18\,\text{cm}$ on kuvaajan alueella, joten malli voidaan käyttää suoraan.
+**Periaate:** Malli $\dot{H} = \dot{H}_0\,e^{-\mu d}$ pätee koko kuvaajan alueella (luku *Säteilyannos ja säteilyturvallisuus Suomessa*). Paksuus $18\,\text{cm}$ on kuvaajan alueella, joten mallia voidaan käyttää suoraan.
 **Kaava:** $\dot{H} = \dot{H}_0\,e^{-\mu d}$
 **Muunnokset:** Ei tarvita. Eksponentti $\mu d$ on yksikötön.
 **Sijoitus:** $$
@@ -546,7 +546,7 @@ $$
 \end{aligned}
 $$
 **Vastaus:** $\dot{H} \approx 6{,}6\,\mu\text{Sv/h}$, kaksi merkitsevää numeroa kuten annosnopeus $80\,\mu\text{Sv/h}$ ja paksuus $18\,\text{cm}$.
-**Järkevyys:** Seinä on $18\,\text{cm} : 5{,}0\,\text{cm} = 3{,}6$ puoliintumispaksuutta, joten annosnopeus on $80 \cdot 0{,}5^{3{,}6} \approx 6{,}6\,\mu\text{Sv/h}$. Se on kuvaajalla kohdissa $15\,\text{cm}$ ($10\,\mu\text{Sv/h}$) ja $20\,\text{cm}$ ($5{,}0\,\mu\text{Sv/h}$) välissä, kuten pitääkin.
+**Järkevyys:** Seinä on $18\,\text{cm} : 5{,}0\,\text{cm} = 3{,}6$ puoliintumispaksuutta, joten annosnopeus on $80 \cdot 0{,}5^{3{,}6} \approx 6{,}6\,\mu\text{Sv/h}$. Se on kuvaajalla kohtien $15\,\text{cm}$ ($10\,\mu\text{Sv/h}$) ja $20\,\text{cm}$ ($5{,}0\,\mu\text{Sv/h}$) välissä, kuten pitääkin.
 
 ### c)
 **Annettu:** $\dot{H} = 6{,}6\,\mu\text{Sv/h}$ b-kohdasta, oleskelu $1{,}5\,\text{h}$ työpäivässä ja $220$ työpäivää, enimmäisannos $1{,}0\,\text{mSv}$ vuodessa
@@ -592,7 +592,7 @@ $$
 **Oletukset:** Malli jättää sironnan huomiotta: seinästä ja ympäristöstä sironnut säteily tuo lisäannosta, joten todellinen annosnopeus on laskettua suurempi. Samoin tulos on liian pieni, jos lähde vaihdetaan vahvempaan tai oleskeluaika pitenee. Siksi todellinen seinä kannattaa tehdä tulosta paksummaksi, esimerkiksi $25\,\text{cm}$ tai enemmän.
 
 ### Yleisiä virheitä
-- a-kohdassa suhteesta otetaan logaritmin sijaan pelkkä osamäärä: $\mu = 4 / 10\,\text{cm} = 0{,}40\,\text{1/cm}$. Toinen virhe on kääntää suhde, jolloin $\mu$ tulee negatiiviseksi.
+- a-kohdassa suhteesta otetaan logaritmin sijaan pelkkä osamäärä: $\mu = \dfrac{4}{10\,\text{cm}} = 0{,}40\,\text{1/cm}$. Toinen virhe on kääntää suhde, jolloin $\mu$ tulee negatiiviseksi.
 - b-kohdassa annosnopeudeksi lasketaan lineaarisesti $80\,\mu\text{Sv/h} - 18 \cdot 3{,}0\,\mu\text{Sv/h}$ tai $e$:n eksponentin etumerkki unohdetaan.
 - c-kohdassa annosnopeus kerrotaan vain yhden työpäivän ajalla $1{,}5\,\text{h}$, tai $\mu\text{Sv}$ ja $\text{mSv}$ sekoitetaan ($6{,}6 \cdot 330 = 2178\,\text{mSv}$).
 - d-kohdassa vuosiannosraja $1{,}0\,\text{mSv}$ käytetään annosnopeutena $1{,}0\,\mu\text{Sv/h}$, jolloin paksuudeksi tulee $31{,}6\,\text{cm}$, eli kuvaajan ulkopuolinen väärä arvo.
@@ -600,7 +600,7 @@ $$
 ### Hyväksytään myös
 - a-kohdassa kaksi muuta kaukana toisistaan olevaa kuvaajan pistettä, esimerkiksi $(0\,\text{cm};\ 80\,\mu\text{Sv/h})$ ja $(15\,\text{cm};\ 10\,\mu\text{Sv/h})$, antavat saman tuloksen $$
 \begin{aligned}
-\mu &= \ln 8 / 15\,\text{cm} \\
+\mu &= \dfrac{\ln 8}{15\,\text{cm}} \\
 &= 0{,}139\,\text{1/cm}
 \end{aligned}
 $$.

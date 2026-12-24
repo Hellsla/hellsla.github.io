@@ -2,7 +2,7 @@
 
 > **Miksi** korkeushyppääjä voi pudota riman yli selälleen paksulle patjalle loukkaamatta itseään, vaikka samanlainen pudotus kovalle maalle olisi vaarallinen?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: korkeushyppy ulkostadionilla kesäpäivänä. Kuvan keskellä hyppääjä kaartuu selällään riman yli, ja riman alla on paksu sininen alastulopatja. Katkoviiva näyttää hyppääjän radan, joka kaartuu riman yli alas patjalle. Taustalla on katsomo ja juoksurata, ja patjan vieressä nurmikkoa." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: korkeushyppy ulkostadionilla kesäpäivänä. Hyppääjä ylittää riman selkä rimaan päin: vartalo on kaarella riman yläpuolella, pää ja hartiat ovat jo ylittäneet riman ja jalat tulevat perässä. Katkoviiva näyttää hyppääjän radan, joka kaartuu riman yli alas paksulle siniselle alastulopatjalle. Taustalla on katsomo ja juoksurata." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-9-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -194,7 +194,7 @@ Törmäyksessä voima ei ole vakio: se kasvaa nollasta suurimpaan arvoonsa ja pi
 ```latex
 F_\text{ka} = \frac{|\Delta p|}{\Delta t}
 ```
-missä $F_\text{ka}$ on keskimääräinen voima ($\text{N}$), $|\Delta p|$ liikemäärän muutoksen suuruus ($\text{kg}\cdot\text{m/s}$) ja $\Delta t$ törmäyksen kesto ($\text{s}$). Kaava antaa keskimääräisen voiman suuruuden. Keskimääräisen voiman $x$-komponentti on etumerkillinen, $F_{\text{ka},x} = \tfrac{\Delta p_x}{\Delta t}$; esimerkiksi pysäyttävän puskurin voiman komponentti on negatiivinen, kun kärry liikkuu positiiviseen suuntaan. Kuvaajassa keskimääräinen voima on sen suorakulmion korkeus, jonka pinta-ala on sama kuin käyrän alle jäävä pinta-ala. Muuttuvan voiman suurin itseisarvo on aina keskimääräisen voiman suuruutta suurempi.
+missä $F_\text{ka}$ on keskimääräinen voima ($\text{N}$), $|\Delta p|$ liikemäärän muutoksen suuruus ($\text{kg}\cdot\text{m/s}$) ja $\Delta t$ törmäyksen kesto ($\text{s}$). Kaava antaa keskimääräisen voiman suuruuden. Keskimääräisen voiman $x$-komponentti on etumerkillinen, $F_{\text{ka},x} = \tfrac{\Delta p_x}{\Delta t}$; esimerkiksi pysäyttävän puskurin voiman komponentti on negatiivinen, kun kärry liikkuu positiiviseen suuntaan. Kuvaajassa keskimääräinen voima on sen suorakulmion korkeus, jonka pinta-ala on sama kuin käyrän alle jäävä pinta-ala. Muuttuvan voiman suurin itseisarvo on aina vähintään yhtä suuri kuin keskimääräisen voiman suuruus.
 
 <svg data-fig="keskivoima" viewBox="0 0 600 330" role="img" aria-label="Kaavakuva, ei lukuarvoja: törmäyksen aikana voima F kasvaa nollasta suurimpaan arvoonsa ja pienenee takaisin nollaan aikavälin Delta t aikana. Käyrän alle jäävä pinta-ala on impulssi I. Katkoviivoin piirretty suorakulmio, jonka korkeus on keskimääräinen voima F_ka ja leveys Delta t, on pinta-alaltaan yhtä suuri kuin käyrän alle jäävä alue." style="max-width:100%;font-size:24px">
   <line x1="79" y1="262" x2="484" y2="262" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>

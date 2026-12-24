@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b636c5fd2987e576
-none
+CONTENT-HASH: 9f393ce1d5b2a000
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Every rewritten Kaava now starts from the basic condition (Δs = (n+½)λ, λ = v/f, s = vt) and is simplified symbolically to the final expression before Sijoitus; one step per row.
-- Algebra verified: λ = 2(√(d²+s_B²) − s_B); s1 = s2 + v/(2f); t = s/(2v); Δs = v/(f2 − f1) with the subtraction shown through 1/λ = f/v; f = v/(2Δs); f2 = v/Δs.
-- Sijoitus, answers and tolerances are unchanged.
-- The long L3 chain (six rows) is still one idea per row and readable on a phone.
+- Full packet read; levels follow the rubric.
+- Situations precede questions; the data needed are given; plain Finnish is consistent.
+- Solutions can be followed step by step.
+- New solution figure fy5-12/matkaero-ratkaisu (L3-01): legible at 360 px, has a description, agrees with the solution.
+- The figure appears only in the solution, so it discloses nothing before the student answers.

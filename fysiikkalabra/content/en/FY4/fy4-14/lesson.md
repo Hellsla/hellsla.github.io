@@ -1,6 +1,6 @@
 # Air resistance and falling through air
 
-> **Why** does a skydiver's speed stop increasing, even though the weight pulls the skydiver down throughout the whole fall?
+> **What** determines how fast a skydiver falls before the parachute opens?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: high above fields, forests and a lake, two skydivers. At the upper left a skydiver falls belly down with arms and legs spread, and lines of the airflow are seen above. At the lower right another skydiver floats slowly under an open parachute. At the top edge of the sky is the aeroplane they jumped from." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-14-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -144,7 +144,7 @@ As always, first choose the object, draw its free-body diagram and choose the po
 </svg>
 
 ### When the parachute opens
-The large area of the parachute makes air resistance many times greater. When the parachute opens, the skydiver is still moving downward at terminal velocity, so for a moment the air resistance is many times the weight. The net force and the acceleration point up, even though the skydiver is moving down: the skydiver slows down but does not rise. As the speed decreases, air resistance decreases until, at a new, small terminal velocity, it is again equal to the weight. How many times the weight the air resistance is depends on the parachute and the moment: in the diagram it is three times, in the example almost three times, and in the model of the simulation at most about five times. The direction of the net force can therefore differ from the direction of motion. It always tells the direction of the acceleration, not of the velocity.
+The large area of the parachute makes air resistance many times greater. When the parachute opens, the skydiver is still moving downward at terminal velocity, so for a moment the air resistance is many times the weight. The net force and the acceleration point up, even though the skydiver is moving down: the skydiver slows down but does not rise. As the speed decreases, air resistance decreases until, at a new, small terminal velocity, it is again equal to the weight. How many times the weight the air resistance is depends on the parachute and the moment: in the diagram it is three times, in the example almost three times, and in the model of the simulation at most about five times when the parachute is opened belly down and up to about nine times when it is opened head first. The direction of the net force can therefore differ from the direction of motion. It always tells the direction of the acceleration, not of the velocity.
 
 <svg data-fig="varjo" viewBox="0 0 600 500" role="img" aria-label="Three stages when the parachute is opened, forces to scale. At the top are situation pictures and at the bottom free-body diagrams of the skydiver, in which the skydiver with the parachute is a rectangle. On the left falling before the parachute is opened, at terminal velocity: a long blue velocity arrow down, the weight G from the centre down and the air resistance F_v from the bottom up to the bottom surface, equally long, acceleration zero. In the middle the parachute opens: the velocity arrow still points down, the air resistance starts from the top surface and points up and is three times the length of the weight. Separately a green hollow net force arrow up and an orange acceleration arrow up. On the right the parachute is open: a short velocity arrow down, the air resistance from the top surface up as long as the weight, acceleration zero." style="max-width:100%;font-size:30px">
   <image href="pics/fy4/fy4-14-varjo.webp" x="0" y="0" width="600" height="506.2" preserveAspectRatio="none"/>
@@ -224,7 +224,7 @@ A skydiver whose mass with equipment is $85.0\,\text{kg}$ opens the parachute. A
   <foreignObject x="550" y="269.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$y$</div></foreignObject>
 </svg>
 
-From the diagram we write the net force $mg - F_\text{v}$ and solve the acceleration:
+From the diagram we write the net force $mg - F_\text{v}$ and solve for the acceleration:
 ```latex
 \begin{aligned}
 &mg - F_\text{v} = ma \\

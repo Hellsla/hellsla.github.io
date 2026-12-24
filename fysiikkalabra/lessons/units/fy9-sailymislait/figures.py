@@ -155,11 +155,11 @@ def _sl_kimmoisa(f):
 
 
 def _sl_impulssi(f):
-    f.rect(54, 6, 6, 52, Q, G, 1.5, 1)
-    f.circle(45, 33, 6, L, G, 1.5)
-    iarr(f, 4, 18, 36, 18, Q); it(f, 20, 8, r"\overline{v}", "middle", 11, 14)
-    iarr(f, 36, 50, 4, 50, Q); it(f, 20, 59, r"\overline{v}'", "middle", 11, 14)
-    iarr(f, 39, 33, 24, 33); it(f, 31, 42, r"\overline{F}", "middle", 11, 12)
+    f.rect(41, 6, 6, 52, Q, G, 1.5, 1)
+    f.circle(33.5, 33, 6, L, G, 1.5)                                             # the ball touches the wall
+    iarr(f, 3, 18, 27, 18, Q); it(f, 15, 8, r"\overline{v}", "middle", 11, 14)
+    iarr(f, 27, 50, 3, 50, Q); it(f, 15, 59, r"\overline{v}'", "middle", 11, 14)
+    iarr(f, 61, 33, 41, 33); it(f, 55, 22, r"\overline{F}", "middle", 11, 12)     # the push of the wall: its tip on the ball
 
 
 def _sl_hyoty(f):

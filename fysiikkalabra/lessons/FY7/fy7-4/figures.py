@@ -40,7 +40,7 @@ def swing():
         f.arrow(x, 104, x, 258, FIELD, 2.5, 13)
     f.tex(246, 180, r"\overline{B}", "start", FIELD)
     into(f, 160, 180, 16)
-    f.arrow(140, 180, 98, 180, FORCE, 3.5, 14)
+    f.arrow(144, 180, 98, 180, FORCE, 3.5, 14)
     f.tex(120, 152, r"\overline{F}", "middle", FORCE)
     f.tex(160, 222, r"I", "middle", CURRENT)
     f.line(300, 24, 300, 340, RULE, 2, "6 6")
@@ -200,10 +200,10 @@ def speaker():
     f.path("M268,219 L420,320 L434,320 L282,217 Z", SAND_LIGHT, INK, 2)
     f.path("M268,141 Q306,180 268,219", stroke=INK, w=2)
     # the forces on the coil, towards the cone
-    f.arrow(184, 126, 246, 126, FORCE, 3.5, 13)
-    f.arrow(184, 234, 246, 234, FORCE, 3.5, 13)
-    f.tex(252, 112, r"\overline{F}", "start", FORCE)
-    f.tex(252, 248, r"\overline{F}", "start", FORCE)
+    f.arrow(184, 143, 246, 143, FORCE, 3.5, 13)
+    f.arrow(184, 217, 246, 217, FORCE, 3.5, 13)
+    f.tex(252, 130, r"\overline{F}", "start", FORCE)
+    f.tex(252, 240, r"\overline{F}", "start", FORCE)
     f.tex(446, 40, r"\text{kartio}", "start", w=90)
     f.tex(40, 330, r"\text{rengasmagneetti}", "start", w=190)
     f.tex(440, 180, r"I \text{ vaihtelee}", "middle", w=150)
@@ -369,8 +369,57 @@ def pick_nolla():
     return _pick("fy74-pick-nolla", PK_BASE + "johtimeen ei ole piirretty voiman nuolta, ja voima on merkitty nollaksi.", "none")
 
 
+# --- task figures (teacher B 725): only the given situation ---
+def task_angle():
+    f = Fig("fy74-task-angle", 340, "Kaavakuva: sähkömagneetin N- ja S-napojen välissä on vaakasuora magneettikenttä, joka osoittaa "
+            "N-navasta S-napaan. Kentässä on 15 cm:n pituinen suora johdinosa 40 asteen kulmassa kenttään nähden. "
+            "Johtimen virta on 8,0 A ja magneettivuon tiheys 0,25 T.")
+    pole(f, 16, 40, 56, 220, "N"); pole(f, 528, 40, 56, 220, "S")
+    for y in (60, 120, 180, 240):
+        f.line(80, y, 520, y, FIELD, 2)
+        f.path(f"M470,{y} l-14,-7 v14 Z", FIELD)
+    cx, cy, a = 300, 180, math.radians(40)
+    dx, dy, L = math.cos(a), -math.sin(a), 110
+    nx, ny = -math.sin(a), -math.cos(a)
+    f.line(cx - L * dx, cy - L * dy, cx + L * dx, cy + L * dy, COPPER, 7, cap="round")
+    tx, ty = cx + 84 * dx, cy + 84 * dy                      # the current: an arrowhead on the wire
+    f.path(f"M{tx + 13 * dx:.1f},{ty + 13 * dy:.1f} L{tx - 9 * dx + 11 * nx:.1f},{ty - 9 * dy + 11 * ny:.1f} "
+           f"L{tx - 9 * dx - 11 * nx:.1f},{ty - 9 * dy - 11 * ny:.1f} Z", CURRENT)
+    f.tex(cx + L * dx + 14, cy + L * dy - 6, r"8{,}0\,\text{A}", "start", CURRENT, w=90, bg=True)
+    r = 56
+    f.path(f"M{cx + r},{cy} A{r},{r} 0 0 0 {cx + r * math.cos(a):.1f},{cy - r * math.sin(a):.1f}", stroke=INK, w=2)
+    f.tex(cx + 100, cy - 30, r"40^\circ", "middle", w=60, bg=True)
+    ux, uy = nx * 30, ny * 30                                # the length of the wire: a dimension line beside it
+    a0, a1 = (cx - L * dx + ux, cy - L * dy + uy), (cx + L * dx + ux, cy + L * dy + uy)
+    mid = (cx + ux, cy + uy)
+    f.arrow(mid[0], mid[1], a0[0], a0[1], INK, 1.5, 11); f.arrow(mid[0], mid[1], a1[0], a1[1], INK, 1.5, 11)
+    for qx, qy in (a0, a1):
+        f.line(qx - 8 * nx, qy - 8 * ny, qx + 8 * nx, qy + 8 * ny, INK, 1.5)
+    f.tex(mid[0] - 30, mid[1] - 18, r"15\,\text{cm}", "middle", w=90, bg=True)
+    f.tex(300, 24, r"B = 0{,}25\,\text{T}", "middle", FIELD, w=160)
+    return f.svg()
+
+
+def task_top_view():
+    f = Fig("fy74-task-top", 340, "Kaavakuva ylhäältä katsottuna: vaakasuora magneettikenttä osoittaa pohjoiseen, kuvassa ylöspäin. "
+            "Vaakasuorassa johtimessa virta kulkee itään, kuvassa oikealle.")
+    for x in (130, 210, 290, 370, 450):
+        f.line(x, 300, x, 60, FIELD, 2)
+        f.path(f"M{x},70 l-7,14 h14 Z", FIELD)
+    f.line(90, 190, 510, 190, COPPER, 8, cap="round")
+    f.arrow(262, 164, 338, 164, CURRENT, 3, 14)
+    f.tex(330, 136, r"I", "middle", CURRENT, w=30, bg=True)
+    f.tex(462, 76, r"\overline{B}", "start", FIELD, w=40)
+    f.arrow(540, 90, 540, 36, INK, 2, 12)
+    f.tex(540, 112, r"\text{pohjoinen}", "middle", w=110)
+    f.tex(300, 326, r"\text{kuva ylhäältä}", "middle", w=200)
+    f.arrow(490, 320, 550, 320, INK, 2, 12)
+    f.tex(520, 294, r"\text{itä}", "middle", w=60)
+    return f.svg()
+
+
 FIGURES = {"pick-oikea": pick_oikea, "pick-katsoja": pick_katsoja, "pick-pois": pick_pois, "pick-nolla": pick_nolla, "hero": hero, "swing": swing, "angle": angle, "wires": wires, "motor": motor, "speaker": speaker,
-           "scene": scene, "balance-points": balance_points, "force-angle": force_angle}
+           "scene": scene, "balance-points": balance_points, "force-angle": force_angle, "task-angle": task_angle, "task-top-view": task_top_view}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "pick-oikea": "safe: one option of task fy7-4-L2-08 (force to the right), no verdict",

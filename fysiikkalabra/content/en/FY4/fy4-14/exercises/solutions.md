@@ -2,7 +2,7 @@
 **Given:** $m = 75.0\,\text{kg}$, the skydiver falls at terminal velocity; $g = 9.81\,\text{m/s}^2$
 **Find:** the air resistance $F_\text{v}$ in $\text{N}$
 **Principle:** At terminal velocity the speed does not change, so the acceleration is zero. By Newton's second law the net force is then zero, even though the skydiver is moving: air resistance cancels the weight.
-**Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, equally long. The velocity is not drawn as a force.
+**Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from below, ending at the bottom surface, equally long. The velocity is not drawn as a force.
 ```voimakuvio
 G 735,8
 F_v 735,8 ylös työntö @ala
@@ -18,7 +18,7 @@ a 0
 **Given:** $m = 2.00\,\text{kg}$, air resistance $F_\text{v} = 5.00\,\text{N}$, the stone is falling down; $g = 9.81\,\text{m/s}^2$
 **Find:** the net force $\Sigma F$ in $\text{N}$
 **Principle:** The Earth (weight) and the air (air resistance) act on the stone. The air resistance of a falling stone points against the velocity, that is up, so the net force is the difference of the weight and the air resistance.
-**Free-body diagram:** The stone as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, shorter than the weight.
+**Free-body diagram:** The stone as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from below, ending at the bottom surface, shorter than the weight.
 ```voimakuvio
 G 19,62
 F_v 5 ylös työntö @ala
@@ -34,7 +34,7 @@ a alas
 **Given:** $m = 0.600\,\text{kg}$, air resistance $F_\text{v} = 8.00\,\text{N}$, the ball has been thrown down and is moving down; $g = 9.81\,\text{m/s}^2$
 **Find:** the acceleration $a$ of the ball in $\text{m/s}^2$ and its direction
 **Principle:** By Newton's second law the acceleration is determined by the net force. The ball moves down, so the air resistance points up, against the velocity. Air resistance is greater than the weight, so the net force points up even though the ball is moving down.
-**Free-body diagram:** The ball as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, longer than the weight.
+**Free-body diagram:** The ball as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from below, ending at the bottom surface, longer than the weight.
 ```voimakuvio
 G 5,886
 F_v 8 ylös työntö @ala
@@ -50,7 +50,7 @@ a ylös
 **Given:** $m = 0.450\,\text{kg}$, air resistance $F_\text{v} = 1.20\,\text{N}$, the ball is rising; $g = 9.81\,\text{m/s}^2$
 **Find:** the magnitude of the net force $\Sigma F$ in $\text{N}$
 **Principle:** After the foot has left the ball, only the Earth (weight) and the air (air resistance) act on the ball. The rising ball moves up, so the air resistance points down, in the same direction as the weight. There is no force carrying the ball upward.
-**Free-body diagram:** The ball as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the top surface down. The velocity up is marked separately next to the diagram.
+**Free-body diagram:** The ball as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from above, ending at the top surface. The velocity up is marked separately next to the diagram.
 ```voimakuvio
 G 4,415
 F_v 1,2 alas työntö @ylä
@@ -92,26 +92,26 @@ a 0
 **Reasonableness:** The force forward is equal to the resistive forces together, not greater, because the speed does not grow. A force of a few tens of newtons fits ordinary cycling on a level road; most of it goes to air resistance.
 
 ## fy4-14-L2-01
-**Given:** $m = 5.10\,\text{g}$, the shuttlecock falls at terminal velocity; $g = 9.81\,\text{m/s}^2$
-**Find:** the air resistance $F_\text{v}$ in $\text{N}$
-**Principle:** At terminal velocity the speed does not change, so by Newton's second law the net force is zero: the air resistance is equal to the weight and points up.
-**Free-body diagram:** The shuttlecock as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, equally long.
+**Given:** $m = 5.10\,\text{g}$, air resistance $F_\text{v} = 0.600\,mg$; $g = 9.81\,\text{m/s}^2$
+**Find:** the acceleration $a$ of the shuttlecock in $\text{m/s}^2$
+**Principle:** The speed of the shuttlecock is still changing, because the air resistance is smaller than the weight. By Newton's second law $\Sigma F = ma$.
+**Free-body diagram:** The shuttlecock as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down, the air resistance $\overline{F}_\text{v}$ from below, ending at the bottom surface, shorter than the weight, and the acceleration down.
 ```voimakuvio
 G 0,05003
-F_v 0,05003 ylös työntö @ala
-a 0
+F_v 0,03002 ylös työntö @ala
+a alas
 ```
-**Formula:** $\Sigma F = ma$ and $a = 0$, so $\Sigma F = G - F_\text{v} = mg - F_\text{v} = 0$ and $F_\text{v} = mg$
-**Conversions:** $5.10\,\text{g} = 5.10 : 1000\,\text{kg} = 5.10\cdot 10^{-3}\,\text{kg}$
-**Substitution:** $F_\text{v} = 5.10\cdot 10^{-3}\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 0.050031\,\text{N}$
-**Answer:** $0.0500\,\text{N}$ or $50.0\,\text{mN}$ upward, three significant figures like the mass $5.10\,\text{g}$.
-**Reasonableness:** The weight of five grams is about $0.05\,\text{N}$, so the result is of the right order of magnitude. If the grams were not converted, the result would be a thousand times greater, about $50\,\text{N}$, which is the weight of five kilograms and far too much for a shuttlecock.
+**Formula:** $G - F_\text{v} = ma$, that is $mg - 0.600\,mg = ma$. The mass cancels: $a = 0.400 \cdot g$
+**Conversions:** The mass cancels, so the grams need not be converted.
+**Substitution:** $a = 0.400\cdot 9.81\,\text{m/s}^2 = 3.924\,\text{m/s}^2$
+**Answer:** $3.92\,\text{m/s}^2$ downward, three significant figures like the percentage $60.0\,\%$.
+**Reasonableness:** The acceleration is smaller than $g$, because the air resistance cancels part of the weight. When the air resistance grows to be as large as the weight, the acceleration is zero and the shuttlecock falls at terminal velocity.
 
 ## fy4-14-L2-02
 **Given:** $m = 70.0\,\text{kg}$, acceleration $a = 6.00\,\text{m/s}^2$ downward; $g = 9.81\,\text{m/s}^2$
 **Find:** the air resistance $F_\text{v}$ in $\text{N}$
 **Principle:** The acceleration of the skydiver is smaller than $g$, so some force opposes the weight: air resistance, up. By Newton's second law the net force $G - F_\text{v}$ is the mass times the acceleration, and the air resistance is solved from it.
-**Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, shorter than the weight. The acceleration down is marked separately next to the diagram.
+**Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from below, ending at the bottom surface, shorter than the weight. The acceleration down is marked separately next to the diagram.
 ```voimakuvio
 G 686,7
 F_v 266,7 ylös työntö @ala
@@ -127,7 +127,7 @@ a alas
 **Given:** $m = 57.0\,\text{g}$, air resistance $F_\text{v} = 0.250\,\text{N}$, the ball is rising; $g = 9.81\,\text{m/s}^2$
 **Find:** the magnitude of the acceleration $a$ in $\text{m/s}^2$
 **Principle:** After the racket has hit the ball, only the weight and the air resistance act on it. The air resistance of a rising ball points against the velocity, that is down, in the same direction as the weight, so both slow down the rise.
-**Free-body diagram:** The ball as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the top surface down. The velocity up and the acceleration down are marked separately.
+**Free-body diagram:** The ball as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from above, ending at the top surface. The velocity up and the acceleration down are marked separately.
 ```voimakuvio
 G 0,5592
 F_v 0,25 alas työntö @ylä
@@ -160,10 +160,10 @@ a vasen
 **Reasonableness:** The resistive forces are together only about $5\,\%$ of the weight of the car, $11.8\,\text{kN}$, so the deceleration is about $5\,\%$ of the free-fall acceleration, $0.5\,\text{m/s}^2$. A car rolling in neutral slows down slowly, which agrees with experience. As the speed decreases, the air resistance decreases, so the deceleration also becomes smaller later.
 
 ## fy4-14-L3-01
-**Given:** $m = 72.0\,\text{kg}$, at first terminal velocity, after the change of position the air resistance is half of the earlier value at the same speed; $g = 9.81\,\text{m/s}^2$
+**Given:** $m = 72.0\,\text{kg}$, initially at terminal velocity, after the change of position the air resistance is half of the earlier value at the same speed; $g = 9.81\,\text{m/s}^2$
 **Find:** the acceleration $a$ right after the change of position in $\text{m/s}^2$
 **Principle:** At terminal velocity the air resistance is equal to the weight, because the net force is zero. Right after the change of position the speed is still the same, but the air resistance has decreased to half of the weight. The net force is no longer zero, and Newton's second law gives the acceleration.
-**Free-body diagram:** The skydiver as a rectangle, positive direction down. Before the change, the weight $\overline{G}$ and the air resistance $\overline{F}_\text{v}$ are equally long. Right after the change, the weight from the centre down and the air resistance from the bottom surface up, half the length of the weight.
+**Free-body diagram:** The skydiver as a rectangle, positive direction down. Before the change, the weight $\overline{G}$ and the air resistance $\overline{F}_\text{v}$ are equally long. Right after the change, the weight from the centre down and the air resistance from below, ending at the bottom surface, half the length of the weight.
 ```voimakuvio
 G 706,3
 F_v 706,3 ylös työntö @ala
@@ -183,7 +183,7 @@ a alas
 **Given:** $m = 0.200\,\text{kg}$, air resistance $F_\text{v} = 0.600\,\text{N}$ both on the way up and on the way down; $g = 9.81\,\text{m/s}^2$
 **Find:** the difference of the magnitudes of the accelerations $\Delta a$ in $\text{m/s}^2$
 **Principle:** Air resistance always points against the velocity. On the way up it points down together with the weight, on the way down up against the weight. Newton's second law gives the acceleration at both moments, and they are subtracted from each other.
-**Free-body diagram:** Two diagrams, the ball as a rectangle. On the way up, the weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the top surface down. On the way down, the weight down and the air resistance from the bottom surface up. In both, the positive direction is down.
+**Free-body diagram:** Two diagrams, the ball as a rectangle. On the way up, the weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from above, ending at the top surface. On the way down, the weight down and the air resistance from below, ending at the bottom surface. In both, the positive direction is down.
 ```voimakuvio
 G 1,962
 F_v 0,6 alas työntö @ylä
@@ -203,7 +203,7 @@ a alas
 **Given:** $m = 0.150\,\text{kg}$, a graph of the speed of the ball as a function of time and a tangent at the point $P$; $g = 9.81\,\text{m/s}^2$
 **Find:** the air resistance $F_\text{v}$ at the moment corresponding to the point $P$, in $\text{N}$
 **Principle:** The acceleration is the slope of the $(t,v)$ graph. The slope of the curve at a given moment is the slope of its tangent. When the acceleration is known, Newton's second law gives the air resistance, because only the weight and the air resistance act on the ball.
-**Free-body diagram:** The ball as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, shorter than the weight.
+**Free-body diagram:** The ball as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from below, ending at the bottom surface, shorter than the weight.
 ```voimakuvio
 G 1,472
 F_v 0,4965 ylös työntö @ala
@@ -248,10 +248,10 @@ The claim that all objects fall in the same way holds only without air resistanc
 Air resistance points against the velocity, that is up, even though the skydiver moves down.
 
 The student added the air resistance to the weight, as if it pointed down with the motion.
-**Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, longer than the weight. The velocity down is marked separately next to the diagram.
+**Free-body diagram:** The skydiver with the parachute as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the top surface upwards, longer than the weight. The velocity down is marked separately next to the diagram.
 ```voimakuvio
 G 588,6
-F_v 1500 ylös työntö @ala
+F_v 1500 ylös @ylä
 a ylös
 v alas
 ```
@@ -266,7 +266,7 @@ v alas
 **Find:** the air resistance $F_\text{v}$ at the moment $t = 0.60\,\text{s}$ in $\text{N}$
 **Principle:** The acceleration is the slope of the $(t,v)$ graph. The slope between the points on either side of the moment $0.60\,\text{s}$ gives the acceleration at that moment. Only the weight and the air resistance act on the ball, so Newton's second law gives the air resistance.
 **Reading the graph:** The points $(0.40\,\text{s};\, 3.35\,\text{m/s})$ and $(0.80\,\text{s};\, 5.15\,\text{m/s})$ are symmetrically on both sides of the moment $0.60\,\text{s}$, and the slope of the line drawn through them is the acceleration. The points are far apart, so the error of a single measurement has little effect.
-**Free-body diagram:** The ball as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, shorter than the weight.
+**Free-body diagram:** The ball as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from below, ending at the bottom surface, shorter than the weight.
 ```voimakuvio
 G 0,1962
 F_v 0,1062 ylös työntö @ala
@@ -282,7 +282,7 @@ a alas
 **Given:** from the table cone 4: $m_4 = 4.8\,\text{g}$ and $v_4 = 1.49\,\text{m/s}$; cone 1: $m_1 = 1.2\,\text{g}$ and $v_1 = 0.72\,\text{m/s}$; the cones are at terminal velocity; $g = 9.81\,\text{m/s}^2$
 **Find:** a) the air resistance $F_\text{v}$ acting on cone 4 at terminal velocity in $\text{N}$; b) how many times greater it is than the one acting on cone 1
 **Principle:** When the cone no longer accelerates, its net force is zero. At terminal velocity the air resistance is therefore equal to the weight. The speed is not needed to calculate the air resistance, the mass is enough.
-**Free-body diagram:** The cone as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, equally long.
+**Free-body diagram:** The cone as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from below, ending at the bottom surface, equally long.
 ```voimakuvio
 G 0,04709
 F_v 0,04709 ylös työntö @ala
@@ -292,7 +292,7 @@ a 0
 **Conversions:** $m_4 = 4.8\,\text{g} = 4.8 \cdot 10^{-3}\,\text{kg}$
 **Substitution:** a) $F_\text{v} = 4.8 \cdot 10^{-3}\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 0.047088\,\text{N}$. b) The ratio of the air resistances is the same as the ratio of the masses: $4.8\,\text{g} : 1.2\,\text{g} = 4.0$. The ratio of the speeds is $1.49\,\text{m/s} : 0.72\,\text{m/s} = 2.1$.
 **Answer:** a) $0.047\,\text{N}$ upward, two significant figures like the mass $4.8\,\text{g}$. b) The air resistance is $4.0$ times greater, but the speed only about $2.1$ times greater. So the air resistance grows faster than the speed: when the speed doubles, the air resistance grows about fourfold.
-**Reasonableness:** The weight of the cone is about $5\,\text{g}$, and the weight of $1\,\text{g}$ is about $0.01\,\text{N}$, so the weight is about $0.05\,\text{N}$, and the air resistance at terminal velocity is equal to it. A heavier cone has a greater terminal velocity, as the data shows: the speeds grow from $0.72\,\text{m/s}$ to $1.49\,\text{m/s}$.
+**Reasonableness:** The mass of the cone is about $5\,\text{g}$, and the weight of a $1\,\text{g}$ mass is about $0.01\,\text{N}$, so the weight is about $0.05\,\text{N}$, and the air resistance at terminal velocity is equal to it. A heavier cone has a greater terminal velocity, as the data shows: the speeds grow from $0.72\,\text{m/s}$ to $1.49\,\text{m/s}$.
 
 ## fy4-14-L2-07
 **Find:** which statement about the net force acting on the skydiver is correct on the basis of the data in the table.
@@ -312,10 +312,10 @@ The claim that the net force would be zero all the time contradicts the changing
 **Find:** a) the air resistance $F_\text{v}$ at the moment $t = 1.0\,\text{s}$ in $\text{N}$; b) the air resistance as a multiple of the weight and the direction of the net force; c) the air resistance at the end
 **Principle:** The acceleration is the change of speed divided by time, and the points on either side of the moment $1.0\,\text{s}$ give it for that moment. Only the weight and the air resistance act on the skydiver, so Newton's second law gives the air resistance. The direction of the acceleration determines the direction of the net force.
 **Reading the graph:** From the table we read the points $(0.5\,\text{s};\, 33.0\,\text{m/s})$ and $(1.5\,\text{s};\, 15.5\,\text{m/s})$, which are on both sides of the moment $1.0\,\text{s}$. The speed decreases, so the slope, that is the acceleration, is negative. The speeds at the end, $5.7\,\text{m/s}$ and $5.6\,\text{m/s}$, are almost the same, so the acceleration there is almost zero.
-**Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, clearly longer than the weight. The velocity down is marked separately next to the diagram.
+**Free-body diagram:** The skydiver with the parachute as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the top surface upwards, clearly longer than the weight. The velocity down is marked separately next to the diagram.
 ```voimakuvio
 G 804,4
-F_v 2239 ylös työntö @ala
+F_v 2239 ylös @ylä
 a ylös
 v alas
 ```
@@ -329,7 +329,7 @@ v alas
 **Given:** $m = 0.0140\,\text{g}$, drop height $h = 1.50\,\text{km}$, speed near the ground constant $v = 8.0\,\text{m/s}$; the drop starts from rest and moves vertically; $g = 9.81\,\text{m/s}^2$
 **Find:** a) the air resistance $F_\text{v}$ near the ground; b) the speed $v$ of the drop at the bottom in $\text{m/s}$ if there were no air resistance; c) an explanation of why raindrops are not dangerous
 **Principle:** When the speed is constant, the acceleration is zero and the air resistance is equal to the weight. If there were no air resistance, only the weight would act on the drop and the acceleration would be $g$ all the way, so the formula of uniformly accelerated motion $v^2 = 2gh$ gives the final speed when starting from rest.
-**Free-body diagram:** The drop as a small rectangle, positive direction down. Near the ground the weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, equally long.
+**Free-body diagram:** The drop as a small rectangle, positive direction down. Near the ground the weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from below, ending at the bottom surface, equally long.
 ```voimakuvio
 G 1,373
 F_v 1,373 ylös työntö @ala
@@ -341,7 +341,7 @@ a 0
 **Answer:** a) $1.37 \cdot 10^{-4}\,\text{N}$ upward. b) $172\,\text{m/s}$, three significant figures like the height $1.50\,\text{km}$. c) Without air resistance the speed would be about $620\,\text{km/h}$, over $20$ times the real $8.0\,\text{m/s}$, and the drop would be dangerous. As the drop falls, the air resistance grows as the speed grows until it is the size of the weight. Then the net force is zero and the speed stays constant. The weight of the drop is only about $1.4 \cdot 10^{-4}\,\text{N}$, so a small air resistance is enough to cancel it already at a small speed.
 **Reasonableness:** With the acceleration $g$ the drop would reach the speed $8.0\,\text{m/s}$ in the time $$\begin{aligned} &8.0\,\text{m/s} : 9.81\,\text{m/s}^2 \\ &= 0.82\,\text{s} \end{aligned}$$, that is within a few metres, even though the distance is $1500\,\text{m}$.
 
-In reality the air resistance limits the speed right at the start, so the drop travels almost the whole distance at a constant speed and falls for only about $190\,\text{s}$. The result $171.55\,\text{m/s}$ is of the right order of magnitude, since $\sqrt{2 \cdot 10 \cdot 1500} \approx 170$.
+In reality the air resistance limits the speed right at the start, so the drop travels almost the whole distance at a constant speed and the fall takes about $190\,\text{s}$. The result $171.55\,\text{m/s}$ is of the right order of magnitude, since $\sqrt{2 \cdot 10 \cdot 1500} \approx 170$.
 
 ## fy4-14-L1-09
 **Find:** which of the five statements about a volleyball thrown up and dropped from a height are true.
@@ -364,7 +364,7 @@ $$\begin{aligned} &G = mg \\ &= 0.270\,\text{kg} \cdot 9.81\,\text{m/s}^2 \end{a
 The points on either side of the moment $8.0\,\text{s}$ give the average acceleration over that interval, which is a good estimate of the acceleration at the middle of the interval because the curve is almost straight there.
 
 Only the weight and the air resistance act on the skydiver, so Newton's second law gives the air resistance.
-**Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, shorter than the weight because the speed is still increasing.
+**Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from below, ending at the bottom surface, shorter than the weight because the speed is still increasing.
 ```voimakuvio
 G 735,8
 F_v 623,3 ylös työntö @ala

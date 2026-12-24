@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: aab0ba930f1bcf13
+CONTENT-HASH: e2cca324c1d7d9d7
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta review of the figure and solution of p-11 (Finnish, English and plain Finnish); the rest not re-judged.
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-The previous blocking item is fixed. p-21: arctan(0.400/1.80) = 12.53°; tolerance 0.02 gives 12.28–12.78°, so the wrong ratio arcsin(d/h) = 12.84° is rejected, as are 77.47° and 6.34°. The reasonableness line says 12.5° in all three languages.
+- γ · (10⁴ kg)² / (4 m)² = 417 µN and at 8 m 104 µN; 417/4 = 104.
+- The new graph marks only r = 4 m, 417 µN, which the task gives; the curve passes through 104 µN at 8 m, as the solution says. The figure and its description no longer show the rule or the answer.
+- Exactly one option is right; 834, 208 and 1670 µN are wrong and their feedback holds (1670 µN is the force at 2 m).

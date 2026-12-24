@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: f1727a0d2bdc7d13
+CONTENT-HASH: c48cafba78995ba8
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- tasks.json:306 (fy8-k2 d), :98 (fy8-k1 e) — both statements give $eU_\text{k} \approx hf$, the model that fy8-k2 b asks the student to use. — k2 d: "although the simple model predicts a line through the origin".
+- tasks.json:850 (fy8-k6 c) — "constant of the attenuation law ... (chapter *Ionising radiation and the body*)" points to the model that k6 b asks the student to choose, and sends the student to a chapter in an exam. — Drop the chapter reference.
+- tasks.json (fy8-k1) — no item or task examines the development of the universe (fy8-16) or wave-particle duality (fy8-4), although cosmology is a listed central content. — Replace item g or i with a cosmology item.
+- tasks.json:690 (fy8-k5 b) — the self-marking sentence includes "unless the photon ionises the atom", which a correct answer about visible light need not mention. — "... the difference of two levels (ionising photons need not be mentioned)".
+- tasks.json:367, solutions.md:375, 415 (fy8-k3 a) — "a smooth, curve that is concave up" is broken English. — "a smooth, concave-up curve".
 
 ## Checked
-- k6 c: the printed formula is gone, so part b's model is no longer disclosed; my earlier Blocking is resolved.
-- k6 c still defines $\mu$ as the attenuation-law constant for the net pulse rate and gives the chapter, so the student knows what to determine; rubric and solution agree.
-- k5 b: visible-photon range 1.7–3.3 eV leaves the conclusion (below 10.2 eV) unchanged.
-- k2 d: the energy-gap term is used consistently in rubric and solution.
-- Delta since the last PASS; earlier checks and Polish stand. No new captures.
+- Read the whole packet (2004 lines): all tasks, rubrics, solutions, answers.py, figure source.
+- Levels, choice structure, point sums and workload (120 min) fit; Part 3 tasks differ in kind.
+- MC distractors are real student errors; solutions are complete and staged.
+- The new ionisation condition in k5 b and its solution is consistent and discloses nothing.
+- Built page shows "Common mistakes" and "Also accepted" in English; no page captures opened.

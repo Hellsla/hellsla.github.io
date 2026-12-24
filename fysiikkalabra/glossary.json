@@ -1049,7 +1049,7 @@
   },
   {
     "term": "paine",
-    "definition": "Paine on voima pinta-alaa kohti. Yksikkö on pascal (Pa); kaasussa paine syntyy hiukkasten törmäyksistä astian seinämään. Paineeseen paneudutaan tarkemmin myöhemmin.",
+    "definition": "Paine on voima pinta-alaa kohti. Yksikkö on pascal (Pa); kaasussa paine syntyy hiukkasten törmäyksistä astian seinämään.",
     "lessons": [
       "fy3-3",
       "fy3-4"
@@ -1241,7 +1241,7 @@
   },
   {
     "term": "tilavuus",
-    "definition": "Tilavuus kertoo, kuinka suuren tilan kappale tai aine viemää. SI-yksikkö on kuutiometri (m³); 1 dm³ = 1 l = 0,001 m³ ja 1 cm³ = 1 ml = 10⁻⁶ m³.",
+    "definition": "Tilavuus kertoo, kuinka suuren tilan kappale tai aine vie. SI-yksikkö on kuutiometri (m³); 1 dm³ = 1 l = 0,001 m³ ja 1 cm³ = 1 ml = 10⁻⁶ m³.",
     "lessons": [
       "fy1-7"
     ],
@@ -1456,7 +1456,7 @@
   },
   {
     "term": "mittauspöytäkirja",
-    "definition": "Kokeen aikana tehty kirjaus: tutkimuskysymys, päivämäärä, välineet ja niiden tarkkuus, vakioidut asiat, lukemat yksiköineen ja havainnot. Lukemia ei korjata tai poisteta hiljaa.",
+    "definition": "Kokeen aikana tehty kirjaus: tutkimuskysymys, päivämäärä, välineet ja niiden tarkkuus, vakioidut asiat, lukemat yksikköineen ja havainnot. Lukemia ei korjata tai poisteta hiljaa.",
     "lessons": [
       "fy1-8"
     ],
@@ -3151,7 +3151,7 @@
   },
   {
     "term": "yläsävel",
-    "definition": "Perustaajuutta suurempi ominaistaajuus. Kielen yläsävelet ovat perustaajuuden monikertoja, suljetun putken vain sen parittomia kertoja.",
+    "definition": "Perustaajuutta suurempi ominaistaajuus. Kielen yläsävelet ovat perustaajuuden monikertoja, toisesta päästä suljetun putken vain sen parittomia kertoja.",
     "lessons": [
       "fy5-13"
     ],
@@ -5747,8 +5747,7 @@
     "term": "kylläisen höyryn paine",
     "definition": "Paine, jossa höyry on tasapainossa nesteensä kanssa: yhtä monta hiukkasta höyrystyy kuin tiivistyy. Se kasvaa nopeasti lämpötilan noustessa, ja arvot luetaan taulukosta.",
     "lessons": [
-      "fy3-7",
-      "fy3-10"
+      "fy3-7"
     ],
     "see_also": [
       "höyrystymislämpö",
@@ -5761,8 +5760,7 @@
     "term": "suhteellinen kosteus",
     "definition": "Ilmassa olevan vesihöyryn osapaineen suhde samanlämpöisen kylläisen vesihöyryn paineeseen, yleensä prosentteina.",
     "lessons": [
-      "fy3-7",
-      "fy3-10"
+      "fy3-7"
     ],
     "see_also": [
       "kylläisen höyryn paine",
@@ -5774,8 +5772,7 @@
     "term": "kastepiste",
     "definition": "Lämpötila, johon ilma on jäähdytettävä, jotta sen vesihöyry tulee kylläiseksi ja alkaa tiivistyä vedeksi.",
     "lessons": [
-      "fy3-7",
-      "fy3-10"
+      "fy3-7"
     ],
     "see_also": [
       "kylläisen höyryn paine",
@@ -5821,7 +5818,7 @@
   },
   {
     "term": "heikennyslaki",
-    "definition": "Säteilyn intensiteetti heikkenee aineessa eksponentiaalisesti kuljetun matkan funktiona: $I = I_0 e^{-\\mu x}$, missä $\\mu$ on heikennyskerroin.",
+    "definition": "Säteilyn intensiteetti heikkenee aineessa eksponentiaalisesti kuljetun matkan funktiona: $I = I_0 e^{-\\mu d}$, missä $\\mu$ on vaimennuskerroin (heikennyskerroin) ja $d$ aineen paksuus.",
     "lessons": [
       "fy8-12"
     ],

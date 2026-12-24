@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: e944c92f2b7c98b2
+CONTENT-HASH: 30bacae5ca0409f4
 
 ## Blocking
 
 ## Polish
-- lessons/FY3/fy3-4/sim.js:935 (`water`) — The new vertical shading, tone 1.3 to 0.74, spans about 70 colour levels. The density encoding over 700–1300 kg/m³ spans only about 30. Read as "darker = denser", the colour could suggest the liquid gets denser with depth, against the model box ("equally dense everywhere"). This is acceptable: it is the usual picture of light absorbed in water, the hero and scene figures show the same, and the sim never labels the colour as density. Fix: soften the gradient (for example 1.15 → 0.88).
-- lesson.md (water-column figure, teacher-approved) — The label "bottom pressure $p = G/A = \rho g h$" leaves out $p_0$. Fix: label it "pressure caused by the water". This needs the teacher's approval (carried over).
-- inquiry.json exp-1 solution — The two significant figures are justified by "the depth difference is known to two figures", but the slider settings are exact. Fix: the readout precision is what limits the answer; say so (carried over).
+- lesson.md:74 — “In a liquid at depth $h$” does not repeat the condition the theory gives; “In a liquid at rest with constant density, …” would put it next to the formula.
+- lessons/FY3/fy3-4/sim.js:233 — the English simulation prints decimal commas (“98,1 kPa”, “h = 10,0 m”) while the English text writes 98.1; use the language's decimal sign as fy3-1's `DEC` does.
 
 ## Checked
-- `git diff origin/main` of sim.js: only drawing changed. The formula p = p₀ + ρgh, slope, simState, simDebug, the adapter, controls, labels and label placement are untouched.
-- Arrows: same length (8 + 20·p/360) and same places; only a white underlay was added. At h = 20 m the downward arrow is still dropped because the gauge rests on the floor.
-- The glow under the line and the halo on the point share the line's and the point's geometry, so values are still read at the centre. The slab, rim and card imply no physical quantity.
-- Captures: 20 m / 1240 shows 344 kPa (my 344.3). 3 m / 720 with gauge pressure only shows 21 kPa (21.2), with the line from the origin to 141 at 20 m. 0 m / 1000 shows 101 kPa, on the p₀ line.
-- One script recomputed: pysahdy 300 kPa; dam at 30 m 294 kPa ("about 290"); worked example 117 720 Pa, 218 720 Pa, 1765.8 N; recap 29 430 N and its distractor 306 N.
-- pred-1: 150 → 199 kPa. pred-2: 98 → 122 kPa (+24 %) and total +11.8 %. Exactly one correct option in each, and the distractor feedback is right.
-- exp-1: 9.81 kPa/m, and the mistakes 9810 and 19.9 match their errors. Each experiment locks the other parameter, and pOver and pTotal are in simState.
-- Find the error: 29 kPa. Barometer: 0.757 m, mistakes 10.3 and 7.57·10⁻⁴. check-2: 892 → 890 kg/m³, mistakes 2180 and 0.892. Eardrum: 29 kPa, 1.8 N.
-- Exit ticket: 49 kPa and 150 kPa. The theory, summary, checks and sim boxes agree. Everything is inside FY3; buoyancy is only named as "a different thing".
-- The hash (`--lang en`) was e944c92f2b7c98b2 at the start and at the end.
+- Read in full: the English lesson.md, inquiry.json, exit ticket and the simulation's strings (lang/en.json, fy3-4). The simulation's code is identical to the Finnish packet's.
+- Recomputed in one script from the task data: 300 kPa; dam 294 kPa; example 218.72 kPa and 1765.8 N; weight 29 430 N (305.8 N mistake); predictions 150.05 to 199.1 kPa (1.33 times) and 199.1 to 222.6 kPa (11.8 %); barometer 0.757 m (10.3 m mistake); density 891.9 kg/m³ (2179 and 0.892 mistakes); eardrum 29.4 kPa, 1.77 N; ticket 49.05 and 150.05 kPa. All agree.
+- Every choice task has exactly one correct option; each distractor is wrong and its feedback names the actual error.
+- exp-1 locks ρ, exp-2 locks h; both start states are reachable on the sliders. The slope 9.80 kPa/m from the rounded readings is inside the tolerance.
+- sim.js code read; its physics run in the Finnish preview only (7 slider settings, `simState` as calculated); for English the captures of the simulation and exp-1 were opened, exp-2's not.
+- Figures opened as 390 px captures: bricks, water column, (h, p) graph (its end points match 101 and 199.1 kPa). Hero, diver photo and closing scene judged from their descriptions only.
+- Conditions: liquid at rest, constant density and incompressibility are stated in the theory, the example or the simulation's assumptions; p₀ on both sides of the dam and the window is explained.
+- Terms ρgh, gauge pressure and total pressure are used the same way in the theory, feedback, summary and ticket. No later-course physics.
+- Hash the same at the start and the end.

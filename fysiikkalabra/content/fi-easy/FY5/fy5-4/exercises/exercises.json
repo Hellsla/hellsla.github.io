@@ -7,7 +7,10 @@
       "text": "Auto ajaa moottoritien liittymän kaarteessa tasaisella nopeudella $20\\,\\text{m/s}$. Kaarteen säde on $80\\,\\text{m}$. Kuinka suuri on auton normaalikiihtyvyys?",
       "answer": 5.0,
       "unit": "m/s²",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.25, "feedback": "Katso kaavasta, onko nopeus potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-4-L1-02",
@@ -15,7 +18,10 @@
       "text": "Juoksija juoksee juoksuradan kaarteessa. Kaarteen säde on $36{,}5\\,\\text{m}$, ja juoksijan vauhti pysyy samana, $8{,}00\\,\\text{m/s}$. Kuinka suuri on juoksijan normaalikiihtyvyys?",
       "answer": 1.7534,
       "unit": "m/s²",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2192, "feedback": "Katso kaavasta, onko nopeus potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-4-L1-03",
@@ -23,7 +29,11 @@
       "text": "Kiven massa on $0{,}50\\,\\text{kg}$. Kivi pyörii narun päässä vaakasuoralla ympyräradalla. Radan säde on $1{,}2\\,\\text{m}$ ja kiven ratanopeus $4{,}0\\,\\text{m/s}$. Kuinka suuri kokonaisvoima eli voimien summa kiveen vaikuttaa?",
       "answer": 6.6667,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.667, "feedback": "Katso kaavasta, onko nopeus potenssissa. Yksi neliö näyttää puuttuvan."},
+        {"value": 13.33, "feedback": "Tämä on kiihtyvyys. Kysytään voimaa."}
+      ]
     },
     {
       "id": "fy5-4-L1-04",
@@ -31,7 +41,10 @@
       "text": "Auto ajaa liikenneympyrässä, jonka säde on $25\\,\\text{m}$. Kiihtyvyysanturin mukaan auton normaalikiihtyvyys on $2{,}5\\,\\text{m/s}^2$. Kuinka suuri on auton ratanopeus?",
       "answer": 7.9057,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 62.5, "feedback": "Tämä on nopeuden neliö. Mikä viimeinen laskutoimitus puuttuu?"}
+      ]
     },
     {
       "id": "fy5-4-L1-05",
@@ -39,7 +52,10 @@
       "text": "Pyykinpesukoneen rummun säde on $0{,}25\\,\\text{m}$. Linkouksen aikana vaate on rummun reunalla, ja sen ratanopeus on $15\\,\\text{m/s}$. Kuinka suuri on vaatteen normaalikiihtyvyys?",
       "answer": 900.0,
       "unit": "m/s²",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 60, "feedback": "Katso kaavasta, onko nopeus potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-4-L1-06",
@@ -111,7 +127,10 @@
       ],
       "answer": 9.0,
       "unit": "m/s²",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3, "feedback": "Kiihtyvyys ei kasva samassa suhteessa kuin nopeus. Katso, miten nopeus on kaavassa."}
+      ]
     }
   ],
   "level2": [
@@ -123,7 +142,12 @@
       "answer": 1.1048,
       "unit": "kN",
       "tolerance": 0.02,
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 0.4648, "feedback": "Piirrä voimakuvio. Mitkä voimat vaikuttavat pystysuunnassa? Mihin suuntaan kiihtyvyys osoittaa?"},
+        {"value": 0.32, "feedback": "Tämä on kokonaisvoima. Tukivoima on yksi voimista, joista kokonaisvoima syntyy."},
+        {"value": 0.7848, "feedback": "Notkon pohjalla pyöräilijä kulkee ympyrärataa. Voiko tukivoima olla yhtä suuri kuin paino?"}
+      ]
     },
     {
       "id": "fy5-4-L2-02",
@@ -131,7 +155,11 @@
       "text": "Leikkikentän karuselli pyörii tasaisesti niin, että yksi kierros kestää $5{,}0\\,\\text{s}$. Lapsi istuu karusellin reunalla $3{,}0\\,\\text{m}$:n päässä keskipisteestä. Kuinka suuri on lapsen normaalikiihtyvyys?",
       "answer": 4.7374,
       "unit": "m/s²",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.257, "feedback": "Katso kaavasta, onko nopeus potenssissa. Yksi neliö näyttää puuttuvan."},
+        {"value": 3.77, "feedback": "Tämä on ratanopeus. Kysytään kiihtyvyyttä."}
+      ]
     },
     {
       "id": "fy5-4-L2-03",
@@ -140,7 +168,11 @@
       "answer": 6.012,
       "unit": "kN",
       "tolerance": 0.02,
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 17.53, "feedback": "Piirrä voimakuvio. Mitkä voimat vaikuttavat pystysuunnassa? Mihin suuntaan kiihtyvyys osoittaa?"},
+        {"value": 11.77, "feedback": "Mäen huipulla auto kulkee ympyrärataa. Voiko tukivoima olla yhtä suuri kuin paino?"}
+      ]
     },
     {
       "id": "fy5-4-L2-04",
@@ -148,7 +180,10 @@
       "text": "Moukarinheittäjä pyörittää moukaria ennen heittoa. Moukarin massa on $7{,}26\\,\\text{kg}$. Oletetaan, että moukari kiertää vaakasuoraa ympyrää, jonka säde on $1{,}8\\,\\text{m}$. Yksi kierros kestää $0{,}50\\,\\text{s}$. Kuinka suuri kokonaisvoima moukariin vaikuttaa? Vastaa kilonewtoneina.",
       "answer": 2.0636,
       "unit": "kN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.09123, "feedback": "Katso kaavasta, onko nopeus potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-4-L2-05",
@@ -239,12 +274,15 @@
       "answer": 3.672,
       "unit": "kN",
       "tolerance": 0.02,
-      "fbd": "error"
+      "fbd": "error",
+      "mistakes": [
+        {"value": 7.344, "feedback": "Tämä on oppilaan tulos. Mitkä oikeat voimat vaikuttavat autoon vaakasuunnassa?"}
+      ]
     },
     {
       "id": "fy5-4-L2-08",
       "level": 2,
-      "text": "Vuoristoradan vaunu kulkee pystysuoran, ympyrän muotoisen silmukan ylimmän kohdan läpi. Vaunu on silloin ylösalaisin radan alapuolella, ja rata painaa vaunua. Ylimmässä kohdassa vaunun normaalikiihtyvyys on $a_\\text{n} = 1{,}5\\,g$. Tässä $g$ on putoamiskiihtyvyys. Ilmanvastus ja kitka jätetään huomiotta.\n\nKuvioissa $\\overline{G}$ on vaunun paino ja $\\overline{N}$ on radan tukivoima. Nuoli $\\overline{F}_\\text{kp}$ on voima, jota kutsutaan keskipakoisvoimaksi. Nuoli $\\overline{v}$ on vaunun nopeus. Kaikki kuviot on piirretty samassa mittakaavassa.\n\nMikä voimakuvio esittää oikein vaunuun vaikuttavat voimat silmukan ylimmässä kohdassa?",
+      "text": "Vuoristoradan vaunu kulkee pystysuoran, ympyrän muotoisen silmukan ylimmän kohdan läpi. Vaunu on silloin ylösalaisin radan alapuolella, ja rata painaa vaunua. Ylimmässä kohdassa vaunun normaalikiihtyvyys on $a_\\text{n} = 1{,}5\\,g$. Tässä $g$ on putoamiskiihtyvyys. Ilmanvastus ja kitka jätetään huomiotta.\n\nKuvioissa $\\overline{G}$ on vaunun paino ja $\\overline{N}$ on radan tukivoima. Nuoli $\\overline{F}_\\text{kp}$ esittää voimaa, jolle on kuviossa annettu nimi keskipakoisvoima. Nuoli $\\overline{v}$ on vaunun nopeus. Kaikki kuviot on piirretty samassa mittakaavassa.\n\nMikä voimakuvio esittää oikein vaunuun vaikuttavat voimat silmukan ylimmässä kohdassa?",
       "kind": [
         "concept",
         "reasoning"
@@ -284,7 +322,10 @@
       "figure": "fy5-4/kuvaaja-a",
       "answer": 75.0,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "Katso kaavasta, onko nopeus potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     }
   ],
   "level3": [
@@ -295,7 +336,11 @@
       "answer": 27,
       "unit": "km/h",
       "tolerance": 0.03,
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 8.818, "feedback": "Kitkavoima riippuu tukivoimasta. Tarkista, mitä neliöjuuren alle kuuluu."},
+        {"value": 211.9, "feedback": "Tarkista, ratkaisitko nopeuden vai nopeuden neliön."}
+      ]
     },
     {
       "id": "fy5-4-L3-02",
@@ -304,7 +349,11 @@
       "answer": 1.4067,
       "unit": "Hz",
       "tolerance": 0.02,
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 8.839, "feedback": "Pyörimistaajuus kertoo, montako kierrosta tehdään sekunnissa. Kuinka pitkä matka on yksi kierros?"},
+        {"value": 7.071, "feedback": "Tämä on ratanopeus. Kysytään pyörimistaajuutta."}
+      ]
     },
     {
       "id": "fy5-4-L3-03",
@@ -313,10 +362,15 @@
       "answer": 210,
       "unit": "m",
       "tolerance": 0.045,
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 2610, "feedback": "Tarkista nopeuden yksikkö ennen laskua."},
+        {"value": 9.061, "feedback": "Katso kaavasta, onko nopeus potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-4-L3-04",
+      "figure": "fy5-4/ex-silmukka",
       "level": 3,
       "text": "Vuoristoradan vaunu kulkee pystysuoran ympyrän muotoisen silmukan läpi. Vaunun nopeusmittari mittasi ratanopeuden $v$ silmukan alimmassa ja ylimmässä kohdassa. Normaalikiihtyvyys $a_\\text{n}$ laskettiin nopeudesta ja radan muodosta (taulukko, esimerkkiaineisto). Matkustajan massa on $60{,}0\\,\\text{kg}$. Ilmanvastus ja vierimisvastus jätetään huomiotta.\n\na) Laske silmukan säde kummastakin rivistä ja niiden keskiarvo.\n\nb) Piirrä matkustajan voimakuvio alimmassa ja ylimmässä kohdassa. Laske vaunun tukivoima matkustajaan kummassakin kohdassa. Kuinka moninkertainen tukivoima on alhaalla matkustajan painoon verrattuna?\n\nc) Mikä on pienin nopeus ylhäällä, jolla matkustaja pysyy vielä kosketuksessa vaunuun, kun säde on osan a) keskiarvo? Riittääkö taulukon nopeus?\n\nVastauslaatikkoon tulee osan b) tukivoima ylimmässä kohdassa.",
       "kind": [
@@ -368,7 +422,10 @@
       "figure": "fy5-4/kuvaaja-b",
       "answer": 0.68,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.667, "feedback": "Kitkakerroin on kahden voiman suhde. Millä voimalla kitkavoima pitää jakaa?"}
+      ]
     }
   ]
 }

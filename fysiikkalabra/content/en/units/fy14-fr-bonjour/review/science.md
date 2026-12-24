@@ -1,6 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5904d3c5edcbdc6a
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: ad65fecc08df7ec7
 
-1. Blocking: none
-2. Checked: Box (after the 'friendly letters' paragraph, end of the sound list): finlandais final s silent, finlandaise s not final so heard as z. Correct French pronunciation (/fɛ̃lɑ̃dɛ/ vs /fɛ̃lɑ̃dɛz/), stated in point 1 before it; one answer; span lang and em markup inside the fence well formed.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+Delta review of commits up to 3e5e98dda5 (B 992 and B 993), not a full review: only the changed places and the paragraph, question or figure around them were judged.
+
+- Facts and consistency only; the French was checked by a separate reviewer.
+- The rule is now limited to Finlande and France in all three feedbacks (lines 102, 184, 271), and the countries of the role-play (France, Italie, Japon, Inde) have the same forms as in fy14-fr-cadarache.
+- The gap "Je viens [[de]] Finlande" still has one correct option, and its feedback is right.

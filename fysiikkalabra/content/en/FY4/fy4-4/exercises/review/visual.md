@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b95e42bc25253cb1
+CONTENT-HASH: b00e1a1959b953c6
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] solutions.md fy4-4-L2-10, Reasonableness (unchanged text) — "15 tonnes", "400-tonne" are units written as words — use $15\,\text{t}$, $400\,\text{t}$.
+(none)
 
 ## Checked
-- Delta: the changed sentence(s) in the worked solution fy4-4-L2-10. English changed sentences read naturally.
-- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
-- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
+- Delta: own 390 px element capture of task 5-23 (fy4-4-L3-03), answered and solution opened: the changed Reasonableness sentence reads clearly, formulas and diagram render, no KaTeX errors, page width 390 px.
+- 1280 px and the rest of the set were not captured.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

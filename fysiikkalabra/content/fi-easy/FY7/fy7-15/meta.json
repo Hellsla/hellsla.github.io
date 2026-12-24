@@ -40,5 +40,11 @@
       "term": "polaroidut aurinkolasit",
       "explain": "Aurinkolasit, joiden polarisaattorikalvon läpäisysuunta on pystysuora. Ne himmentävät vaakasuorasta pinnasta heijastuvaa häikäisyä, koska se on polarisoitunut enimmäkseen vaakasuunnassa."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy7-sahkomagneettinen-aalto": "Valo on poikittaista aaltoa. Sähkökenttä värähtelee poikittain.",
+    "math:vektorit": "Vektorin voi jakaa kahteen kohtisuoraan osaan.",
+    "math:trigonometria-suorakulmainen": "Suorakulmaisessa kolmiossa $\\cos\\theta$ = viereinen kateetti : hypotenuusa.",
+    "card:fy7-snellin-laki": "Snellin laki: $n_1\\sin\\alpha_1 = n_2\\sin\\alpha_2$. Kulmat mitataan normaalista."
+  }
 }

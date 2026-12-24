@@ -363,7 +363,7 @@
           "feedback": "Tämä on yleinen virhekäsitys. Painavampi pallo ei putoa nopeammin: putoamiskiihtyvyys $g$ on koetulos, ja se on sama kaikille kappaleille, kun ilmanvastusta ei ole."
         },
         {
-          "text": "Putoamiskiihtyvyys $g$ on sama kaikille kappaleille ilman ilmanvastusta, joten nopeus $v = g\\,t$ ei riipu massasta.",
+          "text": "Tyhjiössä $g$ on kaikille kappaleille sama, joten nopeus $v = g\\,t$ ei riipu massasta.",
           "feedback": "Oikein: nopeus kasvaa joka sekunti saman verran $g$ massasta riippumatta, joten pallot ovat joka hetki yhtä nopeita.",
           "correct": true
         },

@@ -203,17 +203,17 @@ Lopuksi kävelijä on $2\,\text{m}$:n päässä lähtöpaikastaan. Kuvaajan luke
 ### c)
 **Kysytty:** kohtaamispaikan epävarmuus ja syy sen suuruuteen
 **Periaate:** Kohtaamispaikka lasketaan Elinan nopeuden ääriarvoilla $3{,}0\,\text{m/s}$ ja $3{,}4\,\text{m/s}$ samalla tavalla kuin b-kohdassa.
-**Mallivastaus:** Kun $v_\text{E} = 3{,}0\,\text{m/s}$, Elinalla on $900\,\text{m}$:n etumatka. Aaro kuroo eron umpeen nopeudella $3{,}0\,\text{m/s}$, joten aikaa kuluu $300\,\text{s}$. Paikka on $6{,}0\,\tfrac{\text{m}}{\text{s}} \cdot 300\,\text{s} = 1{,}8\,\text{km}$.
+**Mallivastaus:** Kun $v_\text{E} = 3{,}0\,\text{m/s}$, Elinalla on $900\,\text{m}$:n etumatka. Aaron ja Elinan välinen ero pienenee nopeudella $3{,}0\,\text{m/s}$, kunnes Aaro saavuttaa Elinan. Siksi aikaa kuluu $300\,\text{s}$. Paikka on $6{,}0\,\tfrac{\text{m}}{\text{s}} \cdot 300\,\text{s} = 1{,}8\,\text{km}$.
 
 Kun $v_\text{E} = 3{,}4\,\text{m/s}$, etumatka on $1020\,\text{m}$ ja erotusnopeus $2{,}6\,\text{m/s}$. Aikaa kuluu noin $390\,\text{s}$, ja paikka on noin $2{,}4\,\text{km}$.
 
 Kohtaamispaikka on siis $s \approx (2{,}1 \pm 0{,}3)\,\text{km}$.
-Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$, mutta kohtaamispaikan suhteellinen epävarmuus on $\tfrac{0{,}3}{2{,}1} \approx 14\,\%$. Se on yli kaksinkertainen. Syy on se, että Elinan nopeus vaikuttaa kohtaamiseen kahdella tavalla samaan suuntaan. Suurempi nopeus pidentää hänen etumatkaansa (noin $6\,\%$). Samalla se pienentää erotusnopeutta $v_\text{A} - v_\text{E}$, jolla Aaro kuroo etumatkaa umpeen (noin $7\,\%$). Molemmat vaikutukset kasvattavat saavuttamiseen kuluvaa aikaa, joten niiden suhteelliset epävarmuudet summautuvat eli laskevat yhteen: $6\,\% + 7\,\% \approx 13\,\%$. Kohtaamispaikka $s = v_\text{A}(t - t_0)$ on suoraan verrannollinen tähän aikaan eli kasvaa samassa suhteessa. Sen suhteellinen epävarmuus on siis yhtä suuri. Pyöristetyistä ääriarvoista laskettuna se on noin $14\,\%$.
+Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$, mutta kohtaamispaikan suhteellinen epävarmuus on $\tfrac{0{,}3}{2{,}1} \approx 14\,\%$. Se on yli kaksinkertainen. Syy on se, että Elinan nopeus vaikuttaa kohtaamiseen kahdella tavalla samaan suuntaan. Suurempi nopeus pidentää hänen etumatkaansa (noin $6\,\%$). Samalla se pienentää erotusnopeutta $v_\text{A} - v_\text{E}$ (noin $7\,\%$). Erotusnopeus on nopeus, jolla Aaron ja Elinan välinen ero pienenee. Molemmat vaikutukset kasvattavat saavuttamiseen kuluvaa aikaa, joten niiden suhteelliset epävarmuudet summautuvat eli ne lasketaan yhteen: $6\,\% + 7\,\% \approx 13\,\%$. Kohtaamispaikka $s = v_\text{A}(t - t_0)$ on suoraan verrannollinen tähän aikaan eli kasvaa samassa suhteessa. Sen suhteellinen epävarmuus on siis yhtä suuri. Pyöristetyistä ääriarvoista laskettuna se on noin $14\,\%$.
 
 ### Yleisiä virheitä
 - Aaron paikaksi kirjoitetaan $s_\text{A} = v_\text{A}t$, jolloin Aaro lähtisi samaan aikaan kuin Elina.
 - Minuutit ja sekunnit sekoitetaan: $5{,}0\,\text{min}$ sijoitetaan lukuna $5{,}0$ nopeuden yksikön $\text{m/s}$ kanssa.
-- Aika ilmoitetaan Aaron lähdöstä, mutta sitä ei kerrota.
+- Aika ilmoitetaan Aaron lähdöstä laskettuna, mutta vastauksessa ei sanota tätä.
 
 ### Hyväksytään myös
 - Aika ilmoitetaan Aaron lähdöstä, noin $340\,\text{s} \approx 5{,}7\,\text{min}$, kun se sanotaan vastauksessa.
@@ -227,7 +227,7 @@ Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$
 **Mallivastaus:** Viisi tulosta on välillä $13{,}9$–$14{,}5\,\text{s}$, mutta $16{,}8\,\text{s}$ on yli $2\,\text{s}$ suurempi. Reaktioajan vaihtelu ei selitä näin suurta eroa. Yksi heilahdus kestää noin $1{,}42\,\text{s}$, ja $16{,}8\,\text{s} : 1{,}42\,\text{s} \approx 12$. Mittaaja on todennäköisesti laskenut kaksi heilahdusta liikaa. Tulos tarkistetaan mittaajalta. Kun syy varmistuu, tulos jätetään pois keskiarvosta, ja poisjättö syineen kirjataan raporttiin.
 
 ### b)
-**Annettu:** $t_{10}$: $14{,}2$; $14{,}5$; $13{,}9$; $14{,}4$; $14{,}1\,\text{s}$ (karkea virhe poistettu)
+**Annettu:** opiskelijoiden $1$–$5$ tulokset $t_{10}$: $14{,}2$; $14{,}5$; $13{,}9$; $14{,}4$; $14{,}1\,\text{s}$
 **Kysytty:** yhden heilahduksen kesto $T$ ja sen epävarmuus $\Delta T$
 **Periaate:** Toistojen keskiarvo on paras arvio. Tällä kurssilla tulosten hajontaa arvioidaan vaihteluvälin puolikkaalla, ja sitä käytetään varovaisena epävarmuusarviona. Yksi heilahdus on kymmenesosa kymmenen heilahduksen ajasta. Siksi sekä keskiarvo että epävarmuus jaetaan kymmenellä.
 **Kaava:** $$\begin{aligned} \bar{t}_{10} &= \dfrac{t_1 + \dots + t_5}{5} \\ \Delta t_{10} &= \dfrac{t_\text{max} - t_\text{min}}{2} \\ T &= \dfrac{\bar{t}_{10}}{10} \\ \Delta T &= \dfrac{\Delta t_{10}}{10} \end{aligned}$$
@@ -274,7 +274,7 @@ Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$
 **Periaate:** Tilavuus on kahden lukeman erotus. Pahimmassa tapauksessa molempien lukemien virheet kasvattavat tai pienentävät sitä samaan suuntaan. Tiheyden ääriarvot lasketaan tilavuuden ääriarvoilla.
 **Kaava:** $$\begin{aligned} \rho &= \dfrac{m}{V} \\ \rho_\text{min} &= \dfrac{m}{V + \Delta V} \\ \rho_\text{max} &= \dfrac{m}{V - \Delta V} \\ \Delta V &= 2 \cdot 0{,}5\,\text{ml} \end{aligned}$$
 **Muunnokset:** $\Delta V = 1{,}0\,\text{ml} = 1{,}0\,\text{cm}^3$, joten $V$ on $11{,}5$–$13{,}5\,\text{cm}^3$.
-**Sijoitus:** $\rho_\text{min} = \dfrac{96\,\text{g}}{13{,}5\,\text{cm}^3} \approx 7{,}11\,\tfrac{\text{g}}{\text{cm}^3}$ ja $\rho_\text{max} = \dfrac{96\,\text{g}}{11{,}5\,\text{cm}^3} \approx 8{,}35\,\tfrac{\text{g}}{\text{cm}^3}$
+**Sijoitus:** $\rho_\text{min} = \dfrac{96\,\text{g}}{13{,}5\,\text{cm}^3} \approx 7{,}11\,\tfrac{\text{g}}{\text{cm}^3}$ ja $\rho_\text{max} = \dfrac{96\,\text{g}}{11{,}5\,\text{cm}^3} \approx 8{,}348\,\tfrac{\text{g}}{\text{cm}^3}$
 **Vastaus:** Tiheys on todennäköisesti välillä $7{,}1$–$8{,}3\,\text{g/cm}^3$. Messingin tiheys $8{,}5\,\text{g/cm}^3$ on juuri välin ulkopuolella. Messinki on siis epätodennäköinen, mutta vain niukasti. Varma erottelu teräksestä vaatisi tarkemman mittauksen.
 **Järkevyys:** Tilavuuden epävarmuus on $\tfrac{1{,}0}{12{,}5} = 8\,\%$. Tiheydenkin epävarmuus on siis noin $8\,\%$ eli noin $0{,}6\,\text{g/cm}^3$, mikä sopii väliin.
 
@@ -365,7 +365,7 @@ Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $g = \dfrac{3{,}87\,\tfrac{\text{m}}{\text{s}} - 0\,\tfrac{\text{m}}{\text{s}}}{0{,}40\,\text{s} - 0\,\text{s}} \approx 9{,}7\,\tfrac{\text{m}}{\text{s}^2}$
 **Vastaus:** $g \approx 9{,}7\,\text{m/s}^2$. Vastauksessa on kaksi merkitsevää numeroa, koska aikaväli $0{,}40\,\text{s}$ on annettu kahdella. Tulos on noin $1\,\%$ pienempi kuin $9{,}81\,\text{m/s}^2$.
-**Järkevyys:** Ero on pieni. Videoanalyysin tarkkuus on muutamia prosentteja, ja ilmanvastus hidastaa palloakin hieman. Pienimmän neliösumman sovitus antaa $9{,}70\,\text{m/s}^2$.
+**Järkevyys:** Ero on pieni. Videoanalyysin tarkkuus on muutamia prosentteja, ja ilmanvastus hidastaa palloakin hieman. Origon kautta kulkeva pienimmän neliösumman suora antaa $9{,}71\,\text{m/s}^2$.
 
 ### c)
 **Kysytty:** miksi suodattimen kuvaaja on erilainen
@@ -395,13 +395,9 @@ Nopeuden kasvaessa ilmanvastus kasvaa, joten suodattimen nopeuden kasvu hidastuu
 ## fy1-k7
 
 ### a)
-**Kysytty:** suunnitelma yhden arkin paksuuden määrittämiseksi
-**Periaate:** Kun mitattava suure on paljon pienempi kuin mittarin lukematarkkuus, mitataan monen samanlaisen kappaleen yhteinen suure. Se jaetaan kappaleiden määrällä.
-**Mallivastaus:** Viivoittimen lukematarkkuus on noin $1\,\text{mm}$, ja yksi arkki on paljon ohuempi. Yhden arkin paksuutta ei siis voi mitata suoraan. Siksi mitataan arkkipinon paksuus ja jaetaan se arkkien määrällä. Silloin lukeman epävarmuus jakautuu kaikille arkeille, ja suhteellinen epävarmuus pienenee.
-
-Pino puristetaan joka kerta samalla tavalla tasaiseksi, esimerkiksi painamalla sen päälle kirja. Näin arkkien väliin jäävä ilma ei muuta tulosta.
-
-Mitataan useita eri arkkimääriä, piirretään $(N, d)$-kuvaaja ja määritetään yhden arkin paksuus suoran kulmakertoimesta. Poikkeava mittaus näkyy silloin kuvaajassa heti.
+**Kysytty:** kahden virhelähteen vaikutus, laji ja havaitseminen tai välttäminen
+**Periaate:** Satunnaisvirhe näkyy hajontana. Systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan.
+**Mallivastaus:** Arkkien väliin jäävä ilma tekee pinosta paksumman. Siksi mitattu paksuus on liian suuri. Virhe on systemaattinen, koska se tekee tuloksesta aina liian suuren. Vaikutusta pienennetään, kun pino puristetaan joka kerta samalla tavalla, esimerkiksi kirjan alla. Jos viivoittimen nollakohta on väärä, jokainen lukema on yhtä paljon väärin samaan suuntaan. Virhe on systemaattinen. Se näkyy siitä, että $(N, d)$-kuvaajan suora ei kulje origon kautta. Virhe vältetään, kun pinon ala- ja yläpinta luetaan ja lasketaan lukemien erotus.
 
 ### b)
 **Kysytty:** $(N, d)$-kuvaaja ja siihen sovitettu suora

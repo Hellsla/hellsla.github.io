@@ -1,8 +1,9 @@
 {
-  "intro": "Five tasks bring the module together: photons and the energy levels of an atom, radioactive decay and its energy, measuring radiation and radiation safety, elementary particles and the early universe, and fission and nuclear power. In each one you decide which models fit the situation and justify your choice.",
+  "intro": "Five tasks bring the module together: photons and the energy levels of an atom, radioactive decay and its energy, measuring radiation and radiation safety, elementary particles and the early universe, and fission and nuclear power. In each one you decide which models fit the situation and justify your choice. In calculation tasks, also assess briefly whether the result is reasonable.",
   "tasks": [
     {
       "id": "fy8-s1",
+      "rasti": true,
       "title": "Aurora",
       "source": "statistics",
       "source_note": "Energy levels and spectral lines of the oxygen atom: NIST Atomic Spectra Database (checked 2026), rounded. The lifetimes of the excited states and the altitudes of auroras are typical values from the literature.",
@@ -21,9 +22,10 @@
           },
           "criteria": [
             {
-              "text": "Calculates the photon energy of each colour, $2.22\\,\\text{eV}$ and $1.97\\,\\text{eV}$, and connects it to the difference of the levels in the figure: green from the second excited state to the lower one, red from the first excited state to the ground state.",
+              "text": "I calculated the photon energy of each colour ($2.22$ and $1.97\\,\\text{eV}$) or the wavelengths of the level gaps ($559$ and $629\\,\\text{nm}$) and wrote which level gap produces each colour.",
               "tag": "transfer",
-              "points": 1
+              "points": 1,
+              "detail": "Green from the second excited state to the lower one, red from the first excited state to the ground state."
             },
             {
               "key": "equation",
@@ -54,7 +56,7 @@
           },
           "criteria": [
             {
-              "text": "Justifies that in every exciting collision the electron loses at least the difference of the levels, $4.19\\,\\text{eV}$, so the number of excitations is at most the quotient of the kinetic energy and this energy.",
+              "text": "I wrote that the electron loses at least $4.19\\,\\text{eV}$ in each exciting collision, so there are at most its kinetic energy divided by this many excitations.",
               "tag": "transfer",
               "points": 1
             },
@@ -77,17 +79,17 @@
           "text": "Red aurora is produced mostly at altitudes above $200\\,\\text{km}$, green at about $100$–$150\\,\\text{km}$, where the air is much denser. The second excited state decays on average about $0.7\\,\\text{s}$ after the excitation, the lower one only after about $110\\,\\text{s}$. Using this information, explain why red light is not produced lower down. Also explain why the spectrum of the light of the aurora consists of separate lines.",
           "criteria": [
             {
-              "text": "Explains that the energy of an atom can have only certain values, so the energy of a photon, and therefore the wavelength, always corresponds to the difference of some two levels, and the spectrum has only these lines.",
+              "text": "I wrote that an atom's energy can have only certain values, so a photon's energy is a difference of two levels and the spectrum has only certain lines.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Explains that in dense air an excited atom collides with another particle much more often than once in $110\\,\\text{s}$, and the collision releases the excited state so that the energy goes to the other particle and no photon is produced.",
+              "text": "I wrote that in dense air the excited atom collides many times within $110\\,\\text{s}$, before it can radiate, and the collision de-excites it without a photon.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Explains that the lifetime of the upper level, $0.7\\,\\text{s}$, is so short that many atoms have time to emit a green photon before a collision even in denser air.",
+              "text": "I wrote that the upper level's lifetime, $0.7\\,\\text{s}$, is so short that many atoms emit a green photon before a collision even in denser air.",
               "tag": "concept",
               "points": 1
             },
@@ -120,12 +122,12 @@
               "detail": "$\\lambda_\\text{max} \\approx 1110\\,\\text{nm}$ (about $1.1\\,\\mu\\text{m}$); so the sensor detects the green and red light of the aurora."
             },
             {
-              "text": "Calculates or justifies that the energy of a $1500\\,\\text{nm}$ photon, about $0.83\\,\\text{eV}$, is smaller than $1.12\\,\\text{eV}$.",
+              "text": "I showed, by calculation or with the $1110\\,\\text{nm}$ limit, that a $1500\\,\\text{nm}$ photon has less than $1.12\\,\\text{eV}$.",
               "tag": "math",
               "points": 1
             },
             {
-              "text": "Explains that more intense radiation means more photons, not a greater photon energy: no single photon raises an electron to the conduction band, so the claim is false.",
+              "text": "I wrote that the claim is false: stronger radiation brings more photons, but a single photon's energy does not grow and is still not enough.",
               "tag": "concept",
               "points": 1
             }
@@ -141,6 +143,7 @@
     },
     {
       "id": "fy8-s2",
+      "rasti": true,
       "title": "Power source of a Mars rover",
       "source": "statistics",
       "source_note": "NASA, data on the MMRTG generator (Curiosity and Perseverance), rounded; atomic masses AME2020; half-lives NNDC (checked 2026).",
@@ -158,7 +161,7 @@
           },
           "criteria": [
             {
-              "text": "Reaction equation ${}^{238}_{94}\\text{Pu} \\rightarrow {}^{234}_{92}\\text{U} + {}^{4}_{2}\\text{He}$, in which the nucleon number and the charge are conserved.",
+              "text": "I wrote the reaction ${}^{238}_{94}\\text{Pu} \\rightarrow {}^{234}_{92}\\text{U} + {}^{4}_{2}\\text{He}$, in which nucleon number and charge are conserved.",
               "tag": "concept",
               "points": 1
             },
@@ -200,7 +203,7 @@
           ],
           "criteria": [
             {
-              "text": "Justifies that the activity is the power divided by the energy of one decay, $A = \\dfrac{P}{Q} \\approx 2.2 \\cdot 10^{15}\\,\\text{Bq}$, when $Q$ has been converted to joules.",
+              "text": "I calculated the activity from the power and the energy of one decay (in joules): $A = \\dfrac{P}{Q} \\approx 2.2 \\cdot 10^{15}\\,\\text{Bq}$.",
               "tag": "transfer",
               "points": 1
             },
@@ -215,7 +218,8 @@
               "detail": "$m \\approx 3.5\\,\\text{kg}$"
             },
             {
-              "key": "reasonableness",
+              "text": "I calculated what fraction of the generator's plutonium is plutonium-238 (about $83\\,\\%$) and checked that it is below $100\\,\\%$.",
+              "tag": "math",
               "points": 1,
               "detail": "The plutonium makes up $238 : 270$ of the $\\text{PuO}_2$, so there is about $4.2\\,\\text{kg}$ of plutonium, and about $83\\,\\%$ of it is plutonium-238 and the rest are other isotopes of plutonium."
             }
@@ -228,24 +232,27 @@
           "text": "Why is plutonium-238 chosen for a flight lasting decades? For each of the other substances in the table, justify why it is rejected. What is important for radiation safety when the generator is assembled and launched from Earth?",
           "criteria": [
             {
-              "text": "Polonium-210: the half-life is short compared with the flight; the power would fall to about one sixth already in a year.",
+              "text": "I rejected polonium-210 because its half-life is short compared with the flight and the power would fall quickly.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "The power would fall to about one sixth already in a year."
             },
             {
-              "text": "Uranium-238: the activity per nucleus is inversely proportional to the half-life, so it is about $5 \\cdot 10^{7}$ times smaller than for plutonium-238, and the required mass would be enormous.",
+              "text": "I rejected uranium-238 because with its long half-life its activity is small and the mass needed would be enormous.",
               "tag": "transfer",
-              "points": 1
+              "points": 1,
+              "detail": "The activity per nucleus is about $5 \\cdot 10^{7}$ times smaller than for plutonium-238."
             },
             {
-              "text": "Cobalt-60: the penetrating gamma radiation would require heavy shielding and would damage the electronics, whereas alpha particles stop already in the fuel and their energy is turned into internal energy.",
+              "text": "I rejected cobalt-60 because its gamma radiation would need heavy shielding and damage the electronics, whereas alpha particles stop in the fuel.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Explains that alpha radiation does not penetrate the shell of the generator, but plutonium is very dangerous inside the body: this is why the fuel is a durable ceramic in capsules that must not break in a launch accident.",
+              "text": "I wrote that alpha radiation does not get through the shell but plutonium is dangerous inside the body, so the fuel must stay in its capsules even in an accident.",
               "tag": "communication",
-              "points": 1
+              "points": 1,
+              "detail": "The fuel is a durable ceramic in capsules."
             }
           ]
         },
@@ -270,7 +277,7 @@
           ],
           "criteria": [
             {
-              "text": "Justifies that the thermal power is proportional to the activity and thus to the number of undecayed nuclei, so it decreases according to the decay law: $P = P_0 \\left(\\tfrac{1}{2}\\right)^{t / T_{1/2}}$.",
+              "text": "I wrote that the thermal power follows the decay law because it is proportional to the activity: $P = P_0 \\left(\\tfrac{1}{2}\\right)^{t / T_{1/2}}$.",
               "tag": "transfer",
               "points": 1
             },
@@ -303,7 +310,7 @@
           },
           "criteria": [
             {
-              "text": "Justifies that alpha particles stop in the lung tissue, so in a year it absorbs the energy $E = AtQ$, when the activity stays approximately constant for the year, and calculates $E \\approx 2.8 \\cdot 10^{-4}\\,\\text{J}$.",
+              "text": "I wrote that the alpha particles stop in the lung tissue and calculated the energy it gets in a year, $E = AtQ \\approx 2.8 \\cdot 10^{-4}\\,\\text{J}$ because the activity stays about constant over the year.",
               "tag": "transfer",
               "points": 1
             },
@@ -334,6 +341,7 @@
     },
     {
       "id": "fy8-s3",
+      "rasti": true,
       "title": "The school's caesium source",
       "source": "example",
       "source_note": "The pulse counts have been calculated from a model, and random variation has been added to them as in a measurement; they are not the results of a real measurement. Dose rate of background radiation outdoors: STUK (2026).",
@@ -346,7 +354,7 @@
           "text": "A student assumes that the source is a point source, its radiation spreads evenly in all directions and the tube always detects the same fraction of the photons that hit its window. Draw a graph whose points should lie on a straight line through the origin according to this assumption. What can be concluded from the graph?",
           "criteria": [
             {
-              "text": "Subtracts the background $22.4\\,\\tfrac{1}{\\text{min}}$ from every reading and justifies that the radiation is spread over the surface of a sphere $4\\pi r^2$, so according to the model the net count rate $R$ is proportional to $\\tfrac{1}{r^2}$.",
+              "text": "I subtracted the background $22.4\\,\\tfrac{1}{\\text{min}}$ from each reading and wrote that, because of the sphere area $4\\pi r^2$, the net rate $R$ goes as $\\tfrac{1}{r^2}$.",
               "tag": "transfer",
               "points": 1
             },
@@ -375,6 +383,7 @@
           "id": "b",
           "kind": "graph",
           "points": 5,
+          "figure": "fy8-sovella/fy8-s3-gm",
           "text": "The teacher points out that the sensitive volume of a GM tube is behind the window. The model can be valid if the distance is taken to be $r + d$, where $d$ is the distance between the window and the effective detection point of the tube. Draw from the data a graph whose points should lie on a straight line according to this model, and determine $d$ from it.",
           "answer": {
             "value": 1.3,
@@ -383,7 +392,7 @@
           },
           "criteria": [
             {
-              "text": "Justifies that from the model $R = \\dfrac{K}{(r + d)^2}$ we get $\\dfrac{1}{\\sqrt{R}} = \\dfrac{r + d}{\\sqrt{K}}$, so $\\tfrac{1}{\\sqrt{R}}$ is a first-degree function of $r$, and the line crosses the $r$ axis at $r = -d$.",
+              "text": "I derived $\\dfrac{1}{\\sqrt{R}} = \\dfrac{r + d}{\\sqrt{K}}$ from $R = \\dfrac{K}{(r + d)^2}$ and wrote that the line crosses the $r$ axis at $r = -d$.",
               "tag": "transfer",
               "points": 1
             },
@@ -398,7 +407,8 @@
               "detail": "A line that fits all the points, extended as far as the $r$ axis."
             },
             {
-              "key": "graph_read",
+              "text": "I found $d$ from where the line crosses the $r$ axis or from the ratio of the net count rates at two distant measuring points, and left the calculation or the extension of the line visible.",
+              "tag": "graph",
               "points": 1,
               "detail": "The intercept on the $r$ axis read or calculated from the fitted line at two points at the ends of the measured range (for example $r = 2.0\\,\\text{cm}$ and $r = 20\\,\\text{cm}$), not from two neighbouring data points."
             },
@@ -413,7 +423,7 @@
           "id": "c",
           "kind": "word",
           "points": 3,
-          "text": "Estimate the uncertainty of the net count rates at $2.0\\,\\text{cm}$ and $20\\,\\text{cm}$. Which measuring point is more uncertain and why? How could the measurement be improved?",
+          "text": "Estimate the uncertainty of the net count rates at $2.0\\,\\text{cm}$ and $20\\,\\text{cm}$. Name one other source of uncertainty besides random variation and explain how it affects the count rate. How could the measurement of the far points and of the near points be improved? Justify your answer.",
           "criteria": [
             {
               "key": "uncertainty",
@@ -421,14 +431,16 @@
               "detail": "$20\\,\\text{cm}$: $\\Delta N \\approx \\sqrt{94} \\approx 10$, so the net count rate $72 \\pm 10\\,\\tfrac{1}{\\text{min}}$ is uncertain by about $14\\,\\%$; $2.0\\,\\text{cm}$: $\\sqrt{3048} \\approx 55$, that is, only about $2\\,\\%$."
             },
             {
-              "key": "error_sources",
+              "text": "Besides random variation I named another cause of uncertainty, for example reading the distance near the source, and wrote how it affects the count rate.",
+              "tag": "experiment",
               "points": 1,
               "detail": "Near the source the error in reading the distance is emphasised: an error of $1\\,\\text{mm}$ changes the count rate by about $6\\,\\%$, because $R$ depends on the square of the distance."
             },
             {
-              "text": "Suggests a longer counting time for the distant points (the relative random variation decreases like $\\tfrac{1}{\\sqrt{N}}$) and more precise setting of the distance for the near points, for example with a stand.",
+              "text": "I suggested a longer counting time for the distant points and more precise distance setting for the near ones. I wrote that a longer time reduces the relative variation.",
               "tag": "experiment",
-              "points": 1
+              "points": 1,
+              "detail": "The relative random variation is $\\tfrac{1}{\\sqrt{N}}$; near the source a stand helps."
             }
           ]
         },
@@ -446,7 +458,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$\\dfrac{K}{(r + d)^2} = R_\\text{t}$, so $r = \\sqrt{\\dfrac{K}{R_\\text{t}}} - d$, and $K = \\dfrac{1}{k^2}$ from the slope $k$ of the line of part b."
+              "detail": "$\\dfrac{K}{(r + d)^2} = R_\\text{b}$, so $r = \\sqrt{\\dfrac{K}{R_\\text{b}}} - d$, and $K = \\dfrac{1}{k^2}$ from the slope $k$ of the line of part b."
             },
             {
               "key": "units_precision",
@@ -456,7 +468,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "The dose rate at this distance is about $3.0\\,\\mu\\text{Sv/h} \\cdot \\left(\\tfrac{10\\,\\text{cm}}{36\\,\\text{cm}}\\right)^2$ that is about $0.2\\,\\mu\\text{Sv/h}$."
+              "detail": "The dose rate at this distance is about $3.0\\,\\mu\\text{Sv/h} \\cdot \\left(\\tfrac{10\\,\\text{cm}}{36\\,\\text{cm}}\\right)^2$, that is, about $0.2\\,\\mu\\text{Sv/h}$."
             },
             {
               "key": "conclusion",
@@ -476,6 +488,7 @@
     },
     {
       "id": "fy8-s4",
+      "rasti": true,
       "title": "The first minutes",
       "source": "statistics",
       "source_note": "Particle Data Group, Review of Particle Physics 2024: masses of particles, mean lifetime of the neutron $878.4\\,\\text{s}$ (half-life $609\\,\\text{s}$) and the observed mass fraction of helium $0.245$, rounded.",
@@ -488,22 +501,22 @@
           "text": "A free neutron decays, but a free proton does not decay into a neutron. Explain why, using the masses of the particles. What happens to the quarks in the decay, and which interaction causes it?",
           "criteria": [
             {
-              "text": "Calculates that the mass of the neutron is $0.782\\,\\tfrac{\\text{MeV}}{c^2}$ greater than that of the proton and the electron together, so the decay releases energy; the change of a proton into a neutron would require energy.",
+              "text": "I calculated that the neutron mass exceeds proton plus electron by $0.782\\,\\tfrac{\\text{MeV}}{c^2}$ and wrote that neutron decay releases energy, while turning a proton into a neutron would need energy.",
               "tag": "math",
               "points": 1
             },
             {
-              "text": "Decay equation $n \\rightarrow p + e^- + \\bar{\\nu}_e$, in which the charge is conserved.",
+              "text": "I wrote the decay equation $n \\rightarrow p + e^- + \\bar{\\nu}_e$, in which charge is conserved.",
               "tag": "communication",
               "points": 1
             },
             {
-              "text": "One $d$ quark of the neutron ($udd$) changes into a $u$ quark, which produces a proton ($uud$).",
+              "text": "I wrote that one $d$ quark of the neutron ($udd$) changes into a $u$ quark, giving a proton ($uud$).",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "The change is caused by the weak interaction.",
+              "text": "I wrote that the change is caused by the weak interaction.",
               "tag": "concept",
               "points": 1
             }
@@ -521,7 +534,7 @@
           },
           "criteria": [
             {
-              "text": "Justifies that every helium-4 nucleus contains two neutrons and two protons, so the mass of the helium is approximately $2N_n$ nucleon masses, when the mass of all nucleons is $N_n + N_p$ nucleon masses.",
+              "text": "I wrote that the helium holds $2N_n$ nucleons (two neutrons and two protons per nucleus) and the whole mass $N_n + N_p$ nucleons.",
               "tag": "transfer",
               "points": 1
             },
@@ -531,9 +544,10 @@
               "detail": "$\\dfrac{2N_n}{N_n + N_p} = 0.245$, so $\\dfrac{N_p}{N_n} = \\dfrac{2 - 0.245}{0.245}$."
             },
             {
-              "key": "units_precision",
+              "text": "I rounded the answer to the precision of the data.",
+              "tag": "math",
               "points": 1,
-              "detail": "About $7.2$ protons per neutron."
+              "detail": "About $7.2$ (also $7.16$) protons per neutron."
             },
             {
               "key": "assumptions",
@@ -554,7 +568,7 @@
           },
           "criteria": [
             {
-              "text": "Justifies that every decayed neutron becomes a proton, so there are always $7$ nucleons for every original neutron, and solves that $0.858$ neutrons are then left.",
+              "text": "I wrote that a decayed neutron becomes a proton, so there are $7$ nucleons per original neutron, and solved that $0.858$ neutrons remain.",
               "tag": "transfer",
               "points": 1
             },
@@ -597,7 +611,7 @@
               "detail": "Part c assumes that after the moment $1\\,\\text{s}$ neutrons changed into protons only in the decay of free neutrons and that the nuclei formed at a single moment."
             },
             {
-              "text": "Compares the result of part c with the about three minutes of the more accurate models and states that the order of magnitude is right: minutes, not seconds or hours.",
+              "text": "I compared my part c result with the roughly three minutes of more accurate models and wrote that the order of magnitude is minutes.",
               "tag": "communication",
               "points": 1
             }
@@ -613,6 +627,7 @@
     },
     {
       "id": "fy8-s5",
+      "rasti": true,
       "title": "Natural reactor at Oklo",
       "source": "statistics",
       "source_note": "Proportions of isotopes IUPAC, half-lives NNDC (checked 2026); data on Oklo: Gauthier-Lafaye et al. (1996) and Meshik (2005), rounded order-of-magnitude estimate.",
@@ -630,9 +645,10 @@
           },
           "criteria": [
             {
-              "text": "Justifies that each isotope decays with its own half-life, and calculates the number of nuclei of each backwards in time, for example $0.720$ and $99.274$ per present-day nucleus.",
+              "text": "I calculated the number of nuclei of each isotope back in time with its own half-life.",
               "tag": "transfer",
-              "points": 1
+              "points": 1,
+              "detail": "For example, starting from $0.720$ and $99.274$ present-day nuclei."
             },
             {
               "key": "equation",
@@ -645,7 +661,8 @@
               "detail": "The factors $2^{2.841} \\approx 7.17$ and $2^{0.447} \\approx 1.36$."
             },
             {
-              "key": "units_precision",
+              "text": "I rounded the answer to the precision of the data.",
+              "tag": "math",
               "points": 1,
               "detail": "About $3.7\\,\\%$"
             },
@@ -663,22 +680,22 @@
           "text": "What does the unusually small proportion of uranium-235 tell us? Explain how groundwater made the reactor both start and stop in cycles.",
           "criteria": [
             {
-              "text": "Explains that uranium-235 is exactly what is used up in fission, because it undergoes fission easily when a slow neutron hits it; this is why its proportion decreased in the ore.",
+              "text": "I wrote that there is little uranium-235 because slow neutrons fission it easily, so it is what was used up.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Explains that water slowed down the fast neutrons produced in fission, so that they caused new fissions and the multiplication factor rose to one.",
+              "text": "I wrote that water slowed the neutrons, so they caused new fissions and the multiplication factor rose to one.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Explains that the heat of the fissions boiled the water away; without a moderator the multiplication factor fell below one, and the chain reaction stopped.",
+              "text": "I wrote that the heat boiled off the water, so the multiplication factor fell below one and the chain reaction stopped.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Explains that the ore cooled, the water returned and the reaction started again, which fits the observed cycles.",
+              "text": "I wrote that the ore cooled, the water returned and the reaction restarted, which fits the observed cycles.",
               "tag": "communication",
               "points": 1
             }
@@ -719,7 +736,7 @@
           "text": "An author claims: \"The fission products and plutonium at Oklo have stayed in place in the bedrock for two billion years. Therefore it is certain that spent fuel disposed of in Onkalo will stay safely in place.\" Plutonium-239 decays by alpha decay into uranium-235. How can it be concluded from Oklo at all whether the plutonium stayed in place? Evaluate the claim.",
           "criteria": [
             {
-              "text": "States that there is no plutonium-239 left, because in two billion years about $83\\,000$ half-lives have passed, and concludes that its staying in place is seen from its decay product, uranium-235.",
+              "text": "I wrote that no plutonium-239 is left ($83\\,000$ half-lives) and that its staying put shows in the uranium-235.",
               "tag": "concept",
               "points": 1
             },
@@ -734,9 +751,10 @@
               "detail": "Oklo is a strong example of how bedrock can retain many substances for a long time, but \"certain\" is too strong a word: one natural example does not prove the safety of another place."
             },
             {
-              "text": "Justifies the evaluation clearly: says what the observation at Oklo supports and what it does not show, and states that the safety of Onkalo has to be shown by studies of its own conditions and barriers (for example the canister, the clay and the bedrock).",
+              "text": "I wrote separately what Oklo supports and what it does not show, and that Onkalo's safety must be studied from its own conditions and barriers.",
               "tag": "communication",
-              "points": 1
+              "points": 1,
+              "detail": "Barriers include the canister, the clay and the bedrock."
             }
           ]
         }

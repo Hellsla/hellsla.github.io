@@ -1,7 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a3f96549b04dbae0
-
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+CONTENT-HASH: 0e83100a6ea345ab
 
 ## Blocking
 None.
@@ -10,4 +8,9 @@ None.
 None.
 
 ## Checked
-- No captures exist for the task bank; judged from the source diff: only an invisible answer tolerance changes.
+- Delta 7ab19d66..f4a2cd24. Pankki, kolme kieltä.
+- Tarkistettu vaihtoehdon ”puolet oikokulmasta $180^\circ$” (en: straight angle) kolmella kielellä, kysymys ja palaute luettu.
+- Katselmointi lähdetekstistä (sivua ei renderöity, kuvia ei muutettu); desimaalierotin, merkinnät, oikeinkirjoitus ja JSON kunnossa.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

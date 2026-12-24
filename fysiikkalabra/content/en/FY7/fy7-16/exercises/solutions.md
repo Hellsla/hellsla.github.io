@@ -176,11 +176,11 @@ The line goes through the origin because a fibre of zero length has no attenuati
 ## fy7-16-L2-07
 **Given:** attenuation $A = 20\,\text{dB}$; the student’s claim: the power decreases by $20\,\%$ and $80\,\%$ arrives
 **Find:** a) the error in the student’s reasoning; b) the share of the transmitted power that arrives, as a percentage
-**Principle:** The decibel is a logarithmic unit, not a percentage. The attenuation $A = 10\,\text{dB} \cdot \lg \dfrac{P_0}{P}$ gives the ratio of the powers as a power of ten, and every $10\,\text{dB}$ reduces the power to a tenth. Therefore $20\,\text{dB}$ is a reduction to a tenth twice.
+**Principle:** The decibel is a logarithmic unit, not a percentage. The attenuation $A = 10\,\text{dB} \cdot \lg \dfrac{P_0}{P}$ gives the ratio of the powers as a power of ten, and every $10\,\text{dB}$ reduces the power to a tenth. Therefore $20\,\text{dB}$ reduces the power to a tenth of a tenth.
 **Formula:** $$\begin{aligned} A &= 10\,\text{dB} \cdot \lg\frac{P_0}{P} \\ \lg\frac{P_0}{P} &= \frac{A}{10\,\text{dB}} \\ \frac{P_0}{P} &= 10^{A / (10\,\text{dB})} \\ \frac{P}{P_0} &= 10^{-A / (10\,\text{dB})} \end{aligned}$$
 **Conversions:** Finally the ratio is multiplied by one hundred to give percent.
 **Substitution:** $\dfrac{P}{P_0} = 10^{-20\,\text{dB} / (10\,\text{dB})} = 10^{-2} = 0.010$, so $0.010 \cdot 100\,\% = 1.0\,\%$ arrives
-**Answer:** a) The error is that decibels were interpreted as percentages. Decibels are added and the ratios of the powers are multiplied: two $10\,\text{dB}$ parts reduce the power to a tenth twice. b) $1.0\,\%$ of the transmitted power arrives. The student’s value $80\,\%$ would correspond to an attenuation of only about $1\,\text{dB}$.
+**Answer:** a) The error is that decibels were interpreted as percentages. Decibels are added and the ratios of the powers are multiplied: two $10\,\text{dB}$ parts reduce the power to a tenth of a tenth. b) $1.0\,\%$ of the transmitted power arrives. The student’s value $80\,\%$ would correspond to an attenuation of only about $1\,\text{dB}$.
 **Reasonableness:** The attenuation $20\,\text{dB}$ is $2 \cdot 10\,\text{dB}$, so the power is $\tfrac{1}{10} \cdot \tfrac{1}{10} = \tfrac{1}{100}$, that is $1\,\%$. Checking the student’s value: $10\,\text{dB} \cdot \lg \dfrac{1}{0.80} = 0.97\,\text{dB}$, so $80\,\%$ would correspond to an attenuation of about $1\,\text{dB}$ and not $20\,\text{dB}$.
 
 ## fy7-16-L2-08
@@ -231,7 +231,7 @@ Increasing the turns from $15$ to $20$ would raise the voltage by the factor $1.
 **Given:** $f = 30\,\text{kHz}$, $B_0 = 3.0\,\text{mT}$, $r = 9.0\,\text{cm}$, $R_\text{A} = 0.040\,\Omega$, $R_\text{B} = 0.050\,\Omega$, $R_\text{C} = 0.080\,\Omega$, field uniform and perpendicular to the base
 **Find:** the frequency $f_\text{C}$ in kilohertz at which the base of pan C heats up at the same power as the base of pan A at $30\,\text{kHz}$
 **Principle:** The flux $\Phi = BA$ of the loop varies sinusoidally, so the peak voltage is $e_0 = 2\pi f \cdot \Phi_0$ and the power is $P = U^2 : R$ with the effective voltage $U = e_0 : \sqrt{2}$. The peak voltage is directly proportional to the frequency, so the power is directly proportional to the square of the frequency and inversely proportional to the resistance.
-**Formula:** $$\begin{aligned} \Phi_0 &= B_0 \cdot \pi r^2 \\ e_0 &= 2\pi f \cdot \Phi_0 \\ P &= \frac{e_0^2}{2R} \\ &= \frac{(2\pi f \cdot \Phi_0)^2}{2R} \\ &\sim \frac{f^2}{R} \\ \frac{f_\text{C}^2}{R_\text{C}} &= \frac{f^2}{R_\text{A}} \\ f_\text{C}^2 &= f^2 \cdot \frac{R_\text{C}}{R_\text{A}} \\ f_\text{C} &= f \cdot \sqrt{\frac{R_\text{C}}{R_\text{A}}} \end{aligned}$$
+**Formula:** $$\begin{aligned} \Phi_0 &= B_0 \cdot \pi r^2 \\ e_0 &= 2\pi f \cdot \Phi_0 \\ P &= \frac{e_0^2}{2R} \\ &= \frac{(2\pi f \cdot \Phi_0)^2}{2R} \\ &\propto \frac{f^2}{R} \\ \frac{f_\text{C}^2}{R_\text{C}} &= \frac{f^2}{R_\text{A}} \\ f_\text{C}^2 &= f^2 \cdot \frac{R_\text{C}}{R_\text{A}} \\ f_\text{C} &= f \cdot \sqrt{\frac{R_\text{C}}{R_\text{A}}} \end{aligned}$$
 **Conversions:** $f = 3.0 \cdot 10^{4}\,\text{Hz}$, $B_0 = 3.0 \cdot 10^{-3}\,\text{T}$, $r = 0.090\,\text{m}$ and $1\,\text{kW} = 1000\,\text{W}$.
 **Substitution:** a) $\Phi_0 = 3.0 \cdot 10^{-3}\,\text{T} \cdot \pi \cdot (0.090\,\text{m})^2 = 7.63 \cdot 10^{-5}\,\text{Wb}$ and $$\begin{aligned} e_0 &= 2\pi \cdot 3.0 \cdot 10^{4}\,\text{Hz} \\ &\cdot 7.63 \cdot 10^{-5}\,\text{Wb} \\ &= 14.39\,\text{V} \end{aligned}$$. The powers $P = \dfrac{(14.39\,\text{V})^2}{2R}$ are $2.59\,\text{kW}$ for pan A, $2.07\,\text{kW}$ for B and $1.29\,\text{kW}$ for C.
 b) $f_\text{C} = 30\,\text{kHz} \cdot \sqrt{\dfrac{0.080\,\Omega}{0.040\,\Omega}} = 30\,\text{kHz} \cdot \sqrt{2} = 42.43\,\text{kHz}$
@@ -248,12 +248,12 @@ In a base that conducts very well (aluminium, copper) the field of the eddy curr
 **Given:** $e_0 = 4.2\,\text{V}$ at $3\,\text{mm}$, the frequency, the number of turns and the current of the transmitter coil do not change, the numbers of lines to be read from the figure
 **Find:** the peak voltage $e_0'$ at $6\,\text{mm}$ in volts
 **Principle:** The peak voltage is $e_0 = N \cdot 2\pi f \cdot \Phi_0$. When $N$ and $f$ stay the same, $e_0$ is proportional to the flux $\Phi_0$. The field lines of the figure are drawn at equal flux steps, so the number $n$ of lines passing through the receiver coil is proportional to the flux and therefore to the voltage.
-**Reading the graph:** Count the darker lines that pass through the receiver coil. On the left ($3\,\text{mm}$) there are $6$ and on the right ($6\,\text{mm}$) $4$.
+**Reading the graph:** Count the darker lines that pass through the receiver coil. On each side of the centre line of the coil there are $6$ on the left ($3\,\text{mm}$) and $4$ on the right ($6\,\text{mm}$). If you count both sides, you get $12$ and $8$; the ratio is the same.
 **Formula:** $$\begin{aligned} e_0 &= N \cdot 2\pi f \cdot \Phi_0 \\ e_0' &= N \cdot 2\pi f \cdot \Phi_0' \\ \frac{e_0'}{e_0} &= \frac{\Phi_0'}{\Phi_0} \\ &= \frac{n'}{n} \\ e_0' &= e_0 \cdot \frac{n'}{n} \end{aligned}$$
 **Conversions:** Not needed: the ratio of the numbers of lines has no unit, and the voltage stays in volts.
 **Substitution:** $e_0' = 4.2\,\text{V} \cdot \dfrac{4}{6} = 2.8\,\text{V}$
 **Answer:** $2.8\,\text{V}$, two significant figures like the given voltage. Counting lines is rough, so the value is approximate.
-**Reasonableness:** The phone is farther away and the flux is smaller, so the voltage falls: $2.8\,\text{V}$ is less than $4.2\,\text{V}$. The flux falls by a third over only $3\,\text{mm}$ more, which fits the efficiency measurements of the chapter falling steeply within a few millimetres.
+**Reasonableness:** The phone is farther away and the flux is smaller, so the voltage falls: $2.8\,\text{V}$ is less than $4.2\,\text{V}$. The flux falls by a third over only $3\,\text{mm}$ more, which fits the simulation: when the coils are of equal size (radius $20\,\text{mm}$), according to the model the voltage is $4.40\,\text{V}$ at a distance of $3\,\text{mm}$ and $2.95\,\text{V}$ at a distance of $6\,\text{mm}$.
 
 ## fy7-16-L2-10
 **Given:** the curve of the graph $P : P_0$ as a function of the length $L$, the length of the new fibre $L = 70\,\text{km}$

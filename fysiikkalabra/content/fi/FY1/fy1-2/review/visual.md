@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 500d8d9a6afc7245
+CONTENT-HASH: 65a91ba452c140b0
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] inquiry.json `voyager-malli`, correct-choice feedback — the moved sentence ends an already long paragraph, and "niistä" reaches back to "Mallin lukuja" — "Lähtötiedot ja vakionopeusoletus rajoittavat mallin arvojen tarkkuutta, joten todellinen etäisyys voi poiketa niistä hieman."
+- [Minor] theory-1280-3, km² figure — on a wide screen the figure sits mostly beside the AU paragraph, leaving a gap after "Kun sivu on 1000 kertaa pidempi…" — keep it directly under or beside the area conversion.
+- [Minor] sim-390/1280 (not part of this change) — at the start the slider label reads d = 10^6,00 km while the readout says d = 0 km — mark the slider end as "≤" or explain it.
 
 ## Checked
-- Delta: sim.js (wheel acts only when the picture has focus; no visual change), Voyager choice and feedback, fig "quantity" aria-label (39 units matches the drawn ruler), sim test.
-- Opened contact-1, contact-2, stage-tutki-390-3, lab-1280, sim-1280, fig-2-390.
-- Own 390 px capture of the answered Voyager choice with its feedback open: it stays inside the card, maths renders, decimal commas correct.
-- The simulation's visible instruction names dragging and arrow keys, not the wheel, so it stays accurate.
+- Delta: new km² figure (fig-4-390, theory-1280-3), stage-selita-390-4, sim-390, sim-1280, contact-1 (opening, sim motion states, figures 1–6).
+- Figure labels readable at 390 px, LaTeX consistent, nothing clipped; the slider code change causes no visible layout change.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

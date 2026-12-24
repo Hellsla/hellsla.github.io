@@ -118,9 +118,11 @@ new p5((p) => {
       p.strokeCap(p.ROUND);
       const x = pos(cart, tau), v = vel(cart, tau), cx = X(x), dir = v < 0 || (v === 0 && cart.v0 < 0) ? -1 : 1;
       const roll = (r) => (X(x) - X(0)) / r;                              // rolling without slipping on the picture's scale
-      if (who === 'A') carShape(cx, y + LANE.h - 6, dir, col, roll(5.5)); else cycleShape(cx, y + LANE.h - 6, dir, col, roll(8));
-      if (Math.abs(v) > 0.05) arrow(cx, y + 11, cx + Math.sign(v) * (Math.abs(v) * 2.8 + 6), y + 11, BLUE);
-      if (Math.abs(cart.a) > 0.05) arrow(cx, y + 25, cx + Math.sign(cart.a) * (Math.abs(cart.a) * 16 + 6), y + 25, ORANGE);
+      const draw = selCase.value() === '5' ? (who === 'A' ? [busShape, 5] : [runnerShape, 7]) : (who === 'A' ? [carShape, 5.5] : [cycleShape, 8]);
+      draw[0](cx, y + LANE.h - 6, dir, col, roll(draw[1]));   // case 5 is a bus (A) and a runner (B)
+      const vy = y + (draw[0] === runnerShape ? 5 : draw[0] === cycleShape ? 3 : 11);   // over the runner's and the cyclist's head
+      if (Math.abs(v) > 0.05) arrow(cx, vy, cx + Math.sign(v) * (Math.abs(v) * 3.6), vy, BLUE);
+      if (Math.abs(cart.a) > 0.05) arrow(cx, y + 25, cx + Math.sign(cart.a) * (Math.abs(cart.a) * 19), y + 25, ORANGE);
       // lane badge: the body's letter in its colour (a lit disc with a thin dark rim)
       c.save(); const bx = 11 * K, byy = y + 14, bg = c.createRadialGradient(bx - 3 * K, byy - 4 * K, 1, bx, byy, 9.5 * K);
       bg.addColorStop(0, rgb(col.map((q) => q + 38))); bg.addColorStop(0.7, rgb(col)); bg.addColorStop(1, rgb(col.map((q) => q * 0.82)));
@@ -165,6 +167,36 @@ new p5((p) => {
   }
   // a cyclist: a soft shadow, two spoked wheels that turn with the distance, a frame in the body's colour, a rider with a
   // helmet whose leg follows the pedal
+  function busShape(cx, base, dir, col, rot) {
+    const c = p.drawingContext, dark = rgb(col.map((q) => q * 0.48));
+    shadow(cx, base + 1, 29);
+    c.save(); c.translate(cx, base); c.scale(dir, 1); c.lineJoin = 'round'; c.lineCap = 'round';
+    const bg = c.createLinearGradient(0, -30, 0, -6); bg.addColorStop(0, rgb(col.map((q) => q + 70))); bg.addColorStop(0.45, rgb(col)); bg.addColorStop(1, rgb(col.map((q) => q * 0.72)));
+    c.fillStyle = bg; c.strokeStyle = dark; c.lineWidth = 1.4; c.beginPath(); c.roundRect(-23, -30, 46, 24, [6, 6, 3, 3]); c.fill(); c.stroke();
+    c.fillStyle = 'rgb(214,234,250)'; c.strokeStyle = dark; c.lineWidth = 0.9;
+    for (const x of [-20, -11, -2, 7]) { c.beginPath(); c.roundRect(x, -26, 7.5, 9, 1.5); c.fill(); c.stroke(); }
+    c.beginPath(); c.roundRect(16, -26, 6, 14, 1.5); c.fill(); c.stroke();                                                        // the windscreen and door
+    c.fillStyle = 'rgb(255,226,150)'; c.beginPath(); c.roundRect(20, -10.5, 3, 3.5, 1); c.fill(); c.stroke();                      // the front lamp
+    for (const wx of [-13, 13]) {
+      c.fillStyle = 'rgb(34,36,40)'; c.strokeStyle = 'rgb(10,10,12)'; c.lineWidth = 1; c.beginPath(); c.arc(wx, -5, 5, 0, 2 * Math.PI); c.fill(); c.stroke();
+      c.fillStyle = 'rgb(214,220,228)'; c.beginPath(); c.arc(wx, -5, 2.8, 0, 2 * Math.PI); c.fill();
+      const a = rot * dir; c.strokeStyle = 'rgb(70,78,88)'; c.lineWidth = 1.2; c.beginPath(); c.moveTo(wx - 2.2 * Math.cos(a), -5 - 2.2 * Math.sin(a)); c.lineTo(wx + 2.2 * Math.cos(a), -5 + 2.2 * Math.sin(a)); c.stroke();
+    }
+    c.restore();
+  }
+  function runnerShape(cx, base, dir, col, rot) {
+    const c = p.drawingContext, s = Math.sin(rot);                                    // the legs and arms swing with the distance run
+    shadow(cx, base + 1, 13);
+    c.save(); c.translate(cx, base); c.scale(dir, 1); c.lineJoin = 'round'; c.lineCap = 'round';
+    const limb = (color, w, pts) => { c.strokeStyle = color; c.lineWidth = w; c.beginPath(); c.moveTo(pts[0], pts[1]); for (let i = 2; i < pts.length; i += 2) c.lineTo(pts[i], pts[i + 1]); c.stroke(); };
+    limb('rgb(70,80,94)', 3, [0, -15, -6 * s - 2, -8, -9 * s - 4, -1]);                 // the far leg
+    limb('rgb(70,80,94)', 2.2, [3, -26, -3 + 5 * s, -20, 3 * s, -17]);                  // the far arm
+    limb(rgb(col), 6, [0, -15, 4, -28]);                                                // the body
+    limb('rgb(52,60,72)', 3.4, [0, -15, 7 * s + 2, -9, 9 * s + 3, -1]);                 // the near leg
+    limb(rgb(col.map((q) => q * 0.6)), 2.4, [3, -26, 9 - 5 * s, -21, 10 - 6 * s, -26]); // the near arm
+    c.fillStyle = 'rgb(242,214,170)'; c.strokeStyle = 'rgba(0,0,0,0.35)'; c.lineWidth = 0.8; c.beginPath(); c.arc(6, -33.5, 4.2, 0, 2 * Math.PI); c.fill(); c.stroke();
+    c.restore();
+  }
   function cycleShape(cx, base, dir, col, rot) {
     const c = p.drawingContext, a = rot * dir;
     shadow(cx, base + 1, 22);

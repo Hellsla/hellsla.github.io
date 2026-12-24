@@ -5,6 +5,6 @@
   },
   {
     "q": "Kuidun lopussa valon teho on sadasosa alun tehosta. Kuinka monta desibeliä on kuidun vaimennus?",
-    "a": "$A = 10\\,\\text{dB} \\cdot \\lg 100 = 20\\,\\text{dB}$. Jokainen $10\\,\\text{dB}$ pienentää tehon kymmenesosaan, ja kaksi kertaa kymmenesosaan on sadasosa."
+    "a": "$A = 10\\,\\text{dB} \\cdot \\lg 100 = 20\\,\\text{dB}$. Jokainen $10\\,\\text{dB}$ pienentää tehon kymmenesosaan, ja kymmenesosan kymmenesosa on sadasosa."
   }
 ]

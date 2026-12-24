@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1158a87cfa9aa918
+CONTENT-HASH: fef03702a714bcbf
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: the Formula steps became aligned derivations; no number, answer, unit or tolerance changed.
-- The decibel chain is right: $\lg(P_0/P) = A/(10\,\text{dB})$, so $P = P_0\cdot 10^{-A/(10\,\text{dB})}$. So are $L = A/a$ and the slope $a = A/L = \Delta A/\Delta L$ (a line through the origin, since $A = aL$).
-- The induction hob: $\Phi_0 = B_0\pi r^2$, $e_0 = 2\pi f\Phi_0$, $U = e_0/\sqrt2$ and $P = e_0^2/(2R)$. With equal powers, $f_\text{C} = f\sqrt{R_\text{C}/R_\text{A}}$. Right.
-- Charging distance: $e_0 = N\cdot 2\pi f\Phi_0$, and linear interpolation for $\Phi_\text{min}$. Turns ratio: $e_0'/e_0 = \Phi_0'/\Phi_0$ at the same $N$ and $f$. Right.
-- Heating time: $\eta P t = cm\Delta T$ is a balance written first. The fibre delay: $v = c/n$ and $t = nL/c$.
-- The English Formula LaTeX is the same as the passed Finnish one in all 21 solutions (compared by script).
-- Hash 1158a87cfa9aa918 at the start and at the end.
+- As the orchestrator limited it, this round judged the change (labels of the charger-points figure) and the text diff since the last carried version. The packet was a full one; the unchanged tasks rest on the previous PASS.
+- Figure: only label size and position changed. The panels still say z = 3 mm and z = 6 mm, transmitter coil in the pad and receiver coil in the phone; the leader lines end at the right coils. Field lines, line counts (6 and 4 on each side) and current symbols are unchanged.
+- L2-09: 4.2 V * 4/6 = 2.8 V; the simulation values are now given with their setting (equal coils of radius 20 mm).
+- L3-05: power is proportional to f squared over R at a fixed flux amplitude, now written with the right sign. Decibel solution: 20 dB leaves a tenth of a tenth, 1.0 %.
+- L2-04 feedback: 6.75 Wh is the difference for one day, 2.46 kWh for a year.
+- Follow-up delta: the receiver coil label of the charger-points figure moved clear of its leader line. The line still ends at the receiver coil; nothing else in the figure changed.
+- Second follow-up delta (read from the figure code): the two panel titles of the charger-points figure moved up and the receiver coil label slightly down. Each title stays over its own panel with the same distance, 3 mm and 6 mm; coils, field lines and leader lines are unchanged.

@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: c20352cb9b8b18de
-SCOPE: delta added-exercise from 5479add3843adb41 base 16be6589b711
-Mode: delta (added exercise fy5-14-L1-11, order-of-magnitude task)
-Round 2
+CONTENT-HASH: e88234f6b7317ae2
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- exercises.json:202 (L1-11) — the feedback calls 0.17 m "a few tens of centimetres", but it is under two tens — "about 17 cm".
+- solutions.md (L2-09) — the difference 1.44 cm keeps three figures although the subtraction of three-figure wavelengths supports about 1.4 cm; the reason given concerns the wavelengths — say why the third figure is shown.
 
 ## Checked
-- Law: $v = f\lambda$, so $\lambda = v/f$. The principle's reason (a wave travels one wavelength in one period) is right. This is the chapter's own relation and level 1 fits it (one formula, values given).
-- My own recomputation: $343.4/2000 = 0.1717\,\text{m}$. The mantissa 1.7 is below 3, so the answer is $10^{-1}\,\text{m}$. This matches the answer and the solution.
-- Range: $v = 331\ldots343.4\,\text{m/s}$ gives $0.1655\ldots0.1717\,\text{m}$, the same decade. This matches answers.py's asserts. The values 331 m/s at 0 °C and 343.4 m/s at 20 °C are right.
-- Distractors recomputed: the period $T = 5.0\cdot10^{-4}\,\text{s}$ gives $10^{-3}$ (mantissa 5 rounds up), kHz read as $10^4$ gives $0.0172\,\text{m}$ ($10^{-2}$), and kilo forgotten gives $171.7\,\text{m}$ ($10^{2}$). Each feedback names its error correctly and gives the right number. Exactly one choice is correct.
-- The head estimate $3\cdot10^2/2\cdot10^3 \approx 10^{-1}$ is valid.
-- Reasonableness: 20 kHz gives $17\,\text{mm}$, a tenth of $17\,\text{cm}$, which is correct. Calling 2 kHz an audible tone is right.
-- The solution is complete: what is asked, the principle, symbols first, the conversion, the substitution with units, the decade rule, and a check.
-- The hash is the same at the start and the end.
+- Full review: exercises.json, solutions.md, answers.py and figure code read.
+- All 18 numeric answers recomputed in a script with my own formulas: every one within its tolerance.
+- Doppler: moving source and moving listener kept apart, signs right, still air stated; L2-07 names the student's error correctly.
+- L3-04: two shifts, v_b = vΔf/(2f₀ + Δf) = 0.475 m/s; the subscript b is used throughout the solution.
+- L3-02 and L2-08: the side of the beat difference follows from tightening and from wax: 444 Hz and 519 Hz.
+- L3-03 and L3-05: odd harmonics of a tube closed at one end; even harmonics have a node at the middle of the string.
+- L1-10 and L2-08 figures viewed as captures: peaks at 200–1000 Hz, loud moments 0.25 s apart.
+- Choice tasks: one correct option, distractor feedback right.
+- Hash the same at the start and the end.

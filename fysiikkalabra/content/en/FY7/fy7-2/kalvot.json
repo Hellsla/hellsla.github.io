@@ -1,0 +1,142 @@
+{
+  "title": "Charged particle in electric and magnetic fields",
+  "calc": {"d_F14": "1.602e-19*8.0e5*0.35*1e14", "d_r": "3.344e-27*8.0e5/(1.602e-19*0.35)*100",
+           "c_v5": "7.50e4/0.250/1e5", "c_m26": "1.602e-19*0.350*(0.213/2)/(7.50e4/0.250)*1e26",
+           "c_u": "1.602e-19*0.350*(0.213/2)/(7.50e4/0.250)/1.661e-27"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 2", "fig": "kalvo/title",
+     "keys": ["**Magnetic force** turns, an electric field accelerates", "The **path of a particle** in a magnetic field", "**Velocity selector** and mass spectrometer"],
+     "notes": "Reveal the arrows one at a time: first velocity, then force. Before the force, ask where it points. Hook: how are carbon-14 atoms separated from ordinary carbon atoms?"},
+
+    {"type": "ennusta", "id": "ennuste", "title": "What path does a positive particle follow?",
+     "left": [
+       {"p": "A particle enters from the left into a magnetic field that points **into the page** ($\\times$). In C the radius of the path stays the same, in D it keeps growing.", "f": false},
+       {"options": [{"fig": "kalvo/opt-straight"}, {"fig": "kalvo/opt-down"}, {"fig": "kalvo/opt-up", "right": true}, {"fig": "kalvo/opt-spiral"}], "f": false},
+       {"p": "**C:** the right-hand rule gives an upward force. The force is constant in size and always perpendicular to the velocity, so the path is a circular arc."}
+     ],
+     "notes": "Everyone chooses and justifies before the reveal. D is tempting if you think the field accelerates the particle."},
+
+    {"type": "kokeile", "id": "kokeile-kentta", "start": {"Direction of the field B": "sisaan"}, "title": "Proton, field into the page: launch", "poster": "fy7-2/circle-path",
+     "notes": "Check the prediction: set the direction of the field to into the page and press Launch. Then change the magnetic field and the speed. What happens to the speed during the flight (readings)?"},
+
+    {"type": "muistiinpano", "id": "voima", "title": "Magnetic force", "pen": true,
+     "left": [
+       {"p": "A magnetic field acts only on a **moving** charge.", "f": false},
+       {"math": "F_\\text{m} = |q| v B \\sin\\alpha", "main": true},
+       {"p": "$|q|$\u2003magnitude of the charge ($\\text{C}$)", "f": "s"},
+       {"p": "$v$\u2003speed ($\\text{m/s}$)", "f": "s"},
+       {"p": "$B$\u2003magnetic flux density ($\\text{T}$)", "f": "s"},
+       {"p": "$\\alpha$\u2003angle between velocity and field", "f": "s"},
+       {"p": "$\\alpha = 90^\\circ$: greatest force. Moving along the field, the force is zero."}
+     ],
+     "right": [{"fig": "kalvo/angle", "f": false}],
+     "notes": "In the figure v and B lie in the plane of the page; the force points into the page."},
+
+    {"type": "muistiinpano", "id": "suunta", "title": "Direction of the force: right-hand rule", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "**Thumb** along the velocity, **fingers** along the field.", "f": false},
+       {"p": "The **palm** pushes in the direction of the force when $q > 0$."},
+       {"p": "If $q < 0$, the force points in the **opposite** direction."},
+       {"math": "\\qf{\\overline{F}_\\text{m}} \\perp \\qv{\\overline{v}} \\quad \\text{and} \\quad \\qf{\\overline{F}_\\text{m}} \\perp \\overline{B}"}
+     ],
+     "right": [{"fig": "fy7-2/force-dir", "f": false, "crop": "0 0 600 340"}]},
+
+    {"type": "tilanne", "id": "elektronisuihku", "title": "Electron beam in a glass bulb", "cols": "c46",
+     "left": [{"img": "pics/fy7/electron-beam-circle.webp", "alt": "A glowing blue-green circular electron beam in a dark glass bulb.", "f": false}],
+     "right": [{"fig": "kalvo/e-fbd"}, {"p": "Free-body diagram of an electron at the top of the path.", "f": false}, {"p": "The force always points **towards the centre of the circle**."}],
+     "notes": "The coils produce a nearly uniform field perpendicular to the beam. The weight is negligibly small compared with the force."},
+
+    {"type": "muistiinpano", "id": "ymparata", "title": "The path is a circle", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "The force is perpendicular to the velocity: **no work**, the speed does not change.", "f": false},
+       {"p": "In a uniform field, when $\\qv{\\overline{v}} \\perp \\overline{B}$, the magnetic force is the **centripetal force**:"},
+       {"math": "|q| \\qv{v} B = \\frac{m \\qv{v}^2}{r}"},
+       {"math": "r = \\frac{m \\qv{v}}{|q| B}", "main": true},
+       {"p": "A heavy or fast particle curves gently, a strong field bends the path tightly."}
+     ],
+     "right": [{"fig": "kalvo/circle", "f": false}]},
+
+    {"type": "pohdi", "id": "protoni-elektroni", "title": "Proton and electron: how do the paths differ?", "cols": "c46",
+     "left": [
+       {"p": "Same speed, same field. Sketch your guess for both paths.", "f": false},
+       {"p": "The charges have opposite signs, so the paths curve in **opposite directions**.", "f": "r"},
+       {"p": "The electron's mass is about $1840$ times smaller, so its path radius is about $1840$ times **smaller**.", "f": "r"}
+     ],
+     "right": [{"fig": "kalvo/pe", "f": false}]},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Deuteron in a magnetic field", "box": "Example 1", "cols": "c64", "pen": false,
+     "left": [
+       {"p": "A deuteron has mass $3.344 \\cdot 10^{-27}\\,\\text{kg}$ and charge $1.602 \\cdot 10^{-19}\\,\\text{C}$. It flies at ${8.0 \\cdot 10^{5}}\\,\\text{m/s}$ perpendicular to a field of $0.35\\,\\text{T}$.", "f": false},
+       {"p": "**a)** How large is the magnetic force on it?", "f": false},
+       {"p": "**b)** What is the radius of the path?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/deut", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Solution: deuteron", "box": "Solution 1", "cols": "c64", "pen": false,
+     "left": [
+       {"h": "a) The velocity is perpendicular to the field"},
+       {"math": "F_\\text{m} = q v B \\sin 90^\\circ = q v B"},
+       {"math": "F_\\text{m} = 1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 8.0 \\cdot 10^{5}\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot 0.35\\,\\text{T}"},
+       {"math": "F_\\text{m} \\approx {n:d_F14:2} \\cdot 10^{-14}\\,\\text{N}"},
+       {"h": "b) The magnetic force is the centripetal force"},
+       {"math": "q v B = \\frac{m v^2}{r} \\;\\Rightarrow\\; r = \\frac{m v}{q B}", "main": true},
+       {"math": "r = \\frac{3.344 \\cdot 10^{-27}\\,\\text{kg} \\cdot 8.0 \\cdot 10^{5}\\,\\text{m/s}}{1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0.35\\,\\text{T}} \\approx {n:d_r:2}\\,\\text{cm}"},
+       {"answer": "$F_\\text{m} \\approx {n:d_F14:2} \\cdot 10^{-14}\\,\\text{N}$ and $r \\approx {n:d_r:2}\\,\\text{cm}$"}
+     ],
+     "right": [{"fig": "kalvo/deut-r", "f": false}],
+     "notes": "The path curves upwards: positive charge, v to the right, B into the page."},
+
+    {"type": "muistiinpano", "id": "valitsin", "title": "Velocity selector", "pen": true,
+     "left": [{"fig": "kalvo/selector", "f": false}],
+     "right": [
+       {"fig": "kalvo/selector-fbd"},
+       {"p": "Straight through when the opposite forces are equal:"},
+       {"math": "|q| E = |q| v B \\;\\Rightarrow\\; v = E : B", "main": true}
+     ],
+     "notes": "The charge cancels: mass, charge and sign of charge make no difference."},
+
+    {"type": "kokeile", "id": "kokeile-valitsin", "start": {"Magnetic field B": 0.15, "Electric field E": 150}, "title": "$B = 0.15\\,\\text{T}$, $E = 150\\,\\text{kV/m}$, $v = 1.0 \\cdot 10^6\\,\\text{m/s}$: and faster?", "poster": "fy7-2/spectrometer",
+     "notes": "Set proton, $B = 0.15\\,\\text{T}$ out of the page, $E = 150\\,\\text{kV/m}$ and $v = 1.0 \\cdot 10^{6}\\,\\text{m/s}$: the path is straight. Predict, then try speeds $1.5$ and $0.7$ ($\\cdot 10^{6}\\,\\text{m/s}$). Reset the speed to $1.0 \\cdot 10^{6}\\,\\text{m/s}$ before the alpha particle, then change the particle to alpha particle."},
+
+    {"type": "teoria", "id": "massaspektrometri", "title": "Mass spectrometer", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "The **speed is known** for ions leaving the selector.", "f": false},
+       {"p": "In a second field $B_2$ they travel a semicircle."},
+       {"p": "The point of impact is $d = 2r$ from the slit."},
+       {"math": "m = \\frac{|q| B_2 r}{v}", "main": true},
+       {"p": "With equal charge, **heavier ions land farther away**: isotopes are separated."}
+     ],
+     "right": [{"fig": "kalvo/spectrometer", "f": false, "crop": "0 0 590 385"}]},
+
+    {"type": "esimerkki", "id": "esim2", "title": "Which ion hit the detector?", "box": "Example 2", "cols": "c64", "pen": false,
+     "left": [
+       {"p": "In a velocity selector $E = 7.50 \\cdot 10^{4}\\,\\text{V/m}$ and $B_1 = 0.250\\,\\text{T}$. A singly charged positive ion ${(q = 1.602 \\cdot 10^{-19}\\,\\text{C})}$ passes through and curves in a field $B_2 = 0.350\\,\\text{T}$.", "f": false},
+       {"p": "It hits the detector $21.3\\,\\text{cm}$ from the slit.", "f": false},
+       {"p": "**a)** What is the speed of the ion?", "f": false},
+       {"p": "**b)** What is its mass in $\\text{u}$ ${(1\\,\\text{u} = 1.661 \\cdot 10^{-27}\\,\\text{kg})}$?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/carbon", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Solution: mass of the ion", "box": "Solution 2", "cols": "c64", "pen": true,
+     "left": [
+       {"h": "a) In the selector the forces cancel"},
+       {"math": "v = \\frac{E}{B_1} = \\frac{7.50 \\cdot 10^{4}\\,\\text{V/m}}{0.250\\,\\text{T}} = {n:c_v5:3} \\cdot 10^{5}\\,\\text{m/s}"},
+       {"h": "b) In field $B_2$ the force is centripetal, $r = d : 2$"},
+       {"math": "q v B_2 = \\frac{m v^2}{r} \\;\\Rightarrow\\; m = \\frac{q B_2 r}{v}", "main": true},
+       {"math": "m = \\frac{1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0.350\\,\\text{T} \\cdot 0.1065\\,\\text{m}}{3.00 \\cdot 10^{5}\\,\\text{m/s}}"},
+       {"math": "m = {n:c_m26:3} \\cdot 10^{-26}\\,\\text{kg} \\approx {n:c_u:3}\\,\\text{u}"},
+       {"answer": "$v = {n:c_v5:3} \\cdot 10^{5}\\,\\text{m/s}$ and $m \\approx {n:c_u:3}\\,\\text{u}$ $(\\text{C-12})$"}
+     ],
+     "right": [{"fig": "kalvo/carbon", "f": false}],
+     "notes": "Reasonableness: a carbon-12 atom has a mass of $12\\,\\text{u}$. Carbon-14 ions would land farther away in the same fields, so they can be counted separately."},
+
+    {"type": "pohdi", "id": "kiihdytin", "title": "Why does an accelerator need both fields?", "cols": "c64",
+     "left": [{"img": "pics/fy7/berkeley-cyclotron.webp", "alt": "Black-and-white photograph of the electromagnet and vacuum chamber of a large cyclotron.", "f": false}],
+     "right": [
+       {"p": "The magnetic force does no work. Only an **electric field** increases the energy. For a particle starting from rest:"},
+       {"math": "|q| U = \\tfrac{1}{2} m v^2"},
+       {"p": "**Magnets** bend the beam so that the particle crosses the same accelerating gap again and again."}
+     ],
+     "notes": "The formula holds for a particle starting from rest. The Berkeley cyclotron of 1939; the path widens as the speed grows."}
+  ]
+}

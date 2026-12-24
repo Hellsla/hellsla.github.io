@@ -63,7 +63,7 @@
    },
    "rajoitteet": [
     "vastaus >= 20",
-    "vastaus <= 95"
+    "vastaus <= 80"
    ],
    "virheet": [
     {
@@ -227,10 +227,10 @@
   {
    "variantti": "hy-eta",
    "syote": {
-    "wa": "800",
-    "wo": "900"
+    "wa": "480",
+    "wo": "600"
    },
-   "vastaus": "88.9"
+   "vastaus": "80.0"
   },
   {
    "variantti": "hy-eta",

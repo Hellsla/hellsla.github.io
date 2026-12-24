@@ -1,7 +1,7 @@
 ## fy6-15-L1-01
 **Given:** power $P = 1500\,\text{W}$, voltage $U = 230\,\text{V}$
 **Find:** the current $I$ in amperes
-**Principle:** Electric power is voltage times current. The mains voltage $230\,\text{V}$ is the rms value of the alternating voltage, so the power of a heating device is calculated with it as with a direct voltage.
+**Principle:** Electric power is voltage times current. The mains voltage $230\,\text{V}$ is an alternating voltage, and the power of a heating device is calculated with it as with a direct voltage.
 **Formula:** $P = UI$, so $I = \dfrac{P}{U}$
 **Conversions:** None needed: $1\,\text{W} : 1\,\text{V} = 1\,\text{A}$.
 **Substitution:** $I = \dfrac{1500\,\text{W}}{230\,\text{V}} = 6.522\,\text{A}$
@@ -65,12 +65,12 @@ The statement about the frame being live all the time is wrong, because the purp
 
 ## fy6-15-L1-07
 **Find:** which statement about a class II device is correct
-**Principle:** The protection class tells how a device protects the user from electric shock. The metal frame of a class I device is protectively earthed, a class II device has double or reinforced insulation, and a class III device operates at a low safety voltage.
+**Principle:** The protection class tells how a device protects the user from electric shock. The metal frame of a class I device is protectively earthed, a class II device has double or reinforced insulation, and a class III device operates at a protective extra-low voltage.
 
 The protection of class II therefore lies in the insulation: a single insulation fault does not yet bring the mains voltage to the casing.
 **Model answer:** The correct statement is the one according to which the device has double insulation, so the casing does not become live because of a single fault.
 
-The statement about an earthed metal frame is wrong, because it describes class I. The statement about a low safety voltage is wrong, because it describes class III.
+The statement about an earthed metal frame is wrong, because it describes class I. The statement about a protective extra-low voltage is wrong, because it describes class III.
 
 The statement about a watertight casing is wrong, because the protection class tells about protection against electric shock and not about resistance to moisture.
 
@@ -101,7 +101,7 @@ $I_\text{D} = 1000\,\text{V} : 25\,\text{k}\Omega = 40\,\text{mA}$
 
 The current $I_\text{C}$ is given with two significant figures like the resistance $1.6\,\text{k}\Omega$. By the current, from the smallest to the greatest, the order is A, B, D, C.
 
-By the voltage the order would be different, A, B and C, D: the voltage of situation D, $1000\,\text{V}$, is the greatest, but the small resistance of a wet hand makes the current of situation C the greatest.
+By the voltage the order would be different: first A, then B and C, which have the same voltage, and D last: the voltage of situation D, $1000\,\text{V}$, is the greatest, but the small resistance of a wet hand makes the current of situation C the greatest.
 
 The resistance alone does not decide either: the resistance of situation A is smaller than those of situations B and D, but its voltage is so small that the current remains the smallest.
 
@@ -184,7 +184,7 @@ The kettle alone ($8.7\,\text{A}$) fits in the circuit, but no other device fits
 ## fy6-15-L2-07
 **Given:** fuse $16\,\text{A}$, touch voltage $U = 230\,\text{V}$, resistance of the current path $R = 2.00\,\text{k}\Omega$
 **Find:** a) the error in the student's claim and the device that cuts off a small current; b) the current $I$ through the body in milliamperes
-**Principle:** A fuse protects the cable from overheating, and its rated current is tens of amperes. The current through a person is tens or hundreds of milliamperes, that is, hundreds of times smaller, so the fuse does not notice it at all.
+**Principle:** A fuse protects the cable from overheating, and its rated current is of the order of ten amperes. The current through a person is tens or hundreds of milliamperes, that is, hundreds of times smaller, so the fuse does not notice it at all.
 
 The small current flowing through a person is cut off by the residual current device, which trips at a fault current of about $30\,\text{mA}$. The current through the body is obtained from Ohm's law.
 **Formula:** $U = RI$, so $I = \dfrac{U}{R}$
@@ -200,7 +200,7 @@ The current through the body is cut off by the residual current device.
 The current $115\,\text{mA}$ is over twice the limit for the danger of ventricular fibrillation, $50\,\text{mA}$, and also many times the tripping current of the residual current device, $30\,\text{mA}$, so the residual current device would trip.
 
 ## fy6-15-L2-08
-**Given:** from the graph the total power $P(t)$ of the circuit; rated current of the fuse $I_\text{s} = 16\,\text{A}$, voltage $U = 230\,\text{V}$
+**Given:** from the graph the total power $P(t)$ of the circuit; rated current of the fuse $I_\text{f} = 16\,\text{A}$, voltage $U = 230\,\text{V}$
 **Find:** the current $I$ in the circuit wiring at the highest total power, in amperes
 **Principle:** The devices of the circuit are in parallel at the same voltage, so the current in the circuit wiring is the total power divided by the voltage. The current is largest when the total power is largest, so we look for the highest point of the graph.
 **Reading the graph:** The power is a step function. The steps are $1000\,\text{W}$, $3000\,\text{W}$, $4000\,\text{W}$, $2000\,\text{W}$ and $3500\,\text{W}$. The highest step is between $10$ and $16\,\text{min}$, and its value is on a gridline, $P_\text{max} = 4000\,\text{W}$.
@@ -211,9 +211,9 @@ The current $115\,\text{mA}$ is over twice the limit for the danger of ventricul
 **Reasonableness:** The largest allowed power of the circuit is $230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W}$. The steps $1000\,\text{W}$, $3000\,\text{W}$, $2000\,\text{W}$ and $3500\,\text{W}$ are below it, but $4000\,\text{W}$ is above, and $4000\,\text{W} : 230\,\text{V} \approx 17\,\text{A}$ is slightly over $16\,\text{A}$. The excess is short and small, so the fuse does not necessarily trip at once.
 
 ## fy6-15-L2-09
-**Given:** from the source material ([the notice of Tukes](https://tukes.fi/-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia), in Finnish): the title of the notice, “Do not use a solar panel that plugs into a socket”; from the task the power $P = 800\,\text{W}$, the voltage $U = 230\,\text{V}$, a power factor of one, the rated current of the fuse $I_\text{s} = 16\,\text{A}$ and the fact that a web shop sells such panels
+**Given:** from the source material ([the notice of Tukes](https://tukes.fi/-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia), in Finnish): the title of the notice, “Do not use a solar panel that plugs into a socket”; from the task the power $P = 800\,\text{W}$, the voltage $U = 230\,\text{V}$, the power calculated as for a direct voltage, the rated current of the fuse $I_\text{f} = 16\,\text{A}$ and the fact that a web shop sells such panels
 **Find:** a) the kind of system the notice warns about, the dangers it names and the direction of the energy transfer; b) the current $I$ in amperes that corresponds to the power; c) how an electric shock and overheating can arise and how large a current can flow in a part of the circuit wiring; d) an evaluation of the claim
-**Principle:** The mains voltage $230\,\text{V}$ is the effective value of the alternating voltage. When the power factor is one, the current and the voltage are in phase and the power is calculated with $P = UI$ as for a direct voltage.
+**Principle:** The mains voltage $230\,\text{V}$ is an alternating voltage. The power is calculated with $P = UI$ as for a direct voltage.
 
 The devices of a circuit are in parallel, so their currents add up in the circuit wiring. A fuse notices only the current that flows through the fuse itself.
 **Part a):** The notice is about solar panels that are connected with a plug to an ordinary socket; as its title says, it tells people not to use such a panel.
@@ -230,7 +230,7 @@ The inverter of the panel feeds energy in the opposite direction, through the so
 
 Assume that the socket of the panel is between the board and the other devices of the circuit. The current of the panel does not flow through the fuse, but after the panel it flows in the same cable as the current from the board.
 
-When the devices take a lot of power, the current in this part of the cable can be $$\begin{aligned} I_\text{j} &= I_\text{s} + I \\ &= 16\,\text{A} + 3.478\,\text{A} \\ &\approx 19.5\,\text{A} \end{aligned}$$ without the rated current of the fuse being exceeded.
+When the devices take a lot of power, the current in this part of the cable can be $$\begin{aligned} I_\text{c} &= I_\text{f} + I \\ &= 16\,\text{A} + 3.478\,\text{A} \\ &\approx 19.5\,\text{A} \end{aligned}$$ without the rated current of the fuse being exceeded.
 
 A conductor heats with the power $P = RI^2$, so the heating power is $\left(\dfrac{19.478\,\text{A}}{16\,\text{A}}\right)^2 \approx 1.48$ times that at the current $16\,\text{A}$ for which the fuse was chosen.
 
@@ -264,14 +264,14 @@ A $25\,\text{A}$ fuse does not cut off a current of $22\,\text{A}$, so the cable
 The cable therefore heats up much more than it was designed to withstand, and the insulation can melt and catch fire. This is why a fuse must not be replaced with a larger one.
 
 ## fy6-15-L3-02
-**Given:** voltage $U = 230\,\text{V}$, resistance of the body $R_\text{body} = 1.5\,\text{k}\Omega$, resistance of the shoes and the floor $R_\text{sh} = 100\,\text{k}\Omega$
+**Given:** voltage $U = 230\,\text{V}$, resistance of the body $R_\text{body} = 1.5\,\text{k}\Omega$, resistance of the shoes and the floor $R_\text{sh} = 30\,\text{k}\Omega$
 **Find:** the current $I$ through the body in milliamperes
 **Principle:** The current flows through the body, the shoes and the floor one after another, so the resistances are in series and their total resistance is the sum (chapter *Resistors in series and in parallel*). The same current flows through each, and it is obtained from Ohm's law with the total resistance.
 **Formula:** $$\begin{aligned} U_\text{body} &= R_\text{body}I \\ U_\text{sh} &= R_\text{sh}I \\ U &= U_\text{body} + U_\text{sh} \\ &= (R_\text{body} + R_\text{sh})I \\ I &= \dfrac{U}{R_\text{body} + R_\text{sh}} \end{aligned}$$
-**Conversions:** $R_\text{body} = 1.5 \cdot 1000\,\Omega = 1500\,\Omega$ and $R_\text{sh} = 100 \cdot 1000\,\Omega = 100\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
-**Substitution:** $I = \dfrac{230\,\text{V}}{1500\,\Omega + 100\,000\,\Omega} = \dfrac{230\,\text{V}}{101\,500\,\Omega} = 0.002266\,\text{A} = 2.3\,\text{mA}$
-**Answer:** $2.3\,\text{mA}$, two significant figures like the resistance of the body $1.5\,\text{k}\Omega$.
-**Reasonableness:** Without shoes the current would be $230\,\text{V} : 1500\,\Omega \approx 150\,\text{mA}$, over the limit for the danger of ventricular fibrillation. Shoes and a dry floor reduce the current below the let-go threshold $10\,\text{mA}$, but the current is felt, because it is over the threshold of perception $0.5\,\text{mA}$.
+**Conversions:** $R_\text{body} = 1.5 \cdot 1000\,\Omega = 1500\,\Omega$ and $R_\text{sh} = 30 \cdot 1000\,\Omega = 30\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
+**Substitution:** $I = \dfrac{230\,\text{V}}{1500\,\Omega + 30\,000\,\Omega} = \dfrac{230\,\text{V}}{31\,500\,\Omega} = 0.007302\,\text{A} = 7.3\,\text{mA}$
+**Answer:** $7.3\,\text{mA}$, two significant figures like the resistance of the body $1.5\,\text{k}\Omega$.
+**Reasonableness:** Without shoes the current would be $230\,\text{V} : 1500\,\Omega \approx 150\,\text{mA}$, over the limit for the danger of ventricular fibrillation. Shoes and a dry floor reduce the current below the let-go threshold $10\,\text{mA}$, but the current is felt, because it is over the threshold of perception $0.5\,\text{mA}$. The limit is only indicative, and for some people it is lower.
 
 A wet floor, a damaged shoe or touching a tap or an earthed device at the same time would bypass the shoes completely, so shoes are not protection.
 
@@ -293,34 +293,32 @@ Farther away the curve levels off: the voltage between $4.0\,\text{m}$ and $6.0\
 ## fy6-15-L3-04
 **Given:** resistance of the conductors $R = 0.40\,\Omega$; from the table the currents $I = 4.0$; $8.0$; $12.0$; $16.0\,\text{A}$ and the rises in temperature $\Delta T = 2.1$; $7.6$; $17.2$; $30.4\,\text{K}$; limit of the insulation $\Delta T_\text{max} = 50\,\text{K}$
 **Find:** a) the slope $k$ in the unit $\text{K/W}$; b) the current $I_\text{max}$ at which the rise in temperature is $50\,\text{K}$, in amperes; c) whether the $16\,\text{A}$ and $25\,\text{A}$ fuses are enough
-**Principle:** In the resistance of a conductor a thermal power $P = RI^2$ is produced (chapter *Electric power and heating of a resistor*). When the temperature has settled, the cord gives off to the surroundings the same power that is produced in it, and the measurement shows the rise in temperature growing with the power.
+**Principle:** In the resistance of a conductor a thermal power $P = RI^2$ is produced (chapter *Electric power and the heating of a resistor*). When the temperature has settled, the cord gives off to the surroundings the same power that is produced in it, and the measurement shows the rise in temperature growing with the power.
 
 If the points $(P, \Delta T)$ lie on a straight line through the origin, $\Delta T = kP$, that is, the rise in temperature is directly proportional to the power.
 
 When no power is produced, the cord is at the temperature of the surroundings, so the line passes through the origin.
 **Reading the graph:** The points $(P, \Delta T)$ are $(6.4\,\text{W};\ 2.1\,\text{K})$, $(25.6\,\text{W};\ 7.6\,\text{K})$, $(57.6\,\text{W};\ 17.2\,\text{K})$ and $(102.4\,\text{W};\ 30.4\,\text{K})$. They lie almost on a straight line through the origin: the ratios $\Delta T : P$ are $0.33$; $0.30$; $0.30$ and $0.30\,\text{K/W}$ (the first differs, because a small rise in temperature can be read less accurately).
 
-The slope of the line fitted through the origin is $k = \dfrac{\sum P\,\Delta T}{\sum P^2}$.
+The slope is read from the fitted line, for example at the point $(100\,\text{W};\ 29.7\,\text{K})$: $k = 29.7\,\text{K} : 100\,\text{W} \approx 0.30\,\text{K/W}$. The calculator's fit gives $0.2974\,\text{K/W}$.
 **Formula:** $$\begin{aligned} P &= RI^2 \\ \Delta T &= kP \\ &= kRI^2 \\ I_\text{max}^2 &= \dfrac{\Delta T_\text{max}}{kR} \\ I_\text{max} &= \sqrt{\dfrac{\Delta T_\text{max}}{kR}} \end{aligned}$$
 **Conversions:** None needed: a rise in temperature is the same in kelvins and in degrees Celsius, and $1\,\text{K/W}$ comes directly from the units of the table.
-**Substitution:** $$\begin{aligned} \sum P\,\Delta T &= 6.4 \cdot 2.1 + 25.6 \cdot 7.6 \\ &+ 57.6 \cdot 17.2 \\ &+ 102.4 \cdot 30.4 \\ &= 4311.7 \end{aligned}$$ and $$\begin{aligned} \sum P^2 &= 6.4^2 + 25.6^2 + 57.6^2 \\ &+ 102.4^2 \\ &= 14\,499.8 \end{aligned}$$, so $k = \dfrac{4311.7}{14\,499.8}\,\dfrac{\text{K}}{\text{W}} = 0.2974\,\dfrac{\text{K}}{\text{W}}$.
-
-The current is $I_\text{max} = \sqrt{\dfrac{50\,\text{K}}{0.2974\,\text{K/W} \cdot 0.40\,\Omega}} = \sqrt{420.3\,\text{A}^2} = 20.50\,\text{A}$
-**Answer:** $21\,\text{A}$, two significant figures like the limit $50\,\text{K}$ (part a: $k \approx 0.30\,\text{K/W}$). c) At a current of $16\,\text{A}$ the rise in temperature is $$\begin{aligned} \Delta T &= 0.2974 \cdot 0.40 \cdot 16^2\,\text{K} \\ &= 30\,\text{K} \end{aligned}$$, below the limit $50\,\text{K}$, so a $16\,\text{A}$ fuse is enough to protect this cord. At $25\,\text{A}$ the rise would be $0.2974 \cdot 0.40 \cdot 25^2\,\text{K} = 74\,\text{K}$, over the limit, so a $25\,\text{A}$ fuse would not protect the cord: the cord could become dangerously hot before the fuse trips.
+**Substitution:** The current is $I_\text{max} = \sqrt{\dfrac{50\,\text{K}}{0.2974\,\text{K/W} \cdot 0.40\,\Omega}} = \sqrt{420.3\,\text{A}^2} = 20.50\,\text{A}$
+**Answer:** $20\,\text{A}$, two significant figures like the limit $50\,\text{K}$ (part a: $k \approx 0.30\,\text{K/W}$). The limit value is rounded down so that the limit is not exceeded. c) At a current of $16\,\text{A}$ the rise in temperature is $$\begin{aligned} \Delta T &= 0.2974 \cdot 0.40 \cdot 16^2\,\text{K} \\ &= 30\,\text{K} \end{aligned}$$, below the limit $50\,\text{K}$, and $16\,\text{A}$ is less than the about $20\,\text{A}$ that the cord allows, so a $16\,\text{A}$ fuse is suitable for this cord. At $25\,\text{A}$ the rise would be $0.2974 \cdot 0.40 \cdot 25^2\,\text{K} = 74\,\text{K}$, over the limit, so a $25\,\text{A}$ fuse would not protect the cord: the cord could become dangerously hot before the fuse trips.
 **Reasonableness:** Check: at a current of $20.5\,\text{A}$ the power is $0.40 \cdot 20.5^2\,\text{W} = 168\,\text{W}$ and the rise $0.2974 \cdot 168\,\text{K} = 50\,\text{K}$. The limit $20.5\,\text{A}$ lies outside the greatest measured current $16\,\text{A}$, so it is an extrapolation.
 
 The current grows by the factor $20.5 : 16 = 1.28$, so the power and the rise in temperature grow by the factor $1.28^2 = 1.64$, so $30.4\,\text{K} \cdot 1.64 = 50\,\text{K}$.
 
 ## fy6-15-L3-05
-**Given:** voltage $U = 230\,\text{V}$, resistance of the current path of the body $R_\text{k} = 1.5\,\text{k}\Omega$, tripping limit of the residual current device $30\,\text{mA}$; insulation resistances from the table: $R_\text{e} = 900$; $120$; $40$; $12$ and $4.0\,\text{k}\Omega$ in weeks 1, 3, 5, 7 and 9
-**Find:** a) the current $I$ through the person in each week; b) the week in which the residual current device trips, and why it is not enough alone; c) the greatest $R_\text{e}$ at which the residual current device trips, in kilohms
-**Principle:** The leakage flows from the live conductor through the insulation to the frame, from the frame through the person to the ground and back, so the resistances $R_\text{e}$ and $R_\text{k}$ are in series and the resistance of the whole current path is their sum (chapter *Resistors in series and in parallel*).
+**Given:** voltage $U = 230\,\text{V}$, resistance of the current path of the body $R_\text{body} = 1.5\,\text{k}\Omega$, tripping limit of the residual current device $30\,\text{mA}$; insulation resistances from the table: $R_\text{ins} = 900$; $120$; $40$; $12$ and $4.0\,\text{k}\Omega$ in weeks 1, 3, 5, 7 and 9
+**Find:** a) the current $I$ through the person in each week; b) the week in which the residual current device trips, and why it is not enough alone; c) the greatest $R_\text{ins}$ at which the residual current device trips, in kilohms
+**Principle:** The leakage flows from the live conductor through the insulation to the frame, from the frame through the person to the ground and back, so the resistances $R_\text{ins}$ and $R_\text{body}$ are in series and the resistance of the whole current path is their sum (chapter *Resistors in series and in parallel*).
 
-The same current flows through the person and the residual current device, and it is obtained from Ohm's law. The residual current device trips when the current exceeds $I_\text{limit} = 30\,\text{mA}$, so at the limit $R_\text{e} + R_\text{k} = U : I_\text{limit}$.
-**Formula:** $$\begin{aligned} U_\text{e} &= R_\text{e}I \\ U_\text{k} &= R_\text{k}I \\ U &= U_\text{e} + U_\text{k} \\ &= (R_\text{e} + R_\text{k})I \\ I_\text{limit} &= \dfrac{U}{R_\text{e} + R_\text{k}} \\ R_\text{e} &= \dfrac{U}{I_\text{limit}} - R_\text{k} \end{aligned}$$
-**Conversions:** $R_\text{k} = 1.5\,\text{k}\Omega = 1500\,\Omega$; $I_\text{limit} = 30\,\text{mA} = 0.030\,\text{A}$; for example $R_\text{e} = 900\,\text{k}\Omega = 900\,000\,\Omega$; the currents from amperes to milliamperes: $1\,\text{A} = 1000\,\text{mA}$; the result from ohms to kilohms: $1\,\text{k}\Omega = 1000\,\Omega$.
-**Substitution:** At the limit $R_\text{e} = \dfrac{230\,\text{V}}{0.030\,\text{A}} - 1500\,\Omega = 7667\,\Omega - 1500\,\Omega = 6167\,\Omega = 6.167\,\text{k}\Omega$. The currents: week 1: $\dfrac{230\,\text{V}}{900\,000\,\Omega + 1500\,\Omega} = 0.26\,\text{mA}$; week 3: $\dfrac{230\,\text{V}}{121\,500\,\Omega} = 1.9\,\text{mA}$; week 5: $\dfrac{230\,\text{V}}{41\,500\,\Omega} = 5.5\,\text{mA}$; week 7: $\dfrac{230\,\text{V}}{13\,500\,\Omega} = 17.0\,\text{mA}$; week 9: $\dfrac{230\,\text{V}}{5500\,\Omega} = 41.8\,\text{mA}$
-**Answer:** $6.2\,\text{k}\Omega$, two significant figures like the resistance of the body $1.5\,\text{k}\Omega$. Part b): the residual current device trips only in the measurement of week 9, where the current exceeds the limit; in weeks 3, 5 and 7 the current is above the threshold of perception, and in week 7 it also exceeds the let-go threshold $10\,\text{mA}$, so the grip may not release even though the residual current device does not trip. A residual current device is an additional protective device against electric shock. It does not, however, remove every danger of an electric shock: a dangerous current can flow through a person even when the tripping limit of the residual current device is not exceeded. Therefore the protective earthing and the insulation of the device must be in order, and a faulty device must not be used.
-**Reasonableness:** At the limit value $R_\text{e} = 6167\,\Omega$ the whole resistance is $7667\,\Omega$ and the current $230\,\text{V} : 7667\,\Omega = 30\,\text{mA}$. The resistance of week 9, $4.0\,\text{k}\Omega$, is smaller than the limit, so the current $41.8\,\text{mA}$ exceeds the tripping limit.
+The same current flows through the person and the residual current device, and it is obtained from Ohm's law. The residual current device trips when the current exceeds $I_\text{limit} = 30\,\text{mA}$, so at the limit $R_\text{ins} + R_\text{body} = U : I_\text{limit}$.
+**Formula:** $$\begin{aligned} U_\text{ins} &= R_\text{ins}I \\ U_\text{body} &= R_\text{body}I \\ U &= U_\text{ins} + U_\text{body} \\ &= (R_\text{ins} + R_\text{body})I \\ I_\text{limit} &= \dfrac{U}{R_\text{ins} + R_\text{body}} \\ R_\text{ins} &= \dfrac{U}{I_\text{limit}} - R_\text{body} \end{aligned}$$
+**Conversions:** $R_\text{body} = 1.5\,\text{k}\Omega = 1500\,\Omega$; $I_\text{limit} = 30\,\text{mA} = 0.030\,\text{A}$; for example $R_\text{ins} = 900\,\text{k}\Omega = 900\,000\,\Omega$; the currents from amperes to milliamperes: $1\,\text{A} = 1000\,\text{mA}$; the result from ohms to kilohms: $1\,\text{k}\Omega = 1000\,\Omega$.
+**Substitution:** At the limit $R_\text{ins} = \dfrac{230\,\text{V}}{0.030\,\text{A}} - 1500\,\Omega = 7667\,\Omega - 1500\,\Omega = 6167\,\Omega = 6.167\,\text{k}\Omega$. The currents: week 1: $\dfrac{230\,\text{V}}{900\,000\,\Omega + 1500\,\Omega} = 0.26\,\text{mA}$; week 3: $\dfrac{230\,\text{V}}{121\,500\,\Omega} = 1.9\,\text{mA}$; week 5: $\dfrac{230\,\text{V}}{41\,500\,\Omega} = 5.5\,\text{mA}$; week 7: $\dfrac{230\,\text{V}}{13\,500\,\Omega} = 17.0\,\text{mA}$; week 9: $\dfrac{230\,\text{V}}{5500\,\Omega} = 41.8\,\text{mA}$
+**Answer:** $6.1\,\text{k}\Omega$, two significant figures like the resistance of the body $1.5\,\text{k}\Omega$. The limit value is rounded down so that the limit is not exceeded. Part b): the residual current device trips only in the measurement of week 9, where the current exceeds the limit; in weeks 3, 5 and 7 the current is above the threshold of perception, and in week 7 it also exceeds the let-go threshold $10\,\text{mA}$, so the grip may not release even though the residual current device does not trip. A residual current device is an additional protective device against electric shock. It does not, however, remove every danger of an electric shock: a dangerous current can flow through a person even when the tripping limit of the residual current device is not exceeded. Therefore the protective earthing and the insulation of the device must be in order, and a faulty device must not be used.
+**Reasonableness:** At the limit value $R_\text{ins} = 6167\,\Omega$ the whole resistance is $7667\,\Omega$ and the current $230\,\text{V} : 7667\,\Omega = 30\,\text{mA}$. The resistance of week 9, $4.0\,\text{k}\Omega$, is smaller than the limit, so the current $41.8\,\text{mA}$ exceeds the tripping limit.
 
 The resistance of week 7, $12\,\text{k}\Omega$, is larger than the limit, so the current $17.0\,\text{mA}$ stays below it, even though for a person it is already dangerous.

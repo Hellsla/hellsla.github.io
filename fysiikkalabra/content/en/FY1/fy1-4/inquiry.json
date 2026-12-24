@@ -94,12 +94,12 @@
           "feedback": "The example data refute this. What was weighed was the combined mass of the cylinder and the liquid, and an empty cylinder has mass too. If the line is forced through the origin with a slope of $0.80\\,\\text{g/ml}$, the mean deviation is about $61\\,\\text{g}$, whereas with the correct constant term it is only about $1\\,\\text{g}$."
         },
         {
-          "text": "At the mass of the empty measuring cylinder, because when the amount of liquid is zero, only the cylinder remains.",
+          "text": "At the mass of the empty cylinder, because without liquid the cylinder remains.",
           "correct": true,
           "feedback": "The example data support this: the deviation $d$ is smallest when the constant term is about $61\\,\\text{g}$ ($d \\approx 1\\,\\text{g}$), and that is the mass of the empty cylinder. The constant term $b$ is the value of $y$ when $x = 0$."
         },
         {
-          "text": "At the first data point, about $78.5\\,\\text{g}$.",
+          "text": "At the first data point, because the line starts from it, about $78.5\\,\\text{g}$.",
           "feedback": "The example data refute this. The first point already has $20\\,\\text{ml}$ of liquid. The line continues to the left, and along it the mass decreases by about $0.80\\,\\text{g}$ for every millilitre removed (the same slope as in Experiment 2). The liquid accounts for $20\\,\\text{ml} \\cdot 0.80\\,\\text{g/ml} = 16\\,\\text{g}$, so at $V = 0$ the mass is $78.5\\,\\text{g} - 16\\,\\text{g}$, or about $61$–$63\\,\\text{g}$."
         }
       ]
@@ -349,8 +349,8 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Apply to a new situation",
-      "prompt": "The height $h$ of a plant was followed as a function of days $t$, and the line fitted to the data points passes through the points $(2.0\\,\\text{days};\\ 5.6\\,\\text{cm})$ and $(10.0\\,\\text{days};\\ 12.0\\,\\text{cm})$. How many days after the start of the measurements is the plant $20\\,\\text{cm}$ tall according to the line, when the line is extended beyond the measured range? Give the answer in days.",
-      "answer": 20,
+      "prompt": "The height $h$ of a plant was followed as a function of days $t$, and the line fitted to the data points passes through the points $(2.0\\,\\text{days};\\ 5.6\\,\\text{cm})$ and $(10.0\\,\\text{days};\\ 12.0\\,\\text{cm})$. How many days after the start of the measurements is the plant $28\\,\\text{cm}$ tall according to the line, when the line is extended beyond the measured range? Give the answer in days.",
+      "answer": 30,
       "unit": "days",
       "tolerance": 0.02,
       "hints": [
@@ -360,15 +360,15 @@
       ],
       "mistakes": [
         {
-          "value": 25,
-          "feedback": "You calculated $t = h : k = 20 : 0.80$ as if the line passed through the origin. The line has a constant term $b = 4.0\\,\\text{cm}$: the plant was already $4.0\\,\\text{cm}$ tall at the start of the measurements, so you need $t = (h - b) : k$."
+          "value": 35,
+          "feedback": "You calculated $t = h : k = 28 : 0.80$ as if the line passed through the origin. The line has a constant term $b = 4.0\\,\\text{cm}$: the plant was already $4.0\\,\\text{cm}$ tall at the start of the measurements, so you need $t = (h - b) : k$."
         },
         {
-          "value": 16,
-          "feedback": "You subtracted the constant term ($20 - 4.0 = 16\\,\\text{cm}$) but did not divide the result by the slope. The change in height, $16\\,\\text{cm}$, is divided by the growth rate $0.80\\,\\tfrac{\\text{cm}}{\\text{day}}$, which gives the time."
+          "value": 24,
+          "feedback": "You subtracted the constant term ($28 - 4.0 = 24\\,\\text{cm}$) but did not divide the result by the slope. The change in height, $24\\,\\text{cm}$, is divided by the growth rate $0.80\\,\\tfrac{\\text{cm}}{\\text{day}}$, which gives the time."
         }
       ],
-      "solution": "**Given:** points on the line $(t_1;\\ h_1) = (2.0\\,\\text{days};\\ 5.6\\,\\text{cm})$ and $(t_2;\\ h_2) = (10.0\\,\\text{days};\\ 12.0\\,\\text{cm})$; height $h = 20\\,\\text{cm}$\n\n**Find:** the time $t$ at which $h = 20\\,\\text{cm}$\n\n**Principle:** The growth is steady, so the height follows the line $h = kt + b$. The slope is calculated from two points on the line that are far apart and the constant term from one point. The time is solved from the equation when the height is known. The prediction extends outside the measured range and assumes that the growth continues in the same way.\n\n**Formula:** $k = \\dfrac{h_2 - h_1}{t_2 - t_1}$, $b = h_1 - k t_1$ and $h = kt + b$, from which\n\n$$t = \\frac{h - b}{k}$$\n\n**Conversions:** None needed: the heights are in centimetres and the times in days.\n\n**Substitution:** $k = \\dfrac{12.0\\,\\text{cm} - 5.6\\,\\text{cm}}{10.0\\,\\text{days} - 2.0\\,\\text{days}} = 0.80\\,\\tfrac{\\text{cm}}{\\text{day}}$, $$\\begin{aligned} b &= 5.6\\,\\text{cm} - 0.80\\,\\tfrac{\\text{cm}}{\\text{day}} \\cdot 2.0\\,\\text{days} \\\\ &= 4.0\\,\\text{cm} \\end{aligned}$$ and $t = \\dfrac{20\\,\\text{cm} - 4.0\\,\\text{cm}}{0.80\\,\\tfrac{\\text{cm}}{\\text{day}}} = 20\\,\\text{days}$\n\n**Answer:** $20\\,\\text{days}$, two significant figures, because the slope $0.80\\,\\tfrac{\\text{cm}}{\\text{day}}$ is known to two figures.\n\n**Reasonableness:** In 20 days the plant has grown $20\\,\\text{days} \\cdot 0.80\\,\\tfrac{\\text{cm}}{\\text{day}} = 16\\,\\text{cm}$ from the starting height of $4.0\\,\\text{cm}$, that is, $4.0\\,\\text{cm} + 16\\,\\text{cm} = 20\\,\\text{cm}$. In reality the growth may not continue in the same way, so the prediction is only an estimate.",
+      "solution": "**Given:** points on the line $(t_1;\\ h_1) = (2.0\\,\\text{days};\\ 5.6\\,\\text{cm})$ and $(t_2;\\ h_2) = (10.0\\,\\text{days};\\ 12.0\\,\\text{cm})$; height $h = 28\\,\\text{cm}$\n\n**Find:** the time $t$ at which $h = 28\\,\\text{cm}$\n\n**Principle:** The growth is steady, so the height follows the line $h = kt + b$. The slope is calculated from two points on the line that are far apart and the constant term from one point. The time is solved from the equation when the height is known. The prediction extends outside the measured range and assumes that the growth continues in the same way.\n\n**Formula:** $k = \\dfrac{h_2 - h_1}{t_2 - t_1}$, $b = h_1 - k t_1$ and $h = kt + b$, from which\n\n$$t = \\frac{h - b}{k}$$\n\n**Conversions:** None needed: the heights are in centimetres and the times in days.\n\n**Substitution:** $k = \\dfrac{12.0\\,\\text{cm} - 5.6\\,\\text{cm}}{10.0\\,\\text{days} - 2.0\\,\\text{days}} = 0.80\\,\\tfrac{\\text{cm}}{\\text{day}}$, $$\\begin{aligned} b &= 5.6\\,\\text{cm} - 0.80\\,\\tfrac{\\text{cm}}{\\text{day}} \\cdot 2.0\\,\\text{days} \\\\ &= 4.0\\,\\text{cm} \\end{aligned}$$ and $t = \\dfrac{28\\,\\text{cm} - 4.0\\,\\text{cm}}{0.80\\,\\tfrac{\\text{cm}}{\\text{day}}} = 30\\,\\text{days}$\n\n**Answer:** $30\\,\\text{days}$, two significant figures, because the slope $0.80\\,\\tfrac{\\text{cm}}{\\text{day}}$ is known to two figures.\n\n**Reasonableness:** In 30 days the plant has grown $30\\,\\text{days} \\cdot 0.80\\,\\tfrac{\\text{cm}}{\\text{day}} = 24\\,\\text{cm}$ from the starting height of $4.0\\,\\text{cm}$, that is, $4.0\\,\\text{cm} + 24\\,\\text{cm} = 28\\,\\text{cm}$. In reality the growth may not continue in the same way, so the prediction is only an estimate.",
       "optional": true
     },
     {
@@ -389,9 +389,9 @@
           "feedback": "In direct proportionality the line passes through the origin, that is, $b = 0$. A straight-line graph alone is not enough: the constant term must be zero."
         },
         {
-          "text": "Doubling $x$ does not double $y$, because $y = kx + b$ and $b$ is not zero.",
+          "text": "Doubling $x$ does not double $y$, because $b \\neq 0$.",
           "correct": true,
-          "feedback": "Correct. If $x$ doubles, $kx$ doubles but $b$ stays the same, so $y$ does not double. For example, a taxi ride with a starting charge does not cost twice as much for twice the distance."
+          "feedback": "Correct. Here $y = kx + b$. If $x$ doubles, $kx$ doubles but $b$ stays the same, so $y$ does not double. For example, a taxi ride with a starting charge does not cost twice as much for twice the distance."
         },
         {
           "text": "The slope is zero, because the line does not start from the origin.",
@@ -411,8 +411,8 @@
           "feedback": "A broken line would also follow the random error of each measurement. If the measurements were repeated, the points would be somewhere else and the line would be different, even though the phenomenon is the same. A straight line shows the general relationship in the phenomenon."
         },
         {
-          "text": "The line is drawn through the middle of the set of points so that there are roughly equal numbers of points on both sides of it.",
-          "feedback": "Correct. Because of random errors, the points deviate from the line in both directions. A good fit runs close to all the points, and it does not have to pass through any of them.",
+          "text": "The line is drawn through the middle of the points so that points remain on both sides of it.",
+          "feedback": "Correct. Because of random errors, the points deviate from the line in both directions. There are roughly equal numbers of points on both sides of the line. A good fit runs close to all the points, and it does not have to pass through any of them.",
           "correct": true
         },
         {
@@ -420,7 +420,7 @@
           "feedback": "Two points give the direction of the line poorly: each has its own measurement error, and it affects the steepness of the line. In a fit, all the points are taken into account."
         },
         {
-          "text": "The line is always drawn through the origin, because the two quantities are proportional.",
+          "text": "The line is always drawn through the origin, because the quantities are proportional.",
           "feedback": "The line does not have to pass through the origin. In direct proportionality it does, but if the points show that the line crosses the $y$-axis elsewhere, the constant term $b$ is not zero and the line is drawn according to the points."
         }
       ]
@@ -430,8 +430,8 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "3. Calculation",
-      "prompt": "The distance $s$ of a hiking trip as a function of time $t$ follows the line fitted to the measurements, which passes through the points $(1.0\\,\\text{h};\\ 7.0\\,\\text{km})$ and $(5.0\\,\\text{h};\\ 19.0\\,\\text{km})$. So the hiker had already travelled some distance when the clock was started. Assume that the hiker keeps the same pace after the last measurement too. At what number of hours is the distance $25\\,\\text{km}$? Give the answer in hours.",
-      "answer": 7.0,
+      "prompt": "The distance $s$ of a hiking trip as a function of time $t$ follows the line fitted to the measurements, which passes through the points $(1.0\\,\\text{h};\\ 7.0\\,\\text{km})$ and $(5.0\\,\\text{h};\\ 19.0\\,\\text{km})$. So the hiker had already travelled some distance when the clock was started. Assume that the hiker keeps the same pace after the last measurement too. At what number of hours is the distance $22\\,\\text{km}$? Give the answer in hours.",
+      "answer": 6.0,
       "unit": "h",
       "tolerance": 0.02,
       "hints": [
@@ -441,15 +441,15 @@
       ],
       "mistakes": [
         {
-          "value": 8.3,
-          "feedback": "You calculated $t = s : k = 25 : 3.0$ as if the line passed through the origin. The constant term $b = 4.0\\,\\text{km}$ is the distance at the moment the clock was started, so $t = (25 - 4.0) : 3.0$."
+          "value": 7.3,
+          "feedback": "You calculated $t = s : k = 22 : 3.0$ as if the line passed through the origin. The constant term $b = 4.0\\,\\text{km}$ is the distance at the moment the clock was started, so $t = (22 - 4.0) : 3.0$."
         },
         {
-          "value": 5.5,
-          "feedback": "You swapped the slope and the constant term: the line $s = 4.0\\,t + 3.0$ would give $t = (25 - 3.0) : 4.0 = 5.5\\,\\text{h}$. In the correct line the slope is $3.0\\,\\text{km/h}$ (speed) and the constant term is $4.0\\,\\text{km}$ (distance at the moment the clock was started)."
+          "value": 4.75,
+          "feedback": "You swapped the slope and the constant term: the line $s = 4.0\\,t + 3.0$ would give $t = (22 - 3.0) : 4.0 = 4.75\\,\\text{h}$. In the correct line the slope is $3.0\\,\\text{km/h}$ (speed) and the constant term is $4.0\\,\\text{km}$ (distance at the moment the clock was started)."
         }
       ],
-      "solution": "**Given:** points on the line $(t_1;\\ s_1) = (1.0\\,\\text{h};\\ 7.0\\,\\text{km})$ and $(t_2;\\ s_2) = (5.0\\,\\text{h};\\ 19.0\\,\\text{km})$; distance $s = 25\\,\\text{km}$\n\n**Find:** the time $t$ at which $s = 25\\,\\text{km}$\n\n**Principle:** The distance increases steadily, so the distance follows the line $s = kt + b$. The slope is calculated from two points on the line and the constant term from one, and the time is solved from the equation of the line.\n\n**Formula:** $k = \\dfrac{s_2 - s_1}{t_2 - t_1}$, $b = s_1 - kt_1$ and $s = kt + b$, from which\n\n$$t = \\frac{s - b}{k}$$\n\n**Conversions:** None needed: the distances are in kilometres and the times in hours.\n\n**Substitution:** $k = \\dfrac{19.0\\,\\text{km} - 7.0\\,\\text{km}}{5.0\\,\\text{h} - 1.0\\,\\text{h}} = 3.0\\,\\tfrac{\\text{km}}{\\text{h}}$, $b = 7.0\\,\\text{km} - 3.0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 1.0\\,\\text{h} = 4.0\\,\\text{km}$ and $t = \\dfrac{25\\,\\text{km} - 4.0\\,\\text{km}}{3.0\\,\\tfrac{\\text{km}}{\\text{h}}} = 7.0\\,\\text{h}$\n\n**Answer:** $7.0\\,\\text{h}$, two significant figures like the slope $3.0\\,\\tfrac{\\text{km}}{\\text{h}}$.\n\n**Reasonableness:** Check: $3.0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 7.0\\,\\text{h} + 4.0\\,\\text{km} = 25\\,\\text{km}$. The speed $3.0\\,\\text{km/h}$ is about walking pace. The time is shorter than $25\\,\\text{km} : 3.0\\,\\tfrac{\\text{km}}{\\text{h}} \\approx 8.3\\,\\text{h}$, because the starting distance of $4.0\\,\\text{km}$ has already been covered. The time $7.0\\,\\text{h}$ is outside the measurements, so the result holds only if the pace really stays the same."
+      "solution": "**Given:** points on the line $(t_1;\\ s_1) = (1.0\\,\\text{h};\\ 7.0\\,\\text{km})$ and $(t_2;\\ s_2) = (5.0\\,\\text{h};\\ 19.0\\,\\text{km})$; distance $s = 22\\,\\text{km}$\n\n**Find:** the time $t$ at which $s = 22\\,\\text{km}$\n\n**Principle:** The distance increases steadily, so the distance follows the line $s = kt + b$. The slope is calculated from two points on the line and the constant term from one, and the time is solved from the equation of the line.\n\n**Formula:** $k = \\dfrac{s_2 - s_1}{t_2 - t_1}$, $b = s_1 - kt_1$ and $s = kt + b$, from which\n\n$$t = \\frac{s - b}{k}$$\n\n**Conversions:** None needed: the distances are in kilometres and the times in hours.\n\n**Substitution:** $k = \\dfrac{19.0\\,\\text{km} - 7.0\\,\\text{km}}{5.0\\,\\text{h} - 1.0\\,\\text{h}} = 3.0\\,\\tfrac{\\text{km}}{\\text{h}}$, $b = 7.0\\,\\text{km} - 3.0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 1.0\\,\\text{h} = 4.0\\,\\text{km}$ and $t = \\dfrac{22\\,\\text{km} - 4.0\\,\\text{km}}{3.0\\,\\tfrac{\\text{km}}{\\text{h}}} = 6.0\\,\\text{h}$\n\n**Answer:** $6.0\\,\\text{h}$, two significant figures like the slope $3.0\\,\\tfrac{\\text{km}}{\\text{h}}$.\n\n**Reasonableness:** Check: $3.0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 6.0\\,\\text{h} + 4.0\\,\\text{km} = 22\\,\\text{km}$. The speed $3.0\\,\\text{km/h}$ is about walking pace. The time is shorter than $22\\,\\text{km} : 3.0\\,\\tfrac{\\text{km}}{\\text{h}} \\approx 7.3\\,\\text{h}$, because the starting distance of $4.0\\,\\text{km}$ has already been covered. The time $6.0\\,\\text{h}$ is outside the measurements, so the result holds only if the pace really stays the same."
     },
     {
       "id": "tarkistus-3",

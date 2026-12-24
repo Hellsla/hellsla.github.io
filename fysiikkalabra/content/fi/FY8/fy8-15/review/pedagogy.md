@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 55fbb6fec30f1ab6
+CONTENT-HASH: 51d12e41de1df952
 
 ## Blocking
 
 ## Polish
-- Vastaus antaa ymmärtää, että kokonaisluku-varaus riittää vapaaksi esiintymiseen. Varsinainen syy on, ettei kvarkkeja havaita yksin (rajoittuminen); lisää yksi virke tästä.
-- "Ei synny vapaana hiukkasena" kannattaisi sanoa "ei esiinny vapaana".
-
-## Vanhan sisällön löydökset
-Ei.
 
 ## Checked
-batch delta review: pysahdy-laatikko; uusi kysymys ("mitkä voivat esiintyä vapaina") on harhaanjohtavan ilmaisinkehyksen poistettu ja vastaus laskee varaukset oikein ja yhdistää hadronit (mesoni, baryoni) vapaisiin hiukkasiin.
+- Judged as the change since the last figure review (git diff): one line in figures.py (the person in the hero is now to scale); lesson, inquiry and exit ticket not in the diff.
+- Hero rendered: the small figure beside the detector reads as a person and gives a truthful sense of size.
+- The theory figures viewed at 390 px: legible, colour with labels.

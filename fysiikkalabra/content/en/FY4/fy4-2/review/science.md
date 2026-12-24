@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: a52fb290348bd74c
+CONTENT-HASH: 51fb8c2274bc82ba
 
 ## Blocking
 
 ## Polish
+- lesson.md:152 — (carried over) the theory fits x = At² + Bt + C, the data task uses s — say once that s is here the position measured downwards.
+- assets/sims/fy4/fy4-2/sim.js, `road()`/`tipLabel()` — on the wide canvas, when the velocity arrow is stopped at the left edge (v₀ = 0, a = −2, t = 6 s), its label jumps to the tail, because the margin fh·1.1 + 10 is a fraction too small — add 1–2 px.
 
 ## Checked
-- Read the whole packet: course goals, central contents and FY4 scope notes, slot, glossary terms, lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, full sim.js, screenshot list and the physics guardrails.
-- `git diff origin/main...HEAD -- assets/sims/fy4/fy4-2/sim.js`: every removed line is drawing (sky, hills, road, cart, arrow, graph glow, present-point marker); `xAt`, `vAt`, `scale`, `vmax`, the sliders' ranges and steps, `restart`/`toTime`, the adapter and `window.simState` keys (v0, a, t, x, v, tmax, running, speed) are unchanged.
-- New drawing is faithful to the model: the arrow tip now marks the length exactly (old head overshot by 3 px), v-arrow scaled to the run's max |v|, a-arrow fixed scale as `howto` says; wheels roll without slipping (rotation = x·px/m ÷ radius, clockwise for +x); speed streaks trail opposite to v, length ∝ |v|; ghost carts and graph dots at whole seconds; tangent ±1.2 s with slope v; shaded signed area split exactly at v = 0.
-- Decimal sign: `tx` takes `format.decimal` from `fl-strings`, falls back to the Finnish `{,}`; en screenshots (1280 px, exp-2 at 390 px) show `2.0 m/s²`, `0.0 s`, `6.0 m/s` with points.
-- Recomputed in one script (scratchpad recompute.py) against lesson-answers.py: hook 1.23 m / 4.91 m, retrieval 2.4 m/s, exp-1 5.0 m (1:3:5), exp-2 v = 2, 0, −2 m/s, x(3 s) = 9.0 m, x(6 s) = 0, exp-3 tangent ends (1.8 s; 1.8 m)–(4.2 s; 16.2 m) match the sim's ±1.2 s tangent, slope 6.0 m/s; quadratic fit A = 4.884, B = 0.126, C = 0.0013, a = 9.77 m/s², single-point 10.4; worked example t = 9.44 s, v = 8.72 m/s, rejected root −25.4 s; error spotting 24 m; transfer 1.875 m/s²; check 2 32 m; check 3 4.9 m / 14.7 m. All agree.
-- Experiments: initial states and locks isolate t; simState gives x and v at the recorded times.
-- Predictions, experiment choices, checks and exit ticket: exactly one correct option each, distractor feedback physically right (sign of a vs. speed change, a ≠ 0 at turning point).
-- Sim boxes (`model`, `calc`, `howto`) still describe the drawn behaviour (adaptive scales, darker negative area, arrow scales); limits (no friction, constant a, point cart) stated.
-- Hash a52fb290348bd74c at start and end.
+- The earlier blocking item is closed. Measured from canvas pixels: 8 edge settings at each of 360, 390, 768 and 1280 px on the English page (the full 845-setting sweep was run on the Finnish page; sim.js is the same file); no velocity or acceleration arrow leaves the canvas, and lengths follow v and a within the pale edge of the head.
+- `howto` ("the longest arrow is always visible") is now true; near an edge the arrow slides, its length unchanged.
+- Simulation x and v equal v₀t + ½at² and v₀ + at at every setting tested; tangent, signed area and scales read in the code.
+- lesson.md, inquiry.json, exit ticket read in full in this language; lesson-answers.py and sim.js are identical to the Finnish packet.
+- Recomputed: worked example 9.44 s, 8.72 m/s, −25.4 s; take-off 1.875 m/s²; scooter 32 m; stone 4.9 m and 14.7 m.
+- Own least-squares fit: A = 4.884 m/s², B = 0.126 m/s, C = 0.001 m, so a = 9.77 m/s².
+- Experiments lock v₀ and a and vary t; the tangent ends of experiment 3 are (1.8; 1.8) and (4.2; 16.2).
+- One right option in each choice; every distractor is wrong for the reason given.
+- Figures: labels and descriptions read in the source; pictures seen only as the Finnish captures (opening picture, strobe, fall-points, check-tv).
+- Hash the same at the start and the end.

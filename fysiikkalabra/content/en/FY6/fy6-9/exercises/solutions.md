@@ -189,7 +189,7 @@ b) The loss is the difference between the energy given by the charger and the en
 **Formula:** $$\begin{aligned} W_\text{loss} &= W_\text{ch} - W_\text{batt} \\ W_\text{ch} &= U_\text{ch} I t \\ W_\text{batt} &= E I t \\ W_\text{loss} &= (U_\text{ch} - E)\,I t \end{aligned}$$
 **Conversions:** Not needed: hours and amperes multiplied by volts give watt-hours directly.
 **Substitution:** $$\begin{aligned} W_\text{loss} &= (4.2\,\text{V} - 3.7\,\text{V}) \cdot 2.0\,\text{A} \\ &\cdot 1.5\,\text{h} \\ &= 0.5\,\text{V} \cdot 3.0\,\text{Ah} \\ &= 1.5\,\text{Wh} \end{aligned}$$
-**Answer:** $1.5\,\text{Wh}$, two significant figures like the current $2.0\,\text{A}$ and the time $1.5\,\text{h}$; the result is to a tenth of a watt-hour like the difference of the energies $12.6\,\text{Wh} - 11.1\,\text{Wh}$. Answer to a): what is wrong in the student's reasoning is that all the energy given by the charger is stored in the battery, since part of it becomes internal energy of the resistances.
+**Answer:** $1.5\,\text{Wh}$, two significant figures like the current $2.0\,\text{A}$ and the time $1.5\,\text{h}$; the result is to a tenth of a watt-hour like the difference of the energies $12.6\,\text{Wh} - 11.1\,\text{Wh}$. Answer to a): what is wrong in the student's reasoning is the claim that all the energy given by the charger is stored in the battery, since part of it becomes internal energy of the resistances.
 **Reasonableness:** The energy stored in the battery is $3.7\,\text{V} \cdot 2.0\,\text{A} \cdot 1.5\,\text{h} = 11.1\,\text{Wh}$, and the sum $11.1\,\text{Wh} + 1.5\,\text{Wh}$ is the $12.6\,\text{Wh}$ given by the charger.
 
 The resistances are together $0.5\,\text{V} : 2.0\,\text{A} = 0.25\,\Omega$, and the energy that becomes internal energy in them is $$\begin{aligned} &0.25\,\Omega \cdot (2.0\,\text{A})^2 \cdot 1.5\,\text{h} \\ &= 1.5\,\text{Wh} \end{aligned}$$, the same result.
@@ -223,7 +223,7 @@ By the assumption of the task, the energy stored in the battery is the nominal v
 ## fy6-9-L2-09
 **Given:** nominal voltage $U = 36\,\text{V}$, capacity $Q = 14\,\text{Ah}$, charging power $P = 120\,\text{W}$; two charging instructions that the student has chosen from the source material they have read ([Tukes – Litiumioniakkujen turvallinen käyttäminen](https://tukes.fi/litiumioniakkujen-turvallinen-kayttaminen), in Finnish)
 **Find:** a) the energy of the battery $W$ in watt-hours and in joules; b) the shortest charging time $t$ in hours; c) why the real charging time is longer; d) the physical reason for two charging instructions
-**Principle:** The energy of the battery is the nominal voltage times the capacity, because the work done by the electric field is $W = UQ$ when the charge $Q$ moves across the voltage $U$.
+**Principle:** The energy of the battery is the nominal voltage times the capacity, because voltage tells the energy per unit charge: $W = UQ$.
 
 Power is energy per time, so at constant power $W = Pt$ (chapter *Electric power and the heating of a resistor*). When there are no losses, all the energy the charger gives is stored in the battery.
 
@@ -259,7 +259,7 @@ If a cell is damaged and a short circuit forms inside it, the current passes thr
 
 The battery heats up strongly and may catch fire. A person who is present notices the heating in time and can unplug the charger, if that can be done safely.
 
-A non-combustible surface does not catch fire from a battery that heats up. As a third example, a cold battery is typically not charged; this solution does not claim a reason for it as the source's reason, and it lies outside the physics of this chapter.
+A non-combustible surface does not catch fire from a battery that heats up. As a third example, a cold battery is typically not charged; no reason for it is given here, because it lies outside the physics of this chapter.
 **Answer:** $4.2\,\text{h}$ is the shortest charging time. The energy of the battery is $504\,\text{Wh} \approx 0.50\,\text{kWh}$, that is, $1.8\,\text{MJ}$. The results have two significant figures like the voltage $36\,\text{V}$ and the capacity $14\,\text{Ah}$.
 **Reasonableness:** The same time follows by another route: the charging current would be $I = 120\,\text{W} : 36\,\text{V} \approx 3.33\,\text{A}$, and $t = 14\,\text{Ah} : 3.33\,\text{A} \approx 4.2\,\text{h}$.
 

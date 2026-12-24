@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 62568892e1fd3b17
+CONTENT-HASH: b7876d884f3e7a1f
 
 ## Blocking
-- (none)
+(none)
 
 ## Polish
-- (none)
+(none)
 
 ## Checked
-- Delta: the one changed word ("Muuta lopuksi joulet kilojouleiksi").
-- Own render of the changed sentence at 360 px (preview/ build, state opened): third hint of the Sovella task "siirto"; correct Finnish plural, renders cleanly, no horizontal overflow.
-- Capture opened: review/shots/fy4-16-stage-sovella-390-2.png (stage layout; the hint itself is not in this part).
+- Changed spot at 390 px: exit-ticket answer 'Työ on W = Fs, missä F on …' (renders, clear).
+- Own captures from the current preview/ build; 1280 px not captured.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

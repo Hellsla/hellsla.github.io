@@ -162,11 +162,13 @@ def _mv_muuntaja(f):
 
 
 def _mv_generaattori(f):
+    """The coil turns about the dashed axis in its own plane, across the field, so the flux through it changes."""
     _mv_risti(f, [(6, 7), (24, 7), (6, 58), (24, 58), (42, 58), (60, 58), (60, 7)])
-    f.rect(8, 17, 36, 32, L, G, 2.5, 2)
-    it(f, 26, 33, r"A", "middle", 12, 10)
-    iline(f, "M50,24 a10,10 0 1 1 0,18", O, 2); iline(f, "M55,38 L49.5,42.5 L55,46", O, 2)
-    it(f, 56, 17, r"\omega", "middle", 12, 11); it(f, 42, 8, r"\overline{B}", "middle", 12, 14)
+    f.rect(8, 16, 34, 34, L, G, 2.5, 2)
+    iline(f, "M1,33 H63", Q, 1.2, "3 2.5")
+    it(f, 25, 24, r"A", "middle", 12, 10)
+    iline(f, "M56.8,41.7 A5.5,10 0 1 1 59.4,31.3", O, 2); iline(f, "M62.7,28.0 L59.4,31.3 L57.0,27.3", O, 2)
+    it(f, 57, 17, r"\omega", "middle", 12, 11); it(f, 42, 8, r"\overline{B}", "middle", 12, 14)
 
 
 def _mv_rajapinta(f, y=32):
@@ -226,7 +228,7 @@ ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Tee ens
                'Hiukkanen kiertää ympyrää: magneettinen voima on keskeisvoima, ja säde on massa kertaa nopeus jaettuna varauksen ja magneettivuon tiheyden tulolla. Kuvassa hiukkanen kiertää kentässä ympyrärataa, nopeus v on tangentin suuntainen ja voima F M osoittaa keskipisteeseen. '
                'Magneettivuo muuttuu: käämiin indusoituva jännite on miinus kierrosluku kertaa vuon muutos jaettuna ajalla. Kuvassa magneetti liikkuu nopeudella v kohti käämiä ja käämin läpi menevä vuo Φ muuttuu, jolloin indusoituu jännite e. '
                'Muuntaja: kierroslukujen suhde on jännitteiden suhde. Kuvassa on rautasydän ja sen ympärillä kaksi käämiä, kierrosluvut N yksi ja N kaksi ja jännitteet U yksi ja U kaksi. '
-               'Generaattori pyörii: indusoituvan jännitteen huippuarvo on kierrosluku kertaa pinta-ala kertaa magneettivuon tiheys kertaa kaksi pii kertaa taajuus. Kuvassa suorakulmainen kela, pinta-ala A, pyörii kulmanopeudella omega magneettikentässä B. '
+               'Generaattori pyörii: indusoituvan jännitteen huippuarvo on kierrosluku kertaa pinta-ala kertaa magneettivuon tiheys kertaa kaksi pii kertaa taajuus. Kuvassa suorakulmainen kela, pinta-ala A, pyörii magneettikentässä B kulmanopeudella omega kelan tasossa olevan, kenttää B vastaan kohtisuoran akselin ympäri. '
                'Valo kulkee aineesta toiseen: taittumisessa käytetään Snellin lakia. Kuvassa valo tulee aineesta n yksi aineeseen n kaksi tulokulmalla alfa ja taittuu kulmaan beeta pinnan normaaliin nähden. '
                'Valo ei pääse ulos aineesta: kokonaisheijastuksen rajakulman sini on taitekertoimien suhde. Kuvassa valo osuu aineesta n yksi rajapintaan rajakulmalla alfa r ja heijastuu takaisin. '
                'Valo osuu hilaan: hilayhtälö on rakovälin ja kulman sinin tulo yhtä suuri kuin kertaluku kertaa aallonpituus. Kuvassa valo osuu hilaan, jonka rakoväli on d, ja taipuu suuntaan, jonka kulma on alfa.')
@@ -369,7 +371,7 @@ def rajakulma():
     L2 = (584 - h2) / math.sin(math.radians(d2))
     _ray(f, [(h2, ys), (h2 + L2 * math.sin(math.radians(d2)), ys + L2 * math.cos(math.radians(d2)))], arrow_at=0)
     _arc(f, h2, ys, 34, 90 + d2, 90)
-    f.tex(h2, 34, r"\alpha_1 > \alpha_\text{r}", "middle")
+    f.tex(h2 - 58, ys + 70, r"\alpha_1 > \alpha_\text{r}", "middle")   # beside its arc, in the denser medium
     # the lamp
     f.rect(lx - 16, ly - 12, 32, 18, IRON, INK, 2, 3)
     f.circle(lx, ly - 14, 11, HEAT_LIGHT, INK, 2)

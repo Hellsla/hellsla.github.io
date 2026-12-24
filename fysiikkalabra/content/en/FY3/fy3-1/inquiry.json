@@ -8,7 +8,7 @@
   ],
   "prior": [
     "Direct proportionality and a straight line through the origin, for example $s = vt$ (FY1)",
-    "Everyday experience: a heavy and a light object, a stretching spring or rubber band (everyday knowledge, not a previous lesson)"
+    "Everyday experience: a heavy and a light object, a stretching spring or rubber band"
   ],
   "activities": [
     {
@@ -113,7 +113,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Choose a celestial body and adjust the mass.",
-      "howto": "Follow the extension of the spring, the red weight arrow and the bar chart, in which the same mass has been weighed on all four celestial bodies.",
+      "howto": "Follow the extension of the spring and the bar chart, in which the same mass has been weighed on all four celestial bodies. The red arrow shows the direction of the weight; for weights below $20\\,\\text{N}$ its length is not to scale.",
       "model": "The readings are values of the model, which the simulation calculates from the formula: it assumes that the acceleration of free fall is constant at the surface of the celestial body."
     },
     {
@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: only the mass changes",
-      "intro": "Test prediction 1. The celestial body is locked to the Earth, and only the mass changes. Record the weight for at least two masses, for example $10\\,\\text{kg}$, $20\\,\\text{kg}$ and $30\\,\\text{kg}$. Also watch how the extension of the spring changes.",
+      "intro": "Test prediction 1. The celestial body is locked to the Earth, and only the mass changes. Record the weight for at least two masses, for example $10\\,\\text{kg}$, $20\\,\\text{kg}$ and $30\\,\\text{kg}$. Also watch how the extension of the spring changes. The height of the bars does not change, because the scale of the chart changes with the mass: read the weight above the bar.",
       "initial": {
         "body": "Maa",
         "m": 10
@@ -154,6 +154,7 @@
       "id": "exp-2",
       "stage": "tutki",
       "type": "experiment",
+      "core": true,
       "title": "Experiment 2: only the place changes",
       "intro": "Test prediction 2. Now the mass is locked at $10\\,\\text{kg}$, and only the celestial body changes. Record the mass, the acceleration of free fall and the weight in at least two places, for example on the Earth and on Jupiter, and also try the Moon.",
       "initial": {
@@ -202,7 +203,7 @@
         "exp-2"
       ],
       "prompt": "Calculate the ratio $G/m$ for each row of your tables. What do you notice? Write briefly how weight depended on mass, what changed when the place changed and so what a force meter measures.",
-      "model": "On Earth the ratio $G/m$ was the same for every mass, $9.81\\,\\text{m/s}^2$: weight is directly proportional to mass, and the constant is the acceleration of free fall $g$. When the place changed, the mass stayed $10\\,\\text{kg}$, but $G/m$ changed (for example $1.62\\,\\text{m/s}^2$ on the Moon and $24.8\\,\\text{m/s}^2$ on Jupiter), so the weight changed. A force meter measures force, that is, the interaction between the object and the celestial body, not the amount of matter. The simulation calculates the weight from the formula $G = mg$, so it illustrates the model; experimentally you can check the same with a spring calibrated with weights.",
+      "model": "On Earth the ratio $G/m$ was the same for every mass, $9.81\\,\\text{m/s}^2$: weight is directly proportional to mass, and the constant is the acceleration of free fall $g$. When the place changed, the mass stayed $10\\,\\text{kg}$, but $G/m$ changed (for example $1.62\\,\\text{m/s}^2$ on the Moon and $24.8\\,\\text{m/s}^2$ on Jupiter), so the weight changed. A force meter measures force, that is, the interaction between the object and the celestial body, not the mass. The simulation calculates the weight from the formula $G = mg$, so it illustrates the model; experimentally you can check the same with a spring calibrated with weights.",
       "criteria": [
         "I calculated the ratio $G/m$ and noticed that it stays the same in the same place.",
         "I distinguished mass (does not change) from weight (changes with the place).",
@@ -278,9 +279,9 @@
       "prompt": "A student calculates the weight of a $500\\,\\text{g}$ bag of flour on Earth like this: $$\\begin{aligned} G &= mg \\\\ &= 500 \\cdot 9.81\\,\\text{m/s}^2 \\\\ &= 4905\\,\\text{N} \\end{aligned}$$. Where is the error?",
       "choices": [
         {
-          "text": "The mass must be converted to kilograms: $$\\begin{aligned} G &= 0.500\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\\\ &\\approx 4.91\\,\\text{N} \\end{aligned}$$.",
+          "text": "The mass must be converted to kilograms.",
           "correct": true,
-          "feedback": "Correct. The weight comes out in newtons only when the mass is in kilograms, because $1\\,\\text{N} = 1\\,\\text{kg}\\cdot\\text{m/s}^2$. The reasonableness check says the same: the weight of a half-kilo bag is about $5\\,\\text{N}$, not almost $5000\\,\\text{N}$."
+          "feedback": "Correct. The weight comes out in newtons only when the mass is in kilograms, because $1\\,\\text{N} = 1\\,\\text{kg}\\cdot\\text{m/s}^2$. The reasonableness check says the same: the weight of a half-kilo bag is about $5\\,\\text{N}$, not almost $5000\\,\\text{N}$. Here $$\\begin{aligned} G &= 0.500\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\\\ &\\approx 4.91\\,\\text{N} \\end{aligned}$$."
         },
         {
           "text": "The weight should be given in kilograms, so the answer is $500\\,\\text{g}$.",
@@ -289,10 +290,6 @@
         {
           "text": "The acceleration of free fall should be $1.62\\,\\text{m/s}^2$.",
           "feedback": "The value $1.62\\,\\text{m/s}^2$ applies to the Moon. The bag of flour is weighed on Earth, so $g = 9.81\\,\\text{m/s}^2$ is correct. The error is in the unit of mass."
-        },
-        {
-          "text": "There is no error in the calculation.",
-          "feedback": "Check the order of magnitude: the weight of one kilogram on Earth is about $10\\,\\text{N}$, so $500\\,\\text{g}$ cannot weigh almost $5000\\,\\text{N}$. The mass was substituted in grams, although the formula needs kilograms."
         }
       ],
       "optional": true
@@ -410,7 +407,7 @@
           "feedback": "You divided the weight by the Earth's value $9.81\\,\\text{m/s}^2$, which gives the mass whose weight on Earth would be $440\\,\\text{N}$. The question asks for the $g$ of this celestial body: $g = G/m$."
         }
       ],
-      "solution": "**Given:** the $(m, G)$ graph is a straight line through the origin that passes through the point $(50\\,\\text{kg}, 440\\,\\text{N})$\n\n**Find:** the acceleration of free fall $g$ in $\\text{m/s}^2$\n\n**Principle:** Weight is directly proportional to mass, $G = m g$, so the graph is a straight line through the origin. The slope of the line $\\dfrac{G}{m}$ is the same at every point, and it is exactly the acceleration of free fall $g$.\n\n**Reading the graph:** Read one point from the line, $m = 50\\,\\text{kg}$ and $G = 440\\,\\text{N}$. Because the line passes through the origin, the slope is the weight at the point divided by its mass. No other points are needed, because the ratio is the same everywhere.\n\n**Formula:** $G = m g$, so\n\n$$g = \\frac{G}{m}$$\n\n**Conversions:** No conversions are needed: the weight is in newtons and the mass in kilograms, and $1\\,\\text{N} = 1\\,\\text{kg} \\cdot \\text{m/s}^2$, so $\\dfrac{\\text{N}}{\\text{kg}}$ is $\\text{m/s}^2$.\n\n**Substitution:** $g = \\dfrac{440\\,\\text{N}}{50\\,\\text{kg}} = 8.8\\,\\text{m/s}^2$\n\n**Answer:** $8.8\\,\\text{m/s}^2$, two significant figures like the mass $50\\,\\text{kg}$ and the weight $440\\,\\text{N}$.\n\n**Reasonableness:** The value is close to the Earth's value $9.81\\,\\text{m/s}^2$ but slightly smaller, so it is none of the celestial bodies in the table. Check by calculating back: $50\\,\\text{kg} \\cdot 8.8\\,\\text{m/s}^2 = 440\\,\\text{N}$, so the point is on the line."
+      "solution": "**Given:** the $(m, G)$ graph is a straight line through the origin that passes through the point $(50\\,\\text{kg}, 440\\,\\text{N})$\n\n**Find:** the acceleration of free fall $g$ in $\\text{m/s}^2$\n\n**Principle:** Weight is directly proportional to mass, $G = m g$, so the graph is a straight line through the origin. The slope of the line $\\dfrac{G}{m}$ is the same at every point, and it is exactly the acceleration of free fall $g$.\n\n**Reading the graph:** Read one point from the line, $m = 50\\,\\text{kg}$ and $G = 440\\,\\text{N}$. Because the line passes through the origin, the slope is the weight at the point divided by its mass. No other points are needed, because the ratio is the same everywhere.\n\n**Formula:** $G = m g$, so\n\n$$g = \\frac{G}{m}$$\n\n**Conversions:** No conversions are needed: the weight is in newtons and the mass in kilograms, and $1\\,\\text{N} = 1\\,\\text{kg} \\cdot \\text{m/s}^2$, so $\\dfrac{\\text{N}}{\\text{kg}}$ is $\\text{m/s}^2$.\n\n**Substitution:** $g = \\dfrac{440\\,\\text{N}}{50\\,\\text{kg}} = 8.8\\,\\text{m/s}^2$\n\n**Answer:** $8.8\\,\\text{m/s}^2$, two significant figures, because the mass $50\\,\\text{kg}$ has two.\n\n**Reasonableness:** The value is close to the Earth's value $9.81\\,\\text{m/s}^2$ but slightly smaller, so it is none of the celestial bodies in the table. Check by calculating back: $50\\,\\text{kg} \\cdot 8.8\\,\\text{m/s}^2 = 440\\,\\text{N}$, so the point is on the line."
     },
     {
       "id": "check-3",

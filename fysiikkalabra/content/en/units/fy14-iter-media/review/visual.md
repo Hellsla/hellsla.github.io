@@ -1,6 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: d5e62f5155f5e995
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 814b2fedf0a01acb
 
-1. Blocking: none
-2. Checked: built page HTML placement of every box (each follows a complete paragraph or list, none between a sentence and its formula/figure, no raw markup), captures of the stage tiles; fusion-reactions selita-390-2 opened for layout around the box
+## Blocking
+- none
+
+## Polish
+- none
+
+## Checked
+- Delta review of commit 7cf42db1bc, not a full review. Built English preview served locally.
+- Comparison table with "7 of 9 vessel modules in the pit (November 2026)" at 360 and 1280 px: agrees with the column header, readable, fits.
+- Quiz statement "In July 2026 a sixth vessel module was installed" read in source: still true.
+- New source link present; no KaTeX or page errors, no horizontal overflow.
+- Previous report had no open Polish items.
+
+## Scores (delta; unchanged content not re-judged)
+illustrations not re-judged · typography 5 · English 4 · accessibility 4

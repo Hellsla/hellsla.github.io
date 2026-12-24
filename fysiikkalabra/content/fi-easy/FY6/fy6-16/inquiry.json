@@ -4,12 +4,12 @@
   "learn": [
     "laskemaan latausajan, verkosta otetun energian ja hinnan akun energian, latausvirran ja hyötysuhteen avulla.",
     "vertailemaan yksivaiheista ja kolmivaiheista latausta sekä selittämään, milloin pääsulakkeiden virta ylittyy, kun laitteita on yhtä aikaa päällä.",
-    "selittämään Joulen lain avulla, miksi latausasemalla on oma ryhmä ja vikavirtasuoja ja miksi jatkojohto ja liitos kuumenevat."
+    "selittämään Joulen lain avulla, miksi latausasemalla on oma ryhmä ja vikavirtasuoja ja miksi jatkojohto ja löystynyt liitos kuumenevat."
   ],
   "prior": [
     "Akun energia on nimellisjännite kertaa kapasiteetti, $W = UQ$. Latauksen hyötysuhde on alle $100\\,\\%$ (luku *Akut ja latauspiiri*)",
     "Laitteen virta lasketaan kaavalla $I = P : U$. Energia on teho kertaa aika, ja sen yksikkö on kilowattitunti (luku *Sähköenergia kotona*)",
-    "Sulake suojaa johtoa ylikuumenemiselta. Vikavirtasuoja suojaa ihmistä siltä, että virta vuotaa hänen kauttaan maahan (luku *Sähköturvallisuus kotona ja työssä*)"
+    "Sulake suojaa johtoa ylikuumenemiselta. Vikavirtasuoja suojaa ihmistä: se katkaisee virran, jos virtaa vuotaa esimerkiksi ihmisen kautta maahan (luku *Sähköturvallisuus kotona ja työssä*)"
   ],
   "activities": [
     {
@@ -174,7 +174,7 @@
       "type": "explain",
       "title": "Johtopäätös: mitä kotilataus vaatii?",
       "prompt": "Kirjoita laskujesi perusteella: millä tavalla auto kannattaa ladata kotona, jotta lataus mahtuu yöhön? Mitä pääsulakkeille tapahtuu, jos auto latautuu täydellä teholla saunan lämmetessä? Miten ongelma ratkaistaan?",
-      "model": "Pistorasiasta virralla $8\\,\\text{A}$ teho on vain noin $1{,}8\\,\\text{kW}$. Lataus $40\\,\\text{kWh}$ vie häviöineen noin $26\\,\\text{h}$, joten se ei mahdu yöhön. Yksivaiheinen $16\\,\\text{A}$:n asema lataa noin $3{,}7\\,\\text{kW}$:n teholla noin $12\\,\\text{h}$. Kolmivaiheinen asema lataa kolminkertaisella teholla noin $4\\,\\text{h}$. Kun kiuas ($13{,}0\\,\\text{A}$ vaihetta kohti) ja asema ($16\\,\\text{A}$ vaihetta kohti) ovat päällä yhtä aikaa, jokaisessa vaiheessa kulkee $29{,}0\\,\\text{A}$. Keittimen vaiheessa kulkee $37{,}7\\,\\text{A}$. Molemmat ovat yli pääsulakkeen $25\\,\\text{A}$:n. Jos tilanne jatkuu pitkään, pääsulake voi palaa. Kuormanhallinta pienentää latausvirran noin $12\\,\\text{A}$:iin saunan ajaksi tai keskeyttää latauksen hetkeksi. Luvut ovat keksityn esimerkkiaineiston laskettuja arvoja.",
+      "model": "Pistorasiasta virralla $8\\,\\text{A}$ teho on vain noin $1{,}8\\,\\text{kW}$. Lataus $40\\,\\text{kWh}$ vie häviöineen noin $26\\,\\text{h}$, joten se ei mahdu yöhön. Yksivaiheinen $16\\,\\text{A}$:n asema lataa noin $3{,}7\\,\\text{kW}$:n teholla noin $12\\,\\text{h}$. Kolmivaiheinen asema lataa kolminkertaisella teholla noin $4\\,\\text{h}$. Kun kiuas ($13{,}0\\,\\text{A}$ vaihetta kohti) ja asema ($16\\,\\text{A}$ vaihetta kohti) ovat päällä yhtä aikaa, jokaisessa vaiheessa kulkee $29{,}0\\,\\text{A}$. Keittimen vaiheessa kulkee $37{,}7\\,\\text{A}$. Molemmat ovat yli pääsulakkeen $25\\,\\text{A}$:n. Jos tilanne jatkuu pitkään, pääsulake voi palaa. Kuormanhallinta pienentää latausvirran noin $12\\,\\text{A}$:iin saunan ajaksi. Jos vedenkeitin on samaan aikaan päällä, lataus keskeytyy hetkeksi. Luvut ovat keksityn esimerkkiaineiston laskettuja arvoja.",
       "criteria": [
         "Vastaus vertaa latausaikoja ja kertoo niiden avulla, miksi pistorasialataus ei mahdu yöhön.",
         "Vastaus selittää, että kolmivaiheinen asema lataa kolminkertaisella teholla, koska jokainen vaihe siirtää tehon $UI$.",

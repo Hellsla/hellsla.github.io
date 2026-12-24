@@ -58,7 +58,9 @@ Faradayn havainnot tiivistyvät **induktiolakiin**. Käämiin syntyvä induktioj
 ```kaavat
 käämiin indusoituva jännite :: e_\text{ka} = -N\frac{\Delta\Phi}{\Delta t}
 ```
-Kaavassa $e_\text{ka}$ on keskimääräinen induktiojännite (V) ja $N$ on käämin kierrosten lukumäärä. Suure $\Delta\Phi$ on yhden kierroksen läpi kulkevan magneettivuon muutos (Wb). Suure $\Delta t$ on aika (s), jonka kuluessa muutos tapahtuu. Kierrokset ovat sarjassa, joten jokainen kierros lisää jännitteeseen yhtä paljon. Yksiköt sopivat yhteen: $1\,\tfrac{\text{Wb}}{\text{s}} = 1\,\text{V}$. Miinusmerkki kertoo induktiojännitteen suunnan. Jännite vastustaa muutosta, joka sen synnyttää. Suuntaa käsitellään luvussa *Lenzin laki ja pyörrevirrat*. Jännitteen suuruus lasketaan yhtälöstä $|e_\text{ka}| = N \cdot |\Delta\Phi| : \Delta t$. Suuruus on aina positiivinen tai nolla. Jos vuo pysyy vakiona, suuruus on nolla. Suuruus on positiivinen myös silloin, kun vuo pienenee.
+Kaavassa $e_\text{ka}$ on keskimääräinen induktiojännite (V) ja $N$ on käämin kierrosten lukumäärä. Suure $\Delta\Phi$ on yhden kierroksen läpi kulkevan magneettivuon muutos (Wb). Suure $\Delta t$ on aika (s), jonka kuluessa muutos tapahtuu.
+
+Kierrokset ovat sarjassa, joten jokainen kierros lisää jännitteeseen yhtä paljon. Yksiköt sopivat yhteen: $1\,\tfrac{\text{Wb}}{\text{s}} = 1\,\text{V}$. Miinusmerkki kertoo induktiojännitteen suunnan. Jännite vastustaa muutosta, joka sen synnyttää. Suuntaa käsitellään luvussa *Lenzin laki ja pyörrevirrat*. Jännitteen suuruus lasketaan yhtälöstä $|e_\text{ka}| = N \cdot |\Delta\Phi| : \Delta t$. Suuruus on aina positiivinen tai nolla. Jos vuo pysyy vakiona, suuruus on nolla. Suuruus on positiivinen myös silloin, kun vuo pienenee.
 
 Jos vuo muuttuu tasaisella nopeudella, induktiojännite on koko aikavälin vakio. Se on yhtä suuri kuin keskiarvonsa, ja silloin merkitään lyhyesti $e$. Jos vuo muuttuu epätasaisesti, jännitteen hetkellinen arvo riippuu siitä, kuinka nopeasti vuo muuttuu juuri sillä hetkellä: $e(t) = -N\,\tfrac{\mathrm{d}\Phi}{\mathrm{d}t}$.
 

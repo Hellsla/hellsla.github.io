@@ -141,8 +141,8 @@
       "id": "fy2-8-L2-02",
       "level": 2,
       "core": true,
-      "text": "An example household uses $3600\\,\\text{kWh}$ of electricity a year. The electricity was first produced with coal ($820\\,\\text{g/kWh}$), but the household switches to buying wind electricity ($12\\,\\text{g/kWh}$). By how many tonnes of carbon dioxide equivalent do the yearly emissions decrease? Give the answer in tonnes.",
-      "answer": 2.9,
+      "text": "An example household uses $3600\\,\\text{kWh}$ of electricity a year. The electricity was first produced with coal ($820\\,\\text{g/kWh}$), but the household switches to buying electricity produced with rooftop solar panels ($41\\,\\text{g/kWh}$). By how many tonnes of carbon dioxide equivalent do the yearly emissions decrease? Give the answer in tonnes.",
+      "answer": 2.8044,
       "unit": "t",
       "tolerance": 0.02
     },
@@ -544,7 +544,7 @@
     {
       "id": "fy2-8-L3-03",
       "level": 3,
-      "text": "Example situation: a city bus uses $30$ litres of diesel per $100\\,\\text{km}$ and has $25$ passengers. The energy content of diesel is $36\\,\\text{MJ/}\\textsf{l}$ and the emission factor of burning is $74\\,\\text{g/MJ}$. A petrol car driven by one person uses $6.0$ litres per $100\\,\\text{km}$ ($32\\,\\text{MJ/}\\textsf{l}$ and $69\\,\\text{g/MJ}$). How many times as large is the emission from burning of the car per passenger compared with that of the bus?",
+      "text": "Example situation: a city bus uses $30$ litres of diesel per $100\\,\\text{km}$ and has $25$ passengers. The energy content of diesel is $36\\,\\text{MJ/}\\textsf{l}$ and the emission factor of burning is $74\\,\\text{g/MJ}$. A petrol car driven by one person uses $6.0$ litres per $100\\,\\text{km}$ ($32\\,\\text{MJ/}\\textsf{l}$ and $69\\,\\text{g/MJ}$). How many times as large is the car's combustion emission per passenger compared with that of the bus?",
       "answer": 4.1,
       "unit": "times",
       "tolerance": 0.02
@@ -552,15 +552,15 @@
     {
       "id": "fy2-8-L3-04",
       "level": 3,
-      "text": "The table shows the carbon dioxide concentration $c$ of the atmosphere in different years (yearly averages of the NOAA Mauna Loa measuring station, rounded to whole ppm values).\n\na) Calculate the average rate of growth of the concentration in each twenty-year period.\n\nb) Predict the concentration in $2040$ with a straight line that continues from the point $2020$ with the rate of growth of the last period ($2000$–$2020$). Give the prediction in the unit ppm.\n\nc) Compare the prediction with the prediction that would be obtained with the rate of growth of the whole data ($1960$–$2020$), and justify which prediction is more credible and how far a straight line can be trusted as a model.",
+      "text": "The table shows the carbon dioxide concentration $c$ of the atmosphere in different years (yearly averages of the NOAA Mauna Loa measuring station, rounded to whole ppm values).\n\na) Calculate the average rate of growth of the concentration in each twenty-year period.\n\nb) Predict the concentration in $2040$ with a straight line that continues from the point $2020$ with the rate of growth of the last period ($2000$–$2020$). Give the prediction in the unit ppm.\n\nc) Compare the prediction with the prediction that would be obtained with the rate of growth of the whole data ($1960$–$2020$), and justify which prediction is more credible and how far a straight line can be trusted as a model.\n\nThe answer box takes the predicted increase of part b) from $2020$ to $2040$ in ppm.",
       "kind": [
         "data",
         "model",
         "reasoning"
       ],
-      "answer": 458,
+      "answer": 44,
       "unit": "ppm",
-      "tolerance": 0.01,
+      "tolerance": 0.02,
       "data": {
         "caption": "Carbon dioxide concentration of the atmosphere, Mauna Loa (NOAA)",
         "columns": [

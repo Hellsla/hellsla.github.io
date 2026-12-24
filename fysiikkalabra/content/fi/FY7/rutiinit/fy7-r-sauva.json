@@ -4,7 +4,7 @@
  "variantit": {
   "jannite": {
    "tilanne": {
-    "kisko": "${{l}}\\,\\text{cm}$ pitkä sauva liikkuu kiskoilla nopeudella ${{v}}\\,\\text{m/s}$ kohtisuorassa ${{B}}\\,\\text{T}$:n magneettikenttää vastaan."
+    "kisko": "Kiskot ovat ${{l}}\\,\\text{cm}$:n päässä toisistaan. Niitä vastaan kohtisuora sauva liukuu ${{B}}\\,\\text{T}$:n magneettikentässä kiskoja pitkin nopeudella ${{v}}\\,\\text{m/s}$. Kenttä on kohtisuorassa sauvaa ja sen liikettä vastaan."
    },
    "kysymys": "Kuinka suuri jännite sauvan päiden välille indusoituu?",
    "ratkaisu": [
@@ -12,15 +12,15 @@
     "**Periaate.** Kentässä liikkuvan sauvan päiden välille syntyy induktiojännite, koska magneettinen voima siirtää sauvan varauksia.",
     "**Kaava.** $e=vBl$",
     "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
-    "**Sijoitus.** $e={{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot{{l}}\\cdot0{,}01\\,\\text{m}$",
+    "**Sijoitus.** $e={{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot{ {{l}}\\cdot0{,}01\\,\\text{m} }$",
     "**Vastaus.** $e={{a}}\\,\\text{V}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Jännite on pieni, mutta se kasvaa suoraan verrannollisesti nopeuteen."
+    "**Järkevyys.** Yksiköt sopivat: $\\text{m/s}\\cdot\\text{T}\\cdot\\text{m}=\\text{V}$. Kun nopeus kaksinkertaistuu, jännitekin kaksinkertaistuu."
    ],
-   "kuva_alt": "Johdinsauva liikkuu oikealle kahden kiskon päällä magneettikentässä, joka osoittaa kuvaan sisään. Kiskojen väliin on kytketty mittari, ja oikealla oleva jana merkitsee kiskojen väliä."
+   "kuva_alt": "Johdinsauva liikkuu oikealle kahden kiskon päällä magneettikentässä, joka osoittaa kuvaan sisään. Kiskojen väliin on kytketty jännitemittari, ja oikealla oleva jana l merkitsee kiskojen väliä. Sauvan elektroniin magneettinen voima osoittaa alaspäin ja sähköinen voima ylöspäin. Sähkökenttä osoittaa sauvassa ylhäältä alas; yläpää on positiivinen ja alapää negatiivinen."
   },
   "nopeus": {
    "tilanne": {
-    "kisko": "Kiskoilla liukuvan ${{l}}\\,\\text{cm}$ pitkän sauvan päiden välillä mitataan jännite ${{e}}\\,\\text{V}$. Magneettivuon tiheys on ${{B}}\\,\\text{T}$ ja kenttä on kohtisuorassa sauvaa ja sen liikettä vastaan."
+    "kisko": "Sauva on kohtisuorassa kiskoja vastaan ja liukuu niitä pitkin. Kiskot ovat ${{l}}\\,\\text{cm}$:n päässä toisistaan, ja niiden välillä mitataan jännite ${{e}}\\,\\text{V}$. Magneettivuon tiheys on ${{B}}\\,\\text{T}$ ja kenttä on kohtisuorassa sauvaa ja sen liikettä vastaan."
    },
    "kysymys": "Millä nopeudella sauva liikkuu?",
    "ratkaisu": [
@@ -32,11 +32,11 @@
     "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Mitä suurempi jännite samassa kentässä ja samalla sauvalla, sitä suurempi nopeus."
    ],
-   "kuva_alt": "Johdinsauva liikkuu oikealle kahden kiskon päällä magneettikentässä, joka osoittaa kuvaan sisään. Kiskojen väliin on kytketty mittari, ja oikealla oleva jana merkitsee kiskojen väliä."
+   "kuva_alt": "Johdinsauva liikkuu oikealle kahden kiskon päällä magneettikentässä, joka osoittaa kuvaan sisään. Kiskojen väliin on kytketty jännitemittari, ja oikealla oleva jana l merkitsee kiskojen väliä. Sauvan elektroniin magneettinen voima osoittaa alaspäin ja sähköinen voima ylöspäin. Sähkökenttä osoittaa sauvassa ylhäältä alas; yläpää on positiivinen ja alapää negatiivinen."
   }
  },
  "virheet": {
   "jannite-cm": "Muunna sauvan pituus metreiksi ennen sijoitusta.",
-  "nopeus-cm": "Muunna sauvan pituus metreiksi ennen sijoitusta."
+  "nopeus-cm": "Muunna kiskojen väli metreiksi ennen sijoitusta."
  }
 }

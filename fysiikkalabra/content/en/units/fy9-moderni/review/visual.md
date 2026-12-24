@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8850e7683f5b8ded
+CONTENT-HASH: 947c36a9e08d865e
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Captures kuvat4/en-fy9-moderni-s5-a, en-fy9-moderni-s8-d (360 px; solution crops rechecked after recapture): wrapping, formulas, units, decimal mark, language, no overflow.
-- Changed scoring details read from the source diff.
+- Diffi fi-lähdettä vasten (s2 c, s8:n murtolausekkeet); molemmat renderöity 390 px, yhtäpitävät.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

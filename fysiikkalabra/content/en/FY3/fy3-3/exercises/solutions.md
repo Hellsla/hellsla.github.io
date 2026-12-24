@@ -21,16 +21,9 @@
 **Reasonableness:** The boiling point of water at normal pressure is $373\,\text{K}$, or $100\,{}^\circ\text{C}$, and $350\,\text{K}$ is $23\,\text{K}$ below it, so the estimate is $100 - 23 = 77\,{}^\circ\text{C}$. The result is also above zero, because $350\,\text{K} > 273\,\text{K}$. Check by converting back: $76.85 + 273.15 = 350$.
 
 ## fy3-3-L1-03
-**Given:** $T = 77.4\,\text{K}$
-**Find:** temperature in degrees Celsius, $\theta$
-**Principle:** The intervals of the Celsius and Kelvin scales are the same size, and the difference between the zero points is $273.15$. So $\theta$ is found by subtracting $273.15$ from the reading in kelvins. The formula also works when the result is negative.
-**Formula:** $$\begin{aligned} \tfrac{T}{\text{K}} &= \tfrac{\theta}{{}^\circ\text{C}} + 273.15 \\
-\tfrac{\theta}{{}^\circ\text{C}} &= \tfrac{T}{\text{K}} - 273.15
-\end{aligned}$$
-**Conversions:** The temperature in kelvins is converted to degrees Celsius with this formula; no other unit conversions are needed.
-**Substitution:** $\theta = (77.4 - 273.15)\,{}^\circ\text{C} = -195.75\,{}^\circ\text{C}$
-**Answer:** $-196\,{}^\circ\text{C}$, three significant figures like the value $77.4\,\text{K}$ (the exact constant $273.15$ does not limit the result; to one decimal place the result would be $-195.8\,{}^\circ\text{C}$).
-**Reasonableness:** Nitrogen is the main component of air and liquefies only at very low temperatures: the result is clearly below the freezing point of water, $0\,{}^\circ\text{C}$, but above absolute zero, $-273.15\,{}^\circ\text{C}$. Check by converting back: $$\begin{aligned} &-195.75 + 273.15 \\ &= 77.4\,\text{K} \end{aligned}$$. Estimate: $77 - 273 \approx -196$.
+**Find:** how the average kinetic energy of the gas particles changes when the temperature rises from $300\,\text{K}$ to $600\,\text{K}$.
+**Principle:** The average kinetic energy of the particles of a dilute gas is directly proportional to the kelvin temperature.
+**Model answer:** The average kinetic energy doubles, because the kelvin temperature doubles: $\dfrac{600\,\text{K}}{300\,\text{K}} = 2$. The number of particles or the pressure does not affect the conclusion. The speed of the particles does not double; the proportionality concerns the kinetic energy.
 
 ## fy3-3-L1-04
 **Given:** $\theta_1 = 20\,{}^\circ\text{C}$, $\theta_2 = 45\,{}^\circ\text{C}$
@@ -47,16 +40,14 @@
 **Reasonableness:** Check in kelvins: $T_1 = 293.15\,\text{K}$ and $T_2 = 318.15\,\text{K}$, so the difference is $318.15 - 293.15 = 25\,\text{K}$. The sign is positive, because the water warms up.
 
 ## fy3-3-L1-05
-**Given:** $T = 2.7\,\text{K}$
-**Find:** temperature in degrees Celsius, $\theta$
-**Principle:** The intervals of the Celsius and Kelvin scales are the same size, and the difference between the zero points is $273.15$, so $\theta$ is found by subtracting $273.15$ from the reading in kelvins. The reading in kelvins is small, so the result is negative.
-**Formula:** $$\begin{aligned} \tfrac{T}{\text{K}} &= \tfrac{\theta}{{}^\circ\text{C}} + 273.15 \\
-\tfrac{\theta}{{}^\circ\text{C}} &= \tfrac{T}{\text{K}} - 273.15
-\end{aligned}$$
-**Conversions:** The temperature in kelvins is converted to degrees Celsius with this formula; no other unit conversions are needed.
-**Substitution:** $\theta = (2.7 - 273.15)\,{}^\circ\text{C} = -270.45\,{}^\circ\text{C}$
-**Answer:** $-270\,{}^\circ\text{C}$, two significant figures like the value $2.7\,\text{K}$ (the exact constant $273.15$ does not limit the result; to one decimal place the result would be $-270.5\,{}^\circ\text{C}$).
-**Reasonableness:** The temperature is only $2.7\,\text{K}$ above absolute zero, so it must be only a little above $-273.15\,{}^\circ\text{C}$: $-273.15 + 2.7 = -270.45$. The result is not below absolute zero, as it must not be.
+**Given:** $\theta_1 = 27\,{}^\circ\text{C}$, $\theta_2 = 327\,{}^\circ\text{C}$
+**Find:** the factor by which the average kinetic energy of the particles increases, $E_2/E_1$
+**Principle:** The average kinetic energy of the particles of a dilute gas is directly proportional to the kelvin temperature. So the ratio is calculated in kelvins, not in degrees Celsius.
+**Formula:** $$\dfrac{E_2}{E_1} = \dfrac{T_2}{T_1}$$
+**Conversions:** $T_1 = (27 + 273.15)\,\text{K} = 300.15\,\text{K}$ and $T_2 = (327 + 273.15)\,\text{K} = 600.15\,\text{K}$
+**Substitution:** $\dfrac{E_2}{E_1} = \dfrac{600.15\,\text{K}}{300.15\,\text{K}} \approx 2.00$
+**Answer:** by a factor of $2.0$, two significant figures like the temperature $27\,{}^\circ\text{C}$.
+**Reasonableness:** The kelvin temperature roughly doubles ($300\,\text{K} \to 600\,\text{K}$). The ratio of the Celsius numbers $327/27 \approx 12$ would give a wrong result, because the zero of the Celsius scale is not absolute zero.
 
 ## fy3-3-L1-06
 **Find:** whether the gas in a sealed cylinder is a closed or an open system.
@@ -160,7 +151,7 @@ $$\begin{aligned}
 
 When the temperature difference to the room gets smaller, the drop slows down: in the first hour the drop is $10.1 : 60.0 \approx 0.17$ and in the last hour $5.8 : 34.4 \approx 0.17$ of the temperature difference at the start of the hour.
 
-The water tends towards room temperature but does not go past it.
+The water tends towards room temperature but does not cool below it.
 **Reasonableness:** The drop of cooling water slows down, so the ratio must be above $1$, and $1.7 > 1$. Check: the hourly drops are $10.1$, $8.6$, $6.9$ and $5.8\,\text{K}$, a decreasing sequence. The temperature of the water, $48.6\,{}^\circ\text{C}$, is still above the room temperature $20.0\,{}^\circ\text{C}$.
 
 ## fy3-3-L2-07
@@ -248,7 +239,7 @@ s_\text{ear} &= (37.2 - 36.8) : 2 = 0.2\,\text{K} \\
 s_\text{forehead} &= (36.7 - 36.0) : 2 = 0.35\,\text{K} \\
 s_\text{mouth} &= (37.1 - 36.9) : 2 = 0.1\,\text{K} 
 \end{aligned}$$
-$$\theta_\text{forehead,corr} = 37.6 - 0.6 = 37.0\,{}^\circ\text{C}$$
+$$\theta_\text{forehead} = 37.6 - 0.6 = 37.0\,{}^\circ\text{C}$$
 **Answer:** $0.6\,\text{K}$, one significant figure, because the readings are given to the accuracy of $0.1\,\text{K}$. The difference is systematic, because every forehead reading ($36.0\ldots 36.7\,{}^\circ\text{C}$) is lower than every mouth reading ($36.9\ldots 37.1\,{}^\circ\text{C}$), and the difference $0.6\,\text{K}$ is larger than the spread of the forehead thermometer, $0.35\,\text{K}$.
 
 When the mouth shows $37.6\,{}^\circ\text{C}$, the forehead thermometer would show $37.0\,{}^\circ\text{C}$ on average, which is below the fever limit, so the fever would go undetected although the person has a fever.
@@ -322,11 +313,11 @@ Check: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, so $c\,T$ is 
 **Given:** points read from the graph: the first point $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$ is at a grid crossing, and the last point, at $100\,{}^\circ\text{C}$, is a little above the grid line $100\,\text{kPa}$, about $102.5\,\text{kPa}$. The pressure is $p = 100\,\text{kPa}$.
 **Find:** the temperature $\theta$ in degrees Celsius when the pressure is $100\,\text{kPa}$
 **Principle:** When the volume and the amount of the gas stay the same, the pressure depends linearly on the temperature: $p = p_0 + k\theta$. The slope comes from two points far apart, and the temperature at which the pressure is $100\,\text{kPa}$ is solved from it.
-**Reading the graph:** The points lie nearly on one line. The intercept $p_0 = 75\,\text{kPa}$ is read from a grid line. The pressure of the last point is read just above the $100\,\text{kPa}$ line: about $102.5\,\text{kPa}$. The slope is $k = \dfrac{(102.5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0.275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
+**Reading the graph:** The points lie nearly on one line. The pressure at the temperature $0\,{}^\circ\text{C}$ is $p_0 = 75\,\text{kPa}$: the first point is at a grid intersection. The vertical axis of the picture is at $-150\,{}^\circ\text{C}$, so $p_0$ is not read from it. The pressure of the last point is read just above the $100\,\text{kPa}$ line: about $102.5\,\text{kPa}$. The slope is $k = \dfrac{(102.5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0.275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
 **Formula:** $$\begin{aligned} p &= p_0 + k\theta \\
 \theta &= \dfrac{p - p_0}{k}
 \end{aligned}$$
 **Conversions:** No conversions are needed: the pressure is in kilopascals and the temperature in degrees Celsius.
 **Substitution:** $\theta = \dfrac{(100 - 75)\,\text{kPa}}{0.275\,\text{kPa}/{}^\circ\text{C}} = 90.9\,{}^\circ\text{C}$
-**Answer:** $\theta \approx 91\,{}^\circ\text{C}$, two significant figures, because the pressure can be read from the graph to about one kilopascal. Because of the reading error, a value within $8\,\%$, $84$ to $98\,{}^\circ\text{C}$, is accepted.
+**Answer:** $\theta \approx 91\,{}^\circ\text{C}$, two significant figures, because the pressure can be read from the graph to about one kilopascal. Because of the reading error, a value within $5\,\%$, $87$ to $95\,{}^\circ\text{C}$, is accepted.
 **Reasonableness:** The pressure $100\,\text{kPa}$ lies between the points $(75\,{}^\circ\text{C};\ 96\,\text{kPa})$ and $(100\,{}^\circ\text{C};\ 102.5\,\text{kPa})$, closer to the latter, so the temperature must be between $75$ and $100\,{}^\circ\text{C}$, nearer the upper end. Check: $$\begin{aligned} &75\,\text{kPa} + 0.275\,\text{kPa}/{}^\circ\text{C} \cdot 90.9\,{}^\circ\text{C} \\ &= 100\,\text{kPa} \end{aligned}$$.

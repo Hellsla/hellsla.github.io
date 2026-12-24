@@ -4,12 +4,22 @@
 
 The gate is what the required check `qa` rests on, so these tests show that it fails when a page was not tested, was
 tested twice, failed, when a job's report is missing or when the jobs disagree on the pages, and that the lists of a
-full run are the ones test_sims.py, check_layout.py and the old inquiry loop of the workflow walk."""
-import json, pathlib, re, subprocess, sys, tempfile
+full run are the ones test_sims.py, check_layout.py and the old inquiry loop of the workflow walk.
+
+The checkout is read through a view without preview/ (work queue 103.4): a preview/ left over from an older build would
+otherwise be taken as the built pages of a simulation run (ci_parallel.universe prefers it)."""
+import json, pathlib, re, shutil, subprocess, sys, tempfile
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import ci_parallel as cp
-from ci_parallel import ROOT
+REAL_ROOT = cp.ROOT
+_view = tempfile.TemporaryDirectory()
+ROOT = pathlib.Path(_view.name)                  # the checkout without preview/; scripts/ copied, so a subprocess's ROOT is this folder too
+for entry in REAL_ROOT.iterdir():
+    if entry.name not in ("preview", "scripts"): (ROOT / entry.name).symlink_to(entry)
+shutil.copytree(HERE, ROOT / "scripts", ignore=shutil.ignore_patterns("__pycache__"))
+_universe = cp.universe
+cp.universe = lambda kind, root=ROOT: _universe(kind, root)
 
 passed = failed = 0
 
@@ -38,7 +48,7 @@ check("ten units: five inquiry jobs of at most INQUIRY_UNITS (2) units, one roun
 check("a full run: INQUIRY_SHARDS jobs, none over 15 units", cp.INQUIRY_SHARDS >= 8 and full["inquiry"] == [f"{i}/{cp.INQUIRY_SHARDS}" for i in range(cp.INQUIRY_SHARDS)] and max(len(cp.select(real, "full", s)[1]) for s in full["inquiry"]) <= 15)
 for k in (0, 1, 4, 5, 9, 12, 33, 200):
     ids = sorted(real)[:k] if k <= len(real) else sorted(real) + [f"x-{i}" for i in range(k - len(real))]
-    cp_universe, cp.universe = cp.universe, (lambda kind, root=cp.ROOT, _ids=ids: {i: [] for i in _ids} if kind == "inquiry" else cp_universe(kind, root))
+    cp_universe, cp.universe = cp.universe, (lambda kind, root=ROOT, _ids=ids: {i: [] for i in _ids} if kind == "inquiry" else cp_universe(kind, root))
     try: n = cp.inquiry_shards(" ".join(ids) if ids else "none-1"); sh = [f"{i}/{n}" for i in range(n)]; got = [u for s in sh for u in cp.select({i: [] for i in ids}, " ".join(ids) or "none-1", s)[1]]
     finally: cp.universe = cp_universe
     check(f"{k} inquiry units: {n} jobs, each unit in exactly one, none over {cp.INQUIRY_UNITS} unless capped", sorted(got) == sorted(ids) and 1 <= n <= cp.INQUIRY_SHARDS and (n == cp.INQUIRY_SHARDS or max(len(cp.select({i: [] for i in ids}, " ".join(ids) or "none-1", s)[1]) for s in sh) <= cp.INQUIRY_UNITS), str((n, len(got))))
@@ -151,7 +161,7 @@ def reports(pages="a-1 a-2 a-3"):
 def gate(reps, pages="a-1 a-2 a-3"):
     with tempfile.TemporaryDirectory() as d:
         for name, r in reps.items(): (pathlib.Path(d) / name).mkdir(); (pathlib.Path(d) / name / f"{name}.json").write_text(json.dumps(r))
-        r = subprocess.run([sys.executable, HERE / "ci_parallel.py", "gate", d, "--pages", pages], capture_output=True, text=True, env={k: v for k, v in __import__("os").environ.items() if k != "GITHUB_STEP_SUMMARY"})
+        r = subprocess.run([sys.executable, ROOT / "scripts" / "ci_parallel.py", "gate", d, "--pages", pages], capture_output=True, text=True, env={k: v for k, v in __import__("os").environ.items() if k != "GITHUB_STEP_SUMMARY"})
         return r.returncode, r.stdout + r.stderr
 
 

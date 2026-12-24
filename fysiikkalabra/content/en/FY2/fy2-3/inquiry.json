@@ -77,8 +77,8 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Compare the energy meters and the graph lines of two devices: which one transforms energy faster, and which one transforms more?",
-      "howto": "Choose devices A and B from the menus and set the usage time of each with the slider in steps of one minute, up to a day, that is $1440\\,\\text{min}$. The disc of the energy meter turns faster the greater the power of the device. The graph shows the energy of each device as a function of time: the solid line ends at the usage time of the device, and the dashed line continues the same straight line. The readings give the energy in joules and in kilowatt-hours. The speed only changes how fast the discs turn.",
-      "model": "The powers of the devices are typical rounded values from the table in the chapter, not measurements of any particular device: lamp $10\\,\\text{W}$, television $80\\,\\text{W}$, refrigerator $100\\,\\text{W}$, toaster $1000\\,\\text{W}$, hair dryer $1800\\,\\text{W}$, kettle $2000\\,\\text{W}$ and electric sauna heater $8000\\,\\text{W}$. The model assumes that a device runs at a constant power for the whole usage time. A real refrigerator runs only part of the time, and the thermostat of a sauna heater or a kettle switches the current off now and then. The disc of the energy meter turns like in old electricity meters: the same number of turns for every kilowatt-hour. The readings of the simulation are values of the model, not measurements.",
+      "howto": "Choose devices A and B from the menus and set the usage time of each with the slider (dragging moves in steps of 15 minutes, the arrow keys in steps of one minute), up to a day, that is $1440\\,\\text{min}$. The disc of the energy meter turns faster the greater the power of the device. The graph shows the energy of each device as a function of time: the solid line ends at the usage time of the device, and the dashed line continues the same straight line. The readings give the energy in joules and in kilowatt-hours. The speed only changes how fast the discs turn.",
+      "model": "The powers of the devices are typical rounded values, not measurements of any particular device: lamp $10\\,\\text{W}$, television $80\\,\\text{W}$, refrigerator $100\\,\\text{W}$, toaster $1000\\,\\text{W}$, hair dryer $1800\\,\\text{W}$, kettle $2000\\,\\text{W}$ and electric sauna heater $8000\\,\\text{W}$. The model assumes that a device runs at a constant power for the whole usage time. A real refrigerator runs only part of the time, and the thermostat of a sauna heater or a kettle switches the current off now and then. The disc of the energy meter turns like in old electricity meters: the same number of turns for every kilowatt-hour. The readings of the simulation are values of the model, not measurements.",
       "calc": "When a device runs at a constant power $P$ for a time $t$, it transforms the energy $E = P\\,t$. The simulation first converts minutes to seconds, $1\\,\\text{min} = 60\\,\\text{s}$, and the kilowatt-hours are obtained by substituting $1\\,\\text{kWh} = 3\\,600\\,000\\,\\text{J}$. The slope of the line in the graph is the power: every hour the energy grows by $P \\cdot 1\\,\\text{h}$."
     },
     {
@@ -454,7 +454,7 @@
           "feedback": "You calculated the energy in kilowatt-hours and the time in hours, so the result is in kilowatts: $1.2\\,\\text{kWh} : 1.5\\,\\text{h} = 0.8\\,\\text{kW}$. The question asked for watts, so multiply by 1000."
         },
         {
-          "value": 13.3,
+          "value": 13.2,
           "feedback": "You divided the energy given in watt-hours by minutes ($1200\\,\\text{Wh} : 90\\,\\text{min}$). The time has to be converted to hours, $90\\,\\text{min} = 1.5\\,\\text{h}$, or the energy to joules and the time to seconds."
         }
       ],
@@ -465,7 +465,7 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "5. Explain and transfer",
-      "prompt": "A family wants to reduce its electricity bill. Explain why both the power of a device and its usage time must be taken into account, and give two ways to reduce consumption.",
+      "prompt": "A family wants to reduce its electricity bill. Explain why both the power of a device and its usage time must be taken into account, and give two ways to reduce consumption. One of them must concern a small device that is on for a long time.",
       "criteria": [
         "I say that energy is power times time, $E = P\\,t$.",
         "I mention that the size of the bill depends on the amount of kWh and the price.",

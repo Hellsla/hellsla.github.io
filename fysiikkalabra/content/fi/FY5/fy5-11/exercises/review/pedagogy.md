@@ -1,16 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 5922d63d970900d2
+CONTENT-HASH: 52f2a7c9dbf2014d
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:129 and :219 — these Kaava steps still read "λ = v/f ja suhde b/λ" and "λ = c/f ja suhde b/λ". The derivation is one step and the rest is a ratio, so they are allowed. For consistency, start from v = fλ (c = fλ) in an aligned block as the rest of the set does.
-- solutions.md:244 (L2-07 Kaava, Kohta c)) — the starting equation of the two conditions is in prose. Optional: show Δs = nλ and Δs = (n + ½)λ as aligned rows first.
+- `exercises.json:265` (figure `fy5-11/rako-ruudukko`) — with $b/\lambda = 1{,}5$ the front behind the gap is drawn almost straight and as wide as the tank, which suggests hardly any diffraction — curve it clearly around the gap edges.
+- `solutions.md:68` (L2-01) and `:163` (L3-02) — the triangle is described only in words although the feedback says "Piirrä kuva" — add one figure with $A$, $B$, the front and $s$.
+- `exercises.json:316` (L3-03) and `:305` (L3-02) — L3-03 is a single $t = 3L/v$ step and L3-02 is L2-01 inverted — deepen one, for example by asking for Huygens' principle to be explained (no task asks for it).
+- `solutions.md:275` (L2-09) — the unexplained "taajuus ei voi ylittää noin $4{,}5\,\text{Hz}$" goes beyond the lesson and confuses — delete that sentence.
+- `exercises.json:280` (L2-10) — "Kuinka monta kertaa raon leveys $b$ on uusi aallonpituus" is not idiomatic — "Kuinka moninkertainen raon leveys $b$ on uuteen aallonpituuteen $\lambda$ verrattuna?"
 
 ## Checked
-- Delta review. The packet diff flattens the aligned blocks; the source has `\begin{aligned}` rows, one equation per row.
-- The echo and sonar tasks now start from s = vt with s = 2d (the echo's round trip) and solve for d, t or v. Why 2d is stated in Periaate, and the symbolic chain follows it.
-- The Huygens-wavefront tasks (s = d sin α, s = vΔt) combine symbolically to Δt = d sin α / v and α = sin⁻¹(vΔt/d) before the Sijoitus step.
-- The mapping app and wall-distance tasks derive t_4 − t_1 so that t_0 cancels. This is the idea that a student could not skip.
-- The reflection-angle task (φ = α + β, β = α) and the doubled-frequency slit task (λ' = v/2f = λ/2) are one step per row.
-- The answers, tolerances and numbers are unchanged. The split paragraphs (L1-06, L2-06, L3 c) tasks) keep every sentence.
+- Read: the whole exercise packet; captures stage-exercises 390-1, 390-2, open-exercises 1280-2, L2-1280-7, -10, -11, L3-1280-5. Not opened: lesson.md, inquiry.json, simulation.
+- Counts 8/10/5 = 23, above the minimums; none repeats the worked example.
+- Reflection law, end reflection, echo timing and diffraction by $b/\lambda$ are practised; data, ordering, error, graph and justification tasks present.
+- Multiple-choice distractors are real misconceptions with their own feedback.
+- Task figures give the needed values without the answer; descriptions match.
+- Solutions are stepwise; L3 worded answers are justified.
+- Phone and 1280 captures viewed: nothing clipped.
+- Finnish and terms: no errors beyond the above.

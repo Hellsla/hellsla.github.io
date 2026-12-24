@@ -2,7 +2,7 @@
 
 > **Miksi** lintu voi istua paljaalla suurjännitejohdolla vahingoittumatta, vaikka johdossa kulkee satojen ampeerien virta?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: suurjännitelinja peltomaiseman yllä kesäpäivänä. Kahden ristikkopylvään välissä riippuu johtimet, ja yhdellä johtimella istuu rivissä neljä pikkulintua. Taustalla on metsän reuna ja kumpuileva pelto." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: suurjännitelinja peltomaiseman yllä kesäpäivänä. Kahden ristikkopylvään välissä riippuu johtimia, ja yhdellä johtimella istuu rivissä neljä pikkulintua. Taustalla on metsän reuna ja kumpuileva pelto." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-5-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

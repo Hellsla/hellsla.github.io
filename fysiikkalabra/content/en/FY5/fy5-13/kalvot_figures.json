@@ -1,0 +1,22 @@
+{
+ "Kaavakuva: ylhäällä kahdesta päästä kiinnitetty kieli värähtelee yhtenä silmukkana, alhaalla toisesta päästä suljetun putken ilman siirtymän seisova aalto.": "Diagram: at the top a string fixed at both ends vibrates in one loop, at the bottom the standing wave of the air displacement in a tube closed at one end.",
+ "kieli": "string",
+ "putki": "tube",
+ "Vaihtoehto: kahdesta päästä kiinnitetty kieli, siniset käyrät ovat kaksi ääriasentoa. Yksi silmukka, jonka poikkeama on suuri.": "Option: a string fixed at both ends; the blue curves are its two extreme positions. One loop with a large displacement.",
+ "Vaihtoehto: kahdesta päästä kiinnitetty kieli, siniset käyrät ovat kaksi ääriasentoa. Kolme silmukkaa.": "Option: a string fixed at both ends; the blue curves are its two extreme positions. Three loops.",
+ "Vaihtoehto: kahdesta päästä kiinnitetty kieli, siniset käyrät ovat kaksi ääriasentoa. Kaksi silmukkaa.": "Option: a string fixed at both ends; the blue curves are its two extreme positions. Two loops.",
+ "Vaihtoehto: kahdesta päästä kiinnitetty kieli, siniset käyrät ovat kaksi ääriasentoa. Pieni epäsäännöllinen aaltoilu ilman selviä silmukoita.": "Option: a string fixed at both ends; the blue curves are its two extreme positions. Small irregular ripples without clear loops.",
+ "Kaksi yhtä pitkää ja yhtä kireää kieltä, ylempi ohut ja alempi paksu.": "Two strings of equal length and tension, the upper one thin and the lower one thick.",
+ "ohut kieli": "thin string",
+ "paksu kieli": "thick string",
+ "Kaavakuva: toisesta päästä suljettu putki, jossa ilman hiukkaset värähtelevät putken suunnassa. Avoimessa päässä liike on suurinta, suljetussa päässä ilma ei liiku.": "Diagram: a tube closed at one end, in which the air particles oscillate along the tube. The motion is greatest at the open end; at the closed end the air does not move.",
+ "ilma liikkuu": "air moves",
+ "avoin pää:": "open end:",
+ "kupu": "antinode",
+ "suljettu pää:": "closed end:",
+ "solmu": "node",
+ "Kaavakuva, ei mittakaavassa: ylhäällä kieli, jonka värähtelevä osa on 0,650 metriä ja taajuus 110 hertsiä. Alhaalla sama kieli painettuna otelautaa vasten, värähtelevän osan pituus L' on kysytty ja taajuus 165 hertsiä.": "Diagram, not to scale: at the top a string whose vibrating part is 0.650 metres and frequency 110 hertz. At the bottom the same string pressed against the fretboard; the length L' of the vibrating part is unknown and the frequency is 165 hertz.",
+ "Kaavakuva: pystyssä oleva koeputki, joka on alhaalta suljettu ja ylhäältä avoin. Pituus on 17,0 senttimetriä.": "Diagram: an upright test tube, closed at the bottom and open at the top. Its length is 17.0 centimetres.",
+ "puhallus": "blowing",
+ "Kolme perustaajuuden kuviota allekkain: kieli, molemmista päistä avoin putki ja toisesta päästä suljettu putki.": "Three fundamental-frequency patterns one below the other: a string, a tube open at both ends and a tube closed at one end."
+}

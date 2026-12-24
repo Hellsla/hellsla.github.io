@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e30e1c2845449ab0
-SCOPE: delta added-exercise from 089bb944e1a97cda base 16be6589b711
+CONTENT-HASH: ead44b3d5141e891
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] figure fy5-14/huojunta-ratkaisu — "hidastuu" and "nopeutuu: havainto" have no subject — write "huojunta hidastuu" and "huojunta nopeutuu: havainto".
 
 ## Checked
-- Delta: fy5-14-L1-11 (task, choices, feedback from the packet JSON, model solution in the open-solution capture at 1280 px, last captures of its level). Other exercises not re-reviewed. Solution renders aligned, units upright, answer boxed, Järkevyys block legible; no clipping.
+- Delta: new solution figure, own element captures at 360 px (2x) and 1280 px, selkeä suomi page: axis, arrows and spans readable, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

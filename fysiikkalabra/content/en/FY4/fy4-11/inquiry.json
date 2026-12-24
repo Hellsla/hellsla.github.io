@@ -25,20 +25,20 @@
       "type": "choice",
       "title": "Recall: impulse",
       "optional": true,
-      "prompt": "In a crash the passenger's velocity changes from the same value to zero, with or without a seat belt. Without a belt she stops when she hits the dashboard; with a belt the stretching belt stops her. What does the stretching belt change?",
+      "prompt": "The momentum of a ball is $3.0\\,\\text{kg}\\cdot\\text{m/s}$. A wall stops it in $0.010\\,\\text{s}$. How large is the average force on the ball?",
       "choices": [
         {
-          "text": "The stopping time gets longer, so the average force gets smaller.",
+          "text": "$300\\,\\text{N}$",
           "correct": true,
-          "feedback": "Correct. In the chapter *Momentum and impulse* you learned that the change in momentum is the impulse $\\overline{F}\\,\\Delta t$. The change is the same both times, so a longer time means a smaller force. In this chapter the same idea explains the seat belt and the airbag."
+          "feedback": "Correct. The impulse is equal to the change in momentum, so $F = 3.0\\,\\text{kg}\\cdot\\text{m/s} : 0.010\\,\\text{s}$ $= 300\\,\\text{N}$."
         },
         {
-          "text": "The passenger's change in momentum gets smaller, so the impulse gets smaller too.",
-          "feedback": "The passenger stops from the same velocity both times, so the change in momentum and the impulse are the same. The belt only changes the time in which the change happens, and so the force."
+          "text": "$0.030\\,\\text{N}$",
+          "feedback": "You multiplied the change in momentum by the time. The impulse $F\\,\\Delta t$ is the change in momentum, so the force is found by dividing by the time: $300\\,\\text{N}$."
         },
         {
-          "text": "The force gets larger, because the belt acts on the passenger for longer.",
-          "feedback": "The impulse $F\\,\\Delta t$ is the same both times. If the time $\\Delta t$ grows, the force $F$ must get smaller so that the product stays the same."
+          "text": "$3.0\\,\\text{N}$",
+          "feedback": "$3.0\\,\\text{kg}\\cdot\\text{m/s}$ is the change in momentum, not a force. Divide it by the time $0.010\\,\\text{s}$: the force is $300\\,\\text{N}$."
         }
       ]
     },
@@ -363,7 +363,7 @@
           },
           {
             "text": "The braking distance stays the same, because the speed is the same.",
-            "feedback": "The same speed removed with a smaller deceleration goes more slowly, so the car travels a longer distance. In the model values $27.4\\,\\text{m}$ changes to $165\\,\\text{m}$."
+            "feedback": "With a smaller deceleration it takes longer to remove the same speed, so the car travels a longer distance. In the model values $27.4\\,\\text{m}$ changes to $165\\,\\text{m}$."
           }
         ]
       }
@@ -532,7 +532,7 @@
           "feedback": "Your calculation is correct, but the result is in $\\text{m/s}$. Multiply by $3.6$ to get the speed in $\\text{km/h}$."
         }
       ],
-      "solution": "**Given:** $v_0 = 80\\,\\text{km/h}$, reaction time $t_\\text{r} = 1.0\\,\\text{s}$, deceleration on the wet road $a = 6.0\\,\\text{m/s}^2$, distance to the moose $d = 45\\,\\text{m}$\n\n**Find:** the speed of the car $v$ at the moose in $\\text{km/h}$\n\n**Principle:** During the reaction time the car moves at a constant speed, so the reaction distance is $v_0\\,t_\\text{r}$. After that the deceleration is constant. The stopping distance $22.2\\,\\text{m} + 41.2\\,\\text{m} \\approx 63\\,\\text{m}$ is more than $45\\,\\text{m}$, so the car does not stop. From speed $v$ stopping would still need the braking distance $\\dfrac{v^2}{2a}$, so the whole braking distance is the distance braked up to the moose plus this remaining distance.\n\n**Formula:** $\\dfrac{v_0^2}{2a} = (d - v_0\\,t_\\text{r}) + \\dfrac{v^2}{2a}$, so $v = \\sqrt{v_0^2 - 2a\\,(d - v_0\\,t_\\text{r})}$\n\n**Conversions:** $80\\,\\text{km/h} = \\dfrac{80 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 22.22\\,\\text{m/s}$. The answer is finally converted back: $1\\,\\text{m/s} = 3.6\\,\\text{km/h}$.\n\n**Substitution:** $d - v_0\\,t_\\text{r} = 45\\,\\text{m} - 22.22\\,\\text{m} = 22.78\\,\\text{m}$ and $$\\begin{aligned} &v^2 = (22.22\\,\\text{m/s})^2 \\\\ &- 2 \\cdot 6.0\\,\\text{m/s}^2 \\cdot 22.78\\,\\text{m} \\\\ &= 220.5\\,\\text{m}^2/\\text{s}^2 \\end{aligned}$$, so $v = \\sqrt{220.5}\\,\\text{m/s} \\approx 14.85\\,\\text{m/s} \\approx 53.5\\,\\text{km/h}$\n\n**Answer:** $53\\,\\text{km/h}$, two significant figures like the reaction time $1.0\\,\\text{s}$, the deceleration $6.0\\,\\text{m/s}^2$ and the distance $45\\,\\text{m}$.\n\n**Reasonableness:** The speed is lower than $80\\,\\text{km/h}$ but more than half of it, because the car has time to brake for only about $23\\,\\text{m}$, a little over half of the $41\\,\\text{m}$ braking distance it needs. On a dry road ($9.0\\,\\text{m/s}^2$) the car would have stopped in $49.7\\,\\text{m}$ and would still have hit the moose, but much more slowly."
+      "solution": "**Given:** $v_0 = 80\\,\\text{km/h}$, reaction time $t_\\text{r} = 1.0\\,\\text{s}$, deceleration on the wet road $a = 6.0\\,\\text{m/s}^2$, distance to the moose $d = 45\\,\\text{m}$\n\n**Find:** the speed of the car $v$ at the moose in $\\text{km/h}$\n\n**Principle:** During the reaction time the car moves at a constant speed, so the reaction distance is $v_0\\,t_\\text{r}$. After that the deceleration is constant. The stopping distance $22.2\\,\\text{m} + 41.2\\,\\text{m} \\approx 63\\,\\text{m}$ is more than $45\\,\\text{m}$, so the car does not stop. From speed $v$ stopping would still need the braking distance $\\dfrac{v^2}{2a}$, so the whole braking distance is the distance braked up to the moose plus this remaining distance.\n\n**Formula:** $\\dfrac{v_0^2}{2a} = (d - v_0\\,t_\\text{r}) + \\dfrac{v^2}{2a}$, so $v = \\sqrt{v_0^2 - 2a\\,(d - v_0\\,t_\\text{r})}$\n\n**Conversions:** $80\\,\\text{km/h} = \\dfrac{80 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 22.22\\,\\text{m/s}$. The answer is finally converted back: $1\\,\\text{m/s} = 3.6\\,\\text{km/h}$.\n\n**Substitution:** $d - v_0\\,t_\\text{r} = 45\\,\\text{m} - 22.22\\,\\text{m} = 22.78\\,\\text{m}$ and $$\\begin{aligned} &v^2 = (22.22\\,\\text{m/s})^2 \\\\ &- 2 \\cdot 6.0\\,\\text{m/s}^2 \\cdot 22.78\\,\\text{m} \\\\ &= 220.5\\,\\text{m}^2/\\text{s}^2 \\end{aligned}$$, so $v = \\sqrt{220.5}\\,\\text{m/s} \\approx 14.85\\,\\text{m/s} \\approx 53.5\\,\\text{km/h}$\n\n**Answer:** $53\\,\\text{km/h}$, two significant figures like the reaction time $1.0\\,\\text{s}$, the deceleration $6.0\\,\\text{m/s}^2$ and the distance $45\\,\\text{m}$.\n\n**Reasonableness:** The speed is lower than $80\\,\\text{km/h}$ but more than half of it, because the car has time to brake for only about $23\\,\\text{m}$, a little over half of the $41\\,\\text{m}$ braking distance it needs. On a dry road ($9.0\\,\\text{m/s}^2$) the stopping distance would have been $49.7\\,\\text{m}$, so the car would still have hit the moose, but much more slowly."
     },
     {
       "id": "tehtavat",

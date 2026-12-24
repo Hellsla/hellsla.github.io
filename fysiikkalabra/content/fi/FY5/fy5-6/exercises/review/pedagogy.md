@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b3b3b2a98988051f
-SCOPE: delta added-exercise from 6686402cbc67b037 base 16be6589b711
+CONTENT-HASH: dca935b6432cce5d
 
 ## Blocking
-(none)
 
 ## Polish
-1. solutions.md fy5-6-L1-12, Tarkempi lasku: the solution moves to g = γM/r^2 and F = mg although Kaava symbolein shows only F = γMm/r^2. Add the two lines to Kaava symbolein, or compute F directly, so the symbol g does not appear unannounced.
-2. The Arvio päässä line "7·6·7 : 16 ≈ 18" is cryptic; write the factors and the powers of ten on two lines.
-3. The 10^24 distractor feedback is clear, but note that 7,2e23 N rounds to 10^24 only by the factor rule.
+- content/fi/FY5/fy5-6/exercises/solutions.md — several Periaate paragraphs state the equation before the diagram below them (e.g. L1-01) — place the `<svg>` before the sentence with the equation.
 
 ## Checked
-- F = 1,98e20 N is right; the distractors (1,98e18; 1,98e22; 7,2e23) each follow from a named slip.
-- Context is recognisable; it differs from L1-04 (period given) by asking for force.
-- Sanity check via F = mv^2/r (1,99e20 N) is a strong, correct confirmation.
-- The factor rule is shown in the solution.
-- Text only.
+- Read all exercises and solutions (in the lesson packet), plus the later L3-02 addition.
+- Counts and levels above the minimums; no task copies the worked example's calculation.
+- New diagrams (rendered): one gravitational force towards the named centre, v and a_n beside the body, nothing clipped; right body and central body in each.
+- L2-07 diagram draws F1 and F2 in ratio 1:4 with equal a_n, which supports the error analysis.
+- Diagrams are only in solutions, so no task is given away.
+- L3-02 now explains why air resistance is left out of the diagram.
+- Solutions are stepwise and followable.

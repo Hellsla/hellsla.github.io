@@ -99,11 +99,15 @@ def home():
             cable(f, 167, y, 227, y, 3)
             rcd(f, 250, y)
             f.tex(250, y - 40, r"30\,\text{mA}", "middle", w=74)
-            cable(f, 273, y, 486, y, 3)
+            cable(f, 273, y, 502, y, 3)
             f.tex(392, y - 26, name, "middle", w=150)
             icon(f, 528, y - 6)
         else:
-            cable(f, 167, y, 486, y, ph)
+            cable(f, 167, y, 492 if ph == 3 else 446, y, ph)
+            if ph == 1:                                       # the socket the kettle is plugged into
+                f.rect(446, y - 14, 28, 28, WHITE, INK, 2, 5); f.circle(460, y, 9, "none", INK, 1.5)
+                f.circle(456.5, y, 1.6, INK); f.circle(463.5, y, 1.6, INK)
+                f.path(f"M474,{y} q12,0 12,14 q0,18 14,18", stroke=INK, w=3)
             f.tex(392, y - 26, name, "middle", w=150)
             icon(f, 528, y + (6 if ph == 1 else 6))
     return f.svg()
@@ -173,7 +177,7 @@ def curve():
     ax.line(pts, HEAT, 3)
     f.tex(ax.X(t1 / 2), ax.Y(5.5), r"W_\text{verkko} = Pt", "middle", w=190, bg=True)
     for t, p, lab, anchor, dx, dy in ((0, 11, r"\text{varaus}\ 20\,\%", "start", 10, -22), (t1, 11, r"\text{varaus}\ 90\,\%", "middle", 0, -22),
-                                      (tend, P(tend), r"\text{varaus}\ 99\,\%", "middle", 0, -30)):
+                                      (tend, P(tend), r"\text{varaus}\ 99\,\%", "start", 10, -22)):
         ax.point(t, p, HEAT)
         f.tex(ax.X(t) + dx, ax.Y(p) + dy, lab, anchor, w=150, bg=True)
     return f.svg()
@@ -267,11 +271,52 @@ def task_house():
     ax = Axes(f, (84, 290), (470, 60), x=(18, 22), y=(0, 8), xticks=[18, 19, 20, 21, 22],
               yticks=[1, 2, 3, 4, 5, 6, 7, 8], xlabel=r"t\ (\text{h})", ylabel=r"P\ (\text{kW})",
               xfmt=lambda v: str(int(round(v))))
+    f.tex(84, 314, "18", "middle")   # Axes draws no number at the start of a time axis that does not begin at 0
     ax.line([(18, 2), (19, 2), (19, 5), (20, 5), (20, 7), (21, 7), (21, 3), (22, 3)], HEAT, 3)
     return f.svg()
 
 
-FIGURES = {"hero": hero, "koti": home, "vaiheet": phases, "kayra": curve, "lataus-ex": task_curve, "talo-ex": task_house}
+# --- theory: where the heating power goes, a coiled extension cord and a loose joint --------------------------
+def liitos():
+    """fy6-16: kela 0,57 Ω, liitos 0,10 Ω, I = 10 A → R I² = 57 W ja 10 W."""
+    I, Rk, Rj = 10.0, 0.57, 0.10
+    assert abs(Rk * I * I - 57) < 1e-9 and abs(Rj * I * I - 10) < 1e-9
+    f = Fig("fy616-liitos", 590, "Kaksi periaatekuvaa, ei mittakaavassa. Molemmissa virta on 10 ampeeria. Ylempi: kelalle "
+            "kierretty 25 metrin jatkojohto, jonka johtimien resistanssi on 0,57 ohmia. Johtoon tuleva teho 57 wattia jakautuu "
+            "koko pituudelle. Alempi: pistorasian löystynyt liitos, jonka kosketusresistanssi on 0,10 ohmia. Teho on vain "
+            "10 wattia, mutta se keskittyy herneen kokoiseen kosketuskohtaan.")
+    f.tex(12, 20, r"\text{Kelalla oleva jatkojohto}", "start")
+    cx, cy = 150, 164
+    f.circle(cx, cy, 112, "#e9ecef", IRON, 4)
+    for r in (100, 89, 78, 67, 56):
+        f.circle(cx, cy, r, "none", HEAT, 7)
+    f.circle(cx, cy, 44, "#c4ccd4", IRON, 4); f.circle(cx, cy, 9, INK)
+    f.path(f"M{cx + 100},{cy} C{cx + 118},{cy + 70} {cx + 60},{cy + 128} {cx - 40},{cy + 134}", "none", HEAT, 7)
+    f.rect(cx - 80, cy + 122, 40, 24, INK, None, rx=5)
+    f.tex(292, 76, r"25\,\text{m},\ R = 0{,}57\,\Omega", "start")
+    f.tex(292, 118, r"I = 10\,\text{A}", "start")
+    f.tex(292, 166, r"P = R I^2", "start")
+    f.tex(292, 208, r"P \approx 57\,\text{W}", "start", HOT, size=30)
+    f.tex(292, 252, r"\text{koko 25 m:n matkalle}", "start", HOT)
+    f.line(12, 320, 588, 320, RULE, 1.5, "6 6")
+    f.tex(12, 348, r"\text{Löystynyt liitos}", "start")
+    # ruuviliitin, jossa johdin koskettaa vain pienestä kohdasta
+    f.rect(52, 420, 196, 130, "#e9ecef", IRON, 4, 10)
+    f.rect(72, 500, 156, 34, "#c4ccd4", IRON, 3, 3)
+    f.rect(130, 380, 40, 72, "#c4ccd4", IRON, 3, 3)
+    f.line(130, 392, 170, 402, IRON, 3); f.line(130, 412, 170, 422, IRON, 3); f.line(130, 432, 170, 442, IRON, 3)
+    f.path("M20,478 L112,478 C140,478 140,492 150,494 C162,492 162,478 190,478 L228,478", "none", COPPER, 16)
+    f.circle(150, 500, 22, HEAT_LIGHT, None)
+    f.circle(150, 500, 11, HOT, None)
+    f.tex(292, 390, r"R_\text{k} = 0{,}10\,\Omega", "start")
+    f.tex(292, 432, r"I = 10\,\text{A}", "start")
+    f.tex(292, 480, r"P = R_\text{k} I^2", "start")
+    f.tex(292, 522, r"P = 10\,\text{W}", "start", HOT, size=30)
+    f.tex(292, 562, r"\text{herneen kokoinen kohta}", "start", HOT)
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "koti": home, "vaiheet": phases, "kayra": curve, "lataus-ex": task_curve, "talo-ex": task_house, "liitos": liitos}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "hero": "decorative",
@@ -280,4 +325,5 @@ REUSE = {
     "kayra": "reveals: the model charging curve, 11 kW from 20 % to 90 % in about 4,5 h, then falling to 99 % at 6,0 h",
     "lataus-ex": "safe: a charge's (t, P) graph, 11 kW for 0-2,0 h and 5,5 kW for 2,0-3,0 h, no energy written",
     "talo-ex": "safe: a house's (t, P) graph 18-22 h, steps 2, 5, 7 and 3 kW, no energy or cost written",
+    "liitos": "reveals: 57 W spread over a coiled 25 m cord against 10 W in a pea-sized loose joint at 10 A",
 }

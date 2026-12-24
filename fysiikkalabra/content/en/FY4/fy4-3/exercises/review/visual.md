@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 404ccc25fca3a2a7
+CONTENT-HASH: 42562ddaf06692ab
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None new. Round 1's polish (double use of $\Sigma F$ in the sensor task) is fixed: the readings are now $F_1 + F_2 + F_3$ and $\Sigma F$ means only the net force.
+- [Minor] 4-3 (L1-03) Given — "skater on the board" beside "towards the boards" — "on the boards".
+- [Minor] 4-10 (L2-01) — Sijoitus ends in $13\,\text{N}$ while Vastaus now says $13.0\,\text{N}$ with three significant figures — write $13.0\,\text{N}$ in Sijoitus too.
+- [Minor] 4-23 Answer a) — "from the moment … that is, from the moment" repeats — "…, that is, from $t = 4.0\,\text{s}$ on".
+- [Minor] 4-22 figure at 360 px — the two-panel labels are small, subscripts about 6–7 px — enlarge the labels if the figure is next edited.
 
 ## Checked
-- Round 2 delta (solutions.md, task 4-23 Formula and Substitution). Opened content/en/FY4/fy4-3/review/shots/fy4-3-open-exercises-L3-1280-6.png (cart/horse Formula, unchanged neighbour) and fy4-3-open-exercises-L3-1280-7.png (4-23 table, Given, Find, Principle, start of the new Formula).
-- The new Formula chain reads: mean of readings, then first law $\Sigma F = F_\text{av} - F_\text{f} = 0$, then solved form; Substitution now starts from "the sum of the readings". Layout fine, nothing clipped. Hash unchanged at end.
+- Own captures from preview/en (screenshot.py not run).
+- 4-3, 4-22, 4-23 solutions at 390; 4-4 and 4-10 solution parts at 390; diagrams of 4-14, 4-22, 4-23 at 360 px, 2x (F_W, F_av, F_f render).
+- 360 and 390: no .katex-error or overflow. The 4-9 choice feedback was read in the diff only; 1280 px not captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

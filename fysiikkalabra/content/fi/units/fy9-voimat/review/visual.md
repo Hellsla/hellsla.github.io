@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 023f329747ad7984
+CONTENT-HASH: cec7480ebf9a0139
 
-Delta review of both changes after the merge.
+Delta review (23.12.2026) of the pushed air-resistance force in lentopallo and the car diagram of s4 (force named with its side); the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,5 +10,7 @@ None.
 None.
 
 ## Checked
-- Merged source: main's glare-ice paragraph (Sovella solutions) and this branch's limiting-angle changes (20°, key, tolerance) are both in place and consistent.
-- No new captures after the merge: main's change judged from source and main's visual report (PASS, no open Blocking); own change was checked earlier on 360 px captures.
+- 360 px captures, theory card, s4 with model answer and diagram, lentopallo: F_v tip on the body, nothing overlaps.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

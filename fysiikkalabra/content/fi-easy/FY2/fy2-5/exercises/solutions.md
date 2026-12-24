@@ -239,7 +239,7 @@ Kun hyötysuhde laskee, kulutus kasvaa. Sama hyötyenergia pitää saada suuremm
 **Periaate:** Malli: polttoaineesta vapautuva energia on $E_\text{sisään} = Hm$. Siitä vain osa $\eta$ tulee hyötyenergiaksi, $E_\text{hyöty} = \eta H m$. Mitä pienempi lämpöarvo ja hyötysuhde ovat, sitä suurempi massa tarvitaan. Malli on yksinkertainen: kattilan hyötysuhteen oletetaan pysyvän vakiona.
 **Kaava:** $E_\text{sisään} = Hm$ ja $\eta = \dfrac{E_\text{hyöty}}{E_\text{sisään}}$, joten $E_\text{hyöty} = \eta H m$ ja $m = \dfrac{E_\text{hyöty}}{\eta H}$; $\Delta m = m_\text{puu} - m_\text{pelletti} = \dfrac{E_\text{hyöty}}{\eta_\text{puu} H_\text{puu}} - \dfrac{E_\text{hyöty}}{\eta_\text{pelletti} H_\text{pelletti}}$
 **Muunnokset:** Ei tarvita: energia on megajouleina ja lämpöarvot ovat megajouleina kilogrammaa kohti. Prosentit suhdelukuina ovat $70\,\% = 0{,}70$, $85\,\% = 0{,}85$ ja $90\,\% = 0{,}90$.
-**Sijoitus:** $m_\text{puu} = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg}$, $m_\text{pelletti} = \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 2491\,\text{kg}$ ja $m_\text{öljy} = \dfrac{36\,000\,\text{MJ}}{0{,}90 \cdot 40{,}6\,\tfrac{\text{MJ}}{\text{kg}}} = 985\,\text{kg}$. Erotus on $\Delta m = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} - \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg} - 2491\,\text{kg} = 938\,\text{kg}$.
+**Sijoitus:** $m_\text{puu} = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg}$, $m_\text{pelletti} = \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 2491\,\text{kg}$ ja $m_\text{öljy} = \dfrac{36\,000\,\text{MJ}}{0{,}90 \cdot 40{,}6\,\tfrac{\text{MJ}}{\text{kg}}} = 985\,\text{kg}$. Erotus on $\Delta m = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} - \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 3428{,}6\,\text{kg} - 2491{,}3\,\text{kg} = 937\,\text{kg}$.
 **Vastaus:** vastauslaatikkoon kohdan b) tulos $940\,\text{kg}$.
 
 a) Puuta kuluu $3400\,\text{kg}$, pellettejä $2500\,\text{kg}$ ja öljyä $990\,\text{kg}$.
@@ -277,7 +277,7 @@ Arvio: bensiinillä on yli $40\,\text{MJ}$ kilogrammaa kohti, mutta sitä on vai
 
 ## fy2-5-L2-09
 **Annettu:** bensiinin massa $m_\text{b} = 12\,\text{kg}$; lämpöarvot luetaan kuvasta: bensiini $H_\text{b} = 43\,\tfrac{\text{MJ}}{\text{kg}}$, polttopuu $H_\text{p} = 15\,\tfrac{\text{MJ}}{\text{kg}}$
-**Kysytty:** polttopuun massa $m_\text{p}$, kun energia on yhtä suuri
+**Kysytty:** polttopuun massa $m_\text{p}$, josta vapautuu yhtä paljon energiaa kuin bensiinistä
 **Periaate:** Kummastakin polttoaineesta vapautuu energiaa $E = Hm$. Energioiden pitää olla yhtä suuret. Lasketaan ensin bensiinin energia. Sitten lasketaan, kuinka paljon polttopuuta tarvitaan.
 **Kuvaajan lukeminen:** Lämpöarvot on kirjoitettu pylväiden päihin. Bensiinin pylvään päässä on $43$ ja polttopuun pylvään päässä $15$. Akselin yksikkö on $\text{MJ/kg}$. Siis $H_\text{b} = 43\,\tfrac{\text{MJ}}{\text{kg}}$ ja $H_\text{p} = 15\,\tfrac{\text{MJ}}{\text{kg}}$.
 **Kaava:** $E = Hm$ kummallekin polttoaineelle ja energioiden on oltava yhtä suuret, $E_\text{p} = E_\text{b}$, joten $H_\text{p}m_\text{p} = H_\text{b}m_\text{b}$ ja $m_\text{p} = \dfrac{H_\text{b}m_\text{b}}{H_\text{p}}$
@@ -301,4 +301,4 @@ Arvio: bensiinillä on yli $40\,\text{MJ}$ kilogrammaa kohti, mutta sitä on vai
 
 **Vastaus:** $10^{3}\,\text{MJ}$.
 
-**Järkevyys:** Bensiinitankillinen sisältää noin $1{,}6\,\text{GJ}$ (oppitunnin energiatikapuut), mikä sopii tulokseen $1{,}6 \cdot 10^{3}\,\text{MJ}$. Kun kulutus on $6\,\textsf{l}$ per $100\,\text{km}$, tankillinen riittää noin $800\,\text{km}$:n matkalle, mikä on autolle uskottava.
+**Järkevyys:** Bensiinitankillinen sisältää noin $1{,}6\,\text{GJ}$ (luvun *Energian muuntuminen ja yksikkö joule* kuva), mikä sopii tulokseen $1{,}6 \cdot 10^{3}\,\text{MJ}$. Kun kulutus on $6\,\textsf{l}$ per $100\,\text{km}$, tankillinen riittää noin $800\,\text{km}$:n matkalle, mikä on autolle uskottava.

@@ -1,6 +1,6 @@
 # Acceleration of free fall: $v = g\,t$
 
-> **Why** did a hammer and a feather hit the Moon's surface together when the astronaut dropped them at the same time, even though on Earth a feather drifts slowly down?
+> **How** do a hammer and a feather fall when an astronaut drops them on the Moon at the same time, and why does a feather drift slowly down on Earth?
 
 <svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: an astronaut on the grey surface of the Moon against a black sky, with the lunar module behind and the Earth in the sky. The astronaut has dropped a hammer and a feather at the same time; faint in-between images show that they are at the same height at every moment and that the gaps between the images grow during the fall." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-6-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>

@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d052dda5017415df
+CONTENT-HASH: 972a6b32ff645323
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json (fy4-15-L2-11) — carried over: the order-of-magnitude rule follows the question — put the two rule sentences first.
+- exercises.json (fy4-15-L2-08) — carried over: "suuruusluokaltaan" differs in meaning from L2-11 (power of ten) — ask "Kuinka suuri on sähköteho suunnilleen? Valitse lähin arvo."
+- solutions.md (fy4-15-L2-10) — carried over: state the graph reading accuracy that justifies a two-figure ratio.
 
 ## Checked
-Delta review: only the changed order-of-magnitude sentence in the listed task text was reviewed (diff against origin/main). The wording is understandable in selkosuomi.
-L2-11: 1,7·10^3 W gives 10^3 W; distractors consistent. Followable; no disclosure.
+- Diff: the conditional "Jos hyötysuhde pysyisi samana" now states explicitly what would be cubic; correct and clearer.
+- Delta review judged on the changed lines; the rest rests on the earlier PASS.

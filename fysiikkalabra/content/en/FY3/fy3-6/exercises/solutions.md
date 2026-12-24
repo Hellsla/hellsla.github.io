@@ -79,7 +79,7 @@ $$
 ## fy3-6-L2-01
 **Given:** hot water $m_1 = 160\,\text{g}$, $T_1 = 95\,{}^\circ\text{C}$; cold water $m_2 = 40\,\text{g}$, $T_2 = 8.0\,{}^\circ\text{C}$; both are water, no heat losses
 **Find:** the equilibrium temperature $T$
-**Principle:** Energy is conserved: when no heat is transferred to the mug or the air, the heat given out by the hot water is equal to the heat received by the cold water. At the end both have the same temperature $T$.
+**Principle:** No heat is transferred to the mug or the air, so by conservation of energy the heat given out by the hot water is equal to the heat received by the cold water. At the end both have the same temperature $T$.
 **Formula:** $$\begin{aligned} Q_\text{out} &= Q_\text{in} \\
 Q &= c m \Delta T \\
 c m_1 (T_1 - T) &= c m_2 (T - T_2) \\
@@ -98,7 +98,7 @@ $$
 ## fy3-6-L2-02
 **Given:** power $P = 100\,\text{W}$, mass of the object $m = 0.50\,\text{kg}$, temperature as a function of time in the graph; all the energy of the heater is transferred to the object
 **Find:** the specific heat capacity of the metal $c$
-**Principle:** Energy is conserved: when all the energy of the heater is transferred to the object, the energy $Pt$ supplied by the heater in the time $t$ is equal to the heat needed to heat the object, $cm\Delta T$. The graph gives the time and the change in temperature.
+**Principle:** All the energy of the heater is transferred to the object, so by conservation of energy the energy $Pt$ supplied by the heater in the time $t$ is equal to the heat needed to heat the object, $cm\Delta T$. The graph gives the time and the change in temperature.
 **Reading the graph:** The line starts at the grid intersection $(0\,\text{s};\ 20\,{}^\circ\text{C})$ and ends at the intersection $(180\,\text{s};\ 60\,{}^\circ\text{C})$. So the heating time is $t = 180\,\text{s} - 0\,\text{s} = 180\,\text{s}$ and the change in temperature is $\Delta T = 60\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 40\,\text{K}$.
 **Formula:** $$\begin{aligned} E &= P t \\
 Q &= c m \Delta T \\
@@ -211,11 +211,9 @@ Line 2: $Q = c m \Delta T$ is correct, because the state of matter of the plate 
 
 Line 3: $450 \cdot 3.0 = 1350$ and $1350 \cdot (-180) = -243\,000$, so $Q = -243\,000\,\text{J}$ is correct.
 
-Line 4 is wrong, because a negative amount of heat is possible: it tells that the plate gives out energy.
+Line 4 is correct: a negative amount of heat means that the plate gives out energy, so the plate gives out $243\,\text{kJ}$ to the surroundings.
 
-Correct: the plate gives out $243\,\text{kJ}$ to the surroundings.
-
-Check: the plate cools, so its internal energy decreases and it cannot receive energy at the same time. The correct answer is line 4.
+Check: the plate cools, so its internal energy decreases and energy is transferred from the plate to the surroundings. There is no error in the calculation.
 
 ## fy3-6-L3-01
 **Given:** water $m_\text{w} = 20\,\text{kg}$, $T_\text{w} = 10\,{}^\circ\text{C}$, target $T = 40\,{}^\circ\text{C}$, $c_\text{w} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; stones $T_\text{s} = 300\,{}^\circ\text{C}$, $c_\text{s} = 800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; no losses and no vaporisation
@@ -252,7 +250,8 @@ $$
 **Find:** the volume of sand $V_\text{s}$ that stores as much energy as the water store
 **Principle:** When the heat $Q = c m \Delta T$ is transferred to the store, its internal energy increases by the same amount, and when it cools it gives out the same energy. When $Q$ and $\Delta T$ are the same, the heat capacities $c m$ are the same. The volume is obtained from the mass with the help of the density.
 **Formula:** $$\begin{aligned} Q_\text{s} &= Q_\text{w} \\
-c_\text{s} m_\text{s} \Delta T &= c_\text{w} m_\text{w} \Delta T \qquad (Q = c m \Delta T) \\
+c_\text{s} m_\text{s} \Delta T &= c_\text{w} m_\text{w} \Delta T \\
+&{}\qquad (Q = c m \Delta T) \\
 m_\text{s} &= \dfrac{c_\text{w} m_\text{w}}{c_\text{s}} \\
 \rho_\text{s} &= \dfrac{m_\text{s}}{V_\text{s}} \\
 V_\text{s} &= \dfrac{m_\text{s}}{\rho_\text{s}}
@@ -311,7 +310,7 @@ In the same way for the other intervals: the quantities of heat are $16.2$, $12.
 
 c) All six values of $k$ are between $0.58\ldots 0.61\,\tfrac{\text{W}}{\text{K}}$, that is, within $3\,\%$ of their mean, although the power falls from $36.7\,\text{W}$ to $8.59\,\text{W}$.
 
-The model fits the measurements well; the small differences come from the $0.1\,{}^\circ\text{C}$ precision of the temperature readings.
+The model fits the measurements well; the small differences come from measurement uncertainty.
 
 The cooling slows down because the power given out is directly proportional to the difference in temperature from the room: as the temperature of the water falls, the difference becomes smaller and the power falls in the same ratio.
 

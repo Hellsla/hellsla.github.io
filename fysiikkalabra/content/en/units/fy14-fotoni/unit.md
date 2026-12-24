@@ -24,7 +24,7 @@ You do not do every station: your teacher agrees the stations with Fotoni, and i
 | --- | --- | --- | --- |
 | Photoelectric effect | Prediction 1 and the section on the photoelectric effect | Station: photoelectric effect | The fit and the worked example |
 | Charge-to-mass ratio | Prediction 2 and the section on the electron beam | Station: charge-to-mass ratio | The $e/m$ task (optional) |
-| Double slit | Prediction 3, the section on the double slit and Fotoni's double-slit video, about $7\ \text{min}$ | Station: double slit and single photons | The task on the spacing of the bands |
+| Double slit | Prediction 3, the section on the double slit and [Fotoni's double-slit video](https://www.youtube.com/watch?v=7gG_O71ViCo) (in Finnish), about $7\ \text{min}$ | Station: double slit and single photons | The task on the spacing of the bands |
 | Hot filament | Prediction 4 and the section on the hot filament | Station: hot filament | *What the stations show* |
 | Spectra | The section on the hot filament and spectra | Station: spectra | *What the stations show* |
 | Oil drops | The section on Millikan's oil drops | Station: oil drops | *What the stations show* |
@@ -413,7 +413,7 @@ k_\text{min} &= \frac{1.58\ \text{V} - 0.57\ \text{V}}{2.60 \cdot 10^{14}\ \text
 
 <!-- vaihe -->
 
-**Reasonableness:** The accepted value ${6.626 \cdot 10^{-34}\ \text{J} \cdot \text{s}}$ differs from the result by ${0.275 \cdot 10^{-34}\ \text{J} \cdot \text{s}}$, a little more than the unrounded ${\Delta h = 0.246 \cdot 10^{-34}\ \text{J} \cdot \text{s}}$ and less than the rounded ${0.3 \cdot 10^{-34}\ \text{J} \cdot \text{s}}$. So the result agrees with it only just, at the edge of the uncertainty. The two extreme lines through the end points are a rough method, and the interval they give is not symmetric about the fit, so $\Delta h$ is an estimate, not an exact limit. The intercept gives ${W = -e\,b \approx 1.34\ \text{eV}}$, positive and of the order of one electronvolt, as a work function should be. Possible systematic errors: an LED gives a band of wavelengths, not one exact wavelength, and it is hard to decide when the current is exactly zero.
+**Reasonableness:** The accepted value ${6.626 \cdot 10^{-34}\ \text{J} \cdot \text{s}}$ differs from the result by ${0.275 \cdot 10^{-34}\ \text{J} \cdot \text{s}}$, a little more than the unrounded ${\Delta h = 0.246 \cdot 10^{-34}\ \text{J} \cdot \text{s}}$ and less than the rounded ${0.3 \cdot 10^{-34}\ \text{J} \cdot \text{s}}$. So the result agrees with it only just, at the edge of the uncertainty. The two extreme lines through the end points are a rough method, and the interval they give is not symmetric about the fit, so $\Delta h$ is an estimate, not an exact limit. The intercept gives ${W = -e\,b \approx 1.34\ \text{eV}}$, positive and of the order of one electronvolt, as a work function should be. A possible systematic error is that an LED gives a band of wavelengths, not one exact wavelength. It is also hard to decide when the current is exactly zero: if the reading jumps, this is a random error.
 
 ## Writing a lab report in English {Report}
 

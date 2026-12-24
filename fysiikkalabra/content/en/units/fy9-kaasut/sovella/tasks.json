@@ -336,7 +336,7 @@
             {
               "key": "uncertainty",
               "points": 2,
-              "detail": "The steepest and the least steep line that still pass through all the uncertainty bars give about $-265\\,{}^\\circ\\text{C}$ and $-294\\,{}^\\circ\\text{C}$, so $\\theta_0 \\approx (-279 \\pm 15)\\,{}^\\circ\\text{C}$; the uncertainty is large because the line is extended almost four times the length of the measurement range."
+              "detail": "The steepest and the least steep line that still pass through all the uncertainty bars give about $-265\\,{}^\\circ\\text{C}$ and $-294\\,{}^\\circ\\text{C}$, so $\\theta_0 \\approx (-279 \\pm 15)\\,{}^\\circ\\text{C}$; the uncertainty is large because the line is extended about four times the length of the measurement range."
             },
             {
               "key": "conclusion",

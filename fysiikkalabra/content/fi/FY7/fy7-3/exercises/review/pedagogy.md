@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5e14cfdc65bf0e28
+CONTENT-HASH: ef39a35f5a600895
 
 ## Blocking
 - none
@@ -8,7 +8,10 @@ CONTENT-HASH: 5e14cfdc65bf0e28
 - none
 
 ## Checked
-- L2-05: slope renamed A → k in the task, solution (Periaate, Kuvaajan lukeminen, Kaava, Muunnokset) and answers.py comment; no leftover A.
-- k now matches the lesson's notation (B = kI + B0, μ0 = kl : N), which helps the student transfer the method.
-- Values, units, answer and tolerance are unchanged; the level and task form are unaffected.
-- Capture #38 shows the task with k, readable on a phone.
+- All new `mistakes` values recomputed (L1-01…05, L2-01…04, L3-01…03, L3-05): each follows from the error its feedback names.
+- Feedback gives a cue or check question, never the correct value.
+- L2-03 (1.25, 5) and L2-04 (0, 40): feedback fits each route to the value.
+- L3-05: the three errors (area, coil length) are distinct and lie outside the close band.
+- L3-01 c) 'approaches 90° but never reaches it' sharpens the question without giving the reason.
+- Electric/magnetic field and L1-09 turn-density choice feedback address the misconception correctly.
+- Levels, answers, tolerances and figures unchanged; no full review needed.

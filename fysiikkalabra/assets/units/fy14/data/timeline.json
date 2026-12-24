@@ -693,7 +693,7 @@
     {
       "id": "bethe-1938",
       "year": 1938,
-      "date": "1938-03-17",
+      "date": null,
       "era": "modern-physics",
       "theme": "science",
       "title": "Bethe explains the Sun's energy",
@@ -1306,8 +1306,8 @@
       "date": "1958-05-16",
       "era": "nuclear-age",
       "theme": "science",
-      "title": "ZETA's neutrons were not fusion",
-      "text": "Basil Rose's measurements showed that ZETA's neutrons flew mainly in one direction, which changed when the current was reversed. True fusion would send neutrons in all directions. The neutrons came from ions accelerated by plasma instabilities. Cockcroft published a retraction. The lesson was painful but useful: instabilities, not only temperature, decide whether a plasma can produce fusion.",
+      "title": "ZETA's neutrons did not come from a hot plasma",
+      "text": "Basil Rose's measurements showed that ZETA's neutrons had more energy in one direction, and that this direction changed when the current was reversed. In a hot plasma the neutrons would have the same average energy in all directions. The neutrons came from ions accelerated by plasma instabilities. Cockcroft published a retraction. The lesson was painful but useful: instabilities, not only temperature, decide whether a plasma can produce fusion.",
       "people": [
         "Basil Rose",
         "John Cockcroft"
@@ -1538,7 +1538,7 @@
       "era": "tokamak-race",
       "theme": "device",
       "title": "PLT begins operation",
-      "text": "The Princeton Large Torus was declared operational. To heat its plasma beyond what the current alone could do, the team added neutral beam injection: beams of fast neutral atoms shot into the plasma. Early tests heated poorly because metal impurities radiated the energy away, so the team replaced the aluminium limiter with graphite.",
+      "text": "The Princeton Large Torus was declared operational. To heat its plasma beyond what the current alone could do, the team added neutral beam injection: beams of fast neutral atoms shot into the plasma. Early tests heated poorly because metal impurities radiated the energy away, so the team replaced the metal limiter with graphite.",
       "people": [
         "Edwin Kintner"
       ],
@@ -1662,7 +1662,7 @@
       "people": [],
       "country": "Germany",
       "place": "Garching",
-      "facility": "asdex-upgrade",
+      "facility": "asdex",
       "biography": null,
       "sources": [
         {
@@ -2490,7 +2490,7 @@
       "era": "cooperation",
       "theme": "device",
       "title": "WEST's 22-minute plasma",
-      "text": "The WEST tokamak at Cadarache kept a plasma going for 1,337 seconds, more than 22 minutes, at the time a new record for a tokamak. It ran at lower temperatures than a reactor would, but its tungsten walls and cooling systems coped with the long heat load. Such tests show whether ITER-type components survive real conditions.",
+      "text": "The WEST tokamak at Cadarache kept a plasma going for 1,337 seconds, more than 22 minutes, which the CEA called a world record. It ran at lower temperatures than a reactor would, but its tungsten walls and cooling systems coped with the long heat load. Such tests show whether ITER-type components survive real conditions.",
       "people": [],
       "country": "France",
       "place": "Cadarache",
@@ -2618,7 +2618,7 @@
       "era": "cooperation",
       "theme": "device",
       "title": "Two-thirds of ITER's core in place",
-      "text": "With the sixth of nine vacuum vessel modules lowered into the pit, ITER reported that about two-thirds of the tokamak core was in place, nearly six months ahead of its new schedule. The last module is expected in 2027. After many years of delays, assembly is now advancing steadily, but deuterium–tritium operation is still planned only for 2039.",
+      "text": "With the sixth of nine vacuum vessel modules lowered into the pit, ITER reported that about two-thirds of the tokamak core was in place, nearly six months ahead of its new schedule. The seventh module followed in late November 2026, and the last one is expected in 2027. After many years of delays, assembly is now advancing steadily, but deuterium–tritium operation is still planned only for 2039.",
       "people": [],
       "country": "France",
       "place": "Saint-Paul-lez-Durance",

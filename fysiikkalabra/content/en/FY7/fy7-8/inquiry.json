@@ -104,8 +104,8 @@
       "stage": "tutki",
       "type": "sim",
       "text": "A power plant sends power to a city along a power line. Choose the transmission voltage, the power and the length of the line, and watch how large a share of the power becomes internal energy in the line.",
-      "howto": "Adjust the transmission voltage $U$, the transmitted power $P$ and the length of the line $l$. On the left of the picture is the power plant with its step-up transformer, in the middle the power line, and on the right the step-down transformer and the city. The line turns the redder, the larger the share of the power that becomes internal energy in it. The *bars* under the picture show the power that arrives (green) and the power loss (orange) on the same scale. From the Readings row you see the current of the line, its resistance and the turns ratio of the step-up transformer.",
-      "model": "The model treats the transmission in a simplified way as transmission along two conductors: the power $P$ is sent by the power plant at the voltage $U$, and the total resistance of the conductors is $R = 0.040\\,\\tfrac{\\Omega}{\\text{km}} \\cdot l$. The real transmission grid is three-phase, but the dependence of the loss on the current is the same. The voltage of the generator is always $20\\,\\text{kV}$, and the transformers are assumed to be ideal. If the power loss would be greater than the power sent, the transmission is not possible, and the model says so. The readings are values calculated by the model, not measurements.",
+      "howto": "Adjust the transmission voltage $U$, the transmitted power $P$ and the length of the line $l$. On the left of the picture is the power plant with its step-up transformer, in the middle the power line, and on the right the step-down transformer and the city. The line turns the redder, the larger the share of the power that becomes internal energy in it. The *bars* under the picture show the power that arrives (green) and the power loss (orange) on the same scale. From the Readings row you see the current of the line, its resistance and the turns ratio of the step-up transformer. *View* chooses the transformer or the power line. In the transformer you adjust the turns of the coils and the load resistance.",
+      "model": "The model treats the transmission in a simplified way as transmission along two conductors: the power $P$ is sent by the power plant at the voltage $U$, and the total resistance of the conductors is $R = 0.040\\,\\tfrac{\\Omega}{\\text{km}} \\cdot l$. The real transmission grid is three-phase, but the dependence of the loss on the current is the same. The voltage of the generator is always $20\\,\\text{kV}$, and the transformers are assumed to be ideal. If the power loss would be greater than the power sent, the transmission is not possible, and the model says so. The readings are values calculated by the model, not measurements. The transformer is ideal, and the flux drawn in the core is an illustration. If the secondary voltage is raised while the resistance of the load stays the same, both the current and the power increase.",
       "calc": "The current of the line is obtained from the power and the transmission voltage, $I = P : U$, and the power that becomes internal energy in the line is\n\n$$P_\\text{h} = R I^2$$\n\nThe power that arrives is $P_\\text{arriving} = P - P_\\text{h}$, and the share of the loss is $P_\\text{h} : P$. The turns ratio of the step-up transformer is $N_2 : N_1 = U : 20\\,\\text{kV}$."
     },
     {
@@ -115,16 +115,19 @@
       "title": "Experiment 1: only the transmission voltage changes",
       "intro": "Test prediction 2. The power is $200\\,\\text{MW}$ and the length of the line $150\\,\\text{km}$; change only the transmission voltage. Record at least the voltages $100\\,\\text{kV}$, $200\\,\\text{kV}$ and $400\\,\\text{kV}$, and if you wish also $50\\,\\text{kV}$. Compare how the current and the power loss change when the voltage doubles.",
       "initial": {
+        "nakyma": "linja",
         "U": 100,
         "P": 200,
         "l": 150
       },
       "locked": [
+        "nakyma",
         "P",
         "l"
       ],
       "vary": "U",
       "names": {
+        "nakyma": "view",
         "U": "transmission voltage",
         "P": "power",
         "l": "length of line"
@@ -309,7 +312,7 @@
       "type": "explain",
       "title": "3. Explain: the transformer in the power grid",
       "prompt": "Explain how a transformer changes a voltage. Also explain why the power grid uses alternating current and not direct current, when the voltage has to be changed on the way from the power plant to the home.",
-      "model": "The alternating current in the primary coil produces in the iron core a magnetic flux that changes in time with the current. The iron core guides the flux through the secondary coil as well, and the changing flux induces an equal voltage in every turn of the secondary coil. Therefore the voltage of a coil is proportional to its number of turns, and in an ideal transformer $U_1 : U_2 = N_1 : N_2$. Power is conserved, so when the voltage increases, the current decreases. Direct current produces a constant flux, which does not induce a voltage, so a transformer does not work with direct current. An alternating voltage can be raised with transformers to high voltage for the transmission, when the current and the losses $P_\\text{h} = R I^2$ are small, and lowered at the destination to the $230\\,\\text{V}$ of the sockets in homes.",
+      "model": "The alternating current in the primary coil produces in the iron core a magnetic flux that changes in time with the current. The iron core guides the flux through the secondary coil as well, and the changing flux induces an equal voltage in every turn of the secondary coil. Therefore the voltage of a coil is proportional to its number of turns, and in an ideal transformer $U_1 : U_2 = N_1 : N_2$. Power is conserved, so at the same power the current is smaller on the side with the higher voltage. Direct current produces a constant flux, which does not induce a voltage, so a transformer does not work with direct current. An alternating voltage can be raised with transformers to high voltage for the transmission, so that the current and the losses $P_\\text{h} = R I^2$ are small, and lowered at the destination to the $230\\,\\text{V}$ of the sockets in homes.",
       "criteria": [
         "I say that the alternating current in the primary coil produces in the iron core a changing magnetic flux that passes through the secondary coil.",
         "I explain that the changing flux induces in the secondary coil a voltage that is proportional to the number of turns.",

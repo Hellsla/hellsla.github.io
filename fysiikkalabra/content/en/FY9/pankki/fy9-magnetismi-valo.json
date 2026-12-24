@@ -328,7 +328,7 @@
      "feedback": "The whole intensity passes through only when $\\theta = 0^\\circ$ or $180^\\circ$."
     },
     {
-     "text": "$0.5$, because the angle is half of a right angle.",
+     "text": "$0.5$, because the angle is half of a straight angle, $180^\\circ$.",
      "feedback": "According to the graph, the fraction $0.5$ is reached at about $\\theta = 45^\\circ$. At $90^\\circ$ the fraction is smaller."
     },
     {

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d9bf88cc467f4846
+CONTENT-HASH: 91a3f1dbd88fd737
 
 ## Blocking
 (none)
@@ -8,6 +8,7 @@ CONTENT-HASH: d9bf88cc467f4846
 (none)
 
 ## Checked
-- Delta round 2: fy7-11-L1-05 Kaava first row split into two lines (&+ continuation); no maths, numbers or answers changed.
-- Derivation order (basic law, derived formula, Sijoitus) and the formula used in Sijoitus unchanged.
-- Layout-only change; layout checks green. Hash identical at start and end.
+- Delta only: common-mistake feedback added to exercises; values match the described slips.
+- Feedback repairs the misconception (sines not angles, antisolar point, second face normal) without stating the answer.
+- Mistake values do not fall within any answer tolerance.
+- Language checked: en. Hash 91a3f1dbd88fd737 at start and end.

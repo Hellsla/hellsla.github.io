@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5e4db0f7a7bebc33
+CONTENT-HASH: 87fbc103f4f00f1e
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] Ennuste 2 option thumbnails — tick numbers and axis labels are small (about 7 px at 1280 px in two columns); acceptable as option sketches.
+- [Minor] inquiry.json line 186 — "Kokonaismassa ei ole suoraan verrannollinen." lacks its object — write "... ei ole suoraan verrannollinen tilavuuteen."
 
 ## Checked
-- stage-ennusta-390-2: three option figures inside clickable rows, no clipping or overflow; graphs match their option texts (shallower, steeper, offset).
-- open-ennusta-1280-2: two-column option grid, feedback opens inside the card, layout intact.
-- Changed feedback texts read in the diff: short sentences, units in LaTeX ($2{,}70\,\text{g/cm}^3$), clear for S2 readers.
+- batch delta review: all fig-390, fig-row-1280, open-ennusta/tarkista 1280; changed options and feedback render cleanly.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

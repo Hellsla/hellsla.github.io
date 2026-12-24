@@ -7,7 +7,10 @@
       "text": "A lamp at the bottom of a swimming pool sends light towards the water surface. The refractive index of water is $1.33$ and that of air $1.00$. What is the critical angle at the boundary between water and air?",
       "answer": 48.7535,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 41.25, "feedback": "Your angle is measured from the surface or found with the wrong function. Write the law of refraction for the limiting case: what is the angle of refraction then?"}
+      ]
     },
     {
       "id": "fy7-12-L1-02",
@@ -15,7 +18,10 @@
       "text": "The refractive index of diamond is $2.42$. What is the critical angle at the boundary between diamond and air?",
       "answer": 24.4075,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 65.59, "feedback": "Your angle is measured from the surface or found with the wrong function. Write the law of refraction for the limiting case: what is the angle of refraction then?"}
+      ]
     },
     {
       "id": "fy7-12-L1-03",
@@ -23,7 +29,11 @@
       "text": "The glass wall of an aquarium has a refractive index of $1.52$, and against its inner surface there is water with a refractive index of $1.33$. What is the critical angle when light goes from the glass into the water?",
       "answer": 61.045,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 41.14, "feedback": "You used air as the second material. Which material is the light entering here?"},
+        {"value": 28.96, "feedback": "Your angle is measured from the surface or found with the wrong function. Write the law of refraction for the limiting case: what is the angle of refraction then?"}
+      ]
     },
     {
       "id": "fy7-12-L1-04",
@@ -31,7 +41,10 @@
       "text": "The refractive index of the glass of an optical fibre is $1.47$. What is the speed of light in the glass of the fibre? The speed of light in a vacuum is $3.00 \\cdot 10^8\\,\\text{m/s}$. Give the answer in kilometres per second.",
       "answer": 204081.6327,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 441000, "feedback": "You multiplied by the refractive index. Does light travel faster or slower in a material than in a vacuum?"}
+      ]
     },
     {
       "id": "fy7-12-L1-05",
@@ -78,7 +91,10 @@
       "text": "The refractive index of an acrylic plate is $1.49$. The plate is under water, and the refractive index of water is $1.33$. What is the critical angle when light goes from the acrylic into the water?",
       "answer": 63.204,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 42.16, "feedback": "You used air as the second material. Which material is the light entering here?"}
+      ]
     },
     {
       "id": "fy7-12-L1-08",
@@ -86,7 +102,10 @@
       "text": "The refractive index of the glass of an optical fibre is $1.45$. A light pulse travels along the axis of the fibre for $0.500\\,\\text{ms}$. How far does it travel in the fibre? The speed of light in a vacuum is $3.00 \\cdot 10^8\\,\\text{m/s}$. Give the answer in kilometres.",
       "answer": 103.4483,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 150, "feedback": "You used the speed of light in a vacuum. Light travels more slowly in the glass of the fibre."}
+      ]
     },
     {
       "id": "fy7-12-L1-09",
@@ -103,10 +122,13 @@
       "id": "fy7-12-L2-01",
       "level": 2,
       "core": true,
-      "text": "The refractive index of the core of an optical fibre is $1.47$, and the critical angle at the boundary between the core and the cladding is $82.0^\\circ$. What is the refractive index of the cladding?",
-      "answer": 1.4557,
+      "text": "The refractive index of the core of an optical fibre is $1.47$, and the critical angle at the boundary between the core and the cladding is $75.0^\\circ$. What is the refractive index of the cladding?",
+      "answer": 1.4199,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.3805, "feedback": "You used the cosine. Write the law of refraction at the critical angle: which angles appear in it?"}
+      ]
     },
     {
       "id": "fy7-12-L2-02",
@@ -114,7 +136,10 @@
       "text": "In binoculars light is turned by a glass prism whose cross-section is a right-angled isosceles triangle. The light enters the prism through the long side face and meets the short side face (the leg face) inside the prism at an angle of incidence of $45^\\circ$, and it must be totally internally reflected from it. There is air outside the prism. What is the smallest refractive index the glass of the prism can have?",
       "answer": 1.4142,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.7071, "feedback": "Check the size of your result. Light travels more slowly in a material than in a vacuum, and a refractive index is at least 1."}
+      ]
     },
     {
       "id": "fy7-12-L2-03",
@@ -122,7 +147,10 @@
       "text": "The critical angle at the boundary between a transparent plastic rod and air was measured to be $42.0^\\circ$. What is the speed of light in the plastic? The speed of light in a vacuum is $3.00 \\cdot 10^8\\,\\text{m/s}$. Give the answer in kilometres per second.",
       "answer": 200739.1819,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 448300, "feedback": "Your result is faster than light in a vacuum. Check how the critical angle and the refractive index are related."}
+      ]
     },
     {
       "id": "fy7-12-L2-04",
@@ -130,7 +158,10 @@
       "text": "An optical fibre between two cities is $250\\,\\text{km}$ long, and the refractive index of the glass of the fibre is $1.46$. How long does it take a light pulse travelling along the axis of the fibre to travel from one city to the other? The speed of light in a vacuum is $3.00 \\cdot 10^8\\,\\text{m/s}$. Give the answer in milliseconds.",
       "answer": 1.2167,
       "unit": "ms",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.8333, "feedback": "You used the speed of light in a vacuum. Light travels more slowly in the glass of the fibre."}
+      ]
     },
     {
       "id": "fy7-12-L2-05",
@@ -139,7 +170,7 @@
         "data",
         "experiment"
       ],
-      "text": "A student investigates the refractive index of a piece of transparent plastic. The student shines a laser on the surface between the inside of the plastic and air and increases the angle of incidence until the refracted ray disappears. This angle of incidence is the critical angle $\\alpha_\\text{r}$. It is measured five times (example data).\n\nTable values: the refractive index of acrylic is $1.49$ and that of polystyrene $1.59$. The refractive index of air is $1.00$.\n\na) Calculate the mean of the critical angle and, using it, the refractive index $n$ of the plastic.\n\nb) Estimate the scatter of the series of measurements as half of the range and calculate the refractive indices corresponding to its extreme values. Which plastic is the piece most likely to be?\n\nGive the result of part a) in the answer field.",
+      "text": "A student investigates the refractive index of a piece of transparent plastic. The student shines a laser from inside the plastic onto the surface between the plastic and air and increases the angle of incidence until the refracted ray disappears. This angle of incidence is the critical angle $\\alpha_\\text{r}$. It is measured five times (example data).\n\nTable values: the refractive index of acrylic is $1.49$ and that of polystyrene $1.59$. The refractive index of air is $1.00$.\n\na) Calculate the mean of the critical angle and, using it, the refractive index $n$ of the plastic.\n\nb) Estimate the scatter of the series of measurements as half of the range and calculate the refractive indices corresponding to its extreme values. Which plastic is the piece most likely to be?\n\nGive the result of part a) in the answer field.",
       "answer": 1.4933,
       "unit": "",
       "tolerance": 0.02,
@@ -245,7 +276,11 @@
       "text": "A student solves a problem where light goes from air into glass ($n = 1.50$) at an angle of incidence of $70{}^\\circ$ and the question is what happens to the light.\n\nThe student's solution: “The critical angle is $\\alpha_\\text{r} = \\sin^{-1}(1.00 : 1.50) = 41.8{}^\\circ$. The angle of incidence $70{}^\\circ$ is larger than the critical angle, so the light is totally internally reflected and does not enter the glass.”\n\na) Explain what is wrong in the student's reasoning.\n\nb) Calculate at what angle to the normal the light continues in the glass.\n\nGive the result of part b) in the answer field.",
       "answer": 38.7896,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 13.18, "feedback": "You used an angle measured from the surface. In the laws of reflection and refraction, angles are measured from the normal."},
+        {"value": 46.67, "feedback": "You used the refractive index directly on the angles. In the law of refraction it is the sines of the angles that are proportional, not the angles."}
+      ]
     },
     {
       "id": "fy7-12-L2-08",
@@ -325,7 +360,7 @@
       "choices": [
         {
           "text": "$10^{-6}\\,\\text{s}$",
-          "feedback": "This comes from putting the length in as metres: $t = nL : c = 4.9\\cdot10^{-7}\\,\\text{s}$. The length is $100\\,\\text{km} = 1.00\\cdot10^{5}\\,\\text{m}$, which makes the result a thousand times larger."
+          "feedback": "This comes from not converting the kilometres into metres but putting in the number $100$ as the length: $t = nL : c = 4.9\\cdot10^{-7}\\,\\text{s}$. The length is $100\\,\\text{km} = 1.00\\cdot10^{5}\\,\\text{m}$, which makes the result a thousand times larger."
         },
         {
           "text": "$10^{-4}\\,\\text{s}$",
@@ -370,15 +405,22 @@
       "text": "A small lamp is at the bottom of a swimming pool at a depth of $1.80\\,\\text{m}$. The refractive index of water is $1.33$. Seen from above the pool in the dark, light from the lamp comes out of the water surface only from a circular area whose centre is directly above the lamp. Outside the circle the surface looks dark. What is the radius of the circle?",
       "answer": 2.0528,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.353, "feedback": "Check the trigonometric function. The depth and the radius of the circle are the legs of the triangle."},
+        {"value": 4.106, "feedback": "This is the diameter of the circle. The question asks for the radius."}
+      ]
     },
     {
       "id": "fy7-12-L3-02",
       "level": 3,
-      "text": "The refractive index of the core of an optical fibre is $1.480$ and that of the cladding $1.460$.\n\nA short light pulse is sent into the fibre. Some of the light travels along the axis of the fibre, and some travels in a zigzag so that it meets the boundary between the core and the cladding exactly at the critical angle.\n\nHow much later does the zigzagging light arrive at the end of a straight fibre $1.00\\,\\text{km}$ long than the light along the axis? The speed of light in a vacuum is $3.00 \\cdot 10^8\\,\\text{m/s}$. Give the answer in nanoseconds.",
-      "answer": 67.5799,
+      "text": "The refractive index of the core of an optical fibre is $1.480$ and that of the cladding $1.420$.\n\nA short light pulse is sent into the fibre. Some of the light travels along the axis of the fibre, and some travels in a zigzag so that it meets the boundary between the core and the cladding exactly at the critical angle.\n\nHow much later does the zigzagging light arrive at the end of a straight fibre $1.00\\,\\text{km}$ long than the light along the axis? The speed of light in a vacuum is $3.00 \\cdot 10^8\\,\\text{m/s}$. Give the answer in nanoseconds.",
+      "answer": 208.4507,
       "unit": "ns",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5142, "feedback": "This is the whole travel time of the zigzag light. The question asks for the difference from the light along the axis."}
+      ]
     },
     {
       "id": "fy7-12-L3-03",
@@ -386,7 +428,10 @@
       "text": "A ray of light travelling in a bare glass rod ($n = 1.50$) meets the side of the rod at an angle of incidence of $60^\\circ$. Against air the ray is totally internally reflected. However, a water drop ($n = 1.33$) sticks to the side of the rod exactly where the ray meets it. At what angle to the normal does the ray continue in the water drop?",
       "answer": 77.6128,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 50.16, "feedback": "The ratio of refractive indices is the wrong way round. Check which material is optically denser and whether the ray bends towards the normal or away from it."}
+      ]
     },
     {
       "id": "fy7-12-L3-04",
@@ -396,8 +441,8 @@
         "model",
         "reasoning"
       ],
-      "text": "The core of an optical fibre is glass, and it is surrounded by a cladding whose refractive index is slightly smaller. The fibre ends in a flat end face in air, whose refractive index is $1.00$.\n\nLight stays in the core only if it is totally internally reflected at the boundary between the core and the cladding. Therefore light can meet the end face only up to the angle of incidence $\\theta_\\text{max}$, when the angle of incidence is measured from the axis of the fibre. This is the acceptance angle of the fibre.\n\nThe table gives the refractive indices of three types of fibre (example data).\n\na) Calculate the acceptance angle $\\theta_\\text{max}$ of fibre B. First find the largest angle at which a ray travelling in the core can meet the boundary between the core and the cladding, and deduce from it what angle the ray makes with the axis. Then refract the ray at the end face.\n\nb) Calculate the acceptance angle also for fibres A and C.\n\nc) The larger the difference between the refractive indices of the core and the cladding, the more light the fibre accepts, but the more the pulse spreads over a long distance. Justify this by calculating for the three fibres the number $\\dfrac{n_1}{n_2} - 1$, which tells the relative delay of the zigzagging light compared with the light along the axis.\n\nGive the result of part a) in the answer field.",
-      "answer": 17.3673,
+      "text": "The core of an optical fibre is glass, and it is surrounded by a cladding whose refractive index is slightly smaller. The fibre ends in a flat end face in air, whose refractive index is $1.00$.\n\nLight stays in the core only if it is totally internally reflected at the boundary between the core and the cladding. Therefore only light that meets the end face at an angle of incidence of at most $\\theta_\\text{max}$ stays in the core, when the angle of incidence is measured from the axis of the fibre. This is the acceptance angle of the fibre.\n\nThe table gives the refractive indices of three types of fibre (example data).\n\na) Calculate the acceptance angle $\\theta_\\text{max}$ of fibre B. First find the largest angle at which a ray travelling in the core can meet the boundary between the core and the cladding, and deduce from it what angle the ray makes with the axis. Then refract the ray at the end face.\n\nb) Calculate the acceptance angle also for fibres A and C.\n\nc) The larger the difference between the refractive indices of the core and the cladding, the more light the fibre accepts, but the more the pulse spreads over a long distance. Justify this by calculating for the three fibres the number $\\dfrac{n_1}{n_2} - 1$, which tells the relative delay of the zigzagging light compared with the light along the axis.\n\nGive the result of part a) in the answer field. Round the maximum value down.",
+      "answer": 17.04,
       "unit": "°",
       "tolerance": 0.02,
       "data": {
@@ -470,7 +515,10 @@
             "99"
           ]
         ]
-      }
+      },
+            "mistakes": [
+              {"value": 32.11, "feedback": "Check the core radius $a$. The task gives the diameter."}
+            ]
     }
   ]
 }

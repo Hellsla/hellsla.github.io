@@ -107,7 +107,7 @@ $$
 ## fy3-16-L2-04
 **Given:** lemonade $m_\text{j} = 0.33\,\text{kg}$, $T_\text{initial} = 22\,{}^\circ\text{C}$, $T_\text{final} = 0\,{}^\circ\text{C}$, $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ (the value for water); from the table $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** mass of melted ice $m_\text{ice}$ in grams
-**Principle:** Energy is conserved: when no heat comes in from the surroundings, the energy that the lemonade gives out as it cools is all used to melt ice. There is enough ice, so the temperature settles at $0\,{}^\circ\text{C}$ and the melted ice does not warm up.
+**Principle:** No heat comes in from the surroundings, so by conservation of energy the energy that the lemonade gives out as it cools is all used to melt ice. There is enough ice, so the temperature settles at $0\,{}^\circ\text{C}$ and the melted ice does not warm up.
 **Formula:** $$\begin{aligned} Q_\text{released} &= Q_\text{absorbed} \\
 Q_\text{released} &= c\,m_\text{j}\,\Delta T \\
 Q_\text{absorbed} &= s\,m_\text{ice} \\
@@ -123,7 +123,7 @@ $$
 ## fy3-16-L3-01
 **Given:** stones $m_\text{k} = 25\,\text{kg}$, $c_\text{k} = 800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; water $m_\text{v} = 0.20\,\text{kg}$, $T_\text{initial} = 20\,{}^\circ\text{C}$, warms to $100\,{}^\circ\text{C}$ and vaporises; from the table $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ and $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** drop in the temperature of the stones $\Delta T_\text{k}$ in kelvins
-**Principle:** Energy is conserved: when all the energy is taken from the stones, the energy given out by the stones is equal to the energy absorbed by the water.
+**Principle:** All the energy is taken from the stones, so by conservation of energy the energy given out by the stones is equal to the energy absorbed by the water.
 
 The water absorbs energy in two stages (warming up and vaporisation), and the stones only cool down, so their state does not change. The warming of the steam and the heating of the stove are not taken into account.
 **Formula:** $$\begin{aligned} Q_\text{released} &= Q_\text{absorbed} \\
@@ -147,7 +147,7 @@ Warming the steam would make the drop slightly larger, and a stove that keeps he
 ## fy3-16-L3-02
 **Given:** ice $m_\text{ice} = 0.500\,\text{kg}$, $0\,{}^\circ\text{C}$; water $m_\text{v} = 2.00\,\text{kg}$, $T_\text{v} = 30.0\,{}^\circ\text{C}$; the container is insulated; from the table $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ and $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** final temperature of the mixture $T$ in degrees Celsius
-**Principle:** Energy is conserved, because the container is insulated: the energy given out by the water melts the ice and warms the melted water to the final temperature. This works only if all the ice melts.
+**Principle:** The container is insulated, so by conservation of energy the energy given out by the water melts the ice and warms the melted water to the final temperature. This works only if all the ice melts.
 
 First check: as it cools to $0\,{}^\circ\text{C}$ the water can give out at most $c\,m_\text{v}\,T_\text{v} = 251\,400\,\text{J}$, and melting the ice needs only $s\,m_\text{ice} = 167\,000\,\text{J}$. Since $251\,400\,\text{J} > 167\,000\,\text{J}$, all the ice melts and the final temperature is above $0\,{}^\circ\text{C}$.
 
@@ -380,7 +380,7 @@ The real cooling power needed is greater than the calculated one, because additi
 ## fy3-16-L1-09
 **Given:** mass of the water $m = 0.30\,\text{kg}$, temperature $100\,{}^\circ\text{C}$; from the table (MAFY table, changes of state, water) $r = 2260\,\text{kJ/kg}$
 **Find:** the heat $Q$ taken by the vaporisation, in kilojoules
-**Principle:** The water is already at the boiling point, so its temperature does not change and all the heat goes into the change of state. The specific latent heat of vaporisation $r$ tells how much heat is needed to vaporise one kilogram. The heat is taken from the hob, so energy is conserved.
+**Principle:** The water is already at the boiling point, so its temperature does not change and all the heat goes into the change of state. The specific latent heat of vaporisation $r$ tells how much heat is needed to vaporise one kilogram. The heat is taken from the hob.
 **Formula:** $Q = rm$
 **Conversions:** Not needed: $r$ is in $\text{kJ/kg}$ and the mass in kilograms, so the result comes out directly in kilojoules.
 **Substitution:** $Q = 2260\,\dfrac{\text{kJ}}{\text{kg}} \cdot 0.30\,\text{kg} = 678\,\text{kJ}$
@@ -390,7 +390,7 @@ The real cooling power needed is greater than the calculated one, because additi
 ## fy3-16-L2-09
 **Given:** reading from the graph, the temperature rises from the point $(0\,\text{s};\ 20\,{}^\circ\text{C})$ to the point $(180\,\text{s};\ 60\,{}^\circ\text{C})$; $m = 2.0\,\text{kg}$ and $P = 400\,\text{W}$
 **Find:** the specific heat capacity $c$ in $\text{J/(kg}\cdot\text{K)}$
-**Principle:** Energy is conserved and all the power of the resistor goes to the block, so the energy $Pt$ transferred in time $t$ warms the block: $Pt = Q = cm\Delta T$.
+**Principle:** All the power of the resistor goes to the block, so by conservation of energy the energy $Pt$ transferred in time $t$ warms the block: $Pt = Q = cm\Delta T$.
 **Reading the graph:** The power is constant, so the graph is a straight line. The starting point is at a crossing of the grid, $(0\,\text{s};\ 20\,{}^\circ\text{C})$, and the end point at a crossing, $(180\,\text{s};\ 60\,{}^\circ\text{C})$. The grid spacing is $20\,\text{s}$ and $10\,{}^\circ\text{C}$. So the time is $t = 180\,\text{s}$ and the change in temperature is $\Delta T = 60 - 20 = 40\,{}^\circ\text{C} = 40\,\text{K}$.
 **Formula:** $$\begin{aligned} E &= P\,t \\
 Q &= c\,m\,\Delta T \\
@@ -402,7 +402,7 @@ $$
 **Conversions:** A change in temperature is equal in degrees Celsius and in kelvins, $\Delta T = 40\,\text{K}$. Power in $\text{W}$ times time in $\text{s}$ is in joules, so no other conversions are needed.
 **Substitution:** $c = \dfrac{400\,\text{W} \cdot 180\,\text{s}}{2.0\,\text{kg} \cdot 40\,\text{K}} = \dfrac{72\,000\,\text{J}}{80\,\text{kg}\cdot\text{K}} = 900\,\dfrac{\text{J}}{\text{kg}\cdot\text{K}}$
 **Answer:** $c \approx 900\,\text{J/(kg}\cdot\text{K)}$, two significant figures as in the mass $2.0\,\text{kg}$.
-**Reasonableness:** The value is typical of a metal and equals the specific heat capacity of aluminium, $900\,\text{J/(kg}\cdot\text{K)}$. It is much smaller than that of water, $4190\,\text{J/(kg}\cdot\text{K)}$, as it is for metals. The assumption of no losses makes the true value slightly smaller.
+**Reasonableness:** The value is typical of a metal and equals the specific heat capacity of aluminium, $900\,\text{J/(kg}\cdot\text{K)}$. It is much smaller than that of water, $4190\,\text{J/(kg}\cdot\text{K)}$, as it is for metals. Because losses are neglected, the true value is slightly smaller than the calculated one.
 
 ## fy3-16-L2-10
 **Given:** mass of the ice $m = 0.60\,\text{kg}$, initial temperature $-16\,{}^\circ\text{C}$, transferred power $P = 25\,\text{W}$; reading from the graph, melting all the ice needs an energy $Q$
