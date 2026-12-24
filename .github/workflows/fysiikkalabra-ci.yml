@@ -502,6 +502,8 @@ jobs:
       - name: TSC audit at eight widths (no sideways scroll, targets 24 px, names, headings, contrast, focus, LCP and CLS) on the five unit pages and lessons 1 and 16 (75.C5)
         run: python scripts/check_tsc_audit.py --dir site --quick
         timeout-minutes: 5   # normally about 1 min; the script's own --step-timeout names a stuck step before this
+      - name: a page that hangs in the TSC audit is opened once more in a new browser and says so; a second hang fails (work queue 103.7)
+        run: python scripts/test_check_tsc_audit.py
       - name: the solution editor under every exercise (Abitti's Digabi editor, loaded on the first click; copy for L'Math; teacher 2026-11-01)
         run: python scripts/test_writepad.py
       - run: python scripts/palautus_tasks.py   # the grading page into site/tyokalut/ (generated, not committed; work queue 0h PR 2): the link check below finds it
