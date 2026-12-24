@@ -21,8 +21,8 @@ a["fy5-9-L2-04"] = 2.00 * math.sqrt(g / g_mars)           # T ∝ 1/√g: T_Mars
 # Level 3: reasoning, two ideas or an unfamiliar context
 k31, m31, A31, x31 = 200, 0.50, 0.100, 0.0500
 a["fy5-9-L3-01"] = math.sqrt(k31 / m31 * (A31 ** 2 - x31 ** 2))   # ½kA² = ½mv² + ½kx² -> v = √(k/m (A² − x²)) = √(400 · 0,0075) = 1,7321 m/s
-k32 = 80 * g / 0.030                                      # car sinks 3,0 cm under an 80 kg passenger: k = mg/Δx = 26 160 N/m
-a["fy5-9-L3-02"] = 2 * pi * math.sqrt((1200 + 80) / k32)  # T = 2π√(1280 kg / 26 160 N/m) = 1,3898 s -> 1,4 s
+k32 = 240 * g / 0.095                                     # car sinks 9,5 cm under three passengers, 240 kg: k = mg/Δx = 24 783 N/m
+a["fy5-9-L3-02"] = 2 * pi * math.sqrt((800 + 240) / k32)  # T = 2π√(1040 kg / 24 783 N/m) = 1,2871 s -> 1,3 s (without the passengers 1,13 s)
 l33, dl33 = 0.994, 0.50e-3                                # clock pendulum 0,994 m lengthens by 0,50 mm in the summer heat
 ratio = math.sqrt((l33 + dl33) / l33)                     # T'/T = √(l'/l) = 1,0002515
 a["fy5-9-L3-03"] = 86400 * (1 - 1 / ratio)                # the clock counts 86 400 s / T' swings of T each: it loses 86 400 s (1 − T/T') = 21,73 s -> 22 s

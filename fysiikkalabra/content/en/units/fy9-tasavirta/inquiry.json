@@ -10,7 +10,7 @@
     "Electric current is the motion of charge, and current is not used up in a component (chapter *Electric circuit, current and voltage*)",
     "Resistance is the ratio of voltage to current, $R = \\tfrac{U}{I}$ (chapter *Resistance and Ohm's law*)",
     "In a series connection the current is the same, in a parallel connection the voltage (chapter *Resistors in series and in parallel*)",
-    "Electric power is $P = UI$ and energy $E = Pt$ (chapter *Electric power and the heating of a resistor*)",
+    "Electric power is $P = UI$ and energy $W = Pt$ (chapter *Electric power and the heating of a resistor*)",
     "The terminal voltage of a battery decreases when the current increases (chapter *Electromotive force and internal resistance*)"
   ],
   "activities": [
@@ -390,8 +390,8 @@
       "tolerance": 0.02,
       "hints": [
         "For how many hours is the kettle on in $30$ days?",
-        "There are $90$ boilings, so the time is $90 \\cdot 4.0\\,\\text{min} = 360\\,\\text{min} = 6.0\\,\\text{h}$. The energy is $E = Pt$ in kilowatt-hours.",
-        "The cost is $aE$, where $a = 0.158\\,\\text{€/kWh}$."
+        "There are $90$ boilings, so the time is $90 \\cdot 4.0\\,\\text{min} = 360\\,\\text{min} = 6.0\\,\\text{h}$. The energy is $W = Pt$ in kilowatt-hours.",
+        "The cost is $aW$, where $a = 0.158\\,\\text{€/kWh}$."
       ],
       "mistakes": [
         {
@@ -407,7 +407,7 @@
           "feedback": "You used the price as euros per kilowatt-hour. $15.8\\,\\text{c/kWh} = 0.158\\,\\text{€/kWh}$."
         }
       ],
-      "solution": "**Given:** power $P = 2.2\\,\\text{kW}$, $n = 3$ boilings a day, one boiling $t_1 = 4.0\\,\\text{min}$, $N = 30$ days, price $a = 15.8\\,\\text{c/kWh}$\n\n**Find:** the cost $K$ of the use in euros\n\n**Principle:** The power of the kettle is constant, so the energy it uses is the power times the time of use (chapter *Electrical energy at home*). When the power is in kilowatts and the time in hours, the energy is obtained in kilowatt-hours, with which the cost is calculated. The fixed charges do not depend on the use of the kettle, so they do not belong in the calculation.\n\n**Formula:** $t = N\\,n\\,t_1$, $E = Pt$ and $K = aE$\n\n**Conversions:** $t = 3 \\cdot 30 \\cdot 4.0\\,\\text{min} = 360\\,\\text{min} = 360 \\cdot \\tfrac{1}{60}\\,\\text{h} = 6.0\\,\\text{h}$ and $a = 15.8 \\cdot 0.01\\,\\text{€/kWh} = 0.158\\,\\text{€/kWh}$\n\n**Substitution:** $E = 2.2\\,\\text{kW} \\cdot 6.0\\,\\text{h} = 13.2\\,\\text{kWh}$ and $K = 0.158\\,\\tfrac{\\text{€}}{\\text{kWh}} \\cdot 13.2\\,\\text{kWh} = 2.09\\,\\text{€}$\n\n**Answer:** $K \\approx 2.1\\,\\text{€}$, two significant figures like the power $2.2\\,\\text{kW}$ and the boiling time $4.0\\,\\text{min}$.\n\n**Reasonableness:** The kettle is one of the highest-power devices in the home but not one of the largest energy consumers: the month's $13\\,\\text{kWh}$ is only a few per cent of the consumption of an ordinary flat, because the kettle is on for only $12\\,\\text{min}$ a day."
+      "solution": "**Given:** power $P = 2.2\\,\\text{kW}$, $n = 3$ boilings a day, one boiling $t_1 = 4.0\\,\\text{min}$, $N = 30$ days, price $a = 15.8\\,\\text{c/kWh}$\n\n**Find:** the cost $K$ of the use in euros\n\n**Principle:** The power of the kettle is constant, so the energy it uses is the power times the time of use (chapter *Electrical energy at home*). When the power is in kilowatts and the time in hours, the energy is obtained in kilowatt-hours, with which the cost is calculated. The fixed charges do not depend on the use of the kettle, so they do not belong in the calculation.\n\n**Formula:** $t = N\\,n\\,t_1$, $W = Pt$ and $K = aW$\n\n**Conversions:** $t = 3 \\cdot 30 \\cdot 4.0\\,\\text{min} = 360\\,\\text{min} = 360 \\cdot \\tfrac{1}{60}\\,\\text{h} = 6.0\\,\\text{h}$ and $a = 15.8 \\cdot 0.01\\,\\text{€/kWh} = 0.158\\,\\text{€/kWh}$\n\n**Substitution:** $W = 2.2\\,\\text{kW} \\cdot 6.0\\,\\text{h} = 13.2\\,\\text{kWh}$ and $K = 0.158\\,\\tfrac{\\text{€}}{\\text{kWh}} \\cdot 13.2\\,\\text{kWh} = 2.09\\,\\text{€}$\n\n**Answer:** $K \\approx 2.1\\,\\text{€}$, two significant figures like the power $2.2\\,\\text{kW}$ and the boiling time $4.0\\,\\text{min}$.\n\n**Reasonableness:** The kettle is one of the highest-power devices in the home but not one of the largest energy consumers: the month's $13\\,\\text{kWh}$ is only a few per cent of the consumption of an ordinary flat, because the kettle is on for only $12\\,\\text{min}$ a day."
     },
     {
       "id": "lisaa",

@@ -61,7 +61,7 @@
         },
         {
           "text": "Kaksi kertaa niin suuren kuin ennen.",
-          "feedback": "Kitkan tarve kasvaa nopeammin kuin nopeus. Nopeammalla autolla nopeusnuoli on pidempi, joten saman suunnanmuutoksen nopeuden muutos on suurempi. Lisäksi nopeampi auto kääntyy saman kulman lyhyemmässä ajassa. Sen nopeuden suunta muuttuu siis nopeammin. Mallin arvoissa tarvittava kitka kasvaa $3{,}0\\,\\text{kN}$:sta $12\\,\\text{kN}$:iin eli nelinkertaiseksi, kun nopeus kasvaa $10\\,\\text{m/s}$:sta $20\\,\\text{m/s}$:iin."
+          "feedback": "Kitkan tarve kasvaa nopeammin kuin nopeus. Nopeammalla autolla nopeusnuoli on pidempi. Siksi nopeus muuttuu enemmän, vaikka suunta kääntyy saman verran. Lisäksi nopeampi auto kääntyy saman kulman lyhyemmässä ajassa. Sen nopeuden suunta muuttuu siis nopeammin. Mallin arvoissa tarvittava kitka kasvaa $3{,}0\\,\\text{kN}$:sta $12\\,\\text{kN}$:iin eli nelinkertaiseksi, kun nopeus kasvaa $10\\,\\text{m/s}$:sta $20\\,\\text{m/s}$:iin."
         },
         {
           "text": "Yhtä suuren, koska rata on sama.",
@@ -189,14 +189,14 @@
       "question": {
         "type": "numeric",
         "fbd": "equations",
-        "prompt": "Taulukon mukaan pito riittää nopeudella $15\\,\\text{m/s}$ mutta ei nopeudella $20\\,\\text{m/s}$. Laske suurin ratanopeus, jolla auto vielä pysyy radalla kuivalla asfaltilla.",
-        "answer": 19.81,
+        "prompt": "Märällä asfaltilla lepokitkakerroin on $0{,}50$. Laske suurin ratanopeus, jolla auto vielä pysyy tällä radalla.",
+        "answer": 15.6,
         "unit": "m/s",
         "tolerance": 0.02,
         "hints": [
           "Rajanopeudella tarvittava kitka on juuri yhtä suuri kuin lähtökitka. Mitkä voimat vaikuttavat autoon vaakasuunnassa ja pystysuunnassa?",
           "Pystysuunnassa $N = mg$. Vaakasuunnassa $\\mu_0 mg = m\\dfrac{v^2}{r}$.",
-          "Massa supistuu: $v = \\sqrt{\\mu_0 g r}$, missä $\\mu_0 = 0{,}80$ ja $r = 50\\,\\text{m}$."
+          "Massa supistuu: $v = \\sqrt{\\mu_0 g r}$, missä $\\mu_0 = 0{,}50$ ja $r = 50\\,\\text{m}$."
         ],
         "mistakes": [
           {
@@ -204,11 +204,11 @@
             "feedback": "Unohdit lepokitkakertoimen. Lähtökitka on $\\mu_0 mg$, ei $mg$. Siksi $v = \\sqrt{\\mu_0 g r}$."
           },
           {
-            "value": 392.4,
+            "value": 245.25,
             "feedback": "Tämä on $v^2$. Ota vielä neliöjuuri: $v = \\sqrt{\\mu_0 g r}$."
           }
         ],
-        "solution": "**Annettu:** säde $r = 50\\,\\text{m}$, massa $m = 1500\\,\\text{kg}$, kuivan asfaltin lepokitkakerroin $\\mu_0 = 0{,}80$ (mallin arvo); $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin ratanopeus $v$ yksikössä $\\text{m/s}$\n\n**Periaate:** Auto on tasaisessa ympyräliikkeessä. Newtonin toisen lain mukaan kokonaisvoima on siis $m\\tfrac{v^2}{r}$ kohti keskipistettä. Ainoa vaakasuora voima on tien lepokitka, ja se on enintään $\\mu_0 N$. Rajanopeudella kitka on suurimmillaan.\n\n**Voimakuvio:** Auto piirretään takaa katsottuna suorakulmioksi. Kaarteen keskipiste on oikealla, $x$-akseli osoittaa kohti keskipistettä ja $y$-akseli ylös. Paino $\\overline{G}$ alkaa keskipisteestä ja osoittaa alas. Tukivoima $\\overline{N}$ alkaa alapinnasta ja osoittaa ylös. Se on yhtä pitkä kuin paino. Lähtökitka $\\overline{F}_\\mu$ alkaa alapinnan kulmasta ja osoittaa kohti keskipistettä. Kiihtyvyys piirretään erikseen kohti keskipistettä.\n```voimakuvio\npinta 0\nG 14715\nN 14715\nF_mu 11772 oikea\na oikea\nakselit 0\n```\n\n**Kaava:** $y$: $N - mg = 0$ ja $x$: $\\mu_0 N = m\\dfrac{v^2}{r}$, joten $\\mu_0 mg = m\\dfrac{v^2}{r}$ ja $v = \\sqrt{\\mu_0 g r}$\n\n**Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Massa supistuu.\n\n**Sijoitus:** $v = \\sqrt{0{,}80\\cdot 9{,}81\\,\\text{m/s}^2\\cdot 50\\,\\text{m}} = \\sqrt{392{,}4\\,\\text{m}^2/\\text{s}^2} = 19{,}81\\,\\text{m/s}$\n\n**Vastaus:** $19{,}8\\,\\text{m/s}$ eli noin $71\\,\\text{km/h}$. Kolmas numero on mukana, koska raja on juuri alle $20\\,\\text{m/s}$. Taulukon nopeus $20\\,\\text{m/s}$ ylittää rajan.\n\n**Järkevyys:** Tulos sopii taulukkoon: nopeudella $15\\,\\text{m/s}$ pito riittää, mutta nopeudella $20\\,\\text{m/s}$ ei. Tarkistus: nopeudella $19{,}8\\,\\text{m/s}$ tarvittava kitka on $1500\\,\\text{kg}\\cdot\\tfrac{(19{,}8\\,\\text{m/s})^2}{50\\,\\text{m}} \\approx 11{,}8\\,\\text{kN}$. Se on sama kuin lähtökitka."
+        "solution": "**Annettu:** säde $r = 50\\,\\text{m}$, massa $m = 1500\\,\\text{kg}$, märän asfaltin lepokitkakerroin $\\mu_0 = 0{,}50$ (mallin arvo); $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin ratanopeus $v$ yksikössä $\\text{m/s}$\n\n**Periaate:** Auto on tasaisessa ympyräliikkeessä. Newtonin toisen lain mukaan kokonaisvoima on siis $m\\tfrac{v^2}{r}$ kohti keskipistettä. Ainoa vaakasuora voima on tien lepokitka, ja se on enintään $\\mu_0 N$. Rajanopeudella kitka on suurimmillaan.\n\n**Voimakuvio:** Auto piirretään takaa katsottuna suorakulmioksi. Kaarteen keskipiste on oikealla, $x$-akseli osoittaa kohti keskipistettä ja $y$-akseli ylös. Paino $\\overline{G}$ alkaa keskipisteestä ja osoittaa alas. Tukivoima $\\overline{N}$ alkaa alapinnasta ja osoittaa ylös. Se on yhtä pitkä kuin paino. Lähtökitka $\\overline{F}_\\mu$ alkaa alapinnan kulmasta ja osoittaa kohti keskipistettä. Kiihtyvyys piirretään erikseen kohti keskipistettä.\n```voimakuvio\npinta 0\nG 14715\nN 14715\nF_mu 7357.5 oikea\na oikea\nakselit 0\n```\n\n**Kaava:** $y$: $N - mg = 0$ ja $x$: $\\mu_0 N = m\\dfrac{v^2}{r}$, joten $\\mu_0 mg = m\\dfrac{v^2}{r}$ ja $v = \\sqrt{\\mu_0 g r}$\n\n**Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Massa supistuu.\n\n**Sijoitus:** $v = \\sqrt{0{,}50\\cdot 9{,}81\\,\\text{m/s}^2\\cdot 50\\,\\text{m}} = \\sqrt{245{,}25\\,\\text{m}^2/\\text{s}^2} = 15{,}66\\,\\text{m/s}$\n\n**Vastaus:** $15{,}6\\,\\text{m/s}$ eli noin $56\\,\\text{km/h}$. Suurin nopeus on yläraja. Siksi se pyöristetään alaspäin. Nopeus $15{,}7\\,\\text{m/s}$ olisi jo liian suuri.\n\n**Järkevyys:** Märällä tiellä pito on heikompi kuin kuivalla. Siksi rajanopeuden pitää olla pienempi kuin kuivalla asfaltilla. Kuivalla asfaltilla nopeus $15\\,\\text{m/s}$ vielä onnistuu, mutta $20\\,\\text{m/s}$ ei. Tarkistus: nopeudella $15{,}6\\,\\text{m/s}$ tarvittava kitka on $1500\\,\\text{kg}\\cdot\\tfrac{(15{,}6\\,\\text{m/s})^2}{50\\,\\text{m}} \\approx 7{,}3\\,\\text{kN}$. Se on hieman vähemmän kuin lähtökitka $7{,}36\\,\\text{kN}$."
       }
     },
     {
@@ -469,7 +469,7 @@
       "criteria": [
         {
           "key": "fbd_object",
-          "detail": "Kuviossa on vain kiekko. Siinä ei ole narua, tappia eikä jäätä voimineen."
+          "detail": "Kuviossa on vain kiekko. Narua, tappia ja jäätä ei piirretä, eikä niihin vaikuttavia voimia."
         },
         {
           "key": "fbd_forces",
@@ -485,7 +485,7 @@
         },
         {
           "key": "fbd_magnitudes",
-          "detail": "Tukivoima on yhtä pitkä kuin paino. Jännitysvoima on vajaa puolet painon pituudesta. Kiihtyvyys piirretään, jos se piirretään, erikseen kiekon viereen."
+          "detail": "Tukivoima on yhtä pitkä kuin paino. Jännitysvoima on vajaa puolet painon pituudesta. Jos piirrät kiihtyvyyden, piirrä se erikseen kiekon viereen."
         },
         {
           "key": "fbd_equations",

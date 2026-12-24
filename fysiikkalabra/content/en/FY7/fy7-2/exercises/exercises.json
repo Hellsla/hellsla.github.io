@@ -244,7 +244,7 @@
       "choices": [
         {
           "text": "The magnetic force accelerates the particle all the time, so the speed grows by itself and the period gets shorter.",
-          "feedback": "The magnetic force is perpendicular to the velocity, so it does no work and does not accelerate the particle. The speed stays constant in the field, and the period does not get shorter, because the path grows with the speed."
+          "feedback": "The magnetic force is perpendicular to the velocity, so it does no work and does not change the speed of the particle; it only turns the direction of the velocity. The speed stays constant in the field, and the period does not get shorter, because the path grows with the speed."
         },
         {
           "text": "The radius decreases as the speed increases, because a greater force bends the path more tightly and the circumference gets shorter.",

@@ -15,7 +15,10 @@
       "text": "GPS-satelliitti kiertää Maata ympyrärataa, jonka säde on $26\\,560\\,\\text{km}$, nopeudella $3{,}87\\,\\text{km/s}$. Kuinka pitkä on satelliitin kiertoaika? Anna vastaus tunteina.",
       "answer": 12.0,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.906, "feedback": "Yksi kierros on koko ympyrän kehä. Tarkista, onko laskussa koko kehän pituus."}
+      ]
     },
     {
       "id": "fy5-6-L1-03",
@@ -31,7 +34,10 @@
       "text": "Kuu kiertää Maata lähes ympyrärataa, jonka säde on $384\\,400\\,\\text{km}$, ja sen kiertoaika on $27{,}3\\,\\text{d}$. Laske Kuun ratanopeus. Anna vastaus kilometreinä sekunnissa.",
       "answer": 1.02,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.163, "feedback": "Yksi kierros on koko ympyrän kehä. Tarkista, onko laskussa koko kehän pituus."}
+      ]
     },
     {
       "id": "fy5-6-L1-05",
@@ -55,7 +61,7 @@
       "choices": [
         {
           "text": "Maan gravitaatio on $400\\,\\text{km}$:n korkeudella niin heikko, että astronauttiin ei vaikuta juuri mitään voimaa.",
-          "feedback": "Gravitaatio ei ole heikentynyt paljon. Etäisyys Maan keskipisteestä kasvaa vain noin $6\\,\\%$. Siksi gravitaatiovoima on yhä noin $88\\,\\%$ maanpinnan arvosta. Astronautti leijuu, vaikka voima vaikuttaa."
+          "feedback": "Gravitaatio ei ole heikentynyt paljon. Etäisyys Maan keskipisteestä kasvaa vain noin $6\\,\\%$. Siksi gravitaatiovoima on yhä noin $89\\,\\%$ maanpinnan arvosta. Astronautti leijuu, vaikka voima vaikuttaa."
         },
         {
           "text": "Gravitaatiovoima ja asemaa ulospäin vetävä keskipakovoima ovat yhtä suuret ja kumoavat toisensa.",
@@ -137,6 +143,9 @@
       "tolerance": 0.04,
       "hints": [
         "Arvo on MAFY-taulukossa kohdassa *Aurinkokunta*."
+      ],
+      "mistakes": [
+        {"value": 1.62, "feedback": "Tämä on arvo Kuun pinnalla. Luotain on kauempana keskipisteestä."}
       ]
     },
     {
@@ -178,7 +187,10 @@
       "text": "Satelliitti kiertää Maata ympyrärataa nopeudella $5{,}00\\,\\text{km/s}$. Maan massa on $5{,}97 \\cdot 10^{24}\\,\\text{kg}$ ja säde $6371\\,\\text{km}$. Kuinka korkealla maanpinnasta satelliitti kiertää? Anna vastaus kilometreinä.",
       "answer": 9570,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15938, "feedback": "Gravitaatiolaissa etäisyys mitataan keskipisteestä. Korkeus mitataan pinnasta. Tarkista, kumman annoit."}
+      ]
     },
     {
       "id": "fy5-6-L2-02",
@@ -187,7 +199,10 @@
       "text": "Marsia kiertävä luotain kulkee ympyrärataa $400\\,\\text{km}$:n korkeudella Marsin pinnasta. Marsin massa on $6{,}42 \\cdot 10^{23}\\,\\text{kg}$ ja säde $3390\\,\\text{km}$. Laske luotaimen ratanopeus. Anna vastaus kilometreinä sekunnissa.",
       "answer": 3.36,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 10.35, "feedback": "Radan säde mitataan keskipisteestä. Korkeus on annettu pinnasta. Tarkista, mikä luku kuuluu säteen paikalle."}
+      ]
     },
     {
       "id": "fy5-6-L2-03",
@@ -195,7 +210,10 @@
       "text": "Kuun pinnalla putoamiskiihtyvyys on $1{,}62\\,\\text{m/s}^2$ ja Kuun säde on $1737\\,\\text{km}$. Kuinka suuri nopeus tarvitaan, jotta luotain kiertäisi Kuuta ympyrärataa aivan sen pinnan yläpuolella? Kuulla ei ole ilmakehää. Anna vastaus kilometreinä sekunnissa.",
       "answer": 1.68,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.128, "feedback": "Tarkista, minkä taivaankappaleen putoamiskiihtyvyyttä käytit."}
+      ]
     },
     {
       "id": "fy5-6-L2-04",
@@ -203,7 +221,11 @@
       "text": "Astronautti, jonka massa on $75\\,\\text{kg}$, työskentelee avaruusasemalla $410\\,\\text{km}$:n korkeudella. Maan massa on $5{,}97 \\cdot 10^{24}\\,\\text{kg}$ ja säde $6371\\,\\text{km}$. Kuinka suuri gravitaatiovoima astronauttiin vaikuttaa, vaikka hän on painoton?",
       "answer": 650,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 735.8, "feedback": "Tämä on voima Maan pinnalla. Asema on korkealla. Mikä etäisyys kuuluu lakiin?"},
+        {"value": 0, "feedback": "Painottomuus ei tarkoita, että Maan vetovoima puuttuu. Laske vetovoima radan etäisyydellä."}
+      ]
     },
     {
       "id": "fy5-6-L2-05",
@@ -309,7 +331,10 @@
       "figure": "fy5-6/radat",
       "answer": 7.7,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 59.29, "feedback": "Katso, miten ympyräradan nopeus riippuu säteestä. Nopeuksien suhde ei ole sama kuin säteiden suhde."}
+      ]
     },
     {
       "id": "fy5-6-L2-09",
@@ -332,7 +357,10 @@
       "text": "Mars pyörähtää akselinsa ympäri kerran $24\\,\\text{h}\\;37\\,\\text{min}$:ssa. Marsia kiertävän viestintäsatelliitin halutaan pysyvän koko ajan saman pinnan kohdan yläpuolella, kuten geostationaarinen satelliitti Maan yläpuolella. Marsin massa on $6{,}42 \\cdot 10^{23}\\,\\text{kg}$ ja säde $3390\\,\\text{km}$. Kuinka korkealla Marsin pinnasta satelliitin on kierrettävä? Anna vastaus kilometreinä.",
       "answer": 17000,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20427, "feedback": "Gravitaatiolaissa etäisyys mitataan keskipisteestä. Korkeus mitataan pinnasta. Tarkista, kumman annoit."}
+      ]
     },
     {
       "id": "fy5-6-L3-02",
@@ -348,7 +376,10 @@
       "text": "Maa pyörähtää akselinsa ympäri kerran vuorokaudessa. Kuinka lyhyt Maan pyörähdysajan pitäisi olla, jotta päiväntasaajalla seisova ihminen olisi painoton? Maan massa on $5{,}97 \\cdot 10^{24}\\,\\text{kg}$ ja säde $6371\\,\\text{km}$. Maan muoto oletetaan palloksi. Anna vastaus minuutteina.",
       "answer": 84.4,
       "unit": "min",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 13.43, "feedback": "Yksi kierros on koko ympyrän kehä. Tarkista, onko laskussa koko kehän pituus."}
+      ]
     },
     {
       "id": "fy5-6-L3-04",

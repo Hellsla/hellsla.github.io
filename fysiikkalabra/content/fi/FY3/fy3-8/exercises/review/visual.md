@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 48cf9b68339bd012
+CONTENT-HASH: 0471c4206702f700
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: fy3-8-L2-11 task text and "Arvio päässä"; captures current for this hash.
-- Opened: open-exercises-L2-1280-14, -15, -16 (side by side).
-- The factor-3 rule, the exponents (10^2, 10^(-5+3+2), 10^0) and units render legibly; the aligned calculation is intact, nothing clipped.
+- Delta (10-19 source link): open-exercises-L2-1280-12, -13; also -9 to -11 for layout.
+- Link text intact and layout unchanged; the address itself is not visible in a capture (diff: "sea-leve/", recorded as NASA's own spelling in docs/hyvaksynnat.md row 922). Contact sheets not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

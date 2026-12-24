@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: cad095f844334ca5
-none
+CONTENT-HASH: 893a04ac9158b6b2
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] solutions.md L2-07 (2-15) Kaava — the first row of the chain is now the definition of r_1, while the basic equation (momenttien summa nolla) is only in Periaate; optionally start the Kaava block with `\Sigma M = 0` for consistency with the other tasks. Rendering is fine either way.
+- [Minor] fy5-2 stage-exercises-390 (task 2-13 table) — the table caption wraps about one word per line in the narrow table — shared table component: let the caption use the card width.
+- [Minor] bench and chair solutions, "Formula" step: the hand-made row break stays on the laptop too, and in the chair chain (`gathered`) the "=" alignment is lost and "+ m x" stands centred alone — keep `aligned` with an aligned continuation row, or wrap on phones only in the shared layout. May wait: correct and readable.
 
 ## Checked
-- Delta: only the L2-07 (2-15) Kaava block changed. Opened open-exercises-L2-1280-5 and -6 (task, table, Kaava rows, Muunnokset, Sijoitus start); L3-1280-4 and -9 for the surrounding Kaava/Sijoitus layout.
-- Kaava block (r_1, r_2, m g r_1 = M g r_2, M = ..., continuation row) aligns at `=`, KaTeX clean, no clipping or overflow; Sijoitus and answer (110 g) unchanged.
+- Delta (c8e480ef46), own captures of the current preview page, solutions open: the bench and chair formula chains and the neighbouring formula blocks at 360, 390, 1280 px (montages viewed).
+- Measured: no sideways scroll in these blocks, no page overflow or KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

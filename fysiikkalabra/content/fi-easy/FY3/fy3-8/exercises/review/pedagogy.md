@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0e984e19aec2170d
+CONTENT-HASH: d51a88448bf98301
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi-easy/FY3/fy3-8/exercises/solutions.md:254 — tarkistus käyttää 10,4 m, joka on alle vaaditun vähimmäispituuden (ennallaan) — käytä 10,42 m.
+None.
 
 ## Checked
-- Delta: L2-07 pyöristysohje ylöspäin vastaa vastausta 10,5 m.
-- L3-03: 475 − 18 = 457 cm³; toleranssi hyväksyy myös 460 cm³.
-- L3-04 lause auringon lämmittämästä kiskosta on selvempi.
-- Toleranssin 0,02 muutos (75,9 mm) sopii.
-- Kuvakaappauksia ei avattu.
+- Delta: only the NASA source link (sea-level to sea-leve). The odd spelling is right: requested today, sea-leve answers 200 and sea-level 404.
+- Task text, data, answer and unit unchanged in the diff.
+- Read the packet (diff, brief, previous report) only; no captures or other tasks re-read.

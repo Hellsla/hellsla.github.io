@@ -151,7 +151,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: only the volume changes",
-      "intro": "Test predictions 1 and 3. The change of state is isothermal, so the temperature stays at $20\\,{}^\\circ\\text{C}$. Change only the volume and record a measurement at least at the volumes $50\\,\\text{ml}$, $25\\,\\text{ml}$ and $100\\,\\text{ml}$. The table shows the volume in millilitres, like the slider, but the pressure in pascals ($100\\,\\text{kPa} = 100\\,000\\,\\text{Pa}$) and the product $pV$ in joules ($1\\,\\text{kPa} \\cdot 1\\,\\text{ml} = 0.001\\,\\text{J}$).",
+      "intro": "Test predictions 1 and 3. The change of state is isothermal, so the temperature stays at $20\\,{}^\\circ\\text{C}$. Change only the volume and record a measurement at least at the volumes $50\\,\\text{ml}$, $25\\,\\text{ml}$ and $100\\,\\text{ml}$. Record the measurements with the *Record* button below the simulation. The *Save measurement* button only adds a point to the graph of the simulation. The table shows the volume in millilitres, like the slider, but the pressure in pascals ($100\\,\\text{kPa} = 100\\,000\\,\\text{Pa}$) and the product $pV$ in joules ($1\\,\\text{kPa} \\cdot 1\\,\\text{ml} = 0.001\\,\\text{J}$).",
       "initial": {
         "mode": "isoterminen",
         "Tc": 20,
@@ -194,7 +194,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: only the temperature changes, the pressure stays the same",
-      "intro": "Test prediction 2. The piston is free to move, and the weight on top of it keeps the pressure at $100\\,\\text{kPa}$, so the change of state is isobaric. Change only the temperature and record a measurement at least at temperatures $20\\,{}^\\circ\\text{C}$ and $80\\,{}^\\circ\\text{C}$, preferably also $150\\,{}^\\circ\\text{C}$ and $-50\\,{}^\\circ\\text{C}$. In the $(T, V)$ graph, see where a line drawn through the points would hit if it were extended. The table shows the Celsius temperature $\\theta$ you set, the kelvin temperature $T$, the volume of the air in millilitres and the ratio $V/T$ in ml/K.",
+      "intro": "Test prediction 2. The piston is free to move, and the weight on top of it keeps the pressure at $100\\,\\text{kPa}$, so the change of state is isobaric. Change only the temperature and record a measurement at least at temperatures $20\\,{}^\\circ\\text{C}$ and $80\\,{}^\\circ\\text{C}$, preferably also $150\\,{}^\\circ\\text{C}$ and $-50\\,{}^\\circ\\text{C}$. Record the measurements with the *Record* button below the simulation. The *Save measurement* button only adds a point to the graph of the simulation. The red point moves along a straight line in the $(T, V)$ graph when you change the temperature. Where does the dashed line continue the straight line to, and what is the temperature there? The table shows the Celsius temperature $\\theta$ you set, the kelvin temperature $T$, the volume of the air in millilitres and the ratio $V/T$ in ml/K.",
       "initial": {
         "mode": "isobaarinen",
         "Tc": 20

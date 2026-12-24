@@ -1,5 +1,5 @@
 {
-  "intro": "Kolme tehtävää kokoavat moduulin energian, olomuodon muutosten ja kaasujen ilmiöitä. Jokaisessa päätät itse, mitkä ilmiöt ja mallit tilanteeseen liittyvät. Käytä arvoja: veden ominaislämpökapasiteetti $4190\\,\\text{J/(kg}\\cdot\\text{K)}$, veden ominaishöyrystymislämpö $2260\\,\\text{kJ/kg}$, veden tiheys $1000\\,\\text{kg/m}^3$ ja $g = 9{,}81\\,\\text{m/s}^2$.",
+  "intro": "Kolme tehtävää kokoavat moduulin energian, olomuodon muutosten ja kaasujen ilmiöitä. Jokaisessa päätät itse, mitkä ilmiöt ja mallit tilanteeseen liittyvät. Käytä arvoja: veden ominaislämpökapasiteetti $4190\\,\\text{J/(kg}\\cdot\\text{K)}$, veden ominaishöyrystymislämpö $2260\\,\\text{kJ/kg}$, veden tiheys $1000\\,\\text{kg/m}^3$ ja $g = 9{,}81\\,\\text{m/s}^2$. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
   "tasks": [
     {
       "id": "fy3-s1",
@@ -37,7 +37,7 @@
           "answer": {
             "value": 240,
             "unit": "W",
-            "tolerance": 0.08
+            "tolerance": 0.09
           },
           "criteria": [
             {
@@ -239,7 +239,7 @@
           "id": "d",
           "kind": "calc",
           "points": 5,
-          "text": "Kypsennyksen jälkeen joku avaa kannen heti, vaikka paine ei ole vielä laskenut. Selitä, mitä kattilassa tapahtuu. Kuinka suuri osa vedestä höyrystyy?",
+          "text": "Kypsennyksen jälkeen joku avaa kannen heti, vaikka paine ei ole vielä laskenut. Selitä, mitä kattilassa tapahtuu. Kuinka suuri osa vedestä höyrystyy? Mainitse myös yksi vaara tai yksi laskusi oletus.",
           "answer": {
             "value": 0.031,
             "unit": "",

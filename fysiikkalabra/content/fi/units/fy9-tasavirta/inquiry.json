@@ -10,7 +10,7 @@
   "Sähkövirta on varauksen liikettä, eikä virta kulu komponentissa (luku *Virtapiiri, sähkövirta ja jännite*)",
   "Resistanssi on jännitteen ja virran suhde, $R = \\tfrac{U}{I}$ (luku *Resistanssi ja Ohmin laki*)",
   "Sarjaankytkennässä virta on sama, rinnankytkennässä jännite (luku *Vastusten sarja- ja rinnankytkennät*)",
-  "Sähköteho on $P = UI$ ja energia $E = Pt$ (luku *Sähköteho ja vastuksen lämpeneminen*)",
+  "Sähköteho on $P = UI$ ja energia $W = Pt$ (luku *Sähköteho ja vastuksen lämpeneminen*)",
   "Pariston napajännite pienenee, kun virta kasvaa (luku *Lähdejännite ja sisäinen resistanssi*)"
  ],
  "activities": [
@@ -390,8 +390,8 @@
    "tolerance": 0.02,
    "hints": [
     "Kuinka monta tuntia keitin on päällä $30$ vuorokaudessa?",
-    "Keittoja on $90$, joten aika on $90 \\cdot 4{,}0\\,\\text{min} = 360\\,\\text{min} = 6{,}0\\,\\text{h}$. Energia on $E = Pt$ kilowattitunteina.",
-    "Hinta on $aE$, missä $a = 0{,}158\\,\\text{€/kWh}$."
+    "Keittoja on $90$, joten aika on $90 \\cdot 4{,}0\\,\\text{min} = 360\\,\\text{min} = 6{,}0\\,\\text{h}$. Energia on $W = Pt$ kilowattitunteina.",
+    "Hinta on $aW$, missä $a = 0{,}158\\,\\text{€/kWh}$."
    ],
    "mistakes": [
     {
@@ -407,7 +407,7 @@
      "feedback": "Käytit hintaa euroina kilowattitunnilta. $15{,}8\\,\\text{snt/kWh} = 0{,}158\\,\\text{€/kWh}$."
     }
    ],
-   "solution": "**Annettu:** teho $P = 2{,}2\\,\\text{kW}$, $n = 3$ keittoa päivässä, yksi keitto $t_1 = 4{,}0\\,\\text{min}$, $N = 30$ vuorokautta, hinta $a = 15{,}8\\,\\text{snt/kWh}$\n\n**Kysytty:** käytön hinta $K$ euroina\n\n**Periaate:** Keittimen teho on vakio, joten sen käyttämä energia on teho kertaa käyttöaika (luku *Sähköenergia kotona*). Kun teho on kilowatteina ja aika tunteina, energia saadaan kilowattitunteina, joilla hinta lasketaan. Perusmaksut eivät riipu keittimen käytöstä, joten ne eivät kuulu laskuun.\n\n**Kaava:** $t = N\\,n\\,t_1$, $E = Pt$ ja $K = aE$\n\n**Muunnokset:** $t = 3 \\cdot 30 \\cdot 4{,}0\\,\\text{min} = 360\\,\\text{min} = 360 \\cdot \\tfrac{1}{60}\\,\\text{h} = 6{,}0\\,\\text{h}$ ja $a = 15{,}8 \\cdot 0{,}01\\,\\text{€/kWh} = 0{,}158\\,\\text{€/kWh}$\n\n**Sijoitus:** $E = 2{,}2\\,\\text{kW} \\cdot 6{,}0\\,\\text{h} = 13{,}2\\,\\text{kWh}$ ja $K = 0{,}158\\,\\tfrac{\\text{€}}{\\text{kWh}} \\cdot 13{,}2\\,\\text{kWh} = 2{,}09\\,\\text{€}$\n\n**Vastaus:** $K \\approx 2{,}1\\,\\text{€}$, kaksi merkitsevää numeroa kuten teho $2{,}2\\,\\text{kW}$ ja keittoaika $4{,}0\\,\\text{min}$.\n\n**Järkevyys:** Keitin on kodin suuritehoisimpia laitteita mutta ei suurimpia energian kuluttajia: kuukauden $13\\,\\text{kWh}$ on vain muutama prosentti tavallisen kerrostaloasunnon kulutuksesta, koska keitin on päällä vain $12\\,\\text{min}$ päivässä."
+   "solution": "**Annettu:** teho $P = 2{,}2\\,\\text{kW}$, $n = 3$ keittoa päivässä, yksi keitto $t_1 = 4{,}0\\,\\text{min}$, $N = 30$ vuorokautta, hinta $a = 15{,}8\\,\\text{snt/kWh}$\n\n**Kysytty:** käytön hinta $K$ euroina\n\n**Periaate:** Keittimen teho on vakio, joten sen käyttämä energia on teho kertaa käyttöaika (luku *Sähköenergia kotona*). Kun teho on kilowatteina ja aika tunteina, energia saadaan kilowattitunteina, joilla hinta lasketaan. Perusmaksut eivät riipu keittimen käytöstä, joten ne eivät kuulu laskuun.\n\n**Kaava:** $t = N\\,n\\,t_1$, $W = Pt$ ja $K = aW$\n\n**Muunnokset:** $t = 3 \\cdot 30 \\cdot 4{,}0\\,\\text{min} = 360\\,\\text{min} = 360 \\cdot \\tfrac{1}{60}\\,\\text{h} = 6{,}0\\,\\text{h}$ ja $a = 15{,}8 \\cdot 0{,}01\\,\\text{€/kWh} = 0{,}158\\,\\text{€/kWh}$\n\n**Sijoitus:** $W = 2{,}2\\,\\text{kW} \\cdot 6{,}0\\,\\text{h} = 13{,}2\\,\\text{kWh}$ ja $K = 0{,}158\\,\\tfrac{\\text{€}}{\\text{kWh}} \\cdot 13{,}2\\,\\text{kWh} = 2{,}09\\,\\text{€}$\n\n**Vastaus:** $K \\approx 2{,}1\\,\\text{€}$, kaksi merkitsevää numeroa kuten teho $2{,}2\\,\\text{kW}$ ja keittoaika $4{,}0\\,\\text{min}$.\n\n**Järkevyys:** Keitin on kodin suuritehoisimpia laitteita mutta ei suurimpia energian kuluttajia: kuukauden $13\\,\\text{kWh}$ on vain muutama prosentti tavallisen kerrostaloasunnon kulutuksesta, koska keitin on päällä vain $12\\,\\text{min}$ päivässä."
   },
   {
    "id": "lisaa",

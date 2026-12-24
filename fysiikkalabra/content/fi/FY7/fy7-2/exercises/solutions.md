@@ -51,7 +51,7 @@
 ## fy7-2-L1-06
 **Kysytty:** mitä protonin liike-energialle tapahtuu, kun se kulkee magneettikentässä kohtisuoraan kenttää vastaan.
 **Periaate:** Liike-energia muuttuu vain, jos hiukkaseen vaikuttava voima tekee työtä. Magneettinen voima $qvB$ on aina kohtisuorassa nopeutta vastaan, joten se ei tee työtä eikä muuta vauhtia. Se vain kääntää liikesuuntaa ja toimii ympyräradan keskeisvoimana. Vauhtia voi muuttaa vain sähkökenttä.
-**Mallivastaus:** Liike-energia pysyy samana. Protoni kulkee ympyrärataa tasaisella vauhdilla, koska voima on koko ajan kohtisuorassa nopeutta vastaan eikä tee työtä. Kenttä ei kiihdytä eikä jarruta protonia, eikä voima ole kentän suuntainen vaan kohtisuorassa sekä kenttää että nopeutta vastaan. Voimakas kenttä ei muuta tätä: se taivuttaa radan vain pienemmäksi ympyräksi.
+**Mallivastaus:** Liike-energia pysyy samana. Protoni kulkee ympyrärataa tasaisella vauhdilla, koska voima on koko ajan kohtisuorassa nopeutta vastaan eikä tee työtä. Kenttä ei kasvata eikä pienennä protonin vauhtia, eikä voima ole kentän suuntainen vaan kohtisuorassa sekä kenttää että nopeutta vastaan. Voimakas kenttä ei muuta tätä: se taivuttaa radan vain pienemmäksi ympyräksi.
 
 ## fy7-2-L1-07
 **Annettu:** elektroni, $m = 9{,}109 \cdot 10^{-31}\,\text{kg}$, $q = 1{,}602 \cdot 10^{-19}\,\text{C}$, $v = 3{,}0 \cdot 10^{6}\,\text{m/s}$ kohtisuorassa kenttää vastaan, ympyräradan säde $r = 4{,}0\,\text{cm}$
@@ -131,7 +131,7 @@ c) Samalla vauhdilla ja kentällä $m : q = rB : v$ on verrannollinen säteeseen
 **Vastaus:** a) Radat 1 ja 3 ovat positiivisten, rata 2 negatiivisen hiukkasen. b) $1{,}0 \cdot 10^{-8}\,\text{kg/C}$, kaksi merkitsevää numeroa kuten vauhdissa ja kentässä; arvo on protonin arvon mukainen, joten rata 1 voi olla protonin (H$^+$-ioni). c) Noin kaksinkertainen, $2{,}0$ kertaa.
 **Järkevyys:** Radan 1 arvo poikkeaa protonin arvosta alle $2\,\%$, mikä on mittauksen tarkkuuden sisällä. Radan 2 ionilla on lähes sama $m : q$ mutta vastakkainen varaus: se voi olla H$^-$-ioni, jossa protonin ympärillä on kaksi elektronia ja massa on käytännössä protonin massa.
 
-Radan 3 ionin $m : q = 2{,}1 \cdot 10^{-8}\,\text{kg/C}$ on kaksinkertainen, esimerkiksi H$_2^+$-ioni, jonka massa on kaksinkertainen ja varaus $e$. Vauhti $2{,}0 \cdot 10^{5}\,\text{m/s}$ vastaa protonille energiaa noin $210\,\text{eV}$, joten ionisuihku kulkee tyhjiökammiossa ilman törmäyksiä.
+Radan 3 ionin $m : q = 2{,}1 \cdot 10^{-8}\,\text{kg/C}$ on kaksinkertainen, esimerkiksi H$_2^+$-ioni, jonka massa on kaksinkertainen ja varaus $e$. Vauhti $2{,}0 \cdot 10^{5}\,\text{m/s}$ vastaa protonille energiaa noin $210\,\text{eV}$, ja ionisuihku kulkee tyhjiökammiossa ilman törmäyksiä.
 
 ## fy7-2-L2-06
 **Annettu:** osumakohdat A, B ja C etäisyyksillä $d_\text{A} = 19{,}2\,\text{cm}$, $d_\text{B} = 20{,}1\,\text{cm}$ ja $d_\text{C} = 20{,}7\,\text{cm}$, osumia $N_\text{A} = 7890$, $N_\text{B} = 1000$ ja $N_\text{C} = 1110$; $m_\text{A} = 24{,}0\,\text{u}$; sama varaus, vauhti ja kenttä
@@ -149,7 +149,7 @@ Radan 3 ionin $m : q = 2{,}1 \cdot 10^{-8}\,\text{kg/C}$ on kaksinkertainen, esi
 **Periaate:** Kierrosaika on radan pituus jaettuna vauhdilla, $T = 2\pi r : v$. Oppilas pitää kehän pituuden samana, mutta magneettikentässä säde $r = mv : (qB)$ kasvaa vauhdin mukana. Sijoittamalla säde saadaan $T = 2\pi m : (qB)$, jossa vauhtia ei ole.
 **Mallivastaus:** Oppilas unohtaa, että säde ei pysy samana. Kaksinkertainen vauhti antaa kaksinkertaisen säteen ja siis kaksinkertaisen kehän, ja kaksinkertainen matka kuljetaan kaksinkertaisella vauhdilla yhtä lyhyessä ajassa kuin ennen.
 
-Kierrosaika riippuu vain hiukkasen massasta, varauksesta ja kentästä. Magneettinen voima ei myöskään kiihdytä hiukkasta, koska se on kohtisuorassa nopeutta vastaan, eikä säde pienene vauhdin kasvaessa. Säde ei myöskään kasva vauhtia jyrkemmin: se on suoraan verrannollinen vauhtiin.
+Kierrosaika riippuu vain hiukkasen massasta, varauksesta ja kentästä. Magneettinen voima ei myöskään kasvata hiukkasen vauhtia, koska se on kohtisuorassa nopeutta vastaan, eikä säde pienene vauhdin kasvaessa. Säde ei myöskään kasva vauhtia jyrkemmin: se on suoraan verrannollinen vauhtiin.
 
 ## fy7-2-L3-01
 **Annettu:** hiili-12- ja hiili-14-ionit, sama varaus $q$, sama kiihdytysjännite $U$ levosta, sama magneettikenttä $B$; $m_{12} = 12{,}0\,\text{u}$, $m_{14} = 14{,}0\,\text{u}$, $r_{12} = 25{,}0\,\text{cm}$; ionit kulkevat puoliympyrän

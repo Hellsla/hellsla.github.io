@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d8279d583ff8716a
+CONTENT-HASH: e633897a8f436ae7
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: the order-of-magnitude sentence in the task.
-- The new definition (a power of ten; a factor over 3 goes to the next larger power) agrees with the solution and the feedback of the right option.
-- L1-10 recomputed: √(2·9.81·5.0) = 9.90 m/s → 10¹ m/s; at 4.5 and 5.5 m the same. Wrong options 2.24, 49.1 and 4.9·10³ go to 10⁰, 10² and 10⁴ by the same rule.
-- No answer, unit or tolerance changed; one right option remains.
-- Captures opened: none (a text change).
-- Hash the same at the start and the end.
+- L3-02 recomputed: 35.0 + 6.0²/(2·9.81) − 150·120/(500·9.81) = 35.0 + 1.835 − 3.670 = 33.165 m; key, answers.py and solution agree.
+- Rounding down to 33.1 m is right for an upper limit and is explained; 33.1 is inside the 2 % band.
+- Leaving out the first speed gives 31.33 m, now outside the band (32.5–33.8 m).
+- Model: normal force does no work, W = −Fs, speed just zero at the top; stated. Reasonableness 18 kJ ↔ 3.7 m and +1.8 m holds, and the hill is still lower than the first.
+- No old value (2.0 m/s, 0.204 m, 31.5 m) is left in the task or solution.
+- Only the changes since the last PASS were judged; the rest stands on that report. Hash the same at the start and the end.

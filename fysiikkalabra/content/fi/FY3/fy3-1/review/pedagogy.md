@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e6b4f91d6a0485d5
+CONTENT-HASH: 94f829d48c3c04a2
 
 ## Blocking
-None.
 
 ## Polish
-- content/fi/FY3/fy3-1/inquiry.json:80 — the Ennusta stage shows "Ennuste 2" first and folds the optional "Ennuste 1" below it, while Koe 1 then asks to test prediction 1 — make the core prediction the first in number (swap the titles and the two "Testaa ennuste …" references), or make both predictions core.
+- content/fi/FY3/fy3-1/inquiry.json:120 — still open: visible Experiment 1 names prediction 1, which is folded as optional — make `pred-1` non-optional or drop the reference.
+- content/fi/FY3/fy3-1/inquiry.json (`johtopaatos`) — still open: the conclusion is not marked core — add `"core": true`.
 
 ## Checked
-- Opening question (spring, place) is committed on before the investigation; theory and the Moon explanation answer it.
-- Experiments isolate mass and place in turn; the G/m conclusion follows both.
-- Calibration table with an unknown load gives a data task with misconception-based distractors.
-- Simulation moved at 10, 30, 100 kg: spring stretch, pointer and arrow change visibly; bar labels and axis follow mass.
-- Theory figures sit with their text and are legible at 390 px; worked example staged, seven steps.
-- Force figure and weight graph disclose nothing the student is later asked to derive.
-- Exit ticket tests proportionality and mass versus weight.
-- The prior-knowledge line without the parentheses reads well.
+- Read: the delta packet (diff and previous report), not the whole chapter.
+- Diff: the howto limit 70 N to 20 N; the earlier finding is resolved.
+- sim.js arrow lines (grep): length proportional to G with a 3 px floor at a 110 px / 750 N scale, so the floor is about 20 N; the new limit is right.
+- The two carried findings were re-checked against the `pred-1`, `exp-1` and `johtopaatos` flags and the intro line.
+- Captures not opened; simulation not run; exercise set not judged.

@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0f4a0d8614801624
+CONTENT-HASH: 5fee7fb190f180b6
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] inquiry.json tarkistus-1 choice — "poikkeaa oikeasta arvosta $-273{,}15\,{}^\circ\text{C}$ juuri $18\,{}^\circ\text{C}$" lacks the case — "… juuri $18\,{}^\circ\text{C}$:n verran".
+- [Minor] stage-tutki-390-3, figure of the two limit lines — the enlarge button covers the end of the label "jyrkin suora" — move the label left or down.
+- [Minor] inquiry.json tarkistus-1 choice — "juuri $18\,{}^\circ\text{C}$" lacks the case — "… $18\,{}^\circ\text{C}$:n verran".
 
 ## Checked
-- batch delta review: fig-1…4, 6…8-390, theory-1280, stage-sovella-390, stage-tarkista-390, open-tarkista-1280; the changed "Etsi virhe" choice/feedback is collapsed in the captures and was judged from the diff.
+- Delta: top-390, intro-1280 (new hero, learning goal), stage-tutki-390-2 to -4 (graphs, texts).
+- Changed solution and aria-label sit in locked or collapsed parts: judged from the diff. Contact sheets not opened.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

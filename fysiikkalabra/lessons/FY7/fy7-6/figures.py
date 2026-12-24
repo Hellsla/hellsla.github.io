@@ -262,7 +262,83 @@ def scene():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "ring": lenz_ring, "tube": tube, "energy": energy, "core": core, "scene": scene, "brake-task": brake_task}
+# --- teoriakuvat (docs/audits/2026-12-23-teoriakuvat/FY7) ---
+def cross_mark(f, x, y, r=8, color=MUTED, w=3):
+    f.line(x - r, y - r, x + r, y + r, color, w); f.line(x - r, y + r, x + r, y - r, color, w)
+
+
+def dot_mark(f, x, y, color):
+    f.circle(x, y, 12, WHITE, color, 2.5); f.circle(x, y, 4, color)
+
+
+def head(f, x, y, ang, color, s=12):
+    """Nuolenpää kulmaan ang (asteina, 0 = oikealle, 90 = ylös)."""
+    a = math.radians(ang); u = (math.cos(a), -math.sin(a)); p = (-u[1], u[0])
+    tip = (x + u[0] * s, y + u[1] * s)
+    b1 = (x - u[0] * s + p[0] * s * .8, y - u[1] * s + p[1] * s * .8)
+    b2 = (x - u[0] * s - p[0] * s * .8, y - u[1] * s - p[1] * s * .8)
+    f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in (tip, b1, b2)) + " Z", color)
+
+
+
+
+def induktio():
+    """Kiskot, vastus vasemmalla, tanko liikkuu oikealle, B sisään. v × B = x̂ × (−ẑ) = +ŷ: virta tangossa ylös,
+    eli vastapäivään; F = I L × B = ŷ × (−ẑ) = −x̂: voima vasemmalle. Induktiovirran kenttä ulos (oikean käden sääntö)."""
+    f = Fig("fy76-induktio", 880, "Kolme kuvaa allekkain. Kussakin vaakasuorat kiskot, joiden vasemmat päät yhdistää vastus, ja "
+            "kiskoilla oikealle liukuva tanko; magneettikenttä B osoittaa paperiin sisään. Ensimmäisessä silmukan ala kasvaa, "
+            "joten vuo paperiin sisään kasvaa. Toisessa induktiovirran kenttä osoittaa silmukan sisällä paperista ulos ja "
+            "vastustaa vuon kasvua. Kolmannessa virta kiertää silmukassa vastapäivään eli kulkee tangossa ylöspäin, ja tankoon "
+            "vaikuttaa voima vasemmalle, liikettä vastaan.")
+
+    def panel(y0, step):
+        top, bot, xl, xr = y0 + 76, y0 + 206, 90, 390
+        f.rect(xl, top, xr - xl, bot - top, "#e7f0fb" if step != 2 else "#f0ecfd", None)
+        for x in (150, 240, 330, 490, 550):
+            for y in (top + 34, bot - 34):
+                if step == 3 and x in (240, 330): continue
+                cross_mark(f, x, y, color=MUTED)
+        if step == 2:
+            for x in (150, 240, 330):
+                for y in (top + 34, bot - 34): dot_mark(f, x + 38, y, CURRENT)
+        f.line(xl, top, 580, top, INK, 4); f.line(xl, bot, 580, bot, INK, 4)
+        f.line(xl, top, xl, bot, INK, 4)
+        f.rect(xl - 13, y0 + 111, 26, 60, WHITE, INK, 3)
+        f.tex(xl - 22, y0 + 141, "R", "end")
+        f.rect(xr - 7, top - 14, 14, bot - top + 28, ALUMINIUM, INK, 2.5, 3)
+
+    f.tex(12, 18, r"1.\ \text{Vuo sisään kasvaa}", "start")
+    panel(0, 1)
+    f.arrow(397, 141, 448, 141, VEL, 5, 18); f.tex(452, 141, r"\overline{v}", "start", VEL, bg=True)
+    cross_mark(f, 24, 56, color=MUTED); f.tex(40, 56, r"\overline{B}\ \text{sisään}", "start", MUTED)
+    f.tex(240, 141, r"\Phi\ \text{kasvaa}", "middle")
+    f.line(12, 234, 588, 234, RULE, 1.5, "6 6")
+
+    f.tex(12, 268, r"2.\ \text{Induktiovirran kenttä vastustaa}", "start")
+    panel(250, 2)
+    f.arrow(397, 391, 448, 391, VEL, 5, 18); f.tex(452, 391, r"\overline{v}", "start", VEL, bg=True)
+    dot_mark(f, 24, 306, CURRENT); f.tex(44, 306, r"\overline{B}_\text{ind}\ \text{ulos}", "start", CURRENT)
+    f.line(12, 484, 588, 484, RULE, 1.5, "6 6")
+
+    f.tex(12, 518, r"3.\ \text{Virta vastapäivään, voima vasemmalle}", "start")
+    y0 = 500
+    panel(y0, 3)
+    top, bot, xl, xr = y0 + 76, y0 + 206, 90, 390
+    head(f, 240, top, 180, CURRENT, 14)          # ylhäällä vasemmalle
+    head(f, 240, bot, 0, CURRENT, 14)            # alhaalla oikealle
+    head(f, xl, bot - 16, 270, CURRENT, 14)      # vasemmalla alas
+    head(f, xr, y0 + 100, 90, CURRENT, 14)       # tangossa ylös
+    f.tex(240, top + 24, r"I", "middle", CURRENT)
+    f.arrow(397, y0 + 122, 448, y0 + 122, VEL, 5, 18); f.tex(452, y0 + 122, r"\overline{v}", "start", VEL, bg=True)
+    f.arrow(383, y0 + 160, 282, y0 + 160, FORCE, 6, 20); f.tex(276, y0 + 160, r"\overline{F}", "end", FORCE, bg=True)
+    f.tex(300, 750, r"\text{Virta: oikea käsi, koukistetut sormet}", "middle", MUTED)
+    f.tex(300, 790, r"\text{Voima: oikea käsi ojennettuna}", "middle", MUTED)
+    f.h = 816
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "ring": lenz_ring, "tube": tube, "energy": energy, "core": core, "scene": scene, "brake-task": brake_task,
+           "induktio": induktio}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "ring": "reveals: an approaching N pole is repelled (the ring's face is N), a receding one attracted",
@@ -270,4 +346,5 @@ REUSE = {
     "energy": "reveals: in the copper tube nearly all of the potential energy becomes internal energy",
     "brake-task": "safe: measured F(v) of an eddy-current brake, six points and a line through the origin, no power or terminal speed",
     "core": "reveals: a laminated core cuts the eddy currents into small loops",
+    "induktio": "reveals: the direction of the induced current and of the force on a rod sliding on rails in a field into the page",
 }

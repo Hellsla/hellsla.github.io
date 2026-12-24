@@ -80,7 +80,7 @@
   <foreignObject x="280.5" y="298.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{wax B: } 0.245\,\text{m/s}^2$</span></div></foreignObject>
 </svg>
 
-**Model answer:** The points of both runs are almost on a straight line, so the speed grows steadily and the acceleration is almost constant. A separate straight line is fitted to each set of points, passing between the points, and the points are not joined into a broken line.
+**Model answer:** The points of each run lie almost on a straight line, so the speed grows steadily and the acceleration is almost constant. A separate straight line is fitted to each set of points, passing between the points, and the points are not joined into a broken line.
 
 The small scatter of the points on both sides of the line is the random variation of the measurement. The line of wax A is steeper, so the skier accelerates faster with it.
 

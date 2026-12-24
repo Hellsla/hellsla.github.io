@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b9d4e07b43c995c8
+CONTENT-HASH: 48f095db05f44b4f
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta review: only the diff (feedback of the mistake 3.204 in fy7-2-L1-05) was judged; the rest stands as approved earlier.
-- The new feedback is right: in $F_\text{m} = |q|vB\sin\alpha$ the angle is the one between the velocity and the field, as in the task text, the solution and the lesson. The mention of a current is gone from the whole set.
-- Recomputed from the task text: $qvB\sin 30^\circ = 1.602 \cdot 10^{-13}$ N (answer 1.6); without the angle 3.204; with the cosine 2.775. Both mistakes are outside the tolerance and come from the error named.
-- solutions.md L1-05 agrees with the feedback; answers.py runs and gives 1.602.
+- Delta review: only the diff in exercises.json and solutions.md was judged; the rest stands as approved earlier.
+- L1-06 and L2-07 (feedback and solutions): the magnetic force does no work and does not change the speed, it only turns the velocity. Right, and consistent with $qvB = mv^2 : r$ in the same solutions. The options stay wrong; one correct option each.
+- Searched the set for other accelerate/brake wordings: what is left is in wrong options, about an electric field or voltage, or names a force drawn along the velocity (L2-08). None denies the normal acceleration.
 - Hash identical at the start and the end.

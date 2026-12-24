@@ -1,9 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bab30e9f11d8340a
+CONTENT-HASH: b65028e9a58493a2
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- batch delta review: sim, fig-1–4, fig-row, open-ennusta/tarkista/exit, stage-selita, stage-sovella. No capture shows the opened "Etsi virhe" item: its changed text was judged from the diff (same choice/feedback component as the opened tasks seen).
+- stage-tutki-390-1..3: Koe 1 and Koe 2 swapped consistently.
+- open-tarkista-1280-1..3: layout intact. The collapsed optional calculation task and the prediction feedback were judged from the diff.
+- Delta review; hash run at start and end, unchanged.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

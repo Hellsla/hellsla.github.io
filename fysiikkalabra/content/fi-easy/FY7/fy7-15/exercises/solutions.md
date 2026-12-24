@@ -213,6 +213,9 @@ Opiskelijan kulma on $90^\circ - 53{,}67^\circ = 36{,}33^\circ$ eli taitekulma e
 **Muunnokset:** Niitä ei tarvita: kulmat ovat asteina. Osuus muunnetaan prosenteiksi kertomalla luvulla $100$.
 **Sijoitus:** $$\begin{aligned} &I_3 \\ &= \tfrac{1}{2} \cdot 960\,\text{W/m}^2 \cdot \cos^2 45^\circ \cdot \sin^2 45^\circ \\ &= 480\,\text{W/m}^2 \cdot 0{,}500 \cdot 0{,}500 \\ &= 120\,\text{W/m}^2 \end{aligned}$$ ja $\dfrac{I_3}{I_0} = \dfrac{120\,\text{W/m}^2}{960\,\text{W/m}^2} = 0{,}125 = 12{,}5\,\%$
 **Vastaus:** $12{,}5\,\%$ eli $120\,\text{W/m}^2$. Tulos on tarkka, koska ihanteellisesta mallista seuraa täsmälleen $\tfrac{1}{8} = 0{,}125$. Intensiteetti on suurin kulmalla $45^\circ$. Kulmilla $15^\circ$ ja $75^\circ$ lauseke antaa saman arvon $30\,\text{W/m}^2$, koska $\sin 2\theta$ on sama kulmilla $\theta$ ja $90^\circ - \theta$.
+
+<svg data-fig="fy7-15/polarisaattorit-ratkaisu"></svg>
+
 **Järkevyys:** Taulukon suurin lukema $114\,\text{W/m}^2$ on lähellä laskettua arvoa $120\,\text{W/m}^2$. Kulmalla $15^\circ$ laskettu arvo $30\,\text{W/m}^2$ vastaa taulukon lukemaa $32\,\text{W/m}^2$. Lukemat poikkeavat lasketuista muutaman $\text{W/m}^2$ molempiin suuntiin. Esimerkiksi kulmalla $60^\circ$ lukema $93\,\text{W/m}^2$ on yli lasketun arvon $90\,\text{W/m}^2$. Se johtuu mittausepävarmuudesta. Osuus $12{,}5\,\%$ on alle $50\,\%$, jotka ensimmäinen polarisaattori päästää läpi, kuten pitääkin.
 **Mallivastaus (kohta c):** Ensimmäisen jälkeen valo on polarisoitunutta kohtisuoraan viimeisen läpäisysuuntaan nähden. Viimeinen sulkisi sen. Keskimmäinen päästää läpi vain oman läpäisysuuntansa suuntaisen osan. Sen jälkeen valo on polarisoitunutta keskimmäisen läpäisysuuntaan. Silloin valolla on osa myös viimeisen läpäisysuunnassa, ja osa valosta pääsee läpi. Polarisaattori ei vain himmennä valoa. Läpi tulleen valon polarisaatiosuunta on aina polarisaattorin läpäisysuunta, ja osa valosta absorboituu.
 

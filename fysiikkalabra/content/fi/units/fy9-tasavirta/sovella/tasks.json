@@ -831,7 +831,7 @@
      "text": "Kuinka suuri on varaajan lämpöhäviöiden keskimääräinen teho, ja kuinka paljon häviöt maksavat vuodessa?",
      "hints": [
       "Varaaja luovuttaa energiaa ympäristöön vuorokaudessa. Mikä suure kertoo energian siirtymisen nopeuden?",
-      "Teho on energia jaettuna ajalla: $P = \\dfrac{E}{t}$. Vuoden energia on vuorokauden energia kerrottuna vuoden päivien lukumäärällä, ja hinta on energia kertaa yksikköhinta.",
+      "Teho on energia jaettuna ajalla: $P = \\dfrac{W}{t}$. Vuoden energia on vuorokauden energia kerrottuna vuoden päivien lukumäärällä, ja hinta on energia kertaa yksikköhinta.",
       "Muunna yksiköt: $1{,}6\\,\\text{kWh} = 1600\\,\\text{Wh}$ ja vuorokausi on $24\\,\\text{h}$. Laske häviöenergia vuodessa kilowattitunteina ennen hintaa."
      ],
      "answer": {
@@ -843,7 +843,7 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "$P = \\dfrac{E}{t}$ ja vuoden energia $365 \\cdot 1{,}6\\,\\text{kWh}$"
+       "detail": "$P = \\dfrac{W}{t}$ ja vuoden energia $365 \\cdot 1{,}6\\,\\text{kWh}$"
       },
       {
        "key": "calculation",
@@ -902,7 +902,7 @@
      "text": "Suihkussa käytetään $10\\,\\text{min}$ ajan $40\\,{}^\\circ\\text{C}$:n vettä $8{,}0\\,\\text{l}$ minuutissa. Kuinka paljon sähköenergiaa suihkun lämmin vesi vastaa, kun vesi on lämmitetty $15\\,{}^\\circ\\text{C}$:sta?",
      "hints": [
       "Mitä suihkuun lämmitettävälle vedelle tapahtuu? Kuinka suuri on veden massa, ja kuinka paljon lämpötila nousee kylmästä vedestä?",
-      "Veden lämmittämiseen tarvittava energia on $E = cm\\Delta T$. Sähköenergia kilowattitunteina saadaan jouleista: $1\\,\\text{kWh} = 3{,}6 \\cdot 10^6\\,\\text{J}$.",
+      "Veden lämmittämiseen tarvittava energia on $W = cm\\Delta T$. Sähköenergia kilowattitunteina saadaan jouleista: $1\\,\\text{kWh} = 3{,}6 \\cdot 10^6\\,\\text{J}$.",
       "Laske massa: vettä kuluu $8{,}0\\,\\text{l}$ minuutissa $10\\,\\text{min}$, ja yhden litran massa on $1{,}0\\,\\text{kg}$. Lämpötilan muutos on suihkuveden ja kylmän veden lämpötilojen erotus. Muunna lopuksi joulet kilowattitunneiksi."
      ],
      "answer": {
@@ -914,12 +914,12 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "$E = cm\\Delta T$, missä $m = 80\\,\\text{kg}$ ja $\\Delta T = 25\\,\\text{K}$"
+       "detail": "$W = cm\\Delta T$, missä $m = 80\\,\\text{kg}$ ja $\\Delta T = 25\\,\\text{K}$"
       },
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$$\n\\begin{aligned}\nE &= 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 80\\,\\text{kg} \\cdot 25\\,\\text{K} \\\\\n&= 8{,}38\\,\\text{MJ} \\\\\n&= 2{,}33\\,\\text{kWh}\n\\end{aligned}\n$$"
+       "detail": "$$\n\\begin{aligned}\nW &= 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 80\\,\\text{kg} \\cdot 25\\,\\text{K} \\\\\n&= 8{,}38\\,\\text{MJ} \\\\\n&= 2{,}33\\,\\text{kWh}\n\\end{aligned}\n$$"
       },
       {
        "key": "reasonableness",

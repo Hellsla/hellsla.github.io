@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8018ba8bf0cdd25a
+CONTENT-HASH: 3e2cc67af739ed6e
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- solutions.md:196 (fy7-12-L3-05) — uuden kuvan pisteitä T ja P ei mainita tekstissä — "... hypotenuusa OP on ulkoreunan säde R + a (kuvassa P on osumakohta ja T mutkan alkukohta) ..."
 
 ## Checked
-- Delta: mistake values match the named errors (air instead of the second medium, angle from surface or cosine, c instead of c/n, diameter for radius).
-- Prism task's minimum index rounded up to 1,42 with the reason stated; R_min wording is clear.
-- The 100 km option feedback now states the kilometre slip understandably.
-- No mistake value within tolerance of an answer; no feedback discloses the answer.
+- Delta: 75° and 1,420 recomputed with mistake values; solutions follow.
+- Acceptance angle: shown 17,3° with the rounding-down reason; check range excludes 17,4°.
+- Bent-fibre figure sits after the principle, in the solution only, legible at 360 px.
 - Language checked: fi. Hash unchanged at start and end.

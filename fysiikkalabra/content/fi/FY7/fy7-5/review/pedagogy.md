@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 0db112225106a440
+CONTENT-HASH: 3b884fa663c95b70
 
 ## Blocking
-(none)
 
 ## Polish
-- content/fi/FY7/fy7-5/inquiry.json:104 — two consecutive sentences begin "Kun liikutat käämiä itse", and the second does not say that key steps move at the slider's speed; write "Kun liikutat käämiä itse, jännite lasketaan sen todellisesta vauhdista. Raahattaessa vauhti on enintään $0{,}5\\,\\text{m/s}$, ja nuolinäppäimillä käämi liikkuu valitulla vauhdilla $v$."
-- content/fi/FY7/fy7-5/inquiry.json:67 — "yhtä paljon kenttää tulee käämin alueelle kuin sieltä lähtee" suggests a flowing field; write "Kentän sisällä käämin läpi kulkeva vuo $BA$ pysyy samana, koska kenttä ja pinta-ala eivät muutu."
-- content/fi/FY7/fy7-5/exit-ticket.json:7 — clumsy; write "Käämin läpi kulkeva magneettivuo kasvaa, kaartuu tasaisesti huippuunsa hetkellä $t_1$ ja alkaa sitten pienentyä."
-- content/fi/FY7/fy7-5/inquiry.json:321 — "Mikä tangon elektroneihin kohdistuu" lacks the noun; write "Mikä voima kohdistuu tangon elektroneihin, kun tanko liikkuu kentässä, ja mihin elektronit siirtyvät?"
+- `inquiry.json` check-1 (ambiguous). NYT: "Käämi liikkuu suoraviivaisesti kääntymättä kokonaan homogeenisen kentän sisällä." -> UUSI: "Käämi on kokonaan homogeenisen kentän sisällä ja liikkuu suoraviivaisesti, eikä se käänny."
+- `exit-ticket.json` q2. NYT: "kasvaa, kääntyy tasaisesti kaartuen huippuunsa hetkellä $t_1$ ja alkaa sitten pienentyä" -> UUSI: "kasvaa, saavuttaa pyöreän huipun hetkellä $t_1$ ja alkaa sitten pienentyä"
+- `inquiry.json` koe-2 readings table. NYT: kierroksia "5,00", "20,0" -> UUSI: "5", "20" (a turn count is exact).
+- `lesson.md` Induktiolaki paragraph is one dense block. NYT: "... Kierrokset ovat sarjassa ..." in the same paragraph -> UUSI: start a new paragraph there (units and minus sign).
+- `inquiry.json` tarkistus-3, fourth criterion asks for something the prompt does not. NYT: "Selitä, miksi tangon päiden välille syntyy jännite, ja miksi jännite ei kasva rajatta" -> UUSI: add "Mitä tapahtuu, jos tanko on paikallaan?"
 
 ## Checked
-- Changed since the round 1 PASS: coil-motion smoothing in sim.js and its test expectation; judged from code, preview not run.
-- e now uses the speed of the same step as the drawn Φ, so e is its slope; this supports the flux-rate idea.
-- Stopping or wholly inside/outside the field gives e = 0 without a lag that would contradict the graph.
-- Easing (0,05 s) is short enough to feel direct; a key step gives a brief pulse at no more than the chosen v.
-- Guided experiments still force constant speed; hand runs cannot be recorded, so variable control is unchanged.
-- The model text remains true of the new code.
-- Lesson text, inquiry and exit ticket judgements carry over from round 1.
+- Read in full: packet (lesson.md, inquiry.json, exit ticket, sim spec). Exercises not judged.
+- Captures 390/1280 of site/fy7-5.html: full page, hero, Faraday, photo, flux, graph, rod, scene figures.
+- Page states: Example 1 all seven stages, misconception, summary, Etsi virhe options, siirto with hints and solution, prediction 1 after evidence.
+- Simulation run at several v and N; koe-1 and koe-2 recorded; values match the feedback and can refute both predictions.
+- Computed in code: koe values and e·Δt, retrieval, both theory stop questions, rod stop, example, virhe, siirto with mistakes, tarkistus-2 with mistakes, exit q1. All agree.
+- Not exercised: drag mode, the other options' feedback on screen, 360/768 px (automated checks).

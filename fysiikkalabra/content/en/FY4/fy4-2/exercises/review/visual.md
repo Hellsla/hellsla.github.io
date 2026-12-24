@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4e2bb852ef168b24
+CONTENT-HASH: a227f493c04dec92
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 2-22 Substitution a) — fraction rows tight at 390 px — add \\[6pt] when next edited.
+- [Minor] 2-22 Substitution a) — stacked fraction rows are tight — add \\[6pt] when next edited.
 
 ## Checked
-- Delta with no changed lines; fresh captures at this hash (--no-motion).
-- contact-7 of the lesson captures (exercises 2-14 to 2-22, solutions open). Tables, formulas and cards intact.
+- Delta: "instant of turning" (2-23) and 2.53 / 1.59 (2-9). Fresh captures at this hash.
+- open-exercises-1280 parts 7-9 (2-9 solution: root and quotient render correctly).
+- open-exercises-L3-1280 parts 1-9, reduced to half size (2-19 to 2-23): new wording in place, cards and formulas intact.
+- The figures.json change was not traced to a particular figure.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

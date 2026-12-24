@@ -1511,8 +1511,8 @@
       "vk2": "$\\text{Punnuksen voimakuvio}$",
       "vk1_kaksi": "$\\text{Kappaleen }m_1\\text{ voimakuvio}$",
       "vk2_kaksi": "$\\text{Kappaleen }m_2\\text{ voimakuvio}$",
-      "lukemat1": "$G_1 = {{G1}}\\,\\text{N}$, $G_2 = {{G2}}\\,\\text{N}$, $T = {{T}}\\,\\text{N}$<br>$\\Sigma F_1 = {{s1}}\\,\\text{N}$, $\\Sigma F_2 = {{s2}}\\,\\text{N}$<br><strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$, $t = {{t}}\\,\\text{s}$",
-      "lukemat2": "$G_1 = {{G1}}\\,\\text{N}$, $G_2 = {{G2}}\\,\\text{N}$, $T = {{T}}\\,\\text{N}$<br>$\\Sigma F_1 = {{s1}}\\,\\text{N}$, $\\Sigma F_2 = {{s2}}\\,\\text{N}$<br><strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$, $t = {{t}}\\,\\text{s}$"
+      "lukemat1": "$G_1 = {{G1}}\\,\\text{N}$, $G_2 = {{G2}}\\,\\text{N}$, $T = {{T}}\\,\\text{N}$<br><strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$, $t = {{t}}\\,\\text{s}$",
+      "lukemat2": "$G_1 = {{G1}}\\,\\text{N}$, $G_2 = {{G2}}\\,\\text{N}$, $T = {{T}}\\,\\text{N}$<br><strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$, $t = {{t}}\\,\\text{s}$"
     },
     "fy4-7": {
       "kaynnista": "Käynnistä",
@@ -1812,7 +1812,10 @@
       "lbl_y2": "$y_2$",
       "lbl_sum": "$y_1 + y_2$",
       "lbl_t": "$t$",
-      "lbl_ap": "$\\pm A_\\text{P}$"
+      "lbl_ap": "$\\pm A_\\text{P}$",
+      "vaihe": "Lähteiden vaihe-ero: {{f}} jaksoa",
+      "etaisyys": "Viivan etäisyys lähteistä $L = {{L}}\\,\\text{cm}$",
+      "lbl_line_l": "$L = {{L}}\\,\\text{cm}$"
     },
     "fy5-13": {
       "tilanne": "Tilanne",
@@ -1849,7 +1852,9 @@
       "lbl_b": "Raon leveys $b = {{b}}\\,\\text{cm}$",
       "lbl_b_este": "Esteen leveys $b = {{b}}\\,\\text{cm}$",
       "huygens": "Näytä alkeisaallot",
-      "selite": "Sininen: tuleva aalto, vihreä: heijastunut aalto. Altaassa aalto tulee vasemmalta.",
+      "selite_koysi": "Nuoli näyttää, mihin suuntaan pulssi kulkee.",
+      "selite_seina": "Sininen: tuleva aalto, vihreä: heijastunut aalto.",
+      "selite_allas": "Aalto tulee altaaseen vasemmalta.",
       "lukemat_koysi": "$t = {{t}}\\,\\text{s}$: lähtevän pulssin poikkeama $y = +{{y0}}\\,\\text{cm}$<br><strong>Heijastuneen pulssin poikkeama $y_\\text{h} = {{yh}}\\,\\text{cm}$</strong><br>Köyden pään poikkeama $y_\\text{pää} = {{ye}}\\,\\text{cm}$",
       "lukemat_seina": "Tulokulma $\\alpha = {{a}}^\\circ$<br><strong>Heijastuskulma $\\beta = {{be}}^\\circ$</strong><br>Heijastuneen säteen ja seinän pinnan välinen kulma ${{pi}}^\\circ$",
       "lukemat_rako": "$\\lambda = {{l}}\\,\\text{cm}$, $b = {{b}}\\,\\text{cm}$, $b/\\lambda = {{s}}$<br><strong>Leviämiskulma $\\theta = {{th}}^\\circ$</strong>",

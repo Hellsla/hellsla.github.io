@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2a509818456ee037
+CONTENT-HASH: d42e84278cd9d17e
 
 ## Blocking
 
 ## Polish
+- [Minor] inquiry.json, Lämpenemiskäyrä solution (open-tarkista-1280-3), Periaate — "Häviöitä ei ole, joten kaikki kuumentimen energia siirtyy veteen" comes after the sentence that already says all of it goes into boiling — "Häviöitä ei ole. Siksi $Pt = rm$."
+- [Minor] inquiry.json, "Sovella uuteen tilanteeseen" solution (source diff), Periaate — "kaikki … energia kuluu höyrystämiseen" is now said twice — drop the second sentence or write "Häviöitä ei ole. Siksi $Pt = rm$."
+- [Minor] inquiry.json, same solution, Järkevyys (source, unchanged) — written division uses "/" — use a colon.
 
 ## Checked
-- Delta: the "find the error" feedback (inquiry.json, activity virhe), split into two inline formulas.
-- review/shots/fy3-7-stage-sovella-390-2.png: page layout intact; the card is in the closed optional box, so no review capture shows the feedback.
-- Extra read-only element captures from the built preview page, saved in the scratchpad (vis-fy37/), feedback opened: opened fieasy-390.png. The line wraps before the approximation sign, nothing is clipped, KaTeX renders, no horizontal overflow.
-- Measured at 360 and 390 px: both formulas fit the feedback box; only at 360 px the first uses the house narrow-phone size (16 px).
+- Delta: open-tarkista-1280-3 and -4 (changed sentence renders, nothing clipped), fig-8-390 and theory-1280-3 (both saturation graphs: axes, ticks and units readable).
+- Contact sheets 4 and 6.
+- The optional "Sovella" solution is collapsed in the captures: its changed sentence (words only) was judged from the source diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 5

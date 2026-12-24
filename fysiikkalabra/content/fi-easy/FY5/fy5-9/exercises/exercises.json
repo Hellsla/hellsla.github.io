@@ -7,7 +7,11 @@
       "text": "Kappaleen massa on $0{,}80\\,\\text{kg}$. Se värähtelee jousen varassa kitkattomalla vaakasuoralla alustalla. Jousen jousivakio on $50\\,\\text{N/m}$. Kuinka suuri on värähtelyn jaksonaika?",
       "answer": 0.794767,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.1265, "feedback": "Tarkista jaksonajan kaava. Kaikki osat eivät ole mukana."},
+        {"value": 0.1005, "feedback": "Tarkista jaksonajan kaava. Massa jaetaan jousivakiolla. Mitä tälle tulokselle tehdään ennen kertolaskua?"}
+      ]
     },
     {
       "id": "fy5-9-L1-02",
@@ -15,7 +19,11 @@
       "text": "Kirjahyllyn kulmaan on ripustettu koristeeksi heiluri, jonka pituus on $0{,}600\\,\\text{m}$. Heilurin kuula heilahtelee pienin heilahduksin. Ilmanvastus jätetään huomiotta. Kuinka suuri on heilurin jaksonaika?",
       "answer": 1.553893,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2473, "feedback": "Tarkista jaksonajan kaava. Kaikki osat eivät ole mukana."},
+        {"value": 0.3843, "feedback": "Tarkista jaksonajan kaava. Pituus jaetaan putoamiskiihtyvyydellä. Mitä tälle tulokselle tehdään ennen kertolaskua?"}
+      ]
     },
     {
       "id": "fy5-9-L1-03",
@@ -23,7 +31,11 @@
       "text": "Lelussa $0{,}20\\,\\text{kg}$:n hahmo värähtelee jousen varassa. Jousen jousivakio on $80\\,\\text{N/m}$. Kuinka suuri on värähtelyn taajuus?",
       "answer": 3.183099,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20, "feedback": "Tarkista taajuuden kaava. Yksi tekijä puuttuu."},
+        {"value": 0.3142, "feedback": "Tämä on jaksonaika. Kysytään taajuutta."}
+      ]
     },
     {
       "id": "fy5-9-L1-04",
@@ -31,7 +43,11 @@
       "text": "Koulun värähtelykokeessa jousen jousivakio on $120\\,\\text{N/m}$. Jousen päässä oleva kappale värähtelee kitkattomasti vaakasuoralla radalla. Värähtelyn amplitudi on $0{,}050\\,\\text{m}$. Kuinka suuri on värähtelyn energia?",
       "answer": 0.15,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.3, "feedback": "Vertaa laskuasi energian kaavaan. Ovatko kaikki kertoimet mukana?"},
+        {"value": 3, "feedback": "Katso kaavasta, mihin potenssiin amplitudi on korotettu. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-9-L1-05",
@@ -39,7 +55,11 @@
       "text": "Jousen varassa värähtelevän kappaleen amplitudi on $3{,}0\\,\\text{cm}$. Kitkaa ei ole. Kuinka pitkän matkan, metreinä, kappale kulkee yhden jakson aikana?",
       "answer": 0.12,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.03, "feedback": "Seuraa kappaleen reittiä yhden jakson ajan. Montako kertaa se kulkee amplitudin verran?"},
+        {"value": 0.06, "feedback": "Seuraa kappaleen reittiä yhden jakson ajan. Montako kertaa se kulkee amplitudin verran?"}
+      ]
     },
     {
       "id": "fy5-9-L1-06",
@@ -142,6 +162,9 @@
       "tolerance": 0.04,
       "hints": [
         "Arvo on MAFY-taulukossa kohdassa *Aurinkokunta*."
+      ],
+      "mistakes": [
+        {"value": 2.006, "feedback": "Heiluri on Marsissa. Tarkista putoamiskiihtyvyys."}
       ]
     },
     {
@@ -151,7 +174,11 @@
       "figure": "fy5-9/kuvaaja-k",
       "answer": 0.054,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.108, "feedback": "Vertaa laskuasi energian kaavaan. Ovatko kaikki kertoimet mukana?"},
+        {"value": 0.216, "feedback": "Amplitudi mitataan tasapainoasemasta, ei alimmasta kohdasta ylimpään."}
+      ]
     }
   ],
   "level2": [
@@ -162,7 +189,10 @@
       "text": "Tiedekeskuksen heilurin halutaan tekevän yhden täyden heilahduksen eli jakson tasan $1{,}50\\,\\text{s}$:ssa. Heilahdukset ovat pieniä, ja ilmanvastus jätetään huomiotta. Kuinka pitkä heilurin pitää olla?",
       "answer": 0.559103,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.342, "feedback": "Ratkaise pituus jaksonajan kaavasta kirjaimilla. Mitä neliöjuurelle tapahtuu?"}
+      ]
     },
     {
       "id": "fy5-9-L2-02",
@@ -170,7 +200,11 @@
       "text": "Jousen varassa värähtelee $0{,}30\\,\\text{kg}$:n punnus. Jaksonaika halutaan kaksinkertaiseksi samalla jousella. Se tehdään lisäämällä punnukseen massaa. Kuinka paljon massaa pitää lisätä?",
       "answer": 0.9,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.2, "feedback": "Tämä on uusi massa yhteensä. Kysytään, paljonko massaa lisätään."},
+        {"value": 0.3, "feedback": "Jaksonaika ei ole suoraan verrannollinen massaan. Katso kaavasta, miten massa vaikuttaa."}
+      ]
     },
     {
       "id": "fy5-9-L2-03",
@@ -178,7 +212,10 @@
       "text": "Kitkattomalla ilmatyynyradalla oleva $0{,}40\\,\\text{kg}$:n vaunu on kiinnitetty jouseen, jonka jousivakio on $25\\,\\text{N/m}$. Vaunu vedetään $8{,}0\\,\\text{cm}$ tasapainoasemasta ja päästetään irti levosta. Kuinka suuri on vaunun suurin nopeus?",
       "answer": 0.632456,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "Tarkista, mitä jousivakion ja massan suhteelle tehdään nopeuden kaavassa."}
+      ]
     },
     {
       "id": "fy5-9-L2-04",
@@ -186,7 +223,11 @@
       "text": "Maan pinnalla heilurin jaksonaika on $2{,}00\\,\\text{s}$. Sama heiluri viedään Marsiin, jossa putoamiskiihtyvyys on $3{,}71\\,\\text{m/s}^2$. Heilahdukset ovat pieniä. Kuinka suuri on heilurin jaksonaika Marsissa?",
       "answer": 3.252202,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.23, "feedback": "Mieti, heiluuko heiluri nopeammin vai hitaammin, kun painovoima on heikompi."},
+        {"value": 5.288, "feedback": "Katso heilurin kaavasta, missä putoamiskiihtyvyys on."}
+      ]
     },
     {
       "id": "fy5-9-L2-05",
@@ -368,7 +409,10 @@
       "figure": "fy5-9/kuvaaja-k",
       "answer": 0.47,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.075, "feedback": "Tarkista suurimman nopeuden kaava. Yksi tekijä puuttuu."}
+      ]
     }
   ],
   "level3": [
@@ -378,15 +422,22 @@
       "text": "Kappaleen massa on $0{,}50\\,\\text{kg}$. Se värähtelee kitkattomasti jousen varassa. Jousen jousivakio on $200\\,\\text{N/m}$ ja värähtelyn amplitudi $0{,}100\\,\\text{m}$. Kuinka suuri on kappaleen nopeus, kun se on $0{,}0500\\,\\text{m}$:n päässä tasapainoasemasta?",
       "answer": 1.732051,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2, "feedback": "Tämä on suurin nopeus, tasapainoasemassa. Kappale on muualla."},
+        {"value": 1, "feedback": "Nopeus ei muutu suoraan etäisyyden mukana. Käytä energian säilymistä."}
+      ]
     },
     {
       "id": "fy5-9-L3-02",
       "level": 3,
-      "text": "Auton massa on $1200\\,\\text{kg}$. Kun $80\\,\\text{kg}$:n matkustaja istuu autoon, auton kori painuu jousituksen varassa $3{,}0\\,\\text{cm}$ alemmas. Mallinnetaan koko auto matkustajineen yhtenä kappaleena yhden jousen varassa. Iskunvaimentimet jätetään huomiotta. Kuinka suuri on korin pystysuoran värähtelyn jaksonaika, kun auto ajaa kuoppaan matkustaja kyydissään?",
-      "answer": 1.389844,
+      "text": "Pienen auton massa on $800\\,\\text{kg}$. Kun kolme matkustajaa istuu autoon, auton kori painuu jousituksen varassa $9{,}5\\,\\text{cm}$ alemmas. Matkustajien massa on yhteensä $240\\,\\text{kg}$. Mallinnetaan koko auto matkustajineen yhtenä kappaleena yhden jousen varassa. Iskunvaimentimet jätetään huomiotta. Kuinka suuri on korin pystysuoran värähtelyn jaksonaika, kun auto ajaa kuoppaan matkustajat kyydissään?",
+      "answer": 1.287143,
       "unit": "s",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.6183, "feedback": "Koko auto ja matkustajat värähtelevät. Mikä massa kuuluu kaavaan?"}
+      ]
     },
     {
       "id": "fy5-9-L3-03",

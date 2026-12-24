@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e58b44db72323e98
+CONTENT-HASH: e567af214f0f8c88
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json johtopaatos model (source) — "pieneni $12{,}5$ prosenttiyksikköä alkuperäisestä" reads oddly; write "se pieneni kummallakin $12{,}5$ prosenttiyksikköä lampun valon intensiteetistä, mutta välillä $30^\circ$–$60^\circ$ $25$ prosenttiyksikköä".
-- [Minor] inquiry.json Selitystehtävä 3 prompt (open-tarkista-1280-2) — "ensin ... kiertää sitten toista linssiä" is slightly vague; write "Hän katsoo ... seinää tutkittavan linssin ja sen takana olevan varmasti polaroidun linssin läpi ja kiertää toista linsseistä."
-- [Minor] simulation canvas (stage-tutki-390-1) — the unpolarised-light stars still merge at 390 px; use smaller arrowheads.
+- [Minor] lesson.md, figure polarisaattorit: the purple dotted projection lines are unexplained, and purple is the palette's momentum colour; make them muted grey (#6b7480), dotted.
+- [Minor] lesson.md, figure polarisaattorit: the field after each film is blue (the velocity colour), while the simulation's legend uses brown for the oscillation direction; use the same brown.
 
 ## Checked
-- lab-1280, stage-tutki-390-1 to -3, exp-koe-1-390-1, exp-koe-kalvo-390-1, stage-ennusta-390-1 and -3, open-ennusta-1280-1, open-tarkista-1280-1 and -2, stage-selita-390-4.
-- Round 2 blocker resolved: Koe 1 (analyser angle, records I1 and I3) now stands in view before Johtopäätös; Koe 2 and 3 are in Lisää tutkittavaa.
-- Swapped predictions are numbered consistently with the experiments; graph choices are legible at 390 and 1280 px.
-- The changed model answers are locked in the captures; their wording was read from the packet's diff.
+- fi-15-fig-390 (new figure polarisaattorit): legible, labels clear of shapes, order and shrinking arrows read; fi-15-fig-1280: placement; alt text read in source.
+- fi-15-sim-390: readout and canvas intact at the default angles (the changed angle branch, over 90°, not set).
+- fi-15-sol: added clause in the model answer reads well.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

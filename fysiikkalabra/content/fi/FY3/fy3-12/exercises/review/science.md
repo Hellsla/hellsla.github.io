@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 5c6002d8df8940b4
+CONTENT-HASH: 5c15edc6b2065192
 
 ## Blocking
+None.
 
 ## Polish
-- exercises/solutions.md:198 (fy3-12-L3-05, Kaava) — the top-of-atmosphere outgoing power is written $P_\text{im} = (1 - f)S + fS/2$. Correct by the energy balance (outgoing = absorbed), but naming the left side as the balance makes the principle visible: $P_\text{lähtö} = (1 - f)S + fS/2 = P_\text{im}$.
-- The packet's diff drops the line breaks of the aligned blocks (e.g. "P = UA\Delta T U = …"); the file on disk is correct.
+- lessons/FY3/fy3-12/figures.py:202 — the REUSE note of pick-wall-net still says "a thick arrow out and a thin arrow in", but the figure has one arrow — write "one arrow out through a solid wall" (internal note, not seen by students).
 
 ## Checked
-- Every changed Kaava starts from $P = UA\Delta T$ (or the energy balance, $Q = cm\Delta T$, $E = Pt$) and solves symbolically to the substituted form; algebra checked on disk, lines 15–228.
-- Door and wall: $U = P/(A\Delta T) = 1{,}2$; $\Delta T = P/(UA) = 30\,\text{K}$.
-- Earth balance: $P_\text{säteily} = P_\text{im} = P_\text{tulo} - P_\text{heij} = 239\,\text{W/m}^2$.
-- Radiators: parallel conduction $P = P_\text{s} + P_\text{y}$, $T_\text{ulko} = T_\text{sisä} - P/(\Sigma UA) = -20\,{}^\circ\text{C}$.
-- Cost $H = hUA\Delta T\,t \approx 149\,\text{€}$; window saving $(U_\text{v} - U_\text{u})A\Delta T\,t = 212\,\text{kWh}$.
-- Albedo: $P_\text{im} = (1 - r)P_\text{tulo}$, $\Delta P_\text{im} = (r_1 - r_2)P_\text{tulo} = 3{,}4\,\text{W/m}^2$ (sign right: less reflection, more absorbed). Sea ice: $\Delta P = I\Delta A(a_\text{jää} - a_\text{meri})$, 0,343 W/m².
-- Thermos and ocean: $cm\Delta T = Pt$ → 20 K; $cm\Delta T = 10fIAt_\text{v}$ → 0,139 K; no change of state, as the guardrail requires for $Q = cm\Delta T$.
-- Insulation with heat pump: $Q = (U_1 - U_2)A\Delta T\,t$, $W = Q/\varepsilon$ → 984 kWh; lid power $cm(T_\text{B} - T_\text{A})/t = 6{,}98\,\text{W}$.
-- Slope $k = UA$, $U = k/A = 0{,}35$; $U = \lambda/d$, $P = (\lambda/d)A\Delta T = 210\,\text{W}$. Greenhouse model: $S = 239/(1 - f/2) = 398{,}3\,\text{W/m}^2$, 16 °C.
-- Numbers, Sijoitus and answers unchanged against the previous PASS. Hash the same at start and end.
+- Delta review: read the task L1-08 with its options, feedback and solution, the changed line of L3-04 with its solution, and the task text L2-06 (only a line break moved). The other tasks were not re-read.
+- L1-08 feedback: the shortened text is right; the solution still says that thermal radiation leaves both bodies, more from the warmer.
+- The four option figures were drawn from figures.py (arrows and wall; formula labels checked in the code only). Each shows its option's claim: cold inwards, two equal arrows, one net arrow out, an arrow only through a gap.
+- Exactly one option is right. The right figure does not stand out by colour or direction, as the gap figure has the same arrow out. The descriptions match the drawings.
+- L3-04 reasonableness check: absorbed power grows by 0,54 · 90 W/m² where ice is lost; 0,7 % of the Earth's area gives 0,34 W/m². The new wording corrects the old 'kertaisesti'.
+- L2-06: 1,0 · 1,6 · 36 = 57,6 W.
+- Hash the same at the start and the end.

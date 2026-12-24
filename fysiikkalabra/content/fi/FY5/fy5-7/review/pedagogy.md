@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: d5dfa77c807d160e
+CONTENT-HASH: c4712c6533c4a5d3
 
 ## Blocking
 
 ## Polish
-- inquiry.json hook — tunnistin mittaa "kaksikymmentä kertaa sekunnissa", mutta simulaation ja kuvan pisteet ovat 0,1 s välein (10 kertaa sekunnissa) — vaihda "kymmenen kertaa sekunnissa".
-- inquiry.json ennuste-1 — kysymys antaa jo luvun 12 cm ja "tasapainoasema puolivälissä", joten oikea valinta on lähes luettavissa tekstistä; ennuste on silti kumottavissa kokeella (d 0,13 / 1,85 / 3,70 cm), mutta ennuste voisi kysyä ensin ääriasemien välin ja antaa A:n valita sieltä.
-- inquiry.json tarkistus-2 solution — "Noin 0,8 m:n mittainen heiluri heilahtaa tällä tahdilla" käyttää heilurin kaavaa, jota ei ole vielä opetettu; poista lause tai merkitse se tulevaksi asiaksi.
-- Työmäärä: kaksi ennustetta, kolme koetta (koe 3 vaatii kuvaajan lukemista ja hienosäätöä), esimerkki, siirto ja 20 tehtävää on tunnin yläraja; koe 3:n voisi merkitä valinnaiseksi, jos tunti on tiukka.
-- lesson.md:176 — radiaani otetaan käyttöön yhdellä lauseella ("Koko kierros on 2π radiaania"); lisää esim. "kulman yksikkö, jossa koko kierros on 2π", koska esitietoja ei ole.
+- content/fi/FY5/fy5-7/inquiry.json:461 — the reasonableness check of tarkistus-2 appeals to a pendulum length (0,8 m) from a relation not yet taught — drop that sentence.
+- content/fi/FY5/fy5-7/inquiry.json:201 — Koe 3 ("sovita itse"), which carries learning goal 3, sits in the closed "Lisää tutkittavaa" box — if the template allows, show it with Koe 1 and 2.
 
 ## Checked
-- Polku: Pohdinta (jousi + käyrä) -> ennuste -> sovitus -> teoria -> esimerkki; alun kysymys vastataan reflect-tehtävässä ja johtopäätöksessä. Tavoitteet (jaksonaika, taajuus, amplitudi, sinisovitus) katetaan, ei enempää.
-- Ennusteet ovat kumottavissa: koe 1 (d eri A:lla) ja koe 2 (N, f, d) mittaavat juuri ennustetut suureet; lukitukset (aineisto, T / A) sopivat muuttujaan.
-- Simulaatio (390 ja 1280 px): jousi, käyrä, pisteet, malli-kolmio ja d-lukema ovat luettavia; d ei ole nolla, mikä opettaa mittausvirheen. Ei leikkautumista.
-- Kuvat: osat, kuvaaja (huippu/ohitus-nuolet), ympyrä-sini, sovitus ja ennuste 2:n vaihtoehtokuvat ovat selkeitä, värin lisäksi nuolet ja merkinnät; kuvaus ei paljasta vastausta.
-- Esimerkki on porrastettu seitsemään vaiheeseen, laskettu oikein (T = 0,60 s, x = 2,0 cm) ja sisältää järkevyystarkistuksen.
-- Yleiset virhekäsitykset (A vs 2A, T vs T/2, f vs T, asteet vs radiaanit) toistuvat esimerkissä, pysähdy-tehtävissä, Etsi virhe -tehtävässä ja virhepalautteissa.
-- Siirto (silta) ja Tarkista 1–3: houkuttimet perustuvat virhekäsityksiin, kriteerit havaittavia; poistumislippu testaa ydinideaa ja jaksollinen/värähtely-eron.
-- Suomi: termit sanaston mukaiset, sijamuodot kunnossa.
+- Read: full pedagogy packet (lesson, inquiry, exit ticket, sim-spec); contact sheets 1–2, theory-1280 1–2, lab-1280, tarkista-1280-2. Exercise set not judged.
+- Opening and hook questions answered; goals match the slot and the sine-fit skill.
+- Predictions committed before evidence; d values (A = 3, 6, 12 cm; T = 0,80 and 1,60 s) can refute each wrong option.
+- Experiments vary one parameter with the other locked; koe 3 is the open fit with numeric question and hints.
+- Option figures and theory figures legible at 390 and 1280 px; simulation readouts understandable.
+- Worked example staged in seven steps; degree/radian pitfall repaired in feedback.
+- Checked numbers: example 2,0 cm, transfer 3,8 cm, tarkistus frequency 0,56 Hz.
+- Exit ticket tests A, T, f and periodic versus oscillatory motion.

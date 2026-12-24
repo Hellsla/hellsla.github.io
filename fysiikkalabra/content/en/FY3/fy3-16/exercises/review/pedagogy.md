@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 5d41ca4c9c25e1cd
+CONTENT-HASH: bb79016734cd0018
 
 ## Blocking
 (none)
 
 ## Polish
-- content/en/FY3/fy3-16/exercises/exercises.json:29 — (L1-04 and others) data sentence follows the question — move it before the question.
+(none)
 
 ## Checked
-- Delta: L3-05 tolerance 0.02 (578 to 602 kW) accepts the unrounded 592 kW and the stated 590 kW.
+- Delta (L1-09 Principle): dropping "so energy is conserved" loses no step; constant temperature, all heat to the change of state and the role of r are still explained.
+- The remaining sentence "The heat is taken from the hob." reads correctly and matches the question.

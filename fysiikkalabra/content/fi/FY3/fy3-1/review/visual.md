@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 846f57e699fa6e7e
+CONTENT-HASH: 94f829d48c3c04a2
 
 ## Blocking
 
 ## Polish
+- [Minor] sim canvas, fy3-1-sim-390 — at small weights the red arrow is barely visible beside "G" — outline it, keeping the length honest.
 
 ## Checked
-- Delta, own captures of the built preview: #virhe at 360, 390 and 1280 px, before and after answering with the correct choice.
-- Feedback's two-row aligned display renders, aligned at = and ≈, inside its card; no clipping, no horizontal overflow, no raw TeX.
-- Changed picture fy3-1-scene: scene figure at 390 px; both panels intact and legible, nothing clipped.
+- Delta: sim-390, exp-exp-1-390-1 (new intro), stage-tutki-390-1, example-390-1.
+- Captures are stamped d62c7e1a3bf15876. The content changed during this review (b32de680df: howto limit 70 N to 20 N, the only fi change); that line is in the collapsed Käyttöohje, shown in no capture, and was judged from the diff. preview/fy3-1.html still says 70 N, so no recapture (no build). Contact sheets not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

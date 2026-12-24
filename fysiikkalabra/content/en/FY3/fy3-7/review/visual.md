@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2748c4404d72a1d0
+CONTENT-HASH: a2e0973b509c3456
 
 ## Blocking
 
 ## Polish
+- [Minor] fig-9-390 (heating curve): the ice segment is very short and "ice" sits under the melting plateau, so it can read as naming the plateau; move it left of the segment if room allows.
 
 ## Checked
-- Delta: the "find the error" feedback (inquiry.json, activity virhe), split into two inline formulas.
-- review/shots/fy3-7-stage-sovella-390-2.png: page layout intact; the card is in the closed optional box, so no review capture shows the feedback.
-- Extra read-only element captures from the built preview page, saved in the scratchpad (vis-fy37/), feedback opened: opened en-360.png. The line wraps before the approximation sign, nothing is clipped, KaTeX renders, no horizontal overflow.
-- Measured at 360 and 390 px: both formulas fit the feedback box; only at 360 px the first uses the house narrow-phone size (16 px).
+- fig-9-390, fig-8-390, sim-390, sim-t50-390, sim-t100-390, sim-1280, sim-t100-1280, theory-1280-1/-2/-3 (before the last edit, which left figures and sim unchanged).
+- After the edit: open-tarkista-1280-2..5; the revised "no losses" principle renders cleanly.
+- The other revised solution in inquiry.json: from the diff only.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

@@ -29,22 +29,26 @@ def osc():
     """Osa 1 item e: x(t) of a spring oscillator (a cosine, two periods) and four v(t) options; C (−sin) is right."""
     f = Fig("fy5-k1-osc", 710, "Ylhäällä kuvaaja: jousen päässä värähtelevän kappaleen paikka x ajan t funktiona. Käyrä alkaa "
             "suurimmasta positiivisesta arvosta, laskee nollan kautta pienimpään arvoon ja palaa takaisin; kuvassa on kaksi jaksoa. "
-            "Sen alla neljä kuvaajaa A–D, kussakin nopeus v ajan t funktiona samalla aika-akselilla. A: käyrä alkaa suurimmasta "
+            "Sen alla neljä kuvaajaa A–D, kussakin nopeus v ajan t funktiona samalta aikaväliltä; kuvaajien A–D aika-akseli on piirretty lyhyemmäksi, ja hetket T ja 2T on merkitty kaikkiin kuvaajiin. A: käyrä alkaa suurimmasta "
             "positiivisesta arvosta ja on samanmuotoinen kuin paikan kuvaaja. B: käyrä alkaa nollasta ja nousee ensin positiiviseksi. "
             "C: käyrä alkaa nollasta ja laskee ensin negatiiviseksi. D: käyrä alkaa pienimmästä negatiivisesta arvosta ja on paikan "
             "kuvaajan peilikuva aika-akselin suhteen.", size=28)
     w = lambda t: 2 * math.pi * 2 * t
-    top = Axes(f, (80, 200), (470, 70), x=(0, 1), y=(-1.3, 1.3), xticks=[], yticks=[], xlabel=r"t", ylabel=r"x",
-               grid=False, origin_label=False, x_at=0)
-    top.curve(lambda t: math.cos(w(t)), 0, 0.95, INK, 3.5, steps=160)
+    top = Axes(f, (80, 200), (470, 70), x=(0, 1), y=(-1.3, 1.3), xticks=[0.5, 1], yticks=[], xlabel=r"t", ylabel=r"x",
+               grid=False, origin_label=False, x_at=0, xfmt=lambda v: "")
+    top.curve(lambda t: math.cos(w(t)), 0, 1, INK, 3.5, steps=160)
+    # the period marks T and 2T, each beside its tick where the curve leaves room
+    marks = lambda ax, dy, d1=0, d2=0: (f.tex(ax.X(0.5) + d1, ax.Y(0) + dy, "T", "middle"), f.tex(ax.X(1) + d2, ax.Y(0) + dy, "2T", "middle"))
+    marks(top, 26)
     _grid4(f, 260)
     shapes = {"A": lambda t: math.cos(w(t)), "B": lambda t: math.sin(w(t)),
               "C": lambda t: -math.sin(w(t)), "D": lambda t: -math.cos(w(t))}
     for i, (name, fn) in enumerate(shapes.items()):
         px, py = 300 * (i % 2), 270 + 220 * (i // 2)
-        ax = Axes(f, (px + 62, py + 200), (px + 222, py + 50), x=(0, 1), y=(-1.3, 1.3), xticks=[], yticks=[],
-                  xlabel=r"t", ylabel=r"v", grid=False, origin_label=False, x_at=0)
-        ax.curve(fn, 0, 0.95, INK, 3.5, steps=160)
+        ax = Axes(f, (px + 62, py + 200), (px + 222, py + 50), x=(0, 1), y=(-1.3, 1.3), xticks=[0.5, 1], yticks=[],
+                  xlabel=r"t", ylabel=r"v", grid=False, origin_label=False, x_at=0, xfmt=lambda v: "")
+        ax.curve(fn, 0, 1, INK, 3.5, steps=160)
+        marks(ax, *{"A": (26,), "B": (33, 18, 22), "C": (26, -18), "D": (-24,)}[name])
         f.tex(px + 16, py + 26, r"\text{" + name + "}", "start")
     return f.svg()
 

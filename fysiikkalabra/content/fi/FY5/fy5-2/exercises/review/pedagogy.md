@@ -1,15 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: cad095f844334ca5
-none
+CONTENT-HASH: 893a04ac9158b6b2
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-1. solutions.md:151 (mitan tehtävä) — the Kaava now starts at $m g\, r_1 = M g\, r_2$ and drops the line $\Sigma M = 0$, so the step from the basic condition to the equation is only in Periaate. Optional: put "ΣM = 0" back as the first row, as the other Kaava steps do. The g cancels between the equation and the next row without being said; the Muunnokset row says it, which is enough.
+- `solutions.md:218` (L3-04 a) — the task asks the student to draw a force diagram, but the model answer only lists the forces in words and `Vastaus` skips a) — add a force diagram to the solution.
+- `solutions.md:218` (L3-04) — friction is written $f$ — write $F_\mu$, the course's symbol.
+- `exercises.json:144` (L2-03, figure `fy5-2/hylly`) — the figure already draws the limit state with $d/2$, $h/2$ and the plumb line, so the modelling step is done for the student — show only the tilted shelf with $d$, $h$, centre of mass and edge P.
+- `exercises.json:345` (L3-05) — "Jalat eivät liu'u" follows a sentence about the person's feet — "Tuolin jalat eivät liu'u, ja tuoli voi kaatua vain etujalkojensa varaan."
+- `exercises.json:323` (L3-03) — the context repeats the worked example (two people carry a log) with one moment equation — change the context or add a second step.
 
 ## Checked
-- The diff changes one Kaava in the measuring-stick task: the row $\Sigma M = 0$ and the row $m g r_1 - M g r_2 = 0$ were replaced by one equality of the two moments. The form matches the $M_1 = M_2$ derivations in the other tasks.
-- r_1 and r_2 are defined first, then the moment balance, then M is solved symbolically to the end before Sijoitus.
-- Sijoitus, the answers (108,5 g … 110,2 g) and the Muunnokset are unchanged. The Muunnokset row still explains why g cancels.
-- No new terms, symbols or numbers, so tasks, levels and the other solutions are untouched by this diff. My earlier PASS stands.
+- Read: the whole exercise packet (brief, exercises.json, solutions.md, figure descriptions); captures stage-exercises 390-1..3, open-exercises 1280-1, L2-1280-5, L3-1280-2, -5, -6, -7. Not opened: lesson.md, inquiry.json, simulation.
+- While checking carry.tsv I also printed the head of `exercises/review/science.md`; the findings here are my own.
+- Counts 8/8/5 = 21, above the 5/4/3 and 20 minimums.
+- Both slot goals practised: moment equilibrium throughout, force components in L3-02.
+- Data, graph, error-analysis, concept and justification tasks present; data marked as example data.
+- MC distractors (L1-06, L2-08) are real misconceptions with own feedback.
+- Solutions are stepwise and followable; L3 answers include worded justifications.
+- Phone captures: nothing clipped; L2-05 data table narrow but readable.
+- Finnish and glossary terms: no errors found beyond the above.

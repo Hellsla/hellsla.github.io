@@ -32,7 +32,7 @@ Mitä satelliitille tapahtuisi, jos Maan gravitaatio yhtäkkiä loppuisi?
 Mikään voima ei enää taivuttaisi rataa. Satelliitti lentäisi suoraan eteenpäin radan tangentin suuntaan samalla vauhdilla. Se ei putoaisi Maahan eikä kiertäisi enää ympyrää.
 ```
 
-Jos nopeus on pienempi, gravitaatio kääntää rataa jyrkemmin kuin ympyrä vaatisi. Satelliitti laskeutuu alemmas ja palaa sitten lähtökorkeudelle. Jos nopeus on paljon liian pieni, se osuu Maahan. Jos nopeus on hieman suurempi, rata kaartuu loivemmin. Satelliitti nousee kauemmas ennen paluutaan. Näissä tapauksissa rata ei ole ympyrä vaan soikea, eikä tasaisen ympyräliikkeen malli kuvaa sitä.
+Jos nopeus on pienempi, gravitaatio kääntää rataa jyrkemmin kuin ympyrä vaatisi. Satelliitti laskeutuu alemmas ja palaa sitten lähtökorkeudelle. Jos nopeus on paljon liian pieni, satelliitti ei palaa vaan osuu Maahan. Jos nopeus on hieman suurempi, rata kaartuu loivemmin. Satelliitti nousee kauemmas ennen paluutaan. Näissä tapauksissa rata ei ole ympyrä vaan soikea, eikä tasaisen ympyräliikkeen malli kuvaa sitä.
 
 <svg data-fig="cannon" viewBox="0 0 600 380" role="img" aria-label="Kaavakuva, ei mittakaavassa: kappale lähtee vaakasuoraan samasta pisteestä Maan yläpuolelta kolmella nopeudella. Radat on laskettu gravitaatiolaista. Liian pienellä nopeudella rata kaartuu jyrkemmin kuin ympyrä ja osuu Maahan. Ympyräradan nopeudella kappale kiertää ympyrää, jonka etäisyys pysyy samana kuin lähtöpisteessä. Suuremmalla nopeudella rata kaartuu loivemmin. Kappale loittonee kauemmas ja palaa lähtöpisteeseen. Tämä rata on ellipsi. Ellipsin piste, joka on lähimpänä Maata, on lähtöpiste." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-6-cannon.webp" x="0" y="0" width="600" height="386.2" preserveAspectRatio="none"/>
@@ -122,7 +122,17 @@ Satelliitti kulkee yhden kierroksen aikana ympyrän kehän $2\pi r$. Kiertoaika 
 ```latex
 T = \frac{2\pi r}{v}
 ```
-Tässä $T$ on kiertoaika ($\text{s}$). Kaukana kiertävän satelliitin rata on pidempi ja sen vauhti pienempi. Siksi kiertoaika kasvaa nopeasti, kun etäisyys kasvaa. ISS kiertää Maan noin puolessatoista tunnissa. Kuu kiertää Maan noin $27\,\text{d}$:ssä. Samasta yhtälöstä voi ratkaista myös keskuskappaleen massan $M$, kun mitataan radan säde ja kiertoaika. Näin on saatu esimerkiksi Maan, Auringon ja Marsin massat.
+Tässä $T$ on kiertoaika ($\text{s}$). Kaukana kiertävän satelliitin rata on pidempi ja sen vauhti pienempi. Siksi kiertoaika kasvaa nopeasti, kun etäisyys kasvaa. ISS kiertää Maan noin puolessatoista tunnissa. Kuu kiertää Maan noin $27\,\text{d}$:ssä. Kun satelliitin radan säde ja kiertoaika mitataan, voidaan laskea myös keskuskappaleen massa $M$ (katso seuraava kohta). Näin on saatu esimerkiksi Maan, Auringon ja Marsin massat.
+
+### Kiertoaika ja radan säde
+Usein kiertoaika tunnetaan, mutta nopeutta ei. Silloin nopeus poistetaan yhtälöistä. Sijoita $v = \tfrac{2\pi r}{T}$ yhtälöön $v^2 = \tfrac{\gamma M}{r}$.
+```latex
+\begin{aligned}
+\frac{4\pi^2 r^2}{T^2} &= \frac{\gamma M}{r} \\
+r^3 &= \frac{\gamma M T^2}{4\pi^2}
+\end{aligned}
+```
+Tässä $r$ on radan säde ($\text{m}$), $T$ kiertoaika ($\text{s}$), $M$ keskuskappaleen massa ($\text{kg}$) ja $\gamma$ gravitaatiovakio. Säde saadaan kuutiojuurella. Samasta yhtälöstä voi ratkaista myös keskuskappaleen massan: $M = \tfrac{4\pi^2 r^3}{\gamma T^2}$. Kiertoaika siis määrää radan säteen. Kun $T = 23\,\text{h}\;56\,\text{min} = 86\,160\,\text{s}$, saadaan $r \approx 4{,}22 \cdot 10^{7}\,\text{m}$. Rata on silloin noin $35\,800\,\text{km}$ maanpinnan yläpuolella.
 
 ```pysahdy
 Satelliitti kiertää ympyrärataa vauhdilla $3{,}0\,\text{km/s}$. Yksi kierros kestää $4{,}0\,\text{h}$. Kuinka pitkä rata on?

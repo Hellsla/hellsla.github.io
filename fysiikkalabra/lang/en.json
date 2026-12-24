@@ -1511,8 +1511,8 @@
       "vk2": "$\\text{Free-body diagram: hanging mass}$",
       "vk1_kaksi": "$\\text{Free-body diagram: }m_1$",
       "vk2_kaksi": "$\\text{Free-body diagram: }m_2$",
-      "lukemat1": "$G_1 = {{G1}}\\,\\text{N}$, $G_2 = {{G2}}\\,\\text{N}$, $T = {{T}}\\,\\text{N}$<br>$\\Sigma F_1 = {{s1}}\\,\\text{N}$, $\\Sigma F_2 = {{s2}}\\,\\text{N}$<br><strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$, $t = {{t}}\\,\\text{s}$",
-      "lukemat2": "$G_1 = {{G1}}\\,\\text{N}$, $G_2 = {{G2}}\\,\\text{N}$, $T = {{T}}\\,\\text{N}$<br>$\\Sigma F_1 = {{s1}}\\,\\text{N}$, $\\Sigma F_2 = {{s2}}\\,\\text{N}$<br><strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$, $t = {{t}}\\,\\text{s}$"
+      "lukemat1": "$G_1 = {{G1}}\\,\\text{N}$, $G_2 = {{G2}}\\,\\text{N}$, $T = {{T}}\\,\\text{N}$<br><strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$, $t = {{t}}\\,\\text{s}$",
+      "lukemat2": "$G_1 = {{G1}}\\,\\text{N}$, $G_2 = {{G2}}\\,\\text{N}$, $T = {{T}}\\,\\text{N}$<br><strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$, $t = {{t}}\\,\\text{s}$"
     },
     "fy4-7": {
       "kaynnista": "Start",
@@ -1812,7 +1812,10 @@
       "lbl_y2": "$y_2$",
       "lbl_sum": "$y_1 + y_2$",
       "lbl_t": "$t$",
-      "lbl_ap": "$\\pm A_\\text{P}$"
+      "lbl_ap": "$\\pm A_\\text{P}$",
+      "vaihe": "Phase difference of the sources: {{f}} of a period",
+      "etaisyys": "Distance of the line from the sources $L = {{L}}\\,\\text{cm}$",
+      "lbl_line_l": "$L = {{L}}\\,\\text{cm}$"
     },
     "fy5-11": {
       "kaynnista": "Start",
@@ -1832,7 +1835,9 @@
       "lbl_b": "Slit width $b = {{b}}\\,\\text{cm}$",
       "lbl_b_este": "Obstacle width $b = {{b}}\\,\\text{cm}$",
       "huygens": "Show wavelets",
-      "selite": "Blue: incoming wave, green: reflected wave. In the basin the wave comes from the left.",
+      "selite_koysi": "The arrow shows the direction in which the pulse travels.",
+      "selite_seina": "Blue: incoming wave, green: reflected wave.",
+      "selite_allas": "The wave enters the basin from the left.",
       "lukemat_koysi": "$t = {{t}}\\,\\text{s}$: displacement of the outgoing pulse $y = +{{y0}}\\,\\text{cm}$<br><strong>Displacement of the reflected pulse $y_\\text{r} = {{yh}}\\,\\text{cm}$</strong><br>Displacement of the end of the rope $y_\\text{end} = {{ye}}\\,\\text{cm}$",
       "lukemat_seina": "Angle of incidence $\\alpha = {{a}}^\\circ$<br><strong>Angle of reflection $\\beta = {{be}}^\\circ$</strong><br>Angle between the reflected ray and the surface of the wall ${{pi}}^\\circ$",
       "lukemat_rako": "$\\lambda = {{l}}\\,\\text{cm}$, $b = {{b}}\\,\\text{cm}$, $b/\\lambda = {{s}}$<br><strong>Spreading angle $\\theta = {{th}}^\\circ$</strong>",

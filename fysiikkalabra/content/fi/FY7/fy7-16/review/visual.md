@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 34ef10f8280bc5cf
+CONTENT-HASH: ed69ab731eb533e7
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] inquiry.json, tarkistus-2, feedback for 94 (older text, shown beside the new feedback for 40) — writes $6\,\text{dB}$ and $10^{-0{,}6}$, while the hints, the solution and the new feedback write $6{,}0\,\text{dB}$ and $10^{-0{,}60}$ — use the latter forms.
+- [Minor] inquiry.json, koe-1 solution, Järkevyys (carried): NYT "vain yksi (keskilinjan kummallakin puolella)" -> UUSI "Kuvassa keskilinjan kummallakin puolella vastaanottimen läpi kulkee $3\,\text{mm}$:n päässä kuusi kenttäviivaa ja $20\,\text{mm}$:n päässä vain yksi".
 
 ## Checked
-- Delta: the added wrong-answer feedback (value 40) of the numeric check "Laske: talon kuitu" and the neighbouring one (94).
-- Stored captures show no wrong-answer state, so I typed 40 and 94 into the built preview/fy7-16.html at 390 px in CI's browser image and opened both card captures: KaTeX renders, decimal commas, no clipping or overflow, Finnish natural.
-- Opened review/shots/contact-4.png, stage-tarkista-390-1.png, open-tarkista-1280-2.png: card and surrounding layout intact.
+- fi-16-sim-locked-390 (after Aseta alkutila, koe-1): share line gone, so the answer is not shown; flux, voltage and locked slider intact.
+- fi-16-sol: trimmed solution renders, no KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

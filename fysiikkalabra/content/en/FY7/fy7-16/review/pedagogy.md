@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 03ef08d6cc4a9be2
+CONTENT-HASH: ec085371f7ca83fb
 
 ## Blocking
-- none
 
 ## Polish
-- At 390 px the simulation labels "receiver coil" and "phone" lie over field lines, and at z = 3 mm the receiver's copper dots sit on the transmitter's wire marks. The geometry is as before; the new drawing does not worsen it.
-- The graph curve starts at z = 3 mm but the axis ticks are 0, 10, 20 ...; a tick at 3 mm would help.
+- content/en/FY7/fy7-16/lesson.md:140 — the charger voltage formula sits under "Formula: Attenuation in decibels". NYT: "### Voltage of a wireless charger" there -> UUSI: move the subsection under Key idea, after "Losses in wireless charging".
+- lesson.md:18 — one paragraph of about 170 words. NYT: "...only a few millimetres. A thin ferrite sheet is placed behind the coils." -> UUSI: start a new paragraph at "A thin ferrite sheet".
+- inquiry.json:271 — the conclusion, a core task, is folded in "More to investigate". NYT: "id": "johtopaatos" without a flag -> UUSI: add "core": true.
+- inquiry.json:108 — workload: four predictions, and the prior-knowledge card already says that a changing field drives eddy currents which heat metal. NYT: "ennuste-kattila" core -> UUSI: add "optional": true.
+- inquiry.json:441 — check 2 repeats the calculation of the worked example. NYT: "What percentage of the transmitted power reaches the house?" -> UUSI: give that 25 % arrives after 30 km and ask for the attenuation coefficient (answer 0.20 dB/km; update hints, mistakes and solution).
 
 ## Checked
-- Read the whole English packet, including every inquiry.json title, option, feedback, hint and mistake line, the exit ticket and the sim texts. No mistranslation (experiment titles, "Prediction 1-4", "Experiment 1/2" match their content), and no text discloses an answer before commitment.
-- The path fits the slot: induction, eddy currents and total internal reflection applied to three devices. Four predictions: 1 and 2 are refuted or supported by model values, 3 and 4 wait for the theory. Each wrong option's feedback repairs its misconception.
-- Experiments vary one quantity and lock the other. Experiment 1 can refute "almost all", "half" and "none"; experiment 2 refutes "the same size is best" at 20 mm. The conclusion criteria are observable and match the model answer. The measurement item has its source and a caveat.
-- The worked example is staged in seven steps. The transfer task has three hints and real mistake values. The check items test concepts.
-- Simulation change (drawing code only, per git diff): opened every after capture (alku z3, z8/R10, z15/R20, z40/R40, whole sim 1280 px) and the English 390 and 1280 px captures. The glow on the lines through the receiver keeps colour plus line weight, so colour is not the only cue. The graph dot and curve are clearer. Texts and positions are unchanged and legible, and the 1280 px layout (sim beside the experiments) works.
-- Hash the same at start and end.
+- Full read (earlier round) of the pedagogy packet: lesson.md, inquiry.json, exit ticket, sim spec. Exercises not read.
+- Delta f60eb315eb..HEAD: koe-1 share column removed, its solution's readout sentence removed, sim.js hides the share line while R1 is locked. No new error: the student now calculates the share.
+- Browser (390 px): the share line shows at start, is hidden after experiment 1 "Set up", returns after experiment 2 "Set up".
+- Computed (earlier round): e0 and flux, koe-1 share, charging percentages, fibre values, worked example, siirto, check 2, exit ticket.
+- Not done: inquiry tests not run.

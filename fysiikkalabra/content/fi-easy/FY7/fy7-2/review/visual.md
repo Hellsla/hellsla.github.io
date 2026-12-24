@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f923c8296a78c885
+CONTENT-HASH: 82e27ba60cba53dd
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, Kaava-kappale — "Kierrosaika on radan pituus jaettuna vauhdilla." tulee säteen selityksen perään ilman siltaa, eikä sanaa "kierrosaika" selitetä — kirjoita omaksi kappaleeksi: "Kierrosaika on aika, joka kuluu yhteen kierrokseen. Se on radan pituus jaettuna vauhdilla."
 
 ## Checked
-- Delta: theory-1280-1, -2 ja -3 (revontulikuvateksti, elektronisuihkukuva, Kierrosaika-lause, r-kuvaaja), stage-herata-390.
-- Pohjatiedot-rivit ja elektronisuihkukuvan vaihtoteksti arvioitu lähteestä. Leikkautumista tai ylivuotoa ei näy avatuissa kuvissa.
+- Delta: inquiry choice feedback (speed stays; direction turns) at 390 px: wording fluent, value renders, fits.
+- Working-tree delta: "Yleinen virhekäsitys" sentence (now "increases the speed") and the inquiry feedback with sqrt 2: opened at 390 px, maths renders, nothing clipped.
+- preview/ predated the latter edit: rendered from a scratchpad copy of the built page with the two new strings substituted. Targeted captures only.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

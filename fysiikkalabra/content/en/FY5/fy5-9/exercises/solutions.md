@@ -107,15 +107,15 @@ $$, so $v = \sqrt{400\,\tfrac{1}{\text{s}^2} \cdot 0.00750\,\text{m}^2} = \sqrt{
 **Reasonableness:** At the equilibrium position the speed would be $A\sqrt{\tfrac{k}{m}} = 0.100\,\text{m} \cdot 20\,\tfrac{1}{\text{s}} = 2.0\,\text{m/s}$. At half the amplitude the spring holds only a quarter of the energy, because $\left(\tfrac{1}{2}\right)^2 = \tfrac{1}{4}$, so three quarters of it is kinetic energy and the speed is $\sqrt{0.75} \approx 0.87$ times the greatest, that is, $1.7\,\text{m/s}$. So the speed is not half of the greatest.
 
 ## fy5-9-L3-02
-**Given:** mass of the passenger $m_\text{p} = 80\,\text{kg}$, mass of the car $1200\,\text{kg}$, sinking $\Delta x = 3.0\,\text{cm}$, $g = 9.81\,\text{m/s}^2$; model: one body on one spring, no damping
+**Given:** total mass of the passengers $m_\text{p} = 240\,\text{kg}$, mass of the car $800\,\text{kg}$, sinking $\Delta x = 9.5\,\text{cm}$, $g = 9.81\,\text{m/s}^2$; model: one body on one spring, no damping
 **Find:** the period $T$ of the oscillation of the car body in $\text{s}$
-**Principle:** Two ideas. First the spring constant: when the passenger has sat down and the car is at rest again, the extra force of the spring equals the weight of the passenger, so $k\Delta x = m_\text{p}g$.
+**Principle:** Two ideas. First the spring constant: when the passengers have sat down and the car is at rest again, the extra force of the spring equals the weight of the passengers, so $k\Delta x = m_\text{p}g$.
 
-Then the period: in vertical oscillation the weight only shifts the equilibrium position, so the period is $2\pi\sqrt{\tfrac{m}{k}}$, where $m$ is the whole oscillating mass, the car and the passenger.
+Then the period: in vertical oscillation the weight only shifts the equilibrium position, so the period is $2\pi\sqrt{\tfrac{m}{k}}$, where $m$ is the whole oscillating mass, the car and the passengers.
 **Formula:** $$\begin{aligned} m_\text{p}g &= k\,\Delta x \\ k &= \dfrac{m_\text{p}g}{\Delta x} \\ T &= 2\pi\sqrt{\dfrac{m}{k}} \\ &= 2\pi\sqrt{\dfrac{m\,\Delta x}{m_\text{p}g}} \end{aligned}$$
-**Conversions:** $\Delta x = 3.0\,\text{cm} = 3.0 \cdot 0.01\,\text{m} = 0.030\,\text{m}$; the oscillating mass $m = 1200\,\text{kg} + 80\,\text{kg} = 1280\,\text{kg}$
-**Substitution:** $k = \dfrac{80\,\text{kg} \cdot 9.81\,\text{m/s}^2}{0.030\,\text{m}} = 26\,160\,\text{N/m}$ and $T = 2\pi\sqrt{\dfrac{1280\,\text{kg}}{26\,160\,\text{N/m}}} = 2\pi\sqrt{0.04893\,\text{s}^2} = 2\pi \cdot 0.2212\,\text{s} = 1.390\,\text{s}$
-**Answer:** $1.4\,\text{s}$, two significant figures as in the sinking $3.0\,\text{cm}$.
+**Conversions:** $\Delta x = 9.5\,\text{cm} = 9.5 \cdot 0.01\,\text{m} = 0.095\,\text{m}$; the oscillating mass $m = 800\,\text{kg} + 240\,\text{kg} = 1040\,\text{kg}$
+**Substitution:** $k = \dfrac{240\,\text{kg} \cdot 9.81\,\text{m/s}^2}{0.095\,\text{m}} = 24\,783\,\text{N/m}$ and $T = 2\pi\sqrt{\dfrac{1040\,\text{kg}}{24\,783\,\text{N/m}}} = 2\pi\sqrt{0.04196\,\text{s}^2} = 2\pi \cdot 0.2049\,\text{s} = 1.287\,\text{s}$
+**Answer:** $1.3\,\text{s}$, two significant figures as in the sinking $9.5\,\text{cm}$.
 **Reasonableness:** Cars rock on their suspension with periods of about a second, so the result is of the right order of magnitude. In reality the shock absorbers damp the oscillation to one or two swings, and each wheel has its own spring, so the model gives only the order of magnitude.
 
 ## fy5-9-L3-03

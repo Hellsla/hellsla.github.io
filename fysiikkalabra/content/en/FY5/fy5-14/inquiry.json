@@ -55,7 +55,7 @@
         "after": "koe-1",
         "min": 3
       },
-      "prompt": "Now the situation is different from the roadside at the start: you stand on the line of the road yourself, like listener A in the simulation, not at the side of the road. An ambulance drives at a steady speed straight towards you with its siren sounding. How does the frequency you hear change during the approach, before the car reaches you?",
+      "prompt": "Now the situation is different from the roadside at the start: you yourself stand in line with the road, like listener A in the simulation, not at the side of the road. An ambulance drives at a steady speed straight towards you with its siren sounding. How does the frequency you hear change during the approach, before the car reaches you?",
       "choices": [
         {
           "text": "The frequency stays the same throughout the approach and is higher than the siren's own frequency.",
@@ -271,7 +271,7 @@
       "title": "Read beats from a graph",
       "source": "example",
       "figure": "fy5-14/huojunta-tehtava",
-      "text": "Two tuning forks sound at the same time, and a microphone records their combined sound for one second. The beat frequency is how many times per second the sound grows louder. The vibration is so dense that in the graph it appears as a filled area; the width of the area tells how strong the sound is at each moment.",
+      "text": "Two tuning forks sound at the same time, and a microphone records their combined sound for one second. The beat frequency is how many times per second the sound grows louder. The vibration is so dense that in the graph it appears as a filled area; the height of the area tells how strong the sound is at each moment.",
       "question": {
         "type": "numeric",
         "prompt": "How large is the beat frequency $f_\\text{H}$? Read the time you need from the graph and give the answer in hertz.",
@@ -279,7 +279,7 @@
         "unit": "Hz",
         "tolerance": 0.05,
         "hints": [
-          "A loud moment is where the filled area is at its widest. At which moments are there such points?",
+          "A loud moment is where the filled area is at its tallest. At which moments are there such points?",
           "The time between two successive loud moments is the period of the beats $T_\\text{H}$, and $f_\\text{H} = \\tfrac{1}{T_\\text{H}}$.",
           "The loud moments are $0\\,\\text{s}$, $0.25\\,\\text{s}$, $0.50\\,\\text{s}$ … so $T_\\text{H} = 0.25\\,\\text{s}$."
         ],
@@ -293,7 +293,7 @@
             "feedback": "$0.25\\,\\text{s}$ is the period of the beats $T_\\text{H}$. The beat frequency is its reciprocal, $f_\\text{H} = \\tfrac{1}{T_\\text{H}}$."
           }
         ],
-        "solution": "**Given:** from the graph, the loud moments (filled area at its widest) are $t = 0$, $0.25$, $0.50$, $0.75$ and $1.00\\,\\text{s}$\n\n**Find:** the beat frequency $f_\\text{H}$ in hertz\n\n**Principle:** Two sounds of almost the same frequency reinforce each other when they are in phase and weaken each other when they are in opposite phase. The time between the loud moments is the period of the beats $T_\\text{H}$, and the number of loud moments per second is $f_\\text{H}$.\n\n**Reading the graph:** The filled area is at its widest at the moments $0\\,\\text{s}$, $0.25\\,\\text{s}$, $0.50\\,\\text{s}$, $0.75\\,\\text{s}$ and $1.00\\,\\text{s}$. So there are four intervals in a second, and the time between two successive loud moments is $T_\\text{H} = 0.25\\,\\text{s}$.\n\n**Formula:** $f_\\text{H} = \\dfrac{1}{T_\\text{H}}$\n\n**Conversions:** The time is already in seconds, so the frequency comes out in hertz ($\\tfrac{1}{\\text{s}} = \\text{Hz}$).\n\n**Substitution:** $f_\\text{H} = \\dfrac{1}{0.25\\,\\text{s}} = 4.0\\,\\text{Hz}$\n\n**Answer:** $4.0\\,\\text{Hz}$, two significant figures like the time $0.25\\,\\text{s}$ read from the graph.\n\n**Reasonableness:** The graph has four narrowing points per second and four intervals between loud moments, which corresponds to four beats per second. If one of the tuning forks is $440\\,\\text{Hz}$, the other is, by $f_\\text{H} = |f_1 - f_2|$, either $436\\,\\text{Hz}$ or $444\\,\\text{Hz}$; the difference is less than $10\\,\\text{Hz}$, so the beats are clearly audible."
+        "solution": "**Given:** from the graph, the loud moments (filled area at its tallest) are $t = 0$, $0.25$, $0.50$, $0.75$ and $1.00\\,\\text{s}$\n\n**Find:** the beat frequency $f_\\text{H}$ in hertz\n\n**Principle:** Two sounds of almost the same frequency reinforce each other when they are in phase and weaken each other when they are in opposite phase. The time between the loud moments is the period of the beats $T_\\text{H}$, and the number of loud moments per second is $f_\\text{H}$.\n\n**Reading the graph:** The filled area is at its tallest at the moments $0\\,\\text{s}$, $0.25\\,\\text{s}$, $0.50\\,\\text{s}$, $0.75\\,\\text{s}$ and $1.00\\,\\text{s}$. So there are four intervals in a second, and the time between two successive loud moments is $T_\\text{H} = 0.25\\,\\text{s}$.\n\n**Formula:** $f_\\text{H} = \\dfrac{1}{T_\\text{H}}$\n\n**Conversions:** The time is already in seconds, so the frequency comes out in hertz ($\\tfrac{1}{\\text{s}} = \\text{Hz}$).\n\n**Substitution:** $f_\\text{H} = \\dfrac{1}{0.25\\,\\text{s}} = 4.0\\,\\text{Hz}$\n\n**Answer:** $4.0\\,\\text{Hz}$, two significant figures like the time $0.25\\,\\text{s}$ read from the graph.\n\n**Reasonableness:** The graph has four narrowing points per second and four intervals between loud moments, which corresponds to four beats per second. If one of the tuning forks is $440\\,\\text{Hz}$, the other is, by $f_\\text{H} = |f_1 - f_2|$, either $436\\,\\text{Hz}$ or $444\\,\\text{Hz}$; the difference is less than $10\\,\\text{Hz}$, so the beats are clearly audible."
       }
     },
     {
@@ -321,7 +321,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the values of the model in the experiments and with the Doppler formulas. How does the situation of prediction 1 (you stand on the line of the car) differ from the roadside at the start, where the frequency slides? Then return to the question at the start: why does the siren sound as if it drops in pitch just at the moment of passing? Why does the siren sound the same to the driver all the time?",
+      "prompt": "Compare your predictions with the values of the model in the experiments and with the Doppler formulas. How does the situation of prediction 1 (you stand directly in the car's path) differ from the roadside at the start, where the frequency slides? Then return to the question at the start: why does the siren sound as if it drops in pitch just at the moment of passing? Why does the siren sound the same to the driver all the time?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -333,8 +333,16 @@
       "type": "theory",
       "sections": [
         "Esimerkki"
+      ]
+    },
+    {
+      "id": "esimerkki-doppler",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Syventävä esimerkki"
       ],
-      "title": "Extension: worked example",
+      "title": "Extension: a train's horn",
       "optional": true
     },
     {

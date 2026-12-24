@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e30e1c2845449ab0
-SCOPE: delta added-exercise from 089bb944e1a97cda base 16be6589b711
+CONTENT-HASH: e0e8d3fa9993c374
 
 ## Blocking
 none
 
 ## Polish
-- `kind` lists "reasoning" with no reason step.
-- Text has no explicit question sentence; end with "Mikä on aallonpituuden suuruusluokka?".
+- content/fi-easy/FY5/fy5-14/exercises/solutions.md:256 — kohdassa b) ero on 1,4 cm, mutta kohdassa a) ja vastauslaatikossa 1,44 cm — käytä samaa arvoa tai sano, että b)-kohdassa se on pyöristetty.
 
 ## Checked
-- 10^-1 m (0,17 m) correct; distractors (T taken as length, kilo misread, kilo forgotten) are real errors with correct numbers.
-- Good Level 1: one formula, prefix conversion; not a repeat of L1-02 (bat, given kHz, exact answer).
-- Solution stepwise, sensibility check with 20 kHz.
+- Delta only; no captures needed.
+- L2-09: the box now asks for the wavelength difference; text, answer 1,44 cm, unit, Kysytty, Kaava, Muunnokset, Sijoitus and Vastaus agree.
+- L2-09: a student subtracting the rounded wavelengths (1,4 cm) is inside the 3 % tolerance.
+- L1-01: the reasonableness text is in short, clear sentences, quantifies the hand-timing uncertainty and fits the task's timing app.
+- The "exact" flags change no task wording or answer.

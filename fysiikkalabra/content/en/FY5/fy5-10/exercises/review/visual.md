@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 90a6fbdd77fbb62b
-SCOPE: delta added-exercise from 2e3722b12ecabffa base 16be6589b711
+CONTENT-HASH: bf46a96b7eadb45a
+
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy5-10-L2-09 — Exact calculation row puts the sentence after the fraction on one line; fine, but the answer-setting is consistent with the set.
+(none)
 
 ## Checked
-- Opened fy5-10 open-exercises-L2-1280-9 and -10 (10-19 task, two-part choice and reasoning feedback, full solution). Typography, units and layout fine.
+- Delta: new common-mistake feedback. Entered every mistake value in preview/en/fy5-10.html at 390 px: all 22 feedbacks of the set show, no horizontal overflow; opened a crop of one rendered feedback (longest, maths included).
+- Opened fy5-10-open-exercises-L2-1280-10.png (changed Järkevyys sentence on diffraction): wraps cleanly, units upright, no clipping.
+- Figure-description translation is non-visual text (read in the diff).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0045e010eefdb36b
+CONTENT-HASH: c78991d61d1dc5f0
 
 ## Blocking
 None.
@@ -8,9 +8,8 @@ None.
 None.
 
 ## Checked
-- Delta only: fy3-2-L3-03. t = mgh/P = 490 500 J/180 W = 2725 s = 45.42 min, rounded up to 46 min.
-- "Vähintään" in the task gives the reason for rounding up; task, answer and solution agree.
-- The 2 % tolerance (45.08–46.92) accepts the unrounded 45.4 min and rejects 45.
-- answers.py gives 45.4167, the unrounded value, consistent with this.
-- The estimate 490.5/648 h ≈ 45.4 min is right.
-- The hash was the same at the start and the end.
+- Delta review: read the changed Periaate of fy3-2-L2-05 with its whole solution, and the git diff of exercises.json since the version passed (one feedback opening, no physics changed). The rest of the set was not re-read.
+- The new sentence is right: trapezium area = strip width times the mean of the two end forces; it matches the formula W_i = 0,5(F_alku + F_loppu)Δs. The old wording called the mean force a height.
+- Recomputed from the table: 17,6 + 16,15 + 13,05 + 8,5 = 55,3 J, answer 55 J.
+- answers.py and figures.py are unchanged since the version passed.
+- Hash the same at the start and the end.

@@ -100,7 +100,7 @@
         },
         {
           "text": "The headphones dampen the noise like ordinary headphones: the cups and pads keep the sound out of the ear, and the electronics only adjust it.",
-          "feedback": "The cups and pads mainly dampen high sounds, and a low hum cannot be dealt with without thick cups. The microphone listens to the noise, and the electronics produce a sound in the opposite phase to it, which cancels the hum by interference."
+          "feedback": "The cups and pads mainly dampen high sounds, and without thick cups they cannot block a low hum. The microphone listens to the noise, and the electronics produce a sound in the opposite phase to it, which cancels the hum by interference."
         },
         {
           "text": "The loudspeaker of the headphones vibrates in step with the noise, and the ear is protected from the strengthened sound.",

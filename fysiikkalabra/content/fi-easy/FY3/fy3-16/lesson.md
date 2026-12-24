@@ -1,6 +1,6 @@
 # Soveltava tunti: lämpöilmiöt arjessa
 
-> **Miksi** kylmälaukun jääpussi pitää juomat viileinä tuntikausia helteellä? Miksi juomat lämpenevät nopeasti, kun jää on sulanut?
+> **Mikä** määrää, kuinka kauan kylmälaukun jääpussi pitää juomat kylminä helteellä?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: helteinen rantapiknik. Viltillä on avoin kylmälaukku. Laukussa on jääpussi ja juomapulloja. Aurinko paistaa, ja taustalla on järvi." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-16-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>

@@ -20,7 +20,7 @@ def hero():
         f.path(f"M{x},{420 - h} V410 Q{x},420 {x + 10},420 H{x + w - 10} Q{x + w},420 {x + w},410 V{420 - h}", stroke=H.INK, w=3)
     # ice water
     beaker(80, 200, 170, 130)
-    for k, (dx, dy) in enumerate(((30, 300), (80, 296), (130, 304), (60, 330), (110, 336))):
+    for k, (dx, dy) in enumerate(((5, 287), (43, 287), (81, 287), (119, 287), (157, 287))):
         f.rect(80 + dx, dy, 36, 30, H.ICE, H.ICE_EDGE, 2, 5)
     # bath with the flask and the gauge
     beaker(450, 300, 200, 160)

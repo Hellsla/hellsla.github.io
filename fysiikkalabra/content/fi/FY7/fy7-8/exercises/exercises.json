@@ -298,7 +298,7 @@
       "level": 2,
       "text": "Siirtojohdon malli: voimalaitos siirtää johtoa pitkin tehon $200\\,\\text{MW}$. Kuvaajassa on sisäenergiaksi muuttuvan tehon osuus siirretystä tehosta siirtojännitteen funktiona. Käytä yksinkertaistettua kaksijohtimista mallia. Määritä johtimien yhteenlaskettu resistanssi $R$. Lue tarvittavan osuuden arvo kuvaajan käyrältä.",
       "figure": "fy7-8/loss-graph-curve",
-      "answer": 6.0,
+      "answer": 4.0,
       "unit": "Ω",
       "tolerance": 0.05
     },
@@ -370,7 +370,7 @@
     {
       "id": "fy7-8-L3-05",
       "level": 3,
-      "text": "Jakelumuuntajan ulostuloteho $P_\\text{ulos}$ ja sisääntuloteho $P_\\text{sisään}$ mitattiin eri kuormilla (esimerkkiaineisto). Ilman kuormaa muuntaja ottaa silti tehon, joka muuttuu rautasydämessä sisäenergiaksi. Häviöteho on $P_\\text{h} = P_\\text{sisään} - P_\\text{ulos}$.\n\na) Laske jokaiselle riville häviöteho ja hyötysuhde $\\eta = P_\\text{ulos} : P_\\text{sisään}$.\n\nb) Häviötehoa kuvaa malli $P_\\text{h} = P_0 + a P_\\text{ulos}^2$. Perustele, miksi kuormasta riippuva osa on verrannollinen ulostehon neliöön, kun jännite on vakio, ja määritä vakiot $P_0$ ja $a$ taulukosta.\n\nc) Hyötysuhde on suurin kuormalla, jolla vakiohäviö $P_0$ on yhtä suuri kuin kuormasta riippuva häviö $a P_\\text{ulos}^2$. Laske tämä ulostehon arvo mallin avulla.\n\nAnna vastauslaatikkoon kohdan c) ulostehon arvo kilowatteina.",
+      "text": "Jakelumuuntajan ulostuloteho $P_\\text{ulos}$ ja sisääntuloteho $P_\\text{sisään}$ mitattiin eri kuormilla (esimerkkiaineisto). Ilman kuormaa muuntaja ottaa silti tehon, joka muuttuu rautasydämessä sisäenergiaksi. Häviöteho on $P_\\text{h} = P_\\text{sisään} - P_\\text{ulos}$.\n\na) Laske jokaiselle riville häviöteho ja hyötysuhde $\\eta = P_\\text{ulos} : P_\\text{sisään}$.\n\nb) Häviötehoa kuvaa malli $P_\\text{h} = P_0 + a P_\\text{ulos}^2$. Perustele, miksi kuormasta riippuva osa on verrannollinen ulostehon neliöön, kun jännite on vakio, ja määritä vakiot $P_0$ ja $a$ taulukosta. Laske $a$ suurimman kuorman riviltä, koska siinä häviötehon suhteellinen lukuvirhe on pienin.\n\nc) Hyötysuhde on suurin kuormalla, jolla vakiohäviö $P_0$ on yhtä suuri kuin kuormasta riippuva häviö $a P_\\text{ulos}^2$. Laske tämä ulostehon arvo mallin avulla.\n\nAnna vastauslaatikkoon kohdan c) ulostehon arvo kilowatteina.",
       "kind": [
         "data",
         "model"
@@ -410,7 +410,7 @@
       },
       "answer": 54.35,
       "unit": "kW",
-      "tolerance": 0.05
+      "tolerance": 0.1
     }
   ]
 }

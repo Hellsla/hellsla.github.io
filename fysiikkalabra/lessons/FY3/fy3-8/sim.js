@@ -131,6 +131,7 @@ new p5((p) => {
     const ts = (n) => Math.round(n * k);
     const H = k > 1.2 ? 640 : 620;
     if (p.__H !== H) { p.__H = H; p.resizeCanvas(600, H); setTimeout(() => p.redraw(), 0); return; }
+    WELL.y1 = k > 1.2 ? 464 : 440;                               // on a phone the bond graph starts lower: clear of the spacing text above it
     backdrop();
     const col = tempColor(T);
     p.noStroke(); p.fill(40); p.textAlign(p.CENTER); p.textSize(ts(13));

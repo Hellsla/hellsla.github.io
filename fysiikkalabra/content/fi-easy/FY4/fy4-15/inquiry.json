@@ -4,7 +4,7 @@
   "learn": [
     "selittämään, miten vesi- ja tuulivoimala muuttavat veden potentiaalienergiaa ja tuulen liike-energiaa sähköksi.",
     "laskemaan vesi- ja tuulivoimalan tehon, hyötysuhteen ja tuottaman energian.",
-    "perustelemaan, miksi tuulivoimalan teho kasvaa tuulen nopeuden kolmannessa potenssissa."
+    "perustelemaan, miksi tuulivoimalan teho riippuu voimakkaasti tuulen nopeudesta."
   ],
   "prior": [
     "Potentiaalienergia on $E_\\text{p} = mgh$ ja liike-energia $E_\\text{k} = \\tfrac{1}{2}mv^2$ (luku *Liike-energia, potentiaalienergia ja mekaaninen energia*)",
@@ -38,7 +38,7 @@
         },
         {
           "text": "Kahdeksan kertaa suurempi, koska nopeus on kaavassa kolmannessa potenssissa.",
-          "feedback": "Liike-energian kaavassa nopeus on toisessa potenssissa, $E_\\text{k} = \\tfrac{1}{2}mv^2$. Siksi kerroin on $2^2 = 4$. Kolmas potenssi tulee vastaan vasta tuulivoimalan tehossa. Silloin mukaan tulee myös se, kuinka paljon ilmaa virtaa sekunnissa."
+          "feedback": "Liike-energian kaavassa nopeus on toisessa potenssissa, $E_\\text{k} = \\tfrac{1}{2}mv^2$. Siksi kerroin on $2^2 = 4$. Kysymys koskee yhtä ilmakuutiota, jonka massa on sama kummallakin tuulella."
         }
       ]
     },

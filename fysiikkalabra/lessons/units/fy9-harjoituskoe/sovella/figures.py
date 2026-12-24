@@ -84,19 +84,21 @@ def well_graph():
     f = Fig("fy9-harjoituskoe-s9-graph", 430, "Kuvaaja: kallion lämpötila T celsiusasteina syvyyden z funktiona kilometreinä. Kuusi "
             "mittauspistettä syvyyksillä 0,5–3,0 km nousee suoraan 15 asteesta 58 asteeseen. Sovitettu suora alkaa "
             "pystyakselilta noin 6,7 asteesta ja on yhtenäinen mitatulla välillä ja katkoviiva syvyydestä 3 km syvyyteen 6 km, "
-            "jossa se on noin 109 astetta. Suoralta luetut pisteet (0 km; 6,7 °C) ja (3,0 km; 58,0 °C) on ympyröity.")
+            "jossa se on noin 109 astetta. Suoralta luetut pisteet (0,75 km; 19,5 °C) ja (2,75 km; 53,7 °C) on ympyröity.")
     ax = Axes(f, (90, 380), (480, 60), x=(0, 6.5), y=(0, 120), xticks=[0, 1, 2, 3, 4, 5, 6],
               yticks=[0, 20, 40, 60, 80, 100, 120], xlabel=r"z\ (\text{km})", ylabel=r"T\ ({}^\circ\text{C})")
     ax.line([(0, b), (3.0, b + 3.0 * k)], COLD, 3)
     ax.line([(3.0, b + 3.0 * k), (6.0, b + 6.0 * k)], COLD, 3, dash="10 8")
     ax.guide(6.0, b + 6.0 * k)
-    for x in (0.0, 3.0):
+    for x in (0.75, 2.75):                                           # on the line, between the measured points
         f.circle(ax.X(x), ax.Y(b + k * x), 10, "none", INK, 1.5)
     for x, y in zip(Z, T_Z): ax.point(x, y)
-    f.tex(ax.X(0.9), ax.Y(8), r"(0;\ 6{,}7\,{}^\circ\text{C})", "start", MUTED, size=20, bg=True)
-    f.tex(ax.X(3.0) + 16, ax.Y(b + 3.0 * k) + 26, r"(3{,}0\,\text{km};\ 58{,}0\,{}^\circ\text{C})", "start", MUTED, size=20, bg=True)
+    f.circle(ax.X(0), ax.Y(b), 6, HEAT, None)
+    f.tex(ax.X(0) - 11, ax.Y(b), r"6{,}7\,{}^\circ\text{C}", "end", HEAT, size=20, bg=True)
+    for x, t in ((0.75, r"(0{,}75\,\text{km};\ 19{,}5\,{}^\circ\text{C})"), (2.75, r"(2{,}75\,\text{km};\ 53{,}7\,{}^\circ\text{C})")):
+        f.tex(ax.X(x) + 16, ax.Y(b + k * x) + 22, t, "start", MUTED, size=20, bg=True)
     f.tex(ax.X(6.0) - 16, ax.Y(b + 6.0 * k) - 26, r"\approx 109\,{}^\circ\text{C}", "end", MUTED, size=20, bg=True)
-    f.tex(ax.X(5.0), ax.Y(72), r"\text{ekstrapolaatio}", "middle", COLD, size=20, bg=True)
+    f.tex(ax.X(4.6), ax.Y(96), r"\text{ekstrapolaatio}", "end", COLD, size=20, bg=True)
     return f.svg()
 
 
@@ -112,20 +114,20 @@ def spring_graph():
     k, b = _fit(M_S, T2)
     f = Fig("fy9-harjoituskoe-s10-graph", 430, "Kuvaaja: värähdysjakson neliö T² neliösekunteina punnuksen massan m funktiona "
             "kilogrammoina. Kuusi mittauspistettä massoilla 0,100–0,600 kg nousee suoraan. Sovitettu suora leikkaa "
-            "pystyakselin hieman origon yläpuolella, noin arvossa 0,032 s². Suoralta luetut pisteet (0 kg; 0,032 s²) ja "
-            "(0,600 kg; 0,979 s²) on ympyröity. Kulmakerroin on noin 1,58 s²/kg.")
-    ax = Axes(f, (90, 380), (480, 60), x=(0, 0.7), y=(0, 1.2), xticks=[0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7],
+            "pystyakselin hieman origon yläpuolella, noin arvossa 0,032 s². Suoralta luetut pisteet (0,150 kg; 0,269 s²) ja "
+            "(0,550 kg; 0,900 s²) on ympyröity. Kulmakerroin on noin 1,58 s²/kg.")
+    ax = Axes(f, (100, 380), (480, 60), x=(0, 0.7), y=(0, 1.2), xticks=[0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7],
               yticks=[0, 0.2, 0.4, 0.6, 0.8, 1.0, 1.2], xlabel=r"m\ (\text{kg})", ylabel=r"T^2\ (\text{s}^2)",
               xfmt=lambda v: "" if round(v * 10) % 2 else ("0" if v == 0 else dec(v, 1)),
               yfmt=lambda v: dec(v, 1))
     ax.line([(0, b), (0.7, b + 0.7 * k)], COLD, 3)
-    for x in (0.0, 0.600):
+    for x in (0.150, 0.550):                                         # on the line, between the measured points
         f.circle(ax.X(x), ax.Y(b + k * x), 10, "none", INK, 1.5)
-    ax.guide(0.600, b + 0.600 * k)
+    f.circle(ax.X(0), ax.Y(b), 6, HEAT, None)
     for x, y in zip(M_S, T2): ax.point(x, y)
-    f.line(ax.X(0.0) + 10, ax.Y(b) + 2, ax.X(0.09) - 4, ax.Y(0.075), MUTED, 1.5)  # leader below the line, clear of the m = 0,1 kg point
-    f.tex(ax.X(0.09), ax.Y(0.075), r"(0;\ 0{,}032\,\text{s}^2)", "start", MUTED, size=22, bg=True)
-    f.tex(ax.X(0.600) - 16, ax.Y(b + 0.600 * k) - 30, r"(0{,}600\,\text{kg};\ 0{,}979\,\text{s}^2)", "end", MUTED, size=20, bg=True)
+    f.tex(ax.X(0) - 11, ax.Y(b), r"0{,}032\,\text{s}^2", "end", HEAT, size=20, bg=True)
+    f.tex(ax.X(0.150) + 16, ax.Y(b + 0.150 * k) + 26, r"(0{,}150\,\text{kg};\ 0{,}269\,\text{s}^2)", "start", MUTED, size=20, bg=True)
+    f.tex(ax.X(0.550) - 16, ax.Y(b + 0.550 * k) - 30, r"(0{,}550\,\text{kg};\ 0{,}900\,\text{s}^2)", "end", MUTED, size=20, bg=True)
     f.tex(ax.X(0.70), ax.Y(0.30), r"\text{kulmakerroin} \approx 1{,}58\,\tfrac{\text{s}^2}{\text{kg}}", "end", COLD, bg=True)
     return f.svg()
 
@@ -153,7 +155,9 @@ def search_coil_graph():
     top.curve(lambda t: B0 * math.sin(2 * math.pi * t / T), 0, 40, COLD, 3, steps=160)
     bot.curve(lambda t: -e0 * math.cos(2 * math.pi * t / T), 0, 40, HEAT, 3, steps=160)
     for t in (5, 10, 15, 25, 30, 35):
-        f.line(top.X(t), top.Y(B0 * math.sin(2 * math.pi * t / T)), bot.X(t), bot.Y(-e0 * math.cos(2 * math.pi * t / T)), MUTED, 1.5, "6 5")
+        y1, y2 = top.Y(B0 * math.sin(2 * math.pi * t / T)), bot.Y(-e0 * math.cos(2 * math.pi * t / T))
+        parts = [(y1, 202), (232, y2)] if t in (10, 30) else [(y1, y2)]      # not through the upper graph's numbers 10 and 30
+        for a, b in parts: f.line(top.X(t), a, bot.X(t), b, MUTED, 1.5, "6 5")
     return f.svg()
 
 

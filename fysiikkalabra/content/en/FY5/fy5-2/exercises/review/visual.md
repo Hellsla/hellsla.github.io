@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 12fd99898cff8cce
-none
+CONTENT-HASH: c51037e2dc67c308
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] ex-hylly figure (2-11): the d/2 and h/2 labels are very small at 390 px; use non-compact fractions at the next figure change.
+- [Minor] 2-21 table caption: 'as a function of the lean' reads as cut off; write 'of the lean angle'.
+- [Minor] bench and chair solutions, "Formula" step: the hand-made row break stays on the laptop too, and in the chair chain (`gathered`) the "=" alignment is lost and "+ m x" stands centred alone — keep `aligned` with an aligned continuation row, or wrap on phones only in the shared layout. May wait: correct and readable.
 
 ## Checked
-- Delta (Kaava steps as aligned symbolic chains). Opened fy5-2 open-exercises-L2-1280-5 (bench), L3-1280-3 (cable tension), L3-1280-4 (log carriers), L3-1280-6 (ladder, eight-row block with fraction).
-- Equals signs align, one step per row, symbolic order principle, simplification, substitution intact; no clipping or overflow. Figures hylly and kyltti are teacher-approved (carry); the arctan line (mid-sentence display block) not opened separately.
+- Delta (c8e480ef46), own captures of the current preview page, solutions open: the bench and chair formula chains and the neighbouring formula blocks at 360, 390, 1280 px (montages viewed).
+- Measured: no sideways scroll in these blocks, no page overflow or KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

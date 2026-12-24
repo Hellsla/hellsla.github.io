@@ -112,26 +112,28 @@ def atwood_scene(f, ox=0, oy=0, m1h=36, m2h=48):
 
 
 # ---------------------------------------------------------------- theory figures
-def _karry(fid, label, m1, m2, S):
-    """The cart on the table with the hanging weight: the situation picture (cart with v and a) and the force diagram of each body."""
+def _karry(fid, label, m1, m2, S, h=340, cy1=108, div=182, cy2=276, oy=0):
+    """The cart on the table with the hanging weight: the situation picture (cart with v and a) and the force diagram of each body.
+    h: figure height; cy1, cy2: the centres of the two free bodies; div: the line between them; oy: how far the situation picture is
+    moved down (the worked example draws its forces at a larger scale and needs the room; the theory figure keeps the defaults)."""
     a = m2 * g / (m1 + m2); T = m1 * a
-    f = Fig(fid, 340, label)
+    f = Fig(fid, h, label)
     f.tex(150, 22, r"\text{tilannekuva}", "middle", MUTED)
-    table_scene(f, 0, 6)
-    FBD(f, 1).motion(r"\overline{v}", (1, 0), (82, 124), 60)
-    FBD(f, 1).motion(r"\overline{a}", (1, 0), (82, 84), 40)
-    f.tex(52, 150, r"m_1", "middle"); f.tex(214, 240, r"m_2", "middle")
-    f.line(300, 12, 300, 332, RULE, 1.5, "6 6")
-    f.line(310, 182, 590, 182, RULE, 1.5, "6 6")
+    table_scene(f, 0, 6 + oy)
+    FBD(f, 1).motion(r"\overline{v}", (1, 0), (82, 124 + oy), 60)
+    FBD(f, 1).motion(r"\overline{a}", (1, 0), (82, 84 + oy), 40)
+    f.tex(52, 150 + oy, r"m_1", "middle"); f.tex(214, 240 + oy, r"m_2", "middle")
+    f.line(300, 12, 300, h - 8, RULE, 1.5, "6 6")
+    f.line(310, div, 590, div, RULE, 1.5, "6 6")
     f.tex(312, 22, r"\text{voimakuvio: kärry}", "start", MUTED)
-    f.tex(312, 202, r"\text{voimakuvio: punnus}", "start", MUTED)
-    cx, cy = 440, 108
+    f.tex(312, div + 20, r"\text{voimakuvio: punnus}", "start", MUTED)
+    cx, cy = 440, cy1
     d = FBD(f, S, body=(cx, cy, 80, 40), m=m1, a=(a, 0))
     d.force("G_1", (0, -m1 * g), (cx, cy), "gravity", lab=(22, -4))
     d.force("N", (0, m1 * g), (cx - 22, cy + 20), "normal", surface=0, lab=(-22, 2))
     d.force("T_1", (T, 0), (cx + 40, cy - 6), "tension", rope=(1, 0), lab=(22, 2))
     d.draw()
-    cx, cy = 440, 276
+    cx, cy = 440, cy2
     d = FBD(f, S, body=(cx, cy, 40, 20), m=m2, a=(0, -a))      # a low box: the short G2 reaches well past it (visual audit 2026-11-01)
     d.force("G_2", (0, -m2 * g), (cx, cy), "gravity", lab=(22, 2))
     d.force("T_2", (0, T), (cx, cy - 10), "tension", rope=(0, 1), lab=(22, 2))
@@ -152,13 +154,14 @@ def esimerkki():
     """Esimerkki: the cart of 1,5 kg and the weight of 0,60 kg."""
     return _karry("fy413-esimerkki", "Esimerkin kärry ja riippuva punnus. Vasemmalla tilannekuva: pöydällä oleva kärry, lanka väkipyörän yli riippuvaan punnukseen, ja kärryn yllä "
                   "sininen nopeus ja oranssi kiihtyvyys oikealle. Oikealla ylhäällä kärryn voimakuvio: paino G1 alas, yhtä pitkä tukivoima N ylös ja jännitysvoima T1 oikealle. "
-                  "Oikealla alhaalla riippuvan punnuksen voimakuvio: paino G2 alas ja lyhyempi jännitysvoima T2 ylös. Nuolet T1 ja T2 ovat yhtä pitkät.", 1.5, 0.60, 4.5)
+                  "Oikealla alhaalla riippuvan punnuksen voimakuvio: paino G2 alas ja lyhyempi jännitysvoima T2 ylös. Nuolet T1 ja T2 ovat yhtä pitkät.", 1.5, 0.60, 12.0,
+                  h=640, cy1=220, div=422, cy2=544, oy=64)   # one scale for every force; each arrow has a clear shaft
 
 
-def _atwood(fid, label, m1, m2, S):
+def _atwood(fid, label, m1, m2, S, h=410):
     """Two bodies over a pulley (m1 < m2): the situation picture and the force diagram of each body."""
     a = (m2 - m1) * g / (m1 + m2); T = 2 * m1 * m2 * g / (m1 + m2)
-    f = Fig(fid, 410, label)
+    f = Fig(fid, h, label)
     f.tex(150, 22, r"\text{tilannekuva}", "middle", MUTED)
     atwood_scene(f, 0, 30, m1h=26 + 18 * m1, m2h=26 + 18 * m2)
     FBD(f, 1).motion(r"\overline{a}", (0, 1), (60, 236), 44, lab=(-22, -4))
@@ -189,7 +192,7 @@ def atwood():
                    "päässä on kevyempi kappale ja oikeassa raskaampi. Kevyemmän vieressä on oranssi nuoli ylös ja raskaamman vieressä yhtä pitkä oranssi nuoli alas: "
                    "kiihtyvyyden suuruus on sama. Oikealla ylhäällä kevyemmän kappaleen voimakuvio, kappale suorakulmiona: langan jännitysvoima T1 yläpinnasta ylös ja "
                    "paino G1 keskipisteestä alas, ja T1 on pidempi kuin G1. Oikealla alhaalla raskaamman kappaleen voimakuvio: T2 yläpinnasta ylös ja G2 keskipisteestä alas, ja "
-                   "G2 on pidempi kuin T2. Nuolet T1 ja T2 ovat yhtä pitkät.", 0.30, 0.60, 14.0)
+                   "G2 on pidempi kuin T2. Nuolet T1 ja T2 ovat yhtä pitkät.", 0.30, 0.60, 14.0, h=416)   # 6 px of room below the weight label G2 at 1280 px
 
 
 # ---------------------------------------------------------------- task figures
@@ -306,7 +309,6 @@ def ex_kaksi_koetta():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "tilanne": tilanne, "esimerkki": esimerkki, "atwood": atwood, "virhe": virhe, "malli-atwood": malli_atwood, "malli-ketju": malli_ketju, "karry-vt-points": karry_vt_points, "ex-atwood": ex_atwood, "ex-kaksi-koetta": ex_kaksi_koetta}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "ex-atwood": "safe: situation picture of task fy4-13-L2-04 (0,60 kg, a = 2,0 m/s2, heavier mass unknown); no forces",
@@ -319,3 +321,36 @@ REUSE = {
     "karry-vt-points": "safe: (t, v) points of a cart accelerating from rest, no line drawn and no mass or acceleration given; the tasks read the acceleration off the points",
     "malli-ketju": "reveals: the model diagrams of two crates hanging one under the other and lifted with acceleration (shown in the solution)",
 }
+
+
+def vaunut():
+    """Exercise L3-04: the three wagons' force diagrams on one scale (5 units per kN); G and N shortened."""
+    f = Fig("fy413-vaunut", 620, "Kolmen vaunun voimakuviot allekkain samassa mittakaavassa, vaunu suorakulmiona, liike oikealle. "
+            "Vaunu 1: veturin voima F = 27 kN oikealle ja kytkimen voima K12 = 15 kN vasemmalle. Vaunu 2: K12 = 15 kN oikealle, "
+            "yhtä pitkänä kuin vaunussa 1, ja K23 = 6 kN vasemmalle. Vaunu 3: K23 = 6 kN oikealle, yhtä pitkänä kuin vaunussa 2. "
+            "Jokaisessa vaunussa paino alas ja tukivoima ylös kumoavat toisensa; pystysuorat nuolet on piirretty lyhennettyinä. "
+            "Kiihtyvyys 0,50 metriä sekunnissa toiseen oikealle.", width=510, size=26)
+    S, w, h, cx = 5.0, 112, 58, 226
+    kn = {"F": 27.0, "K12": 15.0, "K23": 6.0}
+    for i, (m, gl) in enumerate(((24, 90), (18, 78), (12, 68))):
+        cy = 82 + i * 206
+        f.tex(8, cy - 66, r"\text{vaunu %d}" % (i + 1), "start", MUTED)
+        ground(f, cx - 90, cx + 90, cy + h / 2)
+        d = FBD(f, S, body=(cx, cy, w, h), m=m, a=(0.5, 0))
+        g = gl / S                                                        # drawn length of G and N (shortened)
+        d.force("G", (0, -g), (cx, cy), "gravity", tex=r"\overline{G}_%d" % (i + 1), lab=(-26, 6))
+        d.force("N", (0, g), (cx + 26, cy + h / 2), "normal", surface=0, tex=r"\overline{N}", lab=(24, -6))
+        if i == 0:
+            d.force("F", (kn["F"], 0), (cx + w / 2, cy), "applied", tex=r"\overline{F}", lab=(22, -2))
+            d.force("K12", (-kn["K12"], 0), (cx - w / 2, cy), "applied", tex=r"\overline{K}_{12}", lab=(-28, -2))
+        elif i == 1:
+            d.force("K12", (kn["K12"], 0), (cx + w / 2, cy), "applied", tex=r"\overline{K}_{12}", lab=(28, -2))
+            d.force("K23", (-kn["K23"], 0), (cx - w / 2, cy), "applied", tex=r"\overline{K}_{23}", lab=(-28, -2))
+        else:
+            d.force("K23", (kn["K23"], 0), (cx + w / 2, cy), "applied", tex=r"\overline{K}_{23}", lab=(28, -2))
+        d.draw()
+        d.motion(r"\overline{a}", (1, 0), (424, cy - 66), 50)
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "tilanne": tilanne, "esimerkki": esimerkki, "atwood": atwood, "virhe": virhe, "malli-atwood": malli_atwood, "malli-ketju": malli_ketju, "karry-vt-points": karry_vt_points, "ex-atwood": ex_atwood, "ex-kaksi-koetta": ex_kaksi_koetta, "vaunut": vaunut}

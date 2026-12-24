@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1158a87cfa9aa918
+CONTENT-HASH: aa45646d019fccf8
 
 ## Blocking
 
 ## Polish
-(none)
+- [Minor] figure fy7-16/charger-points (lessons/FY7/fy7-16/figures.py) — "phone :  z = 3 mm" has a relation space before the colon — `r"\text{phone: }z = 3\,\text{mm}"` (source: `r"\text{puhelin: }z = 3\,\text{mm}"`).
+- [Minor] same figure, task 16-17 — lines are countable (6 and 4) when enlarged, but at 390 px they lie about 3 px apart and the innermost runs beside the conductor dot — a larger crop around the coils would make counting easier.
 
 ## Checked
-- 1280 px captures, every solution open: fy7-16-open-exercises-L2-1280-4 (Formula block start, Substitution), fy7-16-open-exercises-L3-1280-5 (fibre task Substitution blocks). Sampled; not every changed block opened. Formula blocks render as aligned display (equals signs aligned, no clipping, fractions legible, layout of the neighbouring steps intact).
-- No 390 px solution captures in the packet; relied on check_layout results.
+- Own captures (scratch copy): 16-17 card at 390 px with solution open; charger-points figure at 390 px (3x) with an enlarged crop of both coils; the card's zoom button exists.
+- New "both sides" sentence and simulation comparison read well; chains aligned.
+- All 20 mistake values entered: no KaTeX errors or overflow; samples viewed, strings read from the diff.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish n/a (English: 5) · accessibility 4

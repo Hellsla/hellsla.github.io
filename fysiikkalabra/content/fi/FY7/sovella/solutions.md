@@ -20,6 +20,7 @@ Magneettinen voima on kohtisuorassa sekä nopeutta että kenttää vastaan, ja s
 </svg>
 
 **Mallivastaus:** Ioni liikkuu oikealle ja magneettikenttä osoittaa paperiin sisään. Oikean käden säännön mukaan positiiviseen ioniin vaikuttava magneettinen voima $\overline{F}_\text{m}$ osoittaa ylöspäin.
+
 - Jotta ioni kulkisi suoraan, sähköisen voiman $\overline{F}_\text{s}$ on osoitettava alaspäin ja oltava yhtä suuri kuin magneettinen voima. Voimanuolet piirretään yhtä pitkiksi.
 - Nopeus $\overline{v}$ piirretään erikseen omalla värillään, koska se ei ole voima.
 
@@ -54,7 +55,7 @@ Valitsimen jälkeen kaikilla ioneilla on sama nopeus, joten radan säde on suora
 **Kaava:** $$\begin{aligned} F_\text{m} &= m a_\text{r} \\ evB &= \dfrac{m_{11} v^2}{r} \\ B &= \dfrac{m_{11} v}{e r} \\ r_{10} &= \dfrac{m_{10} v}{eB} = \dfrac{m_{10}}{m_{11}}\,r \\ \Delta x &= 2r - 2r_{10} = 2(r - r_{10}) \end{aligned}$$
 **Muunnokset:** $r = 40{,}0\,\text{cm} = 0{,}400\,\text{m}$
 **Sijoitus:** $mv = 1{,}8281 \cdot 10^{-26}\,\text{kg} \cdot 7{,}251 \cdot 10^{5}\,\text{m/s} = 1{,}3256 \cdot 10^{-20}\,\text{kg} \cdot \text{m/s}$, joten $B = \dfrac{1{,}3256 \cdot 10^{-20}\,\text{kg} \cdot \text{m/s}}{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 0{,}400\,\text{m}} = 0{,}2069\,\text{T}$. Boori-10-ionien säde on $r_{10} = \dfrac{1{,}6627}{1{,}8281} \cdot 0{,}400\,\text{m} = 0{,}3638\,\text{m}$, joten $\Delta x = 2 \cdot (0{,}400\,\text{m} - 0{,}3638\,\text{m}) = 0{,}0724\,\text{m}$
-**Vastaus:** $B \approx 0{,}207\,\text{T}$ ja $\Delta x \approx 7{,}2\,\text{cm}$: boori-10-ionit osuisivat seinään noin $7\,\text{cm}$ lähemmäs ionien tulokohtaa kuin rako. Kentässä kolme merkitsevää numeroa kuten lähtötiedoissa; etäisyys on kahden lähes yhtä suuren luvun erotus, joten siihen jää kaksi.
+**Vastaus:** Kentän on oltava $B \approx 0{,}207\,\text{T}$ ja $\Delta x \approx 7{,}2\,\text{cm}$: boori-10-ionit osuisivat seinään noin $7\,\text{cm}$ lähemmäs ionien tulokohtaa kuin rako. Kentässä kolme merkitsevää numeroa kuten lähtötiedoissa; etäisyys on kahden lähes yhtä suuren luvun erotus, joten siihen jää kaksi.
 **Järkevyys:** Kenttä on samaa suuruusluokkaa kuin tavallisen sähkömagneetin kenttä. Massat eroavat noin $9\,\%$, joten säteetkin eroavat noin $9\,\%$ eli noin $3{,}6\,\text{cm}$, ja halkaisijat kaksinkertaisen määrän. Ero on paljon raon kokoa suurempi, joten magneetti erottaa isotoopit varmasti.
 
 ### e)
@@ -91,7 +92,7 @@ Silloin sen liike-energia on $\tfrac{1}{2} m_{10} v^2$, kun boori-11-ionin on $\
 **Kaava:** $f = \dfrac{1}{T}$ ja $U = \dfrac{e_0}{\sqrt{2}}$
 **Muunnokset:** $T = 30\,\text{ms} = 0{,}030\,\text{s}$
 **Sijoitus:** $f = \dfrac{1}{0{,}030\,\text{s}} = 33{,}3\,\text{Hz}$ ja $U = \dfrac{14\,\text{V}}{\sqrt{2}} = 9{,}90\,\text{V}$
-**Vastaus:** $f \approx 33\,\text{Hz}$ ja $U \approx 9{,}9\,\text{V}$, kaksi merkitsevää numeroa kuten kuvaajalta luetuissa arvoissa.
+**Vastaus:** Taajuus on $f \approx 33\,\text{Hz}$ ja tehollinen arvo $U \approx 9{,}9\,\text{V}$, kaksi merkitsevää numeroa kuten kuvaajalta luetuissa arvoissa.
 **Järkevyys:** Taajuus on pienempi kuin sähköverkon $50\,\text{Hz}$, mikä sopii pyörään, joka pyörii vain muutaman kierroksen sekunnissa. Tehollinen arvo on noin $70\,\%$ huippuarvosta, kuten sinimuotoisella jännitteellä kuuluu.
 
 ### b)
@@ -111,7 +112,8 @@ Silloin sen liike-energia on $\tfrac{1}{2} m_{10} v^2$, kun boori-11-ionin on $\
 **Kaava:** $$\begin{aligned} U &= \dfrac{e_0}{\sqrt{2}} = \dfrac{NBA \cdot 2\pi f}{\sqrt{2}} \\ f &= 14 f_\text{p} = \dfrac{14 v}{\pi D} \\ U &= \kappa v, \quad \kappa = \dfrac{28\,NBA}{\sqrt{2}\,D} \\ \dfrac{U_\text{valo}}{U} &= \dfrac{\kappa v_\text{min}}{\kappa v} = \dfrac{v_\text{min}}{v} \\ v_\text{min} &= v \cdot \dfrac{U_\text{valo}}{U} \end{aligned}$$
 **Muunnokset:** Vastaus muutetaan lopuksi kilometreiksi tunnissa: $1\,\text{m/s} = 3{,}6\,\text{km/h}$.
 **Sijoitus:** $v_\text{min} = 5{,}236\,\text{m/s} \cdot \dfrac{6{,}0\,\text{V}}{9{,}90\,\text{V}} = 3{,}17\,\text{m/s} = 3{,}17 \cdot 3{,}6\,\text{km/h} = 11{,}4\,\text{km/h}$
-**Vastaus:** $v_\text{min} \approx 3{,}2\,\text{m/s} \approx 11\,\text{km/h}$, kaksi merkitsevää numeroa kuten lähtötiedoissa.
+Tarkka raja on $11{,}4\,\text{km/h}$; $11\,\text{km/h}$ ei riitä, joten pyöristetään ylöspäin.
+**Vastaus:** $v_\text{min} \approx 3{,}2\,\text{m/s} \approx 12\,\text{km/h}$, kaksi merkitsevää numeroa kuten lähtötiedoissa.
 **Järkevyys:** Tulos on hidasta pyöräilyä mutta reippaampaa kuin kävely, joten kävelyvauhdilla valo jää himmeäksi. Oletus on kuitenkin karkea: kun valo on päällä, käämissä kulkee virta ja osa jännitteestä jää käämiin itseensä, joten valo saa vähemmän kuin tyhjäkäynnin jännitteen. Todellinen pienin vauhti on siksi jonkin verran suurempi.
 
 ### d)
@@ -135,7 +137,7 @@ Silloin sen liike-energia on $\tfrac{1}{2} m_{10} v^2$, kun boori-11-ionin on $\
 
 ### Hyväksytään myös
 - a-kohdassa jaksonajan voi lukea yhdestäkin jaksosta, esimerkiksi kahden peräkkäisen huipun väliltä $37{,}5\,\text{ms} - 7{,}5\,\text{ms} = 30\,\text{ms}$. Täyttää rastin *Luin kuvaajalta jakson pituuden useamman jakson …*.
-- b- ja c-kohdan vastaukset voi antaa metreinä sekunnissa; c-kohdassa hyväksytään $11$–$12\,\text{km/h}$. Täyttää kummankin kohdan rastin *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
+- b- ja c-kohdan vastaukset voi antaa metreinä sekunnissa; c-kohdassa hyväksytään $11{,}4$–$12\,\text{km/h}$. Täyttää kummankin kohdan rastin *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
 - c-kohdassa voi verrata huippuarvoja: valo tarvitsee huippuarvon $6{,}0\,\text{V} \cdot \sqrt{2} = 8{,}5\,\text{V}$, ja $v_\text{min} = v \cdot 8{,}5\,\text{V} : 14\,\text{V}$. Täyttää rastin *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …*.
 
 ### Yleisiä virheitä
@@ -161,7 +163,7 @@ R &= 2{,}82 \cdot 10^{-8}\,\Omega\,\text{m} \\
 &= 9{,}40\,\Omega
 \end{aligned}
 $$, $I = \dfrac{6{,}0 \cdot 10^{6}\,\text{W}}{20 \cdot 10^{3}\,\text{V}} = 300\,\text{A}$ ja $P_\text{h} = 9{,}40\,\Omega \cdot (300\,\text{A})^2 = 846\,000\,\text{W}$. Osuus on $846\,\text{kW} : 6000\,\text{kW} = 0{,}141 = 14{,}1\,\%$.
-**Vastaus:** $P_\text{h} \approx 850\,\text{kW}$ eli noin $14\,\%$ johtoon syötetystä tehosta, kaksi merkitsevää numeroa kuten tehossa ja jännitteessä.
+**Vastaus:** Häviöteho on $P_\text{h} \approx 850\,\text{kW}$ eli noin $14\,\%$ johtoon syötetystä tehosta, kaksi merkitsevää numeroa kuten tehossa ja jännitteessä.
 **Järkevyys:** Sähköverkon häviöt ovat Suomessa yhteensä vain muutamia prosentteja, joten $14\,\%$:n häviö yhdessä johdossa on aivan liian suuri. Pienellä jännitteellä tarvitaan suuri virta, ja häviö kasvaa virran neliönä. Kaivokselle jää vain noin $6{,}0\,\text{MW} - 0{,}85\,\text{MW}$
 $\approx 5{,}2\,\text{MW}$.
 
@@ -172,7 +174,7 @@ $\approx 5{,}2\,\text{MW}$.
 **Kaava:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ P_\text{h} &= R I^2 = R\left(\dfrac{P}{U}\right)^2 \end{aligned}$$
 **Muunnokset:** $U = 110\,\text{kV} = 110 \cdot 10^{3}\,\text{V}$
 **Sijoitus:** $I = \dfrac{6{,}0 \cdot 10^{6}\,\text{W}}{110 \cdot 10^{3}\,\text{V}} = 54{,}5\,\text{A}$ ja $P_\text{h} = 9{,}40\,\Omega \cdot (54{,}5\,\text{A})^2 = 27\,970\,\text{W}$. Osuus on $28{,}0\,\text{kW} : 6000\,\text{kW} \approx 0{,}47\,\%$.
-**Vastaus:** $P_\text{h} \approx 28\,\text{kW}$ eli noin $0{,}5\,\%$, kaksi merkitsevää numeroa kuten tehossa.
+**Vastaus:** Häviöteho on $P_\text{h} \approx 28\,\text{kW}$ eli noin $0{,}5\,\%$, kaksi merkitsevää numeroa kuten tehossa.
 **Järkevyys:** $846\,\text{kW} : 28{,}0\,\text{kW} \approx 30$, kuten jännitteiden suhteen neliö ennusti. Häviö on nyt prosentin osia, mikä on sähkönsiirrossa tavallista.
 
 ### c)
@@ -182,7 +184,7 @@ $\approx 5{,}2\,\text{MW}$.
 **Kaava:** $$\begin{aligned} U &= U_\text{R} + U_\text{k} \\ U_\text{R} &= RI \\ U_\text{k} &= U - U_\text{R} = U - RI \end{aligned}$$
 **Muunnokset:** $U = 20\,\text{kV} = 20\,000\,\text{V}$
 **Sijoitus:** $RI = 9{,}40\,\Omega \cdot 300\,\text{A} = 2820\,\text{V}$ ja $U_\text{k} = 20\,000\,\text{V} - 2820\,\text{V} = 17\,180\,\text{V}$. Poikkeama on $2820\,\text{V} : 20\,000\,\text{V} \approx 14\,\%$.
-**Vastaus:** $U_\text{k} \approx 17{,}2\,\text{kV}$, mikä on noin $14\,\%$ nimellisarvoa pienempi. Se ei kelpaa, koska poikkeama on yli $10\,\%$. Kolme merkitsevää numeroa, jotta poikkeaman voi verrata rajaan.
+**Vastaus:** Kaivokselle jää jännite $U_\text{k} \approx 17{,}2\,\text{kV}$, mikä on noin $14\,\%$ nimellisarvoa pienempi. Se ei kelpaa, koska poikkeama on yli $10\,\%$. Kolme merkitsevää numeroa, jotta poikkeaman voi verrata rajaan.
 **Järkevyys:** Jännitehäviön ja virran tulo $2820\,\text{V} \cdot 300\,\text{A} = 846\,\text{kW}$ on sama kuin a-kohdan häviöteho, kuten pitää. $110\,\text{kV}$:n johdossa jännitehäviö olisi vain $9{,}40\,\Omega \cdot 54{,}5\,\text{A} \approx 0{,}51\,\text{kV}$ eli alle $0{,}5\,\%$.
 
 ### d)
@@ -246,7 +248,7 @@ Näin suuri virta on mahdollinen vain lähellä sähköasemaa, jossa johdon resi
 **Kaava:** $\lambda_\text{max} T = b$, josta $T = \dfrac{b}{\lambda_\text{max}}$. Celsiusasteina lämpötilan lukuarvo on $273$ pienempi kuin kelvineinä.
 **Muunnokset:** $\lambda_\text{max} = 2{,}0\,\mu\text{m} = 2{,}0 \cdot 10^{-6}\,\text{m}$
 **Sijoitus:** $T = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{2{,}0 \cdot 10^{-6}\,\text{m}} = 1449\,\text{K}$, joten $t = (1449 - 273)\,{}^\circ\text{C} \approx 1176\,{}^\circ\text{C}$
-**Vastaus:** $T \approx 1450\,\text{K}$ eli $t \approx 1180\,{}^\circ\text{C}$, kolme merkitsevää numeroa, koska huippu on ruudukon viivalla; lukutarkkuuden vaikutus arvioidaan d-kohdassa.
+**Vastaus:** Aihion lämpötila on $T \approx 1450\,\text{K}$ eli $t \approx 1180\,{}^\circ\text{C}$, kolme merkitsevää numeroa, koska huippu on ruudukon viivalla; lukutarkkuuden vaikutus arvioidaan d-kohdassa.
 **Järkevyys:** Kuumavalssattava teräs on tyypillisesti noin $1100$–$1250\,{}^\circ\text{C}$:n lämpötilassa, ja se hehkuu oranssinpunaisena, kuten tuloksen mukaan kuuluu. Lämpötila on selvästi teräksen sulamispistettä, noin $1500\,{}^\circ\text{C}$, pienempi, kuten pitää, koska aihio on kiinteä.
 
 ### b)
@@ -277,7 +279,7 @@ Päätypinta on kohtisuorassa sivupintaa vastaan, joten päätypinnan normaali o
 **Kaava:** $$\begin{aligned} n_1 \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \dfrac{n_2}{n_1} \\ 1{,}00 \cdot \sin\theta &= n_1 \sin\beta \\ \beta &= 90^\circ - \alpha_\text{r} \\ \sin\theta &= n_1 \sin(90^\circ - \alpha_\text{r}) \\ \theta &= \arcsin\bigl(n_1 \sin(90^\circ - \alpha_\text{r})\bigr) \end{aligned}$$
 **Muunnokset:** Ei tarvita: taitekertoimet ovat yksiköttömiä, ja kulmat ovat asteina.
 **Sijoitus:** $\sin\alpha_\text{r} = \dfrac{1{,}42}{1{,}44} = 0{,}9861$, joten $\alpha_\text{r} = 80{,}44^\circ$. Silloin $\beta = 90^\circ - 80{,}44^\circ = 9{,}56^\circ$ ja $\sin\theta = 1{,}44 \cdot \sin 9{,}56^\circ = 1{,}44 \cdot 0{,}1661 = 0{,}2392$, joten $\theta = 13{,}84^\circ$.
-**Vastaus:** $\alpha_\text{r} \approx 80{,}4^\circ$ ja $\theta \approx 13{,}8^\circ$, kolme merkitsevää numeroa kuten taitekertoimissa.
+**Vastaus:** Rajakulma on $\alpha_\text{r} \approx 80{,}4^\circ$ ja suurin tulokulma $\theta \approx 13{,}8^\circ$, kolme merkitsevää numeroa kuten taitekertoimissa.
 **Järkevyys:** Ytimen ja kuoren taitekertoimet ovat lähes yhtä suuret, joten rajakulma on lähellä $90^\circ$:ta ja kuituun pääsee vain valo, joka tulee lähes kuidun suuntaisesti. Pyrometrin on siksi katsottava aihiota kuidun suunnasta, ja kuidun eteen tarvitaan linssi, joka kokoaa valon kapeaksi keilaksi. Kulma on samaa suuruusluokkaa kuin tietoliikennekuiduissa.
 
 ### d)
@@ -292,7 +294,7 @@ Päätypinta on kohtisuorassa sivupintaa vastaan, joten päätypinnan normaali o
 *Johtopäätös.* Tulokset eivät ole ristiriidassa: ero on lukutarkkuuden rajoissa ja selittyy myös pinnan jäähtymisellä. Pyrometrin ei voi sanoa näyttävän väärin. Tarkempaa vertailua varten pyrometri kannattaisi kalibroida tunnetun lämpötilan kappaleella.
 
 ### e)
-**Annettu:** kalvon taitekerroin $n = 1{,}38$, lasin taitekerroin $1{,}50$, ilman $1{,}00$ ja aallonpituus $\lambda = 2{,}0\,\mu\text{m}$; valo tulee kohtisuoraan
+**Annettu:** kalvon taitekerroin $n = 1{,}38$, lasin taitekerroin $1{,}50$, ilman $1{,}00$ ja aallonpituus $\lambda = 2{,}0\,\mu\text{m}$ (a-kohdasta); valo tulee kohtisuoraan
 **Kysytty:** ohuimman heijastusta vähentävän kalvon paksuus $d$ ja onko vihertävä heijastus merkki väärästä kalvosta
 **Periaate:** Kalvon ylä- ja alapinnasta heijastuneet aallot interferoivat.
 
@@ -424,7 +426,7 @@ Esimerkiksi toisen kertaluvun punaiselle viivalle $k\lambda = 2 \cdot 656{,}28\,
 **Kaava:** $$\begin{aligned} a &= \dfrac{\Delta \sin\theta}{\Delta (k\lambda)} = \dfrac{1}{d} \\ d &= \dfrac{1}{a} \\ N &= \dfrac{1\,\text{mm}}{d} \end{aligned}$$
 **Muunnokset:** $1\,\text{mm} = 10^{6}\,\text{nm}$
 **Sijoitus:** $d = \dfrac{1}{6{,}00 \cdot 10^{-4}\,\tfrac{1}{\text{nm}}} = 1667\,\text{nm}$ ja $N = \dfrac{10^{6}\,\text{nm}}{1667\,\text{nm}} = 600$
-**Vastaus:** $d \approx 1{,}67\,\mu\text{m}$, joten hilassa on noin $600$ viivaa millimetrillä, kolme merkitsevää numeroa kuten kuvaajalta luetussa pisteessä.
+**Vastaus:** Hilavakio on $d \approx 1{,}67\,\mu\text{m}$, joten hilassa on noin $600$ viivaa millimetrillä, kolme merkitsevää numeroa kuten kuvaajalta luetussa pisteessä.
 **Järkevyys:** Opetuskäytön hiloissa on tyypillisesti $100$–$600$ viivaa millimetrillä, joten tulos on tavallinen. Hilavakio on kolmisen kertaa näkyvän valon aallonpituus, joten ensimmäisen kertaluvun maksimit ovat noin $15$–$25^\circ$:n kulmissa, kuten mitattiin.
 
 ### c)
@@ -476,6 +478,7 @@ Siksi tarvitaan lisäksi tiheämpi hila, jossa kulmat ovat suurempia, tai tarkem
 - b-kohdan kulmakertoimen voi lukea kahdesta muustakin kaukana toisistaan olevasta suoran pisteestä. Vastaukseksi hyväksytään $590$–$610$ viivaa millimetrillä. Täyttää rastin *Luin kulmakertoimen origon kautta kulkevalta suoralta …*.
 - c-kohdan aallonpituuden voi lukea myös kuvaajalta, kun pystyakselilta on ensin laskettu $\sin 20{,}7^\circ$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 - d-kohdan epävarmuuden voi arvioida myös kulmien erosta: heliumin ja natriumin maksimien ero on vain noin $0{,}05^\circ$, mikä on alle lukematarkkuuden. Täyttää rastin *Kirjoitin mittauksen epävarmuudelle suuruuden …*.
+- d-kohdassa: etsitään spektristä heliumin muita viivoja tai verrataan natrium- ja heliumlampun spektriin. Täyttää rastin *Ehdotin parannuksen, joka erottaa maksimit …*.
 
 ### Yleisiä virheitä
 - Kuvaajan vaaka-akselille valitaan pelkkä aallonpituus, jolloin toisen kertaluvun pisteet ovat eri suoralla.

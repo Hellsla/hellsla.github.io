@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the whole module: the magnetic field and its sources, the motion of a charged particle in fields, the force on a current-carrying conductor, electromagnetic induction, the generator, alternating current and the transformer, electromagnetic radiation and the spectrum of a black body, and the reflection, refraction, interference and polarisation of light. If needed, use the speed of light in vacuum $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$. Other constants you need are given in the tasks. A calculator and a spreadsheet are allowed. In marking, the same error reduces the points only once: if you continue correctly with a wrong intermediate result, you get the points for the later steps.",
+ "intro": "The exam covers the whole module: the magnetic field and its sources, the motion of a charged particle in fields, the force on a current-carrying conductor, electromagnetic induction, the generator, alternating current and the transformer, electromagnetic radiation and the spectrum of a black body, and the reflection, refraction, interference and polarisation of light. If needed, use the speed of light in vacuum $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$. Other constants you need are given in the tasks. A calculator and a spreadsheet are allowed. In marking, the same error reduces the points only once: if you continue correctly with a wrong intermediate result, you get the points for the later steps. In calculation tasks, also briefly assess whether the result is reasonable.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -338,7 +338,7 @@
    "title": "A sliding rod on rails",
    "source": "example",
    "source_note": "The situation and the values have been made up as an example.",
-   "text": "Two horizontal conducting rails are $0.30\\,\\text{m}$ apart, and a resistor with resistance $0.60\\,\\Omega$ is connected to their left end. On the rails there is a conducting rod that slides to the right without friction at a constant speed of $2.5\\,\\text{m/s}$ and stays perpendicular to the rails all the time. A uniform magnetic field with magnetic flux density $0.40\\,\\text{T}$ points perpendicularly into the plane of the paper. The resistances of the rails and the rod are negligibly small compared with the resistor.",
+   "text": "Two parallel conducting rails lie in the plane of the paper $0.30\\,\\text{m}$ apart, one above the other. The rails run sideways, and a resistor with resistance $0.60\\,\\Omega$ is connected to their left end. On the rails there is a conducting rod that slides to the right without friction at a constant speed of $2.5\\,\\text{m/s}$ and stays perpendicular to the rails all the time. A uniform magnetic field with magnetic flux density $0.40\\,\\text{T}$ points perpendicularly into the plane of the paper. The resistances of the rails and the rod are negligibly small compared with the resistor.",
    "parts": [
     {
      "id": "a",
@@ -674,7 +674,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Calculate the grating spacing from the maximum of each order and estimate the effect of the reading uncertainty on each result. Give the grating spacing as the best estimate and decide which order gives the most reliable result.",
+     "text": "Calculate the grating spacing from the maximum of each order and estimate the effect of the reading uncertainty on each result in nanometres and in per cent. Give the grating spacing as the best estimate and decide which order gives the most reliable result.",
      "answer": {
       "value": 3.33e-06,
       "unit": "m",
@@ -701,7 +701,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "The highest order $k = 3$ is the most reliable, because $x$ is greatest and the same reading error is the smallest part of it; the results agree to within about $0.8\\,\\%$."
+       "detail": "The highest order $k = 3$ is the most reliable, because $x$ is greatest and the same reading error is the smallest part of it; the results are within $0.8\\,\\%$ of each other, but the difference between orders $2$ and $3$ ($26\\,\\text{nm}$) is greater than the sum of the reading uncertainties ($18\\,\\text{nm}$), so there are other errors too."
       }
      ]
     },
@@ -785,7 +785,7 @@
    "title": "Power transmission from a wind farm",
    "source": "example",
    "source_note": "The situation, the resistance of the cable and the prices have been made up as an example.",
-   "text": "A wind farm is planned for the coast; its generators produce a power of $12\\,\\text{MW}$ at a voltage of $20\\,\\text{kV}$. The power is transmitted $40\\,\\text{km}$ away by a cable whose total resistance is $4.8\\,\\Omega$. In the calculations the resistance of the cable is assumed constant and the transmission is calculated as if with direct current.\n\nThe farm produces the energy corresponding to the power $12\\,\\text{MW}$ for $4000\\,\\text{h}$ a year, and the value of the lost energy is $50\\,\\text{€/MWh}$.\n\n| Option | Transmission voltage | Extra cost |\n|---|---|---|\n| A: direct transmission | $20\\,\\text{kV}$ | $0$ |\n| B: transformers at both ends | $110\\,\\text{kV}$ | $3.0\\,\\text{M€}$ |",
+   "text": "A wind farm is planned for the coast; its generators produce a power of $12\\,\\text{MW}$ at a voltage of $20\\,\\text{kV}$. The power is transmitted $40\\,\\text{km}$ away by a cable whose total resistance is $4.8\\,\\Omega$. In the calculations the resistance of the cable is assumed constant and the transmission is calculated as if with direct current.\n\nIn the calculations the farm is assumed to run for $4000\\,\\text{h}$ a year at the power $12\\,\\text{MW}$ and to stand still the rest of the time. The value of the lost energy is $50\\,\\text{€/MWh}$.\n\n| Option | Transmission voltage | Extra cost |\n|---|---|---|\n| A: direct transmission | $20\\,\\text{kV}$ | $0$ |\n| B: transformers at both ends | $110\\,\\text{kV}$ | $3.0\\,\\text{M€}$ |",
    "parts": [
     {
      "id": "a",
@@ -867,7 +867,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "In option B a transformer raises the voltage from $20\\,\\text{kV}$ to $110\\,\\text{kV}$. On its $110\\,\\text{kV}$ side there are $2750$ turns. Determine the number of turns on the $20\\,\\text{kV}$ side and the current.",
+     "text": "In option B an ideal transformer raises the voltage from $20\\,\\text{kV}$ to $110\\,\\text{kV}$. On its $110\\,\\text{kV}$ side there are $2750$ turns. Determine the number of turns on the $20\\,\\text{kV}$ side and the current.",
      "answer": [
       {
        "name": "N",
@@ -1003,7 +1003,7 @@
      "id": "a",
      "kind": "graph",
      "points": 5,
-     "text": "Use a suitable graph to investigate how the wavelength of the peak of the spectrum depends on the temperature.",
+     "text": "Use a suitable graph to investigate how the wavelength of the peak of the spectrum depends on the temperature. Fit to the points a straight line according to Wien's displacement law.",
      "criteria": [
       {
        "text": "I chose variables that give a straight line ($\\lambda_\\text{max}$ and $1/T$, or $T$ and $1/\\lambda_\\text{max}$) and calculated the reciprocals.",
@@ -1069,7 +1069,7 @@
      "answer": {
       "value": 4.8,
       "unit": "%",
-      "tolerance": 0.15
+      "tolerance": 0.4
      },
      "criteria": [
       {

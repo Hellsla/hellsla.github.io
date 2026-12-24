@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0d7cff64468e3cb2
+CONTENT-HASH: f8889e24dd4b2843
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: open-tarkista-1280-1, theory-1280-3, stage-selita-390-4, fig-2-390, fig-3-390, sim-390, sim-t100-1280.
-- Uusi tehtävänanto, kuvat, simulaatio ja Sekoita-painike ehjät.
-- Siirto-tehtävän ratkaisu ja Tiivistelmän kohta eivät näy avattuina; arvioitu diffistä. aria-label luettu diffistä.
+- Delta: fy3-14-example-390-1 (Periaate; the duplicated sentence is gone, layout intact).
+- fy3-14-open-tarkista-1280-2 and -3 (tasks and opened tea solution, Periaate line).
+- Other changed inquiry solution lines judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

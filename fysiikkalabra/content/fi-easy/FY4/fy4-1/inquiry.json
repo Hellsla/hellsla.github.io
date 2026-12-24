@@ -330,7 +330,7 @@
         "prompt": "Valitse sovitetulta suoralta toinen piste. Sen pitää olla kaukana alkupisteestä $(0\\,\\text{s};\\, 4{,}1\\,\\text{m})$. Lue pisteen $t$ ja $x$ kuvaajasta. Laske suoran kulmakerroin eli robotin nopeus näiden kahden pisteen avulla. Vastaa yksikössä $\\text{m/s}$.",
         "answer": 1.5,
         "unit": "m/s",
-        "tolerance": 0.03,
+        "tolerance": 0.08,
         "hints": [
           "Suora ei kulje kaikkien mittauspisteiden kautta. Lue siksi piste suoralta. Älä lue sitä taulukosta. Valitse piste, joka on kaukana alkupisteestä, esimerkiksi lähellä hetkeä $t = 10\\,\\text{s}$. Kirjaa sen $t$ ja $x$.",
           "$v = \\dfrac{\\Delta x}{\\Delta t} = \\dfrac{x_2 - x_1}{t_2 - t_1}$. Alkupiste on $(0\\,\\text{s};\\, 4{,}1\\,\\text{m})$; suora päättyy noin paikkaan $19\\,\\text{m}$.",

@@ -1,15 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 328f42eda8a13503
+CONTENT-HASH: 6a6f4152e23b083c
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] aligned Kaava blocks — rows with stacked fractions sit tight against the next row (e.g. the dB block); legible, only subtle spacing — optional: a little more row spacing in the shared aligned-block style.
+- [Minor] figure fy7-16/charger-points — "puhelin :  z = 3 mm" has a space before the colon — `r"\text{puhelin: }z = 3\,\text{mm}"`.
+- [Minor] exercises.json feedback (0,49) — "Liitokset vaimentavat myös." — "Myös liitokset vaimentavat valoa. Paljonko vaimennusta jää kuidulle?"
+- [Minor] exercises.json feedback (0,56) — "Tarkista $2\pi$." — "Tarkista kerroin $2\pi$."
+- [Minor] exercises.json feedback (3,784) — "Hyötysuhde on väärin päin." — "Käytit hyötysuhdetta väärin päin. Pidentävätkö häviöt lämmitysaikaa vai lyhentävätkö ne sitä?"
+- [Minor] exercises.json feedback (80) — "Tämä on väärä päätelmä." — "Tämä on tehtävässä annettu väärä päätelmä."
 
 ## Checked
-- fy7-16 captures open-exercises-L3-1280-3 (six-row power chain in Kaava, aligned, nothing clipped) and open-exercises-L2-1280-9 (four-row dB Kaava, equals signs aligned).
-- Delta: the other changed Kaava blocks use the same markup; layout around them survived.
+- Own captures (scratch copy): 16-17 card at 390 px with solution open; charger-points figure at 1280 px (field lines countable: 6 and 4).
+- New sentences read well; chains aligned, nothing clipped.
+- All 20 mistake values entered: no KaTeX errors or overflow; samples viewed, strings read from the diff.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4de3cb390991bafe
+CONTENT-HASH: 9ffd95ec4d8a2e1f
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] figure fy7-8/loss-graph-curve (task 8-17) — the value to be read, 2 %, is two 1 % grid steps (about 10 px at 390 px) above the axis because the y axis runs to 25 % — consider an axis ending at 18 % in a taller plot, so the reading region is less compressed (teacher-approved drawing; optional).
 
 ## Checked
-- Delta: fy7-8 open-exercises captures at 1280 px (montage 8-14 to 8-18): "becomes internal energy" task, choice feedback, graph, chains.
-- Feedback strings shown only after a wrong answer were read in the packet diff, not in captures.
+- Own 390 px captures (scratch copy): 8-17 (L2-09, graph also at 2x), 8-22 (L3-04), 8-23 (L3-05), solutions open.
+- New values (2.0 %, 4.0 ohm, 8.0 %) agree with the curve and the text; aligned chains intact, nothing clipped.
+- All 18 mistake values entered: no KaTeX errors or overflow; samples viewed.
+- Unchanged content relies on the last PASS.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5
+illustrations 4 · typography 5 · Finnish n/a (English: 5) · accessibility 4

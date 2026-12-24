@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 69fae435e295c216
+CONTENT-HASH: 4eb541ca75b48ce3
 
-Delta review of the merge of two reviewed branches; the rest is not re-judged.
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei estäviä.
 
 ## Polish
-None.
+- Ei huomautettavaa.
 
 ## Checked
-- Capacitor energy is W = 1/2 CU^2 in the chart, spark figure, formula list and text; E is kept for the field, also in the plate figure (F = eE along the field, F = -eE against it).
-- s3: (341 - 164)/0.50 = 354.0 pF mm, eps0 = 8.85e-12 F/m, b = 164 - 141.6 = 22.4 pF. Circled points, solution, rubric, answers and answers.py agree; no old reading point is left.
-- s5: 5.67 V x 0.142 A = 0.805 W, so 0.81 W.
-- Flash item: sqrt(2 x 200 / 140e-6) = 1690 V. Mass ratio 1840, square root 43.
+- s3 c laskettu uudelleen: (341 − 164) pF / 0,50 1/mm = 354,0 pF·mm ja ε₀ = 8,85 · 10⁻¹² F/m ≈ 8,9 · 10⁻¹² F/m; ero taulukkoarvoon on 0,05 %. Oma pienimmän neliösumman suora (353,7 pF·mm, 22,2 pF) antaa lukupisteissä 163,7 ja 340,6 pF, joten pisteet ovat suoralla eivätkä mittauspisteissä. Arvo 8,8 hyväksytään pisteytyksessä ja ohjelman sovitteelle.
+- s3 d: 164 − 354,0 · 0,40 = 22,4 pF ≈ 22 pF. Tarkistusvastaukset 8,85 ja 22,4 vastaavat ratkaisua. Vanhoja lukupisteitä (0,20; 93), (1,00; 376) ei ole jäänyt tekstiin.
+- s3 b, kuva: ympyrät, apuviivat ja vaihtoteksti näyttävät samat uudet pisteet, 22 pF:n piste on akselilla (piirretty nykyisestä SVG:stä ilman kaavojen ladontaa).
+- Levykuvan uusi pohja katsottu: kenttä alas, protonin voima kentän suuntaan, elektronin sitä vastaan, voimanuolet yhtä pitkät.
+- Aiemmin tarkistettu: s4 b: uusi sanamuoto kysyy samaa kuin ratkaisu: d = U/E_max = 12 kV / 3 MV/m ≈ 4 mm. Opettajan sivulla E ja F ovat edelleen eri nuolia ja elektronin voima kenttää vastaan.
