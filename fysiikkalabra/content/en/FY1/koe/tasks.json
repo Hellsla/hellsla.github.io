@@ -193,6 +193,7 @@
   },
   {
    "id": "fy1-k2",
+   "rasti": true,
    "title": "A burning candle",
    "source": "example",
    "source_note": "The measurement results have been made up as an example. They are not the results of a real measurement.",
@@ -214,8 +215,12 @@
       },
       {
        "key": "graph_fit",
-       "points": 2,
-       "detail": "The line passes through the middle of the set of points over the whole measuring range."
+       "points": 1
+      },
+      {
+       "text": "I drew the line over the whole measuring range so that it passes through the middle of the set of points.",
+       "tag": "graph",
+       "points": 1
       }
      ]
     },
@@ -232,8 +237,13 @@
      "criteria": [
       {
        "key": "graph_read",
-       "points": 2,
+       "points": 1,
        "detail": "The slope is calculated from two points on the line that are far apart, not from two neighbouring measurement points."
+      },
+      {
+       "text": "I wrote out the coordinates, with units, of both points I read from the line.",
+       "tag": "graph",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -245,7 +255,7 @@
        "detail": "About $0.12\\,\\text{cm/min}$."
       },
       {
-       "text": "Writes the model $L = -0.12\\,\\tfrac{\\text{cm}}{\\text{min}} \\cdot t + 15.0\\,\\text{cm}$ and interprets the slope as negative because the candle gets shorter.",
+       "text": "I wrote the model $L = -0.12\\,\\tfrac{\\text{cm}}{\\text{min}} \\cdot t + 15.0\\,\\text{cm}$, in which the slope is negative because the candle gets shorter.",
        "tag": "graph",
        "points": 1
       }
@@ -285,12 +295,12 @@
      "text": "How reliable is the prediction in part c? Justify your answer.",
      "criteria": [
       {
-       "text": "States that the prediction lies outside the measuring range (extrapolation), so the measurements do not show that the model holds there.",
+       "text": "I wrote that the prediction lies outside the measuring range (extrapolation), so the measurements do not show that the model holds there.",
        "tag": "graph",
        "points": 1
       },
       {
-       "text": "Names at least one reason why the burning may change, for example the thickness of the candle, the length of the wick or a change in the draught.",
+       "text": "I named at least one reason why the burning may change, for example the thickness of the candle, the length of the wick or a draught.",
        "tag": "experiment",
        "points": 1
       },
@@ -314,6 +324,7 @@
   },
   {
    "id": "fy1-k3",
+   "rasti": true,
    "title": "A runner and a cyclist",
    "source": "example",
    "text": "Elina sets off from her front door to run along a straight shore path at a constant speed of $3.2\\,\\text{m/s}$. Aaro sets off from the same place in the same direction by bike $5.0\\,\\text{min}$ later and rides at a constant speed of $6.0\\,\\text{m/s}$. Time $t$ is measured from Elina's departure and position $s$ from the front door.",
@@ -329,17 +340,17 @@
        "points": 1
       },
       {
-       "text": "Elina's graph is a line starting from the origin with slope $3.2\\,\\text{m/s}$.",
+       "text": "I drew Elina's graph as a line starting from the origin with slope $3.2\\,\\text{m/s}$.",
        "tag": "graph",
        "points": 1
       },
       {
-       "text": "Aaro's graph starts at $(5.0\\,\\text{min};\\ 0\\,\\text{m})$ and is a steeper line.",
+       "text": "I drew Aaro's graph as a steeper line starting at $(5.0\\,\\text{min};\\ 0\\,\\text{m})$.",
        "tag": "graph",
        "points": 1
       },
       {
-       "text": "The intersection point is marked and interpreted as the moment when Aaro catches up with Elina.",
+       "text": "I marked the intersection point and wrote that it is the moment when Aaro catches up with Elina.",
        "tag": "communication",
        "points": 1
       }
@@ -366,12 +377,17 @@
      ],
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
-       "detail": "The positions are $s_\\text{E} = v_\\text{E}t$ and $s_\\text{A} = v_\\text{A}(t - t_0)$, where $t_0 = 300\\,\\text{s}$."
+       "text": "I wrote both position equations, $s_\\text{E} = v_\\text{E}t$ and $s_\\text{A} = v_\\text{A}(t - t_0)$, with $t_0 = 300\\,\\text{s}$.",
+       "tag": "math",
+       "points": 1
       },
       {
-       "text": "Uses the condition that at the moment of catching up both are at the same position.",
+       "text": "I solved for the catch-up time $t$ in symbols before substituting any numbers.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I set the positions of Elina and Aaro equal at the moment of catching up.",
        "tag": "transfer",
        "points": 1
       },
@@ -398,19 +414,31 @@
      "text": "Elina's speed is known only roughly: it is $(3.2 \\pm 0.2)\\,\\text{m/s}$. Estimate how precisely the meeting place can be predicted. Compare the relative uncertainty of the meeting place with the relative uncertainty of Elina's speed and explain the difference.",
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "Calculates the meeting place with the extreme values $3.0\\,\\text{m/s}$ and $3.4\\,\\text{m/s}$ of the speed: about $1.8\\,\\text{km}$ and $2.4\\,\\text{km}$."
+       "text": "I calculated the meeting place with Elina's smallest speed, $3.0\\,\\text{m/s}$.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "About $1.8\\,\\text{km}$."
       },
       {
-       "text": "Gives the result in the form $s \\approx (2.1 \\pm 0.3)\\,\\text{km}$.",
+       "text": "I calculated the meeting place with Elina's largest speed, $3.4\\,\\text{m/s}$.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "About $2.4\\,\\text{km}$."
+      },
+      {
+       "text": "I wrote the result in the form $s \\approx (2.1 \\pm 0.3)\\,\\text{km}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "States that the relative uncertainty of the meeting place (about $14\\,\\%$) is more than twice that of Elina's speed ($6\\,\\%$), and explains why: a greater speed of Elina both lengthens her head start and reduces the difference in speeds, so the effects add up.",
+       "text": "I compared the relative uncertainty of the meeting place (about $14\\,\\%$) with that of the speed ($6\\,\\%$) and wrote that it is more than twice as large.",
        "tag": "communication",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "I wrote as the reason that a greater speed of Elina both lengthens her head start and reduces the difference in speeds.",
+       "tag": "communication",
+       "points": 1
       }
      ]
     }
@@ -429,6 +457,7 @@
   },
   {
    "id": "fy1-k4",
+   "rasti": true,
    "title": "The swings of a pendulum",
    "source": "example",
    "source_note": "The measurement results have been made up as an example.",
@@ -441,17 +470,17 @@
      "text": "What should be done with the result $16.8\\,\\text{s}$? Justify your answer.",
      "criteria": [
       {
-       "text": "Identifies the result as a gross error because it clearly differs from the others.",
+       "text": "I wrote that the result $16.8\\,\\text{s}$ is a gross error because it clearly differs from the others.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Gives a probable cause: $16.8\\,\\text{s}$ corresponds to about $12$ swings, so the swings have been counted wrongly.",
+       "text": "I wrote a probable cause: $16.8\\,\\text{s}$ corresponds to about $12$ swings, so the swings have been counted wrongly.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "States that the result is left out only once the cause has been confirmed, and that leaving it out is recorded with the reasons.",
+       "text": "I wrote that the result is left out only once the cause has been confirmed, and that leaving it out and the reason are recorded.",
        "tag": "communication",
        "points": 1
       }
@@ -484,18 +513,30 @@
       },
       {
        "key": "uncertainty",
-       "points": 2,
+       "points": 1,
        "detail": "Half of the range is $\\Delta t_{10} = \\tfrac{14.5\\,\\text{s} - 13.9\\,\\text{s}}{2} = 0.3\\,\\text{s}$."
       },
       {
-       "text": "Divides both the mean and the uncertainty by ten: $T = \\tfrac{t_{10}}{10}$.",
+       "text": "I left the result $16.8\\,\\text{s}$ out of the mean and the uncertainty.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "I divided both the mean and the uncertainty by ten.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$T = \\tfrac{t_{10}}{10}$"
+      },
+      {
+       "text": "I wrote the uncertainty with one significant figure.",
        "tag": "math",
        "points": 1
       },
       {
-       "key": "units_precision",
-       "points": 2,
-       "detail": "$T = (1.42 \\pm 0.03)\\,\\text{s}$: the uncertainty to one significant figure and the result to the same decimal place."
+       "text": "I rounded the result to the same decimal place as the uncertainty and wrote the unit.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$T = (1.42 \\pm 0.03)\\,\\text{s}$"
       }
      ]
     },
@@ -506,17 +547,17 @@
      "text": "Why is it worth measuring the duration of ten swings rather than one?",
      "criteria": [
       {
-       "text": "The biggest source of error in timing is the reaction time when starting and stopping the clock.",
+       "text": "I wrote that the biggest source of error in timing is the reaction time when starting and stopping the clock.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "The error caused by the reaction time is about the same whether one or ten swings are measured.",
+       "text": "I wrote that the error from the reaction time is about the same whether one or ten swings are measured.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "When the longer time is divided by ten, the error per swing becomes one tenth.",
+       "text": "I wrote that when the time is divided by ten, the error per swing becomes one tenth.",
        "tag": "math",
        "points": 1
       }
@@ -529,17 +570,17 @@
      "text": "One student noticed that they had stopped the clock slightly late every time. What kind of error is this? Is it revealed when the measurement is repeated? How could the error be noticed?",
      "criteria": [
       {
-       "text": "The error is systematic because it shifts all the results in the same direction.",
+       "text": "I wrote that the error is systematic because it shifts all the results in the same direction.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Repeating does not reveal or remove the error, because the spread of the results does not grow.",
+       "text": "I wrote that repeating does not reveal or remove the error, because the spread of the results does not grow.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "The error is noticed by comparing with another method or a reference value, for example a time measured from a video.",
+       "text": "I wrote that the error is noticed by comparing with another method or a reference value, for example a time measured from a video.",
        "tag": "experiment",
        "points": 1
       }
@@ -558,6 +599,7 @@
   },
   {
    "id": "fy1-k5",
+   "rasti": true,
    "title": "What are the screws made of?",
    "source": "example",
    "text": "A student wants to find out what metal identical screws are made of. The total mass of twenty screws is $96\\,\\text{g}$. A measuring cylinder contains $50.0\\,\\text{ml}$ of water, and when the screws are immersed in the water, the surface rises to the reading $62.5\\,\\text{ml}$. The uncertainty of each reading of the cylinder is $0.5\\,\\text{ml}$.\n\n| substance | $\\rho\\ (\\text{g/cm}^3)$ |\n|---|---|\n| aluminium | $2.70$ |\n| steel | $7.85$ |\n| brass | $8.5$ |\n| copper | $8.96$ |",
@@ -579,9 +621,14 @@
        "detail": "$\\rho = \\tfrac{m}{V}$, and the volume of the screws is the difference of the readings."
       },
       {
+       "text": "I converted the unit of volume: $1\\,\\text{ml} = 1\\,\\text{cm}^3$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
        "key": "units_precision",
-       "points": 2,
-       "detail": "$1\\,\\text{ml} = 1\\,\\text{cm}^3$; $\\rho \\approx 7.7\\,\\text{g/cm}^3$."
+       "points": 1,
+       "detail": "$\\rho \\approx 7.7\\,\\text{g/cm}^3$"
       },
       {
        "key": "calculation",
@@ -601,17 +648,18 @@
      "text": "What metal are the screws most probably made of? Which metal in the table can you rule out with certainty? Justify your answer.",
      "criteria": [
       {
-       "text": "Concludes that the screws are most probably steel.",
+       "text": "I wrote that the screws are most probably steel.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Justifies by comparing the result with the values in the table: the density of steel is the closest.",
+       "text": "I compared the result with the values in the table and wrote that the density of steel is the closest.",
        "tag": "communication",
        "points": 1
       },
       {
-       "text": "States that aluminium is clearly ruled out because its density is about a third. Copper is also accepted if it is justified by the measurement uncertainty.",
+       "text": "I wrote that aluminium is ruled out because its density is only about a third.",
+       "detail": "Copper is also accepted if it is justified by the measurement uncertainty.",
        "tag": "math",
        "points": 1
       }
@@ -638,9 +686,14 @@
      ],
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "The uncertainty of the volume is the sum of the uncertainties of the two readings, $1.0\\,\\text{ml}$, so $V$ is $11.5$–$13.5\\,\\text{cm}^3$."
+       "text": "I calculated the uncertainty of the volume as the sum of the uncertainties of the two readings, $1.0\\,\\text{ml}$.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "I wrote the range of the volume, $11.5$–$13.5\\,\\text{cm}^3$.",
+       "tag": "experiment",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -661,17 +714,18 @@
      "text": "Give three ways to improve the measurement and justify them.",
      "criteria": [
       {
-       "text": "Use more screws, so the change in volume is greater and its relative uncertainty smaller.",
+       "text": "I suggested using more screws, which makes the relative uncertainty of the volume smaller.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Use a narrower measuring cylinder with a denser scale.",
+       "text": "I suggested a narrower measuring cylinder with a finer scale.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Make sure that no air bubbles stay on the screws and that they are weighed dry. Another justified way is also accepted.",
+       "text": "I wrote that no air bubbles may stay on the screws and that they are weighed dry.",
+       "detail": "Another justified way is also accepted.",
        "tag": "experiment",
        "points": 1
       }
@@ -691,6 +745,7 @@
   },
   {
    "id": "fy1-k6",
+   "rasti": true,
    "title": "A ball and a coffee filter",
    "source": "example",
    "source_note": "The data has been made up as an example of this kind of video analysis.",
@@ -708,16 +763,25 @@
       },
       {
        "key": "graph_points",
-       "points": 2,
-       "detail": "The points of the two objects are distinguished by colour or marker."
+       "points": 1
       },
       {
-       "key": "graph_fit",
-       "points": 2,
-       "detail": "A line through the origin has been fitted to the points of the ball, and a curve, not a line, to the points of the filter."
+       "text": "I distinguished the points of the ball and the filter by colour or marker.",
+       "tag": "graph",
+       "points": 1
       },
       {
-       "text": "The graph shows that the increase in the filter's speed slows down and the speed approaches a constant value.",
+       "text": "I fitted a straight line through the origin to the points of the ball.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I fitted a curve to the points of the filter, not a straight line or a broken line.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I drew the filter's curve so that the increase in speed slows down and the speed approaches a constant value.",
        "tag": "graph",
        "points": 1
       }
@@ -767,22 +831,22 @@
      "text": "Explain why the graph of the coffee filter differs from the graph of the ball.",
      "criteria": [
       {
-       "text": "The cause is air resistance.",
+       "text": "I wrote that the difference is caused by air resistance.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "The filter is light and wide, so air resistance affects it much more than the ball (also accepted: light for its area).",
+       "text": "I wrote that air resistance affects the light, wide filter much more than the ball (or: the filter is light for its area).",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "At first the speed is small and the objects accelerate almost alike; as the speed grows, air resistance grows and the increase in the filter's speed slows down.",
+       "text": "I wrote that at first the objects accelerate almost alike, but as the speed grows, air resistance grows and the filter's speed increases more slowly.",
        "tag": "communication",
        "points": 1
       },
       {
-       "text": "The filter's speed approaches a constant value of about $1.5\\,\\text{m/s}$, and the model $v = gt$ does not describe its motion.",
+       "text": "I wrote that the filter's speed approaches a constant value of about $1.5\\,\\text{m/s}$, so the model $v = gt$ does not describe its motion.",
        "tag": "graph",
        "points": 1
       }
@@ -815,8 +879,13 @@
       },
       {
        "key": "assumptions",
-       "points": 2,
-       "detail": "The prediction is outside the measuring range: at three times the speed air resistance is greater even for the ball, so the real speed is somewhat smaller."
+       "points": 1,
+       "detail": "At three times the speed air resistance is greater even for the ball, so the real speed is somewhat smaller."
+      },
+      {
+       "text": "I wrote that the prediction is outside the measuring range.",
+       "tag": "transfer",
+       "points": 1
       }
      ]
     }
