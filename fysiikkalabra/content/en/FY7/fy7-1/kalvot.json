@@ -35,7 +35,7 @@
        {"p": "Aluminium, copper and wood do not stick to a magnet."}
      ],
      "right": [{"fig": "fy7-1/domains", "crop": "0 8 596 316", "f": false}],
-     "notes": "Soft iron loses almost all its magnetisation; hard steel and neodymium alloy are made into permanent magnets. In iron, ferromagnetism disappears at about $770\\,^\\circ\\text{C}$."},
+     "notes": "Soft iron loses almost all its magnetisation; hard steel and neodymium alloy are made into permanent magnets. In iron, ferromagnetism disappears at about $770\\,{}^\\circ\\text{C}$."},
 
     {"type": "muistiinpano", "id": "kentta", "title": "Magnetic field and field lines", "cols": "c46", "pen": true,
      "left": [

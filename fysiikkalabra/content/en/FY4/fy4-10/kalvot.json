@@ -95,7 +95,7 @@
    "box": "Try it",
    "title": "Test your predictions",
    "poster": "kalvo/poster",
-   "notes": "Run the hook-and-loop tape and the spring bumper with $m = 0.40\\,\\text{kg}$, $v_1 = 0.60\\,\\text{m/s}$, $v_2 = 0$. Compare the bars before and now: $p_\\text{tot}$ and $E_\\text{k}$. Say the readings aloud: tape $0.240\\,\\text{kg·m/s}$ and $0.036\\,\\text{J}$, spring $0.240\\,\\text{kg·m/s}$ and $0.072\\,\\text{J}$. Then change the masses."
+   "notes": "Run the hook-and-loop tape and the spring bumper with $m = 0.40\\,\\text{kg}$, $v_1 = 0.60\\,\\text{m/s}$, $v_2 = 0$. Compare the bars before and now: $p_\\text{tot}$ and $E_\\text{k}$. Say the readings aloud: tape $0.240\\,\\text{kg}\\cdot\\text{m/s}$ and $0.036\\,\\text{J}$, spring $0.240\\,\\text{kg}\\cdot\\text{m/s}$ and $0.072\\,\\text{J}$. Then change the masses."
   },
   {
    "type": "tilanne",

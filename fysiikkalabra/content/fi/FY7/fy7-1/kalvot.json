@@ -35,7 +35,7 @@
        {"p": "Alumiini, kupari ja puu eivät tartu magneettiin."}
      ],
      "right": [{"fig": "fy7-1/domains", "crop": "0 8 596 316", "f": false}],
-     "notes": "Pehmeä rauta menettää magnetoitumansa lähes kokonaan, kovasta teräksestä ja neodyymiseoksesta tehdään kestomagneetteja. Raudalla ferromagnetismi katoaa noin $770\\,^\\circ\\text{C}$:ssa."},
+     "notes": "Pehmeä rauta menettää magnetoitumansa lähes kokonaan, kovasta teräksestä ja neodyymiseoksesta tehdään kestomagneetteja. Raudalla ferromagnetismi katoaa noin $770\\,{}^\\circ\\text{C}$:ssa."},
 
     {"type": "muistiinpano", "id": "kentta", "title": "Magneettikenttä ja kenttäviivat", "cols": "c46", "pen": true,
      "left": [
