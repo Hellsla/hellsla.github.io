@@ -136,8 +136,8 @@ The cross-sectional area $A$ of the tube is constant, so the volume $V = AL$ is 
 - In part d it is thought that the slope changes too, or the error is considered random.
 
 ### Hyväksytään myös
-- Reading the zero point directly from the intersection of the extended line and the horizontal axis, when the line has been drawn carefully.
-- In parts b and d the result $\theta_0 = \theta_1 - \tfrac{L_1}{k}$ from any point $(\theta_1, L_1)$ of the line.
+- Reading the zero point directly from the intersection of the extended line and the horizontal axis, when the line has been drawn carefully. This fills the ticks *I read the slope …* and *I used the condition that at absolute zero …* in part b.
+- In parts b and d the result $\theta_0 = \theta_1 - \tfrac{L_1}{k}$ from any point $(\theta_1, L_1)$ of the line. This fills the tick *I used the condition that at absolute zero …* in part b.
 
 ## fy3-k3
 
@@ -305,7 +305,7 @@ $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
 - The value $1000\,\text{kg/m}^3$ is used as the density of the water; the result changes by only about $5\,\%$, but the given information is left unused.
 
 ### Hyväksytään myös
-- In part b also a description of expansion joints or bellows, when the explanation is based on thermal expansion.
+- In part b also a description of expansion joints or bellows, when the explanation is based on thermal expansion. This fills the tick *I wrote that the bend flexes …* in part b.
 
 ## fy3-k6
 
@@ -433,8 +433,8 @@ $s = \dfrac{126\,300\,\text{J}}{0.400\,\text{kg}} \approx 316\,000\,\tfrac{\text
 - In part e the sources of error are listed without saying in which direction they act.
 
 ### Hyväksytään myös
-- In part b a rising line through the points $8$–$13\,\text{min}$ or $9$–$13\,\text{min}$.
-- In parts b and d a melting time of $7$–$8\,\text{min}$; the result is then about $290$–$330\,\tfrac{\text{kJ}}{\text{kg}}$.
+- In part b a rising line through the points $8$–$13\,\text{min}$ or $9$–$13\,\text{min}$. This fills the tick *I fitted a separate rising line …* in part b.
+- In parts b and d a melting time of $7$–$8\,\text{min}$; the result is then about $290$–$330\,\tfrac{\text{kJ}}{\text{kg}}$. This fills the tick *I read the time …* in part b.
 
 ## fy3-k7
 
@@ -504,5 +504,5 @@ $m_\text{oil} = 4000\,\text{MJ} \cdot 74.1\,\tfrac{\text{g}}{\text{MJ}} \approx 
 - In part e the efficiency of the condensing power plant is forgotten, so the emissions of the heat pump look too small.
 
 ### Hyväksytään myös
-- In part a the temperature difference in kelvins or degrees Celsius, when it is calculated correctly ($20\,\text{K}$).
-- In part d a payback time of $70$–$90$ years depending on rounding.
+- In part a the temperature difference in kelvins or degrees Celsius, when it is calculated correctly ($20\,\text{K}$). This fills the tick *I substituted the values with their units …* in part a.
+- In part d a payback time of $70$–$90$ years depending on rounding. This fills the tick *I calculated a payback time …* in part d.

@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0eb2691873618ed9
+CONTENT-HASH: 864fb5d43b60f5b4
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] s1 c, s2 c — "1 p" drops onto its own line after a two-row formula, and "and divided the useful power by it" reads detached — put the chain at the end of the sentence.
+- none
 
 ## Checked
-Delta review of the tick-box change (rasti) only; the rest of the page was not re-judged.
-- Own 390 px captures of every rubric in preview/en/FY3-sovella.html (3 tasks, all parts).
-- No KaTeX errors, no rubric formula clipped or scrolling at 360 and 390 px; box text, grey model details and points are legible and clearly separated.
+Delta review: only the sentences appended to the "Also accepted" bullets; nothing else re-judged.
+- Own 390 px captures of 1 list in preview/en/FY3-sovella.html: en-sovella-0.png (sheet-en.png).
+- Italics, formulas and wrapping render; no KaTeX errors, raw markup or horizontal overflow.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

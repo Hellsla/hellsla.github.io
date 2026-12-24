@@ -1,20 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bb0cfa81662994c3
+CONTENT-HASH: 8b21a7d1db3b1527
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] 3 a — the line ends in a lone "(" before "40,0 cm²" — write "neliömetreiksi: 40,0 cm² = …".
-- [Minor] 7 a — "P" stands alone on the first row and the comma nearly touches the box edge at 360 px — break before the second term, or move "ΔT = 20 K" into its own sentence.
-- [Minor] 4 a — full stop inside the formula box, "1 p" alone below it — end the sentence before the chain.
-- [Minor] 5 c, 7 e — the grey detail repeats the tick text — trim the repetition.
+- [Minor] third "Hyväksytään myös" list (melting time) — the ranges "7–8 min" ja "290–330 kJ/kg" break at the dash at 390 px — keep each range together in the shared math layout.
 
 ## Checked
-Delta review of the tick-box change (rasti) only; the rest of the page was not re-judged.
-- Overview of FY3-koe-page-1280-1…45; a 360 px crop of task 7 a.
-- Own 390 px captures of every rubric in preview/FY3-koe.html (6 tasks, all parts).
-- No KaTeX errors, no rubric formula clipped or scrolling at 360 and 390 px; box text, grey model details and points are legible and clearly separated.
+Delta review: only the sentences appended to the "Hyväksytään myös" bullets; nothing else re-judged.
+- Own 390 px captures of 4 lists in preview/FY3-koe.html: fi-koe-0…3.png (sheet-fi.png).
+- Italics, formulas and wrapping render; no KaTeX errors, raw markup or horizontal overflow.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
