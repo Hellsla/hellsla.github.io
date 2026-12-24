@@ -1,0 +1,403 @@
+{
+ "title": "Mittaukset virtapiirissä",
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · luku 2",
+   "fig": "kalvo/title",
+   "keys": [
+    "Virtamittari **sarjaan**",
+    "Jännitemittari **rinnalle**",
+    "Mittausalue ja virheraja"
+   ],
+   "notes": "Kysy ensin, miksi virtamittari ja jännitemittari kytketään piiriin eri tavalla. Paljasta mittarit yksi kerrallaan."
+  },
+  {
+   "type": "tilanne",
+   "id": "yleismittari",
+   "title": "Yleismittari",
+   "left": [
+    {
+     "fig": "kalvo/multimeter",
+     "crop": "22 0 466 360",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy6/multimeter-breadboard.webp",
+     "alt": "Punainen ja musta mittapää koskettavat kytkentälevyä, jossa on vastus ja punainen LED.",
+     "f": false
+    },
+    {
+     "p": "Valitsin määrää, mitataanko **jännitettä** vai **virtaa**. Musta johto liittimeen COM."
+    }
+   ],
+   "notes": "Punainen johto: jännite ja pienet virrat liittimeen V mA, suuret virrat liittimeen 10 A. Käytettävän mittarin merkinnät ja käyttöohje tarkistetaan aina."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "Miten lukemat 1 ja 2 eroavat?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Paristo, lamppu ja vastus ovat peräkkäin. Virtamittari on ensin pariston ja lampun välissä (1), sitten lampun ja vastuksen välissä (2).",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-c"
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** lukemat ovat samat. Haarattomassa piirissä sama varaus kulkee kaikkien komponenttien läpi."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kohta 1 on pariston ja lampun välissä, kohta 2 lampun ja vastuksen välissä."
+  },
+  {
+   "type": "kokeile",
+   "id": "koe1",
+   "title": "Siirrä virtamittari lampun toiselle puolelle",
+   "poster": "kalvo/readings",
+   "notes": "Kolme paristoa, alue 200 mA. Kytkentä sarjaan ennen lamppua ja sarjaan lampun ja vastuksen väliin: kumpikin {n:sim-I-mA200:3} mA (simulaation mallin arvo). Lamppu ei kuluta virtaa."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kytkenta",
+   "title": "Näin mittarit kytketään",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Virtamittari** kytketään **sarjaan**: piiri avataan ja mittari asetetaan aukkoon.",
+     "f": false
+    },
+    {
+     "p": "**Jännitemittari** kytketään **rinnalle**: johdot kosketetaan komponentin kumpaankin napaan."
+    },
+    {
+     "p": "Haarattomassa piirissä virta on joka kohdassa sama."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-2/connections",
+     "crop": "20 4 560 338",
+     "f": false
+    }
+   ],
+   "notes": "Lamppu muuttaa sähköenergiaa valoksi ja hehkulangan sisäenergiaksi, mutta se ei kuluta virtaa."
+  },
+  {
+   "type": "pohdi",
+   "id": "johdot",
+   "title": "Johdot väärin päin: mitä näkyy?",
+   "left": [
+    {
+     "p": "Digitaalisen jännitemittarin punainen johto kosketetaan lampun siihen napaan, joka on **kauempana** pariston plusnavasta.",
+     "f": false
+    },
+    {
+     "p": "Lukema on **negatiivinen**, koska punainen johto ei ole plusnavan puoleisessa navassa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/reversed",
+     "f": false
+    }
+   ],
+   "notes": "Plusnapa on kuvassa pariston vasemmalla puolella."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "Mitä lampulle tapahtuu?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Virtamittari kytketään vahingossa lampun rinnalle.",
+     "f": false
+    },
+    {
+     "p": "Palaako lamppu kuten ennen, kirkkaammin vai ei ollenkaan? Perustele.",
+     "f": false
+    },
+    {
+     "p": "Lamppu **sammuu**: virta kulkee lähes kokonaan pienen resistanssin mittarin kautta lampun ohi. Tämä on **oikosulku**.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ammeter-across",
+     "f": false
+    }
+   ],
+   "notes": "Kuvan piirissä vastus rajoittaa virran noin 0,15 A:iin. Ilman vastusta virta voi kasvaa niin suureksi, että mittarin sulake palaa. Kun sulake on palanut, mittari on poissa piiristä ja lamppu syttyy uudelleen."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste3",
+   "title": "Jännitemittari sarjaan: mitä tapahtuu?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Piiri avataan ja jännitemittari asetetaan aukkoon. Sen resistanssi on hyvin suuri. Paristojen jännite on $4{,}5\\,\\text{V}$.",
+     "f": false
+    },
+    {
+     "p": "Palaako lamppu, ja mitä mittari näyttää?",
+     "f": false
+    },
+    {
+     "p": "Lamppu **sammuu**, ja mittari näyttää suunnilleen **pariston jännitteen**.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/volt-series",
+     "f": false
+    }
+   ],
+   "notes": "Mallin lukema on {n:sim-V-series:3} V. Rinnalle kytkettynä lampun jännite on {n:sim-UL:3} V."
+  },
+  {
+   "type": "kokeile",
+   "id": "koe2",
+   "title": "Jännitemittari rinnalle ja sarjaan",
+   "poster": "kalvo/across",
+   "notes": "Simulaatio alkaa virta-alueelta: vaihda valitsin ensin alueelle 20 V. Kolme paristoa, mallin arvot (30 Ω:n vastus sarjassa lampun kanssa). Lampun rinnalla {n:sim-UL:3} V: lamppu palaa, lukema on lampun jännite. Sarjassa {n:sim-V-series:3} V: lamppu ei pala, lukema on suunnilleen pariston jännite."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "resistanssi",
+   "title": "Mittari vaikuttaa piiriin",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Virtamittarin resistanssi on **hyvin pieni**.",
+     "f": false
+    },
+    {
+     "p": "Jännitemittarin resistanssi on **hyvin suuri**, esimerkiksi $10\\,\\text{M}\\Omega$."
+    },
+    {
+     "p": "Virtamittaria **ei saa** kytkeä jännitelähteen napojen rinnalle."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wrong",
+     "crop": "20 8 560 340",
+     "f": false
+    }
+   ],
+   "notes": "Koululaboratoriossa mittaukset tehdään opettajan ohjeistamilla turvallisilla pienjännitelähteillä."
+  },
+  {
+   "type": "tilanne",
+   "id": "alue",
+   "title": "Mikä mittausalue?",
+   "left": [
+    {
+     "fig": "kalvo/ranges",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "**Mittausalue** on suurin arvo, jonka mittari tällä asennolla näyttää. OL: arvo on yli alueen."
+    },
+    {
+     "p": "Mittaa **pienimmällä** alueella, jolle lukema mahtuu."
+    },
+    {
+     "p": "Kun suuruusluokkaa ei tiedetä, aloita **suurimmalta** alueelta."
+    }
+   ],
+   "notes": "Alueella 20 V näyttö näyttää enintään 19,99 V ja alueella 2 V enintään 1,999 V. Virtaa mitattaessa liian suuri virta polttaa mittarin sulakkeen."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "virheraja",
+   "title": "Yleismittarin virheraja",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Valmistaja ilmoittaa virherajan muodossa $\\pm(p + n\\ \\text{numeroa})$.",
+     "f": false
+    },
+    {
+     "math": "\\Delta x = p \\cdot x + n \\cdot r",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$x$",
+       "lukema"
+      ],
+      [
+       "$p$",
+       "prosenttiosuus"
+      ],
+      [
+       "$n$",
+       "numeroiden määrä"
+      ],
+      [
+       "$r$",
+       "resoluutio"
+      ]
+     ]
+    },
+    {
+     "p": "Tulos: $x \\pm \\Delta x$. Suhteellinen virheraja: $\\dfrac{\\Delta x}{x}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/limit",
+     "f": false
+    }
+   ],
+   "notes": "Resoluutio on näytön pienin askel. Virheraja on mittarin oma, ei koko mittauksen epävarmuus. Prosenttiosuus sijoitetaan desimaalilukuna: 0,5 % = 0,005."
+  },
+  {
+   "type": "pohdi",
+   "id": "osat",
+   "title": "Kumpi virherajan osa on suurempi?",
+   "left": [
+    {
+     "p": "Alueella $2\\,\\text{V}$ lukema on $0{,}100\\,\\text{V}$ ja resoluutio $0{,}001\\,\\text{V}$. Virheraja on $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$.",
+     "f": false
+    },
+    {
+     "math": "p \\cdot x = 0{,}005 \\cdot 0{,}100\\,\\text{V} = 0{,}0005\\,\\text{V}",
+     "f": "v"
+    },
+    {
+     "math": "n \\cdot r = 2 \\cdot 0{,}001\\,\\text{V} = 0{,}002\\,\\text{V}",
+     "f": "v"
+    },
+    {
+     "p": "**Numeroiden osa** on suurempi.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/small",
+     "f": false
+    }
+   ],
+   "notes": "Anna ensin arvata ilman laskinta."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Lampun jännite kahdella alueella",
+   "box": "Esimerkki",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Lampun jännite mitataan kahdesti: alueella $20\\,\\text{V}$ näyttö näyttää $1{,}50\\,\\text{V}$ ja alueella $2\\,\\text{V}$ $1{,}500\\,\\text{V}$. Virheraja on $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuri on lukeman virheraja kummallakin alueella?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kumpi alue kannattaa valita?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-displays",
+     "f": false
+    }
+   ],
+   "notes": "Resoluutiot luetaan näytöltä: 0,01 V ja 0,001 V."
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk",
+   "title": "Ratkaisu: kaksi aluetta",
+   "box": "Ratkaisu",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Sijoitetaan $\\Delta U = p \\cdot U + n \\cdot r$"
+    },
+    {
+     "math": "\\Delta U_{20} = 0{,}005 \\cdot 1{,}50\\,\\text{V} + 2 \\cdot 0{,}01\\,\\text{V} = {n:ex-d20:3}\\,\\text{V}"
+    },
+    {
+     "math": "\\Delta U_2 = 0{,}005 \\cdot 1{,}500\\,\\text{V} + 2 \\cdot 0{,}001\\,\\text{V} = {n:ex-d2:2}\\,\\text{V}"
+    },
+    {
+     "h": "b) Verrataan virherajoja"
+    },
+    {
+     "p": "Alue $2\\,\\text{V}$: virheraja on noin **kolmasosa**."
+    },
+    {
+     "answer": "$1{,}50\\,\\text{V} \\pm {n:ex-d20-r:1}\\,\\text{V}$ ja $1{,}500\\,\\text{V} \\pm {n:ex-d2-r:2}\\,\\text{V}$; valitaan $2\\,\\text{V}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bands",
+     "crop": "14 0 624 306",
+     "f": "kuva"
+    }
+   ],
+   "notes": "Suhteelliset virherajat pyöristetyistä arvoista {n:ex-rel20-r:1} % ja {n:ex-rel2-r:2} %. Prosenttiosa on molemmilla {n:ex-check:2} V; ero tulee numeroiden osuudesta."
+  },
+  {
+   "type": "pohdi",
+   "id": "suuri",
+   "title": "Voiko pieneen lukemaan luottaa?",
+   "left": [
+    {
+     "p": "Alueella $10\\,\\text{A}$ näyttö näyttää $0{,}02\\,\\text{A}$. Virheraja on $\\pm(2{,}0\\,\\% + 3\\ \\text{numeroa})$.",
+     "f": false
+    },
+    {
+     "math": "\\Delta I = 0{,}020 \\cdot 0{,}02\\,\\text{A} + 3 \\cdot 0{,}01\\,\\text{A} \\approx {n:siirto-d:1}\\,\\text{A}",
+     "f": "v"
+    },
+    {
+     "p": "Virheraja on **suurempi kuin lukema**: tulos on lähes arvaus.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/big",
+     "f": false
+    }
+   ],
+   "notes": "Luvun LED alueella 200 mA: lukema 18,6 mA ja virheraja noin {n:siirto-mA200-d:1} mA eli {n:siirto-mA200-rel:2} %. Paluu alkukysymykseen: miksi mittarit kytketään eri tavoin?"
+  }
+ ]
+}

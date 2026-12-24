@@ -151,7 +151,7 @@ $$. Tulos on noin viidesosa deuteriumin ja tritiumin fuusion energiasta, mikä o
 
 **Periaate:** Yksi reaktio vapauttaa massaeroa vastaavan energian $Q$ ja kuluttaa yhden deuterium- ja yhden tritiumatomin. Energia massayksikköä kohti on yhden reaktion energia jaettuna yhden reaktion polttoaineen massalla.
 
-**Kaava:** $Q = \Delta m\,c^2$ ja $E = Q$ josta $$
+**Kaava:** $Q = \Delta m\,c^2$ ja $E = Q$, josta $$
 
 \begin{aligned}
 
@@ -534,12 +534,12 @@ Perustelu, että sidosenergia vapautuu ytimen jakautuessa, on virheellinen: sido
 
 **Sijoitus:** a) $T_{1/2} = \dfrac{\ln 2}{0{,}02285\,\tfrac{1}{\text{a}}} = 30{,}3\,\text{a}$. b) $t = \dfrac{1}{0{,}02285\,\tfrac{1}{\text{a}}}\ln\dfrac{30\,060}{100} = 43{,}77\,\text{a} \cdot 5{,}706 = 249{,}7\,\text{a}$. c) Plutonium-239:n aktiivisuus pienenee puoleen vasta $24\,100$ vuodessa, joten $250$ vuodessa se on pienentynyt vain noin $1\,\%$: $\left(\tfrac{1}{2}\right)^{250/24100} = 0{,}993$.
 
-**Vastaus:** $250\,\text{a}$ kohdan b) tuloksena (ekstrapolointi ulottuu $50$ vuodesta $250$ vuoteen); puoliintumisaika on $30\,\text{a}$ ja kaksi merkitsevää numeroa riittää, koska suoran sovitus on epätarkka. Kohdassa c) perustelu: noin $250$ vuoden jälkeen aktiivisuuden määräävät pitkäikäiset nuklidit, kuten plutonium-239, jonka aktiivisuus pienenee vain hitaasti. Plutonium-239:n oma aktiivisuus pienenee tuhannesosaan vasta noin $240\,000$ vuodessa (tehtävä L3-03), ja siksi polttoaine eristetään Onkaloon pitkäksi aikaa.
+**Vastaus:** $250\,\text{a}$ kohdan b) tuloksena (ekstrapolointi ulottuu $50$ vuodesta $250$ vuoteen); puoliintumisaika on $30\,\text{a}$ ja kaksi merkitsevää numeroa riittää, koska suoran sovitus on epätarkka. Kohdassa c) perustelu: noin $250$ vuoden jälkeen aktiivisuuden määräävät pitkäikäiset nuklidit, kuten plutonium-239, jonka aktiivisuus pienenee vain hitaasti. Plutonium-239:n oma aktiivisuus pienenee tuhannesosaan vasta noin $240\,000$ vuodessa, ja siksi polttoaine eristetään Onkaloon pitkäksi aikaa.
 
 **Järkevyys:** Taulukossa aktiivisuus on $30$ vuodessa $15\,050$ eli noin puolet alkuarvosta $30\,000$, joten puoliintumisaika on noin $30\,\text{a}$. Kahdeksan puoliintumisaikaa pienentää aktiivisuuden tekijällä $2^{8} = 256$, ja $30\,000 : 256 \approx 117$, joten $100\,\tfrac{\text{TBq}}{\text{t}}$ saavutetaan noin $250\,\text{a}$ kuluttua. Malli kuvaa vain fissiotuotteita.
 
 ## fy8-11-L3-05
-**Annettu:** (tehtävä jatkaa tehtävää L3-01 toisella reaktorilla) nettosähköteho $P_\text{s} = 507\,\text{MW}$, hyötysuhde $\eta = 0{,}33$, käyttöaika $92\,\%$ vuodesta ($365\,\text{d}$), fission energia $Q = 200\,\text{MeV}$, $m_\text{U} = 235{,}0439282\,\text{u}$, $1\,\text{u} = 1{,}66054 \cdot 10^{-27}\,\text{kg}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$, kivihiilen lämpöarvo $29\,\tfrac{\text{MJ}}{\text{kg}}$
+**Annettu:** (toinen reaktori) nettosähköteho $P_\text{s} = 507\,\text{MW}$, hyötysuhde $\eta = 0{,}33$, käyttöaika $92\,\%$ vuodesta ($365\,\text{d}$), fission energia $Q = 200\,\text{MeV}$, $m_\text{U} = 235{,}0439282\,\text{u}$, $1\,\text{u} = 1{,}66054 \cdot 10^{-27}\,\text{kg}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$, kivihiilen lämpöarvo $29\,\tfrac{\text{MJ}}{\text{kg}}$
 
 **Kysytty:** a) lämpöteho $P_\text{th}$ ja jäähdytysveteen siirtyvä teho $P_\text{jäte}$, b) vuodessa fissioituva uraani-235:n massa $m$, c) vastaavan kivihiilen massa
 
@@ -617,5 +617,5 @@ Kohdassa c) tarvittaisiin noin $1{,}5$ miljoonaa tonnia kivihiiltä: ydinreaktio
 
 **Vastaus:** $50\,\text{h}$, kaksi merkitsevää numeroa kuten luetussa puoliintumisajassa $5{,}0\,\text{h}$.
 
-**Järkevyys:** $2^{10} = 1024 \approx 1000$, joten tarvitaan noin kymmenen puoliintumisaikaa eli noin $50\,\text{h}$. Kuvan loppuun, kohtaan $20\,\text{h}$, mennessä aktiivisuus on vasta $\tfrac{1}{16}$ alkuarvosta, noin $45\,\text{kBq}$. Tämä nuklidi olisi turvallinen parissa vuorokaudessa, mutta plutonium-239:n puoliintumisaika on $24\,100\,\text{a}$, jolloin sama pieneneminen vie noin $240\,000\,\text{a}$ (tehtävä L3-03). Siksi pitkäikäinen jäte eristetään Onkaloon.
+**Järkevyys:** $2^{10} = 1024 \approx 1000$, joten tarvitaan noin kymmenen puoliintumisaikaa eli noin $50\,\text{h}$. Kuvan loppuun, kohtaan $20\,\text{h}$, mennessä aktiivisuus on vasta $\tfrac{1}{16}$ alkuarvosta, noin $45\,\text{kBq}$. Tämä nuklidi olisi turvallinen parissa vuorokaudessa, mutta plutonium-239:n puoliintumisaika on $24\,100\,\text{a}$, jolloin sama pieneneminen vie noin $240\,000\,\text{a}$. Siksi pitkäikäinen jäte eristetään Onkaloon.
 

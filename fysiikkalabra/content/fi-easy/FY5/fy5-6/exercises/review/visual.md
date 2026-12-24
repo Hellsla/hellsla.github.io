@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c1006fe049825d83
+CONTENT-HASH: 2d9fcc47ace00ee0
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta review of the fi-easy exercise set since the previous visual report (source diff read).
-- Cards 6-6 and 6-23 at 390 px, all open: feedback, solution chain with three decimals, 89 % consistent.
+- Delta: voima-maa-astronautti (L2-04), easy Finnish, standalone captures at 360 and 1280 px: label F ≈ 650 N without overline, clear of arrows, nothing clipped.
+- Air-resistance sentences and figure descriptions read in the diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

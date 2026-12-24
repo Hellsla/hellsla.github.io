@@ -55,8 +55,8 @@ Valitsimen jälkeen kaikilla ioneilla on sama nopeus, joten radan säde on suora
 **Kaava:** $$\begin{aligned} F_\text{m} &= m a_\text{r} \\ evB &= \dfrac{m_{11} v^2}{r} \\ B &= \dfrac{m_{11} v}{e r} \\ r_{10} &= \dfrac{m_{10} v}{eB} = \dfrac{m_{10}}{m_{11}}\,r \\ \Delta x &= 2r - 2r_{10} = 2(r - r_{10}) \end{aligned}$$
 **Muunnokset:** $r = 40{,}0\,\text{cm} = 0{,}400\,\text{m}$
 **Sijoitus:** $mv = 1{,}8281 \cdot 10^{-26}\,\text{kg} \cdot 7{,}251 \cdot 10^{5}\,\text{m/s} = 1{,}3256 \cdot 10^{-20}\,\text{kg} \cdot \text{m/s}$, joten $B = \dfrac{1{,}3256 \cdot 10^{-20}\,\text{kg} \cdot \text{m/s}}{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 0{,}400\,\text{m}} = 0{,}2069\,\text{T}$. Boori-10-ionien säde on $r_{10} = \dfrac{1{,}6627}{1{,}8281} \cdot 0{,}400\,\text{m} = 0{,}3638\,\text{m}$, joten $\Delta x = 2 \cdot (0{,}400\,\text{m} - 0{,}3638\,\text{m}) = 0{,}0724\,\text{m}$
-**Vastaus:** Kentän on oltava $B \approx 0{,}207\,\text{T}$ ja $\Delta x \approx 7{,}2\,\text{cm}$: boori-10-ionit osuisivat seinään noin $7\,\text{cm}$ lähemmäs ionien tulokohtaa kuin rako. Kentässä kolme merkitsevää numeroa kuten lähtötiedoissa; etäisyys on kahden lähes yhtä suuren luvun erotus, joten siihen jää kaksi.
-**Järkevyys:** Kenttä on samaa suuruusluokkaa kuin tavallisen sähkömagneetin kenttä. Massat eroavat noin $9\,\%$, joten säteetkin eroavat noin $9\,\%$ eli noin $3{,}6\,\text{cm}$, ja halkaisijat kaksinkertaisen määrän. Ero on paljon raon kokoa suurempi, joten magneetti erottaa isotoopit varmasti.
+**Vastaus:** Kentän on oltava $B \approx 0{,}207\,\text{T}$. Etäisyys on $\Delta x \approx 7{,}2\,\text{cm}$: boori-10-ionit osuisivat seinään noin $7\,\text{cm}$ lähemmäs ionien tulokohtaa kuin rako. Kentässä kolme merkitsevää numeroa kuten lähtötiedoissa; etäisyys on kahden lähes yhtä suuren luvun erotus, joten siihen jää kaksi.
+**Järkevyys:** Kenttä on samaa suuruusluokkaa kuin tavallisen sähkömagneetin kenttä. Massat eroavat noin $9\,\%$, joten säteetkin eroavat noin $9\,\%$ eli noin $3{,}6\,\text{cm}$, ja halkaisijat kaksinkertaisen määrän. Magneetti erottaa isotoopit, kun rako on selvästi tätä eroa kapeampi.
 
 ### e)
 **Kysytty:** voiko analysointimagneetin jättää pois, kun ionien liike-energia vaihtelee kiihdytyksen jälkeen jopa $10\,\%$
@@ -113,7 +113,7 @@ Silloin sen liike-energia on $\tfrac{1}{2} m_{10} v^2$, kun boori-11-ionin on $\
 **Muunnokset:** Vastaus muutetaan lopuksi kilometreiksi tunnissa: $1\,\text{m/s} = 3{,}6\,\text{km/h}$.
 **Sijoitus:** $v_\text{min} = 5{,}236\,\text{m/s} \cdot \dfrac{6{,}0\,\text{V}}{9{,}90\,\text{V}} = 3{,}17\,\text{m/s} = 3{,}17 \cdot 3{,}6\,\text{km/h} = 11{,}4\,\text{km/h}$
 Tarkka raja on $11{,}4\,\text{km/h}$; $11\,\text{km/h}$ ei riitä, joten pyöristetään ylöspäin.
-**Vastaus:** $v_\text{min} \approx 3{,}2\,\text{m/s} \approx 12\,\text{km/h}$, kaksi merkitsevää numeroa kuten lähtötiedoissa.
+**Vastaus:** Vauhdin on oltava vähintään noin $12\,\text{km/h}$ ($3{,}2\,\text{m/s}$ ennen pyöristystä ylös). Kaksi merkitsevää numeroa kuten lähtötiedoissa.
 **Järkevyys:** Tulos on hidasta pyöräilyä mutta reippaampaa kuin kävely, joten kävelyvauhdilla valo jää himmeäksi. Oletus on kuitenkin karkea: kun valo on päällä, käämissä kulkee virta ja osa jännitteestä jää käämiin itseensä, joten valo saa vähemmän kuin tyhjäkäynnin jännitteen. Todellinen pienin vauhti on siksi jonkin verran suurempi.
 
 ### d)
@@ -192,7 +192,7 @@ $\approx 5{,}2\,\text{MW}$.
 **Periaate:** Häviöteho on $P_\text{h} = RI^2$. Kun jännite on $20\,\text{kV}$, virta on aina $300\,\text{A}$, joten ainoa keino pienentää häviötä on pienentää resistanssia. Resistanssi on kääntäen verrannollinen poikkipinta-alaan, ja johtimien massa on suoraan verrannollinen niiden tilavuuteen.
 **Mallivastaus:** *Tarvittava paksuus.* Jotta häviö olisi sama kuin $110\,\text{kV}$:n johdossa, resistanssin on oltava $846\,\text{kW} : 28{,}0\,\text{kW} \approx 30$ kertaa pienempi. Poikkipinta-alan on siis oltava $30{,}25 \cdot 150\,\text{mm}^2 \approx 4500\,\text{mm}^2$. Umpinaisen pyöreän johtimen halkaisija olisi $2\sqrt{4{,}5 \cdot 10^{-3}\,\text{m}^2 : \pi} \approx 7{,}6\,\text{cm}$.
 
-*Alumiinin määrä.* Nykyisten johtimien massa on $m = \rho l A = 2700\,\text{kg/m}^3$ $\cdot\, 5{,}0 \cdot 10^{4}\,\text{m}$ $\cdot\, 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. Paksujen johtimien massa olisi $30$-kertainen, noin $610\,\text{t}$. Pylväiden pitäisi kantaa tämä kaikki.
+*Alumiinin määrä.* Nykyisten johtimien massa on $m = \rho_\text{Al} l A = 2700\,\text{kg/m}^3$ $\cdot\, 5{,}0 \cdot 10^{4}\,\text{m}$ $\cdot\, 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. Paksujen johtimien massa olisi $30$-kertainen, noin $610\,\text{t}$. Pylväiden pitäisi kantaa tämä kaikki.
 
 *Miksi jännite kannattaa nostaa.* Jännitteen nostaminen pienentää virtaa samassa suhteessa, ja häviö riippuu virran neliöstä: $5{,}5$-kertainen jännite pienentää häviön noin $30$:nteen osaan. Paksumpi johdin pienentää häviötä vain samassa suhteessa kuin poikkipinta-ala kasvaa, joten saman tuloksen saamiseksi johdinta on paksunnettava $30$-kertaisesti.
 
@@ -228,6 +228,7 @@ Näin suuri virta on mahdollinen vain lähellä sähköasemaa, jossa johdon resi
 - c-kohdassa voi verrata jännitehäviötä suoraan sallittuun poikkeamaan $0{,}10 \cdot 20\,\text{kV} = 2{,}0\,\text{kV}$. Täyttää rastin *Kirjoitin johtopäätöksen, joka vastaa kysymykseen ja …*.
 - d-kohdassa riittää arvio, joka perustuu siihen, että poikkipinta-alan ja massan on oltava noin $30$-kertaiset. Täyttää rastit *Kirjoitin, että resistanssin pitäisi olla noin …* ja *Kirjoitin, että johtimien massa kasvaisi samalla …*.
 - e-kohdan oikosulkuvoiman voi laskea normaalikäytön voimasta virtojen suhteen neliöllä: $\dfrac{F}{l} = 0{,}012\,\text{N/m} \cdot (8000 : 300)^2$ $\approx 8{,}5\,\text{N/m}$. Täyttää rastin *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …*.
+- e-kohdassa myös muu perusteltu vertailukohta voiman suuruudelle hyväksytään.
 
 ### Yleisiä virheitä
 - Johdon pituudeksi otetaan $25\,\text{km}$, vaikka virtapiirissä on kaksi johdinta, jolloin resistanssi ja häviöt ovat puolet liian pienet.
@@ -248,7 +249,7 @@ Näin suuri virta on mahdollinen vain lähellä sähköasemaa, jossa johdon resi
 **Kaava:** $\lambda_\text{max} T = b$, josta $T = \dfrac{b}{\lambda_\text{max}}$. Celsiusasteina lämpötilan lukuarvo on $273$ pienempi kuin kelvineinä.
 **Muunnokset:** $\lambda_\text{max} = 2{,}0\,\mu\text{m} = 2{,}0 \cdot 10^{-6}\,\text{m}$
 **Sijoitus:** $T = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{2{,}0 \cdot 10^{-6}\,\text{m}} = 1449\,\text{K}$, joten $t = (1449 - 273)\,{}^\circ\text{C} \approx 1176\,{}^\circ\text{C}$
-**Vastaus:** Aihion lämpötila on $T \approx 1450\,\text{K}$ eli $t \approx 1180\,{}^\circ\text{C}$, kolme merkitsevää numeroa, koska huippu on ruudukon viivalla; lukutarkkuuden vaikutus arvioidaan d-kohdassa.
+**Vastaus:** Aihion pinnan lämpötila on $T \approx 1450\,\text{K}$ eli $t \approx 1180\,{}^\circ\text{C}$, kolme merkitsevää numeroa, koska huippu on ruudukon viivalla; lukutarkkuuden vaikutus arvioidaan d-kohdassa.
 **Järkevyys:** Kuumavalssattava teräs on tyypillisesti noin $1100$–$1250\,{}^\circ\text{C}$:n lämpötilassa, ja se hehkuu oranssinpunaisena, kuten tuloksen mukaan kuuluu. Lämpötila on selvästi teräksen sulamispistettä, noin $1500\,{}^\circ\text{C}$, pienempi, kuten pitää, koska aihio on kiinteä.
 
 ### b)
@@ -271,9 +272,9 @@ Päätypinta on kohtisuorassa sivupintaa vastaan, joten päätypinnan normaali o
   <foreignObject x="465" y="240.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{kuori } n_2$</div></foreignObject>
   <foreignObject x="477" y="185.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{ydin } n_1$</div></foreignObject>
   <foreignObject x="60" y="95.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{ilma}$</div></foreignObject>
-  <foreignObject x="108" y="187.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\theta$</div></foreignObject>
-  <foreignObject x="270" y="151.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\beta$</div></foreignObject>
-  <foreignObject x="366" y="139.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\alpha_\text{r}$</div></foreignObject>
+  <foreignObject x="103" y="183" width="25" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:32px">$\theta$</div></foreignObject>
+  <foreignObject x="282" y="147" width="25" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:32px">$\beta$</div></foreignObject>
+  <foreignObject x="358" y="139" width="41" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:32px">$\alpha_\text{r}$</div></foreignObject>
 </svg>
 
 **Kaava:** $$\begin{aligned} n_1 \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \dfrac{n_2}{n_1} \\ 1{,}00 \cdot \sin\theta &= n_1 \sin\beta \\ \beta &= 90^\circ - \alpha_\text{r} \\ \sin\theta &= n_1 \sin(90^\circ - \alpha_\text{r}) \\ \theta &= \arcsin\bigl(n_1 \sin(90^\circ - \alpha_\text{r})\bigr) \end{aligned}$$
@@ -298,7 +299,7 @@ Päätypinta on kohtisuorassa sivupintaa vastaan, joten päätypinnan normaali o
 **Kysytty:** ohuimman heijastusta vähentävän kalvon paksuus $d$ ja onko vihertävä heijastus merkki väärästä kalvosta
 **Periaate:** Kalvon ylä- ja alapinnasta heijastuneet aallot interferoivat.
 
-Kun valo tulee kohtisuoraan, alapinnasta heijastunut aalto kulkee lisämatkan $2d$ kalvossa, jossa aallonpituus on $\lambda : n$, joten matkaero on $2nd$ ilman aallonpituuksina. Kumpikin heijastus tapahtuu suuremman taitekertoimen ainetta vasten ($1{,}00 \to 1{,}38 \to 1{,}50$), joten kumpikin kääntää aallon ja käännökset kumoavat toisensa.
+Kun valo tulee kohtisuoraan, alapinnasta heijastunut aalto kulkee lisämatkan $2d$ kalvossa, jossa aallonpituus on $\lambda : n$, joten matkaero on $2nd$ ilman aallonpituuksina. Kumpikin heijastus tapahtuu suuremman taitekertoimen ainetta vasten ($1{,}00 \to 1{,}38 \to 1{,}50$), joten kumpikin kääntää aallon vaiheen ja käännökset kumoavat toisensa.
 
 Silloin aallot heikentävät toisiaan, kun $2nd = (k + \tfrac{1}{2})\lambda$, ja vahvistavat toisiaan, kun $2nd = k\lambda$. Ohuin heikentävä kalvo saadaan arvolla $k = 0$.
 **Kaava:** $$\begin{aligned} \Delta s &= 2nd \\ \Delta s &= \tfrac{1}{2}\lambda \\ 2nd &= \tfrac{1}{2}\lambda \\ d &= \dfrac{\lambda}{4n} \end{aligned}$$
@@ -322,7 +323,7 @@ Näkyvän valon alueella se on kaksi kertaa $500\,\text{nm}$, joten vihertävä 
 - c-kohdassa taitekertoimet vaihdetaan rajakulman lausekkeessa, jolloin sinin arvoksi tulee yli $1$.
 - d-kohdassa todetaan pyrometrin näyttävän väärin vertaamatta eroa mittauksen epävarmuuteen.
 - d-kohdassa sanotaan, että mustaa kappaletta heikompi säteily siirtää huippua, vaikka huippu siirtyy vain, jos säteilykyky riippuu aallonpituudesta.
-- e-kohdassa oletetaan, että vain toinen heijastus kääntää aallon kuten saippuakalvossa, jolloin paksuudeksi saadaan kaksinkertainen $\lambda : (2n) \approx 725\,\text{nm}$.
+- e-kohdassa oletetaan, että vain toinen heijastus kääntää aallon vaiheen kuten saippuakalvossa, jolloin paksuudeksi saadaan kaksinkertainen $\lambda : (2n) \approx 725\,\text{nm}$.
 - e-kohdassa taitekerroin unohdetaan, jolloin paksuudeksi saadaan $\lambda : 4 = 500\,\text{nm}$.
 
 ## fy7-s5
@@ -454,7 +455,7 @@ $$ ja $$
 \end{aligned}
 $$. Aallonpituuden epävarmuus on siis noin $\pm 3\,\text{nm}$, eli $\lambda = (589 \pm 3)\,\text{nm}$. Myös hilavakiossa on pieni epävarmuus, joka vain kasvattaa tätä.
 
-*Päätelmän arviointi.* Heliumin viiva $587{,}56\,\text{nm}$ ja natriumin viivat $588{,}99\,\text{nm}$ ja $589{,}59\,\text{nm}$ ovat kaikki välillä $586$–$592\,\text{nm}$. Heliumin ja natriumin ero, noin $1{,}4\,\text{nm}$, on epävarmuutta pienempi. Kulmina ero on vain $20{,}64^\circ$ ja $20{,}70^\circ$ eli noin $0{,}05^\circ$, mikä on alle goniometrin lukematarkkuuden.
+*Päätelmän arviointi.* Heliumin viiva $587{,}56\,\text{nm}$ ja natriumin viivat $588{,}99\,\text{nm}$ ja $589{,}59\,\text{nm}$ ovat kaikki välillä $586$–$592\,\text{nm}$. Heliumin ja natriumin ero, noin $1{,}4\,\text{nm}$, on epävarmuutta pienempi. Maksimit ovat kulmissa $20{,}64^\circ$ ja $20{,}70^\circ$, joten eroa on vain noin $0{,}05^\circ$, mikä on alle goniometrin lukematarkkuuden.
 
 Mittaus ei siis erota natriumia heliumista, eikä ryhmän päätelmä ole perusteltu tällä mittauksella. Lampussa voi olla natriumia, mutta se ei seuraa tästä mittauksesta.
 
@@ -462,7 +463,7 @@ Mittaus ei siis erota natriumia heliumista, eikä ryhmän päätelmä ole perust
 
 Toisessa kertaluvussa heliumin ja natriumin maksimit ovat kulmissa $44{,}84^\circ$ ja $44{,}98^\circ$, eli ero on noin $0{,}14^\circ$, lähes kolminkertainen ensimmäiseen kertalukuun verrattuna, ja epävarmuus aallonpituudessa on noin $\pm 1\,\text{nm}$. Toinen kertaluku helpottaisi erottamista, mutta yksinään se riittää vain niukasti: kulmaero on vain hieman lukematarkkuutta $0{,}1^\circ$ suurempi, ja $\pm 1\,\text{nm}$ on lähes yhtä suuri kuin viivojen väli $1{,}4\,\text{nm}$.
 
-Siksi tarvitaan lisäksi tiheämpi hila, jossa kulmat ovat suurempia, tai tarkempi goniometri. Lisäksi kulman voi mitata keskimaksimin molemmin puolin ja käyttää puolta niiden välisestä kulmasta, mikä poistaa hilan kallistuksen aiheuttaman virheen.
+Siksi tarvitaan lisäksi tarkempi goniometri tai tiheämpi hila, jossa kulmat ovat suurempia (toinen kertaluku näkyy vain, kun viivoja on alle noin $850$ millimetrillä). Lisäksi kulman voi mitata keskimaksimin molemmin puolin ja käyttää puolta niiden välisestä kulmasta, mikä pienentää hilan kallistuksen aiheuttamaa virhettä.
 
 ### e)
 **Kysytty:** onko jompikumpi havainto väärin, kun prismassa violetti ja hilassa punainen poikkeaa eniten

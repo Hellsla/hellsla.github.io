@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 656ee0531a5364a1
+CONTENT-HASH: 52c1d105906272c9
 
 ## Blocking
-None. The earlier finding is fixed: fy7-s4 e now refers to the peak "(part a)" without giving 2.0 µm, and the solution marks the value as coming from part a.
+None.
 
 ## Polish
-- solutions.md s2 c: "$v_\text{min} \approx 3.2\,\text{m/s} \approx 12\,\text{km/h}$" (3.2 m/s is 11.5 km/h; same in the tasks.json detail) -> "$v_\text{min} \approx 11.4\,\text{km/h}$, so at least $12\,\text{km/h}$".
-- solutions.md s2 c: "The exact limit is" -> "The calculated limit is"; the estimate is rough.
-- fy7-s4 c still names total internal reflection and the critical angle in the prompt.
-- docs/coverage/FY7.md: thin evidence for making a graph from data (only fy7-s5 a).
+None.
 
 ## Checked
-Full read (earlier round) + delta f60eb315eb..HEAD: s1 a and d solution text; s2 a answer, s2 c answer, tolerance, rubric detail and accepted range; s3 statement, a, b, c wording; s4 a, c answers and e statement and Given; s5 b answer. s2 c still agrees: limit 11.4 km/h, accepted 11.4–12.6 km/h. No figure changed; the built Sovella page was not present, so the changed text was read from source only.
+Delta review of the polish edits (git diff origin/main, list items 34-54) and their context only; unchanged material not re-reviewed, earlier findings not reassessed. English: tasks, solutions and figure-description diff (s1-s5). The new criterion detail for s1 a, the right-hand-rule requirement, the s2 c answer sentence, the accepted alternative in s3 e and the s5 d conclusions make the rubrics and solutions clearer and disclose nothing before self-assessment. The voltage symbol e is now consistent. Figure changes (larger angle labels, moved band label) judged from source and coordinates only; not viewed rendered. The spectrum label position tweak was then checked in the figure source diff.

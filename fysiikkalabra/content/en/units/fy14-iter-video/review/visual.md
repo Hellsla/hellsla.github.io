@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d92dad30b529c5ec
+CONTENT-HASH: e00d58fd02f332d8
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] unit.md table, tritium cell — says "comes from fission reactors today" while the feedback in fx-iv-claims says "comes mainly from" — add "mainly" to the cell (for science).
+- none
 
 ## Checked
-- Delta review (diff against origin/main, working tree), not a full review.
-- Two changed table cells and the tritium feedback in fx-iv-claims.
-- English-only build of the working tree, opened at 390 and 1280 px; no KaTeX errors and no horizontal overflow.
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Claims table at both widths: the tritium cell with "mainly" wraps cleanly (the earlier Polish item is resolved).
+
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

@@ -180,3 +180,24 @@ ja sivunvaihto pysyvät ennallaan. Toteutetaan vain, jos opettaja haluaa.
 - Moottori (`kalvot.js`, jaettu esitysten kanssa): Home ja End eivät kutsu `preventDefault`ia; korjataan moottorin
   omassa muutoksessa. 1280×720:lla tekstit pienenevät kalvon mukana (leipäteksti noin 26 px); testi vaatii vähintään
   15 px.
+
+## Englanti ja FY9 (opettaja 23.12., B 809 ja B 810: "Kalvot pitää olla myös en")
+
+- Tekstit: `content/en/<KURSSI>/<luku>/kalvot.json`; sama rakenne, `id`:t, kalvomäärä, kynät, `calc` ja kuvaviittaukset kuin
+  suomeksi; desimaalipiste käsin kirjoitetuissa luvuissa (`{n:…}`-luvut saavat sen itsestään). Oma `box` ja `alt` käännetään.
+- Kuvien sanat: `kalvot_figures.json` saman luvun `content/en/…`-kansiossa, `{"suomi": "English"}`: `\text{…}`:n sisältö ja
+  kuvien kuvaukset. Luvun `figures.json` luetaan myös; sitä ei muuteta. Jos `kalvot_figures.py` etsii suomenkielistä tekstiä
+  SVG:stä, se etsii `figlib.TEXTS.get(teksti, teksti)`.
+- Pohjan omat sanat (laatikoiden nimet, vastaus, kynän teksti, simulaatio, noscript) tulevat kielen mukaan skriptistä.
+- Osoite `kalvot/<luku>-en.html`; opettajan hakemistosivulla molemmat kielet.
+- FY9: `content/<kieli>/units/<yksikkö>/kalvot.json`, kuvat `lessons/units/<yksikkö>/figures.py` (`"<yksikkö>/nimi"`) ja
+  `kalvot_figures.py` (`"kalvo/nimi"`). Kokeile-kalvo nimeää simulaation luvun: `"sim": "fy4-3"`.
+- Testi: jokaisella en-sarjalla on suomenkielinen pari, samat kalvot ja kynät; kurssilla, jolla on en-sarjoja, on ne kaikissa
+  luvuissa; kaikki kuvasanat on käännetty; kalvolle ei jää suomea; yksikään nimiö ei leikkaudu kuvan reunaan.
+- **Voimakuviot (opettaja B 815, sanatarkasti):** "Huom voimia ei piirretä irti kappaleista". Voimanuoli alkaa kappaleesta;
+  nopeus ja kiihtyvyys saavat olla erillään.
+- **Työntävät voimat (opettaja B 820, tapa A):** työntö-, paine- ja vastusvoiman nuolen kärki koskettaa kappaletta
+  ulkopuolelta, ΣF kappaleen viereen, muut voimat alkavat kappaleesta.
+- **Ei valkoista taustaa (opettaja B 825, sanatarkasti):** "En halua valkoistq taustaa kalvojen kuviib". Kuvien,
+  vaihtoehtokorttien ja simulaatiokehyksen alla näkyy kalvon paperi; kalvot ovat aina vaaleat. Kuvaan ei piirretä
+  valkoista taustapintaa (testi kaatuu); valkoiset esineet ja paperit ovat sallittuja.

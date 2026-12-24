@@ -217,6 +217,73 @@ def model_fbd():
     return f.svg()
 
 
+# The force diagrams of the orbit solutions: body, illative (acts on), genitive of the central body, label under the centre
+ORBIT = {
+    "voima-maa-satelliitti": ("satelliitti", "satelliittiin", "Maan", "Maan keskipiste"),
+    "voima-kuu-luotain": ("luotain", "luotaimeen", "Kuun", "Kuun keskipiste"),
+    "voima-mars-luotain": ("luotain", "luotaimeen", "Marsin", "Marsin keskipiste"),
+    "voima-mars-satelliitti": ("satelliitti", "satelliittiin", "Marsin", "Marsin keskipiste"),
+    "voima-mars-phobos": ("Phobos", "Phobokseen", "Marsin", "Marsin keskipiste"),
+    "voima-jupiter-io": ("Io", "Ioon", "Jupiterin", "Jupiterin keskipiste"),
+    "voima-jupiter-kuu": ("kuu", "kuuhun", "Jupiterin", "Jupiterin keskipiste"),
+    "voima-aurinko-maa": ("Maa", "Maahan", "Auringon", "Auringon keskipiste"),
+    "voima-aurinko-kappale": ("kappale", "kappaleeseen", "Auringon", "Auringon keskipiste"),
+    "voima-aurinko-planeetta": ("planeetta", "planeettaan", "Auringon", "Auringon keskipiste"),
+    "voima-tahti-planeetta": ("planeetta", "planeettaan", "tähden", "tähden keskipiste"),
+    "voima-maa-kuu": ("Kuu", "Kuuhun", "Maan", "Maan keskipiste"),
+    "voima-maa-astronautti": ("astronautti", "astronauttiin", "Maan", "Maan keskipiste"),
+    "voima-maa-asema": ("asema", "asemaan", "Maan", "Maan keskipiste"),
+    "voima-maa-ihminen": ("ihminen", "ihmiseen", "Maan", "Maan keskipiste"),
+}
+
+
+def _orbit_fbd(fid, label, body, centre, force=r"\overline{F}", lab=(26, -8)):
+    """One force, the gravitational force towards the centre; velocity along the tangent, acceleration towards the centre."""
+    f = Fig(fid, 360, label)
+    d = FBD(f, 1, body=(290, 80, 100, 44), a_dir=(0, -1))
+    d.force("F", (0, -170), (290, 80), kind="gravity", tex=force, lab=lab)
+    d.draw()
+    d.motion(r"\overline{v}", (1, 0), (355, 80), length=110)
+    d.motion(r"\overline{a}_\text{n}", (0, -1), (215, 80), length=100, lab=(-4, 24))
+    f.tex(290, 37, r"\text{%s}" % body, "middle", INK)
+    f.circle(290, 308, 6, MUTED)
+    f.tex(290, 336, r"\text{%s}" % centre, "middle", MUTED)
+    f.line(470, 150, 470, 230, MUTED, 2)
+    open_head(f, 470, 230, 0, 1, MUTED, 2)
+    f.tex(450, 252, r"+\ \text{(säteen suunta)}", "middle", MUTED)
+    return f.svg()
+
+
+def iss_fbd():
+    """The worked example: the space station, only the gravitational force."""
+    return _orbit_fbd("fy56-iss-voimat", "Voimakuvio: satelliittiin vaikuttaa vain gravitaatiovoima kohti Maan keskipistettä; "
+                      "nopeus on tangentin suuntainen ja kiihtyvyys kohti keskipistettä.", "ISS", "Maan keskipiste")
+
+
+def _orbit_figure(name):
+    body, to, of, centre = ORBIT[name]
+    kw, size = {}, ""
+    if name == "voima-maa-astronautti":
+        kw = {"force": r"F\approx 650\,\text{N}", "lab": (-80, -8)}
+        size = " Voima on noin 650 newtonia."
+    return _orbit_fbd("fy56-" + name, f"Voimakuvio: {to} vaikuttaa vain {of} gravitaatiovoima kohti {of} keskipistettä. "
+                      f"Nopeus on radan tangentin suuntainen ja kiihtyvyys osoittaa kohti keskipistettä.{size}", body, centre, **kw)
+
+
+def two_masses():
+    """Task L2-07 a: forces on 500 kg and 2000 kg satellites to scale (1 : 4), accelerations equal."""
+    f = Fig("fy56-voima-massat", 320, "Kaksi voimakuviota: 500 kg:n ja 2000 kg:n satelliitit samalla radalla. Voima F2 on "
+            "nelinkertainen F1:een verrattuna, kiihtyvyys on sama.")
+    for cx, F, sym, lab in ((165, 3874, "F_1", r"m_1 = 500\,\text{kg}"), (435, 15496, "F_2", r"m_2 = 2000\,\text{kg}")):
+        d = FBD(f, 180 / 15496, body=(cx, 70, 100, 44), a_dir=(0, -1))
+        d.force(sym, (0, -F), (cx, 70), kind="gravity", lab=(30, -6))
+        d.draw()
+        d.motion(r"\overline{a}_\text{n}", (0, -1), (cx - 70, 70), length=90, lab=(-4, 24))
+        f.tex(cx, 26, lab, "middle", INK)
+    f.tex(300, 292, r"F_1 \approx 3{,}87\,\text{kN},\quad F_2 \approx 15{,}5\,\text{kN}", "middle", INK)
+    return f.svg()
+
+
 def _hull(pts):
     """The convex hull of screen points (monotone chain), counterclockwise."""
     pts = sorted(set((round(x, 2), round(y, 2)) for x, y in pts))
@@ -438,7 +505,23 @@ def opt_path_still():
 
 FIGURES = {"opt-iss-in": opt_iss_in, "opt-iss-tan": opt_iss_tan, "opt-iss-out": opt_iss_out, "opt-iss-zero": opt_iss_zero, "opt-path-down": opt_path_down, "opt-path-small": opt_path_small, "opt-path-ellipse": opt_path_ellipse, "opt-path-still": opt_path_still,
            "hero": hero, "orbit": orbit, "cannon": cannon, "vr": vr_graph, "paino": weightless, "radat": orbits,
-           "malli": model_fbd}
+           "malli": model_fbd,
+           "iss-voimat": iss_fbd, "voima-massat": two_masses,
+           "voima-maa-satelliitti": lambda: _orbit_figure("voima-maa-satelliitti"),
+           "voima-kuu-luotain": lambda: _orbit_figure("voima-kuu-luotain"),
+           "voima-mars-luotain": lambda: _orbit_figure("voima-mars-luotain"),
+           "voima-mars-satelliitti": lambda: _orbit_figure("voima-mars-satelliitti"),
+           "voima-mars-phobos": lambda: _orbit_figure("voima-mars-phobos"),
+           "voima-jupiter-io": lambda: _orbit_figure("voima-jupiter-io"),
+           "voima-jupiter-kuu": lambda: _orbit_figure("voima-jupiter-kuu"),
+           "voima-aurinko-maa": lambda: _orbit_figure("voima-aurinko-maa"),
+           "voima-aurinko-kappale": lambda: _orbit_figure("voima-aurinko-kappale"),
+           "voima-aurinko-planeetta": lambda: _orbit_figure("voima-aurinko-planeetta"),
+           "voima-tahti-planeetta": lambda: _orbit_figure("voima-tahti-planeetta"),
+           "voima-maa-kuu": lambda: _orbit_figure("voima-maa-kuu"),
+           "voima-maa-astronautti": lambda: _orbit_figure("voima-maa-astronautti"),
+           "voima-maa-asema": lambda: _orbit_figure("voima-maa-asema"),
+           "voima-maa-ihminen": lambda: _orbit_figure("voima-maa-ihminen")}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "opt-iss-in": "safe: one option of Kertaus (sum of forces towards Earth), no verdict",
@@ -455,4 +538,7 @@ REUSE = {
     "paino": "reveals: in orbit only G acts, N = 0 (weightlessness is free fall)",
     "radat": "safe: the Earth's and Halley's orbits to scale with their distances from the Sun",
     "malli": "reveals: the model force diagram of a satellite (only the gravitational force)",
+    "iss-voimat": "reveals: the force diagram of the worked example (only the gravitational force)",
+    "voima-massat": "reveals: the forces on 500 kg and 2000 kg satellites (3,87 kN and 15,5 kN) and equal accelerations",
+    **{k: "reveals: only the gravitational force acts and points to the centre of the orbit" for k in ORBIT},
 }

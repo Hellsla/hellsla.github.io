@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: af3eaf714965d19b
+CONTENT-HASH: 55f1ebaed1aac609
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta review (diff against origin/main, working tree), not a full review.
-- Shared timeline data: WEST card (new "CEA called a world record" sentence), H-mode card ("Show on the map" now f-asdex), ASDEX Upgrade card.
-- English-only build of the working tree, opened at 390 and 1280 px; no KaTeX errors and no horizontal overflow.
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Cards bethe-1938 (date now shown as 1938 only) and plt-1975 ("metal limiter") opened at both widths in the main timeline; complete and legible.
+- A search of the unit sources found no remaining use of the removed exact date or of aluminium. Year-strip order within 1938 was not checked.
+
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

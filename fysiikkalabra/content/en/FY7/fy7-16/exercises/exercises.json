@@ -152,7 +152,7 @@
       "unit": "kWh",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 6.75, "feedback": "This is the difference for one day. The question asks for a whole year in kilowatt-hours."}
+        {"value": 6.75, "feedback": "This is the difference for one day. The question asks for the difference for a whole year in kilowatt-hours."}
       ]
     },
     {

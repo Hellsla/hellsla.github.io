@@ -150,7 +150,7 @@ When a second polariser is placed in the path of polarised light, it is called a
   <foreignObject x="414" y="265.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\theta = 90^\circ$</div></foreignObject>
 </svg>
 
-In the figure the middle film is tilted, and after each film the electric field oscillates along the transmission axis of the film.
+In the next figure, with three films, the middle film is tilted, and after each film the electric field oscillates along the transmission axis of the film.
 
 <svg data-fig="polarisaattorit" viewBox="0 0 600 756" role="img" aria-label="Light seen along the direction of travel, ideal films; the electric field vectors of polarised light are to scale. The intensity of the unpolarised light is I0, and its electric field oscillates in all perpendicular directions. After the first film (0 degrees, vertical) the field oscillates vertically and the intensity is half of I0. After the second, tilted film the field is parallel to the film and shorter. After the third film (horizontal) the field is horizontal and shorter still, but light still gets through. Without the middle film nothing would get through." style="max-width:100%;font-size:24px">
   <foreignObject x="121" y="3.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{film}$</div></foreignObject>
@@ -193,10 +193,10 @@ In the figure the middle film is tilted, and after each film the electric field 
   <line x1="232" y1="270" x2="325" y2="270" stroke="#6b7480" stroke-width="4" stroke-linecap="butt"/>
   <path d="M340,270 L324,277 L324,263 Z" fill="#6b7480" stroke-linejoin="round"/>
   <circle cx="430" cy="270" r="68" fill="#ffffff" stroke="#c9c2b2" stroke-width="2"/>
-  <line x1="430" y1="270" x2="430" y2="226" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
-  <path d="M430,214 L436,227 L424,227 Z" fill="#1971c2" stroke-linejoin="round"/>
-  <line x1="430" y1="270" x2="430" y2="314" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
-  <path d="M430,326 L424,313 L436,313 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="430" y1="270" x2="430" y2="226" stroke="#8a5f22" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M430,214 L436,227 L424,227 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="430" y1="270" x2="430" y2="314" stroke="#8a5f22" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M430,326 L424,313 L436,313 Z" fill="#8a5f22" stroke-linejoin="round"/>
   <foreignObject x="527.5" y="255.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\tfrac{1}{2} I_0$</div></foreignObject>
   <line x1="430" y1="340" x2="430" y2="353" stroke="#6b7480" stroke-width="4" stroke-linecap="butt"/>
   <path d="M430,368 L423,352 L437,352 Z" fill="#6b7480" stroke-linejoin="round"/>
@@ -217,11 +217,11 @@ In the figure the middle film is tilted, and after each film the electric field 
   <path d="M340,440 L324,447 L324,433 Z" fill="#6b7480" stroke-linejoin="round"/>
   <circle cx="430" cy="440" r="68" fill="#ffffff" stroke="#c9c2b2" stroke-width="2"/>
   <line x1="430" y1="440" x2="430" y2="384" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="6 4"/>
-  <line x1="430" y1="384" x2="454" y2="398" stroke="#7048e8" stroke-width="2" stroke-linecap="butt" stroke-dasharray="3 4"/>
-  <line x1="430" y1="440" x2="448" y2="408.5" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
-  <path d="M454,398 L453,412 L442.5,406.5 Z" fill="#1971c2" stroke-linejoin="round"/>
-  <line x1="430" y1="440" x2="412" y2="471.5" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
-  <path d="M406,482 L407,468 L417.5,473.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="430" y1="384" x2="454" y2="398" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="3 4"/>
+  <line x1="430" y1="440" x2="448" y2="408.5" stroke="#8a5f22" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M454,398 L453,412 L442.5,406.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="430" y1="440" x2="412" y2="471.5" stroke="#8a5f22" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M406,482 L407,468 L417.5,473.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
   <foreignObject x="533.5" y="425.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$I_2$</div></foreignObject>
   <line x1="430" y1="510" x2="430" y2="523" stroke="#6b7480" stroke-width="4" stroke-linecap="butt"/>
   <path d="M430,538 L423,522 L437,522 Z" fill="#6b7480" stroke-linejoin="round"/>
@@ -242,11 +242,11 @@ In the figure the middle film is tilted, and after each film the electric field 
   <path d="M340,610 L324,617 L324,603 Z" fill="#6b7480" stroke-linejoin="round"/>
   <circle cx="430" cy="610" r="68" fill="#ffffff" stroke="#c9c2b2" stroke-width="2"/>
   <line x1="430" y1="610" x2="454" y2="568" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="6 4"/>
-  <line x1="454" y1="568" x2="454" y2="610" stroke="#7048e8" stroke-width="2" stroke-linecap="butt" stroke-dasharray="3 4"/>
-  <line x1="430" y1="610" x2="442" y2="610" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
-  <path d="M454,610 L441,616 L441,604 Z" fill="#1971c2" stroke-linejoin="round"/>
-  <line x1="430" y1="610" x2="418" y2="610" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
-  <path d="M406,610 L419,604 L419,616 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="454" y1="568" x2="454" y2="610" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="3 4"/>
+  <line x1="430" y1="610" x2="442" y2="610" stroke="#8a5f22" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M454,610 L441,616 L441,604 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="430" y1="610" x2="418" y2="610" stroke="#8a5f22" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M406,610 L419,604 L419,616 Z" fill="#8a5f22" stroke-linejoin="round"/>
   <foreignObject x="533.5" y="595.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$I_3$</div></foreignObject>
   <foreignObject x="59" y="685.5" width="482" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{dashed line: field direction before the film}$</div></foreignObject>
   <foreignObject x="240" y="721.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$I_3 < I_2 < \tfrac{1}{2} I_0$</div></foreignObject>
@@ -269,7 +269,7 @@ The lenses of **polarised sunglasses** contain a polarising film whose transmiss
 </svg>
 
 ```pysahdy
-A fisher looks at a lake through polarised sunglasses whose transmission axis is vertical, and the glare is gone. The fisher tilts the head sideways so that the glasses turn by $90^\circ$. What happens to the glare, and why?
+An angler looks at a lake through polarised sunglasses whose transmission axis is vertical, and the glare is gone. The angler tilts the head sideways so that the glasses turn by $90^\circ$. What happens to the glare, and why?
 ---
 The glare returns. The transmission axis of the glasses is now horizontal, so the horizontal oscillation of the reflected light passes through.
 ```
@@ -298,7 +298,7 @@ The intensity of the light that passes through the analyser is
 ```latex
 I = I_0 \cos^2\theta
 ```
-where $I_0$ is the intensity of the polarised light arriving at the analyser ($\text{W/m}^2$), $I$ is the intensity of the light that has passed through the analyser ($\text{W/m}^2$) and $\theta$ is the angle between the direction of polarisation of the light and the transmission axis of the analyser. The law applies to an ideal polariser and polarised light. Unpolarised light is halved in the first polariser, and Malus's law applies only to the polarisers after that. When $\theta = 0^\circ$, all of the light passes through, and when $\theta = 90^\circ$, none does. The graph shows that the intensity first decreases slowly and only then faster: at an angle of $30^\circ$, $75\,\%$ still passes through, at $45^\circ$ $50\,\%$ and at $60^\circ$ $25\,\%$.
+where $I_0$ is the intensity of the polarised light arriving at the analyser ($\text{W/m}^2$), $I$ is the intensity of the light that has passed through the analyser ($\text{W/m}^2$) and $\theta$ is the angle between the direction of polarisation of the light and the transmission axis of the analyser. The law applies to an ideal polariser and polarised light. Unpolarised light is halved in the first polariser, and Malus's law applies only to the polarisers after that. When $\theta = 0^\circ$, all of the light passes through, and when $\theta = 90^\circ$, none does. The graph shows that the intensity first decreases slowly, then faster, and finally more slowly again: at an angle of $30^\circ$, $75\,\%$ still passes through, at $45^\circ$ $50\,\%$ and at $60^\circ$ $25\,\%$.
 
 <svg data-fig="graph" viewBox="0 0 600 340" role="img" aria-label="Graph to scale: the share I over I0 of the intensity of polarised light that passes through a polariser, as a function of the angle theta from zero to 180 degrees. The curve cos squared theta starts at the value 1, first falls gently, is 0.50 at 45 degrees and zero at 90 degrees, and then rises symmetrically back to 1 at 180 degrees. Marked points: 30 degrees 0.75; 45 degrees 0.50; 60 degrees 0.25." style="max-width:100%;font-size:24px">
   <line x1="160.5" y1="290" x2="160.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -432,7 +432,7 @@ Many people think that a polariser works like dark glass, which dims all light b
 - Light is a transverse wave, so it can be polarised. The direction of polarisation is the direction in which the electric field oscillates. Sound cannot be polarised, because it is a longitudinal wave.
 - An ideal polariser lets through half of the intensity of unpolarised light, and the light that comes through is polarised along the transmission axis.
 - When polarised light reaches a second polariser, the analyser, the intensity that passes depends on the angle between the transmission axes: all the light that came through the first polariser passes through aligned polarisers, and none through crossed ones. A third polariser placed at a slant between crossed polarisers lets light through again.
-- Light reflected from the surface of an insulator is partially polarised parallel to the surface, and at Brewster's angle it is completely polarised. Polarised sunglasses, liquid crystal displays and 3D glasses make use of polarisation.
+- Light reflected from a surface other than metal is partially polarised parallel to the surface, and at Brewster's angle it is completely polarised. Polarised sunglasses, liquid crystal displays and 3D glasses make use of polarisation.
 - Extension: the intensity of polarised light after an analyser is $I = I_0 \cos^2\theta$ (Malus's law), and Brewster's angle satisfies $\tan\alpha_\text{B} = n_2 : n_1$ (Brewster's law).
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Illustration: on a table is a phone with a bright display. A square grey polarising film has been placed obliquely on the display. The part of the display under the film looks almost black, and the corner of the film that is outside the display looks only slightly grey." style="max-width:100%;font-size:24px">

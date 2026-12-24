@@ -349,7 +349,8 @@ Q_\text{luovutettu} &= rm_\text{h} \\
 &\quad + c\,m_\text{h}(100\,{}^\circ\text{C} - T) \\
 cM(T - T_0) &= rm_\text{h} \\
 &\quad + c\,m_\text{h}(100\,{}^\circ\text{C} - T) \\
-cM(T - T_0) &= m_\text{h}\,(r + c\,(100\,{}^\circ\text{C} - T)) \\
+cM(T - T_0) &= m_\text{h}\,(r \\
+&\quad + c\,(100\,{}^\circ\text{C} - T)) \\
 m_\text{h} &= \dfrac{cM(T - T_0)}{r + c\,(100\,{}^\circ\text{C} - T)}
 \end{aligned}
 $$

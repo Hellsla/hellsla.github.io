@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b5e841f637f057d2
+CONTENT-HASH: 3b58db7f5cf560a8
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Diff: the air-buoyancy limitation is now a clear sentence; "osittain elohopeassa" avoids the wrong "under water" picture for mercury. Nothing disclosed earlier.
-- Delta review judged on the changed lines; the rest rests on the earlier PASS.
+- Delta: diffed inquiry.json, figures.json and lesson.md against the commit of the previous report (changed lines only).
+- Siirto: 18.0 kg boat, answer 282 kg, mistake values, feedback and solution agree.
+- Check 2 now asks cubic centimetres: prompt, unit, answer, mistakes and solution agree; the new 0.320 feedback repairs the unit slip.
+- Smaller aluminium body in the core figure: its description says so (figure judged from source diff, capture not opened).

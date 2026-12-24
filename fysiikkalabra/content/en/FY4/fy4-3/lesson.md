@@ -124,15 +124,15 @@ The same push can be looked at in two ways. If the system is only skater A, the 
   <rect x="352" y="44" width="200" height="120" rx="14" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-dasharray="8 6"/>
   <line x1="8" y1="192" x2="592" y2="192" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <rect x="115" y="300" width="70" height="60" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
-  <line x1="150" y1="330" x2="150" y2="421" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M150,438 L142,420 L158,420 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="99.5" y="417.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}_A$</div></foreignObject>
-  <line x1="166" y1="360" x2="166" y2="269" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M166,252 L174,270 L158,270 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="169.5" y="241.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}_A$</div></foreignObject>
-  <line x1="242.5" y1="316" x2="202" y2="316" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="150" y1="330" x2="150" y2="381.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M150,398.5 L142,380.5 L158,380.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="99.5" y="378" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}_A$</div></foreignObject>
+  <line x1="166" y1="360" x2="166" y2="308.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M166,291.5 L174,309.5 L158,309.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="117.5" y="268" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}_A$</div></foreignObject>
+  <line x1="221.5" y1="316" x2="202" y2="316" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M185,316 L203,308 L203,324 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="219.5" y="279.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{BA}$</div></foreignObject>
+  <foreignObject x="198.5" y="279.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{BA}$</div></foreignObject>
   <rect x="395" y="275" width="110" height="70" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
   <line x1="450" y1="310" x2="450" y2="401" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M450,418 L442,400 L458,400 Z" fill="#c92a2a" stroke-linejoin="round"/>
@@ -192,7 +192,7 @@ A passenger aircraft flies horizontally in a straight line at a constant velocit
 
 **Principle.** By Newton's third law the gases push each engine forwards with an equally large force $F_1$; this is the thrust of the engine. The aircraft flies straight at constant velocity, so by Newton's first law its net force is zero. In the horizontal direction only two thrusts $\overline{F}_1$ and $\overline{F}_2$ act forwards on the aircraft (both $48\,\text{kN}$), and the air resistance $\overline{F}_\text{d}$ acts backwards, so they cancel each other. In the vertical direction the lift of the wings and the weight cancel each other. In the force diagram the aircraft is a rectangle and the forces acting on it are arrows:
 
-<svg data-fig="kone" viewBox="0 0 600 330" role="img" aria-label="Two pictures of a passenger aircraft flying horizontally at constant velocity. On the left the situation picture: the aircraft and above it a thin blue arrow v to the right. On the right the force diagram of the aircraft, the aircraft as a rectangle. The weight G down from the centre and the lift F lift of the wings up, equally long. The thrusts F 1 and F 2 of the two engines start from the front edge of the fuselage and point forwards, and they are equally long. The air resistance F d is a push backwards: the arrow comes from in front, its tip is on the front edge, which the air presses on, and it is as long as the thrusts together. The horizontal forces cancel each other, and the vertical forces cancel each other." style="max-width:100%;font-size:24px">
+<svg data-fig="kone" viewBox="0 0 600 330" role="img" aria-label="Two pictures of a passenger aircraft flying horizontally at constant velocity. On the left the situation picture: the aircraft and above it a thin blue arrow v to the right. On the right the force diagram of the aircraft, the aircraft as a rectangle. The weight G down from the centre and the lift F lift of the wings up, equally long. The thrusts F 1 and F 2 of the two engines come from behind, and their tips are on the rear edge of the fuselage; they are equally long. The air resistance F d is a push backwards: the arrow comes from in front, its tip is on the front edge, which the air presses on, and it is as long as the thrusts together. The horizontal forces cancel each other, and the vertical forces cancel each other." style="max-width:100%;font-size:24px">
   <defs><linearGradient id="fy43k-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d0e6fb"/></linearGradient></defs>
   <foreignObject x="46" y="9.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{situation picture}$</div></foreignObject>
   <path d="M44,214 Q40,196 62,192 L226,190 Q262,188 276,176 L262,214 Q150,230 44,214 Z" fill="url(#fy43k-body)" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
@@ -210,22 +210,22 @@ A passenger aircraft flies horizontally in a straight line at a constant velocit
   <foreignObject x="205.5" y="109.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
   <line x1="300" y1="20" x2="300" y2="320" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <foreignObject x="371" y="9.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{force diagram}$</div></foreignObject>
-  <rect x="355" y="136" width="110" height="80" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
-  <line x1="410" y1="176" x2="410" y2="239" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M410,256 L402,238 L418,238 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="371.5" y="235.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
-  <line x1="390" y1="176" x2="390" y2="113" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M390,96 L398,114 L382,114 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="308.5" y="83.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{lift}$</div></foreignObject>
-  <line x1="465" y1="178" x2="486.5" y2="178" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M503.5,178 L485.5,186 L485.5,170 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="503" y="161.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_1$</div></foreignObject>
-  <line x1="465" y1="206" x2="486.5" y2="206" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M503.5,206 L485.5,214 L485.5,198 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="503" y="195.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_2$</div></foreignObject>
-  <line x1="542" y1="148" x2="482" y2="148" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M465,148 L483,140 L483,156 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="515.5" y="109.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{d}$</div></foreignObject>
+  <rect x="385" y="136" width="110" height="80" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="440" y1="176" x2="440" y2="239" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M440,256 L432,238 L448,238 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="401.5" y="235.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="420" y1="176" x2="420" y2="113" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M420,96 L428,114 L412,114 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="338.5" y="83.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{lift}$</div></foreignObject>
+  <line x1="346.5" y1="178" x2="368" y2="178" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M385,178 L367,186 L367,170 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="302" y="151.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_1$</div></foreignObject>
+  <line x1="346.5" y1="206" x2="368" y2="206" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M385,206 L367,214 L367,198 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="302" y="201.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_2$</div></foreignObject>
+  <line x1="572" y1="148" x2="512" y2="148" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M495,148 L513,140 L513,156 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="545.5" y="109.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{d}$</div></foreignObject>
 </svg>
 
 <!-- vaihe -->

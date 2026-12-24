@@ -4,7 +4,7 @@
 **Principle:** The total momentum of the system is the vector sum of the momenta of the carts. In one dimension it is the sum of the signed momenta: the velocity and momentum of the cart moving to the left are negative.
 **Formula:** $p = mv$, and the total momentum of the system is the sum of the parts' momenta, so $p_\text{tot} = m_1 v_1 + m_2 v_2$
 **Conversions:** The masses are in kilograms and the velocities in $\text{m/s}$, so no conversions are needed.
-**Substitution:** $p_\text{tot} = (0.40 \cdot 0.50 + 0.25 \cdot (-0.60))\,\text{kg}\cdot\text{m/s} = (0.20 - 0.15)\,\text{kg}\cdot\text{m/s} = 0.050\,\text{kg}\cdot\text{m/s}$
+**Substitution:** $$\begin{aligned} p_\text{tot} &= (0.40 \cdot 0.50 \\ &\quad + 0.25 \cdot (-0.60))\,\text{kg}\cdot\text{m/s} \\ &= (0.20 - 0.15)\,\text{kg}\cdot\text{m/s} \\ &= 0.050\,\text{kg}\cdot\text{m/s} \end{aligned}$$
 **Answer:** $0.050\,\text{kg}\cdot\text{m/s}$, that is, to the right, two significant figures like the masses and velocities.
 **Reasonableness:** The total momentum is positive, because the momentum of the cart moving to the right, $0.20\,\text{kg}\cdot\text{m/s}$, is greater than that of the cart moving to the left, $0.15\,\text{kg}\cdot\text{m/s}$. It is smaller than the momentum of either cart, because the momenta are in opposite directions and partly cancel each other.
 

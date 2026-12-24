@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 8f14bce47930ff6a
+CONTENT-HASH: 836cd6806b64b982
 
 ## Blocking
 
 ## Polish
-- exercises.json:118 (L2-01, mistake 0.56) — "Kierrostaajuus" is not the quantity f of a charger, where nothing rotates — "Taajuus ja kulmataajuus ovat eri suureita".
-- solutions.md:240 (L2-09, Reasonableness) — 4.40 V and 2.95 V are the simulation's values for 3 mm and 6 mm; the sentence does not name the distances — add them.
 
 ## Checked
-- Scope: the delta only (mistake feedback, "exact" for L3-01, L2-09 solution, charger-points picture).
-- L3-01: 1172 : 111.1 = 10.55, so 11 sections and 10 amplifiers; the answer is a count, so exact is right.
-- L3-02: 3.192 kW is e0²/R, the power from peak values; the new feedback names that error.
-- L2-09 recomputed from the two-coil flux: ratio 0.669; 4.40 V becomes 2.94-2.95 V; lines at equal flux steps 6 and 4 per side, 12 and 8 in all.
-- Picture charger-points looked at: 6 and 4 dark lines on each side, and the current and field directions agree.
-- answers.py agrees with every key.
+- Scope: the delta only (mistake feedback, decibel and L2-09 solutions, proportionality sign).
+- L2-01: 10 · 140 kHz · 0.40 µWb = 0.56 V is the value without 2π; the new feedback names frequency and angular frequency correctly.
+- L2-04: 21.01 − 14.26 = 6.75 Wh is one day; 365 days give 2.46 kWh; the feedback is right.
+- Decibel solution: 20 dB = a tenth of a tenth = 1.0 %; 80 % corresponds to 0.97 dB.
+- Pan solution: P ∝ f²/R holds for a fixed flux amplitude, as stated.
+- L2-09: two equal coaxial coils (20 mm) recomputed: flux ratio 0.669 from 3 mm to 6 mm, so 4.40 V becomes 2.94-2.95 V; the added distances and radius agree with the figure code (6 and 4 lines per side).
+- The simulation itself was not opened (exercise review); its 4.40 V was checked only through the ratio.
 - Hash the same at the start and the end.
+- L2-03: 4.452 min is the time without the 85 % efficiency; the feedback is right.

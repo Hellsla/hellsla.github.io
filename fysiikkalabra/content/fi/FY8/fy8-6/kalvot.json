@@ -1,0 +1,126 @@
+{
+  "title": "LEDin valo ja Planckin vakion mittaaminen",
+  "calc": {"dU": "2.96-1.74", "exh": "1.602*(2.96-1.74)/3.00*10", "exdev": "(6.626-1.602*(2.96-1.74)/3.00*10)/6.626*100"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · luku 6", "fig": "kalvo/title",
+     "keys": ["**LED** ja energia-aukko", "**Kynnysjännite** $U_\\text{k}$", "**Planckin vakio** kuvaajasta"],
+     "notes": "Paljasta fotonit LED kerrallaan. Kysy: mitä eroa näillä kolmella valolla on?"},
+
+    {"type": "ennusta", "id": "ennuste1", "title": "Kuusi LEDiä, sama jännite. Miten virrat eroavat?", "cols": "c46",
+     "left": [
+       {"p": "Jokaisen LEDin napojen välillä on $2{,}20\\,\\text{V}$ (suojavastukset jätetty pois kuvasta).", "f": false},
+       {"p": "**A** Kaikkien läpi kulkee yhtä suuri virta.", "f": false},
+       {"p": "**B** Punaisen virta on suurin, sinisen ja violetin lähes nolla.", "f": false},
+       {"p": "**C** Sinisen ja violetin virta on suurin, punaisen pienin.", "f": false},
+       {"answer": "**B.** $2{,}20\\,\\text{eV}$ riittää punaiseen (noin $2{,}0\\,\\text{eV}$) mutta ei siniseen fotoniin (noin $2{,}6\\,\\text{eV}$)."}
+     ],
+     "right": [{"fig": "kalvo/six", "f": false}],
+     "notes": "Jokainen valitsee, perustelee ja kirjaa ennusteensa. Siirry seuraavaan ennusteeseen näppäimillä Shift + nuoli oikealle, jotta vastaus ei vielä paljastu; palaa tähän kokeiden jälkeen."},
+
+    {"type": "ennusta", "id": "ennuste2", "title": "Punaisen LEDin jännitettä kasvatetaan. Miten virta muuttuu?", "box": "Ennusta",
+     "left": [
+       {"options": [{"fig": "fy8-6/opt-suora"}, {"fig": "fy8-6/opt-kynnys", "right": true}, {"fig": "fy8-6/opt-tasanne"}, {"fig": "fy8-6/opt-hidastuu"}], "crop": "0 0 362 300", "f": false},
+       {"p": "**B:** virta on lähes nolla tiettyyn jännitteeseen asti ja kasvaa sitten jyrkästi."}
+     ],
+     "notes": "Jokainen valitsee, perustelee ja kirjaa ennusteensa. Siirry kokeisiin näppäimillä Shift + nuoli oikealle; palaa tähän kokeiden jälkeen."},
+
+    {"type": "kokeile", "id": "koe1", "title": "Sama jännite, kuusi LEDiä. Mitkä syttyvät?", "poster": "kalvo/six",
+     "notes": "Aseta jännite $2{,}20\\,\\text{V}$ ja vaihda vain LEDiä. Mallin virrat: punainen ${n:koe1-R:3}\\,\\text{mA}$, oranssi ${n:koe1-O:3}\\,\\text{mA}$, keltainen ${n:koe1-Y:3}\\,\\text{mA}$, vihreä ${n:koe1-G:2}\\,\\text{mA}$, sininen ja violetti käytännössä nolla."},
+
+    {"type": "kokeile", "id": "koe2", "title": "Millä jännitteellä virta alkaa kasvaa jyrkästi?", "poster": "kalvo/circuit",
+     "notes": "Valitse punainen LED, tyhjennä kuvaaja ja säädä $1{,}50$; $1{,}70$; $1{,}80$; $1{,}90$; $2{,}00 \\ldots 2{,}40\\,\\text{V}$. Lukemat ovat mallin laskemia. Vastaus: virta kasvaa jyrkästi noin $1{,}9\\,\\text{V}$:sta; suoran osan jatke antaa kynnysjännitteeksi $1{,}88\\,\\text{V}$."},
+
+    {"type": "muistiinpano", "id": "led", "title": "LED eli valodiodi", "cols": "c46",
+     "left": [
+       {"p": "**LED** on puolijohteesta valmistettu diodi: se päästää virtaa vain yhteen suuntaan ja säteilee valoa, kun virta kulkee.", "f": false},
+       {"p": "Elektroni putoaa **johtavuusvyöstä** **valenssivyön** aukkoon **energia-aukon** $E_\\text{g}$ yli."},
+       {"p": "Syntyy **yksi fotoni**:"},
+       {"math": "hf \\approx E_\\text{g}", "main": true},
+       {"p": "Puolijohdemateriaali määrää värin."}
+     ],
+     "right": [{"fig": "fy8-6/vyot", "crop": "8 4 548 306", "f": false}],
+     "notes": "Energia-aukko: punaisella LEDillä noin $1{,}9\\,\\text{eV}$, sinisellä noin $2{,}6\\,\\text{eV}$."},
+
+    {"type": "pohdi", "id": "vari", "title": "Saako punaisesta LEDistä sinisen jännitettä kasvattamalla?",
+     "left": [
+       {"p": "Jännitettä nostetaan kynnysjännitteen yläpuolelle. Mitä tapahtuu virralle, kirkkaudelle ja värille?", "f": false},
+       {"p": "**Virta kasvaa**: sekunnissa syntyy enemmän fotoneja, joten LED loistaa kirkkaammin."},
+       {"p": "**Väri pysyy**: yhden fotonin energia on yhä likimain $E_\\text{g}$."},
+       {"p": "Ylimääräinen energia muuttuu LEDissä sisäenergiaksi. Liian suuri virta rikkoo LEDin."}
+     ],
+     "right": [{"img": "pics/fy8/red-led.webp", "alt": "Lähikuva punaisesta LEDistä, jonka puolijohdesiru hehkuu.", "f": false}]},
+
+    {"type": "muistiinpano", "id": "kynnys", "title": "Kynnysjännite ja fotonin energia", "cols": "c46",
+     "left": [
+       {"p": "**Kynnysjännitteellä** $U_\\text{k}$ elektronin saama energia on likimain yhden fotonin energia:", "f": false},
+       {"math": "eU_\\text{k} \\approx hf = \\frac{hc}{\\lambda}", "main": true},
+       {"symbols": [["$e$", "alkeisvaraus"], ["$h$", "Planckin vakio"], ["$\\lambda$", "spektrin huipun aallonpituus"]]},
+       {"p": "Lyhyempi aallonpituus: **suurempi** $U_\\text{k}$."}
+     ],
+     "right": [{"fig": "kalvo/energy", "f": false}, {"p": "Punainen, $630\\,\\text{nm}$: $\\dfrac{hc}{e\\lambda} = {n:teoria-red-E:3}\\,\\text{V}$. Mitattu $U_\\text{k}$ on yleensä hieman pienempi, esimerkiksi $1{,}88\\,\\text{V}$."}]},
+
+    {"type": "tilanne", "id": "mittaus", "title": "Miten kynnysjännite mitataan?",
+     "left": [{"fig": "kalvo/circuit", "f": false}, {"p": "Suojavastus rajoittaa virtaa.", "f": false}],
+     "right": [{"fig": "fy8-6/iu", "crop": "20 0 600 370"}, {"p": "Jatka **suora osa** jänniteakselille: saat kynnysjännitteen."}],
+     "notes": "Virta ei saa ylittää valmistajan ilmoittamaa suurinta sallittua arvoa. Kysy: miksi ei lueta jännitettä, jolla LED näyttää alkavan hehkua? Silmän herkkyys vaihtelee eri väreillä ja eri ihmisillä."},
+
+    {"type": "muistiinpano", "id": "planck", "title": "Planckin vakio kulmakertoimesta", "cols": "c46",
+     "left": [
+       {"p": "Mallissa $eU_\\text{k} \\approx hf$, joten", "f": false},
+       {"math": "U_\\text{k} \\approx \\frac{h}{e}\\,f"},
+       {"p": "Kuvaajan $(f, U_\\text{k})$ sovitetun suoran **kulmakerroin** $k$ on noin $\\tfrac{h}{e}$:"},
+       {"math": "h \\approx ek", "main": true},
+       {"p": "Kulmakerroin luetaan **sovitetulta suoralta**, ei kahdesta mittauspisteestä."}
+     ],
+     "right": [{"fig": "kalvo/sovitus", "f": false}, {"p": "Pisteet ovat simulaation mallista.", "f": false}],
+     "notes": "Graphical Analysis Pro: Käyrän sovitus, Lineaarinen; tulosruudun $m$ on kulmakerroin."},
+
+    {"type": "pohdi", "id": "origo", "title": "Suora ei kulje origon kautta. Epäonnistuiko mittaus?", "cols": "c46",
+     "left": [
+       {"p": "Mitattu kynnysjännite eroaa arvosta $\\tfrac{hf}{e}$.", "f": false},
+       {"p": "**Ei.** Kun ero on lähes sama kaikilla LEDeillä, se siirtää suoraa mutta ei juuri muuta kulmakerrointa."},
+       {"p": "Ero vaihtelee kuitenkin hieman LEDistä toiseen, joten tuloksessa on epävarmuutta. Siksi $h$ määritetään **monen LEDin** suorasta."}
+     ],
+     "right": [{"fig": "kalvo/offset", "f": false}]},
+
+    {"type": "esimerkki", "id": "esim", "title": "Ryhmän Planckin vakio", "cols": "c46",
+     "left": [
+       {"p": "Viiden LEDin sovitettu suora kulkee näiden pisteiden kautta:", "f": false},
+       {"math": "\\begin{gathered}(4{,}50 \\cdot 10^{14}\\,\\text{Hz};\\ 1{,}74\\,\\text{V})\\\\(7{,}50 \\cdot 10^{14}\\,\\text{Hz};\\ 2{,}96\\,\\text{V})\\end{gathered}", "f": false},
+       {"p": "**a)** Minkä arvon ryhmä sai Planckin vakiolle ($e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$)?", "f": false},
+       {"p": "**b)** Montako prosenttia tulos poikkeaa arvosta $6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex-line", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: Planckin vakio",
+     "left": [
+       {"h": "a) Kulmakerroin on mallissa noin h/e"},
+       {"math": "h = ek = \\frac{e\\,(U_2 - U_1)}{f_2 - f_1}"},
+       {"math": "h = \\frac{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot {n:dU:3}\\,\\text{V}}{3{,}00 \\cdot 10^{14}\\,\\tfrac{1}{\\text{s}}}"},
+       {"math": "h = {n:exh:5} \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}"},
+       {"h": "b) Vertailu hyväksyttyyn arvoon"},
+       {"math": "\\frac{{n:exh:5} - 6{,}626}{6{,}626} \\approx -{n:exdev:2}\\,\\%"},
+       {"answer": "$h \\approx {n:exh:3} \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, noin ${n:exdev:2}\\,\\%$ pienempi"}
+     ],
+     "right": [{"fig": "kalvo/ex-sol", "f": false}],
+     "notes": "Järkevyys: $1{,}2\\,\\text{V} : (3 \\cdot 10^{14}\\,\\text{Hz}) = 4 \\cdot 10^{-15}\\,\\text{V}\\,\\text{s}$ ja $4 \\cdot 10^{-15}\\,\\text{V}\\,\\text{s} \\cdot 1{,}6 \\cdot 10^{-19}\\,\\text{C} \\approx 6{,}4 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$. Ero on pieni, kun jännitteet ja aallonpituudet tunnetaan vain muutaman prosentin tarkkuudella."},
+
+    {"type": "tilanne", "id": "spektrit", "title": "Hehkulamppu, LED ja laserdiodi", "cols": "c46",
+     "left": [
+       {"p": "**Hehkulamppu:** jatkuva spektri.", "f": false},
+       {"p": "**LED:** kapea kaista, leveys tyypillisesti $20$–$40\\,\\text{nm}$."},
+       {"p": "**Laserdiodi:** hyvin kapea viiva, leveys noin $1\\,\\text{nm}$."},
+       {"p": "Laserdiodin säteeseen ei saa koskaan katsoa."}
+     ],
+     "right": [{"fig": "fy8-6/spektrit", "f": false}, {"p": "Kuva on suuntaa-antava: huiput on skaalattu eri tavoin.", "f": false}]},
+
+    {"type": "pohdi", "id": "lopuksi", "title": "Miksi eriväriset LEDit syttyvät eri jännitteillä?",
+     "left": [
+       {"p": "Selitä parille. Käytä sanoja **elektroni**, **energia-aukko** ja **fotoni**.", "f": false},
+       {"p": "Energia-aukko määrää fotonin energian ${hf = \\tfrac{hc}{\\lambda}}$ ja siten valon värin. Esimerkiksi sinisen LEDin energia-aukko on suurempi kuin punaisen, joten sen fotonin energia on suurempi ja aallonpituus lyhyempi."},
+       {"p": "Siksi elektronin on saatava enemmän energiaa: $eU_\\text{k} \\approx hf$."}
+     ],
+     "right": [{"img": "pics/fy8/rgb-led.webp", "alt": "RGB-LED, jonka kuvussa on punainen, vihreä ja sininen siru.", "f": false}],
+     "notes": "RGB-LEDissä on kolme sirua, ja jokaisella on oma kynnysjännitteensä."}
+  ]
+}

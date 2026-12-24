@@ -67,7 +67,7 @@ The heat capacity of an object is $C = 300\,\text{J/K}$. How much energy is need
 The heat capacity gives the energy per kelvin, so $300\,\text{J/K} \cdot 4.0\,\text{K} = 1200\,\text{J}$ is needed.
 ```
 
-In an insulated container, energy is conserved when the heat capacity of the container itself is ignored. The heat given out by the hot object $1$ is equal to the heat received by the cold object $2$:
+The container is insulated and its own heat capacity is ignored. By conservation of energy, the heat given out by the hot object $1$ is equal to the heat received by the cold object $2$:
 ```latex
 Q_\text{given out} = Q_\text{received}
 ```
@@ -145,7 +145,7 @@ We want the specific heat capacity of the metal $c_\text{m}$.
 
 <!-- vaihe -->
 
-**Principle.** Energy is conserved. When the calorimeter and the air take up no heat, the heat given out by the metal is equal to the heat received by the water. Each one only warms or cools and its phase does not change, so $Q = c m \Delta T$ holds for both. At the end both are at the same temperature $T$.
+**Principle.** The calorimeter and the air take up no heat, so by conservation of energy the heat given out by the metal is equal to the heat received by the water. Each one only warms or cools and its phase does not change, so $Q = c m \Delta T$ holds for both. At the end both are at the same temperature $T$.
 
 <!-- vaihe -->
 

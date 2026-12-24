@@ -415,7 +415,7 @@
         {"value": 1.472, "feedback": "You calculated the weight. The ball's velocity is changing, so the air resistance does not yet equal the weight."},
         {"value": 0.975, "feedback": "This is the net force. The net force consists of the weight and the air resistance: solve for the air resistance."},
         {"value": 2.447, "feedback": "Check the directions of the forces: air resistance opposes the motion."},
-        {"value": 0.3465, "feedback": "A slope needs the change in velocity. The tangent does not start at zero velocity."}
+        {"value": 0.3465, "feedback": "The slope is calculated from the change in velocity. The tangent does not start at zero velocity."}
       ]
     },
     {

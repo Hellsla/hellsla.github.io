@@ -1,0 +1,139 @@
+{
+  "title": "Ohuen kalvon interferenssi",
+  "calc": {"lam_n": "550/1.33", "opd200": "2*1.33*200", "coat2_d": "580/(4*1.38)", "coat2_opd": "2*1.38*580/(4*1.38)", "coat2_lam": "580/1.38"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · luku 14", "fig": "kalvo/title",
+     "keys": ["Kaksi heijastusta, **matkaero** $2nd$", "Puolen aallonpituuden **siirtymä**", "**Vahvistava** vai **heikentävä**?"],
+     "notes": "Kysy aluksi: missä olet nähnyt värejä, vaikka aine itse on väritöntä?"},
+
+    {"type": "pohdi", "id": "miksi", "title": "Miksi väritön saippuavesi näyttää värikkäältä?", "cols": "c46",
+     "left": [
+       {"p": "Keksikää selitys pareittain. Mistä värit voisivat syntyä?", "f": false},
+       {"p": "Valo heijastuu kalvon **kahdesta pinnasta**, ja heijastuneet aallot **interferoivat**."}
+     ],
+     "right": [{"img": "pics/fy7/soap-bubble-colours.webp", "alt": "Saippuakalvo, jossa on kiemurtelevia oransseja, sinisiä ja violetteja väriraitoja.", "f": false}],
+     "notes": "Älä korjaa selityksiä vielä. Palaa niihin kalvolla, jolla värit selitetään."},
+
+    {"type": "muistiinpano", "id": "heijastukset", "title": "Ohut kalvo: kaksi heijastusta", "pen": true, "cols": "c46",
+     "left": [
+       {"p": "**Ohut kalvo** on läpinäkyvä kerros, jonka paksuus on samaa suuruusluokkaa kuin valon aallonpituus, noin $100$–$1000\\,\\text{nm}$.", "f": false},
+       {"p": "Säde 1 heijastuu **yläpinnasta**, säde 2 **alapinnasta**."},
+       {"p": "Aallot 1 ja 2 etenevät samaan suuntaan ja **interferoivat**."}
+     ],
+     "right": [{"fig": "kalvo/film", "f": false}],
+     "notes": "Valo tulee kohtisuoraan kalvoon. Säteet on piirretty vinoon vain, jotta ne erottuvat."},
+
+    {"type": "teoria", "id": "matkaero", "title": "Optinen matkaero", "pen": false, "cols": "c46",
+     "left": [
+       {"p": "Aalto 2 kulkee kalvon läpi edestakaisin: lisämatka $2d$.", "f": false},
+       {"p": "Kalvossa valo etenee nopeudella $c : n$, mutta taajuus ei muutu. Siksi aallonpituus on $\\lambda : n$."},
+       {"p": "Esimerkiksi $550\\,\\text{nm} : 1{,}33 = {n:lam_n:4}\\,\\text{nm}$."},
+       {"math": "\\Delta s = 2nd", "main": true},
+       {"p": "Tätä verrataan aallonpituuteen $\\lambda$ **ilmassa**."}
+     ],
+     "right": [{"fig": "kalvo/wavelength", "f": false}]},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Kalvo on paljon ohuempi kuin aallonpituus. Miltä se näyttää?", "box": "Ennusta",
+     "left": [
+       {"p": "Saippuakalvo on ilmassa. Katsot siitä heijastunutta valoa.", "f": false},
+       {"options": [{"fig": "kalvo/opt-white"}, {"fig": "kalvo/opt-rainbow"}, {"fig": "kalvo/opt-black", "right": true}, {"fig": "kalvo/opt-red"}], "f": false},
+       {"p": "**C:** lähes musta. Matkaero on lähes nolla, mutta aallot kumoavat toisensa. Miksi?"}
+     ],
+     "notes": "Jokainen valitsee ennen paljastusta. Moni päättelee: matkaero nolla, siis kirkas."},
+
+    {"type": "muistiinpano", "id": "siirtyma", "title": "Heijastus voi kääntää aallon", "pen": true, "cols": "c46",
+     "left": [
+       {"p": "Kun takana on **suuremman taitekertoimen** aine, heijastunut aalto **kääntyy**: harja palaa pohjana.", "f": false},
+       {"p": "Tämä vastaa **puolen aallonpituuden siirtymää**."},
+       {"p": "Kun takana on pienemmän taitekertoimen aine, aalto **ei käänny**."},
+       {"p": "Saippuakalvossa yläpinnan heijastus $1{,}00 \\to 1{,}33$ kääntää aallon, alapinnan $1{,}33 \\to 1{,}00$ ei."}
+     ],
+     "right": [{"fig": "kalvo/shift", "f": false}],
+     "notes": "Vertaa köyden pulssiin: kiinteä pää kääntää, vapaa pää ei."},
+
+    {"type": "tilanne", "id": "musta", "title": "Ohut kalvo on musta, paksumpi voi loistaa", "cols": "c46",
+     "left": [
+       {"p": "**Hyvin ohut kalvo:** vain aalto 1 kääntyy, joten aallot ovat vastakkaisessa vaiheessa.", "f": false},
+       {"p": "Siksi saippuakuplan yläosaan tulee juuri ennen puhkeamista musta laikku."},
+       {"p": "**Kun $2nd = \\tfrac{1}{2}\\lambda$:** matkaero korvaa käännön, ja aallot vahvistavat toisiaan."}
+     ],
+     "right": [{"fig": "kalvo/phase", "f": false}],
+     "notes": "Painovoima valuttaa saippuavettä alaspäin, joten kupla ohenee ylhäältä."},
+
+    {"type": "muistiinpano", "id": "ehdot", "title": "Vahvistava vai heikentävä?", "pen": true, "cols": "c46",
+     "left": [
+       {"p": "**Yksi siirtymä** (saippuakalvo ilmassa):", "f": false},
+       {"math": "\\text{vahvistava: } 2nd = (k + \\tfrac{1}{2})\\lambda", "main": true, "f": "v"},
+       {"math": "\\text{heikentävä: } 2nd = k\\lambda", "main": true, "f": "v"},
+       {"p": "$k = 0, 1, 2, \\ldots$", "f": "v"},
+       {"p": "**Kaksi siirtymää** (tai ei yhtään): ehdot **vaihtavat paikkaa**."},
+       {"symbols": [["$n$", "taitekerroin"], ["$d$", "paksuus"], ["$\\lambda$", "ilmassa"]]}
+     ],
+     "right": [{"fig": "kalvo/two-films", "f": false}],
+     "notes": "Ensin lasketaan siirtymät, vasta sitten valitaan ehto."},
+
+    {"type": "pohdi", "id": "varit", "title": "Miksi $200\\,\\text{nm}$:n kalvo näyttää purppuralta?", "cols": "c46",
+     "left": [
+       {"p": "Saippuakalvo, $n = 1{,}33$. Valkoinen valo tulee kohtisuoraan.", "f": false},
+       {"math": "2nd = 2 \\cdot 1{,}33 \\cdot 200\\,\\text{nm} = {n:opd200:3}\\,\\text{nm}", "f": "200"},
+       {"p": "Yksi siirtymä, $k = 1$: vihreä valo, $\\lambda = 532\\,\\text{nm}$, **kumoutuu**."},
+       {"p": "Punaista ja violettia heijastuu: kalvo näyttää **purppuralta**."}
+     ],
+     "right": [{"fig": "kalvo/bands", "f": false}],
+     "notes": "Kukin väriraita on kohta, jossa kalvo on yhtä paksu. Kuvan kirkkautta on vahvistettu."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Saippuakuplan seinämä", "box": "Esimerkki 1", "pen": false, "cols": "c46",
+     "left": [
+       {"p": "Saippuakuplan seinämän paksuus on eräässä kohdassa $380\\,\\text{nm}$, ja $n = 1{,}33$. Valkoinen valo tulee kohtisuoraan kalvoon.", "f": false},
+       {"p": "**a)** Mikä on optinen matkaero?", "f": false},
+       {"p": "**b)** Mitkä näkyvän valon aallonpituudet $400$–$700\\,\\text{nm}$ heijastuvat voimakkaimmin?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/film380", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: saippuakuplan seinämä", "box": "Ratkaisu 1", "pen": true, "cols": "c64",
+     "left": [
+       {"h": "a) Aalto 2 kulkee kalvon edestakaisin"},
+       {"math": "\\Delta s = 2nd = 2 \\cdot 1{,}33 \\cdot 380\\,\\text{nm} = {n:ex-opd:4}\\,\\text{nm}"},
+       {"h": "b) Yksi siirtymä, joten vahvistava ehto"},
+       {"math": "2nd = (k + \\tfrac{1}{2})\\lambda \\;\\Rightarrow\\; \\lambda = \\frac{2nd}{k + \\frac{1}{2}}", "main": true},
+       {"math": "k = 1: \\ \\lambda = \\frac{{n:ex-opd:4}\\,\\text{nm}}{1{,}5} = {n:ex-con-1:3}\\,\\text{nm}"},
+       {"math": "k = 2: \\ \\lambda = \\frac{{n:ex-opd:4}\\,\\text{nm}}{2{,}5} = {n:ex-con-2:3}\\,\\text{nm}"},
+       {"answer": "Punainen $674\\,\\text{nm}$ ja violetti $404\\,\\text{nm}$."}
+     ],
+     "right": [{"fig": "kalvo/spectrum"}],
+     "notes": "$k = 0$ antaa infrapunaa ja $k = 3$ ultraviolettia. Aallonpituuksien $674\\,\\text{nm}$ ja $404\\,\\text{nm}$ välissä $505\\,\\text{nm}$ kumoutuu ($2nd = 2\\lambda$)."},
+
+    {"type": "kokeile", "id": "sim", "title": "$\\lambda = 550\\,\\text{nm}$: $d = 0$, $103$ ja $207\\,\\text{nm}$. Milloin valo kumoutuu?", "poster": "fy7-14/bands",
+     "notes": "Säätimet: Tilanne, paksuus $d$ ja aallonpituus $\\lambda$. Aseta $d = 0$, sitten $103\\,\\text{nm}$ ja $207\\,\\text{nm}$, kun $\\lambda = 550\\,\\text{nm}$. Vaihda lopuksi tilanteeksi pinnoite. Väriruutu näyttää valkoisen valon heijastuksen: $207\\,\\text{nm}$:n kohdalla se on violetti, ei musta."},
+
+    {"type": "teoria", "id": "pinnoite", "title": "Heijastuksenestopinnoite", "pen": false, "cols": "c46",
+     "left": [
+       {"p": "Ohut kalvo lasin pinnalla. **Molemmat** heijastukset kääntävät aallon.", "f": false},
+       {"p": "Heikentävä ehto on siksi $2nd = (k + \\tfrac{1}{2})\\lambda$. Ohuin, $k = 0$:"},
+       {"math": "d = \\frac{\\lambda}{4n}", "main": true},
+       {"p": "Valo ei katoa: kun sitä heijastuu vähemmän, sitä pääsee lasin läpi enemmän."},
+       {"p": "Violettia ja punaista heijastuu enemmän kuin vihreää: linssi kiiltää **purppuraisena**."}
+     ],
+     "right": [{"fig": "kalvo/coating", "f": false}]},
+
+    {"type": "esimerkki", "id": "esim2", "title": "Objektiivin pinnoite", "box": "Esimerkki 2", "pen": false, "cols": "c46",
+     "left": [
+       {"p": "Objektiivin linssin ($n = 1{,}52$) pinnalle tehdään $\\text{MgF}_2$-pinnoite ($n = 1{,}38$). Sen pitää heijastaa keltaista valoa, $\\lambda = 580\\,\\text{nm}$, mahdollisimman vähän.", "f": false},
+       {"p": "**a)** Kuinka paksu on ohuin tällainen pinnoite?", "f": false},
+       {"p": "**b)** Kuinka suuri on silloin optinen matkaero aallonpituuksina?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/lens", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: objektiivin pinnoite", "box": "Ratkaisu 2", "pen": false, "cols": "c64",
+     "left": [
+       {"h": "a) Kaksi siirtymää, heikentävä ehto ja $k = 0$"},
+       {"math": "2nd = \\tfrac{1}{2}\\lambda \\;\\Rightarrow\\; d = \\frac{\\lambda}{4n}", "main": true},
+       {"math": "d = \\frac{580\\,\\text{nm}}{4 \\cdot 1{,}38} = {n:coat2_d:3}\\,\\text{nm}"},
+       {"h": "b) Verrataan matkaeroa aallonpituuteen"},
+       {"math": "\\frac{2nd}{\\lambda} = \\frac{{n:coat2_opd:3}\\,\\text{nm}}{580\\,\\text{nm}} = 0{,}50"},
+       {"answer": "$d \\approx {n:coat2_d:3}\\,\\text{nm}$. Matkaero on puoli aallonpituutta."}
+     ],
+     "right": [{"fig": "kalvo/coating580"}],
+     "notes": "Järkevyys: pinnoite on noin neljäsosa aallonpituudesta pinnoitteessa, $580\\,\\text{nm} : 1{,}38 \\approx {n:coat2_lam:3}\\,\\text{nm}$."}
+  ]
+}

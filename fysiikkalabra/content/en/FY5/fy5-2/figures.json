@@ -37,5 +37,9 @@
  "tukipiste": "pivot",
  "Kuva mittakaavassa: tasa-aineinen lankku, pituus 4,00 metriä ja massa 25,0 kilogrammaa, on vaakasuorassa kahden tuen varassa. Vasen tuki on 0,50 metrin ja oikea tuki 3,00 metrin päässä lankun vasemmasta päästä.": "A drawing to scale: a uniform plank, 4.00 metres long with a mass of 25.0 kilograms, rests horizontally on two supports. The left support is 0.50 metres and the right support 3.00 metres from the left end of the plank.",
  "Kuva mittakaavassa: tasa-aineinen lankku, pituus 3,0 metriä ja paino 160 newtonia, on vaakasuorassa kahden tuen varassa. Tuki A on lankun vasemmassa päässä ja tuki B 2,0 metrin päässä vasemmasta päästä. Lankun oikeaan päähän on ripustettu maalipurkki, jonka paino on 40 newtonia.": "A drawing to scale: a uniform plank, 3.0 metres long with a weight of 160 newtons, rests horizontally on two supports. Support A is at the left end of the plank and support B 2.0 metres from the left end. A paint can weighing 40 newtons hangs from the right end of the plank.",
- "lankku ": "plank "
+ "lankku ": "plank ",
+ "t": "lad",
+ "h\\relax": "pers",
+ "s": "w",
+ "Voimakuvio: tikkaat vinona suorakulmiona. Alapäässä lattian tukivoima ylös ja kitka seinää kohti, yläpäässä seinän tukivoima seinästä poispäin, keskellä tikkaiden paino alas ja sen yläpuolella, matkan s päässä alapäästä, henkilön paino alas.": "Free-body diagram: the ladder as a tilted rectangle. At the lower end the normal force of the floor upwards and the friction towards the wall, at the upper end the normal force of the wall away from the wall, the weight of the ladder downwards at the middle and above it, at a distance s from the lower end, the weight of the person downwards."
 }

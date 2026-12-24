@@ -22,7 +22,8 @@
               "points": 1
             },
             {
-              "text": "Kirjoitin, että magneettinen voima on kohtisuorassa nopeutta ja kenttää vastaan ja osoittaa ylöspäin, sähköinen voima alaspäin. Voimat ovat yhtä suuret, koska ioni kulkee suoraan tasaisella nopeudella.",
+              "text": "Kirjoitin, että magneettinen voima on kohtisuorassa nopeutta ja kenttää vastaan ja osoittaa oikean käden säännön mukaan ylöspäin, sähköinen voima alaspäin. Voimat ovat yhtä suuret, koska ioni kulkee suoraan tasaisella nopeudella.",
+              "detail": "Magneettinen voima osoittaa ylöspäin ja sähköinen voima alaspäin.",
               "tag": "concept",
               "points": 1
             },
@@ -242,7 +243,7 @@
           "id": "c",
           "kind": "calc",
           "points": 3,
-          "text": "Valo palaa kunnolla, kun dynamon jännitteen tehollinen arvo on vähintään valon nimellisjännite. Arvioi pienin vauhti, jolla näin on. Oleta, että valo saa saman jännitteen kuin tyhjäkäynnillä mitattiin.",
+          "text": "Valo palaa kunnolla, kun dynamon jännitteen tehollinen arvo on vähintään valon nimellisjännite. Arvioi pienin vauhti, jolla näin on. Oleta, että valo saa saman jännitteen kuin mitattiin, kun valo oli pois päältä.",
           "answer": {
             "value": 12,
             "unit": "km/h",
@@ -262,7 +263,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$v_\\text{min} \\approx 3{,}2\\,\\text{m/s} \\approx 12\\,\\text{km/h}$"
+              "detail": "Vähintään noin $12\\,\\text{km/h}$ ($3{,}2\\,\\text{m/s}$ ennen pyöristystä ylös)"
             }
           ]
         },
@@ -649,7 +650,7 @@
           "id": "e",
           "kind": "calc",
           "points": 3,
-          "text": "Suojaikkunan kalvo on suunniteltu niin, että ikkuna heijastaa mahdollisimman vähän levyn spektrin huipun aallonpituudella (a-kohta), kun valo tulee kohtisuoraan. Kuinka paksu on ohuin kalvo, joka toimii näin? Asentaja huomaa, että ikkunasta heijastuu päivänvalossa vihertävää valoa. Hän epäilee, että kalvo on väärä. Arvioi epäilyä.",
+          "text": "Suojaikkunan kalvo on suunniteltu niin, että ikkuna heijastaa mahdollisimman vähän aihion spektrin huipun aallonpituudella (a-kohta), kun valo tulee kohtisuoraan. Kuinka paksu on ohuin kalvo, joka toimii näin? Asentaja huomaa, että ikkunasta heijastuu päivänvalossa vihertävää valoa. Hän epäilee, että kalvo on väärä. Arvioi epäilyä.",
           "answer": {
             "value": 362,
             "unit": "nm",
@@ -796,7 +797,7 @@
               "detail": "Tulos sopii natriumiin, mutta myös heliumiin. Niiden ero, noin $1{,}4\\,\\text{nm}$, on epävarmuutta pienempi. Päätelmä ei siis ole perusteltu tällä mittauksella."
             },
             {
-              "text": "Ehdotin parannuksen, joka erottaa maksimit: toisen kertaluvun ja lisäksi tarkemman goniometrin tai tiheämmän hilan, goniometrin, jonka tarkkuus on $0{,}01^\\circ$, tai selvästi tiheämmän hilan. Kirjoitin kulmaeron näkyviin.",
+              "text": "Ehdotin parannuksen, joka erottaa maksimit. Sellainen on tarkempi goniometri (esimerkiksi $0{,}01^\\circ$) tai selvästi tiheämpi hila. Myös toinen kertaluku auttaa, mutta se ei yksin riitä. Kirjoitin viivojen kulmaeron näkyviin.",
               "tag": "experiment",
               "points": 1
             }

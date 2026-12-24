@@ -4,7 +4,7 @@
 **Periaate:** Systeemin kokonaisliikemäärä on vaunujen liikemäärien vektorisumma. Yhdessä ulottuvuudessa se on liikemäärien summa, kun liikemäärillä on etumerkit. Vasemmalle liikkuvan vaunun nopeus ja liikemäärä ovat negatiivisia.
 **Kaava:** Liikemäärä on massa kertaa nopeus: $p = mv$. Systeemin kokonaisliikemäärä on osien liikemäärien summa, joten $p_\text{kok} = m_1 v_1 + m_2 v_2$
 **Muunnokset:** Muunnoksia ei tarvita, koska massat ovat kilogrammoina ja nopeudet yksikössä $\text{m/s}$.
-**Sijoitus:** $p_\text{kok} = (0{,}40 \cdot 0{,}50 + 0{,}25 \cdot (-0{,}60))\,\text{kg}\cdot\text{m/s} = (0{,}20 - 0{,}15)\,\text{kg}\cdot\text{m/s} = 0{,}050\,\text{kg}\cdot\text{m/s}$
+**Sijoitus:** $$\begin{aligned} p_\text{kok} &= (0{,}40 \cdot 0{,}50 \\ &\quad + 0{,}25 \cdot (-0{,}60))\,\text{kg}\cdot\text{m/s} \\ &= (0{,}20 - 0{,}15)\,\text{kg}\cdot\text{m/s} \\ &= 0{,}050\,\text{kg}\cdot\text{m/s} \end{aligned}$$
 **Vastaus:** $0{,}050\,\text{kg}\cdot\text{m/s}$ eli oikealle. Vastauksessa on kaksi merkitsevää numeroa, koska massoissa ja nopeuksissa on kaksi.
 **Järkevyys:** Kokonaisliikemäärä on positiivinen, koska oikealle liikkuvan vaunun liikemäärä $0{,}20\,\text{kg}\cdot\text{m/s}$ on suurempi kuin vasemmalle liikkuvan $0{,}15\,\text{kg}\cdot\text{m/s}$. Se on pienempi kuin kummankin vaunun liikemäärä, koska liikemäärät osoittavat vastakkaisiin suuntiin ja kumoavat toisensa osittain.
 

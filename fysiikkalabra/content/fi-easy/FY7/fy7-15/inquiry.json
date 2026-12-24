@@ -47,7 +47,7 @@
       "type": "choice",
       "layout": "figures",
       "title": "Ennuste 1: kaksi kalvoa",
-      "prompt": "Lampun polarisoimaton valo kulkee kahden polarisaattorikalvon läpi. Toisen kalvon, analysaattorin, läpäisysuunta on aluksi sama kuin ensimmäisen. Analysaattoria kierretään vähitellen $90^\\circ$. Miten analysaattorin läpi tulevan valon intensiteetti muuttuu?",
+      "prompt": "Lampun polarisoimaton valo kulkee kahden polarisaattorikalvon läpi. Toisen kalvon, analysaattorin, läpäisysuunta on aluksi sama kuin ensimmäisen. Analysaattoria kierretään vähitellen $90^\\circ$. Miten analysaattorin läpi tulevan valon intensiteetti muuttuu? Kuvaajissa $I_1$ on intensiteetti ensimmäisen kalvon jälkeen.",
       "justify": true,
       "reveal": {
         "after": "koe-1",
@@ -57,10 +57,10 @@
         {
           "text": "Se pienenee tasaisesti kulman mukana, ja kulmalla $90^\\circ$ valoa ei tule lainkaan.",
           "figure": "fy7-15/opt-kierto-linear",
-          "feedback": "Mallin arvot kumoavat tämän. Jos intensiteetti pienenisi tasaisesti, kulmalla $30^\\circ$ jäljellä olisi kaksi kolmasosaa eli $33{,}3\\,\\%$ lampun valosta. Malli antaa kuitenkin $37{,}5\\,\\%$. Aluksi intensiteetti pienenee hitaasti ja vasta sitten nopeasti. Kulmalla $60^\\circ$ jäljellä on $12{,}5\\,\\%$."
+          "feedback": "Mallin arvot kumoavat tämän. Jos intensiteetti pienenisi tasaisesti, kulmalla $30^\\circ$ analysaattorin läpi pääsisi kaksi kolmasosaa ensimmäisen kalvon läpi tulleesta valosta. Se on $33{,}3\\,\\%$ lampun valosta. Malli antaa kuitenkin $37{,}5\\,\\%$. Aluksi intensiteetti pienenee hitaasti ja vasta sitten nopeasti. Kulmalla $60^\\circ$ jäljellä on $12{,}5\\,\\%$."
         },
         {
-          "text": "Se pienenee aluksi hitaasti ja sitten nopeammin, ja kulmalla $90^\\circ$ valoa ei tule lainkaan.",
+          "text": "Se pienenee aluksi hitaasti, sitten nopeammin ja lopussa taas hitaammin, ja kulmalla $90^\\circ$ valoa ei tule lainkaan.",
           "figure": "fy7-15/opt-kierto-cos2",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä. Lampun valosta tulee läpi $50{,}0\\,\\%$ kulmalla $0^\\circ$, $46{,}7\\,\\%$ kulmalla $15^\\circ$, $37{,}5\\,\\%$ kulmalla $30^\\circ$, $12{,}5\\,\\%$ kulmalla $60^\\circ$ ja $0\\,\\%$ kulmalla $90^\\circ$. Ristissä olevien kalvojen läpi ei pääse valoa."
@@ -158,7 +158,8 @@
       },
       "locked": [
         "n",
-        "theta1"
+        "theta1",
+        "theta2"
       ],
       "vary": "theta3",
       "names": {
@@ -323,7 +324,7 @@
       "criteria": [
         "Kerroin, että ensimmäinen kalvo päästää läpi puolet polarisoimattomasta valosta.",
         "Kerroin, että ristissä olevien kalvojen läpi ei tule valoa.",
-        "Totesin taulukon arvoilla, että intensiteetti pienenee aluksi hitaasti ja sitten nopeammin.",
+        "Totesin taulukon arvoilla, että intensiteetti pienenee aluksi hitaasti, sitten nopeammin ja lopussa taas hitaammin.",
         "Kerroin, että kun kalvojen läpäisysuunnat ovat samat, kaikki ensimmäisen kalvon läpi tullut valo pääsee läpi."
       ],
       "core": true
@@ -555,7 +556,7 @@
         "Kerron, että kahden polaroidun linssin läpi näkyvä kirkkaus muuttuu kiertäessä. Kirkkaus on pienin, kun läpäisysuunnat ovat kohtisuorassa.",
         "Kerron, että pelkästään tumma linssi ei muuta kirkkautta, kun sitä kierretään.",
         "Kerron, että ensimmäinen polarisaattori päästää läpi puolet polarisoimattomasta valosta.",
-        "Luen kokeen 1 taulukosta, että kulmalla $60^\\circ$ läpi pääsee $12{,}5\\,\\%$."
+        "Kerron kokeen 1 taulukon tai laskun perusteella, että kulmalla $60^\\circ$ läpi pääsee $12{,}5\\,\\%$."
       ],
       "core": true
     },

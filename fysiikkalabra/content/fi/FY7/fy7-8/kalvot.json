@@ -1,0 +1,143 @@
+{
+  "title": "Muuntaja ja sähköenergian siirto",
+  "calc": {"e_I": "80e6/110e3", "e_Ph": "5.0*(80e6/110e3)**2/1e6", "e_pct": "5.0*(80e6/110e3)**2/80e6*100", "e_Ph2": "5.0*(80e6/220e3)**2/1e6", "d_RI": "6.0*(200e6/400e3)/1e3"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · luku 8", "fig": "kalvo/title",
+     "keys": ["**Muuntaja** muuttaa vaihtojännitettä", "Johdon **häviöteho** $P_\\text{h} = RI^2$", "Sähkö siirretään **suurjännitteellä**"],
+     "notes": "Kysy: missä olet nähnyt muuntajan? Palaa suurjännitteen kysymykseen seuraavalla kalvolla."},
+
+    {"type": "pohdi", "id": "miksi", "title": "Miksi sähkö kulkee $400\\,\\text{kV}$:n jännitteellä, vaikka pistorasiassa on $230\\,\\text{V}$?", "cols": "c46",
+     "left": [
+       {"p": "Jännitettä ensin nostetaan valtavasti ja sitten lasketaan vaiheittain.", "f": false},
+       {"p": "Se vaatii kalliita muuntajia ja korkeita pylväitä."},
+       {"p": "Kun siirretään **sama teho**, suuri jännite tarkoittaa **pientä virtaa**, ja pieni virta **pieniä häviöitä**. Tänään perustellaan miksi."}
+     ],
+     "right": [{"img": "pics/fy7/fy7-8-hero.webp", "alt": "Kuvitus: voimalaitos, pitkä voimajohto ja kaukana näkyvä kaupunki.", "f": false}],
+     "notes": "Kerää arvaukset taululle ennen viimeistä vaihetta. Voimajohdot: kantaverkko 400, 220 ja 110 kV."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Paristo muuntajan ensiökäämiin: miten toisiojännite käyttäytyy?", "box": "Ennusta",
+     "left": [
+       {"p": "Kytkin suljetaan katkoviivan hetkellä ja jätetään kiinni.", "f": false},
+       {"options": [{"fig": "kalvo/opt-const"}, {"fig": "kalvo/opt-pulse", "right": true}, {"fig": "kalvo/opt-ramp"}, {"fig": "kalvo/opt-zero"}], "f": false},
+       {"p": "**B:** pulssi kytkentähetkellä, sitten nolla. Vakiovirta antaa vakiovuon, eikä vakiovuo indusoi jännitettä."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Pulssin suunta riippuu käämien kiertosuunnasta, joten sitä ei tässä kysytä."},
+
+    {"type": "muistiinpano", "id": "muuntaja", "title": "Muuntaja", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "**Muuntajassa** on suljettu rautasydän ja kaksi käämiä.", "f": false},
+       {"p": "**Ensiökäämiin** kytketään vaihtojännite, **toisiokäämistä** saadaan jännite laitteelle."},
+       {"p": "Käämit eivät kosketa toisiaan."},
+       {"p": "Vaihtovirran muuttuva **magneettivuo** kulkee sydäntä pitkin toisiokäämin läpi ja indusoi siihen jännitteen, jonka taajuus on sama."}
+     ],
+     "right": [{"fig": "kalvo/trafo", "f": false}]},
+
+    {"type": "teoria", "id": "vuo", "title": "Miksi vaihtovirta?", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Jännite indusoituu vain, kun vuo **muuttuu**.", "f": false},
+       {"p": "Akun tasavirta antaa vakiovuon, joten $U_2 = 0$."},
+       {"p": "Jännitepulssi näkyy vain, kun virta kytketään tai katkaistaan."},
+       {"p": "Siksi sähköverkossa käytetään **vaihtovirtaa**."}
+     ],
+     "right": [{"fig": "kalvo/acdc", "f": false}]},
+
+    {"type": "muistiinpano", "id": "muuntosuhde", "title": "Kierrokset määräävät jännitteen", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "Ideaalisessa muuntajassa sama muuttuva vuo lävistää joka kierroksen: joka kierrokseen indusoituu sama jännite $u$.", "f": false},
+       {"math": "U_1 = N_1 u, \\quad U_2 = N_2 u"},
+       {"p": "Jaetaan yhtälöt puolittain:"},
+       {"math": "\\frac{U_1}{U_2} = \\frac{N_1}{N_2}", "main": true},
+       {"p": "Suhde $N_1 : N_2$ on **muuntosuhde**. $N_2 > N_1$ nostaa, $N_2 < N_1$ laskee jännitettä."}
+     ],
+     "right": [{"fig": "kalvo/turns", "f": false}]},
+
+    {"type": "teoria", "id": "teho", "title": "Teho säilyy, virta muuttuu", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Ideaalinen muuntaja ei kuluta energiaa (resistiivinen kuorma):", "f": false},
+       {"math": "U_1 I_1 = U_2 I_2"},
+       {"math": "\\frac{U_1}{U_2} = \\frac{I_2}{I_1}", "main": true},
+       {"p": "Kun jännite kymmenkertaistuu, virta pienenee **kymmenesosaan**."},
+       {"p": "Oikeassa muuntajassa osa energiasta muuttuu sisäenergiaksi: suurten muuntajien hyötysuhde on yli $99\\,\\%$."}
+     ],
+     "right": [{"fig": "kalvo/power", "f": false}]},
+
+    {"type": "tilanne", "id": "muuntajat", "title": "Muuntajia on pienestä suureen",
+     "left": [{"img": "pics/fy7/transformer-750kv.webp", "alt": "Suuri muuntaja sähköasemalla.", "f": false}],
+     "right": [{"img": "pics/fy7/fy7-8-scene.webp", "alt": "Kuvitus: puhelimen laturi pistorasiassa ja latautuva puhelin.", "f": false}, {"p": "**Voimalaitoksen** muuntaja nostaa jännitteen, **laturin** muuntaja laskee sen noin $5\\,\\text{V}$:iin."}],
+     "notes": "Kuvan muuntajan suurempi jännite on 750 kV. Laturi muuttaa verkkojännitteen ensin suuritaajuiseksi, jolloin muuntaja voi olla pieni."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Sähköaseman muuntaja", "box": "Esimerkki 1", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Ideaalinen muuntaja laskee jännitteen $110\\,\\text{kV}$ jännitteeksi $20\\,\\text{kV}$. Toisiokäämissä on $360$ kierrosta, ja lähtevä virta on $450\\,\\text{A}$.", "f": false},
+       {"p": "**a)** Kuinka monta kierrosta ensiökäämissä on?", "f": false},
+       {"p": "**b)** Kuinka suuri virta ensiökäämissä kulkee?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/substation", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: sähköaseman muuntaja", "box": "Ratkaisu 1", "cols": "c64", "pen": false,
+     "left": [
+       {"h": "a) Jännitteet suhtautuvat kuten kierrokset"},
+       {"math": "\\frac{U_1}{U_2} = \\frac{N_1}{N_2} \\;\\Rightarrow\\; N_1 = \\frac{N_2 U_1}{U_2}"},
+       {"math": "N_1 = \\frac{360 \\cdot 110\\,\\text{kV}}{20\\,\\text{kV}} = {n:ex-N1:4}"},
+       {"h": "b) Teho säilyy"},
+       {"math": "\\frac{U_1}{U_2} = \\frac{I_2}{I_1} \\;\\Rightarrow\\; I_1 = \\frac{I_2 U_2}{U_1}"},
+       {"math": "I_1 = \\frac{450\\,\\text{A} \\cdot 20\\,\\text{kV}}{110\\,\\text{kV}} = {n:ex-I1:4}\\,\\text{A}"},
+       {"answer": "$N_1 = {n:ex-N1:4}$ ja $I_1 \\approx {n:ex-I1:2}\\,\\text{A}$"}
+     ],
+     "right": [{"fig": "kalvo/substation-tall", "f": false}],
+     "notes": "Järkevyys: jännite laskee, joten ensiössä on enemmän kierroksia ja pienempi virta. Kummankin puolen teho on noin 9,0 MW."},
+
+    {"type": "kokeile", "id": "siirto", "title": "$U = 400 \\to 200 \\to 100\\,\\text{kV}$. Mitä häviöteholle tapahtuu?", "poster": "fy7-8/grid",
+     "notes": "Alussa U = 400 kV, P = 200 MW, johdon pituus 150 km. Kysy ennuste ennen säätöä: 400 kV → 200 kV → 100 kV. Häviöteho on 1,5 → 6,0 → 24 MW."},
+
+    {"type": "muistiinpano", "id": "haviot", "title": "Siirtojohdon häviöteho", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "Voimalaitos lähettää tehon $P$ jännitteellä $U$:", "f": false},
+       {"math": "P = UI \\;\\Rightarrow\\; I = \\frac{P}{U}"},
+       {"math": "P_\\text{h} = RI^2 = \\frac{RP^2}{U^2}", "main": true},
+       {"p": "$R$ johtimien yhteinen resistanssi, $I$ johdon virta."},
+       {"p": "Sama teho, kaksinkertainen $U$: häviöteho pienenee **neljäsosaan**."}
+     ],
+     "right": [{"fig": "kalvo/circuit", "f": false}],
+     "notes": "Kaksijohtiminen malli on yksinkertaistus. Kantaverkko on kolmivaiheinen, ja 400 kV on pääjännite. Vaihtovirran nuolet näyttävät hetkellisen suunnan."},
+
+    {"type": "tilanne", "id": "verkko", "title": "Sähkön matka kotiin",
+     "left": [
+       {"fig": "kalvo/grid", "f": false},
+       {"p": "Jännite **nostetaan** voimalaitoksella ja **lasketaan** vaiheittain. Kantaverkko: $400$, $220$ ja $110\\,\\text{kV}$."},
+       {"p": "Suurjännitettä ei tuoda koteihin: se olisi hengenvaarallinen."}
+     ],
+     "notes": "Kantaverkon häviöt vastaavat noin 2 % Suomessa käytetystä sähköstä (Fingrid, Yhteisillä linjoilla 2026)."},
+
+    {"type": "esimerkki", "id": "esim2", "title": "Voimajohto kaupunkiin", "box": "Esimerkki 2", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Teho $80\\,\\text{MW}$ siirretään jännitteellä $110\\,\\text{kV}$. Johtimien yhteinen resistanssi on $5{,}0\\,\\Omega$. Käytä kaksijohtimista mallia.", "f": false},
+       {"p": "**a)** Kuinka suuri on häviöteho?", "f": false},
+       {"p": "**b)** Kuinka suuri häviöteho olisi jännitteellä $220\\,\\text{kV}$?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/line", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: voimajohto", "box": "Ratkaisu 2", "cols": "c64", "pen": true,
+     "left": [
+       {"h": "a) Ensin virta, sitten häviöteho"},
+       {"math": "P = UI,\\; P_\\text{h} = RI^2 \\;\\Rightarrow\\; P_\\text{h} = R\\left(\\frac{P}{U}\\right)^2"},
+       {"math": "P_\\text{h} = 5{,}0\\,\\Omega \\cdot \\left(\\frac{80\\,\\text{MW}}{110\\,\\text{kV}}\\right)^2 = {n:e_Ph:3}\\,\\text{MW}"},
+       {"h": "b) Jännite kaksinkertaistuu"},
+       {"math": "P_\\text{h,2} = \\frac{RP^2}{(2U)^2} = \\frac{P_\\text{h}}{4}"},
+       {"math": "P_\\text{h,2} = \\frac{{n:e_Ph:3}\\,\\text{MW}}{4} = {n:e_Ph2:2}\\,\\text{MW}"},
+       {"answer": "a) $\\approx {n:e_Ph:2}\\,\\text{MW}$, b) $\\approx {n:e_Ph2:2}\\,\\text{MW}$"}
+     ],
+     "right": [{"fig": "kalvo/line-tall", "f": false}],
+     "notes": "Virta on noin 730 A. Järkevyys: häviö on 3,3 % tehosta, ja 220 kV:lla neljäsosa siitä."},
+
+    {"type": "pohdi", "id": "virhe", "title": "Miksi häviötehoa ei saa laskea lausekkeella $U^2 : R$?", "cols": "c46",
+     "left": [
+       {"p": "$P = 200\\,\\text{MW}$, $U = 400\\,\\text{kV}$, $R = 6{,}0\\,\\Omega$. Opiskelija laskee: $U^2 : R \\approx {n:virhe-wrong:2}\\,\\text{MW}$.", "f": false},
+       {"p": "Häviöteho ei voi olla suurempi kuin siirrettävä teho."},
+       {"p": "$U$ ei ole johdon yli oleva jännite. Johdossa jännitehäviö on vain $RI = {n:d_RI:2}\\,\\text{kV}$.", "f": "d"},
+       {"math": "P_\\text{h} = RI^2 = {n:virhe-right:2}\\,\\text{MW}", "main": true}
+     ],
+     "right": [{"fig": "kalvo/drop", "f": false}],
+     "notes": "Virta I = P : U = 500 A. Pyydä opiskelijoita selittämään, mitä jännite U mittaa. Loppukysymys: miksi muuntaja ei toimi akulla?"}
+  ]
+}

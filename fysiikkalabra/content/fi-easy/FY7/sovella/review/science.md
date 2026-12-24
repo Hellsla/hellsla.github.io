@@ -1,20 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1be560d98ac4a7fc
+CONTENT-HASH: 91db43a2add2d0ae
 
 ## Blocking
-None. The earlier finding (s2 c, smallest speed rounded down) is fixed: the solution, the criterion, the answer value and the accepted range (11,4-12 km/h) now agree, and the exact 11,42 km/h is inside the 5 % tolerance.
+None.
 
 ## Polish
-- s1 d) Järkevyys: the slit size is not given. NYT "Ero on paljon suurempi kuin raon koko, joten magneetti erottaa isotoopit varmasti." -> UUSI "Ero on useita senttimetrejä, joten kapea rako erottaa isotoopit."
-- s4 e, tasks.json: the source of the spectrum is called "aihio" everywhere else, and "levyn" can be read as the window glass. NYT "mahdollisimman vähän levyn spektrin huipun aallonpituudella (a-kohta)" -> UUSI "mahdollisimman vähän aihion spektrin huipun aallonpituudella (a-kohta)".
+- lessons/FY7/sovella/figures.py, fy7-s4 spectrum: the label "näkyvä" now stands beside the shaded band, over about 0,9-2,2 µm and just above the infrared peak, so it can be read as naming the peak. Tie it to the band (a short leader line, or place it low beside the band). Not blocking: the band is shaded and part b says the radiation is almost all infrared.
 
 ## Checked
-Full read in the earlier round (tasks.json, solutions.md, figures.json, figures.py, answers.py, all 6 figures; hash d65544249047ee3d), with my own calculation of s1 b-e, s2 a-c and e, s3 a-e, s4 a, c, d, e and s5 a-d. All agreed.
-
-Delta f60eb315eb..HEAD, every change read:
-- s2 c: the fix above, in solutions.md and tasks.json.
-- s3 e: the force is about 710 times the normal one and 2,1 times the weight. Both are right.
-- s4 e: the wavelength is now taken from part a (2,0 um), which the student has read there. The answer 362 nm is unchanged.
-- s1 d, s2 a, s3 a-c, s4 a, c and s5 b: only words added to the answer sentences; quantities named correctly and the numbers unchanged.
-
-No figure changed. practice.py check: OK. The built page was not opened in this round.
+Delta review of the polish edits (git diff origin/main, list items 34-54) with the context they need; unchanged material was not re-reviewed.
+- Recomputed: s2 c 3,17 m/s = 11,4 km/h, rounded up to 12; s5 d angles 20,64° and 20,70° (difference 0,05°), second order of the yellow lines up to 849 lines/mm; the new parenthesis agrees with the 600 lines/mm grating.
+- s1 a: v to the right and B into the paper give an upward magnetic force on a positive ion, so the right-hand-rule wording and the new detail hold. s1 d, s3 d density symbol, s3 e accepted method, s4 a surface temperature, s4 e phase reversal and slab: correct and consistent.
+- Figures rendered from figures.py (Finnish labels): the voltage graph (symbol e, 14 V, 30 ms) and the fibre figure (each angle label at its own arc) are right.

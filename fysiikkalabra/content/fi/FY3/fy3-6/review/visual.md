@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 02fa8c6b6b5583c5
+CONTENT-HASH: 5aabd616e9de8fb4
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta (button handler only): fy3-6-sim-390, sim-t100-390 (Upota runs to equilibrium, graph complete), lab-1280-1. No clipping or overlap; no text or figure changed.
+- Delta: the reworded opening in lesson theory and worked example 1.
+- Own element captures from the current preview page: each changed paragraph at 390 px, and its surrounding block at 1280 px.
+- Natural wording, terms and maths render correctly; no clipping.
+- Packet capture fy3-6-example-390-1: new Periaate in its stage, layout intact.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -51,6 +51,34 @@ N_F = [1, 2, 3, 4, 5, 6]
 V_T = [1.06, 1.45, 1.84, 2.08, 2.39, 2.54]
 
 
+def _fall(f, cx, title, v, Fv, below):
+    """One moment of the falling stack of four filters (part b): v in m/s, the air resistance Fv in N."""
+    m = 4 * M_F; G = m * g
+    a = (G - Fv) / m
+    cy, w, h = 118, 120, 56
+    f.tex(cx, 26, title, "middle", MUTED, size=24)
+    d = FBD(f, 2600, body=(cx, cy, w, h), m=m, a=(0, -a))
+    d.force("G", (0, -G), (cx, cy), "gravity", lab=(26, -8))
+    d.force("F_v", (0, Fv), (cx - 34, cy + h / 2), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}", lab=(-30, -8 if Fv < G else -50), push=True)
+    d.draw()
+    d.motion(r"\overline{v}", (0, -1), (cx + 88, cy - 28), 36 * v, lab=(20, -10))
+    if a > 0.01: d.motion(r"\overline{a}", (0, -1), (cx - 88, cy - 28), 60, lab=(-20, -10))
+    else: f.tex(cx - 104, cy, r"a = 0", "middle", MUTED)
+    f.tex(cx, 306, below, "middle")
+
+
+def filters_fbd():
+    """fy9-harjoituskoe-s8 a: the falling stack of four filters soon after the release (1,00 m/s) and at its terminal
+    speed (2,08 m/s); the air resistance from the slope of part d, 0,0107 kg/m (teacher 2026-12-23)."""
+    f = Fig("fy9-harjoituskoe-s8-fbd", 330, "Kaksi voimakuviota neljän suodatinpussin pinosta, joka putoaa alaspäin. Vasemmalla nopeus on "
+            "vielä pieni: paino G osoittaa pinon keskipisteestä alas, ja ilmanvastus F v työntää pinoa alhaalta ylöspäin. Ilmanvastuksen "
+            "nuoli on paljon lyhyempi kuin painon, joten kiihtyvyys a osoittaa alas. Oikealla nopeus on vakio: nopeusnuoli v on pidempi, "
+            "ilmanvastuksen nuoli on yhtä pitkä kuin painon nuoli ja kiihtyvyys on nolla.")
+    _fall(f, 150, r"\text{nopeus kasvaa}", 1.00, 0.0107 * 1.00 ** 2, r"F_\text{v} < G")
+    _fall(f, 450, r"\text{vakionopeus}", 2.08, 4 * M_F * g, r"F_\text{v} = G")
+    return f.svg()
+
+
 def filters_graph():
     """fy9-harjoituskoe-s8 c and d: the drag force (= weight at terminal speed) against the square of the terminal
     speed, the six points, the line through the origin and the point of the line the slope is read from."""
@@ -161,10 +189,11 @@ def search_coil_graph():
     return f.svg()
 
 
-FIGURES = {"fy9-harjoituskoe-s2-fbd": crate_fbd, "fy9-harjoituskoe-s8-graph": filters_graph,
+FIGURES = {"fy9-harjoituskoe-s2-fbd": crate_fbd, "fy9-harjoituskoe-s8-fbd": filters_fbd, "fy9-harjoituskoe-s8-graph": filters_graph,
            "fy9-harjoituskoe-s9-graph": well_graph, "fy9-harjoituskoe-s10-graph": spring_graph,
            "fy9-harjoituskoe-s11-graph": search_coil_graph}
 REUSE = {"fy9-harjoituskoe-s2-fbd": "reveals: the model force diagram of task fy9-harjoituskoe-s2 (its solution)",
+         "fy9-harjoituskoe-s8-fbd": "reveals: the model force diagram of task fy9-harjoituskoe-s8 (its solution)",
          "fy9-harjoituskoe-s8-graph": "reveals: the model graph of task fy9-harjoituskoe-s8 (its solution)",
          "fy9-harjoituskoe-s9-graph": "reveals: the model graph of task fy9-harjoituskoe-s9 (its solution)",
          "fy9-harjoituskoe-s10-graph": "reveals: the model graph of task fy9-harjoituskoe-s10 (its solution)",

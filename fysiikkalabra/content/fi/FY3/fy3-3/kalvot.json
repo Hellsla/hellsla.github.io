@@ -1,0 +1,462 @@
+{
+ "title": "Termodynaa­minen systeemi, tilanmuuttujat ja lämpötila",
+ "calc": {
+  "t250": "250-273.15",
+  "d2030": "30-20",
+  "ratio": "(20+273.15)/(10+273.15)",
+  "k": "(137-100)/(100-0)",
+  "theta0": "-100/((137-100)/100)",
+  "p2": "101*(80+273.15)/(20+273.15)",
+  "pwrong": "101*80/20"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · luku 3",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Systeemi** ja ympäristö",
+    "Tilanmuuttujat $p$, $V$, $T$",
+    "**Kelvinasteikko**"
+   ],
+   "notes": "Kysy kuvasta: mitä astiassa on, ja millä suureilla sen tilaa voisi kuvata?"
+  },
+  {
+   "type": "pohdi",
+   "id": "rengas",
+   "title": "Miksi rengas on kovempi helteellä kuin pakkasella?",
+   "box": "Pohdi",
+   "cols": "",
+   "left": [
+    {
+     "fig": "kalvo/scene",
+     "f": false
+    },
+    {
+     "p": "Pakkasessa rengas painuu peukalon alla."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-3/hero",
+     "f": false
+    },
+    {
+     "p": "Helteellä sama rengas on kova. Ilmaa ei ole lisätty."
+    }
+   ],
+   "notes": "Jokainen kirjoittaa mielessään arvauksen: mitä renkaan ilmalle tapahtuu? Palataan tähän tunnin lopussa."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "systeemi",
+   "title": "Termodynaaminen systeemi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Termodynaaminen systeemi** on tarkasteltavaksi rajattu osa maailmaa. Kaikki muu on **ympäristöä**.",
+     "f": false
+    },
+    {
+     "p": "**Suljetusta** systeemistä ei pääse ainetta ulos eikä sisään."
+    },
+    {
+     "p": "Tilaa kuvaavat **tilanmuuttujat**: lämpötila $T$, paine $p$, tilavuus $V$ ja aineen määrä."
+    },
+    {
+     "p": "Paine on voima pinta-alaa kohti, yksikkö pascal ($\\text{Pa}$)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/system",
+     "crop": "70 45 500 280",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "rengas-systeemi",
+   "title": "Renkaan ilma on systeemi. Mikä on ympäristö?",
+   "box": "Ajattele",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Rajaa systeemiksi renkaan sisällä oleva ilma.",
+     "f": false
+    },
+    {
+     "p": "**Ympäristö:** kumi, vanne ja ulkoilma, eli kaikki systeemin ulkopuolella.",
+     "f": "env"
+    },
+    {
+     "p": "Kun venttiili on kiinni eikä rengas vuoda, systeemi on **suljettu**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tyre",
+     "f": false
+    }
+   ],
+   "notes": "Kysy ensin vastaus ja vasta sitten paljasta. Kysy lisäksi: mitkä tilanmuuttujat voivat muuttua, kun pyörä siirtyy aurinkoon?"
+  },
+  {
+   "type": "tilanne",
+   "id": "mikromalli",
+   "title": "Kaasun mikromalli",
+   "box": "Malli",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Hiukkaset liikkuvat jatkuvasti joka suuntaan.",
+     "f": false
+    },
+    {
+     "p": "**Lämpötila** kertoo hiukkasten keskimääräisestä **liike-energiasta**."
+    },
+    {
+     "p": "**Paine** syntyy, kun hiukkaset törmäävät seinämään."
+    },
+    {
+     "p": "Malli on tehty harvalle kaasulle. Nesteessä ja kiinteässä aineessa energiaan kuuluu myös hiukkasten vuorovaikutusten energia."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-3/micro-model",
+     "crop": "25 15 550 275",
+     "f": false
+    },
+    {
+     "p": "Nuolen pituus kuvaa hiukkasen nopeutta.",
+     "f": false
+    }
+   ],
+   "notes": "Kysy kuvasta: miksi kuuman kaasun paine on suurempi?"
+  },
+  {
+   "type": "pohdi",
+   "id": "tilavuus",
+   "title": "Tilavuus puolitetaan, lämpötila pysyy. Miksi paine kasvaa?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Sama määrä kaasua, sama lämpötila $T$.",
+     "f": false
+    },
+    {
+     "p": "Ahtaammassa tilassa hiukkaset osuvat seinään **useammin**."
+    },
+    {
+     "p": "Yksittäinen törmäys **ei** muutu kovemmaksi, koska nopeus riippuu lämpötilasta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/volume",
+     "f": false
+    }
+   ],
+   "notes": "Tyypillinen väärä vastaus: hiukkaset liikkuvat ahtaassa nopeammin."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Lämpötila 27 °C → 327 °C. Mitä paineelle tapahtuu?",
+   "left": [
+    {
+     "p": "Suljetussa jäykässä astiassa on harvaa kaasua: tilavuus ja kaasun määrä pysyvät samoina.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-c"
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** paine kaksinkertaistuu, koska kelvinlämpötila kaksinkertaistuu: $300\\,\\text{K} \\to 600\\,\\text{K}$."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. A: celsiuslukujen suhde. D: pelkkä keskinopeus kasvaa noin 1,4-kertaiseksi, mutta törmäykset ovat sekä kovempia että tiheämpiä. C: suljettu astia pitää vain kaasun määrän samana, ei painetta."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kelvin",
+   "title": "Kelvinasteikko",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "\\frac{T}{\\text{K}} = \\frac{\\theta}{{}^\\circ\\text{C}} + 273{,}15",
+     "main": true,
+     "f": false
+    },
+    {
+     "symbols": [
+      [
+       "$T$",
+       "kelvinlämpötila"
+      ],
+      [
+       "$\\theta$",
+       "celsiuslämpötila"
+      ]
+     ]
+    },
+    {
+     "p": "**Absoluuttinen nollapiste** $0\\,\\text{K} = -273{,}15\\,{}^\\circ\\text{C}$ on alin mahdollinen lämpötila."
+    },
+    {
+     "p": "Lämpötilaero on yhtä suuri kelvineinä ja celsiusasteina."
+    },
+    {
+     "p": "Sanotaan ”300 kelviniä”, ei ”kelvinastetta”."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/scales",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "muunnos",
+   "title": "Kokeile päässäsi",
+   "box": "Harjoittele",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**1.** Lämpötila on $250\\,\\text{K}$. Mikä se on celsiusasteina?",
+     "f": false
+    },
+    {
+     "math": "\\theta = (250 - 273{,}15)\\,{}^\\circ\\text{C} = {n:t250:4}\\,{}^\\circ\\text{C}"
+    },
+    {
+     "p": "**2.** Lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $30\\,{}^\\circ\\text{C}$:seen. Kuinka monta kelviniä?"
+    },
+    {
+     "math": "\\Delta T = {n:d2030:2}\\,\\text{K}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/check",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "saanto",
+   "title": "Paine ja kelvinlämpötila",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kun **tilavuus** ja **kaasun määrä** pysyvät samoina, harvan kaasun paine on suoraan verrannollinen **kelvinlämpötilaan**:",
+     "f": false
+    },
+    {
+     "math": "p \\sim T, \\qquad \\frac{p_2}{p_1} = \\frac{T_2}{T_1}",
+     "main": true
+    },
+    {
+     "p": "Lämpötilojen suhteet lasketaan aina kelvineinä."
+    },
+    {
+     "p": "Lähellä nesteytymistä verrannollisuus ei enää päde."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rule",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Pidä $V$ samana ja nosta $T$ $300\\,\\text{K}$ → $600\\,\\text{K}$. Odota, että paine tasaantuu."
+  },
+  {
+   "type": "pohdi",
+   "id": "tuplaus",
+   "title": "10 °C → 20 °C. Kaksinkertaistuuko lämpötila?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Entä hiukkasten keskimääräinen liike-energia?",
+     "f": false
+    },
+    {
+     "math": "\\frac{T_2}{T_1} = \\frac{293{,}15\\,\\text{K}}{283{,}15\\,\\text{K}} = {n:ratio:4}",
+     "f": "g1"
+    },
+    {
+     "p": "**Ei.** Nousu on vain noin $3{,}5\\,\\%$, ja harvassa kaasussa liike-energia kasvaa saman verran."
+    },
+    {
+     "p": "Celsiusasteikon nolla on vain veden jäätymispiste."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/thermo",
+     "f": false
+    }
+   ],
+   "notes": "Kysy: ovatko hiukkaset levossa lämpötilassa $0\\,{}^\\circ\\text{C}$? Eivät: $0\\,{}^\\circ\\text{C} = 273{,}15\\,\\text{K}$, hiukkaset liikkuvat nopeasti."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim",
+   "title": "Missä lämpötilassa paine olisi nolla?",
+   "box": "Esimerkki",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Suljetussa jäykässä astiassa olevan kaasun paine mitattiin eri lämpötiloissa.",
+     "f": false
+    },
+    {
+     "math": "\\begin{array}{c|cccccc} \\theta\\,({}^\\circ\\text{C}) & 0 & 20 & 40 & 60 & 80 & 100 \\\\ \\hline p\\,(\\text{kPa}) & 100 & 107 & 115 & 122 & 129 & 137 \\end{array}",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka paljon paine muuttuu lämpötilaastetta kohti?",
+     "f": false
+    },
+    {
+     "p": "**b)** Määritä ekstrapoloimalla lämpötila, jossa paine olisi nolla.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Ratkaisu: nollapaineen lämpötila",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Tilavuus ja määrä vakiot: pisteet ovat suoralla $p = p_0 + k\\theta$, $p_0 = 100\\,\\text{kPa}$.",
+     "f": false
+    },
+    {
+     "h": "a) Kulmakerroin"
+    },
+    {
+     "math": "k = \\frac{\\Delta p}{\\Delta\\theta} = \\frac{37\\,\\text{kPa}}{100\\,{}^\\circ\\text{C}} = {n:k:2}\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}"
+    },
+    {
+     "h": "b) Suora kohtaa nollapaineen",
+     "f": "g3"
+    },
+    {
+     "math": "0 = p_0 + k\\theta_0 \\;\\Rightarrow\\; \\theta_0 = -\\frac{p_0}{k}",
+     "main": true
+    },
+    {
+     "math": "\\theta_0 = -\\frac{100\\,\\text{kPa}}{0{,}37\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}} = {n:theta0:5}\\,{}^\\circ\\text{C}"
+    },
+    {
+     "answer": "$\\theta_0 \\approx {n:theta0:2}\\,{}^\\circ\\text{C}$",
+     "f": "g6"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/extrap",
+     "f": false
+    }
+   ],
+   "notes": "Kaksi merkitsevää numeroa kulmakertoimen mukaan. Järkevyys: lähellä arvoa $-273{,}15\\,{}^\\circ\\text{C}$. Todelliset kaasut nesteytyvät ennen tätä, joten suoran jatke on malli."
+  },
+  {
+   "type": "tilanne",
+   "id": "purkki",
+   "title": "Suljettu purkki vesihauteessa",
+   "box": "Sovellus",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Purkki suljetaan tiiviisti: ilma on $20\\,{}^\\circ\\text{C}$ ja $101\\,\\text{kPa}$. Purkki lämmitetään $80\\,{}^\\circ\\text{C}$:seen. Purkin tilavuus ja ilman määrä pysyvät samoina. Mikä on paine?",
+     "f": false
+    },
+    {
+     "math": "p_2 = p_1\\,\\frac{T_2}{T_1}"
+    },
+    {
+     "math": "p_2 = 101\\,\\text{kPa} \\cdot \\frac{353{,}15\\,\\text{K}}{293{,}15\\,\\text{K}} = {n:p2:3}\\,\\text{kPa}"
+    },
+    {
+     "p": "Celsiusluvuilla saataisiin väärin $4 \\cdot 101\\,\\text{kPa} = {n:pwrong:3}\\,\\text{kPa}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/jar",
+     "f": false
+    }
+   ],
+   "notes": "Anna opiskelijoiden laskea ensin itse. Purkin tilavuus ja ilman määrä pysyvät samoina."
+  },
+  {
+   "type": "pohdi",
+   "id": "lopuksi",
+   "title": "Selitä nyt: miksi rengas kovenee auringossa?",
+   "box": "Lopuksi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Käytä sanoja **lämpötila**, **nopeus** ja **törmäykset**.",
+     "f": false
+    },
+    {
+     "p": "Ilman lämpötila nousee, ja hiukkaset liikkuvat keskimäärin nopeammin."
+    },
+    {
+     "p": "Ne osuvat renkaan seinämään **useammin ja kovempaa**."
+    },
+    {
+     "p": "Tilavuus pysyy lähes samana, joten **paine kasvaa**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-3/hero",
+     "f": false
+    }
+   ],
+   "notes": "Pari selittää toiselle ennen paljastusta."
+  }
+ ]
+}

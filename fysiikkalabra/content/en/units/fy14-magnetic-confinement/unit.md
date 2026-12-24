@@ -144,7 +144,7 @@ The radius $r$ is called the **gyroradius**. A stronger field gives a smaller ci
 
 Usually the velocity has a part along the field, $v_{\parallel} = v\cos\theta$, and a part across it, $v_{\perp} = v\sin\theta$. The angle $\theta$ is the **pitch angle**. The field does not affect $v_{\parallel}$, so the particle circles *around* a field line and slides *along* it: its path is a **helix**. The particle is tied to its field line, but it can run freely along it.
 
-In a **magnetic mirror** the field is stronger at both ends. As a particle moves into the stronger field, more of its motion turns into circling and $v_{\parallel}$ shrinks. If $v_{\parallel}$ reaches zero, the particle turns back. (In the figure below, the velocity is drawn turned into the plane of the page, so that both of its parts can be seen.) The condition for this is below: $\theta$ is the pitch angle in the middle, where the field is $B_0$, and $B_{\max}$ is the field at the ends.
+In a **magnetic mirror** the field is stronger at both ends. As a particle moves into the stronger field, more of its motion turns into circling and $v_{\parallel}$ shrinks. If $v_{\parallel}$ reaches zero, the particle turns back. (In the figure below, the velocity is drawn turned into the plane of the page, so that both of its parts can be seen.) The condition for turning back is below: $\theta$ is the pitch angle in the middle, where the field is $B_0$, and $B_{\max}$ is the field at the ends.
 
 ```latex
 \sin^2\theta \geq \frac{B_0}{B_{\max}}

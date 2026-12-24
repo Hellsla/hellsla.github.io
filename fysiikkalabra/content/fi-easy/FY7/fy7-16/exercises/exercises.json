@@ -140,7 +140,7 @@
       "unit": "min",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 4.452, "feedback": "Kaikki teho ei mene veteen."},
+        {"value": 4.452, "feedback": "Koko teho ei mene veteen."},
         {"value": 3.784, "feedback": "Hyötysuhde on väärin päin. Kestääkö lämmitys häviöiden takia kauemmin?"}
       ]
     },

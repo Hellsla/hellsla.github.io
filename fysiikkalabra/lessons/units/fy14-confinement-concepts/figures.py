@@ -99,7 +99,7 @@ def pinches():
     for x in (135, 275, 415):
         f.arrow(x, y0 - 82, x, y0 - 32, F_COL, 4, 14)
         f.arrow(x, y0 + 82, x, y0 + 32, F_COL, 4, 14)
-    f.tex(548, y0 - 52, r"\overline{B}", "start", color=B_COL)
+    f.tex(472, y0 - 52, r"\overline{B}", "start", color=B_COL)
     f.tex(423, y0 - 70, r"\overline{F}", "start", color=F_COL, bg=True)
     f.tex(14, 222, r"\text{theta-pinch}", "start")
     y1 = 310

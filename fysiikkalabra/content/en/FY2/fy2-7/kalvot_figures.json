@@ -1,0 +1,21 @@
+{
+ "Kaavakuva: voimajohto kahden pylvään välillä; osa energiasta lämmittää johtimia.": "Diagram: a power line between two pylons; part of the energy warms the conductors.",
+ "häviö: ?": "loss: ?",
+ "Vaakapylväät: 10 MW:n siirron häviö 20 kV:lla 8,0 %, 110 kV:lla 0,26 % ja 400 kV:lla 0,020 %.": "Horizontal bars: the loss in transferring 10 MW is 8.0 % at 20 kV, 0.26 % at 110 kV and 0.020 % at 400 kV.",
+ "20 kV: häviö 0,80 MW": "20 kV: loss 0.80 MW",
+ "110 kV: häviö 0,026 MW": "110 kV: loss 0.026 MW",
+ "400 kV: häviö 0,0020 MW": "400 kV: loss 0.0020 MW",
+ "Pylväät: kaukolämpöverkkoon hankittiin 36,0 TWh ja asiakkaat käyttivät 32,7 TWh.": "Bars: 36.0 TWh was fed into the district heating network and customers used 32.7 TWh.",
+ "TWh": "TWh",
+ "verkkoon": "into network",
+ "asiakkaille": "to customers",
+ "Kaavakuva: johtimesta ja kaukolämpöputkesta siirtyy energiaa lämpönä ympäristöön.": "Diagram: energy is transferred as heat from a conductor and a district heating pipe to the surroundings.",
+ "sähköjohto": "power line",
+ "kaukolämpöputki": "district heating pipe",
+ "Energiavirta: kaukolämpöverkkoon lähtee 245 MWh, häviö 9,0 %.": "Energy flow: 245 MWh is sent into the district heating network, loss 9.0 %.",
+ "lähtevä": "sent",
+ "MWh": "MWh",
+ "Energiavirta: 245 MWh lähtee, 223 MWh tulee perille, 22 MWh häviää.": "Energy flow: 245 MWh is sent, 223 MWh arrives, 22 MWh is lost.",
+ "Energiavirta: asiakkaille tarvitaan 410 MWh, häviö 12,0 %.": "Energy flow: customers need 410 MWh, loss 12.0 %.",
+ "Energiavirta: 466 MWh lähtee, 410 MWh tulee perille, 55,9 MWh häviää.": "Energy flow: 466 MWh is sent, 410 MWh arrives, 55.9 MWh is lost."
+}

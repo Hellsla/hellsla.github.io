@@ -31,14 +31,14 @@ a 0
 **Reasonableness:** If B pulled more weakly, the rope would start to move to the left. A tug of war is won by the team that gets a larger friction force from the ground on its feet, not by the team that pulls the rope harder: the rope pulls both teams with an equally large force.
 
 ## fy4-3-L1-03
-**Given:** force of the skater on the board $F_{\text{SB}} = 90\,\text{N}$ towards the board
-**Find:** the force of the board on the skater $F_{\text{BS}}$ in $\text{N}$
-**Principle:** Newton's third law: the skater and the board interact, so the board acts on the skater with an equally large but oppositely directed force. The law holds regardless of whether either of them moves.
-**Force diagram:** Choose the skater as the object and draw the skater as a rectangle; the positive direction is away from the board.
+**Given:** force of the skater on the board $F_{\text{SB}} = 90\,\text{N}$ towards the boards
+**Find:** the force of the boards on the skater $F_{\text{BS}}$ in $\text{N}$
+**Principle:** Newton's third law: the skater and the boards interact, so the boards act on the skater with an equally large but oppositely directed force. The law holds regardless of whether either of them moves.
+**Force diagram:** Choose the skater as the object and draw the skater as a rectangle; the positive direction is away from the boards.
 
-The skater's weight acts down, the normal force of the ice up and the force of the board $\overline{F}_{\text{BS}}$ away from the board, ending at the skater's side.
+The skater's weight acts down, the normal force of the ice up and the force of the boards $\overline{F}_{\text{BS}}$ away from the boards, ending at the skater's side.
 
-The skater's own force on the board $\overline{F}_{\text{SB}}$ acts on the board, so it does not belong in the skater's diagram but is the reaction force of the force asked for.
+The skater's own force on the boards $\overline{F}_{\text{SB}}$ acts on the boards, so it does not belong in the skater's diagram but is the reaction force of the force asked for.
 ```voimakuvio
 pinta 0
 G 590
@@ -49,8 +49,8 @@ a oikea
 **Formula:** $\overline{F}_{\text{BS}} = -\overline{F}_{\text{SB}}$, so in magnitudes $F_{\text{BS}} = F_{\text{SB}}$
 **Conversions:** The force is in newtons, so no conversions are needed.
 **Substitution:** $F_{\text{BS}} = F_{\text{SB}} = 90\,\text{N}$
-**Answer:** $90\,\text{N}$ on the skater, directed away from the board, two significant figures like the force $90\,\text{N}$.
-**Reasonableness:** The skater starts to glide away from the board, so a force away from the board has acted on the skater. Its cause is the board. The board does not move, because it is fixed to the ice and the structures of the rink, which act on it with their own forces.
+**Answer:** $90\,\text{N}$ on the skater, directed away from the boards, two significant figures like the force $90\,\text{N}$.
+**Reasonableness:** The skater starts to glide away from the boards, so a force away from the boards has acted on the skater. Its source is the boards. The boards do not move, because they are fixed to the ice and the structures of the rink, which act on them with their own forces.
 
 ## fy4-3-L1-04
 **Given:** force of the road on the tyres forwards $F = 620\,\text{N}$, air resistance $F_\text{d} = 380\,\text{N}$, the velocity is constant and the road is straight
@@ -70,7 +70,7 @@ a 0
 **Formula:** First law: $\Sigma F = F - F_\text{d} - F_\text{r} = 0$, so $F_\text{r} = F - F_\text{d}$
 **Conversions:** The forces are in newtons, so no conversions are needed.
 **Substitution:** $F_\text{r} = 620\,\text{N} - 380\,\text{N} = 240\,\text{N}$
-**Answer:** $240\,\text{N}$, to the nearest ten newtons like the given forces, so two significant figures.
+**Answer:** $240\,\text{N}$, three significant figures like the forces $620\,\text{N}$ and $380\,\text{N}$.
 **Reasonableness:** The sum of the resistances $380\,\text{N} + 240\,\text{N} = 620\,\text{N}$ is as large as the force driving forwards, so the velocity does not change. The rolling resistance is smaller than the air resistance, which fits motorway speeds, at which air resistance is the largest resistance on a car.
 
 ## fy4-3-L1-05
@@ -111,8 +111,8 @@ a 0
 **Formula:** First law: $\Sigma F = N - G_1 - F_2 = 0$ and $F_2 = G_2$, so $F = N = G_1 + G_2$
 **Conversions:** The forces are in newtons, so no conversions are needed.
 **Substitution:** $F = 8.0\,\text{N} + 5.0\,\text{N} = 13\,\text{N}$
-**Answer:** $13\,\text{N}$ downwards. The sum is to the nearest tenth of a newton like the weights $8.0\,\text{N}$ and $5.0\,\text{N}$, so it has two significant figures.
-**Reasonableness:** The table supports both books, so it must support their combined weight. The upper book does not touch the table, however: its weight is transmitted to the table through the lower book as a chain of force pairs.
+**Answer:** $13.0\,\text{N}$ downwards. The sum is to the nearest tenth of a newton like the weights $8.0\,\text{N}$ and $5.0\,\text{N}$, so it has three significant figures.
+**Reasonableness:** The table supports both books, so it must support their combined weight. The upper book does not touch the table, however: a force equal to its weight reaches the table through the lower book as a chain of force pairs.
 
 ## fy4-3-L2-02
 **Given:** force of the swimmer on the water $F_{\text{SW}} = 65\,\text{N}$ backwards, weight of the swimmer $720\,\text{N}$ and an equally large buoyancy of the water, the swimmer swims straight in the horizontal direction at constant velocity
@@ -204,7 +204,7 @@ a 0
 **Conversions:** The forces are in newtons, so no conversions are needed.
 **Substitution:** $N = 2\cdot 0.30\,\text{N} = 0.60\,\text{N}$
 **Answer:** $0.60\,\text{N}$, two significant figures like the weight $0.30\,\text{N}$.
-**Reasonableness:** The table carries the weight of both magnets, just as if the upper magnet were resting on the lower one. A floating magnet is not weightless: its weight is transmitted to the table through a magnetic pair of forces.
+**Reasonableness:** The table carries the weight of both magnets, just as if the upper magnet were resting on the lower one. A floating magnet is not weightless: a force equal to its weight acts on the table through a magnetic pair of forces.
 
 ## fy4-3-L3-03
 **Given:** weight of the apple $G_\text{a} = 1.5\,\text{N}$, weight of the lower scale $G_\text{s} = 0.40\,\text{N}$, everything is at rest
@@ -241,7 +241,7 @@ A forward-pushing force is not needed and there is none: the force of the hit en
 
 The weight of the book is not the reaction force, because it acts on the same object as the normal force; they are equally large because the book is at rest (first law).
 
-The pull of the Earth on the book is the weight of the book and belongs to the interaction between the Earth and the book. The weight of the table on the floor belongs to the interaction between the table and the floor.
+The pull of the Earth on the book is the weight of the book and belongs to the interaction between the Earth and the book. The force of the table on the floor belongs to the interaction between the table and the floor. The weight of the table is the force of the Earth on the table.
 
 ## fy4-3-L1-08
 **Given:** force of the child on the rope $F = 38\,\text{N}$, the sled moves at constant velocity, the weight of the rope is ignored
@@ -262,6 +262,12 @@ The force of the rope $\overline{F}_\text{RC}$ points from the child towards the
 
 By the third law the rope pulls sensor A and the wall with forces as large as they pull the rope, so the readings of the sensors are equally large at every moment.
 **Reading the graph:** From the table we read the row where $F_\text{A}$ is largest: $t = 1.0\,\text{s}$, $F_\text{A} = 4.8\,\text{N}$. On the same row $F_\text{B} = 4.8\,\text{N}$. On the other rows the readings differ by at most $0.1\,\text{N}$, which is random variation of the measurement, not a physical difference.
+**Force diagram:** The rope as a long rectangle, positive direction towards the wall. The force of the student $\overline{F}_\text{A}$ from the left end of the rope to the left and the force of the wall $\overline{F}_\text{W}$ from the right end to the right, equally long.
+```voimakuvio
+F_A 4,8 vasen
+F_S 4,8 oikea
+a 0
+```
 **Formula:** First law: $\Sigma F = F_\text{W} - F_\text{A} = 0$, so $F_\text{W} = F_\text{A}$
 **Conversions:** The forces are in newtons, so no conversions are needed.
 **Substitution:** $F_\text{W} = F_\text{A} = 4.8\,\text{N}$
@@ -295,26 +301,13 @@ The forces are nevertheless equally large even though the wall does not move, an
 **Principle:** Both the cart and the horse move at constant velocity, so the net force on each is zero (first law). The cart gives the force of the rope.
 
 By the third law the cart pulls the horse backwards with a force $T$ as large as the rope pulls the cart forwards, and this is used in the equilibrium of the horse. The force of the road on the hooves is an external force that carries the pair forwards.
-**Force diagram:** For the cart draw: the force of the rope $\overline{T}$ forwards, the rolling resistance and the air resistance backwards. For the horse: the force of the road $\overline{F}_\text{t}$ forwards, the force of the rope $\overline{T}$ and the air resistance backwards. The forces on the horse and on the cart are in different diagrams.
-```voimakuvio
-pinta 0
-T 450 oikea
-F_r 410 vasen
-F_k 40 vasen
-a 0
-```
-```voimakuvio
-pinta 0
-F_t 480 oikea kitka
-T 450 vasen
-F_h 30 vasen
-a 0
-```
+**Force diagram:** For the cart draw: the force of the rope $\overline{T}$ forwards, the rolling resistance and the air resistance backwards. For the horse: the force of the road $\overline{F}_\text{t}$ forwards, the force of the rope $\overline{T}$ and the air resistance backwards. The forces on the horse and on the cart are in different diagrams. In the vertical direction the weight and the normal force of the road cancel (the vertical arrows are drawn shortened).
+<svg data-fig="fy4-3/karry-hevonen"></svg>
 **Formula:** First law for both: $\Sigma F = 0$. Cart: $T - F_\text{r} - F_\text{k} = 0$, so $T = F_\text{r} + F_\text{k}$. Horse: $F_\text{t} - T - F_\text{h} = 0$, so $F_\text{t} = T + F_\text{h}$.
 **Conversions:** The forces are in newtons, so no conversions are needed.
 **Substitution:** $T = 410\,\text{N} + 40\,\text{N} = 450\,\text{N}$ and
 $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
-**Answer:** a) $450\,\text{N}$ and b) $480\,\text{N}$ forwards, two significant figures like the given forces. c) The force of the horse on the cart and the force of the cart on the horse are equally large and oppositely directed, but they act on different objects, so they do not cancel each other. The motion of the cart is decided only by the forces acting on the cart, and the motion of the horse only by the forces acting on the horse. The horse gets going because the road pushes its hooves forwards with a force that is larger than the force of the cart on the horse.
+**Answer:** a) $450\,\text{N}$ and b) $480\,\text{N}$ forwards. The forces are given to the nearest newton, so the sum has three significant figures. c) The force of the horse on the cart and the force of the cart on the horse are equally large and oppositely directed, but they act on different objects, so they do not cancel each other. The motion of the cart is decided only by the forces acting on the cart, and the motion of the horse only by the forces acting on the horse. The horse gets going because the road pushes its hooves forwards with a force that is larger than the force of the cart on the horse.
 **Reasonableness:** The force of the road $480\,\text{N}$ is as large as the sum of all the resistances $$\begin{aligned} &410\,\text{N} + 40\,\text{N} + 30\,\text{N} \\ &= 480\,\text{N} \end{aligned}$$, so the whole system moves at constant velocity. The friction between the road and the hooves points forwards, because it opposes the hoof slipping backwards.
 
 ## fy4-3-L3-05
@@ -324,6 +317,15 @@ $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
 
 By the third law the cart pulls the rope with a force as large as the rope pulls the cart. The student is pulled by the rope, not by the cart.
 **Reading the graph:** The velocity increases from $t = 0$ from $0$ to $0.69\,\text{m/s}$ and then, from $t = 4.0\,\text{s}$ on, stays almost the same, about $0.70\,\text{m/s}$. The net force is zero from $t = 4.0\,\text{s}$ on. The sensor readings at these three moments are $3.4\,\text{N}$, $3.5\,\text{N}$ and $3.3\,\text{N}$.
+**Force diagram:** The cart as a rectangle, positive direction along the motion, during the motion at constant velocity. The force of the rope $\overline{F}_\text{av}$ forwards and the friction $\overline{F}_\text{f}$ backwards, equally long. The weight $\overline{G}$ down from the centre and the normal force $\overline{N}$ of the table up from the bottom surface cancel each other. The mass of the cart is not given, so the length of the weight and normal force arrows has been chosen.
+```voimakuvio
+pinta 0
+G 8
+N 8
+F_ka 3,4 oikea
+F_k 3,4 vasen kitka
+a 0
+```
 **Formula:** The force of the rope is the mean of the readings, $F_\text{av} = \dfrac{F_1 + F_2 + F_3}{3}$. The velocity is constant, so by the first law $\Sigma F = F_\text{av} - F_\text{f} = 0$, so $F_\text{f} = F_\text{av} = \dfrac{F_1 + F_2 + F_3}{3}$
 **Conversions:** The forces are in newtons and the velocity in $\text{m/s}$, so no conversions are needed.
 **Substitution:** The sum of the readings $F_1 + F_2 + F_3$ is $10.2\,\text{N}$, so

@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e006801dde2c2cb9
+CONTENT-HASH: b773ef943522fc77
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta review (diff against origin/main, working tree), not a full review.
-- unit.md runaway-electron paragraph; feedback on total plasma energy; answer option "accompanied when it travelled"; kelvin prompt and the `{}\cdot` unit label. Sorting task fx-ic-sort: all 7 items show, Check gives per-item feedback and a score, no overflow.
-- English-only build of the working tree, opened at 390 and 1280 px; no KaTeX errors and no horizontal overflow.
+- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
+- Changed prompt of the sorting task at both widths (the items were not re-answered; they are unchanged).
+
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

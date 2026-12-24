@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: c51037e2dc67c308
+CONTENT-HASH: b2a86a3554661773
 
 ## Blocking
 
 ## Polish
-- exercises.json:151 — the figure `fy5-2/hylly` already draws the plumb line through the edge and the triangle $\tfrac{d}{2}$, $\tfrac{h}{2}$, so the task's key idea (the toppling limit) is given away and L2-03 becomes one arctan — show the tilted shelf with $d$, $h$, the centre of mass and $\alpha$ only, and keep the current figure for the solution.
-- solutions.md:294 — L3-04 a) asks for a free-body diagram, but the model solution gives it only in words — add the drawn diagram before the equations.
-- exercises.json:318 — the feedback says "wire", the task says "cable" — write "The cable is at an angle to the rod."
-- solutions.md:325 — L3-05 c) calculates "$80.0 \cdot 0.50 - 8.00 \cdot 0.25 = 38.0$" without quantity or units — write "$m x = 80.0\,\text{kg} \cdot 0.50\,\text{m} - 8.00\,\text{kg} \cdot 0.25\,\text{m} = 38.0\,\text{kg}\cdot\text{m}$".
+- exercises.json:226 (figure fy5-2/hylly) — the figure already draws the vertical line to the edge and the d/2, h/2 triangle, so the key step of L2-03 is given. — Show only the tilted shelf with its dimensions in the task; move the triangle to the solution.
+- exercises.json:420 — "The legs do not slip" follows a sentence about the person's feet. — "The chair legs do not slip".
+- exercises.json:393 — feedback says "wire" while the task says "cable". — Use "cable".
+- exercises.json:386 — the sign hanging from the end of the rod is stated twice. — Delete the first sentence.
+- solutions.md:1 — most solutions give the free-body diagram only in words; only L3-04 draws it. — Add one to L2-01, L2-06 and L3-02.
 
 ## Checked
-- Read the whole exercise packet: all 21 tasks and solutions. Captures: exercise stage parts 1–2 and level 1–2 solutions at 1280 px.
-- The packet's exercise brief is empty, so "no task repeats the worked example" and the lesson's notation could not be checked.
-- Counts 8 + 8 + 5; the levels rise from one moment equation to friction, toppling and interpolation.
-- Kinds: concept choice, error analysis (two), data with line fitting, experiment data, model and reasoning.
-- Each solution gives the reference point, the forces, the direction of rotation and a check; a student can follow them.
-- Common-mistake values match real errors, and the feedback does not give the answer away.
-- Phone captures: nothing clipped.
+- Read the whole full packet: header, all 21 tasks and solutions, figure list.
+- The packet's exercise brief is empty, so comparison with the worked example could not be made from this packet.
+- Levels 8, 8 and 5 meet the minimums.
+- Data and error tasks (L2-05 to L2-08, L3-05) require interpretation or evaluation.
+- Multiple-choice distractors are misconceptions with feedback that repairs them.
+- Solutions justify the reference point and forces; spot checks of the arithmetic agree.
+- Exercise captures at 390 and 1280 px are legible, nothing clipped; figures carry no numeric answers.

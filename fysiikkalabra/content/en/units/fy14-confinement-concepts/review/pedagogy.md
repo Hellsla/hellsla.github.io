@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 01dec569d5ffd14a
+CONTENT-HASH: a932843e755483a5
 
 ## Blocking
 None.
 
 ## Polish
-- check-3 (inquiry.json, near :349): the correct option is the only one in the past tense; the three distractors use "will", so grammar gives the answer. Replace one distractor with "A spherical tokamak has already supplied net electricity to a grid." and give it the feedback "No fusion device has produced net electricity."
-- check-explain model: "the company's first plasma around 2027 and its gain of about 11 are only plans" blurs the unit's own categories. Write "are only company claims".
-- nif-data solution (inquiry.json:131) says the laser energy is a small part of the electricity used, which answers prediction 2 before its reveal (after commitment). Delete that last sentence.
-- unit.md:51 ff: "ignition" is used before it is defined (only in the misconception, later), and the plasma unit used it for self-heating. Add at first use: "(here: more fusion energy than the laser energy on the target)".
-- ICF figure: label the hohlraum and the capsule in panel 1.
-- teacher.md:17: "the key idea and the summary of Private concepts": that section has no summary. Write "read only the three bullet points of Private concepts".
-- The pinch learning goal and unit title make prediction 1 easy to guess.
-- Theory sections are about 830 words (guide: about 500).
+- check-3: the new fourth option "A spherical tokamak has already supplied net electricity to a grid" is easy to reject (the unit says it several times) and its feedback only restates that. With STEP gone, no distractor is a public plan. Possible feedback: "STEP only plans a prototype spherical tokamak power plant by 2040; no fusion device has produced net electricity."
+- (carried over) check-explain model: "are only plans" for SPARC's date and gain blurs the unit's categories; write "are only company claims".
+- (carried over) nif-data solution ends by saying the laser energy is a small part of the electricity, which answers prediction 2 before its reveal (after commitment). Delete that sentence.
+- (carried over) ICF figure: the hohlraum and the capsule are still not labelled in panel 1.
+- (carried over) teacher.md:17 asks to read "the key idea and the summary" of Private concepts; that section has no summary.
+- (carried over) The pinch learning goal and unit title make prediction 1 easy to guess.
+- (carried over) Theory sections are about 830 words (guide: about 500).
 
 ## Checked
-This was a full review. After it, the changes on claude/fy14-taysluku were checked: the two small bars of the energy figure are 2.32 and 3.57 units wide (2.05 and 3.15 of 300 MJ on 340 units, correct); after a rebuild both are still visible at 390 px and labelled with their values. Read in full: unit.json, unit.md, inquiry.json, teacher.md, figures.py. Looked at the hero, pinch, ICF, energy and aspect figures at 390 px (hero from the picture file); page loads without page or KaTeX errors. Recomputed: G = 1.54, 0.0105, 0.7 %, 4.13, needed G = 144 and all listed mistake values; current and field directions in both pinches; aspect ratios drawn (3.3 and 1.7).
-
-Not checked: Component code of match.js, say.js and order.js (their data was read in each unit).  NIF, SPARC, STEP, Helion and other dated facts on the web; French audio; the NIF photograph; 1280 px layout; feedback mechanics.
+Delta review of commit 17749dc609, not a full review. Read check-3 with all options and feedback: exactly one option is right (the target released more energy than the laser light on it), it is no longer the only one in the past tense, and each feedback fits its option. Read the NIF paragraph: "(here: ...)" now defines ignition and agrees with the misconception section (closes an old item). Looked at the pinch and ICF figures at 390 px: B no longer collides, the new ICF picture reads. The former check-3 tense item is closed.

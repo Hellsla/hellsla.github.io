@@ -431,7 +431,7 @@
     "reasoning"
    ],
    "figure": "fy8-9/aktiivisuus",
-   "text": "Ydinvoimalan laboratoriossa mitataan lyhytikäisen näytteen aktiivisuutta. Kuvassa on yhden lyhytikäisen radionuklidin näytteen aktiivisuus ajan funktiona. Arvot ovat esimerkkiarvoja. Oletetaan, että aktiivisuus pienenee hajoamislain mukaan myös kuvan ulkopuolella. Oletetaan myös, että näytteen voi käsitellä turvallisesti, kun aktiivisuus on enää $0{,}1\\,\\%$ alkuarvosta.\n\na) Lue kuvaajasta nuklidin puoliintumisaika. Puoliintumisaika on aika, jonka aikana aktiivisuus pienenee puoleen.\n\nb) Kuinka kauan kuluu siihen, että aktiivisuus on $0{,}1\\,\\%$ alkuarvosta?\n\nVastauslaatikkoon tulee kohdan b) aika tunteina.",
+   "text": "Ydinvoimalan laboratoriossa mitataan lyhytikäisen näytteen aktiivisuutta. Näytteessä on yhtä radionuklidia. Kuvassa on näytteen aktiivisuus ajan funktiona. Arvot ovat esimerkkiarvoja. Oletetaan, että aktiivisuus pienenee hajoamislain mukaan myös kuvan ulkopuolella. Oletetaan myös, että näytteen voi käsitellä turvallisesti, kun aktiivisuus on enää $0{,}1\\,\\%$ alkuarvosta.\n\na) Lue kuvaajasta nuklidin puoliintumisaika. Puoliintumisaika on aika, jonka aikana aktiivisuus pienenee puoleen.\n\nb) Kuinka kauan kuluu siihen, että aktiivisuus on $0{,}1\\,\\%$ alkuarvosta?\n\nVastauslaatikkoon tulee kohdan b) aika tunteina.",
    "answer": 50,
    "unit": "h",
    "tolerance": 0.05

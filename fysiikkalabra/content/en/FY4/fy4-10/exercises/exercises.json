@@ -220,7 +220,7 @@
   {
    "id": "fy4-10-L2-07",
    "level": 2,
-   "text": "A student solves a problem: on an air track a $0.60\\,\\text{kg}$ cart moves to the right at $0.80\\,\\text{m/s}$ and a $0.20\\,\\text{kg}$ cart to the left at $0.40\\,\\text{m/s}$. The carts collide and stick together. Friction is neglected.\n\nThe student's solution: $v' = \\dfrac{0.60 \\cdot 0.80 + 0.20 \\cdot 0.40}{0.60 + 0.20}\\,\\text{m/s} = 0.70\\,\\text{m/s}$.\n\nWhat is the error in the solution? Calculate the correct common velocity with its sign, when right is the positive direction.\n\nThe answer box takes the correct common velocity.",
+   "text": "A student solves a problem: on an air track a $0.60\\,\\text{kg}$ cart moves to the right at $0.80\\,\\text{m/s}$ and a $0.20\\,\\text{kg}$ cart to the left at $0.40\\,\\text{m/s}$. The carts collide and stick together. Friction is neglected.\n\nThe student's solution: $v' = \\dfrac{0.60 \\cdot 0.80 + 0.20 \\cdot 0.40}{0.60 + 0.20}\\,\\text{m/s}$ $= 0.70\\,\\text{m/s}$.\n\nWhat is the error in the solution? Calculate the correct common velocity with its sign, when right is the positive direction.\n\nThe answer box takes the correct common velocity.",
    "kind": [
     "error"
    ],

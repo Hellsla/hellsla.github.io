@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 62b98181d093810a
+CONTENT-HASH: a18c7eb1f31009aa
 
-Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-23 (s8 a:n voimakuvio, d93cbbe5 → 102a33da); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 
 ## Polish
 - [Minor] solutions.md s3 b, s4 c — the text after the answer box starts "Ja taajuus pienenee..." / "Eli noin 110 W...". NOW "$f_1' \approx 128\,\text{Hz}$, ja taajuus pienenee noin $2{,}1\,\%$." NEW "$f_1' \approx 128\,\text{Hz}$. Taajuus pienenee noin $2{,}1\,\%$." NOW "... eli noin $110\,\text{W}$, kaksi ..." NEW "... . Tämä on noin $110\,\text{W}$; kaksi ..."
 - [Minor] sovella/tasks.json criteria — the self-assessment list mixes "Kirjoitin..." with subjectless "Laskee...", "Valitsee...", "Perustelee...", "Ratkaisee...", "Toteaa...", "Ehdottaa...". NOW "Laskee jokaiselle pinolle ilmanvastuksen..." NEW "Laskin jokaiselle pinolle ilmanvastuksen..." (likewise the others). The generic "Kirjoitin johtopäätöksen... aineisto tai lasku" also fits poorly in s7 a (a plan has no data).
-- [Minor] solutions.md s8 a — the task says "voimakuvion avulla", but the model answer has no force diagram (s2 a has one) — add a simple one with $\overline{G}$ and $\overline{F}_\text{v}$.
 - [Minor] inquiry.json, Osa I:n johdanto ja kohtien otsikot — pisteet pelkkänä tekstinä ($2$ p, (2 p)), kun unit.md:ssä on nyt $2\,\text{p}$ — yhtenäistä, missä otsikko sallii LaTeXin.
 
 ## Checked
@@ -19,6 +18,7 @@ Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta 
 - Delta 0bdb018c: s9- ja s10-kuvaajat: lukupisteet suoralla mittauspisteiden välissä, laput eivät peitä mitään; s8 ennallaan.
 - Ratkaisurivit (lukupisteet, 17,1 °C/km, 12–16 astetta/km, kuinka monta grammaa) ja haku vanhoista arvoista.
 - preview/-sivut olivat vanhentuneet, joten HEADin SVG:t ja muuttuneet tekstirivit upotettiin sivupohjaan ja renderöitiin 390 ja 1280 px:llä; lopullista rivitystä (mathlayout, check_layout) ei tarkistettu.
+- Delta 102a33da: uusi kuva fy9-harjoituskoe-s8-fbd, v-fi-360.png ja v-fi-1280.png (erilliset kuvarenderöinnit): voimien suunnat, kiinnityskohdat, pituussuhteet, värit, nimet, mahtuminen; tekstivastine, s8:n tehtävä, pisteytys ja a-kohdan mallivastaus yhtäpitävät. Kuvaa ei katsottu koko ratkaisusivun osana (rivitys, väljyys).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

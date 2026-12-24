@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f18511ddc758753c
+CONTENT-HASH: 42dd3bd36c31e3aa
 
 ## Blocking
 None.
@@ -8,6 +8,7 @@ None.
 None.
 
 ## Checked
-Delta review: only the changes since the previous PASS (`git diff origin/main`) and the text around them; not a full review. The page was not opened in a browser.
+Delta review of commit 17749dc609, not a full review: only the changed places and the paragraph, question or figure around them were judged.
 
-Wien check in the `star` solution: 10 000 : 6000 = 1.667 and 483 : 1.67 = 289.2, so about 290 nm; the old 1.7 gave 284. The answer (289.8, given as 290 nm) is unchanged.
+- Only the shared timeline.json changed. This unit's timeline shows the era modern-physics, so of the two cards only bethe-1938 appears. It shows the year 1938 and is still last; the text "to Bethe's theory of the Sun in 1938" agrees.
+- Nothing in the unit depends on the exact date or on aluminium.

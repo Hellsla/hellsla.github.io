@@ -220,7 +220,7 @@
   {
    "id": "fy4-10-L2-07",
    "level": 2,
-   "text": "Oppilas ratkaisee tehtävän: ilmatyynyradalla $0{,}60\\,\\text{kg}$:n vaunu liikkuu oikealle nopeudella $0{,}80\\,\\text{m/s}$ ja $0{,}20\\,\\text{kg}$:n vaunu vasemmalle nopeudella $0{,}40\\,\\text{m/s}$. Vaunut törmäävät ja jäävät kiinni toisiinsa. Kitka jätetään huomiotta.\n\nOppilaan ratkaisu: $v' = \\dfrac{0{,}60 \\cdot 0{,}80 + 0{,}20 \\cdot 0{,}40}{0{,}60 + 0{,}20}\\,\\text{m/s} = 0{,}70\\,\\text{m/s}$.\n\nMikä virhe ratkaisussa on? Laske oikea yhteinen nopeus etumerkkeineen, kun oikealle on positiivinen suunta.\n\nVastauslaatikkoon tulee oikea yhteinen nopeus.",
+   "text": "Oppilas ratkaisee tehtävän: ilmatyynyradalla $0{,}60\\,\\text{kg}$:n vaunu liikkuu oikealle nopeudella $0{,}80\\,\\text{m/s}$ ja $0{,}20\\,\\text{kg}$:n vaunu vasemmalle nopeudella $0{,}40\\,\\text{m/s}$. Vaunut törmäävät ja jäävät kiinni toisiinsa. Kitka jätetään huomiotta.\n\nOppilaan ratkaisu: $v' = \\dfrac{0{,}60 \\cdot 0{,}80 + 0{,}20 \\cdot 0{,}40}{0{,}60 + 0{,}20}\\,\\text{m/s}$ $= 0{,}70\\,\\text{m/s}$.\n\nMikä virhe ratkaisussa on? Laske oikea yhteinen nopeus etumerkkeineen, kun oikealle on positiivinen suunta.\n\nVastauslaatikkoon tulee oikea yhteinen nopeus.",
    "kind": [
     "error"
    ],

@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 78488d5fd75d7694
+CONTENT-HASH: 96799275e1a2f59c
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] lesson.md, "When the parachute opens" — the paragraph is now about 165 words and the new sentence is long. Start a new paragraph at "How many times the weight" (in every language alike).
+(none new)
 
 ## Checked
-- Delta (wording), own Playwright captures of the built preview page at 390 px: the theory paragraph and the opened check-2 solution ("only about a ninth").
-- Text reads clearly; free-body diagram, rows and answer box unchanged, nothing clipped.
+- Delta (wording), own Playwright captures of preview/en/fy4-14.html; packet shots were missing.
+- Opening at 390 px: new guiding question "What determines how fast a skydiver falls..." reads well above the hero; layout unchanged.
+- Worked-example line "and solve for the acceleration" captured at 390 px.
+- Changed card texts (meta prior) and inquiry/exercise wording: read in the diff or page source only, not captured; inquiry.json's own diff is not shown in the packet.
+- No KaTeX errors; page width equals viewport at 390 and 1280 px.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4
