@@ -197,7 +197,7 @@ def units():
     f.path("M250,140 l50,-50 h200 l-50,50 Z", COLD_LIGHT, COLD, 4); f.path("M450,140 l50,-50 v200 l-50,50 Z", COLD_LIGHT, COLD, 4)
     f.rect(250, 140, 200, 200, COLD_LIGHT, COLD, 4, 0)
     f.path("M70,320 l6,-6 h20 l-6,6 Z", HEAT, INK, 2); f.path("M90,320 l6,-6 v20 l-6,6 Z", HEAT, INK, 2); f.rect(70, 320, 20, 20, HEAT, INK, 2, 0)
-    _m(f, 85, 390, r"1\,\text{cm}^3", INK, 34, 160); _m(f, 350, 390, r"1\,\text{dm}^3 = 1\,\text{l}", INK, 34, 320)
+    _m(f, 85, 390, r"1\,\text{cm}^3", INK, 34, 160); _m(f, 350, 390, r"1\,\text{dm}^3 = 1\,\text{L}", INK, 34, 320)
     _m(f, 300, 40, r"1000 \cdot 1\,\text{cm}^3 = 1\,\text{dm}^3", HEAT, 36, 520)
     return f.svg()
 
