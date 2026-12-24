@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d934019a7fcfa6dc
+CONTENT-HASH: 1bac5004cacb91d4
 
 ## Blocking
 - none
@@ -8,5 +8,4 @@ CONTENT-HASH: d934019a7fcfa6dc
 - none
 
 ## Checked
-- Each new mistake hint fits its wrong value and task, names the slip and does not state the answer.
-- L2-05: E100 is now explained in the task.
+- L2-05 hint: "per hundred grams" is clear English, names the slip and does not state the answer.

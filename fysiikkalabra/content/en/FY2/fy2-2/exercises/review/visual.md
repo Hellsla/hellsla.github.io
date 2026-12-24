@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ba964b2495941485
+CONTENT-HASH: 1bac5004cacb91d4
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: ba964b2495941485
 - none
 
 ## Checked
-- Delta: the previous finding on "100 g" (L2-05) is fixed; the unit or formula is now LaTeX.
-- Own 390 px capture of the triggered mistake hint from a fresh preview build: KaTeX set, no error, no horizontal overflow.
-- Packet contact sheets not opened.
+- Delta, source only: the packet diff of the L2-05 mistake hint; "per $100\,\text{g}$" became "per hundred grams". Natural, unambiguous English; plain words, so no notation to render.
+- No captures opened or built: the caller ruled them unnecessary for this wording change.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5
