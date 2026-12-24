@@ -367,7 +367,7 @@ The bird is indeed at almost the same potential as the conductor, about $12\,\te
 The conclusion of the claim is right, but the justification is wrong: the bird would be safe even if its feet conducted electricity well. The bird is in danger if it touches another conductor or an earthed part of the pole with its wing at the same time.
 
 ### b)
-**Find:** why the angler can get a shock without touching the conductor, and the air gap that breakdown can cross in the uniform field model
+**Find:** why the angler can get a shock without touching the conductor, and the air gap that breakdown can cross in the uniform field model, and whether the result is a safe distance
 **Principle:** Air is an insulator only when the electric field is smaller than the dielectric strength of air. In a uniform field an air gap $d$ withstands the voltage $E_\text{max} d$ (chapters *The capacitor and its energy* and *Electrical safety at home and at work*).
 **Model answer:** Carbon fibre conducts electricity. When the angler stands on the ground, the tip of the rod is almost at earth potential, so the whole voltage between the conductor and earth, about $12\,\text{kV}$, is across the air gap between the tip and the conductor.
 
@@ -380,7 +380,7 @@ After the breakdown the air conducts, and the current flows through the arc, the
 That is why you do not fish or fly a kite under power lines, and you do not approach the conductors with any object.
 
 ### c)
-**Find:** why you must not go close to a conductor that has fallen to the ground, how to leave the area, and why a cow is in greater danger than a person
+**Find:** why you must not go close to a conductor that has fallen to the ground, how to leave the area, and why a cow is in greater danger than a person, and where to report the damage
 **Principle:** A current conducted into the ground spreads into the soil, and the potential of the ground decreases as the distance from the point of contact increases. The voltage between two points is the difference of their potentials (chapter *Electrical safety at home and at work*).
 **Model answer:** When the conductor touches the ground, the current flows through the soil. The potential of the ground is highest at the point of contact, almost the voltage of the conductor, and decreases further away. There is therefore a voltage between two points, and it is largest near the point of contact, where the potential changes most steeply.
 
@@ -718,7 +718,7 @@ $$
 
 ### d)
 **Given:** the characteristic curve of the LED; the currents $5\,\text{mA}$ and $20\,\text{mA}$
-**Find:** the resistance $R_\text{D} = U_\text{D}/I$ of the LED at both currents and a conclusion about Ohm's law
+**Find:** the resistance $R_\text{D} = U_\text{D}/I$ of the LED at both currents and a conclusion about Ohm's law, and why the LED needs a series resistor
 **Principle:** Resistance is the ratio of voltage to current, $R = U/I$ (chapter *Resistance and Ohm's law*). Ohm's law holds, that is the resistance is constant, only if the voltage and the current are directly proportional, that is the $(U, I)$ graph is a straight line through the origin.
 **Reading the graph:** The voltage is read from the curve at both currents: at $5\,\text{mA}$ and at $20\,\text{mA}$, $U_\text{D} \approx 2.2\,\text{V}$.
 **Formula:** $R_\text{D} = \dfrac{U_\text{D}}{I}$

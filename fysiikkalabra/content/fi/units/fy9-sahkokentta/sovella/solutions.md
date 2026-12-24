@@ -367,7 +367,7 @@ Lintu on kyllä lähes samassa potentiaalissa kuin johdin, noin $12\,\text{kV}$ 
 Väitteen johtopäätös on oikea, mutta perustelu väärä: lintu olisi turvassa, vaikka sen jalat johtaisivat sähköä hyvin. Vaaraan lintu joutuu, jos se koskettaa siivellään samalla toista johdinta tai maadoitettua pylvään osaa.
 
 ### b)
-**Kysytty:** miksi kalastaja voi saada iskun koskematta johtimeen, ja ilmaväli, jonka yli läpilyönti voi tapahtua tasaisen kentän mallissa
+**Kysytty:** miksi kalastaja voi saada iskun koskematta johtimeen, ja ilmaväli, jonka yli läpilyönti voi tapahtua tasaisen kentän mallissa, ja onko tulos turvallinen etäisyys
 **Periaate:** Ilma on eriste vain, kun sähkökenttä on pienempi kuin ilman läpilyöntilujuus. Tasaisessa kentässä ilmaväli $d$ kestää jännitteen $E_\text{max} d$ (luvut *Kondensaattori ja sen energia* ja *Sähköturvallisuus kotona ja työssä*).
 **Mallivastaus:** Hiilikuitu johtaa sähköä. Kun kalastaja seisoo maassa, vavan kärki on lähes maan potentiaalissa, joten kärjen ja johtimen välisen ilmavälin yli on koko johtimen ja maan välinen jännite, noin $12\,\text{kV}$.
 
@@ -380,7 +380,7 @@ Läpilyönnin jälkeen ilma johtaa, ja virta kulkee valokaaren, vavan ja kalasta
 Siksi johtojen alla ei kalasteta eikä lennätetä leijaa, eikä johtimia lähestytä millään esineellä.
 
 ### c)
-**Kysytty:** miksi maahan pudonneen johtimen lähelle ei saa mennä, miten alueelta poistutaan, ja miksi lehmä on suuremmassa vaarassa kuin ihminen
+**Kysytty:** miksi maahan pudonneen johtimen lähelle ei saa mennä, miten alueelta poistutaan, ja miksi lehmä on suuremmassa vaarassa kuin ihminen, ja mihin vahingosta ilmoitetaan
 **Periaate:** Maahan johtunut virta leviää maaperään, ja maan potentiaali pienenee etäisyyden kasvaessa kosketuskohdasta. Kahden kohdan välinen jännite on niiden potentiaalien erotus (luku *Sähköturvallisuus kotona ja työssä*).
 **Mallivastaus:** Kun johdin koskettaa maata, virta kulkee maaperän kautta. Maan potentiaali on suurin kosketuskohdassa, lähes johtimen jännite, ja pienenee kauemmas mentäessä. Kahden kohdan välillä on siis jännite, ja se on suurin lähellä kosketuskohtaa, missä potentiaali muuttuu jyrkimmin.
 
@@ -718,7 +718,7 @@ $$
 
 ### d)
 **Annettu:** LEDin ominaiskäyrä; virrat $5\,\text{mA}$ ja $20\,\text{mA}$
-**Kysytty:** LEDin resistanssi $R_\text{D} = U_\text{D}/I$ kummallakin virralla ja johtopäätös Ohmin laista
+**Kysytty:** LEDin resistanssi $R_\text{D} = U_\text{D}/I$ kummallakin virralla ja johtopäätös Ohmin laista, ja miksi LED tarvitsee etuvastuksen
 **Periaate:** Resistanssi on jännitteen ja virran suhde $R = U/I$ (luku *Resistanssi ja Ohmin laki*). Ohmin laki pätee eli resistanssi on vakio vain, jos jännite ja virta ovat suoraan verrannolliset, eli $(U, I)$-kuvaaja on origon kautta kulkeva suora.
 **Kuvaajan lukeminen:** Käyrältä luetaan kummallakin virralla jännite: $5\,\text{mA}$ ja $20\,\text{mA}$ kohdalla $U_\text{D} \approx 2{,}2\,\text{V}$.
 **Kaava:** $R_\text{D} = \dfrac{U_\text{D}}{I}$

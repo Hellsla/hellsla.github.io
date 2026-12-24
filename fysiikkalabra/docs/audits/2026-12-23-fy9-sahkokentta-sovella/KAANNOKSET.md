@@ -117,8 +117,8 @@ Suomenkielinen lista ja perustelut: [NYT-UUSI.md](NYT-UUSI.md).
 | Kohta 1 b, ratkaisu | The balls are small compared with the distance, so they can be treated as point charges, and Coulomb's law gives the force. | The balls are treated as point charges, so Coulomb's law gives the force. |
 | Kohta 1 b, kysymys | How many electrons have moved if | How many electrons have moved from each ball if |
 | Kohta 3 a, ratkaisu | a downward-curving curve | a falling curve |
-| Kohta 3 c, kriteeri | (8.8 ± 0.3) · 10⁻¹² F/m | 8.8 · 10⁻¹² F/m |
-| Kohta 3 c, ratkaisu | (8.8 ± 0.3) · 10⁻¹² F/m | 8.8 · 10⁻¹² F/m |
+| Kohta 3 c, kriteeri | (8.8 ± 0.3) · 10⁻¹² F/m | 8.9 · 10⁻¹² F/m, 8.8 is also accepted (B 895) |
+| Kohta 3 c, ratkaisu | (8.8 ± 0.3) · 10⁻¹² F/m | 8.9 · 10⁻¹² F/m, 8.8 is also accepted (B 895) |
 | Kohta 3 c, kriteeri (vertailu) | – | The result has been compared with the table value. |
 | Kohta 7 a, yleinen virhe | which gives 50 V/cm, and the unit is not changed to V/m. | and the answer is written as 50 V/m. The correct value is 50 V/cm = 5.0 kV/m. |
 | Kohta 1 d, hyväksytään myös | r ≈ 6.35 cm. | r ≈ 6.35 cm, that is, 6.4 cm. |
@@ -131,8 +131,8 @@ Suomenkielinen lista ja perustelut: [NYT-UUSI.md](NYT-UUSI.md).
 | Kohta 1 b, ratkaisu | Pallot ovat pieniä verrattuna etäisyyteen. Siksi niitä voi käsitellä pistevarauksina, ja Coulombin laki antaa voiman. | Palloja käsitellään pistevarauksina. Siksi Coulombin laki antaa voiman. |
 | Kohta 1 b, kysymys | Kuinka monta elektronia on siirtynyt | Kuinka monta elektronia kummastakin pallosta on siirtynyt |
 | Kohta 3 a, ratkaisu | käyrällä, joka kaartuu alaspäin ja loivenee | laskevalla käyrällä, joka loivenee |
-| Kohta 3 c, kriteeri | (8,8 ± 0,3) · 10⁻¹² F/m | 8,8 · 10⁻¹² F/m |
-| Kohta 3 c, ratkaisu | (8,8 ± 0,3) · 10⁻¹² F/m | 8,8 · 10⁻¹² F/m |
+| Kohta 3 c, kriteeri | (8,8 ± 0,3) · 10⁻¹² F/m | 8,9 · 10⁻¹² F/m, myös 8,8 hyväksytään (B 895) |
+| Kohta 3 c, ratkaisu | (8,8 ± 0,3) · 10⁻¹² F/m | 8,9 · 10⁻¹² F/m, myös 8,8 hyväksytään (B 895) |
 | Kohta 3 c, kriteeri (vertailu) | – | Tulosta on verrattu taulukkoarvoon. |
 | Kohta 7 a, yleinen virhe | Tulokseksi tulee 50 V/cm, ja yksikköä ei muuteta muotoon V/m. | Vastaukseksi kirjoitetaan 50 V/m. Oikea on 50 V/cm = 5,0 kV/m. |
 | Kohta 1 d, hyväksytään myös | r ≈ 6,35 cm. | r ≈ 6,35 cm eli 6,4 cm. |
