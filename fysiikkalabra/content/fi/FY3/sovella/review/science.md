@@ -1,25 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e851981edb0f280b
+CONTENT-HASH: 3c44c6119ae13430
 
 ## Blocking
 None.
 
 ## Polish
-1. s2 d, solutions.md and the answer in tasks.json: 4190 · 17 : (2.26 · 10^6) = 0.0315, which rounds to 0.032, not 0.031. The final answer (about 3 %) and the tolerance are unaffected.
-2. solutions.md, s3 d: the conclusion has run on from the temperature assumption, and the model answer gives no overall judgement of shorter or longer, although the task asks for one.
+1. s2 b, last tick names only faster heat transfer into the food. The model solution also says that the cooking changes themselves go faster at a higher temperature; a student who gives only that correct reason has no tick. "Heat is transferred faster or the cooking changes go faster" would cover both.
 
 ## Checked
-- Read in full: every task, rubric and solution, answers.py, figures.py and the figure description.
-- Recomputed in one script from the task data; all agree with answers.py:
-  - s1: 237 W (229 W from the first 5 min), 0.594, loss 118.7 W.
-  - s2: 117.0 °C, 0.127 kg (0.130 with r at 117 °C), 0.0315, about 70 l of steam.
-  - s3: 10.3 cm³, 14.7 l, 36.3 min, 89 min at the surface.
-- Models and their conditions: loss-free start, only steam under the lid, potatoes already hot, equal air temperature in tank and lungs, total pressure and not gauge pressure. Tasks and solutions use the same assumptions.
-- Mechanisms: bubble pressure in boiling, flash vaporisation with energy from the water's own cooling, losses growing with the temperature difference.
-- Directions of all assumptions in s1 e and s3 d are right.
-- s2 d now asks for the danger or the assumption that its last criterion marks.
-- Safety sentences follow the guardrails (never hold the breath; open only after the pressure has dropped).
-- Points add up (15 + 15 + 15); answers and points are identical in the three languages (compared by script). Other correct methods are accepted.
-- Scope is FY3; s1 data are declared as calculated from a model.
-- Figure: tangent, chord and points judged from figures.py; no rendered page was opened.
-- Hash the same at the end.
+- Delta review of the tick change only, language fi, against main, whose content had passed.
+- By script: tasks.json differs from main only in the criteria and the "rasti" flag; solutions.md is identical. Every criterion is 1 point, and every part total equals the old total and the part's points.
+- By script: the numbers in the ticks are the same in fi, en and fi-easy.
+- Every new or reworded tick read against its task and model solution: numbers, units, formulas and physics claims agree.
+- Recomputed from the task data, agreeing with the ticks: s1 slope 0.85 K/min gives 237 W, 400 W incoming, efficiency 0.59, loss 119 W; s2 181 kPa, 117 °C, 0.127 kg, 3.2 %; s3 248 kPa, 10.3 cm³, 14.7 l, 725 l, 36 min.
+- Accepted methods stay open: tangent or first points (s1 b), tangent or helper line (s1 d), interpolation or graph (s2 a), total or gauge pressure difference (s3 c).

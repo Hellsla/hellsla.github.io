@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 20f525ee79c1e5f1
+CONTENT-HASH: 42eb41197565503f
 
 ## Blocking
-None. The previous item (fy3-k6 e) is fixed: the impossible temperature-symmetry suggestion is gone from the conclusion criterion and the model answer, replaced by better insulation of the container. A thicker or better-insulated polystyrene container, like a lid or drying the ice, is a workable improvement that reduces the heat leak from the room.
+None.
 
 ## Polish
-- tasks.json and solutions.md fy3-k7 e: "pahimmassakin tapauksessa" overclaims. At a 35 % plant the pump emits about 324 kg, more than the oil boiler's 296 kg; say "with these figures".
-- tasks.json fy3-k5 c: rho g h and p1 - rho g h both round to 325 kPa, so the answer box accepts a student who stops at the hydrostatic pressure; h = 30,0 m would avoid it.
-- tasks.json fy3-k6 d: tolerance 0.09 accepts the data-book 333 kJ/kg printed in part e; 0.05 would not.
-- solutions.md fy3-k6 e: the conclusion and improvements sit inside the third error-source bullet; give them their own paragraph.
-- solutions.md fy3-k7 b: Q_P and Q_iv are not named in words; name them once.
+- fy3-k2 c: the shared assumptions tick asks how and why the assumption affects the result, but the question asks only what is assumed; a student answering exactly the question may leave it unticked.
+- fy3-k4 d, third tick (and similar two-act ticks): the 250 kJ value and the consequence share one all-or-nothing point.
 
 ## Checked
-- Read in full in this language: every text field of tasks.json (through a flattened dump: intro, sections, ten choice items, k2-k7 with rubrics) and all of solutions.md (including the SVG markup).
-- git diff against HEAD for tasks.json and solutions.md: only the k6 e improvement wording changed.
-- Osa 1 distractors are real errors; Osa 2 and Osa 3 rise in demand, give the needed data and end in interpretation or evaluation; workload fits 120 minutes.
-- Not read: answers.py and figures.py source (packet shows answers.py output only). No captures or rendered page opened.
+- Delta review of the tick change only (criteria turned into "rasti" self-assessment ticks, 1 point each).
+- Every tick in k2–k7 (k1 is multiple choice, no ticks), including the shared lang texts shown for key criteria: each can be decided from the student's own answer; none is missing or impossible.
+- Compared fi, en and fi-easy tick by tick: same acts, points and values.
+- By script against origin/main: apart from criteria and "rasti", tasks.json is unchanged; each part's ticks sum to its points.
+- Not re-reviewed: task texts, solutions, figures, coverage. No captures or rendered page opened.
