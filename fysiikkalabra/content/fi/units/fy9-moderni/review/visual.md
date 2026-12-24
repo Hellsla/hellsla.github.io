@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: f3ac2295ce657308
+CONTENT-HASH: a5a3ad3554cdc58c
 
-Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5 ja commitoimaton d/d_{1/2}-korjaus); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 
 ## Polish
 - [Minor] sovella/tasks.json:106 (s1 c, pisteytys) — "$A m$" näyttää yhdeltä suureelta ja poikkeaa ratkaisun merkinnästä — $A_m \cdot m$ ja $H = A_m \cdot m \cdot k_\text{annos}$.
+- [Minor] unit.md, kaavojen jälkeinen selityskappale — $d$ on nyt väliaineen paksuus, ja sama kappale jatkuu $v = H_0 d$, jossa $d$ on etäisyys, jota ei nimetä — NYT "Galaksien etääntymisnopeus on $v = H_0 d$" UUSI "Galaksien etääntymisnopeus on $v = H_0 d$, missä $d$ on tässä galaksin etäisyys".
+- [Minor] kalvot.json (opettajan kalvo säteilystä ja annoksesta) — yhä $I = I_0 e^{-\mu x}$, vaikka oppitunti käyttää nyt tunnusta $d$ — NYT $e^{-\mu x}$ UUSI $e^{-\mu d}$.
 
 ## Checked
-- Full review. Koosteet: kuvat-390-1, kuvat-1280-1/2 (kaikki kuvat ja kaaviot), teoria-390-01/03/04, tehtavat-390-01/04; contact-1–4.
-- Koosteiden loput sivut olivat tyhjiä, joten avasin s2–s9 ratkaisut itse 390 px:llä valmiista preview-sivusta (scratchpad): s3, s5, s6 ensimmäiset neljä palstaa, s7 ja s8 keskiosa, s9 alku, s2/s3/s7 tehtävänannot. Ylivuotoa ei havaittu.
-- En avannut: s2- ja s4-ratkaisujen kaappauksia (teksti luettu paketista/lähteestä osin), contact-5/6, yksittäisiä 1280 px:n stage-kaappauksia, fi-easy- ja en-versioita.
-- Kaikkia tehtävien vihjeitä ja pisteytysrivejä en lukenut sana sanalta.
-- Delta 2026-12-23: Diffin viisi kohtaa (s2 c, s8 b, s8 virheet ja hyväksyttävät); s2 c ja s8:n murtolauseke renderöity 390 px; ei KaTeX-virheitä eikä vaakaylivuotoa.
+- Tunnistuskaavio, kaikki kolme asettelua (kartta 390 px; kartta-2 ja kartta-3 1280 px): paksuus d piirroksessa ja kaavassa, ei leikkautumista eikä päällekkäisyyttä.
+- Renderöity 390 px: symbolikappale (vaimennuskerroin, d), annosnopeuden kaava d/d_{1/2}, betoniseinätehtävän vihjeet ja ratkaisut (e^(-mu d)); puoliintumiskäyrän merkintä n = d/d_{1/2} sopii yhteen. Ei KaTeX-virheitä eikä vaakaylivuotoa 390 ja 1280 px; aria-labelit tarkistettu diffistä.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 5

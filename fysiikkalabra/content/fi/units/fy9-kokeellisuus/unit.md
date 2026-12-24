@@ -725,7 +725,7 @@ Opiskelija mittaa veden ominaislämpökapasiteetin $c$ sähkövastuksella (keksi
 
 **Mitattavat ja vakioitavat suureet.** Mitataan jännite $U$, virta $I$, aika $t$ ja lämpötilat $T_1$ ja $T_2$; veden massa punnitaan kerran. Vakiona pidetään teho, massa, alkulämpötila $T_1 = 20{,}0\,{}^\circ\text{C}$ ja sekoitus. Mittaus toistetaan kolme kertaa.
 
-**Tulosten käsittely.** Teho on $P = UI = 12{,}0\,\text{V} \cdot 5{,}00\,\text{A} = 60{,}0\,\text{W}$. Jos kaikki sähköenergia $E = Pt$ muuttuu veden sisäenergiaksi, pätee $Pt = cm\Delta T$, josta $c = \dfrac{Pt}{m\Delta T}$. Sijoitetaan arvot yksiköineen.
+**Tulosten käsittely.** Teho on $P = UI = 12{,}0\,\text{V} \cdot 5{,}00\,\text{A} = 60{,}0\,\text{W}$. Jos kaikki sähköenergia $E = Pt$ muuttuu veden sisäenergiaksi, pätee $Pt = cm\Delta T$, josta $c = \dfrac{Pt}{m\Delta T}$. Sijoitetaan arvot yksikköineen.
 
 **Sijoitus.** Vastuksen energia on $E = Pt = 60{,}0\,\text{W} \cdot 300\,\text{s} = 18{,}0\,\text{kJ}$. Siis $$
 \begin{aligned}

@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4f60bef439678c55
+CONTENT-HASH: 0b7a33c3dc93f2b3
 
-Delta review of tarkistus-1 (heat is supplied to the ice); the rest not re-judged.
+Delta review 2026-12-24 (changes origin/main 291637f6db → efa7904ce5); other content not re-judged.
+
 ## Blocking
-None.
+- None.
+
 ## Polish
 - s9 (earlier, still open), `sovella/solutions.md`: the solution uses 70 % = 0.70, 40 m³ and 20 °C while the task gives 70.0 %, 40.0 m³ and 20.0 °C. Write 0.700 and 40.0 m³, so that the reason for three figures shows.
+- `kalvot.json` line 7: the formula still has no unit K.
+
 ## Checked
-tarkistus-1: with heat supplied, Q = sm > 0, so the internal energy grows at constant temperature and the mean kinetic energy of the particles does not change. Exactly one option is correct, and the feedback about incoming energy now fits the prompt. The old "insulated container" contradicted it (Q = 0 would mean no melting).
-teacher.md already said "energy" and is unchanged.
-The text says the same as the other two languages.
+- T = θ + 273.15 K: the unit agrees with the variable list (T in kelvins, θ in degrees Celsius), with fy9-kaasut and with `docs/fy9/kaavanimet.tsv`. The sentence on temperature differences and ratios still holds.

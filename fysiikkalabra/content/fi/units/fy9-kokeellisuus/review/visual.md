@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 38325c9368d025e8
+CONTENT-HASH: 06df615d12e534d1
 
-Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Changed lines of both delta commits for this unit and language (diff only; no chapter page re-inspected).
+- Muutettu sana (”yksikköineen”) luettu renderöidyltä sivulta 390 px; lause on oikein ja yhtenäinen. Ei KaTeX-virheitä eikä vaakaylivuotoa 390 ja 1280 px.

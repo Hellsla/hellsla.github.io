@@ -134,6 +134,14 @@ _code = 'import pathlib\nFIGURES = {"f": lambda: "<svg>" + pathlib.Path(__file__
 try: _svg = _fc.render("fy9-liike-sovella/f", read=lambda rel: _code, raw=True)
 except NameError as e: _svg = repr(e)
 expect("figures.py read from a commit sees __file__", "figures.py</svg>" in _svg, _svg)
+# the unit fy9-koe has the form of a course exam's id (fy4-koe): a unit's own figures.py goes first, the exams stay as they were (B 869, 2026-12-24)
+_code, _out = run("-c", "import sys; sys.path.insert(0, 'scripts'); import figcat; [print(o, figcat.owner(o)[0].relative_to(figcat.ROOT), figcat.owner(o)[1].relative_to(figcat.ROOT)) for o in ('fy9-koe', 'fy4-koe', 'fy4-sovella')]")
+expect("the unit fy9-koe is a unit, not a course exam; fy4-koe and fy4-sovella stay the course's", _out.split("\n")[:3] == [
+    "fy9-koe lessons/units/fy9-koe content/fi/units/fy9-koe", "fy4-koe lessons/FY4/koe content/fi/FY4/koe", "fy4-sovella lessons/FY4/sovella content/fi/FY4/sovella"], _out)
+_rows = T / "docs/teacher-figures.tsv"
+_rows.write_text("".join(l for l in _rows.read_text().splitlines(True) if "\tfy9-koe/" not in l))
+_code, _out = run(S / "reviews.py", "approve-figures", "fy9-koe")
+expect("approve-figures fy9-koe records the unit's figures", _code == 0 and "\tfy9-koe/steps\t" in _rows.read_text(), _out)
 shutil.rmtree(T, ignore_errors=True)
 print("all figure catalog tests passed" if not failures else f"{len(failures)} FAILED: {', '.join(failures)}")
 sys.exit(1 if failures else 0)

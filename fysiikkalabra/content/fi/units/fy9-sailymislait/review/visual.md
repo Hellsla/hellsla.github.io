@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0a7d339b9d37b522
+CONTENT-HASH: f4a9f56ed2f41dff
 
-Delta review (23.12.2026) of tolerances (s7 a, s7 d, s8 a, s8 b now show answer fields), the impulse icon, the buffer graph (fy4-9/pysaytys-ilman) and the "difference of the energies" wording; the rest not re-judged.
+Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- 360 px captures, theory card (impulse icon: ball touches wall, labels free), s7 and s8 with the new fields (m, m/s, N s, m/s: aligned, not clipped), puskurit graph, aineisto.
+- Tunnistuskaavion kolmen SVG:n aria-label luettu renderöidyltä sivulta: ”antoteho jaettuna ottoteholla” on oikein; piirros ei muuttunut (ei kaappausta kaaviosta).
+- Ei KaTeX-virheitä eikä vaakaylivuotoa 390 ja 1280 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

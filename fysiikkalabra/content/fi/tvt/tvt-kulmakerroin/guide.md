@@ -52,7 +52,7 @@ Kulmakertoimesta saat tutkittavan suureen esimerkiksi tutkimuksissa *Jousivakion
 
     Graphical Analysis kirjoittaa suoran muotoon `y = mx + b`: ohjelman m on kulmakerroin $k$ ja b vakiotermi $b$. Ohjelma käyttää desimaalipistettä. Alla olevan tulosruudun esimerkkiarvo `m: 1.671 g/cm3` kirjoitetaan raporttiin $k = 1{,}671\,\text{g/cm}^3$.
 
-    Kertoimet näkyvät yksiköineen, kun sarakkeille on annettu yksiköt; jos yksiköitä ei näy, asetus voi olla tulosruudun rattaan kuvakkeen takana (englanninkielisessä versiossa **Show units in linear fit parameters**). Tarkista silti itse, että kulmakertoimen yksikkö on pystyakselin yksikkö jaettuna vaaka-akselin yksiköllä.
+    Kertoimet näkyvät yksikköineen, kun sarakkeille on annettu yksiköt; jos yksiköitä ei näy, asetus voi olla tulosruudun rattaan kuvakkeen takana (englanninkielisessä versiossa **Show units in linear fit parameters**). Tarkista silti itse, että kulmakertoimen yksikkö on pystyakselin yksikkö jaettuna vaaka-akselin yksiköllä.
 
     <figure class="shot"><img src="pics/tvt/ga-tulosruutu.png" alt="Suoran sovituksen tulosruutu, jonka otsikko on LINEAARINEN. Siinä lukee x alue 0 - 50 cm3, y = mx + b, m: 1.671 g/cm3, b: -1.619 g, r: 0.9961 ja RMSE: 3.078. Oikeassa alakulmassa on rattaan kuvake." width="288" height="280" loading="lazy"><figcaption>Kuvakaappaus: Graphical Analysis (suomenkielinen käyttöliittymä); esimerkkiarvoja.</figcaption></figure>
 
