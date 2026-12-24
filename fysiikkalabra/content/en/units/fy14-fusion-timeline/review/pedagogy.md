@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f3c9aa866ad4eb63
+CONTENT-HASH: fc3de2080656bdd3
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta review of commit bd544d080d, not a full review. Read the diff of the Task 2 model answer, the matching item feedback and the shared ZETA retraction card: they say energy, not number, and agree with fy14-secret-fusion. Text search of the unit and built page found none of the old phrases.
+Delta review up to commit 50cdb26834 (from bd544d080d, which had its own delta review), not a full review. Read the new card title and the matching item "ZETA's neutrons did not come from a hot plasma (1958)": accurate, and its pattern and feedback still fit. No "were not fusion" left in the content, data or built page.

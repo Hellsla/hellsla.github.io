@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f3c9aa866ad4eb63
+CONTENT-HASH: fc3de2080656bdd3
 
 ## Blocking
 None.
 
 ## Polish
-- Card and sorting item title "ZETA's neutrons were not fusion" (older text, not in this change): deuterons that hit other deuterons also fuse. "ZETA's neutrons did not come from a hot plasma" would be exact.
+None. The old item (the card title) is fixed.
 
 ## Checked
-Delta review of commit bd544d080d, not a full review: only the changed places and the text, question or figure around them were judged.
+Delta review up to commit 50cdb26834 (bd544d080d and the fixes after it), not a full review: only the changed places and the text, question or figure around them were judged. The fixes were read in the source files, not in a built page.
 
-- Card zeta-retraction-1958: more energy in one direction, reversed with the current, same average energy in a hot plasma: right. 20 keV deuterons on deuterons at rest give 2.6 MeV forwards and 2.3 MeV backwards (recomputed).
-- inquiry.json: the model answer on the four claims and the feedback "neutron measurement" agree with the card. No other sentence in unit.md, inquiry.json or teacher.md depends on the old claim.
+- Card zeta-retraction-1958: the new title "ZETA's neutrons did not come from a hot plasma" is right and agrees with the card text. The sorting item has the same title, and its key and feedback still fit.
+- The card text and the model answer on the four claims (changed in bd544d080d) are right: more energy in one direction, reversed with the current. The old title is not left in unit.md, inquiry.json or teacher.md.
