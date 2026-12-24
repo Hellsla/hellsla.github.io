@@ -3,7 +3,8 @@
   python scripts/reviews.py hash <id> [--exercises] [--lang en]   the content hash (reviewers put it in their report)
   python scripts/reviews.py rutiini-hash|rutiini-status <COURSE> [<template>]   the fingerprint and the gate of the routine templates (46.3)
   python scripts/reviews.py pankki-hash|pankki-status [<unit id>...]   the fingerprint and the gate of the FY9 task banks (69.1, scripts/pankki.py)
-  python scripts/reviews.py status [<id>]              reviewed | legacy | draft of the lesson and its exercises
+  python scripts/reviews.py status [<id>]              reviewed | legacy | draft of the lesson and its exercises; without an id every lesson of
+                                                       every language (translations as `en/<id>`), or of --lang <lang> only (103.2)
   python scripts/reviews.py legacy <id>                write review/legacy.md: prototype content the teacher keeps visible
   python scripts/reviews.py scope <id> [--exercises]   per reviewer: none, delta or full, from what changed since its PASS
   python scripts/reviews.py check-report <id> [--lang en] [--exercises]   a report's own hash and a well-formed SCOPE line (also in verify)
@@ -2239,9 +2240,12 @@ def _history(folder):
 
 
 def scope(folder, part="lesson"):
-    """For each reviewer of `part`: {'mode': none|delta|full, 'base': commit|None, 'why': ..., 'diff': ..., 'categories': [...]}."""
+    """For each reviewer of `part`: {'mode': none|delta|full, 'base': commit|None, 'why': ..., 'diff': ..., 'categories': [...]}.
+    A reviewer whose last report is FAIL is never `none` (work queue 103.1): its earlier PASS only measures the delta, so
+    no carry is written from it and no packet says the reviewer passed the current version; the entry holds 'failed': True."""
     log = _history(folder)
     out, cache, now = {}, {}, content_hash(folder, part)
+    failed = set()                                     # measured from an earlier PASS although the last report is FAIL
     for name in REVIEWS:
         rep = report(folder, name, part)
         if name == "science" and part == "exercises" and not (rep and rep[1] == now) and (fi := _translation_from(folder)) and translation_differs(folder) is None:
@@ -2254,7 +2258,7 @@ def scope(folder, part="lesson"):
             # round after a delta FAIL stays a delta (its packet still carries the FAIL report as the previous report);
             # without an earlier PASS it is full as before (teacher 2026-11-12, the exercise bank's added tasks)
             last = _last_pass(folder, name, part)
-            if last: rep = ("PASS", last)
+            if last: rep = ("PASS", last); failed.add(name)
         if rep is None or rep[0] != "PASS":
             bl = baseline_hashes("lesson", courses.lang_of(folder), folder.name, part) if name == VISUAL else set()
             if not bl: out[name] = full("no earlier PASS"); continue
@@ -2307,6 +2311,10 @@ def scope(folder, part="lesson"):
         strict = sorted(c for c in cats if RULES[c][i] == mode)
         why = "; ".join(WHY[c] for c in strict) if strict else f"{n} changed line(s)"
         out[name] = {"mode": mode, "base": base, "from": frm, "why": why, "diff": diff, "categories": sorted(cats)}
+    for name in failed:                                # 103.1: whatever the change since the earlier PASS is, a FAIL is judged again
+        v = out[name]; v["failed"] = True
+        if v["mode"] == "none": v["mode"] = "delta"
+        v["why"] = f"your last report is FAIL; since the version you passed: {v['why']}"
     return out
 
 
@@ -2566,11 +2574,17 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     part = "exercises" if "--exercises" in a else "lesson"; a = [x for x in a if x != "--exercises"]
     if "--lang" in a:                                   # a translation: content/<lang>/<COURSE>/<id>/ (README "Languages")
-        i = a.index("--lang"); LANG = a[i + 1]; del a[i:i + 2]
-        find_lesson = lambda lid: courses.find_lesson(lid, LANG)
+        i = a.index("--lang")
+        if i + 1 < len(a) and not a[i + 1].startswith("-"): LANG = a[i + 1]; del a[i:i + 2]
+        else: del a[i]                                  # `status --lang`: every language, as `status` without it
+        find_lesson = lambda lid: courses.find_lesson(lid, globals().get("LANG", i18n.SOURCE))
     if not a: sys.exit(__doc__)
     if a[0] == "hash": print(content_hash(find_lesson(a[1]), part))
-    elif a[0] == "status": print("\n".join(describe(f) for f in ([find_lesson(a[1])] if len(a) > 1 else courses.lessons())))
+    elif a[0] == "status":
+        if len(a) > 1: print(describe(find_lesson(a[1])))
+        else:
+            for lang in [LANG] if "LANG" in globals() else i18n.languages():
+                for f in courses.lessons(lang=lang): print(("" if lang == i18n.SOURCE else lang + "/") + describe(f))
     elif a[0] == "legacy": write_legacy(find_lesson(a[1]))
     elif a[0] == "scope": print_scope(find_lesson(a[1]), part)
     elif a[0] == "check-report":                        # before a report is accepted: its hash and scope line (report_problems)

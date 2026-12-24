@@ -2511,13 +2511,13 @@
       "selite": "Ruudun sivu $5\\,\\text{cm}$. Vihreät merkit: magneettikenttä; nuolet: nopeus (sininen), voimat (punainen).",
       "odota": "Paina Laukaise.",
       "matkalla": "Hiukkanen on matkalla.",
-      "osuma": "Osuma ilmaisimeen: $d = {{d}}\\,\\text{cm}$ aukon {{puoli}}",
+      "osuma": "Osuma ilmaisimeen: $d = {{d}}\\,\\text{cm}$ raon {{puoli}}",
       "alapuolella": "alapuolella",
       "ylapuolella": "yläpuolella",
       "poistuu": "Poistuu oikeasta reunasta, poikkeama $y = {{y}}\\,\\text{cm}$",
       "ylareuna": "Osuu kammion yläreunaan.",
       "alareuna": "Osuu kammion alareunaan.",
-      "lukemat": "{{nimi}}: $q = {{q}}$, $m = {{m}}\\,\\text{kg}$<br>Vauhti nyt: $v = {{vn}}\\,\\text{m/s}$<br>$F_\\text{m} = {{Fm}}\\,\\text{N}$, $F_\\text{s} = {{Fs}}\\,\\text{N}$<br>{{tila}}"
+      "lukemat": "{{nimi}}: $q = {{q}}$, $m = {{m}}\\,\\text{kg}$<br>Vauhti nyt: $v = {{vn}}\\,\\text{m/s}$<br>$F_\\text{m} = {{Fm}}\\,\\text{N}$ (lähtövauhdilla), $F_\\text{s} = {{Fs}}\\,\\text{N}$<br>{{tila}}"
     },
     "fy7-6": {
       "pudota": "Pudota",
