@@ -14,7 +14,7 @@
     "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
     "**Laskeminen.** $e={{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot{ {{l}}\\cdot0{,}01\\,\\text{m} }$",
     "**Vastaus.** $e={{a}}\\,\\text{V}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Yksiköt sopivat: m/s · T · m = V. Kun nopeus kaksinkertaistuu, jännitekin kaksinkertaistuu."
+    "**Onko järkevä?** Yksiköt sopivat: $\\text{m/s}\\cdot\\text{T}\\cdot\\text{m}=\\text{V}$. Kun nopeus kaksinkertaistuu, jännitekin kaksinkertaistuu."
    ],
    "kuva_alt": "Sauva liikkuu oikealle kahden kiskon päällä. Magneettikenttä osoittaa kuvaan sisään. Kiskojen välissä on jännitemittari. Oikealla oleva jana l näyttää kiskojen välin. Sauvassa on elektroni. Magneettinen voima osoittaa alaspäin ja sähköinen voima ylöspäin. Sähkökenttä osoittaa ylhäältä alas. Sauvan yläpää on positiivinen ja alapää negatiivinen."
   },

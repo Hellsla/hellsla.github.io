@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 656ee0531a5364a1
+CONTENT-HASH: 52c1d105906272c9
 
 ## Blocking
+None. The voltage axis reads $e$ (V), the fibre angle labels sit by their arcs and are larger, and the changed text shows no KaTeX errors or page overflow.
 
 ## Polish
-- [Minor] for science: solutions.md s2 c Answer (boxed) — 3.2 m/s is 11.5 km/h, so the chain reads as a wrong conversion. NYT: "$v_\text{min} \approx 3.2\,\text{m/s} \approx 12\,\text{km/h}$" -> UUSI: "The speed must be at least about $12\,\text{km/h}$ ($3.2\,\text{m/s}$ before rounding up to kilometres per hour)".
-- [Minor] solutions.md s1 d Answer — NYT: "The field must be $B \approx 0.207\,\text{T}$ and $\Delta x" -> UUSI: "The field must be $B \approx 0.207\,\text{T}$, and the distance is $\Delta x".
-- [Minor] tasks.json s4 b criterion — NYT: "radiated power of the billet" -> UUSI: "radiated power of the slab".
-- [Minor] fy7-s5 graph — the reading ring at (1300; 0.780) sits on the measured point (1313; 0.788). NYT: (1300; 0.780) -> UUSI: (1200; 0.720), also in the text and criterion.
+None.
 
 ## Checked
-- Full read (earlier round): tasks.json, solutions.md, all tiles at 390, all figures, 1280 thumbnails.
-- Delta f60eb315eb..HEAD at 390 and 1280: s1 a list (now renders), s1 d, s2 a, s3 a, s3 c, s4 a, s4 c, s5 b answers (fixed, full sentences), s2 c rounding note and answer, s3 situation, s4 e given.
-- Read in the diff only: s3 b answer, s3 a principle and question, s4 e task text, s2 c criterion and accepted range.
+- Delta against origin/main: diff of tasks.json, solutions.md, figures.json (en) and figures.py.
+- fy7-s2-signal, fy7-s4-spectrum, fy7-s4-fibre rendered in en at 390 and 1280 px and opened (en and fi-easy fibre: labels and SVG code; the painted base checked in the fi capture).
+- preview/en/FY7-sovella.html at 360 px, all details open: width and KaTeX errors. s1 d, s2 c, s5 d paragraphs opened (fi).
+- Values not recomputed (science role).
+- Recheck: fy7-s4-spectrum (en) at 390 and 1280 px after "näkyvä" moved to ax.Y(1.08); it is clear of the curve and the axis title.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

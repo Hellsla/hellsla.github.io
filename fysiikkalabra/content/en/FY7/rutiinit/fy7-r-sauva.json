@@ -14,7 +14,7 @@
     "**Conversions.** The length is in centimetres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
     "**Substitution.** $e={{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot{ {{l}}\\cdot0.01\\,\\text{m} }$",
     "**Answer.** $e={{a}}\\,\\text{V}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** The units agree: m/s · T · m = V. Doubling the speed doubles the voltage."
+    "**Reasonableness.** The units agree: $\\text{m/s}\\cdot\\text{T}\\cdot\\text{m}=\\text{V}$. Doubling the speed doubles the voltage."
    ],
    "kuva_alt": "A conducting rod moves to the right on two rails in a magnetic field pointing into the picture. A voltmeter is connected between the rails, and the segment l on the right marks their separation. On an electron in the rod the magnetic force points downwards and the electric force upwards. In the rod the electric field points from top to bottom; the upper end is positive and the lower end negative."
   },

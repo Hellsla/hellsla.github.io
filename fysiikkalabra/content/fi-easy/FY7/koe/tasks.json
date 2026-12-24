@@ -80,7 +80,7 @@
      "id": "d",
      "kind": "choice",
      "points": 2,
-     "text": "Käämissä on $200$ kierrosta. Käämin läpi kulkevan magneettivuo $\\Phi$ ajan funktiona näkyy kuvassa. Magneettivuo kertoo, kuinka paljon magneettikenttää kulkee käämin läpi. Kuinka suuri on käämiin indusoituvan jännitteen itseisarvo hetkellä $t = 4{,}5\\,\\text{s}$?",
+     "text": "Käämissä on $200$ kierrosta. Käämin läpi kulkeva magneettivuo $\\Phi$ ajan funktiona näkyy kuvassa. Magneettivuo kertoo, kuinka paljon magneettikenttää kulkee käämin läpi. Kuinka suuri on käämiin indusoituvan jännitteen itseisarvo hetkellä $t = 4{,}5\\,\\text{s}$?",
      "options": [
       "$0{,}12\\,\\text{V}$",
       "$0{,}08\\,\\text{V}$",

@@ -133,7 +133,7 @@ def steel_spectrum():
               xlabel=r"\lambda\ (\mu\text{m})", ylabel=r"\text{suhteellinen intensiteetti}", xfmt=lambda v: str(int(v)) if v == int(v) else "",
               yfmt=lambda v: f"{v:.1f}".replace(".", "{,}"))
     ax.area([(0.38, 0), (0.38, 1.1), (0.75, 1.1), (0.75, 0)], "#be4bdb", 0.18)
-    f.tex(ax.X(0.86), ax.Y(1.04), r"\text{näkyvä}", "start", INK)
+    f.tex(ax.X(0.86), ax.Y(1.08), r"\text{näkyvä}", "start", INK)
     ax.curve(lambda l: planck(l, T) / peak if l > 0.2 else 0, 0.25, 6, INK, 3, steps=400)
     return f.svg()
 
