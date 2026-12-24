@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b9c6ad00576cb44c
+CONTENT-HASH: fef03702a714bcbf
 
 ## Blocking
 None.
@@ -14,3 +14,4 @@ None.
 - L3-05: power is proportional to f squared over R at a fixed flux amplitude, now written with the right sign. Decibel solution: 20 dB leaves a tenth of a tenth, 1.0 %.
 - L2-04 feedback: 6.75 Wh is the difference for one day, 2.46 kWh for a year.
 - Follow-up delta: the receiver coil label of the charger-points figure moved clear of its leader line. The line still ends at the receiver coil; nothing else in the figure changed.
+- Second follow-up delta (read from the figure code): the two panel titles of the charger-points figure moved up and the receiver coil label slightly down. Each title stays over its own panel with the same distance, 3 mm and 6 mm; coils, field lines and leader lines are unchanged.
