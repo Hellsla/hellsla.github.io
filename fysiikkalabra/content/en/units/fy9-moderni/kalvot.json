@@ -127,7 +127,7 @@
      "p": "$w_\\text{R}$: alpha $20$, beta and gamma $1$."
     },
     {
-     "math": "I = I_0 e^{-\\mu x}"
+     "math": "I = I_0 e^{-\\mu d}"
     }, {"p": "The attenuation law applies to gamma rays and X-rays."},
     {
      "p": "Protection against radiation uses **time**, **distance** and **shielding**."
