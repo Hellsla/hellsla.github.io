@@ -184,7 +184,7 @@
      "f": false
     }
    ],
-   "notes": "Muistuta yksiköistä: $1\\,\\textsf{l} = 0{,}001\\,\\text{m}^3$."
+   "notes": "Muistuta yksiköistä: $1\\,\\textsf{L} = 0{,}001\\,\\text{m}^3$."
   },
   {
    "type": "tilanne",
@@ -258,7 +258,7 @@
    "id": "simulaatio",
    "title": "Kokeile simulaatiota",
    "poster": "kalvo/title",
-   "notes": "Aloitusarvoilla $Q = 500\\,\\text{J}$, $p_1 = 200\\,\\text{kPa}$ ja $\\Delta V = 1{,}0\\,\\textsf{l}$: kaasu tekee $200\\,\\text{J}$. Paluu samassa paineessa vie $200\\,\\text{J}$, nettotyö $0\\,\\text{J}$. Valitse sitten Jäähdytä ensin ($p_2 = 100\\,\\text{kPa}$): paluu vie $100\\,\\text{J}$, nettotyö $100\\,\\text{J}$."
+   "notes": "Aloitusarvoilla $Q = 500\\,\\text{J}$, $p_1 = 200\\,\\text{kPa}$ ja $\\Delta V = 1{,}0\\,\\textsf{L}$: kaasu tekee $200\\,\\text{J}$. Paluu samassa paineessa vie $200\\,\\text{J}$, nettotyö $0\\,\\text{J}$. Valitse sitten Jäähdytä ensin ($p_2 = 100\\,\\text{kPa}$): paluu vie $100\\,\\text{J}$, nettotyö $100\\,\\text{J}$."
   },
   {
    "type": "muistiinpano",

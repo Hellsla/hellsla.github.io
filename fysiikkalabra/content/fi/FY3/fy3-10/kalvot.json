@@ -355,7 +355,7 @@
    "cols": "c64",
    "left": [
     {
-     "p": "Juhlapallo täytetään heliumilla, kunnes sen tilavuus on $5{,}0\\,\\textsf{l}$. Paine on $101\\,\\text{kPa}$ ja lämpötila $20\\,{}^\\circ\\text{C}$.",
+     "p": "Juhlapallo täytetään heliumilla, kunnes sen tilavuus on $5{,}0\\,\\textsf{L}$. Paine on $101\\,\\text{kPa}$ ja lämpötila $20\\,{}^\\circ\\text{C}$.",
      "f": false
     },
     {

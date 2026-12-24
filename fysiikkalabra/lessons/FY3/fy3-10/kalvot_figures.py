@@ -72,7 +72,7 @@ def factors():
 
 def weigh():
     f = Fig("k310-weigh", 560, "5,00 litran lasipallo vaa'alla. Pallossa on kaasua 101 kilopascalin paineessa ja 20 asteen lämpötilassa.", size=40)
-    f.tex(300, 34, r"V = 5{,}00\,\textsf{l}", "middle", INK, 42, 420)
+    f.tex(300, 34, r"V = 5{,}00\,\textsf{L}", "middle", INK, 42, 420)
     f.tex(300, 92, r"p = 101\,\text{kPa},\ \theta = 20\,{}^\circ\text{C}", "middle", INK, 40, 560)
     f.rect(280, 122, 40, 40, ALUMINIUM, INK, 4, 4)
     f.circle(300, 290, 135, GLASSY, INK, 4)
@@ -160,7 +160,7 @@ def _party(fid, known):
     y = balloon(f, 300, 180, 1.65, COLD)
     f.path(f"M300,{y:g} q -14,14 0,24 t 0,20", stroke=INK, w=3)
     if known:
-        f.tex(300, 430, r"V = 5{,}0\,\textsf{l},\ \theta = 20\,{}^\circ\text{C}", "middle", INK, 42, 580)
+        f.tex(300, 430, r"V = 5{,}0\,\textsf{L},\ \theta = 20\,{}^\circ\text{C}", "middle", INK, 42, 580)
         f.tex(300, 490, r"p = 101\,\text{kPa}", "middle", INK, 42, 420)
     return f.svg()
 

@@ -184,7 +184,7 @@
      "f": false
     }
    ],
-   "notes": "Remind them of the units: $1\\,\\textsf{l} = 0.001\\,\\text{m}^3$."
+   "notes": "Remind them of the units: $1\\,\\textsf{L} = 0.001\\,\\text{m}^3$."
   },
   {
    "type": "tilanne",
@@ -258,7 +258,7 @@
    "id": "simulaatio",
    "title": "Try the simulation",
    "poster": "kalvo/title",
-   "notes": "With the starting values $Q = 500\\,\\text{J}$, $p_1 = 200\\,\\text{kPa}$ and $\\Delta V = 1.0\\,\\textsf{l}$ the gas does $200\\,\\text{J}$ of work. Returning at the same pressure takes $200\\,\\text{J}$, net work $0\\,\\text{J}$. Then choose “cool first” ($p_2 = 100\\,\\text{kPa}$): the return takes $100\\,\\text{J}$, net work $100\\,\\text{J}$."
+   "notes": "With the starting values $Q = 500\\,\\text{J}$, $p_1 = 200\\,\\text{kPa}$ and $\\Delta V = 1.0\\,\\textsf{L}$ the gas does $200\\,\\text{J}$ of work. Returning at the same pressure takes $200\\,\\text{J}$, net work $0\\,\\text{J}$. Then choose “cool first” ($p_2 = 100\\,\\text{kPa}$): the return takes $100\\,\\text{J}$, net work $100\\,\\text{J}$."
   },
   {
    "type": "muistiinpano",

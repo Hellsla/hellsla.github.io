@@ -111,7 +111,7 @@ def opt_heavy():
 
 def _axes(f, origin, corner, ymax, xmax, xticks, yticks):
     return Axes(f, origin, corner, x=(0, xmax), y=(0, ymax), xticks=xticks, yticks=yticks,
-                xlabel=r"V\ (\textsf{l})", ylabel=r"p\ (\text{kPa})", origin_label=False)
+                xlabel=r"V\ (\textsf{L})", ylabel=r"p\ (\text{kPa})", origin_label=False)
 
 
 def two_graphs():

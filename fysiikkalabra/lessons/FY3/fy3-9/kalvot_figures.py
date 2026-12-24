@@ -172,7 +172,7 @@ def inv_points():
 
 def bags():
     f = Fig("k39-bags", 540, "Sipsipussi lentoasemalla, 0,80 litraa ilmaa 101 kilopascalin paineessa, ja sama pussi lennolla 78 kilopascalin paineessa.", size=40)
-    for cx, w, head, v, p, col in ((150, 160, "lentoasemalla", r"V_1 = 0{,}80\,\textsf{l}", r"p_1 = 101\,\text{kPa}", INK),
+    for cx, w, head, v, p, col in ((150, 160, "lentoasemalla", r"V_1 = 0{,}80\,\textsf{L}", r"p_1 = 101\,\text{kPa}", INK),
                                    (450, 208, "lennolla", r"V_2 = ?", r"p_2 = 78\,\text{kPa}", HOT)):
         f.tex(cx, 34, r"\text{" + head + "}", "middle", col, 42, 290)
         bag(f, cx, 230, w, 250)
