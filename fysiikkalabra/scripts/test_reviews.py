@@ -1177,6 +1177,15 @@ code, out = run(t, "review_packet.py", LESSON, "--role", "science")
 pk = (t / "content/fi/FY3" / LESSON / "review/packet-science.md").read_text()
 expect("the packet says the last report is FAIL and claims no PASS", "Your last report on this lesson is FAIL" in pk and "You passed this lesson" not in pk and "your PASS carries over" not in pk and "No review needed" not in pk, out + pk[:600])
 
+# work queue 103.2: `status` without an id lists every language (a translation as <lang>/<id>), `--lang` narrows it
+t = project()
+shutil.copytree(SRC / "content/en/FY3" / LESSON, t / "content/en/FY3" / LESSON, ignore=shutil.ignore_patterns("review"))
+both = run(t, "reviews.py", "status")[1]
+expect("status without an id shows every language", f"{LESSON}: draft" in both.splitlines()[0] and f"en/{LESSON}: draft" in both, both)
+expect("status --lang without a value shows every language too", run(t, "reviews.py", "status", "--lang")[1] == both, run(t, "reviews.py", "status", "--lang")[1])
+one = run(t, "reviews.py", "status", "--lang", "en")[1]
+expect("status --lang en shows only English", one.strip() == f"en/{LESSON}: draft (science=missing, pedagogy=missing, visual=missing); exercises: draft (science=missing, pedagogy=missing, visual=missing)", one)
+
 expect("real project untouched", snapshot() == REAL)
 
 # git cat-file --batch reads what `git show` gave (work queue 83.13): text, binary, a missing path and a path after a missing one
