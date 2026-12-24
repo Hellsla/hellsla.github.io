@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3b43b96a5b61d54f
+CONTENT-HASH: 1fdc5783415d5536
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] figure fy5-12/matkaero-ratkaisu (360 px) — the muted grey fraction labels of λ are small — set them in ink or slightly larger.
 
 ## Checked
-- Delta; captures were stale (old exercise hash) and were regenerated for this hash.
-- open-exercises-L3-1280-7…9: task 12-23 solution with four-figure path differences; chains aligned, decimal commas, no clipping.
-- open-exercises-L3-1280-6 and L2-1280-1…12 (samples): layout intact.
+- Delta: new solution figure, own element captures at 360 px (2x) and 1280 px: axes with units, quiet points and guide lines readable, nothing clipped.
+- The figure inside the open solution at 1280 px, with its new sentence (source): placement and layout intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

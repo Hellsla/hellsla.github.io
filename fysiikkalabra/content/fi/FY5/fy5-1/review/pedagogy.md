@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: e00e4b887d1c679d
+CONTENT-HASH: 145b13c71e84040d
 
 ## Blocking
 
 ## Polish
-- inquiry.json:399 (exp-1 question) — the prompt asks for "momentti, jonka mutteri vaatii" but the recorded row says only that the nut opened; add one short clause, "pienimmällä avaavalla voimalla momentti on juuri vaadittu", to the first hint.
+- lessons/FY5/fy5-1/figures.py (ovi) — the dashed arc has no arrowhead, although the description says it shows which way the door opens; add an arrowhead at its upper end.
+- inquiry.json:161 (exp-1 question) — the prompt asks for "momentti, jonka mutteri vaatii"; add to the first hint "Pienimmällä avaavalla voimalla momentti on juuri se, jonka mutteri vaatii."
 
 ## Checked
-- Opening question is answered by the two experiments, the conclusion task and the theory (force arm, M = Fr).
-- Both predictions can be refuted by their experiments; exp-2's angles include a failing and an opening case.
-- Exp-1 readout now hides M (capture #32 shows "M = ? Nm") and the table records no M, so the numeric question is not read off the screen.
-- Figures sit by their text and are legible at 390 px; ovi, varsi, suunta and kulma show what the paragraphs say.
-- Worked example is staged 7/7, symbolic before numbers, ends with a reasonableness check.
-- Transfer task (boom) has a new geometry, three hints and three recognisable mistakes.
-- Checks cover concept, calculation and explanation with observable criteria; exit ticket tests the core idea.
-- Simulation at 390 and 1280 px: controls, readout and legend readable.
+- Full packet read: lesson, inquiry, exit ticket.
+- New door figure (390 px): three equally long red arrows, F1 at the handle, F2 near the hinge, F3 along the door; hinge, wall and handle recognisable; it shows what the paragraph says.
+- The figure gives away no answer that an activity asks the student to work out.
+- Opening question answered by both experiments, the conclusion and the theory.
+- Both predictions can be refuted by their experiments; feedback repairs each misconception.
+- Worked example is staged and symbolic before numbers.
+- Checks and exit ticket test the core idea.

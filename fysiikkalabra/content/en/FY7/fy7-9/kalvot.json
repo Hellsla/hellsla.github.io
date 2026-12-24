@@ -14,7 +14,7 @@
      ],
      "notes": "Everyone chooses and justifies before the reveal. Compare with the simulation on the next slide."},
 
-    {"type": "kokeile", "id": "kuumenna", "title": "$T = 3000\\,\\text{K}$ and $6000\\,\\text{K}$: how do the colour and the spectrum peak change?", "poster": "fy7-9/curves",
+    {"type": "kokeile", "id": "kuumenna", "start": {"Surface temperature T": 3000}, "title": "$T = 3000\\,\\text{K}$ and $6000\\,\\text{K}$: how do the colour and the spectrum peak change?", "poster": "fy7-9/curves",
      "notes": "Set the surface temperature $T$ with the slider. Try $3000\\,\\text{K}$ and $6000\\,\\text{K}$, range short wavelengths."},
 
     {"type": "muistiinpano", "id": "aalto", "title": "Electromagnetic wave", "cols": "c46", "pen": true,
@@ -89,7 +89,7 @@
      "right": [{"fig": "kalvo/curves", "f": false}],
      "notes": "The Sun, an ember and a human (in the infrared) radiate roughly like a black body. Total power: the Stefan–Boltzmann law."},
 
-    {"type": "kokeile", "id": "huone", "title": "$T = 300\\,\\text{K}$, long wavelengths: does a stone radiate?", "poster": "fy7-9/curves",
+    {"type": "kokeile", "id": "huone", "start": {"Surface temperature T": 300, "Wavelength range": "pitka"}, "title": "$T = 300\\,\\text{K}$, long wavelengths: does a stone radiate?", "poster": "fy7-9/curves",
      "notes": "Set Wavelength range to long wavelengths and $T = 300\\,\\text{K}$. Then raise it to $800\\,\\text{K}$. Read the peak, the share of visible light and the colour of the glow."},
 
     {"type": "muistiinpano", "id": "wien", "title": "Wien's displacement law", "cols": "", "pen": true,

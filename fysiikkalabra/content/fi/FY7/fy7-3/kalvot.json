@@ -127,7 +127,7 @@
      "right": [{"fig": "kalvo/coil-v", "f": false}],
      "notes": "Järkevyys: $1\\,\\text{A}$ ja $1000$ kierrosta metrillä antavat noin $1{,}3\\,\\text{mT}$. Tässä virta on $2{,}5$-kertainen ja tiheys nelinkertainen."},
 
-    {"type": "kokeile", "id": "venytys", "title": "$I = 2{,}0\\,\\text{A}$, $N = 200$: pituus $20 \\to 40\\,\\text{cm}$. Mitä kentälle käy?", "poster": "fy7-3/coil-dims",
+    {"type": "kokeile", "id": "venytys", "start": {"Virta I": 2}, "title": "$I = 2{,}0\\,\\text{A}$, $N = 200$: pituus $20 \\to 40\\,\\text{cm}$. Mitä kentälle käy?", "poster": "fy7-3/coil-dims",
      "notes": "Aseta virta $2{,}0\\,\\text{A}$ ja $200$ kierrosta. Kysy ennuste, sitten muuta pituus $20\\,\\text{cm}$ → $40\\,\\text{cm}$. Siirrä lopuksi anturi käämin päähän."},
 
     {"type": "tilanne", "id": "sahkomagneetti", "title": "Nosturin sähkömagneetti: miksi romu irtoaa, kun virta katkaistaan?", "cols": "c64",

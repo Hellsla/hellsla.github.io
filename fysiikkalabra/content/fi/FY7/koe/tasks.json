@@ -100,7 +100,7 @@
       "Kuparin tiheys on suuri, joten putken sisällä oleva ilma vastustaa putoamista enemmän kuin muoviputkessa.",
       "Putken seinämä saa magneetin varautumaan, ja varausten sähköinen hylkiminen jarruttaa magneetin liikettä.",
       "Kupari on ferromagneettista, joten putki vetää magneettia ylöspäin ja hidastaa sen putoamista.",
-      "Magneetin liike indusoi kupariin pyörrevirtoja, joiden kenttä vastustaa liikettä ja jotka muuttavat magneetin mekaanista energiaa sisäenergiaksi."
+      "Magneetin liike indusoi kupariin pyörrevirtoja, joiden kenttä vastustaa liikettä."
      ],
      "correct": 3,
      "tag": "concept"
@@ -111,7 +111,7 @@
      "points": 2,
      "text": "Kaksi lineaarista polarisaatiosuodinta on ristikkäin, eli niiden läpäisysuunnat ovat kohtisuorassa toisiaan vastaan, eikä valoa pääse läpi. Kolmas samanlainen suodin asetetaan niiden väliin niin, että sen läpäisysuunta on $45^\\circ$ kulmassa kumpaankin suuntaan nähden. Mitä tapahtuu?",
      "options": [
-      "Osa valosta pääsee läpi, koska keskimmäisen suotimen läpäissyt valo on polarisoitunut sen suuntaan ja sillä on komponentti viimeisen suotimen läpäisysuunnassa.",
+      "Osa valosta pääsee läpi, koska keskimmäisen suotimen jälkeisellä valolla on komponentti viimeisen suotimen suunnassa.",
       "Valoa ei pääse läpi, koska kolmas suodin vain vaimentaa valoa lisää eikä voi päästää sitä, minkä kaksi ensimmäistä pysäyttivät.",
       "Läpi pääsee puolet alkuperäisestä valosta, koska keskimmäinen suodin kääntää polarisaation takaisin ensimmäisen suotimen suuntaiseksi.",
       "Valo pääsee läpi täysin vaimentumatta, koska $45^\\circ$ on molempien suotimien läpäisysuuntien puolivälissä."
@@ -167,7 +167,7 @@
      "points": 2,
      "text": "Pystysuora saippuakalvo valaistaan valkoisella valolla, ja sitä katsotaan heijastuneessa valossa. Kalvon yläreuna on ohentunut niin, että sen paksuus on paljon valon aallonpituutta pienempi, ja reuna näyttää mustalta. Mikä selittää tämän?",
      "options": [
-      "Ilmasta kalvoon tulevan valon heijastuessa aalto vaihtaa vaihetta, mutta kalvon takapinnalla ei, joten ohuessa kohdassa heijastuneet aallot kumoavat toisensa.",
+      "Etupinnalla heijastuva aalto vaihtaa vaihetta mutta takapinnalla ei, joten ohuessa kohdassa aallot kumoavat toisensa.",
       "Ohut kalvo absorboi kaiken siihen osuvan valon, joten kalvosta ei heijastu valoa lainkaan.",
       "Kalvon molemmilla pinnoilla heijastus tapahtuu samalla tavalla, ja aallot vahvistavat toisiaan vain, kun kalvo on paksu.",
       "Kalvon paksuus on puolet aallonpituudesta, jolloin kaikki aallonpituudet kumoavat toisensa ja heijastus katoaa."
@@ -617,7 +617,7 @@
        "points": 1
       },
       {
-       "text": "Kirjoitin, että muuntajalla jännitettä voi nostaa ja laskea vaihtovirralla.",
+       "text": "Kirjoitin, että vaihtojännitettä voi muuntajalla nostaa siirtoa varten ja laskea käyttäjää varten.",
        "tag": "concept",
        "points": 1
       }

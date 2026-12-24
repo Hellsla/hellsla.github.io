@@ -18,7 +18,7 @@
      "right": [{"fig": "kalvo/predict", "f": false}],
      "notes": "Jokainen valitsee ja perustelee. Älä paljasta vielä: palaa tähän simulaation jälkeen."},
 
-    {"type": "kokeile", "id": "sim", "title": "Mitkä ytimet hajoavat?", "poster": "kalvo/title",
+    {"type": "kokeile", "id": "sim", "start": {"Ytimiä alussa": 1600}, "title": "Mitkä ytimet hajoavat?", "poster": "kalvo/title",
      "notes": "Aseta ytimiä alussa $1600$, puoliintumisaika $20\\,\\text{s}$, sarja 1. Katso $N$ hetkillä $20$, $40$ ja $60\\,\\text{s}$. Palaa sitten ennusteeseen."},
 
     {"type": "ennusta", "id": "ennuste2", "title": "Pieni ja suuri näyte", "box": "Ennusta", "cols": "c46",

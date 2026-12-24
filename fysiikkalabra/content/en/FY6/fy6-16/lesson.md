@@ -102,6 +102,43 @@ A cable is a resistor through which flows the same current as through the device
 
 A loose or oxidised joint is even more dangerous. The contact resistance of an old socket can be, for example, $0.10\,\Omega$, and with a current of $10\,\text{A}$ a power of $10\,\text{W}$ is dissipated in the joint. It is concentrated in a spot the size of a pea, and the charging lasts for hours. That is why a charging station is recommended for regular charging, and an extension cord is not used.
 
+The figure shows where the heating power goes in each case.
+
+<svg data-fig="liitos" viewBox="0 0 600 590" role="img" aria-label="Two schematic pictures, not to scale. In both the current is 10 amperes. Upper: a 25 metre extension cord wound on a reel, whose conductors have a resistance of 0.57 ohms. The power of 57 watts dissipated in the cord is spread over the whole length. Lower: a loose joint in a socket, whose contact resistance is 0.10 ohms. The power is only 10 watts, but it is concentrated in a contact spot the size of a pea." style="max-width:100%;font-size:24px">
+  <foreignObject x="12" y="5.5" width="258" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Extension cord on a reel}$</div></foreignObject>
+  <circle cx="150" cy="164" r="112" fill="#e9ecef" stroke="#6c757d" stroke-width="4"/>
+  <circle cx="150" cy="164" r="100" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="89" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="78" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="67" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="56" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="44" fill="#c4ccd4" stroke="#6c757d" stroke-width="4"/>
+  <circle cx="150" cy="164" r="9" fill="#1f2933"/>
+  <path d="M250,164 C268,234 210,292 110,298" fill="none" stroke="#e8590c" stroke-width="7" stroke-linejoin="round"/>
+  <rect x="70" y="286" width="40" height="24" rx="5" fill="#1f2933"/>
+  <foreignObject x="292" y="61.5" width="174" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$25\,\text{m},\ R = 0.57\,\Omega$</div></foreignObject>
+  <foreignObject x="292" y="103.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$I = 10\,\text{A}$</div></foreignObject>
+  <foreignObject x="292" y="151.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P = R I^2$</div></foreignObject>
+  <foreignObject x="292" y="190" width="102" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#c92a2a">$P \approx 57\,\text{W}$</div></foreignObject>
+  <foreignObject x="292" y="237.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\text{over the whole 25 m}$</div></foreignObject>
+  <line x1="12" y1="320" x2="588" y2="320" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="12" y="333.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Loose joint}$</div></foreignObject>
+  <rect x="52" y="420" width="196" height="130" rx="10" fill="#e9ecef" stroke="#6c757d" stroke-width="4"/>
+  <rect x="72" y="500" width="156" height="34" rx="3" fill="#c4ccd4" stroke="#6c757d" stroke-width="3"/>
+  <rect x="130" y="380" width="40" height="72" rx="3" fill="#c4ccd4" stroke="#6c757d" stroke-width="3"/>
+  <line x1="130" y1="392" x2="170" y2="402" stroke="#6c757d" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="130" y1="412" x2="170" y2="422" stroke="#6c757d" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="130" y1="432" x2="170" y2="442" stroke="#6c757d" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M20,478 L112,478 C140,478 140,492 150,494 C162,492 162,478 190,478 L228,478" fill="none" stroke="#b8622d" stroke-width="16" stroke-linejoin="round"/>
+  <circle cx="150" cy="500" r="22" fill="#ffc078"/>
+  <circle cx="150" cy="500" r="11" fill="#c92a2a"/>
+  <foreignObject x="292" y="375.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{k} = 0.10\,\Omega$</div></foreignObject>
+  <foreignObject x="292" y="417.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$I = 10\,\text{A}$</div></foreignObject>
+  <foreignObject x="292" y="465.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P = R_\text{k} I^2$</div></foreignObject>
+  <foreignObject x="292" y="504" width="102" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#c92a2a">$P = 10\,\text{W}$</div></foreignObject>
+  <foreignObject x="292" y="547.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\text{a spot the size of a pea}$</div></foreignObject>
+</svg>
+
 ### Sources of the numerical values
 The numerical values of the chapter are typical example values, not measurements of a particular car or house. The mains voltage $230\,\text{V}$ and the standard currents $10\,\text{A}$, $16\,\text{A}$ and $25\,\text{A}$ are common values of the Finnish electricity grid and home installations. The battery size $64\,\text{kWh}$ and the consumption $18\,\text{kWh}$ per hundred kilometres are of the order of magnitude of a small or medium-sized electric car. The efficiency $80\text{–}95\,\%$ is an estimate. The requirement of an own circuit and a residual current device for a charging point comes from the electrical installation standard SFS 6000-7-722, and Tukes (the Finnish Safety and Chemicals Agency) gives guidance on charging an electric car at home. The resistivity of copper is from the table in the chapter *Resistance and Ohm's law*.
 

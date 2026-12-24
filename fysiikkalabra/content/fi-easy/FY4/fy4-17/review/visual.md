@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b5e841f637f057d2
+CONTENT-HASH: 8a257165a75b7bac
 
 ## Blocking
-(none)
 
 ## Polish
 - [Minor] sim at 390 px — carried over, not re-checked: force labels nearly touch in the free-body diagram.
-(Polish lines carried from the previous report; not re-checked.)
 
 ## Checked
-- Delta: own 390 px element captures from the built preview of the changed spots, details opened: model note and the mercury quiz option.
-- The changed text reads naturally, maths renders, nothing clipped or overflowing. 1280 px not captured.
+- Only the new theory figure fy4-17/noste and the new intro sentence were reviewed; the rest of the lesson was not re-inspected.
+- Own captures of the built preview (preview/, fi-easy) at 360 and 1280 px: the sentence, the figure and surrounding text.
+- Arrows end on the cube faces; labels (translated where applicable) are legible, without overlap or clipping; no KaTeX errors or horizontal overflow.
+- Other changes since the last report (teacher-approved inquiry texts: check-2 in cm³, boat mass in the transfer task) were not captured or visually reviewed.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

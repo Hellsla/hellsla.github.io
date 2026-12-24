@@ -14,7 +14,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Vertaa seuraavan kalvon simulaatioon."},
 
-    {"type": "kokeile", "id": "kuumenna", "title": "$T = 3000\\,\\text{K}$ ja $6000\\,\\text{K}$: miten väri ja spektrin huippu muuttuvat?", "poster": "fy7-9/curves",
+    {"type": "kokeile", "id": "kuumenna", "start": {"Pintalämpötila T": 3000}, "title": "$T = 3000\\,\\text{K}$ ja $6000\\,\\text{K}$: miten väri ja spektrin huippu muuttuvat?", "poster": "fy7-9/curves",
      "notes": "Säädä liukusäätimellä pintalämpötila $T$. Kokeile $3000\\,\\text{K}$ ja $6000\\,\\text{K}$, alue lyhyet aallonpituudet."},
 
     {"type": "muistiinpano", "id": "aalto", "title": "Sähkömagneettinen aalto", "cols": "c46", "pen": true,
@@ -89,7 +89,7 @@
      "right": [{"fig": "kalvo/curves", "f": false}],
      "notes": "Aurinko, hiillos ja ihminen (infrapunassa) säteilevät likimain kuin musta kappale. Kokonaisteho: Stefanin–Boltzmannin laki."},
 
-    {"type": "kokeile", "id": "huone", "title": "$T = 300\\,\\text{K}$, pitkät aallonpituudet: säteileekö kivi?", "poster": "fy7-9/curves",
+    {"type": "kokeile", "id": "huone", "start": {"Pintalämpötila T": 300, "Aallonpituusalue": "pitka"}, "title": "$T = 300\\,\\text{K}$, pitkät aallonpituudet: säteileekö kivi?", "poster": "fy7-9/curves",
      "notes": "Valitse Aallonpituusalue: pitkät aallonpituudet ja säädä $T = 300\\,\\text{K}$. Nosta sitten $800\\,\\text{K}$:iin. Lue huippu, näkyvän valon osuus ja hehkun väri."},
 
     {"type": "muistiinpano", "id": "wien", "title": "Wienin siirtymälaki", "cols": "c46", "pen": true,

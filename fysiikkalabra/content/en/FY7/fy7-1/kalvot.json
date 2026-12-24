@@ -14,7 +14,7 @@
      ],
      "notes": "Everyone chooses and justifies before the reveal. Check with the simulation on the next slide."},
 
-    {"type": "kokeile", "id": "kierros", "title": "Earth's field off, $\\varphi = 90^\\circ$: take the compass round", "poster": "fy7-1/bar-field",
+    {"type": "kokeile", "id": "kierros", "start": {"Direction φ": 90, "Earth's field": 0}, "title": "Earth's field off, $\\varphi = 90^\\circ$: take the compass round", "poster": "fy7-1/bar-field",
      "notes": "Choose Earth's field: off and Direction φ = 90°. Then drag the compass round the magnet. Show the compass grid."},
 
     {"type": "muistiinpano", "id": "navat", "title": "The poles of a magnet", "cols": "c37", "pen": true,

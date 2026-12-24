@@ -16,7 +16,7 @@
      ],
      "notes": "Everyone chooses and justifies before the reveal. D is tempting if you think the field accelerates the particle."},
 
-    {"type": "kokeile", "id": "kokeile-kentta", "title": "Proton, field into the page: launch", "poster": "fy7-2/circle-path",
+    {"type": "kokeile", "id": "kokeile-kentta", "start": {"Direction of the field B": "sisaan"}, "title": "Proton, field into the page: launch", "poster": "fy7-2/circle-path",
      "notes": "Check the prediction: set the direction of the field to into the page and press Launch. Then change the magnetic field and the speed. What happens to the speed during the flight (readings)?"},
 
     {"type": "muistiinpano", "id": "voima", "title": "Magnetic force", "pen": true,
@@ -95,7 +95,7 @@
      ],
      "notes": "The charge cancels: mass, charge and sign of charge make no difference."},
 
-    {"type": "kokeile", "id": "kokeile-valitsin", "title": "$B = 0.15\\,\\text{T}$, $E = 150\\,\\text{kV/m}$, $v = 1.0 \\cdot 10^6\\,\\text{m/s}$: and faster?", "poster": "fy7-2/spectrometer",
+    {"type": "kokeile", "id": "kokeile-valitsin", "start": {"Magnetic field B": 0.15, "Electric field E": 150}, "title": "$B = 0.15\\,\\text{T}$, $E = 150\\,\\text{kV/m}$, $v = 1.0 \\cdot 10^6\\,\\text{m/s}$: and faster?", "poster": "fy7-2/spectrometer",
      "notes": "Set proton, $B = 0.15\\,\\text{T}$ out of the page, $E = 150\\,\\text{kV/m}$ and $v = 1.0 \\cdot 10^{6}\\,\\text{m/s}$: the path is straight. Predict, then try speeds $1.5$ and $0.7$ ($\\cdot 10^{6}\\,\\text{m/s}$). Reset the speed to $1.0 \\cdot 10^{6}\\,\\text{m/s}$ before the alpha particle, then change the particle to alpha particle."},
 
     {"type": "teoria", "id": "massaspektrometri", "title": "Mass spectrometer", "cols": "c46", "pen": false,

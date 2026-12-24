@@ -3151,3 +3151,49 @@ date	lang	id	file	before	after	source
 2026-12-24	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/lesson.md	61bc4b3603432f16	c32fffd9e5db1f65	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
 2026-12-24	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/exercises/exercises.json	ac0fdff122ee38b8	331ca49941af4d81	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
 2026-12-24	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/exercises/solutions.md	275cd3c3c4d498b0	972a25e5d0a8984b	Koordinaattorin hyväksyntä valtuutuksella B 910, rivit B 990 ja B 991, docs/hyvaksynnat.md
+2026-12-24	fi	fy4-2	content/fi/FY4/fy4-2/lesson.md	6ce7c821216658a3	129b0d993e3bad3f	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	en	fy4-2	content/en/FY4/fy4-2/figures.json	bfebf3461beb2521	fa0b39359930cb25	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	en	fy4-2	content/en/FY4/fy4-2/lesson.md	40db0c8e7fe06563	f3f7d8a9972f56c2	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	fi-easy	fy4-2	content/fi-easy/FY4/fy4-2/figures.json	dd695f3cd5055795	d2cedce5c786fe97	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	fi-easy	fy4-2	content/fi-easy/FY4/fy4-2/lesson.md	2ab9bf7929e6a6a2	f5d62b13074d8127	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	fi	fy4-6	content/fi/FY4/fy4-6/lesson.md	0493caa46b96b0dc	9130eb6094eba171	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	en	fy4-6	content/en/FY4/fy4-6/figures.json	291649fe50908522	0a7dc5c918bd3a08	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	en	fy4-6	content/en/FY4/fy4-6/lesson.md	7428087cc99b55f1	336615f3e3dbdd5f	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	fi-easy	fy4-6	content/fi-easy/FY4/fy4-6/figures.json	8a36467f451b1cbf	48741950deadd3ec	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	fi-easy	fy4-6	content/fi-easy/FY4/fy4-6/lesson.md	59dbc494e6bc0eb4	adbafa824eada58c	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	fi	fy4-12	content/fi/FY4/fy4-12/exercises/solutions.md	4fa378a68c42ded2	55501ed3c800e347	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	en	fy4-12	content/en/FY4/fy4-12/exercises/solutions.md	a10b6f9cacda1c24	f748db9ab1fbdf5f	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	en	fy4-12	content/en/FY4/fy4-12/figures.json	c7e8937003b47475	9eda8f7dde713af6	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	fi-easy	fy4-12	content/fi-easy/FY4/fy4-12/exercises/solutions.md	01f7d1c4518d7e87	5079dd08ce5bda1f	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	fi-easy	fy4-12	content/fi-easy/FY4/fy4-12/figures.json	d1ceeebd63e4c26c	abc95b29320b77cd	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	fi	fy4-13	content/fi/FY4/fy4-13/lesson.md	31f1ed792a43dc36	5e7094268e927134	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	en	fy4-13	content/en/FY4/fy4-13/figures.json	08e0df0779becc19	8a7521c86697b5f2	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	en	fy4-13	content/en/FY4/fy4-13/lesson.md	21c7347255e064c3	fe5fb71f64b3241b	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	fi-easy	fy4-13	content/fi-easy/FY4/fy4-13/figures.json	ea618dc118952341	32b61a0a55fc2100	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	fi-easy	fy4-13	content/fi-easy/FY4/fy4-13/lesson.md	27640867066526fb	bb7757b0f2e49421	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	fi	fy4-17	content/fi/FY4/fy4-17/lesson.md	c5ea0e18c5a9d8aa	da9f291a70b57571	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	en	fy4-17	content/en/FY4/fy4-17/figures.json	c4cb2412351d1cb3	7370b17dfafcb6cc	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	en	fy4-17	content/en/FY4/fy4-17/lesson.md	121d588fe5e1d436	b0c1f2ebc6f62b96	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	fi-easy	fy4-17	content/fi-easy/FY4/fy4-17/figures.json	0d303fe79bfad260	d25175f859e76fb8	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-24	fi-easy	fy4-17	content/fi-easy/FY4/fy4-17/lesson.md	bb2e38c1fd853459	437be59ae1fb8129	B 781: teoriakuvan hyväksytty johdantolause (opettaja 23.12.2026 noin klo 8.00 "Hyväksyn")
+2026-12-23	fi	fy6-4	content/fi/FY6/fy6-4/lesson.md	dafd8c18f85dcb86	6aa6ae0f95b9e361	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	en	fy6-4	content/en/FY6/fy6-4/lesson.md	c280225f03929e0f	0a3bffe8a3e5d26a	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy6-4	content/fi-easy/FY6/fy6-4/lesson.md	5a5b7d8e5cf5c5de	1d219cca84e9f60e	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi	fy6-9	content/fi/FY6/fy6-9/lesson.md	d09102921c08ebb3	4dbe19de48983623	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	en	fy6-9	content/en/FY6/fy6-9/lesson.md	c1dfdad777010635	3d15dc9e5473515c	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy6-9	content/fi-easy/FY6/fy6-9/lesson.md	fc1ea64fd5e99421	fde621b56eacc92b	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi	fy6-10	content/fi/FY6/fy6-10/lesson.md	b1e8da342c3bdedc	77ee44bc2d33493e	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	en	fy6-10	content/en/FY6/fy6-10/lesson.md	0261f17604701ce7	d403fbc1bb1f8dac	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy6-10	content/fi-easy/FY6/fy6-10/lesson.md	97d6c889b9564e25	0193d613bc766292	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi	fy6-16	content/fi/FY6/fy6-16/lesson.md	f1c787d5bfbcc118	af45cd34dd74b6ec	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	en	fy6-16	content/en/FY6/fy6-16/lesson.md	c79ad4be647c6589	a8f54d16099762b5	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy6-16	content/fi-easy/FY6/fy6-16/lesson.md	ea732ad0fa545847	3d75eba6d95b4682	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi	fy6-4	content/fi/FY6/fy6-4/lesson.md	dafd8c18f85dcb86	c7ec0be8a4a2634a	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md; kuvan nimiön siirto tai lyhennys asettelulöydökseen: Pysyvä hyväksyntä A2
+2026-12-23	en	fy6-4	content/en/FY6/fy6-4/lesson.md	c280225f03929e0f	63a2c6364fb656cf	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md; kuvan nimiön siirto tai lyhennys asettelulöydökseen: Pysyvä hyväksyntä A2
+2026-12-23	fi-easy	fy6-4	content/fi-easy/FY6/fy6-4/lesson.md	5a5b7d8e5cf5c5de	bb990f131199bb99	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md; kuvan nimiön siirto tai lyhennys asettelulöydökseen: Pysyvä hyväksyntä A2
+2026-12-23	fi	fy6-10	content/fi/FY6/fy6-10/lesson.md	37ae56658de596e8	dbbb7ab67d80cb7f	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	en	fy6-10	content/en/FY6/fy6-10/lesson.md	818032f861b2c14b	2242ee9058565865	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy6-10	content/fi-easy/FY6/fy6-10/lesson.md	6a5f76f7c5e1c4d4	57810864a061a1c5	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi	fy6-16	content/fi/FY6/fy6-16/lesson.md	d8107253df48f2f6	645d620dc40b3a28	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	en	fy6-16	content/en/FY6/fy6-16/lesson.md	317b233295aad5de	5be19cbf883ac45d	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy6-16	content/fi-easy/FY6/fy6-16/lesson.md	1aebc02cd0e42999	b37105aa179eb8e6	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md

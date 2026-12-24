@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a4b9376bd063c90c
+CONTENT-HASH: 951ad66b04fd607b
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- lessons/FY5/fy5-1/figures.py (ovi) — the dashed arc has no arrowhead, although the description says it shows which way the door opens; add an arrowhead at its upper end.
+- inquiry.json:161 (exp-1 question) — add to the first hint "At the smallest loosening force the moment is exactly the one the nut requires."
 
 ## Checked
-- Full review: lesson, inquiry and exit ticket in English; path from hook to conclusion answers the opening question.
-- Two predictions are committed before the experiments that can refute them; option feedback repairs each misconception.
-- Terms (moment, lever arm, line of action, axis of rotation) used consistently.
-- Simulation at 390 px: English labels and controls legible, nothing clipped.
+- Full packet read: lesson, inquiry, exit ticket.
+- New door figure (390 px): three equally long arrows; "seen from above", "wall", "hinge", "handle" legible; it matches the paragraph.
+- The figure discloses no answer an activity asks for.
+- Opening question answered by the experiments, conclusion and theory.
+- Both predictions can be refuted; option feedback repairs the misconceptions.
+- Worked example staged; checks and exit ticket test the core idea.
+- Terms (moment, lever arm, line of action, axis of rotation) consistent.

@@ -214,7 +214,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "The bag contains $0.80\\,\\textsf{l}$ of air at a pressure of $101\\,\\text{kPa}$.",
+     "p": "The bag contains $0.80\\,\\text{L}$ of air at a pressure of $101\\,\\text{kPa}$.",
      "f": false
     },
     {
@@ -248,10 +248,10 @@
      "math": "p_1 V_1 = p_2 V_2 \\quad\\Rightarrow\\quad V_2 = \\frac{p_1 V_1}{p_2}"
     },
     {
-     "math": "V_2 = \\frac{101\\,\\text{kPa} \\cdot 0.80\\,\\textsf{l}}{78\\,\\text{kPa}} = {n:ex_V:4}\\,\\textsf{l}"
+     "math": "V_2 = \\frac{101\\,\\text{kPa} \\cdot 0.80\\,\\text{L}}{78\\,\\text{kPa}} = {n:ex_V:4}\\,\\text{L}"
     },
     {
-     "answer": "$V_2 \\approx {n:ex_V:2}\\,\\textsf{l}$"
+     "answer": "$V_2 \\approx {n:ex_V:2}\\,\\text{L}$"
     }
    ],
    "right": [
@@ -260,7 +260,7 @@
      "f": false
     }
    ],
-   "notes": "No unit conversions are needed: the pressures cancel. Reasonableness: the pressure decreases, so the volume must increase (by about 30 %). The product pV is about 81 kPa·l at the start and at the end."
+   "notes": "No unit conversions are needed: the pressures cancel. Reasonableness: the pressure decreases, so the volume must increase (by about 30 %). The product pV is about 81 kPa·L at the start and at the end."
   },
   {
    "type": "tilanne",

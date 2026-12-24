@@ -234,7 +234,7 @@
   },
   {
    "type": "kokeile",
-   "id": "kaksi",
+   "id": "kaksi", "start": {"Situation": "kaksi"},
    "box": "Try it",
    "title": "Choose two hanging bodies: what about equal masses?",
    "poster": "kalvo/atwood",

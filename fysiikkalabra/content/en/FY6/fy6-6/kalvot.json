@@ -227,7 +227,7 @@
   },
   {
    "type": "kokeile",
-   "id": "koe2",
+   "id": "koe2", "start": {"Connection": "rinnan"},
    "title": "Parallel: choose the connection in parallel",
    "poster": "kalvo/parallel",
    "notes": "Change the connection to in parallel and press Start. Compare the power bars and temperatures with the series connection. The powers of the resistors add up to the power of the source."

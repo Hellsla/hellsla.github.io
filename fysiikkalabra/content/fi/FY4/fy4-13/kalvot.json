@@ -70,7 +70,7 @@
      "right": [{"fig": "fy4-13/atwood", "crop": "8 4 584 406", "f": false}],
      "notes": "Kysy: miksi kevyemmän jännitysvoima on painoa suurempi ja raskaamman painoa pienempi?"},
 
-    {"type": "kokeile", "id": "kaksi", "title": "Valitse kaksi riippuvaa: entä samat massat?", "poster": "kalvo/atwood",
+    {"type": "kokeile", "id": "kaksi", "start": {"Tilanne": "kaksi"}, "title": "Valitse kaksi riippuvaa: entä samat massat?", "poster": "kalvo/atwood",
      "notes": "Valitse tilanne 'kaksi riippuvaa kappaletta'. Ennuste ennen kuin asetat $m_1 = m_2 = 0{,}50\\,\\text{kg}$: $\\qa{a} = 0$ ja $\\qf{T} = mg$."},
 
     {"type": "esimerkki", "id": "esim1", "title": "Liuku ilmatyynyradalla", "box": "Esimerkki 1", "cols": "c46",

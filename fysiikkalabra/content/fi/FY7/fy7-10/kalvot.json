@@ -73,7 +73,7 @@
      ],
      "right": [{"fig": "kalvo/directions", "f": false}]},
 
-    {"type": "kokeile", "id": "kaksinkertainen", "title": "$\\alpha_1 = 30^\\circ \\to 60^\\circ$. Kaksinkertaistuuko taitekulma?", "poster": "fy7-10/interface",
+    {"type": "kokeile", "id": "kaksinkertainen", "start": {"Tulokulma α1": 30}, "title": "$\\alpha_1 = 30^\\circ \\to 60^\\circ$. Kaksinkertaistuuko taitekulma?", "poster": "fy7-10/interface",
      "notes": "Ennuste ensin. Ilma → vesi: $30^\\circ$ antaa ${n:koe1-a2-30:3}^\\circ$, $60^\\circ$ antaa ${n:koe1-a2-60:3}^\\circ$ eikä kaksinkertaista."},
 
     {"type": "esimerkki", "id": "esim1", "title": "Laser altaan veteen", "box": "Esimerkki 1", "cols": "c46", "pen": false,

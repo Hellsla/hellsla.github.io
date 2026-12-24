@@ -9,7 +9,7 @@ address outside the folder; no page of the site's sources and not the presentati
 Browser: at 1920x1080 (full screen: no bar, no padding) no console error, nothing outside its slide or scrolled, running
 text at least 36 px and figure labels at least as large as the running text; the simulation's frame is loaded only on its slide, and Page Down
 from inside it moves the deck; at 390 px no sideways scroll of the page; printed, every step is shown."""
-import argparse, concurrent.futures, functools, http.server, inspect, json, os, pathlib, re, shutil, socketserver, subprocess, sys, tempfile, threading
+import argparse, concurrent.futures, functools, html, http.server, inspect, json, os, pathlib, re, shutil, socketserver, subprocess, sys, tempfile, threading
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -56,6 +56,20 @@ MEASURE = r"""() => {
 }"""
 
 
+# the litre alone is L on the slides (teacher, B 1003): a small l in a text command of a formula (not a subscript), after
+# a number, or in a unit ("l/min", "kJ/l", "kPa·l"). A plain italic l in a formula is a length and stays; ml and dl stay.
+LITRE_TEX = re.compile(r"(?<![_{])(?<!_\{)\\(?:text[a-z]*|math(?:rm|sf|bf|tt))\{(?:[^{}]*[^A-Za-zÅÄÖåäö{}])?l(?:[^A-Za-zÅÄÖåäö{}][^{}]*)?\}")
+LITRE_SANS = re.compile(r"\\textsf\{[^{}]*L[^{}]*\}")     # L is in the same upright serif as the other units (\text)
+LITRE_PLAIN = re.compile(r"(?<![_^])\d(?:\{,\}|\\,|\s)+l(?![\w'’-])|(?<![\w\\])l/(?:min|s|h|kg|100)|(?<=[A-Za-zµ])[/·⋅]l(?!\w)")
+
+
+def small_litres(page):
+    """The places of a deck's page (texts, formulas and figure labels) where a litre is written with a small l or in sans."""
+    t = html.unescape(re.sub(r"<(script|style)\b.*?</\1>", " ", page, flags=re.S))
+    seen = re.sub(r"<[^>]+>", "|", t) + " " + " ".join(re.findall(r'(?:alt|aria-label|title)="([^"]*)"', t))
+    return sorted({" ".join(seen[max(0, m.start() - 20):m.end() + 5].split()) for rx in (LITRE_TEX, LITRE_SANS, LITRE_PLAIN) for m in rx.finditer(seen)})[:4]
+
+
 def static(p):
     """The checks of one deck that need no browser."""
     folder, deck = ok.load(p, "fi")
@@ -71,6 +85,7 @@ def static(p):
     check(f"{folder.name}: every photograph has its creator and licence on the slide", all("<figcaption>" in f for f in photos), photos[:1])
     check(f"{folder.name}: no unfilled number and no raw maths delimiter left open", "{n:" not in page)
     pencils(folder.name, deck)
+    check(f"{folder.name}: a litre alone is L, set like the other units", not small_litres(page), small_litres(page))
     nums = ok.computed(folder, deck.get("calc"))
     for key in ("ex-v", "ex-T", "sim-v-r1", "sim-v-r2"):
         if key in nums: check(f"{folder.name}: {key} is computed", nums[key] > 0)
@@ -91,7 +106,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--shots"); ap.add_argument("--jobs", type=int, default=(os.cpu_count() or 2) * 3 // 2, help="decks tested at a time")
     ap.add_argument("--deck", help="one deck only, without the checks of the template (what a parallel run starts)")
+    ap.add_argument("--shard", default="0/1", help="i/n: every n-th deck of the sorted list from the i-th (CI's jobs: each deck in exactly one); the checks of all decks together and of the template run in shard 0")
     a = ap.parse_args()
+    si, sn = (int(x) for x in a.shard.split("/"))
+    if not 0 <= si < sn: ap.error(f"--shard {a.shard}: not i/n with 0 <= i < n")
     paths = ok.sources()
     if a.deck:
         paths = [p for p in paths if p.parent.name == a.deck]
@@ -100,6 +118,16 @@ def main():
         browser(paths, a.shots, template=False)
         return report()
     check("there is at least one deck", paths)
+    mine = sorted(paths)[si::sn]
+    if sn > 1: print(f"shard {a.shard}: {len(mine)} of {len(paths)} decks: {' '.join(p.parent.name for p in mine)}")
+    if si == 0: together()
+    parallel(mine, a.shots, max(1, a.jobs))
+    if si == 0: browser([], a.shots)     # the kinds of slide that no deck may happen to have
+    report()
+
+
+def together():
+    """What is checked of all decks together, without a browser."""
     english()
     linked = [f.relative_to(ROOT).as_posix() for d in ("templates", "content", "assets/shared/esitykset") for f in (ROOT / d).rglob("*")
               if f.suffix in (".html", ".js", ".md") and f.is_file() and "vendor" not in f.parts and re.search(r"""["'(/]kalvot/[a-z]+\d*-\d+""", f.read_text(errors="ignore"))]
@@ -109,9 +137,6 @@ def main():
     check("no script (the search index and the front pages among them) writes an address of a deck", not others, others)
     unlisted()
     published()
-    parallel(paths, a.shots, max(1, a.jobs))
-    browser([], a.shots)                 # the kinds of slide that no deck may happen to have
-    report()
 
 
 def report():
@@ -151,6 +176,7 @@ def english():
         seen = " ".join(re.findall(r'(?:alt|aria-label|title)="([^"]*)"', seen)) + " " + re.sub(r"<[^>]+>", " ", seen)
         left = sorted({m.group(1) for m in FINNISH.finditer(seen)})
         check(f"{key} en: no Finnish on the slides", not left, left)
+        check(f"{key} en: a litre alone is L, set like the other units", not small_litres(page), small_litres(page))
         check(f"{key} en: says it is English", '<html lang="en"' in page)
 
 
@@ -234,6 +260,36 @@ OVERLAP = r"""() => {
 }"""
 
 
+# 106.2: a kokeile slide's "start" is the state its title and notes speak of. A control is named by the words of its label
+# (never by its place), so a changed simulation fails here instead of setting the wrong control
+CONTROL_VALUES = r"""() => { const out = {};
+  for (const e of document.querySelectorAll('#sim-root input, #sim-root select')) {
+    let l = null; for (let n = e.parentElement; n && n.id !== 'sim-root'; n = n.parentElement) if (n.tagName === 'LABEL') l = n;
+    if (!l) continue;
+    const h = l.cloneNode(true); h.querySelectorAll('.katex-mathml,select,option,small,button').forEach(x => x.remove());
+    const name = h.textContent.replace(/\u200b/g, '').split('=')[0].replace(/\s+/g, ' ').trim().replace(/ -?\d+([,.]\d+)? ?%?$/, '');
+    (out[name] = out[name] || []).push(e.type === 'checkbox' ? +e.checked : e.value); }
+  return out; }"""
+
+
+def started(pg, where, start):
+    """The frame stands in the slide's start state, and the simulation's own reset button brings it back to it."""
+    fr = pg.frame_locator(".slide.cur iframe")
+    def wrong():
+        got = fr.locator("body").evaluate(CONTROL_VALUES)
+        return {k: (v, got.get(k)) for k, v in start.items()
+                if len(got.get(k, [])) != 1 or not (str(got[k][0]) == str(v) or isinstance(v, (int, float)) and re.fullmatch(r"-?[\d.]+", str(got[k][0])) and float(got[k][0]) == v)}
+    # "Siirry kohteeseen" empties itself once the view has moved
+    if start.get("Siirry kohteeseen") or start.get("Go to object"): return
+    bad = wrong()
+    check(f"{where}: the simulation starts where the slide says", not bad, bad)
+    reset = fr.locator("#sim-root .controls button").filter(has_text=re.compile(r"^(Alusta|Reset)$"))
+    if reset.count() and not bad:
+        reset.first.click(); pg.wait_for_timeout(300)
+        bad = wrong()
+        check(f"{where}: after the reset button it is there again", not bad, bad)
+
+
 def sim_ready(pg):
     """The frame has drawn its picture (and simu.js has had time to fit the controls)."""
     try: pg.frame_locator(".slide.cur iframe").locator("#sim-root :is(canvas, svg)").first.wait_for(timeout=20000)
@@ -266,6 +322,97 @@ WHITEBG = r"""() => { const out = [], white = c => { const m = (c || '').match(/
     } }
   return out.slice(0, 3);
 }"""
+
+
+# a note's formulas are typeset: no "$" left outside KaTeX's own markup, no formula KaTeX could not read
+RAWNOTES = r"""sel => [...document.querySelectorAll(sel)].map(a => { const c = a.cloneNode(true); c.querySelectorAll('.katex, .katex-error').forEach(e => e.remove());
+  return c.textContent.includes('$') || a.querySelector('.katex-error') ? a.textContent.slice(0, 40) : null; }).filter(Boolean).slice(0, 3)"""
+
+# reading mode: a slide with drawn options whose cards have lost their height: a drawing squashed out of its own
+# proportion (a wide drawing is low on a phone, and that is right), a card lower than its drawing, a letter past its card
+FLAT = r"""() => [...document.querySelectorAll('.slide .opts:not(.text)')].map(o => { const li = [...o.children];
+  const ok = li.every(e => { const s = e.querySelector('svg.sfig'), c = e.getBoundingClientRect(), k = e.querySelector('.opt-k').getBoundingClientRect();
+    if (k.bottom > c.bottom + 1) return false;
+    if (!s) return c.height >= 40;
+    const r = s.getBoundingClientRect(), v = s.viewBox.baseVal;
+    return r.width > 40 && r.height >= 0.9 * r.width * v.height / v.width && c.height >= r.height - 1; });
+  return ok ? null : [o.closest('.slide').id, li.map(e => Math.round(e.getBoundingClientRect().height))]; }).filter(Boolean)"""
+
+
+def whole_sim(pg, frame, where):
+    """The simulation of one kokeile slide is there and whole: loaded, every control inside the frame, nothing to
+    scroll inside the frame, and the picture under it (the poster) no larger than its box."""
+    loc = pg.locator(f"#{frame} iframe")
+    loc.scroll_into_view_if_needed()
+    fr = pg.frame_locator(f"#{frame} iframe")
+    try: fr.locator("#sim-root :is(canvas, svg)").first.wait_for(timeout=8000)
+    except Exception:
+        check(f"{where}: the simulation loads", False, loc.get_attribute("src"))
+    else:
+        pg.wait_for_timeout(1900)
+        out = fr.locator("body").evaluate(CONTROLS)
+        check(f"{where}: every control of the simulation is inside its frame", not out, out)
+        over = fr.locator("#sim").evaluate("e => e.scrollHeight - e.clientHeight")
+        check(f"{where}: the simulation is not cut off by its frame", over <= 2, f"{over} px below the frame")
+    size = pg.evaluate("id => { const b = document.querySelector(`#${id} .simbox`).getBoundingClientRect(), p = document.querySelector(`#${id} .poster-fig .sfig`).getBoundingClientRect(); return [p.width - b.width, p.height - b.height]; }", frame)
+    check(f"{where}: the poster fits its box", max(size) <= 1, size)
+
+
+def modes(b, url, lid):
+    """Reading mode (?tila=lue) on a laptop and a phone, the notes, and a simulation slide on a phone."""
+    for w, h in ((1600, 900), (390, 844)):
+        where = f"{lid} at {w} px"
+        pg = b.new_page(viewport={"width": w, "height": h}, reduced_motion="reduce")
+        pg.goto(url); pg.wait_for_function("window.kalvot")
+        sims = pg.evaluate("[...document.querySelectorAll('.slide.k-kokeile')].map(s => [...document.querySelectorAll('.slide')].indexOf(s))")
+        ids = pg.evaluate("[...document.querySelectorAll('.slide.k-kokeile')].map(s => s.id)")
+        raw = pg.evaluate(RAWNOTES, ".slide aside.notes")
+        check(f"{where}: the formulas of the notes are typeset", not raw, raw)
+        if w > 760: presenter(pg, where)
+        if w < 760:
+            for k, sid in zip(sims, ids):
+                pg.evaluate(f"kalvot.show({k})")
+                whole_sim(pg, sid, f"{where} slide {k + 1}")
+        pg.goto(url + "?tila=lue"); pg.wait_for_function("window.kalvot"); pg.wait_for_timeout(500)
+        seen = pg.evaluate("[...document.querySelectorAll('.notes, .kv-notes, .kv-hint')].filter(e => e.getClientRects().length).length")
+        check(f"{where}, reading: no note on the screen", not seen, seen)
+        flat = pg.evaluate(FLAT)
+        check(f"{where}, reading: the drawn options keep their size", not flat, flat[:3])
+        for k, sid in zip(sims, ids):
+            whole_sim(pg, sid, f"{where}, reading, slide {k + 1}")
+        pg.close()
+
+
+NOTE_ON_SCREEN = "() => [...document.querySelectorAll('.notes, .kv-notes')].filter(e => e.getClientRects().length).length"
+
+
+def presenter(pg, where):
+    """N opens the notes in a window of their own that follows the deck; the deck's screen never shows one."""
+    a, b = pg.evaluate("(() => { const S = [...document.querySelectorAll('.slide')]; const n = S.map((s, i) => s.querySelector('aside.notes .katex') ? i : -1).filter(i => i >= 0 && i < S.length - 1); return [n[0], n[1]]; })()")
+    if a is None: return
+    pg.evaluate(f"kalvot.show({a})")
+    try:
+        with pg.context.expect_page(timeout=5000) as info: pg.keyboard.press("n")
+    except Exception:
+        check(f"{where}: N opens the notes window", False); return
+    win = info.value
+    win.wait_for_selector("#kv-m *")
+    note = "i => document.querySelectorAll('.slide')[i].querySelector('aside.notes').textContent"
+    title = "i => document.querySelectorAll('.slide')[i].querySelector('h1,h2').textContent"
+    check(f"{where}: the window shows the slide's note", win.inner_text("#kv-m").strip() and win.evaluate("document.getElementById('kv-m').textContent") == pg.evaluate(note, a))
+    check(f"{where}: the window's formulas are typeset", win.locator("#kv-m .katex").count() and not win.evaluate(RAWNOTES, "#kv-m") and win.evaluate("!!document.styleSheets.length && [...document.styleSheets].some(s => /katex/.test(s.href || ''))"))
+    check(f"{where}: the window names the next slide", pg.evaluate(title, a + 1)[:12] in win.evaluate("document.getElementById('kv-next').textContent"))
+    check(f"{where}: no note on the deck's screen", not pg.evaluate(NOTE_ON_SCREEN))
+    if b is not None:
+        pg.evaluate(f"kalvot.show({b})")
+        check(f"{where}: the window follows the deck", win.evaluate("document.getElementById('kv-m').textContent") == pg.evaluate(note, b))
+    before = pg.evaluate("location.hash")
+    win.keyboard.press("ArrowRight"); pg.wait_for_timeout(200)
+    check(f"{where}: an arrow in the notes window moves the deck", pg.evaluate("location.hash") != before, before)
+    pg.keyboard.press("n"); pg.wait_for_timeout(300)
+    check(f"{where}: N closes the window", win.is_closed())
+    pg.evaluate("window.open = () => null"); pg.keyboard.press("n"); pg.wait_for_timeout(200)
+    check(f"{where}: a blocked window gets a short line and no note", pg.locator(".kv-hint").is_visible() and not pg.evaluate(NOTE_ON_SCREEN))
 
 
 def keys(pg, lid, k):
@@ -360,12 +507,15 @@ def browser(paths, shots, template=True):
                 pg.add_style_tag(content=".bar{display:none!important}.wrap{padding:0!important;gap:0!important}")
                 pg.evaluate("window.dispatchEvent(new Event('resize'))")
                 sim_slides = []
+                slides = json.loads(p.read_text(encoding="utf-8"))["slides"]
                 for k in range(pg.evaluate("kalvot.count")):
                     pg.evaluate(f"kalvot.show({k}, true)"); pg.wait_for_timeout(120)
                     if pg.evaluate("!!document.querySelector('.slide.cur iframe')"):
                         sim_slides.append(k)
                         ready = sim_ready(pg)
                         check(f"{lid} slide {k + 1}: the simulation loads", ready)
+                        start = slides[k].get("start")
+                        if ready and start: started(pg, f"{lid} slide {k + 1}", start)
                     else:
                         m = pg.evaluate(MEASURE)
                         check(f"{lid} slide {k + 1}: nothing outside or clipped", not m["out"], m["out"])
@@ -411,6 +561,7 @@ def browser(paths, shots, template=True):
                     if ph.evaluate("document.scrollingElement.scrollWidth > innerWidth + 1"): wide.append(k + 1)
                 check(f"{lid}: no sideways scroll on a phone", not wide, wide)
                 ph.close()
+                modes(b, url, lid)
             if template: extras(b, tmp, f"http://127.0.0.1:{srv.server_address[1]}/kalvot/", shots)
             b.close()
         srv.shutdown()

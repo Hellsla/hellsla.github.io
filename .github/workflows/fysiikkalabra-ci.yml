@@ -302,6 +302,10 @@ jobs:
           { echo "### Browser checks: ${pages:-no page changed}"; sed 's/^/    /' /tmp/scope.txt
             echo "### Builds: $(tr '\n' ',' < /tmp/build-times.txt)"
             if [ -d /tmp/base-tree/fysiikkalabra/site ]; then echo "### Pages this change alters (two renders)"; python scripts/ci_scope.py --changed /tmp/base-tree/fysiikkalabra/site site | sed 's/^/    /'; fi; } | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: a unit reviewed on the base is still reviewed, in every language (the pull request's base, on main the last passed commit; work queue 103.3; here because the base tree is checked out already)
+        run: |
+          if [ -z "$(cat /tmp/base.txt)" ]; then echo "::warning::no comparison commit (a nightly, manual or reuse run, or none found): the review states were not compared"; exit 0; fi
+          python scripts/check_drafted.py /tmp/base-tree/fysiikkalabra
       - name: a pull request removes no published page without a row in docs/site-removals.tsv (work queue 20; the pages the base render has and this one lacks)
         if: github.event_name == 'pull_request'
         run: python scripts/check_site_removals.py --built /tmp/base-tree/fysiikkalabra/site site
@@ -498,10 +502,14 @@ jobs:
       - name: TSC audit at eight widths (no sideways scroll, targets 24 px, names, headings, contrast, focus, LCP and CLS) on the five unit pages and lessons 1 and 16 (75.C5)
         run: python scripts/check_tsc_audit.py --dir site --quick
         timeout-minutes: 5   # normally about 1 min; the script's own --step-timeout names a stuck step before this
+      - name: a page that hangs in the TSC audit is opened once more in a new browser and says so; a second hang fails (work queue 103.7)
+        run: python scripts/test_check_tsc_audit.py
       - name: the solution editor under every exercise (Abitti's Digabi editor, loaded on the first click; copy for L'Math; teacher 2026-11-01)
         run: python scripts/test_writepad.py
       - run: python scripts/palautus_tasks.py   # the grading page into site/tyokalut/ (generated, not committed; work queue 0h PR 2): the link check below finds it
       - run: python scripts/test_reviews.py
+      - name: a reviewed unit that turns draft fails the run, in every language (work queue 103.3)
+        run: python scripts/test_check_drafted.py
 
   checks-3:   # page components in a browser: FY9 exam mode, offline use, read aloud, progress bar, menu and Jatka, hint formula, Luvut
     needs: [mode, plan, build-preview]
@@ -817,11 +825,8 @@ jobs:
         run: python scripts/test_cleanurls.py && python scripts/test_deploy_site.py
       - name: the copy published at https://ruukkilab.fi/ (site/ at the root) names none of the teacher's other sites and has no broken relative link (scripts/deploy_site.py, teacher 2026-11-04)
         run: python scripts/deploy_site.py /tmp/ruukkilab
-      - run: |
-          for d in content/fi/*/*/; do
-            case "$d" in *_gold*) continue;; esac
-            python scripts/check_latex.py "$d"
-          done
+      - name: every LaTeX fragment of every content folder of every language parses, JSON embedded in a text decoded first (work queue 103.8)
+        run: python scripts/test_check_latex.py && python scripts/check_latex.py content/{fi,en,fi-easy}/*/*/
 
   checks-16:   # a course unit's translation through translate_kit, the checks, the reviews and the build
     needs: [mode, plan, build-preview]
@@ -848,8 +853,10 @@ jobs:
         run: python scripts/test_unit_i18n.py
 
   checks-17:   # the presentations of ruukkilab.fi/esitykset in a browser: slides, reveal steps, languages, deep links, phone swipe, print (scripts/test_esitykset.py; no build, about a minute; work queue 87.1)
+    name: checks-17 ${{ matrix.shard }}
     needs: mode
     if: needs.mode.outputs.mode == 'full'
+    strategy: { fail-fast: false, matrix: { shard: ["0/3", "1/3", "2/3"] } }   # three jobs since 2026-12-24 (work queue 105): the lesson slides alone took 16 of the job's 20 minutes, and reading mode and phone checks came on top
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
     timeout-minutes: 20
@@ -862,7 +869,7 @@ jobs:
       - name: the catalogue of the presentations (cards equal presentations, planted faults, dates, previews in a browser; work queue 87.3)
         run: python scripts/test_esitykset_katalogi.py
       - name: the lesson slides (sources, computed numbers, no link and noindex, sizes at 1920x1080, keys from the simulation, print; work queue 87.20)
-        run: python scripts/test_oppituntikalvot.py
+        run: python scripts/test_oppituntikalvot.py --shard "${{ matrix.shard }}"
 
   figrow:   # test_fig_row.py: one browser, one page after another, 19-28 minutes as a step of checks-2 until 2026-12-03 (B 196); two jobs (--shard i/2) until 2026-12-15 (work queue 83 --shard: one of two took 20 minutes in a pull request run), now three (--shard i/3), each page in exactly one
     name: figure units ${{ matrix.shard }} (scripts/test_fig_row.py)

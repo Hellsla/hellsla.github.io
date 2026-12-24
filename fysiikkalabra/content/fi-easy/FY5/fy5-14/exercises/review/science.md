@@ -1,14 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: e486b4706a6f6aa1
+CONTENT-HASH: ead44b3d5141e891
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md:242 (L2-09) — the difference is given as 1,44 cm, but three-figure data support about 1,4 cm after the subtraction; the reason given concerns only the wavelengths — add why the third figure is shown.
+- exercises.json:202 (L1-11) — the feedback calls 0,17 m "muutama kymmenen senttimetriä", but it is under two tens — "noin 17 cm".
+- solutions.md (L2-09) — the difference 1,44 cm keeps three figures although the subtraction of three-figure wavelengths supports about 1,4 cm; the reason given concerns the wavelengths — say why the third figure is shown.
 
 ## Checked
-- Delta: only the two changed lines of L2-09, part b), were judged, in the context of the solution; the rest of the set was not reviewed again.
-- Recomputed: 343/432 − 343/440 = 0,01444 m = 1,44 cm; the changed lines are right.
-- They now agree with the Sijoitus and Vastaus lines (1,44 cm); 1,9 % is unchanged and right (440/432 = 1,0185).
+- Full review: exercises.json, solutions.md, answers.py and figure code read; parts identical to the English packet were read there.
+- All 18 numeric answers recomputed in a script with my own formulas: every one within its tolerance.
+- L2-08, whose solution differs from the Finnish one in form: beat period 0,25 s, 4 Hz, wax lowers the frequency and the beats speed up, so 519 Hz; right.
+- Doppler: moving source and moving listener kept apart, signs right, still air stated.
+- L3-04: two shifts, 0,475 m/s; L3-05: v = 2Lf₁ = 255 m/s.
+- The spectrum and beat figures were viewed in the English captures and judged from their code here: values match the tasks.
+- Choice tasks: one correct option, distractor feedback right.
+- Answers, tolerances, mistake values and option order equal the Finnish set in a script comparison.
 - Hash the same at the start and the end.

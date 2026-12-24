@@ -377,7 +377,7 @@
   },
   {
    "type": "kokeile",
-   "id": "koe2",
+   "id": "koe2", "start": {"Kuormitusvastus R": 1},
    "title": "Koe 2: yksi, sarjaan ja rinnan",
    "poster": "fy6-8/connections",
    "notes": "Uusi paristo, kytkin kiinni, $R = 1{,}0\\,\\Omega$; vaihda vain kytkentää. Mallin $U$: yksi ${n:koe2-yksi-U:4}$, sarjaan ${n:koe2-sarja-U:4}$, rinnan ${n:koe2-rinnan-U:4}\\,\\text{V}$."

@@ -140,7 +140,7 @@
   },
   {
    "type": "kokeile",
-   "id": "reaktorisimu",
+   "id": "reaktorisimu", "start": {"Control rods in s": 20},
    "title": "Control rods and the chain reaction",
    "poster": "kalvo/ketju",
    "notes": "Set the draw to series 1 and the rods $20\\,\\%$ in ($k = 1.04$): run generations $0$–$30$ ($N_{30} = {n:koe2-N-30:4}$). Then rods $0\\,\\%$, $25\\,\\%$ and $50\\,\\%$, generation $20$. In generation $20$ the model's values are $39\\,387$ ($0\\,\\%$), $934$ ($25\\,\\%$) and $7$ ($50\\,\\%$). The numbers are values of the model: the picture shows at most $160$ neutrons, there are no delayed neutrons, and a real generation lasts about a ten-thousandth of a second."

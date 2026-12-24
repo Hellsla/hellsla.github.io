@@ -102,6 +102,84 @@ Miksi laatikko lähtee liukumaan, kun rinne on tarpeeksi jyrkkä?
 Kun rinne jyrkkenee, painon rinteen suuntainen komponentti kasvaa ja tukivoima ja lähtökitka pienenevät. Kun komponentti ylittää lähtökitkan, laatikko lähtee liikkeelle.
 ```
 
+Kun kappale liukuu rinteessä, liukukitka on liikettä vastaan: ylös liukuessa alas rinnettä ja alas liukuessa ylös rinnettä. Paino ja tukivoima ovat kummassakin samat.
+
+<svg data-fig="rinne" viewBox="0 0 600 390" role="img" aria-label="Sama kappale 20 asteen rinteessä kahdessa tilanteessa, voimat mittakaavassa (liukukitkakerroin 0,15). Vasemmalla kappale liukuu ylös: kitka osoittaa alas rinnettä. Oikealla se liukuu alas: kitka osoittaa ylös rinnettä. Paino ja tukivoima ovat kummassakin samat, ja kitka on yhtä suuri. Sininen nopeusnuoli näyttää liikkeen suunnan ja oranssi kiihtyvyysnuoli osoittaa kummassakin alas rinnettä; ylös liu&#x27;ussa se on noin 2,4-kertainen." style="max-width:100%;font-size:24px">
+  <line x1="300" y1="34" x2="300" y2="376" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="83.5" y="7.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{liukuu ylös}$</div></foreignObject>
+  <line x1="20" y1="290" x2="284" y2="194" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/>
+  <line x1="20" y1="290" x2="10" y2="302" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="35" y1="284.5" x2="25" y2="296.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="50" y1="279" x2="40" y2="291" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="65" y1="273.5" x2="55" y2="285.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="80" y1="268" x2="70" y2="280" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="95" y1="262.5" x2="85" y2="274.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="110" y1="257" x2="100" y2="269" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="125" y1="251.5" x2="115" y2="263.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="140.5" y1="246" x2="130.5" y2="258" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="155.5" y1="240.5" x2="145.5" y2="252.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="170.5" y1="235.5" x2="160.5" y2="247.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="185.5" y1="230" x2="175.5" y2="242" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="200.5" y1="224.5" x2="190.5" y2="236.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="215.5" y1="219" x2="205.5" y2="231" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="230.5" y1="213.5" x2="220.5" y2="225.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="245.5" y1="208" x2="235.5" y2="220" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="260.5" y1="202.5" x2="250.5" y2="214.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="275.5" y1="197" x2="265.5" y2="209" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <rect x="97" y="188" width="90" height="56" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5" transform="rotate(-20 142 216)"/>
+  <line x1="142" y1="216" x2="142" y2="349" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M142,366 L134,348 L150,348 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="145.5" y="355.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="168.5" y1="236" x2="126" y2="119.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M120.5,103.5 L134,117.5 L119,123 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="88" y="79" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+  <line x1="109.5" y1="257.5" x2="105.5" y2="259" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M89.5,264.5 L103.5,251 L109,266 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="61" y="278" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{\mu}$</div></foreignObject>
+  <line x1="153" y1="74" x2="217" y2="50.5" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M209,60.5 L219,50 L204.5,48.5" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="223" y="24" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="296" y1="101.5" x2="218" y2="130" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M226,120 L216,130.5 L230.5,132" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="201.5" y="140" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="383.5" y="7.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{liukuu alas}$</div></foreignObject>
+  <line x1="320" y1="290" x2="584" y2="194" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/>
+  <line x1="320" y1="290" x2="310" y2="302" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="335" y1="284.5" x2="325" y2="296.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="350" y1="279" x2="340" y2="291" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="365" y1="273.5" x2="355" y2="285.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="380" y1="268" x2="370" y2="280" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="395" y1="262.5" x2="385" y2="274.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="410" y1="257" x2="400" y2="269" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="425" y1="251.5" x2="415" y2="263.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="440.5" y1="246" x2="430.5" y2="258" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="455.5" y1="240.5" x2="445.5" y2="252.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="470.5" y1="235.5" x2="460.5" y2="247.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="485.5" y1="230" x2="475.5" y2="242" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="500.5" y1="224.5" x2="490.5" y2="236.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="515.5" y1="219" x2="505.5" y2="231" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="530.5" y1="213.5" x2="520.5" y2="225.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="545.5" y1="208" x2="535.5" y2="220" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="560.5" y1="202.5" x2="550.5" y2="214.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="575.5" y1="197" x2="565.5" y2="209" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <rect x="397" y="188" width="90" height="56" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5" transform="rotate(-20 442 216)"/>
+  <line x1="442" y1="216" x2="442" y2="349" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M442,366 L434,348 L450,348 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="445.5" y="355.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="468.5" y1="236" x2="426" y2="119.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M420.5,103.5 L434,117.5 L419,123 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="388" y="79" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+  <line x1="494" y1="226.5" x2="497.5" y2="225.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M513.5,219.5 L499.5,233.5 L494,218 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="499" y="181" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{\mu}$</div></foreignObject>
+  <line x1="519" y1="50" x2="455" y2="73.5" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M463,63.5 L453,74 L467.5,75.5" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="426.5" y="62.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="572.5" y1="110" x2="541" y2="121.5" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M549.5,111.5 L539.5,122 L554,123.5" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="525" y="131.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
+</svg>
+
 ### Kitka ei aina vastusta liikettä
 Kitka vastustaa pintojen liukumista **toistensa suhteen**, ei välttämättä kappaleen liikettä. Kun avolava-auto lähtee kiihtyen liikkeelle, lavalla oleva laatikko kiihtyy mukana. Kun ilmanvastus jätetään huomiotta, ainoa vaakasuora voima laatikkoon on lavan kitka, joten sen täytyy osoittaa eteenpäin, liikkeen suuntaan: lava pyrkii liukumaan eteenpäin laatikon alta, ja lepokitka estää sen. Samoin kävellessä jalka työntää maata taaksepäin, ja maan lepokitka työntää jalkaa eteenpäin. Peilijäällä, jossa kitkaa on hyvin vähän, liikkeelle lähteminen on siksi vaikeaa.
 

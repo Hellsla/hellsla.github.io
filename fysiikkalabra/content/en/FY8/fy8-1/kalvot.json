@@ -8,7 +8,7 @@
 
     {"type": "muistiinpano", "id": "ilmio", "title": "The photoelectric effect", "cols": "c46", "left": [{"p": "**The photoelectric effect:** radiation releases electrons from the surface of a metal.", "f": false}, {"p": "The **work function** $W$ is the smallest energy needed to release an electron from a metal."}, {"p": "Sodium: $W \\approx 2.4\\,\\text{eV}$"}, {"p": "Zinc: $W \\approx 4.3\\,\\text{eV}$"}], "right": [{"fig": "kalvo/ilmio", "f": false}]},
 
-    {"type": "kokeile", "id": "simulaatio", "title": "Can bright red light release electrons?", "poster": "kalvo/ilmio", "notes": "Sodium, 650 nm: raise the intensity from 20 % to 100 %. Then 405 nm: what does the intensity change? Finally change only the wavelength."},
+    {"type": "kokeile", "id": "simulaatio", "start": {"Wavelength λ": 650, "Intensity": 20}, "title": "Can bright red light release electrons?", "poster": "kalvo/ilmio", "notes": "Sodium, 650 nm: raise the intensity from 20 % to 100 %. Then 405 nm: what does the intensity change? Finally change only the wavelength."},
 
     {"type": "pohdi", "id": "viive", "title": "Dim light: how long would an electron collect energy?", "notes": "I is the intensity and A the area of one atom.", "left": [{"p": "Wave model: an electron collects energy only from an area of about one atom.", "f": false}, {"p": "Intensity $1.0 \\cdot 10^{-3}\\,\\text{W/m}^2$, zinc $W = 4.3\\,\\text{eV}$.", "f": false}, {"math": "P = IA = {n:P22:2} \\cdot 10^{-22}\\,\\text{W}"}, {"math": "t = \\frac{W}{P} \\approx {n:t-ks:2} \\cdot 10^{3}\\,\\text{s} \\approx {n:t-h:2}\\,\\text{h}"}, {"p": "Even with dim UV-C radiation electrons are released **immediately**. The wave model fails."}], "right": [{"fig": "kalvo/delay", "f": false}]},
 

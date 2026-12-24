@@ -178,7 +178,7 @@
   },
   {
    "type": "kokeile",
-   "id": "mittaa",
+   "id": "mittaa", "start": {"Batteries": 1},
    "title": "Measure the charge at points A and B",
    "poster": "fy6-1/kaavio",
    "notes": "One lamp, switch closed. Press Measure with one, two and three batteries. The model's values: $Q_A = Q_B = {n:sim-Q-1-1:3}\\,\\text{C}$, ${n:sim-Q-2-1:3}\\,\\text{C}$ and ${n:sim-Q-3-1:3}\\,\\text{C}$. Finally, open the switch."

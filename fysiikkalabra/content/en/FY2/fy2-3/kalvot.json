@@ -148,7 +148,7 @@
   },
   {
    "type": "kokeile",
-   "id": "mittarit",
+   "id": "mittarit", "start": {"Usage time tB": 900},
    "title": "Two appliances, two meters",
    "poster": "fy2-3/graph",
    "notes": "Compare: a lamp, 10 W for 900 min, and a hair dryer, 1800 W for 5 min. Before showing, ask which transforms more energy."

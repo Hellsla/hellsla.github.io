@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 10585f6d8af25412
+CONTENT-HASH: 888c466401bf04cb
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] "Hyväksytään myös" — tick names end mid-phrase with "….", including the new cobalt-60 bullet (accepted pattern) — no change needed.
+- [Minor] fy8-s3-gm description (figures.py) — says "Mittanauha näyttää etäisyyden r …", but no tape measure is drawn, only dimension lines — "Mittaviivat näyttävät …".
+- [Minor] fy8-s3-gm at 360 px — the labels r, d, r + d and "ei mittakaavassa" are small (about 10–11 px) but legible — a larger label size if the figure is next revised.
 
 ## Checked
-- Delta since the last visual report: own captures of preview/FY8-sovella.html (`?ratkaisut=1`, details open) at 360 and 1280 px: the new "Hyväksytään myös" bullet, the intro's new sentence, the reworded source-distance c part and the "7,2 (myös 7,16)" rubric row.
-- Unchanged figures and text rest on the previous reviews.
-- No katex-error, no horizontal overflow, no page errors.
+- packet-visual.md read in full.
+- Own captures of preview/FY8-sovella.html (?ratkaisut=1, details open): fy8-s3-gm with task fy8-s3 b at 360 and 1280 px; fy8-s1-levels, fy8-s3-inv and fy8-s3-lin at 360 px. The rest of the page was not re-inspected visually (unchanged since the last PASS).
+- Figure: in place under its task, geometry and labels agree with the task text, nothing clipped; no katex-error, horizontal overflow or page errors at either width.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

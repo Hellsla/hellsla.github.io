@@ -392,7 +392,7 @@ def syklotroni():
     for x in (cx - 160, cx - 80, cx + 80, cx + 160):
         for y in (cy - 80, cy + 40, cy + 120):
             if math.hypot(x - cx, y - cy) < Rd - 12:
-                f.circle(x, y, 8, WHITE, MUTED, 2); f.circle(x, y, 3, MUTED)
+                f.circle(x, y, 8, WHITE, FIELD, 2); f.circle(x, y, 3, FIELD)
     f.arrow(xl + 2, cy - 160, xr - 2, cy - 160, BEAM, 3.5, 13)
     f.arrow(xl + 2, cy + 160, xr - 2, cy + 160, BEAM, 3.5, 13)
     # rata: vuorotellen rako ja puoliympyrä
@@ -402,12 +402,12 @@ def syklotroni():
         a, b = (xl, xr) if k % 2 == 0 else (xr, xl)
         pts_path += f" L{n(b)},{n(ys[k])} A{r:.1f},{r:.1f} 0 0 1 {n(b)},{n(ys[k + 1])}"
     pts_path += f" L{n(xr)},{n(ys[6])}"
-    f.path(pts_path, "none", HOT, 3.5)
-    head(f, xr - 8, ys[6], 0, HOT, 11)
+    f.path(pts_path, "none", VEL, 3.5)
+    head(f, xr - 8, ys[6], 0, VEL, 11)
     for k in (0, 2, 4):
-        head(f, xr + rs[k], (ys[k] + ys[k + 1]) / 2, 270, HOT, 12)
+        head(f, xr + rs[k], (ys[k] + ys[k + 1]) / 2, 270, VEL, 12)
     for k in (1, 3, 5):
-        head(f, xl - rs[k], (ys[k] + ys[k + 1]) / 2, 90, HOT, 12)
+        head(f, xl - rs[k], (ys[k] + ys[k + 1]) / 2, 90, VEL, 12)
     f.circle(xl, ys[0], 10, HOT, INK, 2)
     f.line(xl - 5, ys[0], xl + 5, ys[0], WHITE, 3); f.line(xl, ys[0] - 5, xl, ys[0] + 5, WHITE, 3)
     # vaihtojännite
@@ -420,9 +420,9 @@ def syklotroni():
     f.tex(cx, 30, r"\overline{E}\ \text{raossa vaihtaa suuntaa}", "middle", BEAM)
     f.line(cx, 46, cx, cy - 168, BEAM, 1.5)
     f.tex(104, 72, r"\text{D-elektrodi}", "middle")
-    f.circle(470, 72, 9, WHITE, MUTED, 2); f.circle(470, 72, 3.5, MUTED)
-    f.tex(486, 72, r"\overline{B}\ \text{ulos}", "start", MUTED)
-    f.tex(xl - 6, ys[0] + 30, r"q > 0", "end", HOT)
+    f.circle(470, 72, 9, WHITE, FIELD, 2); f.circle(470, 72, 3.5, FIELD)
+    f.tex(486, 72, r"\overline{B}\ \text{ulos}", "start", FIELD)
+    f.tex(xl + 30, ys[0] + 44, r"q > 0", "middle", HOT)
     return f.svg()
 
 

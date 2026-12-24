@@ -68,7 +68,7 @@
      "right": [{"fig": "kalvo/graph-slope", "f": false}],
      "notes": "To calculate the slope, choose two points on the line that are far apart."},
 
-    {"type": "kokeile", "id": "edestakaisin", "box": "Try it", "title": "Case 4: what are the displacement and distance of cart E?", "poster": "kalvo/cart-e",
+    {"type": "kokeile", "id": "edestakaisin", "start": {"Case": 4}, "box": "Try it", "title": "Case 4: what are the displacement and distance of cart E?", "poster": "kalvo/cart-e",
      "notes": "Choose case 4. Ask for a prediction before starting: what kind of graph appears when the cart stops and returns?"},
 
     {"type": "pohdi", "id": "koira", "box": "Think about it", "title": "What did the dog do? Read it from the graph.", "cols": "c46",

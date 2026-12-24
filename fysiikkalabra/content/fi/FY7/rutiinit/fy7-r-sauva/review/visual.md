@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1e666198c56ddc6b
+CONTENT-HASH: 64aaa4e29e626d31
 
 ## Blocking
-None. The earlier finding is fixed: the unit formula of jannite step 7 is LaTeX in fi, en and fi-easy.
 
 ## Polish
-None.
 
 ## Checked
-- Delta against origin/main: the template's three texts.
-- jannite tilanne, step 5 and step 7 in fi, en, fi-easy filled with long sample values and typeset with KaTeX at 360 px: no errors or overflow, the substitution stays on one line.
-- The built card was not captured (draft while its reviews are stale); the picture is unchanged.
+- Re-stamp: nopeus-cm feedback (fi, en, fi-easy) now names the rail distance; wording fine (diff only).
+- Delta: rewritten nopeus tilanne in fi, en, fi-easy, filled with sample values and typeset with KaTeX at 360 px: no errors or overflow, wording natural, units in LaTeX.
+- kuva_alt and solution steps unchanged and consistent with the rail-separation wording.
+- Built card not captured (draft while reviews are stale).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

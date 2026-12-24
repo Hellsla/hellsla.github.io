@@ -20,7 +20,7 @@
   },
   "nopeus": {
    "tilanne": {
-    "kisko": "Kiskoilla liukuvan ${{l}}\\,\\text{cm}$ pitkän sauvan päiden välillä mitataan jännite ${{e}}\\,\\text{V}$. Magneettivuon tiheys on ${{B}}\\,\\text{T}$ ja kenttä on kohtisuorassa sauvaa ja sen liikettä vastaan."
+    "kisko": "Sauva on kohtisuorassa kiskoja vastaan ja liukuu niitä pitkin. Kiskot ovat ${{l}}\\,\\text{cm}$:n päässä toisistaan, ja niiden välillä mitataan jännite ${{e}}\\,\\text{V}$. Magneettivuon tiheys on ${{B}}\\,\\text{T}$ ja kenttä on kohtisuorassa sauvaa ja sen liikettä vastaan."
    },
    "kysymys": "Millä nopeudella sauva liikkuu?",
    "ratkaisu": [
@@ -37,6 +37,6 @@
  },
  "virheet": {
   "jannite-cm": "Muunna sauvan pituus metreiksi ennen sijoitusta.",
-  "nopeus-cm": "Muunna sauvan pituus metreiksi ennen sijoitusta."
+  "nopeus-cm": "Muunna kiskojen väli metreiksi ennen sijoitusta."
  }
 }

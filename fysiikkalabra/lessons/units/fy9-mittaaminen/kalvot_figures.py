@@ -143,7 +143,7 @@ def tap():
     f.path("M160,200 V420 Q160,440 180,440 H300 Q320,440 320,420 V200", "none", INK, 5)
     f.rect(163, 320, 154, 117, WATER_LIGHT)
     f.line(163, 320, 317, 320, WATER, 5)
-    _t(f, 345, 320, r"1{,}50\,\text{l}", WATER, "start", w=200, size=40)
+    _t(f, 345, 320, r"1{,}50\,\text{L}", WATER, "start", w=200, size=40)
     f.circle(460, 160, 80, WHITE, INK, 5); f.rect(446, 58, 28, 22, ALUMINIUM, INK, 3, 4)
     f.line(460, 160, 500, 125, HEAT, 7, cap="round"); f.circle(460, 160, 10, INK)
     _t(f, 460, 275, r"t = \,?", INK, w=160, size=40)

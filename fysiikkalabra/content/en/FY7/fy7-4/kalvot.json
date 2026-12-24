@@ -79,7 +79,7 @@
      "right": [{"fig": "kalvo/ex1s", "f": false}],
      "notes": "Reasonableness: on the slanted wire the force must be smaller than on the perpendicular one."},
 
-    {"type": "kokeile", "id": "kulma", "title": "$I = 6.0\\,\\text{A}$: angle $90^\\circ \\to 30^\\circ \\to 0^\\circ$. How does the reading change?", "poster": "fy7-4/angle",
+    {"type": "kokeile", "id": "kulma", "start": {"Current I": 6}, "title": "$I = 6.0\\,\\text{A}$: angle $90^\\circ \\to 30^\\circ \\to 0^\\circ$. How does the reading change?", "poster": "fy7-4/angle",
      "notes": "Set Current to $6.0\\,\\text{A}$. Ask for a prediction, then adjust Angle $90^\\circ$ → $30^\\circ$ → $0^\\circ$. Finally change Magnet or Wire in the field."},
 
     {"type": "muistiinpano", "id": "johtimet", "pen": true, "title": "Two parallel current-carrying wires", "cols": "c64",

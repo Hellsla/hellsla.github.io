@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 836cd6806b64b982
+CONTENT-HASH: 437cb0d05e63277c
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- content/fi/FY7/fy7-16/exercises/solutions.md:173 — "pienentää tehon kymmenesosan kymmenesosaan" voi jäsentyä väärin (myös rivi 177) — "Siksi 20 dB pienentää tehon ensin kymmenesosaan ja siitä vielä kymmenesosaan eli sadasosaan."
+None.
 
 ## Checked
-- Delta only; diff judged in context, previous findings still hold.
-- Hash unchanged at start and end.
-- New feedback wording (taajuus, koko vuoden ero) names the error without the answer.
-- Charger solution: line counting reads clearly; simulation comparison states its conditions.
-- Language checked: fi.
+Charger-points figure: larger labels, captured at 390 px in this language; no overlaps or clipping, leader lines point at the coils, the figure still gives no answer. Judged only the changes against origin/claude/yhteisjuna-9 (coordinator's brief), with their context; unchanged material was not re-reviewed.
+Second delta: the receiver-coil label move (figures.py, comparison sheet) is legible and clear of the leader line.
+Third delta: panel titles moved up and the receiver-coil label down (figures.py diff; rendered in Finnish at 330 px): no overlap, leader line clear, nothing new disclosed.

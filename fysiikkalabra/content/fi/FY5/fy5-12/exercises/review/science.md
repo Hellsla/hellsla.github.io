@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 3b43b96a5b61d54f
+CONTENT-HASH: 1fdc5783415d5536
 
 ## Blocking
 
 ## Polish
-- content/fi/FY5/fy5-12/exercises/solutions.md:188 — the shown subtraction 4,212 m − 4,013 m equals 0,199 m, not 0,1994 m; likewise 5,322 m − 4,722 m = 0,600 m beside 0,5994 m — show 4,2122 m − 4,0128 m = 0,1994 m and 5,3217 m, 4,7223 m.
 
 ## Checked
-- Delta: the two-loudspeaker task's wording (the position y) and the decimals of its solution.
-- Recomputed: s₁ − s₂ = 0,19939 m and 0,59937 m; λ = 0,3988 m and 0,3996 m; f = 852,6 Hz and 850,9 Hz. The answer 850 Hz is unchanged and right.
-- The ratio 0,5994/0,1994 = 3,0 supports n = 0 and n = 1.
-- The new wording "Kohdan paikka y mitataan" defines y as before; the loudspeakers at ±0,50 m agree with d = 1,00 m.
+- Full review: the whole packet was read, not only the changed figure.
+- All 19 numeric answers recomputed from the task data in one script with own formulas; every one is within its tolerance.
+- New figure matkaero-ratkaisu (L3-01), rendered from figures.py: for d = 3,0 m, λ = 1,0 m and a path 4,0 m away, Δs = 0,5, 1,5 and 2,5 m at x = ±0,72, ±2,43 and ±6,16 m; the red points are there, six in all.
+- The curve stays below the dotted line d = 3,0 m (2,8 m at x = 10 m), which is why 3,5 m is impossible.
+- The intro's claim is right: the number of quiet points does not depend on the distance of a path parallel to the loudspeaker line, only their places do.
+- L3-05: path differences 0,1994 m and 0,5994 m, ratio 3,0, so n = 0 and n = 1; f = 853 Hz and 851 Hz, key 850 Hz.
+- L2-09 and L3-06: the grid distances give 6,5 m − 6,0 m = 0,50 m and f = 340 Hz.
+- Conditions Δs = nλ and Δs = (n + ½)λ are used for sources in phase.
+- Choice items: one right option each, the feedback's physics is right.
 - Hash the same at the start and the end.

@@ -79,7 +79,7 @@
      "right": [{"fig": "kalvo/ex1s", "f": false}],
      "notes": "Järkevyys: vinossa johtimessa voiman on oltava pienempi kuin kohtisuorassa."},
 
-    {"type": "kokeile", "id": "kulma", "title": "$I = 6{,}0\\,\\text{A}$: kulma $90^\\circ \\to 30^\\circ \\to 0^\\circ$. Miten lukema muuttuu?", "poster": "fy7-4/angle",
+    {"type": "kokeile", "id": "kulma", "start": {"Virta I": 6}, "title": "$I = 6{,}0\\,\\text{A}$: kulma $90^\\circ \\to 30^\\circ \\to 0^\\circ$. Miten lukema muuttuu?", "poster": "fy7-4/angle",
      "notes": "Aseta Virta $6{,}0\\,\\text{A}$. Kysy ennuste, ja säädä sitten Kulma $90^\\circ$ → $30^\\circ$ → $0^\\circ$. Lopuksi vaihda Magneetti tai Johdinta kentässä."},
 
     {"type": "muistiinpano", "id": "johtimet", "pen": true, "title": "Kaksi rinnakkaista virtajohdinta", "cols": "c64",

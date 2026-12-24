@@ -8,7 +8,7 @@
 
     {"type": "muistiinpano", "id": "ilmio", "title": "Valosähköinen ilmiö", "cols": "c46", "left": [{"p": "**Valosähköinen ilmiö:** säteily irrottaa elektroneja metallin pinnasta.", "f": false}, {"p": "**Irrotustyö** $W$ on pienin energia, jolla elektroni saadaan irti metallista."}, {"p": "Natrium: $W \\approx 2{,}4\\,\\text{eV}$"}, {"p": "Sinkki: $W \\approx 4{,}3\\,\\text{eV}$"}], "right": [{"fig": "kalvo/ilmio", "f": false}]},
 
-    {"type": "kokeile", "id": "simulaatio", "title": "Voiko kirkas punainen valo irrottaa elektroneja?", "poster": "kalvo/ilmio", "notes": "Natrium, 650 nm: nosta intensiteettiä 20 % → 100 %. Sitten 405 nm: mitä intensiteetti muuttaa? Lopuksi muuta vain aallonpituutta."},
+    {"type": "kokeile", "id": "simulaatio", "start": {"Aallonpituus λ": 650, "Intensiteetti": 20}, "title": "Voiko kirkas punainen valo irrottaa elektroneja?", "poster": "kalvo/ilmio", "notes": "Natrium, 650 nm: nosta intensiteettiä 20 % → 100 %. Sitten 405 nm: mitä intensiteetti muuttaa? Lopuksi muuta vain aallonpituutta."},
 
     {"type": "pohdi", "id": "viive", "title": "Himmeä valo: kauanko elektroni keräisi energiaa?", "notes": "I on intensiteetti ja A yhden atomin ala.", "left": [{"p": "Aaltomalli: elektroni kerää energiaa vain noin yhden atomin alalta.", "f": false}, {"p": "Intensiteetti $1{,}0 \\cdot 10^{-3}\\,\\text{W/m}^2$, sinkki $W = 4{,}3\\,\\text{eV}$.", "f": false}, {"math": "P = IA = {n:P22:2} \\cdot 10^{-22}\\,\\text{W}"}, {"math": "t = \\frac{W}{P} \\approx {n:t-ks:2} \\cdot 10^{3}\\,\\text{s} \\approx {n:t-h:2}\\,\\text{h}"}, {"p": "Himmeälläkin UV-C-säteilyllä elektroneja irtoaa **heti**. Aaltomalli ei kelpaa."}], "right": [{"fig": "kalvo/delay", "f": false}]},
 

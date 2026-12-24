@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a4b9376bd063c90c
+CONTENT-HASH: 951ad66b04fd607b
 
 ## Blocking
 - none
@@ -8,9 +8,7 @@ CONTENT-HASH: a4b9376bd063c90c
 - none
 
 ## Checked
-- Delta (simulation readout veil, removed M column, wording). Captures regenerated for the hash.
-- exp-exp-1-390-1: readout veiled in experiment 1, controls and layout intact.
-- Changed feedback and prompt ("handle", "tangentially") read in the diff: clearer English.
+- Delta: door figure (ovi), own element captures at 360 px (2x) and 1280 px, English page: the three arrows come from outside and touch the handle, the door and the door end; English labels clear, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · English 5 · accessibility 4

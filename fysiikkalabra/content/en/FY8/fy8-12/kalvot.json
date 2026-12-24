@@ -142,7 +142,7 @@
   },
   {
    "type": "kokeile",
-   "id": "sim",
+   "id": "sim", "start": {"Barrier": "alumiini", "Plates n": 5},
    "title": "Which barrier stops which radiation?",
    "poster": "fy8-12/lapaisy",
    "notes": "Set Barrier: aluminium, Plates 5. Change only the source and press Measure. Then Barrier: paper, Plates 1. Background: choose no source. The text of the drop-down menu may be cut off (a known feature of the template). The readings are values of the model, not measurements. The $9$ pulses of the alpha source behind aluminium are random variation of the background (background on average $4$)."
