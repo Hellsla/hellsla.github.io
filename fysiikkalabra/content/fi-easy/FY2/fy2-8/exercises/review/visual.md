@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a61720123b4665c3
+CONTENT-HASH: b9060fb1aa971864
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json 8-27 c (and solutions.md) — "tuotantoosuuksien" lacks its hyphen (older text) — "tuotanto-osuuksien".
+- [Minor] exercises.json 8-27 c and solutions.md — "tuotantoosuuksien" lacks its hyphen (older text) — "tuotanto-osuuksien".
 
 ## Checked
-- Delta. Own 390 px captures of the fi-easy preview built now: cards 8-1, 8-6, 8-11, 8-15, 8-25, 8-27; mistake feedback visible, KaTeX set, no clipping.
-- Script: every numeric exercise mistake value of the set typed in at 390 px; each showed its own feedback.
-- Other changed strings judged from the diff. Packet contact sheets not opened; unchanged page not re-reviewed.
+- Delta: the previous finding on m = eE (L2-03) is fixed; the unit or formula is now LaTeX.
+- Own 390 px capture of the triggered mistake hint from a fresh preview build: KaTeX set, no error, no horizontal overflow.
+- Packet contact sheets not opened.
+- Edited after the packet (4d3dec5363b79c16): the diff only removes two mistake hints (values 16, -189.35); no new text. Hash above is the current one.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

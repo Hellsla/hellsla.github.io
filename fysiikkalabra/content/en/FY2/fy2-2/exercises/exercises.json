@@ -263,7 +263,7 @@
         ]
       },
       "mistakes": [
-        {"value": 4.04545, "feedback": "You added the energies per 100 g. Take into account how many grams of each are eaten."}
+        {"value": 4.04545, "feedback": "You added the energies per $100\\,\\text{g}$. Take into account how many grams of each are eaten."}
       ]
     },
     {

@@ -169,7 +169,7 @@
       "unit": "kWh",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 5880, "feedback": "Kerroit. Ratkaise energia kaavasta m = eE."}
+        {"value": 5880, "feedback": "Kerroit. Ratkaise energia kaavasta $m = eE$."}
       ]
     },
     {
@@ -269,7 +269,6 @@
         ]
       },
       "mistakes": [
-        {"value": 16, "feedback": "Tämä on muutos tonneina. Kysytään prosentteja."},
         {"value": 35.5556, "feedback": "Vertaa alkuarvoon, ei loppuarvoon."}
       ]
     },
@@ -735,8 +734,7 @@
         ]
       },
       "mistakes": [
-        {"value": -329.476, "feedback": "Vertaa alkuarvoon, ei loppuarvoon."},
-        {"value": -189.35, "feedback": "Tämä on muutos grammoina. Kysytään prosentteja."}
+        {"value": -329.476, "feedback": "Vertaa alkuarvoon, ei loppuarvoon."}
       ]
     }
   ]

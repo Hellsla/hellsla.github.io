@@ -1,13 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 5079c5168c345c4d
+CONTENT-HASH: 4d3dec5363b79c16
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- exercises.json fy2-8-L1-01 mistake 125 — "Jaoit väärin" does not say what to do. "Jaoit energian päästökertoimella. Tarkista yksiköt."
+- exercises.json fy2-8-L2-06 mistake 16 — the unit is millions of tonnes. "Tämä on muutos miljoonina tonneina. Kysytään prosentteja."
+- exercises.json fy2-8-L2-10 mistake 0.1763 — "Käytit väärän maan päästökerrointa. Kysytään Puolaa."
+- exercises.json fy2-8-L3-06 mistake -189.35 — "grammoina" omits the per-kWh. "Tämä on muutos yksikössä g/kWh. Kysytään prosentteja."
+- exercises.json fy2-8-L2-09 mistake 9.8 — "Vähennä se nykyisestä kivihiilen päästöstä."
 
 ## Checked
-- Delta review: fy2-8-L2-02 (rooftop PV 41 g/kWh): 779 g/kWh * 3600 kWh = 2 804 400 g = 2.8 t; 147 600 g and 5 % recomputed; task asks tonnes, one unambiguous number.
-- fy2-8-L3-04: box takes the increase 44 ppm; the last sentence of the task says so, and solution b) states 44 ppm and then 458 ppm; 414 + 44 = 458, whole-data 446. The box instruction is clear ("Kirjoita vastauskenttään, kuinka paljon pitoisuus kasvaa").
-- Short sentences; same data, answers and steps as fi.
+- Delta review of the added mistake hints only.
+- Every value reproduced from the named error: 125, 1.5, 0.0837, 1.968 kg (coal bar), 94 MJ, 5880, 19.17, 34, 16, 35.6, 16.4, 9.8, 0.1763 (Sweden), 0.02, 0.166, 47.3 %, -329, -189.
+- Each feedback names its error; none states the correct value.
+- No mistake value coincides with the accepted answer.

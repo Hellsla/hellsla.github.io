@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ac4dcba80a7d903a
+CONTENT-HASH: 56221518135590a8
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json fy2-8-L3-04 b): "Give the prediction in the unit ppm." -> "State the prediction in ppm.", since the box takes the increase.
-- exercises.json fy2-8-L1-08: mostly recall of the lesson's 820 : 12 (carried).
-- exercises.json line 113: a bare question with no situation (carried).
+- exercises.json fy2-8-L2-09 mistake 9.8 — "Compare it with the current one" is vague. "Subtract it from the current (coal) emission."
 
 ## Checked
-- Delta review: fy2-8-L2-02 (rooftop PV 41 g/kWh): 779 g/kWh * 3600 kWh = 2 804 400 g = 2.8 t; 147 600 g and 5 % recomputed; task asks tonnes, one unambiguous number.
-- fy2-8-L3-04: box takes the increase 44 ppm; the last sentence of the task says so, and solution b) states 44 ppm and then 458 ppm; 414 + 44 = 458, whole-data 446.
-- English wordings ("car's combustion emission", "To show that the decrease was steady ...") are clear and match the Finnish.
+- Delta review of the added mistake hints only.
+- Every value reproduced from the named error: 125, 1.5, 0.0837, 1.968 kg (coal bar), 94 MJ, 5880, 19.17, 34, 16, 35.6, 16.4, 9.8, 0.1763 (Sweden), 0.02, 0.166, 47.3 %, -329, -189.
+- Each feedback names its error; none states the correct value.
+- No mistake value coincides with the accepted answer.

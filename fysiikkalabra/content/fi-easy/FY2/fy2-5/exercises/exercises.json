@@ -93,7 +93,7 @@
       "unit": "kg",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 4335, "feedback": "Kerroit. Ratkaise massa kaavasta E = Hm."}
+        {"value": 4335, "feedback": "Kerroit. Ratkaise massa kaavasta $E = Hm$."}
       ]
     },
     {

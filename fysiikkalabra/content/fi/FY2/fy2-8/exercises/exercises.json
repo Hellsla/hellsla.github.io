@@ -169,7 +169,7 @@
       "unit": "kWh",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 5880, "feedback": "Kerroit päästön päästökertoimella. Ratkaise energia yhtälöstä m = eE ja tarkista yksiköt."}
+        {"value": 5880, "feedback": "Kerroit päästön päästökertoimella. Ratkaise energia yhtälöstä $m = eE$ ja tarkista yksiköt."}
       ]
     },
     {
@@ -269,7 +269,6 @@
         ]
       },
       "mistakes": [
-        {"value": 16, "feedback": "Tämä on päästöjen muutos miljoonina tonneina. Kysyttiin prosentteina."},
         {"value": 35.5556, "feedback": "Vertasit muutosta loppuarvoon. Mistä arvosta pieneneminen lasketaan?"}
       ]
     },
@@ -735,8 +734,7 @@
         ]
       },
       "mistakes": [
-        {"value": -329.476, "feedback": "Vertasit muutosta loppuarvoon. Suhteellinen muutos lasketaan alkuarvosta."},
-        {"value": -189.35, "feedback": "Tämä on muutos yksikössä g/kWh. Kysyttiin suhteellista muutosta."}
+        {"value": -329.476, "feedback": "Vertasit muutosta loppuarvoon. Suhteellinen muutos lasketaan alkuarvosta."}
       ]
     }
   ]

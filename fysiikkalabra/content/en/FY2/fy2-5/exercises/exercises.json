@@ -93,7 +93,7 @@
       "unit": "kg",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 4335, "feedback": "You multiplied energy by the heating value. Solve E = Hm for the mass."}
+        {"value": 4335, "feedback": "You multiplied energy by the heating value. Solve $E = Hm$ for the mass."}
       ]
     },
     {

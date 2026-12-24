@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 8d80ddc4c21023d1
+CONTENT-HASH: a8c41d132444ce9a
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json fy2-8-L1-01, -L1-03, -L2-03, -L3-06 hints — "m = eE", "g/kWh", "kWh" are written as plain text (no `$`); unambiguous, no numbers, so it may wait — set them in LaTeX at the next text edit.
+- [Minor] exercises.json fy2-8-L1-01, L1-03, L3-06 hints — units "g/kWh", "kWh" in plain text — write `$\text{g/kWh}$`, `$\text{kWh}$` at the next text edit.
 
 ## Checked
-- Delta diff of exercises.json: added mistake hints, hidden until that wrong value is typed, so not in the standard captures.
-- Own 390 px captures of 8-11 and 8-25 (changed task texts wrap, table fits).
-- open-exercises-L2-1280-2, -6; contact-5.
+- Delta: the previous finding on m = eE (L2-03) is fixed; the unit or formula is now LaTeX.
+- Own 390 px capture of the triggered mistake hint from a fresh preview build: KaTeX set, no error, no horizontal overflow.
+- Packet contact sheets not opened.
+- Edited after the packet (a9c9bf0023a687aa): the diff only removes two mistake hints (values 16, -189.35); no new text. Hash above is the current one.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

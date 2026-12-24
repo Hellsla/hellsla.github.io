@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4939da8c35b75de3
+CONTENT-HASH: 9d357add9b186268
 
 ## Blocking
 - none
@@ -8,9 +8,9 @@ CONTENT-HASH: 4939da8c35b75de3
 - none
 
 ## Checked
-- Delta. Own 390 px captures of the fi-easy preview built now: cards 5-1, 5-10; mistake feedback visible, KaTeX set, no clipping.
-- Script: every numeric exercise mistake value of the set typed in at 390 px; each showed its own feedback.
-- Other changed strings judged from the diff. Packet contact sheets not opened; unchanged page not re-reviewed.
+- Delta: the previous finding on E = Hm (L1-07) is fixed; the unit or formula is now LaTeX.
+- Own 390 px capture of the triggered mistake hint from a fresh preview build: KaTeX set, no error, no horizontal overflow.
+- Packet contact sheets not opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
