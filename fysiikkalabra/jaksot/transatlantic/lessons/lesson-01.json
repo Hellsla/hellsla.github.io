@@ -173,7 +173,7 @@
       ],
       "rows": [
         {
-          "label": "Years on the timeline",
+          "label": "Years",
           "cells": [
             "1969 to 1972",
             "1990 to today",
@@ -213,7 +213,7 @@
           ]
         }
       ],
-      "note": "Values from NASA mission pages (see Sources). Apollo 13 was one of the seven Apollo missions and did not land; Lesson 10 is about it. The timeline stops in 2022: in April 2026 Artemis II carried four people around the Moon, without landing."
+      "note": "Values from NASA mission pages (see Sources). Apollo 13 was one of the seven Apollo missions and did not land; Lesson 10 is about it. In April 2026 Artemis II carried four people around the Moon, without landing."
     },
     {
       "type": "teksti",

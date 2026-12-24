@@ -153,7 +153,7 @@ new p5((p) => {
       const pan = el('div', 'stl-panel'); pan.id = 'stl-p' + i; pan.hidden = true;
       const fig = el('figure', 'stl-fig');
       const img = document.createElement('img'); img.src = base + 'img/' + e.img; img.width = e.w; img.height = e.h; img.alt = e.alt; img.decoding = 'async'; img.loading = 'lazy';
-      const cap = el('figcaption'); cap.append(document.createTextNode(e.c + 'Facts and date (' + e.d + '): ' + e.src.who + ', “' + e.src.title + '”, checked ' + DATA.CHECKED + '. '));
+      const cap = el('figcaption'); cap.append(document.createTextNode(e.c.trim() + ' Facts and date (' + e.d + '): ' + e.src.who + ', “' + e.src.title + '”, checked ' + DATA.CHECKED + '. '));
       const a = el('a', null, 'Open the page'); a.href = e.src.url; a.target = '_blank'; a.rel = 'noopener';
       const hid = el('span', 'visually-hidden', ' (opens in a new tab)'); cap.append(a, hid);
       fig.append(img, cap);
