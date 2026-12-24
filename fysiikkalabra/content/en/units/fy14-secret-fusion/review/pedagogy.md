@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ae90226e2c713d59
+CONTENT-HASH: 7de2d2bc469be2d1
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta review (git diff origin/main HEAD of this unit and the shared fy14 assets it uses); judged from the source and diff, no page captures.
-- Feedback of the secrecy choice (US and USSR, not all three, working on the H-bomb) against the reading and the other model texts. The audit's ZETA neutron-table finding is not part of this diff and was not judged.
+Delta review of commit 7cf42db1bc, not a full review. Judged the ZETA table markup and the find-error feedback ("even fusion in a hot plasma"), which now fits the story: the neutrons were not from a hot plasma, and even hot-plasma fusion would not have given net power. Table question seen at 360 px: the headers no longer hyphenate, so the earlier polish item is closed.

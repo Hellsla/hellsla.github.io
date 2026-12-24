@@ -35,7 +35,7 @@ The plasma column is unstable: it wriggles into kinks and pinches off into sausa
 
 **Inertial confinement fusion** uses no magnetic field at all. A tiny capsule of frozen deuterium and tritium is squeezed so fast that it fuses before it can fly apart: only its own **inertia** holds it together, for less than a billionth of a second.
 
-<svg data-fig="icf" viewBox="0 0 600 300" role="img" aria-label="Four panels in a row. One: laser beams, green, enter a small gold cylinder, the hohlraum, through its two ends; a tiny fuel capsule sits in its centre. Two: the hot inner wall of the cylinder gives off X-rays, drawn as straight orange lines between the wall and the capsule. Three: the outer layer of the capsule boils away outward and pushes the rest inward: red arrows point to the centre. Four: the compressed fuel in the centre ignites, a bright spot, before it can fly apart." style="max-width:100%;font-size:24px">
+<svg data-fig="icf" viewBox="0 0 600 300" role="img" aria-label="Four panels in a row. One: laser beams, green, enter a small gold cylinder, the hohlraum, through its two ends; a tiny fuel capsule sits in its centre. Two: the hot inner wall of the cylinder gives off X-rays, drawn as straight orange arrows from the wall to the capsule. Three: the outer layer of the capsule boils away outward and pushes the rest inward: red arrows point to the centre. Four: the compressed fuel in the centre ignites, a bright spot, before it can fly apart." style="max-width:100%;font-size:24px">
   <image href="pics/fy14/fy14-confinement-concepts-icf.webp" x="31.1" y="8.1" width="553" height="284.6" preserveAspectRatio="none"/>
   <foreignObject x="21" y="11.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{1. lasers}$</div></foreignObject>
   <foreignObject x="171" y="11.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{2. X-rays}$</div></foreignObject>
@@ -102,8 +102,8 @@ In 1991 the small START machine at Culham, England, showed that this shape can h
 Many private companies now work on fusion. Some examples, with what they **claim**:
 
 - **Commonwealth Fusion Systems** (USA) is building SPARC, a compact HTS tokamak, and plans its first plasma around 2027, hoping for a gain above one.
-- **Helion** (USA) compresses rings of plasma in short pulses. In 2023 it agreed to sell electricity to Microsoft from 2028.
-- **General Fusion** (Canada) wants to compress plasma inside a liquid-metal wall driven by pistons; in 2025 it cut a quarter of its staff because of a funding gap.
+- **Helion** (USA) compresses rings of plasma in short pulses. In 2023 it agreed to sell electricity to Microsoft from 2028; in 2026 it was reported that full power would not come before 2029 or 2030.
+- **General Fusion** (Canada) wants to compress plasma inside a liquid-metal wall driven by pistons; in 2025 it cut a quarter of its staff because of a funding gap; its shares are now traded on the Nasdaq stock exchange.
 
 These dates are the companies' own targets, and many earlier targets in fusion have slipped. As of November 2026, no fusion device, public or private, has produced net electricity.
 

@@ -17,12 +17,12 @@
 
 ## Assessment
 - Written answers are self-assessed with the criteria shown after the student writes. For a grade, use the same criteria: the debate paragraph gives an argument on each side, a concrete example with a date or a name, and a conclusion that follows; the transfer task asks for independent repetition, for what was measured and links the questions to Huemul or ZETA.
-- Physics: the student explains the two pinches by the direction of the current and why ZETA's neutron directions decided the case; the ZETA calculation is correct with units.
+- Physics: the student explains the two pinches by the direction of the current and why ZETA's neutron energies decided the case; the ZETA calculation is correct with units.
 - Language: key terms used correctly (claim, evidence, to classify, to declassify, instability, plasma) and linking words in the paragraph.
 
 ## Common difficulties
 - *Controlled* fusion and the hydrogen bomb are confused. Ask: "Is this fusion for a bomb, or slow fusion for electricity?" The secrecy is about the shared physics and neutrons, not about a reactor exploding.
-- Students think that neutrons prove fusion. The neutron-direction figure helps: random motion in a hot plasma gives neutrons in all directions, a few accelerated ions give a beam.
+- Students think that neutrons prove fusion. The neutron figure helps: random motion in a hot plasma gives neutrons of the same average energy in all directions, while a few ions pushed one way give faster neutrons that way. The number of neutrons also differs only a little (for deuterons of 20 keV about 52 % leave in the forward half and 48 % in the backward half), so it is wrong to say that they fly mostly one way. Rose measured energies, so the table gives energies.
 - Temperatures in kelvin and energies in electronvolts: the numeric task links them with $E = k_\text{B} T$; $1\ \text{eV}$ is about $11\ 600\ \text{K}$.
 - Many names in a short time: the order task and the summary give the backbone; students do not need to learn every name.
 

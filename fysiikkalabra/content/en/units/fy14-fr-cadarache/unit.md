@@ -125,7 +125,7 @@ Go up one level. In France the ground floor is the <span lang="fr">rez-de-chauss
   <foreignObject x="138" y="847" width="224" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{le laboratoire}$</div></foreignObject>
 </svg>
 
-<div class="fx" data-fx="say" id="fx-say-directions"><script type="application/json">{"phrases": [{"fr": "Excusez-moi, madame. Je cherche la bibliothèque.", "en": "Excuse me, madam. I am looking for the library.", "tip": "*eks-ky-ze-MWA*: *{fr}oi{/fr}* sounds like *wa*. *{fr}Bibliothèque{/fr}*: *bi-bli-jo-TÈK*."}, {"fr": "C'est à gauche, au bout du couloir.", "en": "It is on the left, at the end of the corridor.", "tip": "*sè-ta GOŠ, o bu dy ku-LWAR*: *{fr}au{/fr}* is an *o*."}, {"fr": "Le laboratoire est au premier étage.", "en": "The laboratory is on the first floor.", "tip": "*prö-mjè-re-TAŽ*: the *r* of *{fr}premier{/fr}* is linked to *{fr}étage{/fr}*."}]}</script></div>
+<div class="fx" data-fx="say" id="fx-say-directions"><script type="application/json">{"phrases": [{"fr": "Excusez-moi, madame. Je cherche la bibliothèque.", "en": "Excuse me, madam. I am looking for the library.", "tip": "*eks-ky-ze-MWA*: *{fr}oi{/fr}* sounds like *wa*. *{fr}Bibliothèque{/fr}*: *bi-bli-jo-TÈK*."}, {"fr": "C'est à gauche, la deuxième porte.", "en": "It is on the left, the second door.", "tip": "*sè-ta GOŠ, la dö-zjèm PORT*: the final *e* of *{fr}porte{/fr}* is silent."}, {"fr": "Le laboratoire est au premier étage.", "en": "The laboratory is on the first floor.", "tip": "*prö-mjè-re-TAŽ*: the *r* of *{fr}premier{/fr}* is linked to *{fr}étage{/fr}*."}]}</script></div>
 
 ## Summary
 
@@ -140,5 +140,5 @@ Go up one level. In France the ground floor is the <span lang="fr">rez-de-chauss
 | check you understood | <span lang="fr">Vous pouvez répéter plus lentement ?</span> <span lang="fr">À gauche, puis tout droit ?</span> |
 | thank | <span lang="fr">Merci beaucoup, c'est très gentil.</span> |
 
-Countries: <span lang="fr">de Finlande</span>, <span lang="fr">d'Inde</span>, <span lang="fr">d'Italie</span> (feminine countries, and every country that starts with a vowel), but
+Countries: <span lang="fr">de Finlande</span>, <span lang="fr">d'Inde</span>, <span lang="fr">d'Italie</span> (feminine countries, and every singular country that starts with a vowel), but
 <span lang="fr">du Japon</span>, <span lang="fr">du Canada</span> (masculine) and <span lang="fr">des <span class="nobr">États-Unis</span></span> (plural).

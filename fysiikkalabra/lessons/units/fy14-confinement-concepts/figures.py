@@ -121,7 +121,7 @@ def icf():
     """Inertial confinement with indirect drive in four steps."""
     f = Fig("fy14cc-icf", 300, "Four panels in a row. One: laser beams, green, enter a small gold cylinder, the hohlraum, through "
             "its two ends; a tiny fuel capsule sits in its centre. Two: the hot inner wall of the cylinder gives off X-rays, drawn as straight orange "
-            "lines between the wall and the capsule. Three: the outer layer of the capsule boils away outward and pushes the "
+            "arrows from the wall to the capsule. Three: the outer layer of the capsule boils away outward and pushes the "
             "rest inward: red arrows point to the centre. Four: the compressed fuel in the centre ignites, a bright spot, before "
             "it can fly apart.")
     xs = [75, 225, 375, 525]

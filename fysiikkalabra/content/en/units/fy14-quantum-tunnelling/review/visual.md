@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bbe5c2f8963f9e32
+CONTENT-HASH: e16394144eabd27d
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: bbe5c2f8963f9e32
 - none
 
 ## Checked
-- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
-- Explanation task's model answer, opened after typing an answer: the new "1.35 keV of kinetic energy between them" sentence renders cleanly and matches the wording of the theory paragraph.
+- Delta review of commits up to 3e5e98dda5, not a full review. Built English preview served locally, changed places captured at 360 and 1280 px; no KaTeX error, horizontal overflow or raw markup.
+- Explanation task: the sentence starter "two protons with … would …" and the opened model answer and criteria (360 px read).
 
 ## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4
