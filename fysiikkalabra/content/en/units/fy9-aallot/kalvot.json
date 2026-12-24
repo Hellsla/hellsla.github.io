@@ -35,7 +35,7 @@
      {"math": "f_n = n\\,\\frac{v}{4L}, \\quad n = 1, 3, 5, \\ldots", "main": true}],
    "right": [{"fig": "kalvo/seisova", "f": false}]},
 
-    {"type": "kokeile", "id": "simulaatio", "title": "Where are the nodes and antinodes?", "sim": "fy5-13", "poster": "kalvo/hero", "notes": "First set $f = 100\\,\\text{Hz}$ ($f_1$). Ask at which frequency the next standing wave appears ($200\\,\\text{Hz}$). Then switch to a tube."},
+    {"type": "kokeile", "id": "simulaatio", "start": {"Frequency f": 100}, "title": "Where are the nodes and antinodes?", "sim": "fy5-13", "poster": "kalvo/hero", "notes": "First set $f = 100\\,\\text{Hz}$ ($f_1$). Ask at which frequency the next standing wave appears ($200\\,\\text{Hz}$). Then switch to a tube."},
 
   {"type": "teoria", "id": "aani", "title": "Sound: loudness and Doppler", "cols": "c46",
    "left": [{"p": "Sound is a **longitudinal pressure wave**.", "f": false},

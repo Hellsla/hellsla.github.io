@@ -14,7 +14,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta. Kysy B:n valinneilta: mikä kappale työntäisi kiveä?"},
 
-    {"type": "kokeile", "id": "laatikko", "title": "Käsi päästää irti. Mitä laatikolle tapahtuu?", "poster": "kalvo/box",
+    {"type": "kokeile", "id": "laatikko", "start": {"Lähtönopeus v0": 3}, "title": "Käsi päästää irti. Mitä laatikolle tapahtuu?", "poster": "kalvo/box",
      "notes": "Kysy ennuste joka pinnalle. Lähtönopeudella $3{,}0\\,\\text{m/s}$ liukumatkat: matto ${n:sim-s-matto:2}\\,\\text{m}$, puulattia ${n:puu_s:2}\\,\\text{m}$, jää ${n:sim-s-jaa:2}\\,\\text{m}$. Kitkaton pinta: vauhti ei muutu."},
 
     {"type": "muistiinpano", "id": "voima", "title": "Voima on vuorovaikutus", "cols": "c46",

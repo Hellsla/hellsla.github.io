@@ -378,7 +378,7 @@
   },
   {
    "type": "kokeile",
-   "id": "koe2",
+   "id": "koe2", "start": {"Load resistor R": 1},
    "title": "Experiment 2: one, in series and in parallel",
    "poster": "fy6-8/connections",
    "notes": "New battery, switch closed, $R = 1.0\\,\\Omega$; change only the connection. The model's $U$: one battery ${n:koe2-yksi-U:4}$, two in series ${n:koe2-sarja-U:4}$, two in parallel ${n:koe2-rinnan-U:4}\\,\\text{V}$."

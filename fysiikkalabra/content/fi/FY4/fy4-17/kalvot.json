@@ -117,7 +117,7 @@
      "right": [{"fig": "kalvo/hang", "f": false}],
      "notes": "Ilman noste jätetään pois. Pyydä piirtämään voimakuvio ennen paljastusta."},
 
-    {"type": "kokeile", "id": "simu2", "title": "Vaihda neste: kelluuko teräs?", "poster": "fy4-17/ydin",
+    {"type": "kokeile", "id": "simu2", "start": {"Kappaleen aine": 7800}, "title": "Vaihda neste: kelluuko teräs?", "poster": "fy4-17/ydin",
      "notes": "Valitse teräs ja kokeile vettä ja elohopeaa. Sano tiheydet: teräs 7800, vesi 1000 ja elohopea 13 530 kg/m³. Kysy ennuste ennen käynnistystä ja perustelu tiheyksillä. Elohopeassa teräksestä on upoksissa noin 58 %."},
 
     {"type": "pohdi", "id": "kertaus", "title": "Kertaus: mikä väitteessä on vikana?", "cols": "c64",

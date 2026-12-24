@@ -19,7 +19,7 @@
 
     {"type": "teoria", "id": "kuvaaja", "title": "The $(t, v)$ graph", "cols": "c46", "left": [{"p": "The $(t, v)$ graph of an object falling freely from rest is a **straight line through the origin**.", "f": false}, {"p": "The **slope** of the line $\\dfrac{\\Delta v}{\\Delta t}$ is $g$."}, {"p": "$g$ is found by reading two points far apart on the line."}, {"p": "$\\dfrac{19.6\\,\\text{m/s}}{2.0\\,\\text{s}} \\approx 9.8\\,\\text{m/s}^2$"}], "right": [{"fig": "kalvo/vt", "f": false}]},
 
-    {"type": "kokeile", "id": "simulaatio", "title": "Drop two objects", "poster": "kalvo/same-fall", "notes": "Set the masses to 1.0 kg and 5.0 kg. Compare first in a vacuum, then in air. Ask before the drop: which one gets there first?"},
+    {"type": "kokeile", "id": "simulaatio", "start": {"Mass mB": 5}, "title": "Drop two objects", "poster": "kalvo/same-fall", "notes": "Set the masses to 1.0 kg and 5.0 kg. Compare first in a vacuum, then in air. Ask before the drop: which one gets there first?"},
 
     {"type": "pohdi", "id": "pysahdy-ei-levosta", "title": "What if the object does not start from rest?", "left": [{"p": "The speed of an object moving downwards is $5.0\\,\\text{m/s}$. What is its speed $2.0\\,\\text{s}$ later when there is no air resistance?", "f": false}, {"p": "$\\Delta v = g\\,\\Delta t \\approx 19.6\\,\\text{m/s}$"}, {"p": "The speed is about $25\\,\\text{m/s}$. The object **does not need** to start from rest."}], "right": [{"fig": "kalvo/vt5"}], "cols": "c46"},
 

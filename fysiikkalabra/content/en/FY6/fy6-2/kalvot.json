@@ -180,10 +180,10 @@
   },
   {
    "type": "kokeile",
-   "id": "koe2",
+   "id": "koe2", "start": {"Meter connection": "lamppu", "Selector": "V20"},
    "title": "Voltmeter in parallel and in series",
    "poster": "kalvo/across",
-   "notes": "The simulation starts on a current range: first turn the selector to the range 20 V. Three batteries, the model's values (a 30 Ω resistor in series with the lamp). In parallel with the lamp {n:sim-UL:3} V: the lamp is lit, the reading is the voltage of the lamp. In series {n:sim-V-series:3} V: the lamp is not lit, the reading is approximately the voltage of the battery."
+   "notes": "The selector is already on the 20 V range. Three batteries, the model's values (a 30 Ω resistor in series with the lamp). In parallel with the lamp {n:sim-UL:3} V: the lamp is lit, the reading is the voltage of the lamp. In series {n:sim-V-series:3} V: the lamp is not lit, the reading is approximately the voltage of the battery."
   },
   {
    "type": "muistiinpano",

@@ -22,7 +22,7 @@
   },
   {
    "type": "kokeile",
-   "id": "karry",
+   "id": "karry", "start": {"Pulling force F": 0},
    "box": "Try it",
    "title": "A cart on a track: what changes the velocity?",
    "poster": "kalvo/cart",

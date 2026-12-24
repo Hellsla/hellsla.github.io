@@ -24,10 +24,10 @@
      ],
      "notes": "Jokainen valitsee, perustelee ja kirjaa ennusteensa. Siirry kokeisiin näppäimillä Shift + nuoli oikealle; palaa tähän kokeiden jälkeen."},
 
-    {"type": "kokeile", "id": "koe1", "title": "Sama jännite, kuusi LEDiä. Mitkä syttyvät?", "poster": "kalvo/six",
+    {"type": "kokeile", "id": "koe1", "start": {"Jännite U": 2.2}, "title": "Sama jännite, kuusi LEDiä. Mitkä syttyvät?", "poster": "kalvo/six",
      "notes": "Aseta jännite $2{,}20\\,\\text{V}$ ja vaihda vain LEDiä. Mallin virrat: punainen ${n:koe1-R:3}\\,\\text{mA}$, oranssi ${n:koe1-O:3}\\,\\text{mA}$, keltainen ${n:koe1-Y:3}\\,\\text{mA}$, vihreä ${n:koe1-G:2}\\,\\text{mA}$, sininen ja violetti käytännössä nolla."},
 
-    {"type": "kokeile", "id": "koe2", "title": "Millä jännitteellä virta alkaa kasvaa jyrkästi?", "poster": "kalvo/circuit",
+    {"type": "kokeile", "id": "koe2", "start": {"Jännite U": 1.5}, "title": "Millä jännitteellä virta alkaa kasvaa jyrkästi?", "poster": "kalvo/circuit",
      "notes": "Valitse punainen LED, tyhjennä kuvaaja ja säädä $1{,}50$; $1{,}70$; $1{,}80$; $1{,}90$; $2{,}00 \\ldots 2{,}40\\,\\text{V}$. Lukemat ovat mallin laskemia. Vastaus: virta kasvaa jyrkästi noin $1{,}9\\,\\text{V}$:sta; suoran osan jatke antaa kynnysjännitteeksi $1{,}88\\,\\text{V}$."},
 
     {"type": "muistiinpano", "id": "led", "title": "LED eli valodiodi", "cols": "c46",

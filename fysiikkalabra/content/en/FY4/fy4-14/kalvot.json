@@ -385,7 +385,7 @@
   },
   {
    "type": "kokeile",
-   "id": "testaa-varjo",
+   "id": "testaa-varjo", "start": {"Parachute": "auki"},
    "box": "Try it",
    "title": "Test: the parachute opens",
    "poster": "kalvo/poster-chute",

@@ -417,7 +417,7 @@
   },
   {
    "type": "kokeile",
-   "id": "teho",
+   "id": "teho", "start": {"Piiri": "kenno"},
    "title": "Valitse Aurinkokenno: etsi suurin teho",
    "poster": "fy6-14/teho",
    "notes": "Valitse Aurinkokenno, $G = 1000\\,\\text{W/m}^2$. Säädä kuormaa: suurin teho noin $0{,}92\\,\\text{W}$, kun $R ≈ 27\\,\\Omega$. Puolita sitten valo."

@@ -182,9 +182,9 @@ fy7-15	566	I_2 = \tfrac{1}{2} I_0 \cos^2\theta	I_2 = \tfrac{1}{2} I_0 \cos^2\the
 fy7-15	566	= \tfrac{1}{2} \cdot 840\,\tfrac{\text{W}}{\text{m}^2} \cdot \cos^2 35^\circ	= \tfrac{1}{2} \cdot 840\,\tfrac{\text{W}}{\text{m}^2} \cdot \cos^2 35^\circ					
 fy7-15	566	= 420\,\tfrac{\text{W}}{\text{m}^2} \cdot 0{,}6710	= 420\,\tfrac{\text{W}}{\text{m}^2} \cdot 0.6710					
 fy7-15	566	= 281{,}8\,\tfrac{\text{W}}{\text{m}^2}	= 281.8\,\tfrac{\text{W}}{\text{m}^2}					
+fy7-16	278	e_0 = N \cdot 2\pi f \cdot \Phi_0	e_0 = N \cdot 2\pi f \cdot \Phi_0					
 fy7-16	220	A = 10\,\text{dB} \cdot \lg \frac{P_0}{P}	A = 10\,\text{dB} \cdot \lg \frac{P_0}{P}					
 fy7-16	220	A = aL	A = aL					
-fy7-16	278	e_0 = N \cdot 2\pi f \cdot \Phi_0	e_0 = N \cdot 2\pi f \cdot \Phi_0					
 fy7-16	297	A = aL	A = aL					
 fy7-16	297	\lg \frac{P_0}{P} = \frac{A}{10\,\text{dB}}	\lg \frac{P_0}{P} = \frac{A}{10\,\text{dB}}					
 fy7-16	297	P = P_0 \cdot 10^{-\frac{A}{10\,\text{dB}}}	P = P_0 \cdot 10^{-\frac{A}{10\,\text{dB}}}					

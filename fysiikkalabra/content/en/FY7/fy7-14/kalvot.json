@@ -103,7 +103,7 @@
      "right": [{"fig": "kalvo/spectrum"}],
      "notes": "$k = 0$ gives infrared and $k = 3$ ultraviolet. Between $674\\,\\text{nm}$ and $404\\,\\text{nm}$, $505\\,\\text{nm}$ is cancelled ($2nd = 2\\lambda$)."},
 
-    {"type": "kokeile", "id": "sim", "title": "$\\lambda = 550\\,\\text{nm}$: $d = 0$, $103$ and $207\\,\\text{nm}$. When is the light cancelled?", "poster": "fy7-14/bands",
+    {"type": "kokeile", "id": "sim", "start": {"Film thickness d": 0}, "title": "$\\lambda = 550\\,\\text{nm}$: $d = 0$, $103$ and $207\\,\\text{nm}$. When is the light cancelled?", "poster": "fy7-14/bands",
      "notes": "Controls: Situation, thickness $d$ and wavelength $\\lambda$. Set $d = 0$, then $103\\,\\text{nm}$ and $207\\,\\text{nm}$, with $\\lambda = 550\\,\\text{nm}$. Finally switch the situation to the coating. The colour box shows the reflection of white light: at $207\\,\\text{nm}$ it is violet, not black."},
 
     {"type": "teoria", "id": "pinnoite", "title": "Anti-reflection coating", "pen": false, "cols": "c46",

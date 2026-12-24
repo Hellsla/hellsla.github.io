@@ -103,7 +103,7 @@
      "right": [{"fig": "kalvo/spectrum"}],
      "notes": "$k = 0$ antaa infrapunaa ja $k = 3$ ultraviolettia. Aallonpituuksien $674\\,\\text{nm}$ ja $404\\,\\text{nm}$ välissä $505\\,\\text{nm}$ kumoutuu ($2nd = 2\\lambda$)."},
 
-    {"type": "kokeile", "id": "sim", "title": "$\\lambda = 550\\,\\text{nm}$: $d = 0$, $103$ ja $207\\,\\text{nm}$. Milloin valo kumoutuu?", "poster": "fy7-14/bands",
+    {"type": "kokeile", "id": "sim", "start": {"Kalvon paksuus d": 0}, "title": "$\\lambda = 550\\,\\text{nm}$: $d = 0$, $103$ ja $207\\,\\text{nm}$. Milloin valo kumoutuu?", "poster": "fy7-14/bands",
      "notes": "Säätimet: Tilanne, paksuus $d$ ja aallonpituus $\\lambda$. Aseta $d = 0$, sitten $103\\,\\text{nm}$ ja $207\\,\\text{nm}$, kun $\\lambda = 550\\,\\text{nm}$. Vaihda lopuksi tilanteeksi pinnoite. Väriruutu näyttää valkoisen valon heijastuksen: $207\\,\\text{nm}$:n kohdalla se on violetti, ei musta."},
 
     {"type": "teoria", "id": "pinnoite", "title": "Heijastuksenestopinnoite", "pen": false, "cols": "c46",

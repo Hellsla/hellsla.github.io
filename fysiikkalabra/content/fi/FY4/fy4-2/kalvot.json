@@ -63,7 +63,7 @@
      "right": [{"fig": "fy4-2/area", "f": false}],
      "notes": "Kysy: mistä suorakulmio ja kolmio tulevat? Aika-akselin alapuolinen ala lasketaan negatiivisena."},
 
-    {"type": "kokeile", "id": "kaanto", "title": "Käänny takaisin: $v_0 > 0$ ja $a < 0$", "poster": "fy4-2/tv-graph",
+    {"type": "kokeile", "id": "kaanto", "start": {"Alkunopeus v0": 6, "Kiihtyvyys a": -2}, "title": "Käänny takaisin: $v_0 > 0$ ja $a < 0$", "poster": "fy4-2/tv-graph",
      "notes": "Aseta $v_0 = 6{,}0\\,\\text{m/s}$ ja $a = -2{,}0\\,\\text{m/s}^2$. Kysy ennen ajoa: mitä tapahtuu hetkellä $3{,}0\\,\\text{s}$? Mikä on silloin kiihtyvyys?"},
 
     {"type": "muistiinpano", "id": "pudotus", "title": "Vapaa pudotus", "cols": "c46",

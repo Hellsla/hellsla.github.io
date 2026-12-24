@@ -86,7 +86,7 @@
      ],
      "notes": "Everyone chooses and justifies before the reveal. Test next with the simulation."},
 
-    {"type": "kokeile", "id": "aine", "title": "$\\theta = 30^\\circ$: $n_2 = 1.00$, $1.33$ and $1.46$. When does light leak?", "poster": "fy7-12/fibre",
+    {"type": "kokeile", "id": "aine", "start": {"Angle of incidence on the end face θ": 30, "Refractive index of the surrounding substance n2": 1}, "title": "$\\theta = 30^\\circ$: $n_2 = 1.00$, $1.33$ and $1.46$. When does light leak?", "poster": "fy7-12/fibre",
      "notes": "Set $\\theta = 30^\\circ$. Change $n_2$: $1.00$ (air), $1.33$ (water), $1.46$ (cladding glass). When does light start to leak?"},
 
     {"type": "teoria", "id": "kulkuaika", "title": "Travel time of a light pulse", "cols": "c46", "pen": false,

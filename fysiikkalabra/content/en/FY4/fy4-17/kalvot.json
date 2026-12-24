@@ -117,7 +117,7 @@
      "right": [{"fig": "kalvo/hang", "f": false}],
      "notes": "The buoyant force of air is left out. Ask them to draw the free-body diagram before the reveal."},
 
-    {"type": "kokeile", "id": "simu2", "box": "Try it", "title": "Change the liquid: does steel float?", "poster": "fy4-17/ydin",
+    {"type": "kokeile", "id": "simu2", "start": {"Material of the body": 7800}, "box": "Try it", "title": "Change the liquid: does steel float?", "poster": "fy4-17/ydin",
      "notes": "Choose steel and try water and mercury. Tell the densities: steel 7800, water 1000 and mercury 13 530 kg/m³. Ask for a prediction before starting and a justification using densities. In mercury about 58 % of the steel is under the surface."},
 
     {"type": "pohdi", "id": "kertaus", "box": "Think about it", "title": "Review: what is wrong with the claim?", "cols": "c64",
