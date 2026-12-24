@@ -598,7 +598,7 @@ def ladder_fbd():
     T = 30
     px, py = T / 2 * math.sin(a), T / 2 * math.cos(a)
     f = Fig("fy52-tikkaat", 450, "Voimakuvio: tikkaat vinona suorakulmiona. Alapäässä lattian tukivoima ylös ja kitka seinää "
-            "kohti, yläpäässä seinän tukivoima seinästä poispäin, keskellä tikkaiden paino ja henkilön paino alas.")
+            "kohti, yläpäässä seinän tukivoima seinästä poispäin, keskellä tikkaiden paino alas ja sen yläpuolella, matkan s päässä alapäästä, henkilön paino alas.")
     corner = (bx + px, by + py)
     ground(f, 120, tx + px + 2, corner[1] + 2.5)
     wx = tx + px + 2

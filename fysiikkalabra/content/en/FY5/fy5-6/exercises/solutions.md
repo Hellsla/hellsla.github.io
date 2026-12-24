@@ -127,7 +127,7 @@ The rotation period of Mars is almost the same as that of the Earth, but its mas
 ## fy5-6-L3-02
 **Given:** altitude before $h_1 = 400\,\text{km}$ and after $h_2 = 398\,\text{km}$, mass of the Earth $M = 5.97 \cdot 10^{24}\,\text{kg}$ and radius $R = 6371\,\text{km}$, $\gamma = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$
 **Find:** the change in the orbital speed $\Delta v = v_2 - v_1$ in metres per second
-**Principle:** The orbit stays nearly a circle all the time, so at both altitudes the orbital speed is the circular-orbit speed determined by gravity. Braking lowers the orbit, and the circular-orbit speed is greater lower down, so the station ends up moving faster.
+**Principle:** The orbit stays nearly a circle all the time, so at both altitudes the orbital speed is the circular-orbit speed determined by gravity. Braking lowers the orbit, and the circular-orbit speed is greater lower down, so the station ends up moving faster. Air resistance is very small compared with the gravitational force, so it is left out of the force diagram. It lowers the orbit gradually over weeks.
 
 <svg data-fig="fy5-6/voima-maa-asema"></svg>
 

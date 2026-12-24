@@ -125,7 +125,7 @@
 ## fy5-6-L3-02
 **Annettu:** korkeus ennen $h_1 = 400\,\text{km}$ ja jälkeen $h_2 = 398\,\text{km}$, Maan massa $M = 5{,}97 \cdot 10^{24}\,\text{kg}$ ja säde $R = 6371\,\text{km}$, $\gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$
 **Kysytty:** ratanopeuden muutos $\Delta v = v_2 - v_1$ metreinä sekunnissa
-**Periaate:** Rata pysyy lähes ympyränä koko ajan, joten kummallakin korkeudella ratanopeus on ympyräradan nopeus, jonka gravitaatio määrää. Jarrutus madaltaa rataa, ja alempana ympyräradan nopeus on suurempi, joten asema päätyy liikkumaan nopeammin.
+**Periaate:** Rata pysyy lähes ympyränä koko ajan, joten kummallakin korkeudella ratanopeus on ympyräradan nopeus, jonka gravitaatio määrää. Jarrutus madaltaa rataa, ja alempana ympyräradan nopeus on suurempi, joten asema päätyy liikkumaan nopeammin. Ilmanvastus on hyvin pieni gravitaatiovoimaan verrattuna, joten se jätetään voimakuviosta pois. Se madaltaa rataa vähitellen viikkojen aikana.
 
 <svg data-fig="fy5-6/voima-maa-asema"></svg>
 
