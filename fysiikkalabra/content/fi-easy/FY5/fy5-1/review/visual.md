@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d6f92287dc5909c8
+CONTENT-HASH: b382f1553227d467
 
 ## Blocking
 - none
@@ -8,9 +8,7 @@ CONTENT-HASH: d6f92287dc5909c8
 - none
 
 ## Checked
-- Delta (simulation readout veil, removed M column, wording). Captures regenerated for the hash.
-- exp-exp-1-390-1: readout shows "M = ? Nm"; layout intact.
-- Model answer and feedback sentences read in the diff: fluent and clearer.
+- Delta: door figure (ovi), own element captures at 360 px (2x) and 1280 px, selkeä suomi page: the three arrows come from outside and touch the handle, the door and the door end; labels clear, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

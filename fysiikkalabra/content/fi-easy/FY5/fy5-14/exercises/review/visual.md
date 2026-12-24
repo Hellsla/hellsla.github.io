@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e486b4706a6f6aa1
+CONTENT-HASH: ead44b3d5141e891
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] figure fy5-14/huojunta-ratkaisu — "hidastuu" and "nopeutuu: havainto" have no subject — write "huojunta hidastuu" and "huojunta nopeutuu: havainto".
 
 ## Checked
-- Delta: wavelength difference now 0,0144 m = 1,44 cm; the changed solution captured at 360 px from a fresh preview: aligned chain, decimal comma, nothing clipped.
+- Delta: new solution figure, own element captures at 360 px (2x) and 1280 px, selkeä suomi page: axis, arrows and spans readable, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

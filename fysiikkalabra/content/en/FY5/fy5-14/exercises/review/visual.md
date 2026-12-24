@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9cd6af4c84252f96
+CONTENT-HASH: e88234f6b7317ae2
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] figure fy5-14/huojunta-ratkaisu — "slows down" and "speeds up: observed" have no subject — write "beats slow down" and "beats speed up: observed".
 
 ## Checked
-- Delta: wavelength difference now 0.0144 m = 1.44 cm; the changed solution captured at 360 px from a fresh preview: aligned chain, decimal point, nothing clipped.
+- Delta: new solution figure, own element captures at 360 px (2x) and 1280 px, English page: translated labels fit, axis and spans readable, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · English 5 · accessibility 4

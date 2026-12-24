@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 62aec0f535221107
+CONTENT-HASH: 32003d8a09cb6bfe
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] figure fy5-17/a-scan (17-18, 360 px) — the transmit pulse at t = 0 merges with the y-axis — draw it in the data colour or start the axis slightly left of zero.
+- [Minor] figure fy5-17/pulssit, for science: the timeline is described as to scale, but the "echo 1" bar is drawn visibly before 260 µs (about 248 µs) to keep it apart from pulse 2 — say so in the description or move the bar against the pulse.
 
 ## Checked
-- 360 px captures of the built page (preview, solutions open): card 17-21 whole; "= 1.96 cm" now aligned in the Substitution chain.
-- Card 17-18 whole: task, A-scan, full solution; no clipping.
+- Delta: new solution figure, own element captures at 360 px (2x) and 1280 px, English page: translated labels fit, timeline readable, nothing clipped.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · English 5 · accessibility 4
