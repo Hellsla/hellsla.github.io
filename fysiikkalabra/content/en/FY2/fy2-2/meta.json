@@ -17,5 +17,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-energian-sailymislaki": "Energy is not created or destroyed; it changes from one form to another.",
+    "fy1-1": "On an order-of-magnitude scale each step is a factor of ten."
+  }
 }

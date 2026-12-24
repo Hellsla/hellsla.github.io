@@ -20,5 +20,8 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-etuliite": "The prefix kilo means a thousand: $1\\,\\text{kJ} = 1000\\,\\text{J}$."
+  }
 }

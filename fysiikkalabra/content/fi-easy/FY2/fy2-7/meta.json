@@ -31,5 +31,10 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-teho": "Teho on energia aikaa kohti, $P = E : t$.",
+    "card:fy2-hyotysuhde": "Hyötysuhde kertoo hyötyenergian osuuden: $\\eta = E_\\text{a} : E_\\text{o}$.",
+    "card:fy2-energian-sailymislaki": "Energia ei katoa. Se muuttuu toiseen muotoon, usein lämmöksi."
+  }
 }
