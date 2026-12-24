@@ -17,6 +17,7 @@
     prb: 'A drawing of a space probe with a large round dish antenna and a long boom.',
     rov: 'A drawing of a six-wheeled rover with a mast and a camera on pale orange ground.',
     lan: 'A drawing of a small lander standing on grey ground, with a parachute above it.',
+    com: 'A drawing of a small lander standing on grey ground.',
     a11: 'A drawing of a lander standing on the Moon, with stars and Earth in the sky.',
     a17: 'A drawing of a small two-seat rover on the grey Moon beside tracks in the dust.',
     hub: 'A drawing of a telescope with two solar panels in orbit above the curved edge of Earth.',
@@ -71,7 +72,7 @@
     { id: 'voyager-iss', t: 2012.65, y: 2012, d: 'August 2012', n: 'Voyager 1', s: 'Enters interstellar space', th: ['deep'], ...D('p-probe.svg', A.prb),
       x: 'NASA dates the moment Voyager 1 entered interstellar space to August 2012. It was the first spacecraft to get there.',
       c: DRAW, src: N('Voyager 1: The Farthest Spacecraft', 'https://science.nasa.gov/mission/voyager/voyager-1/') },
-    { id: 'philae', t: 2014.87, y: 2014, d: '12 November 2014', n: 'Rosetta and Philae', s: 'First landing on a comet', th: ['deep'], ...D('p-lander.svg', A.lan),
+    { id: 'philae', t: 2014.87, y: 2014, d: '12 November 2014', n: 'Rosetta and Philae', s: 'First landing on a comet', th: ['deep'], ...D('p-comet-lander.svg', A.com),
       x: 'The European lander Philae touched down on comet 67P on 12 November 2014. It had travelled there on the Rosetta spacecraft. It was the first landing on a comet.',
       c: DRAW, src: { who: 'ESA', title: 'Touchdown! Rosetta’s Philae probe lands on comet', url: 'https://www.esa.int/Newsroom/Press_Releases/Touchdown!_Rosetta_s_Philae_probe_lands_on_comet' } },
     { id: 'newhorizons', t: 2015.54, y: 2015, d: '14 July 2015', n: 'New Horizons', s: 'A fly-by of Pluto', th: ['deep'], ...D('p-probe.svg', A.prb),
@@ -103,6 +104,5 @@
       c: DRAW, src: N('NASA’s Voyager 1 Makes History Reaching One Light-Day From Earth', 'https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/') },
   ];
   const THEMES = [['people', 'People'], ['moon', 'The Moon'], ['deep', 'Mars and deep space'], ['orbit', 'Earth orbit'], ['company', 'Companies']];
-  const ERAS = [[1976, 'Racing to the Moon'], [2012, 'Shuttles, stations and probes'], [9999, 'Robots, companies and the Moon again']];
-  window.TimelineData = { EVENTS, THEMES, ERAS, CHECKED: '12 December 2026' };
+  window.TimelineData = { EVENTS, THEMES, CHECKED: '12 December 2026' };
 })();

@@ -1,7 +1,7 @@
 // Interactive space timeline (Transatlantic Space Camp, lesson 1; work queue 71.11 and 75.G). 25 events from 1957 to 2026
 // (model.js, window.TimelineData). No canvas, no request outside the page, nothing stored or sent. The texts are English only
 // (the course page is English). Parts:
-//  - the bar: the year, the era and a count; Play runs a clock from event to event (slow / normal / fast = 3.2 / 1.6 / 0.8 s
+//  - the bar: the year and a count; Play runs a clock from event to event (slow / normal / fast = 3.2 / 1.6 / 0.8 s
 //    an event, 40 s for the whole timeline at normal speed); Previous / Next step one event; Restart goes back to 1957;
 //  - the scale bar (to scale in years; the list below it has equal gaps) with the cursor;
 //  - five theme filters (a button pressed = only events with that theme; none pressed = all events);
@@ -15,8 +15,7 @@ new p5((p) => {
   const DWELL = { slow: 3.2, normal: 1.6, fast: 0.8 };                         // s an event at each speed
   const reduce = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
-  const eraOf = (y) => DATA.ERAS.find((e) => y < e[0])[1];
-  let root, base, list, items = [], btns = [], panels = [], bYear, bEra, bCount, live, cursor, btnPlay, btnPrev, btnNext, speedBtns = [], themeBtns = [], allBtn;
+  let root, base, list, items = [], btns = [], panels = [], bYear, bCount, live, cursor, btnPlay, btnPrev, btnNext, speedBtns = [], themeBtns = [], allBtn;
   let themes = new Set(), speed = 'normal', playing = false, pos = 0, cur = 0, lastT = 0, raf = 0, autoOpen = -1, lock = 0;   // lock: until when the scroll observer is ignored (a scroll the script itself makes)
 
   const visible = () => EV.map((e, i) => i).filter((i) => themes.size === 0 || EV[i].th.some((t) => themes.has(t)));
@@ -35,9 +34,9 @@ new p5((p) => {
     if (!on && autoOpen === i) autoOpen = -1;
     publish();
   };
-  const show = (i, fy) => {                                                       // year, era, cursor and count for event i (fy: fractional year while the clock runs)
+  const show = (i, fy) => {                                                       // year, cursor and count for event i (fy: fractional year while the clock runs)
     cur = i; const y = fy != null ? fy : EV[i].t;
-    bYear.textContent = String(Math.floor(y + 0.0001)); bEra.textContent = eraOf(Math.floor(y + 0.0001));
+    bYear.textContent = String(Math.floor(y + 0.0001));
     cursor.style.left = mapX(y) + '%';
     btns.forEach((b, k) => b.classList.toggle('is-current', k === i));
     publish();
@@ -111,7 +110,7 @@ new p5((p) => {
     // the bar
     const bar = el('div', 'tl-bar');
     bYear = el('div', 'tl-year', '1957'); bYear.setAttribute('aria-hidden', 'true');
-    const mid = el('div', 'tl-mid'); bEra = el('div', 'tl-era', eraOf(1957)); bCount = el('div', 'tl-count', ''); mid.append(bEra, bCount);
+    const mid = el('div', 'tl-mid'); bCount = el('div', 'tl-count', ''); mid.append(bCount);
     live = el('div', 'tl-live visually-hidden'); live.setAttribute('role', 'status'); live.setAttribute('aria-live', 'polite');
     const ctl = el('div', 'tl-ctl');
     btnPlay = el('button', 'tl-btn tl-primary', 'Play'); btnPlay.type = 'button'; btnPlay.setAttribute('aria-pressed', 'false');

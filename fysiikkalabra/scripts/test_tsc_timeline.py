@@ -48,6 +48,7 @@ with sync_playwright() as pw:
 
     st = pg.evaluate("window.simState")
     expect("the list has every event and no console error", st["total"] == len(ev) and st["shown"] == len(ev) and not pg.errors, pg.errors)
+    expect("the bar shows the year and the count, no era name", pg.locator("#sim-root .tl-year").inner_text() == "1957" and pg.locator("#sim-root .tl-mid").inner_text().strip() == f"{len(ev)} events", pg.locator("#sim-root .tl-bar").inner_text())
     rows = pg.locator("#sim-root .stl-btn")
     expect("every row is a button with aria-expanded and aria-controls", rows.count() == len(ev) and all(rows.nth(i).get_attribute("aria-expanded") == "false" and rows.nth(i).get_attribute("aria-controls") for i in range(len(ev))))
     rows.nth(2).focus(); pg.keyboard.press("Enter")
