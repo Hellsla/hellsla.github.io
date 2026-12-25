@@ -904,6 +904,7 @@
   },
   {
    "id": "fy1-k7",
+   "rasti": true,
    "title": "The thickness of a sheet of paper",
    "source": "example",
    "source_note": "The measurement results have been made up as an example.",
@@ -916,24 +917,25 @@
      "text": "When a stack is measured, air can be left between the sheets, and the zero mark of the ruler can be in the wrong place. How does each of these affect the measured thickness, what kind of error is it, and how is it noticed or avoided?",
      "criteria": [
       {
-       "text": "Air left between the sheets makes the measured thickness larger: the error is systematic.",
+       "text": "I wrote that the air left between the sheets makes the measured thickness larger and that the error is systematic.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "The effect of the air is reduced by pressing the stack in the same way every time.",
+       "text": "I wrote that the effect of the air is reduced by pressing the stack in the same way every time.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "A wrong zero shifts all the results by the same amount: the error is systematic.",
+       "text": "I wrote that a wrong zero point shifts all the results by the same amount and that the error is systematic.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "The zero error is noticed when the line does not pass through the origin, or avoided by taking the thickness as the difference of two scale readings. Another justified way, for example checking the zero against another ruler, is also accepted.",
+       "text": "I wrote that the zero error is noticed when the line does not pass through the origin, or that it is avoided by taking the thickness as the difference of two scale readings.",
        "tag": "experiment",
-       "points": 1
+       "points": 1,
+       "detail": "Another justified way, for example checking the zero against another ruler, is also accepted."
       }
      ]
     },
@@ -949,15 +951,24 @@
       },
       {
        "key": "graph_points",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "I started both axes from zero, so the origin is visible on the graph.",
+       "tag": "graph",
+       "points": 1
       },
       {
        "key": "graph_fit",
-       "points": 2,
-       "detail": "The line passes through the middle of the set of points."
+       "points": 1
       },
       {
-       "text": "Justifies that the line should pass through the origin: a stack of zero sheets has zero thickness, and the points fit this within the uncertainty.",
+       "text": "I drew the line through the middle of the points, so that points lie on both sides of it or on it.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the line should pass through the origin, because a stack of zero sheets has zero thickness and the points fit this within the uncertainty.",
        "tag": "concept",
        "points": 1
       }
@@ -989,14 +1000,26 @@
        "detail": "The slope from the origin and a point of the line far from it, for example $\\tfrac{51\\,\\text{mm}}{500}$."
       },
       {
-       "key": "units_precision",
-       "points": 2,
-       "detail": "$0.102\\,\\text{mm} = 102\\,\\mu\\text{m}$."
+       "text": "I converted the result to micrometres.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$0.102\\,\\text{mm} = 102\\,\\mu\\text{m}$"
       },
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "The given reading uncertainty $1\\,\\text{mm}$ divided by $500$ sheets is $2\\,\\mu\\text{m}$: $d_1 = (102 \\pm 2)\\,\\mu\\text{m}$."
+       "key": "units_precision",
+       "points": 1
+      },
+      {
+       "text": "I divided the reading uncertainty $1\\,\\text{mm}$ by the number of sheets, $500$.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "$2\\,\\mu\\text{m}$"
+      },
+      {
+       "text": "I wrote the thickness of one sheet with its uncertainty in the form $d_1 \\pm \\Delta d_1$.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "$d_1 = (102 \\pm 2)\\,\\mu\\text{m}$"
       }
      ]
     },
@@ -1012,7 +1035,7 @@
      },
      "criteria": [
       {
-       "text": "The volume of a sheet of one square metre is $V = 1\\,\\text{m}^2 \\cdot d_1$.",
+       "text": "I wrote the volume of a sheet of one square metre as $V = 1\\,\\text{m}^2 \\cdot d_1$.",
        "tag": "transfer",
        "points": 1
       },
