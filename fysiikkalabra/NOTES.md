@@ -427,7 +427,7 @@ Exam questions are studied for patterns only (§7); every task is original, with
   sentence), which CI lets pass until their correction deletes the row; any other hit fails (2026-11-15: heat-into,
   P1; liikekitka, P8).
 - **Finished text** (external review 2026-12-25, items 28–29): no task ids ("L2-01"), working notes ("tarkista
-  sanamuoto"), checker talk ("vastaus hyväksytään noin ±4 %"), empty steps written out ("Ei kuvaajaa") or visible
+  sanamuoto"), checker talk ("toleranssi kattaa"; saying how far a graph reading may vary is fine), empty steps written out ("Ei kuvaajaa") or visible
   escapes; `scripts/internal_marks.py` (CI) fails a new one (known ones: `docs/internal-marks-known/`). A compound
   broken in the wrong place in a table, card or title: add its joint to `scripts/hyphen_joints.txt`.
 - **The shown answer** is the part the task asks: write "Vastauslaatikkoon tulee kohdan c) tulos." and start the

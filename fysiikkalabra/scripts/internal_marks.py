@@ -16,7 +16,7 @@ KNOWN = ROOT / "docs" / "internal-marks-known"
 RULES = {
     "tehtavatunnus": r"(?<![\w-])L[123]-\d{2}\b",                                             # "tehtävän L2-01 pizzauunin"
     "tyomuistio": r"tarkista (?:sanamuoto|lähde|arvo|luku)|check the (?:wording|source)\b|\bTODO\b|\bFIXME\b",
-    "tarkistin": r"toleranssi kattaa|hyväksytään noin|tolerance covers|(?:answer|result) is accepted (?:to )?within|is accepted within (?:about )?±",
+    "tarkistin": r"toleranssi kattaa|tolerance covers",
     "oletustarkkuus": r"oletustarkkuu|default (?:precision|accuracy)",
     "ei-kuvaajaa": r"Ei kuvaajaa[;:.,]|\bNo graph[;:.,]",                                     # an empty step written out
     "kenoviiva": r"\\n(?![A-Za-z])|\\n\\n|\\[\"”“]",                                           # an escape that reaches the page
@@ -24,9 +24,14 @@ RULES = {
 RX = {k: re.compile(v) for k, v in RULES.items()}
 
 
+COMPONENT = re.compile(r'<script type="application/json">(.*?)</script>', re.S)
+
+
 def strings(o):
     """Every text value of a JSON tree; ids, keys and file names are not prose."""
-    if isinstance(o, str): yield o
+    if isinstance(o, str):
+        yield COMPONENT.sub(" ", o)
+        for m in COMPONENT.finditer(o): yield from strings(json.loads(m.group(1)))   # a component's JSON inside a text: read its values
     elif isinstance(o, list):
         for v in o: yield from strings(v)
     elif isinstance(o, dict):
@@ -71,7 +76,10 @@ def known():
 def self_test():
     assert RX["tehtavatunnus"].search("tehtävän L2-01 pizzauunin") and not RX["tehtavatunnus"].search("fy7-9-L2-01")
     assert RX["kenoviiva"].search("laki\\n\\nhyvin") and RX["kenoviiva"].search('kirjoittaa: \\"Matka') and not RX["kenoviiva"].search("$\\nu = \\neq$")
-    assert RX["tarkistin"].search("vastaus hyväksytään noin ±4 %") and not RX["tarkistin"].search("toleranssi $5\\,\\%$")
+    nested = {"text": '<script type="application/json">' + json.dumps({"t": 'a "quoted" word'}) + "</script>"}
+    assert not any(RX["kenoviiva"].search(t) for t in strings(nested))   # an escape the nested JSON needs
+    assert RX["tarkistin"].search("Viiden prosentin toleranssi kattaa vajeen") and not RX["tarkistin"].search("toleranssi $5\\,\\%$")
+    assert not RX["tarkistin"].search("vastaus hyväksytään noin ±4 %")   # tells the student how far a reading may vary (PED-17)
 
 
 if __name__ == "__main__":
