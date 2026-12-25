@@ -206,7 +206,7 @@
      "p": "$\\text{kW} \\cdot \\text{h} = \\text{kWh}$: kilowattitunti on **energian** yksikkö, ei tehon."
     },
     {
-     "p": "Sähkölasku: energia ($\\text{kWh}$) · yksikköhinta."
+     "p": "Kulutusmaksu: energia ($\\text{kWh}$) · yksikköhinta. Lisäksi perusmaksut."
     }
    ],
    "right": [

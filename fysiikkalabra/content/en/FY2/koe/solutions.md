@@ -367,9 +367,6 @@ $$
 - The share is calculated from consumption, although domestic production is asked.
 - The situation at $3$ o'clock is interpreted as an import, because consumption is smaller than production.
 
-### Hyväksytään myös
-- Calculating the share from consumption, when this is stated clearly (about $55\,\%$ at $3$ o'clock, about $7\,\%$ at $18$ o'clock).
-
 ## fy2-k7
 
 ### a)

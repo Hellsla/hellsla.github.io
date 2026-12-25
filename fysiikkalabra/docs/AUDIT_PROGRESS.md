@@ -25,17 +25,17 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| FY2-01 | P1 | Energialajit | kesken | | |
-| FY2-02 | P0 | Energian muuntuminen, tiivistelmä | kesken | | |
-| FY2-03 | P1 | Teho | kesken | | |
-| FY2-04 | P2 | Hyötysuhde | kesken | | |
-| FY2-05 | P2 | Polttoaineet ja lämpöarvo | kesken | | |
-| FY2-06 | P2 | Energiantuotantotavat | kesken | | |
-| FY2-07 | P1 | Energiantuotantotavat | kesken | | |
-| FY2-08 | P1 | Energian siirtäminen | kesken | | |
-| FY2-09 | P1 | Energiantuotanto ja ympäristö | kesken | | |
-| FY2-10 | P2 | Elinkaaripäästöt | kesken | | |
-| FY2-11 | P2 | Luvut 6–8 | kesken | | |
+| FY2-01 | P1 | Energialajit | korjattu | content/*/FY2/fy2-1, fy2-2: lämpö/lämpöenergia-erottelu oli jo teoriassa; poikkeavat sanamuodot korjattu | lint, check_i18n |
+| FY2-02 | P0 | Energian muuntuminen, tiivistelmä | korjattu | fy2-2 (tiivistelmä, teksti, kalvot, mallivastaus), fy2-7, kortit/fy2.json (fi, en): ei enää ”joka vaiheessa” yleisenä väitteenä | lint, check_i18n |
+| FY2-03 | P1 | Teho | korjattu | fy2-3 lesson.md, inquiry.json, kalvot.json: energian hinta ei ole koko sähkölasku | lint, check_i18n, check_latex |
+| FY2-04 | P2 | Hyötysuhde | korjattu | fy2-4 lesson.md, exercises/solutions.md, kalvot.json: säteilyteho ja valovirta erotettu lyhyesti | lint, check_i18n, check_latex |
+| FY2-05 | P2 | Polttoaineet ja lämpöarvo | jo kunnossa | fy2-5: teholliset lämpöarvot ja kosteus jo teoriassa ja tehtävässä (luettu) | luettu |
+| FY2-06 | P2 | Energiantuotantotavat | korjattu | fy2-6 lesson.md: kapasiteettikerroin nimetty; käsitteet jo erotettu | lint, check_i18n |
+| FY2-07 | P1 | Energiantuotantotavat | korjattu | fy2-6: tuonti, vienti, varastot, häviöt ja taajuus | lint, check_i18n, check_latex |
+| FY2-08 | P1 | Energian siirtäminen | korjattu | fy2-7: häviöprosentin nimittäjä on verkkoon syötetty energia; tilastolähteen omaa laskutapaa ei tarkistettu (energia.fi estetty) | lint, check_i18n, check_latex |
+| FY2-09 | P1 | Energiantuotanto ja ympäristö | korjattu | fy2-8 lesson.md, kalvot.json: vety hapessa → vesi, ilmassa myös typen oksideja | lint, check_i18n, check_latex |
+| FY2-10 | P2 | Elinkaaripäästöt | jo kunnossa | fy2-8 ja Sovella: IPCC AR5, mediaanit, CO₂-ekv. ja biomassan rajaus sanottu; lähdettä ei luettu tänään | luettu |
+| FY2-11 | P2 | Luvut 6–8 | jo kunnossa | Sovella fy2-s1 ja fy2-8 perustele-tehtävä | luettu |
 
 ## FY3 (20 kohtaa; tekijä: FY3)
 

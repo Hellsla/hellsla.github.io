@@ -69,7 +69,7 @@ def _battery(f, cx, cy):
 
 # ---------------------------------------------------------------- the seven energy forms
 def forms():
-    f = Fig("fy21-forms", 396, "Kaavakuva: energialajit esimerkein. Mekaaninen energia on potentiaalienergiaa (kallion reunalla oleva pallo) "
+    f = Fig("fy21-forms", 396, "Kaavakuva: energialajit esimerkein. Mekaaninen energia on potentiaalienergiaa (korokkeen päällä oleva pallo) "
             "ja liike-energiaa (vierivä pallo). Lisäksi kuvassa ovat lämpöenergia (kuuma kahvikuppi), kemiallinen energia (paristo), "
             "säteilyenergia (Aurinko), sähköenergia (salama) ja ydinenergia (atomiydin). Kuva on kaavamainen, ei mittakaavassa.")
     f.line(30, 44, 270, 44, INK, 2); f.line(30, 44, 30, 54, INK, 2); f.line(270, 44, 270, 54, INK, 2)

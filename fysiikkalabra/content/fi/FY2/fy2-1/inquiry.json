@@ -14,7 +14,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Pomppiva pallo pudotetaan lattialle. Ensimmäinen pomppu nousee melkein yhtä korkealle kuin mistä pallo pudotettiin, seuraava pomppu on matalampi ja seuraava vielä matalampi. Lopulta pallo makaa lattialla paikallaan. Alussa pallolla oli korkealla paljon energiaa, mutta lopussa se ei ole korkealla eikä liiku.",
+      "text": "Pomppiva pallo pudotetaan lattialle. Ensimmäinen pomppu nousee selvästi matalammalle kuin mistä pallo pudotettiin, seuraava pomppu on matalampi ja seuraava vielä matalampi. Lopulta pallo makaa lattialla paikallaan. Alussa pallolla oli korkealla paljon energiaa, mutta lopussa se ei ole korkealla eikä liiku.",
       "question": "Minne pallon energia meni?"
     },
     {

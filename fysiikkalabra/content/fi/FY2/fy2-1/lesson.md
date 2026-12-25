@@ -34,7 +34,7 @@ Kuuma kahvikuppi jäähtyy pöydällä. Mitä fysiikan sana lämpö tarkoittaa t
 Lämpö on energiaa, joka siirtyy kupista viileämpään ilmaan lämpötilaeron vuoksi. Samalla kupin lämpöenergia pienenee.
 ```
 
-<svg data-fig="energialajit" viewBox="0 0 600 396" role="img" aria-label="Kaavakuva: energialajit esimerkein. Mekaaninen energia on potentiaalienergiaa (kallion reunalla oleva pallo) ja liike-energiaa (vierivä pallo). Lisäksi kuvassa ovat lämpöenergia (kuuma kahvikuppi), kemiallinen energia (paristo), säteilyenergia (Aurinko), sähköenergia (salama) ja ydinenergia (atomiydin). Kuva on kaavamainen, ei mittakaavassa." style="max-width:100%;font-size:24px">
+<svg data-fig="energialajit" viewBox="0 0 600 396" role="img" aria-label="Kaavakuva: energialajit esimerkein. Mekaaninen energia on potentiaalienergiaa (korokkeen päällä oleva pallo) ja liike-energiaa (vierivä pallo). Lisäksi kuvassa ovat lämpöenergia (kuuma kahvikuppi), kemiallinen energia (paristo), säteilyenergia (Aurinko), sähköenergia (salama) ja ydinenergia (atomiydin). Kuva on kaavamainen, ei mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-1-energialajit.webp" x="0" y="-1.2" width="600" height="401.2" preserveAspectRatio="none"/>
   <foreignObject x="40" y="5.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{mekaaninen energia}$</div></foreignObject>
   <foreignObject x="99" y="67.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$h$</div></foreignObject>
@@ -145,7 +145,7 @@ Skeittari lähtee levosta half-pipen reunalta. Reunalla hänen potentiaalienergi
 
 Pohjalla potentiaalienergia on nolla ja liike-energia on $E_\text{k} = 0{,}72\,\text{kJ}$.
 
-Kysytään sitä mekaanista energiaa $E_\text{lämpö}$, jonka kitka muuttaa laskun aikana lämpöenergiaksi.
+Kysytään lämpöenergiaa $E_\text{lämpö}$, joksi kitka muuttaa mekaanista energiaa laskun aikana.
 
 <!-- vaihe -->
 

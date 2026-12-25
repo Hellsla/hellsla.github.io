@@ -14,7 +14,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "A bouncing ball is dropped on the floor. The first bounce rises almost as high as the height from which the ball was dropped, the next bounce is lower and the next one lower still. In the end the ball lies still on the floor. At the start the ball had a lot of energy high up, but at the end it is neither high up nor moving.",
+      "text": "A bouncing ball is dropped on the floor. The first bounce rises clearly lower than the height from which the ball was dropped, the next bounce is lower and the next one lower still. In the end the ball lies still on the floor. At the start the ball had a lot of energy high up, but at the end it is neither high up nor moving.",
       "question": "Where did the energy of the ball go?"
     },
     {

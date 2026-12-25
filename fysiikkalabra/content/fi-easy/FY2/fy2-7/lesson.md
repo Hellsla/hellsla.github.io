@@ -95,7 +95,7 @@ Pienemmän jännitteen linjassa. Siellä virta on suurempi. Suuri virta lämmitt
 
 Sähköverkossa osa sähköenergiasta muuttuu johtimissa ja muissa laitteissa lämmöksi. Lämpö siirtyy ympäristöön. Kaukolämpöverkossa kuumasta vedestä siirtyy energiaa lämpönä putkien ja eristeiden läpi ympäristöön. Kummassakin verkossa käyttäjä saa vähemmän energiaa kuin verkkoon syötetään. Sitä kutsutaan **siirtohäviöksi**. Energia ei katoa (luku *Energialajit ja energian säilyminen*). Häviö on kuitenkin käyttäjälle hyödytöntä.
 
-Suomessa sähköverkon häviöt olivat vuonna 2024 noin $4\,\%$ sähkön kulutuksesta. Kulutus oli noin $83\,\text{TWh}$ (Energiateollisuus, Sähkövuosi 2024). Tässä luvussa kulutusta käytetään sähköverkon lähtevänä energiana. Siksi $4\,\%$ on osuus siitä. Kaukolämmön verkkoon hankittiin vuonna 2024 noin $36\,\text{TWh}$. Asiakkaille käytettiin noin $32{,}7\,\text{TWh}$. Siis noin $9\,\%$ jäi matkalle (Energiateollisuus, Kaukolämpötilasto 2024). Osuus on laskettu erotuksesta, joten se on arvio. Kaukolämmön häviö on suhteessa suurempi, koska kuuma vesi on ympäristöä selvästi lämpimämpää. Mitä suurempi lämpötilaero ympäristöön on, sitä enemmän lämpöä karkaa. Lämpöä pääsee eristeen läpi koko putkiston pituudella.
+Suomessa sähköverkon häviöt olivat vuonna 2024 noin $4\,\%$ sähkön kulutuksesta. Kulutus oli noin $83\,\text{TWh}$ (Energiateollisuus, Sähkövuosi 2024). Tilaston kulutukseen kuuluvat myös verkon häviöt. Siksi tässä luvussa kulutusta käytetään sähköverkon lähtevänä energiana. Luku $4\,\%$ on osuus siitä. Käyttäjille tulee häviöiden verran vähemmän energiaa. Kaukolämpöverkkoon hankittiin vuonna 2024 noin $36\,\text{TWh}$ lämpöä. Asiakkaat käyttivät noin $32{,}7\,\text{TWh}$. Siis noin $9\,\%$ verkkoon hankitusta energiasta jäi matkalle (Energiateollisuus, Kaukolämpötilasto 2024). Osuus on laskettu erotuksesta, joten se on arvio. Kaukolämmön häviö on suhteessa suurempi, koska kuuma vesi on ympäristöä selvästi lämpimämpää. Mitä suurempi lämpötilaero ympäristöön on, sitä enemmän lämpöä karkaa. Lämpöä pääsee eristeen läpi koko putkiston pituudella.
 
 ```pysahdy
 Verkkoon syötetään $100\,\text{GWh}$ energiaa. Käyttäjille tulee $91\,\text{GWh}$. Kuinka suuri siirtohäviö on? Katosiko häviöön mennyt energia?
@@ -120,12 +120,12 @@ Energiaa siirretään myös ajassa. Tuulivoimaa ja aurinkosähköä syntyy sillo
   <foreignObject x="176" y="210" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{alaallas}$</div></foreignObject>
 </svg>
 
-Akkuun energia varastoituu kemialliseksi energiaksi. Pumppuvoimalassa vettä pumpataan ylempään altaaseen. Alas valuva vesi pyörittää voimalaitoksen koneita. Lämpövarastossa kuuma vesi säilyy eristetyssä säiliössä. Sitä käytetään esimerkiksi kaukolämpöverkossa. Sähköä ei varastoida suuria määriä sellaisenaan. Sähkö muutetaan toiseksi energialajiksi ja takaisin. Jokaisessa muunnoksessa osa energiasta muuttuu lämmöksi.
+Akkuun energia varastoituu kemialliseksi energiaksi. Pumppuvoimalassa vettä pumpataan ylempään altaaseen. Alas valuva vesi pyörittää voimalaitoksen koneita. Lämpövarastossa kuuma vesi säilyy eristetyssä säiliössä. Sitä käytetään esimerkiksi kaukolämpöverkossa. Sähköä ei varastoida suuria määriä sellaisenaan. Sähkö muutetaan toiseksi energialajiksi ja takaisin. Todellisissa muunnoksissa osa energiasta muuttuu lämpöenergiaksi.
 
 ```pysahdy
 Pumppuvoimalassa vesi pumpataan ylemmäs altaaseen. Myöhemmin vesi päästetään virtaamaan alas. Missä muodossa energia on varastossa? Saadaanko kaikki energia takaisin sähköksi?
 ---
-Energia on varastossa ylemmän altaan veden potentiaalienergiana. Kaikkea ei saada takaisin. Jokaisessa muunnoksessa osa energiasta muuttuu lämmöksi.
+Energia on varastossa ylemmän altaan veden potentiaalienergiana. Kaikkea ei saada takaisin. Todellisissa muunnoksissa osa energiasta muuttuu lämpöenergiaksi.
 ```
 
 ## Kaava: Siirtohäviö

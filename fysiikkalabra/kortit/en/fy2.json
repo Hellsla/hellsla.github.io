@@ -155,7 +155,7 @@
   {
    "id": "fy2-hiilinielu",
    "moduuli": "FY2",
-   "luku": "fy2-8",
+   "luku": null,
    "aihe": "fy2-ilmastonmuutos",
    "kasite": "Carbon sink",
    "maaritelma": "A system that takes up more carbon dioxide from the atmosphere than it releases."
@@ -163,7 +163,7 @@
   {
    "id": "fy2-takaisinkytkenta",
    "moduuli": "FY2",
-   "luku": "fy2-8",
+   "luku": null,
    "aihe": "fy2-ilmastonmuutos",
    "kasite": "Feedback",
    "maaritelma": "A change triggers an effect that can strengthen or weaken the original change."
@@ -438,7 +438,7 @@
    "luku": "fy2-5",
    "aihe": "fy2-hyotysuhde-ja-lampoarvo",
    "kasite": "Energy of combustion",
-   "maaritelma": "The energy released by a fuel can be calculated from its mass and heating value.",
+   "maaritelma": "The energy released when a fuel burns. It is calculated from the mass and the heating value.",
    "kaava": "E = Hm",
    "kaava_puhe": "E equals H times m"
   },
@@ -573,7 +573,7 @@
   {
    "id": "fy2-maalampo",
    "moduuli": "FY2",
-   "luku": "fy2-6",
+   "luku": null,
    "aihe": "fy2-tuotantotavat",
    "kasite": "Ground-source heat",
    "maaritelma": "Thermal energy stored in the soil or bedrock is transferred to heat buildings."
@@ -581,7 +581,7 @@
   {
    "id": "fy2-geoterminen-energia",
    "moduuli": "FY2",
-   "luku": "fy2-6",
+   "luku": null,
    "aihe": "fy2-tuotantotavat",
    "kasite": "Geothermal energy",
    "maaritelma": "Energy from the Earth's internal heat used to produce heat or electricity."
@@ -645,7 +645,7 @@
   {
    "id": "fy2-energiajarjestelma",
    "moduuli": "FY2",
-   "luku": "fy2-7",
+   "luku": null,
    "aihe": "fy2-energiajarjestelma",
    "kasite": "Energy system",
    "maaritelma": "The whole made up of the production, transmission, storage and consumption of energy."

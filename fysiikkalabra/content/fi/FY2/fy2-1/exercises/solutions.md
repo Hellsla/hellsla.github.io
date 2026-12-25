@@ -37,7 +37,7 @@ $$
 
 ## fy2-1-L1-04
 **Kysytty:** kussakin tilanteessa energialaji alussa ja hyödyllinen energialaji, joksi energia muuttuu
-**Periaate:** Energialaji kertoo, mihin energia on sitoutunut tai miten se ilmenee. Polttoaineissa energia on kemiallisissa sidoksissa, auringonvalo on säteilyä ja korkealla olevalla vedellä on asemansa vuoksi potentiaalienergiaa. Energia ei synny tyhjästä, joten hyödyllinen energia on aina peräisin alun energialajista, ja jokaisessa muutoksessa osa muuttuu myös lämpöenergiaksi.
+**Periaate:** Energialaji kertoo, mihin energia on sitoutunut tai miten se ilmenee. Polttoaineissa energia on kemiallisissa sidoksissa, auringonvalo on säteilyä ja korkealla olevalla vedellä on asemansa vuoksi potentiaalienergiaa. Energia ei synny tyhjästä, joten hyödyllinen energia on aina peräisin alun energialajista, ja todellisissa muutoksissa osa energiasta muuttuu yleensä myös lämpöenergiaksi.
 **Mallivastaus:** a) Puun kemiallinen energia muuttuu palamisessa lämpöenergiaksi (ja vähän valoksi), joka lämmittää huonetta.
 
 b) Auringon säteilyenergia muuttuu paneelissa sähköenergiaksi; suurin osa siitä muuttuu kuitenkin paneelissa lämpöenergiaksi.
@@ -53,7 +53,7 @@ Alun energialajit ovat siis a) kemiallinen energia, b) säteilyenergia ja c) pot
 **Kaava:** $E_\text{alussa} = E_\text{lopussa}$, eli $E_\text{p} = E_\text{k} + E_\text{lämpö}$, joten $E_\text{k} = E_\text{p} - E_\text{lämpö}$
 **Muunnokset:** Kaikki energiat ovat jouleina, joten muunnoksia ei tarvita.
 **Sijoitus:** $E_\text{k} = 600\,\text{J} - 90\,\text{J} = 510\,\text{J}$
-**Vastaus:** $510\,\text{J}$, kolme merkitsevää numeroa kuten potentiaalienergiassa $600\,\text{J}$.
+**Vastaus:** $510\,\text{J}$, kymmenen joulen tarkkuudella. Vähennyslaskussa epätarkin tieto ratkaisee tarkkuuden, ja tässä sekä $600\,\text{J}$ että $90\,\text{J}$ luetaan kymmenen joulen tarkkuudella.
 **Järkevyys:** Liike-energia on pienempi kuin alkuenergia $600\,\text{J}$, koska osa muuttui lämpöenergiaksi, kuten kitkan kohdalla pitää. Takaisinlasku: $510\,\text{J} + 90\,\text{J} = 600\,\text{J}$.
 
 ## fy2-1-L1-06
@@ -68,7 +68,7 @@ Alun energialajit ovat siis a) kemiallinen energia, b) säteilyenergia ja c) pot
 
 ## fy2-1-L1-08
 **Kysytty:** energian muuttuminen ketjuna laturista akkuun ja se, miksi laturi lämpenee
-**Periaate:** Energia ei synny eikä katoa, vaan muuttaa muotoa: $E_\text{alussa} = E_\text{lopussa}$. Jokaisessa muutoksessa osa energiasta muuttuu lämpöenergiaksi, joka siirtyy lämpönä ympäristöön.
+**Periaate:** Energia ei synny eikä katoa, vaan muuttaa muotoa: $E_\text{alussa} = E_\text{lopussa}$. Monissa todellisissa energianmuunnoksissa osa energiasta muuttuu lämpöenergiaksi, joka siirtyy lämpönä ympäristöön.
 **Mallivastaus:** Pistorasiasta tulee sähköenergiaa. Laturi muuttaa sen puhelimen akulle sopivaksi sähköenergiaksi, ja akussa sähköenergia varastoituu kemialliseksi energiaksi. Ketju on siis sähköenergia → sähköenergia → kemiallinen energia.
 
 Muutos ei ole täydellinen: osa pistorasiasta tulevasta sähköenergiasta muuttuu laturissa lämpöenergiaksi, ja siksi laturi lämpenee ja lämpöä siirtyy ympäristöön.
@@ -107,7 +107,7 @@ Väitteet 2 ja 4 ovat epätosia: energia ei kulu loppuun, ja lämpöenergia on o
 
 **Arvio päässä.** $m \approx 4\,\text{kg}$ ja $H \approx 16\,\text{MJ/kg}$ antavat $E \approx 64\,\text{MJ} \approx 6 \cdot 10^{7}\,\text{J}$, siis noin $10^{8}\,\text{J}$.
 
-**Tarkempi lasku.** $m = 4 \cdot 1{,}0\,\text{kg} = 4{,}0\,\text{kg}$ ja $E = 16{,}2\,\text{MJ/kg} \cdot 4{,}0\,\text{kg}$. Tulos on $E = 64{,}8\,\text{MJ}$, eli $6{,}5 \cdot 10^{7}\,\text{J}$. Kerroin $6{,}5$ on yli $3$, joten suuruusluokka on $10^{8}\,\text{J}$.
+**Tarkempi lasku.** $m = 4 \cdot 1{,}0\,\text{kg} = 4{,}0\,\text{kg}$ ja $E = 16{,}2\,\text{MJ/kg} \cdot 4{,}0\,\text{kg}$. Tulos on $E = 64{,}8\,\text{MJ}$, eli $6{,}5 \cdot 10^{7}\,\text{J}$. Suuruusluokan raja on noin $3$ ($\sqrt{10} \approx 3{,}2$): suuremmalla kertoimella siirrytään seuraavaan kymmenpotenssiin (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*). Kerroin $6{,}5$ on yli $3$, joten suuruusluokka on $10^{8}\,\text{J}$.
 
 **Vastaus:** $10^{8}\,\text{J}$.
 
@@ -130,7 +130,7 @@ Väitteet 2 ja 4 ovat epätosia: energia ei kulu loppuun, ja lämpöenergia on o
 **Kaava:** $E_\text{alussa} = E_\text{lopussa}$. Yläpäässä lapsi on levossa ja alapäässä potentiaalienergia on nolla, joten $E_\text{p} = E_\text{k} + E_\text{lämpö}$. Kaava on jo ratkaistu kysytyn suureen suhteen.
 **Muunnokset:** Vastaus kysytään kilojouleina, ja liike-energia on jouleina. Joule on tuhannesosa kilojoulesta, joten sijoitetaan $2400\,\text{J} = 2400 \cdot 0{,}001\,\text{kJ} = 2{,}4\,\text{kJ}$.
 **Sijoitus:** $E_\text{p} = 2{,}4\,\text{kJ} + 0{,}60\,\text{kJ} = 3{,}0\,\text{kJ}$
-**Vastaus:** $3{,}0\,\text{kJ}$, kaksi merkitsevää numeroa kuten liike-energiassa $2400\,\text{J}$ eli $2{,}4\,\text{kJ}$.
+**Vastaus:** $3{,}0\,\text{kJ}$, kilojoulen kymmenesosan tarkkuudella. Yhteenlaskussa epätarkin tieto ratkaisee tarkkuuden, ja tässä liike-energia $2400\,\text{J}$ luetaan sadan joulen tarkkuudella eli $2{,}4\,\text{kJ}$.
 **Järkevyys:** Alkuenergian pitää olla suurempi kuin pohjalla oleva liike-energia $2{,}4\,\text{kJ}$, koska osa muuttui lämpöenergiaksi, ja $3{,}0\,\text{kJ} > 2{,}4\,\text{kJ}$. Lämpöenergiaksi muuttui $0{,}60\,\text{kJ} : 3{,}0\,\text{kJ} = 0{,}20$ eli viidesosa.
 
 ## fy2-1-L2-03
@@ -255,7 +255,7 @@ $$
 
 ## fy2-1-L3-03
 **Kysytty:** a) energialajit ydinvoimalan ketjun jokaisessa vaiheessa; b) mihin noin kaksi kolmannesta ydinenergiasta menee ja miksi energia ei ole kadonnut
-**Periaate:** Energia muuttaa muotoa ja siirtyy, mutta ei synny eikä katoa: voimalan, jäähdytysveden ja ympäristön muodostamassa systeemissä $E_\text{alussa} = E_\text{lopussa}$. Jokaisessa muutoksessa osa energiasta muuttuu lämpöenergiaksi, joka leviää ympäristöön ja jota on vaikea käyttää hyödyksi.
+**Periaate:** Energia muuttaa muotoa ja siirtyy, mutta ei synny eikä katoa: voimalan, jäähdytysveden ja ympäristön muodostamassa systeemissä $E_\text{alussa} = E_\text{lopussa}$. Monissa todellisissa energianmuunnoksissa osa energiasta muuttuu lämpöenergiaksi, joka leviää ympäristöön ja jota on vaikea käyttää hyödyksi.
 **Mallivastaus:** a) Uraanin atomiytimiin sitoutunut ydinenergia vapautuu reaktorissa ja muuttuu veden ja höyryn lämpöenergiaksi. Höyry virtaa turbiiniin ja pyörittää sitä, jolloin energia on liike-energiaa. Generaattori muuttaa turbiinin pyörimisen liike-energian sähköenergiaksi.
 
 b) Sähköksi saadaan vain noin kolmannes, koska turbiinista tuleva höyry on vielä lämmintä: siitä siirtyy energiaa lämpönä jäähdytysveteen, joka vie sen mereen.

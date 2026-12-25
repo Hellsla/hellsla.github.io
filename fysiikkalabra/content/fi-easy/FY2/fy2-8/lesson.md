@@ -95,12 +95,12 @@ FY3-kurssilla kasvihuoneilmiötä käsitellään myös laskuilla. Se tehdään l
 <figure class="unit-photo wide"><img src="pics/fy2/gistemp-2025-anomaly-map.webp" alt="Maailmankartta, jossa on paljon punaista. Tummin punainen on pohjoisessa. Kartan alla on väriasteikko."><figcaption>Vuoden 2025 keskilämpötilaa verrataan vuosien 1951–1980 keskiarvoon. Punainen tarkoittaa lämpimämpää ja sininen kylmempää. Harmaa väri tarkoittaa, että alueelta ei ole mittauksia. Kartta on tehty NASAn mittausaineistosta. Se ei ole valokuva.</figcaption></figure>
 
 ### Polttoaineet yhdistävät energian ja ilmaston
-Fossiilinen polttoaine on esimerkiksi kivihiili, öljy tai maakaasu. Se on muinaisten eliöiden kemiallista energiaa. Kivihiili on syntynyt enimmäkseen kasveista. Öljy ja maakaasu ovat syntyneet meren planktonista. Kun tällainen hiiltä sisältävä polttoaine palaa täydellisesti, sen hiili yhtyy hapen kanssa: $\text{C} + \text{O}_2 \rightarrow \text{CO}_2$. Kemiallinen energia vapautuu lämpönä (luku *Polttoaineet ja lämpöarvo $E = Hm$*). Hiilidioksidi poistuu savukaasujen mukana ilmakehään. Mitä enemmän energiaa otetaan polttamalla hiilipitoisia polttoaineita, sitä enemmän hiilidioksidia vapautuu. Kaikissa polttoaineissa ei ole hiiltä. Esimerkiksi vedyn palaessa syntyy vain vettä.
+Fossiilinen polttoaine on esimerkiksi kivihiili, öljy tai maakaasu. Se on muinaisten eliöiden kemiallista energiaa. Kivihiili on syntynyt enimmäkseen kasveista. Öljy ja maakaasu ovat syntyneet meren planktonista. Kun tällainen hiiltä sisältävä polttoaine palaa täydellisesti, sen hiili yhtyy hapen kanssa: $\text{C} + \text{O}_2 \rightarrow \text{CO}_2$. Kemiallinen energia vapautuu lämpönä (luku *Polttoaineet ja lämpöarvo $E = Hm$*). Hiilidioksidi poistuu savukaasujen mukana ilmakehään. Mitä enemmän energiaa otetaan polttamalla hiilipitoisia polttoaineita, sitä enemmän hiilidioksidia vapautuu. Kaikissa polttoaineissa ei ole hiiltä. Esimerkiksi vedyn palaessa hapessa syntyy vain vettä. Kun vetyä poltetaan ilmassa, kuumuudessa voi syntyä myös typen oksideja.
 
 ```pysahdy
 Miksi vedyn polttaminen ei lisää ilmakehän hiilidioksidia?
 ---
-Vety ei sisällä hiiltä, joten palaessa ei synny $\text{CO}_2$:ta vaan vettä.
+Vety ei sisällä hiiltä, joten palaessa ei synny $\text{CO}_2$:ta. Kun vety yhtyy happeen, syntyy vettä.
 ```
 
 Fossiilisen polttoaineen hiili on ollut maan alla miljoonia vuosia. Siksi sen polttaminen lisää ilmakehän hiilidioksidia. Biomassan, esimerkiksi puun, hiili on sitoutunut eli varastoitunut kasveihin vasta vuosikymmenten aikana. Biomassan poltto ei silti ole päästötöntä. Polton hiilidioksidi on ilmakehässä, kunnes uusi kasvu sitoo sen takaisin. Siihen menee vuosikymmeniä, ja kasvien täytyy todella kasvaa uudelleen. Lisäksi viljely, korjuu ja kuljetus aiheuttavat omia päästöjä.

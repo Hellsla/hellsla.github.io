@@ -34,7 +34,7 @@ A hot coffee cup cools down on the table. What does the physics word heat mean i
 Heat is energy that transfers from the cup to the cooler air because of the temperature difference. At the same time the cup's thermal energy decreases.
 ```
 
-<svg data-fig="energialajit" viewBox="0 0 600 396" role="img" aria-label="Schematic diagram: forms of energy with examples. Mechanical energy is potential energy (a ball at the edge of a cliff) and kinetic energy (a rolling ball). The picture also shows thermal energy (a hot coffee cup), chemical energy (a battery), radiant energy (the Sun), electrical energy (lightning) and nuclear energy (an atomic nucleus). The picture is schematic, not to scale." style="max-width:100%;font-size:24px">
+<svg data-fig="energialajit" viewBox="0 0 600 396" role="img" aria-label="Schematic diagram: forms of energy with examples. Mechanical energy is potential energy (a ball on top of a stand) and kinetic energy (a rolling ball). The picture also shows thermal energy (a hot coffee cup), chemical energy (a battery), radiant energy (the Sun), electrical energy (lightning) and nuclear energy (an atomic nucleus). The picture is schematic, not to scale." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-1-energialajit.webp" x="0" y="-1.2" width="600" height="401.2" preserveAspectRatio="none"/>
   <foreignObject x="46" y="5.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{mechanical energy}$</div></foreignObject>
   <foreignObject x="99" y="67.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$h$</div></foreignObject>
@@ -145,7 +145,7 @@ A skateboarder starts from rest at the edge of a half-pipe. At the edge her pote
 
 At the bottom the potential energy is zero and the kinetic energy is $E_\text{k} = 0.72\,\text{kJ}$.
 
-We want the amount of mechanical energy $E_\text{thermal}$ that friction changes into thermal energy during the slide.
+We want the thermal energy $E_\text{thermal}$ into which friction changes mechanical energy during the slide.
 
 <!-- vaihe -->
 

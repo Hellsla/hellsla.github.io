@@ -101,7 +101,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Electricity production must match consumption **at every moment**.",
+     "p": "Electricity production and imports must match consumption **at every moment**.",
      "f": false
     },
     {

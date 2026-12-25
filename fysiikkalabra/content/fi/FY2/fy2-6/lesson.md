@@ -78,7 +78,7 @@ Vesi, tuuli ja auringonsäteily ovat uusiutuvia: ne eivät lopu käytettäessä.
 <figure class="unit-photo"><img src="pics/fy2/summa-wind-turbines.webp" alt="Valkoisia tuulivoimaloita meren rannalla sinistä taivasta vasten."><figcaption>Summan tuulivoimapuiston voimaloita Haminassa. Tuulivoimala muuttaa tuulen liike-energiaa sähköksi.</figcaption></figure>
 
 ### Kolme ominaisuutta: miten voimala toimii verkossa
-Sähköä ei voi varastoida suuria määriä suoraan verkkoon, joten tuotannon on vastattava kulutusta joka hetki. Siksi voimaloita kuvataan sen mukaan, kuinka niiden tehoon voi vaikuttaa. Ryhmät ovat hyödyllisiä ominaisuuksia, eivät toisensa poissulkevia luokkia: vesivoima on hyvin säädettävää mutta riippuu myös sateista.
+Sähköä ei voi varastoida suuria määriä suoraan verkkoon, joten tuotannon ja tuonnin on joka hetki katettava kulutus, vienti ja verkon häviöt. Myös sähkövarastot voivat tasata eroa. Jos sähköä on liian vähän, verkon taajuus laskee alle $50\,\text{Hz}$:n, ja tehoa on lisättävä heti. Siksi voimaloita kuvataan sen mukaan, kuinka niiden tehoon voi vaikuttaa. Ryhmät ovat hyödyllisiä ominaisuuksia, eivät toisensa poissulkevia luokkia: vesivoima on hyvin säädettävää mutta riippuu myös sateista.
 
 | Ominaisuus | Tyypillisiä voimaloita | Teho |
 |---|---|---|
@@ -160,7 +160,7 @@ Siis $E = 2{,}0\,\text{MW} \cdot 3\,\text{h} = 6{,}0\,\text{MWh}$.
 ```
 
 ### Nimellisteho ja keskiteho
-Voimalan nimellisteho on suurin teho, jolla se voi toimia. Tuulivoimala ei tuota nimellisteholla koko vuotta, koska tuuli vaihtelee. Keskiteho on vuoden aikana tuotettu energia jaettuna vuoden tuntimäärällä. Keskiteho jaettuna nimellisteholla kertoo, kuinka suuri osa nimellistehosta on keskimäärin käytössä.
+Voimalan nimellisteho on suurin teho, jolla se voi toimia. Tuulivoimala ei tuota nimellisteholla koko vuotta, koska tuuli vaihtelee. Keskiteho on vuoden aikana tuotettu energia jaettuna vuoden tuntimäärällä. Keskiteho jaettuna nimellisteholla on kapasiteettikerroin. Se kertoo, kuinka suuri osa nimellistehosta on keskimäärin käytössä.
 
 Kuvassa keskitehon viivan alle jäävä ala on yhtä suuri kuin käyrän alle jäävä ala: kumpikin on vuoden energia.
 

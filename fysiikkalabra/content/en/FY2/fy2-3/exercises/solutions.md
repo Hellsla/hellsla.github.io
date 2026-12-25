@@ -150,7 +150,7 @@ The slope is not the total energy, because the total energy is read from the hei
 ## fy2-3-L1-08
 **Given:** energy $E = 3.6\,\text{MJ}$, time $t = 2.0\,\text{min}$
 **Find:** average power $P$ in kilowatts
-**Principle:** The motor transforms energy steadily, so power is the energy divided by time. The units are first converted to joules and seconds.
+**Principle:** Average power is the energy transformed divided by the time; the energy does not need to be transformed steadily. The units are first converted to joules and seconds.
 **Formula:** $P = \dfrac{E}{t}$
 **Conversions:** $3.6\,\text{MJ} = 3.6 \cdot 10^{6}\,\text{J}$ and $2.0\,\text{min} = 2.0 \cdot 60\,\text{s} = 120\,\text{s}$. Finally $1\,\text{W} = 10^{-3}\,\text{kW}$.
 **Substitution:** $P = \dfrac{3.6 \cdot 10^{6}\,\text{J}}{120\,\text{s}} = 30\,000\,\text{J/s} = 30\,000\,\text{W} = 30\,000 \cdot 10^{-3}\,\text{kW} = 30\,\text{kW}$
@@ -297,7 +297,7 @@ When the time is halved and the energy stays the same, the power doubles. The po
 **Formula:** $P = \dfrac{\Delta E}{\Delta t}$, so $\Delta E = P\,\Delta t$
 **Conversions:** $P = 5.0 \cdot 735.5\,\text{W} = 3677.5\,\text{W}$ and $\Delta t = 30 \cdot 60\,\text{s} = 1800\,\text{s}$. Finally $1\,\text{MJ} = 10^{6}\,\text{J}$.
 **Substitution:** $\Delta E = 3677.5\,\text{W} \cdot 1800\,\text{s} = 6\,619\,500\,\text{J} \approx 6.6\,\text{MJ}$
-**Answer:** The motor delivers about $6.6\,\text{MJ}$ of mechanical energy. The value $735.5\,\text{W}$ of the horsepower is from the MAFY table (unit conversions); tables differ slightly, and an answer within about $\pm 4\,\%$ is accepted.
+**Answer:** The motor delivers about $6.6\,\text{MJ}$ of mechanical energy. The value $735.5\,\text{W}$ of the horsepower is from the MAFY table (unit conversions); tables differ slightly.
 **Reasonableness:** A rough estimate: $3.7\,\text{kW} \cdot 1800\,\text{s} \approx 6.7\,\text{MJ}$. The power is about $3.7\,\text{kW}$, almost twice the power of a kettle, and in half an hour about $1.8\,\text{kWh}$ is converted, which is a sensible amount.
 
 ## fy2-3-L1-10

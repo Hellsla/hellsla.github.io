@@ -367,9 +367,6 @@ $$
 - Osuus lasketaan kulutuksesta, vaikka kysytään kotimaista tuotantoa.
 - Kello $3$:n tilanne tulkitaan tuonniksi, koska kulutus on pienempi kuin tuotanto.
 
-### Hyväksytään myös
-- Osuuden laskeminen kulutuksesta, kun se sanotaan selvästi (kello $3$ noin $55\,\%$, kello $18$ noin $7\,\%$).
-
 ## fy2-k7
 
 ### a)

@@ -1,6 +1,6 @@
 [
   {
     "q": "Why is wind power not enough alone to keep the electricity grid running, even if there were very many wind turbines? Use the words weather-dependent and controllable.",
-    "a": "Wind power is weather-dependent: its power varies with the wind and cannot be increased as needed. In the grid, production must match consumption at every moment, so highly controllable production, such as hydropower, and steady base load are also needed."
+    "a": "Wind power is weather-dependent: its power varies with the wind and cannot be increased as needed. In the grid, production and imports must match consumption at every moment, so highly controllable production, such as hydropower, and steady base load are also needed."
   }
 ]

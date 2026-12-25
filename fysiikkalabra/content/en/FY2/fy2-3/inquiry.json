@@ -472,7 +472,7 @@
         "I give two ways: for example a lower power or a shorter usage time.",
         "I mention standby or a small device that is on for a long time."
       ],
-      "model": "An electricity bill is the energy consumed in kilowatt-hours times the price, and energy is power times time. So a high power for a short time, like a hair dryer, and a low power for a long time, like a device on standby, can consume the same amount. Consumption can be reduced by choosing a low-power device, for example an $8\\,\\text{W}$ LED lamp instead of a $60\\,\\text{W}$ incandescent bulb, or by shortening the time by switching off lights and devices that are not in use. Standby can be cut off with the power switch.",
+      "model": "The part of an electricity bill that depends on consumption is the energy consumed in kilowatt-hours times the price, and energy is power times time. So a high power for a short time, like a hair dryer, and a low power for a long time, like a device on standby, can consume the same amount. Consumption can be reduced by choosing a low-power device, for example an $8\\,\\text{W}$ LED lamp instead of a $60\\,\\text{W}$ incandescent bulb, or by shortening the time by switching off lights and devices that are not in use. Standby can be cut off with the power switch.",
       "optional": true
     },
     {

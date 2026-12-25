@@ -80,7 +80,7 @@ Water, wind and solar radiation are renewable: they do not run out when used. Bi
 <figure class="unit-photo"><img src="pics/fy2/summa-wind-turbines.webp" alt="White wind turbines on the seashore against a blue sky."><figcaption>Turbines of the Summa wind farm in Hamina, Finland. A wind turbine turns the kinetic energy of the wind into electricity.</figcaption></figure>
 
 ### Three properties: how a power plant works in the grid
-Large amounts of electricity cannot be stored directly in the grid, so production must match consumption at every moment. This is why power plants are described by how their output can be influenced. The groups are useful properties, not categories that exclude each other: hydropower is highly controllable but also depends on rainfall.
+Large amounts of electricity cannot be stored directly in the grid, so at every moment production and imports must cover consumption, exports and grid losses. Electricity storage can also even out the difference. If there is too little electricity, the grid frequency drops below $50\,\text{Hz}$, and power has to be added at once. This is why power plants are described by how their output can be influenced. The groups are useful properties, not categories that exclude each other: hydropower is highly controllable but also depends on rainfall.
 
 | Property | Typical power plants | Power |
 |---|---|---|
@@ -162,7 +162,7 @@ So $E = 2.0\,\text{MW} \cdot 3\,\text{h} = 6.0\,\text{MWh}$.
 ```
 
 ### Rated power and average power
-The rated power of a power plant is the highest power at which it can operate. A wind turbine does not produce at rated power all year, because the wind varies. The average power is the energy produced during the year divided by the number of hours in the year. The average power divided by the rated power tells you what fraction of the rated power is used on average.
+The rated power of a power plant is the highest power at which it can operate. A wind turbine does not produce at rated power all year, because the wind varies. The average power is the energy produced during the year divided by the number of hours in the year. The average power divided by the rated power is the capacity factor. It tells you what fraction of the rated power is used on average.
 
 In the figure the area under the average-power line equals the area under the curve: each is the energy of the year.
 

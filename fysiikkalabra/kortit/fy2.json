@@ -155,7 +155,7 @@
   {
    "id": "fy2-hiilinielu",
    "moduuli": "FY2",
-   "luku": "fy2-8",
+   "luku": null,
    "aihe": "fy2-ilmastonmuutos",
    "kasite": "Hiilinielu",
    "maaritelma": "Järjestelmä, joka sitoo ilmakehästä hiilidioksidia enemmän kuin vapauttaa sitä."
@@ -163,7 +163,7 @@
   {
    "id": "fy2-takaisinkytkenta",
    "moduuli": "FY2",
-   "luku": "fy2-8",
+   "luku": null,
    "aihe": "fy2-ilmastonmuutos",
    "kasite": "Takaisinkytkentä",
    "maaritelma": "Muutos käynnistää vaikutuksen, joka voi vahvistaa tai heikentää alkuperäistä muutosta."
@@ -438,7 +438,7 @@
    "luku": "fy2-5",
    "aihe": "fy2-hyotysuhde-ja-lampoarvo",
    "kasite": "Palamisenergia",
-   "maaritelma": "Polttoaineesta vapautuva määrä voidaan laskea massan ja lämpöarvon avulla.",
+   "maaritelma": "Polttoaineen palaessa vapautuva energia. Se lasketaan massan ja lämpöarvon avulla.",
    "kaava": "E = Hm",
    "kaava_puhe": "E on H kertaa m"
   },
@@ -573,7 +573,7 @@
   {
    "id": "fy2-maalampo",
    "moduuli": "FY2",
-   "luku": "fy2-6",
+   "luku": null,
    "aihe": "fy2-tuotantotavat",
    "kasite": "Maalämpö",
    "maaritelma": "Maaperään tai kallioon varastoitunutta lämpöenergiaa siirretään rakennusten lämmitykseen."
@@ -581,7 +581,7 @@
   {
    "id": "fy2-geoterminen-energia",
    "moduuli": "FY2",
-   "luku": "fy2-6",
+   "luku": null,
    "aihe": "fy2-tuotantotavat",
    "kasite": "Geoterminen energia",
    "maaritelma": "Maan sisäisestä lämmöstä peräisin olevaa energiaa hyödynnetään lämmön- tai sähköntuotannossa."
@@ -645,7 +645,7 @@
   {
    "id": "fy2-energiajarjestelma",
    "moduuli": "FY2",
-   "luku": "fy2-7",
+   "luku": null,
    "aihe": "fy2-energiajarjestelma",
    "kasite": "Energiajärjestelmä",
    "maaritelma": "Kokonaisuus, johon kuuluvat energian tuotanto, siirto, varastointi ja kulutus."

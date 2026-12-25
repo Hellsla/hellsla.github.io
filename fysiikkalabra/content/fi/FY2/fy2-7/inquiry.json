@@ -145,7 +145,7 @@
    "title": "Sähköverkko ja kaukolämpö rinnakkain",
    "source": "statistics",
    "source_note": "Energiateollisuus, Sähkövuosi 2024 ja Kaukolämpötilasto 2024 (luvut pyöristetty)",
-   "text": "Taulukossa on sähköverkon ja kaukolämpöverkon häviö vuonna 2024. Sähköverkon häviö on noin $4\\,\\%$ sähkön kulutuksesta, jota käytetään tässä verkon lähtevänä energiana; kaukolämmön luku on edellisestä aineistosta. Sähkön luvut ovat pyöristettyjä.\n\n| | Lähtö (TWh) | Häviö (TWh) | Osuus (%) |\n|---|---|---|---|\n| Sähköverkko | $83$ | $3$ | $4$ |\n| Kaukolämpöverkko | $36{,}0$ | $3{,}3$ | $9{,}2$ |\n\nVertaa häviötä energiana ja osuutena lähtevästä energiasta.",
+   "text": "Taulukossa on sähköverkon ja kaukolämpöverkon häviö vuonna 2024. Sähköverkon häviö on noin $4\\,\\%$ sähkön kulutuksesta, jota käytetään tässä verkon lähtevänä energiana, koska kulutukseen kuuluvat myös häviöt; kaukolämmön luku on edellisestä aineistosta. Sähkön luvut ovat pyöristettyjä.\n\n| | Lähtö (TWh) | Häviö (TWh) | Osuus (%) |\n|---|---|---|---|\n| Sähköverkko | $83$ | $3$ | $4$ |\n| Kaukolämpöverkko | $36{,}0$ | $3{,}3$ | $9{,}2$ |\n\nVertaa häviötä energiana ja osuutena lähtevästä energiasta.",
    "question": {
     "type": "choice",
     "prompt": "Mikä päätelmä taulukosta on oikea?",
@@ -184,7 +184,7 @@
      {
       "text": "Kun jännite kasvaa, saman tehon siirrossa häviävä teho pienenee, ja häviö pienenee paljon enemmän kuin jännite kasvaa.",
       "correct": true,
-      "feedback": "Oikein. Jännite kasvaa $20\\,\\text{kV}$:sta $400\\,\\text{kV}$:iin eli $20$-kertaiseksi, mutta häviävä teho pienenee $0{,}80\\,\\text{MW}$:sta $0{,}0020\\,\\text{MW}$:iin eli $400$ kertaa pienemmäksi: $0{,}80 : 0{,}0020 = 400$. Jännitteellä $20\\,\\text{kV}$ häviää $8{,}0\\,\\%$ siirrettävästä $10\\,\\text{MW}$:n tehosta, jännitteellä $400\\,\\text{kV}$ vain $0{,}020\\,\\%$."
+      "feedback": "Oikein. Jännite kasvaa $20\\,\\text{kV}$:sta $400\\,\\text{kV}$:iin eli $20$-kertaiseksi, mutta häviävä teho pienenee $0{,}80\\,\\text{MW}$:sta $0{,}0020\\,\\text{MW}$:iin eli $400$. osaan: $0{,}80 : 0{,}0020 = 400$. Jännitteellä $20\\,\\text{kV}$ häviää $8{,}0\\,\\%$ siirrettävästä $10\\,\\text{MW}$:n tehosta, jännitteellä $400\\,\\text{kV}$ vain $0{,}020\\,\\%$."
      },
      {
       "text": "Häviävä teho kasvaa, kun jännite kasvaa, koska korkea jännite on voimakkaampaa.",
@@ -192,7 +192,7 @@
      },
      {
       "text": "Häviävä teho pienenee samassa suhteessa kuin jännite kasvaa, joten kaksinkertainen jännite puolittaa häviön.",
-      "feedback": "Jännite kasvaa $20$-kertaiseksi, mutta häviö pienenee $400$ kertaa pienemmäksi, ei $20$ kertaa pienemmäksi. Häviö pienenee siis paljon nopeammin kuin jännite kasvaa."
+      "feedback": "Jännite kasvaa $20$-kertaiseksi, mutta häviö pienenee $400$. osaan eikä vain $20$. osaan. Häviö pienenee siis paljon nopeammin kuin jännite kasvaa."
      },
      {
       "text": "Häviö on kaikilla jännitteillä käytännössä yhtä suuri, koska teho on sama.",
@@ -328,7 +328,7 @@
      "feedback": "Siirretty energia on sama, mutta häviö ei ole. Eristyksen paksuus vaikuttaa siihen, kuinka paljon lämpöä karkaa ympäristöön matkalla."
     },
     {
-     "text": "Kumpikaan putki ei häviä, koska vesi pysyy putkessa.",
+     "text": "Kummassakaan putkessa ei ole häviötä, koska vesi pysyy putkessa.",
      "figure": "fy2-7/opt-pipe-none",
      "feedback": "Vesi pysyy putkessa, mutta siitä siirtyy energiaa lämpönä putken seinän ja eristeen läpi ympäristöön. Siksi kaukolämpöverkon häviö on noin $9\\,\\%$."
     }
@@ -398,7 +398,7 @@
     "Selitin, että energia otetaan varastoon silloin kun sitä on liikaa ja otetaan käyttöön myöhemmin.",
     "Sanoin, että osa energiasta muuttuu muunnoksissa lämmöksi, joten häviö on siirtohäviön kaltainen."
    ],
-   "model": "Yöllä syntyvä ylimääräinen tuulisähkö voidaan viedä varastoon. Akussa energia varastoituu kemialliseksi energiaksi, pumppuvoimalassa vesi pumpataan ylempään altaaseen ja energia varastoituu veden potentiaalienergiaksi, ja lämpövarastossa kuuma vesi säilyttää lämpöenergiaa. Päivällä energia otetaan varastosta takaisin käyttöön, joten energiaa on siirretty ajassa. Varastoinnissa energia muunnetaan toiseen lajiin ja takaisin, ja jokaisessa muunnoksessa osa muuttuu lämmöksi ympäristöön. Siksi takaisin saatu energia on viedystä pienempi, ja ero on häviö, kuten siirtohäviössä."
+   "model": "Yöllä syntyvä ylimääräinen tuulisähkö voidaan viedä varastoon. Akussa energia varastoituu kemialliseksi energiaksi, pumppuvoimalassa vesi pumpataan ylempään altaaseen ja energia varastoituu veden potentiaalienergiaksi, ja lämpövarastossa kuuma vesi säilyttää lämpöenergiaa. Päivällä energia otetaan varastosta takaisin käyttöön, joten energiaa on siirretty ajassa. Varastoinnissa energia muunnetaan toiseen lajiin ja takaisin, ja todellisissa muunnoksissa osa muuttuu lämpöenergiaksi, joka siirtyy ympäristöön. Siksi takaisin saatu energia on viedystä pienempi, ja ero on häviö, kuten siirtohäviössä."
   },
   {
    "id": "lahtolippu",
