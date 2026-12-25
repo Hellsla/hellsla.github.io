@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5f3bddec7ca117cf
+CONTENT-HASH: aa6e6226210f0f4a
 
 ## Blocking
 None.
@@ -10,8 +10,10 @@ None.
 - inquiry.json `tarkistus-3` prompt: "Selitä myös, miksi … vaikka potentiaalienergia riippuu?" is an imperative ending in a question mark — use a full stop.
 
 ## Checked
-- Packet read through the sim-spec: path, slot goals, two predictions with option feedback, two experiments, conclusion, 7-stage example, error task, transfer, checks, exit ticket.
+- Packet read through the sim-spec: path, slot goals, predictions and option feedback, experiments, conclusion, staged example, error and transfer tasks, checks, exit ticket.
 - Each experiment varies one quantity and can refute its prediction.
-- Selkeä suomi: short sentences; konservatiivinen, potentiaalienergia and kohtisuora are explained where used.
-- Captures opened (fi-easy): contact-1 to 3 and lab-1280; figures legible, no clipping seen.
-- Not checked: the packet says check_lesson.py had not been run; I did not run it or drive the simulation; theory, tarkista and exercise-solution 1280 px captures not opened; exercise set not reviewed.
+- Selkeä suomi: short sentences; konservatiivinen and kohtisuora explained where used.
+- Howto sentences on the force and speed arrows are clear and match the captures.
+- Captures opened (fi-easy): contact-1 and 2, sim-t50-390, lab-1280; arrows unclipped, figures legible.
+- The packet says check_lesson.py had not been run; I did not run it. The simulation was driven only on the Finnish preview (shared code).
+- Exercise set not reviewed.
