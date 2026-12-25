@@ -22,7 +22,7 @@
 **Annettu:** kuvasta luetut energiat kohdissa A ja C: $E_\text{p,A} = 700\,\text{J}$, $E_\text{k,A} = 0\,\text{J}$, $E_\text{p,C} = 0\,\text{J}$ ja $E_\text{k,C} = 500\,\text{J}$
 **Kysytty:** lämpöenergiaksi muuttunut energia $E_\text{lämpö}$ kohtien A ja C välillä yksikössä $\text{J}$
 **Periaate:** Skeittari, half-pipe ja ilma muodostavat eristetyn systeemin, joten energia säilyy: $E_\text{alussa} = E_\text{lopussa}$. Kitka muuttaa osan mekaanisesta energiasta lämpöenergiaksi. Siksi lopussa energiaa on mekaanisena energiana ja lämpöenergiana.
-**Kuvaajan lukeminen:** Kohdassa A on vain sininen potentiaalienergian pylväs. Sen yläreuna on ruudukon viivalla $700\,\text{J}$. Liike-energiaa ei ole, koska skeittari on levossa. Kohdassa C on vain oranssi liike-energian pylväs. Sen yläreuna on viivalla $500\,\text{J}$. Potentiaalienergiaa ei ole, koska pohja on nollataso. Kohdan B pylväitä ei tarvita.
+**Kuvaajan lukeminen:** Kohdassa A on vain vihreä potentiaalienergian pylväs. Sen yläreuna on ruudukon viivalla $700\,\text{J}$. Liike-energiaa ei ole, koska skeittari on levossa. Kohdassa C on vain oranssi liike-energian pylväs. Sen yläreuna on viivalla $500\,\text{J}$. Potentiaalienergiaa ei ole, koska pohja on nollataso. Kohdan B pylväitä ei tarvita.
 **Kaava:** $E_\text{alussa} = E_\text{lopussa}$, eli $$ \begin{aligned} E_\text{p,A} + E_\text{k,A} &= E_\text{p,C} + E_\text{k,C} \\ &+ E_\text{lämpö} \end{aligned} $$, joten $$ \begin{aligned} E_\text{lämpö} &= (E_\text{p,A} + E_\text{k,A}) \\ &- (E_\text{p,C} + E_\text{k,C}) \end{aligned} $$
 **Muunnokset:** Kaikki energiat ovat jouleina, joten muunnoksia ei tarvita.
 **Sijoitus:** $$

@@ -60,7 +60,7 @@
         {
           "text": "The potential energy is zero and the kinetic energy is $981\\,\\text{J}$.",
           "figure": "fy2-1/opt-ek-all",
-          "feedback": "The values of the model support this: in a frictionless half-pipe the potential energy changes completely into kinetic energy at the bottom, and the sum $E_\\text{p} + E_\\text{k}$ stays $981\\,\\text{J}$.",
+          "feedback": "This is just what happens in the model: in a frictionless half-pipe the potential energy changes completely into kinetic energy at the bottom, and the sum $E_\\text{p} + E_\\text{k}$ stays $981\\,\\text{J}$.",
           "correct": true
         },
         {
@@ -99,7 +99,7 @@
         },
         {
           "text": "Friction changes mechanical energy into thermal energy, and the total energy stays the same.",
-          "feedback": "The values of the model support this: in the graph the red thermal energy grows exactly as much as the blue and orange together decrease, and the top edge stays horizontal.",
+          "feedback": "This is just what happens in the model: in the graph the red thermal energy grows exactly as much as the green and orange together decrease, and the top edge stays horizontal.",
           "correct": true
         },
         {
@@ -266,6 +266,20 @@
           }
         ]
       }
+    },
+    {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "How large a share of the energy is transformed in time?",
+      "prompt": "Choose *small friction*. Investigate whether the starting height affects how large a share of the initial energy has turned into thermal energy in eight seconds. Decide yourself which starting heights you choose (at least three), calculate the share $E_\\text{thermal} : E$ as a percentage and explain the result with what *Model assumptions* says about friction.",
+      "model": "I kept the friction and the time $t = 8.0\\,\\text{s}$ the same and changed only the starting height. When $h_0 = 1.0\\,\\text{m}$, the thermal energy was $337\\,\\text{J}$ and the total energy $491\\,\\text{J}$, so the share was about $69\\,\\%$. When $h_0 = 2.0\\,\\text{m}$, the numbers were $512\\,\\text{J}$ and $981\\,\\text{J}$, that is, about $52\\,\\%$. When $h_0 = 3.0\\,\\text{m}$, the numbers were $613\\,\\text{J}$ and $1472\\,\\text{J}$, that is, about $42\\,\\%$. A skateboarder who starts higher produces more thermal energy, but its share of the initial energy is smaller. In the model friction turns the same amount of energy into thermal energy on every metre, so the thermal energy tells the distance travelled. When the initial energy triples, the distance travelled in the same time grows only about $1.8$ times ($613 : 337$). The numbers are values of the model, not measurements.",
+      "criteria": [
+        "I changed only the starting height and kept the friction and the time the same.",
+        "I calculated the share $E_\\text{thermal} : E$ for at least three starting heights.",
+        "I explained the result by saying that friction turns the same amount of energy into thermal energy on every metre."
+      ]
     },
     {
       "id": "data",

@@ -1,11 +1,11 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). Energy colours as in the page's figures and
-simulation: potential blue, kinetic light orange, thermal red and hatched."""
+simulation: potential green, kinetic orange, thermal red and hatched."""
 import math
 import pathlib
 import importlib.util
-from figlib import Fig, INK, MUTED, WHITE, SAND, SAND_DARK, ALUMINIUM, METAL_EDGE, COPPER, GLASS, HOT, HOT_LIGHT, COLD, HEAT_LIGHT, IRON, n
+from figlib import Fig, INK, MUTED, WHITE, SAND, SAND_DARK, ALUMINIUM, METAL_EDGE, COPPER, GLASS, HOT, HOT_LIGHT, COLD, HEAT_LIGHT, HEAT, GOOD, IRON, n
 
-POT, KIN, THM = COLD, HEAT_LIGHT, HOT
+POT, KIN, THM = GOOD, HEAT, HOT
 
 
 def _page():

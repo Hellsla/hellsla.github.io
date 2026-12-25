@@ -1,15 +1,15 @@
 """Figures of this lesson (scripts/figlib.py); `python scripts/figures.py fy2-1` writes them into lesson.md.
-Colours: the energy forms keep the colours of the simulation (potential blue, kinetic light orange, thermal red, hatched);
+Colours: the energy forms keep the colours of the simulation (potential green, kinetic orange, thermal red, hatched);
 materials and arrows follow NOTES.md §3."""
 import math
 from figlib import (Fig, Axes, INK, MUTED, WHITE, GLASS, HEAT_LIGHT, HEAT, HOT, HOT_LIGHT, COLD, ALUMINIUM, METAL_EDGE,
-                    IRON, COPPER, SAND, SAND_DARK, GRAIN, n, fi)
+                    IRON, COPPER, SAND, SAND_DARK, GRAIN, GOOD, n, fi)
 from figlib import PAPER
 import herolib as H
 from figlib import COLD_LIGHT, ICE, RULE_LIGHT
 from herolib import grad
 
-POT, KIN, THM = COLD, HEAT_LIGHT, HOT          # potential, kinetic and thermal energy: the same colours as in the simulation
+POT, KIN, THM = GOOD, HEAT, HOT          # potential, kinetic and thermal energy: the same colours as in the simulation
 
 
 def hero():

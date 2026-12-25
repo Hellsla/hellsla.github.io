@@ -60,7 +60,7 @@
         {
           "text": "Potentiaalienergia on nolla ja liike-energia on $981\\,\\text{J}$.",
           "figure": "fy2-1/opt-ek-all",
-          "feedback": "Mallin arvot tukevat tätä: kitkattomassa half-pipessä potentiaalienergia muuttuu pohjalla kokonaan liike-energiaksi, ja summa $E_\\text{p} + E_\\text{k}$ pysyy $981\\,\\text{J}$:na.",
+          "feedback": "Mallissa käy juuri näin: kitkattomassa half-pipessä potentiaalienergia muuttuu pohjalla kokonaan liike-energiaksi, ja summa $E_\\text{p} + E_\\text{k}$ pysyy $981\\,\\text{J}$:na.",
           "correct": true
         },
         {
@@ -99,7 +99,7 @@
         },
         {
           "text": "Kitka muuttaa mekaanista energiaa lämpöenergiaksi, ja kokonaisenergia pysyy samana.",
-          "feedback": "Mallin arvot tukevat tätä: kuvaajassa punainen lämpöenergia kasvaa juuri sen verran kuin sininen ja oranssi yhdessä pienenevät, ja yläreuna pysyy vaakasuorana.",
+          "feedback": "Mallissa käy juuri näin: kuvaajassa punainen lämpöenergia kasvaa juuri sen verran kuin vihreä ja oranssi yhdessä pienenevät, ja yläreuna pysyy vaakasuorana.",
           "correct": true
         },
         {
@@ -266,6 +266,20 @@
           }
         ]
       }
+    },
+    {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Kuinka suuri osa energiasta ehtii muuttua?",
+      "prompt": "Valitse *pieni kitka*. Tutki, vaikuttaako alkukorkeus siihen, kuinka suuri osa alkuenergiasta on muuttunut lämpöenergiaksi kahdeksassa sekunnissa. Päätä itse, mitkä alkukorkeudet valitset (vähintään kolme), laske osuus $E_\\text{lämpö} : E$ prosentteina ja selitä tulos sen avulla, mitä *Mallin oletukset* kertoo kitkasta.",
+      "model": "Pidin kitkan ja ajan $t = 8{,}0\\,\\text{s}$ samoina ja muutin vain alkukorkeutta. Kun $h_0 = 1{,}0\\,\\text{m}$, lämpöenergiaa oli $337\\,\\text{J}$ ja kokonaisenergiaa $491\\,\\text{J}$, joten osuus oli noin $69\\,\\%$. Kun $h_0 = 2{,}0\\,\\text{m}$, luvut olivat $512\\,\\text{J}$ ja $981\\,\\text{J}$ eli noin $52\\,\\%$. Kun $h_0 = 3{,}0\\,\\text{m}$, luvut olivat $613\\,\\text{J}$ ja $1472\\,\\text{J}$ eli noin $42\\,\\%$. Korkeammalta lähtevä skeittari tuottaa enemmän lämpöenergiaa, mutta sen osuus alkuenergiasta on pienempi. Mallissa kitka muuttaa jokaisella metrillä yhtä paljon energiaa lämpöenergiaksi, joten lämpöenergia kertoo kuljetun matkan. Kun alkuenergia kolminkertaistuu, matka kasvaa samassa ajassa vain noin $1{,}8$-kertaiseksi ($613 : 337$). Luvut ovat mallin arvoja, eivät mittauksia.",
+      "criteria": [
+        "Muutin vain alkukorkeutta ja pidin kitkan ja ajan samoina.",
+        "Laskin osuuden $E_\\text{lämpö} : E$ vähintään kolmella alkukorkeudella.",
+        "Selitin tuloksen sillä, että kitka muuttaa jokaisella metrillä yhtä paljon energiaa lämpöenergiaksi."
+      ]
     },
     {
       "id": "data",

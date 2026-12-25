@@ -5,12 +5,12 @@
 // done in total along the path travelled so far. The three are added up from their own values (nothing is subtracted from a total), so the
 // constant sum is a result of the motion. The motion is computed once for the chosen h0 and friction (RK4, step 2 ms, 16 s) and played back in
 // simulated time (time · speed), so the speed select changes only the pace and the "Hetki t" slider scrubs the same run.
-// Colour carries meaning: blue = potential, orange = kinetic, red (hatched) = thermal energy, in the scene, the bar, the chart and the legend.
+// Colour carries meaning: green = potential, orange = kinetic, red (hatched) = thermal energy, in the scene, the bar, the chart and the legend.
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
   const g = 9.81, M = 50, HR = 3.0, LR = 4.5, A = 2 * HR / (LR * LR), DT = 0.002, T = 16, N = Math.round(T / DT);
   const MU = [0, 0.04, 0.10];
-  const COL = { p: [25, 113, 194], k: [255, 192, 120], th: [201, 42, 42], ink: [31, 41, 51], muted: [107, 116, 128] };
+  const COL = { p: [43, 138, 62], k: [232, 89, 12], th: [201, 42, 42], ink: [31, 41, 51], muted: [107, 116, 128] };
   const SC = { x: 6, y: 6, w: 376, h: 252 }, SX = (xm) => 194 + 38 * xm, SY = (hm) => 212 - 38 * hm;      // scene panel, pixels per metre 38
   const BR = { x: 388, y: 6, w: 206, h: 252, ax: 444, y0: 226, per: 170 / 1500, bx: 452, bw: 36 };           // energy panel: axis, bar, 0…1500 J
   const CH = { x: 6, y: 266, w: 588, h: 128, x0: 60, x1: 490, y0: 360, per: 64 / 1500 };                    // chart panel: t 0…16 s, E 0…1500 J

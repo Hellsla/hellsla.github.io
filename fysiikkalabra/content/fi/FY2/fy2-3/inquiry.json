@@ -86,7 +86,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: lamppu ja hiustenkuivain",
-      "intro": "Testaa ennuste. Laite A on hiustenkuivain ($1800\\,\\text{W}$), joka on päällä $5\\,\\text{min}$. Laite B on lamppu ($10\\,\\text{W}$). Muuta vain lampun käyttöaikaa $t_\\text{B}$ ja kirjaa vähintään kolme mittausta: yksi, jossa lampun energia $E_\\text{B}$ on pienempi kuin kuivaimen energia $E_\\text{A}$, yksi, jossa se on suurempi, ja yksi, jossa ne ovat yhtä suuret. Hienosäädä aikaa tarvittaessa nuolinäppäimillä minuutti kerrallaan. Katso myös kuvaajaa.",
+      "intro": "Testaa ennuste. Laite A on hiustenkuivain ($1800\\,\\text{W}$), joka on päällä $5\\,\\text{min}$. Laite B on lamppu ($10\\,\\text{W}$). Muuta vain lampun käyttöaikaa $t_\\text{B}$ ja kirjaa simulaation lukemat vähintään kolmella käyttöajalla: yksi, jossa lampun energia $E_\\text{B}$ on pienempi kuin kuivaimen energia $E_\\text{A}$, yksi, jossa se on suurempi, ja yksi, jossa ne ovat yhtä suuret. Hienosäädä aikaa tarvittaessa nuolinäppäimillä minuutti kerrallaan. Katso myös kuvaajaa.",
       "initial": {
         "A": "kuivain",
         "tA": 5,
@@ -192,7 +192,7 @@
       "type": "experiment",
       "title": "Koe 2: kilowattitunti",
       "optional": true,
-      "intro": "Laite A on vedenkeitin ($2000\\,\\text{W}$). Muuta vain sen käyttöaikaa $t_\\text{A}$ ja kirjaa vähintään kolme mittausta. Katso energiaa $E_\\text{A}$ kilowattitunteina.",
+      "intro": "Laite A on vedenkeitin ($2000\\,\\text{W}$). Muuta vain sen käyttöaikaa $t_\\text{A}$ ja kirjaa simulaation lukemat vähintään kolmella käyttöajalla. Katso energiaa $E_\\text{A}$ kilowattitunteina.",
       "initial": {
         "A": "keitin",
         "tA": 10,
@@ -261,12 +261,12 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Johtopäätös: teho ja aika",
-      "prompt": "Kirjoita mittaustesi ja kuvaajan perusteella: miksi $10\\,\\text{W}$:n lamppu voi muuntaa enemmän energiaa kuin $1800\\,\\text{W}$:n hiustenkuivain? Miten teho ja aika ratkaisevat yhdessä muuntuneen energian?",
+      "prompt": "Kirjoita simulaation lukemien ja kuvaajan perusteella: miksi $10\\,\\text{W}$:n lamppu voi muuntaa enemmän energiaa kuin $1800\\,\\text{W}$:n hiustenkuivain? Miten teho ja aika ratkaisevat yhdessä muuntuneen energian?",
       "model": "Teho kertoo, kuinka paljon energiaa muuntuu sekunnissa: kuivaimella $1800\\,\\text{J}$ ja lampulla $10\\,\\text{J}$. Muuntunut energia on teho kertaa aika, joten pieni teho riittää, kun aikaa on paljon. Kokeessa kuivain muunsi viidessä minuutissa $540\\,\\text{kJ}$, ja lampun energia oli yhtä suuri, kun $t_\\text{B} = 900\\,\\text{min} = 15\\,\\text{h}$. Pidemmällä käyttöajalla lamppu muuntaa enemmän: vuorokaudessa $864\\,\\text{kJ}$. Kuvaajassa lampun suora on loiva, koska teho on pieni, mutta se jatkuu pitkälle. Luvut ovat simulaation mallin arvoja nimellistehoista, eivät mittauksia.",
       "criteria": [
         "Sanoin, että teho on energia sekunnissa.",
         "Käytin yhtälöä $E = P\\,t$ ja otin ajan huomioon.",
-        "Perustelin mittauksillani, millä käyttöajalla lamppu muuntaa saman tai enemmän energiaa.",
+        "Perustelin simulaation lukemilla, millä käyttöajalla lamppu muuntaa saman tai enemmän energiaa.",
         "Muistin, että simulaation luvut ovat mallin arvoja."
       ],
       "after": [

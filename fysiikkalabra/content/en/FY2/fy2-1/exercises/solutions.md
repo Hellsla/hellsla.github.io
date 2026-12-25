@@ -22,7 +22,7 @@
 **Given:** energies read from the figure at points A and C: $E_\text{p,A} = 700\,\text{J}$, $E_\text{k,A} = 0\,\text{J}$, $E_\text{p,C} = 0\,\text{J}$ and $E_\text{k,C} = 500\,\text{J}$
 **Find:** energy changed into thermal energy $E_\text{thermal}$ between points A and C in $\text{J}$
 **Principle:** The skater, the half-pipe and the air form an isolated system, so energy is conserved: $E_\text{initial} = E_\text{final}$. Friction changes part of the mechanical energy into thermal energy, so at the end the energy is mechanical energy and thermal energy.
-**Reading the graph:** At point A there is only the blue potential-energy bar, and its top is at the gridline $700\,\text{J}$; there is no kinetic energy because the skater is at rest.
+**Reading the graph:** At point A there is only the green potential-energy bar, and its top is at the gridline $700\,\text{J}$; there is no kinetic energy because the skater is at rest.
 
 At point C there is only the orange kinetic-energy bar, and its top is at the line $500\,\text{J}$; there is no potential energy because the bottom is the zero level.
 

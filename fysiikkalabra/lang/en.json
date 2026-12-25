@@ -1189,7 +1189,7 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "huomautus": "The height of a bar is energy in joules: blue is potential, orange kinetic and red thermal energy.",
+      "huomautus": "The height of a bar is energy in joules: green is potential, orange kinetic and red thermal energy.",
       "rivi_1": "<strong>$t = {{t}}\\,\\text{s}$</strong>, height $h = {{h}}\\,\\text{m}$, speed $v = {{v}}\\,\\text{m/s}$<br>",
       "rivi_2": "$E_\\text{p} = {{ep}}\\,\\text{J}$, $E_\\text{k} = {{ek}}\\,\\text{J}$, $E_\\text{thermal} = {{el}}\\,\\text{J}$<br>",
       "rivi_3": "Total <strong>$E_\\text{p} + E_\\text{k} + E_\\text{thermal} = {{e}}\\,\\text{J}$</strong>",

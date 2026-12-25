@@ -86,7 +86,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: lamp and hair dryer",
-      "intro": "Test the prediction. Device A is a hair dryer ($1800\\,\\text{W}$) that is on for $5\\,\\text{min}$. Device B is a lamp ($10\\,\\text{W}$). Change only the usage time $t_\\text{B}$ of the lamp and record at least three measurements: one where the energy $E_\\text{B}$ of the lamp is smaller than the energy $E_\\text{A}$ of the dryer, one where it is greater, and one where they are equal. Fine-tune the time with the arrow keys one minute at a time if needed. Look at the graph too.",
+      "intro": "Test the prediction. Device A is a hair dryer ($1800\\,\\text{W}$) that is on for $5\\,\\text{min}$. Device B is a lamp ($10\\,\\text{W}$). Change only the usage time $t_\\text{B}$ of the lamp and record the readouts of the simulation at three or more usage times: one where the energy $E_\\text{B}$ of the lamp is smaller than the energy $E_\\text{A}$ of the dryer, one where it is greater, and one where they are equal. Fine-tune the time with the arrow keys one minute at a time if needed. Look at the graph too.",
       "initial": {
         "A": "kuivain",
         "tA": 5,
@@ -192,7 +192,7 @@
       "type": "experiment",
       "title": "Experiment 2: the kilowatt-hour",
       "optional": true,
-      "intro": "Device A is a kettle ($2000\\,\\text{W}$). Change only its usage time $t_\\text{A}$ and record at least three measurements. Look at the energy $E_\\text{A}$ in kilowatt-hours.",
+      "intro": "Device A is a kettle ($2000\\,\\text{W}$). Change only its usage time $t_\\text{A}$ and record the readouts of the simulation at three or more usage times. Look at the energy $E_\\text{A}$ in kilowatt-hours.",
       "initial": {
         "A": "keitin",
         "tA": 10,
@@ -261,12 +261,12 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Conclusion: power and time",
-      "prompt": "Write, based on your measurements and the graph: why can a $10\\,\\text{W}$ lamp transform more energy than a $1800\\,\\text{W}$ hair dryer? How do power and time together determine the energy transformed?",
+      "prompt": "Write, based on the readouts of the simulation and the graph: why can a $10\\,\\text{W}$ lamp transform more energy than a $1800\\,\\text{W}$ hair dryer? How do power and time together determine the energy transformed?",
       "model": "Power tells how much energy is transformed per second: $1800\\,\\text{J}$ for the dryer and $10\\,\\text{J}$ for the lamp. The energy transformed is power times time, so a small power is enough when there is a lot of time. In the experiment the dryer transformed $540\\,\\text{kJ}$ in five minutes, and the energy of the lamp was equal when $t_\\text{B} = 900\\,\\text{min} = 15\\,\\text{h}$. With a longer usage time the lamp transforms more: in a day $864\\,\\text{kJ}$. In the graph the line of the lamp is gentle because the power is small, but it continues a long way. The numbers are values of the simulation model calculated from rated powers, not measurements.",
       "criteria": [
         "I said in words that power is energy per second.",
         "I used the equation $E = P\\,t$ and took time into account.",
-        "I used my measurements to justify the usage time at which the lamp transforms the same amount of energy or more.",
+        "I used the readouts of the simulation to justify the usage time at which the lamp transforms the same amount of energy or more.",
         "I remembered that the numbers of the simulation are values of a model."
       ],
       "after": [

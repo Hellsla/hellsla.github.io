@@ -1175,7 +1175,7 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "huomautus": "Pylvään korkeus on energia jouleina: sininen potentiaali-, oranssi liike- ja punainen lämpöenergia.",
+      "huomautus": "Pylvään korkeus on energia jouleina: vihreä potentiaali-, oranssi liike- ja punainen lämpöenergia.",
       "rivi_1": "<strong>$t = {{t}}\\,\\text{s}$</strong>, korkeus $h = {{h}}\\,\\text{m}$, nopeus $v = {{v}}\\,\\text{m/s}$<br>",
       "rivi_2": "$E_\\text{p} = {{ep}}\\,\\text{J}$, $E_\\text{k} = {{ek}}\\,\\text{J}$, $E_\\text{lämpö} = {{el}}\\,\\text{J}$<br>",
       "rivi_3": "Yhteensä <strong>$E_\\text{p} + E_\\text{k} + E_\\text{lämpö} = {{e}}\\,\\text{J}$</strong>",
