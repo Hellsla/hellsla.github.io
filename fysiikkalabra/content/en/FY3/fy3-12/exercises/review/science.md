@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f1a7492763847102
+CONTENT-HASH: 5f7368261962b11e
 
 ## Blocking
 None.
 
 ## Polish
-- Figure catalogue entry of fy3-12/pick-wall-net — its reuse note still says "a thick arrow out and a thin arrow in", but the figure now has one arrow out — update the note (not shown to students).
+None.
 
 ## Checked
-- Delta review: the changed Principle of fy3-12-L3-01, the feedback of the correct option of L1-08 and the four option figures of L1-08 (generator code and descriptions; not opened as images). The rest was not re-read.
-- L3-01: conservation of energy gives decrease in internal energy = escaping energy Pt, and cmΔT applies because the phase does not change. Recomputed 1.4 · 36 000 / (4190 · 0.60) = 20.05 K, answer 20 K.
-- L1-08: the shorter feedback keeps "as a net amount" and agrees with the single arrow of the net figure; the solution still says that both sides emit thermal radiation.
-- L1-08: only the net option is correct; cold moving in, equal flows and flow only through a hole are all wrong, with right feedback.
-- All 19 stored numeric answers agree with the answers.py output within tolerance.
+- Delta review: the changed lines of L3-01 and L3-04, read with their tasks. The rest was not re-read.
+- L3-01: c is given in the task text, not in a table, so the correction is right; recomputed 20.05 K, answer 20 K.
+- L3-04: "intensity (power per unit area)" is the right quantity for 90 W/m², used the same way throughout the solution; the share a is reflected and 1 − a absorbed.
+- L3-04: recomputed 90 · 3.6 · 10¹² · 0.54 / 5.1 · 10¹⁴ = 0.343 W/m², answer 0.34.
 - Hash the same at the start and the end.

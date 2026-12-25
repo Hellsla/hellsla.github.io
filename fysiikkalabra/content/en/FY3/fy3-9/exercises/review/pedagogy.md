@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 20a0dd8590a2f61b
+CONTENT-HASH: bf0fd03e4a928f24
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/en/FY3/fy3-9/exercises/solutions.md:413 — the first point, 51 kPa off the line, is called one reading of a fluctuating gauge — state that the fluctuation is large at that pressure, or estimate it more generously.
+- content/en/FY3/fy3-9/exercises/solutions.md:313 — L3-05 has a table, not a graph, but the step says "Reading the graph" — write "Reading the table".
 
 ## Checked
-- Delta: wording on precision (nearest degree, nearest kilopascal) is clearer and correct.
-- Graph-reading answer now gives the accuracy reason for ±3 %.
-- Sealed-bag and bar unit sentences read well.
+- Delta: 0.6313 l consistent; final answer unchanged.
+- L3-05 "Find c)" now matches the task's part c) and its model answer.
+- Line-to-point distance wording reads correctly.
+- Kelvin conversion bracket is clearer.
+- Captures not opened.

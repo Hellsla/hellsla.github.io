@@ -60,7 +60,7 @@
         {
           "text": "Kaksinkertainen.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $70\\,{}^\\circ\\text{C}$:ssa $\\Delta l = 6{,}00\\,\\text{mm}$ ja $120\\,{}^\\circ\\text{C}$:ssa $12{,}0\\,\\text{mm}$. Lämpötilan muutos kasvoi $50\\,\\text{K}$:stä $100\\,\\text{K}$:iin eli kaksinkertaistui, ja niin kaksinkertaistui pituuden muutoskin."
+          "feedback": "Mallissa käy juuri näin: $70\\,{}^\\circ\\text{C}$:ssa $\\Delta l = 6{,}00\\,\\text{mm}$ ja $120\\,{}^\\circ\\text{C}$:ssa $12{,}0\\,\\text{mm}$. Lämpötilan muutos kasvoi $50\\,\\text{K}$:stä $100\\,\\text{K}$:iin eli kaksinkertaistui, ja niin kaksinkertaistui pituuden muutoskin."
         },
         {
           "text": "Alle kaksinkertainen, koska jo lämmenneen teräksen hiukkasvälit eivät enää kasva yhtä helposti.",
@@ -91,7 +91,7 @@
         {
           "text": "Kaksinkertainen.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: A pitenee $6{,}00\\,\\text{mm}$ ja B $12{,}0\\,\\text{mm}$, ja suhteellinen muutos $\\Delta l / l_0$ on molemmilla sama $0{,}0600\\,\\%$. Kaksi kertaa pidemmässä sauvassa on kaksi kertaa enemmän hiukkasvälejä, jotka kaikki kasvavat yhtä paljon."
+          "feedback": "Mallissa käy juuri näin: A pitenee $6{,}00\\,\\text{mm}$ ja B $12{,}0\\,\\text{mm}$, ja suhteellinen muutos $\\Delta l / l_0$ on molemmilla sama $0{,}0600\\,\\%$. Kaksi kertaa pidemmässä sauvassa on kaksi kertaa enemmän hiukkasvälejä, jotka kaikki kasvavat yhtä paljon."
         },
         {
           "text": "Puolet, koska pitkä sauva lämpenee hitaammin.",
@@ -176,8 +176,9 @@
           "label": "ΔT (K)"
         },
         {
-          "key": "dL",
-          "label": "Δl (m)"
+          "key": "dLmm",
+          "label": "Δl (mm)",
+          "decimals": 2
         }
       ],
       "min": 2
@@ -214,16 +215,32 @@
       "vary": "L0",
       "measure": [
         {
-          "key": "dL",
-          "label": "Δl (m)"
+          "key": "dLmm",
+          "label": "Δl (mm)",
+          "decimals": 2
         },
         {
-          "key": "rel",
-          "label": "Δl/l₀"
+          "key": "relPct",
+          "label": "Δl/l₀ (%)",
+          "decimals": 4
         }
       ],
       "min": 2,
       "optional": true
+    },
+    {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Kaksi sauvaa, sama piteneminen",
+      "prompt": "Vanhoissa heilurikelloissa käytettiin kahta metallia, jotta heilurin pituus ei muuttuisi lämpötilan mukana. Etsi simulaatiolla terässauvan ja alumiinisauvan alkupituudet, joilla sauvat pitenevät yhtä paljon, kun lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $70\\,{}^\\circ\\text{C}$:seen. Kirjaa kummankin $\\Delta l$. Ennusta sitten, ovatko muutokset yhtä suuret myös $-30\\,{}^\\circ\\text{C}$:ssa, ja tarkista. Mikä ehto alkupituuksien on täytettävä, ja miksi lämpötila ei vaikuta siihen? Mikä mallin oletus tähän tarvitaan?",
+      "model": "Esimerkiksi teräs $l_0 = 23\\,\\text{m}$ ja alumiini $l_0 = 12\\,\\text{m}$ pitenevät $70\\,{}^\\circ\\text{C}$:ssa kumpikin $13{,}8\\,\\text{mm}$. Lämpötilassa $-30\\,{}^\\circ\\text{C}$ kumpikin lyhenee $13{,}8\\,\\text{mm}$. Muutokset ovat yhtä suuret, kun $\\alpha_1 l_1 \\Delta T = \\alpha_2 l_2 \\Delta T$. Sama $\\Delta T$ supistuu pois, joten ehto on $\\alpha_1 l_1 = \\alpha_2 l_2$ eli $l_1/l_2 = \\alpha_2/\\alpha_1$ $= 23/12 \\approx 1{,}9$. Terässauvan on oltava noin $1{,}9$ kertaa niin pitkä kuin alumiinisauvan. Päättely toimii, koska malli pitää kertoimet $\\alpha$ vakioina. Oikeilla metalleilla $\\alpha$ muuttuu hieman lämpötilan mukana, joten muutokset ovat yhtä suuret vain likimain. Jos sauvat kiinnitetään niin, että toinen pidentää heiluria ja toinen lyhentää sitä yhtä paljon, heilurin pituus ei muutu.",
+      "criteria": [
+        "Löysin pituudet, joilla muutokset ovat yhtä suuret, ja kirjasin kummankin $\\Delta l$:n.",
+        "Johdin ehdon $\\alpha_1 l_1 = \\alpha_2 l_2$ ja selitin, miksi $\\Delta T$ supistuu pois.",
+        "Nimesin oletuksen, että kertoimet $\\alpha$ ovat vakioita."
+      ]
     },
     {
       "id": "johtopaatos",

@@ -64,7 +64,7 @@ Absolute zero is therefore $0\,\text{K} = -273.15\,{}^\circ\text{C}$. A temperat
 ```pysahdy
 The temperature is $250\,\text{K}$. What is it in degrees Celsius?
 ---
-$\theta = 250 - 273.15 = -23.15$, that is $-23.15\,{}^\circ\text{C}$.
+$\theta = 250 - 273.15 = -23.15 \approx -23$, that is about $-23\,{}^\circ\text{C}$.
 ```
 
 <svg data-fig="kelvin-scale" viewBox="0 0 600 250" role="img" aria-label="The Kelvin scale and the Celsius scale side by side to scale: 0 K is −273.15 °C (absolute zero), 273.15 K is 0 °C (water freezes) and 373.15 K is 100 °C (water boils). The intervals of the scales are the same size, and you get the reading in kelvins by adding 273.15 to the Celsius reading." style="max-width:100%;font-size:24px">

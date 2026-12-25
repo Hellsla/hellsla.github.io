@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 59818c4376d4fed2
+CONTENT-HASH: 62b6322139637438
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Delta: the added clause states the no-losses condition first and then applies conservation of energy to equate spring work and lifting work mgh.
-- Condition and law are now in the right order; symbols, numbers and answers unchanged.
-- Judged from the packet diff; captures not opened.
+- Delta: "paino" → "punnus" L3-02:ssa erottaa kappaleen painosta voimana ja parantaa selkeyttä.
+- Ratkaisujen 25,48 cm ja ≈-merkit ovat johdonmukaisia; vastaukset ennallaan.
+- Kuvakaappauksia ei avattu.

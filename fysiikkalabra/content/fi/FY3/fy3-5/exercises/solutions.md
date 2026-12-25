@@ -91,7 +91,7 @@
 
 ## fy3-5-L3-01
 **Annettu:** systeemi on pumpun ilma (määrä ei muutu); $F = 120\,\text{N}$, $s = 0{,}15\,\text{m}$, lämpötila pysyy vakiona
-**Kysytty:** ilmaan siirtyvä lämpömäärä $Q$ etumerkkeineen, ja miksi $\Delta U$ ei muutu
+**Kysytty:** ilmaan siirtyvä lämpömäärä $Q$ etumerkkeineen, ja miksi sisäenergia ei muutu ($\Delta U = 0$)
 **Periaate:** Energia säilyy, joten $\Delta U = Q + W$. Tehtävän mukaan lämpötila pysyy vakiona eikä ilman määrä muutu, joten hiukkasten liike-energia ja määrä ovat ennallaan, ja koska ilmaa voi pitää ideaalikaasuna, sen sisäenergia ei muutu: $\Delta U = 0$. Silloin työn tuoma energia on siirryttävä pois lämpönä: $Q = -W$.
 **Kaava:** $$\begin{aligned} \Delta U &= Q + W = 0 \\ W &= Fs \\ Q &= -W \\ &= -Fs \end{aligned}$$
 **Muunnokset:** Ei tarvita: voima on newtoneina ja matka metreinä, joten tulo on jouleina.
@@ -102,7 +102,7 @@
 ## fy3-5-L3-02
 **Annettu:** systeemi on vesi; punnuksen massa $m = 5{,}0\,\text{kg}$, laskeutumisia $n = 12$, $\Delta U = 1{,}0\,\text{kJ}$, $g = 9{,}81\,\text{m/s}^2$, eristetty astia
 **Kysytty:** laskeutumiskorkeus $h$ yhdellä kerralla
-**Periaate:** Energia säilyy, joten $\Delta U = Q + W$. Astia on eristetty, joten lämpöä ei siirry ja $Q = 0$. Punnus laskeutuu tasaisella nopeudella, joten köysi vetää sitä voimalla $F = G = mg$ ja laskeutuessaan korkeuden $h$ köysi ja siipipyörä tekevät veteen työn $W_1 = Fh = mgh$. Silloin $\Delta U = W$.
+**Periaate:** Energia säilyy, joten $\Delta U = Q + W$. Astia on eristetty, joten lämpöä ei siirry ja $Q = 0$. Punnus laskeutuu tasaisella nopeudella, joten naru vetää sitä voimalla $F = G = mg$ ja punnuksen laskeutuessa korkeuden $h$ naru ja siipipyörä tekevät veteen työn $W_1 = Fh = mgh$. Silloin $\Delta U = W$.
 **Kaava:** $$\begin{aligned} \Delta U &= Q + W \\ Q &= 0 \\ W_1 &= Fh = mgh \\ W &= nW_1 \\ \Delta U &= nmgh \\ h &= \dfrac{\Delta U}{nmg} \end{aligned}$$
 **Muunnokset:** $\Delta U = 1{,}0\,\text{kJ} = 1000\,\text{J}$. Lopuksi $1\,\text{J} = 1\,\text{N}\cdot\text{m}$ ja $1\,\text{N} = 1\,\tfrac{\text{kg}\cdot\text{m}}{\text{s}^2}$, joten osamäärän yksikkö on metri.
 **Sijoitus:** $h = \dfrac{1000\,\text{J}}{12 \cdot 5{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2} = \dfrac{1000\,\text{J}}{588{,}6\,\text{N}} = 1{,}6989\,\text{m}$
@@ -166,14 +166,14 @@
 **Kaava:** $$\begin{aligned} \Delta U &= Q + W \\ Q &= 0 \\ F_\text{ka} &= \dfrac{\text{mittausten summa}}{5} \\ W_1 &= F_\text{ka}\, s \\ W &= nW_1 \\ \Delta U &= W = nF_\text{ka}\, s \end{aligned}$$
 **Muunnokset:** Ei tarvita: voima on newtoneina ja matka metreinä, joten tulo on jouleina.
 **Sijoitus:** Mittausten summa on $$\begin{aligned} &4{,}1\,\text{N} + 4{,}3\,\text{N} + 4{,}2\,\text{N} \\ &+ 4{,}0\,\text{N} + 4{,}4\,\text{N} \\ &= 21{,}0\,\text{N} \end{aligned}$$, joten $F_\text{ka} = \dfrac{21{,}0\,\text{N}}{5} = 4{,}20\,\text{N}$. Yhden vedon työ on $W_1 = 4{,}20\,\text{N} \cdot 0{,}600\,\text{m} = 2{,}52\,\text{J}$, joten $\Delta U = 20 \cdot 2{,}52\,\text{J} = 50{,}4\,\text{J}$
-**Vastaus:** $50\,\text{J}$ (laskettu $50{,}4\,\text{J}$), kaksi merkitsevää numeroa, koska voimamittaukset on annettu kahdella merkitsevällä numerolla ja ne vaihtelevat noin $\pm 0{,}2\,\text{N}$ ($\approx 5\,\%$). Oikea kasvu on todennäköisesti hieman pienempi, koska osa lämmenneestä palikasta ja pöydästä siirtää lämpöä ilmaan, jolloin $Q < 0$ ja $\Delta U = Q + W < W$.
+**Vastaus:** $50\,\text{J}$ (laskettu $50{,}4\,\text{J}$), kaksi merkitsevää numeroa, koska voimamittaukset on annettu kahdella merkitsevällä numerolla ja ne vaihtelevat noin $\pm 0{,}2\,\text{N}$ ($\approx 5\,\%$). Oikea kasvu on todennäköisesti hieman pienempi, koska lämmennyt palikka ja pöytä luovuttavat osan energiasta lämpönä ilmaan, jolloin $Q < 0$ ja $\Delta U = Q + W < W$.
 **Järkevyys:** Yhden vedon $2{,}52\,\text{J}$ on pieni, ja siksi kitkan aiheuttama lämpeneminen on arjessa vaikea huomata, mutta $20$ vedon $50{,}4\,\text{J}$ on jo selvästi mitattava. Tarkistus: $20 \cdot 0{,}600\,\text{m} = 12{,}0\,\text{m}$ vetomatkaa kerrottuna voimalla $4{,}20\,\text{N}$ antaa $50{,}4\,\text{J}$.
 
 ## fy3-5-L3-04
 **Annettu:** systeemi on pumpun ilma; $(s,F)$-taulukko, $s = 0$ … $0{,}20\,\text{m}$ askelin $0{,}04\,\text{m}$; nopeassa puristuksessa $Q = 0$; hitaassa puristuksessa lämpötila vakio ja $W_\text{hidas} = 14{,}0\,\text{J}$
 **Kysytty:** a) työ $W$ puolisuunnikassäännöllä, b) sisäenergian kasvu $\Delta U$ nopeassa puristuksessa, c) lämpömäärä $Q$ hitaassa puristuksessa ja selitys
 **Periaate:** Energia säilyy, joten $\Delta U = Q + W$. Voima muuttuu matkalla, joten työ on $(s,F)$-kuvaajan alle jäävä pinta-ala, jonka puolisuunnikassääntö arvioi. Mäntä tekee ilmaan työtä, joten $W > 0$. Nopeassa puristuksessa lämpöä ei ehdi siirtyä, joten $\Delta U = W$. Hitaassa puristuksessa lämpötila ja ilman määrä pysyvät samoina, ja koska ilmaa voi pitää ideaalikaasuna, $\Delta U = 0$ ja $Q = -W$.
-**Kuvaajan lukeminen:** Taulukossa jakovälejä on viisi, ja jokaisen leveys on $h = 0{,}04\,\text{m}$. Voimat jakovälien päissä ovat $50$, $62$, $78$, $98$, $125$ ja $160\,\text{N}$. Jokaisen välin pinta-ala on puolisuunnikas, jonka yhdensuuntaiset sivut ovat välin päiden voimat.
+**Taulukon lukeminen:** Taulukossa jakovälejä on viisi, ja jokaisen leveys on $h = 0{,}04\,\text{m}$. Voimat jakovälien päissä ovat $50$, $62$, $78$, $98$, $125$ ja $160\,\text{N}$. Jokaisen välin pinta-ala on puolisuunnikas, jonka yhdensuuntaiset sivut ovat välin päiden voimat.
 **Kaava:** $$\begin{aligned} \Delta U_\text{nopea} &= Q + W = W \\ W &= \sum_i h\,\dfrac{F_i + F_{i+1}}{2} \\ \Delta U_\text{hidas} &= Q_\text{hidas} + W_\text{hidas} = 0 \\ Q_\text{hidas} &= -W_\text{hidas} \end{aligned}$$
 **Muunnokset:** Ei tarvita: voima on newtoneina ja matka metreinä, joten $1\,\text{N}\cdot\text{m} = 1\,\text{J}$.
 **Sijoitus:** Jokaisen voiman ympärillä on kaksi vierekkäistä väliä, paitsi päissä; siksi päiden voimista lasketaan puolet. Summa on $$\begin{aligned} &25\,\text{N} + 62\,\text{N} + 78\,\text{N} \\ &+ 98\,\text{N} + 125\,\text{N} + 80\,\text{N} \\ &= 468\,\text{N} \end{aligned}$$. Siis $W = 0{,}04\,\text{m} \cdot 468\,\text{N} = 18{,}72\,\text{J}$, joten $\Delta U = 0 + 18{,}72\,\text{J} = 18{,}72\,\text{J}$. Kohdassa c) $Q = -14{,}0\,\text{J}$.
@@ -184,7 +184,7 @@
 **Annettu:** systeemi on vesi; taulukon $E_\text{v}$ ja $\Delta U$ ajanhetkillä $0$, $30$, $60$, $90$ ja $120\,\text{s}$; $W = 0$; vastus siirtää veteen energian $E_\text{v}$ lämpönä
 **Kysytty:** a) keskimääräinen teho $P$, b) vedestä ympäristöön siirtynyt lämpömäärä $Q_\text{ulos}$ ajanhetkellä $120\,\text{s}$ ja sen osuus prosentteina, c) selitys energian säilymisen avulla
 **Periaate:** Energia säilyy, joten $\Delta U = Q + W$. Vettä ei sekoiteta eikä siihen tehdä työtä, joten $W = 0$. Vastuksen ja keittimen rungon oman lämpenemisen oletetaan merkityksettömäksi, joten veteen siirtyvä nettolämpö on vastuksen siirtämä energia miinus ympäristöön karkaava lämpö: $Q = E_\text{v} - Q_\text{ulos}$. Siis $\Delta U = E_\text{v} - Q_\text{ulos}$ ja $Q_\text{ulos} = E_\text{v} - \Delta U$. Teho on energia jaettuna ajalla: $P = \dfrac{E_\text{v}}{t}$.
-**Kuvaajan lukeminen:** Viimeisellä rivillä $t = 120\,\text{s}$, $E_\text{v} = 239{,}9\,\text{kJ}$ ja $\Delta U = 205{,}1\,\text{kJ}$. Ensimmäisellä rivillä molemmat ovat nollia.
+**Taulukon lukeminen:** Viimeisellä rivillä $t = 120\,\text{s}$, $E_\text{v} = 239{,}9\,\text{kJ}$ ja $\Delta U = 205{,}1\,\text{kJ}$. Ensimmäisellä rivillä molemmat ovat nollia.
 **Kaava:** $$\begin{aligned} \Delta U &= Q + W \\ W &= 0 \\ Q &= E_\text{v} - Q_\text{ulos} \\ Q_\text{ulos} &= E_\text{v} - \Delta U \\ P &= \dfrac{E_\text{v}}{t} \\ \text{osuus} &= \dfrac{Q_\text{ulos}}{E_\text{v}} \cdot 100\,\% \end{aligned}$$
 **Muunnokset:** $E_\text{v} = 239{,}9\,\text{kJ} = 239\,900\,\text{J}$, jolloin teho tulee watteina; $1\,\text{kW} = 1000\,\text{W}$.
 **Sijoitus:** a) $P = \dfrac{239\,900\,\text{J}}{120\,\text{s}} = 1999\,\text{W} \approx 2{,}00\,\text{kW}$. b) $Q_\text{ulos} = 239{,}9\,\text{kJ} - 205{,}1\,\text{kJ} = 34{,}8\,\text{kJ}$ ja osuus $\dfrac{34{,}8\,\text{kJ}}{239{,}9\,\text{kJ}} \cdot 100\,\% = 14{,}5\,\%$

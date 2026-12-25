@@ -48,7 +48,7 @@ Eristetty systeemi on suljettu systeemi. Siihen ei siirry energiaa lämpönä ei
 <figure class="unit-photo"><img src="pics/fy3/glowing-metal-furnace.webp" alt="Uunin aukosta näkyy oranssina hehkuva metallipala."><figcaption>Kuuma metalli hehkuu uunissa. Kun metallia kuumennetaan, sen sisäenergia kasvaa.</figcaption></figure>
 
 ## Kaava: Termodynamiikan ensimmäinen pääsääntö
-Sisäenergian muutos on kahden asian summa: systeemiin tuotu lämpömäärä ja systeemiin tehty työ:
+Kun systeemin liike- ja potentiaalienergia eivät muutu, sisäenergian muutos on kahden asian summa: systeemiin tuotu lämpömäärä ja systeemiin tehty työ:
 ```kaavat
 lämpöopin 1. pääsääntö :: \Delta U = Q + W
 ```

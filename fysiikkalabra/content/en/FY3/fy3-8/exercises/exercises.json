@@ -215,7 +215,7 @@
         "experiment"
       ],
       "text": "A group used a dial gauge to measure the change in length $\\Delta l$ of a $0.800\\,\\text{m}$ long metal rod when the rod was heated from $20\\,{}^\\circ\\text{C}$. The reading accuracy of the dial gauge is $0.01\\,\\text{mm}$.\n\na) Calculate the temperature coefficient of the length $\\alpha$ of the material of the rod in the unit $10^{-6}\\,\\tfrac{1}{\\text{K}}$ using the first and the last point of the table.\n\nb) Work out from the table in the lesson (steel 12, aluminium 23, copper 17, all in the unit $10^{-6}\\,\\tfrac{1}{\\text{K}}$) which metal the rod is made of, and explain why the measurement points do not usually lie exactly on the same straight line.\n\nThe answer field takes the result of part a).",
-      "answer": 22.9,
+      "answer": 23,
       "unit": "10⁻⁶ 1/K",
       "tolerance": 0.03,
       "data": {

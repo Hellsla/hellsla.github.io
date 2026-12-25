@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4068c465832c5486
+CONTENT-HASH: e2ff8c035f29020e
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] exercises/solutions.md:100 (4-20 Answer) — `$$40\,{}^\circ\text{C}$$` sits as a display box in the middle of a sentence — make it inline `$…$`.
-- [Minor] exercises/solutions.md:210 — two colons in one sentence ("this is not scatter but a breakdown of the model: …") — replace the second with ", so".
+- [Minor] solutions.md fy3-13-L2-10, Conversions — "θ = 200 − 273.15 = −73.15 °C" puts a unit only at the end, unlike the new formula line above — "θ/°C = 200 − 273.15 = −73.15, so θ = −73.15 °C".
+- [Minor] solutions.md fy3-13-L3-04 — "Reading the graph" stands over data given as a table — "Reading the table".
 
 ## Checked
-- open-exercises-L2-1280-2, -8, -9, -10 (leak model answer) and L3-1280-1, -2 (4-20).
-- Changed sentences render; nothing clipped.
+- Delta: the changed tasks and solutions L1-07, L2-10 (with its graph), L3-04.
+- Element captures of those tasks, every box open, from the current preview page (captures stamp matches this hash): all at 390 px; L3-04 also at 1280 px.
+- Changed text and formulas render; nothing clipped. Figure-description edits have no visible change.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 4

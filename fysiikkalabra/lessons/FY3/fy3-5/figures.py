@@ -18,7 +18,7 @@ def particles(f, pts, color=HOT):
 def two_ways():
     f = Fig("fy35-ways", 316, "Kaksi tapaa muuttaa sisäenergiaa (kaaviokuva, ei mittakaavassa). Vasemmalla mäntä työntyy "
             "sylinteriin ja tekee ilmaan työn W, ja ilman hiukkaset liikkuvat nopeammin. Oikealla kuuma ja kylmä kappale "
-            "koskettavat, ja lämpömäärä Q siirtyy kuumasta kylmään.")
+            "koskettavat toisiaan, ja lämpömäärä Q siirtyy kuumasta kylmään.")
     f.tex(160, 28, r"\text{työ}", "middle")
     f.tex(450, 28, r"\text{lämpö}", "middle")
     # left: a piston compresses the air, the particles move faster (longer velocity arrows)

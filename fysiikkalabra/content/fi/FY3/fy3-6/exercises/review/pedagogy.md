@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 33a62c5a406d1dbf
+CONTENT-HASH: 26f8fb28326511d5
 
 ## Blocking
 None.
@@ -8,6 +8,8 @@ None.
 None.
 
 ## Checked
-- Delta: each justification now gives the isolation condition first, then conservation of energy, then the heat (or energy) equality.
-- Condition and law are now in the right order; symbols, numbers and answers unchanged.
-- Judged from the packet diff; captures not opened.
+- Delta: L3-04 now speaks of the slowing temperature rise and of determining c from the early part, matching its data table; the solution agrees.
+- "Taulukon lukeminen" is right for the two table-based solutions.
+- Extra digit in the slope (0,04833) makes the printed quotient 4138 followable.
+- Order-of-magnitude limit √10 is now stated and referenced.
+- Judged from the packet diff and task texts; captures not opened.

@@ -102,7 +102,7 @@ Kulmakerroin luetaan suoralta eikä yksittäisestä mittauspisteestä, koska jok
 **Muunnokset:** Hydrostaattinen paine pascaleina: $\rho g h = 196\,200\,\text{Pa} = 196{,}2\,\text{kPa}$, koska $1\,\text{kPa} = 1000\,\text{Pa}$. Tilavuudet ovat samassa yksikössä, joten niitä ei tarvitse muuntaa.
 **Sijoitus:** $$\begin{aligned} p_1 &= 101\,\text{kPa} \\ &+ 1000\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 20{,}0\,\text{m} \\ &= 101\,\text{kPa} + 196{,}2\,\text{kPa} \\ &= 297{,}2\,\text{kPa} \end{aligned}$$. $V_2 = \dfrac{297{,}2\,\text{kPa} \cdot 2{,}0\,\text{cm}^3}{101\,\text{kPa}} = 5{,}885\,\text{cm}^3$
 **Vastaus:** $V_2 \approx 5{,}9\,\text{cm}^3$, kaksi merkitsevää numeroa. Rajoittava tieto on kuplan tilavuus $2{,}0\,\text{cm}^3$ (kaksi numeroa); syvyys $20{,}0\,\text{m}$ ja ilmanpaine $101\,\text{kPa}$ ovat kolmen numeron arvoja, ja veden tiheys $1000\,\tfrac{\text{kg}}{\text{m}^3}$ on tunnettu taulukkoarvo, joka ei rajoita.
-**Järkevyys:** Joka kymmenes vesimetri lisää noin ilmanpaineen verran, joten $20\,\text{m}$:ssä paine on noin $3 p_0$ ja tilavuus pinnalla noin kolminkertainen: $3 \cdot 2{,}0\,\text{cm}^3 \approx 6\,\text{cm}^3$. Sama koskee keuhkoja: jos paineilmalla sukeltava pidättäisi hengitystään noustessaan, keuhkojen ilma pyrkisi laajenemaan lähes kolminkertaiseksi.
+**Järkevyys:** Jokainen kymmenen metrin vesikerros lisää painetta noin ilmanpaineen verran, joten $20\,\text{m}$:ssä paine on noin $3 p_0$ ja tilavuus pinnalla noin kolminkertainen: $3 \cdot 2{,}0\,\text{cm}^3 \approx 6\,\text{cm}^3$. Sama koskee keuhkoja: jos paineilmalla sukeltava pidättäisi hengitystään noustessaan, keuhkojen ilma pyrkisi laajenemaan lähes kolminkertaiseksi.
 
 Keuhkot eivät veny niin paljon, vaan keuhkokudos voi vaurioitua jo paljon pienemmästä laajenemisesta. Noustessa ei saa koskaan pidättää hengitystä: hengitetään normaalisti koko nousun ajan, jolloin laajeneva ilma pääsee ulos keuhkoista.
 
@@ -140,9 +140,9 @@ Nouseva kuvaaja on väärä, koska ilmaa on koko ajan yhtä paljon ja tilavuuden
 **Periaate:** Ilman määrä ja lämpötila pysyvät samoina, joten Boylen laki pätee: paine on kääntäen verrannollinen tilavuuteen ja tulo $pV$ pysyy vakiona.
 **Kaava:** $$\begin{aligned} p_1 V_1 &= p_2 V_2 \\ V_2 &= \dfrac{p_1 V_1}{p_2} \end{aligned}$$
 **Muunnokset:** Yksikköjä ei tarvitse muuntaa: kilopascalit supistuvat osamäärässä, ja tilavuus tulee suoraan litroina.
-**Sijoitus:** $V_2 = \dfrac{101\,\text{kPa} \cdot 1{,}50\,\textsf{l}}{240\,\text{kPa}} = 0{,}6312\,\textsf{l}$
+**Sijoitus:** $V_2 = \dfrac{101\,\text{kPa} \cdot 1{,}50\,\textsf{l}}{240\,\text{kPa}} = 0{,}6313\,\textsf{l}$
 **Vastaus:** $V_2 \approx 0{,}63\,\textsf{l}$, kaksi merkitsevää numeroa kuten paineessa $240\,\text{kPa}$.
-**Järkevyys:** Paine kasvaa, joten tilavuuden täytyy pienentyä. Painesuhde on $240 : 101 \approx 2{,}4$, ja $1{,}50\,\textsf{l} : 2{,}4 \approx 0{,}63\,\textsf{l}$. Tulo $pV$ on alussa $101\,\text{kPa} \cdot 1{,}50\,\textsf{l} = 151{,}5\,\text{kPa}\cdot\textsf{l}$ ja lopussa $$\begin{aligned} &240\,\text{kPa} \cdot 0{,}6312\,\textsf{l} \\ &= 151{,}5\,\text{kPa}\cdot\textsf{l} \end{aligned}$$.
+**Järkevyys:** Paine kasvaa, joten tilavuuden täytyy pienentyä. Painesuhde on $240 : 101 \approx 2{,}4$, ja $1{,}50\,\textsf{l} : 2{,}4 \approx 0{,}63\,\textsf{l}$. Tulo $pV$ on alussa $101\,\text{kPa} \cdot 1{,}50\,\textsf{l} = 151{,}5\,\text{kPa}\cdot\textsf{l}$ ja lopussa $$\begin{aligned} &240\,\text{kPa} \cdot 0{,}6313\,\textsf{l} \\ &= 151{,}5\,\text{kPa}\cdot\textsf{l} \end{aligned}$$.
 
 ## fy3-9-L1-08
 **Kysytty:** mitä origon kautta kulkeva suora $(1/V,\,p)$-kuvaajassa osoittaa.
@@ -196,7 +196,7 @@ V_\text{h} &= \dfrac{284\,\text{kPa}\cdot\text{ml}}{142{,}9\,\text{kPa}} \\
 **Annettu:** taulukosta $\theta = 0{,}0$; $20{,}0$; $40{,}0$; $60{,}0$; $80{,}0\,{}^\circ\text{C}$ ja $p = 100{,}1$; $107{,}3$; $114{,}9$; $121{,}8$; $129{,}1\,\text{kPa}$, tilavuus ja ilman määrä vakioita
 **Kysytty:** a) absoluuttinen nollapiste $\theta_0$ celsiusasteina suoran jatkeesta; b) vertailu tunnettuun arvoon ja kaasun käyttäytyminen
 **Periaate:** Tilavuus ja ilman määrä ovat vakioita, joten paine on suoraan verrannollinen kelvinlämpötilaan, $p = kT$. Siksi $(\theta,\,p)$-pisteisiin sovitettu suora saavuttaa paineen $p = 0$ lämpötilassa $T = 0\,\text{K}$, joka on absoluuttinen nollapiste.
-**Kuvaajan lukeminen:** Pisteisiin sovitetaan suora niin, että pisteitä jää tasaisesti sen kummallekin puolelle. Suoralta luetaan kaksi kaukana toisistaan olevaa pistettä. Sovitettu suora kulkee alle $0{,}04\,\text{kPa}$:n päässä mittapisteistä $(0{,}0\,{}^\circ\text{C};\ 100{,}1\,\text{kPa})$ ja $(80{,}0\,{}^\circ\text{C};\ 129{,}1\,\text{kPa})$, joten ne kelpaavat suoran pisteiksi. Suoran jatke kuvaajan vasemmalle puolelle leikkaa $\theta$-akselin kohdassa $p = 0$.
+**Kuvaajan lukeminen:** Pisteisiin sovitetaan suora niin, että pisteitä jää tasaisesti sen kummallekin puolelle. Suoralta luetaan kaksi kaukana toisistaan olevaa pistettä. Sovitettu suora kulkee noin $0{,}04\,\text{kPa}$:n päässä mittapisteistä $(0{,}0\,{}^\circ\text{C};\ 100{,}1\,\text{kPa})$ ja $(80{,}0\,{}^\circ\text{C};\ 129{,}1\,\text{kPa})$, joten ne kelpaavat suoran pisteiksi. Suoran jatke kuvaajan vasemmalle puolelle leikkaa $\theta$-akselin kohdassa $p = 0$.
 **Mallivastaus b):** Tulos poikkeaa tunnetusta arvosta $-273{,}15\,{}^\circ\text{C}$ noin $3\,\text{K}$ eli noin $1\,\%$, mikä on mittausepävarmuuden rajoissa, kun pisteet ovat alle $0{,}3\,\text{kPa}$:n päässä suorasta.
 
 Ekstrapolointi ulottuu noin $276\,\text{K}$ mitatun alueen alapuolelle, vaikka mittausväli on vain $80\,\text{K}$, joten pienikin virhe kulmakertoimessa muuttaa tulosta paljon.
@@ -252,7 +252,7 @@ joten $\theta_2 = (349{,}0 - 273{,}15)\,{}^\circ\text{C} = 75{,}9\,{}^\circ\text
 
 ## fy3-9-L3-05
 **Annettu:** taulukosta syvyydet $h = 0{,}0$; $5{,}0$; $10{,}0$; $20{,}0\,\text{m}$ ja tilavuudet $V = 6{,}0$; $4{,}0$; $3{,}0$; $2{,}0\,\textsf{l}$; $p_0 = 101\,\text{kPa}$, $\rho = 1000\,\tfrac{\text{kg}}{\text{m}^3}$, $g = 9{,}81\,\tfrac{\text{m}}{\text{s}^2}$, raja $V_\text{raja} = 1{,}5\,\textsf{l}$; lämpötila ja ilman määrä vakioita
-**Kysytty:** a) noudattaako keuhkojen ilma Boylen lakia; b) syvyys $h$ metreinä, jossa $V = 1{,}5\,\textsf{l}$; c) paineen kasvu pintaan verrattuna
+**Kysytty:** a) noudattaako keuhkojen ilma Boylen lakia; b) syvyys $h$ metreinä, jossa $V = 1{,}5\,\textsf{l}$; c) paineiden suhde, tilavuuksien suhde ja niiden vertailu
 **Periaate:** Syvyydessä $h$ keuhkoihin kohdistuu ilmanpaineen lisäksi veden hydrostaattinen paine, $p = p_0 + \rho g h$. Keuhkojen paine on sama kuin ympäristön paine. Ilman lämpötila ja määrä pysyvät samoina, joten Boylen laki pätee, jos tulo $pV$ on vakio.
 **Kuvaajan lukeminen:** Jokaisen taulukon syvyyden paine lasketaan kaavalla $p = p_0 + \rho g h$ ja kerrotaan tilavuudella. Tulojen keskiarvo $pV$ kertoo Boylen lain vakion, ja sillä lasketaan paine, jolla $V = 1{,}5\,\textsf{l}$.
 **Mallivastaus a):** Paineet ovat $101$; $150$; $199$ ja $297\,\text{kPa}$, ja tulot $pV = 606$; $600$; $597$ ja $594\,\text{kPa}\cdot\textsf{l}$. Tulot pienenevät tasaisesti, mutta poikkeavat toisistaan alle $2\,\%$, mikä on mittausepävarmuuden rajoissa, joten keuhkojen ilma noudattaa Boylen lakia.
@@ -305,7 +305,7 @@ Kuvaaja B kulkee pisteiden $(40\,\text{ml};\ 100\,\text{kPa})$, $(20\,\text{ml};
 **Periaate:** Astia on suljettu ja jäykkä, joten tilavuus ja ilman määrä pysyvät samoina. Tilanmuutos on isokoorinen: paine on suoraan verrannollinen kelvinlämpötilaan, $p_1/T_1 = p_2/T_2$.
 **Kuvaajan lukeminen:** Kuvaajan pisteet ovat ruudukon risteyksissä. Pisteestä, jonka vaaka-arvo on $T_1 = 300\,\text{K}$, luetaan pystyakselilta paine $p_1 = 120\,\text{kPa}$. Muut pisteet, esimerkiksi $(200\,\text{K};\ 80\,\text{kPa})$ ja $(350\,\text{K};\ 140\,\text{kPa})$, antavat saman suhteen $p/T = 0{,}40\,\text{kPa/K}$, joten ne ovat samalla origon kautta kulkevalla suoralla.
 **Kaava:** $$\begin{aligned} \dfrac{p_1}{T_1} &= \dfrac{p_2}{T_2} \\ p_2 &= p_1 \cdot \dfrac{T_2}{T_1} \end{aligned}$$
-**Muunnokset:** $T_2 = 100 + 273{,}15\,\text{K} = 373{,}15\,\text{K}$, koska suhteessa tarvitaan kelvinlämpötila. Painetta ei tarvitse muuntaa, koska yksiköt supistuvat.
+**Muunnokset:** $T_2 = (100 + 273{,}15)\,\text{K} = 373{,}15\,\text{K}$, koska suhteessa tarvitaan kelvinlämpötila. Painetta ei tarvitse muuntaa, koska yksiköt supistuvat.
 **Sijoitus:** $p_2 = 120\,\text{kPa} \cdot \dfrac{373{,}15\,\text{K}}{300\,\text{K}} = 149{,}26\,\text{kPa}$
 **Vastaus:** $p_2 \approx 149\,\text{kPa}$, kolme merkitsevää numeroa kuten luetussa paineessa $120\,\text{kPa}$. Kuvaajan lukeminen on arvio, joten vastaus hyväksytään $\pm 2\,\%$ tarkkuudella.
 **Järkevyys:** Lämpötila nousee noin $24\,\%$ ($373 : 300 \approx 1{,}24$), joten paineen täytyy kasvaa yhtä paljon: $120\,\text{kPa} \cdot 1{,}24 \approx 149\,\text{kPa}$. Tulos on myös kuvaajan viimeisen pisteen $140\,\text{kPa}$ yläpuolella, kuten pitää, koska $100\,{}^\circ\text{C}$ on kuumempi kuin $350\,\text{K}$.

@@ -91,7 +91,7 @@
 
 ## fy3-5-L3-01
 **Given:** the system is the air in the pump (the amount does not change); $F = 120\,\text{N}$, $s = 0.15\,\text{m}$, the temperature stays constant
-**Find:** the quantity of heat $Q$ transferred into the air, with its sign, and why $\Delta U$ does not change
+**Find:** the quantity of heat $Q$ transferred into the air, with its sign, and why the internal energy does not change ($\Delta U = 0$)
 **Principle:** Energy is conserved, so $\Delta U = Q + W$. According to the problem, the temperature stays constant and the amount of air does not change, so the kinetic energy of the particles and their number are unchanged, and because the air can be treated as an ideal gas, its internal energy does not change: $\Delta U = 0$. Then the energy brought in by the work must be transferred out as heat: $Q = -W$.
 **Formula:** $$\begin{aligned} \Delta U &= Q + W = 0 \\ W &= Fs \\ Q &= -W \\ &= -Fs \end{aligned}$$
 **Conversions:** None needed: the force is in newtons and the distance in metres, so the product is in joules.
@@ -102,7 +102,7 @@
 ## fy3-5-L3-02
 **Given:** the system is the water; mass of the weight $m = 5.0\,\text{kg}$, number of descents $n = 12$, $\Delta U = 1.0\,\text{kJ}$, $g = 9.81\,\text{m/s}^2$, insulated container
 **Find:** the height $h$ of one descent
-**Principle:** Energy is conserved, so $\Delta U = Q + W$. The container is insulated, so no heat is transferred and $Q = 0$. The weight descends at a constant speed, so the rope pulls it with a force $F = G = mg$, and when it descends a height $h$ the rope and the paddle wheel do work $W_1 = Fh = mgh$ on the water. Then $\Delta U = W$.
+**Principle:** Energy is conserved, so $\Delta U = Q + W$. The container is insulated, so no heat is transferred and $Q = 0$. The weight descends at a constant speed, so the string pulls it with a force $F = G = mg$, and when it descends a height $h$ the string and the paddle wheel do work $W_1 = Fh = mgh$ on the water. Then $\Delta U = W$.
 **Formula:** $$\begin{aligned} \Delta U &= Q + W \\ Q &= 0 \\ W_1 &= Fh = mgh \\ W &= nW_1 \\ \Delta U &= nmgh \\ h &= \dfrac{\Delta U}{nmg} \end{aligned}$$
 **Conversions:** $\Delta U = 1.0\,\text{kJ} = 1000\,\text{J}$. Finally $1\,\text{J} = 1\,\text{N}\cdot\text{m}$ and $1\,\text{N} = 1\,\tfrac{\text{kg}\cdot\text{m}}{\text{s}^2}$, so the unit of the quotient is the metre.
 **Substitution:** $h = \dfrac{1000\,\text{J}}{12 \cdot 5.0\,\text{kg} \cdot 9.81\,\text{m/s}^2} = \dfrac{1000\,\text{J}}{588.6\,\text{N}} = 1.6989\,\text{m}$
@@ -173,7 +173,7 @@
 **Given:** the system is the air in the pump; $(s,F)$ table, $s = 0$ … $0.20\,\text{m}$ in steps of $0.04\,\text{m}$; in the quick compression $Q = 0$; in the slow compression the temperature is constant and $W_\text{slow} = 14.0\,\text{J}$
 **Find:** a) the work $W$ with the trapezoid rule, b) the increase in internal energy $\Delta U$ in the quick compression, c) the quantity of heat $Q$ in the slow compression and an explanation
 **Principle:** Energy is conserved, so $\Delta U = Q + W$. The force changes along the distance, so the work is the area under the $(s,F)$ graph, which the trapezoid rule estimates. The piston does work on the air, so $W > 0$. In the quick compression there is no time for heat to be transferred, so $\Delta U = W$. In the slow compression the temperature and the amount of air stay the same, and because the air can be treated as an ideal gas, $\Delta U = 0$ and $Q = -W$.
-**Reading the graph:** The table has five intervals, each of width $h = 0.04\,\text{m}$. The forces at the ends of the intervals are $50$, $62$, $78$, $98$, $125$ and $160\,\text{N}$. The area of each interval is a trapezoid whose parallel sides are the forces at the ends of the interval.
+**Reading the table:** The table has five intervals, each of width $h = 0.04\,\text{m}$. The forces at the ends of the intervals are $50$, $62$, $78$, $98$, $125$ and $160\,\text{N}$. The area of each interval is a trapezoid whose parallel sides are the forces at the ends of the interval.
 **Formula:** $$\begin{aligned} \Delta U_\text{quick} &= Q + W = W \\ W &= \sum_i h\,\dfrac{F_i + F_{i+1}}{2} \\ \Delta U_\text{slow} &= Q_\text{slow} + W_\text{slow} = 0 \\ Q_\text{slow} &= -W_\text{slow} \end{aligned}$$
 **Conversions:** None needed: the force is in newtons and the distance in metres, so $1\,\text{N}\cdot\text{m} = 1\,\text{J}$.
 **Substitution:** Each force has two adjacent intervals around it, except at the ends; that is why half of each end force is taken. The sum is $$\begin{aligned} &25\,\text{N} + 62\,\text{N} + 78\,\text{N} \\ &+ 98\,\text{N} + 125\,\text{N} + 80\,\text{N} \\ &= 468\,\text{N} \end{aligned}$$. So $W = 0.04\,\text{m} \cdot 468\,\text{N} = 18.72\,\text{J}$, and $\Delta U = 0 + 18.72\,\text{J} = 18.72\,\text{J}$. In part c) $Q = -14.0\,\text{J}$.
@@ -184,7 +184,7 @@
 **Given:** the system is the water; the table values of $E_\text{v}$ and $\Delta U$ at the moments $0$, $30$, $60$, $90$ and $120\,\text{s}$; $W = 0$; the heating element transfers the energy $E_\text{v}$ to the water as heat
 **Find:** a) the mean power $P$, b) the quantity of heat $Q_\text{out}$ transferred from the water to the surroundings at the moment $120\,\text{s}$ and its percentage, c) an explanation using conservation of energy
 **Principle:** Energy is conserved, so $\Delta U = Q + W$. The water is not stirred and no work is done on it, so $W = 0$. The warming of the heating element and of the body of the kettle themselves is assumed to be negligible, so the net heat transferred to the water is the energy transferred by the heating element minus the heat escaping to the surroundings: $Q = E_\text{v} - Q_\text{out}$. So $\Delta U = E_\text{v} - Q_\text{out}$ and $Q_\text{out} = E_\text{v} - \Delta U$. Power is energy divided by time: $P = \dfrac{E_\text{v}}{t}$.
-**Reading the graph:** In the last row $t = 120\,\text{s}$, $E_\text{v} = 239.9\,\text{kJ}$ and $\Delta U = 205.1\,\text{kJ}$. In the first row both are zero.
+**Reading the table:** In the last row $t = 120\,\text{s}$, $E_\text{v} = 239.9\,\text{kJ}$ and $\Delta U = 205.1\,\text{kJ}$. In the first row both are zero.
 **Formula:** $$\begin{aligned} \Delta U &= Q + W \\ W &= 0 \\ Q &= E_\text{v} - Q_\text{out} \\ Q_\text{out} &= E_\text{v} - \Delta U \\ P &= \dfrac{E_\text{v}}{t} \\ \text{share} &= \dfrac{Q_\text{out}}{E_\text{v}} \cdot 100\,\% \end{aligned}$$
 **Conversions:** $E_\text{v} = 239.9\,\text{kJ} = 239\,900\,\text{J}$, so that the power comes out in watts; $1\,\text{kW} = 1000\,\text{W}$.
 **Substitution:** a) $P = \dfrac{239\,900\,\text{J}}{120\,\text{s}} = 1999\,\text{W} \approx 2.00\,\text{kW}$. b) $Q_\text{out} = 239.9\,\text{kJ} - 205.1\,\text{kJ} = 34.8\,\text{kJ}$ and the share is $\dfrac{34.8\,\text{kJ}}{239.9\,\text{kJ}} \cdot 100\,\% = 14.5\,\%$

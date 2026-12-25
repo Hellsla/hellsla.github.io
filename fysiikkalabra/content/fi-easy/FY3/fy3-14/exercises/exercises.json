@@ -224,7 +224,7 @@
     {
       "id": "fy3-14-L2-07",
       "level": 2,
-      "text": "Oppilas mittaa kalorimetrilla jään ominaissulamislämmöksi $300\\,\\tfrac{\\text{kJ}}{\\text{kg}}$. Taulukkoarvo on kuitenkin $334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$. Oppilas laski tuloksen näillä oletuksilla: jään massa on punnittu ja se on $0{,}050\\,\\text{kg}$, ja kaikki sulanut jää oli täsmälleen $0\\,{}^\\circ\\text{C}$. Mikä seikka selittää sen, että tulos jäi liian pieneksi?",
+      "text": "Opiskelija mittaa kalorimetrilla jään ominaissulamislämmöksi $300\\,\\tfrac{\\text{kJ}}{\\text{kg}}$. Taulukkoarvo on kuitenkin $334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$. Oppilas laski tuloksen näillä oletuksilla: jään massa on punnittu ja se on $0{,}050\\,\\text{kg}$, ja kaikki sulanut jää oli täsmälleen $0\\,{}^\\circ\\text{C}$. Mikä seikka selittää sen, että tulos jäi liian pieneksi?",
       "kind": [
         "concept",
         "experiment",

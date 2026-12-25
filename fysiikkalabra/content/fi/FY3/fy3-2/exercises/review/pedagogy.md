@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 22ae2b22c38f14ac
+CONTENT-HASH: 0d4d0604b2e4484c
 
 ## Blocking
 None.
@@ -8,6 +8,7 @@ None.
 None.
 
 ## Checked
-- Delta: the added clause states the no-losses condition first and then applies conservation of energy to equate spring work and lifting work mgh.
-- Condition and law are now in the right order; symbols, numbers and answers unchanged.
+- Delta: "paino" changed to "punnus" in L3-02 task and solution, which keeps the object apart from the force G = mg.
+- Spring-work solution now gives the unrounded 25,48 cm consistently with the chain above.
+- Crane chain marks rounded steps with approximately-equals; values unchanged.
 - Judged from the packet diff; captures not opened.

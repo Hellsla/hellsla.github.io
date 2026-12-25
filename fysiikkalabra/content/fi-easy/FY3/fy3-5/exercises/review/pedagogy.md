@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 31bea01b1e80d936
+CONTENT-HASH: 30648554e3fd6a55
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/fi-easy/FY3/fy3-5/exercises/exercises.json:333 — "murtoviiva" on selkosuomessa vaikea sana — "... pisteet yhdistävän murtoviivan (peräkkäisten suorien janojen) alle."
 
 ## Checked
-- Delta: veden keittimen tarkkuusperustelu on johdonmukainen.
-- L3-04: vastaus 19 J (laskettu 18,72 J), kaksi merkitsevää numeroa; toleranssi 0,03 hyväksyy sen.
-- Järkevyysvertailu 18,7 J > 14,0 J pitää yhä.
+- Delta: työn määritelmä taulukkoaineistolle on nyt täsmällisempi.
+- "Taulukon lukeminen" vastaa aineiston muotoa; "naru" ja "sisäenergia ei muutu" selkeyttävät.
 - Kuvakaappauksia ei avattu.

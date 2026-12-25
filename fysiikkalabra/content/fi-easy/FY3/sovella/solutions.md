@@ -194,13 +194,13 @@ Ruoka kypsyy, kun sen sisäosat lämpenevät riittävästi. Vesi on $17\,{}^\cir
 **Järkevyys:** Tilavuus kasvaa samassa suhteessa kuin a-kohdan kupla, paitsi lämpenemisen osuutta. Keuhkojen lämpötila ei muutu.
 
 ### c)
-**Annettu:** säiliön tilavuus $V_\text{s} = 12{,}0\,\textsf{l}$, mittarin lukemat $200\,\text{bar}$ ja $50\,\text{bar}$ ylipainetta, kulutus $q = 20\,\text{l/min}$ syvyyden paineessa $p = 248\,\text{kPa}$
+**Annettu:** säiliön tilavuus $V_\text{s} = 12{,}0\,\textsf{l}$, mittarin lukemat $200\,\text{bar}$ ja $50\,\text{bar}$ ylipainetta, kulutus $q = 20\,\textsf{l}/\text{min}$ syvyyden paineessa $p = 248\,\text{kPa}$
 **Kysytty:** aika $t$, jonka sukeltaja voi olla $15{,}0\,\text{m}$:n syvyydessä
 **Periaate:** Tehtävän mukaan ilman lämpötila on sama säiliössä ja keuhkoissa (d-kohdassa arvioidaan lämpenemisen vaikutus). Siksi ilmamäärä on verrannollinen paineen ja tilavuuden tuloon (Boylen laki). Säiliöstä käytetty ilma vie syvyyden paineessa sen tilavuuden, joka hengitetään. Mittari näyttää ylipainetta. Kokonaispaineiden erotus on kuitenkin sama kuin ylipaineiden erotus, koska ilmanpaine kumoutuu.
 **Kaava:** $$\begin{aligned} p_1 V_\text{s} &= n_1 RT \\ p_2 V_\text{s} &= n_2 RT \\ \Delta p_\text{s} &= p_1 - p_2 \\ \Delta n &= n_1 - n_2 \\ \Delta p_\text{s} V_\text{s} &= \Delta n\,RT \\ pV &= \Delta n\,RT \\ V &= \dfrac{\Delta p_\text{s} V_\text{s}}{p} \\ t &= \dfrac{V}{q} \end{aligned}$$
 **Muunnokset:** $\Delta p_\text{s} = 200\,\text{bar} - 50\,\text{bar} = 150\,\text{bar} = 150 \cdot 100\,\text{kPa} = 15\,000\,\text{kPa}$. Tilavuudet voivat jäädä litroiksi.
-**Sijoitus:** $V = \dfrac{15\,000\,\text{kPa} \cdot 12{,}0\,\textsf{l}}{248\,\text{kPa}} = 725\,\textsf{l}$ ja $t = \dfrac{725\,\textsf{l}}{20\,\text{l/min}} = 36\,\text{min}$
-**Vastaus:** $t \approx 36\,\text{min}$. Vastauksessa on kaksi merkitsevää numeroa kuten kulutuksessa $20\,\text{l/min}$.
+**Sijoitus:** $V = \dfrac{15\,000\,\text{kPa} \cdot 12{,}0\,\textsf{l}}{248\,\text{kPa}} = 725\,\textsf{l}$ ja $t = \dfrac{725\,\textsf{l}}{20\,\textsf{l}/\text{min}} = 36\,\text{min}$
+**Vastaus:** $t \approx 36\,\text{min}$. Vastauksessa on kaksi merkitsevää numeroa kuten kulutuksessa $20\,\textsf{l}/\text{min}$.
 **Järkevyys:** Pinnalla sama ilma riittäisi $2{,}5$ kertaa pidempään, noin $89\,\text{min}$. Syvyydessä jokainen hengenveto vie $2{,}5$-kertaisen ilmamäärän. Noin puolen tunnin sukellus vastaa tavallisia harrastajien sukelluksia.
 
 ### d)
@@ -210,7 +210,7 @@ Ruoka kypsyy, kun sen sisäosat lämpenevät riittävästi. Vesi on $17\,{}^\cir
 
 - *Kulutus on tasainen.* Rasitus, kylmä vesi ja jännitys lisäävät hengitystä. Siksi todellinen aika on usein lyhyempi.
 - *Koko aika vietetään $15{,}0\,\text{m}$:n syvyydessä.* Laskeutumisen aikana kuluu jo osa ilmasta. Siksi $15{,}0\,\text{m}$:n syvyydessä vietettävä aika on hieman laskettua lyhyempi (koko sukelluksen kesto voi olla pidempi).
-- *Lämpötila pysyy samana.* Säiliön ilma on veden lämpöistä. Kulutus $20\,\text{l/min}$ mitataan kuitenkin keuhkoissa, jossa ilma on ruumiinlämpöistä. Lämmetessään sama ilmamäärä vie noin $10\,\%$ enemmän tilaa. Siksi minuutissa kuluu vähemmän säiliön ilmaa, ja aika on noin $10\,\%$ pidempi. Lisähuomio: hyvin suuressa paineessa ilma ei ole enää tarkasti ideaalikaasua. Silloin säiliössä on hieman vähemmän ilmaa kuin malli antaa. Tätä ei lukiossa vaadita.
+- *Lämpötila pysyy samana.* Säiliön ilma on veden lämpöistä. Kulutus $20\,\textsf{l}/\text{min}$ mitataan kuitenkin keuhkoissa, jossa ilma on ruumiinlämpöistä. Lämmetessään sama ilmamäärä vie noin $10\,\%$ enemmän tilaa. Siksi minuutissa kuluu vähemmän säiliön ilmaa, ja aika on noin $10\,\%$ pidempi. Lisähuomio: hyvin suuressa paineessa ilma ei ole enää tarkasti ideaalikaasua. Silloin säiliössä on hieman vähemmän ilmaa kuin malli antaa. Tätä ei lukiossa vaadita.
 Laskettu aika on suuntaa antava arvio eikä takuu. Sukellus suunnitellaan niin, että ilmaa jää varaa. Nousu aloitetaan mittarin lukeman perusteella, ei kellon perusteella.
 
 ### Yleisiä virheitä

@@ -21,6 +21,7 @@
 new p5((p) => {
   const CV = 4190, CJ = 2100, S = 334000;                       // c water, c ice (J/(kg·K)), specific heat of fusion (J/kg)
   const FLOAT = 0.08;                                           // the part of a floating ice cube above the surface: 1 − ρ_ice/ρ_water = 1 − 917/1000
+  const GONE = 5e-5;                                            // kg: below this the ice shows as 0,0 g, so it reads as used up
   const TAU = 1.8, T_END = 8, SCALES = [50, 100, 250];          // time constant (s), animation length (s), chart axis maxima (kJ)
   const VES = { x: 34, w: 210, top: 150, bottom: 358, wall: 14 };   // insulated vessel (outer box)
   const CH = { ax: 352, y0: 318, y1: 62, bw: 52, bx: [380, 478] };   // chart: axis x, bottom y, top y (axis max), bar width, bar x
@@ -94,7 +95,7 @@ new p5((p) => {
     const u = tAnim >= T_END ? 1 : (1 - Math.exp(-tAnim / TAU)) / (1 - Math.exp(-T_END / TAU));   // illustrative progress 0 → 1
     const q = u * Qend, { TW, TI, Tmelt, iceNow, waterNow } = stateAt(mW, TW0, mI, TI0, R, q);   // the state after heat q, in sequence
     // once all the ice has melted a stirred thermometer reads the mixed temperature, not the original water's
-    const allMelted = tapaus === 1 && iceNow < 0.0005, TWd = allMelted ? (mW * TW + mI * Tmelt) / M : TW;
+    const allMelted = tapaus === 1 && iceNow < GONE, TWd = allMelted ? (mW * TW + mI * Tmelt) / M : TW;
     const meltedG = (mI - iceLeft) * 1000;                      // net mass melted (g); negative when water freezes
 
     lMW.html(__(`veden_massa`, {mw: tx(mW, 2)})); lTW.html(__(`veden_alkulampotila`, {tw0: tx(TW0, 1), deg: DEG}));
@@ -113,7 +114,8 @@ new p5((p) => {
 
     // insulated vessel: foam walls with a liner, water coloured by its temperature, one constant level (floating ice displaces its own weight)
     const inX = VES.x + VES.wall, inW = VES.w - 2 * VES.wall, inB = VES.bottom - VES.wall;
-    const wH = 70 + 90 * (M - 0.15) / 0.85, wTop = inB - wH, bx = VES.x + VES.w / 2, c = p.drawingContext;
+    const wH = 70 + 90 * ((immersed ? M : mW) - 0.15) / 0.85, wTop = inB - wH, bx = VES.x + VES.w / 2, c = p.drawingContext;
+    window.simState.wTop = wTop;
     shadow(bx, VES.bottom + 0.5, VES.w * 0.6, 5, 0.26);                 // the vessel stands on the bench
     c.save(); const vg = c.createLinearGradient(0, VES.top, 0, VES.bottom); vg.addColorStop(0, 'rgb(216,218,222)'); vg.addColorStop(1, 'rgb(186,189,195)');
     c.fillStyle = vg; c.strokeStyle = 'rgba(0,0,0,0.28)'; c.lineWidth = 1; c.beginPath(); c.roundRect(VES.x, VES.top, VES.w, VES.bottom - VES.top, 6); c.fill(); c.stroke(); c.restore();
@@ -139,25 +141,25 @@ new p5((p) => {
     p.stroke(255, 255, 255, 120); p.strokeWeight(1); p.line(inX + 2, wTop + 2.5, inX + inW - 2, wTop + 2.5);
     p.stroke(30, 80, 160); p.strokeWeight(2); p.line(inX, wTop, inX + inW, wTop);
     // ice cubes: four, total area ∝ ice mass; on a plate above the vessel before Sekoita, floating after it
-    const side = Math.min(40, 36 * Math.sqrt(Math.max(iceNow, 0) / 0.5)), offs = [-66, -22, 22, 66];
+    const side = iceNow > GONE ? Math.min(40, Math.max(6, 36 * Math.sqrt(iceNow / 0.5))) : 0, offs = [-66, -22, 22, 66];
     if (!immersed) {
       const plateY = VES.top - 22;
       shadow(bx, plateY + 9, 100, 4, 0.2);
       grect(bx - 96, plateY, 192, 7, [[236, 238, 242], [190, 194, 200]], 3);
       for (const dx of offs) cube(bx + dx - side / 2, plateY - side, side);
     } else {
-      if (Qend > 0 && iceNow > 0.0005 && running && u < 0.97) {             // heat flows from the water up into the ice: arrows, orange
+      if (Qend > 0 && iceNow > GONE && running && u < 0.97) {             // heat flows from the water up into the ice: arrows, orange
         const t = p.millis() / 1000;
         const cb = wTop + side * (1 - FLOAT), run = Math.max(8, Math.min(34, inB - cb - 12));   // the arrows end at the cubes' undersides and stay inside the water
         for (const dx of [-44, 0, 44]) { const ph = (t * 0.9 + (dx + 44) / 132) % 1, ya = cb - 4 + run * (1 - ph); arrow(bx + dx, ya + 14, ya, [232, 89, 12]); }
       }
-      if (iceNow > 0.0005 && waterNow > 0.0005) for (const dx of offs) cube(bx + dx - side / 2, wTop - side * FLOAT, side, wTop, tempColor(TW, 105));
+      if (iceNow > GONE && waterNow > 0.0005) for (const dx of offs) cube(bx + dx - side / 2, wTop - side * FLOAT, side, wTop, tempColor(TW, 105));
     }
     // labels: temperatures top left, ice mass under the vessel
     p.noStroke();
     lab(waterNow > 0.0005 ? __(`vesi`, {twd: tx(TWd, 1), deg: DEG}) : __('vesi_jaatyi'), 14, ts(18), 'l', ts(13), [30, 80, 160], 320);
-    lab(iceNow > 0.0005 ? __(`jaa`, {ti: tx(TI, 1), deg: DEG}) : __('jaa_ei_jaljella'), 14, ts(18) + ts(19), 'l', ts(13), [60, 120, 150], 320);
-    lab(__(`jaata`, {icenow: tx(iceNow * 1000, 0)}), bx, VES.bottom + ts(15), 'c', ts(12));
+    lab(iceNow > GONE ? __(`jaa`, {ti: tx(TI, 1), deg: DEG}) : __('jaa_ei_jaljella'), 14, ts(18) + ts(19), 'l', ts(13), [60, 120, 150], 320);
+    lab(__(`jaata`, {icenow: tx(iceNow * 1000, iceNow > GONE && iceNow < 0.01 ? 1 : 0)}), bx, VES.bottom + ts(15), 'c', ts(12));
 
     // energy budget chart: bars to scale, gridlines, axis in kJ
     CH.y0 = Math.min(318, 400 - ts(5) - 2 * ts(15) - ts(16));   // on a phone the chart ends higher: room for two legend rows
@@ -186,7 +188,10 @@ new p5((p) => {
     for (let v = 0; v <= JMAX; v += tick) lab(`$${v}$`, CH.ax - 6, Y(v * 1000) + ts(4), 'r', ts(11), [60, 60, 60]);
     lab('$Q\\ (\\text{kJ})$', CH.ax - 6, CH.y1 - ts(18), 'l', ts(12), [60, 60, 60]);
     lab(`$${tk(Qv)}$`, xv + CH.bw / 2, Y(Qv) - 6, 'c', ts(11));
-    lab(`$${tk(Qj)}$`, xj + CH.bw / 2, Y(Math.max(Qj, Qv)) - 8, 'c', ts(11));
+    // the ice's sum sits over its own bar; only where the dashed line (the water's heat) would cross it, over the line
+    const yOwn = Y(Qj) - 8, yLine = Y(Qv), yj = yLine > yOwn - ts(11) - 2 && yLine < yOwn + 4 ? yLine - 8 : yOwn;
+    lab(`$${tk(Qj)}$`, xj + CH.bw / 2, yj, 'c', ts(11));
+    window.simState.ice = { yj, yTop: Y(Qj) };
     lab(__('vesi_2'), xv + CH.bw / 2, CH.y0 + ts(16), 'c', ts(12));
     lab(__('jaa_2'), xj + CH.bw / 2, CH.y0 + ts(16), 'c', ts(12));
     // legend on two rows, colour → what the bar says: the water's bar, then the two parts of the ice's bar

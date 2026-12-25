@@ -15,6 +15,8 @@ new p5((p) => {
   let sF, sS, sT, lF, lS, lT, btn, sSp, readout;
   let u = 0;                                                  // fraction of s covered so far, 0…1
   let running = false;
+  let pulled = '';                                            // F|s|t of the pull in progress; a change empties the pull
+  const key = () => `${sF.value()}|${sS.value()}|${sT.value()}`;
 
   const slider = (parent, min, max, val, step) => {
     const label = p.createElement('label').parent(parent);
@@ -31,7 +33,7 @@ new p5((p) => {
     [sS, lS] = slider(controls, 1, 20, 10, 0.5);     // matka s (m)
     [sT, lT] = slider(controls, 1, 20, 5, 0.5);      // aika t (s)
     btn = p.createButton(__('veda')).parent(controls);
-    btn.elt.addEventListener('click', () => { u = 0; running = true; });
+    btn.elt.addEventListener('click', () => { u = 0; pulled = key(); running = sF.value() > 0; });   // F = 0: the box stays
     const lv = p.createElement('label').parent(controls); p.createSpan(__('nopeus')).parent(lv); sSp = p.createSelect().parent(lv);
     for (const [txt, v] of [[__('hidas'), 0.5], [__('normaali'), 1], [__('nopea'), 2]]) sSp.option(txt, v);
     sSp.selected('1');                                         // pace only: the box covers s in the simulated time t
@@ -49,6 +51,7 @@ new p5((p) => {
     const W = F * s;                       // work over the whole distance
     const P = W / t;                       // average power
     const speed = Number(sSp.value());
+    if ((u > 0 || running) && key() !== pulled) { u = 0; running = false; }   // work done with other values is not this pull's work
     if (running) { u += Math.min(p.deltaTime, 100) / 1000 * speed / t; if (u >= 1) { u = 1; running = false; } }
     const Wdone = W * u;                   // constant force: work grows linearly with distance
 
@@ -141,7 +144,7 @@ new p5((p) => {
 
   function arrow(x1, y1, x2, y2, col) {
     p.stroke(col); p.strokeWeight(3); p.line(x1, y1, x2, y2);
-    const a = Math.atan2(y2 - y1, x2 - x1), L = 10;
+    const a = Math.atan2(y2 - y1, x2 - x1), L = Math.min(10, 0.5 * Math.hypot(x2 - x1, y2 - y1));   // a short arrow keeps its shaft
     p.fill(col); p.noStroke();
     p.triangle(x2, y2, x2 - L * Math.cos(a - 0.4), y2 - L * Math.sin(a - 0.4), x2 - L * Math.cos(a + 0.4), y2 - L * Math.sin(a + 0.4));
   }

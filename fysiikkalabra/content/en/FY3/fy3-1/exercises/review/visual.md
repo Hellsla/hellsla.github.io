@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ac2cbd67ba2ed09c
+CONTENT-HASH: 9d4d83a1b1008ed2
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy3-1-L2-02 — the line under the answer box starts "Eggs, two significant figures" — write the Answer step so the box reads "about 6.1 eggs".
+- none
 
 ## Checked
-- fy3-1-open-exercises-L2-1280-1, -2 (captures current, stamp.txt). Delta: L2-02 task card and solution; neighbouring L2-01 for layout.
-- KaTeX renders, chain aligned, nothing clipped. 390 px solution captures do not exist.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L2-08 principle paragraph; L3-05 task paragraphs.
+- Exercise figures at 390 px: L1-04, L1-09 (four options), L2-08 graphs.
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal point, terms consistent; English wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

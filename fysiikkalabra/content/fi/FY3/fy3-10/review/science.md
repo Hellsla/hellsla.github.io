@@ -1,13 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: dddee7e133db666d
+CONTENT-HASH: 4cd40d018dfaa612
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review: the diff, read in the context of lesson.md (text of all sections). inquiry.json, exit-ticket.json and the simulation were not reopened: the diff does not touch them.
-- Changed sentence: "yksiköineen" to "yksikköineen", a spelling fix; the substitution under it is unchanged and right.
-- Hero picture opened: two balloons of equal size, the helium one against the ceiling with its string hanging, the air one resting on the floor. Agrees with the opening question, the aria-label and the theory.
-- Recomputed: m/M 0,2075, 0,2064, 0,2076 and 0,2068 mol, mean 0,2071 mol; R = 8,32 ≈ 8,3 J/(mol·K); example n = 0,2073 ≈ 0,21 mol, m = 0,829 ≈ 0,83 g. All as printed.
-- Hash the same at the start and the end.
+batch delta review: p ∝ N at constant T and V; "simulaation lukemissa" is right for a simulated pressure; balloon recomputed: n = 91 200 mol, m = 2 645 kg, 720 kg lighter than the air it displaces; the equal-moles statement now carries its ideal-gas condition; one correct option.

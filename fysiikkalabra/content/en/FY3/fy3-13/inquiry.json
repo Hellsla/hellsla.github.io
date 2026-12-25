@@ -326,7 +326,7 @@
       "prompt": "A group's result is $\\theta_0 = -276 \\pm 18\\,{}^\\circ\\text{C}$. What does $\\pm 18\\,{}^\\circ\\text{C}$ mean?",
       "choices": [
         {
-          "text": "The lines that fit the measurements meet zero pressure between $-294\\,{}^\\circ\\text{C}$ and $-258\\,{}^\\circ\\text{C}$.",
+          "text": "The lines that fit the measurements meet zero pressure between about $-294\\,{}^\\circ\\text{C}$ and $-258\\,{}^\\circ\\text{C}$.",
           "correct": true,
           "feedback": "Correct. The uncertainty tells you over how wide an interval the lines that fit the measurement data meet zero pressure. The accepted value $-273.15\\,{}^\\circ\\text{C}$ lies in the interval, so the result agrees with it."
         },
@@ -340,7 +340,7 @@
         },
         {
           "text": "The zero point is either $-294\\,{}^\\circ\\text{C}$ or $-258\\,{}^\\circ\\text{C}$, not between them.",
-          "feedback": "The extreme lines mark the limits of the interval. The best estimate is in the middle of it, and all values in the interval fit the measurements."
+          "feedback": "The extreme lines mark the limits of the interval. The best estimate is the value given by the best-fit line, and all values in the interval fit the measurements."
         }
       ]
     },

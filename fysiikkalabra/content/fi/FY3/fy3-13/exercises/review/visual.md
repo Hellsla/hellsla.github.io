@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 96513eab08924a97
+CONTENT-HASH: bcb0a1febed14aef
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md:189 (L2-07 Mallivastaus b) — two colons in one sentence ("… enemmän: kyse ei ole … rikkoutumisesta: pisteet …") — "… enemmän. Kyse ei ole hajonnasta vaan mallin rikkoutumisesta: pisteet eivät ole suoralla."
+- [Minor] exercises/solutions.md, 4-16 Mallivastaus (b) — two colons in one sentence — "… enemmän. Kyse ei ole hajonnasta vaan mallin rikkoutumisesta: pisteet eivät ole suoralla."
+- [Minor] exercises/solutions.md:98, 4-20 Vastaus — `$$40\,{}^\circ\text{C}$$` renders as a boxed display row that breaks the sentence — make it inline `$…$`.
+- [Minor] exercises/solutions.md, 4-16 and 4-23 — a table is read under "Kuvaajan lukeminen" — "Taulukon lukeminen".
 
 ## Checked
-- Delta review (L2-07 Mallivastaus b, L3-05 Mallivastaus c "asteen osia"); captures current for this hash.
-- Opened: fy3-13-open-exercises-L2-1280-8 at full size; montage of L2-1280-8 to -13 and L3-1280-6 to -10.
-- New prose renders with correct numbers and units, boxes aligned, nothing clipped. 390 px relies on the packet's layout checks.
+- Delta; own element captures of the preview page at 390 px, everything opened: 4-7, 4-16, 4-19 (graph), 4-20, 4-23: task texts and open solutions, including the new best-line paragraph and Kaava rows.
+- 1280: 4-23.
+- Changed text and maths render; no clipping or overflow seen.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

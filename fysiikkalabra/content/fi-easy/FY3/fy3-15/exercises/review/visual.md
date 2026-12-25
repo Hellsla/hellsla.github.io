@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8f2d337ef8ced534
+CONTENT-HASH: 1f644a74d145f514
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- [Minor] solutions.md fy3-15-L1-03 — Annettu says "säteilyn teho pinta-alaa kohti", Periaate and Vastaus say "intensiteetti" without linking them — write "intensiteetti (teho pinta-alaa kohti) $I$" in Annettu, as fy3-12-L3-04 does.
 
 ## Checked
-- Delta: open-exercises 1280 L2 and L3: 2022 table value 2550 and the matching 31,4 % and 86,7 %, "kertaa sen polttoaineteho", "jaettuna polttoaineteholla", "Polttoaineen energiasta".
-- The peat task (core) has no opened-solution capture; its answer value changed only in precision (shown answer is rounded from the solution).
+- Delta at 390 px: L1-03, L1-05, L2-04, L3-05; at 1280 px: L1-05.
+- Captures current for this hash (stamp); own element captures from preview/fi-easy with solutions open.
+- Changed text, maths and surrounding layout: no clipping or overflow seen. Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

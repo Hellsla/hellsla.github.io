@@ -162,7 +162,7 @@ Toinen mahdollisuus on, että $Q_\text{v} < Q_\text{j}$, mutta vesi riittää l�
 ```latex
 m_\text{s} = \frac{Q_\text{v} - c_\text{j} m_\text{j} \Delta T_\text{j}}{s}
 ```
-Jäljelle jäävän jään massa on $m_\text{j} - m_\text{s}$. Kuvaaja näyttää lopputilan lämpötilan. Lämpötila riippuu veden alkulämpötilasta. Vettä on $0{,}30\,\text{kg}$ ja 0-asteista jäätä $0{,}10\,\text{kg}$. Niin kauan kuin veden luovuttama lämpö ei riitä sulattamaan jäätä, lämpötila pysyy $0\,{}^\circ\text{C}$:ssa. Sen jälkeen lämpötila nousee. Musta piste on ensimmäisen kuvan lasi, jossa vesi on 20-asteista.
+Jäljelle jäävän jään massa on $m_\text{j} - m_\text{s}$. Kuvaaja näyttää lopputilan lämpötilan. Lämpötila riippuu veden alkulämpötilasta. Vettä on $0{,}30\,\text{kg}$ ja 0-asteista jäätä $0{,}10\,\text{kg}$. Niin kauan kuin veden luovuttama lämpö ei riitä sulattamaan kaikkea jäätä, lämpötila pysyy $0\,{}^\circ\text{C}$:ssa. Sen jälkeen lämpötila nousee. Musta piste on ensimmäisen kuvan lasi, jossa vesi on 20-asteista.
 
 <svg viewBox="0 0 600 394" role="img" aria-label="Kaavan kuvaaja: 0,30 kg veden ja 0,10 kg 0-asteisen jään lopputilan lämpötila T veden alkulämpötilan Tv funktiona. Kun Tv on alle 26,6 °C, jäätä jää jäljelle ja T on 0 °C. Rajalla kaikki jää juuri sulaa, ja T on yhä 0 °C. Tämän jälkeen kaikki jää sulaa ja T nousee suoraviivaisesti, 40 °C:seen veden alkulämpötilassa 80 °C. Akselit on piirretty mittakaavassa." style="max-width:100%;font-size:24px">
   <rect x="100" y="70" width="152.8" height="240" fill="#d0e6fb" fill-opacity="0.55"/>

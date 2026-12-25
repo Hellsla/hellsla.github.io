@@ -40,7 +40,7 @@ Seinä eristää paremmin, koska sen U-arvo on pienempi. Sen läpi siirtyy vähe
 ```
 
 ### Energiatasapaino
-Kappaleen lämpötila pysyy vakiona, kun siihen tulee yhtä suuri teho kuin siitä lähtee. Tätä sanotaan energiatasapainoksi. Maapallo saa energiaa Auringon säteilynä. Noin $30\,\%$ siitä heijastuu suoraan takaisin avaruuteen. Heijastajia ovat pilvet, jää ja vaaleat pinnat. Loppu säteilystä imeytyy. Maapallo säteilee saman tehon pois pitkäaaltoisena lämpösäteilynä. Ilman kasvihuoneilmiötä tasapaino asettuisi noin $-18\,{}^\circ\text{C}$:n keskilämpötilaan.
+Kappaleen lämpötila pysyy vakiona, kun siihen tulee yhtä suuri teho kuin siitä lähtee. Tätä sanotaan energiatasapainoksi. Maapallo saa energiaa Auringon säteilynä. Noin $30\,\%$ siitä heijastuu suoraan takaisin avaruuteen. Heijastajia ovat pilvet, jää ja vaaleat pinnat. Loppu säteilystä imeytyy. Maapallo säteilee saman tehon pois pitkäaaltoisena lämpösäteilynä. Yksinkertainen säteilytasapainomalli laskee lämpötilan, joka Maalla olisi ilman kasvihuoneilmiötä. Tätä sanotaan efektiiviseksi säteilylämpötilaksi, ja se on noin $-18\,{}^\circ\text{C}$. Maanpinnan mitattu keskilämpötila on noin $+15\,{}^\circ\text{C}$.
 
 ### Kasvihuoneilmiö
 Ilmakehässä on vesihöyryä, hiilidioksidia ja metaania. Ne päästävät auringonvalon pääosin läpi. Noin viidesosa valosta kuitenkin imeytyy ilmakehään. Samat kaasut imevät maanpinnan lähettämää lämpösäteilyä. Ne säteilevät osan siitä takaisin alas. Maanpinta saa siksi enemmän energiaa kuin pelkästä Auringosta. Tasapaino asettuu noin $+15\,{}^\circ\text{C}$:een. Tätä sanotaan kasvihuoneilmiöksi. Se vastaa alun kysymykseen.
@@ -147,7 +147,7 @@ Kolmas virhe on luulla, että villapaita tuottaa lämpöä. Se vain hidastaa lä
 - Lämpö siirtyy johtumalla, konvektiolla ja lämpösäteilynä. Lämpötilaeron vuoksi energiaa siirtyy lämpimämmästä kappaleesta kylmempään. Kaikki kappaleet lähettävät lämpösäteilyä, myös kylmempi.
 - Rakennusosan läpi siirtyvä lämpöteho on $P = UA\Delta T$. Pieni U-arvo tarkoittaa hyvää lämmöneristystä.
 - Energiatasapainossa tuleva ja lähtevä teho ovat yhtä suuret. Silloin lämpötila pysyy vakiona.
-- Kasvihuonekaasut imevät maanpinnan lämpösäteilyä ja säteilevät osan takaisin. Siksi maanpinnan tasapainolämpötila nousee noin $-18\,{}^\circ\text{C}$:sta noin $+15\,{}^\circ\text{C}$:een.
+- Kasvihuonekaasut imevät maanpinnan lämpösäteilyä ja säteilevät osan takaisin. Siksi maanpinnan keskilämpötila on noin $+15\,{}^\circ\text{C}$. Yksinkertaisen mallin efektiivinen säteilylämpötila on vain noin $-18\,{}^\circ\text{C}$.
 - Kasvihuonekaasujen lisääntyminen rikkoo tasapainon hetkellisesti. Maapallo lämpenee, kunnes uusi tasapaino asettuu korkeampaan lämpötilaan.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: omakotitalo talviyönä. Lämpöä karkaa ulos ikkunoiden ja katon kautta. Oranssit nuolet näyttävät sen. Maassa on lunta." style="max-width:100%;font-size:24px">

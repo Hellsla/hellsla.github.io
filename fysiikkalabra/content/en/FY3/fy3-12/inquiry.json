@@ -52,7 +52,7 @@
       "layout": "models",
       "justify": true,
       "title": "Prediction 1: why is the ground warmer?",
-      "prompt": "Without the greenhouse effect the mean temperature of the ground would be about $-18\\,{}^\\circ\\text{C}$, but it is about $+15\\,{}^\\circ\\text{C}$. Three students explain the difference. Whose explanation do you think is the best?",
+      "prompt": "According to a simple model, without the greenhouse effect the mean temperature of the ground would be about $-18\\,{}^\\circ\\text{C}$, but it is about $+15\\,{}^\\circ\\text{C}$. Three students explain the difference. Whose explanation do you think is the best?",
       "choices": [
         {
           "text": "Aino: The atmosphere is like a blanket that stops heat from being conducted from the ground into space.",
@@ -186,7 +186,7 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Conclusion: why does added carbon dioxide warm the Earth?",
-      "prompt": "Based on the tables, write briefly why the ground is warmer with an atmosphere and what happens when carbon dioxide is added. Use the words *balance*, *excess* and *warming*.",
+      "prompt": "Based on the tables, write briefly why the ground is warmer with an atmosphere and what happens when carbon dioxide is added. Use the words *balance*, *excess* and *warming*. Also say whether the numbers are model values or measured results.",
       "model": "With an atmosphere, the ground receives atmospheric radiation of $150\\,\\text{W/m}^2$ in addition to the $240\\,\\text{W/m}^2$ from the Sun, and in balance the surface radiates the same amount, $390\\,\\text{W/m}^2$. Only a warmer surface can do that, $+15\\,{}^\\circ\\text{C}$ and not $-18\\,{}^\\circ\\text{C}$. The atmosphere does not produce energy, it returns part of the radiation of the surface. When carbon dioxide is added, at first less leaves into space than is absorbed (an excess of $3.6\\,\\text{W/m}^2$). The excess warms the Earth, and a warming Earth radiates more, so the excess decreases. A new balance is reached when the warming is $3.6 / 1.2 = 3.0\\,\\text{K}$. The tables are example values of a simple model; the real values are based on satellite and surface measurements and on climate models.",
       "criteria": [
         "I explained the warmer surface with an energy balance (in = out).",

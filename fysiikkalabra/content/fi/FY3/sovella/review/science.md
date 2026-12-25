@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: eb46c0424e14ce89
+CONTENT-HASH: 459b4babd128610c
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- s3 c, tick 2: a student who correctly uses the 150 bar difference must also write why gauge and absolute differences agree, which the part does not ask. Accept the correct difference, or ask for the reason.
+- s2, "Hyväksytään myös", bullet 1 covers c and d but names only a d tick.
 
 ## Checked
-- Delta review, language fi: only the two sentences added to the s2 "Hyväksytään myös" bullets.
-- By script: each italic opening matches exactly one tick of the named part in tasks.json.
-- s2 d: a different r leaves the energy equation unchanged, so its tick is met. Recomputed with 2.21 MJ/kg: c 0.130 kg, d 3.2 %; both round as before.
-- s2 a: interpolation at 181 kPa gives 117.0 °C. A reading of 116 to 118 °C is still a table or graph reading, so the tick is met; part d then gives 3.0 to 3.3 %, still about 3 %.
+- Delta since 9cf6be5555d69eb6: only solutions.md s3 c and d, where `\text{l/min}` became `\textsf{l}/\text{min}` (four lines). Diff read in full; tasks.json, answers.py and figures.py are unchanged.
+- The unit is still litres per minute and the litre sign now matches the rest of the task. No number changed: 725 l : 20 l/min = 36 min.
+- Every numeric answer recomputed again from the task data (237 W, 0,59, 119 W, 117 °C, 0,127 kg, 3,15 %, 248 kPa, 10,3 cm³, 14,7 l, 36,3 min, 89 min): all agree with answers.py.
+- The polish items are carried over from the previous report; the text they concern is unchanged.

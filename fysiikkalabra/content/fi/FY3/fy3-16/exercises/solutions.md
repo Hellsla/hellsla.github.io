@@ -133,7 +133,7 @@ $$
 **Muunnokset:** $\Delta T_\text{v} = 100\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 80\,\text{K}$, sama kelvineinä. $r = 2260\,\tfrac{\text{kJ}}{\text{kg}} = 2\,260\,000\,\tfrac{\text{J}}{\text{kg}}$.
 **Sijoitus:** $c_\text{v}\,\Delta T_\text{v} = 4190 \cdot 80\,\tfrac{\text{J}}{\text{kg}} = 335\,200\,\tfrac{\text{J}}{\text{kg}}$, $$\begin{aligned} Q_\text{v} &= 0{,}20\,\text{kg} \\ &\cdot (335\,200 + 2\,260\,000)\,\tfrac{\text{J}}{\text{kg}} \\ &= 519\,040\,\text{J} \end{aligned}$$ ja $\Delta T_\text{k} = \dfrac{519\,040\,\text{J}}{800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 25\,\text{kg}} = 25{,}95\,\text{K}$
 **Vastaus:** $26\,\text{K}$, kaksi merkitsevää numeroa kuten massoissa $0{,}20\,\text{kg}$ ja $25\,\text{kg}$.
-**Järkevyys:** Höyrystyminen vie $452\,\text{kJ}$ eli $87\,\%$ energiasta, ja pelkkä lämpeneminen laskisi kivien lämpötilaa vain noin $3{,}4\,\text{K}$. Kivien lasku on pieni verrattuna niiden $300\,{}^\circ\text{C}$:n lämpötilaan, koska kiviä on paljon. Höyryn lämpeneminen kasvattaisi laskua hieman, ja kiuas, joka lämmittää kiviä koko ajan, pienentäisi sitä; $26\,\text{K}$ on lasku ilman kiukaan lämmitystä.
+**Järkevyys:** Höyrystyminen vie $452\,\text{kJ}$ eli $87\,\%$ energiasta, ja pelkkä lämpeneminen laskisi kivien lämpötilaa vain noin $3{,}4\,\text{K}$. Lasku on pieni, koska kiviä on paljon. Höyryn lämpeneminen kasvattaisi laskua hieman, ja kiuas, joka lämmittää kiviä koko ajan, pienentäisi sitä; $26\,\text{K}$ on lasku ilman kiukaan lämmitystä.
 
 ## fy3-16-L3-02
 **Annettu:** jää $m_\text{jää} = 0{,}500\,\text{kg}$, $0\,{}^\circ\text{C}$; vesi $m_\text{v} = 2{,}00\,\text{kg}$, $T_\text{v} = 30{,}0\,{}^\circ\text{C}$; astia on eristetty; taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
@@ -245,8 +245,8 @@ $$
 
 ## fy3-16-L2-07
 **Annettu:** jää $m = 0{,}80\,\text{kg}$, $T_\text{jää} = 0\,{}^\circ\text{C}$, ulkona $26\,{}^\circ\text{C}$, $A = 0{,}70\,\text{m}^2$, $U = 1{,}4\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$; tehtävässä annettu $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
-**Kysytty:** jään kestoaika $t$ tunteina; lisäksi missä oppilaan virhe on
-**Periaate:** Oppilaan virhe on, että hän käytti lämpötilaeroksi ulkolämpötilaa kelvineinä, $26 + 273 = 299\,\text{K}$. Kaavaan $P = UA\Delta T$ tulee lämpötilojen erotus, ja erotus on sama celsiusasteina ja kelvineinä, koska asteikoilla on sama aste: $26\,{}^\circ\text{C} - 0\,{}^\circ\text{C} = 26\,\text{K}$ eli $299\,\text{K} - 273\,\text{K}$. Oppilas jätti sisälämpötilan huomiotta. Kun jäätä on, sisällä on $0\,{}^\circ\text{C}$ ja seinän energia sulattaa jään, $UA\Delta T\,t = s\,m$.
+**Kysytty:** jään kestoaika $t$ tunteina; lisäksi missä opiskelijan virhe on
+**Periaate:** Opiskelijan virhe on, että hän käytti lämpötilaeroksi ulkolämpötilaa kelvineinä, $26 + 273 = 299\,\text{K}$. Kaavaan $P = UA\Delta T$ tulee lämpötilojen erotus, ja erotus on sama celsiusasteina ja kelvineinä, koska asteikoilla on sama aste: $26\,{}^\circ\text{C} - 0\,{}^\circ\text{C} = 26\,\text{K}$ eli $299\,\text{K} - 273\,\text{K}$. Opiskelija jätti sisälämpötilan huomiotta. Kun jäätä on, sisällä on $0\,{}^\circ\text{C}$ ja seinän energia sulattaa jään, $UA\Delta T\,t = s\,m$.
 **Kaava:** $$\begin{aligned} P &= U A\,\Delta T \\
 E &= P\,t \\
 Q &= s\,m \\
@@ -258,7 +258,7 @@ $$
 **Muunnokset:** Ei lämpötilojen muunnosta: $\Delta T = 26\,\text{K}$. Sulamislämpö $s = 334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$ ja lopuksi $1\,\text{h} = 3600\,\text{s}$.
 **Sijoitus:** $t = \dfrac{334\,000\,\tfrac{\text{J}}{\text{kg}} \cdot 0{,}80\,\text{kg}}{1{,}4\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}} \cdot 0{,}70\,\text{m}^2 \cdot 26\,\text{K}} = \dfrac{267\,200\,\text{J}}{25{,}48\,\text{W}} = 10\,487\,\text{s} = 2{,}913\,\text{h}$
 **Vastaus:** $2{,}9\,\text{h}$, kaksi merkitsevää numeroa kuten arvoissa $0{,}80\,\text{kg}$, $0{,}70\,\text{m}^2$ ja $1{,}4\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$.
-**Järkevyys:** Oppilaan tulos $0{,}25\,\text{h}$ eli noin $15$ minuuttia olisi liian lyhyt: teho $25\,\text{W}$ sulattaa kilogramman jäätä vasta tunneissa. Virheellisen ja oikean tuloksen suhde $\dfrac{2{,}913}{0{,}253} \approx 11{,}5$ on sama kuin lämpötilaerojen suhde $\dfrac{299}{26} \approx 11{,}5$, mikä osoittaa, että koko ero tulee väärästä $\Delta T$:stä. Tulos on saman kokoluokan kuin kappaleen esimerkissä: noin kolme tuntia.
+**Järkevyys:** Opiskelijan tulos $0{,}25\,\text{h}$ eli noin $15$ minuuttia olisi liian lyhyt: teho $25\,\text{W}$ sulattaa kilogramman jäätä vasta tunneissa. Oikean ja virheellisen tuloksen suhde $\dfrac{2{,}913}{0{,}253} \approx 11{,}5$ on sama kuin lämpötilaerojen suhde $\dfrac{299}{26} \approx 11{,}5$, mikä osoittaa, että koko ero tulee väärästä $\Delta T$:stä. Tulos on saman kokoluokan kuin kappaleen esimerkissä: noin kolme tuntia.
 
 ## fy3-16-L2-08
 **Annettu:** ensimmäinen retki $m_1 = 1{,}0\,\text{kg}$, $U_1 = U$, $\Delta T_1 = 20\,\text{K}$; toinen retki $m_2 = 1{,}5\,\text{kg}$, $U_2 = 0{,}5\,U$, $\Delta T_2 = 30\,\text{K}$; pinta-ala $A$ sama
@@ -296,7 +296,7 @@ Sähkö: $C_\text{A} = \dfrac{5443\,\text{kWh}}{1{,}00} \cdot 0{,}15\,\tfrac{\te
 Puu: massa $= \dfrac{5443\,\text{kWh}}{0{,}70 \cdot 4{,}167\,\tfrac{\text{kWh}}{\text{kg}}} = 1866\,\text{kg}$, joten $C_\text{B} = 1866\,\text{kg} \cdot 0{,}18\,\tfrac{\text{€}}{\text{kg}} = 335{,}9\,\text{€}$
 Säästö: $C_\text{A} - C_\text{B} = 816{,}5\,\text{€} - 335{,}9\,\text{€} = 480{,}6\,\text{€}$
 **Vastaus:** noin $480\,\text{€}$ ($480{,}6\,\text{€}$): puulämmitys on tämän mallin mukaan noin $480\,\text{€}$ edullisempi; kaksi merkitsevää numeroa, koska $U = 0{,}50$ ja $A = 120\,\text{m}^2$ tunnetaan kahdella numerolla.
-**Järkevyys:** Kauden energia $5443\,\text{kWh} \approx 19{,}6\,\text{GJ}$, ja puun energiasisältö $1866\,\text{kg} \cdot 15\,\tfrac{\text{MJ}}{\text{kg}} \cdot 0{,}70 \approx 19{,}6\,\text{GJ}$ täsmää. Yhden hyödyksi saadun kilowattitunnin hinta on sähköllä $0{,}15\,\tfrac{\text{€}}{\text{kWh}}$ ja puulla $\dfrac{0{,}18}{0{,}70 \cdot 4{,}167}\,\tfrac{\text{€}}{\text{kWh}} \approx 0{,}062\,\tfrac{\text{€}}{\text{kWh}}$, eli sähkö on noin $2{,}4$ kertaa kalliimpaa, ja kustannussuhde $816{,}5 : 335{,}9 \approx 2{,}4$ on sama.
+**Järkevyys:** Kauden energia $5443\,\text{kWh} \approx 19{,}6\,\text{GJ}$, ja puusta hyödyksi saatu energia $1866\,\text{kg} \cdot 15\,\tfrac{\text{MJ}}{\text{kg}} \cdot 0{,}70 \approx 19{,}6\,\text{GJ}$ täsmää. Yhden hyödyksi saadun kilowattitunnin hinta on sähköllä $0{,}15\,\tfrac{\text{€}}{\text{kWh}}$ ja puulla $\dfrac{0{,}18}{0{,}70 \cdot 4{,}167}\,\tfrac{\text{€}}{\text{kWh}} \approx 0{,}062\,\tfrac{\text{€}}{\text{kWh}}$, eli sähkö on noin $2{,}4$ kertaa kalliimpaa, ja kustannussuhde $816{,}5 : 335{,}9 \approx 2{,}4$ on sama.
 **Mallivastaus c)-kohtaan:** puulämmitys on edullisempi. Johtopäätös riippuu hinnoista ja hyötysuhteista: jos puun hinta olisi yli noin $0{,}44\,\tfrac{\text{€}}{\text{kg}}$, sähkö olisi halvempaa. Malli olettaa vakion sisälämpötilan, kuukausien keskilämpötilat ja että vain $UA$ kuvaa häviöt; ilmanvaihto, takan käyttämisen vaiva ja puun varastointi eivät näy laskussa. Esimerkkiaineiston hinnat ja lämpötilat ovat keksittyjä.
 
 ## fy3-16-L3-05

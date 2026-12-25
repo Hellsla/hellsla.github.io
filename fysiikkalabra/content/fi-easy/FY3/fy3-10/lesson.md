@@ -202,7 +202,7 @@ Tilanyhtälön laskuissa toistuu kolme virhettä:
 - Ainemäärä $n$ kertoo kaasun määrän mooleina: $n = N/{N_\text{A}} = m/M$.
 - Paine on verrannollinen lausekkeeseen $NT/V$. Paine kaksinkertaistuu, kun hiukkasmäärä tai kelvinlämpötila kaksinkertaistuu. Se kaksinkertaistuu myös, kun tilavuus puolittuu.
 - Kun kaasun määrä pysyy samana, $p_1V_1/T_1 = p_2V_2/T_2$. Tästä saadaan erilliset kaasulait.
-- Samassa paineessa, lämpötilassa ja tilavuudessa on aina yhtä monta moolia kaasua. Kaasun laji ei vaikuta. Punnitus antaa kaikille kaasuille saman $m/M$.
+- Ideaalikaasumallissa samassa paineessa, lämpötilassa ja tilavuudessa on yhtä monta moolia kaasua. Kaasun laji ei vaikuta. Punnitus antaa kaikille kaasuille saman $m/M$.
 - Ideaalikaasumalli toimii hyvin tavallisissa oloissa. Se ei toimi hyvin suurissa paineissa eikä matalissa lämpötiloissa.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: kuumailmapallo leijuu järven yllä. Korin yläpuolella palava liekki lämmittää pallon sisällä olevaa ilmaa." style="max-width:100%;font-size:24px">

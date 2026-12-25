@@ -104,7 +104,7 @@
 ## fy3-2-L3-02
 **Annettu:** massa $m = 2{,}0\,\text{kg}$, putoamiskorkeus $h = 1{,}5\,\text{m}$, pudotuksia $n = 20$, $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** veden sisäenergian kasvu $\Delta U$ jouleina
-**Periaate:** Energia säilyy. Pudotessaan paino menettää energiaa nostotyön $m g h$ verran, ja oletuksen mukaan kaikki tämä energia siirtyy siipipyörän kautta veteen sisäenergiaksi. Jokainen pudotus siirtää saman energian, joten pudotukset lasketaan yhteen.
+**Periaate:** Energia säilyy. Pudotessaan punnus menettää energiaa nostotyön $m g h$ verran, ja oletuksen mukaan kaikki tämä energia siirtyy siipipyörän kautta veteen sisäenergiaksi. Jokainen pudotus siirtää saman energian, joten pudotukset lasketaan yhteen.
 **Kaava:** $$\begin{aligned} W_1 &= m g h \\ \Delta U &= n W_1 \\ &= n m g h \end{aligned}$$
 **Muunnokset:** Massa on kilogrammoina ja korkeus metreinä, joten muunnoksia ei tarvita. Pudotusten lukumäärä $n = 20$ on pelkkä luku.
 **Sijoitus:** $W_1 = 2{,}0\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 1{,}5\,\text{m} = 29{,}43\,\text{J}$; $\Delta U = 20 \cdot 29{,}43\,\text{J} = 588{,}6\,\text{J}$
@@ -203,7 +203,7 @@ Koska voima kasvaa nollasta tasaisesti, kuvaaja on origon kautta kulkeva suora j
 **Sijoitus:**
 
 $$\begin{aligned} W &= 0{,}5 \cdot 10{,}0\,\text{N} \cdot 0{,}100\,\text{m} \\ &= 0{,}500\,\text{J} \\ h &= \dfrac{0{,}500\,\text{J}}{0{,}20\,\text{kg} \cdot 9{,}81\,\dfrac{\text{m}}{\text{s}^2}} = 0{,}2548\,\text{m} \\ &= 25{,}48\,\text{cm} \end{aligned}$$
-**Vastaus:** a) voima on likimain verrannollinen venymään, $F \approx 1{,}0\,\tfrac{\text{N}}{\text{cm}} \cdot s$; b) $W = 0{,}50\,\text{J}$; c) $25\,\text{cm}$ ($25{,}5\,\text{cm}$ ennen pyöristystä), kaksi merkitsevää numeroa kuten massassa $0{,}20\,\text{kg}$.
+**Vastaus:** a) voima on likimain verrannollinen venymään, $F \approx 1{,}0\,\tfrac{\text{N}}{\text{cm}} \cdot s$; b) $W = 0{,}50\,\text{J}$; c) $25\,\text{cm}$ ($25{,}48\,\text{cm}$ ennen pyöristystä), kaksi merkitsevää numeroa kuten massassa $0{,}20\,\text{kg}$.
 **Järkevyys:** Jos voima olisi koko matkan $10{,}0\,\text{N}$, työ olisi $10{,}0\,\text{N} \cdot 0{,}100\,\text{m} = 1{,}0\,\text{J}$; kolmion työ on tästä puolet, koska keskimääräinen voima on $5{,}0\,\text{N}$. Mittauspisteiden puolisuunnikassumma antaa saman: $0{,}020\,\text{m} \cdot 25{,}0\,\text{N} = 0{,}50\,\text{J}$. Kappaleen paino on $0{,}20\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \approx 2{,}0\,\text{N}$, ja $2{,}0\,\text{N} \cdot 0{,}25\,\text{m} \approx 0{,}50\,\text{J}$.
 
 ## fy3-2-L3-05
@@ -219,7 +219,7 @@ Suoralta luetaan $h = 6{,}52\,\text{m}$ kohdassa $t = 8{,}0\,\text{s}$, joten ku
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä. Lopuksi $1\,\text{kW} = 1000\,\text{W}$.
 **Sijoitus:**
 
-$$\begin{aligned} G &= 450\,\text{kg} \cdot 9{,}81\,\dfrac{\text{m}}{\text{s}^2} \\ &= 4414{,}5\,\text{N} \\ P &= 4414{,}5\,\text{N} \cdot 0{,}815\,\dfrac{\text{m}}{\text{s}} = 3598\,\text{W} \\ &= 3{,}598\,\text{kW} \\ P t &= 3598\,\text{W} \cdot 8{,}0\,\text{s} \\ &= 28\,780\,\text{J} \\ m g h &= 4414{,}5\,\text{N} \cdot 6{,}5\,\text{m} \\ &= 28\,690\,\text{J} \end{aligned}$$
+$$\begin{aligned} G &= 450\,\text{kg} \cdot 9{,}81\,\dfrac{\text{m}}{\text{s}^2} \\ &= 4414{,}5\,\text{N} \\ P &= 4414{,}5\,\text{N} \cdot 0{,}815\,\dfrac{\text{m}}{\text{s}} \approx 3598\,\text{W} \\ &= 3{,}598\,\text{kW} \\ P t &= 3598\,\text{W} \cdot 8{,}0\,\text{s} \\ &\approx 28\,780\,\text{J} \\ m g h &= 4414{,}5\,\text{N} \cdot 6{,}5\,\text{m} \\ &\approx 28\,690\,\text{J} \end{aligned}$$
 **Vastaus:** $3{,}6\,\text{kW}$, kaksi merkitsevää numeroa kuten massassa ja korkeusmittauksissa. Perustelut: a) korkeus kasvaa tasaisesti, joten nopeus on likimain vakio, $v \approx 0{,}82\,\text{m/s}$; b) oppitunnin mukaan tasaisella nopeudella nostovoima on yhtä suuri kuin paino, kuten kaavan $W = m g h$ johdossa; d) työt ovat $28{,}8\,\text{kJ}$ ja $28{,}7\,\text{kJ}$, eli ne eroavat alle prosentin.
 **Järkevyys:** Karkea arvio: paino on noin $4400\,\text{N}$ ja nopeus noin $0{,}8\,\text{m/s}$, joten teho on noin $3500\,\text{W}$. Vertailu d) on johdonmukainen: sovitetun suoran antama työ $P t$ ja taulukon pisteestä laskettu $m g h$ eroavat alle prosentin. Kilowattien teho on uskottava rakennusnosturin nostomoottorille, kun vain nostotyö otetaan huomioon.
 

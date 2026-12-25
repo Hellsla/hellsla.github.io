@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3351b6aecc6897e7
+CONTENT-HASH: 0ab49834e99cbe52
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- exercises.json fy3-10-L2-10 — the question never asks for a "suuruusluokka" before defining it; add "Valitse suuruusluokka." before the definition.
+- content/fi-easy/FY3/fy3-10/exercises/exercises.json:353 — L2-10 ei sano, mitä lopuksi tehdään — lisää loppuun "Valitse suuruusluokka."
+- content/fi-easy/FY3/fy3-10/exercises/solutions.md:199 — "ainemäärä pieneni enemmän kuin paine" vertaa eri suureita — "Siksi ainemäärä pieneni suhteessa enemmän kuin paine."
 
 ## Checked
-Delta review: only the changed order-of-magnitude sentence in the listed task text was reviewed (diff against origin/main). The wording is understandable in selkosuomi.
-L2-10: 6,9·10^3 mol gives 10^4 mol; distractors consistent. Followable with the choices; no disclosure.
+- Delta: välituloksiin lisätyt numerot ovat johdonmukaisia; vastaukset ennallaan.
+- Uusi lämpötilaperustelu nimeää syyn. Kuvakaappauksia ei avattu.

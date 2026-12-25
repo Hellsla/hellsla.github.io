@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 86239fad3bb86e54
+CONTENT-HASH: ae0aa8a3ca67000e
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- solutions.md:412 (L1-10) — the limit is √10 ≈ 3.2 here but "over 3" in the option's feedback; 6.7 passes both — name one limit.
+- exercises.json:39 and :340 (L1-05, L2-09) — "the temperature of the ice": after 220 kJ it is water — "the temperature".
 
 ## Checked
-- Delta review: read the diff and the whole L3-05 task and solution, not the rest of the set again.
-- The broken row still reads cM(T − T_0) = m_s (r + c(100 °C − T)): the bracket opens in the first row and closes in the second, the plus sign is kept, no symbol is lost.
-- It follows from the row above by factoring out m_s, and dividing by the bracket gives the last row.
-- Recomputed: 56 565 J / 2 406 650 J/kg = 23.5 g; water 0.386 kg, 16 times the steam; 94 % from condensation.
-- Hash the same at the start and the end.
+- Full review: exercises.json, solutions.md, answers.py and the figures.
+- All 21 numeric answers recomputed with my own formulas from the task texts; all inside tolerance.
+- L1-06, L1-07 and L1-10: exactly one correct option, feedback right; the wrong values 666 J, 1.7·10⁵ J and 4.5·10⁶ J give the orders shown.
+- L2-08 order: 83.8, 167, 201 and 226 kJ.
+- Melting curve seen in the capture: corners at 20 and 220 kJ on grid crossings; 333 kJ/kg and 2083 J/(kg·K).
+- L1-10: the note on 333 against 334 kJ/kg is right, both give 10⁶ J.
+- L3-01 and L3-05 state no heat losses; the ice is checked to melt completely.
+- Every solution has the same numbers as the Finnish one. Hash the same at the start and the end.

@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: fa1de8506eae63ec
+CONTENT-HASH: 1bea8633ad1bac8f
 
 ## Blocking
 
 ## Polish
+- [Minor] review/shots/fy3-8-exp-exp-2-390-2.png: in the narrow extra-experiment column the readout row ΔT = T − 20 °C = … = 50 K runs to the card's border; let it wrap.
 
 ## Checked
-- batch delta review: fig 1-4 and 8-11 at 390, sim-390, fig-row-1280, theory-1280-1..3 (changed hole, gamma and isotropy sentences).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: sim-390, all figures (390), both experiments (390), opened Summary and the new optional task with model answer.
