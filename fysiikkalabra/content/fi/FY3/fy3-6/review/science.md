@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 75826755168a683b
+CONTENT-HASH: 103019b7498e0ce4
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: the new opening sentence (beach sand warms faster than water) is right and answers the Miksi question; it agrees with the two causes that follow (c about one fifth, thin surface layer). Rest of the lesson not re-read. Hash the same at the start and the end.
+batch delta review: recomputed 26,8 and 44,0 °C (8,5 and 30 kJ, 160 and 838 J/K), 40,0, 55,0 and 63,1 °C; feedback wording is right for model values, one correct option each; the added request for a model assumption matches the model answer and criterion 4.

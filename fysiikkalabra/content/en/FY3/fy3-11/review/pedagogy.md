@@ -1,20 +1,22 @@
-VERDICT: FAIL
-CONTENT-HASH: 9be07ebb5955fc1c
+VERDICT: PASS
+CONTENT-HASH: d22610887db3a439
 
 ## Blocking
-- content/en/FY3/fy3-11/lesson.md:19 and :155 (lessons/FY3/fy3-11/figures.py:103, :69; aria-labels via :59, :80) — Both figures name the work done BY the gas `W` (`W = F Δs = pAΔs = pΔV`, `W = pΔV`), while the text beside them says `W_g` = pΔV and `W` = work done ON the gas, `W = -W_g`. A student reading the figure puts +pΔV into ΔU = Q + W, the very error that Find the mistake targets. — Label the gas's work `W_g` in both figures and their aria-labels, in every language, and regenerate.
 
 ## Polish
 - content/en/FY3/fy3-11/inquiry.json:272 — "condensing power station"; elsewhere "power plant". — "condensing power plant".
 - content/en/FY3/fy3-11/inquiry.json:367 — `P_h` is district heating here but waste heat in Worked example 1. — Use `P_dh`.
-- content/en/FY3/fy3-11/inquiry.json:333 — Required task with two simultaneous equations is heavy for one lesson. — Consider `"optional": true`.
+- lessons/FY3/fy3-11/sim.js:375 — the English simulation readout uses a decimal comma ("ΔV = 1,00 l"), while the tasks and tables use a point. — Format by page language.
+- content/en/FY3/fy3-11/lesson.md:10 and :29 — both paragraphs exceed about 120 words. — Split each where the subject changes.
+- content/en/FY3/fy3-11/inquiry.json:333 — a required two-equation task is heavy for one lesson. — Consider `"optional": true`.
 
 ## Checked
+- The earlier blocking finding is fixed: both figures and aria-labels show W_g for the gas's work.
 - Path from prerequisites to the opening question's answer; slot goals met.
-- Predictions come before the evidence; experiments can refute the wrong options.
-- Simulation run in the preview (cool-first cycle): picture, graph and readout consistent.
-- No answer disclosed before commitment; feedback repairs the misconceptions.
-- Worked example staged in seven steps; exit ticket tests the core idea.
-- Phone captures of the simulation and theory figures: legible, nothing clipped seen.
+- Predictions precede evidence; both experiments can refute the wrong options.
+- Theory figures at 390 px: legible, colour with labels.
+- Simulation captures: picture, graph, bars and readout agree; controls usable.
+- Worked example staged in seven steps.
+- Retrieval, Find the mistake, transfer, checks and exit ticket: feedback repairs misconceptions.
+- Changes since the earlier read (Δs notation, gas/piston wording, summary) are consistent.
 - Exercise set not judged (reviewed apart).
-- Text and inquiry read against the packet; same structure as Finnish.

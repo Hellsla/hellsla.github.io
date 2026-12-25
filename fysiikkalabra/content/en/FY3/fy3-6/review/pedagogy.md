@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 20a4f3294041fedd
+CONTENT-HASH: 883ce92defb72082
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- None.
 
 ## Checked
-- batch delta review: the added opening sentence "Beach sand heats up faster than water" gives "An important reason" its referent and matches the Miksi question and the figures; 390 px captures opened.
+- batch delta review: feedback wording; the added prompt to name a model assumption matches the criterion and model answer.

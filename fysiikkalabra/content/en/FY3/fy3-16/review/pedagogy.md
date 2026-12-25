@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: c6980683530eb444
+CONTENT-HASH: a31b6ac2d560acf9
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- None.
 
 ## Checked
-- batch delta review: conditions added to the summary (pure substance, ice at 0 °C, wall heat only) match the worked example; $r \approx$ in the exit ticket and "=" for 6285 J/K are correct; 390 px captures opened.
+- batch delta review: the added model-versus-measurement question matches the criterion and model answer.

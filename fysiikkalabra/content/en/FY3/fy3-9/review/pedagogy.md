@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 5794f87f8d88f7e9
+CONTENT-HASH: 577fb609940b2344
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- None.
 
 ## Checked
-- batch delta review: the kelvin conversion as a quantity equation matches its lead sentence and symbol explanation; 390 px captures opened, figures legible with labels beside colour.
+- batch delta review: feedback wording; the model-versus-measurement question matches the existing criterion and model answer.
