@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: ac4dcba80a7d903a
+CONTENT-HASH: 070005c2ce303fa1
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json:555 fy2-8-L3-04, last sentence — "takes the predicted increase of part b)" is not recognised by scripts/subpart.py, so the page gives no part-by-part feedback. — "The answer box takes the result of part b) as the predicted increase from $2020$ to $2040$ in ppm."
-- solutions.md:156 fy2-8-L1-06 Model answer — carried: "simple radiative balance model" and "effective radiating temperature", while the option's feedback has the plain wording (C).
-- solutions.md fy2-8-L2-12 Reasonableness — carried: about 1700 kg, not "about a thousand kilograms" (C).
+- exercises.json:527 fy2-8-L2-12, feedback of the right option — 1.7 · 10^3 kg is called "about one and a half tonnes" — "about 1.7 tonnes".
+- exercises.json:536 fy2-8-L2-12, feedback of 10^6 kg — 1.7 · 10^6 kg is called "a thousand tonnes" — "about 1700 tonnes".
+- exercises.json:133 fy2-8-L1-09 — "heat of combustion" for the LHV value that L2-12 calls "heating value" — use "heating value" in both.
 
 ## Checked
-- Delta judged: the git diff of exercises.json, solutions.md and answers.py since 19a3d9d.
-- L2-02 recomputed: (820 - 41) g/kWh · 3600 kWh = 2 804 400 g = 2.8044 t → 2.8 t; coal 2.952 t, rooftop panels 0.1476 t (5 %). 41 g/kWh is the lower limit of the lesson's 41–48. Check: 2.8 accepted; the wind source (2.9) "close", not accepted; coal alone (2.95) rejected.
-- L3-04 recomputed: slopes 1.1, 1.55 and 2.2 ppm/a; increase 2.2 · 20 = 44 ppm, 414 + 44 = 458 ppm; whole data 97/60 · 20 = 32 ppm → 446 ppm. The box asks for the increase; 44 accepted, 32 and 458 rejected.
-- L2-12, the four shortened reasons: exactly one is right, m = E_useful/(ηH) = 72 000 : (0.90 · 47) = 1702 kg; the others give MJ²/kg, 1379 kg and tens of kilograms, and their feedback fits.
-- Bus and car task and the steady-decrease sentence: compared with the Finnish, same meaning; no number changed.
-- Every numeric answer of the set lies within its tolerance of the answers.py output; answer and tolerance of the shared tasks are the same in fi, en and fi-easy. The unchanged tasks were not read again.
-- Answer checks computed from the rule in templates/virhe.js; the built page was not opened in a browser.
+- Full review, as the packet asks: tasks, options, feedback, solutions.md and answers.py read from the packet.
+- The 22 numeric answers recomputed with own formulas; all agree with answers.py and are within tolerance.
+- The 16 wrong values recomputed; each fits its hint, none is within 5 % of its answer. L2-03 shows $m = eE$; the hints for 16 and -189.35 are gone.
+- Multiple choice (L1-06, L1-07, L2-07, L2-08, L2-12): one right option each; the feedback on the others is right.
+- L2-12: 1702 kg, extremes 1209 and 2253 kg, always 10^3 kg.
+- L2-10, L2-11, L3-06: ratio 16.7; wind shares 59.7, 53.4 and 50.7 %; changes -76.7, -38.3 and -81.8 %.
+- L3-04 and L3-05: 458 and 446 ppm; 52.7 %, 61.9 % and the difference 9.2 percentage points.
+- Scope: $m = eE$, $E = Hm$ and one device's efficiency, all FY2.
+- Hash the same at the start and at the end. Figures judged from code and description; no captures or built page opened.

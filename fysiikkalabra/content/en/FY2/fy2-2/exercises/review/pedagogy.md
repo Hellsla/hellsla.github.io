@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 34532ee4b03b20d8
+CONTENT-HASH: 1bac5004cacb91d4
 
 ## Blocking
 - none
@@ -8,6 +8,4 @@ CONTENT-HASH: 34532ee4b03b20d8
 - none
 
 ## Checked
-- L1-12 feedback: 8.4 kJ is below a 54 kJ phone battery, so the comparison is correct and concrete.
-- The feedback still names the one slip (kcal read as cal).
-- Rest of the diff judged in context; teacher-approved text changes not re-judged.
+- L2-05 hint: "per hundred grams" is clear English, names the slip and does not state the answer.

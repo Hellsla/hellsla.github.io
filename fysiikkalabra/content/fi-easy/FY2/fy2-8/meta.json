@@ -37,5 +37,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-lampoarvo": "Kun polttoaine palaa, sen kemiallinen energia vapautuu lämpönä.",
+    "card:fy2-kilowattitunti": "Energia lasketaan kilowattitunteina: $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$.",
+    "card:fy2-voimalaitos": "Tuotantotavat ovat erilaisia, esimerkiksi säädettävyydeltään.",
+    "card:fy2-sateilyenergia": "Auringon energia tulee Maahan säteilyenergiana."
+  }
 }

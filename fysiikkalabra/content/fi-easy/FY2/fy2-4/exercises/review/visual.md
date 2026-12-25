@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5dc3c9bbe05bc884
+CONTENT-HASH: 8f79e663c5f4a0c2
 
 ## Blocking
 - none
@@ -8,8 +8,9 @@ CONTENT-HASH: 5dc3c9bbe05bc884
 - none
 
 ## Checked
-- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: L2-07 card (all five reworded options with feedback).
-- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
+- Delta. Own 390 px captures of the fi-easy preview built now: cards 4-1, 4-19, 4-22; mistake feedback visible, KaTeX set, no clipping.
+- Script: every numeric exercise mistake value of the set typed in at 390 px; each showed its own feedback.
+- Other changed strings judged from the diff. Packet contact sheets not opened; unchanged page not re-reviewed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

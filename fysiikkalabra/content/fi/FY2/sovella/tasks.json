@@ -3,6 +3,7 @@
   "tasks": [
     {
       "id": "fy2-s1",
+      "rasti": true,
       "title": "Kaupunki luopuu hiilivoimasta",
       "source": "example",
       "source_note": "Kaupunki, sen sähkönkulutus, voimaloiden tehot, käyttöasteet ja vuodenaikojen osuudet ovat keksittyjä esimerkkiarvoja, joiden suuruusluokka vastaa suomalaisia voimaloita. Päästökertoimet ovat todellisia: IPCC:n viides arviointiraportti (AR5, 2014), työryhmä III, liite III, elinkaaren päästöjen mediaanit pyöristettyinä. Biomassan kerroin on IPCC:n tiettyjä biomassan tuotantoketjuja koskevan elinkaarivertailun mediaani, ei kaiken metsähakkeesta tuotetun sähkön yleispätevä kerroin.",
@@ -68,7 +69,7 @@
               "detail": "Kivihiili $3{,}1 \\cdot 10^{5}\\,\\text{t}$, maakaasu $1{,}9 \\cdot 10^{5}\\,\\text{t}$ ja tuulivoima $4{,}2 \\cdot 10^{3}\\,\\text{t}$ vuodessa, tonneina tai kilogrammoina."
             },
             {
-              "text": "Vertaa vaihtoehtoja: maakaasu pienentää päästöä noin $40\\,\\%$, tuulivoima noin $99\\,\\%$.",
+              "text": "Vertasin vaihtoehtoja ja kirjoitin, että maakaasu pienentää päästöä noin $40\\,\\%$ ja tuulivoima noin $99\\,\\%$.",
               "tag": "math",
               "points": 1
             }
@@ -86,7 +87,7 @@
           },
           "criteria": [
             {
-              "text": "Käyttää vuodenaikataulukkoa: talven energia on $32\\,\\%$ tuulivoimaloiden vuosienergiasta ja $31\\,\\%$ kaupungin vuosikulutuksesta.",
+              "text": "Luin vuodenaikataulukosta talven osuudet: $32\\,\\%$ tuulivoiman vuosienergiasta ja $31\\,\\%$ kaupungin vuosikulutuksesta.",
               "tag": "transfer",
               "points": 1
             },
@@ -101,9 +102,10 @@
               "detail": "Tuulivoimaloiden keskiteho talvella $\\approx 58\\,\\text{MW}$ ja kaupungin keskimääräinen tarve $\\approx 55\\,\\text{MW}$."
             },
             {
-              "text": "Päättelee, että talven energia riittää keskimäärin, mutta tyynenä pakkasiltana tuulivoimaloiden yhteisteho voi jäädä alle $7\\,\\text{MW}$:n, kun tarve on $80\\,\\text{MW}$, joten muualta tarvitaan yli $73\\,\\text{MW}$.",
+              "text": "Kirjoitin, että talven energia riittää keskimäärin, mutta tyynenä pakkasiltana tarvitaan muualta yli $73\\,\\text{MW}$.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "Tyynenä pakkasiltana tuulivoimaloiden yhteisteho voi jäädä alle $7\\,\\text{MW}$:n, kun tarve on $80\\,\\text{MW}$."
             }
           ]
         },
@@ -114,19 +116,21 @@
           "text": "Vuoden sähkön voisi tuottaa myös noin $40$ aurinkopuistolla. Arvioi aineiston avulla, kuinka paljon aurinkopuistot auttaisivat tammikuun huippuiltana. Mitkä taulukon tuotantotavat voisivat tuottaa tehoa tyynenä pakkasiltana, ja mitä rajoituksia niillä on?",
           "criteria": [
             {
-              "text": "Käyttää aineistoa: talvella aurinkovoimasta tulee vain noin $4\\,\\%$ vuoden energiasta (keskimäärin noin $7\\,\\text{MW}$), ja pimeänä iltana teho on nolla.",
+              "text": "Käytin aineistoa ja kirjoitin, että talvella aurinko tuottaa vain noin $4\\,\\%$ vuoden energiasta (keskimäärin noin $7\\,\\text{MW}$) ja pimeänä iltana ei mitään.",
               "tag": "graph",
               "points": 1
             },
             {
-              "text": "Nimeää vähintään kaksi säädettävää tai tasaisesti tuottavaa vaihtoehtoa (maakaasu, biomassa, vesivoima, ydinvoima, verkosta ostettu sähkö).",
+              "text": "Nimesin vähintään kaksi säädettävää tai tasaisesti tuottavaa vaihtoehtoa.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "Esimerkiksi maakaasu, biomassa, vesivoima, ydinvoima tai verkosta ostettu sähkö."
             },
             {
-              "text": "Kuvaa niiden rajoitukset ominaisuuksina eikä ehdottomina luokkina: esimerkiksi vesivoiman energia riippuu sateista, ydinvoimala käy tasaisesti mutta sen tehoa ei voi nostaa nimellistehoa suuremmaksi, ja verkosta ostettu sähkö riippuu muiden tuotannosta.",
+              "text": "Kirjoitin kustakin nimeämästäni vaihtoehdosta, mikä sitä rajoittaa, enkä väittänyt sen säädön olevan rajatonta tai mahdotonta.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "Esimerkiksi vesivoiman energia riippuu sateista, ydinvoimalan tehoa ei voi nostaa nimellistehoa suuremmaksi ja ostosähkö riippuu muiden tuotannosta."
             }
           ]
         },
@@ -139,20 +143,21 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Selvä suositus, joka kattaa vuoden energian ja joko kattaa talven huipputehon tai arvioi puuttuvan tehon ja kertoo, miten se hoidetaan. Pisteen saa perusteluista, ei valitusta tuotantotavasta."
+              "detail": "Selvä suositus, joka kattaa vuoden energian ja joko kattaa talven huipputehon tai kertoo puuttuvan tehon arvion ja sen, miten se hoidetaan. Valittu tuotantotapa ei vaikuta pisteeseen."
             },
             {
-              "text": "Osoittaa laskemalla, että suosituksen vuosienergia kattaa kulutuksen, ja laskee sen vuotuisen päästön ja vertaa sitä ainakin yhteen toiseen vaihtoehtoon.",
+              "text": "Näytin laskulla, että suosituksen vuosienergia kattaa kulutuksen, laskin sen päästön ja vertasin sitä ainakin yhteen toiseen vaihtoehtoon.",
               "tag": "math",
               "points": 1
             },
             {
-              "text": "Käyttää päästöjen lisäksi vähintään kahta muuta aineiston perustetta oikein (säädettävyys tai sääriippuvuus, maankäyttö, polttoaineen saatavuus, jäte, turvallisuus, rakentamisaika).",
+              "text": "Käytin päästöjen lisäksi vähintään kahta muuta aineiston tietoa suosituksen tukena.",
               "tag": "communication",
-              "points": 1
+              "points": 1,
+              "detail": "Esimerkiksi säädettävyys tai sääriippuvuus, maankäyttö, polttoaineen saatavuus, jäte, turvallisuus tai rakentamisaika."
             },
             {
-              "text": "Esittää suosituksen vahvimman vastaperusteen ja vastaa siihen asiallisesti eikä väitä mitään tuotantotapaa päästöttömäksi.",
+              "text": "Kirjoitin suosituksen vahvimman vastaperusteen ja vastasin siihen väittämättä mitään tuotantotapaa päästöttömäksi.",
               "tag": "communication",
               "points": 1
             },
@@ -174,6 +179,7 @@
     },
     {
       "id": "fy2-s2",
+      "rasti": true,
       "title": "Kaksi lähdettä samasta kysymyksestä",
       "text": "Energiantuotannosta julkaistaan paljon lukuja, ja kaksi julkaisua voi antaa samaan kysymykseen hyvin erilaisen vastauksen. Ero ei aina tarkoita, että toinen olisi väärässä: julkaisut voivat laskea eri asiaa, eri vuodelta tai eri rajauksella. Tässä tehtävässä selvität, mistä kahden julkaisun ero johtuu.\n\n**Valitse kysymys.** Valitse yksi energiantuotannon kysymys, johon vastataan luvulla. Esimerkiksi:\n\n- Kuinka suuret ovat jonkin tuotantotavan, esimerkiksi tuulivoiman, ydinvoiman, maakaasun tai turpeen, hiilidioksidipäästöt tuotettua energiaa kohti?\n- Kuinka suuri osa Suomen sähköstä tai kaikesta energiasta tuotetaan uusiutuvilla energialähteillä?\n- Kuinka suuri on jonkin tuotantotavan käyttöaste tai vuosituotanto Suomessa?\n\nVoit valita myös oman kysymyksen, kunhan siihen vastataan luvulla ja siitä löytyy kaksi julkaisua.\n\n**Hanki kaksi julkaisua.** Etsi itse kaksi julkaisua, jotka vastaavat samaan kysymykseen ja joilla on eri julkaisija. Julkaisijat voivat olla esimerkiksi tilastoviranomainen, tutkimuslaitos, kansainvälinen järjestö, ministeriö, energia-alan yritys tai sen etujärjestö, ympäristöjärjestö tai tiedotusväline. Kirjaa kummastakin lähdemerkintä: tekijä tai julkaisija, otsikko, julkaisuvuosi, verkko-osoite ja päivä, jolloin luit julkaisun.\n\n**Vastauspohja.** Kirjoita kummastakin lähteestä omaan vihkoosi tai tiedostoosi lyhyt vastaus seuraaviin kohtiin. Kirjoita sen jälkeen kohtien a)–e) vastaukset.\n\n1. Lähdemerkintä\n2. Tekijä, julkaisija ja tarkoitus\n3. Julkaisuaika ja aineiston ajanjakso\n4. Luku, suure ja yksikkö\n5. Tarkasteluraja\n6. Oletukset ja epävarmuudet",
       "parts": [
@@ -184,19 +190,21 @@
           "text": "Esitä kysymyksesi, kummankin lähteen lähdemerkintä ja kummankin lähteen luku suureineen ja yksikköineen. Kerro kummastakin lähteestä, kuka sen on tehnyt ja julkaissut ja mihin tarkoitukseen. Arvioi, miten tarkoitus voi näkyä siinä, mitä lukuja julkaisu esittää ja miten se ne esittää.",
           "criteria": [
             {
-              "text": "Molemmista lähteistä on lähdemerkintä, josta julkaisun voi löytää (tekijä tai julkaisija, otsikko, julkaisuvuosi, verkko-osoite ja lukupäivä), ja kummankin lähteen luku on kirjoitettu suureineen ja yksikköineen.",
+              "text": "Kirjoitin kummastakin lähteestä lähdemerkinnän, jolla julkaisun voi löytää, sekä lähteen luvun suureineen ja yksikköineen.",
               "tag": "communication",
-              "points": 1
+              "points": 1,
+              "detail": "Tekijä tai julkaisija, otsikko, julkaisuvuosi, verkko-osoite ja lukupäivä."
             },
             {
-              "text": "Lähteillä on eri julkaisija, ja ne vastaavat samaan kysymykseen, johon vastataan luvulla.",
+              "text": "Valitsin kaksi eri julkaisijan lähdettä, jotka vastaavat lukuna samaan kysymykseen.",
               "tag": "transfer",
               "points": 1
             },
             {
-              "text": "Kummankin lähteen tarkoitus on nimetty (esimerkiksi tilasto, tutkimus, tiedote, mainos tai kannanotto), ja sen mahdollinen vaikutus lukujen valintaan tai esitystapaan on arvioitu. Lähdettä ei hylätä pelkän julkaisijan perusteella.",
+              "text": "Kirjoitin kummankin lähteen tarkoituksen ja sen, miten se voi näkyä luvuissa, enkä hylännyt lähdettä pelkän julkaisijan takia.",
               "tag": "communication",
-              "points": 1
+              "points": 1,
+              "detail": "Tarkoitus voi olla esimerkiksi tilasto, tutkimus, tiedote, mainos tai kannanotto."
             }
           ]
         },
@@ -207,12 +215,12 @@
           "text": "Vertaa lähteiden julkaisuaikaa ja sitä, miltä ajanjaksolta niiden aineisto on. Jos lukujen yksiköt ovat erilaiset, muunna luvut samaan yksikköön.",
           "criteria": [
             {
-              "text": "Kummankin lähteen julkaisuaika ja aineiston ajanjakso on kerrottu, ja niiden ero on otettu huomioon. Jos ajanjaksoa ei kerrota, se todetaan.",
+              "text": "Kirjoitin kummankin lähteen julkaisuajan ja aineiston ajanjakson (tai että sitä ei kerrota) ja sen, miten ne eroavat.",
               "tag": "communication",
               "points": 1
             },
             {
-              "text": "Luvut on muunnettu samaan yksikköön oikein, tai on perusteltu, että yksiköt ovat jo samat tai että lukuja ei voi muuntaa toisikseen.",
+              "text": "Muunsin luvut samaan yksikköön tai kirjoitin, miksi muunnosta ei tarvita tai sitä ei voi tehdä.",
               "tag": "math",
               "points": 1
             }
@@ -225,14 +233,15 @@
           "text": "Selvitä kummankin lähteen tarkasteluraja. Koskeeko luku sähköä vai kaikkea energiaa? Koskevatko päästöt vain käytön aikaa vai koko elinkaarta? Mitä muita oletuksia luvussa on, ja kuinka epävarma se on?",
           "criteria": [
             {
-              "text": "Kummastakin lähteestä on kerrottu, koskeeko luku sähköä vai kokonaisenergiaa, tai että lähde ei sitä kerro.",
+              "text": "Kirjoitin kummastakin lähteestä, koskeeko luku sähköä vai kaikkea energiaa, tai että lähde ei kerro sitä.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Päästölukujen kohdalla on kerrottu, ovatko ne käytönaikaisia vai elinkaaren päästöjä. Muissa kysymyksissä on kerrottu vastaava rajaus, esimerkiksi mitkä tuotantotavat lasketaan uusiutuviksi tai koskeeko luku nimellistehoa vai tuotettua energiaa.",
+              "text": "Kirjoitin kummastakin luvusta, mitä se kattaa: päästöluvussa käytönaikaiset vai elinkaaren päästöt, muussa kysymyksessä vastaava rajaus.",
               "tag": "concept",
-              "points": 1
+              "points": 1,
+              "detail": "Muu rajaus on esimerkiksi se, mitkä tuotantotavat lasketaan uusiutuviksi tai koskeeko luku nimellistehoa vai tuotettua energiaa."
             },
             {
               "key": "assumptions",
@@ -240,7 +249,7 @@
               "detail": "Esimerkiksi tarkasteltu maa tai alue, laitostyyppi, sähkön ja lämmön yhteistuotannon jakotapa tai ajanjakson sääolot, ja oletuksen vaikutus lukuun on kerrottu."
             },
             {
-              "text": "Luvun epävarmuus on arvioitu: lähteen ilmoittama vaihteluväli, pyöristys tai se, että lähde ei kerro epävarmuutta.",
+              "text": "Kirjoitin luvun epävarmuudesta lähteen vaihteluvälin, pyöristyksen tai sen, että lähde ei kerro epävarmuutta.",
               "tag": "experiment",
               "points": 1
             }
@@ -253,22 +262,22 @@
           "text": "Arvioi, ovatko lähteiden luvut vertailukelpoisia. Kirjoita perusteltu johtopäätös: mitä lähteiden perusteella voi sanoa vastaukseksi kysymykseesi, ja mistä mahdollinen ero johtuu? Johtopäätös voi olla myös se, että lukuja ei voi verrata.",
           "criteria": [
             {
-              "text": "Vertailukelpoisuus on arvioitu kohta kohdalta: ajanjakso, suure ja yksikkö, tarkasteluraja ja oletukset.",
+              "text": "Vertasin lähteitä kohta kohdalta: ajanjakso, suure ja yksikkö, tarkasteluraja ja oletukset.",
               "tag": "transfer",
               "points": 1
             },
             {
-              "text": "Lukujen ero on selitetty a)–c)-kohtien havainnoilla, tai on perusteltu, miksi ero jää selittämättä.",
+              "text": "Kirjoitin, mikä a–c-kohtien havainto aiheuttaa lukujen eron, tai miksi ero jää avoimeksi.",
               "tag": "communication",
               "points": 1
             },
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Johtopäätös vastaa valittuun kysymykseen tai perustelee, miksi lähteet eivät riitä vastaukseen. Perusteltu toteamus, että luvut eivät ole vertailukelpoisia, on hyväksyttävä johtopäätös."
+              "detail": "Johtopäätös vastaa valittuun kysymykseen tai kertoo, miksi lähteet eivät riitä vastaukseen. Myös toteamus, että lukuja ei voi verrata, kelpaa, kun sen syy on kirjoitettu."
             },
             {
-              "text": "Johtopäätös erottaa lähteen esittämän luvun ja oman tulkinnan, eikä se väitä enempää kuin lähteet tukevat.",
+              "text": "Kirjoitin erikseen, mitä lähde esittää ja mitä itse tulkitsen, enkä väittänyt enempää kuin lähteet tukevat.",
               "tag": "communication",
               "points": 1
             }
@@ -291,9 +300,10 @@
               "detail": "Tulos on laskettu kummallakin luvulla yksikköineen ja tulosten erotus on esitetty."
             },
             {
-              "text": "Arvioi, kuinka suuri erotus on tulokseen, vertailuarvoon tai lähteen omaan vaihteluväliin verrattuna (tai toteaa, ettei lähde kerro epävarmuutta), ja päättelee, muuttaako ero johtopäätöstä.",
+              "text": "Vertasin tulosten erotusta tulokseen, vertailuarvoon tai lähteen vaihteluväliin ja kirjoitin, muuttaako ero johtopäätöstä.",
               "tag": "experiment",
-              "points": 1
+              "points": 1,
+              "detail": "Jos lähde ei kerro epävarmuutta, sen voi todeta."
             }
           ]
         }

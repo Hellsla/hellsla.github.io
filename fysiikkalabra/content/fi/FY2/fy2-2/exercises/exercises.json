@@ -15,7 +15,10 @@
       "text": "Suklaalevyn ($200\\,\\text{g}$) energia on $4{,}4\\,\\text{MJ}$, ja aikuisen päivän ruoan energia on noin $10\\,\\text{MJ}$. Kuinka monta suklaalevyä vastaa energialtaan päivän ruokaa?",
       "answer": 2.3,
       "unit": "kpl",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.44, "feedback": "Jaoit levyn energian päivän energialla. Kysyttiin, montako levyä tarvitaan."}
+      ]
     },
     {
       "id": "fy2-2-L1-03",
@@ -40,7 +43,10 @@
       "figure": "fy2-2/tikapuut-kohteet",
       "answer": 100000,
       "unit": "kpl",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "Tämä on asteikon välien määrä. Jokainen väli on kymmenkertainen."}
+      ]
     },
     {
       "id": "fy2-2-L1-06",
@@ -82,7 +88,10 @@
       ],
       "answer": 1200,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4800, "feedback": "Pussissa on vähemmän kuin $100\\,\\text{g}$. Voiko siinä olla enemmän energiaa?"}
+      ]
     },
     {
       "id": "fy2-2-L1-08",
@@ -185,7 +194,10 @@
       "text": "Retkellä syöt $100\\,\\text{g}$:n suklaalevyn, jonka energia on $2{,}2\\,\\text{MJ}$, ja pähkinäpussin, jonka energia on $800\\,\\text{kJ}$. Kuinka paljon energiaa saat yhteensä? Anna vastaus megajouleina.",
       "answer": 3.0,
       "unit": "MJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 802.2, "feedback": "Laskit yhteen megajouleja ja kilojouleja. Muunna ne ensin samaan yksikköön."}
+      ]
     },
     {
       "id": "fy2-2-L2-02",
@@ -202,7 +214,10 @@
       "text": "Led-lamppu saa sähköenergiaa $6{,}0\\,\\text{kJ}$. Se muuttaa siitä valoksi $1{,}5\\,\\text{kJ}$ ja loppu muuttuu lampun lämpöenergiaksi. Valo osuu huoneen seiniin ja pintoihin ja imeytyy niihin. Kuinka paljon energiaa on lopulta muuttunut huoneessa lämpöenergiaksi? Anna vastaus kilojouleina.",
       "answer": 6.0,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.5, "feedback": "Tämä on lampussa heti lämmöksi muuttuva energia. Mitä valolle tapahtuu huoneessa?"}
+      ]
     },
     {
       "id": "fy2-2-L2-04",
@@ -246,7 +261,10 @@
             "190"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 4.04545, "feedback": "Laskit yhteen energiat sataa grammaa kohti. Ota huomioon, montako grammaa kutakin syödään."}
+      ]
     },
     {
       "id": "fy2-2-L2-06",
@@ -258,7 +276,10 @@
       ],
       "answer": 2.5,
       "unit": "MJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.65085, "feedback": "Laskit luvut yhteen eri yksiköissä, kuten oppilas. Muunna jokainen ensin samaan yksikköön."}
+      ]
     },
     {
       "id": "fy2-2-L2-07",
@@ -311,7 +332,10 @@
       "answer": 6,
       "unit": "kpl",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {"value": 5, "feedback": "Pyöristit alaspäin. Riittääkö näin monta yksikköä kattamaan koko kulutuksen?"}
+      ]
     },
     {
       "id": "fy2-2-L3-02",
@@ -319,7 +343,11 @@
       "text": "Ydinvoimalayksikön reaktorissa vapautuu vuorokaudessa lämpöenergiaa $370\\,\\text{TJ}$. Siitä $140\\,\\text{TJ}$ muuttuu sähköksi, ja loppu siirtyy jäähdytysveden mukana mereen. Omakotitalon lämmittämiseen kuluu vuodessa esimerkiksi $72\\,\\text{GJ}$. Kuinka monen omakotitalon vuoden lämmitystä vastaa energia, joka siirtyy mereen yhden vuorokauden aikana?",
       "answer": 3200,
       "unit": "kpl",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5138.89, "feedback": "Käytit koko reaktorin energiaa. Osa siitä muuttuu sähköksi eikä päädy mereen."},
+        {"value": 1944.44, "feedback": "Käytit sähköksi muuttuvaa energiaa. Kysyttiin mereen siirtyvää."}
+      ]
     },
     {
       "id": "fy2-2-L3-03",

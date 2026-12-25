@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 40fb1cde2f1161d2
+CONTENT-HASH: ef1d56bf6a8e04fb
 
 ## Blocking
 None.
@@ -8,8 +8,13 @@ None.
 None.
 
 ## Checked
-- Delta judged: fy2-3-L1-09 (hp → hv) in the task text and the Given line.
-- hv is the symbol of the metric horsepower, 735,5 W; hp can also mean the imperial 745,7 W, so the change removes an ambiguity. No hp is left in the set.
-- Recomputed: 5,0 · 735,5 W · 1800 s = 6,6195 MJ, the same as the key and the solution (6,6 MJ).
-- The task still names the unit as metric horsepower and gives everything the solution uses.
-- Hash 40fb1cde2f1161d2 at the start and at the end.
+- Delta judged: the mistake hints of 15 tasks, the L2-05 tolerance, one solution line (L3-05 assumptions) and the figure descriptions in figures.json.
+- Every hint value recomputed from the task data with the mistake its hint describes; all agree.
+- Unit mistakes: 3,6 MJ : 2,0 min = 1,8; 6,0 · 150 · 0,20 = 180; 15 · 60 = 900; 0,40 · 20 = 8. The short hints name the right cause.
+- L1-04 and L1-10: line A 1500 W, B 500 W from the figure; 500 and 1/3 are the misreadings described.
+- L3-04: deficit 2800 MWh; with the surplus hours included 2000 MWh = 2 GWh.
+- L3-05: compressor always on 149,2 €; the old refrigerator's bill 69,20 €; saving 43,2 €. The reworded assumption sentence is right.
+- L3-06: +15 snt/kWh · 8,0 kWh = 120 snt.
+- L2-05: 0,80 + 0,28 + 0,30 + 0,40 + 0,18 = 1,96 kWh; the 3 % tolerance also accepts 2,0 (two figures).
+- No hint value is inside its answer's tolerance, and no two of one task overlap.
+- Hash the same at the start and at the end. The built page was not opened.

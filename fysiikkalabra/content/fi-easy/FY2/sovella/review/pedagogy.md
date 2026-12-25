@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 70181af109a218d4
+CONTENT-HASH: fdaa0b1ca0e161a4
 
 ## Blocking
 - none
@@ -8,6 +8,7 @@ CONTENT-HASH: 70181af109a218d4
 - none
 
 ## Checked
-- Changed place only (fy2-s1 solution, Peak): 60-65 MW supply and 15-20 MW shortfall follow from the 80 MW demand (wind between 0 and 4.5 MW); the student can follow it.
-- No change to tasks or rubric; the range fits the rubric's calm-evening reasoning. Coverage not rejudged.
-- Re-check B 869 P10 (2558d0b607): git diff since the last PASS shows only "yksiköineen" to "yksikköineen" in solutions.md and tasks.json; correct inflection. Everything else carried over, not re-read.
+- Delta review of the rasti criteria only (diff against main, read against tasks and solutions.md); tasks, solutions and coverage not rejudged.
+- Each rewritten tick is a first-person act a 16-19-year-old can find in their own answer, and it agrees with the current model answer (s1 a-c numbers 40 %, 99 %, 32 %, 31 %, 73 MW, 4 %, 7 MW; s2 a-e).
+- Points unchanged; the longer conditions and examples moved into the criterion details, which stay readable.
+- Selkokieli: the ticks use short sentences and familiar words; a sentence after 'Kirjoitin, että ...' still reads as part of the same item.

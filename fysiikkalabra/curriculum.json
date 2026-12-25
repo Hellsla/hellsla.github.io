@@ -341,6 +341,12 @@
           "Täsmennys: ainakin mekaaninen energia (potentiaali- ja liike-energia), säteily, kemiallinen energia ja ydinenergia; energian säilyminen yleispätevänä periaatteena"
         ],
         "prerequisites": [],
+        "prior": [
+          {
+            "to": "card:fy1-etuliite",
+            "use": "Etuliite kilo tarkoittaa tuhatta: $1\\,\\text{kJ} = 1000\\,\\text{J}$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "energia",
@@ -360,6 +366,16 @@
         "prerequisites": [
           "fy2-1"
         ],
+        "prior": [
+          {
+            "to": "card:fy2-energian-sailymislaki",
+            "use": "Energia ei synny eikä katoa, vaan muuttuu muodosta toiseen."
+          },
+          {
+            "to": "fy1-1",
+            "use": "Suuruusluokka-asteikolla jokainen väli on kymmenkertainen."
+          }
+        ],
         "sim": true,
         "glossary": [
           "joule",
@@ -378,6 +394,20 @@
         "prerequisites": [
           "fy2-2"
         ],
+        "prior": [
+          {
+            "to": "card:fy2-joule",
+            "use": "Energia mitataan jouleina: $1\\,\\text{MJ} = 1000\\,\\text{kJ}$."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Suoran jyrkkyys lasketaan kahden pisteen muutosten osamääränä."
+          },
+          {
+            "to": "card:fy2-etuliite",
+            "use": "Etuliite korvataan arvollaan, esimerkiksi $1\\,\\text{kW} = 1000\\,\\text{W}$."
+          }
+        ],
         "sim": false,
         "glossary": [
           "teho",
@@ -394,6 +424,16 @@
         ],
         "prerequisites": [
           "fy2-3"
+        ],
+        "prior": [
+          {
+            "to": "card:fy2-energian-sailymislaki",
+            "use": "Energia säilyy eikä synny tyhjästä, ja osa muuttuu usein lämpöenergiaksi."
+          },
+          {
+            "to": "card:fy2-teho",
+            "use": "Tasaisella teholla energia on teho kertaa aika: $E = P\\,t$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -413,6 +453,24 @@
           "fy2-2",
           "fy2-4"
         ],
+        "prior": [
+          {
+            "to": "card:fy2-energian-sailymislaki",
+            "use": "Palaessa kemiallinen energia muuttuu muuhun muotoon; energiaa ei synny."
+          },
+          {
+            "to": "card:fy2-joule",
+            "use": "Energia mitataan jouleina, ja $1\\,\\text{MJ} = 1000\\,\\text{kJ}$."
+          },
+          {
+            "to": "card:fy2-kilowattitunti",
+            "use": "Energia voidaan antaa kilowattitunteina: $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$."
+          },
+          {
+            "to": "card:fy2-hyotysuhde",
+            "use": "Hyötysuhde kertoo, kuinka suuri osa palamisen energiasta saadaan hyödyksi."
+          }
+        ],
         "sim": false,
         "glossary": [
           "lämpöarvo",
@@ -431,6 +489,24 @@
         "prerequisites": [
           "fy2-4",
           "fy2-5"
+        ],
+        "prior": [
+          {
+            "to": "card:fy2-teho",
+            "use": "Teho on $P = E : t$, joten tasaisella teholla $E = P\\,t$ (kWh: kW kertaa h)."
+          },
+          {
+            "to": "card:fy2-hyotysuhde",
+            "use": "Voimalassa vain osa energiasta saadaan hyödyksi; loput on häviötä."
+          },
+          {
+            "to": "card:fy2-lampoarvo",
+            "use": "Polttoaineen energia lasketaan lämpöarvolla: $E = Hm$."
+          },
+          {
+            "to": "card:fy2-energialaji",
+            "use": "Voimalaitoksessa luonnonvaran energialaji muuttuu sähköksi ja lämmöksi."
+          }
         ],
         "sim": false,
         "glossary": [
@@ -453,6 +529,20 @@
           "fy2-3",
           "fy2-4"
         ],
+        "prior": [
+          {
+            "to": "card:fy2-teho",
+            "use": "Teho on energia aikaa kohti, $P = E : t$."
+          },
+          {
+            "to": "card:fy2-hyotysuhde",
+            "use": "Hyötysuhde on hyötyenergian osuus otetusta energiasta, $\\eta = E_\\text{a} : E_\\text{o}$."
+          },
+          {
+            "to": "card:fy2-energian-sailymislaki",
+            "use": "Energia ei katoa vaan muuttaa muotoa, usein lämpöenergiaksi."
+          }
+        ],
         "sim": false,
         "glossary": [
           "sähköenergia",
@@ -471,6 +561,24 @@
         ],
         "prerequisites": [
           "fy2-6"
+        ],
+        "prior": [
+          {
+            "to": "card:fy2-lampoarvo",
+            "use": "Palaessa polttoaineen kemiallinen energia vapautuu lämpönä."
+          },
+          {
+            "to": "card:fy2-kilowattitunti",
+            "use": "Energia lasketaan kilowattitunteina: $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$."
+          },
+          {
+            "to": "card:fy2-voimalaitos",
+            "use": "Tuotantotavat eroavat ominaisuuksiltaan, kuten säädettävyydeltään."
+          },
+          {
+            "to": "card:fy2-sateilyenergia",
+            "use": "Auringon energia tulee maahan säteilyenergiana."
+          }
         ],
         "sim": true,
         "glossary": [

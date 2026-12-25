@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4969eabe7e823409
+CONTENT-HASH: 44e7e0517f40bd69
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] exercises.json fy2-5-L1-01 hint — unit "MJ/kg" in plain text (older, unchanged) — write `$\text{MJ/kg}$` at the next text edit.
 
 ## Checked
-- 390 px: the lämpöarvo choice with the shortened correct option and its feedback; the model answer with the E = Hm chain (aligned, fits).
-- 390 px: the reworded car task text ("ajamiseen hyötyenergiaa").
-- contact-1 (page layout).
+- Delta: the previous finding on E = Hm (L1-07) is fixed; the unit or formula is now LaTeX.
+- Own 390 px capture of the triggered mistake hint from a fresh preview build: KaTeX set, no error, no horizontal overflow.
+- Packet contact sheets not opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

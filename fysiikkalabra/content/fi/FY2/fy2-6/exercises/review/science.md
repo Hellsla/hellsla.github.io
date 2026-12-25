@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: e177b6af725f8af2
+CONTENT-HASH: d9707a8fe3ecf0e9
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md:446 L2-08 Järkevyys — carried: "noin 1400:aa voimalaa … tuhansien voimaloiden suuruusluokkaa": 1400 is about a thousand — "noin tuhannen voimalan suuruusluokkaa" (C).
+- solutions.md:446 L2-08 Järkevyys — carried, outside this diff: 1400 turbines are called "tuhansien voimaloiden suuruusluokkaa" — "noin tuhannen voimalan suuruusluokkaa" (C).
 
 ## Checked
-- Delta judged: the git diff of exercises.json, solutions.md and answers.py since 2494c17.
-- L2-07 recomputed: (820 - 45) g/kWh · 2.2·10⁹ kWh = 1.705·10¹² g = 1.705 million t → 1.7 (two figures from 2.2 TWh). Coal alone 1.804, ratio 0.945; 820 : 45 = 18.2. Task, table, solution and answers.py use the same values; no wind value is left in a). Part b) (nuclear: 12 g/kWh, 60 a) still follows from the table.
-- Answer check for L2-07: 1.7 is accepted; the wind source (1.78) gets "close" and is not accepted; forgetting the subtraction (1.80) is rejected.
-- Every numeric answer of the set lies within its tolerance of the answers.py output; answer and tolerance of the shared tasks are the same in fi, en and fi-easy. The unchanged tasks were not read again.
-- Answer checks computed from the rule in templates/virhe.js; the built page was not opened in a browser.
+- Delta judged: the mistake hints of 12 tasks.
+- Every wrong value recomputed from the task data with the mistake its hint describes; all agree.
+- L2-05: shares 2,2 % and 25 %, change 22,8 percentage points; 18,5 is the change in TWh.
+- L2-06: A 32,0 %, B 28,5 %, C 33,3 %; the hint's "largest energy is not the best use" is right.
+- L2-08: 1,605 GW is the hydropower bar (14,1 TWh : 8784 h); wind 2,30 GW.
+- L3-01: 7,5 GW without wind, -1,5 GW with the wind's rated power; L3-04: 10,6 - 3,5 = 7,1 GW.
+- L3-03: 1600 MW : 0,11 = 14,5 GW; L3-05: 120 M€ : 289 080 MWh = 415 €/MWh.
+- No wrong value is inside its answer's tolerance, and no two of one task overlap.
+- Hash the same at the start and at the end. The built page was not opened.

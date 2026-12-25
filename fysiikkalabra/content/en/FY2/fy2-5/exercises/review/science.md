@@ -1,14 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 4acb531c3ea95b20
+CONTENT-HASH: 73e0521f4873a918
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md:247 fy2-5-L3-05 b — carried over, outside this diff: two figures are justified by 36 000 MJ, whose zeros count by the house rule — name the heats of combustion 15 and 17 MJ/kg and the efficiencies.
+- exercises.json:249 (L2-05 hint for 13.6054) — "the dry wood": the value is for air-dried wood (20 %), and the table also has a 0 % row (C; the contrast with "damp" is still clear) — "the air-dried wood".
+- exercises.json:12, 35, 96, 174, 362 (hints of L1-01, L1-03, L1-07, L2-02, L2-09) — "heating value", while the tasks and the lesson say "heat of combustion" (C) — "heat of combustion".
 
 ## Checked
-- L1-06: the reworded key is right (43 MJ released per kilogram) and equals `answer`; the feedback on the inverted reading is right; one correct option.
-- L2-05: "net heat of combustion" is the right term and the one the lesson defines; the values fit it (H falls with moisture because water does not burn and its evaporation takes energy). No "effective" is left in the set.
-- L2-05 recomputed: 200/10.4 - 200/14.7 = 5.63 kg, answer 5.6 kg.
-- Hash the same at the start and the end.
+- Delta judged: the mistake hints of 15 tasks, the L1-10 task text, the L3-05 tolerance and two solution lines.
+- Every hint value recomputed from the task data with the mistake its hint describes; all agree.
+- L2-02: 23.89 is 43 : 1.8 (GJ unconverted), a heating value divided by an energy, as the hint says.
+- L2-04: 1.116 kg without the efficiency, 0.279 kg multiplied by it; L3-04: 2816 kg and 2394 kg the same way.
+- L3-03: 36 t/h · 10 MJ/kg = 100 MW released.
+- L1-10: 37.5 kg · 43.4 MJ/kg = 1.6·10^3 MJ; under the stated rule (factor over 3) the order of magnitude is 10^3 MJ.
+- L3-05: 3428.6 - 2491.3 = 937 kg → 940 kg; the 2 % tolerance accepts 937 and 940 and rejects 900. Without efficiencies 282 kg.
+- No hint value is inside its answer's tolerance, and no two of one task overlap.
+- Hash the same at the start and at the end. The built page was not opened.

@@ -7,7 +7,10 @@
       "text": "At a petrol station, $2.0\\,\\text{kg}$ of petrol was bought for a chainsaw. The heat of combustion of petrol is $43\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. How much energy is released when the petrol burns? Give the answer in megajoules.",
       "answer": 86,
       "unit": "MJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 21.5, "feedback": "You divided the heating value by the mass. What does the unit MJ/kg tell you?"}
+      ]
     },
     {
       "id": "fy2-5-L1-02",
@@ -16,7 +19,10 @@
       "figure": "fy2-5/lampoarvot",
       "answer": 96,
       "unit": "MJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 86, "feedback": "You read the wrong bar. The boiler burns natural gas."}
+      ]
     },
     {
       "id": "fy2-5-L1-03",
@@ -24,7 +30,10 @@
       "text": "A coal-fired power plant burns $12\\,000\\,\\text{kg}$ of coal per hour, with a heat of combustion of $26\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. How much energy is released from the coal in an hour? Give the answer in megajoules.",
       "answer": 310000,
       "unit": "MJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 461.538, "feedback": "You divided the mass by the heating value. Check the units: the result must be in megajoules."}
+      ]
     },
     {
       "id": "fy2-5-L1-04",
@@ -82,7 +91,10 @@
       ],
       "answer": 15,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4335, "feedback": "You multiplied energy by the heating value. Solve $E = Hm$ for the mass."}
+      ]
     },
     {
       "id": "fy2-5-L1-08",
@@ -93,7 +105,10 @@
       ],
       "answer": 40,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 518.4, "feedback": "You multiplied by the conversion factor. Is a kilowatt-hour a larger or smaller unit than a megajoule?"}
+      ]
     },
     {
       "id": "fy2-5-L1-09",
@@ -154,7 +169,10 @@
       "text": "A diesel generator on a building site must release $1.8\\,\\text{GJ}$ of energy from fuel. The heat of combustion of diesel is $43\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. How many kilograms of diesel must be burnt? Give the answer in kilograms.",
       "answer": 42,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 23.8889, "feedback": "You divided the heating value by the energy. Check what unit the result gets."}
+      ]
     },
     {
       "id": "fy2-5-L2-03",
@@ -163,7 +181,11 @@
       "text": "In the pellet burner of a detached house, $40\\,\\text{kg}$ of wood pellets with a heat of combustion of $17\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ are burnt. The efficiency of the boiler is $85\\,\\%$. How much useful energy is obtained from the pellets to heat the house? Give the answer in megajoules.",
       "answer": 580,
       "unit": "MJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 680, "feedback": "This is the energy released by the fuel. The boiler does not turn all of it into useful heat."},
+        {"value": 800, "feedback": "You divided by the efficiency. Can the useful energy exceed the energy released?"}
+      ]
     },
     {
       "id": "fy2-5-L2-04",
@@ -171,7 +193,11 @@
       "text": "A passenger car needs $48\\,\\text{MJ}$ of useful energy to drive $100\\,\\text{km}$. The efficiency of the engine is $25\\,\\%$. The heat of combustion of petrol is $43\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. How many kilograms of petrol are used on a $100\\,\\text{km}$ journey? Give the answer in kilograms.",
       "answer": 4.5,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.11628, "feedback": "You ignored the efficiency. The engine needs more fuel energy than useful energy."},
+        {"value": 0.27907, "feedback": "You multiplied by the efficiency. Which is larger, fuel energy or useful energy?"}
+      ]
     },
     {
       "id": "fy2-5-L2-05",
@@ -217,7 +243,11 @@
             "8.3"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 19.2308, "feedback": "This is the mass of the damp wood. The question asks how much more of it is needed."},
+        {"value": 13.6054, "feedback": "This is the mass of the dry wood. Calculate the damp one too and compare."}
+      ]
     },
     {
       "id": "fy2-5-L2-06",
@@ -326,7 +356,11 @@
       "figure": "fy2-5/lampoarvot",
       "answer": 34.4,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 516, "feedback": "This is the energy from the petrol in megajoules. The question asks for the mass of wood."},
+        {"value": 4.18605, "feedback": "You inverted the ratio of heating values. Is more or less wood needed than petrol?"}
+      ]
     }
   ],
   "level3": [
@@ -336,7 +370,10 @@
       "text": "To heat a cottage, $120\\,\\text{MJ}$ of energy must be released from fuel. The energy can be obtained either from air-dried firewood ($15\\,\\tfrac{\\text{MJ}}{\\text{kg}}$) or from light heating oil ($40.6\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, MAFY table). Calculate the mass of each fuel needed and say how many kilograms more wood than oil are needed. Also explain why more wood is needed. Give the answer in kilograms.",
       "answer": 5.0,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 8, "feedback": "This is the mass of wood. The question asks how much more wood than oil is needed."}
+      ]
     },
     {
       "id": "fy2-5-L3-02",
@@ -344,7 +381,10 @@
       "text": "A hiker carries food with an energy content of $18\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ (example value). There is $2.4\\,\\text{kg}$ of food, and the hiker needs $12\\,\\text{MJ}$ of energy from food per day. How many daily rations does the food provide? Give the answer as a decimal number and justify your calculation.",
       "answer": 3.6,
       "unit": "daily rations",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 43.2, "feedback": "This is the energy of the food in megajoules. How many daily portions is it?"}
+      ]
     },
     {
       "id": "fy2-5-L3-03",
@@ -352,7 +392,10 @@
       "text": "A peat-fired power plant burns $36\\,\\text{t}$ of milled peat per hour, with a heat of combustion of $10\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. The efficiency of the plant in electricity production is $35\\,\\%$. What is the electric power of the power plant? Give the answer in megawatts. Remember: $1\\,\\text{W} = 1\\,\\text{J/s}$ and one hour is $3600\\,\\text{s}$.",
       "answer": 35,
       "unit": "MW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 100, "feedback": "This is the power released by the fuel. Not all of it becomes electricity."}
+      ]
     },
     {
       "id": "fy2-5-L3-04",
@@ -422,7 +465,11 @@
             "2000"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 2816.47, "feedback": "You ignored the efficiency of the boiler."},
+        {"value": 2394, "feedback": "You multiplied by the efficiency. The pellets must release more energy than the house receives."}
+      ]
     },
     {
       "id": "fy2-5-L3-05",
@@ -460,7 +507,10 @@
             "90"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 282.353, "feedback": "You ignored the boiler efficiencies. They are different."}
+      ]
     }
   ]
 }

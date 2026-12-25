@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4969eabe7e823409
+CONTENT-HASH: 8daaf717b29aca1f
 
 ## Blocking
 - none
@@ -8,5 +8,5 @@ CONTENT-HASH: 4969eabe7e823409
 - none
 
 ## Checked
-- L1-06: 'Kilogrammasta' keeps meaning; correct option unchanged in content and matches the model answer.
-- L2-04: removing 'liikkumiseen' leaves hyötyenergia 48 MJ per 100 km, which is sufficient and clearer.
+- Kaikki väärät arvot laskettu uudelleen; vihjeet vastaavat virhettä eivätkä anna vastausta.
+- Bensiinitankin suuruusluokkatehtävän pyöristyssääntö on selvä eikä paljasta vastausta.

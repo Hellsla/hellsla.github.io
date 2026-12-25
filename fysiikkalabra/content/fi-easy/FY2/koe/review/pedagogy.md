@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 19d202e69632e1dd
+CONTENT-HASH: 700394fe3b08ebcb
 
 ## Blocking
 - none
 
 ## Polish
-- tasks.json fy2-k7-d — 'whole chain' (2 p) and 'production decides emissions' (1 p) reward nearly the same idea — merge or separate them.
-- tasks.json fy2-k2-d — a point is tied to about 4.3 kWh although no number is asked — give it for naming the heat in charger, cables and battery.
+- lang criteria.conclusion (unchanged by this diff), shown on koe fy2-k2-d, k4-d, k4-e, k5-d, k7-a — it asks that the conclusion name the data or calculation it rests on; several of these details are qualitative (k7-a especially), so a strict student may leave a correct answer unticked. A later shared-text change could relax it.
+- tasks.json fy2-k7-d — 'own efficiencies and emissions', 'whole chain' and 'production decides emissions' reward nearly the same idea (carried over).
+- tasks.json fy2-k2-d — the first tick needs about 4.3 kWh although the task asks for no number; 'heat in charger, cables and battery' would be enough (carried over).
 
 ## Checked
-- Delta-uusintakatselmointi: kaksi muutettua virkettä (B 847) solutions.md:ssä; koko koetta ei luettu uudelleen.
-- Aiemmassa deltassa (B 847) tiiviste vastasi sitä edeltävää PASSia (a8e2d6db5eb3b716), joten muuta ei ole muuttunut.
-- k3 d: 'viime vuosikymmeninä' vastaa fi-versiota ja arviointikriteeriä; 4 p saa edelleen.
-- k7 d: S2-lukijalle selkeä, sama merkitys kuin fi; kaikki 6 p saa edelleen.
-- Delta B 868: k5 b:n lisäkysymys 'Miksi kaikkea ei saada talteen?' kysyy juuri sen, mistä 1 p:n kriteeri antaa pisteen; mallivastaus vastaa siihen. Koko koetta ei luettu uudelleen.
-- Delta B 897: k5 b's Find/Kysytty line now adds 'ja miksi kaikkea ei saada talteen', matching the task's second question, the model answer and the 1 p criterion. Only this line re-checked.
+- Delta review of the rasti criteria only (diff against main, read against tasks and solutions.md); the rest of the exam not rejudged.
+- k2-k7: each rewritten tick is one observable first-person item and its numbers and reasoning agree with the model answer; the split 2-point criteria (k2 a, k3 a and d, k4 b, k5 a and b, k6 c and d, k7 b and d) can be ticked separately and keep the point totals of the parts.
+- Selkokieli: the ticks use short sentences and familiar words; a sentence after 'Kirjoitin, että ...' still reads as part of the same item.

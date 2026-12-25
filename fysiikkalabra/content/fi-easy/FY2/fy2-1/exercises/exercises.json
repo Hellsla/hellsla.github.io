@@ -15,7 +15,10 @@
       "text": "Kasvin lehteen imeytyy auringon säteilyenergiaa $245\\,\\text{J}$. Lehti muuttaa siitä yhteyttämällä kemialliseksi energiaksi $6{,}0\\,\\text{J}$. Muu energia muuttuu lämpöenergiaksi. Kuinka paljon energiaa muuttuu lämpöenergiaksi?",
       "answer": 239.0,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 251, "feedback": "Lisäsit energian. Lopussa ei voi olla enemmän energiaa kuin alussa."}
+      ]
     },
     {
       "id": "fy2-1-L1-03",
@@ -24,7 +27,11 @@
       "figure": "fy2-1/kitka-pylvaat",
       "answer": 200.0,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 100, "feedback": "Tämä on lämpö kohtaan B asti. Kysytään kohtaa C."},
+        {"value": 500, "feedback": "Tämä on liike-energia kohdassa C. Minne muu energia meni?"}
+      ]
     },
     {
       "id": "fy2-1-L1-04",
@@ -40,7 +47,10 @@
       "text": "Pulkka lähtee levosta mäen päältä. Ylhäällä sen potentiaalienergia on $600\\,\\text{J}$. Mäkeä laskiessa kitka muuttaa $90\\,\\text{J}$ energiaa lämpöenergiaksi. Mäen alla potentiaalienergia on nolla. Kuinka suuri on pulkan liike-energia mäen alla?",
       "answer": 510.0,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 690, "feedback": "Lisäsit kitkan energian. Kasvattaako kitka liike-energiaa?"}
+      ]
     },
     {
       "id": "fy2-1-L1-06",
@@ -204,7 +214,10 @@
       "text": "Sähköpotkulauta lähtee liikkeelle. Sen akusta vapautuu kemiallista energiaa $3{,}00\\,\\text{kJ}$. Potkulauta ja kuljettaja saavat siitä liike-energiaa $2150\\,\\text{J}$. Muu energia muuttuu akussa, moottorissa ja renkaissa lämpöenergiaksi. Kuinka monta joulea energiaa muuttuu lämpöenergiaksi?",
       "answer": 850.0,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5150, "feedback": "Laskit yhteen. Akun energia jakautuu kahteen osaan."}
+      ]
     },
     {
       "id": "fy2-1-L2-02",
@@ -212,7 +225,10 @@
       "text": "Lapsi lähtee levosta vesiliukumäen yläpäästä. Alapäässä hänen liike-energiansa on $2400\\,\\text{J}$. Matkalla kitka on muuttanut $0{,}60\\,\\text{kJ}$ energiaa lämpöenergiaksi. Alapää on potentiaalienergian nollataso. Kuinka suuri oli lapsen potentiaalienergia yläpäässä? Vastaa kilojouleina.",
       "answer": 3.0,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.8, "feedback": "Vähensit kitkan energian. Oliko alussa enemmän vai vähemmän energiaa?"}
+      ]
     },
     {
       "id": "fy2-1-L2-03",
@@ -228,7 +244,10 @@
       "text": "Vedenkeittimeen tulee sähköenergiaa $360\\,\\text{kJ}$. Siitä $331\\,\\text{kJ}$ siirtyy veteen lämpönä. Muu energia lämmittää keitintä ja ympäristöä. Kuinka monta joulea energiaa päätyy keittimeen ja ympäristöön?",
       "answer": 29000.0,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 691000, "feedback": "Laskit yhteen. Veden energia on osa tulevasta energiasta."}
+      ]
     },
     {
       "id": "fy2-1-L2-05",
@@ -324,7 +343,10 @@
       "figure": "fy2-1/kitka-pylvaat",
       "answer": 14.3,
       "unit": "%",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 28.5714, "feedback": "Laskit kohtaan C asti. Kysytään kohtaa B."}
+      ]
     }
   ],
   "level3": [
@@ -334,7 +356,11 @@
       "text": "Pulkka liukuu levosta mäen huipulta A pohjalle C. Matkalla on kaksi yhtä pitkää rinneosaa: A–B ja B–C. Piste B on tasan puolivälissä korkeudessa. Nollataso on pohjalla. Kitka muuttaa kummallakin rinneosalla yhtä paljon mekaanista energiaa lämpöenergiaksi.\n\nHuipulla A pulkan ja lapsen potentiaalienergia on $2{,}4\\,\\text{kJ}$. Pohjalla C heidän liike-energiansa on $1{,}8\\,\\text{kJ}$.\n\nMikä on liike-energia kohdassa B? Anna vastaus jouleina.",
       "answer": 900,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1200, "feedback": "Unohdit kitkan. Osa energiasta on jo lämpöä kohdassa B."},
+        {"value": 600, "feedback": "Vähensit koko matkan kitkan. Kohdassa B on menty vain yksi osa."}
+      ]
     },
     {
       "id": "fy2-1-L3-02",
@@ -342,7 +368,10 @@
       "text": "Kumipallo pudotetaan lattialle. Sen mekaaninen energia on pudotushetkellä $5{,}00\\,\\text{J}$. Mittauksen mukaan jokaisessa pompussa viidesosa pallon silloisesta mekaanisesta energiasta muuttuu lämpöenergiaksi. Pomput ovat riittävän korkeita, kun mekaaninen energia on vähintään $2{,}00\\,\\text{J}$.\n\nEnsimmäisen pompun jälkeen energia on $4{,}00\\,\\text{J}$. Ennusta, kuinka monennen pompun jälkeen energia on ensimmäisen kerran alle $2{,}00\\,\\text{J}$. Kuinka paljon energiaa on siihen mennessä muuttunut lämpöenergiaksi? Perustele energian säilymislailla, miksi tämä määrä on alkuenergian ja jäljellä olevan energian erotus.",
       "answer": 3.36,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.6384, "feedback": "Tämä on jäljellä oleva energia. Kysytään lämmöksi muuttunutta."}
+      ]
     },
     {
       "id": "fy2-1-L3-03",

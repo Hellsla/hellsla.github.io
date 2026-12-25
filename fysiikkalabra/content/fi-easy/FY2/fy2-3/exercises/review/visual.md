@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 40fb1cde2f1161d2
+CONTENT-HASH: ef1d56bf6a8e04fb
 
 ## Blocking
 - none
@@ -8,7 +8,9 @@ CONTENT-HASH: 40fb1cde2f1161d2
 - none
 
 ## Checked
-- Delta: hp to hv with "Hv tarkoittaa metristä hevosvoimaa"; order-of-magnitude instruction in short clear sentences (no capture: a short in-line text change that cannot affect layout; judged from the diff).
+- Delta. Own 390 px captures of the fi-easy preview built now: cards 3-1; mistake feedback visible, KaTeX set, no clipping.
+- Script: every numeric exercise mistake value of the set typed in at 390 px; each showed its own feedback.
+- Other changed strings judged from the diff. Packet contact sheets not opened; unchanged page not re-reviewed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
