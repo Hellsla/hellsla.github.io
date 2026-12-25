@@ -139,7 +139,7 @@
      "f": false
     },
     {
-     "p": "Lamppu **sammuu**: virta kulkee lähes kokonaan pienen resistanssin mittarin kautta lampun ohi. Tämä on **oikosulku**.",
+     "p": "Lamppu **sammuu**: virta kulkee pienen resistanssin mittarin kautta lampun ohi, ja lampun jännite putoaa lähes nollaan. Tämä on **oikosulku**.",
      "f": "v"
     }
    ],
@@ -371,7 +371,7 @@
      "f": "kuva"
     }
    ],
-   "notes": "Suhteelliset virherajat pyöristetyistä arvoista {n:ex-rel20-r:1} % ja {n:ex-rel2-r:2} %. Prosenttiosa on molemmilla {n:ex-check:2} V; ero tulee numeroiden osuudesta."
+   "notes": "Suhteelliset virherajat pyöristämättömistä virherajoista {n:ex-rel20:2} % ja {n:ex-rel2:2} %. Prosenttiosa on molemmilla {n:ex-check:2} V; ero tulee numeroiden osuudesta."
   },
   {
    "type": "pohdi",

@@ -91,7 +91,7 @@
       "choices": [
         {
           "text": "Lamppu palaa kuten ennenkin, ja mittari näyttää lampun jännitteen.",
-          "feedback": "Mallin lukemat kumoavat tämän: sarjaan kytkettynä mittari näyttää $4{,}50\\,\\text{V}$, ja lamppu sammuu. Rinnalle kytkettynä lampun jännite on vain $1{,}50\\,\\text{V}$. Jännitemittarin suuri resistanssi pysäyttää virran, kun koko virran on kuljettava sen läpi."
+          "feedback": "Mallin lukemat kumoavat tämän: sarjaan kytkettynä mittari näyttää $4{,}50\\,\\text{V}$, ja lamppu sammuu. Rinnalle kytkettynä lampun jännite on vain $1{,}50\\,\\text{V}$. Jännitemittarin suuri resistanssi pienentää virran lähes nollaan, kun koko virran on kuljettava sen läpi."
         },
         {
           "text": "Lamppu sammuu, ja mittari näyttää suunnilleen pariston jännitteen.",
@@ -100,7 +100,7 @@
         },
         {
           "text": "Lamppu palaa kirkkaammin, koska mittari lisää piiriin jännitettä.",
-          "feedback": "Mallin lukemat kumoavat tämän: lamppu sammuu. Mittari ei ole jännitelähde, eikä se lisää piiriin energiaa; sen suuri resistanssi päinvastoin pysäyttää virran."
+          "feedback": "Mallin lukemat kumoavat tämän: lamppu sammuu. Mittari ei ole jännitelähde, eikä se lisää piiriin energiaa; sen suuri resistanssi päinvastoin pienentää virran lähes nollaan."
         },
         {
           "text": "Mittarin sulake palaa, koska mittarin läpi kulkee suuri virta.",
@@ -335,7 +335,7 @@
       "criteria": [
         "Kerroin, että virtamittarin lukema oli molemmissa sarjapaikoissa sama, ja selitin sen sillä, ettei varausta katoa.",
         "Kerroin jännitemittarin lukemat rinnalla ($1{,}50\\,\\text{V}$, lamppu palaa) ja sarjassa ($4{,}50\\,\\text{V}$, lamppu sammuu).",
-        "Selitin, että jännitemittarin suuri resistanssi pysäyttää virran sarjassa ja rinnalle kytketyn virtamittarin pienen resistanssin takia virta ohittaa lampun.",
+        "Selitin, että jännitemittarin suuri resistanssi pienentää virran sarjassa lähes nollaan ja rinnalle kytketyn virtamittarin pienen resistanssin takia virta ohittaa lampun.",
         "Totesin, että lukemat ovat mallin arvoja."
       ]
     },

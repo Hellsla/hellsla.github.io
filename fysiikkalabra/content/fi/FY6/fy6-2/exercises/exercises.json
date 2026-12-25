@@ -156,7 +156,10 @@
       "text": "Saman pariston jännite mitataan kahdesti. Alueella $2\\,\\text{V}$ (resoluutio $0{,}001\\,\\text{V}$) näyttö näyttää $1{,}234\\,\\text{V}$ ja alueella $20\\,\\text{V}$ (resoluutio $0{,}01\\,\\text{V}$) $1{,}23\\,\\text{V}$. Kummallakin alueella virheraja on $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$. Kuinka moninkertainen on alueen $20\\,\\text{V}$ virheraja alueen $2\\,\\text{V}$ virherajaan verrattuna?",
       "answer": 3.2,
       "unit": "",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+       {"value": 3.75, "feedback": "Pyöristit virherajat ennen jatkolaskua. Laske suhde pyöristämättömistä virherajoista ja pyöristä vasta lopputulos."}
+      ]
     },
     {
       "id": "fy6-2-L2-04",
@@ -349,13 +352,16 @@
       "text": "Kaksi opiskelijaa mittaa saman virtalähteen jännitteen alueella $20\\,\\text{V}$ (resoluutio $0{,}01\\,\\text{V}$).\n\nMittari A näyttää $5{,}02\\,\\text{V}$, ja sen virheraja on $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$. Halvempi mittari B näyttää $5{,}14\\,\\text{V}$, ja sen virheraja on $\\pm(1{,}5\\,\\% + 3\\ \\text{numeroa})$. Lukemat eroavat $0{,}12\\,\\text{V}$.\n\nKuinka suuri on mittarien virherajojen summa? Voidaanko lukemien eron perusteella sanoa, että toinen mittari on viallinen? Anna summa voltteina.",
       "answer": 0.1522,
       "unit": "V",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+       {"value": 0.16, "feedback": "Pyöristit virherajat ennen jatkolaskua. Laske summa pyöristämättömistä virherajoista ja pyöristä vasta lopputulos."}
+      ]
     },
     {
       "id": "fy6-2-L3-03",
       "level": 3,
       "text": "Opiskelija haluaa mitata lampun läpi kulkevan virran. Hän kääntää yleismittarin valitsimen virta-alueelle $200\\,\\text{mA}$ ja painaa mittajohdot lampun kumpaankin napaan, samaan tapaan kuin jännitettä mitattaessa. Piirissä on vain paristo ja lamppu.\n\nLamppu sammuu hetkeksi ja syttyy sitten uudelleen, ja mittarin näyttö jää nollaan.\n\nSelitä, mitä piirissä tapahtui ja miksi lamppu sammui vain hetkeksi, ja kerro, miten virta olisi pitänyt mitata.",
-      "answer": "Virtamittari kytkettiin lampun rinnalle. Sen resistanssi on hyvin pieni, joten virta kulki lampun ohi mittarin kautta ja kasvoi suureksi: lamppu sammui, kunnes mittarin sulake paloi. Palanut sulake katkaisi virran mittarin kautta, joten mittari jäi pois piiristä: lamppu syttyi uudelleen ja näyttö jäi nollaan. Virtamittari kytketään sarjaan: piiri avataan ja mittari asetetaan aukkoon.",
+      "answer": "Virtamittari kytkettiin lampun rinnalle. Sen resistanssi on hyvin pieni, joten virta kulki lampun ohi mittarin kautta ja kasvoi niin suureksi, ettei paristo pystynyt pitämään jännitettään: lamppu sammui, kunnes mittarin sulake paloi. Palanut sulake katkaisi virran mittarin kautta, joten mittari jäi pois piiristä: lamppu syttyi uudelleen ja näyttö jäi nollaan. Virtamittari kytketään sarjaan: piiri avataan ja mittari asetetaan aukkoon.",
       "unit": "",
       "tolerance": 0.02
     },

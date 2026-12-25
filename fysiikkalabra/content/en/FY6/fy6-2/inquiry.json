@@ -91,7 +91,7 @@
       "choices": [
         {
           "text": "The lamp is lit as before, and the meter shows the voltage of the lamp.",
-          "feedback": "The readings of the model refute this: in series the meter shows $4.50\\,\\text{V}$, and the lamp goes out. In parallel with the lamp the voltage of the lamp is only $1.50\\,\\text{V}$. The large resistance of the voltmeter stops the current when all the current has to pass through it."
+          "feedback": "The readings of the model refute this: in series the meter shows $4.50\\,\\text{V}$, and the lamp goes out. In parallel with the lamp the voltage of the lamp is only $1.50\\,\\text{V}$. The large resistance of the voltmeter reduces the current to almost zero when all the current has to pass through it."
         },
         {
           "text": "The lamp goes out, and the meter shows approximately the voltage of the battery.",
@@ -100,7 +100,7 @@
         },
         {
           "text": "The lamp is lit more brightly, because the meter adds voltage to the circuit.",
-          "feedback": "The readings of the model refute this: the lamp goes out. The meter is not a voltage source, and it does not add energy to the circuit; on the contrary, its large resistance stops the current."
+          "feedback": "The readings of the model refute this: the lamp goes out. The meter is not a voltage source, and it does not add energy to the circuit; on the contrary, its large resistance reduces the current to almost zero."
         },
         {
           "text": "The fuse of the meter blows, because a large current passes through the meter.",
@@ -335,7 +335,7 @@
       "criteria": [
         "I said that the reading of the ammeter was the same in both series places, and explained it by the fact that charge does not disappear.",
         "I gave the readings of the voltmeter in parallel ($1.50\\,\\text{V}$, the lamp is lit) and in series ($4.50\\,\\text{V}$, the lamp goes out).",
-        "I explained that the large resistance of the voltmeter stops the current in series and because of the small resistance of the ammeter connected in parallel, the current bypasses the lamp.",
+        "I explained that the large resistance of the voltmeter reduces the current in series to almost zero and because of the small resistance of the ammeter connected in parallel, the current bypasses the lamp.",
         "I stated that the readings are values of the model."
       ]
     },
