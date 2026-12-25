@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 66e73c3b621adec0
+CONTENT-HASH: b0053ffb6acd5295
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta: open-exercises-L2-1280-12 (fy5-16-L2-10 answer line and new part c paragraph); renders cleanly, natural Finnish, nothing clipped.
-- open-exercises-L3-1280-6, -9: surrounding layout intact.
+- Delta, own element captures from the current preview (shots stamp matches this hash), every solution open, 1280 px: L3-05 (the only changed task): new Järkevyys chain 1,587 h : 0,25 h ≈ 6,35 ≈ 2^(8/3) set as two aligned rows, nothing clipped.
+- 390 px: L3-05 end of solution (answer and Järkevyys).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

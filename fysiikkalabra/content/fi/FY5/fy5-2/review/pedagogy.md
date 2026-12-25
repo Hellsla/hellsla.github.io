@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e7d8a0d608f7edfc
+CONTENT-HASH: 71373405539f3f78
 
 ## Blocking
+None.
 
 ## Polish
-- content/fi/FY5/fy5-2/inquiry.json (koe-2) — on a phone Koe 2, the only test of Ennuste 2 and of the opening question's tipping part, starts folded in Lisää tutkittavaa — add "core": true to koe-2.
-- content/fi/FY5/fy5-2/inquiry.json:159 — Koe 1 asks for "ainakin kolmella" positions, but "min" is 2 — set "min" to 3 or write "ainakin kahdella".
-- content/fi/FY5/fy5-2/lesson.md:66 — the Momenttipisteen valinta paragraph is well over 120 words, and its figure follows only after all of it — split before "Jos voima ei ole kohtisuorassa" (and place the figure by that part).
-- content/fi/FY5/fy5-2/exit-ticket.json:8 — agreement error — "Esimerkiksi viivain, jonka päihin vaikuttavat yhtä suuret ja vastakkaiset voimat eri suorilla, kiertyy paikallaan."
+- content/fi/FY5/fy5-2/inquiry.json:125 — Koe 1 pyytää "ainakin kolmella" tuen paikalla, mutta "min" on 2 — aseta "min": 3 tai kirjoita "ainakin kahdella".
+- content/fi/FY5/fy5-2/inquiry.json (koe-2) — puhelimella koe 2, ennusteen 2 ainoa testi, on suljetussa Lisää tutkittavaa -laatikossa — lisää "core": true.
+- content/fi/FY5/fy5-2/exit-ticket.json:8 — kongruenssivirhe — "Esimerkiksi viivain, jonka päihin vaikuttavat yhtä suuret ja vastakkaiset voimat eri suorilla, kiertyy paikallaan."
 
 ## Checked
-- Goals match the slot; fy5-1 is retrieved; the opening question is answered by both experiments and the theory.
-- Predictions precede evidence; the experiments can refute each wrong option; each varies one quantity.
-- Simulation moved in the preview: 3,5 m gives N1 = 0 and x_pp = 3,0 m; at 3,6 m the plank tips over support 2, consistent with the texts.
-- Simulation readable at 390 and 1280 px; usage, assumptions and computation are in closed boxes.
-- Force diagrams: one recognisable error with named feedback, an independent draw task, diagrams before equations.
-- Theory figures and wide layout (1280 px, parts 1–2) legible; worked example staged.
-- Exit ticket tests the two equilibrium conditions. Exercise set not judged.
+- Delta: ennusteen 2 oikean vaihtoehdon palaute vertaa nyt laatikon ja lankun painon momentteja tuen 2 suhteen; väite pitää paikkansa (yhtä suuret kohdassa 3,5 m) ja on opiskelijan seurattavissa.
+- Palaute nimeää näytön (N1 = 0, yhteinen painopiste tuen 2 kohdalla) eikä riitele muun sekvenssin kanssa.

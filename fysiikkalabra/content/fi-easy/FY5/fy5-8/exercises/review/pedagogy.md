@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ccb235c375b549aa
+CONTENT-HASH: 15a544add692a893
 
 ## Blocking
-none
+None.
 
 ## Polish
-- content/fi-easy/FY5/fy5-8/exercises/solutions.md:238 — broken sentence "Se on eli lähellä puolta" — "Se on lähellä puolta loppuvoimasta $4{,}0\,\text{N}$."
+None.
 
 ## Checked
-- Delta only.
-- Answer 24 N/m with tolerance 0.03 still accepts 24,4.
-- The solution justifies the two significant figures.
-- The triangle and rectangle bounds for the rubber-band work are correct and followable.
-- The bow solution reads the slope from a fit point (0,25 m; 75,5 N) and says it is not a measurement.
+- Delta: L3-04:n järkevyystarkastelun virke "Se on lähellä puolta loppuvoimasta 4,0 N" on nyt kokonainen ja selkeä.
+- Keskimääräinen voima 2,1 N ja puolet loppuvoimasta 2,0 N vastaavat väitettä; kolmion ja suorakulmion rajat seuraavat loogisesti.
