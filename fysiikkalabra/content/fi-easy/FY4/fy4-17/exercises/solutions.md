@@ -2,7 +2,7 @@
 **Annettu:** $V = 2{,}00\,\text{dm}^3$, $m = 15{,}6\,\text{kg}$, taulukosta veden tiheys $\rho = 1000\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** noste $F_\text{noste}$ yksikössä $\text{N}$
 **Periaate:** Palikkaan vaikuttavat Maa (paino) ja vesi (noste). Arkhimedeen lain mukaan noste on syrjäytetyn veden paino. Syrjäytetty vesi on vesi, jonka paikan palikka vie. Palikka on kokonaan veden alla, joten se syrjäyttää koko tilavuutensa verran vettä. Massaa ei tarvita nosteen laskemiseen.
-**Voimakuvio:** Palikka suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alapinnasta ylös, nuoli on lyhyempi kuin painon nuoli, koska palikka uppoaa.
+**Voimakuvio:** Palikka suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alhaalta ylös alapintaan asti, nuoli on lyhyempi kuin painon nuoli, koska palikka uppoaa.
 ```voimakuvio
 G 153,0
 F_noste 19,62 ylös työntö @ala
@@ -18,7 +18,7 @@ a alas
 **Annettu:** $m = 0{,}450\,\text{kg}$, palikka kelluu levossa; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** noste $F_\text{noste}$ yksikössä $\text{N}$
 **Periaate:** Palikka on levossa, joten Newtonin toisen lain mukaan kokonaisvoima on nolla. Siihen vaikuttavat vain Maa (paino) ja vesi (noste). Siksi noste on yhtä suuri kuin paino. Syrjäytetyn veden tilavuutta ei tarvita.
-**Voimakuvio:** Palikka suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alapinnasta ylös, yhtä pitkinä.
+**Voimakuvio:** Palikka suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alhaalta ylös alapintaan asti, yhtä pitkinä.
 ```voimakuvio
 G 4,415
 F_noste 4,415 ylös työntö @ala
@@ -41,7 +41,7 @@ Noste kohdistuu myös palikkaan, joka on vain osittain veden alla. Noste on vede
 **Annettu:** $V = 5{,}00\,\text{dm}^3$, $m = 5{,}00\,\text{g}$, taulukosta ilman tiheys $\rho_\text{ilma} = 1{,}29\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** noste $F_\text{noste}$ yksikössä $\text{N}$
 **Periaate:** Myös kaasu aiheuttaa nosteen. Arkhimedeen lain mukaan noste on pallon syrjäyttämän ilman paino. Pallo syrjäyttää koko tilavuutensa verran ilmaa. Pallon massaa ei tarvita nosteen laskemiseen.
-**Voimakuvio:** Pallo suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alapinnasta ylös. Noste on suurempi kuin paino, joten pallo kiihtyy ylöspäin.
+**Voimakuvio:** Pallo suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alhaalta ylös alapintaan asti. Noste on suurempi kuin paino, joten pallo kiihtyy ylöspäin.
 ```voimakuvio
 G 0,04905
 F_noste 0,06327 ylös työntö @ala
@@ -57,7 +57,7 @@ a ylös
 **Annettu:** paino ilmassa $G = 5{,}40\,\text{N}$, noste vedessä $F_\text{noste} = 2{,}00\,\text{N}$
 **Kysytty:** vaa'an lukema vedessä eli langan jännitysvoima $T$ yksikössä $\text{N}$
 **Periaate:** Vaaka näyttää voiman, jolla se vetää kappaletta ylös. Kappale on levossa, joten kokonaisvoima on nolla. Kappaleeseen vaikuttavat paino alas sekä vaa'an jännitysvoima ja noste ylös. Paino ei muutu, kun kappale menee veteen.
-**Voimakuvio:** Kappale suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas, jännitysvoima $\overline{T}$ ylöspäin lankaa pitkin ja noste $\overline{F}_\text{noste}$ alapinnasta ylös.
+**Voimakuvio:** Kappale suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas, jännitysvoima $\overline{T}$ ylöspäin lankaa pitkin ja noste $\overline{F}_\text{noste}$ alhaalta ylös alapintaan asti.
 ```voimakuvio
 G 5,40
 T 3,40 ylös
@@ -74,7 +74,7 @@ a 0
 **Annettu:** taulukosta lukema ilmassa $T_1 = 21{,}5\,\text{N}$ ja vedessä $T_2 = 6{,}8\,\text{N}$, taulukosta veden tiheys $\rho = 1000\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** kappaleen tilavuus $V$ yksikössä $\text{dm}^3$
 **Periaate:** Ilmassa vaaka kannattaa koko painon, joten $T_1 = G$. Ilman aiheuttamaa nostetta ei oteta huomioon. Vedessä kappale on levossa, joten jännitysvoiman ja nosteen summa on yhtä suuri kuin paino. Noste on siis lukemien erotus. Kappale on kokonaan veden alla, joten noste on $\rho V g$. Siitä saadaan tilavuus.
-**Voimakuvio:** Kappale suorakulmiona vedessä, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas, jännitysvoima $\overline{T}$ ylös ja noste $\overline{F}_\text{noste}$ alapinnasta ylös.
+**Voimakuvio:** Kappale suorakulmiona vedessä, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas, jännitysvoima $\overline{T}$ ylös ja noste $\overline{F}_\text{noste}$ alhaalta ylös alapintaan asti.
 ```voimakuvio
 G 21,5
 T 6,8 ylös
@@ -83,8 +83,8 @@ a 0
 ```
 **Kaava:** $T_2 + F_\text{noste} - G = 0$ ja $G = T_1$, joten $F_\text{noste} = T_1 - T_2$. Lisäksi $F_\text{noste} = \rho V g$, joten $V = \dfrac{T_1 - T_2}{\rho g}$
 **Muunnokset:** Tilavuus tulee kuutiometreinä, ja se muutetaan lopuksi kuutiodesimetreiksi: $1\,\text{m}^3 = 1000\,\text{dm}^3$.
-**Sijoitus:** $V = \dfrac{14{,}7\,\text{N}}{9810\,\text{N/m}^3} = 0{,}0014985\,\text{m}^3 = 1{,}4985\,\text{dm}^3$
-**Vastaus:** $1{,}50\,\text{dm}^3$. Vastauksessa on kolme merkitsevää numeroa, kuten lukemissa. Lukemien erotus $14{,}7\,\text{N}$ on kolmen numeron tarkkuudella.
+**Sijoitus:** $V = \dfrac{21{,}5\,\text{N} - 6{,}8\,\text{N}}{1000\,\text{kg/m}^3 \cdot 9{,}81\,\text{m/s}^2} = \dfrac{14{,}7\,\text{N}}{9810\,\text{N/m}^3} = 0{,}0014985\,\text{m}^3 = 1{,}4985\,\text{dm}^3$
+**Vastaus:** $1{,}50\,\text{dm}^3$. Vastauksessa on kolme merkitsevää numeroa. Lukemien erotus $14{,}7\,\text{N}$ on kolmen numeron tarkkuudella.
 **Järkevyys:** Noste $14{,}7\,\text{N}$ vastaa noin $1{,}5\,\text{kg}$ vettä eli noin $1{,}5\,\text{dm}^3$, ja kappaleen paino $21{,}5\,\text{N}$ vastaa noin $2{,}2\,\text{kg}$:n massaa. Tiheys on silloin noin $1{,}5\,\text{kg/dm}^3$. Kappale on siis tiheämpi kuin vesi ja uppoaa.
 
 ## fy4-17-L1-07
@@ -116,7 +116,7 @@ a 0
 **Annettu:** $\rho_\text{kappale} = 600\,\text{kg/m}^3$, $V = 3{,}00\,\text{dm}^3$, taulukosta veden tiheys $\rho_\text{neste} = 1000\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** syrjäytetty tilavuus $V_\text{syrj}$ yksikössä $\text{dm}^3$
 **Periaate:** Palikka on levossa, joten kokonaisvoima on nolla ja noste on yhtä suuri kuin paino. Noste on Arkhimedeen lain mukaan syrjäytetyn veden paino, ja syrjäytetty tilavuus on palikan veden alla oleva osa.
-**Voimakuvio:** Palikka suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alapinnasta ylös, yhtä pitkinä.
+**Voimakuvio:** Palikka suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alhaalta ylös alapintaan asti, yhtä pitkinä.
 ```voimakuvio
 G 17,66
 F_noste 17,66 ylös työntö @ala
@@ -132,7 +132,7 @@ a 0
 **Annettu:** jään tiheys $\rho_\text{kappale} = 917\,\text{kg/m}^3$, taulukosta veden tiheys $\rho_\text{neste} = 1000\,\text{kg/m}^3$
 **Kysytty:** veden pinnan yläpuolella oleva osuus tilavuudesta prosentteina
 **Periaate:** Lautta kelluu levossa, joten noste on yhtä suuri kuin paino. Noste on veden alla olevan osan syrjäyttämän veden paino, joten veden alla oleva osuus on tiheyksien suhde. Pinnan yläpuolella on loput.
-**Voimakuvio:** Lautta suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alapinnasta ylös, yhtä pitkinä. Lautan massaa ei ole annettu. Nuolet ovat yhtä pitkät, mutta niille ei ole annettu mittaa.
+**Voimakuvio:** Lautta suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alhaalta ylös alapintaan asti, yhtä pitkinä. Lautan massaa ei ole annettu. Nuolet ovat yhtä pitkät, mutta niille ei ole annettu mittaa.
 ```voimakuvio
 G 100
 F_noste 100 ylös työntö @ala
@@ -148,7 +148,7 @@ a 0
 **Annettu:** $m = 5{,}00 \cdot 10^3\,\text{t}$, taulukosta meriveden tiheys $\rho = 1{,}02 \cdot 10^3\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** syrjäytetty tilavuus $V_\text{syrj}$ yksikössä $\text{m}^3$
 **Periaate:** Laiva kelluu levossa, joten kokonaisvoima on nolla ja noste on yhtä suuri kuin laivan paino. Noste on syrjäytetyn meriveden paino. Siksi syrjäytetyn veden massa on yhtä suuri kuin laivan massa lasteineen.
-**Voimakuvio:** Laiva suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alapinnasta ylös, yhtä pitkinä. Voimat on piirretty yksikössä $\text{kN}$.
+**Voimakuvio:** Laiva suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alhaalta ylös alapintaan asti, yhtä pitkinä.
 ```voimakuvio
 G 49050
 F_noste 49050 ylös työntö @ala
@@ -164,7 +164,7 @@ a 0
 **Annettu:** kuvaajasta lukemat, taulukosta veden tiheys $\rho_\text{neste} = 1000\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** kappaleen tiheys $\rho_\text{kappale}$ yksikössä $\text{kg/m}^3$
 **Periaate:** Kappale on levossa, joten $T + F_\text{noste} = G$ ja noste on painon ja lukeman erotus. Kokonaan veden alla noste on $\rho_\text{neste} V g$ ja paino $\rho_\text{kappale} V g$.
-**Voimakuvio:** Kappale suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas, jännitysvoima $\overline{T}$ ylös ja noste $\overline{F}_\text{noste}$ alapinnasta ylös.
+**Voimakuvio:** Kappale suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas, jännitysvoima $\overline{T}$ ylös ja noste $\overline{F}_\text{noste}$ alhaalta ylös alapintaan asti.
 ```voimakuvio
 G 8,0
 T 6,0 ylös
@@ -182,7 +182,7 @@ a 0
 **Annettu:** leveys $6{,}00\,\text{m}$, pituus $20{,}0\,\text{m}$, $m = 1{,}20 \cdot 10^5\,\text{kg}$, taulukosta $\rho = 1000\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** syvyys $h$ yksikössä $\text{m}$
 **Periaate:** Proomu kelluu levossa, joten noste on yhtä suuri kuin paino. Noste on syrjäytetyn veden paino. Syrjäytetty tilavuus on pohjan pinta-ala kertaa syvyys, koska proomun sivut ovat pystysuorat.
-**Voimakuvio:** Proomu suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alapinnasta ylös, yhtä pitkinä. Voimat on piirretty yksikössä $\text{kN}$.
+**Voimakuvio:** Proomu suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alhaalta ylös alapintaan asti, yhtä pitkinä.
 ```voimakuvio
 G 1177
 F_noste 1177 ylös työntö @ala
@@ -203,7 +203,7 @@ a 0
 **Annettu:** kuoren massa $m_0 = 2{,}00\,\text{kg}$, $V = 10{,}0\,\text{m}^3$, $\rho_\text{He} = 0{,}179\,\text{kg/m}^3$, taulukosta $\rho_\text{ilma} = 1{,}29\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** kuorman massa $m$ yksikössä $\text{kg}$
 **Periaate:** Valitaan kappaleeksi pallo, helium ja kuorma yhdessä. Siihen vaikuttavat Maa (paino) ja ilma (noste). Kappale leijuu paikallaan, joten kokonaisvoima on nolla ja noste on yhtä suuri kuin kokonaispaino. Noste on syrjäytetyn ilman paino.
-**Voimakuvio:** Kappale suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alapinnasta ylös, yhtä pitkinä.
+**Voimakuvio:** Kappale suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alhaalta ylös alapintaan asti, yhtä pitkinä.
 ```voimakuvio
 G 126,5
 F_noste 126,5 ylös työntö @ala
@@ -219,7 +219,7 @@ a 0
 **Annettu:** $V = 1{,}00 \cdot 10^5\,\text{m}^3$, $\rho_\text{jää} = 917\,\text{kg/m}^3$, taulukosta $\rho_\text{meri} = 1{,}02 \cdot 10^3\,\text{kg/m}^3$
 **Kysytty:** pinnan yläpuolella oleva tilavuus $V_\text{yl}$ yksikössä $\text{m}^3$
 **Periaate:** Jäävuori kelluu levossa, joten noste on yhtä suuri kuin paino. Noste on veden alla olevan osan syrjäyttämän meriveden paino. Siitä saadaan veden alla oleva tilavuus. Pinnan yläpuolella oleva tilavuus on koko tilavuus miinus veden alla oleva tilavuus.
-**Voimakuvio:** Jäävuori suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alapinnasta ylös, yhtä pitkinä. Jäävuoren massaa ei ole annettu. Nuolet ovat yhtä pitkät, mutta niille ei ole annettu mittaa.
+**Voimakuvio:** Jäävuori suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alhaalta ylös alapintaan asti, yhtä pitkinä. Jäävuoren massaa ei ole annettu. Nuolet ovat yhtä pitkät, mutta niille ei ole annettu mittaa.
 ```voimakuvio
 G 100
 F_noste 100 ylös työntö @ala
@@ -235,7 +235,7 @@ a 0
 **Annettu:** $m = 2{,}00\,\text{kg}$, $\rho_\text{kivi} = 2{,}50 \cdot 10^3\,\text{kg/m}^3$, $\rho_\text{vesi} = 1000\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** syrjäytetyn veden tilavuuden pieneneminen $\Delta V$ yksikössä $\text{dm}^3$
 **Periaate:** Ennen heittoa vene ja kivi kelluvat yhdessä levossa. Noste on yhtä suuri kuin niiden yhteinen paino. Kiven osuus syrjäytetystä vedestä on $\dfrac{m}{\rho_\text{vesi}}$. Heiton jälkeen kivi on kokonaan veden alla ja syrjäyttää vain oman tilavuutensa $\dfrac{m}{\rho_\text{kivi}}$. Vene kelluu edelleen ja syrjäyttää oman painonsa verran vettä. Muutos tulee siis vain kivestä.
-**Voimakuvio:** Vene ja kivi yhtenä kappaleena suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alapinnasta ylös, yhtä pitkinä. Massaa ei ole annettu. Nuolet ovat yhtä pitkät, mutta niille ei ole annettu mittaa.
+**Voimakuvio:** Vene ja kivi yhtenä kappaleena suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alhaalta ylös alapintaan asti, yhtä pitkinä. Massaa ei ole annettu. Nuolet ovat yhtä pitkät, mutta niille ei ole annettu mittaa.
 ```voimakuvio
 G 100
 F_noste 100 ylös työntö @ala
@@ -251,7 +251,7 @@ a 0
 **Annettu:** $N = 8$ runkoa, $V_1 = 0{,}150\,\text{m}^3$, $\rho_\text{mänty} = 520\,\text{kg/m}^3$, taulukosta $\rho_\text{vesi} = 1000\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** suurin kuorman massa $m$ yksikössä $\text{kg}$
 **Periaate:** Valitaan kappaleeksi lautta ja kuorma yhdessä. Noste on suurimmillaan, kun lautta on kokonaan veden alla. Silloin $V_\text{syrj} = NV_1$. Levossa noste on yhtä suuri kuin kokonaispaino. Siksi kuorma on suurimman nosteen ja lautan oman painon erotus.
-**Voimakuvio:** Lautta ja kuorma suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alapinnasta ylös, yhtä pitkinä. Voimat on piirretty yksikössä $\text{kN}$.
+**Voimakuvio:** Lautta ja kuorma suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alhaalta ylös alapintaan asti, yhtä pitkinä.
 ```voimakuvio
 G 11,77
 F_noste 11,77 ylös työntö @ala
@@ -277,7 +277,7 @@ a 0
 **Annettu:** $\rho_\text{pallo} = 600\,\text{kg/m}^3$, taulukosta $\rho_\text{vesi} = 1000\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** kiihtyvyys $a$ yksikössä $\text{m/s}^2$
 **Periaate:** Valitaan kappaleeksi pallo. Heti vapautuksen jälkeen palloon vaikuttavat vain Maa (paino) ja vesi (noste). Nesteen vastusta ja ympäröivän veden liikettä ei oteta huomioon, ja pallon nopeus on nolla. Pallo on kokonaan veden alla, joten noste on $\rho_\text{vesi} V g$. Newtonin toinen laki antaa kiihtyvyyden.
-**Voimakuvio:** Pallo suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alapinnasta ylös, nuoli on pidempi kuin painon nuoli. Voimat on piirretty tilavuudelle $1{,}00\,\text{dm}^3$.
+**Voimakuvio:** Pallo suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alhaalta ylös alapintaan asti, nuoli on pidempi kuin painon nuoli.
 ```voimakuvio
 G 5,886
 F_noste 9,81 ylös työntö @ala

@@ -2,7 +2,7 @@
 **Given:** $V = 2.00\,\text{dm}^3$, $m = 15.6\,\text{kg}$, from the table the density of water $\rho = 1000\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$
 **Find:** the buoyant force $F_\text{buoyancy}$ in $\text{N}$
 **Principle:** The Earth (weight) and the water (buoyant force) act on the block. By Archimedes' principle the buoyant force is the weight of the displaced water. The block is completely under water, so it displaces a volume of water equal to its whole volume. The mass is not needed for calculating the buoyant force.
-**Free-body diagram:** The block as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up, shorter than the weight, because the block sinks.
+**Free-body diagram:** The block as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ pointing up and ending at the bottom surface, shorter than the weight, because the block sinks.
 ```voimakuvio
 G 153,0
 F_noste 19,62 ylös työntö @ala
@@ -18,7 +18,7 @@ a alas
 **Given:** $m = 0.450\,\text{kg}$, the block floats at rest; $g = 9.81\,\text{m/s}^2$
 **Find:** the buoyant force $F_\text{buoyancy}$ in $\text{N}$
 **Principle:** The block is at rest, so by Newton's second law the net force is zero. Only the Earth (weight) and the water (buoyant force) act on it, so the buoyant force equals the weight. The volume of the displaced water is not needed.
-**Free-body diagram:** The block as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up, equally long.
+**Free-body diagram:** The block as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ pointing up and ending at the bottom surface, equally long.
 ```voimakuvio
 G 4,415
 F_noste 4,415 ylös työntö @ala
@@ -41,7 +41,7 @@ The buoyant force acts on a partly submerged block too, because it is the weight
 **Given:** $V = 5.00\,\text{dm}^3$, $m = 5.00\,\text{g}$, from the table the density of air $\rho_\text{air} = 1.29\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$
 **Find:** the buoyant force $F_\text{buoyancy}$ in $\text{N}$
 **Principle:** A gas also produces a buoyant force. By Archimedes' principle the buoyant force is the weight of the air displaced by the balloon. The balloon displaces a volume of air equal to its whole volume. The mass of the balloon is not needed for calculating the buoyant force.
-**Free-body diagram:** The balloon as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up. The buoyant force is greater than the weight, so the balloon accelerates upwards.
+**Free-body diagram:** The balloon as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ pointing up and ending at the bottom surface. The buoyant force is greater than the weight, so the balloon accelerates upwards.
 ```voimakuvio
 G 0,04905
 F_noste 0,06327 ylös työntö @ala
@@ -57,7 +57,7 @@ a ylös
 **Given:** weight in air $G = 5.40\,\text{N}$, buoyant force in water $F_\text{buoyancy} = 2.00\,\text{N}$
 **Find:** the reading of the scale in water, that is, the tension $T$ of the string in $\text{N}$
 **Principle:** The scale shows the force with which it pulls the body up. The body is at rest, so the net force is zero. The weight acts on the body down, and the tension of the scale and the buoyant force act up. The weight does not change when the body goes into the water.
-**Free-body diagram:** The body as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down, the tension $\overline{T}$ upwards along the string and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up.
+**Free-body diagram:** The body as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down, the tension $\overline{T}$ upwards along the string and the buoyant force $\overline{F}_\text{buoyancy}$ pointing up and ending at the bottom surface.
 ```voimakuvio
 G 5,40
 T 3,40 ylös
@@ -74,7 +74,7 @@ a 0
 **Given:** from the table the reading in air $T_1 = 21.5\,\text{N}$ and in water $T_2 = 6.8\,\text{N}$, from the table the density of water $\rho = 1000\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$
 **Find:** the volume $V$ of the body in $\text{dm}^3$
 **Principle:** In air the scale supports the whole weight, so $T_1 = G$ (the buoyant force of air is ignored). In water the body is at rest, so the sum of the tension and the buoyant force equals the weight. So the buoyant force is the difference of the readings. The body is completely under water, so the buoyant force is $\rho V g$, and from it the volume is obtained.
-**Free-body diagram:** The body as a rectangle in water, positive direction up. The weight $\overline{G}$ from the centre down, the tension $\overline{T}$ up and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up.
+**Free-body diagram:** The body as a rectangle in water, positive direction up. The weight $\overline{G}$ from the centre down, the tension $\overline{T}$ up and the buoyant force $\overline{F}_\text{buoyancy}$ pointing up and ending at the bottom surface.
 ```voimakuvio
 G 21,5
 T 6,8 ylös
@@ -83,8 +83,8 @@ a 0
 ```
 **Formula:** $T_2 + F_\text{buoyancy} - G = 0$ and $G = T_1$, so $F_\text{buoyancy} = T_1 - T_2$. In addition $F_\text{buoyancy} = \rho V g$, so $V = \dfrac{T_1 - T_2}{\rho g}$
 **Conversions:** The volume comes out in cubic metres and is converted at the end into cubic decimetres: $1\,\text{m}^3 = 1000\,\text{dm}^3$.
-**Substitution:** $V = \dfrac{14.7\,\text{N}}{9810\,\text{N/m}^3} = 0.0014985\,\text{m}^3 = 1.4985\,\text{dm}^3$
-**Answer:** $1.50\,\text{dm}^3$, three significant figures like the readings. The difference of the readings, $14.7\,\text{N}$, is accurate to three figures.
+**Substitution:** $V = \dfrac{21.5\,\text{N} - 6.8\,\text{N}}{1000\,\text{kg/m}^3 \cdot 9.81\,\text{m/s}^2} = \dfrac{14.7\,\text{N}}{9810\,\text{N/m}^3} = 0.0014985\,\text{m}^3 = 1.4985\,\text{dm}^3$
+**Answer:** $1.50\,\text{dm}^3$, three significant figures. The difference of the readings, $14.7\,\text{N}$, is accurate to three figures.
 **Reasonableness:** The buoyant force $14.7\,\text{N}$ corresponds to about $1.5\,\text{kg}$ of water, that is, about $1.5\,\text{dm}^3$, and the weight of the body, $21.5\,\text{N}$, corresponds to a mass of about $2.2\,\text{kg}$. The density is then about $1.5\,\text{kg/dm}^3$, so the body is denser than water and sinks.
 
 ## fy4-17-L1-07
@@ -116,7 +116,7 @@ a 0
 **Given:** $\rho_\text{body} = 600\,\text{kg/m}^3$, $V = 3.00\,\text{dm}^3$, from the table the density of water $\rho_\text{liquid} = 1000\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$
 **Find:** the displaced volume $V_\text{disp}$ in $\text{dm}^3$
 **Principle:** The block is at rest, so the net force is zero and the buoyant force equals the weight. By Archimedes' principle the buoyant force is the weight of the displaced water, and the displaced volume is the part of the block under water.
-**Free-body diagram:** The block as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up, equally long.
+**Free-body diagram:** The block as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ pointing up and ending at the bottom surface, equally long.
 ```voimakuvio
 G 17,66
 F_noste 17,66 ylös työntö @ala
@@ -132,7 +132,7 @@ a 0
 **Given:** the density of ice $\rho_\text{body} = 917\,\text{kg/m}^3$, from the table the density of water $\rho_\text{liquid} = 1000\,\text{kg/m}^3$
 **Find:** the fraction of the volume above the surface of the water, as a percentage
 **Principle:** The ice floe floats at rest, so the buoyant force equals the weight. The buoyant force is the weight of the water displaced by the part under water, so the fraction under water is the ratio of the densities. The rest is above the surface.
-**Free-body diagram:** The ice floe as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up, equally long. The mass of the ice floe is not given, so the arrows are equally long but not to scale.
+**Free-body diagram:** The ice floe as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ pointing up and ending at the bottom surface, equally long. The mass of the ice floe is not given, so the arrows are equally long but not to scale.
 ```voimakuvio
 G 100
 F_noste 100 ylös työntö @ala
@@ -148,7 +148,7 @@ a 0
 **Given:** $m = 5.00 \cdot 10^3\,\text{t}$, from the table the density of sea water $\rho = 1.02 \cdot 10^3\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$
 **Find:** the displaced volume $V_\text{disp}$ in $\text{m}^3$
 **Principle:** The ship floats at rest, so the net force is zero and the buoyant force equals the weight of the ship. The buoyant force is the weight of the displaced sea water. So the mass of the displaced water equals the mass of the ship with its cargo.
-**Free-body diagram:** The ship as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up, equally long. The forces are drawn in $\text{kN}$.
+**Free-body diagram:** The ship as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ pointing up and ending at the bottom surface, equally long.
 ```voimakuvio
 G 49050
 F_noste 49050 ylös työntö @ala
@@ -164,7 +164,7 @@ a 0
 **Given:** the readings from the graph, from the table the density of water $\rho_\text{liquid} = 1000\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$
 **Find:** the density of the body $\rho_\text{body}$ in $\text{kg/m}^3$
 **Principle:** The body is at rest, so $T + F_\text{buoyancy} = G$ and the buoyant force is the difference of the weight and the reading. Completely under water the buoyant force is $\rho_\text{liquid} V g$ and the weight $\rho_\text{body} V g$.
-**Free-body diagram:** The body as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down, the tension $\overline{T}$ up and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up.
+**Free-body diagram:** The body as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down, the tension $\overline{T}$ up and the buoyant force $\overline{F}_\text{buoyancy}$ pointing up and ending at the bottom surface.
 ```voimakuvio
 G 8,0
 T 6,0 ylös
@@ -182,7 +182,7 @@ a 0
 **Given:** width $6.00\,\text{m}$, length $20.0\,\text{m}$, $m = 1.20 \cdot 10^5\,\text{kg}$, from the table $\rho = 1000\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$
 **Find:** the depth $h$ in $\text{m}$
 **Principle:** The barge floats at rest, so the buoyant force equals the weight. The buoyant force is the weight of the displaced water. The displaced volume is the area of the bottom times the depth, because the sides are vertical.
-**Free-body diagram:** The barge as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up, equally long. The forces are drawn in $\text{kN}$.
+**Free-body diagram:** The barge as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ pointing up and ending at the bottom surface, equally long.
 ```voimakuvio
 G 1177
 F_noste 1177 ylös työntö @ala
@@ -203,7 +203,7 @@ a 0
 **Given:** mass of the shell $m_0 = 2.00\,\text{kg}$, $V = 10.0\,\text{m}^3$, $\rho_\text{He} = 0.179\,\text{kg/m}^3$, from the table $\rho_\text{air} = 1.29\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$
 **Find:** the mass of the load $m$ in $\text{kg}$
 **Principle:** We choose the balloon, the helium and the load together as the body. The Earth (weight) and the air (buoyant force) act on it. The body hovers in place, so the net force is zero and the buoyant force equals the total weight. The buoyant force is the weight of the displaced air.
-**Free-body diagram:** The body as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up, equally long.
+**Free-body diagram:** The body as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ pointing up and ending at the bottom surface, equally long.
 ```voimakuvio
 G 126,5
 F_noste 126,5 ylös työntö @ala
@@ -219,7 +219,7 @@ a 0
 **Given:** $V = 1.00 \cdot 10^5\,\text{m}^3$, $\rho_\text{ice} = 917\,\text{kg/m}^3$, from the table $\rho_\text{sea} = 1.02 \cdot 10^3\,\text{kg/m}^3$
 **Find:** the volume above the surface $V_\text{above}$ in $\text{m}^3$
 **Principle:** The iceberg floats at rest, so the buoyant force equals the weight. The buoyant force is the weight of the sea water displaced by the part under water. From this the volume under water is obtained, and the volume above the surface is the whole volume minus this.
-**Free-body diagram:** The iceberg as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up, equally long. The mass of the iceberg is not given, so the arrows are equally long but not to scale.
+**Free-body diagram:** The iceberg as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ pointing up and ending at the bottom surface, equally long. The mass of the iceberg is not given, so the arrows are equally long but not to scale.
 ```voimakuvio
 G 100
 F_noste 100 ylös työntö @ala
@@ -235,7 +235,7 @@ a 0
 **Given:** $m = 2.00\,\text{kg}$, $\rho_\text{stone} = 2.50 \cdot 10^3\,\text{kg/m}^3$, $\rho_\text{water} = 1000\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$
 **Find:** the decrease of the displaced volume of water $\Delta V$ in $\text{dm}^3$
 **Principle:** Before the throw the boat and the stone float together at rest, so the buoyant force equals their total weight, and the share of the stone in the displaced water is $\dfrac{m}{\rho_\text{water}}$. After the throw the stone is completely under water and displaces only its own volume $\dfrac{m}{\rho_\text{stone}}$. The boat still floats and displaces water equal to its own weight. The change comes only from the stone.
-**Free-body diagram:** The boat and the stone as one body, a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up, equally long. The mass is not given, so the arrows are equally long but not to scale.
+**Free-body diagram:** The boat and the stone as one body, a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ pointing up and ending at the bottom surface, equally long. The mass is not given, so the arrows are equally long but not to scale.
 ```voimakuvio
 G 100
 F_noste 100 ylös työntö @ala
@@ -251,7 +251,7 @@ a 0
 **Given:** $N = 8$ logs, $V_1 = 0.150\,\text{m}^3$, $\rho_\text{pine} = 520\,\text{kg/m}^3$, from the table $\rho_\text{water} = 1000\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$
 **Find:** the greatest mass of the load $m$ in $\text{kg}$
 **Principle:** We choose the raft and the load together as the body. The buoyant force is greatest when the raft is completely under water, and then $V_\text{disp} = NV_1$. At rest the buoyant force equals the total weight, so the load is the difference of the greatest buoyant force and the weight of the raft itself.
-**Free-body diagram:** The raft and the load as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up, equally long. The forces are drawn in $\text{kN}$.
+**Free-body diagram:** The raft and the load as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ pointing up and ending at the bottom surface, equally long.
 ```voimakuvio
 G 11,77
 F_noste 11,77 ylös työntö @ala
@@ -277,7 +277,7 @@ a 0
 **Given:** $\rho_\text{ball} = 600\,\text{kg/m}^3$, from the table $\rho_\text{water} = 1000\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$
 **Find:** the acceleration $a$ in $\text{m/s}^2$
 **Principle:** We choose the ball as the body. Just after the release only the Earth (weight) and the water (buoyant force) act on it, because the resistance of the liquid and the motion of the surrounding water are ignored and the speed is zero. The ball is completely under water, so the buoyant force is $\rho_\text{water} V g$. Newton's second law gives the acceleration.
-**Free-body diagram:** The ball as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up, longer than the weight. The forces are drawn for a volume of $1.00\,\text{dm}^3$.
+**Free-body diagram:** The ball as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ pointing up and ending at the bottom surface, longer than the weight.
 ```voimakuvio
 G 5,886
 F_noste 9,81 ylös työntö @ala
