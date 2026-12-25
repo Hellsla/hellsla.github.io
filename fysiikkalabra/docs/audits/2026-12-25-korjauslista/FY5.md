@@ -340,6 +340,29 @@ Selvää fysiikkavirhettä kaavoissa ei löytynyt. Tila luettu työpuusta, kun m
 
 Korttien `fy5-jousivoima` (luku fy5-9 → fy5-8) ja `fy5-aaniaalto` (fy5-16 → fy5-14) `luku`-kenttä korjattu (fi, en).
 
+## STYLE-FY5-8 (koordinaattorin lisäys)
+
+Lähde: haaran `claude/korjauslista-style-fy5-8` raportti. FY5:n yhdeksästä rivistä neljä on tekstikorjauksia ja viisi PED-08-rivejä; hylättyjä tekstikorjauksia ei ole.
+
+| kohta | tulos | huomio |
+|---|---|---|
+| fy5-3-L1-06 palaute, "keskipistä" | korjattu (fi) | en ja selkosuomi olivat jo oikein |
+| fy5-15 solutions, "ilman ääntä vaimentavan vaikutuksen" | korjattu (fi) | en ja selkosuomen lauseet ("ilman aiheuttama vaimennus") olivat jo selviä |
+| kortti gravitaatiolaki | korjattu (fi, en) | "suoraan verrannollinen" ja r:n merkitys |
+| kortti momentti | korjattu (fi, en) | r:n merkitys (voiman varsi, en lever arm) |
+
+### PED-08: valmiit ehdotukset opettajan päätettäväksi (ei toteutettu)
+
+Kukin olisi uusi lopun kysymys; suositus: lähtölippuun (`exit-ticket.json`), ei nykyisen tilalle. Lasketut arvot on laskettu tässä, ei `answers.py`:ssä.
+
+| luku | kysymys | vastaus | palaute |
+|---|---|---|---|
+| fy5-5 (tavoite 1: voimat ja kiihtyvyydet) | Omena, jonka massa on $0{,}20\,\text{kg}$, putoaa. Vertaa Maan omenaan ja omenan Maahan kohdistamia voimia ja näiden kappaleiden kiihtyvyyksiä. Maan massa on $5{,}97 \cdot 10^{24}\,\text{kg}$. | Voimat ovat yhtä suuret ja vastakkaissuuntaiset, $F = mg \approx 2{,}0\,\text{N}$. Omenan kiihtyvyys on $9{,}81\,\text{m/s}^2$ ja Maan $a = F/M \approx 3{,}3 \cdot 10^{-25}\,\text{m/s}^2$. | Voima ja vastavoima ovat aina yhtä suuret; kiihtyvyys riippuu massasta ($a = F/m$). |
+| fy5-7 (tavoite 2: poikkeama sinimallilla) | Punnuksen poikkeama on $x = 4{,}0\,\text{cm} \cdot \sin\left(\tfrac{2\pi t}{0{,}80\,\text{s}}\right)$. Kuinka suuri poikkeama on hetkellä $t = 0{,}10\,\text{s}$? | $x = 4{,}0\,\text{cm} \cdot \sin\left(\tfrac{\pi}{4}\right) \approx 2{,}8\,\text{cm}$ | Kulma on radiaaneina: aseta laskin radiaanitilaan. |
+| fy5-9 (tavoite 3: heilurin jaksonaika epävarmuuksineen) | Heilurin kymmenen jakson ajaksi mitattiin $20{,}1\,\text{s}$, $20{,}3\,\text{s}$ ja $19{,}9\,\text{s}$. Määritä jaksonaika epävarmuuksineen. | Keskiarvo $20{,}1\,\text{s}$, virhearvio $(20{,}3 - 19{,}9)/2 = 0{,}2\,\text{s}$, joten $T = (2{,}01 \pm 0{,}02)\,\text{s}$ | Kymmenen jakson mittaus pienentää yhden jakson epävarmuuden kymmenesosaan. |
+| fy5-15 (tavoite 1: intensiteetti) | Kaiuttimen ääniteho on $0{,}10\,\text{W}$. Mikä on intensiteetti $5{,}0\,\text{m}$:n päässä, kun ääni leviää tasaisesti joka suuntaan eikä heijastu? | $I = \tfrac{P}{4\pi r^2} \approx 3{,}2 \cdot 10^{-4}\,\text{W/m}^2$ | Jaa koko pallon pinta-alalla $4\pi r^2$, älä pelkällä $r^2$:lla. |
+| fy5-17 (tavoite 3: järistyksen etäisyys) | S-aalto saapuu $15\,\text{s}$ P-aallon jälkeen, $v_\text{P} = 6{,}0\,\text{km/s}$ ja $v_\text{S} = 3{,}5\,\text{km/s}$. Kuinka kaukana järistys tapahtui? | $d = \dfrac{\Delta t}{1/v_\text{S} - 1/v_\text{P}} \approx 1{,}3 \cdot 10^{2}\,\text{km}$ | Aikaero on kahden kulkuajan erotus, $d/v_\text{S} - d/v_\text{P}$; nopeuksia ei vähennetä toisistaan. |
+
 ## Kysymykset opettajalle
 
 

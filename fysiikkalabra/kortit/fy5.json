@@ -66,7 +66,7 @@
    "luku": "fy5-1",
    "aihe": "fy5-momentti-ja-tasapaino",
    "kasite": "Momentti",
-   "maaritelma": "Suure, joka kuvaa voiman vääntövaikutusta.",
+   "maaritelma": "Voiman vääntövaikutusta kuvaava suure. Kaavassa r on voiman varsi eli kiertoakselin ja voiman vaikutussuoran kohtisuora etäisyys.",
    "kaava": "M = Fr",
    "kaava_puhe": "M on F kertaa r"
   },
@@ -230,7 +230,7 @@
    "luku": null,
    "aihe": "fy5-gravitaatio-ja-planetaarinen-liike",
    "kasite": "Yleinen gravitaatiolaki",
-   "maaritelma": "Gravitaatiovoima on verrannollinen kappaleiden massojen tuloon ja kääntäen verrannollinen etäisyyden neliöön.",
+   "maaritelma": "Gravitaatiovoima on suoraan verrannollinen kappaleiden massojen tuloon ja kääntäen verrannollinen etäisyyden neliöön. Pistemäisillä ja pallosymmetrisillä kappaleilla r on keskipisteiden välinen etäisyys.",
    "kaava": "F = \\gamma\\dfrac{m_1 m_2}{r^2}",
    "kaava_puhe": "F on gamma kertaa m yksi m kaksi jaettuna r toiseen"
   },

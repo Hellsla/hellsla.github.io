@@ -66,7 +66,7 @@
    "luku": "fy5-1",
    "aihe": "fy5-momentti-ja-tasapaino",
    "kasite": "Moment",
-   "maaritelma": "A quantity that describes the turning effect of a force.",
+   "maaritelma": "A quantity that describes the turning effect of a force. In the formula, r is the lever arm: the perpendicular distance between the axis of rotation and the line of action of the force.",
    "kaava": "M = Fr",
    "kaava_puhe": "M equals F times r"
   },
@@ -230,7 +230,7 @@
    "luku": null,
    "aihe": "fy5-gravitaatio-ja-planetaarinen-liike",
    "kasite": "Law of universal gravitation",
-   "maaritelma": "The gravitational force is proportional to the product of the masses and inversely proportional to the square of the distance.",
+   "maaritelma": "The gravitational force is directly proportional to the product of the masses and inversely proportional to the square of the distance. For point-like and spherically symmetric bodies, r is the distance between their centres.",
    "kaava": "F = \\gamma\\dfrac{m_1 m_2}{r^2}",
    "kaava_puhe": "F equals gamma times m one m two divided by r squared"
   },

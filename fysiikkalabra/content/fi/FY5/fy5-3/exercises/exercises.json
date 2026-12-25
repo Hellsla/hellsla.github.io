@@ -72,7 +72,7 @@
     {
      "text": "Nopeus osoittaa kohti keskipistettä, koska kappale kaartaa jatkuvasti kohti ympyrän keskustaa.",
      "figure": "fy5-3/pick-in",
-     "feedback": "Kappale ei liiku kohti keskipistä, vaan pysyy koko ajan samalla etäisyydellä siitä. Kohti keskipistettä osoittaa kappaleeseen vaikuttava kokonaisvoima, ei nopeus."
+     "feedback": "Kappale ei liiku kohti keskipistettä, vaan pysyy koko ajan samalla etäisyydellä siitä. Kohti keskipistettä osoittaa kappaleeseen vaikuttava kokonaisvoima, ei nopeus."
     },
     {
      "text": "Nopeus osoittaa keskipisteestä poispäin, koska kappaleeseen vaikuttaa ulospäin työntävä voima.",
