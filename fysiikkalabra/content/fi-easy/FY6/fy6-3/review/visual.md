@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c75e88dbe4b07d14
+CONTENT-HASH: eab41c9141505fd3
 
 ## Blocking
-None.
+- None.
 
 ## Polish
-- [Minor] lesson/inquiry: "Virtaa ei muutu sisäenergiaksi." and "Virtaa ei muutu valoksi eikä sisäenergiaksi." -> "Virta ei ..."
+- [Minor] lang/fi-easy.json sims.fy6-3 `selite` — “Vaalea käyrä on komponentin ominaiskäyrä” is stated while the curve is now hidden until three points are marked — add that it appears after three points.
 
 ## Checked
-batch delta review: fig-N-390 of the listed figures (montage), fig-row-1280, sim-390, the text diff.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: the diff, plus fy6-3-sim-390, fig-1–9, 15-390, fig-row-1280, sim-1280 (current captures; fig and row captures viewed together on one sheet).

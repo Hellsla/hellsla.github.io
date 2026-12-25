@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 70baf49a5c3ce643
+CONTENT-HASH: 00837d9187359c5c
 
 ## Blocking
 - None.
 
 ## Polish
-- None.
+- [Minor] lang/en.json sims.fy6-3 `selite` — “The faint curve is the characteristic curve of the component” is stated while the curve is now hidden until three points are marked — add that it appears after three points.
+- [Minor] fy6-3-sim-390 — the long legend (over 15 words) is folded into a second box, “Assumptions of the model and explanation” (older than this delta) — shorten `selite` to at most 15 words.
 
 ## Checked
-- batch delta review (en): montage of the packet's listed figure captures at 390 px, fig-row-1280; diff as given in the batch packet.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: the diff, plus fy6-3-sim-390, fig-1–9, 15-390, fig-row-1280, sim-1280 (current captures; fig and row captures viewed together on one sheet).

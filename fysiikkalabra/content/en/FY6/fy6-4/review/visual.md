@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0e16e74f4b202256
+CONTENT-HASH: a136957f0d715a14
 
 ## Blocking
 - None.
 
 ## Polish
-- None.
+- [Minor] lesson.md Sekakytkentä text and summary — “in series or in parallel with a single resistor” can be read as “parallel with a resistor” — “replace one series or parallel part at a time with a single resistor”.
 
 ## Checked
-- batch delta review (en): montage of the packet's listed figure captures at 390 px, fig-row-1280; diff as given in the batch packet.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: the diff, plus fy6-4-sim-390, fig-1–7-390, fig-row-1280 (current captures; fig and row captures viewed together on one sheet).

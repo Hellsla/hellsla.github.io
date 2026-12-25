@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 35c6cf87d1133eca
+CONTENT-HASH: 09b5a7a6e1d5f13d
 
 ## Blocking
-None.
+- None.
 
 ## Polish
-- none
+- None.
 
 ## Checked
-Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L2-07, L1-06), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
+- Delta review of the diff.
+- Own 390 px element captures from a fresh preview build (all details opened): tasks 3-10, 3-12, 3-16, 3-18, 3-19 (changed sentences, options, feedback and opened solutions). Changed units, rounding and wording render correctly; nothing clipped.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

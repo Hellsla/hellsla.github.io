@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 511566562e50fa23
+CONTENT-HASH: a033c7b129e00717
 
 ## Blocking
 - None.
@@ -8,8 +8,4 @@ CONTENT-HASH: 511566562e50fa23
 - None.
 
 ## Checked
-- Delta review of the diff.
-- Own 390 px captures from preview/fi-easy (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the changed safety paragraph was located and rendered; its text is one added plain sentence with no layout effect.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: the diff, plus fy6-13-sim-390, fig-1–5, 8–11-390, fig-row-1280 (current captures; fig and row captures viewed together on one sheet).
