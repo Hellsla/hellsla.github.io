@@ -3280,12 +3280,13 @@ body:has(#kf-d:checked) .kr-mission:not([data-mission="d"]),body:has(#kf-d:check
 .coach-focus .coach-focus-tasks>li{display:flex;justify-content:space-between;align-items:center;gap:.75rem;margin:0;line-height:1.35}
 .coach-focus-tasks a{display:flex;align-items:center;min-height:44px}
 .coach-focus .coach-focus-tasks .coach-min{align-self:center;margin:0;white-space:nowrap}
-.coach-focus .coach-go{margin:.3rem 0 .2rem}
+.coach-focus .coach-go{margin:.3rem 0 .7rem}
 .coach-focus-next{margin:0;padding:.6rem 0 0;border-top:1px solid var(--line);font-size:var(--fs-ui);color:var(--ink-2)}
 .coach-one.is-focus~.coach-more{display:flex;flex-wrap:wrap;align-items:flex-start;column-gap:1.4rem;border-top:0}
 .coach-one.is-focus~.coach-more .coach-mini-box{margin:0;padding:0;border:0;background:none}
 .coach-one.is-focus~.coach-more>li{border:0}
 .coach-one.is-focus~.coach-more>li>a::after{content:none}
+.coach-one.is-focus~.coach-more>li>a{color:var(--accent-deep);text-decoration:underline;text-underline-offset:.18em}
 .coach-one.is-focus~.coach-more>li:has(details[open]){flex-basis:100%}
 button.coach-go{border:0;cursor:pointer}
 .coach-pathedit{min-height:44px;padding:0 .4rem;border:0;background:none;color:var(--accent-deep);font:600 var(--fs-ui) var(--sans);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}

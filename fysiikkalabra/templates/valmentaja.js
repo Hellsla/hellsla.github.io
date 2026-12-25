@@ -685,7 +685,7 @@
     return s ? s[0].toUpperCase() + s.slice(1) : x.title;
   };
   const skillName = (s) => ((T.heat_unit || {})[s.unit] || unitLabel(s.unit)) + ': ' + String((T.heat_comp || {})[s.comp] || s.comp).toLowerCase();
-  const why = (r) => fmt(T['focus_' + r.key], { n: r.n, m: r.m, step: (T.steps || {})[r.step] || r.step, task: r.task ? shown(taskById(r.task)) : '' });
+  const why = (r) => fmt(T['focus_' + (r.key === 'same' && r.n === 2 ? 'same2' : r.key)], { n: r.n, m: r.m, step: (T.steps || {})[r.step] || r.step, task: r.task ? shown(taskById(r.task)) : '' });
   const taskById = (id) => index.tasks.find((x) => x.id === id);
   const showFocus = (body, top) => {
     const card = el('div', 'coach-one-card coach-focus'), h = el('h2', 'coach-focus-h', T['focus_h' + top.length]); h.id = 'coach-focus-h';
