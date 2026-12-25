@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 32cd712c332fe2bf
+CONTENT-HASH: aa92c98addb78e1d
 
 ## Blocking
 
 ## Polish
-- lesson.md:117 — "reference levels" occurs only in the Summary (line 307, teacher-approved wording) and is never explained. — Add after the Dose limits sentences: "Reference levels help here: dose values for a given type of examination against which patients' doses are compared."
 
 ## Checked
-- Delta, summary sentence: agrees with the Dose limits paragraph and prevents reading dose limits as protecting the patient.
-- English is clear; no check, prediction or exit-ticket answer is given away early.
+- Delta, reference-level sentence (lesson.md:117): sits with Optimisation before Dose limits and explains the Summary's term; previous Polish resolved.
+- Summary (line 307) now uses the same term, "diagnostic reference levels"; the English is clear.
+- No check, prediction or exit-ticket answer is given away early.

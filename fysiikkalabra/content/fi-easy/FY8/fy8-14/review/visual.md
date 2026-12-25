@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2ebed8bff45a3364
+CONTENT-HASH: 061d9f8a867b8cf4
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] lesson.md Tiivistelmä — "vertailutasot" is a hard term that appears only here in the lesson text; optional, since the sentence is teacher-approved: explain it in plain words if the teacher agrees to change it.
+(none)
 
 ## Checked
-- Delta (wording only). Own captures at 390 and 1280 px of the opened Tiivistelmä/summary with the added dose-limit sentence (no overflow, no KaTeX errors).
+- Delta (wording only): the added two sentences in Optimointi; they also explain the summary's "vertailutasot" (earlier Polish, now resolved).
+- Own captures at 390 and 1280 px of the safety paragraph and the opened Tiivistelmä bullet: sentence rendered, no overflow, no KaTeX or page errors.
+- Packet capture theory-1280-5: surrounding layout intact.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

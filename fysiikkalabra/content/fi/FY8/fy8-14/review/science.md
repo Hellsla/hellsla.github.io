@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c9bea0fcd3221fbc
+CONTENT-HASH: 5de45f8fb2fd388c
 
 ## Blocking
 
 ## Polish
-- lesson.md:307 and :117 — the summary names reference levels, but the theory section does not explain them — one short sentence under Optimisation, for example that the dose of a usual examination is compared with a reference level, which is not a limit (the approved summary sentence stays).
 - lessons/FY8/fy8-14/lesson-answers.py:80 — Am-241 432,2 a, the lesson says 433 a; the 2 % result is the same — use 433 (carried over).
 
 ## Checked
-- Delta review: the added summary sentence; the rest stands on the earlier PASS.
-- Dose limits do not apply to the patient's dose; justification and optimisation protect the patient: right, and the same as in the theory section of this lesson and in fy8-13 (line 91).
-- Reference levels as a tool of optimisation: right; they are not limits, and the sentence does not call them so.
-- The staff part (time, distance, shielding) is unchanged.
+- Delta review: the added reference level sentence (lesson.md:117); the rest stands on the earlier PASS.
+- Definition: the level describes the dose that is usually enough in a typical examination; a fair simplification of the national diagnostic reference level (C), no wrong picture.
+- Use: repeated exceeding leads to a check of the imaging method; right, it is a tool for a practice, not a limit for one patient.
+- Placed under Optimisation, before Dose limits, so it is not mixed up with a limit; the next sentences still say that dose limits do not apply to the patient's dose.
+- Consistent with the summary (lesson.md:307); the earlier Polish item on unexplained reference levels is resolved.
+- No number, unit or formula changed, so there was nothing to recompute.
 - Hash the same at the start and the end.

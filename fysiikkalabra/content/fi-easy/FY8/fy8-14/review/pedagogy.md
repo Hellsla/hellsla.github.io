@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2ebed8bff45a3364
+CONTENT-HASH: 061d9f8a867b8cf4
 
 ## Blocking
 
 ## Polish
-- lesson.md:141 — "vertailutasot" occurs only in the Tiivistelmä (line 341, teacher-approved wording) and is never explained, which is hard for an S2 reader. — Add after the Annosrajat sentences: "Apuna ovat vertailutasot. Vertailutaso on annosarvo, johon tietyn tutkimuksen potilasannoksia verrataan."
 
 ## Checked
-- Delta, summary sentence: agrees with the Annosrajat paragraph and prevents reading dose limits as protecting the patient.
-- Sentences are clear; no check, prediction or exit-ticket answer is given away early.
+- Delta, reference-level sentences (lesson.md:139): placed with Optimointi before Annosrajat and explain "vertailutasot" used in the Tiivistelmä (line 341); previous Polish resolved.
+- Two short sentences suit the plain-language level and do not present the level as a dose limit.
+- No check, prediction or exit-ticket answer is given away early.

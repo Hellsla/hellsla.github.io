@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c9bea0fcd3221fbc
+CONTENT-HASH: 5de45f8fb2fd388c
 
 ## Blocking
 
 ## Polish
-- lesson.md:117 — "vertailutasot" occurs only in the Tiivistelmä (line 307, teacher-approved wording) and is never explained. — Add after the Annosrajat sentences: "Apuna käytetään vertailutasoja: tutkimuskohtaisia annosarvoja, joihin potilaiden annoksia verrataan."
 
 ## Checked
-- Delta, summary sentence: agrees with the Annosrajat paragraph (dose limits not applied to patients) and prevents reading dose limits as protecting the patient.
-- Finnish is correct; no check, prediction or exit-ticket answer is given away early.
+- Delta, reference-level sentence (lesson.md:117): sits with Optimointi before Annosrajat and explains "vertailutasot" used in the Tiivistelmä (line 307); previous Polish resolved.
+- Teacher-approved wording; Finnish is clear and does not present the level as a dose limit.
+- No check, prediction or exit-ticket answer is given away early.

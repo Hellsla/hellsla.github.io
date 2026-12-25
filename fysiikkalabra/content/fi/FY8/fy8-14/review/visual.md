@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c9bea0fcd3221fbc
+CONTENT-HASH: 5de45f8fb2fd388c
 
 ## Blocking
 (none)
@@ -8,7 +8,9 @@ CONTENT-HASH: c9bea0fcd3221fbc
 (none)
 
 ## Checked
-- Delta (wording only). Own captures at 390 and 1280 px of the opened Tiivistelmä/summary with the added dose-limit sentence (no overflow, no KaTeX errors). Also theory-1280-6 (the summary is a closed box).
+- Delta (wording only): the added reference-level sentence in Optimointi.
+- Own captures at 390 and 1280 px of the safety paragraph and the opened Tiivistelmä bullet: sentence rendered, no overflow, no KaTeX or page errors.
+- Packet capture theory-1280-5: surrounding layout intact.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
