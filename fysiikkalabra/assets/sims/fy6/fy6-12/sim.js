@@ -135,17 +135,20 @@ new p5((p) => {
     const bx = px1 + 22 * sk;
     p.stroke(...INKC); p.strokeWeight(2 * sk); p.line(bx, top, bx, bot); p.line(bx - 6 * sk, top, bx + 6 * sk, top); p.line(bx - 6 * sk, bot, bx + 6 * sk, bot);
     lab('$d$', bx + 10 * sk, G.cy + 0.36 * fh, 'l');
-    // the particle: its strobe trail, then itself
-    const r = (M.key === 'a' ? 12 : M.key === 'p' ? 10 : 7) * sk, ypx = (xn) => bot - 6 * sk - r - xn / M.d * (gap - 12 * sk - 2 * r);   // the particle's surface touches the plates
+    // the particle: its strobe trail, then itself. It is small and its centre is at its true place on the same scale as
+    // the equipotential lines (0 V at the lower plate's midline, U at the upper one's), so the picture gives its potential
+    const r = (M.key === 'a' ? 4.5 : M.key === 'p' ? 3.8 : 3.2) * sk, ypx = (xn) => bot - xn / M.d * gap;
     p.noStroke();
-    for (const y of st.trail) { const ty = ypx(M.q > 0 ? M.d - y : y); p.fill(255, 255, 255, 150); p.circle(pxc, ty, 8.4 * sk); p.fill(...MUTEDC, 110); p.circle(pxc, ty, 6 * sk); }
+    for (const y of st.trail) { const ty = ypx(M.q > 0 ? M.d - y : y); p.fill(255, 255, 255, 150); p.circle(pxc, ty, 5.6 * sk); p.fill(...MUTEDC, 130); p.circle(pxc, ty, 4 * sk); }
     const py = ypx(xneg);
+    window.simState.Vkuva = (bot - py) / gap * M.U;          // the potential the drawn centre shows among the lines
     { const c = p.drawingContext, tint = M.q > 0 ? POSL : VELC, g = c.createRadialGradient(pxc - r * 0.35, py - r * 0.4, r * 0.1, pxc, py, r);   // the particle: the same colour, lit from the upper left
       g.addColorStop(0, `rgb(${tint.map((u) => Math.round(u + (255 - u) * 0.75)).join(',')})`); g.addColorStop(0.6, `rgb(${tint.join(',')})`); g.addColorStop(1, `rgb(${tint.map((u) => Math.round(u * 0.82)).join(',')})`);
       c.save(); c.fillStyle = 'rgba(31,41,51,0.14)'; c.beginPath(); c.arc(pxc + 1.5 * sk, py + 2.5 * sk, r + 1 * sk, 0, 2 * Math.PI); c.fill();
       c.fillStyle = g; c.beginPath(); c.arc(pxc, py, r, 0, 2 * Math.PI); c.fill(); c.restore(); }
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(pxc, py, 2 * r);
-    p.stroke(...(M.q > 0 ? INKC : [255, 255, 255])); p.strokeWeight(2 * sk); p.line(pxc - r * 0.5, py, pxc + r * 0.5, py); if (M.q > 0) p.line(pxc, py - r * 0.5, pxc, py + r * 0.5);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.circle(pxc, py, 2 * r);
+    { const sx = pxc - 11 * sk, sy = py - (M.q > 0 ? 3 : -3) * sk, a = 4 * sk;     // the sign beside the particle, away from the force's label
+      for (const [col, w] of [[[255, 255, 255], 5], [INKC, 2]]) { p.stroke(...col); p.strokeWeight(w * sk); p.line(sx - a, sy, sx + a, sy); if (M.q > 0) p.line(sx, sy - a, sx, sy + a); } }
     const dir = M.q > 0 ? 1 : -1;                            // down for a positive particle, up for the electron
     const picH = narrow ? G.sepy : G.H, clampY = (y) => Math.min(Math.max(y, 10), picH - 10);
     const fe = clampY(py + dir * (r + Math.min(44 * sk, gap * 0.42) - 6 * sk));

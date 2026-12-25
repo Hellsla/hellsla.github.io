@@ -21,6 +21,8 @@ new p5((p) => {
   const lampR = (U) => RK + (RN - RK) * Math.pow(Math.max(U, 0) / UN, 0.6);
   const wireR = (l, A) => RHO * l / (A * 1e-6);
   const Rof = (c, U, l, A) => (c === 'vastus' ? R_RES : c === 'lamppu' ? lampR(U) : wireR(l, A));
+  // a marked point belongs to one characteristic: the component, and for the wire also its length and cross-section
+  const curve = (P) => (P.comp === 'lanka' ? P.comp + '|' + P.l + '|' + P.A : P.comp);
   const params = () => ({ comp: selComp.value(), U: Number(slU.value()), l: Number(slL.value()), A: Number(slA.value()) });
 
   p.setup = () => {
@@ -28,7 +30,7 @@ new p5((p) => {
     const controls = p.createDiv('').parent('sim-root').class('controls');
     readout = p.createDiv('').parent('sim-root').class('readout');
     btnMark = p.createButton(__('merkitse')).parent(controls);
-    btnMark.elt.addEventListener('click', () => { const P = params(), R = Rof(P.comp, P.U, P.l, P.A); marks.push({ comp: P.comp, I: P.U / R, U: P.U }); });
+    btnMark.elt.addEventListener('click', () => { const P = params(), R = Rof(P.comp, P.U, P.l, P.A); marks.push({ key: curve(P), I: P.U / R, U: P.U }); });
     btnClear = p.createButton(__('tyhjenna')).parent(controls);
     btnClear.elt.addEventListener('click', () => { marks = []; });
     const lc = p.createElement('label').parent(controls); p.createSpan(__('komponentti')).parent(lc); selComp = p.createSelect().parent(lc);
@@ -55,7 +57,7 @@ new p5((p) => {
     lL.html(__('pituus', { l: tx(P.l, 2) }));
     lA.html(__('ala', { a: tx(P.A, 2) }));
     readout.html(__('lukemat', { u: tx(P.U, 2), i: tx(I, 3) }));
-    const shown = marks.filter((m) => m.comp === P.comp).length;
+    const shown = marks.filter((m) => m.key === curve(P)).length;
     window.simState = { comp: P.comp, U: P.U, I, R, L: P.l, A: P.A, P: P.U * I, marks: marks.length, shown, speed: Number(selSpeed.value()), narrow, labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600;
     narrow = cw < 500;
@@ -218,8 +220,8 @@ new p5((p) => {
     p.noFill(); p.stroke(...(P.comp === 'lamppu' ? LAMPC : INKC), 70); p.strokeWeight(3 * sk); p.beginShape();
     for (let j = 0; j <= 60; j++) { const u = 3 * j / 60; const i = u / Rof(P.comp, u, P.l, P.A); p.vertex(GX(Math.min(i, Imax)), GY(u)); }
     p.endShape();
-    // the marked points of this component and the present reading
-    for (const m of marks) if (m.comp === P.comp && m.I <= Imax) { p.noStroke(); p.fill(31, 41, 51, 40); p.circle(GX(m.I) + 1 * sk, GY(m.U) + 1.6 * sk, 14 * sk); p.fill(...INKC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(GX(m.I), GY(m.U), 12 * sk); }
+    // the marked points of this characteristic and the present reading
+    for (const m of marks) if (m.key === curve(P) && m.I <= Imax) { p.noStroke(); p.fill(31, 41, 51, 40); p.circle(GX(m.I) + 1 * sk, GY(m.U) + 1.6 * sk, 14 * sk); p.fill(...INKC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(GX(m.I), GY(m.U), 12 * sk); }
     if (I <= Imax) {                                                    // the present reading: a halo, a lit ball on a white edge
       p.noStroke(); p.fill(...CUR, 40); p.circle(GX(I), GY(P.U), 27 * sk);
       p.fill(255); p.circle(GX(I), GY(P.U), 19 * sk); ball(GX(I), GY(P.U), 15 * sk, CUR);
