@@ -41,26 +41,26 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| FY3-01 | P1 | Voima ja paino | kesken | | |
-| FY3-02 | P1 | Työ ja energia | kesken | | |
-| FY3-03 | P1 | Työ ja energia | kesken | | |
-| FY3-04 | P1 | Termodynaaminen systeemi | kesken | | |
-| FY3-05 | P1 | Paine | kesken | | |
-| FY3-06 | P1 | Hydrostaattinen paine | kesken | | |
-| FY3-07 | P1 | Sisäenergia | kesken | | |
-| FY3-08 | P1 | Aineen lämpeneminen | kesken | | |
-| FY3-09 | P1 | Olomuodon muutokset | kesken | | |
-| FY3-10 | P1 | Höyrystymislämmön määritys | kesken | | |
-| FY3-11 | P0 | Lämpölaajeneminen | kesken | | |
-| FY3-12 | P1 | Lämpölaajeneminen | kesken | | |
-| FY3-13 | P1 | Boylen laki | kesken | | |
-| FY3-14 | P1 | Ideaalikaasun tilanyhtälö | kesken | | |
-| FY3-15 | P1 | Kaasun työ ja lämpövoimakone | kesken | | |
-| FY3-16 | P1 | Lämmön siirtyminen | kesken | | |
-| FY3-17 | P1 | Absoluuttinen nollapiste | kesken | | |
-| FY3-18 | P2 | Lämpötasapaino olomuodon muuttuessa | kesken | | |
-| FY3-19 | P1 | Voimalaitosten hyötysuhde | kesken | | |
-| FY3-20 | P1 | Soveltavat lämpöilmiöt | kesken | | |
+| FY3-01 | P1 | Voima ja paino | jo kunnossa | fy3-1: rajaus "kun jousta ei venytetä liikaa"; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | luettu; katselmoinnit tekemättä |
+| FY3-02 | P1 | Työ ja energia | korjattu | fy3-2: työn merkki ja liikkeen suuntainen voima; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | lint, i18n, latex; katselmoinnit tekemättä |
+| FY3-03 | P1 | Työ ja energia | jo kunnossa | fy3-2: P=Fv:n ehto teoriassa; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | luettu; katselmoinnit tekemättä |
+| FY3-04 | P1 | Termodynaaminen systeemi | jo kunnossa | fy3-3 Mallin rajat; koe k6 täsmennetty; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | luettu; katselmoinnit tekemättä |
+| FY3-05 | P1 | Paine | korjattu | fy3-4: keskimääräinen paine; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | lint, i18n, latex; katselmoinnit tekemättä |
+| FY3-06 | P1 | Hydrostaattinen paine | korjattu | fy3-4: ρ ja g vakiot; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | lint, i18n, latex; katselmoinnit tekemättä |
+| FY3-07 | P1 | Sisäenergia | korjattu | fy3-5; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | lint, i18n; katselmoinnit tekemättä |
+| FY3-08 | P1 | Aineen lämpeneminen | jo kunnossa | fy3-6: "olomuoto ei muutu" teoriassa, kaavassa, tiivistelmässä; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | luettu; katselmoinnit tekemättä |
+| FY3-09 | P1 | Olomuodon muutokset | korjattu | fy3-7 tiivistelmä; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | lint, i18n; katselmoinnit tekemättä |
+| FY3-10 | P1 | Höyrystymislämmön määritys | korjattu | fy3-7 tiivistelmä; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | lint, i18n; katselmoinnit tekemättä |
+| FY3-11 | P0 | Lämpölaajeneminen | korjattu | fy3-8 lesson.md ja ratkaisu, koe k1-h (3 kieltä); tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | lint, i18n; katselmoinnit tekemättä |
+| FY3-12 | P1 | Lämpölaajeneminen | korjattu | fy3-8 lesson.md (3 kieltä); tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | lint, i18n; katselmoinnit tekemättä |
+| FY3-13 | P1 | Boylen laki | jo kunnossa | fy3-9 teoria; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | luettu; katselmoinnit tekemättä |
+| FY3-14 | P1 | Ideaalikaasun tilanyhtälö | korjattu | fy3-10 tiivistelmä; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | lint, i18n; katselmoinnit tekemättä |
+| FY3-15 | P1 | Kaasun työ ja lämpövoimakone | korjattu | fy3-11 (W ja W_k), koe k3-d; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | lint, i18n, practice.py; katselmoinnit tekemättä |
+| FY3-16 | P1 | Lämmön siirtyminen | korjattu | fy3-12; FY2-8:aa ei muutettu; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | lint, i18n; katselmoinnit tekemättä |
+| FY3-17 | P1 | Absoluuttinen nollapiste | korjattu | fy3-13 teoria ja 4-23; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | lint, i18n, answers.py; katselmoinnit tekemättä |
+| FY3-18 | P2 | Lämpötasapaino olomuodon muuttuessa | jo kunnossa | fy3-14 teoria: neljä tapausta; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | luettu; katselmoinnit tekemättä |
+| FY3-19 | P1 | Voimalaitosten hyötysuhde | korjattu | fy3-15 tiivistelmä; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | lint, i18n; katselmoinnit tekemättä |
+| FY3-20 | P1 | Soveltavat lämpöilmiöt | korjattu | fy3-16 tiivistelmä ja kalvo, koe k6-a; tiedostot: docs/audits/2026-12-25-korjauslista/FY3.md | lint, i18n; katselmoinnit tekemättä |
 
 ## FY4 (24 kohtaa; tekijä: FY4)
 
