@@ -120,7 +120,7 @@ Lyhyempi sauva pitenee enemmän, koska sen lämpötila nousee kolminkertaisesti,
 ## fy3-8-L3-01
 **Annettu:** teräksinen hammaspyörä, reiän halkaisija $d_0 = 75{,}000\,\text{mm}$ lämpötilassa $T_0 = 20\,{}^\circ\text{C}$, akselin halkaisija $d = 75{,}090\,\text{mm}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
 **Kysytty:** pienin lämpötila $T$, jossa reikä on vähintään akselin kokoinen
-**Periaate:** Kappale laajenee kaikkiin suuntiin samassa suhteessa kuin valokuvaa suurennettaessa. Myös reikä laajenee. Reiän halkaisija on kappaleen oma mitta, joten sen muutos noudattaa samaa kaavaa kuin pituuden: $\Delta d = \alpha d_0 \Delta T$. Reikä ei siis pienene, vaikka sen ympärillä oleva aine laajenee. Jäähtyessään reikä pyrkii takaisin kokoon $75{,}000\,\text{mm}$. Akseli on kuitenkin tiellä, ja pyörä puristuu kiinni.
+**Periaate:** Tasaisesti lämpenevä metallikappale laajenee kaikkiin suuntiin samassa suhteessa kuin valokuvaa suurennettaessa. Myös reikä laajenee. Reiän halkaisija on kappaleen oma mitta, joten sen muutos noudattaa samaa kaavaa kuin pituuden: $\Delta d = \alpha d_0 \Delta T$. Reikä ei siis pienene, vaikka sen ympärillä oleva aine laajenee. Jäähtyessään reikä pyrkii takaisin kokoon $75{,}000\,\text{mm}$. Akseli on kuitenkin tiellä, ja pyörä puristuu kiinni.
 **Kaava:** $$\begin{aligned} \Delta d &= \alpha d_0 \Delta T \\
 \Delta T &= \dfrac{\Delta d}{\alpha d_0} \\
 T &= T_0 + \Delta T

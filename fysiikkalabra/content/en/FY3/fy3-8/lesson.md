@@ -34,12 +34,12 @@ When heated, the vibration of the particles becomes stronger and their average d
 ### Thermal expansion in everyday life
 The change is small but powerful. A steel rod gets longer by only about one hundred-thousandth of its length for each kelvin, but if the ends of the rod are fixed, the expanding steel pushes on them with an enormous force. That is why long structures have expansion joints. A steel bridge deck is shorter in a winter frost than in a summer heatwave, and the comb-shaped joint at the end of the bridge lets the deck move freely. For the same reason electric power lines hang lower in a heatwave than in a frost.
 
-An object expands in all directions in the same proportion, as when a photograph is enlarged. A hole in a plate also gets bigger when the plate warms up. This is used in a shrink fit: a heated steel ring is slipped onto an axle, and as it cools it is pressed tightly in place.
+An object that warms evenly, is free to expand and is made of a material that is the same in every direction expands in all directions in the same proportion, as when a photograph is enlarged. A hole in a plate also gets bigger when the plate warms up. This is used in a shrink fit: a heated steel ring is slipped onto an axle, and as it cools it is pressed tightly in place.
 
 ```pysahdy
 A steel plate has a round hole. The plate is heated. Does the hole get smaller or larger?
 ---
-The hole gets larger, because an object expands in all directions in the same proportion, as when a photograph is enlarged.
+The hole gets larger, because an evenly heated steel plate expands in all directions in the same proportion, as when a photograph is enlarged.
 ```
 
 ### Thermal expansion of different substances
@@ -74,7 +74,7 @@ volume thermal expansion :: V = V_0(1 + \gamma \Delta T)
 ```
 where $V$ is the volume after the change in temperature (m³), $V_0$ is the original volume (m³) and $\gamma$ is the coefficient of volume expansion (1/K). Likewise, the change in volume is $\Delta V = V - V_0 = \gamma V_0 \Delta T$.
 
-For a solid $\gamma \approx 3\alpha$, because an object expands in all three directions: length, width and height each grow in proportion $\alpha \Delta T$, and when the changes are small, the relative growth in volume is almost the sum of these, $3\alpha \Delta T$. The formulas are good models when the change in temperature is moderate. For solids that means, for example, at most about a hundred kelvins. For liquids, especially water, the coefficient $\gamma$ changes clearly with temperature, so the values in the table at $20\,{}^\circ\text{C}$ are used only close to $20\,{}^\circ\text{C}$.
+For a solid that is the same in every direction $\gamma \approx 3\alpha$, because an object expands in all three directions: length, width and height each grow in proportion $\alpha \Delta T$, and when the changes are small, the relative growth in volume is almost the sum of these, $3\alpha \Delta T$. The formulas are good models when the change in temperature is moderate. For solids that means, for example, at most about a hundred kelvins. For liquids, especially water, the coefficient $\gamma$ changes clearly with temperature, so the values in the table at $20\,{}^\circ\text{C}$ are used only close to $20\,{}^\circ\text{C}$.
 
 <svg data-fig="volume-expansion" viewBox="0 0 600 350" role="img" aria-label="Thermal expansion of the volume of a liquid. The same amount of liquid in a flask with a thin tube as its neck: when cold, the volume of the liquid is V₀ and the surface is lower; when warm, the liquid has expanded and the surface rises in the thin tube. The change in volume ΔV is marked in the tube. The expansion is drawn exaggerated." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-8-volume-expansion.webp" x="0" y="-1.2" width="600" height="360" preserveAspectRatio="none"/>
@@ -165,7 +165,7 @@ Many people think that when a substance warms up, its particles themselves grow.
 - When a substance warms up, the vibration of its particles gets stronger and their average distance grows, so the substance expands.
 - After a change in temperature the length is $l = l_0(1 + \alpha \Delta T)$ and the volume $V = V_0(1 + \gamma \Delta T)$. So the change in length is $\Delta l = \alpha l_0 \Delta T$ and the change in volume is $\Delta V = \gamma V_0 \Delta T$. For a solid $\gamma \approx 3\alpha$.
 - Liquids expand more than solids, and gases much more than liquids.
-- An object expands in all directions in the same proportion, so holes also get bigger.
+- An object that warms evenly, is free to expand and is the same in every direction expands in all directions in the same proportion, so holes also get bigger.
 - Water is an exception: its density is greatest at about $4\,{}^\circ\text{C}$.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Illustration: railway rails in a heatwave. Heat shimmers above the rails, and at the joint between two rails there is a small gap to allow for thermal expansion." style="max-width:100%;font-size:24px">
