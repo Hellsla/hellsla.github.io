@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 6867cbc5f8f46aaa
+CONTENT-HASH: 95cf2d7cf05c3b80
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] exercises.json feedback — "Check in the formula which power the distance has" is unidiomatic — "Check which power of the distance appears in the formula."
-- [Minor] L1-05 feedback — "ships" where the task says "spacecraft" — use "spacecraft".
+- [Minor] exercises.json feedback (unchanged) — "Check in the formula which power the distance/radius has" is unidiomatic — "Check which power of the distance appears in the formula."
 
 ## Checked
-- Delta: new mistake feedback read in exercises.json (shown only after a wrong answer, so not in captures; no maths in it).
-- fy5-5-fig-8…11-390 (new option figures pick-equal, -large, -small, -none): legible, force arrows red, LaTeX labels translated, lengths match the options.
-- fy5-5-open-exercises-1280-3…5 (level 1 layout, choice feedback, solutions).
+- Delta, round 1. Captures current for this hash.
+- Open-exercise montages (level 1 1–8, L2-1 to -14, L3-1 to -8): many-times wording, "Reading the table", probe's second root, Moon estimate with √10, equator-scale task. No clipping or overlap.
+- fig-8 to fig-11-390 (option diagrams): English labels, arrow lengths match the options.
+- Hidden feedback and figure descriptions judged from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish (English) 4 · accessibility 5
