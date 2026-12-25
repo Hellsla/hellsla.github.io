@@ -677,6 +677,7 @@ Opettajan vastaus sanatarkasti (kysymykseen, mitä "Vahvistan" koskee): "Hyväks
 | 1056 | FY4:n pienet korjaukset: pyöristykset ja merkitsevät numerot (7-17, 7-23, 9-15 → 9,1 kg, 17-13, 17-22 b → 2,2 kN), välitulokset fy4-10-L3-01 ja fy4-12-L3-05, 6-17:n ratkaisun kuvalause | valtuutus B 910; koordinaattori tarkisti, opettajalle kerrottu 2026-12-25. |
 | 1057 | FY2: fy2-3 kokeen 1 ohjeen taivutus ("yhdellä … pienempi, yhdellä suurempi ja yhdellä yhtä suuri"), fy2-1-L1-11:n palaute vaihtoehtoon 10^7 J (myös pyöristys alaspäin), fy2-1 koe 2 ydinpolulle | valtuutus B 910; katselmoinnin löytämät kohdat, koordinaattori tarkisti, opettajalle kerrottu 2026-12-25. |
 | 1058 | fy6-12:n simulaatio: voimanuoli vakiopituinen (pituus riippui ennen levyvälistä eikä voimasta) ja käyttöohjeeseen "Punaisen nuolen pituus ei ole mittakaavassa: nuoli näyttää vain voiman suunnan." | valtuutus B 910; tiedekatselmoinnin löytämä virhe, opettajalle kerrottu 2026-12-25. |
+| 1059 | fy6-9:n avauskysymys ei enää paljasta ennusteen 1 vastausta: "Mikä latauksen aikana muuttuu niin, että lataus hidastuu loppua kohti, vaikka laturi pysyy samana?" | valtuutus B 910; pedagogisen katselmoinnin löytämä virhe, opettajalle kerrottu 2026-12-25. |
 
 
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-11-28 1–30, docs/hyvaksynnat.md`. Kohdat 1–29: PR #907; kohta 30: PR #903. Tarkistus: kirjattava suomenkielinen teksti on merkki merkiltä taulukon uusi-sarakkeen mukainen (näissä teksteissä ei sisältötiivistettä).
