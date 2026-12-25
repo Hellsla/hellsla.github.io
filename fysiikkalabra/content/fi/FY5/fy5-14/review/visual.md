@@ -1,15 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: be09786ce44c0daa
+VERDICT: FAIL
+CONTENT-HASH: bfcfb0f05b920dd1
 
 ## Blocking
+- [Critical] lesson.md, the harmonic-series paragraph after the formula f_n = n f_1 — "Kaikkien soittimien, kuten lyömäsoittimien, yläsävelet eivät ole harmonisia." reads as "no instrument, percussion for example, has harmonic overtones" — it contradicts the string and wind instruments in the same section, so the scientific meaning is ambiguous — "Joidenkin soittimien, kuten monien lyömäsoittimien, yläsävelet eivät ole harmonisia."
 
 ## Polish
-- None.
+- [Minor] lesson.md, FFT-spektri — "puhaltimen spektrissä" can be read as a fan — "Kielisoittimen ja puhallinsoittimen spektrissä".
 
 ## Checked
-- Delta. Opened: theory-1280-2, theory-1280-3, stage-selita-390-3 and -4, theory-1280-4; FFT paragraph renders cleanly at both widths, layout intact.
-- Yleinen virhekäsitys box is closed in the captures; its change (words removed) judged from the diff.
-- No figure changed.
+- batch delta review: sim-390, sim-1280 (Tauko button), all fig-*-390 (incl. spectrum task label voimakkuus), theory-1280-1 and -3; text diffs.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 3 · accessibility 5

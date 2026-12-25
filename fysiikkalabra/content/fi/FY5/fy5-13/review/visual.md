@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 753e257d57b86448
+CONTENT-HASH: 5564a6e61f2b3182
 
 ## Blocking
 
 ## Polish
-- [Minor] figure `solmut` at 1280 px — dotted leader lines touch the S labels (pre-existing) — end the lines a little higher.
+- [Minor] inquiry.json, closed-pipe prediction, 150 Hz feedback — "ovat perustaajuuden kokonaislukukertoja ... joten ... parittomia kertoja" says nearly the same twice and reads as a contradiction — "Koska putkeen on mahduttava pariton määrä aallonpituuden neljänneksiä, ominaistaajuudet ovat vain perustaajuuden parittomia monikertoja."
+- [Minor] lesson.md, Ilmapatsas putkessa — "paine vaihtelee päinvastoin" is terse — "Paineen vaihtelu on päinvastainen: suurinta siirtymän solmussa ja pienintä kuvussa."
 
 ## Checked
-- Delta: fig-6-390, fig-7-390, theory-1280-1 (with a zoomed crop); own reduced-motion capture of the superposition figure: at t = T/4 the sum is flat, as the description says.
+- batch delta review: sim-390, sim-1280 (Tauko button), all fig-*-390 (incl. changed pipe figure title), theory-1280-2 and -3; text diffs.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

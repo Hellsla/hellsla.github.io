@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 98c4bf2c8e51f46e
+CONTENT-HASH: 543c0b7e7b9ed345
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, worked example "Kaava ratkaistuna" — the law is written with $t$, the theory and figure use $t_\text{v}$ — write $t = t_\text{v} = t_0 : 2^{\,n}$ or say that $t$ is the reference time here.
+- None.
 
 ## Checked
-- Delta: fig-3-390, fig-4-390, fig-5-390, fig-8-390, theory-1280-2. New t_v labels fit; room description matches dashed and solid rays; both pictures clear.
+- batch delta review: all fig-*-390, fig-row-1280, theory-1280-1 (revised työmelu paragraph); text diffs incl. slides and solutions.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
