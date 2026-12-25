@@ -505,3 +505,8 @@ Paikka: inquiry.json, vaihe tarkista, check-c2:n jälkeen (choice, esim. id chec
 | $2{,}00\,\textsf{l}$ | "Tilavuus pysyisi samana, jos mäntä olisi lukittu; silloin paine kasvaisi. Vapaasti liikkuva mäntä pitää paineen vakiona, ja kaasu laajenee." |
 
 Laskettu: 2,1999; 1,818; 10,0.
+
+## Jaettuihin tiedostoihin (koottu)
+
+- `scripts/answers_shown.py`: vastausruutu näyttää tehtävässä fy3-14 9-22 a-kohdan luvun 331, vaikka avain 335 on oikein.
+- `scripts/mathlayout.py` (`DISPLAY_STEPS`): ratkaisun vaihe "Taulukon lukeminen" ei saa samaa ladontaa kuin "Kuvaajan lukeminen". fy3-6-L2-06:n pitkä lasku jaettiin siksi tekstissä kahdeksi kaavaksi ("… eli 18,1 K").
