@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 30e3e1804c520451
+CONTENT-HASH: fb0992e05e5c3a6c
 
 ## Blocking
-(none)
 
 ## Polish
-- content/en/FY4/fy4-11/inquiry.json:541 — "solve the asked quantity in symbols" — "solve for the unknown quantity in symbols".
+- lang/en.json:1622 — the colour legend (21 words) exceeds the 15-word limit of sim-embed.js, so it is hidden in a box titled "Assumptions of the model and explanation" beside a second "Assumptions of the model" — shorten to "Blue: velocity; orange: acceleration; green: reaction distance; brown: braking distance."
+- content/en/FY4/fy4-11/lesson.md:168 — a side-impact test photo in a text about frontal collisions explains none of it — replace or tie it to crumple zones in the caption.
+- content/en/FY4/fy4-11/lesson.md:114 — the "Same change in momentum" paragraph repeats that the change is the same — merge those sentences.
 
 ## Checked
-- Delta only: new retrieval item (impulse, ball stopped by a wall); 300 N is correct and both distractors are recognisable errors with feedback naming them.
-- The retrieval no longer gives pred-3's answer (belt lengthens the stopping time), so pred-3 stays a real prediction.
-- Read: the packet and the changed item, pred-3 and the two changed lines on disk. No captures opened; rest of the lesson as approved earlier.
-- The reworded braking-distance feedback (line 366) is clear and correct.
+- Predictions 1 and 2 refutable by experiments 1 and 2; prediction 3 opens after theory.
+- Experiment 2's prompt states 41 km/h but appears only after two runs.
+- Opening question answered; slot goals covered.
+- Terms consistent (reaction, braking, stopping distance, deceleration, collision time).
+- Example staged; no jump.
+- Figures labelled in English, legible at 390 px.
+- Checks, siirto hints and mistake feedback repair misconceptions; exit ticket fits.
+- Workload one lesson.

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6717636076b545ec
+CONTENT-HASH: c6d15e31c5471798
 
 ## Blocking
+(none)
 
 ## Polish
-
+(none)
 
 ## Checked
-- open-exercises-L2-1280-9..12: exercise 10-19 source link renders as a named link, layout intact.
-- The changed address cannot be judged from a capture; own request: .../sea-leve/ answers 200, .../sea-level/ 404.
-- Disclosure: a repository search for the address also printed one line of the Finnish pedagogy report; the status codes above are my own check.
+- Delta: own 390 and 1280 px captures of preview/en/fy3-8.html (all details open): the two reworded Principle paragraphs (kettlebell volume, gear hole) with their surroundings.
+- Text and formulas render, nothing clipped in the captured spots; page scroll width equals the viewport, no .katex-error. The rest of the set not re-captured.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 (English) · accessibility 5

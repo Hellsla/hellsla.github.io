@@ -57,7 +57,7 @@
         {
           "text": "It decreases steadily with the angle, and at $90^\\circ$ no light passes through.",
           "figure": "fy7-15/opt-kierto-linear",
-          "feedback": "In the model, something different happens: if it decreased steadily, at $30^\\circ$ two thirds would remain, that is $33.3\\,\\%$ of the light of the lamp, but the model gives $37.5\\,\\%$. The intensity first decreases slowly and only then quickly: at $60^\\circ$ $12.5\\,\\%$ remains."
+          "feedback": "In the model, something different happens: if it decreased steadily, at $30^\\circ$ the analyser would let through two thirds of the light that came through the first film, that is $33.3\\,\\%$ of the light of the lamp, but the model gives $37.5\\,\\%$. The intensity first decreases slowly and only then quickly: at $60^\\circ$ $12.5\\,\\%$ remains."
         },
         {
           "text": "It decreases slowly at first, then faster, and finally more slowly again, and at $90^\\circ$ no light passes through.",

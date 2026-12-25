@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 252d29ceb033cf63
+CONTENT-HASH: cb0afcb6ea46d53e
 
-Delta over the previous PASS (5223fd401f7c640b): only the fy2-k5 tick detail changed, one formula split into two $...$ parts before the ≈ sign for line wrapping; no number or word changed (git diff). Polish items kept; Checked lists the previous review.
+Delta over the previous PASS (252d29ceb033cf63): one sentence of the fy2-k7 a solution principle now limits the heat statement to "this chain" (git diff against main). Correct, clearer and matches the task and model answer.
 
 ## Blocking
 - none
@@ -12,5 +12,6 @@ Delta over the previous PASS (5223fd401f7c640b): only the fy2-k5 tick detail cha
 - tasks.json fy2-k2-d — the first tick needs about 4.3 kWh although the task asks for no number; 'heat in charger, cables and battery' would be enough (carried over).
 
 ## Checked
-- Delta review of the rasti criteria only (diff against main, read against tasks and solutions.md); the rest of the exam not rejudged.
-- k2-k7: each rewritten tick is one observable first-person item and its numbers and reasoning agree with the model answer; the split 2-point criteria (k2 a, k3 a and d, k4 b, k5 a and b, k6 c and d, k7 b and d) can be ticked separately and keep the point totals of the parts.
+- The changed principle line, read against the fy2-k7 a task and its model answer; no answer disclosure, rubric and points unchanged.
+- The rest of the exam not rejudged; captures not reopened (one short sentence in a solution).
+- Hash unchanged at the end.

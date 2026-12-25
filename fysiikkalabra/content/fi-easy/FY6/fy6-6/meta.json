@@ -33,7 +33,7 @@
   ],
   "prior": {
     "card:fy2-teho": "Teho kertoo, kuinka paljon energiaa muuttuu yhdessä sekunnissa.",
-    "card:fy6-jannite": "Jännite kertoo, kuinka monta joulea yksi coulombi varausta antaa.",
+    "card:fy6-jannite": "Jännite kertoo, kuinka monta joulea energiaa muuttuu coulombia kohti.",
     "card:fy6-ohmin-laki": "Vastuksen jännite on $U = RI$.",
     "card:fy6-sarjaankytkenta": "Sarjaan kytketyissä vastuksissa kulkee sama virta.",
     "card:fy6-rinnankytkenta": "Rinnan kytketyissä vastuksissa on sama jännite."

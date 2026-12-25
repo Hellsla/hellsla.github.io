@@ -57,7 +57,7 @@
         {
           "text": "Se pienenee tasaisesti kulman mukana, ja $90^\\circ$:ssa valoa ei tule lainkaan.",
           "figure": "fy7-15/opt-kierto-linear",
-          "feedback": "Mallissa käy toisin: tasaisesti pienentyessä $30^\\circ$:ssa jäljellä olisi kaksi kolmasosaa eli $33{,}3\\,\\%$ lampun valosta, mutta malli antaa $37{,}5\\,\\%$. Aluksi intensiteetti pienenee hitaasti ja vasta sitten nopeasti: $60^\\circ$:ssa jäljellä on $12{,}5\\,\\%$."
+          "feedback": "Mallissa käy toisin: tasaisesti pienentyessä $30^\\circ$:ssa analysaattorin läpi pääsisi kaksi kolmasosaa ensimmäisen kalvon läpi tulleesta valosta eli $33{,}3\\,\\%$ lampun valosta, mutta malli antaa $37{,}5\\,\\%$. Aluksi intensiteetti pienenee hitaasti ja vasta sitten nopeasti: $60^\\circ$:ssa jäljellä on $12{,}5\\,\\%$."
         },
         {
           "text": "Se pienenee aluksi hitaasti, sitten nopeammin ja lopussa taas hitaammin, ja $90^\\circ$:ssa valoa ei tule lainkaan.",

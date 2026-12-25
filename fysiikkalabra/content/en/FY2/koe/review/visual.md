@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9f3abd85fe78d62e
-
-Delta over the previous PASS (319b8003295f6f38): only the fy2-k5 tick detail in tasks.json changed (one formula split into two $...$ parts before ≈ so it wraps on a phone; no number or word changed), checked with git diff. No new captures; the caller reports check_layout.py passing at 360 and 390 px. Checked and Scores below are from the previous review.
+CONTENT-HASH: d3dbe4e61306d054
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] k4 b tick: a bare fraction 5325/15 000 stands alone — write it as a chain ending "≈ 36 %".
 
 ## Checked
-- The packet says full; by the caller's instruction only the change since the last PASS (self-assessment tick criteria) was judged; the rest was not re-viewed.
-- Own preview/en captures, all boxes expanded; viewed tick lists at 390 px and 1280 px (samples, including fy2-k2), the solar bar chart; 106 ticks, no overflow or KaTeX errors.
+- Own Playwright captures of preview/ (screenshot.py captures exams in Finnish only), solutions and details open.
+- Changes: the k7 a "Principle" sentence ("of this chain") at 390 and 1280 px: wraps cleanly, matches across languages, reads well.
+- Figure fy2-k4 (monthly bar chart) at 390 px: axes, units and ticks legible.
+- Layout: 390 px overview, middle third (tasks 3–5). Other parts not viewed by eye; no horizontal overflow or KaTeX errors at 390 or 1280 px.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish (English text) 4 · accessibility 4

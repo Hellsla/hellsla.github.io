@@ -64,7 +64,7 @@ $$
 ## fy3-8-L2-02
 **Annettu:** teräksinen kahvakuula, $V_0 = 2{,}0\,\text{dm}^3$, $T_0 = -22\,{}^\circ\text{C}$, $T = 20\,{}^\circ\text{C}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
 **Kysytty:** tilavuuden kasvu $\Delta V$ kuutiosenttimetreinä
-**Periaate:** Kuula laajenee kaikkiin kolmeen suuntaan samassa suhteessa, joten tilavuus kasvaa suhteellisesti noin kolme kertaa niin paljon kuin pituus: $\gamma \approx 3\alpha$. Tämä pätee kiinteälle aineelle, jonka olomuoto ei muutu. Tilavuuden muutos on verrannollinen alkutilavuuteen ja lämpötilan muutokseen.
+**Periaate:** Kuula laajenee kaikkiin kolmeen suuntaan samassa suhteessa, joten tilavuus kasvaa suhteellisesti noin kolme kertaa niin paljon kuin pituus: $\gamma \approx 3\alpha$. Tämä pätee joka suuntaan samanlaiselle kiinteälle aineelle, jonka olomuoto ei muutu. Tilavuuden muutos on verrannollinen alkutilavuuteen ja lämpötilan muutokseen.
 **Kaava:** $$\begin{aligned} \Delta V &= \gamma V_0 \Delta T \\
 \gamma &\approx 3\alpha \\
 \Delta V &\approx 3\alpha V_0 \Delta T
@@ -119,7 +119,7 @@ Arvio: jos kerroin on noin $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, sauva A pite
 ## fy3-8-L3-01
 **Annettu:** teräksinen hammaspyörä, reiän halkaisija $d_0 = 75{,}000\,\text{mm}$ lämpötilassa $T_0 = 20\,{}^\circ\text{C}$, akselin halkaisija $d = 75{,}090\,\text{mm}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
 **Kysytty:** pienin lämpötila $T$, jossa reikä on vähintään akselin kokoinen
-**Periaate:** Kappale laajenee kaikkiin suuntiin samassa suhteessa kuin valokuvaa suurennettaessa, myös reikä. Reiän halkaisija on kappaleen oma mitta, joten sen muutos noudattaa samaa kaavaa $\Delta d = \alpha d_0 \Delta T$ kuin pituuden. Reikä ei siis pienene, vaikka sen ympärillä oleva aine laajenee. Jäähtyessään reikä pyrkii takaisin kokoon $75{,}000\,\text{mm}$, mutta akseli on tiellä, ja pyörä puristuu kiinni.
+**Periaate:** Tasaisesti lämpenevä metallikappale laajenee kaikkiin suuntiin samassa suhteessa kuin valokuvaa suurennettaessa, myös reikä. Reiän halkaisija on kappaleen oma mitta, joten sen muutos noudattaa samaa kaavaa $\Delta d = \alpha d_0 \Delta T$ kuin pituuden. Reikä ei siis pienene, vaikka sen ympärillä oleva aine laajenee. Jäähtyessään reikä pyrkii takaisin kokoon $75{,}000\,\text{mm}$, mutta akseli on tiellä, ja pyörä puristuu kiinni.
 **Kaava:** $$\begin{aligned} \Delta d &= \alpha d_0 \Delta T \\
 \Delta T &= \dfrac{\Delta d}{\alpha d_0} \\
 T &= T_0 + \Delta T

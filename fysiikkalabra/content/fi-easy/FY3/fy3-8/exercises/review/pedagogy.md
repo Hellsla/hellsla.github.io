@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d51a88448bf98301
+CONTENT-HASH: 66a254872a807024
 
 ## Blocking
 None.
@@ -8,6 +8,6 @@ None.
 None.
 
 ## Checked
-- Delta: only the NASA source link (sea-level to sea-leve). The odd spelling is right: requested today, sea-leve answers 200 and sea-level 404.
-- Task text, data, answer and unit unchanged in the diff.
-- Read the packet (diff, brief, previous report) only; no captures or other tasks re-read.
+- L-series solutions: the isotropy condition for γ ≈ 3α matches the lesson and is stated in plain words.
+- Gear solution: 'evenly heated metal object' adds the needed condition; steps unchanged.
+- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).
