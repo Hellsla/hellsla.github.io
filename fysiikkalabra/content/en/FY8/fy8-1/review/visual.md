@@ -1,14 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: b901612446dd2bc3
+VERDICT: PASS
+CONTENT-HASH: b132cbb32e2cda41
 
 ## Blocking
-- [Major] inquiry.json `avoin-1` (prompt and model) — parts a)–d) run together as prose; at 390 px the page breaks the prompt inside part b ("… 100 %. / What changes and what does not? c) …"), and the model answer (about 140 words) is one block — students cannot find the parts or compare their answer part by part — put a blank line (`\n\n`) before "a)", "b)", "c)" and "d)" in both strings (the Finnish source has the same run-on form).
+(none)
 
 ## Polish
-- [Minor] lesson.md, "The wave model does not explain the observations" — $I = P/A$ uses a slash — write $I = \tfrac{P}{A}$.
+- [Minor] lesson.md Key idea — "(the unit is explained further at the end of this chapter)": the electronvolt subsection ends the Key idea, not the chapter — "(see *Electronvolt* below)", matching that heading's wording.
+- [Minor] lesson.md, "The wave model does not explain the observations" — $I = P/A$ uses a slash — $I = \tfrac{P}{A}$.
 
 ## Checked
-batch delta review: selita-390 1, 2, 7, 8, lab-1280-1, open-ennusta-1280-1, open-tarkista-1280-1, open-exit-1280, contacts 1–2, own 390 px capture of opened avoin-1; summary, misconception and feedback wording read from the diff.
+- Delta. Previous Major (avoin-1 parts run together) resolved: own 390 px shot of the opened prompt, model answer and criteria shows a)–d) separated, no clipping.
+- Captures: stage-selita-390-1, -2, stage-tutki-390-2, -3 (Experiments 1, 2, then 3 under More to investigate, approved order), open-exit-1280.
+- Own 390 px shots: Common misconception, Summary.
+- Changed choice feedback and criteria wording read from the diff.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4

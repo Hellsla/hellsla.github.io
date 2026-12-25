@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b901612446dd2bc3
+CONTENT-HASH: b132cbb32e2cda41
+Round: 1
 
 ## Blocking
 
 ## Polish
-- inquiry.json `ennuste-2`, correct option: "at an intensity of $20\,\%$ the figure shows $8$ electrons released per second" points to a figure, but the value is the simulation's readout. Use "the simulation shows".
-- lesson.md "The photon: a quantum of light energy": one paragraph holds about 150 words. Break before "A photon gives all of its energy to one electron at once".
-- lesson.md: the photomultiplier photo follows the second stop-and-think, so on a wide screen it sits beside "The electronvolt". Move it up beside the photon or work-function text.
+- en/FY8/fy8-1/inquiry.json:64 — "the figure shows $8$ electrons released per second", but the value is the simulation's readout — "the simulation shows".
+- en/FY8/fy8-1/lesson.md:36 — "The photon: a quantum of light energy" has a paragraph of about 135 words — break before "A photon gives all of its energy to one electron at once".
+- en/FY8/fy8-1/lesson.md:70 — the photomultiplier photo follows the second stop-and-think and sits beside "The electronvolt" on a wide screen — move it up beside the photon or work-function text.
 
 ## Checked
-- Path: the opening question is answered; slot goals only.
-- Predictions precede the experiments, which can refute every wrong option; one variable at a time.
-- Threshold wavelength, transfer and check solutions can be followed step by step.
-- Figures sit with their text and are legible at 390 px; worked example staged.
-- Simulation at 390 px usable; boxes hold the explanations.
+- Delta: experiment titles now read 1, 2 in the open cards and 3 inside the further-investigations box (fi captures, 390 and 1280 px); built pages show the same titles in all three languages.
+- Predictions still reveal after their own experiments (by id); no text refers to the old numbers.
+- Line breaks before a)–d) and the model answer's paragraphs render; no number, instruction or disclosure changed.
