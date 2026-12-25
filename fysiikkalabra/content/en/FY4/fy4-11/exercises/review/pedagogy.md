@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 80469b75b8af6dcc
+CONTENT-HASH: a76491da7a251b68
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- No-collision condition now compares distance plus the front car's braking distance with the rear car's stopping distance (reaction included), matching the inequality; clearer than before.
-- Delta only; unchanged content rests on the previous PASS. Captures not opened (text-only change).
+- The friction coefficients are now conditional on these being the greatest decelerations; values and answer unchanged.
+- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).
