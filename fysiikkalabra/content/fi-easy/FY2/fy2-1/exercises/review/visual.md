@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ce07f982a080e83c
+CONTENT-HASH: a79239de07b4dff3
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta. Own 390 px crops of the built fi-easy preview, solutions opened: every changed solution passage (energy types principle, both precision answers, both "monissa muunnoksissa" principles as one crop plus diff, order-of-magnitude limit).
-- contact-5 for the exercise layout. No page overflow, no KaTeX errors.
+- Delta: own 390 px renders of the built preview, tasks 1-3 and 1-19 (both uses of kitka-pylvaat), answers and solutions opened.
+- "Green potential-energy bar" in the 1-3 solution matches the figure; skater's blue shirt no longer shares the bar colour.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

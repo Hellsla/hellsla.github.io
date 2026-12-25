@@ -1,16 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: 44a1a3f2382ea2aa
+VERDICT: FAIL
+CONTENT-HASH: 1017a248ab69580d
 
 ## Blocking
-- none
+- [Major] content/fi-easy/FY2/fy2-1/inquiry.json:120 (`howto`, Käyttöohje box) — it says "Pylvään sininen osa on $E_\text{p}$", but the simulation's potential energy is now green (bar, legend, chart, colour note) — the usage text names a colour that is not on screen and contradicts the note beside it — change to "Pylvään vihreä osa on $E_\text{p}$".
 
 ## Polish
-- none
 
 ## Checked
-- Delta. fig-1-390 (bounce heights agree with the new hook), fig-6-390 (energy types, ball on platform agrees with the description), stage-herata-390, example-390-1, contact-5.
-- Own 390 px crop of the built preview: the changed quiz feedback, forced visible; no overflow or KaTeX errors.
-- meta/prior teacher-approved text not shown in the diff and not re-reviewed.
+- Delta: sim-390, sim-t100-390, fig-8-390, stage-tutki-390-1; own 390 px render of the built preview: avoin-1 opened with model answer and criteria (thermal hatching checked on the Finnish page; same code).
+- Green/orange/hatched red agree across sim, legend and fig-8; feedback sentences judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

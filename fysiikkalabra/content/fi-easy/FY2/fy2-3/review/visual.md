@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e0457f9a7ee9beac
+CONTENT-HASH: e79f21f8173efe1f
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] content/fi-easy/FY2/fy2-3/inquiry.json:89 (exp-koe-1-390-1) — "Ensimmäisessä … Toisessa … Kolmannessa" now lacks a matching antecedent after "kolmella käyttöajalla" — write "Ensimmäisellä ajalla lampun energia $E_\text{B}$ on pienempi kuin kuivaimen energia $E_\text{A}$. Toisella ajalla se on suurempi. Kolmannella ajalla ne ovat yhtä suuret."
 
 ## Checked
-- Delta. Own 390 px capture of the wind-turbine photo (several turbines, agrees with the new alt text; caption and licence readable).
-- Own 390 px crops: electricity-bill paragraph, model answer, Tiivistelmä bullet with its aligned kWh chain; fig-2-390 and fig-row-1280.
-- No page overflow, no KaTeX errors. meta/prior teacher-approved text not shown in the diff and not re-reviewed.
+- Delta: fy2-3-exp-koe-1-390-1, fy2-3-exp-koe-2-390-1, fy2-3-stage-tutki-390-3 (conclusion prompt), contact-3.
+- The changed model answer criterion (hidden until opened) judged from the diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5

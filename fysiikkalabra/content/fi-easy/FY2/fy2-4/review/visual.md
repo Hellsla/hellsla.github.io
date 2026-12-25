@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 586f78f80a13d3ef
+CONTENT-HASH: 900e6f47f527d364
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] lesson.md, "Hyötysuhde kertoo hyödyn osuuden" at 390 px: the range "300–400 %" breaks after the dash, leaving "400 %" on the next line. Keep the range and unit together in one formula.
+- [Minor] lang/fi-easy.json `sims.fy2-4.sisaan_valo` (solar panel, 360 px, seen in own render) — "auringonvalo" crosses the device box outline; still readable, older than this change — place this label like P_o (move it lower when wider than the room left of the box) in assets/sims/fy2/fy2-4/sim.js:122.
 
 ## Checked
-- Delta. Own 390 px crops of the built fi-easy preview: Ydinajatus paragraph, new combustion-engine and heat-pump paragraph, symbol list (ottoenergia, antoteho, ottoteho), lamp model paragraph (valoteho, valovirta).
-- No page overflow, no KaTeX errors. inquiry/meta/prior teacher-approved text not shown in the diff and not re-reviewed.
+- Delta. Captures: exp-koe-1-390-1, exp-koe-2-390-1 (new intro wording, P_o label above the arrow), sim-390.
+- Own 360 px renders of the preview simulation, all six devices (kettle and motor also at maximum): the P_o label clears the other labels and arrows; no label–label overlap or clipping.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e0457f9a7ee9beac
+CONTENT-HASH: e79f21f8173efe1f
 
 ## Blocking
 None.
@@ -8,9 +8,9 @@ None.
 None.
 
 ## Checked
-- Delta judged: the electricity bill in the theory, summary and model answer, and the photo's alt text.
-- The bill is right: energy times unit price is the part that depends on consumption; basic charges do not; a power charge depends on the highest power used.
-- Theory, summary and model answer now say the same; the worked example asks only for the cost of the energy.
-- The other mentions of the bill in lesson.md and inquiry.json do not contradict the new text.
-- The prior-knowledge texts in meta.json (joule, slope, prefix) are right.
+- Delta judged: the intros of experiments 1 and 2, the conclusion's prompt and one criterion.
+- Simulation output is now called readouts, not measurements: right, and it agrees with the model answer (values of the model from rated powers).
+- The setups are unchanged: only t_B (experiment 1) or t_A (experiment 2) varies; three usage times still cover smaller, greater and equal energy.
+- Recomputed: 1800 W · 300 s = 540 kJ; 540 kJ : 10 W = 900 min = 15 h; 10 W · 24 h = 864 kJ.
+- The changed criterion asks only for what the prompt asks.
 - Hash the same at the start and the end.

@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 539b5995bb19a149
+CONTENT-HASH: 289d87956b6d5e10
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- content/fi-easy/FY2/fy2-8/lesson.md:34 (Polttoaineet yhdistävät energian ja ilmaston) — "typen oksideja" is unexplained for an S2 reader — "… voi syntyä myös typen oksideja eli typen ja hapen yhdisteitä."
+- content/fi-easy/FY2/fy2-8/lesson.md (Polttoaineet yhdistävät) — "typen oksideja" is unexplained — "… voi syntyä myös typen oksideja eli typen ja hapen yhdisteitä."
+- content/fi-easy/FY2/fy2-8/inquiry.json (ennuste-2 pending) — the table is inside the closed box "Lisää tutkittavaa" — name the box in the pending text.
 
 ## Checked
-- Delta only: the hydrogen sentences (burning in oxygen gives only water; in air nitrogen oxides may form) are clear and short.
-- The pysähdy answer still answers its question (no carbon, so no CO₂) and agrees with the paragraph above.
-- The change discloses no prediction answer and adds no new prerequisite.
-- meta.json and prior-knowledge changes are teacher-approved text, outside this judgement.
+- Path: hook, predictions, source values and picture, theory, example, transfer, checks; the opening question is answered and slot goals (land use, transport, emissions) are covered.
+- Experiment intro now says the temperatures are given values; the picture, not the numbers, is the evidence for the mechanism.
+- Molecule-count caveat added to Model assumptions; consistent with "less than half a per mille".
+- Alkutila now restarts the temperature (+15, warming to +16); koe feedback explains the settled value.
+- Neither prediction is revealed before commitment; theory reads on its own.
+- Seven-stage example, one step per stage; transfer and check solutions are followable.
+- Captures: figures legible, sim controls and readout usable at 390 px.

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c3cdb1d45a792580
+CONTENT-HASH: 16a67769c64d0f28
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] lesson.md:38 — "Laitteiden hyötysuhteet vaihtelevat paljon:" repeats "hyötysuhde vaihtelee paljon" two paragraphs above — write "Taulukossa on tyypillisiä arvoja:".
+- [Minor] lang/fi.json `sims.fy2-4.sisaan_valo` (solar panel, 360 px, seen in own render) — "auringonvalo" crosses the device box outline; still readable, older than this change — place this label like P_o (move it lower when wider than the room left of the box) in assets/sims/fy2/fy2-4/sim.js:122.
 
 ## Checked
-- Delta: the reworded heat-pump sentence at 390 px, contact-2 of the new captures.
-- Own 390 px captures of the built preview page, details opened; page script: no KaTeX errors, page overflow or leaked markup.
+- Delta. Captures: exp-koe-1-390-1, exp-koe-2-390-1 (new intro wording, P_o label above the arrow), sim-390, sim-1280, contact-2.
+- Own 360 px renders of the preview simulation, all six devices (kettle and motor also at maximum): the P_o label clears the other labels and arrows; no label–label overlap or clipping.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

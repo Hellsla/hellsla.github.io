@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a1311570b9b32237
+CONTENT-HASH: 44e65a4f3604d803
 
 ## Blocking
 - none
 
 ## Polish
-- content/fi-easy/FY2/fy2-2/inquiry.json:314 — sulkulauseke '(lopulta kaikki lämpöenergiaa)' on vaikea S2-lukijalle. — 'Akun kemiallinen energia pienenee yhtä paljon kuin valon, äänen ja lämpöenergian määrä yhteensä kasvaa. Lopulta kaikki on lämpöenergiaa.'
-- content/fi-easy/FY2/fy2-2/lesson.md:48 — 'Omena painaa noin $0{,}1\,\text{kg}$' on arkikieltä. — 'Omenan massa on noin $0{,}1\,\text{kg}$.'
+- content/fi-easy/FY2/fy2-2/inquiry.json:314 — sulkulauseke "(lopulta kaikki lämpöenergiaa)" on S2-lukijalle vaikea — "Lopulta myös valo ja ääni muuttuvat lämpöenergiaksi."
+- content/fi-easy/FY2/fy2-2/lesson.md:48 — "Omena painaa noin $0{,}1\,\text{kg}$" on arkikieltä — "Omenan massa on noin $0{,}1\,\text{kg}$."
+- content/fi-easy/FY2/fy2-2/inquiry.json:59 — päivän ruoka on simulaatiossa arvio, ei taulukkoarvo — "Lukuarvot kumoavat tämän: …"
 
 ## Checked
-- Ennusteet edeltävät näyttöä; tikapuuarvot voivat kumota ne.
-- Simulaatio on perusteltu: opiskelija lukee ja vertaa arvoja logaritmiselta asteikolta.
-- Energiaketju- ja energiavirtakuva ovat oikeissa kohdissa ja luettavia.
-- Esimerkki on vaiheistettu; jokainen vaihe on yksi askel.
-- Alun kysymykset (mistä energia, mihin se menee) saavat vastauksen teoriassa.
-- Siirto- ja tarkistustehtävien vinkit ja virhepalautteet sopivat tyypillisiin virheisiin.
-- Työmäärä mahtuu tuntiin; lisätutkimukset ovat suljetussa laatikossa.
-- Tehtäväsarjaa ei arvioitu tässä.
+- Ennusteet edeltävät näyttöä; tikapuiden arvot voivat kumota väärät vaihtoehdot.
+- Painikkeet siirtävät tarkasti yhden kymmenpotenssin; lukema on luettava 390 px:ssä.
+- Kuvat ovat selittämiensä kappaleiden vieressä; esimerkki on vaiheistettu.
+- Selkeä suomi: lyhyet lauseet, käsitteet selitetty (systeemi, energiaketju).
+- Alun kysymykseen vastataan; tehtäväsarjaa ei arvioitu.

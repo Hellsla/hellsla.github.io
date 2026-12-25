@@ -1,17 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 110979ae22c4ae8f
+CONTENT-HASH: 739b195ad3ae6cdb
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md:111 — "the fuel must be mined or collected and transported" leaves out drilling, named for gas later — "obtained and transported" (C, repeated).
+- inquiry.json:146 — the experiment table shows the source values as −18.0 and so on, with one decimal, though the model box calls them rounded "about" values — show them as whole degrees (C).
+- lesson.md:111 — "the fuel must be mined or collected" leaves out drilling, named for gas later — "obtained" (C, repeated).
+- inquiry.json:36 — "chemical energy changes into heat"; the correct option of the same task says "thermal energy" — use that here too (C).
+- inquiry.json:120 — from +16 °C to −18 °C the reading says −18 °C but stays "cooling" until about 20 s at normal speed, and the student is told to wait for settling — mention the fast speed or widen the sim's 0.05 °C limit (C).
 
 ## Checked
-- Delta judged: two hydrogen sentences in lesson.md and the four prior sentences in meta.json.
-- Hydrogen burned in oxygen gives only water: right, and the condition is now stated.
-- Hydrogen burned in air: nitrogen oxides can form at high temperature: right; they form from the nitrogen and oxygen of the air.
-- Check answer: no carbon, so no CO2; hydrogen and oxygen react to form water. Agrees with the paragraph.
-- Prior sentences: chemical energy released as heat (FY2 wording), 1 kWh = 3.6 MJ, adjustability of plants, radiant energy from the Sun: right.
-- The rest of the lesson, the simulation and the figures rest on earlier reviews and were not judged again.
+- Full review: lesson.md, inquiry.json, lesson-answers.py, exit ticket, sim-spec and sim.js read.
+- Numbers recomputed in one script from the task data: example 2.352 t, wind 57.6 kg, ratios 40.8 and 68.3, 820 kg, 43.2 kg, 49 000 t, 1200 t, 15.9 kg, 120 g; all agree, as do the mistake values.
+- Radiative balance gives about −18 °C (albedo 0.29); the text says what the value is and that it is no exact prediction.
+- Settled temperatures: 14 + 3·log2(c/280) gives 15.8 °C at 420 ppm and 17 °C at 560 ppm, as in the sim (+16, +17).
+- Simulation run in the preview: four levels settle at −18, +14, +16 and +17 °C; half the difference goes in about 2 s; the initial-state button restarts at +15 °C.
+- The experiment varies only the gas level; that level 0 also removes water vapour and methane is said, and that the sim does not calculate temperatures.
+- Mechanism (absorption, re-emission in all directions, slower escape) is the same in theory, options, feedback, model answers and sim.
+- CO2 graph points agree with NOAA annual means (from memory, not looked up) within 0.6 ppm; emission bars are to scale.
+- Every choice has exactly one right option; biomass accounting and its limits agree throughout.
 - Hash the same at the start and at the end.

@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 16c2b4dd8ec90326
+CONTENT-HASH: fa0071cb7a928a6c
 
 ## Blocking
 
 ## Polish
+- [Minor] content/fi/FY2/fy2-3/inquiry.json:89 (exp-koe-1-390-1) — "vähintään kolmella käyttöajalla: yksi, jossa …" no longer agrees with its antecedent — write "…kolmella käyttöajalla: yhdellä, jolla lampun energia $E_\text{B}$ on pienempi kuin kuivaimen energia $E_\text{A}$, yhdellä, jolla se on suurempi, ja yhdellä, jolla ne ovat yhtä suuret."
 
 ## Checked
-- Delta: opened exit-ticket answer at 390 px (the split sentence about the kettle), contact-2 of the new captures.
-- Own 390 px captures of the built preview page, details opened; page script: no KaTeX errors, page overflow or leaked markup.
+- Delta: fy2-3-exp-koe-1-390-1, fy2-3-exp-koe-2-390-1, fy2-3-stage-tutki-390-3 (conclusion prompt), fy2-3-lab-1280.
+- The changed model answer criterion (hidden until opened) judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

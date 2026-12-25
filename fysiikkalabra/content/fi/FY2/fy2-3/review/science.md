@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 16c2b4dd8ec90326
+CONTENT-HASH: fa0071cb7a928a6c
 
 ## Blocking
 None.
@@ -8,7 +8,9 @@ None.
 None.
 
 ## Checked
-- Delta judged: one sentence of the exit ticket is split in two ("Keitin kuluttaa …"); no number changed.
-- Recomputed: 0,0050 kW · 8760 h = 43,8 kWh; 3,0 min · 365 = 18,25 h; 2,0 kW · 18,25 h = 36,5 kWh. The conclusion holds.
-- The subject of the calculation is now clear: the kettle, not the running time, uses the energy.
+- Delta judged: the intros of experiments 1 and 2, the conclusion's prompt and one criterion.
+- Simulation output is now called readouts, not measurements: right, and it agrees with the model answer (values of the model from rated powers).
+- The setups are unchanged: only t_B (experiment 1) or t_A (experiment 2) varies; three usage times still cover smaller, greater and equal energy.
+- Recomputed: 1800 W · 300 s = 540 kJ; 540 kJ : 10 W = 900 min = 15 h; 10 W · 24 h = 864 kJ.
+- The changed criterion asks only for what the prompt asks.
 - Hash the same at the start and the end.

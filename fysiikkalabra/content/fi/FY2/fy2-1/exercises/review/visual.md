@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c4d6adb7ad46f7cb
+CONTENT-HASH: 48a04552d80917e3
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Own 390 px element captures of the built preview page, every solution open, no KaTeX errors, width 390: tasks 1-4, 1-5, 1-8, 1-11, 1-13, 1-22 (all six changed solutions).
+- Delta: own 390 px renders of the built preview, tasks 1-3 and 1-19 (both uses of kitka-pylvaat), answers and solutions opened, contact-5/6.
+- "Green potential-energy bar" in the 1-3 solution matches the figure; skater's blue shirt no longer shares the bar colour.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

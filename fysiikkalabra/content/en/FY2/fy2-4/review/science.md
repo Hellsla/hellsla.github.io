@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: aafc51fd39cc10f8
+CONTENT-HASH: 8c7bd8af48c3001d
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- inquiry.json:11 (`prior`) — "when energy is transformed, part of it ends up as heat" is stated without a condition, unlike fy2-2's "in many real energy conversions" — add "often". Not blocking: the built page does not show this list (its prior-knowledge rows come from the curriculum and say "often").
 
 ## Checked
-- Delta judged: wasted energy, the heat engine and heat pump paragraph, input and output terms, luminous flux.
-- A heat engine must give off part of the energy as heat: right and qualitative, without the Carnot limit (FY3).
-- Heat pump: 300–400 % is a coefficient of performance, and moving heat from outdoors is the right reason; "at most 100 %" stays consistent in the theory and the heater check.
-- E_o, P_o = input and P_a = output agree with the formula and with E_o = E_a + E_h.
-- Luminous flux (lm) weights by the sensitivity of the eye, so equal flux need not mean equal radiant power; the simplified model is named.
-- 20 J : 50 J = 0.40, losses 30 J.
-- Figures and the inquiry text approved by the teacher were not judged again; no capture was opened. Hash the same at the start and the end.
+- Full review: lesson, inquiry, exit ticket, lesson-answers.py, sim-spec and sim.js.
+- Recomputed in one script: 5/95 J, 60 W and 10 W for 3 W of light, 36 kJ, 15/45 kW, 75 %, 2/38 W, 250 W, 80 %, 30 % (wrong way 330 %), 70 %, 50/150 W and the mistake values.
+- Simulation run in the built page: engine 60 kW and lamp 40 W at 10, 20 and 30 s give E_a : E_o = 25 % and 5 %, E_h : E_o = 75 %; only t varies.
+- Changed code moves the P_o label only; the physics is untouched and no assertion was loosened.
+- Constant efficiency, the load dependence and "model values, not measurements" are stated in the model box and the experiments.
+- Efficiency at most 100 %, heater almost 100 %, heat engine and heat pump agree with the guardrails; no Carnot limit or chain product.
+- P_a/P_o = E_a/E_o is given with its condition (constant power).
+- Figures: arrow widths agree with 5 %, 30 % and the option values seen.
+- One correct option in every choice item; the feedback is right.
+- Hash the same at the start and the end.

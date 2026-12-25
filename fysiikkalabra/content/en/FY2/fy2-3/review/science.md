@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4662b1abac178018
+CONTENT-HASH: 32e4d00afb5892e6
 
 ## Blocking
 None.
@@ -8,8 +8,9 @@ None.
 None.
 
 ## Checked
-- Delta judged: the electricity bill in the theory, the summary and the model answer, and the alt text of the photo.
-- Consumption-based part = energy · unit price; basic fees and a power charge set by the highest power are described correctly, and the three places agree.
-- The worked example asks only for the cost of the energy, so 1.92 € stands.
-- "Highest power used" uses power as the lesson defines it, not as energy.
-- Figures approved by the teacher were not judged again; the photo and the captures were not opened. Hash the same at the start and the end.
+- Delta judged: the intros of experiments 1 and 2, the conclusion's prompt and one criterion.
+- Simulation output is now called readouts, not measurements: right, and it agrees with the model answer (values of the model from rated powers).
+- The setups are unchanged: only t_B (experiment 1) or t_A (experiment 2) varies; three usage times still cover smaller, greater and equal energy.
+- Recomputed: 1800 W · 300 s = 540 kJ; 540 kJ : 10 W = 900 min = 15 h; 10 W · 24 h = 864 kJ.
+- The changed criterion asks only for what the prompt asks.
+- Hash the same at the start and the end.

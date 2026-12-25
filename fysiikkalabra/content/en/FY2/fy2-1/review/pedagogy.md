@@ -1,19 +1,17 @@
-VERDICT: PASS
-CONTENT-HASH: 3130da15025822bc
+VERDICT: FAIL
+CONTENT-HASH: b80816adbd22f49a
 
 ## Blocking
-- none
+- content/en/FY2/fy2-1/inquiry.json:120 — howto: "The blue part of the bar is $E_\text{p}$" but the bar, legend and caption show green. — "The green part of the bar is $E_\text{p}$".
 
 ## Polish
-- content/en/FY2/fy2-1/lesson.md:5 — the heat shimmers at the bounce points hint at the answer to the opening question before the student commits — drop the shimmers.
-- lang/en.json:436 — the simulation shows a box "Assumptions of the model and explanation" above a second box "Assumptions of the model" — show one (shared fix).
+- content/en/FY2/fy2-1/inquiry.json:198 — (Major) exp-2 is not `"core": true`, so at 390 px Koe 2, the only test of prediction 2, is folded into the closed box "More to investigate" with the data task and conclusion. — Add `"core": true` to exp-2.
+- content/en/FY2/fy2-1/inquiry.json (avoin-1 prompt) — "what *Model assumptions* says about friction" does not match the box name. — "what *Assumptions of the model* says".
+- lang/en.json:436 — the simulation shows a box "Assumptions of the model and explanation" above "Assumptions of the model". — Show one (shared fix).
 
 ## Checked
-- Path: hook, kilo review, two predictions, experiments, data, theory, staged example, transfer and checks; opening question returned to in reflect and check-3.
-- Prediction 1 can be refuted by experiment 1 (initial height and friction locked, time varied); prediction 2 by experiment 2.
-- Model answer's table values are labelled model values; experiment 2 sums agree (143 J + 838 J = 981 J).
-- Feedback repairs the used-up and disappearing-energy misconceptions.
-- Contact sheets 1-5 (390 and 1280 px): figures beside their text and legible; simulation and controls usable.
-- Example staged in seven steps; numbers consistent (840 J - 720 J = 120 J).
-- Check-2 answer rounding stays inside the field tolerance.
-- Exercise set not judged (reviewed apart).
+- Path: hook, predictions, experiments, data, theory, staged example, transfer, checks.
+- Both predictions can be refuted by their experiments; opening question returned to.
+- Figures legible and simulation usable at 390 px (contact sheet 1).
+- Feedback repairs the used-up and disappearing-energy misconceptions; exit ticket tests conservation.
+- Exercise set judged in its own report.

@@ -1,19 +1,22 @@
-VERDICT: PASS
-CONTENT-HASH: 44a1a3f2382ea2aa
+VERDICT: FAIL
+CONTENT-HASH: 1017a248ab69580d
 
 ## Blocking
-None.
+- inquiry.json:120 (`simulaatio`, `howto`) — **A**, internal consistency: "Pylvään sininen osa on $E_\text{p}$", but the simulation draws potential energy green (sim.js `COL.p` = 43,138,62; bar, chart, legend and the note under the sim), and the feedback of `pred-2` (line 102) and the figure `sailyminen` also say or show green. No blue segment exists, so the student cannot identify E_p from the instructions — write "vihreä osa".
 
 ## Polish
-None.
+- inquiry.json:375 (`virhe`, correct option) — "Lämpöenergia on yhtä suuri kuin auton alkuperäinen liike-energia": it is the increase that equals it — "Lämpöenergia on kasvanut yhtä paljon kuin …" (C).
+- inquiry.json:388 (`virhe`, chemical-energy option) — "Tavallisissa kitkajarruissa ei tapahdu kemiallisia reaktioita" is too absolute (hot pads do react a little) — say that the kinetic energy is not stored as chemical energy (C).
+- exit-ticket.json:3 — a toy car with 1.2 kJ of kinetic energy is unrealistic (1 kg would go about 49 m/s) — use joules, or an electric scooter.
+- lessons/FY2/fy2-1/sim-spec.md — "Sininen = potentiaalienergia" is also out of date — "Vihreä".
 
 ## Checked
-- Full review: lesson.md, inquiry.json, exit ticket, lesson-answers.py, sim-spec and sim.js read from the packet.
-- Simulation: I integrated the half-pipe motion with my own scheme. At 1, 2 and 3 s without friction (63/918, 862/119, 424/557 J) and at 8 and 16 s with small friction (469 + 512, 143 + 838 J) it matches the model answer and feedback; the sum stays 981 J.
-- Both experiments lock friction and start height and vary only time; adapter keys and simState keys match.
-- Recomputed: 840 − 720 = 120 J, 0,29 J, 335 kJ, 2380 J, 3,8 kJ, and every mistake value.
-- Each choice item has one correct option; the distractor feedback is right.
-- Conservation is stated for an isolated system, and the tasks name the system or say where the rest of the energy goes.
-- Heat is energy in transfer, net from warmer to colder; thermal energy is kept apart from temperature.
-- Figures 1–8 seen at 390 px: the 800 J bars are to scale (48, 72, 8, 112, 16 px); the option bars match their texts.
-- Scope: no formulas for the energy forms. Hash the same at the start and the end.
+- Full review: lesson text, inquiry, exit ticket, lesson-answers.py, sim-spec.md, sim.js and the simulation texts.
+- Half-pipe motion integrated with my own scheme (speed along the track, 20 µs step): free 63/918, 862/119, 424/557 J; small friction mechanical 469 and 143 J, thermal 512 and 838 J; sum 981 J.
+- Open task: 337, 512 and 613 J at 1, 2 and 3 m after 8 s; 69, 52 and 42 %; distance ratio 1.8. All agree.
+- Recomputed: 120 J, 0.29 J, 335 kJ, 2380 J, 3.8 kJ and every mistake value.
+- Experiments vary only t; friction and h0 are locked; the measured keys exist in simState.
+- Each choice item has exactly one correct option, and the distractors are wrong.
+- Figure `sailyminen` is to scale (0.16 px/J); the option bars agree with their texts (390 px captures seen).
+- Conservation is stated for an isolated system; heat and thermal energy are kept apart; no E_k or E_p expression.
+- Simulation captures at 390 px seen; not operated live.

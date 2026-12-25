@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d4fcdfe763032d35
+CONTENT-HASH: 2f796916930ff28d
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: stage-selita-390-1..3 (reworded chain paragraph and figures), the opened Tiivistelmä and the tarkista solution with the new Järkevyys wording (own 390 px captures).
-- contact-1, open-tarkista-1280-2.
-- Model answer, criteria and the 351 mistake feedback (hidden until typed or opened) judged from the diff.
+- Delta (simulation buttons step relative to the view): fy2-2-sim-390, fy2-2-lab-1280, contact-1.
+- Own 390 px captures of the built preview after ▲, ▲, ▼: labels apart and unclipped, "below the view" message correct, no page errors.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 5
