@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a18426e90baa5667
+CONTENT-HASH: 4433b6d5d45b80e0
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-- batch delta review: one added opening sentence. Sand warms faster than water: right, and supported by the reasons after it (c about one fifth, 800 against 4190 J/(kg·K); thin surface layer). Hash the same at the start and the end.
+- batch delta review: only the feedback openings ("mallissa käy …") and a request to name one model assumption changed; the model answer gives one (no heat to the surroundings). All numbers in lesson.md and inquiry.json match the Finnish version (token comparison by script).
+- Hash the same at the start and the end.

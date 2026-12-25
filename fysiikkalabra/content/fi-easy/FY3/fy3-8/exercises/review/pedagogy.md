@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 66a254872a807024
+CONTENT-HASH: 2d6ff6c84ba35a9d
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- L-series solutions: the isotropy condition for γ ≈ 3α matches the lesson and is stated in plain words.
-- Gear solution: 'evenly heated metal object' adds the needed condition; steps unchanged.
-- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).
+- Delta: vastaus 23·10^-6 1/K kahdella numerolla; toleranssi hyväksyy myös 22,9.
+- Suuruusluokan raja √10 ≈ 3,2 on perusteltu ja viittaa lukuun nimellä.
+- Kapillaarialan lisänumero ei muuta vastauksia. Kuvakaappauksia ei avattu.

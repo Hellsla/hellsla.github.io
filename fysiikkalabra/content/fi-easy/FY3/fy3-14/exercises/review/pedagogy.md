@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 9446195e2a02ac55
+CONTENT-HASH: 97a844ea6dee61a3
 
 ## Blocking
+(none)
 
 ## Polish
+- content/fi-easy/FY3/fy3-14/exercises/exercises.json:227 — samassa tehtävässä "Opiskelija" ja "Oppilas" tarkoittavat samaa henkilöä — käytä jälkimmäisessäkin "Opiskelija".
 
 ## Checked
-- Delta: every changed principle line names insulation and conservation of energy, and the following sentences still give the heat balance or the comparison a student needs.
-- Task data, levels and answers unchanged; captures not opened (wording only).
+- Delta: sulamisen osuus noin 85 % sopii energiataseeseen (20,04 kJ / 23,55 kJ).
+- Tehtävän tiedot ja vastaus ennallaan; kuvakaappauksia ei avattu.

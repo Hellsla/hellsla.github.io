@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f49d1418442af469
+CONTENT-HASH: 11668faeda99d164
+
 ## Blocking
 (none)
+
 ## Polish
 (none)
+
 ## Checked
-- Delta: the principle now names the fuel power P_1 before the Kaava rows use it, which makes the solution easier to follow.
-- Symbol matches the Kaava block (eta = P/P_1, P_1 = q_m H).
-- Finnish correct.
-- Hash unchanged; packet hash matches.
+- Delta: kaasun tekemä työ W_k vastaa oppitunnin merkintää ja erottuu kaasuun tehdystä työstä W = −W_k.
+- L3-05:n tehtävä nimeää W_k:n; "Taulukon lukeminen" vastaa aineistoa.
+- Kierroksen nettotyö on nyt sanottu erikseen. Kuvakaappauksia ei avattu.
