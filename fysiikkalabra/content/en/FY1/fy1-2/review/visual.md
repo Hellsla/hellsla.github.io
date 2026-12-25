@@ -1,14 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 708e4f5f73b4cb16
+CONTENT-HASH: 90436a7731bb2dd4
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] inquiry.json, Prediction 1 first distractor: the model is named twice; delete "according to the model,".
 
 ## Checked
-- batch delta review: fig-1…6-390, fig-row-1280, sim-390, stage-herata-390, exp-koe-1-390-1; own renders at 390 of the changed explain box (tarkistus-3, opened model answer) and the conclusion box; the conclusion model answer (locked) and changed feedback judged from the diff.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: added sentence "Also say whether the numbers are model values or measured results." seen in the conclusion card at 390 px (stage-tutki-390, last two segments): natural wording, consistent with the model answer's terms, wraps cleanly, nothing clipped; captures current (stamp matches hash); packet captures opened as montages (sim, fig 1-6, fig-row), no visible regressions.

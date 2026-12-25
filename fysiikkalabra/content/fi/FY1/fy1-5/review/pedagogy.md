@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: f587282afdb19400
-
+CONTENT-HASH: 95133873ad100433
 ## Blocking
 
 ## Polish
 
+
 ## Checked
-- batch delta review: new feedback openers ("in the model ...") fit correct and wrong options, keep each explanation of the misconception, and are clear in this language; no new disclosure.
+batch delta review: added model-or-measured sentence in the conclusion prompt is clear, matches the model answer and the existing self-check criterion, discloses nothing early and adds negligible workload.

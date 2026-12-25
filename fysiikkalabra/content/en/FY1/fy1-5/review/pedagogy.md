@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: b895bf3727416c9a
-
+CONTENT-HASH: f0c4544ef6faa936
 ## Blocking
 
 ## Polish
-- content/en/FY1/fy1-5/inquiry.json:99 — "In the model, something different happens: the speed 2.0 m/s is the distance in one second": the colon leads to a definition, not to what happens; give the position first, as in the first option.
+- `inquiry.json` conclusion model answer: "The values are values calculated by the model" is clumsy; "The values are calculated by the model" reads better.
 
 ## Checked
-- batch delta review: both new openers no longer dismiss the choice, keep each misconception-specific explanation and the values, and match the other options' "in the model" wording; no new disclosure before the experiment.
+batch delta review: added model-or-measured sentence in the conclusion prompt is clear, matches the model answer and the existing self-check criterion, discloses nothing early and adds negligible workload.

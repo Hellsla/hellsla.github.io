@@ -1,16 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 19a972922bf5f532
-
+CONTENT-HASH: fac73ad3a43b71ef
 ## Blocking
 
 ## Polish
-- content/en/FY1/fy1-6/inquiry.json:319 — at 390 px (seen in fi) the formula splits the avoin-1 heading into three narrow columns that read awkwardly; use a title without math, "How long does the free-fall formula hold in air?".
-- content/en/FY1/fy1-6/inquiry.json:320 — on a phone the simulation stays in experiment 3, far above this task, and nothing says so; add one sentence sending the student back to it.
+- `inquiry.json` conclusion model answer: "The numbers in experiments 1 and 2 are values of the simulation model" could name all three experiments, since the prompt now asks about the numbers in general.
 
 ## Checked
-- Full review: lesson, inquiry and exit ticket read; translations match the Finnish in content and correct flags.
-- New optional avoin-1: opening it releases the experiment locks; model speeds reproduced in the fi preview (A 9.5 and 13.8, B 37.5 m/s), so the 5 % limit is answerable at 0.5 s steps.
-- avoin-1 follows experiment 3, hides its model answer until an attempt, and adds only optional workload.
-- New "this is what happens in the model" feedback on the predictions is honest about model values.
-- Sim change: balls A and B stay distinguishable by width, marker shape and labels when the curves coincide.
-- Experiments lock the controls and can refute predictions 1 and 2.
+batch delta review: added model-or-measured sentence in the conclusion prompt is clear, matches the model answer and the existing self-check criterion, discloses nothing early and adds negligible workload.

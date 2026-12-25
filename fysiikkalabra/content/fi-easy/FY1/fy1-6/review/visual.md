@@ -1,14 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 36260e9fa953afa5
+CONTENT-HASH: b26a28c0f1e15df0
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] sim.js at t = 0: the enlarged ring of ball A partly covers the origin label 0; nudge the label.
 
 ## Checked
-- batch delta review: fig-1, 3–9, 13–16-390, fig-row-1280, sim-390, sim-t50/t100-390, stage-tutki-390-3; own renders of the avoin-1 box closed and open (model answer and checklist) at 360 and 390 px: the title now reads in order, no columns, nothing clipped.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: added sentence "Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia." seen in the conclusion card at 390 px (stage-tutki-390, last two segments): natural wording, consistent with the model answer's terms, wraps cleanly, nothing clipped; captures current (stamp matches hash); packet captures opened as montages (sim, fig 1, 3-9, 13-16, fig-row), no visible regressions.

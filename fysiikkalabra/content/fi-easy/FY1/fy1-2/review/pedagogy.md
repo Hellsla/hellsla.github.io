@@ -1,15 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 58e93d5bc5e08f89
-
+CONTENT-HASH: 839267c38e4e29d9
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY1/fy1-2/inquiry.json:241 — kriteerin lisätty toinen virke ei ala itsearviointina — "Selitin myös, että valon kulkuaika saadaan jakamalla matka valon nopeudella."
+
 
 ## Checked
-- Delta only: hook question, prediction 2 feedback, experiment 1, conclusion, reflect, transfer explain, hero figure description.
-- Light travel time is now a "way of expressing" the distance, not a unit; km and AU remain units. Consistent with the theory text and conversion figure description.
-- The opening question is still answered (conclusion model, reflect); nothing new is disclosed before the student commits.
-- Prediction 2 feedback still repairs "same number in all"; experiment 1 instruction names all three forms clearly.
-- Criteria remain observable and match what the prompts ask.
-- Matches the Finnish change; short sentences keep the reading level.
+batch delta review: added model-or-measured sentence in the conclusion prompt is clear, matches the model answer and the existing self-check criterion, discloses nothing early and adds negligible workload.

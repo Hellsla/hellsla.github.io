@@ -1,14 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: f0fb3f4273db4f0c
+CONTENT-HASH: 086298fece86e593
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- batch delta review: sim-390, fig-1…9-390, fig-row-1280, open-ennusta-1280; the changed feedback openings judged from the diff.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: added sentence "Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia." seen in the conclusion card at 390 px (stage-tutki-390, last two segments): natural wording, consistent with the model answer's terms, wraps cleanly, nothing clipped; captures current (stamp matches hash); packet captures opened as montages (sim, fig 1-9, fig-row), no visible regressions.
