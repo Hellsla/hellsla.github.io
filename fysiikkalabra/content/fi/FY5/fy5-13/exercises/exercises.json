@@ -162,7 +162,7 @@
     {
       "id": "fy5-13-L2-02",
       "level": 2,
-      "text": "Äänen nopeutta mitataan resonanssiputkella. Pystysuoran putken alaosassa on vettä, ja putken yläpään yllä soi äänirauta, jonka taajuus on $440\\,\\text{Hz}$.\n\nKun vedenpintaa lasketaan, ääni voimistuu ensimmäisen kerran, kun ilmapatsas veden pinnasta putken suulle on $19{,}3\\,\\text{cm}$ pitkä. Veden pinta toimii putken suljettuna päänä. Putken pääkorjausta ei huomioida.\n\nMikä on mittauksen perusteella äänen nopeus ilmassa?",
+      "text": "Äänen nopeutta mitataan resonanssiputkella. Pystysuoran putken alaosassa on vettä, ja putken yläpään yllä soi äänirauta, jonka taajuus on $440\\,\\text{Hz}$.\n\nKun vedenpintaa lasketaan, ääni voimistuu ensimmäisen kerran, kun ilmapatsas veden pinnasta putken suulle on $19{,}3\\,\\text{cm}$ pitkä. Veden pinta toimii putken suljettuna päänä. Putken päätykorjausta ei huomioida.\n\nMikä on mittauksen perusteella äänen nopeus ilmassa?",
       "answer": 339.68,
       "unit": "m/s",
       "tolerance": 0.02,
@@ -234,7 +234,7 @@
       "id": "fy5-13-L2-06",
       "level": 2,
       "core": true,
-      "text": "Äänen nopeutta mitataan resonanssiputkella. Pystysuoran putken alaosassa on vettä, ja putken suun yllä soi äänirauta, jonka taajuus on $512\\,\\text{Hz}$. Kun vedenpintaa lasketaan, ääni voimistuu kolmessa kohdassa. Veden pinta toimii putken suljettuna päänä. Taulukossa on ilmapatsaan pituus $L$ veden pinnasta putken suulle kussakin kohdassa (esimerkkiaineisto).\n\na) Määritä äänen nopeus ilmassa. Käytä ensimmäisen ja kolmannen resonanssin pituuksien erotusta, jolloin putken pääkorjausta ei tarvita.\n\nb) Laske, kuinka paljon ensimmäinen pituus poikkeaa neljänneksestä aallonpituutta, ja selitä poikkeaman syy.\n\nVastauslaatikkoon tulee a)-kohdan tulos.",
+      "text": "Äänen nopeutta mitataan resonanssiputkella. Pystysuoran putken alaosassa on vettä, ja putken suun yllä soi äänirauta, jonka taajuus on $512\\,\\text{Hz}$. Kun vedenpintaa lasketaan, ääni voimistuu kolmessa kohdassa. Veden pinta toimii putken suljettuna päänä. Taulukossa on ilmapatsaan pituus $L$ veden pinnasta putken suulle kussakin kohdassa (esimerkkiaineisto).\n\na) Määritä äänen nopeus ilmassa. Käytä ensimmäisen ja kolmannen resonanssin pituuksien erotusta, jolloin putken päätykorjausta ei tarvita.\n\nb) Laske, kuinka paljon ensimmäinen pituus poikkeaa neljänneksestä aallonpituutta, ja selitä poikkeaman syy.\n\nVastauslaatikkoon tulee a)-kohdan tulos.",
       "kind": [
         "experiment",
         "data"
@@ -301,7 +301,7 @@
         "concept",
         "reasoning"
       ],
-      "text": "Urkujen rakentaja tekee kaksi pilliä samasta putkesta. Ensimmäinen pilli on molemmista päistä avoin, ja sen pituus on $L$. Toinen pilli on puolet lyhyempi, $\\tfrac{L}{2}$, ja sen yläpää suljetaan tulpalla. Ilman lämpötila on sama, ja putken pääkorjaus jätetään huomiotta.\n\nMiten toisen pillin perustaajuus muuttuu ensimmäisen pillin perustaajuuteen verrattuna?",
+      "text": "Urkujen rakentaja tekee kaksi pilliä samasta putkesta. Ensimmäinen pilli on molemmista päistä avoin, ja sen pituus on $L$. Toinen pilli on puolet lyhyempi, $\\tfrac{L}{2}$, ja sen yläpää suljetaan tulpalla. Ilman lämpötila on sama, ja putken päätykorjaus jätetään huomiotta.\n\nMiten toisen pillin perustaajuus muuttuu ensimmäisen pillin perustaajuuteen verrattuna?",
       "answer": "Perustaajuus pysyy samana.",
       "unit": "",
       "tolerance": 0.02,
@@ -407,7 +407,7 @@
     {
       "id": "fy5-13-L3-05",
       "level": 3,
-      "text": "Kylmässä varastohallissa tutkitaan kahta samanpituista, $0{,}800\\,\\text{m}$:n pituista putkea A ja B. Toinen on avoin molemmista päistä ja toinen suljettu toisesta päästä, mutta merkinnät ovat kadonneet. Putken suun lähellä soi kaiutin, jonka taajuutta nostetaan, ja kolme alinta resonanssitaajuutta mitataan. Putken pääkorjaus jätetään huomiotta. Äänen nopeus ei ole hallissa $340\\,\\text{m/s}$, koska ilma on kylmää. Taulukossa ovat mittaustulokset (esimerkkiaineisto).\n\na) Päättele taajuuksien suhteista, kumpi putki on avoin ja kumpi suljettu.\n\nb) Laske äänen nopeus ilmassa kummankin putken tuloksista ja anna lopputuloksena niiden keskiarvo.\n\nc) Selitä, miksi putket kuulostavat erilaisilta, vaikka ne ovat yhtä pitkiä.\n\nVastauslaatikkoon tulee b)-kohdan keskiarvo.",
+      "text": "Kylmässä varastohallissa tutkitaan kahta samanpituista, $0{,}800\\,\\text{m}$:n pituista putkea A ja B. Toinen on avoin molemmista päistä ja toinen suljettu toisesta päästä, mutta merkinnät ovat kadonneet. Putken suun lähellä soi kaiutin, jonka taajuutta nostetaan, ja kolme alinta resonanssitaajuutta mitataan. Putken päätykorjaus jätetään huomiotta. Äänen nopeus ei ole hallissa $340\\,\\text{m/s}$, koska ilma on kylmää. Taulukossa ovat mittaustulokset (esimerkkiaineisto).\n\na) Päättele taajuuksien suhteista, kumpi putki on avoin ja kumpi suljettu.\n\nb) Laske äänen nopeus ilmassa kummankin putken tuloksista ja anna lopputuloksena niiden keskiarvo.\n\nc) Selitä, miksi putket kuulostavat erilaisilta, vaikka ne ovat yhtä pitkiä.\n\nVastauslaatikkoon tulee b)-kohdan keskiarvo.",
       "kind": [
         "data",
         "reasoning"

@@ -146,10 +146,10 @@ $$
 \frac{b}{\lambda} &= \frac{14.4\,\text{cm}}{1.8\,\text{cm}} = 8.0
 \end{aligned}
 $$
-**Answer:** a) $\lambda = 1.8\,\text{cm}$. b) the gap is $8.0$ times as wide as the wavelength, two significant figures like the frequency and the speed. c) The wave bends strongly when $\tfrac{b}{\lambda}$ is at most about $2$, and only a little when the ratio is clearly greater.
+**Answer:** a) $\lambda = 1.8\,\text{cm}$. b) the gap is $8.0$ times as wide as the wavelength, two significant figures like the frequency $12\,\text{Hz}$. c) The wave bends strongly when $\tfrac{b}{\lambda}$ is at most about $2$, and only a little when the ratio is clearly greater.
 **Reasonableness:** The ratios of the other gaps are $\tfrac{b}{\lambda} = 0.5$; $1.0$; $2.0$ and $4.0$.
 
-The wave spreads in every direction when $\tfrac{b}{\lambda} \leq 1$, bends clearly when the ratio is $2.0$, and bends only a little when the ratio is $4.0$ or greater. c) The ratios $0.5$; $1.0$; $2.0$; $4.0$ and $8.0$ correspond to the observations “in every direction”, “in every direction”, “spreads clearly”, “little bending” and “almost a straight beam”.
+The wave spreads in every direction when $\tfrac{b}{\lambda} = 0.5$, spreads widely but weakens to the sides when $\tfrac{b}{\lambda} = 1.0$, bends clearly when the ratio is $2.0$, and bends only a little when the ratio is $4.0$ or greater. c) The ratios $0.5$; $1.0$; $2.0$; $4.0$ and $8.0$ correspond to the observations “in every direction”, “spreads widely, weakens to the sides”, “spreads clearly”, “little bending” and “almost a straight beam”.
 
 The observations of the table thus follow the rule: the wider the gap is compared with the wavelength, the less the wave bends.
 

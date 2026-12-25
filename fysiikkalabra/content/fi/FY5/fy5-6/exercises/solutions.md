@@ -66,7 +66,7 @@
 
 **Kaava:** $$\begin{aligned} \Sigma F &= m a_\text{n} \\ \gamma\dfrac{Mm}{r^2} &= m\dfrac{v^2}{r} \\ v^2 &= \dfrac{\gamma M}{r} \\ r &= \dfrac{\gamma M}{v^2} \\ h &= r - R \end{aligned}$$
 **Muunnokset:** $v = 5{,}00\,\text{km/s} = 5000\,\text{m/s}$, $R = 6371\,\text{km} = 6{,}371 \cdot 10^{6}\,\text{m}$
-**Sijoitus:** $$\begin{aligned} \gamma M &= 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \\ &\quad \cdot 5{,}97 \cdot 10^{24}\,\text{kg} \\ &= 3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \end{aligned}$$, joten $r = \dfrac{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{(5000\,\text{m/s})^2} = 1{,}5938 \cdot 10^{7}\,\text{m}$, joten $h = 1{,}5938 \cdot 10^{7}\,\text{m} - 6{,}371 \cdot 10^{6}\,\text{m} = 9{,}567 \cdot 10^{6}\,\text{m} = 9567\,\text{km}$
+**Sijoitus:** $$\begin{aligned} \gamma M &= 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \\ &\quad \cdot 5{,}97 \cdot 10^{24}\,\text{kg} \\ &= 3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \end{aligned}$$, joten $r = \dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{(5000\,\text{m/s})^2} = 1{,}5938 \cdot 10^{7}\,\text{m}$, joten $h = 1{,}5938 \cdot 10^{7}\,\text{m} - 6{,}371 \cdot 10^{6}\,\text{m} = 9{,}567 \cdot 10^{6}\,\text{m} = 9567\,\text{km}$
 **Vastaus:** $9{,}57 \cdot 10^{3}\,\text{km}$ eli noin $9570\,\text{km}$, kolme merkitsevää numeroa kuten nopeudessa $5{,}00\,\text{km/s}$.
 **Järkevyys:** Nopeus $5{,}00\,\text{km/s}$ on ISS:n $7{,}66\,\text{km/s}$ ja GPS-satelliitin $3{,}87\,\text{km/s}$ välissä, ja niin on myös radan säde $15\,900\,\text{km}$ ($6790\,\text{km}$ ja $26\,560\,\text{km}$). Tarkistus: $\sqrt{\tfrac{\gamma M}{r}} = \sqrt{\tfrac{3{,}984 \cdot 10^{14}}{1{,}594 \cdot 10^{7}}}\,\text{m/s} \approx 5000\,\text{m/s}$.
 
@@ -105,7 +105,7 @@
 
 **Kaava:** $F = \gamma \dfrac{M m}{r^2}$, missä $r = R + h$
 **Muunnokset:** $r = 6371\,\text{km} + 410\,\text{km} = 6781\,\text{km} = 6{,}781 \cdot 10^{6}\,\text{m}$
-**Sijoitus:** $$\begin{aligned} \gamma M &= 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \\ &\quad \cdot 5{,}97 \cdot 10^{24}\,\text{kg} \\ &= 3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \end{aligned}$$, joten $F = \dfrac{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 75\,\text{kg}}{(6{,}781 \cdot 10^{6}\,\text{m})^2} = 649{,}9\,\text{N}$
+**Sijoitus:** $$\begin{aligned} \gamma M &= 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \\ &\quad \cdot 5{,}97 \cdot 10^{24}\,\text{kg} \\ &= 3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \end{aligned}$$, joten $F = \dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 75\,\text{kg}}{(6{,}781 \cdot 10^{6}\,\text{m})^2} = 649{,}9\,\text{N}$
 **Vastaus:** $650\,\text{N}$ eli $6{,}5 \cdot 10^{2}\,\text{N}$, kaksi merkitsevää numeroa kuten massassa $75\,\text{kg}$.
 **Järkevyys:** Maanpinnalla sama astronautti painaa $75\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \approx 736\,\text{N}$. Asemalla voima on noin $88\,\%$ tästä, koska etäisyys keskipisteestä on vain noin $6\,\%$ suurempi: $\left(\tfrac{6371}{6781}\right)^2 \approx 0{,}88$.
 
@@ -200,7 +200,7 @@ Keskipakovoima ei ole voima, joka vaikuttaa astronauttiin inertiaalikoordinaatis
 
 **Kaava:** $$\begin{aligned} r &= R + h \\ \Sigma F &= m a_\text{n} \\ \gamma\dfrac{Mm}{r^2} &= m\dfrac{v^2}{r} \\ v^2 &= \dfrac{\gamma M}{r} \\ v &= \sqrt{\dfrac{\gamma M}{R + h}} \end{aligned}$$
 **Muunnokset:** $r = R + h$ on rivien mukaan $6771\,\text{km}$, $7571\,\text{km}$, $25\,471\,\text{km}$ ja $42\,157\,\text{km}$, ja ne muutetaan metreiksi, esimerkiksi $7571\,\text{km} = 7{,}571 \cdot 10^{6}\,\text{m}$; lopuksi $1\,\text{km/s} = 1000\,\text{m/s}$.
-**Sijoitus:** $\gamma M = 3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. Rivien nopeudet ovat A: $7{,}67\,\text{km/s}$, C: $3{,}96\,\text{km/s}$ ja D: $3{,}07\,\text{km/s}$, ja ne täsmäävät taulukon kanssa. Riville B tulee $v = \sqrt{\dfrac{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{7{,}571 \cdot 10^{6}\,\text{m}}} = 7254\,\text{m/s} = 7{,}254\,\text{km/s}$, kun taulukossa on $7{,}52\,\text{km/s}$.
+**Sijoitus:** $\gamma M = 3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. Rivien nopeudet ovat A: $7{,}67\,\text{km/s}$, C: $3{,}96\,\text{km/s}$ ja D: $3{,}07\,\text{km/s}$, ja ne täsmäävät taulukon kanssa. Riville B tulee $v = \sqrt{\dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{7{,}571 \cdot 10^{6}\,\text{m}}} = 7254\,\text{m/s} = 7{,}254\,\text{km/s}$, kun taulukossa on $7{,}52\,\text{km/s}$.
 **Vastaus:** satelliitin B nopeus on $7{,}25\,\text{km/s}$, kolme merkitsevää numeroa kuten Maan massassa $5{,}97 \cdot 10^{24}\,\text{kg}$ ja taulukon nopeuksissa. Taulukossa kaksi numeroa on vaihtanut paikkaa ($7{,}52$ ja $7{,}25$).
 **Järkevyys:** Satelliitin B säde on A:n sädettä $7571 : 6771 \approx 1{,}118$ kertaa suurempi, joten nopeus on $\tfrac{7{,}67\,\text{km/s}}{\sqrt{1{,}118}} \approx 7{,}25\,\text{km/s}$. Nopeus pienenee korkeuden kasvaessa, ja B:n oikea arvo sopii A:n ja C:n arvojen väliin.
 
@@ -213,7 +213,7 @@ Keskipakovoima ei ole voima, joka vaikuttaa astronauttiin inertiaalikoordinaatis
 
 **Kaava:** $$\begin{aligned} r &= R + h \\ F &= \gamma\dfrac{Mm}{r^2} \\ F &= m\dfrac{v^2}{r} \\ v^2 &= \dfrac{\gamma M}{r} \\ v &= \sqrt{\dfrac{\gamma M}{r}} \end{aligned}$$
 **Muunnokset:** $r = 6371\,\text{km} + 800\,\text{km} = 7171\,\text{km} = 7{,}171 \cdot 10^{6}\,\text{m}$; lopuksi $1\,\text{km/s} = 1000\,\text{m/s}$.
-**Sijoitus:** $\gamma M = 3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. a) $F_1 = \dfrac{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 500\,\text{kg}}{(7{,}171 \cdot 10^{6}\,\text{m})^2} = 3874\,\text{N}$ ja $F_2 = \dfrac{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 2000\,\text{kg}}{(7{,}171 \cdot 10^{6}\,\text{m})^2} = 15\,496\,\text{N}$. b) $v = \sqrt{\dfrac{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{7{,}171 \cdot 10^{6}\,\text{m}}} = 7454\,\text{m/s} = 7{,}454\,\text{km/s}$
+**Sijoitus:** $\gamma M = 3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. a) $F_1 = \dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 500\,\text{kg}}{(7{,}171 \cdot 10^{6}\,\text{m})^2} = 3874\,\text{N}$ ja $F_2 = \dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 2000\,\text{kg}}{(7{,}171 \cdot 10^{6}\,\text{m})^2} = 15\,496\,\text{N}$. b) $v = \sqrt{\dfrac{3{,}98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{7{,}171 \cdot 10^{6}\,\text{m}}} = 7454\,\text{m/s} = 7{,}454\,\text{km/s}$
 **Vastaus:** raskaamman satelliitin ratanopeus on $7{,}45\,\text{km/s}$, kolme merkitsevää numeroa kuten Maan massassa. Voimat ovat $3{,}87\,\text{kN}$ ja $15{,}5\,\text{kN}$, ja voima on neljä kertaa suurempi raskaammalla. Virhe: oppilas ottaa huomioon vain voiman kasvun mutta ei sitä, että myös kiihdytettävä massa kasvaa nelinkertaiseksi. Kevyen satelliitin ratanopeus on sama $7{,}45\,\text{km/s}$.
 **Järkevyys:** Voima ja ympyräliike täsmäävät: $\tfrac{m v^2}{r} = \tfrac{2000\,\text{kg} \cdot (7454\,\text{m/s})^2}{7{,}171 \cdot 10^{6}\,\text{m}} = 15\,496\,\text{N}$, sama kuin $F_2$. ISS kiertää $400\,\text{km}$:n korkeudella nopeudella $7{,}67\,\text{km/s}$, ja $800\,\text{km}$:n korkeudella nopeuden pitääkin olla hieman pienempi.
 
@@ -383,7 +383,7 @@ Lisäksi laki tässä muodossa olettaa, että planeetan massa on mitätön Aurin
 
 $$\begin{aligned} F &= mg \\ &= 7{,}346 \cdot 10^{22}\,\text{kg} \cdot 2{,}696 \cdot 10^{-3}\,\text{m/s}^2 \\ &= 1{,}98 \cdot 10^{20}\,\text{N} \end{aligned}$$
 
-Kerroin $1{,}98$ on alle $3$, joten suuruusluokka on $10^{20}\,\text{N}$.
+Kerroin $1{,}98$ on alle noin $3$ (raja $\sqrt{10} \approx 3{,}2$; luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{20}\,\text{N}$.
 
 **Vastaus:** $10^{20}\,\text{N}$.
 

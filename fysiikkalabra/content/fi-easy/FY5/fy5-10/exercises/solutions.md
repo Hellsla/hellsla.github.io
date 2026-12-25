@@ -65,7 +65,7 @@
 **Periaate:** Narun jokainen kohta värähtelee käden taajuudella. Siksi aallon taajuus on käden heilahdusten määrä sekunnissa. Nopeuden saa sitten perusyhtälöstä, koska yhden jakson aikana aalto etenee yhden aallonpituuden.
 **Kaava:** $$\begin{aligned} f &= \dfrac{N}{t} \\ v &= f\lambda \\ v &= \dfrac{N\lambda}{t} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Yksiköt menevät näin: $\text{s}^{-1} = \text{Hz}$ ja $\text{Hz} \cdot \text{m} = \text{m/s}$.
-**Sijoitus:** $f = \dfrac{18}{12{,}0\,\text{s}} = 1{,}5\,\text{Hz}$ ja $v = 1{,}5\,\text{s}^{-1} \cdot 1{,}40\,\text{m} = 2{,}10\,\text{m/s}$
+**Sijoitus:** $f = \dfrac{18}{12{,}0\,\text{s}} = 1{,}50\,\text{Hz}$ ja $v = 1{,}50\,\text{s}^{-1} \cdot 1{,}40\,\text{m} = 2{,}10\,\text{m/s}$
 **Vastaus:** $2{,}10\,\text{m/s}$. Vastauksessa on kolme merkitsevää numeroa, koska ajassa $12{,}0\,\text{s}$ ja aallonpituudessa $1{,}40\,\text{m}$ on kolme. Heilahdusten määrä $18$ on laskettu lukumäärä. Se ei rajoita merkitseviä numeroita.
 **Järkevyys:** Jaksonaika on $T = \tfrac{12{,}0\,\text{s}}{18} = 0{,}667\,\text{s}$, ja $\tfrac{1{,}40\,\text{m}}{0{,}667\,\text{s}} = 2{,}10\,\text{m/s}$. Yksikkökin täsmää: $\text{s}^{-1} \cdot \text{m} = \text{m/s}$. Muutama metri sekunnissa on tavallinen nopeus hyppynarulle.
 
@@ -148,7 +148,7 @@ Väite nopeuden kaksinkertaistumisesta on yleinen virhekäsitys. Tiheämpi heilu
 **Annettu:** taulukon pisteet $(t;\ x)$: $(0{,}00\,\text{s};\ 0{,}10\,\text{m})$, $(0{,}20\,\text{s};\ 0{,}62\,\text{m})$, $(0{,}40\,\text{s};\ 1{,}13\,\text{m})$, $(0{,}60\,\text{s};\ 1{,}66\,\text{m})$, $(0{,}80\,\text{s};\ 2{,}17\,\text{m})$ ja $(1{,}00\,\text{s};\ 2{,}70\,\text{m})$
 **Kysytty:** pulssin nopeus $v$ suoran kulmakertoimena
 **Periaate:** Pulssi etenee väliaineessa tasaisella nopeudella. Siksi $(t, x)$-kuvaajan pisteet ovat suoralla, ja suoran kulmakerroin on pulssin nopeus. Pulssi oli alussa jo vähän nollakohdan ohi. Siksi suora ei kulje origon kautta, eikä nopeutta saa laskea osamäärällä $x/t$. Nopeus saadaan paikan muutoksesta jaettuna ajan muutoksella.
-**Kuvaajan lukeminen:** Pisteet ovat nousevalla suoralla, ja suoran molemmilla puolilla on pisteitä. Sovitettu suora kulkee likimain pisteiden $(0{,}00\,\text{s};\ 0{,}10\,\text{m})$ ja $(1{,}00\,\text{s};\ 2{,}70\,\text{m})$ kautta. Ne luetaan suoralta kaukana toisistaan.
+**Kuvaajan lukeminen:** Pisteet ovat nousevalla suoralla. Sovitettu suora kulkee likimain pisteiden $(0{,}00\,\text{s};\ 0{,}10\,\text{m})$ ja $(1{,}00\,\text{s};\ 2{,}70\,\text{m})$ kautta. Ne luetaan suoralta kaukana toisistaan.
 **Kaava:** $v = \dfrac{\Delta x}{\Delta t} = \dfrac{x_2 - x_1}{t_2 - t_1}$
 **Muunnokset:** Ei tarvita. Paikka on metreinä ja aika sekunteina.
 **Sijoitus:** $v = \dfrac{2{,}70\,\text{m} - 0{,}10\,\text{m}}{1{,}00\,\text{s} - 0{,}00\,\text{s}} = \dfrac{2{,}60\,\text{m}}{1{,}00\,\text{s}} = 2{,}6\,\text{m/s}$
@@ -173,10 +173,10 @@ v &= \frac{\lambda}{T} \\
 **Järkevyys:** Opiskelijan tuloksessa yksiköt ovat jo ristiriidassa: aika ei voi olla metreinä eikä matka sekunteina. Taajuus on $f = \tfrac{1}{0{,}50\,\text{s}} = 2{,}0\,\text{Hz}$ ja $f\lambda = 2{,}0\,\text{Hz} \cdot 1{,}5\,\text{m} = 3{,}0\,\text{m/s}$. Tämä vahvistaa tuloksen.
 
 ## fy5-10-L2-07
-**Annettu:** taulukon pisteet $(d;\ \Delta t)$: $(0{,}50\,\text{m};\ 1{,}5\,\text{ms})$, $(1{,}00\,\text{m};\ 2{,}9\,\text{ms})$, $(1{,}50\,\text{m};\ 4{,}4\,\text{ms})$ ja $(2{,}00\,\text{m};\ 5{,}9\,\text{ms})$
+**Annettu:** taulukon pisteet $(t;\ d)$: $(1{,}5\,\text{ms};\ 0{,}50\,\text{m})$, $(2{,}9\,\text{ms};\ 1{,}00\,\text{m})$, $(4{,}4\,\text{ms};\ 1{,}50\,\text{m})$ ja $(5{,}9\,\text{ms};\ 2{,}00\,\text{m})$
 **Kysytty:** äänen nopeus $v$ pisteiden $d = 0{,}50\,\text{m}$ ja $d = 2{,}00\,\text{m}$ kautta kulkevan suoran kulmakertoimena sekä perustelu, miksi kulmakerroin on parempi kuin yhden rivin osamäärä
 **Periaate:** Ääni etenee ilmassa tasaisella nopeudella. Siksi mikrofonien välinen kulkuaika kasvaa tasaisesti etäisyyden mukana. Suoran kulmakerroin $\Delta d / \Delta t$ on äänen nopeus.
-**Kuvaajan lukeminen:** Pisteet ovat likimain nousevalla suoralla. Suoralta luetaan pisteet $(0{,}50\,\text{m};\ 1{,}5\,\text{ms})$ ja $(2{,}00\,\text{m};\ 5{,}9\,\text{ms})$. Ne ovat kaukana toisistaan.
+**Kuvaajan lukeminen:** Pisteet ovat likimain nousevalla suoralla. Suoralta luetaan pisteet $(1{,}5\,\text{ms};\ 0{,}50\,\text{m})$ ja $(5{,}9\,\text{ms};\ 2{,}00\,\text{m})$. Ne ovat kaukana toisistaan.
 **Kaava:** $v = \dfrac{\Delta d}{\Delta t} = \dfrac{d_2 - d_1}{t_2 - t_1}$
 **Muunnokset:** $1\,\text{ms} = 10^{-3}\,\text{s}$, joten $\Delta t = 5{,}9\,\text{ms} - 1{,}5\,\text{ms} = 4{,}4\,\text{ms} = 4{,}4 \cdot 10^{-3}\,\text{s}$.
 **Sijoitus:** Matkan muutos on $\Delta d = 2{,}00\,\text{m} - 0{,}50\,\text{m} = 1{,}50\,\text{m}$, ja siis
@@ -187,7 +187,7 @@ v &= \frac{1{,}50\,\text{m}}{4{,}4 \cdot 10^{-3}\,\text{s}} \\
 \end{aligned}
 ```
 **Vastaus:** $3{,}4 \cdot 10^{2}\,\text{m/s}$. Vastauksessa on kaksi merkitsevää numeroa, koska aikaerossa $\Delta t = 4{,}4\,\text{ms}$ on kaksi. Kulmakerroin on parempi kuin yhden rivin osamäärä kahdesta syystä. Mittarin mahdollinen vakiovirhe kumoutuu erotuksessa $\Delta t$. Lisäksi kulmakerroin käyttää koko mittausväliä: virhe $0{,}1\,\text{ms}$ on erotuksesta $4{,}4\,\text{ms}$ vain noin $2\,\%$.
-**Järkevyys:** Rivien osamäärät $d/\Delta t$ ovat noin $333\,\text{m/s}$, $345\,\text{m/s}$, $341\,\text{m/s}$ ja $339\,\text{m/s}$. Kulmakerroin on niiden joukossa. Tulos $3{,}4 \cdot 10^{2}\,\text{m/s}$ on lähellä huoneilman äänen nopeutta $343\,\text{m/s}$.
+**Järkevyys:** Rivien osamäärät $d/t$ ovat noin $333\,\text{m/s}$, $345\,\text{m/s}$, $341\,\text{m/s}$ ja $339\,\text{m/s}$. Kulmakerroin on niiden joukossa. Tulos $3{,}4 \cdot 10^{2}\,\text{m/s}$ on lähellä huoneilman äänen nopeutta $343\,\text{m/s}$.
 
 ## fy5-10-L3-04
 **Annettu:** narun pituus $L = 12{,}0\,\text{m}$, jännityksen $F$ ja pulssin kulkuajan $t$ pisteet $(5{,}0\,\text{N};\ 1{,}15\,\text{s})$, $(10{,}0\,\text{N};\ 0{,}800\,\text{s})$, $(20{,}0\,\text{N};\ 0{,}570\,\text{s})$ ja $(40{,}0\,\text{N};\ 0{,}410\,\text{s})$, taajuus $f = 5{,}0\,\text{Hz}$ ja jännitys $F = 30\,\text{N}$ heilutettaessa

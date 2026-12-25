@@ -61,12 +61,12 @@
 ## fy5-13-L2-02
 **Annettu:** äänirauta $f = 440\,\text{Hz}$; lyhin resonoiva ilmapatsas $L = 19{,}3\,\text{cm}$, alapäästään veden pinnan sulkema
 **Kysytty:** äänen nopeus ilmassa $v$ metreinä sekunnissa
-**Periaate:** Veden pinnalla ilma ei pääse liikkumaan, joten siellä on siirtymän solmu, ja putken avoimessa suussa on kupu. Ääni voimistuu ensimmäisen kerran, kun ilmapatsaan pituus vastaa suljetun putken perustaajuutta, eli solmusta kupuun on neljännes aallonpituutta. Putken pääkorjausta ei huomioida. Nopeus saadaan aallon perusyhtälöstä.
+**Periaate:** Veden pinnalla ilma ei pääse liikkumaan, joten siellä on siirtymän solmu, ja putken avoimessa suussa on kupu. Ääni voimistuu ensimmäisen kerran, kun ilmapatsaan pituus vastaa suljetun putken perustaajuutta, eli solmusta kupuun on neljännes aallonpituutta. Putken päätykorjausta ei huomioida. Nopeus saadaan aallon perusyhtälöstä.
 **Kaava:** $$\begin{aligned} L &= \dfrac{\lambda}{4} \\ v &= f\lambda = 4Lf \end{aligned}$$
 **Muunnokset:** $L = 19{,}3\,\text{cm} = 0{,}193\,\text{m}$
 **Sijoitus:** $v = 4 \cdot 0{,}193\,\text{m} \cdot 440\,\text{Hz} = 0{,}772\,\text{m} \cdot 440\,\text{Hz} = 339{,}68\,\text{m/s}$
 **Vastaus:** $340\,\text{m/s}$, kolme merkitsevää numeroa kuten ilmapatsaan pituudessa $19{,}3\,\text{cm}$.
-**Järkevyys:** Tulos on äänen nopeus ilmassa huoneenlämmössä, noin $340\,\text{m/s}$. Seuraava resonanssi olisi kolmen neljänneksen kohdalla, $\tfrac{3\lambda}{4} = 0{,}579\,\text{m}$; todellisessa mittauksessa pääkorjaus tekee lyhimmästä ilmapatsaasta hieman todellista neljännestä lyhyemmän, mutta tässä tehtävässä sitä ei huomioida.
+**Järkevyys:** Tulos on äänen nopeus ilmassa huoneenlämmössä, noin $340\,\text{m/s}$. Seuraava resonanssi olisi kolmen neljänneksen kohdalla, $\tfrac{3\lambda}{4} = 0{,}579\,\text{m}$; todellisessa mittauksessa päätykorjaus tekee lyhimmästä ilmapatsaasta hieman todellista neljännestä lyhyemmän, mutta tässä tehtävässä sitä ei huomioida.
 
 ## fy5-13-L2-03
 **Annettu:** molemmista päistä avoin putki, kolmas ominaistaajuus $f_3 = 1530\,\text{Hz}$; äänen nopeus ilmassa $v = 340\,\text{m/s}$
@@ -167,7 +167,7 @@ Taajuudet ovat samat, eli $f_1' = f_1$. Pituuden puolittuminen kaksinkertaistaa 
 ## fy5-13-L2-06
 **Annettu:** äänirauta $f = 512\,\text{Hz}$; ilmapatsaan pituudet resonansseissa $L_1 = 16{,}3\,\text{cm}$, $L_2 = 49{,}9\,\text{cm}$ ja $L_3 = 83{,}3\,\text{cm}$; veden pinta on suljettu pää
 **Kysytty:** a) äänen nopeus ilmassa $v$ metreinä sekunnissa; b) ensimmäisen pituuden poikkeama neljänneksestä aallonpituutta ja sen syy
-**Periaate:** Veden pinnalla on siirtymän solmu ja putken suulla kupu, joten resonanssissa ilmapatsaan pituus on pariton määrä aallonpituuden neljänneksiä. Peräkkäisten resonanssien välimatka on puoli aallonpituutta, joten ensimmäisen ja kolmannen resonanssin pituuksien erotus on kokonainen aallonpituus. Erotusta käytettäessä putken pääkorjaus häviää, koska se vaikuttaa kaikkiin pituuksiin yhtä paljon.
+**Periaate:** Veden pinnalla on siirtymän solmu ja putken suulla kupu, joten resonanssissa ilmapatsaan pituus on pariton määrä aallonpituuden neljänneksiä. Peräkkäisten resonanssien välimatka on puoli aallonpituutta, joten ensimmäisen ja kolmannen resonanssin pituuksien erotus on kokonainen aallonpituus. Erotusta käytettäessä putken päätykorjaus häviää, koska se vaikuttaa kaikkiin pituuksiin yhtä paljon.
 **Kaava:** $$\begin{aligned} L_1 &= \dfrac{\lambda}{4} - e \\ L_3 &= \dfrac{5\lambda}{4} - e \\ \lambda &= L_3 - L_1 \\ v &= f\lambda \\ e &= \dfrac{\lambda}{4} - L_1 \end{aligned}$$
 **Muunnokset:** $L_3 - L_1$ lasketaan senttimetreinä ja muutetaan metreiksi: $67{,}0\,\text{cm} = 0{,}670\,\text{m}$.
 **Sijoitus:** $\lambda = 83{,}3\,\text{cm} - 16{,}3\,\text{cm} = 67{,}0\,\text{cm} = 0{,}670\,\text{m}$, joten $v = 512\,\text{Hz} \cdot 0{,}670\,\text{m} = 343{,}0\,\text{m/s}$. Kohdassa b) $\tfrac{\lambda}{4} = 0{,}670\,\text{m} : 4 = 16{,}75\,\text{cm}$ ja $e = 16{,}75\,\text{cm} - 16{,}3\,\text{cm} = 0{,}45\,\text{cm}$.
@@ -194,7 +194,7 @@ b) Koska $f_1 \propto \sqrt{F}$, nelinkertainen $F$ tuottaa $\sqrt{4} = 2$-kerta
 Ennuste on kohtuullisen luotettava, koska sama kieli ja sama malli kuvaavat koko mitatun alueen, mutta se ei päde, jos kieli lähestyy katkeamista tai venyy eri tavalla. Ennuste on suurempi kuin suurimmalla mitatulla voimalla mitattu taajuus $163{,}0\,\text{Hz}$, kuten pitääkin, koska voima on suurempi.
 
 ## fy5-13-L3-05
-**Annettu:** kaksi putkea, kummankin pituus $L = 0{,}800\,\text{m}$; kolme alinta resonanssitaajuutta (esimerkkiaineisto): putki A $207\,\text{Hz}$, $413\,\text{Hz}$, $621\,\text{Hz}$ ja putki B $103\,\text{Hz}$, $311\,\text{Hz}$, $517\,\text{Hz}$; putken pääkorjaus jätetään huomiotta
+**Annettu:** kaksi putkea, kummankin pituus $L = 0{,}800\,\text{m}$; kolme alinta resonanssitaajuutta (esimerkkiaineisto): putki A $207\,\text{Hz}$, $413\,\text{Hz}$, $621\,\text{Hz}$ ja putki B $103\,\text{Hz}$, $311\,\text{Hz}$, $517\,\text{Hz}$; putken päätykorjaus jätetään huomiotta
 **Kysytty:** a) kumpi putki on avoin ja kumpi suljettu; b) äänen nopeus ilmassa $v$ metreinä sekunnissa, kun lasketaan putkien tulosten keskiarvo; c) miksi putket kuulostavat erilaisilta
 **Periaate:** Molemmista päistä avoimen putken ominaistaajuudet ovat $f_n = n \cdot \tfrac{v}{2L}$, $n = 1, 2, 3, \ldots$, joten resonanssit ovat suhteessa $1 : 2 : 3$. Toisesta päästä suljetun putken ominaistaajuudet ovat $f_n = n \cdot \tfrac{v}{4L}$ vain parittomilla $n$, joten resonanssit ovat suhteessa $1 : 3 : 5$. Suhteet kertovat putken tyypin, ja kummastakin aineistosta saadaan oma arvio nopeudelle.
 **Kaava:** $$\begin{aligned} f_1 &= \dfrac{f_n}{n} \\ v_\text{avoin} &= f_1 \cdot 2L \\ v_\text{suljettu} &= f_1 \cdot 4L \end{aligned}$$

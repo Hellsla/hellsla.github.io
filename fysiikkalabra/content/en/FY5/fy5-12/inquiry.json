@@ -309,7 +309,7 @@
       "type": "choice",
       "title": "Find the error",
       "optional": true,
-      "prompt": "Two loudspeakers playing in phase play a sound with a wavelength of $0.80\\,\\text{m}$. A listener is $3.20\\,\\text{m}$ from one loudspeaker and $2.40\\,\\text{m}$ from the other. A student writes: \\\"The path difference is $3.20\\,\\text{m} - 2.40\\,\\text{m} = 0.80\\,\\text{m}$. The sound from farther away has travelled a whole wavelength farther, so it is late and cancels the sound from the nearer loudspeaker. The listener hears a weak sound.\\\" Where is the error?",
+      "prompt": "Two loudspeakers playing in phase play a sound with a wavelength of $0.80\\,\\text{m}$. A listener is $3.20\\,\\text{m}$ from one loudspeaker and $2.40\\,\\text{m}$ from the other. A student writes: “The path difference is $3.20\\,\\text{m} - 2.40\\,\\text{m} = 0.80\\,\\text{m}$. The sound from farther away has travelled a whole wavelength farther, so it is late and cancels the sound from the nearer loudspeaker. The listener hears a weak sound.” Where is the error?",
       "choices": [
         {
           "text": "With a path difference of one wavelength the waves are in phase, so the sound is loud.",

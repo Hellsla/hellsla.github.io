@@ -71,7 +71,7 @@ Statement 5 is true. At the moment of passing, the frequency drops. Behind a car
 **Formula:** $$\begin{aligned} f_\text{H} &= \dfrac{N}{t} \\ f_\text{H} &= |f_1 - f_2| = f_1 - f_2 \\ f_2 &= f_1 - f_\text{H} = f_1 - \dfrac{N}{t} \end{aligned}$$
 **Conversions:** None needed: the time is in seconds, so $\tfrac{N}{t}$ comes out in hertz.
 **Substitution:** $f_\text{H} = \dfrac{15}{5.0\,\text{s}} = 3.0\,\text{Hz}$ and $f_2 = 262\,\text{Hz} - 3.0\,\text{Hz} = 259\,\text{Hz}$
-**Answer:** $259\,\text{Hz}$; the difference $3.0\,\text{Hz}$ is known to a tenth of a hertz, so the result is given in whole hertz like the frequency of the tuning fork.
+**Answer:** $259\,\text{Hz}$. The difference $3.0\,\text{Hz}$ is known to a tenth of a hertz, so the result is given in whole hertz like the frequency of the tuning fork.
 **Reasonableness:** Three loud moments per second are easy to count by ear, and the frequency difference is less than $10\,\text{Hz}$, so the beats stand out clearly. When the tuner tightens the string, the frequency rises towards $262\,\text{Hz}$ and the beats slow down.
 
 ## fy5-14-L2-02
@@ -119,7 +119,7 @@ Statement 5 is true. At the moment of passing, the frequency drops. Behind a car
 **Find:** the frequency of the string $f$ before tightening
 **Principle:** The beat frequency is the absolute value of the frequency difference, so from the beats alone the frequency of the string could be either $440\,\text{Hz} - 4\,\text{Hz}$ or $440\,\text{Hz} + 4\,\text{Hz}$. Tightening increases the speed of the wave in the string and therefore raises the frequency of the string.
 
-Because the beats sped up, that is, the difference grew, the rising frequency moved away from the reference note: the string was already higher than the reference note. If the string had been $436\,\text{Hz}$, tightening would have taken it towards $440\,\text{Hz}$ and the beats would have slowed down.
+Because the beats sped up at once and did not slow down first, the difference grew all the time, that is, the rising frequency moved away from the reference note: the string was already higher than the reference note. If the string had been $436\,\text{Hz}$, tightening would have taken it towards $440\,\text{Hz}$ and the beats would first have slowed down.
 
 <svg data-fig="fy5-14/huojunta-ratkaisu"></svg>
 
@@ -176,12 +176,12 @@ As the distance decreases, only the loudness of the sound grows. At the moment o
 ## fy5-14-L2-06
 **Given:** peaks in the spectra of the flute and the violin at the frequencies $262\,\text{Hz}$, $524\,\text{Hz}$, $785\,\text{Hz}$, $1047\,\text{Hz}$ and $1309\,\text{Hz}$ and their relative heights in the table
 **Find:** the fundamental frequency $f_1$ and which instrument sounds brighter
-**Principle:** The partials of an instrument form the harmonic series $f_n = n f_1$, so the fundamental frequency is the lowest frequency of the series and the spacing of the peaks. It is not necessarily the strongest peak. Timbre depends on the strengths of the overtones: in a bright sound the overtones are strong.
+**Principle:** The partials of the flute and the violin form the harmonic series $f_n = n f_1$, so the fundamental frequency is the lowest frequency of the series and the spacing of the peaks. It is not necessarily the strongest peak. Timbre depends on the strengths of the overtones: in a bright sound the overtones are strong.
 **Processing the data:** The lowest peak is $262\,\text{Hz}$ in both spectra. The peaks are its multiples: $\dfrac{524}{2} = 262$, $\dfrac{785}{3} \approx 262$, $\dfrac{1047}{4} \approx 262$ and $\dfrac{1309}{5} \approx 262$. The strongest peak of the violin is the second harmonic, $524\,\text{Hz}$, but it is not the fundamental frequency.
 **Formula:** $f_n = n f_1$, so $f_1 = \dfrac{f_n}{n}$
 **Conversions:** None needed: all the frequencies are in hertz.
 **Substitution:** $f_1 = \dfrac{1309\,\text{Hz}}{5} = 261.8\,\text{Hz}$
-**Answer:** $262\,\text{Hz}$, three significant figures like the table. The violin sounds brighter, because its overtones are strong: already the third peak has the height $0.80$, whereas for the flute it is only $0.08$. The sound of the flute is almost a pure fundamental, and its timbre is soft.
+**Answer:** $262\,\text{Hz}$, in whole hertz like the table frequencies. The violin sounds brighter, because its overtones are strong: already the third peak has the height $0.80$, whereas for the flute it is only $0.08$. The sound of the flute is almost a pure fundamental, and its timbre is soft.
 **Reasonableness:** The multiples $2 \cdot 262\,\text{Hz} = 524\,\text{Hz}$ and $5 \cdot 262\,\text{Hz} = 1310\,\text{Hz}$ match the peaks in the table. The small differences come from the FFT reading the frequencies to about one hertz. The frequency $262\,\text{Hz}$ is middle C, which suits both instruments.
 
 ## fy5-14-L2-07
@@ -240,7 +240,7 @@ The pitch is the same, because the fundamental frequency is $196\,\text{Hz}$ in 
 ## fy5-14-L1-10
 **Given:** the spectrum in the figure has five peaks; the frequencies of the peaks are read from the figure
 **Find:** the frequency of the seventh harmonic $f_7$ in hertz
-**Principle:** The sound of an instrument consists of the fundamental frequency and its multiples, so the peaks are at the frequencies of the harmonic series $f_n = n f_1$. The fundamental $f_1$ is the lowest frequency of the series, and the seventh harmonic is not in the figure, so it is calculated as a multiple of the fundamental.
+**Principle:** The peaks in the spectrum in the figure are evenly spaced, so they are at the frequencies of the harmonic series $f_n = n f_1$. The fundamental $f_1$ is the lowest frequency of the series, and the seventh harmonic is not in the figure, so it is calculated as a multiple of the fundamental.
 **Reading the figure:** The peaks are at $200\,\text{Hz}$, $400\,\text{Hz}$, $600\,\text{Hz}$, $800\,\text{Hz}$ and $1000\,\text{Hz}$. The lowest peak is at $200\,\text{Hz}$, so $f_1 = 200\,\text{Hz}$. The strongest peak $400\,\text{Hz}$ is the second harmonic, not the fundamental.
 **Formula:** $f_n = n f_1$
 **Conversions:** None are needed: the frequencies are read in hertz.
@@ -331,7 +331,7 @@ There are enough participants for a difference to stand out statistically from r
 
 **Closer calculation.** $$\begin{aligned} \lambda &= \dfrac{v}{f} \\ &= \dfrac{343.4\,\text{m/s}}{2.0\cdot10^{3}\,\text{Hz}} \\ &= 0.1717\,\text{m} \\ &= 1.7\cdot10^{-1}\,\text{m} \end{aligned}$$
 
- The factor $1.7$ is below $3$, so the order of magnitude is $10^{-1}\,\text{m}$.
+ The factor $1.7$ is below about $3$ (the limit is $\sqrt{10} \approx 3.2$, chapter *Physics as a science and the scales of the universe*), so the order of magnitude is $10^{-1}\,\text{m}$.
 
 **Answer:** $10^{-1}\,\text{m}$.
 

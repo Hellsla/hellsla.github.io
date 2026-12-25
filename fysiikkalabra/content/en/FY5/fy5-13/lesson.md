@@ -172,7 +172,7 @@ A wave travels more slowly in the thicker string, so its speed $v$ is smaller. T
 ```
 
 ### An air column in a tube
-In a flute or an organ pipe the standing wave forms in the air inside the tube. Sound is longitudinal wave motion, so the air oscillates along the tube. At the closed end of the tube the air cannot move, so there is a displacement node. At the open end the air can move freely, and there is a displacement antinode. In reality the antinode is slightly outside the mouth of the tube, but this so-called end correction is neglected here. In this chapter the speed of sound in air is taken to be $v = 340\,\text{m/s}$.
+In a flute or an organ pipe the standing wave forms in the air inside the tube. Sound is longitudinal wave motion, so the air oscillates along the tube. At the closed end of the tube the air cannot move, so there is a displacement node. At the open end the air can move freely, and there is a displacement antinode. In reality the antinode is slightly outside the mouth of the tube, but this so-called end correction is neglected here. The figures of this chapter show the displacement of the air; the pressure varies the opposite way, most at a displacement node and least at an antinode. In this chapter the speed of sound in air is taken to be $v = 340\,\text{m/s}$.
 
 When the tube is **open at both ends**, there is an antinode at each end, and again $n$ half wavelengths fit in the tube. The natural frequencies are the same as for a string, $f_n = n \cdot \tfrac{v}{2L}$, where $v$ is the speed of sound in air.
 

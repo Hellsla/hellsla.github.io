@@ -56,7 +56,7 @@
     {
       "id": "fy5-17-L1-06",
       "level": 1,
-      "text": "Asemat, jotka ovat järistyksen vastakkaisella puolella Maapalloa, havaitsevat P-aallon mutta eivät S-aaltoa. Mitä tästä päätellään Maan sisäosista?",
+      "text": "Asemat, jotka ovat järistyksen vastakkaisella puolella maapalloa, havaitsevat P-aallon mutta eivät S-aaltoa. Mitä tästä päätellään Maan sisäosista?",
       "kind": [
         "concept"
       ],
@@ -69,7 +69,7 @@
           "feedback": "Kiinteä aine ei heijasta S-aaltoa pois vaan välittää sen. S-aalto etenee kiinteässä, koska aineen kerrokset vetävät sivulle siirtyneen kerroksen takaisin. Juuri nesteessä S-aalto ei etene."
         },
         {
-          "text": "S-aalto on P-aaltoa hitaampi. Se ei ehdi Maapallon toiselle puolelle ennen mittauksen loppua.",
+          "text": "S-aalto on P-aaltoa hitaampi. Se ei ehdi maapallon toiselle puolelle ennen mittauksen loppua.",
           "feedback": "Hitaampi aalto saapuu vain myöhemmin. Hitaus ei selitä sitä, että S-aaltoa ei havaita. S-aalto kulkee kyllä Maan kuoren ja vaipan läpi, mutta ulkoydin pysäyttää sen."
         },
         {
@@ -147,7 +147,7 @@
     {
       "id": "fy5-17-L1-09",
       "level": 1,
-      "text": "Pilkkijä mittaa kaikuluotaimella järven syvyyttä jään läpi. Veden lämpötila jään alla on $0\\,{}^\\circ\\text{C}$. Luotain lähettää äänipulssin suoraan alaspäin. Kaiku pohjasta palaa $20\\,\\text{ms}$ kuluttua. Hae äänen nopeus vedessä MAFY-taulukosta (mafytaulukot.fi). Kuinka syvä vesi on? Vastaa metreinä.",
+      "text": "Pilkkijä mittaa kaikuluotaimella järven syvyyttä jään läpi. Veden lämpötila jään alla on $0\\,{}^\\circ\\text{C}$. Luotain lähettää äänipulssin suoraan alaspäin. Kaiku pohjasta palaa $20\\,\\text{ms}$:n kuluttua. Hae äänen nopeus vedessä MAFY-taulukosta (mafytaulukot.fi). Kuinka syvä vesi on? Vastaa metreinä.",
       "lookup": "MAFY",
       "answer": 14.0,
       "unit": "m",

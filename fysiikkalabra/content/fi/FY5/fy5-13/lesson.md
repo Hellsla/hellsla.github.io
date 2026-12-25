@@ -172,7 +172,7 @@ Paksummassa kielessä aalto etenee hitaammin, joten nopeus $v$ on pienempi. Peru
 ```
 
 ### Ilmapatsas putkessa
-Huilussa ja urkupillissä seisova aalto syntyy putken sisällä olevaan ilmaan. Ääni on pitkittäistä aaltoliikettä, joten ilma värähtelee putken suunnassa. Putken suljetussa päässä ilma ei pääse liikkumaan, joten siellä on siirtymän solmu. Avoimessa päässä ilma pääsee liikkumaan vapaasti, ja siellä on siirtymän kupu. Todellisuudessa kupu on hieman putken suun ulkopuolella, mutta tämä niin sanottu pääkorjaus jätetään tässä huomiotta. Äänen nopeutena ilmassa käytetään tässä luvussa $v = 340\,\text{m/s}$.
+Huilussa ja urkupillissä seisova aalto syntyy putken sisällä olevaan ilmaan. Ääni on pitkittäistä aaltoliikettä, joten ilma värähtelee putken suunnassa. Putken suljetussa päässä ilma ei pääse liikkumaan, joten siellä on siirtymän solmu. Avoimessa päässä ilma pääsee liikkumaan vapaasti, ja siellä on siirtymän kupu. Todellisuudessa kupu on hieman putken suun ulkopuolella, mutta tämä niin sanottu päätykorjaus jätetään tässä huomiotta. Luvun kuvissa näkyy ilman siirtymä; paine vaihtelee päinvastoin, eniten siirtymän solmussa ja vähiten kuvussa. Äänen nopeutena ilmassa käytetään tässä luvussa $v = 340\,\text{m/s}$.
 
 Kun putki on **molemmista päistä avoin**, kummassakin päässä on kupu, ja putkeen mahtuu taas $n$ puolikasta aallonpituutta. Ominaistaajuudet ovat samat kuin kielellä, $f_n = n \cdot \tfrac{v}{2L}$, kun $v$ on äänen nopeus ilmassa.
 

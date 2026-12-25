@@ -50,7 +50,7 @@
 
 ## fy5-11-L1-07
 **Kysytty:** miten taajuuden kaksinkertaistaminen muuttaa aallon taipumista raon takana
-**Periaate:** Aallon nopeus pysyy samana, joten yhtälön $v = f\lambda$ mukaan aallonpituus pienenee, kun taajuus kasvaa. Diffraktio on sitä voimakkaampaa, mitä lyhyempi rako on aallonpituuteen verrattuna.
+**Periaate:** Aallon nopeus pysyy samana, joten yhtälön $v = f\lambda$ mukaan aallonpituus pienenee, kun taajuus kasvaa. Diffraktio on sitä voimakkaampaa, mitä kapeampi rako on aallonpituuteen verrattuna.
 **Mallivastaus:** Uusi aallonpituus on puolet entisestä eli $2{,}0\,\text{cm}$. Raon leveys aallonpituuteen verrattuna kasvaa suhteesta $\tfrac{3{,}0\,\text{cm}}{4{,}0\,\text{cm}} = 0{,}75$ suhteeseen $\tfrac{3{,}0\,\text{cm}}{2{,}0\,\text{cm}} = 1{,}5$. Rako on siis suhteessa leveämpi, ja taipuminen heikkenee, vaikka se on yhä selvää, koska rako on vielä aallonpituuden suuruusluokkaa.
 
 Taipumisen voimakkuuteen ei vaikuta aallon energia, ja raon leveys yksinään ei ratkaise sitä, vaan se, kuinka leveä rako on aallonpituuteen verrattuna. Aalto kulkee raosta kummallakin taajuudella.
@@ -136,10 +136,10 @@ $$
 \frac{b}{\lambda} &= \frac{14{,}4\,\text{cm}}{1{,}8\,\text{cm}} = 8{,}0
 \end{aligned}
 $$
-**Vastaus:** a) $\lambda = 1{,}8\,\text{cm}$. b) rako on $8{,}0$ kertaa aallonpituuden levyinen, kaksi merkitsevää numeroa kuten taajuudessa ja nopeudessa. c) Aalto taipuu voimakkaasti, kun $\tfrac{b}{\lambda}$ on enintään noin $2$, ja vähän, kun suhde on selvästi suurempi.
-**Järkevyys:** Muiden rakojen suhteet ovat $\tfrac{b}{\lambda} = 0{,}5$; $1{,}0$; $2{,}0$ ja $4{,}0$. Aalto leviää joka suuntaan, kun $\tfrac{b}{\lambda} \leq 1$, taipuu selvästi, kun suhde on $2{,}0$, ja taipuu vain vähän, kun suhde on $4{,}0$ tai suurempi.
+**Vastaus:** a) $\lambda = 1{,}8\,\text{cm}$. b) rako on $8{,}0$ kertaa aallonpituuden levyinen, kaksi merkitsevää numeroa kuten taajuudessa $12\,\text{Hz}$. c) Aalto taipuu voimakkaasti, kun $\tfrac{b}{\lambda}$ on enintään noin $2$, ja vähän, kun suhde on selvästi suurempi.
+**Järkevyys:** Muiden rakojen suhteet ovat $\tfrac{b}{\lambda} = 0{,}5$; $1{,}0$; $2{,}0$ ja $4{,}0$. Aalto leviää joka suuntaan, kun $\tfrac{b}{\lambda} = 0{,}5$, leviää laajalle mutta heikkenee sivuille, kun $\tfrac{b}{\lambda} = 1{,}0$, taipuu selvästi, kun suhde on $2{,}0$, ja taipuu vain vähän, kun suhde on $4{,}0$ tai suurempi.
 
-c) Suhteet $0{,}5$; $1{,}0$; $2{,}0$; $4{,}0$ ja $8{,}0$ vastaavat havaintoja ”joka suuntaan”, ”joka suuntaan”, ”leviää selvästi”, ”vähän taipumista” ja ”lähes suora keila”.
+c) Suhteet $0{,}5$; $1{,}0$; $2{,}0$; $4{,}0$ ja $8{,}0$ vastaavat havaintoja ”joka suuntaan”, ”leviää laajalle, heikkenee sivuille”, ”leviää selvästi”, ”vähän taipumista” ja ”lähes suora keila”.
 
 Taulukon havainnot noudattavat siis sääntöä: mitä leveämpi rako on aallonpituuteen verrattuna, sitä vähemmän aalto taipuu.
 

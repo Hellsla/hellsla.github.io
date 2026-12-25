@@ -290,7 +290,7 @@
     {
       "id": "fy5-10-L2-07",
       "level": 2,
-      "text": "Äänen nopeutta mitataan kahdella mikrofonilla. Ne ovat samalla suoralla kaiuttimen kanssa. Kaiutin antaa lyhyen napsahduksen. Mittari näyttää ajan, jonka napsahdus tarvitsee kulkeakseen mikrofonien välin.\n\nEsimerkkiaineisto on taulukossa. Etäisyys $d$ on mikrofonien väli. Aika $\\Delta t$ on äänen kulkuaika mikrofonien välillä.\n\nMääritä äänen nopeus laskemalla pisteiden $d = 0{,}50\\,\\text{m}$ ja $d = 2{,}00\\,\\text{m}$ kautta kulkevan suoran kulmakerroin. Perustele, miksi kulmakerroin on parempi kuin yhden rivin osamäärä.",
+      "text": "Äänen nopeutta mitataan kahdella mikrofonilla. Ne ovat samalla suoralla kaiuttimen kanssa. Kaiutin antaa lyhyen napsahduksen. Mittari näyttää ajan, jonka napsahdus tarvitsee kulkeakseen mikrofonien välin.\n\nEsimerkkiaineisto on taulukossa. Etäisyys $d$ on mikrofonien väli. Aika $t$ on äänen kulkuaika mikrofonien välillä.\n\nMääritä äänen nopeus laskemalla pisteiden $d = 0{,}50\\,\\text{m}$ ja $d = 2{,}00\\,\\text{m}$ kautta kulkevan suoran kulmakerroin $(t, d)$-koordinaatistossa. Perustele, miksi kulmakerroin on parempi kuin yhden rivin osamäärä.",
       "kind": [
         "data",
         "experiment"
@@ -302,7 +302,7 @@
         "caption": "Mikrofonien väli ja kulkuaika",
         "columns": [
           "$d\\,(\\text{m})$",
-          "$\\Delta t\\,(\\text{ms})$"
+          "$t\\,(\\text{ms})$"
         ],
         "rows": [
           [

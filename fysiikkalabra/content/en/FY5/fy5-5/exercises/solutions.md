@@ -217,7 +217,7 @@ The law of gravitation holds in space, the force is not divided by two, and the 
 **Given:** three planets in the table (NASA Planetary Fact Sheet): Saturn $M = 568 \cdot 10^{24}\,\text{kg}$, $R = 58\,232\,\text{km}$; Uranus $M = 86.8 \cdot 10^{24}\,\text{kg}$, $R = 25\,362\,\text{km}$; Neptune $M = 102 \cdot 10^{24}\,\text{kg}$, $R = 24\,622\,\text{km}$; $\gamma = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$
 **Find:** a) the field strength $g$ on the surface of each planet; b) the ratio $\tfrac{g_\text{N}}{g_\text{U}}$; c) why the field of Saturn is almost the same as that of Neptune
 **Principle:** The field on the surface of a spherically symmetric planet is $g = \gamma \tfrac{M}{R^2}$, when $R$ is the radius of the planet. In the ratio $\gamma$ cancels.
-**Reading the graph:** The mass and the radius of each planet are read from the table. The mass is in the unit $10^{24}\,\text{kg}$ and the radius in kilometres.
+**Reading the table:** The mass and the radius of each planet are read from the table. The mass is in the unit $10^{24}\,\text{kg}$ and the radius in kilometres.
 **Formula:** $$\begin{aligned} m g &= \gamma\dfrac{Mm}{R^2} \\ g &= \gamma\dfrac{M}{R^2} \\ \dfrac{g_\text{N}}{g_\text{U}} &= \dfrac{M_\text{N}}{M_\text{U}} \cdot \left(\dfrac{R_\text{U}}{R_\text{N}}\right)^2 \end{aligned}$$
 **Conversions:** The masses are $M_\text{S} = 5.68 \cdot 10^{26}\,\text{kg}$, $M_\text{U} = 8.68 \cdot 10^{25}\,\text{kg}$ and $M_\text{N} = 1.02 \cdot 10^{26}\,\text{kg}$. The radii are $R_\text{S} = 5.8232 \cdot 10^{7}\,\text{m}$, $R_\text{U} = 2.5362 \cdot 10^{7}\,\text{m}$ and $R_\text{N} = 2.4622 \cdot 10^{7}\,\text{m}$.
 **Substitution:** Part a, when $g = \gamma \tfrac{M}{R^2}$:
@@ -272,7 +272,7 @@ The mean is close to the known value, so the measurement supports the law of gra
 **Given:** radius of the Earth $R = 6378\,\text{km}$; measurements $(h, g)$: $(0;\ 9.81\,\text{m/s}^2)$, $(400\,\text{km};\ 8.69\,\text{m/s}^2)$, $(1000\,\text{km};\ 7.33\,\text{m/s}^2)$, $(2000\,\text{km};\ 5.68\,\text{m/s}^2)$, $(3000\,\text{km};\ 4.53\,\text{m/s}^2)$
 **Find:** a) the value of the product $g\,(R + h)^2$ in each row and the mean; b) which quantity the product corresponds to and what its constancy shows
 **Principle:** By the law of gravitation $g = \gamma \tfrac{M}{r^2}$, when $r = R + h$ is the distance from the centre of the Earth. If this holds, the product $g\,r^2$ is equal to $\gamma M$ at all heights.
-**Reading the graph:** From the table the height and the field strength are read. The distance from the centre is $r = R + h$.
+**Reading the table:** From the table the height and the field strength are read. The distance from the centre is $r = R + h$.
 **Formula:** $$\begin{aligned} m g &= \gamma\dfrac{Mm}{r^2} \\ g &= \gamma\dfrac{M}{r^2} \\ g\,r^2 &= \gamma M \\ p &= g\,(R + h)^2 \\ p_\text{av} &= \dfrac{p_1 + p_2 + p_3 + p_4 + p_5}{5} \end{aligned}$$
 **Conversions:** $R = 6378\,\text{km} = 6.378 \cdot 10^{6}\,\text{m}$; $h = 400\,\text{km} = 4.00 \cdot 10^{5}\,\text{m}$ and similarly for the other heights. The distances $r$ are $6.378 \cdot 10^{6}\,\text{m}$, $6.778 \cdot 10^{6}\,\text{m}$, $7.378 \cdot 10^{6}\,\text{m}$, $8.378 \cdot 10^{6}\,\text{m}$ and $9.378 \cdot 10^{6}\,\text{m}$.
 **Substitution:**
@@ -424,9 +424,9 @@ and $21.1\,\text{kN} : 4 = 5.27\,\text{kN}$.
 
 **Formula in symbols.** $F = \gamma\tfrac{Mm}{R^2}$ and $F = mg$, so $g = \gamma\tfrac{M}{R^2}$.
 
-**Estimate in the head.** $\gamma \approx 7\cdot10^{-11}$, $M \approx 7\cdot10^{22}\,\text{kg}$ and $R^2 \approx 3\cdot10^{12}\,\text{m}^2$ give $g \approx \tfrac{5\cdot10^{12}}{3\cdot10^{12}}\,\text{m/s}^2 \approx 1.6\,\text{m/s}^2$, so about $10^{0}\,\text{m/s}^2$.
+**Estimate in the head.** $\gamma \approx 7\cdot10^{-11}$, $M \approx 7\cdot10^{22}\,\text{kg}$ and $R^2 \approx 3\cdot10^{12}\,\text{m}^2$ give $g \approx \tfrac{5\cdot10^{12}}{3\cdot10^{12}}\,\text{m/s}^2 \approx 1.7\,\text{m/s}^2$, so about $10^{0}\,\text{m/s}^2$.
 
-**More exact calculation.** $$\begin{aligned} \gamma M &= 6.674 \cdot 10^{-11} \cdot 7.346 \cdot 10^{22} \\ &= 4.903 \cdot 10^{12}\,\text{m}^3/\text{s}^2 \end{aligned}$$ $$\begin{aligned} g &= \dfrac{\gamma M}{R^2} \\ &= \dfrac{4.903 \cdot 10^{12}\,\text{m}^3/\text{s}^2}{(1.737 \cdot 10^{6}\,\text{m})^2} \\ &= 1.62\,\text{m/s}^2 \end{aligned}$$ The factor $1.6$ is below $3$, so the order of magnitude is $10^{0}\,\text{m/s}^2$.
+**More exact calculation.** $$\begin{aligned} \gamma M &= 6.674 \cdot 10^{-11} \cdot 7.346 \cdot 10^{22} \\ &= 4.903 \cdot 10^{12}\,\text{m}^3/\text{s}^2 \end{aligned}$$ $$\begin{aligned} g &= \dfrac{\gamma M}{R^2} \\ &= \dfrac{4.903 \cdot 10^{12}\,\text{m}^3/\text{s}^2}{(1.737 \cdot 10^{6}\,\text{m})^2} \\ &= 1.62\,\text{m/s}^2 \end{aligned}$$ The factor $1.6$ is below about $3$ ($\sqrt{10} \approx 3.2$; chapter *Physics as a science and the scales of the universe*), so the order of magnitude is $10^{0}\,\text{m/s}^2$.
 
 **Answer:** $10^{0}\,\text{m/s}^2$.
 

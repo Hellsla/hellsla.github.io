@@ -117,7 +117,7 @@
         {
           "text": "The wave spreads over a wider and wider area behind the slit.",
           "correct": true,
-          "feedback": "The values of the model support this: the spreading angle is $8.7^\\circ$ when $b = 8.0\\,\\text{cm}$, $17.6^\\circ$ when $b = 4.0\\,\\text{cm}$, and $90^\\circ$, the whole area behind the slit, when $b = 1.0\\,\\text{cm}$. When the slit is clearly narrower than the wavelength ($b < \\lambda$), the points at the slit act like one source of wavelets. Already when $b \\approx \\lambda$, the spreading is large."
+          "feedback": "The values of the model support this: the spreading angle is $8.7^\\circ$ when $b = 8.0\\,\\text{cm}$, $17.6^\\circ$ when $b = 4.0\\,\\text{cm}$, and $90^\\circ$, the whole area behind the slit, when $b = 1.0\\,\\text{cm}$. When the slit is less than about half the wavelength wide, the points at the slit act like one source of wavelets. Already when $b \\approx \\lambda$, the spreading is large."
         },
         {
           "text": "The slit does not affect the direction of the wave, only the amount of wave that gets through.",
@@ -300,7 +300,7 @@
         "koe-3"
       ],
       "prompt": "Write on the basis of your tables: how does the angle of reflection depend on the angle of incidence when both are measured from the normal? How is a pulse reflected from a fixed and from a free end? How does the spreading of a wave behind a slit depend on the width of the slit?",
-      "model": "The angle of reflection was equal to the angle of incidence every time, for example $\\alpha = 30^\\circ$ and $\\beta = 30^\\circ$ as well as $\\alpha = 60^\\circ$ and $\\beta = 60^\\circ$. The angle measured from the surface was $90^\\circ - \\beta$, so the angle measured from the surface cannot be used as the angle of incidence. From the fixed end the pulse returned inverted, $y_\\text{r} = -3.0\\,\\text{cm}$, and from the free end not inverted, $+3.0\\,\\text{cm}$. When the wavelength was $2.0\\,\\text{cm}$, the spreading angle grew from $8.7^\\circ$ to $90^\\circ$ as the slit narrowed from $8.0\\,\\text{cm}$ to $1.0\\,\\text{cm}$: when the slit is clearly narrower than the wavelength ($b < \\lambda$), the wave spreads over the whole area behind the slit, and already when $b \\approx \\lambda$, the spreading is large. The values are calculated by the model.",
+      "model": "The angle of reflection was equal to the angle of incidence every time, for example $\\alpha = 30^\\circ$ and $\\beta = 30^\\circ$ as well as $\\alpha = 60^\\circ$ and $\\beta = 60^\\circ$. The angle measured from the surface was $90^\\circ - \\beta$, so the angle measured from the surface cannot be used as the angle of incidence. From the fixed end the pulse returned inverted, $y_\\text{r} = -3.0\\,\\text{cm}$, and from the free end not inverted, $+3.0\\,\\text{cm}$. When the wavelength was $2.0\\,\\text{cm}$, the spreading angle grew from $8.7^\\circ$ to $90^\\circ$ as the slit narrowed from $8.0\\,\\text{cm}$ to $1.0\\,\\text{cm}$: when the slit is less than about half the wavelength wide, the wave spreads over the whole area behind the slit, and already when $b \\approx \\lambda$, the spreading is large. The values are calculated by the model.",
       "criteria": [
         "On the basis of the numbers I stated that the angle of reflection is equal to the angle of incidence when the angles are measured from the normal.",
         "I distinguished the fixed and the free end: from a fixed end the pulse returns inverted, from a free end not inverted.",
@@ -348,7 +348,7 @@
         {
           "text": "Bending depends on the ratio $b/\\lambda$: at a slit of $10\\,\\text{cm}$ the wave bends only a little, at a narrow slit the most.",
           "correct": true,
-          "feedback": "Correct. The student mixed up two things: the amount of wave that gets through and how much the wave spreads. When $b = 1.0\\,\\text{cm}$ and $\\lambda = 2.0\\,\\text{cm}$, that is $b < \\lambda$, the points at the slit act like one source of wavelets, and the wave spreads over the whole area behind the slit, even though its amplitude is smaller."
+          "feedback": "Correct. The student mixed up two things: the amount of wave that gets through and how much the wave spreads. When $b = 1.0\\,\\text{cm}$ and $\\lambda = 2.0\\,\\text{cm}$, that is, the slit is only half the wavelength wide, the points at the slit act like one source of wavelets, and the wave spreads over the whole area behind the slit, even though its amplitude is smaller."
         },
         {
           "text": "The error is in the wavelength: water waves are always longer than the slit, so they bend equally much at every slit.",
@@ -402,7 +402,7 @@
         {
           "text": "Narrowing the gap",
           "correct": true,
-          "feedback": "Correct. Diffraction becomes stronger when the width of the gap decreases relative to the wavelength. When the gap is clearly narrower than the wavelength ($b < \\lambda$), the wave spreads over the whole basin, and already when $b \\approx \\lambda$, the spreading is large."
+          "feedback": "Correct. Diffraction becomes stronger when the width of the gap decreases relative to the wavelength. When the gap is less than about half the wavelength wide, the wave spreads over the whole basin, and already when $b \\approx \\lambda$, the spreading is large."
         },
         {
           "text": "Widening the gap",
@@ -451,11 +451,11 @@
       "title": "3. Explain with Huygens' principle",
       "optional": true,
       "prompt": "Use Huygens' principle to explain why a plane wave spreads as a semicircle behind a narrow slit but continues almost straight at a wide slit.",
-      "model": "By Huygens' principle every point of a wavefront is a source of wavelets, and the new front touches the wavelets. At a wide slit there are many sources side by side, and the envelope of their wavelets is a straight line, so the front continues straight. Only the wavelets of the outermost sources spread sideways, so the front curves at its edges. When the slit is clearly narrower than the wavelength, there is in effect only one source, and its wavelet spreads as a semicircle over the whole area behind the slit. Already when the slit is about one wavelength wide, the spreading is large.",
+      "model": "By Huygens' principle every point of a wavefront is a source of wavelets, and the new front touches the wavelets. At a wide slit there are many sources side by side, and the envelope of their wavelets is a straight line, so the front continues straight. Only the wavelets of the outermost sources spread sideways, so the front curves at its edges. When the slit is less than about half the wavelength wide, there is in effect only one source, and its wavelet spreads as a semicircle over the whole area behind the slit. Already when the slit is about one wavelength wide, the spreading is large.",
       "criteria": [
         "I stated that in Huygens' principle every point of the front is a source of wavelets and the new front touches the wavelets.",
         "I explained why at a wide slit the envelope is straight and only the edges curve.",
-        "I compared the width of the slit with the wavelength: when the slit is clearly narrower than the wavelength ($b < \\lambda$), it acts like one source."
+        "I compared the width of the slit with the wavelength: when the slit is less than about half the wavelength wide, it acts like one source."
       ]
     },
     {

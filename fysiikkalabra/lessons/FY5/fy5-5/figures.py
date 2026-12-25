@@ -11,7 +11,7 @@ GAMMA = 6.674e-11
 
 
 def hero():
-    f = H.hero("fy55-hero", "Kuvitus: omenapuu kesäillan hämärässä niityllä. Yksi omena on irronnut oksasta ja on puolivälissä "
+    f = H.hero("fy55-hero", "Kuvitus: omenapuu syyskuun illan hämärässä niityllä. Yksi omena on irronnut oksasta ja on puolivälissä "
                "matkalla maahan; sen perässä on liikeviivoja. Taivaalla, puun oikealla puolella, paistaa täysikuu.")
     f.rect(0, 0, 1200, 600, H.grad(f, "fy55h-sky", INK, "#4f8fbf"))
     for k in range(40):

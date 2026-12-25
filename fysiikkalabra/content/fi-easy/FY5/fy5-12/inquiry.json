@@ -309,7 +309,7 @@
       "type": "choice",
       "title": "Etsi virhe",
       "optional": true,
-      "prompt": "Kaksi samassa vaiheessa soivaa kaiutinta soittaa ääntä, jonka aallonpituus on $0{,}80\\,\\text{m}$. Kuulija on $3{,}20\\,\\text{m}$:n päässä toisesta ja $2{,}40\\,\\text{m}$:n päässä toisesta kaiuttimesta. Opiskelija kirjoittaa: \\\"Matkaero on $3{,}20\\,\\text{m} - 2{,}40\\,\\text{m} = 0{,}80\\,\\text{m}$. Kauempaa tuleva ääni on kulkenut kokonaisen aallonpituuden pidemmän matkan. Siksi se on myöhässä ja kumoaa lähemmän kaiuttimen äänen. Kuulija kuulee heikon äänen.\\\" Missä on virhe?",
+      "prompt": "Kaksi samassa vaiheessa soivaa kaiutinta soittaa ääntä, jonka aallonpituus on $0{,}80\\,\\text{m}$. Kuulija on $3{,}20\\,\\text{m}$:n päässä toisesta ja $2{,}40\\,\\text{m}$:n päässä toisesta kaiuttimesta. Opiskelija kirjoittaa: ”Matkaero on $3{,}20\\,\\text{m} - 2{,}40\\,\\text{m} = 0{,}80\\,\\text{m}$. Kauempaa tuleva ääni on kulkenut kokonaisen aallonpituuden pidemmän matkan. Siksi se on myöhässä ja kumoaa lähemmän kaiuttimen äänen. Kuulija kuulee heikon äänen.” Missä on virhe?",
       "choices": [
         {
           "text": "Kun matkaero on yksi aallonpituus, aallot ovat samassa vaiheessa. Siksi ääni on voimakas.",

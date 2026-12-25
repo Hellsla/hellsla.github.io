@@ -167,5 +167,5 @@ The moment is not obtained by multiplying the force by the distance to the point
 - The turning effect of a force about an axis of rotation is measured by the moment $M = Fr$, whose unit is the newton metre $\text{Nm}$.
 - The lever arm $r$ of a force is the perpendicular distance from the axis of rotation to the line of action of the force, not the distance to the point of application.
 - The lever arm of an oblique force is $r = d\sin\alpha$. A force whose line of action passes through the axis does not rotate the body.
-- A moment that rotates anticlockwise is positive and one that rotates clockwise is negative. The net moment is the sum of the moments with their signs.
+- By convention, a moment that rotates anticlockwise is positive and one that rotates clockwise is negative. The net moment is the sum of the moments with their signs.
 - If the net moment on a body at rest that can rotate about an axis is not zero, the body starts to rotate.

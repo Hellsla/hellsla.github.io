@@ -117,7 +117,7 @@
         {
           "text": "Aalto leviää raon takana yhä laajemmalle alueelle.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Leviämiskulma on $8{,}7^\\circ$, kun $b = 8{,}0\\,\\text{cm}$, ja $17{,}6^\\circ$, kun $b = 4{,}0\\,\\text{cm}$. Kun $b = 1{,}0\\,\\text{cm}$, kulma on $90^\\circ$ eli koko alue raon takana. Kun rako on selvästi aallonpituutta kapeampi ($b < \\lambda$), raon pisteet ovat kuin yksi alkeisaallon lähde. Jo kun $b \\approx \\lambda$, leviäminen on suuri."
+          "feedback": "Mallin arvot tukevat tätä. Leviämiskulma on $8{,}7^\\circ$, kun $b = 8{,}0\\,\\text{cm}$, ja $17{,}6^\\circ$, kun $b = 4{,}0\\,\\text{cm}$. Kun $b = 1{,}0\\,\\text{cm}$, kulma on $90^\\circ$ eli koko alue raon takana. Kun rako on alle noin puolet aallonpituudesta, raon pisteet ovat kuin yksi alkeisaallon lähde. Jo kun $b \\approx \\lambda$, leviäminen on suuri."
         },
         {
           "text": "Rako ei vaikuta aallon etenemissuuntaan, vain sen läpi pääsevän aallon määrään.",
@@ -300,7 +300,7 @@
         "koe-3"
       ],
       "prompt": "Kirjoita taulukoidesi perusteella: miten heijastuskulma riippuu tulokulmasta, kun molemmat mitataan normaalista? Miten pulssi heijastuu kiinteästä ja vapaasta päästä? Miten aallon leviäminen raon takana riippuu raon leveydestä?",
-      "model": "Heijastuskulma oli joka kerta yhtä suuri kuin tulokulma. Esimerkiksi kun $\\alpha = 30^\\circ$, niin $\\beta = 30^\\circ$, ja kun $\\alpha = 60^\\circ$, niin $\\beta = 60^\\circ$. Pinnasta mitattu kulma oli $90^\\circ - \\beta$. Siksi pinnasta mitattua kulmaa ei voi käyttää tulokulmana. Kiinteästä päästä pulssi palasi kääntyneenä, $y_\\text{h} = -3{,}0\\,\\text{cm}$. Vapaasta päästä pulssi palasi kääntymättä, $+3{,}0\\,\\text{cm}$. Aallonpituus oli $2{,}0\\,\\text{cm}$. Leviämiskulma kasvoi $8{,}7^\\circ$:sta $90^\\circ$:een, kun rako kapeni $8{,}0\\,\\text{cm}$:stä $1{,}0\\,\\text{cm}$:iin. Kun rako on selvästi aallonpituutta kapeampi ($b < \\lambda$), aalto leviää koko alueelle raon taakse. Jo kun $b \\approx \\lambda$, leviäminen on suuri. Arvot ovat mallin laskemia.",
+      "model": "Heijastuskulma oli joka kerta yhtä suuri kuin tulokulma. Esimerkiksi kun $\\alpha = 30^\\circ$, niin $\\beta = 30^\\circ$, ja kun $\\alpha = 60^\\circ$, niin $\\beta = 60^\\circ$. Pinnasta mitattu kulma oli $90^\\circ - \\beta$. Siksi pinnasta mitattua kulmaa ei voi käyttää tulokulmana. Kiinteästä päästä pulssi palasi kääntyneenä, $y_\\text{h} = -3{,}0\\,\\text{cm}$. Vapaasta päästä pulssi palasi kääntymättä, $+3{,}0\\,\\text{cm}$. Aallonpituus oli $2{,}0\\,\\text{cm}$. Leviämiskulma kasvoi $8{,}7^\\circ$:sta $90^\\circ$:een, kun rako kapeni $8{,}0\\,\\text{cm}$:stä $1{,}0\\,\\text{cm}$:iin. Kun rako on alle noin puolet aallonpituudesta, aalto leviää koko alueelle raon taakse. Jo kun $b \\approx \\lambda$, leviäminen on suuri. Arvot ovat mallin laskemia.",
       "criteria": [
         "Totesin lukujen perusteella, että heijastuskulma on yhtä suuri kuin tulokulma, kun kulmat mitataan normaalista.",
         "Erotin kiinteän ja vapaan pään: kiinteästä pulssi palaa kääntyneenä, vapaasta kääntymättä.",
@@ -348,7 +348,7 @@
         {
           "text": "Taipuminen riippuu suhteesta $b/\\lambda$: $10\\,\\text{cm}$:n raossa aalto taipuu vain vähän, kapeassa raossa eniten.",
           "correct": true,
-          "feedback": "Oikein. Opiskelija sekoitti kaksi asiaa: läpi pääsevän aallon määrän ja sen, kuinka paljon aalto leviää. Kun $b = 1{,}0\\,\\text{cm}$ ja $\\lambda = 2{,}0\\,\\text{cm}$, eli $b < \\lambda$, raon pisteet toimivat kuin yksi alkeisaallon lähde. Aalto leviää koko alueelle raon taakse, vaikka sen amplitudi on pienempi."
+          "feedback": "Oikein. Opiskelija sekoitti kaksi asiaa: läpi pääsevän aallon määrän ja sen, kuinka paljon aalto leviää. Kun $b = 1{,}0\\,\\text{cm}$ ja $\\lambda = 2{,}0\\,\\text{cm}$, eli rako on vain puolet aallonpituudesta, raon pisteet toimivat kuin yksi alkeisaallon lähde. Aalto leviää koko alueelle raon taakse, vaikka sen amplitudi on pienempi."
         },
         {
           "text": "Virhe on aallonpituudessa: veden aallot ovat aina rakoa pidempiä, joten ne taipuvat jokaisessa raossa yhtä paljon.",
@@ -402,7 +402,7 @@
         {
           "text": "Aukon kaventaminen",
           "correct": true,
-          "feedback": "Oikein. Diffraktio voimistuu, kun aukon leveys pienenee aallonpituuteen nähden. Kun aukko on selvästi aallonpituutta kapeampi ($b < \\lambda$), aalto leviää koko altaaseen. Jo kun $b \\approx \\lambda$, leviäminen on suuri."
+          "feedback": "Oikein. Diffraktio voimistuu, kun aukon leveys pienenee aallonpituuteen nähden. Kun aukko on alle noin puolet aallonpituudesta, aalto leviää koko altaaseen. Jo kun $b \\approx \\lambda$, leviäminen on suuri."
         },
         {
           "text": "Aukon leventäminen",
@@ -451,11 +451,11 @@
       "title": "3. Selitä Huygensin periaatteella",
       "optional": true,
       "prompt": "Selitä Huygensin periaatteen avulla, miksi tasoaalto leviää kapean raon takana puoliympyränä, mutta leveän raon kohdalla se jatkaa lähes suorana.",
-      "model": "Huygensin periaatteen mukaan aaltorintaman jokainen piste on alkeisaallon lähde, ja uusi rintama sivuaa alkeisaaltoja. Leveän raon kohdalla on monta lähdettä rinnakkain. Niiden alkeisaaltojen sivuaja on suora, joten rintama jatkaa suorana. Vain reunimmaisten lähteiden alkeisaallot leviävät sivuille, joten rintama kaartuu reunoilta. Kun rako on selvästi aallonpituutta kapeampi, lähteitä on kuin vain yksi. Sen alkeisaalto leviää puoliympyränä koko alueelle raon taakse. Jo kun rako on suunnilleen aallonpituuden levyinen, leviäminen on suuri.",
+      "model": "Huygensin periaatteen mukaan aaltorintaman jokainen piste on alkeisaallon lähde, ja uusi rintama sivuaa alkeisaaltoja. Leveän raon kohdalla on monta lähdettä rinnakkain. Niiden alkeisaaltojen sivuaja on suora, joten rintama jatkaa suorana. Vain reunimmaisten lähteiden alkeisaallot leviävät sivuille, joten rintama kaartuu reunoilta. Kun rako on alle noin puolet aallonpituudesta, lähteitä on kuin vain yksi. Sen alkeisaalto leviää puoliympyränä koko alueelle raon taakse. Jo kun rako on suunnilleen aallonpituuden levyinen, leviäminen on suuri.",
       "criteria": [
         "Kerroin, että Huygensin periaatteessa rintaman jokainen piste on alkeisaallon lähde ja uusi rintama sivuaa alkeisaaltoja.",
         "Selitin, miksi leveän raon kohdalla sivuaja on suora ja vain reunat kaartuvat.",
-        "Vertasin raon leveyttä aallonpituuteen: kun rako on selvästi aallonpituutta kapeampi ($b < \\lambda$), se toimii kuin yksi lähde."
+        "Vertasin raon leveyttä aallonpituuteen: kun rako on alle noin puolet aallonpituudesta, se toimii kuin yksi lähde."
       ]
     },
     {

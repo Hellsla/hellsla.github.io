@@ -118,7 +118,7 @@
         },
         {
           "text": "Jaksonaika ei muutu, koska se on värähtelijän oma kiinteä ominaisuus.",
-          "feedback": "Jaksonaika on yhden värähdyksen kesto, ja se muuttuu, kun taajuus muuttuu. Se ei ole vakio, vaan $T = \\tfrac{1}{f}$."
+          "feedback": "Jos taajuus muuttuu, jaksonaika muuttuu aina sen mukana, koska $T = \\tfrac{1}{f}$: ne eivät voi muuttua toisistaan riippumatta."
         },
         {
           "text": "Jaksonaika puolittuu, koska yhteen värähdykseen jää silloin vain puolet entisestä ajasta.",
@@ -301,7 +301,7 @@
     {
       "id": "fy5-7-L2-07",
       "level": 2,
-      "text": "Liiketunnistimen kuvaajasta luettiin hetket, jolloin jousen varassa värähtelevä punnus ohittaa tasapainoaseman (esimerkkiaineisto).\n\nOppilas laski: \"Peräkkäiset ohitukset ovat $0{,}37\\,\\text{s}$ päässä toisistaan, joten jaksonaika on $0{,}37\\,\\text{s}$ ja taajuus $2{,}7\\,\\text{Hz}$.\"\n\nSelitä oppilaan virhe ja laske oikea taajuus. Kirjoita vastauslaatikkoon oikea taajuus.",
+      "text": "Liiketunnistimen kuvaajasta luettiin hetket, jolloin jousen varassa värähtelevä punnus ohittaa tasapainoaseman (esimerkkiaineisto).\n\nOppilas laski: ”Peräkkäiset ohitukset ovat $0{,}37\\,\\text{s}$:n päässä toisistaan, joten jaksonaika on $0{,}37\\,\\text{s}$ ja taajuus $2{,}7\\,\\text{Hz}$.”\n\nSelitä oppilaan virhe ja laske oikea taajuus. Kirjoita vastauslaatikkoon oikea taajuus.",
       "kind": [
         "error",
         "data"

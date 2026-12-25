@@ -169,5 +169,5 @@ Momenttia ei saada kertomalla voima etäisyydellä vaikutuskohtaan, vaan etäisy
 - Voiman vääntövaikutusta kiertoakselin suhteen mitataan momentilla $M = Fr$, ja sen yksikkö on newtonmetri $\text{Nm}$.
 - Voiman varsi $r$ on kiertoakselin kohtisuora etäisyys voiman vaikutussuorasta, ei etäisyys vaikutuskohtaan.
 - Vinon voiman varsi on $r = d\sin\alpha$. Voima, jonka vaikutussuora kulkee akselin kautta, ei kierrä kappaletta.
-- Vastapäivään kiertävä momentti on positiivinen ja myötäpäivään kiertävä negatiivinen. Kokonaismomentti on momenttien summa etumerkkeineen.
+- Sopimuksen mukaan vastapäivään kiertävä momentti on positiivinen ja myötäpäivään kiertävä negatiivinen. Kokonaismomentti on momenttien summa etumerkkeineen.
 - Jos akselin ympäri kiertyvään, levossa olevaan kappaleeseen vaikuttava kokonaismomentti ei ole nolla, kappale alkaa kiertyä.

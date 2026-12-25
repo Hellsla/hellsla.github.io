@@ -65,7 +65,7 @@ Väite 5 on tosi. Ohitushetkellä taajuus laskee. Loittonevan auton takana aallo
 **Kaava:** $$\begin{aligned} f_\text{H} &= \dfrac{N}{t} \\ f_\text{H} &= |f_1 - f_2| = f_1 - f_2 \\ f_2 &= f_1 - f_\text{H} = f_1 - \dfrac{N}{t} \end{aligned}$$
 **Muunnokset:** Ei tarvita: aika on sekunteina, joten $\tfrac{N}{t}$ tulee hertseinä.
 **Sijoitus:** $f_\text{H} = \dfrac{15}{5{,}0\,\text{s}} = 3{,}0\,\text{Hz}$ ja $f_2 = 262\,\text{Hz} - 3{,}0\,\text{Hz} = 259\,\text{Hz}$
-**Vastaus:** $259\,\text{Hz}$; erotus $3{,}0\,\text{Hz}$ tunnetaan kymmenesosahertsin tarkkuudella, joten tulos ilmoitetaan kokonaisina hertseinä kuten ääniraudan taajuus.
+**Vastaus:** $259\,\text{Hz}$. Erotus $3{,}0\,\text{Hz}$ tunnetaan kymmenesosahertsin tarkkuudella, joten tulos ilmoitetaan kokonaisina hertseinä kuten ääniraudan taajuus.
 **Järkevyys:** Kolme voimakasta hetkeä sekunnissa on helppo laskea korvalla, ja taajuusero on alle $10\,\text{Hz}$, joten huojunta erottuu selvästi. Kun virittäjä kiristää kieltä, taajuus nousee kohti $262\,\text{Hz}$:ä ja huojunta hidastuu.
 
 ## fy5-14-L2-02
@@ -111,9 +111,9 @@ Väite 5 on tosi. Ohitushetkellä taajuus laskee. Loittonevan auton takana aallo
 ## fy5-14-L3-02
 **Annettu:** viritysääni $f_0 = 440\,\text{Hz}$, huojuntataajuus ennen kiristämistä $f_\text{H} = 4\,\text{Hz}$ ja kiristämisen jälkeen $6\,\text{Hz}$
 **Kysytty:** kielen taajuus $f$ ennen kiristämistä
-**Periaate:** Huojuntataajuus on taajuuksien erotuksen itseisarvo, joten pelkästä huojunnasta kielen taajuus voi olla joko $440\,\text{Hz} - 4\,\text{Hz}$ tai $440\,\text{Hz} + 4\,\text{Hz}$. Kiristäminen kasvattaa aallon nopeutta kielessä ja nostaa siksi kielen taajuutta. Koska huojunta nopeutui eli erotus kasvoi, nouseva taajuus loittoni viritysäänestä: kieli oli jo valmiiksi viritysääntä korkeammalla.
+**Periaate:** Huojuntataajuus on taajuuksien erotuksen itseisarvo, joten pelkästä huojunnasta kielen taajuus voi olla joko $440\,\text{Hz} - 4\,\text{Hz}$ tai $440\,\text{Hz} + 4\,\text{Hz}$. Kiristäminen kasvattaa aallon nopeutta kielessä ja nostaa siksi kielen taajuutta. Koska huojunta nopeutui heti eikä ensin hidastunut, erotus kasvoi koko ajan, eli nouseva taajuus loittoni viritysäänestä: kieli oli jo valmiiksi viritysääntä korkeammalla.
 
-Jos kieli olisi ollut $436\,\text{Hz}$, kiristäminen olisi vienyt sitä kohti $440\,\text{Hz}$:ä ja huojunta olisi hidastunut.
+Jos kieli olisi ollut $436\,\text{Hz}$, kiristäminen olisi vienyt sitä kohti $440\,\text{Hz}$:ä ja huojunta olisi ensin hidastunut.
 
 <svg data-fig="fy5-14/huojunta-ratkaisu"></svg>
 
@@ -164,12 +164,12 @@ Vain parittomat monikerrat ovat toisesta päästä suljetun putken ominaistaajuu
 ## fy5-14-L2-06
 **Annettu:** huilun ja viulun spektrien piikit taajuuksilla $262\,\text{Hz}$, $524\,\text{Hz}$, $785\,\text{Hz}$, $1047\,\text{Hz}$ ja $1309\,\text{Hz}$ sekä niiden suhteelliset korkeudet taulukossa
 **Kysytty:** perustaajuus $f_1$ sekä se, kumpi soitin kuulostaa kirkkaammalta
-**Periaate:** Soittimen osasävelet muodostavat harmonisen sarjan $f_n = n f_1$, joten perustaajuus on sarjan alin taajuus ja piikkien väli. Se ei välttämättä ole voimakkain piikki. Sointiväri riippuu yläsävelten voimakkuuksista: kirkkaassa äänessä yläsävelet ovat voimakkaita.
+**Periaate:** Huilun ja viulun osasävelet muodostavat harmonisen sarjan $f_n = n f_1$, joten perustaajuus on sarjan alin taajuus ja piikkien väli. Se ei välttämättä ole voimakkain piikki. Sointiväri riippuu yläsävelten voimakkuuksista: kirkkaassa äänessä yläsävelet ovat voimakkaita.
 **Aineiston käsittely:** Alin piikki on $262\,\text{Hz}$ molemmissa spektreissä. Piikit ovat sen monikertoja: $\dfrac{524}{2} = 262$, $\dfrac{785}{3} \approx 262$, $\dfrac{1047}{4} \approx 262$ ja $\dfrac{1309}{5} \approx 262$. Viulun voimakkain piikki on toinen harmoninen $524\,\text{Hz}$, mutta se ei ole perustaajuus.
 **Kaava:** $f_n = n f_1$, joten $f_1 = \dfrac{f_n}{n}$
 **Muunnokset:** Ei tarvita: kaikki taajuudet ovat hertseinä.
 **Sijoitus:** $f_1 = \dfrac{1309\,\text{Hz}}{5} = 261{,}8\,\text{Hz}$
-**Vastaus:** $262\,\text{Hz}$, kolme merkitsevää numeroa kuten taulukossa. Viulu kuulostaa kirkkaammalta, koska sen yläsävelet ovat voimakkaita: jo kolmas piikki on korkeudeltaan $0{,}80$, kun huilulla se on vain $0{,}08$. Huilun ääni on lähes puhdas perussävel, ja sen sointi on pehmeä.
+**Vastaus:** $262\,\text{Hz}$, kokonaisina hertseinä kuten taulukon taajuudet. Viulu kuulostaa kirkkaammalta, koska sen yläsävelet ovat voimakkaita: jo kolmas piikki on korkeudeltaan $0{,}80$, kun huilulla se on vain $0{,}08$. Huilun ääni on lähes puhdas perussävel, ja sen sointi on pehmeä.
 **Järkevyys:** Monikerrat $2 \cdot 262\,\text{Hz} = 524\,\text{Hz}$ ja $5 \cdot 262\,\text{Hz} = 1310\,\text{Hz}$ vastaavat taulukon piikkejä. Pienet erot johtuvat siitä, että FFT lukee taajuudet noin hertsin tarkkuudella. Taajuus $262\,\text{Hz}$ on keski-C:n kohdalla, joka sopii molemmille soittimille.
 
 ## fy5-14-L2-07
@@ -220,7 +220,7 @@ Sillan lähellä kaikki harmoniset syntyvät, esimerkiksi kolmannen amplitudi on
 ## fy5-14-L1-10
 **Annettu:** kuvan spektrissä on viisi piikkiä; piikkien taajuudet luetaan kuvasta
 **Kysytty:** seitsemännen harmonisen taajuus $f_7$ hertseinä
-**Periaate:** Soittimen ääni koostuu perustaajuudesta ja sen monikerroista, joten piikit ovat harmonisen sarjan taajuuksilla $f_n = n f_1$. Perustaajuus $f_1$ on sarjan alin taajuus, ja kuvassa ei näy seitsemättä harmonista, joten se lasketaan perustaajuuden monikertana.
+**Periaate:** Kuvan spektrin piikit ovat tasavälein, joten ne ovat harmonisen sarjan taajuuksilla $f_n = n f_1$. Perustaajuus $f_1$ on sarjan alin taajuus, ja kuvassa ei näy seitsemättä harmonista, joten se lasketaan perustaajuuden monikertana.
 **Kuvaajan lukeminen:** Piikit ovat taajuuksilla $200\,\text{Hz}$, $400\,\text{Hz}$, $600\,\text{Hz}$, $800\,\text{Hz}$ ja $1000\,\text{Hz}$. Alin piikki on kohdassa $200\,\text{Hz}$, joten $f_1 = 200\,\text{Hz}$. Voimakkain piikki $400\,\text{Hz}$ on toinen harmoninen, ei perustaajuus.
 **Kaava:** $f_n = n f_1$
 **Muunnokset:** Ei tarvita: taajuudet luetaan hertseinä.
@@ -303,7 +303,7 @@ Koehenkilöitä on niin paljon, että ero erottuu satunnaisvaihtelusta tilastoll
 
 **Tarkempi lasku.** $$\begin{aligned} \lambda &= \dfrac{v}{f} \\ &= \dfrac{343{,}4\,\text{m/s}}{2{,}0\cdot10^{3}\,\text{Hz}} \\ &= 0{,}1717\,\text{m} \\ &= 1{,}7\cdot10^{-1}\,\text{m} \end{aligned}$$
 
- Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{-1}\,\text{m}$.
+ Kerroin $1{,}7$ on alle noin $3$ (raja on $\sqrt{10} \approx 3{,}2$, luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{-1}\,\text{m}$.
 
 **Vastaus:** $10^{-1}\,\text{m}$.
 

@@ -136,10 +136,10 @@ $$
 \frac{b}{\lambda} &= \frac{14{,}4\,\text{cm}}{1{,}8\,\text{cm}} = 8{,}0
 \end{aligned}
 $$
-**Vastaus:** a) $\lambda = 1{,}8\,\text{cm}$. b) Rako on $8{,}0$ kertaa aallonpituuden levyinen, kaksi merkitsevää numeroa kuten taajuudessa ja nopeudessa. c) Aalto taipuu voimakkaasti, kun $\tfrac{b}{\lambda}$ on enintään noin $2$. Aalto taipuu vähän, kun suhde on selvästi suurempi.
-**Järkevyys:** Muiden rakojen suhteet ovat $\tfrac{b}{\lambda} = 0{,}5$; $1{,}0$; $2{,}0$ ja $4{,}0$. Aalto leviää joka suuntaan, kun $\tfrac{b}{\lambda} \leq 1$. Se taipuu selvästi, kun suhde on $2{,}0$. Se taipuu vain vähän, kun suhde on $4{,}0$ tai suurempi.
+**Vastaus:** a) $\lambda = 1{,}8\,\text{cm}$. b) Rako on $8{,}0$ kertaa aallonpituuden levyinen, kaksi merkitsevää numeroa kuten taajuudessa $12\,\text{Hz}$. c) Aalto taipuu voimakkaasti, kun $\tfrac{b}{\lambda}$ on enintään noin $2$. Aalto taipuu vähän, kun suhde on selvästi suurempi.
+**Järkevyys:** Muiden rakojen suhteet ovat $\tfrac{b}{\lambda} = 0{,}5$; $1{,}0$; $2{,}0$ ja $4{,}0$. Aalto leviää joka suuntaan, kun $\tfrac{b}{\lambda} = 0{,}5$. Kun $\tfrac{b}{\lambda} = 1{,}0$, se leviää laajalle mutta heikkenee sivuille. Se taipuu selvästi, kun suhde on $2{,}0$. Se taipuu vain vähän, kun suhde on $4{,}0$ tai suurempi.
 
-c) Suhteet $0{,}5$; $1{,}0$; $2{,}0$; $4{,}0$ ja $8{,}0$ vastaavat havaintoja ”joka suuntaan”, ”joka suuntaan”, ”leviää selvästi”, ”vähän taipumista” ja ”lähes suora keila”.
+c) Suhteet $0{,}5$; $1{,}0$; $2{,}0$; $4{,}0$ ja $8{,}0$ vastaavat havaintoja ”joka suuntaan”, ”leviää laajalle, heikkenee sivuille”, ”leviää selvästi”, ”vähän taipumista” ja ”lähes suora keila”.
 
 Taulukon havainnot noudattavat siis sääntöä: mitä leveämpi rako on aallonpituuteen verrattuna, sitä vähemmän aalto taipuu.
 

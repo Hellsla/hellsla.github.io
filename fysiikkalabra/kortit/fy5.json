@@ -92,14 +92,14 @@
    "luku": "fy5-1",
    "aihe": "fy5-momentti-ja-tasapaino",
    "kasite": "Voiman vaikutussuora",
-   "maaritelma": "Suora, joka kulkee voiman vaikutuspisteen kautta voiman suuntaisesti."
+   "maaritelma": "Suora, joka kulkee voiman vaikutuskohdan kautta voiman suuntaisesti."
   },
   {
    "id": "fy5-momenttivarsi",
    "moduuli": "FY5",
    "luku": "fy5-1",
    "aihe": "fy5-momentti-ja-tasapaino",
-   "kasite": "Momenttivarsi",
+   "kasite": "Voiman varsi (momenttivarsi)",
    "maaritelma": "Kiertoakselin ja voiman vaikutussuoran välinen kohtisuora eli lyhin etäisyys."
   },
   {
@@ -144,7 +144,7 @@
    "luku": "fy5-2",
    "aihe": "fy5-momentti-ja-tasapaino",
    "kasite": "Tukipinta",
-   "maaritelma": "Kappaleen alustaa koskettavien kohtien rajaama alue, jonka yläpuolella painopisteen on oltava, jotta kappale ei kaadu."
+   "maaritelma": "Kappaleen alustaa koskettavien kohtien rajaama alue, jonka yläpuolella painopisteen on oltava, jotta kappale ei kaadu, kun muita kaatavia voimia ei ole."
   },
   {
    "id": "fy5-ympyraliike",
@@ -389,7 +389,7 @@
   {
    "id": "fy5-jousivoima",
    "moduuli": "FY5",
-   "luku": "fy5-9",
+   "luku": "fy5-8",
    "aihe": "fy5-harmoninen-varahtely",
    "kasite": "Jousivoima",
    "maaritelma": "Jousen muodonmuutoksesta syntyvä palauttava voima."
@@ -552,7 +552,7 @@
    "luku": "fy5-10",
    "aihe": "fy5-aaltoliikkeen-perusteet",
    "kasite": "Aallonpituus",
-   "maaritelma": "Kahden vierekkäisen samassa värähdysvaiheessa olevan kohdan välinen etäisyys."
+   "maaritelma": "Kahden vierekkäisen samassa värähdysvaiheessa olevan kohdan välinen etäisyys etenemissuunnassa."
   },
   {
    "id": "fy5-aallon-etenemisnopeus",
@@ -690,7 +690,7 @@
    "luku": "fy5-13",
    "aihe": "fy5-seisovat-aallot",
    "kasite": "Puoliavoin putki",
-   "maaritelma": "Putki, jonka toinen pää on suljettu ja toinen avoin; suljettuun päähän muodostuu solmu ja avoimeen kupu."
+   "maaritelma": "Putki, jonka toinen pää on suljettu ja toinen avoin; suljettuun päähän muodostuu siirtymän solmu ja avoimeen siirtymän kupu."
   },
   {
    "id": "fy5-avoin-putki",
@@ -698,7 +698,7 @@
    "luku": "fy5-13",
    "aihe": "fy5-seisovat-aallot",
    "kasite": "Avoin putki",
-   "maaritelma": "Putki, jonka molemmat päät ovat avoimia, joten kumpaankin päähän muodostuu seisovan aallon kupu."
+   "maaritelma": "Putki, jonka molemmat päät ovat avoimia, joten kumpaankin päähän muodostuu seisovan aallon siirtymän kupu."
   },
   {
    "id": "fy5-aani",
@@ -711,10 +711,10 @@
   {
    "id": "fy5-aaniaalto",
    "moduuli": "FY5",
-   "luku": "fy5-16",
+   "luku": "fy5-14",
    "aihe": "fy5-aani",
    "kasite": "Ääniaalto",
-   "maaritelma": "Väliaineessa etenevä tihentymien ja harventumien muodostama pitkittäinen aaltoliike."
+   "maaritelma": "Ilmassa tai nesteessä etenevä tihentymien ja harventumien muodostama pitkittäinen aaltoliike."
   },
   {
    "id": "fy5-aanen-korkeus",
@@ -737,7 +737,7 @@
    "moduuli": "FY5",
    "luku": "fy5-14",
    "aihe": "fy5-aani",
-   "kasite": "Äänenväri",
+   "kasite": "Sointiväri (äänenväri)",
    "maaritelma": "Ominaisuus, jonka avulla erotetaan toisistaan samalla korkeudella soivat erilaiset äänilähteet."
   },
   {
