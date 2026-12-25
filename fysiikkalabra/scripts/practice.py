@@ -596,6 +596,7 @@ TECHNIQUE = "fy9-koe.html#selita"     # the Teoria of the chapter Ylioppilaskoe 
 def technique_href(lang):
     """The link from a Sovella itsenäisesti rubric to the answering technique of the chapter fy9-koe (work queue 88.10); "" while that page is not built."""
     import units
+    if not (units.folder("fy9-koe", lang) / "unit.json").is_file(): return ""   # a copy of the repository without the FY9 units (test_i18n.py)
     return TECHNIQUE if units.status("fy9-koe", lang)["state"] == "reviewed" else ""
 
 
