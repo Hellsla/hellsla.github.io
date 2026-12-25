@@ -198,6 +198,7 @@
       "id": "exp-2",
       "stage": "tutki",
       "type": "experiment",
+      "core": true,
       "title": "Experiment 2: with friction",
       "intro": "Test prediction 2. The initial state selects small friction and an initial height of $2.0\\,\\text{m}$ and sets the clock to zero. Move the *Moment $t$* slider and record the energies at at least three moments, for example $t = 0\\,\\text{s}$, $t = 8.0\\,\\text{s}$ and $t = 16.0\\,\\text{s}$. The energies are in joules, and the column $E$ is the sum of the three energies. Compare the mechanical energy $E_\\text{p} + E_\\text{k}$ and the thermal energy on the rows.",
       "initial": {

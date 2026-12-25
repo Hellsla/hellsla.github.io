@@ -198,6 +198,7 @@
       "id": "exp-2",
       "stage": "tutki",
       "type": "experiment",
+      "core": true,
       "title": "Koe 2: kitka mukana",
       "intro": "Testaa ennuste 2. Alussa kitka on pieni, alkukorkeus on $2{,}0\\,\\text{m}$ ja kello on nollassa. Siirrä *Hetki $t$* -liukusäädintä. Kirjaa energiat vähintään kolmella hetkellä, esimerkiksi $t = 0\\,\\text{s}$, $t = 8{,}0\\,\\text{s}$ ja $t = 16{,}0\\,\\text{s}$. Energiat ovat jouleina. Sarake $E$ on kolmen energian summa. Vertaa riveillä mekaanista energiaa $E_\\text{p} + E_\\text{k}$ ja lämpöenergiaa.",
       "initial": {

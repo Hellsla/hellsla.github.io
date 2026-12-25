@@ -192,7 +192,7 @@
         },
         {
           "text": "$10^{7}\\,\\text{J}$",
-          "feedback": "Virhe: halkojen lukumäärä on unohtunut ja laskettu vain yhden $1\\,\\text{kg}$:n halon energia $E = 1{,}6 \\cdot 10^{7}\\,\\text{J}$. Poltettiin neljä halkoa, joten massa on noin $4\\,\\text{kg}$."
+          "feedback": "Virhe: on laskettu vain yhden $1\\,\\text{kg}$:n halon energia $1{,}6 \\cdot 10^{7}\\,\\text{J}$ tai pyöristetty $6 \\cdot 10^{7}\\,\\text{J}$ alaspäin. Halkoja on neljä, joten $E \\approx 6 \\cdot 10^{7}\\,\\text{J}$, ja lähin kymmenpotenssi on $10^{8}\\,\\text{J}$."
         },
         {
           "text": "$10^{8}\\,\\text{J}$",

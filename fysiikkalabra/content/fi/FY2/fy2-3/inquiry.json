@@ -86,7 +86,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: lamppu ja hiustenkuivain",
-      "intro": "Testaa ennuste. Laite A on hiustenkuivain ($1800\\,\\text{W}$), joka on päällä $5\\,\\text{min}$. Laite B on lamppu ($10\\,\\text{W}$). Muuta vain lampun käyttöaikaa $t_\\text{B}$ ja kirjaa simulaation lukemat vähintään kolmella käyttöajalla: yksi, jossa lampun energia $E_\\text{B}$ on pienempi kuin kuivaimen energia $E_\\text{A}$, yksi, jossa se on suurempi, ja yksi, jossa ne ovat yhtä suuret. Hienosäädä aikaa tarvittaessa nuolinäppäimillä minuutti kerrallaan. Katso myös kuvaajaa.",
+      "intro": "Testaa ennuste. Laite A on hiustenkuivain ($1800\\,\\text{W}$), joka on päällä $5\\,\\text{min}$. Laite B on lamppu ($10\\,\\text{W}$). Muuta vain lampun käyttöaikaa $t_\\text{B}$ ja kirjaa simulaation lukemat vähintään kolmella käyttöajalla: yhdellä lampun energia $E_\\text{B}$ on pienempi kuin kuivaimen energia $E_\\text{A}$, yhdellä suurempi ja yhdellä yhtä suuri. Hienosäädä aikaa tarvittaessa nuolinäppäimillä minuutti kerrallaan. Katso myös kuvaajaa.",
       "initial": {
         "A": "kuivain",
         "tA": 5,
