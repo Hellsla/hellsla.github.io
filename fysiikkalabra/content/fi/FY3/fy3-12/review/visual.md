@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 31fe111c7441bb99
+CONTENT-HASH: bd7ff04fddd845c1
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] inquiry.json hook (stage-herata-390) — with "Maassa sama ero näkyy pienessä mittakaavassa" removed, the text jumps from the Moon's night to an Earth winter night — add a link, e.g. "Maassakin yöt jäähtyvät eri tavoin: kirkkaana talviyönä …".
+- [Minor] inquiry.json `tase`, figure fy3-12/balance (stage-tutki-390-2) — inside the card the labels are about 11–12 px at 390 px, smaller than in the theory — enlarge the labels in a narrow layout or let the figure use the card's full width.
+- [Minor] lesson.md Tiivistelmä, greenhouse bullet — "on noin +15 °C eikä … säteilylämpötila, noin −18 °C" sets two different quantities against each other in a heavy sentence — "… joten maanpinnan keskilämpötila on noin $+15\,{}^\circ\text{C}$. Yksinkertaisen mallin efektiivinen säteilylämpötila on noin $-18\,{}^\circ\text{C}$."
 
 ## Checked
-- batch delta review: fig-1…4 and 12…15-390, stage-herata-390, stage-ennusta-390, stage-sovella-390, stage-tarkista-390; the changed "Etsi virhe" choice/feedback is collapsed in the captures and was judged from the diff.
+- batch delta review: fig-1…5 and 13…16 at 390, fig-row-1280, stage-tutki-390-2/3 (new balance figure), theory-1280-1, changed prediction prompt and summary bullet rendered at 390.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

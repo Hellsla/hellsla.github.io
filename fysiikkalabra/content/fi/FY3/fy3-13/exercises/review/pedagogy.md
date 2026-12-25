@@ -1,14 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 96513eab08924a97
+CONTENT-HASH: bcb0a1febed14aef
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi/FY3/fy3-13/exercises/solutions.md:189 — the difference of two increases (6,6 − 4,0 kPa, four readings) is compared with the uncertainty of one difference (1,0 kPa) — write: "Yhden kasvun epävarmuus on enintään 1,0 kPa, joten kahden kasvun erotuksen epävarmuus on enintään 2,0 kPa. Ero 2,6 kPa on tätä suurempi."
-- content/fi/FY3/fy3-13/exercises/solutions.md:189 — two colons in one sentence — write: "Kyse ei siis ole hajonnasta vaan mallin rikkoutumisesta, eivätkä pisteet ole suoralla."
+- content/fi/FY3/fy3-13/exercises/exercises.json:367 — L3-01 says "seitsemän pisteen aineisto" without saying which — "kuin luvun esimerkin seitsemän pisteen aineisto (Δθ₀ = 18 °C)".
+- content/fi/FY3/fy3-13/exercises/solutions.md:146 — table-based solutions (also lines 160, 179, 198, 236) are headed "Kuvaajan lukeminen" — "Taulukon lukeminen".
+- content/fi/FY3/fy3-13/exercises/solutions.md:288 — "hyväksytään 5 %:n toleranssilla" is checker jargon in a graph-reading step — delete the sentence.
+- content/fi/FY3/fy3-13/exercises/exercises.json:7 — on a phone the text after the display formula starts with a comma (", missä θ") — "Paine noudattaa suoraa $$…$$ Tässä θ on lämpötila celsiusasteina."
+- content/fi/FY3/fy3-13/exercises/exercises.json:121 — L1-09 tolerance 0,04 accepts −263 °C for a table lookup — use 0,005.
 
 ## Checked
-- Delta: the leak argument now quantifies the change in the increases (2,6 kPa); the conclusion holds also against the 2,0 kPa bound.
-- Freezer extrapolation: "vain asteen osia" reads correctly and agrees with the short extrapolation argument.
-- Judged from the diff and solutions text; captures not opened.
+- Counts 9/10/5; levels fit; none repeats the worked example.
+- Slot goals practised: linear data, extrapolation, uncertainty, leak error.
+- Solutions followable step by step; answers agree with tasks.
+- L2-09/L2-10 figure gives the values, within tolerance, without the answer.
+- MC distractors are real misconceptions with repairing feedback.
+- Sampled 390 and 1280 captures: nothing clipped.

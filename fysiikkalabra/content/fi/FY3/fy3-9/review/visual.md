@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: aa9873f0b77dd199
+CONTENT-HASH: 0b040c07265c82f7
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json Koe 2 intro (exp-exp-2-390-1) — "Mihin kohtaan katkoviiva jatkaa suoran" is unidiomatic — "Mihin kohtaan $T$-akselia suoran katkoviivana piirretty jatke osuu, ja mikä lämpötila siinä on?"
 
 ## Checked
-- Delta: exp-exp-1-390-1 and -2, exp-exp-2-390-1 (new button instructions, italics render, labels match), fig-1 to fig-5-390 (changed iso-processes picture), example-390-1.
-- Contact sheets not opened.
+- batch delta review: fig-1…5 at 390, fig-row-1280, sim-390, theory-1280-2 (new T/K formula and its sentence), stage-selita-390-2.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

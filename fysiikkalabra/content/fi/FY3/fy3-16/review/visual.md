@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: c7d73edb57071729
+CONTENT-HASH: 171bc57a3e0f071f
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: top-390, intro-1280, stage-herata-390, open-tarkista-1280-2 to -4 (new task values, hints, solution, Vastaus).
-- Changed wrong-value feedback and the reflect prompt: judged from source.
+- batch delta review: fig-1…5 and 8…11 at 390, fig-row-1280, theory-1280-3, stage-herata-390; changed calculation (6285 J/K), summary bullets and exit answer rendered at 390. The changed Pohjatiedot item read from the diff only.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
