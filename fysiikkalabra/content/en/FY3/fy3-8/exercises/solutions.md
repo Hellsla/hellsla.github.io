@@ -114,7 +114,7 @@ So $\Delta l_\text{B} : \Delta l_\text{A} = 0.5 \cdot 3 = 1.5$, that is, the cha
 
 Estimate: if the coefficient is about $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, rod A lengthens by about $0.5\,\text{mm}$ and rod B by about $0.7\,\text{mm}$.
 
-The shorter rod lengthens more, because its temperature rises by three times as many kelvins even though its initial length is only half. The change would triple only if the rods were equally long.
+The shorter rod lengthens more, because its temperature change is three times as large, even though its initial length is only half. The change would triple only if the rods were equally long.
 
 ## fy3-8-L3-01
 **Given:** steel gear, diameter of the hole $d_0 = 75.000\,\text{mm}$ at the temperature $T_0 = 20\,{}^\circ\text{C}$, diameter of the axle $d = 75.090\,\text{mm}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (given in the problem)

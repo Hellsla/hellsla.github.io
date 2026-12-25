@@ -115,7 +115,7 @@ Siis $\Delta l_\text{B} : \Delta l_\text{A} = 0{,}5 \cdot 3 = 1{,}5$, eli pituud
 
 Arvio: jos kerroin on noin $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, sauva A pitenee noin $0{,}5\,\text{mm}$ ja sauva B noin $0{,}7\,\text{mm}$.
 
-Lyhyempi sauva pitenee enemmän, koska sen lämpötila nousee kolminkertaisesti, vaikka sen alkupituus on vain puolet. Kolminkertainen muutos saataisiin vain, jos sauvat olisivat yhtä pitkiä.
+Lyhyempi sauva pitenee enemmän, koska sen lämpötilan muutos on kolminkertainen, vaikka sen alkupituus on vain puolet. Kolminkertainen muutos saataisiin vain, jos sauvat olisivat yhtä pitkiä.
 
 ## fy3-8-L3-01
 **Annettu:** teräksinen hammaspyörä, reiän halkaisija $d_0 = 75{,}000\,\text{mm}$ lämpötilassa $T_0 = 20\,{}^\circ\text{C}$, akselin halkaisija $d = 75{,}090\,\text{mm}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)

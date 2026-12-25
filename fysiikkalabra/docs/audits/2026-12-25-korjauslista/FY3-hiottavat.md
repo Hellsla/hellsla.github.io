@@ -26,3 +26,9 @@ Samat muutokset englanniksi ja selkosuomeksi (selkosuomessa lisäksi fy3-1: "Kuu
 - fy3-11: tekstissä s, kuvassa Δs (kuvamuutos).
 - fy3-5: johtopäätöksen mallivastaus "noin neljäsosalla" ja Laskennan selitys "noin 3,5 kertaa hitaammin" (tiedekatselmoinnille).
 - Pedagogian rakennehuomiot (johtopäätös suljetussa laatikossa, ennusteiden järjestys) ja fy3-11:n "Kiertoprosessien teoriaa ei tällä kurssilla käsitellä" (B 321): ei muutettu.
+
+## Koordinaattorin päätös B 1081
+
+Korjattu (fi, en, fi-easy): fy3-14 ohje ("jos vettä riittää"), laskennan selitys ("ellei kaikki vesi jäädy"), vihje ("kirjattu"), oppitunti ("kaiken jään"), fy3-8 L2-03 ("lämpötilan muutos on kolminkertainen").
+
+Jätetään ennalleen: fy3-4 g:n maininta virhekäsityksessä ja palautteissa; fy3-5 "Kaasussa se mittaa"; fy3-7 "Siksi", "jään lämpötila" (L1-05, L2-09) ja raja 3 vs √10 (L1-10, fy3-8 L2-11); fy3-8 L2-07 10,4 vs 10,42 m; fy3-10 12-23 c 5,318 mol; fy3-4 5-24 "Annettu"-toisto; fy3-3 "1,5 sekunnin"; kokeen ja visuaaliraporttien pienet huomiot.
