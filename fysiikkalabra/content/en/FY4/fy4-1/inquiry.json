@@ -94,7 +94,7 @@
       "choices": [
         {
           "text": "The displacement of C is greater than that of A, because the position of C is greater than that of A.",
-          "feedback": "Something different happens in the model. In the values of the model each cart is displaced the same distance in $10\\,\\text{s}$: $20\\,\\text{m}$. Displacement is the change in position, and it does not depend on where the cart starts."
+          "feedback": "In the model, something different happens. In the values of the model each cart is displaced the same distance in $10\\,\\text{s}$: $20\\,\\text{m}$. Displacement is the change in position, and it does not depend on where the cart starts."
         },
         {
           "text": "The displacements of A and C are equal, and C stays $20\\,\\text{m}$ ahead of A in the positive direction all the time.",
@@ -107,7 +107,7 @@
         },
         {
           "text": "The position of C stays at $20\\,\\text{m}$, because $20\\,\\text{m}$ is the starting position of C.",
-          "feedback": "Something different happens in the model. In the values of the model the position of C grows every second. The number $20\\,\\text{m}$ is only the initial position; when the velocity is not zero, the position changes."
+          "feedback": "In the model, something different happens. In the values of the model the position of C grows every second. The number $20\\,\\text{m}$ is only the initial position; when the velocity is not zero, the position changes."
         }
       ]
     },
@@ -125,7 +125,7 @@
       "choices": [
         {
           "text": "The line of D rises towards the upper right, because velocity is always a positive number.",
-          "feedback": "Something different happens in the model. In the values of the model the position of D decreases: at the moment 0 it is at $30\\,\\text{m}$ and at $10\\,\\text{s}$ at the position 0. When the position decreases, the graph falls. The sign of the velocity tells the direction, and a negative velocity is possible."
+          "feedback": "In the model, something different happens. In the values of the model the position of D decreases: at the moment 0 it is at $30\\,\\text{m}$ and at $10\\,\\text{s}$ at the position 0. When the position decreases, the graph falls. The sign of the velocity tells the direction, and a negative velocity is possible."
         },
         {
           "text": "The line of D falls towards the lower right and does not cross the line of A, because the carts move in different directions.",
@@ -138,7 +138,7 @@
         },
         {
           "text": "The line of D is horizontal, because D is farther away and does not start moving straight away.",
-          "feedback": "Something different happens in the model. In the values of the model the position of D changes right from the beginning. A horizontal line would mean that the position does not change, that is the cart would be at rest."
+          "feedback": "In the model, something different happens. In the values of the model the position of D changes right from the beginning. A horizontal line would mean that the position does not change, that is the cart would be at rest."
         }
       ]
     },
