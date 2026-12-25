@@ -33,7 +33,7 @@ Se on hyötyä, koska lämmittimen hyödyksi on määritelty lämpö. Sama lämp
 ### Hyötysuhde kertoo hyödyn osuuden
 Hyötysuhde on hyötyenergian osuus laitteeseen otetusta energiasta. Hyötysuhde on enintään $100\,\%$, koska energia säilyy eikä hyötyä voi saada enemmän kuin energiaa otetaan. Todellisissa laitteissa se jää usein alle $100\,\%$, koska osa otetusta energiasta ei päädy määriteltyyn hyödylliseen käyttötarkoitukseen: se muuttuu esimerkiksi kitkassa tai johtimissa lämpöenergiaksi, joka leviää ympäristöön. Kun laitteen hyöty on muuta kuin lämpöä, hyötysuhde vaihtelee paljon: sähkömoottori pääsee noin $90\,\%$:iin, mutta lamppu ja polttomoottori jäävät selvästi alle $100\,\%$:n. Sähkölämmittimessä hyöty on itse lämpö: käytännössä kaikki sähköenergia muuttuu huonetta lämmittäväksi lämpöenergiaksi, joten hyötysuhde on lähes $100\,\%$. Ihanteellisen, häviöttömän laitteen hyötysuhde olisi $100\,\%$.
 
-Lämpövoimakoneen, kuten polttomoottorin, on aina luovutettava osa energiasta lämpönä ympäristöön, joten sen hyötysuhde jää selvästi alle $100\,\%$:n. Lämpöpumpun yhteydessä mainittu $300$–$400\,\%$ on lämpökerroin eikä hyötysuhde: pumppu siirtää lämpöä ulkoa, joten lämpöä saadaan enemmän kuin sähköä kuluu.
+Lämpövoimakoneen, kuten polttomoottorin, on aina luovutettava osa energiasta lämpönä ympäristöön, joten sen hyötysuhde jää selvästi alle $100\,\%$:n. Lämpöpumpulle joskus ilmoitettu $300$–$400\,\%$ on lämpökerroin eikä hyötysuhde: pumppu siirtää lämpöä ulkoa, joten lämpöä saadaan enemmän kuin sähköä kuluu.
 
 Laitteiden hyötysuhteet vaihtelevat paljon:
 

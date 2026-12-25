@@ -396,4 +396,18 @@ Hain "vain vettä", "asiakkaille käytettiin", "kertaa pienemmäksi" ja "vety" c
 
 ## Tarkistukset
 
-TARKISTUKSET
+- `check_lesson.py` fy2-1…fy2-8: kaikki läpi (rc 0). `practice.py check` FY2 ja FY2/koe läpi.
+- Katselmoinnit suomeksi (science, pedagogy, visual; luvut ja tehtäväsarjat): kaikki PASS, ei Blocking- eikä Major-löydöksiä.
+- Esimerkkikokeen katselmoinnit (kolme kieltä, PASS) arvioivat vain poistetun k6-osion, vaikka visuaalipaketti pyysi täyttä katselmointia; muuta koetta ei arvioitu uudelleen.
+- Selaimessa ei kokeiltu simulaatioita käsin. YTL:n julkaistuihin tehtäviin ei verrattu. Tilastoja ei verrattu lähteisiinsä.
+
+## Katselmointien viimeistelyhuomiot (Polish, ei korjattu: talon sääntö, ei uutta kierrosta)
+- fy2-1 exit-ticket.json: lelu- tai pikkuauton 1,2 kJ liike-energiaa on epärealistinen; inquiry.json ~361: ”Lämpöenergia on yhtä suuri” → lämpöenergian lisäys.
+- fy2-1 avauskuva: pompun lämpömerkit vihjaavat vastauksen (kuva hyväksytty, ei muutettu).
+- fy2-2 inquiry.json: ~204 ”muuttuu joka vaiheessa toiseen muotoon” ei sovi verkkovaiheeseen; ~314 sekava loppu ”(lopulta kaikki lämpöenergiaa)”; L3-04 ratkaisussa ”toe 42 GJ” menettää välin.
+- fy2-2 tikapuukuva: salaman viiteviiva ylittää sanan ”kiehautus” (kuvan muutos).
+- fy2-3 lesson.md ~255: ”kattaa … 12 h:ksi” ei ole idiomaattista.
+- fy2-4 lesson.md ~38 toistaa aiemman virkkeen (viittausvirhe ~36 korjattu).
+- fy2-6: ”teravattitunti” → ”terawattitunti” (tarkista); ”nimellisteho” ennen määritelmää; tehtävän ratkaisussa irrallinen ”Eli noin 7 GW.”; 1400 voimalaa ”tuhansien” suuruusluokkaa.
+- fy2-7: ”400. osaan”, ”256. osaan” näyttävät virkkeen lopulta; ”parikymmentä gigajoulea (noin 16 GJ)” on väljä; sähköverkkokuvan suurennuspainike peittää ”0,4 kV” 390 px:llä.
+- fy2-8 lesson.md ~111: polttoaineen hankinnasta puuttuu kaasun poraus; fy2-5 exercises.json ~249 ”kuivan puun” → ”ilmakuivan”.

@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 9f3abd85fe78d62e
+CONTENT-HASH: a183ae5a76fe2f16
 
-Delta over the previous PASS (319b8003295f6f38): only the fy2-k5 tick detail changed, one formula split into two $...$ parts before the ≈ sign for line wrapping; no number or word changed (git diff). Polish items kept; Checked lists the previous review.
+Delta over the previous PASS (9f3abd85fe78d62e): only the "Hyväksytään myös" section of fy2-k6 was removed from solutions.md (git diff). Polish items kept.
 
 ## Blocking
 - none
@@ -15,6 +15,5 @@ Delta over the previous PASS (319b8003295f6f38): only the fy2-k5 tick detail cha
 - tasks.json fy2-k6 table head 'at $3$' — write '03:00' (carried over).
 
 ## Checked
-- Delta review of the rasti criteria only (diff against main, read against tasks and solutions.md); the rest of the exam not rejudged.
-- k2-k7: each rewritten tick is one observable first-person item and its numbers and reasoning agree with the model answer; the split 2-point criteria (k2 a, k3 a and d, k4 b, k5 a and b, k6 c and d, k7 b and d) can be ticked separately and keep the point totals of the parts.
-- The English is natural first person and matches the fi ticks in meaning.
+- fy2-k6 against the removed section: part a asks for the share of domestic production, the model answer and the ticks use domestic production, and the common mistake "share calculated from consumption" is no longer contradicted by an accepted alternative.
+- The rest of the exam not rejudged.

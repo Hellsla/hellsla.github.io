@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: b65fde5f50d263f7
+CONTENT-HASH: 6921fb433da40d98
 
-Delta over the previous PASS (700394fe3b08ebcb): only the fy2-k5 tick detail changed, one formula split into two $...$ parts before the ≈ sign for line wrapping; no number or word changed (git diff). Polish items kept; Checked lists the previous review.
+Delta over the previous PASS (b65fde5f50d263f7): only the "Hyväksytään myös" section of fy2-k6 was removed from solutions.md (git diff). Polish items kept.
 
 ## Blocking
 - none
@@ -12,6 +12,5 @@ Delta over the previous PASS (700394fe3b08ebcb): only the fy2-k5 tick detail cha
 - tasks.json fy2-k2-d — the first tick needs about 4.3 kWh although the task asks for no number; 'heat in charger, cables and battery' would be enough (carried over).
 
 ## Checked
-- Delta review of the rasti criteria only (diff against main, read against tasks and solutions.md); the rest of the exam not rejudged.
-- k2-k7: each rewritten tick is one observable first-person item and its numbers and reasoning agree with the model answer; the split 2-point criteria (k2 a, k3 a and d, k4 b, k5 a and b, k6 c and d, k7 b and d) can be ticked separately and keep the point totals of the parts.
-- Selkokieli: the ticks use short sentences and familiar words; a sentence after 'Kirjoitin, että ...' still reads as part of the same item.
+- fy2-k6 against the removed section: part a asks for the share of domestic production, the model answer and the ticks use domestic production, and the common mistake "share calculated from consumption" is no longer contradicted by an accepted alternative.
+- The rest of the exam not rejudged.

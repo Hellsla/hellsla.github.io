@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 252d29ceb033cf63
+CONTENT-HASH: 3b3e6529df635d71
 
-Delta over the previous PASS (5223fd401f7c640b): only the fy2-k5 tick detail in tasks.json changed (one formula split into two $...$ parts before ≈ so it wraps on a phone; no number or word changed), checked with git diff. No new captures; the caller reports check_layout.py passing at 360 and 390 px. Checked and Scores below are from the previous review.
+Delta over the previous PASS (252d29ceb033cf63): only the "Hyväksytään myös" section of fy2-k6 was removed from solutions.md (git diff; the base reproduces the previous hash). The packet says full; by the caller's instruction only this change was judged. The k6 solution now ends with "Yleisiä virheitä" and task 7 follows cleanly, with no empty heading or gap. The k3 "Hyväksytään myös" section is untouched.
 
 ## Blocking
 - none
@@ -10,9 +10,8 @@ Delta over the previous PASS (5223fd401f7c640b): only the fy2-k5 tick detail in 
 - [Minor] tasks.json fy2-k6 c tick row (carried) — "loppu vaje" is a split compound — "loppuvaje".
 
 ## Checked
-- Tick criteria (rasti) for k2–k7: contact-1, -2, -3, -4 (390 px), page-390-16 at full size: rows and boxes consistent, no clipping or overflow.
-- fig-1-390 (monthly bar graph).
-- Not opened: contact-5 to -12 (incl. 1280 px).
+- Current Finnish captures: contact-4, page-390-43 (end of k6, start of task 7), contact-12 (1280 px), fig-1-390.
+- The other captures were not re-opened.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
