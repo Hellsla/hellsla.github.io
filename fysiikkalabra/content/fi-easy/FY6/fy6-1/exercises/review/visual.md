@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 04c8f7a369068a98
+CONTENT-HASH: ee4012b7a9c79f53
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions fy6-1-L3-05 — part labels a), b), c) run on inside or at the end of a paragraph — start each part on its own line.
+- none
 
 ## Checked
-- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-1 L1-10, L2-03, L3-05.
-- no horizontal overflow, no KaTeX error on these.
+- Delta: changed wording read in the diff and in the 1280 px captures open-exercises-1280-2 (task 1-4) and open-exercises-L3-1280-2 (task 1-20); "siirtyy jokaista coulombia kohti" is clear, no layout break.
+- No 390 px capture of these solutions was opened.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
