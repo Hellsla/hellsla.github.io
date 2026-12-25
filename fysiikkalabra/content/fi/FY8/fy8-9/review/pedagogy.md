@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3a0d9ecff56ab2ae
+CONTENT-HASH: aa5029d0537dcf91
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:164 — Koe 2 and Koe 3, which Ennuste 2 and the conclusion need, are folded under "Lisää tutkittavaa" on a phone — add `"core": true` to `koe-2`, so the small-sample run stays in view.
-- inquiry.json:359 — "Sovita aineistoon Graphical Analysis Pro -ohjelmassa funktio …" blocks a student without that program — "Sovita aineistoon Graphical Analysis Pro -ohjelmassa (tai muulla sovitusohjelmalla) funktio …".
-- lesson.md:56 — the source paragraph spends four sentences on the iodine-131 rounding — "Lähde: NNDC NuDat 3 -tietokanta, arvot pyöristetty kolmeen merkitsevään numeroon. Jodi-131:lle käytetään vakiintunutta arvoa $8{,}02\,\text{d}$."
+- content/fi/FY8/fy8-9/inquiry.json:268 — the series table no longer says what its cells are (the old header had $N$) — add before it "Taulukossa on jäljellä olevien ytimien määrä $N$ kussakin sarjassa."
+- content/fi/FY8/fy8-9/inquiry.json:378 — the answer no longer says why three figures — "**Vastaus:** $68{,}4\,\text{s}$, kolme merkitsevää numeroa kuten pulssimäärissä. Viimeiset numerot eivät ole varmoja: …".
 
 ## Checked
-- Path: randomness, half-life, activity, law, logarithm, fitting; the opening question is answered; slot goals only.
-- Predictions precede the experiments; seeded random series can refute each wrong option; locked variables are right.
-- Simulation at 390/1280 px: nuclei, graph, readout and boxes understandable.
-- Figures beside their text and legible; seven-stage example; graph task needs its figure and does not give the answer away.
-- Feedback repairs misconceptions; exit ticket tests the core; workload fits one lesson with optional parts.
-- Round: 1.
+- Delta only: decay sentence now separates alpha/beta from gamma decay; unpredictability and probability follow as before.
+- Model answer: the series table and the summary table agree with the former single table (all 20 counts).
+- Sovitus solution: "several per cent" uncertainty agrees with the 1.6 % difference from the literature value.

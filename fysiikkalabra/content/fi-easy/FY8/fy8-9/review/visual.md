@@ -1,12 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f5278ecaed002276
+CONTENT-HASH: fd8ff4f9564a9041
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] new task "Kuinka suuri näyte riittää?", model-answer table at 390 px: the N values stand one per line and the ranges break as "0,480 / – / 0,528"; split the five series into less width, e.g. drop the N column or make the table vertical.
+- [Minor] inquiry.json avoin-1, first table at 360 px: in the card layout the row labels are bare "100", "400", "1600" under "$N_0 = 20$"; make the headers "$N_0 = 100$", "$N_0 = 400$", "$N_0 = 1600$" if the 390 px table still fits.
+- [Minor] avoin-1, second table: the ranges wrap after the dash at 360 and 390 px; a narrower last header would let them stay on one line.
 - [Minor] theory-1280-2: the subheading "Aktiivisuus" stands about 100 px above its paragraph beside the Geiger photo (shared layout).
 
 ## Checked
-- batch delta review: round 1; contact-1, sim-390, sim-1280, stage-tutki-390-3, theory-1280-1 and -2, own 390 px capture of the opened model answer with its table.
+- Own captures of the opened avoin-1 model answer at 360 and 390 px (no KaTeX errors, no horizontal overflow, tables inside their box; at 360 the first table becomes five cards).
+- Own captures of the decay paragraph and the opened fit solution at 390 px; existing theory-1280-1 and -2.
+
+## Scores
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f6a9313abe4a076a
+CONTENT-HASH: 6c04c6eb60604dc4
 
 ## Blocking
 (none)
@@ -8,7 +8,7 @@ CONTENT-HASH: f6a9313abe4a076a
 (none)
 
 ## Checked
-- batch delta review: sim-390, sim-1280, theory-1280-3, fig-8-390, fig-10-390; own capture of the off-strip marker (absorption, 2480 nm: arrow beside the IR part, inside the canvas); wording read from the diff.
+- Round 2 delta: own captures of the absorption paragraph at 390 and 1280 px (390 opened); existing theory-1280-3 for layout. The new sentence reads clearly; nothing shifted.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
