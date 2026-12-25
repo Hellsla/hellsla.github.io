@@ -26,7 +26,7 @@ The cyclist's chain begins with the Sun. Radiation energy is stored in a plant a
   <foreignObject x="150" y="307.5" width="300" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{heat to the surroundings}$</div></foreignObject>
 </svg>
 
-At every step, part of the energy turns into thermal energy, which is transferred as heat to the surroundings and spreads out. Even so, no energy disappears: as stated in chapter *Forms of energy and conservation of energy*, there is the same amount of energy at the start and at the end of the chain. In the example in the figure, the $800\,\text{kJ}$ of the porridge is divided into motion and thermal energy, and the parts add up to the same amount as at the start. Thermal energy spreads so widely that it is no longer easy to put to use, and this is why energy seems to "run out".
+At every step of this chain, part of the energy turns into thermal energy, which is transferred as heat to the surroundings and spreads out. Even so, no energy disappears: as stated in chapter *Forms of energy and conservation of energy*, there is the same amount of energy at the start and at the end of the chain. In the example in the figure, the $800\,\text{kJ}$ of the porridge is divided into motion and thermal energy, and the parts add up to the same amount as at the start. Thermal energy spreads so widely that it is no longer easy to put to use, and this is why energy seems to "run out".
 
 <svg data-fig="sailyminen" viewBox="0 0 600 350" role="img" aria-label="Scale diagram (example): of the 800 kJ of chemical energy in the cyclist&#x27;s morning porridge, the muscles turn 200 kJ into motion and 600 kJ into thermal energy. The width of the arrows is proportional to the energy, and the combined width of the branches equals the width of the original arrow." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-2-sailyminen.webp" x="0" y="0" width="600" height="358.8" preserveAspectRatio="none"/>
@@ -176,7 +176,7 @@ Another mistake is to add energies in different units, for example $1.5\,\text{M
 
 ## Summary
 - Energy changes from one form to another in a chain, for example radiation, chemical energy, kinetic energy and thermal energy.
-- Energy is conserved (chapter *Forms of energy and conservation of energy*). At every step part of it turns into thermal energy, which is transferred as heat to the surroundings.
+- Energy is conserved (chapter *Forms of energy and conservation of energy*). In many real energy conversions, part of the energy turns into thermal energy, which is transferred as heat to the surroundings.
 - The unit of energy is the joule (J). Prefixes: $1\,\text{kJ} = 1000\,\text{J}$, $1\,\text{MJ} = 1000\,\text{kJ}$, $1\,\text{GJ} = 1000\,\text{MJ}$ and $1\,\text{TJ} = 1000\,\text{GJ}$.
 - A prefix is replaced by its value: $2.5\,\text{kJ} = 2.5 \cdot 1000\,\text{J}$. Energies are added in the same unit.
 - Everyday energies range from joules to terajoules, and they are compared using powers of ten.

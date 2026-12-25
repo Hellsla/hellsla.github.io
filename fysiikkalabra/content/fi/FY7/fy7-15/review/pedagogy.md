@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: e567af214f0f8c88
+CONTENT-HASH: 24f4f57c452596c1
 
 ## Blocking
+(none)
 
 ## Polish
-- `inquiry.json:45` (ennuste-kierto) — the option graphs use I : I_1, which is not yet defined. NYT: "Miten analysaattorin läpi tulevan valon intensiteetti muuttuu?" -> UUSI: add "Kuvaajissa $I_1$ on intensiteetti ensimmäisen kalvon jälkeen."
-- `lesson.md:153` — "Kuvassa" follows the two-film picture but means the next one. NYT: "Kuvassa keskimmäinen kalvo on vinossa" -> UUSI: "Seuraavassa kolmen kalvon kuvassa keskimmäinen kalvo on vinossa"
-- `inquiry.json:148` (koe-1) — the inert P2 slider stays active. NYT: locked ["n","theta1"] -> UUSI: ["n","theta1","theta2"]
-- `inquiry.json:548` (tarkistus-3) — the criterion scores the source of the value. NYT: "Luen kokeen 1 taulukosta, että $60^\circ$:n kulmalla läpi pääsee $12{,}5\,\%$." -> UUSI: "Kerron, että $60^\circ$:n kulmalla läpi pääsee $12{,}5\,\%$."
-- `lesson.md` second pysähdy and `inquiry.json:427` (esimerkki-lasit) — the same head-tilt question, so the Sovella task is mostly recall. UUSI: change the pysähdy to glare from a shop window (vertical surface).
+- `inquiry.json:60` — ”kaksi kolmasosaa eli 33,3 % lampun valosta” is confusing. NYT: ”jäljellä olisi kaksi kolmasosaa eli …” UUSI: ”analysaattorin läpi pääsisi kaksi kolmasosaa ensimmäisen kalvon läpi tulleesta valosta eli $33{,}3\,\%$ lampun valosta”.
+- `lesson.md:272` — the Pysähdy asks the same head-tilt question as the core task esimerkki-lasit, so that task is recall. Change the Pysähdy to glare from a shop window (vertical surface).
+- `lesson.md:440` (scene) — the phone-and-film illustration sits in the closed Tiivistelmä; move it beside ”Näytöt ja 3D-elokuvat”.
+- `lesson.md:363` — Brewster paragraph is long (about 140 words); split before ”Brewsterin kulmassa heijastuneen…”.
+- `inquiry.json:240` (koe-2) — called core in `contribution` but folded into Lisää tutkittavaa; consider `"core": true` if it should show (only two tasks show).
 
 ## Checked
-- Full read: lesson, inquiry, solutions, exit ticket.
-- Predictions precede the evidence; each can be refuted by its experiment.
-- Display measurement and line fit give data to act on; the fit figure does not state the gradient.
-- Worked example staged in seven steps.
-- Figures at 390 px legible; option graphs match their texts.
-- Simulation at 390 and 1280 px: controls, including P3, and readouts understandable.
+- Qualitative core path (one, two, three films; screen data; glare explanations) is followable; extension maths is marked.
+- Three predictions precede the evidence and each experiment can refute its own; prediction graphs legible and match their texts.
+- Seven-stage extension example.
+- Fit figure (rendered) is needed, readable within the tolerance and states no gradient; components, graph, Brewster figures legible.
+- Explain criteria are observable; exit ticket tests the core idea.
+- Captures at 390 px (and 1280 px in Finnish): sim controls and readouts understandable.
 - Hash unchanged at the end; exercises not judged.

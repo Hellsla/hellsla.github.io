@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 30e3e1804c520451
+CONTENT-HASH: fb0992e05e5c3a6c
 
 ## Blocking
 
 ## Polish
-- [Minor] Prior knowledge, Friction — writes $a = \mu g$, the lesson text $\mu_0$ — align at a later edit (for science: which is meant).
+- [Minor] content/en/FY4/fy4-11 sim-390 (unchanged) — two near-identical closed boxes, "Assumptions of the model and explanation" and "Assumptions of the model" — merge or rename them.
 
 ## Checked
-- Own 390 px Playwright captures of the built preview/ page (not rebuilt; packet captures stale, not used).
-- #kertaus: question, all three options and all three feedbacks, correct one included: KaTeX renders, the calculation breaks before the second equals sign, no overflow.
-- Opened prior-knowledge box.
-- Reworded braking-distance feedback (27.4 m to 165 m), opened: clear, fits.
-- Delta: recall question, that feedback, prior/meta line. Figures and theory not reopened (unchanged).
+- batch delta review: fig 1-6 at 390, sim-390, theory-1280-2..4 (a_max sentence, display and symbols render cleanly).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

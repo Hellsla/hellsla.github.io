@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: fdfc0ed93afdf0a3
+CONTENT-HASH: 01f2359fe4b41939
 
 ## Blocking
 
 ## Polish
-- (carried from the previous report, not re-checked) solutions.md L2-05, Annettu: "kärry kiihtyy tasaisesti" is listed as given, but the task does not say it. — Take it from the points lying close to a line.
-- (carried, not re-checked) exercises.json L1-06, option "Ylöspäin": "painon vastavoima" is a wrong name for the road's support force. — Name the support force in the feedback.
-- (carried, not re-checked) exercises.json L2-07: the feedback of "portit mittaavat nopeuden suoraan" does not correct that claim. — Add that the gates measure a time.
+- content/fi/FY4/fy4-2/exercises/solutions.md:181 (L3-04) — "se pienenee joka välillä" describes the interval means, but can be read as a fall inside each interval, which the new last sentence says the data cannot show — write "se pienenee väliltä toiselle".
+- content/fi/FY4/fy4-2/exercises/solutions.md:145 (L2-05; carried over) — "kärry kiihtyy tasaisesti" is listed as given, but per the earlier report the task does not say it — take it from the points lying close to a line.
+- exercises.json L1-06 and L2-07 (carried over, not re-checked) — L1-06 calls the road's support force "painon vastavoima"; the L2-07 feedback does not correct that light gates "measure velocity directly" — fix both feedbacks.
 
 ## Checked
-- Delta only: the Substitution row of L3-04 a is split into display rows. The four fractions, their results, the = and ≈ signs and the unit are the same as before the split.
-- Recomputed from the task table with unrounded velocities: 5.00; 3.61; 2.92; 2.36 m/s², which round to the values shown.
-- The same script: interval distances 10.0; 27.2; 40.3; 50.8 m, sum 128.3 m = the answer; the tolerance is unchanged.
-- Captures opened: none (the row's layout belongs to the visual review).
-- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the previous judgement stands; the items above are carried, not judged again.
+- Delta review: the changed lines were judged with their whole solutions and tasks; the other tasks stand on the previous PASS.
+- L3-04: the chord lies below the curve only if the slope also decreases inside the interval; the new text states this as an assumption, which is right.
+- L3-04 recomputed from the table: 5.00; 3.61; 2.92; 2.36 m/s²; 10.0 + 27.2 + 40.3 + 50.8 = 128.3 m.
+- L1-09: 24.79/9.81 = 2.527, √2.53 = 1.591, 2.02 s / 1.59 = 1.270 s, equal to the direct result 1.270 s.
+- Captures not opened (text change). Hash the same at the start and the end.

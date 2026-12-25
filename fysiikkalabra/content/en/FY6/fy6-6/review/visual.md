@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: aaf790048a834519
+CONTENT-HASH: f5220af54b1d159f
 
 ## Blocking
-- None.
 
 ## Polish
-- None.
 
 ## Checked
-- batch delta review (en): montage of the packet's listed figure captures at 390 px; diff as given in the batch packet.
+- batch delta review: fig 1-5 at 390, sim-390, fig-row-1280, theory-1280-1/2; changed feedback and prior card read from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 18c8869929ad0571
+CONTENT-HASH: ee47ce8f92569998
 
 ## Blocking
 
 ## Polish
-- [Minor] Pohjatiedot, Kitka — writes $a = \mu g$, the lesson text $\mu_0$ — align at a later edit (for science: which is meant).
+- [Minor] lesson.md "Hidastuvuus kitkasta": the colon after "a on pienempi:" leads into the formula for a_max; write "Näin saadaan suurin mahdollinen hidastuvuus. Jos jarrutat kevyemmin, a on pienempi. Suurin hidastuvuus on:" (the _max subscript keeps it unambiguous).
+- [Minor] sim-390 (pre-existing): the start-point ring covers the tick label 15; two similar model-assumption boxes are stacked.
 
 ## Checked
-- Own 390 px Playwright captures of the built preview/ page (not rebuilt; packet captures stale, not used).
-- #kertaus: question, all three options and all three feedbacks, correct one included: KaTeX renders, the calculation breaks before the second equals sign, no overflow.
-- Opened prior-knowledge box.
-- Side-impact crash-test photo and its corrected caption: legible, caption matches the picture.
-- Delta: recall question, caption, prior lines. Other figures and theory not reopened (unchanged).
+- batch delta review: sim-390, fig-1..6-390, fig-row-1280, theory-1280-2..4, stage-selita-390-5, text diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -144,7 +144,7 @@ fy4-11	296	s_\text{r} = v_0\,t_\text{r}	s_\text{r} = v_0\,t_\text{r}
 fy4-11	327	t_\text{j} = \frac{v_0}{a}	t_\text{b} = \frac{v_0}{a}					
 fy4-11	331	s_\text{j} = \frac{v_0^2}{2a}	s_\text{b} = \frac{v_0^2}{2a}					
 fy4-11	335	s_\text{p} = v_0\,t_\text{r} + \frac{v_0^2}{2a}	s_\text{stop} = v_0\,t_\text{r} + \frac{v_0^2}{2a}					
-fy4-11	342	a = \mu_0 g	a = \mu_0 g					
+fy4-11	342	a_\text{max} = \mu_0 g	a_\text{max} = \mu_0 g					
 fy4-11	349	F_\text{ka} = \frac{m\,\Delta v}{\Delta t}	F_\text{avg} = \frac{m\,\Delta v}{\Delta t}					
 fy4-11	422	s_\text{p} = s_\text{r} + s_\text{j}	s_\text{stop} = s_\text{r} + s_\text{b}					
 fy4-11	422	s_\text{p} = v_0\,t_\text{r} + \frac{v_0^2}{2a}	s_\text{stop} = v_0\,t_\text{r} + \frac{v_0^2}{2a}					

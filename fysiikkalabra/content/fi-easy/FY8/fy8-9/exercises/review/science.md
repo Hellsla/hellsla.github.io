@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 28091f8adfd339f9
+CONTENT-HASH: c666cd9e44d48b4b
 
 ## Blocking
 
 ## Polish
-- exercises.json:431, fy8-9-L2-11 — the given formula calls the number of all potassium atoms $N$, while $A = \lambda N$ needs the K-40 nuclei only — say that the formula gives the number of potassium atoms, or use $N_\text{K}$ (carried).
+- content/fi-easy/FY8/fy8-9/exercises/exercises.json, L2-11 — the given formula calls the number of all potassium atoms N, while A = λN needs only the K-40 nuclei — say so, or use another symbol (carried).
 
 ## Checked
-- Every line of the exercise set in the packet read, also the passages equal to the Finnish set. Hash the same at the start and the end.
-- All 22 numeric answers (L1, L2, L3) recomputed with an own script from the task data; they agree with answers.py and this language's exercises.json.
-- L2-11: 4433 Bq, so 10^4 Bq is the right order of magnitude.
-- Mistake values recomputed by hand and right; the table of L2-07 sums to 80.
-- L1-09: the figure code read; only graph C is right.
-- The simplified sentences keep the conditions of the decay law and the randomness of a single decay.
+- Judged: L3-05, its text and solution; the other tasks are unchanged and were not read again.
+- Independent processes: the remaining fractions multiply, so the exponents and the constants add; right, and the independence is stated. The solution's principle says the same as the task.
+- The formula follows from the lesson's N = N0 e^(-λt); no later-course physics, and it does not give the asked half-lives away.
+- Recomputed: T_eff = 3.065 d, T_bio = 4.96 d, 50.1 % by decay alone against 16.4 % measured, λ_bio = 0.140 1/d > λ_phys = 0.0864 1/d; all agree with the solution and the key.
+- The product of the two fractions gives 254, 162, 103 and 65.5 MBq; the table has 256, 161, 104 and 65.5 MBq.
+- Content hash the same at the start and the end.

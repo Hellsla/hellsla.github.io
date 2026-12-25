@@ -1,7 +1,7 @@
 ## fy6-6-L1-01
 **Given:** voltage $U = 5.0\,\text{V}$, current $I = 2.4\,\text{A}$
 **Find:** the charging power $P$ in watts
-**Principle:** Electric power is the product of voltage and current: the voltage tells how many joules one coulomb gives up, and the current how many coulombs pass per second. The formula holds for any device, including a charger.
+**Principle:** Electric power is the product of voltage and current: the voltage tells how many joules of electrical energy are transformed per coulomb passing through, and the current how many coulombs pass per second. The formula holds for any device, including a charger.
 **Formula:** $P = UI$
 **Conversions:** Not needed: $1\,\text{V} \cdot 1\,\text{A} = 1\,\text{W}$.
 **Substitution:** $P = 5.0\,\text{V} \cdot 2.4\,\text{A} = 12\,\text{W}$

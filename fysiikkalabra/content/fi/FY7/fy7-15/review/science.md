@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: a8ed4baa2b2f5b28
+CONTENT-HASH: 24f4f57c452596c1
 
 ## Blocking
 
 ## Polish
-- inquiry.json, `ennuste-kierto` (correct option), and lesson.md, Malusin laki — "aluksi hitaasti ja sitten nopeammin" leaves out that the decrease slows again near 90° — add "ja lopussa taas hitaammin". (Repeated.)
-- inquiry.json, `tarkistus-3`, last criterion — asks for reading the table, which the prompt does not; a calculated 12,5 % is also right — "Kerron kokeen 1 taulukon tai laskun perusteella, että …". (Repeated.)
+- inquiry.json:438 (`esimerkki-lasit`, last criterion) — the prompt gives no tilt angle, but the criterion wants a horizontal axis (exactly 90°); a smaller tilt also brings glare back — “läpäisysuunta kääntyy kohti vaakasuoraa, joten heijastuneella valolla on komponentti läpäisysuunnassa”, or give 90° in the prompt.
+- inquiry.json:76 (`ennuste-kierto`, step option) — "halving happens only in the first film", yet an analyser at 45° also halves (`ennuste-kolme` says so) — “Puolittuminen asennosta riippumatta tapahtuu vain ensimmäisessä kalvossa”.
+- inquiry.json:584 and 591 (`tarkistus-2`) — "laser light is already polarised" reads as general, while the theory says many lasers — “tämä laservalo”.
 
 ## Checked
-- Changed assertion (simState.d = 20 for θ1 = 170°, θ3 = 10°) is right: a transmission axis is a line, so 160° apart is the acute angle 20°; cos² 160° = cos² 20° = 0.883 and I3 = 44.15 % either way.
-- Run on this page: 170°/10° shows 20°, 180°/0° shows 0°, 0°/90° shows 90°, 0°/95° shows 85°; I3 and cos² agree with each. `test_sims.py fy7-15` passes.
-- No text, `calc` box or experiment contradicts the acute angle; the experiments with two films use 0–90°.
-- Read in full: lesson.md, inquiry.json, exit-ticket.json, sim.js.
-- Figures (rendered): four option graphs, cos² graph, components, Brewster, fit, three films, glare: directions and values agree with the text.
-- Recomputed: Malus shares, two- and three-film series, Brewster 53.1° and 56.3°, worked example 281.8 W/m², fit 360.7 lx, 14.6 lx and ±2.4 lx, lake 2.128 m, laser 2.066 mW, every listed mistake value.
-- Experiments: each locks the other parameters that matter and varies one; model limits are stated.
-- One correct option in each choice task; distractors and feedback right.
+- Fi text read in full: lesson.md, inquiry.json, exit-ticket.json, lesson-answers.py, sim.js.
+- Recomputed: two films 50; 46.65; 37.5; 25; 12.5; 3.35; 0 %; three films 0; 9.375; 12.5; 9.375; 0 %.
+- Recomputed: worked example 281.8 W/m²; Brewster 53.1° and 56.3°; lake 2.128 m; laser 2.066 mW; every listed mistake value.
+- Fit of the seven readings: slope 360.7 lx, uncertainty 2.4 lx, constant 14.6 lx; answer (361 ± 2) lx is justified.
+- Experiments 1–3: one parameter varied, the others locked; sim.js gives i1, i2, i3 as the feedback states; initial states seen in captures or code.
+- sim.js: I0/2, then Malus from the previous axis; amplitude as √I; ideal films and scale limits stated.
+- Choice tasks: exactly one correct option each; distractors wrong, feedback numbers right.
+- Figures: four option graphs, polariser, crossed films, three films (vector lengths 56, 48.5, 24 fit 30°), glare; Brewster angles and right angle; components at 35°.
+- Malus and Brewster are marked as extension; the core path is qualitative, as the scope requires.
