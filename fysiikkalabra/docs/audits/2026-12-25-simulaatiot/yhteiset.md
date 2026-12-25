@@ -1,6 +1,6 @@
 # Yhteiset osat (työjono 111.5, B 1034): näytteet ja tekstit opettajan hyväksyttäviksi
 
-Kohdat A ja B: opettaja hyväksyi 2026-12-25 (B 1035). Kohta C (demotila) odottaa hyväksyntää; se on haarassa omana committinaan, jonka voi perua. Kuvat: `kuvat/`.
+Kohdat A ja B hyväksyttiin 2026-12-25 (B 1035) ja kohta C (demotila) samoin (B 1036). Kuvat: `kuvat/`.
 
 ## A) Simulaatiokirjasto: haku ja suodattimet
 
@@ -18,6 +18,7 @@ Kohdat A ja B: opettaja hyväksyi 2026-12-25 (B 1035). Kohta C (demotila) odotta
 - fi ja selkosuomi: sarake-erotin `;`, desimaalipilkku. en: `,` ja desimaalipiste. UTF-8 ja BOM. Tiedoston nimi `ruukkilabra-<luku>-koe<n>-simuloitu.csv`.
 - Kokeet, joissa on `export`-avain (52.1, Graphical Analysis -muoto), säilyvät ennallaan. Sisällössä niitä ei vielä ole.
 - Kuva: `vienti-390.png`, `vienti-1280.png`.
+- Kapea näyttö: CSV-kuvake on viides painike. Jo ennestään viiden painikkeen kokeissa käytössä ollut tiiviimpi väli koskee nyt kaikkia kokeita, joten painikkeet pysyvät yhdellä rivillä. Kuva: `painikkeet-390-nyt-uusi.png`.
 
 ## C) Opettajan demonstraatiotila
 
