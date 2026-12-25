@@ -174,7 +174,7 @@ Väite, jonka mukaan liikemäärä osoittaa aina valittuun positiiviseen suuntaa
 **Kaava:** Impulssi on kuvaajan pinta-ala, $I = \Delta t \cdot \Sigma F$. Impulssiperiaatteesta $I = \Delta p = m\,\Delta v$, joten $\Delta v = \dfrac{I}{m}$
 **Muunnokset:** $\Delta t = 10\,\text{ms} = 0{,}010\,\text{s}$
 **Sijoitus:** $I = 0{,}010\,\text{s} \cdot 144{,}0\,\text{N} = 1{,}44\,\text{N}\cdot\text{s}$ ja $\Delta v = \dfrac{1{,}44\,\text{N}\cdot\text{s}}{0{,}50\,\text{kg}} = 2{,}88\,\text{m/s}$
-**Vastaus:** $2{,}9\,\text{m/s}$. Vastauksessa on kaksi merkitsevää numeroa, kuten massassa $0{,}50\,\text{kg}$ ja pyöristetyssä nopeudessa $1{,}50\,\text{m/s}$.
+**Vastaus:** $2{,}9\,\text{m/s}$. Vastauksessa on kaksi merkitsevää numeroa, kuten massassa $0{,}50\,\text{kg}$.
 **Järkevyys:** Kärryn nopeus on ennen törmäystä $-1{,}50\,\text{m/s}$ ja sen jälkeen $$\begin{aligned} &-1{,}50\,\text{m/s} + 2{,}88\,\text{m/s} \\ &= +1{,}38\,\text{m/s} \end{aligned}$$. Kärry kimpoaa siis takaisin hieman hitaammin kuin tuli. Se sopii kimmoisaan puskuriin, joka ei lisää kärryn nopeutta. Huippuvoima $36{,}5\,\text{N}$ on suurempi kuin keskimääräinen voima $\dfrac{1{,}44\,\text{N}\cdot\text{s}}{0{,}070\,\text{s}} \approx 21\,\text{N}$, kuten pitääkin.
 
 ## fy4-9-L3-04
