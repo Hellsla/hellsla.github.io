@@ -11,10 +11,11 @@ Nothing here is typed twice. Read from the presentation's HTML (so it cannot gro
 Written by hand on the <html> element of each presentation (the teacher's own words; this file only reads them):
   data-fi-title / data-en-title        the title                           data-fi-kortti / data-en-kortti      the text of the card
   data-fi-kysymys / data-en-kysymys    the central question                data-fi-yleisö / data-en-yleisö      the audience
-  data-kesto                           minutes, the presenter's estimate (not measured; the card says "arvio" / "estimate")
+  data-kesto                           minutes, the presenter's estimate (not measured; the card says "n." / "about")
   data-ryhma                           1, 2, 3: the three questions of the portfolio (GROUPS); 4: a presentation that answers none of them
 assets/shared/esitykset/index.html is the template of the page: the line <!--KORTIT--> is replaced by the cards. A new presentation needs its attributes and
-nothing else (a presentation not named in ORDER is listed last in its group). The Lue (read) button of a card is written for a presentation of kalvot.js (the reading mode is in it; work queue 87.4);
+nothing else (a presentation not named in ORDER is listed last in its group). Work queue 87.21 (teacher 2026-12-25): the card shows the title, the question, one
+row of minutes, slides and audience, and the buttons; the text of the card (kortti) and the date of the last change stay in esitykset.json only. The Lue (read) button of a card is written for a presentation of kalvot.js (the reading mode is in it; work queue 87.4);
 the two decks with an engine of their own have none yet. No fetch at run time: the cards are plain HTML, so the page works from file:// too."""
 import html, json, pathlib, re, subprocess, sys
 from html.parser import HTMLParser
@@ -38,10 +39,9 @@ ORDER = ["kielitietoinen-fysiikan-opetus", "flare", "ruukkilabran-pedagogiikka",
 FIELDS = ("title", "kortti", "kysymys", "yleisö")
 # The words of the card itself (fi, en).
 TXT = {
-    "present": ("Esitä", "Present"), "read": ("Lue", "Read"),
+    "present": ("Avaa esitys", "Open presentation"), "read": ("Lue tekstinä", "Read as text"),
     "slides": ("{n} diaa", "{n} slides"), "scenes": ("{n} kohtausta", "{n} scenes"),
-    "minutes": ("≈ {n} min (arvio)", "≈ {n} min (estimate)"), "audience": ("Yleisö: {s}", "Audience: {s}"),
-    "updated": ("päivitetty {d}", "updated {d}"),
+    "minutes": ("n. {n} min", "about {n} min"), "audience": ("Yleisö: {s}", "Audience: {s}"),
 }
 MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
 
@@ -134,11 +134,11 @@ def card(d):
     t = lambda key, **kw: lt(*(e(x.format(**{k: (e(v) if isinstance(v, str) else v) for k, v in kw.items()})) for x in TXT[key]))
     pre = "".join(f'<l-t lang="{l}"><img class="pre" src="{e(d["preview"][l])}" alt="" width="480" height="270" loading="lazy" decoding="async"></l-t>' for l in LANGS if l in d["preview"])
     meta = [t("minutes", n=d["minutes"]), t("scenes" if d["kind"] == "scenes" else "slides", n=d["slides"]),
-            lt(*(e(TXT["audience"][i].format(s=d["yleisö"][l])) for i, l in enumerate(LANGS))), "FI · EN" if d["langs"] == list(LANGS) else " · ".join(l.upper() for l in d["langs"])]
-    if d["updated"]: meta.append(lt(*(e(TXT["updated"][i].format(d=date_text(d["updated"], l))) for i, l in enumerate(LANGS))))
+            lt(*(e(TXT["audience"][i].format(s=d["yleisö"][l])) for i, l in enumerate(LANGS)))]
+    if d["langs"] != list(LANGS): meta.append(" · ".join(l.upper() for l in d["langs"]))      # said only when a language is missing: the lead says "all in Finnish and in English"
     btn = f'<a class="btn" href="{e(d["file"])}">{t("present")}</a>' + (f'<a class="btn alt" href="{e(d["file"])}?tila=lue">{t("read")}</a>' if d["read"] else "")
     return (f'<li class="card" id="{e(d["id"])}">{"<div class=pic>" + pre + "</div>" if pre else ""}<div class="txt"><h3>{lt(e(d["title"]["fi"]), e(d["title"]["en"]))}</h3>'
-            f'<p class="q">{lt(e(d["kysymys"]["fi"]), e(d["kysymys"]["en"]))}</p><p class="d">{lt(e(d["kortti"]["fi"]), e(d["kortti"]["en"]))}</p>'
+            f'<p class="q">{lt(e(d["kysymys"]["fi"]), e(d["kysymys"]["en"]))}</p>'
             f'<ul class="meta">{"".join("<li>" + m + "</li>" for m in meta)}</ul><p class="btns">{btn}</p></div></li>')
 
 
