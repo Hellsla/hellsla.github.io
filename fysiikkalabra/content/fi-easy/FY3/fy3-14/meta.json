@@ -32,5 +32,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-lampomaara": "Kun olomuoto ei muutu, lämpömäärä on $Q = cm\\Delta T$.",
+    "card:fy3-sekoituskoe": "Eristetyssä astiassa kuuman antama lämpö on yhtä suuri kuin kylmän saama.",
+    "card:fy3-ominaissulamislampo": "Kun puhdas aine sulaa vakiopaineessa, lämpötila ei muutu ja $Q = sm$."
+  }
 }

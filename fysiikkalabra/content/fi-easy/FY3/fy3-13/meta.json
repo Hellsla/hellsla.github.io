@@ -31,5 +31,12 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-kelvinasteikko": "Kelvinlämpötila on $T = \\theta + 273{,}15\\,\\text{K}$. Tässä $\\theta$ on celsiusasteina.",
+    "card:fy3-kaasun-paine": "Kaasun paine syntyy, kun hiukkaset törmäävät astian seinämiin.",
+    "card:fy1-kulmakerroin": "Pisteisiin sovitetun suoran kulmakerroin lasketaan kahdesta suoran pisteestä.",
+    "card:fy1-ekstrapolointi": "Ekstrapoloinnissa mittausten ulkopuolinen arvo on vain mallin ennuste.",
+    "card:fy1-mittausvirhe": "Mittausepävarmuus kertoo, kuinka tarkasti suora antaa nollakohdan."
+  }
 }

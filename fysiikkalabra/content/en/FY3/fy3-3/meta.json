@@ -17,5 +17,10 @@
     "absolute zero"
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-suoraan-verrannollisuus": "For directly proportional quantities the ratio $y/x$ is constant.",
+    "card:fy1-kulmakerroin": "The slope in a line equation is calculated from two points on the line.",
+    "card:fy1-ekstrapolointi": "Extending a line beyond the data is extrapolation: an estimate from the model."
+  }
 }

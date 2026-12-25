@@ -39,5 +39,9 @@
     }
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-suoraan-verrannollisuus": "Suoraan verrannollisten suureiden kuvaaja on suora, joka kulkee origon kautta.",
+    "card:fy1-kulmakerroin": "Suoran kulmakerroin lasketaan kahdesta suoran pisteestä."
+  }
 }

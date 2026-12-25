@@ -539,6 +539,16 @@
           "Täsmennys: kerrataan voiman mittaaminen voimamittarilla ja todetaan massan ja painon yhteys G = mg; voimaa ei käsitellä liiketilan muutoksen aiheuttajana"
         ],
         "prerequisites": [],
+        "prior": [
+          {
+            "to": "card:fy1-suoraan-verrannollisuus",
+            "use": "Jos suureet ovat suoraan verrannolliset, kuvaaja on origon kautta kulkeva suora."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Suoran kulmakerroin lasketaan kahdesta suoran pisteestä."
+          }
+        ],
         "sim": true,
         "glossary": [
           "voima",
@@ -559,6 +569,20 @@
         "prerequisites": [
           "fy3-1"
         ],
+        "prior": [
+          {
+            "to": "card:fy3-voima",
+            "use": "Voima kuvaa vuorovaikutuksen voimakkuutta, ja sen yksikkö on newton."
+          },
+          {
+            "to": "card:fy3-paino",
+            "use": "Kappaleen paino on $G = mg$, missä $g = 9{,}81\\,\\text{m/s}^2$."
+          },
+          {
+            "to": "card:fy1-tasainen-liike",
+            "use": "Tasaisessa liikkeessä nopeus on $v = s/t$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "työ",
@@ -576,6 +600,20 @@
           "Täsmennys: kaasusysteemin lämpötila, paine ja tilavuus liittyvät toisiinsa; mikromalli lämpötilalle; kelvinasteikko ja absoluuttinen nollapiste"
         ],
         "prerequisites": [],
+        "prior": [
+          {
+            "to": "card:fy1-suoraan-verrannollisuus",
+            "use": "Suoraan verrannollisilla suureilla suhde $y/x$ on vakio."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Suoran yhtälön kulmakerroin lasketaan kahdesta suoran pisteestä."
+          },
+          {
+            "to": "card:fy1-ekstrapolointi",
+            "use": "Suoran jatkaminen mittausalueen ulkopuolelle on ekstrapolointia, mallin arvio."
+          }
+        ],
         "sim": true,
         "glossary": [
           "systeemi",
@@ -597,6 +635,28 @@
         "prerequisites": [
           "fy3-3"
         ],
+        "prior": [
+          {
+            "to": "card:fy3-kelvinasteikko",
+            "use": "Kelvinlämpötila on $T = \\theta + 273{,}15\\,\\text{K}$ ($\\theta$ celsiusasteina)."
+          },
+          {
+            "to": "card:fy3-kaasun-paine",
+            "use": "Kaasun paine syntyy hiukkasten törmäyksistä astian seinämiin."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Mittauspisteisiin sovitetun suoran kulmakerroin lasketaan kahdesta suoran pisteestä."
+          },
+          {
+            "to": "card:fy1-ekstrapolointi",
+            "use": "Ekstrapoloidessa mittausalueen ulkopuolinen arvo on mallin ennuste."
+          },
+          {
+            "to": "card:fy1-mittausvirhe",
+            "use": "Mittausepävarmuus rajaa, kuinka tarkasti suora kertoo nollakohdan."
+          }
+        ],
         "sim": false,
         "glossary": [
           "absoluuttinen nollapiste",
@@ -615,6 +675,24 @@
         "prerequisites": [
           "fy3-1",
           "fy3-3"
+        ],
+        "prior": [
+          {
+            "to": "card:fy3-paino",
+            "use": "Vaakapinnalla levossa oleva kappale painaa pintaa painollaan $G = mg$."
+          },
+          {
+            "to": "card:fy1-tiheys",
+            "use": "Tiheys on $\\rho = m/V$, joten massa on $m = \\rho V$."
+          },
+          {
+            "to": "card:fy3-kaasun-paine",
+            "use": "Kaasun paine syntyy hiukkasten törmäyksistä pintaan."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Suoran yhtälössä kulmakerroin kertoo muutoksen syvyyden yksikköä kohti."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -636,6 +714,24 @@
           "fy3-2",
           "fy3-3"
         ],
+        "prior": [
+          {
+            "to": "card:fy3-mekaaninen-tyo",
+            "use": "Voiman tekemä työ on $W = Fs$, kun voima on liikkeen suuntainen."
+          },
+          {
+            "to": "card:fy3-joulen-koe",
+            "use": "Joulen kokeessa mekaaninen työ lämmitti vettä."
+          },
+          {
+            "to": "card:fy3-lampoliike",
+            "use": "Lämpötila kuvaa hiukkasten lämpöliikkeen voimakkuutta."
+          },
+          {
+            "to": "card:fy2-teho",
+            "use": "Tasaisella teholla siirtyvä energia on $E = P\\,t$."
+          }
+        ],
         "sim": false,
         "glossary": [
           "sisäenergia",
@@ -654,6 +750,28 @@
         ],
         "prerequisites": [
           "fy3-5"
+        ],
+        "prior": [
+          {
+            "to": "card:fy3-lampo",
+            "use": "Lämpö on energiaa, joka siirtyy lämpötilaeron vuoksi kuumemmasta kylmempään."
+          },
+          {
+            "to": "card:fy3-eristetty-systeemi",
+            "use": "Eristettyyn systeemiin ei siirry energiaa lämpönä eikä työnä."
+          },
+          {
+            "to": "card:fy3-energian-sailyminen",
+            "use": "Energia säilyy: eristetyn systeemin kokonaisenergia pysyy vakiona."
+          },
+          {
+            "to": "card:fy1-tiheys",
+            "use": "Nesteen massa saadaan tiheydestä: $m = \\rho V$."
+          },
+          {
+            "to": "card:fy2-kilowattitunti",
+            "use": "$1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$, kun lasketaan sähköenergiaa."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -674,6 +792,24 @@
         ],
         "prerequisites": [
           "fy3-6"
+        ],
+        "prior": [
+          {
+            "to": "card:fy3-lampomaara",
+            "use": "Kun olomuoto ei muutu, lämpömäärä on $Q = cm\\Delta T$."
+          },
+          {
+            "to": "card:fy3-lammitysteho",
+            "use": "Tasaisella lämmitysteholla siirtyy energia $Q = Pt$."
+          },
+          {
+            "to": "card:fy3-sisaenergia",
+            "use": "Sisäenergia on hiukkasten liike- ja vuorovaikutusenergioiden summa."
+          },
+          {
+            "to": "card:fy3-kaasun-paine",
+            "use": "Kaasun paine syntyy hiukkasten törmäyksistä seinämiin."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -696,6 +832,20 @@
           "fy3-6",
           "fy3-7"
         ],
+        "prior": [
+          {
+            "to": "card:fy3-lampomaara",
+            "use": "Kun olomuoto ei muutu, lämpömäärä on $Q = cm\\Delta T$."
+          },
+          {
+            "to": "card:fy3-sekoituskoe",
+            "use": "Eristetyssä astiassa kuuman luovuttama lämpö on yhtä suuri kuin kylmän saama."
+          },
+          {
+            "to": "card:fy3-ominaissulamislampo",
+            "use": "Puhtaan aineen sulaessa vakiopaineessa lämpötila ei muutu, ja $Q = sm$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "ominaissulamislämpö",
@@ -711,6 +861,20 @@
         ],
         "prerequisites": [
           "fy3-3"
+        ],
+        "prior": [
+          {
+            "to": "card:fy3-lampoliike",
+            "use": "Kun lämpötila nousee, hiukkasten lämpöliike voimistuu."
+          },
+          {
+            "to": "card:fy3-kelvinasteikko",
+            "use": "Lämpötilan muutos on yhtä suuri kelvineinä ja celsiusasteina."
+          },
+          {
+            "to": "card:fy1-tiheys",
+            "use": "Tiheys on $\\rho = m/V$: sama massa suuremmassa tilavuudessa on harvempaa."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -730,6 +894,28 @@
         "prerequisites": [
           "fy3-4",
           "fy3-8"
+        ],
+        "prior": [
+          {
+            "to": "card:fy3-paine",
+            "use": "Paine on $p = F/A$, kun $F$ on pintaa vastaan kohtisuora voima."
+          },
+          {
+            "to": "card:fy3-kaasun-paine",
+            "use": "Kaasun paine syntyy hiukkasten törmäyksistä seinämiin."
+          },
+          {
+            "to": "card:fy3-kelvinasteikko",
+            "use": "Kelvinlämpötila on $T = \\theta + 273{,}15\\,\\text{K}$ ($\\theta$ celsiusasteina)."
+          },
+          {
+            "to": "card:fy3-kokonaispaine",
+            "use": "Nesteessä syvyydellä $h$ kokonaispaine on $p = p_0 + \\rho g h$."
+          },
+          {
+            "to": "card:fy1-suoraan-verrannollisuus",
+            "use": "Suoraan verrannollisten suureiden kuvaaja $y = kx$ on origon kautta kulkeva suora."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -752,6 +938,28 @@
         "prerequisites": [
           "fy3-9"
         ],
+        "prior": [
+          {
+            "to": "card:fy3-boylen-laki",
+            "use": "Kun kaasun määrä ja lämpötila pysyvät samoina, $pV$ on vakio."
+          },
+          {
+            "to": "card:fy3-isobaarinen-muutos",
+            "use": "Kun paine ja määrä ovat vakiot, $V$ on suoraan verrannollinen kelvinlämpötilaan."
+          },
+          {
+            "to": "card:fy3-kaasun-paine",
+            "use": "Kaasun paine syntyy hiukkasten törmäyksistä seinämiin."
+          },
+          {
+            "to": "card:fy3-kelvinasteikko",
+            "use": "Kelvinlämpötila on $T = \\theta + 273{,}15\\,\\text{K}$ ($\\theta$ celsiusasteina)."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Jakolaskussa kymmenpotenssien eksponentit vähennetään: $10^{23} : 10^{21} = 10^{2}$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "ideaalikaasu",
@@ -771,6 +979,28 @@
         "prerequisites": [
           "fy3-5",
           "fy3-9"
+        ],
+        "prior": [
+          {
+            "to": "card:fy3-termodynamiikan-ensimmainen-paasaanto",
+            "use": "$\\Delta U = Q + W$, missä $W$ on kaasuun tehty työ."
+          },
+          {
+            "to": "card:fy3-mekaaninen-tyo",
+            "use": "Työ $W = Fs$ on myös $(s, F)$-kuvaajan ja $s$-akselin välinen pinta-ala."
+          },
+          {
+            "to": "card:fy3-paine",
+            "use": "Paineen aiheuttama voima pintaa vastaan on $F = pA$."
+          },
+          {
+            "to": "card:fy2-lampoarvo",
+            "use": "Polttoaineen energia on $E = Hm$, missä $H$ on lämpöarvo."
+          },
+          {
+            "to": "card:fy2-kilowattitunti",
+            "use": "$1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -792,6 +1022,28 @@
           "fy3-11",
           "fy3-6"
         ],
+        "prior": [
+          {
+            "to": "card:fy3-hyotysuhde",
+            "use": "Lämpövoimakoneen hyötysuhde on $\\eta = W/Q_1$."
+          },
+          {
+            "to": "card:fy3-lampovoimakone",
+            "use": "Lämpövoimakoneen energiatase on $Q_1 = W + Q_2$, missä $Q_2$ lähtee kylmempään."
+          },
+          {
+            "to": "card:fy3-lampomaara",
+            "use": "Veden lämmetessä sen saama lämpö on $Q = cm\\Delta T$."
+          },
+          {
+            "to": "card:fy2-teho",
+            "use": "Teho on energia aikaa kohti, $P = E : t$."
+          },
+          {
+            "to": "card:fy2-kilowattitunti",
+            "use": "Sähköenergiaa lasketaan kilowattitunteina: $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$."
+          }
+        ],
         "sim": false,
         "glossary": [
           "hyötysuhde",
@@ -809,6 +1061,28 @@
         ],
         "prerequisites": [
           "fy3-5"
+        ],
+        "prior": [
+          {
+            "to": "card:fy3-lampo",
+            "use": "Lämpö on lämpötilaeron vuoksi kuumemmasta kylmempään siirtyvää energiaa."
+          },
+          {
+            "to": "card:fy3-lampoliike",
+            "use": "Lämpötila kuvaa hiukkasten lämpöliikkeen voimakkuutta."
+          },
+          {
+            "to": "card:fy3-kelvinasteikko",
+            "use": "Lämpötilaero on yhtä suuri kelvineinä ja celsiusasteina."
+          },
+          {
+            "to": "card:fy2-teho",
+            "use": "Tasaisella teholla siirtyvä energia on $E = P\\,t$."
+          },
+          {
+            "to": "card:fy2-kilowattitunti",
+            "use": "$1\\,\\text{kWh}$ on energia, jonka $1\\,\\text{kW}$ siirtää tunnissa."
+          }
         ],
         "sim": false,
         "glossary": [
@@ -831,6 +1105,28 @@
           "fy3-6",
           "fy3-7",
           "fy3-12"
+        ],
+        "prior": [
+          {
+            "to": "card:fy3-lampomaara",
+            "use": "Kun olomuoto ei muutu, lämpömäärä on $Q = cm\\Delta T$."
+          },
+          {
+            "to": "card:fy3-ominaissulamislampo",
+            "use": "Sulattamiseen tarvitaan $Q = sm$, ja puhtaan aineen lämpötila pysyy samana."
+          },
+          {
+            "to": "card:fy3-ominaishoyrystymislampo",
+            "use": "Höyrystämiseen tarvitaan $Q = rm$."
+          },
+          {
+            "to": "fy3-12",
+            "use": "Seinän läpi johtuva teho on $P = UA\\Delta T$, kun lämpötilat pysyvät vakioina."
+          },
+          {
+            "to": "card:fy2-kilowattitunti",
+            "use": "$1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$."
+          }
         ],
         "sim": false,
         "glossary": []

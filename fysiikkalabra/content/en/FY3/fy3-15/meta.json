@@ -21,5 +21,12 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-hyotysuhde": "The efficiency of a heat engine is $\\eta = W/Q_1$.",
+    "card:fy3-lampovoimakone": "A heat engine's energy balance is $Q_1 = W + Q_2$; $Q_2$ goes to the colder side.",
+    "card:fy3-lampomaara": "When water warms up, the heat it takes is $Q = cm\\Delta T$.",
+    "card:fy2-teho": "Power is energy per time, $P = E : t$.",
+    "card:fy2-kilowattitunti": "Electrical energy is counted in kilowatt-hours: $1\\,\\text{kWh} = 3.6\\,\\text{MJ}$."
+  }
 }
