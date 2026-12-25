@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0471c4206702f700
+CONTENT-HASH: f8161fc82c0dd487
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- content/fi/FY3/fy3-8/exercises/solutions.md:117 (L2-03, not in the diff) — "lämpötila nousee kolminkertaisesti" can be read as the temperature itself tripling; the temperature change is three times as large — write "lämpötilan muutos on kolminkertainen" (the English version is already corrected).
 
 ## Checked
-- Delta review: read the changed lines with the whole solutions of L2-07, L3-04 and L3-05, the tasks L2-10, L3-04 and L3-05, and answers.py. The other tasks were not re-read.
-- The earlier Blocking item is fixed: the L2-10 link ends in 'sea-leve/' again and returned 200 when tested 2026-12-23; en and fi-easy have the same address. The page's content was not re-read.
-- L2-07 c): 10 mm / (12·10⁻⁶ · 80) = 10,42 m, a lower limit, so 10,5 m upwards is the safe side.
-- L3-04: 13,2 mm, at least 14 mm in whole millimetres; upper limit 18 mm; winter installation 25,2 mm > 15 mm.
-- L3-05: 75,9 mm; 75,9 mm / 20 K = 3,8 mm/K, so 'yhden kelvinin väli' is right; 77,8 mm without the bulb (+2,5 %); water 12,9 mm.
-- L2-10 c): 60 mm.
-- Hash the same at the start and the end.
+- Delta review: the changed lines were judged with their whole solutions and tasks; the other tasks stand on the previous PASS.
+- L2-02: γ ≈ 3α now has its condition (the same in every direction), as in the lesson brief; 36·10⁻⁶ · 2000 cm³ · 42 K = 3.024 cm³.
+- L3-01: even heating is the right condition for the hole to grow in the same proportion as the gear; 0.090 mm / (12·10⁻⁶ · 75.000 mm) = 100 K, T = 120 °C.
+- Captures not opened (text change). Hash the same at the start and the end.
