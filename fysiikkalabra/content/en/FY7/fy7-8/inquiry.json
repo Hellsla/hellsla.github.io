@@ -87,15 +87,15 @@
         {
           "text": "It falls to a quarter.",
           "correct": true,
-          "feedback": "This is just what happens in the model: at $200\\,\\text{kV}$ the current is $1000\\,\\text{A}$ and the loss $6.0\\,\\text{MW}$, at $400\\,\\text{kV}$ the current is $500\\,\\text{A}$ and the loss $1.5\\,\\text{MW}$. The current halves, and the power loss $P_\\text{h} = R I^2$ falls to a quarter."
+          "feedback": "This is exactly what happens in the model: at $200\\,\\text{kV}$ the current is $1000\\,\\text{A}$ and the loss $6.0\\,\\text{MW}$, at $400\\,\\text{kV}$ the current is $500\\,\\text{A}$ and the loss $1.5\\,\\text{MW}$. The current halves, and the power loss $P_\\text{h} = R I^2$ falls to a quarter."
         },
         {
           "text": "It becomes four times as large, because the power is $P = U^2 : R$.",
-          "feedback": "In the model, something else happens: the loss decreases from $6.0\\,\\text{MW}$ to $1.5\\,\\text{MW}$. In the expression $U^2 : R$ the voltage is the voltage across the resistor, but the transmission voltage is not across the resistance of the line. The loss of the line depends on the current: $P_\\text{h} = R I^2$."
+          "feedback": "In the model, something different happens: the loss decreases from $6.0\\,\\text{MW}$ to $1.5\\,\\text{MW}$. In the expression $U^2 : R$ the voltage is the voltage across the resistor, but the transmission voltage is not across the resistance of the line. The loss of the line depends on the current: $P_\\text{h} = R I^2$."
         },
         {
           "text": "It stays the same, because the transmitted power is the same.",
-          "feedback": "In the model, something else happens: the loss decreases from $6.0\\,\\text{MW}$ to $1.5\\,\\text{MW}$. The same power flows at a higher voltage with a smaller current, and it is the current that heats the line: $P_\\text{h} = R I^2$."
+          "feedback": "In the model, something different happens: the loss decreases from $6.0\\,\\text{MW}$ to $1.5\\,\\text{MW}$. The same power flows at a higher voltage with a smaller current, and it is the current that heats the line: $P_\\text{h} = R I^2$."
         }
       ]
     },

@@ -55,16 +55,16 @@
       "choices": [
         {
           "text": "Red, because it has the longest wavelength.",
-          "feedback": "In the model, something else happens: with an apex angle of $60^\\circ$ and an angle of incidence of $50^\\circ$, red is deviated by $38.4^\\circ$ and violet by $39.8^\\circ$. A long wavelength does not mean strong refraction: in glass the refractive index of red, $1.5143$, is the smallest, so red is refracted the least."
+          "feedback": "In the model, something different happens: with an apex angle of $60^\\circ$ and an angle of incidence of $50^\\circ$, red is deviated by $38.4^\\circ$ and violet by $39.8^\\circ$. A long wavelength does not mean strong refraction: in glass the refractive index of red, $1.5143$, is the smallest, so red is refracted the least."
         },
         {
           "text": "Violet, because its refractive index in glass is the greatest.",
           "correct": true,
-          "feedback": "This is just what happens in the model: at every apex angle the angle of deviation of violet is greater than that of red, for example $39.8^\\circ$ and $38.4^\\circ$ when the apex angle is $60^\\circ$. The refractive index of violet, $1.5302$, is greater than that of red, $1.5143$, so violet is refracted the most at both surfaces."
+          "feedback": "This is exactly what happens in the model: at every apex angle the angle of deviation of violet is greater than that of red, for example $39.8^\\circ$ and $38.4^\\circ$ when the apex angle is $60^\\circ$. The refractive index of violet, $1.5302$, is greater than that of red, $1.5143$, so violet is refracted the most at both surfaces."
         },
         {
           "text": "All colours are deviated equally; the prism only colours the edges of the light.",
-          "feedback": "In the model, something else happens: the angles of deviation of red and violet differ, and the difference grows with the apex angle from $0.53^\\circ$ to $4.4^\\circ$. The prism does not colour the light but separates the colours already present in white light, because the refractive index is different for different colours."
+          "feedback": "In the model, something different happens: the angles of deviation of red and violet differ, and the difference grows with the apex angle from $0.53^\\circ$ to $4.4^\\circ$. The prism does not colour the light but separates the colours already present in white light, because the refractive index is different for different colours."
         }
       ]
     },
@@ -202,11 +202,11 @@
           },
           {
             "text": "It increases all the time in the same proportion as the angle of incidence increases.",
-            "feedback": "In the model, something else happens: from an angle of incidence of $40^\\circ$ to $50^\\circ$ the angle of deviation decreases from $40.0^\\circ$ to $38.4^\\circ$ and only then increases. The angle of deviation has a minimum value."
+            "feedback": "In the model, something different happens: from an angle of incidence of $40^\\circ$ to $50^\\circ$ the angle of deviation decreases from $40.0^\\circ$ to $38.4^\\circ$ and only then increases. The angle of deviation has a minimum value."
           },
           {
             "text": "It stays the same, because the prism and its material do not change.",
-            "feedback": "In the model, something else happens: $\\delta_\\text{r}$ varies between $38.4^\\circ$ and $50.3^\\circ$. When the angle of incidence changes, $\\alpha_2$, $\\alpha_3$ and $\\alpha_4$ change too, and with them $\\delta = \\alpha_1 + \\alpha_4 - A$."
+            "feedback": "In the model, something different happens: $\\delta_\\text{r}$ varies between $38.4^\\circ$ and $50.3^\\circ$. When the angle of incidence changes, $\\alpha_2$, $\\alpha_3$ and $\\alpha_4$ change too, and with them $\\delta = \\alpha_1 + \\alpha_4 - A$."
           }
         ]
       },

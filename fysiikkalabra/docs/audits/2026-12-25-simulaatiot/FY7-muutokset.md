@@ -495,3 +495,13 @@ No test entries for the wording changes in the other chapters or for the avoin-1
 
 ## Pictures (docs/audits/2026-12-25-simulaatiot/kuvat, -nyt.png / -uusi.png)
 fy7-4-voimatunnus, fy7-5-nopeusnuoli, fy7-6-energiavarit, fy7-6-teoriakuva, fy7-7-kulma-asteikko, fy7-8-rajatapaus, fy7-9-hehku800, fy7-10-sama-aine.
+
+## Koordinaattorin korjaukset (B 910)
+| Kohta | NYT | UUSI |
+|---|---|---|
+| fy7-11 lukema (fi, selkosuomi) | Ulos pääsee {{k}} väriä seitsemästä. | Seitsemästä väristä ulos pääsee {{k}}. |
+| fy7-11 lukema (en) | {{k}} of the seven colours get out. | Colours that get out: {{k}} of 7. |
+| fy7-14 paljas lasi (d = 0) | lukemassa rivi "Matkaero 2nd = … eli 2nd : λ = …" | rivi poistettu (avain `lukemat_paljas`), testi `tests/sims/fy7-14.json` |
+| FY7:n englanninkieliset palautteet | In the model, something else happens / This is just what happens in the model | In the model, something different happens / This is exactly what happens in the model |
+
+Palautteiden sanamuoto on yhtenäistetty vain FY7:ssä; muiden kurssien tiedostoihin ei koskettu. Kuvapareissa fy7-11 ja fy7-14 näyttävät tätä edeltävän lukematekstin.

@@ -56,16 +56,16 @@
       "choices": [
         {
           "text": "When the plane of the coil is perpendicular to the field and the flux is greatest.",
-          "feedback": "In the model, something else happens: when the flux is greatest, $\\Phi = BA$, the voltage is $e = 0$. The flux is then at its turning point and hardly changes for a moment, and the voltage depends on the rate of change of the flux, not on the size of the flux."
+          "feedback": "In the model, something different happens: when the flux is greatest, $\\Phi = BA$, the voltage is $e = 0$. The flux is then at its turning point and hardly changes for a moment, and the voltage depends on the rate of change of the flux, not on the size of the flux."
         },
         {
           "text": "When the plane of the coil is parallel to the field and the flux is zero.",
           "correct": true,
-          "feedback": "This is just what happens in the model: when $\\Phi = 0$, the voltage is at its peak value $e_0$, for example $2.51\\,\\text{V}$ when $f = 2.0\\,\\text{Hz}$. The sides of the coil then move perpendicular to the field lines, and the flux changes fastest."
+          "feedback": "This is exactly what happens in the model: when $\\Phi = 0$, the voltage is at its peak value $e_0$, for example $2.51\\,\\text{V}$ when $f = 2.0\\,\\text{Hz}$. The sides of the coil then move perpendicular to the field lines, and the flux changes fastest."
         },
         {
           "text": "The voltage is equally large in every position, because the coil rotates steadily.",
-          "feedback": "In the model, something else happens: the voltage varies sinusoidally between $-e_0$ and $e_0$ and passes through zero twice in each revolution. The rotation is steady, but the flux changes at a different rate in different positions."
+          "feedback": "In the model, something different happens: the voltage varies sinusoidally between $-e_0$ and $e_0$ and passes through zero twice in each revolution. The rotation is steady, but the flux changes at a different rate in different positions."
         }
       ]
     },
@@ -83,16 +83,16 @@
       "choices": [
         {
           "text": "It stays the same; only the frequency of the voltage doubles.",
-          "feedback": "In the model, something else happens: at $1.0\\,\\text{Hz}$ the peak value is $1.26\\,\\text{V}$ and at $2.0\\,\\text{Hz}$ it is $2.51\\,\\text{V}$. The same change in flux takes place in half the time, so the rate of change and the voltage double."
+          "feedback": "In the model, something different happens: at $1.0\\,\\text{Hz}$ the peak value is $1.26\\,\\text{V}$ and at $2.0\\,\\text{Hz}$ it is $2.51\\,\\text{V}$. The same change in flux takes place in half the time, so the rate of change and the voltage double."
         },
         {
           "text": "It doubles, and the frequency of the voltage also doubles.",
           "correct": true,
-          "feedback": "This is just what happens in the model: the peak value rises from $1.26\\,\\text{V}$ to $2.51\\,\\text{V}$, and the period shortens from $1.0\\,\\text{s}$ to $0.50\\,\\text{s}$. The flux changes by the same amount in half the time, so $\\Delta\\Phi : \\Delta t$ doubles."
+          "feedback": "This is exactly what happens in the model: the peak value rises from $1.26\\,\\text{V}$ to $2.51\\,\\text{V}$, and the period shortens from $1.0\\,\\text{s}$ to $0.50\\,\\text{s}$. The flux changes by the same amount in half the time, so $\\Delta\\Phi : \\Delta t$ doubles."
         },
         {
           "text": "It quadruples, because both the change in flux and its speed double.",
-          "feedback": "In the model, something else happens: the peak value rises from $1.26\\,\\text{V}$ to $2.51\\,\\text{V}$, so it only doubles. The change in flux in one revolution is the same, from $BA$ to $-BA$; only the time in which it happens is halved."
+          "feedback": "In the model, something different happens: the peak value rises from $1.26\\,\\text{V}$ to $2.51\\,\\text{V}$, so it only doubles. The change in flux in one revolution is the same, from $BA$ to $-BA$; only the time in which it happens is halved."
         }
       ]
     },

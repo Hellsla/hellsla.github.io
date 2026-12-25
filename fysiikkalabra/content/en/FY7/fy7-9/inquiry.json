@@ -59,12 +59,12 @@
           "text": "The wavelength of the peak is halved.",
           "figure": "fy7-9/opt-peak-half",
           "correct": true,
-          "feedback": "This is just what happens in the model: at $3000\\,\\text{K}$ the peak is at $966\\,\\text{nm}$ and at $6000\\,\\text{K}$ at $483\\,\\text{nm}$. When the absolute temperature doubles, the wavelength of the peak is halved, so $\\lambda_\\text{max} T$ stays the same."
+          "feedback": "This is exactly what happens in the model: at $3000\\,\\text{K}$ the peak is at $966\\,\\text{nm}$ and at $6000\\,\\text{K}$ at $483\\,\\text{nm}$. When the absolute temperature doubles, the wavelength of the peak is halved, so $\\lambda_\\text{max} T$ stays the same."
         },
         {
           "text": "The wavelength of the peak doubles.",
           "figure": "fy7-9/opt-peak-double",
-          "feedback": "In the model, something else happens: the peak shifts from $966\\,\\text{nm}$ to $483\\,\\text{nm}$, that is, to shorter wavelengths. That is why a hotter body glows yellow and white instead of red: its radiation contains more short-wavelength light."
+          "feedback": "In the model, something different happens: the peak shifts from $966\\,\\text{nm}$ to $483\\,\\text{nm}$, that is, to shorter wavelengths. That is why a hotter body glows yellow and white instead of red: its radiation contains more short-wavelength light."
         },
         {
           "text": "The peak stays in the same place, the curve just rises higher.",
@@ -74,7 +74,7 @@
         {
           "text": "The wavelength of the peak decreases to a quarter.",
           "figure": "fy7-9/opt-peak-quarter",
-          "feedback": "In the model, something else happens: the peak shifts from $966\\,\\text{nm}$ to $483\\,\\text{nm}$, that is, to a half, not a quarter. The wavelength of the peak is inversely proportional to the absolute temperature."
+          "feedback": "In the model, something different happens: the peak shifts from $966\\,\\text{nm}$ to $483\\,\\text{nm}$, that is, to a half, not a quarter. The wavelength of the peak is inversely proportional to the absolute temperature."
         }
       ]
     },
@@ -97,7 +97,7 @@
         {
           "text": "The stone radiates mainly infrared, which the eye cannot see.",
           "correct": true,
-          "feedback": "This is just what happens in the model: at $300\\,\\text{K}$ the peak is at $9659\\,\\text{nm}$, that is, at about $9.7\\,\\mu\\text{m}$, and the share of visible light is negligibly small. A thermal camera sees this radiation."
+          "feedback": "This is exactly what happens in the model: at $300\\,\\text{K}$ the peak is at $9659\\,\\text{nm}$, that is, at about $9.7\\,\\mu\\text{m}$, and the share of visible light is negligibly small. A thermal camera sees this radiation."
         },
         {
           "text": "The stone radiates weak red light, which is visible in the dark.",

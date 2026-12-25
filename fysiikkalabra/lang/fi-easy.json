@@ -2500,7 +2500,7 @@
       "vesi": "vesi (ontto prisma)",
       "kuva_alt": "Pimennetty huone. Kapea valkoisen valon kimppu osuu lasiprismaan ja hajoaa väreiksi. Värit osuvat oikealla olevaan valkoiseen varjostimeen.",
       "lukemat": "<strong>Poikkeamakulmat: punainen $\\delta_\\text{p} = {{dp}}^\\circ$, violetti $\\delta_\\text{v} = {{dv}}^\\circ$</strong><br>Ero $\\Delta\\delta = {{dd}}^\\circ$<br>Taitekertoimet $n_\\text{p} = {{np}}$ ($656\\,\\text{nm}$), $n_\\text{v} = {{nv}}$ ($405\\,\\text{nm}$)",
-      "lukemat_tir": "<strong>Osa väreistä ei pääse ulos prisman toisesta pinnasta. Ne heijastuvat takaisin prismaan.</strong><br>Ulos pääsee {{k}} väriä seitsemästä.<br>Taitekertoimet $n_\\text{p} = {{np}}$ ($656\\,\\text{nm}$), $n_\\text{v} = {{nv}}$ ($405\\,\\text{nm}$)",
+      "lukemat_tir": "<strong>Osa väreistä ei pääse ulos prisman toisesta pinnasta. Ne heijastuvat takaisin prismaan.</strong><br>Seitsemästä väristä ulos pääsee {{k}}.<br>Taitekertoimet $n_\\text{p} = {{np}}$ ($656\\,\\text{nm}$), $n_\\text{v} = {{nv}}$ ($405\\,\\text{nm}$)",
       "lukemat_tir0": "<strong>Mikään väri ei pääse ulos prisman toisesta pinnasta. Valo heijastuu takaisin prismaan.</strong><br>Taitekertoimet $n_\\text{p} = {{np}}$ ($656\\,\\text{nm}$), $n_\\text{v} = {{nv}}$ ($405\\,\\text{nm}$)"
     },
     "fy7-12": {
@@ -2532,6 +2532,7 @@
       "aallonpituus": "Aallonpituus $\\lambda = {{l}}\\,\\text{nm}$",
       "selite": "Kalvon paksuus on suurennettu. Laatikossa on heijastuneen valkoisen valon väri.",
       "lukemat": "<strong>{{tila}}</strong><br>Matkaero $2nd = {{s}}\\,\\text{nm}$ eli $2nd : \\lambda = {{q}}$<br>Aallon kääntäviä heijastuksia: ${{m}}$<br>Heijastuva osuus $R = {{R}}\\,\\%$, kun $\\lambda = {{l}}\\,\\text{nm}$",
+      "lukemat_paljas": "<strong>{{tila}}</strong><br>Aallon kääntäviä heijastuksia: ${{m}}$<br>Heijastuva osuus $R = {{R}}\\,\\%$, kun $\\lambda = {{l}}\\,\\text{nm}$",
       "tila_vahvistava": "Aallot 1 ja 2 samassa vaiheessa: vahvistava interferenssi",
       "tila_heikentava": "Aallot 1 ja 2 vastakkaisessa vaiheessa: heikentävä interferenssi",
       "tila_osittain": "Aallot 1 ja 2 osittain eri vaiheessa",

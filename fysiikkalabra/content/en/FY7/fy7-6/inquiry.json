@@ -55,16 +55,16 @@
       "choices": [
         {
           "text": "The falling time is the same in all the tubes, because the magnet does not attract copper or aluminium.",
-          "feedback": "In the model, something else happens: in the plastic tube the falling time is $0.45\\,\\text{s}$, in the aluminium tube $4.24\\,\\text{s}$ and in the copper tube $6.68\\,\\text{s}$. The magnet does not attract the metal, but a moving magnet changes the flux through the cross-section of the tube, and the eddy currents induced in the wall brake it."
+          "feedback": "In the model, something different happens: in the plastic tube the falling time is $0.45\\,\\text{s}$, in the aluminium tube $4.24\\,\\text{s}$ and in the copper tube $6.68\\,\\text{s}$. The magnet does not attract the metal, but a moving magnet changes the flux through the cross-section of the tube, and the eddy currents induced in the wall brake it."
         },
         {
           "text": "In the metal tubes the magnet falls more slowly than in the plastic tube, and most slowly in the copper tube.",
           "correct": true,
-          "feedback": "This is just what happens in the model: $0.45\\,\\text{s}$ in the plastic tube, $4.24\\,\\text{s}$ in the aluminium tube and $6.68\\,\\text{s}$ in the copper tube. Eddy currents appear in the wall of a metal tube and brake the magnet, and in copper, which conducts better, the currents and the braking are greater."
+          "feedback": "This is exactly what happens in the model: $0.45\\,\\text{s}$ in the plastic tube, $4.24\\,\\text{s}$ in the aluminium tube and $6.68\\,\\text{s}$ in the copper tube. Eddy currents appear in the wall of a metal tube and brake the magnet, and in copper, which conducts better, the currents and the braking are greater."
         },
         {
           "text": "In the metal tubes the magnet falls more slowly than in the plastic tube, and most slowly in the aluminium tube, because aluminium is lighter.",
-          "feedback": "In the model, something else happens: in the aluminium tube the falling time is $4.24\\,\\text{s}$, in the copper tube longer, $6.68\\,\\text{s}$. It is not the mass of the tube that brakes the magnet but the eddy currents induced in the wall. Copper conducts better, so the currents and the braking are greater in it."
+          "feedback": "In the model, something different happens: in the aluminium tube the falling time is $4.24\\,\\text{s}$, in the copper tube longer, $6.68\\,\\text{s}$. It is not the mass of the tube that brakes the magnet but the eddy currents induced in the wall. Copper conducts better, so the currents and the braking are greater in it."
         }
       ]
     },
@@ -82,16 +82,16 @@
       "choices": [
         {
           "text": "It hardly changes, because the tube still contains almost as much copper.",
-          "feedback": "In the model, something else happens: in the intact copper tube the falling time is $6.68\\,\\text{s}$, in the slit tube only $0.82\\,\\text{s}$. The eddy currents circulate around the tube, and the slit cuts their path. What matters is not the amount of copper but whether the current can go round a closed loop."
+          "feedback": "In the model, something different happens: in the intact copper tube the falling time is $6.68\\,\\text{s}$, in the slit tube only $0.82\\,\\text{s}$. The eddy currents circulate around the tube, and the slit cuts their path. What matters is not the amount of copper but whether the current can go round a closed loop."
         },
         {
           "text": "It becomes much shorter, because the slit cuts the currents that circulate around the tube.",
           "correct": true,
-          "feedback": "This is just what happens in the model: the falling time shortens from $6.68\\,\\text{s}$ to $0.82\\,\\text{s}$, but it is still about twice that of the plastic tube, $0.45\\,\\text{s}$, because smaller eddy currents still circulate in the wall around the slit. An eddy current needs a closed loop. For the same reason the iron core of a transformer is built from insulated laminations."
+          "feedback": "This is exactly what happens in the model: the falling time shortens from $6.68\\,\\text{s}$ to $0.82\\,\\text{s}$, but it is still about twice that of the plastic tube, $0.45\\,\\text{s}$, because smaller eddy currents still circulate in the wall around the slit. An eddy current needs a closed loop. For the same reason the iron core of a transformer is built from insulated laminations."
         },
         {
           "text": "It becomes longer, because more currents appear at the edges of the slit and brake the magnet.",
-          "feedback": "In the model, something else happens: the falling time shortens from $6.68\\,\\text{s}$ to $0.82\\,\\text{s}$. Only small currents circulate at the edges of the slit; the large eddy current that circulated around the tube is cut, because the current cannot cross the slit."
+          "feedback": "In the model, something different happens: the falling time shortens from $6.68\\,\\text{s}$ to $0.82\\,\\text{s}$. Only small currents circulate at the edges of the slit; the large eddy current that circulated around the tube is cut, because the current cannot cross the slit."
         }
       ]
     },

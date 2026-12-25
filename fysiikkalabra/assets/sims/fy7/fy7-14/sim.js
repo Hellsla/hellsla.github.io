@@ -70,7 +70,7 @@ new p5((p) => {
   p.draw = () => {
     const st = state();
     lD.html(__('paksuus', { d: tx(st.d, 0) })); lL.html(__('aallonpituus', { l: tx(st.lam, 0) }));
-    readout.html(__('lukemat', { tila: __('tila_' + st.kind), s: tx(st.s, 1), q: tx(st.q, 2), m: String(st.shifts), R: tx(st.R, 2), l: tx(st.lam, 0) }));
+    readout.html(__(st.kind === 'paljas' ? 'lukemat_paljas' : 'lukemat', { tila: __('tila_' + st.kind), s: tx(st.s, 1), q: tx(st.q, 2), m: String(st.shifts), R: tx(st.R, 2), l: tx(st.lam, 0) }));
     const cw = document.getElementById('sim-root').clientWidth || 600, k = Math.max(1, 600 / cw);
     const narrow = cw < 500, Hc = narrow ? 960 : 400;
     if (p.__H !== Hc) { p.__H = Hc; p.resizeCanvas(600, Hc); setTimeout(() => p.redraw(), 0); return; }

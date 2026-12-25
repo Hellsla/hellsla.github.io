@@ -238,5 +238,12 @@
   "tol": 0,
   "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S,'pinnoite'); I(R[0],100);",
   "note": "a coating, d = 100 nm: two reflected waves"
+ },
+ {
+   "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S,'pinnoite'); I(R[0],0);",
+   "expr": "(() => { const r=document.querySelector('#sim-root .readout').textContent; return !/2nd|Matkaero|Path difference/.test(r) ? 1 : 0 })()",
+   "expected": 1,
+   "tol": 0,
+   "note": "bare glass: the readout has no path difference row"
  }
 ]
