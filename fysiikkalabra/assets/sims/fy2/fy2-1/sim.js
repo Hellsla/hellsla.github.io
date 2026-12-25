@@ -60,7 +60,8 @@ new p5((p) => {
   };
   const idx = (t) => Math.max(0, Math.min(N, Math.round(t / DT)));
   function whole(a) {                                              // whole joules that add up to the whole-joule total (largest remainder)
-    const tot = Math.round(a[0] + a[1] + a[2]), fl = a.map(Math.floor);
+    // the total is that of the start energy, not of the integrated sum, which can sit 0,003 J either side of a half joule
+    const tot = Math.round(Math.round(run.e0 * 1000) / 1000), fl = a.map(Math.floor);
     let rest = tot - fl[0] - fl[1] - fl[2];
     a.map((v, i) => [v - fl[i], i]).sort((u, v) => v[0] - u[0]).forEach(([, i]) => { if (rest > 0) { fl[i]++; rest--; } });
     return fl;
