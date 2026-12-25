@@ -183,9 +183,9 @@ def ylos():
     while rising it adds to the weight and while falling it subtracts from it; the net force (hollow green) is drawn apart."""
     f = Fig("fy414-ylos", 430, "Kaksi tilannetta, mittakaavassa: suoraan ylös heitetty pallo, kun ilmanvastusta ei jätetä huomiotta. Ylhäällä "
             "tilannekuvat ja alhaalla voimakuviot, joissa pallo on suorakulmio. Vasemmalla pallo nousee: sininen nopeusnuoli ylös. "
-            "Voimakuviossa paino G keskipisteestä alas ja ilmanvastus F_v yläpinnasta alas. Erillään vihreä ontto kokonaisvoiman nuoli "
+            "Voimakuviossa paino G keskipisteestä alas ja ilmanvastus F_v ylhäältä alas yläpintaan asti. Erillään vihreä ontto kokonaisvoiman nuoli "
             "alas, painoa pidempi, ja oranssi kiihtyvyysnuoli alas. Oikealla pallo putoaa takaisin: nopeusnuoli alas. Voimakuviossa "
-            "paino alas ja ilmanvastus alapinnasta ylös. Kokonaisvoiman nuoli alas on painoa lyhyempi, ja kiihtyvyysnuoli on lyhyempi kuin vasemmalla.")
+            "paino alas ja ilmanvastus alhaalta ylös alapintaan asti. Kokonaisvoiman nuoli alas on painoa lyhyempi, ja kiihtyvyysnuoli on lyhyempi kuin vasemmalla.")
     f.line(14, 160, 586, 160, RULE, 1.5, "6 6"); f.line(300, 36, 300, 420, RULE_LIGHT, 1.5, "4 6")
     _rise(f, 0, r"\text{nousee}", True)
     _rise(f, 300, r"\text{putoaa}", False)
@@ -279,9 +279,9 @@ def _select(name, desc, wrong=None, mode="right"):
     return f.svg()
 
 
-def valitse_a(): return _select("a", RISE + " ja ilmanvastus F_v yläpinnasta alas.")
-def valitse_b(): return _select("b", RISE + " ja ilmanvastus F_v alapinnasta ylös.", wrong="the air resistance points up, against the weight, not against the velocity", mode="up")
-def valitse_c(): return _select("c", RISE + ", ilmanvastus F_v yläpinnasta alas ja lisäksi voima F yläpinnasta ylös.", wrong="an invented force F along the motion: the hand no longer touches the ball", mode="extra")
+def valitse_a(): return _select("a", RISE + " ja ilmanvastus F_v ylhäältä alas yläpintaan asti.")
+def valitse_b(): return _select("b", RISE + " ja ilmanvastus F_v alhaalta ylös alapintaan asti.", wrong="the air resistance points up, against the weight, not against the velocity", mode="up")
+def valitse_c(): return _select("c", RISE + ", ilmanvastus F_v ylhäältä alas yläpintaan asti ja lisäksi voima F yläpinnasta ylös.", wrong="an invented force F along the motion: the hand no longer touches the ball", mode="extra")
 def valitse_d(): return _select("d", RISE + ". Muita nuolia ei ole.", wrong="the air resistance is missing although it is not neglected", mode="missing")
 
 
@@ -290,7 +290,7 @@ def malli_alas():
     m, Fv = 0.40, 6.0
     G = m * g; ay = (Fv - G) / m
     f = Fig("fy414-malli-alas", 250, "Mallikuvio: pallo on heitetty suoraan alas nopeammin kuin sen rajanopeus, ja se hidastuu. Kuviossa on "
-            "vain pallo suorakulmiona. Keskipisteestä paino G alas ja alapinnasta ilmanvastus F_v ylös, selvästi painoa pidempänä. "
+            "vain pallo suorakulmiona. Keskipisteestä paino G alas ja ilmanvastus F_v alhaalta ylös alapintaan asti, selvästi painoa pidempänä. "
             "Erillään sininen nopeusnuoli alas ja oranssi kiihtyvyysnuoli ylös.")
     cx, cy, w, h = 250, 90, 100, 46                              # the drawing fills the figure: no empty band above it
     d = FBD(f, 18.0, body=(cx, cy, w, h), m=m, a=(0, ay))
@@ -374,10 +374,10 @@ def _steady(name, desc, mode):
 
 
 SKY = "Vaihtoehto: hyppääjän voimakuvio, hyppääjä suorakulmiona, ja sen vieressä sininen nopeusnuoli alas. Paino G alkaa keskipisteestä ja osoittaa alas"
-def check_equal(): return _steady("equal", SKY + ", ja ilmanvastus F_v alkaa alapinnasta ja osoittaa ylös; nuolet ovat yhtä pitkät.", "equal")
+def check_equal(): return _steady("equal", SKY + ", ja ilmanvastus F_v osoittaa ylös ja päättyy alapintaan; nuolet ovat yhtä pitkät.", "equal")
 def check_weight(): return _steady("weight", SKY + ". Muita nuolia ei ole.", "weight")
-def check_more(): return _steady("more", SKY + ", ja ilmanvastus F_v alkaa alapinnasta ja osoittaa ylös; se on painoa pidempi.", "more")
-def check_extra(): return _steady("extra", SKY + ", ilmanvastus F_v alapinnasta ylös yhtä pitkänä kuin paino, ja lisäksi voima F alapinnasta alas, noin kuusikymmentä prosenttia painon pituudesta.", "extra")
+def check_more(): return _steady("more", SKY + ", ja ilmanvastus F_v osoittaa ylös ja päättyy alapintaan; se on painoa pidempi.", "more")
+def check_extra(): return _steady("extra", SKY + ", ilmanvastus F_v alhaalta ylös alapintaan asti yhtä pitkänä kuin paino, ja lisäksi voima F alapinnasta alas, noin kuusikymmentä prosenttia painon pituudesta.", "extra")
 
 
 FIGURES = {"hero": hero, "pudotus": pudotus, "vt": vt, "ylos": ylos, "varjo": varjo, "esimerkki": esimerkki,
