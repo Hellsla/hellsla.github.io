@@ -175,7 +175,7 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Conclusion",
-      "prompt": "Use the graph and the table to explain two things. What does the reading of a scale in a lift depend on? Why is the sled from the steep slope faster at the foot but still stops as far from the top as the sled from the gentle slope?",
+      "prompt": "Use the graph and the table to explain two things. What does the reading of a scale in a lift depend on? Why is the sled from the steep slope faster at the foot but still stops as far from the top as the sled from the gentle slope? Also say whether the numbers are model values or measured results.",
       "criteria": [
         "The answer says that a scale measures the normal force and that the reading is larger than the weight when the acceleration points up and smaller when it points down, but at a steady speed the same as at rest.",
         "The answer uses numbers from the graph, for example $650\\,\\text{N}$ at the start and about $589\\,\\text{N}$ at a steady speed.",

@@ -437,7 +437,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Using your simulation readings, explain how the stopping distance depends on speed and why a speed $10\\,\\text{km/h}$ higher can turn a stop into a collision at a surprisingly high speed.",
+      "prompt": "Using your simulation readings, explain how the stopping distance depends on speed and why a speed $10\\,\\text{km/h}$ higher can turn a stop into a collision at a surprisingly high speed. Also say whether the numbers are model values or measured results.",
       "criteria": [
         "The answer separates the reaction distance and the braking distance and says that the reaction distance doubles and the braking distance quadruples when the speed doubles.",
         "The answer uses your own numbers, for example $s_\\text{b}$ $10.7\\,\\text{m}$ and $42.9\\,\\text{m}$ at the speeds $50$ and $100\\,\\text{km/h}$.",

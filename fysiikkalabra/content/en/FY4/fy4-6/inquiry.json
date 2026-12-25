@@ -239,7 +239,7 @@
       "type": "explain",
       "optional": true,
       "title": "Design your own experiment",
-      "prompt": "Investigate what the acceleration of a sliding box depends on. Choose one quantity to change yourself: the angle, the mass or the surfaces. Decide which values you keep the same and which three values you try. Make sure that the box slides in every trial. Record the accelerations in a table. What can you conclude about the effect of the quantity you chose, and what can you not conclude from this experiment?",
+      "prompt": "Investigate what the acceleration of a sliding box depends on. Choose one quantity to change yourself: the angle, the mass or the surfaces. Decide which values you keep the same and which three values you try. Make sure that the box slides in every trial. Record the accelerations in a table. What can you conclude about the effect of the quantity you chose, and what can you not conclude from this experiment? Also say whether the numbers are model values or measured results.",
       "criteria": [
         "The answer changes one quantity at a time and says which values are kept the same.",
         "The answer chooses values so that the box slides in every trial and records three accelerations.",

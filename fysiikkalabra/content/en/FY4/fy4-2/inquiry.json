@@ -304,7 +304,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Write a conclusion from experiments 1 and 2: what does acceleration tell you about velocity, why does a cart accelerating from rest travel a longer distance every second, and what happens at the moment when the velocity is zero?",
+      "prompt": "Write a conclusion from experiments 1 and 2: what does acceleration tell you about velocity, why does a cart accelerating from rest travel a longer distance every second, and what happens at the moment when the velocity is zero? Also say whether the numbers are model values or measured results.",
       "criteria": [
         "I say that acceleration is the change in velocity per second and that in the tables the velocity changed by the same amount every second.",
         "I explain the longer distances by the average velocity being greater during a later second, and I mention the distances $1.0\\,\\text{m}$, $3.0\\,\\text{m}$ and $5.0\\,\\text{m}$ or their ratio.",

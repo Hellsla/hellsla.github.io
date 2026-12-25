@@ -304,7 +304,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Kirjoita johtopäätös kokeista 1 ja 2. Mitä kiihtyvyys kertoo nopeudesta? Miksi levosta kiihtyvä kärry kulkee joka sekunti pidemmän matkan? Mitä tapahtuu hetkellä, jolloin nopeus on nolla?",
+      "prompt": "Kirjoita johtopäätös kokeista 1 ja 2. Mitä kiihtyvyys kertoo nopeudesta? Miksi levosta kiihtyvä kärry kulkee joka sekunti pidemmän matkan? Mitä tapahtuu hetkellä, jolloin nopeus on nolla? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
         "Kerron, että kiihtyvyys on nopeuden muutos sekunnissa ja että taulukoissa nopeus muuttui joka sekunti saman verran.",
         "Selitän pidemmät matkat sillä, että myöhemmän sekunnin aikana keskinopeus on suurempi. Mainitsen matkat $1{,}0\\,\\text{m}$, $3{,}0\\,\\text{m}$ ja $5{,}0\\,\\text{m}$ tai niiden suhteen.",

@@ -394,7 +394,7 @@ On the flat the weight down, the normal force up, equally long, and the friction
 **Answer:** b) $16\,\text{m}$, two significant figures like the coefficient of friction $0.060$; c) $7.7\,\text{m/s}$. The mass cancels, because both the weight and the friction are proportional to the mass: a heavier child gets a larger kinetic energy but also a larger friction force, and the speed is the same.
 **Reasonableness:** The height of the slope is $h = 16.33\,\text{m}\cdot\sin 14.0\,{}^\circ = 3.95\,\text{m}$ and the horizontal distance $$\begin{aligned} &16.33\,\text{m}\cdot\cos 14.0\,{}^\circ \\ &= 15.85\,\text{m} \end{aligned}$$.
 
-On the slope friction uses up a height of $0.060\cdot 15.85\,\text{m} = 0.95\,\text{m}$ and on the flat $0.150\cdot 20.0\,\text{m} = 3.00\,\text{m}$, together $3.95\,\text{m}$, as it should. On the flat the stopping distance is $\dfrac{v^2}{2\mu_2 g} = \dfrac{(7.67\,\text{m/s})^2}{2\cdot 0.150\cdot 9.81\,\text{m/s}^2} = 20.0\,\text{m}$. The sled slides because $\tan 14.0\,{}^\circ = 0.249 > \mu_1$.
+On the slope friction uses up a height of $0.060\cdot 15.85\,\text{m} = 0.95\,\text{m}$ and on the flat $0.150\cdot 20.0\,\text{m} = 3.00\,\text{m}$, together $3.95\,\text{m}$, as it should. On the flat the stopping distance is $\dfrac{v^2}{2\mu_2 g} = \dfrac{(7.67\,\text{m/s})^2}{2\cdot 0.150\cdot 9.81\,\text{m/s}^2} = 20.0\,\text{m}$. A sliding sled accelerates down the slope because $\tan 14.0\,{}^\circ = 0.249 > \mu_1$.
 
 The calculated greatest length $16.3\,\text{m}$ holds only under the assumptions of the task.
 

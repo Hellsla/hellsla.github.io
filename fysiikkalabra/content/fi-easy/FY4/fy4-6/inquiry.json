@@ -239,7 +239,7 @@
       "type": "explain",
       "optional": true,
       "title": "Suunnittele oma koe",
-      "prompt": "Tutki, mistä liukuvan laatikon kiihtyvyys riippuu. Valitse itse yksi suure, jota muutat: kulma, massa tai pinnat. Päätä, mitkä arvot pidät samoina. Päätä myös, mitkä kolme arvoa kokeilet. Huolehdi siitä, että laatikko liukuu jokaisessa kokeessa. Kirjaa kiihtyvyydet taulukkoon. Mitä voit päätellä valitsemasi suureen vaikutuksesta? Mitä et voi päätellä tämän kokeen perusteella?",
+      "prompt": "Tutki, mistä liukuvan laatikon kiihtyvyys riippuu. Valitse itse yksi suure, jota muutat: kulma, massa tai pinnat. Päätä, mitkä arvot pidät samoina. Päätä myös, mitkä kolme arvoa kokeilet. Huolehdi siitä, että laatikko liukuu jokaisessa kokeessa. Kirjaa kiihtyvyydet taulukkoon. Mitä voit päätellä valitsemasi suureen vaikutuksesta? Mitä et voi päätellä tämän kokeen perusteella? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
         "Vastaus muuttaa yhtä suuretta kerrallaan ja kertoo, mitkä arvot pysyvät samoina.",
         "Vastaus valitsee arvot niin, että laatikko liukuu jokaisessa kokeessa, ja kirjaa kolme kiihtyvyyttä.",

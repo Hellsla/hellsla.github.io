@@ -1,20 +1,19 @@
-VERDICT: PASS
-CONTENT-HASH: 1cb5823e0eff00d3
+VERDICT: FAIL
+CONTENT-HASH: 300051ed1a924124
 
 ## Blocking
+- solutions.md:326 (L3-04) — A: "Pulkka lähtee liukumaan, koska tan 14,0° = 0,249 > μ₁" (new in this diff). μ₁ = 0.060 is the sliding friction coefficient (the solution's own force is liukukitka); whether a sled at rest starts to slide depends on the static coefficient, which the task does not give. The same set says so at solutions.md:299 (L2-07: the angle at which a body at rest starts to slide "riippuisi lepokitkasta"). — Fix: "Liukuva pulkka kiihtyy rinteessä alas, koska tan 14,0° = 0,249 > μ₁."
 
 ## Polish
-- solutions.md:386 (L2-09) — "koska tulos on voimien erotus" says only that the result is a difference — add why: 588.6 N − 550 N is a small difference and 550 N is read from a graph.
-- exercises.json:72 (L1-06) — N = m(g − a) without saying that a is the magnitude; the lesson has N = m(g + a), up positive — add it.
-- exercises.json:361 and 389 (L2-09, L3-02) — the task text does not say that the graph is example data, only the figure's description does — add it, as in the other data tasks.
-- exercises.json:40 (L1-05) — "Kuva ei ole mittakaavassa" is only in the description — say it visibly.
-- solutions.md:323 (L3-04) — typo "yksikköttömiä".
+- solutions.md:345 (L3-05) — two figures "kuten nopeudessa 7,9 m/s", but that speed hardly matters: ±0.05 m/s changes F_v by about 0.6 N. 2,2 kN is a fair answer — give the real reason: the distance is estimated from mean speeds over 0.5 s intervals.
+- solutions.md:274 (L2-05) — a is now 0,40 m/s² (two figures), and N keeps three "kuten massassa" — add that g + a = 10,21 m/s² is known to two decimals.
+- solutions.md:323 (L3-04) — (carried) typo "yksikköttömiä".
 
 ## Checked
-- Mode: delta (the L2-09 Voimakuvio step), judged with the whole L2-09 task, solution and graph.
-- L2-09 diagram, preview: G 588.6 from the centre down, N 550 from the contact surface up, drawn 100 : 93.5 (0.934 = 550/588.6); acceleration down, separate and orange. Only the two real forces, no velocity drawn as a force, no third-law pair; it fits the motion, its own text and N − mg = ma.
-- L2-09 recomputed: (550 − 588.6)/60.0 = −0.643 m/s², magnitude 0.64 m/s². The added text (positive up, N shorter than G, acceleration down) is right.
-- All 19 numeric answers in exercises.json recomputed again: all agree within 0.1 %.
-- The solution diagrams' geometry is identical in fi, en and fi-easy (script comparison); viewed on the en sheet, L2-09 in close-up on the fi-easy page.
-- The rest of the Finnish solutions stands on the previous full review.
+- Mode: delta. Judged: L2-02, L2-05, L2-08, L3-04 and L3-05 where the diff touches them. The rest was not reviewed again.
+- L2-02 recomputed: 36.713 − 13.005 = 23.708; 23.708/172.72 = 0.1373. The added decimals now add up.
+- L2-05 recomputed: a = 0.40 m/s², N = 633.0 N.
+- L2-08: "Mitä" changes no physics; still one supported conclusion.
+- L3-04 recomputed: L = 16.33 m, v = 7.67 m/s, tan 14.0° = 0.249; the numbers are right, only the reason for starting is wrong.
+- L3-05 recomputed: h = 55.625 m, F_v = 2205 N, c) 851 N. The answer 2.2 kN is inside the 2 % tolerance.
 - Hash the same at the start and the end.
