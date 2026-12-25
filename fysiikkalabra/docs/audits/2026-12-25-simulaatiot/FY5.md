@@ -452,7 +452,7 @@ Uudet tai muuttuneet näkyvät tekstit. en ja fi-easy vastaavat suomea.
 
 - Sarake NYT: "$a_\text{n}$ (m/s²)" UUSI: "radalla tarvittava $a_\text{n}$ (m/s²)" (en "$a_\text{n}$ needed to follow the path (m/s²)").
 - Calc NYT: "…muuten $F_\mu = \mu_0 mg$, ja auto liukuu radalta." UUSI: "…muuten $F_\mu = \mu_0 mg$, ja auto kaartaa loivemmin kuin rata. Juuri rajan yläpuolella, esimerkiksi nopeudella $20\,\text{m/s}$, ero on niin pieni, että auto pysyy vielä asfaltilla. Liukuvan auton kiihtyvyys on $\tfrac{F_\mu}{m} = \mu_0 g$."
-- Ennuste 2, palaute NYT: "Kitka osoittaa yhä kohti keskipistettä mutta ei riitä kääntämään autoa radan tahtiin." UUSI: "Kitka on yhä kohtisuorassa nopeutta vastaan, kaarteen sisäpuolelle päin, mutta ei riitä kääntämään autoa radan tahtiin."
+- Ennuste 2, palaute NYT: "Kitka osoittaa yhä kohti keskipistettä mutta ei riitä kääntämään autoa radan tahtiin." UUSI: "Mallissa kitka on yhä kohtisuorassa nopeutta vastaan, kaarteen sisäpuolelle päin, mutta ei riitä kääntämään autoa radan tahtiin."
 
 **fy5-1, 2, 3, 6, 8**
 
