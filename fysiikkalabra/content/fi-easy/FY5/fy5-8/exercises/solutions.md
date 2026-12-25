@@ -235,7 +235,7 @@ E_\text{p} &= \tfrac{1}{2}kx^2 \\
 ```latex
 \dfrac{0{,}255\,\text{J}}{0{,}12\,\text{m}} = 2{,}1\,\text{N}
 ```
-Se on eli lähellä puolta loppuvoimasta $4{,}0\,\text{N}$. Työ $0{,}255\,\text{J}$ on hieman suurempi kuin kolmion $\tfrac{1}{2}\cdot 4{,}0\,\text{N}\cdot 0{,}12\,\text{m} = 0{,}24\,\text{J}$ ja selvästi pienempi kuin suorakulmion $4{,}0\,\text{N}\cdot 0{,}12\,\text{m} = 0{,}48\,\text{J}$, kuten pitääkin, kun kuvaaja kulkee pääosin näiden välissä.
+Se on lähellä puolta loppuvoimasta $4{,}0\,\text{N}$. Työ $0{,}255\,\text{J}$ on hieman suurempi kuin kolmion $\tfrac{1}{2}\cdot 4{,}0\,\text{N}\cdot 0{,}12\,\text{m} = 0{,}24\,\text{J}$ ja selvästi pienempi kuin suorakulmion $4{,}0\,\text{N}\cdot 0{,}12\,\text{m} = 0{,}48\,\text{J}$, kuten pitääkin, kun kuvaaja kulkee pääosin näiden välissä.
 
 ## fy5-8-L3-05
 **Annettu:** vetomatka $x$ ja vetovoima $F_\text{v}$ taulukosta (viimeinen piste $0{,}50\,\text{m}$, $151\,\text{N}$), nuolen massa $m = 25\,\text{g}$, lähtönopeus $v = 47{,}0\,\text{m/s}$
