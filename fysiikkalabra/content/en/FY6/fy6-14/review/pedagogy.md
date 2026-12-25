@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 39e830ebfc97b5dd
+CONTENT-HASH: 13cba38d3a6e1d60
 
 ## Blocking
+None.
 
 ## Polish
-- content/en/FY6/fy6-14/inquiry.json koe-1 intro — the suggested 9.0 V with 330 ohms gives 21.4 mA and triggers the over-20 mA warning; suggest 8.0 V, or say the warning is expected.
+- content/en/FY6/fy6-14/inquiry.json:452 (conclusion criteria) — "The answer says that the numbers are values of a model and not measurements." is not asked for in the prompt, which says "Write on the basis of your tables" — add "Also say what kind of numbers you used." or drop the criterion.
 
 ## Checked
-- Predictions are refutable by koe-1 and koe-3; one variable per experiment.
-- Sim, characteristic curves, panel graphs and series-resistor figure viewed at 390 px: legible, colour named.
-- Series-resistor example staged; checks target whole-voltage and Isc times Uoc misconceptions.
+- Full delta packet read (inquiry and lesson diffs).
+- The bulb sentence removed from the diode paragraph is still given later in the lesson (grep: "so a bulb limits its own current."), so the opening question stays answered.
+- New sentences on the approximate threshold voltage and the breakdown-voltage condition agree across theory and summary.
+- "This is exactly what happens in the model" feedbacks still name the model evidence.
+- Capture opened: experiment koe-1 at 390 px (part 2): the $U_R$ column heading renders as maths and fits.
+- Not opened: theory and Tarkista captures; simulation not run; exercises not judged.

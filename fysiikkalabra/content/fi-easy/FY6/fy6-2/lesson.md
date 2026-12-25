@@ -108,7 +108,7 @@ Tässä $\Delta x$ on virheraja ja $x$ on lukema. Kirjain $p$ on valmistajan ilm
 ```latex
 \frac{\Delta x}{x}
 ```
-Se on pelkkä luku, jolla ei ole yksikköä. Se ilmoitetaan yleensä prosentteina.
+Se on pelkkä luku, jolla ei ole yksikköä. Se ilmoitetaan yleensä prosentteina. Virheraja pyöristetään vasta lopputulokseen. Suhteellinen virheraja sekä virherajojen suhde ja summa lasketaan siis pyöristämättömistä virherajoista.
 
 ```pysahdy
 Mittarin alueella $2\,\text{V}$ lukema on $0{,}100\,\text{V}$. Resoluutio on $0{,}001\,\text{V}$ ja virheraja $\pm(0{,}5\,\% + 2\ \text{numeroa})$. Kumpi virherajan osa on suurempi, prosenttiosa vai numeroiden osa?

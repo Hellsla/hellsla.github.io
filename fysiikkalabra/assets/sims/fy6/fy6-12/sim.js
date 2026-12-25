@@ -155,15 +155,16 @@ new p5((p) => {
     { const a = 5 * sk; p.stroke(...(M.q > 0 ? INKC : [255, 255, 255])); p.strokeWeight(2.4 * sk);     // dark on the light red, white on the blue
       p.line(pxc - a, py, pxc + a, py); if (M.q > 0) p.line(pxc, py - a, pxc, py + a); }
     const dir = M.q > 0 ? 1 : -1;                            // down for a positive particle, up for the electron
-    const picH = narrow ? G.sepy : G.H, clampY = (y) => Math.min(Math.max(y, 10), picH - 10);
     // one length for every gap, voltage and particle: the arrow shows only the direction (the howto says so); it fits between the plate and the picture's edge
     const fa = narrow ? Math.min(18 * sk, 48 - 10 * sk) : 28, fe = py + dir * (r + fa);
     window.simState.fLen = Math.abs(fe - (py + dir * (r - 1 * sk)));
     arrow(pxc, py + dir * (r - 1 * sk), pxc, fe, FORCEC, 3 * sk, 11 * sk);      // from the particle's edge (teacher B 815)
     lab('$\\overline{F}$', pxc - 9 * sk, (py + fe) / 2 + 0.36 * fh, 'r', FORCEC, true);
-    const vEnd = Math.sqrt(2 * M.a * M.d);
+    // the velocity arrow grows in direct proportion to the speed within one run: nothing at the start, full length at the far
+    // plate. The full length fits between the far plate and the picture's edge at every gap, so it is never cut
+    const vEnd = Math.sqrt(2 * M.a * M.d), vl = 44 * st.v / vEnd, ye = py + dir * vl;
+    Object.assign(window.simState, { vLen: vl, vTip: ye, picH: narrow ? G.sepy : G.H });
     if (st.v > 0) {
-      const vl = Math.max(st.v / vEnd * 70 * sk, 12 * sk), ye = clampY(py + dir * vl);
       arrow(pxc + 15 * sk, py, pxc + 15 * sk, ye, VELC, 3 * sk, 11 * sk);
       lab('$\\overline{v}$', pxc + 22 * sk, (py + ye) / 2 + 0.36 * fh, 'l', VELC, true);
     }

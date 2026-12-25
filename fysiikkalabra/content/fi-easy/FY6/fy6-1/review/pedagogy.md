@@ -1,14 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 99415e4faacf118e
+CONTENT-HASH: 06389601078c43e1
 
 ## Blocking
 None.
 
 ## Polish
-- templates/inquiry.js:466 (shared, not this lesson; read from code, not run) - 'Record' does not refuse a value that is still null, so rows of dashes may count toward min 2 and open the prediction feedback - refuse keys listed in simState.pending.
+- content/fi-easy/FY6/fy6-1/inquiry.json:242 (conclusion criteria) — "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia." is not asked for in the prompt — add "Kerro myös, millaisia lukuja käytit." or drop the criterion.
+- content/fi-easy/FY6/fy6-1/lesson.md:109 — "keskivirran" is not explained for an S2 reader — "antaa ajan $t$ keskivirran eli keskimääräisen virran."
+- content/fi-easy/FY6/fy6-1/inquiry.json:213 — "Mitä kahden lampun simulaation lukemat osoittavat virrasta?" is a hard genitive chain — "Simulaatiossa on kaksi lamppua. Mitä lukemat kertovat virrasta?"
+- content/fi-easy/FY6/fy6-1/lesson.md:39 — the theory now says insulator charges cannot move "vapaasti", while the glossary tooltip for eriste (packet) says they cannot move at all — align the glossary entry in a shared change.
 
 ## Checked
-- Full packet read: lesson, inquiry sequence, exit ticket, sim-spec, capture list.
-- Predictions precede evidence; each experiment varies one quantity and can refute its prediction; option feedback repairs the misconception.
-- Changed: insulating-glove question (still asks the insulator idea, answer unchanged); sim.js reports a pending list, no visible change to the activity.
-- No captures opened for this language.
+- Full delta packet read (lesson, inquiry and exit-ticket diffs).
+- "vapaasti" wording agrees in theory, Pysähdy answer, summary and exit ticket.
+- "polarisoituu" is explained in its own short sentences; no task depends on it.
+- "simulaation lukemat" wording keeps predictions, experiments and conclusion aligned.
+- Capture opened: fi-easy Tutki at 390 px (part 2), nothing clipped there.
+- Not opened: theory, solution, exit ticket and reflection captures; simulation not run.
+- The packet says check_lesson.py was not run for this language; I did not run it.

@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: f69ee6e69592413e
+CONTENT-HASH: 27d13fc2566212b6
 
 ## Blocking
 None.
 
 ## Polish
-- templates/inquiry.js:466 (shared, not this lesson; read from code, not run) - 'Record' does not refuse a value that is still null, so rows of dashes may count toward min 2 and open the prediction feedback - refuse keys listed in simState.pending.
+- content/en/FY6/fy6-1/inquiry.json:247 (conclusion criteria) — "The answer says that the numbers are values of a model and not measurements." is not asked for in the prompt — add "Also say what kind of numbers you used." or drop the criterion.
+- content/en/FY6/fy6-1/lesson.md:109 — "in the time $t$ ($\text{C}$)" puts the unit of $Q$ right after $t$ — "$Q$ ($\text{C}$) the charge that has passed through the cross-section in the time $t$, and $t$ the time ($\text{s}$)".
+- content/en/FY6/fy6-1/lesson.md:39 — the theory now says insulator charges cannot move "freely", while the glossary tooltip for eriste (packet) says they cannot move at all — align the glossary entry in a shared change.
 
 ## Checked
-- Full packet read: lesson, inquiry sequence, exit ticket, sim-spec, capture list.
-- Predictions precede evidence; each experiment varies one quantity and can refute its prediction; option feedback repairs the misconception.
-- Changed: insulating-glove question (still asks the insulator idea, answer unchanged); sim.js reports a pending list, no visible change to the activity.
-- No captures opened for this language.
+- Full delta packet read (lesson, inquiry and exit-ticket diffs).
+- "freely" agrees in theory, Stop and think answer, summary and exit ticket; the glove question is still answered.
+- The polarisation and average-current sentences are short asides; no task depends on them.
+- "simulation readings" wording keeps predictions, experiments and conclusion aligned.
+- Capture opened: en Tutki at 390 px (part 2), nothing clipped.
+- Not opened: theory, solution, exit ticket and reflection captures; simulation not run.
+- The packet says check_lesson.py was not run for this language; I did not run it.
