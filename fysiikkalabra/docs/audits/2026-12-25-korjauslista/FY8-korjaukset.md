@@ -22,3 +22,4 @@ Suomen lauseet; englanti ja selkosuomi muutettiin vastaavasti. Koordinaattori ta
 | fy8-15 tehtävä L2-02, vastausavain | 37,84 MeV | 37,841 MeV (sama kuin ratkaisussa; 37,84 kelpaa yhä) | avain ja näytetty vastaus erosivat |
 | fy8-1 intensiteetti | $I = P/A$ ilman selityksiä | $P$ on teho ja $A$ pinta-ala | koordinaattorin pyyntö (B 910) |
 | fy8-10 tehtävä L2-07, palaute | Raudan ytimiä voidaan muuttaa ydinreaktioissa, mutta se vaatisi energiaa, ei vapauttaisi sitä. | Raudan ytimiä voidaan muuttaa ydinreaktioissa. Rautaydinten yhdistäminen toisiinsa tai halkaiseminen vaatisi kuitenkin energiaa. | virhe: esim. Fe-56 + He-4 → Ni-60 vapauttaa energiaa |
+| fy8-14 simulaatio, puhelin | y-asteikon ”−15” ilmaisinrenkaan päällä | kuva siirretty oikealle ja pienennetty vain alle 500 px:n näytöllä | ulkoasu: miinusmerkki katosi |

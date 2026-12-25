@@ -17,7 +17,7 @@ new p5((p) => {
         HEATL = [255, 192, 120], PAPER = [246, 241, 230], SKIN = [242, 166, 156], LUNG = [253, 226, 222], BONE = [241, 223, 181],
         ALU = [196, 204, 212], IRONC = [108, 117, 125], GLASSC = [238, 245, 249];
   const CX = 190, CY = 192, K = 4.8;                    // ring centre (px), px per cm
-  const IX = 406, IY = 44, IC = 4.4;                    // image panel: left, top, px per pixel
+  let IX = 406, IY = 44, IC = 4.4;                      // image panel: left, top, px per pixel (narrow screen: further right, smaller)
   let sk = 1, fh = 13, labels = [];
   let btnRun, slN, selCase, selMode, selSpeed, lN, readout;
   let N = 0, running = false, acc = 0, ev = [], evCase = null, img = new Array(G * G).fill(0), imgN = 0, hits = new Array(ND).fill(0);
@@ -126,6 +126,7 @@ new p5((p) => {
     const cw = document.getElementById('sim-root').clientWidth || 600;
     const kk = Math.max(1, 600 / cw);
     sk = cw < 500 ? kk : 1; fh = cw < 500 ? Math.round(14 * kk) : 15;
+    IX = sk > 1 ? 441 : 406; IC = sk > 1 ? 3.8 : 4.4;   // the y tick labels stay clear of the detector ring
     labels = [];
     p.background(...PAPER);
     vfill(0, 0, 600, 400, [mix(PAPER, [255, 255, 255], 0.5), PAPER, PAPER.map((v) => v * 0.975)]);
