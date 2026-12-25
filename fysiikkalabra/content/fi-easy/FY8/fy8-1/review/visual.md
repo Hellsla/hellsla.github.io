@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0fb6c36fc724c57a
+CONTENT-HASH: 2d9bbfb503f9187c
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] lesson.md "I = P/A": P and A are not named, which an S2 reader needs; add "(P on teho ja A pinta-ala)".
 
 ## Checked
-- Delta: opening question, hook text and hook question, reflection prompt.
-- Own Playwright viewport captures of preview/fi-easy/fy8-1.html at 360 px only (page top, hook, reflection), viewed as one sheet; the hero figure shows in the top capture.
-- Short, clear sentences; the changed places agree; LaTeX renders; page scrollWidth 360. No 1280 px capture; other figures and sections not reopened.
+- batch delta review: sim-390, fig-1..5-390, fig-row-1280, theory-1280-1, stage-selita-390-1, text diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

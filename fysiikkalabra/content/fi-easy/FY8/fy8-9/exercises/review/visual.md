@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 28091f8adfd339f9
+CONTENT-HASH: c666cd9e44d48b4b
 
 ## Blocking
 (none)
@@ -8,9 +8,8 @@ CONTENT-HASH: 28091f8adfd339f9
 (none)
 
 ## Checked
-- Delta (figure `aktiivisuus`, used by exercise 9-19: curve readings added to its description; teacher-approved text not re-judged).
-- Own captures of preview/fi-easy/fy8-9.html: exercise 9-19 with answer and solution open at 390 and 1280 px; the plain-Finnish description read from the DOM.
-- Graph legible, unchanged; no KaTeX errors or page overflow. Other exercises not recaptured.
+- Own 390 px captures of the built preview, solutions opened: L3-05 task text and Periaate with the new exponential product (fits one line), full card.
+- Changed text, maths and card layout intact; no clipping, overflow or KaTeX errors. Packet captures and 1280 px not opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

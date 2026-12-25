@@ -528,7 +528,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Concept: what polarisation tells us",
-      "prompt": "Light can be polarised, but sound cannot. What does this difference tell us about waves?",
+      "prompt": "Light can be polarised, but sound in air cannot. What does this difference tell us about waves?",
       "choices": [
         {
           "text": "Light is a transverse wave, sound a longitudinal wave.",

@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c762576d803c2b2f
+CONTENT-HASH: 32613c49863488ac
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] lesson.md inquiry/tiivistelmä wording ("Tämän ketjun…", "Monissa todellisissa…"): none needed; fig-2 (pre-existing): arrow heads touch the wheat and bicycle, leave a small gap.
 
 ## Checked
-- Delta, own captures at 390 and 1280 px: energy ladder caption "pieni väli 10-kertainen, iso 1000-kertainen" fits, is centred, unclipped, and matches the Finnish page at 390. The earlier × polish is resolved.
-- Other changes since the last report (question, feedback, exit ticket, meta wording): read in the diff only.
-- Opened: fig-tikapuut fi-390, fi-easy-390, fi-easy-1280. Other figures not re-opened; carried over.
+- batch delta review: sim-390, fig-1..4-390, fig-row-1280, theory-1280-1..3, text diff (closed summary and model answer from source).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

@@ -13,7 +13,7 @@ Kuvaaja A esittää vauhtia eli nopeuden suuruutta, josta suunta puuttuu. Kuvaaj
 Vaihtoehto, jossa kiihtyvyys on nolla, sekoittaa nopeuden ja kiihtyvyyden. Jos kiihtyvyys olisi nolla, kivi jäisi leijumaan. Kiihtyvyys ei myöskään osoita nousun aikana ylöspäin, koska nopeus pienenee.
 
 ### c)
-**Perustelu:** Voimat $F_1$ ja $F_2$ ovat saman vuorovaikutuksen voima ja vastavoima. Newtonin III lain mukaan ne ovat joka hetki yhtä suuret ja vastakkaissuuntaiset, riippumatta massoista ja nopeuksista. Henkilöauto vaurioituu ja hidastuu enemmän, koska sama voima muuttaa pienemmän massan nopeutta enemmän ($a = \tfrac{F}{m}$). Syy ei ole se, että henkilöautoon kohdistuisi suurempi voima.
+**Perustelu:** Voimat $F_1$ ja $F_2$ ovat saman vuorovaikutuksen voima ja vastavoima. Newtonin III lain mukaan ne ovat joka hetki yhtä suuret ja vastakkaissuuntaiset, riippumatta massoista ja nopeuksista. Henkilöauton nopeus muuttuu enemmän, koska sama voima antaa pienemmälle massalle suuremman kiihtyvyyden ($a = \tfrac{F}{m}$, muut voimat jätetään huomiotta). Syy ei ole se, että henkilöautoon kohdistuisi suurempi voima. Vaurioiden suuruutta ei voi päätellä pelkistä massoista ja voimista. Se riippuu myös auton rakenteesta ja muodonmuutoksista.
 
 ### d)
 **Perustelu:** Ylöspäin liikkuva hissi hidastuu, joten hissin ja henkilön kiihtyvyys osoittaa alaspäin. Henkilöön vaikuttavat vain paino alas ja tukivoima ylös. Newtonin II lain mukaan kokonaisvoima osoittaa kiihtyvyyden suuntaan eli alas. Siksi $G - N = ma$ ja $N < G$. Ratkaisevaa ei ole liikkeen suunta vaan kiihtyvyyden suunta.

@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: c400d0975171fdb9
+CONTENT-HASH: d9ad4cb6d0c94503
 
 ## Blocking
+(none)
 
 ## Polish
-- `inquiry.json:45` (ennuste-kierto) — the option graphs use I : I_1, which is not yet defined. NYT: "How does the intensity of the light passing through the analyser change?" -> UUSI: add "In the graphs $I_1$ is the intensity after the first film."
-- `lesson.md:153` — "In the figure" follows the two-film picture but means the next one. NYT: "In the figure the middle film is tilted" -> UUSI: "In the next figure, with three films, the middle film is tilted"
-- `inquiry.json:148` (koe-1) — the inert P2 slider stays active. NYT: locked ["n","theta1"] -> UUSI: ["n","theta1","theta2"]
-- `inquiry.json:548` (tarkistus-3) — the criterion scores the source of the value. NYT: "I read from the table of Experiment 1 that at an angle of $60^\circ$ $12.5\,\%$ gets through." -> UUSI: "I say that at an angle of $60^\circ$ $12.5\,\%$ gets through."
-- `lesson.md`, `inquiry.json` — the same person is "a fisher" and "an angler". NYT: "A fisher looks at a lake" -> UUSI: "An angler looks at a lake" (also esimerkki-lasit's "A fisher").
+- `inquiry.json:60` — "two thirds would remain, that is 33.3 %" is confusing. UUSI: "two thirds of the light from the first film would pass, that is $33.3\,\%$ of the lamp's light".
+- `example-names.json:214` — "Two polarizers" but the lesson spells "polariser". UUSI: "Two polarisers".
+- `lesson.md:360` — measurement paragraph is about 200 words (Displays and Brewster also long); split as in fi-easy.
+- `lesson.md:272` — the Stop and think asks the same head-tilt question as the core task esimerkki-lasit; use a shop-window glare instead.
+- `lesson.md:438` (scene) — illustration sits in the closed Summary; move it beside "Displays and 3D films".
 
 ## Checked
-- Full read: lesson, inquiry, solutions, exit ticket.
-- Predictions precede the evidence; each can be refuted by its experiment.
-- Display measurement and line fit give data to act on.
-- Worked example staged in seven steps.
-- English figure labels legible at 390 px.
-- Simulation behaviour judged from the Finnish page (same code).
+- Qualitative core path (one, two, three films; screen data; glare explanations) is followable; extension maths is marked.
+- Three predictions precede the evidence and each experiment can refute its own; prediction graphs legible and match their texts.
+- Seven-stage extension example.
+- Fit figure (rendered) is needed, readable within the tolerance and states no gradient; components, graph, Brewster figures legible.
+- Explain criteria are observable; exit ticket tests the core idea.
+- Captures at 390 px (and 1280 px in Finnish): sim controls and readouts understandable.
 - Hash unchanged at the end; exercises not judged.

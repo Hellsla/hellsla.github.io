@@ -13,7 +13,7 @@ Graph A shows speed, that is, the magnitude of the velocity, which has no direct
 The option in which the acceleration is zero confuses velocity and acceleration: if the acceleration were zero, the stone would be left hovering. Nor does the acceleration point upwards during the rise, because the speed is decreasing.
 
 ### c)
-**Justification:** The forces $F_1$ and $F_2$ are the force and the reaction force of the same interaction, so by Newton's third law they are at every moment equal in magnitude and opposite in direction, regardless of the masses and speeds. The car is damaged more and slows down more because the same force changes the speed of a smaller mass more ($a = \tfrac{F}{m}$), not because a greater force acts on it.
+**Justification:** The forces $F_1$ and $F_2$ are the force and the reaction force of the same interaction, so by Newton's third law they are at every moment equal in magnitude and opposite in direction, regardless of the masses and speeds. The car's velocity changes more because the same force gives a smaller mass a greater acceleration ($a = \tfrac{F}{m}$, other forces neglected), not because a greater force acts on it. How badly each vehicle is damaged cannot be concluded from the masses and forces alone: it also depends on the structures and their deformation.
 
 ### d)
 **Justification:** A lift moving upwards slows down, so the acceleration of the lift and the person points downwards. Only the weight downwards and the normal force upwards act on the person. By Newton's second law the net force points in the direction of the acceleration, that is, downwards, so $G - N = ma$ and $N < G$. It is not the direction of the motion that decides, but the direction of the acceleration.

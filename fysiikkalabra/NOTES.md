@@ -64,12 +64,13 @@ course's `scope_notes` in `curriculum.json`, not here. Lines without a date pred
   count or volume the task sets (`10 min`, `400 cm³`, `4200 m`) is an exact value and does not limit the answer's
   significant figures; the measured data do, and a justification never says "kaksi numeroa kuten 10 min". FY1
   *Suureet, yksiköt ja SI-järjestelmä* states it to the student.
-- Significant figures (teacher 2026-11-15, P7): (a) 230 V is a value with three significant figures; (b) a measured
-  or rated value's trailing zeros are significant unless the task says otherwise (480 kW has three, so a
-  justification never says "kaksi ensimmäistä numeroa varmoja"); an exact value of the rule above (10 min) does not
-  limit the answer; (c) a
+- Significant figures (teacher 2026-11-15, P7; (a) and (b) changed by the teacher 2026-12-25, B 1027): (a) an
+  integer's trailing zeros are usually not significant (1500 W: two figures, 600 J: one), but the context can make
+  them so (a meter reading of 230 V); a decimal number's trailing zeros always are (2,50 m: three); (b) the student
+  infers this: no task text explains it and no given value is rewritten; only a solution may say how it read the
+  zeros; an exact value of the rule above (10 min) does not limit the answer; (c) a
   limit value is rounded to the safe side: an "enintään" value down (10,5 kW → 10 kW, 12,4 A → 12 A), a "vähintään"
-  value up (1,511 kg → 1,6 kg with two figures).
+  value up (1,511 kg → 1,6 kg with two figures); the solution says why, and one limit has one number (B 1028).
 - Values (teacher 2026-11-15, P8, P9): a constant or material value is the MAFY table's whenever MAFY has one;
   otherwise give the value and its source behind a link. Small differences are no contradiction and stay (P9): ice
   334 kJ/kg (MAFY 333), water 4190 J/(kg·K) (MAFY 4,182 kJ/(kg·K)), sound in air 340 or 343 m/s (MAFY 343,4), Mars

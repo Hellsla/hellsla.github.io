@@ -400,7 +400,7 @@ $$. Alkuaktiivisuus $800\,\text{MBq}$ on puolittunut kaksi kertaa ($12\,\text{h}
 
 **Kysytty:** a) efektiivinen puoliintumisaika $T_\text{eff}$, b) biologinen puoliintumisaika $T_\text{bio}$ vuorokausina, c) jäljellä oleva osuus pelkällä fysikaalisella hajoamisella ja se, kumpi prosessi pienentää aktiivisuutta nopeammin
 
-**Periaate:** Mitattu aktiivisuus pienenee hajoamislain mukaan efektiivisellä puoliintumisajalla, koska sekä hajoaminen että poistuminen vähentävät kehon jodia. Hajoamisvakiot lasketaan yhteen, ja $\lambda = \tfrac{\ln 2}{T_{1/2}}$ antaa puoliintumisajat. Biologinen vakio saadaan vähentämällä fysikaalinen kokonaisvakiosta.
+**Periaate:** Mitattu aktiivisuus pienenee hajoamislain mukaan efektiivisellä puoliintumisajalla, koska sekä hajoaminen että poistuminen vähentävät kehon jodia. Jäljelle jäävät osuudet $e^{-\lambda_\text{fys} t}$ ja $e^{-\lambda_\text{bio} t}$ kerrotaan, joten hajoamisvakiot lasketaan yhteen, ja $\lambda = \tfrac{\ln 2}{T_{1/2}}$ antaa puoliintumisajat. Biologinen vakio saadaan vähentämällä fysikaalinen kokonaisvakiosta.
 
 **Kaava:** $$\begin{aligned} A &= A_0 \left(\tfrac{1}{2}\right)^{t/T_\text{eff}} \\ \ln \dfrac{A_0}{A} &= \dfrac{t}{T_\text{eff}} \ln 2 \\ T_\text{eff} &= \dfrac{t \ln 2}{\ln (A_0 / A)} \\ \lambda_\text{eff} &= \lambda_\text{fys} + \lambda_\text{bio} \\ \dfrac{\ln 2}{T_\text{eff}} &= \dfrac{\ln 2}{T_\text{fys}} + \dfrac{\ln 2}{T_\text{bio}} \\ \dfrac{1}{T_\text{bio}} &= \dfrac{1}{T_\text{eff}} - \dfrac{1}{T_\text{fys}} \end{aligned}$$
 
