@@ -139,8 +139,8 @@
    "aihe": "fy3-lampolaajeneminen-ja-lammon-siirtyminen",
    "kasite": "Pituuden lämpölaajeneminen",
    "maaritelma": "Kappaleen pituuden muutos riippuu alkuperäisestä pituudesta, lämpötilan muutoksesta ja materiaalista.",
-   "kaava": "\\Delta L = \\alpha L_0 \\Delta T",
-   "kaava_puhe": "delta L on alfa kertaa L nolla kertaa delta T"
+   "kaava": "\\Delta l = \\alpha l_0 \\Delta T",
+   "kaava_puhe": "delta l on alfa kertaa l nolla kertaa delta T"
   },
   {
    "id": "fy3-tilavuuden-lampolaajeneminen",
@@ -187,7 +187,7 @@
   {
    "id": "fy3-lammonjohde",
    "moduuli": "FY3",
-   "luku": "fy3-8",
+   "luku": "fy3-12",
    "aihe": "fy3-lampolaajeneminen-ja-lammon-siirtyminen",
    "kasite": "Lämmönjohde",
    "maaritelma": "Aine, jossa energia siirtyy johtumalla tehokkaasti."
@@ -335,7 +335,7 @@
    "moduuli": "FY3",
    "luku": "fy3-9",
    "aihe": "fy3-kaasun-tila",
-   "kasite": "Isokoorinen muutos",
+   "kasite": "Isokoorinen tilanmuutos",
    "maaritelma": "Tilavuus pysyy vakiona, joten paine on suoraan verrannollinen absoluuttiseen lämpötilaan."
   },
   {
@@ -343,7 +343,7 @@
    "moduuli": "FY3",
    "luku": "fy3-9",
    "aihe": "fy3-kaasun-tila",
-   "kasite": "Isobaarinen muutos",
+   "kasite": "Isobaarinen tilanmuutos",
    "maaritelma": "Paine pysyy vakiona, joten tilavuus on suoraan verrannollinen absoluuttiseen lämpötilaan."
   },
   {
@@ -351,7 +351,7 @@
    "moduuli": "FY3",
    "luku": "fy3-9",
    "aihe": "fy3-kaasun-tila",
-   "kasite": "Isoterminen muutos",
+   "kasite": "Isoterminen tilanmuutos",
    "maaritelma": "Lämpötila pysyy vakiona, joten paine ja tilavuus ovat kääntäen verrannolliset.",
    "kaava": "pV = \\text{vakio}",
    "kaava_puhe": "p kertaa V on vakio"
@@ -699,7 +699,7 @@
    "moduuli": "FY3",
    "luku": "fy3-11",
    "aihe": "fy3-lampovoimakoneet",
-   "kasite": "Kuumalähde",
+   "kasite": "Kuuma lähde",
    "maaritelma": "Korkeamman lämpötilan systeemi, josta kone vastaanottaa energiaa lämpönä."
   },
   {
@@ -707,7 +707,7 @@
    "moduuli": "FY3",
    "luku": "fy3-11",
    "aihe": "fy3-lampovoimakoneet",
-   "kasite": "Kylmälähde",
+   "kasite": "Kylmä lähde",
    "maaritelma": "Matalamman lämpötilan systeemi, johon kone luovuttaa osan vastaanottamastaan energiasta."
   },
   {

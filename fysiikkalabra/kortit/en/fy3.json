@@ -139,8 +139,8 @@
    "aihe": "fy3-lampolaajeneminen-ja-lammon-siirtyminen",
    "kasite": "Linear thermal expansion",
    "maaritelma": "The change in an object's length depends on its original length, the change in temperature and the material.",
-   "kaava": "\\Delta L = \\alpha L_0 \\Delta T",
-   "kaava_puhe": "delta L equals alpha times L nought times delta T"
+   "kaava": "\\Delta l = \\alpha l_0 \\Delta T",
+   "kaava_puhe": "delta l equals alpha times l nought times delta T"
   },
   {
    "id": "fy3-tilavuuden-lampolaajeneminen",
@@ -187,7 +187,7 @@
   {
    "id": "fy3-lammonjohde",
    "moduuli": "FY3",
-   "luku": "fy3-8",
+   "luku": "fy3-12",
    "aihe": "fy3-lampolaajeneminen-ja-lammon-siirtyminen",
    "kasite": "Thermal conductor",
    "maaritelma": "A material in which energy is transferred efficiently by conduction."
