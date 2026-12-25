@@ -12,7 +12,7 @@
 | FY8 | 12 | 4 | 1 |
 | yhteensä | 55 | 22 | 15 |
 
-Kohdista STYLE-01, 02, 03, 10, 11 ja 12 ei kirjattu löydöksiä. Lukijat eivät löytäneet vääriä laskutuloksia.
+Kohdista STYLE-01–04 ja 08–12 ei kirjattu löydöksiä; kaikki rivit ovat STYLE-13-, 14- tai 16- taikka PED-08-rivejä. Lukijat eivät löytäneet vääriä laskutuloksia.
 
 PED-08-rivien ehdottamat uudet kysymykset ovat uusia tehtäviä, joten ne ovat README:n kohdan 4 mukaan **vaatii päätöksen** -asioita. Niiden UUSI-sarakkeen lukuarvoja ei ole tarkistettu `answers.py`:llä.
 
