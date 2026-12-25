@@ -246,7 +246,7 @@ I &= \frac{P_1 + P_2 + P_3}{U} \\
 
 <!-- vaihe -->
 
-**Järkevyys.** Laitteiden omat virrat ovat $9{,}6\,\text{A}$, $4{,}3\,\text{A}$ ja $5{,}7\,\text{A}$, ja niiden summa on sama $19{,}6\,\text{A}$. Arvio $4500\,\text{W} : 200\,\text{V} \approx 22\,\text{A}$ on hieman suurempi, koska jakaja on pienempi. Yksikään laite ei yksin ylitä $16\,\text{A}$:ä. Vain yhteinen virta ylittää sen.
+**Järkevyys.** Laitteiden omat virrat ovat $9{,}6\,\text{A}$, $4{,}3\,\text{A}$ ja $5{,}7\,\text{A}$, ja niiden summa on sama $19{,}6\,\text{A}$. Arvio $4500\,\text{W} : 200\,\text{V} = 22{,}5\,\text{A}$ on hieman suurempi, koska jakaja on pienempi. Yksikään laite ei yksin ylitä $16\,\text{A}$:ä. Vain yhteinen virta ylittää sen.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että sulake suojaa ihmistä sähköiskulta. Sulake suojaa johtoja. Sen nimellisvirta on $10\,\text{A}$ tai $16\,\text{A}$, mutta jo noin $50\,\text{mA}$:n virta kehon läpi voi aiheuttaa sydämen kammiovärinän. Sulake ei huomaa niin pientä ihmisen kautta kulkevaa virtaa lainkaan. Ihmistä se suojaa vain yhdessä suojamaadoituksen kanssa. Runkoviassa eli laitteen rungon viassa suuri vikavirta kulkee suojajohdinta pitkin takaisin sähkönsyöttöön, ja sulake katkaisee sen. Ihmisen kautta kulkevan pienen virran katkaisee vikavirtasuoja, joka laukeaa noin $30\,\text{mA}$:n vikavirrasta.

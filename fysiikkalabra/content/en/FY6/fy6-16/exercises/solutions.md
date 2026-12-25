@@ -122,7 +122,7 @@ The saving is small compared with the price of a charging station; a more import
 
 The power of a three-phase station is $P = 3UI$ when every phase carries the same current.
 **Formula:** $$\begin{aligned} \eta &= \dfrac{W_\text{battery}}{W_\text{grid}} \\ W_\text{grid} &= Pt \\ P &= 3UI \\ W_\text{battery} &= 3\eta U I t \\ I &= \dfrac{W_\text{battery}}{3 \eta U t} \end{aligned}$$
-**Conversions:** $t = 7.00 - 22.00 = 9.0\,\text{h}$; $W_\text{battery} = 40\,\text{kWh} = 40\,000\,\text{Wh}$ so that the result comes out in amperes; $\eta = 0.90$
+**Conversions:** the time $22.00\text{–}7.00$ is $t = 2.0\,\text{h} + 7.0\,\text{h} = 9.0\,\text{h}$; $W_\text{battery} = 40\,\text{kWh} = 40\,000\,\text{Wh}$ so that the result comes out in amperes; $\eta = 0.90$
 **Substitution:** $I = \dfrac{40\,000\,\text{Wh}}{3 \cdot 0.90 \cdot 230\,\text{V} \cdot 9.0\,\text{h}} = \dfrac{40\,000\,\text{Wh}}{5589\,\text{Vh}} = 7.157\,\text{A}$
 **Answer:** $7.2\,\text{A}$, two significant figures like the energy $40\,\text{kWh}$ and the efficiency $90\,\%$. The current must be at least the calculated value, so the limit is rounded up.
 **Reasonableness:** $40\,\text{kWh} : 0.90 \approx 44\,\text{kWh}$ is taken from the grid, which in nine hours requires about $4.9\,\text{kW}$; $4900\,\text{W} : 690\,\text{V} \approx 7\,\text{A}$. The current is less than half of the $16\,\text{A}$ of the station, so slow overnight charging leaves room for the sauna and other loads.
@@ -162,11 +162,11 @@ For example, a station of $11\,\text{kW}$ transfers $11\,\text{kWh}$ in an hour.
 **Given:** power of the house hour by hour from the table, main fuses $3 \cdot 25\,\text{A}$, $U = 230\,\text{V}$, three-phase station
 **Find:** a) the peak power and its time, b) the largest charging power of the station $P_\text{s}$ during the peak in kilowatts, c) when $11\,\text{kW}$ is allowed
 **Principle:** The main fuse limits the current of each phase conductor, and the loads are divided equally between the phases, so the power of the whole house can be at most $3UI_\text{f}$. The powers of the house and the station are added, and what the house does not use is left for the station.
-**Reading the graph:** From the table the largest power is $6.8\,\text{kW}$ at $19\text{–}20$.
+**Reading the table:** From the table the largest power is $6.8\,\text{kW}$ at $19\text{–}20$.
 **Formula:** $$\begin{aligned} P_\text{max} &= 3UI_\text{f} \\ P_\text{house} + P_\text{s} &\le P_\text{max} \\ P_\text{s} &= 3UI_\text{f} - P_\text{house} \end{aligned}$$, where $I_\text{f} = 25\,\text{A}$
 **Conversions:** $3UI_\text{f}$ is calculated in watts and converted to kilowatts: $17\,250\,\text{W} = 17.25\,\text{kW}$.
 **Substitution:** $P_\text{max} = 3 \cdot 230\,\text{V} \cdot 25\,\text{A} = 17\,250\,\text{W} = 17.25\,\text{kW}$, so $P_\text{s} = 17.25\,\text{kW} - 6.8\,\text{kW} = 10.45\,\text{kW}$
-**Answer:** In the answer box $10.4\,\text{kW}$, one decimal like the powers in the table. The power may be at most $10.45\,\text{kW}$, so the limit is rounded down. a) The peak power is at $19\text{–}20$.
+**Answer:** In the answer box $10.4\,\text{kW}$, one decimal like the powers in the table. The power may be at most $10.45\,\text{kW}$, so the limit is rounded down. a) The peak power is $6.8\,\text{kW}$ at $19\text{–}20$.
 
 b) The power of the station may be at most $10.4\,\text{kW}$ during the peak.
 
@@ -203,7 +203,7 @@ b) The correct charging time is $5.3\,\text{h}$.
 **Formula:** $$\begin{aligned} W_i &= \Delta t \cdot \dfrac{P_i + P_{i+1}}{2} \\ W_\text{grid} &= \sum W_i \\ W_\text{grid} &= \Delta t \Bigl(\dfrac{P_\text{first} + P_\text{last}}{2} \\ &\qquad + \sum P_\text{mid}\Bigr) \\ P_\text{avg} &= \dfrac{W_\text{grid}}{t} \end{aligned}$$, where $P_\text{first}$ and $P_\text{last}$ are the first and last power and $P_\text{mid}$ the powers in between
 **Conversions:** Not needed: kilowatts times hours gives kilowatt-hours.
 **Substitution:** The sum of the intermediate powers is $$\begin{aligned} &11.0 + 10.8 + 8.7 + 5.9 + 3.1 \\ &= 39.5\,\text{kW} \end{aligned}$$ and the mean of the end points $(11.0 + 1.4) : 2 = 6.2\,\text{kW}$, so $$\begin{aligned} W_\text{grid} &= 0.5\,\text{h} \\ &\cdot (6.2\,\text{kW} + 39.5\,\text{kW}) \\ &= 22.85\,\text{kWh} \end{aligned}$$ and $P_\text{avg} = \dfrac{22.85\,\text{kWh}}{3.0\,\text{h}} = 7.617\,\text{kW}$
-**Answer:** In the answer box $23\,\text{kWh}$, two significant figures like the powers. a) The energy taken from the grid is $23\,\text{kWh}$.
+**Answer:** In the answer box $23\,\text{kWh}$, two significant figures, because some of the powers, such as $8.7\,\text{kW}$ and $1.4\,\text{kW}$, are given with two figures and the trapezoids give an approximation. a) The energy taken from the grid is $23\,\text{kWh}$.
 
 b) The average power is $7.6\,\text{kW}$.
 **Reasonableness:** If the power had stayed at $11\,\text{kW}$ for the whole $3.0\,\text{h}$, the energy taken would have been $33\,\text{kWh}$. The result is smaller because the power falls towards the end of charging, and the average power $7.6\,\text{kW}$ is between the peak power $11\,\text{kW}$ and the final value $1.4\,\text{kW}$.
@@ -291,5 +291,5 @@ The power of the station would be only $230\,\text{V} \cdot 7.609\,\text{A} \app
 **Formula:** $$\begin{aligned} W_i &= P_i \Delta t \\ W &= W_1 + W_2 + W_3 + W_4 \\ W &= (P_1 + P_2 + P_3 + P_4) \Delta t \\ K &= a W \end{aligned}$$
 **Conversions:** $a = 16\,\text{c/kWh} = 0.16\,\text{€/kWh}$
 **Substitution:** $$\begin{aligned} W &= (2\,\text{kW} + 5\,\text{kW} + 7\,\text{kW} \\ &+ 3\,\text{kW}) \\ &\cdot 1.0\,\text{h} \\ &= 17\,\text{kWh} \end{aligned}$$ and $K = 0.16\,\text{€/kWh} \cdot 17\,\text{kWh} = 2.72\,\text{€}$
-**Answer:** $2.7\,\text{€}$, two significant figures like the values read from the graph.
+**Answer:** $2.7\,\text{€}$, two significant figures like the energy $17\,\text{kWh}$ and the price $16\,\text{snt/kWh}$.
 **Reasonableness:** The mean power is $17\,\text{kWh} : 4.0\,\text{h} \approx 4.3\,\text{kW}$, which lies between the smallest and the largest power of the graph. Four hours at about $4\,\text{kW}$ is about $17\,\text{kWh}$, and it costs about $17 \cdot 0.16\,\text{€} \approx 2.7\,\text{€}$.

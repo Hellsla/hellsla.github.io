@@ -2,7 +2,7 @@
 
 > **Miksi** sähköautoa ei kannata ladata jatkojohdolla tavallisesta pistorasiasta, ja riittävätkö kodin sähköt saunaan ja auton lataukseen yhtä aikaa?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: talvi-ilta ja punainen omakotitalo lumen keskellä. Talon ikkunoista loistaa valo, ja saunan piipusta nousee savua. Talon päätyseinällä on latausasema, josta kiemurteleva latauskaapeli kulkee pihalla seisovan sinisen sähköauton etuoven alla olevaan latausliitäntään. Taustalla on kuusia ja sähkölinjan pylväs, josta johdot tulevat talon katolle." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: talvi-ilta ja punainen omakotitalo lumen keskellä. Talon ikkunoista loistaa valo, ja saunan piipusta nousee savua. Talon päätyseinällä on latausasema, josta kiemurteleva latauskaapeli kulkee pihalla seisovan sinisen sähköauton etulokasuojassa olevaan latausliitäntään. Taustalla on kuusia ja sähkölinjan pylväs, josta johdot tulevat talon katolle." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-16-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -24,7 +24,7 @@ Vain $85\,\%$ verkosta otetusta energiasta varastoituu akkuun. Loput $15\,\%$ mu
 ### Yksi vaihe vai kolme
 Suomalaiseen omakotitaloon tulee yleensä **kolmivaihesähkö**: kolme vaihejohdinta $\text{L}_1$, $\text{L}_2$ ja $\text{L}_3$ sekä nollajohdin $\text{N}$. Jokaisen vaihejohtimen ja nollajohtimen välillä on jännite $230\,\text{V}$. Tavallinen pistorasia ja vedenkeitin käyttävät yhtä vaihetta, kiuas ja latausasema yleensä kaikkia kolmea. Kun laite ottaa jokaisesta vaihejohtimesta saman virran $I$, jokainen vaihe siirtää tehon $UI$, ja kokonaisteho on kolminkertainen. Vaihejohtimien välinen jännite on $400\,\text{V}$, mutta sitä ei tässä tarvita.
 
-Laitteen virta saadaan tehosta kuten luvussa *Sähköenergia kotona*: yhdessä vaiheessa $I = P : U$. Tavallisesta pistorasiasta ladattaessa latauskaapeli rajoittaa virran yleensä noin $8\,\text{A}$:iin, jolloin teho on $230\,\text{V} \cdot 8\,\text{A} \approx 1{,}8\,\text{kW}$. Yksivaiheinen latausasema, jonka virta on $16\,\text{A}$, lataa teholla noin $3{,}7\,\text{kW}$, ja kolmivaiheinen samalla virralla kolminkertaisella teholla, noin $11\,\text{kW}$. Sama $40\,\text{kWh}$:n lataus kestää pistorasiasta yli vuorokauden, kun latauksen häviöt otetaan huomioon, kolmivaiheisella asemalla noin neljä tuntia.
+Laitteen virta saadaan tehosta kuten luvussa *Sähköenergia kotona*: yhdessä vaiheessa $I = P : U$. Tavallisesta pistorasiasta ladattaessa latauskaapeli rajoittaa virran yleensä noin $8\,\text{A}$:iin, jolloin teho on $230\,\text{V} \cdot 8\,\text{A} \approx 1{,}8\,\text{kW}$. Yksivaiheinen latausasema, jonka virta on $16\,\text{A}$, lataa teholla noin $3{,}7\,\text{kW}$, ja kolmivaiheinen samalla virralla kolminkertaisella teholla, noin $11\,\text{kW}$. Tämä edellyttää, että auton oma laturi osaa ottaa virran kaikista kolmesta vaiheesta. Sama $40\,\text{kWh}$:n lataus kestää pistorasiasta yli vuorokauden, kun latauksen häviöt otetaan huomioon, kolmivaiheisella asemalla noin neljä tuntia.
 
 ```pysahdy
 Kolmivaiheisen latausaseman teho on $6{,}9\,\text{kW}$ ja vaihejännite $230\,\text{V}$. Kuinka suuri on virta jokaisessa vaihejohtimessa?
@@ -95,7 +95,7 @@ Pääsulakkeet rajoittavat koko talon virtaa. Kun pääsulakkeet ovat $3 \cdot 2
   <foreignObject x="221" y="7.5" width="210" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{pääsulake}\ 25\,\text{A}$</div></foreignObject>
 </svg>
 
-Pääsulake ei pala heti pienestä ylikuormasta, mutta jos ylikuorma on riittävän suuri ja jatkuu pitkään, se voi palaa, ja koko talo pimenee. Siksi latausasemassa on usein **kuormanhallinta**: se mittaa pääsulakkeiden virtaa ja pienentää latausvirtaa, kun muut laitteet ovat päällä. Kun kiuas ottaa $13{,}0\,\text{A}$, autolle jää jokaisessa vaiheessa noin $12\,\text{A}$ eli noin $8{,}3\,\text{kW}$. Jos vedenkeitinkin kytketään, vaiheeseen $\text{L}_1$ jää vain noin $3\,\text{A}$, joten kuormanhallinta keskeyttää latauksen hetkeksi.
+Pääsulake ei pala heti pienestä ylikuormasta, mutta jos ylikuorma on riittävän suuri ja jatkuu pitkään, se voi palaa, ja koko talo pimenee. Siksi latausasemassa on usein **kuormanhallinta**: se mittaa pääsulakkeiden virtaa ja pienentää latausvirtaa, kun muut laitteet ovat päällä. Kun kiuas ottaa $13{,}0\,\text{A}$, autolle jää jokaisessa vaiheessa enintään $11{,}96\,\text{A}$. Turvalliseen suuntaan pyöristettynä latausvirta saa olla $11\,\text{A}$, eli latausteho on noin $7{,}6\,\text{kW}$. Jos vedenkeitinkin kytketään, vaiheeseen $\text{L}_1$ jää vain noin $3\,\text{A}$, joten kuormanhallinta keskeyttää latauksen hetkeksi.
 
 ### Johdon ja liitoksen lämpeneminen
 Johto on vastus, jonka läpi kulkee sama virta kuin laitteen. Virta kulkee laitteelle vaihejohdinta ja palaa nollajohdinta pitkin, joten kuparia on kaksi kertaa johdon pituus. Joulen lain mukaan johtoon tuleva teho on $RI^2$ (luku *Sähköteho ja vastuksen lämpeneminen*): kun virta kaksinkertaistuu, lämpenemisteho nelinkertaistuu. Kelalla olevan $25\,\text{m}$:n jatkojohdon, jonka johtimet ovat $1{,}5\,\text{mm}^2$, resistanssi on noin $0{,}57\,\Omega$, ja virralla $10\,\text{A}$ siihen tulee noin $57\,\text{W}$. Kelalta siirtyy energiaa lämpönä ympäristöön huonosti, joten kela kuumenee, ja kuumeneminen vanhentaa eristettä. Eristeen läpilyöntilujuus voi silloin heiketä, ja eriste voi pettää.
@@ -298,7 +298,7 @@ Toinen yleinen virhe on olettaa, että $64\,\text{kWh}$:n akun täyttäminen vie
 
 ## Tiivistelmä
 - Latausaika on akkuun siirrettävä energia jaettuna hyötysuhteen ja tehon tulolla, $t = W_\text{akku} : (\eta P)$. Hyötysuhde jää alle $100\,\%$, koska latauksessa on aina häviöitä, joten verkosta otetaan enemmän energiaa kuin akkuun varastoituu, ja hinta maksetaan verkosta otetusta energiasta.
-- Yksivaiheisen latauksen teho on $P = UI$, kolmivaiheisen $P = 3UI$, kun jokaisessa vaihejohtimessa on sama virta. Samalla $16\,\text{A}$:n virralla kolmivaiheinen asema lataa kolme kertaa nopeammin.
+- Yksivaiheisen latauksen teho on $P = UI$, kolmivaiheisen $P = 3UI$, kun jokaisessa vaihejohtimessa on sama virta. Samalla $16\,\text{A}$:n virralla kolmivaiheinen asema lataa kolme kertaa nopeammin, jos auto osaa käyttää kaikkia kolmea vaihetta ja hyötysuhde on sama.
 - Pääsulakkeet rajoittavat jokaisen vaihejohtimen virtaa. Saman vaiheen virrat lasketaan yhteen, ja kuormanhallinta pienentää latausvirtaa, kun kiuas tai muut laitteet ovat päällä.
 - Latausasemalla on oma ryhmä ja oma vikavirtasuoja: lataus on pitkä suuri kuorma, ja ulkona kaapelin eriste voi vaurioitua.
 - Johdon lämpenemisteho on $RI^2$: kaksinkertainen virta nelinkertaistaa sen. Kelattu jatkojohto ja löystynyt liitos kuumenevat: kelalta siirtyy huonosti lämpöä ympäristöön, ja löystyneessä liitoksessa lämpenemisteho keskittyy pieneen kohtaan.
