@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 0aa241c4841c21a0
+CONTENT-HASH: 743c76d58f8ce6c4
 
 ## Blocking
 (none)
 
 ## Polish
-- fy6-10/inquiry.json:122 — "Neljä opiskelijaa" — "Neljä oppilasta", as elsewhere in the course.
+- inquiry.json:210 (`koe-2`), :248 (`johtopaatos`) — on a phone both sit in the closed box "Lisää tutkittavaa", so the conclusion and the only test of ennuste-2 are easy to miss — add `"core": true` to both.
+- lesson.md:176 (`kolme-varausta`) — the force arrows are black, grey and green, while forces are red everywhere else (green means field lines) — draw F1, F2 and F in shades of red with labels.
+- lesson.md:5 (`hero`) — the balloon reads as floating in front of the wall, not stuck to it — add a contact shadow and let it touch a visible wall.
+- inquiry.json:213 — "Koe 2: varaus ja voima ja vastavoima" — "Koe 2: varaus sekä voima ja vastavoima".
 
 ## Checked
-- Read in full from the packet: lesson.md, inquiry.json, exit ticket, sim-spec.
-- Predictions before the evidence; koe-1 and koe-2 can refute them; ennuste-3 feedback names each wrong model.
-- Seven-stage example; transfer, graph-reading check and exit ticket consistent with the theory.
-- Delta since the last passing report: hankaus keeps positive charges in place; charge counts correct.
-- Seen as renders (390 px): hankaus, kentta, coulomb. Other figures judged from their descriptions only.
-- Not opened: the packet's page captures, the simulation.
+- Packet read: lesson.md, inquiry.json, exit ticket, sim-spec.
+- Predictions precede the evidence and koe-1/koe-2 can refute them; ennuste-3 feedback repairs each wrong model.
+- Recomputed: model forces, transfer task and its two mistakes, graph check, error-spotting distractors, worked example.
+- Captures opened: contact-1 to -4, lab-1280.
+- Drove the preview's simulation at 1280 px: marked points at 3, 6, 12 cm (axis rescales), 1/r² axis gives a line, field lines show.
+- Not checked: theory, tarkista and exercise captures at 1280 px; exercise set; simulation with a negative charge or by touch.

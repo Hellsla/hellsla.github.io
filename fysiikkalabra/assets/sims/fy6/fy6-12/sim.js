@@ -156,7 +156,9 @@ new p5((p) => {
       p.line(pxc - a, py, pxc + a, py); if (M.q > 0) p.line(pxc, py - a, pxc, py + a); }
     const dir = M.q > 0 ? 1 : -1;                            // down for a positive particle, up for the electron
     const picH = narrow ? G.sepy : G.H, clampY = (y) => Math.min(Math.max(y, 10), picH - 10);
-    const fe = clampY(py + dir * (r + Math.min(44 * sk, gap * 0.42) - 6 * sk));
+    // one length for every gap, voltage and particle: the arrow shows only the direction (the howto says so); it fits between the plate and the picture's edge
+    const fa = narrow ? Math.min(18 * sk, 48 - 10 * sk) : 28, fe = py + dir * (r + fa);
+    window.simState.fLen = Math.abs(fe - (py + dir * (r - 1 * sk)));
     arrow(pxc, py + dir * (r - 1 * sk), pxc, fe, FORCEC, 3 * sk, 11 * sk);      // from the particle's edge (teacher B 815)
     lab('$\\overline{F}$', pxc - 9 * sk, (py + fe) / 2 + 0.36 * fh, 'r', FORCEC, true);
     const vEnd = Math.sqrt(2 * M.a * M.d);
