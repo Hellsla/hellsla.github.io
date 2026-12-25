@@ -4,7 +4,7 @@ CONTENT-HASH: 42eacb72eda2d669
 ## Blocking
 
 ## Polish
-- solutions.md:222 — "säde B puolittuu noin kolme kertaa enemmän kuin säde A" can be read as three times as many; the number meant is the difference 3,7 − 0,56 ≈ 3 halvings, as 2³ needs — "säde B puolittuu noin kolme kertaa useammin eli puolittumisia on noin kolme enemmän", or only the latter.
+- solutions.md:222 — "säde B puolittuu noin kolme kertaa enemmän kuin säde A" can be read as three times as many; the number meant is the difference 3,7 − 0,56 ≈ 3 halvings, as 2³ needs — "säteellä B puolittumisia on noin kolme enemmän kuin säteellä A".
 - exercises.json fy8-14-L2-08, carried over — tolerance 0.06 rejects 1,8 cm, which comes from a half-value layer read as 1,2 cm — widen it to about 0.11.
 
 ## Checked

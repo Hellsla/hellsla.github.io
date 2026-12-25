@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d53501d25a96e407
+CONTENT-HASH: 754036e97372002e
 
 ## Blocking
 
@@ -16,4 +16,4 @@ CONTENT-HASH: d53501d25a96e407
 - Time-of-flight PET, positron range and reconstruction from many lines are stated correctly and alike in theory, feedback and exit ticket.
 - Figures viewed: X-ray, PET, radiotherapy (5 · 0,40 = 2,0 Gy), thickness gauge and the two curves are right.
 - Every choice has one correct option; every wrong option's feedback is right.
-- Hash the same at the start and the end.
+- sim.js changed during the review (first hash d53501d25a96e407): only the image panel's place and scale on a narrow screen. I read the final diff and ran the simulation again: same values. The events, readout and simState are untouched; hash the same after that run.
