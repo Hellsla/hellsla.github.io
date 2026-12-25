@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5102ea630c97939b
+CONTENT-HASH: 20909a0cc3734ea0
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- content/fi-easy/FY6/fy6-4/lesson.md:13 — "muuttuu siinä vastuksen sisäenergiaksi" is heavy — "Vastuksen jännite kertoo, kuinka paljon sähköenergiaa muuttuu vastuksen sisäenergiaksi jokaista sen läpi kulkevaa varausyksikköä kohti."
 
 ## Checked
-- Packet text read: lesson, inquiry sequence (predictions before evidence, controlled experiments, option feedback, transfer), checks, exit ticket.
-- Exercise levels and solutions: levels rise, mistake feedback repairs the error.
-- Changed figure(s) (mixed circuits: junction dots only where three wires meet): geometry rendered from figures.py with raw LaTeX labels; label layout not judged. Packet captures predate the last figure fix and were not opened.
+- Lesson, inquiry and exit ticket: both predictions are testable by their experiments; distractor feedback names the misconception; example staged.
+- Captures: none opened for this language; figures and simulation judged from the Finnish and English captures where opened; figures legible.
+- Simulation not driven in a browser.
+- Text read in this language; numbers and feedback agree with the task; wording suits its readers.

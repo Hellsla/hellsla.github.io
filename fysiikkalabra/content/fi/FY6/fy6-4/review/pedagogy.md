@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 15d081b558112512
+CONTENT-HASH: 4382f64601fbcdb3
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/fi/FY6/fy6-4/lesson.md:13 — "muuttuu siinä vastuksen sisäenergiaksi" is heavy — "Vastuksen jännite kertoo, kuinka paljon sähköenergiaa muuttuu vastuksen sisäenergiaksi kutakin sen läpi kulkenutta varausyksikköä kohti."
 
 ## Checked
-- Read in full from the packet: lesson.md, inquiry.json, exercises.json, solutions.md, exit ticket, sim-spec.
-- Predictions before the evidence; experiments can refute them; feedback names each misconception.
-- Seven-stage example; transfer with hints and mistake feedback; checks and exit ticket test concepts; exercise levels fit.
-- Delta since the last passing report: junction dots only where three wires meet; correct.
-- Seen as renders (390 px): mixed, siirto-mixed, task-mixed. Other figures judged from their descriptions only.
-- Not opened: the packet's page captures, the simulation.
+- Lesson, inquiry and exit ticket: both predictions are testable by their experiments; distractor feedback names the misconception; example staged.
+- Captures: contact sheet 1; figures legible.
+- Simulation not driven in a browser.

@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b552e6c0a6903a72
+CONTENT-HASH: 7c781206c315d557
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+- inquiry.json:331 — the conclusion's criterion asks the student to say that the numbers are model values, not measurements, but the prompt (inquiry.json:324) does not ask for it — add that request to the prompt, as fy6-4 does.
 
 ## Checked
-- Recomputed: 0,30 A, 0,20 A, 0,10 A; potentials 9,0 V, 6,0 V, 0 V; example and transfer.
-- Corrected description of the question circuit (D below R3, E below R2) matches the rendered figure, the solved circuit and the simulation.
-- Potential graph: +9,0 V, −3,0 V, −6,0 V sum to zero over the loop.
-- Bird on a line: safe only because the feet are almost at the same potential; the text says a person cannot be compared with it and the line must not be approached.
-- Content hash the same at the start and at the end.
+- lesson, inquiry and exit ticket read in full; same physics and numbers as the fi version; hash the same at the start and the end.
+- Recomputed with my own formulas: 0.30 / 0.20 / 0.10 A, V_B = 6.0 V, bird 1.92 mV, zero-point shift 3.0 V and -6.0 V, exit ticket 0.15 A / 3.5 V. All agree.
+- Current law from charge conservation with steady currents; voltage law limited to direct-current loops; signs of the potential changes right in both directions.
+- Bird on the wire: a parallel branch with a small voltage, and the warning about people is exact.
+- Simulation: potentials, currents and the graph are right for both zero points in the code; the three experiments isolate their variable; the fi captures show 9.0 / 6.0 / 0.0 V.
+- Figures of this language at 390 px viewed: circuits, polarities, current directions, scales and numbers right.
+- Not done: the simulation was judged from its code and the captures, not run in a browser.

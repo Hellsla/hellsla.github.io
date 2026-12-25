@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e60b6b36a98c25ad
+CONTENT-HASH: 7ff4fe781b8f4ac0
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- batch delta review: the rubric gives the right cause: an ammeter's small resistance in parallel lets the current bypass the lamp.
+- batch delta review: the changed lines read; error limits recomputed (1.8 % and 0.63 %), meter connections and the battery-voltage explanation right.

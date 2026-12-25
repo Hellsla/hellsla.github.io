@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8487731a9ddeb434
+CONTENT-HASH: f9150169c6d5dab7
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- content/en/FY6/fy6-5/lesson.md:167 — the example's formula stage opens with derived equations (R23, I1) without writing the voltage law and Ohm's law first — add the starting rows U - R1 I1 - R23 I1 = 0 before I1 = U : (R1 + R23).
+- content/en/FY6/fy6-5/inquiry.json:331 — a criterion expects the student to say the numbers are model values, but the prompt does not ask it — add that request to the prompt (as fy6-4 does) or drop the criterion.
 
 ## Checked
-- Circuit description now places D below R3 and E below R2, consistent with the potential-graph loop.
-- Packet text read (lesson, inquiry, exit ticket) and the change since the last pass; no page captures or simulation opened (not rebuilt here).
+- Lesson, inquiry and exit ticket: current and potential predictions precede the experiments; theory answers the opening question; example staged.
+- Captures: contact sheet 1; figures legible.
+- Simulation not driven in a browser.
+- Text read in this language; numbers and feedback agree with the task; wording suits its readers.

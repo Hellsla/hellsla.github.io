@@ -1,19 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 39e830ebfc97b5dd
+CONTENT-HASH: 13cba38d3a6e1d60
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md: the short-circuit current is $I_\text{sc}$ here (and in the simulation), but $I_\text{k}$ in the chapter *Electromotive force and internal resistance* and in the example exam. Use one symbol in the English course.
-- lesson.md, An LED changes electrical energy into light: a green LED at about 2.2 V suits older types; modern ones are near 3 V. Level C, as in the Finnish.
+- inquiry.json:452 — the conclusion's criterion asks the student to say that the numbers are model values, not measurements, but the prompt (inquiry.json:445) does not ask for it — add that request to the prompt, as fy6-4 does.
 
 ## Checked
-- Full review. Numbers, units, operators and answer keys agree with the Finnish by script in lesson.md, inquiry.json and exit-ticket.json; text read in full.
-- Own calculation: panel maximum power 0.918 W at 4.96 V, 185 mA, 27 Ω; 0.118 W at 300 Ω; open-circuit voltage 5.72 V at 500 W/m²; efficiency 15.3 %.
-- Worked example 200 Ω and 0.080 W; 220 Ω gives 18 mA; quick check 150 Ω; error task 350 Ω and 16 mA; transfer task 24.76 W.
-- The LED values of prediction 1 are the model values recomputed in the previous review; the sim's equations and constants have not changed since.
-- Simulation change since the last PASS: only the legend now follows the chosen circuit. English legend, controls, readings and warning say what the Finnish ones say.
-- Each experiment locks everything but its varied parameter. Exactly one correct option in every choice; feedback right.
-- Forward and reverse direction, anode and cathode, open and short circuit are translated the right way round.
-- Model limits are stated: no leakage or breakdown, constant temperature, calculated values.
+- batch delta review: the changed lines read; LED, reverse direction and solar-panel power statements agree with the model and the theory.

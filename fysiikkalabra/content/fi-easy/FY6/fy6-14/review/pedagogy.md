@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ae4e4a1fa0ecd0b8
+CONTENT-HASH: e388a992efbdf360
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/fi-easy/FY6/fy6-14/inquiry.json:452 — the added criterion expects the student to say the numbers are model values, but the prompt does not ask it — add that request to the prompt or drop the criterion.
 
 ## Checked
-- Learning path, activities, staged example and figures (captures) against the packet.
-- Feedback does not disclose answers before the student acts; Finnish (selkosuomi) readable.
+- batch delta review: changed wording, criteria and feedback read in this language; consistent with the Finnish change.

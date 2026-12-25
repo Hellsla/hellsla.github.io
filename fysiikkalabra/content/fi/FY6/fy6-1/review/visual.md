@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 055d08b10ed91e2a
+CONTENT-HASH: 8bc7b2b403cc46e4
 
 ## Blocking
 - None.
@@ -8,9 +8,4 @@ CONTENT-HASH: 055d08b10ed91e2a
 - None.
 
 ## Checked
-- Delta review of the diff.
-- Own 390 px captures from preview (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the changed "Pysähdy" box with its answer and worked-example step 5.
-- Packet capture sim-390 (simulation unchanged in appearance).
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: the diff, plus fy6-1-sim-390, fig-1–9, 13–15-390, fig-row-1280 (current captures; fig and row captures viewed together on one sheet).

@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: cea8c5754a92ac4c
+CONTENT-HASH: 84845bc62bbbfa34
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/fi/FY6/fy6-5/lesson.md:169 — the example's formula stage opens with derived equations (R23, I1) without writing the voltage law and Ohm's law first — add the starting rows U - R1 I1 - R23 I1 = 0 before I1 = U : (R1 + R23).
+- content/fi/FY6/fy6-5/inquiry.json:331 — a criterion expects the student to say the numbers are model values, but the prompt does not ask it — add that request to the prompt (as fy6-4 does) or drop the criterion.
 
 ## Checked
-- Read in full from the packet: lesson.md, inquiry.json, exit ticket, sim-spec.
-- Predictions before the evidence; experiments can refute them; feedback repairs the misconception.
-- Seven-stage example; transfer, three checks and exit ticket fit the goals.
-- Delta since the last passing report: hero and circuit-q descriptions match the drawings; no answer disclosed.
-- Seen as renders (390 px): circuit-q, task-lamps. Other figures judged from their descriptions only.
-- Not opened: the packet's page captures, the simulation.
+- Lesson, inquiry and exit ticket: current and potential predictions precede the experiments; theory answers the opening question; example staged.
+- Captures: contact sheet 1 and simulation at 390 px; figures legible.
+- Simulation not driven in a browser.

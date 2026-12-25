@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0e16e74f4b202256
+CONTENT-HASH: a136957f0d715a14
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Redrawn mixed-circuit pictures: dots only where three wires meet; topology matches text and tasks.
-- Both predictions are refutable by experiments that vary only R2.
-- Packet text read (lesson, inquiry, exit ticket) and the change since the last pass; no page captures or simulation opened (not rebuilt here).
+- Lesson, inquiry and exit ticket: both predictions are testable by their experiments; distractor feedback names the misconception; example staged.
+- Captures: simulation at 390 px; figures legible.
+- Simulation not driven in a browser.
+- Text read in this language; numbers and feedback agree with the task; wording suits its readers.
