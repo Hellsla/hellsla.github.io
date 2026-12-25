@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0aa241c4841c21a0
+CONTENT-HASH: 743c76d58f8ce6c4
 
 ## Blocking
+None.
 
 ## Polish
+- content/fi/FY6/fy6-10/lesson.md:85 — the caption's list of forces on each hanging balloon leaves out buoyancy, which is not small against a balloon's weight — optional: add it or say it is ignored.
 
 ## Checked
-- Whole text and inquiry. 3.99, 0.999 and 0.250 mN; 0.923 mN; 30 nC: agree.
-- New pictures. coulomb: equal and opposite forces, r between centres. hankaus: 3 electrons move from hair to balloon, positive charges stay, totals are conserved. kentta: lines out of plus and into minus, force on the positive test charge along the field.
-- Simulation code is unchanged since the last pass; its model and limits were judged from the packet, it was not run again.
+- Recomputed: 3.99/0.999/0.250/2.00 mN, 0.240 mN, 0.923 mN, 30.0 nC, ratio 16; all agree.
+- Coulomb's law conditions (point charges, spherical symmetry, vacuum/air), equal third-law pair, superposition: stated correctly.
+- Induction and polarisation mechanisms, grounding order, charge conservation: correct.
+- Force figures: directions, equal pair lengths and the to-scale sum F₁ + F₂ are right; figure loads match the text.
+- Simulation run in the browser: readings match; clipped and minimum arrows and missing induction are disclosed.

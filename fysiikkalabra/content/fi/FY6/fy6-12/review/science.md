@@ -1,16 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: aa32f5bea7a1b257
+VERDICT: FAIL
+CONTENT-HASH: de2016199cfe6029
 
 ## Blocking
-None.
+- assets/sims/fy6/fy6-12/sim.js:159 (howto: content/fi/FY6/fy6-12/inquiry.json:108) — A: the red arrow's length follows the plate gap (`Math.min(44 * sk, gap * 0.42)`), not the force. The howto says "Punainen nuoli on hiukkaseen vaikuttava voima ja sininen sen nopeus." and nowhere that its length is not to scale. At 500 V the force at d = 2.5 cm is four times that at 10 cm, yet its arrow is shorter; at 5 and 10 cm the arrows are equal; the alpha particle's double force has the proton's arrow. Experiment 1 asks the student to conclude that a wider gap gives a weaker force, and the picture shows the opposite — draw the length proportional to F (disclose any cap), or use one constant length and say in the howto that the arrow shows only the direction.
 
 ## Polish
 None.
 
 ## Checked
-- Recomputed: 4.806e-16 J, 3.248e7 m/s (11 % of c), 5 keV about 4.2e7 m/s, 42.0 km/s, 300 eV, 1.0e-7 J, 500 eV: proton 310 km/s, electron 13 000 km/s, ratio 43.
-- Equipotential figure (rendered with labels): 50 V and 1.0 cm between neighbouring lines, field lines evenly spaced and perpendicular to them, 5000 V/m.
-- Figure of gravity and field: mg and qE start at the body and point down; the work expressions match.
-- Signs: E_p = qV, the potential energy of an electron falls at a higher potential; options, feedback and summary agree.
-- Simulation judged from its code: constant acceleration, energy computed from the speed; the drawing change moved only the start of the force arrow.
-- The non-relativistic expression is justified in the example and in the model text.
+- Recomputed: 4.806·10⁻¹⁶ J, 3.25·10⁷ m/s, 309 and 13 262 km/s, 42.0 km/s, 300 eV; all agree.
+- Signs of W_AB, ΔE_p and U_AB, zero level, conservative-force condition, v ≪ c: correct.
+- Simulation numbers (500 eV at every separation, 1000 eV for alpha) are correct; only the force arrow fails.
+- Predictions, distractors, feedback, model answers and exit ticket: correct.
+- Static figures (work analogy, equipotentials, energy bars, V(x)): signs and scales right.

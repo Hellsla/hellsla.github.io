@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e3c5530b92470d73
+CONTENT-HASH: 25126b307f67959d
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- lessons/FY6/fy6-11/sim-spec.md — states arrow scale 0.3 px/µN, the simulation uses 0.2 px/µN — correct the spec.
 
 ## Checked
-- Full review: lesson text, inquiry, model part of the simulation code and all figures in the captures.
-- Changed picture abc: E points away from +Q in both panels, F along E on the positive and against E on the negative charge.
-- Changed picture plates: the two force arrows are equal at the two places, field from + to −.
-- Electron between the plates: F and a up, E down, path curves towards the + plate.
-- Recomputed: 5.0·10⁴ N/C, 2.0 kV, 1.3·10³ m/s²; simulation 100 µN at 2.0 kV, 4.0 cm and 2.0 nC.
-- The concept task has one right option (force against the field).
-- Hash the same at the start and at the end.
+- Recomputed: 100/200/66.7 µN, 5.0·10⁴ N/C, Ed = 2000 V, 3.0 e, 1333 m/s²; all agree.
+- Independent two-plate boundary-element model: uniform region to about 7 cm, about 38 kV/m at the plate end, about 9 kV/m at 14 cm; agrees with the graph.
+- E = U/d limited to wide plates away from the edges; field line is not a trajectory; plate-field explanation: correct.
+- Force, field, velocity and acceleration arrows in the figures: directions right, force and velocity not mixed.
+- Simulation run in the browser: readings match all four experiments.
+- Translation read against the Finnish: same formulas, values, conditions and correct options; no change of physics.

@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5cac7ea004d10ad4
+CONTENT-HASH: f72fd435785fc1fc
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/en/FY6/fy6-10/lesson.md:85 — the caption's list of forces on each hanging balloon leaves out buoyancy, which is not small against a balloon's weight — optional: add it or say it is ignored.
 
 ## Checked
-- Full review: lesson text, inquiry, model part of the simulation code and all figures in the captures.
-- Changed picture coulomb: the forces are a third-law pair, equally long, on the right bodies, apart for like and together for unlike charges.
-- Changed picture hankaus: 4 + and 7 − on the balloon (−3e), 4 + and 1 − in the wool (+3e); only electrons move and the total charge stays zero.
-- Changed picture kentta: field lines out of +Q and into −Q; the force on the positive test charge is along the field.
-- Induction figure: opposite charge is nearer in the conductor and in the polarised wall, so both forces attract.
-- Recomputed: 0.923 mN, 30.0 nC, ratio 16; simulation 0.999 mN at 6.0 cm.
-- Hash the same at the start and at the end.
+- Recomputed: 3.99/0.999/0.250/2.00 mN, 0.240 mN, 0.923 mN, 30.0 nC, ratio 16; all agree.
+- Coulomb's law conditions (point charges, spherical symmetry, vacuum/air), equal third-law pair, superposition: stated correctly.
+- Induction and polarisation mechanisms, grounding order, charge conservation: correct.
+- Force figures: directions, equal pair lengths and the to-scale sum F₁ + F₂ are right; figure loads match the text.
+- Simulation run in the browser: readings match; clipped and minimum arrows and missing induction are disclosed.
+- Translation read against the Finnish: same formulas, values, conditions and correct options; no change of physics.

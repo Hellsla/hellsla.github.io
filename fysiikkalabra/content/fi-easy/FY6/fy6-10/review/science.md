@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 98346d1cfce6a68e
+CONTENT-HASH: ff5167226e1a73b1
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+- content/fi-easy/FY6/fy6-10/lesson.md:85 — the caption's list of forces on each hanging balloon leaves out buoyancy, which is not small against a balloon's weight — optional: add it or say it is ignored.
 
 ## Checked
-- Recomputed: 3,99 mN at 3,0 cm, example 0,24 mN, transfer 0,923 mN, 6,24·10¹⁸ electrons per coulomb.
-- Rubbing picture: electrons move from wool to balloon, −3e and +3e, positive charges do not move; counted in the rendered figure.
-- Coulomb picture: both forces equally long and opposite, F12 acts on q2; arrows start at the body.
-- Field picture: force on the positive test charge along the field line in both panels.
-- Prediction 1: only the option with the force F0/4 is right.
-- Content hash the same at the start and at the end.
+- Recomputed: 3.99/0.999/0.250/2.00 mN, 0.240 mN, 0.923 mN, 30.0 nC, ratio 16; all agree.
+- Coulomb's law conditions (point charges, spherical symmetry, vacuum/air), equal third-law pair, superposition: stated correctly.
+- Induction and polarisation mechanisms, grounding order, charge conservation: correct.
+- Force figures: directions, equal pair lengths and the to-scale sum F₁ + F₂ are right; figure loads match the text.
+- Simulation run in the browser: readings match; clipped and minimum arrows and missing induction are disclosed.
+- Translation read against the Finnish: same formulas, values, conditions and correct options; no change of physics.

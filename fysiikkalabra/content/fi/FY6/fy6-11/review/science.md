@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a1d547bac930f9ec
+CONTENT-HASH: a627319d3973c8a6
 
 ## Blocking
+None.
 
 ## Polish
+- lessons/FY6/fy6-11/sim-spec.md — states arrow scale 0.3 px/µN, the simulation uses 0.2 px/µN — correct the spec.
 
 ## Checked
-- Whole text and inquiry. E = 5.0e4 V/m, 3e drop, 1333 m/s2, weaker field at the edge: agree.
-- New pictures abc and plates: lines straight and evenly spaced in the middle, bulging at the edges, from plus to minus. Equal force arrows at two heights show the homogeneous field; point C is outside. The moved E label is clear of the lines.
-- Simulation code is unchanged since the last pass; its model and limits were judged from the packet, it was not run again.
+- Recomputed: 100/200/66.7 µN, 5.0·10⁴ N/C, Ed = 2000 V, 3.0 e, 1333 m/s²; all agree.
+- Independent two-plate boundary-element model: uniform region to about 7 cm, about 38 kV/m at the plate end, about 9 kV/m at 14 cm; agrees with the graph.
+- E = U/d limited to wide plates away from the edges; field line is not a trajectory; plate-field explanation: correct.
+- Force, field, velocity and acceleration arrows in the figures: directions right, force and velocity not mixed.
+- Simulation run in the browser: readings match all four experiments.
