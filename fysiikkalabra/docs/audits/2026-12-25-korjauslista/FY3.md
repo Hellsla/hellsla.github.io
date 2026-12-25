@@ -4,9 +4,11 @@ PR #2119, haara `claude/korjauslista-fy3`. **Luonnos; mitään ei julkaista enne
 
 ## Tarkistukset ja mitä ei ole tehty
 
-- Täydet `check_lesson.py`-ajot (lint, ratkaisut, LaTeX, käännökset, rakennus, simulaatiot, inquiry, taitto 360–1280 px) ajetaan koontivaiheessa luku kerrallaan; fy3-1…fy3-3 läpäisivät, muiden tulos lisätään.
+- Täydet `check_lesson.py`-ajot (lint, ratkaisut, LaTeX, käännökset, rakennus, simulaatiot, inquiry, taitto 360–1280 px): kaikki 16 lukua läpi.
 - Riippumaton tiedetarkistus suomenkielisestä muutoserosta (yksi ajo, ei virallinen katselmointi): 3 merkittävää ja 2 pientä havaintoa. Korjattu: fy3-5 mallin männän nopeus, fy3-13 väli −294…−258, koe k3-d Annettu, fy3-11 W_k:n rajaus. Ennallaan: "raja √10 ≈ 3,2" kolmessa ratkaisussa ja "3" muualla (sama raja, vastaukset eivät muutu).
-- **Viralliset science-, pedagogy- ja visual-katselmoinnit tekemättä** muuttuneille luvuille, tehtäväsarjoille ja kokeelle (kolme kieltä). Ne sivut ovat `draft` eivätkä julkaistu ennen katselmointeja tai opettajan tekstihyväksyntää.
+- Viralliset katselmoinnit (science, pedagogy, visual; fi, en, selkosuomi), luvut fy3-6, 9, 12, 13, 15 ja 16 tehtäväsarjoineen: kaikki PASS, `round.py --finish` läpi. Selkosuomen fy3-16:ssa science hylkäsi ensin tiivistelmän virkkeen (ehto ja seuraus vaihtuneet); korjattu ja hyväksytty toisella kierroksella.
+- **Katselmoinnit tekemättä** luvuille fy3-1…5, 7, 8, 10, 11 ja 14: ne muuttuvat vielä simulaatiotyössä (jono 111.6, B 1037–1040), ja katselmointi ajetaan sen jälkeen kerran. Myös esimerkkikokeen (draft) ja korttien mahdollinen katselmointi tekemättä.
+- Katselmoijien viimeistelyhuomiot (ei estä julkaisua, ei korjattu): fy3-9 `meta.json`-kortissa vanha muoto T = θ + 273,15 K; fy3-12 `inquiry.json` kasvihuoneilmiö ilman rajausta "yksinkertaisen mallin mukaan"; fy3-13 ja fy3-9 taulukkotehtävien otsikko "Kuvaajan lukeminen" → "Taulukon lukeminen", L3-05 c "vain asteen osia" → "enintään noin asteen"; fy3-16 Annettu-riveillä "taulukosta", vaikka arvo on tehtävässä; "faasit" selittämättä tiivistelmässä. Loput raporteissa (`content/<kieli>/FY3/<luku>/…/review/`).
 
 ## Koordinoinnissa tehdyt muutokset
 
