@@ -16,6 +16,12 @@ Viisi simulaatiota (fy2-5:ssä, fy2-6:ssa ja fy2-7:ssä ei ole simulaatiota). Lu
 | fy2-8 | `content/fi/FY2/fy2-8/inquiry.json:116` (mallilaatikko): ei kerrota, etteivät molekyylien määrät ole mittakaavassa. Tasolla 420 ppm kuvassa on 6 CO₂-molekyyliä 29:stä eli 21 %; tekstin mukaan osuus on alle puoli promillea. | P2 | "Molekyylien määrät eivät ole mittakaavassa: hiilidioksidia on todellisuudessa alle puoli promillea ilman molekyyleistä, ja kuvaan niitä on piirretty paljon enemmän, jotta ne näkyvät." | Avauskysymys on juuri, miten näin pieni osa ilmakehästä vaikuttaa. | ei (teksti) | teksti opettajalle, 3 kieltä |
 | fy2-3 | Ei vikoja. Tarkistettu: E = Pt neljässä tilassa (1 min…24 h), kuvaajan pisteiden pikselipaikat, molemmat kokeet, ennusteen vastaukset 15 h ja 30 min. | – | – | – | – | – |
 
+## Yhdenmukaisuus (kohta 5)
+
+- Käyttöohje, Mallin oletukset ja Laskennan selitys ovat kaikissa viidessä. Nopeusvalinta on sama (0,5 · 1 · 2) kaikissa liikkuvissa; fy2-2:ssa ei ole liikettä.
+- Alusta-painike on vain fy2-1:ssä. fy2-8:ssa sen puute näkyy opiskelijalle (ks. havainto Alkutilasta).
+- Voimanuolia ei ole missään näistä viidestä.
+
 ## Epävarmat
 
 - fy2-2: kohdetta ei ole lukittu, joten ohjeen vastaisesti valittu pieni energia kirjautuu taulukkoon nollana ("0,00 EJ"). Ohjeen mukaan tehtynä näin ei käy.

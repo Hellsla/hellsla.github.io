@@ -22,6 +22,13 @@ Kuusi simulaatiota (fy1-7:ssä ja fy1-8:ssa ei ole simulaatiota). Luettu haaran 
 | fy1-6 | `content/fi/FY1/fy1-6/lesson.md:43`: "Tässä luvussa se otetaan koetulokseksi, jonka tutkit itse." Opiskelija tutkii sitä vain simulaatiossa, jonka tyhjiöhaara on v = gt ilman massaa. Saman luvun exp-2-palaute sanoo: "ei todista asiaa". | P2 (mallin tulos kokeellisena todisteena) | "Tässä luvussa se otetaan koetulokseksi: sen osoittavat tyhjiössä tehdyt kokeet, kuten Kuussa pudotetut vasara ja sulka. Simulaatiossa näet, mitä malli ennustaa." | Ainoa kohta luvussa, joka sekoittaa mallin ja mittauksen. | ei (teksti) | teksti opettajalle, 3 kieltä |
 | fy1-4 | Ei vikoja. Tarkistettu: d kuudessa tilassa pienimmän neliösumman kaavalla, kaikki kolme koetta, pisteiden pikselipaikat. Testin selite `tests/sims/fy1-4.json:80` mainitsee väärän luvun (0,285, väite 0,29297 on oikein); ei näy opiskelijalle. | – | – | – | – | – |
 
+## Yhdenmukaisuus (kohta 5)
+
+- Käyttöohje, Mallin oletukset ja Laskennan selitys ovat kaikissa kuudessa.
+- Toistonopeuden nimi vaihtelee: "Nopeus" (fy1-1, fy1-2, fy1-3), "Toistonopeus" (fy1-5), "Nopeus (toisto)" (fy1-6). Kahdessa viimeisessä tarkenne on perusteltu, koska niissä on myös kappaleen nopeus v, mutta nimen pitäisi olla sama. Ehdotus: "Toistonopeus" myös fy1-6:een.
+- fy1-2:n kertoimet 1, 100 ja 10 000 ovat aihekohtaisia ja perusteltuja (valon matka kestää tunteja).
+- Nopeusnuoli on samaa sinistä (#1971c2) fy1-5:ssä ja fy1-6:ssa. fy1-6:n pallo B on lähes samaa sinistä kuin nopeusnuolet; se ei kuvissa sekoittanut lukemia.
+
 ## Epävarmat
 
 - fy1-2: jos päivää vaihdetaan kesken valon matkan, pulssi pysähtyy vanhan päivän kohtaan. Matka ja aika ovat silti oikein, joten tätä ei kirjattu viaksi.
