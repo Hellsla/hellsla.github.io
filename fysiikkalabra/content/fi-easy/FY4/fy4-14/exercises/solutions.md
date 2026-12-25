@@ -160,10 +160,12 @@ a vasen
 G 706,3
 F_v 706,3 ylös työntö @ala
 a 0
+v alas
 ---
 G 706,3
 F_v 353,2 ylös työntö @ala
 a alas
+v alas
 ```
 **Kaava:** Ennen muutosta $\Sigma F = 0$, joten $mg - F_\text{v} = 0$ ja $F_\text{v} = mg$. Muutoksen jälkeen $F_\text{v}' = \tfrac{1}{2}mg$. Newtonin toinen laki on $\Sigma F = ma$, ja $\Sigma F = mg - F_\text{v}'$. Siksi $mg - F_\text{v}' = ma$ ja $a = \dfrac{mg - \tfrac{1}{2}mg}{m} = \dfrac{g}{2}$
 **Muunnokset:** Massa supistuu pois, joten muunnoksia ei tarvita.
@@ -180,10 +182,12 @@ a alas
 G 1,962
 F_v 0,6 alas työntö @ylä
 a alas
+v ylös
 ---
 G 1,962
 F_v 0,6 ylös työntö @ala
 a alas
+v alas
 ```
 **Kaava:** Newtonin toinen laki on $\Sigma F = ma$. Positiivinen suunta on alas. Nousussa paino ja ilmanvastus osoittavat molemmat alas: $\Sigma F = G + F_\text{v} = mg + F_\text{v}$, joten $mg + F_\text{v} = ma_1$ ja $a_1 = g + \dfrac{F_\text{v}}{m}$. Laskussa ilmanvastus osoittaa ylös: $\Sigma F = G - F_\text{v} = mg - F_\text{v}$, joten $mg - F_\text{v} = ma_2$ ja $a_2 = g - \dfrac{F_\text{v}}{m}$. Erotus on $\Delta a = a_1 - a_2 = \dfrac{2F_\text{v}}{m}$
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.

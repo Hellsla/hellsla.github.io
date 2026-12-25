@@ -234,12 +234,12 @@ Loppunopeus: $v = 20\,\text{m/s} + 1{,}5\,\text{m/s}^2 \cdot 6{,}0\,\text{s} = 2
 **Kuvaajan lukeminen:** Taulukon pisteet ovat lähes suoralla. Paikka kasvaa noin $6{,}0\,\text{m}$ joka sekunti, joten liike on tasaista. Päätepisteistä $v = \dfrac{23{,}9\,\text{m} - 0}{4{,}0\,\text{s} - 0} = 5{,}975\,\text{m/s} \approx 6{,}0\,\text{m/s}$.
 **Kaava:** Pyöräilijä liikkuu tasaisesti, $x_\text{P} = v\,t$. Auto lähtee levosta hetkellä $t_0$ ja kiihtyy tasaisesti, $x_\text{A} = \tfrac12\,a\,(t - t_0)^2$. Merkitään $\tau = t - t_0$, jolloin $x_\text{P} = v\,(\tau + t_0)$. Ohituksessa paikat ovat samat: $x_\text{P} = x_\text{A}$, eli $\tfrac12\,a\,\tau^2 = v\,(\tau + t_0)$ ja $\tfrac12\,a\,\tau^2 - v\,\tau - v\,t_0 = 0$. Positiivinen juuri on $\tau = \dfrac{v + \sqrt{v^2 + 2\,a\,v\,t_0}}{a}$.
 **Muunnokset:** $40\,\text{km/h} = 40 : 3{,}6\,\text{m/s} = 11{,}1\,\text{m/s}$. Muut suureet ovat SI-yksiköissä.
-**Sijoitus:** Juurrettava on $$\begin{aligned} &v^2 + 2\,a\,v\,t_0 = 36\,\text{m}^2/\text{s}^2 \\ &+ 2 \cdot 2{,}0 \cdot 6{,}0 \cdot 1{,}5\,\text{m}^2/\text{s}^2 \\ &= 72\,\text{m}^2/\text{s}^2 \end{aligned}$$. Neliöjuuri on $8{,}49\,\text{m/s}$. Siis
-$\tau = \dfrac{6{,}0\,\text{m/s} + 8{,}49\,\text{m/s}}{2{,}0\,\text{m/s}^2} = 7{,}24\,\text{s}$,
-$t = \tau + t_0 = 7{,}24\,\text{s} + 1{,}5\,\text{s} = 8{,}74\,\text{s}$.
+**Sijoitus:** Juurrettava on $$\begin{aligned} &v^2 + 2\,a\,v\,t_0 = 36\,\text{m}^2/\text{s}^2 \\ &+ 2 \cdot 2{,}0 \cdot 6{,}0 \cdot 1{,}5\,\text{m}^2/\text{s}^2 \\ &= 72\,\text{m}^2/\text{s}^2 \end{aligned}$$. Neliöjuuri on $8{,}485\,\text{m/s}$. Siis
+$\tau = \dfrac{6{,}0\,\text{m/s} + 8{,}485\,\text{m/s}}{2{,}0\,\text{m/s}^2} = 7{,}243\,\text{s}$,
+$t = \tau + t_0 = 7{,}243\,\text{s} + 1{,}5\,\text{s} = 8{,}743\,\text{s}$.
 Ohituspaikka:
-$x = v\,t = 6{,}0\,\text{m/s} \cdot 8{,}74\,\text{s} = 52{,}5\,\text{m}$.
-Auton nopeus ohituksessa: $v_\text{A} = a\,\tau = 2{,}0\,\text{m/s}^2 \cdot 7{,}24\,\text{s} = 14{,}5\,\text{m/s}$.
+$x = v\,t = 6{,}0\,\text{m/s} \cdot 8{,}743\,\text{s} = 52{,}5\,\text{m}$.
+Auton nopeus ohituksessa: $v_\text{A} = a\,\tau = 2{,}0\,\text{m/s}^2 \cdot 7{,}243\,\text{s} = 14{,}5\,\text{m/s}$.
 **Vastaus:** Auto ohittaa pyöräilijän noin $52\,\text{m}$ päässä pysäytysviivasta, hetkellä $t = 8{,}7\,\text{s}$. Vastauksessa on kaksi merkitsevää numeroa kuten nopeudessa ja kiihtyvyydessä. Auton nopeus on silloin $14{,}5\,\text{m/s} \approx 52\,\text{km/h}$. Se ylittää rajoituksen $40\,\text{km/h}$. Malli ei siis noudata rajoitusta.
 **Mallivastaus rajoituksen vaikutuksesta:** Malli olettaa, että auto kiihtyy koko ajan samalla kiihtyvyydellä. Rajoitus $11{,}1\,\text{m/s}$ saavutetaan jo $5{,}6\,\text{s}$ kuluttua lähdöstä, ennen laskettua ohitushetkeä. Silloin kiihdytys loppuisi ja auto ajaisi tasaisella nopeudella. Ohitus tapahtuisi myöhemmin ja kauempana kuin laskettu $52\,\text{m}$. Auto on silti pyöräilijää nopeampi ($11{,}1\,\text{m/s} > 6{,}0\,\text{m/s}$), joten se ohittaa lopulta.
-**Järkevyys:** Auto on liikkunut $$\begin{aligned} &\tfrac12 \cdot 2{,}0\,\text{m/s}^2 \cdot (7{,}24\,\text{s})^2 \\ &= 52{,}5\,\text{m} \end{aligned}$$. Se on sama kuin pyöräilijän paikka, joten paikat täsmäävät. Auton nopeus $14{,}5\,\text{m/s}$ on suurempi kuin pyöräilijän $6{,}0\,\text{m/s}$, kuten ohituksessa pitää.
+**Järkevyys:** Auto on liikkunut $$\begin{aligned} &\tfrac12 \cdot 2{,}0\,\text{m/s}^2 \cdot (7{,}243\,\text{s})^2 \\ &= 52{,}5\,\text{m} \end{aligned}$$. Se on sama kuin pyöräilijän paikka, joten paikat täsmäävät. Auton nopeus $14{,}5\,\text{m/s}$ on suurempi kuin pyöräilijän $6{,}0\,\text{m/s}$, kuten ohituksessa pitää.

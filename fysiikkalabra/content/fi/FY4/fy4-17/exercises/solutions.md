@@ -211,9 +211,9 @@ a 0
 ```
 **Kaava:** $F_\text{noste} - G = 0$, missä $G = (m_0 + m_\text{He} + m)g$ ja $m_\text{He} = \rho_\text{He} V$. Noste on $\rho_\text{ilma} V g$, joten $m = m_1 - m_0$, missä $m_1 = (\rho_\text{ilma} - \rho_\text{He})V$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Putoamiskiihtyvyys $g$ supistuu pois.
-**Sijoitus:** $m_1 = 1{,}111\,\text{kg/m}^3 \cdot 10{,}0\,\text{m}^3 = 11{,}11\,\text{kg}$ ja $m = 11{,}11\,\text{kg} - 2{,}00\,\text{kg} = 9{,}11\,\text{kg}$
-**Vastaus:** $9{,}11\,\text{kg}$, kolme merkitsevää numeroa kuten tilavuudessa $10{,}0\,\text{m}^3$ ja kuoren massassa.
-**Järkevyys:** Kymmenen kuutiometriä ilmaa painaa noin $13\,\text{kg}$, ja helium painaa siitä vain noin $1{,}8\,\text{kg}$. Pallo voi siis nostaa noin $11\,\text{kg}$, josta kuori vie $2\,\text{kg}$. Kuorman massa $9{,}11\,\text{kg}$ on tällainen.
+**Sijoitus:** $m_1 = 1{,}11\,\text{kg/m}^3 \cdot 10{,}0\,\text{m}^3 = 11{,}1\,\text{kg}$ ja $m = 11{,}1\,\text{kg} - 2{,}00\,\text{kg} = 9{,}1\,\text{kg}$
+**Vastaus:** $9{,}1\,\text{kg}$, yksi desimaali, koska ilman tiheys $1{,}29\,\text{kg/m}^3$ tunnetaan kahden desimaalin tarkkuudella.
+**Järkevyys:** Kymmenen kuutiometriä ilmaa painaa noin $13\,\text{kg}$, ja helium painaa siitä vain noin $1{,}8\,\text{kg}$. Pallo voi siis nostaa noin $11\,\text{kg}$, josta kuori vie $2\,\text{kg}$. Kuorman massa $9{,}1\,\text{kg}$ on tällainen.
 
 ## fy4-17-L3-01
 **Annettu:** $V = 1{,}00 \cdot 10^5\,\text{m}^3$, $\rho_\text{jää} = 917\,\text{kg/m}^3$, taulukosta $\rho_\text{meri} = 1{,}02 \cdot 10^3\,\text{kg/m}^3$
