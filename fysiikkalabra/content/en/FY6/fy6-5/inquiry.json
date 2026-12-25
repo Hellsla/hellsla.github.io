@@ -321,7 +321,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Based on your tables, write: what is the relationship between the currents $I_1$, $I_2$ and $I_3$ on every row, and which branch carries the larger current? At which points of the circuit does the potential change, and how large are the changes in total?",
+      "prompt": "Based on your tables, write: what is the relationship between the currents $I_1$, $I_2$ and $I_3$ on every row, and which branch carries the larger current? At which points of the circuit does the potential change, and how large are the changes in total? Also say whether the numbers are model values or measured results.",
       "model": "On every row $I_2 + I_3 = I_1$; for example, when $R_3 = 60\\,\\Omega$, the currents are $0.20\\,\\text{A} + 0.10\\,\\text{A} = 0.30\\,\\text{A}$. The current arriving at the junction divides among the branches, and no current disappears or appears. The branch with the smaller resistance carries the larger current, because the voltage across the branches is the same. The potential was $9.0\\,\\text{V}$ after the positive terminal ($A$), $6.0\\,\\text{V}$ at the points $B$ and $C$ and $0\\,\\text{V}$ at the points $D$, $E$ and $F$: it stayed the same at the points of the same wire and changed only in the source and the resistors. In the source the potential rose by $9.0\\,\\text{V}$, and in the resistors it dropped by the same amount in total, $3.0\\,\\text{V} + 6.0\\,\\text{V}$. The values are calculated by the model: in the model the wires and the source have no resistance.",
       "criteria": [
         "The answer says that the sum of the currents of the branches is on every row the current of the main wire, and justifies it with the numbers of the table.",

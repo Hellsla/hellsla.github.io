@@ -322,7 +322,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miten napajännite riippuu virrasta? Mistä kuvaajan kohdasta lähdejännite ja sisäinen resistanssi löytyvät? Mitä sarjaan- ja rinnankytkentä tekivät napajännitteelle kuormalla $1{,}0\\,\\Omega$?",
+      "prompt": "Kirjoita taulukoidesi perusteella: miten napajännite riippuu virrasta? Mistä kuvaajan kohdasta lähdejännite ja sisäinen resistanssi löytyvät? Mitä sarjaan- ja rinnankytkentä tekivät napajännitteelle kuormalla $1{,}0\\,\\Omega$? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Uuden pariston napajännite pieneni tasaisesti virran kasvaessa. Virralla $0{,}195\\,\\text{A}$ se oli $1{,}561\\,\\text{V}$ ja virralla $1{,}333\\,\\text{A}$ vain $1{,}333\\,\\text{V}$. Pisteet asettuivat laskevalle suoralle. Suora leikkaa pystyakselin lähdejännitteen $1{,}60\\,\\text{V}$ kohdalla, koska ilman virtaa napajännite on lähdejännite. Suoran kulmakertoimesta saadaan sisäinen resistanssi: $0{,}191\\,\\text{V} : 0{,}952\\,\\text{A} \\approx 0{,}20\\,\\Omega$. Kuormalla $1{,}0\\,\\Omega$ yhden pariston napajännite oli $1{,}333\\,\\text{V}$, kahden sarjaan kytketyn $2{,}286\\,\\text{V}$ ja kahden rinnan kytketyn $1{,}455\\,\\text{V}$. Sarjaankytkentä kaksinkertaistaa lähdejännitteen, mutta myös sisäisen resistanssin. Rinnankytkentä pitää lähdejännitteen samana ja puolittaa sisäisen resistanssin. Siksi napajännite kasvaa vain vähän. Arvot ovat mallin laskemia, ja mallissa lähdejännite ja sisäinen resistanssi ovat vakioita.",
       "criteria": [
         "Vastaus kertoo, että napajännite pienenee virran kasvaessa niin, että $(I, U)$-pisteet ovat laskevalla suoralla. Vastaus perustelee tämän taulukon luvuilla.",

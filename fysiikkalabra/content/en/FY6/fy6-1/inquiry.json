@@ -238,7 +238,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Use the simulation readings to explain whether electric current is used up in a lamp. Use the words charge, electric current and energy, and tell what affected the size of the current.",
+      "prompt": "Use the simulation readings to explain whether electric current is used up in a lamp. Use the words charge, electric current and energy, and tell what affected the size of the current. Also say whether the numbers are model values or measured results.",
       "criteria": [
         "The answer says that an equal charge passed through points $A$ and $B$ every time in the simulation readings, so the current is the same on both sides of the lamp.",
         "The answer says that the lamp does not use up charge but changes electrical energy into light and internal energy of the filament.",

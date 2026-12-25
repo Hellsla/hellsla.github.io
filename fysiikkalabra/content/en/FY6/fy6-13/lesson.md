@@ -82,7 +82,7 @@ Polarization creates charges on the insulator's surfaces: next to each plate is 
 ```
 
 ### The energy is in the electric field
-Moving charge from one plate to the other requires work, because the positive plate attracts electrons and the negative plate repels them. This work is stored as energy in the electric field between the plates, and when it discharges, the capacitor gives the energy back. The batteries of a flash unit can deliver only a small power, so charging the capacitor takes seconds. The capacitor discharges through the flash tube in a millisecond, and the same energy is released at a power thousands of times greater.
+Moving charge from one plate to the other requires work, because the positive plate attracts electrons and the negative plate repels them. This work is stored as energy in the electric field between the plates, and when it discharges, the capacitor gives the energy back. The batteries of a flash unit can deliver only a small power. The camera's electronics raise the voltage of the batteries and charge the capacitor slowly to $300\,\text{V}$, so charging takes seconds. The capacitor discharges through the flash tube in a millisecond, and the same energy is released at a power thousands of times greater.
 
 <figure class="unit-photo"><img src="pics/fy6/capacitor-bank.webp" alt="An electrical substation from above: groups of capacitors on frames topped with grey insulators stand on fenced gravel, joined by conductors."><figcaption>A capacitor bank at a substation. The dielectrics of capacitors working at high voltage must withstand a strong electric field. The area is fenced because a charged capacitor can be dangerous even after it has been disconnected.</figcaption></figure>
 

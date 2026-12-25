@@ -319,7 +319,7 @@
         "koe-2",
         "koe-3"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: millä komponentilla suhde $U : I$ pysyi samana jännitteestä riippumatta ja millä se muuttui? Miksi lampun suhde muuttui? Miten langan resistanssi riippui sen pituudesta?",
+      "prompt": "Kirjoita taulukoidesi perusteella: millä komponentilla suhde $U : I$ pysyi samana jännitteestä riippumatta ja millä se muuttui? Miksi lampun suhde muuttui? Miten langan resistanssi riippui sen pituudesta? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Vastuksella $U : I$ oli joka jännitteellä $10\\,\\Omega$, esimerkiksi $1{,}50\\,\\text{V} : 0{,}150\\,\\text{A} = 10{,}0\\,\\Omega$. Virta on siis suoraan verrannollinen jännitteeseen, ja vastus noudattaa Ohmin lakia; sen ominaiskäyrä on origon kautta kulkeva suora. Lampulla suhde kasvoi jännitteen mukana: $1{,}5\\,\\text{V}$:lla $8{,}2\\,\\Omega$ ja $3{,}0\\,\\text{V}$:lla $12{,}0\\,\\Omega$, ja ominaiskäyrä kaartuu. Mitä suurempi jännite, sitä kuumemmaksi lanka kuumenee, ja kuuman metallin resistanssi on suurempi. Konstantaanilangan resistanssi kaksinkertaistui, kun pituus kaksinkertaistui: $1{,}00\\,\\text{m}$:llä $2{,}50\\,\\Omega$ ja $2{,}00\\,\\text{m}$:llä $5{,}00\\,\\Omega$. Arvot ovat mallin arvoja: mallissa mittarit ovat ihanteellisia ja vastuksen ja langan lämpötila pysyy samana.",
       "criteria": [
         "Laskin suhteen $U : I$ ja totesin sen vakioksi vastuksella.",

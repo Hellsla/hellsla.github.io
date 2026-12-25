@@ -82,7 +82,7 @@ Eristeen pinnoille syntyy polarisaation vuoksi varauksia: levyä vasten on levyn
 ```
 
 ### Energia on sähkökentässä
-Varauksen siirtäminen levystä toiseen vaatii työtä, koska positiivinen levy vetää elektroneja puoleensa ja negatiivinen levy hylkii niitä. Tämä työ varastoituu levyjen väliseen sähkökenttään energiaksi, ja purkautuessaan kondensaattori luovuttaa energian takaisin. Salamalaitteen paristot jaksavat antaa vain pientä tehoa, joten kondensaattorin lataaminen kestää sekunteja. Salamaputken läpi kondensaattori purkautuu millisekunnissa, ja sama energia vapautuu tuhansia kertoja suuremmalla teholla.
+Varauksen siirtäminen levystä toiseen vaatii työtä, koska positiivinen levy vetää elektroneja puoleensa ja negatiivinen levy hylkii niitä. Tämä työ varastoituu levyjen väliseen sähkökenttään energiaksi, ja purkautuessaan kondensaattori luovuttaa energian takaisin. Salamalaitteen paristot jaksavat antaa vain pientä tehoa. Kameran elektroniikka nostaa paristojen jännitteen ja lataa kondensaattorin hitaasti $300\,\text{V}$:iin, joten lataaminen kestää sekunteja. Salamaputken läpi kondensaattori purkautuu millisekunnissa, ja sama energia vapautuu tuhansia kertoja suuremmalla teholla.
 
 <figure class="unit-photo"><img src="pics/fy6/capacitor-bank.webp" alt="Sähköasema ylhäältä: aidatulla soralla on telineissä kondensaattoriryhmiä, joiden päällä on harmaita eristimiä, ja niitä yhdistävät johtimet."><figcaption>Sähköaseman kondensaattoriparisto. Suurjännitteellä toimivien kondensaattorien eristeiden on kestettävä suuri sähkökenttä. Alue on aidattu, koska varattu kondensaattori voi olla vaarallinen vielä irrottamisen jälkeen.</figcaption></figure>
 

@@ -238,7 +238,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Selitä simulaation lukemien avulla, kuluuko sähkövirta lampussa. Käytä sanoja varaus, sähkövirta ja energia, ja kerro, mikä virran suuruuteen vaikutti.",
+      "prompt": "Selitä simulaation lukemien avulla, kuluuko sähkövirta lampussa. Käytä sanoja varaus, sähkövirta ja energia, ja kerro, mikä virran suuruuteen vaikutti. Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
         "Vastaus kertoo, että kohtien $A$ ja $B$ läpi kulki simulaation lukemissa joka kerta yhtä suuri varaus, joten virta on sama lampun molemmin puolin.",
         "Vastaus kertoo, että lamppu ei kuluta varausta vaan muuttaa sähköisen energian valoksi ja hehkulangan sisäenergiaksi.",

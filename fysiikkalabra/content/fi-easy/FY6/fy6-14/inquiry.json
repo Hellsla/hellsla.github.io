@@ -442,7 +442,7 @@
         "koe-2",
         "koe-3"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella vastaus. Miten LEDin jännite ja virta muuttuivat, kun lähteen jännite kasvoi? Mitä estosuunnassa tapahtui? Millä kuormitusvastuksella aurinkopaneelin teho oli suurin? Miksi teho oli pieni sekä hyvin pienellä että hyvin suurella vastuksella?",
+      "prompt": "Kirjoita taulukoidesi perusteella vastaus. Miten LEDin jännite ja virta muuttuivat, kun lähteen jännite kasvoi? Mitä estosuunnassa tapahtui? Millä kuormitusvastuksella aurinkopaneelin teho oli suurin? Miksi teho oli pieni sekä hyvin pienellä että hyvin suurella vastuksella? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kokeessa 1 LEDin jännite pysyi lähes samana, noin $1{,}8$–$1{,}9\\,\\text{V}$, vaikka lähteen jännite kasvoi $2{,}0\\,\\text{V}$:sta $9{,}0\\,\\text{V}$:iin. Lähes koko jännitteen lisäys tuli vastuksen yli. Virta kasvoi alle $1\\,\\text{mA}$:sta yli $21\\,\\text{mA}$:iin. LED ei siis noudata Ohmin lakia, ja vastus määrää virran. Kokeessa 2 virta oli estosuunnassa nolla. Siksi vastuksen jännite oli nolla ja koko lähteen jännite $5{,}0\\,\\text{V}$ oli LEDin yli. Kokeessa 3 paneelin teho oli nolla oikosulussa, koska jännite oli nolla. Suurella vastuksella teho oli pieni, koska virta oli pieni. Suurin teho, noin $0{,}92\\,\\text{W}$, saatiin noin $27\\,\\Omega$:n vastuksella, kun jännite oli noin $5{,}0\\,\\text{V}$ ja virta noin $184\\,\\text{mA}$. Arvot ovat mallin laskemia.",
       "criteria": [
         "Vastaus kertoo taulukon luvuilla, että LEDin jännite pysyi lähes vakiona mutta virta kasvoi moninkertaiseksi.",

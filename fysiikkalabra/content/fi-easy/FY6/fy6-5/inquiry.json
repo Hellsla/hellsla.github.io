@@ -321,7 +321,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: mikä yhteys virroilla $I_1$, $I_2$ ja $I_3$ on joka rivillä? Kumpaan haaraan kulkee suurempi virta? Missä kohdissa piiriä potentiaali muuttuu, ja kuinka suuria muutokset ovat yhteensä?",
+      "prompt": "Kirjoita taulukoidesi perusteella: mikä yhteys virroilla $I_1$, $I_2$ ja $I_3$ on joka rivillä? Kumpaan haaraan kulkee suurempi virta? Missä kohdissa piiriä potentiaali muuttuu, ja kuinka suuria muutokset ovat yhteensä? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Joka rivillä $I_2 + I_3 = I_1$. Esimerkiksi kun $R_3 = 60\\,\\Omega$, virrat ovat $0{,}20\\,\\text{A} + 0{,}10\\,\\text{A} = 0{,}30\\,\\text{A}$. Haarautumispisteeseen tuleva virta jakautuu haaroihin. Virtaa ei katoa eikä synny. Pienemmän resistanssin haaraan kulkee suurempi virta, koska haarojen yli on sama jännite. Potentiaali oli plusnavan jälkeen ($A$) $9{,}0\\,\\text{V}$, kohdissa $B$ ja $C$ $6{,}0\\,\\text{V}$ ja kohdissa $D$, $E$ ja $F$ $0\\,\\text{V}$. Se pysyi samana saman johtimen kohdissa ja muuttui vain lähteessä ja vastuksissa. Lähteessä potentiaali nousi $9{,}0\\,\\text{V}$. Vastuksissa se laski yhteensä saman verran, $3{,}0\\,\\text{V} + 6{,}0\\,\\text{V}$. Arvot ovat mallin laskemia. Mallissa johtimilla ja lähteellä ei ole resistanssia.",
       "criteria": [
         "Vastaus kertoo, että haarojen virtojen summa on joka rivillä pääjohtimen virta. Vastaus perustelee sen taulukon luvuilla.",

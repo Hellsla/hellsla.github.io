@@ -319,7 +319,7 @@
         "koe-2",
         "koe-3"
       ],
-      "prompt": "Based on your tables, write: for which component did the ratio $U : I$ stay the same regardless of the voltage, and for which did it change? Why did the ratio change for the lamp? How did the resistance of the wire depend on its length?",
+      "prompt": "Based on your tables, write: for which component did the ratio $U : I$ stay the same regardless of the voltage, and for which did it change? Why did the ratio change for the lamp? How did the resistance of the wire depend on its length? Also say whether the numbers are model values or measured results.",
       "model": "For the resistor $U : I$ was $10\\,\\Omega$ at every voltage, for example $1.50\\,\\text{V} : 0.150\\,\\text{A} = 10.0\\,\\Omega$. So the current is directly proportional to the voltage, and the resistor obeys Ohm's law; its characteristic curve is a straight line through the origin. For the lamp the ratio grew with the voltage: $8.2\\,\\Omega$ at $1.5\\,\\text{V}$ and $12.0\\,\\Omega$ at $3.0\\,\\text{V}$, and the characteristic curve bends. The greater the voltage, the hotter the wire gets, and the resistance of a hot metal is greater. The resistance of the constantan wire doubled when the length doubled: $2.50\\,\\Omega$ at $1.00\\,\\text{m}$ and $5.00\\,\\Omega$ at $2.00\\,\\text{m}$. The values are values of the model: in the model the meters are ideal and the temperature of the resistor and the wire stays the same.",
       "criteria": [
         "I calculated the ratio $U : I$ and found it constant for the resistor.",
