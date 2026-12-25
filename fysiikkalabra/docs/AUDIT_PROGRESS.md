@@ -189,38 +189,38 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| FY8-01 | P0 | Valosähköinen ilmiö, aaltomalli | kesken | | |
-| FY8-02 | P1 | Valosähköinen ilmiö | kesken | | |
-| FY8-03 | P1 | Valosähköinen ilmiö | kesken | | |
-| FY8-04 | P2 | Valosähköinen ilmiö | kesken | | |
-| FY8-05 | P1 | Spektrit | kesken | | |
-| FY8-06 | P1 | Fluoresenssi | kesken | | |
-| FY8-07 | P1 | Vetyatomi | kesken | | |
-| FY8-08 | P1 | Aalto-hiukkasdualismi | kesken | | |
-| FY8-09 | P1 | Comptonin ilmiö | kesken | | |
-| FY8-10 | P1 | Fotonien lukumäärä | kesken | | |
-| FY8-11 | P1 | Aaltomekaaninen atomimalli | kesken | | |
-| FY8-12 | P1 | LED ja Planckin vakio | kesken | | |
-| FY8-13 | P2 | Planckin vakion mittaaminen | kesken | | |
-| FY8-14 | P1 | Laser | kesken | | |
-| FY8-15 | P1 | Populaatioinversio | kesken | | |
-| FY8-16 | P2 | Atomiydin | kesken | | |
-| FY8-17 | P1 | Hajoamislaki | kesken | | |
-| FY8-18 | P1 | Hajoamislaki | kesken | | |
-| FY8-19 | P0 | Hajoamislaki, tehtävä 9-25 | kesken | | |
-| FY8-20 | P1 | Hajoamislaki, tehtävä 9-16 | kesken | | |
-| FY8-21 | P1 | Massavaje ja sidosenergia | kesken | | |
-| FY8-22 | P1 | Fissio ja fuusio | kesken | | |
-| FY8-23 | P1 | Ionisoiva säteily | kesken | | |
-| FY8-24 | P1 | Vaimenemislaki | kesken | | |
-| FY8-25 | P1 | Säteilyannos | kesken | | |
-| FY8-26 | P1 | Säteilyannos | kesken | | |
-| FY8-27 | P1 | Säteily lääketieteessä, PET | kesken | | |
-| FY8-28 | P1 | Säteily lääketieteessä | kesken | | |
-| FY8-29 | P1 | Standardimalli | kesken | | |
-| FY8-30 | P1 | Standardimalli | kesken | | |
-| FY8-31 | P1 | Maailmankaikkeuden kehitys | kesken | | |
-| FY8-32 | P1 | Kosminen taustasäteily | kesken | | |
+| FY8-01 | P0 | Valosähköinen ilmiö, aaltomalli | korjattu | fy8-1 lesson.md: I = P/A, kohtisuora pinta-ala (fi, en, selko) | lint, i18n |
+| FY8-02 | P1 | Valosähköinen ilmiö | korjattu | fy8-1 teoria, sovella s1 d: rajaus tavalliseen valoon | lint, i18n |
+| FY8-03 | P1 | Valosähköinen ilmiö | korjattu | fy8-1 teoria, tehtävät, kalvot, koe k1 a: samanvärinen valo, sekunnissa | lint, i18n |
+| FY8-04 | P2 | Valosähköinen ilmiö | korjattu | fy8-1: elektronivoltti määritellään ensimmäisellä käytöllä | lint, i18n |
+| FY8-05 | P1 | Spektrit | korjattu | fy8-2: atomikaasu, molekyylikaasulla voi olla kaistoja | lint, i18n |
+| FY8-06 | P1 | Fluoresenssi | korjattu | fy8-2: fluoresenssivalon aallonpituus yleensä pidempi | lint, i18n |
+| FY8-07 | P1 | Vetyatomi | korjattu | fy8-3: fotonin energia vastaa mahdollisen siirtymän energiaeroa | lint, i18n |
+| FY8-08 | P1 | Aalto-hiukkasdualismi | korjattu | fy8-4, koe k5 d: \|ψ\|² todennäköisyystiheys, eri kuin intensiteetti | lint, i18n |
+| FY8-09 | P1 | Comptonin ilmiö | korjattu | fy8-4: elektroni mallissa aluksi levossa | lint, i18n |
+| FY8-10 | P1 | Fotonien lukumäärä | korjattu | fy8-4: sama taajuus ja keskimääräinen teho | lint, i18n |
+| FY8-11 | P1 | Aaltomekaaninen atomimalli | jo kunnossa | fy8-5: solmuja yhteensä n − 1 | luettu |
+| FY8-12 | P1 | LED ja Planckin vakio | korjattu | fy8-6, koe k2 d: kynnys ei ole tarkka raja | lint, i18n |
+| FY8-13 | P2 | Planckin vakion mittaaminen | jo kunnossa | fy8-6 teoria: likimääräisyys ja poikkeamat mainittu | luettu |
+| FY8-14 | P1 | Laser | korjattu | fy8-7, koe k1 f, kortti: polarisaatio; fotonin vaiheen kopiointi pois | lint, i18n |
+| FY8-15 | P1 | Populaatioinversio | korjattu | fy8-7: ehto rajattu luvun malliin | lint, i18n |
+| FY8-16 | P2 | Atomiydin | jo kunnossa | fy8-8 teoria: energian jako ja kvantittuneet tasot | luettu |
+| FY8-17 | P1 | Hajoamislaki | korjattu | fy8-9, koe k3 b, kortti: keskimäärin puolet | lint, i18n |
+| FY8-18 | P1 | Hajoamislaki | korjattu | fy8-9, rutiini, kortti: todennäköisyys aikayksikköä kohti | lint, i18n |
+| FY8-19 | P0 | Hajoamislaki, tehtävä 9-25 | korjattu | fy8-9 tehtävä 9-25: jäljelle jäävät osuudet kerrotaan (fi, en, selko) | lint, i18n, latex |
+| FY8-20 | P1 | Hajoamislaki, tehtävä 9-16 | korjattu | fy8-9 tehtävä 9-16: keskihajonta √N, N ± √N | check_solutions |
+| FY8-21 | P1 | Massavaje ja sidosenergia | jo kunnossa | fy8-10 teoria erottaa atomi- ja ydinmassat | luettu |
+| FY8-22 | P1 | Fissio ja fuusio | korjattu | fy8-10, fy8-11: nikkeli-62 suurin, rauta-56 lähellä (tekstit ja tekstivastineet) | lint, i18n |
+| FY8-23 | P1 | Ionisoiva säteily | korjattu | fy8-12: väite koskee yksittäistä fotonia | lint, i18n |
+| FY8-24 | P1 | Vaimenemislaki | korjattu | fy8-12, kortit: kapea keila, aine ja fotonien energia | lint, i18n |
+| FY8-25 | P1 | Säteilyannos | vaatii päätöksen | annosväite, FY8.md kysymys 1; STUK ei tarkistettu | – |
+| FY8-26 | P1 | Säteilyannos | korjattu | koe k6, sovella s3 d, kortti: pieni lähde, ei vaimennusta; fy8-13 teoria jo kunnossa | luettu |
+| FY8-27 | P1 | Säteily lääketieteessä, PET | korjattu | fy8-14: havaintolinja ja laskennallinen rekonstruktio | lint, i18n |
+| FY8-28 | P1 | Säteily lääketieteessä | vaatii päätöksen | annosväite, FY8.md kysymys 2; STUK ei tarkistettu | – |
+| FY8-29 | P1 | Standardimalli | korjattu | fy8-15: valenssikvarkit, gluonit ja merikvarkit | lint, i18n |
+| FY8-30 | P1 | Standardimalli | korjattu | fy8-15: gravitaatio ei kuulu standardimalliin, gravitoni hypoteettinen | lint, i18n |
+| FY8-31 | P1 | Maailmankaikkeuden kehitys | korjattu | fy8-16: tavallisen (baryonisen) aineen massasta | lint, i18n |
+| FY8-32 | P1 | Kosminen taustasäteily | ei aihetta muutokseen | fy8-16: b/2,725 K = 1,06 mm, ei ristiriitaa | laskettu |
 
 ## PED (18 kohtaa; tekijä: J1)
 
