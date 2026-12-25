@@ -68,7 +68,7 @@
         {
           "text": "The same force acts on both.",
           "correct": true,
-          "feedback": "In the model, exactly this happens: a force of $83.4\\,\\mu\\text{N}$ acts on each boulder, and the forces stay equal to each other even when the mass of one is changed. The forces are an interaction pair (Newton's third law). The accelerations, on the other hand, are different: the smaller boulder accelerates at $41.7\\,\\text{nm/s}^2$, the larger only at $8.34\\,\\text{nm/s}^2$."
+          "feedback": "This is exactly what happens in the model: a force of $83.4\\,\\mu\\text{N}$ acts on each boulder, and the forces stay equal to each other even when the mass of one is changed. The forces are an interaction pair (Newton's third law). The accelerations, on the other hand, are different: the smaller boulder accelerates at $41.7\\,\\text{nm/s}^2$, the larger only at $8.34\\,\\text{nm/s}^2$."
         },
         {
           "text": "On the larger one, because the greater mass pulls more.",
@@ -95,7 +95,7 @@
         {
           "text": "The force falls to a quarter of the original.",
           "correct": true,
-          "feedback": "In the model, exactly this happens: the force falls from $742\\,\\mu\\text{N}$ to $185\\,\\mu\\text{N}$. The product $F r^2$ is about $6670\\,\\mu\\text{N}\\cdot\\text{m}^2$ at every distance, so $F$ is inversely proportional to the square of the distance."
+          "feedback": "This is exactly what happens in the model: the force falls from $742\\,\\mu\\text{N}$ to $185\\,\\mu\\text{N}$. The product $F r^2$ is about $6670\\,\\mu\\text{N}\\cdot\\text{m}^2$ at every distance, so $F$ is inversely proportional to the square of the distance."
         },
         {
           "text": "The force stays the same, because the masses of the boulders do not change.",

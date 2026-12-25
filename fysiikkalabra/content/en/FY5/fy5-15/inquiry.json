@@ -69,7 +69,7 @@
         {
           "text": "About $84\\,\\text{dB}$, because a fourfold difference in intensity shows in the level as only a few decibels.",
           "correct": true,
-          "feedback": "In the model, exactly this happens: at $4.0\\,\\text{m}$ the level is $84.0\\,\\text{dB}$ and at $8.0\\,\\text{m}$ it is $77.9\\,\\text{dB}$. The intensity falls to a quarter every time, but the level decreases by only about $6\\,\\text{dB}$, because the scale is logarithmic."
+          "feedback": "This is exactly what happens in the model: at $4.0\\,\\text{m}$ the level is $84.0\\,\\text{dB}$ and at $8.0\\,\\text{m}$ it is $77.9\\,\\text{dB}$. The intensity falls to a quarter every time, but the level decreases by only about $6\\,\\text{dB}$, because the scale is logarithmic."
         },
         {
           "text": "Still $90\\,\\text{dB}$, because the power of the loudspeaker does not change.",
@@ -96,7 +96,7 @@
         {
           "text": "About $93\\,\\text{dB}$, because doubling the intensity raises the level by only a few decibels.",
           "correct": true,
-          "feedback": "In the model, exactly this happens: with two loudspeakers the level is $93.0\\,\\text{dB}$, with four $96.0\\,\\text{dB}$ and with ten $100.0\\,\\text{dB}$. The intensity grows in the same proportion as the number of loudspeakers, and every doubling raises the level by about $3\\,\\text{dB}$."
+          "feedback": "This is exactly what happens in the model: with two loudspeakers the level is $93.0\\,\\text{dB}$, with four $96.0\\,\\text{dB}$ and with ten $100.0\\,\\text{dB}$. The intensity grows in the same proportion as the number of loudspeakers, and every doubling raises the level by about $3\\,\\text{dB}$."
         },
         {
           "text": "Still $90\\,\\text{dB}$, because the loudspeakers are equally loud.",

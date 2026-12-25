@@ -473,7 +473,7 @@ Uudet tai muuttuneet näkyvät tekstit. en ja fi-easy vastaavat suomea.
 
 **Palautteet (B 1040), kaikki FY5-luvut**
 
-- NYT: "Mallin arvot tukevat tätä" UUSI: "Mallissa käy juuri näin" (en "The values of the model support this" / "The model's values support this" → "In the model, exactly this happens").
+- NYT: "Mallin arvot tukevat tätä" UUSI: "Mallissa käy juuri näin" (en "The values of the model support this" / "The model's values support this" → "This is exactly what happens in the model").
 - NYT: "Mallin arvot kumoavat tämän", "näyttävät päinvastaista", "osoittavat tämän vääräksi", "näyttävät, että tämä on väärin" UUSI: "Mallissa käy toisin" (kiinteä pää: "Mallissa käy kiinteällä päällä toisin"); en "refute / contradict / disprove / rule out / show the opposite" → "In the model, something different happens".
 
 **Avoin tehtävä fy5-9 (UUSI)**

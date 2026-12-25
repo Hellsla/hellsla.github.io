@@ -87,7 +87,7 @@
         {
           "text": "Almost $0\\,\\text{mm}$: the water at point P stays almost at rest.",
           "correct": true,
-          "feedback": "In the model, exactly this happens: at $x = 1.4\\,\\text{cm}$ the path difference is $0.97\\,\\text{cm}$ and the amplitude only $0.1\\,\\text{mm}$, and at $x = 0$ the path difference is $0$ and the amplitude $2.0\\,\\text{mm}$. With a path difference of half a wavelength the wave from farther away lags by half a period, so a crest meets a trough and the waves cancel."
+          "feedback": "This is exactly what happens in the model: at $x = 1.4\\,\\text{cm}$ the path difference is $0.97\\,\\text{cm}$ and the amplitude only $0.1\\,\\text{mm}$, and at $x = 0$ the path difference is $0$ and the amplitude $2.0\\,\\text{mm}$. With a path difference of half a wavelength the wave from farther away lags by half a period, so a crest meets a trough and the waves cancel."
         },
         {
           "text": "$2.0\\,\\text{mm}$: two waves together make a vibration twice as large.",

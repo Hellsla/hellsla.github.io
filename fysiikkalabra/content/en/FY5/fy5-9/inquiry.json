@@ -64,7 +64,7 @@
         {
           "text": "The period stays the same.",
           "correct": true,
-          "feedback": "In the model, exactly this happens: the period is $0.993\\,\\text{s}$ with both amplitudes. With double the amplitude the spring pulls with double the force at every corresponding point, and the greatest speed doubles to $0.632\\,\\text{m/s}$. The longer distance is covered at a greater speed in the same time."
+          "feedback": "This is exactly what happens in the model: the period is $0.993\\,\\text{s}$ with both amplitudes. With double the amplitude the spring pulls with double the force at every corresponding point, and the greatest speed doubles to $0.632\\,\\text{m/s}$. The longer distance is covered at a greater speed in the same time."
         }
       ]
     },
@@ -91,7 +91,7 @@
         {
           "text": "The period stays the same.",
           "correct": true,
-          "feedback": "In the model, exactly this happens: the period is $2.010\\,\\text{s}$ with both the $0.10\\,\\text{kg}$ and the $1.0\\,\\text{kg}$ bob. The weight and the inertia grow in the same proportion, so the acceleration and the whole motion stay the same. Only the energy grows tenfold."
+          "feedback": "This is exactly what happens in the model: the period is $2.010\\,\\text{s}$ with both the $0.10\\,\\text{kg}$ and the $1.0\\,\\text{kg}$ bob. The weight and the inertia grow in the same proportion, so the acceleration and the whole motion stay the same. Only the energy grows tenfold."
         }
       ]
     },

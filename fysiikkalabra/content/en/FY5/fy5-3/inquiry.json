@@ -58,7 +58,7 @@
         {
           "text": "Straight along the tangent of the path.",
           "figure": "fy5-3/opt-tangent",
-          "feedback": "In the model, exactly this happens: the path of the puck after the break makes an angle of $90.0^\\circ$ with the direction of the string, and the speed after the break is the same as the speed before it, for example $3.14\\,\\text{m/s}$. When the string no longer pulls, no force acts on the puck horizontally, so it continues with the velocity it had at the moment of the break, and that velocity was along the tangent.",
+          "feedback": "This is exactly what happens in the model: the path of the puck after the break makes an angle of $90.0^\\circ$ with the direction of the string, and the speed after the break is the same as the speed before it, for example $3.14\\,\\text{m/s}$. When the string no longer pulls, no force acts on the puck horizontally, so it continues with the velocity it had at the moment of the break, and that velocity was along the tangent.",
           "correct": true
         },
         {
@@ -97,7 +97,7 @@
         {
           "text": "Twice as great, because Aino travels twice the distance in the same time.",
           "correct": true,
-          "feedback": "In the model, exactly this happens: $1.57\\,\\text{m/s}$ and $3.14\\,\\text{m/s}$, ratio $2.0$. The circumference $2\\pi r$ grows in the same ratio as the radius, and the time is the same."
+          "feedback": "This is exactly what happens in the model: $1.57\\,\\text{m/s}$ and $3.14\\,\\text{m/s}$, ratio $2.0$. The circumference $2\\pi r$ grows in the same ratio as the radius, and the time is the same."
         },
         {
           "text": "Four times as great, because the size of a circle grows with the square of the radius.",

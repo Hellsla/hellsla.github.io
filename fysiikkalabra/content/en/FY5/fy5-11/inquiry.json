@@ -59,7 +59,7 @@
         {
           "text": "The angle of reflection is $60^\\circ$ from the normal.",
           "correct": true,
-          "feedback": "In the model, exactly this happens. The angle of incidence from the normal is $90^\\circ - 30^\\circ = 60^\\circ$, and when $\\alpha = 60^\\circ$ is set in the simulation, the angle of reflection is $\\beta = 60^\\circ$. The reflected ray also makes an angle of $30^\\circ$ with the surface of the wall."
+          "feedback": "This is exactly what happens in the model. The angle of incidence from the normal is $90^\\circ - 30^\\circ = 60^\\circ$, and when $\\alpha = 60^\\circ$ is set in the simulation, the angle of reflection is $\\beta = 60^\\circ$. The reflected ray also makes an angle of $30^\\circ$ with the surface of the wall."
         },
         {
           "text": "The angle of reflection is $120^\\circ$, because the wave turns back.",
@@ -90,7 +90,7 @@
         {
           "text": "A downward pulse.",
           "correct": true,
-          "feedback": "In the model, exactly this happens: the displacement of a pulse reflected from a fixed end is $y_\\text{r} = -3.0\\,\\text{cm}$, from a free end $+3.0\\,\\text{cm}$. A fixed end stays in place, and the wall pulls the rope down with a force as great as the pulse pulls the fastening up. That is why the pulse is inverted."
+          "feedback": "This is exactly what happens in the model: the displacement of a pulse reflected from a fixed end is $y_\\text{r} = -3.0\\,\\text{cm}$, from a free end $+3.0\\,\\text{cm}$. A fixed end stays in place, and the wall pulls the rope down with a force as great as the pulse pulls the fastening up. That is why the pulse is inverted."
         },
         {
           "text": "No pulse returns, because the wall damps it.",
@@ -117,7 +117,7 @@
         {
           "text": "The wave spreads over a wider and wider area behind the slit.",
           "correct": true,
-          "feedback": "In the model, exactly this happens: the spreading angle is $8.7^\\circ$ when $b = 8.0\\,\\text{cm}$, $17.6^\\circ$ when $b = 4.0\\,\\text{cm}$, and $90^\\circ$, the whole area behind the slit, when $b = 1.0\\,\\text{cm}$. When the slit is less than about half the wavelength wide, the points at the slit act like one source of wavelets. Already when $b \\approx \\lambda$, the spreading is large."
+          "feedback": "This is exactly what happens in the model: the spreading angle is $8.7^\\circ$ when $b = 8.0\\,\\text{cm}$, $17.6^\\circ$ when $b = 4.0\\,\\text{cm}$, and $90^\\circ$, the whole area behind the slit, when $b = 1.0\\,\\text{cm}$. When the slit is less than about half the wavelength wide, the points at the slit act like one source of wavelets. Already when $b \\approx \\lambda$, the spreading is large."
         },
         {
           "text": "The slit does not affect the direction of the wave, only the amount of wave that gets through.",

@@ -63,7 +63,7 @@
           "text": "The moved support carries more and the other less, and their sum stays the same.",
           "figure": "fy5-2/opt-moved",
           "correct": true,
-          "feedback": "In the model, exactly this happens: when support 2 is at $2.5\\,\\text{m}$, $N_2 = 147\\,\\text{N}$ and $N_1 = 49\\,\\text{N}$. The sum is always the weight of the plank, $196\\,\\text{N}$. Support 2 is then $0.5\\,\\text{m}$ and support 1 $1.5\\,\\text{m}$ from the centre of mass, and the ratio of the support forces, $3 : 1$, is the inverse ratio of the distances."
+          "feedback": "This is exactly what happens in the model: when support 2 is at $2.5\\,\\text{m}$, $N_2 = 147\\,\\text{N}$ and $N_1 = 49\\,\\text{N}$. The sum is always the weight of the plank, $196\\,\\text{N}$. Support 2 is then $0.5\\,\\text{m}$ and support 1 $1.5\\,\\text{m}$ from the centre of mass, and the ratio of the support forces, $3 : 1$, is the inverse ratio of the distances."
         },
         {
           "text": "The support farther from the middle carries more, because its lever arm is longer.",
@@ -96,7 +96,7 @@
         {
           "text": "When the common centre of mass of the plank and the box moves past support 2.",
           "correct": true,
-          "feedback": "In the model, exactly this happens: $N_1$ decreases as the box moves and is zero when the box is at $3.5\\,\\text{m}$. The common centre of mass is then at support 2, $x_\\text{cm} = 3.0\\,\\text{m}$. Beyond that the moments of the weights about support 2 rotate the plank in one direction, and the plank topples."
+          "feedback": "This is exactly what happens in the model: $N_1$ decreases as the box moves and is zero when the box is at $3.5\\,\\text{m}$. The common centre of mass is then at support 2, $x_\\text{cm} = 3.0\\,\\text{m}$. Beyond that the moments of the weights about support 2 rotate the plank in one direction, and the plank topples."
         },
         {
           "text": "Only when the box is at the end of the plank, because only a centre of mass at the edge topples it.",

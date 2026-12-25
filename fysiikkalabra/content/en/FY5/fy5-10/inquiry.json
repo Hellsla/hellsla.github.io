@@ -68,7 +68,7 @@
           "text": "It moves up and down but stays at the same place along the rope.",
           "figure": "fy5-10/opt-updown",
           "correct": true,
-          "feedback": "In the model, exactly this happens: in a transverse wave the greatest displacement of the point $P$ is $5.0\\,\\text{cm}$ vertically, that is, the amplitude of the wave, and along the rope it does not move at all, although the wave travels $2.0\\,\\text{m}$ every second."
+          "feedback": "This is exactly what happens in the model: in a transverse wave the greatest displacement of the point $P$ is $5.0\\,\\text{cm}$ vertically, that is, the amplitude of the wave, and along the rope it does not move at all, although the wave travels $2.0\\,\\text{m}$ every second."
         },
         {
           "text": "It moves up and down and at the same time gradually shifts towards the post.",
@@ -101,7 +101,7 @@
         {
           "text": "The wave travels equally fast, and the wavelength is halved.",
           "correct": true,
-          "feedback": "In the model, exactly this happens: the speed stays at $2.0\\,\\text{m/s}$, and the wavelength shortens from $2.0\\,\\text{m}$ to $1.0\\,\\text{m}$. When crests are formed twice as often and travel equally fast, they are half as far from each other."
+          "feedback": "This is exactly what happens in the model: the speed stays at $2.0\\,\\text{m/s}$, and the wavelength shortens from $2.0\\,\\text{m}$ to $1.0\\,\\text{m}$. When crests are formed twice as often and travel equally fast, they are half as far from each other."
         },
         {
           "text": "The wavelength stays the same, and the wave travels half as fast.",

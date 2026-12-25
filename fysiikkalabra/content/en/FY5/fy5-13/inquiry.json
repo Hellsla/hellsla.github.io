@@ -66,7 +66,7 @@
         {
           "text": "At $200\\,\\text{Hz}$, which is twice as much.",
           "correct": true,
-          "feedback": "In the model, exactly this happens: the greatest displacement was about $16.7\\,\\text{mm}$ at $200\\,\\text{Hz}$ and there were three nodes, but at $150\\,\\text{Hz}$ only about $1.0\\,\\text{mm}$. Two loops need a wavelength half as long, and since the speed of the wave is the same, the frequency must be twice as high."
+          "feedback": "This is exactly what happens in the model: the greatest displacement was about $16.7\\,\\text{mm}$ at $200\\,\\text{Hz}$ and there were three nodes, but at $150\\,\\text{Hz}$ only about $1.0\\,\\text{mm}$. Two loops need a wavelength half as long, and since the speed of the wave is the same, the frequency must be twice as high."
         },
         {
           "text": "At $50\\,\\text{Hz}$, because two loops need a longer wave.",
@@ -101,7 +101,7 @@
         {
           "text": "$300\\,\\text{Hz}$, three times as much.",
           "correct": true,
-          "feedback": "In the model, exactly this happens: the displacement was about $16.7\\,\\text{mm}$ at $100\\,\\text{Hz}$, $300\\,\\text{Hz}$ and $500\\,\\text{Hz}$, but only about $1.0\\,\\text{mm}$ at $200\\,\\text{Hz}$ and $400\\,\\text{Hz}$. There is a node at the closed end and an antinode at the open end, so the length of the tube is $\\tfrac{\\lambda}{4}$, $\\tfrac{3\\lambda}{4}$ or $\\tfrac{5\\lambda}{4}$."
+          "feedback": "This is exactly what happens in the model: the displacement was about $16.7\\,\\text{mm}$ at $100\\,\\text{Hz}$, $300\\,\\text{Hz}$ and $500\\,\\text{Hz}$, but only about $1.0\\,\\text{mm}$ at $200\\,\\text{Hz}$ and $400\\,\\text{Hz}$. There is a node at the closed end and an antinode at the open end, so the length of the tube is $\\tfrac{\\lambda}{4}$, $\\tfrac{3\\lambda}{4}$ or $\\tfrac{5\\lambda}{4}$."
         },
         {
           "text": "$150\\,\\text{Hz}$, one and a half times as much.",
