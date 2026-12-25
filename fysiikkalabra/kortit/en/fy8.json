@@ -496,7 +496,7 @@
    "luku": "fy8-2",
    "aihe": "fy8-kvantti-ilmioiden-sovellukset",
    "kasite": "Fluorescence",
-   "maaritelma": "After energy is absorbed, light is produced quickly as the excited state de-excites."
+   "maaritelma": "The material absorbs energy and emits light almost immediately as the excited state de-excites."
   },
   {
    "id": "fy8-fosforenssi",
@@ -752,7 +752,7 @@
    "luku": "fy8-8",
    "aihe": "fy8-radioaktiivisuus",
    "kasite": "Radioactivity",
-   "maaritelma": "An unstable atomic nucleus changes by itself into another nucleus and emits radiation as it does so."
+   "maaritelma": "An unstable atomic nucleus decays by itself and emits radiation as it does so. Alpha and beta decay produce a different nuclide; in gamma decay the nuclide stays the same."
   },
   {
    "id": "fy8-emoydin",
@@ -1228,7 +1228,7 @@
    "luku": "fy8-16",
    "aihe": "fy8-maailmankaikkeus",
    "kasite": "Cosmic inflation",
-   "maaritelma": "A phase of very rapid expansion of the early universe."
+   "maaritelma": "A hypothesised phase of extremely rapid expansion at the very beginning of the universe; it has not been observed directly."
   },
   {
    "id": "fy8-nukleosynteesi",

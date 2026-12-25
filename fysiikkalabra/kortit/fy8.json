@@ -496,14 +496,14 @@
    "luku": "fy8-2",
    "aihe": "fy8-kvantti-ilmioiden-sovellukset",
    "kasite": "Fluoresenssi",
-   "maaritelma": "Absorboidun energian jälkeen valo syntyy nopeasti viritystilan purkautuessa."
+   "maaritelma": "Aine absorboi energiaa ja lähettää lähes heti valoa, kun viritystila purkautuu."
   },
   {
    "id": "fy8-fosforenssi",
    "moduuli": "FY8",
    "luku": null,
    "aihe": "fy8-kvantti-ilmioiden-sovellukset",
-   "kasite": "Fosforenssi",
+   "kasite": "Fosforesenssi",
    "maaritelma": "Viritystila purkautuu hitaasti, joten aine voi lähettää valoa vielä virityksen päätyttyä."
   },
   {
@@ -752,7 +752,7 @@
    "luku": "fy8-8",
    "aihe": "fy8-radioaktiivisuus",
    "kasite": "Radioaktiivisuus",
-   "maaritelma": "Epästabiili atomiydin muuttuu itsestään toiseksi ytimeksi ja lähettää samalla säteilyä."
+   "maaritelma": "Epästabiili atomiydin hajoaa itsestään ja lähettää samalla säteilyä. Alfa- ja beetahajoamisessa syntyy toinen ydinlaji, gammahajoamisessa ydinlaji pysyy samana."
   },
   {
    "id": "fy8-emoydin",
@@ -1228,7 +1228,7 @@
    "luku": "fy8-16",
    "aihe": "fy8-maailmankaikkeus",
    "kasite": "Kosminen inflaatio",
-   "maaritelma": "Varhaisen maailmankaikkeuden erittäin nopea laajenemisvaihe."
+   "maaritelma": "Hypoteesin mukainen erittäin nopea laajenemisvaihe aivan maailmankaikkeuden alussa; sitä ei ole suoraan havaittu."
   },
   {
    "id": "fy8-nukleosynteesi",

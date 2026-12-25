@@ -108,7 +108,7 @@ $$. $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1{,}8796 \cdo
 **Vastaus:** $1{,}06\,\text{pm}$, kolme merkitsevää numeroa; tarkemmin $1{,}057\,\text{pm}$, neljä numeroa kuten energiaerossa $1173{,}3\,\text{keV}$.
 **Järkevyys:** Mitattu gammafotoni on $1173{,}2\,\text{keV}$, yksi koboltti-60:n gammaspektrin kahdesta piikistä; ero $0{,}1\,\text{keV}$ tasojen erotukseen $1173{,}3\,\text{keV}$ johtuu lähes kokonaan tasojen pyöristyksestä (tarkka tasojen erotus on $1173{,}24\,\text{keV}$), ja ytimen rekyyli vie vain noin $0{,}01\,\text{keV}$. Ero ei muuta aallonpituutta kolmen numeron tarkkuudella.
 
-Se on vähän pienempi kuin toisen fotonin $1332{,}5\,\text{keV}$, joten aallonpituus on vähän pidempi kuin sen $0{,}931\,\text{pm}$, kuten pitää.
+Fotonin energia on vähän pienempi kuin toisen fotonin $1332{,}5\,\text{keV}$, joten aallonpituus on vähän pidempi kuin sen $0{,}931\,\text{pm}$, kuten pitää.
 
 ## fy8-8-L2-02
 **Annettu:** emoydin ${}^{214}_{83}\text{Bi}$; ensin beeta miinus -hajoaminen, sitten alfahajoaminen
@@ -341,7 +341,7 @@ $$ ja $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1{,}8427 \c
 **Kaava:** $E_\gamma = E_\text{ylempi} - E_\text{alempi}$, josta $E_\text{X} = E_1 + E_\gamma$
 **Muunnokset:** Ei tarvita, koska kaikki energiat ovat kiloelektronivoltteina.
 **Sijoitus:** $E_\text{X} = E_1 + E_\gamma = 1332{,}5\,\text{keV} + 826{,}1\,\text{keV} = 2158{,}6\,\text{keV}$. Tasokaaviossa perustila on alhaalla, sen yläpuolella taso $1332{,}5\,\text{keV}$ ja ylimpänä taso X $2158{,}6\,\text{keV}$. Nuolet: X $\to$ alin viritystaso ($826{,}1\,\text{keV}$) ja alin viritystaso $\to$ perustila ($1332{,}5\,\text{keV}$).
-**Vastaus:** $2159\,\text{keV}$ eli $2{,}159\,\text{MeV}$ perustilan yläpuolella, neljä merkitsevää numeroa; annetuissa energioissa $1332{,}5$ ja $826{,}1\,\text{keV}$ on viisi ja neljä numeroa, joten tarkempi $2158{,}6\,\text{keV}$ on yhtä oikein.
+**Vastaus:** $2158{,}6\,\text{keV}$ eli noin $2{,}159\,\text{MeV}$ perustilan yläpuolella; yhteenlaskun tulos ilmoitetaan yhden desimaalin tarkkuudella, kuten annetut energiat.
 **Järkevyys:** Taso X on alinta viritystasoa ylempänä, kuten pitää. Se on myös alempana kuin ylin taso, jolta vahvat piikit lähtevät: $$
 \begin{aligned}
 1332{,}5\,\text{keV} \\

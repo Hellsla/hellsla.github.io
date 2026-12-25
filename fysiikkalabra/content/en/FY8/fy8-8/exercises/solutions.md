@@ -377,7 +377,7 @@ The photon of lower energy is emitted first and the photon of higher energy take
 
 **Substitution:** $E_\text{X} = E_1 + E_\gamma = 1332.5\,\text{keV} + 826.1\,\text{keV} = 2158.6\,\text{keV}$. In the level diagram the ground state is at the bottom, above it is the level $1332.5\,\text{keV}$ and at the top level X, $2158.6\,\text{keV}$. The arrows are X $\to$ lowest excited level ($826.1\,\text{keV}$) and lowest excited level $\to$ ground state ($1332.5\,\text{keV}$).
 
-**Answer:** $2159\,\text{keV}$ or $2.159\,\text{MeV}$ above the ground state, four significant figures; the given energies $1332.5$ and $826.1\,\text{keV}$ have five and four figures, so the more exact $2158.6\,\text{keV}$ is just as correct.
+**Answer:** $2158.6\,\text{keV}$ or about $2.159\,\text{MeV}$ above the ground state; the sum is given to one decimal place, like the given energies.
 
 **Reasonableness:** Level X is above the lowest excited level, as it should be. It is also below the top level from which the strong peaks start: $$
 \begin{aligned}

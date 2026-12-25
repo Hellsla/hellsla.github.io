@@ -14,6 +14,44 @@ Koonnin jälkeen: B:n ja C:n ehdottamia jaettujen tiedostojen muutoksia ei ole (
 |---|---|---|---|
 | arvion kohta 28 (fy8-8, koordinaattori) | ”kolme merkitsevää numeroa, koska se on lopputuloksen oletustarkkuus.” | fi: ”kolme merkitsevää numeroa. Energiatasot on annettu vähintään neljällä numerolla, joten kolme numeroa on luotettava.” (en ja selkosuomi vastaavasti) | luettu |
 
+### STYLE-FY5-8.md (haara claude/korjauslista-style-fy5-8)
+
+Koordinaattorin pyynnöstä viety haaraan; yhtään tekstikorjausta ei hylätty.
+
+| Kohde | Muutos | Kielet |
+| --- | --- | --- |
+| fy8-1 inquiry.json | Kokeiden otsikot järjestyksessä Koe 1, Koe 2, Koe 3 (punaisen valon koe on 2, aallonpituuskoe 3). Muita viittauksia kokeiden numeroihin ei ole; pysyviä tunnuksia ei muutettu. | fi, fi-easy, en |
+| fy8-8 solutions.md (rivi 111) | ”Se on vähän pienempi” → ”Fotonin energia on vähän pienempi”. Selkokielessä ja englanniksi subjekti oli jo näkyvissä. | fi |
+| fy8-8 solutions.md (L2-09) | Vastaus $2158{,}6\,\text{keV}$ (sama kuin tehtävän vastausavain), perusteluna yhteenlaskun desimaalitarkkuus. | fi, fi-easy, en |
+| fy8-10 lesson.md (kolme kohtaa) | ”protonit ja neutronit eivät muutu toisikseen (esimerkiksi …)”: Auringon fuusiossa protoneja muuttuu neutroneiksi. | fi, fi-easy, en |
+| Kortit: kosminen inflaatio | Merkitty hypoteesiksi, jota ei ole suoraan havaittu. | fi, en |
+| Kortit: fluoresenssi | Lause, jossa aine on tekijänä. | fi, en |
+| Kortit: ”Fosforenssi” → ”Fosforesenssi” | Kirjoitusvirhe; tunnus ennallaan. | fi (en oli oikein) |
+| Kortit: radioaktiivisuus | Gammahajoaminen ei muuta ydinlajia. | fi, en |
+
+Korteista ei ole selkokielistä tiedostoa.
+
+#### PED-08: valmiit kysymysehdotukset (opettaja päättää; mitään ei lisätty)
+
+Paikka jokaisessa: luvun `exit-ticket.json`, kolmas kysymys (Testaa ja arvioi), kolmeen kieleen. Lähtölipussa ei ole vaihtoehtoja, joten ”palaute” on mallivastaus ja tyypillisen virheen korjaus.
+
+1. **fy8-1** (tavoite: suurin liike-energia ja raja-aallonpituus)
+   - Kysymys: ”Natriumlevyn irrotustyö on $2{,}36\,\text{eV}$. Levyä valaistaan valolla, jonka aallonpituus on $400\,\text{nm}$. Laske irtoavien elektronien suurin liike-energia ja levyn raja-aallonpituus.”
+   - Vastaus: $E_\text{k,max} = \tfrac{hc}{\lambda} - W = 3{,}10\,\text{eV} - 2{,}36\,\text{eV} = 0{,}74\,\text{eV}$ ja $\lambda_0 = \tfrac{hc}{W} = 525\,\text{nm}$.
+   - Palaute: jos raja-aallonpituuteen on käytetty fotonin energiaa $3{,}10\,\text{eV}$, muista, että rajalla fotonin energia on juuri irrotustyö ja liike-energia nolla.
+2. **fy8-2** (tavoite: emissio- ja absorptioviivat samalla aallonpituudella)
+   - Kysymys: ”Kuuma natriumhöyry lähettää keltaista viivaa $589\,\text{nm}$. Kun hehkulampun valo kulkee viileän natriumhöyryn läpi, spektriin jää tumma viiva samaan kohtaan. Miksi?”
+   - Vastaus: Molemmissa on kyse samasta kahden energiatilan erotuksesta, $\tfrac{hc}{\lambda} = 2{,}10\,\text{eV}$. Emissiossa atomi siirtyy ylemmästä tilasta alempaan, absorptiossa alemmasta ylempään.
+   - Palaute: viileä höyry ei ”poista väriä”, vaan sen atomit absorboivat fotonit, joiden energia on täsmälleen tilojen erotus, ja lähettävät ne uudelleen satunnaisiin suuntiin.
+3. **fy8-6** (tavoite: kynnysjännite virta–jännite-kuvaajasta)
+   - Kysymys: ”Punaisen LEDin virta–jännite-kuvaajan suora osa kulkee pisteiden $(2{,}00\,\text{V};\ 6{,}0\,\text{mA})$ ja $(2{,}20\,\text{V};\ 16{,}0\,\text{mA})$ kautta. Määritä kynnysjännite.”
+   - Vastaus: Kulmakerroin $50\,\text{mA/V}$. Suora leikkaa jänniteakselin kohdassa $2{,}00\,\text{V} - \tfrac{6{,}0\,\text{mA}}{50\,\text{mA/V}} = 1{,}88\,\text{V}$.
+   - Palaute: kynnysjännite ei ole se jännite, jolla virta ensimmäisen kerran poikkeaa nollasta, vaan suoran osan jatkeen ja jänniteakselin leikkauskohta.
+4. **fy8-8** (tavoite: energiatasot gammaspektristä)
+   - Kysymys: ”Ytimen gammaspektrissä on viivat $200$, $500$ ja $700\,\text{keV}$. Ylimmältä tasolta lähtee ensin $500\,\text{keV}$:n fotoni ja välitasolta sitten $200\,\text{keV}$:n fotoni perustilaan. Kuinka korkealla perustilan yläpuolella tasot ovat, ja mistä $700\,\text{keV}$:n viiva syntyy?”
+   - Vastaus: Välitaso $200\,\text{keV}$ ja ylin taso $500\,\text{keV} + 200\,\text{keV} = 700\,\text{keV}$. $700\,\text{keV}$:n fotoni syntyy suorasta siirtymästä ylimmältä tasolta perustilaan.
+   - Palaute: viivan energia on kahden tason erotus, ei välttämättä tason energia.
+
 ### Osa A
 
 Taulukon JSON-rivit näyttävät tiedoston raakatekstin (kenoviivat tuplana).

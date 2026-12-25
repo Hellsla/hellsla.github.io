@@ -343,7 +343,7 @@ $$ ja $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1{,}8427 \c
 **Kaava:** $E_\gamma = E_\text{ylempi} - E_\text{alempi}$, josta $E_\text{X} = E_1 + E_\gamma$
 **Muunnokset:** Ei tarvita, koska kaikki energiat ovat kiloelektronivoltteina.
 **Sijoitus:** $E_\text{X} = E_1 + E_\gamma = 1332{,}5\,\text{keV} + 826{,}1\,\text{keV} = 2158{,}6\,\text{keV}$. Tasokaaviossa perustila on alhaalla, sen yläpuolella taso $1332{,}5\,\text{keV}$ ja ylimpänä taso X $2158{,}6\,\text{keV}$. Nuolet: X $\to$ alin viritystaso ($826{,}1\,\text{keV}$) ja alin viritystaso $\to$ perustila ($1332{,}5\,\text{keV}$).
-**Vastaus:** $2159\,\text{keV}$ eli $2{,}159\,\text{MeV}$ perustilan yläpuolella, neljä merkitsevää numeroa. Annetuissa energioissa $1332{,}5$ ja $826{,}1\,\text{keV}$ on viisi ja neljä numeroa, joten tarkempi $2158{,}6\,\text{keV}$ on yhtä oikein.
+**Vastaus:** $2158{,}6\,\text{keV}$ eli noin $2{,}159\,\text{MeV}$ perustilan yläpuolella. Yhteenlaskun tulos ilmoitetaan yhden desimaalin tarkkuudella, kuten annetut energiat.
 **Järkevyys:** Taso X on alinta viritystasoa ylempänä, kuten pitää. Se on myös alempana kuin ylin taso, jolta vahvat piikit lähtevät: $$
 \begin{aligned}
 1332{,}5\,\text{keV} \\

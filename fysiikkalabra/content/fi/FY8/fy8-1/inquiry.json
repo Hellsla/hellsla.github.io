@@ -165,7 +165,7 @@
       "id": "koe-1",
       "stage": "tutki",
       "type": "experiment",
-      "title": "Koe 3: punainen valo, vain intensiteetti muuttuu",
+      "title": "Koe 2: punainen valo, vain intensiteetti muuttuu",
       "intro": "Testaa ennuste 2. Natriumlevyä valaistaan punaisella valolla, $\\lambda = 650\\,\\text{nm}$; muuta vain intensiteettiä. Kirjaa lukemat ainakin kahdella intensiteetillä, esimerkiksi $20\\,\\%$ ja $100\\,\\%$. Irtoaako elektroneja jollain intensiteetillä?",
       "initial": {
         "U": 0,
@@ -218,7 +218,7 @@
       "stage": "tutki",
       "type": "experiment",
       "core": true,
-      "title": "Koe 2: vain aallonpituus muuttuu",
+      "title": "Koe 3: vain aallonpituus muuttuu",
       "intro": "Arvaa ensin: kasvaako vai pieneneekö suurin liike-energia, kun aallonpituus lyhenee eli taajuus kasvaa? Intensiteetti on nyt $50\\,\\%$, joten mallissa fotoneja tulee sekunnissa yhtä monta joka aallonpituudella; muuta vain aallonpituutta. Kirjaa lukemat ainakin aallonpituuksilla $300\\,\\text{nm}$, $400\\,\\text{nm}$ ja $500\\,\\text{nm}$. Etsi sitten aallonpituus, jolla elektronien irtoaminen loppuu, ja kirjaa lukemat sen molemmin puolin. Vertaa, kuinka paljon fotonin energia ja suurin liike-energia muuttuvat mittausten välillä.",
       "initial": {
         "U": 0,
