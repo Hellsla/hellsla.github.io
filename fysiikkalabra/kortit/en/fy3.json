@@ -336,7 +336,7 @@
    "luku": "fy3-9",
    "aihe": "fy3-kaasun-tila",
    "kasite": "Isochoric change",
-   "maaritelma": "The volume stays constant, so the pressure is directly proportional to the absolute temperature."
+   "maaritelma": "The volume of a closed amount of a dilute gas stays constant, so the pressure is directly proportional to the absolute temperature."
   },
   {
    "id": "fy3-isobaarinen-muutos",
@@ -344,7 +344,7 @@
    "luku": "fy3-9",
    "aihe": "fy3-kaasun-tila",
    "kasite": "Isobaric change",
-   "maaritelma": "The pressure stays constant, so the volume is directly proportional to the absolute temperature."
+   "maaritelma": "The pressure of a closed amount of a dilute gas stays constant, so the volume is directly proportional to the absolute temperature."
   },
   {
    "id": "fy3-isoterminen-muutos",
@@ -352,7 +352,7 @@
    "luku": "fy3-9",
    "aihe": "fy3-kaasun-tila",
    "kasite": "Isothermal change",
-   "maaritelma": "The temperature stays constant, so the pressure and the volume are inversely proportional.",
+   "maaritelma": "The temperature of a closed amount of a dilute gas stays constant, so the pressure and the volume are inversely proportional.",
    "kaava": "pV = \\text{constant}",
    "kaava_puhe": "p times V is constant"
   },
@@ -362,7 +362,7 @@
    "luku": "fy3-9",
    "aihe": "fy3-kaasun-tila",
    "kasite": "Boyle's law",
-   "maaritelma": "At constant temperature the pressure of a gas rises as its volume decreases.",
+   "maaritelma": "When the temperature of a closed amount of a dilute gas stays constant, the pressure and the volume are inversely proportional.",
    "kaava": "p_1 V_1 = p_2 V_2",
    "kaava_puhe": "p one times V one equals p two times V two"
   },
@@ -398,7 +398,7 @@
    "luku": "fy3-6",
    "aihe": "fy3-lampeneminen-ja-jaahtyminen",
    "kasite": "Quantity of heat",
-   "maaritelma": "The energy transferred in a change of temperature can be calculated from the mass and the specific heat capacity.",
+   "maaritelma": "The amount of energy transferred as heat. When the state does not change, $Q = cm\\Delta T$.",
    "kaava": "Q = cm\\Delta T",
    "kaava_puhe": "Q equals c times m times delta T"
   },
@@ -606,7 +606,7 @@
    "luku": "fy3-7",
    "aihe": "fy3-faasikaavio-ja-kosteus",
    "kasite": "Boiling point",
-   "maaritelma": "The temperature depends on the pressure of the surroundings and rises as the pressure rises."
+   "maaritelma": "The temperature at which a liquid boils. It depends on the pressure acting on the surface of the liquid and rises as that pressure rises."
   },
   {
    "id": "fy3-mekaaninen-tyo",
@@ -658,9 +658,9 @@
    "luku": null,
    "aihe": "fy3-tyo-ja-sisaenergia",
    "kasite": "Work at constant pressure",
-   "maaritelma": "At constant pressure the work done by a gas depends on the pressure and the change in volume. In the first law $\\Delta U = Q + W$ the work $W$ is the work done on the gas, so for an expanding gas $\\Delta U = Q - p\\Delta V$.",
-   "kaava": "W = p\\Delta V",
-   "kaava_puhe": "W equals p times delta V"
+   "maaritelma": "At constant pressure the work $W_\\text{g}$ done by a gas depends on the pressure and the change in volume. In the first law $\\Delta U = Q + W$ the work $W$ is the work done on the gas, $W = -W_\\text{g}$, so for an expanding gas $\\Delta U = Q - p\\Delta V$.",
+   "kaava": "W_\\text{g} = p\\Delta V",
+   "kaava_puhe": "W g equals p times delta V"
   },
   {
    "id": "fy3-adiabaattinen-muutos",
@@ -724,7 +724,7 @@
    "luku": "fy3-11",
    "aihe": "fy3-lampovoimakoneet",
    "kasite": "Efficiency",
-   "maaritelma": "The fraction of the energy received that is turned into useful work."
+   "maaritelma": "The fraction of the energy put into a machine or device that is obtained as useful energy."
   },
   {
    "id": "fy3-kiertoprosessi",
