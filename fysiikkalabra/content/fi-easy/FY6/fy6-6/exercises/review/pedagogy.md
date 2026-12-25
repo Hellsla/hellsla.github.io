@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8be9501ca4a91a47
+CONTENT-HASH: bc3dc7fc9094eac6
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta only (packet diff).
-- The cable-reel advice is clearer.
+- Solution: voltage as electrical energy transformed per coulomb passing through is correct and followable.
+- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).

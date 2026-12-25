@@ -8,7 +8,7 @@
   ],
   "prior": [
     "Teho kertoo, kuinka paljon energiaa muuttuu muodosta toiseen sekunnissa (luku *Teho*)",
-    "Jännite kertoo, kuinka monta joulea energiaa yksi coulombi varausta luovuttaa komponentissa (luku *Virtapiiri, sähkövirta ja jännite*)",
+    "Jännite kertoo, kuinka monta joulea sähköenergiaa komponentissa muuttuu coulombia kohti (luku *Virtapiiri, sähkövirta ja jännite*)",
     "Vastuksen jännite on $U = RI$ (luku *Resistanssi ja Ohmin laki*)",
     "Sarjaan kytkettyjen vastusten läpi kulkee sama virta, ja rinnan kytkettyjen yli on sama jännite (luku *Vastusten sarja- ja rinnankytkennät*)"
   ],
@@ -70,7 +70,7 @@
         },
         {
           "text": "Molempien lasien vesi lämpenee yhtä nopeasti, koska virta on molemmissa vastuksissa sama.",
-          "feedback": "Virta on todella sama, $1{,}0\\,\\text{A}$, mutta mallin tehot ovat erisuuret: $4{,}0\\,\\text{W}$ ja $8{,}0\\,\\text{W}$. Teho on $P = UI$, ja vastuksen $8\\,\\Omega$ yli on kaksinkertainen jännite, joten jokainen coulombi luovuttaa siinä kaksi kertaa enemmän energiaa."
+          "feedback": "Virta on todella sama, $1{,}0\\,\\text{A}$, mutta mallin tehot ovat erisuuret: $4{,}0\\,\\text{W}$ ja $8{,}0\\,\\text{W}$. Teho on $P = UI$, ja vastuksen $8\\,\\Omega$ yli on kaksinkertainen jännite, joten siinä muuttuu jokaista coulombia kohti kaksi kertaa enemmän energiaa."
         }
       ]
     },

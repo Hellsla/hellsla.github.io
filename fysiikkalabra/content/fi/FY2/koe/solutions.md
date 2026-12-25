@@ -371,7 +371,7 @@ $$
 
 ### a)
 **Kysytty:** energian muuntumiset pyöräilyssä ja energian lopullinen muoto
-**Periaate:** Energia säilyy ja muuttuu muodosta toiseen. Jokaisessa muuntumisessa osa energiasta muuttuu lämmöksi.
+**Periaate:** Energia säilyy ja muuttuu muodosta toiseen. Tämän ketjun jokaisessa muuntumisessa osa energiasta muuttuu lämmöksi.
 **Mallivastaus:** Ravinnon kemiallinen energia muuttuu lihaksissa polkimia pyörittäväksi liike-energiaksi, mutta suurin osa, noin kolme neljäsosaa, muuttuu jo lihaksissa lämmöksi; siksi pyöräilijälle tulee kuuma. Pyörän ja pyöräilijän liike-energia muuttuu ilmanvastuksen, vierimisvastuksen ja voimansiirron kitkan takia ilman, renkaiden ja tien lämmöksi. Ylämäessä osa energiasta varastoituu potentiaalienergiaksi, joka muuttuu alamäessä takaisin liike-energiaksi. Lopulta kaikki energia päätyy ympäristön lämmöksi, mutta kokonaisenergia säilyy.
 
 ### b)
