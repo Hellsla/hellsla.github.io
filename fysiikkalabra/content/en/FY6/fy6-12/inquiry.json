@@ -56,7 +56,7 @@
       "choices": [
         {
           "text": "The kinetic energy doubles, because the proton accelerates over twice the distance.",
-          "feedback": "The values of the model refute this: the kinetic energy is $500\\,\\text{eV}$ at every plate separation. When the voltage stays the same, a larger separation makes the field weaker, $E = U : d$. The force halves and the distance doubles, so the work $qEd = qU$ stays the same."
+          "feedback": "In the model something else happens: the kinetic energy is $500\\,\\text{eV}$ at every plate separation. When the voltage stays the same, a larger separation makes the field weaker, $E = U : d$. The force halves and the distance doubles, so the work $qEd = qU$ stays the same."
         },
         {
           "text": "The kinetic energy halves, because the field becomes half as strong.",
@@ -65,7 +65,7 @@
         {
           "text": "The kinetic energy stays the same, because the energy depends only on the potential difference.",
           "correct": true,
-          "feedback": "The values of the model support this: the kinetic energy is $500\\,\\text{eV}$ whatever the plate separation, even though the field and the acceleration time change. The field does the work $qEd = qU$, which depends only on the charge and the potential difference."
+          "feedback": "In the model this is just what happens: the kinetic energy is $500\\,\\text{eV}$ whatever the plate separation, even though the field and the acceleration time change. The field does the work $qEd = qU$, which depends only on the charge and the potential difference."
         }
       ]
     },
@@ -83,7 +83,7 @@
       "choices": [
         {
           "text": "The kinetic energy of the proton is greater, because its mass is much greater.",
-          "feedback": "The values of the model refute this: each gets $500\\,\\text{eV}$. The kinetic energy comes from the work $qU$ done by the field, and the magnitude of each charge is $e$. The mass decides only the speed at which the same energy is reached: on arrival the proton moves at about $310\\,\\text{km/s}$ and the electron at about $13\\,000\\,\\text{km/s}$."
+          "feedback": "In the model something else happens: each gets $500\\,\\text{eV}$. The kinetic energy comes from the work $qU$ done by the field, and the magnitude of each charge is $e$. The mass decides only the speed at which the same energy is reached: on arrival the proton moves at about $310\\,\\text{km/s}$ and the electron at about $13\\,000\\,\\text{km/s}$."
         },
         {
           "text": "The kinetic energy of the electron is greater, because a light particle accelerates more.",
@@ -92,7 +92,7 @@
         {
           "text": "The kinetic energies are equal, because the magnitudes of the charges are equal and the potential difference is the same.",
           "correct": true,
-          "feedback": "The values of the model support this: each gets $500\\,\\text{eV}$, although the electron moves toward a higher and the proton toward a lower potential. The speeds differ a lot: on arrival the electron is about $43$ times faster, because its mass is much smaller."
+          "feedback": "In the model this is just what happens: each gets $500\\,\\text{eV}$, although the electron moves toward a higher and the proton toward a lower potential. The speeds differ a lot: on arrival the electron is about $43$ times faster, because its mass is much smaller."
         },
         {
           "text": "The electron gets no kinetic energy, because a negative charge would move only toward a lower potential.",
@@ -220,7 +220,8 @@
         "The answer states that the kinetic energy stays the same when only the plate separation changes, and justifies it with the numbers of the table.",
         "The answer states that a larger separation weakens the field and lengthens the acceleration time.",
         "The answer states that the proton and the electron get the same energy but the speed of the electron is much greater because of its smaller mass.",
-        "The answer states that a double charge gives a double energy."
+        "The answer states that a double charge gives a double energy.",
+        "The answer says that the numbers are values of a model and not measurements."
       ]
     },
     {

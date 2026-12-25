@@ -61,7 +61,7 @@
       "choices": [
         {
           "text": "A current of $0.30\\,\\text{A}$ flows into each branch, because the current of the source is enough for both branches.",
-          "feedback": "The values of the model refute this: the currents of the branches are $0.20\\,\\text{A}$ and $0.10\\,\\text{A}$, together $0.30\\,\\text{A}$. No charge is created at the junction, so no more current can leave into the branches than arrives at the junction."
+          "feedback": "In the model something else happens: the currents of the branches are $0.20\\,\\text{A}$ and $0.10\\,\\text{A}$, together $0.30\\,\\text{A}$. No charge is created at the junction, so no more current can leave into the branches than arrives at the junction."
         },
         {
           "text": "A current of $0.15\\,\\text{A}$ flows into each branch, because the current divides equally.",
@@ -70,7 +70,7 @@
         {
           "text": "The currents of the branches are together $0.30\\,\\text{A}$, and the branch with the smaller resistance carries the larger current.",
           "correct": true,
-          "feedback": "The values of the model support this: the current in the $30\\,\\Omega$ branch is $0.20\\,\\text{A}$ and in the $60\\,\\Omega$ branch $0.10\\,\\text{A}$, together $0.30\\,\\text{A}$. The voltage across the branches is the same $6.0\\,\\text{V}$, so by Ohm's law half the resistance gets twice the current."
+          "feedback": "In the model this is just what happens: the current in the $30\\,\\Omega$ branch is $0.20\\,\\text{A}$ and in the $60\\,\\Omega$ branch $0.10\\,\\text{A}$, together $0.30\\,\\text{A}$. The voltage across the branches is the same $6.0\\,\\text{V}$, so by Ohm's law half the resistance gets twice the current."
         },
         {
           "text": "The currents of the branches are together $0.30\\,\\text{A}$, and the branch with the larger resistance carries the larger current.",
@@ -92,12 +92,12 @@
       "choices": [
         {
           "text": "The reading decreases steadily the farther along the wire one goes from the positive terminal.",
-          "feedback": "The readings of the model do not support this: at all points of the same wire the reading is the same, for example $6.0\\,\\text{V}$ at the points $B$ and $C$. The resistance of a wire is so small that the potential does not change in it; it drops only in the resistors."
+          "feedback": "In the model something else happens: at all points of the same wire the reading is the same, for example $6.0\\,\\text{V}$ at the points $B$ and $C$. The resistance of a wire is so small that the potential does not change in it; it drops only in the resistors."
         },
         {
           "text": "The reading changes only at the resistors, and at all points of the same wire it is the same.",
           "correct": true,
-          "feedback": "The readings of the model confirm this: the reading is $9.0\\,\\text{V}$ after the positive terminal ($A$), $6.0\\,\\text{V}$ at the points $B$ and $C$, and $0\\,\\text{V}$ at the points $D$, $E$ and $F$. The potential drops $3.0\\,\\text{V}$ in the resistor $R_1$ and $6.0\\,\\text{V}$ in the resistor of the branch, together as much as the voltage of the source."
+          "feedback": "In the model this is just what happens: the reading is $9.0\\,\\text{V}$ after the positive terminal ($A$), $6.0\\,\\text{V}$ at the points $B$ and $C$, and $0\\,\\text{V}$ at the points $D$, $E$ and $F$. The potential drops $3.0\\,\\text{V}$ in the resistor $R_1$ and $6.0\\,\\text{V}$ in the resistor of the branch, together as much as the voltage of the source."
         },
         {
           "text": "The reading is $9.0\\,\\text{V}$ at every point, because the voltage of the source acts in the whole circuit.",
@@ -105,7 +105,7 @@
         },
         {
           "text": "The reading is zero everywhere except at the positive terminal of the source, because the voltage is only in the source.",
-          "feedback": "The values of the model refute this: at the points $B$ and $C$ the reading is $6.0\\,\\text{V}$. The meter shows the potential of the measuring point relative to the zero point, and the potential drops gradually, one resistor at a time."
+          "feedback": "In the model something else happens: at the points $B$ and $C$ the reading is $6.0\\,\\text{V}$. The meter shows the potential of the measuring point relative to the zero point, and the potential drops gradually, one resistor at a time."
         }
       ],
       "figure": "fy6-5/circuit-q"
@@ -327,7 +327,8 @@
         "The answer says that the sum of the currents of the branches is on every row the current of the main wire, and justifies it with the numbers of the table.",
         "The answer says that the branch with the smaller resistance carries the larger current.",
         "The answer says that the potential is the same at the points of the same wire and changes only in the source and the resistors.",
-        "The answer says that the drops of potential in the resistors are together as large as the rise in the source."
+        "The answer says that the drops of potential in the resistors are together as large as the rise in the source.",
+        "The answer says that the numbers are values of a model and not measurements."
       ]
     },
     {

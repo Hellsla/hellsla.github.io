@@ -62,13 +62,13 @@
         {
           "text": "Voima kasvaa aina, kun pallo siirtyy lähemmäs jompaakumpaa levyä, koska levyn varaukset ovat silloin lähempänä.",
           "figure": "fy6-11/opt-ushape",
-          "feedback": "Mallin lukemat kumoavat tämän: voima on $100\\,\\mu\\text{N}$ sekä $0{,}5\\,\\text{cm}$:n päässä alalevystä että $0{,}5\\,\\text{cm}$:n päässä ylälevystä. Coulombin lain etäisyysriippuvuus koskee pistevarauksia. Laajan levyn lähellä useimmat sen varaukset ovat pallon sivuilla, ja niiden voimien sivuttaiset osat kumoavat toisensa."
+          "feedback": "Mallissa käy toisin: voima on $100\\,\\mu\\text{N}$ sekä $0{,}5\\,\\text{cm}$:n päässä alalevystä että $0{,}5\\,\\text{cm}$:n päässä ylälevystä. Coulombin lain etäisyysriippuvuus koskee pistevarauksia. Laajan levyn lähellä useimmat sen varaukset ovat pallon sivuilla, ja niiden voimien sivuttaiset osat kumoavat toisensa."
         },
         {
           "text": "Voima pysyy samana kaikkialla levyjen välissä, eikä se riipu pallon korkeudesta.",
           "figure": "fy6-11/opt-const",
           "correct": true,
-          "feedback": "Mallin lukemat tukevat tätä: voima on $100\\,\\mu\\text{N}$ jokaisella korkeudella $0{,}5\\,\\text{cm}$:stä $3{,}5\\,\\text{cm}$:iin, ja se osoittaa aina suoraan alas. Levyjen välinen kenttä on homogeeninen: sama voimakkuus ja suunta kaikkialla levyjen välissä."
+          "feedback": "Mallissa käy juuri näin: voima on $100\\,\\mu\\text{N}$ jokaisella korkeudella $0{,}5\\,\\text{cm}$:stä $3{,}5\\,\\text{cm}$:iin, ja se osoittaa aina suoraan alas. Levyjen välinen kenttä on homogeeninen: sama voimakkuus ja suunta kaikkialla levyjen välissä."
         },
         {
           "text": "Voima on suurin levyjen puolivälissä, koska siellä molemmat levyt vaikuttavat palloon yhtä paljon.",
@@ -78,7 +78,7 @@
         {
           "text": "Voima kasvaa, kun pallo lähestyy positiivista levyä, ja pienenee, kun se lähestyy negatiivista levyä.",
           "figure": "fy6-11/opt-toward-plus",
-          "feedback": "Mallin lukemat kumoavat tämän: voima on $100\\,\\mu\\text{N}$ kummankin levyn lähellä. Positiivisen levyn työntö ja negatiivisen levyn veto eivät muutu etäisyyden mukana, joten niiden summa on sama kaikilla korkeuksilla."
+          "feedback": "Mallissa käy toisin: voima on $100\\,\\mu\\text{N}$ kummankin levyn lähellä. Positiivisen levyn työntö ja negatiivisen levyn veto eivät muutu etäisyyden mukana, joten niiden summa on sama kaikilla korkeuksilla."
         }
       ]
     },
@@ -97,7 +97,7 @@
         {
           "text": "Voima puolittuu, koska sama jännite jakautuu kaksi kertaa pidemmälle matkalle.",
           "correct": true,
-          "feedback": "Mallin lukemat tukevat tätä: jännitteellä $2{,}0\\,\\text{kV}$ voima on $200\\,\\mu\\text{N}$, kun etäisyys on $2{,}0\\,\\text{cm}$, ja $100\\,\\mu\\text{N}$, kun etäisyys on $4{,}0\\,\\text{cm}$. Sähkökentän voimakkuus on $E = U : d$, joten kaksinkertainen etäisyys puolittaa kentän ja voiman."
+          "feedback": "Mallissa käy juuri näin: jännitteellä $2{,}0\\,\\text{kV}$ voima on $200\\,\\mu\\text{N}$, kun etäisyys on $2{,}0\\,\\text{cm}$, ja $100\\,\\mu\\text{N}$, kun etäisyys on $4{,}0\\,\\text{cm}$. Sähkökentän voimakkuus on $E = U : d$, joten kaksinkertainen etäisyys puolittaa kentän ja voiman."
         },
         {
           "text": "Voima pienenee neljäsosaan, koska sähköinen voima on kääntäen verrannollinen etäisyyden neliöön.",
@@ -389,7 +389,8 @@
         "Vastaus kertoo, että voima on sama kaikilla korkeuksilla levyjen välissä, ja perustelee sen taulukon luvuilla.",
         "Vastaus kertoo, että voima on verrannollinen varaukseen ja että osamäärä $F : q$ eli sähkökentän voimakkuus on sama kaikilla varauksilla.",
         "Vastaus kertoo, että negatiiviseen varaukseen voima osoittaa vastakkaiseen suuntaan kuin positiiviseen.",
-        "Vastaus kertoo, että sähkökentän voimakkuus on kääntäen verrannollinen levyjen etäisyyteen ja että $Ed$ on levyjen jännite."
+        "Vastaus kertoo, että sähkökentän voimakkuus on kääntäen verrannollinen levyjen etäisyyteen ja että $Ed$ on levyjen jännite.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {

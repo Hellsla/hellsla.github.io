@@ -105,6 +105,8 @@ new p5((p) => {
 
   // --- the plates, the field, the particle ------------------------------------------------------------------------
   function plates(M, xneg) {
+    // top and bot are the plates' INNER surfaces, gap = d apart: the potentials U and 0 V, the d dimension and the particle's
+    // start belong there; the plates (12 units thick) lie outside them
     const gap = M.dcm * G.cmpx, top = G.cy - gap / 2, bot = G.cy + gap / 2, { px0, px1, pxc } = G;
     // equipotential lines: as many inner lines as the labels have room for (4, 1 or none)
     const n = [4, 1, 0].find((c) => gap / (c + 1) >= 1.7 * fh);
@@ -117,11 +119,12 @@ new p5((p) => {
     lab('$' + String(M.U) + '\\,\\text{V}$', G.lblx, top + 0.36 * fh, 'r', INKC);
     lab('$0\\,\\text{V}$', G.lblx, bot + 0.36 * fh, 'r', INKC);
     // field lines: green arrows from the + plate to the - plate
-    p.stroke(...FIELDC, 26); p.strokeWeight(7 * sk); for (const x of G.arrows) p.line(x, top + 9 * sk, x, bot - 14 * sk);     // a soft glow under every field line
-    for (const x of G.arrows) arrow(x, top + 9 * sk, x, bot - 9 * sk, FIELDC, 2.5 * sk, 12 * sk);
+    p.stroke(...FIELDC, 26); p.strokeWeight(7 * sk); for (const x of G.arrows) p.line(x, top + 3 * sk, x, bot - 8 * sk);     // a soft glow under every field line
+    for (const x of G.arrows) arrow(x, top + 3 * sk, x, bot - 3 * sk, FIELDC, 2.5 * sk, 12 * sk);
     lab('$\\overline{E}$', G.arrows[0] + 8 * sk, top + gap * 0.5 / (n + 1) + 0.36 * fh, 'l', FIELDC, true);
     // the plates
-    for (const [y, plus] of [[top, true], [bot, false]]) {
+    for (const [y, plus] of [[top - 6 * sk, true], [bot + 6 * sk, false]]) {
+      window.simState[plus ? 'topInner' : 'botInner'] = y + (plus ? 6 : -6) * sk;
       const c = p.drawingContext, mg = c.createLinearGradient(0, y - 6 * sk, 0, y + 6 * sk);                             // brushed metal lit from above, a soft shadow under the plate
       mg.addColorStop(0, `rgb(${ALU.map((u) => Math.round(u + (255 - u) * 0.65)).join(',')})`); mg.addColorStop(0.45, `rgb(${ALU.join(',')})`); mg.addColorStop(1, `rgb(${ALU.map((u) => Math.round(u * 0.78)).join(',')})`);
       c.save(); c.fillStyle = 'rgba(31,41,51,0.07)'; c.beginPath(); c.roundRect(px0 + 2.5 * sk, y - 6 * sk + 6 * sk, px1 - px0, 12 * sk, 2); c.fill(); c.fillStyle = 'rgba(31,41,51,0.10)'; c.beginPath(); c.roundRect(px0 + 1.5 * sk, y - 6 * sk + 3.5 * sk, px1 - px0, 12 * sk, 2); c.fill();
@@ -135,22 +138,27 @@ new p5((p) => {
     const bx = px1 + 22 * sk;
     p.stroke(...INKC); p.strokeWeight(2 * sk); p.line(bx, top, bx, bot); p.line(bx - 6 * sk, top, bx + 6 * sk, top); p.line(bx - 6 * sk, bot, bx + 6 * sk, bot);
     lab('$d$', bx + 10 * sk, G.cy + 0.36 * fh, 'l');
-    // the particle: its strobe trail, then itself
-    const r = (M.key === 'a' ? 12 : M.key === 'p' ? 10 : 7) * sk, ypx = (xn) => bot - 6 * sk - r - xn / M.d * (gap - 12 * sk - 2 * r);   // the particle's surface touches the plates
+    // the particle: its strobe trail, then itself, drawn over the plate. Its centre is at its true place on the same scale
+    // as the equipotential lines (0 V at the lower plate's inner surface, U at the upper one's), so the picture gives its
+    // potential; the sign of its charge is inside it
+    const r = (M.key === 'a' ? 10 : M.key === 'p' ? 9.5 : 9) * sk, ypx = (xn) => bot - xn / M.d * gap;
     p.noStroke();
-    for (const y of st.trail) { const ty = ypx(M.q > 0 ? M.d - y : y); p.fill(255, 255, 255, 150); p.circle(pxc, ty, 8.4 * sk); p.fill(...MUTEDC, 110); p.circle(pxc, ty, 6 * sk); }
+    for (const y of st.trail) { const ty = ypx(M.q > 0 ? M.d - y : y); p.fill(255, 255, 255, 150); p.circle(pxc, ty, 5.6 * sk); p.fill(...MUTEDC, 130); p.circle(pxc, ty, 4 * sk); }
     const py = ypx(xneg);
+    window.simState.Vkuva = (bot - py) / gap * M.U;          // the potential the drawn centre shows among the lines
+    Object.assign(window.simState, { py, r, sk, yU: top, y0: bot });
     { const c = p.drawingContext, tint = M.q > 0 ? POSL : VELC, g = c.createRadialGradient(pxc - r * 0.35, py - r * 0.4, r * 0.1, pxc, py, r);   // the particle: the same colour, lit from the upper left
       g.addColorStop(0, `rgb(${tint.map((u) => Math.round(u + (255 - u) * 0.75)).join(',')})`); g.addColorStop(0.6, `rgb(${tint.join(',')})`); g.addColorStop(1, `rgb(${tint.map((u) => Math.round(u * 0.82)).join(',')})`);
       c.save(); c.fillStyle = 'rgba(31,41,51,0.14)'; c.beginPath(); c.arc(pxc + 1.5 * sk, py + 2.5 * sk, r + 1 * sk, 0, 2 * Math.PI); c.fill();
       c.fillStyle = g; c.beginPath(); c.arc(pxc, py, r, 0, 2 * Math.PI); c.fill(); c.restore(); }
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(pxc, py, 2 * r);
-    p.stroke(...(M.q > 0 ? INKC : [255, 255, 255])); p.strokeWeight(2 * sk); p.line(pxc - r * 0.5, py, pxc + r * 0.5, py); if (M.q > 0) p.line(pxc, py - r * 0.5, pxc, py + r * 0.5);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.circle(pxc, py, 2 * r);
+    { const a = 5 * sk; p.stroke(...(M.q > 0 ? INKC : [255, 255, 255])); p.strokeWeight(2.4 * sk);     // dark on the light red, white on the blue
+      p.line(pxc - a, py, pxc + a, py); if (M.q > 0) p.line(pxc, py - a, pxc, py + a); }
     const dir = M.q > 0 ? 1 : -1;                            // down for a positive particle, up for the electron
     const picH = narrow ? G.sepy : G.H, clampY = (y) => Math.min(Math.max(y, 10), picH - 10);
     const fe = clampY(py + dir * (r + Math.min(44 * sk, gap * 0.42) - 6 * sk));
     arrow(pxc, py + dir * (r - 1 * sk), pxc, fe, FORCEC, 3 * sk, 11 * sk);      // from the particle's edge (teacher B 815)
-    lab('$\\overline{F}$', pxc - 8 * sk, (py + fe) / 2 + 0.36 * fh, 'r', FORCEC, true);
+    lab('$\\overline{F}$', pxc - 9 * sk, (py + fe) / 2 + 0.36 * fh, 'r', FORCEC, true);
     const vEnd = Math.sqrt(2 * M.a * M.d);
     if (st.v > 0) {
       const vl = Math.max(st.v / vEnd * 70 * sk, 12 * sk), ye = clampY(py + dir * vl);

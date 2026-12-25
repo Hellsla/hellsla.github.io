@@ -57,7 +57,7 @@
         {
           "text": "The voltage of the LED stays almost the same, and the current more than doubles.",
           "correct": true,
-          "feedback": "The values of the model support this: the voltage of the LED rises only from $1.85\\,\\text{V}$ to $1.91\\,\\text{V}$, but the current rises from $3.5\\,\\text{mA}$ to $12.4\\,\\text{mA}$. Almost the whole increase in voltage appears across the resistor, and the voltage of the resistor more than triples."
+          "feedback": "In the model this is just what happens: the voltage of the LED rises only from $1.85\\,\\text{V}$ to $1.91\\,\\text{V}$, but the current rises from $3.5\\,\\text{mA}$ to $12.4\\,\\text{mA}$. Almost the whole increase in voltage appears across the resistor, and the voltage of the resistor more than triples."
         },
         {
           "text": "The voltage of the LED and the current both double, as with a resistor.",
@@ -88,7 +88,7 @@
         {
           "text": "At a medium resistance, where the voltage and the current are both fairly large.",
           "correct": true,
-          "feedback": "The values of the model support this: the power is zero in a short circuit, rises to about $0.92\\,\\text{W}$ when the resistance is about $27\\,\\Omega$, and then falls again: with $300\\,\\Omega$ it is only $0.12\\,\\text{W}$. The greatest power is at the knee of the curve."
+          "feedback": "In the model this is just what happens: the power is zero in a short circuit, rises to about $0.92\\,\\text{W}$ when the resistance is about $27\\,\\Omega$, and then falls again: with $300\\,\\Omega$ it is only $0.12\\,\\text{W}$. The greatest power is at the knee of the curve."
         },
         {
           "text": "At the smallest resistance, because the current of the panel is then greatest.",
@@ -448,7 +448,8 @@
         "The answer states with the numbers of the table that the voltage of the LED stayed almost constant but the current grew many times larger.",
         "The answer states that the increase in voltage appeared across the resistor, so the resistor determines the current.",
         "The answer states that in the reverse direction the current was zero and the whole voltage of the source was across the LED.",
-        "The answer names from the table the resistance with which the power was greatest and explains why the power was small in a short circuit and with a large resistance."
+        "The answer names from the table the resistance with which the power was greatest and explains why the power was small in a short circuit and with a large resistance.",
+        "The answer says that the numbers are values of a model and not measurements."
       ]
     },
     {

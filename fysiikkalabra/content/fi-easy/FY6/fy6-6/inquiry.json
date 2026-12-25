@@ -61,12 +61,12 @@
       "choices": [
         {
           "text": "$4\\,\\Omega$:n lasin vesi, koska pienemmän resistanssin läpi virta kulkee helpommin.",
-          "feedback": "Mallin arvot kumoavat tämän. Sarjaankytkennässä molempien vastusten läpi kulkee sama virta $1{,}0\\,\\text{A}$. Vastuksen $4\\,\\Omega$ teho on $4{,}0\\,\\text{W}$ ja vastuksen $8\\,\\Omega$ teho $8{,}0\\,\\text{W}$. Siksi $8\\,\\Omega$:n lasi lämpenee kaksi kertaa nopeammin."
+          "feedback": "Mallissa käy toisin. Sarjaankytkennässä molempien vastusten läpi kulkee sama virta $1{,}0\\,\\text{A}$. Vastuksen $4\\,\\Omega$ teho on $4{,}0\\,\\text{W}$ ja vastuksen $8\\,\\Omega$ teho $8{,}0\\,\\text{W}$. Siksi $8\\,\\Omega$:n lasi lämpenee kaksi kertaa nopeammin."
         },
         {
           "text": "$8\\,\\Omega$:n lasin vesi, koska molempien läpi kulkee sama virta ja suurempi resistanssi saa suuremman tehon.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Virta on molemmissa $1{,}0\\,\\text{A}$. Vastuksen $8\\,\\Omega$ yli on $8{,}0\\,\\text{V}$ ja vastuksen $4\\,\\Omega$ yli $4{,}0\\,\\text{V}$. Tehot ovat $8{,}0\\,\\text{W}$ ja $4{,}0\\,\\text{W}$. Kun virta on sama, teho on verrannollinen resistanssiin."
+          "feedback": "Mallissa käy juuri näin. Virta on molemmissa $1{,}0\\,\\text{A}$. Vastuksen $8\\,\\Omega$ yli on $8{,}0\\,\\text{V}$ ja vastuksen $4\\,\\Omega$ yli $4{,}0\\,\\text{V}$. Tehot ovat $8{,}0\\,\\text{W}$ ja $4{,}0\\,\\text{W}$. Kun virta on sama, teho on verrannollinen resistanssiin."
         },
         {
           "text": "Molempien lasien vesi lämpenee yhtä nopeasti, koska molemmissa vastuksissa on sama virta.",
@@ -88,12 +88,12 @@
       "choices": [
         {
           "text": "$8\\,\\Omega$:n lasin vesi, koska suuremman resistanssin vastus lämpenee aina enemmän.",
-          "feedback": "Mallin arvot kumoavat tämän. Rinnankytkennässä vastuksen $4\\,\\Omega$ teho on $36\\,\\text{W}$ ja vastuksen $8\\,\\Omega$ vain $18\\,\\text{W}$. Molempien yli on sama jännite $12\\,\\text{V}$. Suurempi resistanssi saa pienemmän virran ja pienemmän tehon."
+          "feedback": "Mallissa käy toisin. Rinnankytkennässä vastuksen $4\\,\\Omega$ teho on $36\\,\\text{W}$ ja vastuksen $8\\,\\Omega$ vain $18\\,\\text{W}$. Molempien yli on sama jännite $12\\,\\text{V}$. Suurempi resistanssi saa pienemmän virran ja pienemmän tehon."
         },
         {
           "text": "$4\\,\\Omega$:n lasin vesi, koska molempien yli on sama jännite ja pienemmän resistanssin läpi kulkee suurempi virta.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Vastuksen $4\\,\\Omega$ läpi kulkee $3{,}0\\,\\text{A}$ ja vastuksen $8\\,\\Omega$ läpi $1{,}5\\,\\text{A}$. Tehot ovat $12\\,\\text{V} \\cdot 3{,}0\\,\\text{A} = 36\\,\\text{W}$ ja $12\\,\\text{V} \\cdot 1{,}5\\,\\text{A} = 18\\,\\text{W}$. Siksi $4\\,\\Omega$:n lasi lämpenee kaksi kertaa nopeammin."
+          "feedback": "Mallissa käy juuri näin. Vastuksen $4\\,\\Omega$ läpi kulkee $3{,}0\\,\\text{A}$ ja vastuksen $8\\,\\Omega$ läpi $1{,}5\\,\\text{A}$. Tehot ovat $12\\,\\text{V} \\cdot 3{,}0\\,\\text{A} = 36\\,\\text{W}$ ja $12\\,\\text{V} \\cdot 1{,}5\\,\\text{A} = 18\\,\\text{W}$. Siksi $4\\,\\Omega$:n lasi lämpenee kaksi kertaa nopeammin."
         },
         {
           "text": "Molempien lasien vesi lämpenee yhtä nopeasti, koska molempien vastusten yli on sama jännite.",
@@ -243,7 +243,8 @@
         "Vastaus kertoo, että sarjaankytkennässä suuremman resistanssin vastus sai suuremman tehon. Vastaus perustelee sen taulukon luvuilla.",
         "Vastaus kertoo, että rinnankytkennässä pienemmän resistanssin vastus sai suuremman tehon. Vastaus perustelee sen taulukon luvuilla.",
         "Vastaus nimeää yhteisen suureen: sarjaankytkennässä virran ja rinnankytkennässä jännitteen.",
-        "Vastaus kertoo, että vastusten tehot ovat yhteensä lähteen teho."
+        "Vastaus kertoo, että vastusten tehot ovat yhteensä lähteen teho.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {

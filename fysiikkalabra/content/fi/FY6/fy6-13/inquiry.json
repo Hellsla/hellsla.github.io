@@ -56,12 +56,12 @@
       "choices": [
         {
           "text": "Energia kaksinkertaistuu, koska jännite kaksinkertaistuu.",
-          "feedback": "Mallin arvot kumoavat tämän: energia kasvaa $11\\,\\mu\\text{J}$:sta $44\\,\\mu\\text{J}$:iin eli nelinkertaiseksi. Kun jännite kaksinkertaistuu, myös varaus kaksinkertaistuu, ja energia $\\tfrac{1}{2} Q U$ on niiden tulo."
+          "feedback": "Mallissa käy toisin: energia kasvaa $11\\,\\mu\\text{J}$:sta $44\\,\\mu\\text{J}$:iin eli nelinkertaiseksi. Kun jännite kaksinkertaistuu, myös varaus kaksinkertaistuu, ja energia $\\tfrac{1}{2} Q U$ on niiden tulo."
         },
         {
           "text": "Energia nelinkertaistuu, koska sekä varaus että jännite kaksinkertaistuvat.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: varaus kasvaa $44\\,\\text{nC}$:sta $89\\,\\text{nC}$:iin ja energia $11\\,\\mu\\text{J}$:sta $44\\,\\mu\\text{J}$:iin. Energia $\\tfrac{1}{2} Q U$ on varauksen ja jännitteen tulo, ja kumpikin kaksinkertaistuu."
+          "feedback": "Mallissa käy juuri näin: varaus kasvaa $44\\,\\text{nC}$:sta $89\\,\\text{nC}$:iin ja energia $11\\,\\mu\\text{J}$:sta $44\\,\\mu\\text{J}$:iin. Energia $\\tfrac{1}{2} Q U$ on varauksen ja jännitteen tulo, ja kumpikin kaksinkertaistuu."
         },
         {
           "text": "Energia pysyy samana, koska kondensaattori ei muutu.",
@@ -88,7 +88,7 @@
         {
           "text": "Jännite pienenee, koska varaus pysyy samana mutta kapasitanssi kasvaa.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: varaus pysyy $89\\,\\text{nC}$:ssa, ja jännite laskee $1{,}0\\,\\text{kV}$:sta noin $0{,}18\\,\\text{kV}$:iin. Lasi polarisoituu ja heikentää kenttää, joten $U = \\tfrac{Q}{C}$ pienenee."
+          "feedback": "Mallissa käy juuri näin: varaus pysyy $89\\,\\text{nC}$:ssa, ja jännite laskee $1{,}0\\,\\text{kV}$:sta noin $0{,}18\\,\\text{kV}$:iin. Lasi polarisoituu ja heikentää kenttää, joten $U = \\tfrac{Q}{C}$ pienenee."
         },
         {
           "text": "Jännite pysyy $1{,}0\\,\\text{kV}$:ssa, koska kondensaattori ladattiin siihen jännitteeseen.",
@@ -422,7 +422,8 @@
         "Vastaus kertoo taulukon luvuilla, että $Q : U$ pysyi vakiona eli varaus on verrannollinen jännitteeseen.",
         "Vastaus kertoo, että energia nelinkertaistui jännitteen kaksinkertaistuessa, ja perustelee sen varauksen ja jännitteen tulolla.",
         "Vastaus kertoo, että kapasitanssi pieneni levyjen etäisyyden kasvaessa.",
-        "Vastaus kertoo, että irrotetussa kondensaattorissa varaus pysyi samana mutta jännite ja energia pienenivät eristeen vuoksi."
+        "Vastaus kertoo, että irrotetussa kondensaattorissa varaus pysyi samana mutta jännite ja energia pienenivät eristeen vuoksi.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {
