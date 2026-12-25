@@ -355,7 +355,7 @@ s_\text{j} &= \frac{(22{,}22\,\text{m/s})^2}{2 \cdot 1{,}5\,\text{m/s}^2} \\
 &= 164{,}6\,\text{m}
 \end{aligned}
 ```
-ja pysähtymismatka $s_\text{p} = 22{,}22\,\text{m} + 164{,}6\,\text{m} = 186{,}8\,\text{m}$. Kitkakerroin kertoo, kuinka hyvin renkaat pitävät tiellä. Kuivalla tiellä se on $\mu_0 = \dfrac{9\,\text{m/s}^2}{9{,}81\,\text{m/s}^2} = 0{,}92$ ja jäisellä tiellä $\mu_0 = \dfrac{1{,}5\,\text{m/s}^2}{9{,}81\,\text{m/s}^2} = 0{,}15$.
+ja pysähtymismatka $s_\text{p} = 22{,}22\,\text{m} + 164{,}6\,\text{m} = 186{,}8\,\text{m}$. Kitkakerroin kertoo, kuinka hyvin renkaat pitävät tiellä. Oletetaan, että hidastuvuudet ovat suurimmat mahdolliset. Kuivalla tiellä se on $\mu_0 = \dfrac{9\,\text{m/s}^2}{9{,}81\,\text{m/s}^2} = 0{,}92$ ja jäisellä tiellä $\mu_0 = \dfrac{1{,}5\,\text{m/s}^2}{9{,}81\,\text{m/s}^2} = 0{,}15$.
 **Vastaus:** c) Törmäysnopeus on noin $69\,\text{km/h}$, kun auton nopeus on aluksi $100\,\text{km/h}$. Vastauksessa on kaksi merkitsevää numeroa. Laskuri ilmoittaa matkat metrin tarkkuudella eli kahdella numerolla, ja etäisyydessä $50\,\text{m}$ on kaksi numeroa. Reaktioaika $1\,\text{s}$ ja hidastuvuus $9\,\text{m/s}^2$ ovat mallin sovittuja arvoja, joten tulos on suuntaa antava. Nopeudella $80\,\text{km/h}$ mallin auto pysähtyy noin $0{,}3\,\text{m}$ ennen estettä. Laskuri näyttää pyöristyksen vuoksi $50\,\text{m}$. Vara on paljon pienempi kuin mallin epävarmuus, koska todellinen reaktioaika ja hidastuvuus vaihtelevat. Käytännössä pysähtymiseen ei siis voi luottaa.
 
 Lisäksi: a) Taulukko ja kuvaajan muoto ovat kohdassa Kuvaajan lukeminen.
