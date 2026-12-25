@@ -16,7 +16,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Suurjännitelinjan johdolla istuu rivissä pikkulintuja. Johdossa kulkee satojen ampeerien virta, ja sen jännite maahan nähden on kymmeniä tai satoja kilovoltteja. Silti linnut istuvat rauhassa, siistivät höyheniään ja lentävät pois vahingoittumatta. Johto on paljas metallia, ja lintujen jalat ovat suoraan sitä vasten.",
+      "text": "Suurjännitelinjan johdolla istuu rivissä pikkulintuja. Johdossa kulkee satojen ampeerien virta, ja sen jännite maahan nähden on kymmeniä tai satoja kilovoltteja. Silti linnut istuvat rauhassa, siistivät höyheniään ja lentävät pois vahingoittumatta. Johto on paljasta metallia, ja lintujen jalat ovat suoraan sitä vasten.",
       "question": "Mikä ratkaisee, kulkeeko jonkin kappaleen kautta virtaa, kun se koskettaa virtapiiriä kahdesta kohdasta?"
     },
     {

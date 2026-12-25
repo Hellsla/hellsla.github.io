@@ -26,7 +26,7 @@
 **Muunnokset:** $t = 0{,}20\,\text{ms} = 0{,}20 \cdot 0{,}001\,\text{s} = 2{,}0 \cdot 10^{-4}\,\text{s}$. Lopuksi $1\,\text{kA} = 1000\,\text{A}$.
 **Sijoitus:** $I = \dfrac{5{,}0\,\text{C}}{2{,}0 \cdot 10^{-4}\,\text{s}} = 25\,000\,\text{A} = 25\,\text{kA}$
 **Vastaus:** $25\,\text{kA}$, kaksi merkitsevää numeroa kuten varauksessa ja ajassa.
-**Järkevyys:** Yksikkö on oikea, $1\,\text{C/s} = 1\,\text{A}$. Varaus $5\,\text{C}$ on pieni, mutta se siirtyy alle millisekunnissa, joten virta on kymmeniä tuhansia ampeereja. Salaman huippuvirrat ovat tyypillisesti juuri tätä suuruusluokkaa.
+**Järkevyys:** Yksikkö on oikea, $1\,\text{C/s} = 1\,\text{A}$. Coulombi on suuri varaus. Salamassa niitä siirtyy viisi alle millisekunnissa, joten virta on kymmeniä tuhansia ampeereja. Salaman huippuvirrat ovat tyypillisesti juuri tätä suuruusluokkaa.
 
 ## fy6-10-L1-04
 **Annettu:** pallojen varaukset ennen kosketusta $Q_1 = +12\,\text{nC}$ ja $Q_2 = -4{,}0\,\text{nC}$. Pallot ovat samanlaiset
@@ -150,7 +150,7 @@ Näin tehdään, koska kun $r \to \infty$, niin $1 : r^2 \to 0$, ja Coulombin la
 **Kaava:** $$\begin{aligned} F &= k q^2 \cdot \dfrac{1}{r^2} \\ s &= k q^2 \\ q &= \sqrt{\dfrac{s}{k}} \end{aligned}$$
 **Muunnokset:** Voimat newtoneina: $F = 13{,}6\,\text{mN} = 13{,}6 \cdot 10^{-3}\,\text{N}$ jne. Etäisyydet metreinä: $r = 2{,}0\,\text{cm} = 0{,}020\,\text{m}$ jne. Lopuksi $1\,\text{C} = 10^{9}\,\text{nC}$.
 **Sijoitus:** $q = \sqrt{\dfrac{5{,}50 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2}{8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}}} = \sqrt{6{,}12 \cdot 10^{-16}\,\text{C}^2} = 2{,}47 \cdot 10^{-8}\,\text{C} = 24{,}7\,\text{nC}$
-**Vastaus:** $25\,\text{nC}$, kaksi merkitsevää numeroa kuten mittauksissa. Kuvaajasta luettu arvo voi poiketa hieman hajonnan vuoksi.
+**Vastaus:** $25\,\text{nC}$, kaksi merkitsevää numeroa, koska mittauksissa on usean prosentin hajonta. Kuvaajasta luettu arvo voi poiketa hieman hajonnan vuoksi.
 **Järkevyys:** Tulo $F r^2$ on vakio, jos $F \propto r^{-2}$. Rivien arvot ovat välillä $$\begin{aligned} &5{,}4 \cdot 10^{-6}\ldots 5{,}8 \cdot 10^{-6}\,\text{N} \\ &\cdot \text{m}^2 \end{aligned}$$. Ne poikkeavat toisistaan noin $7\,\%$, mikä sopii mittaushajontaan. Jokaisesta rivistä erikseen laskettu varaus on välillä $24{,}6\ldots 25{,}5\,\text{nC}$.
 
 ## fy6-10-L2-06
@@ -192,17 +192,17 @@ $\dfrac{F'}{F} = \dfrac{4}{9} \cdot \dfrac{1}{2} = \dfrac{2}{9}$
 Varausten tulo kaksinkertaistuu. Se kaksinkertaistaa voiman. Etäisyyden neliö yhdeksänkertaistuu. Se jakaa voiman yhdeksällä. Voima on siis $\tfrac{2}{9}F \approx 0{,}22F$. Vastaus $\tfrac{2}{3}F$ syntyisi, jos voima olisi kääntäen verrannollinen etäisyyteen eikä sen neliöön. Vastaus $\tfrac{1}{9}F$ syntyisi, jos pallon A varauksen muutos ei vaikuttaisi palloon B. Laissa on kuitenkin varausten tulo. Vastaus $18F$ syntyisi, jos etäisyyden neliö olisi osoittajassa.
 
 ## fy6-10-L3-04
-**Annettu:** $q_1 = +6{,}0\,\text{nC}$ kohdassa $x = 0$, $q_2 = -2{,}5\,\text{nC}$ kohdassa $d = 12\,\text{cm}$. Positiivinen koevaraus $q$
-**Kysytty:** a) millä alueilla kokonaisvoima voi olla nolla; b) nollakohta $x$ senttimetreinä kohdasta $x = 0$; c) miksi tulos ei riipu koevarauksen suuruudesta
-**Periaate:** Positiivinen $q_1$ hylkii positiivista koevarausta pois itsestään. Negatiivinen $q_2$ vetää sitä puoleensa. Kokonaisvoima on nolla vain, jos voimat osoittavat vastakkaisiin suuntiin ja ovat yhtä suuret. Suunnat ratkaisevat alueen.
+**Annettu:** $q_1 = +6{,}0\,\text{nC}$ kohdassa $x = 0$, $q_2 = -2{,}5\,\text{nC}$ kohdassa $d = 12\,\text{cm}$. Positiivinen testivaraus $q$
+**Kysytty:** a) millä alueilla kokonaisvoima voi olla nolla; b) nollakohta $x$ senttimetreinä kohdasta $x = 0$; c) miksi tulos ei riipu testivarauksen suuruudesta
+**Periaate:** Positiivinen $q_1$ hylkii positiivista testivarausta pois itsestään. Negatiivinen $q_2$ vetää sitä puoleensa. Kokonaisvoima on nolla vain, jos voimat osoittavat vastakkaisiin suuntiin ja ovat yhtä suuret. Suunnat ratkaisevat alueen.
 
-Välillä $0 < x < 12\,\text{cm}$ molemmat voimat osoittavat positiiviseen $x$-suuntaan ($q_1$ työntää koevarausta kohti varausta $q_2$ ja $q_2$ vetää sitä puoleensa). Voimat vahvistavat toisiaan, joten nollakohtaa ei ole. Alueella $x < 0$ voimat ovat vastakkaiset.
+Välillä $0 < x < 12\,\text{cm}$ molemmat voimat osoittavat positiiviseen $x$-suuntaan ($q_1$ työntää testivarausta kohti varausta $q_2$ ja $q_2$ vetää sitä puoleensa). Voimat vahvistavat toisiaan, joten nollakohtaa ei ole. Alueella $x < 0$ voimat ovat vastakkaiset.
 
-Koevaraus on kuitenkin lähempänä suurempaa varausta $q_1$, joten sen voima on aina suurempi. Alueella $x > 12\,\text{cm}$ voimat ovat vastakkaiset ja koevaraus on lähempänä pienempää varausta $q_2$. Silloin voimat voivat olla yhtä suuret. Nollakohta on siis varauksen $q_2$ takana.
+Testivaraus on kuitenkin lähempänä suurempaa varausta $q_1$, joten sen voima on aina suurempi. Alueella $x > 12\,\text{cm}$ voimat ovat vastakkaiset ja testivaraus on lähempänä pienempää varausta $q_2$. Silloin voimat voivat olla yhtä suuret. Nollakohta on siis varauksen $q_2$ takana.
 **Kaava:** $$\begin{aligned} F_1 &= k\,\dfrac{\lvert q_1 \rvert q}{x^2} \\ F_2 &= k\,\dfrac{\lvert q_2 \rvert q}{(x - d)^2} \\ F_1 &= F_2 \\ \dfrac{x}{x - d} &= \sqrt{\dfrac{\lvert q_1 \rvert}{\lvert q_2 \rvert}} = s \\ x &= \dfrac{d\,s}{s - 1} \end{aligned}$$
 **Muunnokset:** Ei tarvita: varausten suhteessa nanocoulombit supistuvat, ja kohta saadaan senttimetreinä.
 **Sijoitus:** $s = \sqrt{\dfrac{6{,}0\,\text{nC}}{2{,}5\,\text{nC}}} = \sqrt{2{,}4} = 1{,}549$ ja $x = \dfrac{12\,\text{cm} \cdot 1{,}549}{1{,}549 - 1} = 33{,}85\,\text{cm}$
-**Vastaus:** $34\,\text{cm}$ kohdasta $x = 0$ eli noin $22\,\text{cm}$ varauksen $q_2$ takana, kaksi merkitsevää numeroa kuten varauksissa. c) Koevarauksen suuruus $q$ on kummassakin voimassa tulontekijänä. Se supistuu yhtälöstä pois. Nollakohdan määräävät vain varaukset $q_1$ ja $q_2$ ja niiden etäisyys.
+**Vastaus:** $34\,\text{cm}$ kohdasta $x = 0$ eli noin $22\,\text{cm}$ varauksen $q_2$ takana, kaksi merkitsevää numeroa kuten varauksissa. c) Testivarauksen suuruus $q$ on kummassakin voimassa tulontekijänä. Se supistuu yhtälöstä pois. Nollakohdan määräävät vain varaukset $q_1$ ja $q_2$ ja niiden etäisyys.
 **Järkevyys:** Etäisyys varauksesta $q_1$ on $33{,}85\,\text{cm}$ ja varauksesta $q_2$ $21{,}85\,\text{cm}$. Suhde on $1{,}549$ eli $\sqrt{2{,}4}$. Tarkistus: $$\begin{aligned} &6{,}0 : 33{,}85^2 \\ &= 2{,}5 : 21{,}85^2 \\ &= 5{,}2 \cdot 10^{-3}\,\text{nC/cm}^2 \end{aligned}$$, joten voimat ovat yhtä suuret. Nollakohta on lähempänä pienempää varausta, kuten pitääkin.
 
 ## fy6-10-L3-05
@@ -233,17 +233,17 @@ c) Sähköiset voimat ovat voima ja vastavoima, joten ne ovat yhtä suuret, vaik
 **Annettu:** kuvaaja kahden samanlaisen pallon välisestä voimasta $F$ etäisyyden $r$ mukaan, $r = 4{,}0\,\text{cm}$; pallojen varaukset ovat yhtä suuret; $$k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
 **Kysytty:** kummankin pallon varaus $q$ nanocoulombeina
 **Periaate:** Pallojen varaukset ovat yhtä suuret, joten Coulombin laissa $q_1 = q_2 = q$ ja $F = k\,\dfrac{q^2}{r^2}$. Voima luetaan kuvaajasta annetulla etäisyydellä. Sen jälkeen varaus lasketaan kaavasta.
-**Kuvaajan lukeminen:** Aloita vaaka-akselin kohdasta $4{,}0\,\text{cm}$ ja kulje suoraan ylös käyrälle. Kulje sitten vaakasuoraan pystyakselille. Käyrä on viidennen millinewtonin viivan vähän yläpuolella, noin $0{,}06\,\text{mN}$ sen yli. Siis $F = 5{,}06\,\text{mN} \approx 5{,}1\,\text{mN}$. Lukeman virhe on noin $\pm 0{,}1\,\text{mN}$.
+**Kuvaajan lukeminen:** Aloita vaaka-akselin kohdasta $4{,}0\,\text{cm}$ ja kulje suoraan ylös käyrälle. Kulje sitten vaakasuoraan pystyakselille. Käyrä on viidennen millinewtonin viivan vähän yläpuolella. Siis $F \approx 5{,}1\,\text{mN}$. Lukeman virhe on noin $\pm 0{,}1\,\text{mN}$.
 **Kaava:** $$\begin{aligned} F &= k\,\dfrac{q^2}{r^2} \\ q^2 &= \dfrac{F r^2}{k} \\ q &= r\sqrt{\dfrac{F}{k}} \end{aligned}$$
-**Muunnokset:** $F = 5{,}06\,\text{mN} = 5{,}06 \cdot 10^{-3}\,\text{N}$; $r = 4{,}0\,\text{cm} = 0{,}040\,\text{m}$. Lopuksi $1\,\text{C} = 10^{9}\,\text{nC}$.
-**Sijoitus:** $$\begin{aligned} q &= 0{,}040\,\text{m} \\ &\cdot \sqrt{\dfrac{5{,}06 \cdot 10^{-3}\,\text{N}}{8{,}988 \cdot 10^{9}\,\text{N} \cdot \text{m}^2/\text{C}^2}} \\ &= 0{,}040\,\text{m} \cdot 7{,}50 \cdot 10^{-7}\,\tfrac{\text{C}}{\text{m}} \\ &= 3{,}00 \cdot 10^{-8}\,\text{C} \\ &= 30\,\text{nC} \end{aligned}$$
-**Vastaus:** $30\,\text{nC}$ kummallakin pallolla. Vastauksessa on kaksi merkitsevää numeroa, koska voima luetaan kuvaajasta noin kahden numeron tarkkuudella. Lukema $5{,}1\,\text{mN}$ antaisi $30{,}1\,\text{nC}$, joten lukutarkkuus ei muuta vastausta.
-**Järkevyys:** Laske takaisin: $$\begin{aligned} &8{,}988 \cdot 10^{9} \cdot (30 \cdot 10^{-9})^2 \\ &: 0{,}040^2\,\text{N} \\ &= 5{,}06\,\text{mN} \end{aligned}$$. Se on sama kuin kuvaajan lukema. Nanocoulombin suuruinen varaus on tavallinen hankaussähköllä.
+**Muunnokset:** $F = 5{,}1\,\text{mN} = 5{,}1 \cdot 10^{-3}\,\text{N}$; $r = 4{,}0\,\text{cm} = 0{,}040\,\text{m}$. Lopuksi $1\,\text{C} = 10^{9}\,\text{nC}$.
+**Sijoitus:** $$\begin{aligned} q &= 0{,}040\,\text{m} \\ &\cdot \sqrt{\dfrac{5{,}1 \cdot 10^{-3}\,\text{N}}{8{,}988 \cdot 10^{9}\,\text{N} \cdot \text{m}^2/\text{C}^2}} \\ &= 0{,}040\,\text{m} \cdot 7{,}53 \cdot 10^{-7}\,\tfrac{\text{C}}{\text{m}} \\ &= 3{,}01 \cdot 10^{-8}\,\text{C} \\ &\approx 30\,\text{nC} \end{aligned}$$
+**Vastaus:** $30\,\text{nC}$ kummallakin pallolla. Vastauksessa on kaksi merkitsevää numeroa, koska voima luetaan kuvaajasta noin kahden numeron tarkkuudella. Laskusta saadaan $30{,}1\,\text{nC}$, joten lukutarkkuus ei muuta vastausta.
+**Järkevyys:** Laske takaisin: $$\begin{aligned} &8{,}988 \cdot 10^{9} \cdot (30 \cdot 10^{-9})^2 \\ &: 0{,}040^2\,\text{N} \\ &= 5{,}06\,\text{mN} \end{aligned}$$. Se vastaa lukemaa $5{,}1\,\text{mN}$. Nanocoulombin suuruinen varaus on tavallinen hankaussähköllä.
 
 ## fy6-10-L2-10
 **Annettu:** parin A varaukset $20\,\text{nC}$ ja $20\,\text{nC}$; parin B varaukset $20\,\text{nC}$ ja $q_\text{B}$; kuvaaja voimista $F$ etäisyyden $r$ mukaan; $$k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
 **Kysytty:** a) parin A voima etäisyydellä $3{,}0\,\text{cm}$ ja etäisyys, jolla parin B voima on yhtä suuri; b) varaus $q_\text{B}$ nanocoulombeina
-**Periaate:** Jos kahden parin voimat ovat yhtä suuret, Coulombin laista saadaan $\dfrac{q_\text{A1} q_\text{A2}}{r_\text{A}^2} = \dfrac{q_\text{A1} q_\text{B}}{r_\text{B}^2}$. Vakio $k$ ja yhteinen varaus $20\,\text{nC}$ supistuvat pois. Tuntematon varaus saadaan siis etäisyyksien suhteesta, eikä erillistä voiman laskua tarvita.
+**Periaate:** Jos kahden parin voimat ovat yhtä suuret, Coulombin laista saadaan $\dfrac{q_\text{A}}{r_\text{A}^2} = \dfrac{q_\text{B}}{r_\text{B}^2}$, missä $q_\text{A} = 20\,\text{nC}$. Vakio $k$ ja toinen varaus $q_\text{A}$ supistuvat pois. Tuntematon varaus saadaan siis etäisyyksien suhteesta, eikä erillistä voiman laskua tarvita.
 **Kuvaajan lukeminen:** a) Pari A: pystyakselilta luetaan $F_\text{A} = 4{,}0\,\text{mN}$ etäisyydellä $r_\text{A} = 3{,}0\,\text{cm}$. Käyrä kulkee neljännen millinewtonin viivalla. Kulje $4{,}0\,\text{mN}$:n kohdalta vaakasuoraan oikealle parin B käyrälle. Käyrä B leikkaa tämän viivan etäisyydellä $r_\text{B} = 6{,}0\,\text{cm}$. Se on kuudennen senttimetrin viivalla.
 **Kaava:** $$\begin{aligned} F_\text{A} &= k\,\dfrac{q_\text{A}^2}{r_\text{A}^2} \\ F_\text{B} &= k\,\dfrac{q_\text{A} q_\text{B}}{r_\text{B}^2} \\ F_\text{A} &= F_\text{B} \\ \dfrac{q_\text{A}}{r_\text{A}^2} &= \dfrac{q_\text{B}}{r_\text{B}^2} \\ q_\text{B} &= q_\text{A} \left(\dfrac{r_\text{B}}{r_\text{A}}\right)^2 \end{aligned}$$, missä $q_\text{A} = 20\,\text{nC}$.
 **Muunnokset:** Etäisyydet ovat samassa yksikössä ja tarvitaan vain niiden suhde, joten muunnoksia ei tarvita. Varaus tulee nanocoulombeina.

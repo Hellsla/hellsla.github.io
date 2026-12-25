@@ -83,7 +83,7 @@
     {
       "id": "fy6-7-L1-08",
       "level": 1,
-      "text": "Oppilas laskee, kuinka kauan $1{,}0\\,\\text{kWh}$ energiaa riittää pöytätuulettimelle, jonka teho on $40\\,\\text{W}$.\n\nHänen ratkaisunsa on: ”Aika on energian ja tehon tulo, $t = E \\cdot P = 1{,}0 \\cdot 40 = 40$. Tuuletin toimii siis $40$ tuntia.”\n\nEtsi oppilaan virhe ja laske oikea aika tunteina.",
+      "text": "Opiskelija laskee, kuinka kauan $1{,}0\\,\\text{kWh}$ energiaa riittää pöytätuulettimelle, jonka teho on $40\\,\\text{W}$.\n\nHänen ratkaisunsa on: ”Aika on energian ja tehon tulo, $t = E \\cdot P = 1{,}0 \\cdot 40 = 40$. Tuuletin toimii siis $40$ tuntia.”\n\nEtsi opiskelijan virhe ja laske oikea aika tunteina.",
       "kind": [
         "error",
         "reasoning"
@@ -92,7 +92,7 @@
       "unit": "h",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 40, "feedback": "Tarkista oppilaan kaava yksiköillä: antaako energia kertaa teho ajan?"}
+        {"value": 40, "feedback": "Tarkista opiskelijan kaava yksiköillä: antaako energia kertaa teho ajan?"}
       ]
     },
     {
@@ -286,7 +286,7 @@
     {
       "id": "fy6-7-L2-07",
       "level": 2,
-      "text": "Oppilas mittasi vanhan jääkaapin sähkönkulutuksen energiamittarilla, joka oli kytketty pistorasian ja jääkaapin väliin. Mittarin lukema oli alussa $0{,}00\\,\\text{kWh}$, ja se luettiin $12\\,\\text{h}$:n välein $48\\,\\text{h}$:n ajan (esimerkkiaineisto).\n\na) Piirrä lukemista kuvaaja ja sovita pisteisiin origon kautta kulkeva suora. Lue suoralta energia $48\\,\\text{h}$:n kohdalla.\n\nb) Arvioi jääkaapin energia vuodessa ($365$ vuorokautta) olettaen, että kulutus on koko ajan sama kuin mittauksessa.\n\nc) Mainitse kaksi tekijää, jotka voivat tehdä vuosiarviosta epätarkan.\n\nVastauskenttään tulee kohdan b) tulos.",
+      "text": "Opiskelija mittasi vanhan jääkaapin sähkönkulutuksen energiamittarilla, joka oli kytketty pistorasian ja jääkaapin väliin. Mittarin lukema oli alussa $0{,}00\\,\\text{kWh}$, ja se luettiin $12\\,\\text{h}$:n välein $48\\,\\text{h}$:n ajan (esimerkkiaineisto).\n\na) Piirrä lukemista kuvaaja ja sovita pisteisiin origon kautta kulkeva suora. Lue suoralta energia $48\\,\\text{h}$:n kohdalla.\n\nb) Arvioi jääkaapin energia vuodessa ($365$ vuorokautta) olettaen, että kulutus on koko ajan sama kuin mittauksessa.\n\nc) Mainitse kaksi tekijää, jotka voivat tehdä vuosiarviosta epätarkan.\n\nVastauskenttään tulee kohdan b) tulos.",
       "kind": [
         "experiment",
         "data",
@@ -392,7 +392,7 @@
         },
         {
           "text": "$10^{8}\\,\\text{J}$",
-          "feedback": "Oikein: $E = Pt$, $8{,}0\\,\\text{kW} \\cdot 2{,}0\\,\\text{h} = 16\\,\\text{kWh}$ ja $16 \\cdot 3{,}6\\cdot10^{6}\\,\\text{J} = 5{,}8\\cdot10^{7}\\,\\text{J}$. Kerroin 5,8 on yli $3$, joten suuruusluokka on $10^{8}\\,\\text{J}$.",
+          "feedback": "Oikein: $E = Pt$, $8{,}0\\,\\text{kW} \\cdot 2{,}0\\,\\text{h} = 16\\,\\text{kWh}$ ja $16 \\cdot 3{,}6\\cdot10^{6}\\,\\text{J} = 5{,}8\\cdot10^{7}\\,\\text{J}$. Kerroin 5,8 on yli noin $3$, joten suuruusluokka on $10^{8}\\,\\text{J}$.",
           "correct": true
         },
         {
