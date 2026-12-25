@@ -1,23 +1,21 @@
-VERDICT: FAIL
-CONTENT-HASH: 74752e188a60096e
+VERDICT: PASS
+CONTENT-HASH: 374f22f2ce2da49e
 
 ## Blocking
-All class A, point 7 (guardrails: "A criterion asks only for what the task gives and asks"). The physics is right, but a complete answer to the question as written loses 1 of 4 points. These predate the audit corrections. Fix: ask for it, or reword the tick.
-1. fy3-k4 b, tick 4 ("mihin loppuosa energiasta meni"): the part only says "Laske keittimen hyötysuhde".
-2. fy3-k5 c, tick 4 (compare with 169 kPa, "vesi ei kiehu"): the part only asks for the pressure. Boiling is first asked in d.
-3. fy3-k7 e, tick 4 (Finland's electricity mix): neither given nor asked. The claim is conditional on coal power, and ticks 1–3 settle it.
-4. fy3-k7 a, tick 4: the part asks only which building part conducts most. The tick also demands the windows comparison with its U-value and area reason, so "ulkoseinät" (56 W/K) does not meet it.
+None. The four findings of the previous report are fixed.
 
 ## Polish
-- k2 d, tick 3: the question asks the result and the error type; the tick also wants the extrapolation reason.
-- k7 d, tick 3: the windows' lifetime is not given; give one, or drop the comparison from the tick.
-- k7 c: "ei tee lämpöä sähköstä" sits beside "kolmasosa sähköstä". Safer: most of the heat is moved from the ground, and the electrical energy also ends up in the house.
-- k5 d: say why 51,8 m becomes 51 m (an upper limit is rounded down, B 1028).
+- solutions.md, k4 b and k5 c: the newly asked questions (where the rest of the energy goes; does the water boil) are answered only under Järkevyys. Add them to Kysytty and Vastaus.
+- tasks.json, k7 e, tick 4 wants the reason why the emissions are nearly equal, but the part only says "arvioi väitettä". Adding "Perustele." would ask for it openly.
+- solutions.md, k5 d: say why 51,8 m becomes 51 m (an upper limit is rounded down, B 1028).
+- tasks.json, k2 d, tick 3 also wants the extrapolation reason, which the question does not ask.
+- tasks.json, k7 d, tick 3 compares with the windows' lifetime, which is not given.
 
 ## Checked
-- Full review; hash unchanged at the end. Every numeric answer recomputed in an independent script from the task data; all agree with answers.py.
-- k2: least squares −273 °C. k3: ideal diatomic model gives Q = 93,4 J, consistent with the given 93 J. k6: fits from 8 or 9 min give 315–316 kJ/kg; 7–8 min gives 291–332.
-- Audit corrections: W_k and ΔU = Q + W with W = −W_k agree in solution, rubric and common mistakes; k1 h and k6 a conditions correct; units in k4 d and k7 a correct.
-- k1: exactly one correct option in each item; distractor explanations right.
-- k6 e: all three error directions lower the result. k7 e: 284 < 296 kg, so the claim fails.
-- Points: 20, 4 × 15, 2 × 20; criteria sum to each part. Four figures match their data. Scope stays in FY3.
+- Delta since 74752e188a60096e: two statements, two criteria and the k4 d rows. The packet predates the last re-break of k4 d into aligned rows; that diff was read too, and its numbers are unchanged.
+- k4 b now asks where the rest of the energy goes; tick 4 matches.
+- k5 c now asks whether the water boils; 325 kPa > 169 kPa, so it does not. Tick 4 matches.
+- k7 a, tick 4 asks only for the outer walls (56 W/K against 40 and 25): matches the question.
+- k7 e, tick 4 no longer needs Finland's electricity mix; its reason is right: two thirds of the heat comes from the ground, 284 kg against 296 kg.
+- k4 d: 8 + 167 + 78 ≈ 250 kJ; symbols and substitutions agree.
+- All other numeric answers recomputed in an independent script: agree with answers.py. Points of the changed parts unchanged (4, 4, 4, 4).

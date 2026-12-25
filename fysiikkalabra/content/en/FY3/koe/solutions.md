@@ -244,11 +244,11 @@ $\eta_\text{min} = \dfrac{922\,\text{kJ}}{0.044\,\text{kg} \cdot 46\,000\,\tfrac
 **Principle:** Eaten snow is warmed and melted by the heat of the body just as in the pot, and most of the energy is used in melting.
 **Model answer:** When snow is eaten, the body has to give the energy that warms the snow to zero degrees, melts it and warms the resulting water to body temperature $37\,{}^\circ\text{C}$. Melting requires the most energy of these, although the temperature of the snow does not change during melting. A quantity of half a kilogram of snow takes energy in three stages (specific heat capacity of ice $2.09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$, specific latent heat of fusion $333\,\tfrac{\text{kJ}}{\text{kg}}$, specific heat capacity of water $4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$):
 
-$Q_1 = c_\text{ice}m\,\Delta T_1 = 2.09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0.50\,\text{kg} \cdot 8.0\,\text{K} \approx 8\,\text{kJ}$
+$$\begin{aligned} Q_1 &= c_\text{ice}m\,\Delta T_1 \\ &= 2.09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0.50\,\text{kg} \cdot 8.0\,\text{K} \\ &\approx 8\,\text{kJ} \end{aligned}$$
 
-$Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0.50\,\text{kg} \approx 167\,\text{kJ}$
+$$\begin{aligned} Q_2 &= 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0.50\,\text{kg} \\ &\approx 167\,\text{kJ} \end{aligned}$$
 
-$Q_3 = c_\text{w}m\,\Delta T_2 = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0.50\,\text{kg} \cdot 37\,\text{K} \approx 78\,\text{kJ}$
+$$\begin{aligned} Q_3 &= c_\text{w}m\,\Delta T_2 \\ &= 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0.50\,\text{kg} \cdot 37\,\text{K} \\ &\approx 78\,\text{kJ} \end{aligned}$$
 
 The total is about $250\,\text{kJ}$, about half of the food energy of a banana. In frost the body needs its energy to stay warm, so eating snow cools the body and exposes it to frostbite. That is why snow is melted with a stove.
 
