@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6041ed5216cd464b
+CONTENT-HASH: 92835e9754522369
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Every numeric answer recomputed from the task text in one script with own formulas; all agree with the file.
-- 103 dB 7.5 min, transfer 4.0 h, earplugs 2.0 h, worked example 9 dB, 115 dB 28 s, exit ticket 48 min; mistake values are the errors named.
-- The bar chart now labels the reference time t_ref like the formula and the summary; its bars 8, 4, 2, 1, 0.5 and 0.25 h are to scale.
-- Reference time is said to be neither permitted nor safe; action values and the limit value are kept apart.
-- Invented field data follow the inverse square; the classroom's smaller drop is explained by reflected sound.
-- Other figures viewed: decay lines 60 dB in 1.2 and 0.6 s, reflection angles, opposite-phase sum zero, coil around the magnet's pole.
-- Not checked: the decree's wording against its source.
-- Hash the same at the start and the end.
+- batch delta review: English diff since bb5820a read from git, because the batch packet held the Finnish diff. Hearing protectors at "reached or exceeded" and the noise control programme only at "exceeded" now agree with the lesson slides and the Finnish text; judged from general knowledge of the decree, its text was not opened. Earplug task recomputed: 91 dB, 2.0 h; without plugs 3.75 min. Hash the same at the start and the end.

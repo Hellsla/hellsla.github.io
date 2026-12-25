@@ -1,16 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d26c48ea2829e7bd
+CONTENT-HASH: 9f756992b8c03e55
 
 ## Blocking
-None.
 
 ## Polish
-- content/fi-easy/FY5/fy5-5/inquiry.json (simulaatio howto) — "Kumpikin nuoli alkaa sen lohkareen keskeltä", mutta voimanuolet on nyt piirretty keskipisteiden yläpuolelle — "Kumpikin nuoli on piirretty sen lohkareen yläpuolelle, johon voima vaikuttaa. Katkoviiva yhdistää nuolen lohkareen keskipisteeseen."
-- content/fi-easy/FY5/fy5-5/inquiry.json (ennuste-1) — vain oikeassa vaihtoehdossa ei ole perustelua, mikä voi vihjata vastauksen — "Kumpaankin vaikuttaa yhtä suuri voima, koska voima syntyy niiden yhteisestä vuorovaikutuksesta."
 
 ## Checked
-- Full review: selkeä suomi in lesson, inquiry, exit ticket and sim spec; the opening question is answered.
-- Predictions precede the experiments, which vary one quantity each and refute the wrong options.
-- Field strength is marked as extension and core checks do not depend on it; terms consistent.
-- Worked example staged; solutions followable.
-- Simulation at 390 px: force arrows separate and readable, Finnish labels, nothing clipped.
+- batch delta review: "Mallissa käy toisin / juuri näin" is clear and matches each option; the added request to say whether the numbers are model values matches the existing criterion and model answer; figure changes are teacher-approved.
