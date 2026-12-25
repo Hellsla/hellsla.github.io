@@ -147,7 +147,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "In the simulation two carts move along a straight track, and their $(t, x)$ graph is drawn at the same time.",
-      "howto": "Press *Start* or drag the *Moment $t$* slider and watch what happens on the track and in the graph. Choose a *Case* and try how the graphs change. The direction and length of the arrow show the velocity, and the points on the track mark whole seconds. The line of the graph is drawn for the moments you have visited.",
+      "howto": "Press *Start* or drag the *Moment $t$* slider and watch what happens on the track and in the graph. Choose a *Case* and try how the graphs change. The direction and length of the arrow show the velocity, and the vertical lines on the track mark whole seconds. The line of the graph is drawn for the moments you have visited.",
       "model": "The values are model values calculated by the simulation, not measurements of real carts. The carts move along a straight track at a constant velocity and are at full speed right away. Friction, acceleration and the size of the carts are ignored. The exception is case 4: cart $\\text{E}$ moves forward for $4\\,\\text{s}$, stands still for $2\\,\\text{s}$ and returns for $4\\,\\text{s}$ at the same speed, so it ends up at its starting position.",
       "calc": "The velocities are not given as numbers. Read the positions from the track, the clock or the graph and calculate the velocity as the ratio of the change in position to the change in time $v = \\dfrac{\\Delta x}{\\Delta t}$. The distance $s$ is the length of the route travelled and the displacement $\\Delta x$ is the change in position, so in case 4 $\\Delta x = 0\\,\\text{m}$ even though $s \\neq 0$."
     },

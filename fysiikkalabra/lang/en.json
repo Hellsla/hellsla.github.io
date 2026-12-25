@@ -1485,7 +1485,7 @@
       "normaali": "normal",
       "nopea": "fast",
       "komponentit": "Show the components of the weight",
-      "selite": "Red arrows are forces and dashed lines are components; ring in the graph: the box slides. The scale of the arrows depends on the mass.",
+      "selite": "Red arrows are forces, the blue one velocity, dashed lines components; ring: sliding. Force scale depends on mass.",
       "tilannekuva": "$\\text{Snapshot}$",
       "voimakuvio": "$\\text{Free-body diagram}$",
       "lukemat": "$G = {{G}}\\,\\text{N}$, $G_x = {{Gx}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$F_\\mu = {{F}}\\,\\text{N}$, $\\mu_0 N = {{Fm}}\\,\\text{N}$<br>{{tila}}, <strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$",

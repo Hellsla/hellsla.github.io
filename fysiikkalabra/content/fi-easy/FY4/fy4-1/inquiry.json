@@ -147,7 +147,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Simulaatiossa kaksi kärryä ajaa suoraa rataa pitkin. Niiden $(t, x)$-kuvaaja piirtyy samalla.",
-      "howto": "Paina *Käynnistä* tai vedä *Hetki $t$* -liukusäädintä. Katso, mitä radalla ja kuvaajassa tapahtuu. Valitse *Tapaus* ja kokeile, miten kuvaajat muuttuvat. Nuolen suunta ja pituus näyttävät nopeuden. Radan pisteet merkitsevät kokonaisia sekunteja. Kuvaajan viiva piirtyy niille hetkille, joissa olet käynyt.",
+      "howto": "Paina *Käynnistä* tai vedä *Hetki $t$* -liukusäädintä. Katso, mitä radalla ja kuvaajassa tapahtuu. Valitse *Tapaus* ja kokeile, miten kuvaajat muuttuvat. Nuolen suunta ja pituus näyttävät nopeuden. Radan pystyviivat merkitsevät kokonaisia sekunteja. Kuvaajan viiva piirtyy niille hetkille, joissa olet käynyt.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja. Ne eivät ole mittauksia oikeista kärryistä. Kärryt liikkuvat suoraa rataa pitkin vakionopeudella. Ne ovat heti täydessä vauhdissa. Kitkaa, kiihtymistä ja kärryjen kokoa ei huomioida. Poikkeus on tapaus 4. Kärry $\\text{E}$ ajaa $4\\,\\text{s}$ eteenpäin ja seisoo $2\\,\\text{s}$. Sitten se palaa $4\\,\\text{s}$ takaisin samalla vauhdilla. Se päätyy lähtöpaikkaansa.",
       "calc": "Nopeuksia ei kerrota lukuina. Lue paikat radalta, kellosta tai kuvaajasta. Laske nopeus paikan muutoksen ja ajan muutoksen suhteena $v = \\dfrac{\\Delta x}{\\Delta t}$. Matka $s$ on kuljetun reitin pituus. Siirtymä $\\Delta x$ on paikan muutos. Tapauksessa 4 on siksi $\\Delta x = 0\\,\\text{m}$, vaikka $s \\neq 0$."
     },
