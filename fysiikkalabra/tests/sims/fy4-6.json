@@ -152,5 +152,31 @@
   "expected": 1,
   "tol": 0,
   "note": "components checkbox reaches simState"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],40); I(L[0],'2'); I(L[1],'kumi'); I(L[2],'1'); document.querySelector('#sim-root button').click();",
+  "expr": "new Promise((r) => setTimeout(() => r(window.simState.done ? window.simState.v : null), 3500))",
+  "expected": 1.838,
+  "tol": 0.001,
+  "note": "rubber on wood, 40°, 2 kg: every mass slides the same 0,94 m, so v = √(2as) = 1,84 m/s"
+ },
+ {
+  "expr": "window.simState.d",
+  "expected": 0.94,
+  "tol": 0.001,
+  "note": "the slide distance does not depend on the mass or the width of the screen"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],40); I(L[0],'4'); I(L[1],'kumi'); I(L[2],'1'); document.querySelector('#sim-root button').click();",
+  "expr": "new Promise((r) => setTimeout(() => r(window.simState.done ? window.simState.v : null), 3500))",
+  "expected": 1.838,
+  "tol": 0.001,
+  "note": "rubber on wood, 40°, 4 kg: every mass slides the same 0,94 m, so v = √(2as) = 1,84 m/s"
+ },
+ {
+  "expr": "window.simState.d",
+  "expected": 0.94,
+  "tol": 0.001,
+  "note": "the slide distance does not depend on the mass or the width of the screen"
  }
 ]
