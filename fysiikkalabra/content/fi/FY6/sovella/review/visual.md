@@ -1,21 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 69bb735f4d768b35
+CONTENT-HASH: 27b428eedd0ad15c
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- [Minor] solutions.md fy6-s2 b — "akun jännite jakautuu", though the task says akusto — "akuston jännite jakautuu".
-- [Minor] tasks.json fy6-s3 c — "ja sen, että se on noin $14\,\%$" is unclear — "Laskin todellisen liike-energian $5{,}0 \cdot 10^{-9}\,\text{J}$ ja totesin, että se on noin $14\,\%$ kentän tekemästä työstä $3{,}6 \cdot 10^{-8}\,\text{J}$."
-- [Minor] solutions.md fy6-s1 b Vastaus (390 px) — only the first value is boxed and the text goes on "Ja $R_\text{s} \approx 1{,}2\,\Omega$" — start the answer with words, e.g. "Lähdejännite on …", so the chain is not split.
-- [Minor] tasks.json fy6-s4 b — full stop missing before "Tai: osuus" — add it.
-- [Minor] solutions.md fy6-s4 d — "kondensaattorin varattu energia" — "kondensaattoriin varastoitunut energia".
+- [Minor] solutions.md, loop-rule Periaate — 'akun jännite jakautuu' although the source is a battery pack — 'akuston jännite'.
+- [Minor] tasks.json fy6-s4 b — no full stop before 'Tai:' — add it after the formula.
+- [Minor] solutions.md fy6-s4 d — 'kondensaattorin varattu energia' — 'kondensaattoriin varastoitunut energia'.
+- [Minor] tasks.json fy6-s3 c rubric — 'ja sen, että se on noin 14 %' — make it a sentence of its own.
+- [Minor] solutions.md s1 b Vastaus — only the first value is boxed, then 'Ja Rs ≈ 1,2 Ω' — give both values in one sentence.
 
 ## Checked
-- Full review. Read line by line: sovella tasks.json strings, solutions.md, figure texts (fi).
-- Own captures of preview/FY6-sovella.html, every hint, rubric and solution open: the whole page at 390 px in readable tiles (all 15), and at 1280 px as a scaled-down overview (layout only).
-- 390 and 1280 px: page width = viewport, no KaTeX errors, no raw TeX.
-- The review/shots/ PNGs were not opened; my own captures replace them.
+- Full review, own captures of the built preview page (review/shots not opened): whole page at 390 px in four-column montages with every hint, solution and box open; layout overview at 1280 px.
+- All 4 figures: source circuit, U–I fit graph, lamp circuit, nozzle-plate field sketch.
+- Capture run: no horizontal overflow at 390 or 1280 px, no KaTeX errors.
+- Text diff since the previous report read and seen rendered; figures unchanged.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

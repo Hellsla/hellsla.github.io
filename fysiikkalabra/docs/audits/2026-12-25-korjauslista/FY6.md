@@ -770,3 +770,4 @@ Ei muutosta. NYT: *Käyttöohje*-laatikko kertoo jo kaikilla kolmella kielellä 
 - Sovella s4 d (fi, fi-easy): "kondensaattorin varattu energia" → "varastoitunut energia".
 - Rutiinit: fy6-r-sulake ei mainitse, että pieni ylikuorma voi kestää pitkään ennen sulakkeen palamista; fy6-r-sahkon-hinta (en) käyttää "snt/kWh".
 - fy6-1 L3-05 b: näyttää 14,5 h ja vastaa 14 h (pyöristämätön 14,46 h); fy6-10 L3-02 "perusyksiköissä" (muualla "SI-yksiköissä").
+- Ulkoasu (kokeen ja rutiinien katselmointi): fy6-k3:n päällekkäiset murtolausekkeet 390 px:llä ja k6:n tasapainonimiö koskettaa kuvan reunaa; sulake-rutiinin monivalinnan palaute alkaa kiinni *Tarkista*-napissa (jaettu tyyli).
