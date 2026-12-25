@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0658ab2c841f4a87
+CONTENT-HASH: 60b3dee857e1a841
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY2/fy2-7/inquiry.json:207 (johtopaatos) — the new question has a two-part answer, but the model never says outright that $4\,\%$ and $9\,\%$ are statistics, not model values. — Add to "model": "Taulukon $10\,\text{MW}$:n häviöt ovat mallin arvoja. Luvut $4\,\%$ ja $9\,\%$ ovat Energiateollisuuden tilastoista."
-- content/fi-easy/FY2/fy2-7/lesson.md:228 — $245\,\text{MWh}$ is used as delivered energy, but in the worked example it is the energy sent (carried). — Use $300\,\text{MWh}$.
+- content/fi-easy/FY2/fy2-7/inquiry.json:215 — Criterion 4's second sentence states a fact instead of something the student checks in their own answer. — "Mainitsin, että taulukon $10\,\text{MW}$:n arvot olivat mallin esimerkkejä. Mainitsin myös, että häviöt $4\,\%$ ja $9\,\%$ ovat tilastotietoa."
+- content/fi-easy/FY2/fy2-7/inquiry.json:210 — The model answer never says outright that $4\,\%$ and $9\,\%$ are statistics, not model values. — Add: "Taulukon $10\,\text{MW}$:n häviöt ovat mallin arvoja. Luvut $4\,\%$ ja $9\,\%$ ovat tilastotietoa."
+- content/fi-easy/FY2/fy2-7/lesson.md:228 — Still open: $245\,\text{MWh}$ is used as arriving energy, but in the worked example it is the energy sent. — Use $300\,\text{MWh}$.
 
 ## Checked
-- Delta only: the conclusion prompt now asks whether the numbers are model values or measurements.
-- Criterion 4 now matches the prompt (model examples in the 10 MW table).
-- The rest of the model answer and criteria is unchanged and consistent.
+- Delta only: the prompt now asks which numbers are model values and which are statistics; answerable from the material.
+- The model answer marks the 10 MW figures as the model's example and credits 4 % and 9 % to a named statistics source.
+- Criterion 4 matches both parts of the new question.
+- No new disclosure: the model answer and criteria are unchanged in this respect from what opens after commitment.

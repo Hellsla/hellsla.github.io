@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 64a94b5d76daa665
+CONTENT-HASH: 1af64f3a7d37ed2d
 
 ## Blocking
 
 ## Polish
-- [Minor] Johtopäätös prompt (inquiry.json, stage-tutki-390-3) — "model values or measured results" is a forced pair, but the grid and district-heating shares are statistics (Energiateollisuus), and the model answer only marks the 10 MW values as model examples — ask "Kerro myös, mitkä luvut ovat mallin arvoja ja mitkä tilastotietoja." and name the shares as statistics in the model answer (for science/pedagogy).
 - [Minor] sähköverkko figure at 390 px (carried, not re-checked) — the enlarge button covers the "0,4 kV" label — reserve room above the figure.
 
 ## Checked
-- Delta: fy2-7-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
-- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
+- Delta: fy2-7-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; the changed criterion (hidden until opened) read in the diff.
+- The new sentence is fluent, asks a clear distinction (model values vs. statistics), sits inside the card and wraps without clipping; the choices, text field and button around it keep their layout.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

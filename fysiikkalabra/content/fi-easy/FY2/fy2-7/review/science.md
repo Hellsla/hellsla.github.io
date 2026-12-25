@@ -1,15 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: 0658ab2c841f4a87
+VERDICT: PASS
+CONTENT-HASH: 60b3dee857e1a841
 
 ## Blocking
-- inquiry.json:209 (with criterion :215) — B: "Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia" treats all the numbers as one kind, but the task uses two: the 10 MW table is `source: model` (8.0 % and 0.020 %), while about 4 % and 9 % are 2024 statistics (`source: statistics`, estimates calculated from rounded figures). Neither alternative is right for all of them, and "measured results" does not describe the statistics exactly. The criterion checks only the 10 MW values, so a student who calls every number a model value can tick it with real national data misclassified — prompt: "Kerro myös, mitkä luvut ovat mallin arvoja ja mitkä tilastotietoa."; criterion: "Mainitsin, että taulukon 10 MW:n arvot olivat mallin esimerkkejä. Mainitsin myös, että häviöiden osuudet 4 % ja 9 % ovat tilastotietoa." The model answer already separates the two and can stay.
+None.
 
 ## Polish
+- inquiry.json:215 — the second sentence states a fact instead of something the student ticks as done — "Mainitsin myös, että häviöt 4 % ja 9 % ovat tilastotietoa." (wording).
 - inquiry.json:312 — equal length and water temperature are only implied — add "Putket ovat muuten samanlaiset." (C, repeated).
 
 ## Checked
-- Delta judged: one sentence added to the prompt of the conclusion (inquiry.json:209), against its data activities, model answer and criteria. The rest of the lesson was not judged again.
-- Recomputed: loss proportional to 1/U² from 0.80 MW gives 0.026 and 0.0020 MW, so 8.0 % and 0.020 % of 10 MW; grid 3 of 83 TWh is about 4 %; district heating 3.3 of 36.0 TWh is 9.2 %.
-- The other three questions of the prompt still match the model answer and criteria 1–3.
-- The statistics were not compared with the source.
+- Previous Blocking item fixed: the prompt (inquiry.json:209) now asks which numbers are model values and which are statistics; the criterion (:215) covers both kinds.
+- The prompt, model answer and criterion agree with the data blocks: the 10 MW table is `source: model`, the network losses are `source: statistics` with a named source and year.
+- Recomputed: loss proportional to 1/U² from 0.80 MW at 20 kV gives 0.026 MW (110 kV) and 0.0020 MW (400 kV), so 8.0 % and 0.020 % of 10 MW.
+- Recomputed: 3 of 83 TWh is 3.6 %, about 4 %; 3.3 of 36.0 TWh is 9.2 %, about 9 %.
+- Every criterion asks only what the prompt and the data give.
+- Delta judged only: the rest of the lesson was not judged again, and the statistics were not compared with the source.
 - Hash the same at the start and at the end.
