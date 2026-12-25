@@ -293,7 +293,7 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Kirjoita kokeen 1 taulukon ja ruiskuaineiston perusteella: miten paine riippui tilavuudesta, kun lämpötila pysyi samana? Pysyikö tulo $pV$ vakiona? Laske riveillesi myös $1/V$: millainen $(1/V, p)$-kuvaaja niistä tulisi? Miksi simulaation lukemat noudattavat lakia täsmälleen mutta ruiskuaineisto ei?",
+      "prompt": "Kirjoita kokeen 1 taulukon ja ruiskuaineiston perusteella: miten paine riippui tilavuudesta, kun lämpötila pysyi samana? Pysyikö tulo $pV$ vakiona? Laske riveillesi myös $1/V$: millainen $(1/V, p)$-kuvaaja niistä tulisi? Miksi simulaation lukemat noudattavat lakia täsmälleen mutta ruiskuaineisto ei? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kun tilavuus puolittui $50\\,\\text{ml}$:sta $25\\,\\text{ml}$:aan, paine kaksinkertaistui $100\\,\\text{kPa}$:sta $200\\,\\text{kPa}$:iin, ja $100\\,\\text{ml}$:ssa se oli $50\\,\\text{kPa}$. Tulo $pV$ pysyi $5{,}0\\,\\text{J}$:ssa: paine on kääntäen verrannollinen tilavuuteen, ja $(V, p)$-pisteet asettuvat hyperbelille. Sarakkeesta $1/V$ ($0{,}020$, $0{,}040$ ja $0{,}010\\,\\text{ml}^{-1}$) nähdään, että $(1/V, p)$-pisteet ovat origon kautta kulkevalla suoralla, jonka kulmakerroin on $pV$. Simulaatio laskee paineen mallista $pV/T = \\text{vakio}$, joten sen lukemat noudattavat lakia täsmälleen eivätkä todista sitä. Ruiskuaineistossa (keksityt, mittausta muistuttavat arvot) tulo $pV$ vaihtelee hieman mittausepätarkkuuden takia, ja nopeasti puristetussa mittauksessa ilma lämpeni, joten sen paine oli lakia suurempi. Kokeellinen tulos pitää aina tarkistaa mittausten hajonnasta ja koejärjestelyn virheistä.",
       "criteria": [
         "Kerroin lukujen avulla, miten paine riippui tilavuudesta.",

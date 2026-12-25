@@ -186,7 +186,7 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Johtopäätös: miksi lisätty hiilidioksidi lämmittää?",
-      "prompt": "Kirjoita taulukoiden perusteella lyhyesti, miksi maanpinta on ilmakehän kanssa lämpimämpi. Kirjoita myös, mitä tapahtuu, kun hiilidioksidia lisätään. Käytä sanoja *tasapaino*, *ylimäärä* ja *lämpeneminen*.",
+      "prompt": "Kirjoita taulukoiden perusteella lyhyesti, miksi maanpinta on ilmakehän kanssa lämpimämpi. Kirjoita myös, mitä tapahtuu, kun hiilidioksidia lisätään. Käytä sanoja *tasapaino*, *ylimäärä* ja *lämpeneminen*. Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Ilmakehän kanssa maanpinnalle tulee Auringon $240\\,\\text{W/m}^2$:n lisäksi ilmakehän säteilyä $150\\,\\text{W/m}^2$. Tasapainossa pinta säteilee yhtä paljon eli $390\\,\\text{W/m}^2$. Se onnistuu vain lämpimämmältä pinnalta: $+15\\,{}^\\circ\\text{C}$ eikä $-18\\,{}^\\circ\\text{C}$. Ilmakehä ei tuota energiaa. Se palauttaa osan pinnan säteilystä. Kun hiilidioksidia lisätään, avaruuteen lähtee aluksi vähemmän kuin imeytyy ($3{,}6\\,\\text{W/m}^2$ ylimäärä). Ylimäärä lämmittää maapalloa. Lämpenevä maapallo säteilee enemmän, joten ylimäärä pienenee. Uusi tasapaino saavutetaan, kun lämpenemistä on $3{,}6 / 1{,}2 = 3{,}0\\,\\text{K}$. Taulukot ovat yksinkertaisen mallin esimerkkiarvoja. Todelliset arvot perustuvat satelliitti- ja pintamittauksiin ja ilmastomalleihin.",
       "criteria": [
         "Selitin lämpimämmän pinnan energiataseella (tuleva = lähtevä).",

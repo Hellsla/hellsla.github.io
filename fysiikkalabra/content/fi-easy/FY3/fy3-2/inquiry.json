@@ -207,7 +207,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Kirjoita kahdella tai kolmella lauseella, mitä taulukoistasi voi päätellä. Miten työ riippui matkasta ja ajasta? Miten teho riippui ajasta? Tukivatko tulokset ennustettasi 2? Mieti lopuksi, miksi simulaation lukemat eivät yksin todista kaavaa $W = Fs$ oikeaksi.",
+      "prompt": "Kirjoita kahdella tai kolmella lauseella, mitä taulukoistasi voi päätellä. Miten työ riippui matkasta ja ajasta? Miten teho riippui ajasta? Tukivatko tulokset ennustettasi 2? Mieti lopuksi, miksi simulaation lukemat eivät yksin todista kaavaa $W = Fs$ oikeaksi. Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kun vain matka kaksinkertaistui, myös työ kaksinkertaistui (esimerkiksi $600\\,\\text{J} \\to 1200\\,\\text{J}$). Työ on siis suoraan verrannollinen matkaan. Kun vain aika muuttui, työ pysyi $600\\,\\text{J}$:ssa. Teho kuitenkin pieneni ($5\\,\\text{s}$: $120\\,\\text{W}$, $20\\,\\text{s}$: $30\\,\\text{W}$). Työ ei riipu ajasta, mutta teho riippuu. Simulaatio laskee lukemansa kaavasta $W = Fs$. Se näyttää, mitä malli ennustaa, mutta se ei todista mallia. Kokeellinen perustelu tulee oikeista mittauksista. Esimerkki on Joulen koe alla.",
       "criteria": [
         "Kerroin, miten työ muuttui, kun matka muuttui. Kerroin myös, että työ pysyi samana, kun aika muuttui.",

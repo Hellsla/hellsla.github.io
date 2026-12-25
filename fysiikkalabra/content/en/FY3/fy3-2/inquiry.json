@@ -207,7 +207,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "In two or three sentences, write what you can conclude from your tables: how did the work depend on distance and on time, and how did the power depend on time? Did the results support your prediction 2? Finally, think about why the simulation readings alone do not prove the formula $W = Fs$ correct.",
+      "prompt": "In two or three sentences, write what you can conclude from your tables: how did the work depend on distance and on time, and how did the power depend on time? Did the results support your prediction 2? Finally, think about why the simulation readings alone do not prove the formula $W = Fs$ correct. Also say whether the numbers are model values or measured results.",
       "model": "When only the distance doubled, the work also doubled (for example $600\\,\\text{J} \\to 1200\\,\\text{J}$): work is directly proportional to distance. When only the time changed, the work stayed at $600\\,\\text{J}$, but the power decreased ($5\\,\\text{s}$: $120\\,\\text{W}$, $20\\,\\text{s}$: $30\\,\\text{W}$): work does not depend on time, power does. The simulation calculates its readings from the formula $W = Fs$, so it shows what the model predicts but does not prove the model. Experimental justification comes from real measurements, such as Joule's experiment below.",
       "criteria": [
         "I described how the work changed when the distance changed and that it stayed the same when the time changed.",

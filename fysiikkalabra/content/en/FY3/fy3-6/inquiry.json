@@ -205,7 +205,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Write on the basis of your tables: why did the water object heat the water in the calorimeter more than a sand object of the same mass? At what mass was the final temperature the mean of the initial temperatures, and why? Which quantity decides whose temperature changes more?",
+      "prompt": "Write on the basis of your tables: why did the water object heat the water in the calorimeter more than a sand object of the same mass? At what mass was the final temperature the mean of the initial temperatures, and why? Which quantity decides whose temperature changes more? Also name one assumption of the model.",
       "model": "With the sand object the final temperature was about $27\\,{}^\\circ\\text{C}$, with the water object about $44\\,{}^\\circ\\text{C}$, although the masses and initial temperatures were the same. Water has a larger specific heat capacity, so $80$-degree water gives out much more energy when it cools than sand does. In experiment 2 the final temperature was the mean $55\\,{}^\\circ\\text{C}$ when there were equal amounts of hot and cold water ($0.50\\,\\text{kg}$). The heat given out by the hotter one is equal to the heat received by the colder one, so the temperature changes less for the one with the larger heat capacity $C = cm$. The values are calculated by the model: in the model no heat is transferred to the surroundings, and in a real calorimeter the final temperature is slightly lower.",
       "criteria": [
         "I compared the numbers and explained the difference with the specific heat capacity.",

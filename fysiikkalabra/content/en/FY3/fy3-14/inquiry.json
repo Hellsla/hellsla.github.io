@@ -190,7 +190,7 @@
       "after": [
         "koe-1"
       ],
-      "prompt": "Use your table. Write briefly what the final temperature was in the rows where ice was left, and why. From what temperature on does all the ice melt, and how can you justify it with energy?",
+      "prompt": "Use your table. Write briefly what the final temperature was in the rows where ice was left, and why. From what temperature on does all the ice melt, and how can you justify it with energy? Also say whether the numbers are model values or measured results.",
       "model": "When ice was left (for example $10\\,{}^\\circ\\text{C}$: $62.4\\,\\text{g}$, $20\\,{}^\\circ\\text{C}$: $24.7\\,\\text{g}$), the final temperature was always $0\\,{}^\\circ\\text{C}$: ice and water are in equilibrium only at the melting point. Warmer water melted more ice, because it gave out more energy as it cooled to $0\\,{}^\\circ\\text{C}$. All the ice melts when $c_\\text{w} m_\\text{w} \\Delta T_\\text{w} \\geq s m_\\text{i}$, that is when $T_\\text{w} \\geq 26.6\\,{}^\\circ\\text{C}$. Above that the temperature rises above zero, for example from $40\\,{}^\\circ\\text{C}$ to $10.1\\,{}^\\circ\\text{C}$. The simulation calculates these from conservation of energy; in a real calorimeter some of the energy would go to the container and the surroundings.",
       "criteria": [
         "I used my own readings.",

@@ -201,7 +201,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miksi vesikappale lämmitti kalorimetrin vettä enemmän kuin yhtä painava hiekkakappale? Millä massalla loppulämpötila oli alkulämpötilojen keskiarvo, ja miksi? Mikä suure ratkaisee, kumman lämpötila muuttuu enemmän?",
+      "prompt": "Kirjoita taulukoidesi perusteella: miksi vesikappale lämmitti kalorimetrin vettä enemmän kuin yhtä painava hiekkakappale? Millä massalla loppulämpötila oli alkulämpötilojen keskiarvo, ja miksi? Mikä suure ratkaisee, kumman lämpötila muuttuu enemmän? Mainitse myös yksi mallin oletus.",
       "model": "Hiekkakappaleella loppulämpötila oli noin $27\\,{}^\\circ\\text{C}$, vesikappaleella noin $44\\,{}^\\circ\\text{C}$, vaikka massat ja alkulämpötilat olivat samat. Vedellä on suurempi ominaislämpökapasiteetti, joten $80$-asteinen vesi luovuttaa jäähtyessään paljon enemmän energiaa kuin hiekka. Kokeessa 2 loppulämpötila oli keskiarvo $55\\,{}^\\circ\\text{C}$, kun kuumaa ja kylmää vettä oli yhtä paljon ($0{,}50\\,\\text{kg}$). Kuumemman luovuttama lämpömäärä on yhtä suuri kuin kylmemmän vastaanottama, joten sen lämpötila muuttuu vähemmän, jolla on suurempi lämpökapasiteetti $C = cm$. Arvot ovat mallin laskemia: mallissa lämpöä ei siirry ympäristöön, ja oikeassa kalorimetrissä loppulämpötila jää hieman pienemmäksi.",
       "criteria": [
         "Vertasin lukuja ja selitin eron ominaislämpökapasiteetilla.",

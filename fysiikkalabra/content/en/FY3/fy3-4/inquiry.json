@@ -240,7 +240,7 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Based on the simulation readings, write how the gauge pressure $\\rho g h$ and the total pressure $p$ depended on the depth. Did the total pressure double when the depth doubled? What do the slope and the intercept on the vertical axis of the $(h, p)$ graph tell you?",
+      "prompt": "Based on the simulation readings, write how the gauge pressure $\\rho g h$ and the total pressure $p$ depended on the depth. Did the total pressure double when the depth doubled? What do the slope and the intercept on the vertical axis of the $(h, p)$ graph tell you? Also say whether the numbers are model values or measured results.",
       "model": "The gauge pressure grew in direct proportion to the depth: at $5\\,\\text{m}$ about $49\\,\\text{kPa}$ and at $10\\,\\text{m}$ about $98\\,\\text{kPa}$, that is, about $9.8\\,\\text{kPa}$ for every metre. The total pressure grew from $150\\,\\text{kPa}$ to $199\\,\\text{kPa}$ and did not double, because it includes the atmospheric pressure at the surface, $p_0 = 101\\,\\text{kPa}$, which does not depend on depth. The $(h, p)$ graph is a straight line whose slope is $\\rho g$ and which cuts the vertical axis at $p_0$. The simulation calculates the pressure from the formula, so it shows the model; real depth gauges and the experience of divers (about one more atmosphere for every $10\\,\\text{m}$) support it.",
       "criteria": [
         "I told how the gauge pressure depended on the depth and used numbers.",

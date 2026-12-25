@@ -240,7 +240,7 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Kirjoita simulaation lukemien perusteella, miten ylipaine $\\rho g h$ ja kokonaispaine $p$ riippuivat syvyydestä. Kaksinkertaistuiko kokonaispaine, kun syvyys kaksinkertaistui? Mitä kertovat $(h, p)$-kuvaajan suoran kulmakerroin ja leikkauskohta pystyakselilla?",
+      "prompt": "Kirjoita simulaation lukemien perusteella, miten ylipaine $\\rho g h$ ja kokonaispaine $p$ riippuivat syvyydestä. Kaksinkertaistuiko kokonaispaine, kun syvyys kaksinkertaistui? Mitä kertovat $(h, p)$-kuvaajan suoran kulmakerroin ja leikkauskohta pystyakselilla? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Ylipaine kasvoi suoraan verrannollisesti syvyyteen: $5\\,\\text{m}$:ssä noin $49\\,\\text{kPa}$ ja $10\\,\\text{m}$:ssä noin $98\\,\\text{kPa}$, eli noin $9{,}8\\,\\text{kPa}$ jokaista metriä kohti. Kokonaispaine kasvoi $150\\,\\text{kPa}$:sta $199\\,\\text{kPa}$:iin. Se ei kaksinkertaistunut, koska siihen sisältyy pinnan ilmanpaine $p_0 = 101\\,\\text{kPa}$. Ilmanpaine ei riipu syvyydestä. $(h, p)$-kuvaaja on suora. Suoran kulmakerroin on $\\rho g$, ja suora leikkaa pystyakselin kohdassa $p_0$. Simulaatio laskee paineen kaavasta, joten se näyttää mallin. Oikeat syvyysmittarit tukevat mallia. Myös sukeltajien kokemus tukee sitä: noin yksi ilmakehän paine lisää jokaista $10\\,\\text{m}$ kohti.",
       "criteria": [
         "Kerroin, miten ylipaine riippui syvyydestä, ja käytin lukuja.",

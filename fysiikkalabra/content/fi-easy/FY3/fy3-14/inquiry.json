@@ -190,7 +190,7 @@
       "after": [
         "koe-1"
       ],
-      "prompt": "Käytä taulukkoasi. Kirjoita lyhyesti, mikä oli lopputilan lämpötila niillä riveillä, joilla jäätä jäi jäljelle. Kirjoita myös, miksi. Mistä lämpötilasta alkaen kaikki jää sulaa? Miten sen voi perustella energialla?",
+      "prompt": "Käytä taulukkoasi. Kirjoita lyhyesti, mikä oli lopputilan lämpötila niillä riveillä, joilla jäätä jäi jäljelle. Kirjoita myös, miksi. Mistä lämpötilasta alkaen kaikki jää sulaa? Miten sen voi perustella energialla? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kun jäätä jäi jäljelle (esimerkiksi $10\\,{}^\\circ\\text{C}$: $62{,}4\\,\\text{g}$, $20\\,{}^\\circ\\text{C}$: $24{,}7\\,\\text{g}$), lopputilan lämpötila oli aina $0\\,{}^\\circ\\text{C}$. Jää ja vesi ovat tasapainossa vain sulamispisteessä. Lämpimämpi vesi sulatti enemmän jäätä, koska se luovutti jäähtyessään $0\\,{}^\\circ\\text{C}$:seen enemmän energiaa. Kaikki jää sulaa, kun $c_\\text{v} m_\\text{v} \\Delta T_\\text{v} \\geq s m_\\text{j}$ eli kun $T_\\text{v} \\geq 26{,}6\\,{}^\\circ\\text{C}$. Sen yläpuolella lämpötila nousee yli nollan, esimerkiksi $40\\,{}^\\circ\\text{C}$:sta $10{,}1\\,{}^\\circ\\text{C}$:seen. Simulaatio laskee nämä energian säilymisestä. Oikeassa kalorimetrissä osa energiasta menisi astiaan ja ympäristöön.",
       "criteria": [
         "Käytin omia lukemiani.",
