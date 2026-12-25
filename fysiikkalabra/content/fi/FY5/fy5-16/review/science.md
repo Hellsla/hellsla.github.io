@@ -1,19 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 98c4bf2c8e51f46e
+CONTENT-HASH: 543c0b7e7b9ed345
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- lesson.md:66 (unchanged sentence) — by decree 85/2006 information and training are due when exposure equals or exceeds the lower action value; only the availability of protectors needs it exceeded. Suggest "ylittyy, … asetettava kuulonsuojaimet saataville. Tietoa ja koulutusta on annettava jo, kun arvo saavutetaan".
 
 ## Checked
-- Read: the lesson packet (lesson, inquiry, exit ticket, lesson-answers, figure code; course section and guardrails identical to fy5-15's by diff); captures opened: figs 4, 5 and 8.
-- Exposure rule: 85 dB for 8 h, time halved for each +3 dB because intensity doubles. Recomputed 88, 91, 94, 97, 100, 103, 106 dB → 4, 2, 1, 0.5, 0.25, 0.125, 0.0625 h.
-- Numeric tasks: 7.5 min, 4.0 h, 2.0 h; every listed mistake (15, 3.75; 0.25, 1.0, 16; 0.0625, 4.0) is outside the ±2 % window.
-- Finnish decree 85/2006 values: 80, 85 and 87 dB(A) and the C-weighted peaks are used for the right purposes (judged from my own knowledge of the decree, source not opened).
-- Worked example: 9 dB attenuation follows from the data.
-- Room acoustics: absorption lowers the reverberant sound, not the direct sound; the example classroom levels 82, 78, 76, 75 dB fit direct plus reverberant sound.
-- Active noise cancelling is explained by superposition in opposite phase, with its limits.
-- Loudspeaker and microphone: the energy conversions and their direction are right and stay inside the course.
-- Choices: one right option each, distractor feedback right; theory, summary and exit ticket agree.
+- batch delta review: the split between "saavutetaan tai ylittyy" (protectors used) and "ylittyy" (noise control programme) checked against the decree's text on Finlex: right, and the same in solutions.md and kalvot.json. Recomputed 91 dB, n = 2, 2,0 h; without plugs 3,75 min. The other changes are spelling and punctuation; one correct option in Jälkikaiunta.
