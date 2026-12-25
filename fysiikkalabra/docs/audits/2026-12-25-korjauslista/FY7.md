@@ -603,3 +603,7 @@ Huom. fy7-3:ssa Tutki-vaiheessa on jo mittaus- ja epävarmuustehtävä; ehdotus 
 | Taajaman puolen nimiö aina $20\,\text{kV}$, vaikka linjahäviö olisi suuri (esim. $U = 110\,\text{kV}$, $P = 500\,\text{MW}$, $l = 400\,\text{km}$) | Nimiö on laskettu arvo $20\,\text{kV}\cdot(1 - RI:U)$, sillä muuntosuhde on kiinteä (samassa tilanteessa $6{,}8\,\text{kV}$; oletusarvoilla $400\,\text{kV}$, $200\,\text{MW}$, $400\,\text{km}$ $19{,}6\,\text{kV}$; jos siirto ei onnistu, $0\,\text{kV}$) |
 
 Muutos vain `assets/sims/fy7/fy7-8/sim.js`:ssä; uusia käyttöliittymätekstejä ei ole. Kuvapari lisätään, kun kuvakaappaukset on otettu.
+
+## Loppukatselmoinnit (2026-12-25, haara claude/sim-fy7)
+
+Tiede, pedagogiikka ja visuaalinen PASS kaikissa FY7-luvuissa, harjoitussarjoissa, kokeessa ja Sovella-sarjassa kolmella kielellä, paitsi fy7-16:n fi- ja fi-easy-tiede (FAIL): `johtopaatos-koko`, kriteeri 3 vaatii päätelmää käämien välistä, jota tehtävänanto ei kysy (sama teksti englanniksi). Odottaa opettajan hyväksyntää lisäkysymykselle. Katselmoinnissa korjattu lisäksi: fy7-6-tube.webp:n virtanuoli (B 1091) ja kolme englanninkielisten ratkaisujen taittoa (fy7-6, fy7-8, fy7-12). Polish-huomiot ovat vain raporteissa. `reviews.py verify` ok.
