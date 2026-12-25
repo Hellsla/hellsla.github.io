@@ -63,16 +63,16 @@
       "choices": [
         {
           "text": "Pienempään, koska suurempi lohkare vetää voimakkaammin.",
-          "feedback": "Mallin arvot kumoavat tämän: kumpaankin lohkareeseen vaikuttaa $83{,}4\\,\\mu\\text{N}$:n voima, ja voimanuolet ovat yhtä pitkät. Gravitaatio on kahden kappaleen vuorovaikutus, joten Newtonin kolmannen lain mukaan voimat ovat yhtä suuret. Massojen ero näkyy kiihtyvyyksissä: pienempi lohkare kiihtyy viisi kertaa enemmän, $41{,}7\\,\\text{nm/s}^2$, kun suurempi kiihtyy $8{,}34\\,\\text{nm/s}^2$."
+          "feedback": "Mallissa käy toisin: kumpaankin lohkareeseen vaikuttaa $83{,}4\\,\\mu\\text{N}$:n voima, ja voimanuolet ovat yhtä pitkät. Gravitaatio on kahden kappaleen vuorovaikutus, joten Newtonin kolmannen lain mukaan voimat ovat yhtä suuret. Massojen ero näkyy kiihtyvyyksissä: pienempi lohkare kiihtyy viisi kertaa enemmän, $41{,}7\\,\\text{nm/s}^2$, kun suurempi kiihtyy $8{,}34\\,\\text{nm/s}^2$."
         },
         {
           "text": "Kumpaankin vaikuttaa yhtä suuri voima.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kumpaankin lohkareeseen vaikuttaa $83{,}4\\,\\mu\\text{N}$, ja voimat pysyvät keskenään yhtä suurina, vaikka toisen massaa muutetaan. Voimat ovat vuorovaikutuspari (Newtonin kolmas laki). Kiihtyvyydet sen sijaan ovat erisuuret: pienempi lohkare kiihtyy $41{,}7\\,\\text{nm/s}^2$, suurempi vain $8{,}34\\,\\text{nm/s}^2$."
+          "feedback": "Mallissa käy juuri näin: kumpaankin lohkareeseen vaikuttaa $83{,}4\\,\\mu\\text{N}$, ja voimat pysyvät keskenään yhtä suurina, vaikka toisen massaa muutetaan. Voimat ovat vuorovaikutuspari (Newtonin kolmas laki). Kiihtyvyydet sen sijaan ovat erisuuret: pienempi lohkare kiihtyy $41{,}7\\,\\text{nm/s}^2$, suurempi vain $8{,}34\\,\\text{nm/s}^2$."
         },
         {
           "text": "Suurempaan, koska suurempi massa vetää enemmän.",
-          "feedback": "Mallin arvot kumoavat tämän: kumpaankin lohkareeseen vaikuttaa $83{,}4\\,\\mu\\text{N}$. Voima riippuu molemmista massoista yhdessä, tulosta $m_1 m_2$, ja on sama kummallekin kappaleelle. Suuri massa näkyy siinä, että sama voima kiihdyttää sitä vähemmän: suurempi lohkare kiihtyy vain $8{,}34\\,\\text{nm/s}^2$."
+          "feedback": "Mallissa käy toisin: kumpaankin lohkareeseen vaikuttaa $83{,}4\\,\\mu\\text{N}$. Voima riippuu molemmista massoista yhdessä, tulosta $m_1 m_2$, ja on sama kummallekin kappaleelle. Suuri massa näkyy siinä, että sama voima kiihdyttää sitä vähemmän: suurempi lohkare kiihtyy vain $8{,}34\\,\\text{nm/s}^2$."
         }
       ]
     },
@@ -90,20 +90,20 @@
       "choices": [
         {
           "text": "Voima puolittuu, koska etäisyys kaksinkertaistuu.",
-          "feedback": "Mallin arvot kumoavat tämän: voima pienenee $742\\,\\mu\\text{N}$:sta $185\\,\\mu\\text{N}$:iin eli neljäsosaan. Voima ei ole kääntäen verrannollinen etäisyyteen vaan etäisyyden neliöön: kaksinkertainen etäisyys tarkoittaa $2^2 = 4$ kertaa pienempää voimaa."
+          "feedback": "Mallissa käy toisin: voima pienenee $742\\,\\mu\\text{N}$:sta $185\\,\\mu\\text{N}$:iin eli neljäsosaan. Voima ei ole kääntäen verrannollinen etäisyyteen vaan etäisyyden neliöön: kaksinkertainen etäisyys tarkoittaa $2^2 = 4$ kertaa pienempää voimaa."
         },
         {
           "text": "Voima pienenee neljäsosaan alkuperäisestä.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: voima pienenee $742\\,\\mu\\text{N}$:sta $185\\,\\mu\\text{N}$:iin. Tulo $F r^2$ on noin $6670\\,\\mu\\text{N}\\cdot\\text{m}^2$ jokaisella etäisyydellä, joten $F$ on kääntäen verrannollinen etäisyyden neliöön."
+          "feedback": "Mallissa käy juuri näin: voima pienenee $742\\,\\mu\\text{N}$:sta $185\\,\\mu\\text{N}$:iin. Tulo $F r^2$ on noin $6670\\,\\mu\\text{N}\\cdot\\text{m}^2$ jokaisella etäisyydellä, joten $F$ on kääntäen verrannollinen etäisyyden neliöön."
         },
         {
           "text": "Voima pysyy samana, koska lohkareiden massat eivät muutu.",
-          "feedback": "Mallin arvot kumoavat tämän: voima pienenee $742\\,\\mu\\text{N}$:sta $185\\,\\mu\\text{N}$:iin. Gravitaatiovoima riippuu massojen lisäksi etäisyydestä, ja se heikkenee nopeasti, kun kappaleet loittonevat."
+          "feedback": "Mallissa käy toisin: voima pienenee $742\\,\\mu\\text{N}$:sta $185\\,\\mu\\text{N}$:iin. Gravitaatiovoima riippuu massojen lisäksi etäisyydestä, ja se heikkenee nopeasti, kun kappaleet loittonevat."
         },
         {
           "text": "Voima häviää lähes kokonaan, koska gravitaatio vaikuttaa vain lähellä.",
-          "feedback": "Mallin arvot kumoavat tämän: etäisyydellä $6{,}0\\,\\text{m}$ voima on vielä $185\\,\\mu\\text{N}$ ja etäisyydellä $10\\,\\text{m}$ $66{,}7\\,\\mu\\text{N}$. Gravitaatiovoima heikkenee etäisyyden kasvaessa, mutta se ei koskaan muutu nollaksi."
+          "feedback": "Mallissa käy toisin: etäisyydellä $6{,}0\\,\\text{m}$ voima on vielä $185\\,\\mu\\text{N}$ ja etäisyydellä $10\\,\\text{m}$ $66{,}7\\,\\mu\\text{N}$. Gravitaatiovoima heikkenee etäisyyden kasvaessa, mutta se ei koskaan muutu nollaksi."
         }
       ]
     },

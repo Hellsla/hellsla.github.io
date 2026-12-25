@@ -175,5 +175,11 @@
   "tol": 0,
   "note": "Alusta returns the medium to rest at t = 0"
  },
- {"setup": "{ const b=document.querySelectorAll('#sim-root button'); b[1].click(); const R=document.querySelector('#sim-root input[type=range]'), L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'poik'); I(L[1],'jatkuva'); I(L[2],'suuri'); I(R,1.75); I(L[3],'2'); document.getElementById('sim-root').scrollIntoView({block:'center'}); window.__raf=window.requestAnimationFrame; const raf=window.__raf.bind(window); let T=performance.now(), at=0; window.requestAnimationFrame=(f)=>raf((t)=>{ if (t!==at) { at=t; T+=99; } f(T); }); b[0].click(); }", "expr": "new Promise((r) => { const t0 = Date.now(); const f = () => { const S = window.simState; if (S.t > 2.0 || Date.now() - t0 > 9000) { window.requestAnimationFrame = window.__raf; r(S.dyMax); } else setTimeout(f, 50); }; f(); })", "expected": 5, "tol": 1e-09, "note": "the largest displacement at P is the amplitude also when long frames (mocked, each 0,198 s of simulated time) step over every crest, f = 1,75 Hz"}
+ {"setup": "{ const b=document.querySelectorAll('#sim-root button'); b[1].click(); const R=document.querySelector('#sim-root input[type=range]'), L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'poik'); I(L[1],'jatkuva'); I(L[2],'suuri'); I(R,1.75); I(L[3],'2'); document.getElementById('sim-root').scrollIntoView({block:'center'}); window.__raf=window.requestAnimationFrame; const raf=window.__raf.bind(window); let T=performance.now(), at=0; window.requestAnimationFrame=(f)=>raf((t)=>{ if (t!==at) { at=t; T+=99; } f(T); }); b[0].click(); }", "expr": "new Promise((r) => { const t0 = Date.now(); const f = () => { const S = window.simState; if (S.t > 2.0 || Date.now() - t0 > 9000) { window.requestAnimationFrame = window.__raf; r(S.dyMax); } else setTimeout(f, 50); }; f(); })", "expected": 5, "tol": 1e-09, "note": "the largest displacement at P is the amplitude also when long frames (mocked, each 0,198 s of simulated time) step over every crest, f = 1,75 Hz"},
+ {
+  "expr": "(() => window.simState.labels.some(a=>a.s.includes('overline{v}')) ? 1 : 0)()",
+  "expected": 1,
+  "tol": 0,
+  "note": "the propagation-speed arrow is labelled with the vector bar"
+ }
 ]

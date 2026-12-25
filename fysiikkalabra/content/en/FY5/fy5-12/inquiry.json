@@ -87,19 +87,19 @@
         {
           "text": "Almost $0\\,\\text{mm}$: the water at point P stays almost at rest.",
           "correct": true,
-          "feedback": "The model's values support this: at $x = 1.4\\,\\text{cm}$ the path difference is $0.97\\,\\text{cm}$ and the amplitude only $0.1\\,\\text{mm}$, and at $x = 0$ the path difference is $0$ and the amplitude $2.0\\,\\text{mm}$. With a path difference of half a wavelength the wave from farther away lags by half a period, so a crest meets a trough and the waves cancel."
+          "feedback": "In the model, exactly this happens: at $x = 1.4\\,\\text{cm}$ the path difference is $0.97\\,\\text{cm}$ and the amplitude only $0.1\\,\\text{mm}$, and at $x = 0$ the path difference is $0$ and the amplitude $2.0\\,\\text{mm}$. With a path difference of half a wavelength the wave from farther away lags by half a period, so a crest meets a trough and the waves cancel."
         },
         {
           "text": "$2.0\\,\\text{mm}$: two waves together make a vibration twice as large.",
-          "feedback": "The model's values rule this out: an amplitude of $2.0\\,\\text{mm}$ arises only where the path difference is $0$ or a whole wavelength, for example at $x = 0$. Where the path difference is about $1.0\\,\\text{cm}$, half a wavelength, the amplitude is only $0.1\\,\\text{mm}$, because a crest of one wave arrives at the same time as a trough of the other."
+          "feedback": "In the model, something different happens: an amplitude of $2.0\\,\\text{mm}$ arises only where the path difference is $0$ or a whole wavelength, for example at $x = 0$. Where the path difference is about $1.0\\,\\text{cm}$, half a wavelength, the amplitude is only $0.1\\,\\text{mm}$, because a crest of one wave arrives at the same time as a trough of the other."
         },
         {
           "text": "$1.0\\,\\text{mm}$: the nearer wave arrives first, and only it has an effect.",
-          "feedback": "The model's values rule this out: with a path difference of $0.97\\,\\text{cm}$ the amplitude is $0.1\\,\\text{mm}$, not $1.0\\,\\text{mm}$. When the sources vibrate continuously, the waves of both are at point P all the time, and their displacements are added. The path difference decides only in what phase they arrive."
+          "feedback": "In the model, something different happens: with a path difference of $0.97\\,\\text{cm}$ the amplitude is $0.1\\,\\text{mm}$, not $1.0\\,\\text{mm}$. When the sources vibrate continuously, the waves of both are at point P all the time, and their displacements are added. The path difference decides only in what phase they arrive."
         },
         {
           "text": "It varies with time between zero and $2.0\\,\\text{mm}$.",
-          "feedback": "The model's values rule this out: the amplitude at point P is the same all the time, about $0.1\\,\\text{mm}$, when the path difference is about half a wavelength. The path difference and the wavelength stay the same, so the phase difference of the waves does not change, and the interference pattern stays in place."
+          "feedback": "In the model, something different happens: the amplitude at point P is the same all the time, about $0.1\\,\\text{mm}$, when the path difference is about half a wavelength. The path difference and the wavelength stay the same, so the phase difference of the waves does not change, and the interference pattern stays in place."
         }
       ]
     },

@@ -60,15 +60,15 @@
         {
           "text": "Taajuus pysyy koko lähestymisen ajan samana ja on suurempi kuin sireenin oma taajuus.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kun lähde liikkuu nopeudella $34\\,\\text{m/s}$, kuulija A kuulee $444\\,\\text{Hz}$ koko ajan, vaikka lähde tulee kuvassa yhä lähemmäs. Taajuus riippuu lähteen nopeudesta, ei etäisyydestä: lähteen edessä aaltorintamat ovat tasaisesti tiheämmässä ($\\lambda_\\text{A} = 0{,}765\\,\\text{m}$ eikä $0{,}85\\,\\text{m}$). Tien sivussa seisova kuulija kuulisi taajuuden liukuvan alaspäin jo lähestymisen aikana, koska auton nopeus hänen suuntaansa pienenee auton kulkiessa ohi."
+          "feedback": "Mallissa käy juuri näin: kun lähde liikkuu nopeudella $34\\,\\text{m/s}$, kuulija A kuulee $444\\,\\text{Hz}$ koko ajan, vaikka lähde tulee kuvassa yhä lähemmäs. Taajuus riippuu lähteen nopeudesta, ei etäisyydestä: lähteen edessä aaltorintamat ovat tasaisesti tiheämmässä ($\\lambda_\\text{A} = 0{,}765\\,\\text{m}$ eikä $0{,}85\\,\\text{m}$). Tien sivussa seisova kuulija kuulisi taajuuden liukuvan alaspäin jo lähestymisen aikana, koska auton nopeus hänen suuntaansa pienenee auton kulkiessa ohi."
         },
         {
           "text": "Taajuus nousee koko ajan sitä mukaa kuin auto tulee lähemmäs.",
-          "feedback": "Mallin arvot kumoavat tämän: lukema $f_\\text{A} = 444\\,\\text{Hz}$ pysyy samana koko matkan, kun lähde liikkuu tasaisella nopeudella $34\\,\\text{m/s}$. Lähestyessä kasvaa äänen *voimakkuus*, ei korkeus. Taajuus muuttuu vain, kun nopeus muuttuu: nopeudella $102\\,\\text{m/s}$ se on $571\\,\\text{Hz}$."
+          "feedback": "Mallissa käy toisin: lukema $f_\\text{A} = 444\\,\\text{Hz}$ pysyy samana koko matkan, kun lähde liikkuu tasaisella nopeudella $34\\,\\text{m/s}$. Lähestyessä kasvaa äänen *voimakkuus*, ei korkeus. Taajuus muuttuu vain, kun nopeus muuttuu: nopeudella $102\\,\\text{m/s}$ se on $571\\,\\text{Hz}$."
         },
         {
           "text": "Taajuus on sama kuin sireenin oma taajuus; vain äänen voimakkuus kasvaa.",
-          "feedback": "Mallin arvot kumoavat tämän: kun lähde liikkuu nopeudella $34\\,\\text{m/s}$, kuulija A kuulee $444\\,\\text{Hz}$, ei lähteen taajuutta $400\\,\\text{Hz}$. Lähteen edessä aaltorintamat tihenevät, koska lähde kulkee edellisen rintaman perässä, joten ne saapuvat korvaan useammin."
+          "feedback": "Mallissa käy toisin: kun lähde liikkuu nopeudella $34\\,\\text{m/s}$, kuulija A kuulee $444\\,\\text{Hz}$, ei lähteen taajuutta $400\\,\\text{Hz}$. Lähteen edessä aaltorintamat tihenevät, koska lähde kulkee edellisen rintaman perässä, joten ne saapuvat korvaan useammin."
         }
       ]
     },
@@ -86,16 +86,16 @@
       "choices": [
         {
           "text": "Kumpikin yhtä korkean, koska vain lähteen ja kuulijan välinen nopeus ratkaisee.",
-          "feedback": "Mallin arvot kumoavat tämän: liikkuvan lähteen edessä kuulija kuulee $571\\,\\text{Hz}$, mutta liikkuva kuulija vain $520\\,\\text{Hz}$. Ääni etenee ilman suhteen, joten on väliä, kumpi liikkuu ilman suhteen. Pienillä nopeuksilla ero on pieni: nopeudella $34\\,\\text{m/s}$ taajuudet ovat $444\\,\\text{Hz}$ ja $440\\,\\text{Hz}$."
+          "feedback": "Mallissa käy toisin: liikkuvan lähteen edessä kuulija kuulee $571\\,\\text{Hz}$, mutta liikkuva kuulija vain $520\\,\\text{Hz}$. Ääni etenee ilman suhteen, joten on väliä, kumpi liikkuu ilman suhteen. Pienillä nopeuksilla ero on pieni: nopeudella $34\\,\\text{m/s}$ taajuudet ovat $444\\,\\text{Hz}$ ja $440\\,\\text{Hz}$."
         },
         {
           "text": "Kuulija, jota kohti kaiutin liikkuu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $571\\,\\text{Hz}$ liikkuvan lähteen edessä ja $520\\,\\text{Hz}$ liikkuvalle kuulijalle. Liikkuva lähde lyhentää aallonpituutta edessään ($0{,}595\\,\\text{m}$). Liikkuva kuulija ei muuta aallonpituutta ($0{,}85\\,\\text{m}$), vaan kohtaa rintamat nopeudella $v + v_\\text{H}$."
+          "feedback": "Mallissa käy juuri näin: $571\\,\\text{Hz}$ liikkuvan lähteen edessä ja $520\\,\\text{Hz}$ liikkuvalle kuulijalle. Liikkuva lähde lyhentää aallonpituutta edessään ($0{,}595\\,\\text{m}$). Liikkuva kuulija ei muuta aallonpituutta ($0{,}85\\,\\text{m}$), vaan kohtaa rintamat nopeudella $v + v_\\text{H}$."
         },
         {
           "text": "Kuulija, joka itse liikkuu kaiutinta kohti.",
-          "feedback": "Mallin arvot kumoavat tämän: liikkuva kuulija kuulee $520\\,\\text{Hz}$, mutta liikkuvan lähteen edessä kuuluu $571\\,\\text{Hz}$. Kuulijan liike ei muuta aallonpituutta $0{,}85\\,\\text{m}$, mutta liikkuvan lähteen edessä aallonpituus lyhenee $0{,}595\\,\\text{m}$:iin."
+          "feedback": "Mallissa käy toisin: liikkuva kuulija kuulee $520\\,\\text{Hz}$, mutta liikkuvan lähteen edessä kuuluu $571\\,\\text{Hz}$. Kuulijan liike ei muuta aallonpituutta $0{,}85\\,\\text{m}$, mutta liikkuvan lähteen edessä aallonpituus lyhenee $0{,}595\\,\\text{m}$:iin."
         }
       ]
     },

@@ -60,7 +60,7 @@
       "choices": [
         {
           "text": "Noin $45\\,\\text{dB}$, koska kaksinkertaisella etäisyydellä ääni on puolet heikompi.",
-          "feedback": "Mallin arvot näyttävät, että tämä on väärin: $4{,}0\\,\\text{m}$:ssä taso on $84{,}0\\,\\text{dB}$. Intensiteetti kyllä pienenee, jopa neljäsosaan ($0{,}995 \\to 0{,}249\\,\\text{mW/m}^2$). Desibeliasteikko on kuitenkin logaritminen. Siksi intensiteetin pieneneminen neljäsosaan näkyy tasossa vain muutaman desibelin muutoksena."
+          "feedback": "Mallissa käy toisin: $4{,}0\\,\\text{m}$:ssä taso on $84{,}0\\,\\text{dB}$. Intensiteetti kyllä pienenee, jopa neljäsosaan ($0{,}995 \\to 0{,}249\\,\\text{mW/m}^2$). Desibeliasteikko on kuitenkin logaritminen. Siksi intensiteetin pieneneminen neljäsosaan näkyy tasossa vain muutaman desibelin muutoksena."
         },
         {
           "text": "Noin $22\\,\\text{dB}$, koska sama teho jakautuu nelinkertaiselle alalle.",
@@ -69,11 +69,11 @@
         {
           "text": "Noin $84\\,\\text{dB}$, koska nelinkertainen intensiteettiero näkyy tasossa vain muutamana desibelinä.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $4{,}0\\,\\text{m}$:ssä taso on $84{,}0\\,\\text{dB}$ ja $8{,}0\\,\\text{m}$:ssä $77{,}9\\,\\text{dB}$. Intensiteetti putoaa joka kerta neljäsosaan, mutta taso pienenee vain noin $6\\,\\text{dB}$. Asteikko on logaritminen."
+          "feedback": "Mallissa käy juuri näin: $4{,}0\\,\\text{m}$:ssä taso on $84{,}0\\,\\text{dB}$ ja $8{,}0\\,\\text{m}$:ssä $77{,}9\\,\\text{dB}$. Intensiteetti putoaa joka kerta neljäsosaan, mutta taso pienenee vain noin $6\\,\\text{dB}$. Asteikko on logaritminen."
         },
         {
           "text": "Edelleen $90\\,\\text{dB}$, koska kaiuttimen teho ei muutu.",
-          "feedback": "Mallin arvot näyttävät, että tämä on väärin: taso laskee $84{,}0\\,\\text{dB}$:iin. Kaiuttimen teho pysyy samana. Kauempana se jakautuu kuitenkin suuremmalle pallopinnalle, joten mittarin pinnalle osuu vähemmän tehoa."
+          "feedback": "Mallissa käy toisin: taso laskee $84{,}0\\,\\text{dB}$:iin. Kaiuttimen teho pysyy samana. Kauempana se jakautuu kuitenkin suuremmalle pallopinnalle, joten mittarin pinnalle osuu vähemmän tehoa."
         }
       ]
     },
@@ -91,20 +91,20 @@
       "choices": [
         {
           "text": "$180\\,\\text{dB}$, koska kaksi kaiutinta tuottaa kaksinkertaisen äänen.",
-          "feedback": "Mallin arvot näyttävät, että tämä on väärin: kahdella kaiuttimella taso on $93{,}0\\,\\text{dB}$. Teho ja siksi intensiteetti kaksinkertaistuu. Desibelilukema ei kaksinkertaistu. Taso $180\\,\\text{dB}$ tarkoittaisi intensiteettiä, joka on miljardi kertaa yhden kaiuttimen $90\\,\\text{dB}$:n intensiteetti. Se olisi myös tuhansia kertoja suurempi kuin suihkukoneen lähellä."
+          "feedback": "Mallissa käy toisin: kahdella kaiuttimella taso on $93{,}0\\,\\text{dB}$. Teho ja siksi intensiteetti kaksinkertaistuu. Desibelilukema ei kaksinkertaistu. Taso $180\\,\\text{dB}$ tarkoittaisi intensiteettiä, joka on miljardi kertaa yhden kaiuttimen $90\\,\\text{dB}$:n intensiteetti. Se olisi myös tuhansia kertoja suurempi kuin suihkukoneen lähellä."
         },
         {
           "text": "Noin $93\\,\\text{dB}$, koska kaksinkertainen intensiteetti lisää tasoa vain muutamalla desibelillä.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kahdella kaiuttimella taso on $93{,}0\\,\\text{dB}$, neljällä $96{,}0\\,\\text{dB}$ ja kymmenellä $100{,}0\\,\\text{dB}$. Intensiteetti kasvaa samassa suhteessa kuin kaiuttimien määrä. Jokainen kaksinkertaistus lisää tasoa noin $3\\,\\text{dB}$."
+          "feedback": "Mallissa käy juuri näin: kahdella kaiuttimella taso on $93{,}0\\,\\text{dB}$, neljällä $96{,}0\\,\\text{dB}$ ja kymmenellä $100{,}0\\,\\text{dB}$. Intensiteetti kasvaa samassa suhteessa kuin kaiuttimien määrä. Jokainen kaksinkertaistus lisää tasoa noin $3\\,\\text{dB}$."
         },
         {
           "text": "Edelleen $90\\,\\text{dB}$, koska kaiuttimet ovat yhtä voimakkaita.",
-          "feedback": "Mallin arvot näyttävät, että tämä on väärin: taso nousee $93{,}0\\,\\text{dB}$:iin. Kahden kaiuttimen tehot lasketaan yhteen. Mittarille tulee siis kaksinkertainen intensiteetti. Se näkyy tasossa pienenä mutta selvänä nousuna."
+          "feedback": "Mallissa käy toisin: taso nousee $93{,}0\\,\\text{dB}$:iin. Kahden kaiuttimen tehot lasketaan yhteen. Mittarille tulee siis kaksinkertainen intensiteetti. Se näkyy tasossa pienenä mutta selvänä nousuna."
         },
         {
           "text": "Noin $100\\,\\text{dB}$, koska jokainen lisäkaiutin lisää tasoa kymmenellä desibelillä.",
-          "feedback": "Mallin arvot näyttävät, että tämä on väärin: kahdella kaiuttimella taso on $93{,}0\\,\\text{dB}$. Tasoon $100{,}0\\,\\text{dB}$ tarvitaan kymmenen kaiutinta. Tason nosto $10\\,\\text{dB}$:llä vaatii kymmenkertaisen intensiteetin."
+          "feedback": "Mallissa käy toisin: kahdella kaiuttimella taso on $93{,}0\\,\\text{dB}$. Tasoon $100{,}0\\,\\text{dB}$ tarvitaan kymmenen kaiutinta. Tason nosto $10\\,\\text{dB}$:llä vaatii kymmenkertaisen intensiteetin."
         }
       ]
     },

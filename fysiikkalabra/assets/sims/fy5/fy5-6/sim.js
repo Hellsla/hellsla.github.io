@@ -110,7 +110,7 @@ new p5((p) => {
     const st = state(null);
     lV.html(__('lahtonopeus', { v: tx(st.v, 2) }));
     const bt = S.running ? __('tauko') : (S.t > 0 && !S.done ? __('jatka') : __('laukaise')); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
-    readout.html(__('lukemat', { r: big(st.r), F: fmtF(st.F), g: tx(st.g, st.g < 1 ? 3 : 2), aika: dur(st.t),
+    readout.html(__('lukemat', { r: big(st.r), F: fmtF(st.F), g: tx(st.g, st.g < 0.01 ? 5 : st.g < 1 ? 3 : 2), aika: dur(st.t),
       hmin: st.hmin === null ? '–' : '$' + big(st.hmin) + '\\,\\text{km}$', hmax: st.hmax === null ? '–' : '$' + big(st.hmax) + '\\,\\text{km}$',
       T: st.T === null ? '–' : '$' + dur(st.T) + '$', tila: __('tila_' + S.tila) }));
     window.simState = st;

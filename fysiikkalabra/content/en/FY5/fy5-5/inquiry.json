@@ -63,16 +63,16 @@
       "choices": [
         {
           "text": "On the smaller one, because the larger boulder pulls harder.",
-          "feedback": "The values of the model disprove this: a force of $83.4\\,\\mu\\text{N}$ acts on each boulder, and the force arrows are equally long. Gravitation is an interaction between two bodies, so by Newton's third law the forces are equal. The difference in mass shows in the accelerations: the smaller boulder accelerates five times as much, $41.7\\,\\text{nm/s}^2$, while the larger one accelerates at $8.34\\,\\text{nm/s}^2$."
+          "feedback": "In the model, something different happens: a force of $83.4\\,\\mu\\text{N}$ acts on each boulder, and the force arrows are equally long. Gravitation is an interaction between two bodies, so by Newton's third law the forces are equal. The difference in mass shows in the accelerations: the smaller boulder accelerates five times as much, $41.7\\,\\text{nm/s}^2$, while the larger one accelerates at $8.34\\,\\text{nm/s}^2$."
         },
         {
           "text": "The same force acts on both.",
           "correct": true,
-          "feedback": "The values of the model support this: a force of $83.4\\,\\mu\\text{N}$ acts on each boulder, and the forces stay equal to each other even when the mass of one is changed. The forces are an interaction pair (Newton's third law). The accelerations, on the other hand, are different: the smaller boulder accelerates at $41.7\\,\\text{nm/s}^2$, the larger only at $8.34\\,\\text{nm/s}^2$."
+          "feedback": "In the model, exactly this happens: a force of $83.4\\,\\mu\\text{N}$ acts on each boulder, and the forces stay equal to each other even when the mass of one is changed. The forces are an interaction pair (Newton's third law). The accelerations, on the other hand, are different: the smaller boulder accelerates at $41.7\\,\\text{nm/s}^2$, the larger only at $8.34\\,\\text{nm/s}^2$."
         },
         {
           "text": "On the larger one, because the greater mass pulls more.",
-          "feedback": "The values of the model disprove this: a force of $83.4\\,\\mu\\text{N}$ acts on each boulder. The force depends on both masses together, on the product $m_1 m_2$, and it is the same for both bodies. A large mass shows in that the same force accelerates it less: the larger boulder accelerates at only $8.34\\,\\text{nm/s}^2$."
+          "feedback": "In the model, something different happens: a force of $83.4\\,\\mu\\text{N}$ acts on each boulder. The force depends on both masses together, on the product $m_1 m_2$, and it is the same for both bodies. A large mass shows in that the same force accelerates it less: the larger boulder accelerates at only $8.34\\,\\text{nm/s}^2$."
         }
       ]
     },
@@ -90,20 +90,20 @@
       "choices": [
         {
           "text": "The force halves, because the distance doubles.",
-          "feedback": "The values of the model disprove this: the force falls from $742\\,\\mu\\text{N}$ to $185\\,\\mu\\text{N}$, that is, to a quarter. The force is not inversely proportional to the distance but to the square of the distance: doubling the distance makes the force $2^2 = 4$ times smaller."
+          "feedback": "In the model, something different happens: the force falls from $742\\,\\mu\\text{N}$ to $185\\,\\mu\\text{N}$, that is, to a quarter. The force is not inversely proportional to the distance but to the square of the distance: doubling the distance makes the force $2^2 = 4$ times smaller."
         },
         {
           "text": "The force falls to a quarter of the original.",
           "correct": true,
-          "feedback": "The values of the model support this: the force falls from $742\\,\\mu\\text{N}$ to $185\\,\\mu\\text{N}$. The product $F r^2$ is about $6670\\,\\mu\\text{N}\\cdot\\text{m}^2$ at every distance, so $F$ is inversely proportional to the square of the distance."
+          "feedback": "In the model, exactly this happens: the force falls from $742\\,\\mu\\text{N}$ to $185\\,\\mu\\text{N}$. The product $F r^2$ is about $6670\\,\\mu\\text{N}\\cdot\\text{m}^2$ at every distance, so $F$ is inversely proportional to the square of the distance."
         },
         {
           "text": "The force stays the same, because the masses of the boulders do not change.",
-          "feedback": "The values of the model disprove this: the force falls from $742\\,\\mu\\text{N}$ to $185\\,\\mu\\text{N}$. The gravitational force depends on the distance as well as on the masses, and it weakens quickly as the bodies move apart."
+          "feedback": "In the model, something different happens: the force falls from $742\\,\\mu\\text{N}$ to $185\\,\\mu\\text{N}$. The gravitational force depends on the distance as well as on the masses, and it weakens quickly as the bodies move apart."
         },
         {
           "text": "The force almost disappears, because gravitation acts only nearby.",
-          "feedback": "The values of the model disprove this: at a distance of $6.0\\,\\text{m}$ the force is still $185\\,\\mu\\text{N}$ and at a distance of $10\\,\\text{m}$ it is $66.7\\,\\mu\\text{N}$. The gravitational force weakens as the distance grows, but it never becomes zero."
+          "feedback": "In the model, something different happens: at a distance of $6.0\\,\\text{m}$ the force is still $185\\,\\mu\\text{N}$ and at a distance of $10\\,\\text{m}$ it is $66.7\\,\\mu\\text{N}$. The gravitational force weakens as the distance grows, but it never becomes zero."
         }
       ]
     },

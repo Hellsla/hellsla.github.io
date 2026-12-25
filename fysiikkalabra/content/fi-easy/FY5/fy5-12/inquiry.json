@@ -87,19 +87,19 @@
         {
           "text": "Lähes $0\\,\\text{mm}$. Vesi pysyy pisteessä P lähes levossa.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Kohdassa $x = 1{,}4\\,\\text{cm}$ matkaero on $0{,}97\\,\\text{cm}$ ja amplitudi vain $0{,}1\\,\\text{mm}$. Kohdassa $x = 0$ matkaero on $0$ ja amplitudi $2{,}0\\,\\text{mm}$. Kun matkaero on puoli aallonpituutta, kauempaa tuleva aalto on puoli jaksoa jäljessä. Silloin harja kohtaa pohjan, ja aallot kumoavat toisensa."
+          "feedback": "Mallissa käy juuri näin. Kohdassa $x = 1{,}4\\,\\text{cm}$ matkaero on $0{,}97\\,\\text{cm}$ ja amplitudi vain $0{,}1\\,\\text{mm}$. Kohdassa $x = 0$ matkaero on $0$ ja amplitudi $2{,}0\\,\\text{mm}$. Kun matkaero on puoli aallonpituutta, kauempaa tuleva aalto on puoli jaksoa jäljessä. Silloin harja kohtaa pohjan, ja aallot kumoavat toisensa."
         },
         {
           "text": "$2{,}0\\,\\text{mm}$. Kaksi aaltoa yhdessä saa aikaan kaksinkertaisen värähtelyn.",
-          "feedback": "Mallin arvot kumoavat tämän. Amplitudi $2{,}0\\,\\text{mm}$ syntyy vain siellä, missä matkaero on $0$ tai kokonainen aallonpituus, esimerkiksi kohdassa $x = 0$. Kun matkaero on noin $1{,}0\\,\\text{cm}$ eli puoli aallonpituutta, amplitudi on vain $0{,}1\\,\\text{mm}$. Silloin toisen aallon harja saapuu yhtä aikaa toisen pohjan kanssa."
+          "feedback": "Mallissa käy toisin. Amplitudi $2{,}0\\,\\text{mm}$ syntyy vain siellä, missä matkaero on $0$ tai kokonainen aallonpituus, esimerkiksi kohdassa $x = 0$. Kun matkaero on noin $1{,}0\\,\\text{cm}$ eli puoli aallonpituutta, amplitudi on vain $0{,}1\\,\\text{mm}$. Silloin toisen aallon harja saapuu yhtä aikaa toisen pohjan kanssa."
         },
         {
           "text": "$1{,}0\\,\\text{mm}$. Lähempi aalto ehtii perille ensin, ja vain se vaikuttaa.",
-          "feedback": "Mallin arvot kumoavat tämän. Kun matkaero on $0{,}97\\,\\text{cm}$, amplitudi on $0{,}1\\,\\text{mm}$, ei $1{,}0\\,\\text{mm}$. Lähteet värähtelevät koko ajan. Siksi molempien aallot ovat pisteessä P koko ajan, ja niiden poikkeamat lasketaan yhteen. Matkaero ratkaisee vain sen, missä vaiheessa aallot saapuvat."
+          "feedback": "Mallissa käy toisin. Kun matkaero on $0{,}97\\,\\text{cm}$, amplitudi on $0{,}1\\,\\text{mm}$, ei $1{,}0\\,\\text{mm}$. Lähteet värähtelevät koko ajan. Siksi molempien aallot ovat pisteessä P koko ajan, ja niiden poikkeamat lasketaan yhteen. Matkaero ratkaisee vain sen, missä vaiheessa aallot saapuvat."
         },
         {
           "text": "Se vaihtelee ajan mukaan nollan ja $2{,}0\\,\\text{mm}$:n välillä.",
-          "feedback": "Mallin arvot kumoavat tämän. Amplitudi pisteessä P on koko ajan sama, noin $0{,}1\\,\\text{mm}$, kun matkaero on noin puoli aallonpituutta. Matkaero ja aallonpituus pysyvät samoina. Siksi aaltojen vaihe-ero ei muutu, ja interferenssikuvio pysyy paikallaan."
+          "feedback": "Mallissa käy toisin. Amplitudi pisteessä P on koko ajan sama, noin $0{,}1\\,\\text{mm}$, kun matkaero on noin puoli aallonpituutta. Matkaero ja aallonpituus pysyvät samoina. Siksi aaltojen vaihe-ero ei muutu, ja interferenssikuvio pysyy paikallaan."
         }
       ]
     },

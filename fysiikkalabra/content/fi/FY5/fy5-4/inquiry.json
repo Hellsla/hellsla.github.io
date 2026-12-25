@@ -84,7 +84,7 @@
         {
           "text": "Auto kaartaa yhä, mutta loivemmin kuin rata, ja ajautuu radan ulkoreunan yli.",
           "correct": true,
-          "feedback": "Oikein. Kitka osoittaa yhä kohti keskipistettä mutta ei riitä kääntämään autoa radan tahtiin. Simulaatiossa auto kaartaa loivemmin kuin rata, ja sitä suoremmin mitä suurempi nopeus, ja ajautuu ulkoreunan yli. Mikään voima ei työnnä sitä ulospäin."
+          "feedback": "Oikein. Kitka on yhä kohtisuorassa nopeutta vastaan, kaarteen sisäpuolelle päin, mutta ei riitä kääntämään autoa radan tahtiin. Simulaatiossa auto kaartaa loivemmin kuin rata, ja sitä suoremmin mitä suurempi nopeus, ja ajautuu ulkoreunan yli. Mikään voima ei työnnä sitä ulospäin."
         },
         {
           "text": "Auto liukuu suoraan poispäin keskipisteestä, säteen suuntaisesti.",
@@ -131,7 +131,7 @@
       "text": "Auto kiertää vaakasuoraa ympyrärataa. Vasemmalla on rata ylhäältä, oikealla auton voimakuvio takaa katsottuna ja tarvittavan kitkan vertailu lähtökitkaan.",
       "howto": "Valitse ratanopeus $v$ ja radan säde $r$ liukusäätimillä sekä auton *Massa* ja tien *Pinta*. Paina *Käynnistä*, niin auto lähtee kiertämään rataa. Jos tarvittava kitka on suurempi kuin lähtökitka, auto alkaa liukua. *Alusta* palauttaa auton radalle. Lukemat päivittyvät heti, myös auton ollessa pysähdyksissä. *Nopeus* hidastaa tai nopeuttaa animaatiota muuttamatta lukemia.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja. Tie on vaakasuora, ilmanvastus ja vierimisvastus jätetään huomiotta, ja renkaiden voimat lasketaan yhteen yhdeksi tukivoimaksi ja yhdeksi kitkavoimaksi. Lepokitkakertoimet ovat mallin arvoja: kuiva asfaltti $\\mu_0 = 0{,}80$, märkä asfaltti $0{,}50$ ja jää $0{,}10$. Kun pito pettää, mallissa tie antaa edelleen suurimman kitkansa $\\mu_0 mg$ kohtisuoraan auton nopeutta vastaan, joten auto kaartaa loivemmin kuin rata. Liukuva auto on yksinkertaistettu havainnollistus: todellisessa luisussa liukukitka on yleensä pienempi kuin lähtökitka, ja liikkeeseen vaikuttavat myös renkaiden pyöriminen ja ohjaus. Auto ja nuolet on piirretty selvyyden vuoksi suuremmiksi kuin mittakaavassa, ja rata on aina samankokoinen kuvassa.",
-      "calc": "Normaalikiihtyvyys on $a_\\text{n} = \\tfrac{v^2}{r}$, ja auto pysyy radalla, jos tien kitka antaa kokonaisvoiman $m\\tfrac{v^2}{r}$ kohti keskipistettä. Pystysuunnassa $N = mg$, ja $g = 9{,}81\\,\\text{m/s}^2$. Lepokitkan suurin arvo, täysin kehittynyt lepokitka eli lähtökitka, on $\\mu_0 N = \\mu_0 mg$. Jos $m\\tfrac{v^2}{r} \\le \\mu_0 mg$, kitka on $F_\\mu = m\\tfrac{v^2}{r}$; muuten $F_\\mu = \\mu_0 mg$, ja auto liukuu radalta."
+      "calc": "Normaalikiihtyvyys on $a_\\text{n} = \\tfrac{v^2}{r}$, ja auto pysyy radalla, jos tien kitka antaa kokonaisvoiman $m\\tfrac{v^2}{r}$ kohti keskipistettä. Pystysuunnassa $N = mg$, ja $g = 9{,}81\\,\\text{m/s}^2$. Lepokitkan suurin arvo, täysin kehittynyt lepokitka eli lähtökitka, on $\\mu_0 N = \\mu_0 mg$. Jos $m\\tfrac{v^2}{r} \\le \\mu_0 mg$, kitka on $F_\\mu = m\\tfrac{v^2}{r}$; muuten $F_\\mu = \\mu_0 mg$, ja auto kaartaa loivemmin kuin rata. Juuri rajan yläpuolella, esimerkiksi nopeudella $20\\,\\text{m/s}$, ero on niin pieni, että auto pysyy vielä asfaltilla. Liukuvan auton kiihtyvyys on $\\tfrac{F_\\mu}{m} = \\mu_0 g$."
     },
     {
       "id": "exp-1",
@@ -170,7 +170,7 @@
       "measure": [
         {
           "key": "an",
-          "label": "$a_\\text{n}$ (m/s²)"
+          "label": "radalla tarvittava $a_\\text{n}$ (m/s²)"
         },
         {
           "key": "Ftarve",
@@ -270,7 +270,7 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Selitä mittaustesi avulla, miten tarvittava kitka riippuu nopeudesta, ja miksi auto ajautuu radan ulkoreunan yli, kun pito pettää.",
+      "prompt": "Selitä simulaation lukemien avulla, miten tarvittava kitka riippuu nopeudesta, ja miksi auto ajautuu radan ulkoreunan yli, kun pito pettää.",
       "criteria": [
         "Vastaus kertoo, että kaksinkertainen nopeus vaatii nelinkertaisen kitkan, ja käyttää taulukon lukuja.",
         "Vastaus kertoo, että auto pysyy radalla vain, kun tarvittava kitka on enintään lähtökitka $\\mu_0 mg$.",
@@ -293,7 +293,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mittauksiin ja teoriaan. Palaa myös alun matkustajaan: mikä voima häneen kaarteessa todella vaikutti, ja mihin suuntaan se osoitti?",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin ja teoriaan. Palaa myös alun matkustajaan: mikä voima häneen kaarteessa todella vaikutti, ja mihin suuntaan se osoitti?",
       "predictions": [
         "pred-1",
         "pred-2"

@@ -55,16 +55,16 @@
       "choices": [
         {
           "text": "The period increases, because the body has to travel a longer distance.",
-          "feedback": "The values of the model refute this: the period is $0.993\\,\\text{s}$ with both the $5\\,\\text{cm}$ and the $10\\,\\text{cm}$ amplitude. The distance does double, but so does the greatest speed, from $0.316\\,\\text{m/s}$ to $0.632\\,\\text{m/s}$, because farther out the spring pulls with twice the force."
+          "feedback": "In the model, something different happens: the period is $0.993\\,\\text{s}$ with both the $5\\,\\text{cm}$ and the $10\\,\\text{cm}$ amplitude. The distance does double, but so does the greatest speed, from $0.316\\,\\text{m/s}$ to $0.632\\,\\text{m/s}$, because farther out the spring pulls with twice the force."
         },
         {
           "text": "The period decreases, because the force of the spring is greater.",
-          "feedback": "The values of the model refute this: the period stays at $0.993\\,\\text{s}$. A greater force gives a greater speed, but the body also has to travel twice the distance, and these cancel each other exactly."
+          "feedback": "In the model, something different happens: the period stays at $0.993\\,\\text{s}$. A greater force gives a greater speed, but the body also has to travel twice the distance, and these cancel each other exactly."
         },
         {
           "text": "The period stays the same.",
           "correct": true,
-          "feedback": "The values of the model support this: the period is $0.993\\,\\text{s}$ with both amplitudes. With double the amplitude the spring pulls with double the force at every corresponding point, and the greatest speed doubles to $0.632\\,\\text{m/s}$. The longer distance is covered at a greater speed in the same time."
+          "feedback": "In the model, exactly this happens: the period is $0.993\\,\\text{s}$ with both amplitudes. With double the amplitude the spring pulls with double the force at every corresponding point, and the greatest speed doubles to $0.632\\,\\text{m/s}$. The longer distance is covered at a greater speed in the same time."
         }
       ]
     },
@@ -82,16 +82,16 @@
       "choices": [
         {
           "text": "The period decreases, because a greater weight acts on a heavier bob and pulls it down faster.",
-          "feedback": "The values of the model refute this: the period is $2.010\\,\\text{s}$ for all the masses. A greater force acts on a heavier bob, but it is just as much harder to accelerate, so the acceleration $a = \\tfrac{F}{m}$ is the same, as in free fall."
+          "feedback": "In the model, something different happens: the period is $2.010\\,\\text{s}$ for all the masses. A greater force acts on a heavier bob, but it is just as much harder to accelerate, so the acceleration $a = \\tfrac{F}{m}$ is the same, as in free fall."
         },
         {
           "text": "The period increases, because a heavy bob is slow to start and slow to stop.",
-          "feedback": "The values of the model refute this: the period stays at $2.010\\,\\text{s}$. It is true that the inertia is greater, but the restoring force, the component of the weight along the path, also grows with the mass. When both grow tenfold, the acceleration does not change."
+          "feedback": "In the model, something different happens: the period stays at $2.010\\,\\text{s}$. It is true that the inertia is greater, but the restoring force, the component of the weight along the path, also grows with the mass. When both grow tenfold, the acceleration does not change."
         },
         {
           "text": "The period stays the same.",
           "correct": true,
-          "feedback": "The values of the model support this: the period is $2.010\\,\\text{s}$ with both the $0.10\\,\\text{kg}$ and the $1.0\\,\\text{kg}$ bob. The weight and the inertia grow in the same proportion, so the acceleration and the whole motion stay the same. Only the energy grows tenfold."
+          "feedback": "In the model, exactly this happens: the period is $2.010\\,\\text{s}$ with both the $0.10\\,\\text{kg}$ and the $1.0\\,\\text{kg}$ bob. The weight and the inertia grow in the same proportion, so the acceleration and the whole motion stay the same. Only the energy grows tenfold."
         }
       ]
     },
@@ -380,6 +380,21 @@
           "I said that the formula holds for small swings."
         ]
       }
+    },
+    {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Design your own experiment",
+      "prompt": "Investigate what the period of a spring oscillator depends on. Choose one quantity that you change, and write down your prediction first. Decide which quantities you keep the same and which three values you try. Record the periods in a table. Does the result agree with your prediction, and how would you check it with a real spring?",
+      "model": "I predict that a stiffer spring pulls the body harder, so the period becomes shorter. I keep the mass ($0.50\\,\\text{kg}$) and the amplitude ($0.10\\,\\text{m}$) the same.\n\n| $k$ | $20\\,\\text{N/m}$ | $40\\,\\text{N/m}$ | $80\\,\\text{N/m}$ |\n|---|---|---|---|\n| $T$ | $0.993\\,\\text{s}$ | $0.702\\,\\text{s}$ | $0.497\\,\\text{s}$ |\n\nThe period becomes shorter as the spring constant increases. It is not, however, inversely proportional to the spring constant: when $k$ becomes four times as large, $T$ halves ($0.993\\,\\text{s} : 0.497\\,\\text{s} \\approx 2.0$). The result agrees with the formula $T = 2\\pi\\sqrt{\\tfrac{m}{k}}$.\n\nThe numbers are values of the model, not measurements. With a real spring I would time ten periods and divide the time by ten, so that the error of starting and stopping is shared over ten periods. I would repeat the measurement with three springs whose spring constants I have determined with weights. Friction and the mass of the spring itself may change the result, because the model does not take them into account.",
+      "criteria": [
+        "The answer states a prediction, one quantity that is changed and the quantities that are kept the same.",
+        "The answer gives the periods for three different values.",
+        "The answer compares the result with the prediction and says how the period depends on the chosen quantity.",
+        "The answer suggests how the result could be checked with a real spring."
+      ]
     },
     {
       "id": "johtopaatos",

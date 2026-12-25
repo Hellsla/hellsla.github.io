@@ -274,7 +274,7 @@
             "feedback": "Tarkista laskutoimitus ja yksiköt. Jousivakio on voima jaettuna venymällä metreinä: $k = \\tfrac{8{,}0\\,\\text{N}}{0{,}10\\,\\text{m}}$. Se ei ole $8{,}0\\,\\text{N}\\cdot 0{,}10\\,\\text{m}$ eikä $\\tfrac{8{,}0\\,\\text{N}}{10\\,\\text{cm}}$."
           }
         ],
-        "solution": "**Annettu:** jousen C lukemat simulaatiosta: venymä $x = 0{,}10\\,\\text{m}$ ja jousta venyttävä voima $F_\\text{v} = 8{,}0\\,\\text{N}$ (mallin arvot)\n\n**Kysytty:** jousen C jousivakio $k$ yksikössä $\\text{N/m}$\n\n**Periaate:** Kärry on levossa, joten jousta venyttävä voima on yhtä suuri kuin jousen voiman suuruus, ja se on suoraan verrannollinen venymään. Verrannollisuuskerroin on jousivakio.\n\n**Kaava:** $F_\\text{v} = kx$, joten $k = \\dfrac{F_\\text{v}}{x}$\n\n**Muunnokset:** Venymä on jo metreinä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $k = \\dfrac{8{,}0\\,\\text{N}}{0{,}10\\,\\text{m}} = 80\\,\\text{N/m}$\n\n**Vastaus:** $80\\,\\text{N/m}$, kaksi merkitsevää numeroa kuten lukemassa $8{,}0\\,\\text{N}$.\n\n**Järkevyys:** Jousi C antoi samalla venymällä suurimman voiman, joten sen jousivakion pitää olla suurin: jousilla A ja B lukemista saadaan $\\tfrac{2{,}0\\,\\text{N}}{0{,}10\\,\\text{m}} = 20\\,\\text{N/m}$ ja $\\tfrac{5{,}0\\,\\text{N}}{0{,}10\\,\\text{m}} = 50\\,\\text{N/m}$. Jousen C pisteet asettuvat kuvaajassa jyrkimmälle suoralle."
+        "solution": "**Annettu:** jousen C lukemat simulaatiosta: venymä $x = 0{,}10\\,\\text{m}$ ja jousta venyttävä voima $F_\\text{v} = 8{,}0\\,\\text{N}$ (mallin arvot)\n\n**Kysytty:** jousen C jousivakio $k$ yksikössä $\\text{N/m}$\n\n**Periaate:** Kärry on levossa, joten jousta venyttävä voima on yhtä suuri kuin jousen voiman suuruus, ja se on suoraan verrannollinen venymään. Verrannollisuuskerroin on jousivakio.\n\n**Kaava:** $F_\\text{v} = kx$, joten $k = \\dfrac{F_\\text{v}}{x}$\n\n**Muunnokset:** Venymä on jo metreinä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $k = \\dfrac{8{,}0\\,\\text{N}}{0{,}10\\,\\text{m}} = 80\\,\\text{N/m}$\n\n**Vastaus:** $80\\,\\text{N/m}$, kaksi merkitsevää numeroa kuten lukemassa $8{,}0\\,\\text{N}$.\n\n**Järkevyys:** Jousi C antoi samalla venymällä suurimman voiman, joten sen jousivakion pitää olla suurin: jousilla A ja B lukemista saadaan $\\tfrac{2{,}0\\,\\text{N}}{0{,}10\\,\\text{m}} = 20\\,\\text{N/m}$ ja $\\tfrac{5{,}0\\,\\text{N}}{0{,}10\\,\\text{m}} = 50\\,\\text{N/m}$. Jousen C piste on kuvaajassa korkeimmalla. Siksi origosta siihen piirretty suora on jyrkin."
       }
     },
     {
@@ -286,7 +286,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Selitä mittaustesi avulla kolme asiaa. Mihin suuntaan jousen voima osoittaa, kun jousta venytetään ja kun sitä puristetaan? Miten voiman suuruus riippuu poikkeamasta? Miten jousen potentiaalienergia muuttuu, kun venymä kaksinkertaistuu?",
+      "prompt": "Selitä simulaation lukemien avulla kolme asiaa. Mihin suuntaan jousen voima osoittaa, kun jousta venytetään ja kun sitä puristetaan? Miten voiman suuruus riippuu poikkeamasta? Miten jousen potentiaalienergia muuttuu, kun venymä kaksinkertaistuu?",
       "criteria": [
         "Vastaus kertoo, että jousen voima osoittaa sekä venytettynä että puristettuna kohti tasapainoasemaa, ja käyttää taulukon etumerkkejä perusteluna.",
         "Vastaus kertoo, että kaksinkertainen poikkeama antaa kaksinkertaisen voiman, ja nimeää taulukosta lukuparin, joka sen osoittaa.",
@@ -309,7 +309,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mittauksiin ja teoriaan. Palaa myös alun flipperiin. Mihin suuntaan jousi työntää mäntää? Kuinka paljon enemmän energiaa jouseen varastoituu, kun puristusmatka kaksinkertaistuu?",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin ja teoriaan. Palaa myös alun flipperiin. Mihin suuntaan jousi työntää mäntää? Kuinka paljon enemmän energiaa jouseen varastoituu, kun puristusmatka kaksinkertaistuu?",
       "predictions": [
         "pred-1",
         "pred-2",

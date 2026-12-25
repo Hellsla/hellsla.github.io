@@ -274,7 +274,7 @@
             "feedback": "Check the calculation and the units. The spring constant is the force divided by the extension in metres: $k = \\tfrac{8.0\\,\\text{N}}{0.10\\,\\text{m}}$, not $8.0\\,\\text{N}\\cdot 0.10\\,\\text{m}$ and not $\\tfrac{8.0\\,\\text{N}}{10\\,\\text{cm}}$."
           }
         ],
-        "solution": "**Given:** readings of spring C from the simulation: extension $x = 0.10\\,\\text{m}$ and stretching force $F_\\text{v} = 8.0\\,\\text{N}$ (model values)\n\n**Find:** the spring constant $k$ of spring C in $\\text{N/m}$\n\n**Principle:** The trolley is at rest, so the force that stretches the spring is equal to the magnitude of the spring force, and it is directly proportional to the extension. The constant of proportionality is the spring constant.\n\n**Formula:** $F_\\text{v} = kx$, so $k = \\dfrac{F_\\text{v}}{x}$\n\n**Conversions:** The extension is already in metres, so no conversions are needed.\n\n**Substitution:** $k = \\dfrac{8.0\\,\\text{N}}{0.10\\,\\text{m}} = 80\\,\\text{N/m}$\n\n**Answer:** $80\\,\\text{N/m}$, two significant figures like the reading $8.0\\,\\text{N}$.\n\n**Reasonableness:** Spring C gave the largest force at the same extension, so its spring constant must be the largest: for springs A and B the readings give $\\tfrac{2.0\\,\\text{N}}{0.10\\,\\text{m}} = 20\\,\\text{N/m}$ and $\\tfrac{5.0\\,\\text{N}}{0.10\\,\\text{m}} = 50\\,\\text{N/m}$. The points of spring C lie on the steepest straight line of the graph."
+        "solution": "**Given:** readings of spring C from the simulation: extension $x = 0.10\\,\\text{m}$ and stretching force $F_\\text{v} = 8.0\\,\\text{N}$ (model values)\n\n**Find:** the spring constant $k$ of spring C in $\\text{N/m}$\n\n**Principle:** The trolley is at rest, so the force that stretches the spring is equal to the magnitude of the spring force, and it is directly proportional to the extension. The constant of proportionality is the spring constant.\n\n**Formula:** $F_\\text{v} = kx$, so $k = \\dfrac{F_\\text{v}}{x}$\n\n**Conversions:** The extension is already in metres, so no conversions are needed.\n\n**Substitution:** $k = \\dfrac{8.0\\,\\text{N}}{0.10\\,\\text{m}} = 80\\,\\text{N/m}$\n\n**Answer:** $80\\,\\text{N/m}$, two significant figures like the reading $8.0\\,\\text{N}$.\n\n**Reasonableness:** Spring C gave the largest force at the same extension, so its spring constant must be the largest: for springs A and B the readings give $\\tfrac{2.0\\,\\text{N}}{0.10\\,\\text{m}} = 20\\,\\text{N/m}$ and $\\tfrac{5.0\\,\\text{N}}{0.10\\,\\text{m}} = 50\\,\\text{N/m}$. The point of spring C is the highest on the graph, so the straight line drawn from the origin to it is the steepest."
       }
     },
     {
@@ -286,7 +286,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Use your measurements to explain in which direction the force of the spring points when the spring is stretched and when it is compressed, how its magnitude depends on the displacement, and how the elastic potential energy changes when the extension is doubled.",
+      "prompt": "Use the readings of the simulation to explain in which direction the force of the spring points when the spring is stretched and when it is compressed, how its magnitude depends on the displacement, and how the elastic potential energy changes when the extension is doubled.",
       "criteria": [
         "The answer says that the force of the spring points towards the equilibrium position both when the spring is stretched and when it is compressed, and uses the signs in the table as evidence.",
         "The answer says that double the displacement gives double the force, and names a pair of values from the table that shows it.",
@@ -309,7 +309,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the measurements and the theory. Also return to the pinball machine at the start: in which direction does the spring push the plunger, and how much more energy is stored in the spring when the compression is doubled?",
+      "prompt": "Compare your predictions with the readings of the simulation and the theory. Also return to the pinball machine at the start: in which direction does the spring push the plunger, and how much more energy is stored in the spring when the compression is doubled?",
       "predictions": [
         "pred-1",
         "pred-2",

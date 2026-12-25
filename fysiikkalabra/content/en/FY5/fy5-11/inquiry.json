@@ -54,20 +54,20 @@
       "choices": [
         {
           "text": "The angle of reflection is $30^\\circ$ from the normal.",
-          "feedback": "The values of the model refute this. When the angle of incidence is set to $\\alpha = 60^\\circ$ from the normal, the angle between the ray and the surface is $30^\\circ$, and the simulation shows the angle of reflection $\\beta = 60^\\circ$. The given $30^\\circ$ was measured from the surface. The angle measured from the normal is $90^\\circ - 30^\\circ = 60^\\circ$."
+          "feedback": "In the model, something different happens. When the angle of incidence is set to $\\alpha = 60^\\circ$ from the normal, the angle between the ray and the surface is $30^\\circ$, and the simulation shows the angle of reflection $\\beta = 60^\\circ$. The given $30^\\circ$ was measured from the surface. The angle measured from the normal is $90^\\circ - 30^\\circ = 60^\\circ$."
         },
         {
           "text": "The angle of reflection is $60^\\circ$ from the normal.",
           "correct": true,
-          "feedback": "The values of the model support this. The angle of incidence from the normal is $90^\\circ - 30^\\circ = 60^\\circ$, and when $\\alpha = 60^\\circ$ is set in the simulation, the angle of reflection is $\\beta = 60^\\circ$. The reflected ray also makes an angle of $30^\\circ$ with the surface of the wall."
+          "feedback": "In the model, exactly this happens. The angle of incidence from the normal is $90^\\circ - 30^\\circ = 60^\\circ$, and when $\\alpha = 60^\\circ$ is set in the simulation, the angle of reflection is $\\beta = 60^\\circ$. The reflected ray also makes an angle of $30^\\circ$ with the surface of the wall."
         },
         {
           "text": "The angle of reflection is $120^\\circ$, because the wave turns back.",
-          "feedback": "The values of the model refute this: when $\\alpha = 60^\\circ$, the angle of reflection is $\\beta = 60^\\circ$. The angle of reflection is measured from the normal to the reflected ray, so it is always between $0^\\circ$ and $90^\\circ$. The turning back of the wave shows in that the reflected ray is on the other side of the normal."
+          "feedback": "In the model, something different happens: when $\\alpha = 60^\\circ$, the angle of reflection is $\\beta = 60^\\circ$. The angle of reflection is measured from the normal to the reflected ray, so it is always between $0^\\circ$ and $90^\\circ$. The turning back of the wave shows in that the reflected ray is on the other side of the normal."
         },
         {
           "text": "The angle of reflection depends on the wavelength.",
-          "feedback": "The values of the model refute this: in the simulation the angle of reflection is $\\beta = 60^\\circ$ when $\\alpha = 60^\\circ$, at any wavelength. The wavelength changes the spacing of the crests but not the direction of travel, when the wall is straight and the speed of the wave is the same."
+          "feedback": "In the model, something different happens: in the simulation the angle of reflection is $\\beta = 60^\\circ$ when $\\alpha = 60^\\circ$, at any wavelength. The wavelength changes the spacing of the crests but not the direction of travel, when the wall is straight and the speed of the wave is the same."
         }
       ]
     },
@@ -85,16 +85,16 @@
       "choices": [
         {
           "text": "An upward pulse, like the one that left.",
-          "feedback": "The values of the model refute this for a fixed end: the displacement of the reflected pulse is $y_\\text{r} = -3.0\\,\\text{cm}$, downwards. An upward pulse returns only from a free end ($+3.0\\,\\text{cm}$). A fixed end does not move, and the wall pulls the rope down when the pulse pulls it up."
+          "feedback": "In the model, something different happens at a fixed end: the displacement of the reflected pulse is $y_\\text{r} = -3.0\\,\\text{cm}$, downwards. An upward pulse returns only from a free end ($+3.0\\,\\text{cm}$). A fixed end does not move, and the wall pulls the rope down when the pulse pulls it up."
         },
         {
           "text": "A downward pulse.",
           "correct": true,
-          "feedback": "The values of the model support this: the displacement of a pulse reflected from a fixed end is $y_\\text{r} = -3.0\\,\\text{cm}$, from a free end $+3.0\\,\\text{cm}$. A fixed end stays in place, and the wall pulls the rope down with a force as great as the pulse pulls the fastening up. That is why the pulse is inverted."
+          "feedback": "In the model, exactly this happens: the displacement of a pulse reflected from a fixed end is $y_\\text{r} = -3.0\\,\\text{cm}$, from a free end $+3.0\\,\\text{cm}$. A fixed end stays in place, and the wall pulls the rope down with a force as great as the pulse pulls the fastening up. That is why the pulse is inverted."
         },
         {
           "text": "No pulse returns, because the wall damps it.",
-          "feedback": "The values of the model refute this: an equally large pulse returns from a fixed end, $y_\\text{r} = -3.0\\,\\text{cm}$, but inverted. A rigid wall does not take up the energy of the pulse, because the end does not move and so no work is done on the wall."
+          "feedback": "In the model, something different happens: an equally large pulse returns from a fixed end, $y_\\text{r} = -3.0\\,\\text{cm}$, but inverted. A rigid wall does not take up the energy of the pulse, because the end does not move and so no work is done on the wall."
         }
       ]
     },
@@ -112,16 +112,16 @@
       "choices": [
         {
           "text": "The wave still travels as a narrower straight band, because the slit limits it.",
-          "feedback": "The values of the model refute this: the spreading angle increases from $8.7^\\circ$ when $b = 8.0\\,\\text{cm}$ to $90^\\circ$ when $b = 1.0\\,\\text{cm}$. The slit does not limit the wave like a beam of light: the wavelets from the points at the slit spread sideways, and the narrower the slit, the more the wave spreads."
+          "feedback": "In the model, something different happens: the spreading angle increases from $8.7^\\circ$ when $b = 8.0\\,\\text{cm}$ to $90^\\circ$ when $b = 1.0\\,\\text{cm}$. The slit does not limit the wave like a beam of light: the wavelets from the points at the slit spread sideways, and the narrower the slit, the more the wave spreads."
         },
         {
           "text": "The wave spreads over a wider and wider area behind the slit.",
           "correct": true,
-          "feedback": "The values of the model support this: the spreading angle is $8.7^\\circ$ when $b = 8.0\\,\\text{cm}$, $17.6^\\circ$ when $b = 4.0\\,\\text{cm}$, and $90^\\circ$, the whole area behind the slit, when $b = 1.0\\,\\text{cm}$. When the slit is less than about half the wavelength wide, the points at the slit act like one source of wavelets. Already when $b \\approx \\lambda$, the spreading is large."
+          "feedback": "In the model, exactly this happens: the spreading angle is $8.7^\\circ$ when $b = 8.0\\,\\text{cm}$, $17.6^\\circ$ when $b = 4.0\\,\\text{cm}$, and $90^\\circ$, the whole area behind the slit, when $b = 1.0\\,\\text{cm}$. When the slit is less than about half the wavelength wide, the points at the slit act like one source of wavelets. Already when $b \\approx \\lambda$, the spreading is large."
         },
         {
           "text": "The slit does not affect the direction of the wave, only the amount of wave that gets through.",
-          "feedback": "The values of the model refute this: the spreading angle changes from $8.7^\\circ$ to $90^\\circ$ when the slit is narrowed. Less energy gets through a narrow slit, but the directions change too: the wave bends behind the edges of the slit."
+          "feedback": "In the model, something different happens: the spreading angle changes from $8.7^\\circ$ to $90^\\circ$ when the slit is narrowed. Less energy gets through a narrow slit, but the directions change too: the wave bends behind the edges of the slit."
         }
       ]
     },

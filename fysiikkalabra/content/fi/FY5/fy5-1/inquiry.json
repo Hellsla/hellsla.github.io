@@ -177,7 +177,7 @@
             "feedback": "Jaoit voiman etäisyydellä. Pidempi varsi tekee voimasta tehokkaamman kiertäjän, joten momentti on tulo $M = Fr$."
           }
         ],
-        "solution": "**Annettu:** taulukosta otekohta $d = 0{,}20\\,\\text{m}$ ja pienin avaava voima $F = 150\\,\\text{N}$ (mallin arvo); kulma $\\alpha = 90^\\circ$\n\n**Kysytty:** momentti $M$, jonka mutteri vaatii, yksikössä $\\text{Nm}$\n\n**Periaate:** Mutteri kiertyy akselinsa ympäri, joten aukeamisen ratkaisee voiman momentti $M = Fr$. Pienimmällä avaavalla voimalla momentti on juuri se, jonka mutteri vaatii. Voima on kohtisuorassa vartta vastaan, joten varsi on koko etäisyys $d$.\n\n**Kaava:** $M = Fr$ ja $r = d\\sin 90^\\circ = d$, joten $M = Fd$\n\n**Muunnokset:** Voima on newtoneina ja etäisyys metreinä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $M = 150\\,\\text{N}\\cdot 0{,}20\\,\\text{m} = 30\\,\\text{Nm}$\n\n**Vastaus:** $30\\,\\text{Nm}$, kaksi merkitsevää numeroa kuten etäisyydessä $0{,}20\\,\\text{m}$.\n\n**Järkevyys:** Muiltakin riveiltä saadaan sama tulo: $300\\,\\text{N}\\cdot 0{,}10\\,\\text{m} = 30\\,\\text{Nm}$ ja $100\\,\\text{N}\\cdot 0{,}30\\,\\text{m} = 30\\,\\text{Nm}$. Mutteri siis todella vaatii tietyn momentin. Kuvaajassa vihreät rajapisteet osuvat käyrälle, jolla $Fr$ on vakio."
+        "solution": "**Annettu:** taulukosta otekohta $d = 0{,}20\\,\\text{m}$ ja pienin avaava voima $F = 150\\,\\text{N}$ (mallin arvo); kulma $\\alpha = 90^\\circ$\n\n**Kysytty:** momentti $M$, jonka mutteri vaatii, yksikössä $\\text{Nm}$\n\n**Periaate:** Mutteri kiertyy akselinsa ympäri, joten aukeamisen ratkaisee voiman momentti $M = Fr$. Pienimmällä avaavalla voimalla momentti on juuri se, jonka mutteri vaatii. Voima on kohtisuorassa vartta vastaan, joten varsi on koko etäisyys $d$.\n\n**Kaava:** $M = Fr$ ja $r = d\\sin 90^\\circ = d$, joten $M = Fd$\n\n**Muunnokset:** Voima on newtoneina ja etäisyys metreinä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $M = 150\\,\\text{N}\\cdot 0{,}20\\,\\text{m} = 30\\,\\text{Nm}$\n\n**Vastaus:** $30\\,\\text{Nm}$, kaksi merkitsevää numeroa kuten etäisyydessä $0{,}20\\,\\text{m}$.\n\n**Järkevyys:** Muiltakin riveiltä saadaan sama tulo: $300\\,\\text{N}\\cdot 0{,}10\\,\\text{m} = 30\\,\\text{Nm}$ ja $100\\,\\text{N}\\cdot 0{,}30\\,\\text{m} = 30\\,\\text{Nm}$. Mallin mutteri vaatii siis tietyn momentin, ei tiettyä voimaa. Kuvaajassa vihreät rajapisteet osuvat käyrälle, jolla $Fr$ on vakio."
       }
     },
     {
@@ -262,7 +262,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Selitä mittaustesi avulla, mikä ratkaisee, aukeaako mutteri. Käytä sanoja voima, voiman varsi ja momentti, ja kerro, miksi vetokulma vaikuttaa tulokseen.",
+      "prompt": "Selitä simulaation lukemien avulla, mikä ratkaisee, aukeaako mutteri. Käytä sanoja voima, voiman varsi ja momentti, ja kerro, miksi vetokulma vaikuttaa tulokseen.",
       "criteria": [
         "Vastaus kertoo, että mutteri aukeaa, kun momentti $M = Fr$ saavuttaa tietyn arvon, eikä silloin, kun voima saavuttaa tietyn arvon.",
         "Vastaus käyttää kokeen 1 tuloksia: pienin avaava voima puolittuu, kun etäisyys kaksinkertaistuu, ja tulo $Fd$ on joka rivillä noin $30\\,\\text{Nm}$.",
@@ -286,7 +286,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mittauksiin. Mitä opit siitä, mikä tekee voimasta tehokkaan kiertäjän? Palaa myös alun mutteriin: miksi pitkä avain auttaa, vaikka käden voima ei kasva?",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin. Mitä opit siitä, mikä tekee voimasta tehokkaan kiertäjän? Palaa myös alun mutteriin: miksi pitkä avain auttaa, vaikka käden voima ei kasva?",
       "predictions": [
         "pred-1",
         "pred-2"

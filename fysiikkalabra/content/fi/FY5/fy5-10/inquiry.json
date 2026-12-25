@@ -62,18 +62,18 @@
         {
           "text": "Se kulkee aallon mukana kohti tolppaa samalla nopeudella kuin aalto.",
           "figure": "fy5-10/opt-along",
-          "feedback": "Mallin arvot kumoavat tämän. Kun aalto on edennyt $3{,}0$ sekunnissa $6{,}0\\,\\text{m}$, kohdan $P$ suurin poikkeama on vain $5{,}0\\,\\text{cm}$ pystysuunnassa ja $0\\,\\text{cm}$ narun suunnassa. Aallon mukana etenee häiriö, ei narun aine."
+          "feedback": "Mallissa käy toisin. Kun aalto on edennyt $3{,}0$ sekunnissa $6{,}0\\,\\text{m}$, kohdan $P$ suurin poikkeama on vain $5{,}0\\,\\text{cm}$ pystysuunnassa ja $0\\,\\text{cm}$ narun suunnassa. Aallon mukana etenee häiriö, ei narun aine."
         },
         {
           "text": "Se liikkuu ylös ja alas, mutta pysyy samalla kohdalla narun suunnassa.",
           "figure": "fy5-10/opt-updown",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: poikittaisessa aallossa kohdan $P$ suurin poikkeama on $5{,}0\\,\\text{cm}$ pystysuunnassa eli aallon amplitudi, ja narun suunnassa se ei siirry lainkaan, vaikka aalto etenee $2{,}0\\,\\text{m}$ joka sekunti."
+          "feedback": "Mallissa käy juuri näin: poikittaisessa aallossa kohdan $P$ suurin poikkeama on $5{,}0\\,\\text{cm}$ pystysuunnassa eli aallon amplitudi, ja narun suunnassa se ei siirry lainkaan, vaikka aalto etenee $2{,}0\\,\\text{m}$ joka sekunti."
         },
         {
           "text": "Se liikkuu ylös ja alas ja siirtyy samalla vähitellen kohti tolppaa.",
           "figure": "fy5-10/opt-drift",
-          "feedback": "Mallin arvot kumoavat tämän: kohdan $P$ suurin poikkeama narun suunnassa pysyy nollassa, vaikka koe kestäisi kauan. $P$ värähtelee tasapainoasemansa ympärillä, ja eteenpäin siirtyy vain värähtelyn vaihe ja energia."
+          "feedback": "Mallissa käy toisin: kohdan $P$ suurin poikkeama narun suunnassa pysyy nollassa, vaikka koe kestäisi kauan. $P$ värähtelee tasapainoasemansa ympärillä, ja eteenpäin siirtyy vain värähtelyn vaihe ja energia."
         },
         {
           "text": "Se liikkuu edestakaisin narun suuntaisesti, koska aalto etenee narun suuntaisesti.",
@@ -96,16 +96,16 @@
       "choices": [
         {
           "text": "Aalto etenee kaksi kertaa nopeammin, ja aallonpituus pysyy samana.",
-          "feedback": "Mallin arvot kumoavat tämän: nopeus on $2{,}0\\,\\text{m/s}$ kummallakin taajuudella. Taajuus kertoo, kuinka tiheään harjoja syntyy, ei sitä, kuinka nopeasti ne kulkevat. Aallonpituus lyheni $2{,}0\\,\\text{m}$:stä $1{,}0\\,\\text{m}$:iin."
+          "feedback": "Mallissa käy toisin: nopeus on $2{,}0\\,\\text{m/s}$ kummallakin taajuudella. Taajuus kertoo, kuinka tiheään harjoja syntyy, ei sitä, kuinka nopeasti ne kulkevat. Aallonpituus lyheni $2{,}0\\,\\text{m}$:stä $1{,}0\\,\\text{m}$:iin."
         },
         {
           "text": "Aalto etenee yhtä nopeasti, ja aallonpituus puolittuu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: nopeus pysyy $2{,}0\\,\\text{m/s}$:ssa, ja aallonpituus lyhenee $2{,}0\\,\\text{m}$:stä $1{,}0\\,\\text{m}$:iin. Kun harjoja syntyy kaksi kertaa tiheämmin ja ne kulkevat yhtä nopeasti, ne ovat puolet lähempänä toisiaan."
+          "feedback": "Mallissa käy juuri näin: nopeus pysyy $2{,}0\\,\\text{m/s}$:ssa, ja aallonpituus lyhenee $2{,}0\\,\\text{m}$:stä $1{,}0\\,\\text{m}$:iin. Kun harjoja syntyy kaksi kertaa tiheämmin ja ne kulkevat yhtä nopeasti, ne ovat puolet lähempänä toisiaan."
         },
         {
           "text": "Aallonpituus pysyy samana, ja aalto etenee puolet hitaammin.",
-          "feedback": "Mallin arvot kumoavat tämän: nopeus pysyy $2{,}0\\,\\text{m/s}$:ssa eikä puolitu, ja aallonpituus lyhenee $1{,}0\\,\\text{m}$:iin eikä pysy samana. Samassa narussa aallon nopeus ei riipu siitä, kuinka tiheään kättä heilutetaan."
+          "feedback": "Mallissa käy toisin: nopeus pysyy $2{,}0\\,\\text{m/s}$:ssa eikä puolitu, ja aallonpituus lyhenee $1{,}0\\,\\text{m}$:iin eikä pysy samana. Samassa narussa aallon nopeus ei riipu siitä, kuinka tiheään kättä heilutetaan."
         },
         {
           "text": "Aalto etenee yhtä nopeasti, ja aallonpituus kaksinkertaistuu.",

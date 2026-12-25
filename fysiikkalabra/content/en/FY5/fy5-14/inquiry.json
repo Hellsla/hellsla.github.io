@@ -60,15 +60,15 @@
         {
           "text": "The frequency stays the same throughout the approach and is higher than the siren's own frequency.",
           "correct": true,
-          "feedback": "The values of the model support this: when the source moves at $34\\,\\text{m/s}$, listener A hears $444\\,\\text{Hz}$ all the time, even though the source gets closer in the picture. The frequency depends on the speed of the source, not on the distance: in front of the source the wavefronts are steadily closer together ($\\lambda_\\text{A} = 0.765\\,\\text{m}$ instead of $0.85\\,\\text{m}$). A listener standing at the side of the road would hear the frequency slide downward already during the approach, because the speed of the car towards them decreases as the car passes."
+          "feedback": "In the model, exactly this happens: when the source moves at $34\\,\\text{m/s}$, listener A hears $444\\,\\text{Hz}$ all the time, even though the source gets closer in the picture. The frequency depends on the speed of the source, not on the distance: in front of the source the wavefronts are steadily closer together ($\\lambda_\\text{A} = 0.765\\,\\text{m}$ instead of $0.85\\,\\text{m}$). A listener standing at the side of the road would hear the frequency slide downward already during the approach, because the speed of the car towards them decreases as the car passes."
         },
         {
           "text": "The frequency rises all the time as the car gets closer.",
-          "feedback": "The values of the model refute this: the reading $f_\\text{A} = 444\\,\\text{Hz}$ stays the same all the way while the source moves at a steady $34\\,\\text{m/s}$. As the source approaches, the *loudness* grows, not the pitch. The frequency changes only when the speed changes: at $102\\,\\text{m/s}$ it is $571\\,\\text{Hz}$."
+          "feedback": "In the model, something different happens: the reading $f_\\text{A} = 444\\,\\text{Hz}$ stays the same all the way while the source moves at a steady $34\\,\\text{m/s}$. As the source approaches, the *loudness* grows, not the pitch. The frequency changes only when the speed changes: at $102\\,\\text{m/s}$ it is $571\\,\\text{Hz}$."
         },
         {
           "text": "The frequency is the same as the siren's own frequency; only the loudness grows.",
-          "feedback": "The values of the model refute this: when the source moves at $34\\,\\text{m/s}$, listener A hears $444\\,\\text{Hz}$, not the frequency of the source, $400\\,\\text{Hz}$. In front of the source the wavefronts bunch together, because the source follows right behind the previous wavefront, so they reach the ear more often."
+          "feedback": "In the model, something different happens: when the source moves at $34\\,\\text{m/s}$, listener A hears $444\\,\\text{Hz}$, not the frequency of the source, $400\\,\\text{Hz}$. In front of the source the wavefronts bunch together, because the source follows right behind the previous wavefront, so they reach the ear more often."
         }
       ]
     },
@@ -86,16 +86,16 @@
       "choices": [
         {
           "text": "Both hear an equally high frequency, because only the relative speed of the source and the listener matters.",
-          "feedback": "The values of the model refute this: in front of a moving source the listener hears $571\\,\\text{Hz}$, but a moving listener hears only $520\\,\\text{Hz}$. Sound travels relative to the air, so it matters which one moves relative to the air. At low speeds the difference is small: at $34\\,\\text{m/s}$ the frequencies are $444\\,\\text{Hz}$ and $440\\,\\text{Hz}$."
+          "feedback": "In the model, something different happens: in front of a moving source the listener hears $571\\,\\text{Hz}$, but a moving listener hears only $520\\,\\text{Hz}$. Sound travels relative to the air, so it matters which one moves relative to the air. At low speeds the difference is small: at $34\\,\\text{m/s}$ the frequencies are $444\\,\\text{Hz}$ and $440\\,\\text{Hz}$."
         },
         {
           "text": "The listener towards whom the loudspeaker moves.",
           "correct": true,
-          "feedback": "The values of the model support this: $571\\,\\text{Hz}$ in front of the moving source and $520\\,\\text{Hz}$ for the moving listener. A moving source shortens the wavelength in front of it ($0.595\\,\\text{m}$). A moving listener does not change the wavelength ($0.85\\,\\text{m}$) but meets the wavefronts at the speed $v + v_\\text{H}$."
+          "feedback": "In the model, exactly this happens: $571\\,\\text{Hz}$ in front of the moving source and $520\\,\\text{Hz}$ for the moving listener. A moving source shortens the wavelength in front of it ($0.595\\,\\text{m}$). A moving listener does not change the wavelength ($0.85\\,\\text{m}$) but meets the wavefronts at the speed $v + v_\\text{H}$."
         },
         {
           "text": "The listener who moves towards the loudspeaker.",
-          "feedback": "The values of the model refute this: the moving listener hears $520\\,\\text{Hz}$, but in front of the moving source the frequency is $571\\,\\text{Hz}$. The motion of the listener does not change the wavelength $0.85\\,\\text{m}$, but in front of a moving source the wavelength shortens to $0.595\\,\\text{m}$."
+          "feedback": "In the model, something different happens: the moving listener hears $520\\,\\text{Hz}$, but in front of the moving source the frequency is $571\\,\\text{Hz}$. The motion of the listener does not change the wavelength $0.85\\,\\text{m}$, but in front of a moving source the wavelength shortens to $0.595\\,\\text{m}$."
         }
       ]
     },

@@ -66,19 +66,19 @@
         {
           "text": "Taajuudella $200\\,\\text{Hz}$, joka on kaksinkertainen.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: suurin poikkeama oli $200\\,\\text{Hz}$:llä noin $16{,}7\\,\\text{mm}$ ja solmuja oli kolme, mutta $150\\,\\text{Hz}$:llä vain noin $1{,}0\\,\\text{mm}$. Kahteen silmukkaan tarvitaan puolet lyhyempi aallonpituus, ja koska aallon nopeus on sama, taajuuden on oltava kaksinkertainen."
+          "feedback": "Mallissa käy juuri näin: suurin poikkeama oli $200\\,\\text{Hz}$:llä noin $16{,}7\\,\\text{mm}$ ja solmuja oli kolme, mutta $150\\,\\text{Hz}$:llä vain noin $1{,}0\\,\\text{mm}$. Kahteen silmukkaan tarvitaan puolet lyhyempi aallonpituus, ja koska aallon nopeus on sama, taajuuden on oltava kaksinkertainen."
         },
         {
           "text": "Taajuudella $50\\,\\text{Hz}$, koska kaksi silmukkaa vaatii pidemmän aallon.",
-          "feedback": "Mallin arvot kumoavat tämän: $50\\,\\text{Hz}$:llä poikkeama oli vain noin $1{,}0\\,\\text{mm}$. Kaksi silmukkaa tarkoittaa, että kieleen mahtuu kokonainen aallonpituus, joten aallon on oltava *lyhyempi* kuin yhden silmukan tapauksessa. Lyhyempi aalto samalla nopeudella vaatii suuremman taajuuden, yhtälön $v = f\\lambda$ mukaan $200\\,\\text{Hz}$."
+          "feedback": "Mallissa käy toisin: $50\\,\\text{Hz}$:llä poikkeama oli vain noin $1{,}0\\,\\text{mm}$. Kaksi silmukkaa tarkoittaa, että kieleen mahtuu kokonainen aallonpituus, joten aallon on oltava *lyhyempi* kuin yhden silmukan tapauksessa. Lyhyempi aalto samalla nopeudella vaatii suuremman taajuuden, yhtälön $v = f\\lambda$ mukaan $200\\,\\text{Hz}$."
         },
         {
           "text": "Taajuudella $150\\,\\text{Hz}$, joka on puolet suurempi.",
-          "feedback": "Mallin arvot kumoavat tämän: $150\\,\\text{Hz}$:llä poikkeama oli vain noin $1{,}0\\,\\text{mm}$, eikä kuvio ollut voimakas. Silmukoiden määrä kasvaa yhdellä kerrallaan, ja jokainen silmukka on puolikas aallonpituutta. Kahdella silmukalla aallonpituus puolittuu, joten taajuus kaksinkertaistuu $200\\,\\text{Hz}$:iin."
+          "feedback": "Mallissa käy toisin: $150\\,\\text{Hz}$:llä poikkeama oli vain noin $1{,}0\\,\\text{mm}$, eikä kuvio ollut voimakas. Silmukoiden määrä kasvaa yhdellä kerrallaan, ja jokainen silmukka on puolikas aallonpituutta. Kahdella silmukalla aallonpituus puolittuu, joten taajuus kaksinkertaistuu $200\\,\\text{Hz}$:iin."
         },
         {
           "text": "Millä tahansa taajuudella yli $100\\,\\text{Hz}$, kunhan heilutus on voimakkaampi.",
-          "feedback": "Mallin arvot kumoavat tämän: kun taajuutta nostettiin, poikkeama pieneni ensin noin $1\\,\\text{mm}$:iin ja kasvoi uudelleen noin $16{,}7\\,\\text{mm}$:iin vasta $200\\,\\text{Hz}$:llä. Seisova aalto voimistuu vain taajuuksilla, joilla kielen pituudelle mahtuu kokonainen määrä puolikkaita aallonpituuksia."
+          "feedback": "Mallissa käy toisin: kun taajuutta nostettiin, poikkeama pieneni ensin noin $1\\,\\text{mm}$:iin ja kasvoi uudelleen noin $16{,}7\\,\\text{mm}$:iin vasta $200\\,\\text{Hz}$:llä. Seisova aalto voimistuu vain taajuuksilla, joilla kielen pituudelle mahtuu kokonainen määrä puolikkaita aallonpituuksia."
         }
       ]
     },
@@ -96,20 +96,20 @@
       "choices": [
         {
           "text": "$200\\,\\text{Hz}$, kuten kielellä kaksinkertainen.",
-          "feedback": "Mallin arvot kumoavat tämän: $200\\,\\text{Hz}$:llä poikkeama jäi noin $1{,}0\\,\\text{mm}$:iin. Kielessä kummassakin päässä on solmu, mutta suljetussa putkessa vain suljetussa päässä; avoimessa päässä on kupu. Siksi putkeen mahtuu vain pariton määrä neljänneksiä aallonpituudesta."
+          "feedback": "Mallissa käy toisin: $200\\,\\text{Hz}$:llä poikkeama jäi noin $1{,}0\\,\\text{mm}$:iin. Kielessä kummassakin päässä on solmu, mutta suljetussa putkessa vain suljetussa päässä; avoimessa päässä on kupu. Siksi putkeen mahtuu vain pariton määrä neljänneksiä aallonpituudesta."
         },
         {
           "text": "$300\\,\\text{Hz}$, joka on kolminkertainen.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: poikkeama oli noin $16{,}7\\,\\text{mm}$ taajuuksilla $100\\,\\text{Hz}$, $300\\,\\text{Hz}$ ja $500\\,\\text{Hz}$, mutta vain noin $1{,}0\\,\\text{mm}$ taajuuksilla $200\\,\\text{Hz}$ ja $400\\,\\text{Hz}$. Suljetussa päässä on solmu ja avoimessa kupu, joten putken pituus on $\\tfrac{\\lambda}{4}$, $\\tfrac{3\\lambda}{4}$ tai $\\tfrac{5\\lambda}{4}$."
+          "feedback": "Mallissa käy juuri näin: poikkeama oli noin $16{,}7\\,\\text{mm}$ taajuuksilla $100\\,\\text{Hz}$, $300\\,\\text{Hz}$ ja $500\\,\\text{Hz}$, mutta vain noin $1{,}0\\,\\text{mm}$ taajuuksilla $200\\,\\text{Hz}$ ja $400\\,\\text{Hz}$. Suljetussa päässä on solmu ja avoimessa kupu, joten putken pituus on $\\tfrac{\\lambda}{4}$, $\\tfrac{3\\lambda}{4}$ tai $\\tfrac{5\\lambda}{4}$."
         },
         {
           "text": "$150\\,\\text{Hz}$, puolitoistakertainen.",
-          "feedback": "Mallin arvot kumoavat tämän: $150\\,\\text{Hz}$:llä poikkeama oli vain noin $1{,}4\\,\\text{mm}$. Ominaistaajuudet ovat perustaajuuden kokonaislukukertoja, koska putkeen on mahduttava pariton määrä aallonpituuden neljänneksiä, joten ominaistaajuudet ovat perustaajuuden parittomia kertoja."
+          "feedback": "Mallissa käy toisin: $150\\,\\text{Hz}$:llä poikkeama oli vain noin $1{,}4\\,\\text{mm}$. Ominaistaajuudet ovat perustaajuuden kokonaislukukertoja, koska putkeen on mahduttava pariton määrä aallonpituuden neljänneksiä, joten ominaistaajuudet ovat perustaajuuden parittomia kertoja."
         },
         {
           "text": "$400\\,\\text{Hz}$, koska suljettu pää kaksinkertaistaa taajuuden.",
-          "feedback": "Mallin arvot kumoavat tämän: $400\\,\\text{Hz}$:llä poikkeama jäi noin $1{,}0\\,\\text{mm}$:iin. Suljettu pää ei kerro taajuutta millään vakiolla, vaan pakottaa solmun putken päähän. Seuraava ominaistaajuus on se, jolla putkeen mahtuu kolme neljännestä aallonpituutta."
+          "feedback": "Mallissa käy toisin: $400\\,\\text{Hz}$:llä poikkeama jäi noin $1{,}0\\,\\text{mm}$:iin. Suljettu pää ei kerro taajuutta millään vakiolla, vaan pakottaa solmun putken päähän. Seuraava ominaistaajuus on se, jolla putkeen mahtuu kolme neljännestä aallonpituutta."
         }
       ]
     },

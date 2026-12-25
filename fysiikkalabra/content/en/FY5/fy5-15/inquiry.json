@@ -60,7 +60,7 @@
       "choices": [
         {
           "text": "About $45\\,\\text{dB}$, because at twice the distance the sound is half as strong.",
-          "feedback": "The model's values refute this: at $4.0\\,\\text{m}$ the level is $84.0\\,\\text{dB}$. The intensity does decrease, all the way to a quarter ($0.995 \\to 0.249\\,\\text{mW/m}^2$), but the decibel scale is logarithmic: a change in intensity by a factor shows in the level as only a few decibels."
+          "feedback": "In the model, something different happens: at $4.0\\,\\text{m}$ the level is $84.0\\,\\text{dB}$. The intensity does decrease, all the way to a quarter ($0.995 \\to 0.249\\,\\text{mW/m}^2$), but the decibel scale is logarithmic: a change in intensity by a factor shows in the level as only a few decibels."
         },
         {
           "text": "About $22\\,\\text{dB}$, because the same power is spread over four times the area.",
@@ -69,11 +69,11 @@
         {
           "text": "About $84\\,\\text{dB}$, because a fourfold difference in intensity shows in the level as only a few decibels.",
           "correct": true,
-          "feedback": "The model's values support this: at $4.0\\,\\text{m}$ the level is $84.0\\,\\text{dB}$ and at $8.0\\,\\text{m}$ it is $77.9\\,\\text{dB}$. The intensity falls to a quarter every time, but the level decreases by only about $6\\,\\text{dB}$, because the scale is logarithmic."
+          "feedback": "In the model, exactly this happens: at $4.0\\,\\text{m}$ the level is $84.0\\,\\text{dB}$ and at $8.0\\,\\text{m}$ it is $77.9\\,\\text{dB}$. The intensity falls to a quarter every time, but the level decreases by only about $6\\,\\text{dB}$, because the scale is logarithmic."
         },
         {
           "text": "Still $90\\,\\text{dB}$, because the power of the loudspeaker does not change.",
-          "feedback": "The model's values refute this: the level drops to $84.0\\,\\text{dB}$. The power of the loudspeaker stays the same, but farther away it is spread over a larger spherical surface, so less power reaches the surface of the meter."
+          "feedback": "In the model, something different happens: the level drops to $84.0\\,\\text{dB}$. The power of the loudspeaker stays the same, but farther away it is spread over a larger spherical surface, so less power reaches the surface of the meter."
         }
       ]
     },
@@ -91,20 +91,20 @@
       "choices": [
         {
           "text": "$180\\,\\text{dB}$, because two loudspeakers produce twice the sound.",
-          "feedback": "The model's values refute this: with two loudspeakers the level is $93.0\\,\\text{dB}$. It is the power, and therefore the intensity, that doubles, not the decibel reading. A level of $180\\,\\text{dB}$ would have an intensity a billion times that of a single loudspeaker at $90\\,\\text{dB}$ and thousands of times that of a jet aircraft at close range."
+          "feedback": "In the model, something different happens: with two loudspeakers the level is $93.0\\,\\text{dB}$. It is the power, and therefore the intensity, that doubles, not the decibel reading. A level of $180\\,\\text{dB}$ would have an intensity a billion times that of a single loudspeaker at $90\\,\\text{dB}$ and thousands of times that of a jet aircraft at close range."
         },
         {
           "text": "About $93\\,\\text{dB}$, because doubling the intensity raises the level by only a few decibels.",
           "correct": true,
-          "feedback": "The model's values support this: with two loudspeakers the level is $93.0\\,\\text{dB}$, with four $96.0\\,\\text{dB}$ and with ten $100.0\\,\\text{dB}$. The intensity grows in the same proportion as the number of loudspeakers, and every doubling raises the level by about $3\\,\\text{dB}$."
+          "feedback": "In the model, exactly this happens: with two loudspeakers the level is $93.0\\,\\text{dB}$, with four $96.0\\,\\text{dB}$ and with ten $100.0\\,\\text{dB}$. The intensity grows in the same proportion as the number of loudspeakers, and every doubling raises the level by about $3\\,\\text{dB}$."
         },
         {
           "text": "Still $90\\,\\text{dB}$, because the loudspeakers are equally loud.",
-          "feedback": "The model's values refute this: the level rises to $93.0\\,\\text{dB}$. The powers of the two loudspeakers add up, so the meter receives twice the intensity, and this shows in the level as a small but clear rise."
+          "feedback": "In the model, something different happens: the level rises to $93.0\\,\\text{dB}$. The powers of the two loudspeakers add up, so the meter receives twice the intensity, and this shows in the level as a small but clear rise."
         },
         {
           "text": "About $100\\,\\text{dB}$, because every extra loudspeaker raises the level by ten decibels.",
-          "feedback": "The model's values refute this: with two loudspeakers the level is $93.0\\,\\text{dB}$. A level of $100.0\\,\\text{dB}$ is reached only with ten loudspeakers, because a rise of $10\\,\\text{dB}$ requires ten times the intensity."
+          "feedback": "In the model, something different happens: with two loudspeakers the level is $93.0\\,\\text{dB}$. A level of $100.0\\,\\text{dB}$ is reached only with ten loudspeakers, because a rise of $10\\,\\text{dB}$ requires ten times the intensity."
         }
       ]
     },

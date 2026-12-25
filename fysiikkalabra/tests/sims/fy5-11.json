@@ -18,7 +18,7 @@
   "note": "two selects (situation, speed hidas/normaali/nopea) and one checkbox (wavelets)"
  },
  {
-  "expr": "(() => { const b=[...document.querySelectorAll('#sim-root button')].map(x=>x.textContent); const k=[...document.getElementById('sim-root').children].map(e=>e.tagName==='CANVAS'?'canvas':e.className); return b.length===1 && b[0]==='Käynnistä' && k.indexOf('canvas')<k.indexOf('controls') && k.indexOf('controls')<k.indexOf('readout') ? 1 : 0 })()",
+  "expr": "(() => { const b=[...document.querySelectorAll('#sim-root button')].map(x=>x.textContent); const k=[...document.getElementById('sim-root').children].map(e=>e.tagName==='CANVAS'?'canvas':e.className); return b.length===2 && b[0]==='Käynnistä' && b[1]==='Alusta' && k.indexOf('canvas')<k.indexOf('controls') && k.indexOf('controls')<k.indexOf('readout') ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
   "note": "one main button Käynnistä; DOM order canvas, controls, readout"
@@ -197,5 +197,17 @@
  },
  {"setup": "{ const s=document.querySelectorAll('#sim-root select')[0]; s.value='kiintea'; s.dispatchEvent(new Event('input',{bubbles:true})); s.dispatchEvent(new Event('change',{bubbles:true})); }", "expr": "simText('#sim-root').includes(\"Nuoli näyttää pulssin kulkusuunnan.\") ? 1 : 0", "expected": 1, "tol": 0, "note": "the legend of the rope"},
  {"setup": "{ const s=document.querySelectorAll('#sim-root select')[0]; s.value='seina'; s.dispatchEvent(new Event('input',{bubbles:true})); s.dispatchEvent(new Event('change',{bubbles:true})); }", "expr": "simText('#sim-root').includes(\"Sininen: tuleva aalto, vihreä: heijastunut aalto.\") ? 1 : 0", "expected": 1, "tol": 0, "note": "the legend of the wall"},
- {"setup": "{ const s=document.querySelectorAll('#sim-root select')[0]; s.value='rako'; s.dispatchEvent(new Event('input',{bubbles:true})); s.dispatchEvent(new Event('change',{bubbles:true})); }", "expr": "simText('#sim-root').includes(\"Aalto tulee altaaseen vasemmalta.\") ? 1 : 0", "expected": 1, "tol": 0, "note": "the legend of the basin"}
+ {"setup": "{ const s=document.querySelectorAll('#sim-root select')[0]; s.value='rako'; s.dispatchEvent(new Event('input',{bubbles:true})); s.dispatchEvent(new Event('change',{bubbles:true})); }", "expr": "simText('#sim-root').includes(\"Aalto tulee altaaseen vasemmalta.\") ? 1 : 0", "expected": 1, "tol": 0, "note": "the legend of the basin"},
+ {
+  "expr": "(async () => { const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const B=[...document.querySelectorAll('#sim-root button')]; const W=(ms)=>new Promise(r=>setTimeout(r,ms)); I(S[0],'rako'); I(S[1],'1'); const rate=async(l)=>{ I(R[0],l); await W(200); let sum=0, prev=window.simState.phase, t0=performance.now(); if (prev===undefined) return NaN; for (let i=0;i<15;i++){ await W(60); const q=window.simState.phase; sum+=(q-prev+1)%1; prev=q; } return sum/((performance.now()-t0)/1000)*l }; const a=await rate(1), b=await rate(3); I(S[0],'kiintea'); return Math.abs(a-b)<0.15*a && Math.abs(a-1.667)<0.3 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "the crests move at the same speed (about 1,67 cm/s) at λ = 1 and 3 cm"
+ },
+{
+  "expr": "(async () => { const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const B=[...document.querySelectorAll('#sim-root button')]; const W=(ms)=>new Promise(r=>setTimeout(r,ms)); I(S[0],'kiintea'); const b=[...document.querySelectorAll('#sim-root button')].find(x=>x.textContent==='Alusta'); if (!b) return 0; B[0].click(); await W(500); b.click(); await W(200); return window.simState.t===0 && window.simState.running===false ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "Alusta returns the rope pulse to t = 0, stopped"
+ }
 ]

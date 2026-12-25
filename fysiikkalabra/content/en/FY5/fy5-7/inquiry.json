@@ -56,15 +56,15 @@
         {
           "text": "$A = 6.0\\,\\text{cm}$, from the equilibrium position to an extreme position.",
           "correct": true,
-          "feedback": "The values of the model support this: with $A = 6.0\\,\\text{cm}$ the fit error is only $d = 0.13\\,\\text{cm}$, but with $12\\,\\text{cm}$ it is $3.70\\,\\text{cm}$ and with $3.0\\,\\text{cm}$ it is $1.85\\,\\text{cm}$. The sine function takes values from $-1$ to $1$, so $A \\sin(\\ldots)$ varies from $-A$ to $A$: the number $A$ is the greatest displacement from the equilibrium position."
+          "feedback": "In the model, exactly this happens: with $A = 6.0\\,\\text{cm}$ the fit error is only $d = 0.13\\,\\text{cm}$, but with $12\\,\\text{cm}$ it is $3.70\\,\\text{cm}$ and with $3.0\\,\\text{cm}$ it is $1.85\\,\\text{cm}$. The sine function takes values from $-1$ to $1$, so $A \\sin(\\ldots)$ varies from $-A$ to $A$: the number $A$ is the greatest displacement from the equilibrium position."
         },
         {
           "text": "$A = 12\\,\\text{cm}$, from one extreme position to the other.",
-          "feedback": "The values of the model refute this: with $A = 12\\,\\text{cm}$ the fit error is $d = 3.70\\,\\text{cm}$, and the curve goes over and under the points by twice as much. Because the values of the sine lie between $-1$ and $1$, the curve $A \\sin(\\ldots)$ reaches $A$ in each direction, $2A$ altogether. The distance between the extreme positions, $12\\,\\text{cm}$, is therefore $2A$, and $A = 6.0\\,\\text{cm}$ gives the smallest fit error, $0.13\\,\\text{cm}$."
+          "feedback": "In the model, something different happens: with $A = 12\\,\\text{cm}$ the fit error is $d = 3.70\\,\\text{cm}$, and the curve goes over and under the points by twice as much. Because the values of the sine lie between $-1$ and $1$, the curve $A \\sin(\\ldots)$ reaches $A$ in each direction, $2A$ altogether. The distance between the extreme positions, $12\\,\\text{cm}$, is therefore $2A$, and $A = 6.0\\,\\text{cm}$ gives the smallest fit error, $0.13\\,\\text{cm}$."
         },
         {
           "text": "$A = 3.0\\,\\text{cm}$, half of the distance between the equilibrium position and an extreme position.",
-          "feedback": "The values of the model refute this: with $A = 3.0\\,\\text{cm}$ the curve stays below the peaks of the points, and the fit error is $d = 1.85\\,\\text{cm}$. The greatest value of the sine is $1$, so the peak of the curve is at the height $A$. The peaks must reach about $6\\,\\text{cm}$, so $A = 6.0\\,\\text{cm}$; it gives the fit error $0.13\\,\\text{cm}$."
+          "feedback": "In the model, something different happens: with $A = 3.0\\,\\text{cm}$ the curve stays below the peaks of the points, and the fit error is $d = 1.85\\,\\text{cm}$. The greatest value of the sine is $1$, so the peak of the curve is at the height $A$. The peaks must reach about $6\\,\\text{cm}$, so $A = 6.0\\,\\text{cm}$; it gives the fit error $0.13\\,\\text{cm}$."
         }
       ]
     },
@@ -85,17 +85,17 @@
           "text": "The peaks become farther apart: half as many full oscillations fit in the interval.",
           "figure": "fy5-7/opt-slow",
           "correct": true,
-          "feedback": "The values of the model support this: with $T = 0.80\\,\\text{s}$ there are $N = 6$ full oscillations in the interval and the frequency is $1.25\\,\\text{Hz}$, with $T = 1.60\\,\\text{s}$ only $N = 3$ and the frequency is $0.625\\,\\text{Hz}$. One oscillation takes twice as long, so the curve is stretched horizontally and the frequency $f = \\tfrac{1}{T}$ is halved."
+          "feedback": "In the model, exactly this happens: with $T = 0.80\\,\\text{s}$ there are $N = 6$ full oscillations in the interval and the frequency is $1.25\\,\\text{Hz}$, with $T = 1.60\\,\\text{s}$ only $N = 3$ and the frequency is $0.625\\,\\text{Hz}$. One oscillation takes twice as long, so the curve is stretched horizontally and the frequency $f = \\tfrac{1}{T}$ is halved."
         },
         {
           "text": "The peaks become closer together: twice as many full oscillations fit in the interval.",
           "figure": "fy5-7/opt-fast",
-          "feedback": "The values of the model refute this: there are $N = 6$ oscillations with $T = 0.80\\,\\text{s}$ but only $N = 3$ with $T = 1.60\\,\\text{s}$. A longer period means that one oscillation takes longer, so fewer fit in the same time. Peaks closer together would need a higher frequency, that is, a shorter period."
+          "feedback": "In the model, something different happens: there are $N = 6$ oscillations with $T = 0.80\\,\\text{s}$ but only $N = 3$ with $T = 1.60\\,\\text{s}$. A longer period means that one oscillation takes longer, so fewer fit in the same time. Peaks closer together would need a higher frequency, that is, a shorter period."
         },
         {
           "text": "The peaks rise twice as high, and there are as many oscillations as before.",
           "figure": "fy5-7/opt-high",
-          "feedback": "The values of the model refute this: the height of the peaks stays the same all the time because the amplitude did not change, but there are $N = 3$ oscillations instead of $N = 6$. The period changes the curve horizontally, that is, in the direction of time, and the amplitude vertically."
+          "feedback": "In the model, something different happens: the height of the peaks stays the same all the time because the amplitude did not change, but there are $N = 3$ oscillations instead of $N = 6$. The period changes the curve horizontally, that is, in the direction of time, and the amplitude vertically."
         },
         {
           "text": "The peaks become half as high, and there are as many oscillations.",

@@ -66,19 +66,19 @@
         {
           "text": "At $200\\,\\text{Hz}$, which is twice as much.",
           "correct": true,
-          "feedback": "The values of the model support this: the greatest displacement was about $16.7\\,\\text{mm}$ at $200\\,\\text{Hz}$ and there were three nodes, but at $150\\,\\text{Hz}$ only about $1.0\\,\\text{mm}$. Two loops need a wavelength half as long, and since the speed of the wave is the same, the frequency must be twice as high."
+          "feedback": "In the model, exactly this happens: the greatest displacement was about $16.7\\,\\text{mm}$ at $200\\,\\text{Hz}$ and there were three nodes, but at $150\\,\\text{Hz}$ only about $1.0\\,\\text{mm}$. Two loops need a wavelength half as long, and since the speed of the wave is the same, the frequency must be twice as high."
         },
         {
           "text": "At $50\\,\\text{Hz}$, because two loops need a longer wave.",
-          "feedback": "The values of the model contradict this: at $50\\,\\text{Hz}$ the displacement was only about $1.0\\,\\text{mm}$. Two loops mean that a whole wavelength fits on the string, so the wave must be *shorter* than in the case of one loop. A shorter wave at the same speed needs a higher frequency, $200\\,\\text{Hz}$ according to the equation $v = f\\lambda$."
+          "feedback": "In the model, something different happens: at $50\\,\\text{Hz}$ the displacement was only about $1.0\\,\\text{mm}$. Two loops mean that a whole wavelength fits on the string, so the wave must be *shorter* than in the case of one loop. A shorter wave at the same speed needs a higher frequency, $200\\,\\text{Hz}$ according to the equation $v = f\\lambda$."
         },
         {
           "text": "At $150\\,\\text{Hz}$, which is half as much again.",
-          "feedback": "The values of the model contradict this: at $150\\,\\text{Hz}$ the displacement was only about $1.0\\,\\text{mm}$, and the pattern was not strong. The number of loops increases by one at a time, and each loop is half a wavelength. With two loops the wavelength is halved, so the frequency doubles to $200\\,\\text{Hz}$."
+          "feedback": "In the model, something different happens: at $150\\,\\text{Hz}$ the displacement was only about $1.0\\,\\text{mm}$, and the pattern was not strong. The number of loops increases by one at a time, and each loop is half a wavelength. With two loops the wavelength is halved, so the frequency doubles to $200\\,\\text{Hz}$."
         },
         {
           "text": "At any frequency above $100\\,\\text{Hz}$, as long as the shaking is stronger.",
-          "feedback": "The values of the model contradict this: when the frequency was raised, the displacement first decreased to about $1\\,\\text{mm}$ and grew again to about $16.7\\,\\text{mm}$ only at $200\\,\\text{Hz}$. A standing wave grows strong only at frequencies at which a whole number of half wavelengths fits on the string."
+          "feedback": "In the model, something different happens: when the frequency was raised, the displacement first decreased to about $1\\,\\text{mm}$ and grew again to about $16.7\\,\\text{mm}$ only at $200\\,\\text{Hz}$. A standing wave grows strong only at frequencies at which a whole number of half wavelengths fits on the string."
         }
       ]
     },
@@ -96,20 +96,20 @@
       "choices": [
         {
           "text": "$200\\,\\text{Hz}$, twice as much, as for a string.",
-          "feedback": "The values of the model contradict this: at $200\\,\\text{Hz}$ the displacement remained at about $1.0\\,\\text{mm}$. A string has a node at each end, but a closed tube has one only at the closed end; at the open end there is an antinode. Therefore only an odd number of quarter wavelengths fits in the tube."
+          "feedback": "In the model, something different happens: at $200\\,\\text{Hz}$ the displacement remained at about $1.0\\,\\text{mm}$. A string has a node at each end, but a closed tube has one only at the closed end; at the open end there is an antinode. Therefore only an odd number of quarter wavelengths fits in the tube."
         },
         {
           "text": "$300\\,\\text{Hz}$, three times as much.",
           "correct": true,
-          "feedback": "The values of the model support this: the displacement was about $16.7\\,\\text{mm}$ at $100\\,\\text{Hz}$, $300\\,\\text{Hz}$ and $500\\,\\text{Hz}$, but only about $1.0\\,\\text{mm}$ at $200\\,\\text{Hz}$ and $400\\,\\text{Hz}$. There is a node at the closed end and an antinode at the open end, so the length of the tube is $\\tfrac{\\lambda}{4}$, $\\tfrac{3\\lambda}{4}$ or $\\tfrac{5\\lambda}{4}$."
+          "feedback": "In the model, exactly this happens: the displacement was about $16.7\\,\\text{mm}$ at $100\\,\\text{Hz}$, $300\\,\\text{Hz}$ and $500\\,\\text{Hz}$, but only about $1.0\\,\\text{mm}$ at $200\\,\\text{Hz}$ and $400\\,\\text{Hz}$. There is a node at the closed end and an antinode at the open end, so the length of the tube is $\\tfrac{\\lambda}{4}$, $\\tfrac{3\\lambda}{4}$ or $\\tfrac{5\\lambda}{4}$."
         },
         {
           "text": "$150\\,\\text{Hz}$, one and a half times as much.",
-          "feedback": "The values of the model contradict this: at $150\\,\\text{Hz}$ the displacement was only about $1.4\\,\\text{mm}$. An odd number of quarter wavelengths must fit in the tube, so the natural frequencies are only the odd multiples of the fundamental frequency, never one and a half times it."
+          "feedback": "In the model, something different happens: at $150\\,\\text{Hz}$ the displacement was only about $1.4\\,\\text{mm}$. An odd number of quarter wavelengths must fit in the tube, so the natural frequencies are only the odd multiples of the fundamental frequency, never one and a half times it."
         },
         {
           "text": "$400\\,\\text{Hz}$, because the closed end doubles the frequency.",
-          "feedback": "The values of the model contradict this: at $400\\,\\text{Hz}$ the displacement remained at about $1.0\\,\\text{mm}$. The closed end does not multiply the frequency by any constant, but forces a node at the end of the tube. The next natural frequency is the one at which three quarters of a wavelength fit in the tube."
+          "feedback": "In the model, something different happens: at $400\\,\\text{Hz}$ the displacement remained at about $1.0\\,\\text{mm}$. The closed end does not multiply the frequency by any constant, but forces a node at the end of the tube. The next natural frequency is the one at which three quarters of a wavelength fit in the tube."
         }
       ]
     },

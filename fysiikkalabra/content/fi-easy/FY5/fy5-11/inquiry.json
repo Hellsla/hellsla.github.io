@@ -54,20 +54,20 @@
       "choices": [
         {
           "text": "Heijastuskulma on $30^\\circ$ normaalista.",
-          "feedback": "Mallin arvot kumoavat tämän. Kun tulokulmaksi asetetaan $\\alpha = 60^\\circ$ normaalista, säteen ja pinnan välinen kulma on $30^\\circ$. Simulaatio näyttää silloin heijastuskulmaksi $\\beta = 60^\\circ$. Annettu $30^\\circ$ oli mitattu pinnasta. Normaalista mitattu kulma on $90^\\circ - 30^\\circ = 60^\\circ$."
+          "feedback": "Mallissa käy toisin. Kun tulokulmaksi asetetaan $\\alpha = 60^\\circ$ normaalista, säteen ja pinnan välinen kulma on $30^\\circ$. Simulaatio näyttää silloin heijastuskulmaksi $\\beta = 60^\\circ$. Annettu $30^\\circ$ oli mitattu pinnasta. Normaalista mitattu kulma on $90^\\circ - 30^\\circ = 60^\\circ$."
         },
         {
           "text": "Heijastuskulma on $60^\\circ$ normaalista.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Tulokulma normaalista on $90^\\circ - 30^\\circ = 60^\\circ$. Kun simulaatiossa asetetaan $\\alpha = 60^\\circ$, heijastuskulma on $\\beta = 60^\\circ$. Myös heijastunut säde muodostaa seinän pinnan kanssa $30^\\circ$:n kulman."
+          "feedback": "Mallissa käy juuri näin. Tulokulma normaalista on $90^\\circ - 30^\\circ = 60^\\circ$. Kun simulaatiossa asetetaan $\\alpha = 60^\\circ$, heijastuskulma on $\\beta = 60^\\circ$. Myös heijastunut säde muodostaa seinän pinnan kanssa $30^\\circ$:n kulman."
         },
         {
           "text": "Heijastuskulma on $120^\\circ$, koska aalto kääntyy takaisin.",
-          "feedback": "Mallin arvot kumoavat tämän: kun $\\alpha = 60^\\circ$, heijastuskulma on $\\beta = 60^\\circ$. Heijastuskulma mitataan normaalista heijastuneeseen säteeseen. Siksi se on aina $0^\\circ$:n ja $90^\\circ$:n välillä. Aallon kääntyminen näkyy siinä, että heijastunut säde on normaalin toisella puolella."
+          "feedback": "Mallissa käy toisin: kun $\\alpha = 60^\\circ$, heijastuskulma on $\\beta = 60^\\circ$. Heijastuskulma mitataan normaalista heijastuneeseen säteeseen. Siksi se on aina $0^\\circ$:n ja $90^\\circ$:n välillä. Aallon kääntyminen näkyy siinä, että heijastunut säde on normaalin toisella puolella."
         },
         {
           "text": "Heijastuskulma riippuu aallonpituudesta.",
-          "feedback": "Mallin arvot kumoavat tämän. Simulaatiossa heijastuskulma on $\\beta = 60^\\circ$, kun $\\alpha = 60^\\circ$, millä tahansa aallonpituudella. Aallonpituus muuttaa harjojen väliä. Se ei muuta etenemissuuntaa, kun seinä on suora ja aallon nopeus on sama."
+          "feedback": "Mallissa käy toisin. Simulaatiossa heijastuskulma on $\\beta = 60^\\circ$, kun $\\alpha = 60^\\circ$, millä tahansa aallonpituudella. Aallonpituus muuttaa harjojen väliä. Se ei muuta etenemissuuntaa, kun seinä on suora ja aallon nopeus on sama."
         }
       ]
     },
@@ -85,16 +85,16 @@
       "choices": [
         {
           "text": "Ylöspäin suuntautuva pulssi, samanlainen kuin lähtenyt.",
-          "feedback": "Mallin arvot kumoavat tämän kiinteälle päälle: heijastuneen pulssin poikkeama on $y_\\text{h} = -3{,}0\\,\\text{cm}$, alaspäin. Ylöspäin suuntautuvana pulssi palaa vain vapaasta päästä ($+3{,}0\\,\\text{cm}$). Kiinteä pää ei liiku. Kun pulssi vetää kiinnitystä ylös, seinä vetää köyttä alas."
+          "feedback": "Mallissa käy kiinteällä päällä toisin: heijastuneen pulssin poikkeama on $y_\\text{h} = -3{,}0\\,\\text{cm}$, alaspäin. Ylöspäin suuntautuvana pulssi palaa vain vapaasta päästä ($+3{,}0\\,\\text{cm}$). Kiinteä pää ei liiku. Kun pulssi vetää kiinnitystä ylös, seinä vetää köyttä alas."
         },
         {
           "text": "Alaspäin suuntautuva pulssi.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Kiinteästä päästä heijastuneen pulssin poikkeama on $y_\\text{h} = -3{,}0\\,\\text{cm}$ ja vapaasta päästä $+3{,}0\\,\\text{cm}$. Kiinteä pää pysyy paikallaan. Seinä vetää köyttä alaspäin yhtä suurella voimalla kuin pulssi vetää kiinnitystä ylöspäin. Siksi pulssi kääntyy."
+          "feedback": "Mallissa käy juuri näin. Kiinteästä päästä heijastuneen pulssin poikkeama on $y_\\text{h} = -3{,}0\\,\\text{cm}$ ja vapaasta päästä $+3{,}0\\,\\text{cm}$. Kiinteä pää pysyy paikallaan. Seinä vetää köyttä alaspäin yhtä suurella voimalla kuin pulssi vetää kiinnitystä ylöspäin. Siksi pulssi kääntyy."
         },
         {
           "text": "Pulssia ei palaa, koska seinä vaimentaa sen.",
-          "feedback": "Mallin arvot kumoavat tämän. Kiinteästä päästä palaa yhtä suuri pulssi, $y_\\text{h} = -3{,}0\\,\\text{cm}$, mutta kääntyneenä. Jäykkä seinä ei ota pulssin energiaa vastaan. Pää ei liiku, joten seinään ei tehdä työtä."
+          "feedback": "Mallissa käy toisin. Kiinteästä päästä palaa yhtä suuri pulssi, $y_\\text{h} = -3{,}0\\,\\text{cm}$, mutta kääntyneenä. Jäykkä seinä ei ota pulssin energiaa vastaan. Pää ei liiku, joten seinään ei tehdä työtä."
         }
       ]
     },
@@ -112,16 +112,16 @@
       "choices": [
         {
           "text": "Aalto etenee yhä kapeampana suorana kaistana, koska rako rajaa sen.",
-          "feedback": "Mallin arvot kumoavat tämän. Leviämiskulma kasvaa $8{,}7^\\circ$:sta, kun $b = 8{,}0\\,\\text{cm}$, arvoon $90^\\circ$, kun $b = 1{,}0\\,\\text{cm}$. Rako ei rajaa aaltoa kuin valokeilaa. Raon kohdan alkeisaallot leviävät sivuille, ja mitä kapeampi rako on, sitä enemmän aalto leviää."
+          "feedback": "Mallissa käy toisin. Leviämiskulma kasvaa $8{,}7^\\circ$:sta, kun $b = 8{,}0\\,\\text{cm}$, arvoon $90^\\circ$, kun $b = 1{,}0\\,\\text{cm}$. Rako ei rajaa aaltoa kuin valokeilaa. Raon kohdan alkeisaallot leviävät sivuille, ja mitä kapeampi rako on, sitä enemmän aalto leviää."
         },
         {
           "text": "Aalto leviää raon takana yhä laajemmalle alueelle.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Leviämiskulma on $8{,}7^\\circ$, kun $b = 8{,}0\\,\\text{cm}$, ja $17{,}6^\\circ$, kun $b = 4{,}0\\,\\text{cm}$. Kun $b = 1{,}0\\,\\text{cm}$, kulma on $90^\\circ$ eli koko alue raon takana. Kun rako on alle noin puolet aallonpituudesta, raon pisteet ovat kuin yksi alkeisaallon lähde. Jo kun $b \\approx \\lambda$, leviäminen on suuri."
+          "feedback": "Mallissa käy juuri näin. Leviämiskulma on $8{,}7^\\circ$, kun $b = 8{,}0\\,\\text{cm}$, ja $17{,}6^\\circ$, kun $b = 4{,}0\\,\\text{cm}$. Kun $b = 1{,}0\\,\\text{cm}$, kulma on $90^\\circ$ eli koko alue raon takana. Kun rako on alle noin puolet aallonpituudesta, raon pisteet ovat kuin yksi alkeisaallon lähde. Jo kun $b \\approx \\lambda$, leviäminen on suuri."
         },
         {
           "text": "Rako ei vaikuta aallon etenemissuuntaan, vain sen läpi pääsevän aallon määrään.",
-          "feedback": "Mallin arvot kumoavat tämän. Leviämiskulma muuttuu $8{,}7^\\circ$:sta $90^\\circ$:een, kun rakoa kavennetaan. Kapeasta raosta pääsee läpi vähemmän energiaa, mutta myös suunnat muuttuvat. Aalto taipuu raon reunojen taakse."
+          "feedback": "Mallissa käy toisin. Leviämiskulma muuttuu $8{,}7^\\circ$:sta $90^\\circ$:een, kun rakoa kavennetaan. Kapeasta raosta pääsee läpi vähemmän energiaa, mutta myös suunnat muuttuvat. Aalto taipuu raon reunojen taakse."
         }
       ]
     },
