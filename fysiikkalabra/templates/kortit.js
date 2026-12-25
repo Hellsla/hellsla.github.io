@@ -73,13 +73,21 @@
   };
   /* Soft hyphens for Finnish (work queue 8d): Chromium has no Finnish hyphenation dictionary, so a long term would break
      mid-word without a hyphen ("Ominaislämpökapasiteet|ti"). Same rule as scripts/tablefit.py hyphenate_card: a break before a
-     consonant followed by a vowel, plus the joints of compounds whose later part starts with a vowel. Only when the page
+     consonant followed by a vowel, plus the joints of compounds. Only when the page
      language is Finnish (html lang fi, also fi-easy); English cards are left to the browser. Formulas ($...$) are skipped. */
   const FI = /^fi\b/i.test(document.documentElement.lang || '');
   const VOW = 'aeiouyäöåAEIOUYÄÖÅ', JOINT = /(?<=[a-zåäö]{3})(?=(?:energia|asteikko|aalto|aallo|aika|uuni|ääni|aktiivi|ulottei))/;
   const hy1 = (w) => { let o = ''; for (let i = 0; i < w.length; i++) { const ch = w[i]; if (i >= 2 && i <= w.length - 2 && !VOW.includes(ch) && VOW.includes(w[i + 1]) && /[A-Za-zÅÄÖåäö]/.test(w[i - 1])) o += '\u00ad'; o += ch; } return o; };
+  const LISTED = [/*FL_JOINTS*/];   // scripts/hyphen_joints.txt ("first|start"), put in by build.py
+  const parts = (w) => {
+    const low = w.toLowerCase(), cuts = new Set([0, w.length]);
+    for (const m of low.matchAll(new RegExp(JOINT.source, 'g'))) cuts.add(m.index);
+    for (const j of LISTED) { const [a, b] = j.split('|'); for (let i = low.indexOf(a + b); i >= 0; i = low.indexOf(a + b, i + 1)) cuts.add(i + a.length); }
+    const at = [...cuts].sort((x, y) => x - y);
+    return at.slice(1).map((end, i) => w.slice(at[i], end));
+  };
   const hy = (s) => (!FI || typeof s !== 'string') ? s : s.split(/(\$[^$]*\$)/).map((p, i) => i % 2 ? p
-    : p.replace(/[A-Za-zÅÄÖåäö]{9,}/g, (w) => w.split(JOINT).map(hy1).join('\u00ad'))).join('');
+    : p.replace(/[A-Za-zÅÄÖåäö]{9,}/g, (w) => parts(w).map(hy1).join('\u00ad'))).join('');
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const maths = (node) => {
     if (window.renderMathInElement) {
