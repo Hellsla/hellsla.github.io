@@ -13,10 +13,7 @@ args = sys.argv[1:]
 SITE = ROOT / (args[0] if args and (ROOT / args[0]).is_dir() else ("site" if (ROOT / "site" / "FY9-valmentaja.html").is_file() else "preview"))
 TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "best-practice"]
 # (rule, page, reason): violations that are known and are not this check's to fix
-KNOWN = [
-    ("label-content-name-mismatch", None, "the site header's logo link (.brand): its label differs from its visible text; the shared header, outside the coach (reported in 76.5-G)"),
-    ("label", "pankki", "a bank task's answer option that holds only a formula: KaTeX's MathML may give a screen reader the name axe cannot see; not changed before a person has tried it with a screen reader (76.5-G, item 5)"),
-]
+KNOWN = []
 fails = 0
 
 

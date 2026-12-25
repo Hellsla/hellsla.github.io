@@ -388,6 +388,10 @@ jobs:
         run: python scripts/objectives.py && python scripts/test_objectives.py
       - name: every numeric exercise shows its model solution's rounded answer, and it agrees with the value the check accepts (teacher 2026-10-30)
         run: python scripts/answers_shown.py
+      - name: no internal marks in the texts a student reads, except the listed ones the courses still correct (external review 2026-12-25, item 28; work queue 110.9)
+        run: python scripts/internal_marks.py
+      - name: ids of lessons, exercises, activities, exam tasks, cards and simulations are unique and no exercise lacks a required field (external review 2026-12-25, QA-01, QA-02; work queue 110.9)
+        run: python scripts/inventory.py
       - name: Sovella itsenäisesti tasks (points, criteria, competencies, links, solutions, answers, translations) and their tests (teacher 2026-10-28)
         run: python scripts/practice.py check && python scripts/test_practice.py
       - name: the FY9 coach's task index (kertaus/FY9.json against the units, the index's fields and parity, minikoe budgets; work queue 11b PR 2)
