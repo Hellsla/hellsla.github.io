@@ -52,7 +52,7 @@ new p5((p) => {
 });
 """
 
-ACTIVITY = {"id": "exp-1", "intro": "x", "initial": {"h": 0}, "locked": [], "vary": "h", "units": {"h": "m"}, "names": {"h": "syvyys $h$"},
+ACTIVITY = {"id": "exp-1", "intro": "x", "initial": {"h": 0}, "locked": [], "vary": "h", "units": {"h": "m"}, "names": {"h": "syvyys $h$"}, "vary_decimals": 1,
             "measure": [{"key": "P", "label": "$P$ (kPa)", "decimals": 1}], "min": 2}
 
 
@@ -140,6 +140,7 @@ with sync_playwright() as pw, tempfile.TemporaryDirectory() as d:
         head = pg.eval_on_selector_all(".exp-table thead th", "t => t.map((x) => x.dataset.plain)")
         check(f"{lang} CSV: the headings are the table's, with quantity and unit", lines[1].split(sep) == head and "(m)" in head[0], lines[1])
         cells = pg.eval_on_selector_all(".exp-table tbody tr", "r => r.map((t) => [...t.children].map((c) => c.dataset.value))")
+        check(f"{lang}: the varied column has its own decimals (vary_decimals)", [r[0] for r in cells] == ["2,0", "4,5"], str(cells))
         rows = [l.split(sep) for l in lines[2:4]]
         check(f"{lang} CSV: the rows are the table's, decimal {dec!r}", rows == [[c.replace(",", dec) for c in r] for r in cells], f"{rows} {cells}")
         same = all(abs(float(r[0].replace(",", ".")) - s["h"]) < 0.05 and abs(float(r[1].replace(",", ".")) - s["P"]) <= 0.05 for r, s in zip(rows, states))

@@ -282,6 +282,8 @@ def validate(folder, inquiry, lesson_md):
                 if key in a and (not isinstance(a[key], dict) or not all(isinstance(v, str) for v in a[key].values())): errs.append(f"{path}.{key}: {{param: text}}")
             if "predict" in a: _check_predict(a, path, errs)
             if "export" in a: _check_export(a, path, errs)
+            if "vary_decimals" in a and (not isinstance(a["vary_decimals"], int) or isinstance(a["vary_decimals"], bool) or not 0 <= a["vary_decimals"] <= 6):
+                errs.append(f"{path}.vary_decimals: an integer 0-6, the decimals of the varied parameter in the table")
         elif t == "sim":
             for k, _ in SIM_INFO:
                 if k in a and (not isinstance(a[k], str) or not a[k].strip()): errs.append(f"{path}.{k}: markdown text")
@@ -587,6 +589,7 @@ def experiment_html(a, md, lid):
     cols = "".join(f'<th data-plain="{esc(plain_label(l))}">{tex_name(l)}</th>' for l in labels)   # data-plain: the heading in the exported table
     measure = json.dumps([m["key"] if isinstance(m, dict) else m for m in a["measure"]])
     places = {m["key"]: m["decimals"] for m in a["measure"] if isinstance(m, dict) and "decimals" in m}
+    if "vary_decimals" in a: places[a["vary"]] = a["vary_decimals"]   # the varied parameter's column (111.5: a count is "1", not "1,00")
     places_attr = f" data-decimals='{esc(json.dumps(places))}'" if places else ""
     pr, predict, result = a.get("predict"), "", ""
     if pr:   # the numeric prediction (work queue 53.1; inquiry.js part 3d): asked before the first measurement, compared under the table
