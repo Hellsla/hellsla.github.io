@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 6921fb433da40d98
+CONTENT-HASH: 4ad0e85a0311767e
 
 ## Blocking
 None.
 
 ## Polish
 - Carried from the earlier reports, outside this delta (C): k6 d) criteria 2 (timing) and 6 (wind is not steady) lie close to each other; k4 e) "Ero on todellinen vain, jos ..."; k1 j) radiation balance terms.
-- k4 e) criterion 2 says one cannot be sure that the difference is real; fi says it cannot be considered real. Physically equivalent.
+- k4 e) criterion 2 is worded differently from fi ("cannot be sure"); physically equivalent.
 
 ## Checked
-- Delta over the previous PASS (hash b65fde5f50d263f7). The git diff of tasks.json, solutions.md, answers.py and figures.py against that version shows one change: the "Hyväksytään myös" section of k6 is gone. The other tasks were not recomputed or judged again here.
-- The removal is right. k6 a) asks for the share of domestic production, and "Osuus lasketaan kulutuksesta" is listed under Yleisiä virheitä. The removed line accepted that same answer, so the solution contradicted itself. Its values (55 % and 7 %) also fell outside the task's answers 40.9 % and 7.8 %.
-- No other correct method is lost: the removed line described another quantity, not another way to the one asked. Nothing left in k6 refers to it. The rubric of a) still matches the question and sums to 4 p.
-- k6 recomputed from the table with my own script:
-  - production 13 700 MW at 3 and 11 600 MW at 18; shares 40.9 % and 7.8 %
-  - export 3500 MW at 3, import 500 MW at 9 and 1900 MW at 18
-  - 69.6 GWh a day, 4640 houses
-  - wind 23.7 TWh and nuclear 34.7 TWh a year
-
-  All agree with the solution, the rubric and answers.py.
+- Delta over the previous PASS (hash 6921fb433da40d98, commit 167bc2bec). The git diff of tasks.json, solutions.md and answers.py shows one change: in k3 the heating value of light fuel oil is 40.6 MJ/kg instead of 42.7 MJ/kg, with the numbers of part b that follow from it. Other tasks were not judged again.
+- k3 recomputed from the task text with my own formulas (useful heat 64 800 MJ):
+  - a) 4484 kg, unchanged (pellets only)
+  - b) 64 800 / (0.90 · 40.6) = 1773 kg, about 1800 kg; the rounded answer is within the 2 % tolerance, the old 1686 kg is not
+  - ratio of the heating values 2.39, of the masses 2.53, of the efficiencies 1.06; 2.39 · 1.06 = 2.53, so "2.4", "2.5" and "about 6 %" agree
+  - c) 8538 kg and 5328 kg, rightly unchanged: the emission is the factor (g/MJ) times the fuel energy (76 235 MJ and 72 000 MJ), and the heating value is not needed
+  - d) rests only on c) and has no number from the heating value
+- Task, answer, rubric, solution and answers.py agree; b) is still 3 p.
+- No old value is left in k3 (42.7 MJ/kg, 1686, 1690, 1700 kg, 2.5 for the heating values, 2.7 for the masses). The 42.7 in k2 is the grid energy in kWh, 38.4 / 0.90, and is right.

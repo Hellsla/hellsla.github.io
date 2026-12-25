@@ -285,7 +285,7 @@ Yhteiskunnallinen puoli (hinta, saatavuus, maankäyttö, turvallisuus) on mukana
 
 ## Kysymykset opettajalle
 
-0. Kevyen polttoöljyn lämpöarvo: fy2-4 ja fy2-5 käyttävät MAFY-taulukkoon merkittyä arvoa 40,6 MJ/kg, esimerkkikoe (k3) 42,7 MJ/kg. Arvio epäilee 40,6:ta. MAFY-riviä ei luettu uudelleen tänään. Arvolla 42,7 fy2-4-L1-09:n ja fy2-5:n tason 3 vastaukset muuttuisivat. Ehdotus: tarkista MAFY-rivi; yksi arvo koko kurssiin.
+0. Kevyen polttoöljyn lämpöarvo: **ratkaistu** (opettajan päätös 2026-12-25, koordinaattorin välittämänä, B 1031: ”Vaihda kokeen polttoöljyn lämpöarvoksi 40,6 MJ/kg”). Koe k3 käyttää nyt 40,6 MJ/kg kolmessa kielessä: b-kohdan massa 1773 kg ≈ 1800 kg (ennen 1686 kg), lämpöarvojen suhde ≈ 2,4 (ennen 2,5); c-kohdan päästöt eivät muutu (lasketaan polttoaineen energiasta).
 
 **fy2-1, fy2-2**
 
@@ -300,7 +300,7 @@ Katselmointia varten: energialajit-kuva on teacher-figures.tsv:ssä, ja aria-lab
 
 **fy2-5, fy2-6**
 
-1. fy2-5 (5-20, 5-23, 5-24): kevyen polttoöljyn H = 40,6 MJ/kg (merkitty MAFY). Arvion mukaan kevyt öljy on noin 42,7–43 ja 40–41 on raskaan alue. Ehdotus: tarkista MAFY-taulukon rivi; jos väärä, vastaukset (L3-01, L3-04c, L3-05) lasketaan uudelleen.
+1. fy2-5 (5-20, 5-23, 5-24): H = 40,6 MJ/kg pysyy (ks. kohta 0).
 2. fy2-6 6-19: annetaanko kulutus muodossa 11,0 GW (B 1027 estää muuttamasta ilman lupaa)? Silloin perustelu lyhenee.
 3. fy2-6 kuvavaihtoehto ydinvoimala: jäähdytystorni (Suomessa ei ole). Ehdotus: kuvake ilman tornia (piirroksen muutos).
 
@@ -356,7 +356,7 @@ Hain "vain vettä", "asiakkaille käytettiin", "kertaa pienemmäksi" ja "vety" c
 
 **Sovella ja koe**
 
-- Koe k3 käyttää kevyelle polttoöljylle 42,7 MJ/kg; arvion mukaan fy2-5:n tehtävät 5-20, 5-23, 5-24 käyttävät 40,6 MJ/kg (luvun tekijän tarkistettava MAFY-taulukosta).
+- Koe k3 käyttää kevyelle polttoöljylle 42,7 MJ/kg; arvion mukaan fy2-5:n tehtävät 5-20, 5-23, 5-24 käyttävät 40,6 MJ/kg (luvun tekijän tarkistettava MAFY-taulukosta). (Ratkaistu B 1031:llä: 40,6 koko kurssissa.)
 - `check_i18n.py` (koko repo) antoi ajohetkellä virheen content/en/FY2/fy2-7/exercises/solutions.md: "formulas differ from Finnish: -$256$" (toisen tekijän keskeneräinen muokkaus; tarkistettava).
 
 ## Todennäköiset, jotka muuttaisivat sisältöä (ei korjattu)
@@ -370,7 +370,7 @@ Hain "vain vettä", "asiakkaille käytettiin", "kertaa pienemmäksi" ja "vety" c
 
 **fy2-3, fy2-4**
 
-- fy2-4-L1-09: kevyen polttoöljyn H = 40,6 MJ/kg vaikuttaa matalalta (yleinen arvo noin 42,7). Arvolla 42,7 vastaus olisi 74,9 % eikä 78,8 % (toleranssin ulkopuolella). Sama arvo fy2-5:ssä (L2/L3-tehtävät). MAFY-taulukko pitää tarkistaa.
+- fy2-4-L1-09: kevyen polttoöljyn H = 40,6 MJ/kg vaikuttaa matalalta (yleinen arvo noin 42,7). Arvolla 42,7 vastaus olisi 74,9 % eikä 78,8 % (toleranssin ulkopuolella). Sama arvo fy2-5:ssä (L2/L3-tehtävät). MAFY-taulukko pitää tarkistaa. (Ratkaistu B 1031:llä: 40,6 koko kurssissa.)
 - fy2-3-L3-04: "säätövoiman teho vähintään" ei määräydy, kun vaje katetaan myös tuonnilla. Ehdotus: kysy tuonnin ja säätövoiman yhteistehoa.
 - fy2-3-L1-04:n ratkaisu paljastaa L1-10:n vastauksen (sama kuva, B:n teho ja suhde).
 - fy2-3-L2-03: "Yksiköiden pitää olla jouleja ja sekunteja" on liian vahva (myös kWh/h käy).

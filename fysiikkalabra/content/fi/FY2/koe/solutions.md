@@ -108,7 +108,7 @@ $$
 **Järkevyys:** Noin $12\,\text{kg}$ päivässä on muutaman pellettisäkin luokkaa viikossa, mikä on omakotitalolle uskottava.
 
 ### b)
-**Annettu:** $E_\text{hyöty} = 18\,000\,\text{kWh}$, $\eta = 0{,}90$, $H = 42{,}7\,\text{MJ/kg}$
+**Annettu:** $E_\text{hyöty} = 18\,000\,\text{kWh}$, $\eta = 0{,}90$, $H = 40{,}6\,\text{MJ/kg}$
 **Kysytty:** öljyn massa ja selitys massojen erolle
 **Periaate:** Sama periaate kuin a-kohdassa.
 **Kaava:** $$
@@ -119,9 +119,9 @@ m &= \dfrac{E_\text{hyöty}}{\eta H}
 \end{aligned}
 $$
 **Muunnokset:** $E_\text{hyöty} = 18\,000 \cdot 3{,}6\,\text{MJ} = 64\,800\,\text{MJ}$
-**Sijoitus:** $m = \dfrac{64\,800\,\text{MJ}}{0{,}90 \cdot 42{,}7\,\tfrac{\text{MJ}}{\text{kg}}} \approx 1690\,\text{kg}$
-**Vastaus:** Öljyä tarvitaan noin $1700\,\text{kg}$ vuodessa. Öljyä tarvitaan alle puolet pellettien massasta pääosin siksi, että öljyn lämpöarvo on noin $2{,}5$-kertainen pellettien lämpöarvoon verrattuna. Hyötysuhteiden ero ($90\,\%$ ja $85\,\%$) vaikuttaa vain noin $6\,\%$.
-**Järkevyys:** Massojen suhde $\tfrac{4480}{1690} \approx 2{,}7$ on lähellä lämpöarvojen suhdetta $2{,}5$, kuten pitääkin.
+**Sijoitus:** $m = \dfrac{64\,800\,\text{MJ}}{0{,}90 \cdot 40{,}6\,\tfrac{\text{MJ}}{\text{kg}}} \approx 1770\,\text{kg}$
+**Vastaus:** Öljyä tarvitaan noin $1800\,\text{kg}$ vuodessa. Öljyä tarvitaan alle puolet pellettien massasta pääosin siksi, että öljyn lämpöarvo on noin $2{,}4$-kertainen pellettien lämpöarvoon verrattuna. Hyötysuhteiden ero ($90\,\%$ ja $85\,\%$) vaikuttaa vain noin $6\,\%$.
+**Järkevyys:** Massojen suhde $\tfrac{4480}{1770} \approx 2{,}5$ on lähellä lämpöarvojen suhdetta $2{,}4$, kuten pitääkin.
 
 ### c)
 **Annettu:** talon lämmöntarve $E_\text{hyöty} = 18\,000\,\text{kWh}$, hyötysuhteet $\eta_\text{p} = 0{,}85$ ja $\eta_\text{ö} = 0{,}90$; päästökertoimet $e_\text{p} = 112\,\text{g/MJ}$ ja $e_\text{ö} = 74\,\text{g/MJ}$

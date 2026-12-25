@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: a183ae5a76fe2f16
+CONTENT-HASH: 27dc2aff7cb1f68d
 
-Delta over the previous PASS (9f3abd85fe78d62e): only the "Also accepted" section of fy2-k6 was removed from solutions.md (git diff; the base reproduces the previous hash). The packet says full; by the caller's instruction only this change was judged. The k6 solution now ends with "Common mistakes" and task 7 follows cleanly, with no empty heading or gap.
+Delta over the previous PASS (a183ae5a76fe2f16, commit 167bc2bec): only the fy2-k3 numbers and ratio sentences changed (heating value of oil 40.6 MJ/kg). Only this was judged, by the caller's instruction.
 
 ## Blocking
 - none
@@ -10,8 +10,8 @@ Delta over the previous PASS (9f3abd85fe78d62e): only the "Also accepted" sectio
 - none
 
 ## Checked
-- screenshot.py captures only Finnish here, so I captured preview/en myself (solutions open) at 390 and 1280 px: end of k6 and start of task 7.
-- No horizontal overflow and no KaTeX errors on the page at either width.
+- Own 390 px crops of k3: task text, part b solution and reasonableness, b result tick row; 1280 px part b solution. No overflow, no KaTeX errors.
+- Source diff: 40.6 MJ/kg, 1770/1800 kg, ratios 2.4 and 2.5 shown consistently; no old values left.
 - The rest of the exam was not re-viewed.
 
 ## Scores

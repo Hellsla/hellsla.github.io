@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 3b3e6529df635d71
+CONTENT-HASH: 2f0eb3d4f571bed8
 
-Delta over the previous PASS (252d29ceb033cf63): only the "Hyväksytään myös" section of fy2-k6 was removed from solutions.md (git diff; the base reproduces the previous hash). The packet says full; by the caller's instruction only this change was judged. The k6 solution now ends with "Yleisiä virheitä" and task 7 follows cleanly, with no empty heading or gap. The k3 "Hyväksytään myös" section is untouched.
+Delta over the previous PASS (3b3e6529df635d71, commit 167bc2bec): only the fy2-k3 numbers and ratio sentences changed (heating value of oil 40,6 MJ/kg). Only this was judged, by the caller's instruction.
 
 ## Blocking
 - none
@@ -10,8 +10,9 @@ Delta over the previous PASS (252d29ceb033cf63): only the "Hyväksytään myös"
 - [Minor] tasks.json fy2-k6 c tick row (carried) — "loppu vaje" is a split compound — "loppuvaje".
 
 ## Checked
-- Current Finnish captures: contact-4, page-390-43 (end of k6, start of task 7), contact-12 (1280 px), fig-1-390.
-- The other captures were not re-opened.
+- Own 390 px crops of k3: task text, part b solution and reasonableness, b result tick row; 1280 px part b solution. No overflow, no KaTeX errors.
+- Source diff: 40,6 MJ/kg, 1770/1800 kg, ratios 2,4 and 2,5 shown consistently; no old values left.
+- The rest of the exam was not re-viewed.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
