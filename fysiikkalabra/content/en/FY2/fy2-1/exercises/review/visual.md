@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9941d36b7e6db6a7
+CONTENT-HASH: deb39f92d1b0a4d3
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: own 390 px renders of the built preview, tasks 1-3 and 1-19 (both uses of kitka-pylvaat), answers and solutions opened.
-- "Green potential-energy bar" in the 1-3 solution matches the figure; skater's blue shirt no longer shares the bar colour.
+- Delta: own 390 px render of task 1-11 from the built preview, $10^7\,\text{J}$ chosen and submitted, answer and solution opened: new feedback wraps inside the card, KaTeX renders, no overflow.
+- contact-6 (level 1 at 1280 px, every solution open): task 1-11 and surroundings, layout intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

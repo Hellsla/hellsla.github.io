@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fa0071cb7a928a6c
+CONTENT-HASH: 2d199f26dd7708f4
 
 ## Blocking
 None.
@@ -8,9 +8,8 @@ None.
 None.
 
 ## Checked
-- Delta judged: the intros of experiments 1 and 2, the conclusion's prompt and one criterion.
-- Simulation output is now called readouts, not measurements: right, and it agrees with the model answer (values of the model from rated powers).
-- The setups are unchanged: only t_B (experiment 1) or t_A (experiment 2) varies; three usage times still cover smaller, greater and equal energy.
-- Recomputed: 1800 W · 300 s = 540 kJ; 540 kJ : 10 W = 900 min = 15 h; 10 W · 24 h = 864 kJ.
-- The changed criterion asks only for what the prompt asks.
+- Delta judged: the intro of experiment 1 only; the three usage times (smaller, greater, equal energy) are the same three cases as before.
+- "Yhtä suuri" is compared with E_A, as the experiment's question needs.
+- Setup agrees with the intro: A, t_A = 5 min and B locked, only t_B varies, min 3 rows, E_A and E_B recorded.
+- Recomputed: 1800 W · 300 s = 540 kJ; 540 kJ : 10 W = 54 000 s = 900 min = 15 h, as in the answer, hints, mistakes and solution.
 - Hash the same at the start and the end.

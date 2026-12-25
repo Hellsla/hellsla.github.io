@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e79f21f8173efe1f
+CONTENT-HASH: e62784cbb25d4caf
 
 ## Blocking
 - none
 
 ## Polish
-- content/fi-easy/FY2/fy2-3/inquiry.json:89 — "käyttöajalla. Ensimmäisessä …" sijamuoto ei sovi yhteen — "Ensimmäisellä käyttöajalla lampun energia $E_\text{B}$ on pienempi kuin kuivaimen energia $E_\text{A}$. Toisella se on suurempi. Kolmannella ne ovat yhtä suuret."
+- none
 
 ## Checked
-- Delta: "simulaation lukemat" korvaa sanan "mittaukset" kokeissa, johtopäätöksen ohjeessa ja kriteerissä.
-- Ohje, kriteeri ja mallivastaus ovat johdonmukaisia; vastausta ei paljasteta aiemmin.
+- Diff only: Koe 1 intro sentence reworded; earlier case-agreement finding resolved.
+- The three required readings (smaller, larger, equal) are unchanged; the answer (15 h) is not disclosed; only the lamp time varies.
+- Intro agrees with the numeric question that follows it.
