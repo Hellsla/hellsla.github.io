@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7090506054a65c4c
+CONTENT-HASH: 4afc69a4d84a0407
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] sim canvas — the ground line strikes through the h-axis tick "0" (390 and 1280 px) — lift the label.
+- [Minor] inquiry.json howto — "normaali on puolet hitaampi" is ambiguous — "normaali näyttää liikkeen puolet hitaampana".
+- [Minor] lesson.md, potential energy — "FY5:n gravitaatiossa" reads as shorthand — "FY5-moduulissa gravitaation yhteydessä".
 
 ## Checked
-- Delta: opening-question feedback, 60 km/h transfer task (hints, solution, mistake feedback).
-- contact-1.png; own 390 px captures of the opening feedback, the whole transfer card and the split mistake feedback: the unit and period show in full, nothing clipped, no overflow or KaTeX errors.
+- batch delta review: contact-1, sim-390, sim-1280, fig-4-390 (darker orange labels), fig-row-1280; text changes read from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
