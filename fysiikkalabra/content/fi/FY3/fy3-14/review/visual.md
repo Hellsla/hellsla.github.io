@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 53761fb6b993f134
+CONTENT-HASH: 0cee27145aaca27c
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- batch delta review: sim-390, figures 1-5 at 390 px, fig-row-1280; other changed text judged from the diff (captures match the hash). Re-shot after the mid-review commit added a sentence to the Johtopäätös prompt; new stage-tutki-390 and sim-390 opened.
+- batch delta review: own 390 px captures of the opened Käyttöohje/How to use, calculation box, Hint 1 and the edited Teoria paragraph; packet captures sim-390, fig-5-390, fig-row-1280. Changed sentences read naturally, KaTeX renders, nothing clipped, no overflow at 390 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

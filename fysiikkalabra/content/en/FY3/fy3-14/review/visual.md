@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5dbc6808fa4fcb02
+CONTENT-HASH: 18eae900b2cd486b
 
 ## Blocking
+(none)
 
 ## Polish
-- None.
+- [Minor] lesson.md, graph paragraph — "at 0 °C" and "at 20 °C" are plain text (untouched wording) — write $0\,{}^\circ\text{C}$ and $20\,{}^\circ\text{C}$ at the next edit.
 
 ## Checked
-batch delta review: sim-390, figures 1–5, open-ennusta-1280, opened conclusion (390); the sim's mixed end states were not captured.
+- batch delta review: own 390 px captures of the opened Käyttöohje/How to use, calculation box, Hint 1 and the edited Teoria paragraph; packet capture sim-390. Changed sentences are clear English, KaTeX renders, nothing clipped, no overflow at 390 px.
+
+## Scores
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4
