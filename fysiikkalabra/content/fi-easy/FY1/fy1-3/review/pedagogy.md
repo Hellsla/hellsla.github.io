@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 9b28c2b01c40ed07
+CONTENT-HASH: 9d46706f8523b2d9
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY1/fy1-3/inquiry.json:87 — "Mihin suuntaan keskiarvo asettuu" asks for a direction, but the options are places; write "Mihin keskiarvo asettuu oikeaan aikaan nähden".
+- content/fi-easy/FY1/fy1-3/inquiry.json:87 — carried over: "Mihin suuntaan keskiarvo asettuu" asks for a direction, but the options are places.
 
 ## Checked
-- Full review: lesson, inquiry and exit ticket read; translations match the Finnish in content and correct flags.
-- "Simulated measurements" wording and "simulaation 40 mittausta eivät" agree across the three languages.
-- Sim change (true-time dashes drawn over the mean line): both lines visible at n = 40 when they coincide (fi preview, 390 px).
-- Predictions precede evidence; experiments 1 and 2 lock the errors and can refute them.
-- Path, staged example, figure placement and transfer task support the slot goals.
+- batch delta review: third decimal in the difference-from-true column lets the small but nonzero n = 40 difference show, consistent with feedback ("under 0.01 s", -0.22 s); no disclosure, column label unchanged.
