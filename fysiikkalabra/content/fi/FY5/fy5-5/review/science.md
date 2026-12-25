@@ -1,10 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3370db463a0020a6
+CONTENT-HASH: 658fe20990412322
 
 ## Blocking
 
 ## Polish
-- inquiry.json `etsi-virhe` (title "Syventävä: Etsi virhe"), kalvot.json:14 and ten tasks in exercises.json ("Syventävä tehtävä.") still mark field strength as extension, while the edited theory and summary now teach g = γM/r² as core. One status everywhere: remove those marks, or restore the theory's. The course slot also says "gravitaatiokentän voimakkuus syventävänä (opettaja 2026-11-15)". No physics is wrong.
+- meta.json `goals` — lists "painovoima ja gravitaatiokentän voimakkuus" without the extension status that the course slot gives ("syventävänä (opettaja 2026-11-15)") — use the slot's wording.
 
 ## Checked
-- batch delta review: recomputed koe 1 83,4 and 250 µN, a = 41,7 and 8,34 nm/s²; koe 2 742, 185, 82,4 and 66,7 µN, F r² = 6674 µN·m². "Mallissa käy toisin / juuri näin" sits on the right options, one correct option each; the new request in the conclusion matches its criterion and model answer; the summary's g = γM/r² is right as the free-fall acceleration.
+- Scope: field strength is not among FY5's central contents (gravitaatiolaki ja planetaarinen liike), and the slot marks it as extension; the new paragraph in lesson.md says so correctly.
+- The paragraph names the right two subsections: *Gravitaatiokentän voimakkuus* and *Kenttä eri taivaankappaleilla*.
+- Its core statement (weight at the Earth's surface is the gravitational force on the body) agrees with the section's opening paragraph and the summary.
+- The unmarked derivation g = γM/R² from mg = γMm/R² stands before the marked part as free-fall acceleration; no conflict with the marks.
+- inquiry.json: the field-strength goal is in `deepen`, not in the core `learn` list; consistent with the marks.
+- Summary line: g = γM/r² as the acceleration of a freely falling body, unit m/s², is right.
+- The previous report's mismatch is resolved for the theory and summary: they now agree with `etsi-virhe` and kalvot.json:14, both "Syventävä".
+- Recomputed the marked table from its rounded data, and g at 300 km (8,93 m/s²): agree with the text within the rounding it states.
