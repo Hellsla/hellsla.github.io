@@ -541,7 +541,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Laske keittimen hyötysuhde.",
+     "text": "Laske keittimen hyötysuhde. Mihin loppuosa energiasta menee?",
      "answer": {
       "value": 47.7,
       "unit": "%",
@@ -714,7 +714,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Verkko ulottuu mäelle, jonka kohdalla putki on $35{,}0\\,\\text{m}$ pumppaamoa ylempänä. Kuinka suuri on veden paine siellä, kun vesi on levossa?",
+     "text": "Verkko ulottuu mäelle, jonka kohdalla putki on $35{,}0\\,\\text{m}$ pumppaamoa ylempänä. Kuinka suuri on veden paine siellä, kun vesi on levossa? Kiehuuko vesi siellä?",
      "answer": {
       "value": 325,
       "unit": "kPa",
@@ -996,7 +996,7 @@
        "detail": "$P \\approx 2{,}4\\,\\text{kW}$."
       },
       {
-       "text": "Kirjoitin, että eniten lämpöä johtuu seinien kautta mutta ikkunoista lähes yhtä paljon, koska niiden U-arvo on viisinkertainen, vaikka ala on vain seitsemäsosa.",
+       "text": "Kirjoitin, että eniten lämpöä johtuu ulkoseinien kautta.",
        "tag": "communication",
        "points": 1
       }
@@ -1151,7 +1151,7 @@
        "points": 1
       },
       {
-       "text": "Kirjoitin lisäksi, että Suomessa suurin osa sähköstä tuotetaan ydin-, vesi- ja tuulivoimalla, joten lämpöpumpun todelliset päästöt ovat paljon pienemmät.",
+       "text": "Kirjoitin, että päästöt ovat lähes samat, koska lämpöpumppu saa suurimman osan lämmöstä maasta, mikä korvaa lauhdevoimalaitoksen suuren hukkalämmön.",
        "tag": "communication",
        "points": 1
       }

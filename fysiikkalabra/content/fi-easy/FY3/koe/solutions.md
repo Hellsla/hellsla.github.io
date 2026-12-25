@@ -244,11 +244,11 @@ $\eta_\text{min} = \dfrac{922\,\text{kJ}}{0{,}044\,\text{kg} \cdot 46\,000\,\tfr
 **Periaate:** Syöty lumi lämpenee ja sulaa elimistön lämmöllä samalla tavalla kuin kattilassa. Suurin osa energiasta kuluu sulamiseen.
 **Mallivastaus:** Kun lunta syödään, elimistön pitää antaa energiaa. Energia lämmittää lumen nollaan asteeseen, sulattaa sen ja lämmittää syntyneen veden ruumiinlämpöön $37\,{}^\circ\text{C}$. Sulaminen vaatii näistä vaiheista eniten energiaa, vaikka lumen lämpötila ei muutu sulamisen aikana. Puolen kilogramman lumimäärään kuluu energiaa kolmessa vaiheessa (jään ominaislämpökapasiteetti $2{,}09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$, ominaissulamislämpö $333\,\tfrac{\text{kJ}}{\text{kg}}$, veden ominaislämpökapasiteetti $4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$):
 
-$Q_1 = 2{,}09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0{,}50\,\text{kg} \cdot 8{,}0\,\text{K} \approx 8\,\text{kJ}$
+$Q_1 = c_\text{j}m\,\Delta T_1 = 2{,}09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0{,}50\,\text{kg} \cdot 8{,}0\,\text{K} \approx 8\,\text{kJ}$
 
 $Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0{,}50\,\text{kg} \approx 167\,\text{kJ}$
 
-$Q_3 = 4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0{,}50\,\text{kg} \cdot 37\,\text{K} \approx 78\,\text{kJ}$
+$Q_3 = c_\text{v}m\,\Delta T_2 = 4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0{,}50\,\text{kg} \cdot 37\,\text{K} \approx 78\,\text{kJ}$
 
 Yhteensä energiaa kuluu noin $250\,\text{kJ}$, eli noin puolet banaanin ravintoenergiasta. Pakkasessa keho tarvitsee energiansa pysyäkseen lämpimänä. Siksi lumen syöminen jäähdyttää kehoa ja altistaa paleltumiselle. Tämän vuoksi lumi sulatetaan keittimellä.
 
