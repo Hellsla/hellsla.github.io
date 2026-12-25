@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 682ad986140510ba
+CONTENT-HASH: 270e7c3d8490c7c8
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: inquiry.json "aineisto" solution, new Voimakuvio step. Numbers: G = N = 1.00 kg · 9.81 m/s² = 9.81 N, F = F_μ = 3.5 N (table row 1.00 kg), net force zero, a = 0, as constant velocity requires; μ recomputed 0.347, 0.357, 0.347, 0.352, mean 0.350. Diagram rendered: only the four forces on the block, weight from the centre, normal force from the contact surface, pull right, friction left from the bottom corner, opposite arrows equal in length, and the figure states that horizontal and vertical forces have different scales. Names and axes match the text, the equations F − μN = 0 and N − mg = 0, and the Finnish original. No choice task changed.
+- delta, inquiry.json:275 (table head): the mass row is now said to be the block and the weights together; this is the mass that N = mg and μ = F/(mg) need, so the change removes an ambiguity in the data.
+- delta, inquiry.json:293 (Voimakuvio): the object is the block and the weights on it as one rectangle. The contact force between them is then internal and rightly not drawn; the diagram's G = N = 9.81 N is the whole 1.00 kg, F = F_μ = 3.5 N, net force zero, a = 0.
+- Recomputed: μ = 0.347, 0.357, 0.347, 0.352, mean 0.350; the stored answer 0.3504, the hints and the solution agree with the clarified mass.
+- Same meaning as the Finnish original. No other text, number or figure changed.

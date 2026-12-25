@@ -1,21 +1,22 @@
 VERDICT: FAIL
-CONTENT-HASH: 69cbb8a12e0bbc1b
+CONTENT-HASH: 18fc366f5099614c
 
 ## Blocking
-- assets/sims/fy4/fy4-17/sim.js:217 — The force scale is `D.len / max(G, ρ_neste·V·g)`, so it changes with the cube's material. In Koe 1 the same 9,81 N noste arrow is long for mänty and about one seventh as long for teräs. The student sees noste shrink when switching to steel, which reinforces the misconception the experiment should refute. — Make the scale independent of the material, for example `D.len / (max(7800, P.neste)·V·g)` with a longer `D.len` if needed, so that equal forces have equal arrows across all materials in a comparison. Check at 390 px that the pine arrows stay readable.
+- assets/sims/fy4/fy4-17/sim.js:217 — The material-independent scale (7800·V·g across 130/160 units) makes most force arrows unreadable. At 390 px, held pine (Koe 1) shows G and F_p as dots and noste as a stub of a few pixels; birch and pine in Koe 2 are the same. At 1280 px, pine G is about 7 px. The force diagram the lesson asks students to read shows nothing for the light materials. — Keep one scale per volume for all materials, but make small forces legible (pine G at least about 25 CSS px at 390 px). For example, use `S = D.len / (2700·V·g)`, and draw arrows that do not fit with a visible break mark so a cut arrow is not read as a true length.
+- assets/sims/fy4/fy4-17/sim.js:217 — `Math.max(7800, P.neste)` changes the scale when the liquid is mercury. In Koe 4 the steel cube's G arrow shrinks by over 40 % on switching from water to mercury although G stays 76,5 N. That supports the distractor "paino on elohopeassa pienempi". — Remove `P.neste` from the scale, and mark any arrow that does not fit as above.
 
 ## Polish
-- content/fi/FY4/fy4-17/inquiry.json:113 — "veden alla ... kunnes se on kokonaan veden alla" is hard to follow. Suggest: "Alumiinikuutiota pidetään tangolla kokonaan veden alla. Miten noste muuttuu, kun kuutiota työnnetään syvemmälle?"
-- content/fi/FY4/fy4-17/inquiry.json:465 — "koko kuution upottaessa" is ungrammatical. Suggest: "kun koko kuutio on upoksissa, noste olisi $133\,\text{N}$".
-- content/fi/FY4/fy4-17/inquiry.json:589 — Laskutehtävä repeats the worked example (floating wooden cube, mass given, find the submerged volume). A new direction, such as finding the mass from the submerged volume, would test transfer.
-- assets/sims/fy4/fy4-17/sim.js — The simulation computes noste from ρVg, and the syrjäytetty water's weight is never shown. The claim "noste = syrjäytetyn veden paino" therefore rests on theory. A sentence in Johtopäätös or Mallin oletukset could say so.
+- content/fi/FY4/fy4-17/inquiry.json:113 — The prompt is hard to follow. Suggest: "Alumiinikuutiota pidetään tangolla kokonaan veden alla. Miten noste muuttuu, kun kuutio työnnetään syvemmälle?"
+- content/fi/FY4/fy4-17/inquiry.json:465 (exp-4 mercury feedback) — "koko kuution upottaessa" is ungrammatical. Suggest: "kun koko kuutio on upoksissa, noste olisi $133\,\text{N}$".
+- content/fi/FY4/fy4-17/inquiry.json:594 — Laskutehtävä is close to the worked example (floating wooden cube, mass given, submerged volume). Asking for the mass from the submerged volume would test more.
 
 ## Checked
-- Learning path from pressure difference to Arkhimedes to floating; opening question answered (ship, steel ball); slot goals covered, air included.
-- Predictions come before evidence and the experiments can refute them; variables locked; per-option feedback repairs the misconceptions.
-- Theory figures sit beside their text and are legible at 390 and 1280 px.
-- Worked example is staged, symbolic first, FBD before equations.
+- Path from pressure difference to Arkhimedes to floating; opening question answered; slot goals covered, air included.
+- Predictions precede evidence; experiments can refute them; variables locked; option feedback repairs misconceptions.
+- Steel and pine noste arrows are now equal in Koe 1 (previous finding fixed in that respect).
+- Theory figures sit beside their text and are legible.
+- Worked example staged, symbolic first, force diagram before equations.
 - fbd plan: identify (check-1), equations, draw (check-3); each distractor has one error that its feedback names.
 - Exit ticket tests the core idea.
-- Simulation controls and readout usable at 390 px; steel held and mercury float tried in preview.
+- Simulation tried in preview at 390 and 1280 px (held pine, steel, steel in mercury).
 - Exercise set not judged (reviewed separately).
