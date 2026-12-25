@@ -16,7 +16,7 @@
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten energia saadaan jouleina. Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $E_\text{p} = 1000\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 24{,}0\,\text{m} = 235\,440\,\text{J} \approx 235\,\text{kJ}$
 **Vastaus:** $235\,\text{kJ}$. Vastauksessa on kolme merkitsevää numeroa, koska korkeusero $24{,}0\,\text{m}$ on annettu kolmella numerolla.
-**Järkevyys:** Arvio $$\begin{aligned} &1000\,\text{kg} \cdot 10\,\text{m/s}^2 \cdot 24\,\text{m} \\ &= 240\,\text{kJ} \end{aligned}$$ on lähellä tulosta. Jos sekunnissa putoaa satoja kuutiometrejä, teho on satoja kertoja $235\,\text{kW}$. Se on kymmeniä tai satoja megawatteja, kuten suurissa vesivoimaloissa.
+**Järkevyys:** Arvio $$\begin{aligned} &1000\,\text{kg} \cdot 10\,\text{m/s}^2 \cdot 24\,\text{m} \\ &= 240\,\text{kJ} \end{aligned}$$ on lähellä tulosta. Jos sekunnissa putoaa satoja kuutiometrejä, teho on satoja kertoja $235\,\text{kW}$. Se on kymmeniä megawatteja tai jopa yli sata megawattia, kuten suurissa vesivoimaloissa.
 
 ## fy4-15-L1-03
 **Annettu:** turbiiniin virtaavan veden teho $P_\text{o} = 50{,}0\,\text{MW}$, sähköteho $P_\text{a} = 46{,}0\,\text{MW}$

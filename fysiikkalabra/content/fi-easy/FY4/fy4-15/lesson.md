@@ -24,7 +24,7 @@ Vesi- ja tuulivoimala eivät tee energiaa tyhjästä. Ne muuttavat veden tai ilm
 </svg>
 
 ### Teho kertoo energiaa sekunnissa
-Voimalaa kuvataan sen teholla. Teho kertoo, kuinka paljon energiaa voimala muuntaa sekunnissa. Yksi kuutiometri vettä on $1000\,\text{kg}$. Kun se putoaa Imatran putouskorkeuden $24\,\text{m}$, sen potentiaalienergiaa vapautuu $mgh \approx 235\,\text{kJ}$. Jos turbiinien läpi virtaa sekunnissa satoja kuutiometrejä, teho on satoja megawatteja. Teho kasvaa siis kahdesta syystä. Se kasvaa, kun sekunnissa putoaa enemmän vettä. Se kasvaa myös, kun vesi putoaa korkeammalta. Vuoksen vesi virtaa ensin Tainionkosken ja sitten Imatran voimalaitoksen läpi. Siksi virtaama eli sekunnissa virtaava vesimäärä on molemmissa sama. Imatran putouskorkeus on noin kolme kertaa suurempi, ja niin on sen tehokin.
+Voimalaa kuvataan sen teholla. Teho kertoo, kuinka paljon energiaa voimala muuntaa sekunnissa. Yksi kuutiometri vettä on $1000\,\text{kg}$. Kun se putoaa Imatran putouskorkeuden $24\,\text{m}$, sen potentiaalienergiaa vapautuu $mgh \approx 235\,\text{kJ}$. Jos turbiinien läpi virtaa sekunnissa satoja kuutiometrejä, teho on kymmeniä megawatteja tai jopa yli sata megawattia. Teho kasvaa siis kahdesta syystä. Se kasvaa, kun sekunnissa putoaa enemmän vettä. Se kasvaa myös, kun vesi putoaa korkeammalta. Vuoksen vesi virtaa ensin Tainionkosken ja sitten Imatran voimalaitoksen läpi. Siksi virtaama eli sekunnissa virtaava vesimäärä on molemmissa sama. Imatran putouskorkeus on noin kolme kertaa suurempi, ja niin on sen tehokin.
 
 ```pysahdy
 Kaksi voimalaa saa yhtä paljon vettä sekunnissa. Toisen putouskorkeus on kaksi kertaa suurempi. Kumman teho on suurempi ja kuinka paljon?
@@ -228,4 +228,4 @@ Usein ajatellaan, että voimala tuottaa energiaa. Voimala vain muuntaa energiaa.
 - Hyötysuhde $\eta = \tfrac{P_\text{a}}{P_\text{o}}$ on enintään $100\,\%$. Suuren vesivoimalan hyötysuhde on noin $90\,\%$ ja tuulivoimalan alle $50\,\%$.
 - Vesivoimalan teho on $P = \eta\rho Q g h$. Se on verrannollinen virtaamaan ja putouskorkeuteen.
 - Tuulivoimalan teho on $P = \tfrac{1}{2}\eta\rho A v^3$. Kun hyötysuhde pysyy suunnilleen samana, kaksinkertainen tuulen nopeus antaa noin kahdeksankertaisen tehon, kunnes voimala saavuttaa nimellistehonsa. Hyvin voimakkaassa tuulessa voimala pysäytetään.
-- Energia on teho kertaa aika, $E = Pt$.
+- Energia on teho kertaa aika, $E = Pt$, kun teho on vakio tai $P$ on ajan keskiteho.

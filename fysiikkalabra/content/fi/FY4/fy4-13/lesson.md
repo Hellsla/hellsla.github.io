@@ -297,6 +297,6 @@ Toinen virhe on pitää voimia $\overline{T}_1$ ja $\overline{T}_2$ voimana ja v
 ## Tiivistelmä
 - Langalla tai väkipyörän yli kytketyillä kappaleilla on kummallakin oma voimakuvio ja oma liikeyhtälö $\Sigma F = ma$, ja positiivinen suunta valitaan kappaleelle kiihtyvyyden suuntaan tai oletetaan, jos suuntaa ei tiedetä: negatiivinen ratkaisu kertoo, että kiihtyvyys on vastakkainen.
 - Kevyt, venymätön lanka ja kevyt, kitkaton, paikallaan oleva väkipyörä antavat kappaleille saman kiihtyvyyden suuruuden $a$ ja samansuuruiset jännitysvoimat $T_1 = T_2 = T$.
-- Kärrylle ja riippuvalle punnukselle $a = \frac{m_2}{m_1 + m_2}\,g$ ja $T = \frac{m_1 m_2}{m_1 + m_2}\,g$. Kahdelle riippuvalle kappaleelle $a = \frac{m_2 - m_1}{m_1 + m_2}\,g$ ja $T = \frac{2 m_1 m_2}{m_1 + m_2}\,g$.
+- Kärrylle ja riippuvalle punnukselle, kun pöydän kitka ja ilmanvastus jätetään huomiotta, $a = \frac{m_2}{m_1 + m_2}\,g$ ja $T = \frac{m_1 m_2}{m_1 + m_2}\,g$. Kahdelle riippuvalle kappaleelle $a = \frac{m_2 - m_1}{m_1 + m_2}\,g$ ja $T = \frac{2 m_1 m_2}{m_1 + m_2}\,g$.
 - Kiihtyvän riippuvan kappaleen jännitysvoima ei ole sen paino: kärryn ja punnuksen tapauksessa $T < m_2 g$, ja kahdella riippuvalla kappaleella $T$ on painojen välissä.
 - Jännitysvoimat $\overline{T}_1$ ja $\overline{T}_2$ vaikuttavat eri kappaleisiin eivätkä ole voima ja vastavoima.

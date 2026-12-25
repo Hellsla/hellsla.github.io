@@ -18,7 +18,7 @@ Jarrut hidastavat pyörien pyörimistä, mutta autoa hidastaa tie. Vaakasuoralla
   <image href="pics/fy4/fy4-11-jarrutus.webp" x="1.2" y="1.2" width="597" height="338.3" preserveAspectRatio="none"/>
   <foreignObject x="77.5" y="9.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{tilannekuva}$</div></foreignObject>
   <foreignObject x="205.5" y="91.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
-  <foreignObject x="97.5" y="47.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="97.5" y="47.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#b84700">$\overline{a}$</div></foreignObject>
   <foreignObject x="383.5" y="9.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{voimakuvio}$</div></foreignObject>
   <foreignObject x="475.5" y="230" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <foreignObject x="503.5" y="107" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
@@ -59,7 +59,7 @@ Reaktiomatka on suoraan verrannollinen nopeuteen. Kun nopeus on kaksinkertainen,
   <rect x="60" y="124" width="90.5" height="12" fill="#2b8a3e" stroke="#1f2933" stroke-width="1.5"/>
   <rect x="150.5" y="124" width="69.5" height="12" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
   <foreignObject x="88.5" y="139.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$s_\text{r}$</div></foreignObject>
-  <foreignObject x="168.5" y="139.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#b8622d">$s_\text{j}$</div></foreignObject>
+  <foreignObject x="168.5" y="139.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#9c4f22">$s_\text{j}$</div></foreignObject>
   <foreignObject x="16" y="181.5" width="274" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$v_0 = 100\,\text{km/h}:\ s_\text{p} = 70{,}6\,\text{m}$</div></foreignObject>
   <rect x="16" y="260" width="568" height="24" fill="#6c757d"/>
   <line x1="16" y1="260" x2="584" y2="260" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
@@ -81,7 +81,7 @@ Reaktiomatka on suoraan verrannollinen nopeuteen. Kun nopeus on kaksinkertainen,
   <rect x="60" y="294" width="180.5" height="12" fill="#2b8a3e" stroke="#1f2933" stroke-width="1.5"/>
   <rect x="240.5" y="294" width="278.5" height="12" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
   <foreignObject x="134" y="309.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$s_\text{r}$</div></foreignObject>
-  <foreignObject x="363.5" y="309.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#b8622d">$s_\text{j}$</div></foreignObject>
+  <foreignObject x="363.5" y="309.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#9c4f22">$s_\text{j}$</div></foreignObject>
   <line x1="60" y1="364" x2="547.5" y2="364" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <line x1="60" y1="364" x2="60" y2="356" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="50" y="367.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
@@ -153,7 +153,7 @@ Jos este on lähempänä kuin pysähtymismatka, auto törmää. Nokkakolarissa a
   <foreignObject x="70" y="3.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$v\ (\text{m/s})$</div></foreignObject>
   <polyline points="80,90.5 405,290" fill="none" stroke="#1971c2" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
   <polyline points="80,90.5 372.5,90.5 405,290" fill="none" stroke="#b8622d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <foreignObject x="96" y="55.5" width="270" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#b8622d"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{ilman vyötä: }\Delta t = 0{,}010\,\text{s}$</span></div></foreignObject>
+  <foreignObject x="96" y="55.5" width="270" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#9c4f22"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{ilman vyötä: }\Delta t = 0{,}010\,\text{s}$</span></div></foreignObject>
   <foreignObject x="119" y="241" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{vyössä: }\Delta t = 0{,}10\,\text{s}$</span></div></foreignObject>
 </svg>
 
@@ -280,7 +280,7 @@ missä $F_\text{ka}$ on keskimääräinen voima ($\text{N}$), $m$ matkustajan ma
   <polygon points="372.5,310 372.5,101.5 405,101.5 405,310" fill="#b8622d" fill-opacity="0.6"/>
   <polyline points="372.5,310 372.5,101.5 405,101.5 405,310" fill="none" stroke="#b8622d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <foreignObject x="96" y="256.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{vyössä: } F_\text{ka} \approx 10\,\text{kN}$</span></div></foreignObject>
-  <foreignObject x="96" y="103.5" width="270" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#b8622d"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{ilman vyötä: } F_\text{ka} \approx 100\,\text{kN}$</span></div></foreignObject>
+  <foreignObject x="96" y="103.5" width="270" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#9c4f22"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{ilman vyötä: } F_\text{ka} \approx 100\,\text{kN}$</span></div></foreignObject>
 </svg>
 
 Kuvaajan suorakulmioiden pinta-alat ovat yhtä suuret, koska kumpikin on sama liikemäärän muutos $m\,\Delta v$. Todellisuudessa voima vaihtelee törmäyksen aikana. Suurin voima on keskimääräistä suurempi.
@@ -341,6 +341,6 @@ Moni ajattelee, että kaksinkertainen nopeus tarkoittaa kaksinkertaista pysähty
 ## Tiivistelmä
 - Pysähtymismatka on reaktiomatka $s_\text{r} = v_0\,t_\text{r}$ plus jarrutusmatka $s_\text{j} = \tfrac{v_0^2}{2a}$. Tämä pätee, kun hidastuvuus on vakio.
 - Reaktiomatka on verrannollinen nopeuteen ja jarrutusmatka nopeuden neliöön. Kaksinkertainen nopeus antaa nelinkertaisen jarrutusmatkan.
-- Jarrutuksessa autoa hidastaa renkaiden ja tien välinen kitka. Vaakasuoralla tiellä suurin mahdollinen hidastuvuus on $a_\text{max} = \mu_0 g$. Liukkaalla tiellä jarrutusmatka on siksi monta kertaa pidempi.
+- Jarrutuksessa autoa hidastaa renkaiden ja tien välinen kitka. Vaakasuoralla tiellä, kun muut vaakavoimat (esimerkiksi ilmanvastus) jätetään huomiotta, suurin mahdollinen hidastuvuus on $a_\text{max} = \mu_0 g$. Liukkaalla tiellä jarrutusmatka on siksi monta kertaa pidempi.
 - Kun matkustaja pysähtyy samasta alkunopeudesta samaan loppunopeuteen, hänen liikemääränsä muutos on sama vyön kanssa ja ilman. Turvavyö ja turvatyyny pidentävät törmäysaikaa. Siksi keskimääräinen voima $F_\text{ka} = \tfrac{m\,\Delta v}{\Delta t}$ pienenee.
 - Turvatyyny jakaa voiman suurelle alalle. Se toimii yhdessä turvavyön kanssa, ei sen sijasta.

@@ -295,6 +295,6 @@ Another mistake is to treat the forces $\overline{T}_1$ and $\overline{T}_2$ as 
 ## Summary
 - Bodies connected by a string or over a pulley each have their own free-body diagram and their own equation of motion $\Sigma F = ma$, and the positive direction is chosen for each body along its acceleration, or assumed if the direction is not known: a negative solution means that the acceleration is in the opposite direction.
 - A light, inextensible string and a light, frictionless, fixed pulley give the bodies the same acceleration magnitude $a$ and equal tensions $T_1 = T_2 = T$.
-- For a cart and a hanging mass, $a = \frac{m_2}{m_1 + m_2}\,g$ and $T = \frac{m_1 m_2}{m_1 + m_2}\,g$. For two hanging bodies, $a = \frac{m_2 - m_1}{m_1 + m_2}\,g$ and $T = \frac{2 m_1 m_2}{m_1 + m_2}\,g$.
+- For a cart and a hanging mass, when the friction of the table and air resistance are neglected, $a = \frac{m_2}{m_1 + m_2}\,g$ and $T = \frac{m_1 m_2}{m_1 + m_2}\,g$. For two hanging bodies, $a = \frac{m_2 - m_1}{m_1 + m_2}\,g$ and $T = \frac{2 m_1 m_2}{m_1 + m_2}\,g$.
 - The tension for an accelerating hanging body is not its weight: for the cart and the hanging mass $T < m_2 g$, and for two hanging bodies $T$ lies between the weights.
 - The tensions $\overline{T}_1$ and $\overline{T}_2$ act on different bodies and are not an action–reaction pair.

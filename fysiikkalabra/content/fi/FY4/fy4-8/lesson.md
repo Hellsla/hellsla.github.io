@@ -181,7 +181,7 @@ missä indeksi $0$ tarkoittaa alkutilannetta ja suure ilman indeksiä lopputilan
   <foreignObject x="510" y="199.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
 </svg>
 
-Kun kappale liikkuu paikallaan olevaa alustaa tai ilmaa vasten, kitka ja ilmanvastus vastustavat liikettä ja tekevät negatiivista työtä, joten ne pienentävät mekaanista energiaa. (Liikkuva alusta tai tuuli voi tehdä myös positiivista työtä, esimerkiksi kuljetinhihna kantaa laatikkoa.) Vetävä köysi tai moottori voi tehdä positiivista työtä ja kasvattaa sitä, kuten ketjuhissi, joka nostaa junaa. Jos muut voimat eivät tee työtä, $W = 0$, ja energiaperiaatteesta tulee **mekaanisen energian säilymislaki**:
+Kun kappale liukuu paikallaan olevaa alustaa pitkin tai liikkuu paikallaan olevassa ilmassa, liukukitka ja ilmanvastus vastustavat liikettä ja tekevät negatiivista työtä, joten ne pienentävät mekaanista energiaa. (Liikkuva alusta tai tuuli voi tehdä myös positiivista työtä, esimerkiksi kuljetinhihna kantaa laatikkoa.) Vetävä köysi tai moottori voi tehdä positiivista työtä ja kasvattaa sitä, kuten ketjuhissi, joka nostaa junaa. Jos muut voimat eivät tee työtä, $W = 0$, ja energiaperiaatteesta tulee **mekaanisen energian säilymislaki**:
 ```kaavat
 mekaanisen energian säilymislaki :: E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k}
 ```

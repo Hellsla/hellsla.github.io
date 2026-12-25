@@ -24,7 +24,7 @@ Hydro and wind power plants do not produce energy out of nothing. They convert t
 </svg>
 
 ### Power tells how much energy per second
-A power plant is described by its power: how much energy it converts in one second. When one cubic metre of water, that is $1000\,\text{kg}$, falls the $24\,\text{m}$ head of Imatra, it releases potential energy $mgh \approx 235\,\text{kJ}$. If hundreds of cubic metres flow through the turbines every second, the power is hundreds of megawatts. So power grows for two reasons: when more water falls each second, and when it falls from higher up. The water of the Vuoksi flows first through the Tainionkoski power plant and then through the Imatra power plant, so the flow rate is the same at both. The head at Imatra is about three times as large, and so is its power.
+A power plant is described by its power: how much energy it converts in one second. When one cubic metre of water, that is $1000\,\text{kg}$, falls the $24\,\text{m}$ head of Imatra, it releases potential energy $mgh \approx 235\,\text{kJ}$. If hundreds of cubic metres flow through the turbines every second, the power is tens of megawatts or even over a hundred megawatts. So power grows for two reasons: when more water falls each second, and when it falls from higher up. The water of the Vuoksi flows first through the Tainionkoski power plant and then through the Imatra power plant, so the flow rate is the same at both. The head at Imatra is about three times as large, and so is its power.
 
 ```pysahdy
 Two power plants get the same flow of water, but one has twice the head. Which one has the greater power, and by how much?
@@ -226,4 +226,4 @@ People often think that a power plant produces energy. A power plant converts en
 - The efficiency $\eta = \tfrac{P_\text{a}}{P_\text{o}}$ is at most $100\,\%$; for a large hydropower plant it is about $90\,\%$ and for a wind turbine below $50\,\%$.
 - The power of a hydropower plant is $P = \eta\rho Q g h$: it is proportional to the flow rate and the head.
 - The power of a wind turbine is $P = \tfrac{1}{2}\eta\rho A v^3$: when the efficiency stays roughly constant, double the wind speed gives about eight times the power, until the turbine reaches its rated power. In a very strong wind the turbine is stopped.
-- Energy is power times time, $E = Pt$.
+- Energy is power times time, $E = Pt$, when the power is constant or $P$ is the average power over the time.

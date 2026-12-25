@@ -181,7 +181,7 @@ where the index $0$ means the initial situation and a quantity without an index 
   <foreignObject x="510" y="199.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
 </svg>
 
-When an object moves against a stationary surface or air, friction and air resistance oppose the motion and do negative work, so they decrease the mechanical energy. (A moving surface or the wind can also do positive work, for example a conveyor belt carrying a box.) A pulling rope or a motor can do positive work and increase it, like the chain lift that lifts the train. If the other forces do no work, $W = 0$, and the work–energy principle becomes the **law of conservation of mechanical energy**:
+When an object slides along a stationary surface or moves through still air, sliding friction and air resistance oppose the motion and do negative work, so they decrease the mechanical energy. (A moving surface or the wind can also do positive work, for example a conveyor belt carrying a box.) A pulling rope or a motor can do positive work and increase it, like the chain lift that lifts the train. If the other forces do no work, $W = 0$, and the work–energy principle becomes the **law of conservation of mechanical energy**:
 ```kaavat
 law of conservation of mechanical energy :: E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k}
 ```

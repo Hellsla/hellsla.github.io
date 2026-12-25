@@ -189,7 +189,7 @@ missä indeksi $0$ tarkoittaa alkutilannetta. Suure ilman indeksiä tarkoittaa l
   <foreignObject x="510" y="199.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
 </svg>
 
-Kappale liikkuu paikallaan olevaa alustaa tai ilmaa vasten. Silloin kitka ja ilmanvastus vastustavat liikettä ja tekevät negatiivista työtä. Ne pienentävät mekaanista energiaa. (Liikkuva alusta tai tuuli voi tehdä myös positiivista työtä. Esimerkiksi kuljetinhihna kantaa laatikkoa.) Vetävä köysi tai moottori voi tehdä positiivista työtä ja kasvattaa mekaanista energiaa. Näin tekee ketjuhissi eli ketjulla junaa ylös vetävä laite. Jos muut voimat eivät tee työtä, $W = 0$. Silloin energiaperiaatteesta tulee **mekaanisen energian säilymislaki**:
+Kappale liukuu paikallaan olevaa alustaa pitkin tai liikkuu paikallaan olevassa ilmassa. Silloin liukukitka ja ilmanvastus vastustavat liikettä ja tekevät negatiivista työtä. Ne pienentävät mekaanista energiaa. (Liikkuva alusta tai tuuli voi tehdä myös positiivista työtä. Esimerkiksi kuljetinhihna kantaa laatikkoa.) Vetävä köysi tai moottori voi tehdä positiivista työtä ja kasvattaa mekaanista energiaa. Näin tekee ketjuhissi eli ketjulla junaa ylös vetävä laite. Jos muut voimat eivät tee työtä, $W = 0$. Silloin energiaperiaatteesta tulee **mekaanisen energian säilymislaki**:
 ```kaavat
 mekaanisen energian säilymislaki :: E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k}
 ```

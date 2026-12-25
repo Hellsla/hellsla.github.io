@@ -16,7 +16,7 @@
 **Conversions:** The quantities are in SI units, so the energy comes out in joules; finally $1\,\text{kJ} = 1000\,\text{J}$.
 **Substitution:** $E_\text{p} = 1000\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 24.0\,\text{m} = 235\,440\,\text{J} \approx 235\,\text{kJ}$
 **Answer:** $235\,\text{kJ}$, three significant figures like the height difference $24.0\,\text{m}$.
-**Reasonableness:** The estimate $$\begin{aligned} &1000\,\text{kg} \cdot 10\,\text{m/s}^2 \cdot 24\,\text{m} \\ &= 240\,\text{kJ} \end{aligned}$$ is close to the result. If hundreds of cubic metres fall every second, the power is hundreds of times $235\,\text{kW}$, that is tens or hundreds of megawatts, as in large hydropower plants.
+**Reasonableness:** The estimate $$\begin{aligned} &1000\,\text{kg} \cdot 10\,\text{m/s}^2 \cdot 24\,\text{m} \\ &= 240\,\text{kJ} \end{aligned}$$ is close to the result. If hundreds of cubic metres fall every second, the power is hundreds of times $235\,\text{kW}$, that is tens of megawatts or even over a hundred megawatts, as in large hydropower plants.
 
 ## fy4-15-L1-03
 **Given:** power of the water flowing into the turbine $P_\text{o} = 50.0\,\text{MW}$, electric power $P_\text{a} = 46.0\,\text{MW}$
