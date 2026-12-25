@@ -367,6 +367,10 @@ Kukin olisi uusi lopun kysymys; suositus: lähtölippuun (`exit-ticket.json`), e
 
 Lähteessä ja rakennetussa sivussa ei ole kenoviivaa. Toinen oire toistui: kysymyksen erottelija (viimeinen virke) otti mukaansa lainauksen lopun. Korjattu lisäämällä lainauksen jälkeen virke ("Päättelyssä on virhe. Missä se on?"), fy5-10, fy5-11 ja fy5-12, fi, en ja selkosuomi.
 
+## Simulaatio fy5-12: lukema Δs = |s₁ − s₂| (koordinaattorin lisäys)
+
+Tarkistettu `assets/sims/fy5/fy5-12/sim.js`: kun lähteiden vaihe-ero k ei ole 0 eikä ½ jaksoa, ehto riippuu etumerkillisestä erotuksesta s₂ − s₁ (kumoutuminen, kun (s₂ − s₁)/λ + k = n + ½), joten kohdissa x = +3 ja −3 Δs on sama mutta amplitudi eri. Kokeissa k on lukittu nollaan. Korjattu yhdellä virkkeellä *Laskennan selitys* -laatikkoon (fi, en, selkosuomi; `inquiry.json`, aktiviteetti 4 `calc`). Lukeman nimeä tai arvoa ei muutettu (teksti on jaetussa `lang/fi.json`:ssa). Laskettu (kaavasta), ei ajettu selaimessa.
+
 ## Kysymykset opettajalle
 
 
