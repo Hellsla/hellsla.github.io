@@ -330,6 +330,6 @@ Rated power does not tell you how much electricity a power plant actually produc
 ## Summary
 - A power plant converts the energy of a natural resource into electricity; energy is conserved, but some of it becomes waste heat.
 - Power plants are described by properties that do not exclude each other: weather-dependent (wind, solar), highly controllable (water, fuel) and base load that usually runs steadily (nuclear power).
-- The energy produced is $E = P \cdot t$; the average power is the annual energy divided by the number of hours in the year, $8760\,\text{h}$.
+- At constant power the energy produced is $E = P \cdot t$ (with varying power, $P$ is the average power); the average power is the annual energy divided by the number of hours in the year, $8760\,\text{h}$.
 - Power plants are compared by cost, power, transportability, storability, safety and environmental effects.
 - Orders of magnitude are compared with powers of ten: the rated power of Olkiluoto 3 is more than three hundred times the rated power of a wind turbine.

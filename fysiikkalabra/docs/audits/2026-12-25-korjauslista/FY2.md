@@ -411,3 +411,27 @@ Hain "vain vettä", "asiakkaille käytettiin", "kertaa pienemmäksi" ja "vety" c
 - fy2-6: ”teravattitunti” → ”terawattitunti” (tarkista); ”nimellisteho” ennen määritelmää; tehtävän ratkaisussa irrallinen ”Eli noin 7 GW.”; 1400 voimalaa ”tuhansien” suuruusluokkaa.
 - fy2-7: ”400. osaan”, ”256. osaan” näyttävät virkkeen lopulta; ”parikymmentä gigajoulea (noin 16 GJ)” on väljä; sähköverkkokuvan suurennuspainike peittää ”0,4 kV” 390 px:llä.
 - fy2-8 lesson.md ~111: polttoaineen hankinnasta puuttuu kaasun poraus; fy2-5 exercises.json ~249 ”kuivan puun” → ”ilmakuivan”.
+
+## STYLE-FY1-4:n FY2-korjaukset (koordinaattorin pyyntö)
+| kohta | NYT | UUSI (fi; en ja selkosuomi vastaavasti) |
+|---|---|---|
+| fy2-6 lesson.md, Tiivistelmä | Tuotettu energia on $E = P \cdot t$; keskiteho … | Vakioteholla tuotettu energia on $E = P \cdot t$ (vaihtelevalla teholla $P$ on keskiteho); keskiteho … |
+| kortti fy2-energiankulutus | … voidaan laskea tehon avulla. | … voidaan laskea vakiotehon tai keskitehon avulla. |
+| fy2-3 exit-ticket.json (vain fi) | … $18{,}25\,\text{h}$ ja kuluttaa … | … $18{,}25\,\text{h}$. Keitin kuluttaa … |
+| fy2-7 lesson.md | Jännite kertoo, kuinka paljon energiaa kukin varausmäärä kuljettaa mukanaan; … mitä enemmän energiaa kukin varaus kuljettaa, | Jännite kertoo, kuinka paljon energiaa siirtyy sähkövarauksen yksikköä kohti; … mitä enemmän energiaa siirtyy varausyksikköä kohti, |
+| kortti fy2-siirtohavio | Energian siirrossa osa energiasta muuntuu hyödyntämättömään muotoon, yleensä lämmöksi. | Se osa siirrettävästä energiasta, joka ei päädy käyttäjälle vaan siirtyy ympäristöön tai muuntuu hyödyttömään muotoon. |
+
+Korttia fy2-lampoenergia ei muutettu STYLE-14:n mukaan (koordinaattori: teksti on opettajan hyväksymä, B 1030; hyväksyntää en löytänyt main- enkä pohjahaarasta). Tässä haarassa kortti on FY2-02:n lyhennetyssä muodossa ”Aineen hiukkasten satunnaiseen liikkeeseen liittyvä energia.” **Kysymys opettajalle:** fy2-1:n teoria määrittelee lämpöenergian ”hiukkasten liikkeeseen ja niiden välisiin vuorovaikutuksiin” liittyväksi; kumpi muoto pätee?
+
+## PED-08: valmiit ehdotukset (ei toteutettu, vaatii päätöksen)
+**fy2-3, hinta.** Paikka: inquiry.json, Testaa ja arvioi, tarkistus-2:n jälkeen (monivalinta).
+- Kysymys: ”Valmiustila kuluttaa vuodessa $44\,\text{kWh}$. Energian ja siirron hinta on yhteensä $0{,}20$ €/kWh. Paljonko tämä kulutus maksaa vuodessa? Perusmaksuja ei lasketa.”
+- Oikein: ”$8{,}80$ €”. Palaute: ”Hinta on energia kertaa yksikköhinta: $44\,\text{kWh} \cdot 0{,}20$ €/kWh $= 8{,}80$ €.”
+- ”$220$ €”. Palaute: ”Jaoit energian hinnalla. Yksikköhinta kertoo, mitä yksi kilowattitunti maksaa, joten se kerrotaan energialla.”
+- ”$0{,}88$ €”. Palaute: ”Tarkista desimaalipilkku: $44 \cdot 0{,}20 = 8{,}8$.”
+
+**fy2-4, energiavirtakuvio.** Paikka: Testaa ja arvioi, ennen exit ticketiä. Vaatii uuden kuvaversion (lamp-kuvion muunnelma ilman lukuja, ruudukko: tuleva nuoli 10 ruutua, hyöty 3, häviö 7).
+- Kysymys: ”Lue energiavirtakuviosta laitteen hyötysuhde.”
+- Oikein: ”$30\,\%$”. Palaute: ”Hyötynuolen leveys jaetaan tulevan nuolen leveydellä: $3 : 10 = 30\,\%$.”
+- ”$43\,\%$”. Palaute: ”Jaoit hyödyn häviöllä. Vertaa hyötynuolta tulevaan nuoleen.”
+- ”$70\,\%$”. Palaute: ”Tämä on häviöiden osuus, ei hyötysuhde.”

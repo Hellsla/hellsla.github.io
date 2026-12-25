@@ -352,7 +352,7 @@
    "luku": "fy2-3",
    "aihe": "fy2-teho",
    "kasite": "Energy consumption",
-   "maaritelma": "The energy used in a given time can be calculated from the power.",
+   "maaritelma": "The energy used in a given time can be calculated from the constant or average power.",
    "kaava": "E = P\\Delta t",
    "kaava_puhe": "E equals P times delta t"
   },
@@ -422,7 +422,7 @@
    "luku": "fy2-7",
    "aihe": "fy2-hyotysuhde-ja-lampoarvo",
    "kasite": "Transmission loss",
-   "maaritelma": "In transmission part of the energy is transformed into an unused form, usually heat."
+   "maaritelma": "The part of the transmitted energy that does not reach the user but is transferred to the surroundings or converted into a useless form."
   },
   {
    "id": "fy2-lampoarvo",

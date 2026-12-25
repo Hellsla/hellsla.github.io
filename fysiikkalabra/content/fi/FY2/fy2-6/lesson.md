@@ -328,6 +328,6 @@ Nimellisteho ei kerro, kuinka paljon sähköä voimala todella tuottaa. Tuulivoi
 ## Tiivistelmä
 - Voimalaitos muuttaa luonnonvaran energian sähköksi; energia säilyy, mutta osa muuttuu hukkalämmöksi.
 - Voimaloita kuvataan ominaisuuksilla, jotka eivät sulje toisiaan pois: sääriippuvainen (tuuli, aurinko), hyvin säädettävä (vesi, polttoaine) ja yleensä tasaisesti ajettava perusvoima (ydinvoima).
-- Tuotettu energia on $E = P \cdot t$; keskiteho on vuosienergia jaettuna vuoden tuntimäärällä $8760\,\text{h}$.
+- Vakioteholla tuotettu energia on $E = P \cdot t$ (vaihtelevalla teholla $P$ on keskiteho); keskiteho on vuosienergia jaettuna vuoden tuntimäärällä $8760\,\text{h}$.
 - Voimaloita vertaillaan hinnan, tehon, kuljetettavuuden, varastoitavuuden, turvallisuuden ja ympäristövaikutusten mukaan.
 - Suuruusluokat vertaillaan kymmenen potensseilla: Olkiluoto 3:n nimellisteho on yli kolmesataa tuulivoimalan nimellistehoa.

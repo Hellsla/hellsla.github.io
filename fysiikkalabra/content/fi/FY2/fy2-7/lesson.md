@@ -28,7 +28,7 @@ Energiaa tuotetaan usein kaukana siitä, missä sitä käytetään: voimalaitos 
 
 ### Miksi pitkä matka siirretään korkealla jännitteellä
 
-Sähkövirta kertoo, kuinka paljon sähkövarausta kulkee johtimessa sekunnissa; sen yksikkö on ampeeri ($\text{A}$). Jännite kertoo, kuinka paljon energiaa kukin varausmäärä kuljettaa mukanaan; sen yksikkö on voltti ($\text{V}$). Siirtyvä teho riippuu molemmista: mitä enemmän energiaa kukin varaus kuljettaa, sitä vähemmän varausta tarvitsee kulkea. Saman tehon voi siirtää kahdella tavalla: pienellä jännitteellä ja suurella sähkövirralla tai suurella jännitteellä ja pienellä sähkövirralla. Johdin lämpenee sitä enemmän, mitä suurempi virta siinä kulkee, ja lämmitykseen menevä energia on häviötä. Siksi pitkä matka siirretään suurella jännitteellä, jolloin virta ja häviö jäävät pieniksi. Jännitteen, virran ja häviön tarkka yhteys kuuluu myöhempiin sähkökursseihin.
+Sähkövirta kertoo, kuinka paljon sähkövarausta kulkee johtimessa sekunnissa; sen yksikkö on ampeeri ($\text{A}$). Jännite kertoo, kuinka paljon energiaa siirtyy sähkövarauksen yksikköä kohti; sen yksikkö on voltti ($\text{V}$). Siirtyvä teho riippuu molemmista: mitä enemmän energiaa siirtyy varausyksikköä kohti, sitä vähemmän varausta tarvitsee kulkea. Saman tehon voi siirtää kahdella tavalla: pienellä jännitteellä ja suurella sähkövirralla tai suurella jännitteellä ja pienellä sähkövirralla. Johdin lämpenee sitä enemmän, mitä suurempi virta siinä kulkee, ja lämmitykseen menevä energia on häviötä. Siksi pitkä matka siirretään suurella jännitteellä, jolloin virta ja häviö jäävät pieniksi. Jännitteen, virran ja häviön tarkka yhteys kuuluu myöhempiin sähkökursseihin.
 
 Kuva on kaaviokuva eikä mittakaavassa: johdin on kummassakin samanlainen.
 

@@ -352,7 +352,7 @@
    "luku": "fy2-3",
    "aihe": "fy2-teho",
    "kasite": "Energiankulutus",
-   "maaritelma": "Tietyssä ajassa käytetty energiamäärä voidaan laskea tehon avulla.",
+   "maaritelma": "Tietyssä ajassa käytetty energiamäärä voidaan laskea vakiotehon tai keskitehon avulla.",
    "kaava": "E = P\\Delta t",
    "kaava_puhe": "E on P kertaa delta t"
   },
@@ -422,7 +422,7 @@
    "luku": "fy2-7",
    "aihe": "fy2-hyotysuhde-ja-lampoarvo",
    "kasite": "Siirtohäviö",
-   "maaritelma": "Energian siirrossa osa energiasta muuntuu hyödyntämättömään muotoon, yleensä lämmöksi."
+   "maaritelma": "Se osa siirrettävästä energiasta, joka ei päädy käyttäjälle vaan siirtyy ympäristöön tai muuntuu hyödyttömään muotoon."
   },
   {
    "id": "fy2-lampoarvo",
