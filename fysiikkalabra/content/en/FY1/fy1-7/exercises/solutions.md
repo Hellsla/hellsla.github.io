@@ -72,15 +72,13 @@
 **Given:** mass of the object $m = 89.0\,\text{g}$; a figure of the measuring cylinder before and after the object is lowered in
 **Find:** the density $\rho$ of the substance of the object in $\text{kg/m}^3$
 **Principle:** A submerged object displaces its own volume of water, so the volume of the object is the difference of the water readings. Density is mass per unit of volume.
-**Reading the graph:** The numbers on the scale are at $20\,\text{ml}$ intervals, the long marks are at $10\,\text{ml}$ intervals and the small marks at $2\,\text{ml}$ intervals. Before the object is lowered in, the water reaches the mark $V_1 = 40\,\text{ml}$.
+**Reading the figure:** The numbers on the scale are at $20\,\text{ml}$ intervals, the long marks are at $10\,\text{ml}$ intervals and the small marks at $2\,\text{ml}$ intervals. Before the object is lowered in, the water reaches the mark $V_1 = 40\,\text{ml}$.
 
 After that, the water reaches the long mark halfway between the numbers $40$ and $60$, $V_2 = 50\,\text{ml}$.
-
-An answer is accepted if it deviates from the correct value by at most $3\,\%$.
 **Formula:** $$\begin{aligned} V &= V_2 - V_1 \\ \rho &= \dfrac{m}{V} \\ &= \dfrac{m}{V_2 - V_1} \end{aligned}$$
 **Conversions:** $V = 50\,\text{ml} - 40\,\text{ml} = 10\,\text{ml} = 10\,\text{cm}^3 = 10 \cdot 10^{-6}\,\text{m}^3 = 1.0 \cdot 10^{-5}\,\text{m}^3$ and $89.0\,\text{g} = 89.0 \cdot 10^{-3}\,\text{kg} = 0.0890\,\text{kg}$.
 **Substitution:** $\rho = \dfrac{0.0890\,\text{kg}}{1.0 \cdot 10^{-5}\,\text{m}^3} = 8900\,\tfrac{\text{kg}}{\text{m}^3}$
-**Answer:** $8.9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$, two significant figures, because the difference of the readings is about $(10 \pm 2)\,\text{ml}$.
+**Answer:** $8.9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$, two significant figures by the significant-figure rule when the readings are taken exactly on the lines. The real uncertainty is larger: a reading error of one small line ($2\,\text{ml}$) would change the volume by $20\,\%$, so the result is reliable only to about $9\cdot10^3\,\tfrac{\text{kg}}{\text{m}^3}$.
 **Reasonableness:** Estimate: $89\,\text{g} : 10\,\text{cm}^3 \approx 9\,\tfrac{\text{g}}{\text{cm}^3}$, which is $9000\,\tfrac{\text{kg}}{\text{m}^3}$. The result is close to the density of copper, $8960\,\tfrac{\text{kg}}{\text{m}^3}$, so the object may be copper.
 
 ## fy1-7-L2-04
@@ -210,7 +208,7 @@ In the table the density of copper is $8.96\,\tfrac{\text{g}}{\text{cm}^3}$, so 
 **Principle:** In the water displacement method the volume is the difference of the readings $V_2 - V_1$. The bubble displaces water along with the object, so the difference includes both the volume of the object and the volume of the bubble. The mass is weighed separately, so the error comes only from the volume.
 **Formula:** $$\begin{aligned} V' &= V_2 - V_1 \\ V &= V' - V_\text{b} \\ \rho &= \dfrac{m}{V} \\ \rho' &= \dfrac{m}{V'} \\ p &= \dfrac{\rho' - \rho}{\rho} \cdot 100\,\% \end{aligned}$$
 **Conversions:** $1\,\text{ml} = 1\,\text{cm}^3$, so $V' = 12.0\,\text{cm}^3$ and $V_\text{b} = 2.0\,\text{cm}^3$.
-**Substitution:** $V' = 62.0\,\text{ml} - 50.0\,\text{ml} = 12.0\,\text{ml}$ and $V = 12.0\,\text{cm}^3 - 2.0\,\text{cm}^3 = 10.0\,\text{cm}^3$. The true density is $\rho = \dfrac{113\,\text{g}}{10.0\,\text{cm}^3} = 11.3\,\tfrac{\text{g}}{\text{cm}^3}$ and the student’s result is $\rho' = \dfrac{113\,\text{g}}{12.0\,\text{cm}^3} = 9.42\,\tfrac{\text{g}}{\text{cm}^3}$. The error is $\dfrac{9.42 - 11.3}{11.3} \cdot 100\,\% = -16.7\,\%$.
+**Substitution:** $V' = 62.0\,\text{ml} - 50.0\,\text{ml} = 12.0\,\text{ml}$ and $V = 12.0\,\text{cm}^3 - 2.0\,\text{cm}^3 = 10.0\,\text{cm}^3$. The true density is $\rho = \dfrac{113\,\text{g}}{10.0\,\text{cm}^3} = 11.3\,\tfrac{\text{g}}{\text{cm}^3}$ and the student’s result is $\rho' = \dfrac{113\,\text{g}}{12.0\,\text{cm}^3} = 9.42\,\tfrac{\text{g}}{\text{cm}^3}$. The error is $\dfrac{9.417 - 11.3}{11.3} \cdot 100\,\% = -16.7\,\%$.
 **Answer:** The true density is $11.3\,\tfrac{\text{g}}{\text{cm}^3}$, three significant figures, because the mass and the readings are given to three figures.
 
 The student’s result $9.42\,\tfrac{\text{g}}{\text{cm}^3}$ is about $17\,\%$ too small, because the measured volume was too large.

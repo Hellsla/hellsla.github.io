@@ -72,11 +72,11 @@
 **Annettu:** metallikappaleen massa $m = 89{,}0\,\text{g}$; kuva mittalasista ennen ja jälkeen kappaleen upottamisen
 **Kysytty:** kappaleen aineen tiheys $\rho$ yksikössä $\text{kg/m}^3$
 **Periaate:** Upotettu kappale syrjäyttää oman tilavuutensa verran vettä, joten kappaleen tilavuus on veden lukemien erotus. Tiheys on massa tilavuutta kohti.
-**Kuvaajan lukeminen:** Asteikon numerot ovat $20\,\text{ml}$ välein, pitkät viivat $10\,\text{ml}$ välein ja pienet viivat $2\,\text{ml}$ välein. Ennen upotusta vesi yltää merkkiin $V_1 = 40\,\text{ml}$. Upotuksen jälkeen vesi yltää pitkään viivaan numeroiden $40$ ja $60$ puolivälissä, $V_2 = 50\,\text{ml}$. Vastaukseksi hyväksytään arvo, joka poikkeaa oikeasta enintään $3\,\%$.
+**Kuvan lukeminen:** Asteikon numerot ovat $20\,\text{ml}$ välein, pitkät viivat $10\,\text{ml}$ välein ja pienet viivat $2\,\text{ml}$ välein. Ennen upotusta vesi yltää merkkiin $V_1 = 40\,\text{ml}$. Upotuksen jälkeen vesi yltää pitkään viivaan numeroiden $40$ ja $60$ puolivälissä, $V_2 = 50\,\text{ml}$.
 **Kaava:** $$\begin{aligned} V &= V_2 - V_1 \\ \rho &= \dfrac{m}{V} \\ &= \dfrac{m}{V_2 - V_1} \end{aligned}$$
 **Muunnokset:** $V = 50\,\text{ml} - 40\,\text{ml} = 10\,\text{ml} = 10\,\text{cm}^3 = 10 \cdot 10^{-6}\,\text{m}^3 = 1{,}0 \cdot 10^{-5}\,\text{m}^3$ ja $89{,}0\,\text{g} = 89{,}0 \cdot 10^{-3}\,\text{kg} = 0{,}0890\,\text{kg}$.
 **Sijoitus:** $\rho = \dfrac{0{,}0890\,\text{kg}}{1{,}0 \cdot 10^{-5}\,\text{m}^3} = 8900\,\tfrac{\text{kg}}{\text{m}^3}$
-**Vastaus:** $8{,}9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$, kaksi merkitsevää numeroa, koska lukemien erotus on noin $(10 \pm 2)\,\text{ml}$.
+**Vastaus:** $8{,}9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$, kaksi merkitsevää numeroa numerosäännön mukaan, kun lukemat otetaan tarkalleen viivoilta. Todellinen epävarmuus on suurempi: yhden pienen viivan ($2\,\text{ml}$) lukuvirhe muuttaisi tilavuutta $20\,\%$, joten tulos on luotettava vain noin $9\cdot10^3\,\tfrac{\text{kg}}{\text{m}^3}$:n tarkkuudella.
 **Järkevyys:** Arvio: $89\,\text{g} : 10\,\text{cm}^3 \approx 9\,\tfrac{\text{g}}{\text{cm}^3}$, mikä on $9000\,\tfrac{\text{kg}}{\text{m}^3}$. Tulos on lähellä kuparin tiheyttä $8960\,\tfrac{\text{kg}}{\text{m}^3}$, joten kappale voi olla kuparia.
 
 ## fy1-7-L2-04
@@ -193,7 +193,7 @@
 **Periaate:** Vedensiirtomenetelmässä tilavuus on lukemien erotus $V_2 - V_1$. Kupla syrjäyttää vettä kappaleen mukana, joten erotus sisältää kappaleen tilavuuden ja kuplan tilavuuden. Massa punnitaan erikseen, joten virhe tulee vain tilavuudesta.
 **Kaava:** $$\begin{aligned} V' &= V_2 - V_1 \\ V &= V' - V_\text{k} \\ \rho &= \dfrac{m}{V} \\ \rho' &= \dfrac{m}{V'} \\ p &= \dfrac{\rho' - \rho}{\rho} \cdot 100\,\% \end{aligned}$$
 **Muunnokset:** $1\,\text{ml} = 1\,\text{cm}^3$, joten $V' = 12{,}0\,\text{cm}^3$ ja $V_\text{k} = 2{,}0\,\text{cm}^3$.
-**Sijoitus:** $V' = 62{,}0\,\text{ml} - 50{,}0\,\text{ml} = 12{,}0\,\text{ml}$ ja $V = 12{,}0\,\text{cm}^3 - 2{,}0\,\text{cm}^3 = 10{,}0\,\text{cm}^3$. Todellinen tiheys on $\rho = \dfrac{113\,\text{g}}{10{,}0\,\text{cm}^3} = 11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$ ja oppilaan tulos $\rho' = \dfrac{113\,\text{g}}{12{,}0\,\text{cm}^3} = 9{,}42\,\tfrac{\text{g}}{\text{cm}^3}$. Virhe on $\dfrac{9{,}42 - 11{,}3}{11{,}3} \cdot 100\,\% = -16{,}7\,\%$.
+**Sijoitus:** $V' = 62{,}0\,\text{ml} - 50{,}0\,\text{ml} = 12{,}0\,\text{ml}$ ja $V = 12{,}0\,\text{cm}^3 - 2{,}0\,\text{cm}^3 = 10{,}0\,\text{cm}^3$. Todellinen tiheys on $\rho = \dfrac{113\,\text{g}}{10{,}0\,\text{cm}^3} = 11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$ ja oppilaan tulos $\rho' = \dfrac{113\,\text{g}}{12{,}0\,\text{cm}^3} = 9{,}42\,\tfrac{\text{g}}{\text{cm}^3}$. Virhe on $\dfrac{9{,}417 - 11{,}3}{11{,}3} \cdot 100\,\% = -16{,}7\,\%$.
 **Vastaus:** Todellinen tiheys on $11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$, kolme merkitsevää numeroa, koska massa ja lukemat on annettu kolmella numerolla.
 
 Oppilaan tulos $9{,}42\,\tfrac{\text{g}}{\text{cm}^3}$ on noin $17\,\%$ liian pieni, koska mitattu tilavuus oli liian suuri.

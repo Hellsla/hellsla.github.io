@@ -12,12 +12,12 @@ Fysiikka on kokeellinen tiede. Fysiikan väitteitä arvioidaan havaintojen ja mi
 <figure class="unit-photo"><img src="pics/fy1/ligo-scientists-laser-room.webp" alt="Kaksi suojapukuista tutkijaa katsoo laitetta valkoisessa huoneessa."><figcaption>Tutkijat tutkivat LIGO-laitoksen laserlaitetta puhtaassa huoneessa Yhdysvalloissa vuonna 2019.</figcaption></figure>
 
 ### Tutkimuskysymys ja hypoteesi
-Tutkimuskysymys on kysymys, johon mittaus voi vastata. Esimerkki on "Miten leluauton kulkuaika riippuu ajomatkan pituudesta?" Kysymys "Mikä auto on paras?" ei kelpaa, koska sitä ei voi mitata.
+Tutkimuskysymys on kysymys, johon mittaus voi vastata. Esimerkki on ”Miten leluauton kulkuaika riippuu ajomatkan pituudesta?” Kysymys ”Mikä auto on paras?” ei kelpaa, koska sitä ei voi mitata.
 
-**Hypoteesi** on perusteltu ja testattava ennuste, joka vastaa tutkimuskysymykseen. Esimerkiksi: "Auto liikkuu radalla vakionopeudella. Siksi sen kulkema matka on suoraan verrannollinen aikaan, $s = vt$." Hypoteesista pitää seurata jotain mitattavaa. Sen pitää myös voida osoittautua vääräksi. Ennuste "auto kulkee jotenkin" ei ole hypoteesi, koska mikään mittaus ei voi kumota sitä eli osoittaa sitä vääräksi.
+**Hypoteesi** on perusteltu ja testattava ennuste, joka vastaa tutkimuskysymykseen. Esimerkiksi: "Auto liikkuu radalla vakionopeudella. Siksi sen kulkema matka on suoraan verrannollinen aikaan, $s = vt$.” Hypoteesista pitää seurata jotain mitattavaa. Sen pitää myös voida osoittautua vääräksi. Ennuste ”auto kulkee jotenkin" ei ole hypoteesi, koska mikään mittaus ei voi kumota sitä eli osoittaa sitä vääräksi.
 
 ```pysahdy
-Ennuste on: "Jos matka kaksinkertaistuu, kulkuaika kaksinkertaistuu." Kelpaako se hypoteesiksi? Miksi?
+Ennuste on: ”Jos matka kaksinkertaistuu, kulkuaika kaksinkertaistuu.” Kelpaako se hypoteesiksi? Miksi?
 ---
 Kelpaa. Siitä seuraa jotain mitattavaa. Mittaus voi myös näyttää sen vääräksi, jos aika ei kaksinkertaistu.
 ```
@@ -77,7 +77,7 @@ Valitse mittausalue niin, että mitattava suure on selvästi suurempi kuin mitta
 - välineet ja niiden tarkkuus
 - vakioidut asiat
 - mittaukset taulukkona yksikköineen
-- havainnot, esimerkiksi "auto kääntyi sivuun".
+- havainnot, esimerkiksi ”auto kääntyi sivuun”.
 
 Kirjaa lukemat sellaisenaan. Silloin kirjaus pysyy objektiivisena eli ei muutu omien odotusten mukaiseksi. Älä poista tai korjaa outoa mittausta kertomatta siitä. Merkitse se ja kirjaa, mitä silloin tapahtui. Lyhyt esimerkki:
 
@@ -99,7 +99,7 @@ Kirjaa lukemat sellaisenaan. Silloin kirjaus pysyy objektiivisena eli ei muutu o
 Johtopäätös on vain niin vahva kuin aineisto. Jos mittaukset vastaavat ennustetta epävarmuuden rajoissa, hypoteesi on saanut tukea. Sitä ei silti ole todistettu.
 
 ## Kaava: Suhteellinen epävarmuus ja mittausalueen valinta
-Käsin mitatun ajan epävarmuus $\Delta t$ johtuu pääosin reaktioajasta. Tässä $\Delta t$ on ajan epävarmuus. Näin oli myös luvussa *Mittaaminen ja mittauksen luotettavuus*. Se ei ole aikaväli. Liikkeen luvuissa $\Delta t$ tarkoitti aikaväliä. Ajan epävarmuus on lähes sama lyhyessä ja pitkässä mittauksessa. Siksi mittauksen laatua kuvaa **suhteellinen epävarmuus**. Se tarkoittaa epävarmuutta suhteessa mitattuun arvoon. Suhteellinen epävarmuus saa olla enintään $\varepsilon_\text{max}$. Silloin mitattavan ajan pitää olla vähintään
+Käsin mitatun ajan epävarmuus $\Delta t$ johtuu pääosin reaktioajasta. Tässä $\Delta t$ on ajan epävarmuus. Näin oli myös luvussa *Mittaaminen ja mittauksen luotettavuus*. Se ei ole aikaväli. Liikkeen luvuissa $\Delta t$ tarkoitti aikaväliä. Ajan epävarmuus on lähes sama lyhyessä ja pitkässä mittauksessa. Siksi mittauksen laatua kuvaa **suhteellinen epävarmuus**. Se tarkoittaa epävarmuutta suhteessa mitattuun arvoon. Se ilmoitetaan yhtä monella merkitsevällä numerolla kuin epävarmuus, josta se lasketaan: yhdellä numerolla, tai kahdella, jos epävarmuuden ensimmäinen numero on 1. Suhteellinen epävarmuus saa olla enintään $\varepsilon_\text{max}$. Silloin mitattavan ajan pitää olla vähintään
 ```latex
 \begin{aligned}
 \varepsilon &= \frac{\Delta t}{t} \\

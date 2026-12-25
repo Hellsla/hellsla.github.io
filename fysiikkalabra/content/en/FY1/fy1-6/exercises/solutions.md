@@ -218,7 +218,7 @@ The change in speed $\Delta v$ and the time difference $\Delta t$ do not depend 
 **Formula:** $$\begin{aligned} g &= \dfrac{\Delta v}{\Delta t} \\ &= \dfrac{v_2 - v_1}{t_2 - t_1} \\ t_\text{fall} &= \dfrac{v}{g} \\ t_0 &= t - t_\text{fall} \\ &= t - \dfrac{v}{g} \end{aligned}$$
 **Conversions:** Not needed: the speeds are in $\text{m/s}$ and the times in $\text{s}$.
 **Substitution:** The quotients: $\dfrac{4.9}{0.65} = 7.5$, $\dfrac{14.7}{1.65} = 8.9$ and $\dfrac{24.5}{2.65} = 9.2$ (unit $\text{m/s}^2$); they approach the value $9.8$ as the clock reading grows. The slope: $g = \dfrac{24.5\,\text{m/s} - 4.9\,\text{m/s}}{2.65\,\text{s} - 0.65\,\text{s}} = \dfrac{19.6\,\text{m/s}}{2.00\,\text{s}} = 9.8\,\text{m/s}^2$, and the pairs $(1)$ and $(2)$ and also $(2)$ and $(3)$ give the same value. The real falling time in the first row is $\dfrac{4.9\,\text{m/s}}{9.8\,\text{m/s}^2} = 0.50\,\text{s}$, so $t_0 = 0.65\,\text{s} - 0.50\,\text{s} = 0.15\,\text{s}$.
-**Answer:** $t_0 = 0.15\,\text{s}$, two significant figures as in the clock readings. The acceleration of free fall is $9.8\,\text{m/s}^2$. The quotients $\dfrac{v}{t}$ are too small, because the clock reading is always $0.15\,\text{s}$ too large, and the error affects the short reading most.
+**Answer:** $t_0 = 0.15\,\text{s}$, two decimal places like the clock readings: in a difference the number of decimal places decides. The acceleration of free fall is $9.8\,\text{m/s}^2$. The quotients $\dfrac{v}{t}$ are too small, because the clock reading is always $0.15\,\text{s}$ too large, and the error affects the short reading most.
 
 The slope works, because the change in speed and the time difference do not depend on the zero point of the clock.
 **Reasonableness:** The clock error is the same in every row: the real falling times are $0.50\,\text{s}$, $1.50\,\text{s}$ and $2.50\,\text{s}$, and $9.8 \cdot 2.50 = 24.5\,\text{m/s}$ matches the third row. The result $9.8\,\text{m/s}^2$ is close to the known value $9.81\,\text{m/s}^2$.
@@ -250,6 +250,6 @@ The result is the same as the speed of the heavier ball given in the task, $19.6
 **Conversion.** None needed: $g$ is in $\text{m/s}^2$ and $t$ in $\text{s}$, so $v$ comes out in $\text{m/s}$.
 **Formula in symbols.** $v = g\,t$.
 **Estimate in your head.** $g \approx 10\,\text{m/s}^2$ and $t = 2\,\text{s}$ give $v \approx 20\,\text{m/s} = 2\cdot10^{1}\,\text{m/s}$.
-**More exact calculation.** $v = 9.81\,\text{m/s}^2 \cdot 2.0\,\text{s}$, that is $v = 19.62\,\text{m/s}$, so $1.96\cdot10^{1}\,\text{m/s}$. The factor 1.96 is below 3, so the order of magnitude is $10^{1}\,\text{m/s}$.
+**More exact calculation.** $v = 9.81\,\text{m/s}^2 \cdot 2.0\,\text{s}$, that is $v = 19.62\,\text{m/s}$, so $1.96\cdot10^{1}\,\text{m/s}$. The factor 1.96 is below 3 (the boundary is explained in chapter *Physics as a science and the scales of the universe*), so the order of magnitude is $10^{1}\,\text{m/s}$.
 **Answer:** $10^{1}\,\text{m/s}$.
 **Reasonableness:** With other assumptions ($t = 1.95\ldots2.05\,\text{s}$, $g = 9.81\ldots10\,\text{m/s}^2$) the speed is $19.1\ldots20.5\,\text{m/s}$, always the same order of magnitude. The result is sensible: $19.6\,\text{m/s}$ is about $71\,\text{km/h}$, and a drop of about two seconds is ordinary from a high balcony.

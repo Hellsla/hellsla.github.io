@@ -200,7 +200,7 @@ $$\begin{aligned} \text{vaje} &= \dfrac{2{,}434\,\text{m/s}}{3{,}924\,\text{m/s}
 **Kaava:** $$\begin{aligned} g &= \dfrac{\Delta v}{\Delta t} \\ &= \dfrac{v_2 - v_1}{t_2 - t_1} \\ t_\text{putoaa} &= \dfrac{v}{g} \\ t_0 &= t - t_\text{putoaa} \\ &= t - \dfrac{v}{g} \end{aligned}$$
 **Muunnokset:** Ei tarvita: nopeudet ovat yksikössä $\text{m/s}$ ja ajat yksikössä $\text{s}$.
 **Sijoitus:** Osamäärät: $\dfrac{4{,}9}{0{,}65} = 7{,}5$, $\dfrac{14{,}7}{1{,}65} = 8{,}9$ ja $\dfrac{24{,}5}{2{,}65} = 9{,}2$ (yksikkö $\text{m/s}^2$). Ne lähestyvät arvoa $9{,}8$, kun kellon lukema kasvaa. Kulmakerroin: $g = \dfrac{24{,}5\,\text{m/s} - 4{,}9\,\text{m/s}}{2{,}65\,\text{s} - 0{,}65\,\text{s}} = \dfrac{19{,}6\,\text{m/s}}{2{,}00\,\text{s}} = 9{,}8\,\text{m/s}^2$. Myös pareilla $(1)$ ja $(2)$ sekä $(2)$ ja $(3)$ saadaan sama arvo. Todellinen putoamisaika ensimmäisellä rivillä on $\dfrac{4{,}9\,\text{m/s}}{9{,}8\,\text{m/s}^2} = 0{,}50\,\text{s}$. Siis $t_0 = 0{,}65\,\text{s} - 0{,}50\,\text{s} = 0{,}15\,\text{s}$.
-**Vastaus:** $t_0 = 0{,}15\,\text{s}$, kaksi merkitsevää numeroa kuten kellon lukemissa. Putoamiskiihtyvyys on $9{,}8\,\text{m/s}^2$. Osamäärät $\dfrac{v}{t}$ ovat liian pieniä, koska kellon lukema on aina $0{,}15\,\text{s}$ liian suuri. Virhe vaikuttaa eniten lyhyeen lukemaan. Kulmakerroin toimii, koska nopeuden muutos ja aikaero eivät riipu kellon nollakohdasta.
+**Vastaus:** $t_0 = 0{,}15\,\text{s}$, kaksi desimaalia kuten kellon lukemissa: erotuksessa ratkaisee desimaalien määrä. Putoamiskiihtyvyys on $9{,}8\,\text{m/s}^2$. Osamäärät $\dfrac{v}{t}$ ovat liian pieniä, koska kellon lukema on aina $0{,}15\,\text{s}$ liian suuri. Virhe vaikuttaa eniten lyhyeen lukemaan. Kulmakerroin toimii, koska nopeuden muutos ja aikaero eivät riipu kellon nollakohdasta.
 **Järkevyys:** Kellon virhe on sama kaikilla riveillä: todelliset putoamisajat ovat $0{,}50\,\text{s}$, $1{,}50\,\text{s}$ ja $2{,}50\,\text{s}$. Lasku $9{,}8 \cdot 2{,}50 = 24{,}5\,\text{m/s}$ vastaa kolmatta riviä. Tulos $9{,}8\,\text{m/s}^2$ on lähellä tunnettua arvoa $9{,}81\,\text{m/s}^2$.
 
 ## fy1-6-L2-08
@@ -228,6 +228,6 @@ $$\begin{aligned} \text{vaje} &= \dfrac{2{,}434\,\text{m/s}}{3{,}924\,\text{m/s}
 **Muunnos.** Muunnosta ei tarvita. Luku $g$ on yksikössä $\text{m/s}^2$ ja aika $t$ yksikössä $\text{s}$. Siksi $v$ tulee yksikössä $\text{m/s}$.
 **Kaava symbolein.** $v = g\,t$.
 **Arvio päässä.** $g \approx 10\,\text{m/s}^2$ ja $t = 2\,\text{s}$ antavat $v \approx 20\,\text{m/s} = 2\cdot10^{1}\,\text{m/s}$.
-**Tarkempi lasku.** $v = 9{,}81\,\text{m/s}^2 \cdot 2{,}0\,\text{s}$, eli $v = 19{,}62\,\text{m/s}$, siis $1{,}96\cdot10^{1}\,\text{m/s}$. Luku 1,96 on pienempi kuin 3. Siksi suuruusluokka on $10^{1}\,\text{m/s}$.
+**Tarkempi lasku.** $v = 9{,}81\,\text{m/s}^2 \cdot 2{,}0\,\text{s}$, eli $v = 19{,}62\,\text{m/s}$, siis $1{,}96\cdot10^{1}\,\text{m/s}$. Luku 1,96 on pienempi kuin 3 (raja perustellaan luvussa *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*). Siksi suuruusluokka on $10^{1}\,\text{m/s}$.
 **Vastaus:** $10^{1}\,\text{m/s}$.
 **Järkevyys:** Muilla oletuksilla ($t = 1{,}95\ldots2{,}05\,\text{s}$, $g = 9{,}81\ldots10\,\text{m/s}^2$) nopeus on $19{,}1\ldots20{,}5\,\text{m/s}$. Suuruusluokka on aina sama. Tulos on järkevä: $19{,}6\,\text{m/s}$ on noin $71\,\text{km/h}$. Noin kahden sekunnin pudotus on korkealta parvekkeelta tavallinen.

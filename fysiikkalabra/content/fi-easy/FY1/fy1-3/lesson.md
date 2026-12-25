@@ -20,7 +20,7 @@ Virheet jaetaan kolmeen lajiin: karkeaan virheeseen, satunnaisvirheeseen ja syst
 **Satunnaisvirhe** vaihtelee mittauksesta toiseen sattumanvaraisesti. Se voi olla kumpaan suuntaan tahansa. Kun kuulan vierimisaikaa mitataan käsikellolla, satunnaisvirhe syntyy reaktioajasta. Välillä kello käynnistyy hieman liian aikaisin ja välillä liian myöhään. Myös asteikon lukeminen kahden viivan väliltä tuo satunnaisvirhettä. Satunnaisvirhe näkyy hajontana: samasta suureesta saadaan joka kerta vähän eri luku. Kun mittaus toistetaan, hajonta tulee näkyviin. Keskiarvossa satunnaisvirheen vaikutus pienenee, koska liian suuret ja liian pienet tulokset kumoavat osin toisensa eli tasoittavat toisiaan. Yksittäisten tulosten hajonta ei kuitenkaan pienene.
 
 ### Systemaattinen virhe
-**Systemaattinen virhe** on joka mittauksessa suunnaltaan ja suuruudeltaan lähes sama. Se syntyy esimerkiksi väärästä nollakohdasta (vaaka näyttää tyhjänä $1{,}2\,\text{g}$). Se voi syntyä myös huonosti säädetystä mittarista tai mittaustavasta, kuten asteikon katsomisesta vinosti. Kaikki tulokset siirtyvät samaan suuntaan. Siksi ne voivat olla tiiviisti ryhmässä mutta väärässä paikassa. Toistaminen ja keskiarvo eivät poista systemaattista virhettä. Se huomataan vertaamalla tulosta tunnettuun vertailuarvoon tai toiseen mittaustapaan. Sen jälkeen se korjataan.
+**Systemaattinen virhe** vääristää jokaista mittausta samaan suuntaan. Usein se on kaikilla lukemilla yhtä suuri, mutta ei aina. Venynyt mittanauha näyttää jokaisen pituuden samassa suhteessa liian lyhyeksi, joten virhe kasvaa pituuden mukana. Systemaattinen virhe syntyy esimerkiksi väärästä nollakohdasta (vaaka näyttää tyhjänä $1{,}2\,\text{g}$). Se voi syntyä myös huonosti säädetystä mittarista tai mittaustavasta, kuten asteikon katsomisesta vinosti. Kaikki tulokset siirtyvät samaan suuntaan. Siksi ne voivat olla tiiviisti ryhmässä mutta väärässä paikassa. Toistaminen ja keskiarvo eivät poista systemaattista virhettä. Se huomataan vertaamalla tulosta tunnettuun vertailuarvoon tai toiseen mittaustapaan. Sen jälkeen se korjataan.
 
 <svg data-fig="error-types" data-style="house" viewBox="0 0 600 400" role="img" aria-label="Kaavakuva samasta mittauksesta kahdella tavalla, aika-akseli mittakaavassa. Ylhäällä on satunnaisvirhe. Kymmenen tulosta on hajallaan oikean arvon 2,40 s molemmin puolin. Keskiarvo 2,41 s on lähellä oikeaa arvoa. Alhaalla on systemaattinen virhe. Kymmenen tulosta on tiiviissä ryhmässä. Ryhmä on kuitenkin kokonaan oikean arvon oikealla puolella. Keskiarvo 2,59 s on noin 0,19 s liian suuri." style="max-width:100%;font-size:24px">
   <foreignObject x="14" y="11.5" width="432" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Satunnaisvirhe: tulokset hajaantuvat}$</div></foreignObject>
@@ -124,7 +124,7 @@ Tällä kurssilla toistettujen tulosten hajontaa arvioidaan yksinkertaisella lik
 ```
 missä $\Delta x$ on virhearvio, $x_\text{max}$ suurin ja $x_\text{min}$ pienin tulos. Virhearvio on tässä arvio **mittausepävarmuudesta**. Se ei ole itse mittausvirhe, koska mittausvirhettä ei tunneta. Se on arvio siitä, kuinka suuri mittausvirhe voi olla. Se on aina positiivinen. Tulos ilmoitetaan muodossa $\bar{x} \pm \Delta x$.
 
-Virhearvio on karkea arvio, ei ehdoton raja. Yksittäinen tulos voi joskus jäädä sen ulkopuolelle. Vaihteluvälin puolikas kuvaa yksittäisten tulosten hajontaa. Keskiarvon epävarmuus on yleensä pienempi. Se on sitä pienempi, mitä enemmän mittauksia on. Siksi keskiarvolle $\Delta x$ on varovainen arvio. Menetelmä sopii tämän kurssin mittauksiin, joissa toistoja on muutama. Tarkemmat menetelmät perustuvat tilastolliseen hajontaan.
+Virhearvio on karkea arvio, ei ehdoton raja. Yksittäinen tulos jää usein juuri sen ulkopuolelle. Vaihteluvälin puolikas kuvaa yksittäisten tulosten hajontaa. Keskiarvon epävarmuus on yleensä pienempi. Se on sitä pienempi, mitä enemmän mittauksia on. Siksi keskiarvolle $\Delta x$ on varovainen arvio. Menetelmä sopii tämän kurssin mittauksiin, joissa toistoja on muutama. Tarkemmat menetelmät perustuvat tilastolliseen hajontaan.
 
 <svg data-fig="range-half" data-style="house" viewBox="0 0 600 330" role="img" aria-label="Kaavakuva, ei lukuarvoja: kuusi mittaustulosta aika-akselilla. Suurin tulos t_max ja pienin tulos t_min ovat vaihteluvälin päät. Vaihteluvälin pituus on t_max − t_min. Keskiarvo on merkitty pystyviivalla. Vaihteluvälin puolikas Δt on arvio satunnaisvirheestä. Tulos ilmoitetaan muodossa keskiarvo plus miinus Δt." style="max-width:100%;font-size:24px">
   <circle cx="143.5" cy="158" r="7" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
@@ -163,7 +163,7 @@ Virhearvio on vaihteluvälin puolikas: $\Delta t = \frac{4{,}6\,\text{s} - 4{,}2
 Vaihteluvälin puolikas on yksinkertainen arvio tulosten hajonnasta. Se ei ole yleinen tapa määrittää mittausepävarmuutta. Se ei paljasta systemaattista virhettä. Systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan. Jos kaikki tulokset ovat samat, hajontaa ei näy. Epävarmuus ei silti ole nolla. Silloin arvioidaan lukeman epävarmuus, kuten alla.
 
 ### Kahden tuloksen vertaaminen
-Kahta mittaustulosta verrataan niiden epävarmuusväleillä. Välit ovat $x_1 \pm \Delta x_1$ ja $x_2 \pm \Delta x_2$. Jos välit menevät päällekkäin, mittaukset eivät osoita eroa. Silloin tulokset sopivat yhteen. Jos välit eivät mene päällekkäin, ero on suurempi kuin epävarmuusarviot selittävät. Esimerkiksi $3{,}18\,\text{s} \pm 0{,}12\,\text{s}$ ja $3{,}35\,\text{s} \pm 0{,}10\,\text{s}$ sopivat yhteen. Välit $3{,}06$–$3{,}30\,\text{s}$ ja $3{,}25$–$3{,}45\,\text{s}$ menevät nimittäin osittain päällekkäin.
+Kahta mittaustulosta verrataan niiden epävarmuusväleillä. Välit ovat $x_1 \pm \Delta x_1$ ja $x_2 \pm \Delta x_2$. Jos välit menevät päällekkäin, mittaukset eivät osoita eroa. Silloin tulokset sopivat yhteen. Jos välit eivät mene päällekkäin, ero näyttää suuremmalta kuin epävarmuusarviot selittävät. Tämä on yksinkertainen tarkistus eikä tilastollinen testi. Se antaa vihjeen erosta mutta ei todista sitä. Esimerkiksi $3{,}18\,\text{s} \pm 0{,}12\,\text{s}$ ja $3{,}35\,\text{s} \pm 0{,}10\,\text{s}$ sopivat yhteen. Välit $3{,}06$–$3{,}30\,\text{s}$ ja $3{,}25$–$3{,}45\,\text{s}$ menevät nimittäin osittain päällekkäin.
 
 <svg data-fig="compare-intervals" data-style="house" viewBox="0 0 600 370" role="img" aria-label="Kaavakuva on mittakaavassa. Samalla aika-akselilla 3,0 sekunnista 3,5 sekuntiin on kaksi paria vaakasuoria epävarmuusjanoja. Ylemmät janat ovat 3,18 s ± 0,12 s ja 3,35 s ± 0,10 s. Ne menevät osittain päällekkäin, joten tulokset sopivat yhteen. Alempien janojen välissä on rako. Siksi ero on suurempi kuin epävarmuusarviot selittävät." style="max-width:100%;font-size:24px">
   <foreignObject x="14" y="7.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{sopivat yhteen}$</div></foreignObject>
@@ -207,7 +207,7 @@ Kahta mittaustulosta verrataan niiden epävarmuusväleillä. Välit ovat $x_1 \p
 </svg>
 
 ### Pyöristys
-Virhearvio pyöristetään yhteen merkitsevään numeroon. Jos sen ensimmäinen numero on 1, virhearvio pyöristetään kahteen merkitsevään numeroon. Tulos pyöristetään samaan desimaaliin: $3{,}18\,\text{s} \pm 0{,}12\,\text{s}$ eikä $3{,}1817\,\text{s} \pm 0{,}12\,\text{s}$. Näin tuloksessa ei ole numeroita, joihin ei voi luottaa epävarmuuden takia.
+Virhearvio pyöristetään yhteen merkitsevään numeroon. Jos sen ensimmäinen numero on 1, virhearvio pyöristetään kahteen merkitsevään numeroon. Tulos pyöristetään samaan desimaaliin: $3{,}18\,\text{s} \pm 0{,}12\,\text{s}$ eikä $3{,}1817\,\text{s} \pm 0{,}12\,\text{s}$. Näin tuloksessa ei ole numeroita, joihin ei voi luottaa epävarmuuden takia. Jos virhearviota ei lasketa, keskiarvo ilmoitetaan yhtä tarkasti kuin mittaustulokset.
 
 ### Lukeman epävarmuus
 Joskus mittaus tehdään vain kerran, ja arvo luetaan asteikolta. Yksinkertaisessa tilanteessa lukeman epävarmuudeksi voi arvioida esimerkiksi puolet pienimmästä asteikkovälistä $d$:
@@ -228,7 +228,7 @@ Systemaattinen virhe arvioidaan näin. Mitataan suure, jonka oikea arvo tunnetaa
 ```latex
 \Delta x_\text{sys} = \bar{x}_\text{vertailu} - x_\text{oikea}
 ```
-missä $\bar{x}_\text{vertailu}$ on vertailumittausten keskiarvo ja $x_\text{oikea}$ vertailusuureen oikea arvo. Korjattu tulos saadaan vähentämällä virhe lukemasta:
+missä $\bar{x}_\text{vertailu}$ on vertailumittausten keskiarvo ja $x_\text{oikea}$ vertailusuureen oikea arvo. Joskus virhe on kaikilla lukemilla sama, esimerkiksi väärän nollakohdan takia. Silloin korjattu tulos saadaan vähentämällä virhe lukemasta:
 ```latex
 x = x_\text{lukema} - \Delta x_\text{sys}
 ```
@@ -332,7 +332,7 @@ Moni ajattelee, että tarkka laite tai paljon toistoja takaavat oikean tuloksen.
 - Mittausvirhe on tuloksen ja oikean arvon erotus $x - x_\text{oikea}$. Jokaiseen mittaustulokseen liittyy epävarmuutta. Virhettä ei yleensä tunneta. Sen mahdollinen suuruus arvioidaan mittausepävarmuutena, ja se ilmoitetaan tuloksen mukana.
 - Karkea virhe on yksittäinen erehdys, kuten väärin luettu tai kirjattu lukema. Se näkyy usein tuloksena, joka poikkeaa selvästi muista. Tulos tarkistetaan. Se jätetään pois vain, jos virheen syy löytyy, ja syy kirjataan.
 - Satunnaisvirhe vaihtelee mittauksesta toiseen ja näkyy hajontana. Keskiarvossa $\bar{x}$ satunnaisvirheen vaikutus vaimenee. Yksittäisten tulosten hajonta ei kuitenkaan pienene. Tällä kurssilla hajontaa arvioidaan likimäärin vaihteluvälin puolikkaalla $\Delta x$. Se on keskiarvolle varovainen epävarmuusarvio.
-- Systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan. Toistaminen ei poista sitä. Se huomataan vertailuarvolla ja korjataan: $x = x_\text{lukema} - \Delta x_\text{sys}$.
+- Systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan. Toistaminen ei poista sitä. Se huomataan vertailuarvolla ja korjataan. Jos virhe on kaikilla lukemilla sama, $x = x_\text{lukema} - \Delta x_\text{sys}$.
 - Toistettavuus kertoo satunnaisvirheestä ja oikeellisuus systemaattisesta virheestä. Luotettava mittaus on sekä toistettava että oikea.
 - Tulos ilmoitetaan muodossa $\bar{x} \pm \Delta x$ yksikköineen. Virhearvio pyöristetään yhteen merkitsevään numeroon (kahteen, jos ensimmäinen numero on 1). Tulos pyöristetään samaan desimaaliin.
-- Kahta mittaustulosta verrataan niiden epävarmuusväleillä. Jos välit menevät päällekkäin, mittaukset eivät osoita eroa.
+- Kahta mittaustulosta verrataan niiden epävarmuusväleillä. Jos välit menevät päällekkäin, mittaukset eivät osoita eroa. Tarkistus on karkea, ei tilastollinen testi.

@@ -1,6 +1,6 @@
 # Uniform motion: speed, position and graphs
 
-> **Why** can the position of the Voyager 2 probe be calculated in advance for any day, even though it is more than 20 billion kilometres from the Sun?
+> **Why** can the position of the Voyager 2 probe be predicted years ahead, even though it is more than 20 billion kilometres from the Sun?
 
 <svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: the Sun and the orbits of the planets on the left, the Voyager 2 probe far away in space on the right. Behind the probe, marks of its earlier positions lie evenly spaced on a straight track, one for each equal time step; the next positions continue ahead as a dashed line." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-5-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
