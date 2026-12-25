@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0999cf6e4543450a
+CONTENT-HASH: 75cce22eed2cc9c8
 
 ## Blocking
+None.
 
 ## Polish
-- exercises.json:347 (and the two hints after it) — L3-03 calls the body "the cart", the task and solution "the trolley" — use "trolley".
+- exercises.json:348–349 (L3-03) — the hints say "the cart", the task "the trolley" — use "trolley" (carried over).
 
 ## Checked
-- Every new `mistakes` value recomputed from the task data with my own formulas (L1-03, L1-05, L1-08, L2-01…L2-04, L2-06, L2-07, L3-01…L3-03): each is the result of the error its feedback describes (missing ½, missing square, wrong spring, inverted ratio, square of the difference, end energy, length for extension, undivided load, mass for force, opposing springs, one spring only).
-- None of these values falls inside the tolerance of the right answer, and all the right answers agree with my recomputation.
-- L3-03: both springs act to the left after a displacement to the right, so 80 N/m · 0.040 m = 3.2 N; 0.8 N is the difference the hint warns about.
-- Values are the same as in the Finnish set; no hint gives the answer.
-- L3-04: weights hung on the band stretch it by their weight at rest, so the new wording is physically right (forces are not hung); it matches the table's F_v column in newtons and the solution, which needs no change. Recomputed: W = 0.255 J, ½kx² from the first point 0.36 J, about 41 % more.
-- Delta review, round 1. Hash 0999cf6e4543450a at the start and the end.
+- Delta, round 1: the packet's diff judged in the context of its tasks.
+- L2-05: least squares through the origin 24.40 N/m; the key 24 with 3 % takes 23.3–24.7, so both 24 and 24.4 pass; answers.py (24.4) is inside. Two figures fit 4.1 cm and 7.9 cm.
+- L3-04: W = 0.255 J; triangle 0.24 J, rectangle 0.48 J; the graph is above the triangle's line at 3 and 6 cm, below it only at 9 cm (2.8 N against 3.0 N), so "mostly between" holds.
+- L3-05: 75.5 N/0.25 m = 302 N/m, a point on the line and not measured; E_p 37.75 J, E_k 27.61 J, 73.1 %; fit through the origin 302.4 N/m.
+- L3-05: "bow" for "spring" and the conditional energy sentence are right; losses go to motion, vibration and internal energy.
+- L1 model answer: the orientation of the spring does not change k.
+- Answers, tolerances, mistake values and correct options equal the Finnish set (script comparison).
+- Hash the same at the start and the end.

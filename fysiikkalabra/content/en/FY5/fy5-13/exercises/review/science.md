@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c844f653bf8cb44b
+CONTENT-HASH: dacc46adf246c363
 
 ## Blocking
+None.
 
 ## Polish
-- exercises.json, the shared hint "the length of the string or pipe" (L1-01, L1-02, L1-03, L2-01, L2-02) — each task has only one of the two — name the one in the task.
+- exercises.json:12–170, the shared hint "the length of the string or pipe" — each task has only one of the two — name it (carried over).
 
 ## Checked
-- Delta: only the added `mistakes` hints; figures.json changes are figures the teacher approved.
-- Every right answer and wrong value recomputed from the task text in one script; all agree and every wrong value is more than 5 % from the answer.
-- λ = L or 4L for a string or open pipe: 82 and 20.5 Hz, 1030 and 257.6 Hz, 10.77 Hz, 200 Hz. λ = 2L for a closed pipe: 65.38 Hz, 169.8 m/s.
-- L1-04: node distance taken as λ (0.35 m). L1-05: 98.0/4 = 24.5 Hz, and the hint (shorter wavelength, higher or lower frequency) fits, as the wave speed is the same.
-- L1-08: 200 Hz is the student's printed result, as the hint says.
-- L2-03: 11.11 cm comes from taking 1530 Hz as the fundamental.
-- L3-01: 524 Hz doubles instead of halving, 262 Hz is unchanged; both hints are right.
-- L3-03: 0.25 m comes from f₁ = 340 Hz (the gap taken as f₁). In a closed pipe the gap is 2f₁, so the hint asks the right thing.
-- No hint gives the answer.
-- Hash c844f653bf8cb44b at the start and at the end.
+- Delta, round 1: the packet's diff judged in the context of its tasks.
+- L3-03: the hint is right: only odd multiples of f₁, so the gap 340 Hz is 2f₁; f₁ = 170 Hz, L = 0.500 m. It does not give the answer.
+- L2-06: λ = 67.0 cm, v = 343.0 m/s, e = 16.75 − 16.3 = 0.45 cm; "about 0.5 cm" suits readings to 0.1 cm.
+- L2-06 check with the unrounded e: 49.8 and 83.3 cm against 49.9 and 83.3 cm.
+- Answers, tolerances, mistake values and correct options equal the Finnish set (script comparison).
+- Hash the same at the start and the end.

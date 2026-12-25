@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 32003d8a09cb6bfe
+CONTENT-HASH: 3672665eabac3276
 
 ## Blocking
 None.
@@ -8,12 +8,8 @@ None.
 None.
 
 ## Checked
-- Full review: exercises.json, solutions.md and answers.py read.
-- All 19 numeric answers recomputed in a script with my own formulas: every one within its tolerance.
-- Echo tasks: the factor 2 is kept, and L3-02 splits the time between fat and muscle (1.96 cm).
-- Earthquake tasks: 168 km in L2-01, P-wave travel time 19.6 s in L2-04 (key 20 s), 41.8 km in L3-04 (key 42 km).
-- Tsunami tasks: v = √(gh) in stretches of constant depth, 57 min in L3-05.
-- Resolution and wavelength tasks: λ = v/f with the speed of the right medium.
-- Choice tasks: one correct option, distractor feedback right.
-- Answers, tolerances, mistake values and option order equal the Finnish set in a script comparison.
+- Delta, round 1: the packet's diff judged in the context of its task.
+- L2-06: 2L/t = 1481.5, 1474.2, 1481.5 and 1477.1 m/s; sum 5914.3 m/s; mean 1478.6 m/s: the sum now matches its terms.
+- The answer 1480 m/s and "at most 0.5 %" hold (largest deviation 0.3 %).
+- Answers, tolerances, mistake values and correct options equal the Finnish set (script comparison).
 - Hash the same at the start and the end.
