@@ -25,7 +25,7 @@ Sinkkilevy on varattu negatiiviseksi. Kun levyä valaistaan riittävän lyhytaal
 </svg>
 
 ### Aaltomalli ei selitä havaintoja
-Valo on sähkömagneettista aaltoliikettä. Aallon intensiteetti kertoo, kuinka paljon energiaa aalto tuo pinnalle sekunnissa. Aaltomallin mukaan kirkkaamman valon pitäisi siis irrottaa elektroneja helpommin. Sen pitäisi myös antaa elektroneille enemmän liike-energiaa, väristä riippumatta. Himmeällä valolla elektronin pitäisi kerätä energiaa jonkin aikaa ennen irtoamista. Kokeissa 1900-luvun alussa mitattiin tarkasti, kuinka monta elektronia irtoaa ja kuinka suuri niiden liike-energia on. Tulos oli aivan toisenlainen:
+Valo on sähkömagneettista aaltoliikettä. Aallon intensiteetti $I = P/A$ (yksikkö $\text{W/m}^2$) kertoo, kuinka paljon säteilyenergiaa kulkee yhdessä sekunnissa yhden neliömetrin läpi. Pinta on kohtisuorassa aallon kulkusuuntaa vastaan. Aaltomallin mukaan kirkkaamman valon pitäisi siis irrottaa elektroneja helpommin. Sen pitäisi myös antaa elektroneille enemmän liike-energiaa, väristä riippumatta. Himmeällä valolla elektronin pitäisi kerätä energiaa jonkin aikaa ennen irtoamista. Kokeissa 1900-luvun alussa mitattiin tarkasti, kuinka monta elektronia irtoaa ja kuinka suuri niiden liike-energia on. Tulos oli aivan toisenlainen:
 
 - **Kynnys.** Aaltomallin mukaan mikä tahansa valo irrottaisi elektroneja, kun se on tarpeeksi kirkasta. Kokeissa elektroneja ei irtoa lainkaan, jos valon taajuus on liian pieni. Valo voi olla kuinka kirkasta tahansa.
 - **Viive.** Aaltomallin mukaan himmeällä valolla irtoaminen alkaisi viiveellä. Kokeissa elektroneja irtoaa heti, kun valo osuu levyyn. Näin käy himmeälläkin valolla.

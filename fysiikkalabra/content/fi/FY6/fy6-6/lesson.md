@@ -9,9 +9,9 @@
 ## Ydinajatus
 
 ### Teho: kuinka nopeasti sähköenergia muuttuu
-Teho kertoo, kuinka paljon energiaa muuttuu muodosta toiseen sekunnissa (luku *Teho*). Virtapiirissä sen saa jännitteestä ja virrasta. Jännite kertoo, kuinka paljon energiaa yksi coulombi varausta luovuttaa kulkiessaan komponentin läpi: $12\,\text{V}$ tarkoittaa $12\,\text{J}$ coulombia kohti (luku *Virtapiiri, sähkövirta ja jännite*). Virta kertoo, montako coulombia kulkee komponentin läpi sekunnissa. Kun nämä kerrotaan, saadaan komponentissa sekunnissa muuttuva sähköenergia eli **sähköteho** $P = UI$.
+Teho kertoo, kuinka paljon energiaa muuttuu muodosta toiseen sekunnissa (luku *Teho*). Virtapiirissä sen saa jännitteestä ja virrasta. Jännite kertoo, kuinka paljon sähköenergiaa muuttuu komponentissa kutakin sen läpi kulkenutta varausyksikköä kohti: $12\,\text{V}$ tarkoittaa $12\,\text{J}$ coulombia kohti (luku *Virtapiiri, sähkövirta ja jännite*). Virta kertoo, montako coulombia kulkee komponentin läpi sekunnissa. Kun nämä kerrotaan, saadaan komponentissa sekunnissa muuttuva sähköenergia eli **sähköteho** $P = UI$.
 
-Kuvan vastuksen läpi kulkee $0{,}50\,\text{C}$ sekunnissa, ja jokainen coulombi luovuttaa siinä $12\,\text{J}$. Sähköenergiaa muuttuu siis $6{,}0\,\text{J}$ sekunnissa, ja vastuksen teho on $6{,}0\,\text{W}$. Tehon yksikkö on watti: $1\,\text{W} = 1\,\text{J/s} = 1\,\text{V} \cdot 1\,\text{A}$.
+Kuvan vastuksen läpi kulkee $0{,}50\,\text{C}$ sekunnissa, ja jokaista coulombia kohti siinä muuttuu $12\,\text{J}$ sähköenergiaa. Sähköenergiaa muuttuu siis $6{,}0\,\text{J}$ sekunnissa, ja vastuksen teho on $6{,}0\,\text{W}$. Tehon yksikkö on watti: $1\,\text{W} = 1\,\text{J/s} = 1\,\text{V} \cdot 1\,\text{A}$.
 
 <svg data-fig="energia" viewBox="0 0 600 340" role="img" aria-label="Kytkentäkaavio, ei mittakaavassa: jännitelähde U = 12 V ja vastus R samassa silmukassa. Violetit nuolet näyttävät virran I = 0,50 A suunnan plusnavalta vastuksen kautta miinusnavalle. Vastuksesta lähtee oranssi energiavirran nuoli, jonka viereen on merkitty 6,0 J sekunnissa. Alla laskettuna: 12 J coulombia kohti kertaa 0,50 C sekunnissa on 6,0 J sekunnissa eli 6,0 W." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-6-energia.webp" x="0" y="-2.5" width="600" height="347.5" preserveAspectRatio="none"/>

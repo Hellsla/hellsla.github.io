@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fdfc0ed93afdf0a3
+CONTENT-HASH: 01f2359fe4b41939
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md:180 (fy4-2-L3-04) — neljä kiihtyvyyttä on jaettu kahteen näyttölohkoon, joiden väliin jää yksinäinen "ja" — kaikki neljä riviä samaan aligned-lohkoon.
-- exercises.json:155 (fy4-2-L1-10, oikea vaihtoehto; myös solutions.md:247) — sääntöä "yli 3" ei selitetä — "Kerroin $8{,}8$ on suurempi kuin $\sqrt{10} \approx 3{,}2$, joten lähin kymmenpotenssi on $10^{3}\,\text{m}$."
-- exercises.json:138 (fy4-2-L1-10) — "Arvioi ensin päässä" lupaa toisen vaiheen, jota ei tule — "Arvioi päässä, minkä suuruusluokan matkan kone kulkee kiitotiellä."
+- content/fi/FY4/fy4-2/exercises/solutions.md:181 — ”nopeus kaartuu” is loose wording (the graph curves, not the speed) — ”Jos (t,v)-kuvaaja kaartuu loivemmaksi myös kunkin välin sisällä, ...”
 
 ## Checked
-- L3-04 substitution: same numbers, signs, units and order as before; only the line layout changed.
-- The display rows read step by step, one acceleration per row; the note on unrounded velocities still follows them.
-- fi L3 capture at 1280 px: nothing clipped or overlapping.
+- L3-04: the distance overestimate is now stated as an assumption about motion between points; the chord argument holds under it.
+- Jupiter check: 24.79/9.81 = 2.53, root 1.59, 2.02 s / 1.59 = 1.27 s; matches the answer.
+- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).

@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a227f493c04dec92
+CONTENT-HASH: 1c3cf0f0bf76f542
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md:195 (fy4-2-L3-04) — "The graph is convex upwards" is hard to picture. — "The graph curves like the top of a hill".
-- solutions.md:194 (fy4-2-L3-04) — the four accelerations are in two display blocks with "and" alone between them. — One aligned block.
-- exercises.json:157 (fy4-2-L1-10; also solutions.md:273) — the rule "greater than 3" is used without a reason. — "greater than $\sqrt{10} \approx 3.2$".
+- content/en/FY4/fy4-2/exercises/solutions.md:195 — a speed does not curve; the graph does — "If the (t,v) graph also curves towards a gentler slope within each interval, ..."
 
 ## Checked
-- Delta only; unchanged content rests on the previous PASS.
-- "instant of turning" replaces "turning moment" consistently; clearer, and not confusable with torque.
-- Jupiter check: 2.53 and 1.59 give 1.27 s, matching the answer; steps still followable.
-- No exercise captures opened (text-only change).
+- L3-04: the distance overestimate is now stated as an assumption about motion between points; the chord argument holds under it.
+- Jupiter check: 24.79/9.81 = 2.53, root 1.59, 2.02 s / 1.59 = 1.27 s; matches the answer.
+- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).

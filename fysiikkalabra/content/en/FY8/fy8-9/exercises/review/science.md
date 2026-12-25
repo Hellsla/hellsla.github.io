@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f0d30d3443ac980c
+CONTENT-HASH: 92c72e794a595be7
 
 ## Blocking
 
 ## Polish
-- exercises.json fy8-9-L2-11, text — $N$ is the number of all potassium atoms in the added formula but the number of K-40 nuclei in $A = \lambda N$ and the solution — say that the formula gives the number of potassium atoms, or use another symbol (carried over).
-- solutions.md:296 (fy8-9-L2-08) — "disappears from the environment only by radioactive decay" is the task's assumption, and part c says caesium sinks into the soil — write "Here only radioactive decay is assumed to remove caesium-137".
+- content/en/FY8/fy8-9/exercises/exercises.json, L2-11 — the given formula calls the number of all potassium atoms N, while A = λN needs only the K-40 nuclei — say so, or use another symbol (carried).
+- content/en/FY8/fy8-9/exercises/solutions.md, L2-08 — "disappears from the environment only by radioactive decay" is the task's assumption — word it as one (carried).
 
 ## Checked
-- Full review: all 25 exercises, their options, feedback, solutions and answers.py read.
-- Every numeric answer recomputed with my own formulas from the task data; all agree within the given digits.
-- Level 1: 92.8 MBq, 16.3 %, 0.0230 1/a, 13.3 kBq, 24.0 h, 3.13 %, 17.5 a.
-- Level 2: 1.00·10⁻⁶ 1/s, 7.3·10¹⁴, 777 MBq, 0.695 mg, 149 s, 60 s, 33.2 1/s, 40 %, 70.9 s, 0.14 1/h; K-40 4.4·10³ Bq.
-- Level 3: 7960 a, 5.05 min, 6.97 %, 2.68 d with 200 and 800 MBq at the start, 4.96 d.
-- The stored values for common mistakes match the errors their feedback describes.
-- L1-09: the four graphs drawn from their code; only C halves every 2.0 h (400, 200, 100, 50 kBq), and D gives 294 kBq at 2.0 h.
-- L2-09 and L2-10 fit their figures: 380 and 58 pulses, and 360 kBq at 5.0 h.
-- The STUK source of L2-08 was not opened; its figures were taken as given.
+- Judged: L3-05, its text and solution; the other tasks are unchanged and were not read again.
+- Independent processes: the remaining fractions multiply, so the exponents and the constants add; right, and the independence is stated. The solution's principle says the same as the task.
+- The formula follows from the lesson's N = N0 e^(-λt); no later-course physics, and it does not give the asked half-lives away.
+- Recomputed: T_eff = 3.065 d, T_bio = 4.96 d, 50.1 % by decay alone against 16.4 % measured, λ_bio = 0.140 1/d > λ_phys = 0.0864 1/d; all agree with the solution and the key.
+- The product of the two fractions gives 254, 162, 103 and 65.5 MBq; the table has 256, 161, 104 and 65.5 MBq.
+- Content hash the same at the start and the end.

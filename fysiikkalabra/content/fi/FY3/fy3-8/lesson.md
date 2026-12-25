@@ -161,7 +161,7 @@ Moni ajattelee, että lämmetessä hiukkaset itse kasvavat. Mikromallissa hiukka
 
 ## Tiivistelmä
 - Lämmetessä hiukkasten värähtely voimistuu ja niiden keskimääräinen etäisyys kasvaa, joten aine laajenee.
-- Lämpötilan muutoksen jälkeen pituus on $l = l_0(1 + \alpha \Delta T)$ ja tilavuus $V = V_0(1 + \gamma \Delta T)$. Pituuden muutos on siis $\Delta l = \alpha l_0 \Delta T$ ja tilavuuden muutos $\Delta V = \gamma V_0 \Delta T$. Kiinteällä aineella $\gamma \approx 3\alpha$.
+- Lämpötilan muutoksen jälkeen pituus on $l = l_0(1 + \alpha \Delta T)$ ja tilavuus $V = V_0(1 + \gamma \Delta T)$. Pituuden muutos on siis $\Delta l = \alpha l_0 \Delta T$ ja tilavuuden muutos $\Delta V = \gamma V_0 \Delta T$. Kiinteällä aineella, joka on samanlaista joka suuntaan, $\gamma \approx 3\alpha$.
 - Nesteet laajenevat enemmän kuin kiinteät aineet ja kaasut paljon enemmän kuin nesteet.
 - Tasaisesti lämpenevä, vapaasti laajeneva ja joka suuntaan samanlainen kappale laajenee kaikkiin suuntiin samassa suhteessa, joten myös reiät suurenevat.
 - Vesi on poikkeus: sen tiheys on suurin noin $4\,{}^\circ\text{C}$:ssa.

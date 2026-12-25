@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f0d30d3443ac980c
+CONTENT-HASH: 92c72e794a595be7
 
 ## Blocking
 (none)
@@ -8,9 +8,8 @@ CONTENT-HASH: f0d30d3443ac980c
 (none)
 
 ## Checked
-- Delta (figure `aktiivisuus`, used by exercise 9-19: curve readings added to its description; teacher-approved text not re-judged).
-- Own captures of preview/en/fy8-9.html: exercise 9-19 with answer and solution open at 390 and 1280 px; the English description read from the DOM.
-- Graph legible, unchanged; no KaTeX errors or page overflow. Other exercises not recaptured.
+- Delta: own 390 and 1280 px captures of preview/en/fy8-9.html (all details open): the iodine-131 task text with the new product of remaining fractions, and its solution's Principle and Formula.
+- Exponents legible, inline equation fits at 390 px; page scroll width equals the viewport, no .katex-error. The rest of the set not re-captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

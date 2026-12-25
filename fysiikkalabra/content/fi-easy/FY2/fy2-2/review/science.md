@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 2121973ce5b5e19d
+CONTENT-HASH: 32613c49863488ac
 
 ## Blocking
 None.
 
 ## Polish
-- lang/fi-easy.json:663 (s_salama; shared with the other languages if they say the same) — the average flash is 1,0 GJ, but the stated range "noin 1–5 GJ" puts the average at its lowest value — give a range on both sides of the average, or say only that the energy varies a lot.
-- exit-ticket.json:3 — "Kotitalous käyttää 50 MJ" gives no time; the day appears only in the question that follows — write "Kotitalous käyttää vuorokaudessa 50 MJ".
+- inquiry.json:191 — the answer 66 MJ is justified by significant figures (“kaksi merkitsevää numeroa, kuten 34 MJ”), but the worked example and the transfer task teach that a subtraction follows the least precise term — say “megajoulen tarkkuudella” here too.
 
 ## Checked
-- Delta only: lesson.md:72, the paragraph before the scale figure; the rest stands as passed in the previous report.
-- The new text is right: a ratio of two energies takes one division, and the condition (same unit) is now stated where it is used. The removed condition (very different magnitudes) was not needed and did not fit the example, whose ratio is about 3.
-- Recomputed: 32 MJ : 10 MJ = 3,2 ≈ 3; the self-check after the figure 1600 MJ : 10 MJ = 160.
-- Consistent with the self-check, the summary, the conclusion's model answer, the 2,2 MJ : 300 kJ check and the transfer task, which all convert to one unit before dividing.
-- Same claim as the Finnish lesson's paragraph.
-- Hash the same at the start and the end.
+- All numbers recomputed: checkpoints (380 kJ, 160), worked example 340 kJ, chain 66 MJ, transfer 51 GJ, chocolate 7.3, lightning 100, exit ticket 2800: agree.
+- Sunlight in one hour from 1361 W/m² and the Earth's cross-section: 6.2e20 J; 1000 years of use is about 41 days of sunlight.
+- Mistake values (60, 34; 351, 51 000; 0.1, 0.01) match the errors described.
+- Conservation figure measured in the picture: motion about 1/4, heat 3/4 of the source width; to scale.
+- Energy scale figure: positions of 1 J, 1 kJ, 10 MJ, 1.6 GJ and 140 TJ are logarithmically right.
+- Simulation energies spot-checked (photon, gas bottle, OL3, Finland's electricity, M 9 earthquake, Sun); estimates marked as such.
+- Koe 1 and 2: E_MJ and E_EJ give 10 and 32 MJ, 620 and 620 EJ.
+- Scope: no formulas for energy forms, no W = Fs, no chain efficiencies; “lämpöenergia” as FY2 allows.
+- Every choice item has exactly one correct option; feedback is right.

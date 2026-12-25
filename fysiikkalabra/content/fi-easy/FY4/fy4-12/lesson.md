@@ -259,7 +259,7 @@ Miksi auton täytyy saavuttaa kaksinkertainen nopeus? Syy näkyy $(t,v)$-kuvaaja
   <foreignObject x="312" y="168.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-9\,\text{m}$</div></foreignObject>
 </svg>
 
-Joskus pyöräilijä on lähtiessä matkan $x_{0\text{B}}$ edellä. Silloin yhtälö on $\tfrac12 a t^2 = x_{0\text{B}} + v\,t$. Se ratkaistaan toisen asteen yhtälön ratkaisukaavalla. Kohtaamishetki on positiivinen juuri. Juuri on yhtälön ratkaisu. Negatiivinen juuri kuvaisi hetkeä ennen lähtöä, eikä se kuulu tilanteeseen. Kaksi positiivista juurta olisi kaksi kohtaamista. Jos positiivista juurta ei ole, kappaleet eivät kohtaa.
+Joskus pyöräilijä on lähtiessä matkan $x_{0\text{B}}$ edellä. Silloin yhtälö on $\tfrac12 a t^2 = x_{0\text{B}} + v\,t$. Se ratkaistaan toisen asteen yhtälön ratkaisukaavalla. Kohtaamishetki on positiivinen juuri. Juuri on yhtälön ratkaisu. Negatiivinen juuri kuvaisi hetkeä ennen lähtöä, eikä se kuulu tilanteeseen. Kaksi positiivista juurta voi olla kaksi kohtaamista. Positiivinenkin juuri kelpaa vain, jos kummankin paikkafunktio pätee vielä sillä hetkellä. Jarruttava auto voi esimerkiksi olla jo pysähtynyt. Silloin se pysyy paikallaan, ja yhtälö kirjoitetaan uudelleen auton pysähtymispaikalla. Jos kelpaavaa juurta ei ole, kappaleet eivät kohtaa.
 
 <figure class="unit-photo"><img src="pics/fy4/helsinki-trams.webp" alt="Kaksi valkoista raitiovaunua vierekkäin kadulla."><figcaption>Kaksi raitiovaunua Helsingissä kesällä 2026.</figcaption></figure>
 
@@ -373,11 +373,11 @@ Yleisin virhe on ajatella, että kappaleilla on kohtaamishetkellä sama nopeus, 
 
 Toinen virhe on ratkaista kohtaamishetki merkitsemällä nopeudet yhtä suuriksi. Silloin löytyy hetki, jolla etumatka on suurimmillaan tai pienimmillään. Kappaleet eivät silloin ole samassa paikassa. Kohtaamisessa yhtä suuria ovat paikat.
 
-Kolmas virhe on lukea $(t,v)$-kuvaajan leikkauspiste kohtaamiseksi. Siinä viivat leikkaavat, kun nopeudet ovat yhtä suuret. Kohtaamisen näkee vain $(t,x)$-kuvaajasta.
+Kolmas virhe on lukea $(t,v)$-kuvaajan leikkauspiste kohtaamiseksi. Siinä viivat leikkaavat, kun nopeudet ovat yhtä suuret. Kohtaaminen näkyy $(t,x)$-kuvaajan leikkauspisteenä. $(t,v)$-kuvaajasta sen voi päätellä vain pinta-aloista ja lähtöpaikoista.
 
 ## Tiivistelmä
 - Kahden kappaleen paikat mitataan samassa koordinaatistossa: sama origo, sama positiivinen suunta ja sama kello.
 - Kappaleet kohtaavat, kun $x_\text{A}(t) = x_\text{B}(t)$. Yhtälöstä saadaan kohtaamishetki. Kun hetki sijoitetaan paikkafunktioon, saadaan kohtaamispaikka.
 - $(t,x)$-kuvaajassa kohtaaminen on viivojen leikkauspiste. Kohtaamisessa nopeudet ovat yleensä erisuuret.
-- Kun toinen liike on tasaisesti kiihtyvää, yhtälö on toisen asteen yhtälö. Jokainen positiivinen juuri on kohtaaminen (niitä voi olla kaksi). Negatiivinen juuri on ennen lähtöä, eikä se kuulu tilanteeseen.
+- Kun toinen liike on tasaisesti kiihtyvää, yhtälö on toisen asteen yhtälö. Positiivinen juuri on kohtaaminen, jos molempien paikkafunktiot pätevät vielä silloin (juuria voi olla kaksi). Negatiivinen juuri on ennen lähtöä, eikä se kuulu tilanteeseen.
 - Kun takana oleva kappale lähtee hitaampana ja tulee lopulta nopeammaksi, etumatka on suurimmillaan silloin, kun nopeudet ovat yhtä suuret. Se ei ole kohtaamishetki.

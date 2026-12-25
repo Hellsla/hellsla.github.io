@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: df21081793f56084
+CONTENT-HASH: 9ae9a163b2262d05
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY6/fy6-1/exercises/solutions.md, L3-05 b) — the line divides by the shown 1,92·10⁻⁵ m/s (gives 5,208·10⁴ s) but prints 5,2065·10⁴ s from the unrounded speed — write the speed as 1,9207·10⁻⁵ m/s in that fraction.
+- content/fi-easy/FY6/fy6-1/exercises/solutions.md:39 — "Jokainen coulombi tuo moottorille 12 J" still words it as the coulomb carrying the energy (the lesson brief does the same, no error) — for one wording: "Jokaista coulombia kohti moottorille siirtyy 12 J".
+- content/fi-easy/FY6/fy6-1/exercises/solutions.md:187, L3-05 b) — the shown 1.92 · 10⁻⁵ m/s gives 5.208 · 10⁴ s, the line prints 5.2065 · 10⁴ s from the unrounded speed (carried) — write 1.9207 · 10⁻⁵ m/s in the fraction.
 
 ## Checked
-- Judged: the changes since the previous PASS, in the context of their tasks; the unchanged solutions were not read again line by line.
-- New figure task-switch (L1-07), seen rendered: battery, open switch and lamp in one loop, the only gap is the switch. It shows only the given situation: no current, no lit lamp. Its description says the same.
-- The reworded first sentence keeps the situation; exactly one option is right, and the feedback (current zero everywhere) agrees with the figure.
-- One script recomputed all 16 numeric answers with my own formulas; exercises.json and answers.py agree. L3-05 b): 14,46 h.
-- Also changed since this report's last PASS: the wrong-answer hints and L3-05 b); values and feedback are right.
-- figures.json was completed during the review: the new figure's translated description were read and match the Finnish. The hash is of that version, read again at the end.
+- Judged: the diff since the last PASS, in the context of its tasks; unchanged solutions were not read again.
+- The three reworded principles (12 V · 150 C, 3.7 V · 3000 mAh, 9 V against AA battery) say energy transferred per coulomb, as the definition U = E/Q and the lesson do; a coulomb is no longer said to transfer energy itself.
+- Recomputed: 1800 J, 39.96 kJ, energy ratio 1.2; the wording fits the unchanged calculations.
+- L2-08 hints: 80 J leaves out the falling part (4.0 V · 20 C), 35 is the charge in coulombs; both hints name the right error, answer 140 J.
+- L3-05 a): electrons before the cross-section and at most v · 1 s from it is the exact condition; v = 0.0192 mm/s, 14.46 h.
+- figures.json: the two new descriptions agree with their Finnish text.
+- Content hash the same at the start and the end.
