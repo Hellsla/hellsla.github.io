@@ -59,11 +59,11 @@
         {
           "text": "About $400$, because during the second half-life half of the remaining nuclei decay.",
           "correct": true,
-          "feedback": "In the model this is exactly what happens: in series 1 there were $792$ undecayed nuclei at $20\\,\\text{s}$ and $399$ at $40\\,\\text{s}$. During every half-life the same fraction of the remaining nuclei decays, so at $40\\,\\text{s}$ about a quarter is left and at $60\\,\\text{s}$ about an eighth ($208$)."
+          "feedback": "This is exactly what happens in the model: in series 1 there were $792$ undecayed nuclei at $20\\,\\text{s}$ and $399$ at $40\\,\\text{s}$. During every half-life the same fraction of the remaining nuclei decays, so at $40\\,\\text{s}$ about a quarter is left and at $60\\,\\text{s}$ about an eighth ($208$)."
         },
         {
           "text": "None, because first one half decays and in the next half-life the other.",
-          "feedback": "In the model it goes differently: at $40\\,\\text{s}$ there were still $399$ undecayed nuclei. During the second half-life half of the *remaining* nuclei decay, that is, about $400$ nuclei, not all $800$. There are fewer and fewer decays, because there are fewer and fewer nuclei that can decay."
+          "feedback": "In the model, something different happens: at $40\\,\\text{s}$ there were still $399$ undecayed nuclei. During the second half-life half of the *remaining* nuclei decay, that is, about $400$ nuclei, not all $800$. There are fewer and fewer decays, because there are fewer and fewer nuclei that can decay."
         },
         {
           "text": "It cannot be predicted, because every nucleus decays at a random moment.",
@@ -86,19 +86,19 @@
         {
           "text": "In both about a half, but in the small sample the fraction varies more from one experiment to another.",
           "correct": true,
-          "feedback": "In the model this is exactly what happens: of $20$ nuclei the undecayed numbers were $7$, $12$, $13$, $7$ and $10$, so the fraction varied between $0.35$ and $0.65$. Of $1600$ nuclei the fraction was in every series between $0.489$ and $0.509$. The more nuclei, the smaller the relative effect of randomness."
+          "feedback": "This is exactly what happens in the model: of $20$ nuclei the undecayed numbers were $7$, $12$, $13$, $7$ and $10$, so the fraction varied between $0.35$ and $0.65$. Of $1600$ nuclei the fraction was in every series between $0.489$ and $0.509$. The more nuclei, the smaller the relative effect of randomness."
         },
         {
           "text": "In both exactly a half is undecayed every time, because the half-life is defined exactly like that.",
-          "feedback": "In the model it goes differently: of $20$ nuclei the undecayed numbers in different series were $7$, $12$, $13$, $7$ and $10$. The half-life describes the behaviour of a large group of nuclei. In a small group chance can deviate from a half by a lot."
+          "feedback": "In the model, something different happens: of $20$ nuclei the undecayed numbers in different series were $7$, $12$, $13$, $7$ and $10$. The half-life describes the behaviour of a large group of nuclei. In a small group chance can deviate from a half by a lot."
         },
         {
           "text": "The small sample decays faster, so clearly less than a half is undecayed every time.",
-          "feedback": "In the model it goes differently: in the series of $20$ nuclei the undecayed number was sometimes below and sometimes above a half ($7$, $12$, $13$ …). Every nucleus decays with the same probability regardless of how many other nuclei there are in the sample, so the half-life does not depend on the size of the sample."
+          "feedback": "In the model, something different happens: in the series of $20$ nuclei the undecayed number was sometimes below and sometimes above a half ($7$, $12$, $13$ …). Every nucleus decays with the same probability regardless of how many other nuclei there are in the sample, so the half-life does not depend on the size of the sample."
         },
         {
           "text": "The large sample decays faster, because the decaying nuclei make their neighbours decay too.",
-          "feedback": "In the model it goes differently: of the samples of $1600$ nuclei the undecayed fraction at one half-life was $0.489$–$0.509$, that is, about a half, not less. Radioactive nuclei decay independently of each other: the decay of a neighbour does not change the probability of a nucleus decaying."
+          "feedback": "In the model, something different happens: of the samples of $1600$ nuclei the undecayed fraction at one half-life was $0.489$–$0.509$, that is, about a half, not less. Radioactive nuclei decay independently of each other: the decay of a neighbour does not change the probability of a nucleus decaying."
         }
       ]
     },

@@ -56,16 +56,16 @@
       "choices": [
         {
           "text": "Twice as many electrons are released, and the kinetic energy of the fastest electrons doubles.",
-          "feedback": "In the model it partly goes differently: the number of electrons doubles, but the maximum kinetic energy stays at $0.70\\,\\text{eV}$. One electron always receives the energy of one photon, and the photon energy depends only on the wavelength."
+          "feedback": "In the model, this is only partly what happens: the number of electrons doubles, but the maximum kinetic energy stays at $0.70\\,\\text{eV}$. One electron always receives the energy of one photon, and the photon energy depends only on the wavelength."
         },
         {
           "text": "Twice as many electrons are released, but the kinetic energy of the fastest electrons stays the same.",
           "correct": true,
-          "feedback": "In the model this is exactly what happens: at an intensity of $20\\,\\%$ the figure shows $8$ electrons released per second and at $40\\,\\%$ $16$, but the maximum kinetic energy is $0.70\\,\\text{eV}$ every time. Brighter light brings more photons of the same kind."
+          "feedback": "This is exactly what happens in the model: at an intensity of $20\\,\\%$ the figure shows $8$ electrons released per second and at $40\\,\\%$ $16$, but the maximum kinetic energy is $0.70\\,\\text{eV}$ every time. Brighter light brings more photons of the same kind."
         },
         {
           "text": "The same number of electrons is released, but they are faster, because brighter light brings more energy.",
-          "feedback": "In the model it goes differently: the maximum kinetic energy stays at $0.70\\,\\text{eV}$, and twice as many electrons are released. The extra energy comes as more photons, each of which releases at most one electron."
+          "feedback": "In the model, something different happens: the maximum kinetic energy stays at $0.70\\,\\text{eV}$, and twice as many electrons are released. The extra energy comes as more photons, each of which releases at most one electron."
         },
         {
           "text": "Nothing changes, because the colour of the light is the same.",
@@ -87,16 +87,16 @@
       "choices": [
         {
           "text": "Electrons start to be released when the light is bright enough, because more energy arrives at the plate each second.",
-          "feedback": "In the model it goes differently: at a wavelength of $650\\,\\text{nm}$ the number of released electrons is $0$ at any intensity. Brighter light does bring more energy, but it comes as more photons, each of which has an energy of only $1.91\\,\\text{eV}$. That is not enough for the work function of sodium, $2.36\\,\\text{eV}$."
+          "feedback": "In the model, something different happens: at a wavelength of $650\\,\\text{nm}$ the number of released electrons is $0$ at any intensity. Brighter light does bring more energy, but it comes as more photons, each of which has an energy of only $1.91\\,\\text{eV}$. That is not enough for the work function of sodium, $2.36\\,\\text{eV}$."
         },
         {
           "text": "No electrons are released at any intensity, because the colour of the light decides whether electrons are released.",
           "correct": true,
-          "feedback": "In the model this is exactly what happens: at a wavelength of $650\\,\\text{nm}$ no electrons at all are released, even at an intensity of $100\\,\\%$. The energy of one photon is $1.91\\,\\text{eV}$, which is smaller than the work function of sodium, $2.36\\,\\text{eV}$. The intensity changes only the number of photons."
+          "feedback": "This is exactly what happens in the model: at a wavelength of $650\\,\\text{nm}$ no electrons at all are released, even at an intensity of $100\\,\\%$. The energy of one photon is $1.91\\,\\text{eV}$, which is smaller than the work function of sodium, $2.36\\,\\text{eV}$. The intensity changes only the number of photons."
         },
         {
           "text": "Electrons start to be released after a while, when they have had time to collect enough energy.",
-          "feedback": "In the model it goes differently: no electrons are released even if the illumination continues. An electron does not collect energy from many photons but receives the energy of one photon at once, $1.91\\,\\text{eV}$, which is not enough for the work function $2.36\\,\\text{eV}$."
+          "feedback": "In the model, something different happens: no electrons are released even if the illumination continues. An electron does not collect energy from many photons but receives the energy of one photon at once, $1.91\\,\\text{eV}$, which is not enough for the work function $2.36\\,\\text{eV}$."
         }
       ]
     },

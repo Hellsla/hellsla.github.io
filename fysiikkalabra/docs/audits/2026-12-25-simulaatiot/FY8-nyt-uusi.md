@@ -18,9 +18,9 @@
 
 | NYT | UUSI | en |
 |---|---|---|
-| ”Mallin arvot/tiedot tukevat tätä” | ”Mallissa käy juuri näin” | In the model this is exactly what happens |
-| ”Mallin arvot/tiedot kumoavat tämän” (ja ”osoittavat, että tämä ei pidä paikkaansa”, ”näyttävät, että tämä on väärin”) | ”Mallissa käy toisin” | In the model it goes differently |
-| fy8-1: ”kumoavat osan tästä”, ”näyttävät, että tämä on osittain väärin” | ”Mallissa käy osittain toisin” | In the model it partly goes differently |
+| ”Mallin arvot/tiedot tukevat tätä” | ”Mallissa käy juuri näin” | This is exactly what happens in the model |
+| ”Mallin arvot/tiedot kumoavat tämän” (ja ”osoittavat, että tämä ei pidä paikkaansa”, ”näyttävät, että tämä on väärin”) | ”Mallissa käy toisin” | In the model, something different happens |
+| fy8-1: ”kumoavat osan tästä”, ”näyttävät, että tämä on osittain väärin” | ”Mallissa käy osittain toisin” | In the model, this is only partly what happens |
 
 Sanaa ”mittaus” ei vaihdettu: FY8:n teksteissä se tarkoittaa joko todellista mittausta, simulaation sisäistä mittaustapahtumaa
 (fy8-4 reitin mittaus, fy8-5 paikan mittaus, fy8-12 pulssimittaus) tai lausetta ”mallin arvoja eivätkä mittauksia”.

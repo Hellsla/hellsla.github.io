@@ -60,19 +60,19 @@
         {
           "text": "Exactly one on average; the others escape or are absorbed.",
           "correct": true,
-          "feedback": "In the model this is exactly what happens. When the control rods were $25\\,\\%$ in, the multiplication factor was $k = 1.00$ and in generation $20$ there were $934$ neutrons, close to the initial $1000$. With the rods pulled out ($k = 1.20$) the number grew to $39\\,387$, and with the rods $50\\,\\%$ in ($k = 0.80$) it fell to $7$."
+          "feedback": "This is exactly what happens in the model. When the control rods were $25\\,\\%$ in, the multiplication factor was $k = 1.00$ and in generation $20$ there were $934$ neutrons, close to the initial $1000$. With the rods pulled out ($k = 1.20$) the number grew to $39\\,387$, and with the rods $50\\,\\%$ in ($k = 0.80$) it fell to $7$."
         },
         {
           "text": "All $2.5$, because every neutron has to split a new nucleus.",
-          "feedback": "In the model it goes differently: if more than one new neutron is produced per neutron, the chain grows. With the rods out ($k = 1.20$) there were already $39\\,387$ neutrons in generation $20$. Steady power requires the same number of fissions in every generation, that is, $k = 1$."
+          "feedback": "In the model, something different happens: if more than one new neutron is produced per neutron, the chain grows. With the rods out ($k = 1.20$) there were already $39\\,387$ neutrons in generation $20$. Steady power requires the same number of fissions in every generation, that is, $k = 1$."
         },
         {
           "text": "About half, that is $1.25$, to keep the chain under control.",
-          "feedback": "In the model it goes differently: when one neutron produces more than one new neutron on average, the number grows in every generation. At steady power every fission causes exactly one new fission on average; with the rods $25\\,\\%$ in ($k = 1.00$) there were still about $1000$ neutrons ($934$) in generation $20$."
+          "feedback": "In the model, something different happens: when one neutron produces more than one new neutron on average, the number grows in every generation. At steady power every fission causes exactly one new fission on average; with the rods $25\\,\\%$ in ($k = 1.00$) there were still about $1000$ neutrons ($934$) in generation $20$."
         },
         {
           "text": "None, because the reactor feeds in neutrons from an external source.",
-          "feedback": "In the model it goes differently: when the neutrons do not cause enough new fissions ($k = 0.80$), the chain dies out, and in generation $20$ only $7$ neutrons were left. The chain reaction of a reactor sustains itself when every fission causes on average one new fission."
+          "feedback": "In the model, something different happens: when the neutrons do not cause enough new fissions ($k = 0.80$), the chain dies out, and in generation $20$ only $7$ neutrons were left. The chain reaction of a reactor sustains itself when every fission causes on average one new fission."
         }
       ]
     },
@@ -91,19 +91,19 @@
         {
           "text": "About $3000$, because the growth compounds from generation to generation.",
           "correct": true,
-          "feedback": "In the model this is exactly what happens: in series 1 there were $1437$ neutrons in generation $10$, $1987$ in generation $20$ and $3264$ in generation $30$. The model's prediction is $1000 \\cdot 1.04^{30} \\approx 3243$. When the increase is always $4\\,\\%$ of the current number, the growth accelerates."
+          "feedback": "This is exactly what happens in the model: in series 1 there were $1437$ neutrons in generation $10$, $1987$ in generation $20$ and $3264$ in generation $30$. The model's prediction is $1000 \\cdot 1.04^{30} \\approx 3243$. When the increase is always $4\\,\\%$ of the current number, the growth accelerates."
         },
         {
           "text": "About $1040$, because $4\\,\\%$ is a small excess.",
-          "feedback": "In the model it goes differently: in generation $30$ there were $3264$ neutrons. The four percent growth repeats in every generation, so the number is multiplied $30$ times by $1.04$: $1.04^{30} \\approx 3.2$."
+          "feedback": "In the model, something different happens: in generation $30$ there were $3264$ neutrons. The four percent growth repeats in every generation, so the number is multiplied $30$ times by $1.04$: $1.04^{30} \\approx 3.2$."
         },
         {
           "text": "About $2200$, because $40$ more neutrons are added in every generation.",
-          "feedback": "In the model it goes differently: in generation $30$ there were $3264$ neutrons, not $2200$. The increase is $4\\,\\%$ of the *current* number, so it grows as the chain grows: first $40$, after generation $20$ already about $80$ neutrons per generation."
+          "feedback": "In the model, something different happens: in generation $30$ there were $3264$ neutrons, not $2200$. The increase is $4\\,\\%$ of the *current* number, so it grows as the chain grows: first $40$, after generation $20$ already about $80$ neutrons per generation."
         },
         {
           "text": "Over a million, because the chain explodes as soon as $k > 1$.",
-          "feedback": "In the model it goes differently: in generation $30$ there were $3264$ neutrons. The growth is exponential, but when $k$ is only slightly above $1$, it is slow at first. A million would be reached only after about $176$ generations."
+          "feedback": "In the model, something different happens: in generation $30$ there were $3264$ neutrons. The growth is exponential, but when $k$ is only slightly above $1$, it is slow at first. A million would be reached only after about $176$ generations."
         }
       ]
     },

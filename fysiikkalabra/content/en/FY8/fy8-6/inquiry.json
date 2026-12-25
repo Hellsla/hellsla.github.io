@@ -56,16 +56,16 @@
       "choices": [
         {
           "text": "The current through all of them is equal, because the voltage is the same and the LEDs are similar components.",
-          "feedback": "In the model it goes differently: the current through the red LED is $17.8\\,\\text{mA}$, through the green one only $0.11\\,\\text{mA}$, and practically no current flows through the blue and violet ones. An LED is not a resistor: a clear current flows through it only when the voltage is enough to give an electron the energy of a photon."
+          "feedback": "In the model, something different happens: the current through the red LED is $17.8\\,\\text{mA}$, through the green one only $0.11\\,\\text{mA}$, and practically no current flows through the blue and violet ones. An LED is not a resistor: a clear current flows through it only when the voltage is enough to give an electron the energy of a photon."
         },
         {
           "text": "The current of the red one is greatest and those of the blue and violet ones almost zero, because their photons require more energy.",
           "correct": true,
-          "feedback": "In the model this is exactly what happens: the current of the red LED is $17.8\\,\\text{mA}$, that of the orange one $13.9\\,\\text{mA}$, that of the yellow one $11.1\\,\\text{mA}$, that of the green one $0.11\\,\\text{mA}$, and the current of the blue and violet ones is practically zero. The voltage $2.20\\,\\text{V}$ gives an electron the energy $2.20\\,\\text{eV}$, which is enough to create a red photon, about $2.0\\,\\text{eV}$, but not a blue one, about $2.6\\,\\text{eV}$."
+          "feedback": "This is exactly what happens in the model: the current of the red LED is $17.8\\,\\text{mA}$, that of the orange one $13.9\\,\\text{mA}$, that of the yellow one $11.1\\,\\text{mA}$, that of the green one $0.11\\,\\text{mA}$, and the current of the blue and violet ones is practically zero. The voltage $2.20\\,\\text{V}$ gives an electron the energy $2.20\\,\\text{eV}$, which is enough to create a red photon, about $2.0\\,\\text{eV}$, but not a blue one, about $2.6\\,\\text{eV}$."
         },
         {
           "text": "The current of the blue and violet ones is greatest and that of the red one smallest, because photons of short-wavelength light have the most energy.",
-          "feedback": "In the model it goes differently: the current of the blue and violet LEDs is practically zero and that of the red one $17.8\\,\\text{mA}$. Precisely because the energy of a blue photon is large, about $2.6\\,\\text{eV}$, an electron needs a voltage greater than $2.20\\,\\text{V}$ to create it."
+          "feedback": "In the model, something different happens: the current of the blue and violet LEDs is practically zero and that of the red one $17.8\\,\\text{mA}$. Precisely because the energy of a blue photon is large, about $2.6\\,\\text{eV}$, an electron needs a voltage greater than $2.20\\,\\text{V}$ to create it."
         }
       ]
     },
@@ -85,23 +85,23 @@
         {
           "text": "The current grows steadily and in direct proportion to the voltage, starting from zero, as in a resistor.",
           "figure": "fy8-6/opt-suora",
-          "feedback": "In the model it goes differently: at the voltage $1.50\\,\\text{V}$ the current is practically zero, and even at $1.80\\,\\text{V}$ only $0.19\\,\\text{mA}$. Only above about $1.9\\,\\text{V}$ does the current grow, by about $5.6\\,\\text{mA}$ for every $0.10\\,\\text{V}$. An LED does not obey Ohm's law."
+          "feedback": "In the model, something different happens: at the voltage $1.50\\,\\text{V}$ the current is practically zero, and even at $1.80\\,\\text{V}$ only $0.19\\,\\text{mA}$. Only above about $1.9\\,\\text{V}$ does the current grow, by about $5.6\\,\\text{mA}$ for every $0.10\\,\\text{V}$. An LED does not obey Ohm's law."
         },
         {
           "text": "The current is almost zero up to a certain voltage and then grows steeply and almost linearly.",
           "figure": "fy8-6/opt-kynnys",
           "correct": true,
-          "feedback": "In the model this is exactly what happens: in the range $1.50$–$1.80\\,\\text{V}$ the current is less than $0.2\\,\\text{mA}$, but at $2.00\\,\\text{V}$ it is $6.7\\,\\text{mA}$ and at $2.40\\,\\text{V}$ $28.9\\,\\text{mA}$. Because of conservation of energy, an electron must receive at least approximately the energy of a photon before the LED emits light clearly."
+          "feedback": "This is exactly what happens in the model: in the range $1.50$–$1.80\\,\\text{V}$ the current is less than $0.2\\,\\text{mA}$, but at $2.00\\,\\text{V}$ it is $6.7\\,\\text{mA}$ and at $2.40\\,\\text{V}$ $28.9\\,\\text{mA}$. Because of conservation of energy, an electron must receive at least approximately the energy of a photon before the LED emits light clearly."
         },
         {
           "text": "The current grows until the LED lights up and stays the same after that, even if the voltage is raised further.",
           "figure": "fy8-6/opt-tasanne",
-          "feedback": "In the model it goes differently: after the LED lights up the current still grows, from $6.7\\,\\text{mA}$ at $2.00\\,\\text{V}$ to $28.9\\,\\text{mA}$ at $2.40\\,\\text{V}$, and the LED becomes brighter. Each electron creates at most one photon, so a greater current means more photons."
+          "feedback": "In the model, something different happens: after the LED lights up the current still grows, from $6.7\\,\\text{mA}$ at $2.00\\,\\text{V}$ to $28.9\\,\\text{mA}$ at $2.40\\,\\text{V}$, and the LED becomes brighter. Each electron creates at most one photon, so a greater current means more photons."
         },
         {
           "text": "The current keeps growing but more and more slowly, as in a filament lamp.",
           "figure": "fy8-6/opt-hidastuu",
-          "feedback": "In the model it goes differently: the current does not grow more slowly as the voltage rises. At $1.80\\,\\text{V}$ the current is only $0.19\\,\\text{mA}$, but from $2.00\\,\\text{V}$ on it grows steeply, by about $5.6\\,\\text{mA}$ for every $0.10\\,\\text{V}$, and the growth does not slow down."
+          "feedback": "In the model, something different happens: the current does not grow more slowly as the voltage rises. At $1.80\\,\\text{V}$ the current is only $0.19\\,\\text{mA}$, but from $2.00\\,\\text{V}$ on it grows steeply, by about $5.6\\,\\text{mA}$ for every $0.10\\,\\text{V}$, and the growth does not slow down."
         }
       ]
     },

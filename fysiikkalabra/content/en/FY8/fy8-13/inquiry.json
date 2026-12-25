@@ -56,11 +56,11 @@
         {
           "text": "About $10\\,\\mu\\text{Sv/h}$, because the radiation is spread over four times the area.",
           "correct": true,
-          "feedback": "In the model this is exactly what happens: at $1.0\\,\\text{m}$ $40.0\\,\\mu\\text{Sv/h}$, at $2.0\\,\\text{m}$ $10.0\\,\\mu\\text{Sv/h}$ and at $4.0\\,\\text{m}$ $2.50\\,\\mu\\text{Sv/h}$. When the distance doubles, the dose rate falls to a quarter."
+          "feedback": "This is exactly what happens in the model: at $1.0\\,\\text{m}$ $40.0\\,\\mu\\text{Sv/h}$, at $2.0\\,\\text{m}$ $10.0\\,\\mu\\text{Sv/h}$ and at $4.0\\,\\text{m}$ $2.50\\,\\mu\\text{Sv/h}$. When the distance doubles, the dose rate falls to a quarter."
         },
         {
           "text": "About $20\\,\\mu\\text{Sv/h}$, because double the distance halves the radiation hitting the meter.",
-          "feedback": "In the model it goes differently: at $2.0\\,\\text{m}$ the meter showed $10.0\\,\\mu\\text{Sv/h}$, not $20\\,\\mu\\text{Sv/h}$. Radiation spreads in every direction, so it is spread over the surface of a sphere whose area grows as the square of the distance: at double the distance the area is four times as large."
+          "feedback": "In the model, something different happens: at $2.0\\,\\text{m}$ the meter showed $10.0\\,\\mu\\text{Sv/h}$, not $20\\,\\mu\\text{Sv/h}$. Radiation spreads in every direction, so it is spread over the surface of a sphere whose area grows as the square of the distance: at double the distance the area is four times as large."
         },
         {
           "text": "Still about $40\\,\\mu\\text{Sv/h}$, because air hardly attenuates gamma radiation.",
@@ -83,15 +83,15 @@
         {
           "text": "About $10\\,\\mu\\text{Sv/h}$, because the second layer halves the radiation that got through the first.",
           "correct": true,
-          "feedback": "In the model this is exactly what happens: $0$, $6$, $12$ and $18\\,\\text{mm}$ of lead gave $40.0$, $20.0$, $10.0$ and $5.00\\,\\mu\\text{Sv/h}$. Every $6\\,\\text{mm}$ layer attenuates the same fraction of the radiation arriving at it, that is, halves it."
+          "feedback": "This is exactly what happens in the model: $0$, $6$, $12$ and $18\\,\\text{mm}$ of lead gave $40.0$, $20.0$, $10.0$ and $5.00\\,\\mu\\text{Sv/h}$. Every $6\\,\\text{mm}$ layer attenuates the same fraction of the radiation arriving at it, that is, halves it."
         },
         {
           "text": "Nothing, because two halves stop all the radiation.",
-          "feedback": "In the model it goes differently: behind $12\\,\\text{mm}$ the meter showed $10.0\\,\\mu\\text{Sv/h}$, and even behind $30\\,\\text{mm}$ $1.25\\,\\mu\\text{Sv/h}$. Every layer attenuates half of the radiation *arriving at it*, so the radiation weakens but does not end completely."
+          "feedback": "In the model, something different happens: behind $12\\,\\text{mm}$ the meter showed $10.0\\,\\mu\\text{Sv/h}$, and even behind $30\\,\\text{mm}$ $1.25\\,\\mu\\text{Sv/h}$. Every layer attenuates half of the radiation *arriving at it*, so the radiation weakens but does not end completely."
         },
         {
           "text": "Still about $20\\,\\mu\\text{Sv/h}$, because the first layer has already stopped the weak photons and the rest go through the lead.",
-          "feedback": "In the model it goes differently: behind $12\\,\\text{mm}$ the dose rate was $10.0\\,\\mu\\text{Sv/h}$, half of the value at $6\\,\\text{mm}$. Photons of the same energy are absorbed at random, so every layer attenuates the same fraction of those that arrive at it."
+          "feedback": "In the model, something different happens: behind $12\\,\\text{mm}$ the dose rate was $10.0\\,\\mu\\text{Sv/h}$, half of the value at $6\\,\\text{mm}$. Photons of the same energy are absorbed at random, so every layer attenuates the same fraction of those that arrive at it."
         }
       ]
     },

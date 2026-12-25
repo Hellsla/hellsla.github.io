@@ -61,12 +61,12 @@
           "text": "The wavelength gets shorter, and the gaps between successive lines get smaller.",
           "figure": "fy8-2/opt-loivenee",
           "correct": true,
-          "feedback": "In the model this is exactly what happens: $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ and $410\\,\\text{nm}$. The gaps are $170\\,\\text{nm}$, $52\\,\\text{nm}$ and $24\\,\\text{nm}$. A higher starting level gives a greater energy difference and therefore a shorter wavelength, but because the highest levels are close together, the energy difference grows less and less, and the lines crowd together near the violet end."
+          "feedback": "This is exactly what happens in the model: $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ and $410\\,\\text{nm}$. The gaps are $170\\,\\text{nm}$, $52\\,\\text{nm}$ and $24\\,\\text{nm}$. A higher starting level gives a greater energy difference and therefore a shorter wavelength, but because the highest levels are close together, the energy difference grows less and less, and the lines crowd together near the violet end."
         },
         {
           "text": "The wavelength gets longer, because the electron falls a longer distance.",
           "figure": "fy8-2/opt-nousee",
-          "feedback": "In the model it goes differently: the wavelengths get shorter, $656\\,\\text{nm}$ → $486\\,\\text{nm}$ → $434\\,\\text{nm}$ → $410\\,\\text{nm}$. A greater energy difference $E_\\text{u} - E_\\text{l}$ means a greater photon energy $\\tfrac{hc}{\\lambda}$ and therefore a *shorter* wavelength."
+          "feedback": "In the model, something different happens: the wavelengths get shorter, $656\\,\\text{nm}$ → $486\\,\\text{nm}$ → $434\\,\\text{nm}$ → $410\\,\\text{nm}$. A greater energy difference $E_\\text{u} - E_\\text{l}$ means a greater photon energy $\\tfrac{hc}{\\lambda}$ and therefore a *shorter* wavelength."
         },
         {
           "text": "The wavelength gets shorter in equal steps, because the starting level rises by one each time.",
@@ -76,7 +76,7 @@
         {
           "text": "The wavelength stays the same, because all the transitions end at the same level.",
           "figure": "fy8-2/opt-vaakasuora",
-          "feedback": "In the model it goes differently: there are four lines at different wavelengths. The energy of a photon is the difference between *two* levels, so the starting level affects it just as much as the final level."
+          "feedback": "In the model, something different happens: there are four lines at different wavelengths. The energy of a photon is the difference between *two* levels, so the starting level affects it just as much as the final level."
         }
       ]
     },
@@ -95,19 +95,19 @@
         {
           "text": "Only in the ultraviolet range; there are no dark lines in the visible range.",
           "correct": true,
-          "feedback": "In the model this is exactly what happens: transitions from level $1$ to levels $2$–$6$ require photons of $122\\,\\text{nm}$, $103\\,\\text{nm}$, $97\\,\\text{nm}$, $95\\,\\text{nm}$ and $94\\,\\text{nm}$. The nearest level is $10.2\\,\\text{eV}$ above the ground state, but the energy of photons of visible light is only about $1.7$–$3.3\\,\\text{eV}$. Therefore cold hydrogen gas is transparent to visible light."
+          "feedback": "This is exactly what happens in the model: transitions from level $1$ to levels $2$–$6$ require photons of $122\\,\\text{nm}$, $103\\,\\text{nm}$, $97\\,\\text{nm}$, $95\\,\\text{nm}$ and $94\\,\\text{nm}$. The nearest level is $10.2\\,\\text{eV}$ above the ground state, but the energy of photons of visible light is only about $1.7$–$3.3\\,\\text{eV}$. Therefore cold hydrogen gas is transparent to visible light."
         },
         {
           "text": "In the same places as the four visible bright lines of hot hydrogen gas.",
-          "feedback": "In the model it goes differently: the visible lines are formed in transitions to level $n = 2$, and the corresponding photons can be absorbed only by an atom that is already at level $2$. Absorptions starting from the ground state require ultraviolet, $94$–$122\\,\\text{nm}$. The dark visible lines of hydrogen are formed only in a gas so hot, such as the atmospheres of stars, that some of the atoms are at level $2$ already."
+          "feedback": "In the model, something different happens: the visible lines are formed in transitions to level $n = 2$, and the corresponding photons can be absorbed only by an atom that is already at level $2$. Absorptions starting from the ground state require ultraviolet, $94$–$122\\,\\text{nm}$. The dark visible lines of hydrogen are formed only in a gas so hot, such as the atmospheres of stars, that some of the atoms are at level $2$ already."
         },
         {
           "text": "Nowhere, because the spectrum only dims evenly as the gas shades the light.",
-          "feedback": "In the model it goes differently: an atom absorbs only photons whose energy is exactly the difference between two levels, so dark lines appear in the spectrum at certain wavelengths ($122\\,\\text{nm}$, $103\\,\\text{nm}$ …). The other wavelengths longer than the ionisation limit ($91\\,\\text{nm}$) pass through the gas without weakening."
+          "feedback": "In the model, something different happens: an atom absorbs only photons whose energy is exactly the difference between two levels, so dark lines appear in the spectrum at certain wavelengths ($122\\,\\text{nm}$, $103\\,\\text{nm}$ …). The other wavelengths longer than the ionisation limit ($91\\,\\text{nm}$) pass through the gas without weakening."
         },
         {
           "text": "Everywhere in the spectrum, because a cold gas absorbs more than a hot one.",
-          "feedback": "In the model it goes differently: a cold gas absorbs only the wavelengths of transitions starting from the ground state, which are all ultraviolet ($94$–$122\\,\\text{nm}$). Coldness does not increase absorption: a gas absorbs only transitions that start from states in which its atoms are, and in cold hydrogen the atoms are in the ground state."
+          "feedback": "In the model, something different happens: a cold gas absorbs only the wavelengths of transitions starting from the ground state, which are all ultraviolet ($94$–$122\\,\\text{nm}$). Coldness does not increase absorption: a gas absorbs only transitions that start from states in which its atoms are, and in cold hydrogen the atoms are in the ground state."
         }
       ]
     },
