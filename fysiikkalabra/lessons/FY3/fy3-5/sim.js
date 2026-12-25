@@ -148,7 +148,7 @@ new p5((p) => {
       params: { push: { input: selPush.elt, unit: '' }, wall: { input: selWall.elt, unit: '' } },
       reset: () => { selPush.value('hidas'); selWall.value('eristetty'); restart(); update(); },
       get: () => { const S = window.simState, r = (x, d) => Math.round(x * 10 ** d) / 10 ** d + 0;   // table values as shown
-        return Object.assign({}, S, { W: r(S.W, 1), Q: r(S.Q, 1), dU: r(S.dU, 1), T: r(S.T, 0), dT: r(S.dT, 0), p: r(S.p, 2) }); },
+        return Object.assign({}, S, { W: r(S.W, 1), Q: r(S.Q, 1), dU: r(S.dU, 1), T: r(S.T, 0), dT: r(S.dT, 1), p: r(S.p, 2) }); },
       step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
     });
   };

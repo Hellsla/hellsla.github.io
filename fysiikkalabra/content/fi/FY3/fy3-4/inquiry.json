@@ -154,11 +154,13 @@
       "measure": [
         {
           "key": "pOver",
-          "label": "ρgh (kPa)"
+          "label": "ρgh (kPa)",
+          "decimals": 1
         },
         {
           "key": "pTotal",
-          "label": "p (kPa)"
+          "label": "p (kPa)",
+          "decimals": 1
         }
       ],
       "min": 2,
@@ -210,11 +212,13 @@
       "measure": [
         {
           "key": "pOver",
-          "label": "ρgh (kPa)"
+          "label": "ρgh (kPa)",
+          "decimals": 1
         },
         {
           "key": "pTotal",
-          "label": "p (kPa)"
+          "label": "p (kPa)",
+          "decimals": 1
         }
       ],
       "min": 2,

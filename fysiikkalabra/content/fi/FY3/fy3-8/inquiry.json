@@ -176,8 +176,9 @@
           "label": "ΔT (K)"
         },
         {
-          "key": "dL",
-          "label": "Δl (m)"
+          "key": "dLmm",
+          "label": "Δl (mm)",
+          "decimals": 2
         }
       ],
       "min": 2
@@ -214,12 +215,14 @@
       "vary": "L0",
       "measure": [
         {
-          "key": "dL",
-          "label": "Δl (m)"
+          "key": "dLmm",
+          "label": "Δl (mm)",
+          "decimals": 2
         },
         {
-          "key": "rel",
-          "label": "Δl/l₀"
+          "key": "relPct",
+          "label": "Δl/l₀ (%)",
+          "decimals": 4
         }
       ],
       "min": 2,

@@ -136,7 +136,8 @@
       "measure": [
         {
           "key": "G",
-          "label": "G (N)"
+          "label": "G (N)",
+          "decimals": 1
         }
       ],
       "min": 2,
@@ -179,7 +180,8 @@
         },
         {
           "key": "G",
-          "label": "G (N)"
+          "label": "G (N)",
+          "decimals": 1
         }
       ],
       "min": 2,
