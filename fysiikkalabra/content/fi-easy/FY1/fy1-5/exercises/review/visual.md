@@ -1,17 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: e59e87ab86a8eb3b
+VERDICT: PASS
+CONTENT-HASH: ad9da336eed337e8
 
 ## Blocking
-- [Major] exercises.json fy1-5-L1-03 mistake feedback (value 375) — "Ratkaise aika kaavasta s = vt." is new text with a plain-text formula; the feedback is typeset only if it contains $, so the student sees plain letters — NOTES §1 makes a plain symbol blocking — write "Ratkaise aika kaavasta $s = vt$." (JSON as usual); in the same file fy1-5-L2-01 (value 756) set "km/h" and "m/s" as maths: "$\text{km/h}$", "$\text{m/s}$". The Finnish source fy1-5-L1-03 has the same "s = vt".
+- none
 
 ## Polish
-- [Minor] 5-21 picture fy1-5/two-friends — the task now says the second friend runs ("juosten"), but both figures look like walkers and the description says only "kiirehtii" — say "juoksee" in the description; a running pose if the picture is redrawn.
+- [Minor] 5-21 figure fy1-5/two-friends description — the task says the second friend runs ("juosten"), the description says "kiirehtii" and both figures walk — say "juoksee" (carried from the previous round).
+- [Minor] 5-21 solutions.md Muunnokset — "yksikössä m/s" in plain text — "$\text{m/s}$".
 
 ## Checked
-- Delta, 390 px: own element captures of tasks 5-3, 5-4, 5-17, 5-18, 5-21, 5-22 from the current preview/fi-easy page, every solution and choice feedback open; new figure text and layout judged there.
-- 1280 px: fy1-5-open-exercises-L3-1280-3 (layout survived).
-- New typed-answer mistake feedback (hidden until a wrong answer) judged from the diff only.
-- No KaTeX errors or horizontal overflow on the captured cards.
+- Previous Blocking fixed: wrong-answer feedback typed in at 360 and 390 px, 5-3 "$s = vt$" and 5-10 "km/h", "m/s" are set as maths.
+- 5-17, 5-21, 5-22 with solutions and feedback open at 360 px, 5-21 at 1280 px; no clipping. From own element renders of the current preview, details open.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 5 · accessibility 5

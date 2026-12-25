@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: a7dbae1251d67d35
+CONTENT-HASH: 6eae09530dc386d7
 
 ## Blocking
 
 ## Polish
-- Theory now says equal point counts are not enough, but the worked examples and prediction feedback describe the fit mainly by "suunnilleen yhtä monta pistettä"; add "ja poikkeamat ovat samaa suuruusluokkaa" there.
-- lesson.md: "Ohjelma valitsee suoran" has no referent; write "Tietokoneen sovitusohjelma".
+- content/fi/FY1/fy1-4/lesson.md:387 — the worked example still justifies the eye fit by equal numbers of points above and below, while the rubric now speaks of deviations that cancel — consider the same wording ("poikkeamat ylä- ja alapuolella suunnilleen kumoavat toisensa").
 
 ## Checked
-batch delta review: when points may be joined versus fitted, least-squares idea, pause question and summary; clear and consistent; figure captures legible.
+- batch delta review: the new rubric criterion (small deviations that roughly cancel at the smallest d) is observable, matches the investigation and is a better reason than counting points.

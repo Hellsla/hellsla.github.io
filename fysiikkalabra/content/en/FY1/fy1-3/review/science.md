@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8c238d62af5a6d88
+CONTENT-HASH: ded81e3ca0adaa54
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: 8c238d62af5a6d88
 (none)
 
 ## Checked
-batch delta review: systematic error as same direction, not always same size (a stretched tape reads too short in proportion: right); the subtraction correction now has its condition in theory and summary; half the range as scatter, mean's uncertainty smaller; one extreme does fall just outside mean +/- half range unless the mean is mid-range; overlap wording proves neither equality nor difference; example intervals 3.06-3.30 s and 3.25-3.45 s recomputed.
+batch delta review: subtracting the error is right only for an error that is the same in every reading; the model answer now carries that condition, as the lesson's correction formula does (lesson.md:231). Numbers and the criteria are unchanged and agree.

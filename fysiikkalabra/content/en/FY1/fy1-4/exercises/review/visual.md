@@ -1,16 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: 32f300a86ec73512
+VERDICT: PASS
+CONTENT-HASH: fd820c660afd6d7a
 
 ## Blocking
-- [Major] exercises.json fy1-4-L3-01 wrong-answer feedback — new text shows a formula as plain text: "Solve s = 0 for time and check the unit." — a plain-text symbol the student reads is blocking (NOTES §1); it renders upright, unlike the maths around it — write "Solve $s = 0$ for time…" (same fix in the fi and fi-easy files).
+- none
 
 ## Polish
 - none
 
 ## Checked
-- Delta at 390 px: cards 4-3, 4-6 (middle-line option figure), 4-20, 4-23 (new three-lines figure) with solutions open and feedback shown; 4-23 figure at full size; L3-01 feedback triggered.
-- Three-lines and option figures legible, lines told apart by dash and colour; "height h" and the new significant-figure wording wrap cleanly; no KaTeX errors or clipping.
-- Contact sheet 5 (current captures).
+- Fixed: L3-01 feedback (card 4-19) now sets $s = 0$ as maths.
+- Renders at 390/360 with solutions open and feedback triggered: cards 4-19, 4-3 (390), 4-1 (360), 4-23 with the three-lines figure (390).
+- No overflow or KaTeX errors at 360/390.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

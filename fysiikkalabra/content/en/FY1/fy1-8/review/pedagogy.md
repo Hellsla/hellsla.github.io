@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ea10d5259c19d244
+CONTENT-HASH: 07113ef43fc4d79d
 
 ## Blocking
 
 ## Polish
-- The new rule (relative uncertainty with as many figures as the uncertainty) is not followed in the worked example's reasonableness check: $\approx 4.9\,\%$ and $17\,\%$ come from $0.2\,\text{s}$; write $5\,\%$ and $20\,\%$, or call them calculator values.
 
 ## Checked
-batch delta review: lab-record wording, significant figures of relative uncertainty against the example, table and checks, pointer to the Challenge tasks assessment task (names match), figure captures.
+- batch delta review: the note that 17 % is a calculator value used only for comparing with the limit is clear and keeps the worked example's conclusion; the other figures and text of stage seven stay consistent.

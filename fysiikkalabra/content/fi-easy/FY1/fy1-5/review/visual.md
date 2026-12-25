@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c0660df3d3a8ed7f
+CONTENT-HASH: 5174cc36211f0cc1
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] inquiry.json Pohdinta (stage-herata-390): "Tähtitieteellinen yksikkö AU" remains while the lesson now says "astronominen yksikkö"; use "Astronominen yksikkö AU".
+- none
 
 ## Checked
-- batch delta review: sim-390, all fig-390, fig-row-1280, theory-1280-1, example-390-2, stage-herata, ennusta, sovella-390-3 and tarkista-390-1; the reworded option, comparison sentence and Δs check render cleanly.
+- batch delta review: changed Pohdinta hook ("Astronominen yksikkö") at 360 px (own element render), fy1-5-fig-row-1280; text natural, maths typeset, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

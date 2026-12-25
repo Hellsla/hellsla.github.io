@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: c0660df3d3a8ed7f
+CONTENT-HASH: 5174cc36211f0cc1
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: Miksi question, proportionality condition, astronominen yksikkö, option, feedback and model wording; simulation and figure row captures.
+- batch delta review: "Astronominen yksikkö" is the right term, its explanation follows at once, and it matches the fy1-1 solutions.

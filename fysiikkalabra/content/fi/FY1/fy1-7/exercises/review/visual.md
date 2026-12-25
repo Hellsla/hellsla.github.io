@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0b6b91f25c289726
+CONTENT-HASH: 5d8e950123e22abd
 
 ## Blocking
 - none
@@ -8,8 +8,7 @@ CONTENT-HASH: 0b6b91f25c289726
 - none
 
 ## Checked
-- Own 390 px element renders of the current preview build, every solution open: L2-03 (Kuvan lukeminen, new Vastaus reasoning, cylinder figure), L3-01 (Mallivastaus b), L3-04 (Sijoitus 9,417): clear, aligned, nothing clipped.
-- exercises.json change is teacher-approved; not re-judged.
+- contact-1 sheet; own 390 px render of L2-03 with solution open: the new Vastaus sentence is clear and natural, maths reads well, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

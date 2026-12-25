@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: f6de0312ea78895f
+CONTENT-HASH: 54bca9c9cc066465
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- The mittalasi solution now separates figure-rule precision from the real reading uncertainty; 2 ml of 10 ml is 20 %.
-- Oil, hollow-body and average-density solution rewordings are clearer and keep the physics.
-- Delta only; captures not reopened; hash (--lang fi-easy) unchanged from start to end.
+- Delta only: the answer line now leads from the calculated value to one clear statement of trust (one significant figure, about 9·10^3), which resolves the earlier two-precision reading.
+- The 2 ml in 10 ml = 20 % argument and the Reasonableness step stay consistent. No captures reopened.

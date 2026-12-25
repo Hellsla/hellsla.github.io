@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 65222281248140bc
+CONTENT-HASH: f75d6f1222e2b544
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- batch delta review: top-390 (new Miksi), example-390 1–2, stage-selita-390 1–4, fig-1–9-390, sim-390; the changed choice feedback judged from the diff.
+- batch delta review: contact-1 sheet and own 390 px render of the changed Pohdinta hook (Astronominen yksikkö): term consistent with the glossary use, nothing clipped.

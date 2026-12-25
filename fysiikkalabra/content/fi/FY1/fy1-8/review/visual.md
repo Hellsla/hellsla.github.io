@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 19f65300b2ed9aa7
+CONTENT-HASH: 6af944847e3f3efd
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- batch delta review: stage-selita-390 1–5 (Finnish quotes, new sentence, table), stage-sovella-390 1–3 (new report sentence), fig-1–5-390; the changed model answer is behind its button, judged from the diff.
+- batch delta review: contact-1 sheet and own 390 px render of the changed Järkevyys step (laskimen arvoja): natural, calculation aligned, nothing clipped.

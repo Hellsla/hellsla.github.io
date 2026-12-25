@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 279635a48d9ce6ef
+CONTENT-HASH: 5d39350b49826de4
 
 ## Blocking
 
 ## Polish
-- none
 
 ## Checked
-batch delta review: the air-resistance condition (same shape, size and speed) is consistent across text, pause answer, misconception, summary and the inquiry feedback on same-sized balls; figure captures legible.
+- batch delta review: "same shape and size" states the needed control in the air-resistance criterion; consistent with the model answer and the equal balls of the simulation.

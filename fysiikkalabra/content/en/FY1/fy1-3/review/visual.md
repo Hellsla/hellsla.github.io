@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 8c238d62af5a6d88
+CONTENT-HASH: ded81e3ca0adaa54
 
 ## Blocking
 
 ## Polish
-- [Minor] Key idea, first paragraph at 390 px — the full stop after the glossary link "unit" wraps to the next line ("unit . A measurement") — shared glossary-link wrapping: keep punctuation with the term.
 
 ## Checked
-- batch delta review: contact-1, stage-selita-390 1–7, stage-sovella-390, open-tarkista-1280, fig-row-1280.
+- batch delta review: the experiment 1-2 model answer (new ending "when the error is the same in all of them") rendered at 390; sim-390, fig-1..5-390, fig-row-1280.

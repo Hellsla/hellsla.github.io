@@ -458,7 +458,7 @@ Nopeuden kasvaessa ilmanvastus kasvaa, joten suodattimen nopeuden kasvu hidastuu
   <foreignObject x="95.5" y="71" width="220" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$d_1 = \dfrac{51\,\text{mm}}{500} = 0{,}102\,\text{mm}$</div></foreignObject>
 </svg>
 
-**Mallivastaus:** Pisteet asettuvat suoralle. Suoran pitää kulkea origon kautta, koska nollan arkin pinon paksuus on nolla. Jokainen arkki lisää paksuutta yhtä paljon, joten paksuus on suoraan verrannollinen arkkimäärään. Pisteet sopivat tähän, koska ne poikkeavat origon kautta kulkevasta suorasta enintään noin $1\,\text{mm}$ eli lukeman epävarmuuden verran.
+**Mallivastaus:** Pisteet asettuvat suoralle. Suoran pitää kulkea origon kautta, koska nollan arkin pinon paksuus on nolla. Jokainen arkki lisää paksuutta yhtä paljon, joten paksuus on suoraan verrannollinen arkkimäärään. Pisteet sopivat tähän, koska ne poikkeavat origon kautta kulkevasta suorasta enintään noin $1\,\text{mm}$ eli mitatun paksuuden epävarmuuden verran.
 
 ### c)
 **Annettu:** b-kohdan suora
@@ -470,7 +470,7 @@ Nopeuden kasvaessa ilmanvastus kasvaa, joten suodattimen nopeuden kasvu hidastuu
 Tässä $\Delta d$ on mitatun paksuuden epävarmuus.
 **Muunnokset:** $1\,\text{mm} = 1000\,\mu\text{m}$
 **Sijoitus:** $d_1 = \dfrac{51\,\text{mm} - 0\,\text{mm}}{500 - 0} = 0{,}102\,\text{mm} = 0{,}102 \cdot 1000\,\mu\text{m} = 102\,\mu\text{m}$ ja $\Delta d_1 = \dfrac{1\,\text{mm}}{500} = 0{,}002\,\text{mm} = 2\,\mu\text{m}$
-**Vastaus:** Yhden arkin paksuus on $d_1 = (102 \pm 2)\,\mu\text{m}$, kun annettu lukeman epävarmuus $1\,\text{mm}$ jaetaan $500$ arkilla.
+**Vastaus:** Yhden arkin paksuus on $d_1 = (102 \pm 2)\,\mu\text{m}$, kun annettu mitatun paksuuden epävarmuus $1\,\text{mm}$ jaetaan $500$ arkilla.
 **Järkevyys:** Tulostinpaperin paksuus on tyypillisesti noin $0{,}1\,\text{mm}$, joten tulos on oikeaa suuruusluokkaa. Origon kautta kulkeva pienimmän neliösumman suora antaa saman tuloksen, $102\,\mu\text{m}$.
 
 ### d)
