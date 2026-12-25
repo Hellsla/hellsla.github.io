@@ -73,7 +73,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 2: astia pienenee",
-      "prompt": "Kaasun lämpötila pysyy $300\\,\\text{K}$:ssä, ja astian tilavuus puolitetaan 2,0 dm³:stä 1,0 dm³:iin. Kaasun määrä ei muutu. Mitä paineelle tapahtuu, ja miksi?",
+      "prompt": "Kaasun lämpötila pysyy $300\\,\\text{K}$:ssä, ja astian tilavuus puolitetaan $2{,}0\\,\\text{dm}^3$:stä $1{,}0\\,\\text{dm}^3$:iin. Kaasun määrä ei muutu. Mitä paineelle tapahtuu, ja miksi?",
       "justify": true,
       "reveal": {
         "after": "exp-2",
@@ -134,14 +134,14 @@
       "type": "sim",
       "text": "Simulaatio on kaasun mikromalli: astiassa liikkuu 80 hiukkasta, jotka kimpoavat seinistä. Kokeile vapaasti, mitä lämpötila ja tilavuus tekevät hiukkasille ja paineelle.",
       "model": "Malli on yksinkertaistettu: se on kaksiulotteinen, eivätkä hiukkaset törmää toisiinsa. Niillä on eri nopeudet, ja keskinopeus määräytyy lämpötilasta. Kun hiukkaset liikkuvat nopeammin, ne osuvat seinään useammin ja kovempaa. Kun astia on pienempi, ne osuvat seinään useammin. Molemmissa tapauksissa paine kasvaa. Mitattu paine vaihtelee hieman teoria-arvon ympärillä.",
-      "calc": "Paine on suhteellinen luku (100 = $300\\,\\text{K}$ ja 1,0 dm³). *Mitattu* paine lasketaan hiukkasten törmäyksistä seinään viimeisen 1,5 sekunnin ajalta, joten se vaihtelee hieman; *teoria* on mallin laskema arvo. *Nopeus* muuttaa vain animaation tahtia: paine lasketaan simuloidun ajan mukaan, joten se ei muuta mitattua arvoa."
+      "calc": "Paine on suhteellinen luku (100 = $300\\,\\text{K}$ ja $1{,}0\\,\\text{dm}^3$). *Mitattu* paine lasketaan hiukkasten törmäyksistä seinään viimeisen 1,5 sekunnin ajalta, joten se vaihtelee hieman; *teoria* on mallin laskema arvo. *Nopeus* muuttaa vain animaation tahtia: paine lasketaan simuloidun ajan mukaan, joten se ei muuta mitattua arvoa."
     },
     {
       "id": "exp-1",
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: vain lämpötila muuttuu",
-      "intro": "Testaa ennusteet 1 ja 3. Tilavuus on lukittu 1,0 dm³:iin, ja vain lämpötila muuttuu. Kirjaa paine ja hiukkasten keskinopeus $v$ (suhteessa $300\\,\\text{K}$:n keskinopeuteen) ainakin kahdessa lämpötilassa, esimerkiksi $150\\,\\text{K}$, $300\\,\\text{K}$ ja $600\\,\\text{K}$. Odota säädön jälkeen pari sekuntia, jotta mitattu paine ehtii asettua uuteen arvoonsa. Vertaa kelvinlämpötilojen suhdetta paineiden suhteeseen.",
+      "intro": "Testaa ennusteet 1 ja 3. Tilavuus on lukittu $1{,}0\\,\\text{dm}^3$:iin, ja vain lämpötila muuttuu. Kirjaa paine ja hiukkasten keskinopeus $v$ (suhteessa $300\\,\\text{K}$:n keskinopeuteen) ainakin kahdessa lämpötilassa, esimerkiksi $150\\,\\text{K}$, $300\\,\\text{K}$ ja $600\\,\\text{K}$. Odota säädön jälkeen pari sekuntia, jotta mitattu paine ehtii asettua uuteen arvoonsa. Vertaa kelvinlämpötilojen suhdetta paineiden suhteeseen.",
       "initial": {
         "T": 300,
         "V": 1
@@ -179,7 +179,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Lisätutkimus: vain tilavuus muuttuu",
-      "intro": "Testaa ennuste 2. Lämpötila on lukittu $300\\,\\text{K}$:iin, ja vain tilavuus muuttuu. Kirjaa paine ja hiukkasten keskinopeus $v$ (suhteessa $300\\,\\text{K}$:n keskinopeuteen) ainakin kahdella tilavuudella, esimerkiksi 2,0 dm³ ja 1,0 dm³. Odota säädön jälkeen pari sekuntia ennen kirjaamista. Muuttuuko hiukkasten nopeus? Mikä silloin kasvattaa painetta?",
+      "intro": "Testaa ennuste 2. Lämpötila on lukittu $300\\,\\text{K}$:iin, ja vain tilavuus muuttuu. Kirjaa paine ja hiukkasten keskinopeus $v$ (suhteessa $300\\,\\text{K}$:n keskinopeuteen) ainakin kahdella tilavuudella, esimerkiksi $2{,}0\\,\\text{dm}^3$ ja $1{,}0\\,\\text{dm}^3$. Odota säädön jälkeen pari sekuntia ennen kirjaamista. Muuttuuko hiukkasten nopeus? Mikä silloin kasvattaa painetta?",
       "initial": {
         "T": 300,
         "V": 2
@@ -365,7 +365,7 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "3. Taulukko ja ekstrapolointi",
-      "prompt": "Taulukossa ovat simulaation teoria-arvot paineelle (suhteellinen luku), kun tilavuus on 1,0 dm³. Ne ovat mallin arvoja, eivät mittauksia.\n\n| $\\theta$ (°C) | −123 | 27 | 177 |\n|---|---|---|---|\n| $p$ (suht.) | 50 | 100 | 150 |\n\nPisteet ovat samalla suoralla. Jatka suoraa ja määritä lämpötila, jossa paine olisi nolla. Vastaa celsiusasteina.",
+      "prompt": "Taulukossa ovat simulaation teoria-arvot paineelle (suhteellinen luku), kun tilavuus on $1{,}0\\,\\text{dm}^3$. Ne ovat mallin arvoja, eivät mittauksia.\n\n| $\\theta$ (°C) | −123 | 27 | 177 |\n|---|---|---|---|\n| $p$ (suht.) | 50 | 100 | 150 |\n\nPisteet ovat samalla suoralla. Jatka suoraa ja määritä lämpötila, jossa paine olisi nolla. Vastaa celsiusasteina.",
       "answer": -273,
       "unit": "°C",
       "tolerance": 0.02,

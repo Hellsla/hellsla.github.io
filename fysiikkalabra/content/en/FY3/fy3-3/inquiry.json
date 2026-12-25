@@ -77,7 +77,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Prediction 2: the container gets smaller",
-      "prompt": "The temperature of a gas stays at $300\\,\\text{K}$, and the volume of the container is halved from 2.0 dm³ to 1.0 dm³. The amount of gas does not change. What happens to the pressure, and why?",
+      "prompt": "The temperature of a gas stays at $300\\,\\text{K}$, and the volume of the container is halved from $2.0\\,\\text{dm}^3$ to $1.0\\,\\text{dm}^3$. The amount of gas does not change. What happens to the pressure, and why?",
       "justify": true,
       "reveal": {
         "after": "exp-2",
@@ -138,14 +138,14 @@
       "type": "sim",
       "text": "The simulation is a micro model of a gas: 80 particles move in the container and bounce off the walls. Explore freely what temperature and volume do to the particles and the pressure.",
       "model": "The model is simplified: it is two-dimensional, the particles do not collide with each other. They have different speeds, and the temperature determines the mean speed. When the particles move faster, they hit the wall more often and harder. When the container is smaller, they hit the wall more often. In both cases the pressure increases. The measured pressure varies a little around the theoretical value.",
-      "calc": "The pressure is a relative number (100 = $300\\,\\text{K}$ and 1.0 dm³). The *measured* pressure is calculated from the collisions of the particles with the wall during the last 1.5 seconds, so it varies a little; the *theory* is the value calculated by the model. *Speed* changes only the pace of the animation: the pressure is calculated in simulated time, so it does not change the measured value."
+      "calc": "The pressure is a relative number (100 = $300\\,\\text{K}$ and $1.0\\,\\text{dm}^3$). The *measured* pressure is calculated from the collisions of the particles with the wall during the last 1.5 seconds, so it varies a little; the *theory* is the value calculated by the model. *Speed* changes only the pace of the animation: the pressure is calculated in simulated time, so it does not change the measured value."
     },
     {
       "id": "exp-1",
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: only the temperature changes",
-      "intro": "Test predictions 1 and 3. The volume is locked at 1.0 dm³, and only the temperature changes. Record the pressure and the mean speed $v$ of the particles (relative to the mean speed at $300\\,\\text{K}$) at at least two temperatures, for example $150\\,\\text{K}$, $300\\,\\text{K}$ and $600\\,\\text{K}$. After adjusting, wait a couple of seconds so that the measured pressure has time to settle to its new value. Compare the ratio of the temperatures in kelvins with the ratio of the pressures.",
+      "intro": "Test predictions 1 and 3. The volume is locked at $1.0\\,\\text{dm}^3$, and only the temperature changes. Record the pressure and the mean speed $v$ of the particles (relative to the mean speed at $300\\,\\text{K}$) at at least two temperatures, for example $150\\,\\text{K}$, $300\\,\\text{K}$ and $600\\,\\text{K}$. After adjusting, wait a couple of seconds so that the measured pressure has time to settle to its new value. Compare the ratio of the temperatures in kelvins with the ratio of the pressures.",
       "initial": {
         "T": 300,
         "V": 1
@@ -183,7 +183,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Further investigation: only the volume changes",
-      "intro": "Test prediction 2. The temperature is locked at $300\\,\\text{K}$, and only the volume changes. Record the pressure and the mean speed $v$ of the particles (relative to the mean speed at $300\\,\\text{K}$) at at least two volumes, for example 2.0 dm³ and 1.0 dm³. Wait a couple of seconds after adjusting before recording. Does the speed of the particles change? What then increases the pressure?",
+      "intro": "Test prediction 2. The temperature is locked at $300\\,\\text{K}$, and only the volume changes. Record the pressure and the mean speed $v$ of the particles (relative to the mean speed at $300\\,\\text{K}$) at at least two volumes, for example $2.0\\,\\text{dm}^3$ and $1.0\\,\\text{dm}^3$. Wait a couple of seconds after adjusting before recording. Does the speed of the particles change? What then increases the pressure?",
       "initial": {
         "T": 300,
         "V": 2
@@ -369,7 +369,7 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "3. Table and extrapolation",
-      "prompt": "The table shows the theoretical values of the simulation for the pressure (a relative number) when the volume is 1.0 dm³. They are values of the model, not measurements.\n\n| $\\theta$ (°C) | −123 | 27 | 177 |\n|---|---|---|---|\n| $p$ (rel.) | 50 | 100 | 150 |\n\nThe points are on the same line. Continue the line and find the temperature at which the pressure would be zero. Give your answer in degrees Celsius.",
+      "prompt": "The table shows the theoretical values of the simulation for the pressure (a relative number) when the volume is $1.0\\,\\text{dm}^3$. They are values of the model, not measurements.\n\n| $\\theta$ (°C) | −123 | 27 | 177 |\n|---|---|---|---|\n| $p$ (rel.) | 50 | 100 | 150 |\n\nThe points are on the same line. Continue the line and find the temperature at which the pressure would be zero. Give your answer in degrees Celsius.",
       "answer": -273,
       "unit": "°C",
       "tolerance": 0.02,
