@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 419542851b1db46b
+CONTENT-HASH: 63f74f8b95cef971
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- content/fi/FY5/fy5-13/exercises/solutions.md:174 — "joten" links the reading precision to the pipe being shorter than λ/4 — "Kohta b): ensimmäinen pituus on noin $0{,}5\,\text{cm}$ lyhyempi kuin $\tfrac{\lambda}{4}$ (pituudet on luettu $0{,}1\,\text{cm}$:n tarkkuudella), koska ..."
 
 ## Checked
-- Only the added `mistakes` hints were judged (diff against origin/claude/5d-fy5); other changes in the packet diff are reviewed by another session.
-- All added hints read with their task and answer: values checked against typical slips (λ = L, open/closed mixed, harmonic number, node spacing as λ, difference of resonances).
-- Each hint points to the error without stating the answer; no captures needed.
+- Delta only: päätykorjaus replaces pääkorjaus in tasks and solutions; the term is now consistent.
+- The reworded mistake feedback (odd multiples of the fundamental) points to the error without giving the answer.
+- b) rounding to 0,5 cm follows the reading precision.
