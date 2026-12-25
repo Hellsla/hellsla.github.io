@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 57bb2930c87a6325
+CONTENT-HASH: 625866f9974e31b5
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] exercises.json, fy5-16-L2-10 (task 16-19) — "At the lower action value, …; when it is exceeded" is less parallel than the next sentence about the upper value — optionally "When the lower action value, five decibels below the upper action value, is reached, workers must be informed; …".
 
 ## Checked
-- Delta: task 16-24 solution, Reasonableness chain (open-exercises-L3-1280-7..9): splits cleanly into two aligned rows, nothing clipped; surrounding solution layout intact.
+- Delta: task 16-19 intro with the changed sentence (open-exercises-L2-1280-10, -11): fluent, clear, terms match the rest of the task, no clipping.
+- Surrounding solution layout (open-exercises-L2-1280-12, -13): intact.
+- Capture stamp matches the content hash.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish (English) 5 · accessibility 4
