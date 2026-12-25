@@ -167,16 +167,16 @@ Muihin (fy2-2, fy2-3, fy2-4, fy2-8): ei ehdotusta.
 | fy2-2 ▲/▼ ei ollut tasan ×10 (P0) | korjattu | `sim.js`: `setL(L ± 1)` | `tests/sims/fy2-2.json`: 7,5 → 8,5 → 7,5; aiempi testi odotti virheellistä arvoa 9 ja on päivitetty |
 | fy2-4 P_o-nimiö laatikon päällä kapeassa kuvassa (P1) | korjattu | `sim.js`: leveä nimiö nousee laatikon yläpuolelle | `tests/sims/fy2-4.json` (229 px); kuvapari `kuvat/fy2-4-360-{nyt,uusi}.png` |
 | fy2-8 Alkutila ei palauttanut lämpötilaa (P1) | korjattu | `sim.js`: kokeen Alkutila-painike aloittaa lämpötilan uudelleen +15 °C:sta; pitoisuuden vaihto ei nollaa sitä | `tests/sims/fy2-8.json` |
-| fy2-8 kokeen johdanto ja mallilaatikko (P2) | vaatii päätöksen | ei muutettu: uudet lauseet odottavat opettajaa (taulukko yllä) | – |
-| fy2-1 avoin tehtävä (ehdotus) | vaatii päätöksen | ei toteutettu; summan pyöristysvika, jota se edellytti, on korjattu | – |
+| fy2-8 kokeen johdanto ja mallilaatikko (P2) | korjattu (B 1046) | uusi johdanto ja mallilaatikon lause, 3 kieltä; toistava loppuvirke poistettu | – |
+| fy2-1 avoin tehtävä (ehdotus) | toteutettu (B 1038, B 1046) | `avoin-1`, 3 kieltä | – |
 
 `python3 scripts/test_sims.py fy2-1 fy2-2 fy2-4 fy2-8`: PASS kolmella kielellä.
 
-## Opettajan päätökset B 1038–1040 (toteutettu haarassa, odottaa koordinaattorin näyttöä ennen katselmointeja)
+## Opettajan päätökset B 1038–1040 (toteutettu; hyväksytty B 1046)
 
 | Päätös | Muutos |
 |---|---|
 | B 1038 avoin tehtävä | fy2-1 `avoin-1` kokeen 2 jälkeen, valinnainen; fi raportin tekstillä (suureet LaTeXina), en ja selko käännetty. Luvut ajettu korjatulla simulaatiolla: 337/491, 512/981, 613/1472 J (69, 52, 42 %), samat kuin raportissa |
-| B 1039 värit | fy2-1: E_p sininen → vihreä `#2b8a3e`, E_k vaaleanoranssi → `#e8590c` (samat kuin fy4-7:ssä), lämpö punainen rasteroitu ennallaan; simulaatio, teoria-, tehtävä- ja kalvokuvat; tekstit ”sininen” → ”vihreä” (simulaation huomautus `lang/*.json` `sims.fy2-1`, pred-2-palaute, fy2-1 tehtävän ratkaisu). Kuvaparit `kuvat/fy2-1-{sim,kuvat}-{nyt,uusi}.png` |
+| B 1039 värit | fy2-1: E_p sininen → vihreä `#2b8a3e`, E_k vaaleanoranssi → `#e8590c` (samat kuin fy4-7:ssä), lämpö punainen rasteroitu ennallaan; simulaatio, teoria-, tehtävä- ja kalvokuvat; tekstit ”sininen” → ”vihreä” (simulaation huomautus `lang/*.json` `sims.fy2-1`, pred-2-palaute, fy2-1 tehtävän ratkaisu). Aikakuvaajassa lämpöalue viivoitettu, alueiden välissä tumma raja ja selitteen lämpöruutu viivoitettu. Kuvaparit `kuvat/fy2-1-{sim,kuvat}-{nyt,uusi}.png` |
 | B 1040 sanamuodot | fy2-1 ”Mallin arvot tukevat tätä” → ”Mallissa käy juuri näin” (2 kohtaa); fy2-3 ja fy2-4 kokeiden ”kolme mittausta” / ”mittauksillani” → ”simulaation lukemat”. Ei muutettu: ”eivät mittauksia” -varaukset, fy2-2:n lähdearvoihin viittaavat ”kumoavat”, esimerkkiaineistot, jaetun käyttöliittymän ”Kirjaa mittaus” |
-| fy2-8:n lause | Mallilaatikkoon lause molekyylimäärien mittakaavasta (3 kieltä). Kokeen johdannon ehdotettu uusi virke (”Vertaa ennustettasi 1 lähdearvoihin …”) ei ole toteutettu. Riviä hyvaksynnat.md:ssä tälle lauseelle en löytänyt |
+| fy2-8:n lauseet | Mallilaatikkoon lause molekyylimäärien mittakaavasta ja kokeen johdantoon ”Vertaa ennustettasi 1 lähdearvoihin …” (3 kieltä) |
