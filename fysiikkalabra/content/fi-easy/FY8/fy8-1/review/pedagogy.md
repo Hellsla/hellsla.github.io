@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 0fb6c36fc724c57a
+CONTENT-HASH: d7532108a399365e
 
 ## Blocking
 
 ## Polish
-- lesson.md:6 — the hero figure (unchanged, approved) shows the bright red lamp releasing no electrons, so it answers the hook's "Painuvatko lehdet nyt nopeammin?" and hints at the red-light prediction. — Teacher's call: if the figure is next revised, leave the red case's outcome open.
+- content/fi-easy/FY8/fy8-1/lesson.md:16 — "Kaavassa $P$ on teho ja $A$ on pinta-ala." comes two sentences after the formula — move it right after the sentence with $I = P/A$.
 
 ## Checked
-- Delta review: read the fi-easy packet's diff, previous report and instructions; one grep of lesson.md for bright red light.
-- The earlier Blocking is resolved: lead, opening question and reflect prompt no longer say that colour decides.
-- The plate is recharged before the red lamp; the earlier Polish is fixed.
-- The theory still states that bright red light releases no electrons from zinc.
-- Predictions not re-read in fi-easy; they are not in the diff. The hero was judged from the Finnish description.
-- No captures opened.
+- batch delta review: the added sentence defining $P$ and $A$ is clear; figures 1–5 at 390 px read well, labels and symbols carry the meaning beside colour.

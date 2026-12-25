@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 47b1c0974edfbb86
+CONTENT-HASH: e63e068d9482f5b0
 
 ## Blocking
 
 ## Polish
-- inquiry.json:31 (and the three feedbacks) — the data have two significant figures, but 300 N reads as three by the house rule — could be written $3{,}0 \cdot 10^2\,\text{N}$.
+
 
 ## Checked
-- Delta review: only the packet and its diff were read, not the rest of the lesson. The files the packet marks "text change approved by the teacher" were not opened.
-- New recall item: the wall stops the ball, so |Δp| = 3.0 kg·m/s and F = |Δp|/Δt = 3.0/0.010 = 300 N; the unit kg·m/s² = N is right. "Average force" and "stops" are stated, so the model's condition is there.
-- Exactly one option is correct. 0.030 N is the product 3.0 · 0.010 and 3.0 N is the bare momentum change; both feedbacks name that mistake correctly.
-- The item agrees with the impulse law in the prerequisite list and stays inside FY4's scope.
+batch delta review: μ₀mg = m·a_max → a_max = μ₀g is the upper limit for a horizontal road; 9.0 : 9.81 = 0.92; gentler braking gives a smaller a; formula and summary agree. Figure changes are listed as teacher-approved without a diff and were not judged again.

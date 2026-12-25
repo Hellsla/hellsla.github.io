@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3c1dd7c5d212324d
+CONTENT-HASH: 3478472809f243f4
 
 ## Blocking
 (none)
@@ -8,7 +8,7 @@ CONTENT-HASH: 3c1dd7c5d212324d
 (none)
 
 ## Checked
-- Batch delta review: changed passages captured at 390 px from the built fi page (details and choices opened; scratchpad snip-les13-fi); no KaTeX errors, page width 390.
+- Delta (wording only). Own captures at 390 and 1280 px of the changed 1 Gy paragraph and the text around it (no overflow, no KaTeX errors). Also fy8-13-theory-1280-1.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

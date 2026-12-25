@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 28091f8adfd339f9
+CONTENT-HASH: 1151e1cae102f440
 
 ## Blocking
 
 ## Polish
-- fy8-9-L2-11, exercises.json:433 — $m$ ei ole selitetty, ja $N$ on tässä kaikki kaliumatomit mutta ratkaisussa K-40-ytimet. — "Kaliumatomien lukumäärä saadaan kaliumin massasta: $N_\text{K} = \tfrac{m}{M} N_\text{A}$. Kaavassa $m$ on kaliumin massa, $M$ sen moolimassa ja ..."
-- fy8-9-L2-10, exercises.json:419 — sama kuvaaja kuin luvun tarkistustehtävässä 2, jonka ratkaisu antaa jo $T_{1/2} = 5{,}0\,\text{h}$. — Käytä toista käyrää.
-- fy8-9-L3-04, solutions.md:396 — kaksi merkitsevää numeroa jää perustelematta. — "**Vastaus:** noin $2{,}7\,\text{d}$. Kaksi merkitsevää numeroa riittää. Eri mittausparit antavat hieman eri tuloksen, koska hajoaminen on satunnaista."
-- fy8-9-L2-08, solutions.md:308 — "todellinen puoliintumisaika on $30{,}1\,\text{a}$ ja $30\,\text{a}$ on pyöristys" on epäselvä. — "... koska $30\,\text{a}$ on pyöristys. Todellinen puoliintumisaika on $30{,}1\,\text{a}$. Laskussa $30\,\text{a}$ oletettiin kuitenkin tarkaksi."
-- fy8-9-L2-05, exercises.json:191 — luvun taulukko kertoo jo barium-137m:n puoliintumisajan $2{,}55\,\text{min}$, joka kelpaa vastaukseksi. — Puhu nimettömästä näytteestä.
 
 ## Checked
-- Delta packet: no exercise wording changed; earlier findings stand (all 25 read in the lesson packet).
-- Changed figure fy8-9/aktiivisuus (L2-10): its fi-easy description in figures.json has the new readings at 4–20 h, the curve's data for a reader who cannot see it.
-- The readings state neither the half-life nor $\lambda$.
-- No captures opened.
+- Round: 1. Delta review of the changed lines in exercises.json and solutions.md.
+- L2-07: the text now says what $\sqrt{N}$ is (standard deviation, $N \pm \sqrt{N}$); the added rate uncertainty $1{,}8\,\tfrac{1}{\text{s}}$ is correct.
+- L3-05: multiplying the remaining fractions $e^{-\lambda t}$ shows why $\lambda_\text{eff}$ is a sum, in text and solution; a student can follow it and the task demand is unchanged.
+- Decay-constant tasks: "todennäköisyys aikayksikköä kohti" matches the glossary; the check $1 - e^{-0{,}0864} \approx 8\,\%$ and $0{,}917^{8} \approx 0{,}50$ are correct.
+- Order of magnitude: the limit $\sqrt{10} \approx 3{,}2$ is now justified, with the chapter named by title.
+- Finnish and case forms in the changed sentences are correct; no answer is newly disclosed; no figure changed.

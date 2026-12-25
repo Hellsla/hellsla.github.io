@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: dd9e242859e4ae6b
+CONTENT-HASH: 254445a9b862e024
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] figure "reaktori" — the condenser box has no label, though the alt text speaks of "lauhdutin" — add "lauhdutin" beside it.
+- [Minor] content/fi-easy/FY8/fy8-11/lesson.md — the changed paragraph is long for S2 readers — start a new paragraph before "Jos protonit ja neutronit eivät muutu toisikseen".
 
 ## Checked
-- Delta pictures at 360 and 1280 px: "fissio" (three neutrons, Ba and Kr, matches the alt text), "massat" balance (values and tilt agree, f-2-1280) and "reaktori" (lowered "merivesi" label clear of the arrows; fi capture of the same drawing).
-- No clipping or overlapping labels seen.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: fig-1 to 8 and fig-11 and sim at 390 px, fig-row at 1280 px, stage-selita-390-1 and -2: reworded sentence renders, figures legible, nothing clipped.

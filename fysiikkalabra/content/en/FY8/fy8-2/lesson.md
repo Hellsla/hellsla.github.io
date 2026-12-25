@@ -9,7 +9,7 @@
 ## Key idea
 
 ### Continuous spectrum and line spectrum
-A spectrum is formed when light is separated into its wavelengths with a grating or a prism. The light of a hot solid, such as a filament, gives a **continuous spectrum**: all colours from red to violet as one unbroken band. The light of a hot, thin gas has only a few bright colours. Its spectrum is a **line spectrum**, and more precisely an **emission spectrum**: separate bright lines on a dark background. For example, the visible lines of hydrogen gas are at the wavelengths $656\,\text{nm}$, $486\,\text{nm}$, $434\,\text{nm}$ and $410\,\text{nm}$. Every element has its own lines, so the lines are like the fingerprint of the element.
+A spectrum is formed when light is separated into its wavelengths with a grating or a prism. The light of a hot solid, such as a filament, gives a **continuous spectrum**: all colours from red to violet as one unbroken band. The light of a hot, thin gas of single atoms has only a few bright colours (the spectrum of a gas of molecules can also have broader bands). Its spectrum is a **line spectrum**, and more precisely an **emission spectrum**: separate bright lines on a dark background. For example, the visible lines of hydrogen gas are at the wavelengths $656\,\text{nm}$, $486\,\text{nm}$, $434\,\text{nm}$ and $410\,\text{nm}$. Every element has its own lines, so the lines are like the fingerprint of the element.
 
 When light with a continuous spectrum passes through a gas that is cooler than the light source, dark lines are left in the spectrum. This is an **absorption spectrum**. Every dark line is at exactly the same wavelength as one of the bright emission lines of the same gas. The dark lines of the Sun are formed in this way: the continuous light from the surface of the Sun passes through its atmosphere, and the atoms of the atmosphere absorb their own wavelengths.
 
@@ -77,7 +77,7 @@ When light with a continuous spectrum passes through a gas that is cooler than t
   <foreignObject x="235.5" y="353.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{violet}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy8/flame-colours.webp" alt="Nine flames in a row: magenta, red, orange, yellow, white, green, blue-green and violet."><figcaption>Flames containing metal salts. Each element colours the flame in its own way, because its atoms emit only wavelengths that match the differences of their own energy states.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy8/flame-colours.webp" alt="Nine flames in a row: magenta, red, orange, yellow, white, green, blue-green, violet and pale violet."><figcaption>Flames containing metal salts. Each element colours the flame in its own way, because its atoms emit only wavelengths that match the differences of their own energy states.</figcaption></figure>
 
 ### Energy states explain the lines
 The electron shell of an atom can only be in certain **energy states**. The lowest one is the ground state, and the higher ones are excited states. The energies are given as negative numbers, because the zero is chosen to be the situation in which the electron has left the atom. When an atom moves from a higher energy state to a lower one, it emits one photon. Energy is conserved, so the energy of the photon is the difference between the energies of the states. Because an atom has only certain energy states, there are only a certain number of differences, and the spectrum has only certain lines.
@@ -105,7 +105,7 @@ No. The photon energy $2.4\,\text{eV}$ is not equal to the difference $1.9\,\tex
 ```
 
 ### Fluorescence
-In **fluorescence**, a substance absorbs short-wavelength light, usually ultraviolet, and at once emits longer-wavelength visible light. The ink of a highlighter glows green in the light of a UV lamp: a molecule of the dye becomes excited, gives away part of its energy in small steps to the vibrations of the molecule, and then returns to the ground state by emitting a photon of visible light. The energy of the emitted photon is smaller than that of the absorbed one, so its wavelength is longer. The spectrum is therefore shifted towards red.
+In **fluorescence**, a substance absorbs short-wavelength light, usually ultraviolet, and usually at once emits longer-wavelength visible light. The ink of a highlighter glows green in the light of a UV lamp: a molecule of the dye becomes excited, gives away part of its energy in small steps to the vibrations of the molecule, and then returns to the ground state by emitting a photon of visible light. The energy of the emitted photon is usually smaller than that of the absorbed one, so its wavelength is longer. The spectrum is therefore shifted towards red.
 
 <svg data-fig="fluorescence" viewBox="0 0 600 352" role="img" aria-label="Energy-level diagram of fluorescence, the energies to scale. At the start, the molecule of a dye is in the ground state. It absorbs an ultraviolet photon with a wavelength of 365 nanometres and an energy of 3.40 electronvolts, and moves to the excited state. In the excited state the molecule gives away part of its energy in small steps and drops to the lowest level of the excited state. From there it returns to the ground state and emits a photon of visible light with a wavelength of 520 nanometres and an energy of 2.38 electronvolts. The energy of the emitted photon is smaller and its wavelength longer than those of the absorbed one." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-2-fluorescence.webp" x="-1.3" y="-1.3" width="603" height="364.3" preserveAspectRatio="none"/>
@@ -246,7 +246,7 @@ The warmed ground radiates infrared. Carbon dioxide and water vapour molecules a
 </svg>
 
 ## Summary
-- A hot solid gives a continuous spectrum. A hot, thin gas gives an emission spectrum with separate bright lines, and white light that has passed through a gas gives an absorption spectrum whose dark lines are at the same wavelengths as some of the emission lines.
+- A hot solid gives a continuous spectrum. A hot, thin gas of atoms gives an emission spectrum with separate bright lines, and white light that has passed through a gas gives an absorption spectrum whose dark lines are at the same wavelengths as some of the emission lines.
 - The electron shell of an atom can only be in certain energy states. The energy of the photon emitted or absorbed in a transition is the difference between the states: $hf = E_\text{u} - E_\text{l}$ and $\lambda = \tfrac{hc}{E_\text{u} - E_\text{l}}$.
 - Every element has its own lines, so the spectrum identifies which elements there are in a light source or in a gas on the path of the light.
-- In fluorescence, a substance absorbs short-wavelength light and emits longer-wavelength light, because part of the energy is turned into internal energy.
+- In fluorescence, a substance absorbs short-wavelength light and usually emits longer-wavelength light, because part of the energy is turned into internal energy.

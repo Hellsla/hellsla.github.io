@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b25e5ebb3177a5c3
+CONTENT-HASH: 5e0d688c78fbebe2
 
 ## Blocking
 
 ## Polish
-- [Minor] Task 7-19 solution, Answer — starts in lower case ("at least 1.9 J, …") — write "At least $1.9\,\text{J}$".
-- [Minor] Tasks 7-19, 7-20, 7-22 at 360 px — the opening bracket before the constants is stranded at a line end — put the constants in their own sentence.
-- [Minor] for science: task 7-22 solution says "the rest of the energy is heat"; the house wording is that it becomes internal energy.
+- [Minor] Task 7-19 solution, Answer — starts in lower case ("at least $1.9\,\text{J}$, …") — "At least …".
+- [Minor] Task 7-16 solution — "Reading the graph" heads the reading of a table — "Reading the table".
+- [Minor] for science: task 7-22 solution says "the rest of the energy is heat"; house wording is internal energy.
 
 ## Checked
-- Changed cards at 360 and 1280 px: 7-11, 7-12, 7-13, 7-19, 7-20, 7-22 with a mistake value entered (maths in feedback renders); new unit 1/s shows on 7-20.
-- 7-18 reworded text with its graph; 7-19 and 7-22 solutions opened: rows aligned, no clipping, scrollWidth equals viewport.
+- Delta, own captures with solutions open at 360 px: 7-2, 7-9, 7-16, 7-19, 7-20, 7-22, 7-23; 1280 px: 7-16, 7-22.
+- Reworded "number of photons per second" text and re-set rows render; no clipping, no KaTeX errors, scrollWidth equals viewport.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

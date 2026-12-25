@@ -61,12 +61,12 @@
           "text": "Aallonpituus lyhenee, ja peräkkäisten viivojen välit pienenevät.",
           "figure": "fy8-2/opt-loivenee",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ ja $410\\,\\text{nm}$. Välit ovat $170\\,\\text{nm}$, $52\\,\\text{nm}$ ja $24\\,\\text{nm}$. Ylempi lähtötaso antaa suuremman energiaeron ja siksi lyhyemmän aallonpituuden, mutta koska ylimmät tasot ovat lähellä toisiaan, energiaero kasvaa yhä vähemmän ja viivat tihenevät violetin pään lähelle."
+          "feedback": "Mallissa käy juuri näin: $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ ja $410\\,\\text{nm}$. Välit ovat $170\\,\\text{nm}$, $52\\,\\text{nm}$ ja $24\\,\\text{nm}$. Ylempi lähtötaso antaa suuremman energiaeron ja siksi lyhyemmän aallonpituuden, mutta koska ylimmät tasot ovat lähellä toisiaan, energiaero kasvaa yhä vähemmän ja viivat tihenevät violetin pään lähelle."
         },
         {
           "text": "Aallonpituus pitenee, koska elektroni putoaa pidemmän matkan.",
           "figure": "fy8-2/opt-nousee",
-          "feedback": "Mallin arvot kumoavat tämän: aallonpituudet lyhenevät, $656\\,\\text{nm}$ → $486\\,\\text{nm}$ → $434\\,\\text{nm}$ → $410\\,\\text{nm}$. Suurempi energiaero $E_\\text{y} - E_\\text{a}$ tarkoittaa suurempaa fotonin energiaa $\\tfrac{hc}{\\lambda}$ ja siis *lyhyempää* aallonpituutta."
+          "feedback": "Mallissa käy toisin: aallonpituudet lyhenevät, $656\\,\\text{nm}$ → $486\\,\\text{nm}$ → $434\\,\\text{nm}$ → $410\\,\\text{nm}$. Suurempi energiaero $E_\\text{y} - E_\\text{a}$ tarkoittaa suurempaa fotonin energiaa $\\tfrac{hc}{\\lambda}$ ja siis *lyhyempää* aallonpituutta."
         },
         {
           "text": "Aallonpituus lyhenee tasaisin välein, koska lähtötaso nousee aina yhdellä.",
@@ -76,7 +76,7 @@
         {
           "text": "Aallonpituus pysyy samana, koska kaikki siirtymät päättyvät samalle tasolle.",
           "figure": "fy8-2/opt-vaakasuora",
-          "feedback": "Mallin arvot kumoavat tämän: viivoja on neljä eri aallonpituudella. Fotonin energia on *kahden* tason erotus, joten lähtötaso vaikuttaa siihen yhtä lailla kuin loppumistaso."
+          "feedback": "Mallissa käy toisin: viivoja on neljä eri aallonpituudella. Fotonin energia on *kahden* tason erotus, joten lähtötaso vaikuttaa siihen yhtä lailla kuin loppumistaso."
         }
       ]
     },
@@ -95,19 +95,19 @@
         {
           "text": "Vain ultraviolettialueella; näkyvän valon kohdalla ei ole tummia viivoja.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: siirtymät tasolta $1$ tasoille $2$–$6$ vaativat fotonit $122\\,\\text{nm}$, $103\\,\\text{nm}$, $97\\,\\text{nm}$, $95\\,\\text{nm}$ ja $94\\,\\text{nm}$. Perustilasta lähin taso on $10{,}2\\,\\text{eV}$ ylempänä, mutta näkyvän valon fotonien energia on vain noin $1{,}7$–$3{,}3\\,\\text{eV}$. Siksi kylmä vetykaasu on näkyvälle valolle läpinäkyvää."
+          "feedback": "Mallissa käy juuri näin: siirtymät tasolta $1$ tasoille $2$–$6$ vaativat fotonit $122\\,\\text{nm}$, $103\\,\\text{nm}$, $97\\,\\text{nm}$, $95\\,\\text{nm}$ ja $94\\,\\text{nm}$. Perustilasta lähin taso on $10{,}2\\,\\text{eV}$ ylempänä, mutta näkyvän valon fotonien energia on vain noin $1{,}7$–$3{,}3\\,\\text{eV}$. Siksi kylmä vetykaasu on näkyvälle valolle läpinäkyvää."
         },
         {
           "text": "Samoissa kohdissa kuin kuuman vetykaasun neljä näkyvää kirkasta viivaa.",
-          "feedback": "Mallin arvot kumoavat tämän: näkyvät viivat syntyvät siirtymissä tasolle $n = 2$, ja niitä vastaavat fotonit voi absorboida vain atomi, joka on jo tasolla $2$. Perustilasta lähtevät absorptiot vaativat ultraviolettia, $94$–$122\\,\\text{nm}$. Näkyvät tummat vetyviivat syntyvät vasta niin kuumassa kaasussa, kuten tähtien kaasukehissä, että osa atomeista on valmiiksi tasolla $2$."
+          "feedback": "Mallissa käy toisin: näkyvät viivat syntyvät siirtymissä tasolle $n = 2$, ja niitä vastaavat fotonit voi absorboida vain atomi, joka on jo tasolla $2$. Perustilasta lähtevät absorptiot vaativat ultraviolettia, $94$–$122\\,\\text{nm}$. Näkyvät tummat vetyviivat syntyvät vasta niin kuumassa kaasussa, kuten tähtien kaasukehissä, että osa atomeista on valmiiksi tasolla $2$."
         },
         {
           "text": "Ei missään, sillä spektri vain himmenee tasaisesti, koska kaasu varjostaa valoa.",
-          "feedback": "Mallin arvot kumoavat tämän: atomi absorboi vain fotonit, joiden energia on täsmälleen kahden tason erotus, joten spektriin tulee tummia viivoja tietyille aallonpituuksille ($122\\,\\text{nm}$, $103\\,\\text{nm}$ …). Muut ionisaatiorajaa ($91\\,\\text{nm}$) pidemmät aallonpituudet kulkevat kaasun läpi heikkenemättä."
+          "feedback": "Mallissa käy toisin: atomi absorboi vain fotonit, joiden energia on täsmälleen kahden tason erotus, joten spektriin tulee tummia viivoja tietyille aallonpituuksille ($122\\,\\text{nm}$, $103\\,\\text{nm}$ …). Muut ionisaatiorajaa ($91\\,\\text{nm}$) pidemmät aallonpituudet kulkevat kaasun läpi heikkenemättä."
         },
         {
           "text": "Kaikkialla spektrissä, koska kylmä kaasu absorboi enemmän kuin kuuma.",
-          "feedback": "Mallin arvot kumoavat tämän: kylmä kaasu absorboi vain perustilasta lähtevien siirtymien aallonpituudet, jotka ovat kaikki ultraviolettia ($94$–$122\\,\\text{nm}$). Kylmyys ei lisää absorptiota: kaasu absorboi vain siirtymiä, jotka lähtevät tiloista, joissa sen atomeja on, ja kylmässä vedyssä atomit ovat perustilassa."
+          "feedback": "Mallissa käy toisin: kylmä kaasu absorboi vain perustilasta lähtevien siirtymien aallonpituudet, jotka ovat kaikki ultraviolettia ($94$–$122\\,\\text{nm}$). Kylmyys ei lisää absorptiota: kaasu absorboi vain siirtymiä, jotka lähtevät tiloista, joissa sen atomeja on, ja kylmässä vedyssä atomit ovat perustilassa."
         }
       ]
     },
@@ -116,7 +116,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse vetyatomin kaksi energiatasoa ja tila. Seuraa, millainen fotoni syntyy tai absorboituu ja mihin sen viiva tulee spektrissä.",
-      "howto": "Valitse *Tila*: *emissio* tarkoittaa kuumaa vetykaasua, jossa atomi siirtyy ylemmältä tasolta alemmalle ja lähettää fotonin spektroskooppiin; *absorptio* tarkoittaa lampun valkoista valoa vetykaasun läpi, jolloin atomi absorboi fotonin ja siirtyy alemmalta tasolta ylemmälle. Alempi taso $n_\\text{a} = 1$ vastaa kylmää kaasua; suurempi $n_\\text{a}$ vastaa kuumaa kaasua, kuten tähden kaasukehää. Valitse *Ylempi taso* $n_\\text{y}$ ja *Alempi taso* $n_\\text{a}$. Energiatasokaaviossa nuoli näyttää siirtymän ja sininen piste elektroniverhon tilan. Alla olevaan spektriin jää viiva jokaisesta siirtymästä, jota kokeilet samassa tilassa: emissiossa kirkas viiva tummalla pohjalla, absorptiossa tumma viiva jatkuvassa spektrissä. Kolmio viivan alla merkitsee valittua siirtymää. Ultravioletti- ja infrapunaviivat on piirretty harmaina, koska silmä ei näe niitä. *Tyhjennä spektri* poistaa viivat. *Nopeus* muuttaa vain animaation tahtia.",
+      "howto": "Valitse *Tila*: *emissio* tarkoittaa kuumaa vetykaasua, jossa atomi siirtyy ylemmältä tasolta alemmalle ja lähettää fotonin spektroskooppiin; *absorptio* tarkoittaa lampun valkoista valoa vetykaasun läpi, jolloin atomi absorboi fotonin ja siirtyy alemmalta tasolta ylemmälle. Alempi taso $n_\\text{a} = 1$ vastaa kylmää kaasua; suurempi $n_\\text{a}$ vastaa kuumaa kaasua, kuten tähden kaasukehää. Valitse *Ylempi taso* $n_\\text{y}$ ja *Alempi taso* $n_\\text{a}$. Energiatasokaaviossa nuoli näyttää siirtymän ja sininen piste elektroniverhon tilan. Alla olevaan spektriin jää viiva jokaisesta siirtymästä, jota kokeilet samassa tilassa: emissiossa kirkas viiva tummalla pohjalla, absorptiossa tumma viiva jatkuvassa spektrissä. Kolmio viivan alla merkitsee valittua siirtymää. Ultravioletti- ja infrapunaviivat on piirretty harmaina, koska silmä ei näe niitä. *Tyhjennä spektri* poistaa viivat. *Nopeus* muuttaa vain animaation tahtia. Lähekkäiset ultraviolettiviivat voivat kuvassa yhtyä yhdeksi leveäksi viivaksi.",
       "model": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$, missä $n = 1, 2, \\ldots, 6$; ne ovat mitattuja arvoja, ja niiden alkuperä käsitellään luvussa *Vetyatomin energiatasot ja Bohrin malli*. Malli näyttää yhden atomin yhden siirtymän kerrallaan; todellisessa kaasussa miljardit atomit tekevät kaikkia mahdollisia siirtymiä yhtä aikaa, ja viivojen kirkkaus riippuu siitä, kuinka usein kukin siirtymä tapahtuu. Kirkkautta malli ei kuvaa. Kylmässä kaasussa atomit ovat käytännössä kaikki perustilassa $n = 1$; mallissa voit silti valita absorptiolle muunkin alemman tason, mikä vastaa kuumaa kaasua, kuten tähden kaasukehää. Aallonpituudet ovat mallin laskemia arvoja.",
       "calc": "Fotonin energia on tasojen erotus $\\Delta E = E_\\text{y} - E_\\text{a}$. Aallonpituus on $\\lambda = \\tfrac{hc}{\\Delta E}$, missä $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $\\Delta E$ muutetaan jouleiksi kertoimella $1{,}602 \\cdot 10^{-19}\\,\\tfrac{\\text{J}}{\\text{eV}}$. Spektrin asteikko on $80$–$900\\,\\text{nm}$; näkyvä valo on katkoviivojen välissä $380$–$750\\,\\text{nm}$. Infrapunaviiva, joka on yli $900\\,\\text{nm}$, näkyy nuolena asteikon oikeassa reunassa."
     },

@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d1e97e7957375745
+CONTENT-HASH: ba349df474c7926d
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim-1280, left pan — the rim is cut flat at the canvas's left edge (not from this delta) — move the wide-layout balance a few px right.
+- [Minor] lesson.md, Pysähdy ja Yleinen virhekäsitys — "(esimerkiksi fissio, alfahajoaminen …)" — taivutettuna sujuvampi: "(esimerkiksi fissiossa, alfahajoamisessa sekä deuteriumin ja tritiumin fuusiossa)".
 
 ## Checked
-- Delta: balance pointer direction and the added rest-energy sentences.
-- fy8-10-sim-390 and sim-1280: with the left pan down the pointer (hanging below the pivot) swings right, as a rigid beam pointer should; labels, readout and graph unclipped, decimal sign right.
-- theory-1280-2 ("Massa ja energia" paragraph): new text reads naturally, symbols and 0.511 MeV set as LaTeX, figure beside it intact.
-- Captures match the current content hash (shots/stamp.txt). Other captures not opened; the diff does not touch them.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: earlier M/m finding fixed; contact-1, stage-selita-390-4…6; changed text also from diff.

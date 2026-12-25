@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: dd9e242859e4ae6b
+CONTENT-HASH: 254445a9b862e024
 
 ## Blocking
 
 ## Polish
-- inquiry.json `johtopaatos` `model` — "Määrä kerrottiin joka sukupolvessa luvulla 1,04": the series' numbers (1437, 1987, 3264) follow this only on average (1480, 2191, 3243) — write "keskimäärin luvulla 1,04".
+- inquiry.json:215 (johtopaatos, model) — the count is said to be multiplied by 1,04 in every generation; the series (1437, 1987, 3264) follows this only on average (model 1480, 2191, 3243) — "keskimäärin luvulla 1,04".
 
 ## Checked
-- Every passage of lesson.md, inquiry.json and the exit ticket that differs from the Finnish page was read; the rest is identical and was read there.
-- Changed pictures, viewed on the Finnish page (same drawing code): fission, reactor with sea water in and out, masses, fusion with velocity marks. All right.
-- The new description of the fusion figure ("Vasemmalla on myös tritiumydin …") is right: one proton, two neutrons.
-- Worked example 173,28 MeV and the check from binding energies agree.
-- Fusion 17,6 MeV; one gram of ²³⁵U 82 GJ, 2,8 t of coal.
-- Simulation run on the Finnish page (same file): 39 387, 934, 7 and 1000, 1437, 1987, 3264; the easy feedback has the same numbers.
-- Transfer 1,773 · 10²⁰ 1/s; check 2 212 MeV, about 210 MeV.
-- The easy explanations of plasma, heating value, net power, pressurised and boiling water reactor and CO₂ equivalent are right.
-- Not verified from sources: the dates and permits of Onkalo and the plant data.
-- One right option in each choice. Hash the same at start and end.
+- The earlier Blocking item (lesson.md:12) is fixed: the sentence now has the condition "Jos protonit ja neutronit eivät muutu toisikseen (esimerkiksi fissiossa)", as in the chapter before.
+- Lesson, inquiry, exit ticket, lesson-answers.py and sim.js read in full; one correct option in every choice task.
+- Recomputed with own formulas: 0,1860220 u, 173,28 MeV, 0,079 %; D–T 0,01888 u, 17,6 MeV; per nucleon 3,5 and 0,85 MeV.
+- 1 g of U-235: 2,56 · 10²¹ nuclei, 82 GJ, 2,8 t of coal; hook 11 900 t of coal a day; ITER 1,77 · 10²⁰ 1/s, 1,5 mg.
+- Chain series from lesson-answers.py: 39 387, 934, 7 and 1000, 1437, 1987, 3264. sim.js uses the same generator and probabilities; not run in a browser this round (the packet's sims check is ok).
+- Each experiment varies one parameter and locks the others.
+- Tarkista 2: the curve reads about 7,6 and 8,5 MeV; 212 MeV, and the tolerance fits the reading error.
+- All nine figures viewed at 390 px: numbers, nucleon and neutron counts and arrows agree with the text.
+- Not checked against sources: the Onkalo licence dates, the plant data and the 39 % share.
+- Hash the same at start and end.

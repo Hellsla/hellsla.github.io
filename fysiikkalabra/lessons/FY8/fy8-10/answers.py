@@ -12,7 +12,7 @@ a["fy8-10-L1-01"] = 6 * M_H + 6 * M_N - 12.000000      # C-12 mass defect 0,0989
 a["fy8-10-L1-02"] = 0.137005 * U_MEV                   # O-16, Δm = 0,137005 u: E_B = 127,62 MeV -> 127,6 MeV
 a["fy8-10-L1-03"] = 1801.7 / 238                       # U-238, E_B = 1801,7 MeV: 7,5702 MeV per nucleon -> 7,570 MeV
 a["fy8-10-L1-04"] = 1.00e-3 * C ** 2 / 1e13            # E = mc² for 1,00 g: 8,988e13 J -> 8,99 · 10¹³ J
-a["fy8-10-L1-05"] = 2.224 / U_MEV * 1e3                # H-2, E_B = 2,224 MeV: Δm = 0,0023876 u -> 2,388 · 10⁻³ u
+a["fy8-10-L1-05"] = 2.225 / U_MEV * 1e3                # H-2, E_B = 2,225 MeV: Δm = 0,0023886 u -> 2,389 · 10⁻³ u
 a["fy8-10-L1-07"] = 5.486e-4 * U_MEV                   # electron rest energy: 0,51102 MeV -> 0,5110 MeV
 # Level 2: two steps, a conversion or a rearrangement
 dm_fe = 26 * M_H + 30 * M_N - 55.934936                # Fe-56: Δm = 0,528464 u

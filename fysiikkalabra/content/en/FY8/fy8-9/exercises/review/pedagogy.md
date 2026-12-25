@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f0d30d3443ac980c
+CONTENT-HASH: a0a894d4f65bdfa2
 
 ## Blocking
 
 ## Polish
-- fy8-9-L2-11, exercises.json:433 — $m$ is not defined, and $N$ here counts all potassium atoms but in the solution K-40 nuclei. — "The number of potassium atoms is obtained from the mass of potassium: $N_\text{K} = \tfrac{m}{M} N_\text{A}$, where $m$ is the mass of potassium, $M$ its molar mass ..."
-- fy8-9-L2-10, exercises.json:419 — the same graph as check 2 of the lesson, whose solution already gives $T_{1/2} = 5.0\,\text{h}$. — Use another curve.
-- fy8-9-L3-04, solutions.md:406 — two significant figures are not justified. — "**Answer:** about $2.7\,\text{d}$. Two significant figures are enough, because different pairs of measurements give slightly different results owing to random variation."
-- fy8-9-L2-08, exercises.json:375 — "Answer in the box with the remaining share of part b) as a percentage" is awkward. — "Type the remaining share of part b), as a percentage, in the answer box."
-- fy8-9-L2-05, exercises.json:191 — the lesson's table already gives the half-life of barium-$137\text{m}$, $2.55\,\text{min}$, which is accepted as the answer. — Use an unnamed sample.
+- content/en/FY8/fy8-9/exercises/solutions.md, order-of-magnitude solution — "The limit of an order of magnitude is about $3$" is unclear English. — "A number is rounded up to the next power of ten when its factor is greater than about $3$ ($\sqrt{10} \approx 3.2$; chapter *Physics as a science and the scales of the universe*)."
+- content/en/FY8/fy8-9/exercises/exercises.json, background-radiation task c) — "standard deviation" is followed by "relative scatter" (and the solution says "scatter"), two names for one thing. — "The random scatter (standard deviation) of a pulse count is about $\sqrt{N}$, so ..."
 
 ## Checked
-- Delta packet: no exercise wording changed; earlier findings stand (all 25 read in the lesson packet).
-- Changed figure fy8-9/aktiivisuus (L2-10): the English description in figures.json has the new readings at 4–20 h, the curve's data for a reader who cannot see it.
-- The readings state neither the half-life nor $\lambda$.
+- Delta review: the added derivation $e^{-\lambda_\text{phys} t} \cdot e^{-\lambda_\text{bio} t}$ makes the adding of decay constants followable, in the task and in the solution; the answer is not disclosed.
+- The activity principle now defines $\lambda$ per unit of time.
+- The corrected reasonableness check ($8\,\%$ per day, $0.917^8 \approx 0.50$) is right and clearer.
+- The added pulse-rate scatter and the order-of-magnitude limit help the student follow.
 - No captures opened.

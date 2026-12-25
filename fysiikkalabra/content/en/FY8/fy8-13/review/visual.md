@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 81cb897794b5d2c9
+CONTENT-HASH: 74b381182a4bb986
 
 ## Blocking
 (none)
@@ -8,7 +8,7 @@ CONTENT-HASH: 81cb897794b5d2c9
 (none)
 
 ## Checked
-- Batch delta review: changed passages captured at 390 px from the built en page (details and choices opened; scratchpad snip-les13-en); no KaTeX errors, page width 390.
+- Delta (wording only). Own captures at 390 and 1280 px of the changed 1 Gy paragraph and the text around it (no overflow, no KaTeX errors).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

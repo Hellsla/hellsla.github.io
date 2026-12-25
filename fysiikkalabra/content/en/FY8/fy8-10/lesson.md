@@ -149,9 +149,9 @@ The strength of the binding of nuclei is compared with the **binding energy per 
 ```kaavat
 binding energy per nucleon :: \frac{E_\text{B}}{A}
 ```
-where $A$ is the mass number, that is, the number of nucleons. The graph shows it calculated from atomic masses for $32$ nuclei. For light nuclei the value rises steeply, because each nucleon has more and more neighbours to which the strong interaction binds it. Helium-4 is exceptionally tightly bound. The value is highest, about $8.8\,\text{MeV}$, for iron-56 and nickel-62. For heavier nuclei it falls gently, because the strong interaction acts only between nearest neighbours, but the electric repulsion of the protons reaches across the whole nucleus.
+where $A$ is the mass number, that is, the number of nucleons. The graph shows it calculated from atomic masses for $32$ nuclei. For light nuclei the value rises steeply, because each nucleon has more and more neighbours to which the strong interaction binds it. Helium-4 is exceptionally tightly bound. The value is highest for nickel-62, about $8.8\,\text{MeV}$, and iron-56 is very close to the peak. For heavier nuclei it falls gently, because the strong interaction acts only between nearest neighbours, but the electric repulsion of the protons reaches across the whole nucleus.
 
-<svg data-fig="kayra" viewBox="0 0 600 350" role="img" aria-label="Graph to scale: binding energy per nucleon in megaelectronvolts as a function of the mass number A, A from zero to 250, the vertical axis from zero to 10 megaelectronvolts. The points are values for 32 nuclei calculated from atomic masses. For deuterium the value is 1.11 MeV, for helium-4 7.07 MeV, clearly higher than its neighbours. The value rises steeply for light nuclei, is highest, about 8.8 MeV, at iron-56 and nickel-62, and falls gently towards heavy nuclei: for uranium-238 7.57 MeV. On the left an orange arrow pointing up and to the right: fusion, the joining of light nuclei. On the right an orange arrow pointing left towards the peak: fission, the splitting of a heavy nucleus." style="max-width:100%;font-size:24px">
+<svg data-fig="kayra" viewBox="0 0 600 350" role="img" aria-label="Graph to scale: binding energy per nucleon in megaelectronvolts as a function of the mass number A, A from zero to 250, the vertical axis from zero to 10 megaelectronvolts. The points are values for 32 nuclei calculated from atomic masses. For deuterium the value is 1.11 MeV, for helium-4 7.07 MeV, clearly higher than its neighbours. The value rises steeply for light nuclei, is highest, about 8.8 MeV, at nickel-62 (iron-56 is very close), and falls gently towards heavy nuclei: for uranium-238 7.57 MeV. On the left an orange arrow pointing up and to the right: fusion, the joining of light nuclei. On the right an orange arrow pointing left towards the peak: fission, the splitting of a heavy nucleus." style="max-width:100%;font-size:24px">
   <line x1="212" y1="300" x2="212" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="294" y1="300" x2="294" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="376" y1="300" x2="376" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -233,10 +233,10 @@ where $A$ is the mass number, that is, the number of nucleons. The graph shows i
   <foreignObject x="147.5" y="255" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">${}^{2}\text{H}$</div></foreignObject>
 </svg>
 
-The graph shows when a nuclear reaction releases energy: when the numbers of protons and neutrons do not change (fission, fusion, alpha decay) and the nuclei formed are more tightly bound than the original ones, the binding energy increases and the difference is released. The joining of light nuclei, **fusion**, and the splitting of a heavy nucleus, **fission**, move nucleons towards the peak of the graph. They are discussed in the chapter *Fission, fusion and nuclear power*.
+The graph shows when a nuclear reaction releases energy: when protons and neutrons do not change into one another (for example fission, alpha decay and the fusion of deuterium and tritium) and the nuclei formed are more tightly bound than the original ones, the binding energy increases and the difference is released. The joining of light nuclei, **fusion**, and the splitting of a heavy nucleus, **fission**, move nucleons towards the peak of the graph. They are discussed in the chapter *Fission, fusion and nuclear power*.
 
 ```pysahdy
-In a nuclear reaction the numbers of protons and neutrons do not change (fission, fusion, alpha decay), so there are equally many nucleons on both sides. The total binding energy of the starting nuclei is $1800\,\text{MeV}$ and that of the products $1805\,\text{MeV}$. Is energy released or needed, how much, and how does the mass change?
+In a nuclear reaction protons and neutrons do not change into one another (for example fission, alpha decay and the fusion of deuterium and tritium), so there are equally many nucleons on both sides. The total binding energy of the starting nuclei is $1800\,\text{MeV}$ and that of the products $1805\,\text{MeV}$. Is energy released or needed, how much, and how does the mass change?
 ---
 Energy is released: the products are bound more tightly, so the difference $1805\,\text{MeV} - 1800\,\text{MeV} = 5\,\text{MeV}$ is released as kinetic energy of the products and the total mass decreases by $\tfrac{5\,\text{MeV}}{c^2}$.
 ```
@@ -287,15 +287,15 @@ $$.
 </svg>
 
 ### Atomic masses in beta decay
-In beta decay the charge number of the nucleus changes, so the initial and daughter atoms have different numbers of electrons. If nuclear masses are used, the mass of the electron or positron formed is included. With the masses $M$ of neutral atoms the bookkeeping depends on the type of decay. In beta minus decay the daughter nucleus has one more proton, so the daughter atom has one more electron than the initial atom. This extra electron matches the mass of the beta particle formed, so the mass of the electron is not added separately:
+In beta decay the charge number of the nucleus changes, so the initial and daughter atoms have different numbers of electrons. If nuclear masses are used, the mass of the electron or positron formed is included. With the masses $m$ of neutral atoms the bookkeeping depends on the type of decay. In beta minus decay the daughter nucleus has one more proton, so the daughter atom has one more electron than the initial atom. This extra electron matches the mass of the beta particle formed, so the mass of the electron is not added separately:
 ```latex
-Q(\beta^-) = [M(\text{X}) - M(\text{Y})]\,c^2
+Q(\beta^-) = [m(\text{X}) - m(\text{Y})]\,c^2
 ```
-where $M(\text{X})$ is the mass of the initial atom and $M(\text{Y})$ the mass of the daughter atom. In beta plus decay the daughter atom has one electron fewer than the initial atom, and in addition a positron is formed, whose mass is the same as that of an electron. That is why the mass of two electrons is subtracted:
+where $m(\text{X})$ is the mass of the initial atom and $m(\text{Y})$ the mass of the daughter atom. In beta plus decay the daughter atom has one electron fewer than the initial atom, and in addition a positron is formed, whose mass is the same as that of an electron. That is why the mass of two electrons is subtracted:
 ```latex
-Q(\beta^+) = [M(\text{X}) - M(\text{Y}) - 2m_e]\,c^2
+Q(\beta^+) = [m(\text{X}) - m(\text{Y}) - 2m_\text{e}]\,c^2
 ```
-where $m_e = 0.000549\,\text{u}$ is the mass of the electron. The model ignores the binding energies of the electrons of the atom, which are negligibly small at this precision.
+where $m_\text{e} = 0.000549\,\text{u}$ is the mass of the electron. The model ignores the binding energies of the electrons of the atom, which are negligibly small at this precision.
 
 ## Worked example
 Calculate the binding energy and the binding energy per nucleon of the helium-4 nucleus ${}^{4}_{2}\text{He}$. Use the atomic masses $m({}^{4}\text{He}) = 4.002603\,\text{u}$, $m_\text{H} = 1.007825\,\text{u}$ and $m_\text{n} = 1.008665\,\text{u}$ (AME2020) and $1\,\text{u} = 931.5\,\tfrac{\text{MeV}}{c^2}$.
@@ -350,7 +350,7 @@ Calculate the binding energy and the binding energy per nucleon of the helium-4 
 **Reasonableness.** With rounded numbers $\Delta m \approx 0.03\,\text{u}$ and $0.03 \cdot 900\,\text{MeV} = 27\,\text{MeV}$, close to the result. The mass defect is about $0.8\,\%$ of the mass of the atom, as it usually is for nuclei, and the value $7.07\,\text{MeV}$ per nucleon is the helium-4 point of the graph, clearly higher than its neighbours.
 
 ## Common misconception
-Many think that binding energy is energy stored in the nucleus, which is released when the nucleus is broken into pieces. The opposite is true. The binding energy was *released* when the nucleus formed, and the same energy is *needed* to break the nucleus into separate nucleons. This is why the nucleus is lighter than its parts. A large binding energy per nucleon means a tightly bound, stable nucleus, not a store of energy. In a nuclear reaction in which the numbers of protons and neutrons do not change (fission, fusion, alpha decay), energy is released when the total binding energy of the nuclei formed is *greater* than that of the original ones.
+Many think that binding energy is energy stored in the nucleus, which is released when the nucleus is broken into pieces. The opposite is true. The binding energy was *released* when the nucleus formed, and the same energy is *needed* to break the nucleus into separate nucleons. This is why the nucleus is lighter than its parts. A large binding energy per nucleon means a tightly bound, stable nucleus, not a store of energy. In a nuclear reaction in which protons and neutrons do not change into one another (for example fission, alpha decay and the fusion of deuterium and tritium), energy is released when the total binding energy of the nuclei formed is *greater* than that of the original ones.
 
 Another mistake is to think that mass is conserved in a nuclear reaction as in chemistry. In a nuclear reaction the mass number, that is, the number of nucleons, and the charge number are conserved, but the mass changes by the amount of the energy released, $\Delta m = \tfrac{Q}{c^2}$.
 
@@ -362,4 +362,4 @@ Another mistake is to think that mass is conserved in a nuclear reaction as in c
 
 - The binding energy $E_\text{B} = \Delta m\,c^2$ is needed to break a nucleus into nucleons, and it is released when a nucleus forms. Putting in $1\,\text{u} = 931.5\,\tfrac{\text{MeV}}{c^2}$ gives the energy in megaelectronvolts.
 - The binding energy per nucleon is highest, about $8.8\,\text{MeV}$, for iron and nickel; fusion and fission release energy because they move nucleons into more tightly bound nuclei.
-- The reaction energy is $Q = (m_\text{initial} - m_\text{final})\,c^2$: mass is not conserved in a nuclear reaction, although the mass number and the charge number are. With atomic masses, in beta minus decay $Q(\beta^-) = [M(\text{X}) - M(\text{Y})]\,c^2$, and in beta plus decay $2m_e$ is also subtracted.
+- The reaction energy is $Q = (m_\text{initial} - m_\text{final})\,c^2$: mass is not conserved in a nuclear reaction, although the mass number and the charge number are. With atomic masses, in beta minus decay $Q(\beta^-) = [m(\text{X}) - m(\text{Y})]\,c^2$, and in beta plus decay $2m_\text{e}$ is also subtracted.

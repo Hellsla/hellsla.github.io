@@ -125,7 +125,7 @@ def kayra():
     f = Fig("fy810-kayra", 350, "Kuvaaja mittakaavassa: sidosenergia nukleonia kohti megaelektronivoltteina massaluvun A "
             "funktiona, A nollasta 250:een, pystyakseli nollasta 10 megaelektronivolttiin. Pisteet ovat 32 ytimen arvoja "
             "atomimassoista laskettuina. Deuteriumilla arvo on 1,11 MeV, helium-4:llä 7,07 MeV, joka on selvästi naapureitaan "
-            "suurempi. Arvo nousee jyrkästi kevyillä ytimillä, on suurin noin 8,8 MeV rauta-56:n ja nikkeli-62:n kohdalla ja "
+            "suurempi. Arvo nousee jyrkästi kevyillä ytimillä, on suurin, noin 8,8 MeV, nikkeli-62:lla (rauta-56 on aivan lähellä) ja "
             "pienenee loivasti raskaita ytimiä kohti: uraani-238:lla 7,57 MeV. Vasemmalla oranssi nuoli ylöspäin oikealle: "
             "fuusio eli kevyiden ytimien yhtyminen. Oikealla oranssi nuoli vasemmalle kohti huippua: fissio eli raskaan "
             "ytimen halkeaminen.")

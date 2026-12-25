@@ -26,7 +26,7 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
 | FY2-01 | P1 | Energialajit | kesken | | |
-| FY2-02 | P0 | Energian muuntuminen, tiivistelmä | kesken | | |
+| FY2-02 | P0 | Energian muuntuminen, tiivistelmä | korjattu | fy2-2 lesson, inquiry, kalvot; kortit fy2; FY2-kokeen k7 a. Ehdoton väite jokaisen energiaketjun vaiheesta rajattu (B 1030; koe B 1042). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK; FY2/koe PASS |
 | FY2-03 | P1 | Teho | kesken | | |
 | FY2-04 | P2 | Hyötysuhde | kesken | | |
 | FY2-05 | P2 | Polttoaineet ja lämpöarvo | kesken | | |
@@ -51,8 +51,8 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | FY3-08 | P1 | Aineen lämpeneminen | kesken | | |
 | FY3-09 | P1 | Olomuodon muutokset | kesken | | |
 | FY3-10 | P1 | Höyrystymislämmön määritys | kesken | | |
-| FY3-11 | P0 | Lämpölaajeneminen | kesken | | |
-| FY3-12 | P1 | Lämpölaajeneminen | kesken | | |
+| FY3-11 | P0 | Lämpölaajeneminen | korjattu | fy3-8 lesson ja exercises/solutions. Suuntaväite rajattu joka suuntaan samanlaiseen kappaleeseen (B 1030; tiivistelmä ja ratkaisu B 1042). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
+| FY3-12 | P1 | Lämpölaajeneminen | korjattu | fy3-8 lesson ja exercises/solutions. γ≈3α rajattu isotrooppiseen aineeseen (B 1030, B 1042). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
 | FY3-13 | P1 | Boylen laki | kesken | | |
 | FY3-14 | P1 | Ideaalikaasun tilanyhtälö | kesken | | |
 | FY3-15 | P1 | Kaasun työ ja lämpövoimakone | kesken | | |
@@ -68,7 +68,7 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 |---|---|---|---|---|---|
 | FY4-01 | P1 | Paikka ja nopeus | kesken | | |
 | FY4-02 | P3 | Paikka ja nopeus, robotin mittausaineisto | kesken | | |
-| FY4-03 | P0 | Kiihtyvyys, tehtävä 2-22 | kesken | | |
+| FY4-03 | P0 | Kiihtyvyys, tehtävä 2-22 | korjattu | fy4-2 exercises/solutions. Puolisuunnikasarvion perustelu korjattu, lukuarvo ennallaan (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
 | FY4-04 | P1 | Vuorovaikutus ja Newtonin lait | kesken | | |
 | FY4-05 | P1 | Newtonin toinen laki | kesken | | |
 | FY4-06 | P2 | Voimakuvio | kesken | | |
@@ -79,8 +79,8 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | FY4-11 | P1 | Energiaperiaate | kesken | | |
 | FY4-12 | P1 | Liikemäärä ja impulssi | kesken | | |
 | FY4-13 | P2 | Törmäykset | kesken | | |
-| FY4-14 | P0 | Liikenneturvallisuus | kesken | | |
-| FY4-15 | P0 | Kahden kappaleen liikkeet | kesken | | |
+| FY4-14 | P0 | Liikenneturvallisuus | korjattu | fy4-11 lesson ja exercises/solutions. a_max = μ₀g vaakasuoran tien mallin suurimpana hidastuvuutena (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
+| FY4-15 | P0 | Kahden kappaleen liikkeet | korjattu | fy4-12 lesson. Positiivisen juuren pätevyysehdot lisätty (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
 | FY4-16 | P1 | Kytketyt kappaleet | kesken | | |
 | FY4-17 | P1 | Ilmanvastus | kesken | | |
 | FY4-18 | P1 | Rajanopeus | kesken | | |
@@ -88,8 +88,8 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | FY4-20 | P1 | Soveltava tunti | kesken | | |
 | FY4-21 | P1 | Noste | kesken | | |
 | FY4-22 | P1 | Noste | kesken | | |
-| FY4-23 | P0 | Esimerkkikoe, 1c | kesken | | |
-| FY4-24 | P3 | Esimerkkikokeen johdanto | kesken | | |
+| FY4-23 | P0 | Esimerkkikoe, 1c | korjattu | FY4/koe 1c tehtävä, vaihtoehdot ja ratkaisu; kortit fy4 (B 1030). | FY4/koe: science, pedagogy, visual PASS; answers.py ja practice.py check OK |
+| FY4-24 | P3 | Esimerkkikokeen johdanto | korjattu | FY4/koe tasks.json, johdannon toisto poistettu (B 1030). | FY4/koe: science, pedagogy, visual PASS; answers.py ja practice.py check OK |
 
 ## FY5 (25 kohtaa; tekijä: FY5)
 
@@ -131,7 +131,7 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | FY6-04 | P1 | Mittaukset virtapiirissä | kesken | | |
 | FY6-05 | P1 | Resistanssi ja Ohmin laki | kesken | | |
 | FY6-06 | P2 | Resistanssi | kesken | | |
-| FY6-07 | P0 | Sarjaankytkentä | kesken | | |
+| FY6-07 | P0 | Sarjaankytkentä | korjattu | fy6-4 lesson, fy6-6 lesson, inquiry, meta, exercises, fy6-1 exercises ja inquiry. Jännite on energiaa varausyksikköä kohti (B 1030; fy6-1 B 1042). fy6-1:n luvulliset ”jokainen coulombi” -esimerkit pitävät paikkansa. | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
 | FY6-08 | P1 | Vastusten kytkennät, tehtävä 4-13 | kesken | | |
 | FY6-09 | P1 | Sekakytkennät | kesken | | |
 | FY6-10 | P1 | Kirchhoffin lait | kesken | | |
@@ -175,12 +175,12 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | FY7-14 | P1 | Sähkömagneettinen säteily | kesken | | |
 | FY7-15 | P1 | Mustan kappaleen spektri | kesken | | |
 | FY7-16 | P1 | Valon taittuminen | kesken | | |
-| FY7-17 | P0 | Dispersio ja sateenkaari | kesken | | |
+| FY7-17 | P0 | Dispersio ja sateenkaari | korjattu | fy7-11 lesson tiivistelmä. 42 asteen ehto rajattu pääsateenkaareen tasaisella maalla (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
 | FY7-18 | P1 | Kokonaisheijastuminen ja valokuitu | kesken | | |
 | FY7-19 | P1 | Interferenssi ja diffraktio | kesken | | |
 | FY7-20 | P1 | Hilavakio | kesken | | |
 | FY7-21 | P1 | Ohuen kalvon interferenssi | kesken | | |
-| FY7-22 | P0 | Polarisaatio | kesken | | |
+| FY7-22 | P0 | Polarisaatio | korjattu | fy7-15 lesson, inquiry, kalvot. Äänen polarisoimattomuus rajattu ilmassa etenevään ääneen (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
 | FY7-23 | P1 | Polarisaatio | kesken | | |
 | FY7-24 | P1 | Induktioliesi | kesken | | |
 | FY7-25 | P1 | Langaton lataus | kesken | | |
@@ -189,76 +189,76 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| FY8-01 | P0 | Valosähköinen ilmiö, aaltomalli | kesken | | |
-| FY8-02 | P1 | Valosähköinen ilmiö | kesken | | |
-| FY8-03 | P1 | Valosähköinen ilmiö | kesken | | |
-| FY8-04 | P2 | Valosähköinen ilmiö | kesken | | |
-| FY8-05 | P1 | Spektrit | kesken | | |
-| FY8-06 | P1 | Fluoresenssi | kesken | | |
-| FY8-07 | P1 | Vetyatomi | kesken | | |
-| FY8-08 | P1 | Aalto-hiukkasdualismi | kesken | | |
-| FY8-09 | P1 | Comptonin ilmiö | kesken | | |
-| FY8-10 | P1 | Fotonien lukumäärä | kesken | | |
-| FY8-11 | P1 | Aaltomekaaninen atomimalli | kesken | | |
-| FY8-12 | P1 | LED ja Planckin vakio | kesken | | |
-| FY8-13 | P2 | Planckin vakion mittaaminen | kesken | | |
-| FY8-14 | P1 | Laser | kesken | | |
-| FY8-15 | P1 | Populaatioinversio | kesken | | |
-| FY8-16 | P2 | Atomiydin | kesken | | |
-| FY8-17 | P1 | Hajoamislaki | kesken | | |
-| FY8-18 | P1 | Hajoamislaki | kesken | | |
-| FY8-19 | P0 | Hajoamislaki, tehtävä 9-25 | kesken | | |
-| FY8-20 | P1 | Hajoamislaki, tehtävä 9-16 | kesken | | |
-| FY8-21 | P1 | Massavaje ja sidosenergia | kesken | | |
-| FY8-22 | P1 | Fissio ja fuusio | kesken | | |
-| FY8-23 | P1 | Ionisoiva säteily | kesken | | |
-| FY8-24 | P1 | Vaimenemislaki | kesken | | |
-| FY8-25 | P1 | Säteilyannos | kesken | | |
-| FY8-26 | P1 | Säteilyannos | kesken | | |
-| FY8-27 | P1 | Säteily lääketieteessä, PET | kesken | | |
-| FY8-28 | P1 | Säteily lääketieteessä | kesken | | |
-| FY8-29 | P1 | Standardimalli | kesken | | |
-| FY8-30 | P1 | Standardimalli | kesken | | |
-| FY8-31 | P1 | Maailmankaikkeuden kehitys | kesken | | |
-| FY8-32 | P1 | Kosminen taustasäteily | kesken | | |
+| FY8-01 | P0 | Valosähköinen ilmiö, aaltomalli | korjattu | fy8-1 lesson.md: I = P/A, kohtisuora pinta-ala (fi, en, selko) | lint, i18n |
+| FY8-02 | P1 | Valosähköinen ilmiö | korjattu | fy8-1 teoria, sovella s1 d: rajaus tavalliseen valoon | lint, i18n |
+| FY8-03 | P1 | Valosähköinen ilmiö | korjattu | fy8-1 teoria, tehtävät, kalvot, koe k1 a: samanvärinen valo, sekunnissa | lint, i18n |
+| FY8-04 | P2 | Valosähköinen ilmiö | korjattu | fy8-1: elektronivoltti määritellään ensimmäisellä käytöllä | lint, i18n |
+| FY8-05 | P1 | Spektrit | korjattu | fy8-2: atomikaasu, molekyylikaasulla voi olla kaistoja | lint, i18n |
+| FY8-06 | P1 | Fluoresenssi | korjattu | fy8-2: fluoresenssivalon aallonpituus yleensä pidempi | lint, i18n |
+| FY8-07 | P1 | Vetyatomi | korjattu | fy8-3: fotonin energia vastaa mahdollisen siirtymän energiaeroa | lint, i18n |
+| FY8-08 | P1 | Aalto-hiukkasdualismi | korjattu | fy8-4, koe k5 d: \|ψ\|² todennäköisyystiheys, eri kuin intensiteetti | lint, i18n |
+| FY8-09 | P1 | Comptonin ilmiö | korjattu | fy8-4: elektroni mallissa aluksi levossa | lint, i18n |
+| FY8-10 | P1 | Fotonien lukumäärä | korjattu | fy8-4: sama taajuus ja keskimääräinen teho | lint, i18n |
+| FY8-11 | P1 | Aaltomekaaninen atomimalli | jo kunnossa | fy8-5: solmuja yhteensä n − 1 | luettu |
+| FY8-12 | P1 | LED ja Planckin vakio | korjattu | fy8-6, koe k2 d: kynnys ei ole tarkka raja | lint, i18n |
+| FY8-13 | P2 | Planckin vakion mittaaminen | jo kunnossa | fy8-6 teoria: likimääräisyys ja poikkeamat mainittu | luettu |
+| FY8-14 | P1 | Laser | korjattu | fy8-7, koe k1 f, kortti: polarisaatio; fotonin vaiheen kopiointi pois | lint, i18n |
+| FY8-15 | P1 | Populaatioinversio | korjattu | fy8-7: ehto rajattu luvun malliin | lint, i18n |
+| FY8-16 | P2 | Atomiydin | jo kunnossa | fy8-8 teoria: energian jako ja kvantittuneet tasot | luettu |
+| FY8-17 | P1 | Hajoamislaki | korjattu | fy8-9, koe k3 b, kortti: keskimäärin puolet | lint, i18n |
+| FY8-18 | P1 | Hajoamislaki | korjattu | fy8-9, rutiini, kortti: todennäköisyys aikayksikköä kohti | lint, i18n |
+| FY8-19 | P0 | Hajoamislaki, tehtävä 9-25 | korjattu | fy8-9 tehtävä 9-25: jäljelle jäävät osuudet kerrotaan (fi, en, selko) | lint, i18n, latex |
+| FY8-20 | P1 | Hajoamislaki, tehtävä 9-16 | korjattu | fy8-9 tehtävä 9-16: keskihajonta √N, N ± √N | check_solutions |
+| FY8-21 | P1 | Massavaje ja sidosenergia | jo kunnossa | fy8-10 teoria erottaa atomi- ja ydinmassat | luettu |
+| FY8-22 | P1 | Fissio ja fuusio | korjattu | fy8-10, fy8-11: nikkeli-62 suurin, rauta-56 lähellä (tekstit ja tekstivastineet) | lint, i18n |
+| FY8-23 | P1 | Ionisoiva säteily | korjattu | fy8-12: väite koskee yksittäistä fotonia | lint, i18n |
+| FY8-24 | P1 | Vaimenemislaki | korjattu | fy8-12, kortit: kapea keila, aine ja fotonien energia | lint, i18n |
+| FY8-25 | P1 | Säteilyannos | korjattu | fy8-13: 1 Gy -lause (B 1084; fi, en, selko) | lint, i18n |
+| FY8-26 | P1 | Säteilyannos | korjattu | koe k6, sovella s3 d, kortti: pieni lähde, ei vaimennusta; fy8-13 teoria jo kunnossa | luettu |
+| FY8-27 | P1 | Säteily lääketieteessä, PET | korjattu | fy8-14: havaintolinja ja laskennallinen rekonstruktio | lint, i18n |
+| FY8-28 | P1 | Säteily lääketieteessä | korjattu | fy8-14: potilaan annos tiivistelmään (B 1084; fi, en, selko) | lint, i18n |
+| FY8-29 | P1 | Standardimalli | korjattu | fy8-15: valenssikvarkit, gluonit ja merikvarkit | lint, i18n |
+| FY8-30 | P1 | Standardimalli | korjattu | fy8-15: gravitaatio ei kuulu standardimalliin, gravitoni hypoteettinen | lint, i18n |
+| FY8-31 | P1 | Maailmankaikkeuden kehitys | korjattu | fy8-16: tavallisen (baryonisen) aineen massasta | lint, i18n |
+| FY8-32 | P1 | Kosminen taustasäteily | ei aihetta muutokseen | fy8-16: b/2,725 K = 1,06 mm, ei ristiriitaa | laskettu |
 
 ## PED (18 kohtaa; tekijä: J1)
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| PED-01 | – | Jokaiselle oppitunnille 2–4 konkreettista, opiskelijalle ymmärrettävää oppimistavoitetta, … | kesken | | |
-| PED-02 | – | Liitä ydintehtävät vähintään yhteen oppimistavoitteeseen. Tee kytkentä ylläpidettävästi … | kesken | | |
-| PED-03 | – | Arvioi ydinpolun työmäärä. Opiskelijan ja opettajan on voitava valita esimerkiksi 75 … | kesken | | |
-| PED-04 | – | Erota syventävät osiot ydinteoriasta ja ydintehtävistä johdonmukaisesti. Säilytä hyvä … | kesken | | |
-| PED-05 | – | Täydennä numeerisesti painottuvia ydintehtäväpolkuja tarkoituksenmukaisilla … | kesken | | |
-| PED-06 | – | Kohdenna Ennusta-osio tunnettuja virhekäsityksiä ja tutkimuskysymyksiä käsitteleviin … | kesken | | |
-| PED-07 | – | Ennusteen jälkeen opiskelija voi selittää, mikä havainto muutti tai vahvisti alkuperäistä … | kesken | | |
-| PED-08 | – | Oppitunnin lopun Testaa ja arvioi -osion kysymykset vastaavat alun oppimistavoitteita. | kesken | | |
-| PED-09 | – | Anna tarvittaessa tavoitekohtainen tehtäväsuositus opiskelijalle, joka tarvitsee vielä … | kesken | | |
-| PED-10 | – | Opettajalle näkyvä ydinpolku, valinnaiset harjoitukset ja realistinen työmääräarvio. | kesken | | |
-| PED-11 | – | Erota tehtävä avattu, vastaus tarkistettu, oma ratkaisu tehty ja numeerisesti oikein. … | kesken | | |
-| PED-12 | – | Älä päättele kokonaisen oppimistavoitteen hallintaa yhdestä oikeasta lukuarvosta. Nimeä … | kesken | | |
-| PED-13 | – | Valikoituihin vaativiin tehtäviin kriteeriperustainen itsearviointi: periaate, yhtälö, … | kesken | | |
-| PED-14 | – | Monivalintojen väärien vaihtoehtojen palaute selittää virhekäsityksen eikä pelkästään … | kesken | | |
-| PED-15 | – | Asteittain tarkentuvat vihjeet valikoituihin laskutehtäviin: periaate, lähtöyhtälö, … | kesken | | |
-| PED-16 | – | Älä paljasta lopullista vastausta automaattisesti liian aikaisin. Malliratkaisun ja … | kesken | | |
-| PED-17 | – | Hyväksy perustellut vaihtoehtoiset numeeriset tulokset aineisto- ja kuvaajatehtävissä. … | kesken | | |
-| PED-18 | – | Ohjaa vertaamaan omaa ratkaisuprosessia malliratkaisuun, ei vain lopputulosta. Lyhyissä … | kesken | | |
+| PED-01 | – | Jokaiselle oppitunnille 2–4 konkreettista, opiskelijalle ymmärrettävää oppimistavoitetta, … | jo kunnossa | `content/fi/*/*/inquiry.json` `learn`: 112 luvussa 3 tavoitetta, 2 luvussa 2; muoto tarkistetaan (`objectives.py`). Todennettavuutta tehtävillä ei ole käyty luku kerrallaan. | objectives.py |
+| PED-02 | – | Liitä ydintehtävät vähintään yhteen oppimistavoitteeseen. Tee kytkentä ylläpidettävästi … | vaatii päätöksen | Tehtävällä ei ole kenttää, joka kytkisi sen tavoitteeseen. Ehdotus: valinnainen `goals: [1]` ydintehtäviin (tasot 1–2, 2 091 kpl) ja tarkistus, että jokaisella tavoitteella on tehtävä; iso käsityö, ei näkyvää muutosta. Päätös: tehdäänkö. |  |
+| PED-03 | – | Arvioi ydinpolun työmäärä. Opiskelijan ja opettajan on voitava valita esimerkiksi 75 … | vaatii päätöksen | Oppitunnilla ei ole työmääräarviota (minuutteja on vain FY9:n valmentajassa ja kokeissa). Ehdotus: build laskee arvion (teorian sanamäärä, tehtävät tasoittain) ja näyttää sen opettajan sivulla/vihkossa; uusi käyttöliittymäteksti vaatii luvan. |  |
+| PED-04 | – | Erota syventävät osiot ydinteoriasta ja ydintehtävistä johdonmukaisesti. Säilytä hyvä … | jo kunnossa | Ydintehtävä-merkki ja tasot Perus/Soveltava, muut tehtävät suljetuissa tasolaatikoissa, Syventävä tehtävä -merkki, Lisää tutkittavaa (`scripts/build.py exercise_html`). | test_inquiry.py |
+| PED-05 | – | Täydennä numeerisesti painottuvia ydintehtäväpolkuja tarkoituksenmukaisilla … | jo kunnossa | Jokaisen 114 luvun tasojen 1–2 tehtävissä on vähintään yksi ei-numeerinen tai perustelua pyytävä (408/2 091). Tasapainoa ei ole arvioitu luvuittain. | laskettu skriptillä 2026-12-25 |
+| PED-06 | – | Kohdenna Ennusta-osio tunnettuja virhekäsityksiä ja tutkimuskysymyksiä käsitteleviin … | jo kunnossa | Ennusta näyttää yhden ennusteen, muut suljetussa laatikossa; mikään ei ole pakollinen (vain sitoutuminen ennen palautetta). | test_inquiry.py |
+| PED-07 | – | Ennusteen jälkeen opiskelija voi selittää, mikä havainto muutti tai vahvisti alkuperäistä … | jo kunnossa | Ennuste näkyy kokeen kohdalla (`templates/inquiry.js` 5b) ja Palaa ennusteisiisi -laatikossa, jossa kysytään muuttaako ennustetta ja otetaan oma teksti (kohta 6). | test_inquiry.py |
+| PED-08 | – | Oppitunnin lopun Testaa ja arvioi -osion kysymykset vastaavat alun oppimistavoitteita. | vaatii testausta | Exit ticket ja tarkistukset ovat joka luvussa, mutta niiden vastaavuutta tavoitteisiin ei voi tarkistaa koneellisesti eikä sitä ole luettu tässä. Kurssien tekijöiden tai PED-02:n `goals`-kentän työ. |  |
+| PED-09 | – | Anna tarvittaessa tavoitekohtainen tehtäväsuositus opiskelijalle, joka tarvitsee vielä … | vaatii päätöksen | Kirjoitetun vastauksen puuttuvat kriteerit ja harjoittelupaikka näytetään (`templates/inquiry.js`), mutta tavoitekohtaista suositusta ei ole (vain FY9:n valmentaja). Riippuu PED-02:sta. |  |
+| PED-10 | – | Opettajalle näkyvä ydinpolku, valinnaiset harjoitukset ja realistinen työmääräarvio. | vaatii päätöksen | Ydinpolku näkyy merkeistä (PED-04); opettajan työmääräarvio puuttuu (PED-03). |  |
+| PED-11 | – | Erota tehtävä avattu, vastaus tarkistettu, oma ratkaisu tehty ja numeerisesti oikein. … | jo kunnossa | Erilliset tiedot: `ruukkilabra:avattu`, `tarkistettu`, `ratkaistu` (oma ratkaisu) ja `tehty` (annetut: vain tallennetulla ratkaisulla) (`templates/tehty.js`, `lesson.js`). Huom: ilman annettuja tehtäviä moduulin laskuri lukee tehdyksi myös tehtävän, jonka kaikki Tarkista-kohdat on kokeiltu (dokumentoitu, opettajan päätös). | test_tehty.py, test_edistyminen.py |
+| PED-12 | – | Älä päättele kokonaisen oppimistavoitteen hallintaa yhdestä oikeasta lukuarvosta. Nimeä … | jo kunnossa | Laskurit sanovat 'tehtävää tehty' ja 'Oma eteneminen', eivät osaamista; itsearviointi on erillinen (`ruukkilabra:itsearvio`). FY9:n valmentaja ei anna Vahva-tilaa pelkästä itsearvioinnista. | lang/fi.json progress_* |
+| PED-13 | – | Valikoituihin vaativiin tehtäviin kriteeriperustainen itsearviointi: periaate, yhtälö, … | jo kunnossa | Sovella- ja koetehtävillä pisterubriikki ja rastit (`omaarvio.js`), kirjoitetuilla tehtävillä kriteerilista. | test_rasti.py, test_practice.py |
+| PED-14 | – | Monivalintojen väärien vaihtoehtojen palaute selittää virhekäsityksen eikä pelkästään … | jo kunnossa | Oppituntien ja tehtäväpankin kaikilla 3 007 väärällä vaihtoehdolla on oma palaute; palautteiden laatua ei luettu. | laskettu skriptillä 2026-12-25 |
+| PED-15 | – | Asteittain tarkentuvat vihjeet valikoituihin laskutehtäviin: periaate, lähtöyhtälö, … | vaatii päätöksen | Vihjeitä on 59/2 264 numeerisessa tehtävässä (siirtotehtävissä on), virhepalautteita 858:ssa. Lisääminen on sisältötyötä ja työjonon 86.10 luonnos-PR:t (#1831, #1836, #2112–#2113) ovat jo auki. Ei lisätty tässä. |  |
+| PED-16 | – | Älä paljasta lopullista vastausta automaattisesti liian aikaisin. Malliratkaisun ja … | jo kunnossa | Vastaus ja ratkaisu ovat suljettuina napin takana; numeerinen tehtävä lukittu kunnes yksi yritys (Yritä ensin). | test_inquiry.py |
+| PED-17 | – | Hyväksy perustellut vaihtoehtoiset numeeriset tulokset aineisto- ja kuvaajatehtävissä. … | jo kunnossa | ±2 % tai puoli yksikköä, yksikön muunnos luetaan, kuvaajatehtävissä väljempi toleranssi (`templates/virhe.js`, `answers_shown.py`). Näkyvä 'hyväksytään noin ±4 %' kertoo opiskelijalle lukeman sallitun vaihtelun ja jää (koordinaattori 2026-12-25). | test_virhe.py, answers_shown.py |
+| PED-18 | – | Ohjaa vertaamaan omaa ratkaisuprosessia malliratkaisuun, ei vain lopputulosta. Lyhyissä … | jo kunnossa | Jokaisessa tehtävässä vaiheistettu malliratkaisu (`check_solutions.py`), kirjoitetuissa kriteerit; FY9:ssä lisäksi 'Mikä vaihe oli vaikein'. Lyhyiden rutiinien pituutta ei muutettu. | check_solutions.py |
 
 ## SIM (10 kohtaa; tekijä: J2)
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| SIM-01 | – | Tarkista kunkin simulaation fysikaalinen laskentamalli, suureet, yksiköt, etumerkit ja … | kesken | | |
-| SIM-02 | – | Kerro mallin olennaiset oletukset opiskelijalle, jos ne vaikuttavat tulkintaan. | kesken | | |
-| SIM-03 | – | Erota oikea mittausaineisto, muokattu mittausaineisto, simuloitu aineisto ja … | kesken | | |
-| SIM-04 | – | Valikoituihin simulaatioihin avoin tutkimus, jossa opiskelija muuttaa itse muuttujia, … | kesken | | |
-| SIM-05 | – | Mahdollista tarkoituksenmukainen aineiston kopiointi/lataaminen CSV- tai … | kesken | | |
-| SIM-06 | – | Varmista, ettei simulaatiotehtävä jää lukuarvojen kopioimiseksi. Opiskelija tulkitsee … | kesken | | |
-| SIM-07 | – | Nosta näkyviin todellisia kokeellisia tutkimuksia simulaatioiden rinnalla. Simulaatio ei … | kesken | | |
-| SIM-08 | – | Testaa simulaatioiden ääriarvot, nollatilanteet, rajatilat, reset, yksiköt, mahdolliset … | kesken | | |
-| SIM-09 | – | Testaa kosketusnäyttö ja näppäimistö. Jos hiiren raahaus on ainoa tapa toimia, lisää … | kesken | | |
-| SIM-10 | – | Testaa, että kuvaajat, asteikot, suureet, yksiköt ja tulokset pysyvät johdonmukaisina … | kesken | | |
+| SIM-01 | – | Tarkista kunkin simulaation fysikaalinen laskentamalli, suureet, yksiköt, etumerkit ja … | korjattu | `docs/audits/2026-12-25-korjauslista/selain.md`: 6 vikaa korjattu; katselmoinnit puuttuvat | ks. selain.md |
+| SIM-02 | – | Kerro mallin olennaiset oletukset opiskelijalle, jos ne vaikuttavat tulkintaan. | vaatii päätöksen | `docs/audits/2026-12-25-korjauslista/selain.md`: fy4-14, fy5-12, fy6-12, fy7-8 | ks. selain.md |
+| SIM-03 | – | Erota oikea mittausaineisto, muokattu mittausaineisto, simuloitu aineisto ja … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: otos fy1-3, fy1-4, fy5-7, fy8-16 | ks. selain.md |
+| SIM-04 | – | Valikoituihin simulaatioihin avoin tutkimus, jossa opiskelija muuttaa itse muuttujia, … | vaatii päätöksen | `docs/audits/2026-12-25-korjauslista/selain.md`: 237 ohjattua koetta; avoin muuttujan valinta puuttuu | ks. selain.md |
+| SIM-05 | – | Mahdollista tarkoituksenmukainen aineiston kopiointi/lataaminen CSV- tai … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: Kopioi taulukko joka koetaulukossa | ks. selain.md |
+| SIM-06 | – | Varmista, ettei simulaatiotehtävä jää lukuarvojen kopioimiseksi. Opiskelija tulkitsee … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: ennuste ja oma johtopäätös tai tulkinta joka sivulla | ks. selain.md |
+| SIM-07 | – | Nosta näkyviin todellisia kokeellisia tutkimuksia simulaatioiden rinnalla. Simulaatio ei … | vaatii päätöksen | `docs/audits/2026-12-25-korjauslista/selain.md`: linkki FY10-tutkimukseen vain fy5-8 ja fy6-8 | ks. selain.md |
+| SIM-08 | – | Testaa simulaatioiden ääriarvot, nollatilanteet, rajatilat, reset, yksiköt, mahdolliset … | korjattu | `docs/audits/2026-12-25-korjauslista/selain.md`: 97 sivun ajo | ks. selain.md |
+| SIM-09 | – | Testaa kosketusnäyttö ja näppäimistö. Jos hiiren raahaus on ainoa tapa toimia, lisää … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: näppäimistö ja kosketus; ei oikealla laitteella | ks. selain.md |
+| SIM-10 | – | Testaa, että kuvaajat, asteikot, suureet, yksiköt ja tulokset pysyvät johdonmukaisina … | korjattu | `docs/audits/2026-12-25-korjauslista/selain.md`: fy5-6, fy8-5 | ks. selain.md |
 
 ## YO (10 kohtaa; tekijä: kurssit)
 
@@ -307,51 +307,51 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| STYLE-01 | – | Paikka x, siirtymä Δx ja kuljettu matka s; etenkin FY1, FY3, FY4, FY5. | kesken | | |
-| STYLE-02 | – | Nopeus v, vauhti eli nopeuden suuruus, keskinopeus ja hetkellinen nopeus; FY1, FY4, FY5. | kesken | | |
-| STYLE-03 | – | Paino, massa, painopiste, tukivoima ja gravitaatio; FY3, FY4, FY5. | kesken | | |
-| STYLE-04 | – | Työn, tehon, energian muutoksen ja lämpömäärän etumerkit; FY2, FY3, FY4, FY6, FY7. | kesken | | |
-| STYLE-05 | – | Lämpö (energian siirtymistapa), lämpöenergia ja sisäenergia; FY2, FY3, FY4, FY6. | kesken | | |
-| STYLE-06 | – | Mittausepävarmuus, merkitsevät numerot, tarkat luvut, laskutarkkuus ja pyöristyssääntö; … | kesken | | |
-| STYLE-07 | – | Vektorimerkinnät, voimakuviot, komponentit ja etumerkkisopimukset; FY4–FY7. | kesken | | |
-| STYLE-08 | – | Intensiteetti, säteilyteho, energia, valovirta ja mahdolliset desibelisuureet; FY5, FY7, … | kesken | | |
-| STYLE-09 | – | Aallonpituus, vaihe, taajuus, amplitudi ja etenemisnopeus; FY5, FY7, FY8. | kesken | | |
-| STYLE-10 | – | Jännite, potentiaali, potentiaaliero, varaus ja potentiaalienergia; FY6, FY7, FY8. | kesken | | |
-| STYLE-11 | – | Elektronivoltti ja sen muunnos jouleiksi; FY6, FY7, FY8. | kesken | | |
-| STYLE-12 | – | Hajoamisvakio, hajoamistodennäköisyys, puoliintumisaika, aktiivisuus ja lukumäärä; FY8. | kesken | | |
-| STYLE-13 | – | Ideaalimallien olennaiset pätevyysalueet, myös tiivistelmissä ja kaavakorteissa; FY1–FY8. | kesken | | |
-| STYLE-14 | – | Tarkista, että teoria, kaavalaatikko, tiivistelmä, esimerkki, muistikortti ja tehtävän … | kesken | | |
-| STYLE-15 | – | Käytä suuretunnuksia ja yksiköitä johdonmukaisesti. Tarkista alaindeksit, … | kesken | | |
-| STYLE-16 | – | Säilytä asiallinen, selkeä suomen kieli. Korjaa kirjoitusvirheet ja epäselvät … | kesken | | |
-| STYLE-17 | – | Tarkista muistikorttien, monivalintojen, automaattisten vastauksien, toleranssien ja … | kesken | | |
+| STYLE-01 | – | Paikka x, siirtymä Δx ja kuljettu matka s; etenkin FY1, FY3, FY4, FY5. | vaatii testausta | Sääntö kirjattu (vain ohje, sisältöä ei ole käyty läpi) `docs/physics-guardrails.md` 'Symbols and conditions'; nykyinen FY1/FY4 käyttää x, Δx, s näin (pistokoe). Sisällön läpikäynti kurssien työtä. | test_physics_phrases.py |
+| STYLE-02 | – | Nopeus v, vauhti eli nopeuden suuruus, keskinopeus ja hetkellinen nopeus; FY1, FY4, FY5. | vaatii testausta | Sääntö samassa osiossa (v etumerkillinen, vauhti \|v\|, MAFY:n keskivauhti). | test_physics_phrases.py |
+| STYLE-03 | – | Paino, massa, painopiste, tukivoima ja gravitaatio; FY3, FY4, FY5. | vaatii testausta | Sääntö samassa osiossa (massa, paino, painopiste). | test_physics_phrases.py |
+| STYLE-04 | – | Työn, tehon, energian muutoksen ja lämpömäärän etumerkit; FY2, FY3, FY4, FY6, FY7. | vaatii testausta | Sääntö samassa osiossa (ΔU=Q+W; kaasun tekemä työ nimetään). Ristiriidan FY3 13-24 korjaa FY3 (arvion kohta 18). | test_physics_phrases.py |
+| STYLE-05 | – | Lämpö (energian siirtymistapa), lämpöenergia ja sisäenergia; FY2, FY3, FY4, FY6. | jo kunnossa | Guardrails 'Energy, heat and efficiency' ja `physics_phrases.py` (lämmöksi). |  |
+| STYLE-06 | – | Mittausepävarmuus, merkitsevät numerot, tarkat luvut, laskutarkkuus ja pyöristyssääntö; … | jo kunnossa | NOTES §2 ja guardrails 'Values and significant figures' (B 1027–1028). Perustelulauseiden korjaus kursseilla (arvion kohta 21). |  |
+| STYLE-07 | – | Vektorimerkinnät, voimakuviot, komponentit ja etumerkkisopimukset; FY4–FY7. | jo kunnossa | Vektorit `test_notation.py`; voimakuviot `docs/force-diagrams.md`. |  |
+| STYLE-08 | – | Intensiteetti, säteilyteho, energia, valovirta ja mahdolliset desibelisuureet; FY5, FY7, … | vaatii testausta | Sääntö samassa osiossa (intensiteetti, säteilyteho, valovirta); sisältöä ei luettu kattavasti. | test_physics_phrases.py |
+| STYLE-09 | – | Aallonpituus, vaihe, taajuus, amplitudi ja etenemisnopeus; FY5, FY7, FY8. | vaatii testausta | Sääntö samassa osiossa; sisältöä ei luettu kattavasti. | test_physics_phrases.py |
+| STYLE-10 | – | Jännite, potentiaali, potentiaaliero, varaus ja potentiaalienergia; FY6, FY7, FY8. | vaatii testausta | Sääntö samassa osiossa (potentiaaliero = jännite). | test_physics_phrases.py |
+| STYLE-11 | – | Elektronivoltti ja sen muunnos jouleiksi; FY6, FY7, FY8. | vaatii testausta | Sääntö samassa osiossa; luvuissa arvo on 1,602·10⁻¹⁹ J (pistokoe). | test_physics_phrases.py |
+| STYLE-12 | – | Hajoamisvakio, hajoamistodennäköisyys, puoliintumisaika, aktiivisuus ja lukumäärä; FY8. | vaatii testausta | Sääntö samassa osiossa; FY8:n nykyinen käyttö vastaa (pistokoe). | test_physics_phrases.py |
+| STYLE-13 | – | Ideaalimallien olennaiset pätevyysalueet, myös tiivistelmissä ja kaavakorteissa; FY1–FY8. | vaatii testausta | Kaavojen käyttöehdot lisätty samaan osioon (listan taulukko); kaavalaatikoiden muutokset kurssien työtä. | test_physics_phrases.py |
+| STYLE-14 | – | Tarkista, että teoria, kaavalaatikko, tiivistelmä, esimerkki, muistikortti ja tehtävän … | vaatii testausta | `concepts.py` kerää käsitteen lauseet luvuista ristiriitojen tarkistukseen; kokonaisuutta ei ole tarkistettu tässä. |  |
+| STYLE-15 | – | Käytä suuretunnuksia ja yksiköitä johdonmukaisesti. Tarkista alaindeksit, … | jo kunnossa | `check_latex.py`, `test_notation.py`, `units.py check`, lint vaatii yksiköt LaTeXiin. Ei kata kaikkea (esim. yhtäsuuruusketjut). |  |
+| STYLE-16 | – | Säilytä asiallinen, selkeä suomen kieli. Korjaa kirjoitusvirheet ja epäselvät … | vaatii testausta | Kielivirheet ovat kurssikohtaisia (arvion kohta 31); ei koneellista tarkistusta. |  |
+| STYLE-17 | – | Tarkista muistikorttien, monivalintojen, automaattisten vastauksien, toleranssien ja … | jo kunnossa | Katselmointien tiiviste ja `reviews.py` pakottavat muuttuneen luvun uudelleenkatseluun; `answers_shown.py` pitää näytetyn vastauksen ja avaimen yhdessä. Muistikorttien ajantasaisuus on tekijän vastuulla. |  |
 
 ## UX (15 kohtaa; tekijä: J2)
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| UX-01 | – | Pitkät kaavat eivät aiheuta koko sivun hallitsematonta vaakavieritystä puhelimella. … | kesken | | |
-| UX-02 | – | Kuvaajien akselien tunnukset, yksiköt, asteikot, pisteet ja selitteet ovat luettavissa … | kesken | | |
-| UX-03 | – | Voimakuviot ja muut fysikaaliset kuvat ovat ymmärrettäviä ilman pelkkää värikoodausta. … | kesken | | |
-| UX-04 | – | Kaavojen ja leipätekstin fonttikoot muodostavat yhtenäisen kokonaisuuden. Vältä ylisuuria … | kesken | | |
-| UX-05 | – | Taulukot toimivat pienillä näytöillä ilman tietojen leikkautumista. Käytä tarvittaessa … | kesken | | |
-| UX-06 | – | Tarkista WCAG 2.2 AA:n soveltuvat kontrasti- ja muut saavutettavuusvaatimukset. Älä väitä … | kesken | | |
-| UX-07 | – | Keskeiset toiminnot toimivat näppäimistöllä ilman hiirtä; esimerkiksi tehtävät, … | kesken | | |
-| UX-08 | – | Näppäimistökohdistus näkyy selvästi ja kohdistusjärjestys on looginen. Ei … | kesken | | |
-| UX-09 | – | Sisällöllisillä kuvilla, kuvaajilla ja kaavioilla on tarkoituksenmukainen tekstivastine … | kesken | | |
-| UX-10 | – | Opiskelija ymmärtää, mitä tallentuu paikallisesti, mitä varmuuskopio sisältää ja mitä … | kesken | | |
-| UX-11 | – | Testaa tallennuksen, viennin, tuonnin, palautuksen ja mahdollisen versiopäivityksen … | kesken | | |
-| UX-12 | – | Navigaatio toimii etusivulta moduuliin, oppitunnille, seuraavaan/edelliseen tuntiin ja … | kesken | | |
-| UX-13 | – | Haku löytää olennaisia käsitteitä, vaikka opiskelija ei tiedä oppitunnin otsikkoa. … | kesken | | |
-| UX-14 | – | Tarkista latausnopeus ja suorituskyky etenkin mobiilissa: raskaat kuvat, simulaatiot, … | kesken | | |
-| UX-15 | – | Keskeiset tavoitteet, ydinpolku, tiivistelmät, kaavat ja kertausmateriaalit löytyvät … | kesken | | |
+| UX-01 | – | Pitkät kaavat eivät aiheuta koko sivun hallitsematonta vaakavieritystä puhelimella. … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: CI:n check_layout.py | ks. selain.md |
+| UX-02 | – | Kuvaajien akselien tunnukset, yksiköt, asteikot, pisteet ja selitteet ovat luettavissa … | vaatii päätöksen | `docs/audits/2026-12-25-korjauslista/selain.md`: simulaationimiöt 9,4–12,5 px puhelimella | ks. selain.md |
+| UX-03 | – | Voimakuviot ja muut fysikaaliset kuvat ovat ymmärrettäviä ilman pelkkää värikoodausta. … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: otos kolmesta simulaatiosta | ks. selain.md |
+| UX-04 | – | Kaavojen ja leipätekstin fonttikoot muodostavat yhtenäisen kokonaisuuden. Vältä ylisuuria … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: CI:n check_layout.py | ks. selain.md |
+| UX-05 | – | Taulukot toimivat pienillä näytöillä ilman tietojen leikkautumista. Käytä tarvittaessa … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: CI:n check_layout.py | ks. selain.md |
+| UX-06 | – | Tarkista WCAG 2.2 AA:n soveltuvat kontrasti- ja muut saavutettavuusvaatimukset. Älä väitä … | vaatii päätöksen | `docs/audits/2026-12-25-korjauslista/selain.md`: axe, reflow ja simulaatiotekstien kontrasti mitattu; WCAG AA:ta ei väitetä | ks. selain.md |
+| UX-07 | – | Keskeiset toiminnot toimivat näppäimistöllä ilman hiirtä; esimerkiksi tehtävät, … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: Tab-kierros ja test_inquiry.py; valikkoa ei erikseen | ks. selain.md |
+| UX-08 | – | Näppäimistökohdistus näkyy selvästi ja kohdistusjärjestys on looginen. Ei … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: haun ja valikon dialogeja ei testattu | ks. selain.md |
+| UX-09 | – | Sisällöllisillä kuvilla, kuvaajilla ja kaavioilla on tarkoituksenmukainen tekstivastine … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: CI:n check_a11y.py | ks. selain.md |
+| UX-10 | – | Opiskelija ymmärtää, mitä tallentuu paikallisesti, mitä varmuuskopio sisältää ja mitä … | jo kunnossa | Siirrä edistyminen -sivu: tiedot tallennetaan laitteelle, ja 'Siinä ei ole kirjoittamiasi ratkaisuja' (`lang/fi.json` siirto_lead, siirto_note); ratkaisut kuuluvat moduulin työtiedostoon. | test_edistyminen.py |
+| UX-11 | – | Testaa tallennuksen, viennin, tuonnin, palautuksen ja mahdollisen versiopäivityksen … | jo kunnossa | Vienti, tuonti, palautus, työtiedosto ja poisto ajettu koko sivuston rakennuksella; tämä PR ei muuta tallennusmuotoa. | test_edistyminen.py, test_kaikki.py, test_poista.py, test_tehty.py, test_jatka.py: läpi |
+| UX-12 | – | Navigaatio toimii etusivulta moduuliin, oppitunnille, seuraavaan/edelliseen tuntiin ja … | jo kunnossa | Luvun navigointi ja moduulilinkit 390 sivulla, rikkinäiset suhteelliset linkit (`deploy_site.py`); ankkurit pistokokeena: vain JavaScriptin ohjaamia. | test_chapter_nav.py, test_home.py: läpi |
+| UX-13 | – | Haku löytää olennaisia käsitteitä, vaikka opiskelija ei tiedä oppitunnin otsikkoa. … | jo kunnossa | Haku (`haku.py`), synonyymitaulu `haku-synonyymit.tsv`, yhden virheen sietävyys; kultaiset haut `haku_golden.json`. | test_haku.py, test_haku_js.py, test_haku_ui.py: läpi |
+| UX-14 | – | Tarkista latausnopeus ja suorituskyky etenkin mobiilissa: raskaat kuvat, simulaatiot, … | vaatii päätöksen | Luvun HTML mediaani 63 kB (suurin 102 kB) pakattuna; `vendor/p5.min.js` ladataan heti simulaatiosivulla. Ehdotus: p5 ja sim.js vasta Tutki-vaiheen lähestyessä (arkkitehtuurimuutos `sim-embed.js`). Latausaikaa ei mitattu oikealla laitteella. |  |
+| UX-15 | – | Keskeiset tavoitteet, ydinpolku, tiivistelmät, kaavat ja kertausmateriaalit löytyvät … | jo kunnossa | Tavoitteet luvun alussa, vaihepalkki, Tiivistelmä, `kaavat`, Käsitetakomo ja haku. Käytettävyyttä opiskelijoilla ei testattu. | test_chapter_nav.py |
 
 ## QA (6 kohtaa; tekijä: J1 ja kurssit)
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| QA-01 | – | Luo luettelo kaikista oppitunneista, tehtävistä, esimerkeistä, kokeista, muistikorteista … | kesken | | |
-| QA-02 | – | Tarkista automaattisesti mahdollisuuksien mukaan numeeriset vastaukset, yksiköt, … | kesken | | |
+| QA-01 | – | Luo luettelo kaikista oppitunneista, tehtävistä, esimerkeistä, kokeista, muistikorteista … | korjattu | `scripts/inventory.py --list` tulostaa luvut, esimerkit, tehtävät, aktiviteetit, Sovella- ja koetehtävät, kortit ja simulaatiot tunnuksineen (114 / 114 / 2 680 / 2 229 / 29 / 56 / 692 / 85); ei tallennettua luetteloa. | inventory.py CI:ssä |
+| QA-02 | – | Tarkista automaattisesti mahdollisuuksien mukaan numeeriset vastaukset, yksiköt, … | korjattu | Ennestään: vastaukset, yksiköt, LaTeX, ratkaisut, linkit ja kuvat, pisteet. Lisätty: uniikit tunnukset ja pakolliset kentät (`inventory.py`), näytetty vastaus = kysytty kohta (`answers_shown.py`), sisäiset merkinnät (`internal_marks.py`). Ei korvaa sisällön lukemista. | CI |
 | QA-03 | – | Ratkaise tehtävät riippumattomasti moduuli kerrallaan. Tarkista myös graafiset ja … | kesken | | |
 | QA-04 | – | Tarkista kuvat ja kuvaajat silmämääräisesti. Vertaile kuvaa tehtävänantoon, kuvatekstiin, … | kesken | | |
 | QA-05 | – | Tarkista kaikkien numeeristen vastauskenttien toiminta ja mahdollisten hyväksyttävien … | kesken | | |
-| QA-06 | – | Jos sama kaava tai määritelmä esiintyy useassa moduulissa, tarkista myös mahdolliset … | kesken | | |
+| QA-06 | – | Jos sama kaava tai määritelmä esiintyy useassa moduulissa, tarkista myös mahdolliset … | jo kunnossa | `concepts.py` kerää käsitteen kaikki kohdat moduuleista ja `changed` nimeää muutetut; käännösten vastaavuus `check_i18n.py`. Kaavojen regressio moduulien yli on tekijän tehtävä. | concepts.py, check_i18n.py |

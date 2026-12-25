@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ef7f5545de41e01f
+CONTENT-HASH: 98b0358a05629da4
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta review: read this packet's delta section (previous report, every diff hunk), figure section and report instructions; course, slot and brief read in the fi packet only.
-- Earlier polish: comma after E = Q and removal of internal task ids are in the diff.
-- L3-02 comment 8.94e37 agrees with the answer line in solutions.md.
-- Activity task: the added single-radionuclide sentence discloses neither half-life nor time; the figure description still gives the readings needed.
-- No captures viewed; lesson, inquiry and simulation not opened.
+- Delta: the moderator solution now says in plain sentences what the moderator, control rods and coolant each do, and separates the water's two roles; the model answer beneath it agrees.
+- The added figure description translation matches the binding-energy graph and discloses no task answer.
+- Hash identical at start and end.

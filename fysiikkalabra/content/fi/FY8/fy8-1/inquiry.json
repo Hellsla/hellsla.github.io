@@ -56,16 +56,16 @@
       "choices": [
         {
           "text": "Elektroneja irtoaa kaksi kertaa enemmän, ja nopeimpien elektronien liike-energia kaksinkertaistuu.",
-          "feedback": "Mallin arvot kumoavat osan tästä: elektronien määrä kaksinkertaistuu, mutta suurin liike-energia pysyy arvossa $0{,}70\\,\\text{eV}$. Yksi elektroni saa aina yhden fotonin energian, ja fotonin energia riippuu vain aallonpituudesta."
+          "feedback": "Mallissa käy osittain toisin: elektronien määrä kaksinkertaistuu, mutta suurin liike-energia pysyy arvossa $0{,}70\\,\\text{eV}$. Yksi elektroni saa aina yhden fotonin energian, ja fotonin energia riippuu vain aallonpituudesta."
         },
         {
           "text": "Elektroneja irtoaa kaksi kertaa enemmän, mutta nopeimpien elektronien liike-energia pysyy samana.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: intensiteetillä $20\\,\\%$ kuvassa irtoaa $8$ ja intensiteetillä $40\\,\\%$ $16$ elektronia sekunnissa, mutta suurin liike-energia on joka kerta $0{,}70\\,\\text{eV}$. Kirkkaampi valo tuo enemmän samanlaisia fotoneja."
+          "feedback": "Mallissa käy juuri näin: intensiteetillä $20\\,\\%$ kuvassa irtoaa $8$ ja intensiteetillä $40\\,\\%$ $16$ elektronia sekunnissa, mutta suurin liike-energia on joka kerta $0{,}70\\,\\text{eV}$. Kirkkaampi valo tuo enemmän samanlaisia fotoneja."
         },
         {
           "text": "Elektroneja irtoaa yhtä monta, mutta ne ovat nopeampia, koska kirkkaampi valo tuo enemmän energiaa.",
-          "feedback": "Mallin arvot kumoavat tämän: suurin liike-energia pysyy arvossa $0{,}70\\,\\text{eV}$, ja elektroneja irtoaa kaksi kertaa enemmän. Lisäenergia tulee useampina fotoneina, joista kukin irrottaa enintään yhden elektronin."
+          "feedback": "Mallissa käy toisin: suurin liike-energia pysyy arvossa $0{,}70\\,\\text{eV}$, ja elektroneja irtoaa kaksi kertaa enemmän. Lisäenergia tulee useampina fotoneina, joista kukin irrottaa enintään yhden elektronin."
         },
         {
           "text": "Mikään ei muutu, koska valon väri on sama.",
@@ -87,16 +87,16 @@
       "choices": [
         {
           "text": "Elektroneja alkaa irrota, kun valo on tarpeeksi kirkasta, koska levylle tulee enemmän energiaa sekunnissa.",
-          "feedback": "Mallin arvot kumoavat tämän: aallonpituudella $650\\,\\text{nm}$ irtoavien elektronien määrä on $0$ millä tahansa intensiteetillä. Kirkkaampi valo tuo kyllä enemmän energiaa, mutta se tulee useampina fotoneina, joista jokaisen energia on vain $1{,}91\\,\\text{eV}$. Se ei riitä natriumin irrotustyöhön $2{,}36\\,\\text{eV}$."
+          "feedback": "Mallissa käy toisin: aallonpituudella $650\\,\\text{nm}$ irtoavien elektronien määrä on $0$ millä tahansa intensiteetillä. Kirkkaampi valo tuo kyllä enemmän energiaa, mutta se tulee useampina fotoneina, joista jokaisen energia on vain $1{,}91\\,\\text{eV}$. Se ei riitä natriumin irrotustyöhön $2{,}36\\,\\text{eV}$."
         },
         {
           "text": "Elektroneja ei irtoa millään intensiteetillä, koska valon väri ratkaisee, irtoaako elektroneja.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: aallonpituudella $650\\,\\text{nm}$ elektroneja ei irtoa yhtään, vaikka intensiteetti olisi $100\\,\\%$. Yhden fotonin energia on $1{,}91\\,\\text{eV}$, ja se on pienempi kuin natriumin irrotustyö $2{,}36\\,\\text{eV}$. Intensiteetti muuttaa vain fotonien määrää."
+          "feedback": "Mallissa käy juuri näin: aallonpituudella $650\\,\\text{nm}$ elektroneja ei irtoa yhtään, vaikka intensiteetti olisi $100\\,\\%$. Yhden fotonin energia on $1{,}91\\,\\text{eV}$, ja se on pienempi kuin natriumin irrotustyö $2{,}36\\,\\text{eV}$. Intensiteetti muuttaa vain fotonien määrää."
         },
         {
           "text": "Elektroneja alkaa irrota jonkin ajan kuluttua, kun ne ovat ehtineet kerätä tarpeeksi energiaa.",
-          "feedback": "Mallin arvot kumoavat tämän: elektroneja ei irtoa, vaikka valaistus jatkuisi. Elektroni ei kerää energiaa monelta fotonilta, vaan saa kerralla yhden fotonin energian, $1{,}91\\,\\text{eV}$, joka ei riitä irrotustyöhön $2{,}36\\,\\text{eV}$."
+          "feedback": "Mallissa käy toisin: elektroneja ei irtoa, vaikka valaistus jatkuisi. Elektroni ei kerää energiaa monelta fotonilta, vaan saa kerralla yhden fotonin energian, $1{,}91\\,\\text{eV}$, joka ei riitä irrotustyöhön $2{,}36\\,\\text{eV}$."
         }
       ]
     },
@@ -286,6 +286,20 @@
       }
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Pysäytysjännite virran kuvaajasta",
+      "prompt": "Natriumlevyä valaistaan $405\\,\\text{nm}$:n valolla. Älä käytä pysäytysjännitteen lukemaa ennen c-kohtaa.<br>a) Kirjaa virta jarrutusjännitteillä $0\\,\\text{V}$, $0{,}20\\,\\text{V}$, $0{,}40\\,\\text{V}$ ja $0{,}60\\,\\text{V}$, kun intensiteetti on $50\\,\\%$. Piirrä kuvaaja $(U, I)$ ja määritä jännite, jolla virta loppuu.<br>b) Toista intensiteetillä $100\\,\\%$. Mikä muuttuu, mikä ei?<br>c) Vertaa tulosta fotonin energiaan $3{,}06\\,\\text{eV}$ ja irrotustyöhön $2{,}36\\,\\text{eV}$.<br>d) Miksi mallin kuvaaja on suora, ja voiko sen perusteella päätellä, että todellisenkin valokennon kuvaaja on suora?",
+      "model": "a) Virrat ovat $10{,}0\\,\\text{nA}$, $7{,}1\\,\\text{nA}$, $4{,}3\\,\\text{nA}$ ja $1{,}4\\,\\text{nA}$. Sovitetun suoran kulmakerroin on $-14{,}3\\,\\tfrac{\\text{nA}}{\\text{V}}$, ja suora leikkaa jänniteakselin kohdassa $U_\\text{s} \\approx 0{,}70\\,\\text{V}$.\n\nb) Virrat ovat $20{,}0\\,\\text{nA}$, $14{,}3\\,\\text{nA}$, $8{,}6\\,\\text{nA}$ ja $2{,}9\\,\\text{nA}$, kulmakerroin $-28{,}5\\,\\tfrac{\\text{nA}}{\\text{V}}$ ja leikkauskohta edelleen $0{,}70\\,\\text{V}$. Kaksinkertainen fotonimäärä kaksinkertaistaa virran, mutta nopeimpien elektronien energia ei muutu.\n\nc) $eU_\\text{s} = 0{,}70\\,\\text{eV}$ ja $hf - W = 3{,}06\\,\\text{eV} - 2{,}36\\,\\text{eV}$ $= 0{,}70\\,\\text{eV}$, joten arvot ovat samat.\n\nd) Mallissa elektronien liike-energiat on oletettu tasaisesti jakautuneiksi nollasta suurimpaan arvoon, joten virta pienenee tasaisesti. Suoruus on siis mallin oletus eikä kokeellinen tulos. Todellisessa kennossa energiat jakautuvat toisin, ja kuvaaja on kaareva.",
+      "criteria": [
+        "Virrat on kirjattu neljällä jännitteellä molemmilla intensiteeteillä.",
+        "Pysäytysjännite on määritetty kuvaajasta ja sitä on verrattu fotonin energian ja irrotustyön erotukseen.",
+        "Kuvaajan suoruus on perusteltu mallin oletuksena eikä pidetty kokeellisena tuloksena."
+      ]
+    },
+    {
       "id": "johtopaatos",
       "stage": "tutki",
       "type": "explain",
@@ -450,8 +464,7 @@
       "criteria": [
         "Sanon, että kirkkaampi valo tuo sekunnissa enemmän fotoneja, mutta jokaisen fotonin energia $hf$ pysyy samana.",
         "Selitän, että yksi elektroni saa yhden fotonin energian, joten suurin liike-energia $hf - W$ ei muutu.",
-        "Päättelen, että intensiteetti kasvattaa irtoavien elektronien määrää, ei niiden suurinta nopeutta.",
-        "Kerron, että nopeampia elektroneja saadaan lyhyemmällä aallonpituudella eli suuremmalla taajuudella."
+        "Päättelen, että intensiteetti kasvattaa sekunnissa irtoavien elektronien määrää, ei niiden suurinta nopeutta."
       ],
       "model": "Väite ei pidä. Kirkkaampi valo tuo kyllä enemmän energiaa sekunnissa, mutta se tulee useampina fotoneina, joista jokaisen energia on edelleen $hf$, koska valon väri eli taajuus ei muutu. Yksi fotoni luovuttaa energiansa yhdelle elektronille, joten elektronin suurin liike-energia on aina $E_\\text{k,max} = hf - W$ eikä riipu intensiteetistä. Kirkkaampi valo irrottaa siis enemmän elektroneja sekunnissa, ja niiden muodostama virta kasvaa, mutta nopeimmat elektronit lentävät yhtä nopeasti kuin ennenkin. Nopeampia elektroneja saadaan vain suuremmalla taajuudella, esimerkiksi violetilla tai ultraviolettivalolla."
     },

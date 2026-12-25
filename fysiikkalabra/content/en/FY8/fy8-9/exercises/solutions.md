@@ -54,7 +54,7 @@
 
 **Asked:** the activity $A$ of the source in kilobecquerels
 
-**Principle:** Every nucleus decays in a second with the probability $\lambda$, so of $N$ nuclei on average $\lambda N$ decay per second. This is the activity.
+**Principle:** The decay constant $\lambda$ is the probability per unit of time that a nucleus decays, so among $N$ nuclei on average $\lambda N$ decays happen per second when $\lambda$ is in the unit $\tfrac{1}{\text{s}}$. This is the activity.
 
 **Formula:** $A = \lambda N$
 
@@ -178,7 +178,7 @@ At the time $2.0\,\text{h}$ it gives $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Answer:** $1.00 \cdot 10^{-6}\,\tfrac{1}{\text{s}}$, three significant figures like the half-life $8.02\,\text{d}$.
 
-**Reasonableness:** About a millionth of the nuclei decays per second, so in a day about $86\,400 \cdot 10^{-6} \approx 0.09$, that is, $9\,\%$ of the remaining nuclei decay. Because $0.91^{8} \approx 0.47$, after eight days about a half is left, which fits the half-life $8.02\,\text{d}$.
+**Reasonableness:** About a millionth of the nuclei decays per second, so in a day about $8\,\%$ of the remaining nuclei decay, because $1 - e^{-86\,400 \cdot 10^{-6}} \approx 0.083$. Because $0.917^{8} \approx 0.50$, after eight days about a half is left, which fits the half-life $8.02\,\text{d}$.
 
 ## fy8-9-L2-02
 **Given:** activity $A = 37\,\text{kBq}$, the half-life of americium-241 $T_{1/2} = 433\,\text{a}$, $1\,\text{a} = 365.25\,\text{d}$
@@ -280,7 +280,7 @@ The measured count reaches the value $100$ only later, at about $70\,\text{s}$, 
 
 **Conversions:** The length of an interval is $\Delta t = 10\,\text{s}$, so the pulse count is divided by ten to get pulses per second.
 
-**Substitution:** a) The sum of the background pulse counts is $80$, so the mean is $N_\text{bg} = \dfrac{80}{10} = 8.0$ pulses in $10\,\text{s}$. b) $N_\text{net} = 340 - 8.0 = 332$ and $R = \dfrac{332}{10\,\text{s}} = 33.2\,\tfrac{1}{\text{s}}$. c) The scatter is $\sqrt{340} = 18.4$, so the relative scatter is $\dfrac{18.4}{340} = 0.0542 = 5.4\,\%$.
+**Substitution:** a) The sum of the background pulse counts is $80$, so the mean is $N_\text{bg} = \dfrac{80}{10} = 8.0$ pulses in $10\,\text{s}$. b) $N_\text{net} = 340 - 8.0 = 332$ and $R = \dfrac{332}{10\,\text{s}} = 33.2\,\tfrac{1}{\text{s}}$. c) The scatter is $\sqrt{340} = 18.4$, so the relative scatter is $\dfrac{18.4}{340} = 0.0542 = 5.4\,\%$. In the pulse rate the same scatter is $18.4 : 10\,\text{s} \approx 1.8\,\tfrac{1}{\text{s}}$.
 
 **Answer:** $33.2\,\tfrac{1}{\text{s}}$, three significant figures like the net pulse count $332$.
 
@@ -412,7 +412,7 @@ $$. The initial activity $800\,\text{MBq}$ has halved twice ($12\,\text{h} = 2 \
 
 **Asked:** a) the effective half-life $T_\text{eff}$, b) the biological half-life $T_\text{bio}$ in days, c) the remaining fraction with physical decay alone and which process decreases the activity faster
 
-**Principle:** The measured activity decreases according to the decay law with the effective half-life, because both decay and removal reduce the iodine in the body. The decay constants are added, and $\lambda = \tfrac{\ln 2}{T_{1/2}}$ gives the half-lives. The biological constant is obtained by subtracting the physical one from the total.
+**Principle:** The measured activity decreases according to the decay law with the effective half-life, because both decay and removal reduce the iodine in the body. The remaining fractions $e^{-\lambda_\text{phys} t}$ and $e^{-\lambda_\text{bio} t}$ are multiplied, so the decay constants are added, and $\lambda = \tfrac{\ln 2}{T_{1/2}}$ gives the half-lives. The biological constant is obtained by subtracting the physical one from the total.
 
 **Formula:** $$\begin{aligned} A &= A_0 \left(\tfrac{1}{2}\right)^{t/T_\text{eff}} \\ \ln \dfrac{A_0}{A} &= \dfrac{t}{T_\text{eff}} \ln 2 \\ T_\text{eff} &= \dfrac{t \ln 2}{\ln (A_0 / A)} \\ \lambda_\text{eff} &= \lambda_\text{phys} + \lambda_\text{bio} \\ \dfrac{\ln 2}{T_\text{eff}} &= \dfrac{\ln 2}{T_\text{phys}} + \dfrac{\ln 2}{T_\text{bio}} \\ \dfrac{1}{T_\text{bio}} &= \dfrac{1}{T_\text{eff}} - \dfrac{1}{T_\text{phys}} \end{aligned}$$
 
@@ -508,7 +508,7 @@ A &= \lambda N \\
 &= 4.4\cdot10^{3}\,\text{Bq}
 \end{aligned}$$
 
-The factor 4.4 is above $3$, so the order of magnitude is $10^{4}\,\text{Bq}$.
+The limit of an order of magnitude is about $3$ ($\sqrt{10} \approx 3.2$; chapter *Physics as a science and the scales of the universe*). The factor 4.4 is greater than that, so the order of magnitude is $10^{4}\,\text{Bq}$.
 
 **Answer:** $10^{4}\,\text{Bq}$. Reasoning: $A = \lambda N$ and $\lambda = \ln 2/T_{1/2}$.
 

@@ -199,7 +199,7 @@ Q &= (1115{,}683 - 938{,}272 \\
 \end{aligned}
 $$
 
-**Vastaus:** $37{,}84\,\text{MeV}$. Massat on annettu tuhannesosan tarkkuudella, joten myös $37{,}841\,\text{MeV}$ kelpaa.
+**Vastaus:** $37{,}841\,\text{MeV}$. Tulos ilmoitetaan tuhannesosan tarkkuudella kuten annetut massat.
 
 **Järkevyys:** Pyöristettynä $1116 - 938 - 140 = 38$, lähellä tulosta. Energia on positiivinen, joten hajoaminen on energian puolesta mahdollinen. Energia on vain noin $3\,\%$ lambdan lepoenergiasta, koska hajoamistuotteet ovat lähes yhtä raskaat kuin lambda.
 
@@ -274,7 +274,7 @@ Kyllä-rivejä on yhteensä $N = 5$ kappaletta.
 
 **Vastaus:** $5$ yhdistelmää (rivit 1, 3, 5, 6 ja 7). Tulos on tarkka kokonaisluku.
 
-**Järkevyys:** Kyllä-rivit ovat tunnettuja hiukkasia: protoni (1), kaoni $K^0$ (3), antiprotoni (5), omega-baryoni (6) ja kaoni $K^+$ (7). Rivit 2 ja 4 eivät ole hadroneja, koska niiden varaus ja baryoniluku ovat murtolukuja. Lisäksi $5 + 2 = 7$ riviä.
+**Järkevyys:** Kyllä-rivit ovat tunnettuja hiukkasia: protoni (1), kaoni $K^0$ (3), antiprotoni (5), omegabaryoni (6) ja kaoni $K^+$ (7). Rivit 2 ja 4 eivät ole hadroneja, koska niiden varaus ja baryoniluku ovat murtolukuja. Lisäksi $5 + 2 = 7$ riviä.
 
 ## fy8-15-L2-06
 **Annettu:** taulukosta seitsemän reaktiota; $\nu$: $L = +1$, $\bar{\nu}$: $L = -1$; muiden hiukkasten luvut luvun taulukosta
@@ -403,7 +403,7 @@ $$. Tavallinen virhe olisi käyttää vain antiaineen massaa, jolloin tulos olis
 
 **Sijoitus:** $L_X = -1 + 0 - 0 = -1$; samoin $q_X = 0 + 1 - 0 = +1$ ja $B_X = 0 + 1 - 1 = 0$
 
-**Vastaus:** $L_X = -1$. Tulos on tarkka kokonaisluku. Hiukkanen, jonka $q = +1$, $B = 0$ ja $L = -1$, on antilepton eli positroni $e^+$: $\bar{\nu}_e + p \to n + e^+$.
+**Vastaus:** $L_X = -1$. Tulos on tarkka kokonaisluku. Hiukkanen, jonka $q = +1$, $B = 0$ ja $L = -1$, on antileptoni eli positroni $e^+$: $\bar{\nu}_e + p \to n + e^+$.
 
 **Järkevyys:** Reaktio on beeta plus -hajoamisen kaltainen: protoni muuttuu neutroniksi ja syntyy positroni. Cowanin ja Reinesin kokeessa havaittiin juuri positronin annihilaatiosta syntyneet $511\,\text{keV}$:n fotonit ja neutronin sieppaus.
 

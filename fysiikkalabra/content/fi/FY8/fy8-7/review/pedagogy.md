@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d9f4d0c209240542
+CONTENT-HASH: 964f4d2462546e9a
 
 ## Blocking
 
 ## Polish
-- content/fi/FY8/fy8-7/inquiry.json (tarkistus-2) — the answer 532 nm is one of the wavelengths labelled in the theory figure rate-graph. — Change the level energies so the answer is not on that figure.
+- inquiry.json `koe-2`: at 390 px it sits in the closed box "Lisää tutkittavaa", although ennuste-2 and the conclusion depend on it — add `"core": true`.
+- figures.py, prediction options of `ennuste-1`: axis `$P_\text{L}$`, but the simulation and table say `$P_\text{ulos}$` — use one symbol.
+- lesson.md "Populaatioinversio", paragraph "Inversio tehdään …": long on a phone — break before "Rubiinissa".
 
 ## Checked
-- Full packet read: hook, predictions, experiments, conclusion, data task, theory, example, checks and exit ticket follow one path on the slot's goals.
-- The pale model curve now ends at the highest pump power used, so the simulation no longer shows the threshold before the student has pumped.
-- Both predictions can be refuted by the model readings; four distinct option sketches, each with its own feedback.
-- Theory figures and the simulation at 390 px: labels, levels, readout and controls understandable.
-- Transfer task asks the minimum heat power to cooling; prompt, hints, mistake texts and solution agree (97 W).
-- Worked example staged. Exercises judged separately.
+- Path hook, two predictions, two controlled experiments, conclusion, quantum-dot data, theory, staged example, transfer, three checks follows and answers the opening question.
+- Both predictions can be refuted by the model readings; each option has its own feedback.
+- Simulation at 390 and 1280 px: rod, mirrors, levels and graph understandable; lead and closed boxes in place.
+- Figures at 390 px legible; colours carry labels.
+- Example has seven stages, symbolic first.
+- Siirto and checks have misconception feedback, observable criteria and complete solutions.

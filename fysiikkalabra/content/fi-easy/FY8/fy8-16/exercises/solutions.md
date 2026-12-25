@@ -481,8 +481,8 @@ $$
 **Muunnokset:** Ei tarvita: nanometrit supistuvat punasiirtymästä, ja nopeus on kilometreinä sekunnissa ja $H_0$ yksikössä $\tfrac{\text{km/s}}{\text{Mpc}}$, joten etäisyys tulee megaparsekeina.
 
 **Sijoitus:**
-a) $z = \dfrac{449{,}3\,\text{nm} - 434{,}0\,\text{nm}}{434{,}0\,\text{nm}} = \dfrac{15{,}3\,\text{nm}}{434{,}0\,\text{nm}} = 0{,}03525$
-a) $v = c\,z = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}03525 = 10\,569\,\text{km/s}$
+a) $z = \dfrac{449{,}3\,\text{nm} - 434{,}0\,\text{nm}}{434{,}0\,\text{nm}} = \dfrac{15{,}3\,\text{nm}}{434{,}0\,\text{nm}} = 0{,}035253$
+$v = c\,z = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}035253 = 10\,569\,\text{km/s}$
 b) $H_0 = 72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$
 c) $d = \dfrac{v}{H_0} = \dfrac{10\,569\,\text{km/s}}{72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 146{,}8\,\text{Mpc}$
 
@@ -512,7 +512,7 @@ $$
 **Sijoitus:**
 a) $H_0 = \dfrac{18\,000\,\text{km/s}}{250\,\text{Mpc}} = 72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$
 b) $v = 0{,}10 \cdot 2{,}998 \cdot 10^{5}\,\text{km/s} = 2{,}998 \cdot 10^{4}\,\text{km/s}$
-b) $d = \dfrac{v}{H_0} = \dfrac{2{,}998 \cdot 10^{4}\,\text{km/s}}{72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 416{,}4\,\text{Mpc}$
+$d = \dfrac{v}{H_0} = \dfrac{2{,}998 \cdot 10^{4}\,\text{km/s}}{72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 416{,}4\,\text{Mpc}$
 
 **Vastaus:** b) $4{,}2 \cdot 10^{2}\,\text{Mpc}$ eli noin $416\,\text{Mpc}$; a) $72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$. Kaksi merkitsevää numeroa b)-kohdassa, koska nopeus $0{,}10\,c$ on annettu kahdella numerolla; $H_0$ saadaan ruudukon pisteestä kolmella numerolla.
 c) Arvio on epävarma, koska pisteet ulottuvat vain noin $285\,\text{Mpc}$:iin ja arvio on noin $1{,}5$-kertainen siihen verrattuna. Jatkaminen olettaa verrannollisuuden pätevän myös kuvan ulkopuolella, mitä pisteet eivät osoita.

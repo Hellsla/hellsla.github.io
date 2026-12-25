@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 20fb04851b644f0e
+CONTENT-HASH: 77d64c7353b1e7d0
+
+Round: 1
 
 ## Blocking
 
 ## Polish
-- exercises/exercises.json:447 — "Näytteessä on yhtä radionuklidia" is hard for an easy-language reader — "Näytteessä on vain yhtä radioaktiivista nuklidia."
+- content/fi-easy/FY8/fy8-11/exercises/solutions.md, hidastin **Periaate** — "Hidastimen tehtävä on hidastaa neutroneja." is circular. — "Hidastimen tehtävä on siis pienentää neutronien nopeutta."
+- content/fi-easy/FY8/fy8-11/exercises/exercises.json:434 — "Näytteessä on yhtä radionuklidia." — "Näytteessä on vain yhtä radioaktiivista nuklidia."
 
 ## Checked
-- Delta review: read this packet's delta section (previous report, every diff hunk), figure section and report instructions; course, slot and brief read in the fi packet only.
-- Earlier polish: comma after E = Q and removal of internal task ids are in the diff.
-- L3-02 comment 8.94e37 agrees with the answer line in solutions.md.
-- Activity task: the added single-radionuclide sentence discloses neither half-life nor time; the figure description still gives the readings needed.
-- No captures viewed; lesson, inquiry and simulation not opened.
+- Delta: the moderator principle and the teacher-approved plain-Finnish figure description; same data, clearer sentences.

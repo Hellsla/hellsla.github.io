@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 654d5b6aaf98c946
+CONTENT-HASH: 9ee0e0afbc793b39
 
 ## Blocking
 
 ## Polish
+- [Minor] assets/pics/fy7/fy7-11-scene.webp — the hose's far end stops loose in mid-lawn — run it out of the frame at the next figure edit.
 
 ## Checked
-- open-ennusta-1280 (stage layout intact).
-- The changed rainbow feedback and the Tutki model answer are hidden in the captures; judged from the diff and inquiry.json: natural Finnish, maths in LaTeX.
+- batch delta review: fig 1–7 and sim at 390, theory-1280 1–4, the changed scene picture itself (at 366 px and full size; it sits in the collapsed summary); summary text read from the diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

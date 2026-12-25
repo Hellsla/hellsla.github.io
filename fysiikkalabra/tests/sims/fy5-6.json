@@ -173,5 +173,12 @@
   "expected": 1,
   "tol": 0,
   "note": "v = 10 km/s at the geostationary height: escapes, leaves the view"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'35786'); I(L[1],'1000'); I(R[0],4.2); I(L[2],'2'); document.querySelector('#sim-root button').click();",
+  "expr": "(async () => { for (let i = 0; i < 300 && !window.simState.done; i++) await new Promise(r => setTimeout(r, 100)); const S = window.simState; return S.tila==='pois' && S.hmax===null && S.hmin!==null ? 1 : 0; })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "a bound ellipse that leaves the view before one revolution: no highest altitude is claimed, only the lowest"
  }
 ]

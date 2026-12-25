@@ -25,7 +25,7 @@
     {"type": "pohdi", "id": "rauta", "title": "Entä rauta-56?", "cols": "c46",
      "left": [
        {"p": "Miksi rauta-56-ytimen halkaiseminen tai kahden rauta-56-ytimen yhdistäminen ei vapauta energiaa?", "f": false},
-       {"p": "Rauta-56 on kuvaajan **huipulla**: tuotteet ovat kuvaajalla alempana, eli niiden nukleonit ovat heikommin sidottuja."},
+       {"p": "Rauta-56 on aivan kuvaajan **huipun** lähellä: tuotteet ovat kuvaajalla alempana, eli niiden nukleonit ovat heikommin sidottuja."},
        {"p": "Reaktio vaatii energiaa."}
      ],
      "right": [{"fig": "kalvo/binding", "crop": "40 0 520 362", "f": false}]},

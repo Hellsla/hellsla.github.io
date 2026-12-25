@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e6551c10e0121e64
+CONTENT-HASH: bd7e591697afc330
 
 ## Blocking
 (none)
@@ -8,8 +8,8 @@ CONTENT-HASH: e6551c10e0121e64
 (none)
 
 ## Checked
-- Changed spot at 390 px: the Järkevyys explanation of the metro distance (display equation renders, no overflow).
-- Own captures from the current preview/ build; 1280 px not captured.
+- Own 390 px captures of the built preview, solutions opened: L3-04 Vastaus, L1-09 Järkevyys, both full cards. Teacher-approved figure descriptions not re-judged.
+- Changed text, maths and card layout intact; no clipping, overflow or KaTeX errors. Packet captures and 1280 px not opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

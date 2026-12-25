@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: a6a6b733900cb1e9
+CONTENT-HASH: 325bf7cad34f98ef
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- solutions.md:596 — "above about $3$ ... The limit is $\sqrt{10}$" says it twice — "The factor 4.2 is above the limit $\sqrt{10} \approx 3.2$ (chapter *Physics as a science and the scales of the universe*), so the order of magnitude is $10^{3}\,\text{J}$."
 
 ## Checked
-- New mistake feedback, each value traced to one error: $0.015$ (divided by the weighting factor), $30$ (1/r instead of inverse square), $21.33$ (divided by number of layers), $30$ (thyroid dose as effective dose), $1.667$ and $0.6667$ (distance), $192$ (ratio times half-value thickness), $10$ (dose or rate of one method), $17.02$ (radon only), $2.5$ (tissue factor left out).
-- The feedbacks ask a question or name the error without giving the answer value; L2-01 and L3-02 say what was computed, which points to the missing step.
-- "Dose constraint" in the wall task matches its solution; "a worker's liver" reads better.
-- Teacher-approved solutions.md text not re-judged. No captures needed.
+- Delta: the order-of-magnitude limit is now explained in the feedback and solution; clear and consistent. Hash unchanged.

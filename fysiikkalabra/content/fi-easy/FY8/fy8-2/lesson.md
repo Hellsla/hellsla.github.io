@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Jatkuva spektri ja viivaspektri
-Spektri syntyy, kun valo hajotetaan eri aallonpituuksiksi. Valon voi hajottaa hilalla tai prismalla. Hila on lasilevy, jossa on hyvin tiheässä pieniä uria. Kuuma kiinteä kappale, esimerkiksi hehkulanka, antaa **jatkuvan spektrin**. Siinä on kaikki värit punaisesta violettiin yhtenä kaistana. Kuuma ohut kaasu antaa toisenlaisen spektrin. Sen valossa on vain muutama kirkas väri. Tämä spektri on **viivaspektri**, tarkemmin **emissiospektri**. Emissio tarkoittaa valon lähettämistä. Emissiospektrissä on tummalla pohjalla erillisiä kirkkaita viivoja. Esimerkiksi vetykaasun näkyvät viivat ovat aallonpituuksilla $656\,\text{nm}$, $486\,\text{nm}$, $434\,\text{nm}$ ja $410\,\text{nm}$. Jokaisella alkuaineella on omat viivansa. Siksi viivat ovat kuin alkuaineen sormenjälki.
+Spektri syntyy, kun valo hajotetaan eri aallonpituuksiksi. Valon voi hajottaa hilalla tai prismalla. Hila on lasilevy, jossa on hyvin tiheässä pieniä uria. Kuuma kiinteä kappale, esimerkiksi hehkulanka, antaa **jatkuvan spektrin**. Siinä on kaikki värit punaisesta violettiin yhtenä kaistana. Kuuma ohut atomikaasu antaa toisenlaisen spektrin. Atomikaasussa on erillisiä atomeja. Molekyylikaasun spektrissä voi olla myös leveämpiä kaistoja. Atomikaasun valossa on vain muutama kirkas väri. Tämä spektri on **viivaspektri**, tarkemmin **emissiospektri**. Emissio tarkoittaa valon lähettämistä. Emissiospektrissä on tummalla pohjalla erillisiä kirkkaita viivoja. Esimerkiksi vetykaasun näkyvät viivat ovat aallonpituuksilla $656\,\text{nm}$, $486\,\text{nm}$, $434\,\text{nm}$ ja $410\,\text{nm}$. Jokaisella alkuaineella on omat viivansa. Siksi viivat ovat kuin alkuaineen sormenjälki.
 
 Jos jatkuvan spektrin valo kulkee lähdettä viileämmän kaasun läpi, spektriin jää tummia viivoja. Tämä on **absorptiospektri**. Absorptio tarkoittaa valon imeytymistä aineeseen. Jokainen tumma viiva on täsmälleen samalla aallonpituudella kuin jokin saman kaasun kirkas emissioviiva. Auringon tummat viivat syntyvät näin. Auringon pinta lähettää jatkuvaa valoa. Valo kulkee Auringon kaasukehän läpi, ja kaasukehän atomit absorboivat omat aallonpituutensa.
 
@@ -105,7 +105,7 @@ Ei. Fotonin energia $2{,}4\,\text{eV}$ ei ole sama kuin tilojen erotus $1{,}9\,\
 ```
 
 ### Fluoresenssi
-**Fluoresenssissa** aine absorboi lyhytaaltoista valoa, yleensä ultraviolettia. Aine lähettää heti pidempiaaltoista näkyvää valoa. Esimerkiksi korostuskynän muste hehkuu UV-lampun valossa vihreänä. Väriaineen molekyyli virittyy. Se luovuttaa osan energiasta pienin askelin molekyylin värähtelyihin. Sitten molekyyli palaa perustilaan ja lähettää näkyvän valon fotonin. Lähetetyn fotonin energia on pienempi kuin absorboidun. Siksi sen aallonpituus on pidempi. Spektri siirtyy siis kohti punaista.
+**Fluoresenssissa** aine absorboi lyhytaaltoista valoa, yleensä ultraviolettia. Aine lähettää yleensä heti pidempiaaltoista näkyvää valoa. Esimerkiksi korostuskynän muste hehkuu UV-lampun valossa vihreänä. Väriaineen molekyyli virittyy. Se luovuttaa osan energiasta pienin askelin molekyylin värähtelyihin. Sitten molekyyli palaa perustilaan ja lähettää näkyvän valon fotonin. Lähetetyn fotonin energia on yleensä pienempi kuin absorboidun. Siksi sen aallonpituus on pidempi. Spektri siirtyy siis kohti punaista.
 
 <svg data-fig="fluorescence" viewBox="0 0 600 352" role="img" aria-label="Energiatasokaavio fluoresenssista. Energiat ovat mittakaavassa. Väriaineen molekyyli on alussa perustilassa. Se absorboi ultraviolettifotonin ja siirtyy viritystilaan. Fotonin aallonpituus on 365 nanometriä ja energia 3,40 elektronivolttia. Viritystilassa molekyyli luovuttaa pienin askelin osan energiasta. Se laskee viritystilan alimmalle tasolle. Sieltä molekyyli palaa perustilaan ja lähettää näkyvän valon fotonin. Fotonin aallonpituus on 520 nanometriä ja energia 2,38 elektronivolttia. Lähetetyn fotonin energia on pienempi kuin absorboidun, ja sen aallonpituus on pidempi." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-2-fluorescence.webp" x="-1.3" y="-1.3" width="603" height="364.3" preserveAspectRatio="none"/>
@@ -246,7 +246,7 @@ Lämmennyt maanpinta säteilee infrapunaa. Hiilidioksidi- ja vesihöyrymolekyyli
 </svg>
 
 ## Tiivistelmä
-- Kuuma kiinteä kappale antaa jatkuvan spektrin. Kuuma ohut kaasu antaa emissiospektrin, jossa on erillisiä kirkkaita viivoja. Kaasun läpi kulkenut valkoinen valo antaa absorptiospektrin. Sen tummat viivat ovat samoilla aallonpituuksilla kuin osa emissioviivoista.
+- Kuuma kiinteä kappale antaa jatkuvan spektrin. Kuuma ohut atomikaasu antaa emissiospektrin, jossa on erillisiä kirkkaita viivoja. Kaasun läpi kulkenut valkoinen valo antaa absorptiospektrin. Sen tummat viivat ovat samoilla aallonpituuksilla kuin osa emissioviivoista.
 - Atomin elektroniverho voi olla vain tietyissä energiatiloissa. Siirtymässä syntyvän tai absorboituvan fotonin energia on tilojen erotus: $hf = E_\text{y} - E_\text{a}$ ja $\lambda = \tfrac{hc}{E_\text{y} - E_\text{a}}$.
 - Jokaisella alkuaineella on omat viivansa. Spektristä voi siis tunnistaa, mitä alkuaineita on valonlähteessä tai valon matkalla olevassa kaasussa.
-- Fluoresenssissa aine absorboi lyhytaaltoista valoa ja lähettää pidempiaaltoista valoa, koska osa energiasta muuttuu sisäenergiaksi.
+- Fluoresenssissa aine absorboi lyhytaaltoista valoa ja lähettää yleensä pidempiaaltoista valoa, koska osa energiasta muuttuu sisäenergiaksi.

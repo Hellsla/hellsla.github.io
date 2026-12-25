@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 5a5a350a166d2ce4
+CONTENT-HASH: cf351502d9717d6d
 
 ## Blocking
 
 ## Polish
+- content/fi/FY8/fy8-12/exercises/solutions.md, microwave task, **Periaate** — "Tässä mallissa" names no model the student knows — "Tavallisissa säteilytehoissa fotonien määrä eli säteilyn teho ei auta, koska …".
 
 ## Checked
-- Delta: tolerances of fy8-12-L3-04 (12,0 mm, now 2 %) and fy8-12-L3-05 (3,0 kBq, now 2 %).
-- L3-04: the mean of the per-measurement values in the solution rounds to 12,0 mm; 11,76–12,24 mm leaves room for rounding in the steps.
-- L3-05: the unrounded 2,997 kBq and the shown 3,0 kBq are both inside the range; the data are tabulated, so no reading spread.
+- Delta: the microwave wording, the L2-05 ratio with more digits and the corrected sentence "ei ole lähelläkään tätä" are clear and consistent with the lesson.

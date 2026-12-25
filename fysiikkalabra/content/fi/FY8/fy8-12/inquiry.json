@@ -61,19 +61,19 @@
         {
           "text": "Vain gammasäteilyn, koska fotoni ionisoi niin harvoin, että suurin osa kulkee levyn läpi.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: alumiinin takana gammalähteestä tuli $535$ pulssia $10\\,\\text{s}$:ssa, mutta beeta- ja alfalähteestä vain $4$ ja $9$, mikä on taustasäteilyn luokkaa: tausta on noin $4$ pulssia, ja $9$ pulssia on hyvin pieni verrattuna gammalähteen $535$ pulssiin. Paperi ei pysäyttänyt beetasäteilyä ($550$ pulssia), mutta $5\\,\\text{mm}$ alumiinia pysäytti."
+          "feedback": "Mallissa käy juuri näin: alumiinin takana gammalähteestä tuli $535$ pulssia $10\\,\\text{s}$:ssa, mutta beeta- ja alfalähteestä vain $4$ ja $9$, mikä on taustasäteilyn luokkaa: tausta on noin $4$ pulssia, ja $9$ pulssia on hyvin pieni verrattuna gammalähteen $535$ pulssiin. Paperi ei pysäyttänyt beetasäteilyä ($550$ pulssia), mutta $5\\,\\text{mm}$ alumiinia pysäytti."
         },
         {
           "text": "Beeta- ja gammasäteilyn, koska kumpikin läpäisee paperin.",
-          "feedback": "Mallin arvot kumoavat tämän: beetalähteestä tuli alumiinin takana vain $4$ pulssia $10\\,\\text{s}$:ssa, saman verran kuin taustaa. Beetahiukkanen on varattu, joten se ionisoi koko matkansa ja menettää energiansa muutamassa millimetrissä alumiinia. Paperin se läpäisi lähes esteettä ($550$ pulssia)."
+          "feedback": "Mallissa käy toisin: beetalähteestä tuli alumiinin takana vain $4$ pulssia $10\\,\\text{s}$:ssa, saman verran kuin taustaa. Beetahiukkanen on varattu, joten se ionisoi koko matkansa ja menettää energiansa muutamassa millimetrissä alumiinia. Paperin se läpäisi lähes esteettä ($550$ pulssia)."
         },
         {
           "text": "Kaikkien kolmen, koska metallilevy ei pysäytä säteilyä vaan vain heikentää sitä.",
-          "feedback": "Mallin arvot kumoavat tämän: alfalähteestä ei tullut taustaa enempää pulsseja edes paperiarkin takaa. Alfa- ja beetahiukkasilla on kantama: kun ne ovat luovuttaneet energiansa ionisaatioihin, ne pysähtyvät. Vain gammasäteily vaimenee osuus kerrallaan."
+          "feedback": "Mallissa käy toisin: alfalähteestä ei tullut taustaa enempää pulsseja edes paperiarkin takaa. Alfa- ja beetahiukkasilla on kantama: kun ne ovat luovuttaneet energiansa ionisaatioihin, ne pysähtyvät. Vain gammasäteily vaimenee osuus kerrallaan."
         },
         {
           "text": "Ei minkään, koska metalli pysäyttää kaiken säteilyn.",
-          "feedback": "Mallin arvot kumoavat tämän: gammalähteestä tuli alumiinin takana $535$ pulssia $10\\,\\text{s}$:ssa, lähes yhtä paljon kuin ilman levyä. Gammafotoni on neutraali ja vuorovaikuttaa harvoin, joten ohut alumiini vaimentaa siitä vain pienen osan."
+          "feedback": "Mallissa käy toisin: gammalähteestä tuli alumiinin takana $535$ pulssia $10\\,\\text{s}$:ssa, lähes yhtä paljon kuin ilman levyä. Gammafotoni on neutraali ja vuorovaikuttaa harvoin, joten ohut alumiini vaimentaa siitä vain pienen osan."
         }
       ]
     },
@@ -92,15 +92,15 @@
         {
           "text": "Noin neljäsosa, koska toinen levy päästää läpi puolet siitä, mikä pääsi ensimmäisen läpi.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: nettopulssimäärä oli $586$ ilman lyijyä, $328$ eli noin puolet $5\\,\\text{mm}$:n kohdalla ja $171$ eli noin $0{,}29$ kertaa alkuperäinen $10\\,\\text{mm}$:n kohdalla. Koska $5\\,\\text{mm}$ on hieman alle lyijyn puoliintumispaksuuden, kaksi kerrosta päästää läpi hieman yli neljäsosan. Jokainen kerros vaimentaa saman osuuden siitä säteilystä, joka siihen saapuu, joten puolikkaat kertautuvat: $\\tfrac{1}{2} \\cdot \\tfrac{1}{2} = \\tfrac{1}{4}$."
+          "feedback": "Mallissa käy juuri näin: nettopulssimäärä oli $586$ ilman lyijyä, $328$ eli noin puolet $5\\,\\text{mm}$:n kohdalla ja $171$ eli noin $0{,}29$ kertaa alkuperäinen $10\\,\\text{mm}$:n kohdalla. Koska $5\\,\\text{mm}$ on hieman alle lyijyn puoliintumispaksuuden, kaksi kerrosta päästää läpi hieman yli neljäsosan. Jokainen kerros vaimentaa saman osuuden siitä säteilystä, joka siihen saapuu, joten puolikkaat kertautuvat: $\\tfrac{1}{2} \\cdot \\tfrac{1}{2} = \\tfrac{1}{4}$."
         },
         {
           "text": "Ei mitään, koska kumpikin levy pysäyttää puolet säteilystä.",
-          "feedback": "Mallin arvot kumoavat tämän: $20\\,\\text{mm}$:n lyijyn takaakin tuli vielä $57$ pulssia $10\\,\\text{s}$:ssa. Toinen levy pysäyttää puolet siitä, mikä *pääsi ensimmäisen läpi*, ei puolta alkuperäisestä säteilystä. Siksi gammasäteily ei koskaan pysähdy kokonaan."
+          "feedback": "Mallissa käy toisin: $20\\,\\text{mm}$:n lyijyn takaakin tuli vielä $57$ pulssia $10\\,\\text{s}$:ssa. Toinen levy pysäyttää puolet siitä, mikä *pääsi ensimmäisen läpi*, ei puolta alkuperäisestä säteilystä. Siksi gammasäteily ei koskaan pysähdy kokonaan."
         },
         {
           "text": "Edelleen noin puolet, koska ensimmäinen levy pysäytti jo heikoimmat fotonit.",
-          "feedback": "Mallin arvot kumoavat tämän: kun lyijyä oli kaksi kertaa enemmän, pulssimäärä pieneni edelleen ($328 \\to 171$ nettopulssia). Saman energian gammafotonit ovat samanlaisia: jokaisella on joka kerroksessa sama todennäköisyys vuorovaikuttaa, joten toinenkin levy vaimentaa puolet."
+          "feedback": "Mallissa käy toisin: kun lyijyä oli kaksi kertaa enemmän, pulssimäärä pieneni edelleen ($328 \\to 171$ nettopulssia). Saman energian gammafotonit ovat samanlaisia: jokaisella on joka kerroksessa sama todennäköisyys vuorovaikuttaa, joten toinenkin levy vaimentaa puolet."
         },
         {
           "text": "Noin kaksi kolmasosaa, koska ensimmäinen levy pysäyttää jo suurimman osan ja toinen vain vähän.",

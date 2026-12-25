@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 83111ab5d5668def
+CONTENT-HASH: a53e15f6c25d6727
+
+Round: 1
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: tolerances of fy8-12-L3-04 and L3-05 narrowed to 2 %; the worked values stay inside the ranges.
-- figures.json (teacher-approved): read the new plain-Finnish descriptions; the description of the unknown-material graph gives the same data (800, grid 2 mm and 50) without the half-thickness.
+- Delta: microwave-photon principle and answer now claim only that one photon does not ionise; clear.
+- L2-05 check uses unrounded values (14,37 % : 3,162 = 4,5 %).

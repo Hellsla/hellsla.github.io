@@ -374,7 +374,7 @@ $$
 
 ### a)
 **Find:** the energy transformations in cycling and the final form of the energy
-**Principle:** Energy is conserved and changes from one form to another. In every transformation part of the energy becomes heat.
+**Principle:** Energy is conserved and changes from one form to another. In every transformation of this chain part of the energy becomes heat.
 **Model answer:** In the muscles, the chemical energy of food becomes kinetic energy that turns the pedals, but most of it, about three quarters, already becomes heat in the muscles; this is why the cyclist gets hot. The kinetic energy of the bicycle and the cyclist becomes heat in the air, the tyres and the road because of air resistance, rolling resistance and the friction of the transmission. Uphill, part of the energy is stored as potential energy, which becomes kinetic energy again downhill. Finally all the energy ends up as heat in the surroundings, but the total energy is conserved.
 
 ### b)

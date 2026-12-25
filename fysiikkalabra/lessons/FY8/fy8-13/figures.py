@@ -9,6 +9,7 @@ import herolib as H
 _spec = importlib.util.spec_from_file_location("fy813_answers", pathlib.Path(__file__).with_name("lesson-answers.py"))
 LA = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(LA)
 
+HEAT_TEXT = "#b84700"                                     # orange TEXT, darker than the curves (B 1032)
 
 def lahteet():
     """Ydinajatus: the Finnish average effective dose 5,9 mSv a year by source (STUK-A263, 2020, rounded), bars to scale."""
@@ -69,7 +70,7 @@ def painotus():
 
 def etaisyys():
     """Kaava, the inverse-square law: rays from a point source through 1, 4 and 9 squares at r, 2r and 3r."""
-    f = Fig("fy813-etaisyys", 384, "Kaavakuva etäisyyden neliölaista. Vasemmalla pistemäinen säteilylähde, josta neljä "
+    f = Fig("fy813-etaisyys", 384, "Kaavakuva etäisyyden neliölaista. Vasemmalla pistemäinen säteilylähde, josta kaksi "
             "säderajaa leviää oikealle. Etäisyydellä r säteet kulkevat yhden ruudun läpi, etäisyydellä 2 r saman "
             "säteilyn on jakauduttava 2 kertaa 2 eli neljälle samankokoiselle ruudulle ja etäisyydellä 3 r 3 kertaa 3 eli "
             "yhdeksälle ruudulle. Yhden ruudun läpi kulkee siis 2 r:n etäisyydellä neljäsosa ja 3 r:n etäisyydellä "
@@ -89,9 +90,9 @@ def etaisyys():
         x = sx + k * u
         f.line(x, 252, x, 268, MUTED, 2)
         f.tex(x, 286, lab, "middle")
-        f.tex(x, 344, frac, "middle", HEAT)
-    f.tex(sx + 40, 332, r"\dot{H}", "middle", HEAT)
-    f.tex(sx + 40, 364, r"\text{suhteellinen}", "middle", HEAT)
+        f.tex(x, 344, frac, "middle", HEAT_TEXT)
+    f.tex(sx + 40, 332, r"\dot{H}", "middle", HEAT_TEXT)
+    f.tex(sx + 40, 364, r"\text{suhteellinen}", "middle", HEAT_TEXT)
     f.line(sx, 260, sx + 3 * u, 260, MUTED, 1.5)
     f.line(sx, 252, sx, 268, MUTED, 2)
     f.tex(sx, 286, "0", "middle")
@@ -115,7 +116,7 @@ def suoja():
     f.line(ax.X(0), yb, ax.X(6), yb, INK, 2)
     f.line(ax.X(0), yb, ax.X(0), yb + 8, INK, 2); f.line(ax.X(6), yb, ax.X(6), yb + 8, INK, 2)
     f.tex(ax.X(6) + 12, yb, r"d_{1/2} = 6{,}0\,\text{mm}", "start", INK, bg=True)
-    f.tex(ax.X(14), ax.Y(24), r"\dot{H} = \dot{H}_0 \left(\tfrac{1}{2}\right)^{d/d_{1/2}}", "start", HEAT, bg=True)
+    f.tex(ax.X(14), ax.Y(24), r"\dot{H} = \dot{H}_0 \left(\tfrac{1}{2}\right)^{d/d_{1/2}}", "start", HEAT_TEXT, bg=True)
     return f.svg()
 
 

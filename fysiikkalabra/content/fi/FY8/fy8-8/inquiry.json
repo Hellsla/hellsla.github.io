@@ -60,19 +60,19 @@
         {
           "text": "Järjestysluku on $90$ ja massaluku $234$: ydin on toinen alkuaine.",
           "correct": true,
-          "feedback": "Mallin tiedot tukevat tätä: uraani-238 ($Z = 92$, $A = 238$) muuttuu toriumiksi ${}^{234}_{90}\\text{Th}$, ja jokaisessa sarjan alfahajoamisessa $Z$ pienenee kahdella ja $A$ neljällä. Protonien määrä määrää alkuaineen, joten alkuaine vaihtuu."
+          "feedback": "Mallissa käy juuri näin: uraani-238 ($Z = 92$, $A = 238$) muuttuu toriumiksi ${}^{234}_{90}\\text{Th}$, ja jokaisessa sarjan alfahajoamisessa $Z$ pienenee kahdella ja $A$ neljällä. Protonien määrä määrää alkuaineen, joten alkuaine vaihtuu."
         },
         {
           "text": "Järjestysluku on $92$ ja massaluku $234$: ydin on uraanin kevyempi isotooppi.",
-          "feedback": "Mallin tiedot kumoavat tämän: ytimen $Z$ muuttuu arvosta $92$ arvoon $90$. Alfahiukkanen vie mukanaan kaksi protonia, joten järjestysluku pienenee ja alkuaine vaihtuu."
+          "feedback": "Mallissa käy toisin: ytimen $Z$ muuttuu arvosta $92$ arvoon $90$. Alfahiukkanen vie mukanaan kaksi protonia, joten järjestysluku pienenee ja alkuaine vaihtuu."
         },
         {
           "text": "Järjestysluku on $90$ ja massaluku $236$: vain lähteneet protonit pienentävät massalukua.",
-          "feedback": "Mallin tiedot kumoavat tämän: massaluku pienenee arvosta $238$ arvoon $234$. Massaluku on kaikkien nukleonien määrä, ja alfahiukkanen vie kaksi protonia ja kaksi neutronia."
+          "feedback": "Mallissa käy toisin: massaluku pienenee arvosta $238$ arvoon $234$. Massaluku on kaikkien nukleonien määrä, ja alfahiukkanen vie kaksi protonia ja kaksi neutronia."
         },
         {
           "text": "Järjestysluku on $88$ ja massaluku $234$: kaikki neljä hiukkasta ovat protoneja.",
-          "feedback": "Mallin tiedot kumoavat tämän: $Z$ pienenee vain kahdella, arvoon $90$. Alfahiukkasessa on kaksi protonia ja kaksi neutronia; vain protonit muuttavat järjestyslukua."
+          "feedback": "Mallissa käy toisin: $Z$ pienenee vain kahdella, arvoon $90$. Alfahiukkasessa on kaksi protonia ja kaksi neutronia; vain protonit muuttavat järjestyslukua."
         }
       ]
     },
@@ -91,19 +91,19 @@
         {
           "text": "$Z$ kasvaa yhdellä ja $A$ pysyy samana.",
           "correct": true,
-          "feedback": "Mallin tiedot tukevat tätä: ${}^{234}_{90}\\text{Th}$ muuttuu protaktiniumiksi ${}^{234}_{91}\\text{Pa}$, ja sarjan jokaisessa beeta miinus -hajoamisessa $Z$ kasvaa yhdellä ja $A$ pysyy. Neutroni muuttuu protoniksi, joten nukleonien määrä ei muutu mutta protoneja tulee yksi lisää."
+          "feedback": "Mallissa käy juuri näin: ${}^{234}_{90}\\text{Th}$ muuttuu protaktiniumiksi ${}^{234}_{91}\\text{Pa}$, ja sarjan jokaisessa beeta miinus -hajoamisessa $Z$ kasvaa yhdellä ja $A$ pysyy. Neutroni muuttuu protoniksi, joten nukleonien määrä ei muutu mutta protoneja tulee yksi lisää."
         },
         {
           "text": "$Z$ pienenee yhdellä ja $A$ pysyy samana, koska negatiivinen hiukkanen lähtee.",
-          "feedback": "Mallin tiedot kumoavat tämän: $Z$ kasvaa arvosta $90$ arvoon $91$. Elektroni ei ollut ytimessä valmiina, vaan neutroni muuttuu protoniksi ja elektroni syntyy. Varaus säilyy: $90 = 91 + (-1)$."
+          "feedback": "Mallissa käy toisin: $Z$ kasvaa arvosta $90$ arvoon $91$. Elektroni ei ollut ytimessä valmiina, vaan neutroni muuttuu protoniksi ja elektroni syntyy. Varaus säilyy: $90 = 91 + (-1)$."
         },
         {
           "text": "$Z$ ja $A$ pysyvät samoina, koska elektronin massa on hyvin pieni.",
-          "feedback": "Mallin tiedot kumoavat tämän: ydin muuttuu toriumista ($Z = 90$) protaktiniumiksi ($Z = 91$). Massaluku pysyy, mutta varaus ei: ytimeen jää yksi protoni enemmän."
+          "feedback": "Mallissa käy toisin: ydin muuttuu toriumista ($Z = 90$) protaktiniumiksi ($Z = 91$). Massaluku pysyy, mutta varaus ei: ytimeen jää yksi protoni enemmän."
         },
         {
           "text": "$A$ pienenee yhdellä, koska ytimestä lähtee hiukkanen.",
-          "feedback": "Mallin tiedot kumoavat tämän: $A$ pysyy arvossa $234$. Elektroni ei ole nukleoni, joten sen lähtö ei muuta massalukua; ytimen neutroni vain muuttuu protoniksi."
+          "feedback": "Mallissa käy toisin: $A$ pysyy arvossa $234$. Elektroni ei ole nukleoni, joten sen lähtö ei muuta massalukua; ytimen neutroni vain muuttuu protoniksi."
         }
       ]
     },
@@ -292,7 +292,7 @@
           "feedback": "Jaoit järjestysluvun muutoksen kahdella. Beetahajoamiset kasvattavat järjestyslukua, joten laske alfahajoamiset massaluvun muutoksesta $28$."
         }
       ],
-      "solution": "**Annettu:** alkuydin ${}^{235}_{92}\\text{U}$, loppuydin ${}^{207}_{82}\\text{Pb}$; sarjassa vain alfa- ja beeta miinus -hajoamisia\n\n**Kysytty:** alfahajoamisten lukumäärä $n_\\alpha$\n\n**Periaate:** Massaluku säilyy jokaisessa hajoamisessa. Alfahiukkanen vie neljä nukleonia, mutta beeta miinus -hajoaminen ei muuta massalukua, koska elektronin massaluku on nolla. Siksi massaluvun koko muutos tulee alfahajoamisista.\n\n**Kaava:** $A_\\text{alku} - A_\\text{loppu} = 4 n_\\alpha$, josta $n_\\alpha = \\dfrac{A_\\text{alku} - A_\\text{loppu}}{4}$\n\n**Muunnokset:** Ei tarvita, koska massaluvut ovat lukumääriä.\n\n**Sijoitus:** $n_\\alpha = \\dfrac{235 - 207}{4} = \\dfrac{28}{4} = 7$\n\n**Vastaus:** $7$ alfahajoamista; tulos on tarkka kokonaisluku, koska nukleoneja lasketaan kappaleina.\n\n**Järkevyys:** Seitsemän alfahajoamista pienentäisi järjestyslukua $14$:llä arvoon $78$. Loppuytimen järjestysluku on $82$, joten sarjassa on oltava $4$ beeta miinus -hajoamista, jotka kumpikin kasvattavat sitä yhdellä: $92 - 14 + 4 = 82$. Uraani-238:n sarjassa on samoin $8$ alfa- ja $6$ beetahajoamista."
+      "solution": "**Annettu:** alkuydin ${}^{235}_{92}\\text{U}$, loppuydin ${}^{207}_{82}\\text{Pb}$; sarjassa vain alfa- ja beeta miinus -hajoamisia\n\n**Kysytty:** alfahajoamisten lukumäärä $n_\\alpha$\n\n**Periaate:** Massaluku säilyy jokaisessa hajoamisessa. Alfahiukkanen vie neljä nukleonia, mutta beeta miinus -hajoaminen ei muuta massalukua, koska elektronin massaluku on nolla. Siksi massaluvun koko muutos tulee alfahajoamisista.\n\n**Kaava:** $A_\\text{alku} - A_\\text{loppu} = 4 n_\\alpha$, josta $n_\\alpha = \\dfrac{A_\\text{alku} - A_\\text{loppu}}{4}$\n\n**Muunnokset:** Ei tarvita, koska massaluvut ovat lukumääriä.\n\n**Sijoitus:** $n_\\alpha = \\dfrac{235 - 207}{4} = \\dfrac{28}{4} = 7$\n\n**Vastaus:** $7$ alfahajoamista; tulos on tarkka kokonaisluku, koska nukleoneja lasketaan kappaleina.\n\n**Järkevyys:** Seitsemän alfahajoamista pienentäisi järjestyslukua $14$:llä arvoon $78$. Loppuytimen järjestysluku on $82$, joten sarjassa on oltava $4$ beeta miinus -hajoamista, joista kukin kasvattaa sitä yhdellä: $92 - 14 + 4 = 82$. Uraani-238:n sarjassa on samoin $8$ alfa- ja $6$ beetahajoamista."
     },
     {
       "id": "harjoitukset",

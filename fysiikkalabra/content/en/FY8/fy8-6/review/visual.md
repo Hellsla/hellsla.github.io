@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: e004e6a8fb79f15b
+CONTENT-HASH: f0edfc9cf231a300
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Delta: opening question and reflection prompt.
-- Own Playwright captures of preview/en/fy8-6.html at 360 and 1280 px (top, reflection), viewed as contact sheets (1280 scaled down).
-- The question reads well and matches the opening illustration; no clipping or horizontal overflow. Nothing else reopened.
+batch delta review: selita-390 1–2 (new threshold sentences), sim-390; the summary bullet, feedback and model-answer wording read from the diff. The changed text is natural and wraps without clipping.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -1,14 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d1e97e7957375745
+CONTENT-HASH: ba349df474c7926d
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review of the two added rest-energy sentences ("Massa ja energia" / "Mass and energy"), from 24a9f70acb65c3cc; the rest of the lesson was not reviewed again and the earlier checks stand.
-- $E = mc^2$ is stated for a particle at rest, so its condition is given.
-- Electron rest energy recomputed: $m_\text{e}c^2 = 0.5110\,\text{MeV}$ from the mass in kilograms, and the same from $5.4858 \cdot 10^{-4}\,\text{u} \cdot 931.494\,\text{MeV/u}$. The text gives $0.511\,\text{MeV}$.
-- The sentences agree with the paragraph around them ($\Delta m = \Delta E/c^2$, $E_\text{B} = \Delta m\,c^2$) and with the $511\,\text{keV}$ of the FY8 example exam.
-- Scope: mass–energy equivalence is a central content of FY8.
-- The hash was the same at the start and at the end.
+- batch delta review: round 2; the neutral atoms' masses are now $m$, the symbol of both beta decay formulas, their explanation and the summary; no $M$ is left in lesson.md; the electron bookkeeping is right. Hash the same at start and end.

@@ -28,7 +28,7 @@
      "left": [
        {"p": "**Absorption:** an atom receives a photon whose energy is the difference of the levels and moves to a higher level."},
        {"p": "**Spontaneous emission:** an excited atom emits a photon by itself in a random direction."},
-       {"p": "**Stimulated emission:** an incoming photon, $hf = E_2 - E_1$, makes an excited atom emit a second photon with **the same energy, direction and phase**."}
+       {"p": "**Stimulated emission:** an incoming photon, $hf = E_2 - E_1$, makes an excited atom emit a second photon with **the same energy, direction, polarisation and phase**."}
      ],
      "right": [{"fig": "fy8-7/processes", "f": false}],
      "notes": "The incoming photon is not absorbed in stimulated emission: it continues on its way. The energy of the new photon comes from the excited atom."},
@@ -147,7 +147,7 @@
     {"type": "pohdi", "id": "lopuksi", "title": "Why is a laser narrow and monochromatic, but a torch is not?", "cols": "c46",
      "left": [
        {"img": "pics/fy8/fy8-7-hero.webp", "alt": "The narrow red beam of a laser pointer and the wide beam of a torch on the same screen.", "f": false},
-       {"p": "The photons are produced **in the same transition**: nearly one colour.", "f": "b"},
+       {"p": "The photons are produced **in the same transition** and the same light wave is amplified: nearly one colour.", "f": "b"},
        {"p": "Between the mirrors only light **along the axis** is amplified: a narrow beam.", "f": "b"}
      ],
      "right": [{"fig": "kalvo/waves", "f": false}],

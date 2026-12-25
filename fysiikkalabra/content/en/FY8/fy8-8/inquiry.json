@@ -60,19 +60,19 @@
         {
           "text": "The atomic number is $90$ and the mass number $234$: the nucleus is another element.",
           "correct": true,
-          "feedback": "The data of the model support this: uranium-238 ($Z = 92$, $A = 238$) changes into thorium ${}^{234}_{90}\\text{Th}$, and in every alpha decay of the series $Z$ decreases by two and $A$ by four. The number of protons determines the element, so the element changes."
+          "feedback": "This is exactly what happens in the model: uranium-238 ($Z = 92$, $A = 238$) changes into thorium ${}^{234}_{90}\\text{Th}$, and in every alpha decay of the series $Z$ decreases by two and $A$ by four. The number of protons determines the element, so the element changes."
         },
         {
           "text": "The atomic number is $92$ and the mass number $234$: the nucleus is a lighter isotope of uranium.",
-          "feedback": "The data of the model refute this: the $Z$ of the nucleus changes from $92$ to $90$. The alpha particle takes two protons with it, so the atomic number decreases and the element changes."
+          "feedback": "In the model, something different happens: the $Z$ of the nucleus changes from $92$ to $90$. The alpha particle takes two protons with it, so the atomic number decreases and the element changes."
         },
         {
           "text": "The atomic number is $90$ and the mass number $236$: only the protons that leave reduce the mass number.",
-          "feedback": "The data of the model refute this: the mass number decreases from $238$ to $234$. The mass number is the number of all nucleons, and the alpha particle takes two protons and two neutrons."
+          "feedback": "In the model, something different happens: the mass number decreases from $238$ to $234$. The mass number is the number of all nucleons, and the alpha particle takes two protons and two neutrons."
         },
         {
           "text": "The atomic number is $88$ and the mass number $234$: all four particles are protons.",
-          "feedback": "The data of the model refute this: $Z$ decreases by only two, to $90$. An alpha particle has two protons and two neutrons; only protons change the atomic number."
+          "feedback": "In the model, something different happens: $Z$ decreases by only two, to $90$. An alpha particle has two protons and two neutrons; only protons change the atomic number."
         }
       ]
     },
@@ -91,19 +91,19 @@
         {
           "text": "$Z$ increases by one and $A$ stays the same.",
           "correct": true,
-          "feedback": "The data of the model support this: ${}^{234}_{90}\\text{Th}$ changes into protactinium ${}^{234}_{91}\\text{Pa}$, and in every beta minus decay of the series $Z$ increases by one and $A$ stays the same. A neutron changes into a proton, so the number of nucleons does not change but there is one more proton."
+          "feedback": "This is exactly what happens in the model: ${}^{234}_{90}\\text{Th}$ changes into protactinium ${}^{234}_{91}\\text{Pa}$, and in every beta minus decay of the series $Z$ increases by one and $A$ stays the same. A neutron changes into a proton, so the number of nucleons does not change but there is one more proton."
         },
         {
           "text": "$Z$ decreases by one and $A$ stays the same, because a negative particle leaves.",
-          "feedback": "The data of the model refute this: $Z$ increases from $90$ to $91$. The electron was not in the nucleus beforehand; a neutron changes into a proton and the electron is created. Charge is conserved: $90 = 91 + (-1)$."
+          "feedback": "In the model, something different happens: $Z$ increases from $90$ to $91$. The electron was not in the nucleus beforehand; a neutron changes into a proton and the electron is created. Charge is conserved: $90 = 91 + (-1)$."
         },
         {
           "text": "$Z$ and $A$ stay the same, because the mass of an electron is very small.",
-          "feedback": "The data of the model refute this: the nucleus changes from thorium ($Z = 90$) to protactinium ($Z = 91$). The mass number stays the same, but the charge does not: the nucleus is left with one more proton."
+          "feedback": "In the model, something different happens: the nucleus changes from thorium ($Z = 90$) to protactinium ($Z = 91$). The mass number stays the same, but the charge does not: the nucleus is left with one more proton."
         },
         {
           "text": "$A$ decreases by one, because a particle leaves the nucleus.",
-          "feedback": "The data of the model refute this: $A$ stays at $234$. An electron is not a nucleon, so its departure does not change the mass number; a neutron of the nucleus only changes into a proton."
+          "feedback": "In the model, something different happens: $A$ stays at $234$. An electron is not a nucleon, so its departure does not change the mass number; a neutron of the nucleus only changes into a proton."
         }
       ]
     },

@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3b24b269afacee34
+CONTENT-HASH: 6a34d646a87ed578
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- [Minor] Tiivistelmä bullet "Kappale lämpenee tasaisesti… Silloin…" reads as a fact about every body; write "Kun kappale lämpenee tasaisesti, saa laajentua vapaasti ja on samanlaista ainetta joka suuntaan, se laajenee…".
 
 ## Checked
-- sim-390, sim-1280, sim-t100-390, sim-t50-1280: bond graph clear of the spacing text, no overlap.
-- example-390-1/2: 'yksikköineen'.
-- Delta review; hash run at start and end, unchanged.
+- batch delta review: sim-390, fig-1..4 and fig-8..11-390, fig-row-1280, theory-1280-1..3, text diff (closed summary and answer from source).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5
