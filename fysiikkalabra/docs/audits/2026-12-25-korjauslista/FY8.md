@@ -52,6 +52,14 @@ Paikka jokaisessa: luvun `exit-ticket.json`, kolmas kysymys (Testaa ja arvioi), 
    - Vastaus: Välitaso $200\,\text{keV}$ ja ylin taso $500\,\text{keV} + 200\,\text{keV} = 700\,\text{keV}$. $700\,\text{keV}$:n fotoni syntyy suorasta siirtymästä ylimmältä tasolta perustilaan.
    - Palaute: viivan energia on kahden tason erotus, ei välttämättä tason energia.
 
+### Kuvien tekstien tummennus (B 1032) ja fy8-9:n hajoamiskäyrä
+
+| Kohde | Muutos | Kielet |
+| --- | --- | --- |
+| fy8-9 (ydinruudukot, hajoamiskäyrä), fy8-13 (etäisyys, suojaus) | Oranssit tekstit `#e8590c` → `#b84700`; käyrät, pisteet ja viivat ennallaan (opettaja: ”Kyllä, tummenna kaikki”). | fi, fi-easy, en |
+| FY8:n koe | ”ekstrapolointi” `#6b7480` → `#5f6874`. | fi, fi-easy, en |
+| fy8-9 hajoamiskäyrä | $\tfrac{1}{8}N_0$ oli lähes $\tfrac{1}{4}N_0$:n korkeudella; nyt pystyakselin vieressä omalla katkoviivallaan. Kuvaa korotettu 20 yksikköä, jotta merkinnät mahtuvat erilleen. Opettajalle näytettävä kuvapari: `FY8-kuvat/fy8-9-hajoamiskayra.png`. | fi, fi-easy, en |
+
 ### Osa A
 
 Taulukon JSON-rivit näyttävät tiedoston raakatekstin (kenoviivat tuplana).
