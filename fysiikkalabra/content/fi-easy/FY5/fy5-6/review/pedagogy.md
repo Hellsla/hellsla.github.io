@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 148a2ed8e1720428
+CONTENT-HASH: fb35ef888a7e1283
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:234 — Kokeen 2 johdanto kertoo nopeuden $7{,}67\,\text{km/s}$, joka on vastaus juuri yläpuolella olevaan kokeen 1 kysymykseen. — "Lähtönopeus on kokeessa 1 löytämäsi ympyräradan nopeus (valmiiksi asetettu)."
-- inquiry.json:490 — Piirrä ja selitä -tehtävän voimakuvio näkyy jo kuvissa lesson.md:12 ja lesson.md:218 samassa radan kohdassa. — "Satelliitti on radan oikeanpuoleisimmassa kohdassa."
-- lesson.md:147 — "painovoima", "paino" ja "gravitaatiovoima" vaihtelevat selkotekstissä. — "Syy ei ole se, että gravitaatiota ei olisi."
-- lesson.md:35 — Sana "soikea" jää ilman fysiikan termiä, vaikka kuvan kuvaus käyttää sanaa "ellipsi". — "rata ei ole ympyrä vaan soikea eli ellipsi"
-- inquiry.json:364 — "kokeiden mallin arvoihin" on raskas. — "Vertaa ennusteitasi kokeissa saamiisi mallin arvoihin ja teoriaan."
+- inquiry.json:234 — Kokeen 2 johdanto kertoo nopeuden $7{,}67\,\text{km/s}$, joka vastaa juuri yläpuolella olevaan kokeen 1 kysymykseen. — "Lähtönopeudeksi on valmiiksi asetettu ympyräradan nopeus, jota etsit kokeessa 1."
+- lesson.md:216 — Esimerkin Periaate-vaiheessa yhtälö tulee ennen voimakuviota. — Siirrä yhtälö kuvion jälkeen.
+- lesson.md:35 — "soikea" ilman fysiikan termiä, vaikka kuvan kuvaus käyttää sanaa "ellipsi". — "rata ei ole ympyrä vaan soikea eli ellipsi"
+- lang/fi-easy.json:1777 — Lähtökorkeuden valikossa teksti katkeaa 390 px:n leveydellä ("400 km (kuten IS"). — "400 km (ISS)" tai leveämpi valikko.
 
 ## Checked
-- Read the whole full packet: lesson, inquiry, exit ticket, sim spec; the opening question is answered and the slot's goals are covered without extra content.
-- Predictions precede evidence; experiments 1 and 2 each vary one quantity and can refute their predictions; prediction 3 opens after the weightlessness theory.
-- Real-orbit data with source, conclusion after both experiments, transfer task with hints and mistake feedback.
-- Worked example staged in seven steps, diagram before the equation.
-- Tarkista distractors rest on misconceptions; explain criteria are observable.
-- Captures (contact sheets 1–3, lab at 1280 px): figures legible and beside their text, line styles besides colour, sim usable at 390 px.
-- Plain Finnish: short sentences, glossary terms consistent, cases after number and unit correct.
-- Exit ticket tests weightlessness and the model's limits; workload fits one lesson.
+- Full review: opening question answered; slot goals covered without extra content.
+- Predictions precede evidence; experiments vary one quantity; prediction 3 opens after the weightlessness theory.
+- Simulation run at 7.00, 7.60, 7.67, 7.70, 7.75, 8.00 km/s: crash, orbit heights match the feedback and model answer.
+- Real-orbit data with source; numeric tasks have followable solutions and real mistake feedback.
+- Worked example staged in seven steps.
+- Distractors rest on misconceptions; explain criteria observable; exit ticket tests weightlessness and model limits.
+- Figures legible at 390 px; line styles carry meaning besides colour; workload one lesson.
