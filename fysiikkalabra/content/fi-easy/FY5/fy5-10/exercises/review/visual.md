@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e7aae005573420a3
+CONTENT-HASH: ec5b2fbfbd24a5de
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] fy5-10 10-L2 wavelength order of magnitude, Järkevyys — ranges with a bare ellipsis (16 Hz…20 Hz) read cramped and wrap after "331,5 m/s…" — use an en dash (still open from before).
+- [Minor] solutions.md wavelength order-of-magnitude, Järkevyys (still open) — ranges written with a bare ellipsis ("16 Hz…20 Hz") read cramped — use an en dash.
 
 ## Checked
-- Delta: new common-mistake feedback. Entered every mistake value in preview/fi-easy/fy5-10.html at 390 px: all 22 feedbacks of the set show, no horizontal overflow; opened a crop of one rendered feedback (longest, maths included).
-- Opened fy5-10-open-exercises-L2-1280-10.png (changed Järkevyys sentence on diffraction): wraps cleanly, units upright, no clipping.
-- Figure-description translation is non-visual text (read in the diff).
+- Delta: contact-6, contact-7 (level 1 and 2 cards, including the two-microphone task with its new t column, (t; d) points and shortened answer text).
+- Jousi solution "kierrokset" and pulse graph reading: wrap cleanly, units upright, no clipping.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

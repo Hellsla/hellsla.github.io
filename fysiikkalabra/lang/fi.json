@@ -1749,6 +1749,7 @@
       "takaa": "$\\text{Voimakuvio takaa}$",
       "tarve": "$\\text{Tarvittava kitka}$",
       "lukemat": "$a_\\text{n} = {{an}}\\,\\text{m/s}^2$<br>tarvittava kitka ${{Ft}}\\,\\text{kN}$, lähtökitka ${{Fm}}\\,\\text{kN}$<br>tien kitka $F_\\mu = {{F}}\\,\\text{kN}$, {{tila}}",
+      "lukemat_eipida": "radalla tarvittava kiihtyvyys $\\tfrac{v^2}{r} = {{an}}\\,\\text{m/s}^2$<br>tarvittava kitka ${{Ft}}\\,\\text{kN}$, lähtökitka ${{Fm}}\\,\\text{kN}$<br>tien kitka $F_\\mu = {{F}}\\,\\text{kN}$, {{tila}}",
       "pitaa": "pito riittää",
       "eipida": "pito ei riitä",
       "liukuu": "auto liukuu"
@@ -1812,6 +1813,7 @@
       "t_heiluri": "$\\text{Heiluri}$"
     },
     "fy5-7": {
+      "alusta": "Alusta",
       "kaynnista": "Käynnistä",
       "pysayta": "Tauko",
       "aineisto": "Aineisto",
@@ -1866,6 +1868,7 @@
       "lbl_line_l": "$L = {{L}}\\,\\text{cm}$"
     },
     "fy5-11": {
+      "alusta": "Alusta",
       "kaynnista": "Käynnistä",
       "pysayta": "Tauko",
       "tilanne": "Tilanne",
@@ -1920,6 +1923,8 @@
       "lbl_p": "$\\text{kohta } P$"
     },
     "fy5-13": {
+      "tauko": "Tauko",
+      "kaynnista": "Käynnistä",
       "tilanne": "Tilanne",
       "kieli": "kieli, päät kiinni",
       "avoin": "putki, päät auki",
@@ -1937,6 +1942,8 @@
       "lbl_kupu": "$\\text{K}$"
     },
     "fy5-14": {
+      "tauko": "Tauko",
+      "kaynnista": "Käynnistä",
       "tilanne": "Tilanne",
       "lahde": "lähde liikkuu",
       "kuulija": "kuulijat liikkuvat",
@@ -1959,6 +1966,8 @@
       "lbl_rowB": "$f_\\text{B}$"
     },
     "fy5-15": {
+      "tauko": "Tauko",
+      "kaynnista": "Käynnistä",
       "teho": "Yhden kaiuttimen ääniteho $P = {{P}}\\,\\text{mW}$",
       "kaiuttimia": "Kaiuttimia",
       "n1": "1 kaiutin",

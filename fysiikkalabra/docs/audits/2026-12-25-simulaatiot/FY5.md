@@ -410,3 +410,79 @@ Liukusäätimestä alue ja askel, valikosta vaihtoehtojen määrä. Testit: `tes
 | fy5-13 Seisova aalto: solmut, kuvut ja ominaistaajuudet | Tilanne (3) · Taajuus f 50…700 (askel 5) · Pituus L 0,4…1,5 (askel 0,05) · Aallon nopeus kielessä v 60…300 (askel 5) · Nopeus (3) | $\lambda$, $A$ | A(f), pisteet jäävät | koe-1: f → A, solmut, lambda; koe-2: f → A, solmut, kuvut; koe-3: f → A, solmut, kuvut | Kopioi taulukko; CSV (ei kytketty) | on | 41 väitettä |
 | fy5-14 Ääni aaltona: korkeus, sointiväri ja Dopplerin ilmiö | Tilanne (2) · Lähteen taajuus f₀ 200…800 (askel 10) · Lähteen nopeus v_L 0…150 (askel 2) · Nopeus (3) | $f_\text{A}$, $\lambda_\text{A}$, $f_\text{B}$, $\lambda_\text{B}$ | taajuusjana | koe-1: u → fA, fB, lamA; koe-2: u → fA, fB, lamA | Kopioi taulukko; CSV (ei kytketty) | on | 36 väitettä |
 | fy5-15 Intensiteetti ja desibeliasteikko | Yhden kaiuttimen ääniteho P 1…100 (askel 1) · Kaiuttimia (4) · Etäisyys r 1…20 (askel 0,5) · Nopeus (3) | $P_\text{kok}$, $A$, $I$, $L$ | L(r) | koe-1: r → ImW, L; koe-2: N → ImW, L | Kopioi taulukko; CSV (ei kytketty) | on | 33 väitettä |
+
+## Korjattu (claude/sim-fy5)
+
+Päätökset B 815, B 820 ja B 1038–B 1041. Jokaisella näkyvällä korjauksella on kuvapari `fy5/<nimi>-nyt.png` ja `-uusi.png` (1280 px, suomi). Uudet väitteet tiedostoissa `tests/sims/<id>.json` kaatuvat vanhalla koodilla ja menevät läpi uudella.
+
+| Havainto | Tila | Testi | Kuva |
+|---|---|---|---|
+| fy5-4 P0, liukuvan auton a_n | korjattu B 1041:n mukaan: lukema ja sarake ovat edelleen v²/r, nimenä "radalla tarvittava"; μ0 g mainitaan calc-kohdassa | fy5-4: lukema pito pettäessä ja pitäessä, sarakkeen nimi | fy5-4-liukuu, fy5-4-taulukko |
+| fy5-1 otsikko napin alla | korjattu | nimiöt eivät leikkaa nappia | fy5-1-otsikko |
+| fy5-2 punainen pallo | korjattu koodissa (viiva ja pallo myös kaatuneena) | x_pp kaatuneessa tilassa | fy5-2-kaatuu |
+| fy5-3 nopeusnuolen alaraja | korjattu | pituus / v sama säteillä 0,5 ja 1,0 | fy5-3-nuoli-r05 |
+| fy5-6 F/m Kuun etäisyydellä | korjattu (viisi desimaalia, kun alle 0,01) | 0,00270 | fy5-6-kuu |
+| fy5-7 eri hetket | korjattu | mittaus ja malli samalta hetkeltä | fy5-7-alusta |
+| fy5-7, fy5-11 Alusta | lisätty | Alusta → t = 0 | fy5-7-alusta, fy5-11-alusta |
+| fy5-13, 14, 15 Tauko | lisätty | Tauko pysäyttää, Käynnistä jatkaa | fy5-1x-tauko |
+| fy5-9 heilurin nuolet | korjattu mittakaavalla, ei katkaisua eikä tekstimuutosta | sama px/arvo 20° ja 60° | fy5-9-heiluri |
+| fy5-9 voimanuoli F (B 815, B 820) | siirretty kappaleen pintaan; nuoli lyhyempi ja seinä–kappale-väli leveämpi | veto alkaa pinnasta, työntö päättyy siihen | fy5-9-veto, fy5-9-tyonto |
+| fy5-9 n napin alla | korjattu | nimiö ei leikkaa nappia | fy5-9-veto |
+| Energiavärit (B 1039): fy5-8, fy5-9 ja niiden teoriakuvat | E_k oranssi (teksti #b84700), E_p vihreä, E harmaa | pikselivärit | fy5-8-energia, fy5-8-kuva-pinta-ala, fy5-9-kuva-energia |
+| fy5-10 nopeuden tunnus | korjattu | `\overline{v}` | fy5-10-v |
+| fy5-11 aallon vauhti | korjattu koodissa: 1,67 cm/s kaikilla λ | vauhti λ = 1 ja 3 cm | ei pysäytyskuvassa näkyvä |
+| Avoin tehtävä fy5-9 (B 1038) | lisätty `avoin-1`, koe 5:n jälkeen; T:t laskettu `lesson-answers.py`:ssä | `scripts/inquiry.py`, `test_inquiry.py` | fy5-9-avoin-tehtava-uusi |
+| Muut NYT/UUSI-tekstit (fy5-1, 2, 3, 4, 6, 8) | tehty | | |
+| Palautesanat (B 1040) | tehty kaikissa FY5-luvuissa, kolme kieltä | | |
+| Ei tehty: fy5-11 θ:n tiheämpi jako, fy5-12 mittausviivan väri (P2, ei listalla), B 1037 (oranssin tekstin väri fy5-4:ssä), "Jatka"/"Käynnistä" | | | |
+
+Huom: B 1041 ja alkuperäinen ohje ("näytä todellinen kiihtyvyys") ovat ristiriidassa; noudatettiin B 1041:tä.
+
+### Tekstit NYT/UUSI
+
+Uudet tai muuttuneet näkyvät tekstit. en ja fi-easy vastaavat suomea.
+
+**Simulaatiot (lang/*.json, sims.fy5-*)**
+
+- fy5-4 `lukemat_eipida`, UUSI: "radalla tarvittava kiihtyvyys $\tfrac{v^2}{r} = …\,\text{m/s}^2$" (en "acceleration needed to follow the path …"). NYT: "$a_\text{n} = …$".
+- fy5-7, fy5-11: UUSI painike "Alusta" (en "Reset").
+- fy5-13, 14, 15: UUSI painikkeet "Tauko" / "Käynnistä" (en "Pause" / "Start").
+
+**fy5-4**
+
+- Sarake NYT: "$a_\text{n}$ (m/s²)" UUSI: "radalla tarvittava $a_\text{n}$ (m/s²)" (en "$a_\text{n}$ needed to follow the path (m/s²)").
+- Calc NYT: "…muuten $F_\mu = \mu_0 mg$, ja auto liukuu radalta." UUSI: "…muuten $F_\mu = \mu_0 mg$, ja auto kaartaa loivemmin kuin rata. Juuri rajan yläpuolella, esimerkiksi nopeudella $20\,\text{m/s}$, ero on niin pieni, että auto pysyy vielä asfaltilla. Liukuvan auton kiihtyvyys on $\tfrac{F_\mu}{m} = \mu_0 g$."
+- Ennuste 2, palaute NYT: "Kitka osoittaa yhä kohti keskipistettä mutta ei riitä kääntämään autoa radan tahtiin." UUSI: "Mallissa kitka on yhä kohtisuorassa nopeutta vastaan, kaarteen sisäpuolelle päin, mutta ei riitä kääntämään autoa radan tahtiin."
+
+**fy5-1, 2, 3, 6, 8**
+
+- fy5-1 NYT: "Mutteri siis todella vaatii tietyn momentin." UUSI: "Mallin mutteri vaatii siis tietyn momentin, ei tiettyä voimaa."
+- fy5-2 UUSI (lisäys): "Kokonaisiksi pyöristettyjen lukemien summa voi poiketa nollasta $1\,\text{Nm}$:n."
+- fy5-3 UUSI (calc, lisäys): "Katkeamisen jälkeen $\overline{v}_1$ on aikaisintaan katkeamishetken nopeus, joten muutos on heti nolla."
+- fy5-6 NYT: "($8{,}69\,\text{N}$, $8{,}69\,\text{kN}$, $3{,}65\,\text{MN}$)" UUSI: "(noin $8{,}7\,\text{N}$, $8{,}7\,\text{kN}$ ja $3{,}65\,\text{MN}$)".
+- fy5-6 UUSI (model, lisäys): "Kuun etäisyydellä Maa on piirretty selvyyden vuoksi suuremmaksi kuin mittakaavassa."
+- fy5-8 NYT: "Jousen C pisteet asettuvat kuvaajassa jyrkimmälle suoralle." UUSI: "Jousen C piste on kuvaajassa korkeimmalla, joten origosta siihen piirretty suora on jyrkin."
+- fy5-8 teoriakuvan kuvaus NYT: "väritetty oranssiksi" UUSI: "väritetty vihreäksi".
+
+**Simulaation lukemat (B 1040)**
+
+- fy5-1, 4, 8 johtopäätös NYT: "Selitä mittaustesi avulla" UUSI: "Selitä simulaation lukemien avulla" (en "Using the readings of the simulation").
+- fy5-1, 4, 8 reflektio NYT: "Vertaa ennusteitasi mittauksiin" UUSI: "Vertaa ennusteitasi simulaation lukemiin".
+- fy5-3 koe 1 NYT: "Tee mittaus eri katkaisukohdissa" UUSI: "Toista eri katkaisukohdissa"; fy5-1 selkokieli NYT: "Tee mittaus ainakin etäisyyksillä" UUSI: "Toista ainakin etäisyyksillä".
+- Ennallaan: painikkeen nimi "Kirjaa mittaus", lauseet "arvoja, eivät mittauksia", fy5-7:n "simuloitu mittaus" (nimetty simuloiduksi aineistoksi) ja oikeita mittauksia käsittelevät tehtävät.
+
+**Palautteet (B 1040), kaikki FY5-luvut**
+
+- NYT: "Mallin arvot tukevat tätä" UUSI: "Mallissa käy juuri näin" (en "The values of the model support this" / "The model's values support this" → "This is exactly what happens in the model").
+- NYT: "Mallin arvot kumoavat tämän", "näyttävät päinvastaista", "osoittavat tämän vääräksi", "näyttävät, että tämä on väärin" UUSI: "Mallissa käy toisin" (kiinteä pää: "Mallissa käy kiinteällä päällä toisin"); en "refute / contradict / disprove / rule out / show the opposite" → "In the model, something different happens".
+
+**Avoin tehtävä fy5-9 (UUSI)**
+
+Otsikko "Suunnittele oma koe"; tehtävä ja mallivastaus sanasta sanaan kuten yllä kohdassa Ehdotus. en ja fi-easy on käännetty (`content/{en,fi-easy}/FY5/fy5-9/inquiry.json`). Arviointikriteerit ovat uutta tekstiä:
+
+1. Vastaus sisältää ennusteen, yhden muutettavan suureen ja ne suureet, jotka pidetään samoina.
+2. Vastauksessa on jaksonajat kolmella eri arvolla.
+3. Vastaus vertaa tulosta ennusteeseen ja kertoo, miten jaksonaika riippuu valitusta suureesta.
+4. Vastaus ehdottaa, miten tuloksen voisi tarkistaa oikealla jousella.
+
+Opettaja: kuvat (B 1039) ja tekstit (B 1040) on tarkoitettu katsottaviksi ennen julkaisua. Sim-, kieli- ja sisältömuutokset vanhentavat lukujen katselmoinnit; katselmointeja ei ajettu.

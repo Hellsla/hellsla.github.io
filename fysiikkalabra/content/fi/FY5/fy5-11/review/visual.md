@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 02c8d808a1a711b1
+CONTENT-HASH: b41fdbace95f7429
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] figure "koysi" — the v-bar labels sit very close to the arrowheads (fixed end "ennen", free end "jälkeen"), without touching; uneven against the other two — next time the picture or label is redrawn, give all four the same gap.
-- [Minor] figure "koysi" — "ennen" and "jälkeen" start about 6–8 viewBox units from the left edge and the divider, under the 12-unit margin; nothing is clipped — widen the margin when the figure is redrawn.
+- [Minor] lesson.md diffraction photo caption — weakening is said three times (”heikkenee sivuille päin”, ”on … paljon heikompi”, ”Aalto heikkenee, kun …”) — drop the sentence ”Aalto heikkenee, kun se etenee ja kääntyy sivuille.”
 
 ## Checked
-- Delta: own captures of figure "koysi" from the current preview page (fi) at 360, 390 and 1280 px; 2x enlargement of fi 360.
-- All four v-bar labels clear of the arrowheads; "ennen"/"jälkeen" clear of arrows, divider and edge; no page overflow, KaTeX or script errors.
+- batch delta review: fig-1–7, fig-row, sim-390, sim-t25/50/100-390, theory-1280-2 (diffraction text, photo, caption); feedback and task texts read from diff.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

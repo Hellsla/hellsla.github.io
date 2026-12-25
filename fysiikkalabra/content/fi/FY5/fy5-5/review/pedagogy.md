@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a18c4c8cff197de4
+CONTENT-HASH: 658fe20990412322
 
 ## Blocking
 
 ## Polish
-- inquiry.json:438 (koe-2) — the experiment that tests Ennuste 2, and the conclusion that needs it, sit inside the closed "Lisää tutkittavaa" box (capture #20); mark koe-2 `"core": true` so it stays in view beside Koe 1.
+- content/fi/FY5/fy5-5/inquiry.json:166 (koe-2) — unchanged from the previous report: the experiment that tests Ennuste 2, needed by the conclusion, sits in the closed "Lisää tutkittavaa" box; mark koe-2 `"core": true`.
 
 ## Checked
-- Opening question (does the apple pull the Earth, why does the Earth not move) is left to the student, then answered by Koe 1, the theory and the reflection.
-- Koe 1 and Koe 2 can refute every wrong option of the two predictions; each lock and variable is controlled.
-- Slot goals covered (law, equal forces, field strength, role in structure formation); the field section is clearly marked Syventävä.
-- Figures sit by their paragraphs and are legible at 390 px; the force arrows are equal where the text says so.
-- Worked example is staged 7/7, symbolic first, with an order-of-magnitude check.
-- Transfer task asks for a new quantity (height for half the force), with hints and two recognisable mistakes.
-- Checks and exit ticket test mass against weight, proportionality and the structure argument with observable criteria.
-- Simulation at 390 and 1280 px: arrows, scales, readout and controls readable.
+- Prediction feedback now opens with "Mallissa käy toisin" / "Mallissa käy juuri näin": clear Finnish, still calls the numbers model values, and the repair of each misconception is unchanged.
+- The conclusion prompt now asks whether the numbers are model values or measurements, which the existing fourth criterion and model answer assess: prompt and self-assessment are aligned.
+- No prediction is disclosed earlier than before; lesson.md changes are approved figures only.

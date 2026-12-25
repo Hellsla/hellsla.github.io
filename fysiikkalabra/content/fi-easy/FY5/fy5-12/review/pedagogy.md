@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9ec1f2c7ef8c63ce
+CONTENT-HASH: c3e0a2b09a01784c
 
 ## Blocking
 
 ## Polish
-- inquiry.json:111 (howto) — the simulation now shows sliders for the line distance L and the phase difference of the sources, which the howto does not mention; the phase slider goes beyond the slot (sources in phase). — Add one sentence, e.g. "Voit muuttaa myös viivan etäisyyttä L ja lähteiden vaihe-eroa. Tässä luvussa lähteet ovat samassa vaiheessa."
+- content/fi-easy/FY5/fy5-12/lesson.md:18 — "Kun samalla puolella narua olevat pulssit ovat päällekkäin" on raskas rakenne selkeäkielelle. — "Jos pulssit ovat samalla puolella narua, ne vahvistavat toisiaan. Kun ne ovat päällekkäin, naru poikkeaa hetken kaksi kertaa niin paljon kuin yhden pulssin takia."
 
 ## Checked
-- Learning path, goals and opening question: answered through superposition and path difference; one lesson of work.
-- Predictions precede the evidence; experiment values match the feedback and model answer (preview: AP 2.0 / 0.09 / 2.0 / 0.06 / 2.0 mm; koe-2 2.0 / 2.0 / 0 mm).
-- Variable control: Alkutila resets L and phase difference and locks them, so changed sliders cannot spoil an experiment.
-- Figures beside their text and legible at 390 and 1280 px; worked example in seven stages.
-- Sim at 390 and 1280 px: nothing clipped, readout understandable, extra text behind closed boxes.
-- Checks and exit ticket test concepts with misconception-based distractors; solutions complete.
-- Selkeä suomi: short sentences, terms explained, five key concepts.
+- Delta read from the fi-easy files against fa8c18855c (last earlier report).
+- Photo caption now explains the nodal lines where it names them.
+- Etsi virhe stem ("Päättelyssä on virhe. Missä se on?") is clear and discloses nothing beyond the task type.
+- The note on unsigned Δs sits in the closed calculation box and is consistent with the definition of matkaero.
+- Summary bullet split, "Lähimmät", option feedback and the loudspeaker model answer are clear and physically consistent.

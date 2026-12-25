@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 71338a3df1f75cbd
+CONTENT-HASH: b59961a28d747a85
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] hero (intro-1280) — the outer child stands clearly inside the rim (about three quarters of the radius), so "reunalla" reads weakly — move the child nearer the edge.
+- [Minor] inquiry.json sim `calc` — ”Katkeamisen jälkeen $\overline{v}_1$ on aikaisintaan katkeamishetken nopeus, joten muutos on heti nolla” is hard to follow — ”Katkeamisen jälkeen $\overline{v}_1$:ksi ei oteta katkeamista edeltävää nopeutta, joten $\Delta\overline{v}$ on heti nolla.”
 
 ## Checked
-- Delta review. Captures were current (stamp matches the hash); figure captures opened as per-lesson montages at native 390 px; Pohjatiedot (prior) opened and read at 390 px.
-- fig-1..13, intro-1280.
-- New hero and both changed descriptions match what is shown; no arrows left over.
+- batch delta review: fig-1–13, fig-row, sim-390, sim-t25/50/100-390, theory-1280-1/2; reworded feedback and prompts read from diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

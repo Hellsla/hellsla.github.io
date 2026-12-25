@@ -159,9 +159,10 @@ new p5((p) => {
     p.noFill(); p.stroke(138, 150, 163); p.strokeWeight(2 * sk); p.circle(X(now.x), Y(now.y), 12 * sk);
     p.stroke(255, 255, 255, 140); p.strokeWeight(1.2 * sk); p.arc(qx, qy, 16 * sk, 16 * sk, Math.PI * 1.1, Math.PI * 1.45);
     if (phase !== 'loppu') {
-      const sp = Math.hypot(now.vx, now.vy), len = Math.max(14 * sk, sp * A), ux = now.vx / sp, uy = -now.vy / sp;
+      const sp = Math.hypot(now.vx, now.vy), len = sp * A, ux = now.vx / sp, uy = -now.vy / sp;
       const x0 = X(now.x) + ux * 11 * sk, y0 = Y(now.y) + uy * 11 * sk;
       vArrow(x0, y0, ux * len, uy * len, BLUE, 3.5 * sk, false, true);
+      window.simState.vPx = len;                                       // the drawn length (px): to scale with v
       const lx = Math.min(pw - fh, Math.max(fh, x0 + ux * (len + fh * 0.9))), ly = Math.min(ph - 4, Math.max(fh * 1.2, y0 + uy * (len + fh * 0.9) + fh * 0.36));
       lab('$\\overline{v}$', lx, ly, 'c', BLUE);
     }

@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: bc895e62d2a2b311
+CONTENT-HASH: 95cf2d7cf05c3b80
 
 ## Blocking
-none
+None.
 
 ## Polish
-none
+None.
 
 ## Checked
-- Delta: three solution wording fixes (L1-08, L3 data task) are correct English, meaning unchanged.
-- Teacher-approved texts and drawings not judged; no captures.
+- Delta: L3-01 solutions now use m_M in the second-root equation, the same symbol as in Given and Formula.
+- No m_K remains in the solutions or exercises.
+- The sentence still explains why the second root is rejected.

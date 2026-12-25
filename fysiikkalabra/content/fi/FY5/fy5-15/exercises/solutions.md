@@ -45,7 +45,7 @@
 **Kaava:** $$\begin{aligned} L_2 - L_1 &= 10\,\text{dB} \cdot \lg \dfrac{I_2}{I_0} - 10\,\text{dB} \cdot \lg \dfrac{I_1}{I_0} \\ &= 10\,\text{dB} \cdot \lg \dfrac{I_2}{I_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita: suhde on paljas luku.
 **Sijoitus:** $L_2 - L_1 = 10\,\text{dB} \cdot \lg 100 = 10\,\text{dB} \cdot 2 = 20\,\text{dB}$
-**Vastaus:** $20\,\text{dB}$; kerroin $100$ on tarkka, joten tulos on tarkka.
+**Vastaus:** $20\,\text{dB}$. Kerroin $100$ on tarkka, joten tulos on tarkka.
 **Järkevyys:** Satakertaistus on kaksi peräkkäistä kymmenkertaistusta, ja kumpikin lisää tasoa $10\,\text{dB}$: $10\,\text{dB} + 10\,\text{dB} = 20\,\text{dB}$. Taso kasvaa $20\,\text{dB}$, ei satakertaiseksi: desibeliasteikko on logaritminen.
 
 ## fy5-15-L2-01
@@ -85,7 +85,7 @@
 **Kaava:** $$\begin{aligned} I &= N I_1 \\ L - L_1 &= 10\,\text{dB} \cdot \lg \dfrac{I}{I_1} \\ &= 10\,\text{dB} \cdot \lg N \\ \lg N &= \dfrac{L - L_1}{10\,\text{dB}} \\ N &= 10^{\,(L - L_1)/(10\,\text{dB})} \end{aligned}$$
 **Muunnokset:** Ei tarvita: tasot ovat desibeleinä, ja desibelit supistuvat.
 **Sijoitus:** $N = 10^{\,(91\,\text{dB} - 85\,\text{dB})/(10\,\text{dB})} = 10^{0{,}6} = 3{,}98$
-**Vastaus:** $4$ sahaa; lukumäärä on kokonaisluku, ja $3{,}98$ pyöristyy siihen, koska tasot on annettu kokonaisina desibeleinä.
+**Vastaus:** $4$ sahaa. Lukumäärä on kokonaisluku, ja $3{,}98$ pyöristyy siihen, koska tasot on annettu kokonaisina desibeleinä.
 **Järkevyys:** Kaksi sahaa nostaisi tasoa $3\,\text{dB}$ ja neljä $6\,\text{dB}$, eli $85\,\text{dB} + 6\,\text{dB} = 91\,\text{dB}$. Tämä vastaa annettua tasoa, joten neljä sahaa on oikea määrä.
 
 ## fy5-15-L2-08
@@ -144,7 +144,7 @@ Kuulokynnys $I_0$ on kuitenkin sovittu vertailuarvo: kuulokynnys vaihtelee ihmis
 
 - sanon, että intensiteetti on aina positiivinen ja negatiivinen taso tarkoittaa intensiteettiä, joka on pienempi kuin kuulokynnys $I_0$
 - lasken tai arvioin intensiteetin tasosta $-5\,\text{dB}$ potenssina $10^{-0{,}5}$
-- sanon, että kuulokynnys riippuu ihmisestä ja taajuudesta, joten tuulettimen kuulee vain herkimmillä kuulijoilla ja taajuuksilla.
+- sanon, että kuulokynnys riippuu ihmisestä ja taajuudesta, joten tuulettimen voivat kuulla vain herkimmät kuulijat herkimmillä taajuuksilla.
 
 ## fy5-15-L1-06
 **Kysytty:** mitä intensiteettitaso $0\,\text{dB}$ tarkoittaa
@@ -249,7 +249,7 @@ r &= \sqrt{\dfrac{0{,}3945\,\text{W}}{4\pi \cdot 3{,}162 \cdot 10^{-7}\,\text{W/
 **Vastaus:** Kohdan b) tulos on $3{,}2 \cdot 10^{2}\,\text{m}$, kaksi merkitsevää numeroa, koska raja-arvo $55\,\text{dB}$ on annettu täysinä desibeleinä ja $\pm 0{,}5\,\text{dB}$ muuttaa etäisyyttä välillä $297\,\text{m}$–$334\,\text{m}$. Tulos $315\,\text{m}$ pyöristetään ylöspäin, turvalliselle puolelle, koska $55\,\text{dB}$ on raja-arvo. Kohdan a) ääniteho on noin $0{,}39\,\text{W}$.
 **Järkevyys:** Taso laskee $6{,}0\,\text{dB}$ jokaisella etäisyyden kaksinkertaistumisella. Tasosta $72{,}6\,\text{dB}$ kohdassa $40\,\text{m}$ tasoon $55\,\text{dB}$ on noin $17{,}6\,\text{dB}$ eli noin $2{,}9$ kaksinkertaistumista, joten etäisyys on noin $40\,\text{m} \cdot 2^{2{,}9} \approx 300\,\text{m}$, mikä sopii tulokseen $3{,}2 \cdot 10^{2}\,\text{m}$. **Perustelu (kohta c):** Yksittäinen lukema sisältää mittausvirhettä: tehoarviot vaihtelevat välillä $0{,}366\,\text{W}$–$0{,}428\,\text{W}$, joten keskiarvo tasoittaa virheen.
 
-Pitkällä matkalla ilman ääntä vaimentavan vaikutuksen, maan ja kasvillisuuden vaimennuksen, tuulen ja lämpötilakerrosten sekä rakennusten heijastusten takia todellinen taso voi poiketa mallista, koska malli ei sisällä niitä; todellinen taso voi olla pienempi tai suurempi kuin malli ennustaa (ilman ja maan vaimennus pienentää sitä yleensä, heijastukset suurentavat), joten tulos $3{,}2 \cdot 10^{2}\,\text{m}$ on arvio.
+Pitkällä matkalla ilmassa tapahtuvan vaimenemisen, maan ja kasvillisuuden vaimennuksen, tuulen ja lämpötilakerrosten sekä rakennusten heijastusten takia todellinen taso voi poiketa mallista, koska malli ei sisällä niitä; todellinen taso voi olla pienempi tai suurempi kuin malli ennustaa (ilman ja maan vaimennus pienentää sitä yleensä, heijastukset suurentavat), joten tulos $3{,}2 \cdot 10^{2}\,\text{m}$ on arvio.
 
 ## fy5-15-L3-05
 **Annettu:** kitaravahvistimen teho $P_1 = 0{,}20\,\text{W}$, rumpusetin taso $L_2 = 90\,\text{dB}$ etäisyydellä $r_2 = 2{,}0\,\text{m}$, kuuntelijan etäisyys $r = 8{,}0\,\text{m}$, tavoitetaso $L_\text{raja} = 70\,\text{dB}$ ja $I_0 = 1{,}0 \cdot 10^{-12}\,\text{W/m}^2$; lähteet ovat samassa paikassa, riippumattomia ja pistemäisiä
@@ -333,7 +333,7 @@ $$\begin{aligned} I &\approx \dfrac{10^{-3}\,\text{W}}{10^{3}\,\text{m}^2} \\ &=
 
 $$\begin{aligned} I &= \dfrac{P}{4\pi r^2} \\ &= \dfrac{1{,}0\cdot10^{-3}\,\text{W}}{4\pi \cdot (10\,\text{m})^2} \\ &= 7{,}96\cdot10^{-7}\,\text{W/m}^2 \end{aligned}$$
 
-Kerroin $7{,}96$ on yli $3$, joten luku on lähempänä potenssia $10^{-6}$ kuin potenssia $10^{-7}$ ja suuruusluokka on $10^{-6}\,\text{W/m}^2$.
+Kerroin $7{,}96$ on yli noin $3$ (raja on $\sqrt{10} \approx 3{,}2$, luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten luku on lähempänä potenssia $10^{-6}$ kuin potenssia $10^{-7}$ ja suuruusluokka on $10^{-6}\,\text{W/m}^2$.
 
 **Vastaus:** $10^{-6}\,\text{W/m}^2$; perustelu: teho leviää pallopinnalle, $I = P/(4\pi r^2)$, ja etäisyys sijoitetaan metreinä.
 

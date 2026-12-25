@@ -87,19 +87,19 @@
         {
           "text": "Almost $0\\,\\text{mm}$: the water at point P stays almost at rest.",
           "correct": true,
-          "feedback": "The model's values support this: at $x = 1.4\\,\\text{cm}$ the path difference is $0.97\\,\\text{cm}$ and the amplitude only $0.1\\,\\text{mm}$, and at $x = 0$ the path difference is $0$ and the amplitude $2.0\\,\\text{mm}$. With a path difference of half a wavelength the wave from farther away lags by half a period, so a crest meets a trough and the waves cancel."
+          "feedback": "This is exactly what happens in the model: at $x = 1.4\\,\\text{cm}$ the path difference is $0.97\\,\\text{cm}$ and the amplitude only $0.1\\,\\text{mm}$, and at $x = 0$ the path difference is $0$ and the amplitude $2.0\\,\\text{mm}$. With a path difference of half a wavelength the wave from farther away lags by half a period, so a crest meets a trough and the waves cancel."
         },
         {
           "text": "$2.0\\,\\text{mm}$: two waves together make a vibration twice as large.",
-          "feedback": "The model's values rule this out: an amplitude of $2.0\\,\\text{mm}$ arises only where the path difference is $0$ or a whole wavelength, for example at $x = 0$. Where the path difference is about $1.0\\,\\text{cm}$, half a wavelength, the amplitude is only $0.1\\,\\text{mm}$, because a crest of one wave arrives at the same time as a trough of the other."
+          "feedback": "In the model, something different happens: an amplitude of $2.0\\,\\text{mm}$ arises only where the path difference is $0$ or a whole wavelength, for example at $x = 0$. Where the path difference is about $1.0\\,\\text{cm}$, half a wavelength, the amplitude is only $0.1\\,\\text{mm}$, because a crest of one wave arrives at the same time as a trough of the other."
         },
         {
           "text": "$1.0\\,\\text{mm}$: the nearer wave arrives first, and only it has an effect.",
-          "feedback": "The model's values rule this out: with a path difference of $0.97\\,\\text{cm}$ the amplitude is $0.1\\,\\text{mm}$, not $1.0\\,\\text{mm}$. When the sources vibrate continuously, the waves of both are at point P all the time, and their displacements are added. The path difference decides only in what phase they arrive."
+          "feedback": "In the model, something different happens: with a path difference of $0.97\\,\\text{cm}$ the amplitude is $0.1\\,\\text{mm}$, not $1.0\\,\\text{mm}$. When the sources vibrate continuously, the waves of both are at point P all the time, and their displacements are added. The path difference decides only in what phase they arrive."
         },
         {
           "text": "It varies with time between zero and $2.0\\,\\text{mm}$.",
-          "feedback": "The model's values rule this out: the amplitude at point P is the same all the time, about $0.1\\,\\text{mm}$, when the path difference is about half a wavelength. The path difference and the wavelength stay the same, so the phase difference of the waves does not change, and the interference pattern stays in place."
+          "feedback": "In the model, something different happens: the amplitude at point P is the same all the time, about $0.1\\,\\text{mm}$, when the path difference is about half a wavelength. The path difference and the wavelength stay the same, so the phase difference of the waves does not change, and the interference pattern stays in place."
         }
       ]
     },
@@ -110,7 +110,7 @@
       "text": "Two sources in a ripple tank vibrate at the same frequency. Move point P and see where the water vibrates strongly and where it is almost at rest.",
       "howto": "The picture shows the ripple tank from above: a light spot is a wave crest and a dark one a trough. Adjust the source separation $d$ and the wavelength $\\lambda$. Drag point P in the picture, or move it with the sliders or the arrow keys. On the right (below on a phone) you see the displacement of each wave at point P, the blue $y_1$ from source $S_1$ and the purple $y_2$ from source $S_2$, and their sum in black. The readout gives the distances $s_1$ and $s_2$, the path difference $\\Delta s$, the ratio $\\tfrac{\\Delta s}{\\lambda}$ and the amplitude $A_\\text{P}$ at point P. *Show nodal lines* draws the lines on which the water stays at rest. *Speed* changes only the pace of the animation; the motion is slowed down.",
       "model": "The sources are point-like and vibrate at the same frequency. At the start they are in phase. Each sends out a circular sine wave with an amplitude of $1.0\\,\\text{mm}$. The decrease of the amplitude with distance is ignored, and so are reflections from the edges of the tank and damping. The speed of the wave is $20\\,\\text{cm/s}$. All numbers are model values, not measured ones.",
-      "calc": "The sources are at $(-\\tfrac{d}{2}, 0)$ and $(\\tfrac{d}{2}, 0)$ and point P at $(x, L)$, so $s_1 = \\sqrt{(x + \\tfrac{d}{2})^2 + L^2}$ and $s_2 = \\sqrt{(x - \\tfrac{d}{2})^2 + L^2}$. The frequency is $f = \\tfrac{v}{\\lambda}$. The displacement of each wave is $y_i = A \\sin\\left(2\\pi\\left(f t - \\tfrac{s_i}{\\lambda}\\right)\\right)$, and the displacement of the water is the superposition $y = y_1 + y_2$. If the sources have a phase difference, the wave of source $S_2$ lags by that much. The amplitude $A_\\text{P}$ is the largest value of the sum $|y_1 + y_2|$ over one period, calculated from $360$ moments. The colours of the picture are calculated from the same sum at every point of the tank."
+      "calc": "The sources are at $(-\\tfrac{d}{2}, 0)$ and $(\\tfrac{d}{2}, 0)$ and point P at $(x, L)$, so $s_1 = \\sqrt{(x + \\tfrac{d}{2})^2 + L^2}$ and $s_2 = \\sqrt{(x - \\tfrac{d}{2})^2 + L^2}$. The frequency is $f = \\tfrac{v}{\\lambda}$. The displacement of each wave is $y_i = A \\sin\\left(2\\pi\\left(f t - \\tfrac{s_i}{\\lambda}\\right)\\right)$, and the displacement of the water is the superposition $y = y_1 + y_2$. If the sources have a phase difference, the wave of source $S_2$ lags by that much. The readout $\\Delta s$ is the size of the difference of the distances without a sign: when the phase difference is neither zero nor half a period, the amplitude can differ at $x$ and $-x$ although $\\Delta s$ is the same. The amplitude $A_\\text{P}$ is the largest value of the sum $|y_1 + y_2|$ over one period, calculated from $360$ moments. The colours of the picture are calculated from the same sum at every point of the tank."
     },
     {
       "id": "koe-1",
@@ -309,7 +309,7 @@
       "type": "choice",
       "title": "Find the error",
       "optional": true,
-      "prompt": "Two loudspeakers playing in phase play a sound with a wavelength of $0.80\\,\\text{m}$. A listener is $3.20\\,\\text{m}$ from one loudspeaker and $2.40\\,\\text{m}$ from the other. A student writes: \\\"The path difference is $3.20\\,\\text{m} - 2.40\\,\\text{m} = 0.80\\,\\text{m}$. The sound from farther away has travelled a whole wavelength farther, so it is late and cancels the sound from the nearer loudspeaker. The listener hears a weak sound.\\\" Where is the error?",
+      "prompt": "Two loudspeakers playing in phase play a sound with a wavelength of $0.80\\,\\text{m}$. A listener is $3.20\\,\\text{m}$ from one loudspeaker and $2.40\\,\\text{m}$ from the other. A student writes: “The path difference is $3.20\\,\\text{m} - 2.40\\,\\text{m} = 0.80\\,\\text{m}$. The sound from farther away has travelled a whole wavelength farther, so it is late and cancels the sound from the nearer loudspeaker. The listener hears a weak sound.” The reasoning contains an error. Where is it?",
       "choices": [
         {
           "text": "With a path difference of one wavelength the waves are in phase, so the sound is loud.",

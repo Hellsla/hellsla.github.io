@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 30c6af0739be5b9a
+CONTENT-HASH: ecba366f62d5c474
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md 3-18 Järkevyys (#80 range) — the substitution now gives $3074{,}5\,\text{m/s}$ but the check still multiplies $3075\,\text{m/s}$ — use one value (for science: confirm the rounding).
-- [Minor] figure fy5-3/karuselli (3-10, 3-20; unchanged) — the label $r_\text{B} = 1{,}80\,\text{m}$ and point B cross the circle outline, and the circle looks slightly flattened at top and bottom — widen the viewBox margin and keep the label inside.
-- [Minor] exercises.json 3-12, feedback of $10^{2}$ (unchanged) — "seuraavaan kymmenen potenssiin" — "seuraavaan kymmenpotenssiin".
+- [Minor] solutions.md satellite task (3-18) Järkevyys — the substitution gives $3074{,}5\,\text{m/s}$ but the check multiplies $3075\,\text{m/s}$ — use one value (for science: confirm the rounding).
+- [Minor] figure fy5-3/karuselli (3-10, 3-20; unchanged) — the label $r_\text{B} = 1{,}80\,\text{m}$ crosses the circle outline, and the outline is slightly cut at top and bottom — widen the viewBox margin and keep the label inside.
+- [Minor] exercises.json 3-12, feedback of $10^{2}$ — "seuraavaan kymmenen potenssiin" — "seuraavaan kymmenpotenssiin".
+- [Minor] exercises.json 3-19 task text (unchanged) — straight quotes around the student's solution — use ”…”.
 
 ## Checked
-- Delta. Captures current for this hash.
-- Full size: open-exercises-1280-2, -4, -5, -6, -9, L2-1280-5, -7 (3-7 shortened answer, satellite chain 3074,5, carousel tasks). Layout intact, no clipping in the changed rows.
-- 3-6 model-answer sentence and the new wrong-answer feedback judged from the diff.
+- Delta; standard captures current for this hash.
+- open-exercises L1 -7…-12, L2 -4…-8, L3 -1…-9 (satellite, Kourou, CD, 3-12 estimate, 3-20 wording): layout and maths intact, nothing clipped in changed rows.
+- Core card with solutions open (own element screenshot from preview/, 1280 window): 3-1, 3-6, 3-17 and the record-player task.
+- The corrected pick-in feedback (shown only after a wrong answer) judged from the diff.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

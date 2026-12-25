@@ -213,7 +213,7 @@ new p5((p) => {
     lab('$0$', x0 - 8, yb + fh * 0.36, 'r', fh, MUTED);
     lab('$F\\ (\\text{N})$', x0 + 8, yt - fh * 0.3, 'l', fh, INKC);
     lab('$r\\ (\\text{m})$', x1 - 4, yb - fh * 0.75, 'r', fh, INKC);
-    lab(__('yritykset'), 590, (narrow ? HN.pic : 0) + fh * 1.5, 'r', fh, INKC);
+    lab(__('yritykset'), narrow ? 590 : 560, (narrow ? HN.pic : 0) + fh * 1.5, 'r', fh, INKC);
     for (const q of points) {
       const x = X(q.r), y = Y(q.F);
       const D = Math.max(1, U * 0.9);

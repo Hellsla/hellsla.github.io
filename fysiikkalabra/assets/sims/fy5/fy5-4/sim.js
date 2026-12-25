@@ -83,7 +83,8 @@ new p5((p) => {
     lR.html(__('sade', { r: tx(M.r, 0) }));
     const bt = running ? __('tauko') : __('kaynnista'); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
     const tila = mode !== 'rata' ? __('liukuu') : M.pito ? __('pitaa') : __('eipida');
-    readout.html(__('lukemat', { an: tx(M.an, 2), Ft: tx(M.Ft / 1000, 2), Fm: tx(M.Fmax / 1000, 2), F: tx(M.Fmu / 1000, 2), tila: tila }));
+    // grip fails: v²/r is what the track would need, not the car's acceleration, and the readout says so (B 1041)
+    readout.html(__(M.pito ? 'lukemat' : 'lukemat_eipida', { an: tx(M.an, 2), Ft: tx(M.Ft / 1000, 2), Fm: tx(M.Fmax / 1000, 2), F: tx(M.Fmu / 1000, 2), tila: tila }));
     window.simState = state(M, null);
     U = narrow ? 0.9 * k : Math.max(1, k * 0.8);
     const fh = Math.round((narrow ? 15 : 13) * k);

@@ -176,7 +176,7 @@ Suhde on $\tfrac{d_\text{B}}{d_\text{A}} = \tfrac{24{,}0\,\text{s}}{8{,}0\,\text
 **Periaate:** Pulssi kulkee anturista levylle ja takaisin, joten kulkuaikana se etenee matkan $2L$ tasaisella nopeudella. Jokaisesta mittauksesta saadaan oma nopeus, ja mittausten satunnaisvaihtelua tasataan ottamalla niiden keskiarvo.
 **Kaava:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= 2L \\ v_i &= \dfrac{2L_i}{t_i} \\ v_\text{ka} &= \dfrac{v_1 + v_2 + v_3 + v_4}{4} \end{aligned}$$
 **Muunnokset:** $L = 0{,}200$; $0{,}300$; $0{,}400$ ja $0{,}500\,\text{m}$; $t = 270 \cdot 10^{-6}\,\text{s}$ jne.
-**Sijoitus:** $v_1 = \dfrac{2 \cdot 0{,}200\,\text{m}}{270 \cdot 10^{-6}\,\text{s}} = 1481\,\text{m/s}$, $v_2 = 1474\,\text{m/s}$, $v_3 = 1481\,\text{m/s}$ ja $v_4 = 1477\,\text{m/s}$. Summa on $5914\,\text{m/s}$, joten $v_\text{ka} = 5914\,\text{m/s} : 4 = 1478{,}6\,\text{m/s}$.
+**Sijoitus:** $v_1 = \dfrac{2 \cdot 0{,}200\,\text{m}}{270 \cdot 10^{-6}\,\text{s}} = 1481{,}5\,\text{m/s}$, $v_2 = 1474{,}2\,\text{m/s}$, $v_3 = 1481{,}5\,\text{m/s}$ ja $v_4 = 1477{,}1\,\text{m/s}$. Summa on $5914{,}3\,\text{m/s}$, joten $v_\text{ka} = 5914{,}3\,\text{m/s} : 4 = 1478{,}6\,\text{m/s}$.
 **Vastaus:** $1480\,\text{m/s}$, kolme merkitsevää numeroa kuten kulkuajoissa. Yksittäiset nopeudet poikkeavat keskiarvosta enintään $0{,}5\,\%$.
 **Järkevyys:** Luvun mukaan ääni etenee vedessä noin $1400\text{–}1500\,\text{m/s}$, ja tulos on tällä välillä. Pitkä etäisyys ja pitkä aika kasvavat samassa suhteessa, joten nopeus pysyy likimain samana kaikilla riveillä, kuten tasaisella nopeudella pitääkin.
 
@@ -212,7 +212,7 @@ $$. Tarkistus: P-aallon kulkuaika on $134{,}4\,\text{km} : 6{,}0\,\text{km/s} = 
 **Muunnokset:** $s_1 = 300\,000\,\text{m}$, $s_2 = 100\,000\,\text{m}$ ja $s_3 = 20\,000\,\text{m}$; lopuksi $1\,\text{min} = 60\,\text{s}$.
 **Sijoitus:** Nopeudet ovat $v_1 = \sqrt{9{,}81 \cdot 4000}\,\text{m/s} = 198{,}1\,\text{m/s}$, $v_2 = 99{,}05\,\text{m/s}$ ja $v_3 = 22{,}15\,\text{m/s}$. Kulkuajat ovat $t_1 = 300\,000\,\text{m} : 198{,}1\,\text{m/s} = 1514\,\text{s}$, $t_2 = 1010\,\text{s}$ ja $t_3 = 903\,\text{s}$. Summa on $3427\,\text{s}$, joten $t = 3427\,\text{s} : 60\,\text{s/min} = 57{,}1\,\text{min}$.
 **Vastaus:** $57\,\text{min}$, kaksi merkitsevää numeroa kuten syvyyksissä ja osuuksien pituuksissa.
-**Järkevyys:** Koko matka on $420\,\text{km}$, joten keskinopeus on $$420\,000\,\text{m} : 3427\,\text{s} = 123\,\text{m/s}$$. Se on pienemmän ($22\,\text{m/s}$) ja suurimman ($198\,\text{m/s}$) nopeuden välissä ja lähempänä suuria nopeuksia, koska pisin osuus on syvää vettä.
+**Järkevyys:** Koko matka on $420\,\text{km}$, joten keskinopeus on $$420\,000\,\text{m} : 3427\,\text{s} = 123\,\text{m/s}$$. Se on pienimmän ($22\,\text{m/s}$) ja suurimman ($198\,\text{m/s}$) nopeuden välissä ja lähempänä suuria nopeuksia, koska pisin osuus on syvää vettä.
 **Perustelu b-kohtaan:** Osuus 3 on $15$ kertaa lyhyempi kuin osuus 1, mutta nopeus siellä on vain $22{,}15\,\text{m/s}$ eli noin $9$ kertaa pienempi kuin $198{,}1\,\text{m/s}$. Kulkuaika $903\,\text{s}$ on siksi $903\,\text{s} : 1514\,\text{s} = 0{,}60$ eli yli puolet osuuden 1 ajasta. Kaava käy viimeisellä osuudella, koska aallonpituus on yli $10\,\text{km}$ eli paljon suurempi kuin syvyys $50\,\text{m}$.
 
 ## fy5-17-L1-09

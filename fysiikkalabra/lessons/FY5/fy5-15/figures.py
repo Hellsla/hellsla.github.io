@@ -83,7 +83,7 @@ def kuvaaja():
     """Kaava: L against r for a point source with I = 1,0e-3 W/m² at 1 m; each doubling of r gives 6 dB less."""
     P = 4 * math.pi * 1e-3
     f = Fig("fy515-kuvaaja", 420, "Kuvaaja mittakaavassa: pistemäisen äänilähteen intensiteettitaso L desibeleinä etäisyyden r "
-            "funktiona nollasta kymmeneen metriin, kun lähteen teho on 12,6 milliwattia. Käyrä laskee ensin jyrkästi ja "
+            "funktiona yhdestä kymmeneen metriin, kun lähteen teho on 12,6 milliwattia. Käyrä laskee ensin jyrkästi ja "
             "sitten loivasti. Pisteet etäisyyksillä 1, 2, 4 ja 8 metriä ovat 90,0, 84,0, 78,0 ja 71,9 dB: joka kerta, kun "
             "etäisyys kaksinkertaistuu, taso pienenee noin 6 dB.")
     ax = Axes(f, (110, 376), (500, 70), x=(0, 10), y=(0, 100), xticks=list(range(1, 11)), yticks=list(range(10, 101, 10)),
@@ -102,7 +102,7 @@ def kuvaaja_tehtava():
     """Task variant of kuvaaja: a point source at the level 80,0 dB at 2 m (I = 1,0e-4 W/m²), points at 2, 4 and 8 m.
     The power and the intensities are not written (answers.py fy5-15-L1-09 and L2-09)."""
     P = 4 * math.pi * 4 * 1.0e-4
-    f = Fig("fy515-kuvaaja-t", 420, "Kuvaaja mittakaavassa: kaiuttimen äänen intensiteettitaso L desibeleinä etäisyyden r funktiona nollasta kymmeneen metriin, kun kaiutin on pistemäinen lähde ja ääni leviää tasaisesti joka suuntaan. Käyrä laskee ensin jyrkästi ja sitten loivasti. Merkityt pisteet etäisyyksillä 2, 4 ja 8 metriä ovat 80,0, 74,0 ja 68,0 dB. Pystyakseli alkaa arvosta 50 dB.")
+    f = Fig("fy515-kuvaaja-t", 420, "Kuvaaja mittakaavassa: kaiuttimen äänen intensiteettitaso L desibeleinä etäisyyden r funktiona yhdestä kymmeneen metriin, kun kaiutin on pistemäinen lähde ja ääni leviää tasaisesti joka suuntaan. Käyrä laskee ensin jyrkästi ja sitten loivasti. Merkityt pisteet etäisyyksillä 2, 4 ja 8 metriä ovat 80,0, 74,0 ja 68,0 dB. Pystyakseli alkaa arvosta 50 dB.")
     ax = Axes(f, (110, 376), (500, 70), x=(0, 10), y=(50, 100), xticks=list(range(1, 11)), yticks=list(range(50, 101, 10)),
               xlabel=r"r\ (\text{m})", ylabel=r"L\ (\text{dB})", xfmt=lambda v: fi(v) if v % 2 == 0 else "",
               yfmt=lambda v: fi(v))
@@ -145,7 +145,7 @@ def summa():
 def hero():
     """The chapter's opening illustration: an open-air concert, listeners near the stage and far away on a hill."""
     f = H.hero("fy515-hero", "Kuvitus: ulkoilmakonsertti iltapäivällä. Lavan molemmin puolin on kaiutintornit, ja niiden edessä "
-               "seisoo yleisöä. Kaiuttimista leviää yhä laajempia kaaria. Kaukana oikealla rinteellä istuu kaksi kuulijaa, "
+               "seisoo yleisöä. Oikeasta kaiutintornista leviää yhä laajempia kaaria. Kaukana oikealla rinteellä seisoo kaksi kuulijaa, "
                "joihin kaaret ulottuvat vaaleina.")
     H.sky(f, "fy515h", 600)
     H.cloud(f, 200, 110, 0.9)

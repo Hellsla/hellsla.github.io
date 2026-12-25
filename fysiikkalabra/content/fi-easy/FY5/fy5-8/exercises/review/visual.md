@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 66285e9d8e7b3171
+CONTENT-HASH: 15a544add692a893
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] exercises.json fy5-8-L3-04 (8-20) — "eri painoisia" is one compound — write "eripainoisia".
-- [Minor] exercises.json, "Yksi neliö näyttää puuttuvan" — "neliö" can read as a shape — "Neliöön korottaminen näyttää unohtuneen."
+- [Minor] solutions.md L2-05 (card 8-13) — "on kaksi numeroa" — write "on kaksi merkitsevää numeroa".
 
 ## Checked
-- Delta: feedback texts and the 8-20 wording. Opened fy5-8-open-exercises-L3-1280-5.png: renders cleanly, table and answer field intact.
-- Wrong-answer feedback is hidden in the captures; judged from the packet diff (plain text in the shared feedback box).
+- Delta review: source diff read; captures current for this hash.
+- contact-7 (cards 8-20 and 8-21 with open solutions: new Järkevyys text, readout point and chain render cleanly).
+- contact-3 (card 8-13 closed, table intact), contact-5 and contact-6 (surrounding cards).
+- The opened 8-13 solution is in no capture; its changed Vastaus is short prose with inline maths, judged from the source.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

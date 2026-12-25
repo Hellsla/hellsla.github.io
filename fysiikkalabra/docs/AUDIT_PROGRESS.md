@@ -95,31 +95,31 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| FY5-01 | P1 | Momentti | kesken | | |
-| FY5-02 | P1 | Kappaleen tasapaino | kesken | | |
-| FY5-03 | P1 | Kappaleen tasapaino | kesken | | |
-| FY5-04 | P2 | Ympyrärata | kesken | | |
-| FY5-05 | P1 | Normaalikiihtyvyys | kesken | | |
-| FY5-06 | P1 | Normaalikiihtyvyys | kesken | | |
-| FY5-07 | P1 | Gravitaatiovoima | kesken | | |
-| FY5-08 | P2 | Satelliitit | kesken | | |
-| FY5-09 | P1 | Värähtelyn suureet | kesken | | |
-| FY5-10 | P2 | Värähtelyn suureet | kesken | | |
-| FY5-11 | P1 | Jousivoima | kesken | | |
-| FY5-12 | P1 | Jousivärähtelijä ja heiluri | kesken | | |
-| FY5-13 | P1 | Aaltojen synty | kesken | | |
-| FY5-14 | P1 | Aaltojen synty | kesken | | |
-| FY5-15 | P1 | Aalto kohtaa esteen | kesken | | |
-| FY5-16 | P1 | Interferenssi | kesken | | |
-| FY5-17 | P1 | Interferenssi | kesken | | |
-| FY5-18 | P1 | Seisova aalto | kesken | | |
-| FY5-19 | P1 | Seisova aalto | kesken | | |
-| FY5-20 | P1 | Ääni aaltona | kesken | | |
-| FY5-21 | P1 | Sointiväri | kesken | | |
-| FY5-22 | P1 | Intensiteetti | kesken | | |
-| FY5-23 | P1 | Melu ja akustiikka | kesken | | |
-| FY5-24 | P1 | Ultraääni ja maanjäristysaallot | kesken | | |
-| FY5-25 | P1 | Tsunami | kesken | | |
+| FY5-01 | P1 | Momentti | korjattu (pieni) | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-02 | P1 | Kappaleen tasapaino | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-03 | P1 | Kappaleen tasapaino | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-04 | P2 | Ympyrärata | jo kunnossa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-05 | P1 | Normaalikiihtyvyys | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-06 | P1 | Normaalikiihtyvyys | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-07 | P1 | Gravitaatiovoima | jo kunnossa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-08 | P2 | Satelliitit | jo kunnossa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-09 | P1 | Värähtelyn suureet | ei aihetta muutokseen | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-10 | P2 | Värähtelyn suureet | vaatii päätöksen | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-11 | P1 | Jousivoima | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-12 | P1 | Jousivärähtelijä ja heiluri | jo kunnossa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-13 | P1 | Aaltojen synty | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-14 | P1 | Aaltojen synty | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-15 | P1 | Aalto kohtaa esteen | ei aihetta muutokseen | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-16 | P1 | Interferenssi | ei aihetta muutokseen | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-17 | P1 | Interferenssi | jo kunnossa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-18 | P1 | Seisova aalto | korjattu (teksti); kuvien merkintä odottaa opettajaa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-19 | P1 | Seisova aalto | jo kunnossa, termi korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-20 | P1 | Ääni aaltona | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-21 | P1 | Sointiväri | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-22 | P1 | Intensiteetti | jo kunnossa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-23 | P1 | Melu ja akustiikka | jo kunnossa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-24 | P1 | Ultraääni ja maanjäristysaallot | jo kunnossa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-25 | P1 | Tsunami | jo kunnossa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
 
 ## FY6 (29 kohtaa; tekijä: FY6)
 

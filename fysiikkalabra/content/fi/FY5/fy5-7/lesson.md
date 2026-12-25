@@ -84,7 +84,7 @@ $x = -2{,}5\,\text{cm}$. Poikkeamaan kuuluu etumerkki, ja positiivisen suunnan v
 ```
 
 ### Jaksonaika ja taajuus
-**Jaksonaika** $T$ on yhden täyden värähdyksen kesto: aika, jonka kuluttua kappale on taas samassa paikassa ja liikkuu samaan suuntaan. Kun punnus lähtee tasapainoasemasta ylöspäin, se käy ylimmässä asemassa, palaa tasapainoasemaan, käy alimmassa asemassa ja palaa taas tasapainoasemaan. Tämä on yksi värähdys. **Taajuus** $f$ on täysien värähdysten määrä aikayksikössä. Jaksonaika ja taajuus vastaavat kierrosaikaa ja pyörimistaajuutta luvussa *Ympyrärata: jaksonaika ja ratanopeus*: yksi värähdys vastaa yhtä kierrosta. Jaksonaika mitataan tarkimmin usean värähdyksen kestosta: jos $n$ värähdystä kestää ajan $t_n$, jaksonaika on $T = \tfrac{t_n}{n}$.
+**Jaksonaika** $T$ on yhden täyden värähdyksen kesto: lyhin aika, jonka kuluttua kappale on taas samassa paikassa ja liikkuu samaan suuntaan. Kun punnus lähtee tasapainoasemasta ylöspäin, se käy ylimmässä asemassa, palaa tasapainoasemaan, käy alimmassa asemassa ja palaa taas tasapainoasemaan. Tämä on yksi värähdys. **Taajuus** $f$ on täysien värähdysten määrä aikayksikössä. Jaksonaika ja taajuus vastaavat kierrosaikaa ja pyörimistaajuutta luvussa *Ympyrärata: jaksonaika ja ratanopeus*: yksi värähdys vastaa yhtä kierrosta. Jaksonaika mitataan tarkimmin usean värähdyksen kestosta: jos $n$ värähdystä kestää ajan $t_n$, jaksonaika on $T = \tfrac{t_n}{n}$.
 
 ```pysahdy
 Punnus tekee $20$ täyttä värähdystä $8{,}0\,\text{s}$:ssa. Mikä on jaksonaika?

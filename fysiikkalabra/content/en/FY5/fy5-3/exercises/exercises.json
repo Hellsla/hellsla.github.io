@@ -181,11 +181,11 @@
    "choices": [
     {
      "text": "$10^{2}\\,\\text{m/s}$",
-     "feedback": "If you got about $460\\,\\text{m/s}$, the calculation is correct, but the order of magnitude is $10^{3}\\,\\text{m/s}$: the factor $4.6$ is above $3$, so it is rounded up to the next power of ten. If you got about $74\\,\\text{m/s}$, you divided the radius by the time and forgot $2\\pi$: the distance in one turn is the circumference $2\\pi r$."
+     "feedback": "If you got about $460\\,\\text{m/s}$, the calculation is correct, but the order of magnitude is $10^{3}\\,\\text{m/s}$: the factor $4.6$ is above $\\sqrt{10} \\approx 3.2$, so it is rounded up to the next power of ten. If you got about $74\\,\\text{m/s}$, you divided the radius by the time and forgot $2\\pi$: the distance in one turn is the circumference $2\\pi r$."
     },
     {
      "text": "$10^{3}\\,\\text{m/s}$",
-     "feedback": "Correct: the circumference is about $2\\pi \\cdot 6.4\\cdot10^{6}\\,\\text{m} \\approx 4\\cdot10^{7}\\,\\text{m}$ and the time about $9\\cdot10^{4}\\,\\text{s}$, so the speed is about $4.4\\cdot10^{2}\\,\\text{m/s}$. The factor $4.4$ is above $3$, so the order of magnitude is $10^{3}\\,\\text{m/s}$.",
+     "feedback": "Correct: the circumference is about $2\\pi \\cdot 6.4\\cdot10^{6}\\,\\text{m} \\approx 4\\cdot10^{7}\\,\\text{m}$ and the time about $9\\cdot10^{4}\\,\\text{s}$, so the speed is about $4.4\\cdot10^{2}\\,\\text{m/s}$. The factor $4.4$ is above $\\sqrt{10} \\approx 3.2$, so the order of magnitude is $10^{3}\\,\\text{m/s}$.",
      "correct": true
     },
     {
@@ -339,7 +339,7 @@
   {
    "id": "fy5-3-L2-08",
    "level": 2,
-   "text": "The carousel in the figure rotates steadily and makes $20\\,\\tfrac{1}{\\text{min}}$. Read the distances of the points $A$ and $B$ from the centre from the figure. How much greater is the speed of the point $B$ than that of the point $A$?",
+   "text": "The carousel in the figure rotates steadily and makes $20\\,\\tfrac{1}{\\text{min}}$. Read the distances of the points $A$ and $B$ from the centre from the figure. By how many metres per second is the speed of the point $B$ greater than that of the point $A$?",
    "answer": 2.513,
    "unit": "m/s",
    "tolerance": 0.02,

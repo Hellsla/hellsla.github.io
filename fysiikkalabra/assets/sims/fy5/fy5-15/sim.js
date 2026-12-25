@@ -17,7 +17,7 @@ new p5((p) => {
   const NARROW = { H: 720, sx: 120, sc: 22, yc: 200, ground: 300, dim: 320, dimLab: 356, meterLab: 108, picH: 380,
                    ox: 112, oy: 664, gx1: 490, gy1: 452, xstep: 10, ylabs: [40, 80, 120], xlab: 706 };
   let G = WIDE, sk = 1, ms = 1, fh = 13, labels = [];   // sk: strokes and labels, ms: size of the speakers and the meter
-  let slP, selN, slR, selSpeed, lP, lR, readout, phase = 0;
+  let slP, selN, slR, selSpeed, lP, lR, readout, btn, running = true, phase = 0;
 
   const level = (I) => 10 * Math.log10(I / I0);
   const params = () => ({ P: Number(slP.value()), N: Number(selN.value()), r: Number(slR.value()) });
@@ -27,6 +27,8 @@ new p5((p) => {
     p.createCanvas(600, 400).parent('sim-root');
     const controls = p.createDiv('').parent('sim-root').class('controls');
     readout = p.createDiv('').parent('sim-root').class('readout');
+    btn = p.createButton(__('tauko')).parent(controls);
+    btn.elt.addEventListener('click', () => { running = !running; });
     const l1 = p.createElement('label').parent(controls); lP = p.createSpan('').parent(l1); slP = p.createSlider(1, 100, 50, 1).parent(l1);
     const l2 = p.createElement('label').parent(controls); p.createSpan(__('kaiuttimia')).parent(l2); selN = p.createSelect().parent(l2);
     for (const k of ['1', '2', '4', '10']) selN.option(__('n' + k), k);
@@ -38,13 +40,14 @@ new p5((p) => {
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { P: { input: slP.elt, unit: 'mW' }, N: { input: selN.elt, unit: '' }, r: { input: slR.elt, unit: 'm' } },
-      reset: () => { slP.value(50); selN.selected('1'); slR.value(2); phase = 0; },
+      reset: () => { slP.value(50); selN.selected('1'); slR.value(2); phase = 0; running = true; },
       step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
     });
   };
 
   p.draw = () => {   // the speed select scales only the pace of the arcs; I and L do not depend on it
-    phase = (phase + 60 * Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value())) % 60;
+    if (running) phase = (phase + 60 * Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value())) % 60;
+    const bt = running ? __('tauko') : __('kaynnista'); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
     const S = params(), Ptot = S.N * S.P, A = 4 * Math.PI * S.r * S.r, I = intensity(Ptot, S.r), L = level(I);
     lP.html(__('teho', { P: String(S.P) }));
     lR.html(__('etaisyys', { r: tx(S.r, 1) }));

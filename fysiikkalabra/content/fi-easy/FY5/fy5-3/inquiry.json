@@ -58,23 +58,23 @@
         {
           "text": "Suoraan radan tangentin suuntaan.",
           "figure": "fy5-3/opt-tangent",
-          "feedback": "Mallin arvot tukevat tätä. Kiekon reitti katkeamisen jälkeen on narun suuntaan nähden kulmassa $90{,}0^\\circ$. Vauhti katkeamisen jälkeen on sama kuin ratanopeus ennen sitä, esimerkiksi $3{,}14\\,\\text{m/s}$. Kun naru ei enää vedä, kiekkoon ei vaikuta vaakasuunnassa voimaa. Kiekko jatkaa siis sillä nopeudella, joka sillä oli katkeamishetkellä. Se nopeus oli tangentin suuntainen.",
+          "feedback": "Mallissa käy juuri näin. Kiekon reitti katkeamisen jälkeen on narun suuntaan nähden kulmassa $90{,}0^\\circ$. Vauhti katkeamisen jälkeen on sama kuin ratanopeus ennen sitä, esimerkiksi $3{,}14\\,\\text{m/s}$. Kun naru ei enää vedä, kiekkoon ei vaikuta vaakasuunnassa voimaa. Kiekko jatkaa siis sillä nopeudella, joka sillä oli katkeamishetkellä. Se nopeus oli tangentin suuntainen.",
           "correct": true
         },
         {
           "text": "Suoraan poispäin tapista narun suuntaan.",
           "figure": "fy5-3/opt-radial",
-          "feedback": "Mallin arvot kumoavat tämän. Reitti on narun suuntaan nähden kulmassa $90{,}0^\\circ$, ei $0^\\circ$. Mikään voima ei työnnä kiekkoa ulospäin. Ennen katkeamista kiekon nopeus osoitti radan tangentin suuntaan. Ilman voimaa nopeus pysyy sellaisena."
+          "feedback": "Mallissa käy toisin. Reitti on narun suuntaan nähden kulmassa $90{,}0^\\circ$, ei $0^\\circ$. Mikään voima ei työnnä kiekkoa ulospäin. Ennen katkeamista kiekon nopeus osoitti radan tangentin suuntaan. Ilman voimaa nopeus pysyy sellaisena."
         },
         {
           "text": "Vielä jonkin matkaa samaa ympyrärataa.",
           "figure": "fy5-3/opt-curve",
-          "feedback": "Mallin arvot kumoavat tämän. Kiekko lähtee heti suoraan, kulmassa $90{,}0^\\circ$ narun suuntaan nähden. Kaartamiseen tarvittaisiin voima, joka muuttaa nopeuden suuntaa. Kiekko ei muista rataansa. Kun naru katkeaa, suunnan muuttuminen loppuu samalla hetkellä."
+          "feedback": "Mallissa käy toisin. Kiekko lähtee heti suoraan, kulmassa $90{,}0^\\circ$ narun suuntaan nähden. Kaartamiseen tarvittaisiin voima, joka muuttaa nopeuden suuntaa. Kiekko ei muista rataansa. Kun naru katkeaa, suunnan muuttuminen loppuu samalla hetkellä."
         },
         {
           "text": "Vinosti tangentin ja narun suunnan välistä.",
           "figure": "fy5-3/opt-between",
-          "feedback": "Mallin arvot kumoavat tämän. Kulma narun suuntaan on $90{,}0^\\circ$, ei noin $45^\\circ$. Ulospäin ei synny liikettä, koska mikään ei työnnä kiekkoa poispäin tapista. Kiekko jatkaa juuri sillä nopeudella, joka sillä oli. Se nopeus oli tangentin suuntainen."
+          "feedback": "Mallissa käy toisin. Kulma narun suuntaan on $90{,}0^\\circ$, ei noin $45^\\circ$. Ulospäin ei synny liikettä, koska mikään ei työnnä kiekkoa poispäin tapista. Kiekko jatkaa juuri sillä nopeudella, joka sillä oli. Se nopeus oli tangentin suuntainen."
         }
       ]
     },
@@ -92,16 +92,16 @@
       "choices": [
         {
           "text": "Yhtä suuri kuin Eetun, koska molemmat kiertävät kierroksen samassa ajassa.",
-          "feedback": "Mallin arvot kumoavat tämän. Säteellä $1{,}0\\,\\text{m}$ ratanopeus on $1{,}57\\,\\text{m/s}$. Säteellä $2{,}0\\,\\text{m}$ se on $3{,}14\\,\\text{m/s}$. Sama kierrosaika tarkoittaa, että kierroksia tulee yhtä monta. Reunalla yksi kierros on kuitenkin pidempi matka."
+          "feedback": "Mallissa käy toisin. Säteellä $1{,}0\\,\\text{m}$ ratanopeus on $1{,}57\\,\\text{m/s}$. Säteellä $2{,}0\\,\\text{m}$ se on $3{,}14\\,\\text{m/s}$. Sama kierrosaika tarkoittaa, että kierroksia tulee yhtä monta. Reunalla yksi kierros on kuitenkin pidempi matka."
         },
         {
           "text": "Kaksinkertainen, koska Aino kulkee samassa ajassa kaksinkertaisen matkan.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $1{,}57\\,\\text{m/s}$ ja $3{,}14\\,\\text{m/s}$. Suhde on $2{,}0$. Kehän pituus $2\\pi r$ kasvaa samassa suhteessa kuin säde. Aika on sama."
+          "feedback": "Mallissa käy juuri näin: $1{,}57\\,\\text{m/s}$ ja $3{,}14\\,\\text{m/s}$. Suhde on $2{,}0$. Kehän pituus $2\\pi r$ kasvaa samassa suhteessa kuin säde. Aika on sama."
         },
         {
           "text": "Nelinkertainen, koska ympyrän koko kasvaa säteen neliön mukaan.",
-          "feedback": "Mallin arvot kumoavat tämän: suhde on $3{,}14 : 1{,}57 = 2{,}0$. Ympyrän *pinta-ala* kasvaa säteen neliönä. Kuljettu matka on kuitenkin kehän pituus $2\\pi r$, ja se kasvaa suoraan säteen mukana."
+          "feedback": "Mallissa käy toisin: suhde on $3{,}14 : 1{,}57 = 2{,}0$. Ympyrän *pinta-ala* kasvaa säteen neliönä. Kuljettu matka on kuitenkin kehän pituus $2\\pi r$, ja se kasvaa suoraan säteen mukana."
         }
       ]
     },
@@ -112,14 +112,14 @@
       "text": "Pyöritä naruun sidottua kiekkoa jäällä. Katkaise naru ja vertaa nopeusvektoreita. Oikea tai alempi paneeli näyttää, miten nopeus muuttuu.",
       "howto": "Säädä radan säde $r$ ja kierrosaika $T$. Paina sitten *Käynnistä*. Sininen nuoli kiekon kohdalla on nopeus $\\overline{v}$. Valinta *Näytä aiemmat nopeudet* jättää kuvaan kiekon paikat ja nopeudet. Ne ovat viimeiseltä kierrokselta kahdentoista yhtä pitkän aikavälin päästä. Kun kiekko kiertää, sama painike muuttuu painikkeeksi *Katkaise naru*. Se päästää kiekon irti. Kiekko pysähtyy kaukalon laitaan. Lukemiin tulevat kulma $\\alpha$ reitin ja narun suunnan välillä sekä vauhti $v_\\text{irti}$ katkeamisen jälkeen. Paneeli *Nopeuden muutos* piirtää kaksi nopeutta samasta pisteestä. Toinen on nopeus $\\overline{v}_1$ kahdestoistaosakierroksen takaa. Toinen on nykyinen nopeus $\\overline{v}_2$. Musta nuoli on nopeuden muutos $\\Delta\\overline{v}$. Kun muutat säädintä, kiekko palaa alkuun. *Nopeus* muuttaa vain animaation tahtia, ei mitään lukemaa. Hidas tahti auttaa valitsemaan katkaisukohdan.",
       "model": "Kiekko liukuu vaakasuoralla jäällä. Kitkaa ja ilmanvastusta ei ole. Naru pitää kiekon ympyräradalla, ja vauhti pysyy samana. Liike on siis tasaista ympyräliikettä. Kun naru katkeaa, kiekkoon ei vaikuta vaakasuunnassa voimaa. Kiekko jatkaa suoraan tasaisella nopeudella. Pystysuorat voimat ovat paino ja jään tukivoima. Ne kumoavat toisensa, eikä niitä piirretä. Paneelin *Nopeuden muutos* nuolilla on oma mittakaavansa. Nopeusvektori piirretään aina yhtä pitkänä. Paneeli näyttää siis suunnan muutoksen suhteessa vauhtiin. Kaikki luvut ovat mallin arvoja.",
-      "calc": "Pyörimistaajuus on $f = \\tfrac{1}{T}$ ja ratanopeus $v = \\tfrac{2\\pi r}{T}$. Kiekon paikka lasketaan joka hetki ympyrältä, jonka säde on $r$. Yksi kierros kestää ajan $T$. Kuljettu matka on $s = v t$. Luku $N$ on täysien kierrosten määrä ennen katkeamista. Katkeamisen jälkeen paikka on katkeamiskohta plus $\\overline{v}\\,\\Delta t$. Kulma $\\alpha$ lasketaan kiekon todellisesta siirtymästä katkeamisen jälkeen ja narun suunnasta katkeamishetkellä. Vauhti $v_\\text{irti}$ on siirtymän pituus jaettuna kuluneella ajalla. Paneelin $|\\Delta\\overline{v}|$ on vektorin $\\overline{v}_2 - \\overline{v}_1$ pituus. Nopeuksien aikaväli on $\\Delta t = \\tfrac{T}{12}$."
+      "calc": "Pyörimistaajuus on $f = \\tfrac{1}{T}$ ja ratanopeus $v = \\tfrac{2\\pi r}{T}$. Kiekon paikka lasketaan joka hetki ympyrältä, jonka säde on $r$. Yksi kierros kestää ajan $T$. Kuljettu matka on $s = v t$. Luku $N$ on täysien kierrosten määrä ennen katkeamista. Katkeamisen jälkeen paikka on katkeamiskohta plus $\\overline{v}\\,\\Delta t$. Kulma $\\alpha$ lasketaan kiekon todellisesta siirtymästä katkeamisen jälkeen ja narun suunnasta katkeamishetkellä. Vauhti $v_\\text{irti}$ on siirtymän pituus jaettuna kuluneella ajalla. Paneelin $|\\Delta\\overline{v}|$ on vektorin $\\overline{v}_2 - \\overline{v}_1$ pituus. Nopeuksien aikaväli on $\\Delta t = \\tfrac{T}{12}$. Katkeamisen jälkeen $\\overline{v}_1$ on aikaisintaan katkeamishetken nopeus. Siksi muutos on heti nolla."
     },
     {
       "id": "koe-1",
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: naru katkeaa",
-      "intro": "Testaa ennuste 1. Kierrosaika pysyy vakiona. Valitse säde ja paina *Käynnistä*. Paina sitten haluamassasi kohdassa samaa painiketta, jossa lukee nyt *Katkaise naru*. Katkaise naru selvästi eri kohdissa rataa. Katkaise se esimerkiksi silloin, kun kiekko on radan ylä- ja vasemmassa reunassa. Katso, mihin suuntaan kiekko lähtee kussakin kohdassa. Kun kiekko on pysähtynyt laitaan, kirjaa mittaus. Taulukkoon tulevat kulma $\\alpha$ reitin ja narun suunnan välillä, ratanopeus $v$ ennen katkeamista ja vauhti $v_\\text{irti}$ sen jälkeen. Tee mittaus eri katkaisukohdissa ainakin kahdella eri säteellä. Näet silloin, riippuuko lähtösuunta katkaisukohdasta vai säteestä. Kun muutat sädettä, kiekko palaa alkuun.",
+      "intro": "Testaa ennuste 1. Kierrosaika pysyy vakiona. Valitse säde ja paina *Käynnistä*. Paina sitten haluamassasi kohdassa samaa painiketta, jossa lukee nyt *Katkaise naru*. Katkaise naru selvästi eri kohdissa rataa. Katkaise se esimerkiksi silloin, kun kiekko on radan ylä- ja vasemmassa reunassa. Katso, mihin suuntaan kiekko lähtee kussakin kohdassa. Kun kiekko on pysähtynyt laitaan, kirjaa mittaus. Taulukkoon tulevat kulma $\\alpha$ reitin ja narun suunnan välillä, ratanopeus $v$ ennen katkeamista ja vauhti $v_\\text{irti}$ sen jälkeen. Toista eri katkaisukohdissa ainakin kahdella eri säteellä. Näet silloin, riippuuko lähtösuunta katkaisukohdasta vai säteestä. Kun muutat sädettä, kiekko palaa alkuun.",
       "initial": {
         "r": 2,
         "T": 4
@@ -234,7 +234,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella vastaukset. Mihin suuntaan kiekko lähti, kun naru katkesi? Muuttuiko sen vauhti? Miten ratanopeus riippui säteestä, kun kierrosaika pysyi samana? Miksi kiekon nopeus muuttuu ympyräradalla, vaikka vauhti on vakio?",
+      "prompt": "Kirjoita taulukoidesi perusteella vastaukset. Mihin suuntaan kiekko lähti, kun naru katkesi? Muuttuiko sen vauhti? Miten ratanopeus riippui säteestä, kun kierrosaika pysyi samana? Miksi kiekon nopeus muuttuu ympyräradalla, vaikka vauhti on vakio? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Naru saattoi katketa missä kohdassa tahansa. Aina kiekon reitti oli narun suuntaan nähden kulmassa $90{,}0^\\circ$. Kiekko lähti radan tangentin suuntaan. Sen vauhti pysyi samana kuin ratanopeus ennen katkeamista, esimerkiksi säteellä $2{,}0\\,\\text{m}$ se oli $3{,}14\\,\\text{m/s}$. Kun kierrosaika oli $4{,}0\\,\\text{s}$, ratanopeus oli säteellä $1{,}0\\,\\text{m}$ $1{,}57\\,\\text{m/s}$ ja säteellä $2{,}0\\,\\text{m}$ $3{,}14\\,\\text{m/s}$. Kaksinkertainen säde antoi kaksinkertaisen ratanopeuden, koska kehän pituus $2\\pi r$ kaksinkertaistuu ja aika on sama. Ympyräradalla nopeuden suunta kääntyy koko ajan. Siksi nopeus muuttuu ($|\\Delta\\overline{v}|$ ei ole nolla), vaikka vauhti on vakio. Katkeamisen jälkeen $\\Delta\\overline{v}$ oli nolla. Luvut ovat mallin arvoja, ja mallissa jäällä ei ole kitkaa.",
       "criteria": [
         "Kerroin, että kiekko lähti radan tangentin suuntaan eli kohtisuoraan narua vastaan. Perustelin sen kulmalla $\\alpha$.",

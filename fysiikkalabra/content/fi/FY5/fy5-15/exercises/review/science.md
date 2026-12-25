@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 24836bff42bb1239
+CONTENT-HASH: 44857a99301f6990
 
 ## Blocking
 
 ## Polish
-- `exercises/solutions.md:116` (L3-01, Sijoitus) — $I_K$ is written 1,0 · 10⁻⁴ W/m² beside $I_H$ = 1,90 · 10⁻⁴ W/m² — write 1,00.
-- `exercises/solutions.md:117` (L3-01, Vastaus) — "yhden desimaalin tarkkuudella" could give its reason: the levels are given to 0,1 dB.
-- `exercises/solutions.md:118` (L3-01, Järkevyys) — still writes 42 dB and 80 dB — write 42,0 and 80,0.
 
 ## Checked
-- Delta: only the L3-01 Sijoitus line changed (42,0 dB and 80,0 dB); the rest of the set was not reviewed again.
-- Recomputed: shouts 82,79 dB, all sources 84,63 dB, rise 4,63 dB; the line, the answer 4,6 dB and the key agree.
-- The decimals now match the task's data (42,0 dB, 80,0 dB) and the answer's one decimal.
+- Delta: only the packet's diff was judged, each change in the context of its whole task and solution; the rest of the set was not reviewed again.
+- L1-05: 10 dB · lg 100 = 20 dB; an exact ratio gives an exact result.
+- L2-04: 10^0,6 = 3,98 → 4 saws; the reason for the whole number holds.
+- L3-03: 10^(−0,5) = 0,316, so I ≈ 3,2 · 10⁻¹³ W/m². The reworded criterion (only the most sensitive listeners, at the most sensitive frequencies, may hear the fan) agrees with the model answer and the key.
+- L3-04: mean power 0,3945 W gives r = 315 m → 3,2 · 10² m; "ilmassa tapahtuva vaimeneminen" is physically right, and the direction of each effect is unchanged.
+- L2-10: 1,0 mW / (4π · (10 m)²) = 7,96 · 10⁻⁷ W/m²; 7,96 is above √10 ≈ 3,2, so 10⁻⁶ W/m². The stated limit is right.
+- Figure kuvaaja-tehtava: 80,0, 74,0 and 68,0 dB at 2, 4 and 8 m follow 1/r²; the description gives the same values, and no power or intensity is shown.
 - Hash the same at the start and the end.

@@ -112,7 +112,7 @@
         "prompt": "In an ultrasound image the surface of a bone often appears as a bright line with a black shadow below it, from which no echoes return. Which piece of information in the table explains this best?",
         "choices": [
           {
-            "text": "About $40\\,\\%$ is reflected from the boundary of bone and soft tissue, so the echo is strong and only a little sound gets behind the bone.",
+            "text": "About $40\\,\\%$ is reflected from the boundary of bone and soft tissue, so the echo is strong. Bone also quickly attenuates the sound that gets through.",
             "correct": true,
             "feedback": "Correct. A strong reflection makes the surface of the bone bright, and when bone also strongly attenuates the sound that gets through, no echoes return from deeper: a shadow is left in the image. Only about one per cent is reflected from the boundaries of soft tissues, so the pulse continues through them."
           },

@@ -181,11 +181,11 @@
    "choices": [
     {
      "text": "$10^{2}\\,\\text{m/s}$",
-     "feedback": "Jos sait noin $460\\,\\text{m/s}$, lasku on oikein. Suuruusluokka on kuitenkin $10^{3}\\,\\text{m/s}$. Kerroin $4{,}6$ on yli $3$, joten pyöristetään ylöspäin seuraavaan kymmenen potenssiin. Jos sait noin $74\\,\\text{m/s}$, jaoit säteen ajalla ja $2\\pi$ unohtui. Yhdellä kierroksella kuljettu matka on kehä $2\\pi r$."
+     "feedback": "Jos sait noin $460\\,\\text{m/s}$, lasku on oikein. Suuruusluokka on kuitenkin $10^{3}\\,\\text{m/s}$. Kerroin $4{,}6$ on suurempi kuin $\\sqrt{10} \\approx 3{,}2$, joten pyöristetään ylöspäin seuraavaan kymmenen potenssiin. Jos sait noin $74\\,\\text{m/s}$, jaoit säteen ajalla ja $2\\pi$ unohtui. Yhdellä kierroksella kuljettu matka on kehä $2\\pi r$."
     },
     {
      "text": "$10^{3}\\,\\text{m/s}$",
-     "feedback": "Oikein: kehä on noin $2\\pi \\cdot 6{,}4\\cdot10^{6}\\,\\text{m} \\approx 4\\cdot10^{7}\\,\\text{m}$. Aika on noin $9\\cdot10^{4}\\,\\text{s}$. Nopeus on siis noin $4{,}4\\cdot10^{2}\\,\\text{m/s}$. Kerroin $4{,}4$ on yli $3$, joten suuruusluokka on $10^{3}\\,\\text{m/s}$.",
+     "feedback": "Oikein: kehä on noin $2\\pi \\cdot 6{,}4\\cdot10^{6}\\,\\text{m} \\approx 4\\cdot10^{7}\\,\\text{m}$. Aika on noin $9\\cdot10^{4}\\,\\text{s}$. Nopeus on siis noin $4{,}4\\cdot10^{2}\\,\\text{m/s}$. Kerroin $4{,}4$ on suurempi kuin $\\sqrt{10} \\approx 3{,}2$, joten suuruusluokka on $10^{3}\\,\\text{m/s}$.",
      "correct": true
     },
     {
@@ -339,7 +339,7 @@
   {
    "id": "fy5-3-L2-08",
    "level": 2,
-   "text": "Kuvan karuselli pyörii tasaisesti ja tekee $20\\,\\tfrac{1}{\\text{min}}$. Lue kuvasta, kuinka kaukana pisteet $A$ ja $B$ ovat keskipisteestä. Kuinka paljon suurempi on pisteen $B$ ratanopeus kuin pisteen $A$ ratanopeus?",
+   "text": "Kuvan karuselli pyörii tasaisesti ja tekee $20\\,\\tfrac{1}{\\text{min}}$. Lue kuvasta, kuinka kaukana pisteet $A$ ja $B$ ovat keskipisteestä. Kuinka monta metriä sekunnissa suurempi on pisteen $B$ ratanopeus kuin pisteen $A$ ratanopeus?",
    "answer": 2.513,
    "unit": "m/s",
    "tolerance": 0.02,

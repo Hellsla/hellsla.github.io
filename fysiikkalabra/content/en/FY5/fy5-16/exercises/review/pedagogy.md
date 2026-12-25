@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: d499830091e2707a
+CONTENT-HASH: 57bb2930c87a6325
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: the source task's description of the action values, the matching part c) answer, two answer sentences and figure descriptions.
-- Task text and model answer now agree on what "reached or exceeded" and "exceeded" require; part c) stays answerable.
-- The figure descriptions give the same data as the figures to a reader who cannot see them.
+- Delta only, judged from the diff and the files it touches.
+- Reasonableness chain $1.587\,\text{h} : 0.25\,\text{h} \approx 6.35 \approx 2^{8/3}$ is consistent and clearer.

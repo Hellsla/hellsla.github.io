@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 665d61403c06e673
+CONTENT-HASH: a5f3e97e4164c5ce
 
 ## Blocking
 none
 
 ## Polish
-- content/en/FY5/fy5-3/exercises/solutions.md:327 — "orbital speed" remains here and in exercises.json:161, elsewhere now "speed" — keep if intended for the planetary orbit, else use "speed".
-- content/en/FY5/fy5-3/exercises/exercises.json:103 — the 10^2 feedback states the correct magnitude 10^3 outright — could instead ask the student to compare the factor 4.6 with 3.
+none
 
 ## Checked
-- Delta only: L1-10 and L2-08 wording "speed", L1-12 10^2 feedback and reasonableness, L1-06 model answer, 3074.5.
-- New feedback names both likely errors and repairs them.
-- L1-06 reason is followable and correct.
-- figures.json change is teacher-approved text; not judged; no captures needed.
+- Delta: "speed" is used consistently in the L1-09 stem, choices, feedback and solution.
+- L2-08 question "by how many metres per second" is clearer and matches the unit.
+- Order-of-magnitude limit sqrt(10) is now justified and consistent in feedback and solution.
+- Significant-figure reasons, the CD rounding check and the latitude radius wording are followable.

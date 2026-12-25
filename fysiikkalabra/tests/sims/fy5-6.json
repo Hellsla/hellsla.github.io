@@ -180,5 +180,12 @@
   "expected": 1,
   "tol": 0,
   "note": "a bound ellipse that leaves the view before one revolution: no highest altitude is claimed, only the lowest"
+ },
+ {
+  "setup": "const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const B=[...document.querySelectorAll('#sim-root button')]; I(S[0],'378029'); B[1].click();",
+  "expr": "(() => document.querySelector('#sim-root .readout').textContent.includes('0,00270') ? 1 : 0)()",
+  "expected": 1,
+  "tol": 0,
+  "note": "at the Moon's distance F/m shows 0,00270 m/s² (five decimals under 0,01)"
  }
 ]

@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 4cd26499c32563ad
+CONTENT-HASH: 4e5516febf4f3a99
 
 ## Blocking
 
 ## Polish
-- content/fi/FY5/fy5-6/inquiry.json (tarkistus-3) — the draw task repeats the `iss-voimat` diagram of the worked example (satellite at the top of the orbit), so it practises recall — ask for the satellite at the right-hand side of the orbit and adjust the model figure.
-- content/fi/FY5/fy5-6/inquiry.json (koe-2) — the experiment that tests Ennuste 2 should not sit in the optional box on a phone — mark it `"core": true` (carried over, not rechecked).
+- content/fi/FY5/fy5-6/inquiry.json (koe-2, intro and Alkutila) — Koe 2 states 7,67 km/s directly below Koe 1, which asks the student to find that speed — word the intro as "ympyräradan nopeudella (Koe 1:ssä löytämäsi arvo)"; the locked Alkutila may keep the number.
+- content/fi/FY5/fy5-6/inquiry.json (tarkistus-3) — the draw task repeats the diagrams of `orbit` and `iss-voimat` (satellite at the top of the orbit), so it practises recall — place the satellite at the right-hand side of the orbit and redraw the model figure.
+- content/fi/FY5/fy5-6/inquiry.json (johtopaatos) — the conclusion that gathers Koe 1 and Koe 2 sits in the closed "Lisää tutkittavaa" box, where a student may skip it — show it on the core path if the two-task limit of Tutki allows.
+- content/fi/FY5/fy5-6/lesson.md (figure `orbit`) — at 390 px the enlarge button covers the end of the label "ilman gravitaatiota" — move the label left or down.
 
 ## Checked
-- Read the full packet: lesson, inquiry, exercises, solutions, exit ticket, sim spec.
-- Opening question is predicted first, then answered by the experiments, the Painottomuus section and the reflection.
-- Koe 1 and Koe 2 can refute their predictions with controlled variables.
-- New worked-example diagram sits at the Periaate step: one force, v and a_n thin beside the body; legible.
-- Draw task asks for the diagram unaided, with observable criteria.
-- Not rechecked in captures: simulation and layout (unchanged; layout and inquiry tests pass).
+- Opening question: predicted first, then answered by the experiments, Painottomuus and the reflection.
+- Koe 1 and Koe 2 vary one quantity and can refute their predictions.
+- Simulation at 390 px run at 7,00 and 8,00 km/s: crash and raised orbit are clear in picture, graph and readout.
+- Option feedback repairs the misconceptions; Ennuste 3 stays gated on Painottomuus.
+- Worked example is staged, with the force diagram before the equations are solved.
+- Checks and exit ticket test the core ideas with observable criteria.
+- Exercise set not judged (reviewed apart).

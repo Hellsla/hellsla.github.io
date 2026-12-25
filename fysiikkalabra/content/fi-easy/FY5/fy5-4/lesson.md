@@ -145,7 +145,7 @@ Ei ole. Nopeuden suunta muuttuu, joten kappale kiihtyy. Voimien summa on $m\tfra
 ```
 
 ### Nyppylä ja notko
-Kun auto ajaa tasaisella vauhdilla nyppylän huipun yli, se on hetken ympyräradalla. Radan keskipiste on tien alapuolella. Kiihtyvyys osoittaa silloin alas, joten paino on suurempi kuin tien tukivoima: $G - N = m\tfrac{v^2}{r}$. Tukivoima on painoa pienempi, ja matkustaja tuntee itsensä kevyeksi. Mitä suurempi nopeus, sitä pienempi tukivoima. Jos $\tfrac{v^2}{r}$ kasvaa yhtä suureksi kuin $g$, tukivoima on nolla. Jos se kasvaa suuremmaksi kuin $g$, auto irtoaa hetkeksi tiestä.
+Kun auto ajaa tasaisella vauhdilla nyppylän huipun yli, se on hetken ympyräradalla. Radan keskipiste on tien alapuolella. Kiihtyvyys osoittaa silloin alas, joten paino on suurempi kuin tien tukivoima: $G - N = m\tfrac{v^2}{r}$. Tukivoima on painoa pienempi, ja matkustaja tuntee itsensä kevyeksi. Mitä suurempi nopeus, sitä pienempi tukivoima. Jos $\tfrac{v^2}{r}$ kasvaa yhtä suureksi kuin $g$, tukivoima on nolla. Jos se kasvaa suuremmaksi kuin $g$, auto irtoaa hetkeksi tiestä. Tie voi vain työntää autoa, ei vetää. Siksi tukivoima ei voi olla negatiivinen. Jos lasku antaa $N < 0$, auto ei enää kosketa tietä.
 
 <svg data-fig="nyppyla" viewBox="0 0 600 420" role="img" aria-label="Neljä kuvaa. Vasemmalla auto nyppylän huipulla, oikealla auto notkon pohjalla, ja alla kummankin voimakuvio. Nyppylän huipulla tukivoima on painoa pienempi ja kiihtyvyys osoittaa alas. Notkon pohjalla tukivoima on painoa suurempi ja kiihtyvyys osoittaa ylös." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-4-nyppyla.webp" x="0" y="1.2" width="600" height="428.8" preserveAspectRatio="none"/>
@@ -267,6 +267,6 @@ Moni ajattelee, että ympyräliikkeessä kappaleeseen vaikuttaa ulospäin **kesk
 ## Tiivistelmä
 - Tasaisessa ympyräliikkeessä ratanopeus on vakio, mutta nopeuden suunta muuttuu. Siksi kappale kiihtyy.
 - Normaalikiihtyvyys eli keskeiskiihtyvyys osoittaa kohti radan keskipistettä. Sen suuruus on $a_\text{n} = \tfrac{v^2}{r}$.
-- Kappaleeseen vaikuttavien voimien summa eli keskeisvoima osoittaa kohti keskipistettä: $\Sigma F = m\tfrac{v^2}{r}$. Se on todellisten voimien summa, ei oma voimansa.
+- Tasaisessa ympyräliikkeessä kappaleeseen vaikuttavien voimien summa eli keskeisvoima osoittaa kohti keskipistettä: $\Sigma F = m\tfrac{v^2}{r}$. Se on todellisten voimien summa, ei oma voimansa.
 - Kaarteessa keskeisvoiman antaa tien kitka ja narussa jännitysvoima. Nyppylän huipulla tukivoima on painoa pienempi, notkon pohjalla suurempi.
 - Maahan sidotussa koordinaatistossa todellista keskipakoisvoimaa ei ole. Pyörivässä koordinaatistossa se on näennäisvoima. Kun keskipisteeseen osoittava voima ei riitä, kappale jatkaa suoremmin kuin rata kaartaa.

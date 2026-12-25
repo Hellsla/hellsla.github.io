@@ -290,7 +290,7 @@
       "id": "fy5-14-L2-06",
       "level": 2,
       "core": true,
-      "text": "Huilu ja viulu soittavat saman sävelen. Mikrofoni nauhoitti äänet. Äänten FFT-spektreistä luettiin piikkien taajuudet ja suhteelliset korkeudet (esimerkkiaineisto). FFT-spektri näyttää, mitä taajuuksia äänessä on.\n\na) Mikä on soitetun sävelen perustaajuus?\n\nb) Kumpi soittimista kuulostaa kirkkaammalta ja miksi? Anna vastauslaatikkoon kohdan a) tulos hertseinä.",
+      "text": "Huilu ja viulu soittavat saman sävelen. Mikrofoni nauhoitti äänet. Äänten FFT-spektreistä luettiin piikkien taajuudet ja suhteelliset voimakkuudet (esimerkkiaineisto). FFT-spektri näyttää, mitä taajuuksia äänessä on.\n\na) Mikä on soitetun sävelen perustaajuus?\n\nb) Kumpi soittimista kuulostaa kirkkaammalta ja miksi? Anna vastauslaatikkoon kohdan a) tulos hertseinä.",
       "kind": [
         "data",
         "concept"
@@ -299,7 +299,7 @@
       "unit": "Hz",
       "tolerance": 0.02,
       "data": {
-        "caption": "Spektrien piikit, suhteellinen korkeus",
+        "caption": "Spektrien piikit, suhteellinen voimakkuus",
         "columns": [
           "$f\\,(\\text{Hz})$",
           "Huilu",
@@ -401,7 +401,7 @@
     {
       "id": "fy5-14-L3-02",
       "level": 3,
-      "text": "Viulisti soittaa A-kieltä yhtä aikaa $440\\,\\text{Hz}$:n viritysäänen kanssa. Hän kuulee huojuntataajuuden $4\\,\\text{Hz}$ eli neljä voimakasta hetkeä joka sekunti. Kun hän kiristää kieltä hieman, huojuntataajuus kasvaa arvoon $6\\,\\text{Hz}$. Mikä oli kielen taajuus ennen kiristämistä? Perustele, miksi vain yksi vastaus on mahdollinen.",
+      "text": "Viulisti soittaa A-kieltä yhtä aikaa $440\\,\\text{Hz}$:n viritysäänen kanssa. Hän kuulee huojuntataajuuden $4\\,\\text{Hz}$ eli neljä voimakasta hetkeä joka sekunti. Kun hän kiristää kieltä hieman, huojunta ei ensin hidastu. Se nopeutuu heti, ja huojuntataajuus kasvaa arvoon $6\\,\\text{Hz}$. Mikä oli kielen taajuus ennen kiristämistä? Perustele, miksi vain yksi vastaus on mahdollinen.",
       "answer": 444,
       "unit": "Hz",
       "tolerance": 0.002,

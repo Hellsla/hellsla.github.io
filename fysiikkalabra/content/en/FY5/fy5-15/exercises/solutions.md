@@ -45,7 +45,7 @@
 **Formula:** $$\begin{aligned} L_2 - L_1 &= 10\,\text{dB} \cdot \lg \dfrac{I_2}{I_0} - 10\,\text{dB} \cdot \lg \dfrac{I_1}{I_0} \\ &= 10\,\text{dB} \cdot \lg \dfrac{I_2}{I_1} \end{aligned}$$
 **Conversions:** Not needed: the ratio is a plain number.
 **Substitution:** $L_2 - L_1 = 10\,\text{dB} \cdot \lg 100 = 10\,\text{dB} \cdot 2 = 20\,\text{dB}$
-**Answer:** $20\,\text{dB}$; the factor $100$ is exact, so the result is exact.
+**Answer:** $20\,\text{dB}$. The factor $100$ is exact, so the result is exact.
 **Reasonableness:** A hundredfold increase is two tenfold steps in succession, and each raises the level by $10\,\text{dB}$: $10\,\text{dB} + 10\,\text{dB} = 20\,\text{dB}$. The level rises by $20\,\text{dB}$, not a hundredfold: the decibel scale is logarithmic.
 
 ## fy5-15-L2-01
@@ -85,7 +85,7 @@
 **Formula:** $$\begin{aligned} I &= N I_1 \\ L - L_1 &= 10\,\text{dB} \cdot \lg \dfrac{I}{I_1} \\ &= 10\,\text{dB} \cdot \lg N \\ \lg N &= \dfrac{L - L_1}{10\,\text{dB}} \\ N &= 10^{\,(L - L_1)/(10\,\text{dB})} \end{aligned}$$
 **Conversions:** Not needed: the levels are in decibels, and the decibels cancel.
 **Substitution:** $N = 10^{\,(91\,\text{dB} - 85\,\text{dB})/(10\,\text{dB})} = 10^{0.6} = 3.98$
-**Answer:** $4$ saws; the number is a whole number, and $3.98$ rounds to it, because the levels are given in whole decibels.
+**Answer:** $4$ saws. The number is a whole number, and $3.98$ rounds to it, because the levels are given in whole decibels.
 **Reasonableness:** Two saws would raise the level by $3\,\text{dB}$ and four by $6\,\text{dB}$, that is $85\,\text{dB} + 6\,\text{dB} = 91\,\text{dB}$. This matches the given level, so four saws is the right number.
 
 ## fy5-15-L2-08
@@ -352,9 +352,9 @@ $$\begin{aligned} I &\approx \dfrac{10^{-3}\,\text{W}}{10^{3}\,\text{m}^2} \\ &=
 
 $$\begin{aligned} I &= \dfrac{P}{4\pi r^2} \\ &= \dfrac{1.0\cdot10^{-3}\,\text{W}}{4\pi \cdot (10\,\text{m})^2} \\ &= 7.96\cdot10^{-7}\,\text{W/m}^2 \end{aligned}$$
 
-The factor $7.96$ is greater than $3$, so the value is closer to $10^{-6}$ than to $10^{-7}$ and the order of magnitude is $10^{-6}\,\text{W/m}^2$.
+The factor $7.96$ is greater than about $3$ (the limit is $\sqrt{10} \approx 3.2$, chapter *Physics as a science and the scales of the universe*), so the value is closer to $10^{-6}$ than to $10^{-7}$ and the order of magnitude is $10^{-6}\,\text{W/m}^2$.
 
-**Answer:** $10^{-6}\,\text{W/m}^2$; reasoning: the power spreads over a sphere, $I = P/(4\pi r^2)$, and the distance is substituted in metres.
+**Answer:** $10^{-6}\,\text{W/m}^2$. The reason is that the power spreads over a sphere, $I = P/(4\pi r^2)$, and the distance is substituted in metres.
 
 **Reasonableness:** At a distance of $12\,\text{m}$ the intensity is $5.5\cdot10^{-7}\,\text{W/m}^2$ and at $8\,\text{m}$ it is $1.2\cdot10^{-6}\,\text{W/m}^2$, always the same order of magnitude $10^{-6}\,\text{W/m}^2$. The intensity level is
 

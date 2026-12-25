@@ -156,7 +156,7 @@ new p5((p) => {
     p.stroke(...BLUE); p.strokeWeight(3.5 * sk); p.line(486, ay, 576 - 14 * sk, ay); p.strokeCap(p.ROUND);
     p.stroke(255, 255, 255, 215); p.strokeWeight(1.2 * sk); p.strokeJoin(p.MITER); p.fill(...BLUE); p.triangle(578, ay, 576 - 16 * sk, ay - 8 * sk, 576 - 16 * sk, ay + 8 * sk);
     p.strokeJoin(p.ROUND); p.noStroke();
-    lab('$v$', 478, ay + fh * 0.36, 'r', BLUE);
+    lab('$\\overline{v}$', 478, ay + fh * 0.36, 'r', BLUE);
     // λ between two neighbouring crests (transverse) or compressions (longitudinal), continuous wave only
     if (P.lahde === 'jatkuva') {
       const front = Math.min(v * t, XMAXM), off = P.aalto === 'poik' ? 0.25 : 1.0, xs = [];
