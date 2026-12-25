@@ -104,7 +104,7 @@
         },
         {
           "text": "The mass stays the same, but the weight decreases, because Jupiter is a gas planet and the object has no surface to press against.",
-          "feedback": "In the values of the model the weight increases to $248\\,\\text{N}$. Weight does not come from pressing against a surface but from the interaction between the object and the celestial body; a force meter measures it regardless of what is under the meter."
+          "feedback": "In the values of the model the weight increases to $248\\,\\text{N}$. Weight does not come from pressing against a surface but from the interaction between the object and the celestial body; a force meter held still measures it regardless of what is under the meter."
         }
       ]
     },
@@ -364,7 +364,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "2. Mass and weight in everyday language",
-      "prompt": "A shop scale shows a reading of $1.5\\,\\text{kg}$ for a bottle of water. Which of the following statements is correct in physics?",
+      "prompt": "A shop scale shows a reading of $1.5\\,\\text{kg}$ for a bottle of water. The mass of the bottle itself is ignored. Which of the following statements is correct in physics?",
       "choices": [
         {
           "text": "The weight of the water is $1.5\\,\\text{kg}$, because the kilogram is a unit of weight.",

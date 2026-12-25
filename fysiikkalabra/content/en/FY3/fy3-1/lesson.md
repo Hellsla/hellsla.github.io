@@ -30,7 +30,7 @@ A spring stretches $3.0\,\text{cm}$ when a force of $4.0\,\text{N}$ acts on it. 
 The extension is directly proportional to the force. The force is three times as large, so the extension is $3 \cdot 3.0\,\text{cm} = 9.0\,\text{cm}$.
 ```
 
-<svg data-fig="force-extension" viewBox="0 0 600 330" role="img" aria-label="Graph to scale: extension x of a spring in centimetres as a function of force F, for F from 0 to 11 N. The measurement points 2.5 N and 1.0 cm, 5.0 N and 2.0 cm, and 10 N and 4.0 cm are on the same straight line through the origin; dashed lines show the values of the points on the axes." style="max-width:100%;font-size:24px">
+<svg data-fig="force-extension" viewBox="0 0 600 330" role="img" aria-label="Graph to scale: extension x of a spring in centimetres as a function of force F, for F from 0 to 11 N. The points 2.5 N and 1.0 cm, 5.0 N and 2.0 cm, and 10 N and 4.0 cm are on the same straight line through the origin; dashed lines show the values of the points on the axes." style="max-width:100%;font-size:24px">
   <line x1="179.5" y1="290" x2="179.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="267.5" y1="290" x2="267.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="355" y1="290" x2="355" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

@@ -239,7 +239,7 @@ Another mistake is to think of a heat pump as a perpetual motion machine, becaus
 
 ## Summary
 - A gas that expands at constant pressure does the work $W_\text{g} = p\,\Delta V$, which is the area under the ($V$, $p$) graph. In the first law $\Delta U = Q + W$ the work $W$ is the work done on the gas, so for an expanding gas $W = -W_\text{g}$ and $\Delta U = Q - p\,\Delta V$.
-- A piston machine can repeat its work only if the gas is cooled before the piston is returned; then heat is transferred to something colder.
+- A piston machine can repeat its work only if the gas is cooled before the piston is returned or while it is returning; then heat is transferred to something colder.
 - A heat engine takes heat $Q_1$ from a hot source, does work $W$ and gives up heat $Q_2$ to a colder environment: $W = Q_1 - Q_2$.
 - Efficiency is $\eta = W/Q_1 = (Q_1 - Q_2)/Q_1$. A heat engine cannot turn all the heat into work.
 - The efficiency of electricity production of a condensing power plant is about $40\,\%$. In combined production of electricity and heat the heat of the condenser is used as district heating, so the overall efficiency, in which electricity and heat both count as useful, is 85–$90\,\%$.

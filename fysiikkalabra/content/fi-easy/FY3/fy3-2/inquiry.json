@@ -119,7 +119,7 @@
         {
           "text": "Aino: $W = 0$, koska voima on kohtisuorassa liikettä vastaan eikä reppuun siirry energiaa.",
           "correct": true,
-          "feedback": "Juuri näin. Liikettä vastaan kohtisuora voima ei tee työtä. Lihaksesi kuluttavat silti energiaa, kun ne pitävät voimaa yllä. Se ei kuitenkaan ole reppuun tehtyä työtä. Todiste on Teoriatiivistelmän kuvassa ja mallissa. Työ lasketaan vain liikkeen suuntaisesta voimasta. Kannattelevassa voimassa ei ole liikkeen suuntaista osaa."
+          "feedback": "Juuri näin. Liikettä vastaan kohtisuora voima ei tee työtä. Lihaksesi kuluttavat silti energiaa, kun ne pitävät voimaa yllä. Se ei kuitenkaan ole reppuun tehtyä työtä. Todiste on Teorian kuvassa ja mallissa. Työ lasketaan vain liikkeen suuntaisesta voimasta. Kannattelevassa voimassa ei ole liikkeen suuntaista osaa."
         },
         {
           "text": "Cem: Työ on jotain nollan ja $2{,}0\\,\\text{kJ}$:n väliltä, koska osa voimasta on liikkeen suuntainen.",

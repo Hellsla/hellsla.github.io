@@ -89,7 +89,7 @@
           "feedback": "In the model readings, the fast push heated more ($\\Delta T$ about $53\\,\\text{K}$, the slow one $37\\,\\text{K}$), but the work was also greater: $19.1\\,\\text{J}$ and $13.1\\,\\text{J}$. When you divide $\\Delta T$ by the work, you get about $2.8\\,\\text{K/J}$ for both. The speed matters only through the work: the temperature rose exactly as much as the work done."
         },
         {
-          "text": "The number of pushes: in a slow push the particles have time to hit the piston more often, so the gas warms more.",
+          "text": "The number of hits: in a slow push the particles have time to hit the piston more often, so the gas warms more.",
           "feedback": "In a slow push there are more hits, but each hit speeds the particle up less. In the model readings the slow push heated less: $\\Delta T$ about $37\\,\\text{K}$ and $W = +13.1\\,\\text{J}$, the fast one $53\\,\\text{K}$ and $+19.1\\,\\text{J}$. The rise in temperature followed the work."
         },
         {
@@ -290,7 +290,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Apply to a new situation",
-      "prompt": "A fire piston has a closed cylinder with tinder at the bottom. The piston is pushed quickly down with the palm of the hand, and the compressed air gets so hot that the tinder ignites. The palm pushes the piston with an average force of $75\\,\\text{N}$ over a distance of $8.0\\,\\text{cm}$, and during the compression a quantity of heat of $0.60\\,\\text{J}$ has time to be transferred from the air to the walls. By how much does the internal energy of the air increase? Assume that all the work of the palm is done on the air (ignore friction). Give the answer in joules.",
+      "prompt": "A fire piston has a closed cylinder with tinder at the bottom. The piston is pushed quickly down with the palm of the hand, and the compressed air gets so hot that the tinder ignites. The palm pushes the piston with an average force of $75\\,\\text{N}$ over a distance of $8.0\\,\\text{cm}$, and during the compression a quantity of heat of $0.60\\,\\text{J}$ has time to be transferred from the air to the walls. By how much does the internal energy of the air increase? Assume that all the work of the palm is done on the air (ignore friction and the work done by the outside air). Give the answer in joules.",
       "answer": 5.4,
       "unit": "J",
       "tolerance": 0.02,
@@ -309,7 +309,7 @@
           "feedback": "The distance must be converted to metres before multiplying: $8.0\\,\\text{cm} = 0.080\\,\\text{m}$, so $W = 6.0\\,\\text{J}$. A joule is a newton metre, $1\\,\\text{J} = 1\\,\\text{N}\\cdot\\text{m}$."
         }
       ],
-      "solution": "**Given:** the system is the air in the cylinder; force of the palm $F = 75\\,\\text{N}$ (average), distance $s = 8.0\\,\\text{cm}$, heat transferred from the air to the walls $0.60\\,\\text{J}$; friction is ignored\n\n**Find:** the increase in internal energy of the air $\\Delta U$ in joules\n\n**Principle:** Energy is conserved, so the change in internal energy is the sum of the heat and work transferred into the system. The piston is part of the surroundings, which do work $W = Fs$ on the air, because the force and the displacement are in the same direction and the average force is known. Heat is transferred out of the air, so $Q$ is negative.\n\n**Formula:**\n\n$$\\Delta U = Q + W = Q + Fs$$\n\n**Conversions:** Distance to metres: $s = 8.0\\,\\text{cm} = 0.080\\,\\text{m}$, so that $Fs$ comes out in joules ($1\\,\\text{N}\\cdot\\text{m} = 1\\,\\text{J}$).\n\n**Substitution:** $\\Delta U = -0.60\\,\\text{J} + 75\\,\\text{N} \\cdot 0.080\\,\\text{m} = -0.60\\,\\text{J} + 6.0\\,\\text{J} = 5.4\\,\\text{J}$\n\n**Answer:** $5.4\\,\\text{J}$, two significant figures, like the data $0.60\\,\\text{J}$ and $8.0\\,\\text{cm}$.\n\n**Reasonableness:** The compression is so fast that only a small part of the work ($0.60\\,\\text{J}$, or $10\\,\\%$ of $6.0\\,\\text{J}$) has time to be transferred out, so $\\Delta U$ is close to the work of $6.0\\,\\text{J}$ and positive. A few joules are enough to heat the small amount of air in the cylinder to the ignition temperature of the tinder. If no heat were transferred, the result would be $6.0\\,\\text{J}$.",
+      "solution": "**Given:** the system is the air in the cylinder; force of the palm $F = 75\\,\\text{N}$ (average), distance $s = 8.0\\,\\text{cm}$, heat transferred from the air to the walls $0.60\\,\\text{J}$; friction and the work done by the outside air are ignored\n\n**Find:** the increase in internal energy of the air $\\Delta U$ in joules\n\n**Principle:** Energy is conserved, so the change in internal energy is the sum of the heat and work transferred into the system. The piston is part of the surroundings, which do work $W = Fs$ on the air, because the force and the displacement are in the same direction and the average force is known. Heat is transferred out of the air, so $Q$ is negative.\n\n**Formula:**\n\n$$\\Delta U = Q + W = Q + Fs$$\n\n**Conversions:** Distance to metres: $s = 8.0\\,\\text{cm} = 0.080\\,\\text{m}$, so that $Fs$ comes out in joules ($1\\,\\text{N}\\cdot\\text{m} = 1\\,\\text{J}$).\n\n**Substitution:** $\\Delta U = -0.60\\,\\text{J} + 75\\,\\text{N} \\cdot 0.080\\,\\text{m} = -0.60\\,\\text{J} + 6.0\\,\\text{J} = 5.4\\,\\text{J}$\n\n**Answer:** $5.4\\,\\text{J}$, two significant figures, like the data $0.60\\,\\text{J}$ and $8.0\\,\\text{cm}$.\n\n**Reasonableness:** The compression is so fast that only a small part of the work ($0.60\\,\\text{J}$, or $10\\,\\%$ of $6.0\\,\\text{J}$) has time to be transferred out, so $\\Delta U$ is close to the work of $6.0\\,\\text{J}$ and positive. A few joules are enough to heat the small amount of air in the cylinder to the ignition temperature of the tinder. If no heat were transferred, the result would be $6.0\\,\\text{J}$.",
       "optional": true
     },
     {
@@ -362,7 +362,7 @@
         },
         {
           "text": "Temperature is transferred from the stone to the water until the temperatures are equal.",
-          "feedback": "Temperature is not transferred anywhere. It measures the average kinetic energy of the particles. The quantity that is transferred is energy, called heat, and as a result the temperature of the stone falls and that of the water rises."
+          "feedback": "Temperature is not transferred anywhere. In a gas it measures the average kinetic energy of the particles. The quantity that is transferred is energy, called heat, and as a result the temperature of the stone falls and that of the water rises."
         }
       ]
     },

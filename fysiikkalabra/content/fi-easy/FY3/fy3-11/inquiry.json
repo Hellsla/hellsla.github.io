@@ -60,7 +60,7 @@
       "choices": [
         {
           "text": "$W_\\text{k} = 200\\,\\text{J}$, koska työ määräytyy paineesta, joka pysyy $200\\,\\text{kPa}$:ssa.",
-          "feedback": "Kokeessa paine on joka rivillä $200\\,\\text{kPa}$. Mallissa $W_\\text{k}$ kasvaa kuitenkin tilavuuden muutoksen mukana: $\\Delta V = 1{,}00\\,\\text{l}$ antaa $200\\,\\text{J}$ ja $\\Delta V = 1{,}50\\,\\text{l}$ antaa $300\\,\\text{J}$. Pelkkä paine ei tee työtä. Mäntä tekee työtä vain silloin, kun se liikkuu."
+          "feedback": "Kokeessa paine on joka rivillä $200\\,\\text{kPa}$. Mallissa $W_\\text{k}$ kasvaa kuitenkin tilavuuden muutoksen mukana: $\\Delta V = 1{,}00\\,\\text{l}$ antaa $200\\,\\text{J}$ ja $\\Delta V = 1{,}50\\,\\text{l}$ antaa $300\\,\\text{J}$. Pelkkä paine ei tee työtä. Kaasu tekee työtä vain silloin, kun mäntä liikkuu."
         },
         {
           "text": "$W_\\text{k} = 300\\,\\text{J}$",
@@ -252,7 +252,7 @@
       "optional": true,
       "title": "Miten hyötysuhdetta voi parantaa?",
       "prompt": "Valitse *jäähdytä ensin* ja $Q = 500\\,\\text{J}$. Aja kierros kolmella paineen $p_2$ arvolla: $160\\,\\text{kPa}$, $100\\,\\text{kPa}$ ja $40\\,\\text{kPa}$. Kirjaa $Q_1$, $Q_2$, $W$ ja $\\eta$. Miten hyötysuhde riippuu paineesta $p_2$? Kuinka kylmää kaasu on alhaalla ($V = 1{,}0\\,\\textsf{l}$) paineessa $40\\,\\text{kPa}$, jos sen lämpötila on alussa $300\\,\\text{K}$? Mikä mallissa on epärealistista eli ei vastaa todellisuutta?",
-      "model": "$p_2 = 160\\,\\text{kPa}$: $Q_1 = 560\\,\\text{J}$, $Q_2 = 520\\,\\text{J}$, $W = 40\\,\\text{J}$, $\\eta = 7{,}1\\,\\%$. $p_2 = 100\\,\\text{kPa}$: $650\\,\\text{J}$, $550\\,\\text{J}$, $100\\,\\text{J}$ ja $15\\,\\%$. $p_2 = 40\\,\\text{kPa}$: $740\\,\\text{J}$, $580\\,\\text{J}$, $160\\,\\text{J}$ ja $22\\,\\%$. Mitä pienempi $p_2$ on, sitä vähemmän työtä männän palauttaminen vaatii ja sitä suurempi hyötysuhde on. Kylmään veteen siirtyy silti aina lämpöä. Samassa tilavuudessa paine on verrannollinen kelvinlämpötilaan. Siksi $T = 300\\,\\text{K} \\cdot 40/200 = 60\\,\\text{K}$. Vesi ei ole nestettä näin kylmänä. Siksi hyötysuhdetta $22\\,\\%$ ei saa tällä kierroksella, jos jäähdytetään vedellä. Hyötysuhdetta rajoittaa se, kuinka kylmää jäähdytystä on saatavilla.",
+      "model": "$p_2 = 160\\,\\text{kPa}$: $Q_1 = 560\\,\\text{J}$, $Q_2 = 520\\,\\text{J}$, $W = 40\\,\\text{J}$, $\\eta = 7\\,\\%$. $p_2 = 100\\,\\text{kPa}$: $650\\,\\text{J}$, $550\\,\\text{J}$, $100\\,\\text{J}$ ja $15\\,\\%$. $p_2 = 40\\,\\text{kPa}$: $740\\,\\text{J}$, $580\\,\\text{J}$, $160\\,\\text{J}$ ja $22\\,\\%$. Mitä pienempi $p_2$ on, sitä vähemmän työtä männän palauttaminen vaatii ja sitä suurempi hyötysuhde on. Kylmään veteen siirtyy silti aina lämpöä. Samassa tilavuudessa paine on verrannollinen kelvinlämpötilaan. Siksi $T = 300\\,\\text{K} \\cdot 40/200 = 60\\,\\text{K}$. Vesi ei ole nestettä näin kylmänä. Siksi hyötysuhdetta $22\\,\\%$ ei saa tällä kierroksella, jos jäähdytetään vedellä. Hyötysuhdetta rajoittaa se, kuinka kylmää jäähdytystä on saatavilla.",
       "criteria": [
         "Kirjasin kolmen paineen $Q_1$, $Q_2$, $W$ ja $\\eta$.",
         "Perustelin lukemilla, että hyötysuhde kasvaa, kun $p_2$ pienenee.",

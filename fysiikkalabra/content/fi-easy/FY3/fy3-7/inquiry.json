@@ -142,7 +142,7 @@
       "type": "sim",
       "text": "Simulaatiossa jäätä lämmitetään $-20\\,{}^\\circ\\text{C}$:sta vakioteholla normaalissa ilmanpaineessa. Lämmitys jatkuu, kunnes jää on muuttunut 130-asteiseksi höyryksi.",
       "howto": "Paina *Lämmitä* ja seuraa $(t, T)$-kuvaajaa: missä kohdissa lämpötila nousee ja missä se pysyy paikallaan?",
-      "model": "Malli olettaa, että kaikki kuumentimen energia siirtyy aineeseen. Malli olettaa myös, että paine pysyy normaalissa ilmanpaineessa $p = 101\\,\\text{kPa}$. Astiaa sulkee kevyt, vapaasti liikkuva mäntä. Höyry ei poistu astiasta vaan laajenee männän alla. Kuvassa mäntä pysyy paikallaan. Oikeasti mäntä nousisi korkealle, sillä höyryn tilavuus on noin 1700-kertainen veteen verrattuna. Siksi vesi kiehuu $100\\,{}^\\circ\\text{C}$:ssa. Höyryn lämpenemiseen käytetään vakiopaineen ominaislämpökapasiteettia $2{,}0\\,\\text{kJ/(kg}\\cdot\\text{K)}$. Avoimessa kattilassa höyry karkaisi, eikä se lämpenisi $130\\,{}^\\circ\\text{C}$:seen. Suljetussa jäykässä astiassa paine kasvaisi höyryn muodostuessa ja kiehumislämpötila nousisi. Silloin käyrässä ei olisi vaakasuoraa osaa tasan $100\\,{}^\\circ\\text{C}$:ssa. Ruudun arvot ovat mallin laskemia. Ne eivät ole mittauksia oikeasta astiasta."
+      "model": "Malli olettaa, että kaikki kuumentimen energia siirtyy aineeseen. Malli olettaa myös, että paine pysyy normaalissa ilmanpaineessa $p = 101\\,\\text{kPa}$. Astiaa sulkee kevyt, vapaasti liikkuva mäntä. Höyry ei poistu astiasta vaan laajenee männän alla. Kuvassa mäntä pysyy paikallaan. Oikeasti mäntä nousisi korkealle, sillä höyryn tilavuus on noin 1700-kertainen veteen verrattuna. Normaalissa ilmanpaineessa vesi kiehuu $100\\,{}^\\circ\\text{C}$:ssa. Höyryn lämpenemiseen käytetään vakiopaineen ominaislämpökapasiteettia $2{,}0\\,\\text{kJ/(kg}\\cdot\\text{K)}$. Avoimessa kattilassa höyry karkaisi, eikä se lämpenisi $130\\,{}^\\circ\\text{C}$:seen. Suljetussa jäykässä astiassa paine kasvaisi höyryn muodostuessa ja kiehumislämpötila nousisi. Silloin käyrässä ei olisi vaakasuoraa osaa tasan $100\\,{}^\\circ\\text{C}$:ssa. Ruudun arvot ovat mallin laskemia. Ne eivät ole mittauksia oikeasta astiasta."
     },
     {
       "id": "exp-1",
@@ -369,7 +369,7 @@
         },
         {
           "text": "Mikään ei muutu, koska kiehuvan veden lämpötila ei muutu.",
-          "feedback": "Lämpötila todella pysyy samana, mutta höyrystymisen nopeus muuttuu. Siirtyvä energia ei katoa. Se höyrystää enemmän vettä sekunnissa. Siksi vesi kiehuu pois nopeammin."
+          "feedback": "Lämpötila todella pysyy samana, mutta höyrystymisen nopeus muuttuu. Siirtyvä energia ei katoa. Se höyrystää enemmän vettä sekunnissa. Normaalissa ilmanpaineessa vesi kiehuu pois nopeammin."
         }
       ]
     },

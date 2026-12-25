@@ -104,7 +104,7 @@
         },
         {
           "text": "Massa pysyy samana, mutta paino pienenee, koska Jupiter on kaasuplaneetta eikä kappaleella ole pintaa, jota vasten painaa.",
-          "feedback": "Mallin arvoissa paino kasvaa $248\\,\\text{N}$:iin. Paino ei synny siitä, että kappale painaa pintaa vasten. Se syntyy kappaleen ja taivaankappaleen välisestä vuorovaikutuksesta. Voimamittari mittaa sitä, vaikka mittarin alla ei olisi mitään."
+          "feedback": "Mallin arvoissa paino kasvaa $248\\,\\text{N}$:iin. Paino ei synny siitä, että kappale painaa pintaa vasten. Se syntyy kappaleen ja taivaankappaleen välisestä vuorovaikutuksesta. Paikallaan pidetty voimamittari mittaa sitä, vaikka mittarin alla ei olisi mitään."
         }
       ]
     },
@@ -364,7 +364,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "2. Massa ja paino arkikielessä",
-      "prompt": "Kaupan vaaka näyttää pullolliselle vettä lukeman $1{,}5\\,\\text{kg}$. Mikä seuraavista väitteistä on fysiikan kannalta oikein?",
+      "prompt": "Kaupan vaaka näyttää pullolliselle vettä lukeman $1{,}5\\,\\text{kg}$. Pullon oma massa jätetään huomiotta. Mikä seuraavista väitteistä on fysiikan kannalta oikein?",
       "choices": [
         {
           "text": "Veden paino on $1{,}5\\,\\text{kg}$, koska kilogramma on painon yksikkö.",

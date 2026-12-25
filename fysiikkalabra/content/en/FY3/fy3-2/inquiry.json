@@ -109,17 +109,17 @@
       "type": "choice",
       "layout": "models",
       "title": "Prediction 3: the backpack in the corridor",
-      "prompt": "You carry a backpack that weighs $98\\,\\text{N}$ for $20\\,\\text{m}$ along a level corridor at a steady speed. Three students explain how much work your supporting force does on the backpack. Who is right? The simulation does not test this, because in it the force is always in the direction of motion; compare your prediction with the model and the figure in the Theory summary.",
+      "prompt": "You carry a backpack that weighs $98\\,\\text{N}$ for $20\\,\\text{m}$ along a level corridor at a steady speed. Three students explain how much work your supporting force does on the backpack. Who is right? The simulation does not test this, because in it the force is always in the direction of motion; compare your prediction with the model and the figure in the Theory section.",
       "justify": true,
       "choices": [
         {
           "text": "Bea: $$\\begin{aligned} W &= Fs \\\\ &= 98\\,\\text{N} \\cdot 20\\,\\text{m} \\\\ &\\approx 2.0\\,\\text{kJ} \\end{aligned}$$, because the force acts over the whole distance.",
-          "feedback": "The formula $W = Fs$ holds only when the force is in the direction of motion. The supporting force points up, but the backpack moves sideways. Come back to this in the Theory summary."
+          "feedback": "The formula $W = Fs$ holds only when the force is in the direction of motion. The supporting force points up, but the backpack moves sideways. Come back to this in the Theory section."
         },
         {
           "text": "Aino: $W = 0$, because the force is perpendicular to the motion and no energy is transferred to the backpack.",
           "correct": true,
-          "feedback": "Exactly: a force perpendicular to the motion does no work. Your muscles still use energy to maintain the force, but that is not work done on the backpack. The evidence is in the figure and the model in the Theory summary: work is calculated only from the force in the direction of motion, and the supporting force has none."
+          "feedback": "Exactly: a force perpendicular to the motion does no work. Your muscles still use energy to maintain the force, but that is not work done on the backpack. The evidence is in the figure and the model in the Theory section: work is calculated only from the force in the direction of motion, and the supporting force has none."
         },
         {
           "text": "Cem: The work is something between zero and $2.0\\,\\text{kJ}$, because part of the force is in the direction of motion.",

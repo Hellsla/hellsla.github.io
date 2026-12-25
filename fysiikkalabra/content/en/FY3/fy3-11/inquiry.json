@@ -60,7 +60,7 @@
       "choices": [
         {
           "text": "$W_\\text{g} = 200\\,\\text{J}$, because the work is determined by the pressure, which stays at $200\\,\\text{kPa}$.",
-          "feedback": "In the experiment the pressure is $200\\,\\text{kPa}$ on every row, but in the model $W_\\text{g}$ grows with the change in volume: $\\Delta V = 1.00\\,\\text{l}$ gives $200\\,\\text{J}$ and $\\Delta V = 1.50\\,\\text{l}$ gives $300\\,\\text{J}$. Pressure alone does no work; the piston does work only when it moves."
+          "feedback": "In the experiment the pressure is $200\\,\\text{kPa}$ on every row, but in the model $W_\\text{g}$ grows with the change in volume: $\\Delta V = 1.00\\,\\text{l}$ gives $200\\,\\text{J}$ and $\\Delta V = 1.50\\,\\text{l}$ gives $300\\,\\text{J}$. Pressure alone does no work; the gas does work only when the piston moves."
         },
         {
           "text": "$W_\\text{g} = 300\\,\\text{J}$",
@@ -252,7 +252,7 @@
       "optional": true,
       "title": "How can the efficiency be improved?",
       "prompt": "Choose *cool first* and $Q = 500\\,\\text{J}$. Run the cycle when $p_2$ is $160\\,\\text{kPa}$, $100\\,\\text{kPa}$ and $40\\,\\text{kPa}$, and record $Q_1$, $Q_2$, $W$ and $\\eta$. How does the efficiency depend on the pressure $p_2$? How cold is the gas at the bottom ($V = 1.0\\,\\textsf{l}$) at the pressure $40\\,\\text{kPa}$, if its temperature in the initial state is $300\\,\\text{K}$? What is unrealistic in the model?",
-      "model": "$p_2 = 160\\,\\text{kPa}$: $Q_1 = 560\\,\\text{J}$, $Q_2 = 520\\,\\text{J}$, $W = 40\\,\\text{J}$, $\\eta = 7.1\\,\\%$. $p_2 = 100\\,\\text{kPa}$: $650\\,\\text{J}$, $550\\,\\text{J}$, $100\\,\\text{J}$ and $15\\,\\%$. $p_2 = 40\\,\\text{kPa}$: $740\\,\\text{J}$, $580\\,\\text{J}$, $160\\,\\text{J}$ and $22\\,\\%$. The smaller $p_2$ is, the less work it takes to return the piston and the greater the efficiency. Some heat still always goes into the cold water. At the same volume the pressure is proportional to the temperature in kelvins, so $T = 300\\,\\text{K} \\cdot 40/200 = 60\\,\\text{K}$. Water is not a liquid at such a low temperature, so the efficiency $22\\,\\%$ cannot be reached in this cycle by cooling with water. The efficiency is limited by how cold the available cooling is.",
+      "model": "$p_2 = 160\\,\\text{kPa}$: $Q_1 = 560\\,\\text{J}$, $Q_2 = 520\\,\\text{J}$, $W = 40\\,\\text{J}$, $\\eta = 7\\,\\%$. $p_2 = 100\\,\\text{kPa}$: $650\\,\\text{J}$, $550\\,\\text{J}$, $100\\,\\text{J}$ and $15\\,\\%$. $p_2 = 40\\,\\text{kPa}$: $740\\,\\text{J}$, $580\\,\\text{J}$, $160\\,\\text{J}$ and $22\\,\\%$. The smaller $p_2$ is, the less work it takes to return the piston and the greater the efficiency. Some heat still always goes into the cold water. At the same volume the pressure is proportional to the temperature in kelvins, so $T = 300\\,\\text{K} \\cdot 40/200 = 60\\,\\text{K}$. Water is not a liquid at such a low temperature, so the efficiency $22\\,\\%$ cannot be reached in this cycle by cooling with water. The efficiency is limited by how cold the available cooling is.",
       "criteria": [
         "I recorded $Q_1$, $Q_2$, $W$ and $\\eta$ for the three pressures.",
         "I used the readings to show that the efficiency increases as $p_2$ decreases.",

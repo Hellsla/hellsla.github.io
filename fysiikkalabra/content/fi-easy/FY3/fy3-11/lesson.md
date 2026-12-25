@@ -233,7 +233,7 @@ Toinen virhe on pitää lämpöpumppua ikiliikkujana, koska se luovuttaa enemmä
 
 ## Tiivistelmä
 - Vakiopaineessa laajeneva kaasu tekee työn $W_\text{k} = p\,\Delta V$. Se on ($V$, $p$)-kuvaajan alle jäävä pinta-ala. Ensimmäisessä pääsäännössä $\Delta U = Q + W$ työ $W$ on kaasuun tehty työ. Siksi laajenevalle kaasulle $W = -W_\text{k}$ ja $\Delta U = Q - p\,\Delta V$.
-- Mäntäkone voi toistaa työnsä vain, jos kaasu jäähdytetään ennen kuin mäntä palautetaan. Silloin lämpöä siirtyy kylmempään.
+- Mäntäkone voi toistaa työnsä vain, jos kaasu jäähdytetään ennen männän palautusta tai sen aikana. Silloin lämpöä siirtyy kylmempään.
 - Lämpövoimakone ottaa lämpöä $Q_1$ kuumasta lähteestä, tekee työn $W$ ja luovuttaa lämmön $Q_2$ kylmempään ympäristöön: $W = Q_1 - Q_2$.
 - Hyötysuhde on $\eta = W/Q_1 = (Q_1 - Q_2)/Q_1$. Lämpövoimakone ei voi muuttaa kaikkea lämpöä työksi.
 - Lauhdevoimalaitoksen sähköntuotannon hyötysuhde on noin $40\,\%$. Sähkön ja lämmön yhteistuotannossa lauhduttimen lämpö käytetään kaukolämpönä. Siksi kokonaishyötysuhde, jossa hyödyksi lasketaan sähkö ja lämpö, on 85–$90\,\%$.
