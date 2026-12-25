@@ -206,13 +206,13 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Conclusion: why is energy transferred like this?",
-      "prompt": "Based on the data, write: Why do power lines use high voltage? What share of the energy is lost in the electricity grid and in the district heating network? What happens to the lost energy? Also say whether the numbers are model values or measured results.",
+      "prompt": "Based on the data, write: Why do power lines use high voltage? What share of the energy is lost in the electricity grid and in the district heating network? What happens to the lost energy? Also say which numbers are model values and which are statistics.",
       "model": "The same power is transferred at high voltage with a smaller electric current, and a wire gets warmer as the current grows. In the example of the model, when $10\\,\\text{MW}$ is transferred, $8.0\\,\\%$ is lost at $20\\,\\text{kV}$ but only $0.020\\,\\%$ at $400\\,\\text{kV}$, so long distances are covered with high voltage. In Finland the loss of the electricity grid in 2024 was about $4\\,\\%$ and that of the district heating network about $9\\,\\%$ (Finnish Energy). The loss of district heating is larger because hot water is clearly warmer than its surroundings and heat escapes through the insulation along the whole way. The loss does not disappear but turns into heat in the surroundings, so the energy is conserved, but the user gets no benefit from it.",
       "criteria": [
         "I explained that at high voltage the same power is transferred with a smaller electric current and therefore the wire gets less warm.",
         "I used numbers: the loss of the electricity grid about $4\\,\\%$ and that of district heating about $9\\,\\%$.",
         "I said that the loss is heat in the surroundings and that energy does not disappear.",
-        "I mentioned that the $10\\,\\text{MW}$ values in the table were examples from a model."
+        "I mentioned that the $10\\,\\text{MW}$ values in the table were examples from a model and that the losses of $4\\,\\%$ and $9\\,\\%$ are statistics."
       ]
     },
     {
