@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5cf9beff821e075c
+CONTENT-HASH: 493a2442fd3e9510
 
 ## Blocking
 
 ## Polish
-- exercises.json (L2-08) — tolerance 0.06 rejects 1.8 cm, a result within the stated reading accuracy — about 0.11 (carried over).
-- solutions.md (L2-09) — three significant figures from a half-life read to about ±5 min — 330 min ± 15 min (carried over).
+- exercises.json (L2-08) — tolerance 0.06 rejects 1,8 cm, a result within the reading accuracy of the graph — about 0.13 (carried over; 0,2 : 1,6 = 0,125).
 
 ## Checked
-- Delta review; earlier checks stand.
-- Mistake values recomputed: 150.2 MBq (600 divided by the number of half-lives), 5 and 2.5 µSv (distance taken linearly, distance ignored), 1.727 mm (half-value thickness of 140 keV). Feedback fits and gives no answer away.
-- Keys: 37.67 → 38 MBq, 10 µSv, 25.9 → 26 mm.
-- "An image calculated from many segments" is right and matches the brief's lesson; option feedback and model answer now say the same.
-- The new rounding reason for 38 MBq is sound; "Reading the table" names the source rightly.
+- Delta review: the reasonableness check of L3-02; the rest stands on the earlier PASS.
+- Recomputed: 1.0/0.27 = 3.704, 1.0/1.8 = 0.556, difference 3.148, ratio 2^3.148 = 8.87, answer 8.9.
+- The sentence now states a difference of about three halvings, which is what 2³ = 8 needs; it can no longer be read as a ratio (that would be 6.7).
+- The approximate check 8 agrees with 8.9 and beam B is the weaker one, as in the task.
 - Hash the same at the start and the end.

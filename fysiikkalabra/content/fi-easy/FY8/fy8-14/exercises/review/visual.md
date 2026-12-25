@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 75ee2128555e6292
+CONTENT-HASH: fe36f715aafca27c
 
 ## Blocking
 (none)
@@ -8,7 +8,7 @@ CONTENT-HASH: 75ee2128555e6292
 (none)
 
 ## Checked
-- Delta: open-exercises-1280 -1, -2, -4, -5 and all L2/L3 captures as an overview montage (600 MBq significant-figure text, havaintolinja wording, millisieverteinä); mistake feedback read from the diff; layout intact.
+- Delta (wording only). Own captures at 390 and 1280 px of the 14-20 solution, Vastaus and Järkevyys (changed halving sentence; no overflow, no KaTeX errors).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

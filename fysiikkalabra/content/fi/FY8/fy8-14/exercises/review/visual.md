@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 42eacb72eda2d669
+CONTENT-HASH: 9118936eab94cac0
 
 ## Blocking
 (none)
@@ -8,7 +8,7 @@ CONTENT-HASH: 42eacb72eda2d669
 (none)
 
 ## Checked
-- delta: own 390 px element captures of preview/fy8-14.html (all details open): 600 MBq Vastaus, PET choices and Mallivastaus, Muunnokset; no KaTeX errors, width 390. New mistake feedbacks read in the diff.
+- Delta (wording only). Own captures at 390 and 1280 px of the 14-20 solution, Vastaus and Järkevyys (changed halving sentence; no overflow, no KaTeX errors). Also open-exercises-L3-1280-2.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

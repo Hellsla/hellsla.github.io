@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: edb80033f05cd72e
+CONTENT-HASH: 978b54c68e966f34
 
 ## Blocking
 (none)
@@ -8,7 +8,7 @@ CONTENT-HASH: edb80033f05cd72e
 (none)
 
 ## Checked
-- batch delta review: sim-390, sim-t100-390, fig-1–5 and fig-8 at 390, fig-row-1280; diff of changed wording and numbers (feedback, 15,0 min solution, simulation assumption, card priors, neliölaki alt text) read; no problems seen.
+- Delta (wording only). Own captures at 390 and 1280 px of the changed 1 Gy paragraph and the text around it (no overflow, no KaTeX errors).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

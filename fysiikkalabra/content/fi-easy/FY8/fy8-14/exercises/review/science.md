@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 75ee2128555e6292
+CONTENT-HASH: fe36f715aafca27c
 
 ## Blocking
 
 ## Polish
-- solutions.md:222 (Järkevyys) — "puolittuu siis noin kolme kertaa enemmän kuin säde A" reads as a ratio, but 3,7 − 0,56 ≈ 3 is a difference (the ratio is 6,6); 2³ = 8 needs the difference — "Säteen B matkalla on siis noin kolme puolittumista enemmän kuin säteen A matkalla".
+- exercises.json (L2-08) — tolerance 0.06 rejects 1,8 cm, a result within the reading accuracy of the graph — about 0.13 (carried over; 0,2 : 1,6 = 0,125).
 
 ## Checked
-- Delta review: new hints, the PET feedback and model answer, wording of six solutions.
-- Mistake values recomputed: 600 : 3,993 = 150,2; 5 and 2,5 µSv (answer 10); 6,64 · 0,26 = 1,727 mm (answer 26 mm). Each is the error its hint names.
-- PET: an image computed from many lines shows the place of the tracer: right and as the lesson says; one correct option.
-- L1-02: 37,67 → 38 MBq, the reason for two figures sound. L1-05: about 15 % less in 100 a.
-- Ratio table: 0,685, 0,679, 0,699, 0,676 right; "Taulukon lukeminen" fits.
-- answers.py: all 20 numeric answers within tolerance; answers and mistake values the same as in fi.
+- Delta review: the reasonableness check of L3-02; the rest stands on the earlier PASS.
+- Recomputed: 1.0/0.27 = 3.704, 1.0/1.8 = 0.556, difference 3.148, ratio 2^3.148 = 8.87, answer 8.9.
+- The sentence now states a difference of about three halvings, which is what 2³ = 8 needs; it can no longer be read as a ratio (that would be 6.7).
+- The approximate check 8 agrees with 8.9 and beam B is the weaker one, as in the task.
 - Hash the same at the start and the end.

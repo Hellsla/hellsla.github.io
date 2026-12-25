@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f01c530f33a1d003
+CONTENT-HASH: 3478472809f243f4
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] for science: inquiry.json graph-reading solution states a reading accuracy of $0{,}5\,\text{cm}$ but answers $5{,}0\,\text{cm}$ — check that the two agree.
+(none)
 
 ## Checked
-- batch delta review: sim-390, sim-t100-390/-1280, figs 1–5 and 8 at 390, fig-row-1280; r = 4 m label placement judged from the diff only.
+- Delta (wording only). Own captures at 390 and 1280 px of the changed 1 Gy paragraph and the text around it (no overflow, no KaTeX errors). Also fy8-13-theory-1280-1.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
