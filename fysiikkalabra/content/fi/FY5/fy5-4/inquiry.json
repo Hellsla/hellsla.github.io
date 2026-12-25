@@ -84,7 +84,7 @@
         {
           "text": "Auto kaartaa yhä, mutta loivemmin kuin rata, ja ajautuu radan ulkoreunan yli.",
           "correct": true,
-          "feedback": "Oikein. Kitka on yhä kohtisuorassa nopeutta vastaan, kaarteen sisäpuolelle päin, mutta ei riitä kääntämään autoa radan tahtiin. Simulaatiossa auto kaartaa loivemmin kuin rata, ja sitä suoremmin mitä suurempi nopeus, ja ajautuu ulkoreunan yli. Mikään voima ei työnnä sitä ulospäin."
+          "feedback": "Oikein. Mallissa kitka on yhä kohtisuorassa nopeutta vastaan, kaarteen sisäpuolelle päin, mutta ei riitä kääntämään autoa radan tahtiin. Simulaatiossa auto kaartaa loivemmin kuin rata, ja sitä suoremmin mitä suurempi nopeus, ja ajautuu ulkoreunan yli. Mikään voima ei työnnä sitä ulospäin."
         },
         {
           "text": "Auto liukuu suoraan poispäin keskipisteestä, säteen suuntaisesti.",

@@ -84,7 +84,7 @@
         {
           "text": "The car still turns, but less than the path does, and drifts over the outer edge of the path.",
           "correct": true,
-          "feedback": "Correct. The friction is still perpendicular to the velocity, towards the inside of the bend, but is not enough to turn the car at the rate of the path. In the simulation the car turns less than the path, and goes straighter the greater the speed, and drifts over the outer edge. No force pushes it outwards."
+          "feedback": "Correct. In the model the friction is still perpendicular to the velocity, towards the inside of the bend, but is not enough to turn the car at the rate of the path. In the simulation the car turns less than the path, and goes straighter the greater the speed, and drifts over the outer edge. No force pushes it outwards."
         },
         {
           "text": "The car slides straight away from the centre, along the radius.",
