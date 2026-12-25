@@ -2133,7 +2133,7 @@
       "ulat": "Laturin jännite $U_\\text{lat} = {{U}}\\,\\text{V}$",
       "resistanssi": "Laturin ja johtojen resistanssi $R = {{R}}\\,\\Omega$",
       "alku": "Varaustaso alussa ${{s}}\\,\\%$",
-      "lukemat": "Virta $I = {{I}}\\,\\text{A}$, lähdejännite $E = {{E}}\\,\\text{V}$, napajännite $U = {{U}}\\,\\text{V}$<br>Varaustaso ${{soc}}\\,\\%$, akun läpi kulkenut varaus ${{dQ}}\\,\\text{Ah}$<br>Laturista $W_\\text{lat} = {{Wlat}}\\,\\text{Wh}$, akkuun $W_\\text{akku} = {{Wkem}}\\,\\text{Wh}$, sisäenergiaksi ${{Whav}}\\,\\text{Wh}$<br><strong>Hyötysuhde $\\eta = {{eta}}\\,\\%$</strong>",
+      "lukemat": "Virta $I = {{I}}\\,\\text{A}$, lähdejännite $E = {{E}}\\,\\text{V}$, napajännite $U = {{U}}\\,\\text{V}$<br>Varaustaso ${{soc}}\\,\\%$, akun läpi kulkenut varaus ${{dQ}}\\,\\text{Ah}$<br>Laturista $W_\\text{lat} = {{Wlat}}\\,\\text{Wh}$, akkuun $W_\\text{akku} = {{Wkem}}\\,\\text{Wh}$, sisäenergiaksi ${{Whav}}\\,\\text{Wh}$<br><strong>Hyötysuhde $\\eta = {{eta}}$</strong>",
       "latautuu": "$\\text{latautuu}$",
       "purkautuu": "$\\text{purkautuu}$",
       "taynna": "$\\text{täynnä}$",
