@@ -758,3 +758,7 @@ Jokaisessa luvussa yksi alun tavoite ei näy Testaa ja arvioi -osion kysymyksiss
 ## Jaettuihin tiedostoihin (lisäys)
 
 - `scripts/round.py` (esitarkistus) etsii moduulia `zxing_cpp`, mutta paketti `zxing-cpp` asentaa moduulin `zxingcpp`: round.py keskeytyy, vaikka paketti on asennettu. Kierretty tässä istunnossa väliaikaisella shimillä, jaettua tiedostoa ei muutettu.
+
+## fy6-12: elektronin 40-kertainen hidastus (koordinaattorin lisäys)
+
+Ei muutosta. NYT: *Käyttöohje*-laatikko kertoo jo kaikilla kolmella kielellä (myös mainissa): "Elektronin liike näytetään 40 kertaa hitaampana kuin protonin ja alfahiukkasen; vertaa todellisia aikoja lukemista." UUSI (vain jos opettaja haluaa lauseen Mallin oletukset -laatikkoon): sama lause siirrettynä, ei toistettuna.

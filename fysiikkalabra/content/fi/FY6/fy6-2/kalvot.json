@@ -361,7 +361,7 @@
      "p": "Alue $2\\,\\text{V}$: virheraja on noin **kolmasosa**."
     },
     {
-     "answer": "$1{,}50\\,\\text{V} \\pm {n:ex-d20-r:1}\\,\\text{V}$ ja $1{,}500\\,\\text{V} \\pm {n:ex-d2-r:2}\\,\\text{V}$; valitaan $2\\,\\text{V}$"
+     "answer": "$1{,}50\\,\\text{V} \\pm 0{,}03\\,\\text{V}$ ja $1{,}500\\,\\text{V} \\pm 0{,}010\\,\\text{V}$; valitaan $2\\,\\text{V}$"
     }
    ],
    "right": [
