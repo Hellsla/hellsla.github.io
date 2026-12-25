@@ -61,7 +61,7 @@ $$ Tässä $P_\text{o}$ on vaiheeseen tuleva ottoteho ja $P_\text{a}$ vaiheesta 
 **Kaava:** $\eta_\text{kok} = \dfrac{P_\text{s} + P_\text{k}}{P_\text{o}}$
 **Muunnokset:** Kaikki tehot ovat megawatteina ja yksiköt supistuvat. Tulos kerrotaan sadalla, jotta saadaan prosentit.
 **Sijoitus:** $\eta_\text{kok} = \dfrac{75{,}0\,\text{MW} + 150\,\text{MW}}{250\,\text{MW}} = \dfrac{225\,\text{MW}}{250\,\text{MW}} = 0{,}900 = 90{,}0\,\%$
-**Vastaus:** $90{,}0\,\%$, kolme merkitsevää numeroa. Kaikki tehot on annettu megawatin tarkkuudella. Summa $75{,}0 + 150 = 225\,\text{MW}$ säilyttää saman tarkkuuden. Osamäärässä $225/250$ on siis kolme numeroa.
+**Vastaus:** $90{,}0\,\%$, kolme merkitsevää numeroa. Sähköteho on annettu $0{,}1\,\text{MW}$:n ja muut tehot megawatin tarkkuudella. Summa $75{,}0 + 150 = 225\,\text{MW}$ säilyttää saman tarkkuuden. Osamäärässä $225/250$ on siis kolme numeroa.
 **Järkevyys:** Tulos on yhteistuotannon tavallisella välillä 85–$90\,\%$. Hukkalämmön teho on $$\begin{aligned} &250\,\text{MW} - 225\,\text{MW} \\ &= 25\,\text{MW} \end{aligned}$$, ja $225 + 25 = 250$. Tase siis täsmää. Sähkön osuus on vain $\dfrac{75{,}0\,\text{MW}}{250\,\text{MW}} = 30\,\%$. Sähköhyötysuhde on siis pienempi kuin lauhdevoimalaitoksessa.
 
 ## fy3-15-L1-06
@@ -147,7 +147,7 @@ $$
 **Muunnokset:** $270\,\text{MW} = 270 \cdot 10^6\,\text{W}$ ja $1\,\text{W} = 1\,\tfrac{\text{J}}{\text{s}}$. Lämpötilan muutos $9{,}00\,\text{K}$ on sama kelvineinä ja celsiusasteina. Lopuksi $1\,\text{t} = 1000\,\text{kg}$.
 **Sijoitus:** $q_m = \dfrac{270 \cdot 10^6\,\text{W}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 9{,}00\,\text{K}} = 7159{,}9\,\tfrac{\text{kg}}{\text{s}} = 7{,}1599\,\tfrac{\text{t}}{\text{s}}$
 **Vastaus:** $7{,}16\,\tfrac{\text{t}}{\text{s}}$, kolme merkitsevää numeroa. Lämpötilan muutos $9{,}00\,\text{K}$ ja ominaislämpökapasiteetti $4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ovat kolmella numerolla. Teho $270\,\text{MW}$ on annettu megawatin tarkkuudella.
-**Järkevyys:** Tarkistus: $$\begin{aligned} &4190 \cdot 7160 \cdot 9{,}00\,\text{W} \\ &= 2{,}70 \cdot 10^8\,\text{W} \end{aligned}$$. Vesivirta vastaa noin $7\,\tfrac{\text{m}^3}{\text{s}}$. Se on pienen joen virtaama. Lauhdevoimalaitos tarvitsee suuren määrän jäähdytysvettä. Siksi ne rakennetaan merenrannalle tai joen varteen.
+**Järkevyys:** Tarkistus: $$\begin{aligned} &4190 \cdot 7160 \cdot 9{,}00\,\text{W} \\ &= 2{,}70 \cdot 10^8\,\text{W} \end{aligned}$$. Vesivirta vastaa noin $7\,\tfrac{\text{m}^3}{\text{s}}$. Se on pienen joen virtaama. Lauhdevoimalaitokset tarvitsevat suuren määrän jäähdytysvettä. Siksi ne rakennetaan merenrannalle tai joen varteen.
 
 ## fy3-15-L2-05
 **Annettu:** taulukosta vuonna 2023 polttoaineen energia $E_\text{o} = 2450\,\text{GWh}$, sähkö $E_\text{s} = 735\,\text{GWh}$ ja kaukolämpö $E_\text{k} = 1470\,\text{GWh}$. Vuosien 2021 ja 2022 arvot ovat taulukossa.
@@ -285,7 +285,7 @@ $$
 **Annettu:** $P_\text{o} = 2700\,\text{MW}$, $P_\text{s} = 900\,\text{MW}$, vesivirta $q_m = 38{,}0\,\text{t/s}$ ja $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$. Taulukosta lämpötilat sisään ja ulos: tammikuussa $1{,}2\,{}^\circ\text{C}$ ja $12{,}1\,{}^\circ\text{C}$, huhtikuussa $3{,}5\,{}^\circ\text{C}$ ja $14{,}2\,{}^\circ\text{C}$, heinäkuussa $17{,}8\,{}^\circ\text{C}$ ja $28{,}4\,{}^\circ\text{C}$ sekä syyskuussa $12{,}3\,{}^\circ\text{C}$ ja $23{,}2\,{}^\circ\text{C}$.
 **Kysytty:** lauhduttimeen siirtyvä lämpöteho $P_\text{L}$ megawatteina
 **Periaate:** Lauhduttimen lämpö lämmittää jäähdytysvettä. Lämpömäärä on $Q = cm\,\Delta T$, kun vesi pysyy nesteenä. Teho on lämpömäärä aikayksikköä kohti, joten $P_\text{L} = c\,q_m\,\Delta T$. Lämpötilan nousu vaihtelee kuukausittain hieman, joten käytetään keskiarvoa.
-**Kuvaajan lukeminen:** Laske taulukosta nousu $\Delta T = T_\text{ulos} - T_\text{sisään}$ kunakin kuukautena: tammikuu $10{,}9\,\text{K}$, huhtikuu $10{,}7\,\text{K}$, heinäkuu $10{,}6\,\text{K}$ ja syyskuu $10{,}9\,\text{K}$. Lämpötilaero on sama celsius- ja kelvinasteikolla.
+**Taulukon lukeminen:** Laske taulukosta nousu $\Delta T = T_\text{ulos} - T_\text{sisään}$ kunakin kuukautena: tammikuu $10{,}9\,\text{K}$, huhtikuu $10{,}7\,\text{K}$, heinäkuu $10{,}6\,\text{K}$ ja syyskuu $10{,}9\,\text{K}$. Lämpötilaero on sama celsius- ja kelvinasteikolla.
 **Kaava:** $$\begin{aligned} \Delta T_\text{ka} &= \dfrac{\Sigma\,\Delta T}{4} \\
 Q &= c m \Delta T_\text{ka} \\
 P_\text{L} &= \dfrac{Q}{t} \\

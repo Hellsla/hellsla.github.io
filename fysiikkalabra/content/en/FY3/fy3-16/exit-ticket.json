@@ -5,6 +5,6 @@
   },
   {
     "q": "Sauna water is thrown on hot stones. Why do the stones cool down much more when the water vaporises than if it only warmed to $100\\,{}^\\circ\\text{C}$?",
-    "a": "The water also vaporises, and vaporisation needs energy $Q = rm$, which is about $2260\\,\\text{kJ/kg}$. This is many times more than heating the water: $1\\,\\text{kg}$ of water from $20\\,{}^\\circ\\text{C}$ to $100\\,{}^\\circ\\text{C}$ needs only $335\\,\\text{kJ}$. The energy is taken from the stones, so they cool down."
+    "a": "The water also vaporises, and vaporisation needs energy $Q = rm$, where $r \\approx 2260\\,\\text{kJ/kg}$. This is many times more than heating the water: $1\\,\\text{kg}$ of water from $20\\,{}^\\circ\\text{C}$ to $100\\,{}^\\circ\\text{C}$ needs only $335\\,\\text{kJ}$. The energy is taken from the stones, so they cool down."
   }
 ]

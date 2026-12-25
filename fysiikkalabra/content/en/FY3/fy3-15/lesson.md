@@ -227,7 +227,7 @@ Another mistake is to add the efficiencies of the steps or to take their mean. W
 ## Summary
 - A power plant converts energy step by step in an energy chain, and in each step part of it is transferred to the surroundings as heat.
 - Efficiency is $\eta = P_\text{a}/P_\text{o}$, and the power of waste heat is $P_\text{h} = P_\text{o} - P_\text{a}$.
-- The efficiency of the chain is the product of the efficiencies of the steps, $\eta = \eta_1\,\eta_2\,\eta_3$, and it is smaller than that of the weakest step.
+- The efficiency of the chain is the product of the efficiencies of the steps, $\eta = \eta_1\,\eta_2\,\eta_3$, so it is at most that of the weakest step (in a real plant, smaller).
 - The biggest loss of a condensing power plant is the heat transferred to the condenser of the steam cycle, which a heat engine cannot avoid completely. The efficiency of electricity production is about $40\,\%$ (typically $38$–$42\,\%$).
 - In combined heat and power production the heat of the condenser is led into the district heating network, and the overall efficiency is $\eta_\text{tot} = (P_\text{s} + P_\text{k})/P_\text{o}$, about 85–$90\,\%$. Then less electricity is obtained.
 - A hydropower plant, a wind turbine and a solar panel are not heat engines, but the denominator of their efficiencies is the power of flowing water, wind or radiation, not bought fuel.

@@ -74,7 +74,7 @@ $$ Here $P_\text{o}$ is the input power coming into the step and $P_\text{a}$ th
 **Formula:** $\eta_\text{tot} = \dfrac{P_\text{s} + P_\text{k}}{P_\text{o}}$
 **Conversions:** All powers are in megawatts and the units cancel. The result is multiplied by a hundred to give a percentage.
 **Substitution:** $\eta_\text{tot} = \dfrac{75.0\,\text{MW} + 150\,\text{MW}}{250\,\text{MW}} = \dfrac{225\,\text{MW}}{250\,\text{MW}} = 0.900 = 90.0\,\%$
-**Answer:** $90.0\,\%$, three significant figures, because all powers are given to the nearest megawatt and the sum $75.0 + 150 = 225\,\text{MW}$ keeps the same precision; so the quotient $225/250$ has three figures.
+**Answer:** $90.0\,\%$, three significant figures, because the electric power is given to $0.1\,\text{MW}$ and the others to the nearest megawatt, and the sum $75.0 + 150 = 225\,\text{MW}$ keeps the same precision; so the quotient $225/250$ has three figures.
 **Reasonableness:** The result is in the usual range of 85–$90\,\%$ for combined production. The power of waste heat is $$\begin{aligned} &250\,\text{MW} - 225\,\text{MW} \\ &= 25\,\text{MW} \end{aligned}$$, and $225 + 25 = 250$, so the balance works out. The share of electricity is only $\dfrac{75.0\,\text{MW}}{250\,\text{MW}} = 30\,\%$, so the electrical efficiency is lower than in a condensing power plant.
 
 ## fy3-15-L1-06
@@ -164,7 +164,7 @@ $$
 **Conversions:** $270\,\text{MW} = 270 \cdot 10^6\,\text{W}$ and $1\,\text{W} = 1\,\tfrac{\text{J}}{\text{s}}$. The change in temperature $9.00\,\text{K}$ is the same in kelvins and in degrees Celsius. At the end $1\,\text{t} = 1000\,\text{kg}$.
 **Substitution:** $q_m = \dfrac{270 \cdot 10^6\,\text{W}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 9.00\,\text{K}} = 7159.9\,\tfrac{\text{kg}}{\text{s}} = 7.1599\,\tfrac{\text{t}}{\text{s}}$
 **Answer:** $7.16\,\tfrac{\text{t}}{\text{s}}$, three significant figures, because the change in temperature $9.00\,\text{K}$ and the specific heat capacity $4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ have three figures and the power $270\,\text{MW}$ is given to the nearest megawatt.
-**Reasonableness:** Check: $$\begin{aligned} &4190 \cdot 7160 \cdot 9.00\,\text{W} \\ &= 2.70 \cdot 10^8\,\text{W} \end{aligned}$$. The water flow corresponds to about $7\,\tfrac{\text{m}^3}{\text{s}}$, which is the discharge of a small river. A condensing power plant needs a large amount of cooling water on the shore, and that is why they are built on the coast or by a river.
+**Reasonableness:** Check: $$\begin{aligned} &4190 \cdot 7160 \cdot 9.00\,\text{W} \\ &= 2.70 \cdot 10^8\,\text{W} \end{aligned}$$. The water flow corresponds to about $7\,\tfrac{\text{m}^3}{\text{s}}$, which is the discharge of a small river. Condensing power plants need a large amount of cooling water, and that is why they are built on the coast or by a river.
 
 ## fy3-15-L2-05
 **Given:** from the table, in 2023 the energy of the fuel $E_\text{o} = 2450\,\text{GWh}$, electricity $E_\text{s} = 735\,\text{GWh}$ and district heating $E_\text{k} = 1470\,\text{GWh}$; the values for 2021 and 2022 are in the table
@@ -325,7 +325,7 @@ The boiler has to produce $$\begin{aligned} &200\,\text{MW} - 175.0\,\text{MW} \
 **Given:** $P_\text{o} = 2700\,\text{MW}$, $P_\text{s} = 900\,\text{MW}$, water flow $q_m = 38.0\,\text{t/s}$ and $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; from the table the temperatures in and out in January $1.2\,{}^\circ\text{C}$ and $12.1\,{}^\circ\text{C}$, in April $3.5\,{}^\circ\text{C}$ and $14.2\,{}^\circ\text{C}$, in July $17.8\,{}^\circ\text{C}$ and $28.4\,{}^\circ\text{C}$ and in September $12.3\,{}^\circ\text{C}$ and $23.2\,{}^\circ\text{C}$
 **Find:** the heat power $P_\text{L}$ transferred to the condenser in megawatts
 **Principle:** The heat of the condenser warms the cooling water, and the quantity of heat is $Q = cm\,\Delta T$ as long as the water stays liquid. Power is the quantity of heat per unit of time, so $P_\text{L} = c\,q_m\,\Delta T$. The rise in temperature varies slightly from month to month, so the average is used.
-**Reading the graph:** From the table the rise $\Delta T = T_\text{out} - T_\text{in}$ is calculated for each month: January $10.9\,\text{K}$, April $10.7\,\text{K}$, July $10.6\,\text{K}$ and September $10.9\,\text{K}$. A temperature difference is the same on the Celsius and Kelvin scales.
+**Reading the table:** From the table the rise $\Delta T = T_\text{out} - T_\text{in}$ is calculated for each month: January $10.9\,\text{K}$, April $10.7\,\text{K}$, July $10.6\,\text{K}$ and September $10.9\,\text{K}$. A temperature difference is the same on the Celsius and Kelvin scales.
 **Formula:** $$\begin{aligned} \Delta T_\text{avg} &= \dfrac{\Sigma\,\Delta T}{4} \\
 Q &= c m \Delta T_\text{avg} \\
 P_\text{L} &= \dfrac{Q}{t} \\
