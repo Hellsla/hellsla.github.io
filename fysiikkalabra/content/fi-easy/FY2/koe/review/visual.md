@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 700394fe3b08ebcb
+CONTENT-HASH: b65fde5f50d263f7
+
+Delta over the previous PASS (700394fe3b08ebcb): only the fy2-k5 tick detail in tasks.json changed (one formula split into two $...$ parts before ≈ so it wraps on a phone; no number or word changed), checked with git diff. No new captures; the caller reports check_layout.py passing at 360 and 390 px. Checked and Scores below are from the previous review.
 
 ## Blocking
 - none

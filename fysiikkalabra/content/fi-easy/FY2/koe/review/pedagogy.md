@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 700394fe3b08ebcb
+CONTENT-HASH: b65fde5f50d263f7
+
+Delta over the previous PASS (700394fe3b08ebcb): only the fy2-k5 tick detail changed, one formula split into two $...$ parts before the ≈ sign for line wrapping; no number or word changed (git diff). Polish items kept; Checked lists the previous review.
 
 ## Blocking
 - none
