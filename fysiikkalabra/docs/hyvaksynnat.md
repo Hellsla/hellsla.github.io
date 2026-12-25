@@ -671,6 +671,7 @@ Opettajan vastaus sanatarkasti (kysymykseen, mitä "Vahvistan" koskee): "Hyväks
 | 1050 | FY1:n arvion virheet: 8-21 ja 8-L2-07 toleranssit 0,07 ja 0,04, 7-25 hyväksyy 39,9 ja 40, 6-22 kriteeri "yli 5 %" tehtävään, 6-7 "lisää" pois, 4-23 "kaistan reunoille" ja menetelmä, 1-2 ennuste 2 yksikkö, fy1-r-sn ilman kymmeniä 50–90 s | valtuutus B 910. |
 | 1051 | FY5:n kuvien tekstivastineet (aria-label), piirrokset ennallaan: fy5-5 avauskuva "syyskuun illan", fy5-6 vaihtoehto "keskipistettä", fy5-15 avauskuva "oikeasta tornista" ja kuvaajat "yhdestä kymmeneen metriin" | valtuutus B 910. |
 | 1052 | FY3:n simulaatiot (claude/sim-fy3, 1facabbc86): kuvat luvuista 1, 11 ja 14, uudet tekstit luvuissa 5 (hidas mäntä), 7 (männän paikka) ja 11 (hyötysuhde), palautteiden aloitukset ja "simulaation lukemat", avointen tehtävien kriteerit fy3-8 ja fy3-11 | opettaja 2026-12-25: "Hyväksyn FY3:n kuvat ja tekstit"; kuvat ja tekstit näytettiin samana päivänä. |
+| 1053 | fy1-2 (inquiry.json, viisi kohtaa): valon kulkuaika on esitystapa eikä etäisyyden yksikkö ("kolmella esitystavalla: kilometreinä, AU:na ja valon kulkuaikana sekunteina"; "valon kulkuaika saadaan jakamalla matka valon nopeudella") | valtuutus B 910; tiedekatselmoinnin löytämä virhe. |
 
 
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-11-28 1–30, docs/hyvaksynnat.md`. Kohdat 1–29: PR #907; kohta 30: PR #903. Tarkistus: kirjattava suomenkielinen teksti on merkki merkiltä taulukon uusi-sarakkeen mukainen (näissä teksteissä ei sisältötiivistettä).
