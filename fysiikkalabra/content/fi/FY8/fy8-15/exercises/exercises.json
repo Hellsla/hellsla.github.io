@@ -187,7 +187,7 @@
       "id": "fy8-15-L2-02",
       "level": 2,
       "text": "Lambdabaryoni $\\Lambda^0$ hajoaa reaktiolla $\\Lambda^0 \\to p + \\pi^-$. Kuinka paljon energiaa hajoamisessa vapautuu? Massat ovat $m_\\Lambda = 1115{,}683\\,\\tfrac{\\text{MeV}}{c^2}$, $m_p = 938{,}272\\,\\tfrac{\\text{MeV}}{c^2}$ ja $m_\\pi = 139{,}570\\,\\tfrac{\\text{MeV}}{c^2}$ (Particle Data Group 2024). Vastaa megaelektronivoltteina.",
-      "answer": 37.84,
+      "answer": 37.841,
       "unit": "MeV",
       "tolerance": 0.005,
       "mistakes": [

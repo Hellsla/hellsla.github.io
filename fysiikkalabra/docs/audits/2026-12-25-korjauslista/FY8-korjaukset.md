@@ -19,3 +19,4 @@ Suomen lauseet; englanti ja selkosuomi muutettiin vastaavasti. Koordinaattori ta
 | fy8-11 luvun alku | Energiaa vapautuu aina, kun… tuotteiden nukleonit ovat tiukemmin sidottuja… | Energiaa vapautuu, kun protonit ja neutronit eivät muutu toisikseen ja… | virhe: ehto puuttui |
 | fy8-12 ja fy8-13 ennusteen palaute (vain selkosuomi) | Mallissa käy toisin eli osoittavat sen vääräksi | Mallissa käy toisin | rikkinäinen lause |
 | fy8-7 ratkaisu L1-02 (vain selkosuomi) | sama lause kahdesti | kerran | toisto |
+| fy8-15 tehtävä L2-02, vastausavain | 37,84 MeV | 37,841 MeV (sama kuin ratkaisussa; 37,84 kelpaa yhä) | avain ja näytetty vastaus erosivat |
