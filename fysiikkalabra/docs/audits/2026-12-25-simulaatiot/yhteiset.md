@@ -21,7 +21,7 @@ Kohdat A ja B: opettaja hyväksyi 2026-12-25 (B 1035). Kohta C (demotila) odotta
 
 ## C) Opettajan demonstraatiotila
 
-- Suurennetussa näkymässä painikkeet **Demotila** ja (demotilassa) **Piilota lukemat** sekä näppäinohje.
+- Suurennetussa näkymässä painikkeet **Demotila** ja (demotilassa) **Piilota lukemat** sekä näppäinohje (ei näy kosketusnäytöllä, `pointer: coarse`). Kun lukemat on piilotettu, painikkeessa lukee **Näytä lukemat**.
 - Demotila: suuremmat lukemat, tekstit ja säätimet. Piilota lukemat piilottaa lukemaruudun ja kuvan ne nimiöt, joissa on arvo (esim. `v = 3 m/s`, `10 N`). Asteikkojen numerot ja suureiden tunnukset jäävät.
 - Näppäimet: välilyönti = simulaation ensimmäinen painike (Käynnistä/Tauko; ilman painiketta tauko), R = alkutila, H = lukemat, Esc = sulje.
 - Suora linkki: `<luku>.html?demo=1#tutki`. Mitään ei tallenneta.
@@ -41,6 +41,7 @@ Kohdat A ja B: opettaja hyväksyi 2026-12-25 (B 1035). Kohta C (demotila) odotta
 | `js.csv_note` (CSV-tiedoston 1. rivi) | Aineisto on simulaation tuottama (Ruukkilabra, {{page}}, koe {{n}}). Se ei ole mittausaineistoa. | Data produced by a simulation (Ruukkilabra, {{page}}, experiment {{n}}). Not measured data. | Tiedot ovat simulaatiosta (Ruukkilabra, {{page}}, koe {{n}}). Ne eivät ole oikeita mittauksia. |
 | `js.sim_demo` | Demotila | Demo mode | Demotila |
 | `js.sim_demo_hide` | Piilota lukemat | Hide readings | Piilota lukemat |
+| `js.sim_demo_show` | Näytä lukemat | Show readings | Näytä lukemat |
 | `js.sim_demo_keys` | Välilyönti: käynnistä tai tauko · R: alkutila · H: lukemat · Esc: sulje | Space: start or pause · R: start state · H: readings · Esc: close | Välilyönti: käynnistä tai pysäytä · R: alkuun · H: lukemat · Esc: sulje |
 
 Näkyviin tulevat lisäksi sivustolla jo olevat tekstit: "Kaikki", "Näytä kaikki" ja "Aihealue" (tutkimuspankki) sekä "Lataa CSV" (painikkeen nimi ja työkaluvihje).
