@@ -269,6 +269,7 @@
         ]
       },
       "mistakes": [
+        {"value": 16, "feedback": "This is the change in millions of tonnes. The question asks for a percentage."},
         {"value": 35.5556, "feedback": "You compared the change with the final value. Which value is the decrease measured from?"}
       ]
     },
@@ -734,7 +735,8 @@
         ]
       },
       "mistakes": [
-        {"value": -329.476, "feedback": "You compared the change with the final value. Relative change is measured from the initial value."}
+        {"value": -329.476, "feedback": "You compared the change with the final value. Relative change is measured from the initial value."},
+        {"value": -189.35, "feedback": "This is the change in g/kWh. The question asks for the relative change."}
       ]
     }
   ]

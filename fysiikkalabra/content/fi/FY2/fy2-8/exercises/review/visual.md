@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a8c41d132444ce9a
+CONTENT-HASH: a9c9bf0023a687aa
 
 ## Blocking
 - none
 
 ## Polish
 - [Minor] exercises.json fy2-8-L1-01, L1-03, L3-06 hints — units "g/kWh", "kWh" in plain text — write `$\text{g/kWh}$`, `$\text{kWh}$` at the next text edit.
+- [Minor] exercises.json L2-06 hint (16) — "Kysyttiin prosentteina" is elliptical — "Muutosta kysyttiin prosentteina." at the next text edit.
 
 ## Checked
-- Delta: the previous finding on m = eE (L2-03) is fixed; the unit or formula is now LaTeX.
-- Own 390 px capture of the triggered mistake hint from a fresh preview build: KaTeX set, no error, no horizontal overflow.
-- Packet contact sheets not opened.
-- Edited after the packet (a9c9bf0023a687aa): the diff only removes two mistake hints (values 16, -189.35); no new text. Hash above is the current one.
+- Delta (round 3): source diff of exercises.json only; two mistake hints restored, L2-06 (16) and L3-06 (-189.35).
+- Both are short, clear and match their tasks' units. "g/kWh" in plain text is teacher-approved wording (Polish at most).
+- No captures opened and no build made: the added strings are plain text with no maths markup, as the task instructed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
