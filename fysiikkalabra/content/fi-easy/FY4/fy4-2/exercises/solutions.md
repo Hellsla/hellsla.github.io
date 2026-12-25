@@ -150,7 +150,7 @@
 **Muunnokset:** Nopeudet ovat yksikössä $\text{m/s}$ ja ajat sekunteina, joten kulmakerroin on yksikössä $\text{m/s}^2$. Muunnoksia ei tarvita.
 **Sijoitus:** Kulmakerroin saadaan suoran kahdesta pisteestä, jotka ovat kaukana toisistaan: $a = \dfrac{2{,}73\,\text{m/s} - 0{,}22\,\text{m/s}}{3{,}0\,\text{s} - 0\,\text{s}} \approx 0{,}84\,\text{m/s}^2$. Tarkistus aineiston päätepisteillä: $\dfrac{2{,}71\,\text{m/s} - 0{,}21\,\text{m/s}}{3{,}0\,\text{s}} \approx 0{,}83\,\text{m/s}^2$.
 **Vastaus:** $0{,}84\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska mittausten nopeudet on annettu kahdella desimaalilla ja pisteet hajoavat hieman.
-**Järkevyys:** Alkunopeus $0{,}22\,\text{m/s}$ on lähellä mitattua arvoa $0{,}21\,\text{m/s}$. Sovituksen arvo hetkellä $3{,}0\,\text{s}$ on $0{,}22\,\text{m/s} + 0{,}84\,\text{m/s}^2 \cdot 3{,}0\,\text{s} \approx 2{,}74\,\text{m/s}$, lähellä mitattua arvoa $2{,}71\,\text{m/s}$. Kiihtyvyys on pieni verrattuna arvoon $g = 9{,}81\,\text{m/s}^2$. Näin pitääkin olla loivalla tasolla.
+**Järkevyys:** Alkunopeus $0{,}22\,\text{m/s}$ on lähellä mitattua arvoa $0{,}21\,\text{m/s}$. Sovituksen arvo hetkellä $3{,}0\,\text{s}$ on $2{,}73\,\text{m/s}$, lähellä mitattua arvoa $2{,}71\,\text{m/s}$. Kiihtyvyys on pieni verrattuna arvoon $g = 9{,}81\,\text{m/s}^2$. Näin pitääkin olla loivalla tasolla.
 
 ## fy4-2-L2-06
 **Annettu:** taulukon $(t,x)$-pisteet, kuusi mittausta väliltä $0 \ldots 2{,}0\,\text{s}$; kärry lähtee levosta paikasta $x_0 = 0$

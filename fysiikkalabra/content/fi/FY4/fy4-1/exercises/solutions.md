@@ -115,7 +115,7 @@ $$\begin{aligned} t &= \dfrac{90\,\text{m} - 0}{1{,}5\,\text{m/s} - (-1{,}2\,\te
 
 $$\begin{aligned} x &= 0 + 1{,}5\,\text{m/s} \cdot 33{,}33\ldots\,\text{s} \\ &= 50\,\text{m} \end{aligned}$$
 **Vastaus:** $50\,\text{m}$ eli $5{,}0 \cdot 10^1\,\text{m}$, kaksi merkitsevää numeroa, koska nopeudet $1{,}5\,\text{m/s}$ ja $-1{,}2\,\text{m/s}$ ovat kahdella numerolla ja niiden erotus $2{,}7\,\text{m/s}$ myös.
-**Järkevyys:** Eeva kulkee $1{,}2\,\text{m/s} \cdot 33{,}33\,\text{s} = 40\,\text{m}$, joten hänen paikkansa on $90\,\text{m} - 40\,\text{m} = 50\,\text{m}$, sama kuin Ainolla. Paikka on alku- ja loppupisteen välissä, ja koska Aino on nopeampi, kohtaaminen on lähempänä Eevan lähtöpaikkaa kuin puolivälissä ($45\,\text{m}$).
+**Järkevyys:** Eeva kulkee $1{,}2\,\text{m/s} \cdot 33{,}33\,\text{s} = 40\,\text{m}$, joten hänen paikkansa on $90\,\text{m} - 40\,\text{m} = 50\,\text{m}$, sama kuin Ainolla. Paikka on alku- ja loppupisteen välissä, ja koska Aino on nopeampi, kohtaamispaikka $50\,\text{m}$ on puoliväliä ($45\,\text{m}$) lähempänä Eevan lähtöpaikkaa.
 
 ## fy4-1-L3-03
 **Annettu:** $(t, x)$-kuvaajan osat: $x = 0$ hetkellä $0\,\text{s}$, $x = 30\,\text{m}$ hetkellä $10\,\text{s}$, $x = 30\,\text{m}$ hetkellä $20\,\text{s}$ ja $x = 10\,\text{m}$ hetkellä $40\,\text{s}$
@@ -151,16 +151,16 @@ Aika kasvaa aina oikealle mentäessä, joten ajassa taaksepäin kulkevaa kappale
 **Annettu:** taulukon pisteet $(t;\, x)$ alkaen $(0{,}0\,\text{s};\, 0{,}48\,\text{m})$ ja päättyen $(5{,}0\,\text{s};\, 3{,}53\,\text{m})$; liike on tasaista
 **Kysytty:** nopeus $v$ yksikössä $\text{m/s}$, alkupaikka $x_0$ ja paikka ajan funktiona
 **Periaate:** Tasaisessa liikkeessä $(t, x)$-pisteet ovat suoralla. Mittauksissa on pientä virhettä, joten suora sovitetaan pisteiden läpi niin, että pisteet jäävät tasaisesti sen molemmille puolille. Nopeus on suoran kulmakerroin, ja alkupaikka on suoran leikkauskohta paikka-akselilla.
-**Kuvaajan lukeminen:** Aika-akselille $t = 0 \ldots 5{,}0\,\text{s}$ ja paikka-akselille $0 \ldots 4\,\text{m}$. Pisteet merkitään, ja suora piirretään niiden läpi. Suora kulkee lähellä pisteitä $(0{,}0\,\text{s};\, 0{,}49\,\text{m})$ ja $(5{,}0\,\text{s};\, 3{,}54\,\text{m})$. Kulmakerroin lasketaan näistä kaukana toisistaan olevista suoran pisteistä, ei vierekkäisistä mittauspisteistä.
+**Kuvaajan lukeminen:** Aika-akselille $t = 0 \ldots 5{,}0\,\text{s}$ ja paikka-akselille $0 \ldots 4\,\text{m}$. Pisteet merkitään, ja suora piirretään niiden läpi. Suora kulkee lähellä pisteitä $(0{,}0\,\text{s};\, 0{,}49\,\text{m})$ ja $(5{,}0\,\text{s};\, 3{,}52\,\text{m})$. Kulmakerroin lasketaan näistä kaukana toisistaan olevista suoran pisteistä, ei vierekkäisistä mittauspisteistä.
 **Kaava:** $v = \dfrac{x_2 - x_1}{t_2 - t_1}$ ja $x = x_0 + v\,t$
 **Muunnokset:** Paikat ovat metreinä ja ajat sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:**
 
-$$\begin{aligned} v &= \dfrac{3{,}54\,\text{m} - 0{,}49\,\text{m}}{5{,}0\,\text{s} - 0{,}0\,\text{s}} \\ &= 0{,}61\,\text{m/s} \end{aligned}$$
+$$\begin{aligned} v &= \dfrac{3{,}52\,\text{m} - 0{,}49\,\text{m}}{5{,}0\,\text{s} - 0{,}0\,\text{s}} \\ &= 0{,}61\,\text{m/s} \end{aligned}$$
 
 Alkupaikka luetaan suoran leikkauskohdasta: $x_0 \approx 0{,}49\,\text{m}$. Paikka on siis $x = 0{,}49\,\text{m} + 0{,}61\,\text{m/s} \cdot t$.
 **Vastaus:** $0{,}61\,\text{m/s}$, kaksi merkitsevää numeroa, koska taulukon paikat ovat kahden desimaalin tarkkuudella ja suoran sovitus rajoittaa tarkkuutta. Suoran luenta voi vaihdella muutamalla prosentilla.
-**Järkevyys:** Tarkistus keskimmäisellä pisteellä: $$\begin{aligned} &0{,}49\,\text{m} + 0{,}61\,\text{m/s} \cdot 2{,}0\,\text{s} \\ &= 1{,}71\,\text{m} \end{aligned}$$, kun taulukossa on $1{,}67\,\text{m}$, eli ero on pieni. Paikka kasvaa, joten nopeus on positiivinen. Nopeus $0{,}61\,\text{m/s}$ sopii pienelle kärrylle.
+**Järkevyys:** Tarkistus keskimmäisellä pisteellä: $$\begin{aligned} &0{,}49\,\text{m} + 0{,}605\,\text{m/s} \cdot 2{,}0\,\text{s} \\ &= 1{,}70\,\text{m} \end{aligned}$$, kun taulukossa on $1{,}67\,\text{m}$, eli ero on pieni. Paikka kasvaa, joten nopeus on positiivinen. Nopeus $0{,}61\,\text{m/s}$ sopii pienelle kärrylle.
 
 ## fy4-1-L2-06
 **Annettu:** taulukon paikat kärryille A ja B hetkillä $0{,}0\,\text{s} \ldots 8{,}0\,\text{s}$; liikkeet ovat tasaisia
@@ -260,8 +260,8 @@ Kuvaaja D on vaakasuora suora kohdassa $-1\,\text{m}$: nopeuden arvo on piirrett
 $$\begin{aligned} s &= 12\,\text{m} + 0 + 8\,\text{m} \\ &= 20\,\text{m} \end{aligned}$$
 
 $$\begin{aligned} v_\text{kv} &= \dfrac{20\,\text{m}}{10\,\text{s}} \\ &= 2{,}0\,\text{m/s} \end{aligned}$$
-**Vastaus:** $2{,}0\,\text{m/s}$, kaksi merkitsevää numeroa, koska kuvaajan arvot luetaan kokonaisina metreinä ja sekunteina.
-**Järkevyys:** Kärry on lopussa paikassa $8\,\text{m}$ eli vain $4\,\text{m}$ alkupaikasta, mutta se on kulkenut $20\,\text{m}$. Siirtymästä laskettu keskinopeus olisi $\dfrac{4\,\text{m}}{10\,\text{s}} = 0{,}4\,\text{m/s}$, ja keskivauhti on tätä suurempi, kuten pitääkin. Nopeus $2{,}0\,\text{m/s}$ on kävelyvauhtia, mikä sopii kärrylle.
+**Vastaus:** $2{,}0\,\text{m/s}$, kaksi merkitsevää numeroa. Kuvaajan arvot ovat ruudukon risteyksissä, joten niiden lukeminen ei rajoita tarkkuutta tätä enempää.
+**Järkevyys:** Kärry on lopussa paikassa $8\,\text{m}$ eli vain $4\,\text{m}$ alkupaikasta, mutta se on kulkenut $20\,\text{m}$. Siirtymästä laskettu keskinopeus olisi $\dfrac{4\,\text{m}}{10\,\text{s}} = 0{,}40\,\text{m/s}$, ja keskivauhti on tätä suurempi, kuten pitääkin. Nopeus $2{,}0\,\text{m/s}$ on kävelyvauhtia, mikä sopii kärrylle.
 
 ## fy4-1-L2-09
 **Annettu:** $(t, x)$-kuvaajan suorat: kappale A kulkee pisteiden $(0\,\text{s};\, 4\,\text{m})$ ja $(8\,\text{s};\, 20\,\text{m})$ kautta, kappale B pisteiden $(0\,\text{s};\, 20\,\text{m})$ ja $(8\,\text{s};\, 4\,\text{m})$ kautta; liikkeet ovat tasaisia; $t = 6{,}0\,\text{s}$

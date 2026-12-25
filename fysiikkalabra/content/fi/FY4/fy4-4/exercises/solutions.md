@@ -16,7 +16,7 @@
 **Muunnokset:** Suureet ovat SI-yksiköissä, ja $\text{kg}\cdot\tfrac{\text{m}}{\text{s}^2} = \text{N}$, joten muunnoksia ei tarvita.
 **Sijoitus:** $\Sigma F = 80\,\text{kg}\cdot 1{,}5\,\text{m/s}^2 = 120\,\text{N}$
 **Vastaus:** $120\,\text{N}$ eli $1{,}2\cdot 10^{2}\,\text{N}$ liikkeen suuntaan, kaksi merkitsevää numeroa kuten massassa $80\,\text{kg}$ ja kiihtyvyydessä $1{,}5\,\text{m/s}^2$.
-**Järkevyys:** Kokonaisvoima on noin kuudesosa pyöräilijän ja pyörän painosta $80\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \approx 785\,\text{N}$, joten kiihtyvyys on noin kuudesosa putoamiskiihtyvyydestä, $1{,}5\,\text{m/s}^2$. Kokonaisvoima on se, mitä jää, kun tien voima renkaaseen vähennetään vastusvoimilla.
+**Järkevyys:** Kokonaisvoima on noin kuudesosa pyöräilijän ja pyörän painosta $80\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \approx 785\,\text{N}$, joten kiihtyvyys on noin kuudesosa putoamiskiihtyvyydestä, $1{,}5\,\text{m/s}^2$. Kokonaisvoima on se, mitä jää, kun tien renkaaseen kohdistamasta voimasta vähennetään vastusvoimat.
 
 ## fy4-4-L1-03
 **Annettu:** kokonaisvoima $\Sigma F = 45\,\text{N}$, kiihtyvyys $a = 3{,}0\,\text{m/s}^2$

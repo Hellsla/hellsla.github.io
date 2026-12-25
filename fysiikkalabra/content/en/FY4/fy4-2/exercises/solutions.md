@@ -158,7 +158,7 @@ The depth of the well is therefore about $20\,\text{m}$. The mass is not needed,
 **Conversions:** The velocities are in $\text{m/s}$ and the times in seconds, so the slope is in $\text{m/s}^2$. No conversions are needed.
 **Substitution:** The slope is obtained from two points of the line far from each other: $a = \dfrac{2.73\,\text{m/s} - 0.22\,\text{m/s}}{3.0\,\text{s} - 0\,\text{s}} \approx 0.84\,\text{m/s}^2$. Check with the end points of the data: $\dfrac{2.71\,\text{m/s} - 0.21\,\text{m/s}}{3.0\,\text{s}} \approx 0.83\,\text{m/s}^2$.
 **Answer:** $0.84\,\text{m/s}^2$, two significant figures, because the velocities of the measurements are given to two decimal places and the points scatter slightly.
-**Reasonableness:** The initial velocity $0.22\,\text{m/s}$ is close to the measured $0.21\,\text{m/s}$, and the value of the fit at $3.0\,\text{s}$ is $0.22\,\text{m/s} + 0.84\,\text{m/s}^2 \cdot 3.0\,\text{s} \approx 2.74\,\text{m/s}$, close to the measured $2.71\,\text{m/s}$. The acceleration is small compared with $g = 9.81\,\text{m/s}^2$, as it should be on a gentle slope.
+**Reasonableness:** The initial velocity $0.22\,\text{m/s}$ is close to the measured $0.21\,\text{m/s}$, and the value of the fit at $3.0\,\text{s}$ is $2.73\,\text{m/s}$, close to the measured $2.71\,\text{m/s}$. The acceleration is small compared with $g = 9.81\,\text{m/s}^2$, as it should be on a gentle slope.
 
 ## fy4-2-L2-06
 **Given:** the $(t,x)$ points of the table, six measurements in the range $0 \ldots 2.0\,\text{s}$; the cart starts from rest at the position $x_0 = 0$

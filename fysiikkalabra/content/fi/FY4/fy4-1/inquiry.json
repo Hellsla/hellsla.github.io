@@ -298,7 +298,7 @@
         "unit": "m/s",
         "tolerance": 0.02,
         "hints": [
-          "Lue D:n paikat kahdelta rivilta ja laske paikan muutos loppupaikka miinus alkupaikka. Mihin suuntaan paikka muuttuu?",
+          "Lue D:n paikat kahdelta riviltä ja laske paikan muutos loppupaikka miinus alkupaikka. Mihin suuntaan paikka muuttuu?",
           "$v = \\dfrac{x_2 - x_1}{t_2 - t_1}$, ja $x_2 - x_1$ on negatiivinen, kun paikka pienenee.",
           "Rivit $t = 0$ ja $t = 10\\,\\text{s}$: $v = \\dfrac{x_D(10\\,\\text{s}) - x_D(0)}{10\\,\\text{s} - 0} = \\dfrac{0 - 30\\,\\text{m}}{10\\,\\text{s}}$."
         ],

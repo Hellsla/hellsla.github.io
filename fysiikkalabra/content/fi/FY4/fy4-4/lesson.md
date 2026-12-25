@@ -213,13 +213,13 @@ a &= \frac{T - mg}{m} \\
 mg &= 480\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \\
 &= 4708{,}8\,\text{N} \\
 a &= \frac{5200\,\text{N} - 4708{,}8\,\text{N}}{480\,\text{kg}} \\
-&\approx 1{,}02\,\text{m/s}^2
+&\approx 1{,}0\,\text{m/s}^2
 \end{aligned}
 ```
 
 <!-- vaihe -->
 
-**Tulos.** Kiihtyvyys on $a \approx 1{,}02\,\text{m/s}^2$ ylöspäin. Kaikissa lähtöarvoissa on kolme merkitsevää numeroa: massa $480\,\text{kg}$, jännitysvoima $5{,}20\,\text{kN}$ ja putoamiskiihtyvyys $9{,}81\,\text{m/s}^2$. Siksi tuloksessakin on kolme merkitsevää numeroa.
+**Tulos.** Kiihtyvyys on $a \approx 1{,}0\,\text{m/s}^2$ ylöspäin. Erotus $T - mg$ on noin $490\,\text{N}$, ja siinä on vain kaksi merkitsevää numeroa, koska $5{,}20\,\text{kN}$ tunnetaan kymmenen newtonin tarkkuudella. Siksi tulos annetaan kahdella merkitsevällä numerolla.
 
 <!-- vaihe -->
 

@@ -211,13 +211,13 @@ a &= \frac{T - mg}{m} \\
 mg &= 480\,\text{kg}\cdot 9.81\,\text{m/s}^2 \\
 &= 4708.8\,\text{N} \\
 a &= \frac{5200\,\text{N} - 4708.8\,\text{N}}{480\,\text{kg}} \\
-&\approx 1.02\,\text{m/s}^2
+&\approx 1.0\,\text{m/s}^2
 \end{aligned}
 ```
 
 <!-- vaihe -->
 
-**Result.** The acceleration is $a \approx 1.02\,\text{m/s}^2$ upward. All the given values have three significant figures: the mass $480\,\text{kg}$, the tension $5.20\,\text{kN}$ and the free-fall acceleration $9.81\,\text{m/s}^2$. So the result also has three significant figures.
+**Result.** The acceleration is $a \approx 1.0\,\text{m/s}^2$ upward. The difference $T - mg$ is about $490\,\text{N}$, which has only two significant figures, because $5.20\,\text{kN}$ is known to the nearest ten newtons. So the result is given with two significant figures.
 
 <!-- vaihe -->
 

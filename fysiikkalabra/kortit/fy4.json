@@ -208,7 +208,7 @@
    "luku": "fy4-2",
    "aihe": "fy4-kiihtyva-liike",
    "kasite": "Tasaisesti kiihtyvän liikkeen nopeus",
-   "maaritelma": "Nopeus kasvaa tasaisesti ajan mukana.",
+   "maaritelma": "Nopeus muuttuu tasaisesti ajan mukana.",
    "kaava": "v = v_0 + at",
    "kaava_puhe": "v on v nolla plus a kertaa t"
   },
