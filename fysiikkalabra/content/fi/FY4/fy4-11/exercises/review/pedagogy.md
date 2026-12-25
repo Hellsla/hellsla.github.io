@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 171c774dbbf6e075
+CONTENT-HASH: dffa0b9c4c6e03ab
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- No-collision condition now states distances correctly (välimatka plus jarrutusmatka against pysähtymismatka), matching the inequality.
-- Delta only; unchanged content rests on the previous PASS. Captures not opened (text-only change).
+- The friction coefficients are now conditional on these being the greatest decelerations; values and answer unchanged.
+- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).

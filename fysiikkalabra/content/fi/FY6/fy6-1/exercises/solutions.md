@@ -31,7 +31,7 @@
 ## fy6-1-L1-04
 **Annettu:** akun jännite $U = 12\,\text{V}$, akusta kulkeva varaus $Q = 150\,\text{C}$
 **Kysytty:** akusta moottorille siirtynyt energia $E$ yksikössä $\text{J}$
-**Periaate:** Jännite on siirtynyt energia varausyksikköä kohti. Kun tiedetään, kuinka monta joulea jokainen coulombi siirtää ja kuinka monta coulombia kulkee, energia saadaan ratkaisemalla jännitteen määritelmästä.
+**Periaate:** Jännite on siirtynyt energia varausyksikköä kohti. Kun tiedetään, kuinka monta joulea siirtyy jokaista coulombia kohti ja kuinka monta coulombia kulkee, energia saadaan ratkaisemalla jännitteen määritelmästä.
 **Kaava:** $$\begin{aligned} U &= \dfrac{E}{Q} \\ E &= UQ \end{aligned}$$
 **Muunnokset:** Jännite on voltteina ja varaus coulombeina, joten energia saadaan jouleina, koska $1\,\text{V}\cdot\text{C} = 1\,\text{J}$.
 **Sijoitus:** $E = 12\,\text{V}\cdot 150\,\text{C} = 1800\,\text{J}$
@@ -102,7 +102,7 @@
 ## fy6-1-L3-02
 **Annettu:** $9{,}0\,\text{V}$:n paristo: $U_1 = 9{,}0\,\text{V}$, $Q_1 = 0{,}50\,\text{Ah}$; AA-paristo: $U_2 = 1{,}5\,\text{V}$, $Q_2 = 2{,}5\,\text{Ah}$
 **Kysytty:** energioiden suhde, eli kuinka monta kertaa suurempi on $9{,}0\,\text{V}$:n pariston energia $E_1$ kuin AA-pariston energia $E_2$
-**Periaate:** Pariston siirtämä energia riippuu sekä varauksesta että jännitteestä, koska jännite kertoo energian jokaista varausyksikköä kohti. Lasketaan kummankin energia $E = UQ$ ja verrataan niitä yhdellä jakolaskulla. Suurempi varaus ei yksin ratkaise, koska AA-pariston jokainen coulombi siirtää vähemmän energiaa.
+**Periaate:** Pariston siirtämä energia riippuu sekä varauksesta että jännitteestä, koska jännite kertoo energian jokaista varausyksikköä kohti. Lasketaan kummankin energia $E = UQ$ ja verrataan niitä yhdellä jakolaskulla. Suurempi varaus ei yksin ratkaise, koska AA-paristosta siirtyy jokaista coulombia kohti vähemmän energiaa.
 **Kaava:** $$\begin{aligned} E_1 &= U_1 Q_1 \\ E_2 &= U_2 Q_2 \\ \dfrac{E_1}{E_2} &= \dfrac{U_1 Q_1}{U_2 Q_2} \end{aligned}$$
 **Muunnokset:** $0{,}50\,\text{Ah} = 0{,}50\,\text{A}\cdot 3600\,\text{s} = 1800\,\text{C}$ ja $2{,}5\,\text{Ah} = 2{,}5\,\text{A}\cdot 3600\,\text{s} = 9000\,\text{C}$
 **Sijoitus:** $E_1 = 9{,}0\,\text{V}\cdot 1800\,\text{C} = 16\,200\,\text{J}$ ja $E_2 = 1{,}5\,\text{V}\cdot 9000\,\text{C} = 13\,500\,\text{J}$, joten $\dfrac{E_1}{E_2} = \dfrac{16\,200\,\text{J}}{13\,500\,\text{J}} = 1{,}2$

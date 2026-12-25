@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a227f493c04dec92
+CONTENT-HASH: 1c3cf0f0bf76f542
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 2-22 Substitution a) — stacked fraction rows are tight — add \\[6pt] when next edited.
+- [Minor] solutions.md, acceleration-table task, Answer — a) and b) run as one long paragraph, now longer on a phone — start b) on its own paragraph when next edited.
 
 ## Checked
-- Delta: "instant of turning" (2-23) and 2.53 / 1.59 (2-9). Fresh captures at this hash.
-- open-exercises-1280 parts 7-9 (2-9 solution: root and quotient render correctly).
-- open-exercises-L3-1280 parts 1-9, reduced to half size (2-19 to 2-23): new wording in place, cards and formulas intact.
-- The figures.json change was not traced to a particular figure.
+- Delta: own 390 and 1280 px captures of preview/en/fy4-2.html (all details open): the reworded Answer b) (chord below the curve, stated as an assumption) with Substitution and Reasonableness around it.
+- Text and formulas render, nothing clipped; page scroll width equals the viewport, no .katex-error. The rest of the set not re-captured.
+- The figures.json change in the packet is the lesson's teacher-approved text, not part of this set's captures.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 4

@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 252d29ceb033cf63
-
-Delta over the previous PASS (5223fd401f7c640b): only the fy2-k5 tick detail in tasks.json changed (one formula split into two $...$ parts before ≈ so it wraps on a phone; no number or word changed), checked with git diff. No new captures; the caller reports check_layout.py passing at 360 and 390 px. Checked and Scores below are from the previous review.
+CONTENT-HASH: cb0afcb6ea46d53e
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] tasks.json fy2-k6 c tick row (carried) — "loppu vaje" is a split compound — "loppuvaje".
+- [Minor] k6 c tick (carried): "loppu vaje" is a split compound — "loppuvaje".
+- [Minor] k4 b tick: a bare fraction 5325/15 000 stands alone — write it as a chain ending "≈ 36 %".
 
 ## Checked
-- Tick criteria (rasti) for k2–k7: contact-1, -2, -3, -4 (390 px), page-390-16 at full size: rows and boxes consistent, no clipping or overflow.
-- fig-1-390 (monthly bar graph).
-- Not opened: contact-5 to -12 (incl. 1280 px).
+- Own Playwright captures of the built preview/ (the screenshot.py contact sheets were not opened), solutions and details open.
+- Changes: the k7 a "Principle" sentence ("of this chain") at 390 and 1280 px: wraps cleanly, matches across languages, reads well.
+- Figure fy2-k4 (monthly bar chart) at 390 px: axes, units and ticks legible.
+- Layout: whole 390 px page overview (3 sheets). Other parts not viewed by eye; no horizontal overflow or KaTeX errors at 390 or 1280 px.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

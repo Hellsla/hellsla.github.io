@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 5ff755fb95f10bcf
+CONTENT-HASH: 4ab653801e4d595f
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- theory-1280-1…5: text, table, figures and photos, layout intact.
-- Text only in wrong-answer feedback or closed boxes was read from the diff, not seen in a capture.
+- batch delta review: sim-390, fig-1..7-390, fig-row-1280, theory-1280-4, the approved scene picture (assets webp), text diff (closed summary from source).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

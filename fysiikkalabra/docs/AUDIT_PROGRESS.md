@@ -26,7 +26,7 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
 | FY2-01 | P1 | Energialajit | kesken | | |
-| FY2-02 | P0 | Energian muuntuminen, tiivistelmä | kesken | | |
+| FY2-02 | P0 | Energian muuntuminen, tiivistelmä | korjattu | fy2-2 lesson, inquiry, kalvot; kortit fy2; FY2-kokeen k7 a. Ehdoton väite jokaisen energiaketjun vaiheesta rajattu (B 1030; koe B 1042). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK; FY2/koe PASS |
 | FY2-03 | P1 | Teho | kesken | | |
 | FY2-04 | P2 | Hyötysuhde | kesken | | |
 | FY2-05 | P2 | Polttoaineet ja lämpöarvo | kesken | | |
@@ -51,8 +51,8 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | FY3-08 | P1 | Aineen lämpeneminen | kesken | | |
 | FY3-09 | P1 | Olomuodon muutokset | kesken | | |
 | FY3-10 | P1 | Höyrystymislämmön määritys | kesken | | |
-| FY3-11 | P0 | Lämpölaajeneminen | kesken | | |
-| FY3-12 | P1 | Lämpölaajeneminen | kesken | | |
+| FY3-11 | P0 | Lämpölaajeneminen | korjattu | fy3-8 lesson ja exercises/solutions. Suuntaväite rajattu joka suuntaan samanlaiseen kappaleeseen (B 1030; tiivistelmä ja ratkaisu B 1042). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
+| FY3-12 | P1 | Lämpölaajeneminen | korjattu | fy3-8 lesson ja exercises/solutions. γ≈3α rajattu isotrooppiseen aineeseen (B 1030, B 1042). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
 | FY3-13 | P1 | Boylen laki | kesken | | |
 | FY3-14 | P1 | Ideaalikaasun tilanyhtälö | kesken | | |
 | FY3-15 | P1 | Kaasun työ ja lämpövoimakone | kesken | | |
@@ -68,7 +68,7 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 |---|---|---|---|---|---|
 | FY4-01 | P1 | Paikka ja nopeus | kesken | | |
 | FY4-02 | P3 | Paikka ja nopeus, robotin mittausaineisto | kesken | | |
-| FY4-03 | P0 | Kiihtyvyys, tehtävä 2-22 | kesken | | |
+| FY4-03 | P0 | Kiihtyvyys, tehtävä 2-22 | korjattu | fy4-2 exercises/solutions. Puolisuunnikasarvion perustelu korjattu, lukuarvo ennallaan (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
 | FY4-04 | P1 | Vuorovaikutus ja Newtonin lait | kesken | | |
 | FY4-05 | P1 | Newtonin toinen laki | kesken | | |
 | FY4-06 | P2 | Voimakuvio | kesken | | |
@@ -79,8 +79,8 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | FY4-11 | P1 | Energiaperiaate | kesken | | |
 | FY4-12 | P1 | Liikemäärä ja impulssi | kesken | | |
 | FY4-13 | P2 | Törmäykset | kesken | | |
-| FY4-14 | P0 | Liikenneturvallisuus | kesken | | |
-| FY4-15 | P0 | Kahden kappaleen liikkeet | kesken | | |
+| FY4-14 | P0 | Liikenneturvallisuus | korjattu | fy4-11 lesson ja exercises/solutions. a_max = μ₀g vaakasuoran tien mallin suurimpana hidastuvuutena (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
+| FY4-15 | P0 | Kahden kappaleen liikkeet | korjattu | fy4-12 lesson. Positiivisen juuren pätevyysehdot lisätty (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
 | FY4-16 | P1 | Kytketyt kappaleet | kesken | | |
 | FY4-17 | P1 | Ilmanvastus | kesken | | |
 | FY4-18 | P1 | Rajanopeus | kesken | | |
@@ -88,8 +88,8 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | FY4-20 | P1 | Soveltava tunti | kesken | | |
 | FY4-21 | P1 | Noste | kesken | | |
 | FY4-22 | P1 | Noste | kesken | | |
-| FY4-23 | P0 | Esimerkkikoe, 1c | kesken | | |
-| FY4-24 | P3 | Esimerkkikokeen johdanto | kesken | | |
+| FY4-23 | P0 | Esimerkkikoe, 1c | korjattu | FY4/koe 1c tehtävä, vaihtoehdot ja ratkaisu; kortit fy4 (B 1030). | FY4/koe: science, pedagogy, visual PASS; answers.py ja practice.py check OK |
+| FY4-24 | P3 | Esimerkkikokeen johdanto | korjattu | FY4/koe tasks.json, johdannon toisto poistettu (B 1030). | FY4/koe: science, pedagogy, visual PASS; answers.py ja practice.py check OK |
 
 ## FY5 (25 kohtaa; tekijä: FY5)
 
@@ -131,7 +131,7 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | FY6-04 | P1 | Mittaukset virtapiirissä | korjattu | fy6-2 lesson.md (tiivistelmä); teoria erottaa jo ihanteellisen ja todellisen mittarin; turvaohje ennallaan | sama |
 | FY6-05 | P1 | Resistanssi ja Ohmin laki | jo kunnossa | fy6-3 lesson.md: R = U : I on määritelmä jokaisessa pisteessä (Ominaiskäyrä-alaluku), Ohmin laki ehdolla "lämpötila pysyy samana", "Etsi virhe" erottaa tangentin; differentiaalista resistanssia ei lisätä | luettu |
 | FY6-06 | P2 | Resistanssi | jo kunnossa | fy6-3 inquiry.json koe-4 (valinnainen) tutkii poikkipinta-alan vaikutusta avoimella kysymyksellä, simulaatiossa A-säädin | luettu, simulaatiota ei ajettu |
-| FY6-07 | P0 | Sarjaankytkentä | korjattu | sama | sama |
+| FY6-07 | P0 | Sarjaankytkentä | korjattu | fy6-4 lesson, fy6-6 lesson, inquiry, meta, exercises, fy6-1 exercises ja inquiry. Jännite on energiaa varausyksikköä kohti (B 1030; fy6-1 B 1042). fy6-1:n luvulliset ”jokainen coulombi” -esimerkit pitävät paikkansa. | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
 | FY6-08 | P1 | Vastusten kytkennät, tehtävä 4-13 | korjattu | fy6-4 exercises/solutions.md (3 kieltä), L2-05 | answers.py, lint, i18n, latex, check_solutions |
 | FY6-09 | P1 | Sekakytkennät | korjattu | fy6-4 lesson.md (teoria, tiivistelmä), solutions.md L2-08 (3 kieltä) | lint, i18n, latex |
 | FY6-10 | P1 | Kirchhoffin lait | jo kunnossa | fy6-5 teoria, kaavalaatikko (ΔV = 0 johtimessa) ja tiivistelmä sanovat, että resistanssittoman johtimen eri kohdissa on sama potentiaali | luettu |
@@ -175,12 +175,12 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | FY7-14 | P1 | Sähkömagneettinen säteily | kesken | | |
 | FY7-15 | P1 | Mustan kappaleen spektri | kesken | | |
 | FY7-16 | P1 | Valon taittuminen | kesken | | |
-| FY7-17 | P0 | Dispersio ja sateenkaari | kesken | | |
+| FY7-17 | P0 | Dispersio ja sateenkaari | korjattu | fy7-11 lesson tiivistelmä. 42 asteen ehto rajattu pääsateenkaareen tasaisella maalla (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
 | FY7-18 | P1 | Kokonaisheijastuminen ja valokuitu | kesken | | |
 | FY7-19 | P1 | Interferenssi ja diffraktio | kesken | | |
 | FY7-20 | P1 | Hilavakio | kesken | | |
 | FY7-21 | P1 | Ohuen kalvon interferenssi | kesken | | |
-| FY7-22 | P0 | Polarisaatio | kesken | | |
+| FY7-22 | P0 | Polarisaatio | korjattu | fy7-15 lesson, inquiry, kalvot. Äänen polarisoimattomuus rajattu ilmassa etenevään ääneen (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
 | FY7-23 | P1 | Polarisaatio | kesken | | |
 | FY7-24 | P1 | Induktioliesi | kesken | | |
 | FY7-25 | P1 | Langaton lataus | kesken | | |
@@ -189,7 +189,7 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| FY8-01 | P0 | Valosähköinen ilmiö, aaltomalli | kesken | | |
+| FY8-01 | P0 | Valosähköinen ilmiö, aaltomalli | korjattu | fy8-1 lesson. Intensiteetti I = P/A (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
 | FY8-02 | P1 | Valosähköinen ilmiö | kesken | | |
 | FY8-03 | P1 | Valosähköinen ilmiö | kesken | | |
 | FY8-04 | P2 | Valosähköinen ilmiö | kesken | | |
@@ -207,7 +207,7 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | FY8-16 | P2 | Atomiydin | kesken | | |
 | FY8-17 | P1 | Hajoamislaki | kesken | | |
 | FY8-18 | P1 | Hajoamislaki | kesken | | |
-| FY8-19 | P0 | Hajoamislaki, tehtävä 9-25 | kesken | | |
+| FY8-19 | P0 | Hajoamislaki, tehtävä 9-25 | korjattu | fy8-9 exercises ja solutions. Puoliintumisaikojen perustelu eksponenttilain kautta (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
 | FY8-20 | P1 | Hajoamislaki, tehtävä 9-16 | kesken | | |
 | FY8-21 | P1 | Massavaje ja sidosenergia | kesken | | |
 | FY8-22 | P1 | Fissio ja fuusio | kesken | | |

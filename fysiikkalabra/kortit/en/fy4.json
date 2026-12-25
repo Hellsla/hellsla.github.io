@@ -671,9 +671,9 @@
    "luku": "fy4-11",
    "aihe": "fy4-kiihtyva-liike",
    "kasite": "Deceleration",
-   "maaritelma": "The magnitude of the acceleration when braking; in full braking on a level road it is set by the coefficient of static friction between tyres and road.",
-   "kaava": "a = \\mu_0 g",
-   "kaava_puhe": "a equals mu zero times g"
+   "maaritelma": "The magnitude of the acceleration when braking; on a level road its greatest value is set by the coefficient of static friction between tyres and road.",
+   "kaava": "a_\\text{max} = \\mu_0 g",
+   "kaava_puhe": "a max equals mu zero times g"
   },
   {
    "id": "fy4-kohtaaminen",

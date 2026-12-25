@@ -292,7 +292,7 @@ Many people think that a prism colours light or that the colours are created in 
 - The refractive index depends on wavelength. This is called dispersion. In water and glass violet has the greatest refractive index and red the smallest, so violet is refracted the most.
 - In a prism white light is refracted twice at slanted surfaces, and the colours separate into a spectrum. The angle of deviation is $\delta = \alpha_1 + \alpha_4 - A$, and violet is deviated the most.
 - In a rainbow light is refracted into a droplet, reflected from its back surface and refracted out. Red is seen at about $42^\circ$ and violet at about $40.6^\circ$ from the antisolar point, so red is on the outer edge.
-- A rainbow is seen when the sun is behind you and lower than $42^\circ$. In the secondary bow the light is reflected twice, and the colours are in the opposite order.
+- On level ground the primary rainbow is seen above the horizon when the sun is behind you and lower than $42^\circ$. In the secondary bow the light is reflected twice, and the colours are in the opposite order.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Illustration: in a garden a lawn is being watered with a hose. The person watering stands with their back to the viewer, and the sun shines from behind them. In front of them a small rainbow is visible in the droplets of the water jet." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-11-scene.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>
