@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 23dbe14e4cd5385c
+CONTENT-HASH: bccd221fb9e5ba0b
 
 ## Blocking
 
 ## Polish
-- "The program chooses the line" (Fit a line): no program has been introduced at that point in the theory; say which one (for example "A fitting program, such as the one in the simulation, ...").
+- content/en/FY1/fy1-4/lesson.md:387 — the worked example still justifies the eye fit by equal numbers of points, while the rubric speaks of deviations that cancel — consider the same wording.
 
 ## Checked
-batch delta review: model versus observation line-joining, least squares, extrapolation question, delta as change versus error estimate, summary, figure captures.
+- batch delta review: the new rubric criterion (small deviations that roughly cancel at the smallest d) is observable, matches the investigation and is a better reason than counting points.

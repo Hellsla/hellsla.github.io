@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 19f65300b2ed9aa7
+CONTENT-HASH: 6af944847e3f3efd
 
 ## Blocking
 
 ## Polish
-- lesson.md, Kaava: after the new sentence about significant figures, "Jotta se ei ylitä" may read as referring to the uncertainty; write "Jotta suhteellinen epävarmuus ei ylitä".
 
 ## Checked
-batch delta review: quotation marks, yksikköineen, reworded logbook advice, significant-figure rule for relative uncertainty (matches the tasks), pointer to the report criteria on the Haastetehtävät page; figure captures legible.
+- batch delta review: the note that 17 % is a calculator value used only for comparing with the limit is clear and keeps the worked example's conclusion; the other figures and text of stage seven stay consistent.

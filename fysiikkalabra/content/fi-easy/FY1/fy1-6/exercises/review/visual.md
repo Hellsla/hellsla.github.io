@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 06be84f307439482
+CONTENT-HASH: 3f2e1b8b5c186083
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] 6-17 — the solution now says "valo on ollut katki", the task text still "valo on katkennut" — use "ollut katki" in both.
+- [Minor] fy1-6-L1-08 wrong-answer feedback — "Onko km/h-luku …" has the unit in plain text — "$\text{km/h}$-luku" (same string pattern in the Finnish source).
 
 ## Checked
-- Delta, 390 px: own element captures of tasks 6-10, 6-17, 6-23 from the current preview/fi-easy page, every solution and choice feedback open; new figure text and layout judged there.
-- 1280 px: fy1-6-open-exercises-1280-9 (layout survived).
-- New typed-answer mistake feedback (hidden until a wrong answer) judged from the diff only.
-- No KaTeX errors or horizontal overflow on the captured cards.
+- 6-23 (fy1-6-L3-05, the card with the three quotients) at 360 and 390 px, 1280 px: inline \tfrac quotients no longer overlap; nothing clipped.
+- 6-11 and fy1-6-L1-08 wrong-answer feedback typed in at 360 and 390 px: "$v = gt$" set as maths (fixed). From own element renders of the current preview, details open.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

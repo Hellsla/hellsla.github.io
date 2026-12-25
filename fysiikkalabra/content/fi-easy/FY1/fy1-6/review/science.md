@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2ae17dfcbdc2dadc
+CONTENT-HASH: d6d40deeece38089
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- batch delta review: Equal shape, size, air and speed give equal air resistance, so the smaller mass is slowed more: right, and the condition is given in the theory, the pysähdy answer, the misconception and the summary. The feather is explained by large area and small mass. Agrees with the inquiry's terminal-speed feedback and same-size balls.
+batch delta review: equal drag needs the same shape, size and speed in the same air, and then slows the smaller mass more; the criterion now has all the conditions and agrees with the theory, misconception and model answer.

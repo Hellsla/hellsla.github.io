@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6ff390e88182c74f
+CONTENT-HASH: 40987571252f0832
 
 ## Blocking
 None.
@@ -7,15 +7,13 @@ None.
 ## Polish
 - k5 b: the aluminium tick has the copper alternative only in the detail, so a student who justified copper must infer that the tick counts.
 - k5 d (bubbles and weighed dry) holds two acts; a student with only one has to guess.
-- k2 b: the new coordinates tick overlaps the graph_read tick, which already requires the points to be written or marked: one act earns 2 points.
-- k4 b: a student who in a keeps 16.8 s until the cause is confirmed still has no follow-through and cannot tick the leave-out item (carried over).
+- k2 b: the coordinates tick overlaps the graph_read tick, which already requires the points to be written or marked: one act earns 2 points.
+- k4 b: a student who in a keeps 16.8 s until the cause is confirmed has no follow-through and cannot tick the leave-out item.
 - k3 c: "I wrote as the reason that a greater speed of Elina both lengthens…" is stiff English for the age group.
-- k7 a (ticks 1 and 3: effect and "systematic") and k7 b last tick (should pass through the origin, zero sheets, fits within uncertainty) hold several acts; a student with only part has to guess.
+- k7 a (ticks 1 and 3) and the last tick of k7 b hold several acts; a student with only part has to guess.
+- k7 solution c: "the given uncertainty of the measured thickness $1\,\text{mm}$ is divided" reads better with commas around $1\,\text{mm}$.
 
 ## Checked
-- Delta over origin/main: the point criteria became yes/no ticks. Not a new full review; earlier audit points not re-judged.
-- k7 delta: now yes/no ticks, 4+6+5+5 = 20 points as before; observable acts a 16–19-year-old can check, the new origin, middle-line, micrometre and uncertainty ticks included. The other-method sentence in a moved to detail.
-- Point totals per task are unchanged (script comparison). Texts are teacher-approved and were not edited.
-- The English ticks match the Finnish acts and read as checkable first-person statements.
-- k2 to k6 ticks and details read; in k5 two accept-sentences moved to detail.
-- practice.py hash 6ff390e88182c74f.
+- Round 2, change since the last PASS (git diff): two sentences of task 7's solutions (b model answer, c answer); "uncertainty of the reading" and "reading uncertainty" are now "uncertainty of the measured thickness". They now match statement b, the tick of c and the sentence defining $\Delta d$, so the earlier Polish item on mixed terms is resolved. Data, numbers, points and method unchanged; no new jump.
+- Rest of the exam not re-reviewed; the other Polish items carry over.
+- practice.py hash 40987571252f0832 at start and end.

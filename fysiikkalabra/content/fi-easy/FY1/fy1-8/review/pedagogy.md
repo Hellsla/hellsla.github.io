@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: fa4101310c4c7ccf
+CONTENT-HASH: 60bf1923ef2f011a
 
 ## Blocking
 
 ## Polish
-- `lesson.md`, "Tutkimuskysymys ja hypoteesi": two quotations mix straight and typographic marks (`"Auto liikkuu ... $s = vt$.”` and `”auto kulkee jotenkin"`); use ”...” in both.
 
 ## Checked
-batch delta review: hypothesis, recording, relative-uncertainty figures rule (matches the inquiry and exercise solutions), summary, report-criteria pointer (the task exists); figure row and uncertainty graph captures.
+- batch delta review: the note that 17 % is a calculator value used only for comparing with the limit is clear and keeps the worked example's conclusion; the other figures and text of stage seven stay consistent.

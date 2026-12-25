@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 828c37582e0375b1
+CONTENT-HASH: fc0afad59db416a0
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- batch delta review: Least squares (sum of squared vertical deviations) is stated rightly and agrees with the simulation's rms deviation d; the point count alone is no longer the criterion, in the theory or the summary; the worked example's line drawn by eye still fits; a broken line is allowed for showing observations and is said not to be a model; the x = 6 / x = 30 question now has its fitted line, and its answer holds.
+batch delta review: small deviations at the smallest $d$ that roughly cancel are the right ground for a good fit; the criterion now agrees with the theory (the point count alone is not enough) and with the model answer, and stays distinct from the experiment 3 criterion (systematic pattern although $d$ is smallest).

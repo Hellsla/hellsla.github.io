@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 65222281248140bc
+CONTENT-HASH: f75d6f1222e2b544
 
 ## Blocking
 
 ## Polish
-- none
 
 ## Checked
-batch delta review: opening question, positive-direction condition, astronominen yksikkö, "paikan muutos" and removal of "tasaisesti" are clear and consistent; figure captures legible.
+- batch delta review: "Astronominen yksikkö" is the right term, its explanation follows at once, and it matches the fy1-1 solutions.

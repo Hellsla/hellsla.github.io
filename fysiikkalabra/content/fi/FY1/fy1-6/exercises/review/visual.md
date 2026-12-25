@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fe74e3c41ace681e
+CONTENT-HASH: dcc625f5262c1adc
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: fe74e3c41ace681e
 - none
 
 ## Checked
-- Own 390 px element renders of the current preview build, every solution open: L1-10 (new limit-of-3 reference) and L3-05 ("kaksi desimaalia" reason): natural Finnish, maths reads well, nothing clipped.
-- exercises.json change is teacher-approved; not re-judged.
+- contact-1 sheet; own renders of L3-05 (card 6-23; 6-27 on the English page) at 360 px (whole card) and 390 px (Kaava and Sijoitus): the three quotients no longer collide and read clearly.
+- L2-01 at 390 px with the 117,72 feedback triggered: v = gt is set as maths, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

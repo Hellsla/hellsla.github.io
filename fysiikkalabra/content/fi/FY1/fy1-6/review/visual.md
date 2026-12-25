@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 279635a48d9ce6ef
+CONTENT-HASH: 5d39350b49826de4
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- batch delta review: stage-selita-390 1–4, the listed figure captures (fig-1, 3–9, 13–16), sim-390; the closed misconception and summary lines judged from the diff.
+- batch delta review: contact-1 sheet and own 390 px render of the changed self-assessment criterion and misconception box (samanmuotoisista): fluent, maths reads well, nothing clipped.

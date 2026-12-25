@@ -1,16 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 4962f322489edc20
+VERDICT: PASS
+CONTENT-HASH: 2328b165ecb5d33f
 
 ## Blocking
-- [Major] exercises.json fy1-5-L1-03 wrong-answer feedback (card 5-3) — new text shows "Solve s = vt for the time." as plain text — a plain-text formula the student reads is blocking (NOTES §1); it looks unlike the italic maths in the same card — write "Solve $s = vt$ for the time." (the fi and fi-easy strings have the same plain "s = vt").
-
-## Polish
 - none
 
+## Polish
+- [Minor] L2-03 wrong-answer feedback: the bare unit "m/s" is plain text; set $\text{m/s}$ as the L1 feedback now does.
+- [Minor] for science: card 5-17 feedback for Graph B says its axis shows the velocity, while the solution calls the same axis the speed; align.
+
 ## Checked
-- Delta at 390 px: cards 5-3, 5-4, 5-5, 5-8, 5-9, 5-11, 5-12, 5-13, 5-14, 5-17, 5-18, 5-21, 5-22, 5-23 with solutions open and wrong-answer feedback shown.
-- Runner wording in 5-21 is consistent through the solution (the figure shows the two on foot); "velocity" edits in 5-17 and the other new sentences wrap cleanly; no KaTeX errors or clipping.
-- Contact sheet 6 (current captures).
+- Fixed: card 5-3 feedback now sets $s = vt$ as maths.
+- Renders with solutions open and feedback triggered: cards 5-3, 5-17, 5-22 (390, 360 for 5-22), 5-12, 5-21 (360), 5-16 (390).
+- No overflow or KaTeX errors at 360/390.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 5

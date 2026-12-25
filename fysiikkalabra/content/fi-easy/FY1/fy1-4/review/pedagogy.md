@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 828c37582e0375b1
+CONTENT-HASH: fc0afad59db416a0
 
 ## Blocking
 
 ## Polish
-- `lesson.md`: "arvioida arvon pala kerrallaan" is odd Finnish; "arvioida arvon kahden vierekkäisen pisteen väliltä".
-- `lesson.md`: "Ohjelma valitsee suoran" does not say which program; "Tietokoneohjelma (myös tämän sivun simulaatio)". "Neliö" could be opened ("luku kerrottuna itsellään").
-- `inquiry.json`, a self-assessment criterion still justifies the fit by equal point counts, which the theory now calls insufficient; drop the count and keep the smallest d.
+- content/fi-easy/FY1/fy1-4/lesson.md:389 — the worked example still justifies the eye fit by equal numbers of points, while the rubric speaks of deviations that cancel — consider the same wording.
 
 ## Checked
-batch delta review: connecting versus fitting, least-squares paragraph, pysahdy, misconception and summary against the simulation (RMS deviation) and feedback; simulation and figure row captures.
+- batch delta review: the new rubric criterion (small deviations that roughly cancel at the smallest d) is observable, matches the investigation and is a better reason than counting points.

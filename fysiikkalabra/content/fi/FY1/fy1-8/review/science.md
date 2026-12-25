@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 19f65300b2ed9aa7
+CONTENT-HASH: 6af944847e3f3efd
 
 ## Blocking
-None
+(none)
 
 ## Polish
-- lesson.md:195 — with $\Delta t = 0{,}2\,\text{s}$ the new rounding rule gives one figure, but the check shows $4{,}9\,\%$ and $17\,\%$; say that these are calculator values used to compare with the limit.
-- lesson.md:96 — the aria-label gives $5{,}0\,\%$ and $2{,}0\,\%$ for the same one-figure uncertainty.
+- lesson.md:96 (repeated; older text) — the aria-label gives 5,0 % and 2,0 % for an uncertainty that rests on the one-figure 0,2 s — write 5 % and 2 %.
 
 ## Checked
-batch delta review: the relative-uncertainty rounding rule agrees with fy1-3's worked example, tarkistus (2 %) and the record table (0,15 s and 0,10 s: 12, 6,1, 2,8, 3,2, 2,5 %, recomputed). 0,2 s : 0,05 = 4 s and 0,4 m/s · 4 s = 1,6 m. The report criteria named in the task exist in the course's Haastetehtävät tasks; the outlier wording follows the guardrail.
+batch delta review: recomputed 1.7/0.42 = 4.05 s, 0.2/4.05 = 4.9 %, 0.50/0.42 = 1.19 s, 0.2/1.19 = 16.8 % (17 %). Calling them calculator values used for comparing with the limit agrees with the lesson's one-figure rounding rule; the conclusions hold.
