@@ -596,3 +596,10 @@ Kukin ehdotus on uusi Testaa ja arvioi -kysymys nykyisten tarkista-kysymysten j�
 | fy7-13 | Hilassa on $300$ viivaa millimetrillä. Varjostin on $1{,}50\,\text{m}$:n päässä, ja ensimmäinen maksimi on $29{,}0\,\text{cm}$:n päässä keskimaksimista. Määritä laserin aallonpituus. | $\theta = 10{,}94^\circ$ ($\tan\theta = x:L$), $\lambda = d\sin\theta = 633\,\text{nm}$ | $644\,\text{nm}$: käytit $\sin\theta = x:L$; $x:L$ on $\tan\theta$. |
 
 Huom. fy7-3:ssa Tutki-vaiheessa on jo mittaus- ja epävarmuustehtävä; ehdotus toistaa sen eri datalla. Jos se riittää, riviä ei tarvitse lisätä.
+
+## fy7-8: siirtolinjasimulaation taajaman jännitenimiö (koordinaattorin lisäys)
+| NYT | UUSI |
+|---|---|
+| Taajaman puolen nimiö aina $20\,\text{kV}$, vaikka linjahäviö olisi suuri (esim. $U = 110\,\text{kV}$, $P = 500\,\text{MW}$, $l = 400\,\text{km}$) | Nimiö on laskettu arvo $20\,\text{kV}\cdot(1 - RI:U)$, sillä muuntosuhde on kiinteä (samassa tilanteessa $6{,}8\,\text{kV}$; oletusarvoilla $400\,\text{kV}$, $200\,\text{MW}$, $400\,\text{km}$ $19{,}6\,\text{kV}$; jos siirto ei onnistu, $0\,\text{kV}$) |
+
+Muutos vain `assets/sims/fy7/fy7-8/sim.js`:ssä; uusia käyttöliittymätekstejä ei ole. Kuvapari lisätään, kun kuvakaappaukset on otettu.

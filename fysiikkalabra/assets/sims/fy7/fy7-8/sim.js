@@ -209,7 +209,9 @@ new p5((p) => {
     // under the ground line: the generator side and town side voltages and the line current
     lab(`$${UG}\\,\\text{kV}$`, 120, yl, 'c', fh, INKC);
     lab(`$I = ${tx(s.I, 0)}\\,\\text{A}$`, 300, yl, 'c', fh, s.mahdoton ? HOT : INKC);
-    lab(`$${UG}\\,\\text{kV}$`, 480, yl, 'c', fh, INKC);
+    // the town transformer's ratio is fixed, so the line's voltage drop R I shows on the town side too
+    const Ut = s.mahdoton ? 0 : UG * (1 - s.R * s.I / (s.U * 1e3));
+    lab(`$${tx(Ut, Ut < UG - 0.05 ? 1 : 0)}\\,\\text{kV}$`, 480, yl, 'c', fh, INKC);
   }
 
   function trafo(x, y) {
