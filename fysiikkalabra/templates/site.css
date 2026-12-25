@@ -1139,9 +1139,9 @@ details.level>ol>li:last-child,.core-card>ol>li:last-child{border-bottom:0}
 .tbl-pair>table{width:100%;margin:1rem 0}
 .fig-row .fig-text>.tbl-pair{margin:0}.fig-row .fig-text>.tbl-pair>table{margin:0}
 .fig-row .fig-text>:first-child,.fig-row .fig-more>:first-child{margin-top:0}.fig-row .fig-text>:last-child{margin-bottom:0}
-/* what follows a side-by-side unit, moved beside its figure (build.py fig_flow): no box of its own unless the two stand side
-   by side, so on a phone, a tablet and in print it lays out as before the move */
-.fig-flow{display:contents}
+/* what follows a side-by-side unit, moved beside its figure (build.py fig_flow): a plain block with no space of its own, its
+   blocks as wide as they are in the column, so on a phone, a tablet and in print it lays out as before the move. Never
+   display:contents: lesson.js measures a table's parent */
 .fig-row:has(>.fig-flow){max-width:none}.fig-row:has(>.fig-flow)>:is(.fig-text,.fig,.fig-more){max-width:var(--measure)}
 
 /* ---- wide content (main at least 60rem): a text track and a margin track ----
@@ -1208,7 +1208,7 @@ details.level>ol>li:last-child,.core-card>ol>li:last-child{border-bottom:0}
   .fig-row.side>.fig-more{margin-top:1rem}   /* the paragraphs a tall figure takes in stand under the text, beside the figure */
   .fig-row.side>.fig-more>:first-child{margin-top:0}.fig-row.side>.fig-more>:last-child{margin-bottom:0}
   /* what follows runs on beside the figure, with the space it has in the column */
-  .fig-row.side>.fig-flow{display:block}.fig-row.side>.fig-flow>:is(p,ul,ol,table):first-child{margin-top:1rem}.fig-row.side>.fig-flow>:last-child{margin-bottom:0}
+  .fig-row.side>.fig-flow>:is(p,ul,ol,table):first-child{margin-top:1rem}.fig-row.side>.fig-flow>:last-child{margin-bottom:0}
   .fig-row.side>.fig>figure.unit-photo{float:none;margin:0;max-width:100%}   /* a photograph with its caption in the figure column */
   .fig-row.side>.fig-text>:last-child{margin-bottom:0}
 }

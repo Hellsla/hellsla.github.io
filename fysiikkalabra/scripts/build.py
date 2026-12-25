@@ -566,12 +566,15 @@ def flow_height(chunk):
     return text_height(re.sub(r'<svg\b.*?</svg>|<figure\b.*?</figure>', "", chunk, flags=re.S)) + sum(fig_height(f) for f in figs)
 
 
+FAR_SHORT = 200   # px of the estimate: the text column so much shorter than its figure never stands beside it (check_layout figgap: 190)
+
+
 def fig_flow(html):
     """The text runs on beside a figure that is taller than it (teacher 2026-12-25, "pääseekö näistä ylimääräisistä
     rivivaihdoista eroon"): the blocks that follow a side-by-side unit move into its .fig-flow, under the text in the
     text column, until they are clearly taller than the figure. The column is as wide as the reading column, so a
     block too many looks as it did; the source order (text, figure, what follows) does not change, and outside the
-    side-by-side layout .fig-flow is display:contents (site.css)."""
+    side-by-side layout .fig-flow is a plain block that changes nothing (site.css)."""
     out, pos = [], 0
     for m in re.finditer(r'<div class="fig-row side">', html):
         if m.start() < pos: continue
@@ -583,8 +586,13 @@ def fig_flow(html):
         while have < want:
             nxt = block_at(html, pos)
             if not nxt or not flows(*nxt[1:]): break
+            if nxt[1] == "figure" and have >= fig_height(fig): break   # under the figure a photograph keeps its place at the right of the text
             flow, have, pos = flow + nxt[3], have + flow_height(nxt[3]), nxt[0]
-        out.append(row[:-len("</div>")] + f'<div class="fig-flow">{flow}</div></div>' if flow else row)
+        if fig_height(fig) - have > FAR_SHORT:   # nothing more can run there and most of the figure would stand beside nothing (fy8-12): it goes under its text
+            more = re.search(r'<div class="fig-more">(.*)</div></div>\Z', row, flags=re.S)
+            if more: row, flow = row[:more.start()] + "</div>", more.group(1) + flow
+            out.append(row.replace('class="fig-row side"', 'class="fig-row stack"', 1) + flow)
+        else: out.append(row[:-len("</div>")] + f'<div class="fig-flow">{flow}</div></div>' if flow else row)
     out.append(html[pos:])
     return "".join(out)
 
