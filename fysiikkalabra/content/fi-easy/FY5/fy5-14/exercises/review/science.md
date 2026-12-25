@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ead44b3d5141e891
+CONTENT-HASH: db7560ba8df1ed28
 
 ## Blocking
-None.
 
 ## Polish
-- exercises.json:202 (L1-11) — the feedback calls 0,17 m "muutama kymmenen senttimetriä", but it is under two tens — "noin 17 cm".
-- solutions.md (L2-09) — the difference 1,44 cm keeps three figures although the subtraction of three-figure wavelengths supports about 1,4 cm; the reason given concerns the wavelengths — say why the third figure is shown.
+- content/fi-easy/FY5/fy5-14/exercises/solutions.md:165 — L2-06 still says "suhteelliset korkeudet" while the task and the table now say "voimakkuus" — use the same word.
+- content/fi-easy/FY5/fy5-14/exercises/exercises.json:202 — L1-11 feedback calls 0,17 m "muutama kymmenen senttimetriä" — "noin 17 cm" (carried over).
+- content/fi-easy/FY5/fy5-14/exercises/solutions.md:245 — L2-09: the difference 1,44 cm keeps three figures, the reason given concerns the wavelengths — say why the third is shown (carried over).
 
 ## Checked
-- Full review: exercises.json, solutions.md, answers.py and figure code read; parts identical to the English packet were read there.
-- All 18 numeric answers recomputed in a script with my own formulas: every one within its tolerance.
-- L2-08, whose solution differs from the Finnish one in form: beat period 0,25 s, 4 Hz, wax lowers the frequency and the beats speed up, so 519 Hz; right.
-- Doppler: moving source and moving listener kept apart, signs right, still air stated.
-- L3-04: two shifts, 0,475 m/s; L3-05: v = 2Lf₁ = 255 m/s.
-- The spectrum and beat figures were viewed in the English captures and judged from their code here: values match the tasks.
-- Choice tasks: one correct option, distractor feedback right.
-- Answers, tolerances, mistake values and option order equal the Finnish set in a script comparison.
+- Judged the diff only, in its context; answers touched by it recomputed with my own formulas.
+- L3-02: the beats speed up at once and never slow first, which rules out 436 Hz → 446 Hz; 444 Hz is now the only answer, and the solution uses the same observation.
+- L2-06: 1309/5 = 261,8, 1047/4 = 261,75, 785/3 = 261,7 Hz, so 262 Hz; whole hertz like the table. The harmonic series is now claimed only for the flute and the violin.
+- L1-10: evenly spaced peaks whose lowest frequency equals the spacing do form a harmonic series; f₁ = 200 Hz.
+- L1-11: 343,4/2000 = 0,1717 m; 1,7 is under √10 ≈ 3,2, so 10⁻¹ m.
 - Hash the same at the start and the end.

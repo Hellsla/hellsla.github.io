@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a9d97853e22c4bdf
+CONTENT-HASH: 6b728bfc12d3e2d8
 
 ## Blocking
 none
 
 ## Polish
-- content/fi-easy/FY5/fy5-1/exercises/exercises.json:314 — L3-01 (now 30°) has no hint for the sine/cosine mix-up (43,8 Nm) — add a mistakes entry 43.75 asking which side of the triangle is the lever arm.
+- content/fi-easy/FY5/fy5-1/exercises/exercises.json (fy5-1-L3-01 mistakes) — the sine/cosine mix-up (43,8 Nm) still has no feedback — add a mistakes entry 43.75 asking which side of the triangle is the lever arm.
 
 ## Checked
-- Delta: L2-04 ('at least', key 235,9) and L3-01 (30°) texts, answers and solutions agree.
-- L2-04 check accepts 230,9–240,9 N, so 231 N and 240 N pass and 230 N does not.
-- L3-01 reasonableness uses sin 60° = cos 30° correctly; no captures.
+- Delta only.
+- L2-04 tolerance 0.025 accepts about 230,0–241,8 N: 230,9, 231 and 240 N pass, 230 N does not.
+- The 200 N mistake feedback stays outside the accepted range.
+- The added sentence on reading 500 N with three figures is clear.
+- Door figure description: short sentences, same information, no answer.

@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bc895e62d2a2b311
+CONTENT-HASH: fb6ab20aa45cd914
 
 ## Blocking
 none
 
 ## Polish
-none
+- content/en/FY5/fy5-5/exercises/solutions.md:158 — the new sentence about the second root uses m_K (Finnish "Kuu"), undefined here; the solution's symbol is m_M — write m_\text{M}.
 
 ## Checked
-- Delta: three solution wording fixes (L1-08, L3 data task) are correct English, meaning unchanged.
-- Teacher-approved texts and drawings not judged; no captures.
+- Delta: L3-05 stem now says clearly that g does not yet include the effect of rotation.
+- The second root is explained and rejected on physical grounds.
+- "Reading the table" headings are correct.
+- Moon estimate (1.7, one eightieth) and the order-of-magnitude limit are consistent.

@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0d3b3a50de4d0a2e
+CONTENT-HASH: 7328ac36a5a3bfb7
 
 ## Blocking
-(none)
+none
 
 ## Polish
-- exercises.json, Moon free-fall estimate: the added rounding rule comes after "Valitse suuruusluokka" and the request is no longer last. Put the rule first and end with the question.
+none
 
 ## Checked
-- Delta: "pallosymmetrinen" is explained where used; the order-of-magnitude rule now matches the intended option; figure descriptions are split into short sentences.
+- Delta only.
+- L3-05 states the approximation for g before the parts; question and answer box are unchanged.
+- The rejected second root beyond the Moon is explained.
+- "Taulukon lukeminen" matches the source material.
+- The Moon estimate and the √10 rule are consistent with the answer.

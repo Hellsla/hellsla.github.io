@@ -1,9 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c7b7c22d56a71a1f
+CONTENT-HASH: 5616c213746da9d0
 
 ## Blocking
+none
 
 ## Polish
+- content/en/FY5/fy5-4/exercises/exercises.json:285 — L2-08: "the arrow F a force named a force in the direction of the velocity" is garbled — "and the arrow F is a force drawn in the direction of the velocity".
+- content/en/FY5/fy5-4/exercises/exercises.json:285 — the same stem says "normal acceleration", the chapter's term is "centripetal acceleration" — use it.
 
 ## Checked
-- Delta only: "support force" replaces "normal force" in four hints and no "normal force" remains in the exercise files or lesson; L3-03 Reasonableness (at least 460 m, 453 m rounded up) is consistent with the safe-side rounding above and clear.
+- Delta: L2-08 diagram D (force F), its feedback, description and solution agree; the velocity misconception is still repaired.
+- Friction-arrow lengths are now described correctly, with the separate horizontal scale.
+- 9.0 m/s² check now says honestly what grip is needed.
+- Loop solution justifies the direction of the net force at top and bottom; 4gr = 545.4 agrees.

@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e88234f6b7317ae2
+CONTENT-HASH: 246067ec7305bf2a
 
 ## Blocking
 
 ## Polish
+- content/en/FY5/fy5-14/exercises/solutions.md:177 — Given says "relative heights" while the task and table caption now say "relative strengths" (also "the height $0.80$" in the Answer) — use "strengths".
 
 ## Checked
-- Full packet read; levels follow the rubric.
-- Situations precede questions; the data needed are given.
-- Solutions can be followed step by step.
-- New solution figure fy5-14/huojunta-ratkaisu (L3-02): legible at 360 px, has a description, agrees with the answer 444 Hz; colour is backed by text.
-- The figure appears only in the solution.
+- Delta only, judged from the diff and the files it touches.
+- L3-02 task now states that the beats speed up at once, so the unique answer follows from the text; solution explains the excluded $436\,\text{Hz}$.
+- Principle of the spectrum task now argues from the figure (even spacing), not from instrument type.
+- Order-of-magnitude limit and punctuation changes: clear.
