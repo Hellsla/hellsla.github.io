@@ -171,21 +171,21 @@ $\Delta h = 30{,}12\,\text{cm} - 25{,}0\,\text{cm} \approx 5{,}1\,\text{cm}$
 
 ### c)
 **Annettu:** $p = 130{,}4\,\text{kPa}$, $A = 4{,}00 \cdot 10^{-3}\,\text{m}^2$ ja $\Delta h = 5{,}12\,\text{cm}$
-**Kysytty:** ilman tekemä työ $W$
+**Kysytty:** ilman tekemä työ $W_\text{k}$
 **Periaate:** Ilma painaa mäntää vakiovoimalla $F = pA$, ja mäntä liikkuu voiman suuntaan matkan $\Delta h$. Työ on voiman ja matkan tulo.
-**Kaava:** $$\begin{aligned} W &= Fs \\ F &= pA \\ s &= \Delta h \\ W &= pA\,\Delta h = p\,\Delta V \end{aligned}$$
+**Kaava:** $$\begin{aligned} W_\text{k} &= Fs \\ F &= pA \\ s &= \Delta h \\ W_\text{k} &= pA\,\Delta h = p\,\Delta V \end{aligned}$$
 **Muunnokset:** $\Delta h = 0{,}0512\,\text{m}$
 **Sijoitus:** $F = 130\,400\,\text{Pa} \cdot 4{,}00 \cdot 10^{-3}\,\text{m}^2 \approx 521{,}7\,\text{N}$
 
-$W = 521{,}7\,\text{N} \cdot 0{,}0512\,\text{m} \approx 26{,}7\,\text{J}$
-**Vastaus:** Ilma tekee työn $W \approx 27\,\text{J}$, kaksi merkitsevää numeroa, kuten männän nousussa.
+$W_\text{k} = 521{,}7\,\text{N} \cdot 0{,}0512\,\text{m} \approx 26{,}7\,\text{J}$
+**Vastaus:** Ilma tekee työn $W_\text{k} \approx 27\,\text{J}$, kaksi merkitsevää numeroa, kuten männän nousussa.
 **Järkevyys:** Työstä noin $6\,\text{J}$ nostaa mäntää ja punnusta ($117{,}7\,\text{N} \cdot 0{,}0512\,\text{m}$) ja noin $21\,\text{J}$ työntää ulkoilmaa pois tieltä. Pieni sylinteri tekee pienen työn.
 
 ### d)
 **Annettu:** $Q = 93\,\text{J}$ ja ilman tekemä työ $26{,}7\,\text{J}$ (kohta c)
 **Kysytty:** sisäenergian muutos $\Delta U$ ja selitys
 **Periaate:** Energia säilyy: ilman saama lämpö kuluu osaksi ilman tekemään työhön ja kasvattaa loppuosaltaan ilman sisäenergiaa.
-**Kaava:** $\Delta U = Q + W$, missä $W$ on ilmaan tehty työ. Ilma tekee c-kohdan työn, joten ilmaan tehty työ on $W = -26{,}7\,\text{J}$.
+**Kaava:** $\Delta U = Q + W$, missä $W$ on ilmaan tehty työ. Ilma tekee c-kohdan työn, joten ilmaan tehty työ on $W = -W_\text{k} = -26{,}7\,\text{J}$.
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $\Delta U = 93\,\text{J} + (-26{,}7\,\text{J}) \approx 66\,\text{J}$
 **Vastaus:** Sisäenergia kasvoi noin $66\,\text{J}$. Ilma sai lämpöä $93\,\text{J}$, mutta laajetessaan se siirsi osan energiasta työnä ympäristöön: se nosti mäntää ja punnusta ja työnsi ulkoilmaa. Vain loput energiasta jäi ilmaan ja nosti sen lämpötilaa.

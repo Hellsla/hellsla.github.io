@@ -238,4 +238,4 @@ Work is not the same thing as effort: getting tired does not mean you have done 
 - A constant force in the direction of motion does the work $W = F s$. For a varying force, the work is the area under the $(s,F)$ graph.
 - A force perpendicular to the motion does no work. That is why carrying something horizontally at a steady speed is not work done by the carrier's force.
 - Work transfers energy: it can raise the energy of an object ($W = m g h$), stretch a spring or increase the internal energy of surfaces through friction. Joule's experiment showed that work and heat are two ways of transferring energy.
-- Power is work per unit time: $P = W/t = F v$. Units: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$ and $1\,\text{W} = 1\,\text{J/s}$.
+- Power is work per unit time: $P = W/t$. In uniform motion, when the force is in the direction of motion, $P = Fv$. Units: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$ and $1\,\text{W} = 1\,\text{J/s}$.

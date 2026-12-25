@@ -1,25 +1,25 @@
 ## fy3-11-L1-01
 **Annettu:** höyryn paine pysyy vakiona, $p = 480{,}0\,\text{kPa}$, tilavuuden muutos $\Delta V = 0{,}0250\,\text{m}^3$
-**Kysytty:** höyryn mäntään tekemä työ $W$ kilojouleina
+**Kysytty:** höyryn mäntään tekemä työ $W_\text{k}$ kilojouleina
 **Periaate:** Paine pysyy vakiona. Siksi höyryn mäntään kohdistama voima $F = pA$ on koko liikkeen ajan sama. Työ on voima kertaa matka. Tilavuuden muutos on männän pinta-ala kertaa matka, $\Delta V = A s$. Siksi työ on paine kertaa tilavuuden muutos.
-**Kaava:** $$\begin{aligned} W &= F s \\
+**Kaava:** $$\begin{aligned} W_\text{k} &= F s \\
 F &= pA \\
 \Delta V &= A s \\
-W &= pAs = p\,\Delta V
+W_\text{k} &= pAs = p\,\Delta V
 \end{aligned}
 $$
 **Muunnokset:** $480{,}0\,\text{kPa} = 480\,000\,\text{Pa}$. Tilavuus on jo kuutiometreinä. Siksi $\text{Pa} \cdot \text{m}^3 = \text{J}$ ilman lisämuunnosta. Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
-**Sijoitus:** $W = 480\,000\,\text{Pa} \cdot 0{,}0250\,\text{m}^3 = 12\,000\,\text{J} = 12{,}0\,\text{kJ}$
+**Sijoitus:** $W_\text{k} = 480\,000\,\text{Pa} \cdot 0{,}0250\,\text{m}^3 = 12\,000\,\text{J} = 12{,}0\,\text{kJ}$
 **Vastaus:** $12{,}0\,\text{kJ}$, kolme merkitsevää numeroa. Paine $480{,}0\,\text{kPa}$ ja tilavuuden muutos $0{,}0250\,\text{m}^3$ on molemmat annettu vähintään kolmella numerolla.
 **Järkevyys:** Yksikkö on oikea: $\text{Pa} \cdot \text{m}^3 = \tfrac{\text{N}}{\text{m}^2} \cdot \text{m}^3 = \text{N} \cdot \text{m} = \text{J}$. Arvio: $$\begin{aligned} &500\,\text{kPa} \cdot 0{,}025\,\text{m}^3 \\ &\approx 12\,\text{kJ} \end{aligned}$$. Työ on positiivinen, koska höyry laajenee ja työntää mäntää. Työ riittäisi nostamaan noin 1,2 tonnin kuorman metrin korkeudelle. Veturin männät tekevät tällaisen työn monta kertaa sekunnissa.
 
 ## fy3-11-L1-02
 **Annettu:** ilmanpaine $p = 101\,\text{kPa}$, höyryn viemä lisätilavuus $\Delta V = 1{,}70\,\textsf{l}$
-**Kysytty:** höyryn ympäröivää ilmaa vasten tekemä työ $W$ jouleina
+**Kysytty:** höyryn ympäröivää ilmaa vasten tekemä työ $W_\text{k}$ jouleina
 **Periaate:** Höyry työntää ilmaa tieltään. Ilmanpaine pysyy likimain vakiona koko höyrystymisen ajan. Vakiopaineessa kaasun tekemä työ on paine kertaa tilavuuden muutos.
-**Kaava:** $W = p\,\Delta V$
+**Kaava:** $W_\text{k} = p\,\Delta V$
 **Muunnokset:** $101\,\text{kPa} = 101\,000\,\text{Pa}$ ja $1\,\textsf{l} = 10^{-3}\,\text{m}^3$, joten $1{,}70\,\textsf{l} = 0{,}00170\,\text{m}^3$. Silloin $\text{Pa} \cdot \text{m}^3 = \text{J}$.
-**Sijoitus:** $W = 101\,000\,\text{Pa} \cdot 0{,}00170\,\text{m}^3 = 171{,}7\,\text{J} \approx 172\,\text{J}$
+**Sijoitus:** $W_\text{k} = 101\,000\,\text{Pa} \cdot 0{,}00170\,\text{m}^3 = 171{,}7\,\text{J} \approx 172\,\text{J}$
 **Vastaus:** $172\,\text{J}$, kolme merkitsevää numeroa kuten tiedoissa $101\,\text{kPa}$ ja $1{,}70\,\textsf{l}$.
 **Järkevyys:** Arvio: $$\begin{aligned} &100\,\text{kPa} \cdot 0{,}0017\,\text{m}^3 \\ &= 170\,\text{J} \end{aligned}$$. Gramman höyrystämiseen tarvitaan lämpöä noin $2{,}3\,\text{kJ}$. Työn osuus on siis $\tfrac{172\,\text{J}}{2300\,\text{J}} \approx 7{,}5\,\%$ eli alle kymmenesosa. Loput lämmöstä jää höyryn sisäenergiaksi. Löylyn pöllähdys on juuri tätä laajenemista.
 
@@ -35,13 +35,13 @@ $$
 
 ## fy3-11-L1-04
 **Annettu:** kuvaajasta luettuna paine pysyy vakiona $p = 250\,\text{kPa}$. Tilavuus kasvaa arvosta $V_1 = 1{,}0\,\textsf{l}$ arvoon $V_2 = 4{,}0\,\textsf{l}$
-**Kysytty:** kaasun tekemä työ $W$ jouleina
+**Kysytty:** kaasun tekemä työ $W_\text{k}$ jouleina
 **Periaate:** Paine on koko laajenemisen ajan sama. Siksi kaasun työ on paineen ja tilavuuden muutoksen tulo. Työ on positiivinen, koska kaasu laajenee ja työntää mäntää.
 **Kuvaajan lukeminen:** Jana on vaakasuora ja kulkee ruudukon viivalla $p = 250\,\text{kPa}$. Sen päät ovat ruudukon risteyksissä $V_1 = 1{,}0\,\textsf{l}$ ja $V_2 = 4{,}0\,\textsf{l}$. Siksi $\Delta V = V_2 - V_1 = 3{,}0\,\textsf{l}$.
-**Kaava:** $W = p\,\Delta V$
+**Kaava:** $W_\text{k} = p\,\Delta V$
 **Muunnokset:** $p = 250\,\text{kPa} = 250\,000\,\text{Pa}$ ja $\Delta V = 3{,}0\,\textsf{l} = 0{,}0030\,\text{m}^3$, koska $1\,\textsf{l} = 10^{-3}\,\text{m}^3$.
-**Sijoitus:** $W = 250\,000\,\text{Pa} \cdot 0{,}0030\,\text{m}^3 = 750\,\text{J}$
-**Vastaus:** $W = 750\,\text{J}$, kaksi merkitsevää numeroa. Tilavuudet $1{,}0\,\textsf{l}$ ja $4{,}0\,\textsf{l}$ luetaan kahden numeron tarkkuudella. Arvot luetaan ruudukon viivoilta, joten hyväksytty väli on $735$–$765\,\text{J}$.
+**Sijoitus:** $W_\text{k} = 250\,000\,\text{Pa} \cdot 0{,}0030\,\text{m}^3 = 750\,\text{J}$
+**Vastaus:** $W_\text{k} = 750\,\text{J}$, kaksi merkitsevää numeroa. Tilavuudet $1{,}0\,\textsf{l}$ ja $4{,}0\,\textsf{l}$ luetaan kahden numeron tarkkuudella. Arvot luetaan ruudukon viivoilta, joten hyväksytty väli on $735$–$765\,\text{J}$.
 **Järkevyys:** Yksiköt täsmäävät: $1\,\text{Pa} \cdot 1\,\text{m}^3 = 1\,\text{J}$. Tulos on sama kuin suorakulmion pinta-ala kuvaajassa. Korkeus $250\,\text{kPa}$ ja leveys $3{,}0\,\textsf{l}$ antavat $250 \cdot 3{,}0 = 750\,\text{kPa}\cdot\textsf{l}$, ja $1\,\text{kPa}\cdot\textsf{l} = 1\,\text{J}$. Työ on positiivinen laajenemisessa, kuten pitääkin.
 
 ## fy3-11-L1-05
@@ -166,7 +166,7 @@ $$\begin{aligned} P &= \dfrac{5{,}418 \cdot 10^7\,\text{J}}{4500\,\text{s}} \\ &
 
 ## fy3-11-L1-06
 **Kysytty:** miten vakiopaineessa laajenevan kaasun tekemä työ nähdään $(V, p)$-koordinaatistosta.
-**Periaate:** Vakiopaineessa kaasun tekemä työ on $W = p\,\Delta V$. Koordinaatistossa paine on vaakasuoran janan korkeus. Tilavuuden muutos $\Delta V$ on janan pituus eli leveys. Siksi tulo on janan ja tilavuusakselin väliin jäävän suorakulmion pinta-ala.
+**Periaate:** Vakiopaineessa kaasun tekemä työ on $W_\text{k} = p\,\Delta V$. Koordinaatistossa paine on vaakasuoran janan korkeus. Tilavuuden muutos $\Delta V$ on janan pituus eli leveys. Siksi tulo on janan ja tilavuusakselin väliin jäävän suorakulmion pinta-ala.
 **Mallivastaus:** Työ on janan alle jäävän suorakulmion pinta-ala. Sen korkeus on paine ja leveys on tilavuuden muutos. Pelkkä korkeus tai pelkkä pituus ei ole työ. Työhön tarvitaan sekä paine että tilavuuden muutos. Työ ei myöskään ole nolla, vaikka paine ei muutu. Kun tilavuus kasvaa, mäntä siirtyy ja voima tekee työtä. Yksikkö $\text{Pa} \cdot \text{m}^3$ on joule.
 
 ## fy3-11-L1-07

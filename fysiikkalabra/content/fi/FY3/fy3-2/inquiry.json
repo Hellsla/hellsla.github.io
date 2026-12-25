@@ -217,10 +217,10 @@
       "stage": "tutki",
       "type": "interpret",
       "title": "Joulen koe: mihin työ menee?",
-      "text": "Joulen kokeessa putoava paino pyörittää siipipyörää vesiastiassa. Paino tekee työn, siivet hämmentävät vettä, ja veden lämpötila nousee, vaikka vettä ei lämmitetä. Taulukossa on painon tekemä työ $W = Gh$ ja veden sisäenergian kasvu $\\Delta U$, joka laskettiin veden lämpötilan noususta.\n\n| Pudotuksia | $W$ (J) | $\\Delta U$ (J) |\n|---|---|---|\n| 10 | 196 | 194 |\n| 20 | 392 | 389 |\n| 30 | 588 | 583 |",
+      "text": "Joulen kokeessa putoava punnus pyörittää siipipyörää vesiastiassa. Punnuksen paino tekee työn, siivet hämmentävät vettä, ja veden lämpötila nousee, vaikka vettä ei lämmitetä. Taulukossa on punnuksen painon tekemä työ $W = Gh$ ja veden sisäenergian kasvu $\\Delta U$, joka laskettiin veden lämpötilan noususta.\n\n| Pudotuksia | $W$ (J) | $\\Delta U$ (J) |\n|---|---|---|\n| 10 | 196 | 194 |\n| 20 | 392 | 389 |\n| 30 | 588 | 583 |",
       "question": {
         "type": "choice",
-        "prompt": "Mitä taulukko kertoo painon tekemästä työstä ja veden sisäenergiasta?",
+        "prompt": "Mitä taulukko kertoo punnuksen painon tekemästä työstä ja veden sisäenergiasta?",
         "choices": [
           {
             "text": "Veden sisäenergia kasvaa aina yhtä paljon riippumatta tehdystä työstä.",
@@ -233,7 +233,7 @@
           },
           {
             "text": "Työ muuttuu veteen lämmöksi, ja vesi varastoi tämän lämmön.",
-            "feedback": "Lämpö ei ole veteen varastoituvaa ainetta. Lämpö tarkoittaa energian siirtymistä lämpötilaeron vuoksi, eikä tässä kokeessa vettä lämmitetty lainkaan. Painon tekemä työ kasvatti veden sisäenergiaa, ja siksi lämpötila nousi."
+            "feedback": "Lämpö ei ole veteen varastoituvaa ainetta. Lämpö tarkoittaa energian siirtymistä lämpötilaeron vuoksi, eikä tässä kokeessa vettä lämmitetty lainkaan. Punnuksen painon tekemä työ kasvatti veden sisäenergiaa, ja siksi lämpötila nousi."
           },
           {
             "text": "Noin puolet työstä päätyy veteen.",

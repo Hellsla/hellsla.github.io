@@ -64,7 +64,7 @@
         },
         {
           "text": "The work is the area of the rectangle between the segment and the volume axis, because the height is the pressure and the width is the change in volume.",
-          "feedback": "Correct: $W = p\\,\\Delta V$ is the product of the height $p$ and the width $\\Delta V$, so the work is the area of the rectangle. The unit $\\text{Pa}\\cdot\\text{m}^3$ is the joule.",
+          "feedback": "Correct: $W_\\text{g} = p\\,\\Delta V$ is the product of the height $p$ and the width $\\Delta V$, so the work is the area of the rectangle. The unit $\\text{Pa}\\cdot\\text{m}^3$ is the joule.",
           "correct": true
         },
         {

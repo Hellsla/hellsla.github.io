@@ -435,7 +435,7 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "$W = Fs$, with $F = pA$ and $s = \\Delta h$, that is, $W = p\\,\\Delta V$."
+       "detail": "$W_\\text{g} = Fs$, with $F = pA$ and $s = \\Delta h$, that is, $W_\\text{g} = p\\,\\Delta V$."
       },
       {
        "key": "calculation",
@@ -444,7 +444,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$W \\approx 27\\,\\text{J}$."
+       "detail": "$W_\\text{g} \\approx 27\\,\\text{J}$."
       }
      ]
     },
@@ -462,7 +462,7 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "$\\Delta U = Q + W$, where $W$ is the work done on the air. The air does work, so $W = -p\\,\\Delta V$."
+       "detail": "$\\Delta U = Q + W$, where $W$ is the work done on the air. The air does the work $W_\\text{g}$, so $W = -W_\\text{g} = -p\\,\\Delta V$."
       },
       {
        "key": "units_precision",

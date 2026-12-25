@@ -437,3 +437,71 @@ FY3.md:n "Koe 1/Koe 2" -kohdat ovat lukujen kokeita, eivät esimerkkikoetta. Esi
 - Varoitus, joka ei johdu muutoksista: fy3-k3-d rasti 3 "three ja".
 - **Huom.:** muuttuneen FY3/koe-sivun science-, pedagogy- ja visual-katselmukset ovat nyt stale ja tila on `draft` kaikissa kolmessa kielessä. Sivu tarvitsee katselmukset ennen julkaisua.
 
+## STYLE-raportin korjaukset (110.11), tilavuustyön merkintä, kuva- ja PED-08-ehdotukset
+
+### A. STYLE.md:n FY3-rivit (fi, en, fi-easy; kortit fy3.json ja en/fy3.json)
+
+| kohta | NYT | UUSI (fi sanatarkasti; en; fi-easy) | laskettu/luettu |
+|---|---|---|---|
+| fy3-11 teoria ja kaavalaatikko | W = p ΔV, "missä W on kaasun tekemä työ" | "W_k = p ΔV", "missä $W_\text{k}$ on kaasun tekemä työ (J)", "sama tulo antaa ympäristön kaasuun tekemän puristustyön suuruuden". Pääsäännön jälkeen: "Kaasun tekemä työ on $W_\text{k}$: kun kaasu laajenee, …". en: W_g, "the same product gives…", "The work done by the gas is $W_\text{g}$: when…". fi-easy kuten fi. MAFY-kaavan nimi ennallaan; docs/fy3/kaavanimet.tsv:n rivi päivitetty | luettu |
+| kortti Tilavuustyö | kaava W = pΔV, selityksessä W kaasuun tehty | "Vakiopaineessa kaasun tekemän työn $W_\text{k}$ suuruus riippuu … työ $W$ on kaasuun tehty työ, $W = -W_\text{k}$, joten …", kaava W_k = pΔV, puhe "W k on p kertaa delta V". en: W_g, "W g equals p times delta V" | luettu |
+| kortti Lämpömäärä | "Lämpötilan muutoksessa siirtyvä energia voidaan laskea…" | "Lämpönä siirtyvän energian määrä. Kun olomuoto ei muutu, $Q = cm\Delta T$." en: "The amount of energy transferred as heat. When the state does not change, …" | luettu |
+| kortti Hyötysuhde | "…hyödylliseksi työksi" | "Kertoo, kuinka suuri osa koneeseen tai laitteeseen tuodusta energiasta saadaan hyödyksi." en: "…put into a machine or device that is obtained as useful energy." | luettu |
+| kortti Boylen laki | "…paine kasvaa tilavuuden pienentyessä" | "Kun suljetun, harvan kaasumäärän lämpötila pysyy vakiona, paine ja tilavuus ovat kääntäen verrannolliset." en vastaavasti | luettu |
+| kortit iso-koorinen/-baarinen/-terminen | "Tilavuus/Paine/Lämpötila pysyy vakiona, …" | "Suljetun, harvan kaasumäärän tilavuus/paine/lämpötila pysyy vakiona, joten …". en: "… of a closed amount of a dilute gas stays constant, …" | luettu |
+| kortti Kiehumispiste | "Lämpötila riippuu ympäristön paineesta…" | "Lämpötila, jossa neste kiehuu. Se riippuu nesteen pinnalla vaikuttavasta paineesta ja nousee paineen kasvaessa." en vastaavasti | luettu |
+| fy3-9 lesson, T-kaava | T = θ + 273,15 K, "θ lukuarvona" | $\frac{T}{\text{K}} = \frac{\theta}{{}^\circ\text{C}} + 273{,}15$; "missä $T$ on kelvinlämpötila ja $\theta$ celsiuslämpötila; laskuissa riittää luku $273$." en, fi-easy vastaavasti; kaavanimet.tsv päivitetty | luettu |
+| fy3-12 L3-04 ratkaisu | "säteilyteho 90 W/m²" | "säteilyn intensiteetti (teho pinta-alaa kohti) $I = 90$…", jatkossa "intensiteetti". en "radiation intensity (power per unit area)", "intensity" | luettu |
+| fy3-15 L1-03 ratkaisu (sama virhe) | "säteilyteho 1,00 kW/m²" | "intensiteetti $1{,}00$…" (en "the intensity") | luettu |
+| sovella tehtävä (tasks.json) | "auringonsäteilyn teho on 800 W/m² eli 800 W…" | "auringonsäteilyn intensiteetti eli teho pinta-alaa kohti on $800\,\text{W/m}^2$: $800\,\text{W}$ jokaista…". en "the intensity of the solar radiation, that is, the power per unit area, is …". fi-easy "…intensiteetti eli teho pinta-alaa kohti on … Se tarkoittaa…" | luettu |
+| fy3-2 Joulen koe (tehtävä, ratkaisu, teoria, inquiry, kalvot) | "2,0 kg:n paino", "putoava paino" | "punnus"; "Punnuksen paino teki työn", "punnuksen painon tekemä työ". fi-easy samoin. en: ei muutettu (ks. alla) | luettu |
+| fy3-2 tiivistelmä | P = W/t = F v | "Teho on työ aikayksikössä: $P = W/t$. Tasaisessa liikkeessä, kun voima on liikkeen suuntainen, $P = Fv$." en "In uniform motion, when the force is in the direction of motion, $P = Fv$." | luettu |
+| fy3-16 tiivistelmä | "jään kestoaika on t = sm/(UAΔT)" | "kun jää on $0\,{}^\circ\text{C}$:ssa ja sitä sulattaa vain seinän läpi tuleva lämpö, jään kestoaika on …" (en, fi-easy vastaavasti) | luettu |
+
+**Hylätty:** vain fy3-2:n englanti. "A 2.0 kg weight" ja "falling weight" ovat englannissa vakiintunut nimi esineelle (punnukselle), joten paino ja punnus eivät siellä sekoitu samalla tavalla.
+
+### B. Tilavuustyö: W_k (en W_g)
+
+Muutettu (fi, en, fi-easy):
+- fy3-11: lesson.md, inquiry.json (contribution, työkysymys ja sen palautteet, taulukkotehtävä ja ratkaisu, calc, malli, vertailu, Testaa-tehtävät), exercises.json (yksi palaute), solutions.md (L1-01, 02, 04, 06), exit-ticket.json, kalvot.json (W_k,A ja W_k,B; fi-easy:llä ei kalvoja).
+- koe: tasks.json (air cylinder c ja d), solutions.md c ja d (W = −W_k = −26,7 J).
+- rutiini paasaanto: "W_k = pΔV", "W = −W_k".
+- kortti Tilavuustyö.
+
+Yhtään tulosta, vastausta eikä toleranssia ei muutettu (diffissä ei answer/tolerance/value-rivejä).
+
+Jätetty ennalleen:
+- Kierroksen nettotyö (W = Q1 − Q2, (p1 − p2)ΔV), sähkö- ja pumpputyö, mekaaninen työ W = Fs (myös rutiini tyo-kuvaajasta): ei tilavuustyötä.
+- W = −pΔV ja fy3-5:n W: kaasuun tehty työ, oikein.
+- fy3-11 inquiryn "Missä on virhe?" -tehtävän opiskelijan lasku "W = pΔV … ΔU = Q + W": tahallinen virhe.
+- Sovella ja esimerkkikokeen muut kohdat: W on siellä wattiyksikkö tai muu työ.
+
+### Kuvaehdotukset (figures.py, kalvot_figures.py ja niistä syntyvät SVG:t; en muuttanut)
+
+| tiedosto | NYT | UUSI |
+|---|---|---|
+| lessons/FY3/fy3-11/figures.py:59 (pv-work, aria) | "kaasun tekemä työ W = p ΔV" | "… W_k = p ΔV" (en W_g; myös figures.json) |
+| figures.py:69 (pv-work, teksti) | W = p ΔV | W_k = p ΔV |
+| figures.py:80 (piston-work, aria) | "Työ on W = FΔs = pAΔs = pΔV" | "Työ on W_k = …" |
+| figures.py:103 (piston-work, teksti) | W = FΔs = pAΔs = pΔV | W_k = … |
+| figures.py:183 (REUSE-kuvaus) | "derivation W = pΔV" | W_k |
+| kalvot_figures.py:46, 50 | samat merkinnät kalvoversioissa | W_k (en W_g) |
+| kalvot_figures.py:54, 63 (title) | "kaasu tekee työn W", teksti W | W_k |
+| lessons/FY3/fy3-2/figures.py (joule, aria) | "Putoava paino vetää narua … Painon voima tekee työn" | "Putoava punnus vetää narua … Punnuksen paino tekee työn" |
+
+sim.js ja lang/: ei ehdotuksia. Simulaatio ei näytä kaasun työlle W-tunnusta (vain pΔV ja nettotyön W).
+
+### C. PED-08 (fy3-9): ehdotus, ei toteutettu
+
+Paikka: inquiry.json, vaihe tarkista, check-c2:n jälkeen (choice, esim. id check-c3). Jos kysymysmäärä halutaan pitää samana, sillä voi korvata check-1:n, koska Boylen lakia testataan jo check-2:ssa ja check-3:ssa.
+
+**Kysymys:** "Sylinterissä olevan ilman sulkee kevyt, vapaasti liikkuva mäntä. Lämpötilassa $7\,{}^\circ\text{C}$ ilman tilavuus on $2{,}00\,\textsf{l}$. Ilma lämmitetään lämpötilaan $35\,{}^\circ\text{C}$. Mikä on ilman tilavuus lopuksi?"
+
+| vaihtoehto | palaute |
+|---|---|
+| $2{,}20\,\textsf{l}$ (oikea) | "Oikein. Paine pysyy vakiona, joten $V_1/T_1 = V_2/T_2$ kelvinlämpötiloilla: $V_2 = 2{,}00\,\textsf{l} \cdot 308{,}15\,\text{K} / 280{,}15\,\text{K} \approx 2{,}20\,\textsf{l}$." |
+| $10{,}0\,\textsf{l}$ | "Tässä on käytetty celsiuslämpötiloja. Tilavuus on verrannollinen kelvinlämpötilaan, joka kasvaa vain $280\,\text{K}$:stä $308\,\text{K}$:iin eli $10\,\%$, ei viisinkertaiseksi." |
+| $1{,}82\,\textsf{l}$ | "Lämpötilojen suhde on väärin päin. Vakiopaineessa lämmitetty kaasu laajenee, joten tilavuuden täytyy kasvaa." |
+| $2{,}00\,\textsf{l}$ | "Tilavuus pysyisi samana, jos mäntä olisi lukittu; silloin paine kasvaisi. Vapaasti liikkuva mäntä pitää paineen vakiona, ja kaasu laajenee." |
+
+Laskettu: 2,1999; 1,818; 10,0.

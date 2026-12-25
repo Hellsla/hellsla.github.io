@@ -435,7 +435,7 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "$W = Fs$, kun $F = pA$ ja $s = \\Delta h$, eli $W = p\\,\\Delta V$."
+       "detail": "$W_\\text{k} = Fs$, kun $F = pA$ ja $s = \\Delta h$, eli $W_\\text{k} = p\\,\\Delta V$."
       },
       {
        "key": "calculation",
@@ -444,7 +444,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$W \\approx 27\\,\\text{J}$."
+       "detail": "$W_\\text{k} \\approx 27\\,\\text{J}$."
       }
      ]
     },
@@ -462,7 +462,7 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "$\\Delta U = Q + W$, missä $W$ on ilmaan tehty työ. Ilma tekee työn, joten $W = -p\\,\\Delta V$."
+       "detail": "$\\Delta U = Q + W$, missä $W$ on ilmaan tehty työ. Ilma tekee työn $W_\\text{k}$, joten $W = -W_\\text{k} = -p\\,\\Delta V$."
       },
       {
        "key": "units_precision",

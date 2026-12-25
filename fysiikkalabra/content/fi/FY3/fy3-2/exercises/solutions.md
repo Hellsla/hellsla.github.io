@@ -104,7 +104,7 @@
 ## fy3-2-L3-02
 **Annettu:** massa $m = 2{,}0\,\text{kg}$, putoamiskorkeus $h = 1{,}5\,\text{m}$, pudotuksia $n = 20$, $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** veden sisäenergian kasvu $\Delta U$ jouleina
-**Periaate:** Energia säilyy. Pudotessaan paino menettää energiaa nostotyön $m g h$ verran, ja oletuksen mukaan kaikki tämä energia siirtyy siipipyörän kautta veteen sisäenergiaksi. Jokainen pudotus siirtää saman energian, joten pudotukset lasketaan yhteen.
+**Periaate:** Energia säilyy. Pudotessaan punnus menettää energiaa nostotyön $m g h$ verran, ja oletuksen mukaan kaikki tämä energia siirtyy siipipyörän kautta veteen sisäenergiaksi. Jokainen pudotus siirtää saman energian, joten pudotukset lasketaan yhteen.
 **Kaava:** $$\begin{aligned} W_1 &= m g h \\ \Delta U &= n W_1 \\ &= n m g h \end{aligned}$$
 **Muunnokset:** Massa on kilogrammoina ja korkeus metreinä, joten muunnoksia ei tarvita. Pudotusten lukumäärä $n = 20$ on pelkkä luku.
 **Sijoitus:** $W_1 = 2{,}0\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 1{,}5\,\text{m} = 29{,}43\,\text{J}$; $\Delta U = 20 \cdot 29{,}43\,\text{J} = 588{,}6\,\text{J}$

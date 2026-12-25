@@ -36,7 +36,7 @@ P &= \eta P_\text{o} \\
 $$
 **Muunnokset:** Yksiköt kulkevat mukana: $\tfrac{\text{kW}}{\text{m}^2} \cdot \text{m}^2 = \text{kW}$. Tulos tulee suoraan kilowatteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $P = 0{,}210 \cdot 1{,}00\,\tfrac{\text{kW}}{\text{m}^2} \cdot 20{,}0\,\text{m}^2 = 0{,}210 \cdot 20{,}0\,\text{kW} = 4{,}20\,\text{kW}$
-**Vastaus:** $4{,}20\,\text{kW}$, kolme merkitsevää numeroa. Pinta-ala $20{,}0\,\text{m}^2$, säteilyteho $1{,}00\,\tfrac{\text{kW}}{\text{m}^2}$ ja hyötysuhde $0{,}210$ ovat kaikki kolmella numerolla.
+**Vastaus:** $4{,}20\,\text{kW}$, kolme merkitsevää numeroa. Pinta-ala $20{,}0\,\text{m}^2$, intensiteetti $1{,}00\,\tfrac{\text{kW}}{\text{m}^2}$ ja hyötysuhde $0{,}210$ ovat kaikki kolmella numerolla.
 **Järkevyys:** Paneeliin osuu säteilyä $20{,}0\,\text{kW}$. Siitä noin viidennes ($0{,}210 \approx 0{,}2$) on $\approx 4\,\text{kW}$. Loput $$\begin{aligned} &20{,}0\,\text{kW} - 4{,}20\,\text{kW} \\ &= 15{,}8\,\text{kW} \end{aligned}$$ lämmittää paneelia tai heijastuu pois. Pientalon katolla $4\,\text{kW}$ on tavallinen huipputeho kirkkaalla säällä.
 
 ## fy3-15-L1-04

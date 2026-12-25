@@ -171,21 +171,21 @@ $\Delta h = 30.12\,\text{cm} - 25.0\,\text{cm} \approx 5.1\,\text{cm}$
 
 ### c)
 **Given:** $p = 130.4\,\text{kPa}$, $A = 4.00 \cdot 10^{-3}\,\text{m}^2$ and $\Delta h = 5.12\,\text{cm}$
-**Find:** the work $W$ done by the air
+**Find:** the work $W_\text{g}$ done by the air
 **Principle:** The air pushes the piston with a constant force $F = pA$, and the piston moves a distance $\Delta h$ in the direction of the force. The work is the product of the force and the distance.
-**Formula:** $$\begin{aligned} W &= Fs \\ F &= pA \\ s &= \Delta h \\ W &= pA\,\Delta h = p\,\Delta V \end{aligned}$$
+**Formula:** $$\begin{aligned} W_\text{g} &= Fs \\ F &= pA \\ s &= \Delta h \\ W_\text{g} &= pA\,\Delta h = p\,\Delta V \end{aligned}$$
 **Conversions:** $\Delta h = 0.0512\,\text{m}$
 **Substitution:** $F = 130\,400\,\text{Pa} \cdot 4.00 \cdot 10^{-3}\,\text{m}^2 \approx 521.7\,\text{N}$
 
-$W = 521.7\,\text{N} \cdot 0.0512\,\text{m} \approx 26.7\,\text{J}$
-**Answer:** The air does work $W \approx 27\,\text{J}$, two significant figures, as in the rise of the piston.
+$W_\text{g} = 521.7\,\text{N} \cdot 0.0512\,\text{m} \approx 26.7\,\text{J}$
+**Answer:** The air does work $W_\text{g} \approx 27\,\text{J}$, two significant figures, as in the rise of the piston.
 **Reasonableness:** Of the work, about $6\,\text{J}$ lifts the piston and the mass ($117.7\,\text{N} \cdot 0.0512\,\text{m}$) and about $21\,\text{J}$ pushes the outside air out of the way. A small cylinder does a small amount of work.
 
 ### d)
 **Given:** $Q = 93\,\text{J}$ and the work done by the air $26.7\,\text{J}$ (part c)
 **Find:** the change in internal energy $\Delta U$ and an explanation
 **Principle:** Energy is conserved: part of the heat received by the air is used in the work done by the air, and the rest increases the internal energy of the air.
-**Formula:** $\Delta U = Q + W$, where $W$ is the work done on the air. The air does the work of part c, so the work done on the air is $W = -26.7\,\text{J}$.
+**Formula:** $\Delta U = Q + W$, where $W$ is the work done on the air. The air does the work of part c, so the work done on the air is $W = -W_\text{g} = -26.7\,\text{J}$.
 **Conversions:** Not needed.
 **Substitution:** $\Delta U = 93\,\text{J} + (-26.7\,\text{J}) \approx 66\,\text{J}$
 **Answer:** The internal energy increased by about $66\,\text{J}$. The air received heat $93\,\text{J}$, but as it expanded it transferred part of the energy to the surroundings as work: it lifted the piston and the mass and pushed the outside air. Only the rest of the energy stayed in the air and raised its temperature.

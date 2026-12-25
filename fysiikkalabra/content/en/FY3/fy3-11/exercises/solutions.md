@@ -1,25 +1,25 @@
 ## fy3-11-L1-01
 **Given:** the steam pressure stays constant, $p = 480.0\,\text{kPa}$, change in volume $\Delta V = 0.0250\,\text{m}^3$
-**Find:** the work $W$ done by the steam on the piston in kilojoules
+**Find:** the work $W_\text{g}$ done by the steam on the piston in kilojoules
 **Principle:** The pressure stays constant, so the force $F = pA$ that the steam exerts on the piston is the same throughout the motion, and the work is force times distance. Since the change in volume is the area of the piston times the distance, $\Delta V = A s$, the work is the pressure times the change in volume.
-**Formula:** $$\begin{aligned} W &= F s \\
+**Formula:** $$\begin{aligned} W_\text{g} &= F s \\
 F &= pA \\
 \Delta V &= A s \\
-W &= pAs = p\,\Delta V
+W_\text{g} &= pAs = p\,\Delta V
 \end{aligned}
 $$
 **Conversions:** $480.0\,\text{kPa} = 480\,000\,\text{Pa}$. The volume is already in cubic metres, so $\text{Pa} \cdot \text{m}^3 = \text{J}$ without further conversion. Finally $1\,\text{kJ} = 1000\,\text{J}$.
-**Substitution:** $W = 480\,000\,\text{Pa} \cdot 0.0250\,\text{m}^3 = 12\,000\,\text{J} = 12.0\,\text{kJ}$
+**Substitution:** $W_\text{g} = 480\,000\,\text{Pa} \cdot 0.0250\,\text{m}^3 = 12\,000\,\text{J} = 12.0\,\text{kJ}$
 **Answer:** $12.0\,\text{kJ}$, three significant figures. Both values, the pressure $480.0\,\text{kPa}$ and the change in volume $0.0250\,\text{m}^3$, are given with at least three figures.
 **Reasonableness:** The unit is correct: $\text{Pa} \cdot \text{m}^3 = \tfrac{\text{N}}{\text{m}^2} \cdot \text{m}^3 = \text{N} \cdot \text{m} = \text{J}$. Estimate: $$\begin{aligned} &500\,\text{kPa} \cdot 0.025\,\text{m}^3 \\ &\approx 12\,\text{kJ} \end{aligned}$$. The work is positive because the steam expands and pushes the piston. It would be enough to lift a load of about 1.2 tonnes by a metre, and the pistons of a locomotive do this much work many times a second.
 
 ## fy3-11-L1-02
 **Given:** atmospheric pressure $p = 101\,\text{kPa}$, additional volume taken by the steam $\Delta V = 1.70\,\textsf{l}$
-**Find:** the work $W$ done by the steam against the surrounding air in joules
+**Find:** the work $W_\text{g}$ done by the steam against the surrounding air in joules
 **Principle:** The steam pushes the air out of the way, and the atmospheric pressure stays approximately constant throughout the evaporation. At constant pressure the work done by a gas is the pressure times the change in volume.
-**Formula:** $W = p\,\Delta V$
+**Formula:** $W_\text{g} = p\,\Delta V$
 **Conversions:** $101\,\text{kPa} = 101\,000\,\text{Pa}$ and $1\,\textsf{l} = 10^{-3}\,\text{m}^3$, so $1.70\,\textsf{l} = 0.00170\,\text{m}^3$. Then $\text{Pa} \cdot \text{m}^3 = \text{J}$.
-**Substitution:** $W = 101\,000\,\text{Pa} \cdot 0.00170\,\text{m}^3 = 171.7\,\text{J} \approx 172\,\text{J}$
+**Substitution:** $W_\text{g} = 101\,000\,\text{Pa} \cdot 0.00170\,\text{m}^3 = 171.7\,\text{J} \approx 172\,\text{J}$
 **Answer:** $172\,\text{J}$, three significant figures, like the values $101\,\text{kPa}$ and $1.70\,\textsf{l}$.
 **Reasonableness:** Estimate: $$\begin{aligned} &100\,\text{kPa} \cdot 0.0017\,\text{m}^3 \\ &= 170\,\text{J} \end{aligned}$$. Evaporating a gram takes about $2.3\,\text{kJ}$ of heat, so the share of the work is $\tfrac{172\,\text{J}}{2300\,\text{J}} \approx 7.5\,\%$, less than a tenth. The rest of the heat stays as internal energy of the steam. The puff of steam from the sauna stones is exactly this expansion.
 
@@ -35,13 +35,13 @@ $$
 
 ## fy3-11-L1-04
 **Given:** read from the graph, the pressure stays constant at $p = 250\,\text{kPa}$, and the volume grows from $V_1 = 1.0\,\textsf{l}$ to $V_2 = 4.0\,\textsf{l}$
-**Find:** the work $W$ done by the gas in joules
+**Find:** the work $W_\text{g}$ done by the gas in joules
 **Principle:** The pressure is the same throughout the expansion, so the work of the gas is the product of the pressure and the change in volume. The work is positive, because the gas expands and pushes the piston.
 **Reading the graph:** The segment is horizontal and runs along the grid line $p = 250\,\text{kPa}$. Its ends are at grid crossings, $V_1 = 1.0\,\textsf{l}$ and $V_2 = 4.0\,\textsf{l}$, so $\Delta V = V_2 - V_1 = 3.0\,\textsf{l}$.
-**Formula:** $W = p\,\Delta V$
+**Formula:** $W_\text{g} = p\,\Delta V$
 **Conversions:** $p = 250\,\text{kPa} = 250\,000\,\text{Pa}$ and $\Delta V = 3.0\,\textsf{l} = 0.0030\,\text{m}^3$, because $1\,\textsf{l} = 10^{-3}\,\text{m}^3$.
-**Substitution:** $W = 250\,000\,\text{Pa} \cdot 0.0030\,\text{m}^3 = 750\,\text{J}$
-**Answer:** $W = 750\,\text{J}$, two significant figures, because the volumes $1.0\,\textsf{l}$ and $4.0\,\textsf{l}$ are read to two figures. The values are read from the grid lines, so the accepted range is $735$–$765\,\text{J}$.
+**Substitution:** $W_\text{g} = 250\,000\,\text{Pa} \cdot 0.0030\,\text{m}^3 = 750\,\text{J}$
+**Answer:** $W_\text{g} = 750\,\text{J}$, two significant figures, because the volumes $1.0\,\textsf{l}$ and $4.0\,\textsf{l}$ are read to two figures. The values are read from the grid lines, so the accepted range is $735$–$765\,\text{J}$.
 **Reasonableness:** The units match: $1\,\text{Pa} \cdot 1\,\text{m}^3 = 1\,\text{J}$. The result equals the area of the rectangle in the graph: a height of $250\,\text{kPa}$ and a width of $3.0\,\textsf{l}$ give $250 \cdot 3.0 = 750\,\text{kPa}\cdot\textsf{l}$, and $1\,\text{kPa}\cdot\textsf{l} = 1\,\text{J}$. The work is positive in an expansion, as it should be.
 
 ## fy3-11-L1-05
@@ -186,7 +186,7 @@ An electric car needs about $\tfrac{15\,\text{kWh}}{0.90} \approx 17\,\text{kWh}
 
 ## fy3-11-L1-06
 **Find:** how the work done by a gas expanding at constant pressure can be seen in the $(V, p)$ coordinate system.
-**Principle:** At constant pressure the work done by the gas is $W = p\,\Delta V$. In the coordinate system the pressure is the height of the horizontal segment and the change in volume $\Delta V$ is its length, that is, its width, so the product is the area of the rectangle between the segment and the volume axis.
+**Principle:** At constant pressure the work done by the gas is $W_\text{g} = p\,\Delta V$. In the coordinate system the pressure is the height of the horizontal segment and the change in volume $\Delta V$ is its length, that is, its width, so the product is the area of the rectangle between the segment and the volume axis.
 **Model answer:** The work is the area of the rectangle under the segment, because its height is the pressure and its width is the change in volume.
 
 The height alone or the length alone is not the work; to get the work you need both the pressure and the change in volume.

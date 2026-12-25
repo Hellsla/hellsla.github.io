@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Kun kaasu laajenee ja työntää mäntää, se tekee työtä. Kaasu painaa mäntää voimalla $F = pA$. Tässä $A$ on männän pinta-ala. Oletetaan, että mäntä liikkuu matkan $s$ ja paine pysyy samana. Silloin kaasun tekemä työ on voima kertaa matka, $pAs$. Tulo $As$ on kaasun tilavuuden muutos $\Delta V$. Kaasun tekemä työ on siis $W = p\,\Delta V$. ($V$, $p$)-kuvaajassa työ on kuvaajan ja $V$-akselin väliin jäävä pinta-ala. Samoin työ on pinta-ala ($s$, $F$)-kuvaajassa. Kun kaasua puristetaan, ympäristö tekee työtä kaasuun. Tätä työtä sanotaan puristustyöksi, ja sen suuruus lasketaan samalla kaavalla. Työtä tekevä kaasu luovuttaa energiaa. Siksi sen sisäenergia kasvaa vähemmän kuin siihen tuotu lämpö.
+Kun kaasu laajenee ja työntää mäntää, se tekee työtä. Kaasu painaa mäntää voimalla $F = pA$. Tässä $A$ on männän pinta-ala. Oletetaan, että mäntä liikkuu matkan $s$ ja paine pysyy samana. Silloin kaasun tekemä työ on voima kertaa matka, $pAs$. Tulo $As$ on kaasun tilavuuden muutos $\Delta V$. Kaasun tekemä työ on siis $W_\text{k} = p\,\Delta V$. ($V$, $p$)-kuvaajassa työ on kuvaajan ja $V$-akselin väliin jäävä pinta-ala. Samoin työ on pinta-ala ($s$, $F$)-kuvaajassa. Kun kaasua puristetaan, ympäristö tekee työtä kaasuun. Tätä työtä sanotaan puristustyöksi, ja sen suuruus lasketaan samalla kaavalla. Työtä tekevä kaasu luovuttaa energiaa. Siksi sen sisäenergia kasvaa vähemmän kuin siihen tuotu lämpö.
 
 <svg data-fig="piston-work" viewBox="0 0 600 330" role="img" aria-label="Kaasun tekemä työ männälle, periaatekuva. Sylinterin poikkipinta-ala on A. Kaasun paine p työntää mäntää voimalla F = pA, ja mäntä siirtyy matkan Δs oikealle. Kaasun tilavuus kasvaa varjostetun osan verran, ΔV = AΔs. Työ on W = FΔs = pAΔs = pΔV. Kuva ei ole mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-11-piston-work.webp" x="1.2" y="0" width="597" height="339.6" preserveAspectRatio="none"/>
@@ -22,7 +22,7 @@ Kun kaasu laajenee ja työntää mäntää, se tekee työtä. Kaasu painaa mänt
 ```pysahdy
 Kaasun paine on $100\,\text{kPa}$. Kaasu laajenee tilavuuden $0{,}010\,\text{m}^3$ verran. Paine pysyy vakiona. Kuinka suuren työn kaasu tekee?
 ---
-$W = p\,\Delta V$, joten $W = 1{,}0\,\text{kJ}$ ($100\,000\,\text{Pa} \cdot 0{,}010\,\text{m}^3$).
+$W_\text{k} = p\,\Delta V$, joten $W_\text{k} = 1{,}0\,\text{kJ}$ ($100\,000\,\text{Pa} \cdot 0{,}010\,\text{m}^3$).
 ```
 
 ### Lämpövoimakone toistaa liikettään
@@ -113,13 +113,13 @@ Sisälle tulee $3\,\text{kWh}$ lämpöä. Sähköä on $1\,\text{kWh}$. Loput $2
 ## Kaava: Kaasun työ ja hyötysuhde
 Kun kaasun paine pysyy vakiona, kaasun tekemä työ on
 ```kaavat
-kaasun tekemä laajenemistyö / kaasuun tehty puristustyö :: W = p\,\Delta V
+kaasun tekemä laajenemistyö / kaasuun tehty puristustyö :: W_\text{k} = p\,\Delta V
 ```
-missä $W$ on kaasun tekemä työ (J), $p$ kaasun paine (Pa) ja $\Delta V$ kaasun tilavuuden muutos (m³). Kaava antaa kaasun laajenemistyön. Kun kaasua puristetaan, sama kaava antaa ympäristön kaasuun tekemän puristustyön suuruuden. Kaasun sisäenergian muutoksen antaa lämpöopin ensimmäinen pääsääntö:
+missä $W_\text{k}$ on kaasun tekemä työ (J), $p$ kaasun paine (Pa) ja $\Delta V$ kaasun tilavuuden muutos (m³). Kaava antaa kaasun laajenemistyön. Kun kaasua puristetaan, sama tulo antaa ympäristön kaasuun tekemän puristustyön suuruuden. Kaasun sisäenergian muutoksen antaa lämpöopin ensimmäinen pääsääntö:
 ```kaavat
 lämpöopin 1. pääsääntö :: \Delta U = Q + W
 ```
-Tässä $Q$ on kaasuun siirtynyt lämpö (J) ja $W$ kaasuun tehty työ (J). Pääsääntö on sama kuin luvussa *Sisäenergia, lämpömäärä ja energian säilyminen*. Huomaa: pääsäännössä $W$ on kaasuun tehty työ. Joskus samassa laskussa tarvitaan sekä kaasun tekemä että kaasuun tehty työ. Silloin kaasun tekemälle työlle käytetään merkintää $W_\text{k} = p\,\Delta V$. Kun kaasu laajenee, siihen tehty työ on $W = -W_\text{k}$. Silloin $\Delta U = Q - W_\text{k} = Q - p\,\Delta V$.
+Tässä $Q$ on kaasuun siirtynyt lämpö (J) ja $W$ kaasuun tehty työ (J). Pääsääntö on sama kuin luvussa *Sisäenergia, lämpömäärä ja energian säilyminen*. Huomaa: pääsäännössä $W$ on kaasuun tehty työ. Kaasun tekemä työ on $W_\text{k}$. Kun kaasu laajenee, siihen tehty työ on $W = -W_\text{k}$. Silloin $\Delta U = Q - W_\text{k} = Q - p\,\Delta V$.
 
 Lämpövoimakoneen yhden kierroksen aikana tekemä työ ja hyötysuhde ovat
 ```latex

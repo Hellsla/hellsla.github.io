@@ -158,9 +158,9 @@ Tässä $T_1$ ja $T_2$ ovat kaasun lämpötilat kelvineinä (K) alku- ja lopputi
 
 Kelvinlämpötilan saa celsiuslämpötilasta $\theta$ lisäämällä 273,15:
 ```latex
-T = \theta + 273{,}15\,\text{K}
+\frac{T}{\text{K}} = \frac{\theta}{{}^\circ\text{C}} + 273{,}15
 ```
-Tässä $\theta$ on lämpötila celsiusasteina lukuarvona. Laskuissa riittää $273\,\text{K}$.
+Tässä $T$ on kelvinlämpötila ja $\theta$ on celsiuslämpötila. Laskuissa riittää luku $273$.
 
 <svg data-fig="absolute-zero" viewBox="0 0 600 640" role="img" aria-label="Kuvaajat mittakaavassa, kun T on 0–400 K. Ylhäällä on kaasun tilavuus vakiopaineessa. Alhaalla on kaasun paine vakiotilavuudessa. Molemmat ovat kelvinlämpötilan funktioita. Mittauspisteet välillä 253–373 K ovat suoralla. Suoran jatke on piirretty katkoviivalla, ja se kulkee origon kautta. Tilavuus tai paine olisi nolla absoluuttisessa nollapisteessä 0 K eli −273 °C." style="max-width:100%;font-size:24px">
   <line x1="179.5" y1="240" x2="179.5" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

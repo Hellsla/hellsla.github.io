@@ -7,7 +7,7 @@
 </svg>
 
 ## Key idea
-When a gas expands and pushes a piston, it does work. The gas pushes the piston with a force $F = pA$, where $A$ is the area of the piston. If the piston moves a distance $s$ and the pressure stays the same, the work done by the gas is force times distance, $pAs$. The product $As$ is the change in the volume of the gas $\Delta V$, so the work done by the gas is $W = p\,\Delta V$. In the ($V$, $p$) graph it is the area between the graph and the $V$ axis, just like the work in an ($s$, $F$) graph. When the gas is compressed, the surroundings do compression work on the gas, and its size is calculated with the same formula. A gas that does work gives up energy, so its internal energy grows less than the heat brought to it.
+When a gas expands and pushes a piston, it does work. The gas pushes the piston with a force $F = pA$, where $A$ is the area of the piston. If the piston moves a distance $s$ and the pressure stays the same, the work done by the gas is force times distance, $pAs$. The product $As$ is the change in the volume of the gas $\Delta V$, so the work done by the gas is $W_\text{g} = p\,\Delta V$. In the ($V$, $p$) graph it is the area between the graph and the $V$ axis, just like the work in an ($s$, $F$) graph. When the gas is compressed, the surroundings do compression work on the gas, and its size is calculated with the same formula. A gas that does work gives up energy, so its internal energy grows less than the heat brought to it.
 
 <svg data-fig="piston-work" viewBox="0 0 600 330" role="img" aria-label="Principle drawing of the work done by a gas on a piston. The cross-sectional area of the cylinder is A. The pressure p of the gas pushes the piston with a force F = pA, and the piston moves a distance Δs to the right. The volume of the gas grows by the shaded part, ΔV = AΔs. The work is W = FΔs = pAΔs = pΔV. The picture is not to scale." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-11-piston-work.webp" x="1.2" y="0" width="597" height="339.6" preserveAspectRatio="none"/>
@@ -22,7 +22,7 @@ When a gas expands and pushes a piston, it does work. The gas pushes the piston 
 ```pysahdy
 The pressure of a gas is $100\,\text{kPa}$, and it expands by a volume of $0.010\,\text{m}^3$. The pressure stays constant. How much work does the gas do?
 ---
-$W = p\,\Delta V$, so $W = 1.0\,\text{kJ}$ ($100\,000\,\text{Pa} \cdot 0.010\,\text{m}^3$).
+$W_\text{g} = p\,\Delta V$, so $W_\text{g} = 1.0\,\text{kJ}$ ($100\,000\,\text{Pa} \cdot 0.010\,\text{m}^3$).
 ```
 
 ### A heat engine repeats its motion
@@ -111,13 +111,13 @@ It gives out $3\,\text{kWh}$ of heat indoors. The electricity is $1\,\text{kWh}$
 ## Formula: Work done by a gas and efficiency
 When the pressure of a gas stays constant, the work done by the gas in expanding is
 ```kaavat
-work done by a gas in expansion / on a gas in compression :: W = p\,\Delta V
+work done by a gas in expansion / on a gas in compression :: W_\text{g} = p\,\Delta V
 ```
-where $W$ is the work done by the gas (J), $p$ the pressure of the gas (Pa) and $\Delta V$ the change in the volume of the gas (m³). When the gas is compressed, the same formula gives the magnitude of the compression work done on the gas by the surroundings. The change in the internal energy of the gas is given by the first law of thermodynamics
+where $W_\text{g}$ is the work done by the gas (J), $p$ the pressure of the gas (Pa) and $\Delta V$ the change in the volume of the gas (m³). When the gas is compressed, the same product gives the magnitude of the compression work done on the gas by the surroundings. The change in the internal energy of the gas is given by the first law of thermodynamics
 ```kaavat
 first law of thermodynamics :: \Delta U = Q + W
 ```
-where $Q$ is the quantity of heat transferred to the gas (J) and $W$ the work done on the gas (J), as in the chapter *Internal energy, heat and conservation of energy*. So in the first law $W$ is the work done on the gas. When the same calculation needs both the work done by the gas and the work done on it, the work done by the gas is written $W_\text{g} = p\,\Delta V$: when the gas expands, the work done on it is $W = -W_\text{g}$, so $\Delta U = Q - W_\text{g} = Q - p\,\Delta V$.
+where $Q$ is the quantity of heat transferred to the gas (J) and $W$ the work done on the gas (J), as in the chapter *Internal energy, heat and conservation of energy*. So in the first law $W$ is the work done on the gas. The work done by the gas is $W_\text{g}$: when the gas expands, the work done on it is $W = -W_\text{g}$, so $\Delta U = Q - W_\text{g} = Q - p\,\Delta V$.
 
 During one cycle of a heat engine, the work done and the efficiency are
 ```latex

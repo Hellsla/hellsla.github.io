@@ -64,7 +64,7 @@
         },
         {
           "text": "Työ on janan ja tilavuusakselin väliin jäävän suorakulmion ala, koska korkeus on paine ja leveys tilavuuden muutos.",
-          "feedback": "Oikein: $W = p\\,\\Delta V$ on korkeuden $p$ ja leveyden $\\Delta V$ tulo. Siksi työ on suorakulmion pinta-ala. Yksikkö $\\text{Pa}\\cdot\\text{m}^3$ on joule.",
+          "feedback": "Oikein: $W_\\text{k} = p\\,\\Delta V$ on korkeuden $p$ ja leveyden $\\Delta V$ tulo. Siksi työ on suorakulmion pinta-ala. Yksikkö $\\text{Pa}\\cdot\\text{m}^3$ on joule.",
           "correct": true
         },
         {

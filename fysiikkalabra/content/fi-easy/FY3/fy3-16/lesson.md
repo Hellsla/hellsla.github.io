@@ -235,6 +235,6 @@ Kaiken jään sulattaminen vaatii kuitenkin $334\,\text{kJ}$. Jää sulaa vain o
 ## Tiivistelmä
 - Arjen lämpöilmiö ratkeaa energiakirjanpidolla. Tuleva energia ($Pt$ tai toisen kappaleen luovuttama lämpömäärä) kuluu lämpenemiseen, $Q = cm\Delta T$, tai olomuodon muutokseen, $Q = sm$ tai $Q = rm$.
 - Puhtaan aineen lämpötila pysyy olomuodon muutoksen aikana vakiona. Silloin paine on vakio ja olomuodot ovat tasapainossa. Jään sulattaminen vaatii yhtä paljon energiaa kuin saman vesimäärän lämmittäminen 80 kelvinillä.
-- Kylmälaukun seinän läpi tuleva teho on $P = UA\Delta T$. Jään kestoaika on $t = sm/(UA\Delta T)$.
+- Kylmälaukun seinän läpi tuleva teho on $P = UA\Delta T$. Kun jää on $0\,{}^\circ\text{C}$:ssa ja sitä sulattaa vain seinän läpi tuleva lämpö, jään kestoaika on $t = sm/(UA\Delta T)$.
 - Jäähdytysnesteen siirtämä teho on $P = c\,(m/t)\,\Delta T$. Pienempi ominaislämpökapasiteetti vaatii saman tehon siirtoon suuremman massavirran.
 - Sekoitustehtävässä tarkista ensin, riittääkö luovutettu energia sulattamaan kaiken jään. Kun jää on aluksi $0\,{}^\circ\text{C}$:ssa ja energia ei riitä, lämpötila on $0\,{}^\circ\text{C}$.
