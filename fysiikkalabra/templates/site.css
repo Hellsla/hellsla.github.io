@@ -1504,18 +1504,6 @@ dialog.zoom-dlg::backdrop{background:rgba(14,17,22,.78)}
   #sim.sim-expanded #sim-root>:not(.sim-canvas){grid-column:2}
   #sim.sim-expanded #sim-root .controls>label{flex-basis:100%}
 }
-/* demo mode of the enlarged simulation (work queue 111.5, sim-embed.js): the bar shows only there */
-.sim-demo-bar{display:none}
-#sim.sim-expanded>.sim-demo-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:0 0 .5rem}
-.sim-demo-bar button{min-height:40px;padding:.4rem 1rem;font:600 var(--fs-ui) var(--sans);color:var(--accent-deep);background:var(--surface);border:1px solid var(--accent-deep);border-radius:999px;cursor:pointer}
-.sim-demo-bar button[aria-pressed="true"]{color:var(--surface);background:var(--accent-deep)}
-.sim-demo-bar button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.sim-demo-keys{margin:0;font-size:var(--fs-small);color:var(--ink-2)}
-#sim:not(.sim-demo)>.sim-demo-bar>:is(.sim-demo-hide,.sim-demo-keys){display:none}
-#sim.sim-expanded.sim-demo{--fs-ui:clamp(1rem,.5rem + .9vw,1.9rem);--fs-small:clamp(.9375rem,.45rem + .75vw,1.6rem)}
-#sim.sim-expanded.sim-demo #sim-root .readout{font-size:clamp(1.15rem,.6rem + 1.2vw,2.4rem);line-height:1.45}
-#sim.sim-demo.sim-hide #sim-root .readout,#sim.sim-demo.sim-hide .sim-tex.sim-tex-value{visibility:hidden}
-@media (min-width:62rem){#sim.sim-expanded.sim-demo #sim-root:has(>.sim-canvas){grid-template-columns:minmax(0,1fr) clamp(22rem,28vw,42rem)}}
 @media print{.zoom-btn,.sim-expand,dialog.zoom-dlg{display:none!important}}
 /* Animated figures (work queue 8f, pilot fy3-8; figlib Fig(anim=True), vibrate()). The drawing is the still; a group
    .fa-vib moves only while lesson.js part 7b has marked its figure .is-playing: on screen, not paused with the button
