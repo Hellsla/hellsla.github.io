@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2d6ff6c84ba35a9d
+CONTENT-HASH: 8d0e735746d04f39
 
 ## Blocking
 (none)
@@ -8,6 +8,5 @@ CONTENT-HASH: 2d6ff6c84ba35a9d
 (none)
 
 ## Checked
-- Delta: vastaus 23·10^-6 1/K kahdella numerolla; toleranssi hyväksyy myös 22,9.
-- Suuruusluokan raja √10 ≈ 3,2 on perusteltu ja viittaa lukuun nimellä.
-- Kapillaarialan lisänumero ei muuta vastauksia. Kuvakaappauksia ei avattu.
+- Delta: "lämpötilan muutos on kolminkertainen" on selkeä ja vastaa suhdetta 30 K : 10 K = 3 samassa ratkaisussa.
+- Judged from the packet diff and the surrounding solution; captures not opened.
