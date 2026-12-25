@@ -243,7 +243,7 @@ Another mistake is to think that current passes through the capacitor. Between t
 
 ## Summary
 - A capacitor has two conducting plates with an insulator between them. When charged, the charges of the plates are $+Q$ and $-Q$, and between the plates there is a uniform field $E = \tfrac{U}{d}$.
-- In charging and discharging the current is greatest at the start and decreases gradually to zero, and the voltage of the capacitor changes ever more slowly.
+- When a capacitor is charged from a constant-voltage source through a resistor, or discharged through a resistor, the current is greatest at the start and decreases gradually to zero, and the voltage of the capacitor changes ever more slowly.
 - The capacitance is $C = \tfrac{Q}{U}$, with the unit farad. For a parallel-plate capacitor $C = \tfrac{\varepsilon_0 \varepsilon_\text{r} A}{d}$: large plates, a small distance and a dielectric increase the capacitance.
 - The energy of a capacitor is $W = \tfrac{1}{2} Q U = \tfrac{1}{2} C U^2$, and it is in the electric field between the plates.
 - A dielectric withstands a field of at most its dielectric strength $E_\text{max}$, so the greatest allowed voltage is $U_\text{max} = E_\text{max} d$. A large capacitor can be dangerous even in a disconnected device.

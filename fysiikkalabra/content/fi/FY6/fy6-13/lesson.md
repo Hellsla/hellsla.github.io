@@ -245,7 +245,7 @@ Toinen virhe on ajatella, että virta kulkee kondensaattorin läpi. Levyjen väl
 
 ## Tiivistelmä
 - Kondensaattorissa on kaksi johdelevyä, joiden välissä on eriste. Ladattaessa levyjen varaukset ovat $+Q$ ja $-Q$, ja levyjen välissä on homogeeninen kenttä $E = \tfrac{U}{d}$.
-- Latauksessa ja purkautumisessa virta on suurin alussa ja pienenee vähitellen nollaan, ja kondensaattorin jännite muuttuu yhä hitaammin.
+- Kun kondensaattoria ladataan vakiojännitelähteestä vastuksen kautta tai puretaan vastuksen kautta, virta on suurin alussa ja pienenee vähitellen nollaan, ja kondensaattorin jännite muuttuu yhä hitaammin.
 - Kapasitanssi on $C = \tfrac{Q}{U}$, yksikkö faradi. Levykondensaattorille $C = \tfrac{\varepsilon_0 \varepsilon_\text{r} A}{d}$: suuret levyt, pieni etäisyys ja eriste kasvattavat kapasitanssia.
 - Kondensaattorin energia on $W = \tfrac{1}{2} Q U = \tfrac{1}{2} C U^2$, ja se on levyjen välisessä sähkökentässä.
 - Eriste kestää kentän, joka on enintään sen läpilyöntilujuus $E_\text{max}$, joten suurin sallittu jännite on $U_\text{max} = E_\text{max} d$. Suuri kondensaattori voi olla vaarallinen myös irrotetussa laitteessa.

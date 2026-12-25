@@ -170,7 +170,7 @@
         },
         {
           "key": "UR",
-          "label": "U_R (V)"
+          "label": "$U_R$ (V)"
         },
         {
           "key": "I",
@@ -240,7 +240,7 @@
         },
         {
           "key": "UR",
-          "label": "U_R (V)"
+          "label": "$U_R$ (V)"
         }
       ],
       "min": 2
