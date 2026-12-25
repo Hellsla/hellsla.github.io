@@ -581,7 +581,7 @@ window.flSimPanels = ({ onChange, names } = {}) => {
     const toggleButton = (cls, key) => { const x = document.createElement('button'); x.type = 'button'; x.className = cls; x.textContent = window.flMsg(key); x.setAttribute('aria-pressed', 'false'); bar.appendChild(x); return x; };
     const demo = toggleButton('sim-demo-on', 'sim_demo'), hide = toggleButton('sim-demo-hide', 'sim_demo_hide');
     hide.removeAttribute('aria-pressed');
-    const keys = document.createElement('p'); keys.className = 'sim-demo-keys'; keys.textContent = window.flMsg('sim_demo_keys'); bar.appendChild(keys);
+    const keys = document.createElement('p'); keys.className = 'sim-demo-keys'; bar.appendChild(keys);   // text only while demo mode is on
     root.before(bar);
     box.tabIndex = -1;
     const address = (on) => {
@@ -594,6 +594,7 @@ window.flSimPanels = ({ onChange, names } = {}) => {
     const setDemo = (on) => {
       box.classList.toggle('sim-demo', on); demo.setAttribute('aria-pressed', String(on));
       if (!on) setHidden(false);
+      keys.textContent = on ? window.flMsg('sim_demo_keys') : '';
       address(on);
       if (on) box.focus({ preventScroll: true });   // the keys act at once, not on the button that was pressed
     };
