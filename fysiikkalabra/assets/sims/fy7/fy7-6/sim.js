@@ -259,7 +259,7 @@ new p5((p) => {
   function lab(s, x, y, align, size, col) {
     p.textStyle(p.NORMAL); p.textAlign(p.LEFT, p.BASELINE); p.textSize(size);
     const w = p.textWidth(s), x0 = align === 'r' ? x - w : align === 'c' ? x - w / 2 : x;
-    p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, y);
+    p.noStroke(); p.fill(...(col === HEATC ? [184, 71, 0] : col || INKC)); p.text(s, x0, y);   // orange as text only: #b84700, 4,5:1 on light (B 1032)
     labels.push({ s, x0: OX + x0 * SC, y0: OY + (y - 0.75 * size) * SC, x1: OX + (x0 + w) * SC, y1: OY + (y + 0.25 * size) * SC });
   }
   // a number in LaTeX with the page language's decimal sign (lang "format.decimal": {,} in Finnish, . in English)

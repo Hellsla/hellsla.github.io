@@ -35,13 +35,13 @@ new p5((p) => {
     const tila = selMode.value(), L = Number(slL.value());
     return { tila, f: Number(slF.value()), L, v: tila === 'kieli' ? Number(slV.value()) : V_AIR };
   };
-  // U(x) at 301 points from x = 0 (drive) to x = L
-  function field(P) {
+  // U(x) at n + 1 points from x = 0 (drive) to x = L
+  function field(P, n = 300) {
     const k = C(2 * Math.PI * P.f / P.v, -ALPHA_L / P.L), kL = cmul(k, C(P.L, 0));
     const den = P.tila === 'suljettu' ? ccos(kL) : csin(kL);
     const U = [];
-    for (let j = 0; j <= 300; j++) {
-      const ks = cmul(k, C(P.L * (1 - j / 300), 0));
+    for (let j = 0; j <= n; j++) {
+      const ks = cmul(k, C(P.L * (1 - j / n), 0));
       const num = P.tila === 'avoin' ? ccos(ks) : csin(ks);
       const z = cdiv(num, den); U.push(C(z.re * AMM, z.im * AMM));
     }
@@ -83,7 +83,9 @@ new p5((p) => {
 
   p.draw = () => {   // the speed select scales only the pace of the slowed picture; A, nodes and the graph do not depend on it
     phase = (phase + 2 * Math.PI * 0.8 * Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value())) % (2 * Math.PI);
-    const P = params(), U = field(P), env = U.map(cabs), A = Math.max(...env), M = marks(env, A);
+    const P = params(), U = field(P), A = Math.max(...U.map(cabs));
+    // nodes from a finer sampling: at the high harmonics 301 points miss some minima; j is scaled back to the 301-point axis
+    const M = marks(field(P, 3000).map(cabs), A).map((m) => ({ t: m.t, j: m.j / 10 }));
     const solmut = M.filter((m) => m.t === 'S').length, kuvut = M.filter((m) => m.t === 'K').length, lambda = P.v / P.f;
     const f1 = P.tila === 'suljettu' ? P.v / (4 * P.L) : P.v / (2 * P.L);
     const key = `${P.tila}|${P.L}|${P.v}`;
