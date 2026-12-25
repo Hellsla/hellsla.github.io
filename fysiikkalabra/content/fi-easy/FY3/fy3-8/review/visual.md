@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 6a34d646a87ed578
+CONTENT-HASH: 088e85bef03a6191
 
 ## Blocking
 
 ## Polish
-- [Minor] Tiivistelmä bullet "Kappale lämpenee tasaisesti… Silloin…" reads as a fact about every body; write "Kun kappale lämpenee tasaisesti, saa laajentua vapaasti ja on samanlaista ainetta joka suuntaan, se laajenee…".
+- [Minor] inquiry.json avoin-1 model: $l_1$ and $l_2$ are not named. Add "missä $l_1$ on terässauvan ja $l_2$ alumiinisauvan pituus".
 
 ## Checked
-- batch delta review: sim-390, fig-1..4 and fig-8..11-390, fig-row-1280, theory-1280-1..3, text diff (closed summary and answer from source).
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 5
+batch delta review: sim-390, sim-1280, figs 1-4 and 8-11, fig-row-1280, exp-1/exp-2 390 (mm and % columns), stage-tutki-390; new closed task judged from diff.
