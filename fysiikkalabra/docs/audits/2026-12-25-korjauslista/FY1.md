@@ -388,6 +388,76 @@ Riippumaton ratkaisu: kolme erillistä vain lukevaa tarkistajaa (suomenkieliset 
 9. **Esimerkkikoe (KOE-01):** vaihdetaanko monivalintaan yksi kohta mittasuhteista ja yksi koesuunnittelusta?
 10. **Rutiinit (fy1-r-sn, osamäärä):** 26/300 rivillä aika 50–90 s; vastaus olettaa kaksi merkitsevää numeroa eikä ratkaisu sano sitä. Lisätäänkö lause vai poistetaanko rivit?
 
+## Koordinaattorin päätökset kysymyksiin 1–10 (valtuutus B 910 (koordinaattorin päätös))
+
+Opettaja ei ole lukenut näitä muutoksia. Kohta 2 (7-13): säilytetään, ei muutosta. Kohtaa 9 (esimerkkikoe) ja PED-08-ehdotuksia ei tehty.
+
+
+### suomi
+
+| Kohta, tiedosto | NYT | UUSI |
+|---|---|---|
+| 1: fy1-8/exercises/exercises.json, L3-04 | `"tolerance": 0.02` | `"tolerance": 0.07` |
+| 8: fy1-8/exercises/exercises.json, L2-07 | `"tolerance": 0.02` | `"tolerance": 0.04` |
+| 3: fy1-7/exercises/solutions.md, L3-05 (lisäys; 40 kelpaa jo toleranssilla 0,03, jota ei muutettu) | — | Jos $520\,\text{g}$ kuitenkin luetaan kahden merkitsevän numeron mittausarvoksi, vastaus pyöristetään kahteen numeroon, joten myös $40\,\text{cm}^3$ hyväksytään. |
+| 4: fy1-6/exercises/exercises.json, L3-04 (lisäys) | — | Malli lakkaa pätemästä, kun mitattu nopeus poikkeaa mallin antamasta nopeudesta yli $5\,\%$. |
+| 4: fy1-6/exercises/solutions.md, L3-04 | Kriteeriksi otetaan, että poikkeama on yli $5\,\%$. | Tehtävän kriteerin mukaan malli lakkaa pätemästä, kun poikkeama on yli $5\,\%$. |
+| 5: fy1-6/exercises/exercises.json, L1-07 | Kappale putoaa joka sekunti $9{,}8\,\text{m}$ lisää. | Kappale putoaa joka sekunti $9{,}8\,\text{m}$. |
+| 6: fy1-4/exercises/exercises.json, L3-05 | Suorat piirretään pisteiden kaistan reunoille, eikä niiden tarvitse kulkea mittauspisteiden kautta. | Jyrkempi suora vedetään sarjan alussa kaistan alareunasta sarjan lopussa kaistan yläreunaan ja loivempi päinvastoin yläreunasta alareunaan. Niiden ei tarvitse kulkea mittauspisteiden kautta. |
+| 6: fy1-4/exercises/solutions.md, L3-05 | …, ja ne piirretään kaistan reunoille. | … Jyrkempi suora vedetään sarjan alussa kaistan alareunasta sarjan lopussa kaistan yläreunaan, loivempi sarjan alussa yläreunasta sarjan lopussa alareunaan. |
+| 6: sama, Järkevyys | Reunoille piirrettyjen suorien … | Näin piirrettyjen suorien … |
+| 7: fy1-2/inquiry.json, Ennuste 2, otsikko | mikä yksikkö antaa pienimmän luvun? | mikä esitystapa antaa pienimmän luvun? |
+| 7: sama, tehtävänanto | Missä yksikössä lukuarvo on pienin? | Millä näistä tavoista lukuarvo on pienin? |
+| 7: sama, palaute | ja AU on näistä yksiköistä suurin. | ja AU on paljon kilometriä suurempi yksikkö. |
+
+
+### englanti
+
+| Kohta, tiedosto | NYT | UUSI |
+|---|---|---|
+| 1: fy1-8/exercises/exercises.json, L3-04 | `"tolerance": 0.02` | `"tolerance": 0.07` |
+| 8: fy1-8/exercises/exercises.json, L2-07 | `"tolerance": 0.02` | `"tolerance": 0.04` |
+| 3: fy1-7 L3-05 (addition) | — | If, however, $520\,\text{g}$ is read as a measured value with two significant figures, the answer is rounded to two figures, so $40\,\text{cm}^3$ is also accepted. |
+| 4: fy1-6 L3-04, task (addition) | — | The model stops being valid when the measured speed deviates from the speed given by the model by more than $5\,\%$. |
+| 4: fy1-6 L3-04, solution | The criterion is taken to be a deviation of more than $5\,\%$. | According to the criterion of the task, the model stops being valid when the deviation is more than $5\,\%$. |
+| 5: fy1-6 L1-07 | The object falls $9.8\,\text{m}$ farther every second. | The object falls $9.8\,\text{m}$ every second. |
+| 6: fy1-4 L3-05, task | The lines are drawn along the edges of the band of points and need not pass through any data point. | The steeper line is drawn from the lower edge of the band at the start of the series to the upper edge at the end, and the gentler line the other way round, from the upper edge to the lower edge. The lines need not pass through any data point. |
+| 6: fy1-4 L3-05, solution | …, and they are drawn along the edges of the band; … | … The steeper line is drawn from the lower edge of the band at the start of the series to the upper edge at the end, and the gentler line from the upper edge at the start to the lower edge at the end. … |
+| 6: same, Reasonableness | lines drawn along the edges | lines drawn in this way |
+| 7: fy1-2 Prediction 2, title | which unit gives the smallest number? | which way of writing it gives the smallest number? |
+| 7: same, prompt | In which unit is the numerical value the smallest? | In which of these ways is the numerical value the smallest? |
+| 7: same, feedback | and the AU is the largest of these units. | and the AU is a much larger unit than the kilometre. |
+
+
+### selkosuomi
+
+| Kohta, tiedosto | NYT | UUSI |
+|---|---|---|
+| 1: fy1-8/exercises/exercises.json, L3-04 | `"tolerance": 0.02` | `"tolerance": 0.07` |
+| 8: fy1-8/exercises/exercises.json, L2-07 | `"tolerance": 0.02` | `"tolerance": 0.04` |
+| 3: fy1-7 L3-05 (lisäys) | — | Myös $40\,\text{cm}^3$ hyväksytään. Jos $520\,\text{g}$ luetaan mittausarvoksi, siinä on kaksi merkitsevää numeroa. Silloin vastaus pyöristetään kahteen numeroon. |
+| 4: fy1-6 L3-04, tehtävä (lisäys) | — | Malli lakkaa pätemästä, kun mitattu nopeus eroaa mallin nopeudesta yli $5\,\%$. |
+| 4: fy1-6 L3-04, ratkaisu | Kriteeriksi otetaan, että poikkeama on yli $5\,\%$. | Tehtävän mukaan malli lakkaa pätemästä, kun ero on yli $5\,\%$. |
+| 5: fy1-6 L1-07 | Kappale putoaa joka sekunti $9{,}8\,\text{m}$ lisää. | Kappale putoaa joka sekunti $9{,}8\,\text{m}$. |
+| 6: fy1-4 L3-05, tehtävä | Suorat piirretään pisteiden kaistan reunoille, eikä niiden tarvitse kulkea mittauspisteiden kautta. | Jyrkempi suora alkaa kaistan alareunasta ja päättyy kaistan yläreunaan. Loivempi suora alkaa yläreunasta ja päättyy alareunaan. Suorien ei tarvitse kulkea mittauspisteiden kautta. |
+| 6: fy1-4 L3-05, ratkaisu | Suorat piirretään kaistan reunoille. | Jyrkempi suora alkaa kaistan alareunasta ja päättyy yläreunaan. Loivempi suora alkaa yläreunasta ja päättyy alareunaan. |
+| 6: sama, Järkevyys | Reunoille piirrettyjen suorien … | Näin piirrettyjen suorien … |
+| 7: fy1-2 Ennuste 2, otsikko | mikä yksikkö antaa pienimmän luvun? | mikä esitystapa antaa pienimmän luvun? |
+| 7: sama, tehtävänanto | Missä yksikössä luku on pienin? | Millä näistä tavoista luku on pienin? |
+| 7: sama, palaute | ja AU on näistä yksiköistä suurin. | ja AU on paljon suurempi yksikkö kuin kilometri. |
+
+
+### Kieliversioille yhteinen (rutiinipohja)
+
+| Kohta, tiedosto | NYT | UUSI |
+|---|---|---|
+| 10: rutiinit/FY1/fy1-r-sn.json, osamäärä, rajoitteet | `vastaus >= 1.0`, `vastaus <= 12` | lisäksi `t != 50`, `t != 60`, `t != 70`, `t != 80`, `t != 90` (ei selittävää lausetta, B 1027) |
+| 10: sama, käsinlasketut testit (t = 50 ei ole enää sallittu) | 99,9/50 = 2,0; 399/50 = 8,0; 600/50 = 12 | 99,9/51 = 2,0; 399/51 = 7,8; 600/51 = 12 |
+
+
+Katselmoinnit: nämä muutokset vanhentavat fy1-2:n, fy1-4/6/7/8:n tehtäväsarjojen (kolme kieltä) ja fy1-r-sn:n katselmoinnit (`check_drafted.py` epäonnistuu, kunnes delta-katselmoinnit on tehty).
+
+
 ## Jaettuihin tiedostoihin (ei muutettu tässä PR:ssä)
 
 - Käsitekorttien tavutus yhdyssanarajoilla (työjono 110.9).

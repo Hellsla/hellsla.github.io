@@ -199,7 +199,7 @@ The speed $2.00\,\text{m/s}$ corresponds to a falling time of $\dfrac{2.00\,\tex
 The filter paper is light and wide, so air slows it: its graph first lies on the same line but then bends downward from it and levels off to an almost constant speed of $1.5\,\text{m/s}$, because air resistance grows as the speed grows and finally almost cancels the increase in speed.
 **Reading the graph:** At the moment $0.05\,\text{s}$ the point of the paper is on the line of the ball, but at the moment $0.10\,\text{s}$ the speed of the paper $0.93\,\text{m/s}$ is already $\dfrac{0.98 - 0.93}{0.98} \approx 5\,\%$ below the value of the model $0.98\,\text{m/s}$.
 
-The criterion is taken to be a deviation of more than $5\,\%$. After the moment $0.30\,\text{s}$ the speed of the paper hardly increases any more, although the speed of the ball keeps increasing.
+According to the criterion of the task, the model stops being valid when the deviation is more than $5\,\%$. After the moment $0.30\,\text{s}$ the speed of the paper hardly increases any more, although the speed of the ball keeps increasing.
 **Formula:** $$\begin{aligned} g &= \dfrac{\Delta v}{\Delta t} \\ v_\text{model} &= g\,t \\ \text{shortfall} &= \dfrac{v_\text{model} - v_\text{paper}}{v_\text{model}}\cdot 100\,\% \end{aligned}$$
 **Conversions:** Not needed: the speeds are in $\text{m/s}$ and the times in $\text{s}$.
 **Substitution:** $v_\text{model} = 9.81\,\text{m/s}^2 \cdot 0.40\,\text{s} = 3.924\,\text{m/s}$. The difference is $$\begin{aligned} &3.924\,\text{m/s} - 1.49\,\text{m/s} \\ &= 2.434\,\text{m/s} \end{aligned}$$, so

@@ -80,8 +80,8 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Ennuste 2: mikä yksikkö antaa pienimmän luvun?",
-      "prompt": "Sama matka, $10^{9}\\,\\text{km}$, kirjoitetaan kolmella tavalla: kilometreinä, astronomisina yksikköinä ja valon kulkuaikana sekunteina. Missä yksikössä lukuarvo on pienin?",
+      "title": "Ennuste 2: mikä esitystapa antaa pienimmän luvun?",
+      "prompt": "Sama matka, $10^{9}\\,\\text{km}$, kirjoitetaan kolmella tavalla: kilometreinä, astronomisina yksikköinä ja valon kulkuaikana sekunteina. Millä näistä tavoista lukuarvo on pienin?",
       "justify": true,
       "reveal": {
         "after": "koe-1",
@@ -95,7 +95,7 @@
         {
           "text": "Astronomisina yksikköinä, koska yksi AU on noin $1{,}5\\cdot10^{8}\\,\\text{km}$.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $10^{9}\\,\\text{km}$ on $6{,}68\\,\\text{AU}$, kun valon kulkuaika on $3340\\,\\text{s}$ ja kilometreinä $10^{9}$. Suuri yksikkö antaa pienen lukuarvon, ja AU on näistä yksiköistä suurin."
+          "feedback": "Mallin arvot tukevat tätä: $10^{9}\\,\\text{km}$ on $6{,}68\\,\\text{AU}$, kun valon kulkuaika on $3340\\,\\text{s}$ ja kilometreinä $10^{9}$. Suuri yksikkö antaa pienen lukuarvon, ja AU on paljon kilometriä suurempi yksikkö."
         },
         {
           "text": "Sekunteina, koska valo on niin nopea.",
