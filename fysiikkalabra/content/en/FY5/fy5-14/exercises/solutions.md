@@ -174,7 +174,7 @@ As the distance decreases, only the loudness of the sound grows. At the moment o
 **Reasonableness:** $30.4\,\text{m/s}$ is about $109\,\text{km/h}$, which is roughly a highway speed. Calculating back: $\dfrac{392\,\text{Hz}}{1 - 30.41/340} = 430.5\,\text{Hz}$ is the measured mean. The individual measurements give speeds of $29.3$–$31.5\,\text{m/s}$, so the spread is about $1\,\text{m/s}$.
 
 ## fy5-14-L2-06
-**Given:** peaks in the spectra of the flute and the violin at the frequencies $262\,\text{Hz}$, $524\,\text{Hz}$, $785\,\text{Hz}$, $1047\,\text{Hz}$ and $1309\,\text{Hz}$ and their relative heights in the table
+**Given:** peaks in the spectra of the flute and the violin at the frequencies $262\,\text{Hz}$, $524\,\text{Hz}$, $785\,\text{Hz}$, $1047\,\text{Hz}$ and $1309\,\text{Hz}$ and their relative strengths in the table
 **Find:** the fundamental frequency $f_1$ and which instrument sounds brighter
 **Principle:** The partials of the flute and the violin form the harmonic series $f_n = n f_1$, so the fundamental frequency is the lowest frequency of the series and the spacing of the peaks. It is not necessarily the strongest peak. Timbre depends on the strengths of the overtones: in a bright sound the overtones are strong.
 **Processing the data:** The lowest peak is $262\,\text{Hz}$ in both spectra. The peaks are its multiples: $\dfrac{524}{2} = 262$, $\dfrac{785}{3} \approx 262$, $\dfrac{1047}{4} \approx 262$ and $\dfrac{1309}{5} \approx 262$. The strongest peak of the violin is the second harmonic, $524\,\text{Hz}$, but it is not the fundamental frequency.

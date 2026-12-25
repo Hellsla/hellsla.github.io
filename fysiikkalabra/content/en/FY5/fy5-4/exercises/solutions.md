@@ -254,7 +254,7 @@ The expression $m\tfrac{v^2}{r}$ is the magnitude of the net force and not a for
 
 ## fy5-4-L2-08
 **Find:** which of the four free-body diagrams correctly shows the forces acting on the car at the topmost point of the loop.
-**Principle:** The body chosen is the car. The Earth (weight $\overline{G}$) and the track (support force $\overline{N}$) act on it; air resistance and friction are neglected. At the topmost point the centre of the loop is below the car, so the normal acceleration and, by Newton's second law, the net force point down.
+**Principle:** The body chosen is the car. The Earth (weight $\overline{G}$) and the track (support force $\overline{N}$) act on it; air resistance and friction are neglected. At the topmost point the centre of the loop is below the car, so the centripetal acceleration and, by Newton's second law, the net force point down.
 
 The track is above the car, so its support force pushes the car away from the track, that is, down. There is no real centrifugal force, and velocity is not a force.
 **Model answer:** The correct one is free-body diagram C. Let the positive direction be down towards the centre. Then

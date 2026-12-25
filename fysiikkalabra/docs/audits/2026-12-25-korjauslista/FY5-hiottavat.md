@@ -1,0 +1,11 @@
+# FY5: pienet korjaukset (koordinaattori kirjaa)
+
+Kirjoitusvirheet, katkenneet lauseet, väärän kielen symbolit ja termin yhtenäistäminen (koordinaattorin ohje 2026-12-25). Kohdat 1–4 ovat rivillä B 1079.
+
+| # | Tiedosto | NYT | UUSI |
+|---|---|---|---|
+| 1 | fy5-14 exercises/solutions.md (fi, fi-easy, en) | suhteelliset korkeudet / relative heights | suhteelliset voimakkuudet / relative strengths |
+| 2 | fy5-8 exercises/solutions.md (fi-easy) | Se on eli lähellä puolta | Se on lähellä puolta |
+| 3 | fy5-5 exercises/solutions.md (en) | $m_\text{K}$ | $m_\text{M}$ |
+| 4 | fy5-4 exercises/exercises.json ja solutions.md (en) | "the arrow F a force named a force in the direction of the velocity"; normal acceleration | "for a force said to act in the direction of the velocity"; centripetal acceleration |
+| 5 | fy5-14 lesson.md (fi, fi-easy) | Kaikkien soittimien (, kuten lyömäsoittimien,) yläsävelet eivät ole harmonisia. (fi-easy: + Näin on esimerkiksi lyömäsoittimissa.) | Joidenkin soittimien, kuten/esimerkiksi monien lyömäsoittimien, yläsävelet eivät ole harmonisia. |

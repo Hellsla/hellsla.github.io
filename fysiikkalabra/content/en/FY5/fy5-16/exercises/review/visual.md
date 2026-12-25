@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d499830091e2707a
+CONTENT-HASH: 57bb2930c87a6325
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta: open-exercises-L2-1280-12 (fy5-16-L2-10 answer line and new part c paragraph); renders cleanly.
-- open-exercises-L3-1280-6, -8: surrounding layout intact, "reference dose" wording consistent.
-- Task source text, 125 % sentence and the two new figure descriptions judged from the diff.
+- Delta: task 16-24 solution, Reasonableness chain (open-exercises-L3-1280-7..9): splits cleanly into two aligned rows, nothing clipped; surrounding solution layout intact.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish (English) 5 · accessibility 4

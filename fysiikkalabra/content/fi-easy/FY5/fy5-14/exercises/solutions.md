@@ -162,7 +162,7 @@ Klarinetin ilmapatsas värähtelee siis kuin putki, jonka toinen pää on suljet
 **Järkevyys:** $30{,}4\,\text{m/s}$ on noin $109\,\text{km/h}$, mikä on suunnilleen maantienopeus. Takaisinlaskenta: $\dfrac{392\,\text{Hz}}{1 - 30{,}41/340} = 430{,}5\,\text{Hz}$ on mitattu keskiarvo. Yksittäiset mittaukset antavat nopeuksiksi $29{,}3$–$31{,}5\,\text{m/s}$. Vaihtelu on siis noin $1\,\text{m/s}$.
 
 ## fy5-14-L2-06
-**Annettu:** huilun ja viulun spektrien piikit taajuuksilla $262\,\text{Hz}$, $524\,\text{Hz}$, $785\,\text{Hz}$, $1047\,\text{Hz}$ ja $1309\,\text{Hz}$ sekä niiden suhteelliset korkeudet taulukossa
+**Annettu:** huilun ja viulun spektrien piikit taajuuksilla $262\,\text{Hz}$, $524\,\text{Hz}$, $785\,\text{Hz}$, $1047\,\text{Hz}$ ja $1309\,\text{Hz}$ sekä niiden suhteelliset voimakkuudet taulukossa
 **Kysytty:** perustaajuus $f_1$ sekä se, kumpi soitin kuulostaa kirkkaammalta
 **Periaate:** Huilun ja viulun osasävelet muodostavat harmonisen sarjan $f_n = n f_1$. Perustaajuus on sarjan alin taajuus ja piikkien väli. Se ei välttämättä ole voimakkain piikki. Sointiväri riippuu yläsävelten voimakkuudesta. Kirkkaassa äänessä yläsävelet ovat voimakkaita.
 **Aineiston käsittely:** Alin piikki on $262\,\text{Hz}$ molemmissa spektreissä. Muut piikit ovat sen monikertoja: $\dfrac{524}{2} = 262$, $\dfrac{785}{3} \approx 262$, $\dfrac{1047}{4} \approx 262$ ja $\dfrac{1309}{5} \approx 262$. Viulun voimakkain piikki on toinen harmoninen $524\,\text{Hz}$, mutta se ei ole perustaajuus.
