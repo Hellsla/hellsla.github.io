@@ -1139,7 +1139,7 @@ details.level>ol>li:last-child,.core-card>ol>li:last-child{border-bottom:0}
 .tbl-pair>table{width:100%;margin:1rem 0}
 .fig-row .fig-text>.tbl-pair{margin:0}.fig-row .fig-text>.tbl-pair>table{margin:0}
 .fig-row .fig-text>:first-child,.fig-row .fig-more>:first-child{margin-top:0}.fig-row .fig-text>:last-child{margin-bottom:0}
-.fig>p+figure.unit-photo{margin:1.75rem 0 1.5rem}   /* a photograph moved into the figure's column (build.py fig_flow): the same space on a phone as after the figure */
+.fig>p+figure.unit-photo{margin:1.75rem 0 0}.fig:has(>p+figure.unit-photo){margin-bottom:1.5rem}   /* a photograph moved into the figure's column (build.py fig_flow): on a phone the same space above and below it as after the figure */
 /* what follows a side-by-side unit, moved beside its figure (build.py fig_flow): a plain block with no space of its own, its
    blocks as wide as they are in the column, so on a phone, a tablet and in print it lays out as before the move. Never
    display:contents: lesson.js measures a table's parent */
