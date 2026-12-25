@@ -11,7 +11,7 @@
       kept on this device (lesson.js 1b) and put back after a reload.
    3. Experiments (.experiment): drive window.simAdapter — set the initial conditions, lock the controlled
       parameters, record the varied parameter and the measured quantities into a table, reset. The table is kept in
-      localStorage (ruukkilabra:<page>:koe<n>) until Nollaa, and copied with Kopioi taulukko (TSV)
+      localStorage (ruukkilabra:<page>:koe<n>) until Nollaa, and copied with Kopioi taulukko (TSV) or downloaded with Lataa CSV (3c)
       with a decimal comma and the headings' data-plain text (teacher 2026-11-03).
    4. Numeric tasks: common-mistake feedback (data-mistakes) on top of lesson.js; every hint in view and open.
    5. Explanations: model answer and self-assessment criteria once the student has written an answer (a drawing task: ticked "Olen piirtänyt voimakuvion paperille"), then
@@ -109,6 +109,18 @@
       }).join(','))).join('\n') + '\n';
     return { fnv, short, keyOf, z, noise, num, csv };
   })();
+  // 3c'. every other experiment (work queue 111.5, B 1034): the table as it stands, for a spreadsheet of the page's language.
+  // First row: the data come from a simulation. Columns as the headings say ("h (m)": quantity and unit), a decimal comma
+  // with ";" between columns in Finnish, a point with "," in English. UTF-8 with a BOM (Excel reads ä, ρ and ² right).
+  flExport.table = (rows, note, decimal) => {
+    const sep = decimal === ',' ? ';' : ',';
+    const field = (c, i) => {
+      let t = String(c).replace(/\u00ad/g, '').replace(/[\t\r\n]+/g, ' ');
+      if (i && decimal !== ',' && /^-?\d+,\d+$/.test(t)) t = t.replace(',', '.');   // the table's numbers are written with a comma (3b)
+      return t.includes(sep) || t.includes('"') ? '"' + t.replace(/"/g, '""') + '"' : t;
+    };
+    return '\ufeff' + [[note], ...rows].map((r, i) => r.map((c) => field(c, i)).join(sep)).join('\r\n') + '\r\n';
+  };
   window.flExport = flExport;
   const ICON_OK = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5 10 17.5 19 7"/></svg>';
   const bus = new EventTarget();
@@ -391,7 +403,7 @@
         : words[k] && String(x) in words[k] ? `<td data-plain="${attr(cell('', words[k][String(x)]))}" data-value="${attr(cell(x, words[k][String(x)]))}">${words[k][String(x)]}</td>`   // a select's value or a switch in words ("values" of the experiment)
         : `<td data-plain="${fi(x, d)}${u ? ' ' + u : ''}" data-value="${attr(cell(raw === undefined ? x : raw, x, d))}">${fiTex(x, u, d)}</td>`);   // plain text for the notes, the bare number for the export
       const shown = (x) => (typeof x === 'string' && !(words[vary] && x in words[vary]) && typeof window.__v === 'function' ? window.__v(x) : x);   // a body or material named in the page's language (sim "values")
-      const rowEl = (r) => { const tr = document.createElement('tr'); tr.innerHTML = td(shown(r.vary), unit(vary), vary, r.vary) + measure.map((k) => td(r[k], unit(k), k, undefined, places[k])).join(''); return tr; };
+      const rowEl = (r) => { const tr = document.createElement('tr'); tr.innerHTML = td(shown(r.vary), unit(vary), vary, r.vary, places[vary]) + measure.map((k) => td(r[k], unit(k), k, undefined, places[k])).join(''); return tr; };
       const changed = () => {
         if (copyBtn) copyBtn.disabled = !rows.length;
         if (csvBtn) csvBtn.disabled = !rows.length;
@@ -425,14 +437,15 @@
       }
       if (saved && saved.length) { rows = saved; kept = savedText; render(); announce(); }   // the measurements of an earlier visit, already stored as they are
       if (csvBtn) {   // 3c: the download; a failure leaves the button as it was (Kopioi taulukko is the fallback), no text either way
-        const cfg = JSON.parse(ex.dataset.export || '{"columns":[]}'), lockedValues = {};
+        const cfg = ex.dataset.export ? JSON.parse(ex.dataset.export) : null, lockedValues = {};
         locked.forEach((k) => { lockedValues[k] = initial[k]; });
         const idle = csvBtn.innerHTML;
         csvBtn.addEventListener('click', () => {
           if (!rows.length) return;
           try {
-            const scatter = cfg.columns.some((c) => c.noise && c.key !== vary);
-            const text = flExport.csv(pageId, id, cfg.columns, lockedValues, vary, rows);
+            const scatter = !!cfg && cfg.columns.some((c) => c.noise && c.key !== vary);
+            const text = cfg ? flExport.csv(pageId, id, cfg.columns, lockedValues, vary, rows)
+              : flExport.table(tableRows(ex.querySelector('table.exp-table')), msg('csv_note', { page: pageId, n }), dec);
             const url = URL.createObjectURL(new Blob([text], { type: 'text/csv;charset=utf-8' }));
             const a = document.createElement('a');
             a.href = url; a.download = 'ruukkilabra-' + pageId + '-koe' + n + '-' + msg(scatter ? 'export_tag_noise' : 'export_tag') + '.csv';
@@ -499,6 +512,13 @@
         rows.push(row); append(row); announce();
         say(rows.length < min ? msg('exp_recorded_more', { n: rows.length, vary: varyName, left: min - rows.length }) : msg('exp_recorded_enough', { n: rows.length }));
       });
+      // an optional open task after the experiments asks the student to adjust freely (B 1038): opening its box releases
+      // every lock. The koe is disarmed, so its row is recorded again only after its own Alkutila; the table stays.
+      document.querySelectorAll('#tutki details.opt[data-type="explain"]').forEach((box) => box.addEventListener('toggle', () => {
+        if (!box.open) return;
+        Object.keys(A.params || {}).forEach((k) => A.lock(k, false));
+        if (armed) { armed = false; rec.disabled = true; status.textContent = ''; }
+      }));
       reset.addEventListener('click', () => {
         locked.forEach((k) => A.lock(k, false)); A.reset(); rows = []; armed = false; rec.disabled = true; render(); announce();   // render() also clears the stored table
         const t = ex.querySelector('.exp-export-text'); if (t) t.hidden = true;
