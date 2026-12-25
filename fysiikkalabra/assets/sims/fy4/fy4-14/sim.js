@@ -126,8 +126,8 @@ new p5((p) => {
     const jx = narrow ? 210 : 170, jy = narrow ? 170 : 112;
     jumper(P, jx, jy);
     const vx = jx + (narrow ? 120 : 100), ax = vx + (narrow ? 90 : 62);
-    vArrow(vx, jy, v, narrow ? 1.25 : 0.95, BLUE, '$\\overline{v}$', fh, 0.5);
-    if (t > 0) vArrow(ax, jy, a, narrow ? 5 : 4, ORANGE, '$\\overline{a}$', fh, 0.3);
+    vArrow(vx, jy, v, narrow ? 0.97 : 0.74, BLUE, '$\\overline{v}$', fh, 0.5);
+    if (t > 0) vArrow(ax, jy, a, narrow ? 2.5 : 2, ORANGE, '$\\overline{a}$', fh, 0.3);
     const ty = fh + 4;
     lab(__('tilannekuva'), 10, ty, 'l', fh, INKC);
     lab(`$h = ${tx(H0 - y, 0)}\\,\\text{m}$`, W - 8, ty, 'r', fh, INKC);
@@ -167,7 +167,8 @@ new p5((p) => {
   function vArrow(x, y0, val, scale, col, name, fh, eps) {                // a thin vertical arrow with an open head: positive = down (on a white edge over the sky)
     if (Math.abs(val) < eps) return;
     const dir = Math.sign(val), room = dir > 0 ? SH - 10 - y0 : y0 - fh * 2.2;
-    const L = Math.max(14, Math.min(Math.abs(val) * scale, room)), y2 = y0 + dir * L;
+    const L = Math.max(8, Math.min(Math.abs(val) * scale, room)), y2 = y0 + dir * L;
+    window.simState[name.includes('a}') ? 'aArrow' : 'vArrow'] = L / scale;   // the drawn length in units of the quantity (cut: smaller than |val|)
     p.noFill(); p.strokeJoin(p.ROUND);
     for (const [cc, w] of [[[255, 255, 255, 225], 5.2 * U], [col, 2.5 * U]]) {
       p.stroke(...cc); p.strokeWeight(w); p.line(x, y0, x, y2);

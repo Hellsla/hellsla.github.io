@@ -121,14 +121,14 @@
     "note": "changing the surface resets the run and clears the result"
   },
   {
-    "setup": "(() => { const a=window.simAdapter.params; a.pinta.input.value='kitkaton'; a.v0.input.value='1'; for (const k of ['pinta','v0']) { a[k].input.dispatchEvent(new Event('input',{bubbles:true})); a[k].input.dispatchEvent(new Event('change',{bubbles:true})); } const s=document.querySelectorAll('#sim-root select')[1]; s.value='2'; document.querySelector('#sim-root button').click(); return new Promise((res)=>{ const f=()=>{ const S=window.simState; if (S.phase==='loppu') requestAnimationFrame(()=>requestAnimationFrame(res)); else requestAnimationFrame(f); }; f(); }); })()",
+    "setup": "(() => { document.getElementById('sim-root').scrollIntoView(); const a=window.simAdapter.params; a.pinta.input.value='kitkaton'; a.v0.input.value='1'; for (const k of ['pinta','v0']) { a[k].input.dispatchEvent(new Event('input',{bubbles:true})); a[k].input.dispatchEvent(new Event('change',{bubbles:true})); } const s=document.querySelectorAll('#sim-root select')[1]; s.value='2'; document.querySelector('#sim-root button').click(); return new Promise((res)=>{ const f=()=>{ const S=window.simState; if (S.phase==='loppu') requestAnimationFrame(()=>requestAnimationFrame(res)); else requestAnimationFrame(f); }; requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(f))); }); })()",
     "expr": "(() => { const S=window.simState; return S.gtmax>=13 && S.vTip!==null && S.vTip<=596 && Math.abs(S.vArrow-22*S.v)<1e-9 ? 1 : 0 })()",
     "expected": 1,
     "tol": 0,
     "note": "frictionless 1 m/s: the 13 s run fits the time axis, the velocity arrow is proportional and inside the picture"
   },
   {
-    "setup": "(() => { const a=window.simAdapter.params; a.pinta.input.value='kitkaton'; a.v0.input.value='3'; for (const k of ['pinta','v0']) { a[k].input.dispatchEvent(new Event('input',{bubbles:true})); a[k].input.dispatchEvent(new Event('change',{bubbles:true})); } const s=document.querySelectorAll('#sim-root select')[1]; s.value='2'; document.querySelector('#sim-root button').click(); return new Promise((res)=>{ const f=()=>{ const S=window.simState; if (S.phase==='loppu') requestAnimationFrame(()=>requestAnimationFrame(res)); else requestAnimationFrame(f); }; f(); }); })()",
+    "setup": "(() => { document.getElementById('sim-root').scrollIntoView(); const a=window.simAdapter.params; a.pinta.input.value='kitkaton'; a.v0.input.value='3'; for (const k of ['pinta','v0']) { a[k].input.dispatchEvent(new Event('input',{bubbles:true})); a[k].input.dispatchEvent(new Event('change',{bubbles:true})); } const s=document.querySelectorAll('#sim-root select')[1]; s.value='2'; document.querySelector('#sim-root button').click(); return new Promise((res)=>{ const f=()=>{ const S=window.simState; if (S.phase==='loppu') requestAnimationFrame(()=>requestAnimationFrame(res)); else requestAnimationFrame(f); }; requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(f))); }); })()",
     "expr": "(() => { const S=window.simState; return S.vTip<=596 && Math.abs(S.vArrow-66)<1e-9 ? 1 : 0 })()",
     "expected": 1,
     "tol": 0,
