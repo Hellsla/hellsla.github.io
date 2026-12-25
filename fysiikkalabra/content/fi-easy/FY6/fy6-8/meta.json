@@ -26,7 +26,7 @@
     },
     {
       "term": "napajännite",
-      "explain": "Pariston napojen välinen jännite silloin, kun paristosta otetaan virtaa. Kun paristosta otetaan virtaa, se on pienempi kuin lähdejännite."
+      "explain": "Pariston napojen välinen jännite. Kun paristosta otetaan virtaa, se on pienempi kuin lähdejännite. Ilman virtaa se on yhtä suuri kuin lähdejännite."
     },
     {
       "term": "sisäinen resistanssi",

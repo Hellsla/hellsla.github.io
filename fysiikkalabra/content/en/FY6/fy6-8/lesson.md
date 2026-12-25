@@ -95,7 +95,7 @@ The voltage is $R_\text{s} I$. So $0.10\,\Omega \cdot 2.0\,\text{A} = 0.20\,\tex
 When no current is drawn from the battery, the voltage $R_\text{s} I$ across the internal resistance is zero, and the terminal voltage is equal to the source voltage. The source voltage can therefore be measured by connecting just a voltmeter to the terminals of the battery, because a good voltmeter draws only a vanishingly small current. A new AA battery gives about $1.6\,\text{V}$ this way. The source voltage of a used battery can be almost as large, but its internal resistance has grown many times over. A voltmeter alone therefore does not reveal whether a battery is still usable: only under load does its terminal voltage drop clearly.
 
 ### A car battery at starting
-The internal resistance of a car battery is very small, only hundredths of an ohm. However, the starter motor draws a current of hundreds of amperes for a moment, so the voltage $R_\text{s} I$ across the internal resistance of the battery is volts, and the terminal voltage drops clearly. The headlights are connected to the same terminals, so their voltage and power decrease for the same moment, and they dim. In the cold the chemical reactions of the battery slow down and the internal resistance grows, so the effect is stronger in frost.
+The internal resistance of a car battery is very small, only hundredths of an ohm. However, the starter motor draws a current of hundreds of amperes for a moment, so the voltage $R_\text{s} I$ across the internal resistance of the battery is several volts, and the terminal voltage drops clearly. The headlights are connected to the same terminals, so their voltage and power decrease for the same moment, and they dim. In the cold the chemical reactions of the battery slow down and the internal resistance grows, so the effect is stronger in frost.
 
 ### Short circuit
 In a **short circuit** the terminals of a battery are connected by a conductor whose resistance is almost zero. Then the terminal voltage is almost zero, and only the internal resistance limits the current. The short-circuit current is the largest current that can be obtained from a battery: for a new AA battery it is about $1.60\,\text{V} : 0.20\,\Omega = 8.0\,\text{A}$, and for a car battery over a thousand amperes. The whole power of the source is then changed into internal energy of the battery and the conductor. The conductor may become red hot, and the battery may leak or heat up dangerously; a lithium battery may even catch fire. The terminals of a battery must therefore never be connected directly with a conductor, and loose batteries are not carried in a pocket with keys or coins.
@@ -250,7 +250,7 @@ Just a voltmeter is connected to the terminals of a new AA battery, and it shows
 
 <!-- vaihe -->
 
-**Conversions.** Not needed: all the quantities are in base units, and $1\,\text{V} : 1\,\text{A} = 1\,\Omega$.
+**Conversions.** Not needed: all the quantities are in SI units, and $1\,\text{V} : 1\,\text{A} = 1\,\Omega$.
 
 <!-- vaihe -->
 
@@ -285,4 +285,4 @@ Another misconception is that the voltage of a battery is always the $1.5\,\text
 - The terminal voltage is $U = E - R_\text{s} I$: it decreases as the current grows. Without a current the terminal voltage is the source voltage.
 - With a load resistor the current is $I = E : (R + R_\text{s})$. The short-circuit current $I_\text{k} = E : R_\text{s}$ is the largest possible current, and a short circuit is dangerous.
 - The $(I, U)$ graph of a battery is a descending straight line: it meets the vertical axis at the source voltage, and its slope is $-R_\text{s}$.
-- The source voltages and the internal resistances of batteries in series are added. The source voltage of identical batteries in parallel is the same as for one, and the internal resistance is $R_{\text{s}1} : n$.
+- When batteries in series are all the same way round, their source voltages are added; the source voltage of a reversed battery is subtracted. The internal resistances are always added. The source voltage of identical batteries in parallel is the same as for one, and the internal resistance is $R_{\text{s}1} : n$.
