@@ -59,11 +59,11 @@
         {
           "text": "Noin $400$, koska toisen puoliintumisajan aikana hajoaa puolet jäljellä olevista ytimistä.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Sarjassa 1 hajoamattomia oli $792$ hetkellä $20\\,\\text{s}$ ja $399$ hetkellä $40\\,\\text{s}$. Jokaisen puoliintumisajan aikana hajoaa sama osuus jäljellä olevista. Siksi $40\\,\\text{s}$:n kohdalla jäljellä on noin neljäsosa ja $60\\,\\text{s}$:n kohdalla noin kahdeksasosa ($208$)."
+          "feedback": "Mallissa käy juuri näin. Sarjassa 1 hajoamattomia oli $792$ hetkellä $20\\,\\text{s}$ ja $399$ hetkellä $40\\,\\text{s}$. Jokaisen puoliintumisajan aikana hajoaa sama osuus jäljellä olevista. Siksi $40\\,\\text{s}$:n kohdalla jäljellä on noin neljäsosa ja $60\\,\\text{s}$:n kohdalla noin kahdeksasosa ($208$)."
         },
         {
           "text": "Ei yhtään, koska ensin hajoaa toinen puolisko ja seuraavassa puoliintumisajassa toinen.",
-          "feedback": "Mallin arvot kumoavat tämän: hetkellä $40\\,\\text{s}$ hajoamattomia oli vielä $399$. Toisen puoliintumisajan aikana hajoaa puolet *jäljellä olevista* eli noin $400$ ydintä, ei kaikkia $800$:aa. Hajoamisia tulee yhä vähemmän, koska hajoavia ytimiä on yhä vähemmän."
+          "feedback": "Mallissa käy toisin: hetkellä $40\\,\\text{s}$ hajoamattomia oli vielä $399$. Toisen puoliintumisajan aikana hajoaa puolet *jäljellä olevista* eli noin $400$ ydintä, ei kaikkia $800$:aa. Hajoamisia tulee yhä vähemmän, koska hajoavia ytimiä on yhä vähemmän."
         },
         {
           "text": "Sitä ei voi ennustaa, koska jokainen ydin hajoaa sattumanvaraisena hetkenä.",
@@ -86,19 +86,19 @@
         {
           "text": "Kummassakin noin puolet, mutta pienessä näytteessä osuus vaihtelee kokeesta toiseen enemmän.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Ytimistä $20$ hajoamatta oli $7$, $12$, $13$, $7$ ja $10$, joten osuus vaihteli välillä $0{,}35$–$0{,}65$. Ytimistä $1600$ osuus oli joka sarjassa välillä $0{,}489$–$0{,}509$. Mitä enemmän ytimiä, sitä pienempi on satunnaisuuden suhteellinen vaikutus."
+          "feedback": "Mallissa käy juuri näin. Ytimistä $20$ hajoamatta oli $7$, $12$, $13$, $7$ ja $10$, joten osuus vaihteli välillä $0{,}35$–$0{,}65$. Ytimistä $1600$ osuus oli joka sarjassa välillä $0{,}489$–$0{,}509$. Mitä enemmän ytimiä, sitä pienempi on satunnaisuuden suhteellinen vaikutus."
         },
         {
           "text": "Kummassakin on joka kerta hajoamatta tasan puolet, koska puoliintumisaika on määritelty juuri niin.",
-          "feedback": "Mallin arvot kumoavat tämän: $20$ ytimestä hajoamatta oli eri sarjoissa $7$, $12$, $13$, $7$ ja $10$. Puoliintumisaika kuvaa suuren ydinjoukon käyttäytymistä. Pienessä joukossa sattuma voi poiketa puolesta paljon."
+          "feedback": "Mallissa käy toisin: $20$ ytimestä hajoamatta oli eri sarjoissa $7$, $12$, $13$, $7$ ja $10$. Puoliintumisaika kuvaa suuren ydinjoukon käyttäytymistä. Pienessä joukossa sattuma voi poiketa puolesta paljon."
         },
         {
           "text": "Pieni näyte hajoaa nopeammin, joten siitä on joka kerta hajoamatta selvästi alle puolet.",
-          "feedback": "Mallin arvot kumoavat tämän: $20$ ytimen sarjoissa hajoamatta oli välillä alle ja välillä yli puolet ($7$, $12$, $13$ …). Jokainen ydin hajoaa samalla todennäköisyydellä riippumatta siitä, montako muuta ydintä näytteessä on. Siksi puoliintumisaika ei riipu näytteen koosta."
+          "feedback": "Mallissa käy toisin: $20$ ytimen sarjoissa hajoamatta oli välillä alle ja välillä yli puolet ($7$, $12$, $13$ …). Jokainen ydin hajoaa samalla todennäköisyydellä riippumatta siitä, montako muuta ydintä näytteessä on. Siksi puoliintumisaika ei riipu näytteen koosta."
         },
         {
           "text": "Suuri näyte hajoaa nopeammin, koska hajoavat ytimet saavat myös naapurinsa hajoamaan.",
-          "feedback": "Mallin arvot kumoavat tämän: $1600$ ytimen näytteistä hajoamatta oli puoliintumisajan kohdalla $0{,}489$–$0{,}509$ eli noin puolet, ei vähemmän. Radioaktiiviset ytimet hajoavat toisistaan riippumatta. Naapurin hajoaminen ei muuta ytimen hajoamistodennäköisyyttä."
+          "feedback": "Mallissa käy toisin: $1600$ ytimen näytteistä hajoamatta oli puoliintumisajan kohdalla $0{,}489$–$0{,}509$ eli noin puolet, ei vähemmän. Radioaktiiviset ytimet hajoavat toisistaan riippumatta. Naapurin hajoaminen ei muuta ytimen hajoamistodennäköisyyttä."
         }
       ]
     },
@@ -256,6 +256,20 @@
           "key": "frac",
           "label": "N/N₀"
         }
+      ]
+    },
+    {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Kuinka suuri näyte riittää?",
+      "prompt": "Näytteen koko vaikuttaa tulokseen. Kuinka suuri näytteen pitää olla, jotta yhden puoliintumisajan jälkeen jäljellä oleva osuus poikkeaa puolesta korkeintaan muutaman prosenttiyksikön? Suunnittele tutkimus simulaatiolla. Päätä, mitä muutat, mitä pidät samana ja kuinka monta arvontaa teet. Kokoa mallin arvot taulukkoon ja perustele vastauksesi. Kerro myös, mitä viisi arvontaa ei riitä näyttämään.",
+      "model": "Muutan ytimien määrää $N_0$. Pidän samana puoliintumisajan $20\\,\\text{s}$ ja ajan $t = 20\\,\\text{s}$. Käyn jokaisella määrällä läpi kaikki viisi sarjaa.\n\n| $N_0$ | $N$ sarjoissa 1–5 | osuus $N : N_0$ | suurin poikkeama puolesta |\n| --- | --- | --- | --- |\n| $20$ | $7$, $12$, $13$, $7$, $10$ | $0{,}35$–$0{,}65$ | $0{,}15$ |\n| $100$ | $49$, $51$, $51$, $48$, $54$ | $0{,}48$–$0{,}54$ | $0{,}04$ |\n| $400$ | $198$, $211$, $200$, $203$, $192$ | $0{,}480$–$0{,}528$ | $0{,}028$ |\n| $1600$ | $792$, $800$, $783$, $815$, $805$ | $0{,}489$–$0{,}509$ | $0{,}011$ |\n\nVaihtelu pienenee, kun ytimiä on enemmän. Näissä arvonnoissa $400$ ydintä riitti: poikkeama oli alle $3$ prosenttiyksikköä. Kun ytimiä oli $1600$, poikkeama oli noin yksi prosenttiyksikkö. Kahdellakymmenellä ytimellä poikkeama oli jopa $15$ prosenttiyksikköä. Niin pienestä näytteestä puoliintumisaikaa ei voi määrittää luotettavasti. Viisi arvontaa on vähän. Kuudes voisi poiketa enemmän. Tulos kertoo vaihtelun suuruusluokan eikä tarkkaa rajaa. Luvut ovat mallin arvoja eivätkä mittauksia.",
+      "criteria": [
+        "Olet päättänyt, mitä muutat, mitä pidät samana ja montako arvontaa teet.",
+        "Taulukossasi on mallin arvot usealla näytteen koolla.",
+        "Kerrot myös, mitä viisi arvontaa ei riitä näyttämään."
       ]
     },
     {

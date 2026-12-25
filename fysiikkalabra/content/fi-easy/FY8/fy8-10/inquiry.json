@@ -62,22 +62,22 @@
           "text": "Se kasvaa ensin jyrkästi ja on suurin keskiraskailla ytimillä. Sen jälkeen se pienenee loivasti kohti raskaimpia ytimiä.",
           "figure": "fy8-10/opt-huippu",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Deuteriumilla arvo on $1{,}112\\,\\text{MeV}$, happi-16:lla $7{,}976\\,\\text{MeV}$, rauta-56:lla $8{,}790\\,\\text{MeV}$ ja nikkeli-62:lla $8{,}795\\,\\text{MeV}$. Lyijy-208:lla arvo on kuitenkin $7{,}868\\,\\text{MeV}$ ja uraani-238:lla $7{,}570\\,\\text{MeV}$. Raskaissa ytimissä protonien sähköinen hylkiminen heikentää sidosta."
+          "feedback": "Mallissa käy juuri näin. Deuteriumilla arvo on $1{,}112\\,\\text{MeV}$, happi-16:lla $7{,}976\\,\\text{MeV}$, rauta-56:lla $8{,}790\\,\\text{MeV}$ ja nikkeli-62:lla $8{,}795\\,\\text{MeV}$. Lyijy-208:lla arvo on kuitenkin $7{,}868\\,\\text{MeV}$ ja uraani-238:lla $7{,}570\\,\\text{MeV}$. Raskaissa ytimissä protonien sähköinen hylkiminen heikentää sidosta."
         },
         {
           "text": "Se kasvaa koko ajan, koska suuremmassa ytimessä jokaista nukleonia vetää puoleensa useampi naapuri.",
           "figure": "fy8-10/opt-kasvaa",
-          "feedback": "Mallin arvot kumoavat tämän: uraani-238:lla $\\tfrac{E_\\text{B}}{A} = 7{,}570\\,\\text{MeV}$ on pienempi kuin rauta-56:lla $8{,}790\\,\\text{MeV}$. Vahva vuorovaikutus vetää vain lähinaapureita. Suuressa ytimessä naapureita ei siis tule lisää, mutta jokaista protonia hylkivät kaikki muut protonit."
+          "feedback": "Mallissa käy toisin: uraani-238:lla $\\tfrac{E_\\text{B}}{A} = 7{,}570\\,\\text{MeV}$ on pienempi kuin rauta-56:lla $8{,}790\\,\\text{MeV}$. Vahva vuorovaikutus vetää vain lähinaapureita. Suuressa ytimessä naapureita ei siis tule lisää, mutta jokaista protonia hylkivät kaikki muut protonit."
         },
         {
           "text": "Se on kaikilla ytimillä suunnilleen sama, koska kaikki nukleonit sitoo yhteen sama vahva vuorovaikutus.",
           "figure": "fy8-10/opt-vakio",
-          "feedback": "Mallin arvot kumoavat tämän: deuteriumilla arvo on $1{,}112\\,\\text{MeV}$ ja rauta-56:lla $8{,}790\\,\\text{MeV}$, eli lähes kahdeksan kertaa suurempi. Pienessä ytimessä nukleonilla on vähän naapureita, joihin se sitoutuu."
+          "feedback": "Mallissa käy toisin: deuteriumilla arvo on $1{,}112\\,\\text{MeV}$ ja rauta-56:lla $8{,}790\\,\\text{MeV}$, eli lähes kahdeksan kertaa suurempi. Pienessä ytimessä nukleonilla on vähän naapureita, joihin se sitoutuu."
         },
         {
           "text": "Se pienenee koko ajan, koska protonien sähköinen hylkiminen kasvaa ytimen kasvaessa.",
           "figure": "fy8-10/opt-laskee",
-          "feedback": "Mallin arvot kumoavat tämän: arvo kasvaa deuteriumin $1{,}112\\,\\text{MeV}$:stä rauta-56:n $8{,}790\\,\\text{MeV}$:iin. Hylkiminen alkaa hallita vasta raskailla ytimillä. Niissä arvo pienenee uraani-238:n arvoon $7{,}570\\,\\text{MeV}$."
+          "feedback": "Mallissa käy toisin: arvo kasvaa deuteriumin $1{,}112\\,\\text{MeV}$:stä rauta-56:n $8{,}790\\,\\text{MeV}$:iin. Hylkiminen alkaa hallita vasta raskailla ytimillä. Niissä arvo pienenee uraani-238:n arvoon $7{,}570\\,\\text{MeV}$."
         }
       ]
     },
@@ -96,15 +96,15 @@
         {
           "text": "Helium-4:ssä, vaikka siinä on vähemmän nukleoneja.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: helium-4:llä $\\tfrac{E_\\text{B}}{A} = 7{,}074\\,\\text{MeV}$ ja litium-7:llä vain $5{,}607\\,\\text{MeV}$. Helium-4 on poikkeuksellisen tiiviisti sidottu ydin. Siksi raskaista ytimistä lähtee alfahajoamisessa juuri helium-4-ydin."
+          "feedback": "Mallissa käy juuri näin: helium-4:llä $\\tfrac{E_\\text{B}}{A} = 7{,}074\\,\\text{MeV}$ ja litium-7:llä vain $5{,}607\\,\\text{MeV}$. Helium-4 on poikkeuksellisen tiiviisti sidottu ydin. Siksi raskaista ytimistä lähtee alfahajoamisessa juuri helium-4-ydin."
         },
         {
           "text": "Litium-7:ssä, koska siinä on enemmän nukleoneja ja jokaisella nukleonilla on enemmän naapureita.",
-          "feedback": "Mallin arvot kumoavat tämän: litium-7:llä $\\tfrac{E_\\text{B}}{A} = 5{,}607\\,\\text{MeV}$ ja helium-4:llä $7{,}074\\,\\text{MeV}$. Kevyillä ytimillä arvo ei kasva tasaisesti. Helium-4 on poikkeuksellisen tiivis, ja kuvaajassa se on piikki naapureidensa yläpuolella."
+          "feedback": "Mallissa käy toisin: litium-7:llä $\\tfrac{E_\\text{B}}{A} = 5{,}607\\,\\text{MeV}$ ja helium-4:llä $7{,}074\\,\\text{MeV}$. Kevyillä ytimillä arvo ei kasva tasaisesti. Helium-4 on poikkeuksellisen tiivis, ja kuvaajassa se on piikki naapureidensa yläpuolella."
         },
         {
           "text": "Yhtä suuri, koska kummassakin ytimessä on vain muutama nukleoni.",
-          "feedback": "Mallin arvot kumoavat tämän: helium-4:llä arvo on $7{,}074\\,\\text{MeV}$ ja litium-7:llä $5{,}607\\,\\text{MeV}$. Ero on noin $1{,}5\\,\\text{MeV}$ nukleonia kohti. Kevyiden ytimien arvot vaihtelevat paljon ytimestä toiseen."
+          "feedback": "Mallissa käy toisin: helium-4:llä arvo on $7{,}074\\,\\text{MeV}$ ja litium-7:llä $5{,}607\\,\\text{MeV}$. Ero on noin $1{,}5\\,\\text{MeV}$ nukleonia kohti. Kevyiden ytimien arvot vaihtelevat paljon ytimestä toiseen."
         }
       ]
     },

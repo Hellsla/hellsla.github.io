@@ -61,23 +61,23 @@
         {
           "text": "Aallonpituus pitenee, koska elektroni putoaa pidemmän matkan.",
           "figure": "fy8-3/opt-nousee",
-          "feedback": "Mallin arvot kumoavat tämän: $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ ja $410\\,\\text{nm}$. Ylempi lähtötaso tarkoittaa suurempaa energiaeroa. Suurempi fotonin energia tarkoittaa lyhyempää aallonpituutta, koska $\\lambda = \\tfrac{hc}{E_\\text{y} - E_\\text{a}}$."
+          "feedback": "Mallissa käy toisin: $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ ja $410\\,\\text{nm}$. Ylempi lähtötaso tarkoittaa suurempaa energiaeroa. Suurempi fotonin energia tarkoittaa lyhyempää aallonpituutta, koska $\\lambda = \\tfrac{hc}{E_\\text{y} - E_\\text{a}}$."
         },
         {
           "text": "Aallonpituus lyhenee, ja peräkkäiset aallonpituudet ovat yhä lähempänä toisiaan.",
           "figure": "fy8-3/opt-loivenee",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ ja $410\\,\\text{nm}$. Erot pienenevät ($170\\,\\text{nm}$, $52\\,\\text{nm}$, $24\\,\\text{nm}$), koska ylemmät tasot ovat yhä lähempänä toisiaan ja nollaa. Siksi viivat tihenevät kohti sarjan rajaa $365\\,\\text{nm}$."
+          "feedback": "Mallissa käy juuri näin: $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ ja $410\\,\\text{nm}$. Erot pienenevät ($170\\,\\text{nm}$, $52\\,\\text{nm}$, $24\\,\\text{nm}$), koska ylemmät tasot ovat yhä lähempänä toisiaan ja nollaa. Siksi viivat tihenevät kohti sarjan rajaa $365\\,\\text{nm}$."
         },
         {
           "text": "Aallonpituus lyhenee joka kerta yhtä paljon, koska tasot ovat tasavälein.",
           "figure": "fy8-3/opt-tasaisesti",
-          "feedback": "Mallin arvot kumoavat tämän: erot ovat $170\\,\\text{nm}$, $52\\,\\text{nm}$ ja $24\\,\\text{nm}$. Vetyatomin tasot eivät ole tasavälein. Koska $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$, tasot tihenevät ylöspäin."
+          "feedback": "Mallissa käy toisin: erot ovat $170\\,\\text{nm}$, $52\\,\\text{nm}$ ja $24\\,\\text{nm}$. Vetyatomin tasot eivät ole tasavälein. Koska $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$, tasot tihenevät ylöspäin."
         },
         {
           "text": "Aallonpituus pysyy samana, koska siirtymä päättyy aina samalle tasolle.",
           "figure": "fy8-3/opt-vaakasuora",
-          "feedback": "Mallin arvot kumoavat tämän: aallonpituus vaihtuu arvosta $656\\,\\text{nm}$ arvoon $410\\,\\text{nm}$. Fotonin energia on lähtötason ja lopputason erotus, joten se riippuu myös lähtötasosta."
+          "feedback": "Mallissa käy toisin: aallonpituus vaihtuu arvosta $656\\,\\text{nm}$ arvoon $410\\,\\text{nm}$. Fotonin energia on lähtötason ja lopputason erotus, joten se riippuu myös lähtötasosta."
         }
       ]
     },
@@ -97,19 +97,19 @@
         {
           "text": "Ultraviolettisäteilyä, koska tasojen $1$ ja $2$ energiaero on suuri.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: siirtymän $2 \\to 1$ fotonin energia on $10{,}2\\,\\text{eV}$ ja aallonpituus $122\\,\\text{nm}$. Kaikki perustilaan päättyvät siirtymät ovat ultraviolettia, ja niiden aallonpituus on alle $122\\,\\text{nm}$. Näkyvän valon fotonien energia on vain noin $1{,}7$–$3{,}3\\,\\text{eV}$."
+          "feedback": "Mallissa käy juuri näin: siirtymän $2 \\to 1$ fotonin energia on $10{,}2\\,\\text{eV}$ ja aallonpituus $122\\,\\text{nm}$. Kaikki perustilaan päättyvät siirtymät ovat ultraviolettia, ja niiden aallonpituus on alle $122\\,\\text{nm}$. Näkyvän valon fotonien energia on vain noin $1{,}7$–$3{,}3\\,\\text{eV}$."
         },
         {
           "text": "Punaista valoa, koska siirtymä on vain yhden tason mittainen, kuten siirtymä $3 \\to 2$.",
-          "feedback": "Mallin arvot kumoavat tämän: aallonpituus on $122\\,\\text{nm}$ eli ultraviolettia. Ratkaisevaa ei ole tasojen numeroiden ero vaan energiaero: $E_2 - E_1 = 10{,}2\\,\\text{eV}$, kun taas $E_3 - E_2 = 1{,}89\\,\\text{eV}$. Alimmat tasot ovat kaukana toisistaan."
+          "feedback": "Mallissa käy toisin: aallonpituus on $122\\,\\text{nm}$ eli ultraviolettia. Ratkaisevaa ei ole tasojen numeroiden ero vaan energiaero: $E_2 - E_1 = 10{,}2\\,\\text{eV}$, kun taas $E_3 - E_2 = 1{,}89\\,\\text{eV}$. Alimmat tasot ovat kaukana toisistaan."
         },
         {
           "text": "Infrapunasäteilyä, koska perustila on alin taso ja siellä energiaa on vähiten.",
-          "feedback": "Mallin arvot kumoavat tämän: aallonpituus on $122\\,\\text{nm}$ eli ultraviolettia. Fotonin energia ei ole yhden tason energia vaan tasojen erotus. Tasojen $1$ ja $2$ erotus $10{,}2\\,\\text{eV}$ on suuri."
+          "feedback": "Mallissa käy toisin: aallonpituus on $122\\,\\text{nm}$ eli ultraviolettia. Fotonin energia ei ole yhden tason energia vaan tasojen erotus. Tasojen $1$ ja $2$ erotus $10{,}2\\,\\text{eV}$ on suuri."
         },
         {
           "text": "Ei mitään säteilyä, koska perustilassa elektroni on pysähtynyt.",
-          "feedback": "Mallin arvot kumoavat tämän: siirtymässä syntyy fotoni, jonka energia on $10{,}2\\,\\text{eV}$. Säteily syntyy siirtymästä, ei siitä, mitä perustilassa tapahtuu. Kun atomi putoaa perustilaan, se menettää energiaa, ja fotoni vie sen mukanaan."
+          "feedback": "Mallissa käy toisin: siirtymässä syntyy fotoni, jonka energia on $10{,}2\\,\\text{eV}$. Säteily syntyy siirtymästä, ei siitä, mitä perustilassa tapahtuu. Kun atomi putoaa perustilaan, se menettää energiaa, ja fotoni vie sen mukanaan."
         }
       ]
     },
@@ -127,20 +127,20 @@
       "choices": [
         {
           "text": "Fotoni absorboituu, elektroni siirtyy tasolle $n = 2$ ja ylimääräinen $0{,}8\\,\\text{eV}$ jää atomille liike-energiaksi.",
-          "feedback": "Mallin arvot kumoavat tämän: fotoni $11{,}00\\,\\text{eV}$ menee läpi, ja fotonit $10{,}20\\,\\text{eV}$ ja $12{,}10\\,\\text{eV}$ absorboituvat. Atomi voi ottaa fotonin vain kokonaan. Fotonin energian täytyy olla täsmälleen tasojen erotus. Sidotulle elektronille ei voi jättää ylimääräistä energiaa."
+          "feedback": "Mallissa käy toisin: fotoni $11{,}00\\,\\text{eV}$ menee läpi, ja fotonit $10{,}20\\,\\text{eV}$ ja $12{,}10\\,\\text{eV}$ absorboituvat. Atomi voi ottaa fotonin vain kokonaan. Fotonin energian täytyy olla täsmälleen tasojen erotus. Sidotulle elektronille ei voi jättää ylimääräistä energiaa."
         },
         {
           "text": "Fotoni ei absorboidu vaan menee atomin ohi, koska sen energia ei ole minkään tasoparin erotus.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: fotonit $10{,}20\\,\\text{eV}$ ja $12{,}10\\,\\text{eV}$ absorboituvat, fotoni $11{,}00\\,\\text{eV}$ menee läpi ja fotoni $14{,}00\\,\\text{eV}$ ionisoi atomin. Sidotun elektronin energia voi olla vain jokin energiatasoista. Fotoni absorboituu siis vain, jos sen energia vie elektronin täsmälleen jollekin tasolle."
+          "feedback": "Mallissa käy juuri näin: fotonit $10{,}20\\,\\text{eV}$ ja $12{,}10\\,\\text{eV}$ absorboituvat, fotoni $11{,}00\\,\\text{eV}$ menee läpi ja fotoni $14{,}00\\,\\text{eV}$ ionisoi atomin. Sidotun elektronin energia voi olla vain jokin energiatasoista. Fotoni absorboituu siis vain, jos sen energia vie elektronin täsmälleen jollekin tasolle."
         },
         {
           "text": "Fotoni absorboituu ja nostaa elektronin tasojen $2$ ja $3$ väliin.",
-          "feedback": "Mallin arvot kumoavat tämän: fotoni $11{,}00\\,\\text{eV}$ menee läpi. Tasojen välissä ei ole sallittuja tiloja. Vetyatomin energia voi olla vain $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$."
+          "feedback": "Mallissa käy toisin: fotoni $11{,}00\\,\\text{eV}$ menee läpi. Tasojen välissä ei ole sallittuja tiloja. Vetyatomin energia voi olla vain $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$."
         },
         {
           "text": "Fotoni ionisoi atomin, koska sen energia on suurempi kuin ensimmäiseen viritystilaan tarvittava energia.",
-          "feedback": "Mallin arvot kumoavat tämän: ionisaatio alkaa vasta energiasta $13{,}6\\,\\text{eV}$, ja fotoni $14{,}00\\,\\text{eV}$ ionisoi. Fotoni $11{,}00\\,\\text{eV}$ menee läpi."
+          "feedback": "Mallissa käy toisin: ionisaatio alkaa vasta energiasta $13{,}6\\,\\text{eV}$, ja fotoni $14{,}00\\,\\text{eV}$ ionisoi. Fotoni $11{,}00\\,\\text{eV}$ menee läpi."
         }
       ]
     },

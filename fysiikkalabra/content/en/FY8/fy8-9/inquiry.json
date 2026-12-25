@@ -59,11 +59,11 @@
         {
           "text": "About $400$, because during the second half-life half of the remaining nuclei decay.",
           "correct": true,
-          "feedback": "The values of the model support this: in series 1 there were $792$ undecayed nuclei at $20\\,\\text{s}$ and $399$ at $40\\,\\text{s}$. During every half-life the same fraction of the remaining nuclei decays, so at $40\\,\\text{s}$ about a quarter is left and at $60\\,\\text{s}$ about an eighth ($208$)."
+          "feedback": "In the model this is exactly what happens: in series 1 there were $792$ undecayed nuclei at $20\\,\\text{s}$ and $399$ at $40\\,\\text{s}$. During every half-life the same fraction of the remaining nuclei decays, so at $40\\,\\text{s}$ about a quarter is left and at $60\\,\\text{s}$ about an eighth ($208$)."
         },
         {
           "text": "None, because first one half decays and in the next half-life the other.",
-          "feedback": "The values of the model refute this: at $40\\,\\text{s}$ there were still $399$ undecayed nuclei. During the second half-life half of the *remaining* nuclei decay, that is, about $400$ nuclei, not all $800$. There are fewer and fewer decays, because there are fewer and fewer nuclei that can decay."
+          "feedback": "In the model it goes differently: at $40\\,\\text{s}$ there were still $399$ undecayed nuclei. During the second half-life half of the *remaining* nuclei decay, that is, about $400$ nuclei, not all $800$. There are fewer and fewer decays, because there are fewer and fewer nuclei that can decay."
         },
         {
           "text": "It cannot be predicted, because every nucleus decays at a random moment.",
@@ -86,19 +86,19 @@
         {
           "text": "In both about a half, but in the small sample the fraction varies more from one experiment to another.",
           "correct": true,
-          "feedback": "The values of the model support this: of $20$ nuclei the undecayed numbers were $7$, $12$, $13$, $7$ and $10$, so the fraction varied between $0.35$ and $0.65$. Of $1600$ nuclei the fraction was in every series between $0.489$ and $0.509$. The more nuclei, the smaller the relative effect of randomness."
+          "feedback": "In the model this is exactly what happens: of $20$ nuclei the undecayed numbers were $7$, $12$, $13$, $7$ and $10$, so the fraction varied between $0.35$ and $0.65$. Of $1600$ nuclei the fraction was in every series between $0.489$ and $0.509$. The more nuclei, the smaller the relative effect of randomness."
         },
         {
           "text": "In both exactly a half is undecayed every time, because the half-life is defined exactly like that.",
-          "feedback": "The values of the model refute this: of $20$ nuclei the undecayed numbers in different series were $7$, $12$, $13$, $7$ and $10$. The half-life describes the behaviour of a large group of nuclei. In a small group chance can deviate from a half by a lot."
+          "feedback": "In the model it goes differently: of $20$ nuclei the undecayed numbers in different series were $7$, $12$, $13$, $7$ and $10$. The half-life describes the behaviour of a large group of nuclei. In a small group chance can deviate from a half by a lot."
         },
         {
           "text": "The small sample decays faster, so clearly less than a half is undecayed every time.",
-          "feedback": "The values of the model refute this: in the series of $20$ nuclei the undecayed number was sometimes below and sometimes above a half ($7$, $12$, $13$ …). Every nucleus decays with the same probability regardless of how many other nuclei there are in the sample, so the half-life does not depend on the size of the sample."
+          "feedback": "In the model it goes differently: in the series of $20$ nuclei the undecayed number was sometimes below and sometimes above a half ($7$, $12$, $13$ …). Every nucleus decays with the same probability regardless of how many other nuclei there are in the sample, so the half-life does not depend on the size of the sample."
         },
         {
           "text": "The large sample decays faster, because the decaying nuclei make their neighbours decay too.",
-          "feedback": "The values of the model refute this: of the samples of $1600$ nuclei the undecayed fraction at one half-life was $0.489$–$0.509$, that is, about a half, not less. Radioactive nuclei decay independently of each other: the decay of a neighbour does not change the probability of a nucleus decaying."
+          "feedback": "In the model it goes differently: of the samples of $1600$ nuclei the undecayed fraction at one half-life was $0.489$–$0.509$, that is, about a half, not less. Radioactive nuclei decay independently of each other: the decay of a neighbour does not change the probability of a nucleus decaying."
         }
       ]
     },
@@ -256,6 +256,20 @@
           "key": "frac",
           "label": "N/N₀"
         }
+      ]
+    },
+    {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "How large a sample is enough?",
+      "prompt": "How large must a sample be for the fraction left after one half-life to differ from one half by at most a few percentage points? Plan an investigation with the simulation: decide what you change, what you keep constant and how many random draws you make. Collect the values of the model in a table and justify your answer. Also say what five draws are not enough to show.",
+      "model": "I change the number of nuclei $N_0$ and keep the half-life $20\\,\\text{s}$ and the time $t = 20\\,\\text{s}$ constant. For each number I go through all five series.\n\n| $N_0$ | $N$ in series 1–5 | fraction $N : N_0$ | largest difference from one half |\n| --- | --- | --- | --- |\n| $20$ | $7$, $12$, $13$, $7$, $10$ | $0.35$–$0.65$ | $0.15$ |\n| $100$ | $49$, $51$, $51$, $48$, $54$ | $0.48$–$0.54$ | $0.04$ |\n| $400$ | $198$, $211$, $200$, $203$, $192$ | $0.480$–$0.528$ | $0.028$ |\n| $1600$ | $792$, $800$, $783$, $815$, $805$ | $0.489$–$0.509$ | $0.011$ |\n\nThe variation decreases when there are more nuclei. In these draws $400$ nuclei were enough for the difference to be less than $3$ percentage points, and with $1600$ nuclei it was about one percentage point. With twenty nuclei the difference was as large as $15$ percentage points, so the half-life cannot be determined reliably from such a small sample. Five draws are few: a sixth one could differ more, so the result tells the order of magnitude of the variation and not an exact limit. The numbers are values of the model, not measurements.",
+      "criteria": [
+        "The variable, the constants and the number of draws have been decided.",
+        "The table has values of the model for several sample sizes.",
+        "The conclusion also says what five draws are not enough to show."
       ]
     },
     {

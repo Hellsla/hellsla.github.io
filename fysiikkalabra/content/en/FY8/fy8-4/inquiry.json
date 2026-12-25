@@ -59,16 +59,16 @@
       "choices": [
         {
           "text": "The share increases, because the photons now have two routes to the same point.",
-          "feedback": "The values of the model refute this: with one slit, $43$ photons out of $1000$ ($4.3\\,\\%$) hit the counting interval, with two slits only $3$ ($0.3\\,\\%$). Even the bullet model would not give an increase: when the same number of photons is sent, the distribution would be the sum of two one-slit patterns, and the share would stay the same as with one slit. At $x_0 = 1.0\\,\\text{mm}$ the waves from the two slits weaken each other."
+          "feedback": "In the model it goes differently: with one slit, $43$ photons out of $1000$ ($4.3\\,\\%$) hit the counting interval, with two slits only $3$ ($0.3\\,\\%$). Even the bullet model would not give an increase: when the same number of photons is sent, the distribution would be the sum of two one-slit patterns, and the share would stay the same as with one slit. At $x_0 = 1.0\\,\\text{mm}$ the waves from the two slits weaken each other."
         },
         {
           "text": "The share stays the same, because each photon passes through only one slit.",
-          "feedback": "The values of the model refute this: the share fell from $4.3\\,\\%$ to $0.3\\,\\%$ when the second slit was opened. So for every photon it matters that both slits are open: its wave passes through both slits and weakens at this point."
+          "feedback": "In the model it goes differently: the share fell from $4.3\\,\\%$ to $0.3\\,\\%$ when the second slit was opened. So for every photon it matters that both slits are open: its wave passes through both slits and weakens at this point."
         },
         {
           "text": "The share decreases to almost zero, because the waves from the two slits weaken each other.",
           "correct": true,
-          "feedback": "The values of the model support this: with one slit, $43$ photons out of $1000$ ($4.3\\,\\%$) hit the counting interval, with two slits $3$ ($0.3\\,\\%$). The point $x_0 = 1.0\\,\\text{mm}$ is a dark fringe: the path difference of the slits there is half a wavelength. Opening the second slit reduces the hits, which the bullet model does not explain."
+          "feedback": "In the model this is exactly what happens: with one slit, $43$ photons out of $1000$ ($4.3\\,\\%$) hit the counting interval, with two slits $3$ ($0.3\\,\\%$). The point $x_0 = 1.0\\,\\text{mm}$ is a dark fringe: the path difference of the slits there is half a wavelength. Opening the second slit reduces the hits, which the bullet model does not explain."
         }
       ]
     },
@@ -88,23 +88,23 @@
         {
           "text": "The fringes stay as they were, because the detector only observes the electron.",
           "figure": "fy8-4/opt-raidat",
-          "feedback": "The values of the model refute this: when the path was measured, $43$ electrons out of $1000$ hit the counting interval $x_0 = 1.0\\,\\text{mm}$, whereas without the measurement $3$ did. The dark fringe disappeared. When the path is known, the waves from the two slits no longer interfere."
+          "feedback": "In the model it goes differently: when the path was measured, $43$ electrons out of $1000$ hit the counting interval $x_0 = 1.0\\,\\text{mm}$, whereas without the measurement $3$ did. The dark fringe disappeared. When the path is known, the waves from the two slits no longer interfere."
         },
         {
           "text": "The fringes disappear, and the hits are distributed like the sum of two one-slit patterns.",
           "figure": "fy8-4/opt-leveahuippu",
           "correct": true,
-          "feedback": "The values of the model support this: when the path was measured, $43$ electrons out of $1000$ ($4.3\\,\\%$) hit the counting interval, as with one slit, and without the measurement $3$ ($0.3\\,\\%$). When it is known through which slit the electron passed, there is no interference."
+          "feedback": "In the model this is exactly what happens: when the path was measured, $43$ electrons out of $1000$ ($4.3\\,\\%$) hit the counting interval, as with one slit, and without the measurement $3$ ($0.3\\,\\%$). When it is known through which slit the electron passed, there is no interference."
         },
         {
           "text": "The hits pile up in two narrow lines at the positions of the slits on the screen.",
           "figure": "fy8-4/opt-kaksiviivaa",
-          "feedback": "The values of the model refute this: the distribution is a single wide peak, as in the one-slit pattern, and $43$ electrons out of $1000$ hit the counting interval $x_0 = 1.0\\,\\text{mm}$. A narrow slit spreads the wave over a wide area, so sharp shadows of the slits do not form."
+          "feedback": "In the model it goes differently: the distribution is a single wide peak, as in the one-slit pattern, and $43$ electrons out of $1000$ hit the counting interval $x_0 = 1.0\\,\\text{mm}$. A narrow slit spreads the wave over a wide area, so sharp shadows of the slits do not form."
         },
         {
           "text": "The fringes become fainter but stay visible, because the detector disturbs the electrons only a little.",
           "figure": "fy8-4/opt-matalaraidat",
-          "feedback": "The values of the model refute this: if the fringes only became fainter, clearly fewer electrons than at a bright fringe would still hit the dark fringe ($x_0 = 1.0\\,\\text{mm}$). When the path was measured, $43$ electrons out of $1000$ hit the counting interval, as in the one-slit pattern, and the dark fringe was gone. When the path is known, there is no interference at all."
+          "feedback": "In the model it goes differently: if the fringes only became fainter, clearly fewer electrons than at a bright fringe would still hit the dark fringe ($x_0 = 1.0\\,\\text{mm}$). When the path was measured, $43$ electrons out of $1000$ hit the counting interval, as in the one-slit pattern, and the dark fringe was gone. When the path is known, there is no interference at all."
         }
       ]
     },

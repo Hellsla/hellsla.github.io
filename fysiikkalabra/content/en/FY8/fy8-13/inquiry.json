@@ -56,11 +56,11 @@
         {
           "text": "About $10\\,\\mu\\text{Sv/h}$, because the radiation is spread over four times the area.",
           "correct": true,
-          "feedback": "The values of the model support this: at $1.0\\,\\text{m}$ $40.0\\,\\mu\\text{Sv/h}$, at $2.0\\,\\text{m}$ $10.0\\,\\mu\\text{Sv/h}$ and at $4.0\\,\\text{m}$ $2.50\\,\\mu\\text{Sv/h}$. When the distance doubles, the dose rate falls to a quarter."
+          "feedback": "In the model this is exactly what happens: at $1.0\\,\\text{m}$ $40.0\\,\\mu\\text{Sv/h}$, at $2.0\\,\\text{m}$ $10.0\\,\\mu\\text{Sv/h}$ and at $4.0\\,\\text{m}$ $2.50\\,\\mu\\text{Sv/h}$. When the distance doubles, the dose rate falls to a quarter."
         },
         {
           "text": "About $20\\,\\mu\\text{Sv/h}$, because double the distance halves the radiation hitting the meter.",
-          "feedback": "The values of the model refute this: at $2.0\\,\\text{m}$ the meter showed $10.0\\,\\mu\\text{Sv/h}$, not $20\\,\\mu\\text{Sv/h}$. Radiation spreads in every direction, so it is spread over the surface of a sphere whose area grows as the square of the distance: at double the distance the area is four times as large."
+          "feedback": "In the model it goes differently: at $2.0\\,\\text{m}$ the meter showed $10.0\\,\\mu\\text{Sv/h}$, not $20\\,\\mu\\text{Sv/h}$. Radiation spreads in every direction, so it is spread over the surface of a sphere whose area grows as the square of the distance: at double the distance the area is four times as large."
         },
         {
           "text": "Still about $40\\,\\mu\\text{Sv/h}$, because air hardly attenuates gamma radiation.",
@@ -83,15 +83,15 @@
         {
           "text": "About $10\\,\\mu\\text{Sv/h}$, because the second layer halves the radiation that got through the first.",
           "correct": true,
-          "feedback": "The values of the model support this: $0$, $6$, $12$ and $18\\,\\text{mm}$ of lead gave $40.0$, $20.0$, $10.0$ and $5.00\\,\\mu\\text{Sv/h}$. Every $6\\,\\text{mm}$ layer attenuates the same fraction of the radiation arriving at it, that is, halves it."
+          "feedback": "In the model this is exactly what happens: $0$, $6$, $12$ and $18\\,\\text{mm}$ of lead gave $40.0$, $20.0$, $10.0$ and $5.00\\,\\mu\\text{Sv/h}$. Every $6\\,\\text{mm}$ layer attenuates the same fraction of the radiation arriving at it, that is, halves it."
         },
         {
           "text": "Nothing, because two halves stop all the radiation.",
-          "feedback": "The values of the model refute this: behind $12\\,\\text{mm}$ the meter showed $10.0\\,\\mu\\text{Sv/h}$, and even behind $30\\,\\text{mm}$ $1.25\\,\\mu\\text{Sv/h}$. Every layer attenuates half of the radiation *arriving at it*, so the radiation weakens but does not end completely."
+          "feedback": "In the model it goes differently: behind $12\\,\\text{mm}$ the meter showed $10.0\\,\\mu\\text{Sv/h}$, and even behind $30\\,\\text{mm}$ $1.25\\,\\mu\\text{Sv/h}$. Every layer attenuates half of the radiation *arriving at it*, so the radiation weakens but does not end completely."
         },
         {
           "text": "Still about $20\\,\\mu\\text{Sv/h}$, because the first layer has already stopped the weak photons and the rest go through the lead.",
-          "feedback": "The values of the model refute this: behind $12\\,\\text{mm}$ the dose rate was $10.0\\,\\mu\\text{Sv/h}$, half of the value at $6\\,\\text{mm}$. Photons of the same energy are absorbed at random, so every layer attenuates the same fraction of those that arrive at it."
+          "feedback": "In the model it goes differently: behind $12\\,\\text{mm}$ the dose rate was $10.0\\,\\mu\\text{Sv/h}$, half of the value at $6\\,\\text{mm}$. Photons of the same energy are absorbed at random, so every layer attenuates the same fraction of those that arrive at it."
         }
       ]
     },
@@ -132,7 +132,7 @@
       "type": "sim",
       "text": "A gamma source is in a lead container. Move the radiation meter, add lead between the source and the meter and let the time spent run. Follow the dose rate $\\dot{H}$ and the accumulating dose $H$.",
       "howto": "*Distance* moves the meter to $1.0$–$4.0\\,\\text{m}$ from the source in steps of $0.5\\,\\text{m}$, and *Lead* sets the thickness of the lead plate to $0$–$30\\,\\text{mm}$. *Start time* runs the time spent from $0$ to $60\\,\\text{min}$, and *Pause* stops it; the time can also be moved with the slider. In the picture photons fly from the source as orange dots. A photon absorbed in the lead flashes in the lead, and one that hits the window of the meter makes the window flash. Above the meter is the dose rate it shows. *Speed* changes only the pace of the time and the flight of the photons.",
-      "model": "The source is a point-like model source of gamma radiation whose dose rate is $40.0\\,\\mu\\text{Sv/h}$ at a distance of $1.0\\,\\text{m}$ without a shield. The half-value thickness of lead in the model is $d_{1/2} = 6.0\\,\\text{mm}$. The model assumes that the air does not attenuate the radiation and that no photons scattered in the lead get through. Background radiation is not included. The photons in the picture illustrate the model, but the readings are calculated: they are values of the model, not measurements.",
+      "model": "The source is a point-like model source of gamma radiation whose dose rate is $40.0\\,\\mu\\text{Sv/h}$ at a distance of $1.0\\,\\text{m}$ without a shield. The half-value thickness of lead in the model is $d_{1/2} = 6.0\\,\\text{mm}$. The model assumes that the air does not attenuate the radiation and that no photons scattered in the lead get through. Background radiation is not included. The photons in the picture illustrate the model, but the readings are calculated: they are values of the model, not measurements. The picture is two-dimensional, so the number of photons hitting the meter decreases more slowly in the picture than in reality.",
       "calc": "Photons leave the source evenly in all directions. At distance $r$ they are spread over a sphere of area $4\\pi r^2$, so the fraction $\\tfrac{A}{4\\pi r^2}$ hits the window of the meter, where $A$ is the area of the window. The dose rate without a shield is therefore $\\dot{H} = 40.0\\,\\mu\\text{Sv/h} \\cdot \\left(\\tfrac{1\\,\\text{m}}{r}\\right)^2$. Lead lets through the fraction $\\left(\\tfrac{1}{2}\\right)^{d/6.0\\,\\text{mm}}$, which is shown in the readings as a percentage. The dose is $H = \\dot{H} t$ when the time is converted to hours: $1\\,\\text{min} = \\tfrac{1}{60}\\,\\text{h}$."
     },
     {

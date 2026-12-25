@@ -85,15 +85,15 @@
         {
           "text": "Kymmeniä, koska vain osa janoista kulkee kasvaimen kautta ja muut janat leikkaavat toisiaan satunnaisissa kohdissa.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $10$ koinsidenssin jälkeen kirkkain kohta oli noin $4{,}1\\,\\text{cm}$:n ja $20$:n jälkeen $1{,}0\\,\\text{cm}$:n päässä kasvaimesta, $50$:n jälkeen $1{,}0\\,\\text{cm}$:n ja $200$:n jälkeen $0\\,\\text{cm}$:n päässä. Suurillakin $N$:n arvoilla kasvaimen kautta kulki vain hieman yli neljäsosa janoista ($N = 2000$: $28\\,\\%$). Kun $N$ oli $200$, osuus oli $32\\,\\%$. Pienillä $N$:n arvoilla tulos vaihtelee sattumalta: toisessa arvontajärjestyksessä kirkkain kohta voisi osua kasvaimeen jo $20$:llä tai vasta noin $100$:lla koinsidenssilla."
+          "feedback": "Mallissa käy juuri näin: $10$ koinsidenssin jälkeen kirkkain kohta oli noin $4{,}1\\,\\text{cm}$:n ja $20$:n jälkeen $1{,}0\\,\\text{cm}$:n päässä kasvaimesta, $50$:n jälkeen $1{,}0\\,\\text{cm}$:n ja $200$:n jälkeen $0\\,\\text{cm}$:n päässä. Suurillakin $N$:n arvoilla kasvaimen kautta kulki vain hieman yli neljäsosa janoista ($N = 2000$: $28\\,\\%$). Kun $N$ oli $200$, osuus oli $32\\,\\%$. Pienillä $N$:n arvoilla tulos vaihtelee sattumalta: toisessa arvontajärjestyksessä kirkkain kohta voisi osua kasvaimeen jo $20$:llä tai vasta noin $100$:lla koinsidenssilla."
         },
         {
           "text": "Kaksi riittää, koska kaksi janaa leikkaa toisensa yhdessä pisteessä.",
-          "feedback": "Mallin arvot kumoavat tämän: vielä $10$ koinsidenssin jälkeen kirkkain kohta oli $4{,}1\\,\\text{cm}$:n päässä kasvaimesta. Merkkiainetta on koko kehossa, joten suurin osa janoista ei kulje kasvaimen kautta, ja niiden satunnaiset leikkauskohdat hukuttavat kasvaimen, kunnes janoja on kymmeniä."
+          "feedback": "Mallissa käy toisin: vielä $10$ koinsidenssin jälkeen kirkkain kohta oli $4{,}1\\,\\text{cm}$:n päässä kasvaimesta. Merkkiainetta on koko kehossa, joten suurin osa janoista ei kulje kasvaimen kautta, ja niiden satunnaiset leikkauskohdat hukuttavat kasvaimen, kunnes janoja on kymmeniä."
         },
         {
           "text": "Yksi riittää, koska jana kulkee aina sen kohdan kautta, johon merkkiainetta on kertynyt eniten.",
-          "feedback": "Mallin arvot kumoavat tämän: kasvaimen kautta kulki suurillakin $N$:n arvoilla vain hieman yli neljäsosa janoista ($N = 2000$: $28\\,\\%$), ja $10$ koinsidenssin jälkeen kirkkain kohta oli noin $4{,}1\\,\\text{cm}$:n päässä kasvaimesta. Yksi jana alkaa siitä kohdasta, jossa yksittäinen ydin sattui hajoamaan, ja se voi olla missä tahansa kehossa."
+          "feedback": "Mallissa käy toisin: kasvaimen kautta kulki suurillakin $N$:n arvoilla vain hieman yli neljäsosa janoista ($N = 2000$: $28\\,\\%$), ja $10$ koinsidenssin jälkeen kirkkain kohta oli noin $4{,}1\\,\\text{cm}$:n päässä kasvaimesta. Yksi jana alkaa siitä kohdasta, jossa yksittäinen ydin sattui hajoamaan, ja se voi olla missä tahansa kehossa."
         }
       ]
     },

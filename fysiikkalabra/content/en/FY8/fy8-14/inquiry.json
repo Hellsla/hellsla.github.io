@@ -85,15 +85,15 @@
         {
           "text": "Tens, because only some of the segments pass through the tumour and the other segments intersect each other at random places.",
           "correct": true,
-          "feedback": "The values of the model support this: after $10$ coincidences the brightest spot was about $4.1\\,\\text{cm}$ from the tumour, after $20$ it was $1.0\\,\\text{cm}$, after $50$ $1.0\\,\\text{cm}$ and after $200$ it was $0\\,\\text{cm}$ away. Even with large values of $N$ only a little over a quarter of the segments passed through the tumour ($N = 2000$: $28\\,\\%$). When $N$ was $200$, the share was $32\\,\\%$. With small values of $N$ the result varies by chance: with a different random order, the brightest spot could fall on the tumour already at $20$ or only at about $100$ coincidences."
+          "feedback": "In the model this is exactly what happens: after $10$ coincidences the brightest spot was about $4.1\\,\\text{cm}$ from the tumour, after $20$ it was $1.0\\,\\text{cm}$, after $50$ $1.0\\,\\text{cm}$ and after $200$ it was $0\\,\\text{cm}$ away. Even with large values of $N$ only a little over a quarter of the segments passed through the tumour ($N = 2000$: $28\\,\\%$). When $N$ was $200$, the share was $32\\,\\%$. With small values of $N$ the result varies by chance: with a different random order, the brightest spot could fall on the tumour already at $20$ or only at about $100$ coincidences."
         },
         {
           "text": "Two are enough, because two segments intersect at one point.",
-          "feedback": "The values of the model refute this: even after $10$ coincidences the brightest spot was $4.1\\,\\text{cm}$ from the tumour. There is tracer in the whole body, so most of the segments do not pass through the tumour, and their random intersections drown the tumour until there are tens of segments."
+          "feedback": "In the model it goes differently: even after $10$ coincidences the brightest spot was $4.1\\,\\text{cm}$ from the tumour. There is tracer in the whole body, so most of the segments do not pass through the tumour, and their random intersections drown the tumour until there are tens of segments."
         },
         {
           "text": "One is enough, because a segment always passes through the place where the most tracer has accumulated.",
-          "feedback": "The values of the model refute this: even with large values of $N$ only a little over a quarter of the segments passed through the tumour ($N = 2000$: $28\\,\\%$), and after $10$ coincidences the brightest spot was about $4.1\\,\\text{cm}$ from the tumour. A segment starts from the place where a single nucleus happened to decay, and that can be anywhere in the body."
+          "feedback": "In the model it goes differently: even with large values of $N$ only a little over a quarter of the segments passed through the tumour ($N = 2000$: $28\\,\\%$), and after $10$ coincidences the brightest spot was about $4.1\\,\\text{cm}$ from the tumour. A segment starts from the place where a single nucleus happened to decay, and that can be anywhere in the body."
         }
       ]
     },

@@ -61,12 +61,12 @@
           "text": "The wavelength gets shorter, and the gaps between successive lines get smaller.",
           "figure": "fy8-2/opt-loivenee",
           "correct": true,
-          "feedback": "The values of the model support this: $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ and $410\\,\\text{nm}$. The gaps are $170\\,\\text{nm}$, $52\\,\\text{nm}$ and $24\\,\\text{nm}$. A higher starting level gives a greater energy difference and therefore a shorter wavelength, but because the highest levels are close together, the energy difference grows less and less, and the lines crowd together near the violet end."
+          "feedback": "In the model this is exactly what happens: $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ and $410\\,\\text{nm}$. The gaps are $170\\,\\text{nm}$, $52\\,\\text{nm}$ and $24\\,\\text{nm}$. A higher starting level gives a greater energy difference and therefore a shorter wavelength, but because the highest levels are close together, the energy difference grows less and less, and the lines crowd together near the violet end."
         },
         {
           "text": "The wavelength gets longer, because the electron falls a longer distance.",
           "figure": "fy8-2/opt-nousee",
-          "feedback": "The values of the model refute this: the wavelengths get shorter, $656\\,\\text{nm}$ → $486\\,\\text{nm}$ → $434\\,\\text{nm}$ → $410\\,\\text{nm}$. A greater energy difference $E_\\text{u} - E_\\text{l}$ means a greater photon energy $\\tfrac{hc}{\\lambda}$ and therefore a *shorter* wavelength."
+          "feedback": "In the model it goes differently: the wavelengths get shorter, $656\\,\\text{nm}$ → $486\\,\\text{nm}$ → $434\\,\\text{nm}$ → $410\\,\\text{nm}$. A greater energy difference $E_\\text{u} - E_\\text{l}$ means a greater photon energy $\\tfrac{hc}{\\lambda}$ and therefore a *shorter* wavelength."
         },
         {
           "text": "The wavelength gets shorter in equal steps, because the starting level rises by one each time.",
@@ -76,7 +76,7 @@
         {
           "text": "The wavelength stays the same, because all the transitions end at the same level.",
           "figure": "fy8-2/opt-vaakasuora",
-          "feedback": "The values of the model refute this: there are four lines at different wavelengths. The energy of a photon is the difference between *two* levels, so the starting level affects it just as much as the final level."
+          "feedback": "In the model it goes differently: there are four lines at different wavelengths. The energy of a photon is the difference between *two* levels, so the starting level affects it just as much as the final level."
         }
       ]
     },
@@ -95,19 +95,19 @@
         {
           "text": "Only in the ultraviolet range; there are no dark lines in the visible range.",
           "correct": true,
-          "feedback": "The values of the model support this: transitions from level $1$ to levels $2$–$6$ require photons of $122\\,\\text{nm}$, $103\\,\\text{nm}$, $97\\,\\text{nm}$, $95\\,\\text{nm}$ and $94\\,\\text{nm}$. The nearest level is $10.2\\,\\text{eV}$ above the ground state, but the energy of photons of visible light is only about $1.7$–$3.3\\,\\text{eV}$. Therefore cold hydrogen gas is transparent to visible light."
+          "feedback": "In the model this is exactly what happens: transitions from level $1$ to levels $2$–$6$ require photons of $122\\,\\text{nm}$, $103\\,\\text{nm}$, $97\\,\\text{nm}$, $95\\,\\text{nm}$ and $94\\,\\text{nm}$. The nearest level is $10.2\\,\\text{eV}$ above the ground state, but the energy of photons of visible light is only about $1.7$–$3.3\\,\\text{eV}$. Therefore cold hydrogen gas is transparent to visible light."
         },
         {
           "text": "In the same places as the four visible bright lines of hot hydrogen gas.",
-          "feedback": "The values of the model refute this: the visible lines are formed in transitions to level $n = 2$, and the corresponding photons can be absorbed only by an atom that is already at level $2$. Absorptions starting from the ground state require ultraviolet, $94$–$122\\,\\text{nm}$. The dark visible lines of hydrogen are formed only in a gas so hot, such as the atmospheres of stars, that some of the atoms are at level $2$ already."
+          "feedback": "In the model it goes differently: the visible lines are formed in transitions to level $n = 2$, and the corresponding photons can be absorbed only by an atom that is already at level $2$. Absorptions starting from the ground state require ultraviolet, $94$–$122\\,\\text{nm}$. The dark visible lines of hydrogen are formed only in a gas so hot, such as the atmospheres of stars, that some of the atoms are at level $2$ already."
         },
         {
           "text": "Nowhere, because the spectrum only dims evenly as the gas shades the light.",
-          "feedback": "The values of the model refute this: an atom absorbs only photons whose energy is exactly the difference between two levels, so dark lines appear in the spectrum at certain wavelengths ($122\\,\\text{nm}$, $103\\,\\text{nm}$ …). The other wavelengths longer than the ionisation limit ($91\\,\\text{nm}$) pass through the gas without weakening."
+          "feedback": "In the model it goes differently: an atom absorbs only photons whose energy is exactly the difference between two levels, so dark lines appear in the spectrum at certain wavelengths ($122\\,\\text{nm}$, $103\\,\\text{nm}$ …). The other wavelengths longer than the ionisation limit ($91\\,\\text{nm}$) pass through the gas without weakening."
         },
         {
           "text": "Everywhere in the spectrum, because a cold gas absorbs more than a hot one.",
-          "feedback": "The values of the model refute this: a cold gas absorbs only the wavelengths of transitions starting from the ground state, which are all ultraviolet ($94$–$122\\,\\text{nm}$). Coldness does not increase absorption: a gas absorbs only transitions that start from states in which its atoms are, and in cold hydrogen the atoms are in the ground state."
+          "feedback": "In the model it goes differently: a cold gas absorbs only the wavelengths of transitions starting from the ground state, which are all ultraviolet ($94$–$122\\,\\text{nm}$). Coldness does not increase absorption: a gas absorbs only transitions that start from states in which its atoms are, and in cold hydrogen the atoms are in the ground state."
         }
       ]
     },
@@ -116,7 +116,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Choose two energy levels of the hydrogen atom and the mode. Observe what kind of photon is emitted or absorbed and where its line appears in the spectrum.",
-      "howto": "Choose the *Mode*: *emission* means hot hydrogen gas in which an atom moves from a higher level to a lower one and emits a photon into the spectroscope; *absorption* means white light from a lamp passing through hydrogen gas, in which an atom absorbs a photon and moves from a lower level to a higher one. The lower level $n_\\text{l} = 1$ corresponds to a cold gas; a greater $n_\\text{l}$ corresponds to a hot gas, such as the atmosphere of a star. Choose the *Upper level* $n_\\text{u}$ and the *Lower level* $n_\\text{l}$. In the energy-level diagram an arrow shows the transition and a blue dot the state of the electron shell. In the spectrum below, a line remains from every transition you try in the same mode: in emission a bright line on a dark background, in absorption a dark line in a continuous spectrum. The triangle under a line marks the selected transition. Ultraviolet and infrared lines are drawn in grey, because the eye cannot see them. *Clear spectrum* removes the lines. *Speed* changes only the pace of the animation.",
+      "howto": "Choose the *Mode*: *emission* means hot hydrogen gas in which an atom moves from a higher level to a lower one and emits a photon into the spectroscope; *absorption* means white light from a lamp passing through hydrogen gas, in which an atom absorbs a photon and moves from a lower level to a higher one. The lower level $n_\\text{l} = 1$ corresponds to a cold gas; a greater $n_\\text{l}$ corresponds to a hot gas, such as the atmosphere of a star. Choose the *Upper level* $n_\\text{u}$ and the *Lower level* $n_\\text{l}$. In the energy-level diagram an arrow shows the transition and a blue dot the state of the electron shell. In the spectrum below, a line remains from every transition you try in the same mode: in emission a bright line on a dark background, in absorption a dark line in a continuous spectrum. The triangle under a line marks the selected transition. Ultraviolet and infrared lines are drawn in grey, because the eye cannot see them. *Clear spectrum* removes the lines. *Speed* changes only the pace of the animation. Ultraviolet lines that are close together can merge into one wide line in the picture.",
       "model": "The energy levels of the hydrogen atom are $E_n = -\\tfrac{13.6\\,\\text{eV}}{n^2}$, where $n = 1, 2, \\ldots, 6$; they are measured values, and their origin is discussed in the chapter *Energy levels of the hydrogen atom and the Bohr model*. The model shows one transition of one atom at a time; in a real gas billions of atoms make all possible transitions at the same time, and the brightness of the lines depends on how often each transition occurs. The model does not describe brightness. In a cold gas practically all atoms are in the ground state $n = 1$; in the model you can nevertheless choose another lower level for absorption, which corresponds to a hot gas, such as the atmosphere of a star. The wavelengths are values calculated by the model.",
       "calc": "The energy of a photon is the difference between the levels, $\\Delta E = E_\\text{u} - E_\\text{l}$. The wavelength is $\\lambda = \\tfrac{hc}{\\Delta E}$, where $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^8\\,\\text{m/s}$ and $\\Delta E$ is converted to joules with the factor $1.602 \\cdot 10^{-19}\\,\\tfrac{\\text{J}}{\\text{eV}}$. The scale of the spectrum is $80$–$900\\,\\text{nm}$; visible light is between the dashed lines, $380$–$750\\,\\text{nm}$. An infrared line above $900\\,\\text{nm}$ is shown as an arrow at the right edge of the scale."
     },
