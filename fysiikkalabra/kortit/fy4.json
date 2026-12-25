@@ -671,9 +671,9 @@
    "luku": "fy4-11",
    "aihe": "fy4-kiihtyva-liike",
    "kasite": "Hidastuvuus",
-   "maaritelma": "Jarrutuksen kiihtyvyyden suuruus; vaakasuoralla tiellä täysjarrutuksessa sen määrää renkaiden ja tien välinen lepokitkakerroin.",
-   "kaava": "a = \\mu_0 g",
-   "kaava_puhe": "a on myy nolla kertaa g"
+   "maaritelma": "Jarrutuksen kiihtyvyyden suuruus; vaakasuoralla tiellä sen suurimman arvon määrää renkaiden ja tien välinen lepokitkakerroin.",
+   "kaava": "a_\\text{max} = \\mu_0 g",
+   "kaava_puhe": "a max on myy nolla kertaa g"
   },
   {
    "id": "fy4-kohtaaminen",

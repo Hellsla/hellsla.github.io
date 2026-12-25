@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fd4551fe7767093e
+CONTENT-HASH: 9ade7574116f940b
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] lesson.md "intensity I = P/A" — P and A are not named — add "(P is the radiation power, A the area)".
 
 ## Checked
-- Delta: opening question, hook text and hook question, reflection prompt.
-- Own Playwright viewport captures of preview/en/fy8-1.html at 360 px only (page top, hook, reflection), viewed as one sheet; the hero figure shows in the top capture.
-- English natural and consistent; LaTeX renders; page scrollWidth 360. No 1280 px capture; other figures and sections not reopened.
+- batch delta review: fig 1-5 at 390, sim-390, theory-1280-1/2 (changed intensity sentence renders cleanly).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

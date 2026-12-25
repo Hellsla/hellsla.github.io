@@ -363,7 +363,7 @@
         "exp-3"
       ],
       "title": "Conclusion from the experiments",
-      "prompt": "Write a conclusion based on your experiments: How does the speed of a falling object change in a vacuum? Does mass affect it? What does air change? Use the numbers from your tables.",
+      "prompt": "Write a conclusion based on your experiments: How does the speed of a falling object change in a vacuum? Does mass affect it? What does air change? Use the numbers from your tables. Also say whether the numbers are model values or measured results.",
       "criteria": [
         "I say that in a vacuum the speed increases by the same amount every second, about $9.81\\,\\text{m/s}$, and I name this the acceleration of free fall $g$.",
         "I use the numbers in the table to say that in a vacuum the speeds of balls with different masses are the same.",

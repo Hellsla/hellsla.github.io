@@ -232,7 +232,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: milloin paikka on suoraan verrannollinen aikaan, ja milloin vain matka? Mitä osamäärä $\\Delta s : t$ kertoo liikkeestä?",
+      "prompt": "Kirjoita taulukoidesi perusteella: milloin paikka on suoraan verrannollinen aikaan, ja milloin vain matka? Mitä osamäärä $\\Delta s : t$ kertoo liikkeestä? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kokeessa 1 alkupaikka oli nolla, ja paikan ja ajan osamäärä $s : t$ oli joka rivillä $2{,}0\\,\\text{m/s}$ eli nopeus: paikka oli suoraan verrannollinen aikaan. Kokeessa 2 alkupaikka oli $6{,}0\\,\\text{m}$. Paikan osamäärä muuttui, esimerkiksi $10\\,\\text{m} : 2{,}0\\,\\text{s} = 5{,}0\\,\\text{m/s}$ ja $14\\,\\text{m} : 4{,}0\\,\\text{s} = 3{,}5\\,\\text{m/s}$, mutta matkan osamäärä $\\Delta s : t$ oli joka rivillä $2{,}0\\,\\text{m/s}$. Kuljettu matka on siis aina suoraan verrannollinen aikaan, ja paikka vain silloin, kun alkupaikka on nolla. Osamäärä $\\Delta s : t$ on nopeus. Arvot ovat mallin laskemia arvoja: malli olettaa vakionopeuden eikä kitkaa.",
       "criteria": [
         "Sanoin, että paikka on verrannollinen aikaan vain, kun alkupaikka on nolla.",

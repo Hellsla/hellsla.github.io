@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8be9501ca4a91a47
+CONTENT-HASH: bc3dc7fc9094eac6
 
 ## Blocking
-- none
 
 ## Polish
-- solutions.md:201 — "kannattaa kelata kokonaan pois rullalta" is weaker than fy6-15's instruction for the same hazard — "se pitää kelata kokonaan pois rullalta".
+- content/fi-easy/FY6/fy6-6/exercises/solutions.md:201 — "kannattaa kelata kokonaan pois rullalta" is weaker than fy6-15 on the same hazard (carried) — "se pitää kelata kokonaan pois rullalta".
 
 ## Checked
-- Delta only, in its context. Content hash the same at the start and at the end.
-- The reason (a wound cable cools poorly) and "Johdon sallittua virtaa ei saa ylittää" are right.
+- Judged: the one changed sentence in its context; unchanged solutions were not read again.
+- The reworded principle of the charger task: joules of electrical energy transformed per coulomb passing, times coulombs per second, is the power P = UI; right for any component. 5.0 V · 2.4 A = 12 W.
+- It agrees with the lesson's definition of electric power.
+- Content hash the same at the start and the end.

@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 07b280f69fa1a0c0
+CONTENT-HASH: 885d5a96685ec644
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/fi-easy/FY4/fy4-11/exercises/solutions.md:358 — after the inserted sentence ”Kuivalla tiellä se on” has lost its antecedent — ”Kuivalla tiellä kitkakerroin on ...”
 
 ## Checked
-- No-collision condition now states the distances correctly and matches the inequality. The sentence is long but each quantity is named.
-- Delta only; unchanged content rests on the previous PASS. Captures not opened (text-only change).
+- The friction coefficients are now conditional on these being the greatest decelerations; values and answer unchanged.
+- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).

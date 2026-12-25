@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 252d29ceb033cf63
+CONTENT-HASH: cb0afcb6ea46d53e
 
 ## Blocking
 None.
 
 ## Polish
-- k6 d) criterion 2 (timing) and criterion 6 (wind is not steady) lie close to each other. Both were in the old rubric and both are in the model answer, so nothing new is asked.
-- Carried from the earlier report, outside this delta (C): k4 e) "Ero on todellinen vain, jos ..."; k1 j) radiation balance terms.
+- (C, optional) k7 a) principle: "Tämän ketjun jokaisessa muuntumisessa osa energiasta muuttuu lämmöksi." In the drag, tyre and transmission step all of the kinetic energy concerned becomes heat, not only a part. The model answer says this correctly, so no wrong picture is left.
+- Carried from earlier reports (C): k6 d) criteria 2 (timing) and 6 (wind is not steady) lie close to each other.
 
 ## Checked
-- Delta over the previous PASS (hash 5223fd401f7c640b). Its recomputed values and rubric judgements were not repeated here.
-- git diff: the only change is the detail line of one k5 criterion in tasks.json. The formula is split into two math parts before the approximation sign, for line wrapping. No number, unit, word or point changed.
-- The line is still right: 0.70 x 175.2 GWh = 122.64 GWh, about 123 GWh; from the rounded 180 GWh, 126 GWh.
+- Changed text: git diff against origin/main shows one changed sentence, the principle of k7 a) in solutions.md. The version on origin/main has hash 252d29ceb033cf63, the one the previous science PASS covers.
+- The old sentence claimed heat loss in every energy transformation in general, which is too strong. The new one limits the claim to the cycling chain, where it holds: muscles (about three quarters to heat), transmission, tyres and air, and real riding uphill and downhill. It agrees with the model answer, the k7 a) criteria, k7 b) (efficiency 25 %) and conservation of the total energy. The same claim appears nowhere else in the exam. No later-course physics was added.
+- Recomputed with an own script from the task data: all 23 numerical answers of k2-k7 agree within 1 %. Rubric points sum to each part's points. The key of k1 is the same in the three languages.
+- The whole exam was read in Finnish: tasks, solutions, rubrics, answers.py. No physics error found.
+- practice.py check FY2/koe: OK. Hash the same at the start and the end.

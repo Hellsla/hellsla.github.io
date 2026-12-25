@@ -363,7 +363,7 @@
         "exp-3"
       ],
       "title": "Johtopäätös kokeista",
-      "prompt": "Kirjoita kokeidesi perusteella johtopäätös: Miten putoavan kappaleen nopeus muuttuu tyhjiössä? Vaikuttaako massa siihen? Mitä ilma muuttaa? Käytä taulukkojesi lukuja.",
+      "prompt": "Kirjoita kokeidesi perusteella johtopäätös: Miten putoavan kappaleen nopeus muuttuu tyhjiössä? Vaikuttaako massa siihen? Mitä ilma muuttaa? Käytä taulukkojesi lukuja. Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
         "Sanon, että tyhjiössä nopeus kasvaa joka sekunti saman verran, noin $9{,}81\\,\\text{m/s}$, ja nimeän tämän putoamiskiihtyvyydeksi $g$.",
         "Sanon taulukon luvuilla, että tyhjiössä eri massaisten pallojen nopeudet ovat samat.",

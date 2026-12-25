@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0471c4206702f700
+CONTENT-HASH: f8161fc82c0dd487
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta (10-19 source link): open-exercises-L2-1280-12, -13; also -9 to -11 for layout.
-- Link text intact and layout unchanged; the address itself is not visible in a capture (diff: "sea-leve/", recorded as NASA's own spelling in docs/hyvaksynnat.md row 922). Contact sheets not opened.
+- Own 390 px captures of the built preview, solutions opened: changed Periaate paragraphs and full cards of L2-02 and L3-01.
+- Changed text, maths and card layout intact; no clipping, overflow or KaTeX errors. Packet captures and 1280 px not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
