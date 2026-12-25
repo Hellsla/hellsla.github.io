@@ -136,7 +136,7 @@ Säteilylaki (859/2018) asettaa säteilyn käytölle kolme periaatetta.
 
 **Oikeutus:** Tutkimuksesta tai hoidosta saatavan hyödyn on oltava suurempi kuin säteilyn haitta. Röntgentutkimus tehdään siksi vain, kun sen tulos vaikuttaa potilaan hoitoon.
 
-**Optimointi:** Annos pidetään niin pienenä kuin käytännössä on mahdollista, kun kuva silti vastaa kysymykseen (ALARA, *as low as reasonably achievable*). Esimerkiksi lapsia kuvataan pienemmillä säädöillä kuin aikuisia.
+**Optimointi:** Annos pidetään niin pienenä kuin käytännössä on mahdollista, kun kuva silti vastaa kysymykseen (ALARA, *as low as reasonably achievable*). Esimerkiksi lapsia kuvataan pienemmillä säädöillä kuin aikuisia. Vertailutaso kertoo, kuinka suuri annos tavallisessa tutkimuksessa yleensä riittää. Jos annos ylittää sen toistuvasti, kuvaustapa tarkistetaan.
 
 **Annosrajat:** Säteilytyötä tekevän efektiivinen annos saa olla enintään $20\,\text{mSv}$ vuodessa. Potilaan annokseen annosrajoja ei sovelleta. Potilaan suojana ovat oikeutus ja optimointi.
 

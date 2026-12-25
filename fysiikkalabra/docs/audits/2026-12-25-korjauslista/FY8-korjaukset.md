@@ -23,3 +23,4 @@ Suomen lauseet; englanti ja selkosuomi muutettiin vastaavasti. Koordinaattori ta
 | fy8-1 intensiteetti | $I = P/A$ ilman selityksiä | $P$ on teho ja $A$ pinta-ala | koordinaattorin pyyntö (B 910) |
 | fy8-10 tehtävä L2-07, palaute | Raudan ytimiä voidaan muuttaa ydinreaktioissa, mutta se vaatisi energiaa, ei vapauttaisi sitä. | Raudan ytimiä voidaan muuttaa ydinreaktioissa. Rautaydinten yhdistäminen toisiinsa tai halkaiseminen vaatisi kuitenkin energiaa. | virhe: esim. Fe-56 + He-4 → Ni-60 vapauttaa energiaa |
 | fy8-14 simulaatio, puhelin | y-asteikon ”−15” ilmaisinrenkaan päällä | kuva siirretty oikealle ja pienennetty vain alle 500 px:n näytöllä | ulkoasu: miinusmerkki katosi |
+| fy8-14 Optimointi | vertailutasoa ei selitetty | Vertailutaso kertoo, kuinka suuri annos tavallisessa tutkimuksessa yleensä riittää; jos se ylittyy toistuvasti, kuvaustapa tarkistetaan. | opettaja: ”Lisää lause” (B 1087) |
