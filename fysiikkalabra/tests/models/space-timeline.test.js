@@ -21,6 +21,7 @@ EVENTS.forEach((e, i) => {
   check(`${e.id}: text, credit and a NASA or ESA source`, e.x && e.c && /^https:\/\/(www\.nasa\.gov|science\.nasa\.gov|www\.esa\.int)\//.test(e.src.url));
 });
 keys.forEach((k) => check(`theme ${k} shows at least one event`, EVENTS.some((e) => e.th.includes(k))));
+check('the theme filter The Moon shows Apollo 8, 11, 13, 17 and Artemis I and II', EVENTS.filter((e) => e.th.includes('moon')).map((e) => e.id).join() === 'apollo8,apollo11,apollo13,apollo17,artemis1,artemis2');
 const decades = {};
 EVENTS.forEach((e) => { const d = Math.floor(e.y / 10) * 10; decades[d] = (decades[d] || 0) + 1; });
 check('the 2020s have the most events, alone', Object.entries(decades).every(([d, n]) => d === '2020' || n < decades[2020]));
