@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 57bb2930c87a6325
+CONTENT-HASH: 625866f9974e31b5
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only, judged from the diff and the files it touches.
-- Reasonableness chain $1.587\,\text{h} : 0.25\,\text{h} \approx 6.35 \approx 2^{8/3}$ is consistent and clearer.
+- Delta only: the lower action value sentence in the level 3 source task (exercises.json), judged in the task text.
+- The sentence now separates informing (at the lower action value) from protectors and hearing tests (above it); it reads clearly and parallels the upper action value sentence that follows.
+- Parts a to d and the answer do not depend on the changed wording; the solutions do not contradict it.
