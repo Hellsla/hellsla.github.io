@@ -945,7 +945,7 @@ def exercise_html(e, solution_html, read=None, core=False, num=None, level=None)
     if numeric and solution_html:                                                  # the solution's own rounded answer
         label = T("lesson.solution_answer_step")
         step = re.search(rf'<p class="sol-label">{re.escape(label)}</p>(.*?)</div>', solution_html, re.S)
-        tex = answers_shown.shown(f"**{label}:** " + step.group(1).replace("\n", " "), label, e["answer"], e.get("tolerance", 0.02)) if step else None
+        tex = answers_shown.shown(f"**{label}:** " + step.group(1).replace("\n", " "), label, e["answer"], e.get("tolerance", 0.02), subpart.asked(e["text"])) if step else None
         if tex: ans = f"${tex}$"
     check = ""
     if numeric:
