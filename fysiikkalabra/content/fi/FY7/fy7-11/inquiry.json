@@ -72,8 +72,8 @@
       "id": "ennuste-kaari",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Ennuste 2: mistä sateenkaarta etsitään?",
-      "prompt": "On iltapäivä, aurinko paistaa matalalta lännestä, ja jossain lähistöllä sataa. Mihin suuntaan kannattaa katsoa, jos haluaa nähdä sateenkaaren?",
+      "title": "Ennuste 2: aurinko laskee",
+      "prompt": "Aurinko laskee illalla hitaasti kohti horisonttia, ja sateenkaari näkyy koko ajan. Mitä kaaren huipulle tapahtuu?",
       "justify": true,
       "reveal": {
         "after": "teoria-osa",
@@ -81,17 +81,17 @@
       },
       "choices": [
         {
-          "text": "Itään, selkä aurinkoon päin, kohti sadetta.",
+          "text": "Se nousee korkeammalle.",
           "correct": true,
-          "feedback": "Oikein. Pisaroissa valo heijastuu takapinnasta ja palaa takaisin aurinkoa kohti noin $42^\\circ$:n kulmassa siihen suuntaan nähden, josta valo tuli. Sateenkaari näkyy siksi ympyränä vastapisteen eli oman pään varjon ympärillä, auringon vastakkaisella puolella."
+          "feedback": "Oikein. Kaari on ympyrä vastapisteen ympärillä, auringon vastakkaisella puolella. Kun aurinko laskee, vastapiste nousee kohti horisonttia. Punaisen kaaren huippu on korkeudella $42^\\circ - h$, missä $h$ on auringon korkeus, joten huippu nousee."
         },
         {
-          "text": "Länteen, auringon ympärille, koska valo tulee sieltä.",
-          "feedback": "Pisaroissa valo heijastuu takapinnasta ja palaa takaisin aurinkoa kohti. Kun katsot aurinkoon päin, pisaroiden heijastama valo menee sinusta poispäin. Sateenkaari näkyy vastapisteen ympärillä, selkä aurinkoon päin."
+          "text": "Se laskee auringon mukana.",
+          "feedback": "Kaaren keskipiste ei ole aurinko vaan vastapiste, joka on auringon vastakkaisella puolella. Kun aurinko laskee, vastapiste nousee, ja huippu korkeudella $42^\\circ - h$ nousee sen mukana."
         },
         {
-          "text": "Suoraan ylös, koska pisarat putoavat ylhäältä.",
-          "feedback": "Sateenkaaren suunta ei riipu siitä, mistä pisarat putoavat, vaan auringon suunnasta. Pisarat lähettävät kirkkaimman valon noin $42^\\circ$:n kulmassa vastapisteestä, joka on auringon vastakkaisella puolella horisontin alla."
+          "text": "Se pysyy samalla korkeudella.",
+          "feedback": "Noin $42^\\circ$:n kulma pysyy samana, mutta se mitataan vastapisteestä eikä horisontista. Kun auringon korkeus $h$ pienenee, vastapiste nousee ja huipun korkeus $42^\\circ - h$ kasvaa."
         }
       ]
     },

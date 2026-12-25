@@ -262,7 +262,7 @@
       "title": "Mittaus: tyhjiön permeabiliteetti käämistä",
       "source": "example",
       "figure": "fy7-3/coil-fit",
-      "text": "Ryhmä mittasi magneettivuon tiheyden käämin keskeltä magneettikenttäanturilla. Käämissä on $N = 320$ kierrosta, ja sen pituus mitattiin viivaimella: $l = 16{,}0\\,\\text{cm}$, epävarmuus $\\Delta l = 0{,}2\\,\\text{cm}$. Käämin halkaisija on $3{,}0\\,\\text{cm}$. Virtaa muutettiin virtalähteellä, ja jokaisella virralla kirjattiin lukemat.\n\n| $I$ (A) | $B$ (mT) |\n| --- | --- |\n| $0{,}00$ | $0{,}04$ |\n| $0{,}50$ | $1{,}27$ |\n| $1{,}00$ | $2{,}51$ |\n| $1{,}50$ | $3{,}69$ |\n| $2{,}00$ | $4{,}99$ |\n| $2{,}50$ | $6{,}20$ |\n\nVernier Graphical Analysis sovitti pisteisiin suoran $B = k I + B_0$ ja ilmoitti kulmakertoimen $k = 2{,}465\\,\\tfrac{\\text{mT}}{\\text{A}}$, sen epävarmuuden $\\Delta k = 0{,}012\\,\\tfrac{\\text{mT}}{\\text{A}}$ ja vakiotermin $B_0 = 0{,}035\\,\\text{mT}$. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi.",
+      "text": "Pitkän käämin keskellä $B = \\mu_0 \\tfrac{N I}{l}$, missä $\\mu_0$ on tyhjiön permeabiliteetti, luonnonvakio. Ryhmä määritti sen mittaamalla. Ryhmä mittasi magneettivuon tiheyden käämin keskeltä magneettikenttäanturilla. Käämissä on $N = 320$ kierrosta, ja sen pituus mitattiin viivaimella: $l = 16{,}0\\,\\text{cm}$, epävarmuus $\\Delta l = 0{,}2\\,\\text{cm}$. Käämin halkaisija on $3{,}0\\,\\text{cm}$. Virtaa muutettiin virtalähteellä, ja jokaisella virralla kirjattiin lukemat.\n\n| $I$ (A) | $B$ (mT) |\n| --- | --- |\n| $0{,}00$ | $0{,}04$ |\n| $0{,}50$ | $1{,}27$ |\n| $1{,}00$ | $2{,}51$ |\n| $1{,}50$ | $3{,}69$ |\n| $2{,}00$ | $4{,}99$ |\n| $2{,}50$ | $6{,}20$ |\n\nVernier Graphical Analysis sovitti pisteisiin suoran $B = k I + B_0$ ja ilmoitti kulmakertoimen $k = 2{,}465\\,\\tfrac{\\text{mT}}{\\text{A}}$, sen epävarmuuden $\\Delta k = 0{,}012\\,\\tfrac{\\text{mT}}{\\text{A}}$ ja vakiotermin $B_0 = 0{,}035\\,\\text{mT}$. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi.",
       "question": {
         "type": "numeric",
         "prompt": "Määritä mittauksesta tyhjiön permeabiliteetti $\\mu_0$. Anna vastaus muodossa $\\ldots \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$ eli kirjoita vastaukseksi kerroin.",
@@ -270,7 +270,7 @@
         "unit": "· 10⁻⁶ Vs/(Am)",
         "tolerance": 0.02,
         "hints": [
-          "Pitkän käämin keskellä $B = \\mu_0 \\tfrac{N}{l} I$. Kun $B$ piirretään virran $I$ funktiona, mikä tekijä on suoran kulmakerroin $k$?",
+          "Kun $B$ piirretään virran $I$ funktiona, mikä tekijä yhtälössä $B = \\mu_0 \\tfrac{N I}{l}$ on suoran kulmakerroin $k$?",
           "Kulmakerroin on $k = \\mu_0 \\tfrac{N}{l}$, joten $\\mu_0 = k l : N$. Muunna ensin $k$ yksikköön $\\tfrac{\\text{T}}{\\text{A}}$ ja $l$ metreiksi.",
           "$$\\begin{aligned} \\mu_0 &= 2{,}465 \\cdot 10^{-3}\\,\\tfrac{\\text{T}}{\\text{A}} \\cdot 0{,}160\\,\\text{m} \\\\ &: 320 \\end{aligned}$$."
         ],

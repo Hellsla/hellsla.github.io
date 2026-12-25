@@ -207,26 +207,26 @@
       "min": 3,
       "question": {
         "type": "numeric",
-        "prompt": "Use the grating equation to calculate the angle at which the first-order maximum of green light ($532\\,\\text{nm}$) lies when the grating has $600$ lines per millimetre. Compare the result with the reading of the simulation.",
+        "prompt": "In experiment 1 the path difference $d\\sin\\theta_1$ was one wavelength. Use this to work out the angle at which the first-order maximum of green light ($532\\,\\text{nm}$) lies when the grating has $600$ lines per millimetre. Compare the result with the reading of the simulation.",
         "answer": 18.6146,
         "unit": "°",
         "tolerance": 0.02,
         "hints": [
           "First calculate the grating spacing $d = 1\\,\\text{mm} : 600$ in metres.",
-          "From the grating equation $\\sin\\theta_1 = \\lambda : d$, when $k = 1$.",
+          "In the first maximum $d\\sin\\theta_1 = \\lambda$, so $\\sin\\theta_1 = \\lambda : d$.",
           "$$\\begin{aligned} \\sin\\theta_1 &= 532 \\cdot 10^{-9}\\,\\text{m} \\\\ &: (1.667 \\cdot 10^{-6}\\,\\text{m}) \\\\ &= 0.3192 \\end{aligned}$$. Take the inverse sine of the result."
         ],
         "mistakes": [
           {
             "value": 17.7031,
-            "feedback": "You used the inverse tangent. The grating equation contains the sine of the angle: $\\sin\\theta_1 = \\lambda : d$."
+            "feedback": "You used the inverse tangent. The path difference $d\\sin\\theta$ contains the sine of the angle: $\\sin\\theta_1 = \\lambda : d$."
           },
           {
             "value": 0.3192,
             "feedback": "This is the sine of the angle. Calculate the angle with the inverse sine: $\\theta_1 = \\sin^{-1} 0.3192$."
           }
         ],
-        "solution": "**Given:** line density $N = 600$ lines per millimetre, wavelength $\\lambda = 532\\,\\text{nm}$, order $k = 1$\n\n**Find:** the angle $\\theta_1$ of the first-order maximum from the direction of the central maximum, in degrees\n\n**Principle:** Light arrives perpendicular to the grating, so a maximum lies in a direction where the path difference $d\\sin\\theta$ of adjacent slits is a whole number of wavelengths. In the first order the path difference is one wavelength.\n\n**Formula:** $d = \\dfrac{1\\,\\text{mm}}{N}$ and $d\\sin\\theta_1 = k\\lambda$, so $\\theta_1 = \\sin^{-1}\\dfrac{k\\lambda}{d}$\n\n**Conversions:** $$\\begin{aligned} d &= 1 \\cdot 10^{-3}\\,\\text{m} : 600 \\\\ &= 1.667 \\cdot 10^{-6}\\,\\text{m} \\end{aligned}$$ and $532\\,\\text{nm} = 532 \\cdot 10^{-9}\\,\\text{m}$.\n\n**Substitution:** $\\theta_1 = \\sin^{-1}\\dfrac{1 \\cdot 532 \\cdot 10^{-9}\\,\\text{m}}{1.667 \\cdot 10^{-6}\\,\\text{m}} = \\sin^{-1} 0.3192 = 18.61^\\circ$\n\n**Answer:** $18.6^\\circ$, three significant figures like the wavelength $532\\,\\text{nm}$; the same as the reading of the simulation, $18.61^\\circ$.\n\n**Reasonableness:** The wavelength of green lies between that of blue, $450\\,\\text{nm}$, and that of red, $650\\,\\text{nm}$, and so does the angle: $15.66^\\circ < 18.61^\\circ < 22.95^\\circ$. Check: $$\\begin{aligned} &1.667\\,\\mu\\text{m} \\cdot \\sin 18.61^\\circ \\\\ &= 0.532\\,\\mu\\text{m} \\end{aligned}$$."
+        "solution": "**Given:** line density $N = 600$ lines per millimetre, wavelength $\\lambda = 532\\,\\text{nm}$, order $k = 1$\n\n**Find:** the angle $\\theta_1$ of the first-order maximum from the direction of the central maximum, in degrees\n\n**Principle:** Light arrives perpendicular to the grating, so a maximum lies in a direction where the path difference $d\\sin\\theta$ of adjacent slits is a whole number of wavelengths. In the first order the path difference is one wavelength.\n\n**Formula:** $d = \\dfrac{1\\,\\text{mm}}{N}$ and $d\\sin\\theta_1 = k\\lambda$ (the Theory section calls this the grating equation), so $\\theta_1 = \\sin^{-1}\\dfrac{k\\lambda}{d}$\n\n**Conversions:** $$\\begin{aligned} d &= 1 \\cdot 10^{-3}\\,\\text{m} : 600 \\\\ &= 1.667 \\cdot 10^{-6}\\,\\text{m} \\end{aligned}$$ and $532\\,\\text{nm} = 532 \\cdot 10^{-9}\\,\\text{m}$.\n\n**Substitution:** $\\theta_1 = \\sin^{-1}\\dfrac{1 \\cdot 532 \\cdot 10^{-9}\\,\\text{m}}{1.667 \\cdot 10^{-6}\\,\\text{m}} = \\sin^{-1} 0.3192 = 18.61^\\circ$\n\n**Answer:** $18.6^\\circ$, three significant figures like the wavelength $532\\,\\text{nm}$; the same as the reading of the simulation, $18.61^\\circ$.\n\n**Reasonableness:** The wavelength of green lies between that of blue, $450\\,\\text{nm}$, and that of red, $650\\,\\text{nm}$, and so does the angle: $15.66^\\circ < 18.61^\\circ < 22.95^\\circ$. Check: $$\\begin{aligned} &1.667\\,\\mu\\text{m} \\cdot \\sin 18.61^\\circ \\\\ &= 0.532\\,\\mu\\text{m} \\end{aligned}$$."
       }
     },
     {
@@ -308,8 +308,37 @@
       ]
     },
     {
+      "id": "teoria-osa",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "pohdi",
+      "stage": "selita",
+      "type": "reflect",
+      "title": "Return to your predictions",
+      "prompt": "Compare your predictions with the theory and the values of the model in the experiments. Then return to the question at the start: why did the laser beam that passed through a transparent film draw a row of dots on the wall, and what decided the spacing of the dots?",
+      "predictions": [
+        "ennuste-tiheys",
+        "ennuste-vari"
+      ],
+      "optional": true
+    },
+    {
+      "id": "esimerkki",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
       "id": "mittaus",
-      "stage": "tutki",
+      "stage": "sovella",
       "type": "interpret",
       "title": "Measurement: wavelength of a green laser",
       "source": "example",
@@ -341,35 +370,6 @@
         ],
         "solution": "**Given:** line density $N = 300$ lines per millimetre, distance from the grating to the screen $L = 1.500\\,\\text{m}$ ($\\Delta L = 0.005\\,\\text{m}$), separation of the maxima $\\pm 2$ $101.2\\,\\text{cm}$, order $k = 2$, $\\Delta x = 0.15\\,\\text{cm}$\n\n**Find:** the wavelength $\\lambda$ of the laser light in nanometres and its uncertainty\n\n**Principle:** The beam arrives perpendicular to the grating, so the maxima obey the grating equation. The screen is perpendicular to the beam, so the angle comes from the right-angled triangle whose legs are $x_2$ and $L$. The farther maximum gives a smaller relative uncertainty, because its $x$ is larger.\n\n**Formula:** $\\tan\\theta_2 = \\dfrac{x_2}{L}$ and $d\\sin\\theta_2 = k\\lambda$, so $\\lambda = \\dfrac{d\\sin\\theta_2}{k}$, where $d = \\dfrac{1\\,\\text{mm}}{N}$\n\n**Conversions:** $$\\begin{aligned} d &= 1 \\cdot 10^{-3}\\,\\text{m} : 300 \\\\ &= 3.333 \\cdot 10^{-6}\\,\\text{m} \\end{aligned}$$ and $x_2 = 101.2\\,\\text{cm} : 2 = 50.6\\,\\text{cm} = 50.6 \\cdot 0.01\\,\\text{m} = 0.506\\,\\text{m}$.\n\n**Substitution:** $\\theta_2 = \\tan^{-1}\\dfrac{0.506\\,\\text{m}}{1.500\\,\\text{m}} = 18.64^\\circ$, so $\\lambda = \\dfrac{3.333 \\cdot 10^{-6}\\,\\text{m} \\cdot \\sin 18.64^\\circ}{2} = 5.327 \\cdot 10^{-7}\\,\\text{m} = 533\\,\\text{nm}$. Uncertainty: the largest value is obtained when $x_2 = 50.75\\,\\text{cm}$ and $L = 1.495\\,\\text{m}$, and it is $536\\,\\text{nm}$; the smallest value, when $x_2 = 50.45\\,\\text{cm}$ and $L = 1.505\\,\\text{m}$, is $530\\,\\text{nm}$.\n\n**Answer:** $533\\,\\text{nm}$, uncertainty about $3\\,\\text{nm}$; three significant figures, because the uncertainty is of the order of a few nanometres.\n\n**Reasonableness:** The stated wavelength of a green laser pointer, $532\\,\\text{nm}$, lies between $530$ and $536\\,\\text{nm}$. From the first-order maxima ($x_1 = 24.2\\,\\text{cm}$) the same method gives $531\\,\\text{nm}$ and the interval $526$–$536\\,\\text{nm}$, that is an uncertainty of about $5\\,\\text{nm}$: the farther maximum really does give a more accurate result."
       }
-    },
-    {
-      "id": "teoria-osa",
-      "stage": "selita",
-      "type": "theory",
-      "sections": [
-        "Ydinajatus",
-        "Kaava"
-      ]
-    },
-    {
-      "id": "pohdi",
-      "stage": "selita",
-      "type": "reflect",
-      "title": "Return to your predictions",
-      "prompt": "Compare your predictions with the theory and the values of the model in the experiments. Then return to the question at the start: why did the laser beam that passed through a transparent film draw a row of dots on the wall, and what decided the spacing of the dots?",
-      "predictions": [
-        "ennuste-tiheys",
-        "ennuste-vari"
-      ],
-      "optional": true
-    },
-    {
-      "id": "esimerkki",
-      "stage": "sovella",
-      "type": "theory",
-      "sections": [
-        "Esimerkki"
-      ]
     },
     {
       "id": "virhe",

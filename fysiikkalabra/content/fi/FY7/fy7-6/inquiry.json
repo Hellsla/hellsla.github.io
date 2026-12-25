@@ -87,7 +87,7 @@
         {
           "text": "Se lyhenee paljon, koska rako katkaisee putken ympäri kiertävät virrat.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: putoamisaika lyhenee $6{,}68\\,\\text{s}$:sta $0{,}82\\,\\text{s}$:iin, mutta se on yhä noin kaksinkertainen muoviputken $0{,}45\\,\\text{s}$:iin verrattuna, koska pienemmät pyörrevirrat kiertävät yhä seinässä raon ympäri. Pyörrevirta tarvitsee suljetun silmukan. Samasta syystä muuntajan rautasydän kootaan eristetyistä levyistä."
+          "feedback": "Mallissa käy juuri näin: putoamisaika lyhenee $6{,}68\\,\\text{s}$:sta $0{,}82\\,\\text{s}$:iin, mutta se on yhä noin kaksinkertainen muoviputken $0{,}45\\,\\text{s}$:iin verrattuna, koska pienemmät pyörrevirrat kiertävät yhä raon ympärillä olevassa seinässä. Pyörrevirta tarvitsee suljetun silmukan. Samasta syystä muuntajan rautasydän kootaan eristetyistä levyistä."
         },
         {
           "text": "Se pitenee, koska raon reunoihin syntyy lisää virtoja, jotka jarruttavat magneettia.",

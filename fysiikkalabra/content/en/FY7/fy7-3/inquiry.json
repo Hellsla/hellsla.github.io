@@ -262,7 +262,7 @@
       "title": "Measurement: the permeability of free space from a coil",
       "source": "example",
       "figure": "fy7-3/coil-fit",
-      "text": "A group measured the magnetic flux density at the centre of a coil with a magnetic field sensor. The coil has $N = 320$ turns, and its length was measured with a ruler: $l = 16.0\\,\\text{cm}$, uncertainty $\\Delta l = 0.2\\,\\text{cm}$. The diameter of the coil is $3.0\\,\\text{cm}$. The current was varied with a power supply, and the readings were recorded at each current.\n\n| $I$ (A) | $B$ (mT) |\n| --- | --- |\n| $0.00$ | $0.04$ |\n| $0.50$ | $1.27$ |\n| $1.00$ | $2.51$ |\n| $1.50$ | $3.69$ |\n| $2.00$ | $4.99$ |\n| $2.50$ | $6.20$ |\n\nVernier Graphical Analysis fitted a straight line $B = k I + B_0$ to the points and gave the slope $k = 2.465\\,\\tfrac{\\text{mT}}{\\text{A}}$, its uncertainty $\\Delta k = 0.012\\,\\tfrac{\\text{mT}}{\\text{A}}$ and the constant term $B_0 = 0.035\\,\\text{mT}$. In real series of measurements the points are not usually exactly on one straight line because of measurement uncertainty.",
+      "text": "At the centre of a long coil $B = \\mu_0 \\tfrac{N I}{l}$, where $\\mu_0$ is the permeability of free space, a constant of nature. A group determined it by measurement. A group measured the magnetic flux density at the centre of a coil with a magnetic field sensor. The coil has $N = 320$ turns, and its length was measured with a ruler: $l = 16.0\\,\\text{cm}$, uncertainty $\\Delta l = 0.2\\,\\text{cm}$. The diameter of the coil is $3.0\\,\\text{cm}$. The current was varied with a power supply, and the readings were recorded at each current.\n\n| $I$ (A) | $B$ (mT) |\n| --- | --- |\n| $0.00$ | $0.04$ |\n| $0.50$ | $1.27$ |\n| $1.00$ | $2.51$ |\n| $1.50$ | $3.69$ |\n| $2.00$ | $4.99$ |\n| $2.50$ | $6.20$ |\n\nVernier Graphical Analysis fitted a straight line $B = k I + B_0$ to the points and gave the slope $k = 2.465\\,\\tfrac{\\text{mT}}{\\text{A}}$, its uncertainty $\\Delta k = 0.012\\,\\tfrac{\\text{mT}}{\\text{A}}$ and the constant term $B_0 = 0.035\\,\\text{mT}$. In real series of measurements the points are not usually exactly on one straight line because of measurement uncertainty.",
       "question": {
         "type": "numeric",
         "prompt": "Determine the permeability of free space $\\mu_0$ from the measurement. Give the answer in the form $\\ldots \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$, that is, write the coefficient as your answer.",
@@ -270,7 +270,7 @@
         "unit": "· 10⁻⁶ Vs/(Am)",
         "tolerance": 0.02,
         "hints": [
-          "In the middle of a long coil $B = \\mu_0 \\tfrac{N}{l} I$. When $B$ is plotted against the current $I$, which factor is the slope $k$ of the line?",
+          "When $B$ is plotted against the current $I$, which factor in the equation $B = \\mu_0 \\tfrac{N I}{l}$ is the slope $k$ of the line?",
           "The slope is $k = \\mu_0 \\tfrac{N}{l}$, so $\\mu_0 = k l : N$. First convert $k$ to the unit $\\tfrac{\\text{T}}{\\text{A}}$ and $l$ to metres.",
           "$$\\begin{aligned} \\mu_0 &= 2.465 \\cdot 10^{-3}\\,\\tfrac{\\text{T}}{\\text{A}} \\cdot 0.160\\,\\text{m} \\\\ &: 320 \\end{aligned}$$."
         ],

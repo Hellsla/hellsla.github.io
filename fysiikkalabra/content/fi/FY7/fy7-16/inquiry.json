@@ -270,22 +270,35 @@
       "min": 3
     },
     {
+      "id": "johtopaatos-koko",
+      "stage": "tutki",
+      "type": "explain",
+      "title": "Johtopäätös: lähetinkäämin koko",
+      "after": [
+        "koe-2"
+      ],
+      "prompt": "Kirjoita kokeen 2 taulukon perusteella: miten lähetinkäämin koko vaikuttaa vastaanotinkäämin jännitteeseen $20\\,\\text{mm}$:n päässä? Selitä kenttäviivojen avulla, miksi.",
+      "model": "$20\\,\\text{mm}$:n päässä jännite kasvoi lähetinkäämin säteen kasvaessa noin $35\\,\\text{mm}$:iin asti ja pieneni sitten hieman: säteellä $10\\,\\text{mm}$ $0{,}285\\,\\text{V}$, $20\\,\\text{mm}$ $0{,}869\\,\\text{V}$, $30\\,\\text{mm}$ $1{,}21\\,\\text{V}$, $35\\,\\text{mm}$ $1{,}25\\,\\text{V}$ ja $40\\,\\text{mm}$ $1{,}23\\,\\text{V}$. Suuren käämin kenttäviivat ulottuvat kauemmas, mutta hyvin suuren käämin kenttä on keskeltä heikompi, joten kullakin etäisyydellä on paras käämin koko. Langaton lataus toimii siis hyvin vain, kun käämien väli on pieni verrattuna käämien kokoon. Arvot ovat mallin laskemia.",
+      "criteria": [
+        "Kerroin, että 20 millimetrin päässä jännite kasvoi lähetinkäämin säteen kasvaessa noin 35 millimetriin asti ja pieneni sitten hieman.",
+        "Selitin, että suuren käämin kenttäviivat ulottuvat kauemmas, mutta hyvin suuren käämin kenttä on keskeltä heikompi.",
+        "Totesin, että käämien välin on oltava pieni verrattuna käämien kokoon."
+      ]
+    },
+    {
       "id": "johtopaatos",
       "core": true,
       "stage": "tutki",
       "type": "explain",
       "title": "Johtopäätös: mikä rajoittaa langatonta latausta",
       "after": [
-        "koe-1",
-        "koe-2"
+        "koe-1"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miten vastaanotinkäämin jännite muuttuu, kun etäisyys kasvaa, ja miten lähetinkäämin koko vaikuttaa siihen $20\\,\\text{mm}$:n päässä? Selitä kenttäviivojen avulla, miksi.",
-      "model": "Kun lähetinkäämin säde oli $20\\,\\text{mm}$, jännite pieneni etäisyyden kasvaessa jyrkästi: $3\\,\\text{mm}$:n päässä se oli $4{,}40\\,\\text{V}$, $10\\,\\text{mm}$:n päässä $1{,}96\\,\\text{V}$, $20\\,\\text{mm}$:n päässä $0{,}869\\,\\text{V}$ ja $30\\,\\text{mm}$:n päässä $0{,}445\\,\\text{V}$. Lähettimen kenttäviivat kiertävät käämin johtimien ympäri ja kääntyvät takaisin jo lähellä käämiä, joten kauempana yhä harvempi viiva kulkee vastaanottimen läpi ja vuo pienenee. $20\\,\\text{mm}$:n päässä jännite kasvoi lähetinkäämin säteen kasvaessa noin $35\\,\\text{mm}$:iin asti ja pieneni sitten hieman: säteellä $10\\,\\text{mm}$ $0{,}285\\,\\text{V}$, $20\\,\\text{mm}$ $0{,}869\\,\\text{V}$, $30\\,\\text{mm}$ $1{,}21\\,\\text{V}$, $35\\,\\text{mm}$ $1{,}25\\,\\text{V}$ ja $40\\,\\text{mm}$ $1{,}23\\,\\text{V}$. Suuren käämin kenttäviivat ulottuvat kauemmas, mutta hyvin suuren käämin kenttä on keskeltä heikompi, joten kullakin etäisyydellä on paras käämin koko. Langaton lataus toimii siis hyvin vain, kun käämien väli on pieni verrattuna käämien kokoon. Arvot ovat mallin laskemia.",
+      "prompt": "Kirjoita kokeen 1 taulukon perusteella: miten vastaanotinkäämin jännite muuttuu, kun etäisyys kasvaa? Selitä kenttäviivojen avulla, miksi.",
+      "model": "Kun lähetinkäämin säde oli $20\\,\\text{mm}$, jännite pieneni etäisyyden kasvaessa jyrkästi: $3\\,\\text{mm}$:n päässä se oli $4{,}40\\,\\text{V}$, $10\\,\\text{mm}$:n päässä $1{,}96\\,\\text{V}$, $20\\,\\text{mm}$:n päässä $0{,}869\\,\\text{V}$ ja $30\\,\\text{mm}$:n päässä $0{,}445\\,\\text{V}$. Lähettimen kenttäviivat kiertävät käämin johtimien ympäri ja kääntyvät takaisin jo lähellä käämiä, joten kauempana yhä harvempi viiva kulkee vastaanottimen läpi ja vuo pienenee. Arvot ovat mallin laskemia.",
       "criteria": [
         "Kerroin, että jännite pieneni etäisyyden kasvaessa jyrkästi, ja käytin taulukon arvoja.",
-        "Selitin, että yhä harvempi kenttäviiva ja siis yhä pienempi vuo kulkee vastaanottimen läpi.",
-        "Kerroin, että 20 millimetrin päässä jännite kasvoi lähetinkäämin säteen kasvaessa noin 35 millimetriin asti ja pieneni sitten hieman.",
-        "Totesin, että käämien välin on oltava pieni verrattuna käämien kokoon."
+        "Selitin, että yhä harvempi kenttäviiva ja siis yhä pienempi vuo kulkee vastaanottimen läpi."
       ]
     },
     {
