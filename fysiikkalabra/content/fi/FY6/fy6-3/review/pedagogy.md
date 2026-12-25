@@ -2,13 +2,18 @@ VERDICT: PASS
 CONTENT-HASH: a57ca6c280fcf080
 
 ## Blocking
-(none)
 
 ## Polish
-- content/fi/FY6/fy6-3/inquiry.json:188 — Koe 2 asks to compare the lamp's curve with the resistor's line, but the graph shows only the selected component's points and draws the curve only after three marks, while the experiment accepts two voltages — ask for at least three voltages and to compare with the line seen in Koe 1.
-- content/fi/FY6/fy6-3/inquiry.json:328 — a criterion expects the student to say the numbers are model values, but the prompt does not ask it — add that request to the prompt (as fy6-4 does) or drop the criterion.
+- inquiry.json:188 — Koe 2 asks for two voltages and "vertaa käyrää vastuksen suoraan", but the simulation draws the curve only after three marked points and shows only the chosen component's points — ask for at least three ("esimerkiksi $0{,}5$, $1{,}5$ ja $3{,}0\,\text{V}$") and say "vertaa muotoa Kokeen 1 suoraan".
+- inquiry.json:184,313 — Koe 2 (tests Ennuste 1), Koe 3 and the Johtopäätös start inside the closed "Lisää tutkittavaa" box; only Koe 1 shows — mark the conclusion or Koe 2 `"core": true`.
+- lesson.md:204 — "Siksi sen resistanssi on suuri, ja juuri lanka lämpenee" skips why a large resistance heats at the same current — add: "Sama virta kulkee johdossa ja langassa, joten suurin osa jännitteestä jää lankaan, ja sinne siirtyy suurin osa energiasta."
+- lesson.md:47 — "Kahden komponentin yli on sama jännite" — "Kahdella komponentilla on sama jännite".
+- inquiry.json:39,441 — "joten varaus on $Q = It$, joten …" — "joten varaus on $Q = It$: …"; "mutta virta pysyy myös samana" — "ja myös virta pysyy samana".
 
 ## Checked
-- Lesson, inquiry and exit ticket: predictions precede evidence, experiments vary one thing, feedback repairs misconceptions, seven-stage example.
-- Captures: contact sheet 1 and simulation at 390 px (controls and readout clear); option graphs match their options and disclose no values.
-- Sim code change judged from the captures only; simulation not driven in a browser.
+- Packet read in full (lesson, inquiry, exit ticket, sim spec); the hook's question is answered in Resistiivisyys.
+- Contact sheets 1–5 viewed; 6–8 (exercise solutions) only as a half-size montage, not judged.
+- Also opened: simulation 390, Tutki 1280, Ennusta 390, theory 1280 (parts 1–2), task figure 390, worked example 390.
+- Prediction figures give shapes without disclosing the result; lamp and length experiments can refute the predictions.
+- Folding of Koe 2–4 and the conclusion confirmed in preview/fy6-3.html.
+- Not checked: the simulation was not operated in a browser; exercises and solutions; theory 1280 part 3.

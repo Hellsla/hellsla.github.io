@@ -2,14 +2,17 @@ VERDICT: PASS
 CONTENT-HASH: f9150169c6d5dab7
 
 ## Blocking
-(none)
 
 ## Polish
-- content/en/FY6/fy6-5/lesson.md:167 — the example's formula stage opens with derived equations (R23, I1) without writing the voltage law and Ohm's law first — add the starting rows U - R1 I1 - R23 I1 = 0 before I1 = U : (R1 + R23).
-- content/en/FY6/fy6-5/inquiry.json:331 — a criterion expects the student to say the numbers are model values, but the prompt does not ask it — add that request to the prompt (as fy6-4 does) or drop the criterion.
+- sim.js canvas (simulaatio) — all six potentials are printed at once for Prediction 2's circuit, so Experiment 2's probe moves reveal nothing new — show a potential only when it is probed or recorded.
+- inquiry.json, koe-2 title — "potential meter" is not the instrument used elsewhere and suggests "potentiometer" — "Experiment 2: a round trip with the voltmeter".
+- inquiry.json, johtopaatos criteria — "the numbers are values of a model" is not asked in the prompt — remove it, or add "Say where the numbers come from."
+- inquiry.json, koe-2 — on a phone the experiment that Prediction 2 and the conclusion need is in the closed "More to investigate" box — add "core": true.
+- "How this has been asked in the matriculation exam" box — the task descriptions are Finnish on the English page ("virtamittarin kytkentä Kirchhoffin virtalain perusteella") — add English descriptions in the data behind the box.
 
 ## Checked
-- Lesson, inquiry and exit ticket: current and potential predictions precede the experiments; theory answers the opening question; example staged.
-- Captures: contact sheet 1; figures legible.
-- Simulation not driven in a browser.
-- Text read in this language; numbers and feedback agree with the task; wording suits its readers.
+- English packet read for lesson, inquiry, exit ticket and sim spec.
+- check_lesson.py not run according to the packet, and I did not run it.
+- Contact sheets 1–4 in English; simulation 390 and Tutki 1280 (part 1) at full size.
+- The opening question is answered under "A bird on a wire"; both predictions can be refuted by their experiments; task figures are legible at 390 and do not show their answers.
+- Not checked: simulation in a browser; exercises (contact sheets 5–7 not opened); theory at 1280 only as thumbnails.

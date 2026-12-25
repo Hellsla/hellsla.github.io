@@ -208,6 +208,7 @@
     },
     {
       "id": "koe-2",
+      "core": true,
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: varaus ja voima ja vastavoima",

@@ -208,6 +208,7 @@
     },
     {
       "id": "koe-2",
+      "core": true,
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: charge, force and reaction force",

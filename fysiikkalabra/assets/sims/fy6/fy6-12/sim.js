@@ -169,7 +169,7 @@ new p5((p) => {
     }
   }
 
-  // --- energy bars in eV: E_p green, E_k orange; full scale 2|q|U/e of an alpha particle -------------------------
+  // --- energy bars in eV: E_p ink (dark), E_k orange; full scale 2|q|U/e of an alpha particle -------------------------
   function bars(M, EpeV, EkeV) {
     const full = 2 * M.U, { zero, bs, bw } = G, s = bs / full;
     const x0 = narrow ? 60 : G.sep + 14, x1 = narrow ? 540 : 590;

@@ -2,15 +2,17 @@ VERDICT: PASS
 CONTENT-HASH: 00837d9187359c5c
 
 ## Blocking
-(none)
 
 ## Polish
-- content/en/FY6/fy6-3/inquiry.json:188 — Koe 2 asks to compare the lamp's curve with the resistor's line, but the graph shows only the selected component's points and draws the curve only after three marks, while the experiment accepts two voltages — ask for at least three voltages and to compare with the line seen in Koe 1.
-- lang/en.json (sims.fy6/fy6-3 `selite`, shared file) — the legend is over 15 words, so sim-embed folds it into a closed box titled "Assumptions of the model and explanation" above the other boxes (capture fy6-3-sim-390) — shorten to "Purple dots: current direction. Faint curve: the component's characteristic curve."
-- content/en/FY6/fy6-3/inquiry.json:328 — a criterion expects the student to say the numbers are model values, but the prompt does not ask it — add that request to the prompt (as fy6-4 does) or drop the criterion.
+- lang/en.json, sims.fy6-3.selite — the colour legend is 19 words, so sim-embed.js folds it (limit 15) into a second closed box, "Assumptions of the model and explanation", above "Assumptions of the model"; the meaning of the purple dots and faint curve is hidden in English only — shorten to "Purple dots: current direction. Faint curve: the component's characteristic curve."
+- inquiry.json Experiment 2 — two voltages are asked and the curve is to be compared with the resistor's line, but the curve appears only after three points and only for the chosen component — ask for three points and compare with Experiment 1.
+- lesson.md Resistivity — "So its resistance is large, and it is the wire that gets hot" skips why — add "The same current flows in cord and wire, so most of the energy is transferred to the wire."
+- inquiry.json sim `text` — "see what kind of characteristic curve the component gets" — "see what shape the component's characteristic curve has"; Experiments 1–3 "at at least" — "for at least".
+- lesson.md photo — "incandescent bulb" — "filament lamp", the term used elsewhere.
 
 ## Checked
-- Lesson, inquiry and exit ticket: predictions precede evidence, experiments vary one thing, feedback repairs misconceptions, seven-stage example.
-- Captures: contact sheet 1 and simulation at 390 px (controls and readout clear); option graphs match their options and disclose no values.
-- Sim code change judged from the captures only; simulation not driven in a browser.
-- Text read in this language; numbers and feedback agree with the task; wording suits its readers.
+- English packet read (lines 1–770: lesson, inquiry, exit ticket, sim spec); check_lesson.py not run according to the packet, and I did not run it.
+- English contact sheets 1–4 at three-quarter size, 5–8 at half size (5–8 not legible enough to judge text).
+- Full size: simulation 390, Tutki 1280.
+- Duplicate box traced to the word limit in templates/sim-embed.js.
+- Not checked: exercises; simulation behaviour in a browser.

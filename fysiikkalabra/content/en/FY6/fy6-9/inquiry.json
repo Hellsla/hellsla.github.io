@@ -17,7 +17,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "In the evening a phone battery has $10\\,\\%$ left. When the phone is connected to a charger, the charge level rises to about half in half an hour. The last ten percent, however, take almost as long as the whole first part, and the phone feels warm while charging. The charger is the same all the time.",
-      "question": "What changes during charging so that the current into the battery decreases even though the charger stays the same?"
+      "question": "What changes during charging so that charging slows down towards the end even though the charger stays the same?"
     },
     {
       "id": "kertaus",
@@ -165,6 +165,7 @@
     },
     {
       "id": "koe-2",
+      "core": true,
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: a charger voltage that is too small",
