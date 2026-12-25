@@ -132,8 +132,9 @@
       "id": "timeline-intro",
       "title": "A timeline of space exploration",
       "text": [
-        "Space exploration did not start with one big step. It grew in steps, and every step used what the earlier ones had learned. The timeline shows seven events from 1969 to 2022. It is not drawn to scale: the gaps between the dots are equal, but the gaps between the years are not.",
-        "Each event is a kind of answer to the same question: what do we need to go there, and what can we learn when we arrive? Stories of travel to the Moon were written long before the first rocket flew. In the Book Club you read one of them."
+        "Space exploration did not start with one big step. It grew in steps, and every step used what the earlier ones had learned. The timeline shows 25 events from 1957 to 2026. The list is not drawn to scale: the gaps between the dots are equal, but the gaps between the years are not. The bar above the list is drawn to scale.",
+        "Each event is a kind of answer to the same question: what do we need to go there, and what can we learn when we arrive? Stories of travel to the Moon were written long before the first rocket flew. In the Book Club you read one of them.",
+        "Before you press Play, make a guess: in which decade do you think the most events happened? Write it down. Then check your guess with the years in the list."
       ]
     },
     {
@@ -141,7 +142,7 @@
       "id": "fig-timeline",
       "file": "space-timeline.svg",
       "alt": "A vertical timeline with seven dots joined by a line. 1969, Apollo 11: first people land on the Moon. 1972, Apollo 17: last Apollo mission to land. 1990, Hubble: space telescope is launched. 1998, space station: first piece is launched. 2000, space station: people live there without a break. 2021, Ingenuity: first powered flight on Mars. 2022, Artemis I: uncrewed test flight to the Moon.",
-      "caption": "Figure 2. Seven events of space exploration. The years run downwards; the spacing is equal, not to scale. Sources: NASA (see Sources at the end of the page).",
+      "caption": "Figure 2. Seven of the events of space exploration (shown without JavaScript). The years run downwards; the spacing is equal, not to scale. Sources: NASA (see Sources at the end of the page).",
       "size": "small"
     },
     {
@@ -149,15 +150,15 @@
       "id": "sim-timeline",
       "title": "Explore the timeline",
       "sim": "space-timeline",
-      "lead": "Press an event to open a picture, a short text and where the picture comes from. Press it again to close it. Open two to compare them.",
+      "lead": "Press Play to watch the years run, or press an event to open a picture, a short text and its source. Pick a theme to show fewer events.",
       "howto": [
-        "Each row is one event. Press a row, or move to it with the Tab key and press Enter, to open it. Open several events to compare them. The up and down arrow keys move between the rows."
+        "Each row is one event. Press a row, or move to it with the Tab key and press Enter, to open it. Open several events to compare them. The arrow keys move between the rows. Play runs a clock from 1957 to 2026 in about 40 seconds at normal speed and opens each event in turn; Pause stops it, and Previous and Next step one event. If your device is set to reduce motion, there is no clock: use Previous and Next. The themes show only the events about that theme; All events shows every event again."
       ],
       "model": [
-        "The timeline is not drawn to scale: the rows are equally far apart, but the years are not. Photos are from NASA. Where there is no photo that could be checked at its source, the picture is a drawing made for this course, and its credit line says so."
+        "The list is not drawn to scale: the rows are equally far apart, but the years are not. The bar at the top is to scale, and its cursor shows the year. Photos are from NASA. Where there is no photo that could be checked at its source, the picture is a drawing made for this course, and its credit line says so. Every event shows the page where its date and fact were read, and the day it was checked."
       ],
       "calc": [
-        "The gaps between the events are not equal in years. From Apollo 11 to Apollo 17 is $1972-1969=3\\,\\text{years}$. From Apollo 17 to Hubble is $1990-1972=18\\,\\text{years}$. From Artemis I back to Apollo 17 is $2022-1972=50\\,\\text{years}$."
+        "The gaps between the events are not equal in years. From Apollo 11 to Apollo 17 is $1972-1969=3\\,\\text{years}$. From Apollo 17 to Hubble is $1990-1972=18\\,\\text{years}$. From Artemis I back to Apollo 17 is $2022-1972=50\\,\\text{years}$. From Sputnik 1 to Artemis II is $2026-1957=69\\,\\text{years}$, and one light-day is $3.00\\cdot10^{8}\\,\\text{m/s}\\cdot86\\,400\\,\\text{s}=2.59\\cdot10^{13}\\,\\text{m}$, about $25.9$ billion kilometres."
       ]
     },
     {
@@ -172,11 +173,11 @@
       ],
       "rows": [
         {
-          "label": "Years on the timeline",
+          "label": "Years",
           "cells": [
             "1969 to 1972",
             "1990 to today",
-            "2021 and 2022"
+            "2021 to 2026"
           ]
         },
         {
@@ -200,7 +201,7 @@
           "cells": [
             "People",
             "People: the station has had a crew without a break since November 2000, today usually seven people. A telescope with instruments.",
-            "A robot helicopter and an uncrewed spacecraft"
+            "A robot helicopter, an uncrewed spacecraft and, in 2026, four people on Artemis II"
           ]
         },
         {
@@ -212,7 +213,7 @@
           ]
         }
       ],
-      "note": "Values from NASA mission pages (see Sources). Apollo 13 was one of the seven Apollo missions and did not land; Lesson 10 is about it. The timeline stops in 2022: in April 2026 Artemis II carried four people around the Moon, without landing."
+      "note": "Values from NASA mission pages (see Sources). Apollo 13 was one of the seven Apollo missions and did not land; Lesson 10 is about it. In April 2026 Artemis II carried four people around the Moon, without landing."
     },
     {
       "type": "teksti",
@@ -695,7 +696,7 @@
       "type": "linkit",
       "id": "sources",
       "title": "Sources",
-      "lead": "Facts and dates on this page come from these pages, opened on 10 December 2026.",
+      "lead": "Facts and dates on this page come from these pages, opened on 10 and 12 December 2026.",
       "open": false,
       "links": [
         {
@@ -727,8 +728,76 @@
           "url": "https://www.nasa.gov/mission/artemis-i/"
         },
         {
+          "title": "NASA: Sputnik, 65 years ago",
+          "url": "https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/"
+        },
+        {
+          "title": "NASA: Yuri Gagarin, first human in space",
+          "url": "https://science.nasa.gov/resource/yuri-gagarin-first-human-in-space/"
+        },
+        {
+          "title": "NASA: Apollo 8",
+          "url": "https://www.nasa.gov/mission/apollo-8/"
+        },
+        {
+          "title": "NASA: Apollo 13",
+          "url": "https://www.nasa.gov/mission/apollo-13/"
+        },
+        {
+          "title": "NASA: Voyager 1",
+          "url": "https://science.nasa.gov/mission/voyager/voyager-1/"
+        },
+        {
+          "title": "NASA: Voyager 1 reaches one light-day from Earth",
+          "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+        },
+        {
+          "title": "NASA: STS-1",
+          "url": "https://www.nasa.gov/mission/sts-1/"
+        },
+        {
+          "title": "NASA: Mars Pathfinder",
+          "url": "https://science.nasa.gov/mission/mars-pathfinder/"
+        },
+        {
+          "title": "NASA: Spirit and Opportunity",
+          "url": "https://science.nasa.gov/mission/mars-exploration-rovers-spirit-and-opportunity/"
+        },
+        {
+          "title": "NASA: Huygens probe",
+          "url": "https://science.nasa.gov/mission/cassini/spacecraft/huygens-probe/"
+        },
+        {
+          "title": "NASA: Curiosity",
+          "url": "https://science.nasa.gov/mission/msl-curiosity/"
+        },
+        {
+          "title": "ESA: Touchdown! Rosetta’s Philae probe lands on comet",
+          "url": "https://www.esa.int/Newsroom/Press_Releases/Touchdown!_Rosetta_s_Philae_probe_lands_on_comet"
+        },
+        {
+          "title": "NASA: New Horizons",
+          "url": "https://science.nasa.gov/mission/new-horizons/"
+        },
+        {
+          "title": "NASA: Demo-2 launch",
+          "url": "https://www.nasa.gov/news-release/nasa-astronauts-launch-from-america-in-historic-test-flight-of-spacex-crew-dragon/"
+        },
+        {
+          "title": "NASA: Perseverance",
+          "url": "https://science.nasa.gov/mission/mars-2020-perseverance/"
+        },
+        {
+          "title": "NASA: James Webb Space Telescope",
+          "url": "https://science.nasa.gov/mission/webb/"
+        },
+        {
           "title": "NASA: Artemis II (opened on 23 December 2026)",
           "url": "https://www.nasa.gov/mission/artemis-ii/"
+        },
+        {
+          "title": "NASA: Images and media guidelines",
+          "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
         },
         {
           "title": "ESA: Earth Observation Programmes",
