@@ -169,7 +169,7 @@ Kun kokonaisvoima $\Sigma\overline{F}$ on vakio, kappale kiihtyy tasaisesti. Luv
 ```
 Vasemmalla on kokonaisvoiman impulssi ja oikealla liikemäärän muutos. Tämä on **impulssiperiaate**:
 ```kaavat
-impulssiperiaate :: \overline{I} = \Delta\overline{p}
+impulssi-liikemääräperiaate :: \overline{I} = \Delta\overline{p}
 ```
 missä $\Delta\overline{p} = \overline{p} - \overline{p}_0$ on liikemäärän muutos ($\text{kg}\cdot\text{m/s}$) ja $\overline{I}$ kappaleeseen vaikuttavan kokonaisvoiman impulssi ($\text{N}\cdot\text{s}$). Sanoin: kappaleen liikemäärä muuttuu yhtä paljon kuin kokonaisvoima antaa sille impulssia. Esimerkki: kärryn massa on $2{,}0\,\text{kg}$. Kärryä työnnetään liikkeen suuntaan $4{,}0\,\text{N}$:n kokonaisvoimalla $0{,}50\,\text{s}$. Impulssi on silloin $2{,}0\,\text{N}\cdot\text{s}$, ja kärryn nopeus kasvaa $1{,}0\,\text{m/s}$.
 
