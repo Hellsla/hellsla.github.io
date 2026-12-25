@@ -679,6 +679,7 @@ Opettajan vastaus sanatarkasti (kysymykseen, mitä "Vahvistan" koskee): "Hyväks
 | 1058 | fy6-12:n simulaatio: voimanuoli vakiopituinen (pituus riippui ennen levyvälistä eikä voimasta) ja käyttöohjeeseen "Punaisen nuolen pituus ei ole mittakaavassa: nuoli näyttää vain voiman suunnan." | valtuutus B 910; tiedekatselmoinnin löytämä virhe, näytettiin opettajalle 2026-12-25, opettaja: "hyväksyn". |
 | 1059 | fy6-9:n avauskysymys ei enää paljasta ennusteen 1 vastausta: "Mikä latauksen aikana muuttuu niin, että lataus hidastuu loppua kohti, vaikka laturi pysyy samana?" | valtuutus B 910; pedagogisen katselmoinnin löytämä virhe, näytettiin opettajalle 2026-12-25, opettaja: "hyväksyn". |
 | 1060 | Oppituntikalvot: kuvan taustaväri on sama kuin kalvon (tarkentaa B 825:tä) | opettaja 2026-12-25 kuvakaappauksesta en/fy1-1 "otsikko": "background color should be the same in the image as in the slide". Koskee kaikkia kalvoja, joissa kuvalla on oma paperipohja; muuttuneet kuvat näytetään ennen julkaisua. |
+| 1061 | FY1: rutiinista fy1-r-sn pois arvot s = 200, 300, 400, 500 ja 600 m (loppunollien tarkkuus epäselvä, vrt. B 1027), en fy1-5:n kahden palautteen aloitus, fy1-3 kokeen 1 erotussarake kolmella desimaalilla | valtuutus B 910; koordinaattori tarkisti, opettajalle kerrottu 2026-12-25. |
 
 
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-11-28 1–30, docs/hyvaksynnat.md`. Kohdat 1–29: PR #907; kohta 30: PR #903. Tarkistus: kirjattava suomenkielinen teksti on merkki merkiltä taulukon uusi-sarakkeen mukainen (näissä teksteissä ei sisältötiivistettä).
