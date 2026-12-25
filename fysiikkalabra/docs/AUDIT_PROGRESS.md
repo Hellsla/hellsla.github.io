@@ -249,16 +249,16 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| SIM-01 | – | Tarkista kunkin simulaation fysikaalinen laskentamalli, suureet, yksiköt, etumerkit ja … | kesken | | |
-| SIM-02 | – | Kerro mallin olennaiset oletukset opiskelijalle, jos ne vaikuttavat tulkintaan. | kesken | | |
-| SIM-03 | – | Erota oikea mittausaineisto, muokattu mittausaineisto, simuloitu aineisto ja … | kesken | | |
-| SIM-04 | – | Valikoituihin simulaatioihin avoin tutkimus, jossa opiskelija muuttaa itse muuttujia, … | kesken | | |
-| SIM-05 | – | Mahdollista tarkoituksenmukainen aineiston kopiointi/lataaminen CSV- tai … | kesken | | |
-| SIM-06 | – | Varmista, ettei simulaatiotehtävä jää lukuarvojen kopioimiseksi. Opiskelija tulkitsee … | kesken | | |
-| SIM-07 | – | Nosta näkyviin todellisia kokeellisia tutkimuksia simulaatioiden rinnalla. Simulaatio ei … | kesken | | |
-| SIM-08 | – | Testaa simulaatioiden ääriarvot, nollatilanteet, rajatilat, reset, yksiköt, mahdolliset … | kesken | | |
-| SIM-09 | – | Testaa kosketusnäyttö ja näppäimistö. Jos hiiren raahaus on ainoa tapa toimia, lisää … | kesken | | |
-| SIM-10 | – | Testaa, että kuvaajat, asteikot, suureet, yksiköt ja tulokset pysyvät johdonmukaisina … | kesken | | |
+| SIM-01 | – | Tarkista kunkin simulaation fysikaalinen laskentamalli, suureet, yksiköt, etumerkit ja … | korjattu | `docs/audits/2026-12-25-korjauslista/selain.md`: 6 vikaa korjattu; katselmoinnit puuttuvat | ks. selain.md |
+| SIM-02 | – | Kerro mallin olennaiset oletukset opiskelijalle, jos ne vaikuttavat tulkintaan. | vaatii päätöksen | `docs/audits/2026-12-25-korjauslista/selain.md`: fy4-14, fy5-12, fy6-12, fy7-8 | ks. selain.md |
+| SIM-03 | – | Erota oikea mittausaineisto, muokattu mittausaineisto, simuloitu aineisto ja … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: otos fy1-3, fy1-4, fy5-7, fy8-16 | ks. selain.md |
+| SIM-04 | – | Valikoituihin simulaatioihin avoin tutkimus, jossa opiskelija muuttaa itse muuttujia, … | vaatii päätöksen | `docs/audits/2026-12-25-korjauslista/selain.md`: 237 ohjattua koetta; avoin muuttujan valinta puuttuu | ks. selain.md |
+| SIM-05 | – | Mahdollista tarkoituksenmukainen aineiston kopiointi/lataaminen CSV- tai … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: Kopioi taulukko joka koetaulukossa | ks. selain.md |
+| SIM-06 | – | Varmista, ettei simulaatiotehtävä jää lukuarvojen kopioimiseksi. Opiskelija tulkitsee … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: ennuste ja oma johtopäätös tai tulkinta joka sivulla | ks. selain.md |
+| SIM-07 | – | Nosta näkyviin todellisia kokeellisia tutkimuksia simulaatioiden rinnalla. Simulaatio ei … | vaatii päätöksen | `docs/audits/2026-12-25-korjauslista/selain.md`: linkki FY10-tutkimukseen vain fy5-8 ja fy6-8 | ks. selain.md |
+| SIM-08 | – | Testaa simulaatioiden ääriarvot, nollatilanteet, rajatilat, reset, yksiköt, mahdolliset … | korjattu | `docs/audits/2026-12-25-korjauslista/selain.md`: 97 sivun ajo | ks. selain.md |
+| SIM-09 | – | Testaa kosketusnäyttö ja näppäimistö. Jos hiiren raahaus on ainoa tapa toimia, lisää … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: näppäimistö ja kosketus; ei oikealla laitteella | ks. selain.md |
+| SIM-10 | – | Testaa, että kuvaajat, asteikot, suureet, yksiköt ja tulokset pysyvät johdonmukaisina … | korjattu | `docs/audits/2026-12-25-korjauslista/selain.md`: fy5-6, fy8-5 | ks. selain.md |
 
 ## YO (10 kohtaa; tekijä: kurssit)
 
@@ -329,15 +329,15 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| UX-01 | – | Pitkät kaavat eivät aiheuta koko sivun hallitsematonta vaakavieritystä puhelimella. … | kesken | | |
-| UX-02 | – | Kuvaajien akselien tunnukset, yksiköt, asteikot, pisteet ja selitteet ovat luettavissa … | kesken | | |
-| UX-03 | – | Voimakuviot ja muut fysikaaliset kuvat ovat ymmärrettäviä ilman pelkkää värikoodausta. … | kesken | | |
-| UX-04 | – | Kaavojen ja leipätekstin fonttikoot muodostavat yhtenäisen kokonaisuuden. Vältä ylisuuria … | kesken | | |
-| UX-05 | – | Taulukot toimivat pienillä näytöillä ilman tietojen leikkautumista. Käytä tarvittaessa … | kesken | | |
-| UX-06 | – | Tarkista WCAG 2.2 AA:n soveltuvat kontrasti- ja muut saavutettavuusvaatimukset. Älä väitä … | kesken | | |
-| UX-07 | – | Keskeiset toiminnot toimivat näppäimistöllä ilman hiirtä; esimerkiksi tehtävät, … | kesken | | |
-| UX-08 | – | Näppäimistökohdistus näkyy selvästi ja kohdistusjärjestys on looginen. Ei … | kesken | | |
-| UX-09 | – | Sisällöllisillä kuvilla, kuvaajilla ja kaavioilla on tarkoituksenmukainen tekstivastine … | kesken | | |
+| UX-01 | – | Pitkät kaavat eivät aiheuta koko sivun hallitsematonta vaakavieritystä puhelimella. … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: CI:n check_layout.py | ks. selain.md |
+| UX-02 | – | Kuvaajien akselien tunnukset, yksiköt, asteikot, pisteet ja selitteet ovat luettavissa … | vaatii päätöksen | `docs/audits/2026-12-25-korjauslista/selain.md`: simulaationimiöt 9,4–12,5 px puhelimella | ks. selain.md |
+| UX-03 | – | Voimakuviot ja muut fysikaaliset kuvat ovat ymmärrettäviä ilman pelkkää värikoodausta. … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: otos kolmesta simulaatiosta | ks. selain.md |
+| UX-04 | – | Kaavojen ja leipätekstin fonttikoot muodostavat yhtenäisen kokonaisuuden. Vältä ylisuuria … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: CI:n check_layout.py | ks. selain.md |
+| UX-05 | – | Taulukot toimivat pienillä näytöillä ilman tietojen leikkautumista. Käytä tarvittaessa … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: CI:n check_layout.py | ks. selain.md |
+| UX-06 | – | Tarkista WCAG 2.2 AA:n soveltuvat kontrasti- ja muut saavutettavuusvaatimukset. Älä väitä … | vaatii päätöksen | `docs/audits/2026-12-25-korjauslista/selain.md`: axe, reflow ja simulaatiotekstien kontrasti mitattu; WCAG AA:ta ei väitetä | ks. selain.md |
+| UX-07 | – | Keskeiset toiminnot toimivat näppäimistöllä ilman hiirtä; esimerkiksi tehtävät, … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: Tab-kierros ja test_inquiry.py; valikkoa ei erikseen | ks. selain.md |
+| UX-08 | – | Näppäimistökohdistus näkyy selvästi ja kohdistusjärjestys on looginen. Ei … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: haun ja valikon dialogeja ei testattu | ks. selain.md |
+| UX-09 | – | Sisällöllisillä kuvilla, kuvaajilla ja kaavioilla on tarkoituksenmukainen tekstivastine … | jo kunnossa | `docs/audits/2026-12-25-korjauslista/selain.md`: CI:n check_a11y.py | ks. selain.md |
 | UX-10 | – | Opiskelija ymmärtää, mitä tallentuu paikallisesti, mitä varmuuskopio sisältää ja mitä … | kesken | | |
 | UX-11 | – | Testaa tallennuksen, viennin, tuonnin, palautuksen ja mahdollisen versiopäivityksen … | kesken | | |
 | UX-12 | – | Navigaatio toimii etusivulta moduuliin, oppitunnille, seuraavaan/edelliseen tuntiin ja … | kesken | | |

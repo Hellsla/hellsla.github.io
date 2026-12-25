@@ -278,7 +278,7 @@ new p5((p) => {
     const w = p.textWidth(s), xa = align === 'r' ? x - w : align === 'c' ? x - w / 2 : x;
     const x0 = Math.min(Math.max(xa, 2), 600 - w - 2);
     y = Math.min(Math.max(y, 0.8 * fh), 400 - 0.3 * fh);
-    p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, y);
+    p.noStroke(); p.fill(...(col === HEATC ? [168, 67, 0] : col || INKC)); p.text(s, x0, y);   // orange as text only: #a84300, 4,5:1 on this background (B 1037)
     labels.push({ s, x0, y0: y - 0.75 * fh, x1: x0 + w, y1: y + 0.25 * fh });
   }
   // a number in LaTeX with the page language's decimal sign (lang "format.decimal": {,} in Finnish, . in English)

@@ -250,5 +250,18 @@
   "expected": 16.673539,
   "tol": 0.02,
   "note": "doubling L and v keeps f1 = 100 Hz: 200 Hz is still an eigenfrequency"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'kieli'); I(R[1],1.5); I(R[2],60); I(R[0],700);",
+  "expr": "window.simState.solmut",
+  "expected": 36,
+  "tol": 0,
+  "note": "string 1,5 m, v = 60 m/s, 700 Hz is the 35th harmonic: 36 nodes"
+ },
+ {
+  "expr": "window.simState.kuvut",
+  "expected": 35,
+  "tol": 0,
+  "note": "and 35 antinodes"
  }
 ]

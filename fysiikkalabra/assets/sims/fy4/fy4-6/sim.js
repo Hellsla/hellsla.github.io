@@ -12,6 +12,7 @@
 // through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
   const g = 9.81, LEN = 2.0;                                              // m/s²; the plank's length (m)
+  const SLIDE = 0.94;                                                     // the slide (m), the same for every mass and screen width
   const SURF = { puu: [0.50, 0.30], muovi: [0.30, 0.20], kumi: [0.80, 0.60] };   // model values μ0, μ
   const YR = { 2: [14, 2], 3: [20, 4], 4: [28, 4] };                       // graph: F_μ range and tick step (N) per mass
   const HN = { sit: 250, dia: 400, gra: 230 };                            // panel heights when stacked on a phone
@@ -20,7 +21,7 @@ new p5((p) => {
   const D = { x: 468, y: 175, w: 92, h: 58 };                             // force diagram: the box's rectangle (set per layout)
   const GR = { x0: 52, x1: 330, y0: 128, h: 100 };                        // graph: origin and plot size (panel-local, set per layout)
   let btn, slA, lA, selM, selP, selSpeed, cbKomp, readout;
-  let d = 0, v = 0, running = false, done = false, trail = {}, trailKey = '', labels = [];
+  let tr = 0, d = 0, v = 0, running = false, done = false, trail = {}, trailKey = '', labels = [];
 
   const model = () => {
     const al = Number(slA.value()), r = al * Math.PI / 180, m = Number(selM.value()), [mu0, mu] = SURF[selP.value()];
@@ -29,7 +30,7 @@ new p5((p) => {
     const Fmu = slides ? mu * N : Gx, a = slides ? (Gx - Fmu) / m : 0;
     return { al, r, m, mu0, mu, G, Gx, Gy, N, Fmax, Fmu, a, slides };
   };
-  const restart = () => { d = 0; v = 0; running = false; done = false; };
+  const restart = () => { d = 0; v = 0; tr = 0; running = false; done = false; };
 
   p.setup = () => {
     p.createCanvas(600, 400).parent('sim-root');
@@ -72,8 +73,9 @@ new p5((p) => {
     const PL = plankLen(), sMax = LEN * 0.62, sMin = boxSize(M.m)[0] / 2 / (PL / LEN) + 0.03;   // box bottom centre along the plank (m)
     if (running && M.slides) {
       const dt = Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value());
-      v += M.a * dt; d += v * dt;
-      if (sMax - d <= sMin) { d = sMax - sMin; running = false; done = true; }
+      tr = Math.min(tr + dt, Math.sqrt(2 * SLIDE / M.a));                  // exact: s = at²/2, v = at
+      v = M.a * tr; d = M.a * tr * tr / 2;
+      if (d >= SLIDE - 1e-9) { d = SLIDE; running = false; done = true; }
     } else if (running && !M.slides) running = false;
     const key = selM.value() + selP.value();
     if (key !== trailKey) { trail = {}; trailKey = key; }
@@ -89,7 +91,7 @@ new p5((p) => {
     const fh = Math.round((narrow ? 14 : 13) * k);
     labels = [];
     p.background(250);
-    OY = 0; p.push(); situation(M, sMax - d, fh); p.pop();
+    OY = 0; p.push(); situation(M, sMax - d * (sMax - sMin) / SLIDE, fh); p.pop();
     OY = narrow ? HN.sit : 0; p.push(); p.translate(narrow ? 0 : 0, OY); diagram(M, fh); p.pop();
     OY = narrow ? HN.sit + HN.dia : 236; p.push(); p.translate(0, OY); graph(M, fh, k); p.pop();
     window.simState.labels = labels;
