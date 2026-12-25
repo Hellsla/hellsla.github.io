@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: c9b8b613e21a624c
+CONTENT-HASH: 06bd2b95ac3c3c20
 
 ## Blocking
-(none)
 
 ## Polish
-- lesson.md:65 — "niiden massa muuttuu kahdeksi fotoniksi": the pair turns into photons and its rest energy becomes their energy — "niiden massaa vastaava energia siirtyy kahdelle fotonille" (carried).
-- lesson.md:19 (figure rontgen, aria-label) — "Luihin osuvat fotonit pysähtyvät": part of them passes — "Suuri osa luihin osuvista fotoneista pysähtyy" (carried).
-- inquiry.json:134 (simulaatio.calc) — the line share is counted for any tumour — "jonkin kasvaimen keskipisteestä" (carried).
+- lesson.md:65 — "niiden massa muuttuu kahdeksi fotoniksi": the pair becomes photons and its rest energy their energy — "niiden massaa vastaava energia siirtyy kahdelle fotonille" (carried).
+- inquiry.json (simulaatio.calc) — with two tumours the share counts lines near either one — "jonkin kasvaimen keskipisteestä" (carried).
+- lessons/FY8/fy8-14/lesson-answers.py — Am-241 432,2 a, the lesson says 433 a; the 2 % result is the same — use 433.
+- inquiry.json (ennuste-3 pending) — "Teoriatiivistelmän kohdan": the stage is now called Teoria — "Teorian kohdan".
 
 ## Checked
-- Every line that differs from the fi version read; formulas, numbers and right options are the same as in fi.
-- Changes since the last PASS: pictures of `rontgen` and `sadehoito`, and `pending` in sim.js (shared with fi).
-- `rontgen` viewed: electrons from cathode to anode, light shadows where rays through the bones meet the detector. `sadehoito` viewed: five beams cross only at the tumour, 5 · 0,40 Gy = 2,0 Gy.
-- Simulation run in the browser (fi page, same code): N = 10/20/50/200 gives 4,1/1,0/1,0/0 cm and 30/20/30/32 %, as the feedback and the model answer say; `pending` only when there is no distance to show.
-- Recomputed: example 3,59; annihilation 511 keV; siirto 772 MBq and its mistakes; check 2 1,24·10²⁰ Hz and its mistakes; Tc-99m 6 % after a day; lead ratio 15.
-- Added explanations (spectrum, half-value thickness, intensity, metastasis, noise) are right.
-- Hash the same at the start and the end.
+- Recomputed: worked example 2,353, 4,198 and ratio 3,59; 511 keV; siirto 772 MBq and mistakes 116,6, 600, 304,8; check 2 1,24·10²⁰ Hz and both mistakes; body shares 0,05, 1,7 and 3,4 %; lead ratio 15; TOF 6,0 cm and 4,5 cm for 0,3 ns.
+- Simulation run in the browser: N = 10, 20, 50, 200, 2000 gives 4,1, 1,0, 1,0, 0, 0 cm and 30, 20, 30, 32, 27,7 %, as feedback and model answer say; lesson-answers.py agrees.
+- Model limits stated: no attenuation, scatter, positron range, random coincidences or time of flight; chance at small N said.
+- koe-1 varies only N; patient and detection mode are locked.
+- Figures 2–6 viewed: tube polarity, bone shadows, opposite photons, five beams 5 · 0,40 Gy, thickness gauge, I/I₀ curves to scale.
+- Every choice has one correct option; distractor feedback right.
+- Justification, optimisation and "no dose limits for the patient" right.
 - Not checked from sources: patient doses, attenuation coefficients.
+- Hash the same at the start and the end.

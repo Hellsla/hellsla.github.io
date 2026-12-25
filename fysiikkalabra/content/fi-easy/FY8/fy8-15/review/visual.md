@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 93fef00823f88b99
+CONTENT-HASH: 43b2702f9d06a573
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] lesson.md, list "Neljä perusvuorovaikutusta": "Sen välittäjää gravitonia ei ole havaittu (hypoteettinen eli vain oletettu)." — the bracket hangs after "havaittu" — "Sen oletettua eli hypoteettista välittäjää, gravitonia, ei ole havaittu." 
 
 ## Checked
-- Delta: redrawn hero and "skaalat" (same drawings as fi, which were captured at 360 and 1280 px; hero webp opened) against the plain-language alt texts: they agree.
-- Pion-decay transfer task opening on the fi-easy page at 1280 px (t-0-1280): short sentences, reaction renders; rest of the text judged from inquiry.json.
+- batch delta review: fig-1–7 at 390, fig-row-1280, stage-selita-390-1…8 (valence quarks, gravitation item, plain Q equation); diff read.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

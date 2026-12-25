@@ -2,7 +2,7 @@ ok   lint
 ok   latex
 ok   i18n (en 0 error(s); fi-easy 0 error(s))
 ok   build
-ok   inquiry (56 passed, 0 failed)
+ok   inquiry (57 passed, 0 failed)
 ok   answer positions
 ok   layout 360 px
 ok   layout 390 px

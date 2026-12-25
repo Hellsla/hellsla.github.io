@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: bc68d2c8b2b3390b
+CONTENT-HASH: c0a3317bc49be991
 
 ## Blocking
 
 ## Polish
+- lesson.md:13 — "the name tells whether the photon was produced in …, or in a transition in the inner shell …, or in a transition in a nucleus, or …" lists the origins without saying which name goes with which — "X-ray photons come from electrons slowing down or from inner-shell transitions, gamma photons from a nucleus or from annihilation".
 
 ## Checked
-- Full review: lesson, inquiry and exit ticket read; the simulation's model code read and run in a browser.
-- Worked example: shares 0.1957 and 0.05449, ratio 3.59.
-- Annihilation: 511 keV = 8.187·10⁻¹⁴ J, 1.24·10²⁰ Hz. Time of flight: 0.40 ns gives 6.0 cm, on the side of the detector that fired first.
-- Transfer: 300 MBq · 2^(150/110) = 772 MBq; mistakes 116.6, 600 and 304.8 come from the errors their feedback names.
-- Technetium 6 % left after 24 h, americium 1.6 % decayed in ten years, 25 kGy warms by about 6 K: right.
-- Simulation run: error 4.1, 1.0, 1.0, 0 and 0 cm at N = 10, 20, 50, 200 and 1000; share 32 % at 200, as in the texts. No page errors.
-- The new `pending` line names the error reading exactly when there is none (N = 0, or one detector only) and is empty otherwise. No template on this branch reads it yet, so it has no visible effect here.
-- Figures rendered: X-ray shadow light behind bone; half-value curves pass through 0.50 at 1.1 and 3.4 cm; photons leave at 180°; radiotherapy five beams of 0.40 Gy give 2.0 Gy in the tumour, also with the narrower body outline.
-- Thickness gauge: more paper, fewer beta particles through: right.
+- Full review: lesson, inquiry, exit ticket, sim code; figures and the sim capture opened.
+- Worked example: 0.1957, 0.05449, ratio 3.59.
+- Annihilation 511 keV; frequency 1.24·10²⁰ Hz, mistakes 1.24·10¹⁷ and 7.71·10³⁸; transfer 772 MBq, mistakes 116.6, 600 and 304.8.
+- Energy table: 0.05, 1.7 and 3.4 % through 20 cm; half-value ratios 7 and 2.
+- PET model repeated in own code and the simulation run in a browser: 4.1, 1.0, 1.0, 0 and 0 cm at N = 10, 20, 50, 200 and 2000; share 32 % at 200, 28 % at 2000, as in the texts. No page errors.
+- Tumour concentration about 56 times the body's: "tens of times" holds.
+- Time of flight: 0.40 ns gives 6.0 cm towards the detector that fired first; 0.3 ns gives a few centimetres.
+- Technetium 6 % after a day, americium 1.6 % in ten years, 25 kGy about 6 K, lead ratio 15.
+- Optimisation is told apart for imaging and radiotherapy; one correct option in each choice task.

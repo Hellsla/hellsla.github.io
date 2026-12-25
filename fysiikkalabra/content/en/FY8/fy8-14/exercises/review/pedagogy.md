@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 076c530cefa3994b
+CONTENT-HASH: 5cf9beff821e075c
 
 ## Blocking
-(none)
 
 ## Polish
-- solutions.md, aluminium-plate count-rate task — carried over: the lead-in names the logarithm step but the rows skip it; show the ln rows.
+- exercises.json:259 — "half-value layer" differs from the chapter's term — "Check which photon energy the half-value thickness is for."
 
 ## Checked
-- Judged the delta: L1-05 half-life 432 a to 433 a in the task, solution and answers.py.
-- Task and solution agree: (1/2)^(100/433) = 0.852, A = 31.5 kBq, answer 32 kBq unchanged.
-- It matches the lesson's smoke-detector paragraph; level, wording and solution steps are otherwise unchanged.
+- Delta: new mistake values 150.2, 5, 2.5 and 1.727 each match one error; feedback asks for the missed step without giving the answer.
+- PET image wording, "Reading the table" and the significant-figure sentence are clear. Hash unchanged.

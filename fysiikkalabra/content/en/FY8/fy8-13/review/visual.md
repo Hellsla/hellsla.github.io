@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 81cb897794b5d2c9
+CONTENT-HASH: 581c438a44e7a208
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] sim at 390 px, r = 4.0 m — photon dots cross the "r = 4.0 m" label — draw the labels above the photons.
+- [Minor] solution of the graph-reading task (Reasonableness) — the display equation splits the sentence, so a new line starts "and the graph is near zero there" — make "$80\,\mu\text{Sv/h} : 32 = 2.5\,\mu\text{Sv/h}$" inline.
 
 ## Checked
-- Batch delta review: changed passages captured at 390 px from the built en page (details and choices opened; scratchpad snip-les13-en); no KaTeX errors, page width 390.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: sim-390, r = 4 m at 390 and 1280 (own capture), figs 1-5 and 8, fig-row-1280, open-tarkista 1-4; feedback wording from the diff.

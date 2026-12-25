@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 922c761c2ad28615
+CONTENT-HASH: d53501d25a96e407
 
 ## Blocking
 
 ## Polish
-- content/fi/FY8/fy8-14/inquiry.json:134 — "kasvaimen keskipisteestä" for the line share reads as one tumour; the share counts lines near either of two. — "jommankumman kasvaimen keskipisteestä".
+- inquiry.json, ennuste-3 `reveal.pending` — "lukenut Teoriatiivistelmän kohdan Sädehoito" uses the old stage name. — "Palaute avautuu, kun olet lukenut Teorian kohdan Sädehoito."
+- lesson.md, "Röntgensäteily syntyy, kun …" and "Potilasta ympäröi ilmaisinrengas …" — two dense paragraphs of about 126 words. — Start a new paragraph at "Jarrutussäteilyn spektri on jatkuva" and at "Varsinainen kuva syntyy vasta".
 
 ## Checked
-- Judged as the change since the last figure review (git diff): two lines in figures.py; lesson.md and inquiry.json not in the diff.
-- X-ray figure viewed at 390 px: narrower body, bone lead lines point to the two shadows, legible.
-- The other theory figures viewed: legible, no new disclosure.
-- Simulation at 390 px: ring, image panel and controls understandable, no page errors.
-- The exercise changes belong to the exercise review and were not judged here.
+- Full review: path from the prerequisites; both halves of the opening question answered (PET coincidence, multi-beam therapy).
+- Predictions 1–2 are tested by the varying-N experiment with patient and detection locked; prediction 3 is gated on theory.
+- Simulation captures (390, 1280): ring, computed image, controls and readout clear; assumptions in closed boxes.
+- Figures 2–4 and 6 legible at 390; dose ratio and half-thickness readable.
+- Staged example, transfer mistake values, checks, exit ticket and Finnish followable.

@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4103bcf7fdf66aba
+CONTENT-HASH: 75ee2128555e6292
 
 ## Blocking
 
 ## Polish
-- lessons/FY8/fy8-14/answers.py:3 — the docstring says "Data as in lesson-answers.py", but lesson-answers.py:10 and :80 still use Am-241 432,2 a, while the set uses 433 a — use 433 a there too (no answer changes).
-- exercises.json fy8-14-L2-08 — tolerance 0.06 rejects 1,8 cm, which comes from a bone half-value layer read as 1,2 cm, within the stated 0,1 cm reading accuracy — widen it to about 0.11.
+- solutions.md:222 (Järkevyys) — "puolittuu siis noin kolme kertaa enemmän kuin säde A" reads as a ratio, but 3,7 − 0,56 ≈ 3 is a difference (the ratio is 6,6); 2³ = 8 needs the difference — "Säteen B matkalla on siis noin kolme puolittumista enemmän kuin säteen A matkalla".
 
 ## Checked
-- The delta is one docstring line, 432,2 a → 433 a. It now matches the code (line 15), the task text and the solution of L1-05.
-- L1-05: 100/433 = 0,23095, factor 0,85208, A = 31,53 kBq → 32 kBq.
-- All 20 numeric answers recomputed with own formulas: they agree with answers.py, and answers and tolerances are the same as in the Finnish set.
-- No 432 a is left in the task texts or solutions.
+- Delta review: new hints, the PET feedback and model answer, wording of six solutions.
+- Mistake values recomputed: 600 : 3,993 = 150,2; 5 and 2,5 µSv (answer 10); 6,64 · 0,26 = 1,727 mm (answer 26 mm). Each is the error its hint names.
+- PET: an image computed from many lines shows the place of the tracer: right and as the lesson says; one correct option.
+- L1-02: 37,67 → 38 MBq, the reason for two figures sound. L1-05: about 15 % less in 100 a.
+- Ratio table: 0,685, 0,679, 0,699, 0,676 right; "Taulukon lukeminen" fits.
+- answers.py: all 20 numeric answers within tolerance; answers and mistake values the same as in fi.
 - Hash the same at the start and the end.

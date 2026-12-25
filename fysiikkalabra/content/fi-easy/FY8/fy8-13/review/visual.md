@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e5724eecfe643b23
+CONTENT-HASH: edb80033f05cd72e
 
 ## Blocking
 (none)
@@ -8,7 +8,7 @@ CONTENT-HASH: e5724eecfe643b23
 (none)
 
 ## Checked
-- Batch delta review: changed passages captured at 390 px from the built fi-easy page (details and choices opened; scratchpad snip-les13-fi-easy); no KaTeX errors, page width 390.
+- batch delta review: sim-390, sim-t100-390, fig-1–5 and fig-8 at 390, fig-row-1280; diff of changed wording and numbers (feedback, 15,0 min solution, simulation assumption, card priors, neliölaki alt text) read; no problems seen.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

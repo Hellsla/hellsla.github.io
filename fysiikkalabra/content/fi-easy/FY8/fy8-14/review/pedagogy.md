@@ -1,12 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: c9b8b613e21a624c
+CONTENT-HASH: 06bd2b95ac3c3c20
 
 ## Blocking
 
 ## Polish
-- lang/fi-easy.json:2749 — "Kasvainta ei ole. Siksi merkkiaine on jakautunut tasaisesti" turns the evidence round. — "Merkkiaine on jakautunut tasaisesti: kasvainta ei ole."
+- inquiry.json, ennuste-3 `reveal.pending`: "Palaute avautuu, kun olet lukenut Teoriatiivistelmän kohdan Sädehoito." The stage is named Teoria. Fix: "Palaute avautuu, kun olet lukenut Teoria-vaiheen kohdan Sädehoito."
+- inquiry.json, tarkistus-2 "2. Laske annihilaatiofotonin taajuus": it rehearses $E = hf$ from an earlier chapter rather than this chapter's goals. A layer-attenuation or coincidence-reasoning calculation would test the lesson better.
 
 ## Checked
-- Judged as the change since the last figure review (git diff): two lines in figures.py and five new prior-knowledge lines in meta.json; lesson.md, inquiry.json and exit ticket not in the diff.
-- The prior-knowledge lines are short, plain and relevant; they give no answer to a prediction.
-- The changed X-ray figure is shared with the Finnish version and was viewed there at 390 px.
+- Full review: path from fy8-13 to X-ray, tracer, PET, radiotherapy and safety is followable; both opening questions are answered.
+- Predictions precede evidence; koe-1 varies only N, and its recorded distance and share of lines can refute "one" or "two is enough".
+- Feedback and mistake values (transfer, frequency, error-spotting) repair the named errors.
+- Worked example staged, one step per stage.
+- Figures (X-ray, PET, radiotherapy, thickness gauge, attenuation graph) legible at 390 px with labels beside colour.
+- Simulation at 390 and 1280 px: picture, controls, readout and closed boxes usable; lead says what to do.
+- Table task data is sufficient and fits 360–390 px.
+- Selkeä suomi and glossary terms consistent; exit ticket tests the core ideas.

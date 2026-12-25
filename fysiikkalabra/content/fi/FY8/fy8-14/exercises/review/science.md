@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: b960aa2e5963f496
+CONTENT-HASH: 42eacb72eda2d669
 
 ## Blocking
 
 ## Polish
-- lessons/FY8/fy8-14/answers.py:3 — the docstring says "Data as in lesson-answers.py", but lesson-answers.py:10 and :80 still use Am-241 432,2 a, while the set uses 433 a — use 433 a there too (no answer changes).
-- exercises.json fy8-14-L2-08 — tolerance 0.06 rejects 1,8 cm, which comes from a bone half-value layer read as 1,2 cm, within the stated 0,1 cm reading accuracy — widen it to about 0.11.
+- solutions.md:222 — "säde B puolittuu noin kolme kertaa enemmän kuin säde A" can be read as three times as many; the number meant is the difference 3,7 − 0,56 ≈ 3 halvings, as 2³ needs — "säde B puolittuu noin kolme kertaa useammin eli puolittumisia on noin kolme enemmän", or only the latter.
+- exercises.json fy8-14-L2-08, carried over — tolerance 0.06 rejects 1,8 cm, which comes from a half-value layer read as 1,2 cm — widen it to about 0.11.
 
 ## Checked
-- The delta is one docstring line, 432,2 a → 433 a. It now matches the code (line 15), the task text and the solution of L1-05.
-- L1-05: 100/433 = 0,23095, factor 0,85208, A = 31,53 kBq → 32 kBq.
-- All 20 numeric answers recomputed with own formulas: they agree with answers.py and lie within tolerance of exercises.json.
-- No 432 a is left in the task texts or solutions.
+- Delta review: the added `mistakes` and the changed sentences. Unchanged tasks stand on the earlier PASS.
+- L1-02: 600 : 3,993 = 150,2 is the linear division; key 37,7 → 38 MBq.
+- L2-04: 30 · 4 · 5/60 = 10 µSv; 5 is a factor 2 instead of 4 and 2,5 is no distance correction.
+- L2-07: 6,64 · 3,9 mm = 25,9 → 26 mm (a minimum, rounded up); 1,727 is the value for 140 keV photons.
+- No mistake value lies inside the accepted range of its task, and each feedback names its error without giving the answer.
+- "Monista janoista laskettu kuva" is right and matches the brief better than one crossing point.
+- Am-241: "vähemmän kuin 50 %" is right for a loss of about 15 % in 100 a.
 - Hash the same at the start and the end.

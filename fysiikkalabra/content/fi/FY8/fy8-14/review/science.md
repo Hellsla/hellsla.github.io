@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 922c761c2ad28615
+CONTENT-HASH: d53501d25a96e407
 
 ## Blocking
-(none)
 
 ## Polish
-- lesson.md:15 (figure rontgen, aria-label) — "Luihin osuvat fotonit pysähtyvät": the text says part of them passes (half-value thickness 1,1 cm) — "Suuri osa luihin osuvista fotoneista pysähtyy".
-- inquiry.json:134 (simulaatio.calc) — the line share is counted for any tumour, not one — "jonkin kasvaimen keskipisteestä".
+- inquiry.json:134, sim `calc` — "Kirkkain kohta on se piste, jossa osumia on eniten" does not say what happens in a tie, which the code settles by the pixel nearest the centre of gravity of the equally bright ones — add it in a few words.
+- lessons/FY8/fy8-14/lesson-answers.py:10 and :80 — Am-241 432,2 a, while the lesson and the exercises use 433 a — use 433 (the 2 % does not change).
 
 ## Checked
-- Changes since the last PASS: pictures of `rontgen` and `sadehoito`, their leader lines and body outline in figures.py, and `pending` in sim.js. No text or number changed.
-- `rontgen` viewed: electrons from cathode to anode; the light shadows on the detector lie where straight rays from the anode through the two bones meet it.
-- `sadehoito` viewed: five beams cross only at the tumour, 5 · 0,40 Gy = 2,0 Gy. `pet`, `kontrasti` (halving at 1,1, 2,2 and 3,4 cm) and `mittari` also right.
-- Simulation run in the browser: N = 10/20/50/200/1000 gives 4,1/1,0/1,0/0/0 cm and 30/20/30/32/28 %, the same as lesson-answers.py and the texts. `pending: ['virhe']` appears only when there is no distance (N = 0, no tumour, single photons).
-- Recomputed: example 2,353, 4,198, ratio 3,59; annihilation 8,187·10⁻¹⁴ J = 511 keV; siirto 772 MBq (116,6, 304,8); check 2 1,24·10²⁰ Hz (1,24·10¹⁷, 7,71·10³⁸).
-- Tc-99m 6,3 % after a day; Am-241 98,4 % after 10 a; 25 kGy ↔ 6 K; lead 3,9 : 0,26 = 15.
-- Table: ratios 6,7 and 2,2; 20 cm of tissue passes 0,05/1,7/3,4 % from the rounded thicknesses, 0,05/1,6/3,3 % from the unrounded ones as stated.
-- One right option in each choice; coincidence, time of flight and dose limits right.
+- Whole lesson, inquiry, exit ticket, sim-spec and sim.js read.
+- Recomputed: worked example 3,59; transfer 772 MBq and mistakes 116,6, 600, 304,8; photon 511 keV and 1,24·10²⁰ Hz; Tc-99m 6,3 % after 24 h; 0,40 ns gives 6,0 cm; 25 kGy warms water 6 K; Am-241 loses 1,6 % in 10 a.
+- Energy table: 0,05, 1,7 and 3,4 % through 20 cm and half-value ratios 6,7, 3,1 and 2,2 follow from the shown values.
+- Simulation run through its adapter: the brightest spot is 4,1, 1,0, 1,0 and 0 cm from the tumour at N = 10, 20, 50 and 200; shares 30, 20, 30 and 32 %, and 28 % at N = 2000. All as in the feedback and the model answer.
+- The experiment varies only N; the texts say that small N depends on chance and that the model leaves out arrival times, scatter, attenuation and positron range.
+- Time-of-flight PET, positron range and reconstruction from many lines are stated correctly and alike in theory, feedback and exit ticket.
+- Figures viewed: X-ray, PET, radiotherapy (5 · 0,40 = 2,0 Gy), thickness gauge and the two curves are right.
+- Every choice has one correct option; every wrong option's feedback is right.
 - Hash the same at the start and the end.
-- Not checked from sources: patient doses, attenuation coefficients.

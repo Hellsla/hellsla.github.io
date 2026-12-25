@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 373791ff6dcd2f16
+CONTENT-HASH: 42eacb72eda2d669
 
 ## Blocking
 (none)
@@ -8,8 +8,7 @@ CONTENT-HASH: 373791ff6dcd2f16
 (none)
 
 ## Checked
-- Delta: changed task texts, options and solutions captured at 390 px from the built fi page with every level and solution open (scratchpad snip-ex14-fi); no KaTeX errors, page width 390.
-- Lines inside display equations read in the captured solution blocks where shown; no full-page recapture of unchanged exercises.
+- delta: own 390 px element captures of preview/fy8-14.html (all details open): 600 MBq Vastaus, PET choices and Mallivastaus, Muunnokset; no KaTeX errors, width 390. New mistake feedbacks read in the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

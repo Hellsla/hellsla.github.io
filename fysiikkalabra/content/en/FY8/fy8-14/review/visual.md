@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: bc68d2c8b2b3390b
+CONTENT-HASH: c0a3317bc49be991
 
 ## Blocking
 
 ## Polish
-- [Minor] simulation at 360 px (not changed by this delta) — the y-axis tick "−15" overlaps the detector ring, its "1" drawn on the ring — move the image panel a little right or shrink the ring on narrow screens.
-- [Minor] figure sadehoito — for science: the beams are wider than the tumour, so they also overlap just around it, while the description says they intersect only at the tumour.
+- [Minor] sim at 390 px — the minus sign of the y tick "−15" touches the detector ring — move the image a few pixels right or shrink the ring.
+- [Minor] exit-ticket.json answer — "calculated from many segments … formed from many segments" repeats — end with "... a stretch of only a few centimetres on the segment, which is still not a point."
+- [Minor] inquiry.json feedback — "a little over a quarter ... (N = 2000: 28 %). When N was 200, the share was 32 %" reads disjointedly — "the share was 32 % at N = 200 and 28 % at N = 2000."
 
 ## Checked
-- Delta: radiotherapy picture with the narrower body outline (compared with the previous picture) and the simulation after the sim.js change.
-- Opened sade-1280, sade-360, sim-360 (with a crop) and sim-1280 (preview page, idle state).
-- All five sources are now outside the body; leader lines and dose labels are clear; no KaTeX errors or horizontal overflow.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: sim-390, sim-t50-390 and -1280, figs 1-6, fig-row-1280; text changes read from the diff.

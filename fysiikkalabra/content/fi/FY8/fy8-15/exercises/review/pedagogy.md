@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2baf4bf5cae816f6
+CONTENT-HASH: 727b751723405385
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: "exact": true on whole-number answers (charges, counts), and new common-mistake messages.
-- A charge number or a count cannot sensibly be rounded, so exact matching fits.
-- The mistake values match one real error each (pion mass left out 177,4; one electron rest energy 2,427 pm; one gram only; total instead of per particle).
-- Each message asks a guiding question and names no answer value.
+- Delta: lambda decay answer 37,841 MeV now matches the three-decimal data and the solution's Vastaus; tolerance unchanged in relative terms.
+- The existing mistake value 177,4 still matches the pion-omitted error.
+- Spelling fixes (omegabaryoni, vety-ytimeen, antileptoni) are correct and applied consistently.

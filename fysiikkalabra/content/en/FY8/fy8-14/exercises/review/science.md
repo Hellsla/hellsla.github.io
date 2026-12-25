@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 076c530cefa3994b
+CONTENT-HASH: 5cf9beff821e075c
 
 ## Blocking
 
 ## Polish
-- lessons/FY8/fy8-14/answers.py:3 — the docstring says "Data as in lesson-answers.py", but lesson-answers.py:10 and :80 still use Am-241 432.2 a, while the set uses 433 a — use 433 a there too (no answer changes).
-- exercises.json fy8-14-L2-08 — tolerance 0.06 rejects 1.8 cm, which comes from a bone half-value layer read as 1.2 cm, within the stated 0.1 cm reading accuracy — widen it to about 0.11 (carried over).
-- exercises/solutions.md:504 (L2-09) — three significant figures from a half-life read to about ±5 min — give 330 min ± 15 min (carried over).
+- exercises.json (L2-08) — tolerance 0.06 rejects 1.8 cm, a result within the stated reading accuracy — about 0.11 (carried over).
+- solutions.md (L2-09) — three significant figures from a half-life read to about ±5 min — 330 min ± 15 min (carried over).
 
 ## Checked
-- The delta is one docstring line, 432.2 a → 433 a. It now matches the code (line 15), the task text and the solution of L1-05.
-- L1-05: 100/433 = 0.23095, factor 0.85208, A = 31.53 kBq → 32 kBq.
-- All 20 numeric answers recomputed with own formulas: they agree with answers.py, and answers and tolerances are the same as in the Finnish set.
-- No 432 a is left in the task texts or solutions.
+- Delta review; earlier checks stand.
+- Mistake values recomputed: 150.2 MBq (600 divided by the number of half-lives), 5 and 2.5 µSv (distance taken linearly, distance ignored), 1.727 mm (half-value thickness of 140 keV). Feedback fits and gives no answer away.
+- Keys: 37.67 → 38 MBq, 10 µSv, 25.9 → 26 mm.
+- "An image calculated from many segments" is right and matches the brief's lesson; option feedback and model answer now say the same.
+- The new rounding reason for 38 MBq is sound; "Reading the table" names the source rightly.
 - Hash the same at the start and the end.
