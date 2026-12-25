@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 471e9b53524445f0
+CONTENT-HASH: 26b4d90179387339
 
 ## Blocking
 
 ## Polish
-
+- [Minor] lesson.md, uncertainty paragraph — "This fits when …" has a vague "This"; write "This estimate works when …".
 
 ## Checked
-- top-390, intro-1280, fig-1-390, fig-4-390, stage-herata-390, stage-sovella-390-1, stage-tutki-390-3.
-- New learning goal and hook read well; hero picture clear.
-- Limit-line exercise is collapsed in the captures: its SVG is identical to the previous one apart from the alt text (compared by script); new alt text read in the diff.
+- batch delta review: fy3-13 fig-1..4 and fig-6..8-390, fig-row-1280; changed choice, feedback and paragraph rendered at 390 px: legible, nothing clipped.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish (English prose) 4 · accessibility 5

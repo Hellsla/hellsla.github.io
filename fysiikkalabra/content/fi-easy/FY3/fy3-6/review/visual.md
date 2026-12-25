@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e3ff630697a9ec13
+CONTENT-HASH: a18426e90baa5667
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: the reworded opening in lesson theory and worked example 1.
-- Own element captures from the current preview page: each changed paragraph at 390 px, and its surrounding block at 1280 px.
-- Natural wording, terms and maths render correctly; no clipping.
-- Hash run at start and end, unchanged.
+- batch delta review: sim-390, fig-1..4-390, fig-row-1280, theory-1280-1..3; new opening sentence reads naturally, layout intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

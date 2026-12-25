@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3ae58b2d72a5d9dc
+CONTENT-HASH: ea8268df846e080b
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] inquiry.json, Koe 1 ja 2 — "Painike Tallenna mittaus lisää vain pisteen simulaation kuvaajaan", but it also adds a row to the simulation's own table — write "lisää mittauksen vain simulaation omaan taulukkoon ja kuvaajaan".
+- [Minor] lesson.md, Kelvin formula (theory-1280-3) — the notation $T/\text{K}$ is not explained for an S2 reader — add "$T/\text{K}$ tarkoittaa kelvinlämpötilan lukuarvoa."
 
 ## Checked
-- Delta: exp-exp-1-390-1, -2, exp-exp-2-390-1, -2, sim-390, fig-1..5-390, theory-1280-1, -2.
-- Button names Kirjaa and Tallenna mittaus match the captures; sim.js table code searched for the latter.
-- Contact sheets were not opened.
+- batch delta review: sim-390, fig-1..5-390, fig-row-1280, theory-1280-1..3; new formula renders clearly.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

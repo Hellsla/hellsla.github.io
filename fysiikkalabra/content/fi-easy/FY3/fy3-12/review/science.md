@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b22e911b65d31b55
+CONTENT-HASH: 964675836c4424bc
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: figure fy3-12/balance at the table activity, and one hint.
-- Figure (code and description): 240 in and 240 out without an atmosphere; 240 + 150 = 390 in and 390 out with one. It agrees with the table beside it and says the values are a simple model's.
-- The figure adds no value the table does not give, so it discloses no more than the table.
-- Hint: the outgoing power must grow until the excess 3.6 W/m² is zero; 3.6/1.2 = 3.0 K. Right.
-- Hash the same at the start and the end.
+- batch delta review: −18 °C is now a simple model's effective radiation temperature and +15 °C the measured surface mean, the same in theory, summary and prediction 1. Recomputed from 240 and 390 W/m²: −18,1 °C and +14,8 °C. The prediction's choices are unchanged and still fit the prompt. Hash the same at the start and the end.

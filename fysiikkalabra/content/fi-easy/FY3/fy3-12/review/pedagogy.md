@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: b22e911b65d31b55
+CONTENT-HASH: 964675836c4424bc
 
 ## Blocking
 (none)
 
 ## Polish
-- content/fi-easy/FY3/fy3-12/inquiry.json:123 — kuva näyttää luvun 150, joka vastaa edeltävään tase-ennusteeseen; sama luku on jo saman kortin taulukossa, joten uutta paljastusta ei synny, mutta kuva toistaa taulukon — harkitse ennustetehtävän ja taulukkotehtävän väliin "after"-porttia.
+- content/fi-easy/FY3/fy3-12/lesson.md:150 — tiivistelmästä puuttuu nyt yhteys "ilman kasvihuoneilmiötä" lukuun −18 °C — "Ilman kasvihuoneilmiötä yksinkertainen malli antaisi vain noin −18 °C (efektiivinen säteilylämpötila)."
+- content/fi-easy/FY3/fy3-12/inquiry.json:55 — "Se on kuitenkin" viittaa epäselvästi mallin lukuun — "Todellisuudessa keskilämpötila on noin +15 °C."
 
 ## Checked
-- Delta: kuva fy3-12/balance on luettava 360 px:n leveydellä; nuolet, nimet ja yksikkö näkyvät, väri ei ole ainoa vihje.
-- Kuvan luvut vastaavat taulukkoa.
-- Vihje on nyt yksi selvä kysymys.
-- Katsottu tutki-vaiheen 390 px:n kaappaukset 1–2 ja kuvan kaappaus.
+- batch delta review: efektiivinen säteilylämpötila avataan ennen käyttöä ja erotetaan mitatusta keskiarvosta; ennuste ei paljasta selitystä; kuvat 390/1280 px luettavia.

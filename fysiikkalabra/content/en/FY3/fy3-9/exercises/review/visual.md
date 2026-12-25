@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 20a0dd8590a2f61b
+CONTENT-HASH: bf0fd03e4a928f24
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] solutions.md fy3-9-L3-05 — the heading "Reading the graph" stands over data given as a table — "Reading the table".
 
 ## Checked
-- open-exercises-1280-4…8 (11-5 lid sentence, 11-6 option figures, 11-9 bag text).
-- L2-1280-2, -3, -5…10, -12…14 and L3-1280-3, -4, -8 (precision sentences, tyre, 76 °C).
-- Option figures and changed text are legible; no clipping.
+- Delta: the changed tasks and solutions L1-07, L2-07, L2-09 (with its graph), L3-05.
+- Element captures of those tasks, every box open, from the current preview page (captures stamp matches this hash): all at 390 px; L3-05 also at 1280 px.
+- Changed text and formulas render; nothing clipped. Figure-description edits have no visible change.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English prose) 4 · accessibility 4

@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 1a6f6bad587346ee
+CONTENT-HASH: c958813492595126
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- intro-1280, stage-herata-390, stage-ennusta-390-1/2: third learning goal and the Bea/Cem options read well. The optional tarkista feedback change was judged from the diff.
-- Delta review; hash run at start and end, unchanged.
+- batch delta review: fy3-15 fig-1..5-390, fig-row-1280; changed summary item rendered at 390 px: formula and wording clear.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish (English prose) 5 · accessibility 5

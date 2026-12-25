@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 471e9b53524445f0
+CONTENT-HASH: 26b4d90179387339
 
 ## Blocking
 None.
 
 ## Polish
-- content/en/FY3/fy3-13/inquiry.json:343 — "The best estimate is in the middle of it" vs. the lesson's rule that the result is the best line's value — "The best estimate is the value given by the best line".
+- content/en/FY3/fy3-13/lesson.md, after the uncertainty formula: "This fits" and "from it" have unclear referents — "Half the interval is a good uncertainty when the best-fit value is close to the middle of the interval; otherwise use the larger of the two distances from the best-fit value to the ends of the interval."
 
 ## Checked
-- Delta review: the packet's diff (word-level comparison) in this language: learning goals, opening hook, deleted rounding clause, s1/s2 figure description.
-- s1/s2 description values checked against the SVG geometry and error bars; it gives the data without the judgement.
-- New hero picture: viewed only in the fi captures (same image file), not in this language's captures.
-- Not reread: the unchanged rest of the lesson; exercises are reviewed separately.
+- batch delta review: new uncertainty condition agrees with the worked example and exit ticket; reworded choice and feedback name the best-fit value correctly; 390 px captures opened.

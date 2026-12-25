@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e3ff630697a9ec13
+CONTENT-HASH: a18426e90baa5667
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- content/fi-easy/FY3/fy3-6/lesson.md:70,148 — ehto ja seuraus ovat nyt erillisinä lauseina ilman sidesanaa — aloita jälkimmäinen lause: "Siksi energian säilymislain mukaan ..."
+- content/fi-easy/FY3/fy3-6/lesson.md:14 — uusi aloituslause ja sitä seuraava "Siksi hiekka kuumenee samalla energialla moninkertaisesti enemmän" toistavat saman asian — ei pakollista muutosta; halutessa "Siksi sama energia nostaa hiekan lämpötilaa paljon enemmän."
 
 ## Checked
-- Delta: calorimetry theory sentence and example Periaate give the insulation condition first, then conservation of energy, then the heat equality; no step lost.
-- Condition and law are now in the right order; symbols, numbers and answers unchanged.
-- Judged from the packet diff; captures not opened.
+- batch delta review: uusi aloituslause nimeää ilmiön ennen syytä ja on selkeä; koko sivun kuvat ja simulaatio 390/1280 px luettavia, väri ei ole ainoa vihje.

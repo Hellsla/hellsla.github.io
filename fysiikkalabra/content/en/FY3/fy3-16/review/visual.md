@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ada64ee7b714a929
+CONTENT-HASH: c6980683530eb444
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- [Minor] lesson.md, summary item 2 — "stays constant, when the pressure is constant": drop the comma before "when".
 
 ## Checked
-- top-390, top-1280, intro-1280, stage-herata-390: new driving question and hook question.
-- open-tarkista-1280-1..5 (task 4 with -18 degrees, hints and solution); theory-1280-1/2 (coolant wording).
-- Delta review; hash run at start and end, unchanged.
+- batch delta review: fy3-16 fig-1..5 and fig-8..11-390, fig-row-1280; exit-ticket answer, two summary items and the $6285\,\text{J/K}$ chain rendered at 390 px: legible, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish (English prose) 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish (English prose) 4 · accessibility 5

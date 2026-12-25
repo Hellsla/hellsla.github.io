@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fff273831cb4ef69
+CONTENT-HASH: 20a4f3294041fedd
 
 ## Blocking
 None.
@@ -8,6 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: calorimetry theory sentence and example Periaate give the insulation condition first, then conservation of energy, then the heat equality; no step lost.
-- Condition and law are now in the right order; symbols, numbers and answers unchanged.
-- Judged from the packet diff; captures not opened.
+- batch delta review: the added opening sentence "Beach sand heats up faster than water" gives "An important reason" its referent and matches the Miksi question and the figures; 390 px captures opened.
