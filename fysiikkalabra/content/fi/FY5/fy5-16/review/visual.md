@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 543c0b7e7b9ed345
+CONTENT-HASH: 5c3befa4c3c6aaf2
 
 ## Blocking
 
 ## Polish
-- None.
+- [Minor] lesson.md, "Työmelu laissa" (mostly older text) — one paragraph of well over 120 words — break it before "Altistuksen raja-arvo on".
 
 ## Checked
-- batch delta review: all fig-*-390, fig-row-1280, theory-1280-1 (revised työmelu paragraph); text diffs incl. slides and solutions.
+- Delta (noise-decree sentences). Opened: stage-selita-390-2 and theory-1280-1.
+- The split lower-action-value sentences read clearly, quantities render in KaTeX, the figure and surrounding layout are intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

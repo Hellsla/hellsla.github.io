@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6517a41a324c6754
+CONTENT-HASH: df5b5c15626a95fc
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json sim `calc` — "Juuri rajan yläpuolella, esimerkiksi nopeudella 20 m/s" holds only for r = 50 m on dry asphalt — state them: "Säteellä $50\,\text{m}$ kuivalla asfaltilla juuri rajan yläpuolella, esimerkiksi nopeudella $20\,\text{m/s}$, …".
+- [Minor] sim description under the controls (sim-390; unchanged text) — "Vasemmalla … oikealla" does not match the phone layout, where the force diagram is below the path — name the two parts without relying on left and right.
 
 ## Checked
-- batch delta review: sim-390, live render with grip lost (new readout wraps cleanly), exp-1-390-2, exp-2-390-1/2 (new table header), contact-1 (figures), fig-row-1280.
+- Delta (orange canvas text colour). Opened: sim-390 and sim-1280.
+- The orange acceleration labels read clearly on the grass and the pale diagram panel, still match the orange arrows and stay distinct from the red force and blue velocity labels; layout intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

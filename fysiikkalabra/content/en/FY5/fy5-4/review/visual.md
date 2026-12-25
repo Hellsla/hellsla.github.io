@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e488b1db989abcb5
+CONTENT-HASH: e32fcbb19e79b2da
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] sim.js, friction bar on ice — the $\mu_0 mg$ marker line runs through the words "Friction needed" — stop the marker below the label or move the label up.
+- [Minor] sim description under the controls (sim-390; unchanged text) — "On the left … on the right" does not match the phone layout, where the force diagram is below the path — name the two parts without relying on left and right.
 
 ## Checked
-- Delta: contact-1 (top, sim-390 and motion, figures up to fig-9 options), lab-1280 (new column heading), exp-exp-1-390-1, theory-1280-3 (crest and dip).
-- Own 390 px render of the current preview simulation with grip not enough (ice, 30 m/s): the new readout wraps cleanly, maths renders.
-- Changed English sentences read in the diff, natural.
+- Delta (orange canvas text colour). Opened: sim-390 and sim-t50-1280.
+- The orange acceleration labels read clearly on the grass and the pale diagram panel, still match the orange arrows and stay distinct from the red force and blue velocity labels; layout intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

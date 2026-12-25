@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 543c0b7e7b9ed345
+CONTENT-HASH: 5c3befa4c3c6aaf2
 
 ## Blocking
 
 ## Polish
-- lesson.md:66 (unchanged sentence) — by decree 85/2006 information and training are due when exposure equals or exceeds the lower action value; only the availability of protectors needs it exceeded. Suggest "ylittyy, … asetettava kuulonsuojaimet saataville. Tietoa ja koulutusta on annettava jo, kun arvo saavutetaan".
 
 ## Checked
-- batch delta review: the split between "saavutetaan tai ylittyy" (protectors used) and "ylittyy" (noise control programme) checked against the decree's text on Finlex: right, and the same in solutions.md and kalvot.json. Recomputed 91 dB, n = 2, 2,0 h; without plugs 3,75 min. The other changes are spelling and punctuation; one correct option in Jälkikaiunta.
+- Delta: lesson.md:66 only, read in its context. The polish item of the previous report (information and training due already when 80 dB(A) is reached) is corrected.
+- Decree 85/2006 opened on Finlex: information, instruction and training for workers whose exposure equals or exceeds the lower action value; protectors available when it is exceeded; protectors used when the upper value is equalled or exceeded; noise control programme when the upper value is exceeded. The text says exactly this.
+- Decree: action values 80 and 85 dB, limit value 87 dB; protectors' attenuation counts for the limit value only. The unchanged sentences agree.
+- "Upper value" is now named in the programme sentence, so its reference is unambiguous.
+- kalvot.json (law slide) states the same three thresholds; the summary and lesson.md:140 (duties begin at 80 dB(A)) agree.
+- Reference times next to the change recomputed with t0/2^((L-85)/3): 94 dB 1 h, 100 dB 15 min, 115 dB 28 s, 91 dB 2 h.
+- Hash the same at the start and the end.
