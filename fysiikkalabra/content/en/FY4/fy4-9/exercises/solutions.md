@@ -157,9 +157,9 @@ The statement about zero is wrong, because the momentum is zero only when the ve
 ## fy4-9-L2-05
 **Given:** mass of the ball $m = 0.43\,\text{kg}$, initial velocity $v_0 = 0$; the velocities $v$ and contact times $\Delta t$ of five kicks in the table (example data); the effect of the weight is neglected
 **Find:** the average force the foot gives the ball $F_\text{avg}$ in $\text{N}$
-**Principle:** The measurements contain small random variation, so the means $v_\text{k}$ and $\Delta t_\text{avg}$ are used. During the kick the force of the foot is the net force on the ball, when the effect of the weight is neglected. By the impulse–momentum principle its impulse equals the change in the ball's momentum.
-**Formula:** $I = \Delta p$, $I = F\,\Delta t$ and $p = mv$, so $F_\text{avg}\,\Delta t_\text{avg} = mv_\text{k} - 0$, so $F_\text{avg} = \dfrac{mv_\text{k}}{\Delta t_\text{avg}}$
-**Conversions:** The sum of the velocities is $110.0\,\text{m/s}$, so $v_\text{k} = \dfrac{110.0\,\text{m/s}}{5} = 22.0\,\text{m/s}$. The sum of the contact times is $51.0\,\text{ms}$, so $\Delta t_\text{avg} = \dfrac{51.0\,\text{ms}}{5} = 10.2\,\text{ms} = 0.0102\,\text{s}$.
+**Principle:** The measurements contain small random variation, so the means $v_\text{ka}$ and $\Delta t_\text{avg}$ are used. During the kick the force of the foot is the net force on the ball, when the effect of the weight is neglected. By the impulse–momentum principle its impulse equals the change in the ball's momentum.
+**Formula:** $I = \Delta p$, $I = F\,\Delta t$ and $p = mv$, so $F_\text{avg}\,\Delta t_\text{avg} = mv_\text{ka} - 0$, so $F_\text{avg} = \dfrac{mv_\text{ka}}{\Delta t_\text{avg}}$
+**Conversions:** The sum of the velocities is $110.0\,\text{m/s}$, so $v_\text{ka} = \dfrac{110.0\,\text{m/s}}{5} = 22.0\,\text{m/s}$. The sum of the contact times is $51.0\,\text{ms}$, so $\Delta t_\text{avg} = \dfrac{51.0\,\text{ms}}{5} = 10.2\,\text{ms} = 0.0102\,\text{s}$.
 **Substitution:** $F_\text{avg} = \dfrac{0.43\,\text{kg} \cdot 22.0\,\text{m/s}}{0.0102\,\text{s}} = \dfrac{9.46\,\text{kg}\cdot\text{m/s}}{0.0102\,\text{s}} = 927\,\text{N}$
 **Answer:** $9.3 \cdot 10^2\,\text{N}$, two significant figures like the mass $0.43\,\text{kg}$.
 **Reasonableness:** The weight of the ball is $0.43\,\text{kg} \cdot 9.81\,\text{m/s}^2 \approx 4.2\,\text{N}$, less than one percent of the force of the foot, so neglecting the weight was justified. The velocity $22\,\text{m/s}$, about $79\,\text{km/h}$, and the contact time of about $10\,\text{ms}$ fit an ordinary kick.
@@ -190,7 +190,7 @@ The first is $\tfrac{1}{2}(0 + 11.0)\,\text{N} \cdot 0.010\,\text{s} = 0.055\,\t
 **Formula:** The impulse is the area under the graph, $I = \Delta t \cdot \Sigma F$. From the impulse principle $I = \Delta p = m\,\Delta v$, so $\Delta v = \dfrac{I}{m}$
 **Conversions:** $\Delta t = 10\,\text{ms} = 0.010\,\text{s}$
 **Substitution:** $I = 0.010\,\text{s} \cdot 144.0\,\text{N} = 1.44\,\text{N}\cdot\text{s}$ and $\Delta v = \dfrac{1.44\,\text{N}\cdot\text{s}}{0.50\,\text{kg}} = 2.88\,\text{m/s}$
-**Answer:** $2.9\,\text{m/s}$, two significant figures like the mass $0.50\,\text{kg}$ and the velocity $1.50\,\text{m/s}$ rounded.
+**Answer:** $2.9\,\text{m/s}$, two significant figures like the mass $0.50\,\text{kg}$.
 **Reasonableness:** The velocity of the cart is $-1.50\,\text{m/s}$ before the collision and $$\begin{aligned} &-1.50\,\text{m/s} + 2.88\,\text{m/s} \\ &= +1.38\,\text{m/s} \end{aligned}$$ after it, so the cart rebounds slightly slower than it arrived. That fits an elastic bumper that does not add to the velocity of the cart. The peak force $36.5\,\text{N}$ is greater than the average force $\dfrac{1.44\,\text{N}\cdot\text{s}}{0.070\,\text{s}} \approx 21\,\text{N}$, as it should be.
 
 ## fy4-9-L3-04
@@ -318,7 +318,7 @@ Reasonableness: $80\,\text{kg}$ is of the order of the mass of an adult, and wit
 
 **Formula in symbols.** $v = \sqrt{2gh}$, $p = mv$ and $F = \dfrac{\Delta p}{\Delta t}$.
 
-**Estimate in your head.** $v \approx \sqrt{2 \cdot 10 \cdot 1} \approx 4.5\,\text{m/s}$ and $p \approx 70 \cdot 4.5 \approx 310\,\text{kg}\cdot\text{m/s}$. Then $F \approx 310 : 0.05 \approx 6\cdot10^{3}\,\text{N}$, about $10^{4}\,\text{N}$.
+**Estimate in your head.** $v \approx \sqrt{2 \cdot 10 \cdot 1} \approx 4.5\,\text{m/s}$ and $p \approx 70 \cdot 4.5 \approx 3\cdot10^{2}\,\text{kg}\cdot\text{m/s}$. Then $F \approx 300 : 0.05 \approx 6\cdot10^{3}\,\text{N}$, about $10^{4}\,\text{N}$.
 
 **Closer calculation.** $$\begin{aligned} &v \\ &= \sqrt{2 \cdot 9.81\,\text{m/s}^2 \cdot 1.0\,\text{m}} \\ &\approx 4.43\,\text{m/s} \end{aligned}$$, $$\begin{aligned} &p \\ &= 70\,\text{kg} \cdot 4.43\,\text{m/s} \\ &\approx 310\,\text{kg}\cdot\text{m/s} \end{aligned}$$ and $$\begin{aligned} &F \\ &= 310\,\text{kg}\cdot\text{m/s} : 0.05\,\text{s} \\ &\approx 6.2\cdot10^{3}\,\text{N} \end{aligned}$$. The factor $6.2$ is above $3$, so the order of magnitude is $10^{4}\,\text{N}$.
 

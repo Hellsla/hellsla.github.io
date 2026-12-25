@@ -30,7 +30,7 @@ Liikkuvalla kappaleella on **liike-energiaa**. Kun kärry ajaa kitkatonta ramppi
 Nopeuden neliö näkyy liikenteessä. Kun auton nopeus kasvaa $50\,\text{km/h}$:sta $70\,\text{km/h}$:iin, liike-energia kasvaa kertoimella $\left(\tfrac{70}{50}\right)^2 \approx 2{,}0$. Se on lähes kaksinkertainen. Jarrutuksessa tai törmäyksessä tämä energia pitää muuttaa muuksi energiaksi.
 
 ```pysahdy
-Auton nopeus kolminkertaistuu. Moninkertaiseksi sen liike-energia muuttuu?
+Auton nopeus kolminkertaistuu. Kuinka moninkertaiseksi sen liike-energia muuttuu?
 ---
 Yhdeksänkertaiseksi. Liike-energia on verrannollinen nopeuden neliöön, ja $3^2 = 9$.
 ```

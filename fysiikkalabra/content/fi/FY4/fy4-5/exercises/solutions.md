@@ -359,7 +359,7 @@ N &= 25\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \\
 &= 185\,\text{N}
 \end{aligned}
 ```
-**Vastaus:** a) Voimakuvio ja yhtälöt yllä. b) $a \approx 0{,}80\,\text{m/s}^2$. c) $F_\mu \approx 84\,\text{N}$, kaksi merkitsevää numeroa kuten massassa ja kulmassa. d) $N \approx 185\,\text{N} \approx 1{,}9\cdot 10^2\,\text{N}$, kaksi merkitsevää numeroa kuten massassa ja kulmassa. Tukivoima on painoa $245\,\text{N}$ pienempi, koska köyden pystykomponentti $T\sin\alpha = 60\,\text{N}$ kannattelee osan painosta: lattian tarvitsee tukea vain loppuosa, $N + T\sin\alpha = mg$.
+**Vastaus:** a) Voimakuvio ja yhtälöt yllä. b) $a \approx 0{,}80\,\text{m/s}^2$. c) $F_\mu \approx 84\,\text{N}$, kaksi merkitsevää numeroa kuten massassa ja kulmassa. d) $N \approx 185\,\text{N} \approx 1{,}9\cdot 10^2\,\text{N}$, kaksi merkitsevää numeroa kuten massassa ja kulmassa. Tukivoima on pienempi kuin paino $245\,\text{N}$, koska köyden pystykomponentti $T\sin\alpha = 60\,\text{N}$ kannattelee osan painosta: lattian tarvitsee tukea vain loppuosa, $N + T\sin\alpha = mg$.
 **Järkevyys:** Köyden vaakakomponentti $104\,\text{N}$ on suurempi kuin kitka $84\,\text{N}$, joten kokonaisvoima $20\,\text{N}$ osoittaa eteenpäin ja laatikko kiihtyy, kuten taulukko näyttää. Kokonaisvoima $ma = 20\,\text{N}$ on noin viidennes vaakakomponentista. Tarkistus pystysuunnassa: $185\,\text{N} + 60\,\text{N} = 245\,\text{N} = mg$.
 
 ## fy4-5-L3-05

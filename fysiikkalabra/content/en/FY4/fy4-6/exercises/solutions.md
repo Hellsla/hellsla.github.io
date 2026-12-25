@@ -297,7 +297,7 @@ Read a distant point from the line: at the normal force $N = 9.81\,\text{N}$ the
 **Principle:** Before the block starts to move, the pull increases and the static friction increases with it. When the pull exceeds the maximum static friction $\mu_0 N$, the block starts to move, and the peak of the graph is this maximum value.
 
 At a constant velocity the sum of the forces is zero, so the pull is equal to the sliding friction $\mu N$. On a horizontal table $N = mg$.
-**Reading the graph:** The pull increases linearly up to the moment $t = 2.5\,\text{s}$, where the peak of the graph is $3.3\,\text{N}$. After the peak the pull drops and stays almost constant, about $2.2\,\text{N}$, while the block moves at a constant velocity. The sum of the constant-pull readings is $2.2\,\text{N} + 2.1\,\text{N} + 2.2\,\text{N} = 6.5\,\text{N}$, so their mean is $6.5\,\text{N} : 3 = 2.17\,\text{N}$.
+**Reading the graph:** The pull increases linearly up to the moment $t = 2.0\,\text{s}$, and at $t = 2.5\,\text{s}$ the peak of the graph is $3.3\,\text{N}$. After the peak the pull drops and stays almost constant, about $2.2\,\text{N}$, while the block moves at a constant velocity. The sum of the constant-pull readings is $2.2\,\text{N} + 2.1\,\text{N} + 2.2\,\text{N} = 6.5\,\text{N}$, so their mean is $6.5\,\text{N} : 3 = 2.17\,\text{N}$.
 **Formula:** $\Sigma\overline{F} = m\overline{a}$, $y$: $N - mg = 0$, so $N = mg$. At the peak the pull equals the maximum static friction $\mu_0 N$, so $\mu_0 = \dfrac{F_{\text{peak}}}{N}$. At constant velocity $a = 0$ and the pull equals sliding friction $\mu N$, so $\mu = \dfrac{F_{\text{steady}}}{N}$
 **Conversions:** The mass is in kilograms and the forces in newtons, so no conversions are needed.
 **Substitution:** $N = 0.75\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 7.36\,\text{N}$, $\mu_0 = \dfrac{3.3\,\text{N}}{7.36\,\text{N}} = 0.449$ and $\mu = \dfrac{2.167\,\text{N}}{7.36\,\text{N}} \approx 0.294$
@@ -337,7 +337,7 @@ a ylös
 akselit -6
 komponentit G
 ```
-**Formula:** $\Sigma\overline{F} = m\overline{a}$, with $a$ the magnitude of the deceleration. On a horizontal road $y$: $N - mg = 0$, so $N = mg$, and $x$: $F_\mu = ma$ with $F_\mu = \mu N = \mu mg$, so $\mu mg = ma$ and $a = \mu g$. Downhill $y$: $N = mg\cos\alpha$, and $x$ (up the slope positive): $F_\mu - mg\sin\alpha = ma$ with $F_\mu = \mu mg\cos\alpha$, so $\mu mg\cos\alpha - mg\sin\alpha = ma$ and $a = g(\mu\cos\alpha - \sin\alpha)$. The equation of motion $v^2 = v_0^2 - 2as$ with $v = 0$ gives the distance $s = \dfrac{v_0^2}{2a}$
+**Formula:** $\Sigma\overline{F} = m\overline{a}$, with $a$ the magnitude of the deceleration. On a horizontal road $y$: $N - mg = 0$, so $N = mg$, and $x$: $F_\mu = ma$ with $F_\mu = \mu N = \mu mg$, so $\mu mg = ma$ and $a = \mu g$. Downhill $y$: $N = mg\cos\alpha$, and $x$ (down the slope positive, as in the diagram): $mg\sin\alpha - F_\mu = -ma$ with $F_\mu = \mu mg\cos\alpha$, so $\mu mg\cos\alpha - mg\sin\alpha = ma$ and $a = g(\mu\cos\alpha - \sin\alpha)$. The equation of motion $v^2 = v_0^2 - 2as$ with $v = 0$ gives the distance $s = \dfrac{v_0^2}{2a}$
 **Conversions:** $v_0 = 80\,\text{km/h} = 80 : 3.6\,\text{m/s} = 22.22\,\text{m/s}$, and $v_0^2 = 493.8\,\text{m}^2/\text{s}^2$.
 **Substitution:** Part a): $a_a = 0.75\cdot 9.81\,\text{m/s}^2 = 7.358\,\text{m/s}^2$ and $s_a = \dfrac{493.8\,\text{m}^2/\text{s}^2}{2\cdot 7.358\,\text{m/s}^2} = 33.6\,\text{m}$. Parts b) and c):
 ```latex
