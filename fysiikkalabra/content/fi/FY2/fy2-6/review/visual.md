@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d6a54267122ce0c2
+CONTENT-HASH: f1cf1b8c49c31f88
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] lesson.md figure "wind" — the legend swatches, especially vajeet/shortfall, are paler than the areas they name — give swatches the same fill and opacity as the areas.
+- [Minor] figure "wind" legend — the "vajeet" swatch is paler than the area it names — give it the area's fill.
+- [Minor] lesson.md:81 and inquiry.json:150 — line 81 counts "vienti ja verkon häviöt" with consumption, the hint and solution only "kulutusta" — for science: align if the difference is unintended.
 
 ## Checked
-- Delta: data-viikko (Friday: hints, solution, bar chart, 7.3 GW) and the wind-turbine sentence in tarkistus-2; layout intact.
-- Opened: s6-fi-data-viikko-390-1, -1280-1, fb-fi (answered state); own 390 px composites of the tarkistus-2 solution and of the theory figure "wind" (teacher-approved, added since the base), wind-fi-1280.
-- Own Playwright run: the four data-viikko feedback texts read as page text; overflow 0 and KaTeX errors 0 at 390 and 1280.
+- Delta. contact-1 (opt-wind options without ground colour, clean); stage-selita-390-1, -2, -4 (tuonti/häviöt paragraph, kapasiteettikerroin sentence).
+- open-exit-1280 (new answer wording); open-tarkista-1280-4 (layout).
+- Own capture of data-viikko at 390 px with hints and solution open: wording reads well, no overflow or KaTeX errors.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

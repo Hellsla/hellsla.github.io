@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 22635203009fcbbd
+CONTENT-HASH: a995a8239828398e
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] inquiry.json howto (fy2-3 simulation) — "15 minuutin välein" is a plain quantity; "$15\,\text{min}$:n välein" matches the rest of the paragraph. Not blocking: the unit is a written word, not a symbol, and the meaning is clear.
 
 ## Checked
-- Now (delta B 936, HEAD 403c36aeb0): captured at 390 and 1280 px from the current built page, images viewed: task tarkistus-3 with the new prompt, a typed answer, model answer and criteria open. Wraps cleanly, no overflow or math errors, language and punctuation correct; the new sentence agrees with the model answer and criteria.
-- Carried over from the earlier report, not re-opened: simulation slider (390 px touch drags, one 1280 px check) and how-to text, model note, 13 W feedback, figures, theory. Not tested on a real phone.
+- Delta: stage-selita-390-1..4 (photo with new alt text, caption, electricity-bill paragraph), opened Tiivistelmä (own 390 px capture), contact-1.
+- The reworded model answer was judged from the diff.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4
