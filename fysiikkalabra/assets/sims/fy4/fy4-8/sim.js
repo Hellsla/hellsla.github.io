@@ -12,7 +12,8 @@
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
   const g = 9.81, B = 3, R = 21, ANG = 45 * Math.PI / 180, YTOP = 20.5, DT = 0.002;
-  const GREEN = [43, 138, 62], BLUE = [25, 113, 194], HEATC = [232, 89, 12], INKC = [31, 41, 51], MUTEDC = [107, 116, 128], PURPLE = [112, 56, 190];
+  const GREEN = [43, 138, 62], BLUE = [25, 113, 194], EKC = [232, 89, 12], EMC = [73, 80, 87], WC = [112, 56, 190],   // energy colours (B 1039): E_k orange, E_p green, E_mek grey; W its own purple
+    INKC = [31, 41, 51], MUTEDC = [107, 116, 128], PURPLE = [112, 56, 190];
   let laid = false, narrow = false, OX = 0, OY = 0, U = 1;
   const SC = { w: 400, h: 400, S: 6, cx: 200, gy: 336 };                  // scene panel: width, height, px per metre, centre x, ground y
   const EN = { x: 400, w: 200, y0: 0, h: 400, top: 62, zero: 214, bot: 366, name: 390 };   // energy panel (canvas coordinates within the panel)
@@ -105,6 +106,7 @@ new p5((p) => {
     OX = 0; OY = 0; p.push(); scene(M, G, fh); p.pop();
     OX = narrow ? 0 : EN.x; OY = narrow ? HN.sc : 0; p.push(); p.translate(OX, OY); energy(M, Ep, Ek, Em, Em0, W, fh); p.pop();
     window.simState.labels = labels;
+    window.simState.energiavarit = [EKC, GREEN, EMC];   // [E_k, E_p, E_mek] as drawn (B 1039: orange, green, grey)
   };
 
   // wide screen: the scene left and the energy bars right in 600×400; phone (the sim's box under 500 px): stacked at full width
@@ -147,7 +149,7 @@ new p5((p) => {
     const xTop = geo(uTop, M.rata).x; p.textSize(fh); const gap = p.textWidth('$20\\,\\text{m}$') + 14 * U;   // the line stops short of the pole's numbers
     dashed(X(-xTop), Y(M.h1), px - gap, Y(M.h1), INKC); dashed(px, Y(M.h1), X(xTop), Y(M.h1), INKC);
     lab('$h_1$', px + 8 * U, Y(M.h1) - 6 * U, 'l', fh, INKC);
-    if (done && h2 !== null && h2 > 0.05) dashed(px, Y(h2), X(geo(u, M.rata).x), Y(h2), HEATC);
+    if (done && h2 !== null && h2 > 0.05) dashed(px, Y(h2), X(geo(u, M.rata).x), Y(h2), INKC);
     // the car: a red body with a rider, tilted along the track
     const cx = X(G.x), cy = Y(G.y), L = 4.2 * SC.S, H = 1.5 * SC.S;
     p.push(); p.translate(cx, cy); p.rotate(-G.ang);
@@ -206,19 +208,19 @@ new p5((p) => {
       bg.addColorStop(0, `rgb(${col.map((q) => Math.min(255, q + 46)).join(',')})`); bg.addColorStop(0.35, `rgb(${col.join(',')})`); bg.addColorStop(1, `rgb(${col.map((q) => Math.round(q * 0.8)).join(',')})`);
       c.fillStyle = bg; c.fillRect(x, y, bw, hh); c.strokeStyle = `rgba(${col.map((q) => Math.round(q * 0.6)).join(',')},0.9)`; c.lineWidth = 1 * U; c.strokeRect(x, y, bw, hh); c.restore(); };
     bar(xs[0] - bw / 2, EN.zero - Ep * k, Ep * k, GREEN);
-    bar(xs[1] - bw / 2, EN.zero - Ek * k, Ek * k, BLUE);
-    bar(xs[2] - bw / 2, EN.zero - Em * k, Em * k, PURPLE);
-    bar(xs[3] - bw / 2, EN.zero, Math.min(-W * k, EN.bot - EN.zero), HEATC);
+    bar(xs[1] - bw / 2, EN.zero - Ek * k, Ek * k, EKC);
+    bar(xs[2] - bw / 2, EN.zero - Em * k, Em * k, EMC);
+    bar(xs[3] - bw / 2, EN.zero, Math.min(-W * k, EN.bot - EN.zero), WC);
     p.stroke(...INKC); p.strokeWeight(1.5 * U); p.line(8, EN.zero, EN.w - 8, EN.zero);                                       // the zero line over the bars' feet
     const names = ['$E_\\text{p}$', '$E_\\text{k}$', __('emek'), __('wmuut')];
-    names.forEach((s, i) => lab(s, xs[i], EN.name, 'c', fh, i === 0 ? GREEN : i === 1 ? BLUE : i === 3 ? HEATC : PURPLE));
+    names.forEach((s, i) => lab(s, xs[i], EN.name, 'c', fh, i === 0 ? GREEN : i === 1 ? EKC : i === 3 ? WC : EMC));
   }
 
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)
   function lab(s, x, y, align, size, col) {
     p.textStyle(p.NORMAL); p.textAlign(p.LEFT, p.BASELINE); p.textSize(size);
     const tw = p.textWidth(s), x0 = align === 'r' ? x - tw : align === 'c' ? x - tw / 2 : x;
-    p.noStroke(); p.fill(...(col === HEATC ? [184, 71, 0] : col || INKC)); p.text(s, x0, y);   // orange as text only: #b84700, 4,5:1 on light (B 1032)
+    p.noStroke(); p.fill(...(col === EKC ? [184, 71, 0] : col || INKC)); p.text(s, x0, y);   // orange as text only: #b84700, 4,5:1 on light (B 1032)
     labels.push({ s, x0: OX + x0, y0: OY + y - 0.75 * size, x1: OX + x0 + tw, y1: OY + y + 0.25 * size });
   }
   function grect(x, y, w_, h, stops, r = 4) {

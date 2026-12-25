@@ -11,7 +11,7 @@
 ### Mechanical energy changes its form
 In the chapter *Kinetic energy, potential energy and mechanical energy* you learned that the mechanical energy of an object is the sum of its kinetic energy and potential energy, $E_\text{mech} = E_\text{k} + E_\text{p}$. When a roller coaster car rolls into a valley, its height decreases and its speed increases: potential energy turns into kinetic energy. When the car climbs the opposite slope, kinetic energy turns back into potential energy. If there is no friction or air resistance, the car rises exactly to its starting height and stops there for a moment. The mechanical energy is then equal at every moment, even though its form changes. This is called **conservation of mechanical energy**.
 
-<svg data-fig="laakso" viewBox="0 0 600 380" role="img" aria-label="Schematic diagram, not to scale: a roller coaster car in a curved valley without friction or air resistance. The car starts from rest on the left at a height h (point 1), passes half the height (point 2) and the bottom of the valley (point 3) and stops on the right at the same height h (point 4). The blue arrows are the velocity of the car, greatest at the bottom. Below, the energy bars of each point: green potential energy and blue kinetic energy. At points 1 and 4 there is only potential energy, at point 3 only kinetic energy, and at point 2 half of each. The sum of the bars is equal at every point." style="max-width:100%;font-size:24px">
+<svg data-fig="laakso" viewBox="0 0 600 380" role="img" aria-label="Schematic diagram, not to scale: a roller coaster car in a curved valley without friction or air resistance. The car starts from rest on the left at a height h (point 1), passes half the height (point 2) and the bottom of the valley (point 3) and stops on the right at the same height h (point 4). The blue arrows are the velocity of the car, greatest at the bottom. Below, the energy bars of each point: green potential energy and orange kinetic energy. At points 1 and 4 there is only potential energy, at point 3 only kinetic energy, and at point 2 half of each. The sum of the bars is equal at every point." style="max-width:100%;font-size:24px">
   <rect x="14" y="236" width="572" height="10" fill="#f1dfb5"/>
   <line x1="227.5" y1="225.5" x2="227.5" y2="236" stroke="#c4ccd4" stroke-width="3" stroke-linecap="butt"/>
   <line x1="372.5" y1="225.5" x2="372.5" y2="236" stroke="#c4ccd4" stroke-width="3" stroke-linecap="butt"/>
@@ -70,16 +70,16 @@ In the chapter *Kinetic energy, potential energy and mechanical energy* you lear
   <rect x="108" y="282" width="20" height="70" fill="#2b8a3e"/>
   <foreignObject x="120" y="249.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1$</div></foreignObject>
   <rect x="228" y="317" width="20" height="35" fill="#2b8a3e"/>
-  <rect x="252" y="317" width="20" height="35" fill="#1971c2"/>
+  <rect x="252" y="317" width="20" height="35" fill="#e8590c"/>
   <foreignObject x="240" y="249.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
-  <rect x="372" y="282" width="20" height="70" fill="#1971c2"/>
+  <rect x="372" y="282" width="20" height="70" fill="#e8590c"/>
   <foreignObject x="360" y="249.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3$</div></foreignObject>
   <rect x="468" y="282" width="20" height="70" fill="#2b8a3e"/>
   <foreignObject x="480" y="249.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
   <rect x="24" y="290" width="16" height="16" fill="#2b8a3e"/>
   <foreignObject x="46" y="283.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$E_\text{p}$</div></foreignObject>
-  <rect x="24" y="326" width="16" height="16" fill="#1971c2"/>
-  <foreignObject x="46" y="319.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$E_\text{k}$</div></foreignObject>
+  <rect x="24" y="326" width="16" height="16" fill="#e8590c"/>
+  <foreignObject x="46" y="319.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#b84700">$E_\text{k}$</div></foreignObject>
 </svg>
 
 Not all the forces acting on the car change its energy. The weight does work when the car goes down or up, and it is exactly this work that turns potential energy into kinetic energy and back. The normal force of the track is perpendicular to the surface of the track and therefore also to the motion, so it does no work. That is why the mechanical energy is conserved when only the weight does work, however twisting the track is. The speed of the car at any point then depends only on how much lower it has descended from the starting point, not on the shape of the track or the mass of the car.
@@ -165,17 +165,17 @@ where the index $0$ means the initial situation and a quantity without an index 
   <foreignObject x="426" y="11.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{at the end}$</div></foreignObject>
   <line x1="30" y1="232" x2="570" y2="232" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <rect x="140" y="72" width="40" height="160" fill="#2b8a3e"/>
-  <rect x="280" y="232" width="40" height="64" fill="#e8590c"/>
-  <rect x="420" y="136" width="40" height="96" fill="#1971c2"/>
+  <rect x="280" y="232" width="40" height="64" fill="#7048e8"/>
+  <rect x="420" y="136" width="40" height="96" fill="#e8590c"/>
   <foreignObject x="220" y="135.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
   <foreignObject x="360" y="135.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$=$</div></foreignObject>
   <line x1="180" y1="72" x2="540" y2="72" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <path d="M470,72 h8 V136 h-8" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
-  <foreignObject x="486" y="89.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$|W|$</div></foreignObject>
-  <foreignObject x="57.5" y="317.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$E_{\text{k}0}$</div></foreignObject>
+  <path d="M470,72 h8 V136 h-8" fill="none" stroke="#7048e8" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="486" y="89.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$|W|$</div></foreignObject>
+  <foreignObject x="57.5" y="317.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#b84700">$E_{\text{k}0}$</div></foreignObject>
   <foreignObject x="137.5" y="317.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$E_{\text{p}0}$</div></foreignObject>
-  <foreignObject x="290" y="317.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$W$</div></foreignObject>
-  <foreignObject x="423.5" y="317.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$E_\text{k}$</div></foreignObject>
+  <foreignObject x="290" y="317.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$W$</div></foreignObject>
+  <foreignObject x="423.5" y="317.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#b84700">$E_\text{k}$</div></foreignObject>
   <foreignObject x="503.5" y="317.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$E_\text{p}$</div></foreignObject>
   <foreignObject x="70" y="199.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
   <foreignObject x="510" y="199.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
