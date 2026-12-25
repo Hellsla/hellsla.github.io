@@ -44,7 +44,7 @@ JS = """() => {
   const out = [];
   const R = (e) => e.getBoundingClientRect(), name = (e) => '"' + e.textContent.trim().slice(0, 50) + '"';
   // the blocks that may stand beside a taller figure (build.py fig_flow PULL_BLOCK)
-  const PULLABLE = 'p:not(:has(svg)), ul, ol, h4, aside.stop-think, dl.kaavat, div.johda, div.eq-chain, table, div.tbl-pair, figure.unit-photo:not(.wide), div.fig-row.stack:not(:has(svg.fig-cols2, svg.fig-rows2))';
+  const PULLABLE = 'p:not(:has(svg)), ul, ol, h4, aside.stop-think, dl.kaavat, div.johda, div.eq-chain, table, div.tbl-pair, div.fig-row.stack:not(:has(svg.fig-cols2, svg.fig-rows2))';
   for (const r of document.querySelectorAll('.fig-row.side')) {
     if (!r.checkVisibility() || getComputedStyle(r).display !== 'grid') continue;
     const t = r.querySelector(':scope > .fig-text'), f = r.querySelector(':scope > .fig'), fr = R(f);

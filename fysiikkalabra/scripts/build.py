@@ -566,7 +566,18 @@ def flow_height(chunk):
     return text_height(re.sub(r'<svg\b.*?</svg>|<figure\b.*?</figure>', "", chunk, flags=re.S)) + sum(fig_height(f) for f in figs)
 
 
-FAR_SHORT = 200   # px of the estimate: the text column so much shorter than its figure never stands beside it (check_layout figgap: 190)
+PHOTO_SHORT = 150   # px of the estimate the text may end above a figure and its photograph (check_layout figgap: 190)
+
+
+def flow_after(html, pos, have, want):
+    """(the blocks from pos that run beside a figure, the column's estimated height with them, where they end): as many
+    as it takes for the column to reach want; a photograph never, it stands at the right of the text (fig_flow)."""
+    flow = ""
+    while have < want:
+        nxt = block_at(html, pos)
+        if not nxt or nxt[1] == "figure" or not flows(*nxt[1:]): break
+        flow, have, pos = flow + nxt[3], have + flow_height(nxt[3]), nxt[0]
+    return flow, have, pos
 
 
 def fig_flow(html):
@@ -580,19 +591,20 @@ def fig_flow(html):
         if m.start() < pos: continue
         end, _, _, row = block_at(html, m.start())
         fig = re.search(r'<div class="fig">(<p><svg\b.*?</svg></p>|<figure\b.*?</figure>)</div>', row, flags=re.S).group(1)
-        have, want, flow = flow_height(row.replace(fig, "")), 1.6 * fig_height(fig), ""
+        have, tall = flow_height(row.replace(fig, "")), fig_height(fig)
         out.append(html[pos:m.start()])
         pos = end
-        while have < want:
-            nxt = block_at(html, pos)
-            if not nxt or not flows(*nxt[1:]): break
-            if nxt[1] == "figure" and have >= fig_height(fig): break   # under the figure a photograph keeps its place at the right of the text
-            flow, have, pos = flow + nxt[3], have + flow_height(nxt[3]), nxt[0]
-        if fig_height(fig) - have > FAR_SHORT:   # nothing more can run there and most of the figure would stand beside nothing (fy8-12): it goes under its text
-            more = re.search(r'<div class="fig-more">(.*)</div></div>\Z', row, flags=re.S)
-            if more: row, flow = row[:more.start()] + "</div>", more.group(1) + flow
-            out.append(row.replace('class="fig-row side"', 'class="fig-row stack"', 1) + flow)
-        else: out.append(row[:-len("</div>")] + f'<div class="fig-flow">{flow}</div></div>' if flow else row)
+        # a photograph that comes next in the source, while the text is still shorter than its figure, stands in the figure's
+        # column under it: the reading order (text, figure, photograph, what follows) is the source's. Only when enough text
+        # follows to run beside the two, and no .fig-more (it stands after .fig in the source and would be read after the photograph)
+        nxt = block_at(html, pos)
+        if nxt and nxt[1] == "figure" and flows(*nxt[1:]) and have < tall and 'class="fig-more"' not in row:
+            both = tall + flow_height(nxt[3])
+            if flow_after(html, nxt[0], have, both)[1] >= both - PHOTO_SHORT:
+                row = row.replace(fig + "</div>", fig + nxt[3].strip() + "</div>", 1)
+                pos, tall = nxt[0], both
+        flow, _, pos = flow_after(html, pos, have, 1.6 * tall)
+        out.append(row[:-len("</div>")] + f'<div class="fig-flow">{flow}</div></div>' if flow else row)
     out.append(html[pos:])
     return "".join(out)
 

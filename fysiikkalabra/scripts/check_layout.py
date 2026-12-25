@@ -28,7 +28,8 @@ In each state it reports:
   small      reading text under 17 px (a phone never gets smaller text) or a control under 40 px tall
   figgap     a figure unit beside its text (.fig-row.side): the text or the figure does not start at the unit's top; the column
              beside the figure (text and what runs on after it, .fig-flow) ends over 40 px above it although the next block
-             could run there (work queue 114, teacher 2026-12-25), or over 190 px when it cannot (230 px beside a photograph);
+             could run there (work queue 114, teacher 2026-12-25), or over 190 px when it cannot (230 px beside a photograph or before a new
+             section);
              or the figure ends over 190/230 px above its own text (work queue 8e, 11 U3)
   datafig    a small table beside a figure (.data-fig): stacked although both fit, overlapping, its caption wrapped to a
              narrow column, or an empty strip at the table's right edge (work queue 22, teacher 2026-11-19)
@@ -278,9 +279,10 @@ JS = """() => {
     const fl = r.querySelector(':scope > .fig-flow'), tb = R(mo || t).bottom, cb = fl && fl.lastElementChild ? R(fl.lastElementChild).bottom : tb, fb = R(f).bottom, tt = R(t).top - rr.top, ft = R(f).top - rr.top;
     if (tt > 2 * K || ft > 2 * K) out.push({at: W(r), what: 'figgap', over: Math.round(Math.max(tt, ft)), text: `${name(r)}: ${Math.round(Math.max(tt, ft))} px empty above ${tt > ft ? 'the text' : 'the figure'} at the top of the unit`});
     // the column beside the figure ends at cb (what follows runs on there, build.py fig_flow); a block that could run there never waits under the figure (at most 40 px)
-    const n = r.nextElementSibling, could = n && n.matches('p:not(:has(svg)), ul, ol, h4, aside.stop-think, dl.kaavat, div.johda, div.eq-chain, table, div.tbl-pair, figure.unit-photo:not(.wide), div.fig-row.stack:not(:has(svg.fig-cols2, svg.fig-rows2))');
+    const n = r.nextElementSibling, could = n && n.matches('p:not(:has(svg)), ul, ol, h4, aside.stop-think, dl.kaavat, div.johda, div.eq-chain, table, div.tbl-pair, div.fig-row.stack:not(:has(svg.fig-cols2, svg.fig-rows2))');
     const under = fb - cb, over = tb - fb, max = (f.querySelector('figure.unit-photo') ? 230 : 190) * K;
-    if (under > (could ? 40 * K : max) || over > max) out.push({at: W(r), what: 'figgap', over: Math.round(Math.max(under, over)), text: `${name(r)} "${t.textContent.trim().slice(0, 25)}" (${Math.round(R(t).height)}/${Math.round(R(f).height)}): ${Math.round(Math.max(under, over))} px empty under the ${under > over ? 'text' : 'figure'} beside the ${under > over ? 'figure' : 'text'}`});
+    const section = n && n.matches('h3.theory-h, details.theory-box');   // a new section waits under the figure by design: 230 px there (fy8-12, work queue 114)
+    if (under > (could ? 40 * K : section ? 230 * K : max) || over > max) out.push({at: W(r), what: 'figgap', over: Math.round(Math.max(under, over)), text: `${name(r)} "${t.textContent.trim().slice(0, 25)}" (${Math.round(R(t).height)}/${Math.round(R(f).height)}): ${Math.round(Math.max(under, over))} px empty under the ${under > over ? 'text' : 'figure'} beside the ${under > over ? 'figure' : 'text'}`});
   }
   // datafig: a small table and a figure of one task (.data-fig, work queue 22) sit side by side when both fit and stacked when
   // they do not; the table's caption is one row and the table has no empty strip at its right edge
