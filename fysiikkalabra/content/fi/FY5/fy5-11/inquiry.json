@@ -343,7 +343,7 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Etsi virhe",
-      "prompt": "Opiskelija perustelee: ”Aaltoaltaan aallonpituus on $2{,}0\\,\\text{cm}$. Kun raon leveys on $10\\,\\text{cm}$, aalto taipuu raon takana voimakkaasti, koska leveästä raosta pääsee läpi paljon aaltoa. Jos rako kavennetaan $1{,}0\\,\\text{cm}$:iin, läpi pääsee vähän aaltoa, joten se ei juuri taivu.” Mikä perustelussa on väärin?",
+      "prompt": "Opiskelija perustelee: ”Aaltoaltaan aallonpituus on $2{,}0\\,\\text{cm}$. Kun raon leveys on $10\\,\\text{cm}$, aalto taipuu raon takana voimakkaasti, koska leveästä raosta pääsee läpi paljon aaltoa. Jos rako kavennetaan $1{,}0\\,\\text{cm}$:iin, läpi pääsee vähän aaltoa, joten se ei juuri taivu.” Perustelussa on virhe. Mikä se on?",
       "choices": [
         {
           "text": "Taipuminen riippuu suhteesta $b/\\lambda$: $10\\,\\text{cm}$:n raossa aalto taipuu vain vähän, kapeassa raossa eniten.",

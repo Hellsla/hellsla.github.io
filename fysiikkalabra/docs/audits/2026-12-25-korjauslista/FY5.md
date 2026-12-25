@@ -363,6 +363,10 @@ Kukin olisi uusi lopun kysymys; suositus: lähtölippuun (`exit-ticket.json`), e
 | fy5-15 (tavoite 1: intensiteetti) | Kaiuttimen ääniteho on $0{,}10\,\text{W}$. Mikä on intensiteetti $5{,}0\,\text{m}$:n päässä, kun ääni leviää tasaisesti joka suuntaan eikä heijastu? | $I = \tfrac{P}{4\pi r^2} \approx 3{,}2 \cdot 10^{-4}\,\text{W/m}^2$ | Jaa koko pallon pinta-alalla $4\pi r^2$, älä pelkällä $r^2$:lla. |
 | fy5-17 (tavoite 3: järistyksen etäisyys) | S-aalto saapuu $15\,\text{s}$ P-aallon jälkeen, $v_\text{P} = 6{,}0\,\text{km/s}$ ja $v_\text{S} = 3{,}5\,\text{km/s}$. Kuinka kaukana järistys tapahtui? | $d = \dfrac{\Delta t}{1/v_\text{S} - 1/v_\text{P}} \approx 1{,}3 \cdot 10^{2}\,\text{km}$ | Aikaero on kahden kulkuajan erotus, $d/v_\text{S} - d/v_\text{P}$; nopeuksia ei vähennetä toisistaan. |
 
+## Arvion kohta 28 (koordinaattorin lisäys): fy5-12 Esimerkki "Etsi virhe"
+
+Lähteessä ja rakennetussa sivussa ei ole kenoviivaa. Toinen oire toistui: kysymyksen erottelija (viimeinen virke) otti mukaansa lainauksen lopun. Korjattu lisäämällä lainauksen jälkeen virke ("Päättelyssä on virhe. Missä se on?"), fy5-10, fy5-11 ja fy5-12, fi, en ja selkosuomi.
+
 ## Kysymykset opettajalle
 
 

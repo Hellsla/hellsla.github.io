@@ -343,7 +343,7 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Find the error",
-      "prompt": "A student argues: “The wavelength in a ripple tank is $2.0\\,\\text{cm}$. When the width of the slit is $10\\,\\text{cm}$, the wave bends strongly behind the slit, because a lot of wave gets through a wide slit. If the slit is narrowed to $1.0\\,\\text{cm}$, little wave gets through, so it hardly bends.” What is wrong in the argument?",
+      "prompt": "A student argues: “The wavelength in a ripple tank is $2.0\\,\\text{cm}$. When the width of the slit is $10\\,\\text{cm}$, the wave bends strongly behind the slit, because a lot of wave gets through a wide slit. If the slit is narrowed to $1.0\\,\\text{cm}$, little wave gets through, so it hardly bends.” The argument contains an error. What is it?",
       "choices": [
         {
           "text": "Bending depends on the ratio $b/\\lambda$: at a slit of $10\\,\\text{cm}$ the wave bends only a little, at a narrow slit the most.",
