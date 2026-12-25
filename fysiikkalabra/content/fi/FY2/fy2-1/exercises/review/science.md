@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7b7a4a1f254499b9
+CONTENT-HASH: c4d6adb7ad46f7cb
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json:219, 361, 373 (L2-01, L3-01, L3-02 hints) — "lämmöksi", while the tasks and solutions say "lämpöenergiaksi" (C; the FY3–FY9 ban does not cover FY2) — "lämpöenergiaksi".
+- solutions.md, L1-10 Vastaus — "vastaus hyväksytään noin ±4 % tarkkuudella" is still here, though the same remark was removed from the fuel and horsepower tasks of fy2-3 and fy2-4 — remove it here too.
 
 ## Checked
-- Delta judged: the mistake hints of nine tasks and the L1-11 feedback.
-- Every wrong value recomputed from the task data with the mistake its hint describes; all agree (251; 100, 500; 690; 5150; 1,8; 691 000; 28,57; 1200, 600; 1,6384).
-- Figure values used: A 700/0 J, B 300/300 J, C 0/500 J; thermal energy 100 J by B and 200 J by C.
-- L3-01: 1200 J is B without friction, 600 J subtracts the friction of the whole slope; the hints say so.
-- L1-11: 6,5·10^7 J is nearest to 10^8 J; one correct option.
-- No wrong value is inside its answer's tolerance, and no two of one task overlap.
-- Hash the same at the start and at the end. The built page was not opened.
+- Delta judged: solutions L1-04, L1-05, L1-08, L1-11, L2-02 and L3-03.
+- L1-04, L1-08, L3-03: "yleensä" and "monissa todellisissa" remove the claim that every conversion gives thermal energy; right.
+- L1-05: 600 − 90 = 510 J; the ten-joule reading is stated and carries the rounding.
+- L2-02: 2,4 + 0,60 = 3,0 kJ; the limit is the hundred joules of 2400 J; right.
+- L1-11: 16,2 · 4,0 = 64,8 MJ; 6,5 > √10 ≈ 3,2 gives 10^8 J, also for 0,8–1,5 kg per log.
+- Figure `kitka-pylvaat`: gives 700/0, 300/300 and 0/500 J, the description says the same, no answer shown.
+- The built page was not opened.

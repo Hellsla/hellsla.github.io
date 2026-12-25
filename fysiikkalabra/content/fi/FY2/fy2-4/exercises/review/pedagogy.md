@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c1febdb11e42f670
+CONTENT-HASH: 3630c8b4c405c6b3
 
 ## Blocking
 - none
@@ -8,6 +8,7 @@ CONTENT-HASH: c1febdb11e42f670
 - none
 
 ## Checked
-- Kaikki väärät arvot laskettu uudelleen; vihjeet vastaavat virhettä.
-- Yli 100 % -vihjeet ja suuruusjärjestyskysymykset antavat opiskelijalle keinon tarkistaa itse.
-- Vastauksen arvoa ei paljasteta.
+- "Kokonaishyötysuhde" on selkeä ja tehtävänanto muuten ennallaan.
+- L1-01 ja häviötehtävän tarkkuusperustelut ovat seurattavia.
+- "Suurin valoteho" vastaa luvun käsitettä.
+- Toleranssimaininnan poisto ei jätä aukkoa kattilatehtävän ratkaisuun.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 367cfc84357b7832
+CONTENT-HASH: d3ba099081eee1aa
 
 ## Blocking
 None.
@@ -8,8 +8,9 @@ None.
 None.
 
 ## Checked
-- Delta: three option texts of Ennuste 2 (incandescent lamp) in inquiry.json.
-- Exactly one option is correct: about 5 %, because the hot filament gives mostly heat. The reason is the right mechanism and agrees with its feedback (2 W light, 38 W heat of 40 W).
-- 60 % would mean 24 W and 16 W, as the feedback says; 30 % is the model's value for the LED lamp. Both shortened reasons stay false.
-- Options, figures and feedback still match one to one.
-- Hash 367cfc84357b7832 at the start and at the end.
+- Delta judged: hukkaenergia, the heat engine and heat pump paragraph, ottoenergia/antoteho/ottoteho, and valovirta.
+- Heat engine: "on aina luovutettava osa energiasta lämpönä" is right and stays qualitative, without the Carnot limit (FY3).
+- Heat pump: 300–400 % is a coefficient of performance; "siirtää lämpöä ulkoa" is the right reason, and "enintään 100 %" stays consistent.
+- E_o, P_o = otto and P_a = anto match the formula.
+- Luminous flux in lumens weights by the eye's sensitivity, so equal flux need not mean equal radiant power; right, and the simplified model is named.
+- The built page was not opened; figures approved by the teacher were not judged again.
