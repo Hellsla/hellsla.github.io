@@ -60,13 +60,13 @@
       "choices": [
         {
           "text": "Virta kaksinkertaistuu, koska virta on suoraan verrannollinen jännitteeseen.",
-          "feedback": "Mallissa käy toisin. Virta kasvaa $0{,}182\\,\\text{A}$:sta vain $0{,}250\\,\\text{A}$:iin, noin 1,4-kertaiseksi. Suora verrannollisuus pätee vain, jos resistanssi pysyy samana. Lampun lanka kuumenee, kun jännite kasvaa, ja kuuman langan resistanssi on suurempi. Suhde $U : I$ kasvaa $8{,}3\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin.",
+          "feedback": "Mallissa käy toisin. Virta kasvaa $0{,}182\\,\\text{A}$:sta vain $0{,}250\\,\\text{A}$:iin, noin 1,4-kertaiseksi. Suora verrannollisuus pätee vain, jos resistanssi pysyy samana. Lampun lanka kuumenee, kun jännite kasvaa, ja kuuman langan resistanssi on suurempi. Suhde $U : I$ kasvaa $8{,}2\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin.",
           "figure": "fy6-3/opt-double"
         },
         {
           "text": "Virta kasvaa, mutta alle kaksinkertaiseksi.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin. Virta kasvaa $0{,}182\\,\\text{A}$:sta $0{,}250\\,\\text{A}$:iin eli noin 1,4-kertaiseksi. Suhde $U : I$ kasvaa $8{,}3\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin. Lanka kuumenee, ja kuuman metallin resistanssi on suurempi.",
+          "feedback": "Mallissa käy juuri näin. Virta kasvaa $0{,}182\\,\\text{A}$:sta $0{,}250\\,\\text{A}$:iin eli noin 1,4-kertaiseksi. Suhde $U : I$ kasvaa $8{,}2\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin. Lanka kuumenee, ja kuuman metallin resistanssi on suurempi.",
           "figure": "fy6-3/opt-less"
         },
         {
@@ -320,7 +320,7 @@
         "koe-3"
       ],
       "prompt": "Kirjoita taulukoidesi perusteella: millä komponentilla suhde $U : I$ pysyi samana jännitteestä riippumatta? Millä komponentilla se muuttui? Miksi lampun suhde muuttui? Miten langan resistanssi riippui sen pituudesta?",
-      "model": "Vastuksella $U : I$ oli joka jännitteellä $10\\,\\Omega$, esimerkiksi $1{,}50\\,\\text{V} : 0{,}150\\,\\text{A} = 10{,}0\\,\\Omega$. Virta on siis suoraan verrannollinen jännitteeseen, ja vastus noudattaa Ohmin lakia. Sen ominaiskäyrä on suora, joka kulkee origon kautta. Lampulla suhde kasvoi jännitteen mukana: $1{,}5\\,\\text{V}$:lla se oli $8{,}3\\,\\Omega$ ja $3{,}0\\,\\text{V}$:lla $12{,}0\\,\\Omega$. Ominaiskäyrä kaartuu. Mitä suurempi jännite on, sitä kuumemmaksi lanka kuumenee. Kuuman metallin resistanssi on suurempi. Konstantaanilangan resistanssi kaksinkertaistui, kun pituus kaksinkertaistui: $1{,}00\\,\\text{m}$:llä se oli $2{,}50\\,\\Omega$ ja $2{,}00\\,\\text{m}$:llä $5{,}00\\,\\Omega$. Arvot ovat mallin arvoja. Mallissa mittarit ovat ihanteellisia, ja vastuksen ja langan lämpötila pysyy samana.",
+      "model": "Vastuksella $U : I$ oli joka jännitteellä $10\\,\\Omega$, esimerkiksi $1{,}50\\,\\text{V} : 0{,}150\\,\\text{A} = 10{,}0\\,\\Omega$. Virta on siis suoraan verrannollinen jännitteeseen, ja vastus noudattaa Ohmin lakia. Sen ominaiskäyrä on suora, joka kulkee origon kautta. Lampulla suhde kasvoi jännitteen mukana: $1{,}5\\,\\text{V}$:lla se oli $8{,}2\\,\\Omega$ ja $3{,}0\\,\\text{V}$:lla $12{,}0\\,\\Omega$. Ominaiskäyrä kaartuu. Mitä suurempi jännite on, sitä kuumemmaksi lanka kuumenee. Kuuman metallin resistanssi on suurempi. Konstantaanilangan resistanssi kaksinkertaistui, kun pituus kaksinkertaistui: $1{,}00\\,\\text{m}$:llä se oli $2{,}50\\,\\Omega$ ja $2{,}00\\,\\text{m}$:llä $5{,}00\\,\\Omega$. Arvot ovat mallin arvoja. Mallissa mittarit ovat ihanteellisia, ja vastuksen ja langan lämpötila pysyy samana.",
       "criteria": [
         "Laskin suhteen $U : I$ ja totesin sen vakioksi vastuksella.",
         "Totesin lampun suhteen kasvavan jännitteen mukana ja selitin sen langan kuumenemisella.",

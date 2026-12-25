@@ -60,13 +60,13 @@
       "choices": [
         {
           "text": "The current doubles, because current is directly proportional to voltage.",
-          "feedback": "In the model something else happens: the current grows from $0.182\\,\\text{A}$ to only $0.250\\,\\text{A}$, about 1.4 times. Direct proportionality holds only if the resistance stays the same. The wire of the lamp heats up as the voltage rises, and the resistance of a hot wire is greater: $U : I$ grows from $8.3\\,\\Omega$ to $12.0\\,\\Omega$.",
+          "feedback": "In the model something else happens: the current grows from $0.182\\,\\text{A}$ to only $0.250\\,\\text{A}$, about 1.4 times. Direct proportionality holds only if the resistance stays the same. The wire of the lamp heats up as the voltage rises, and the resistance of a hot wire is greater: $U : I$ grows from $8.2\\,\\Omega$ to $12.0\\,\\Omega$.",
           "figure": "fy6-3/opt-double"
         },
         {
           "text": "The current increases, but by less than a factor of two.",
           "correct": true,
-          "feedback": "In the model this is just what happens: the current grows from $0.182\\,\\text{A}$ to $0.250\\,\\text{A}$, about 1.4 times. The ratio $U : I$ grows from $8.3\\,\\Omega$ to $12.0\\,\\Omega$, because the wire heats up and the resistance of a hot metal is greater.",
+          "feedback": "In the model this is just what happens: the current grows from $0.182\\,\\text{A}$ to $0.250\\,\\text{A}$, about 1.4 times. The ratio $U : I$ grows from $8.2\\,\\Omega$ to $12.0\\,\\Omega$, because the wire heats up and the resistance of a hot metal is greater.",
           "figure": "fy6-3/opt-less"
         },
         {
@@ -320,7 +320,7 @@
         "koe-3"
       ],
       "prompt": "Based on your tables, write: for which component did the ratio $U : I$ stay the same regardless of the voltage, and for which did it change? Why did the ratio change for the lamp? How did the resistance of the wire depend on its length?",
-      "model": "For the resistor $U : I$ was $10\\,\\Omega$ at every voltage, for example $1.50\\,\\text{V} : 0.150\\,\\text{A} = 10.0\\,\\Omega$. So the current is directly proportional to the voltage, and the resistor obeys Ohm's law; its characteristic curve is a straight line through the origin. For the lamp the ratio grew with the voltage: $8.3\\,\\Omega$ at $1.5\\,\\text{V}$ and $12.0\\,\\Omega$ at $3.0\\,\\text{V}$, and the characteristic curve bends. The greater the voltage, the hotter the wire gets, and the resistance of a hot metal is greater. The resistance of the constantan wire doubled when the length doubled: $2.50\\,\\Omega$ at $1.00\\,\\text{m}$ and $5.00\\,\\Omega$ at $2.00\\,\\text{m}$. The values are values of the model: in the model the meters are ideal and the temperature of the resistor and the wire stays the same.",
+      "model": "For the resistor $U : I$ was $10\\,\\Omega$ at every voltage, for example $1.50\\,\\text{V} : 0.150\\,\\text{A} = 10.0\\,\\Omega$. So the current is directly proportional to the voltage, and the resistor obeys Ohm's law; its characteristic curve is a straight line through the origin. For the lamp the ratio grew with the voltage: $8.2\\,\\Omega$ at $1.5\\,\\text{V}$ and $12.0\\,\\Omega$ at $3.0\\,\\text{V}$, and the characteristic curve bends. The greater the voltage, the hotter the wire gets, and the resistance of a hot metal is greater. The resistance of the constantan wire doubled when the length doubled: $2.50\\,\\Omega$ at $1.00\\,\\text{m}$ and $5.00\\,\\Omega$ at $2.00\\,\\text{m}$. The values are values of the model: in the model the meters are ideal and the temperature of the resistor and the wire stays the same.",
       "criteria": [
         "I calculated the ratio $U : I$ and found it constant for the resistor.",
         "I found that the ratio for the lamp grows with the voltage and explained it by the heating of the wire.",
