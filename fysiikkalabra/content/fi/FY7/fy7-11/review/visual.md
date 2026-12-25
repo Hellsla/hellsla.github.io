@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 654d5b6aaf98c946
+CONTENT-HASH: 87b6168618e5da7a
 
 ## Blocking
 
 ## Polish
+- [Minor] sim at 390 px — "700 nm" of the moved colour scale sits close to "$A = 70^\circ$" — shorten the scale or nudge the apex label.
 
 ## Checked
-- open-ennusta-1280 (stage layout intact).
-- The changed rainbow feedback and the Tutki model answer are hidden in the captures; judged from the diff and inquiry.json: natural Finnish, maths in LaTeX.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: sim-390, listed figures, fig-row-1280, sim with total internal reflection at 390/1280; text from the diff.

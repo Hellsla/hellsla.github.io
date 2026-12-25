@@ -1,14 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 5d86a7dc3181094d
+CONTENT-HASH: 7b8e68363b64a831
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only. Simulation after launch, fi, 390 and 1280 px: "lähtövauhdilla" readout and detector line render, wrap cleanly.
-- Recoloured cyclotron figure (390 px / before-after sheet): velocity path blue, B marks green, labels legible. New label position judged from c2-syklotroni-laturi.png: clear.
-- Own captures of preview/; other parts not reread.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: sim-390, listed figures, fig-row-1280, Ennusta open (1280), sim at 390/1280; |q| and wording from the diff.

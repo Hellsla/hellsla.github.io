@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 75b1373a10e13ad0
+CONTENT-HASH: 3bd443a6a213dfa9
 
 ## Blocking
 (none)
 
 ## Polish
-- lessons/FY7/fy7-6/figures.py:303,320 — induction figure step 2 draws B_ind in violet, the current colour; elsewhere B is green — use the field colour.
-- lesson.md:336 — description says "Lasipinnan alla näkyy leikkauskuvana kuparinen kela", but the picture shows only a violet loop at the pan base — "Kattilan pohjassa näkyy violetti silmukka, joka kuvaa pyörrevirtaa."
-- inquiry.json:49 — (carried) "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the order before commitment — move it to the feedback.
-- inquiry.json:364 — "enemmän kuin potentiaalienergiaa vähenee" — "enemmän kuin potentiaalienergia vähenee".
-- inquiry.json:213 — "on lopussa vauhdissa $4{,}43\,\text{m/s}$" — "sen vauhti on lopussa $4{,}43\,\text{m/s}$".
+- inquiry.json:204 — the conclusion `johtopaatos` sits with Koe 2 in the closed box "Lisää tutkittavaa", so the student can easily skip the answer to the opening question — add `"core": true`.
+- lesson.md:291 — worked example stage 3 opens with the rearranged $Q = mgh - \tfrac12 mv^2$ — start from $mgh = \tfrac12 mv^2 + Q$, then solve $Q$.
+- lesson.md:201 — one long paragraph holds the brake, the induction hob and the metal detector — split into three.
+- lesson.md:133 — induction figure step 2 draws $\overline{B}_\text{ind}$ violet (the current colour), while the ring and tube figures draw it green — use the field colour.
+- inquiry.json:45 — the hook already shows the copper tube is slow, so the "same time in all tubes" option is dead, and "Kupari johtaa sähköä paremmin" points to the answer — ask about aluminium compared with copper, and move the conductivity fact to the feedback.
 
 ## Checked
-- Path, predictions before evidence, one-variable experiments, conclusion, staged example, transfer task, checks and exit ticket fit the slot; the opening question is answered.
-- Figures (ring, induction steps, tube, energy, core) legible at 390 px; simulation usable at 390 and 1280 px, no page errors.
-- Own captures from a fresh preview build; theory photo and the other simulation tubes not viewed.
+- A student with fy7-5 can follow; the opening question is answered; slot goals covered without excess.
+- Predictions precede evidence; both experiments vary only the tube and can refute the wrong options (model values, labelled as such).
+- Sim at 390 and 1280 px is usable; the slit-tube run shows small loops and weaker braking, as the text says; no page errors.
+- Figures (ring, rail steps, tube, core, energy) sit by their text and are legible at 390 px.
+- Worked example is staged in seven steps; transfer hints and mistake feedback repair real errors; checks and exit ticket test the core idea.
 - Hash identical at start and end. Exercises not judged.

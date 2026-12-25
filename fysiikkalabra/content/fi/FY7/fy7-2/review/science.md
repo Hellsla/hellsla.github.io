@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5d86a7dc3181094d
+CONTENT-HASH: 7b8e68363b64a831
 
 ## Blocking
 None.
@@ -8,9 +8,4 @@ None.
 None.
 
 ## Checked
-- As the orchestrator limited it, this round judged the change (simulation readout text, cyclotron figure colours). The packet was a full one; the unchanged parts were not re-read and rest on the previous PASS.
-- Simulation readout: sim.js computes F_m = |q|vB and F_s = |q|E from the launch speed, while the speed shown is the present one. "At launch speed" is therefore right, and it removes a real mismatch when E changes the speed. It agrees with the inquiry's calc box. The readout was checked in the built page: proton, 1.00 Mm/s, 0.20 T gives 3.20e-14 N (recomputed 3.204e-14 N).
-- Hit text: d is measured from the slit (Finnish "raon"), as in the howto box.
-- Cyclotron figure: B out of the page (green), positive particle, path (blue, the velocity colour) clockwise. F = qv x B points to the centre on both sides, so the direction is right. Radii grow as the square root of the number of half turns. Only colours changed.
-- lesson-answers.py runs and its values match r = 5.22 cm and d = 10.44 cm.
-- Follow-up delta: the label q > 0 of the cyclotron figure moved to just below the particle, inside the innermost turn. Path, field and arrows are unchanged.
+- batch delta review: |q| now stands in every force, radius and selector formula of the diff; the acceleration step keeps qU for positive ions, which is right. No signed qvB is left in lesson.md or inquiry.json; the one remaining qB is in a wrong option. Recomputed: d 10.4 and 20.9 cm, alpha force 4.8e-14 N, boron v 5.92e5 m/s and B 0.225 T, alpha radius 6.22 cm, the wrong solution 4.38e5 m/s and 4.57 cm. Each changed prediction has one correct option and its feedback is right. "Ei kohdista voimaa levossa olevaan pistemäiseen varaukseen" is right and more exact than before. The figures were approved by the teacher.

@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: f72e5039da082070
+CONTENT-HASH: 6f7889bdce936876
 
 ## Blocking
-- none
 
 ## Polish
-- content/fi/FY7/fy7-14/inquiry.json (koe-2) — the experiment that tests prediction 2, and the conclusion, sit in the closed box 'Lisää tutkittavaa' at 390 px — add "core": true to koe-2 so it stays in view.
-- content/fi/FY7/fy7-14/inquiry.json (ennuste-pinnoite prompt) — 'jonka paksuudella $2nd = \tfrac{1}{2}\lambda$' is awkward — 'jonka paksuus toteuttaa ehdon $2nd = \tfrac{1}{2}\lambda$, kun $\lambda = 550\,\text{nm}$'.
+- content/fi/FY7/fy7-14/inquiry.json (koe-2) — On a phone, the experiment that tests prediction 2 (a slot goal) sits in the closed "Lisää tutkittavaa" with koe-3 and the conclusion; at 1280 px koe-2 shows — mark koe-2 `"core": true`.
+- content/fi/FY7/fy7-14/inquiry.json (koe-1 intro) — Listing "103" among the thicknesses nearly answers the question below — ask for "0, 20, 50, 150 nm ja etsi paksuus, jolla R on suurin".
+- content/fi/FY7/fy7-14/exit-ticket.json (2nd question) — Repeats the theory's "Pysähdy ja mieti" word for word — ask a new application, e.g. why the bubble's bands move.
+- content/fi/FY7/fy7-14/lesson.md ("Matkaero kalvossa") — The 2nd argument is told twice — delete the sentence "Alapinnasta heijastunut säde kulkee siis ... on $2nd$" and keep the bold term "optinen matkaero" on the preceding "matkaan $2nd$".
+- content/fi/FY7/fy7-14/lesson.md (Tiivistelmä) — "Heijastuksen estävässä pinnoitteessa" differs from the glossary term — "Heijastuksenestopinnoitteessa".
 
 ## Checked
-- Path follows from the prior chapter: two reflections, path difference, phase flip, soap film, coating; the opening question is answered; slot goals only.
-- Both predictions are arguable before the evidence and the model can refute them; sim values at 0, 20, 103, 207 nm, bare glass, 100 and 199 nm match the feedback.
-- Experiments vary one quantity with the others locked; the colour experiment follows from the sim.
-- Figures sit beside their paragraphs and are legible; option figures carry no verdict.
-- Worked example is staged and symbolic first; transfer mistakes repair distinct misconceptions; exit ticket tests the core idea.
-- Simulation at 390 px: controls and readout understandable, explanations behind closed boxes; the sim.js change only fixes the colour above 680 nm.
-- Workload fits one lesson; secondary items are optional or folded.
-- Language checked: fi. Hash unchanged at start and end.
+- Opening question (where the colours come from, why they vary) is answered in the theory; slot goals covered, nothing beyond.
+- Predictions precede evidence; both can be refuted by the model's R readings; option feedback repairs the misconceptions.
+- Theory figures sit beside their paragraphs and are legible at 390 px.
+- Worked example is staged in seven steps, symbols before numbers.
+- Transfer (oil on water), check 1 (distractor figures) and check 2 solutions can be followed; numbers consistent.
+- Explain criteria are observable and match the prompts.
+- Simulation controls and readout are understandable at 390 and 1280 px.
+- Workload fits one lesson.

@@ -1,9 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 769e1a0f63924cc4
+CONTENT-HASH: c672de8f4a6ef049
 
 ## Blocking
 
 ## Polish
+- inquiry.json:340 (hook) — "lähes poikittain" with 3 A holds only very near the needle (60 µT at 1 cm against the horizontal part of Earth's field, about 15 µT in Finland); the text says only "aivan neulan yläpuolella" — give the distance, for example "noin 1 cm:n päässä".
 
 ## Checked
-- batch delta review: the round 1 finding is fixed: the uncertainty solution now has $\dfrac{\Delta k}{k} + \dfrac{\Delta l}{l}$, and a search of every formula in lesson.md, inquiry.json, exit-ticket.json and meta.json finds no slope $A$ left. The symbol $k$ has one meaning in the chapter, as the worked example's ratio is now $B : B$ (Earth) without a symbol of its own. Recomputed from the table: k = 2.465 mT/A, Δk = 0.012 mT/A, B₀ = 0.035 mT, µ₀ = 1.233e-6 Vs/(Am), 1.74 %, short-coil factor 0.983 giving 1.25e-6, B = 12.57 mT, ratio 251.3. Option figures read from the code that draws them: current out of the page with counterclockwise north ends; axis curves end at 1, 0.5, 0.05 and 1.4. Each figure matches its option text, and each of the two tasks has exactly one correct option with right feedback.
+- Every lesson and inquiry number I recomputed agrees with lesson-answers.py; the coil values come from my own numerical sum of current loops, not from the closed formula.
+- Koe 1: 4,67 / 2,46 / 1,66 / 1,25 mT; Koe 2: 2,46 / 2,41 / 1,25 / 0,36 mT at x = 0 / 5 / 10 / 12 cm; each setup locks everything but the varied parameter.
+- Long-coil formula: 93 / 98 / 99,5 % at l = 10 / 20 / 40 cm; conditions (long, air inside, far from the ends) stated at the formula.
+- Measurement: own least-squares fit gives k = 2,465 and 0,012 mT/A, B0 = 0,035 mT; µ0 = 1,23 · 10⁻⁶ Vs/(Am), 1,7 %; the finite-length factor 0,983 explains the gap (1,25 · 10⁻⁶).
+- Worked example, Etsi virhe, transfer and check 2 with the values in their mistake feedback; symbolic first, rounding justified.
+- Right-hand rule in both Pysähdy tasks, the exit ticket, wire-field, coil-field, coil-dims, electromagnet and the four compass options: all consistent.
+- Choices: exactly one correct each, distractors wrong, feedback physics right; the end-of-coil option curves match their texts.
+- wire-graph and coil-fit figures: plotted points match the stated values.
+- sim.js (read, with captures at load and Koe 2): implements the stated on-axis model; front strands down gives N on the right; radius, no iron, no Earth's field and schematic lines are said.
+- Iron core by domain alignment, soft iron against permanent magnet: mechanism right and the same in theory, summary and check 3.

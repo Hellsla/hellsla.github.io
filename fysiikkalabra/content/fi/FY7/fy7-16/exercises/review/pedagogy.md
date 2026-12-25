@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 437cb0d05e63277c
+CONTENT-HASH: 6dc5b911b9f6a087
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-Charger-points figure: larger labels, captured at 390 px in this language; no overlaps or clipping, leader lines point at the coils, the figure still gives no answer. Judged only the changes against origin/claude/yhteisjuna-9 (coordinator's brief), with their context; unchanged material was not re-reviewed.
-Second delta: the receiver-coil label move (figures.py, comparison sheet) is legible and clear of the leader line.
-Third delta: panel titles moved up and the receiver-coil label down (figures.py diff; rendered in Finnish at 330 px): no overlap, leader line clear, nothing new disclosed.
+- Delta: '3 mm:n ja 6 mm:n päässä' oikea sijamuoto.
+- Delta only; language checked: fi. Hash unchanged at start and end.

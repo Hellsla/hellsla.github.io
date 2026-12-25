@@ -1,20 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: e567af214f0f8c88
+CONTENT-HASH: b71dfc48aced2402
 
 ## Blocking
 
 ## Polish
-- `inquiry.json:45` (ennuste-kierto) — the option graphs use I : I_1, which is not yet defined. NYT: "Miten analysaattorin läpi tulevan valon intensiteetti muuttuu?" -> UUSI: add "Kuvaajissa $I_1$ on intensiteetti ensimmäisen kalvon jälkeen."
-- `lesson.md:153` — "Kuvassa" follows the two-film picture but means the next one. NYT: "Kuvassa keskimmäinen kalvo on vinossa" -> UUSI: "Seuraavassa kolmen kalvon kuvassa keskimmäinen kalvo on vinossa"
-- `inquiry.json:148` (koe-1) — the inert P2 slider stays active. NYT: locked ["n","theta1"] -> UUSI: ["n","theta1","theta2"]
-- `inquiry.json:548` (tarkistus-3) — the criterion scores the source of the value. NYT: "Luen kokeen 1 taulukosta, että $60^\circ$:n kulmalla läpi pääsee $12{,}5\,\%$." -> UUSI: "Kerron, että $60^\circ$:n kulmalla läpi pääsee $12{,}5\,\%$."
-- `lesson.md` second pysähdy and `inquiry.json:427` (esimerkki-lasit) — the same head-tilt question, so the Sovella task is mostly recall. UUSI: change the pysähdy to glare from a shop window (vertical surface).
+- `inquiry.json:240` (koe-2; also `mittaus`, line 288) — both are core by `contribution` (and ennuste-kolme reveals after koe-2), but the page folds them into "Lisää tutkittavaa", so they read as extras. Make the intended core tasks visible (a `core` mark within the two-task limit, or task order), or reword `contribution`.
+- `inquiry.json:553` (tarkistus-3) — "ensin ... linssin ja sen takana olevan" is hard to parse. UUSI: "Hän katsoo ... seinää kahden linssin läpi: tutkittavan ja varmasti polaroidun. Sitten hän kiertää toista linssiä."
+- `lesson.md:255` — the stress-colour protractor photo explains an off-path effect and sits beside the reflection text at 1280 px. Move it to the end of "Näytöt ja 3D-elokuvat" or drop it.
+- `inquiry.json` (esimerkki-lasit) — the same head-tilt question as the second "Pysähdy ja mieti", with the answer in the theory just read, so it is mostly recall. UUSI: change the Pysähdy to glare from a shop window (vertical surface).
+- `inquiry.json:22` (kertaus-aalto) — the retrieval item is detached from the fisher's phenomenon. UUSI: "Järven häikäisy on valoa, siis sähkömagneettista aaltoa. Mihin suuntaan sen sähkökenttä värähtelee?"
 
 ## Checked
-- Full read: lesson, inquiry, solutions, exit ticket.
-- Predictions precede the evidence; each can be refuted by its experiment.
-- Display measurement and line fit give data to act on; the fit figure does not state the gradient.
+- Path from prerequisite to opening question complete; slot goals covered, Malus and Brewster marked syventävä.
+- Predictions precede evidence; each experiment can refute its wrong options (model values, labelled so).
+- Controls locked so one variable changes per experiment.
+- Phone-screen data and fit give measured-style data; fit figure legible at 360 px, gradient not written.
+- Theory figures legible at 390 and 1280 px; option graphs match their texts.
 - Worked example staged in seven steps.
-- Figures at 390 px legible; option graphs match their texts.
-- Simulation at 390 and 1280 px: controls, including P3, and readouts understandable.
-- Hash unchanged at the end; exercises not judged.
+- Simulation at 390/1280 px: controls and readout understandable.
+- Checks and exit ticket test the core idea; feedback repairs misconceptions.
+- Exercises not judged.

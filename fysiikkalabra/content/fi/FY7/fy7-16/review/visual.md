@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 8fca09a1db39b033
+CONTENT-HASH: d547235d91688218
 
 ## Blocking
 
 ## Polish
+- [Minor] figure 2 (and fig-row-1280), z = 20 mm panel — the green arrowhead on the axis floats with no field line (the sim's one was removed) — put arrowheads on drawn lines at the next approved figure change; for science: confirm.
 
 ## Checked
-- Delta only: Ydinajatus subsection at 390 px (fi): heading follows the wireless-charging losses text, formula and symbol list render, order reads well.
-- Words unchanged per diff; rest of the chapter not reread.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: sim-390, listed figures, fig-row-1280, sim at z = 20 mm at 390/1280; feedback wording from the diff.

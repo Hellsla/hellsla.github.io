@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: a8ed4baa2b2f5b28
+CONTENT-HASH: b71dfc48aced2402
 
 ## Blocking
 
 ## Polish
-- inquiry.json, `ennuste-kierto` (correct option), and lesson.md, Malusin laki — "aluksi hitaasti ja sitten nopeammin" leaves out that the decrease slows again near 90° — add "ja lopussa taas hitaammin". (Repeated.)
-- inquiry.json, `tarkistus-3`, last criterion — asks for reading the table, which the prompt does not; a calculated 12,5 % is also right — "Kerron kokeen 1 taulukon tai laskun perusteella, että …". (Repeated.)
+- lesson.md:482 (Brewster figure and its aria-label) — the refracted ray "enimmäkseen kaksoisnuolia" (two arrows, one dot) overstates its polarisation: at 53,1° water reflects only about 8 % of the component parallel to the surface, so the refracted light is almost unpolarised; the text at line 480 is right — say "vähän enemmän kaksoisnuolia kuin pisteitä" in the label, or draw the dots and arrows nearly equal.
 
 ## Checked
-- Changed assertion (simState.d = 20 for θ1 = 170°, θ3 = 10°) is right: a transmission axis is a line, so 160° apart is the acute angle 20°; cos² 160° = cos² 20° = 0.883 and I3 = 44.15 % either way.
-- Run on this page: 170°/10° shows 20°, 180°/0° shows 0°, 0°/90° shows 90°, 0°/95° shows 85°; I3 and cos² agree with each. `test_sims.py fy7-15` passes.
-- No text, `calc` box or experiment contradicts the acute angle; the experiments with two films use 0–90°.
-- Read in full: lesson.md, inquiry.json, exit-ticket.json, sim.js.
-- Figures (rendered): four option graphs, cos² graph, components, Brewster, fit, three films, glare: directions and values agree with the text.
-- Recomputed: Malus shares, two- and three-film series, Brewster 53.1° and 56.3°, worked example 281.8 W/m², fit 360.7 lx, 14.6 lx and ±2.4 lx, lake 2.128 m, laser 2.066 mW, every listed mistake value.
-- Experiments: each locks the other parameters that matter and varies one; model limits are stated.
-- One correct option in each choice task; distractors and feedback right.
+- Recomputed with own formulas: two films 50; 46,7; 37,5; 25; 12,5; 3,35; 0 %; three films 0; 9,375; 12,5; 9,375; 0 % at 0, 30, 45, 60, 90°.
+- Worked example 281,8 W/m²; error task 25 W/m²; Brewster 53,1° and 56,3°, refraction angle 36,9° also from Snell's law; lake 2,128 m; laser 2,066 mW; every listed mistake value.
+- Least-squares fit of the seven example readings: slope 360,7 lx, its uncertainty 2,4 lx, intercept 14,6 lx; the fit figure can be read to within the tolerance.
+- Simulation run in the preview at 12 settings: simState i1, i2, i3, d and cos2 agree with the model, including 170°/10° (20°, 44,15 %).
+- Experiments: each varies one angle and locks the others that matter; measured keys exist and give the values quoted in the feedback.
+- Predictions, error task, measurement question and check 1: exactly one correct option; distractors wrong, feedback physics and numbers right.
+- "Aluksi hitaasti, sitten nopeammin ja lopussa taas hitaammin" agrees in option, feedback, criterion, theory and graph.
+- Conditions stated: ideal film, polarised input for Malus's law, non-metal surface, transparent media for Brewster's law; both laws marked as extension.
+- Figures viewed: option graphs, glare, components (35°), Brewster angles, fit, film pairs; three-film vector lengths checked from coordinates.
+- Model answers (glasses, 3D at 90° and 45°, polarised lens test), summary and exit ticket agree with the theory.
