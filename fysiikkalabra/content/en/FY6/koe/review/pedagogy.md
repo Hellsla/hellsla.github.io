@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e4870d9399e9f68c
+CONTENT-HASH: 05b64e4fe49d9bc7
 
 ## Blocking
 None.
 
 ## Polish
-- k7-e criteria say "battery bank" (three places) where the task says "battery pack".
-- k1-j "The circuit cable of a home is protected by a 10 A fuse": "A branch circuit in a home is protected by a 10 A fuse".
-- Finnish-style subscripts I_k, P_k, R_k (k1-f, k7-d/e).
+- k1-j: "In this model" has no antecedent, and the added $I = P : U$ names the method.
+- k7-e criteria say "battery bank" where the task says "battery pack".
 - k5-a: two criteria score the same result.
-- Intro asks for a reasonableness check that no rubric row awards.
 - k2-d prompt partly gives the method the rubric scores.
-- k6-e: stray "part b)" parenthesis style.
+- k7-e: "powers that change into internal energy"; follow the wording of c).
+- Subscripts I_k, P_k, R_k are Finnish-style.
 
 ## Checked
-Read in English every task, rubric, solution and instruction, and figures.json. The exam brief is byte-identical to the Finnish one, read there; answers.py code not read; no captures for this language. Terms otherwise consistent, levels and workload fit, solutions complete.
+Previous PASS matched commit 1eda8571c5 exactly (hash recomputed there); judged the full diff since, the only change to the hashed texts in this folder, plus the task parts it touches. Unchanged tasks, figures and coverage carry the earlier full reading. No new captures. Removal of the unrewarded reasonableness instruction matches the rubrics; 14 mA and two-figure powers are accepted consistently; k7-d now uses the student's own value from a) instead of disclosing it; energy-conversion wording is correct and clear.

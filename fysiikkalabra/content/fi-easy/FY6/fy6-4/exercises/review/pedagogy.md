@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b3f4d76847f0eff2
+CONTENT-HASH: de665ed6535c4ac2
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta: Ohm's law rows in the Kaava steps, meter terms, removed empty graph-reading steps, the more cautious comparison and figure descriptions are followable.
+- Delta: "virtamittarien lukemat" in fy6-4-L3-04 matches the term used in the solution's principle; meaning and data unchanged.
 - Diff and previous report only; unchanged tasks not re-read, no captures opened.

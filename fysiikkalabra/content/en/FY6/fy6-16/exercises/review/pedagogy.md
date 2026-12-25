@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 8ffcb0c8719fd6a4
+CONTENT-HASH: 5db7939077a89648
 
 ## Blocking
 None.
 
 ## Polish
-- exercises/solutions.md:294 -- the Finnish unit "snt" in English text -- "$16\,\text{c/kWh}$".
+None.
 
 ## Checked
-- Delta: time-interval conversion, table-reading step, figure-count reasons and figure descriptions are clear.
+- Delta: the price unit is now $16\,\text{c/kWh}$, consistent with the conversions line; the earlier Polish finding is fixed.
 - Diff and previous report only; unchanged tasks not re-read, no captures opened.

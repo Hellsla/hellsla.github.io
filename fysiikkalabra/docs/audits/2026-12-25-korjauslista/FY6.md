@@ -762,3 +762,11 @@ Jokaisessa luvussa yksi alun tavoite ei näy Testaa ja arvioi -osion kysymyksiss
 ## fy6-12: elektronin 40-kertainen hidastus (koordinaattorin lisäys)
 
 Ei muutosta. NYT: *Käyttöohje*-laatikko kertoo jo kaikilla kolmella kielellä (myös mainissa): "Elektronin liike näytetään 40 kertaa hitaampana kuin protonin ja alfahiukkasen; vertaa todellisia aikoja lukemista." UUSI (vain jos opettaja haluaa lauseen Mallin oletukset -laatikkoon): sama lause siirrettynä, ei toistettuna.
+
+## Katselmointien viimeistelyhuomiot (eivät estäneet; ei muutettu)
+
+- **Koe k7 d (mainissa jo ennestään, koskee turvallisuuskuvausta → opettaja):** "voi vapauttaa suuren osan siitä valokaarena ja lämpönä" ja "hetkessä". 51,2 V · 6,4 kA ≈ 330 kW, joten 10 kWh vapautuisi noin kahdessa minuutissa, pääosin kennoissa. Ehdotus: energia vapautuu hyvin nopeasti, suurimmaksi osaksi kennoissa ja osaksi valokaaressa.
+- Koe k1 j: lisätty lause "Laske virta tässä mallissa kaavalla I = P : U" nimeää menetelmän monivalinnassa (pedagogiikka).
+- Sovella s4 d (fi, fi-easy): "kondensaattorin varattu energia" → "varastoitunut energia".
+- Rutiinit: fy6-r-sulake ei mainitse, että pieni ylikuorma voi kestää pitkään ennen sulakkeen palamista; fy6-r-sahkon-hinta (en) käyttää "snt/kWh".
+- fy6-1 L3-05 b: näyttää 14,5 h ja vastaa 14 h (pyöristämätön 14,46 h); fy6-10 L3-02 "perusyksiköissä" (muualla "SI-yksiköissä").

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b3f4d76847f0eff2
+CONTENT-HASH: de665ed6535c4ac2
 
 ## Blocking
 None.
@@ -8,9 +8,6 @@ None.
 None.
 
 ## Checked
-- Delta review: judged the diff in the context of its tasks; unchanged solutions were not read again line by line.
-- Formula rows for parallel connections: I = U : R for the whole and each branch, then 1/R; correct in all five tasks.
-- 24 Ω, 110 Ω, 1.32 kΩ, 60 Ω, 18 Ω and 0.50 A, 102.1 Ω (0.4 % and 0.7 % against 1.5 %), 40.4 Ω, 464 Ω (1.3 %), 667 Ω as the lower bound.
-- L2-05: "does not contradict" and the note on dependent readings are right.
-- All numeric answers agree with answers.py, and answers, tolerances, mistake values and correct options are the same as in the reviewed Finnish version.
+- Delta review: one word changed in L3-04 (Annettu), "ampeerimittarien" to "virtamittarien". The task, its table and the solution now use one term, and no "ampeerimittari" is left in the set. This was a term difference, not a physics change. The rest of the set was not read again.
+- L3-04 recomputed: 70 + 55 = 125 Ω; with R3 loose 70 + 110 = 180 Ω, 9.0 V : 180 Ω = 50 mA, which fits the readings 49.8 and 49.7 mA; repaired 72 mA in total, 36 mA in R3. Key 36 mA agrees.
 - Hash the same at the start and at the end.
