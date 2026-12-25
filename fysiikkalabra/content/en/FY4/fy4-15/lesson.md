@@ -29,7 +29,7 @@ A power plant is described by its power: how much energy it converts in one seco
 ```pysahdy
 Two power plants get the same flow of water, but one has twice the head. Which one has the greater power, and by how much?
 ---
-The plant with twice the head has twice the power, because the potential energy $mgh$ of every cubic metre falling each second is twice as large.
+With the same flow rate and efficiency, the plant with twice the head has twice the power, because the potential energy $mgh$ of every cubic metre falling each second is twice as large.
 ```
 
 ### Efficiency

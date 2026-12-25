@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Paino
-Kappaleen **paino** $\overline{G}$ on voima, jolla Maa vetää kappaletta. Paino osoittaa aina suoraan alas, myös rinteellä. Voimakuviossa paino piirretään kappaleen keskipisteestä. Painon suuruus on massan ja putoamiskiihtyvyyden tulo $mg$.
+Kappaleen **paino** $\overline{G}$ on voima, jolla Maa vetää kappaletta. Paino osoittaa aina suoraan alas, myös rinteellä. Voimakuviossa paino piirretään kappaleen painopisteestä. Tasa-aineisella ja symmetrisellä kappaleella se on keskipiste. Myös mallisuorakulmiossa se on keskipiste. Painon suuruus on massan ja putoamiskiihtyvyyden tulo $mg$.
 
 Massa kertoo, kuinka vaikea kappaleen liiketilaa on muuttaa. Massa on sama kaikkialla. Paino taas riippuu paikasta. Kuun pinnalla $g = 1{,}62\,\text{m/s}^2$. Siksi $60\,\text{kg}$:n ihmisen paino on Kuussa noin $97\,\text{N}$, mutta Maassa noin $590\,\text{N}$.
 
@@ -223,7 +223,7 @@ kappaleeseen vaikuttava painovoima Maan pinnalla :: G = mg
 ```
 missä $G$ on paino (N), $m$ massa (kg) ja $g$ putoamiskiihtyvyys, Maan pinnalla $9{,}81\,\text{m/s}^2$.
 
-Liukukitka on verrannollinen tukivoimaan:
+Kitkan mallissa liukukitka on verrannollinen tukivoimaan. Malli on likimääräinen:
 ```kaavat
 liukukitka :: F_\mu = \mu N
 ```
@@ -236,7 +236,7 @@ missä $F_{\mu 0}$ on lepokitkan suuruus (N). Lepokitka on suurimmillaan juuri e
 lähtökitka, eli täysin kehittynyt lepokitka :: F_{\mu 0} = \mu_0 N
 ```
 
-Kitkakertoimet riippuvat pintojen aineista ja kunnosta. Yleensä $\mu < \mu_0$. Kaavat ovat kokeellisia malleja, jotka kuvaavat kuivia pintoja hyvin. Niissä kitka ei riipu kosketuspinnan alasta eikä liukumisnopeudesta.
+Kitkakertoimet riippuvat pintojen aineista ja kunnosta. Yleensä $\mu < \mu_0$. Kaavat ovat kokeellisia likimalleja. Ne kuvaavat kuivia pintoja yleensä hyvin. Niissä kitka ei riipu kosketuspinnan alasta eikä liukumisnopeudesta.
 
 Kaltevalla tasolla kaltevuuskulma on $\alpha$. Valitaan $x$-akseli rinteen suuntaiseksi ja $y$-akseli kohtisuoraan pintaa vastaan. Painon komponentit ovat
 ```latex

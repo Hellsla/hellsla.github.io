@@ -9,7 +9,7 @@
 ## Key idea
 
 ### Weight
-The **weight** $\overline{G}$ of an object is the force with which the Earth pulls the object. It always points straight down, also on a slope, and in a free-body diagram it is drawn from the center of the object. The magnitude of the weight is the product of the mass and the acceleration of free fall, $mg$. Mass describes the inertia of an object, that is how hard it is to change its state of motion, and it is the same everywhere. Weight, on the other hand, depends on the place: on the surface of the Moon $g = 1.62\,\text{m/s}^2$, so the weight of a $60\,\text{kg}$ person there is about $97\,\text{N}$, whereas on Earth it is about $590\,\text{N}$.
+The **weight** $\overline{G}$ of an object is the force with which the Earth pulls the object. It always points straight down, also on a slope, and in a free-body diagram it is drawn from the centre of mass of the object (for a uniform, symmetric object and the model rectangle this is its centre). The magnitude of the weight is the product of the mass and the acceleration of free fall, $mg$. Mass describes the inertia of an object, that is how hard it is to change its state of motion, and it is the same everywhere. Weight, on the other hand, depends on the place: on the surface of the Moon $g = 1.62\,\text{m/s}^2$, so the weight of a $60\,\text{kg}$ person there is about $97\,\text{N}$, whereas on Earth it is about $590\,\text{N}$.
 
 ```pysahdy
 An astronaut whose mass is $80\,\text{kg}$ moves to the Moon. Does the astronaut's mass change, the weight, or both?
@@ -209,7 +209,7 @@ weight of a body at the Earth's surface :: G = mg
 ```
 where $G$ is the weight (N), $m$ the mass (kg) and $g$ the acceleration of free fall, $9.81\,\text{m/s}^2$ on the surface of the Earth.
 
-Sliding friction is proportional to the normal force:
+In the friction model, sliding friction is proportional to the normal force:
 ```kaavat
 sliding friction :: F_\mu = \mu N
 ```
@@ -221,7 +221,7 @@ where $F_{\mu 0}$ is the magnitude of the static friction (N). The static fricti
 ```kaavat
 limiting static friction :: F_{\mu 0} = \mu_0 N
 ```
-The coefficients of friction depend on the materials and the condition of the surfaces, and usually $\mu < \mu_0$. The formulas are empirical models that describe dry surfaces well. In them the friction does not depend on the area of contact or on the sliding speed.
+The coefficients of friction depend on the materials and the condition of the surfaces, and usually $\mu < \mu_0$. The formulas are approximate empirical models that usually describe dry surfaces well. In them the friction does not depend on the area of contact or on the sliding speed.
 
 On an inclined plane whose angle of inclination is $\alpha$, the $x$-axis is chosen along the slope and the $y$-axis perpendicular to the surface. The components of the weight are
 ```latex

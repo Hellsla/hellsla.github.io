@@ -7,7 +7,7 @@
 </svg>
 
 ## Key idea
-Often two bodies move together because a string joins them. When the string is taut and does not stretch, the bodies travel the same distance in the same time, so their accelerations have the same magnitude $a$. The string passes a force from one body to the other: it pulls each body toward itself. In this chapter the string is light and inextensible, the pulley is light and frictionless, and friction on the table and air resistance are neglected.
+Often two bodies move together because a string joins them. When the string is taut and does not stretch, the bodies travel the same distance in the same time, so their accelerations have the same magnitude $a$. The string passes a force from one body to the other: it pulls each body toward itself. In this chapter the string is light and inextensible, the pulley is light, frictionless and fixed (with a moving pulley the accelerations do not have the same magnitude), and friction on the table and air resistance are neglected.
 
 Connected bodies are treated one at a time. Each gets its own free-body diagram that shows only the forces acting on it, and each gets its own equation of motion. In the figure, the cart is acted on by its weight $\overline{G}_1$, the normal force $\overline{N}$ from the table and the tension $\overline{T}_1$ in the string. The hanging mass is acted on by its weight $\overline{G}_2$ and the tension $\overline{T}_2$ in the string.
 
@@ -294,7 +294,7 @@ Another mistake is to treat the forces $\overline{T}_1$ and $\overline{T}_2$ as 
 
 ## Summary
 - Bodies connected by a string or over a pulley each have their own free-body diagram and their own equation of motion $\Sigma F = ma$, and the positive direction is chosen for each body along its acceleration, or assumed if the direction is not known: a negative solution means that the acceleration is in the opposite direction.
-- A light, inextensible string and a light, frictionless pulley give the bodies the same acceleration magnitude $a$ and equal tensions $T_1 = T_2 = T$.
+- A light, inextensible string and a light, frictionless, fixed pulley give the bodies the same acceleration magnitude $a$ and equal tensions $T_1 = T_2 = T$.
 - For a cart and a hanging mass, $a = \frac{m_2}{m_1 + m_2}\,g$ and $T = \frac{m_1 m_2}{m_1 + m_2}\,g$. For two hanging bodies, $a = \frac{m_2 - m_1}{m_1 + m_2}\,g$ and $T = \frac{2 m_1 m_2}{m_1 + m_2}\,g$.
 - The tension for an accelerating hanging body is not its weight: for the cart and the hanging mass $T < m_2 g$, and for two hanging bodies $T$ lies between the weights.
 - The tensions $\overline{T}_1$ and $\overline{T}_2$ act on different bodies and are not an action–reaction pair.

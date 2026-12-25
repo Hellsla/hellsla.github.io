@@ -73,7 +73,7 @@ Laatikko on paikallaan kaltevalla rinteellä. Osoittaako tukivoima pystysuoraan 
 Ei osoita. Tukivoima on kohtisuorassa rinnettä vastaan. Laatikon pitää paikallaan rinteen suuntaisesti ylöspäin osoittava kitkavoima.
 ```
 
-Voimakuviossa kappale on aina pelkistetty suorakulmio, ja jokainen voima lähtee vaikutuskohdastaan: paino keskipisteestä, tukivoima ja kitka kosketuspinnasta ja jännitysvoima narun kiinnityskohdasta. Työntävän voiman nuoli voi myös päättyä kohtaan, johon työntö kohdistuu. Tilannekuvassa kappaleet piirretään sellaisina kuin ne näyttävät, mutta voimakuvioon piirretään vain suorakulmio ja voimat.
+Voimakuviossa kappale on aina pelkistetty suorakulmio, ja jokainen voima lähtee vaikutuskohdastaan: paino painopisteestä (mallisuorakulmiossa sen keskipisteestä), tukivoima ja kitka kosketuspinnasta ja jännitysvoima narun kiinnityskohdasta. Työntävän voiman nuoli voi myös päättyä kohtaan, johon työntö kohdistuu. Tilannekuvassa kappaleet piirretään sellaisina kuin ne näyttävät, mutta voimakuvioon piirretään vain suorakulmio ja voimat.
 
 Ylioppilaskokeiden arviointiohjeissa voimakuviolle on annettu tehtäväkohtaiset pisteet. Esimerkiksi kevään 2025 heliumpallotehtävässä puuttuva, ylimääräinen tai väärään suuntaan piirretty voima vei kaikki voimakuvion pisteet, ja nopeuden tai kiihtyvyyden piirtäminen pallon voimaksi samoin. Syksyn 2025 kokeessa puuttuvasta nimestä vähennettiin piste. Tarkka pisteytys vaihtelee tehtävästä toiseen, mutta joka kokeessa vaaditaan samaa: kaikki voimat, ei keksittyjä voimia, oikeat suunnat ja yksiselitteiset nimet.
 

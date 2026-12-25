@@ -29,7 +29,7 @@ Voimalaa kuvataan teholla: kuinka paljon energiaa se muuntaa sekunnissa. Kun yks
 ```pysahdy
 Kaksi voimalaa saa saman virtaaman, mutta toisen putouskorkeus on kaksinkertainen. Kumman teho on suurempi ja kuinka paljon?
 ---
-Kaksinkertaisen putouskorkeuden voimalan teho on kaksinkertainen, koska jokaisen sekunnissa putoavan kuutiometrin potentiaalienergia $mgh$ on kaksinkertainen.
+Kaksinkertaisen putouskorkeuden voimalan teho on kaksinkertainen, kun virtaama ja hyötysuhde ovat samat, koska jokaisen sekunnissa putoavan kuutiometrin potentiaalienergia $mgh$ on kaksinkertainen.
 ```
 
 ### Hyötysuhde

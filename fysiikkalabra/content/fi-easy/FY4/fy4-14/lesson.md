@@ -263,8 +263,8 @@ Kuviosta kirjoitetaan kokonaisvoima $mg - F_\text{v}$ ja ratkaistaan kiihtyvyys:
 Videoilla hyppääjä näyttää nousevan ylöspäin, kun hänen varjonsa aukeaa. Videokuvaaja putoaa itse vielä ilman varjoa, ja hyppääjä vain hidastuu videokuvaajaan nähden. Maahan nähden hyppääjä liikkuu koko ajan alaspäin. Kokonaisvoima osoittaa hetken ylös, mutta se pienentää nopeutta eikä käännä liikettä. Toinen virhe on ajatella, että rajanopeudella ilmanvastus on painoa suurempi tai ettei voimia enää ole. Rajanopeudella voimat ovat yhtä suuret ja vastakkaiset. Kolmas virhe on väittää, että raskas kappale putoaa aina nopeammin. Jos ilmanvastusta ei ole, kaikki putoavat samalla kiihtyvyydellä. Ilmassa raskaampi kappale saavuttaa suuremman rajanopeuden, jos kappaleet ovat samankokoisia ja samanmuotoisia.
 
 ## Tiivistelmä
-- Väliaineen vastus eli ilmassa ilmanvastus $\overline{F}_\text{v}$ osoittaa nopeutta vastaan. Se kasvaa, kun nopeus kasvaa. Se on suurempi, kun poikkipinta-ala on suuri ja muoto on huonosti virtaviivainen.
-- Putoavan kappaleen kiihtyvyys pienenee, kun ilmanvastus kasvaa. Rajanopeudella $F_\text{v} = G$, kokonaisvoima on nolla ja nopeus pysyy vakiona.
+- Väliaineen vastus eli ilmassa ilmanvastus $\overline{F}_\text{v}$ osoittaa kappaleen nopeutta vastaan, kun nopeus mitataan ilman suhteen. Se kasvaa, kun tämä nopeus kasvaa. Se on suurempi, kun poikkipinta-ala on suuri ja muoto on huonosti virtaviivainen.
+- Putoavan kappaleen kiihtyvyys pienenee, kun ilmanvastus kasvaa. Ilman noste on pieni, ja se jätetään huomiotta. Silloin rajanopeudella $F_\text{v} = G$, kokonaisvoima on nolla ja nopeus pysyy vakiona. Nosteesta kerrotaan luvussa Noste.
 - Raskaammalla kappaleella on suurempi rajanopeus, jos kappaleet ovat samankokoisia ja samanmuotoisia. Laskuvarjo pienentää rajanopeuden turvalliseksi.
 - Liikeyhtälö on $\overline{G} + \overline{F}_\text{v} = m\overline{a}$. Nousevalla kappaleella ilmanvastus osoittaa alas, samaan suuntaan kuin paino. Siksi hidastuvuus on suurempi kuin $g$.
 - Kun varjo aukeaa, kokonaisvoima ja kiihtyvyys osoittavat ylös, vaikka hyppääjä liikkuu alas. Kokonaisvoiman suunta voi siis olla eri kuin liikkeen suunta.

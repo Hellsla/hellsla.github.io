@@ -263,8 +263,8 @@ Kuviosta kirjoitetaan kokonaisvoima $mg - F_\text{v}$ ja ratkaistaan kiihtyvyys:
 Videoilla hyppääjä näyttää nousevan ylöspäin, kun hänen varjonsa aukeaa. Videokuvaaja putoaa itse vielä ilman varjoa, ja hyppääjä vain hidastuu videokuvaajaan nähden. Maahan nähden hyppääjä liikkuu koko ajan alaspäin: kokonaisvoima osoittaa hetken ylös, mutta se pienentää nopeutta eikä käännä liikettä. Toinen virhe on ajatella, että rajanopeudella ilmanvastus on painoa suurempi tai ettei voimia enää ole. Rajanopeudella voimat ovat yhtä suuret ja vastakkaiset. Kolmas virhe on väittää, että raskas kappale putoaa aina nopeammin. Ilman ilmanvastusta kaikki putoavat samalla kiihtyvyydellä. Ilmassa samankokoisista ja samanmuotoisista kappaleista raskaampi saavuttaa suuremman rajanopeuden.
 
 ## Tiivistelmä
-- Väliaineen vastus eli ilmassa ilmanvastus $\overline{F}_\text{v}$ osoittaa nopeutta vastaan ja kasvaa, kun nopeus kasvaa. Se on suurempi suurella poikkipinta-alalla ja huonosti virtaviivaisella muodolla.
-- Putoavan kappaleen kiihtyvyys pienenee, kun ilmanvastus kasvaa. Rajanopeudella $F_\text{v} = G$, kokonaisvoima on nolla ja nopeus pysyy vakiona.
+- Väliaineen vastus eli ilmassa ilmanvastus $\overline{F}_\text{v}$ osoittaa kappaleen ilman suhteen olevaa nopeutta vastaan ja kasvaa, kun tämä nopeus kasvaa. Se on suurempi suurella poikkipinta-alalla ja huonosti virtaviivaisella muodolla.
+- Putoavan kappaleen kiihtyvyys pienenee, kun ilmanvastus kasvaa. Kun ilman noste on mitätön ja muita voimia ei ole, rajanopeudella $F_\text{v} = G$, kokonaisvoima on nolla ja nopeus pysyy vakiona (noste: luku Noste).
 - Samankokoisista ja samanmuotoisista kappaleista raskaammalla on suurempi rajanopeus. Laskuvarjo pienentää rajanopeuden turvalliseksi.
 - Liikeyhtälö on $\overline{G} + \overline{F}_\text{v} = m\overline{a}$. Nousevalla kappaleella ilmanvastus osoittaa alas painon kanssa, joten hidastuvuus on suurempi kuin $g$.
 - Varjon auetessa kokonaisvoima ja kiihtyvyys osoittavat ylös, vaikka hyppääjä liikkuu alas: kokonaisvoiman suunta voi erota liikkeen suunnasta.

@@ -339,7 +339,7 @@
         "mistakes": [
           {
             "value": 1.9,
-            "feedback": "Jaoit viimeisen paikan ajalla: $\\dfrac{19\\,\\text{m}}{10\\,\\text{s}}$. Suora ei lähde origosta vaan paikasta noin $4\\,\\text{m}$. Siksi pitää käyttää paikan muutosta: $\\Delta x = 19\\,\\text{m} - 4{,}1\\,\\text{m}$."
+            "feedback": "Jaoit loppupaikan ajalla: $\\dfrac{19\\,\\text{m}}{10\\,\\text{s}}$. Tulos on väärä, koska nopeus on siirtymä jaettuna ajalla. Se ei ole loppupaikka jaettuna ajalla. Suora ei lähde origosta vaan paikasta noin $4\\,\\text{m}$. Siksi $\\Delta x = 19\\,\\text{m} - 4{,}1\\,\\text{m}$."
           },
           {
             "value": 1.3,

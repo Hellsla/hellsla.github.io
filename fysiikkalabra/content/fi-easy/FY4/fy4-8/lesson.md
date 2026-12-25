@@ -97,7 +97,7 @@ Luvussa *Työ ja energia* opit, että voima tekee työtä, kun kappale liikkuu v
 
 - Voima tekee positiivista työtä, kun sillä on liikkeen suuntainen osa eli komponentti. Silloin voima lisää kappaleen energiaa.
 - Liikettä vastustava voima, kuten kitka, tekee negatiivista työtä. Silloin voima vähentää kappaleen energiaa.
-- Liikettä vastaan kohtisuora voima, kuten tukivoima, ei tee työtä lainkaan.
+- Liikettä vastaan kohtisuora voima ei tee työtä lainkaan. Esimerkiksi paikallaan olevan pinnan tukivoima ei tee työtä. Liikkuva alusta, kuten hissin lattia, voi tehdä tukivoimallaan työtä.
 
 Työn yksikkö on sama kuin energian yksikkö, joule.
 
@@ -166,7 +166,7 @@ Kokonaistyö jaetaan kahteen osaan. Toinen osa on painon tekemä työ $W_G$. Toi
 ```kaavat
 mekaniikan energiaperiaate :: E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}
 ```
-missä indeksi $0$ tarkoittaa alkutilannetta. Suure ilman indeksiä tarkoittaa lopputilannetta. Lisäksi $E_\text{k} = \tfrac{1}{2} mv^2$ on liike-energia ja $E_\text{p} = mgh$ on potentiaalienergia korkeudella $h$ valitusta nollatasosta. Suure $W$ on muiden voimien kuin painon tekemä työ ($\text{J}$). Sanoin: mekaanisen energian muutos on yhtä suuri kuin muiden voimien kuin painon tekemä työ, $\Delta E_\text{mek} = W$. Nollatason saa valita vapaasti, esimerkiksi tilanteen alimpaan kohtaan, koska vain korkeuden muutos vaikuttaa tulokseen.
+missä indeksi $0$ tarkoittaa alkutilannetta. Suure ilman indeksiä tarkoittaa lopputilannetta. Lisäksi $E_\text{k} = \tfrac{1}{2} mv^2$ on liike-energia ja $E_\text{p} = mgh$ on potentiaalienergia korkeudella $h$ valitusta nollatasosta. Suure $W$ on muiden voimien kuin painon tekemä työ ($\text{J}$). Sanoin: mekaanisen energian muutos on yhtä suuri kuin muiden voimien kuin painon tekemä työ, $\Delta E_\text{mek} = W$. Yleisesti muutos on niiden voimien työ, joiden potentiaalienergiaa ei ole mukana mekaanisessa energiassa. Tässä mukana on vain painon potentiaalienergia. Nollatason saa valita vapaasti, esimerkiksi tilanteen alimpaan kohtaan, koska vain korkeuden muutos vaikuttaa tulokseen.
 
 <svg data-fig="palkit" viewBox="0 0 600 360" role="img" aria-label="Energiapalkit, kaavakuva mittakaavassa. Alussa kappaleella on vain potentiaalienergiaa E_p0. Liike-energia E_k0 on nolla. Kitka tekee negatiivisen työn W. Sen palkki osoittaa nollatasosta alaspäin. Lopussa kappaleella on vain liike-energiaa E_k. Potentiaalienergia E_p on nolla. Katkoviiva näyttää alun mekaanisen energian korkeuden. Loppuenergia on alkuenergiaa pienempi juuri kitkan työn verran." style="max-width:100%;font-size:24px">
   <foreignObject x="78.5" y="11.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{alussa}$</div></foreignObject>
@@ -253,7 +253,7 @@ Moni ajattelee, että raskaampi kappale on mäen alla nopeampi. Oletetaan, että
 Toinen virhe on sanoa, että kitka hävittää energiaa. Kitka pienentää mekaanista energiaa. Yhtä suuri määrä energiaa siirtyy kuitenkin sisäenergiaksi, ja kokonaisenergia säilyy. Kolmas virhe on laskea kitkan työ korkeuserosta. Kitkan työ on kitkavoima kertaa kuljettu matka pitkin rataa. Oletetaan, että vastusvoima on yhtä suuri. Silloin pitkällä loivalla radalla muuttuu sisäenergiaksi enemmän mekaanista energiaa kuin lyhyellä jyrkällä radalla, vaikka korkeusero olisi sama. Neljäs virhe on laskea painon työ kaksi kertaa. Energiaperiaatteessa painon työ on jo mukana potentiaalienergian muutoksena. Siksi työhön $W$ kuuluvat vain muut voimat, esimerkiksi kitka, ilmanvastus tai vetävä köysi. Jos kirjoitat $mgh$:n sekä potentiaalienergiaksi että työksi, tulos on väärä.
 
 ## Tiivistelmä
-- Mekaaninen energia $E_\text{mek} = E_\text{k} + E_\text{p}$ säilyy, kun vain paino tekee työtä. Silloin kitkan ja ilmanvastuksen voi jättää huomiotta, eikä mikään vedä tai työnnä kappaletta. Tukivoima ei tee työtä, koska se on kohtisuorassa liikettä vastaan.
+- Mekaaninen energia $E_\text{mek} = E_\text{k} + E_\text{p}$ säilyy, kun vain paino tekee työtä. Silloin kitkan ja ilmanvastuksen voi jättää huomiotta, eikä mikään vedä tai työnnä kappaletta. Paikallaan olevan radan tukivoima ei tee työtä, koska se on kohtisuorassa liikettä vastaan.
 - Voima tekee työtä liikkeen suuntaisella komponentillaan, $W = F s$, kun kappale liikkuu yhteen suuntaan. Työ on positiivista, kun voiman komponentti osoittaa liikkeen suuntaan, ja negatiivista, kun se osoittaa liikettä vastaan.
 - Kokonaisvoiman tekemä työ on yhtä suuri kuin liike-energian muutos, $W = \Delta E_\text{k}$.
 - Energiaperiaate: mekaanisen energian muutos on muiden voimien kuin painon tekemä työ, $\Delta E_\text{mek} = W$. Kitka ja ilmanvastus muuttavat mekaanista energiaa sisäenergiaksi, ja kokonaisenergia säilyy.

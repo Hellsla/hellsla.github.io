@@ -73,7 +73,7 @@ A box stays at rest on a sloping hill. Does the normal force point straight up, 
 No. The normal force is perpendicular to the slope. The friction force pointing up along the slope holds the box in place.
 ```
 
-In a free-body diagram the object is always a simplified rectangle, and each force starts from its point of action: the weight from the centre, the normal force and friction from the contact surface, and the tension from where the rope is attached. The arrow of a pushing force may also end at the point where the push acts. In the situation diagram objects are drawn as they look, but in the free-body diagram only the rectangle and the forces are drawn.
+In a free-body diagram the object is always a simplified rectangle, and each force starts from its point of action: the weight from the centre of mass (the middle of the model rectangle), the normal force and friction from the contact surface, and the tension from where the rope is attached. The arrow of a pushing force may also end at the point where the push acts. In the situation diagram objects are drawn as they look, but in the free-body diagram only the rectangle and the forces are drawn.
 
 The marking instructions of the matriculation examinations give task-specific points for the free-body diagram. For example, in the spring 2025 helium-balloon task a missing, extra or wrongly directed force cost all the points of the diagram, and so did drawing velocity or acceleration as a force on the balloon. In the autumn 2025 examination a missing name cost one point. The exact scoring varies from task to task, but every examination requires the same things: all the forces, no invented forces, correct directions and unambiguous names.
 

@@ -339,7 +339,7 @@
         "mistakes": [
           {
             "value": 1.9,
-            "feedback": "You divided the last position by the time: $\\dfrac{19\\,\\text{m}}{10\\,\\text{s}}$. The line does not start from the origin but from the position of about $4\\,\\text{m}$, so the change in position must be used: $\\Delta x = 19\\,\\text{m} - 4.1\\,\\text{m}$."
+            "feedback": "You divided the final position by the time: $\\dfrac{19\\,\\text{m}}{10\\,\\text{s}}$. This is wrong because the velocity is the displacement divided by the time, not the final position divided by the time. The line does not start from the origin but from the position of about $4\\,\\text{m}$, so $\\Delta x = 19\\,\\text{m} - 4.1\\,\\text{m}$."
           },
           {
             "value": 1.3,

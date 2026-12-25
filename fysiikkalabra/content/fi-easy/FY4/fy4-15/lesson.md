@@ -29,7 +29,7 @@ Voimalaa kuvataan sen teholla. Teho kertoo, kuinka paljon energiaa voimala muunt
 ```pysahdy
 Kaksi voimalaa saa yhtä paljon vettä sekunnissa. Toisen putouskorkeus on kaksi kertaa suurempi. Kumman teho on suurempi ja kuinka paljon?
 ---
-Sen voimalan teho, jonka putouskorkeus on suurempi. Teho on kaksinkertainen, koska jokaisen putoavan kuutiometrin energia $mgh$ on kaksi kertaa suurempi.
+Sen voimalan teho, jonka putouskorkeus on suurempi. Teho on kaksinkertainen, kun virtaama ja hyötysuhde ovat samat. Jokaisen putoavan kuutiometrin energia $mgh$ on kaksi kertaa suurempi.
 ```
 
 ### Hyötysuhde

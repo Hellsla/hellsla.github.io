@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Paino
-Kappaleen **paino** $\overline{G}$ on voima, jolla Maa vetää kappaletta. Se osoittaa aina suoraan alas, myös rinteellä, ja voimakuviossa se piirretään kappaleen keskipisteestä. Painon suuruus on massan ja putoamiskiihtyvyyden tulo $mg$. Massa kuvaa kappaleen hitautta eli sitä, kuinka vaikea sen liiketilaa on muuttaa, ja se on sama kaikkialla. Paino taas riippuu paikasta: Kuun pinnalla $g = 1{,}62\,\text{m/s}^2$, joten $60\,\text{kg}$:n ihmisen paino on siellä noin $97\,\text{N}$, kun se Maassa on noin $590\,\text{N}$.
+Kappaleen **paino** $\overline{G}$ on voima, jolla Maa vetää kappaletta. Se osoittaa aina suoraan alas, myös rinteellä, ja voimakuviossa se piirretään kappaleen painopisteestä (tasa-aineisella, symmetrisellä kappaleella ja mallisuorakulmiolla se on keskipiste). Painon suuruus on massan ja putoamiskiihtyvyyden tulo $mg$. Massa kuvaa kappaleen hitautta eli sitä, kuinka vaikea sen liiketilaa on muuttaa, ja se on sama kaikkialla. Paino taas riippuu paikasta: Kuun pinnalla $g = 1{,}62\,\text{m/s}^2$, joten $60\,\text{kg}$:n ihmisen paino on siellä noin $97\,\text{N}$, kun se Maassa on noin $590\,\text{N}$.
 
 ```pysahdy
 Astronautti, jonka massa on $80\,\text{kg}$, siirtyy Kuuhun. Muuttuuko hänen massansa, painonsa vai molemmat?
@@ -209,7 +209,7 @@ kappaleeseen vaikuttava painovoima Maan pinnalla :: G = mg
 ```
 missä $G$ on paino (N), $m$ massa (kg) ja $g$ putoamiskiihtyvyys, Maan pinnalla $9{,}81\,\text{m/s}^2$.
 
-Liukukitka on verrannollinen tukivoimaan:
+Kitkan mallissa liukukitka on verrannollinen tukivoimaan:
 ```kaavat
 liukukitka :: F_\mu = \mu N
 ```
@@ -221,7 +221,7 @@ missä $F_{\mu 0}$ on lepokitkan suuruus (N). Suurimmillaan lepokitka on juuri e
 ```kaavat
 lähtökitka, eli täysin kehittynyt lepokitka :: F_{\mu 0} = \mu_0 N
 ```
-Kitkakertoimet riippuvat pintojen aineista ja kunnosta, ja yleensä $\mu < \mu_0$. Kaavat ovat kokeellisia malleja, jotka kuvaavat kuivia pintoja hyvin. Niissä kitka ei riipu kosketuspinnan alasta eikä liukumisnopeudesta.
+Kitkakertoimet riippuvat pintojen aineista ja kunnosta, ja yleensä $\mu < \mu_0$. Kaavat ovat kokeellisia likimalleja, jotka kuvaavat kuivia pintoja yleensä hyvin. Niissä kitka ei riipu kosketuspinnan alasta eikä liukumisnopeudesta.
 
 Kaltevalla tasolla, jonka kaltevuuskulma on $\alpha$, valitaan $x$-akseli rinteen suuntaiseksi ja $y$-akseli kohtisuoraan pintaa vastaan. Painon komponentit ovat
 ```latex
