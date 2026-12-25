@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 09b111b4ccd5ac03
+CONTENT-HASH: 79ac62f538005301
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta only: Feedback no longer mentions power; L2-05 "a lamp powered by a worn-out battery" is accurate.
+- Delta: the energy-per-coulomb wording, rounded time (about 14.5 h), order-of-magnitude limit and new circuit descriptions are clear.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

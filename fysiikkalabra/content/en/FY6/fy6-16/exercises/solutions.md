@@ -291,5 +291,5 @@ The power of the station would be only $230\,\text{V} \cdot 7.609\,\text{A} \app
 **Formula:** $$\begin{aligned} W_i &= P_i \Delta t \\ W &= W_1 + W_2 + W_3 + W_4 \\ W &= (P_1 + P_2 + P_3 + P_4) \Delta t \\ K &= a W \end{aligned}$$
 **Conversions:** $a = 16\,\text{c/kWh} = 0.16\,\text{€/kWh}$
 **Substitution:** $$\begin{aligned} W &= (2\,\text{kW} + 5\,\text{kW} + 7\,\text{kW} \\ &+ 3\,\text{kW}) \\ &\cdot 1.0\,\text{h} \\ &= 17\,\text{kWh} \end{aligned}$$ and $K = 0.16\,\text{€/kWh} \cdot 17\,\text{kWh} = 2.72\,\text{€}$
-**Answer:** $2.7\,\text{€}$, two significant figures like the energy $17\,\text{kWh}$ and the price $16\,\text{snt/kWh}$.
+**Answer:** $2.7\,\text{€}$, two significant figures like the energy $17\,\text{kWh}$ and the price $16\,\text{c/kWh}$.
 **Reasonableness:** The mean power is $17\,\text{kWh} : 4.0\,\text{h} \approx 4.3\,\text{kW}$, which lies between the smallest and the largest power of the graph. Four hours at about $4\,\text{kW}$ is about $17\,\text{kWh}$, and it costs about $17 \cdot 0.16\,\text{€} \approx 2.7\,\text{€}$.

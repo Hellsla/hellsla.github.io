@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d4f6409b652e857a
+CONTENT-HASH: c0fb8bbf847d669d
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-- L2-03: limit rounded down to 15 V with its reason; the accepted band 14.9 to 15.9 V covers 15 and 15.8 V.
+- Delta: limit and power wording, extra current digit and significant-figure reasons are consistent and followable.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

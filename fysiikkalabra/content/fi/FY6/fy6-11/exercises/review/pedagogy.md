@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3882c23fce3b0096
+CONTENT-HASH: a1404d2fcbb53940
 
 ## Blocking
 (none)
@@ -8,4 +8,5 @@ CONTENT-HASH: 3882c23fce3b0096
 (none)
 
 ## Checked
-- L1-09: the added sentences open läpilyöntikestävyys before the student looks it up and do not give its value.
+- Delta: order-of-magnitude feedback and check now agree with the 15 kV result; the membrane principle reads well.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

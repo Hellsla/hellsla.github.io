@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 729b950d9289c39e
+CONTENT-HASH: 960cd5765fca66ae
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- solutions.md, L3-04 (Annettu) — still "ampeerimittarien lukemat" while the task and the table now say virtamittari — use one term.
 
 ## Checked
-- Delta review: read only the diff and the tasks and solutions of L3-02 and L3-05.
-- L3-02 exact: 2R : (R/2) = 4 whatever R and U are; 10 A : 2.5 A = 4. The solution says that the ratio is exact, so accepting only 4 is right; 0.25 keeps its feedback.
-- L3-05: a script compared all 42 pairs: 560 and 2700 ohm in parallel is closest, 463.8 ohm. The deviation is -1.32 %, so asking for it without the sign fits the answer 1.32 and the absolute value in the solution.
-- Content hash the same at the start and at the end.
+- Judged: the diff in the context of its tasks; unchanged solutions were not read again.
+- The new derivation I = U : R, I₁ = U : R₁ … gives 1/R = 1/R₁ + 1/R₂ correctly in every task where it stands.
+- L2-05: 1/217 + 1/328 + 1/468 = 0,009794 1/Ω, 102,1 Ω; "ei ole ristiriidassa" and the note on dependent errors are right.
+- L3-05: 1200 Ω ∥ 1500 Ω = 667 Ω is itself one of the pairs, so "vähintään" is right.
+- L2-07: 24,13 Ω gives 40,4 Ω; the note on the line through the origin is right.
+- L2-08: D is the only mixed circuit; 110, 132, 150, 265, 550 Ω.
+- One script compared every numeric key with answers.py (agree within 1 %, no key changed by this diff); L2-04 has the key 1,3 against 1,32, an earlier rounding.

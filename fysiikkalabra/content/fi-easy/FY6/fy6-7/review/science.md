@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 002441f145688541
+CONTENT-HASH: bc4aa259b75f3b8a
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Recomputed: kettle and television 0,20 kWh each, 150 kWh and 27 €, kettle current 8,7 A.
-- Changed figure: the dashed line in the kettle's bar is at 0,10 kW, so the television's area starts at t = 0 and is 0,20 kWh; seen rendered.
-- 1 kWh = 3,6 MJ; power and energy are kept apart.
-- Savings table and price tasks compared with lesson-answers.py.
-- Content hash the same at the start and at the end.
+batch delta review: recomputed 52 · 9.0 kWh = 468 ≈ 470 kWh, 2.0 kW · 365/6 h = 121.7 ≈ 120 kWh, 0.175 kW · 1095 h = 191.6 ≈ 190 kWh, standby 23 kWh, bill 0.180 · 227 + 9.00 = 49.86 €; ranking of the ways to save unchanged and exactly one option correct; no stale 468, 122 or 49.9 left in the lesson; the rated-power assumption and thermostat condition of the stove are right.

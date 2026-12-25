@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 09dabc4e5249199c
+CONTENT-HASH: 141cd0bff0b4f5c6
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy6-16-L1-02: "latauslaitteen teho lasketaan sillä kuten tasajännitteellä" is awkward ("sillä" reads as "because"). Write "...on vaihtojännitettä, mutta latauslaitteen teho lasketaan tässä kuten tasajännitteellä."
+- [Minor] solutions fy6-16-L2-05, L2-07 — parts "a)" and "b)" run on inside the rounding paragraph — start the part answers on their own paragraphs.
 
 ## Checked
-- Delta: L1-02 (16-2) with solution open; the approved talo-ex graph, from my own 390 px element captures of the current preview (exercises/review holds no shots).
-- Rendering, wrapping, units, decimal comma and Finnish of the changed text; no clipping.
+- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L2-05, L2-07, L2-09, L3-03, L3-05; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

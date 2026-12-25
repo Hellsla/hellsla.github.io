@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 729b950d9289c39e
+CONTENT-HASH: 960cd5765fca66ae
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- solutions.md, the five-measurement resistance task (Järkevyys) — the (I; U) graph sentence is a remark, not a check of the result — move it to its own paragraph after Sijoitus.
 
 ## Checked
-- Delta section of the packet read (previous report, diff, figure list); the whole packet for this language.
-- exact on the ratio task: its answer is a whole number.
-- L3 E12 task now says the box takes the deviation without a sign, so the answer 1,32 % cannot be lost to a minus sign; solution path unchanged.
-- No captures opened.
+- Delta: meter terms, the Ohm's law rows in the Kaava steps, removal of empty graph-reading steps and the more cautious comparison conclusion are clear and followable.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

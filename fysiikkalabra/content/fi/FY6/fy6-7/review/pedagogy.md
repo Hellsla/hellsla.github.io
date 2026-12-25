@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9caefac1b7a05ff4
+CONTENT-HASH: 2149115c77e4dcb7
 
 ## Blocking
 (none)
 
 ## Polish
-- fy6-7/inquiry.json:218 — "Opiskelija laskee" while the exercises now say "oppilas" — use "Oppilas".
+(none)
 
 ## Checked
-- Read in full from the packet: lesson.md, inquiry.json, exit ticket, sim-spec.
-- Predictions before the data tasks; the calculations can refute them; the savings figures check out.
-- Seven-stage example; theory, transfer, checks and exit ticket consistent; Finnish and workload fine.
-- Delta since the last passing report: dashed television line from t = 0 makes the equal areas clearer.
-- Seen as renders (390 px): power-time. Other figures judged from their descriptions only.
-- Not opened: the packet's page captures, the simulation.
+- batch delta review: rounded sauna and kettle savings (470, 120 kWh) agree across options, feedback, solution and model answer; the thermostat assumption is clear and placed with the sauna example; the bill answer to the cent with its reason reads well; approved figures not re-judged.

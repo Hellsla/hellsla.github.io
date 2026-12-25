@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 92121f22fbd52a45
+CONTENT-HASH: 41dd15a859f86a6c
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta since the last passed report; unchanged exercises not re-read.
-- Graph-reading sentence now states the tolerance (on the line or within 0,01 V), which a student can follow.
+- Delta: SI-unit wording and the battery remark are clear.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

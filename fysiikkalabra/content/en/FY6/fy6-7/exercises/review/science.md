@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c1774847a110016f
+CONTENT-HASH: 52bc2169a414b470
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta only: one clause of the model answer of fy6-7-L1-06. "The kilowatt-hour is a unit of energy" is right; the old "a physical quantity" confused a unit with a quantity.
-- The reason still holds: the price is the energy times the price of a kilowatt-hour.
-- The model answer now agrees with the task's options, their feedback and the principle step, and says the same as the Finnish text; exactly one option is right.
-- The old wording is nowhere else in exercises.json or solutions.md.
-- The diff changes no number, formula or answer, so the numeric answers were not recomputed.
+- Delta review: judged the diff in the context of its tasks; unchanged solutions were not read again line by line.
+- 5.217 A → 5.2 A, 734 kWh → 7.3·10² kWh, 0.45 €, 5.76·10⁷ J → 10⁸ J.
+- The new reasons for the significant figures name the really limiting data.
+- All numeric answers agree with answers.py, and answers, tolerances, mistake values and correct options are the same as in the reviewed Finnish version.
+- Hash the same at the start and at the end.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0e0fcb2db4ebb029
+CONTENT-HASH: 04c8f7a369068a98
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta only (packet diff).
-- L1-L2 mistake feedback now names the missing area and energy per coulomb without giving the answer; L3-05 electron wording is precise.
+- Delta: the energy-per-coulomb wording, rounded time (about 14.5 h), order-of-magnitude limit and new circuit descriptions are clear.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 06a973f53b8a2f18
+CONTENT-HASH: b3f4d76847f0eff2
 
 ## Blocking
 None.
@@ -8,7 +8,9 @@ None.
 None.
 
 ## Checked
-- Delta review: read only the diff and the tasks and solutions of L3-02 and L3-05.
-- L3-02 exact: 2R : (R/2) = 4 whatever R and U are; 10 A : 2.5 A = 4. The solution says that the ratio is exact, so accepting only 4 is right; 0.25 keeps its feedback.
-- L3-05: a script compared all 42 pairs: 560 and 2700 ohm in parallel is closest, 463.8 ohm. The deviation is -1.32 %, so asking for it without the sign fits the answer 1.32 and the absolute value in the solution.
-- Content hash the same at the start and at the end.
+- Delta review: judged the diff in the context of its tasks; unchanged solutions were not read again line by line.
+- Formula rows for parallel connections: I = U : R for the whole and each branch, then 1/R; correct in all five tasks.
+- 24 Ω, 110 Ω, 1.32 kΩ, 60 Ω, 18 Ω and 0.50 A, 102.1 Ω (0.4 % and 0.7 % against 1.5 %), 40.4 Ω, 464 Ω (1.3 %), 667 Ω as the lower bound.
+- L2-05: "does not contradict" and the note on dependent readings are right.
+- All numeric answers agree with answers.py, and answers, tolerances, mistake values and correct options are the same as in the reviewed Finnish version.
+- Hash the same at the start and at the end.
