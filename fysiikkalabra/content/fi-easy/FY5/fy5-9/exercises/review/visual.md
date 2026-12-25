@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ffad9eb36bd308bd
+CONTENT-HASH: 05139096bddb8a1a
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] exercises.json, "Mitä luvuille tehdään ennen kertolaskua?" (twice) — vague, "which numbers?" — name them: "massan ja jousivakion osamäärälle" / "pituuden ja putoamiskiihtyvyyden osamäärälle".
-- [Minor] exercises.json, "Jaksonaika ei kasva suoraan massan mukana" — can read as not growing with mass — "Jaksonaika ei kasva samassa suhteessa kuin massa."
-- [Minor] exercises.json, "Nopeus ei muutu suoraan etäisyyden mukana" — same ambiguity — "Nopeus ei muutu samassa suhteessa kuin etäisyys."
+- [Minor] exercises.json feedback "Nopeus ei muutu suoraan etäisyyden mukana" (still open) — can read as not changing with distance — "Nopeus ei muutu samassa suhteessa kuin etäisyys."
 
 ## Checked
-- Delta: added wrong-answer feedback only. Opened fy5-9-open-exercises-1280-1.png (9-2): layout, maths and answer field intact, nothing clipped.
-- Wrong-answer feedback is hidden in the captures; judged from the packet diff (plain text in the shared feedback box).
+- Delta: contact-7, contact-8; open-exercises-1280-1, L2-1280-4, L3-1280-2 and -3 (new car task 9-21 and its solution).
+- Changed graph readings (9-15, 9-16) and verdicts wrap cleanly; table decimals are commas; no clipping.
+- Wrong-answer feedback is hidden in captures; judged from the diff (clearer than before).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
