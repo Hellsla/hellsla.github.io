@@ -1,12 +1,13 @@
 # Yhteiset osat (työjono 111.5, B 1034): näytteet ja tekstit opettajan hyväksyttäviksi
 
-Ulkoasu ja uudet näkyvät tekstit odottavat opettajan hyväksyntää. Kuvat: `kuvat/`.
+Kohdat A ja B: opettaja hyväksyi 2026-12-25 (B 1035). Kohta C (demotila) odottaa hyväksyntää; se on haarassa omana committinaan, jonka voi perua. Kuvat: `kuvat/`.
 
 ## A) Simulaatiokirjasto: haku ja suodattimet
 
 - Sama komponentti kuin tutkimuspankissa (`templates/invfilter.js`, `.bank-filter`): hakukenttä, Moduuli, Aihealue, Näytä kaikki, lukumäärä.
 - Aihealue = moduulin nykyiset teemat (`curriculum.json` `themes`, ryhmitelty moduuleittain). Muita suodattimia ei lisätty.
 - Haku lukee luvun, moduulin ja teeman nimet, luvun tavoitteet ja sanaston (kielen mukaan) sekä `haku-synonyymit.tsv`:n synonyymit.
+- FY1–FY8-pikalinkeistä näkyvät vain moduulit, joilla on osumia (B 1035).
 - Ilman JavaScriptiä lomake on piilossa ja kaikki 97 ruutua näkyvät. Esikatselukuvat ja `#tutki`-linkit ennallaan.
 - Kuvat: `kirjasto-390/1280.png`, `kirjasto-haku-390/1280.png`, `kirjasto-tyhja-390.png`.
 
