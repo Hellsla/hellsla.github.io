@@ -109,14 +109,35 @@ symbolien kontrasti (3:1), käynnistetyn simulaation muut tilat ja ruudunlukija.
 Sävyt: oranssi `#e8590c` → `#b84700` (4,8:1), ruskea `#b8622d` → `#9c4f22` (5,3:1), FY8-kokeen harmaa ”ekstrapolointi”
 `#6b7480` → `#5f6874` (5,1:1). fy4-11:n viidestä kuvasta axe liputti vain ruskean tekstin; loput on näytetty samalla.
 
+## Kolmas kierros: oranssien simulaatiotekstien tummennus (B 1032)
+
+Opettajan hyväksyntä on kirjattu B 1032:een haarassa `claude/korjauslista-pohja` (”Kyllä, tummenna kaikki”). Sen on oltava
+`main`in `docs/hyvaksynnat.md`:ssä ennen yhdistämistä. Kahdeksassa simulaatiossa vain `lab()`-tekstien `#e8590c` →
+`#b84700`; nuolet, käyrät ja kappaleet ennallaan. Tummalla pohjalla oranssia tekstiä ei näissä kahdeksassa ollut.
+Kuvaparit `selain/kontrasti-sim-*.png`. Teoriakuvat tekevät FY4:n ja FY8:n tekijät.
+
+| Luku | Ennen | Jälkeen (1280 ja 360 px, alkutila) |
+|---|---|---|
+| fy4-7, fy4-8, fy8-7, fy8-9 | 3,58 | 5,33 |
+| fy7-6, fy7-8 | 3,25–3,31 | 4,84–4,92 |
+| fy8-14 | 3,01 | **4,48** (beige pohja, vaatimus 4,5) |
+| fy5-4 | 2,75–2,80 | **4,10–4,17** radalla vihreällä pohjalla |
+
+fy5-4 ja fy8-14 eivät vielä täytä 4,5:1:tä hyväksytyllä sävyllä. Sävy `#a84300` antaisi 4,66 ja 5,09; sitä ei ole
+otettu käyttöön, koska hyväksyntä nimeää `#b84700`:n.
+
+Ehdotukset (ei muutettu), `selain/ehdotus-sim-*.png`: fy1-6 `#b35400`, fy7-14 `#c2255c`, fy3-5 `#237a34`.
+fy6-2:n vaaleaa oranssia tekstiä harmaalla mittarilla ei korjaa tekstin väri (valkoinenkin on 4,49:1); mittarin pohjaa
+pitäisi tummentaa, ja oranssi korostus näyttää valitun mittausalueen, joten se kannattaa säilyttää.
+
 ## Kysymykset opettajalle
 
 1. **Puhelimen simulaationimiöt (UX-02):** 360 px:ssä canvas on 294 px leveä, ja pienimmät KaTeX-nimiöt ovat
    9,4–12,5 px (pienin fy3-1). Teoriakuvissa pienimmät: fy2-4 ja fy4-10 8,2 px, fy4-6 8,8 px, fy3-13 8,9 px. Suurentaminen muuttaa
    ulkoasua. Ehdotus: tavoite vähintään 12 px simulaatio kerrallaan, kuvaparit hyväksyttäväksi.
 2. **fy5-13:** korjaus näyttää 700 Hz:llä 36 solmupistettä (ennen 26). Hyväksytäänkö (kuvapari)?
-3. **Teoriakuvien tekstisävyt (fy4-11, fy8-9, fy8-13, FY8-koe):** hyväksytäänkö tummemmat sävyt (kuvaparit)?
-4. **Simulaatioiden oranssit tekstit** (8 sivua): tummennetaanko `#e8590c` tekstissä samalla tavalla? Nuolet ennallaan.
+3. **fy5-4 ja fy8-14:** käytetäänkö näissä kahdessa tummempaa sävyä `#a84300`, jotta 4,5:1 täyttyy?
+4. **fy1-6, fy7-14, fy3-5:** hyväksytäänkö ehdotetut sävyt (kuvaparit)?
 5. **SIM-07, ehdotus:** lisätäänkö ”Tee mittaus oikeasti” -linkki näihin viiteen lukuun: fy4-6 → liukukitka,
    fy4-10 → liikemäärä, fy5-9 → heiluri, fy5-13 → resonanssi, fy7-10 → taitekerroin?
 6. **SIM-04, ehdotus:** yksi avoin tehtävä (”valitse itse, mitä muutat, ja perustele johtopäätös”) lukuihin fy5-9
