@@ -77,7 +77,7 @@ new p5((p) => {
         const k = RE / r1; S.x *= k; S.y *= k; S.trail.push([S.x, S.y]); S.hs.push([Math.min(360, S.swept * 180 / Math.PI), 0]);
         stop('tormasi'); if (!S.lap) { S.hmin = 0; S.hmax = (S.rmax - RE) / 1e3; } return;
       }
-      if (r1 > S.viewR * 1.02) { stop('pois'); if (!S.lap) { S.hmin = (S.rmin - RE) / 1e3; S.hmax = (S.rmax - RE) / 1e3; } return; }
+      if (r1 > S.viewR * 1.02) { stop('pois'); if (!S.lap) S.hmin = (S.rmin - RE) / 1e3; return; }   // the view cuts the path: no highest altitude is known
       if (!S.lap) {
         const a2 = Math.atan2(S.y, S.x); let d = a2 - S.ang; d = ((d + Math.PI) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI) - Math.PI;
         const sw = S.swept + Math.abs(d); S.ang = a2;
