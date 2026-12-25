@@ -26,8 +26,10 @@ In each state it reports:
              shorter one (a card that grows beside a short one; a figure beside a much longer text). The simulation
              and the worked example's problem are sticky beside their column and are not counted.
   small      reading text under 17 px (a phone never gets smaller text) or a control under 40 px tall
-  figgap     a figure unit beside its text (.fig-row.side): the text or the figure does not start at the unit's top, or one column
-             ends over 190 px above the other (230 px beside a photograph: its caption stands under it) (work queue 8e, 11 U3)
+  figgap     a figure unit beside its text (.fig-row.side): the text or the figure does not start at the unit's top; the column
+             beside the figure (text and what runs on after it, .fig-flow) ends over 40 px above it although the next block
+             could run there (work queue 114, teacher 2026-12-25), or over 190 px when it cannot (230 px beside a photograph);
+             or the figure ends over 190/230 px above its own text (work queue 8e, 11 U3)
   datafig    a small table beside a figure (.data-fig): stacked although both fit, overlapping, its caption wrapped to a
              narrow column, or an empty strip at the table's right edge (work queue 22, teacher 2026-11-19)
   sidehead   the header or the path over the tasks' side panel (from 1100 px; teacher 2026-12-01): with "Avaa tehtävät teorian
@@ -240,7 +242,7 @@ JS = """() => {
   const R = (e) => e.getBoundingClientRect();
   const name = (e) => (e.id ? '#' + e.id : '') + (e.className && typeof e.className === 'string' ? '.' + e.className.trim().split(/\\s+/).join('.') : e.tagName.toLowerCase());
   // overlap: blocks of the same group (siblings) never drawn over each other
-  const groups = ['.activity', 'details.opt', 'details.level', '.core-card', '.fig-row', '.fig-row > *', '.intro-row > *', '.sol-step', 'ul.choices > li', '.stage', '#exit > ol > li', 'details.level > ol > li', '.core-card > ol > li'];
+  const groups = ['.activity', 'details.opt', 'details.level', '.core-card', '.fig-row', '.fig-row > *', '.fig-flow', '.intro-row > *', '.sol-step', 'ul.choices > li', '.stage', '#exit > ol > li', 'details.level > ol > li', '.core-card > ol > li'];
   const seen = new Set();
   for (const g of groups) for (const a of document.querySelectorAll(g)) {
     if (!V(a) || a.closest('.lab-side, .example-task')) continue;
@@ -273,9 +275,12 @@ JS = """() => {
   for (const r of document.querySelectorAll('main .fig-row.side')) {
     if (!V(r) || getComputedStyle(r).display !== 'grid') continue;
     const t = r.querySelector(':scope > .fig-text'), f = r.querySelector(':scope > .fig'), mo = r.querySelector(':scope > .fig-more'), rr = R(r);
-    const tb = R(mo || t).bottom, fb = R(f).bottom, tt = R(t).top - rr.top, ft = R(f).top - rr.top;
+    const fl = r.querySelector(':scope > .fig-flow'), tb = R(mo || t).bottom, cb = fl && fl.lastElementChild ? R(fl.lastElementChild).bottom : tb, fb = R(f).bottom, tt = R(t).top - rr.top, ft = R(f).top - rr.top;
     if (tt > 2 * K || ft > 2 * K) out.push({at: W(r), what: 'figgap', over: Math.round(Math.max(tt, ft)), text: `${name(r)}: ${Math.round(Math.max(tt, ft))} px empty above ${tt > ft ? 'the text' : 'the figure'} at the top of the unit`});
-    if (Math.abs(tb - fb) > (f.querySelector('figure.unit-photo') ? 230 : 190) * K) out.push({at: W(r), what: 'figgap', over: Math.round(Math.abs(tb - fb)), text: `${name(r)} "${t.textContent.trim().slice(0, 25)}" (${Math.round(R(t).height)}/${Math.round(R(f).height)}): ${Math.round(Math.abs(tb - fb))} px empty under the ${tb < fb ? 'text' : 'figure'} beside the ${tb < fb ? 'figure' : 'text'}`});
+    // the column beside the figure ends at cb (what follows runs on there, build.py fig_flow); a block that could run there never waits under the figure (at most 40 px)
+    const n = r.nextElementSibling, could = n && n.matches('p:not(:has(svg)), ul, ol, h4, aside.stop-think, dl.kaavat, div.johda, div.eq-chain, table, div.tbl-pair, figure.unit-photo:not(.wide), div.fig-row.stack:not(:has(svg.fig-cols2, svg.fig-rows2))');
+    const under = fb - cb, over = tb - fb, max = (f.querySelector('figure.unit-photo') ? 230 : 190) * K;
+    if (under > (could ? 40 * K : max) || over > max) out.push({at: W(r), what: 'figgap', over: Math.round(Math.max(under, over)), text: `${name(r)} "${t.textContent.trim().slice(0, 25)}" (${Math.round(R(t).height)}/${Math.round(R(f).height)}): ${Math.round(Math.max(under, over))} px empty under the ${under > over ? 'text' : 'figure'} beside the ${under > over ? 'figure' : 'text'}`});
   }
   // datafig: a small table and a figure of one task (.data-fig, work queue 22) sit side by side when both fit and stacked when
   // they do not; the table's caption is one row and the table has no empty strip at its right edge

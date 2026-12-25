@@ -5,7 +5,15 @@ by side (.fig-row.side: a 38 rem text column and a 26 rem figure column). Inside
 reading column, about 616 px inside) the grid shared that width, the text got half of it (288 px) and its formula spilled
 over; the main push-to-main smoke test does not open those pages, so main went red unseen.
 
-Every built page that has a `.fig-row.side`, at 1280 and 1920 px with every box open:
+Since work queue 114 (teacher 2026-12-25, "pääseekö näistä ylimääräisistä rivivaihdoista eroon") the text runs on
+beside a figure that is taller than it: build.py fig_flow moves the blocks that follow the unit into .fig-flow.
+
+Every built page that has a `.fig-row.side`, at 1100, 1280, 1440 and 1920 px, with every box closed and then open:
+  - nothing of the text column lies on the figure, and nothing that follows the unit does;
+  - when a block that can run beside a figure (PULLABLE) still follows a unit, the unit's column reaches the figure's
+    bottom (at most 40 px short of it): no empty stretch waits for the figure to end;
+  - the flow starts at most 40 px under the text, at the text's left edge, and holds no new section (h2, h3.theory-h,
+    a boxed section);
   - a side-by-side unit's text column is at least 30 rem wide (the width fig_side assumes), wherever the unit stands;
   - a unit inside a details box stands under its text, not beside it, and is marked .stack, not .side (the class
     is what test_inquiry compares the rendering with; build.py fig_rows);
@@ -34,6 +42,31 @@ pages = [p for p in sorted(SITE.glob("*.html")) + sorted(SITE.glob("*/*.html"))
 
 JS = """() => {
   const out = [];
+  const R = (e) => e.getBoundingClientRect(), name = (e) => '"' + e.textContent.trim().slice(0, 50) + '"';
+  // the blocks that may stand beside a taller figure (build.py fig_flow PULL_BLOCK)
+  const PULLABLE = 'p:not(:has(svg)), ul, ol, h4, aside.stop-think, dl.kaavat, div.johda, div.eq-chain, table, div.tbl-pair, figure.unit-photo:not(.wide), div.fig-row.stack:not(:has(svg.fig-cols2, svg.fig-rows2))';
+  for (const r of document.querySelectorAll('.fig-row.side')) {
+    if (!r.checkVisibility() || getComputedStyle(r).display !== 'grid') continue;
+    const t = r.querySelector(':scope > .fig-text'), f = r.querySelector(':scope > .fig'), fr = R(f);
+    const cols = [...r.querySelectorAll(':scope > .fig-text, :scope > .fig-more, :scope > .fig-flow')];
+    const flow = r.querySelector(':scope > .fig-flow');
+    const end = Math.max(...cols.map((c) => R(c.lastElementChild || c).bottom));
+    const hits = (e) => { const b = R(e); return b.width && b.height && b.right > fr.left + 1 && b.left < fr.right - 1 && b.bottom > fr.top + 1 && b.top < fr.bottom - 1; };
+    for (const c of cols) for (const e of c.querySelectorAll('*')) {
+      if (e.closest('.katex, svg, mjx-container') && !e.matches('svg, .katex-display')) continue;
+      if (e.checkVisibility() && hits(e)) { out.push('a block of the text column lies on the figure: ' + name(e)); break; }
+    }
+    let n = r.nextElementSibling;
+    for (let x = n; x; x = x.nextElementSibling) if (x.checkVisibility() && hits(x)) { out.push('the block after the unit lies on its figure: ' + name(x)); break; }
+    if (n && n.matches(PULLABLE) && fr.bottom - end > 40) out.push(`${Math.round(fr.bottom - end)} px empty under the text beside the figure although "${n.textContent.trim().slice(0, 30)}" could run there: ${name(t)}`);
+    if (flow && flow.firstElementChild) {
+      const head = cols.filter((c) => c !== flow), first = flow.firstElementChild;
+      const gap = R(first).top - R(head[head.length - 1].lastElementChild || head[head.length - 1]).bottom;
+      if (gap > 40 || gap < -1) out.push(`the flow starts ${Math.round(gap)} px under the text: ${name(t)}`);
+      if (Math.abs(R(first).left - R(t).left) > 1 && !first.matches('figure, h4')) out.push('the flow is not at the left edge of the text: ' + name(first));
+      if (flow.querySelector(':scope > h2, :scope > h3.theory-h, :scope > details.theory-box')) out.push('a new section runs beside a figure of another section: ' + name(t));
+    }
+  }
   for (const r of document.querySelectorAll('.fig-row')) {
     if (!r.checkVisibility()) continue;
     const t = r.querySelector(':scope > .fig-text'), side = r.classList.contains('side');
@@ -62,7 +95,7 @@ with sync_playwright() as pw:
     b = launch(pw)
     page = b.new_page(viewport={"width": 1280, "height": 800})
     for f in pages:
-        for width in (1280, 1920):
+        for width in (1100, 1280, 1440, 1920):
             page.set_viewport_size({"width": width, "height": 800})
             page.goto(f.as_uri(), wait_until="domcontentloaded")
             page.evaluate("document.fonts.ready.then(() => true)")
@@ -77,5 +110,5 @@ with sync_playwright() as pw:
                 print(f"FAIL {tag}", flush=True)
                 for x in found: print("  " + x, flush=True)
     b.close()
-print(f"{'FAIL' if bad else 'ok  '} figure units on {len(pages)} pages (shard {shard}) at 1280 and 1920 px" + (f", {bad} failing" if bad else ""))
+print(f"{'FAIL' if bad else 'ok  '} figure units on {len(pages)} pages (shard {shard}) at 1100, 1280, 1440 and 1920 px" + (f", {bad} failing" if bad else ""))
 sys.exit(1 if bad else 0)

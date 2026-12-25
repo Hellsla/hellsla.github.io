@@ -1139,12 +1139,16 @@ details.level>ol>li:last-child,.core-card>ol>li:last-child{border-bottom:0}
 .tbl-pair>table{width:100%;margin:1rem 0}
 .fig-row .fig-text>.tbl-pair{margin:0}.fig-row .fig-text>.tbl-pair>table{margin:0}
 .fig-row .fig-text>:first-child,.fig-row .fig-more>:first-child{margin-top:0}.fig-row .fig-text>:last-child{margin-bottom:0}
+/* what follows a side-by-side unit, moved beside its figure (build.py fig_flow): no box of its own unless the two stand side
+   by side, so on a phone, a tablet and in print it lays out as before the move */
+.fig-flow{display:contents}
+.fig-row:has(>.fig-flow){max-width:none}.fig-row:has(>.fig-flow)>:is(.fig-text,.fig,.fig-more){max-width:var(--measure)}
 
 /* ---- wide content (main at least 60rem): a text track and a margin track ----
    inquiry.js reads --wide on .lab to know that the simulation sits beside the experiments. */
 @container content (min-width:60rem){
   /* text and tasks in one reading column, whatever the width */
-  .stage>*:not(.lab,.act-theory,.act-sim),.act-theory>*:not(.fig-row),.lab-main>*,article#teoria:not(.inquiry)>:not(.fig-row,#sim){max-width:calc(var(--measure) + 3rem)}
+  .stage>*:not(.lab,.act-theory,.act-sim),.act-theory>*:not(.fig-row),.fig-flow>*:not(.fig-row),.lab-main>*,article#teoria:not(.inquiry)>:not(.fig-row,#sim){max-width:calc(var(--measure) + 3rem)}
   .act-theory>p,.act-theory>ul,.act-theory>ol,.act-theory>h3,.act-theory>h4,.act-theory>blockquote{max-width:var(--measure)}
   .stage>.act-sim{max-width:40rem}
   /* the opening: the illustration (its size set by what it shows, not by the column) beside the key facts, from the same height */
@@ -1197,11 +1201,14 @@ details.level>ol>li:last-child,.core-card>ol>li:last-child{border-bottom:0}
   /* a figure beside the paragraph it explains, when the two are about as tall (build.py fig_side); the text after the
      unit runs on in the reading column */
   .fig-row.side{display:grid;grid-template-columns:minmax(0,var(--measure)) minmax(0,26rem);column-gap:var(--gap);align-items:start;max-width:none;margin:0 0 1.25rem}   /* text at the top of the row, never centred: a centred text left a gap above and below it (work queue 8e) */
-  .fig-row.side>.fig{margin:0;grid-column:2;grid-row:1 / span 2}
-  .fig-row.side>.fig-text,.fig-row.side>.fig-more{grid-column:1;min-width:0}
-  .fig-row.side>.fig-text{grid-row:1}.fig-row.side>.fig-more{grid-row:2}
-  .fig-row.side:has(>.fig-more){row-gap:1rem}   /* the paragraphs a tall figure takes in stand under the text, beside the figure */
+  .fig-row.side>.fig{margin:0;grid-column:2;grid-row:1 / span 3}
+  .fig-row.side>.fig-text,.fig-row.side>.fig-more,.fig-row.side>.fig-flow{grid-column:1;min-width:0}
+  .fig-row.side>.fig-text{grid-row:1}.fig-row.side>.fig-more{grid-row:2}.fig-row.side>.fig-flow{grid-row:3}
+  .fig-row.side{grid-template-rows:auto auto 1fr}   /* a figure taller than its column stretches the last row only: nothing opens between the text and what follows it */
+  .fig-row.side>.fig-more{margin-top:1rem}   /* the paragraphs a tall figure takes in stand under the text, beside the figure */
   .fig-row.side>.fig-more>:first-child{margin-top:0}.fig-row.side>.fig-more>:last-child{margin-bottom:0}
+  /* what follows runs on beside the figure, with the space it has in the column */
+  .fig-row.side>.fig-flow{display:block}.fig-row.side>.fig-flow>:is(p,ul,ol,table):first-child{margin-top:1rem}.fig-row.side>.fig-flow>:last-child{margin-bottom:0}
   .fig-row.side>.fig>figure.unit-photo{float:none;margin:0;max-width:100%}   /* a photograph with its caption in the figure column */
   .fig-row.side>.fig-text>:last-child{margin-bottom:0}
 }

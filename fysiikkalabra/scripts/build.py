@@ -498,8 +498,8 @@ def fig_rows(html):
     A figure clearly taller than its text takes the paragraphs that follow it into the text column (up to three)
     until the two are about as tall; if the text is still far shorter, the figure stands under it. A figure under a
     long text stands under it too. A photograph with its caption stands in the right column the same way (teacher
-    2026-11-13 and 2026-11-14, work queue 8e and 11 U3). After the unit the text runs on in the reading column.
-    On a phone and in print the figure is always under its text."""
+    2026-11-13 and 2026-11-14, work queue 8e and 11 U3). The text that follows runs on beside what is left of the
+    figure (fig_flow). On a phone and in print the figure is always under its text."""
     html = table_pairs(html)
     out, pos = [], 0
     while True:
@@ -529,6 +529,62 @@ def fig_rows(html):
         out.append(f'<div class="fig-row {"side" if side else "stack"}"><div class="fig-text">{text}</div><div class="fig">{fig}</div>'
                    + (f'<div class="fig-more">{more}</div>' if more else "") + '</div>')
         pos = end
+    out.append(html[pos:])
+    return fig_flow("".join(out))
+
+
+FLOW_OPEN = re.compile(r'\s*<(p|ul|ol|h3|table|dl|div|aside|figure)\b([^>]*)>')
+
+
+def block_at(html, pos):
+    """(end, tag, attributes, html) of the element that starts at pos, or None."""
+    m = FLOW_OPEN.match(html, pos)
+    if not m: return None
+    depth = 1
+    for t in re.compile(rf"<(/?){m.group(1)}\b[^>]*?(/?)>").finditer(html, m.end()):
+        depth += -1 if t.group(1) else 0 if t.group(2) else 1
+        if not depth: return t.end(), m.group(1), m.group(2), html[pos:t.end()]
+    return None
+
+
+def flows(tag, attrs, chunk):
+    """A block that may run on beside a taller figure (test_fig_row.py PULLABLE): text, lists, a subheading (### in
+    lesson.md), tables, formulas, "Pysähdy ja mieti", a photograph, a figure that stands under its text. A new section
+    (h2), a figure that stands side by side, a wide picture and anything else waits under the figure."""
+    cls = (re.search(r'class="([^"]*)"', attrs) or [0, ""])[1]
+    if tag in ("ul", "ol", "h3", "table"): return True
+    if tag == "p": return "<svg" not in chunk
+    if tag == "dl": return cls == "kaavat"
+    if tag == "aside": return cls == "stop-think"
+    if tag == "figure": return cls == "unit-photo"
+    return cls.split()[:1] in (["johda"], ["eq-chain"], ["tbl-pair"]) or cls == "fig-row stack" and not re.search(r'class="fig-(cols|rows)[23]"', chunk)
+
+
+def flow_height(chunk):
+    """About how tall a flowed block is (text_height, plus the drawing or photograph it carries)."""
+    figs = re.findall(r'<svg\b.*?</svg>|<figure class="unit-photo">.*?</figure>', chunk, flags=re.S)
+    return text_height(re.sub(r'<svg\b.*?</svg>|<figure\b.*?</figure>', "", chunk, flags=re.S)) + sum(fig_height(f) for f in figs)
+
+
+def fig_flow(html):
+    """The text runs on beside a figure that is taller than it (teacher 2026-12-25, "pääseekö näistä ylimääräisistä
+    rivivaihdoista eroon"): the blocks that follow a side-by-side unit move into its .fig-flow, under the text in the
+    text column, until they are clearly taller than the figure. The column is as wide as the reading column, so a
+    block too many looks as it did; the source order (text, figure, what follows) does not change, and outside the
+    side-by-side layout .fig-flow is display:contents (site.css)."""
+    out, pos = [], 0
+    for m in re.finditer(r'<div class="fig-row side">', html):
+        if m.start() < pos: continue
+        end, _, _, row = block_at(html, m.start())
+        fig = re.search(r'<div class="fig">(<p><svg\b.*?</svg></p>|<figure\b.*?</figure>)</div>', row, flags=re.S).group(1)
+        have, want, flow = flow_height(row.replace(fig, "")), 1.6 * fig_height(fig), ""
+        out.append(html[pos:m.start()])
+        pos = end
+        while have < want:
+            nxt = block_at(html, pos)
+            if not nxt or not flows(*nxt[1:]): break
+            flow, have, pos = flow + nxt[3], have + flow_height(nxt[3]), nxt[0]
+        out.append(row[:-len("</div>")] + f'<div class="fig-flow">{flow}</div></div>' if flow else row)
     out.append(html[pos:])
     return "".join(out)
 
