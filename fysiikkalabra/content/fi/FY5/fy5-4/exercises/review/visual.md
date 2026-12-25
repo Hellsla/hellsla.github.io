@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 543c6c1251bcd680
+CONTENT-HASH: 53ade21a33222f80
 
 ## Blocking
 (none)
@@ -8,8 +8,8 @@ CONTENT-HASH: 543c6c1251bcd680
 (none)
 
 ## Checked
-- Delta; captures current for this hash.
-- open-exercises-L3-1280-1…4: both reworded force-diagram descriptions (4-18, 4-20) read naturally and agree with the figure note on separate horizontal and vertical scales; diagrams and solution layout intact.
+- Delta. Element captures of the changed task cards, every solution open, from the current preview page (hash matches), at 1280 px (read) and overflow/KaTeX-error check at 390 and 1280 px (clean). Contact sheets not opened.
+- 1280: 4-8, 4-16 (all four approved force diagrams, new F arrow and wording), 4-21 (both diagrams); 390: 4-16 options B, A, C. Arrows, labels and colours clear.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

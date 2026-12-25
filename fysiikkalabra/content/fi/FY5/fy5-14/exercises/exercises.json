@@ -290,7 +290,7 @@
       "id": "fy5-14-L2-06",
       "level": 2,
       "core": true,
-      "text": "Huilu ja viulu soittavat saman sävelen. Mikrofonilla nauhoitettujen äänten FFT-spektreistä luettiin piikkien taajuudet ja suhteelliset korkeudet (esimerkkiaineisto).\n\na) Mikä on soitetun sävelen perustaajuus?\n\nb) Kumpi soittimista kuulostaa kirkkaammalta ja miksi? Anna vastauslaatikkoon kohdan a) tulos hertseinä.",
+      "text": "Huilu ja viulu soittavat saman sävelen. Mikrofonilla nauhoitettujen äänten FFT-spektreistä luettiin piikkien taajuudet ja suhteelliset voimakkuudet (esimerkkiaineisto).\n\na) Mikä on soitetun sävelen perustaajuus?\n\nb) Kumpi soittimista kuulostaa kirkkaammalta ja miksi? Anna vastauslaatikkoon kohdan a) tulos hertseinä.",
       "kind": [
         "data",
         "concept"
@@ -299,7 +299,7 @@
       "unit": "Hz",
       "tolerance": 0.02,
       "data": {
-        "caption": "Spektrien piikit, suhteellinen korkeus",
+        "caption": "Spektrien piikit, suhteellinen voimakkuus",
         "columns": [
           "$f\\,(\\text{Hz})$",
           "Huilu",

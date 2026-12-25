@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: cdf001fe863fad19
+CONTENT-HASH: cc453e727d764a87
 
 ## Blocking
 
 ## Polish
-- lesson.md:263 — "196 N + 392 N = 588 N, the weight of the log": the weight is 588.6 N, which rounds to 589 N; the 588 N comes from adding rounded parts — use the unrounded 196.2 N + 392.4 N = 588.6 N.
+- inquiry.json:349 (siirto, Reasonableness) — "almost twice the weight of the diver, because the lever arm of the diver … is more than one and a half times" explains only the factor 1.67; the actual 1.83 also needs the board's weight — add "and the weight of the board rotates it in the same direction".
+- lesson.md:12 — "two equal and opposite forces act on the ruler": its weight and the table's support force also act and cancel — add "along the table surface".
+- figures opt-equal, opt-moved, opt-far, opt-both — the arrow of G starts at the plank's lower face, not at the marked centre of mass as the lesson teaches — start it at the centre of mass (shared with the Finnish).
 
 ## Checked
-- Read: the whole packet (lines 1–1197: lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js), the captures of figures 1–12, the simulation at 390 px and the first halves of both experiment captures.
-- Recomputed with my own script: log 196.2 N and 392.4 N; bolt 1079.1 N, support 1962 N, wrong answers 981 N and 882.9 N; seesaw 294.3 N, wrong answers 188 N and 235 N; recall task 40 Nm.
-- Experiment 1 from moments about support 2: 98.1/98.1, 78.5/117.7 and 49.05/147.15 N; the sum stays 196.2 N; only x2 is varied.
-- Experiment 2: N1 = 47.1 N at 3.2 m, 0 at 3.5 m with x_cm = 3.0 m, negative at 3.6 m; toppling limit and feedback agree.
-- Error diagram: 78.5 N and 117.7 N are right; the drawn equal arrows satisfy only the force sum, and that is the only error.
-- Toppling figure: tan 30° = 0.577 lies between b/h = 0.375 and 1.0; the plumb lines and the direction of toppling are right.
-- Component figure: F sin α turns the rod, F cos α passes through the hinge; the two lever-arm methods agree.
-- Force diagrams: plank, log, options, simulation: right object, directions, points of application and lengths; F_b is the force of the box on the plank, not the weight of the box.
-- Simulation: sum of moments about support 1 is zero in the capture (+392 − 294 − 98 Nm); limits (rigid plank, supports only push) are stated.
-- Conditions, options, feedback, model answers, summary and exit ticket agree with each other; no rotational dynamics.
+- Hash the same at start and end; whole packet read.
+- Every number and formula of lesson.md, inquiry.json and exit-ticket.json compared with the Finnish by script: no difference.
+- Recomputed: log 588.6, 392.4, 196.2 N; bolt 1079.1 N, N = 1962 N (mistakes 981, 883); seesaw 294.3 N (188, 235).
+- Experiment 1 from moments about support 2: 98.1/98.1, 78.5/117.7, 49.1/147.2 N. Experiment 2: N1 = 47.1 N at 3.2 m, 0 at 3.5 m (x_cm = 3.0 m), negative at 3.6 m.
+- Earlier polish (588 N) is fixed: 196.2 N + 392.4 N = 588.6 N.
+- Conditions stated: at rest, any reference point, no other toppling force, friction prevents sliding.
+- Force diagrams 2–11 opened: object, directions and lengths right; components dashed; the error diagram has only its intended error. Model diagrams of the board and the seesaw judged from their text only.
+- Toppling figure: tan 30° = 0.577 lies between b/h = 0.375 and 1.0.
+- Simulation judged from code and captures, not run: moments +392 − 294 − 98 = 0 Nm; English labels right.
+- One correct option in each choice item; no rotational dynamics.

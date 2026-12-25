@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: aedda907896d29fb
+CONTENT-HASH: 0dc989c7d91637ef
 
 ## Blocking
 
 ## Polish
-- lesson.md:64 — the formula box is titled "Kierrostaajuus" while the text says "pyörimistaajuus"; an S2 reader may think these are two quantities — after "**pyörimistaajuus** $f$" add "(kaavan nimi on kierrostaajuus)".
-- inquiry.json:114 — "Nopeusvektori piirretään aina yhtä pitkänä" sounds as if the arrow on the circle never changes, though it grows with $v$ (and koe-2 asks the student to compare it) — "Tässä paneelissa nopeusvektorit piirretään aina yhtä pitkinä."
+- meta.json:23 (Ratanopeus card) — "Nopeus osoittaa radan suuntaan" is vague beside the lesson's term — "Nopeus osoittaa radan tangentin suuntaan."
+- inquiry.json:114 — "Nopeusvektori piirretään aina yhtä pitkänä" sounds as if the arrow on the circle never changes, though it grows with v (koe-2 asks to compare it) — "Tässä paneelissa nopeusvektorit piirretään aina yhtä pitkinä."
 - inquiry.json:122 — "radan ylä- ja vasemmassa reunassa" is hard to read — "radan yläreunassa ja vasemmassa reunassa".
+- exit-ticket.json:1 — neither question, and no required check, asks the release direction (second goal); add "Naru katkeaa. Mihin suuntaan kappale lähtee?"
 
 ## Checked
-- Read the whole full packet (lines 1–771): lesson text, inquiry, exit ticket, sim spec.
-- Captures: contact sheets 1 and 3, simulation, koe-1 and Ennusta at 390 px. Exercises not judged.
-- Moved the radius in the preview: the velocity arrow on the circle scales with $r$, the change panel stays fixed as described.
-- Opening question and release direction are answered; slot goals covered without angular quantities or normal acceleration.
-- Predictions precede evidence; koe-1 (angle α) and koe-2 (speed against radius) can refute every wrong option.
+- Lesson, inquiry and exit ticket: opening question and release direction answered; goals covered without angular quantities.
+- Predictions precede evidence; koe-1 (angle) and koe-2 (speed against radius) can refute every wrong option; controls locked; koe-3 optional.
+- No packet captures existed: checked the existing fi-easy preview at 390 px (Ennusta, Tutki, Teoria, Esimerkit, checks); no build run.
+- Simulation run and string cut: tangent release, alpha 90, speed unchanged, readout understandable.
 - Option figures match their texts; feedback repairs the misconception.
-- Controlled variables are locked; koe-3 is optional.
-- Worked example is staged and complete; hints, mistakes and solutions of the numeric tasks can be followed.
-- Checks and exit ticket test the core idea; workload about one lesson.
+- Worked example staged; hints, mistakes and solutions of numeric tasks can be followed; workload one lesson. Exercises not judged.

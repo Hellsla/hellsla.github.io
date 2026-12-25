@@ -290,7 +290,7 @@
       "id": "fy5-14-L2-06",
       "level": 2,
       "core": true,
-      "text": "A flute and a violin play the same note. The peak frequencies and relative heights were read from the FFT spectra of the sounds recorded with a microphone (example data).\n\na) What is the fundamental frequency of the note played?\n\nb) Which of the instruments sounds brighter, and why? Enter the result of part a) in hertz in the answer box.",
+      "text": "A flute and a violin play the same note. The peak frequencies and relative strengths were read from the FFT spectra of the sounds recorded with a microphone (example data).\n\na) What is the fundamental frequency of the note played?\n\nb) Which of the instruments sounds brighter, and why? Enter the result of part a) in hertz in the answer box.",
       "kind": [
         "data",
         "concept"
@@ -299,7 +299,7 @@
       "unit": "Hz",
       "tolerance": 0.02,
       "data": {
-        "caption": "Peaks of the spectra, relative height",
+        "caption": "Peaks of the spectra, relative strength",
         "columns": [
           "$f\\,(\\text{Hz})$",
           "Flute",

@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 9641a73fac02e800
+CONTENT-HASH: 002dbcc1c4198526
 
 ## Blocking
 
 ## Polish
-- lesson.md:3 — "uloke" (and "maalauspukki") are never explained, although "uloke" is in the opening question — on first use: "ulokkeelle eli sille lankun osalle, joka ulottuu pukin yli".
-- inquiry.json:18 — the hook describes the overhang without naming it, so the student meets "uloke" unconnected — add "Tätä pukin yli ulottuvaa osaa sanotaan ulokkeeksi."
+- inquiry.json:295 (Piirrä voimakuvio) — the prompt does not say the board is uniform, yet the model draws G at its middle and uses that for the bolt's direction — "Tasa-aineisen hyppylaudan takapää on kiinnitetty pultilla altaan reunaan."
+- lesson.md:185 — "pätee N1 r1 = N2 r2" lacks its condition and may be applied to a loaded plank — "Kun lankulla ei ole kuormaa ja tuet ovat painopisteen eri puolilla, pätee N1 r1 = N2 r2."
+- lesson.md:104 — the formula box is titled "Massakeskipiste", a word the text never explains — after the formula add "Kaavan nimi on massakeskipiste. Tässä se tarkoittaa samaa kuin painopiste."
+- lesson.md:66 — "Momenttipisteen valinta" is one dense paragraph of over 100 words; start a new paragraph at "Jos voima ei ole kohtisuorassa".
+- exit-ticket.json:1 — neither question tests the third goal; add one on when a supported body tips (painopisteen pystysuora ja tukipinta).
 
 ## Checked
-- Read the whole full packet (lines 1–808): lesson text, inquiry, exit ticket, sim spec.
-- Captures: contact sheets 1–2, simulation and koe-2 at 390 px, Ennusta, worked example. Exercises not judged.
-- Path goes from fy5-1 moment to two conditions, support forces and tipping; both opening questions are answered; slot goals covered.
-- Both predictions precede evidence; koe-1 and koe-2 can refute every wrong option (values 147/49 N, 47 N at 3,2 m, 0 N at 3,5 m agree).
-- Feedback repairs the underlying misconception; option figures do not mark the answer.
-- Locked variables are appropriate; the simulation is legible on a phone.
-- Force diagrams: error task with one recognisable error, unaided drawing task, diagram before equations in solutions.
-- Worked example is staged and checkable; checks and exit ticket test the core idea; workload about one lesson.
+- Lesson, inquiry and exit ticket: builds on fy5-1; the opening questions are answered; slot goals covered.
+- Predictions precede evidence; koe-1 and koe-2 lock the controlled parameters and refute the wrong options (values 49/147 N, tipping at 3,5 m consistent).
+- Option figures are distinct, legible at 390 px and match their texts.
+- Force-diagram skills: error task has one recognisable error with feedback, draw-alone task, diagram before equations.
+- Worked example staged and complete; numeric tasks' hints, mistakes and solutions can be followed.
+- Simulation and theory captures at 390/1280 px: nothing clipped, figures beside their text. Exercises not judged.
