@@ -78,7 +78,7 @@ Vesi, tuuli ja auringonsäteily ovat uusiutuvia. Ne eivät lopu, kun niitä käy
 <figure class="unit-photo"><img src="pics/fy2/summa-wind-turbines.webp" alt="Valkoisia tuulivoimaloita meren rannalla."><figcaption>Tuulivoimaloita Haminassa. Tuulivoimala muuttaa tuulen liike-energiaa sähköksi.</figcaption></figure>
 
 ### Kolme ominaisuutta: miten voimala toimii verkossa
-Suuria määriä sähköä ei voi varastoida suoraan verkkoon. Siksi tuotannon on vastattava kulutusta joka hetki. Voimaloita kuvataan sen mukaan, miten niiden tehoa voi muuttaa. Nämä ryhmät ovat ominaisuuksia, eivät tiukkoja luokkia. Sama voimala voi kuulua useaan ryhmään. Esimerkiksi vesivoimaa voi säätää hyvin, mutta se riippuu myös sateista.
+Suuria määriä sähköä ei voi varastoida suoraan verkkoon. Siksi sähköä on tuotettava ja tuotava ulkomailta joka hetki riittävästi. Sen on riitettävä kulutukseen, vientiin (myyntiin ulkomaille) ja verkon häviöihin. Myös sähkövarastot voivat tasata eroa. Jos sähköä on liian vähän, verkon taajuus laskee alle $50\,\text{Hz}$:n. Taajuus kertoo, kuinka monta kertaa sekunnissa vaihtovirran värähtely toistuu. Silloin tehoa on lisättävä heti. Voimaloita kuvataan sen mukaan, miten niiden tehoa voi muuttaa. Nämä ryhmät ovat ominaisuuksia, eivät tiukkoja luokkia. Sama voimala voi kuulua useaan ryhmään. Esimerkiksi vesivoimaa voi säätää hyvin, mutta se riippuu myös sateista.
 
 | Ominaisuus | Tyypillisiä voimaloita | Teho |
 |---|---|---|
@@ -160,7 +160,7 @@ Siis $E = 2{,}0\,\text{MW} \cdot 3\,\text{h} = 6{,}0\,\text{MWh}$.
 ```
 
 ### Nimellisteho ja keskiteho
-Voimalan nimellisteho on suurin teho, jolla se voi toimia. Tuulivoimala ei tuota nimellisteholla koko vuotta, koska tuuli vaihtelee. Keskiteho saadaan, kun vuoden aikana tuotettu energia jaetaan vuoden tuntimäärällä. Kun keskiteho jaetaan nimellisteholla, saadaan osuus. Osuus kertoo, kuinka suuri osa nimellistehosta on keskimäärin käytössä.
+Voimalan nimellisteho on suurin teho, jolla se voi toimia. Tuulivoimala ei tuota nimellisteholla koko vuotta, koska tuuli vaihtelee. Keskiteho saadaan, kun vuoden aikana tuotettu energia jaetaan vuoden tuntimäärällä. Kun keskiteho jaetaan nimellisteholla, saadaan kapasiteettikerroin. Se kertoo, kuinka suuri osa nimellistehosta on keskimäärin käytössä.
 
 Kuvassa keskitehon viivan alla oleva ala on yhtä suuri kuin käyrän alla oleva ala. Kumpikin ala on vuoden energia.
 
@@ -330,6 +330,6 @@ Nimellisteho ei kerro, kuinka paljon sähköä voimala todella tuottaa. Ajatella
 ## Tiivistelmä
 - Voimalaitos muuttaa luonnonvaran energian sähköksi. Energia säilyy, mutta osa muuttuu hukkalämmöksi.
 - Voimaloita kuvataan ominaisuuksilla, jotka eivät sulje toisiaan pois: sääriippuvainen (tuuli, aurinko), hyvin säädettävä (vesi, polttoaine) ja yleensä tasaisesti ajettava perusvoima (ydinvoima).
-- Tuotettu energia on $E = P \cdot t$. Keskiteho on vuosienergia jaettuna vuoden tuntimäärällä $8760\,\text{h}$.
+- Vakioteholla tuotettu energia on $E = P \cdot t$. Jos teho vaihtelee, $P$ on keskiteho. Keskiteho on vuosienergia jaettuna vuoden tuntimäärällä $8760\,\text{h}$.
 - Voimaloita vertaillaan hinnan, tehon, kuljetettavuuden, varastoitavuuden, turvallisuuden ja ympäristövaikutusten mukaan.
 - Suuruusluokat vertaillaan kymmenen potensseilla. Olkiluoto 3:n nimellisteho on yli kolmesataa kertaa tuulivoimalan nimellisteho.

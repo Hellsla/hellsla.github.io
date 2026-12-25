@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 13cf0a3e1b15b42f
+CONTENT-HASH: 640b69aa02a685be
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: fig 1–8, sim-390, fig-row-1280, open-exit-1280, example-390 (changed Järkevyys); changed choice text judged from the diff.
+- Delta: fy2-1-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
+- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

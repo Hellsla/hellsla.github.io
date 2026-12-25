@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ef1d56bf6a8e04fb
+CONTENT-HASH: ea61980127c27abf
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: ef1d56bf6a8e04fb
 - none
 
 ## Checked
-- Delta. Own 390 px captures of the fi-easy preview built now: cards 3-1; mistake feedback visible, KaTeX set, no clipping.
-- Script: every numeric exercise mistake value of the set typed in at 390 px; each showed its own feedback.
-- Other changed strings judged from the diff. Packet contact sheets not opened; unchanged page not re-reviewed.
+- Delta. Own 390 px crops of the built fi-easy preview, solutions opened: average-power principle and horsepower answer (tolerance sentence removed).
+- Text wraps cleanly; no page overflow, no KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

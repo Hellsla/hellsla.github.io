@@ -1,10 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 4478c53277c04985
+CONTENT-HASH: 2f796916930ff28d
 
 ## Blocking
+None.
 
 ## Polish
-- The unchanged half of the model answer says energy changes form at every step, but in the table the grid step is electricity before and after; 'changes from one form to another in the chain' would be exact.
+- inquiry.json:204 (`johtopaatos`, model answer) — "Energiaketjussa energia säilyy ja muuttuu joka vaiheessa toiseen muotoon" — taulukon verkkovaiheessa sähkö pysyy sähkönä (40 MJ → 38 MJ) — "muuttuu ketjussa muodosta toiseen". Not blocking: 2 MJ does change form there and the heat claim is limited.
 
 ## Checked
-batch delta review: recomputed 360 - 9 = 351 and, with 0.300 left unconverted, 350.7 ≈ 351, so the new feedback fits both ways to the wrong value; right answer 51 GJ. 32 : 10 ≈ 3. 'This chain' / 'many real conversions' is a correct narrowing and agrees between text, summary and model answer. Figure changes are listed as teacher-approved without a diff and were not judged again.
+- Full review: lesson, inquiry, exit ticket, lesson-answers.py, sim-spec, sim.js and the sim's source texts.
+- Recomputed in one script: 340 kJ, 380 kJ, 66 MJ (60 + 2 + 4), 51 GJ, 100, 160, 7,3, 2800 and the mistake values 60, 351 (350,7), 51 000, 0,1, 0,01.
+- Sun on the Earth: 1361 W/m² · πR² · 3600 s = 6,2 · 10^20 J = 620 EJ; a thousand years of use is 41 days of sunlight.
+- Simulation data recomputed from the stated sources (photon, AA, petrol, gas, flight, U-235, OL3, Finland, tanker, M 9): all agree.
+- Changed code run in the built page: one press moves the view exactly one power of ten up and back (7,5 → 8,5 → 7,5).
+- Experiments: simState gives 10 and 32 MJ, 620 and 620 EJ, as the predictions' feedback says.
+- The replaced assertion (9 → 8,5) follows the corrected behaviour; it is not weaker.
+- Figures: power-of-ten points at the right places; the 200 and 600 kJ branches look proportional.
+- One correct option in every choice item; scope without power, kWh or energy formulas.
+- Hash the same at the start and the end.

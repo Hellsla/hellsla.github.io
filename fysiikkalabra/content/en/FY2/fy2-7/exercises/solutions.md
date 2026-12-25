@@ -260,7 +260,7 @@ $$.
 **Given:** transmitted power $100\,\text{MW}$; the loss power at voltages $20$, $40$, $80$ and $160\,\text{kV}$ is $16$, $4.0$, $1.0$ and $0.25\,\text{MW}$
 **Find:** the loss power $P_\text{loss}$ at a voltage of $320\,\text{kV}$ in megawatts, and the justification
 **Principle:** A regularity is looked for in the table: the loss powers at consecutive voltages are compared, each voltage being double the previous one. It is assumed that the power line and the transmitted power $100\,\text{MW}$ stay the same, so the same pattern continues and the next value can be estimated.
-**Formula:** The loss power becomes $k$ times smaller when the voltage doubles: $k = \dfrac{P_\text{loss,previous}}{P_\text{loss,next}}$, and the estimate is $P_\text{loss,320} = \dfrac{P_\text{loss,160}}{k}$
+**Formula:** When the voltage doubles, the loss power is divided by $k$: $k = \dfrac{P_\text{loss,previous}}{P_\text{loss,next}}$, and the estimate is $P_\text{loss,320} = \dfrac{P_\text{loss,160}}{k}$
 **Conversions:** Not needed: the voltages are in kilovolts and the powers in megawatts. The voltage $320\,\text{kV}$ is double the voltage $160\,\text{kV}$.
 **Substitution:** $k = \dfrac{16\,\text{MW}}{4.0\,\text{MW}} = \dfrac{4.0\,\text{MW}}{1.0\,\text{MW}} = \dfrac{1.0\,\text{MW}}{0.25\,\text{MW}} = 4.0$, so $P_\text{loss,320} = \dfrac{0.25\,\text{MW}}{4.0} = 0.0625\,\text{MW}$
 **Answer:** about $0.063\,\text{MW}$, two significant figures as in the table value $0.25\,\text{MW}$. When the voltage is doubled, the loss power becomes one quarter.
@@ -269,12 +269,12 @@ The values in the table are idealised model values in which the loss power is in
 
 When the voltage doubles, the current halves, and the loss decreases faster than the current: a current half as great gives a quarter of the loss.
 
-**Reasonableness:** The voltage increases sixteen-fold between $20\,\text{kV}$ and $320\,\text{kV}$, and the loss power becomes $$
+**Reasonableness:** The voltage increases sixteen-fold between $20\,\text{kV}$ and $320\,\text{kV}$, and the loss power falls by a factor of $256$, because $$
 \begin{aligned}
 &16\,\text{MW} : 0.0625\,\text{MW} \\
 &= 256
 \end{aligned}
-$$ times smaller. The result is smaller than $0.25\,\text{MW}$ but positive, as it should be, and it continues the pattern of the table.
+$$. The result is smaller than $0.25\,\text{MW}$ but positive, as it should be, and it continues the pattern of the table.
 
 ## fy2-7-L2-07
 **Find:** which answer corrects the claim “electricity travels at the speed of light, so there are no losses”.
@@ -408,4 +408,4 @@ In addition: a) The consumption is $262\,\text{MW}$, about $2.3\,\%$ more than t
 
 **Answer:** $10^{10}\,\text{J}$.
 
-**Reasonableness:** With the extremes $0.25\ldots0.9\,\text{kW}$ the energy is $7.9\cdot10^{9}\ldots2.8\cdot10^{10}\,\text{J}$, always the same order of magnitude $10^{10}\,\text{J}$. The result $4380\,\text{kWh}$ is a few thousand kilowatt-hours, which suits a large flat. The joule is a small unit: $1\,\text{kWh}$ is already $3.6\,\text{MJ}$, so a year takes tens of gigajoules.
+**Reasonableness:** With the extremes $0.25\ldots0.9\,\text{kW}$ the energy is $7.9\cdot10^{9}\ldots2.8\cdot10^{10}\,\text{J}$, always the same order of magnitude $10^{10}\,\text{J}$. The result $4380\,\text{kWh}$ is a few thousand kilowatt-hours, which suits a large flat. The joule is a small unit: $1\,\text{kWh}$ is already $3.6\,\text{MJ}$, so a year takes about $16\,\text{GJ}$.

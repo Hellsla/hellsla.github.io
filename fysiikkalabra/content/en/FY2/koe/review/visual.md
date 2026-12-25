@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: d3dbe4e61306d054
+CONTENT-HASH: 27dc2aff7cb1f68d
+
+Delta over the previous PASS (a183ae5a76fe2f16, commit 167bc2bec): only the fy2-k3 numbers and ratio sentences changed (heating value of oil 40.6 MJ/kg). Only this was judged, by the caller's instruction.
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] k4 b tick: a bare fraction 5325/15 000 stands alone — write it as a chain ending "≈ 36 %".
+- none
 
 ## Checked
-- Own Playwright captures of preview/ (screenshot.py captures exams in Finnish only), solutions and details open.
-- Changes: the k7 a "Principle" sentence ("of this chain") at 390 and 1280 px: wraps cleanly, matches across languages, reads well.
-- Figure fy2-k4 (monthly bar chart) at 390 px: axes, units and ticks legible.
-- Layout: 390 px overview, middle third (tasks 3–5). Other parts not viewed by eye; no horizontal overflow or KaTeX errors at 390 or 1280 px.
+- Own 390 px crops of k3: task text, part b solution and reasonableness, b result tick row; 1280 px part b solution. No overflow, no KaTeX errors.
+- Source diff: 40.6 MJ/kg, 1770/1800 kg, ratios 2.4 and 2.5 shown consistently; no old values left.
+- The rest of the exam was not re-viewed.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish (English text) 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

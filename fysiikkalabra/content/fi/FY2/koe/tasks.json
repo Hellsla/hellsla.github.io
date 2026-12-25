@@ -345,7 +345,7 @@
    "title": "Pellettiä vai öljyä?",
    "source": "example",
    "source_note": "Lämpöarvot ovat tyypillisiä taulukkoarvoja; talon lämmitystarve on esimerkki.",
-   "text": "Omakotitalon lämmittämiseen ja lämpimään veteen tarvitaan vuodessa $18\\,000\\,\\text{kWh}$ lämpöä. Talon omistaja vertaa pellettikattilaa, jonka hyötysuhde on $85\\,\\%$, ja öljykattilaa, jonka hyötysuhde on $90\\,\\%$. Puupellettien lämpöarvo on $17\\,\\text{MJ/kg}$ ja kevyen polttoöljyn $42{,}7\\,\\text{MJ/kg}$.",
+   "text": "Omakotitalon lämmittämiseen ja lämpimään veteen tarvitaan vuodessa $18\\,000\\,\\text{kWh}$ lämpöä. Talon omistaja vertaa pellettikattilaa, jonka hyötysuhde on $85\\,\\%$, ja öljykattilaa, jonka hyötysuhde on $90\\,\\%$. Puupellettien lämpöarvo on $17\\,\\text{MJ/kg}$ ja kevyen polttoöljyn $40{,}6\\,\\text{MJ/kg}$.",
    "parts": [
     {
      "id": "a",
@@ -390,7 +390,7 @@
      "points": 3,
      "text": "Kuinka paljon polttoöljyä talo tarvitsisi vuodessa? Selitä, miksi massat eroavat niin paljon.",
      "answer": {
-      "value": 1686,
+      "value": 1773,
       "unit": "kg",
       "tolerance": 0.02
      },
@@ -398,14 +398,14 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Noin $1700\\,\\text{kg}$."
+       "detail": "Noin $1800\\,\\text{kg}$."
       },
       {
        "key": "units_precision",
        "points": 1
       },
       {
-       "text": "Kirjoitin, että massojen ero johtuu pääosin lämpöarvoista: öljyn lämpöarvo on noin $2{,}5$-kertainen ja hyötysuhteiden ero on pieni.",
+       "text": "Kirjoitin, että massojen ero johtuu pääosin lämpöarvoista: öljyn lämpöarvo on noin $2{,}4$-kertainen ja hyötysuhteiden ero on pieni.",
        "tag": "concept",
        "points": 1
       }

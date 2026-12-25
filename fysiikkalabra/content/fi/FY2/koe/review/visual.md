@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: cb0afcb6ea46d53e
+CONTENT-HASH: 2f0eb3d4f571bed8
+
+Delta over the previous PASS (3b3e6529df635d71, commit 167bc2bec): only the fy2-k3 numbers and ratio sentences changed (heating value of oil 40,6 MJ/kg). Only this was judged, by the caller's instruction.
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] k6 c tick (carried): "loppu vaje" is a split compound — "loppuvaje".
-- [Minor] k4 b tick: a bare fraction 5325/15 000 stands alone — write it as a chain ending "≈ 36 %".
+- [Minor] tasks.json fy2-k6 c tick row (carried) — "loppu vaje" is a split compound — "loppuvaje".
 
 ## Checked
-- Own Playwright captures of the built preview/ (the screenshot.py contact sheets were not opened), solutions and details open.
-- Changes: the k7 a "Principle" sentence ("of this chain") at 390 and 1280 px: wraps cleanly, matches across languages, reads well.
-- Figure fy2-k4 (monthly bar chart) at 390 px: axes, units and ticks legible.
-- Layout: whole 390 px page overview (3 sheets). Other parts not viewed by eye; no horizontal overflow or KaTeX errors at 390 or 1280 px.
+- Own 390 px crops of k3: task text, part b solution and reasonableness, b result tick row; 1280 px part b solution. No overflow, no KaTeX errors.
+- Source diff: 40,6 MJ/kg, 1770/1800 kg, ratios 2,4 and 2,5 shown consistently; no old values left.
+- The rest of the exam was not re-viewed.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

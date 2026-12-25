@@ -434,7 +434,7 @@
     {
       "id": "fy2-4-L3-04",
       "level": 3,
-      "text": "Sähköauto ottaa akusta energiaa $17\\,\\text{kWh}$ sadan kilometrin matkalla. Moottorin ja voimansiirron yhteinen hyötysuhde on $90\\,\\%$. Bensiiniauto kuluttaa sadalla kilometrillä bensiiniä $6{,}0\\,\\textsf{l}$. Bensiinin energiasisältö on $32\\,\\text{MJ/l}$. Bensiinimoottorin hyötysuhde on $25\\,\\%$.\n\nMuuta bensiiniauton tankista ottama energia kilowattitunneiksi. Laske, montako kertaa niin suuri se on kuin energia, jonka sähköauto ottaa akusta. Laske myös kummankin auton hyötyenergia sadalla kilometrillä. Perustele niiden avulla, miksi autojen ottamat energiat eroavat niin paljon. Autot ovat samankokoisia ja niillä ajetaan samalla tavalla. Tarkastelu koskee vain autojen omaa energiankäyttöä. Sähkön ja bensiinin tuotantoa ei oteta huomioon.",
+      "text": "Sähköauto ottaa akusta energiaa $17\\,\\text{kWh}$ sadan kilometrin matkalla. Moottorin ja voimansiirron kokonaishyötysuhde on $90\\,\\%$. Bensiiniauto kuluttaa sadalla kilometrillä bensiiniä $6{,}0\\,\\textsf{l}$. Bensiinin energiasisältö on $32\\,\\text{MJ/l}$. Bensiinimoottorin hyötysuhde on $25\\,\\%$.\n\nMuuta bensiiniauton tankista ottama energia kilowattitunneiksi. Laske, montako kertaa niin suuri se on kuin energia, jonka sähköauto ottaa akusta. Laske myös kummankin auton hyötyenergia sadalla kilometrillä. Perustele niiden avulla, miksi autojen ottamat energiat eroavat niin paljon. Autot ovat samankokoisia ja niillä ajetaan samalla tavalla. Tarkastelu koskee vain autojen omaa energiankäyttöä. Sähkön ja bensiinin tuotantoa ei oteta huomioon.",
       "kind": [
         "model",
         "reasoning"

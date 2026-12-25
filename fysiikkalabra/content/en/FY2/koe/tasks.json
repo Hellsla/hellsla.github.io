@@ -345,7 +345,7 @@
    "title": "Pellets or oil?",
    "source": "example",
    "source_note": "The heating values are typical table values; the heating need of the house is an example.",
-   "text": "Heating a detached house and its hot water takes $18\\,000\\,\\text{kWh}$ of heat per year. The owner of the house compares a pellet boiler with an efficiency of $85\\,\\%$ and an oil boiler with an efficiency of $90\\,\\%$. The heating value of wood pellets is $17\\,\\text{MJ/kg}$ and that of light fuel oil $42.7\\,\\text{MJ/kg}$.",
+   "text": "Heating a detached house and its hot water takes $18\\,000\\,\\text{kWh}$ of heat per year. The owner of the house compares a pellet boiler with an efficiency of $85\\,\\%$ and an oil boiler with an efficiency of $90\\,\\%$. The heating value of wood pellets is $17\\,\\text{MJ/kg}$ and that of light fuel oil $40.6\\,\\text{MJ/kg}$.",
    "parts": [
     {
      "id": "a",
@@ -390,7 +390,7 @@
      "points": 3,
      "text": "How much light fuel oil would the house need per year? Explain why the masses differ so much.",
      "answer": {
-      "value": 1686,
+      "value": 1773,
       "unit": "kg",
       "tolerance": 0.02
      },
@@ -398,14 +398,14 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "About $1700\\,\\text{kg}$."
+       "detail": "About $1800\\,\\text{kg}$."
       },
       {
        "key": "units_precision",
        "points": 1
       },
       {
-       "text": "I wrote that the difference in masses comes mainly from the heating values: that of oil is about $2.5$ times as large and the efficiencies differ little.",
+       "text": "I wrote that the difference in masses comes mainly from the heating values: that of oil is about $2.4$ times as large and the efficiencies differ little.",
        "tag": "concept",
        "points": 1
       }

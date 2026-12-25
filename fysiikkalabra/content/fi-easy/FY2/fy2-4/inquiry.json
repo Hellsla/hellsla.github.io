@@ -132,7 +132,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: bensiinimoottori",
-      "intro": "Testaa ennuste 1. Laite on auton bensiinimoottori. Sen otettu teho on lukittu arvoon $60\\,\\text{kW}$, koska oikean moottorin hyötysuhde riippuu kuormasta. Muuta vain aikaa $t$. Kirjaa vähintään kolme mittausta. Katso energioita $E_\\text{o}$, $E_\\text{a}$ ja $E_\\text{h}$. Simulaatio ei mittaa hyötysuhdetta moottorista. Se laskee energiat tyypillisellä hyötysuhteella, jonka se saa lähtötietona.",
+      "intro": "Testaa ennuste 1. Laite on auton bensiinimoottori. Sen otettu teho on lukittu arvoon $60\\,\\text{kW}$, koska oikean moottorin hyötysuhde riippuu kuormasta. Muuta vain aikaa $t$. Kirjaa simulaation lukemat vähintään kolmella ajan $t$ arvolla. Katso energioita $E_\\text{o}$, $E_\\text{a}$ ja $E_\\text{h}$. Simulaatio ei mittaa hyötysuhdetta moottorista. Se laskee energiat tyypillisellä hyötysuhteella, jonka se saa lähtötietona.",
       "initial": {
         "laite": "auto",
         "Po": 60000,
@@ -203,7 +203,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: energia ja teho",
-      "intro": "Testaa ennuste 2. Laite on hehkulamppu. Sen otettu teho on lukittu arvoon $40\\,\\text{W}$. Muuta vain aikaa $t$. Kirjaa vähintään kolme mittausta. Katso otettua energiaa $E_\\text{o}$ ja hyötyenergiaa $E_\\text{a}$. Ennuste 2 koskee hehkulampun hyötysuhdetta. Lue simulaation näytöstä hyötyteho $P_\\text{a}$. Vertaa energioiden suhdetta $E_\\text{a} : E_\\text{o}$ ennusteeseesi.",
+      "intro": "Testaa ennuste 2. Laite on hehkulamppu. Sen otettu teho on lukittu arvoon $40\\,\\text{W}$. Muuta vain aikaa $t$. Kirjaa simulaation lukemat vähintään kolmella ajan $t$ arvolla. Katso otettua energiaa $E_\\text{o}$ ja hyötyenergiaa $E_\\text{a}$. Ennuste 2 koskee hehkulampun hyötysuhdetta. Lue simulaation näytöstä hyötyteho $P_\\text{a}$. Vertaa energioiden suhdetta $E_\\text{a} : E_\\text{o}$ ennusteeseesi.",
       "initial": {
         "laite": "lamppu",
         "Po": 40,

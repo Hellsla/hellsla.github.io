@@ -7,7 +7,7 @@
 </svg>
 
 ## Key idea
-Energy does not disappear, but not all the energy taken by a device becomes the form of energy that you want from the device. The job of an incandescent lamp is to give light, so its useful energy is light. However, most of the electrical energy that the lamp takes becomes heat, which warms the lamp and its surroundings but does not give light. This part is called losses. Losses are not lost energy but energy that has changed into a useless form, usually heat.
+Energy does not disappear, but not all the energy taken by a device becomes the form of energy that you want from the device. The job of an incandescent lamp is to give light, so its useful energy is light. However, most of the electrical energy that the lamp takes becomes heat, which warms the lamp and its surroundings but does not give light. This part is called losses or wasted energy. Losses are not lost energy but energy that has changed into a useless form, usually heat.
 
 <svg data-fig="lamp" viewBox="0 0 600 350" role="img" aria-label="Energy flow diagram to scale: an incandescent lamp takes electrical energy of 100 J. Electricity flows from the left into the picture of the lamp. To the right continue a thin green arrow, the light energy of 5 J, and a thick orange arrow, the heat energy of 95 J. The thicknesses of the arrows are proportional to the energies, so the share of light is 5 percent of the incoming energy." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-4-lamp.webp" x="1.2" y="0" width="597" height="358.2" preserveAspectRatio="none"/>
@@ -31,7 +31,11 @@ It is useful, because the benefit of a heater has been defined as heat. The same
 ```
 
 ### Efficiency tells the share of the useful part
-Efficiency is the share of useful energy in the energy taken by the device. Efficiency is at most $100\,\%$, because energy is conserved and you cannot get more useful energy out than you put in. In real devices it is often below $100\,\%$, because part of the energy taken does not end up in the defined useful purpose: for example, it becomes heat in friction or in conductors, and the heat spreads into the surroundings. When the purpose of a device is something other than heat, efficiency varies a lot: an electric motor reaches about $90\,\%$, but a lamp and a combustion engine stay clearly below $100\,\%$. In an electric heater the purpose is the heat itself: in practice all the electrical energy becomes heat that warms the room, so the efficiency is almost $100\,\%$. An ideal, lossless device would have an efficiency of $100\,\%$. The efficiencies of devices vary a lot:
+Efficiency is the share of useful energy in the energy taken by the device. Efficiency is at most $100\,\%$, because energy is conserved and you cannot get more useful energy out than you put in. In real devices it is often below $100\,\%$, because part of the energy taken does not end up in the defined useful purpose: for example, it becomes heat in friction or in conductors, and the heat spreads into the surroundings. When the purpose of a device is something other than heat, efficiency varies a lot: an electric motor reaches about $90\,\%$, but a lamp and a combustion engine stay clearly below $100\,\%$. In an electric heater the purpose is the heat itself: in practice all the electrical energy becomes heat that warms the room, so the efficiency is almost $100\,\%$. An ideal, lossless device would have an efficiency of $100\,\%$.
+
+A heat engine, such as a combustion engine, must always give part of the energy to the surroundings as heat, so its efficiency stays clearly below $100\,\%$. The $300$–$400\,\%$ quoted for a heat pump is a coefficient of performance, not an efficiency: the pump moves heat from outdoors, so more heat is obtained than electricity is used.
+
+The efficiencies of devices vary a lot:
 
 | Device and its useful output | typical $\eta$ |
 | --- | --- |
@@ -55,7 +59,7 @@ Efficiency $\eta$ (eta) is the ratio of the useful energy to the energy taken by
 ```kaavat
 efficiency :: \eta = \frac{E_\text{a}}{E_\text{o}} = \frac{P_\text{a}}{P_\text{o}}
 ```
-where $\eta$ is the efficiency (a ratio, often given as a percentage), $E_\text{a}$ the useful energy given by the device (J), $E_\text{o}$ the energy taken by the device (J), $P_\text{a}$ the useful power (W) and $P_\text{o}$ the power taken by the device (W). A ratio is converted to a percentage by multiplying it by $100\,\%$, for example $0.30 \cdot 100\,\% = 30\,\%$. The multiplication does not change the number, because $1\,\% = 0.01$ and so $100\,\% = 100 \cdot 0.01 = 1$.
+where $\eta$ is the efficiency (a ratio, often given as a percentage), $E_\text{a}$ the useful energy given by the device (J), $E_\text{o}$ the energy taken by the device, or input energy (J), $P_\text{a}$ the useful power, or output power (W), and $P_\text{o}$ the power taken by the device, or input power (W). A ratio is converted to a percentage by multiplying it by $100\,\%$, for example $0.30 \cdot 100\,\% = 30\,\%$. The multiplication does not change the number, because $1\,\% = 0.01$ and so $100\,\% = 100 \cdot 0.01 = 1$.
 
 The ratio of the powers is the same as the ratio of the energies, because at constant power energy is power multiplied by time (chapter *Power: $P = \Delta E/\Delta t$*). While the device runs for a time $t$, the energies are $E_\text{a} = P_\text{a} \cdot t$ and $E_\text{o} = P_\text{o} \cdot t$, and the time cancels:
 ```latex
@@ -84,7 +88,7 @@ The efficiency is $20\,\text{J} : 50\,\text{J} = 0.40$, or $40\,\%$.
 ### Comparing two lamps
 A lamp with a low efficiency needs a higher power to get the same useful output. For a light power of $3\,\text{W}$ an incandescent lamp needs $60\,\text{W}$ but an LED lamp only $10\,\text{W}$, because the efficiencies are $5\,\%$ and $30\,\%$. In the diagram the thicknesses of the arrows are on the same scale: the green arrows of the light power are equally thick, but the incoming arrow of the incandescent lamp is six times thicker.
 
-In this simplified model the useful energy of a lamp is defined as the energy of visible radiation. In practice the lighting ability of a lamp is better described by its luminous flux, which takes into account that the eye is not equally sensitive to all wavelengths.
+In this simplified model the useful energy of a lamp is defined as the energy of visible radiation, and its power is called light power. In practice the amount of light from a lamp is better described by its luminous flux, measured in lumens (lm), which takes into account that the eye is not equally sensitive to all wavelengths. So two lamps with the same luminous flux do not necessarily radiate visible light at the same power.
 
 <svg data-fig="pair" viewBox="0 0 600 450" role="img" aria-label="Two energy flow diagrams on the same scale. At the top, an incandescent lamp takes a power of 60 W and gives a light power of 3 W; the efficiency is 5 percent, and 57 W becomes heat. At the bottom, an LED lamp takes a power of 10 W and gives the same light power of 3 W; the efficiency is 30 percent, and 7 W becomes heat. In both, the green arrow of light power is equally thick, but the incoming arrow of the LED lamp is one sixth of the incoming arrow of the incandescent lamp." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-4-pair.webp" x="0" y="0" width="600" height="455" preserveAspectRatio="none"/>

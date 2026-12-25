@@ -85,7 +85,7 @@
       "id": "fy2-6-L1-07",
       "level": 1,
       "core": true,
-      "text": "Sähköverkossa tuotannon ja kulutuksen pitää olla yhtä suuret joka hetki. Mitä säätövoimalla tarkoitetaan?",
+      "text": "Sähköverkossa tuotannon ja kulutuksen pitää olla tasapainossa joka hetki. Mitä säätövoimalla tarkoitetaan?",
       "kind": [
         "concept"
       ],
@@ -214,7 +214,7 @@
       "answer": 33,
       "unit": "%",
       "tolerance": 0.02,
-      "text": "Taulukossa on esimerkkilukuja (esimerkkiaineisto). Siinä on kolmen tuulipuiston nimellisteho ja vuoden aikana tuotettu energia. Oppilas sanoo: ”Puisto B tuottaa eniten sähköä, joten se hyödyntää nimellistehonsa parhaiten.”\n\na) Laske jokaiselle puistolle, kuinka suuri osa nimellistehosta on keskimäärin käytössä. Vuodessa on $8760\\,\\text{h}$.\n\nb) Onko oppilas oikeassa? Mikä virhe oppilaan päättelyssä on? Vastaa laatikkoon parhaan puiston keskiteho prosentteina nimellistehosta.",
+      "text": "Taulukossa on esimerkkilukuja (esimerkkiaineisto). Siinä on kolmen tuulipuiston nimellisteho ja vuoden aikana tuotettu energia. Opiskelija sanoo: ”Puisto B tuottaa eniten sähköä, joten se hyödyntää nimellistehonsa parhaiten.”\n\na) Laske jokaiselle puistolle, kuinka suuri osa nimellistehosta on keskimäärin käytössä. Vuodessa on $8760\\,\\text{h}$.\n\nb) Onko opiskelija oikeassa? Mikä virhe opiskelijan päättelyssä on? Vastaa laatikkoon parhaan puiston keskiteho prosentteina nimellistehosta.",
       "data": {
         "caption": "Kolmen tuulipuiston nimellisteho ja vuosituotanto",
         "columns": [

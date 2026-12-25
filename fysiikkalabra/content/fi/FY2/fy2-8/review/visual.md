@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c03380ef39a6064c
+CONTENT-HASH: 3ab4b7354b325cd1
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy2-8 simulation — the thermometer tick labels ("+15 °C") cross the panel's left edge and the atmosphere label has low contrast — widen the panel; back the label.
-- [Minor] for science: the simulation settles at +16 °C for the early-2020s level while the text says about +15 °C.
+- [Minor] content/fi/FY2/fy2-8/inquiry.json:116 `model` — one very long paragraph on a phone, longer with the new sentences — split before the temperature-settling and not-to-scale sentences if the box supports paragraphs.
+- [Minor] assets/sims/fy2/fy2-8/sim.js thermometer (exp-koe-1-390-1) — at phone width the "+15 °C" scale label crosses the left edge of the thermometer card (older than this change) — widen the card leftwards on narrow canvases.
 
 ## Checked
-- Now (delta B 936, HEAD 403c36aeb0): captured at 390 and 1280 px from the current built page, images viewed: tarkistus-1 ozone option answered, feedback open; wind power task with model answer and criteria open; the coal and gas bullet with its list.
-- New sentences correct in language and punctuation; wrapping and spacing sound; aligned equations intact; no overflow or math errors.
-- Also the changed correct-answer feedback of exercise fy2-8-L1-06 (390, 1280): wraps cleanly, no overflow.
-- Carried over from the earlier report, not re-opened: prediction gating, CO2 graph with its paragraph, simulation, other figures and theory; exercises have their own review.
+- Delta. Captures: exp-koe-1-390-1 (new experiment intro), exp-koe-1-390-2, sim-1280.
+- Own 390 px render of the opened model-assumptions box with the new molecule-scale sentences: wraps cleanly, maths renders.
+- The Alkutila temperature reset in sim.js changes behaviour only; not exercised.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
