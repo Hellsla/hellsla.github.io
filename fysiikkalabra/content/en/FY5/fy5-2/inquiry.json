@@ -96,7 +96,7 @@
         {
           "text": "When the common centre of mass of the plank and the box moves past support 2.",
           "correct": true,
-          "feedback": "This is exactly what happens in the model: $N_1$ decreases as the box moves and is zero when the box is at $3.5\\,\\text{m}$. The common centre of mass is then at support 2, $x_\\text{cm} = 3.0\\,\\text{m}$. Beyond that the moments of the weights about support 2 rotate the plank in one direction, and the plank topples."
+          "feedback": "This is exactly what happens in the model: $N_1$ decreases as the box moves and is zero when the box is at $3.5\\,\\text{m}$. The common centre of mass is then at support 2, $x_\\text{cm} = 3.0\\,\\text{m}$. Beyond that the box's moment about support 2 is greater than the moment of the plank's own weight, and the plank topples."
         },
         {
           "text": "Only when the box is at the end of the plank, because only a centre of mass at the edge topples it.",
