@@ -262,7 +262,7 @@
               "points": 1
             },
             {
-              "text": "I wrote the energy conservation equation $cm\\Delta T = rm_\\text{h}$: the heat released as the water cools vaporises part of it.",
+              "text": "I wrote the energy conservation equation $cm\\Delta T = rm_\\text{v}$: the heat released as the water cools vaporises part of it.",
               "tag": "transfer",
               "points": 1
             },
