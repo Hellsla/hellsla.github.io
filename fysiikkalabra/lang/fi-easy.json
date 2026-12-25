@@ -1447,7 +1447,7 @@
       "selite": "Punaiset nuolet ovat laatikkoon vaikuttavia voimia. Sininen nuoli on nopeus.",
       "tilannekuva": "$\\text{Tilannekuva}$",
       "voimakuvio": "$\\text{Voimakuvio}$",
-      "lukemat": "$F = {{F}}\\,\\text{N}$, $F_\\mu = {{Fmu}}\\,\\text{N}$, <strong>$\\Sigma F_x = {{sx}}\\,\\text{N}$</strong><br>$G = {{G}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$v = {{v}}\\,\\text{m/s}$, $s = {{s}}\\,\\text{m}$, $t = {{t}}\\,\\text{s}$"
+      "lukemat": "$F = {{F}}\\,\\text{N}$, $F_\\mu = {{Fmu}}\\,\\text{N}$, <strong>$\\Sigma F_x = {{sx}}\\,\\text{N}$</strong><br>$G = {{G}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$v = {{v}}\\,\\text{m/s}$, irrotuksesta: $s = {{s}}\\,\\text{m}$, $t = {{t}}\\,\\text{s}$"
     },
     "fy4-14": {
       "kaynnista": "Käynnistä",

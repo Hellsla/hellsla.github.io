@@ -1447,7 +1447,7 @@
       "selite": "The red arrows are the forces acting on the box, the blue arrow is the velocity.",
       "tilannekuva": "$\\text{Situation}$",
       "voimakuvio": "$\\text{Force diagram}$",
-      "lukemat": "$F = {{F}}\\,\\text{N}$, $F_\\mu = {{Fmu}}\\,\\text{N}$, <strong>$\\Sigma F_x = {{sx}}\\,\\text{N}$</strong><br>$G = {{G}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$v = {{v}}\\,\\text{m/s}$, $s = {{s}}\\,\\text{m}$, $t = {{t}}\\,\\text{s}$"
+      "lukemat": "$F = {{F}}\\,\\text{N}$, $F_\\mu = {{Fmu}}\\,\\text{N}$, <strong>$\\Sigma F_x = {{sx}}\\,\\text{N}$</strong><br>$G = {{G}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$v = {{v}}\\,\\text{m/s}$, from release: $s = {{s}}\\,\\text{m}$, $t = {{t}}\\,\\text{s}$"
     },
     "fy4-14": {
       "kaynnista": "Start",

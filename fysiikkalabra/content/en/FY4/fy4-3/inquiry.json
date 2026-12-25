@@ -131,7 +131,10 @@
       },
       "values": {
         "pinta": {
-          "matto": "carpet"
+          "matto": "carpet",
+          "puu": "wooden floor",
+          "jaa": "ice",
+          "kitkaton": "frictionless (thought experiment)"
         }
       },
       "locked": [
@@ -141,7 +144,8 @@
       "measure": [
         {
           "key": "s",
-          "label": "s (m)"
+          "label": "s (m)",
+          "decimals": 3
         },
         {
           "key": "tl",

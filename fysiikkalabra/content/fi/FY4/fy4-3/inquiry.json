@@ -131,7 +131,10 @@
       },
       "values": {
         "pinta": {
-          "matto": "matto"
+          "matto": "matto",
+          "puu": "puulattia",
+          "jaa": "jää",
+          "kitkaton": "kitkaton pinta (ajatuskoe)"
         }
       },
       "locked": [
@@ -141,7 +144,8 @@
       "measure": [
         {
           "key": "s",
-          "label": "s (m)"
+          "label": "s (m)",
+          "decimals": 3
         },
         {
           "key": "tl",
