@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 92497ff3a926d55f
+CONTENT-HASH: 253476bc78800112
 
 ## Blocking
 (none)
 
 ## Polish
-- content/fi/FY4/fy4-17/exercises/exercises.json, fy4-17-L1-07 feedback — 'eikä siihen vaikuta muu voima' also seems to exclude the weight — 'eikä siihen vaikuta painon ja nosteen lisäksi muita voimia'.
-- content/fi/FY4/fy4-17/exercises/exercises.json, fy4-17-L2-06 — 'syväys' is not explained in the lesson — 'Mitä laivan syväykselle (kuinka syvällä pohja on) tapahtuu?'
+- content/fi/FY4/fy4-17/exercises/exercises.json:129 — (L1-07 feedback, carried over) "eikä siihen vaikuta muu voima" also seems to exclude the weight — "eikä siihen vaikuta painon ja nosteen lisäksi muita voimia".
+- content/fi/FY4/fy4-17/exercises/exercises.json:212 — (L2-06, carried over) "syväys" is not explained in the lesson — "Mitä laivan syväykselle (kuinka syvällä pohja on veden alla) tapahtuu?"
 
 ## Checked
-- Delta: L1-04 now places the balloon outdoors at 0 °C, consistent with the air density.
-- L1-06 says 'body' instead of 'metal body', which no longer narrows the answer.
-- True/false feedback adds the no-other-force condition, which is correct.
-- New lifting-task mistake values match their feedback and do not overlap 4000 kg/m³.
-- The ship question uses the correct term for draught.
+- Delta only.
+- "alhaalta ylös alapintaan asti" matches the worked example's wording in every changed diagram text; each diagram still precedes the equations.
+- Removing "Voimat on piirretty ..." sentences loses nothing needed to solve.
+- L2-03 (4900) and L2-07 (9,1) answers agree with their solutions, and rounding stays inside tolerance.
+- The L2-07 rounding reason can be followed step by step.
+- L3-01's two-figure answer is justified from the sea-water density.
+- The volume-from-balance-readings substitution now shows both readings before the difference.
+- Rewritten floating-density sentence is correct Finnish.

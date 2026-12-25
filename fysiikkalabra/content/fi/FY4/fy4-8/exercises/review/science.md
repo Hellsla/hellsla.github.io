@@ -1,14 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: 37f7b83c673600f4
+VERDICT: FAIL
+CONTENT-HASH: ab283da8c118e479
 
 ## Blocking
+- solutions.md:255 (L2-09, "Kuvaajan lukeminen") — A, internal consistency: the solution reads 25 J from the "sininen palkki", but the redrawn figure fy4-8/palkit-asteikko has no blue bar: the kinetic energy bar is now orange, and the figure's description says "oranssi palkki". — Write "oranssi palkki" (the numbers stay).
 
 ## Polish
 
 ## Checked
-- L3-02 recomputed: 35.0 + 6.0²/(2·9.81) − 150·120/(500·9.81) = 35.0 + 1.835 − 3.670 = 33.165 m; key, answers.py and solution agree.
-- Rounding down to 33.1 m is right for an upper limit and is explained; 33.1 is inside the 2 % band.
-- Leaving out the first speed gives 31.33 m, now outside the band (32.5–33.8 m).
-- Model: normal force does no work, W = −Fs, speed just zero at the top; stated. Reasonableness 18 kJ ↔ 3.7 m and +1.8 m holds, and the hill is still lower than the first.
-- No old value (2.0 m/s, 0.204 m, 31.5 m) is left in the task or solution.
-- Only the changes since the last PASS were judged; the rest stands on that report. Hash the same at the start and the end.
+- Mode: delta. Only the diff (L1-10 text, the redrawn bar figure) and the tasks it touches were judged. The figure was judged from its code and description, not from a capture.
+- L2-09 figure: bars at 40 J and 25 J on a scale with a tick every 5 J; the description gives the same values and the zero energies; the 15 J of friction work is not drawn. (40 J − 25 J) / 6.0 m = 2.5 N, key and solution agree.
+- L1-10: √(2·9.81·5.0) = 9.90 m/s; √10 = 3.162, so the stated limit "noin 3" is right and the order is 10¹ m/s.
+- The English solution of L2-09 (content/en, solutions.md:289) also says "blue bar"; it has its own review, but needs the same correction.
+- Hash the same at the start and the end.

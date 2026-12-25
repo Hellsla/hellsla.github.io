@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0685fec863d4644c
+CONTENT-HASH: bdcfe0c86a876e60
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md fy4-1-L1-04 Vastaus — merkitsevien numeroiden virke on raskas (aiempi) — yksi lyhyt virke.
-- solutions.md fy4-1-L3-05 Kaava — lopullista symbolista muotoa ei kirjoiteta ennen sijoitusta (aiempi, valinnainen).
+- content/fi/FY4/fy4-1/exercises/solutions.md:163 — L2-05: tarkistuksessa 0,605, yhtälössä 0,61; 3,03/5,0 on 0,606 — käytä samaa arvoa kuin yhtälössä tai selitä pyöristämätön kulmakerroin: "Pyöristämättömällä kulmakertoimella $0{,}606\,\text{m/s}$".
 
 ## Checked
-- "Yhtä suuri kuin siirtymä" completes the broken comparison.
-- Delta only; unchanged content rests on the previous PASS. Captures not opened (text-only change).
+- Revised fitted line (3,52 m) still follows from the table and stays within the answer tolerance.
+- Meeting-point and mean-speed checks read clearly and are followable.
+- L2-08 significant-figure reason is understandable.
+- Delta only; unchanged content rests on the previous PASS. Captures not opened (text and number changes; layout checks pass).

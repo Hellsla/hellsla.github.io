@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 304a8a21e0882d98
+CONTENT-HASH: 13e35375a1b0dd0a
 
 ## Blocking
 
 ## Polish
-- solutions.md L2-08 — the text says that the forces start at the corners, but the drawn solution diagram starts them beside the corners — drop the words or match the drawing.
 
 ## Checked
-- Full review of exercises.json, solutions.md and answers.py. The lesson was reviewed separately from its own packet.
-- Own script: every numeric answer and mistake value recomputed from the task text; all agree with solutions.md and answers.py within rounding.
-- L1-06, L1-08 and L1-09: exactly one correct option; the distractors are wrong and their feedback is right.
-- Task figures viewed: the hissi, malli, ruutu, ruutu-vinot and pick figures, as drawn by figures.py. Arrow lengths on the two grids give the values the solutions read.
-- Pick figures: pick-lisa adds a force that acts on the pusher, and pick-nopeus draws the velocity among the forces. Each has only the error the task means.
-- Solution diagrams rendered from their specs: directions, contact points and accelerations agree with the tasks. Where the horizontal and vertical scales differ, the figure says so.
-- Scope: forces by components and Newton's laws only; no later physics needed.
+- Mode: delta. Only the two changed sentences and their tasks were judged; captures not opened (text change).
+- L3-04: N = 245.25 N − 60 N = 185.25 N, less than the weight 245 N; the new wording says the same as the equation N + T sin α = mg. Friction 83.87 N, key 84.
+- L2-08: the earlier polish item is fixed. The diagram's spec (15.62 N at 50.19°, 5.657 N at 225°) equals the grid arrows (5, 6) and (−2, −2) at 2.0 N per square, so "same directions and same length ratio" is true; a = 10 N / 2.5 kg = 4.0 m/s² at 53°.
 - Hash the same at the start and the end.

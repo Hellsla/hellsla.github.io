@@ -252,7 +252,7 @@ Vaunu pysähtyisi vasta lähtökorkeudella $20\,\text{m}$.
 **Annettu:** kuvasta luetut energiat: alussa $E_{\text{k}0} = 0$ ja $E_{\text{p}0} = 40\,\text{J}$, lopussa $E_\text{k} = 25\,\text{J}$ ja $E_\text{p} = 0$; matka $s = 6{,}0\,\text{m}$
 **Kysytty:** kitkavoiman suuruus $F_\mu$ yksikössä $\text{N}$
 **Periaate:** Tukivoima on kohtisuorassa liikettä vastaan eikä tee työtä, joten muu voima on kitka. Energiaperiaatteen mukaan $E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$. Kitka osoittaa liikettä vastaan, joten sen työ on negatiivinen, $W = -F_\mu s$.
-**Kuvaajan lukeminen:** Vihreä palkki ulottuu asteikon $40\,\text{J}$:n viivalle ja sininen palkki $25\,\text{J}$:n viivalle. Alussa liike-energiaa ei ole, ja lopussa potentiaalienergiaa ei ole, joten kumpikin on nolla.
+**Kuvaajan lukeminen:** Vihreä palkki ulottuu asteikon $40\,\text{J}$:n viivalle ja oranssi palkki $25\,\text{J}$:n viivalle. Alussa liike-energiaa ei ole, ja lopussa potentiaalienergiaa ei ole, joten kumpikin on nolla.
 **Kaava:** Energiaperiaate: $E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$, joten $W$ on sama kuin $(E_\text{p} + E_\text{k}) - (E_{\text{p}0} + E_{\text{k}0})$. Kitka vastustaa liikettä, joten $W = -F_\mu s$. Siis $-F_\mu s$ on sama kuin $(E_\text{p} + E_\text{k}) - (E_{\text{p}0} + E_{\text{k}0})$, josta $F_\mu = \dfrac{(E_{\text{p}0} + E_{\text{k}0}) - (E_\text{p} + E_\text{k})}{s}$
 **Muunnokset:** $1\,\text{J} = 1\,\text{N}\cdot\text{m}$, joten jouleista ja metreistä tulee suoraan newtoneja.
 **Sijoitus:** $W = 25\,\text{J} - 40\,\text{J} = -15\,\text{J}$, ja $F_\mu = \dfrac{15\,\text{J}}{6{,}0\,\text{m}} = 2{,}5\,\text{N}$

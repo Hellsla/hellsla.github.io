@@ -286,7 +286,7 @@ The car would stop only at the starting height of $20\,\text{m}$.
 **Given:** the energies read from the figure: at the start $E_{\text{k}0} = 0$ and $E_{\text{p}0} = 40\,\text{J}$, at the end $E_\text{k} = 25\,\text{J}$ and $E_\text{p} = 0$; distance $s = 6.0\,\text{m}$
 **Find:** the magnitude of the friction force $F_\mu$ in $\text{N}$
 **Principle:** The normal force is perpendicular to the motion and does no work, so the other force is friction. By the energy principle $E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$. Friction points against the motion, so its work is negative, $W = -F_\mu s$.
-**Reading the graph:** The green bar reaches the $40\,\text{J}$ line of the scale and the blue bar the $25\,\text{J}$ line. At the start there is no kinetic energy and at the end there is no potential energy, so both are zero.
+**Reading the graph:** The green bar reaches the $40\,\text{J}$ line of the scale and the orange bar the $25\,\text{J}$ line. At the start there is no kinetic energy and at the end there is no potential energy, so both are zero.
 **Formula:** Work–energy principle: $E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$, so $W$ equals $(E_\text{p} + E_\text{k}) - (E_{\text{p}0} + E_{\text{k}0})$. The friction opposes the motion, so $W = -F_\mu s$. Hence $-F_\mu s$ equals $(E_\text{p} + E_\text{k}) - (E_{\text{p}0} + E_{\text{k}0})$, so $F_\mu = \dfrac{(E_{\text{p}0} + E_{\text{k}0}) - (E_\text{p} + E_\text{k})}{s}$
 **Conversions:** $1\,\text{J} = 1\,\text{N}\cdot\text{m}$, so joules and metres give newtons directly.
 **Substitution:** $W = 25\,\text{J} - 40\,\text{J} = -15\,\text{J}$, and $F_\mu = \dfrac{15\,\text{J}}{6.0\,\text{m}} = 2.5\,\text{N}$
