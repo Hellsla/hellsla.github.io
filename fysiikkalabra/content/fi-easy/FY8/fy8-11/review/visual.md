@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 319e390dcf7b7da6
+CONTENT-HASH: 254445a9b862e024
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] lesson.md, Ydinajatus — "Joskus protonit ja neutronit eivät muutu toisikseen. Silloin …" — "Joskus" sounds like chance — "Joissakin ydinreaktioissa protonit ja neutronit eivät muutu toisikseen. Silloin …".
+- [Minor] content/fi-easy/FY8/fy8-11/lesson.md — the changed paragraph is long for S2 readers — start a new paragraph before "Jos protonit ja neutronit eivät muutu toisikseen".
 
 ## Checked
-- batch delta review: contact-1 (sim, figures), stage-selita-390-1, fig-row-1280.
+- batch delta review: fig-1 to 8 and fig-11 and sim at 390 px, fig-row at 1280 px, stage-selita-390-1 and -2: reworded sentence renders, figures legible, nothing clipped.

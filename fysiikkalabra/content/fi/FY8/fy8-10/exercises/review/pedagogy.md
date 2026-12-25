@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 337114b42ff3d4df
-
-Round: 2
+CONTENT-HASH: 387b9b0ebea2ca19
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: "Selvästi kevyemmillä ja selvästi raskaammilla ytimillä" is consistent with nickel-62 as the maximum next to iron; the model answer still follows step by step.
+- Delta: the fy8-10-L2-07 wrong-option feedback now limits the energy cost to combining iron nuclei with each other or splitting them, matching the task's question and the model solution (reactions of iron with other nuclei may release energy); clear to the student.

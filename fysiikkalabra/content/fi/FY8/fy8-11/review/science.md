@@ -1,17 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: 157f227b8b673d26
+VERDICT: PASS
+CONTENT-HASH: 27dfd8534896421b
 
 ## Blocking
-- lesson.md:12 — class B: "Energiaa vapautuu aina, kun ydinreaktion tuotteiden nukleonit ovat tiukemmin sidottuja kuin lähtöaineiden." True only when protons and neutrons do not change into each other; the previous chapter (fy8-10 lines 236, 239, 355) states this. Counterexample: H-3 is more tightly bound than He-3, yet turning He-3 into H-3 needs energy — "Energiaa vapautuu, kun protonit ja neutronit eivät muutu toisikseen ja ydinreaktion tuotteiden nukleonit ovat tiukemmin sidottuja kuin lähtöaineiden." The sentence is old and passed earlier reviews.
 
 ## Polish
-- inquiry.json:215 — "luvulla 1,04" in every generation: the sim's counts (1437, 1987, 3264) follow it only on average (1480, 2191, 3243) — add "keskimäärin".
+- inquiry.json:215 (johtopaatos, model) — the count is said to be multiplied by 1,04 in every generation; the series (1437, 1987, 3264) follows this only on average (model 1480, 2191, 3243) — "keskimäärin luvulla 1,04".
 
 ## Checked
-- Read in full: lesson, inquiry, lesson-answers.py, exit ticket, sim.js.
-- Recomputed: U-235 fission 0,186022 u, 173,28 MeV; D–T fusion 17,59 MeV; 1 g U-235 2,56 · 10²¹ nuclei, 8,2 · 10¹⁰ J, 2,83 t coal.
-- Fusion plant 1,77 · 10²⁰ reactions/s, 1,48 mg/s; coal 12 000 t per day; 176 generations; 236 · 0,9 MeV = 212 MeV.
-- Sim run in the browser on the preview page: k 1,2, 1,0 and 0,8 at 0, 25 and 50 %; generation 20 gives 39387, 934 and 7; random scatter around N₀kᵍ is right.
-- Figures viewed at 390 px: binding energy curves, fission, chain reaction, reactor, fusion, masses, Onkalo.
-- Not verified: the Onkalo licence date and the plant dates.
+- The earlier Blocking item (lesson.md:12) is fixed: the sentence now has the condition "kun protonit ja neutronit eivät muutu toisikseen", as in the chapter before.
+- Lesson, inquiry, exit ticket, lesson-answers.py and sim.js read in full; one correct option in every choice task.
+- Recomputed with own formulas: 0,1860220 u, 173,28 MeV, 0,079 %; D–T 0,01888 u, 17,6 MeV; per nucleon 3,5 and 0,85 MeV.
+- 1 g of U-235: 2,56 · 10²¹ nuclei, 82 GJ, 2,8 t of coal; hook 11 900 t of coal a day; ITER 1,77 · 10²⁰ 1/s, 1,5 mg.
+- Chain series from lesson-answers.py: 39 387, 934, 7 and 1000, 1437, 1987, 3264. sim.js uses the same generator and probabilities; not run in a browser this round (the packet's sims check is ok).
+- Each experiment varies one parameter and locks the others.
+- Tarkista 2: the curve reads about 7,6 and 8,5 MeV; 212 MeV, and the tolerance fits the reading error.
+- All nine figures viewed at 390 px: numbers, nucleon and neutron counts and arrows agree with the text.
+- Not checked against sources: the Onkalo licence dates, the plant data and the 39 % share.
 - Hash the same at start and end.
