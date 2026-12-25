@@ -426,6 +426,12 @@ Exam questions are studied for patterns only (§7); every task is original, with
   that finds sentences already in the texts lists them in `docs/physics-phrases-known/<course>.tsv` (folder, file, rule,
   sentence), which CI lets pass until their correction deletes the row; any other hit fails (2026-11-15: heat-into,
   P1; liikekitka, P8).
+- **Finished text** (external review 2026-12-25, items 28–29): no task ids ("L2-01"), working notes ("tarkista
+  sanamuoto"), checker talk ("vastaus hyväksytään noin ±4 %"), empty steps written out ("Ei kuvaajaa") or visible
+  escapes; `scripts/internal_marks.py` (CI) fails a new one (known ones: `docs/internal-marks-known/`). A compound
+  broken in the wrong place in a table, card or title: add its joint to `scripts/hyphen_joints.txt`.
+- **The shown answer** is the part the task asks: write "Vastauslaatikkoon tulee kohdan c) tulos." and start the
+  answer step's parts "a) …", "c) …"; `scripts/answers_shown.py` (CI) fails a shown value that is not the checked one.
 
 ## 11. Figures in tasks and assessment (teacher's brief 2026-10-28, "kuvat löydettäviksi ja tehtäviin")
 - **Find before you draw.** `docs/figures/catalog.json` lists every figure of every course (built by `python
