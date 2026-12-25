@@ -299,7 +299,7 @@
         "koe-2",
         "koe-3"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miten heijastuskulma riippuu tulokulmasta, kun molemmat mitataan normaalista? Miten pulssi heijastuu kiinteästä ja vapaasta päästä? Miten aallon leviäminen raon takana riippuu raon leveydestä?",
+      "prompt": "Kirjoita taulukoidesi perusteella: miten heijastuskulma riippuu tulokulmasta, kun molemmat mitataan normaalista? Miten pulssi heijastuu kiinteästä ja vapaasta päästä? Miten aallon leviäminen raon takana riippuu raon leveydestä? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Heijastuskulma oli joka kerta yhtä suuri kuin tulokulma. Esimerkiksi kun $\\alpha = 30^\\circ$, niin $\\beta = 30^\\circ$, ja kun $\\alpha = 60^\\circ$, niin $\\beta = 60^\\circ$. Pinnasta mitattu kulma oli $90^\\circ - \\beta$. Siksi pinnasta mitattua kulmaa ei voi käyttää tulokulmana. Kiinteästä päästä pulssi palasi kääntyneenä, $y_\\text{h} = -3{,}0\\,\\text{cm}$. Vapaasta päästä pulssi palasi kääntymättä, $+3{,}0\\,\\text{cm}$. Aallonpituus oli $2{,}0\\,\\text{cm}$. Leviämiskulma kasvoi $8{,}7^\\circ$:sta $90^\\circ$:een, kun rako kapeni $8{,}0\\,\\text{cm}$:stä $1{,}0\\,\\text{cm}$:iin. Kun rako on alle noin puolet aallonpituudesta, aalto leviää koko alueelle raon taakse. Jo kun $b \\approx \\lambda$, leviäminen on suuri. Arvot ovat mallin laskemia.",
       "criteria": [
         "Totesin lukujen perusteella, että heijastuskulma on yhtä suuri kuin tulokulma, kun kulmat mitataan normaalista.",

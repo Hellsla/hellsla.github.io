@@ -240,7 +240,7 @@ The pitch is the same, because the fundamental frequency is $196\,\text{Hz}$ in 
 ## fy5-14-L1-10
 **Given:** the spectrum in the figure has five peaks; the frequencies of the peaks are read from the figure
 **Find:** the frequency of the seventh harmonic $f_7$ in hertz
-**Principle:** The peaks in the spectrum in the figure are evenly spaced, so they are at the frequencies of the harmonic series $f_n = n f_1$. The fundamental $f_1$ is the lowest frequency of the series, and the seventh harmonic is not in the figure, so it is calculated as a multiple of the fundamental.
+**Principle:** The peaks in the spectrum in the figure are evenly spaced, and the frequency of the lowest peak equals their spacing, so the peaks are at the frequencies of the harmonic series $f_n = n f_1$. The fundamental $f_1$ is the lowest frequency of the series, and the seventh harmonic is not in the figure, so it is calculated as a multiple of the fundamental.
 **Reading the figure:** The peaks are at $200\,\text{Hz}$, $400\,\text{Hz}$, $600\,\text{Hz}$, $800\,\text{Hz}$ and $1000\,\text{Hz}$. The lowest peak is at $200\,\text{Hz}$, so $f_1 = 200\,\text{Hz}$. The strongest peak $400\,\text{Hz}$ is the second harmonic, not the fundamental.
 **Formula:** $f_n = n f_1$
 **Conversions:** None are needed: the frequencies are read in hertz.

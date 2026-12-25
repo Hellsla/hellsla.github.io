@@ -157,10 +157,10 @@ The greater speed compensates for the longer distance exactly so that one cycle 
 **Principle:** For small swings $T = 2\pi\sqrt{\tfrac{l}{g}}$, so $T^2 = \tfrac{4\pi^2}{g}\,l$. The square of the period is directly proportional to the length, and the points $(l, T^2)$ lie on a line through the origin whose slope is $\tfrac{4\pi^2}{g}$. The line passes through the origin because the period of a pendulum of zero length is zero.
 **Reading the graph:** A suitable scale for the axes is $0$–$1.0\,\text{m}$ and $0$–$4.5\,\text{s}^2$. The squares of the periods are $0.81\,\text{s}^2$, $1.61\,\text{s}^2$, $2.40\,\text{s}^2$, $3.24\,\text{s}^2$ and $4.04\,\text{s}^2$. They lie on a rising line with points on both sides of it.
 
-The fitted line passes through the origin and, for example, through $(0.75\,\text{m};\ 3.03\,\text{s}^2)$, which is not a measured point. The slope is read from points of the fitted line that are far apart, not from adjacent measured points.
+The fitted line passes through the origin and, for example, through $(0.750\,\text{m};\ 3.03\,\text{s}^2)$, which is not a measured point. The slope is read from points of the fitted line that are far apart, not from adjacent measured points.
 **Formula:** $$\begin{aligned} a &= \dfrac{T^2}{l} \\ T^2 &= 4\pi^2\dfrac{l}{g} \\ a &= \dfrac{4\pi^2}{g} \\ g &= \dfrac{4\pi^2}{a} \end{aligned}$$
 **Conversions:** Not needed: the length is in metres and the time in seconds.
-**Substitution:** $a = \dfrac{3.03\,\text{s}^2}{0.75\,\text{m}} = 4.04\,\tfrac{\text{s}^2}{\text{m}}$ and $g = \dfrac{4\pi^2}{4.04\,\text{s}^2/\text{m}} = 9.772\,\text{m/s}^2$
+**Substitution:** $a = \dfrac{3.03\,\text{s}^2}{0.750\,\text{m}} = 4.04\,\tfrac{\text{s}^2}{\text{m}}$ and $g = \dfrac{4\pi^2}{4.04\,\text{s}^2/\text{m}} = 9.772\,\text{m/s}^2$
 **Answer:** $9.77\,\text{m/s}^2$, three significant figures as in the point read from the line; the measured points scatter only slightly around the line. Fitting by eye gives slightly different results, so a small variation is expected.
 **Reasonableness:** An acceleration of free fall of $9.81\,\text{m/s}^2$ would give the slope $\tfrac{4\pi^2}{9.81} = 4.02\,\text{s}^2/\text{m}$, which is close to the value read, $4.04\,\text{s}^2/\text{m}$. The result differs from the table value by about $0.4\,\%$. When the result is substituted into the formula for the period, a length of $0.60\,\text{m}$ gives $T = 2\pi\sqrt{0.60 : 9.772}\,\text{s} = 1.56\,\text{s}$, as in the table, $1.55\,\text{s}$.
 

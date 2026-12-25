@@ -407,7 +407,7 @@
         "koe-3",
         "koe-4"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: mitkä suureet muuttivat jousen ja kappaleen jaksonaikaa ja mitkä eivät? Entä heilurin jaksonaikaa? Kuinka moninkertaiseksi jaksonaika muuttui, kun massa tai pituus nelinkertaistui? Miksi massa vaikuttaa jousella mutta ei heilurilla?",
+      "prompt": "Kirjoita taulukoidesi perusteella: mitkä suureet muuttivat jousen ja kappaleen jaksonaikaa ja mitkä eivät? Entä heilurin jaksonaikaa? Kuinka moninkertaiseksi jaksonaika muuttui, kun massa tai pituus nelinkertaistui? Miksi massa vaikuttaa jousella mutta ei heilurilla? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia, ja yksi mallin oletus.",
       "model": "Jousen ja kappaleen jaksonaika pysyi arvossa $0{,}993\\,\\text{s}$, kun amplitudi kasvoi arvosta $0{,}05\\,\\text{m}$ arvoon $0{,}10\\,\\text{m}$. Suurin nopeus kaksinkertaistui ja energia nelinkertaistui. Kun massa nelinkertaistui arvosta $0{,}50\\,\\text{kg}$ arvoon $2{,}00\\,\\text{kg}$, jaksonaika kaksinkertaistui arvoon $1{,}99\\,\\text{s}$. Heilurin jaksonaika oli $2{,}01\\,\\text{s}$ kaikilla massoilla. Kun pituus nelinkertaistui arvosta $0{,}25\\,\\text{m}$ arvoon $1{,}00\\,\\text{m}$, jaksonaika kaksinkertaistui arvosta $1{,}00\\,\\text{s}$ arvoon $2{,}01\\,\\text{s}$. Jaksonaika on siis verrannollinen massan tai pituuden neliöjuureen. Jousella massa vaikuttaa, koska jousen voima ei kasva massan mukana. Heilurilla palauttava voima on osa painoa, ja se kasvaa massan mukana. Arvot ovat mallin laskemia, ilman kitkaa ja ilmanvastusta.",
       "criteria": [
         "Totesin luvuin, että amplitudi ei muuttanut jousen jaksonaikaa eikä massa heilurin jaksonaikaa.",

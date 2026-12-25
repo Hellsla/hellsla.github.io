@@ -256,7 +256,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Based on your tables, write: how do the forces acting on the boulders compare with each other? Why are the accelerations of the boulders different, and which boulder's acceleration stayed the same in experiment 1? How does the force change when the distance doubles or triples?",
+      "prompt": "Based on your tables, write: how do the forces acting on the boulders compare with each other? Why are the accelerations of the boulders different, and which boulder's acceleration stayed the same in experiment 1? How does the force change when the distance doubles or triples? Also say whether the numbers are model values or measured results.",
       "model": "In experiment 1 an equal force acted on both boulders every time: $83.4\\,\\mu\\text{N}$ when $m_2 = 2\\,\\text{t}$ and $250\\,\\mu\\text{N}$ when $m_2 = 6\\,\\text{t}$. The force grew in the same proportion as $m_2$. The acceleration $a = \\tfrac{F}{m}$ was greater for the lighter boulder. The acceleration of boulder 2 stayed the same, $41.7\\,\\text{nm/s}^2$, although its mass changed: when the mass grows, the force grows in the same proportion, so the acceleration of a body does not depend on its own mass. In experiment 2 the force fell to a quarter when the distance doubled ($742\\,\\mu\\text{N}$ and $185\\,\\mu\\text{N}$) and to a ninth when it tripled ($82.4\\,\\mu\\text{N}$). The product $F r^2$ stayed the same, so the force is inversely proportional to the square of the distance. The numbers are values calculated by the model.",
       "criteria": [
         "I state, based on the numbers, that the forces $F_1$ and $F_2$ are always equal.",

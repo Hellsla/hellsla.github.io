@@ -1,20 +1,17 @@
-VERDICT: PASS
-CONTENT-HASH: 6917da5071ec5213
+VERDICT: FAIL
+CONTENT-HASH: 42d312198e7ab744
 
 ## Blocking
+- exercises/solutions.md:223 (L1-10, Periaate) — **B**, missing condition: "piikit ovat tasavälein, joten ne ovat harmonisen sarjan taajuuksilla f_n = n f₁". Even spacing alone does not give this: peaks at 300, 500 and 700 Hz are evenly spaced, but their lowest is not the fundamental; the odd-only spectrum of L3-03 (147, 441, 735, 1029 Hz) is evenly spaced by 2f₁. Here it holds because the lowest peak (200 Hz) equals the spacing (200 Hz). — Write for example: "Kuvan spektrin piikit ovat tasavälein, ja alimman piikin taajuus on yhtä suuri kuin piikkien väli, joten piikit ovat harmonisen sarjan taajuuksilla $f_n = n f_1$."
 
 ## Polish
-- solutions.md:118 (L3-02) — the figure comes without a sentence of its own, and its 2 Hz rise is explained only in Järkevyys — add before it: "Kuvassa taajuus nousee kummassakin vaihtoehdossa 2 Hz."
-- solutions.md:114 (L3-02) — a string tightened from 436 Hz past 440 Hz to 446 Hz would also give 6 Hz; that the tightening is small rules it out — say so in one sentence.
+- exercises/solutions.md:118 (L3-02) — the figure still has no sentence of its own — add before it: "Kuvassa taajuus nousee kummassakin vaihtoehdossa 2 Hz."
 
 ## Checked
-- Full review: the whole packet was read, not only the changed figure.
-- All 18 numeric answers recomputed from the task data in one script with own formulas; every one is within its tolerance.
-- New figure huojunta-ratkaisu (L3-02), rendered from figures.py: 436 → 438 Hz leaves a difference of 2 Hz (beats slow down), 444 → 446 Hz gives 6 Hz (beats speed up); positions on the axis and both brackets are right.
-- The figure agrees with the solution: 440 + 4 = 444 Hz before, 446 Hz after, a rise of 2 Hz.
-- Beats: f_H = |f₁ − f₂| throughout; the direction is decided from a second observation where the task needs it.
-- Doppler: the moving-source formula has the right sign for approaching and receding (L1-04 353 Hz, L2-04 23 m/s, L2-05 30,4 m/s).
-- L3-04: v = 1540 · 2470 / (8,0 · 10⁶ + 2470) = 0,475 m/s, as keyed.
-- L2-09: 343/432 − 343/440 = 1,44 cm.
-- Choice items: one right option each, the feedback's physics is right.
+- Delta: only the packet's diff was judged, each change in the context of its whole task and solution; the rest of the set was not reviewed again.
+- L3-02: the added observation (the beats speed up at once, without slowing first) rules out 436 Hz → 446 Hz through 440 Hz, so 444 Hz is now the only answer. Task and solution say the same; my earlier remark on this is settled.
+- L1-11: 343,4 / 2000 = 0,1717 m; 1,7 is below √10 ≈ 3,2, so 10⁻¹ m. "Pillistä lähtee ääni" changes no physics.
+- L2-01: 262 − 15/5,0 = 259 Hz; the reason for whole hertz is unchanged and right.
+- L2-06: 1309/5 = 261,8 Hz → 262 Hz; "kokonaisina hertseinä" fits the table, which also has four-figure values. Limiting the harmonic series to flute and violin is right.
+- L1-10: the answer 7 · 200 Hz = 1400 Hz is right; only the reason is incomplete.
 - Hash the same at the start and the end.

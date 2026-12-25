@@ -220,7 +220,7 @@ Esimerkiksi kolmannen amplitudi on $0{,}30$ ja kuudennen $0{,}09$. Runsaat yläs
 ## fy5-14-L1-10
 **Annettu:** kuvan spektrissä on viisi piikkiä. Piikkien taajuudet luetaan kuvasta.
 **Kysytty:** seitsemännen harmonisen taajuus $f_7$ hertseinä
-**Periaate:** Piikit ovat perustaajuuden monikerroilla: $f_n = n f_1$. Perustaajuus $f_1$ on alin piikki. Kuvassa ei ole seitsemättä harmonista. Se lasketaan perustaajuuden monikertana.
+**Periaate:** Piikit ovat tasavälein, ja alimman piikin taajuus on sama kuin piikkien väli. Siksi piikit ovat perustaajuuden monikerroilla: $f_n = n f_1$. Perustaajuus $f_1$ on alin piikki. Kuvassa ei ole seitsemättä harmonista. Se lasketaan perustaajuuden monikertana.
 **Kuvaajan lukeminen:** Piikit ovat taajuuksilla $200\,\text{Hz}$, $400\,\text{Hz}$, $600\,\text{Hz}$, $800\,\text{Hz}$ ja $1000\,\text{Hz}$. Alin piikki on kohdassa $200\,\text{Hz}$. Siis $f_1 = 200\,\text{Hz}$. Voimakkain piikki $400\,\text{Hz}$ on toinen harmoninen. Se ei ole perustaajuus.
 **Kaava:** $f_n = n f_1$
 **Muunnokset:** Niitä ei tarvita. Taajuudet luetaan hertseinä.

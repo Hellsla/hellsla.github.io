@@ -299,7 +299,7 @@
         "koe-2",
         "koe-3"
       ],
-      "prompt": "Write on the basis of your tables: how does the angle of reflection depend on the angle of incidence when both are measured from the normal? How is a pulse reflected from a fixed and from a free end? How does the spreading of a wave behind a slit depend on the width of the slit?",
+      "prompt": "Write on the basis of your tables: how does the angle of reflection depend on the angle of incidence when both are measured from the normal? How is a pulse reflected from a fixed and from a free end? How does the spreading of a wave behind a slit depend on the width of the slit? Also say whether the numbers are model values or measured results.",
       "model": "The angle of reflection was equal to the angle of incidence every time, for example $\\alpha = 30^\\circ$ and $\\beta = 30^\\circ$ as well as $\\alpha = 60^\\circ$ and $\\beta = 60^\\circ$. The angle measured from the surface was $90^\\circ - \\beta$, so the angle measured from the surface cannot be used as the angle of incidence. From the fixed end the pulse returned inverted, $y_\\text{r} = -3.0\\,\\text{cm}$, and from the free end not inverted, $+3.0\\,\\text{cm}$. When the wavelength was $2.0\\,\\text{cm}$, the spreading angle grew from $8.7^\\circ$ to $90^\\circ$ as the slit narrowed from $8.0\\,\\text{cm}$ to $1.0\\,\\text{cm}$: when the slit is less than about half the wavelength wide, the wave spreads over the whole area behind the slit, and already when $b \\approx \\lambda$, the spreading is large. The values are calculated by the model.",
       "criteria": [
         "On the basis of the numbers I stated that the angle of reflection is equal to the angle of incidence when the angles are measured from the normal.",

@@ -1,22 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 9fa7ec3c62b83341
+CONTENT-HASH: e7d8a0d608f7edfc
 
 ## Blocking
 
-(none)
+None.
 
 ## Polish
-- inquiry.json (`simulaatio.howto`) — the text says the ball at the foot of the plumb line is red when the common centre of mass is not between the supports. sim.js `situation()` draws the line and the ball only when `!M.tip`, so the ball is never red: at x₂ = 3,0 m, x_k = 3,8 m, 40 kg the line, the ball and the label x_pp are gone (seen in the preview). The physics is right and x_pp stays in the readout and the table — fix: draw the red ball in the tipped state too, or say that the line disappears when the plank tips.
-- lesson-answers.py (error task comment) — "supports 0,5 m and 3,0 m" is the task's 1,5 m and 1,0 m from the middle; saying both would help the next checker.
+- inquiry.json:349 (siirto, Järkevyys) — "lähes kaksi kertaa hyppääjän paino, koska hyppääjän varsi on yli puolitoistakertainen" explains only a factor 1,67; the actual 1,83 also needs the board's weight moment (147 Nm) — add "ja lisäksi laudan oma paino kiertää lautaa samaan suuntaan".
+- lesson.md:12 — "viivaimeen vaikuttaa … kaksi … voimaa": weight and the table's support force also act and cancel; only the aria-label says that the ruler lies on a table seen from above — add "pöydän pinnan suunnassa".
+- figures.py:459 (opt-equal, opt-moved, opt-far, opt-both) — the arrow of G starts at the plank's lower face, not at the marked centre of mass, although the lesson teaches that weight starts from the centre of mass — start it at y = 115.
 
 ## Checked
-- Read: the whole packet (lines 1–1212: lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, guardrails) and docs/force-diagrams.md (the tool cut its middle; the reviewer checklist was read in full).
-- Recomputed with my own two-support function: log 196,2 / 392,4 N; diving board 1079,1 N and N = 1962 N; seesaw 294,3 N; every listed mistake value (981, 883, 1962, 188, 235).
-- Experiment 1: 98,1/98,1, 78,5/117,7 and 49,1/147,2 N. Experiment 2: N₁ = 47,1 N at 3,2 m, 0 at 3,5 m with x_pp = 3,0 m, negative after it. All agree with the feedback and the conclusion.
-- Both experiments lock everything but the varied parameter, and simState gives N1, N2, xpp and kaatuu.
-- Tipping figure: tan 30° = 0,577 against b/h = 1,0 and 0,375; the drawn plumb lines land inside and outside the base.
-- Force diagrams (plank, log, board, seesaw, four options, the faulty one): only forces on the plank, right directions, N on the outline, lengths to scale; the faulty one has the single intended error.
-- Bolt force: downwards, checked about the support and about the bolt.
-- Component method F sin α · r equals F · r sin α; the figure's parallel component passes through the hinge.
-- Every choice has exactly one right option; the distractors' feedback is right.
-- Simulation run in the preview: tipped state, readout and x_pp = 3,20 m correct.
+- Recomputed separately: worked example 588,6 / 392,4 / 196,2 N; diving board 1079,1 N and N = 1962 N; seesaw 294,3 N; all agree.
+- Mistake values: 1962, 981, 883; 188, 235; each matches its described error. Kertaus 40 Nm and 62,5 Nm.
+- Koe 1: 98,1/98,1, 78,5/117,7 and 49,1/147,2 N. Koe 2: N1 = 47,1 N at 3,2 m, 0 at 3,5 m (x_pp 3,00 m), negative at 3,6 m; feedback and model answer agree.
+- Simulation formula swept over every slider setting and box mass: tipping agrees with x_pp outside the supports, the dot's colour agrees, rounded moments differ from zero by at most 1 Nm as stated.
+- Simulation run in the browser at five settings: simState, readout, force diagram, limit and tipping over both supports correct.
+- Experiments lock every parameter except the varied one; the measured keys exist in simState.
+- Choice items: exactly one correct option each, wrong options really wrong, feedback right.
+- Force diagrams (lankku, hirsi, virhe, lauta-voimat, keinu-voimat): object, forces, directions and lengths right; virhe holds only its intended error; components dashed and not double-counted.
+- Tipping figure to scale: b/h = 1,0 and 0,375 against tan 30° = 0,577; sliding excluded by stated friction.
+- Definitions, conditions (rest, other forces, any moment point), summary, exit ticket and scope consistent; no rotational dynamics.

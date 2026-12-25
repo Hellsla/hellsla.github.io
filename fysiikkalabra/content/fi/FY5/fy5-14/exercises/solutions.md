@@ -220,7 +220,7 @@ Sillan lähellä kaikki harmoniset syntyvät, esimerkiksi kolmannen amplitudi on
 ## fy5-14-L1-10
 **Annettu:** kuvan spektrissä on viisi piikkiä; piikkien taajuudet luetaan kuvasta
 **Kysytty:** seitsemännen harmonisen taajuus $f_7$ hertseinä
-**Periaate:** Kuvan spektrin piikit ovat tasavälein, joten ne ovat harmonisen sarjan taajuuksilla $f_n = n f_1$. Perustaajuus $f_1$ on sarjan alin taajuus, ja kuvassa ei näy seitsemättä harmonista, joten se lasketaan perustaajuuden monikertana.
+**Periaate:** Kuvan spektrin piikit ovat tasavälein, ja alimman piikin taajuus on yhtä suuri kuin piikkien väli, joten piikit ovat harmonisen sarjan taajuuksilla $f_n = n f_1$. Perustaajuus $f_1$ on sarjan alin taajuus, ja kuvassa ei näy seitsemättä harmonista, joten se lasketaan perustaajuuden monikertana.
 **Kuvaajan lukeminen:** Piikit ovat taajuuksilla $200\,\text{Hz}$, $400\,\text{Hz}$, $600\,\text{Hz}$, $800\,\text{Hz}$ ja $1000\,\text{Hz}$. Alin piikki on kohdassa $200\,\text{Hz}$, joten $f_1 = 200\,\text{Hz}$. Voimakkain piikki $400\,\text{Hz}$ on toinen harmoninen, ei perustaajuus.
 **Kaava:** $f_n = n f_1$
 **Muunnokset:** Ei tarvita: taajuudet luetaan hertseinä.

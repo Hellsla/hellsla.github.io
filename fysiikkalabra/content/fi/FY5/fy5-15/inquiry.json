@@ -216,7 +216,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: kuinka moninkertaiseksi intensiteetti muuttui ja kuinka monta desibeliä taso muuttui, kun etäisyys kaksinkertaistui? Entä kun kaiuttimien määrä kaksinkertaistui tai kymmenkertaistui? Miksi taso ei muutu samassa suhteessa kuin intensiteetti?",
+      "prompt": "Kirjoita taulukoidesi perusteella: kuinka moninkertaiseksi intensiteetti muuttui ja kuinka monta desibeliä taso muuttui, kun etäisyys kaksinkertaistui? Entä kun kaiuttimien määrä kaksinkertaistui tai kymmenkertaistui? Miksi taso ei muutu samassa suhteessa kuin intensiteetti? Mainitse myös yksi mallin oletus.",
       "model": "Kun etäisyys kaksinkertaistui, intensiteetti putosi neljäsosaan, esimerkiksi $0{,}995\\,\\text{mW/m}^2$:sta $0{,}249\\,\\text{mW/m}^2$:iin, koska sama teho jakautui nelinkertaiselle pallopinnalle. Taso pieneni silti vain noin $6\\,\\text{dB}$, $90{,}0\\,\\text{dB}$:sta $84{,}0\\,\\text{dB}$:iin. Kun kaiuttimia oli kaksi, intensiteetti kaksinkertaistui ja taso nousi noin $3\\,\\text{dB}$, $93{,}0\\,\\text{dB}$:iin; kymmenellä kaiuttimella intensiteetti kymmenkertaistui ja taso nousi $10\\,\\text{dB}$, $100{,}0\\,\\text{dB}$:iin. Desibeliasteikko on logaritminen: sama intensiteettien suhde muuttaa tasoa aina saman määrän desibelejä. Arvot ovat mallin laskemia: mallissa ääni ei heijastu eikä vaimene.",
       "criteria": [
         "Kerroin intensiteettien suhteet: neljäsosa kaksinkertaisella etäisyydellä, kaksin- ja kymmenkertainen kaiuttimia lisättäessä.",

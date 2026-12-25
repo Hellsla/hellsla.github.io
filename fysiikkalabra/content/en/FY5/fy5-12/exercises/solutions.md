@@ -119,7 +119,7 @@ Since $14.0\,\text{Hz}$ is the next destructive frequency, exactly one more wave
 **Formula:** $$\begin{aligned} \lambda &= \dfrac{v}{f} \\ \dfrac{\Delta s}{\lambda_1} &= n + \tfrac{1}{2} \\ \dfrac{\Delta s}{\lambda_2} &= n + \tfrac{3}{2} \\ \dfrac{\Delta s}{\lambda_2} - \dfrac{\Delta s}{\lambda_1} &= 1 \\ \dfrac{\Delta s\,f_2}{v} - \dfrac{\Delta s\,f_1}{v} &= 1 \\ \Delta s &= \dfrac{v}{f_2 - f_1} \end{aligned}$$
 **Conversions:** None needed: the speed is in $\text{cm/s}$, so the wavelengths and the path difference come out in centimetres.
 **Substitution:** $\Delta s = \dfrac{24\,\text{cm/s}}{14.0\,\text{Hz} - 10.0\,\text{Hz}} = \dfrac{24\,\text{cm/s}}{4.0\,\text{Hz}} = 6.0\,\text{cm}$. For the check, the wavelengths: $\lambda_1 = \dfrac{24\,\text{cm/s}}{10.0\,\text{Hz}} = 2.4\,\text{cm}$ and $\lambda_2 = \dfrac{24\,\text{cm/s}}{14.0\,\text{Hz}} = 1.714\,\text{cm}$
-**Answer:** $6.0\,\text{cm}$, two significant figures like the frequencies $10.0\,\text{Hz}$ and $14.0\,\text{Hz}$ and the speed $24\,\text{cm/s}$.
+**Answer:** $6.0\,\text{cm}$, two significant figures like the speed $24\,\text{cm/s}$ and the difference of the frequencies $4.0\,\text{Hz}$.
 **Reasonableness:** Check at both frequencies: $\tfrac{6.0\,\text{cm}}{2.4\,\text{cm}} = 2.5$ and $\tfrac{6.0\,\text{cm}}{1.714\,\text{cm}} = 3.5$, each a half, so the water is at rest. In between, for example at the frequency $12\,\text{Hz}$, the wavelength is $2.0\,\text{cm}$ and the ratio $3.0$, so the point vibrates strongly and is not at rest, as the word *next* requires: there is no other rest frequency in between.
 
 ## fy5-12-L3-03

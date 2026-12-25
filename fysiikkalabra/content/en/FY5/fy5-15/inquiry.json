@@ -216,7 +216,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Based on your tables, write: by what factor did the intensity change and by how many decibels did the level change when the distance doubled? What about when the number of loudspeakers doubled or increased tenfold? Why does the level not change in the same proportion as the intensity?",
+      "prompt": "Based on your tables, write: by what factor did the intensity change and by how many decibels did the level change when the distance doubled? What about when the number of loudspeakers doubled or increased tenfold? Why does the level not change in the same proportion as the intensity? Also name one assumption of the model.",
       "model": "When the distance doubled, the intensity fell to a quarter, for example from $0.995\\,\\text{mW/m}^2$ to $0.249\\,\\text{mW/m}^2$, because the same power was spread over a spherical surface four times as large. Even so, the level decreased by only about $6\\,\\text{dB}$, from $90.0\\,\\text{dB}$ to $84.0\\,\\text{dB}$. With two loudspeakers the intensity doubled and the level rose by about $3\\,\\text{dB}$, to $93.0\\,\\text{dB}$; with ten loudspeakers the intensity increased tenfold and the level rose by $10\\,\\text{dB}$, to $100.0\\,\\text{dB}$. The decibel scale is logarithmic: the same ratio of intensities always changes the level by the same number of decibels. The values are calculated by the model: in the model the sound is not reflected or absorbed.",
       "criteria": [
         "I stated the ratios of the intensities: a quarter at twice the distance, and double and tenfold when adding loudspeakers.",

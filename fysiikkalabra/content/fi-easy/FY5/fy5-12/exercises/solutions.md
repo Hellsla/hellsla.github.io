@@ -109,7 +109,7 @@ Kuvassa polku on $4{,}0\,\text{m}$ kaiuttimien edessä. Hiljaisten kohtien lukum
 **Kaava:** $$\begin{aligned} \lambda &= \dfrac{v}{f} \\ \dfrac{\Delta s}{\lambda_1} &= n + \tfrac{1}{2} \\ \dfrac{\Delta s}{\lambda_2} &= n + \tfrac{3}{2} \\ \dfrac{\Delta s}{\lambda_2} - \dfrac{\Delta s}{\lambda_1} &= 1 \\ \dfrac{\Delta s\,f_2}{v} - \dfrac{\Delta s\,f_1}{v} &= 1 \\ \Delta s &= \dfrac{v}{f_2 - f_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Nopeus on yksikössä $\text{cm/s}$, joten aallonpituudet ja matkaero saadaan senttimetreinä.
 **Sijoitus:** $\Delta s = \dfrac{24\,\text{cm/s}}{14{,}0\,\text{Hz} - 10{,}0\,\text{Hz}} = \dfrac{24\,\text{cm/s}}{4{,}0\,\text{Hz}} = 6{,}0\,\text{cm}$. Tarkistusta varten aallonpituudet ovat $\lambda_1 = \dfrac{24\,\text{cm/s}}{10{,}0\,\text{Hz}} = 2{,}4\,\text{cm}$ ja $\lambda_2 = \dfrac{24\,\text{cm/s}}{14{,}0\,\text{Hz}} = 1{,}714\,\text{cm}$.
-**Vastaus:** $6{,}0\,\text{cm}$. Vastauksessa on kaksi merkitsevää numeroa kuten taajuuksissa $10{,}0\,\text{Hz}$ ja $14{,}0\,\text{Hz}$ ja nopeudessa $24\,\text{cm/s}$.
+**Vastaus:** $6{,}0\,\text{cm}$. Vastauksessa on kaksi merkitsevää numeroa kuten nopeudessa $24\,\text{cm/s}$ ja taajuuksien erotuksessa $4{,}0\,\text{Hz}$.
 **Järkevyys:** Tarkistus molemmilla taajuuksilla: $\tfrac{6{,}0\,\text{cm}}{2{,}4\,\text{cm}} = 2{,}5$ ja $\tfrac{6{,}0\,\text{cm}}{1{,}714\,\text{cm}} = 3{,}5$. Kumpikin on puolikas, joten vesi on levossa. Välissä, esimerkiksi taajuudella $12\,\text{Hz}$, aallonpituus on $2{,}0\,\text{cm}$ ja suhde on $3{,}0$. Silloin piste värähtelee voimakkaasti eikä ole levossa. Näin kuuluu olla: tehtävän sana *seuraavan* tarkoittaa, että välissä ei ole toista lepotaajuutta.
 
 ## fy5-12-L3-03

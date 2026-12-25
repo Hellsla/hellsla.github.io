@@ -1,18 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 1fdc5783415d5536
+VERDICT: FAIL
+CONTENT-HASH: 22e530fcc46a501b
 
 ## Blocking
+- solutions.md:112 (L3-02, Vastaus) — **A**: "kaksi merkitsevää numeroa kuten taajuuksissa 10,0 Hz ja 14,0 Hz ja nopeudessa 24 cm/s" is false after the change: 10,0 Hz and 14,0 Hz have three significant figures (a decimal number's trailing zeros count). The limiting data are the speed and the frequency difference — fix: "kaksi merkitsevää numeroa kuten nopeudessa 24 cm/s ja taajuuksien erotuksessa 4,0 Hz".
 
 ## Polish
 
 ## Checked
-- Full review: the whole packet was read, not only the changed figure.
-- All 19 numeric answers recomputed from the task data in one script with own formulas; every one is within its tolerance.
-- New figure matkaero-ratkaisu (L3-01), rendered from figures.py: for d = 3,0 m, λ = 1,0 m and a path 4,0 m away, Δs = 0,5, 1,5 and 2,5 m at x = ±0,72, ±2,43 and ±6,16 m; the red points are there, six in all.
-- The curve stays below the dotted line d = 3,0 m (2,8 m at x = 10 m), which is why 3,5 m is impossible.
-- The intro's claim is right: the number of quiet points does not depend on the distance of a path parallel to the loudspeaker line, only their places do.
-- L3-05: path differences 0,1994 m and 0,5994 m, ratio 3,0, so n = 0 and n = 1; f = 853 Hz and 851 Hz, key 850 Hz.
-- L2-09 and L3-06: the grid distances give 6,5 m − 6,0 m = 0,50 m and f = 340 Hz.
-- Conditions Δs = nλ and Δs = (n + ½)λ are used for sources in phase.
-- Choice items: one right option each, the feedback's physics is right.
-- Hash the same at the start and the end.
+- Delta review, round 1: only the diff since 1fdc5783415d5536 was judged.
+- L3-02: Δs = 24/(14,0 − 10,0) = 6,0 cm; ratios 2,5 and 3,5, and 3,0 at 12 Hz; there is no other rest frequency between them, as the new sentence says. The key 6.0 is unchanged.
+- L2-05: the signed path difference d − 2x changes by one wavelength between neighbouring minima, also across the midpoint, where |d − 2x| does not; the correction is right. Δx = 0,250 m, f = 680 Hz; the difference 1,25 m has three figures.
+- L3-05: s₁ = 4,2122 m, s₂ = 4,0128 m, Δs = 0,1994 m, f = 852,6 Hz; at the second point 5,3217 m, 4,7223 m, 0,5994 m, 850,9 Hz. The printed distances now give the printed differences.
+- L3-05: "kasvaa koko ajan" is right; the growth is not uniform.
+- answers.py: only a comment changed.
+- Hash 22e530fcc46a501b at the start and the end.
