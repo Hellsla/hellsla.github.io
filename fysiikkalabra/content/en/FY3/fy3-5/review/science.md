@@ -1,23 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d41a7e302ca90400
+CONTENT-HASH: 7473555bb3979dad
 
 ## Blocking
 
 ## Polish
-- inquiry.json:365 — check-c2, last option's feedback: temperature 'measures' the particles' mean kinetic energy, said of a stone and water; the theory says this only of a gas — say it describes the strength of the particles' thermal motion.
-- inquiry.json:92 — pred-2, option 2: 'The number of pushes' means the hits on the piston; there is one push — name the hits.
-- inquiry.json:293 — siirto: the outside air also pushes the piston in (about 0.4–0.8 J for a 0.5–1 cm² piston, against 6.0 J). The task excludes friction only — add that the work of the outside air is ignored (C, suits the level).
-- inquiry.json:117 — calc: C in ΔT = W/C is never named — name it (0.359 J/K).
-- lesson.md:14, 131 — 'amount of substance' is the mole quantity in English — 'amount of matter'.
+- inquiry.json:117 — calc says the fast piston is 'about $3.5$ times slower', the conclusion's model answer (line 228) 'about a quarter' of the particle speed. Both are fair roundings (measured ratio 3.6 at the start, 4.0 averaged over the stroke), but they read as two values — 'about $4$ times slower' in calc.
+- inquiry.json:117 — calc: C in ΔT = W/C is still not named — name it (0.359 J/K).
 
 ## Checked
-- Recomputed: recap 9.0 J; worked example 110 J; expansion -30 J; error task 160 J; siirto 5.4 J (mistakes 6.6, 599.4); check-2 25 J (235, 5); exit ticket 180 J.
-- sim.js run in Node, p5 stubbed: insulated slow W = ΔU = 13.1 J, 36.6 K, 330 K; fast 19.1 J, 53.1 K; conducting slow W 12.4 J, Q -12.4 J, 293 K, 1.33 p0. ΔU = Q + W to rounding error. Quoted values agree.
-- New slow-piston sentence (B 1052) holds: over random starts mean W is 13.2 J at the model's slow speed, 12.95 J at a quarter of it; quasi-static 12.8 J. Middle 90 % of slow pushes 11.7–14.6 J, so 'about 11–15 J' is fair.
-- Speed ratios 1/53 and 1/3.5 of the mean speed (1/4 of the rms speed): 'about a quarter' fits.
-- koe-2 varies only the walls, koe-1 only the piston speed; the measured keys exist in simState; reveals point to the right experiment.
-- One correct option in each choice item; distractor feedback right.
-- First law carries its kinetic/potential energy condition in theory and formula section; heat is a transfer throughout.
-- Two-ways figure and the simulation viewed in English; energy balance and work sign viewed in the Finnish captures (same pictures; labels read in the source): arrows and signs right.
-- Every number in inquiry.json and exit-ticket.json equals the Finnish one (script); this version's text read in full.
+- Delta judged: pred-2 option now names the hits; its feedback (more hits, smaller gain per hit) is right.
+- Fire piston: the outside air's work is now excluded in both the task and the solution's given data; 75 N · 0.080 m − 0.60 J = 5.4 J, mistakes 6.6 and 599.4 unchanged.
+- check-c2 feedback: temperature as mean kinetic energy is now limited to a gas, as in the theory.
+- sim.js run in Node (p5 stubbed): insulated slow W 13.1 J, ΔT 36.6 K; fast 19.1 J, 53.1 K; conducting slow after settling W 12.4 J, Q −12.4 J, 293 K, 1.33 p0. Quoted values agree.
+- Mean particle speed / piston speed: slow 54.5 at the start, 56.2 over the stroke; fast 3.63 and 3.98; rms at the start 60 and 4.0.
+- Every number in inquiry.json and exit-ticket.json equals the Finnish one (script).
 - Hash the same at the start and the end.
