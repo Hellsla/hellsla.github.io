@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: fceaef7a66eca0e9
+CONTENT-HASH: 22f1470a425431d4
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] inquiry.json exp-1 intro / sim graph — "piste muuttuu renkaaksi" relies on a very small difference at 390 px (solid dot versus small ring, both inside a dark circle) — also name the readout "laatikko liukuu", or enlarge the ring.
-- [Minor] sim boxes (untouched) — "Mallin oletukset ja selitys" sits above a separate "Mallin oletukset" — rename or merge.
+- [Minor] lesson.md "Paino": "tasa-aineisella" and "mallisuorakulmiossa" are hard for S2 readers — "Jos kappale on tasa-aineinen (sama aine joka kohdassa) ja symmetrinen, painopiste on keskellä."
+- [Minor] lesson.md: "Ylös liukuessa kitka osoittaa alas rinnettä" uses a compressed form — "Kun kappale liukuu ylös, kitka osoittaa rinnettä alas. Kun se liukuu alas, kitka osoittaa rinnettä ylös."
+- [Minor] sim note and howto: "Rengas tarkoittaa liukumista" (the current-angle marker is ringed even at rest) — "Kuvaajan punainen rengas tarkoittaa liukumista"; "Normaali on puolet hitaampi" — "Normaali näyttää liikkeen puolet hitaampana."
 
 ## Checked
-- Delta, fresh captures: contact-1 (figures 13–16, the replaced "Valitse" pictures, at about 274 px), contact-2, contact-5.
-- stage-tutki-390-1 and -2 (new exp-1 intro), exp-exp-2-390-1 (ring while sliding, enlarged crop).
-- example-390-2 ("yksikköineen", layout intact), open-tarkista-1280-3 (22° solution and diagram).
-- The "lepokitka" walking answer was not opened on screen (collapsed; one word, judged from the diff). Wrong-answer feedback not captured.
+- batch delta review: sim-390, own sliding-state captures at 390 and 1280 px (velocity arrow inside the picture at 1280), all figures at 390 px, fig-row-1280, own 390 px crops of the Paino and sliding-friction paragraphs, howto, "Suunnittele oma koe", johtopäätös, spring-scale solution and the rope task's model answer.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

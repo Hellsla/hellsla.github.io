@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 98e4ab8771124528
+CONTENT-HASH: cc6232ce53b718a1
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] lesson.md: "Siitä kerrotaan FY5:n gravitaatiossa" is clumsy for S2 readers — "Asiaa opiskellaan lisää moduulissa FY5, jossa käsitellään gravitaatiota."
+- [Minor] inquiry.json howto: "Normaali on puolet hitaampi" is ambiguous — "Normaali näyttää liikkeen puolet hitaampana."
 
 ## Checked
-- Delta: opening-question feedback, 60 km/h transfer task (hints, solution, mistake feedback).
-- Own 390 px captures of the opening feedback, the whole transfer card and the split mistake feedback: the unit and period show in full, nothing clipped, no overflow or KaTeX errors.
+- batch delta review: sim-390, sim-t100-1280 (bars above the ramp, as the howto says), all figures at 390 px (darker orange labels legible), fig-row-1280, own 390 px crops of the pause question, E_p paragraph, feedback, howto, calc text and johtopäätös prompt.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

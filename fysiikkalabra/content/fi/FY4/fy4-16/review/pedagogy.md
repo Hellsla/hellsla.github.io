@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: afede91828fa1921
+CONTENT-HASH: b9bb10d7ec1ada62
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json (johtopaatos) — the prompt asks whether the numbers are model values or measurements, but the lift graph is invented example data and the criterion and model answer label only the table. — Add to the model answer "kuvaajan luvut ovat keksittyä esimerkkiaineistoa, eivät mittauksia".
-- lesson.md (Tiivistelmä) — "kun rata on suorista osuuksista" is stiff. — "kun rata koostuu suorista osuuksista".
+None.
 
 ## Checked
-batch delta review: the conclusion prompt, the energy solution with absolute values and the summary conditions; figures 4 and 5 captures are legible.
+- Delta: the conclusion prompt and its fourth criterion now both ask only about the table's numbers, matching the table (source "model"); the earlier mismatch is resolved.
+- The model answer ("Mallin arvoissa $x_1 + x_2$ ...") meets that criterion, and the graph is already labelled invented example data where it is shown.
+- The prompt's Finnish is correct; no premature disclosure or added workload.

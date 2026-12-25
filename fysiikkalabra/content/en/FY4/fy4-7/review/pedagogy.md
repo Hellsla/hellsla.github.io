@@ -1,22 +1,22 @@
-VERDICT: PASS
-CONTENT-HASH: c8488d1ba3ab19a8
+VERDICT: FAIL
+CONTENT-HASH: e4ea3a374b39d3fd
 
 ## Blocking
-(none)
+- content/en/FY4/fy4-7/inquiry.json (hook, pr-nousu) — The retrieval answer is on screen before the student acts. The hook says that at 3.0 m/s the skateboarder "rises to a height of about 0.46 m", and the question directly below asks how high she rises when leaving upwards at 3.0 m/s, with 0.46 m as an option (capture stage-herata-390). The student can just copy it. — Give the retrieval item another speed, e.g. 4.0 m/s: correct 0.82 m; distractors 1.6 m (v²/g), 0.41 m (the number v/g) and 0.20 m (v/2g). Update all four feedbacks (time of rise 0.41 s) and lesson-answers.py, and make the same change in every language.
 
 ## Polish
-- content/en/FY4/fy4-7/inquiry.json:32 — prediction 1 is nearly decided beforehand: the hook gives "double speed, four times as high" and this feedback derives h = v²/2g — give only the time, average velocity and number here and leave the symbolic square to the experiments.
-- content/en/FY4/fy4-7/lesson.md:78 — the derivation of E_k (vertical throw, graph area, ramp with sin α, energy) is one dense paragraph — split it into three short numbered steps.
-- content/en/FY4/fy4-7/lesson.md:78 — "9.81 m/s every second" is not tied to g before t = v/g — add "that is, by g times one second".
-- content/en/FY4/fy4-7/lesson.md:188 — the roller-coaster caption teaches nothing — "At the top of the loop the car has both potential and kinetic energy; on the way down potential energy changes into kinetic energy."
-- assets/sims/fy4/fy4-7/sim.js:51 — the one-line colour legend folds into a box titled "Assumptions of the model and explanation" beside the lesson's "Assumptions of the model" — show the legend unfolded (15 words or fewer) or drop it.
+- content/en/FY4/fy4-7/lesson.md:78 — The E_k derivation is one paragraph of well over 120 words with many inline fractions. — Split it at "On a frictionless ramp" and put h = v²/2g on its own display row.
+- content/en/FY4/fy4-7/lesson.md:20 — "Kinetic energy grows with the square of the speed" opens with a paragraph of about 135 words. — Start a new paragraph at "At double the speed".
+- lang/en.json sims.fy4-7 — The simulation has its own box "Assumptions of the model and explanation", which holds only a colour legend, directly above the standard box "Assumptions of the model". — Rename it (e.g. "Colours and arrows") or move the legend into "How to use".
+- assets/sims/fy4/fy4-7/sim.js — At 390 px the h_max label is drawn over the cart and crowds the angle label (capture sim-t50-390). — Place the label near the h axis, above the dashed line.
 
 ## Checked
-- Full reading (not a delta): lesson.md, inquiry.json, exit-ticket.json, meta.json, figure descriptions; contact sheets 1–5.
-- Slot goals met: E_k, E_p, E_mech, zero level, conservative force beyond gravity (spring, electric).
-- Experiments 1–3 each vary one quantity with the others locked and can refute the predictions or isolate friction; conclusion criteria are observable.
-- Worked example is staged; error item and transfer task give diagnostic feedback and progressive hints.
-- Check 2 needs its graph, legible at 390 px; its description gives the points without the mass; the theory graph (1.0 kg) does not give it away.
-- Checks and exit ticket use misconception-based items.
-- Simulation labels and controls usable at 390 and 1280 px.
-- Exercise set not judged (separate review).
+- The slot goals are covered: E_k, E_p, mechanical energy, spring potential energy and conservative forces; prerequisites are enough.
+- The opening question is answered in the theory, the reflection and the explanation task.
+- Both predictions can be refuted by their experiments; speed, ramp, friction and mass are varied one at a time.
+- Option feedback names the misconception and repairs it with a reason.
+- The worked example has seven stages, one step each.
+- Theory figures sit beside their paragraphs and are legible at 390 and 1280 px.
+- The graph task needs its figure, the grid point is readable, and the theory graph (another mass) does not give the answer away.
+- The exit ticket tests zero level and the square of the speed.
+- The workload fits one lesson; the simulation controls and readout are usable at 390 px.

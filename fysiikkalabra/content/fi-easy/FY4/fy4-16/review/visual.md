@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b7876d884f3e7a1f
+CONTENT-HASH: 243250eeb517fca1
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] lesson.md summary: "kun rata on suorista osuuksista, …" is awkward and long for S2 — "Tämä pätee, kun rata koostuu suorista osuuksista ja kitkakerroin on koko matkalla sama. Muut voimat eivät saa tehdä työtä." (keep the joint condition as a third sentence).
+- [Minor] for science: "eikä osuuksien liitoskohdissa häviä energiaa" — consider "mekaanista energiaa ei kulu liitoskohdissa".
 
 ## Checked
-- Changed spot at 390 px: exit-ticket answer 'Työ on W = Fs, missä F on …' (renders, clear).
-- Own captures from the current preview/ build; 1280 px not captured.
+- batch delta review: all figures at 390 px, fig-row-1280, own 390 px crops of the hook's predictions, johtopäätös prompt, summary bullet and the parachute transfer card with hints and solution (40 m, 45 kJ, force diagram).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

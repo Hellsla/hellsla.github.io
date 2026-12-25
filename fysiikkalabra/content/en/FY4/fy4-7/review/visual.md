@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c8488d1ba3ab19a8
+CONTENT-HASH: e4ea3a374b39d3fd
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] inquiry.json, spring question feedback: "A compressed spring has the potential energy of a spring" is circular; write "has spring potential energy", the theory's term.
+- [Minor] simulation at 1280 px: the ground line half covers the "0" of the h axis.
 
 ## Checked
-- Delta since the FAIL: the mistake feedback, now two maths runs; own 390 px capture shows 16.7 m/s and the period in full, breaking before the approximation sign.
-- Card measured: no maths past the card edge, no page overflow, no KaTeX errors.
-- The other changed spots were opened in the previous round and are unchanged.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+batch delta review: sim-390 and 1280, fig-1–5, 8, fig-row-1280, theory at 390 px, open Predict.
