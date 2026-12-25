@@ -86,7 +86,7 @@
       "choices": [
         {
           "text": "$20\\,\\text{m}$, because the time doubles and the position doubles.",
-          "feedback": "The values of the model rule this out: at $4.0\\,\\text{s}$ the position is $14\\,\\text{m}$. Only the distance $\\Delta s = vt$ is directly proportional to time, and it grows from $4.0\\,\\text{m}$ to $8.0\\,\\text{m}$. The position does not double, because the motion started from $6.0\\,\\text{m}$."
+          "feedback": "In the model, something different happens: at $4.0\\,\\text{s}$ the position is $14\\,\\text{m}$. Only the distance $\\Delta s = vt$ is directly proportional to time, and it grows from $4.0\\,\\text{m}$ to $8.0\\,\\text{m}$. The position does not double, because the motion started from $6.0\\,\\text{m}$."
         },
         {
           "text": "$14\\,\\text{m}$.",
@@ -95,7 +95,7 @@
         },
         {
           "text": "$12\\,\\text{m}$, because the speed is $2.0\\,\\text{m/s}$ and so the position grows by $2.0\\,\\text{m}$.",
-          "feedback": "The values of the model rule this out. The speed $2.0\\,\\text{m/s}$ is the distance in one second. The interval $2.0\\text{–}4.0\\,\\text{s}$ is two seconds long, so the trolley travels $4.0\\,\\text{m}$ and the position is $10\\,\\text{m} + 4.0\\,\\text{m} = 14\\,\\text{m}$."
+          "feedback": "In the model, something different happens: the speed $2.0\\,\\text{m/s}$ is the distance in one second. The interval $2.0\\text{–}4.0\\,\\text{s}$ is two seconds long, so the trolley travels $4.0\\,\\text{m}$ and the position is $10\\,\\text{m} + 4.0\\,\\text{m} = 14\\,\\text{m}$."
         }
       ],
       "justify": true,

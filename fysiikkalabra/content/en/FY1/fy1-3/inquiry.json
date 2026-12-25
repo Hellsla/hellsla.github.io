@@ -151,7 +151,8 @@
         },
         {
           "key": "vir",
-          "label": "difference from true (s)"
+          "label": "difference from true (s)",
+          "decimals": 3
         }
       ],
       "min": 3,

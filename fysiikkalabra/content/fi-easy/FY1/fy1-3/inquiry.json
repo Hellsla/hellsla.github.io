@@ -151,7 +151,8 @@
         },
         {
           "key": "vir",
-          "label": "ero oikeaan (s)"
+          "label": "ero oikeaan (s)",
+          "decimals": 3
         }
       ],
       "min": 3,
