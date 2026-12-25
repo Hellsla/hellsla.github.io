@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 38bb1e0698ba1287
+CONTENT-HASH: fa1de8506eae63ec
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- sim-390, sim-1280, sim-t100-390, sim-t50-1280: on the phone the bond graph now starts clear of the spacing text; no overlap or clipping at either width.
-- Delta review; hash run at start and end, unchanged.
+- batch delta review: fig 1-4 and 8-11 at 390, sim-390, fig-row-1280, theory-1280-1..3 (changed hole, gamma and isotropy sentences).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish (English prose) 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

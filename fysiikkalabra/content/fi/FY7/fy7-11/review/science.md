@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 654d5b6aaf98c946
+CONTENT-HASH: 9ee0e0afbc793b39
 
 ## Blocking
 
 ## Polish
+- The exit ticket answer says only 'rainbow' for the under-42° limit; 'primary rainbow' would match the summary (the secondary bow is higher).
 
 ## Checked
-- Scope: the two changed sentences of inquiry.json, judged in their context.
-- Prediction feedback: the light returns towards the sun at about $42^\circ$ to the direction it came from. Right: the total turning is about $138^\circ$ and $180^\circ - 138^\circ = 42^\circ$. The old "kääntyneenä noin $42^\circ$" was wrong; this closes my earlier polish item.
-- Conclusion model answer: "kun $n\sin\alpha_3$ lähestyy ykköstä" is the right condition for $\alpha_4 \to 90^\circ$, and it needs no idea from a later chapter.
-- Recomputed for $\alpha_1 = 50^\circ$: $n\sin\alpha_3$ (violet) is $0{,}764$ at $A = 60^\circ$ and $0{,}983$ at $A = 70^\circ$, so the steep growth is explained rightly.
-- Differences recomputed: $0{,}53^\circ$, $1{,}40^\circ$ and $4{,}45^\circ$ ($4{,}446^\circ$, given as $4{,}4^\circ$); deviations $39{,}8^\circ$ and $38{,}4^\circ$ at $60^\circ$.
-- Hash the same at the start and the end.
+batch delta review: the 42° limit now states its conditions (level ground, primary bow, above the horizon) and agrees with the theory's 42° - h and the exit ticket's -8°. Figure changes are listed as teacher-approved without a diff and were not judged again.

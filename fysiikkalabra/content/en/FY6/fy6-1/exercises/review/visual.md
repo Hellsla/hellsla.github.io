@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3610f5633f14ac4b
+CONTENT-HASH: a7382bd019f0a3e8
 
 ## Blocking
-- None.
+(none)
 
 ## Polish
-- None.
+(none)
 
 ## Checked
-- Delta review (en): own 390 px captures from preview/en of the full cards L2-01, L2-05 with answers, solutions and option feedback open; page scroll width 390 px, no KaTeX errors. Wrong-number feedback texts were read in the diff only, not triggered.
+- Delta: own 390 and 1280 px captures of preview/en/fy6-1.html (all details open): the three reworded "per coulomb" passages (motor energy, 3000 mAh battery, battery comparison).
+- Text and formulas render, nothing clipped in the captured spots; page scroll width equals the viewport, no .katex-error. The rest of the set not re-captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 4

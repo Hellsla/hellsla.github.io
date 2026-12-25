@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 311e0d68821ded32
+CONTENT-HASH: eb98705cd5d9fcfc
 
 ## Blocking
 (none)
@@ -8,9 +8,8 @@ CONTENT-HASH: 311e0d68821ded32
 (none)
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-6-1.png (390 px): all 16 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
-- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
-- Standard page captures not opened or regenerated: the hints do not show in them.
+- Own 390 px captures of the built preview, solutions opened: L1-01 Periaate, L2-03 Vastaus, both full cards (Vastaus shows 15 V consistently).
+- Changed text, maths and card layout intact; no clipping, overflow or KaTeX errors. Packet captures and 1280 px not opened.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

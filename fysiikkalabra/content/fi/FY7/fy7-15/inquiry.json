@@ -528,7 +528,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Käsite: mitä polarisaatio kertoo",
-      "prompt": "Valon voi polarisoida, mutta ääntä ei. Mikä tämä ero kertoo aalloista?",
+      "prompt": "Valon voi polarisoida, mutta ilmassa etenevää ääntä ei. Mitä tämä ero kertoo aalloista?",
       "choices": [
         {
           "text": "Valo on poikittaista aaltoa, ääni pitkittäistä.",

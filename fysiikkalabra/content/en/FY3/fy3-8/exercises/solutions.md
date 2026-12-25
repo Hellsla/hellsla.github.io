@@ -64,7 +64,7 @@ $$
 ## fy3-8-L2-02
 **Given:** steel kettlebell, $V_0 = 2.0\,\text{dm}^3$, $T_0 = -22\,{}^\circ\text{C}$, $T = 20\,{}^\circ\text{C}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (given in the problem)
 **Find:** the increase in volume $\Delta V$ in cubic centimetres
-**Principle:** The kettlebell expands in all three directions in the same proportion, so its volume grows in relative terms about three times as much as its length: $\gamma \approx 3\alpha$. This holds for a solid whose state of matter does not change. The change in volume is proportional to the initial volume and the change in temperature.
+**Principle:** The kettlebell expands in all three directions in the same proportion, so its volume grows in relative terms about three times as much as its length: $\gamma \approx 3\alpha$. This holds for a solid that is the same in every direction and whose state of matter does not change. The change in volume is proportional to the initial volume and the change in temperature.
 **Formula:** $$\begin{aligned} \Delta V &= \gamma V_0 \Delta T \\
 \gamma &\approx 3\alpha \\
 \Delta V &\approx 3\alpha V_0 \Delta T
@@ -119,7 +119,7 @@ The shorter rod lengthens more, because its temperature rises by three times as 
 ## fy3-8-L3-01
 **Given:** steel gear, diameter of the hole $d_0 = 75.000\,\text{mm}$ at the temperature $T_0 = 20\,{}^\circ\text{C}$, diameter of the axle $d = 75.090\,\text{mm}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (given in the problem)
 **Find:** the lowest temperature $T$ at which the hole is at least as big as the axle
-**Principle:** An object expands in all directions in the same proportion, as when a photograph is enlarged, and so does a hole. The diameter of the hole is a dimension of the object itself, so its change follows the same formula $\Delta d = \alpha d_0 \Delta T$ as a change in length. So the hole does not get smaller even though the material around it expands. When it cools, the hole tries to return to the size $75.000\,\text{mm}$, but the axle is in the way, and the gear is pressed tightly in place.
+**Principle:** An evenly heated metal object expands in all directions in the same proportion, as when a photograph is enlarged, and so does a hole. The diameter of the hole is a dimension of the object itself, so its change follows the same formula $\Delta d = \alpha d_0 \Delta T$ as a change in length. So the hole does not get smaller even though the material around it expands. When it cools, the hole tries to return to the size $75.000\,\text{mm}$, but the axle is in the way, and the gear is pressed tightly in place.
 **Formula:** $$\begin{aligned} \Delta d &= \alpha d_0 \Delta T \\
 \Delta T &= \dfrac{\Delta d}{\alpha d_0} \\
 T &= T_0 + \Delta T
