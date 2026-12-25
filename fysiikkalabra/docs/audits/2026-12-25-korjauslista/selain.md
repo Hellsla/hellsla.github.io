@@ -41,7 +41,7 @@ Jokaisen testin on todettu kaatuvan vanhalla koodilla ja läpäisevän uudella. 
 | fy4-8 | Suoralla radalla, F = 0, mekaaninen energia muuttui jopa 40 J ja h₂ ≠ h₁ (askel ylitti taitekohdan) | Suora rata lasketaan tarkasti paloittain | `tests/sims/fy4-8.json` |
 | fy5-6 | Näkymästä poistuvalle radalle näytettiin ”ylin korkeus” = leikkauskohta (35 786 km, 4,20 km/s: 337 012 km, oikea lakipiste noin 582 600 km) | ”ylin korkeus –” | `tests/sims/fy5-6.json` |
 | fy5-13 | Suurilla taajuuksilla solmuja näytettiin liian vähän (700 Hz, 1,50 m, 60 m/s: 26, oikea 36) | 36 | `tests/sims/fy5-13.json`, kuvapari `selain/fy5-13-700Hz-*.png` |
-| fy6-9 | Purkautuvalle akulle ”η = 0 %” | ”η = – %” (lyhenne jää kielitiedoston %-merkin vuoksi) | `tests/sims/fy6-9.json` |
+| fy6-9 | Purkautuvalle akulle ”η = 0 %” | ”η = –”; latautuessa ennallaan (82 %, 84 %). %-merkki siirretty `lang/{fi,en,fi-easy}.json`:sta `sim.js`:ään (koordinaattorin pyynnöstä); näytetyt lukemat verrattu ennen ja jälkeen kolmella kielellä | `tests/sims/fy6-9.json` |
 | fy8-5 | R:n viimeinen desimaali väärä (1s, 90 %: 0,140 nm, oikea 0,141) | tiheämpi säderistikko s-orbitaaleille | `tests/sims/fy8-5.json` (toleranssi 0,0001 nm) |
 
 **Katselmoinnit ovat tekemättä, ja niitä ilman yhdistäminen ei onnistu:** `sim.js`:n muutos vanhentaa luvun
@@ -68,7 +68,6 @@ yhdistetyssä tilassa. fy6-9:n tiedostoihin FY6:n haara ei tällä hetkellä kos
   10¹⁰ km; axe `label`). Ruudunlukijalla ei testattu.
 - Simulaatioiden selitteissä (`lang/*.json`) nuolet nimetään väreillä (”Punaiset nuolet ovat voimia”). Tarkistetuissa
   kuvioissa nuolilla on myös tunnukset, joten tieto ei ole pelkän värin varassa. Kaikkia simulaatioita ei katsottu.
-- `lang/fi.json` `sims.fy6-9.lukemat`: %-merkki jää, kun hyötysuhdetta ei ole.
 - Simulaation canvasin tekstivastine on vain ”Simulaatio: <otsikko>”; arvot ovat lukemarivissä.
 
 ## Toinen kierros: SIM-04, SIM-06, SIM-07, UX-06
