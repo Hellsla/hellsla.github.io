@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 6f00402c0568b7e2
+CONTENT-HASH: d80c83c1f0600875
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md:319 — the old last sentence "Näin on esimerkiksi lyömäsoittimissa." is still there after the new one: it repeats it and drops the "monien" — delete it.
-- lesson.md:468 — the listener moving away must also be slower than sound — "nopeudet ovat pienempiä kuin äänen nopeus".
+- lesson.md:468 — the listener moving away must also be slower than sound (the text limits only the source's speed) — "nopeudet ovat pienempiä kuin äänen nopeus".
 
 ## Checked
 - Delta review: the diff judged in its context; the rest stands as approved earlier.
-- The new sentence is right: many percussion instruments (drums, bells) have inharmonic overtones, some tuned ones nearly harmonic ones, so "joidenkin" and "monien" fit; the old ambiguous "kaikkien … eivät ole" is gone.
-- It agrees with the paragraph around it: the series f_n = n f₁, the pitch from the fundamental and the timbre from the overtones.
-- The leftover sentence is not a physics error: with "esimerkiksi" it only repeats the example.
-- The diff changes no number, formula or condition.
+- The diff removes only the duplicated sentence "Näin on esimerkiksi lyömäsoittimissa."; no physical content is lost.
+- The remaining sentence is right: many percussion instruments have inharmonic overtones, and "joidenkin" and "monien" keep the claim from being universal.
+- It agrees with the paragraph: the series f_n = n f₁, pitch from the fundamental, timbre from the overtones.
+- No other sentence in lesson.md or the JSON files mentions percussion instruments, so nothing contradicts it.
+- The diff changes no number, formula, unit or condition, so no answers were recomputed.
 - Hash the same at the start and the end.

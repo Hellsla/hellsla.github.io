@@ -1,14 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: bfcfb0f05b920dd1
+VERDICT: PASS
+CONTENT-HASH: ee6c52d4f514bccc
 
 ## Blocking
-- [Critical] lesson.md, the harmonic-series paragraph after the formula f_n = n f_1 — "Kaikkien soittimien, kuten lyömäsoittimien, yläsävelet eivät ole harmonisia." reads as "no instrument, percussion for example, has harmonic overtones" — it contradicts the string and wind instruments in the same section, so the scientific meaning is ambiguous — "Joidenkin soittimien, kuten monien lyömäsoittimien, yläsävelet eivät ole harmonisia."
 
 ## Polish
-- [Minor] lesson.md, FFT-spektri — "puhaltimen spektrissä" can be read as a fan — "Kielisoittimen ja puhallinsoittimen spektrissä".
+- [Minor] lesson.md, FFT-spektri — "puhaltimen spektrissä" can be read as a fan's spectrum — "Kielisoittimen ja puhallinsoittimen spektrissä".
 
 ## Checked
-- batch delta review: sim-390, sim-1280 (Tauko button), all fig-*-390 (incl. spectrum task label voimakkuus), theory-1280-1 and -3; text diffs.
+- Round 1 Critical resolved: theory-1280-2 shows "Joidenkin soittimien, kuten monien lyömäsoittimien, yläsävelet eivät ole harmonisia."
+- contact-1, theory-1280-1 to -3, stage-selita-390-2, open-ennusta-1280-1.
+- sim-390, sim-1280, sim-t100-390, exp-koe-1-390-1 (Tauko button), fig-2-390 (spectrum task).
+- Changed feedback and summary wording judged from the diff only (not shown open in the captures opened).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 3 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
