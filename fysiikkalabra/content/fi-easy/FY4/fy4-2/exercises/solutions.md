@@ -244,7 +244,7 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, eli $s_2 = 16\,\text{m}$
 
 **Arvio päässä.** Keskinopeus on noin $35\,\text{m/s}$ ja aika noin $25\,\text{s}$. Siis $s \approx 35 \cdot 25 \approx 900\,\text{m}$. Suuruusluokka on noin $10^{3}\,\text{m}$.
 
-**Tarkempi lasku.** $s = \tfrac{1}{2} \cdot 70\,\text{m/s} \cdot 25\,\text{s} = 875\,\text{m}$, eli $8{,}8\cdot10^{2}\,\text{m}$. Kerroin $8{,}8$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{m}$.
+**Tarkempi lasku.** $s = \tfrac{1}{2} \cdot 70\,\text{m/s} \cdot 25\,\text{s} = 875\,\text{m}$, eli $8{,}8\cdot10^{2}\,\text{m}$. Kerroin $8{,}8$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{m}$. Rajana on noin $3$ ($\sqrt{10} \approx 3{,}2$; ks. FY1:n luku Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet).
 
 **Vastaus:** $10^{3}\,\text{m}$.
 

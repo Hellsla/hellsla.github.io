@@ -343,7 +343,7 @@ The acceleration is $2.0\,\text{m/s}^2$ in the direction of the pushing force, t
 
 **Estimate in your head.** $v \approx 22\,\text{m/s}$, so $a \approx 22 : 60 \approx 0.4\,\text{m/s}^2$ and $$\begin{aligned} &F \\ &\approx 4\cdot10^{5}\,\text{kg} \cdot 0.4\,\text{m/s}^2 \\ &\approx 1.6\cdot10^{5}\,\text{N} \end{aligned}$$, about $10^{5}\,\text{N}$.
 
-**Closer calculation.** $$\begin{aligned} &a \\ &= 22.2\,\text{m/s} : 60\,\text{s} \\ &\approx 0.37\,\text{m/s}^2 \end{aligned}$$ and $$\begin{aligned} &F \\ &= 4.0\cdot10^{5}\,\text{kg} \cdot 0.37\,\text{m/s}^2 \\ &\approx 1.5\cdot10^{5}\,\text{N} \end{aligned}$$. The factor $1.5$ is below $3$, so the order of magnitude is $10^{5}\,\text{N}$.
+**Closer calculation.** $$\begin{aligned} &a \\ &= 22.2\,\text{m/s} : 60\,\text{s} \\ &\approx 0.37\,\text{m/s}^2 \end{aligned}$$ and $$\begin{aligned} &F \\ &= 4.0\cdot10^{5}\,\text{kg} \cdot 0.37\,\text{m/s}^2 \\ &\approx 1.5\cdot10^{5}\,\text{N} \end{aligned}$$. The factor $1.5$ is below $3$, so the order of magnitude is $10^{5}\,\text{N}$. The limit is about $3$ ($\sqrt{10} \approx 3.2$; see the FY1 chapter Physics as a science and the scales of the universe).
 
 **Answer:** $10^{5}\,\text{N}$. Reasoning: $a = \Delta v : \Delta t$ and $F = ma$, with the mass in kilograms and the speed in metres per second.
 

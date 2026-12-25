@@ -270,7 +270,7 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, that is $s_2 = 16\,\text{m}$
 
 **Estimate in your head.** The average speed is about $35\,\text{m/s}$ and the time about $25\,\text{s}$, so $s \approx 35 \cdot 25 \approx 900\,\text{m}$, about $10^{3}\,\text{m}$.
 
-**Closer calculation.** $s = \tfrac{1}{2} \cdot 70\,\text{m/s} \cdot 25\,\text{s} = 875\,\text{m}$, that is $8.8\cdot10^{2}\,\text{m}$. The factor $8.8$ is above $3$, so the order of magnitude is $10^{3}\,\text{m}$.
+**Closer calculation.** $s = \tfrac{1}{2} \cdot 70\,\text{m/s} \cdot 25\,\text{s} = 875\,\text{m}$, that is $8.8\cdot10^{2}\,\text{m}$. The factor $8.8$ is above $3$, so the order of magnitude is $10^{3}\,\text{m}$. The limit is about $3$ ($\sqrt{10} \approx 3.2$; see the FY1 chapter Physics as a science and the scales of the universe).
 
 **Answer:** $10^{3}\,\text{m}$.
 

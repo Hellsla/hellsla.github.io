@@ -316,7 +316,7 @@ Kiihtyvyys on $2{,}0\,\text{m/s}^2$ työntövoiman suuntaan, kaksi merkitsevää
 
 ## fy4-4-L2-10
 **Kysytty:** junaan vaikuttavan vaakasuoran kokonaisvoiman $F$ suuruusluokka.
-**Periaate:** Newtonin toisen lain mukaan kokonaisvoima on massa kertaa kiihtyvyys, $F = ma$. Kiihtyvyys on tasainen, joten $a = \Delta v : \Delta t$. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.
+**Periaate:** Newtonin toisen lain mukaan kokonaisvoima on massa kertaa kiihtyvyys, $F = ma$. Kiihtyvyys on tasainen, joten $a = \Delta v : \Delta t$. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi. Rajana on noin $3$ ($\sqrt{10} \approx 3{,}2$; ks. FY1:n luku Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet).
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
 **Oletukset.** Massa $m \approx 400\,\text{t} = 4{,}0\cdot10^{5}\,\text{kg}$ (annettu). Nopeus muuttuu arvosta $0$ arvoon $80\,\text{km/h}$ ajassa $60\,\text{s}$ (annettu; järkevä väli $50\ldots70\,\text{s}$). Kiihtyvyys on tasainen ja vaakasuora, ja kokonaisvoima on vaakasuora voima, joka kiihdyttää junaa.

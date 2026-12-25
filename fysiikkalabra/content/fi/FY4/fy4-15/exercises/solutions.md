@@ -289,7 +289,7 @@ Tulos on j채rkev채. Tuulen teho on $P : \eta \approx 4{,}9\,\text{MW}$, ja siit�
 
 **Arvio p채채ss채.** $v \approx 14\,\text{m/s}$ ja $v^3 \approx 2700\,\text{m}^3/\text{s}^3$, joten $P \approx 1{,}8\cdot10^{3}\,\text{W}$, siis noin $10^{3}\,\text{W}$.
 
-**Tarkempi lasku.** $$\begin{aligned} &P \\ &= 0{,}5 \cdot 1{,}29\,\text{kg/m}^3 \cdot 1\,\text{m}^2 \cdot (13{,}9\,\text{m/s})^3 \\ &\approx 1{,}7\cdot10^{3}\,\text{W} \end{aligned}$$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{W}$.
+**Tarkempi lasku.** $$\begin{aligned} &P \\ &= 0{,}5 \cdot 1{,}29\,\text{kg/m}^3 \cdot 1\,\text{m}^2 \cdot (13{,}9\,\text{m/s})^3 \\ &\approx 1{,}7\cdot10^{3}\,\text{W} \end{aligned}$$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{W}$. Rajana on noin $3$ ($\sqrt{10} \approx 3{,}2$; ks. FY1:n luku Fysiikka tieteen채 ja maailmankaikkeuden mittasuhteet).
 
 **Vastaus:** $10^{3}\,\text{W}$. Perustelu: $P = \tfrac{1}{2}\rho A v^3$ ja $50\,\text{km/h} = 13{,}9\,\text{m/s}$.
 

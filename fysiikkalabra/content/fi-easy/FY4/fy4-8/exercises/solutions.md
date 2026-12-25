@@ -235,7 +235,7 @@ Vaunu pysähtyisi vasta lähtökorkeudella $20\,\text{m}$.
 
 **Arvio päässä.** Kun $g \approx 10\,\text{m/s}^2$, nopeus on $v \approx \sqrt{100} = 10\,\text{m/s}$. Suuruusluokka on noin $10^{1}\,\text{m/s}$.
 
-**Tarkempi lasku.** $$\begin{aligned} &v \\ &= \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 5{,}0\,\text{m}} \\ &= \sqrt{98{,}1\,\text{m}^2/\text{s}^2} \\ &\approx 9{,}9\,\text{m/s} \end{aligned}$$. Kerroin $9{,}9$ on yli $3$, joten suuruusluokka on $10^{1}\,\text{m/s}$.
+**Tarkempi lasku.** $$\begin{aligned} &v \\ &= \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 5{,}0\,\text{m}} \\ &= \sqrt{98{,}1\,\text{m}^2/\text{s}^2} \\ &\approx 9{,}9\,\text{m/s} \end{aligned}$$. Kerroin $9{,}9$ on yli $3$, joten suuruusluokka on $10^{1}\,\text{m/s}$. Rajana on noin $3$ ($\sqrt{10} \approx 3{,}2$; ks. FY1:n luku Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet).
 
 **Vastaus:** $10^{1}\,\text{m/s}$.
 
