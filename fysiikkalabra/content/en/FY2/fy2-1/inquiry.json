@@ -60,7 +60,7 @@
         {
           "text": "The potential energy is zero and the kinetic energy is $981\\,\\text{J}$.",
           "figure": "fy2-1/opt-ek-all",
-          "feedback": "This is just what happens in the model: in a frictionless half-pipe the potential energy changes completely into kinetic energy at the bottom, and the sum $E_\\text{p} + E_\\text{k}$ stays $981\\,\\text{J}$.",
+          "feedback": "This is exactly what happens in the model: in a frictionless half-pipe the potential energy changes completely into kinetic energy at the bottom, and the sum $E_\\text{p} + E_\\text{k}$ stays $981\\,\\text{J}$.",
           "correct": true
         },
         {
@@ -99,7 +99,7 @@
         },
         {
           "text": "Friction changes mechanical energy into thermal energy, and the total energy stays the same.",
-          "feedback": "This is just what happens in the model: in the graph the red thermal energy grows exactly as much as the green and orange together decrease, and the top edge stays horizontal.",
+          "feedback": "This is exactly what happens in the model: in the graph the red thermal energy grows exactly as much as the green and orange together decrease, and the top edge stays horizontal.",
           "correct": true
         },
         {
