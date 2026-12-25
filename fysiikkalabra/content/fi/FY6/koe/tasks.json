@@ -1,5 +1,5 @@
 {
- "intro": "Koe kattaa koko moduulin: tasavirtapiirit ja mittaukset, Ohmin laki, vastusten kytkennät ja Kirchhoffin lait, sähköteho ja sähköenergia, lähdejännite ja akut, Coulombin laki, homogeeninen sähkökenttä ja potentiaali, kondensaattori, diodi ja LED sekä sähköturvallisuus. Käytä tarvittaessa arvoja $g = 9{,}81\\,\\text{m/s}^2$, alkeisvaraus $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja Coulombin lain vakio $k = 8{,}99 \\cdot 10^{9}\\,\\text{N} \\cdot \\text{m}^2/\\text{C}^2$. Jännitelähteiden sisäinen resistanssi on merkityksetön, ellei tehtävässä toisin sanota. Pisteytyksessä sama virhe vähentää pisteitä vain kerran: jos jatkat väärällä välituloksella oikein, saat myöhemmistä vaiheista pisteet. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
+ "intro": "Koe kattaa koko moduulin: tasavirtapiirit ja mittaukset, Ohmin laki, vastusten kytkennät ja Kirchhoffin lait, sähköteho ja sähköenergia, lähdejännite ja akut, Coulombin laki, homogeeninen sähkökenttä ja potentiaali, kondensaattori, diodi ja LED sekä sähköturvallisuus. Käytä tarvittaessa arvoja $g = 9{,}81\\,\\text{m/s}^2$, alkeisvaraus $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja Coulombin lain vakio $k = 8{,}99 \\cdot 10^{9}\\,\\text{N} \\cdot \\text{m}^2/\\text{C}^2$. Jännitelähteiden sisäinen resistanssi on merkityksetön, ellei tehtävässä toisin sanota. Pisteytyksessä sama virhe vähentää pisteitä vain kerran: jos jatkat väärällä välituloksella oikein, saat myöhemmistä vaiheista pisteet.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -167,7 +167,7 @@
      "id": "j",
      "kind": "choice",
      "points": 2,
-     "text": "Kodin ryhmäjohto on suojattu $10\\,\\text{A}$:n sulakkeella, ja verkkojännite on $230\\,\\text{V}$. Ryhmän laitteet ovat rinnan, ja niiden tehot ovat ottotehoja verkosta. Missä tapauksessa samaan aikaan päällä olevat laitteet ylikuormittavat ryhmän eli niiden yhteinen virta on suurempi kuin sulakkeen nimellisvirta?",
+     "text": "Kodin ryhmäjohto on suojattu $10\\,\\text{A}$:n sulakkeella, ja verkkojännite on $230\\,\\text{V}$. Ryhmän laitteet ovat rinnan, ja niiden tehot ovat ottotehoja verkosta. Laske virta tässä mallissa kaavalla $I = P : U$. Missä tapauksessa samaan aikaan päällä olevat laitteet ylikuormittavat ryhmän eli niiden yhteinen virta on suurempi kuin sulakkeen nimellisvirta?",
      "options": [
       "kolme $700\\,\\text{W}$:n lämpöpatteria",
       "pölynimuri $1600\\,\\text{W}$ ja televisio $150\\,\\text{W}$",
@@ -405,7 +405,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$220\\,\\Omega$:n vastuksella $I \\approx 13{,}6\\,\\text{mA}$."
+       "detail": "$220\\,\\Omega$:n vastuksella $I \\approx 13{,}6\\,\\text{mA}$; myös kahden merkitsevän numeron tarkkuus $14\\,\\text{mA}$ kelpaa."
       }
      ]
     },
@@ -1139,7 +1139,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Hetkellisesti vaihtosuuntaaja ottaa akustosta tehon $5{,}0\\,\\text{kW}$. Arvioi akuston virta nimellisjännitteen avulla. Kuinka suuri teho muuttuu tällöin sisäenergiaksi akuston sisäisessä resistanssissa ja kaapelissa yhteensä?",
+     "text": "Hetkellisesti vaihtosuuntaaja ottaa akustosta tehon $5{,}0\\,\\text{kW}$. Arvioi akuston virta nimellisjännitteen avulla. Kuinka suurella teholla energiaa muuttuu tällöin sisäenergiaksi akuston sisäisessä resistanssissa ja kaapelissa yhteensä?",
      "answer": [
       {
        "name": "I",
@@ -1181,7 +1181,7 @@
      "id": "d",
      "kind": "calc",
      "points": 4,
-     "text": "Asentajalta putoaa jakoavain niin, että se yhdistää akuston navat ennen sulaketta. Arvioi oikosulkuvirta ja sen aiheuttamat vaarat. Akuston nimellisjännite on noin $51\\,\\text{V}$, ja tasajännitteen suojajänniteraja on $120\\,\\text{V}$. Miksi nimellisjännitteen vertaaminen suojajänniterajaan ei yksin riitä arvioimaan akuston käsittelyn turvallisuutta?",
+     "text": "Asentajalta putoaa jakoavain niin, että se yhdistää akuston navat ennen sulaketta. Arvioi oikosulkuvirta ja sen aiheuttamat vaarat. Käytä akuston jännitteenä a-kohdan nimellisjännitettä. Tasajännitteen suojajänniteraja on $120\\,\\text{V}$. Miksi nimellisjännitteen vertaaminen suojajänniterajaan ei yksin riitä arvioimaan akuston käsittelyn turvallisuutta?",
      "answer": {
       "value": 6400,
       "unit": "A",

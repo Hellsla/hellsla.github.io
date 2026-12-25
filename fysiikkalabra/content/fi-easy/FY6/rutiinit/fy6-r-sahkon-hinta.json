@@ -20,7 +20,7 @@
    "kysymys": "Paljonko vuoden sähkö maksaa? Vastaa euroina.",
    "ratkaisu": [
     "**Mitä tiedät ja mitä kysytään.** Tiedät: $W={{W}}\\,\\text{kWh}$ ja hinta ${{c}}\\,\\text{snt/kWh}$. Kysytään: vuoden hinta.",
-    "**Idea.** Sähkön hinta lasketaan käytetystä energiasta.",
+    "**Idea.** Sähkön hinta lasketaan käytetystä energiasta. Perusmaksuja ei tässä lasketa.",
     "**Kaava.** Hinta on $W$ kertaa yhden kilowattitunnin hinta.",
     "**Yksiköt.** $100\\,\\text{snt}=1\\,\\text{€}$.",
     "**Sijoita.** Hinta on ${{W}}\\,\\text{kWh}\\cdot {{c}}\\,\\text{snt/kWh}$.",

@@ -7,7 +7,7 @@
    "kysymys": "Kuinka suuri virta kulkee sulakkeen läpi?",
    "ratkaisu": [
     "**Mitä tiedät ja mitä kysytään.** Tiedät: tehot ${{p1}}\\,\\text{W}$, ${{p2}}\\,\\text{W}$ ja ${{p3}}\\,\\text{W}$ ja $U=230\\,\\text{V}$. Kysytään: sulakkeen läpi kulkeva virta.",
-    "**Idea.** Laitteet ovat rinnan. Sulakkeessa niiden virrat lasketaan yhteen.",
+    "**Idea.** Laitteet ovat rinnan. Sulakkeessa niiden virrat lasketaan yhteen. Tässä mallissa virta on $I=P:U$, kuten lämmittävissä laitteissa.",
     "**Kaava.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
     "**Yksiköt.** Tehot ovat jo watteina.",
     "**Sijoita.** $I=\\dfrac{ {{p1}}\\,\\text{W}+{{p2}}\\,\\text{W}+{{p3}}\\,\\text{W} }{230\\,\\text{V}}$",
@@ -26,7 +26,7 @@
    "kuva_alt": "Piirikaavio. Sulakkeen takana on kolme laitetta rinnan: P1, P2 ja P3.",
    "ratkaisu": [
     "**Mitä tiedät ja mitä kysytään.** Tiedät: tehot ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ ja ${{p3}}\\,\\text{kW}$ ja $U=230\\,\\text{V}$. Kysytään: sulakkeen läpi kulkeva virta.",
-    "**Idea.** Laitteet ovat rinnan. Sulakkeessa niiden virrat lasketaan yhteen.",
+    "**Idea.** Laitteet ovat rinnan. Sulakkeessa niiden virrat lasketaan yhteen. Tässä mallissa virta on $I=P:U$, kuten lämmittävissä laitteissa.",
     "**Kaava.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
     "**Yksiköt.** Muuta jännite kilovolteiksi: $U=0{,}230\\,\\text{kV}$. Tehot voivat olla kilowatteina.",
     "**Sijoita.** Laitteiden teho yhteensä on $P=({{p1}}+{{p2}}+{{p3}})\\,\\text{kW}$. Vertaa sitä tehoon, jolla virta on $16\\,\\text{A}$: $P_\\text{max}=UI=0{,}230\\,\\text{kV}\\cdot16\\,\\text{A}=3{,}68\\,\\text{kW}$.",
@@ -44,7 +44,7 @@
    "kuva_alt": "Piirikaavio. Sulakkeen takana on kolme laitetta rinnan: P1, P2 ja P3.",
    "ratkaisu": [
     "**Mitä tiedät ja mitä kysytään.** Tiedät: tehot ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ ja ${{p3}}\\,\\text{kW}$ ja $U=230\\,\\text{V}$. Kysytään: sulakkeen läpi kulkeva virta.",
-    "**Idea.** Laitteet ovat rinnan. Sulakkeessa niiden virrat lasketaan yhteen.",
+    "**Idea.** Laitteet ovat rinnan. Sulakkeessa niiden virrat lasketaan yhteen. Tässä mallissa virta on $I=P:U$, kuten lämmittävissä laitteissa.",
     "**Kaava.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
     "**Yksiköt.** Muuta jännite kilovolteiksi: $U=0{,}230\\,\\text{kV}$. Tehot voivat olla kilowatteina.",
     "**Sijoita.** Laitteiden teho yhteensä on $P=({{p1}}+{{p2}}+{{p3}})\\,\\text{kW}$. Vertaa sitä tehoon, jolla virta on $16\\,\\text{A}$: $P_\\text{max}=UI=0{,}230\\,\\text{kV}\\cdot16\\,\\text{A}=3{,}68\\,\\text{kW}$.",
