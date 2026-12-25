@@ -188,7 +188,7 @@
     {
       "id": "fy1-3-L2-05",
       "level": 2,
-      "text": "Levysoittimen levyn kymmenen kierroksen aika mitattiin käsikellolla kahdeksan kertaa, ja tulokset ovat taulukossa. Ota 10 kierroksen ajan virhearvioksi vaihteluvälin puolikas ja pyöristä keskiarvo virhearvion tarkkuuteen. Ilmoita yhden kierroksen aika muodossa $\\bar{T} \\pm \\Delta T$. Kirjoita vastauskenttään vain keskiarvo sekunteina.",
+      "text": "Levysoittimen levyn kymmenen kierroksen aika mitattiin käsikellolla kahdeksan kertaa, ja tulokset ovat taulukossa. Ota 10 kierroksen ajan virhearvioksi vaihteluvälin puolikas ja pyöristä keskiarvo virhearvion tarkkuuteen. Ilmoita yhden kierroksen aika muodossa $\\bar{T} \\pm \\Delta T$. Kirjoita vastauskenttään vain yhden kierroksen ajan keskiarvo sekunteina.",
       "kind": [
         "data",
         "reasoning"

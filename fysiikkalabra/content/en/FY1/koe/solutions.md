@@ -467,7 +467,7 @@ As the speed grows, air resistance grows, so the increase in the filter's speed 
 **Reading the graph:** The origin and the point $(500;\ 51\,\text{mm})$ are read from the line.
 **Formula:** $$\begin{aligned} d_1 &= \dfrac{d - 0}{N - 0} \\ &= \dfrac{d}{N} \\ \Delta d_1 &= \dfrac{\Delta d}{N} \end{aligned}$$
 
-Here $\Delta d$ is the uncertainty of the reading.
+Here $\Delta d$ is the uncertainty of the measured thickness.
 **Conversions:** $1\,\text{mm} = 1000\,\mu\text{m}$
 **Substitution:** $d_1 = \dfrac{51\,\text{mm} - 0\,\text{mm}}{500 - 0} = 0.102\,\text{mm} = 0.102 \cdot 1000\,\mu\text{m} = 102\,\mu\text{m}$ and $\Delta d_1 = \dfrac{1\,\text{mm}}{500} = 0.002\,\text{mm} = 2\,\mu\text{m}$
 **Answer:** The thickness of one sheet is $d_1 = (102 \pm 2)\,\mu\text{m}$, when the given reading uncertainty $1\,\text{mm}$ is divided by $500$ sheets.
