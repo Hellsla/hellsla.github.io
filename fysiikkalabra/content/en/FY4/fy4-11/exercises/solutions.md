@@ -379,7 +379,7 @@ s_\text{b} &= \frac{(22.22\,\text{m/s})^2}{2 \cdot 1.5\,\text{m/s}^2} \\
 &= 164.6\,\text{m}
 \end{aligned}
 ```
-and the stopping distance $s_\text{stop} = 22.22\,\text{m} + 164.6\,\text{m} = 186.8\,\text{m}$. The coefficients of friction are $\mu_0 = \dfrac{9\,\text{m/s}^2}{9.81\,\text{m/s}^2} = 0.92$ on the dry road and $\mu_0 = \dfrac{1.5\,\text{m/s}^2}{9.81\,\text{m/s}^2} = 0.15$ on the icy road.
+and the stopping distance $s_\text{stop} = 22.22\,\text{m} + 164.6\,\text{m} = 186.8\,\text{m}$. If these are the greatest possible decelerations, the coefficients of friction are $\mu_0 = \dfrac{9\,\text{m/s}^2}{9.81\,\text{m/s}^2} = 0.92$ on the dry road and $\mu_0 = \dfrac{1.5\,\text{m/s}^2}{9.81\,\text{m/s}^2} = 0.15$ on the icy road.
 **Answer:** c) The collision speed is about $69\,\text{km/h}$ when the initial speed of the car is $100\,\text{km/h}$. The answer has two significant figures, because the calculator gives the distances to the nearest metre, that is, to two figures, and the distance $50\,\text{m}$ has two figures. The reaction time $1\,\text{s}$ and the deceleration $9\,\text{m/s}^2$ are agreed values of the model, so the result is indicative. At $80\,\text{km/h}$ the car of the model stops about $0.3\,\text{m}$ before the obstacle. The calculator shows $50\,\text{m}$ because of the rounding. The margin is much smaller than the uncertainty of the model, since the real reaction time and deceleration vary. In practice one therefore cannot count on stopping.
 
 In addition: a) The table and the shape of the graph are under Reading the graph.

@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the whole module: uniform and uniformly accelerated motion, Newton's laws, free-body diagrams and the equation of motion, weight and friction, mechanical energy and the work–energy principle, and momentum, impulse and collisions. Use $g = 9.81\\,\\text{m/s}^2$ for the acceleration of free fall. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps. In calculation tasks, also briefly assess whether the result is reasonable.",
+ "intro": "The exam covers the whole module: uniform and uniformly accelerated motion, Newton's laws, free-body diagrams and the equation of motion, weight and friction, mechanical energy and the work–energy principle, and momentum, impulse and collisions. Use $g = 9.81\\,\\text{m/s}^2$ for the acceleration of free fall. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -71,7 +71,7 @@
      "options": [
       "$F_1 = F_2$ throughout the collision.",
       "$F_1 > F_2$, because the mass of the lorry is greater.",
-      "$F_1 > F_2$, because the car is damaged more.",
+      "$F_1 > F_2$, because the car's velocity changes more.",
       "$F_1 < F_2$, if the speed of the car is greater."
      ],
      "correct": 0,

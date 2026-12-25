@@ -11,7 +11,7 @@
 ### Valo on poikittaista aaltoa
 Luvussa *Sähkömagneettinen säteily ja mustan kappaleen spektri* nähtiin, että valo on sähkömagneettista aaltoa. Sähkökenttä ja magneettikenttä värähtelevät kohtisuorassa toisiaan vastaan. Ne värähtelevät kohtisuorassa myös aallon etenemissuuntaa vastaan. Valo on siis poikittaista aaltoa, kuten aalto narussa (luku *Aaltojen synty ja eteneminen*). Poikittaisessa aallossa on tärkeää, mihin suuntaan värähtely tapahtuu. Valon **polarisaatiosuunta** on se suunta, jossa sähkökenttä värähtelee.
 
-Ääni on pitkittäistä aaltoa. Siinä väliaine värähtelee etenemissuunnassa, eikä värähtelylle jää muita suuntia. Siksi ääntä ei voi polarisoida. Valon voi polarisoida, ja se osoittaa, että valo on poikittaista aaltoa.
+Ilmassa etenevä ääni on pitkittäistä aaltoa. Siinä väliaine värähtelee etenemissuunnassa, eikä värähtelylle jää muita suuntia. Siksi ilmassa etenevää ääntä ei voi polarisoida. Valon voi polarisoida, ja se osoittaa, että valo on poikittaista aaltoa.
 
 ### Polarisoimaton ja polarisoitunut valo
 Auringon, kynttilän ja hehkulampun valo on **polarisoimatonta**. Sitä lähettävät valtavan monet atomit toisistaan riippumatta. Sähkökentän värähtelysuunta vaihtelee siksi satunnaisesti ja nopeasti. Kaikki suunnat, jotka ovat kohtisuorassa etenemissuuntaa vastaan, ovat keskimäärin yhtä yleisiä.
@@ -467,7 +467,7 @@ Toinen virhe on unohtaa, että polarisoimattoman valon intensiteetti puolittuu e
 Kolmas virhe on ajatella, että lisäkalvo voi vain vähentää läpi tulevaa valoa. Oletetaan, että kaksi polarisaattoria on ristissä. Kun niiden väliin laitetaan kolmas polarisaattori $45^\circ$:n kulmaan, läpi pääsee taas valoa. Keskimmäisen kalvon läpi tullut valo on polarisoitunut $45^\circ$:n kulmaan. Sillä on siksi komponentti myös viimeisen kalvon läpäisysuunnassa.
 
 ## Tiivistelmä
-- Valo on poikittaista aaltoa, joten se voidaan polarisoida. Polarisaatiosuunta on sähkökentän värähtelysuunta. Ääntä ei voi polarisoida, koska se on pitkittäistä aaltoa.
+- Valo on poikittaista aaltoa, joten se voidaan polarisoida. Polarisaatiosuunta on sähkökentän värähtelysuunta. Ilmassa etenevää ääntä ei voi polarisoida, koska se on pitkittäistä aaltoa.
 - Ihanteellinen polarisaattori päästää läpi puolet polarisoimattoman valon intensiteetistä. Läpi tullut valo on polarisoitunutta läpäisysuuntaan.
 - Kun polarisoitunut valo tulee toiseen polarisaattoriin eli analysaattoriin, läpi tulevan valon intensiteetti riippuu läpäisysuuntien välisestä kulmasta. Jos läpäisysuunnat ovat samat, kaikki ensimmäisen polarisaattorin läpi tullut valo pääsee läpi. Ristissä olevien polarisaattorien läpi ei pääse valoa. Jos niiden väliin asetetaan vinoon kolmas polarisaattori, valoa pääsee taas läpi.
 - Eristeen pinnasta heijastunut valo on osittain polarisoitunutta pinnan suuntaisesti. Brewsterin kulmassa se on täysin polarisoitunutta. Polaroidut aurinkolasit, nestekidenäytöt ja 3D-lasit käyttävät polarisaatiota hyväksi.
