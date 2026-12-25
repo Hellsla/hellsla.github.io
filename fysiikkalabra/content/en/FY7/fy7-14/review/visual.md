@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 43a5a0304f45d6a2
+CONTENT-HASH: fdb8792937283a66
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] option figures (fig-7…17) at 390 px — the "film, n = 1.33" labels reach the frame edge — move them a few units left.
 
 ## Checked
-- Delta: fy7-14-sim-390.png and sim-1280.png: spectrum strip stays red up to 700 nm, labels and readout legible, nothing clipped.
+- batch delta review: captures sim/figs/fig-row; own bare-glass state capture (one reflected wave, readout consistent).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5
+illustrations 4 · typography 5 · Finnish n/a (English: 5) · accessibility 4

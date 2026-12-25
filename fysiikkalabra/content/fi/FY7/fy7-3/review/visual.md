@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: c672de8f4a6ef049
+CONTENT-HASH: 6099efd2e9f82136
 
 ## Blocking
 
 ## Polish
+- [Minor] inquiry.json, Mittaus text — "Ryhmä määritti sen mittaamalla. Ryhmä mittasi …" repeats the subject and reads stiffly — "Ryhmä määritti sen mittaamalla magneettivuon tiheyttä käämin keskeltä magneettikenttäanturilla."
 
 ## Checked
-- batch delta review: sim-390, listed figures, fig-row-1280, Tutki 390, new open task card rendered at 390; wording from the diff.
+- batch delta review: sim-390, figs 1-11 and 15-18, tutki and Esimerkit stages 390.

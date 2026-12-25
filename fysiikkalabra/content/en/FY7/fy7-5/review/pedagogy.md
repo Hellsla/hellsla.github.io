@@ -1,13 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 992ddd0a5a1fdb29
+CONTENT-HASH: 08654be37663c2f4
 
 ## Blocking
-- none
+
+None.
 
 ## Polish
-- none
+
+- content/en/FY7/fy7-5/inquiry.json:113 (koe-1, koe-2 initial) — the motion menu is not set or locked, so an experiment can be run with "move it yourself" — set it to constant speed in initial and locked, if the adapter allows it.
 
 ## Checked
-- Delta only: the conclusion prompt says "product $e \cdot \Delta t$" instead of "result"; this is more precise and matches the model answer.
-- No answer is newly disclosed; experiments, options and criteria are unchanged.
-- The meta.json and prior-file wording is teacher-approved.
+
+- Predictions (voltage inside the field, double speed) come before evidence and the simulation can refute them.
+- Each experiment varies one quantity; conclusion links e times delta t to the flux change.
+- Flux graph, rod and Faraday figures sit with their paragraphs and are legible at 390 px; example staged.
+- Transfer and checks have hints, mistake feedback and complete solutions.
+- Exit ticket tests flux and rate of change. Exercises not judged.

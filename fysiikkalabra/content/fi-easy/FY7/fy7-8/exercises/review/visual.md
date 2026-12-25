@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 55d97cddb2481897
+CONTENT-HASH: be5f2b875cff92d3
 
 ## Blocking
 
 ## Polish
-- [Minor] exercises.json mistakes (value 2) — "Tämä on tehtävän väärä päätelmä." is unclear — "Sait saman tuloksen kuin tehtävän virheellisessä päätelmässä."
 
 ## Checked
-- open-exercises-1280-1…5 (layout, KaTeX).
-- The diff adds only feedback and one tolerance. Text only in wrong-answer feedback or closed boxes was read from the diff, not seen in a capture.
+- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 8-4, 8-7, 8-17, 8-18, 8-21, 8-22, 8-23.
+- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
+- Unchanged content relies on the earlier PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

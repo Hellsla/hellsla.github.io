@@ -181,8 +181,11 @@
 **Formula:** $$\begin{aligned} \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \varphi_\text{max} &= 90^\circ - \alpha_\text{r} \\ n_0 \sin\theta_\text{max} &= n_1 \sin\varphi_\text{max} \\ &= n_1 \cos\alpha_\text{r} \\ \theta_\text{max} &= \sin^{-1}\left(n_1 \cos\alpha_\text{r}\right) \\ &= \sin^{-1}\sqrt{n_1^2 - n_2^2} \end{aligned}$$
 **Conversions:** Not needed: the refractive indices are numbers without units, and the angles are in degrees.
 **Substitution:** For fibre B $\alpha_\text{r} = \sin^{-1}\dfrac{1.47}{1.50} = 78.52^\circ$, $\varphi_\text{max} = 90^\circ - 78.52^\circ = 11.48^\circ$ and $\sin\theta_\text{max} = 1.50 \cdot \sin 11.48^\circ = 0.2985$, so $\theta_\text{max} = 17.37^\circ$. For fibres A and C with the shorter formula: $\theta_\text{max} = \sin^{-1}\sqrt{1.48^2 - 1.46^2} = \sin^{-1} 0.2425 = 14.03^\circ$ and $\theta_\text{max} = \sin^{-1}\sqrt{1.46^2 - 1.45^2} = \sin^{-1} 0.1706 = 9.82^\circ$. The delay ratios are
+
 A: $\dfrac{1.48}{1.46} - 1 = 0.0137$,
+
 B: $\dfrac{1.50}{1.47} - 1 = 0.0204$ and
+
 C: $\dfrac{1.46}{1.45} - 1 = 0.0069$.
 **Answer:** The acceptance angle of fibre B is $17.3^\circ$, three significant figures like the refractive indices. The limit $17.37^\circ$ is rounded down, because light arriving at a larger angle does not stay in the core. The difference of the refractive indices $n_1 - n_2 = 0.03$ is small, so the result is sensitive to the rounding of the refractive indices. For fibres A and C the acceptance angles are $14.0^\circ$ and $9.8^\circ$. For fibre B the difference of the refractive indices is the largest, and therefore both the acceptance angle and the delay ratio ($2.0\,\%$) are the largest: the fibre accepts the most light, but the pulse spreads the most. For fibre C both are the smallest.
 **Reasonableness:** Check for fibre B: when the ray in the core is at the angle $11.48^\circ$ to the axis, it meets the boundary at the angle $78.52^\circ$, that is exactly at the critical angle, and $1.50 \cdot \sin 11.48^\circ = 0.2985 = 1.00 \cdot \sin 17.37^\circ$. The acceptance angles are small because the refractive indices are almost equal. For fibre B the delay is $2.0\,\%$ and for fibre C only $0.69\,\%$, that is about a third.

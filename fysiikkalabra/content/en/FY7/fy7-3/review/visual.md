@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a7e96f6fd5292353
+CONTENT-HASH: 55b2a04a6e62401b
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] fig-14…17 (opt-wire) — needles drawn as rectangle plus triangle, unlike the diamond needles of the theory figure and fy7-1; use one needle shape.
-- [Minor] example step 3 — the second row is a bare B / B_Earth with nothing it equals; acceptable after its lead sentence, a named ratio would be clearer.
-- [Minor] fig-2…5 — the axis title has a tinted box, visible on the white figure; drop the background.
+- [Minor] inquiry.json (coil data text) — "A group determined it by measurement. A group measured …" repeats the subject — write "To determine it, a group measured …".
 
 ## Checked
-batch delta review: fig-2…6, fig-14…17-390; stage-ennusta-390, stage-tarkista-390, example-390, stage-selita-390-3…5 (en, fi-easy: -4, -5), sim-390 (fi, en); open-ennusta/tarkista-1280 (fi). Slope symbol k consistent, needle directions match texts, nothing clipped.
+- batch delta review: captures sim/figs/fig-row, new open task and data intro at 390 px.
 
 ## Scores
-illustrations 4 · typography 4 · language 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish n/a (English: 4) · accessibility 4

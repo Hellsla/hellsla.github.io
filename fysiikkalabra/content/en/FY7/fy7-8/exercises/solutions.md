@@ -307,7 +307,7 @@ Third: the power was assumed constant and the load even. The real transmitted po
 Raising and lowering the voltage needs transformers, which have losses of their own, and a higher voltage requires better insulation of the line. That is why the voltage is not raised without limit, and a lower voltage is enough for small powers and short distances, as in the distribution networks of the material.
 
 The conclusion still stays the same: a high transmission voltage reduces the current and the losses caused by the resistance. The simplifications affect only the numerical values.
-**Answer:** $13\,\text{MW}$ is the power loss at the line voltage $110\,\text{kV}$ (more precisely $13.2\,\text{MW}$). At the line voltage $400\,\text{kV}$ the power loss is $1.0\,\text{MW}$. The currents are $1050\,\text{A}$ and $289\,\text{A}$. The power losses have two significant figures like the resistance $4.0\,\Omega$. The currents are given to three figures because they are used in part c).
+**Answer:** $13\,\text{MW}$. This is the power loss at the line voltage $110\,\text{kV}$ (more precisely $13.2\,\text{MW}$). At the line voltage $400\,\text{kV}$ the power loss is $1.0\,\text{MW}$. The currents are $1050\,\text{A}$ and $289\,\text{A}$. The power losses have two significant figures like the resistance $4.0\,\Omega$. The currents are given to three figures because they are used in part c).
 **Reasonableness:** The same power losses follow from the currents of part b) with the equation of the task, $P_\text{h} = 3RI^2$:
 
 $P_{\text{h},110} = 3 \cdot 4.0\,\Omega \cdot (1049.7\,\text{A})^2 = 13.22\,\text{MW}$

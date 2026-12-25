@@ -1,16 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: a665556cdece7b1a
+CONTENT-HASH: 4723ddb10982531b
 
 ## Blocking
 
 ## Polish
-- [Minor] tasks.json k1 j: "mutta takapinnalla ei" is elliptical; "Takapinnalla heijastuva aalto ei vaihda."
+- [Minor] solutions.md k5, Yleisiä virheitä: "kertoimella $k = 1$" calls the order a coefficient. Write "Hilavakio lasketaan kaikille maksimeille kertaluvulla $k = 1$ (b)."
+- [Minor] tasks.json k6 a criterion 1: "kaapelin virran tehosta ja jännitteestä" reads as "the power of the current". Write "Päätin itse laskea kaapelin virran tehon ja jännitteen avulla sekä kaapelin lämpötehon."
+- [Minor] tasks.json k6 d: "Tehokerroin ja kolmivaihe on yksinkertaistettu." Write "Tehokerrointa ja kolmivaihesiirtoa on yksinkertaistettu."
+- [Minor] tasks.json k4 a: "Joka toisen nollakohdan väli on esimerkiksi …". Write "Esimerkiksi joka toisen nollakohdan väli on $25\,\text{ms}$."
+- [Minor] 390 px, "Pisteytä oma vastauksesi · enintään 15 p": "p" wraps alone onto its own line. Use a non-breaking space (shared string).
 
 ## Checked
-- Re-stamp: intro restored to the original sentence (diff only).
-- Changed items only (fi-easy): intro, k1 e, f, j options and the k4 d criterion, read from tasks.json.
-- k4 graph from the figure render sheet c-koe-fy7-k4-sin.png: 2,5 V gridlines, labels every 5 V, origin 0, no overlap.
-- preview/FY7-koe shows the reviewed (old) version of a draft page, so no page capture of the new text was judged.
+- `screenshot.py` has no `--lang` for exams, so I captured preview/fi-easy/FY7-koe.html myself (scratchpad, this build).
+- 390 px, every box open: contact sheets 1–13 (whole page).
+- 1280 px: contact sheet 1.
+- Figures: flux, r² and Wien graphs and the voltage graph, within the sheets.
+- Full tasks.json and solutions.md text read for language.
+- No KaTeX errors, page errors or horizontal overflow.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,17 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: 9ffd95ec4d8a2e1f
+VERDICT: FAIL
+CONTENT-HASH: 0483ec8631e75c4f
 
 ## Blocking
-- none
+- [Major] solutions.md fy7-8-L2-10, Answer (changed line), 390 px — the page sets "13 MW" apart and capitalises the rest, so the answer text begins "Is the power loss at the line voltage 110 kV (more precisely 13.2 MW)." — a statement reads as a broken question — reword: "$13\,\text{MW}$. This is the power loss at the line voltage $110\,\text{kV}$ (more precisely $13.2\,\text{MW}$). …"
 
 ## Polish
-- [Minor] figure fy7-8/loss-graph-curve (task 8-17) — the value to be read, 2 %, is two 1 % grid steps (about 10 px at 390 px) above the axis because the y axis runs to 25 % — consider an axis ending at 18 % in a taller plot, so the reading region is less compressed (teacher-approved drawing; optional).
 
 ## Checked
-- Own 390 px captures (scratch copy): 8-17 (L2-09, graph also at 2x), 8-22 (L3-04), 8-23 (L3-05), solutions open.
-- New values (2.0 %, 4.0 ohm, 8.0 %) agree with the curve and the text; aligned chains intact, nothing clipped.
-- All 18 mistake values entered: no KaTeX errors or overflow; samples viewed.
-- Unchanged content relies on the last PASS.
+- Delta: own 390 px renders of the current preview, solutions open: 8-4, 8-7, 8-17, 8-18, 8-21, 8-22, 8-23.
+- Other changed sentences and values (330.6 MW, 2.031·10⁻⁴, the new precision reasons) read well; chains aligned, graph and tables intact, nothing clipped.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish n/a (English: 5) · accessibility 4
+illustrations 4 · typography 5 · Finnish n/a (English: 4) · accessibility 4

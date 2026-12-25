@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 3bd443a6a213dfa9
+CONTENT-HASH: 501ea2818c90696b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: sim-390, listed figures, fig-row-1280, sim after a drop (energy bars) at 390/1280; text from the diff.
+- batch delta review: sim-390, figs 1-6, open-ennusta-1280-1; feedback wording from the diff.

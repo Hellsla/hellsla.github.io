@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 6f7889bdce936876
+CONTENT-HASH: cb66240ba08d1be6
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: sim-390, listed figures, fig-row-1280, sim bare glass (d = 0) at 390/1280; feedback wording from the diff.
+- captures regenerated for this hash; opened sim-390, sim-1280, lab-1280.
+- delta: the canvas ½λ label now darker pink, legible at both widths, no overlap; layout unchanged.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

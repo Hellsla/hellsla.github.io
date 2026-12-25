@@ -217,7 +217,17 @@ The thickness of the sheet limits the size of the current loop: in a thin sheet 
 The volume of the core and the resistivity of iron stay the same, so the power is proportional to the square of the electric field induced in a sheet. This electric field is proportional to the thickness of the sheet, so the power is proportional to the square of the thickness. A thin sheet therefore reduces the loss a lot.
 **Formula:** $P = k d^2$, so $k = \dfrac{P}{d^2}$
 **Conversions:** Not needed: $k$ is obtained in the unit $\tfrac{\text{W}}{\text{mm}^2}$.
-**Substitution:** The ratios are $\dfrac{1.21}{1.00^2} = 1.21$, $\dfrac{0.76}{0.80^2} = 1.19$, $\dfrac{0.31}{0.50^2} = 1.24$ and $\dfrac{0.073}{0.25^2} = 1.17$ in the unit $\tfrac{\text{W}}{\text{mm}^2}$. The sum is $4.806\,\tfrac{\text{W}}{\text{mm}^2}$, so $k = 1.201\,\tfrac{\text{W}}{\text{mm}^2}$ and $P = 1.201\,\tfrac{\text{W}}{\text{mm}^2} \cdot (0.35\,\text{mm})^2 = 0.147\,\text{W}$
+**Substitution:** The ratios are
+
+$\dfrac{1.21}{1.00^2} = 1.21$,
+
+$\dfrac{0.76}{0.80^2} = 1.19$,
+
+$\dfrac{0.31}{0.50^2} = 1.24$ and
+
+$\dfrac{0.073}{0.25^2} = 1.17$
+
+in the unit $\tfrac{\text{W}}{\text{mm}^2}$. The sum is $4.806\,\tfrac{\text{W}}{\text{mm}^2}$, so $k = 1.201\,\tfrac{\text{W}}{\text{mm}^2}$ and $P = 1.201\,\tfrac{\text{W}}{\text{mm}^2} \cdot (0.35\,\text{mm})^2 = 0.147\,\text{W}$
 **Answer:** $0.15\,\text{W}$, two significant figures like the measurement results. The ratio $P : d^2$ is constant, so $P$ is proportional to the square of the thickness. Part d): with a thickness of $1.0\,\text{mm}$ the loss is about $8.2$ times that of the $0.35\,\text{mm}$ sheets.
 **Reasonableness:** The ratios are between $1.17\ldots1.24\,\tfrac{\text{W}}{\text{mm}^2}$, at most about $3\,\%$ from the mean, so the quadratic dependence fits the data. Halving the thickness divides the power by four: $1.21\,\text{W} : 4 = 0.30\,\text{W}$, which corresponds to the measured value $0.31\,\text{W}$.
 

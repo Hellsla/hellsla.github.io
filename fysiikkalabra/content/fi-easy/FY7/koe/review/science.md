@@ -1,16 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: a665556cdece7b1a
+CONTENT-HASH: 4723ddb10982531b
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- solutions.md, k6 d: the model answer says a lower power cuts the losses more than in proportion, but not what follows for the result: at the same yearly energy the saving is smaller and the payback longer. The rubric asks for the effect on the result.
+- solutions.md, k4 a: the peak is said to be halfway between the 15 V and 20 V lines; true, but the grid has a line at 17.5 V, which is what the student sees.
+- solutions.md, k7 c: the 3.5 % is the uncertainty of one point, compared with a constant fitted from five; say "of one measurement point". The conclusion holds.
 
 ## Checked
-- Delta review: intro, options k1 e, f and j, the last criterion of k4 d and the k4 graph.
-- k1 e: the field of the eddy currents opposes the motion: right, and it does not contradict the energy account in the solution. k1 f: the light after the middle filter has a component along the last filter: right. k1 j: phase change at the front surface only, and a film much thinner than the wavelength, so the reflected waves cancel: right. Each still has exactly one correct option, at the marked index; the distractors are false.
-- k4 d: raising and lowering an alternating voltage is in the model answer and the task asks about both.
-- k4 graph: the new 2.5 V grid puts the peak on a grid line. Read from it e0 = 17.5 V, T = 25 ms; recomputed f = 40 Hz, U = 12.4 V, B = 0.0516 T, N2 = 2788, I1 = 3.72 A. The solution's "halfway between 15 V and 20 V" still holds.
-- answers.py runs; the other tasks were not re-reviewed.
-- Follow-up delta: the intro again asks for a short reasonableness check in calculation tasks. It agrees with the page's lead and covers the point given for that check in k3 c and k6 a, so the earlier Polish item is closed.
+- Whole exam judged; every number recomputed in my own script from the task data; numbers and answer keys compared across the three languages: no difference.
+- k1: exactly one correct option in each item, at the marked index; distractors false and explained rightly (d 0.08 V, i critical angle 73.7°, f 1/8 of the unpolarised light, not half).
+- k2: fit gives e/m 1.74e11 C/kg (1.72e11 from the read points); lines inside all five bars 1.690 to 1.859e-5 m²/V, so 1.68 to 1.85e11 and ±0.08e11.
+- k3: 0.30 V, 0.50 A, 0.060 N, 0.15 W; current up the rod by Lenz and by v × B.
+- k4: 40 Hz, 12.4 V, 0.0516 T, 2788 turns, 3.72 A. The latest edit ("kytketään tai katkaistaan") is right.
+- k5: d 3.327, 3.347, 3.321 µm; ±27, ±12, ±6 nm; k ≤ 6.26; the 26 nm difference exceeds 18 nm.
+- k6: 600 A, 1.728 MW, 109.1 A, 57.1 kW; 334 000 €/a, 8.98 a; 9.7 a with transformer losses.
+- k7: b 2.758e-3 m K, 4.8 % low, all five products below the literature value; 9.47 µm; 5269 K; 0.78 µm at the melting point; the emissivity error has the right direction.
+- The four figures viewed as rendered in this language: to scale, labels and data agree. Rubric points add up and ask only what the tasks give. Scope inside FY7; invented data marked as such.
+- The added plain-language explanations (flux, eddy currents, power loss, specific charge, grating, spectrum, random and systematic error) are right at this level and give no answer away.

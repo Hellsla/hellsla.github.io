@@ -111,7 +111,7 @@ def tube():
     rc = rr + 20
     f.path(f"M{n(rx + rc * math.cos(a0))},{n(ry - rc * math.sin(a0))} A{rc},{rc} 0 1 0 {n(rx + rc * math.cos(a1))},{n(ry - rc * math.sin(a1))}", stroke=CURRENT, w=3)
     tx_, ty_ = rx + rc * math.cos(a1), ry - rc * math.sin(a1)
-    ux, uy = math.sin(a1), math.cos(a1)                  # anticlockwise on the screen at the arc's end
+    ux, uy = -math.sin(a1), -math.cos(a1)                # anticlockwise on the screen at the arc's end
     f.path(f"M{n(tx_ + 13 * ux)},{n(ty_ + 13 * uy)} L{n(tx_ - 4 * ux - 7 * uy)},{n(ty_ - 4 * uy + 7 * ux)} L{n(tx_ - 4 * ux + 7 * uy)},{n(ty_ - 4 * uy - 7 * ux)} Z", CURRENT)
     f.tex(rx + 78, ry + 84, "I", "start", CURRENT)
     out(f, rx, ry, 15, FIELD)

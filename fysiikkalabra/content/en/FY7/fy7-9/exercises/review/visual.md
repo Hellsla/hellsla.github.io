@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 19d1a9997853c80e
+CONTENT-HASH: 5706573d7f5a6062
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta, 1280 px with every solution open: fy7-9-open-exercises-L3-1280-6 (changed 6.04·10³ K in the star task's reasonableness), L2-1280-14 (changed "grouping in part a)"), L3-1280-5 (the star solution's chains and answer, consistent with the new value).
-- contact-7 and contact-8 for layout around the changes. No figure changed.
+- Delta: own 390 px renders of the current preview, solutions open: 9-6 (L1-06), 9-16 (L2-06), 9-17 (L2-07).
+- Corrected-option feedback answered at 390 px (L1-10, 10⁻⁵ m): renders cleanly.
+- Changed sentences read well; chains aligned, table intact, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5

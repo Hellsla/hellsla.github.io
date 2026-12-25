@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 91a3f1dbd88fd737
+CONTENT-HASH: 587e332674934274
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta: fy7-11 open-exercises captures at 1280 px, every solution open (montage 11-14 to 11-18): tables, graph, aligned chains intact.
-- Feedback strings shown only after a wrong answer were read in the packet diff, not in captures.
+- Delta: own 390 px renders of the current preview, solutions open: 11-5 (L1-05, δ_t), 11-13 (L2-04), 11-17 (L3-01), 11-18 (L3-02).
+- New task wording, the finer intermediate values and 42.2° read consistently; chains aligned, nothing clipped, no KaTeX errors.
+- The added figures.json entry is an alt text, read in the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5

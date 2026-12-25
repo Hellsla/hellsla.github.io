@@ -1,23 +1,22 @@
-VERDICT: FAIL
-CONTENT-HASH: d22ce06fc9e1663a
+VERDICT: PASS
+CONTENT-HASH: 081b9961c12e51d6
 
 ## Blocking
-- lesson.md:106 and 114 — **B.** The two-wire section gives B₁ = μ₀I₁ : (2πr) and F = μ₀I₁I₂l : (2πr) for any "rinnakkaiset virtajohtimet", with l only "rinnakkain kulkevan osan pituus". Both hold only for long, straight wires (r much smaller than the length); the section never says so. The former ampere definition in the same paragraph needs it too: at 1 m apart, wires of ordinary length do not give 2·10⁻⁷ N per metre. — Open with "Kahden pitkän, suoran ja rinnakkaisen virtajohtimen välillä …", add after the symbols that the formula holds when r is much smaller than the wires' length, and write "1 m:n päässä toisistaan olevien hyvin pitkien suorien johtimien" in the ampere sentence.
 
 ## Polish
-- lesson.md:187 — the summary repeats F = I₂lB₁ with B₁ = μ₀I₁ : (2πr) — add "pitkien suorien johtimien" to match the fix above.
-- inquiry.json, `siirto` solution, Periaate — says the field is equally large along the whole run without the reason — add that 1,5 cm is much smaller than 2,0 m, so the long-wire formula fits.
-- inquiry.json, `simulaatio` model — "Vain johtimen vaakasuora alaosa on kentässä", but the side view draws the leads' lower ends between the poles — say that forces on the leads are horizontal wherever they are in the field.
-- inquiry.json, `hook` — a mains table fan usually has an AC motor whose field comes from coils, not a permanent magnet — "magneetti tai sähkömagneetti" would be exact.
+- lesson.md:114 — the former ampere definition gives "virta on 1 A" without saying that both wires carry the same current — "kun kummassakin johtimessa kulkee sama virta".
+- lesson.md:187 — the summary gives B₁ = μ₀I₁ : (2πr) without its condition, which the theory now states — add "pitkien suorien johtimien".
+- inquiry.json:104 — "Vain johtimen vaakasuora alaosa on kentässä", but the side view draws the leads' lower ends between the poles — say that forces on the leads are horizontal wherever they are in the field.
+- inquiry.json:18 — a mains table fan usually has an AC motor whose field comes from coils — "magneetti tai sähkömagneetti" would be exact.
 
 ## Checked
-- All lesson and inquiry numbers recomputed with own formulas: agree with lesson-answers.py.
-- Worked example: l = 4,90 m, F = 6,98 N ≈ 7,0 N, about 70 times the 10 g cone's weight.
-- Sim readings at 0, ±3, ±6 A and 0°, 30°, 60°, 90° match every feedback and the conclusion (B = 0,080 T).
-- Sim code: F = IlB sin α, force direction in both views, third-law sign of the reading.
-- Experiments 1 and 2 isolate I and α; simState gives `lukema`.
-- Figures: force directions in swing, hand rule, motor, speaker, angle and wires follow I × B.
-- Commutator timing; radial against homogeneous field in the loudspeaker.
-- Choice items: one correct option each, feedback right.
-- Numeric mistakes (cm, missing 2π, 1 m, cosine, 90°) give the stated values.
-- Exit ticket: 0,30 N; east × north = up.
+- Last round's Blocking item is fixed: long, straight, parallel wires, r much smaller than the length, and "hyvin pitkien suorien johtimien" in the ampere sentence.
+- Worked example with own formulas: l = 4,90 m, F = 6,98 N ≈ 7,0 N, 71 times the weight of a 10 g cone.
+- Simulation run in the browser at 8 settings: 245,30; 246,52; 247,75; 244,08; 242,85 g, and at 60°, 30°, 0° 247,42; 246,52; 245,30 g. Every feedback and the conclusion (B = 0,080 T) agree.
+- Simulation code: F = IlB sin α, force direction the same in both views, reading rises when the wire is pushed up (third law).
+- Experiments 1 and 2 vary only I and only α.
+- Jumper cables 2,0 mT, 0,60 N; mistake values 0,006, 3,77 and 0,30 N; check 2 0,20 N (0,346, 0,40).
+- Figures viewed: forces in swing, hand rule, motor, loudspeaker, angle and both wire cases follow the direction of I × B.
+- Motor: dead position, commutator timing, oscillation without it; loudspeaker: radial against homogeneous field.
+- Choice tasks: one correct option each, feedback right; exit ticket 0,30 N, and east with north gives up.
+- Hash the same at the start and the end.

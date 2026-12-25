@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3c0c9e72722747e8
+CONTENT-HASH: e8f4839d24900da7
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- lesson.md "Magneettikenttä kääntää liikkuvaa varausta" — "pistemäinen varaus" is not explained in Selkeä suomi: "pistemäiseen varaukseen eli hyvin pieneen varattuun kappaleeseen".
 
 ## Checked
-Cyclotron figure (diff and before/after sheet, fi): blue path now matches the velocity colour, green B the field colour; legible, discloses nothing. Simulation readout strings (diff): F_m is labelled as computed at launch speed, so it is not read as the force at the current speed; Finnish fi/fi-easy lukemat and the slit term (raon) read correctly. Simulation not rerun. Judged only the changes against origin/claude/yhteisjuna-9 (coordinator's brief), with their context; unchanged material was not re-reviewed.
-Second delta: lesson.md regenerated; only the q > 0 label moved, legible and clear of the path (comparison sheet).
+- batch delta review: "Mallissa käy toisin / juuri näin" feedback, |q| used consistently in feedback, hints and solutions, and the new model-or-measurement question matches the model answer and criterion.
