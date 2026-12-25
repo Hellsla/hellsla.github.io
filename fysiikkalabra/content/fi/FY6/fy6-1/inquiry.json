@@ -211,7 +211,7 @@
       "min": 2,
       "question": {
         "type": "choice",
-        "prompt": "Mitä kahden lampun mittaus osoittaa virrasta?",
+        "prompt": "Mitä kahden lampun simulaation lukemat osoittavat virrasta?",
         "choices": [
           {
             "text": "Virta on pienempi kuin yhden lampun piirissä mutta sama kohdissa $A$ ja $B$.",
@@ -238,12 +238,13 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Selitä mittaustesi avulla, kuluuko sähkövirta lampussa. Käytä sanoja varaus, sähkövirta ja energia, ja kerro, mikä virran suuruuteen vaikutti.",
+      "prompt": "Selitä simulaation lukemien avulla, kuluuko sähkövirta lampussa. Käytä sanoja varaus, sähkövirta ja energia, ja kerro, mikä virran suuruuteen vaikutti.",
       "criteria": [
-        "Vastaus kertoo, että kohtien $A$ ja $B$ läpi kulki joka mittauksessa yhtä suuri varaus, joten virta on sama lampun molemmin puolin.",
+        "Vastaus kertoo, että kohtien $A$ ja $B$ läpi kulki simulaation lukemissa joka kerta yhtä suuri varaus, joten virta on sama lampun molemmin puolin.",
         "Vastaus kertoo, että lamppu ei kuluta varausta vaan muuttaa sähköisen energian valoksi ja hehkulangan sisäenergiaksi.",
-        "Vastaus laskee tai mainitsee virran $I = \\tfrac{Q}{t}$ jostakin mittauksesta.",
-        "Vastaus kertoo, että paristojen lisääminen suurensi virtaa ja toinen lamppu pienensi sitä koko silmukassa."
+        "Vastaus laskee tai mainitsee virran $I = \\tfrac{Q}{t}$ jostakin simulaation lukemasta.",
+        "Vastaus kertoo, että paristojen lisääminen suurensi virtaa ja toinen lamppu pienensi sitä koko silmukassa.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ],
       "model": "Kokeessa 1 kohtien $A$ ja $B$ läpi kulki mallin arvoissa joka rivillä sama varaus: yhdellä paristolla $1{,}00\\,\\text{C}$, kahdella $2{,}00\\,\\text{C}$ ja kolmella $3{,}00\\,\\text{C}$ ajassa $10{,}0\\,\\text{s}$. Virta $I = \\tfrac{Q}{t}$ oli siis esimerkiksi kahdella paristolla $0{,}200\\,\\text{A}$ lampun molemmin puolin. Sähkövirta ei kulu lampussa: jokainen lamppuun tuleva elektroni lähtee siitä ja palaa paristoon. Lampussa muuttuu energian muoto, kun varauksen tuoma sähköinen energia muuttuu valoksi ja hehkulangan sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Suurempi jännite antoi suuremman virran. Kokeessa 2 toinen lamppu samassa silmukassa pienensi varauksen $1{,}00\\,\\text{C}$:iin sekä kohdassa $A$ että kohdassa $B$, joten virta pieneni koko silmukassa yhtä paljon."
     },
@@ -262,7 +263,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mittauksiin. Muuttuiko käsityksesi siitä, mitä lampussa kuluu? Palaa myös alun taskulamppuun: mikä paristosta kuluu, kun lamppu palaa monta iltaa?",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin. Muuttuiko käsityksesi siitä, mitä lampussa kuluu? Palaa myös alun taskulamppuun: mikä paristosta kuluu, kun lamppu palaa monta iltaa?",
       "predictions": [
         "pred-1",
         "pred-2"

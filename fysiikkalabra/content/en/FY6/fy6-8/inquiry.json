@@ -61,13 +61,13 @@
       "choices": [
         {
           "text": "The terminal voltage stays the same, because the voltage of a battery is always the voltage marked on it.",
-          "feedback": "The readings of the model refute this: the terminal voltage is $1.561\\,\\text{V}$ at a current of $0.195\\,\\text{A}$ but only $1.333\\,\\text{V}$ at $1.333\\,\\text{A}$. The marking on a battery gives the source voltage only approximately, and the larger the current, the more of it is left across the internal resistance of the battery itself.",
+          "feedback": "In the model something else happens: the terminal voltage is $1.561\\,\\text{V}$ at a current of $0.195\\,\\text{A}$ but only $1.333\\,\\text{V}$ at $1.333\\,\\text{A}$. The marking on a battery gives the source voltage only approximately, and the larger the current, the more of it is left across the internal resistance of the battery itself.",
           "figure": "fy6-8/opt-flat"
         },
         {
           "text": "The terminal voltage decreases, and the $(I, U)$ points lie on a descending straight line.",
           "correct": true,
-          "feedback": "The readings of the model support this: when the current grows from $0.195\\,\\text{A}$ to $1.333\\,\\text{A}$, the terminal voltage decreases from $1.561\\,\\text{V}$ to $1.333\\,\\text{V}$, and the points lie on the same straight line. Every ampere reduces the terminal voltage by the same amount, because the voltage $R_\\text{s} I$ across the internal resistance of the battery is proportional to the current.",
+          "feedback": "In the model this is just what happens: when the current grows from $0.195\\,\\text{A}$ to $1.333\\,\\text{A}$, the terminal voltage decreases from $1.561\\,\\text{V}$ to $1.333\\,\\text{V}$, and the points lie on the same straight line. Every ampere reduces the terminal voltage by the same amount, because the voltage $R_\\text{s} I$ across the internal resistance of the battery is proportional to the current.",
           "figure": "fy6-8/opt-line-down"
         },
         {
@@ -96,7 +96,7 @@
       "choices": [
         {
           "text": "The terminal voltage doubles, because there are two batteries.",
-          "feedback": "The readings of the model refute this: with one battery the terminal voltage is $1.333\\,\\text{V}$ and with two in parallel $1.455\\,\\text{V}$, not double. The rises of potential of batteries in parallel are not added, because each charge passes through only one battery. A series connection gives a doubled source voltage."
+          "feedback": "In the model something else happens: with one battery the terminal voltage is $1.333\\,\\text{V}$ and with two in parallel $1.455\\,\\text{V}$, not double. The rises of potential of batteries in parallel are not added, because each charge passes through only one battery. A series connection gives a doubled source voltage."
         },
         {
           "text": "The terminal voltage stays exactly the same, because in a parallel connection the source voltage is the same as for one battery.",
@@ -105,7 +105,7 @@
         {
           "text": "The terminal voltage grows slightly, because the internal resistances of the two batteries are in parallel.",
           "correct": true,
-          "feedback": "The readings of the model support this: the terminal voltage grows from $1.333\\,\\text{V}$ to $1.455\\,\\text{V}$. The source voltage is the same as for one battery, but the internal resistance is halved, so less voltage is left across the internal resistance. Connected in series, the same batteries would give a terminal voltage of $2.286\\,\\text{V}$."
+          "feedback": "In the model this is just what happens: the terminal voltage grows from $1.333\\,\\text{V}$ to $1.455\\,\\text{V}$. The source voltage is the same as for one battery, but the internal resistance is halved, so less voltage is left across the internal resistance. Connected in series, the same batteries would give a terminal voltage of $2.286\\,\\text{V}$."
         },
         {
           "text": "The terminal voltage decreases, because the current is shared between two batteries and each gives less.",
@@ -328,7 +328,8 @@
         "The answer says that the terminal voltage decreases as the current grows so that the $(I, U)$ points lie on a descending straight line, and justifies it with numbers from the table.",
         "The answer says that the source voltage is where the line meets the vertical axis, that is the terminal voltage without a current.",
         "The answer says that the internal resistance is obtained from the ratio of the change of the terminal voltage to the change of the current, that is from the slope of the line.",
-        "The answer compares the connections with numbers: the series connection gives the largest terminal voltage, and the parallel connection raises it only a little, because the internal resistance decreases but the source voltage does not change."
+        "The answer compares the connections with numbers: the series connection gives the largest terminal voltage, and the parallel connection raises it only a little, because the internal resistance decreases but the source voltage does not change.",
+        "The answer says that the numbers are values of a model and not measurements."
       ]
     },
     {

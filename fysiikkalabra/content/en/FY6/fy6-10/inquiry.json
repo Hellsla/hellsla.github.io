@@ -55,13 +55,13 @@
       "choices": [
         {
           "text": "The force halves, because the distance doubles.",
-          "feedback": "The model's readings disprove this: at a distance of $3.0\\,\\text{cm}$ the force is $3.99\\,\\text{mN}$ and at $6.0\\,\\text{cm}$ only $0.999\\,\\text{mN}$, which is about a quarter and not a half. The force is inversely proportional to the square of the distance, so doubling the distance divides the force by four.",
+          "feedback": "In the model something else happens: at a distance of $3.0\\,\\text{cm}$ the force is $3.99\\,\\text{mN}$ and at $6.0\\,\\text{cm}$ only $0.999\\,\\text{mN}$, which is about a quarter and not a half. The force is inversely proportional to the square of the distance, so doubling the distance divides the force by four.",
           "figure": "fy6-10/opt-half"
         },
         {
           "text": "The force becomes a quarter.",
           "correct": true,
-          "feedback": "The model's readings support this: the force drops from $3.99\\,\\text{mN}$ to $0.999\\,\\text{mN}$, and at $12\\,\\text{cm}$ it is only $0.250\\,\\text{mN}$, a sixteenth. The force is inversely proportional to the square of the distance.",
+          "feedback": "In the model this is just what happens: the force drops from $3.99\\,\\text{mN}$ to $0.999\\,\\text{mN}$, and at $12\\,\\text{cm}$ it is only $0.250\\,\\text{mN}$, a sixteenth. The force is inversely proportional to the square of the distance.",
           "figure": "fy6-10/opt-quarter"
         },
         {
@@ -91,7 +91,7 @@
       "choices": [
         {
           "text": "Only the force on sphere 2 grows, because its charge grew.",
-          "feedback": "The model's readings disprove this: the force on each sphere grows from $0.999\\,\\text{mN}$ to $2.00\\,\\text{mN}$. The spheres act on each other with a force and a reaction force, which are always equal."
+          "feedback": "In the model something else happens: the force on each sphere grows from $0.999\\,\\text{mN}$ to $2.00\\,\\text{mN}$. The spheres act on each other with a force and a reaction force, which are always equal."
         },
         {
           "text": "Only the force on sphere 1 grows, because a larger charge acts on it more strongly.",
@@ -100,7 +100,7 @@
         {
           "text": "Both forces double and stay equal to each other.",
           "correct": true,
-          "feedback": "The model's readings support this: the force on each sphere grows from $0.999\\,\\text{mN}$ to $2.00\\,\\text{mN}$. The force is directly proportional to the product of the charges, and a force and its reaction force are always equal, even when the charges are different."
+          "feedback": "In the model this is just what happens: the force on each sphere grows from $0.999\\,\\text{mN}$ to $2.00\\,\\text{mN}$. The force is directly proportional to the product of the charges, and a force and its reaction force are always equal, even when the charges are different."
         },
         {
           "text": "Both forces become four times as large, because the formula has a square.",
@@ -146,7 +146,7 @@
       "type": "sim",
       "text": "Adjust the charges of the spheres and the distance, and watch how the force arrows and readings change. Mark points on the graph: how does the force depend on the distance?",
       "howto": "The sliders set the charges of the spheres $q_1$ and $q_2$ between $-40$ and $+40\\,\\text{nC}$ and the distance between the centres of the spheres $r$ between $3.0$ and $12\\,\\text{cm}$. The red arrow $\\overline{F}_{21}$ is the force with which sphere 2 acts on sphere 1, and $\\overline{F}_{12}$ the force with which sphere 1 acts on sphere 2. The arrows start on the spheres, and their length is proportional to the magnitude of the force; a very long arrow is cut short. *Mark a point* adds the present force and distance to the graph, which shows the points marked with the same charges. *Horizontal axis* switches the horizontal axis of the graph to the distance $r$ or to the inverse of the square of the distance, $\\tfrac{1}{r^2}$. *Field lines* shows the field lines of the common electric field of the spheres.",
-      "model": "The spheres are small compared with their distance, so in the model they are point charges in air, and their charges stay in place. In real spheres the charge shifts slightly on the surface when they are close together because of induction, so at very short distances the force differs from the model's value. The model also has no induction: when the charge of one sphere is zero, there is no force, although a real uncharged metal sphere would move towards a charged one. The numbers are values calculated by the model, not measurements.",
+      "model": "The spheres are small compared with their distance, so in the model they are point charges in air, and their charges stay in place. In real spheres the charge shifts slightly on the surface when they are close together because of induction, so at very short distances the force differs from the model's value. The model also has no induction: when the charge of one sphere is zero, there is no force, although a real uncharged metal sphere would move towards a charged one. A real sphere this small would already discharge into the air at a charge of about $10\\,\\text{nC}$. The numbers are values calculated by the model, not measurements.",
       "calc": "The magnitude of the force is calculated with Coulomb's law\n\n$$F = k\\,\\frac{\\lvert q_1 q_2 \\rvert}{r^2}$$\n\nwhere $$k = 8.988 \\cdot 10^{9}\\,\\tfrac{\\text{N} \\cdot \\text{m}^2}{\\text{C}^2}$$, the charges are converted to coulombs ($1\\,\\text{nC} = 10^{-9}\\,\\text{C}$) and the distance to metres, and the result is shown in millinewtons. The same $F$ acts on both spheres in opposite directions: away from the other sphere for charges of the same sign and towards the other sphere for charges of opposite signs. The field lines are drawn in small steps along the direction of the common field of the two point charges."
     },
     {
@@ -260,7 +260,8 @@
         "The answer says that the force doubles when one charge doubles.",
         "The answer says that the forces on both spheres are equal, even though the charges are different.",
         "The answer says that the sign of the charge decides whether the spheres repel or attract each other, but not the magnitude of the force.",
-        "The answer describes the direction of the field lines: outward from a positive charge and inward to a negative charge."
+        "The answer describes the direction of the field lines: outward from a positive charge and inward to a negative charge.",
+        "The answer says that the numbers are values of a model and not measurements."
       ]
     },
     {

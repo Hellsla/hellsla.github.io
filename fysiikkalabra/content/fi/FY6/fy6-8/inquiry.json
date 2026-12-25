@@ -61,13 +61,13 @@
       "choices": [
         {
           "text": "Napajännite pysyy samana, koska pariston jännite on aina siihen merkitty jännite.",
-          "feedback": "Mallin lukemat kumoavat tämän: napajännite on $1{,}561\\,\\text{V}$ virralla $0{,}195\\,\\text{A}$ mutta vain $1{,}333\\,\\text{V}$ virralla $1{,}333\\,\\text{A}$. Pariston merkintä kertoo likimain lähdejännitteen, ja osa siitä jää pariston omalle sisäiselle resistanssille sitä enemmän, mitä suurempi virta on.",
+          "feedback": "Mallissa käy toisin: napajännite on $1{,}561\\,\\text{V}$ virralla $0{,}195\\,\\text{A}$ mutta vain $1{,}333\\,\\text{V}$ virralla $1{,}333\\,\\text{A}$. Pariston merkintä kertoo likimain lähdejännitteen, ja osa siitä jää pariston omalle sisäiselle resistanssille sitä enemmän, mitä suurempi virta on.",
           "figure": "fy6-8/opt-flat"
         },
         {
           "text": "Napajännite pienenee, ja $(I, U)$-pisteet asettuvat laskevalle suoralle.",
           "correct": true,
-          "feedback": "Mallin lukemat tukevat tätä: kun virta kasvaa $0{,}195\\,\\text{A}$:stä $1{,}333\\,\\text{A}$:iin, napajännite pienenee $1{,}561\\,\\text{V}$:sta $1{,}333\\,\\text{V}$:iin, ja pisteet ovat samalla suoralla. Jokainen ampeeri pienentää napajännitettä yhtä paljon, koska pariston sisäisen resistanssin jännite $R_\\text{s} I$ on verrannollinen virtaan.",
+          "feedback": "Mallissa käy juuri näin: kun virta kasvaa $0{,}195\\,\\text{A}$:stä $1{,}333\\,\\text{A}$:iin, napajännite pienenee $1{,}561\\,\\text{V}$:sta $1{,}333\\,\\text{V}$:iin, ja pisteet ovat samalla suoralla. Jokainen ampeeri pienentää napajännitettä yhtä paljon, koska pariston sisäisen resistanssin jännite $R_\\text{s} I$ on verrannollinen virtaan.",
           "figure": "fy6-8/opt-line-down"
         },
         {
@@ -96,7 +96,7 @@
       "choices": [
         {
           "text": "Napajännite kaksinkertaistuu, koska paristoja on kaksi.",
-          "feedback": "Mallin lukemat kumoavat tämän: yhdellä paristolla napajännite on $1{,}333\\,\\text{V}$ ja kahdella rinnan $1{,}455\\,\\text{V}$, ei kaksinkertainen. Rinnan kytkettyjen paristojen potentiaalin nousut eivät summaudu, koska varaus kulkee vain yhden pariston kautta. Kaksinkertaisen lähdejännitteen antaa sarjaankytkentä."
+          "feedback": "Mallissa käy toisin: yhdellä paristolla napajännite on $1{,}333\\,\\text{V}$ ja kahdella rinnan $1{,}455\\,\\text{V}$, ei kaksinkertainen. Rinnan kytkettyjen paristojen potentiaalin nousut eivät summaudu, koska varaus kulkee vain yhden pariston kautta. Kaksinkertaisen lähdejännitteen antaa sarjaankytkentä."
         },
         {
           "text": "Napajännite pysyy täsmälleen samana, koska rinnankytkennässä lähdejännite on sama kuin yhdellä paristolla.",
@@ -105,7 +105,7 @@
         {
           "text": "Napajännite kasvaa hieman, koska kahden pariston sisäiset resistanssit ovat rinnan.",
           "correct": true,
-          "feedback": "Mallin lukemat tukevat tätä: napajännite kasvaa $1{,}333\\,\\text{V}$:sta $1{,}455\\,\\text{V}$:iin. Lähdejännite on sama kuin yhdellä paristolla, mutta sisäinen resistanssi puolittuu, joten sisäiseen resistanssiin jää vähemmän jännitettä. Sarjaan kytkettyinä samat paristot antaisivat napajännitteen $2{,}286\\,\\text{V}$."
+          "feedback": "Mallissa käy juuri näin: napajännite kasvaa $1{,}333\\,\\text{V}$:sta $1{,}455\\,\\text{V}$:iin. Lähdejännite on sama kuin yhdellä paristolla, mutta sisäinen resistanssi puolittuu, joten sisäiseen resistanssiin jää vähemmän jännitettä. Sarjaan kytkettyinä samat paristot antaisivat napajännitteen $2{,}286\\,\\text{V}$."
         },
         {
           "text": "Napajännite pienenee, koska virta jakautuu kahdelle paristolle ja kumpikin antaa vähemmän.",
@@ -328,7 +328,8 @@
         "Vastaus kertoo, että napajännite pienenee virran kasvaessa niin, että $(I, U)$-pisteet ovat laskevalla suoralla, ja perustelee sen taulukon luvuilla.",
         "Vastaus kertoo, että lähdejännite on suoran ja pystyakselin leikkauskohta eli napajännite ilman virtaa.",
         "Vastaus kertoo, että sisäinen resistanssi saadaan napajännitteen muutoksen ja virran muutoksen suhteesta eli suoran kulmakertoimesta.",
-        "Vastaus vertaa kytkentöjä luvuilla: sarjaankytkentä antaa suurimman napajännitteen, ja rinnankytkentä nostaa sitä vain vähän, koska sisäinen resistanssi pienenee mutta lähdejännite ei muutu."
+        "Vastaus vertaa kytkentöjä luvuilla: sarjaankytkentä antaa suurimman napajännitteen, ja rinnankytkentä nostaa sitä vain vähän, koska sisäinen resistanssi pienenee mutta lähdejännite ei muutu.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {

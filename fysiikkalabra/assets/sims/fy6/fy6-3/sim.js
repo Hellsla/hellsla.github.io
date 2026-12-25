@@ -3,8 +3,8 @@
 // The meters show U and I only; the student works out U : I. Models (lessons/FY6/fy6-3/lesson-answers.py):
 // resistor R = 10 Ω; lamp R(U) = R_k + (R_n − R_k)(U/U_n)^0,6 (R_k = 1,0 Ω cold, R_n = 12,0 Ω at U_n = 3,0 V: the
 // filament heats as U grows); wire R = ρ l / A at constant temperature (constantan hardly changes with temperature).
-// The right (or lower) panel is the (I, U) graph: the component's characteristic faint, the points the student marks,
-// the present reading. Moving dots show the conventional current (+ to −); their speed grows with I and the speed
+// The right (or lower) panel is the (I, U) graph: the points the student marks, the present reading, and, once the
+// component has three marked points, its characteristic faint (teacher B 1035-1041). Moving dots show the conventional current (+ to −); their speed grows with I and the speed
 // select changes only their pace. Every canvas text goes through lab(), which pushes its box to simState.labels.
 // p5.js 1.9 instance mode.
 new p5((p) => {
@@ -30,7 +30,7 @@ new p5((p) => {
     const controls = p.createDiv('').parent('sim-root').class('controls');
     readout = p.createDiv('').parent('sim-root').class('readout');
     btnMark = p.createButton(__('merkitse')).parent(controls);
-    btnMark.elt.addEventListener('click', () => { const P = params(), R = Rof(P.comp, P.U, P.l, P.A); marks.push({ key: curve(P), I: P.U / R, U: P.U }); });
+    btnMark.elt.addEventListener('click', () => { const P = params(), R = Rof(P.comp, P.U, P.l, P.A); marks.push({ comp: P.comp, key: curve(P), I: P.U / R, U: P.U }); });
     btnClear = p.createButton(__('tyhjenna')).parent(controls);
     btnClear.elt.addEventListener('click', () => { marks = []; });
     const lc = p.createElement('label').parent(controls); p.createSpan(__('komponentti')).parent(lc); selComp = p.createSelect().parent(lc);
@@ -58,7 +58,7 @@ new p5((p) => {
     lA.html(__('ala', { a: tx(P.A, 2) }));
     readout.html(__('lukemat', { u: tx(P.U, 2), i: tx(I, 3) }));
     const shown = marks.filter((m) => m.key === curve(P)).length;
-    window.simState = { comp: P.comp, U: P.U, I, R, L: P.l, A: P.A, P: P.U * I, marks: marks.length, shown, speed: Number(selSpeed.value()), narrow, labels: null };
+    window.simState = { comp: P.comp, U: P.U, I, R, L: P.l, A: P.A, P: P.U * I, marks: marks.length, shown, curve: marks.filter((m) => m.comp === P.comp).length >= 3, speed: Number(selSpeed.value()), narrow, labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600;
     narrow = cw < 500;
     const k = Math.max(1, 600 / cw);
@@ -216,10 +216,12 @@ new p5((p) => {
     lab('$0$', gx0 - 8 * sk, gy0 + 8 * sk + fs, 'r');
     lab('$I\\ (\\text{A})$', gx1 + 28 * sk, gy0 - 10 * sk, 'r');
     lab('$U\\ (\\text{V})$', gx0 + 12 * sk, gy1 - 22 * sk + fs * 0.35, 'l');
-    // the component's characteristic, faint
-    p.noFill(); p.stroke(...(P.comp === 'lamppu' ? LAMPC : INKC), 70); p.strokeWeight(3 * sk); p.beginShape();
-    for (let j = 0; j <= 60; j++) { const u = 3 * j / 60; const i = u / Rof(P.comp, u, P.l, P.A); p.vertex(GX(Math.min(i, Imax)), GY(u)); }
-    p.endShape();
+    // the component's characteristic, faint: only after three marked points, so that it does not give the shape away
+    if (window.simState.curve) {
+      p.noFill(); p.stroke(...(P.comp === 'lamppu' ? LAMPC : INKC), 70); p.strokeWeight(3 * sk); p.beginShape();
+      for (let j = 0; j <= 60; j++) { const u = 3 * j / 60; const i = u / Rof(P.comp, u, P.l, P.A); p.vertex(GX(Math.min(i, Imax)), GY(u)); }
+      p.endShape();
+    }
     // the marked points of this characteristic and the present reading
     for (const m of marks) if (m.key === curve(P) && m.I <= Imax) { p.noStroke(); p.fill(31, 41, 51, 40); p.circle(GX(m.I) + 1 * sk, GY(m.U) + 1.6 * sk, 14 * sk); p.fill(...INKC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(GX(m.I), GY(m.U), 12 * sk); }
     if (I <= Imax) {                                                    // the present reading: a halo, a lit ball on a white edge

@@ -61,11 +61,11 @@
         {
           "text": "The same current passes through both, and the larger voltage is across resistor $R_1$.",
           "correct": true,
-          "feedback": "The model's values support this: when $R_2 = 50\\,\\Omega$, a current of $40.0\\,\\text{mA}$ passes through both resistors, and the voltages are $U_1 = 4.00\\,\\text{V}$ and $U_2 = 2.00\\,\\text{V}$. The same current gives twice the voltage across twice the resistance, and the sum of the voltages is always the battery's $6.0\\,\\text{V}$."
+          "feedback": "In the model this is just what happens: when $R_2 = 50\\,\\Omega$, a current of $40.0\\,\\text{mA}$ passes through both resistors, and the voltages are $U_1 = 4.00\\,\\text{V}$ and $U_2 = 2.00\\,\\text{V}$. The same current gives twice the voltage across twice the resistance, and the sum of the voltages is always the battery's $6.0\\,\\text{V}$."
         },
         {
           "text": "A larger current passes through resistor $R_1$, because it comes first and uses up part of the current.",
-          "feedback": "The model's values refute this: the same $40.0\\,\\text{mA}$ passes through both resistors. Current is not used up in a resistor, because charge does not vanish anywhere. In a resistor the energy of the charges is transformed into internal energy of the resistor, and this shows up as the voltage $U_1 = 4.00\\,\\text{V}$."
+          "feedback": "In the model something else happens: the same $40.0\\,\\text{mA}$ passes through both resistors. Current is not used up in a resistor, because charge does not vanish anywhere. In a resistor the energy of the charges is transformed into internal energy of the resistor, and this shows up as the voltage $U_1 = 4.00\\,\\text{V}$."
         },
         {
           "text": "The same current passes through both, and the battery voltage is shared equally: $3.0\\,\\text{V}$ across each.",
@@ -73,7 +73,7 @@
         },
         {
           "text": "A larger current passes through resistor $R_2$, because its resistance is smaller.",
-          "feedback": "The model's values refute this: $40.0\\,\\text{mA}$ passes through both resistors. In a series connection the charges have only one route, so a smaller resistance cannot draw more current. Across the smaller resistance there is only a smaller voltage, $2.00\\,\\text{V}$."
+          "feedback": "In the model something else happens: $40.0\\,\\text{mA}$ passes through both resistors. In a series connection the charges have only one route, so a smaller resistance cannot draw more current. Across the smaller resistance there is only a smaller voltage, $2.00\\,\\text{V}$."
         }
       ]
     },
@@ -91,16 +91,16 @@
       "choices": [
         {
           "text": "$30\\,\\text{mA}$, because more resistance is added to the circuit to oppose the current.",
-          "feedback": "The model's values refute this: $120\\,\\text{mA}$ leaves the battery, and the total resistance is $50.0\\,\\Omega$. A resistor connected in parallel is not on the same route but opens a new route. So the total resistance decreases."
+          "feedback": "In the model something else happens: $120\\,\\text{mA}$ leaves the battery, and the total resistance is $50.0\\,\\Omega$. A resistor connected in parallel is not on the same route but opens a new route. So the total resistance decreases."
         },
         {
           "text": "$60\\,\\text{mA}$, shared equally between the two branches.",
-          "feedback": "The model's values refute this: $60.0\\,\\text{mA}$ passes through each branch, and $120\\,\\text{mA}$ leaves the battery. A battery does not always give the same current; it keeps the voltage between its terminals the same. So there is $6.0\\,\\text{V}$ across each resistor, and each gets the same current as it would alone."
+          "feedback": "In the model something else happens: $60.0\\,\\text{mA}$ passes through each branch, and $120\\,\\text{mA}$ leaves the battery. A battery does not always give the same current; it keeps the voltage between its terminals the same. So there is $6.0\\,\\text{V}$ across each resistor, and each gets the same current as it would alone."
         },
         {
           "text": "$120\\,\\text{mA}$, because each gets the same current as it would alone.",
           "correct": true,
-          "feedback": "The model's values support this: $60.0\\,\\text{mA}$ passes through each branch, and the current leaving the battery is $I = I_1 + I_2 = 120\\,\\text{mA}$. The total resistance is $50.0\\,\\Omega$, half the resistance of one resistor."
+          "feedback": "In the model this is just what happens: $60.0\\,\\text{mA}$ passes through each branch, and the current leaving the battery is $I = I_1 + I_2 = 120\\,\\text{mA}$. The total resistance is $50.0\\,\\Omega$, half the resistance of one resistor."
         }
       ]
     },

@@ -57,7 +57,7 @@
         {
           "text": "LEDin jännite pysyy lähes samana, ja virta kasvaa yli kaksinkertaiseksi.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. LEDin jännite kasvaa vain $1{,}85\\,\\text{V}$:sta $1{,}91\\,\\text{V}$:iin, mutta virta kasvaa $3{,}5\\,\\text{mA}$:sta $12{,}4\\,\\text{mA}$:iin. Lähes koko jännitteen lisäys tulee vastuksen yli, ja vastuksen jännite yli kolminkertaistuu."
+          "feedback": "Mallissa käy juuri näin. LEDin jännite kasvaa vain $1{,}85\\,\\text{V}$:sta $1{,}91\\,\\text{V}$:iin, mutta virta kasvaa $3{,}5\\,\\text{mA}$:sta $12{,}4\\,\\text{mA}$:iin. Lähes koko jännitteen lisäys tulee vastuksen yli, ja vastuksen jännite yli kolminkertaistuu."
         },
         {
           "text": "LEDin jännite ja virta kaksinkertaistuvat, kuten vastuksella.",
@@ -88,7 +88,7 @@
         {
           "text": "Keskikokoisella vastuksella, jolla jännite ja virta ovat kumpikin melko suuria.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Teho on oikosulussa nolla. Se kasvaa noin $0{,}92\\,\\text{W}$:iin, kun vastus on noin $27\\,\\Omega$, ja pienenee sitten taas: $300\\,\\Omega$:lla se on vain $0{,}12\\,\\text{W}$. Suurin teho on käyrän polvessa."
+          "feedback": "Mallissa käy juuri näin. Teho on oikosulussa nolla. Se kasvaa noin $0{,}92\\,\\text{W}$:iin, kun vastus on noin $27\\,\\Omega$, ja pienenee sitten taas: $300\\,\\Omega$:lla se on vain $0{,}12\\,\\text{W}$. Suurin teho on käyrän polvessa."
         },
         {
           "text": "Pienimmällä vastuksella, koska paneelin virta on silloin suurimmillaan.",
@@ -448,7 +448,8 @@
         "Vastaus kertoo taulukon luvuilla, että LEDin jännite pysyi lähes vakiona mutta virta kasvoi moninkertaiseksi.",
         "Vastaus kertoo, että jännitteen lisäys tuli vastuksen yli, joten vastus määrää virran.",
         "Vastaus kertoo, että estosuunnassa virta oli nolla ja koko lähteen jännite oli LEDin yli.",
-        "Vastaus nimeää taulukosta vastuksen, jolla teho oli suurin, ja perustelee, miksi teho oli pieni oikosulussa ja suurella vastuksella."
+        "Vastaus nimeää taulukosta vastuksen, jolla teho oli suurin, ja perustelee, miksi teho oli pieni oikosulussa ja suurella vastuksella.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {

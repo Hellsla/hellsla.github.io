@@ -55,13 +55,13 @@
       "choices": [
         {
           "text": "Voima puolittuu, koska etäisyys kaksinkertaistuu.",
-          "feedback": "Mallin lukemat kumoavat tämän: etäisyydellä $3{,}0\\,\\text{cm}$ voima on $3{,}99\\,\\text{mN}$ ja etäisyydellä $6{,}0\\,\\text{cm}$ vain $0{,}999\\,\\text{mN}$, siis noin neljäsosa eikä puolet. Voima on kääntäen verrannollinen etäisyyden neliöön, joten kaksinkertainen etäisyys jakaa voiman neljällä.",
+          "feedback": "Mallissa käy toisin: etäisyydellä $3{,}0\\,\\text{cm}$ voima on $3{,}99\\,\\text{mN}$ ja etäisyydellä $6{,}0\\,\\text{cm}$ vain $0{,}999\\,\\text{mN}$, siis noin neljäsosa eikä puolet. Voima on kääntäen verrannollinen etäisyyden neliöön, joten kaksinkertainen etäisyys jakaa voiman neljällä.",
           "figure": "fy6-10/opt-half"
         },
         {
           "text": "Voima pienenee neljäsosaan.",
           "correct": true,
-          "feedback": "Mallin lukemat tukevat tätä: voima pienenee $3{,}99\\,\\text{mN}$:sta $0{,}999\\,\\text{mN}$:iin, ja etäisyydellä $12\\,\\text{cm}$ se on enää $0{,}250\\,\\text{mN}$ eli kuudestoistaosa. Voima on kääntäen verrannollinen etäisyyden neliöön.",
+          "feedback": "Mallissa käy juuri näin: voima pienenee $3{,}99\\,\\text{mN}$:sta $0{,}999\\,\\text{mN}$:iin, ja etäisyydellä $12\\,\\text{cm}$ se on enää $0{,}250\\,\\text{mN}$ eli kuudestoistaosa. Voima on kääntäen verrannollinen etäisyyden neliöön.",
           "figure": "fy6-10/opt-quarter"
         },
         {
@@ -91,7 +91,7 @@
       "choices": [
         {
           "text": "Vain palloon 2 vaikuttava voima kasvaa, koska sen varaus kasvoi.",
-          "feedback": "Mallin lukemat kumoavat tämän: kumpaankin palloon vaikuttava voima kasvaa $0{,}999\\,\\text{mN}$:sta $2{,}00\\,\\text{mN}$:iin. Pallot vaikuttavat toisiinsa voimalla ja vastavoimalla, jotka ovat aina yhtä suuret."
+          "feedback": "Mallissa käy toisin: kumpaankin palloon vaikuttava voima kasvaa $0{,}999\\,\\text{mN}$:sta $2{,}00\\,\\text{mN}$:iin. Pallot vaikuttavat toisiinsa voimalla ja vastavoimalla, jotka ovat aina yhtä suuret."
         },
         {
           "text": "Vain palloon 1 vaikuttava voima kasvaa, koska suurempi varaus vaikuttaa siihen voimakkaammin.",
@@ -100,7 +100,7 @@
         {
           "text": "Molemmat voimat kaksinkertaistuvat ja pysyvät keskenään yhtä suurina.",
           "correct": true,
-          "feedback": "Mallin lukemat tukevat tätä: kumpaankin palloon vaikuttava voima kasvaa $0{,}999\\,\\text{mN}$:sta $2{,}00\\,\\text{mN}$:iin. Voima on suoraan verrannollinen varausten tuloon, ja voima ja vastavoima ovat aina yhtä suuret, vaikka varaukset ovat eri suuret."
+          "feedback": "Mallissa käy juuri näin: kumpaankin palloon vaikuttava voima kasvaa $0{,}999\\,\\text{mN}$:sta $2{,}00\\,\\text{mN}$:iin. Voima on suoraan verrannollinen varausten tuloon, ja voima ja vastavoima ovat aina yhtä suuret, vaikka varaukset ovat eri suuret."
         },
         {
           "text": "Molemmat voimat nelinkertaistuvat, koska kaavassa on neliö.",
@@ -146,7 +146,7 @@
       "type": "sim",
       "text": "Säädä pallojen varauksia ja etäisyyttä ja katso, miten voimanuolet ja lukemat muuttuvat. Merkitse pisteitä kuvaajaan: miten voima riippuu etäisyydestä?",
       "howto": "Liukusäätimet asettavat pallojen varaukset $q_1$ ja $q_2$ välillä $-40$–$+40\\,\\text{nC}$ ja pallojen keskipisteiden etäisyyden $r$ välillä $3{,}0$–$12\\,\\text{cm}$. Punainen nuoli $\\overline{F}_{21}$ on voima, jolla pallo 2 vaikuttaa palloon 1, ja $\\overline{F}_{12}$ voima, jolla pallo 1 vaikuttaa palloon 2. Nuolet alkavat palloista, ja niiden pituus on verrannollinen voiman suuruuteen; hyvin pitkä nuoli on katkaistu. *Merkitse piste* lisää nykyisen voiman ja etäisyyden kuvaajaan, joka näyttää samoilla varauksilla merkityt pisteet. *Vaaka-akseli* vaihtaa kuvaajan vaaka-akseliksi etäisyyden $r$ tai etäisyyden neliön käänteisluvun $\\tfrac{1}{r^2}$. *Kenttäviivat* näyttää pallojen yhteisen sähkökentän kenttäviivat.",
-      "model": "Pallot ovat pieniä verrattuna niiden etäisyyteen, joten mallissa ne ovat pistevarauksia ilmassa, ja niiden varaukset pysyvät paikallaan. Todellisissa palloissa varaus siirtyy lähellä toisiaan hieman pallojen pinnalla influenssin vuoksi, joten aivan lähekkäin voima poikkeaa mallin arvosta. Mallissa ei myöskään ole influenssia: kun toisen pallon varaus on nolla, voimaa ei ole, vaikka todellinen varaukseton metallipallo vetäytyisi varattua palloa kohti. Luvut ovat mallin laskemia arvoja, eivät mittauksia.",
+      "model": "Pallot ovat pieniä verrattuna niiden etäisyyteen, joten mallissa ne ovat pistevarauksia ilmassa, ja niiden varaukset pysyvät paikallaan. Todellisissa palloissa varaus siirtyy lähellä toisiaan hieman pallojen pinnalla influenssin vuoksi, joten aivan lähekkäin voima poikkeaa mallin arvosta. Mallissa ei myöskään ole influenssia: kun toisen pallon varaus on nolla, voimaa ei ole, vaikka todellinen varaukseton metallipallo vetäytyisi varattua palloa kohti. Todellisesta näin pienestä pallosta varaus purkautuisi ilmaan jo noin $10\\,\\text{nC}$:n varauksella. Luvut ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Voiman suuruus lasketaan Coulombin lailla\n\n$$F = k\\,\\frac{\\lvert q_1 q_2 \\rvert}{r^2}$$\n\nmissä $$k = 8{,}988 \\cdot 10^{9}\\,\\tfrac{\\text{N} \\cdot \\text{m}^2}{\\text{C}^2}$$, varaukset muunnetaan coulombeiksi ($1\\,\\text{nC} = 10^{-9}\\,\\text{C}$) ja etäisyys metreiksi, ja tulos näytetään millinewtoneina. Molempiin palloihin vaikuttaa sama $F$ vastakkaisiin suuntiin: samanmerkkisillä varauksilla poispäin toisesta pallosta ja erimerkkisillä toista palloa kohti. Kenttäviivat piirretään kahden pistevarauksen yhteisen kentän suuntaan pienin askelin."
     },
     {
@@ -260,7 +260,8 @@
         "Vastaus kertoo, että voima kaksinkertaistuu, kun toinen varaus kaksinkertaistuu.",
         "Vastaus kertoo, että molempiin palloihin vaikuttavat voimat ovat yhtä suuret, vaikka varaukset ovat eri suuret.",
         "Vastaus kertoo, että varauksen merkki määrää, hylkivätkö vai vetävätkö pallot toisiaan, mutta ei voiman suuruutta.",
-        "Vastaus kuvaa kenttäviivojen suunnan: positiivisesta varauksesta ulospäin ja negatiiviseen sisäänpäin."
+        "Vastaus kuvaa kenttäviivojen suunnan: positiivisesta varauksesta ulospäin ja negatiiviseen sisäänpäin.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {

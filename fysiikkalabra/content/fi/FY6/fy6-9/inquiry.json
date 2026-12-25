@@ -60,7 +60,7 @@
       "choices": [
         {
           "text": "Virta pysyy $2{,}2\\,\\text{A}$:ssa, kunnes kenno on täynnä, koska laturin jännite ei muutu.",
-          "feedback": "Mallin arvot kumoavat tämän: puolen tunnin kuluttua virta on noin $1{,}5\\,\\text{A}$ ja tunnin kuluttua noin $1{,}0\\,\\text{A}$. Virtaa ei määrää laturin jännite yksin vaan laturin jännitteen ja kennon lähdejännitteen erotus, ja lähdejännite kasvaa kennon latautuessa."
+          "feedback": "Mallissa käy toisin: puolen tunnin kuluttua virta on noin $1{,}5\\,\\text{A}$ ja tunnin kuluttua noin $1{,}0\\,\\text{A}$. Virtaa ei määrää laturin jännite yksin vaan laturin jännitteen ja kennon lähdejännitteen erotus, ja lähdejännite kasvaa kennon latautuessa."
         },
         {
           "text": "Virta kasvaa, koska täyttyvä kenno ottaa vastaan yhä enemmän varausta ja vetää virtaa.",
@@ -69,7 +69,7 @@
         {
           "text": "Virta pienenee, koska kennon lähdejännite kasvaa ja sen ero laturin jännitteeseen pienenee.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: lähdejännite nousee $3{,}40\\,\\text{V}$:sta noin $4{,}0\\,\\text{V}$:iin tunnissa, ja virta pienenee $2{,}2\\,\\text{A}$:sta noin $1{,}0\\,\\text{A}$:iin. Virtaa ajaa laturin jännitteen ja lähdejännitteen erotus, joten erotuksen pienentyessä virta pienenee."
+          "feedback": "Mallissa käy juuri näin: lähdejännite nousee $3{,}40\\,\\text{V}$:sta noin $4{,}0\\,\\text{V}$:iin tunnissa, ja virta pienenee $2{,}2\\,\\text{A}$:sta noin $1{,}0\\,\\text{A}$:iin. Virtaa ajaa laturin jännitteen ja lähdejännitteen erotus, joten erotuksen pienentyessä virta pienenee."
         },
         {
           "text": "Virta pienenee, koska kennon sisäinen resistanssi kasvaa nopeasti latauksen aikana.",
@@ -100,7 +100,7 @@
         {
           "text": "Virta kulkee kennosta laturiin, ja kenno purkautuu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: virta on $-0{,}88\\,\\text{A}$ eli toiseen suuntaan kuin latauksessa, ja varaustaso laskee. Kennon lähdejännite $4{,}04\\,\\text{V}$ on suurempi kuin laturin $3{,}6\\,\\text{V}$, joten kenno toimii jännitelähteenä ja laturi kuormana."
+          "feedback": "Mallissa käy juuri näin: virta on $-0{,}88\\,\\text{A}$ eli toiseen suuntaan kuin latauksessa, ja varaustaso laskee. Kennon lähdejännite $4{,}04\\,\\text{V}$ on suurempi kuin laturin $3{,}6\\,\\text{V}$, joten kenno toimii jännitelähteenä ja laturi kuormana."
         },
         {
           "text": "Kenno latautuu yhtä nopeasti kuin ennenkin, koska laturista virta kulkee aina akkuun.",
@@ -253,6 +253,21 @@
       "min": 2
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Selittääkö malli puhelimen latauksen?",
+      "prompt": "Luvun alun puhelimessa varaustaso nousi $10\\,\\%$:sta noin $50\\,\\%$:iin puolessa tunnissa, mutta viimeiset kymmenen prosenttia kestivät lähes yhtä kauan.\n\na) Aseta laturin jännitteeksi $4{,}5\\,\\text{V}$ ja resistanssiksi $0{,}4\\,\\Omega$. Etsi simulaatiolla, kuinka kauan lataus $10\\,\\%$:sta noin $50\\,\\%$:iin kestää ja kuinka kauan $90\\,\\%$:sta täyteen. Kumpi alun väitteistä toteutuu mallissa?\n\nb) Muuta vain laturin jännitettä niin, että viimeiset kymmenen prosenttia kestävät vähintään yhtä kauan kuin lataus $10\\,\\%$:sta $50\\,\\%$:iin. Selitä jännitelain avulla, miksi muutos vaikuttaa enemmän latauksen loppuun kuin alkuun.\n\nc) Nimeä yksi asia, jossa malli eroaa oikeasta puhelimen laturista. Mitä mittaisit oikeasta puhelimesta, jotta voisit tarkistaa mallin?",
+      "model": "a) Kun varaustaso alussa on $10\\,\\%$, se on $0{,}5\\,\\text{h}$:n kuluttua $52\\,\\%$. Kun alku on $90\\,\\%$, varaustaso on $0{,}2\\,\\text{h}$:n kuluttua $97\\,\\%$, ja $0{,}3\\,\\text{h}$:n kohdalla kenno on täynnä. Ensimmäinen väite toteutuu, toinen ei: viimeiset kymmenen prosenttia kestävät noin $0{,}3\\,\\text{h}$ eli selvästi vähemmän kuin $0{,}5\\,\\text{h}$.\n\nb) Esimerkiksi jännitteellä $4{,}3\\,\\text{V}$ lataus $10\\,\\%$:sta $50\\,\\%$:iin kestää hieman yli $0{,}6\\,\\text{h}$ ($0{,}6\\,\\text{h}$:n kohdalla $49\\,\\%$), ja viimeiset kymmenen prosenttia kestävät $0{,}7$–$0{,}8\\,\\text{h}$. Virta on $I = (U_\\text{lat} - E) : (R + R_\\text{s})$. Lopussa lähdejännite on lähellä $4{,}2\\,\\text{V}$:a, joten erotus $U_\\text{lat} - E$ on pieni: $4{,}5\\,\\text{V}$:n laturilla se on täydessä kennossa $0{,}3\\,\\text{V}$ ja $4{,}3\\,\\text{V}$:n laturilla vain $0{,}1\\,\\text{V}$. Virta pienenee siis lopussa kolmasosaan. Alussa erotus on suuri, $1{,}02\\,\\text{V}$ tai $0{,}82\\,\\text{V}$, joten sama $0{,}2\\,\\text{V}$:n muutos vaikuttaa vähän.\n\nc) Esimerkiksi: malli pitää laturin jännitteen vakiona koko ajan, mutta oikea laturi lataa ensin vakiovirralla ja vasta lopussa vakiojännitteellä. Mallin kennon lähdejännite kasvaa myös tasaisesti, oikean ei. Tarkistusta varten kirjaisin puhelimen varaustason esimerkiksi viiden minuutin välein ja piirtäisin sen ajan funktiona. Simulaation luvut ovat mallin arvoja, joten vasta mittaus kertoo, kuinka hyvin malli kuvaa puhelinta.",
+      "criteria": [
+        "Luin molemmat latausajat simulaatiosta ja vertasin niitä alun väitteisiin.",
+        "Löysin jännitteen, jolla loppu kestää vähintään yhtä kauan.",
+        "Perustelin muutoksen erotuksella $U_\\text{lat} - E$.",
+        "Nimesin mallin rajan ja mittauksen, jolla sen voi tarkistaa."
+      ]
+    },
+    {
       "id": "johtopaatos",
       "stage": "tutki",
       "type": "explain",
@@ -267,7 +282,8 @@
         "Vastaus kertoo taulukon luvuilla, että virta pieneni ja lähdejännite kasvoi latauksen aikana.",
         "Vastaus selittää virran pienenemisen laturin jännitteen ja lähdejännitteen erotuksen pienenemisellä.",
         "Vastaus kertoo, että kenno latautuu vain, kun laturin jännite on suurempi kuin kennon lähdejännite.",
-        "Vastaus kertoo, että liian pienellä laturin jännitteellä virta kääntyy ja kenno purkautuu."
+        "Vastaus kertoo, että liian pienellä laturin jännitteellä virta kääntyy ja kenno purkautuu.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {

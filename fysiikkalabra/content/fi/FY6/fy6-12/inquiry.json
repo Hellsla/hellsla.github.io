@@ -56,7 +56,7 @@
       "choices": [
         {
           "text": "Liike-energia kaksinkertaistuu, koska protoni kiihtyy kaksi kertaa pidemmän matkan.",
-          "feedback": "Mallin arvot kumoavat tämän: liike-energia on $500\\,\\text{eV}$ kaikilla levyjen väleillä. Kun jännite pysyy samana, suurempi väli tekee kentästä heikomman, $E = U : d$. Voima puolittuu ja matka kaksinkertaistuu, joten työ $qEd = qU$ pysyy samana."
+          "feedback": "Mallissa käy toisin: liike-energia on $500\\,\\text{eV}$ kaikilla levyjen väleillä. Kun jännite pysyy samana, suurempi väli tekee kentästä heikomman, $E = U : d$. Voima puolittuu ja matka kaksinkertaistuu, joten työ $qEd = qU$ pysyy samana."
         },
         {
           "text": "Liike-energia puolittuu, koska kenttä heikkenee puoleen.",
@@ -65,7 +65,7 @@
         {
           "text": "Liike-energia pysyy samana, koska energia riippuu vain potentiaalierosta.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: liike-energia on $500\\,\\text{eV}$ levyjen välistä riippumatta, vaikka kenttä ja kiihdytysaika muuttuvat. Kenttä tekee työn $qEd = qU$, joka riippuu vain varauksesta ja potentiaalierosta."
+          "feedback": "Mallissa käy juuri näin: liike-energia on $500\\,\\text{eV}$ levyjen välistä riippumatta, vaikka kenttä ja kiihdytysaika muuttuvat. Kenttä tekee työn $qEd = qU$, joka riippuu vain varauksesta ja potentiaalierosta."
         }
       ]
     },
@@ -83,7 +83,7 @@
       "choices": [
         {
           "text": "Protonin liike-energia on suurempi, koska sen massa on paljon suurempi.",
-          "feedback": "Mallin arvot kumoavat tämän: kumpikin saa $500\\,\\text{eV}$. Liike-energia tulee kentän työstä $qU$, ja kummankin varauksen suuruus on $e$. Massa ratkaisee vain sen, millä nopeudella sama energia saavutetaan: protoni liikkuu perillä noin $310\\,\\text{km/s}$, elektroni noin $13\\,000\\,\\text{km/s}$."
+          "feedback": "Mallissa käy toisin: kumpikin saa $500\\,\\text{eV}$. Liike-energia tulee kentän työstä $qU$, ja kummankin varauksen suuruus on $e$. Massa ratkaisee vain sen, millä nopeudella sama energia saavutetaan: protoni liikkuu perillä noin $310\\,\\text{km/s}$, elektroni noin $13\\,000\\,\\text{km/s}$."
         },
         {
           "text": "Elektronin liike-energia on suurempi, koska kevyt hiukkanen kiihtyy enemmän.",
@@ -92,7 +92,7 @@
         {
           "text": "Liike-energiat ovat yhtä suuret, koska varausten suuruudet ovat samat ja potentiaaliero on sama.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kumpikin saa $500\\,\\text{eV}$, vaikka elektroni kulkee kohti suurempaa ja protoni kohti pienempää potentiaalia. Nopeudet eroavat paljon: elektroni on perillä noin $43$ kertaa nopeampi, koska sen massa on paljon pienempi."
+          "feedback": "Mallissa käy juuri näin: kumpikin saa $500\\,\\text{eV}$, vaikka elektroni kulkee kohti suurempaa ja protoni kohti pienempää potentiaalia. Nopeudet eroavat paljon: elektroni on perillä noin $43$ kertaa nopeampi, koska sen massa on paljon pienempi."
         },
         {
           "text": "Elektroni ei saa liike-energiaa, koska negatiivinen varaus liikkuisi vain kohti pienempää potentiaalia.",
@@ -220,7 +220,8 @@
         "Vastaus kertoo, että liike-energia pysyy samana, kun vain levyjen väli muuttuu, ja perustelee sen taulukon luvuilla.",
         "Vastaus kertoo, että suurempi väli heikentää kenttää ja pidentää kiihdytysaikaa.",
         "Vastaus kertoo, että protoni ja elektroni saavat saman energian mutta elektronin nopeus on paljon suurempi pienemmän massan vuoksi.",
-        "Vastaus kertoo, että kaksinkertainen varaus antaa kaksinkertaisen energian."
+        "Vastaus kertoo, että kaksinkertainen varaus antaa kaksinkertaisen energian.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {

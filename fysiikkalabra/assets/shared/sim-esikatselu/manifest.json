@@ -330,9 +330,9 @@
   "settled": true
  },
  "fy6-3": {
-  "hash": "5d51c5d0dec40f7e",
+  "hash": "bdd910625f5837df",
   "title": "Resistanssi ja Ohmin laki",
-  "bytes": 6314,
+  "bytes": 5744,
   "settled": false
  },
  "fy6-4": {
@@ -342,15 +342,15 @@
   "settled": false
  },
  "fy6-5": {
-  "hash": "5d60b36dc05f49e4",
+  "hash": "d490125da923cc28",
   "title": "Kirchhoffin lait ja potentiaali virtapiirissä",
-  "bytes": 8756,
+  "bytes": 9056,
   "settled": true
  },
  "fy6-6": {
-  "hash": "36a0c7ed34ecb065",
+  "hash": "ebc5930c182b1bdf",
   "title": "Sähköteho ja vastuksen lämpeneminen",
-  "bytes": 5982,
+  "bytes": 6238,
   "settled": true
  },
  "fy6-8": {
@@ -360,33 +360,33 @@
   "settled": false
  },
  "fy6-9": {
-  "hash": "8a981e6241519c54",
+  "hash": "51c78dbbb22d2eb6",
   "title": "Akut ja latauspiiri",
-  "bytes": 6272,
+  "bytes": 6338,
   "settled": true
  },
  "fy6-10": {
-  "hash": "da8318136522cb08",
+  "hash": "040d076de1619345",
   "title": "Sähkövaraus ja Coulombin laki",
-  "bytes": 4618,
+  "bytes": 4540,
   "settled": true
  },
  "fy6-11": {
-  "hash": "e45c2b22501d173f",
+  "hash": "a272f0eead8da86f",
   "title": "Homogeeninen sähkökenttä",
-  "bytes": 3446,
+  "bytes": 3504,
   "settled": true
  },
  "fy6-12": {
-  "hash": "a0750ed546d1c3c1",
+  "hash": "0d023f4c87952c1d",
   "title": "Potentiaalienergia ja potentiaali sähkökentässä",
-  "bytes": 4786,
+  "bytes": 4502,
   "settled": true
  },
  "fy6-13": {
-  "hash": "cfc652117222198f",
+  "hash": "f072b8317361d35f",
   "title": "Kondensaattori ja sen energia",
-  "bytes": 4960,
+  "bytes": 5022,
   "settled": true
  },
  "fy6-14": {

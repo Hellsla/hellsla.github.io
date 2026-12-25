@@ -60,13 +60,13 @@
       "choices": [
         {
           "text": "Virta kaksinkertaistuu, koska virta on suoraan verrannollinen jännitteeseen.",
-          "feedback": "Mallin arvot kumoavat tämän: virta kasvaa $0{,}182\\,\\text{A}$:sta vain $0{,}250\\,\\text{A}$:iin, noin 1,4-kertaiseksi. Suora verrannollisuus pätee vain, jos resistanssi pysyy samana. Lampun lanka kuumenee jännitteen kasvaessa, ja kuuman langan resistanssi on suurempi: $U : I$ kasvaa $8{,}3\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin.",
+          "feedback": "Mallissa käy toisin: virta kasvaa $0{,}182\\,\\text{A}$:sta vain $0{,}250\\,\\text{A}$:iin, noin 1,4-kertaiseksi. Suora verrannollisuus pätee vain, jos resistanssi pysyy samana. Lampun lanka kuumenee jännitteen kasvaessa, ja kuuman langan resistanssi on suurempi: $U : I$ kasvaa $8{,}3\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin.",
           "figure": "fy6-3/opt-double"
         },
         {
           "text": "Virta kasvaa, mutta alle kaksinkertaiseksi.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: virta kasvaa $0{,}182\\,\\text{A}$:sta $0{,}250\\,\\text{A}$:iin eli noin 1,4-kertaiseksi. Suhde $U : I$ kasvaa $8{,}3\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin, koska lanka kuumenee ja kuuman metallin resistanssi on suurempi.",
+          "feedback": "Mallissa käy juuri näin: virta kasvaa $0{,}182\\,\\text{A}$:sta $0{,}250\\,\\text{A}$:iin eli noin 1,4-kertaiseksi. Suhde $U : I$ kasvaa $8{,}3\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin, koska lanka kuumenee ja kuuman metallin resistanssi on suurempi.",
           "figure": "fy6-3/opt-less"
         },
         {
@@ -95,12 +95,12 @@
       "choices": [
         {
           "text": "Resistanssi pysyy samana, koska lanka on samaa ainetta.",
-          "feedback": "Mallin arvot kumoavat tämän: $1{,}00\\,\\text{m}$:n langan resistanssi on $2{,}50\\,\\Omega$ ja $2{,}00\\,\\text{m}$:n langan $5{,}00\\,\\Omega$. Aine määrää resistiivisyyden, mutta resistanssi riippuu myös langan mitoista: pitkässä langassa elektronit törmäilevät ioneihin pidemmän matkan."
+          "feedback": "Mallissa käy toisin: $1{,}00\\,\\text{m}$:n langan resistanssi on $2{,}50\\,\\Omega$ ja $2{,}00\\,\\text{m}$:n langan $5{,}00\\,\\Omega$. Aine määrää resistiivisyyden, mutta resistanssi riippuu myös langan mitoista: pitkässä langassa elektronit törmäilevät ioneihin pidemmän matkan."
         },
         {
           "text": "Resistanssi kaksinkertaistuu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $1{,}00\\,\\text{m}$:n langassa virta on $0{,}600\\,\\text{A}$ ja $U : I = 2{,}50\\,\\Omega$, $2{,}00\\,\\text{m}$:n langassa $0{,}300\\,\\text{A}$ ja $5{,}00\\,\\Omega$. Kaksi kertaa pidempi lanka on kuin kaksi lyhyttä lankaa peräkkäin."
+          "feedback": "Mallissa käy juuri näin: $1{,}00\\,\\text{m}$:n langassa virta on $0{,}600\\,\\text{A}$ ja $U : I = 2{,}50\\,\\Omega$, $2{,}00\\,\\text{m}$:n langassa $0{,}300\\,\\text{A}$ ja $5{,}00\\,\\Omega$. Kaksi kertaa pidempi lanka on kuin kaksi lyhyttä lankaa peräkkäin."
         },
         {
           "text": "Resistanssi puolittuu, koska pidemmässä langassa on enemmän elektroneja kuljettamassa virtaa.",
@@ -108,7 +108,7 @@
         },
         {
           "text": "Resistanssi nelinkertaistuu, koska sekä matka että törmäykset kaksinkertaistuvat.",
-          "feedback": "Mallin arvot kumoavat tämän: resistanssi on $2{,}50\\,\\Omega$ ja $5{,}00\\,\\Omega$, siis kaksinkertainen. Törmäysten määrä kasvaa samassa suhteessa kuin matka; ne eivät ole kaksi erillistä tekijää."
+          "feedback": "Mallissa käy toisin: resistanssi on $2{,}50\\,\\Omega$ ja $5{,}00\\,\\Omega$, siis kaksinkertainen. Törmäysten määrä kasvaa samassa suhteessa kuin matka; ne eivät ole kaksi erillistä tekijää."
         }
       ]
     },

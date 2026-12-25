@@ -56,12 +56,12 @@
       "choices": [
         {
           "text": "The energy doubles, because the voltage doubles.",
-          "feedback": "The values of the model contradict this: the energy grows from $11\\,\\mu\\text{J}$ to $44\\,\\mu\\text{J}$, that is, to four times as much. When the voltage doubles, the charge also doubles, and the energy $\\tfrac{1}{2} Q U$ is their product."
+          "feedback": "In the model something else happens: the energy grows from $11\\,\\mu\\text{J}$ to $44\\,\\mu\\text{J}$, that is, to four times as much. When the voltage doubles, the charge also doubles, and the energy $\\tfrac{1}{2} Q U$ is their product."
         },
         {
           "text": "The energy becomes four times as large, because both the charge and the voltage double.",
           "correct": true,
-          "feedback": "The values of the model support this: the charge grows from $44\\,\\text{nC}$ to $89\\,\\text{nC}$ and the energy from $11\\,\\mu\\text{J}$ to $44\\,\\mu\\text{J}$. The energy $\\tfrac{1}{2} Q U$ is the product of the charge and the voltage, and both double."
+          "feedback": "In the model this is just what happens: the charge grows from $44\\,\\text{nC}$ to $89\\,\\text{nC}$ and the energy from $11\\,\\mu\\text{J}$ to $44\\,\\mu\\text{J}$. The energy $\\tfrac{1}{2} Q U$ is the product of the charge and the voltage, and both double."
         },
         {
           "text": "The energy stays the same, because the capacitor does not change.",
@@ -88,7 +88,7 @@
         {
           "text": "The voltage decreases, because the charge stays the same but the capacitance increases.",
           "correct": true,
-          "feedback": "The values of the model support this: the charge stays at $89\\,\\text{nC}$, and the voltage drops from $1.0\\,\\text{kV}$ to about $0.18\\,\\text{kV}$. The glass becomes polarised and weakens the field, so $U = \\tfrac{Q}{C}$ decreases."
+          "feedback": "In the model this is just what happens: the charge stays at $89\\,\\text{nC}$, and the voltage drops from $1.0\\,\\text{kV}$ to about $0.18\\,\\text{kV}$. The glass becomes polarised and weakens the field, so $U = \\tfrac{Q}{C}$ decreases."
         },
         {
           "text": "The voltage stays at $1.0\\,\\text{kV}$, because the capacitor was charged to that voltage.",
@@ -422,7 +422,8 @@
         "The answer states with numbers from the table that $Q : U$ stayed constant, that is, the charge is proportional to the voltage.",
         "The answer states that the energy became four times as large when the voltage doubled, and justifies this with the product of the charge and the voltage.",
         "The answer states that the capacitance decreased as the distance of the plates increased.",
-        "The answer states that in a disconnected capacitor the charge stayed the same but the voltage and the energy decreased because of the dielectric."
+        "The answer states that in a disconnected capacitor the charge stayed the same but the voltage and the energy decreased because of the dielectric.",
+        "The answer says that the numbers are values of a model and not measurements."
       ]
     },
     {

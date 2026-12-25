@@ -61,7 +61,7 @@
       "choices": [
         {
           "text": "Kumpaankin haaraan kulkee $0{,}30\\,\\text{A}$, koska lähteen virta riittää kumpaankin haaraan.",
-          "feedback": "Mallin arvot kumoavat tämän: haarojen virrat ovat $0{,}20\\,\\text{A}$ ja $0{,}10\\,\\text{A}$, yhteensä $0{,}30\\,\\text{A}$. Varausta ei synny haarautumispisteessä, joten haaroihin ei voi lähteä enempää virtaa kuin pisteeseen tulee."
+          "feedback": "Mallissa käy toisin: haarojen virrat ovat $0{,}20\\,\\text{A}$ ja $0{,}10\\,\\text{A}$, yhteensä $0{,}30\\,\\text{A}$. Varausta ei synny haarautumispisteessä, joten haaroihin ei voi lähteä enempää virtaa kuin pisteeseen tulee."
         },
         {
           "text": "Kumpaankin haaraan kulkee $0{,}15\\,\\text{A}$, koska virta jakautuu tasan.",
@@ -70,7 +70,7 @@
         {
           "text": "Haarojen virrat ovat yhteensä $0{,}30\\,\\text{A}$, ja pienemmän resistanssin haaraan kulkee suurempi virta.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $30\\,\\Omega$:n haarassa kulkee $0{,}20\\,\\text{A}$ ja $60\\,\\Omega$:n haarassa $0{,}10\\,\\text{A}$, yhteensä $0{,}30\\,\\text{A}$. Haarojen yli on sama jännite $6{,}0\\,\\text{V}$, joten Ohmin lain mukaan puolet pienempi resistanssi saa kaksinkertaisen virran."
+          "feedback": "Mallissa käy juuri näin: $30\\,\\Omega$:n haarassa kulkee $0{,}20\\,\\text{A}$ ja $60\\,\\Omega$:n haarassa $0{,}10\\,\\text{A}$, yhteensä $0{,}30\\,\\text{A}$. Haarojen yli on sama jännite $6{,}0\\,\\text{V}$, joten Ohmin lain mukaan puolet pienempi resistanssi saa kaksinkertaisen virran."
         },
         {
           "text": "Haarojen virrat ovat yhteensä $0{,}30\\,\\text{A}$, ja suuremman resistanssin haaraan kulkee suurempi virta.",
@@ -92,12 +92,12 @@
       "choices": [
         {
           "text": "Lukema pienenee tasaisesti, mitä pidemmälle johdinta pitkin kuljetaan plusnavasta.",
-          "feedback": "Mallin lukemat eivät tue tätä: saman johtimen kaikissa kohdissa lukema on sama, esimerkiksi kohdissa $B$ ja $C$ $6{,}0\\,\\text{V}$. Johtimen resistanssi on niin pieni, että potentiaali ei siinä muutu; se laskee vain vastuksissa."
+          "feedback": "Mallissa käy toisin: saman johtimen kaikissa kohdissa lukema on sama, esimerkiksi kohdissa $B$ ja $C$ $6{,}0\\,\\text{V}$. Johtimen resistanssi on niin pieni, että potentiaali ei siinä muutu; se laskee vain vastuksissa."
         },
         {
           "text": "Lukema muuttuu vain vastusten kohdalla, ja saman johtimen kaikissa kohdissa se on sama.",
           "correct": true,
-          "feedback": "Mallin lukemat vahvistavat tämän: lukema on plusnavan jälkeen ($A$) $9{,}0\\,\\text{V}$, kohdissa $B$ ja $C$ $6{,}0\\,\\text{V}$ ja kohdissa $D$, $E$ ja $F$ $0\\,\\text{V}$. Potentiaali laskee vastuksessa $R_1$ $3{,}0\\,\\text{V}$ ja haaran vastuksessa $6{,}0\\,\\text{V}$, yhteensä lähteen jännitteen verran."
+          "feedback": "Mallissa käy juuri näin: lukema on plusnavan jälkeen ($A$) $9{,}0\\,\\text{V}$, kohdissa $B$ ja $C$ $6{,}0\\,\\text{V}$ ja kohdissa $D$, $E$ ja $F$ $0\\,\\text{V}$. Potentiaali laskee vastuksessa $R_1$ $3{,}0\\,\\text{V}$ ja haaran vastuksessa $6{,}0\\,\\text{V}$, yhteensä lähteen jännitteen verran."
         },
         {
           "text": "Lukema on joka kohdassa $9{,}0\\,\\text{V}$, koska lähteen jännite vaikuttaa koko piirissä.",
@@ -105,7 +105,7 @@
         },
         {
           "text": "Lukema on nolla kaikkialla paitsi lähteen plusnavassa, koska jännite on vain lähteessä.",
-          "feedback": "Mallin arvot kumoavat tämän: kohdissa $B$ ja $C$ lukema on $6{,}0\\,\\text{V}$. Mittari näyttää mittauskohdan potentiaalin nollakohtaan nähden, ja potentiaali laskee vähitellen vastus kerrallaan."
+          "feedback": "Mallissa käy toisin: kohdissa $B$ ja $C$ lukema on $6{,}0\\,\\text{V}$. Mittari näyttää mittauskohdan potentiaalin nollakohtaan nähden, ja potentiaali laskee vähitellen vastus kerrallaan."
         }
       ],
       "figure": "fy6-5/circuit-q"
@@ -327,7 +327,8 @@
         "Vastaus kertoo, että haarojen virtojen summa on joka rivillä pääjohtimen virta, ja perustelee sen taulukon luvuilla.",
         "Vastaus kertoo, että pienemmän resistanssin haaraan kulkee suurempi virta.",
         "Vastaus kertoo, että potentiaali on saman johtimen kohdissa sama ja muuttuu vain lähteessä ja vastuksissa.",
-        "Vastaus kertoo, että vastusten potentiaalin laskut ovat yhteensä yhtä suuret kuin lähteen nousu."
+        "Vastaus kertoo, että vastusten potentiaalin laskut ovat yhteensä yhtä suuret kuin lähteen nousu.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {

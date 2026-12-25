@@ -60,13 +60,13 @@
       "choices": [
         {
           "text": "The current doubles, because current is directly proportional to voltage.",
-          "feedback": "The model's values refute this: the current grows from $0.182\\,\\text{A}$ to only $0.250\\,\\text{A}$, about 1.4 times. Direct proportionality holds only if the resistance stays the same. The wire of the lamp heats up as the voltage rises, and the resistance of a hot wire is greater: $U : I$ grows from $8.3\\,\\Omega$ to $12.0\\,\\Omega$.",
+          "feedback": "In the model something else happens: the current grows from $0.182\\,\\text{A}$ to only $0.250\\,\\text{A}$, about 1.4 times. Direct proportionality holds only if the resistance stays the same. The wire of the lamp heats up as the voltage rises, and the resistance of a hot wire is greater: $U : I$ grows from $8.3\\,\\Omega$ to $12.0\\,\\Omega$.",
           "figure": "fy6-3/opt-double"
         },
         {
           "text": "The current increases, but by less than a factor of two.",
           "correct": true,
-          "feedback": "The model's values support this: the current grows from $0.182\\,\\text{A}$ to $0.250\\,\\text{A}$, about 1.4 times. The ratio $U : I$ grows from $8.3\\,\\Omega$ to $12.0\\,\\Omega$, because the wire heats up and the resistance of a hot metal is greater.",
+          "feedback": "In the model this is just what happens: the current grows from $0.182\\,\\text{A}$ to $0.250\\,\\text{A}$, about 1.4 times. The ratio $U : I$ grows from $8.3\\,\\Omega$ to $12.0\\,\\Omega$, because the wire heats up and the resistance of a hot metal is greater.",
           "figure": "fy6-3/opt-less"
         },
         {
@@ -95,12 +95,12 @@
       "choices": [
         {
           "text": "The resistance stays the same, because the wire is of the same material.",
-          "feedback": "The model's values refute this: the resistance of a $1.00\\,\\text{m}$ wire is $2.50\\,\\Omega$ and that of a $2.00\\,\\text{m}$ wire $5.00\\,\\Omega$. The material determines the resistivity, but the resistance also depends on the dimensions of the wire: in a long wire the electrons collide with the ions over a longer distance."
+          "feedback": "In the model something else happens: the resistance of a $1.00\\,\\text{m}$ wire is $2.50\\,\\Omega$ and that of a $2.00\\,\\text{m}$ wire $5.00\\,\\Omega$. The material determines the resistivity, but the resistance also depends on the dimensions of the wire: in a long wire the electrons collide with the ions over a longer distance."
         },
         {
           "text": "The resistance doubles.",
           "correct": true,
-          "feedback": "The model's values support this: in the $1.00\\,\\text{m}$ wire the current is $0.600\\,\\text{A}$ and $U : I = 2.50\\,\\Omega$, in the $2.00\\,\\text{m}$ wire $0.300\\,\\text{A}$ and $5.00\\,\\Omega$. A wire twice as long is like two short wires one after the other."
+          "feedback": "In the model this is just what happens: in the $1.00\\,\\text{m}$ wire the current is $0.600\\,\\text{A}$ and $U : I = 2.50\\,\\Omega$, in the $2.00\\,\\text{m}$ wire $0.300\\,\\text{A}$ and $5.00\\,\\Omega$. A wire twice as long is like two short wires one after the other."
         },
         {
           "text": "The resistance is halved, because a longer wire has more electrons to carry the current.",
@@ -108,7 +108,7 @@
         },
         {
           "text": "The resistance becomes four times as large, because both the distance and the collisions double.",
-          "feedback": "The model's values refute this: the resistances are $2.50\\,\\Omega$ and $5.00\\,\\Omega$, so it doubles. The number of collisions grows in the same proportion as the distance; they are not two separate factors."
+          "feedback": "In the model something else happens: the resistances are $2.50\\,\\Omega$ and $5.00\\,\\Omega$, so it doubles. The number of collisions grows in the same proportion as the distance; they are not two separate factors."
         }
       ]
     },
