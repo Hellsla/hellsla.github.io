@@ -587,3 +587,6 @@ Book Club -sivu: kirjanvalintataulukko ja ohje, tasapuolisuuskappale, osa "Book 
 - 48 (2026-12-25, B 590; FY1 #2112, FY2 #2113, FY3 #2116, koottu #2117) Pohjatiedot-rivit FY1–FY8:n kaikissa 114 luvussa: 426 riviä, `needs.py check` 0 virhettä. Testien väliaikaiset kopiot (`test_courses.py`, `test_i18n.py`) tuntevat rivit: linkki lukuun, jota kopiossa ei ole, ja käännöksen `prior`.
 - 50.3–50.10 (2026-12-25, B 594, B 597, B 1023–B 1026; FY1 #2112, FY2 #2113, FY3 #2111, koottu #2117) Itsearviointi rastein FY1–FY8:n Sovella-tehtävissä ja esimerkkikokeissa.
 - 86.6 ja 86.7:n kuvaosa sekä FY1:n ja FY2:n virhevihjeet (2026-12-25, B 562, B 569, B 593, B 1026; #2114, #2112, #2113, koottu #2117) Simulaatioluettelon esikatselukuvat ja tehtävien virhevihjeet.
+
+## 110. FY9-valmentaja: Kolme tärkeintä ensin (2026-12-25, #2147)
+Vaihtoehto A toteutettu (`templates/valmentaja.js` `flCoach.focus`, valintasääntö ja rajat `docs/audits/2026-12-25-valmentaja-kolme/LUONNOS.md`): enintään kolme taitoa *Seuraava tehtävä* -kortin paikalla, FY9:n sivun pääpainike vie listan ensimmäiseen tehtävään, testit `test_valmentaja_coach.py`. Virhelajia ei tallenneta lokiin (ei kuulunut). *Osaamisalueet*-näkymää ei poistettu. Julkaisu odottaa hyväksynnän B 1063 kirjausta mainiin ja valmiin näkymän näyttämistä opettajalle.
