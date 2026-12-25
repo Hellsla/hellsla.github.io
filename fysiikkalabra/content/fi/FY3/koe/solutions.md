@@ -28,7 +28,7 @@ Iho jäähtyy, ja metalli tuntuu kylmältä. Kylmä ei ole ainetta, joka siirtyi
 Massa ei muutu sulaessa. Veden suurempi ominaislämpökapasiteetti selittää, miksi vesi lämpenee loivemmin kuin jää, mutta ei vaakasuorien osien pituuksia, sillä niiden aikana lämpötila ei muutu.
 
 ### h)
-**Perustelu:** Lämmetessä levyn kaikki mitat kasvavat samassa suhteessa, kuin levystä otettaisiin suurennettu kuva. Myös reiän reunan pituus kasvaa, joten reikä suurenee. Ajatus, että metalli laajenee reiän sisään, on yleinen virhekäsitys: reiän reunan atomien väliset etäisyydet kasvavat reunan suunnassa, joten reunaympyrä pitenee.
+**Perustelu:** Tasaisesti lämpenevän ja vapaasti laajenevan, joka suuntaan samanlaisesta aineesta tehdyn levyn kaikki mitat kasvavat samassa suhteessa, kuin levystä otettaisiin suurennettu kuva. Myös reiän reunan pituus kasvaa, joten reikä suurenee. Ajatus, että metalli laajenee reiän sisään, on yleinen virhekäsitys: reiän reunan atomien väliset etäisyydet kasvavat reunan suunnassa, joten reunaympyrä pitenee.
 
 ### i)
 **Perustelu:** Jäykässä säiliössä tilavuus ja ainemäärä ovat vakiot, joten $\dfrac{p}{T}$ on vakio, kun lämpötila on kelvineinä. Paineiden suhde on $\dfrac{p_2}{p_1} = \dfrac{313{,}15\,\text{K}}{293{,}15\,\text{K}} \approx 1{,}07$, eli paine kasvaa noin $7\,\%$. Kaksinkertaistuminen syntyy, jos celsiusasteita $40 : 20$ käytetään kuin absoluuttisia lämpötiloja, ja $20\,\%$ syntyy, jos $20$ asteen nousu tulkitaan prosenteiksi.
@@ -185,9 +185,9 @@ $W = 521{,}7\,\text{N} \cdot 0{,}0512\,\text{m} \approx 26{,}7\,\text{J}$
 **Annettu:** $Q = 93\,\text{J}$ ja $W = 26{,}7\,\text{J}$
 **Kysytty:** sisäenergian muutos $\Delta U$ ja selitys
 **Periaate:** Energia säilyy: ilman saama lämpö kuluu osaksi ilman tekemään työhön ja kasvattaa loppuosaltaan ilman sisäenergiaa.
-**Kaava:** $\Delta U = Q - W$, kun $W$ on ilman tekemä työ.
+**Kaava:** $\Delta U = Q + W$, missä $W$ on ilmaan tehty työ. Ilma tekee c-kohdan työn, joten ilmaan tehty työ on $W = -26{,}7\,\text{J}$.
 **Muunnokset:** Ei tarvita.
-**Sijoitus:** $\Delta U = 93\,\text{J} - 26{,}7\,\text{J} \approx 66\,\text{J}$
+**Sijoitus:** $\Delta U = 93\,\text{J} + (-26{,}7\,\text{J}) \approx 66\,\text{J}$
 **Vastaus:** Sisäenergia kasvoi noin $66\,\text{J}$. Ilma sai lämpöä $93\,\text{J}$, mutta laajetessaan se siirsi osan energiasta työnä ympäristöön: se nosti mäntää ja punnusta ja työnsi ulkoilmaa. Vain loput energiasta jäi ilmaan ja nosti sen lämpötilaa.
 **Järkevyys:** $\Delta U > 0$, koska ilman lämpötila nousi, ja $\Delta U < Q$, koska osa energiasta siirtyi työnä ympäristöön. Molemmat ehdot täyttyvät.
 
@@ -195,7 +195,7 @@ $W = 521{,}7\,\text{N} \cdot 0{,}0512\,\text{m} \approx 26{,}7\,\text{J}$
 - Ulkoilman paine unohdetaan, jolloin ilman paineeksi tulee vain noin $29\,\text{kPa}$.
 - Neliösenttimetrit muunnetaan neliömetreiksi kertoimella $10^{-2}$.
 - Lämpötiloja käytetään celsiusasteina, jolloin korkeus kasvaisi nelinkertaiseksi.
-- Kohdassa d työ lisätään lämpöön, vaikka ilma tekee työn ympäristöön.
+- Kohdassa d ilman tekemä työ lisätään lämpöön, vaikka ilmaan tehty työ on negatiivinen.
 
 ## fy3-k4
 
@@ -244,11 +244,11 @@ $\eta_\text{min} = \dfrac{922\,\text{kJ}}{0{,}044\,\text{kg} \cdot 46\,000\,\tfr
 **Periaate:** Syöty lumi lämpenee ja sulaa elimistön lämmöllä samoin kuin kattilassa, ja suurin energia kuluu sulamiseen.
 **Mallivastaus:** Kun lunta syödään, elimistö joutuu antamaan energian, joka lämmittää lumen nollaan asteeseen, sulattaa sen ja lämmittää syntyneen veden ruumiinlämpöön $37\,{}^\circ\text{C}$. Sulaminen vaatii näistä eniten energiaa, vaikka lumen lämpötila ei sulamisen aikana muutu. Puolen kilogramman lumimäärään kuluu energiaa kolmessa vaiheessa (jään ominaislämpökapasiteetti $2{,}09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$, ominaissulamislämpö $333\,\tfrac{\text{kJ}}{\text{kg}}$, veden ominaislämpökapasiteetti $4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$):
 
-$$\begin{aligned} Q_1 &= 2{,}09 \cdot 0{,}50 \cdot 8{,}0\,\text{kJ} \\ &\approx 8\,\text{kJ} \end{aligned}$$
+$Q_1 = 2{,}09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0{,}50\,\text{kg} \cdot 8{,}0\,\text{K} \approx 8\,\text{kJ}$
 
-$Q_2 = 333 \cdot 0{,}50\,\text{kJ} \approx 167\,\text{kJ}$
+$Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0{,}50\,\text{kg} \approx 167\,\text{kJ}$
 
-$$\begin{aligned} Q_3 &= 4{,}19 \cdot 0{,}50 \cdot 37\,\text{kJ} \\ &\approx 78\,\text{kJ} \end{aligned}$$
+$Q_3 = 4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0{,}50\,\text{kg} \cdot 37\,\text{K} \approx 78\,\text{kJ}$
 
 Yhteensä noin $250\,\text{kJ}$, eli noin puolet banaanin ravintoenergiasta. Pakkasessa keho tarvitsee energiansa pysyäkseen lämpimänä, joten lumen syöminen jäähdyttää kehoa ja altistaa paleltumiselle. Siksi lumi sulatetaan keittimellä.
 
@@ -311,10 +311,10 @@ $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
 
 ### a)
 **Kysytty:** miksi lämpötila pysyy alussa vakiona ja alkaa sitten nousta
-**Periaate:** Olomuodon muutoksen aikana aineen saama energia muuttaa olomuotoa eikä nosta lämpötilaa.
+**Periaate:** Kun puhtaan aineen olomuoto muuttuu vakiopaineessa, aineen saama energia muuttaa olomuotoa eikä nosta lämpötilaa.
 **Mallivastaus:** Astiassa on jään ja veden seos, joka on sulamispisteessä $0\,{}^\circ\text{C}$. Vastuksen antama energia kuluu jään sulamiseen: se irrottaa vesimolekyylejä jään säännöllisestä rakenteesta ja kasvattaa molekyylien välistä vuorovaikutusenergiaa.
 
-Lämpötila, joka kuvaa hiukkasten keskimääräistä liike-energiaa, ei muutu. Niin kauan kuin jäätä on jäljellä ja seosta sekoitetaan, lämpötila pysyy lähes nollassa. Kun kaikki jää on sulanut, vastuksen energia lämmittää vettä, ja lämpötila alkaa nousta tasaisesti.
+Hiukkasten keskimääräinen liike-energia ja siksi lämpötila eivät muutu. Niin kauan kuin jäätä on jäljellä ja seosta sekoitetaan, lämpötila pysyy lähes nollassa. Kun kaikki jää on sulanut, vastuksen energia lämmittää vettä, ja lämpötila alkaa nousta tasaisesti.
 
 ### b)
 **Kysytty:** $(t, T)$-kuvaaja ja hetki, jolloin jää on sulanut
@@ -444,7 +444,7 @@ $s = \dfrac{126\,300\,\text{J}}{0{,}400\,\text{kg}} \approx 316\,000\,\tfrac{\te
 **Periaate:** Rakennusosan läpi johtuva lämpöteho on verrannollinen U-arvoon, pinta-alaan ja lämpötilaeroon. Rakennusosat johtavat lämpöä rinnakkain, joten tehot lasketaan yhteen.
 **Kaava:** $$\begin{aligned} P_i &= U_iA_i\,\Delta T \\ P &= P_1 + P_2 + P_3 \\ &= (U_1A_1 + U_2A_2 + U_3A_3)\,\Delta T \end{aligned}$$
 **Muunnokset:** $\Delta T = 21\,{}^\circ\text{C} - 1{,}0\,{}^\circ\text{C} = 20\,\text{K}$
-**Sijoitus:** Ulkoseinät $0{,}40 \cdot 140\,\tfrac{\text{W}}{\text{K}} = 56\,\tfrac{\text{W}}{\text{K}}$, yläpohja $0{,}25 \cdot 100\,\tfrac{\text{W}}{\text{K}} = 25\,\tfrac{\text{W}}{\text{K}}$ ja ikkunat $2{,}0 \cdot 20\,\tfrac{\text{W}}{\text{K}} = 40\,\tfrac{\text{W}}{\text{K}}$.
+**Sijoitus:** Ulkoseinät $0{,}40\,\tfrac{\text{W}}{\text{m}^2 \cdot \text{K}} \cdot 140\,\text{m}^2 = 56\,\tfrac{\text{W}}{\text{K}}$, yläpohja $0{,}25\,\tfrac{\text{W}}{\text{m}^2 \cdot \text{K}} \cdot 100\,\text{m}^2 = 25\,\tfrac{\text{W}}{\text{K}}$ ja ikkunat $2{,}0\,\tfrac{\text{W}}{\text{m}^2 \cdot \text{K}} \cdot 20\,\text{m}^2 = 40\,\tfrac{\text{W}}{\text{K}}$.
 
 $P = (56 + 25 + 40)\,\tfrac{\text{W}}{\text{K}} \cdot 20\,\text{K} = 121\,\tfrac{\text{W}}{\text{K}} \cdot 20\,\text{K} \approx 2400\,\text{W}$
 **Vastaus:** Rakennusosien läpi johtuu lämpöteho noin $2{,}4\,\text{kW}$. Kaksi merkitsevää numeroa, kuten U-arvoissa. Eniten lämpöä johtuu ulkoseinien kautta, mutta ikkunoiden kautta lähes yhtä paljon, vaikka niiden pinta-ala on vain seitsemäsosa seinien alasta: ikkunoiden U-arvo on viisinkertainen.

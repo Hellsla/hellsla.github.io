@@ -462,7 +462,7 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "$\\Delta U = Q - W$, kun $W$ on ilman tekemä työ."
+       "detail": "$\\Delta U = Q + W$, missä $W$ on ilmaan tehty työ. Ilma tekee työn, joten $W = -p\\,\\Delta V$."
       },
       {
        "key": "units_precision",

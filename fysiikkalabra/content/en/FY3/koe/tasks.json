@@ -462,7 +462,7 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "$\\Delta U = Q - W$, where $W$ is the work done by the air."
+       "detail": "$\\Delta U = Q + W$, where $W$ is the work done on the air. The air does work, so $W = -p\\,\\Delta V$."
       },
       {
        "key": "units_precision",

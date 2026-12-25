@@ -28,7 +28,7 @@ The skin cools, and the metal feels cold. Cold is not a substance that would mov
 The mass does not change in melting. The greater specific heat capacity of water explains why water warms more gently than ice, but not the lengths of the horizontal sections, because the temperature does not change during them.
 
 ### h)
-**Justification:** When the plate is heated, all its dimensions grow in the same proportion, as if the plate were enlarged in a picture. The length of the edge of the hole also grows, so the hole becomes larger. The idea that the metal expands into the hole is a common misconception: the distances between the atoms at the edge of the hole increase along the edge, so the circle of the edge becomes longer.
+**Justification:** When a plate that heats evenly, is free to expand and is made of a material that is the same in every direction warms, all its dimensions grow in the same proportion, as if the plate were enlarged in a picture. The length of the edge of the hole also grows, so the hole becomes larger. The idea that the metal expands into the hole is a common misconception: the distances between the atoms at the edge of the hole increase along the edge, so the circle of the edge becomes longer.
 
 ### i)
 **Justification:** In a rigid tank the volume and the amount of substance are constant, so $\dfrac{p}{T}$ is constant when the temperature is in kelvins. The ratio of the pressures is $\dfrac{p_2}{p_1} = \dfrac{313.15\,\text{K}}{293.15\,\text{K}} \approx 1.07$, so the pressure increases by about $7\,\%$. Doubling arises if the degrees Celsius $40 : 20$ are used as if they were absolute temperatures, and $20\,\%$ arises if the rise of $20$ degrees is interpreted as a percentage.
@@ -185,9 +185,9 @@ $W = 521.7\,\text{N} \cdot 0.0512\,\text{m} \approx 26.7\,\text{J}$
 **Given:** $Q = 93\,\text{J}$ and $W = 26.7\,\text{J}$
 **Find:** the change in internal energy $\Delta U$ and an explanation
 **Principle:** Energy is conserved: part of the heat received by the air is used in the work done by the air, and the rest increases the internal energy of the air.
-**Formula:** $\Delta U = Q - W$, where $W$ is the work done by the air.
+**Formula:** $\Delta U = Q + W$, where $W$ is the work done on the air. The air does the work of part c, so the work done on the air is $W = -26.7\,\text{J}$.
 **Conversions:** Not needed.
-**Substitution:** $\Delta U = 93\,\text{J} - 26.7\,\text{J} \approx 66\,\text{J}$
+**Substitution:** $\Delta U = 93\,\text{J} + (-26.7\,\text{J}) \approx 66\,\text{J}$
 **Answer:** The internal energy increased by about $66\,\text{J}$. The air received heat $93\,\text{J}$, but as it expanded it transferred part of the energy to the surroundings as work: it lifted the piston and the mass and pushed the outside air. Only the rest of the energy stayed in the air and raised its temperature.
 **Reasonableness:** $\Delta U > 0$ because the temperature of the air rose, and $\Delta U < Q$ because part of the energy was transferred to the surroundings as work. Both conditions are satisfied.
 
@@ -195,7 +195,7 @@ $W = 521.7\,\text{N} \cdot 0.0512\,\text{m} \approx 26.7\,\text{J}$
 - The pressure of the outside air is forgotten, so the pressure of the air comes out as only about $29\,\text{kPa}$.
 - Square centimetres are converted to square metres with the factor $10^{-2}$.
 - Temperatures are used in degrees Celsius, so the height would grow to four times.
-- In part d the work is added to the heat, although the air does the work on the surroundings.
+- In part d the work done by the air is added to the heat, although the work done on the air is negative.
 
 ## fy3-k4
 
@@ -244,11 +244,11 @@ $\eta_\text{min} = \dfrac{922\,\text{kJ}}{0.044\,\text{kg} \cdot 46\,000\,\tfrac
 **Principle:** Eaten snow is warmed and melted by the heat of the body just as in the pot, and most of the energy is used in melting.
 **Model answer:** When snow is eaten, the body has to give the energy that warms the snow to zero degrees, melts it and warms the resulting water to body temperature $37\,{}^\circ\text{C}$. Melting requires the most energy of these, although the temperature of the snow does not change during melting. A quantity of half a kilogram of snow takes energy in three stages (specific heat capacity of ice $2.09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$, specific latent heat of fusion $333\,\tfrac{\text{kJ}}{\text{kg}}$, specific heat capacity of water $4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$):
 
-$$\begin{aligned} Q_1 &= 2.09 \cdot 0.50 \cdot 8.0\,\text{kJ} \\ &\approx 8\,\text{kJ} \end{aligned}$$
+$Q_1 = 2.09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0.50\,\text{kg} \cdot 8.0\,\text{K} \approx 8\,\text{kJ}$
 
-$Q_2 = 333 \cdot 0.50\,\text{kJ} \approx 167\,\text{kJ}$
+$Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 0.50\,\text{kg} \approx 167\,\text{kJ}$
 
-$$\begin{aligned} Q_3 &= 4.19 \cdot 0.50 \cdot 37\,\text{kJ} \\ &\approx 78\,\text{kJ} \end{aligned}$$
+$Q_3 = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0.50\,\text{kg} \cdot 37\,\text{K} \approx 78\,\text{kJ}$
 
 The total is about $250\,\text{kJ}$, about half of the food energy of a banana. In frost the body needs its energy to stay warm, so eating snow cools the body and exposes it to frostbite. That is why snow is melted with a stove.
 
@@ -311,10 +311,10 @@ $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
 
 ### a)
 **Find:** why the temperature stays constant at first and then starts to rise
-**Principle:** During a change of state the energy received by the substance changes the state and does not raise the temperature.
+**Principle:** When a pure substance changes state at constant pressure, the energy it receives changes the state and does not raise the temperature.
 **Model answer:** The container holds a mixture of ice and water, which is at the melting point $0\,{}^\circ\text{C}$. The energy given by the heating element is used in melting the ice: it detaches water molecules from the regular structure of the ice and increases the interaction energy between the molecules.
 
-The temperature, which describes the mean kinetic energy of the particles, does not change. As long as there is ice left and the mixture is stirred, the temperature stays almost at zero. When all the ice has melted, the energy of the heating element warms the water, and the temperature starts to rise steadily.
+The mean kinetic energy of the particles, and therefore the temperature, does not change. As long as there is ice left and the mixture is stirred, the temperature stays almost at zero. When all the ice has melted, the energy of the heating element warms the water, and the temperature starts to rise steadily.
 
 ### b)
 **Find:** the $(t, T)$ graph and the moment when the ice has melted
@@ -444,7 +444,7 @@ $s = \dfrac{126\,300\,\text{J}}{0.400\,\text{kg}} \approx 316\,000\,\tfrac{\text
 **Principle:** The heat power conducted through a building part is proportional to the U-value, the area and the temperature difference. The building parts conduct heat in parallel, so the powers are added.
 **Formula:** $$\begin{aligned} P_i &= U_iA_i\,\Delta T \\ P &= P_1 + P_2 + P_3 \\ &= (U_1A_1 + U_2A_2 + U_3A_3)\,\Delta T \end{aligned}$$
 **Conversions:** $\Delta T = 21\,{}^\circ\text{C} - 1.0\,{}^\circ\text{C} = 20\,\text{K}$
-**Substitution:** External walls $0.40 \cdot 140\,\tfrac{\text{W}}{\text{K}} = 56\,\tfrac{\text{W}}{\text{K}}$, roof space $0.25 \cdot 100\,\tfrac{\text{W}}{\text{K}} = 25\,\tfrac{\text{W}}{\text{K}}$ and windows $2.0 \cdot 20\,\tfrac{\text{W}}{\text{K}} = 40\,\tfrac{\text{W}}{\text{K}}$.
+**Substitution:** External walls $0.40\,\tfrac{\text{W}}{\text{m}^2 \cdot \text{K}} \cdot 140\,\text{m}^2 = 56\,\tfrac{\text{W}}{\text{K}}$, roof space $0.25\,\tfrac{\text{W}}{\text{m}^2 \cdot \text{K}} \cdot 100\,\text{m}^2 = 25\,\tfrac{\text{W}}{\text{K}}$ and windows $2.0\,\tfrac{\text{W}}{\text{m}^2 \cdot \text{K}} \cdot 20\,\text{m}^2 = 40\,\tfrac{\text{W}}{\text{K}}$.
 
 $P = (56 + 25 + 40)\,\tfrac{\text{W}}{\text{K}} \cdot 20\,\text{K} = 121\,\tfrac{\text{W}}{\text{K}} \cdot 20\,\text{K} \approx 2400\,\text{W}$
 **Answer:** The heat power conducted through the building parts is about $2.4\,\text{kW}$. Two significant figures, as in the U-values. The most heat is conducted through the external walls, but almost as much through the windows, although their area is only a seventh of the area of the walls: the U-value of the windows is five times as great.
