@@ -69,7 +69,7 @@ Painovoiman potentiaalienergia on
 ```kaavat
 painovoimaan liittyvä potentiaalienergia maanpinnalla :: E_\text{p} = m g h
 ```
-Tässä $E_\text{p}$ on potentiaalienergia ($\text{J}$), $m$ on massa ($\text{kg}$), $g = 9{,}81\,\text{m/s}^2$ on putoamiskiihtyvyys ja $h$ on korkeus valitusta nollatasosta ($\text{m}$). Kaava pätee Maan pinnan lähellä, missä $g$ on vakio. Nollatason alapuolella $h < 0$, joten potentiaalienergia on negatiivinen. Yksikkö on $\text{kg} \cdot \text{m/s}^2 \cdot \text{m} = \text{N} \cdot \text{m} = \text{J}$.
+Tässä $E_\text{p}$ on potentiaalienergia ($\text{J}$), $m$ on massa ($\text{kg}$), $g = 9{,}81\,\text{m/s}^2$ on putoamiskiihtyvyys ja $h$ on korkeus valitusta nollatasosta ($\text{m}$). Kaava pätee Maan pinnan lähellä, missä $g$ on likimain vakio. Kauempana Maasta painovoima heikkenee. Siitä kerrotaan FY5:n gravitaatiossa. Nollatason alapuolella $h < 0$, joten potentiaalienergia on negatiivinen. Yksikkö on $\text{kg} \cdot \text{m/s}^2 \cdot \text{m} = \text{N} \cdot \text{m} = \text{J}$.
 
 Liike-energia on
 ```kaavat

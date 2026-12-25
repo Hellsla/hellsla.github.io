@@ -43,7 +43,7 @@ A free-body diagram is always drawn with the same eight steps. They are worth go
     - Air drag is drawn only when the situation and its assumptions call for it.
 4. **Name the forces.** Give each force its own symbol. Two similar forces are told apart with subscripts, for example $\overline{T}_1$ and $\overline{T}_2$.
 5. **Think about the magnitudes.** At rest and in uniform motion the net force is zero, so the arrows cancel each other. In accelerating motion the net force points in the direction of the acceleration, which is not always the direction of the velocity. Do not invent exact lengths if the data does not fix them.
-6. **Only forces.** Velocity, acceleration and displacement are not forces. If they are needed, they are drawn beside the object as thin arrows in different colours: in this course forces are red, velocity is blue and acceleration is orange. The net force is not one more force.
+6. **Only forces.** Velocity, acceleration and displacement are not forces. If they are needed, they are drawn beside the object as thin arrows labelled $\overline{v}$ and $\overline{a}$, in different colours: in this course forces are red, velocity is blue and acceleration is orange. The net force is not one more force.
 7. **Components are not new forces.** When a force is split into components, the components together replace the force in the calculation. They are drawn with a dashed line so that they are not mistaken for forces.
 8. **Equation of motion.** Only now are the axes chosen and Newton's second law written component by component from the forces and signs of the diagram.
 

@@ -69,7 +69,7 @@ Gravitational potential energy is
 ```kaavat
 gravitational potential energy near the Earth's surface :: E_\text{p} = m g h
 ```
-where $E_\text{p}$ is the potential energy ($\text{J}$), $m$ the mass ($\text{kg}$), $g = 9.81\,\text{m/s}^2$ the acceleration of free fall and $h$ the height from the chosen zero level ($\text{m}$). The expression holds near the surface of the Earth, where $g$ is constant. Below the zero level $h < 0$, so the potential energy is negative. The unit is $\text{kg} \cdot \text{m/s}^2 \cdot \text{m} = \text{N} \cdot \text{m} = \text{J}$.
+where $E_\text{p}$ is the potential energy ($\text{J}$), $m$ the mass ($\text{kg}$), $g = 9.81\,\text{m/s}^2$ the acceleration of free fall and $h$ the height from the chosen zero level ($\text{m}$). The expression holds near the surface of the Earth, where $g$ is approximately constant; further from the Earth gravity gets weaker, which FY5 treats under gravitation. Below the zero level $h < 0$, so the potential energy is negative. The unit is $\text{kg} \cdot \text{m/s}^2 \cdot \text{m} = \text{N} \cdot \text{m} = \text{J}$.
 
 Kinetic energy is
 ```kaavat
