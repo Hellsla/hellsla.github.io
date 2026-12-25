@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7e6c547f9810877a
+CONTENT-HASH: 58c31d7d3b10a593
 
 ## Blocking
 
 ## Polish
-- [Minor] review/shots/fy2-1-sim-390.png — the colour note is folded (over 15 words) into a box "Assumptions of the model and explanation" beside "Assumptions of the model" — shorten the note to at most 15 words so it shows.
+- [Minor] fy2-1-sim-390 (carried, not re-checked) — the colour note is folded into an "Assumptions of the model and explanation" box — shorten it to at most 15 words so it shows.
 
 ## Checked
-- Captures: sim-390, fig-8-390.
-- Own 390 px renders of the built preview: Käyttöohje opened (bar colour now "green"/vihreä, previous Major fixed), avoin-1 with model answer and criteria.
-- Green, orange and hatched red agree across sim, legend and fig-8; diff since the last report: the howto sentence only.
+- Delta: fy2-1-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
+- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

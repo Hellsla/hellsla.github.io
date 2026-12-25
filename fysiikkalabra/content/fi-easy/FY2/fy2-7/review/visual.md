@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8b38a4c28aa5d823
+CONTENT-HASH: 0658ab2c841f4a87
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] inquiry.json:187 and :195 — "eli 400. osaan", "400. osaan eikä vain 20. osaan" read like a sentence break for S2 readers — "eli neljässadasosaan", "eikä vain kahdeskymmenesosaan".
-- [Minor] theory at 1280 px (carried layout) — the grid figure beside "Sähköverkko" leaves a tall gap under the heading "Miksi pitkä matka…" — let that figure stand under its paragraph.
+- [Minor] Johtopäätös prompt (inquiry.json, stage-tutki-390-3) — "model values or measured results" is a forced pair, but the grid and district-heating shares are statistics (Energiateollisuus), and the model answer only marks the 10 MW values as model examples — ask "Kerro myös, mitkä luvut ovat mallin arvoja ja mitkä tilastotietoja." and name the shares as statistics in the model answer (for science/pedagogy).
+- [Minor] inquiry.json:187, :195 (carried, not re-checked) — "400. osaan" reads like a sentence break — "neljässadasosaan", "kahdeskymmenesosaan".
+- [Minor] theory at 1280 px (carried, not re-checked) — the grid figure beside "Sähköverkko" leaves a tall gap — let it stand under its paragraph.
 
 ## Checked
-- Delta: fig-7-390 (new "lines" figure: legible, schematic stated, shapes consistent), theory-1280-1/-2.
-- Own 390 px captures of the fi-easy build: voltage task (correct and wrong feedback), pipe check, storage model answer.
-- KaTeX set, no clipping.
+- Delta: fy2-7-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
+- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

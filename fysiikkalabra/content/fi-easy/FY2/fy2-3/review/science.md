@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e62784cbb25d4caf
+CONTENT-HASH: cd2707a933653088
 
 ## Blocking
 None.
@@ -8,8 +8,8 @@ None.
 None.
 
 ## Checked
-- Delta judged: the intro of experiment 1 only; the three usage times (smaller, greater, equal energy) are the same three cases as before.
-- "Yhtä suuri" is compared with E_A, as the experiment's question needs.
-- Setup agrees with the intro: A, t_A = 5 min and B locked, only t_B varies, min 3 rows, E_A and E_B recorded.
-- Recomputed: 1800 W · 300 s = 540 kJ; 540 kJ : 10 W = 54 000 s = 900 min = 15 h, as in the answer, hints, mistakes and solution.
-- Hash the same at the start and the end.
+- Delta judged: one sentence added to the prompt of the conclusion (inquiry.json:264). The rest of the lesson was not judged again.
+- The question has one right answer: the energies are simulation values calculated from rated powers, not measurements.
+- It agrees with criterion 4 and with the end of the model answer.
+- Recomputed: 1800 W · 300 s = 540 kJ; 540 kJ : 10 W = 900 min = 15 h; 10 W · 24 h = 864 kJ.
+- Hash the same at the start and at the end.

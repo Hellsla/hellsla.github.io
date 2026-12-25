@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 34922cc765b60c78
+CONTENT-HASH: 64a94b5d76daa665
 
 ## Blocking
 
 ## Polish
-- lesson.md:228 — 245 MWh is used as delivered energy although in the worked example it is the energy sent — use another number (carried).
+- content/fi/FY2/fy2-7/inquiry.json:207 (johtopaatos) — the new question has a two-part answer, but the model never says outright that $4\,\%$ and $9\,\%$ are statistics, not model values. — Add to "model": "Taulukon $10\,\text{MW}$:n häviöt ovat mallin arvoja. Luvut $4\,\%$ ja $9\,\%$ ovat Energiateollisuuden tilastoarvoja."
+- content/fi/FY2/fy2-7/lesson.md:228 — $245\,\text{MWh}$ is used as delivered energy, but in the worked example it is the energy sent (carried). — Use $300\,\text{MWh}$.
 
 ## Checked
-- Delta: voltage is now 'energy transferred per unit of charge'; the following reasoning (less charge, smaller current, smaller loss) still follows.
-- Understandable at FY2 level and consistent within the paragraph.
-- Rest of the lesson as approved earlier; not re-read.
+- Delta only: the conclusion prompt now asks whether the numbers are model values or measurements.
+- Criterion 4 now matches the prompt (model examples in the 10 MW table).
+- The rest of the model answer and criteria is unchanged and consistent.

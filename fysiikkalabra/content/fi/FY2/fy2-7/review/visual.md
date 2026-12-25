@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 34922cc765b60c78
+CONTENT-HASH: 64a94b5d76daa665
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] shared template, sähköverkko figure at 390 px (carried) — the enlarge button covers the "0,4 kV" label (the value is also in the text above) — reserve room above the figure.
+- [Minor] Johtopäätös prompt (inquiry.json, stage-tutki-390-3) — "model values or measured results" is a forced pair, but the grid and district-heating shares are statistics (Energiateollisuus), and the model answer only marks the 10 MW values as model examples — ask "Kerro myös, mitkä luvut ovat mallin arvoja ja mitkä tilastotietoja." and name the shares as statistics in the model answer (for science/pedagogy).
+- [Minor] sähköverkko figure at 390 px (carried, not re-checked) — the enlarge button covers the "0,4 kV" label — reserve room above the figure.
 
 ## Checked
-- Delta. Fresh captures: fy2-7-stage-selita-390-1 (grid figure and changed paragraph); own 390 px capture of the whole paragraph.
-- Wording natural; units set; no overflow or KaTeX errors.
+- Delta: fy2-7-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
+- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

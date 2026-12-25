@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2d199f26dd7708f4
+CONTENT-HASH: 44a2afa608776b3b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: fy2-3-exp-koe-1-390-1 (changed intro at 390 px) and fy2-3-lab-1280 (intro beside the simulation).
-- The intro reads correctly and wraps without clipping; the previous agreement remark is resolved.
+- Delta: fy2-3-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
+- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

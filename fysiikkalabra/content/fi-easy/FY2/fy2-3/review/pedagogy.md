@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e62784cbb25d4caf
+CONTENT-HASH: cd2707a933653088
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Diff only: Koe 1 intro sentence reworded; earlier case-agreement finding resolved.
-- The three required readings (smaller, larger, equal) are unchanged; the answer (15 h) is not disclosed; only the lamp time varies.
-- Intro agrees with the numeric question that follows it.
+- Delta only: the conclusion prompt now asks whether the numbers are model values or measurements.
+- The model answer and criterion 4 already answer it (model values from rated powers).
+- Nothing is disclosed before the student acts; wording is clear at this level.

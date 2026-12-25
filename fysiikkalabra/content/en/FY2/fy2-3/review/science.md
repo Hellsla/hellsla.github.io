@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 32e4d00afb5892e6
+CONTENT-HASH: 7e493ab6ae348aeb
 
 ## Blocking
 None.
@@ -8,9 +8,8 @@ None.
 None.
 
 ## Checked
-- Delta judged: the intros of experiments 1 and 2, the conclusion's prompt and one criterion.
-- Simulation output is now called readouts, not measurements: right, and it agrees with the model answer (values of the model from rated powers).
-- The setups are unchanged: only t_B (experiment 1) or t_A (experiment 2) varies; three usage times still cover smaller, greater and equal energy.
+- Delta judged: one sentence added to the prompt of the conclusion (inquiry.json:264). The rest of the lesson was not judged again.
+- The question has one right answer: the energies are simulation values calculated from rated powers, not measurements.
+- It agrees with criterion 4 and with the end of the model answer.
 - Recomputed: 1800 W · 300 s = 540 kJ; 540 kJ : 10 W = 900 min = 15 h; 10 W · 24 h = 864 kJ.
-- The changed criterion asks only for what the prompt asks.
-- Hash the same at the start and the end.
+- Hash the same at the start and at the end.

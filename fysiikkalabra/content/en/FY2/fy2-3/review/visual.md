@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 32e4d00afb5892e6
+CONTENT-HASH: 7e493ab6ae348aeb
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: fy2-3-exp-koe-1-390-1, fy2-3-exp-koe-2-390-1, fy2-3-stage-tutki-390-3 (conclusion prompt), contact-1.
-- The changed model answer criterion (hidden until opened) judged from the diff.
+- Delta: fy2-3-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
+- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

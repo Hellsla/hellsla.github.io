@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 1f92c57b595aa19f
+CONTENT-HASH: 8b22b7f5f09f77b4
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Captures: contact-1, stage-ennusta-390-1, stage-tutki-390-3, lab-1280, sim-390, fig-8-390.
-- Own 390 px renders of the built preview: Käyttöohje opened (bar colour now "green"/vihreä, previous Major fixed), avoin-1 with model answer and criteria.
-- Green, orange and hatched red agree across sim, legend and fig-8; diff since the last report: the howto sentence only.
+- Delta: fy2-1-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
+- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

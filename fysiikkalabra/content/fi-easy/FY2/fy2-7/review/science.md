@@ -1,19 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 8b38a4c28aa5d823
+VERDICT: FAIL
+CONTENT-HASH: 0658ab2c841f4a87
 
 ## Blocking
-None.
+- inquiry.json:209 (with criterion :215) — B: "Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia" treats all the numbers as one kind, but the task uses two: the 10 MW table is `source: model` (8.0 % and 0.020 %), while about 4 % and 9 % are 2024 statistics (`source: statistics`, estimates calculated from rounded figures). Neither alternative is right for all of them, and "measured results" does not describe the statistics exactly. The criterion checks only the 10 MW values, so a student who calls every number a model value can tick it with real national data misclassified — prompt: "Kerro myös, mitkä luvut ovat mallin arvoja ja mitkä tilastotietoa."; criterion: "Mainitsin, että taulukon 10 MW:n arvot olivat mallin esimerkkejä. Mainitsin myös, että häviöiden osuudet 4 % ja 9 % ovat tilastotietoa." The model answer already separates the two and can stay.
 
 ## Polish
-- inquiry.json:312 (tarkistus-1) — the comparison of the two pipes holds when only the insulation differs; the task gives the same energy but not the same length and water temperature — add "Putket ovat muuten samanlaiset." The Finnish version has the same wording.
+- inquiry.json:312 — equal length and water temperature are only implied — add "Putket ovat muuten samanlaiset." (C, repeated).
 
 ## Checked
-- Full review: lesson.md, inquiry.json, exit-ticket.json, lesson-answers.py; the exercise set was not judged.
-- Recomputed with own formulas: example 222.95 and 22.05 MWh; 3.3 TWh, 9.17 % (mistake 10.1 %); 4 % of 83 TWh = 3.3 TWh; 480 MWh; battery 15 % (85 %, 17.6 %); 500 MWh (281, 469). All agree with the texts and lesson-answers.py.
-- Voltage table: loss follows 1/U²: 0.80, 0.026 and 0.0020 MW for 20, 110 and 400 kV; ratio 400; called model values.
-- Voltage as energy per unit of charge, and high voltage, small current, less heating: right, without FY6 formulas.
-- Electricity loss as a share of consumption that includes the losses: consistent in theory, table and feedback. The statistics were not compared with the source.
-- Changed storage texts: "Todellisissa muunnoksissa osa energiasta muuttuu lämpöenergiaksi": right in theory, stop question and model answer.
-- Figures looked at in the 390 px captures: Sankey widths 96/4 and 91/9 to scale; the loss options 0.1, 4, 25 and 50 %; the pipe options, the two lines (same power, current arrow wide and narrow), grid, district heating and storage show the right physics.
-- One correct option in every choice item; distractors and feedback right; exit ticket agrees with the theory.
+- Delta judged: one sentence added to the prompt of the conclusion (inquiry.json:209), against its data activities, model answer and criteria. The rest of the lesson was not judged again.
+- Recomputed: loss proportional to 1/U² from 0.80 MW gives 0.026 and 0.0020 MW, so 8.0 % and 0.020 % of 10 MW; grid 3 of 83 TWh is about 4 %; district heating 3.3 of 36.0 TWh is 9.2 %.
+- The other three questions of the prompt still match the model answer and criteria 1–3.
+- The statistics were not compared with the source.
 - Hash the same at the start and at the end.
