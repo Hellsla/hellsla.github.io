@@ -34,12 +34,12 @@ Lämmetessä hiukkasten värähtely voimistuu ja niiden keskimääräinen etäis
 ### Lämpölaajeneminen arjessa
 Muutos on pieni mutta voimakas. Teräksinen sauva pitenee vain noin sadastuhannesosan pituudestaan jokaista kelviniä kohti, mutta jos sauvan päät on kiinnitetty, laajeneva teräs työntää niitä valtavalla voimalla. Siksi pitkissä rakenteissa on liikuntasaumoja. Sillan teräskansi on talvipakkasella lyhyempi kuin kesähelteellä, ja kampamainen liitos sillan päässä antaa kannen liikkua vapaasti. Samasta syystä sähkölinjat roikkuvat helteellä alempana kuin pakkasella.
 
-Kappale laajenee kaikkiin suuntiin samassa suhteessa kuin valokuvaa suurennettaessa. Myös reikä levyssä suurenee, kun levy lämpenee. Tätä käytetään kutistusliitoksessa: kuumennettu teräsrengas pujotetaan akselille, ja jäähtyessään se puristuu tiukasti kiinni.
+Tasaisesti lämpenevä ja vapaasti laajeneva kappale, jonka aine on samanlaista joka suuntaan, laajenee kaikkiin suuntiin samassa suhteessa kuin valokuvaa suurennettaessa. Myös reikä levyssä suurenee, kun levy lämpenee. Tätä käytetään kutistusliitoksessa: kuumennettu teräsrengas pujotetaan akselille, ja jäähtyessään se puristuu tiukasti kiinni.
 
 ```pysahdy
 Teräslevyssä on pyöreä reikä. Levy lämpenee. Pieneneekö vai suureneeko reikä?
 ---
-Reikä suurenee, koska kappale laajenee kaikkiin suuntiin samassa suhteessa kuin valokuvaa suurennettaessa.
+Reikä suurenee, koska tasaisesti lämpenevä teräslevy laajenee kaikkiin suuntiin samassa suhteessa kuin valokuvaa suurennettaessa.
 ```
 
 ### Eri aineiden lämpölaajeneminen
@@ -72,7 +72,7 @@ Nesteiden (ja vakiopaineessa kaasujen) tilavuus lasketaan samalla tavalla:
 ```kaavat
 tilavuuden lämpölaajeneminen :: V = V_0(1 + \gamma \Delta T)
 ```
-missä $V$ on tilavuus lämpötilan muutoksen jälkeen (m³), $V_0$ alkuperäinen tilavuus (m³) ja $\gamma$ tilavuuden lämpötilakerroin (1/K). Tilavuuden muutos on vastaavasti $\Delta V = V - V_0 = \gamma V_0 \Delta T$. Kiinteällä aineella $\gamma \approx 3\alpha$, koska kappale laajenee kaikkiin kolmeen suuntaan: pituus, leveys ja korkeus kasvavat kukin suhteessa $\alpha \Delta T$, ja kun muutokset ovat pieniä, tilavuuden suhteellinen kasvu on lähes näiden summa $3\alpha \Delta T$. Kaavat ovat hyviä malleja, kun lämpötilan muutos on kohtuullinen. Kiinteillä aineilla se tarkoittaa esimerkiksi enintään noin sataa kelviniä. Nesteiden, varsinkin veden, kerroin $\gamma$ muuttuu selvästi lämpötilan mukana, joten taulukon $20\,{}^\circ\text{C}$:n arvoja käytetään vain lähellä $20\,{}^\circ\text{C}$:ta.
+missä $V$ on tilavuus lämpötilan muutoksen jälkeen (m³), $V_0$ alkuperäinen tilavuus (m³) ja $\gamma$ tilavuuden lämpötilakerroin (1/K). Tilavuuden muutos on vastaavasti $\Delta V = V - V_0 = \gamma V_0 \Delta T$. Kiinteällä aineella, joka on samanlaista joka suuntaan, $\gamma \approx 3\alpha$, koska kappale laajenee kaikkiin kolmeen suuntaan: pituus, leveys ja korkeus kasvavat kukin suhteessa $\alpha \Delta T$, ja kun muutokset ovat pieniä, tilavuuden suhteellinen kasvu on lähes näiden summa $3\alpha \Delta T$. Kaavat ovat hyviä malleja, kun lämpötilan muutos on kohtuullinen. Kiinteillä aineilla se tarkoittaa esimerkiksi enintään noin sataa kelviniä. Nesteiden, varsinkin veden, kerroin $\gamma$ muuttuu selvästi lämpötilan mukana, joten taulukon $20\,{}^\circ\text{C}$:n arvoja käytetään vain lähellä $20\,{}^\circ\text{C}$:ta.
 
 <svg data-fig="volume-expansion" viewBox="0 0 600 350" role="img" aria-label="Nesteen tilavuuden lämpölaajeneminen. Sama nestemäärä kolvissa, jonka kaulana on ohut putki: kylmänä nesteen tilavuus on V₀ ja pinta on alempana, lämpimänä neste on laajentunut ja pinta nousee ohuessa putkessa. Tilavuuden muutos ΔV on merkitty putkeen. Laajeneminen on piirretty liioiteltuna." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-8-volume-expansion.webp" x="0" y="-1.2" width="600" height="360" preserveAspectRatio="none"/>
@@ -163,7 +163,7 @@ Moni ajattelee, että lämmetessä hiukkaset itse kasvavat. Mikromallissa hiukka
 - Lämmetessä hiukkasten värähtely voimistuu ja niiden keskimääräinen etäisyys kasvaa, joten aine laajenee.
 - Lämpötilan muutoksen jälkeen pituus on $l = l_0(1 + \alpha \Delta T)$ ja tilavuus $V = V_0(1 + \gamma \Delta T)$. Pituuden muutos on siis $\Delta l = \alpha l_0 \Delta T$ ja tilavuuden muutos $\Delta V = \gamma V_0 \Delta T$. Kiinteällä aineella $\gamma \approx 3\alpha$.
 - Nesteet laajenevat enemmän kuin kiinteät aineet ja kaasut paljon enemmän kuin nesteet.
-- Kappale laajenee kaikkiin suuntiin samassa suhteessa, joten myös reiät suurenevat.
+- Tasaisesti lämpenevä, vapaasti laajeneva ja joka suuntaan samanlainen kappale laajenee kaikkiin suuntiin samassa suhteessa, joten myös reiät suurenevat.
 - Vesi on poikkeus: sen tiheys on suurin noin $4\,{}^\circ\text{C}$:ssa.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: rautatiekiskot helteellä. Kiskojen yllä väreilee kuumuus, ja kahden kiskon jatkoskohdassa on pieni rako lämpölaajenemista varten." style="max-width:100%;font-size:24px">
