@@ -9,3 +9,4 @@ Kirjoitusvirheet, katkenneet lauseet, väärän kielen symbolit ja termin yhten�
 | 3 | fy5-5 exercises/solutions.md (en) | $m_\text{K}$ | $m_\text{M}$ |
 | 4 | fy5-4 exercises/exercises.json ja solutions.md (en) | "the arrow F a force named a force in the direction of the velocity"; normal acceleration | "for a force said to act in the direction of the velocity"; centripetal acceleration |
 | 5 | fy5-14 lesson.md (fi, fi-easy) | Kaikkien soittimien (, kuten lyömäsoittimien,) yläsävelet eivät ole harmonisia. (fi-easy: + Näin on esimerkiksi lyömäsoittimissa.) | Joidenkin soittimien, kuten/esimerkiksi monien lyömäsoittimien, yläsävelet eivät ole harmonisia. |
+| 6 | fy5-14 exercises/solutions.md, tehtävä 14-16 (fi, fi-easy, en) | kolmas piikki on korkeudeltaan / the height $0.80$ | kolmannen piikin voimakkuus on / the strength $0.80$ |

@@ -169,7 +169,7 @@ Klarinetin ilmapatsas värähtelee siis kuin putki, jonka toinen pää on suljet
 **Kaava:** $f_n = n f_1$, joten $f_1 = \dfrac{f_n}{n}$
 **Muunnokset:** Ei tarvita. Kaikki taajuudet ovat hertseinä.
 **Sijoitus:** $f_1 = \dfrac{1309\,\text{Hz}}{5} = 261{,}8\,\text{Hz}$
-**Vastaus:** $262\,\text{Hz}$, kokonaisina hertseinä kuten taulukon taajuudet. Viulu kuulostaa kirkkaammalta, koska sen yläsävelet ovat voimakkaita. Jo kolmannen piikin korkeus on $0{,}80$, kun huilulla se on vain $0{,}08$. Huilun ääni on lähes puhdas perussävel, ja sen sointi on pehmeä.
+**Vastaus:** $262\,\text{Hz}$, kokonaisina hertseinä kuten taulukon taajuudet. Viulu kuulostaa kirkkaammalta, koska sen yläsävelet ovat voimakkaita. Jo kolmannen piikin voimakkuus on $0{,}80$, kun huilulla se on vain $0{,}08$. Huilun ääni on lähes puhdas perussävel, ja sen sointi on pehmeä.
 **Järkevyys:** Monikerrat $2 \cdot 262\,\text{Hz} = 524\,\text{Hz}$ ja $5 \cdot 262\,\text{Hz} = 1310\,\text{Hz}$ vastaavat taulukon piikkejä. Pienet erot johtuvat siitä, että FFT lukee taajuudet noin hertsin tarkkuudella. Taajuus $262\,\text{Hz}$ on keski-C. Se sopii molemmille soittimille.
 
 ## fy5-14-L2-07

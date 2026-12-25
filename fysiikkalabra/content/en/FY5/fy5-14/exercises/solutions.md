@@ -181,7 +181,7 @@ As the distance decreases, only the loudness of the sound grows. At the moment o
 **Formula:** $f_n = n f_1$, so $f_1 = \dfrac{f_n}{n}$
 **Conversions:** None needed: all the frequencies are in hertz.
 **Substitution:** $f_1 = \dfrac{1309\,\text{Hz}}{5} = 261.8\,\text{Hz}$
-**Answer:** $262\,\text{Hz}$, in whole hertz like the table frequencies. The violin sounds brighter, because its overtones are strong: already the third peak has the height $0.80$, whereas for the flute it is only $0.08$. The sound of the flute is almost a pure fundamental, and its timbre is soft.
+**Answer:** $262\,\text{Hz}$, in whole hertz like the table frequencies. The violin sounds brighter, because its overtones are strong: already the third peak has the strength $0.80$, whereas for the flute it is only $0.08$. The sound of the flute is almost a pure fundamental, and its timbre is soft.
 **Reasonableness:** The multiples $2 \cdot 262\,\text{Hz} = 524\,\text{Hz}$ and $5 \cdot 262\,\text{Hz} = 1310\,\text{Hz}$ match the peaks in the table. The small differences come from the FFT reading the frequencies to about one hertz. The frequency $262\,\text{Hz}$ is middle C, which suits both instruments.
 
 ## fy5-14-L2-07
